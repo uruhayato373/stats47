@@ -3030,6 +3030,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:public-bath-count-per-100k-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:public-bath-count",
           "kind": "ranking"
         }
