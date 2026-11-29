@@ -15,6 +15,8 @@ import "dotenv/config";
  *   prompt ≈7K + 出力 ≈7K トークンで 1 件が終わる (Agent tool 経路は CLAUDE.md+rules ≈150K を
  *   毎ターン読み 1 件 $16-18 だった。量産に Agent tool を使わない理由)。
  *   Claude を CI cron で無人実行しない規約は不変 (ranking-content-standards.md)。
+ *   NotebookLM: Gemini 停止中の代わりの書き手 (--model notebooklm・critic 既定 none・並列 1)。
+ *           入口は .claude/scripts/ai-content/run-notebooklm.sh (出力は .local/notebooklm-seo/ai-content)
  *   ゲート: 生成物を audit-ai-content.mjs に通し blocker 0 のものだけ採用 (★旧版に無かった品質ゲート)
  *   出力  : staging dir に AiContentSnapshotRow を書き出す (R2 直書きしない)
  *           → r2-publisher / diff-push-r2 が staging を app/ranking/<key>/ai-content.json へ push
@@ -85,6 +87,7 @@ import {
   parseClaudeCliOutput,
   type ClaudeCliAlias,
 } from "../services/claude-cli-output";
+import { NotebookLmError, askNotebookLm } from "../services/notebooklm-text-client";
 import {
   GeminiTextError,
   generateContentText,
@@ -103,7 +106,12 @@ const AUDIT_SCRIPT = path.join(
 );
 
 type CriticChoice = "none" | "gemini-api" | ClaudeCliAlias;
-const MODEL_CHOICES: readonly string[] = ["gemini-api", "gemini", ...Object.keys(CLAUDE_CLI_MODELS)];
+const MODEL_CHOICES: readonly string[] = [
+  "gemini-api",
+  "gemini",
+  "notebooklm",
+  ...Object.keys(CLAUDE_CLI_MODELS),
+];
 const CRITIC_CHOICES: readonly string[] = ["none", "gemini-api", ...Object.keys(CLAUDE_CLI_MODELS)];
 
 interface Options {
@@ -140,7 +148,8 @@ function parseArgs(): Options {
   if (!MODEL_CHOICES.includes(model)) {
     throw new Error(`--model は ${MODEL_CHOICES.join(" | ")} のいずれかです: ${model}`);
   }
-  const critic = get("--critic") ?? "gemini-api";
+  // NotebookLM は Gemini 停止中の書き手なので、critic の既定も Gemini API にしない
+  const critic = get("--critic") ?? (model === "notebooklm" ? "none" : "gemini-api");
   if (!CRITIC_CHOICES.includes(critic)) {
     throw new Error(`--critic は ${CRITIC_CHOICES.join(" | ")} のいずれかです: ${critic}`);
   }
@@ -176,6 +185,9 @@ function parseArgs(): Options {
   }
   if (!(options.limit === Infinity || (Number.isInteger(options.limit) && options.limit >= 0))) {
     throw new Error("--limit は 0 以上の整数です");
+  }
+  if (options.model === "notebooklm" && options.concurrency !== 1) {
+    throw new Error("--model notebooklm は --concurrency 1 のみです");
   }
   if (!Number.isInteger(options.retries) || options.retries < 0 || options.retries > 3) {
     throw new Error("--retries は 0〜3 の整数です");
@@ -391,6 +403,10 @@ async function callAI(options: {
   prompt: string;
   responseJsonSchema: Record<string, unknown>;
 }): Promise<ModelCallResult> {
+  if (options.model === "notebooklm") {
+    const text = await askNotebookLm(options.prompt);
+    return { text, attempts: 1, usage: { ...ZERO_USAGE } };
+  }
   if (options.model !== "gemini-api") {
     return callCli(options.model, options.prompt, options.responseJsonSchema, "author");
   }
@@ -548,7 +564,11 @@ function dumpDiagnostic(
   opts: Options,
   diag: { attempts: number; failure: unknown; issues: unknown[]; row: AiContentSnapshotRow | null },
 ): void {
-  const dir = path.join(PROJECT_ROOT, ".local/ci/rejected");
+  // NotebookLM 経路は成果物も不合格候補も同じ出力先 (--out) にまとめる
+  const dir =
+    opts.model === "notebooklm"
+      ? path.join(opts.outDir, "rejected")
+      : path.join(PROJECT_ROOT, ".local/ci/rejected");
   mkdirSync(dir, { recursive: true });
   const file = path.join(dir, `${rankingKey}-${Date.now()}.json`);
   writeFileSync(
@@ -748,6 +768,7 @@ async function processOne(
   } catch (err) {
     const geminiError = err instanceof GeminiTextError ? err : null;
     const cliError = err instanceof ClaudeCliError ? err : null;
+    const notebookError = err instanceof NotebookLmError ? err : null;
     process.stdout.write(
       `[FAIL] ${rankingKey}: ${err instanceof Error ? err.message.slice(0, 200) : String(err)}\n`,
     );
@@ -768,7 +789,9 @@ async function processOne(
         ? `gemini-${geminiError.classification}`
         : cliError
           ? `claude-${cliError.subtype}`
-          : "generation-error",
+          : notebookError
+            ? `notebooklm-${notebookError.kind}`
+            : "generation-error",
       authorRequests,
       criticRequests,
       usage,

@@ -9,6 +9,7 @@
  */
 import { CANDIDATE_TYPES } from "./contracts.mjs";
 import { toPathKey } from "./join-url.mjs";
+import { revenueWeightForUrl } from "./revenue-weight.mjs";
 
 /** 型付き閾値 (config)。数値は全てここに集約する。 */
 export const DEFAULT_CONFIG = Object.freeze({
@@ -21,6 +22,8 @@ export const DEFAULT_CONFIG = Object.freeze({
   effort: { low: 1, medium: 2, high: 3 },
   // past effect suppression: title 変更由来の effect/none・adverse を踏まえ CTR rewrite の confidence を抑える
   ctrRewriteConfidencePenalty: 0.7,
+  // ページ種別の AdSense 収益で impact を重み付けする窓 (revenue-weight.mjs)。重みの値そのものは毎週 CSV から作る
+  revenueWeight: { weeks: 4, minPageViews: 500 },
 });
 
 /** SERP 平均 CTR 曲線 (position → 期待 CTR)。決定的テーブル。 */
@@ -200,6 +203,11 @@ function crawledNotIndexed(bucket, cfg) {
     : category === "crawled-not-indexed";
   if (!isCni) return [];
   if (status != null && status !== 200) return []; // 生存 URL のみ (死んでいれば別 candidate)
+  // 登録されないのが意図どおりの URL は是正対象にしない。/api/ は route handler で検索結果の着地ではない
+  // (apps/web/src/app/robots.ts。例: /api/ranking/<key>/download は X-Robots-Tag: noindex の CSV)。
+  // 2026-W48 は crawled-not-indexed 793 件のうち 757 件がこの download だった。
+  if (bucket.url.startsWith("/api/")) return [];
+  if (val(bucket, "static", "noindex") === true) return [];
   return [
     mk(bucket, "crawled-not-indexed", {
       impact: 0.5,
@@ -396,7 +404,7 @@ const DETECTORS = [
 /**
  * Observation 群から candidate を生成する (決定的)。
  * @param {object[]} observations
- * @param {{config?:object, pastEffects?:Record<string,"none"|"adverse">, now?:string}} [opts]
+ * @param {{config?:object, pastEffects?:Record<string,"none"|"adverse">, revenueWeights?:object|null, now?:string}} [opts]
  * @returns {object[]} score 降順 → id 昇順の安定ソート
  */
 export function buildCandidates(observations, opts = {}) {
@@ -416,6 +424,11 @@ export function buildCandidates(observations, opts = {}) {
         if (past === "none") cand.scoreBreakdown.confidence *= 0.6;
         if (past === "adverse") cand.scoreBreakdown.confidence *= 0.3;
         if (past) cand.limitations.push(`過去施策 effect/${past} — confidence を抑制`);
+        // 着地ページ種別の AdSense 収益で impact を重み付け (重みが無い週は 1 = 従来どおり)
+        const rw = revenueWeightForUrl(cand.url, opts.revenueWeights ?? null);
+        cand.scoreBreakdown.impact = round(cand.scoreBreakdown.impact * rw.weight, 4);
+        cand.scoreBreakdown.revenueWeight = rw.weight;
+        cand.pageType = rw.pageType;
         cand.score = scoreCandidate(cand.scoreBreakdown);
         out.push(cand);
       }

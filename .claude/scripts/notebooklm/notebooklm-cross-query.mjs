@@ -29,6 +29,7 @@
  *   3: 1 つ以上の notebook で ask 失敗
  */
 import { spawnSync } from 'node:child_process';
+import { randomUUID } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
@@ -175,7 +176,8 @@ function resolveNotebooks(requested, available) {
 }
 
 function askNotebook(notebookId, question) {
-  const { stdout, stderr, code } = runNotebooklm(['ask', '-n', notebookId, '--json', question]);
+  // CLI は -c を省くと直前の会話を引き継ぐ。別の用途の質問と混ざらないよう、毎回新しい会話 ID を渡す
+  const { stdout, stderr, code } = runNotebooklm(['ask', '-n', notebookId, '-c', randomUUID(), '--json', question]);
   if (code !== 0) {
     if (detectAuthExpired(stderr)) {
       console.error('Error: NotebookLM authentication expired during ask. Run `notebooklm login` first.');
