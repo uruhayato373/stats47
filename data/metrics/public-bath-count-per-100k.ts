@@ -3,7 +3,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 
 export const publicBathCountPer100k: MetricConfig = {
   "key": "public-bath-count-per-100k",
-  "title": "公衆浴場数",
+  "title": "一般公衆浴場数",
   "subtitle": "人口10万人当たり",
   "denominator": { "kind": "population", "per": 100000 },
   "unit": "所",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-25T07:29:58.623Z",
+  "updatedAt": "2026-11-28T22:35:43.865Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -15058,6 +15058,62 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-11-25T07:29:58.623Z"
+    },
+    "BLOG-LINK-410-REMAP-01": {
+      "class": "impl-small",
+      "status": "open",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-28T22:35:35.382Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "deferred",
+          "turns": null,
+          "costUsd": null,
+          "gate": null,
+          "evidence": "[1]不具合 [2]重点(サイト) [3]🟡 [4]起票2026-10-10 / verify の fix-broken-internal-links dry-run が it-industry-concentration に 410 リンク 1 件 (gross-prefectural-product-information-communication-h27) を検出。是正は R2 の article.md 更新が要り CI では不可。BLOG-LINKROT-01 の判定に要る GSC coverage 前後比較も記録に無い。行は残す。",
+          "failReason": "needs-r2-write-and-gsc-measurement",
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 1,
+        "lastReason": "needs-r2-write-and-gsc-measurement",
+        "since": "2026-11-28T22:35:35.382Z"
+      },
+      "reclassifiedFrom": [],
+      "completedAt": null
+    },
+    "POPULATION-MUNICIPAL-COVERAGE-01": {
+      "class": "impl-large",
+      "status": "open",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-28T22:35:43.865Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "skipped",
+          "turns": null,
+          "costUsd": null,
+          "gate": null,
+          "evidence": "[1]不具合 [2]重点(サイト) [3]🟡 [4]起票2026-11-12 / e-Stat 再取得・R2 反映・recipe 契約の設計を含む大きな作業で CI では実行不可。data/metrics/general-household-members.ts は years 2000-2020・isActive:false。行は残す。",
+          "failReason": "class-needs-pr",
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": null
     }
   }
 }

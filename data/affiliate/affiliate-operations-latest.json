@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-24T00:39:41.006Z",
+  "generatedAt": "2026-11-29T21:12:53.469Z",
   "inventorySnapshot": "data/affiliate/inventory-latest.json",
-  "ga4Snapshot": "data/affiliate/ga4-affiliate-2026-11-21.json",
+  "ga4Snapshot": "data/affiliate/ga4-affiliate-2026-11-28.json",
   "freshness": {
     "inventoryDays": 0,
     "ga4Days": 0
@@ -12,12 +12,8 @@
     "reasons": []
   },
   "portfolioGate": {
-    "status": "blocked",
-    "reasons": [
-      "a8-cross-check-shortfall",
-      "a8-results-month-missing",
-      "eligible-candidate-missing"
-    ]
+    "status": "ready",
+    "reasons": []
   },
   "portfolioSnapshot": "data/affiliate/affiliate-portfolio-latest.json",
   "publishGate": {
@@ -54,7 +50,7 @@
   },
   "recommendedActions": [],
   "ga4Totals": {
-    "impressions": 46,
+    "impressions": 48,
     "clicks": 0,
     "ctr": 0
   }

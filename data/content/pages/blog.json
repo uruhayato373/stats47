@@ -3932,14 +3932,14 @@
       "id": "blog:extreme-heat-days-prefecture",
       "kind": "blog",
       "key": "extreme-heat-days-prefecture",
-      "title": "猛暑日日数ランキング｜熊本・山口の異常高温と日本列島7.8℃差",
+      "title": "最高気温ランキング｜熊本・山口の高さと北海道との7.8℃差",
       "href": "/blog/extreme-heat-days-prefecture",
       "published": true,
       "rankingKeys": [
         "maximum-temperature"
       ],
       "tagIds": [
-        "tag:extreme-heat-days",
+        "tag:temperature",
         "tag:t-7f01fbf235c9",
         "tag:t-96f0220fb00d",
         "tag:t-c95c0411f5ea",
@@ -8201,7 +8201,7 @@
       "id": "blog:manufacturing-aichi-dominance",
       "kind": "blog",
       "key": "manufacturing-aichi-dominance",
-      "title": "製造業の王者は愛知58兆円、なのに効率で抜くのは大分",
+      "title": "製造業の王者は愛知58兆円、1人当たりは大分が首位",
       "href": "/blog/manufacturing-aichi-dominance",
       "published": true,
       "rankingKeys": [
@@ -8551,7 +8551,7 @@
       "id": "blog:middle-school-height-east-west-puzzle",
       "kind": "blog",
       "key": "middle-school-height-east-west-puzzle",
-      "title": "中2男子の身長はなぜ東北が高い?秋田163.6cm・高知159.7cm",
+      "title": "中2男子の身長、秋田と高知で3.9cm差",
       "href": "/blog/middle-school-height-east-west-puzzle",
       "published": true,
       "rankingKeys": [
@@ -11032,10 +11032,11 @@
       "id": "blog:public-bath-count-per-100k-prefecture-gap",
       "kind": "blog",
       "key": "public-bath-count-per-100k-prefecture-gap",
-      "title": "公衆浴場数が最も多い県は？青森県が首位",
+      "title": "人口10万人当たりの一般公衆浴場数が最も多い県は？青森県が首位",
       "href": "/blog/public-bath-count-per-100k-prefecture-gap",
       "published": true,
       "rankingKeys": [
+        "public-bath-count",
         "public-bath-count-per-100k"
       ],
       "tagIds": []
@@ -14546,11 +14547,12 @@
       "id": "blog:welfare-expenses-squeeze",
       "kind": "blog",
       "key": "welfare-expenses-squeeze",
-      "title": "民生費が土木費を逆転｜30年で3倍、なぜ福祉が財政を縛るのか",
+      "title": "民生費が土木費を逆転したのは2009年度",
       "href": "/blog/welfare-expenses-squeeze",
       "published": true,
       "rankingKeys": [
         "public-works-expenses-prefecture",
+        "ratio-65-plus",
         "total-population",
         "welfare-expenditure-ratio-pref-finance",
         "welfare-expenses-prefecture"

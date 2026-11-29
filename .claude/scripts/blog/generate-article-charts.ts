@@ -40,7 +40,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import {
-  classifyChartTypeFromName,
+  findNonTemplateStatChart,
   imageTemplateOf,
   lintScatterData,
   lintScatterParity,
@@ -239,10 +239,10 @@ function genStubSvg(chartType, name) {
 /** A statistical chart must come from a template in the ledger. Only the charts the ledger leaves out pass. */
 function lintChartTemplate(filename, content) {
   const template = imageTemplateOf(content);
-  const kind = classifyChartTypeFromName(filename);
+  const legacy = findNonTemplateStatChart(filename, content);
   const errors = template
     ? (TEMPLATE_IDS.has(template) ? [] : [`型の台帳に無い型: ${template}`])
-    : (kind && kind !== 'summary' ? [`型から作られていない統計の図 (${kind})。generate-article-charts で作り直す`] : []);
+    : (legacy ? [legacy] : []);
   return { errors, warnings: [] };
 }
 
@@ -605,8 +605,10 @@ function typeRendererOf(baseName: string, type: string, parsed: unknown): ((them
       return (theme) => render(withSource(ranking, parsed, baseName), theme);
     }
     // Not all 47: the map cannot be filled, and the bar's card takes any set of rows.
-    const items = itemBarChartFromArticleData(parsed, { metric });
+    const items = itemBarChartFromArticleData(parsed, { metric, manifest: manifestOf(baseName) });
     if ('skip' in items) return { skip: `${ranking.skip}・${items.skip}` };
+    const missing = [!items.unit && '単位', !items.yearLabel && '年'].filter(Boolean);
+    warn(`${baseName}: ${ranking.skip}。項目の棒で描く${missing.length ? ` — ${missing.join('と')}が data にも source.json にも無いカードになる。data json に足して作り直す` : ''}`);
     return (theme) => renderItemBarsChart(withSource(items, parsed, baseName), theme);
   }
   if (type === 'line') {

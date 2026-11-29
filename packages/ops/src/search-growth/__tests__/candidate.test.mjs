@@ -87,6 +87,25 @@ test("crawled-not-indexed: 登録済みの Inspection は古い coverage categor
   assert.ok(!types(cands, url).includes("crawled-not-indexed"));
 });
 
+test("crawled-not-indexed: 意図して登録させない URL (/api/・noindex 観測済み) は候補にしない", () => {
+  const api = "/api/ranking/beef-cattle-count/download";
+  const noindexed = "/ranking/noindexed";
+  const page = "/ranking/real-page";
+  const cni = (url) => [
+    obs("inspection", "coverageState", "クロール済み - インデックス未登録", { page: url }),
+    obs("http", "status", 200, { page: url }),
+  ];
+  const cands = buildCandidates([
+    ...cni(api),
+    ...cni(noindexed),
+    obs("static", "noindex", true, { page: noindexed }),
+    ...cni(page),
+  ]);
+  assert.ok(!types(cands, api).includes("crawled-not-indexed"), "/api/ の download が候補に残った");
+  assert.ok(!types(cands, noindexed).includes("crawled-not-indexed"), "noindex のページが候補に残った");
+  assert.ok(types(cands, page).includes("crawled-not-indexed"), "通常のページまで候補から消えた");
+});
+
 test("canonical-drift: user と Google canonical 不一致", () => {
   const url = "/ranking/canon";
   const cands = buildCandidates([
@@ -189,4 +208,57 @@ test("indexability-conflict: live inSitemap + noindex", () => {
     obs("static", "noindex", true, { page: url }, "fresh"),
   ]);
   assert.ok(cands.some((c) => c.url === url && c.type === "indexability-conflict"));
+});
+
+// ── AdSense 収益の重み (revenue-weight.mjs) ──────────────────────────
+import { buildRevenueWeights } from "../lib/revenue-weight.mjs";
+import { DEFAULT_CONFIG } from "../lib/scoring.mjs";
+
+const RW_CFG = DEFAULT_CONFIG.revenueWeight;
+function pageTypeRows(weeks, yields) {
+  const rows = [];
+  for (const week of weeks) {
+    for (const [page_type, y] of Object.entries(yields)) {
+      rows.push({ week, page_type, page_views: "1000", revenue_yen: String(y) });
+    }
+  }
+  return rows;
+}
+const WEEKS4 = ["2026-W44", "2026-W45", "2026-W46", "2026-W47"];
+
+test("収益重み: 同じ CTR 機会なら 1,000 PV あたり収益の高い種別が先に並ぶ", () => {
+  const rw = buildRevenueWeights(pageTypeRows(WEEKS4, { "blog-detail": 86, "area-detail": 27, other: 34 }), RW_CFG);
+  assert.equal(rw.weights["blog-detail"], 1);
+  assert.ok(rw.weights["area-detail"] < rw.weights["blog-detail"]);
+  const same = (url) => [
+    obs("gsc", "impressions", 5000, { page: url }),
+    obs("gsc", "ctr", 0.001, { page: url }),
+    obs("gsc", "position", 4, { page: url }),
+  ];
+  const cands = buildCandidates([...same("/areas/13000"), ...same("/blog/zzz")], { revenueWeights: rw })
+    .filter((c) => c.type === "ctr-opportunity");
+  assert.deepEqual(cands.map((c) => c.url), ["/blog/zzz", "/areas/13000"], "収益の高いブログが先頭に来ない");
+  assert.equal(cands[1].scoreBreakdown.revenueWeight, rw.weights["area-detail"]);
+});
+
+test("収益重み: 週が足りない・表が無いときは null で、従来の score と同じになる", () => {
+  assert.equal(buildRevenueWeights(pageTypeRows(WEEKS4.slice(1), { "blog-detail": 86, other: 34 }), RW_CFG), null);
+  assert.equal(buildRevenueWeights(null, RW_CFG), null);
+  const url = "/ranking/ctr-op";
+  const input = [obs("gsc", "impressions", 5000, { page: url }), obs("gsc", "ctr", 0.001, { page: url }), obs("gsc", "position", 4, { page: url })];
+  const a = buildCandidates(input);
+  const b = buildCandidates(input, { revenueWeights: null });
+  assert.deepEqual(a.map((c) => c.score), b.map((c) => c.score));
+  assert.equal(b[0].scoreBreakdown.revenueWeight, 1);
+});
+
+test("収益重み: PV の少ない種別は other の重みを使う", () => {
+  const rows = pageTypeRows(WEEKS4, { "blog-detail": 86, other: 34 });
+  for (const week of WEEKS4) rows.push({ week, page_type: "search", page_views: "10", revenue_yen: "9" }); // 4 週 40 PV
+  const rw = buildRevenueWeights(rows, RW_CFG);
+  assert.equal(rw.weights.search, undefined);
+  const [c] = buildCandidates([
+    obs("gsc", "impressions", 5000, { page: "/search" }), obs("gsc", "ctr", 0.001, { page: "/search" }), obs("gsc", "position", 4, { page: "/search" }),
+  ], { revenueWeights: rw });
+  assert.equal(c.scoreBreakdown.revenueWeight, rw.weights.other);
 });

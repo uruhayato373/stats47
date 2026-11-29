@@ -3003,7 +3003,7 @@
     {
       "metricKey": "public-bath-count",
       "pageId": "ranking:public-bath-count",
-      "title": "公衆浴場数",
+      "title": "一般公衆浴場数",
       "sources": [
         {
           "role": "primary",
@@ -3030,6 +3030,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:public-bath-count-per-100k-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:public-bath-count",
           "kind": "ranking"
         }
@@ -3039,7 +3043,7 @@
     {
       "metricKey": "public-bath-count-per-100k",
       "pageId": null,
-      "title": "公衆浴場数",
+      "title": "一般公衆浴場数",
       "sources": [
         {
           "role": "primary",

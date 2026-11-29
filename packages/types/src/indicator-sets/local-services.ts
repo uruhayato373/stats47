@@ -102,7 +102,7 @@ export const LOCAL_SERVICES_SET: IndicatorSet = {
     },
     {
       "rankingKey": "public-bath-count-per-100k",
-      "shortLabel": "公衆浴場数（人口10万人当たり）",
+      "shortLabel": "一般公衆浴場数（人口10万人当たり）",
       "role": "secondary"
     },
     {

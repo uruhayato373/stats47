@@ -12,6 +12,9 @@
 #   5. 広告の配置の撮影: 本番 (https://stats47.jp) を全ページの種類 × 3 幅で撮り、作業フォルダの .local/ad-layout/<日付>/ へ書く
 #      (管理画面 /affiliate/layout が読む)。広告・計測・アフィリエイトの通信はブラウザから出る前に止め、通った通信が
 #      1 件でもあれば失敗にする。古い撮影は直近 8 回だけ残す (AD-LAYOUT-WEEKLY-CAPTURE-01)
+#   6. SEO 文案 (Claude を使わない): NotebookLM に検索候補の上位 10 ページの seoTitle / seoDescription の案を出させ、
+#      決定的な検査 (新しい数値・県名を書かない・字数・NG ワード) を通った案を .local/notebooklm-seo/<日付>/ へ書く。
+#      追跡ファイルは変えない。当てるのは作業ブランチで `--apply` (.claude/scripts/notebooklm/seo-proposals.mjs)
 # API で取れる計測 (GSC・GA4・AdSense・PSI・Cloudflare・Instagram Graph) は CI のまま (Mac が眠っていても欠けないように)。
 # 1 つが落ちても次へ進み、どれかが落ちたら最後に exit 1 (週次レビューの Phase 0b で拾う)。合計で 1〜2 時間かかるので、
 # レビューではバックグラウンドで起動し、終わるまでに Phase 0 を進める。
@@ -108,6 +111,7 @@ step note-metrics bash "$SCRIPTS/fetch-note-metrics.sh"
 step scout-asp bash "$SCRIPTS/scout-asp-weekly.sh"
 step weekly-audits weekly_audits
 step ad-layout ad_layout_capture
+step notebooklm-seo node .claude/scripts/notebooklm/seo-proposals.mjs
 
 if [ "${#failed[@]}" -gt 0 ]; then
   echo "=== $(date -Iseconds) [weekly-saturday] FAILED: ${failed[*]} ===" >> "$LOG_DIR/weekly-saturday.log"

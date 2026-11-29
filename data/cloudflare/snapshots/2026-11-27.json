@@ -1,6 +1,6 @@
 {
   "date": "2026-11-27",
-  "fetched_at": "2026-11-28T00:38:40.495Z",
+  "fetched_at": "2026-11-28T22:54:59.410Z",
   "account_tag": "cc10e4d021f2b259238dc98dfeebe907",
   "d1": {
     "readQueries": 0,
@@ -60,21 +60,21 @@
     }
   },
   "r2_storage": {
-    "totalBytes": 87160145230,
-    "totalObjects": 202906,
+    "totalBytes": 96857787320,
+    "totalObjects": 211135,
     "byBucket": {
       "stats47-private": {
-        "bytes": 7966499261,
+        "bytes": 7966499269,
         "objects": 35536,
         "uploads": 0
       },
       "stats47": {
-        "bytes": 68217978098,
-        "objects": 146609,
+        "bytes": 77837472362,
+        "objects": 154671,
         "uploads": 0
       },
       "doboku-note": {
-        "bytes": 1990746588,
+        "bytes": 1990746716,
         "objects": 16282,
         "uploads": 0
       },
@@ -84,15 +84,15 @@
         "uploads": 0
       },
       "doboku-note-archive": {
-        "bytes": 8984921283,
-        "objects": 4479,
+        "bytes": 9063068973,
+        "objects": 4646,
         "uploads": 0
       }
     }
   },
   "googlebot": {
     "status": "unavailable",
-    "reason": "GraphQL error: [{\"message\":\"Actor 'com.cloudflare.api.token.e2eb322c6ca11a0db09b74ea50a83720' does not have permission 'com.cloudflare.api.account.zone.analytics.read' for zone 4caf2866b609a964805ec6a78298ca24\",\"path\":null,\"extensions\":{\"code\":\"authz\",\"timestamp\":\"2026-11-28T00:38:39.529759572Z\",\"ra"
+    "reason": "GraphQL error: [{\"message\":\"Actor 'com.cloudflare.api.token.e2eb322c6ca11a0db09b74ea50a83720' does not have permission 'com.cloudflare.api.account.zone.analytics.read' for zone 4caf2866b609a964805ec6a78298ca24\",\"path\":null,\"extensions\":{\"code\":\"authz\",\"timestamp\":\"2026-11-28T22:54:58.340254865Z\",\"ra"
   },
   "routeCpu": {
     "status": "unavailable",

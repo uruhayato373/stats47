@@ -59,7 +59,9 @@ import {
   lintScatterQuality,
   lintTileGridQuality,
   lintDarkPair,
+  findNonTemplateStatChart,
 } from '../../../svg-builder/src/lint/svg-lint.mjs';
+import { resolveSlugArticle } from './lib/resolve-article.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -78,25 +80,16 @@ if (!arg) {
 const looksLikePath = arg.endsWith('.md') || arg.includes('/');
 let articlePath;
 let dataDir;
+let staleStaging = false;
 if (looksLikePath) {
   articlePath = path.resolve(arg);
   // 記事ディレクトリを渡されたら article.md を読む (record-critic-findings.mjs と同じ受け方。以前は EISDIR で落ちた)
   if (fs.existsSync(articlePath) && fs.statSync(articlePath).isDirectory()) articlePath = path.join(articlePath, 'article.md');
   dataDir = path.join(path.dirname(articlePath), 'data');
 } else {
-  articlePath = path.join(
-    PROJECT_ROOT,
-    '.local/r2/app/blog',
-    arg,
-    'article.md'
-  );
-  dataDir = path.join(PROJECT_ROOT, '.local/r2/app/blog', arg, 'data');
-  // staging に無い slug は下書き (contents/blog/<slug>) を読む。審査役が slug で呼ぶと見つからずに止まっていた
-  const draftPath = path.join(PROJECT_ROOT, 'contents/blog', arg, 'article.md');
-  if (!fs.existsSync(articlePath) && fs.existsSync(draftPath)) {
-    articlePath = draftPath;
-    dataDir = path.join(path.dirname(draftPath), 'data');
-  }
+  // staging に無い slug と、下書きと食い違う古い staging は下書き (contents/blog/<slug>) を読む
+  ({ articlePath, staleStaging } = resolveSlugArticle(PROJECT_ROOT, arg));
+  dataDir = path.join(path.dirname(articlePath), 'data');
 }
 const slug = looksLikePath ? path.basename(path.dirname(articlePath)) : arg;
 if (isGoneBlogSlug(slug)) {
@@ -318,6 +311,9 @@ const checks = {
 
 const blockers = [];
 const warnings = [];
+if (staleStaging) {
+  warnings.push(`.local/r2/app/blog/${slug} が下書きと違うため、下書き contents/blog/${slug} を検査した (古い写しは消す)`);
+}
 
 for (const { pattern, name } of NG_PATTERNS) {
   if (pattern.test(content)) {
@@ -650,16 +646,26 @@ const sizeBlockers = [];
 const sizeWarnings = [];
 const contentErrors = [];
 const contentWarnings = [];
+const legacyCharts = [];
 for (const base of svgRefs) {
   const svgFile = path.join(dataDir, `${base}.svg`);
   if (!fs.existsSync(svgFile)) continue; // 欠落は実在 gate が別途捕捉
   const svg = fs.readFileSync(svgFile, 'utf8');
+  if (findNonTemplateStatChart(`${base}.svg`, svg)) legacyCharts.push(`${base}.svg`);
   const { errors, warnings } = lintSvgSize(`${base}.svg`, svg);
   sizeBlockers.push(...errors);
   sizeWarnings.push(...warnings);
   const structural = lintSvgContent(svg, `${base}.svg`);
   contentErrors.push(...structural.errors.map((e) => `${base}.svg: ${e}`));
   contentWarnings.push(...structural.warnings.map((w) => `${base}.svg: ${w}`));
+}
+// --validate では error。公開中の旧形式の図が多い (2026-11-29: 123 記事・230 枚) ので、ここでは warning に留める
+checks.nonTemplateCharts = legacyCharts.length;
+if (legacyCharts.length > 0) {
+  warnings.push(
+    `型から作られていない統計の図 ${legacyCharts.length} 件: ${legacyCharts.slice(0, 3).join(', ')}` +
+      `${legacyCharts.length > 3 ? ' 他' : ''} — generate-article-charts で作り直す (--validate はエラーにする)`
+  );
 }
 checks.svgContentErrors = contentErrors.length;
 if (contentErrors.length > 0) {
