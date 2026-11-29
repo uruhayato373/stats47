@@ -5,7 +5,7 @@
  */
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { selectTargets, readCurrentCopy, buildQuestion, parseAnswer, validateProposal, applyProposal, pickQueries, buildFacts, rejectTemplateDuplicates, coreTerm } from "../notebooklm-seo.mjs";
+import { selectTargets, readCurrentCopy, buildQuestion, parseAnswer, validateProposal, applyProposal, pickQueries, buildFacts, rejectTemplateDuplicates, coreTerm, findQueryMismatches } from "../notebooklm-seo.mjs";
 
 const SOURCE = `export const x = {
   "key": "abortion-rate",
@@ -164,4 +164,22 @@ test("rejectTemplateDuplicates: 同じ型の書き換えが 3 ページ以上な
   assert.deepEqual(three[0].patches, []);
   const two = rejectTemplateDuplicates([mk("砂糖消費量"), mk("食塩消費量")]);
   assert.deepEqual(two.map((r) => r.status), ["passed", "passed"]);
+});
+
+test("validateProposal: 今の文面に無い「理由・背景・解説」を約束する案は捨てる", () => {
+  const v = validateProposal({ seoTitle: goodTitle, seoDescription: goodDesc.replace("確かめられます", "確かめ、その背景を解説します") }, copy);
+  assert.equal(v.ok, false);
+  assert.ok(v.reasons.some((r) => r.includes("背景")) && v.reasons.some((r) => r.includes("解説")), String(v.reasons));
+});
+
+test("findQueryMismatches: 県庁所在市のページを都道府県で、支出額のページを消費量で探している組を出す", () => {
+  const bread = { title: "パン消費支出額", seoTitle: "パン消費支出額ランキング｜県庁所在市", seoDescription: "県庁所在市のパン消費支出額。" };
+  const rows = findQueryMismatches(
+    [{ url: "/ranking/bread-consumption-expenditure", copy: bread, queries: [{ query: "パン消費量 都道府県", impressions: 150 }, { query: "パン消費量ランキング", impressions: 200 }, { query: "パン屋", impressions: 999 }] }],
+    (key) => key === "bread-consumption-quantity",
+  );
+  assert.deepEqual(rows, [
+    { url: "/ranking/bread-consumption-expenditure", kind: "measure", impressions: 350, sibling: "bread-consumption-quantity" },
+    { url: "/ranking/bread-consumption-expenditure", kind: "scope", impressions: 150, sibling: null },
+  ]);
 });

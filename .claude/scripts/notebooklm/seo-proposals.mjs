@@ -12,6 +12,7 @@
  *   2. 通った案を台帳へ当てる (作業ブランチで人かエージェントが実行し、差分を PR にする)
  *        node .claude/scripts/notebooklm/seo-proposals.mjs --apply .local/notebooklm-seo/<日付>/proposals.json
  *
+ * --mismatch は NotebookLM を呼ばず、検索語とページのずれ (都道府県 ↔ 県庁所在市、支出額 ↔ 消費量) を一覧にする。
  * --dry-run は NotebookLM を呼ばず、選定と質問文の組み立てまでを確かめる。
  * NotebookLM の認証切れ (wrapper の exit 2) は記録して止め、exit 0 で返す (土曜バッチ全体を止めない)。
  * 再ログインはオーナーが `~/bin/notebooklm login` を実行する。
@@ -22,7 +23,7 @@ import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { PATHS, readJson } from "../../../packages/ops/src/search-growth/lib/state.mjs";
 import { editableFile } from "../../../packages/ops/src/search-growth/keyword-cycle.mjs";
-import { selectTargets, readCurrentCopy, buildQuestion, parseAnswer, validateProposal, applyProposal, pickQueries, buildFacts, rejectTemplateDuplicates } from "../../../packages/ops/src/search-growth/notebooklm-seo.mjs";
+import { selectTargets, readCurrentCopy, buildQuestion, parseAnswer, validateProposal, applyProposal, pickQueries, buildFacts, rejectTemplateDuplicates, findQueryMismatches } from "../../../packages/ops/src/search-growth/notebooklm-seo.mjs";
 import { readCsv } from "../../../packages/ops/src/metrics/update-history-csv.mjs";
 import { datasetDir } from "../../../config/datasets.mjs";
 import { SITE_ORIGIN } from "../../../packages/types/mirror/site-config.cjs";
@@ -31,12 +32,13 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../.
 const CROSS_QUERY = path.join(ROOT, ".claude/scripts/notebooklm/notebooklm-cross-query.mjs");
 
 function parseArgs(argv) {
-  const a = { limit: 10, notebook: "stats47 SEO", dryRun: false, apply: null };
+  const a = { limit: 10, notebook: "stats47 SEO", dryRun: false, apply: null, mismatch: false };
   for (let i = 2; i < argv.length; i++) {
     const v = argv[i];
     if (v === "--limit") a.limit = Number(argv[++i]);
     else if (v === "--notebook") a.notebook = argv[++i];
     else if (v === "--dry-run") a.dryRun = true;
+    else if (v === "--mismatch") a.mismatch = true;
     else if (v === "--apply") a.apply = argv[++i];
     else if (v === "--help" || v === "-h") { console.log(fs.readFileSync(fileURLToPath(import.meta.url), "utf8").split("*/")[0]); process.exit(0); }
     else { console.error(`unknown arg: ${v}`); process.exit(1); }
@@ -127,6 +129,23 @@ async function generate(args) {
   console.log(`[notebooklm-seo] wrote ${path.relative(ROOT, file)}`);
 }
 
+/** 検索語とページのずれの一覧 (NotebookLM を呼ばない)。リンクやページの追加でしか埋まらないずれを数える */
+function mismatch() {
+  const candidates = readJson(PATHS.candidates, {})?.candidates ?? [];
+  const queryData = latestQueryRows();
+  const pages = selectTargets(candidates, { limit: Number.MAX_SAFE_INTEGER, editableFileOf: (u) => (u.startsWith("/ranking/") ? editableFile(ROOT, u) : null) })
+    .map((t) => ({ url: t.url, copy: readCurrentCopy(fs.readFileSync(path.join(ROOT, t.file), "utf8")) }))
+    .filter((p) => p.copy)
+    .map((p) => ({ ...p, queries: pickQueries(queryData.rows, p.copy, Number.MAX_SAFE_INTEGER) }));
+  const rows = findQueryMismatches(pages, (key) => editableFile(ROOT, `/ranking/${key}`) !== null);
+  const day = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" });
+  const outDir = path.join(ROOT, ".local/notebooklm-seo", day);
+  fs.mkdirSync(outDir, { recursive: true });
+  const file = path.join(outDir, "query-mismatch.md");
+  fs.writeFileSync(file, [`# 検索語とページのずれ (GSC ${queryData.week}・サイト全体の検索語を語の一致で近似)`, "", "| ページ | ずれ | 表示回数 | もう一方の測り方のページ |", "|---|---|---|---|", ...rows.map((r) => `| ${r.url} | ${r.kind === "scope" ? "都道府県で検索・ページは県庁所在市" : "測り方が違う"} | ${r.impressions} | ${r.sibling ?? "-"} |`), ""].join("\n"));
+  console.log(`[notebooklm-seo] ずれ ${rows.length} 件 → ${path.relative(ROOT, file)}`);
+}
+
 function apply(file) {
   const data = JSON.parse(fs.readFileSync(path.resolve(file), "utf8"));
   let applied = 0;
@@ -145,4 +164,5 @@ function apply(file) {
 
 const args = parseArgs(process.argv);
 if (args.apply) apply(args.apply);
+else if (args.mismatch) mismatch();
 else await generate(args);

@@ -70,6 +70,8 @@ export function readCurrentCopy(source) {
 export const MEASURE_TERMS = Object.freeze(["年間購入数量", "購入数量", "消費支出額", "購入頻度", "購入金額", "支出金額", "消費量", "支出額", "実施率", "人口10万人当たり", "1人当たり"]);
 /** 対象範囲の語。今の文面 (title+description) にあるものは案でも残す (県庁所在市の値を都道府県の値と名乗らせない) */
 export const SCOPE_TERMS = Object.freeze(["県庁所在市", "二人以上世帯", "総世帯", "単身世帯", "市区町村", "政令指定都市"]);
+/** 今の文面に無ければ足してはいけない、理由・因果を約束する語 */
+export const PROMISE_TERMS = Object.freeze(["理由", "背景", "原因", "なぜ", "仕組み", "要因", "解説"]);
 /** 1 回の実行で同じ型の書き換えを許すページ数。これを超えた型はページに合わせた改善ではないとみなす */
 export const MAX_SAME_SKELETON = 2;
 
@@ -121,6 +123,31 @@ export function buildFacts(rows) {
     bottom: { name: bottom.areaName, value: Number(bottom.value), rank: Number(bottom.rank) },
     ratio,
   };
+}
+
+/**
+ * 検索語がページの持たない切り口を求めている組を返す (文面の言い換えでは埋められないずれ)。
+ * - scope: ページは県庁所在市の値なのに、検索語は「都道府県」「県」を指定している
+ * - measure: ページは支出額なのに、検索語は「消費量」を求めている (逆も)
+ * quantitySibling は measure のとき、もう一方の測り方のページ (key) があれば入る
+ * @param {{url:string, copy:object, queries:object[]}[]} pages
+ * @param {(key:string)=>boolean} hasMetric
+ */
+export function findQueryMismatches(pages, hasMetric) {
+  const out = [];
+  for (const { url, copy, queries } of pages) {
+    const text = `${copy.title} ${copy.seoTitle} ${copy.seoDescription}`;
+    const key = url.split("/").at(-1);
+    const sum = (re) => queries.filter((q) => re.test(q.query)).reduce((a, q) => a + q.impressions, 0);
+    const add = (kind, impressions, sibling = null) => { if (impressions > 0) out.push({ url, kind, impressions, sibling }); };
+    if (text.includes("県庁所在市")) add("scope", sum(/都道府県|県別/));
+    const other = text.includes("支出") ? { re: /消費量|購入量|購入数量/, from: "expenditure", to: "quantity" } : /消費量|購入数量/.test(text) ? { re: /支出|消費額|購入額|金額/, from: "quantity", to: "expenditure" } : null;
+    if (other) {
+      const sibling = key.replace(`-${other.from}`, `-${other.to}`);
+      add("measure", sum(other.re), sibling !== key && hasMetric(sibling) ? sibling : null);
+    }
+  }
+  return out.sort((a, b) => b.impressions - a.impressions || (a.url < b.url ? -1 : 1));
 }
 
 /** NotebookLM に送る質問文。返答の形 (JSON 1 個) と守る規則を文面で固定する。 */
@@ -218,6 +245,9 @@ export function validateProposal(proposal, copy, facts = null) {
   // 今の文面に無い測り方の語を足した案も捨てる (支出額のページを「消費量」で名乗らせない)
   const currentAll = `${copy.title} ${copy.seoTitle} ${copy.seoDescription}`;
   for (const t of termsIn(newAll, MEASURE_TERMS)) if (!currentAll.includes(t)) reasons.push(`測り方の語「${t}」を足した (このページの指標ではない)`);
+  // 根拠の無い約束: 今の文面に無い「理由・背景・解説」を足した案は捨てる (本文が答えていないことを検索結果で約束しない。
+  // 2026-11-29 のブログ試行で「温泉地でありながら0所となる背景」のような裏付けの無い文が数値の検査を通った)
+  for (const t of PROMISE_TERMS) if (newAll.includes(t) && !currentAll.includes(t)) reasons.push(`本文に無いかもしれない約束「${t}」を足した`);
   // 片方でも落ちたら案ごと捨てる (半分だけ当てると title と description の言い分がずれる)
   const ok = patches.length > 0 && reasons.length === 0;
   return { ok, reasons, patches: ok ? patches : [] };
