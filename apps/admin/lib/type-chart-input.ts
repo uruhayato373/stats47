@@ -119,7 +119,7 @@ export function rankingChartFromArticleData(
 }
 
 /** Any rows with a name and a value (a partial set of prefectures, items, income classes) → the bar's list of rows. */
-export function itemBarChartFromArticleData(parsed: unknown, opts: { metric?: ArticleMetric } = {}): ItemBarChart | { skip: string } {
+export function itemBarChartFromArticleData(parsed: unknown, opts: { metric?: ArticleMetric; manifest?: Record<string, unknown> } = {}): ItemBarChart | { skip: string } {
   const data = (Array.isArray(parsed) ? { data: parsed } : parsed) as Record<string, unknown>;
   const items = (Array.isArray(data?.data) ? data.data : []) as Row[];
   const rows = items.flatMap((it) => {
@@ -127,13 +127,23 @@ export function itemBarChartFromArticleData(parsed: unknown, opts: { metric?: Ar
     return name && typeof it.value === 'number' && Number.isFinite(it.value) ? [{ name, value: it.value }] : [];
   });
   if (rows.length < 2 || new Set(rows.map((row) => row.name)).size !== rows.length) return { skip: '名前と値の行が 2 つ以上そろわない' };
-  const named = splitTitle((text(data.title) || text(data.label) || opts.metric?.title || '').replace(/ランキング$/, ''));
+  // A bare array writes its label and unit on every row; the manifest records the year and unit of the figure.
+  const shared = (key: 'label' | 'unit') => {
+    const values = new Set((items as Record<string, unknown>[]).map((it) => text(it[key])));
+    return values.size === 1 ? [...values][0] : '';
+  };
+  const written = text(data.title) || text(data.label) || (Array.isArray(parsed) ? shared('label') : '') || opts.metric?.title || '';
+  const named = splitTitle(written.replace(/ランキング$/, ''));
   if (!named.title) return { skip: '図の名前がデータに無い' };
+  // The data's own year, then its subtitle, then the year the manifest records (a range such as 1993-2022 is not one year).
+  const manifestYear = /^(\d{4})(年度?)?$/.exec(String(opts.manifest?.year ?? ''));
+  const yearText = /^\d{4}$/.test(text(data.year)) ? `${text(data.year)}年`
+    : text(data.subtitle) || (manifestYear ? `${manifestYear[1]}${manifestYear[2] ?? '年'}` : '');
   return {
     title: named.title, note: named.condition || undefined, source: text(data.source) || metricSourceName(opts.metric),
-    yearLabel: yearLabelOf(/^\d{4}$/.test(text(data.year)) ? `${text(data.year)}年` : text(data.subtitle), opts.metric),
+    yearLabel: yearLabelOf(yearText, opts.metric),
     presentation: presentationOf(data, opts.metric), rows,
-    ...chartValueLabels(text(data.unit), rows.map((row) => row.value)),
+    ...chartValueLabels(text(data.unit) || shared('unit') || text(opts.manifest?.unit), rows.map((row) => row.value)),
   };
 }
 

@@ -26,6 +26,9 @@ const PREF_MIN_MENTIONS = 2;
 /** 「断定できない」がこの回数以上なら、理由を約束した題に本文が答えていない */
 const HEDGE_MIN = 3;
 
+/** 題が時系列の倍率 (「32年で約3.6倍」「1990年度から…倍」) を語る。県の間の比を持つ図とは照らせない */
+const RATIO_OVER_TIME_RE = /(?<!\d)\d{1,3}\s*年(?:間)?で|\d{4}年度?(?:から|比)/;
+
 /** 公開を止めず warning に留める規則 (理由は冒頭) */
 export const TITLE_PROMISE_WARNING_RULES = new Set(['ratio-wrong', 'why-unanswered']);
 
@@ -79,6 +82,7 @@ function lintRatio(title, prose, gt, findings) {
   if (!bodyRatios.some((b) => ratioMatches(n, b, approximate))) {
     findings.push({ rule: 'ratio-unbacked', text: `題の ${claimed[2]} 倍に当たる倍率が本文にありません:「${title}」` });
   }
+  if (RATIO_OVER_TIME_RE.test(title)) return;
   const tables = valueTables(gt);
   const prefs = prefsIn(title);
   const candidates = [];
