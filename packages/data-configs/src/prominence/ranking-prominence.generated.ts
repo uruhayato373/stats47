@@ -298,10 +298,10 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
       },
       {
         "rankingKey": "public-bath-count",
-        "title": "公衆浴場数",
-        "readerLabel": "公衆浴場数",
+        "title": "一般公衆浴場数",
+        "readerLabel": "一般公衆浴場数",
         "subtitle": "総数",
-        "hook": "公衆浴場数が最も多い県は？"
+        "hook": "一般公衆浴場数が最も多い県は？"
       },
       {
         "rankingKey": "number-of-commercial-employees-wholesale-retail",
