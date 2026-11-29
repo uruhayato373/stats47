@@ -1,0 +1,10 @@
+{
+  "kind": "ranking",
+  "rankingKey": "welfare-expenses-prefecture",
+  "source": "r2:app/ranking/welfare-expenses-prefecture/values.json",
+  "transform": "2022年度値を億円へ換算しall47 (svg-builder が上位5+下位5を抽出)",
+  "year": "2022",
+  "unit": "億円",
+  "chartType": "bar",
+  "dataFile": "welfare-expenses-ranking.json"
+}

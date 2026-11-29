@@ -1,0 +1,18 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "welfare-expenses-prefecture",
+      "role": "民生費"
+    },
+    {
+      "rankingKey": "public-works-expenses-prefecture",
+      "role": "土木費"
+    }
+  ],
+  "formula": "各年について47都道府県の決算額を合計し兆円へ換算",
+  "year": "1990-2022",
+  "chartType": "line",
+  "dataFile": "welfare-civil-edu-trend.json",
+  "unit": "兆円"
+}
