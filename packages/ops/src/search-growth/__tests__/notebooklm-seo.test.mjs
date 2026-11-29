@@ -115,22 +115,16 @@ test("pickQueries: 指標名の中心の語を含む検索語を表示回数順�
   assert.ok(q.includes("牛肉消費量 都道府県") && q.includes("奈良県 10234g") && q.includes("年間購入数量"));
 });
 
-test("validateProposal: 確認済みの事実 (値・県名・倍率・年) は書いてよい", () => {
-  const v = validateProposal({ seoTitle: "牛肉の年間購入数量ランキング｜県庁所在市1位は奈良県", seoDescription: beefDesc }, BEEF, BEEF_FACTS);
-  assert.deepEqual(v.reasons, []);
-  assert.equal(v.ok, true);
-});
-
-test("validateProposal: 事実に無い値・倍率は事実を渡しても捨てる", () => {
-  const v = validateProposal({ seoTitle: "牛肉の年間購入数量ランキング｜県庁所在市1位は奈良県", seoDescription: beefDesc.replace("3.4倍", "4.1倍") }, BEEF, BEEF_FACTS);
+test("validateProposal: 本番のデータの値・年・県名を手で書いた案は捨てる (手書きの事実は古くなる)", () => {
+  const v = validateProposal({ seoTitle: "牛肉の年間購入数量ランキング｜県庁所在市1位は奈良県", seoDescription: beefDesc }, BEEF);
   assert.equal(v.ok, false);
-  assert.ok(v.reasons.some((r) => r.includes("4.1")));
+  assert.ok(v.reasons.some((r) => r.includes("県名 奈良")) && v.reasons.some((r) => r.includes("2024")), String(v.reasons));
 });
 
 test("validateProposal: 測り方の語・対象範囲の語を落とした案は捨てる (年間購入数量 → 消費量 / 県庁所在市を外す)", () => {
-  const drift = validateProposal({ seoTitle: "【家計調査】牛肉消費量の県庁所在市ランキング｜二人以上世帯", seoDescription: beefDesc }, BEEF, BEEF_FACTS);
+  const drift = validateProposal({ seoTitle: "【家計調査】牛肉消費量の県庁所在市ランキング｜二人以上世帯", seoDescription: beefDesc }, BEEF);
   assert.ok(drift.reasons.some((r) => r.includes("年間購入数量")), String(drift.reasons));
-  const scope = validateProposal({ seoTitle: "牛肉の年間購入数量 都道府県ランキング｜1位は奈良県", seoDescription: beefDesc.replace("県庁所在市（二人以上世帯）", "都道府県") }, BEEF, BEEF_FACTS);
+  const scope = validateProposal({ seoTitle: "牛肉の年間購入数量 都道府県ランキング｜1位は奈良県", seoDescription: beefDesc.replace("県庁所在市（二人以上世帯）", "都道府県") }, BEEF);
   assert.ok(scope.reasons.some((r) => r.includes("県庁所在市")), String(scope.reasons));
   assert.equal(scope.ok, false);
 });

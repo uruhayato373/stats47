@@ -42,7 +42,7 @@ export const baconConsumptionExpenditure: MetricConfig = {
   "calculation": {
     "isCalculated": false,
   },
-  "seoTitle": "ベーコン消費支出額ランキング 1位は山形県｜県庁所在市の二人以上世帯",
-  "seoDescription": "ベーコンの支出額1位の地域はどこ？2025年家計調査（二人以上世帯）における県庁所在市のベーコン消費支出額ランキング。1位の山形県（3,208円）など各都市の値を比較できます。",
+  "seoTitle": "ベーコン消費支出額ランキング｜県庁所在市の二人以上世帯",
+  "seoDescription": "家計調査の二人以上世帯について、県庁所在市のベーコン消費支出額を比較。各都市の値、対象年、出典と集計上の注意を確認できます。",
   "isActive": true,
 };
