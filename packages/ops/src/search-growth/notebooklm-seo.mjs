@@ -174,7 +174,7 @@ export function buildQuestion(target, copy, { queries = [], facts = null } = {})
     `- seoTitle は ${LIMITS.seoTitle.min}〜${LIMITS.seoTitle.max} 字、seoDescription は ${LIMITS.seoDescription.min}〜${LIMITS.seoDescription.max} 字。`,
     `- 指標名「${copy.title}」を表す語を seoTitle に残す。測り方の語 (${termsIn(copy.seoTitle, MEASURE_TERMS).join("・") || "なし"}) を別の語に言い換えない。`,
     `- 対象範囲の語 (${termsIn(`${copy.seoTitle} ${copy.seoDescription}`, SCOPE_TERMS).join("・") || "なし"}) は残す。県庁所在市の値を都道府県全体の値のように書かない。`,
-    "- 数値・年・地名は、今の文面か上の確認済みの事実にあるものだけを使う。",
+    "- 数値・年・順位・地名は今の文面にあるものだけを使う。上の確認済みの事実は理解のための参考で、文面には書かない (年と値は自動で最新に差し込まれる)。",
     "- 推測の表現や誇張 (「〜のはず」「衝撃」など) を使わない。",
     "- 同じサイトの似たページにも同時に案を出している。年を頭に付ける・語順を入れ替えるだけの、どのページにも当てはまる言い換えは不合格になる。このページの検索語に合わせた変更だけを出す。",
     "- 検索語とのずれが無く直す理由が無いなら、seoTitle と seoDescription を今の文面のまま返す。",
@@ -198,25 +198,21 @@ export function parseAnswer(answer) {
 }
 
 const numbersIn = (text) => new Set((String(text).normalize("NFKC").replace(/(\d),(?=\d{3})/g, "$1").match(/\d+(?:\.\d+)?/g) ?? []).map((n) => String(Number(n))));
-/** 事実の値として書いてよい数値の表記 (丸め 0〜2 桁・年・倍率) */
-function factNumbers(facts) {
-  if (!facts) return "";
-  const vals = [facts.top.value, facts.bottom.value].flatMap((v) => [v, Math.round(v), Math.round(v * 10) / 10, Math.round(v * 100) / 100]);
-  return `${vals.join(" ")} ${facts.top.rank} ${facts.bottom.rank} ${facts.ratio ?? ""} ${facts.year}`;
-}
 const prefsIn = (text) => new Set(PREF_SHORT.filter((p) => String(text).includes(p)));
 
 /**
  * 案を検査し、通った項目を patch にして返す。
  * @returns {{ok:boolean, reasons:string[], patches:{property:string,oldText:string,newText:string}[]}}
  */
-export function validateProposal(proposal, copy, facts = null) {
+export function validateProposal(proposal, copy) {
   const reasons = [];
   const patches = [];
   if (!proposal) return { ok: false, reasons: ["返答から JSON を読めない"], patches };
   const known = `${copy.title} ${copy.seoTitle} ${copy.seoDescription}`;
-  const knownNumbers = numbersIn(`${known} ${PREFECTURE_COUNT} ${factNumbers(facts)}`); // 「47都道府県」はサイト共通の事実
-  const knownPrefs = prefsIn(`${known} ${facts ? `${facts.top.name} ${facts.bottom.name}` : ""}`);
+  // 本番のデータの年・値・県名 (facts) は文面に手で書かせない。外せば最新年の観測値から自動で作られ、手で書くと古くなる
+  // (metric-config 検査 seo-hand-written-fact。2026-11-30 に「1位は○○県」の案を当てて develop の検査が落ちた)
+  const knownNumbers = numbersIn(`${known} ${PREFECTURE_COUNT}`); // 「47都道府県」はサイト共通の事実
+  const knownPrefs = prefsIn(known);
   for (const field of COPY_FIELDS) {
     const text = proposal[field];
     if (typeof text !== "string") { reasons.push(`${field}: 文字列でない`); continue; }

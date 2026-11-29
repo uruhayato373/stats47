@@ -114,7 +114,7 @@ async function generate(args) {
     if (res.status === "auth-required") { stopped = "NotebookLM の認証切れ。`~/bin/notebooklm login` を実行して再度回す"; results.push({ ...t, status: "not-asked" }); continue; }
     if (res.status === "error") { results.push({ ...t, status: "error", error: res.error }); continue; }
     const proposal = parseAnswer(res.answer);
-    const v = validateProposal(proposal, copy, facts);
+    const v = validateProposal(proposal, copy);
     results.push({ ...t, status: v.ok ? "passed" : "rejected", current: copy, queries, facts, proposal, reason: proposal?.reason ?? null, reasons: v.reasons, patches: v.patches });
   }
   results = rejectTemplateDuplicates(results);
