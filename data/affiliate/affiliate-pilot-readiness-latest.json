@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-24T00:39:41.709Z",
+  "generatedAt": "2026-11-29T21:12:54.455Z",
   "plan": {
     "experimentId": "ranking-labor-lane-pilot-2026w39",
     "kind": "creative",
@@ -57,18 +57,12 @@
   "readiness": {
     "status": "blocked",
     "reasons": [
-      "a8-cross-check-shortfall",
-      "a8-results-month-missing",
-      "eligible-candidate-missing",
       "baselineClicks-invalid"
     ]
   },
   "verdict": {
     "status": "pending",
     "reasons": [
-      "a8-cross-check-shortfall",
-      "a8-results-month-missing",
-      "eligible-candidate-missing",
       "baselineClicks-invalid"
     ],
     "comparison": null,
@@ -77,9 +71,6 @@
   "recommendedAction": {
     "id": "resolve-pilot-start-gates",
     "reasons": [
-      "a8-cross-check-shortfall",
-      "a8-results-month-missing",
-      "eligible-candidate-missing",
       "baselineClicks-invalid"
     ]
   }
