@@ -34,6 +34,7 @@ updated: 2026-11-01
 - **ブログの試行 (2026-11-29、10 件・一時スクリプト)**: 機械の検査は 9 件通ったが、目視で採れるのは `middle-school-height-east-west-puzzle`・`manufacturing-aichi-dominance`・`welfare-expenses-squeeze` の 3 件。本体へ組み込むなら、本文に無い因果・約束の文を止める検査と、記事に当てる経路 (R2・`publish-blog.yml`) が要る。
 - **注意**: 作業フォルダの `data/search-growth/candidates.json` が develop より古いと古い順で選ぶ。土曜の前に作業フォルダを develop に合わせる。
 - **完了条件**: ③ の比較結果と判断が `data/improvement/gsc-improvement/improvement-log.md` に記録される。
+- **NotebookLM の AI 解説 (2026-11-29)**: 手元の経路を足し 3 件試行。機械監査は通るが 3 件中 2 件に地方内の順位・県数の誤り。公開に使うには、地方内の順位と件数を観測値から照合する検査か意味レビューが要る。
 
 ### [AFFILIATE-MEASUREMENT-GATE-A8-01] アフィリエイト計測ゲートが A8 の当月成果の欠けと突合不足で止まっている (#1207)
 
@@ -1799,6 +1800,7 @@ updated: 2026-11-01
 - **2026-11-29 観測 (改稿 5 本の critic)**: ① `data/metrics/public-bath-count.ts` と `public-bath-count-per-100k.ts` の題は「公衆浴場数」だが、critic は中身が一般公衆浴場 (銭湯など) だけだと指摘した (47 県合計 2,847 が厚労省の一般公衆浴場と一致)。元統計の定義を確かめ、ランキングページの表示名を直す。② 公開中の `welfare-civil-edu-trend.svg` が中身の無い折れ線。生成か公開のどの段で空になったかを調べ、空の SVG を公開前に止める。③ quality-gate の VALUE_MISMATCH が「約18.7%の埼玉県、約17.4%の大阪府」で次の県の値を前の県に結び付ける誤検知。④ `child-height-regional-gap` と `middle-school-height-east-west-puzzle` が同じ中2男子の身長を扱う重複記事。⑤ 5 本の改稿ドラフトは worktree `bold-faraday-b84d25` の `contents/blog/` にあり未公開。公開は `publish-blog.yml` に元の published_at を渡す (渡さないと公開日が当日になる)。
 - **2026-11-29 観測 (改稿の修正担当)**: ⑥ `manufacturing-aichi-dominance` の旧形式の図 11 枚は `generate-article-charts --validate` でエラーになるが quality-gate は通る。⑦ 47 県がそろわない 10 件のデータで図を作り直すと、題・単位・年の無いカードが警告なしで出る。⑧ quality-gate の `ratio-wrong` が「民生費の32年で約3.6倍」を図の別の比と比べて誤検知する。⑨ ①の指標名は厚労省 令和5年度衛生行政報告例の概況の一般公衆浴場の値と 47 県合計が一致することを確認済み。
 - **2026-11-29 観測 (再審査)**: ⑩ `quality-gate.mjs <slug>` の形では下書きの PASS の `review.md` が認識されず、`contents/blog/<slug>` を渡すと認識される (同じ下書きで blocker の数が変わる)。①指標名 (一般公衆浴場)・④重複記事・③誤検知は上記と同じ。②公開中の民生費の推移図は空のままなので、改稿の公開で差し替える。
+- **2026-11-29 対応と残り**: 検査の穴 ②③⑥⑦⑧⑩ はコードを直した (⑥は公開中に 123 記事・230 枚あるため warning)。①の指標名は「一般公衆浴場数」へ直した。残り: ⑪ 旧形式の図 230 枚を型で描き直し、warning を blocker に上げる。⑫ `quality-gate.content-followup.test.mjs` と新しい検査を `blog-quality-standards.md` の対応表と CI のテスト一覧へ登録する。⑬ 公開版の `welfare-civil-edu-trend` は空のままで、改稿 (#1310) の公開で差し替える。⑭ `annual-clear-days` は最新の 2020 年が 11 県分だけで順位と倍率を出している。
 
 ### [CI-TOOLING-FOLLOWUP-02] CI と検査の道具に残る穴 (第 3 波の実行で見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:sweep] [起票:2026-11-14] [待ち:承認]

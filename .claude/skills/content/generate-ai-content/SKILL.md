@@ -58,6 +58,8 @@ R2 読み取り env（認証不要）: `NODE_OPTIONS='--conditions react-server'
 ## クイックスタート
 
 > **日次正典**: `.github/workflows/ai-content-gemini-daily.yml` (07:15 JST、既定3件)。無料枠の実生成確認後に有効化する。
+
+> **NotebookLM 執筆 (手元・Claude 不使用)**: `bash .claude/scripts/ai-content/run-notebooklm.sh <key,key>` (出力は `.local/notebooklm-seo/ai-content/`、公開しない)。機械監査は地方内の順位や県数の誤りを通すので、意味レビューを経ずに公開しない (2026-11-29 の 3 件中 2 件に事実の誤り)。
 > 件数は `data/ai-content/history.csv` で 7 run 以上を観測した後だけ見直す。
 
 ### 無料枠キーの復旧と公開前確認
