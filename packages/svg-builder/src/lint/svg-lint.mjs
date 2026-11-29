@@ -90,7 +90,12 @@ export function lintSvgContent(content, filename) {
   // 枠だけで描画要素が 1 つも無い SVG、線も点も無い折れ線の型の画像は、読者には空白になる
   // (2026-11-29: welfare-civil-edu-trend が中身の無いまま公開されていた)
   if (/<svg\b/.test(body)) {
-    const drawn = body.replace(/<!--[\s\S]*?-->/g, '').replace(/<(style|defs)\b[\s\S]*?<\/\1>/g, '');
+    // 取り除いた後につながって再び現れる断片も残さないよう、変わらなくなるまで繰り返す。閉じていないものは末尾まで落とす
+    let drawn = body;
+    for (let prev = null; prev !== drawn; ) {
+      prev = drawn;
+      drawn = drawn.replace(/<!--[\s\S]*?(?:-->|$)/g, '').replace(/<(style|defs)\b[\s\S]*?(?:<\/\1>|$)/g, '');
+    }
     if (!/<(?:text|path|rect|circle|ellipse|line|polyline|polygon|image|use)\b/.test(drawn))
       errors.push('描画要素が 1 つも無い (中身の無い図)');
     else if (imageTemplateOf(c) === 'line' && !/<(?:polyline|circle)\b/.test(drawn))
