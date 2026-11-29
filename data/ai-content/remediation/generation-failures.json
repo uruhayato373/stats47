@@ -132,6 +132,12 @@
       "lastReason": "gemini-daily",
       "lastFailedAt": "2026-11-22",
       "firstFailedAt": "2026-11-20"
+    },
+    "gasoline-consumption-quantity": {
+      "failCount": 1,
+      "lastReason": "gemini-daily",
+      "lastFailedAt": "2026-11-29",
+      "firstFailedAt": "2026-11-29"
     }
   }
 }

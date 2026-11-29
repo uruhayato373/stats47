@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-11-28T03:56:52.955Z
+- 生成: 2026-11-29T03:04:21.888Z
 - GSC snapshot: 2026-W47 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 727 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 2624 件)
 
-- ✅ done: 1364 件 (52.0% / impressions 計 135624)
-- ⏳ needs-regen: 1260 件 (impressions 計 92080)
-  - 内訳: stale-year 804 / missing 455 / incomplete 1
+- ✅ done: 1367 件 (52.1% / impressions 計 137990)
+- ⏳ needs-regen: 1257 件 (impressions 計 89714)
+  - 内訳: stale-year 801 / missing 455 / incomplete 1
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 🚧 quarantine — critic 常習不合格で自動生成を停止中 (11 件)
@@ -33,13 +33,16 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **9.7 件/日** (2026-07-30 からの平均)
-- 残り 1260 件 → **完了見込み 約 131 日**
+- 消化ペース: **9.6 件/日** (2026-07-30 からの平均)
+- 残り 1257 件 → **完了見込み 約 131 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
+| Sat, 28 Nov 2026 03:59:07 GMT | cup-noodles-consumption-expenditure | 867 |
+| Sat, 28 Nov 2026 03:59:06 GMT | young-population-ratio | 801 |
+| Sat, 28 Nov 2026 03:59:06 GMT | table-salt-consumption-quantity | 698 |
 | Fri, 27 Nov 2026 04:18:27 GMT | fishery-species-catch-sardine | 536 |
 | Fri, 27 Nov 2026 04:18:26 GMT | general-hospital-count | 749 |
 | Fri, 27 Nov 2026 04:18:26 GMT | pork-consumption-quantity | 691 |
@@ -52,9 +55,6 @@
 | Mon, 23 Nov 2026 02:48:49 GMT | specific-health-checkup-participation-rate | 1102 |
 | Mon, 23 Nov 2026 02:23:44 GMT | traffic-accident-count | 39 |
 | Mon, 23 Nov 2026 02:23:44 GMT | smartphone-usage-students | 2 |
-| Mon, 23 Nov 2026 02:23:44 GMT | public-health-nurse-count-per-100k | 0 |
-| Mon, 23 Nov 2026 02:23:44 GMT | special-support-school-expenses-prefecture | 0 |
-| Mon, 23 Nov 2026 02:23:44 GMT | usage-fees-prefecture | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
@@ -69,10 +69,7 @@
 | 1432 | icecream-consumption-expenditure | stale-year | 🟠手動是正候補 | - |
 | 1349 | rice-consumption-quantity | stale-year | 🟠手動是正候補 | - |
 | 953 | food-manufacturing-establishments | missing | 🟠手動是正候補 | - |
-| 867 | cup-noodles-consumption-expenditure | stale-year | 🟠手動是正候補 | - |
-| 801 | young-population-ratio | stale-year | 🟠手動是正候補 | - |
 | 716 | convenience-store-count-commercial | stale-year | 🟠手動是正候補 | - |
-| 698 | table-salt-consumption-quantity | stale-year | 🟠手動是正候補 | - |
 | 689 | gasoline-consumption-quantity | stale-year | 🟠手動是正候補 | - |
 | 672 | foreign-worker-count | missing | 🟠手動是正候補 | - |
 | 649 | beef-consumption-quantity | stale-year | 🟠手動是正候補 | - |
@@ -80,6 +77,9 @@
 | 608 | sugar-consumption-quantity | stale-year | 🟠手動是正候補 | - |
 | 598 | miso-consumption-quantity | stale-year | 🟠手動是正候補 | - |
 | 592 | tuna-consumption-quantity | stale-year | 🟠手動是正候補 | - |
+| 583 | forestry-mushroom-output-value | missing | 🟠手動是正候補 | - |
+| 578 | regional-co2-emissions-estimate | missing | 🟠手動是正候補 | - |
+| 572 | tissue-paper-consumption-expenditure | stale-year | 🟠手動是正候補 | - |
 
 > 日次は **Gemini API** が author 生成 → 決定的監査 → 別リクエストの Gemini critic を通し、
 > 既定 3件を outbox 経由で R2 へ公開する。個別の独自考察改善はローカルの headless author+critic、
