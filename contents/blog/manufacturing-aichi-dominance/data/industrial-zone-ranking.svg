@@ -1,76 +1,10 @@
-<!-- data-source: industrial-zone-ranking.json | generated: 2026-10-23T05:56:37.691Z -->
-<svg width="960" height="360" viewBox="0 0 960 360" xmlns="http://www.w3.org/2000/svg" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" role="img" aria-label="工業地帯・地域別 製造品出荷額等">
-  <style>
-    .svg-bg{fill:#ffffff}
-    .svg-plot{fill:#f9fafb}
-    .svg-plot-border{stroke:#d1d5db}
-    .svg-title{fill:#1f2937}
-    .svg-axis{fill:#374151}
-    .svg-tick{fill:#6b7280}
-    .svg-grid{stroke:#e5e7eb}
-    @media (prefers-color-scheme:dark){
-    .svg-bg{fill:#0f172a}
-    .svg-plot{fill:#1e293b}
-    .svg-plot-border{stroke:#334155}
-    .svg-title{fill:#e2e8f0}
-    .svg-axis{fill:#cbd5e1}
-    .svg-tick{fill:#94a3b8}
-    .svg-grid{stroke:#334155}
-    }
-  </style>
-  <rect width="960" height="360" class="svg-bg"/>
-  <text x="480" y="40" text-anchor="middle" font-size="18" font-weight="bold" class="svg-title">工業地帯・地域別 製造品出荷額等　<tspan font-size="14" font-weight="normal" class="svg-tick">2023年・構成都府県の合計</tspan></text>
-  <rect x="30" y="80" width="432" height="40" rx="8" fill="#dc2626"/>
-  <text x="246" y="106" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">出荷額が多い地帯・地域</text>
-  <rect x="30" y="124" width="432" height="44" rx="6" fill="#fef2f2"/>
-  <circle cx="60" cy="146" r="14" fill="#dc2626"/>
-  <text x="60" y="150.3" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">1</text>
-  <text x="84" y="150.7" font-size="13" font-weight="bold" fill="#1f2937">中京工業地帯</text>
-  <text x="229.68" y="150.3" text-anchor="end" font-size="12" font-weight="700" fill="#dc2626">77.1 兆円</text>
-  <rect x="241.68" y="139" width="200" height="14" rx="4" fill="#ef4444" opacity="0.8"/>
-  <rect x="30" y="168" width="432" height="44" rx="6" fill="#ffffff"/>
-  <circle cx="60" cy="190" r="14" fill="#dc2626"/>
-  <text x="60" y="194.3" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">2</text>
-  <text x="84" y="194.7" font-size="13" font-weight="bold" fill="#1f2937">京浜工業地帯</text>
-  <text x="229.68" y="194.3" text-anchor="end" font-size="12" font-weight="700" fill="#dc2626">57.7 兆円</text>
-  <rect x="241.68" y="183" width="149.676" height="14" rx="4" fill="#ef4444" opacity="0.8"/>
-  <rect x="30" y="212" width="432" height="44" rx="6" fill="#fef2f2"/>
-  <circle cx="60" cy="234" r="14" fill="#dc2626"/>
-  <text x="60" y="238.3" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">3</text>
-  <text x="84" y="238.7" font-size="13" font-weight="bold" fill="#1f2937">阪神工業地帯</text>
-  <text x="229.68" y="238.3" text-anchor="end" font-size="12" font-weight="700" fill="#dc2626">40.7 兆円</text>
-  <rect x="241.68" y="227" width="105.577" height="14" rx="4" fill="#ef4444" opacity="0.8"/>
-  <rect x="30" y="256" width="432" height="44" rx="6" fill="#ffffff"/>
-  <circle cx="60" cy="278" r="14" fill="#dc2626"/>
-  <text x="60" y="282.3" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">4</text>
-  <text x="84" y="282.7" font-size="13" font-weight="bold" fill="#1f2937">瀬戸内工業地域</text>
-  <text x="229.68" y="282.3" text-anchor="end" font-size="9" font-weight="700" fill="#dc2626">37.5 兆円</text>
-  <rect x="241.68" y="271" width="97.276" height="14" rx="4" fill="#ef4444" opacity="0.8"/>
-  <rect x="498" y="80" width="432" height="40" rx="8" fill="#1565c0"/>
-  <text x="714" y="106" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">出荷額が少ない地帯・地域</text>
-  <rect x="498" y="124" width="432" height="44" rx="6" fill="#eff6ff"/>
-  <circle cx="528" cy="146" r="14" fill="#1565c0"/>
-  <text x="528" y="150.3" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">6</text>
-  <text x="552" y="150.7" font-size="13" font-weight="bold" fill="#1f2937">東海工業地域</text>
-  <text x="697.6800000000001" y="150.3" text-anchor="end" font-size="12" font-weight="700" fill="#1565c0">19.8 兆円</text>
-  <rect x="709.6800000000001" y="139" width="51.362" height="14" rx="4" fill="#42a5f5" opacity="0.8"/>
-  <rect x="498" y="168" width="432" height="44" rx="6" fill="#ffffff"/>
-  <circle cx="528" cy="190" r="14" fill="#1565c0"/>
-  <text x="528" y="194.3" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">7</text>
-  <text x="552" y="194.7" font-size="13" font-weight="bold" fill="#1f2937">近畿内陸工業地域</text>
-  <text x="697.6800000000001" y="194.3" text-anchor="end" font-size="9" font-weight="700" fill="#1565c0">17.7 兆円</text>
-  <rect x="709.6800000000001" y="183" width="45.914" height="14" rx="4" fill="#42a5f5" opacity="0.8"/>
-  <rect x="498" y="212" width="432" height="44" rx="6" fill="#eff6ff"/>
-  <circle cx="528" cy="234" r="14" fill="#1565c0"/>
-  <text x="528" y="238.3" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">8</text>
-  <text x="552" y="238.7" font-size="13" font-weight="bold" fill="#1f2937">北陸工業地域</text>
-  <text x="697.6800000000001" y="238.3" text-anchor="end" font-size="12" font-weight="700" fill="#1565c0">15.5 兆円</text>
-  <rect x="709.6800000000001" y="227" width="40.208" height="14" rx="4" fill="#42a5f5" opacity="0.8"/>
-  <rect x="498" y="256" width="432" height="44" rx="6" fill="#ffffff"/>
-  <circle cx="528" cy="278" r="14" fill="#1565c0"/>
-  <text x="528" y="282.3" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">9</text>
-  <text x="552" y="282.7" font-size="13" font-weight="bold" fill="#1f2937">北九州工業地域</text>
-  <text x="697.6800000000001" y="282.3" text-anchor="end" font-size="9" font-weight="700" fill="#1565c0">11.6 兆円</text>
-  <rect x="709.6800000000001" y="271" width="30.091" height="14" rx="4" fill="#42a5f5" opacity="0.8"/>
-  <text x="930" y="338" text-anchor="end" font-size="11" class="svg-tick">出典: e-Stat 製造品出荷額等を都府県合計で集計</text>
-</svg>
+<!-- data-source: industrial-zone-ranking.json | generated: 2026-11-29T06:34:30.615Z -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="工業地帯・地域別 製造品出荷額等" data-theme="light" data-image-template="bar" data-items="true" data-domain-min="0" data-domain-max="77.1">
+    <rect width="1080" height="1350" fill="#F8FAFC"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
+      <text x="64" y="120" font-size="61" font-weight="700">工業地帯・地域別 製造品出荷額等</text>
+      <text x="64" y="184" font-size="32" fill="#475569">2023年 · 単位：兆円</text>
+      
+      <g data-value="77.1"><rect x="64" y="234" width="952" height="108.22222222222223" rx="14" fill="#e7eef5"/><text x="92" y="298.22222222222223" font-size="36" font-weight="700" fill="#18283C">中京工業地帯</text><text x="988" y="298.22222222222223" text-anchor="end" font-size="40" font-weight="700" fill="#0f579f">77.1<tspan font-size="30" dx="4">兆円</tspan></text><rect data-bar-track="true" x="92" y="314.22222222222223" width="896" height="10" rx="5" fill="#cfddec"/><rect data-bar-value="true" x="92" y="314.22222222222223" width="896" height="10" rx="5" fill="#0f579f"/></g><g data-value="57.7"><text x="92" y="412.44444444444446" font-size="36" font-weight="700" fill="#18283C">京浜工業地帯</text><text x="988" y="412.44444444444446" text-anchor="end" font-size="40" font-weight="700" fill="#0f579f">57.7<tspan font-size="30" dx="4">兆円</tspan></text><rect data-bar-track="true" x="92" y="428.44444444444446" width="896" height="10" rx="5" fill="#cfddec"/><rect data-bar-value="true" x="92" y="428.44444444444446" width="670.5473411154346" height="10" rx="5" fill="#0f579f"/></g><g data-value="40.7"><rect x="64" y="462.44444444444446" width="952" height="108.22222222222223" rx="14" fill="#e7eef5"/><text x="92" y="526.6666666666667" font-size="36" font-weight="700" fill="#18283C">阪神工業地帯</text><text x="988" y="526.6666666666667" text-anchor="end" font-size="40" font-weight="700" fill="#0f579f">40.7<tspan font-size="30" dx="4">兆円</tspan></text><rect data-bar-track="true" x="92" y="542.6666666666667" width="896" height="10" rx="5" fill="#cfddec"/><rect data-bar-value="true" x="92" y="542.6666666666667" width="472.9857328145267" height="10" rx="5" fill="#0f579f"/></g><g data-value="37.5"><text x="92" y="640.8888888888889" font-size="36" font-weight="700" fill="#18283C">瀬戸内工業地域</text><text x="988" y="640.8888888888889" text-anchor="end" font-size="40" font-weight="700" fill="#0f579f">37.5<tspan font-size="30" dx="4">兆円</tspan></text><rect data-bar-track="true" x="92" y="656.8888888888889" width="896" height="10" rx="5" fill="#cfddec"/><rect data-bar-value="true" x="92" y="656.8888888888889" width="435.79766536964985" height="10" rx="5" fill="#0f579f"/></g><g data-value="35"><rect x="64" y="690.8888888888889" width="952" height="108.22222222222223" rx="14" fill="#e7eef5"/><text x="92" y="755.1111111111111" font-size="36" font-weight="700" fill="#18283C">北関東工業地域</text><text x="988" y="755.1111111111111" text-anchor="end" font-size="40" font-weight="700" fill="#0f579f">35.0<tspan font-size="30" dx="4">兆円</tspan></text><rect data-bar-track="true" x="92" y="771.1111111111111" width="896" height="10" rx="5" fill="#cfddec"/><rect data-bar-value="true" x="92" y="771.1111111111111" width="406.74448767833985" height="10" rx="5" fill="#0f579f"/></g><g data-value="19.8"><text x="92" y="869.3333333333333" font-size="36" font-weight="700" fill="#18283C">東海工業地域</text><text x="988" y="869.3333333333333" text-anchor="end" font-size="40" font-weight="700" fill="#0f579f">19.8<tspan font-size="30" dx="4">兆円</tspan></text><rect data-bar-track="true" x="92" y="885.3333333333333" width="896" height="10" rx="5" fill="#cfddec"/><rect data-bar-value="true" x="92" y="885.3333333333333" width="230.10116731517508" height="10" rx="5" fill="#0f579f"/></g><g data-value="17.7"><rect x="64" y="919.3333333333334" width="952" height="108.22222222222223" rx="14" fill="#e7eef5"/><text x="92" y="983.5555555555557" font-size="36" font-weight="700" fill="#18283C">近畿内陸工業地域</text><text x="988" y="983.5555555555557" text-anchor="end" font-size="40" font-weight="700" fill="#0f579f">17.7<tspan font-size="30" dx="4">兆円</tspan></text><rect data-bar-track="true" x="92" y="999.5555555555557" width="896" height="10" rx="5" fill="#cfddec"/><rect data-bar-value="true" x="92" y="999.5555555555557" width="205.69649805447472" height="10" rx="5" fill="#0f579f"/></g><g data-value="15.5"><text x="92" y="1097.7777777777778" font-size="36" font-weight="700" fill="#18283C">北陸工業地域</text><text x="988" y="1097.7777777777778" text-anchor="end" font-size="40" font-weight="700" fill="#0f579f">15.5<tspan font-size="30" dx="4">兆円</tspan></text><rect data-bar-track="true" x="92" y="1113.7777777777778" width="896" height="10" rx="5" fill="#cfddec"/><rect data-bar-value="true" x="92" y="1113.7777777777778" width="180.12970168612196" height="10" rx="5" fill="#0f579f"/></g><g data-value="11.6"><rect x="64" y="1147.7777777777778" width="952" height="108.22222222222223" rx="14" fill="#e7eef5"/><text x="92" y="1212" font-size="36" font-weight="700" fill="#18283C">北九州工業地域</text><text x="988" y="1212" text-anchor="end" font-size="40" font-weight="700" fill="#0f579f">11.6<tspan font-size="30" dx="4">兆円</tspan></text><rect data-bar-track="true" x="92" y="1228" width="896" height="10" rx="5" fill="#cfddec"/><rect data-bar-value="true" x="92" y="1228" width="134.80674448767834" height="10" rx="5" fill="#0f579f"/></g>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：e-Stat 製造品出荷額等を都府県合計で集計</text>
+    </g></svg>

@@ -1,96 +1,10 @@
-<!-- data-source: manufacturing-trend.json | generated: 2026-10-23T05:56:37.699Z -->
-<svg width="680" height="420" viewBox="0 0 680 420" xmlns="http://www.w3.org/2000/svg" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" role="img" aria-label="製造品出荷額等の推移">
-  <title>製造品出荷額等の推移</title>
-  <desc>1990〜2023年・全国（47都道府県の合計）</desc>
-  <style>
-    .svg-bg{fill:#ffffff}
-    .svg-plot{fill:#f9fafb}
-    .svg-plot-border{stroke:#d1d5db}
-    .svg-title{fill:#1f2937}
-    .svg-axis{fill:#374151}
-    .svg-tick{fill:#6b7280}
-    .svg-grid{stroke:#e5e7eb}
-    @media (prefers-color-scheme:dark){
-    .svg-bg{fill:#0f172a}
-    .svg-plot{fill:#1e293b}
-    .svg-plot-border{stroke:#334155}
-    .svg-title{fill:#e2e8f0}
-    .svg-axis{fill:#cbd5e1}
-    .svg-tick{fill:#94a3b8}
-    .svg-grid{stroke:#334155}
-    }
-  </style>
-  <rect width="680" height="420" class="svg-bg"/>
-  <text x="340" y="22" text-anchor="middle" font-size="12.5" font-weight="bold" class="svg-title">製造品出荷額等の推移</text>
-  <text x="340" y="37" text-anchor="middle" font-size="9" class="svg-tick">1990〜2023年・全国（47都道府県の合計）</text>
-  <text x="55.0" y="52.0" font-size="8.5" class="svg-tick">(兆円)</text>
-  <!-- プロットエリア -->
-  <rect x="55.0" y="58.0" width="611.0" height="302.0" class="svg-plot svg-plot-border" stroke-width="1"/>
-  <!-- Y グリッド -->
-  <line x1="55.0" y1="318.8" x2="666.0" y2="318.8" class="svg-grid" stroke-width="1"/>
-  <text x="50.0" y="322.3" text-anchor="end" font-size="8.5" class="svg-tick">280</text>
-  <line x1="55.0" y1="262.8" x2="666.0" y2="262.8" class="svg-grid" stroke-width="1"/>
-  <text x="50.0" y="266.3" text-anchor="end" font-size="8.5" class="svg-tick">300</text>
-  <line x1="55.0" y1="206.9" x2="666.0" y2="206.9" class="svg-grid" stroke-width="1"/>
-  <text x="50.0" y="210.4" text-anchor="end" font-size="8.5" class="svg-tick">320</text>
-  <line x1="55.0" y1="151.0" x2="666.0" y2="151.0" class="svg-grid" stroke-width="1"/>
-  <text x="50.0" y="154.5" text-anchor="end" font-size="8.5" class="svg-tick">340</text>
-  <line x1="55.0" y1="95.0" x2="666.0" y2="95.0" class="svg-grid" stroke-width="1"/>
-  <text x="50.0" y="98.5" text-anchor="end" font-size="8.5" class="svg-tick">360</text>
-
-  <!-- X 軸ラベル -->
-  <text x="55.0" y="374.0" font-size="8.5" class="svg-tick" text-anchor="middle">1990</text>
-  <text x="110.5" y="374.0" font-size="8.5" class="svg-tick" text-anchor="middle">1993</text>
-  <text x="166.1" y="374.0" font-size="8.5" class="svg-tick" text-anchor="middle">1996</text>
-  <text x="221.6" y="374.0" font-size="8.5" class="svg-tick" text-anchor="middle">1999</text>
-  <text x="277.2" y="374.0" font-size="8.5" class="svg-tick" text-anchor="middle">2002</text>
-  <text x="332.7" y="374.0" font-size="8.5" class="svg-tick" text-anchor="middle">2005</text>
-  <text x="388.3" y="374.0" font-size="8.5" class="svg-tick" text-anchor="middle">2008</text>
-  <text x="443.8" y="374.0" font-size="8.5" class="svg-tick" text-anchor="middle">2011</text>
-  <text x="499.4" y="374.0" font-size="8.5" class="svg-tick" text-anchor="middle">2014</text>
-  <text x="554.9" y="374.0" font-size="8.5" class="svg-tick" text-anchor="middle">2017</text>
-  <text x="610.5" y="374.0" font-size="8.5" class="svg-tick" text-anchor="middle">2020</text>
-  <text x="666.0" y="374.0" font-size="8.5" class="svg-tick" text-anchor="middle">2023</text>
-
-  <!-- 系列 -->
-  <polyline points="55.0,197.5 73.5,148.6 92.0,180.3 110.5,231.5 129.1,265.6 147.6,246.0 166.1,226.3 184.6,198.3 203.1,246.5 221.6,286.8 240.2,261.5 258.7,300.1 277.2,348.5 295.7,336.3 314.2,306.4 332.7,274.6 351.2,221.4 369.8,160.0 388.3,163.3 406.8,360.0 425.3,293.3 443.8,304.9 462.3,294.4 480.8,285.0 499.4,248.5 517.9,226.1 536.4,256.7 554.9,209.6 573.4,173.9 591.9,199.8 610.5,257.2 629.0,178.1 647.5,89.8 666.0,58.0" fill="none" stroke="#1e88e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="55.0" cy="197.5" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="73.5" cy="148.6" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="92.0" cy="180.3" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="110.5" cy="231.5" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="129.1" cy="265.6" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="147.6" cy="246.0" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="166.1" cy="226.3" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="184.6" cy="198.3" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="203.1" cy="246.5" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="221.6" cy="286.8" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="240.2" cy="261.5" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="258.7" cy="300.1" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="277.2" cy="348.5" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="295.7" cy="336.3" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="314.2" cy="306.4" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="332.7" cy="274.6" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="351.2" cy="221.4" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="369.8" cy="160.0" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="388.3" cy="163.3" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="406.8" cy="360.0" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="425.3" cy="293.3" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="443.8" cy="304.9" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="462.3" cy="294.4" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="480.8" cy="285.0" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="499.4" cy="248.5" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="517.9" cy="226.1" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="536.4" cy="256.7" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="554.9" cy="209.6" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="573.4" cy="173.9" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="591.9" cy="199.8" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="610.5" cy="257.2" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="629.0" cy="178.1" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="647.5" cy="89.8" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <circle cx="666.0" cy="58.0" r="3.5" fill="#1e88e5" fill-opacity="0.9" stroke="#fff" stroke-width="1.2"/>
-  <!-- 凡例 -->
-
-  <!-- 軸ラベル -->
-
-
-</svg>
+<!-- data-source: manufacturing-trend.json | generated: 2026-11-29T06:34:30.660Z -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="製造品出荷額等の推移" data-theme="light" data-image-template="line" data-domain-min="265.26" data-domain-max="373.24">
+    <rect width="1080" height="1350" fill="#F8FAFC"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
+      <text x="64" y="120" font-size="72" font-weight="700">製造品出荷額等の推移</text>
+      <text x="64" y="184" font-size="32" fill="#475569">1990–2023年 · 単位：兆円</text>
+      
+      <line x1="136.2" y1="1071.0550101870717" x2="872.72" y2="1071.0550101870717" stroke="#CBD5E1" stroke-width="1.5"/><text x="116.19999999999999" y="1081.0550101870717" text-anchor="end" font-size="30" fill="#475569">280</text><line x1="136.2" y1="906.950546397481" x2="872.72" y2="906.950546397481" stroke="#CBD5E1" stroke-width="1.5"/><text x="116.19999999999999" y="916.950546397481" text-anchor="end" font-size="30" fill="#475569">300</text><line x1="136.2" y1="742.8460826078904" x2="872.72" y2="742.8460826078904" stroke="#CBD5E1" stroke-width="1.5"/><text x="116.19999999999999" y="752.8460826078904" text-anchor="end" font-size="30" fill="#475569">320</text><line x1="136.2" y1="578.7416188182997" x2="872.72" y2="578.7416188182997" stroke="#CBD5E1" stroke-width="1.5"/><text x="116.19999999999999" y="588.7416188182997" text-anchor="end" font-size="30" fill="#475569">340</text><line x1="136.2" y1="414.637155028709" x2="872.72" y2="414.637155028709" stroke="#CBD5E1" stroke-width="1.5"/><text x="116.19999999999999" y="424.637155028709" text-anchor="end" font-size="30" fill="#475569">360</text><text x="136.2" y="1244" text-anchor="middle" font-size="30" fill="#475569">1990</text><text x="270.1127272727273" y="1244" text-anchor="middle" font-size="30" fill="#475569">1996</text><text x="404.0254545454545" y="1244" text-anchor="middle" font-size="30" fill="#475569">2002</text><text x="537.9381818181818" y="1244" text-anchor="middle" font-size="30" fill="#475569">2008</text><text x="671.850909090909" y="1244" text-anchor="middle" font-size="30" fill="#475569">2014</text><text x="872.72" y="1244" text-anchor="middle" font-size="30" fill="#475569">2023</text><g data-series="製造品出荷額等" data-points="34"><polyline points="136.2,715.2 158.5,571.9 180.8,664.7 203.2,815.1 225.5,914.9 247.8,857.5 270.1,799.7 292.4,717.7 314.8,859.0 337.1,977.1 359.4,903.0 381.7,1016.3 404.0,1158.4 426.3,1122.5 448.7,1034.8 471.0,941.4 493.3,785.3 515.6,605.3 537.9,615.0 560.3,1192.0 582.6,996.3 604.9,1030.3 627.2,999.4 649.5,971.9 671.9,864.8 694.2,799.2 716.5,889.0 738.8,750.7 761.1,645.9 783.4,722.1 805.8,890.5 828.1,658.3 850.4,399.2 872.7,306.0" fill="none" stroke="#304BC6" stroke-width="5" stroke-linejoin="round"/><circle cx="872.7" cy="306.0" r="8" fill="#304BC6" stroke="#F8FAFC" stroke-width="3"/></g><text x="890.72" y="319" font-size="36" font-weight="700" fill="#304BC6">373.24</text><text x="136.2" y="773.1944804593443" font-size="36" font-weight="700" fill="#304BC6">323.37</text>
+      
+    </g></svg>
