@@ -81,6 +81,16 @@ describe('ブログの図の描き直しの型', () => {
     expect(items).toMatchObject({ yearLabel: '2022年度' });
   });
 
+  it('47 県がそろわない行の配列でも、行と source.json から題・単位・年を書く', () => {
+    const rows = names.slice(0, 10).map((areaName, i) => ({ areaName, value: 1000 - i, label: '民生費', unit: '億円' }));
+    expect(itemBarChartFromArticleData(rows, { manifest: { year: '2022' } })).toMatchObject({ title: '民生費', unit: '億円', yearLabel: '2022年' });
+    const bare = rows.map(({ areaName, value }) => ({ areaName, value }));
+    const metric = { key: 'x', title: '民生費', yearFormat: 'fiscal' };
+    expect(itemBarChartFromArticleData(bare, { metric, manifest: { year: '2022', unit: '億円' } })).toMatchObject({ unit: '億円', yearLabel: '2022年度' });
+    // 期間の書き方 (1993-2022) は年として書かない
+    expect(itemBarChartFromArticleData(bare, { metric, manifest: { year: '1993-2022' } })).toMatchObject({ yearLabel: '' });
+  });
+
   it('県庁所在市の値のタイル地図は、見出しもタイルも凡例も市で書く', () => {
     const kakei = { key: 'x', subtitle: '都道府県庁所在市の二人以上世帯の年間支出額', source: { kind: 'kakei-chousa', displayName: '家計調査' } };
     // 1 県だけ離れた値は配色を段階にし、凡例が段ごとの数を持つ

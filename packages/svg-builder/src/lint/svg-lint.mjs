@@ -86,6 +86,17 @@ export function lintSvgContent(content, filename) {
     errors.push('missing width or height attribute');
   }
 
+  // --- 中身の無い図 (ERROR) ---
+  // 枠だけで描画要素が 1 つも無い SVG、線も点も無い折れ線の型の画像は、読者には空白になる
+  // (2026-11-29: welfare-civil-edu-trend が中身の無いまま公開されていた)
+  if (/<svg\b/.test(body)) {
+    const drawn = body.replace(/<!--[\s\S]*?-->/g, '').replace(/<(style|defs)\b[\s\S]*?<\/\1>/g, '');
+    if (!/<(?:text|path|rect|circle|ellipse|line|polyline|polygon|image|use)\b/.test(drawn))
+      errors.push('描画要素が 1 つも無い (中身の無い図)');
+    else if (imageTemplateOf(c) === 'line' && !/<(?:polyline|circle)\b/.test(drawn))
+      errors.push('折れ線の型の画像に線も点も無い (中身の無い図)');
+  }
+
   // --- XML コメントの違法性 (ERROR) ---
   // `<img src="*.svg">` はブラウザが SVG を厳格 XML として解析するため、コメント内の
   // 違法パターンが 1 つでもあると全体がパースエラーになり broken image になる。
@@ -197,6 +208,16 @@ export function imageTemplateOf(svg) {
   return /<svg[^>]*data-image-template="([^"]+)"/.exec(String(svg))?.[1] ?? null;
 }
 const imageThemeOf = (svg) => /<svg[^>]*data-theme="([^"]+)"/.exec(String(svg))?.[1] ?? null;
+
+/**
+ * 型から作られていない統計の図 (旧 svg-builder の形式) の指摘。要点カードと名前で型を判別できない図は null。
+ * generate-article-charts の --validate (error) と quality-gate (warning) が同じ判定を使う。
+ */
+export function findNonTemplateStatChart(filename, svg) {
+  const kind = classifyChartTypeFromName(filename);
+  if (imageTemplateOf(svg) || !kind || kind === 'summary') return null;
+  return `型から作られていない統計の図 (${kind})。generate-article-charts で作り直す`;
+}
 
 /** 型の画像のキャンバスとテーマの印。 */
 export function lintImageTypeSvg(filename, svg) {

@@ -892,7 +892,12 @@ export function checkValueClaims(content, gt) {
       3: nm[2],
       index: anchor.end - anchor.name.length,
     };
-    const pref = m[1];
+    // 「約18.7%の埼玉県、約17.4%の大阪府」は値が後ろの県に掛かる並び。前の県から読点だけを挟んだ値の直後が
+    // 「の+県名」なら、値は後ろの県のもの (2026-11-29: 17.4% を埼玉県の値と照らしていた)
+    const trailing = /^[、，,]\s*(?:約|およそ)?\s*$/.test(between)
+      ? new RegExp(`^の\\s*(${prefPattern})(?:都|府|県)?`).exec(body.slice(nm.index + nm[0].length))
+      : null;
+    const pref = trailing ? trailing[1] : m[1];
     const numeralRaw = m[2].trim();
     const unitTail = m[3];
     const claimBase = parseJapaneseNumeral(numeralRaw);
@@ -952,7 +957,7 @@ export function checkValueClaims(content, gt) {
 
     // 県名の直後が「市」なら都市の主張、文が期間の平均を語るなら平均の系列 (52 市・複数年平均) も照合先に足す。
     // 平均を語っているのに平均の系列が data に無いなら、単年値とは照合しない (FACTUAL-CHECK-CROSS-METRIC-RANK-01)
-    const cityScope = /^(?:市|区部)/.test(body.slice(anchor.end));
+    const cityScope = /^(?:市|区部)/.test(body.slice(trailing ? nm.index + nm[0].length + trailing[0].length : anchor.end));
     const averageScope = PERIOD_AVERAGE_RE.test(metricContext);
     const scopedFacts = claimFacts(gt[pref] || [], { cityScope, averageScope });
     if (scopedFacts === null) continue;
