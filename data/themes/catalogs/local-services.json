@@ -279,7 +279,7 @@
     },
     {
       "rankingKey": "public-bath-count-per-100k",
-      "shortLabel": "公衆浴場数（人口10万人当たり）",
+      "shortLabel": "一般公衆浴場数（人口10万人当たり）",
       "role": "secondary",
       "selection": {
         "proposedBy": "GSC の検索語 (2026-W45) と THEME-PAGE-REVIEW-01 の調査",
@@ -338,7 +338,7 @@
   "metricGroups": [
     {
       "key": "living-related-services-1",
-      "title": "公衆浴場数（人口10万人当たり）",
+      "title": "一般公衆浴場数（人口10万人当たり）",
       "rankingKeys": [
         "public-bath-count-per-100k"
       ],

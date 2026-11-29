@@ -3,7 +3,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 
 export const publicBathCount: MetricConfig = {
   "key": "public-bath-count",
-  "title": "公衆浴場数",
+  "title": "一般公衆浴場数",
   "subtitle": "総数",
   "unit": "所",
   "category": "commercial",
