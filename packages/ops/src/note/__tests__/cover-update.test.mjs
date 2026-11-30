@@ -195,6 +195,32 @@ test('a newly published cover links to the adopted revision only when delivery a
   assert.equal(publishedRevisionAfterArchive('archived', undefined, same, true), 'archived');
 });
 
+test('a sibling article cover of the same template is not accepted as the delivered copy', async () => {
+  // 2026-11-04: an exhaustive 9,702-pair run let b-ref-prc-a48 (Kanto) and a50 (Kinki) pass the whole-image
+  // MAE rule, because only the kicker, one headline glyph and the subline differ. Latin text keeps the fixture
+  // independent of the CJK fonts installed on the machine that runs the test.
+  const sibling = ({ kicker, h1, sub }) => Buffer.from(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="670">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff7e6"/><stop offset="1" stop-color="#7fb08a"/></linearGradient></defs>
+      <rect width="1280" height="670" fill="url(#g)"/><rect x="700" y="60" width="520" height="550" rx="24" fill="#a7c4a0"/>
+      <rect width="1280" height="14" fill="#1e3a8a"/>
+      <text x="80" y="140" font-size="34" font-family="sans-serif" fill="#475569">${kicker}</text>
+      <text x="80" y="300" font-size="84" font-weight="700" font-family="sans-serif" fill="#1e3a8a">${h1}</text>
+      <text x="80" y="410" font-size="84" font-weight="700" font-family="sans-serif" fill="#1e3a8a">Top and bottom</text>
+      <text x="80" y="560" font-size="34" font-family="sans-serif" fill="#334155">${sub}</text></svg>`);
+  const kanto = await sharp(sibling({ kicker: 'Kanto 7 prefectures', h1: 'Each prefecture', sub: 'Rank of 7 Kanto prefectures' })).png().toBuffer();
+  const kinki = await sharp(sibling({ kicker: 'Kinki 7 prefectures', h1: 'Each prefecturi', sub: 'Rank of 7 Kinki prefectures' })).png().toBuffer();
+  const quantized = (png) => sharp(png).png({ palette: true, colours: 16 }).toBuffer();
+
+  const rightOne = await comparePublicCover(await quantized(kanto), kanto);
+  assert.equal(rightOne.matched, true, 'note quantization of the correct article is still accepted');
+  const wrongOne = await comparePublicCover(await quantized(kinki), kanto);
+  assert.equal(wrongOne.matched, false, 'a delivered cover that belongs to the sibling article must be rejected');
+  assert.match(wrongOne.reason, /^public image differs/);
+  assert.equal(publishedRevisionAfterArchive('archived', 'kanto', wrongOne), 'archived');
+  assert.equal(publishedRevisionAfterArchive('archived', 'kanto', rightOne), 'kanto');
+});
+
 test('upload contract sends only the four observed image fields, never the article body', async () => {
   const requests = [];
   const fakeWindow = {
