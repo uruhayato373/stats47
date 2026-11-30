@@ -49,11 +49,7 @@ export const ChoroplethMapStill: React.FC<ChoroplethMapStillProps> = ({
 
   const titleText = displayTitle || meta.title.replace(/^都道府県別/, "").replace(/ランキング$/, "").trim();
 
-  const attrParts: string[] = [];
-  if (meta.subtitle) attrParts.push(meta.subtitle);
-  if (meta.demographicAttr) attrParts.push(meta.demographicAttr);
-  if (meta.normalizationBasis) attrParts.push(meta.normalizationBasis);
-  const subtitleText = attrParts.join("・");
+  const subtitleText = meta.subtitle ?? "";
 
   return (
     <AbsoluteFill

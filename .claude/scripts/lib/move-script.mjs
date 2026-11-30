@@ -17,6 +17,7 @@
  *   1. git mv
  *   2. 移したファイルの中の相対パスの文字列 (import・require・path.resolve の引数) を、新しい場所からの相対パスに付け替える
  *   3. ほかのファイルが移したファイルを相対パスで読んでいる箇所を、新しい相対パスに書き換える
+ *      (テストのファイルは import・require の指定子とパスの組み立ての行だけ。fixture の文字列は触らず一覧に出す)
  *   4. リポジトリ直下からのパスの文字列 (package.json・workflow・基準のキー・規則・スキル・docs) を置き換える
  *   5. 残った言及・移したファイルの `.claude` の文字列・ROOT を求める式を一覧にする
  */
@@ -33,6 +34,12 @@ const HISTORY = [".claude/memory/", ".claude/state/", ".claude/todo/", "data/", 
 const BASELINE = /^\.claude\/config\/[\w-]+-baseline\.json$/;
 const REL_LITERAL = /(["'`])(\.{1,2}\/[^"'`\n$]*?)\1/g;
 const EXTENSIONS = ["", ".mjs", ".cjs", ".js", ".ts", ".mts", ".tsx"];
+/** テストのファイル。fixture の文字列が相対パスの形で入るので、読みの文脈にある文字列だけを付け替える */
+const TEST_FILE = /(?:^|\/)__tests__\/|\.(?:test|spec)\.[cm]?[jt]sx?$/;
+/** 文字列の直前がモジュールの指定子の位置 (from "x"・import "x"・import("x")・require("x")・vi.mock("x") など) */
+const SPECIFIER_PREFIX = /(?:\bfrom\s*|\bimport\s*\(?\s*|\brequire(?:\.resolve)?\s*\(\s*|\b(?:vi|jest)\.(?:mock|doMock|unmock|importActual|importMock)\s*\(\s*|\bmock\.module\s*\(\s*)$/;
+/** パスの組み立て (__dirname・import.meta・new URL) の行。ROOT を求める式はテストでも付け替える */
+const PATH_BUILD_LINE = /__dirname|import\.meta|new URL\(/;
 
 const posix = (p) => p.split(path.sep).join("/");
 const relativeSpec = (fromFile, target) => {
@@ -47,18 +54,27 @@ const relativeSpec = (fromFile, target) => {
  * @param {string} newFile  移した後のパス (移さないファイルなら oldFile と同じ)
  * @param {Map<string, string>} moved  旧パス → 新パス
  * @param {(repoPath: string) => boolean} exists  移す前のリポジトリにそのパスがあるか
+ * @param {{ line: number, text: string }[]} [skipped]  テストの中で、付け替えれば実在する先を指すのに付け替えなかった文字列 (人が確かめる)
  */
-export function rewriteRelative(text, oldFile, newFile, moved, exists) {
+export function rewriteRelative(text, oldFile, newFile, moved, exists, skipped = []) {
   const selfMoved = oldFile !== newFile;
+  const isTest = TEST_FILE.test(oldFile);
   return text.replace(REL_LITERAL, (whole, quote, spec, offset) => {
     const [bare, suffix = ""] = spec.split(/(?=[?#])/);
+    const lineStart = text.lastIndexOf("\n", offset) + 1;
+    const line = text.slice(lineStart, text.indexOf("\n", offset) >>> 0);
     // "../" のような点と斜線だけの文字列は、パスの組み立て (__dirname・import.meta) の行でだけ付け替える。
     // リンクや import の検査が比べる文字列 (startsWith("../") など) を壊さないため
-    if (/^(?:\.\.?\/?)+$/.test(bare)) {
-      const line = text.slice(text.lastIndexOf("\n", offset) + 1, text.indexOf("\n", offset) >>> 0);
-      if (!/__dirname|import\.meta|new URL\(/.test(line)) return whole;
-    }
+    if (/^(?:\.\.?\/?)+$/.test(bare) && !PATH_BUILD_LINE.test(line)) return whole;
     const resolved = path.posix.normalize(path.posix.join(path.posix.dirname(oldFile), bare));
+    // テストの中の文字列は、import・require の指定子かパスの組み立ての行だけを付け替える。fixture の文字列
+    // (`'../../../../packages/x'` のように、移した先で偶然実在するもの) は触らず、実在するものだけ一覧に出す
+    if (isTest && !SPECIFIER_PREFIX.test(text.slice(lineStart, offset)) && !PATH_BUILD_LINE.test(line)) {
+      if (EXTENSIONS.some((e) => moved.has(resolved + e) || (selfMoved && exists(resolved + e)))) {
+        skipped.push({ line: text.slice(0, offset).split("\n").length, text: line.trim().slice(0, 140) });
+      }
+      return whole;
+    }
     const ext = EXTENSIONS.find((e) => moved.has(resolved + e));
     if (ext !== undefined) {
       const target = moved.get(resolved + ext);
@@ -169,16 +185,24 @@ export function main(args = process.argv.slice(2)) {
   const exists = (repoPath) => existsSync(path.join(root, repoPath));
   const files = trackedFiles(root);
   const changes = [];
+  const skipped = [];
   for (const file of files) {
     const before = readFileSync(path.join(root, file), "utf8");
     const target = moved.get(file) ?? file;
-    let after = CODE.test(file) ? rewriteRelative(before, file, target, moved, exists) : before;
+    const fileSkipped = [];
+    let after = CODE.test(file) ? rewriteRelative(before, file, target, moved, exists, fileSkipped) : before;
     after = replaceRepoPaths(after, file, moves);
+    if (fileSkipped.length) skipped.push({ file, lines: fileSkipped });
     if (after !== before) changes.push({ file, target, after });
   }
   console.log(`移すファイル ${moves.length} / 書き換えるファイル ${changes.length}`);
   for (const { file, target } of changes) console.log(`  ${target === file ? file : `${file} → ${target}`}`);
-  if (!apply) { console.log("(表示だけ。--apply で実行する)"); return; }
+  const printSkipped = () => {
+    if (!skipped.length) return;
+    console.log("\n== 書き換えなかった相対パスの文字列 (テストの fixture の可能性。import なら手で直す)");
+    for (const { file, lines } of skipped) console.log(`${file}\n${lines.map(({ line, text }) => `  ${line}: ${text}`).join("\n")}`);
+  };
+  if (!apply) { console.log("(表示だけ。--apply で実行する)"); printSkipped(); return; }
 
   for (const { from, to } of moves) {
     mkdirSync(path.dirname(path.join(root, to)), { recursive: true });
@@ -186,6 +210,7 @@ export function main(args = process.argv.slice(2)) {
   }
   for (const { target, after } of changes) writeFileSync(path.join(root, target), after);
 
+  printSkipped();
   console.log("\n== 確かめる行 (ROOT を求める式・.claude の文字列)");
   for (const { to } of moves) {
     const lines = reviewLines(readFileSync(path.join(root, to), "utf8"));

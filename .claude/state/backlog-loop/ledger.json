@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T22:35:43.865Z",
+  "updatedAt": "2026-11-30T05:37:14.638Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -752,8 +752,8 @@
       "completedAt": "2026-08-27T06:44:56.425Z"
     },
     "QUALITY-GATE-COVERAGE-01": {
-      "class": "needs-owner",
-      "status": "open",
+      "class": "misconception-close",
+      "status": "completed",
       "sourceFile": ".claude/todo/backlog.md",
       "title": "CI・テスト・監査の実効網羅性強化",
       "attempts": [
@@ -840,21 +840,44 @@
           "evidence": "queue の route.class が既に needs-owner (5回試行後 escalatedFrom=fable)。QG0-QG8 の複数週にまたがる大型実装 (impl-large 相当) で、この run の対象外 (impl-large/indicator-expansion は着手しない)。ledger の既存 quarantine 判定を尊重し行削除・タグ変更は行わない。",
           "failReason": "needs-owner",
           "followUps": []
+        },
+        {
+          "at": "2026-11-30T04:16:46.694Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「もっと減らしたい」「やって」による撤退: QG0〜QG8 の 9 段が 2026-08-13 の起票から未着手。12 月の重点と関係しない。必要になったら段を 1 つに絞って起票し直す",
+          "failReason": null,
+          "followUps": []
         }
       ],
       "quarantine": {
-        "failCount": 1,
-        "lastReason": "親カードのQG1-QG8が残るため削除条件未達",
-        "since": "2026-08-25T20:41:21.255Z"
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
       },
       "reclassifiedFrom": [
         {
           "from": "impl-large",
           "to": "needs-owner",
           "at": "2026-08-26T18:19:39.523Z"
+        },
+        {
+          "from": "needs-owner",
+          "to": "misconception-close",
+          "at": "2026-11-30T04:16:46.694Z"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-11-30T04:16:46.694Z"
     },
     "SURVEY-EDITORIAL-80-01": {
       "class": "impl-small",
@@ -15060,8 +15083,8 @@
       "completedAt": "2026-11-25T07:29:58.623Z"
     },
     "BLOG-LINK-410-REMAP-01": {
-      "class": "impl-small",
-      "status": "open",
+      "class": "inbox-triage",
+      "status": "completed",
       "sourceFile": null,
       "title": null,
       "attempts": [
@@ -15077,15 +15100,39 @@
           "evidence": "[1]不具合 [2]重点(サイト) [3]🟡 [4]起票2026-10-10 / verify の fix-broken-internal-links dry-run が it-industry-concentration に 410 リンク 1 件 (gross-prefectural-product-information-communication-h27) を検出。是正は R2 の article.md 更新が要り CI では不可。BLOG-LINKROT-01 の判定に要る GSC coverage 前後比較も記録に無い。行は残す。",
           "failReason": "needs-r2-write-and-gsc-measurement",
           "followUps": []
+        },
+        {
+          "at": "2026-11-30T02:22:57.663Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
+          "failReason": null,
+          "followUps": []
         }
       ],
       "quarantine": {
-        "failCount": 1,
-        "lastReason": "needs-r2-write-and-gsc-measurement",
-        "since": "2026-11-28T22:35:35.382Z"
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
       },
-      "reclassifiedFrom": [],
-      "completedAt": null
+      "reclassifiedFrom": [
+        {
+          "from": "impl-small",
+          "to": "inbox-triage",
+          "at": "2026-11-30T02:22:57.663Z"
+        }
+      ],
+      "completedAt": "2026-11-30T02:22:57.663Z"
     },
     "POPULATION-MUNICIPAL-COVERAGE-01": {
       "class": "impl-large",
@@ -15114,6 +15161,1830 @@
       },
       "reclassifiedFrom": [],
       "completedAt": null
+    },
+    "AFFILIATE-MEASUREMENT-GATE-A8-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.266Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.266Z"
+    },
+    "NOTEBOOKLM-SEO-LANE-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.323Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.323Z"
+    },
+    "CORRELATION-SELECTION-VERIFY-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.379Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.379Z"
+    },
+    "NOTE-KML-FUNNEL-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.436Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.436Z"
+    },
+    "MODEL-USAGE-COVERAGE-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.493Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.493Z"
+    },
+    "GSC-SITEMAP-LASTMOD-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.550Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.550Z"
+    },
+    "WEB-PUBLIC-UNUSED-ASSETS-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.607Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.607Z"
+    },
+    "METRIC-HOUSEHOLD-ASSET-SUBTITLE-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.720Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.720Z"
+    },
+    "CRITIC-PATTERN-REGION": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.776Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
+          "failReason": null,
+          "followUps": []
+        },
+        {
+          "at": "2026-11-30T02:23:18.446Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "9 枚を CRITIC-PATTERN-RECUR-01 へ統合 (follow-ups の名指し)",
+          "failReason": null,
+          "followUps": [
+            "CRITIC-PATTERN-RECUR-01"
+          ]
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:23:18.446Z"
+    },
+    "CRITIC-PATTERN-CHART-TEXT": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.833Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.833Z"
+    },
+    "CRITIC-PATTERN-YEAR": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.890Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.890Z"
+    },
+    "CRITIC-PATTERN-STRUCTURE": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.948Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.948Z"
+    },
+    "CRITIC-PATTERN-VALUE": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:58.006Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:58.006Z"
+    },
+    "CRITIC-PATTERN-DEFINITION": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:58.064Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:58.064Z"
+    },
+    "CRITIC-PATTERN-READER-VALUE": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:58.121Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:58.121Z"
+    },
+    "CRITIC-PATTERN-CAUSAL": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:58.180Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:58.180Z"
+    },
+    "CRITIC-PATTERN-TITLE-PROMISE": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:58.238Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:58.238Z"
+    },
+    "GSC-COV-SITEMAP-20261128": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:25:29.467Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "node .claude/scripts/gsc/build-coverage-queue.mjs --assert-handled data/gsc/coverage-remediation/backlog-batches/GSC-COV-SITEMAP-20261128.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "10 URL を resolved-by-design に記録。本番で x-robots-tag: noindex を確認 (route.ts:197)。assert-handled exit 0",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:25:29.467Z"
+    },
+    "KINDLE-FRESH-CAUTION-CHECK-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:25:29.525Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx packages/product-factory/scripts/verify-fresh.mts --book K-S3-08",
+              "npx vitest run packages/product-factory/src/channels/kindle/__tests__/fresh-caution-check.test.ts"
+            ],
+            "pass": true
+          },
+          "evidence": "完了条件 (注記を消す・年度を年にすると error、K-S3-08 は error 0) は d440c2654 のテスト 8 件で満たす。残りを KINDLE-FRESH-COMPARE-CHECK-01 へ",
+          "failReason": null,
+          "followUps": [
+            "KINDLE-FRESH-COMPARE-CHECK-01"
+          ]
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:25:29.525Z"
+    },
+    "CF-EDGE-TTL-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:06:33.696Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー判断 (判断表で「閉じる」をおすすめどおり): 閉じる。ISR が効けば延ばす効果は小さい・パージ未配線",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:06:33.696Z"
+    },
+    "DATA-REFRESH-SCHEDULE-RESUME-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:06:33.805Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー判断 (判断表で「閉じる」をおすすめどおり): 戻さず差分選択。596cd0ed1 で差分選択の仕組みが入った",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:06:33.805Z"
+    },
+    "GOAL-PSI-LCP-STALE-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:06:33.915Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー判断 (判断表で「閉じる」をおすすめどおり): 閉じる。meta.json の md_path 先が不在、updated_at 2026-05-15 で停止。data/psi は 11-28 まで更新中",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:06:33.915Z"
+    },
+    "ALWAYS-LOADED-TRIM-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:06:34.026Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー判断 (判断表で「閉じる」をおすすめどおり): 完了とする。常時読み込み 500 行・MEMORY 165 行で条件を満たす",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:06:34.026Z"
+    },
+    "ADMIN-UI-DOBOKU-ALIGN-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:06:34.132Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー判断 (判断表で「閉じる」をおすすめどおり): Radix のまま見た目だけ。移行コストの根拠なし",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:06:34.132Z"
+    },
+    "X-METRICS-WEEKLY-RECORD-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:06:34.242Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー判断 (判断表で「閉じる」をおすすめどおり): 取りやめる。道具が無く半日超",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:06:34.242Z"
+    },
+    "METRIC-DENOMINATOR-TYPE-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:06:34.346Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー判断 (判断表で「閉じる」をおすすめどおり): 据え置く。変えると検索結果の題が変わる・GSC流入一覧が未作成",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:06:34.346Z"
+    },
+    "MAP-RULES-DEDUP-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:06:34.454Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー判断 (判断表で「閉じる」をおすすめどおり): 見送る。消すとランキングの OGP が全件作り直しになる",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:06:34.454Z"
+    },
+    "GEO-QGIS-DEMAND-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:06:34.562Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー判断 (判断表で「閉じる」をおすすめどおり): 見送る。支払意欲が小さく、無料の公式資料が強い",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:06:34.562Z"
+    },
+    "GIS-SURVEY-LAW-SITE-MAPS-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:06:34.670Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー判断 (判断表で「閉じる」をおすすめどおり): 据え置く。急ぐ根拠が弱い",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:06:34.670Z"
+    },
+    "MONETIZE-BROAD-ROLLOUT-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:06:34.730Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー判断で時期・観測を待つと決まり、annual.md の 2026-12 へ移した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:06:34.730Z"
+    },
+    "ADSENSE-FORMAT-BY-PAGE-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:06:34.787Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー判断で時期・観測を待つと決まり、annual.md の 2026-12 へ移した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:06:34.787Z"
+    },
+    "DATA-MEDICAL-FACILITY-SOURCE-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:12:42.571Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "curl https://storage.stats47.jp/app/stats/<6 指標>/values.json"
+            ],
+            "pass": true
+          },
+          "evidence": "公開 R2 の 6 指標の values.json は 1975〜2024 年・2,350 行で 2024 年は 47 県 (11-30 に psychiatric-bed-count・general-clinic-count・dental-clinic-count を確認、generatedAt 11-23)。取り込みは済んでいた",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:12:42.571Z"
+    },
+    "METRIC-DEF-ELECTRICITY-DEMAND-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:12:42.629Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "curl https://storage.stats47.jp/app/stats/electricity-demand/values.json"
+            ],
+            "pass": true
+          },
+          "evidence": "公開 R2 の values.json の unit は MWh だけ (11-30 確認)。item.json も MWh (11-26)。定義の修正 316df9603 の後に取り込み済み",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:12:42.629Z"
+    },
+    "GEO-DEV-LOCAL-R2-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:16:46.577Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「もっと減らしたい」「やって」による撤退: 手順書・中継・契約テストは実装済み。.local/r2/app/geo が無く確かめる対象が無い。次に公開前の Geo を確かめるときに起票し直す",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:16:46.577Z"
+    },
+    "MAC-FIRST-RUN-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:16:46.636Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「もっと減らしたい」「やって」による撤退: 完了条件の検証 2 本は 2026-10-05 に Mac で exit 0。残りは Codex モデル・dotfiles・MCP 名の任意の調整だけ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:16:46.636Z"
+    },
+    "THEME-SELECTION-BACKFILL-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:16:46.750Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「もっと減らしたい」「やって」による撤退: 読者の需要とつながらない内部の warn を消す作業で、10-15 以降に夜間バッチの実行記録が無い",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:16:46.750Z"
+    },
+    "REFERENCE-EXPANSION-SNS-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:16:46.809Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「もっと減らしたい」「やって」による撤退: SNS は domain-stances で維持で、維持の領域は新しく広げる作業を持たない (収益化戦略 §5)。X 153・IG 130 件とも記録 0 件",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:16:46.809Z"
+    },
+    "NOTE-PRODUCT-ZIP-ARCHIVE-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:16:46.867Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「もっと減らしたい」「やって」による撤退: 2026-11-14 のオーナー決定で商品への投資は KDP に集中する。起票 10-13 から進捗が無い",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:16:46.867Z"
+    },
+    "URL-QUERY-INVENTORY-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:26:03.088Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部おすすめでできるものはやって」: 全てそのまま残す (?norm= は GSC に 0 行) / なし",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:26:03.088Z"
+    },
+    "COMPARE-ADD-REMNANT-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:26:03.160Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部おすすめでできるものはやって」: 未計装のまま維持して閉じる (比較 UI を作るとき再定義) / なし",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:26:03.160Z"
+    },
+    "TAG-FEATURE-NEED-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:26:03.225Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部おすすめでできるものはやって」: 残す (GA4 で 670 PV・全体の 0.94%) / なし",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:26:03.225Z"
+    },
+    "SNS-SOURCE-METADATA-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:26:03.290Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部おすすめでできるものはやって」: 配信側は済み。単位は他の SSDS 指標の「所」に揃えて変えない / なし",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:26:03.290Z"
+    },
+    "THEME-SEO-UNIFY-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:26:03.356Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部おすすめでできるものはやって」: 4 週そろう W49 まで待つ。章なしの 3 テーマの noindex はオーナー / 本番反映",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:26:03.356Z"
+    },
+    "STRATEGY-GATE-ADSENSE-UNITS-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:26:03.423Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部おすすめでできるものはやって」: W47 以降の 4 週がそろう 12-14 ごろに、視認率の下限と連続週数を決める / なし",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:26:03.423Z"
+    },
+    "BLOG-REFRESH-DERIVED-SCATTER-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:27:38.880Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check",
+              "node --test .claude/scripts/blog/lib/__tests__/refresh-chart-year.test.mjs"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー判断で「規約にする」。blog-data-schema.md の散布図の軸に、組の無い散布図は記事ごとにランキングの値から作り直し、両軸の年を別に書く規約を足した。自動の作り直しは 10-28 に済み (テスト 29 件)",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:27:38.880Z"
+    },
+    "WINDOWS-LOCAL-TEST-FAILURES-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T05:37:14.165Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部やる」による統合: 同じ成果を指すので WINDOWS-LOCAL-GATES-01 へ統合した (todo-standards §5)。残りの要約と当日の判断・承認の行を親へ移した",
+          "failReason": null,
+          "followUps": [
+            "WINDOWS-LOCAL-GATES-01"
+          ]
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T05:37:14.165Z"
+    },
+    "INFRA-HISTORY-R2-PUBLISH-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T05:37:14.226Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部やる」による統合: 同じ成果を指すので INFRA-TIMELINE-01 へ統合した (todo-standards §5)。残りの要約と当日の判断・承認の行を親へ移した",
+          "failReason": null,
+          "followUps": [
+            "INFRA-TIMELINE-01"
+          ]
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T05:37:14.226Z"
+    },
+    "ROADS-THEME-N06-LICENSE-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T05:37:14.286Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部やる」による統合: 同じ成果を指すので INFRA-TIMELINE-01 へ統合した (todo-standards §5)。残りの要約と当日の判断・承認の行を親へ移した",
+          "failReason": null,
+          "followUps": [
+            "INFRA-TIMELINE-01"
+          ]
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T05:37:14.286Z"
+    },
+    "SEO-META-FROM-VALUES-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T05:37:14.344Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部やる」による統合: 同じ成果を指すので UNIT-NOTATION-FORMAT-01 へ統合した (todo-standards §5)。残りの要約と当日の判断・承認の行を親へ移した",
+          "failReason": null,
+          "followUps": [
+            "UNIT-NOTATION-FORMAT-01"
+          ]
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T05:37:14.344Z"
+    },
+    "SITEWIDE-DUPLICATE-LINK-RATIO-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T05:37:14.401Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部やる」による統合: 同じ成果を指すので PAGE-QUALITY-ERRORS-01 へ統合した (todo-standards §5)。残りの要約と当日の判断・承認の行を親へ移した",
+          "failReason": null,
+          "followUps": [
+            "PAGE-QUALITY-ERRORS-01"
+          ]
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T05:37:14.401Z"
+    },
+    "CF-RENDER-CPU-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T05:37:14.458Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部やる」による統合: 同じ成果を指すので CF-CPU-FOLLOWUP-01 へ統合した (todo-standards §5)。残りの要約と当日の判断・承認の行を親へ移した",
+          "failReason": null,
+          "followUps": [
+            "CF-CPU-FOLLOWUP-01"
+          ]
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T05:37:14.458Z"
+    },
+    "PERF-THEME-HTML-SIZE-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T05:37:14.517Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部やる」による統合: 同じ成果を指すので CF-CPU-FOLLOWUP-01 へ統合した (todo-standards §5)。残りの要約と当日の判断・承認の行を親へ移した",
+          "failReason": null,
+          "followUps": [
+            "CF-CPU-FOLLOWUP-01"
+          ]
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T05:37:14.517Z"
+    },
+    "GEO-OVERLAY-URL-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T05:37:14.577Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部やる」による統合: 同じ成果を指すので GEO-QUESTION-DESIGN-01 へ統合した (todo-standards §5)。残りの要約と当日の判断・承認の行を親へ移した",
+          "failReason": null,
+          "followUps": [
+            "GEO-QUESTION-DESIGN-01"
+          ]
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T05:37:14.577Z"
+    },
+    "WAGE-RULE-PAGE-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T05:37:14.638Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部やる」による統合: 同じ成果を指すので KAKEI-MARKET-SIZE-PILOT-01 へ統合した (todo-standards §5)。残りの要約と当日の判断・承認の行を親へ移した",
+          "failReason": null,
+          "followUps": [
+            "KAKEI-MARKET-SIZE-PILOT-01"
+          ]
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T05:37:14.638Z"
     }
   }
 }

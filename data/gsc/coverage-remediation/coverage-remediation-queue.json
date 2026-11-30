@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-11-30",
   "week": "2026-W47",
   "source_observed_at": "2026-11-21",
   "source_age_weeks": 1,
@@ -22,20 +22,20 @@
   },
   "summary": {
     "tracked_urls": 2914,
-    "pending_actionable": 1609,
+    "pending_actionable": 1599,
     "by_action": {
       "observe-after-fix": 682,
       "sitemap-gap": 927,
       "none": 1305
     },
     "by_status": {
-      "pending": 1609,
-      "resolved-by-design": 1305
+      "pending": 1599,
+      "resolved-by-design": 1315
     },
     "indexed_by_inspection": 0,
     "pending_by_action": {
       "observe-after-fix": 682,
-      "sitemap-gap": 927
+      "sitemap-gap": 917
     },
     "by_verdict": {
       "live-misflagged": 682,
@@ -8317,16 +8317,16 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "resolved-by-design",
       "first_seen": "2026-11-21",
       "last_checked": "2026-11-28",
-      "resolved_at": null,
+      "resolved_at": "2026-11-30",
       "resolved_by": null,
       "inspection": null,
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "ダウンロード API は route.ts で X-Robots-Tag: noindex を返す (2026-11-30 に本番で確認)。公開ダウンロードを検索に出さないのは設計どおりで、sitemap にも載せない"
     },
     {
       "url": "https://stats47.jp/api/ranking/kindergarten-education-cost-per-student/download?format=json",
@@ -9859,16 +9859,16 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "resolved-by-design",
       "first_seen": "2026-11-21",
       "last_checked": "2026-11-28",
-      "resolved_at": null,
+      "resolved_at": "2026-11-30",
       "resolved_by": null,
       "inspection": null,
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "ダウンロード API は route.ts で X-Robots-Tag: noindex を返す (2026-11-30 に本番で確認)。公開ダウンロードを検索に出さないのは設計どおりで、sitemap にも載せない"
     },
     {
       "url": "https://stats47.jp/api/ranking/salt-intake-female-age-adjusted/download?format=json",
@@ -11254,16 +11254,16 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "resolved-by-design",
       "first_seen": "2026-11-21",
       "last_checked": "2026-11-28",
-      "resolved_at": null,
+      "resolved_at": "2026-11-30",
       "resolved_by": null,
       "inspection": null,
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "ダウンロード API は route.ts で X-Robots-Tag: noindex を返す (2026-11-30 に本番で確認)。公開ダウンロードを検索に出さないのは設計どおりで、sitemap にも載せない"
     },
     {
       "url": "https://stats47.jp/api/ranking/department-store-count-per-100k/download?format=kml&basis=original",
@@ -11770,16 +11770,16 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "resolved-by-design",
       "first_seen": "2026-11-21",
       "last_checked": "2026-11-28",
-      "resolved_at": null,
+      "resolved_at": "2026-11-30",
       "resolved_by": null,
       "inspection": null,
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "ダウンロード API は route.ts で X-Robots-Tag: noindex を返す (2026-11-30 に本番で確認)。公開ダウンロードを検索に出さないのは設計どおりで、sitemap にも載せない"
     },
     {
       "url": "https://stats47.jp/api/ranking/new-hire-count/download?format=kml&basis=original",
@@ -12004,16 +12004,16 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "resolved-by-design",
       "first_seen": "2026-11-21",
       "last_checked": "2026-11-28",
-      "resolved_at": null,
+      "resolved_at": "2026-11-30",
       "resolved_by": null,
       "inspection": null,
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "ダウンロード API は route.ts で X-Robots-Tag: noindex を返す (2026-11-30 に本番で確認)。公開ダウンロードを検索に出さないのは設計どおりで、sitemap にも載せない"
     },
     {
       "url": "https://stats47.jp/api/ranking/police-officer-count-per-population/download?format=kml&basis=original",
@@ -12137,16 +12137,16 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "resolved-by-design",
       "first_seen": "2026-11-21",
       "last_checked": "2026-11-28",
-      "resolved_at": null,
+      "resolved_at": "2026-11-30",
       "resolved_by": null,
       "inspection": null,
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "ダウンロード API は route.ts で X-Robots-Tag: noindex を返す (2026-11-30 に本番で確認)。公開ダウンロードを検索に出さないのは設計どおりで、sitemap にも載せない"
     },
     {
       "url": "https://stats47.jp/api/ranking/other-womens-shirt-consumption-expenditure/download?format=geojson&basis=original",
@@ -15481,16 +15481,16 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "resolved-by-design",
       "first_seen": "2026-11-21",
       "last_checked": "2026-11-28",
-      "resolved_at": null,
+      "resolved_at": "2026-11-30",
       "resolved_by": null,
       "inspection": null,
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "ダウンロード API は route.ts で X-Robots-Tag: noindex を返す (2026-11-30 に本番で確認)。公開ダウンロードを検索に出さないのは設計どおりで、sitemap にも載せない"
     },
     {
       "url": "https://stats47.jp/api/ranking/western-food-dining-consumption-expenditure/download?format=geojson&basis=original",
@@ -15519,16 +15519,16 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "resolved-by-design",
       "first_seen": "2026-11-21",
       "last_checked": "2026-11-28",
-      "resolved_at": null,
+      "resolved_at": "2026-11-30",
       "resolved_by": null,
       "inspection": null,
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "ダウンロード API は route.ts で X-Robots-Tag: noindex を返す (2026-11-30 に本番で確認)。公開ダウンロードを検索に出さないのは設計どおりで、sitemap にも載せない"
     },
     {
       "url": "https://stats47.jp/api/ranking/treatment-rate-mental-disorder-inpatient/download?format=geojson&basis=original",
@@ -18502,16 +18502,16 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "resolved-by-design",
       "first_seen": "2026-11-21",
       "last_checked": "2026-11-28",
-      "resolved_at": null,
+      "resolved_at": "2026-11-30",
       "resolved_by": null,
       "inspection": null,
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "ダウンロード API は route.ts で X-Robots-Tag: noindex を返す (2026-11-30 に本番で確認)。公開ダウンロードを検索に出さないのは設計どおりで、sitemap にも載せない"
     },
     {
       "url": "https://stats47.jp/api/ranking/stomach-medicine-consumption-expenditure/download?format=geojson&basis=original",
@@ -18844,16 +18844,16 @@
       "in_sitemap": false,
       "verdict": "sitemap-gap",
       "action": "sitemap-gap",
-      "status": "pending",
+      "status": "resolved-by-design",
       "first_seen": "2026-11-21",
       "last_checked": "2026-11-28",
-      "resolved_at": null,
+      "resolved_at": "2026-11-30",
       "resolved_by": null,
       "inspection": null,
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
-      "note": ""
+      "note": "ダウンロード API は route.ts で X-Robots-Tag: noindex を返す (2026-11-30 に本番で確認)。公開ダウンロードを検索に出さないのは設計どおりで、sitemap にも載せない"
     },
     {
       "url": "https://stats47.jp/api/ranking/coffee-consumption-quantity/download?format=geojson&basis=original",

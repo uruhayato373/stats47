@@ -9,6 +9,8 @@ import Link from "@/components/atoms/SiteLink";
 
 import { navSurfaceProps, type NavSurface } from "@/lib/analytics/events";
 
+import { CATEGORY_RANKING_TABLE_PAGE_SIZE } from "./page-size";
+
 import type { ColumnDef } from "@tanstack/react-table";
 
 export interface CategoryRankingListItem {
@@ -100,7 +102,7 @@ export function CategoryRankingTable({ items, topicOptions, trackingSurface = "c
       columns={tableColumns}
       data={items}
       emptyMessage="該当するランキングがありません"
-      maxRows={20}
+      maxRows={CATEGORY_RANKING_TABLE_PAGE_SIZE}
       enableFiltering={searchable}
       showIndex={false}
       getRowId={(row) => `${row.rankingKey}-${row.areaType}`}

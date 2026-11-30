@@ -29,14 +29,7 @@ export const RankingChartXPreview: React.FC<RankingChartXPreviewProps> = ({
     source: resolved.sourceLabel || 'e-Stat',
     capitalCities: /県庁所在市/.test([resolved.subtitle, resolved.note].filter(Boolean).join('・')),
     note:
-      [
-        resolved.subtitle,
-        resolved.demographicAttr,
-        resolved.normalizationBasis,
-        resolved.note,
-      ]
-        .filter(Boolean)
-        .join('・') || undefined,
+      [resolved.subtitle, resolved.note].filter(Boolean).join('・') || undefined,
   });
   return (
     <div

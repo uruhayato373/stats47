@@ -17,8 +17,6 @@ export interface RankingDisplayContext {
   title: string;
   /** サブタイトル (例: "総人口1人あたり") */
   subtitle: string;
-  /** demographicAttr + normalizationBasis を「・」で結合 */
-  attributes: string;
   /** 小数点以下の表示桁数 */
   decimalPlaces: number;
   /** 単位 */
@@ -29,10 +27,6 @@ export interface RankingDisplayContext {
  * ランキング表示情報の型定義（拡張版）
  */
 export interface RankingDisplayInfo extends RankingDisplayContext {
-  /** 対象属性 */
-  demographicAttr: string | null;
-  /** 正規化の基準 */
-  normalizationBasis: string | null;
   /** 注釈 */
   annotation: string | null;
   /** 定義の詳細説明 */
@@ -49,8 +43,6 @@ export interface RankingDisplayInfo extends RankingDisplayContext {
 export function buildRankingDisplayContext(item: {
   title: string;
   subtitle?: string | null;
-  demographicAttr?: string | null;
-  normalizationBasis?: string | null;
   latestYear?: { yearCode: string; yearName: string } | null;
   unit: string;
   valueDisplay?: { decimalPlaces?: number } | null;
@@ -68,19 +60,14 @@ export function buildRankingDisplayContext(item: {
 
   const subtitle = item.subtitle || "";
 
-  const attrParts: string[] = [];
-  if (item.demographicAttr) attrParts.push(item.demographicAttr);
-  if (item.normalizationBasis) attrParts.push(item.normalizationBasis);
-  const attributes = attrParts.join("・");
-
   const decimalPlaces = item.valueDisplay?.decimalPlaces ?? 0;
   const unit = item.unit;
 
-  return { yearName, title, subtitle, attributes, decimalPlaces, unit };
+  return { yearName, title, subtitle, decimalPlaces, unit };
 }
 
 /**
- * ランキング表示情報を構築（demographicAttr・normalizationBasis・annotation 付き）
+ * ランキング表示情報を構築（annotation・description 付き）
  *
  * @param item - ランキング情報
  * @returns 表示用の拡張情報
@@ -88,8 +75,6 @@ export function buildRankingDisplayContext(item: {
 export function buildRankingDisplayInfo(item: {
   title: string;
   subtitle?: string | null;
-  demographicAttr?: string | null;
-  normalizationBasis?: string | null;
   annotation?: string | null;
   description?: string | null;
   latestYear?: { yearCode: string; yearName: string } | null;
@@ -99,8 +84,6 @@ export function buildRankingDisplayInfo(item: {
   const context = buildRankingDisplayContext(item);
   return {
     ...context,
-    demographicAttr: item.demographicAttr ?? null,
-    normalizationBasis: item.normalizationBasis ?? null,
     annotation: item.annotation ?? null,
     description: item.description ?? null,
   };

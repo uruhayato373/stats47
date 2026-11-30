@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 
 import { formatValueWithPrecision } from "@stats47/utils";
-import { BRAND, COLOR_SCHEMES, FONT, RADIUS, SPACING, type ThemeName } from "../../themes/brand";
+import { BRAND, COLOR_SCHEMES, FONT, SPACING, type ThemeName } from "../../themes/brand";
 import type { RankingEntry, RankingMeta } from "../../types/ranking";
 
 interface RankingTableSlideProps {
@@ -43,10 +43,6 @@ export const RankingTableSlide: React.FC<RankingTableSlideProps> = ({
   const line1 = meta.yearName
     ? `${meta.yearName} 都道府県ランキング`
     : "都道府県ランキング";
-  const attrParts: string[] = [];
-  if (meta.demographicAttr) attrParts.push(meta.demographicAttr);
-  if (meta.normalizationBasis) attrParts.push(meta.normalizationBasis);
-  const attrText = attrParts.join("・");
 
   const rowBgEven = isDark ? COLOR_SCHEMES.dark.card : colors.card;
   const rowBgOdd = isDark ? COLOR_SCHEMES.dark.background : colors.background;
@@ -96,21 +92,6 @@ export const RankingTableSlide: React.FC<RankingTableSlideProps> = ({
         >
           {displayTitle || meta.title}
         </div>
-        {attrText && (
-          <div
-            style={{
-              fontSize: 22,
-              fontWeight: FONT.weight.medium,
-              color: colors.muted,
-              backgroundColor: isDark ? "rgba(255,255,255,0.06)" : "rgba(0,0,0,0.05)",
-              padding: "3px 16px",
-              borderRadius: RADIUS.full,
-              letterSpacing: 1,
-            }}
-          >
-            {attrText}
-          </div>
-        )}
       </div>
 
       {/* テーブル */}

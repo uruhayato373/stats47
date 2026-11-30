@@ -160,6 +160,8 @@ export function deriveCalculatedRows({
       value: roundToPlaces(raw, decimalPlaces),
       unit: config.unit,
       rank: null,
+      // 市区町村の行は県コードを持つ (分子の行から引き継ぐ。都道府県の行には無い)
+      ...(num.prefectureCode ? { prefectureCode: num.prefectureCode } : {}),
     });
   }
 
@@ -185,11 +187,12 @@ export function buildCalculatedPayload(
   rows: SingleEntityRow[],
   recipe: NonNullable<StatsValuesPayload["meta"]>["recipe"],
   generatedAt: string,
+  entityKind: "prefecture" | "city" = "prefecture",
 ): StatsValuesPayload {
   const years = rows.map((r) => r.yearCode).sort();
   return {
     metricKey: config.key,
-    entityKind: "prefecture",
+    entityKind,
     rows,
     meta: {
       rowCount: rows.length,

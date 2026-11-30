@@ -141,6 +141,9 @@ suffix で確定できないとき**だけ**これに fallback ディスパッ�
 `rebuild-scatter-data.mjs` が指標と年の指定から R2 の観測値で作り直し、公開中の図と照らす。
 本文と図の点データ・出典の版は private R2 `blog-archive/<slug>/` に残る (`archive-blog-articles.mjs`)。
 
+**最新年が指標ごとに違う組 (2026-11-30 オーナー決定)**: 相関 snapshot (`app/correlation/by-ranking-key`) に、すべての指標の組と年の組み合わせを持たせない (組の数が指標数の 2 乗で増える)。
+組が snapshot に無い散布図は、記事ごとにランキングの値 (`app/stats/<key>/values.json`) から点と pearsonR を作り直す。両軸の年が違うときは `axes.x.year` と `axes.y.year` を別に書き、見出しにも両方の年を出す。
+
 ### 表示用の出典 `displaySources` (2026-09-25)
 
 記事末尾の「データ出典」(`DataSourceList`) は source.json から自動で作る。`rankingKey` / `statsDataId` /

@@ -75,7 +75,7 @@ export function generateRootMetadata(): Metadata {
       },
     },
     // AdSense のサイト所有権確認用 meta。広告コードではないため ADSENSE_DISPLAY_ENABLED と独立に出す
-    // (審査中は広告を出さずに所有権だけ確認する。backlog ADSENSE-RESTART-01)
+    // (審査中は広告を出さずに所有権だけ確認する。2026-10-11 に再開済み。配置の見直しは improvements ADSENSE-PLACEMENT-01)
     other: { "google-adsense-account": SITE.adsenseClientId },
   };
 }

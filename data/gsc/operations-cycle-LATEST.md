@@ -1,6 +1,6 @@
 # GSC Operations Cycle — 2026-W47
 
-**Status**: FAIL / **Stage**: monitor / **Generated**: 2026-11-29T19:30:06.161Z
+**Status**: FAIL / **Stage**: monthly / **Generated**: 2026-11-30T01:55:47.735Z
 
 計測週: 2026-W47 / 次週計画: 2026-W49 / 月次: 2026-11
 
@@ -18,8 +18,7 @@
 | url-inspection-freshness | FAIL | latest=2026-11-21, age=9d |
 | submitted-view-freshness | FAIL | latest captured=2026-11-21, age=9d > 8d |
 | weekly-review | PASS | 2026-W47 review の search-growth 節=あり |
-| weekly-plan | PASS | plan=2026-W49, expected=2026-W49 |
-| monthly-plan | PASS | month=2026-11, GSC運用サイクル節=あり |
+| monthly-plan | FAIL | month=2026-12, GSC運用サイクル節=あり |
 | monthly-review-coverage | PASS | 直近4週レビュー 4/4（必要 3以上） |
 
 ## 次のアクション
@@ -29,5 +28,6 @@
 - **search-growth-decision**: npm run search-growth:triage で最大3件を確認し、approve または dismiss を最低1件記録
 - **url-inspection-freshness**: fetch-metrics-weekly の url-inspection job を確認
 - **submitted-view-freshness**: npm run weekly:collect を再実行し、送信済みビューの概要 zip を取り込む
+- **monthly-plan**: /monthly-plan 2026-11
 
 _SSOT: `.claude/config/gsc-operations-cycle.json`_

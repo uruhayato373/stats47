@@ -152,3 +152,43 @@ test("視点には対象の集団と測り方への依存が入っている", ()
   const ids = layers.map((layer) => layer.id);
   assert.ok(ids.includes("population") && ids.includes("measurement"));
 });
+
+// 2026-11 の試行: 数字 1 つの棒が 18 枚並んだ。図の割り当ての形を機械で止める
+const barFigure = (id, over = {}) => ({
+  id, analysis: "analysis:a", template: "grouped-bar", reads: "読む",
+  chart: { rows: "groups", category: "label", unit: "％", series: [{ label: "A", field: "a" }], ...over },
+});
+const figureRun = (figures, rows) => run({ analysis: { ...analysis, stage: "figures" }, figures, summary: { ...summary, groups: rows } });
+const rowsOf = (n) => Array.from({ length: n }, (_, i) => ({ label: `g${i}`, a: i }));
+
+test("FIG-SINGLE-VALUE: 値が 1 つだけの棒の図は止める", () => {
+  const errors = figureRun([barFigure("figure:one")], rowsOf(1));
+  assert.ok(errors.some((e) => e.startsWith("FIG-SINGLE-VALUE") && e.includes("figure:one")));
+});
+
+test("FIG-SINGLE-VALUE: 行か系列が 2 つ以上あれば通る", () => {
+  assert.deepEqual(figureRun([barFigure("figure:rows")], rowsOf(2)), []);
+  const twoSeries = barFigure("figure:series", { series: [{ label: "A", field: "a" }, { label: "B", field: "b" }] });
+  assert.deepEqual(figureRun([twoSeries], rowsOf(1)), []);
+});
+
+test("FIG-SPLIT-ROWS: 同じ行・区分・単位を分けた 2 枚は止める", () => {
+  const errors = figureRun([barFigure("figure:x"), barFigure("figure:y", { series: [{ label: "B", field: "b" }] })], rowsOf(3));
+  assert.ok(errors.some((e) => e.startsWith("FIG-SPLIT-ROWS") && e.includes("figure:x") && e.includes("figure:y")));
+});
+
+test("FIG-SPLIT-ROWS: 単位が違う、行が違う、別の分析の図は分けてよい", () => {
+  assert.deepEqual(figureRun([barFigure("figure:x"), barFigure("figure:y", { unit: "万戸" })], rowsOf(3)), []);
+  assert.deepEqual(figureRun([barFigure("figure:x"), barFigure("figure:y", { rows: "other" })], rowsOf(3)), []);
+  assert.deepEqual(figureRun([barFigure("figure:x"), { ...barFigure("figure:y"), analysis: "analysis:b" }], rowsOf(3)), []);
+});
+
+test("図の形の規則は棒の型だけに掛かる (散布図・chart 未定義は対象外)", () => {
+  const scatter = { id: "figure:s", analysis: "analysis:a", template: "scatter", reads: "読む", chart: { rows: "groups", unit: "％" } };
+  const noChart = { id: "figure:n", analysis: "analysis:a", template: "grouped-bar", reads: "読む" };
+  assert.deepEqual(figureRun([scatter, noChart], rowsOf(1)), []);
+});
+
+test("図の形は図の工程に入ってから見る", () => {
+  assert.deepEqual(run({ figures: [barFigure("figure:one")], summary: { ...summary, groups: rowsOf(1) } }), []);
+});

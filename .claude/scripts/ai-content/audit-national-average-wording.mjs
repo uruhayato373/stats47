@@ -86,9 +86,10 @@ const rows = await pool(keys, async (key) => {
   if (verdict === "replaceable" && prefectureCount > 0) {
     const label = simpleMeanWording(prefectureCount);
     const { row: next } = applyReplacement(row, label, { hasPublishedNational });
-    const was = auditRow(row);
-    const now = auditRow(next);
-    result.auditBefore = was.ok;
+    // 置換前は「全国平均」が残るので national-average-wording で必ず落ちる。ほかの床を通るかだけを比べる
+    const was = auditRow(row, { hasPublishedNational });
+    const now = auditRow(next, { hasPublishedNational });
+    result.auditBefore = was.blockers.every((b) => b.code === "national-average-wording");
     result.auditAfter = now.ok;
     const field = ["insights", "regionalAnalysis"].find((f) => typeof row[f] === "string" && findOccurrences(row[f]).length > 0);
     if (field) result.example = { field, ...exampleSentence(row[field], label) };

@@ -74,8 +74,6 @@ describe("toRankingItemForDisplay", () => {
       ...baseItem,
       title: "タイトル",
       subtitle: "サブタイトル",
-      demographicAttr: "総数",
-      normalizationBasis: "人口",
       unit: "件",
       visualization: { domain: { mode: 'extent' },
     classification: { method: 'equal-interval', classes: 5 }, trendDomain: { mode: 'extent', padding: 0.08 }, comparisonDomain: { mode: 'extent', padding: 0.05 },
@@ -88,8 +86,6 @@ describe("toRankingItemForDisplay", () => {
 
     expect(result.title).toBe("タイトル");
     expect(result.subtitle).toBe("サブタイトル");
-    expect(result.demographicAttr).toBe("総数");
-    expect(result.normalizationBasis).toBe("人口");
     expect(result.unit).toBe("件");
     expect(result.visualization?.colorScheme).toBe("interpolateReds");
   });
@@ -97,8 +93,6 @@ describe("toRankingItemForDisplay", () => {
   it("optional フィールドが未設定の場合は undefined になること", () => {
     const result = toRankingItemForDisplay(baseItem);
     expect(result.subtitle).toBeUndefined();
-    expect(result.demographicAttr).toBeUndefined();
-    expect(result.normalizationBasis).toBeUndefined();
     expect(result.visualization).toEqual(baseItem.visualization);
   });
 

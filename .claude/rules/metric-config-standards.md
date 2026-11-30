@@ -516,6 +516,10 @@ cdCat03 以降が落ちて多系列が混入し、`source`/`note` が param に�
 分子・分母から計算して作る metric。現在 3 件 (`disposable-income-after-rent` /
 `real-disposable-income` / `engel-coefficient`)。
 
+粒度は `config.entities` が決める。`entities` に `prefecture` があれば `values.json`、`city` があれば `cities.json` を、
+分子・分母の同じ粒度の観測値から作る (市区町村だけの計算型は `manufacturing-shipment-amount-per-establishment-city`、
+2026-11-30 MUNI-SIZE-RANKING-01)。年は分子・分母の両方に行がある年だけで、年をずらして割らない。検査 (m) は都道府県の値を持つ指標だけを見る。
+
 ### 生成は sync-snapshots の `calculated-stats` task が行う
 
 **2026-08-05 まで、計算結果を `app/stats/<key>/values.json` に書く工程はどこにも無かった。**

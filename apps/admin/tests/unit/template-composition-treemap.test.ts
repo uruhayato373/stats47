@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import sharp from 'sharp';
 import { renderTreemapChart, squarify } from '@/lib/template-composition-treemap';
-import { CHART_THEMES } from '../../../remotion/src/features/data-cards/chart-theme';
+import { findTemplateFontFloorDefects } from '@stats47/svg-builder/lint/svg-lint.mjs';
+import { CHART_THEMES, TEMPLATE_MIN_FONT_SIZE } from '../../../remotion/src/features/data-cards/chart-theme';
 import { RANKING_SAMPLE_PRESENTATION } from '@/lib/template-ranking-data';
 import { assertMinimalChartCopy } from '@stats47/ops/media/image-copy.mjs';
 
@@ -41,6 +42,17 @@ describe('treemap type', () => {
       expect(await sharp(png).metadata()).toMatchObject({ width: 1080, height: 1350 });
     }
     expect(renderTreemapChart(chart, CHART_THEMES.dark)).toContain('data-theme="dark"');
+  });
+
+  // CHART-AXIS-READABILITY-01: 項目名は 22〜、割合は 18〜 で描かれ、型の文字の下限 30 を下回っていた
+  it('names and shares are drawn at the template font floor or larger, and parts that cannot fit stay unnamed', () => {
+    for (const theme of Object.values(CHART_THEMES)) {
+      const svg = renderTreemapChart(chart, theme);
+      const sizes = [...svg.matchAll(/<text\b[^>]*\bfont-size="([\d.]+)"/g)].map((m) => Number(m[1]));
+      expect(sizes.length).toBeGreaterThan(0);
+      expect(Math.min(...sizes)).toBeGreaterThanOrEqual(TEMPLATE_MIN_FONT_SIZE);
+      expect(findTemplateFontFloorDefects(svg)).toEqual([]);
+    }
   });
 
   it.each([

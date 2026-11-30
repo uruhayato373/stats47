@@ -143,9 +143,7 @@ export function RankingKeyPageClient({
     // (2026-11-26 オーナー決定。地図の下と本文の先頭に常に出していた説明を畳んだ)。
     const { subtitle: definitionalSubtitle, note: subtitleNote } =
         classifyRankingSubtitle(displayInfo.subtitle);
-    const definitionDetail = [definitionalSubtitle, displayInfo.demographicAttr]
-        .filter(Boolean)
-        .join("・") || null;
+    const definitionDetail = definitionalSubtitle || null;
     // データ注釈の正規ソースは config.note → item.annotation (Phase 4 metadata refresh)。
     // annotation があれば優先し、未移行 metric は subtitle ヒューリスティックを fallback。
     const configNote = rankingItem.annotation?.trim()

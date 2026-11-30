@@ -22,10 +22,31 @@ export function assertPublicCoverPixels(actual, expected) {
   return { meanPixelError, largeDeltaFraction };
 }
 
+/**
+ * note's palette quantisation spreads a small error over the whole image; a sibling article of the same template
+ * differs only in a few small text areas, which a whole-image mean hides (2026-11-04: b-ref-prc-a48/a50 passed).
+ * Reject when any block's own mean error is far above anything quantisation produces.
+ */
+const BLOCK = 32, BLOCK_MAE_LIMIT = 30;
+export function assertNoLocalizedChange(actual, expected, width, height, channels = 3) {
+  for (let top = 0; top < height; top += BLOCK) for (let left = 0; left < width; left += BLOCK) {
+    let delta = 0, count = 0;
+    for (let y = top; y < Math.min(top + BLOCK, height); y++) for (let x = left; x < Math.min(left + BLOCK, width); x++)
+      for (let c = 0; c < channels; c++, count++) delta += Math.abs(actual[(y * width + x) * channels + c] - expected[(y * width + x) * channels + c]);
+    if (delta / count > BLOCK_MAE_LIMIT)
+      throw Error(`public image differs: block MAE=${delta / count} at ${left},${top}`);
+  }
+}
+
 /** Compare a note delivery with the adopted original. A mismatch is a result, not a crash: archive keeps the observed copy. */
 export async function comparePublicCover(publicBytes, approvedBytes) {
   const pixels = (bytes) => sharp(bytes).resize(1280, 670).removeAlpha().raw().toBuffer();
-  try { return { matched: true, ...assertPublicCoverPixels(await pixels(publicBytes), await pixels(approvedBytes)) }; }
+  try {
+    const [actual, expected] = [await pixels(publicBytes), await pixels(approvedBytes)];
+    const whole = assertPublicCoverPixels(actual, expected);
+    assertNoLocalizedChange(actual, expected, 1280, 670);
+    return { matched: true, ...whole };
+  }
   catch (error) {
     if (!error.message.startsWith('public image differs')) throw error;
     return { matched: false, reason: error.message };

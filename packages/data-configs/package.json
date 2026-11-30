@@ -101,6 +101,11 @@
       "import": "./src/unit/index.ts",
       "require": "./src/unit/index.ts"
     },
+    "./year-names": {
+      "types": "./src/year-names.ts",
+      "import": "./src/year-names.ts",
+      "require": "./src/year-names.ts"
+    },
     "./prominence": {
       "types": "./src/prominence/index.ts",
       "import": "./src/prominence/index.ts",

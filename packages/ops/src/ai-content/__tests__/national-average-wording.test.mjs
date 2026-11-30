@@ -93,9 +93,10 @@ test("★置換後の行は audit-ai-content の床を通る (置換前に通っ
   const { row: next } = applyReplacement(row, LABEL);
   const after = auditRow(next);
   assert.equal(classifyRow(next).verdict, "none");
+  assert.equal(before.blockers.some((b) => b.code === "national-average-wording"), true, "置換前は「全国平均」で止まる");
   assert.deepEqual(
     after.blockers.map((b) => b.code),
-    before.blockers.map((b) => b.code),
-    "置換で blocker が増えも減りもしない",
+    before.blockers.map((b) => b.code).filter((code) => code !== "national-average-wording"),
+    "置換で national-average-wording だけが消え、ほかの blocker は増えも減りもしない",
   );
 });

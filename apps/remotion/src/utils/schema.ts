@@ -115,8 +115,6 @@ export const RankingHeroOgpSchema = CommonPreviewSchema.extend({
     subtitle: z.string().optional(),
     unit: z.string(),
     yearName: z.string().optional(),
-    demographicAttr: z.string().optional(),
-    normalizationBasis: z.string().optional(),
   }).optional(),
   entries: z.array(z.object({
     rank: z.number(),

@@ -51,10 +51,7 @@ export const RankingChartDashboard = async ({
         const series = aggregateMetricTimeseries(payload.rows, area.areaCode);
         const unit = payload.rows.find((row) => row.unit)?.unit;
         if (!unit) throw new Error('Missing metric unit: ' + key);
-        const label =
-          labels?.[index] ??
-          metadata.data.demographicAttr ??
-          metadata.data.title;
+        const label = labels?.[index] ?? metadata.data.title;
         const name =
           series.source === 'average' ? label + '（都道府県平均）' : label;
         const rows: StatsSchema[] = series.points.map((point) => ({

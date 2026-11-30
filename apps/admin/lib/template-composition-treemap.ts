@@ -1,6 +1,6 @@
 import type { MetricPresentation } from '@stats47/types';
 import { BRAND } from '../../web/src/features/ogp/brand';
-import { LIGHT_THEME, mixColor, toHex, type ChartTheme } from '../../remotion/src/features/data-cards/chart-theme';
+import { LIGHT_THEME, TEMPLATE_MIN_FONT_SIZE, mixColor, toHex, type ChartTheme } from '../../remotion/src/features/data-cards/chart-theme';
 import { resolveMetricColor } from '../../remotion/src/features/data-cards/tile-scale';
 import { labelColor } from './template-composition-stacked';
 import { SAMPLE_FRAME, escapeXml, fitTitleSize, sampleBodyTop, sampleFrame, textWidth } from './template-sample-frame';
@@ -67,7 +67,7 @@ export function squarify(items: { label: string; value: number }[], width: numbe
 // Share bands: the largest parts in the full metric colour, small parts close to the paper.
 const SHARE_BANDS = [[0.2, 0], [0.05, 0.3], [0.02, 0.55], [0, 0.75]] as const;
 const LABEL_MAX = 56;
-const LABEL_MIN = 22;
+const LABEL_MIN = TEMPLATE_MIN_FONT_SIZE;
 const SHARE_RATIO = 0.8;
 const INSET = 12;
 
@@ -89,10 +89,11 @@ export function renderTreemapChart(chart: TreemapChart, theme: ChartTheme = LIGH
     const pct = (share * 100).toFixed(1) + '%';
     const ink = labelColor(fill);
     // The name and its share only where both fit inside the rectangle; small parts stay unnamed.
-    for (let size = Math.min(LABEL_MAX, Math.floor(Math.sqrt(r.w * r.h) / 6)); size >= LABEL_MIN; size -= 2) {
-      const fits = Math.max(textWidth(r.label, size), textWidth(pct, size * SHARE_RATIO)) + INSET * 2 <= r.w && size * (1 + SHARE_RATIO) + INSET * 3 <= r.h;
+    for (let size = Math.min(LABEL_MAX, Math.max(LABEL_MIN, Math.floor(Math.sqrt(r.w * r.h) / 6))); size >= LABEL_MIN; size -= 2) {
+      const shareSize = Math.max(LABEL_MIN, Math.round(size * SHARE_RATIO));
+      const fits = Math.max(textWidth(r.label, size), textWidth(pct, shareSize)) + INSET * 2 <= r.w && size + shareSize + INSET * 3 <= r.h;
       if (!fits) continue;
-      return `<g data-part="${escapeXml(r.label)}" data-value="${r.value}">${rect}<text x="${(x + INSET).toFixed(1)}" y="${(y + INSET + size * 0.9).toFixed(1)}" font-size="${size}" font-weight="700" fill="${ink}">${escapeXml(r.label)}</text><text x="${(x + INSET).toFixed(1)}" y="${(y + INSET * 2 + size * (0.9 + SHARE_RATIO)).toFixed(1)}" font-size="${Math.round(size * SHARE_RATIO)}" fill="${ink}">${pct}</text></g>`;
+      return `<g data-part="${escapeXml(r.label)}" data-value="${r.value}">${rect}<text x="${(x + INSET).toFixed(1)}" y="${(y + INSET + size * 0.9).toFixed(1)}" font-size="${size}" font-weight="700" fill="${ink}">${escapeXml(r.label)}</text><text x="${(x + INSET).toFixed(1)}" y="${(y + INSET * 2 + size * 0.9 + shareSize).toFixed(1)}" font-size="${shareSize}" fill="${ink}">${pct}</text></g>`;
     }
     return `<g data-part="${escapeXml(r.label)}" data-value="${r.value}">${rect}</g>`;
   }).join('');

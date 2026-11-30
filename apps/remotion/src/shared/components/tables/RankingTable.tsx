@@ -50,11 +50,7 @@ export const RankingTable: React.FC<RankingTableProps> = ({
     ? `${meta.yearName} 都道府県ランキング`
     : "都道府県ランキング";
   const line2 = displayTitle || meta.title;
-  const attrParts: string[] = [];
-  if (meta.subtitle) attrParts.push(meta.subtitle);
-  if (meta.demographicAttr) attrParts.push(meta.demographicAttr);
-  if (meta.normalizationBasis) attrParts.push(meta.normalizationBasis);
-  const attrText = attrParts.join("・");
+  const attrText = meta.subtitle ?? "";
 
   return (
     <AbsoluteFill

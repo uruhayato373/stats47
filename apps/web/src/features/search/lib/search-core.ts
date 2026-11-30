@@ -15,8 +15,6 @@ export const STORE_FIELDS: string[] = [
   "categoryKey",
   "tags",
   "subtitle",
-  "demographicAttr",
-  "normalizationBasis",
   "latestYear",
   "publishedAt",
   "updatedAt",
@@ -34,8 +32,6 @@ export const MINISEARCH_OPTIONS = {
 type RawResult = SearchDocument & {
   score?: number;
   subtitle?: string;
-  demographicAttr?: string;
-  normalizationBasis?: string;
   latestYear?: string;
   tags?: string[];
 };
@@ -90,8 +86,6 @@ export function buildSearchResponse(
     category: r.category,
     tags: r.tags,
     subtitle: r.subtitle,
-    demographicAttr: r.demographicAttr,
-    normalizationBasis: r.normalizationBasis,
     latestYear: r.latestYear,
     score: r.score,
     publishedAt: r.publishedAt,

@@ -54,6 +54,12 @@ describe('category page featured ranking cards', () => {
     expect(PAGE).not.toContain('prefMap');
   });
 
+  it('名前の一覧は表の先頭 1 ページに出ない分だけ (表と同じリンクを重ねない・duplicate_link_ratio)', () => {
+    expect(PAGE).toContain('allItems.slice(CATEGORY_RANKING_TABLE_PAGE_SIZE)');
+    expect(PAGE).toContain('unlistedItems.length > 0');
+    expect(PAGE).not.toMatch(/allItems\.map\(\(item\) => \(\s*<RailNavRow/);
+  });
+
   it('パンくずと簡潔な見出しをメイン領域に置く', () => {
     expect(PAGE).toContain('<Breadcrumbs');
     expect(PAGE).toContain('<PageHeader');

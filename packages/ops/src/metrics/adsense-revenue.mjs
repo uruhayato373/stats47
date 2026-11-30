@@ -2,7 +2,7 @@
  * AdSense の週次収益を NSM 節と KPI `ad-yield` へ渡す (純関数)。
  *
  * AdSense は 2026-08-29 に本番から外し、2026-10-11 15:43 JST に新アカウント (pub-9055416085403520) の
- * 手動枠 11 ユニットで再開した (backlog `ADSENSE-RESTART-01`)。週キーは確定 7 日 (日曜〜土曜) で、
+ * 手動枠 11 ユニットで再開した (2026-10-11 に再開済み。配置の見直しは improvements `ADSENSE-PLACEMENT-01`)。週キーは確定 7 日 (日曜〜土曜) で、
  * 再開日を含む最初の週は 2026-W42 (10-11〜10-17。初日は 15:43 以降だけ配信)。
  *
  * - 再開前の週 (`< ADSENSE_LIVE_SINCE_WEEK`) は配信していないので ¥0 と言い切る
@@ -37,7 +37,7 @@ export function adsenseRevenueLine({ history, week }) {
   if (earnings == null) {
     return (
       `- AdSense: **判定不能**（AdSense の history.csv に ${week} の行が無い。週次取得の失敗か API の権限切れ。` +
-      "fetch-metrics-weekly.yml の「Fetch AdSense snapshot」と ADSENSE-RESTART-01 を確認する）"
+      "fetch-metrics-weekly.yml の「Fetch AdSense snapshot」と ADSENSE-PLACEMENT-01 を確認する）"
     );
   }
   const row = history.find((r) => r.week === week);

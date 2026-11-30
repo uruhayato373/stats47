@@ -2,7 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { assertMinimalChartCopy } from '@stats47/ops/media/image-copy.mjs';
 import { rankingChartFromArticleData } from '../../lib/type-chart-input';
 import { fetchPrefectures } from '@stats47/area';
-import { CHART_THEMES } from '../../../remotion/src/features/data-cards/chart-theme';
+import { findTemplateFontFloorDefects } from '@stats47/svg-builder/lint/svg-lint.mjs';
+import { CHART_THEMES, TEMPLATE_MIN_FONT_SIZE } from '../../../remotion/src/features/data-cards/chart-theme';
 import { prefectureChordNodes, regionChordNodes, renderChordChart, type MigrationPair } from '@/lib/template-chord';
 import { renderTileMapChart } from '@/lib/template-ranking-tile-map';
 
@@ -33,6 +34,15 @@ describe('コード図の型', () => {
       expect(svg).toContain(`data-theme="${theme.name}"`);
       for (const node of data.nodes) expect(svg).toContain(`>${node.label}</text>`);
       expect(() => assertMinimalChartCopy(svg)).not.toThrow();
+    }
+  });
+  // CHART-AXIS-READABILITY-01: 県別の名前は 23 で描かれ、型の文字の下限 30 を下回っていた
+  it.each([['地方別', regionChordNodes(pairs)], ['都道府県別', prefectureChordNodes(pairs, names)]] as const)('%s の文字は型の下限を下回らない', (_, data) => {
+    for (const theme of [CHART_THEMES.light, CHART_THEMES.dark]) {
+      const svg = renderChordChart({ ...head, ...data }, theme);
+      const sizes = [...svg.matchAll(/<text\b[^>]*\bfont-size="([\d.]+)"/g)].map((m) => Number(m[1]));
+      expect(Math.min(...sizes)).toBeGreaterThanOrEqual(TEMPLATE_MIN_FONT_SIZE);
+      expect(findTemplateFontFloorDefects(svg)).toEqual([]);
     }
   });
   it('行列と項目の数が違えば描かない', () => {
