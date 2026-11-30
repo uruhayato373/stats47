@@ -27,6 +27,7 @@ import { loadSnapshot } from './lib/archive.mjs';
 import { parseNierAchievement, pdfToText } from './lib/parse-nier-achievement.mjs';
 
 const { readXlsxSheet } = requireTs('../../../data-configs/scripts/lib/read-xlsx-sheet.ts', import.meta.url);
+const { to2DigitPrefCode } = requireTs('../../../area/src/utils/area-code.ts', import.meta.url);
 const { buildRecipe } = requireTs('../../../data-configs/src/recipe.ts', import.meta.url);
 const { parseStatsValuesPayload } = requireTs('../../../stats-r2/src/schemas.ts', import.meta.url);
 
@@ -142,7 +143,7 @@ export async function readObservations({ cache, root = ROOT }) {
     for (const sheet of SHEETS[school]) {
       const rates = overallRates(await readXlsxSheet(body, sheet));
       const subject = SUBJECTS.find((s) => s.school === (school === 'p' ? 'elementary' : 'junior-high') && s.subject === sheet);
-      observations.set(`${PUBLISHED_YEAR}:${subject.id}:${prefecture}000`, rates.prefecture);
+      observations.set(`${PUBLISHED_YEAR}:${subject.id}:${PREFECTURES.find((p) => to2DigitPrefCode(p.prefCode) === prefecture).prefCode}`, rates.prefecture);
       national.set(subject.id, (national.get(subject.id) ?? new Set()).add(rates.national));
     }
   }

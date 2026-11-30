@@ -1,8 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { PREFECTURES } from '../../../../area/mirror/prefectures.cjs';
+import { require as requireTs } from 'tsx/cjs/api';
 import { aggregateRoadRows } from '../lib/parse-road-annual-report.mjs';
 import { compareRoadValues, roadValues } from '../compare-road-annual-report.mjs';
+
+const { to2DigitPrefCode } = requireTs('../../../../area/src/utils/area-code.ts', import.meta.url);
 
 const CITY_CODES = ['0110', '0410', '1110', '1210', '1410', '1413', '1415', '1510', '2210', '2213', '2310', '2610', '2710', '2714',
   '2810', '3310', '3410', '4010', '4013', '4310'];
@@ -17,7 +20,7 @@ function sheet({ title = '<<合　　　　　　　　　　計>>' } = {}) {
     [6, row({ P: '計' })],
   ]);
   let number = 9;
-  for (const p of PREFECTURES) rows.set(number++, row({ A: `${p.prefCode.slice(0, 2)}${p.prefName}`, B: 1000, P: 300, Q: 500, R: 200 }));
+  for (const p of PREFECTURES) rows.set(number++, row({ A: `${to2DigitPrefCode(p.prefCode)}${p.prefName}`, B: 1000, P: 300, Q: 500, R: 200 }));
   for (const code of CITY_CODES) rows.set(number++, row({ A: `${code}市`, B: 100, P: 30, Q: 50, R: 20 }));
   const count = PREFECTURES.length + CITY_CODES.length / 10;
   rows.set(number, row({ A: '合　　計', B: count * 1000, P: count * 300, Q: count * 500, R: count * 200 }));

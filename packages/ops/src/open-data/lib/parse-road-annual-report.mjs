@@ -11,11 +11,12 @@ import { require as requireTs } from 'tsx/cjs/api';
 import { PREFECTURES } from '../../../../area/mirror/prefectures.cjs';
 
 const { readXlsxSheet } = requireTs('../../../../data-configs/scripts/lib/read-xlsx-sheet.ts', import.meta.url);
+const { to2DigitPrefCode } = requireTs('../../../../area/src/utils/area-code.ts', import.meta.url);
 
 const DESIGNATED_CITY_ROWS = 20;
 const ROUNDING_METERS = 5;
 const PREF_ROW = /^(\d{2})\s*[^\d\s]/;
-const CITY_ROW = /^(\d{4})\s*[^\d\s]/;
+const CITY_ROW = /^((\d{2})\d{2})\s*[^\d\s]/; // 2 番目の組は県の番号
 const compact = (value) => String(value ?? '').replace(/\s/g, '');
 // 表の種類の見出しは括弧の種類と重ね方 (<< >> や 〈 〉) が表ごとに違うので、括弧を外して比べる
 const bare = (value) => compact(value).replace(/[<>《》〈〉＜＞（）()]/g, '');
@@ -39,7 +40,7 @@ function assertHeader(rows, title) {
  */
 export function aggregateRoadRows(rows, { title }) {
   assertHeader(rows, title);
-  const byPref = new Map(PREFECTURES.map((p) => [p.prefCode.slice(0, 2), { length: 0, paved: 0, seen: false }]));
+  const byPref = new Map(PREFECTURES.map((p) => [to2DigitPrefCode(p.prefCode), { length: 0, paved: 0, seen: false }]));
   const prefRows = new Set();
   const cityRows = new Set();
   let total;
@@ -62,7 +63,7 @@ export function aggregateRoadRows(rows, { title }) {
     assert.ok(paved <= length + ROUNDING_METERS, `row ${rowNumber} (${label}): 舗装 ${paved} exceeds 実延長計 ${length}`);
     if (isTotal) { total = { length, paved }; continue; }
     const code = (city ?? pref)[1];
-    const target = byPref.get(code.slice(0, 2));
+    const target = byPref.get(city ? city[2] : code);
     assert.ok(target, `unknown prefecture code ${label}`);
     const seen = city ? cityRows : prefRows;
     assert.ok(!seen.has(code), `duplicate row ${label}`);
@@ -75,7 +76,7 @@ export function aggregateRoadRows(rows, { title }) {
   assert.equal(cityRows.size, DESIGNATED_CITY_ROWS, `designated city rows: ${cityRows.size}`);
   assert.ok(total, 'total row (合計) not found');
   const result = PREFECTURES.map((p) => {
-    const { length, paved } = byPref.get(p.prefCode.slice(0, 2));
+    const { length, paved } = byPref.get(to2DigitPrefCode(p.prefCode));
     return { areaCode: p.prefCode, areaName: p.prefName, length, paved };
   });
   for (const field of ['length', 'paved']) {
