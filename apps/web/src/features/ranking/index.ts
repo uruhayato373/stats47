@@ -27,7 +27,7 @@ export {
   resolveFeaturedRankingCardModel,
 } from "./utils/resolve-featured-ranking-card";
 export type { FeaturedRankingCardModel } from "./utils/resolve-featured-ranking-card";
-export { CategoryRankingTable } from "./components/CategoryRankingList";
+export { CATEGORY_RANKING_TABLE_PAGE_SIZE, CategoryRankingTable } from "./components/CategoryRankingList";
 export type { CategoryRankingListItem } from "./components/CategoryRankingList";
 export {
     RankingHeaderPanel,

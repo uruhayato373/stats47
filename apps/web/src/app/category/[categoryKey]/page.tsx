@@ -38,6 +38,7 @@ import { listArticlesByTagKey, readPopularArticlesFromR2 } from '@/features/blog
 import { findCategoryByKey } from '@/features/category/server';
 import { PortalBlogCard } from '@/features/home-portal';
 import {
+  CATEGORY_RANKING_TABLE_PAGE_SIZE,
   FeaturedRankingCard,
   CategoryRankingTable,
   SurveyCard,
@@ -208,6 +209,8 @@ export default async function CategoryPage({ params }: PageProps) {
         : {}),
     };
   });
+  // 表の先頭 1 ページに出ない分 (名前の一覧で補うのはここだけ。表と同じリンクを重ねない)
+  const unlistedItems = allItems.slice(CATEGORY_RANKING_TABLE_PAGE_SIZE);
   // 話題で絞り込める一覧にする (調査ハブと同じ部品。旧: 話題ごとの箱を 2 列に並べていた。2026-11-03)
   const topicOptions =
     categoryTopics.length > 0
@@ -404,17 +407,21 @@ export default async function CategoryPage({ params }: PageProps) {
         >
           <CategoryRankingTable items={allItems} topicOptions={topicOptions} />
         </SectionCard>
-        {/* 表はページ送りなので、サーバーの HTML に出るリンクは先頭 20 件だけになる。全件のリンクを畳んだ一覧で
-            出し、検索エンジンと JavaScript 無しの閲覧でも全ランキングへ辿れるようにする (GSC-INTERNAL-DISCOVERY-01) */}
-        <RailCard title={`全 ${allItems.length} 件を名前の一覧で見る`} collapsible bodyClassName="p-0">
-          <nav aria-label="すべてのランキング (名前の一覧)" className="grid gap-x-5 px-4 pb-3 sm:grid-cols-2">
-            {allItems.map((item) => (
-              <RailNavRow key={item.rankingKey} href={hrefFor('ranking', { rankingKey: item.rankingKey })} chevron={false}>
-                {item.title}
-              </RailNavRow>
-            ))}
-          </nav>
-        </RailCard>
+        {/* 表はページ送りなので、サーバーの HTML に出るリンクは先頭 1 ページ分だけになる。表に出ない残りだけを畳んだ一覧で
+            出し、検索エンジンと JavaScript 無しの閲覧でも全ランキングへ辿れるようにする (GSC-INTERNAL-DISCOVERY-01)。
+            表と同じリンクを全件重ねて出すと duplicate_link_ratio が error になった (2026-11-28 の監査で energy・ict)。
+            表の 1 ページに収まるカテゴリは表がすべてのリンクを持つので一覧は出さない */}
+        {unlistedItems.length > 0 && (
+          <RailCard title={`残り ${unlistedItems.length} 件を名前の一覧で見る`} collapsible bodyClassName="p-0">
+            <nav aria-label="表に出ていないランキング (名前の一覧)" className="grid gap-x-5 px-4 pb-3 sm:grid-cols-2">
+              {unlistedItems.map((item) => (
+                <RailNavRow key={item.rankingKey} href={hrefFor('ranking', { rankingKey: item.rankingKey })} chevron={false}>
+                  {item.title}
+                </RailNavRow>
+              ))}
+            </nav>
+          </RailCard>
+        )}
       </PageSections>
 
       {/* 広告の段 (PR が先頭。モバイルは PR) */}

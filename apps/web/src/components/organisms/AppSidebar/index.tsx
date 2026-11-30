@@ -16,7 +16,8 @@
  *   テーマのリンクは左線付きで字下げした子に並べる
  * - 主要ナビ・カテゴリ・テーマの系統の項目にはすべて lucide のアイコンを付ける (カテゴリは categories.ts の icon)
  * - 下端 (SidebarFooter) は置かない。テーマ一覧 (/themes) は主要ナビの「テーマ」から入る
- * - 閉じている間もリンクは hidden="until-found" で SSR の HTML に残す
+ * - 閉じている間もリンクは hidden="until-found" で SSR の HTML に残す。ただし本文がテーマの一覧のページ
+ *   (/themes・/japan。THEME_INDEX_PATHS) ではテーマのグループごと出さない (本文と同じリンクの重複を避ける)
  * - 広告は置かない (ルートの body に google-anno-skip を付けてある)
  * - `cookies()` / `headers()` は呼ばない (SSG 維持: .claude/rules/nextjs-ssg-preservation.md)
  * - サイドバー部品は sidebar-shell.tsx (1 つの client モジュール) から import する (RSC payload の参照を寄せる)
@@ -250,7 +251,7 @@ export function AppSidebar() {
               </SidebarMenu>
             </SidebarGroupContent>
           </SidebarGroup>
-          <SidebarCollapsibleGroup label="テーマ" hrefs={themeHrefs}>
+          <SidebarCollapsibleGroup label="テーマ" hrefs={themeHrefs} hideOnThemeIndex>
             <SidebarGroupContent>
               <SidebarMenu>
                 {themeSections.map(({ id, label, icon: Icon, items }) => (

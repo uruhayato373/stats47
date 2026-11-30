@@ -7,7 +7,8 @@
  * - SidebarNavContent / SidebarNavSurface: 導線名 (nav_surface) を PC の 'sidebar' / Sheet の 'sidebar-mobile' で付け分ける
  * - SidebarNavLink: 1 項目のリンク。現在地の印と、Sheet で押したときに閉じる処理だけを持つ
  * - SidebarNavSubLink: 開閉できる項目の下に並ぶリンク (SidebarMenuSubButton)。役割は SidebarNavLink と同じ
- * - SidebarCollapsibleGroup: グループ (カテゴリ・テーマ) の開閉。既定は開き、利用者が閉じられる
+ * - SidebarCollapsibleGroup: グループ (カテゴリ・テーマ) の開閉。既定は開き、利用者が閉じられる。
+ *   hideOnThemeIndex を付けたグループは、本文がテーマの一覧のページ (THEME_INDEX_PATHS) では出さない
  * - SidebarCollapsibleItem: テーマの 5 系統の開閉 (テンプレートの nav-collapse)。既定は閉じ、現在地を含むときだけ開く
  *
  * リンクの並びと href はサーバー側の AppSidebar (index.tsx) が組み立てる。ここではテーマ定義など
@@ -41,7 +42,7 @@ import Link from '@/components/atoms/SiteLink';
 
 import { navSurfaceProps } from '@/lib/analytics/events';
 
-import { getActiveSidebarHref } from './site-navigation';
+import { getActiveSidebarHref, isThemeIndexPath } from './site-navigation';
 
 const ActiveHrefContext = createContext<string | null>(null);
 
@@ -180,14 +181,19 @@ export function SidebarCollapsibleGroup({
   label,
   hrefs,
   defaultOpen = true,
+  hideOnThemeIndex = false,
   children,
 }: {
   label: string;
   hrefs: readonly string[];
   defaultOpen?: boolean;
+  /** true なら、本文がテーマの一覧のページではこのグループごと出さない (本文と同じリンクを重ねない) */
+  hideOnThemeIndex?: boolean;
   children: React.ReactNode;
 }) {
   const [open, setOpen] = useOpenOnActive(hrefs, defaultOpen);
+  const pathname = usePathname() ?? '';
+  if (hideOnThemeIndex && isThemeIndexPath(pathname)) return null;
 
   return (
     <Collapsible open={open} onOpenChange={setOpen} className="group/collapsible">
