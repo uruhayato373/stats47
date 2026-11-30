@@ -1451,6 +1451,7 @@ updated: 2026-11-01
 - **決定 (2026-10-26 オーナー)**: 削減する。次: `r2-maintenance.yml` の `mode: du` (dry-run) で doboku-note-archive の内訳を取り、削減範囲の案と削減量を出してオーナーが範囲を承認する。承認後に `[target: -N GB]` 付きの行を improvements.md へ起票する (このカードはそのとき削除)。
 - **2026-11-30 の確認**: 前提の容量が古い。11-28 の `data/cloudflare/history.csv` は合計 100.7GB (stats47 バケット 81.68GB・doboku-note-archive 9.11GB)。archive を消しても無料枠 10GB は超えたまま。r2-maintenance の最終実行は 11-16 で archive の内訳は無い
 - **2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: 削減の前に archive の内訳 (du) を取る。無料枠 10GB 超えは archive だけでは解消しない (stats47 は 81.68GB) / R2 正本
+- **2026-11-30 の是正 (オーナー承認)**: `r2-maintenance.yml` の du (run 46353277734) で、stats47 バケット約 79GB のうち古いビルドの ISR キャッシュ (`incremental-cache/<ビルド ID>/`) が 7 世代・48.37GB と分かった。isr-generations で新しい 3 世代を残し、古い 4 世代 (11-25〜11-26・22,459 件・23.68GB) を削除した (run 46355312827)。削除の後に本番のトップ・ランキング・ブログが 200。残り: ① 世代の削除を定期にするか (今は手で起動) ② gis/mlit-ksj/ の 13.35GB ③ doboku-note-archive 9.11GB。無料枠 10GB はこれだけでは下回らない
 
 ### [REFERENCE-EXPANSION-BLOG-01] 教材の分析企画のうちブログが展開先の 215 件を、記事にする・結ぶ・見送るに振り分ける
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run reference:expansion -- status --channel blog] [起票:2026-10-13] [領域:データ]
