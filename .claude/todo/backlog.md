@@ -32,6 +32,7 @@ updated: 2026-11-01
 並び順が着手順。上限 10 枚 (DG081)。2026-11-01 の月次計画で 13 枚 → 8 枚に整理した後、同日のオーナー判断で Gemini 無料枠の復旧を追加し、子育ての2枚を 🟡 へ移し、家計調査の1枚を 🔴 に上げて 8 枚。サイト重点は家計調査へ変更、商品重点は製造品出荷額を維持。10 月の重点の残り・30 日超の未着手・維持領域のカードは 🟡 へ送った。
 - **全件の照合 (2026-11-30)**: 公開中の 2,170 件を照合し、県別の値・順位の食い違いは 18 件。値の桁違いは actual-income-worker-households-per-month (単位 1/1000)・doctor/physical-therapist-annual-income (10 倍)・convenience-store-sales・dairy-cattle-count で、残りは順位の 1〜2 ずれと丸め。公開前の監査は pref-data-mismatch を blocker で止める (古い公開分が残っている)
 - **追補 (2026-11-30・作り直しの担当の指摘)**: ① 公開前の監査は構造の値と最大値超えしか見ないので、地方内の最高・最低や件数の誤り (例: 非正規雇用率で最下位の県に「次ぐ」) が通る。ほかの公開中の解説にも同じ誤りがありうる ② 年収系 5 件と actual-income は最新年より古い年のままで、stale-year として作り直しに戻る見込み ③ [仮説] コンビニの 2 指標は暦年の年計なのに item の yearName が「年度」の可能性がある。検証: e-Stat の時間軸コードを確かめる
+- **追補 (2026-11-30・内容の審査)**: ③の対象は `data/metrics/convenience-store-sales.ts`・`convenience-store-count-commercial.ts` の `yearFormat` (年度表示。e-Stat 表 0004032502 の時間軸で暦年か確かめて直す)。②の 6 指標 (actual-income・carpenter・doctor・physical-therapist・pilot・public-health-nurse) は最新年より古い年の解説なので、公開しても既定の年の表示に出ない。公開の検査に最新年との照合が無いことも直す候補
 
 ## 🟡 中 — 2〜3ヶ月以内
 
