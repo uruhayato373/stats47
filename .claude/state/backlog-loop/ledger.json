@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T22:35:43.865Z",
+  "updatedAt": "2026-11-30T02:23:18.446Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -15060,8 +15060,8 @@
       "completedAt": "2026-11-25T07:29:58.623Z"
     },
     "BLOG-LINK-410-REMAP-01": {
-      "class": "impl-small",
-      "status": "open",
+      "class": "inbox-triage",
+      "status": "completed",
       "sourceFile": null,
       "title": null,
       "attempts": [
@@ -15077,15 +15077,39 @@
           "evidence": "[1]不具合 [2]重点(サイト) [3]🟡 [4]起票2026-10-10 / verify の fix-broken-internal-links dry-run が it-industry-concentration に 410 リンク 1 件 (gross-prefectural-product-information-communication-h27) を検出。是正は R2 の article.md 更新が要り CI では不可。BLOG-LINKROT-01 の判定に要る GSC coverage 前後比較も記録に無い。行は残す。",
           "failReason": "needs-r2-write-and-gsc-measurement",
           "followUps": []
+        },
+        {
+          "at": "2026-11-30T02:22:57.663Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
+          "failReason": null,
+          "followUps": []
         }
       ],
       "quarantine": {
-        "failCount": 1,
-        "lastReason": "needs-r2-write-and-gsc-measurement",
-        "since": "2026-11-28T22:35:35.382Z"
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
       },
-      "reclassifiedFrom": [],
-      "completedAt": null
+      "reclassifiedFrom": [
+        {
+          "from": "impl-small",
+          "to": "inbox-triage",
+          "at": "2026-11-30T02:22:57.663Z"
+        }
+      ],
+      "completedAt": "2026-11-30T02:22:57.663Z"
     },
     "POPULATION-MUNICIPAL-COVERAGE-01": {
       "class": "impl-large",
@@ -15114,6 +15138,587 @@
       },
       "reclassifiedFrom": [],
       "completedAt": null
+    },
+    "AFFILIATE-MEASUREMENT-GATE-A8-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.266Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.266Z"
+    },
+    "NOTEBOOKLM-SEO-LANE-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.323Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.323Z"
+    },
+    "CORRELATION-SELECTION-VERIFY-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.379Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.379Z"
+    },
+    "NOTE-KML-FUNNEL-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.436Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.436Z"
+    },
+    "MODEL-USAGE-COVERAGE-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.493Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.493Z"
+    },
+    "GSC-SITEMAP-LASTMOD-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.550Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.550Z"
+    },
+    "WEB-PUBLIC-UNUSED-ASSETS-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.607Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.607Z"
+    },
+    "METRIC-HOUSEHOLD-ASSET-SUBTITLE-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.720Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.720Z"
+    },
+    "CRITIC-PATTERN-REGION": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.776Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
+          "failReason": null,
+          "followUps": []
+        },
+        {
+          "at": "2026-11-30T02:23:18.446Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "9 枚を CRITIC-PATTERN-RECUR-01 へ統合 (follow-ups の名指し)",
+          "failReason": null,
+          "followUps": [
+            "CRITIC-PATTERN-RECUR-01"
+          ]
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:23:18.446Z"
+    },
+    "CRITIC-PATTERN-CHART-TEXT": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.833Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.833Z"
+    },
+    "CRITIC-PATTERN-YEAR": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.890Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.890Z"
+    },
+    "CRITIC-PATTERN-STRUCTURE": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:57.948Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:57.948Z"
+    },
+    "CRITIC-PATTERN-VALUE": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:58.006Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:58.006Z"
+    },
+    "CRITIC-PATTERN-DEFINITION": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:58.064Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:58.064Z"
+    },
+    "CRITIC-PATTERN-READER-VALUE": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:58.121Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:58.121Z"
+    },
+    "CRITIC-PATTERN-CAUSAL": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:58.180Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:58.180Z"
+    },
+    "CRITIC-PATTERN-TITLE-PROMISE": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T02:22:58.238Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T02:22:58.238Z"
     }
   }
 }

@@ -104,7 +104,6 @@ updated: 2026-11-25
 - **2026-11-11 実測 (GSC 最終更新 11-06・本番 HTTP・サイトマップ 11 本)**: 11-09 の通知「サイトマップ内のページが登録されない新しい要因」は robots.txt ブロック (58) とリダイレクト (17)。送信済みビューの noindex 578 件は全件が市区町村ページで、クロール日は 8 月〜10-21 (データブック公開 `436f46b43` より前)。robots ブロックは見えた 10 件が市区町村ページでクロール日は 5 月 (解除 5-23 より前)。サイトマップの市区町村 1,741 件から 70 件を Googlebot UA で取得し全件 200・`index, follow`。両方とも 11-11 に GSC で「修正を検証」を開始した (表示: 検証 開始・開始日 2026/11/11)。**次**: 11-25 以降に検証結果の通知と送信済みビューの 2 件数を読む。合格しなければ残った URL の robots メタと HTTP を読み直す。
 
 ### [MUNI-RANKING-EXPANSION-01] 市区町村ランキング拡充 (全量公開 2026-09-01 実施済み・残は SSDS 未使用分)
-
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-09-01] [領域:データ] [待ち:観測] [期日:2026-11-25]
 
 - **owner**: Claude Code (選定・監査) + オーナー (公開承認)
@@ -345,6 +344,121 @@ updated: 2026-11-25
 
 ## 2026-12
 
+### [AFFILIATE-MEASUREMENT-GATE-A8-01] アフィリエイト計測ゲートが A8 の当月成果の欠けと突合不足で止まっている (#1207)
+タグ: [アフィリエイト] [種類:不具合] [実行:sweep] [検証:node .claude/scripts/management/check-alert-triage.mjs] [起票:2026-11-28] [領域:アフィリエイト] [期日:2026-12-06] [待ち:観測]
+
+- **2026-11-30 の棚卸しで annual へ移した**: a8-results.json に 2026-11 の 84 行があり、a8-report-log の hasShortfall は false (11-30 の棚卸し)。12-05 の取得の後の affiliate の run が success なら #1207 を閉じる
+
+- **事象**: 自動アラート #1207 (2026-11-01 起票、11-24 更新) の measurement gate が failure。outcome・portfolio・pilot の全段が `a8-cross-check-shortfall` と `a8-results-month-missing` で blocked。2026-11-28 時点の `data/affiliate/a8-results.json` の月は 2026-08・09・10 だけで、2026-11 の行が無い (updatedAt 2026-11-20T22:35Z)。
+- **判定箇所**: `packages/ops/src/ads/lib/a8-report-period-core.mjs` の 148 行 (`reportLog.crossCheck.hasShortfall`) と 154 行 (当月の結果が無い)。
+- **次**: ① `data/affiliate/a8-report-log.json` の `crossCheck` を読み、不足が収集の取りこぼしか、月替わり直後で当月の行がまだ無いだけかを切り分ける ② 当月の行が無いのが仕様 (成果 0 の月は行を作らない等) なら、ゲートが「当月 0 件」と「当月未取得」を区別するよう直す ③ 取りこぼしなら `a8-report-collector` の収集範囲を直す。
+- **完了条件**: 次の affiliate measurement の run で measurement gate が success になるか、blocked の理由が実測で説明できる別の理由に変わり、#1207 が閉じる。
+
+### [NOTEBOOKLM-SEO-LANE-01] NotebookLM の SEO 文案レーンを初回運用し、Claude レーンと効果を比べる
+タグ: [SEO] [種類:改善] [実行:対話] [検証:node --test packages/ops/src/search-growth/__tests__/notebooklm-seo.test.mjs] [起票:2026-11-29] [領域:サイト] [期日:2026-12-05] [待ち:時期]
+
+- **2026-11-30 の棚卸しで annual へ移した**: 12-05 の土曜の取得で作られる proposals.json を読んで始める
+
+- **経緯**: 2026-11-29 に Claude を使わない SEO 文案レーンを足した。土曜の `npm run weekly:collect` の 6 段目で `.claude/scripts/notebooklm/seo-proposals.mjs` がノートブック「stats47 SEO」(Google 公式のタイトル・スニペットの文書 2 本) に上位 10 ページの seoTitle / seoDescription 案を出させ、検査を通った案を `.local/notebooklm-seo/<日付>/proposals.json` に書く。同日に検索候補の順も AdSense のページ種別収益で重み付けした (`packages/ops/src/search-growth/lib/revenue-weight.mjs`)。同日に 10 件で 3 回試し、検査を足した (検索語・確認済みの 1 位の事実を質問に渡す / 測り方の語・対象範囲の語の欠落と追加を捨てる / 情報を足さない同じ型の言い換えを 3 ページ以上で捨てる)。3 回目は合格 5 件 (ベーコン 2・かまぼこ・ぶどう・砂糖に「1位は○○県」を足す案) で、`audit-seo-meta-facts.ts --only` の事実照合も不一致 0。5 件は worktree `bold-faraday-b84d25` に当てたまま未コミット。分かったこと: 検索語は「パン消費量 都道府県」のように都道府県・消費量で探しているのに、ページは県庁所在市・支出額なので、文面だけではずれを埋められないページが多い。
+- **次**: ① 最初の土曜 (2026-12-05) の proposals.json の合格案を読み、採る案を作業ブランチで `--apply` して develop 向け PR にする ② PR ごとに `improvements.md` へ `[kpi: search-clicks]` と根拠付きの `[target:]` で載せる (active 上限 10) ③ 8 週後 (2027-01-30) に effect-verdict エンジンで NotebookLM 案と Claude の keyword-cycle 案の達成率を比べ、Claude レーンの effort を下げるかをオーナーが決める。
+- **ブログの試行 (2026-11-29、10 件・一時スクリプト)**: 機械の検査は 9 件通ったが、目視で採れるのは `middle-school-height-east-west-puzzle`・`manufacturing-aichi-dominance`・`welfare-expenses-squeeze` の 3 件。本体へ組み込むなら、本文に無い因果・約束の文を止める検査と、記事に当てる経路 (R2・`publish-blog.yml`) が要る。
+- **注意**: 作業フォルダの `data/search-growth/candidates.json` が develop より古いと古い順で選ぶ。土曜の前に作業フォルダを develop に合わせる。
+- **完了条件**: ③ の比較結果と判断が `data/improvement/gsc-improvement/improvement-log.md` に記録される。
+- **NotebookLM の AI 解説 (2026-11-29)**: 手元の経路を足し 3 件試行。機械監査は通るが 3 件中 2 件に地方内の順位・県数の誤り。公開に使うには、地方内の順位と件数を観測値から照合する検査か意味レビューが要る。
+- **2026-11-30 訂正**: ランキング 5 本に当てた「1位は○○県」の文面は、手書きの年・値を禁じる metric-config の検査で develop が落ちたので本番に出す前に戻した。文案レーンは本番データの年・値・県名を書いた案を捨てるように直した。この結果レーンが出せるのは事実を足さない言い換えだけになる。12-05 の初回で採れる案が無ければ、レーンを土曜バッチから外すかを決める。
+
+### [CORRELATION-SELECTION-VERIFY-01] 相関の選び方の規則 (2026-11-26) を本番の作り直し後に確かめる
+タグ: [サイト品質] [種類:改善] [実行:対話] [起票:2026-11-26] [領域:サイト] [期日:2026-12-06] [待ち:観測]
+
+- **2026-11-30 の棚卸しで annual へ移した**: 金曜の correlation-refresh.yml の作り直しの後に R2 を読む
+
+- **起点**: 「相関が高い指標」から地域の単位違い (家計調査の品目 × 県全体の指標)・同じ題名・ほぼ同じデータを外す規則を選定方針に足した (40fe1c969)。配信は main に入って相関データを作り直すまで変わらない (`correlation-refresh.yml` は金曜、または `sync-snapshots.yml` の correlation task)。
+- **次**: 作り直しの後、アクセス上位 20 ページの `app/correlation/by-ranking-key-v2/<key>.json` を読み、①家計調査以外のページに家計調査の品目が 0 件 ②同じ題名の重複 0 件 ③同じ主出典で 0.95 以上が 0 件 ④外れた枠に入った指標が読んで意味の通る組か (上位 3 ページを目で見る) を確かめる。変更前は 400 件中 196 件が規則に当たっていた。
+- **停止条件**: 家計調査のページの一覧が家計調査の品目だけになる。読んで単調なら、家計調査のページに限って規則 A を緩めるかをオーナーに相談する (方針の `excludeCrossGrain`)。
+- **完了条件**: ①〜④ の結果が gsc の improvement-log か、このカードの削除理由に書かれている。
+
+### [NOTE-KML-FUNNEL-01] note の KML 記事の末尾を、stats47 の地図用ダウンロードへの案内に替える
+タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-10-17] [領域:商品] [期日:2026-12-12] [待ち:観測]
+
+- **2026-11-30 の棚卸しで annual へ移した**: GA4 snapshot に campaign 列が無い (11-25)。sessionCampaignName 付きの取得の後に判定する
+
+- **済 (2026-10-18)**: 本文に stats47 の KML ダウンロードの節を足し、有料カード 3 枚と GIS 入門のカードを外して H-02 のカードにした (PUT `free_body` の差し替えのみ、添付・画像は再アップロードなし)。R2 の原稿 (draft.md) も同じ差分で保存した。
+- **次**: ① 反映日 (2026-10-18) から 4 週の note → stats47 の送客 (`utm_source=note`) を測る ② 本文で配っている `総人口_2023.kml` の出典表記 (境界の国土数値情報) を確かめる ③ H-01 が公開されたら次に読む記事を H-01 にするか決める。
+- **再発の注意**: `update-published-navigation.mjs` を `--all-free` やこの記事の `--slug` で回すと、同じ無料マガジン (koumuin-gis) の有料記事カードを `chooseDatasetArticles` が付け直す。この記事を除外する仕組みは無いので、回す前に対象から外す。記事台帳の `nextBestArticle` もあわせて設定する。
+- **停止条件・禁止**: note の編集はオーナー承認の後 (操作は保存済みセッションで agent が行う)。有料記事への導線は外すだけで、記事自体は消さない。
+- **完了条件**: 末尾の案内が替わり、4 週の note → stats47 の送客 (`utm_source=note`) を記録した。
+- **棚卸し (2026-11-22)**: GA4 の snapshot の note.com からの流入は W42 369・W43 389・W44 369・W45 342・W46 323 セッションと単調に減っている。ただし snapshot に `utm_source` の列が無く、KML 記事の分を切り分けられない。次は GA4 API で `sessionSource`・`sessionCampaignName` 付きの 4 週分を取り、R2 の原稿で KML の出典表記を確かめる。
+- **観測 (2026-11-25)**: `data/ga4/snapshots/` の週次の記録は sessionSource までで campaign の列が無く、KML 記事だけの送客は切り分けられない (note.com 全体は W46 で 323 セッション)。`sessionCampaignName` 付きの取得が要る。
+
+### [MODEL-USAGE-COVERAGE-01] エージェントの利用記録を Windows と CI の無人実行まで広げ、4 週分たまったら統合候補を決める
+タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [起票:2026-10-20] [領域:管理] [期日:2026-12-19] [待ち:観測]
+
+- **2026-11-30 の棚卸しで annual へ移した**: 4 週分の記録がたまるまで判定しない (カードの停止条件)
+
+- **背景 (2026-10-20 実測)**: エージェントの定義は 61 体ある。
+- **次**: ① Windows で `.claude/scripts/model-usage/collect-local-usage.mjs` の記録が空になる原因を直す ② CI の無人 Claude (improvement-cycle など) の起動も同じ形で記録する ③ 4 週分たまったら、起動 0 回の体を統合候補として一覧にし、オーナーが決める。
+- **停止条件**: 記録が 4 週分そろうまで、エージェントの定義を消さない。系統は残し、系統の中の重複だけを減らす (2026-10-11 オーナー判断)。
+- **完了条件**: 3 環境の 4 週分の記録があり、統合候補の一覧とオーナーの判断が出ている。
+- **追記 (2026-10-27)**: 管理画面 `/ops/agents` は週ごとの推移を TrendChart で出せない。`apps/admin/lib/server/agent-models.ts` の `UsageReport` が週別の値を持たないため。記録が 4 週分そろったら週別の配列を足し、`/ops/agents` にチャートを置く (`.claude/rules/admin-ui.md` の規約: 3 点以上の時系列はチャート)。
+- **追補 (2026-11-22)**: `config/model-pricing.json` に `claude-fable-5-2` と `claude-haiku-5-5` の単価が無い (このセッションで Fable 5.2 を使った)。料金ページの読み取りでは Haiku 5.5 が 10 万トークンを境に単価が変わる段階料金で、`costOf` は段階に対応していない。Sonnet 5.5 の cache read もページ 0.10・表 0.2 と食い違って見えた (要約経由の読み取りなので、表を開き直して確かめてから直す)。`latestModels` は 11-22 に fable-5-2・haiku-5-5 へ直した。
+- **棚卸し (2026-11-22)**: `config/model-pricing.json` に Fable 5.2 と Haiku 5.5 の単価を公式ページ (platform.claude.com の pricing、11-22 取得) から足し、Sonnet 5.5 のキャッシュ読みの単価を 0.1 に直した。Haiku 5.5 は 10 万トークン超の応答で単価が上がるが、`costOf` は合計で換算するので段階に対応できず、超過分を安く見積もる。応答ごとに換算する改修と、①〜③ (Windows・CI の記録、4 週後の統合候補) が残る。
+- **棚卸し (2026-11-24)**: 段階料金の単価は `config/model-pricing.json` に置き、CI の記録は書き戻しの配線を足す必要がある。
+- **進捗 (2026-11-25・c2a939a25)**: ② CI の無人 Claude の起動 4 件 (backlog-loop・theme-chart-review・page-quality-review・seo-keyword-cycle) は全て記録まで配線済みで、起動の数だけ記録を呼ぶ契約テストを足した。残り: ① Windows の記録が空になる件、③ 4 週後の統合候補。
+
+### [GSC-SITEMAP-LASTMOD-01] サイトマップ掲載条件と実更新日時の整合を検査する
+タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-10-16] [領域:サイト] [期日:2026-12-12] [待ち:観測]
+
+- **2026-11-30 の棚卸しで annual へ移した**: 本番反映後の sitemap の確認
+
+- **済み**: `/geo/history/*` 166 件をサイトマップへ載せた (PR #1249、本番 `/sitemap/0.xml` で確認)。
+- **残り (GSC 案 17・18)**:
+  1. ランキングの `lastmod` の出所を決める。今は 2,596 件すべてが `SITEMAP_BASELINE` (2026-05-25) になる (ビルド時の `readActiveKeysForSitemapFromR2` が `updatedAt: null` を返すため)。候補は R2 `app/stats/<key>/values.json` の Last-Modified。**[仮説]** 差分 push で中身が変わったキーだけ日付が動くなら実更新日に近い。**検証**: `packages/r2-storage/src/scripts/diff-push-r2.ts` の skip 条件を読み、`sync-snapshots.yml` の直近 run のログで values.json の送信件数を確かめる。**期日** 2026-11-25。送信が変更分だけなら採用、全件なら不採用。決まるまで根拠の無い一律の日付を出し続けるか、`lastmod` を出さないかも決める。採用時は `sitemap-ranking-keys.ts` を key → 日付に変え、`url-policy.ts`・`ranking-key-consistency.test.ts`・`legacy-ksj-retirement.test.ts`・sitemap のテスト 2 本・`sync-snapshots.yml` の KEY_FILES の差分判定への影響を確かめる。
+  2. `lastmod` の無い 8 本 (県×テーマ・市区町村・市区町村ランキングなど) に出せる根拠があるかを決める。
+  3. 11-25 以降に GSC の検証結果の通知と送信済みビューの 3 件数 (404・5xx・リダイレクトエラー) を読む。市区町村ページの 2 件の検証は `GSC-MESSAGE-TRIAGE-01`。
+  4. **[仮説]** ブログ 12 件の 404 は、サイトマップに載った直後のクロールで ISR の 404 キャッシュを返した。**検証**: 次にブログを公開した直後、新しい記事 URL を Googlebot UA で取得して 200 か 404 かを記録する。404 なら公開手順にキャッシュの解消を足す。
+  5. サイトマップ掲載 URL と HTTP・noindex・canonical の矛盾を、既存の check-sitemap-index・route smoke・page-quality で拾えるかを確かめ、不足だけ既存 gate と週次全 URL 検査へ足す。
+  6. 別件 (未確認): 実行時に R2 から 0 件が返るとランキングのサイトマップが空になる経路がありうる (`sitemap.ts` 478-480 行のコメントと実装の食い違い)。再現を確かめてから別カードにする。
+- **owner / 入力**: ranking-publisher・site-ux-manager。`apps/web/src/app/sitemap.ts`、sitemap shard、公開 URL 方針。Geo 固有の公開 gate は既存 route smoke (全 7 分析) と定義 SHA 回帰テストを参照する。
+- **停止条件**: 全 URL の lastmod を毎日更新しない。更新日が不明なとき捏造しない。priority / changefreq の変更を Google 向け改善策にしない。公開反映は別途指示で行う。
+- **完了条件**: 意図しない 404・転送・noindex・別 canonical の掲載を検出でき、lastmod が実更新に一致するか未設定の理由を説明できる。既存検査との二重運用を残さない。
+- **棚卸し (2026-11-22)**: 残り 1 は「差分 push は変更分だけを送る」で支持された (sync-snapshots run 45005473194 は NEW 0・CHANGED 0・一致 2,759、11-18 の run 44215694484 は変更のあったキーだけ NEW=1)。次は残り 2〜6 と `sitemap-ranking-keys.ts` をキーごとの日付にする実装。
+- **棚卸し (2026-11-24)**: `sitemap-ranking-keys.ts` は生成物なので、キーごとの日付にするのは生成スクリプト `.claude/scripts/gsc/build-sitemap-ranking-keys.cjs` と `sync-snapshots.yml` の側で直す。
+- **進捗 (2026-11-25・e42c1c75a)**: ランキングの `lastmod` を R2 `values.json` の Last-Modified から作る生成物 `sitemap-ranking-lastmod.ts` にし、`sync-snapshots.yml` の書き戻しの対象に足した。lastmod を取れない 8 本は出さない。残り: 本番反映後の確認、案 18 以降 (GSC 通知・公開直後の ISR の 404 の実測・既存 gate の不足・R2 が 0 件のときの扱い)。
+
+### [WEB-PUBLIC-UNUSED-ASSETS-01] apps/web/public に、参照の無い土木の画像 19 枚 (36.3MB) がデプロイのたびに送られている
+タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [期日:2026-12-12] [待ち:観測]
+
+- **2026-11-30 の棚卸しで annual へ移した**: 19 枚は 8a44b25ec で削除済み。残りは本番のアクセスログで 135 本の使用を確かめる
+
+- **事実**: `apps/web/public/images` の civil-engineering-*・brand-civil/concrete/pe-* 19 枚は、検査の基準 2 ファイルからしか参照されていない。
+- **次**: ①19 枚を消し、基準の行を外す ②135 本は本番のアクセスログか URL の組み立て元で使用を確かめてから分ける。
+- **完了条件**: 19 枚が消えて `npm run check-datasets` が通り、135 本の使用・不使用の一覧がこのカードにある。
+- **進捗 (2026-11-24・8a44b25ec)**: ① 参照の無い土木の画像 19 枚を消し、例外の一覧 (asset-policy・repo-hygiene) の行も外した。残りは ② 135 本の使用・不使用の一覧で、本番のアクセスログが要る。
+- **棚卸し (2026-11-25)**: 「135 本」を特定できる一覧は記録に無かった。`apps/web/public` の追跡 284 本を参照の形で分けると、パスか名前で参照あり 94・拡張子を除いた名前だけ一致 144・ディレクトリの接頭辞だけ一致 42・参照なし 4 (favicon-concepts の svg)。144+42 本は組み立て元を読んで分ける作業が残る。
+
+### [BLOG-LINK-410-REMAP-01] ブログ本文の 410 になったランキングへのリンク 5 件を置き換える
+タグ: [コンテンツ品質] [種類:不具合] [実行:sweep] [検証:node .claude/scripts/blog/fix-broken-internal-links.mjs] [起票:2026-10-10] [領域:サイト] [期日:2026-12-06] [待ち:観測]
+
+- **2026-11-30 の棚卸しで annual へ移した**: internal-link-audit.json (11-27) で broken 0。残りは coverage と回遊の判定
+
+- **状態**: 残っていた 3 記事の 410 リンク (`elderly-population-ratio`・`foreign-population-per-100k`・`population-density-habitable`) は、2026-10-28 にオーナー承認で article.md を R2 へ上げて置き換えた (置換表 `.claude/scripts/blog/data/broken-link-remap.json`)。`fix-broken-internal-links.mjs` は毎回 R2 を読むように直した (`.local/blog-linkfix/out` には 7 月の修正版が約 50 本残っているので、丸ごと `--src` に渡さない)。`data/blog/internal-link-audit.json` (2026-10-30) は `broken: 0`。
+- **残り**: 410 の置き換えとリンク監査 #752 の close は済み (2026-11-24 に `gh issue view 752` で CLOSED、`internal-link-audit.json` は broken 0)。残るのは統合した BLOG-LINKROT-01 の判定だけ。
+- **完了条件**: 週次監査の internal-links で 410 が 0 件 (2026-10-26 から Issue は作らないので #752 は手で閉じる)。
+- **統合 (2026-10-26 オーナー判断): `BLOG-LINKROT-01`** 内部リンク是正後の coverage とブログ→ranking 回遊を判定する (SITE-LINKROT-01 統合済み)
+  - 再開条件: 是正デプロイ後に `internal-link-audit-weekly.yml` 最新 run で壊れ 0 を確認できた時。手順: soft 404 タイトル込みで壊れ 0 を検証 → STRICT smoke 200 → GSC coverage を前後比較 → 壊れは本文・生成設定・live 描画の三層に分類 (`[kpi: search-clicks, site-circulation-rate]`)。
+- **観測 (2026-11-25)**: `data/blog/internal-link-audit.json` は 11-07 生成で broken 0 (847 本・4,510 リンク)。週次の監査の最新 run は 10-24 で、取り直しが要る。BLOG-LINKROT-01 の判定に使う coverage と回遊の値はこの記録に無い。
+
+### [METRIC-HOUSEHOLD-ASSET-SUBTITLE-01] 家計の金融資産と農家総所得の指標に「1世帯当たり」の印が無く、総額と判定される
+タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-28] [領域:データ] [期日:2026-12-31] [待ち:時期]
+
+- **2026-11-30 の棚卸しで annual へ移した**: 1994 年以前が年度であることを示す一次資料が見つかるまで待つ (11-25 に MAFF 内検索で未発見)。期日に見つからなければ延ばすか閉じる
+
+- **済み (2026-11-14・`a785b750a`、`047c52d21`)**: 金融負債残高・預貯金・有価証券保有額の換算の選択肢を空にし、農業所得割合・農外所得割合の分母が農家総所得 (e-Stat 指標計算式 https://www.e-stat.go.jp/koumoku/sihyo_keisansiki/L、2026-11-14 取得) であることを確かめた。
+- **残り (一次資料の確認)**: 農家総所得の「1 戸当たり」を農林水産省の 2003 年当時の資料 (農業経営統計調査報告) で確かめる。1994 年以前が年度であることを農林水産省の資料で確かめる。農業所得割合と農外所得割合の和が 100 未満になる県の値を、農家総所得と農業所得・農外所得の実数から突合する。note の「未確認」は確認が済むまで残す。
+- **完了条件**: 上の 3 点を一次資料 (URL と取得日つき) で確かめ、note の「未確認」を事実に置き換えている。
+- **進捗 (2026-11-24・2496f61d0)**: 「販売農家1戸当たり」を全国値で確かめた (SSDS の値が 2003 年の MAFF 表 0003297206 と 1995〜2003 の 9 年で一致)。割合の和が 100 未満になる 528 件を計算し直し、差は 0.05pt 以内、残りの 9.4〜47.2% は農家総所得のその他の所得。注記を書き換えた。残り: 1994 年以前が年度であることを確かめる一次資料が e-Stat にも MAFF の現行ページにも見当たらず、note の「未確認」を残した。県別の「1戸当たり」は全国値での確認だけ。
+- **観測 (2026-11-25)**: 1994 年以前が年度であることを示す農林水産省の一次資料は、MAFF のサイト内の検索では見つからなかった。農家経済調査報告 (1994 年以前) の調査期間の資料が要る。
+
 ### [GEMINI-DAILY-EVAL-01] Gemini の日次の 7 回の結果で、1 日の件数を決める
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-11-22] [期日:2026-12-02] [領域:サイト] [待ち:時期]
 
@@ -502,7 +616,6 @@ updated: 2026-11-25
 - **期日の引き直し (2026-11-24)**: ①② は 11-24 に実測を記録した。③④ (Build Check の時間・PR 検査の cancel 率) は 2 週の観測の後
 
 ### [MINIMUM-WAGE-2026-01] 2026年度地域別最低賃金
-
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [領域:データ] [待ち:時期] [期日:2026-12-01]
 
 - **owner**: open-data-curator
@@ -721,7 +834,6 @@ updated: 2026-11-25
 ## 2027-01
 
 ### [NOTE-PAID-MANUSCRIPT-SYNC-01] API パッチで変えた有料記事 6 本の private R2 原稿を live 本文に追従させる
-
 タグ: [エージェント・SSOT] [種類:改善] [実行:sweep] [起票:2026-09-20] [領域:商品] [待ち:時期] [期日:2027-01-31]
 
 - **owner**: note-manager
@@ -734,7 +846,6 @@ updated: 2026-11-25
 - **再確認日 (2026-11-14 設定)**: 期日は契機を確かめる日である (原稿の復元・再公開が発生したか、spec 付き記事が 10 本を超えたかを見る)。まだなら期日を延ばす。
 
 ### [STP-AI-WATCH-01] AI Overviews による雑学系流入の侵食を四半期で定点観測する
-
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-10-05] [領域:サイト] [待ち:時期] [期日:2027-01-05]
 
 - 2026-10 月次計画で improvements から降格。再開条件: 2026-10 の四半期観測枠。手順: S1 代表クエリを GSC finalized 期間で固定 → 重複しない期間の clicks/impressions/CTR/position を比較 → AI Overviews 表示有無が取れなければ「S1 CTR 低下の観測」に限定 → 対照群と比較し持続的低下のみ次候補を最大 3 件 (`[kpi: search-clicks]`)。
