@@ -14,6 +14,7 @@ export {
 export * from "./municipalities/municipality-ai-content";
 export * from "./municipalities/municipality-names";
 export * from "./municipalities/municipality-page-meta";
+export * from "./municipalities/municipality-year-format";
 export * from "./municipalities/municipality-prefecture-ranking";
 export * from "./municipalities/prefecture-strip-groups";
 export * from "./municipalities/municipality-value-text";
