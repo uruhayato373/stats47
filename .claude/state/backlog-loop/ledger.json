@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T04:16:46.867Z",
+  "updatedAt": "2026-11-30T04:26:03.423Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -16438,6 +16438,204 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-11-30T04:16:46.867Z"
+    },
+    "URL-QUERY-INVENTORY-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:26:03.088Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部おすすめでできるものはやって」: 全てそのまま残す (?norm= は GSC に 0 行) / なし",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:26:03.088Z"
+    },
+    "COMPARE-ADD-REMNANT-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:26:03.160Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部おすすめでできるものはやって」: 未計装のまま維持して閉じる (比較 UI を作るとき再定義) / なし",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:26:03.160Z"
+    },
+    "TAG-FEATURE-NEED-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:26:03.225Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部おすすめでできるものはやって」: 残す (GA4 で 670 PV・全体の 0.94%) / なし",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:26:03.225Z"
+    },
+    "SNS-SOURCE-METADATA-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:26:03.290Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部おすすめでできるものはやって」: 配信側は済み。単位は他の SSDS 指標の「所」に揃えて変えない / なし",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:26:03.290Z"
+    },
+    "THEME-SEO-UNIFY-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:26:03.356Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部おすすめでできるものはやって」: 4 週そろう W49 まで待つ。章なしの 3 テーマの noindex はオーナー / 本番反映",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:26:03.356Z"
+    },
+    "STRATEGY-GATE-ADSENSE-UNITS-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:26:03.423Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「全部おすすめでできるものはやって」: W47 以降の 4 週がそろう 12-14 ごろに、視認率の下限と連続週数を決める / なし",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:26:03.423Z"
     }
   }
 }
