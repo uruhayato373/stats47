@@ -41,6 +41,7 @@ updated: 2026-11-01
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-01] [領域:データ]
 
 - **事象 (2026-12-01・地方債の記事の再審査)**: ① `data/metrics/local-debt-current.ts` の normalizationOptions の単位が、金額 (千円) の指標なのに「件/10万人」「件/100km²」② 同ファイルと `local-debt-current-ratio.ts` に、満期一括償還の返済用の積立分を残高から除く扱いの description・note が無く、ランキングページに注意が出ない (県の公表残高より小さくなることがある。根拠 [令和6年版地方財政白書](https://www.soumu.go.jp/menu_seisaku/hakusyo/chihou/r06data/2024data/r06czb01-02.html))。
+- **併せて直す (2026-12-01・審査の残り)**: 記事の確認項目 1 つ目に主語が無く、将来負担比率などにも積立分の扱いが当てはまるように読める (「地方債現在高とその歳出比には」を足す。次の改稿で)。指標定義シート (`packages/ops/src/blog/build-metric-definition-sheet.ts`) が将来負担比率・実質公債費比率の対象・分母を「企業 / 割合」と出す。
 - **完了条件**: 単位が金額の単位になり、2 指標に積立分の注意が入って、指標の分母・期間の判定が前後で変わらないことを確かめて本番に出ている。
 
 ### [GSC-IMPRESSION-DROP-1113-01] 2026-11-13 に検索の表示回数が段差で下がった原因を切り分ける
@@ -1453,7 +1454,7 @@ updated: 2026-11-01
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: 公開・R2 正本。理由: 11-24 オーナー決定「(a)」
 - **2026-11-30 (題の書き直しの途中で発見)**: swimming-pool-public-vs-total-general-project-investment は本文が事実と違う。一般事業総投資額の 1 位は東京都 (1,938,965,474 千円) で北海道は 2 位 (1,634,346,338 千円)。題と本文 2 か所 (「両方の指標で1位に立つのは北海道」「水泳プール数でも投資額でも全国1位」) を事実に直して再審査中 (ブランチ fix/blog-titles-rank-suffix・未 push)。軽微: seoTitle の年が 2021 年だけで、図に 2022 年が混じる (quality-gate の warning)。cereals-group と campsite の 2 本は題を直して審査 PASS (2b902b94e)
 - **追補 (2026-11-30)**: 公開中の cc-estat-13-agri-sankey のスマホ用の図は値が 1 つも出ていない
-- **追記 (2026-12-01・地方債の記事の改稿で確認)**: ① local-government-debt-burden の local-debt-ratio-ranking.svg は題が枠の右端を越え (推定 1720 > 1016)、local-debt-map.svg は出典の行に出典名が無い (quality-gate の warning) ② `refresh-article-data-years.mjs --pull` は `-dark.svg` を取らず、直後の記事が gate で止まる ③ `contents/blog/README.md` の題と手順が旧パス `docs/21_ブログ記事原稿` のまま。 ④ 型の順位図と地図は data JSON の副題が「2022年度」でも描画が「2022年・」になる (同じ記事で確認)。
+- **追記 (2026-12-01・地方債の記事の改稿で確認)**: ① local-government-debt-burden の local-debt-ratio-ranking.svg は題が枠の右端を越え (推定 1720 > 1016)、local-debt-map.svg は出典の行に出典名が無い (quality-gate の warning) ② `refresh-article-data-years.mjs --pull` は `-dark.svg` を取らず、直後の記事が gate で止まる ③ `contents/blog/README.md` の題と手順が旧パス `docs/21_ブログ記事原稿` のまま。 ④ 型の順位図と地図は data JSON の副題が「2022年度」でも描画が「2022年・」になる (同じ記事で確認)。 ⑤ 散布図の型は軸名と題を指標の title だけから作り、記事側で分母を題に出せない (`apps/admin/lib/type-chart-input.ts` の `scatterChartFromArticleData`)。
 
 
 ### [BLOG-MOBILE-READABILITY-01] 長い分析記事をスマホで読める長さと形にし、目次・広告の間隔を記事の長さに合わせる
