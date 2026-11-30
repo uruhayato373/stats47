@@ -487,6 +487,7 @@ updated: 2026-11-01
 - **移した残り (2026-11-24・旧 PRODUCT-SALES-READINESS-01)**: K-S1-01 のレビューで見つかった誤りが公開ブログ 9 本に残る (real-disposable-income-reversal / heating-cost-vs-disposable-income / per-capita-income-gap / savings-balance-gap / engel-coefficient-prefecture-ranking / household-spending-prefecture-gap / communication-cost-burden / expenditure-structure-comparison / black-tea-income-gap)。`.local/kindle-books/K-S1-01/v3-20260919-r3/review-r1-findings.md` の before/after を must-fix として `/blog-revise-fix` で直す (図: savings-ranking を 2019 年 financial-assets-balance に、income-summary-findings の見出し「約200万円」→「約20万円」)。
 - **移した残り (2026-11-24・旧 BLOG-ENGEL-VALUE-MISMATCH-01)**: エンゲル係数の系の記事 (用途分類) と食料の構成比 (品目分類) で、同じ年の値が 3 通りある。どの記事がどちらの分類を使うかを並べ、本文に分類を書く。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: 公開・R2 正本の上書き。理由: 3 本とも gate blocker 0・critic PASS
+- **②③ (2026-11-30・9a758a942・審査 PASS・公開待ち)**: household-spending-before-after-inflation のコーヒー豆の「約2倍」を、全日本コーヒー協会の表 (財務省の貿易統計) の生豆の輸入単価 2020 年 289 円/kg → 2024 年 677 円/kg (約 2.3 倍・円建て) へ置き換えた https://coffee.ajca.or.jp/pdf/data-gc-yunyuryou-tanka2024.pdf 。ビールの値 (2019=10,720・2024=12,934) は年次表 0004023605 と一致し、ずれていたのは beer-peak-month-july-to-december 側の月次表の合計 (1〜2 円の丸め)。注記を足した。残り: beer-peak の年間値を年次表へ直すか決める。household のアイス・焼肉・中華そば外食の原因の説明 3 件に出典が無い (critic の SHOULD)
 
 ### [MUNI-THEME-INDEX-STAGING-01] 市区町村×テーマのページを、人口の多い市から段階的に検索に出す
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-11-09] [領域:サイト]
