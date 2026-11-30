@@ -2208,6 +2208,7 @@ updated: 2026-11-01
 - **完了条件**: 上の 4 つの型の文字が下限 (30) 以上。D3 の残りの部品を使うページが 375px で 10px 以上・縦軸に単位がある。
 - **棚卸し (2026-11-24)**: 文字の下限を上げる 4 つの型 (chord・treemap・file-preview・composition) は `apps/admin/lib` にある。
 - **棚卸し (2026-11-25)**: 文字の下限を上げる 4 型 (`template-chord.ts` など) は `apps/admin/lib` にある。`BarChart`・`DivergingBarChart`・`PyramidChart`・`RadarChart` は `apps/web/src/components/stat-charts/components/charts/*` のラッパー経由で使われ、`ColumnChart`・`BoxplotChart` は apps/web 内に参照が見つからなかった。375px での測定は dev server が要る。
+- **2026-11-30 の 1 段 (b5121b752)**: 関係図 (`apps/admin/lib/template-chord.ts`) の県名を 23→30px、面積図 (`template-composition-treemap.ts`) の名前を 22→30px・割合を 18→30px にし、型の下限 `TEMPLATE_MIN_FONT_SIZE` (30) を使うようにした。県名どうしが触れないよう間隔を 3.4°→4.5° に広げた (下限を下回ると落ちるテスト・vitest 29 件・admin の型検査が通過)。**次**: 残りの型 (ファイルの見本 22/26・構成のヒートマップ 24〜28) を下限へ上げる。この 2 型を使う公開済みの図は git の台帳から辿れないので、R2 の SVG の `data-image-template` を読んで数えてから描き直す
 
 ### [UNIT-NOTATION-FORMAT-01] 単位と数値の表記がページごとに不揃い
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-09-25] [領域:サイト] [待ち:承認] [待ち:判断]
