@@ -1601,6 +1601,7 @@ updated: 2026-11-01
 - **完了条件**: 7 ページそれぞれに「変えた / 見送った」と理由が記録され、変えたページの変更日が search-growth の台帳にある。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: 本番反映。理由: 作業枠に空き 1 件
 - **2026-12-01 オーナー承認**: 未承認の CTR 候補を全部承認する。`ctr-opportunity::/blog/avg-height-high-school-2nd-male` を承認した。残る `ctr-opportunity::/blog/roadside-station-count-prefecture-gap`・`ctr-opportunity::/blog/public-phone-count` は WIP 上限 (5 件) のため通せない。承認済みの施策を measured か dismissed にして空きが出たら、再確認せずにこの 2 件を承認する (週 2 件まで)。出生率の ranking は CTR の候補が台帳に無く、striking-distance の候補が 2026-W43 に承認済み。
+- **2026-12-01 追記**: 公衆電話・出生率の ranking の承認 2 件は測定して閉じた (効果ラベルなし。数値は台帳の dismissReason)。空きで道の駅のブログを承認した。残る承認は `ctr-opportunity::/blog/public-phone-count` の 1 件で、今週 (W49) は週 2 件の上限に達したので 12-07 以降に承認する (オーナー承認済み・WIP 4/5)。
 
 ### [LIVABLE-COMPOSITE-CHART-DATA-01] 住みやすい県ランキングの総合スコアの図に、1 人当たり県民所得のデータが紐づいている
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-20] [領域:サイト]

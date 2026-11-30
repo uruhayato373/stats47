@@ -2088,7 +2088,7 @@
       "id": "ctr-opportunity::/blog/roadside-station-count-prefecture-gap",
       "url": "/blog/roadside-station-count-prefecture-gap",
       "type": "ctr-opportunity",
-      "status": "pending",
+      "status": "approved",
       "score": 0.0671,
       "scoreBreakdown": {
         "impact": 0.5991,
@@ -2175,7 +2175,9 @@
       ],
       "expectedMetric": "CTR 0.35% → 期待 2.6% 帯",
       "suggestedVerification": "seoTitle/description の curiosity gap 改修後、4/8 週で GSC CTR を再計測 (1 件ずつ query 確認・一括 rewrite 禁止)",
-      "externalActionFlag": false
+      "externalActionFlag": false,
+      "approvedAt": "2026-11-30T20:29:18.366Z",
+      "approvedWeek": "2026-W49"
     },
     {
       "id": "ctr-opportunity::/areas/31000/cities/31201",
@@ -367067,7 +367069,7 @@
       "id": "striking-distance::/ranking/total-fertility-rate",
       "url": "/ranking/total-fertility-rate",
       "type": "striking-distance",
-      "status": "approved",
+      "status": "dismissed",
       "score": 0.016,
       "scoreBreakdown": {
         "impact": 0.2675,
@@ -367134,7 +367136,9 @@
       "suggestedVerification": "content 補強 + 内部リンク後、4 週で position を GSC 再計測",
       "externalActionFlag": false,
       "approvedAt": "2026-10-19T23:12:44.347Z",
-      "approvedWeek": "2026-W43"
+      "approvedWeek": "2026-W43",
+      "dismissedAt": "2026-11-30T20:29:18.081Z",
+      "dismissReason": "2026-12-01 測定して終了 (効果ラベルなし・標本不足)。GSC 28日 09-11〜10-08 → 10-23〜11-19: click 0→2、表示 99→54、順位 12.62→9.28 (10位圏内)。表示が少なく因果は判定しない"
     },
     {
       "id": "striking-distance::/survey/economic-structure-survey",
@@ -385955,7 +385959,7 @@
       "id": "ctr-opportunity::/ranking/public-phone-count",
       "url": "/ranking/public-phone-count",
       "type": "ctr-opportunity",
-      "status": "approved",
+      "status": "dismissed",
       "score": 0.028,
       "scoreBreakdown": {
         "impact": 0.25,
@@ -386049,7 +386053,9 @@
       "externalActionFlag": false,
       "approvedAt": "2026-10-19T23:12:44.148Z",
       "approvedWeek": "2026-W43",
-      "carriedForward": true
+      "carriedForward": true,
+      "dismissedAt": "2026-11-30T20:29:17.796Z",
+      "dismissReason": "2026-12-01 測定して終了 (効果ラベルなし・判定不能)。GSC 28日 09-11〜10-08 → 10-23〜11-19: click 18→11、表示 6622→435、CTR 0.27%→2.53%、順位 6.47→6.49。表示が大きく減り検索語の構成が変わるため CTR を比べられない。SEO-TITLE-CTR-CLOSE-01 のオーナー決定で差の差は行わない"
     }
   ]
 }
