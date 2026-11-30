@@ -15,7 +15,9 @@ type TitleMetric = { title: string; subtitle?: string; unit?: string };
 export function subtitleCarriesDenominator(metric: TitleMetric): boolean {
   const subtitle = metric.subtitle?.trim();
   if (!subtitle || subtitle.startsWith('※')) return false;
-  if (parseUnit(metric.unit).hasDenominator) return false;
+  // 「/日」は期間の分母で、人口などで割った宣言ではないので subtitle の判定を続ける
+  const unit = parseUnit(metric.unit);
+  if (unit.hasDenominator && unit.denominator?.population !== '日') return false;
   if (textDeclaresDenominator(metric.title)) return false;
   return textDeclaresDenominator(subtitle);
 }

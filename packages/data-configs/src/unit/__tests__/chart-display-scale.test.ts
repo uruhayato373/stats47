@@ -31,6 +31,17 @@ describe("resolveChartDisplayScale", () => {
     expect(resolveChartDisplayScale("GJ", [308.84, 63.32])).toMatchObject({ unit: "GJ", factor: 1, reason: "small" });
   });
 
+  it("brings the numerator of per-day and per-m² units into 万, because it still means the same", () => {
+    // railway-passengers, water-supply-capacity, residential-official-land-median-price
+    expect(resolveChartDisplayScale("人/日", [36_378_900, 35_157])).toEqual({ unit: "万人/日", factor: 1e-4, decimals: 0, reason: "rescaled" });
+    expect(resolveChartDisplayScale("ｍ3／日", [16_122_494, 48_921])).toMatchObject({ unit: "万m³/日", factor: 1e-4 });
+    expect(resolveChartDisplayScale("円/m2", [341_000, 24_800])).toEqual({ unit: "万円/m²", factor: 1e-4, decimals: 1, reason: "rescaled" });
+    // Daily kilograms become tonnes: 「20.6万kg/日」 is harder to read than 「205.6トン/日」.
+    expect(resolveChartDisplayScale("kg/日", [205_599, 1_007.8])).toEqual({ unit: "トン/日", factor: 0.001, decimals: 1, reason: "rescaled" });
+    expect(resolveChartDisplayScale("kg/日", [65_654, 100])).toMatchObject({ unit: "kg/日", factor: 1, reason: "small" });
+    expect(resolveChartDisplayScale("g/日", [356, 250])).toMatchObject({ unit: "g/日", factor: 1, reason: "small" });
+  });
+
   it("does not hide a small prefecture as 0: uses a smaller prefix, up to six digits", () => {
     // Fish catch: 850,981 t to 1 t. 万t would show 1 t as 0.0, so the tonnes stay.
     expect(resolveChartDisplayScale("トン", [850_981, 1])).toMatchObject({ unit: "トン", factor: 1, decimals: 0 });
@@ -41,7 +52,7 @@ describe("resolveChartDisplayScale", () => {
     expect(resolveChartDisplayScale("％", [99.1, 12.3])).toMatchObject({ factor: 1, reason: "not-quantity" });
     expect(resolveChartDisplayScale("人（人口10万対）", [2_000_000, 1])).toMatchObject({ factor: 1, reason: "not-quantity" });
     // Not interpretable: never assumed to be ×1 of a known unit, only shown as written.
-    expect(resolveChartDisplayScale("kg/日", [205_599, 1_007.8])).toMatchObject({ unit: "kg/日", factor: 1, reason: "unparsed" });
+    expect(resolveChartDisplayScale("学級･講座", [205_599, 1_007.8])).toMatchObject({ factor: 1, reason: "unparsed" });
     expect(resolveChartDisplayScale("円", [])).toMatchObject({ reason: "no-values" });
   });
 

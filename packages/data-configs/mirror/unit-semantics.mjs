@@ -179,6 +179,12 @@ const RATIO_UNITS = [
 /** 無次元の指数。`（全国=100）`「指数」など。他と換算しない。 */
 const INDEX_PATTERNS = [/^指数$/, /^（.*=\s*\d+）$/, /^\(.*=\s*\d+\)$/];
 
+/**
+ * 「量/量」の形 (人/日・m3/日・kg/日・円/m2)。日あたりと面積 (m²) あたりだけを読む
+ * (2026-11-30 オーナー判断 UNIT-VOCAB-LARGE-UNPARSED-01)。分母つきなので素の単位とは換算しない。
+ */
+const PER_QUANTITY_PATTERN = /^([^/]+)\/(日|m2)$/;
+
 /** 分母つき (人口10万対 など)。素の単位と換算してはならない。 */
 const DENOMINATOR_PATTERN = /(人口|児童|出生|生徒|婚姻)?\s{0,8}(十万|百万|(?:\d{1,9})?万|(?:\d{1,9})?千)\s{0,8}(対|あたり|当たり)/;
 
@@ -274,6 +280,15 @@ export function parseUnit(raw) {
       hasDenominator,
       denominator,
     };
+  }
+
+  // 「量/量」。単位そのものが表にある「kg/m2」(BMI) は上で先に読まれる
+  const per = hasDenominator ? null : target.match(PER_QUANTITY_PATTERN);
+  if (per) {
+    const numerator = parseUnit(per[1]);
+    if (numerator.dimension !== null && !numerator.hasDenominator) {
+      return { ...numerator, normalized, hasDenominator: true, denominator: { population: per[2], quantity: 1 } };
+    }
   }
 
   // 「人口千対」のように基底単位を持たない分母表現

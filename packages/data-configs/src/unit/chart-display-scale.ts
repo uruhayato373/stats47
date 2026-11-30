@@ -12,6 +12,8 @@ import { formatUnitForDisplay } from "./unit-display";
  * 1. 量の次元 (金額・人数・世帯・件数・戸数・重さ・面積・体積・電力・エネルギー・船の総トン数) だけを寄せる。
  *    割合・指数・分母つき・時間・長さ・温度は寄せない。単位を解釈できないものも寄せない
  *    (1 倍で済ませず、そのままの単位で出す)。
+ *    分母つきでも「日あたり」「m² あたり」は、分子に万を付けても意味が変わらないので寄せる
+ *    (3,638万人/日、42.0万円/m²。2026-11-30 オーナー判断)。日あたりの kg はトンに直す (20.6万kg/日 は読みにくい)。
  * 2. 単位の先頭の数の接頭辞 (千・百万…) を外した語 (円・人・トン・ha…) に、万・億・兆を付け直す。
  *    重さや面積を g・m² のような基本の単位には戻さない (「万トン」「万ha」と読む)。
  * 3. 最大値の絶対値が 5 桁以内に収まり、0 でない最小の県が 0 に丸まらない、いちばん小さい接頭辞を選ぶ。
@@ -34,6 +36,8 @@ export const CHART_QUANTITY_DIMENSIONS: ReadonlySet<string> = new Set([
 ]);
 /** 付け直す接頭辞。小さい順に試す。 */
 const CHART_PREFIXES = ["", "万", "億", "兆"] as const;
+/** 分母つきのうち寄せる分母 (「量/量」の形の parseUnit の分母)。人口などの率は寄せない。 */
+const CHART_PER_DENOMINATORS: ReadonlySet<string> = new Set(["日", "m2"]);
 const MAN_SERIES = new Set(["万", "億", "兆"]);
 /** 表示の最大値の上限 (5 桁)。0 に見える県が出るときだけ 6 桁まで。 */
 const MAX_SHOWN = 100_000;
@@ -59,10 +63,16 @@ export function resolveChartDisplayScale(unit: string | null | undefined, values
   if (!nonZero.length) return keep("no-values");
   const parsed = parseUnit(raw);
   if (parsed.dimension === null) return keep("unparsed");
-  if (parsed.hasDenominator || !CHART_QUANTITY_DIMENSIONS.has(parsed.dimension)) return keep("not-quantity");
-  const { prefix, word, multiplier } = splitNumericPrefix(raw);
+  const perDenominator = parsed.denominator !== null && CHART_PER_DENOMINATORS.has(parsed.denominator.population);
+  if ((parsed.hasDenominator && !perDenominator) || !CHART_QUANTITY_DIMENSIONS.has(parsed.dimension)) return keep("not-quantity");
+  const split = splitNumericPrefix(raw);
+  const { prefix } = split;
   const maxRaw = Math.max(...nonZero), minRaw = Math.min(...nonZero);
-  if (maxRaw * multiplier < MAX_SHOWN && (!prefix || MAN_SERIES.has(prefix))) return keep("small");
+  if (maxRaw * split.multiplier < MAX_SHOWN && (!prefix || MAN_SERIES.has(prefix))) return keep("small");
+  // 日あたりの kg はトンで書く (値は 1/1000)
+  const perDayKilogram = parsed.denominator?.population === "日" && split.word.normalize("NFKC").startsWith("kg/");
+  const word = perDayKilogram ? "トン/日" : split.word;
+  const multiplier = perDayKilogram ? split.multiplier / 1_000 : split.multiplier;
   const candidates = CHART_PREFIXES.map((pre) => {
     const factor = multiplier / (scalePrefixMultiplier(pre) ?? 1);
     const shownMax = maxRaw * factor, shownMin = minRaw * factor;
