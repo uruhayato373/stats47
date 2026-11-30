@@ -134,6 +134,12 @@ describe('ブログの図の描き直しの型', () => {
     expect(pref).toContain('>北海道</text>');
   });
 
+  it('指標の副題の期間の矢印は「から」にして、図の文字に矢印を残さない', () => {
+    const chart = ranking(article({ source: '国勢調査' }), { key: 'x', subtitle: '2020年→2025年（国勢調査）' });
+    expect(chart.note).toBe('2020年から2025年（国勢調査）');
+    for (const render of RENDERERS) expect(render(chart), render.name).not.toContain('→');
+  });
+
   // CONTENT-FOLLOWUP-01: 5 文字の「さいたま市」はタイルの幅に合わせて約 11px まで縮み、ほかの市より読みにくかった
   it('県庁所在市のタイル地図で、長い市名もほかの市名と同じくらいの字の大きさで書く', () => {
     const kakei = { key: 'x', subtitle: '二人以上の世帯', source: { kind: 'kakei-chousa', displayName: '家計調査' } };
