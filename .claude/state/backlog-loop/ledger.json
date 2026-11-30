@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T04:12:42.629Z",
+  "updatedAt": "2026-11-30T04:16:46.867Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -752,8 +752,8 @@
       "completedAt": "2026-08-27T06:44:56.425Z"
     },
     "QUALITY-GATE-COVERAGE-01": {
-      "class": "needs-owner",
-      "status": "open",
+      "class": "misconception-close",
+      "status": "completed",
       "sourceFile": ".claude/todo/backlog.md",
       "title": "CI・テスト・監査の実効網羅性強化",
       "attempts": [
@@ -840,21 +840,44 @@
           "evidence": "queue の route.class が既に needs-owner (5回試行後 escalatedFrom=fable)。QG0-QG8 の複数週にまたがる大型実装 (impl-large 相当) で、この run の対象外 (impl-large/indicator-expansion は着手しない)。ledger の既存 quarantine 判定を尊重し行削除・タグ変更は行わない。",
           "failReason": "needs-owner",
           "followUps": []
+        },
+        {
+          "at": "2026-11-30T04:16:46.694Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「もっと減らしたい」「やって」による撤退: QG0〜QG8 の 9 段が 2026-08-13 の起票から未着手。12 月の重点と関係しない。必要になったら段を 1 つに絞って起票し直す",
+          "failReason": null,
+          "followUps": []
         }
       ],
       "quarantine": {
-        "failCount": 1,
-        "lastReason": "親カードのQG1-QG8が残るため削除条件未達",
-        "since": "2026-08-25T20:41:21.255Z"
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
       },
       "reclassifiedFrom": [
         {
           "from": "impl-large",
           "to": "needs-owner",
           "at": "2026-08-26T18:19:39.523Z"
+        },
+        {
+          "from": "needs-owner",
+          "to": "misconception-close",
+          "at": "2026-11-30T04:16:46.694Z"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-11-30T04:16:46.694Z"
     },
     "SURVEY-EDITORIAL-80-01": {
       "class": "impl-small",
@@ -16250,6 +16273,171 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-11-30T04:12:42.629Z"
+    },
+    "GEO-DEV-LOCAL-R2-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:16:46.577Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「もっと減らしたい」「やって」による撤退: 手順書・中継・契約テストは実装済み。.local/r2/app/geo が無く確かめる対象が無い。次に公開前の Geo を確かめるときに起票し直す",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:16:46.577Z"
+    },
+    "MAC-FIRST-RUN-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:16:46.636Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「もっと減らしたい」「やって」による撤退: 完了条件の検証 2 本は 2026-10-05 に Mac で exit 0。残りは Codex モデル・dotfiles・MCP 名の任意の調整だけ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:16:46.636Z"
+    },
+    "THEME-SELECTION-BACKFILL-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:16:46.750Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「もっと減らしたい」「やって」による撤退: 読者の需要とつながらない内部の warn を消す作業で、10-15 以降に夜間バッチの実行記録が無い",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:16:46.750Z"
+    },
+    "REFERENCE-EXPANSION-SNS-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:16:46.809Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「もっと減らしたい」「やって」による撤退: SNS は domain-stances で維持で、維持の領域は新しく広げる作業を持たない (収益化戦略 §5)。X 153・IG 130 件とも記録 0 件",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:16:46.809Z"
+    },
+    "NOTE-PRODUCT-ZIP-ARCHIVE-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:16:46.867Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー指示「もっと減らしたい」「やって」による撤退: 2026-11-14 のオーナー決定で商品への投資は KDP に集中する。起票 10-13 から進捗が無い",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:16:46.867Z"
     }
   }
 }
