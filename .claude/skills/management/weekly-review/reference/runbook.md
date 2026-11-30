@@ -178,7 +178,7 @@ node .claude/scripts/metrics/snapshot-weekly-metrics.mjs [YYYY-Www]
    レビューの課題欄に書き、放置しない。
 
    **AdSense は 2026-10-11 に新アカウントの手動枠 11 ユニットで再開した**（正典 `docs/00_プロジェクト管理/02_収益化戦略.md` §3.1、
-   残りの手順は backlog `ADSENSE-RESTART-01`）。snapshot は `fetch-metrics-weekly.yml` が土曜 02:00 に `data/adsense/snapshots/<週>/` へ取得し、
+   残りの手順は 2026-10-11 に再開済み。配置の見直しは improvements `ADSENSE-PLACEMENT-01`）。snapshot は `fetch-metrics-weekly.yml` が土曜 02:00 に `data/adsense/snapshots/<週>/` へ取得し、
    `history.csv` / `history-units.csv` / `LATEST.md` / `impact-LATEST.md` を更新する。レビューでは下の「AdSense」節を埋め、
    KPI `ad-yield` (`data/measurement-cycle/LATEST.md` の KPI ツリー) を 1 行書く。`manifest.json` の `status` が `error`
    (権限切れ等) なら 0 行なので、数値を書かず Blockers に載せる。改善の判断は `/adsense-improvement`。

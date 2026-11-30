@@ -63,7 +63,7 @@ describe("generateRootMetadata", () => {
     });
   });
 
-  // AdSense 審査中は広告コードを出さず、所有権確認の meta だけを出す (ADSENSE-RESTART-01)
+  // AdSense 審査中は広告コードを出さず、所有権確認の meta だけを出す (ADSENSE-PLACEMENT-01)
   it("広告表示の可否や環境変数と独立に、正本のパブリッシャー ID で所有権確認の meta を出す", () => {
     vi.stubEnv("NEXT_PUBLIC_GOOGLE_ADSENSE_ENABLED", "");
 

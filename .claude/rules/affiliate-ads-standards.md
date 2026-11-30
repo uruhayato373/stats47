@@ -707,7 +707,7 @@ banner 上位 1 + text 上位 2 で頭打ちだったため。
 > **計装の網羅と枠の追加だけ**で行う。
 
 > **AdSense は 2026-10-11 に手動枠だけで再開した** (正典 `docs/00_プロジェクト管理/02_収益化戦略.md` §3.1・
-> backlog `ADSENSE-RESTART-01`)。`ADSENSE_DISPLAY_ENABLED` は `true`。本文書に残る「AdSense 停止中」の枠
+> 2026-10-11 に再開済み。配置の見直しは improvements `ADSENSE-PLACEMENT-01`)。`ADSENSE_DISPLAY_ENABLED` は `true`。本文書に残る「AdSense 停止中」の枠
 > (ranking 本文中段の banner・右レール上段への移設・areas 県の本文中段) は、再開で AdSense に戻った。
 > 再開日を境に、これらの枠を含むアフィリエイトの効果判定は前後の窓を比べない。止めるときは
 > `ADSENSE_DISPLAY_ENABLED` を `false` に戻せば停止中の配置に戻る。

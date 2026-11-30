@@ -4,7 +4,7 @@ import { test } from "node:test";
 import { adsenseRevenueLine, adYield28d, ADSENSE_LIVE_SINCE_WEEK } from "../adsense-revenue.mjs";
 
 /**
- * AdSense の週次収益 (2026-10-11 に手動枠で再開・ADSENSE-RESTART-01)。
+ * AdSense の週次収益 (2026-10-11 に手動枠で再開・ADSENSE-PLACEMENT-01)。
  * 守りたいのは「配信していない週は ¥0 と言い切る」と「再開後に取れなかった週を 0 円にしない」の区別。
  */
 const HISTORY = [

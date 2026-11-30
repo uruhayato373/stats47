@@ -276,6 +276,7 @@ updated: 2026-11-01
 - **完了条件**: `MEASUREMENT_BROWSER_OUTPUT_STATE_PATH` と `relogin`・`recovery` を git grep しても、生きたコードと schema に当たらない。`node --test .claude/scripts/measurement/__tests__/*.test.mjs packages/ops/src/metrics/__tests__/nsm-revenue-lines.test.mjs`、`npm run check-datasets` と、両方の `.claude/scripts` の tsc が通る。
 - **進捗 (2026-11-24・6dfd16677)**: 読まれない計測の印と撤去した動画の手順を消し、孤立した図の描き直しを手順に載せた。残り: relogin・recovery の欄の削除 (config/schema と data/authenticated の変更)、ADSENSE-RESTART-01 の参照の付け替え先のカードを決める。
 - **進捗 (2026-11-25・da38ccbc9)**: 常に null の `relogin`・`recovery` 欄と api 系の失敗コード、誰も読まない印の書き込みを消した (計測のテスト 89 件通過)。残り: ADSENSE-RESTART-01 への参照 11 か所の付け替え (付け替え先のカードの決定が先)。計測のテストの実体は `packages/ops/src/measurement/__tests__/`。
+- **2026-11-30**: `browser-session.mjs` の実体は `packages/ops/src/measurement/browser-session.mjs`。relogin・recovery の欄の削除は 11-25 (da38ccbc9) に済んでいた。消えたカード `ADSENSE-RESTART-01` への参照 11 ファイル (memory・rule・skill 4 本・web 3・ops 2) を、再開済みの記述と improvements `ADSENSE-PLACEMENT-01` へ付け替えた (adsense-revenue のテスト・root-metadata のテストが通過)。残すもの: `02_収益化戦略.md` と `03_マーケティング戦略.md` の 2 か所は STRATEGY-SSOT-ALIGN-4X3-01 の判断待ちの中身、`fetch-metrics-weekly.yml` のコメントは workflow の push を避けて次に触るとき、improvements.md の行は improvement-triage が書く。この 4 か所が片付けばカードを閉じられる
 
 ### [DIR-PLACEMENT-CLEANUP-01] 置き場の規則から外れたスクリプト・データ・設定を正しい置き場へ移す
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [検証:npm run check-datasets] [起票:2026-11-13] [領域:管理]
