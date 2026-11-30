@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T19:30:06.161Z",
-  "stage": "monitor",
+  "generatedAt": "2026-11-30T01:55:47.735Z",
+  "stage": "monthly",
   "status": "fail",
   "measurementWeek": "2026-W47",
   "expectedCompletedWeek": "2026-W48",
   "expectedPlanWeek": "2026-W49",
   "currentMonth": "2026-11",
   "summary": {
-    "pass": 10,
+    "pass": 8,
     "warn": 0,
-    "fail": 5
+    "fail": 6
   },
   "checks": [
     {
@@ -86,16 +86,10 @@
       "action": null
     },
     {
-      "code": "weekly-plan",
-      "level": "pass",
-      "detail": "plan=2026-W49, expected=2026-W49",
-      "action": null
-    },
-    {
       "code": "monthly-plan",
-      "level": "pass",
-      "detail": "month=2026-11, GSC運用サイクル節=あり",
-      "action": null
+      "level": "fail",
+      "detail": "month=2026-12, GSC運用サイクル節=あり",
+      "action": "/monthly-plan 2026-11"
     },
     {
       "code": "monthly-review-coverage",

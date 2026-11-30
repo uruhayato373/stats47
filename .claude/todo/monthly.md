@@ -1,144 +1,154 @@
 ---
 title: 今月の重点
 type: monthly-plan
-month: 2026-11
-date: 2026-11-01
-updated: 2026-11-11
+month: 2026-12
+date: 2026-11-30
+updated: 2026-11-30
 status: active
 focus_themes:
-  - 家計調査の年次更新を起点にランキング・テーマ・ブログ・調査ハブの内容と回遊を整える
-  - 製造品出荷額の加工済みデータを 1 商品として note で売り始める
+  - 検索流入と回遊の落ち込みを切り分け、見えているのに取れていないクリックを動かす
+  - 商品の売上の記録を戻し、期日が来る商品の実験を判定できる状態にする
 focus_domains:
   - サイト
   - 商品
 tags: []
 ---
 
-# 2026-11 今月の重点
+# 2026-12 今月の重点
 
 ## 月
 
-- **対象月**: 2026-11（2026-11-01 〜 2026-11-30）
-- **含む ISO 週**: 2026-W45 〜 2026-W48 (W49 は 11-30 から始まり、木曜が 12 月なので 12 月に数える)
-- **位置**: 2026-11-01 のオーナー判断でサイト重点を子育て市区町村ランキングから家計調査へ変更。製造品出荷額の商品 pilot (EXP-007) は維持する。子育て (EXP-008) は未開始のまま次の月次で再判定する。収益化戦略 §7 の実測による配分判断を守る。
+- **対象月**: 2026-12（2026-12-01 〜 2026-12-31）
+- **含む ISO 週**: 2026-W49 〜 2026-W53 (11-30〜01-03。木曜が 12 月の週)
 
 ## 予算前提（Pro 使用量）
 
-- 想定稼働: 10 月は週次の Must を W40 2/2・W41 1/2・W42 1/2・W43 3/3 で回し、W44 は計画が書かれず作業が計画外に流れた。重い実装は週 1 テーマに収める。
-- 方針: 重点 2 テーマ (サイトの家計調査・商品の製造品出荷額データ) に集中する。家計調査は納豆1件で止めず、実値・出典・対象を確認できる切り口をすべて制作対象にする。既存URLの更新と導線から始め、異なる問いにはテーマ・図・記事を用意する。
+- 想定稼働: 11 月の週次の Must は W45 2/3・W46 2/3・W47 3/3。重い実装は週 1 テーマに収める。
+- 方針: 重点 2 つは、新しい制作ではなく「測れる状態にして判定する」と「既にある面の改善」に寄せる。
 
 ## 前月の月次レビュー
 
-- レビュー: `data/reviews/monthly/2026-10.md`
-- 前月の重点: 週次収益を内訳つきで言える状態にする = **一部** / 指標の誤り・古さを週 5 指標ずつ 4 週処置する = **未達** (データ品質ゲートは月末に 100.0% へ戻った)
+- レビュー: `data/reviews/monthly/2026-11.md`
+- 前月の重点: 家計調査 = **一部** / 製造品出荷額の商品 = **達成** (販売数は判定不能)
 
 | 来月への申し送り (月次レビュー) | 行き先 | 今月の扱い |
 |---|---|---|
-| 11 月の重点を月次計画に書き、🔴 を上限 10 へ下げる | 定常 | この計画。🔴 13 → 8 枚 |
-| 土曜の計測の記録が 11-07 に develop へ届くことを確かめる | `MEASUREMENT-MAC-DIRECT-01` | 週配分 (W45 Must 1。🔴 1 番目) |
-| KDP の再ログインと note の売上の確認 | `AUTH-CREDENTIAL-REGISTER-01` | オーナー作業 (🟡 へ下げた。商品の売上の計測の前提) |
-| `SEO-TITLE-CTR-EFFECT-01` の目標値か終了 | `SEO-TITLE-CTR-CLOSE-01` | オーナーの判断待ち (🟣)。GSC 運用サイクルの FAIL を閉じる |
-| 10 月の AdSense・A8・楽天を月末までの観測で締め直す | 定常 | 週配分 (W45 のレビューで締める) |
-| データ品質の週次処置を 11 月も続けるか | `DATA-QUALITY-LOOP-01` | 見送り (重点外。誤りの報告など損失の出ている不具合だけを扱う。🟡 へ下げた) |
-| Workers CPU の反映後の比較と効果観測の引き渡し | `CF-CPU-SURGE-01` | 週配分 (W45 Should 2。🟡 へ下げた) |
-| R2 保存量の保持方針 | `R2-STORAGE-01` | オーナー作業 |
-| アラート Issue 6 件の振り分けのコメント | 定常 | オーナーの確認後に付ける |
-| GSC の技術是正 3 枚の確認日を置き直す | `GSC-ROBOTS-INDEXED-01` | 週配分 (W46。県別ページの登録数の観測と同じ週に読む) |
+| note・KDP・GSC 画面の入り直し | `AUTH-CREDENTIAL-REGISTER-01` | 重点2 (W49。オーナー作業) |
+| KDP セレクトの判定 (12-05) | EXP-011 | 重点2 (W49) |
+| 商品の判定 (12-16) と案内の判定 (12-26) | EXP-007 / EXP-013 | 重点2 (W51・W52) |
+| YouTube pilot の継続か終了 (12-01) | EXP-006 | 週配分 (W49。オーナー判断) |
+| 子育て市区町村ランキングの再判定 | EXP-008 | 見送り (計測が戻るまで新しい打ち手を開始しない) |
+| 検索クリックの低下の確認 (12-05) | 定常 | 重点1 (W49) |
+| 回遊率の低下と PV の打ち手 | `PV-100K-LEVERS-01` | 重点1 |
+| AdSense の配置の判定 (12-05) | `ADSENSE-PLACEMENT-01` | 週配分 (W49) |
+| 家計調査の効果観測 (12-20) と制作の残り | `KAKEI-REFLECT-EFFECT-01` / `KAKEI-PRODUCTION-REMAINS-01` | 観測は W51。制作の残りは見送り |
+| 製造品出荷額の 2 指標の重複 | `MUNI-DATA-DEDUP-01` | オーナー判断 |
+| 想定効果値の欠落 (GSC ゲート) | `CONTENT-FOLLOWUP-01` | 週配分 (W49) |
+| search-growth の承認か却下 | 定常 | 毎週のオーナー判断 |
+| backlog の削減 | `BACKLOG-GROWTH-WATCH-01` | 週配分 (毎週) |
+| R2 保存量の保持方針 | `R2-STORAGE-01` | オーナー判断 |
+| 事業イシューマップの更新 | 定常 | W50 の週次レビュー |
 
 ## 現状サマリー
 
 | 指標 | 現在値 | 先月比 | 備考 |
 |---|---|---|---|
-| 週次収益 (NSM・月内合計) | 判定不能 4 週 (W40〜W43) | — | KDP (auth_required)・note (売上の確認待ち) が欠ける。AdSense は 10-11 再開後 W42 ¥145・W43 ¥210 |
-| 楽天アフィリエイト (前月確定) | 判定不能 | — | 2026-10 行の observedAt が 10-22 で月末前 |
-| ★ 検索クリック (`search-clicks`、GSC rolling28d) | 14,733 (W43) | 4 週前 W39 9,947 から +48% | W52 目標 20,000 |
-| ★ ページビュー (`site-pageviews`、GA4 Japan 確定 7 日 × 4 週) | 48,338 (W43) | W39 42,736 から +13% | W52 目標 79,000 |
-| ★ サイト内回遊率 (`site-circulation-rate`、ブログ→ランキング) | 9.7% (W43) | W39 7.8% | テーマ→ランキングは 18.3% |
-| ★ 業務文脈の着地セッション (`work-context-sessions`) | 4,555 (W43) | W39 3,350 | 商品の KPI。行政実務者である証明ではない |
-| ★ 有料購入 (`paid-purchases`) | 判定不能 | — | KDP・note の売上が欠測 |
-| ガードレール: 計測の鮮度 | 10/11 (W43) | — | degraded (kdp)。記録の push の不具合は 11-01 に是正、11-07 に確認 |
-| active 施策 / 上限 | 5 / 5 | — | `[target:]` なし 2 (`NOTE-FISCAL-PEER-SALES-01`・`MUNI-PAGE-SEO-01`) |
-| バックログ 🔴 / 上限 | 付け替え前 13 → 後 8 / 10 | — | 家計調査を🔴へ上げ、子育て2枚を🟡へ移し、Gemini無料枠の復旧カードを追加 |
-| 公開記事数 | 3 本 (W43) | W42 0 本 | sitemap の追随コミットによる |
-| 改善ログ effect/pending | 5 件 | — | `ADSENSE-PLACEMENT-01` (判定 11-13 以降)・`RELATED-ARTICLES-EFFECT-01` (11-17)・`MUNI-PAGE-SEO-01` (11-21)・`MUNI-PREF-RANKING-OBS-01` (11-26) ほか |
+| 週次収益 (NSM・11 月内合計) | 判定不能 (W45〜W47) | — | 判定できた AdSense は 11-01〜11-21 で ¥2,103 (推定) |
+| 楽天アフィリエイト (前月確定) | 判定不能 | — | 11-27 の観測で 11 月は 0 件。10 月は 0 件 ¥0 |
+| ★ 検索クリック (`search-clicks`) | 19,196 (W47) | W43 14,733 から +30% | 確定 7 日は 3,401 (-35%) |
+| ★ ページビュー (`site-pageviews`) | 60,437 | W43 48,338 から +25% | W52 目標 79,000 |
+| ★ サイト内回遊率 (`site-circulation-rate`) | 7.8% | W43 9.7% | 3 週続けて低下 |
+| ★ 業務文脈の着地 (`work-context-sessions`) | 5,229 | W43 4,555 | |
+| ★ 有料購入 (`paid-purchases`) | 判定不能 | — | KDP・note が欠測 |
+| ガードレール: 計測の鮮度 | 8/11 | 10/11 | degraded |
+| active 施策 / 上限 | 3 / 5 | 5 | `[target:]` なし 10 件 (観測を含む) |
+| バックログ 🔴 / 上限 | 付け替え前 0 → 後 0 / 10 | 8 | 今回は付け替えていない |
+| backlog の総枚数 | 265 / 目安 200 | — | 重点にはせず、毎週の定常で減らす |
+| 公開記事数 | 判定不能 | — | 記事台帳の月次集計はしていない |
+
+主イシューと仮説: `data/business/issue-map.json` は W43 の観測のままで、今回は書き換えていない。
 
 ## GSC運用サイクル
 
 | 項目 | 最新 | 月内評価 | 次アクション |
 |---|---|---|---|
-| 計測→週次review | 2026-W43 / review あり (11-01) | 10 月 4/4 週 (W44 は 11-07 の計測の後) | 毎週土曜に `/weekly-review` と `/weekly-plan` を続けて書く |
-| search-growth判断 | W43 で新しい判断 0 件 (approved 2・pending 2,563) | 週次最低 1 件を満たしていない | 上位 3 件 (自給率・道の駅・介護サービス) をオーナーが承認か却下 |
-| effect判定 | pending のみ (`insufficient-window`・`insufficient-target`) | target 欠落 1 件が FAIL (`SEO-TITLE-CTR-EFFECT-01`) | `SEO-TITLE-CTR-CLOSE-01` で終了の登録を決める |
-| index coverage | URL Inspection 10-31 / GSC 画面の書き出し 10-31 pass | fresh | 県別ページ 470 URL の登録数を W46 から週次で読む (`MUNI-PREF-RANKING-OBS-01`) |
-| 送信済み登録率 | 6,729 / 8,706 = 77.3% (GSC 画面 11-06。記録 `coverage-submitted-history.csv` は 11-14 の取得から) | 前月の記録なし (未取得) | 11-14 以降、週次レビューで毎週読む。2 か月続けて下がれば重点に上げるかを判断 (`GSC-SOURCE-FRESHNESS-01`) |
-| 検証の状態 | 送信済みビューの 5 理由 (noindex 578・robots 58・404 48・リダイレクトエラー 10・5xx 5) が 11-11 に「開始」 | 月内の結果待ち | 11-25 以降に結果を読む。「失敗」なら重点に上げるかを判断 (`GSC-MESSAGE-TRIAGE-01`・`GSC-SITEMAP-LASTMOD-01`) |
+| 計測→週次review | 2026-W47 / あり (11-28) | 直近 4 週 4/4 | W48 を 12-05 に書く |
+| search-growth判断 | W47 は承認/却下 0 件 | FAIL | 上位 3 件を審査し最低 1 件記録 |
+| effect判定 | pending のみ | target 欠落 1 件が FAIL | `CONTENT-FOLLOWUP-01` |
+| index coverage | URL Inspection 11-21 | stale (FAIL) | 12-05 の取得で戻ったか確かめる |
+| 送信済み登録率 | 84.6% (11-21) | 前月の値は未取得 | 毎週読む |
+| 検証の状態 | 11-11 開始の 5 理由 | 結果未取得 | `GSC-MESSAGE-TRIAGE-01` で読む。失敗なら重点1に加える |
 
 ## 今月の重点テーマ（2 個）
 
-### 重点1: 家計調査の既存コンテンツを更新し、調査から読者の問いまでつなぐ (領域: サイト)
+### 重点1: 検索流入と回遊の落ち込みを切り分け、取れていないクリックを動かす (領域: サイト)
 
-- **読者の課題・HARM**: 食品の地域差を知る読者の好奇心は HARM 対象外でも価値がある。家計・購入判断に使う場合だけ M として扱う。県庁所在市等の二人以上世帯の集計を県全体の家計と誤読しない説明が必要。
-- **なぜ今月これか**: `data/gsc/snapshots/2026-W43/pages.csv` の同じ28日窓 (09-25〜10-22) で、家計調査由来 metric のランキング580 URL は2,817 click / 51,790 imp。全 `/ranking/` の7,042 click の約40%。上位は納豆支出130、米購入数量110、緑茶購入数量73、カップ麺支出72、牛肉購入数量63 click (スポーツ観戦支出は別テーマ)。品目別の最新年は2024のまま。総務省は2025年の年次表と2023〜2025年平均の都市ランキングを公表済み。検索需要のある既存 URL を先に新しい年へ合わせる。購入需要は未検証であり、この面の目的は検索流入・理解・回遊。
-- **今月のゴール（月末に検証可能）**: 2025年の既存品目ランキングを、公式表との照合が通ったものから一括更新する。調査ハブでは費目・品目を探せるようにし、食テーマと貯蓄テーマ、関連ブログへの文脈リンクを点検する。全国時系列・支出額と数量・年収階級/五分位・単身/二人以上・貯蓄/負債を、実在する表ごとに図または記事へ展開する。各公開面に対象世帯・地域・期間・単位・出典と次の導線を持たせる。
-- **11-01 の制作チェックポイント**: 702地域指標の2025年値（県庁所在市等47地域）、全国時系列60系列・7日本テーマ、収入/年齢/人数/世帯類型/貯蓄/負債の比較図10枚、米の支出と数量を比べるブログ下書きとSVG4図をローカルで準備した。ブログは独立critic PASS。R2 release manifestは763ファイル・SHA固定・verify-only PASS。これらは未公開で、検索流入・回遊の効果もまだ判定しない。次は観測値→派生snapshot→一括デプロイの順で反映し、代表URLを確認する。貯蓄/負債の都市比較1切り口は追加制作の対象。
-- **判定に使う KPI**: `search-clicks`、`site-pageviews`、`site-circulation-rate`。対象 URL の GSC 表示・click、入口から2ページ目への到達を公開前後の重複しない窓で比べる。月末は公開と計測開始まで、検索効果の判定は公開後4週以降。
+- **読者の課題・HARM**: 気になった品目・県の順位をすぐ確かめ、次に比べたいページへ進みたい。多くは HARM 対象外の知的関心で、家計の話題だけ M。購入需要の証拠ではない。
+- **なぜ今月これか**: 確定 7 日のクリックが W47 に 35% 落ち、ブログ→ランキングの回遊率が 3 週続けて下がった。サイト領域は 12-31 の `PV-100K-LEVERS-01` の判定で構えが決まる。
+- **今月のゴール（月末に検証可能）**: ① クリック低下が一時的か恒常的かを 6 週の推移とページ別の差で結論づけ、記録する。② 取りこぼしの大きい 7 ページ (`SEO-CTR-CANDIDATES-01`) を処置して本番に出し、観測を improvements に置く。③ `PV-100K-LEVERS-01` の判定を書く。
+- **判定に使う KPI**: `search-clicks` 19,196 (4 週前比 +30%)、`site-pageviews` 60,437 (+25%)、`site-circulation-rate` 7.8% (-1.9pt)
 - **構成タスク**:
-  - 家計調査の query/page を同じ28日窓で突合し、表示・click 上位の品目と入口 URL、重複 URL、リンク欠落を一覧化する [S] — `CONTENT-KAKEI-EXPANSION-01` / `CONTENT-FOOD-TRIVIA-01` (W45)
-  - 年次値と2023〜2025年平均を分け、上位5品目から2025年の都市値・世帯・単位を公式表と照合する。通過した既存指標は費目単位で追加更新する — `KAKEI-EXPANSION-02` / `METRIC-YEARFORMAT-KAKEI-01` (W45〜W47)
-  - 調査ハブの費目検索・地域粒度の表示、ランキング→テーマ→ブログの文脈リンクを整える。NotebookLMは資料の論点、Geminiは説明案に使い、統計値は公式表で検査する — `CONTENT-KAKEI-EXPANSION-01` (W45〜W47)
-  - 全国の年次推移、支出額と数量、収入階級/五分位、単身世帯、貯蓄・負債を表ごとに検証し、既存テーマ/記事にない問いを図・記事として制作する — `KAKEI-MULTIAXIS-01` / `JAPAN-SERIES-KAKEI-01` (W46〜W48)
-  - localhost で変更した面のスマホ/PC表示・出典・リンクを確認し、まとまりで1回の本番反映を準備する。公開後に対象 URL の計測日を置く (W48)
-- **依存・ブロッカー**: e-Stat の取得権限と R2 反映、本番デプロイは既存の承認境界に従う。Gemini は無料枠キーの1件実生成・監査・独立審査が PASS 済みで、定期公開の起動は別判断とする。NotebookLM の調査結果は原典を照合し、統計値の正本にしない。
-- **真実源リンク**: `backlog.md#CONTENT-KAKEI-EXPANSION-01`、`backlog.md#KAKEI-EXPANSION-02`、`backlog.md#KAKEI-MULTIAXIS-01`、`backlog.md#JAPAN-SERIES-KAKEI-01`、`backlog.md#CONTENT-FOOD-TRIVIA-01`、`backlog.md#METRIC-YEARFORMAT-KAKEI-01`
+  - クリック低下の切り分け [S] — W48 の週次レビュー (→ W49)
+  - `SEO-CTR-CANDIDATES-01` の対象と食い合いの確認、改稿 [M] (→ W49〜W50)
+  - 回遊の低下をページ別に分け、導線を直す (`NAV-CLICK-COVERAGE-01`、`RELATED-ARTICLES-EFFECT-01` は 12-08) [M] (→ W50〜W51)
+  - `PV-100K-LEVERS-01` の判定 [S] (→ W53)
+- **依存・ブロッカー**: 本番反映と公開はオーナーの承認。
+- **真実源リンク**: `annual.md#PV-100K-LEVERS-01`、`backlog.md#SEO-CTR-CANDIDATES-01`
 
-### 重点2: 製造品出荷額の加工済みデータを 1 商品として note で売り始める (領域: 商品)
+### 重点2: 商品の売上の記録を戻し、期日の来る実験を判定する (領域: 商品)
 
-- **なぜ今月これか**: 2026-10-28 のオーナー決定 (打ち手 EXP-007)。GSC「製造品出荷額 ランキング 市町村」は CTR 46%・平均 1.3 位で、該当ページは 28 日で 390 クリック。販売条件は 10-28 に確かめ済み (値と自治体コードは出典・加工の記載で売れる。境界は国土数値情報 N03 から作らない)。11-01 の下調べで、元データ (SSDS) が既に合併後の境域へ組み替え済みと分かり、組替表を作る工数が要らなくなった。
-- **今月のゴール（月末に検証可能）**: CSV・GeoJSON・README がそろって全国合計の照合結果が記録され、stats47 の note に有料記事が公開され、ランキングページに 1 行の案内 (`nav_click` で計測) が出て、台帳の EXP-007 が running で判定日 (6 週) が入っている。
-- **判定に使う KPI**: `paid-purchases` (判定不能。note の売上の記録が前提)・`work-context-sessions` (4,555、4 週前 3,350)
+- **読者の課題・HARM**: 仕事で市区町村・都道府県のデータをすぐ使いたい (A)。支払う理由は整形済みで出典がそろった表と地図。需要は未検証。
+- **なぜ今月これか**: EXP-011 (12-05)・EXP-007 (12-16)・EXP-013 (12-26)・`PRICE-DATA-PACK-REVIEW-01` (12-30) が今月に集中し、note と KDP の欠測のままではすべて判定不能になる。
+- **今月のゴール（月末に検証可能）**: note と KDP の週次の記録が 2 週続けて取れ、4 件それぞれに継続・終了・延長 (理由と次の期日) が記録されている。
+- **判定に使う KPI**: `paid-purchases` (判定不能)、`work-context-sessions` 5,229 (4 週前比 +15%)
 - **構成タスク**:
-  - 組替済み時系列 CSV (自治体 1,719・1980〜2023)・空の値の記号の注記・全国合計の照合・README [M] — `MUNI-DATA-PRODUCT-BUILD-01` (→ W45 下調べ済み、W46 作成)
-  - 境界の GeoJSON を e-Stat「令和2年国勢調査 町丁・字等境界データ」を市区町村で結合して作る [M] — `MUNI-DATA-PRODUCT-BUILD-01` (→ W46〜W47)
-  - 価格 (¥980〜2,980) を決め、note の有料記事 (無料部分に上位 10 自治体の表と列の説明) を作る [M] — `MUNI-DATA-PRODUCT-PILOT-01` (→ 2026-11-04 に ¥980 で公開済み)
-  - ランキングページに 1 行の案内を置き、EXP-007 を running にする [S] — `MUNI-DATA-PRODUCT-PILOT-01` (→ 案内は 11-04 に本番。EXP-007 は 11-09 に running・判定日 2026-12-16)
-  - 製造品出荷額の 2 指標が R2 で同じ値になっている件を正す [S] — `MUNI-DATA-DEDUP-01` (→ W46。商品の出典の表 ID を確定させるため)
-- **依存・ブロッカー**: note の有料記事の公開と価格はオーナーの承認。e-Stat API で空の値の記号を取り直すには appId が要る。note の売上の計測 (`AUTH-CREDENTIAL-REGISTER-01`) が戻らないと、販売数を判定できない。
-- **真実源リンク**: `backlog.md#MUNI-DATA-PRODUCT-PILOT-01`、`data/business/experiments.json` (EXP-007)、`backlog.md#MUNI-DATA-DEDUP-01`
+  - note・KDP の入り直し [S・オーナー] — `AUTH-CREDENTIAL-REGISTER-01` (→ W49)
+  - EXP-011 の判定 [S] (→ W49)
+  - EXP-007 の判定と、その結果で `MUNI-PEER-DATASET-01` を決める [S] (→ W51)
+  - 商品案内の観測 `PRODUCT-REFERRAL-MEASURE-01` と EXP-013、価格の判定 [S] (→ W52〜W53)
+- **依存・ブロッカー**: ログインはオーナーだけができる。戻らない場合は「判定不能」で延長を記録し、新しい商品は作らない。
+- **真実源リンク**: `data/business/experiments.json`、`data/products/PRODUCT-LEDGER.md`
+
+## 今月の期日もの
+
+出所: `npm run backlog:waits -- due --month 2026-12` (11-30。今月 46 枚と期日超過 31 枚)。重点に入るもの以外は週次計画が拾い、実行できなければ理由を書いて引き直す。
+
+- **期日超過 31 枚 (W49〜W50 で処置を決める)**: `ADSENSE-OVERLAY-AB-01` `GSC-INTERNAL-DISCOVERY-01` `GSC-MESSAGE-TRIAGE-01` `MUNI-RANKING-EXPANSION-01` `MUNI-CITY-PAGE-SNIPPET-01` `MUNI-TITLE-MAGNITUDE-01` `PRODUCT-FUNNEL-DEPLOY-01` `NAV-CLICK-COVERAGE-01` `GSC-SOURCE-FRESHNESS-01` `MEASUREMENT-MAC-DIRECT-01` `UI-FOLLOWUP-01` `AFF-A8-EXPANSION-2026-10` `R2-AUTHORITATIVE-GUARD-ENFORCE-01` `BACKLOG-LOOP-WEEKLY-ENABLE-01` `SEO-KEYWORD-EDITABLE-PATH-01` `CONVENIENCE-STORE-SALES-SCALE-CHECK-01` `GSC-DATASET-NESTED-SCHEMA-01` `GSC-ROBOTS-INDEXED-01` `GSC-COVERAGE-DEPLOY-01` `MUNI-PREF-RANKING-EXPAND-01` `RELEASE-1122-CHECK-01` `GSC-DEMAND-REPORT-01` `SIMPLIFY-REVIEW-LOOP-EXECUTION-01` `AFF-GA4-WEEKLY-GATE-01` `PAGE-UI-REVIEW-COVERAGE-01` `PACKAGES-DEPS-FOLLOWUP-01` `CI-SPEED-STATIC-GATES-HEAVY-STEPS-01` `QUALITY-SUITE-WEEKLY-RED-01` `AD-LAYOUT-WEEKLY-CAPTURE-01` `UI-CHART-TEXT-LOOP-01` `DATA-QUALITY-LOOP-01`
+- **W49 (12-01〜12-05)**: `DEPS-DEPENDABOT-GROUP-01` `MINIMUM-WAGE-2026-01` `CORRELATION-SNAPSHOT-YEAR-ALIGN-01` `SIMPLIFY-FAILING-AUTOMATION-01` `SYNC-SNAPSHOTS-DRYRUN-DESC-01` `BLOG-AUTO-PUBLISH-DETECT-01` `BLOG-LEDGER-PUBLISH-SYNC-01` `GSC-MOBILE-PERF-PLAN-01` `GSC-PARAM-URL-POLICY-01` `BLOG-NOTEBOOKLM-RESEARCH-01` `SSDS-DEMAND-BATCH-01` `GEMINI-DAILY-EVAL-01` `CI-NPM-CACHE-01` `CI-LEAD-TIME-01` `GSC-USER-ACTIONS-01` `SEO-CTR-CANDIDATES-01` `AMAZON-ASSOCIATE-PILOT-01` `STATE-R2-LIFECYCLE-01` `CONFIG-SECRET-CLAUDE-JSON-01` `MAC-FIRST-RUN-01` `THEME-CPI-503-01`
+- **W50 (12-06〜12-12)**: `BACKLOG-GROWTH-WATCH-01` `CI-CRON-TIMING-01` `CI-PR-WAIT-01` `THEME-PAGE-REVIEW-HELD-01` `THEME-PAGE-REVIEW-01` `GSC-SITEMAP-LASTMOD-01` `STATE-R2-MIGRATION-01` `GSC-CANONICAL-REDIRECT-01` `GSC-404-VALUE-TRIAGE-01`
+- **W51 (12-13〜12-19)**: `RANKING-MAKING-OF-LINK-01` `RELATED-ARTICLES-BASELINE-01` `KNOWHOW-QA-BOARD-01` `E2E-FAILURE-EVIDENCE-01` `FISHERY-2024-DB-01` `REPO-PRIVATE-DECISION-01` `OPENDATA-DEMAND-WAVE-01` `GEO-SOURCE-PUBLISH-PERF-01` `MUNI-DATA-PRODUCT-PILOT-01` `MUNI-PEER-DATASET-01` `SNS-REFERRAL-MEASURE-01` `CYCLE-HEALTH-01`
+- **W52〜W53**: `NOTE-PRODUCT-LADDER-01` `PRICE-DATA-PACK-REVIEW-01` `MONETIZE-BROAD-ROLLOUT-01` `PV-100K-LEVERS-01`
 
 ## 今月やらないこと（予算のため意図的に見送る）
 
-- 子育て市区町村ランキング (EXP-008 `MUNI-KOSODATE-RANKING-01`)・老後・移住・類似団体 (EXP-009/010/012) — 11-01 の重点変更で新規制作を見送る。子育ての公開済み県別ページの計測 (`MUNI-PREF-RANKING-OBS-01`) は予定どおり続け、12 月の月次で実験の開始を再判断する。
-- KDP の新規公開 — KDP の販売数・KENP が台帳に入るまで判断できない (`KDP-LEDGER-AUTO-01`)。KDP セレクト (EXP-011) は登録済みの 3 冊で観測だけ続け、判定日 12-05 に読む (2026-11-16 オーナー判断。新しい作業はしない)。
-- データ品質の週 5 指標の処置 (`DATA-QUALITY-LOOP-01`) — 10 月の重点。ゲートは 100% に戻った。誤りの報告など損失の出ている不具合だけ扱う。
-- サイト全体の導線名追加 (`NAV-CLICK-COVERAGE-01`) — 被覆率 29.9%。家計調査の変更対象に必要な導線だけ計測し、全サイトの拡張は見送る。
-- アフィリエイトの配置・商材の変更 — 領域は「維持」。AdSense の配置の見直し (`ADSENSE-PLACEMENT-01`) は 4 週のベースラインを 11-13 以降に判定してから。
-- SNS の新しい投稿・媒体 — 領域は「維持」(X の投稿 0 件が 2 週続いているが、後回しの判断どおり)。
-- ブログの全型一律の量産 — 家計調査の上位品目の古い記事更新と、製造品出荷額の商品説明に必要な記事を優先する。
+- 新しい打ち手の開始 (EXP-008・009・010・012) — 売上と回遊を測れる状態が先。1 月に再判断する。
+- 家計調査の制作の残り (`KAKEI-PRODUCTION-REMAINS-01`) — 反映の効果 (12-20) を見てから。
+- SNS の新しい投稿・媒体 — 領域は「維持」。
+- AdSense の配置の変更の拡張 — 12-05 の判定まで。
+- KDP の新規公開 — 販売の記録が戻るまで。
 
 ## 週への配分（ガイド・週次計画が詳細化）
 
 | 週 | 主に進める重点 | マイルストーン |
 |---|---|---|
-| W45 (11-02〜) | 重点1・2 の前提 | 計測の記録が 11-07 に届くことを確認。家計調査の GSC query/page と入口 URL の棚卸し、2025年表へ接続できる既存指標の判定 (上位5件は dry-run 済み、697件は候補)。Gemini 無料枠の1件確認は済み。製造品出荷額の下調べ (済み)。10 月の収益を締める |
-| W46 (11-09〜) | 重点1・2 | 上位5品目の2025年値と年・都市単位を照合し、通過した指標を更新。全国時系列・収入別の図の入力を検証。製造品出荷額の CSV・照合・README、2 指標の重複を正す |
-| W47 (11-16〜) | 重点1・2 | 家計調査の費目別導線とテーマ/ブログを localhost で確認し、独立した問いの図・記事を制作。商品の GeoJSON と note の記事 |
-| W48 (11-23〜) | 重点1・2・判定 | 検証を通過した家計調査の変更をまとめて公開し計測開始。商品の公開と案内、EXP-007 を running へ。`MUNI-PREF-RANKING-OBS-01` の4週記録 (11-26) |
+| W49 (11-30〜) | 重点1・2 の前提 | ログインの復旧、クリック低下の切り分け、EXP-011 と AdSense の配置の判定 |
+| W50 (12-07〜) | 重点1 | 7 ページの改稿、期日超過の処置 |
+| W51 (12-14〜) | 重点1・2 | 回遊の導線、EXP-007 の判定、家計調査の効果観測 |
+| W52 (12-21〜) | 重点2 | EXP-013 の判定、本番反映をまとめて 1 回 |
+| W53 (12-28〜) | 判定 | 価格の判定、`PV-100K-LEVERS-01` の判定 |
 
 ## 批判的レビュー
 
-> **重点が 3 つ以上になっていないか？** 2 つ。サイトの家計調査と商品の製造品出荷額を扱う。EXP-008〜012 は新規着手せず、既存の計測だけ続ける。
+> **重点が 3 つ以上になっていないか？** 2 つ。backlog の削減は重点にせず定常にした。
 
-> **先月と同じテーマを重点に置いて、また未達では？** 10 月の重点 (管理・データ) は置かない。10 月の未達の原因は「W41・W42 の作業枠が計画外の作業に使われた」ことと「計測の欠落」だった。
-> 今月も、計画外の作業 (テーマページの作り直しなど) が入れば同じことが起きる。週次の Must は重点の構成タスクから 3 件までにし、計画外の作業は週次レビューで数える。
-> 計測の欠落は商品の判定 (販売数) に直結するので、KDP・note の売上の計測の回復をオーナー作業として毎週の計画の先頭に置く。
+> **先月と同じテーマを置いて、また未達では？** 11 月の未達 (家計調査) は切り口に上限を置かず広げたこと。12 月の重点1は対象を 7 ページと判定 1 件に限る。
 
-> **これは予算内で本当に終わるか？** 切り口に事前の件数上限を置かず、検証済みの入力から決定的に生成できるものを広げる。すべての126表をページ化する意味ではない。表に値がなく、既存URLと問いが重複し、対象/単位の説明ができない案は公開対象から外す。重点 2 の GeoJSON と note 記事が W47 に重なるので、進捗は週次で再配分する。本番デプロイは変更を溜めて1回にまとめる。
+> **予算内で終わるか？** M が 2 件で L は無い。ただし期日ものが 77 枚あり、全部は実行できない。実行しないものは引き直しか削除にする。重点2はオーナーのログインが無いと進まない。
 
 ## 関連ドキュメント
 
-- 収益化戦略: `../../docs/00_プロジェクト管理/02_収益化戦略.md` (§5 の領域表・§7 の並行の打ち手)
-- 前月の月次レビュー: `../../data/reviews/monthly/2026-10.md`
+- 収益化戦略: `../../docs/00_プロジェクト管理/02_収益化戦略.md`
+- 前月の月次レビュー: `../../data/reviews/monthly/2026-11.md`
 - 改善バックログ: `improvements.md`
-- バックログ (機能・自動化・指標): `backlog.md`
+- バックログ: `backlog.md`
 - 打ち手の台帳: `../../data/business/experiments.json`
-- 実装計画 INDEX: `../../docs/02_実装計画/00_INDEX.md`
