@@ -2,6 +2,236 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "sleep-avg-time-male",
+      "pageId": "ranking:sleep-avg-time-male",
+      "title": "睡眠の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010113",
+          "filters": {
+            "cdCat01": "M110100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010113",
+          "cdCat01": "M110100"
+        },
+        "derived": false,
+        "configHash": "5f478fbd9f056106"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:daily-time-use",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:sleep-avg-time-male-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:sleep-avg-time-male",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:daily-time-use",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "daily-time-use"
+      ]
+    },
+    {
       "metricKey": "small-scale-farm-households",
       "pageId": "ranking:small-scale-farm-households",
       "title": "経営耕地面積規模別農家数（販売農家）",
@@ -8956,224 +9186,6 @@
         }
       ],
       "themes": []
-    },
-    {
-      "metricKey": "steep-slope-special-warning-zone-count",
-      "pageId": "ranking:steep-slope-special-warning-zone-count",
-      "title": "急傾斜地崩壊の特別警戒区域数",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.mlit.go.jp/mizukokudo/sabo/content/001982570.pdf"
-        },
-        "fetcherKey": "manual",
-        "configHash": "c70ba9d36e19c3e6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:landslide-exposure",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:steep-slope-special-warning-zone-count",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:landslide-exposure",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "landslide-exposure"
-      ]
     }
   ]
 }

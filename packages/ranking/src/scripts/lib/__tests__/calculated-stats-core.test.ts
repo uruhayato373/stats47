@@ -340,3 +340,57 @@ describe("buildCalculatedPayload", () => {
     expect(payload.entityKind).toBe("prefecture");
   });
 });
+
+describe("市区町村の計算 (MUNI-SIZE-RANKING-01)", () => {
+  const cityConfig = () =>
+    config({
+      entities: ["city"],
+      years: { from: 2021, to: 2023 },
+      calculation: { isCalculated: true, type: "ratio", numeratorKey: "num", denominatorKey: "den", scaleFactor: 1 },
+      display: { conversionFactor: 1, decimalPlaces: 1 },
+    });
+  const cityRow = (areaCode: string, yearCode: string, value: number | null): SingleEntityRow => ({
+    ...row(areaCode, yearCode, value),
+    prefectureCode: areaCode.slice(0, 2),
+  });
+
+  it("同じ年どうしだけ割り、年がずれた行は作らない (出荷額 2023 と事業所数 2024 は割らない)", () => {
+    expect(() =>
+      deriveCalculatedRows({
+        config: cityConfig(),
+        numeratorRows: [cityRow("01100", "2023", 1000)],
+        denominatorRows: [cityRow("01100", "2024", 10)],
+      }),
+    ).toThrow(CalculatedStatsError);
+  });
+
+  it("県コードを分子の行から引き継ぎ、事業所数 0 と秘匿の市区町村は行を作らない", () => {
+    const rows = deriveCalculatedRows({
+      config: cityConfig(),
+      numeratorRows: [cityRow("01100", "2023", 1000), cityRow("01202", "2023", 500), cityRow("01203", "2023", null)],
+      denominatorRows: [cityRow("01100", "2023", 8), cityRow("01202", "2023", 0), cityRow("01203", "2023", 3)],
+    });
+    expect(rows).toHaveLength(1);
+    expect(rows[0]).toMatchObject({ areaCode: "01100", value: 125, prefectureCode: "01", rank: 1 });
+  });
+
+  it("都道府県の行には prefectureCode を足さない", () => {
+    const rows = deriveCalculatedRows({
+      config: config({ calculation: { isCalculated: true, type: "ratio", numeratorKey: "a", denominatorKey: "b" } }),
+      numeratorRows: [row("01000", "2024", 4)],
+      denominatorRows: [row("01000", "2024", 2)],
+    });
+    expect(rows[0]).not.toHaveProperty("prefectureCode");
+  });
+
+  it("entityKind に city を渡すと payload も city になる", () => {
+    const payload = buildCalculatedPayload(
+      cityConfig(),
+      [cityRow("01100", "2023", 125)],
+      { kind: "external", derived: true, configHash: "abc123" },
+      "2026-11-30T00:00:00.000Z",
+      "city",
+    );
+    expect(payload.entityKind).toBe("city");
+  });
+});
