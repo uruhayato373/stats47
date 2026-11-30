@@ -1,4 +1,4 @@
-import { GEO_ANALYSES, GEO_LAYERS } from '@stats47/data-configs/business-plan';
+import { GEO_ANALYSES, GEO_LAYERS, GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/business-plan';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { expect, it, vi } from 'vitest';
 
@@ -23,8 +23,12 @@ vi.mock('../geo-card-geography', () => ({
 
 it('keeps every published analysis reachable when previews cover only the original three', async () => {
   const html = renderToStaticMarkup(await GeoAnalysisCards());
-  for (const analysis of GEO_ANALYSES) {
+  for (const analysis of GEO_PUBLISHED_ANALYSES) {
     expect(html).toContain(`href="/geo/${analysis.slug}"`);
+  }
+  // 公開前 (台帳の status が ready でない) の分析は一覧に出さない。R2 反映前のリンク切れを作らないため。
+  for (const analysis of GEO_ANALYSES.filter((item) => !GEO_PUBLISHED_ANALYSES.includes(item))) {
+    expect(html).not.toContain(`href="/geo/${analysis.slug}"`);
   }
   expect(loadGeoAnalysisPrefBundle).toHaveBeenCalledTimes(3);
   expect(html).toContain('地図プレビューを取得できませんでした');

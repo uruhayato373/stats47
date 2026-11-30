@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { PREFECTURE_LIST_2DIGIT } from '@stats47/area';
 import { hrefFor } from '@stats47/data-configs/content/href';
 import {
+  DISTRICT_CHANGE_CLASS_LABELS,
   geoAnalysisManifestKey,
   geoAnalysisPrefKey,
   type GeoAnalysisPrefDetail,
@@ -99,7 +100,8 @@ function summaryTiles(detail: GeoAnalysisPrefDetail): Array<{
     detail.slug === 'population-public-facility-access' ||
     detail.slug === 'population-snow-designation' ||
     detail.slug === 'population-landslide-exposure' ||
-    detail.slug === 'population-low-elevation'
+    detail.slug === 'population-low-elevation' ||
+    detail.slug === 'population-district-change'
   )
     return spatialAuditRows(detail);
   return Object.entries(detail.summary).map(([key, value]) => ({
@@ -116,6 +118,12 @@ function previewRows(detail: GeoAnalysisPrefDetail): Array<{
 }> {
   if (detail.slug === 'population-landslide-exposure') return detail.meshes.slice(0,20).map(m=>({id:`${m[1]}:${m[0]}`,kind:'250m人口メッシュ・土砂災害指定区域の中心包含',value:`2020年基準人口 ${(m[2]/10000).toLocaleString('ja-JP')}人 / ${m[3]&56?'特別警戒':m[3]?'警戒のみ':'今回の入力面外'}`}));
   if (detail.slug === 'population-snow-designation') return detail.meshes.slice(0,20).map(m=>({id:`${m[1]}:${m[0]}`,kind:'250m人口メッシュ・豪雪中心包含',value:`2020年基準人口 ${(m[2]/10000).toLocaleString('ja-JP')}人 / ${['入力区域外','通常豪雪','特別豪雪'][m[3]]}${m[4]&16?' / 指定境界を横切る格子':''}`}));
+  if (detail.slug === 'population-district-change')
+    return detail.meshes.slice(0, 20).map((mesh) => ({
+      id: mesh[0],
+      kind: `500m人口メッシュ・市町村コード ${mesh[1]}`,
+      value: `2020年 ${mesh[2].toLocaleString('ja-JP')}人 → 2050年 ${mesh[3].toLocaleString('ja-JP')}人 / ${DISTRICT_CHANGE_CLASS_LABELS[mesh[4]]}`,
+    }));
   if (detail.slug === 'population-low-elevation')
     return detail.meshes.slice(0, 20).map((mesh) => ({
       id: `${mesh[1]}:${mesh[0]}`,

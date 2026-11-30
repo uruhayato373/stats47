@@ -262,6 +262,8 @@
     "theme:portfolio:audit": "bash .claude/scripts/themes/run-theme-portfolio-audit.sh",
     "geo:build-public-facility-access": "node --import tsx packages/gis/src/mlit-ksj/scripts/build-public-facility-access.ts",
     "geo:audit-public-facility-access": "tsx packages/gis/src/mlit-ksj/scripts/audit-geo-analysis-artifacts.ts --public-facility-only",
+    "geo:build-district-change": "node --import tsx packages/gis/src/mlit-ksj/scripts/build-district-change.ts",
+    "geo:audit-district-change": "tsx packages/gis/src/mlit-ksj/scripts/audit-geo-analysis-artifacts.ts --district-change-only",
     "note:paid-landing:patch": "node .claude/scripts/note/patch-note-paid-landing.mjs",
     "note:paid-landing:test": "node --test packages/ops/src/note/__tests__/paid-landing-patch.test.mjs packages/ops/src/note/__tests__/update-note-body-figures.test.mjs",
     "content:sync": "tsx apps/web/scripts/sync-content-catalog.ts",

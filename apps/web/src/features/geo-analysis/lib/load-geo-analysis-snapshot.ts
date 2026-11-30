@@ -4,6 +4,8 @@ import { PREFECTURE_AREA_CODE_RE } from '@stats47/area';
 import { PREFECTURE_COUNT } from '@stats47/area/area-code';
 import { SNOW_DESIGNATION_SOURCE } from '@stats47/data-configs/theme-catalog';
 import {
+  DISTRICT_CHANGE_DATA_VERSION,
+  DISTRICT_CHANGE_PRIMARY_METRIC_KEY,
   FLOOD_ARCHIVES,
   LOW_ELEVATION_DATA_VERSION,
   LOW_ELEVATION_PRIMARY_METRIC_KEY,
@@ -166,6 +168,7 @@ export function parseGeoAnalysisSnapshot(
     'population-station-access': 'stationAccessShare2050',
     'population-public-facility-access': 'administrativeWithin1000mShare2020',
     'population-low-elevation': LOW_ELEVATION_PRIMARY_METRIC_KEY,
+    'population-district-change': DISTRICT_CHANGE_PRIMARY_METRIC_KEY,
   };
   if (value.primaryMetricKey !== primaryMetricKeys[expectedSlug]) return null;
   // 旧94件は河川区分10が欠落。manifestを使わない比較・area/themeにも配信しない。
@@ -178,6 +181,7 @@ export function parseGeoAnalysisSnapshot(
 
   if (expectedSlug === 'population-snow-designation' && value.dataVersion !== SNOW_DESIGNATION_SOURCE.dataVersion) return null;
   if (expectedSlug === 'population-low-elevation' && value.dataVersion !== LOW_ELEVATION_DATA_VERSION) return null;
+  if (expectedSlug === 'population-district-change' && value.dataVersion !== DISTRICT_CHANGE_DATA_VERSION) return null;
   const snapshot = value as unknown as GeoAnalysisSnapshot;
   if (
     expectedSlug === 'population-public-facility-access' &&

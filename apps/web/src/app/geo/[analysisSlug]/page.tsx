@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 
 import { PREFECTURE_LIST_2DIGIT } from '@stats47/area';
+import { isGeoAnalysisPublished } from '@stats47/data-configs/business-plan';
 import { hrefFor } from '@stats47/data-configs/content/href';
 
 import {
@@ -31,6 +32,8 @@ export async function generateMetadata({
     title: `${config.shortTitle} | 地域分析`,
     description: config.description,
     alternates: { canonical: hrefFor('geo', { analysisSlug }) },
+    // 公開前 (台帳の status が ready でない) の分析は、開けても検索には載せない。
+    ...(isGeoAnalysisPublished(analysisSlug) ? {} : { robots: { index: false, follow: true } }),
   };
 }
 

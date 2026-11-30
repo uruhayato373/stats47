@@ -1,5 +1,5 @@
 import { BUSINESS_PLAN_M1_X_POSTS } from './m1';
-import { GEO_ANALYSES } from './geo-analyses';
+import { GEO_ANALYSES, GEO_PUBLISHED_ANALYSES } from './geo-analyses';
 import { GEO_LAYERS } from './geo-layers';
 import { PREFECTURE_AREA_CODES, to2DigitPrefCode } from '@stats47/area';
 
@@ -21,7 +21,8 @@ export const GEO_INDEXABLE_ROUTES = [
   '/geo/data-catalog',
   '/geo/layers',
   ...GEO_LAYERS.map((layer) => `/geo/layers/${layer.slug}`),
-  ...GEO_ANALYSIS_SLUGS.map((slug) => `/geo/${slug}`),
+  // 索引に載せるのは公開中 (status が ready) の分析だけ。URL の解決は全分析で行う。
+  ...GEO_PUBLISHED_ANALYSES.map((analysis) => `/geo/${analysis.slug}`),
   ...GEO_STAGE_LANDINGS,
 ];
 

@@ -28,7 +28,7 @@ import { ChartLegend } from '@/components/charts/ChartLegend';
 import { GEO_BASEMAP_SHORELINE_ATTRIBUTION } from '@/components/charts/leaflet-basemap';
 import { PanelGrid } from '@/components/layout/PageShell';
 import { SectionHeader } from '@/components/section';
-import { StatTile, StatTileGrid } from '@/components/surface';
+import { StatTile, StatTileGrid, ValueTable } from '@/components/surface';
 
 import {
   navSurfaceProps,
@@ -48,6 +48,7 @@ import {
   type PublicFacilityGroup,
 } from '../lib/geo-public-facility-evidence';
 import {
+  districtChangeMunicipalityTable,
   isGeoSpatialView,
   LOW_ELEVATION_POPULATION_LEGEND,
   POPULATION_LEGEND,
@@ -406,6 +407,25 @@ function GeoSpatialEvidenceExplorerState({
           /{landslide ? 46 : 47}）。表示の人数は丸めているため足し算に1人程度の差が出ることがあります。検算は丸め前の値で行います。
         </p>
       </PanelGrid>
+      {detail && !loading && detail.slug === 'population-district-change' ? (
+        <PanelGrid data-testid="district-municipalities">
+          <SectionHeader
+            as="h3"
+            title={`${detail.areaName}の市区町村別の集計`}
+            description="その市区町村だけに属する500mメッシュの合計です。2つ以上の市区町村にまたがる区画は最後の行に分けているため、市区町村の総人口とは一致しません。政令指定都市は区ごとに示します。"
+            hideRule
+          />
+          <div className="overflow-x-auto">
+            <ValueTable
+              className="whitespace-nowrap"
+              scrollRegion
+              containerClassName="max-h-96"
+              ariaLabel={`${detail.areaName}の市区町村別の集計`}
+              {...districtChangeMunicipalityTable(detail)}
+            />
+          </div>
+        </PanelGrid>
+      ) : null}
       <div className="mt-4 flex flex-wrap gap-4 text-sm" {...navSurfaceProps('geo_evidence')}>
         <Link
           href={`${hrefFor('geo', { analysisSlug: slug })}?pref=${prefCode}&stage=${view}${publicFacility ? `&group=${facilityGroup}` : ''}`}

@@ -1,6 +1,7 @@
 import type { GeoSnowPrefDetail } from './snow-designation';
 import type { GeoLandslidePrefDetail } from './landslide-exposure';
 import type { GeoLowElevationPrefDetail } from './low-elevation-population';
+import type { GeoDistrictChangePrefDetail } from './district-change';
 export type GeoAnalysisValueFormat =
   | "integer"
   | "decimal1"
@@ -216,7 +217,8 @@ export type GeoAnalysisPrefDetail =
   | GeoPublicFacilityPrefDetail
   | GeoSnowPrefDetail
   | GeoLandslidePrefDetail
-  | GeoLowElevationPrefDetail;
+  | GeoLowElevationPrefDetail
+  | GeoDistrictChangePrefDetail;
 
 export function geoAnalysisManifestKey(slug: string): string {
   return `app/geo/${slug}/manifest.json`;
