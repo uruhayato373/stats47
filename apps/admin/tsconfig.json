@@ -58,7 +58,8 @@
     ".next/types/**/*.ts",
     "next-env.d.ts",
     ".local/next-admin-build2/types/**/*.ts",
-    ".local/next-admin-dev/dev/types/**/*.ts"
+    ".local/next-admin-dev/dev/types/**/*.ts",
+    ".local/next-e2e/dev/types/**/*.ts"
   ],
   "exclude": [
     "node_modules",
