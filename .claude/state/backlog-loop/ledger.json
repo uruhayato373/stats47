@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T07:43:08.201Z",
+  "updatedAt": "2026-11-30T08:46:58.465Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -17053,6 +17053,74 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-11-30T07:43:08.201Z"
+    },
+    "RANKING-INTEGRITY-VIOLATIONS-1124-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T08:46:58.400Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx packages/ranking/src/scripts/audit-ranking-data-integrity.ts"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 監査を実走して総合判定 OK (exit 0)。(h) 鮮度 0 件・(k) レシピのずれ 0 件。category の所属漏れ 118 件は 11-25 に親ページへ統合した見方違いのページを監査が数えていた誤りで、生成側と同じ除外にして 0 件",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T08:46:58.400Z"
+    },
+    "LEDGER-DB-UNIFY-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T08:46:58.465Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "gh run view 46369355018",
+              "gh run view 46375768802",
+              "curl https://stats47.jp/geo"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 段 0〜13 は main に入り済み。残っていた注意 (1) の main 反映後の sync-snapshots は今日 2 回成功、注意 (2) は blog-auto-publish 46364049600 が成功、注意 (4)(5)(6)(7) は 11-24〜11-30 の確認の記録どおり",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T08:46:58.465Z"
     }
   }
 }
