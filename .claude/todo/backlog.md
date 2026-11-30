@@ -1447,7 +1447,7 @@ updated: 2026-11-01
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: 公開・R2 正本。理由: 11-24 オーナー決定「(a)」
 - **2026-11-30 (題の書き直しの途中で発見)**: swimming-pool-public-vs-total-general-project-investment は本文が事実と違う。一般事業総投資額の 1 位は東京都 (1,938,965,474 千円) で北海道は 2 位 (1,634,346,338 千円)。題と本文 2 か所 (「両方の指標で1位に立つのは北海道」「水泳プール数でも投資額でも全国1位」) を事実に直して再審査中 (ブランチ fix/blog-titles-rank-suffix・未 push)。軽微: seoTitle の年が 2021 年だけで、図に 2022 年が混じる (quality-gate の warning)。cereals-group と campsite の 2 本は題を直して審査 PASS (2b902b94e)
 - **追補 (2026-11-30)**: 公開中の cc-estat-13-agri-sankey のスマホ用の図は値が 1 つも出ていない
-- **追記 (2026-12-01・地方債の記事の改稿で確認)**: ① local-government-debt-burden の local-debt-ratio-ranking.svg は題が枠の右端を越え (推定 1720 > 1016)、local-debt-map.svg は出典の行に出典名が無い (quality-gate の warning) ② `refresh-article-data-years.mjs --pull` は `-dark.svg` を取らず、直後の記事が gate で止まる ③ `contents/blog/README.md` の題と手順が旧パス `docs/21_ブログ記事原稿` のまま。
+- **追記 (2026-12-01・地方債の記事の改稿で確認)**: ① local-government-debt-burden の local-debt-ratio-ranking.svg は題が枠の右端を越え (推定 1720 > 1016)、local-debt-map.svg は出典の行に出典名が無い (quality-gate の warning) ② `refresh-article-data-years.mjs --pull` は `-dark.svg` を取らず、直後の記事が gate で止まる ③ `contents/blog/README.md` の題と手順が旧パス `docs/21_ブログ記事原稿` のまま。 ④ 型の順位図と地図は data JSON の副題が「2022年度」でも描画が「2022年・」になる (同じ記事で確認)。
 
 
 ### [BLOG-MOBILE-READABILITY-01] 長い分析記事をスマホで読める長さと形にし、目次・広告の間隔を記事の長さに合わせる
