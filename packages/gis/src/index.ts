@@ -117,4 +117,4 @@ export {
   type GeoDistrictChangeGroup,
   type GeoDistrictChangeSummary,
 } from './geo-analysis/district-change';
-export { DISTRICT_CHANGE_ATTRIBUTION } from './geo-analysis/district-change-definition';
+export { DISTRICT_CHANGE_ATTRIBUTION, DISTRICT_CHANGE_DEFINITION } from './geo-analysis/district-change-definition';

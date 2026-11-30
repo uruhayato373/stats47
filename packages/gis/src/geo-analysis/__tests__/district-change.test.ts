@@ -1,3 +1,4 @@
+import { PREFECTURE_AREA_CODES, PREFECTURE_COUNT, to2DigitPrefCode } from '@stats47/area';
 import { describe, expect, test } from 'vitest';
 
 import {
@@ -216,9 +217,9 @@ describe('配信定義と承認済み入力', () => {
     expect(keys).toContain(DISTRICT_CHANGE_DEFINITION.primaryMetricKey);
     expect(new Set(keys).size).toBe(keys.length);
     const prefs = new Set(DISTRICT_CHANGE_M500_FILES.map(([key]) => key.split('/')[4]));
-    expect(prefs.size).toBe(47);
+    expect(prefs.size).toBe(PREFECTURE_COUNT);
     expect(DISTRICT_CHANGE_M1000_FILES.map(([key]) => key)).toEqual(
-      Array.from({ length: 47 }, (_, i) => `gis/mlit-ksj/mesh1000r6/24/${String(i + 1).padStart(2, '0')}.topojson`)
+      PREFECTURE_AREA_CODES.map((code) => `gis/mlit-ksj/mesh1000r6/24/${to2DigitPrefCode(code)}.topojson`)
     );
     const all = [...DISTRICT_CHANGE_M500_FILES, ...DISTRICT_CHANGE_M1000_FILES];
     expect(new Set(all.map(([key]) => key)).size).toBe(105);
@@ -230,19 +231,19 @@ describe('配信定義と承認済み入力', () => {
   });
 
   test('manifestは承認済み入力・段階・件数が1つでも違えば拒否する', () => {
-    const prefCodes = Array.from({ length: 47 }, (_, i) => `${String(i + 1).padStart(2, '0')}000`);
+    const prefCodes = [...PREFECTURE_AREA_CODES];
     const sha = 'a'.repeat(64);
     const m500ByPref = (code: string) =>
-      DISTRICT_CHANGE_M500_FILES.filter(([key]) => key.split('/')[4] === code.slice(0, 2)).reduce((sum, file) => sum + file[3], 0);
+      DISTRICT_CHANGE_M500_FILES.filter(([key]) => key.split('/')[4] === to2DigitPrefCode(code)).reduce((sum, file) => sum + file[3], 0);
     const outputs = (records: (code: string, index: number) => number) =>
       prefCodes.map((areaCode, index) => ({
-        key: `app/geo/${DISTRICT_CHANGE_SLUG}/pref/${areaCode.slice(0, 2)}.json`,
+        key: `app/geo/${DISTRICT_CHANGE_SLUG}/pref/${to2DigitPrefCode(areaCode)}.json`,
         sha256: sha,
         bytes: 1000 + index,
         recordCount: records(areaCode, index),
         areaCode,
       }));
-    const aggregate = { key: `app/geo/${DISTRICT_CHANGE_SLUG}/item.json`, sha256: sha, bytes: 10, recordCount: 47 };
+    const aggregate = { key: `app/geo/${DISTRICT_CHANGE_SLUG}/item.json`, sha256: sha, bytes: 10, recordCount: PREFECTURE_COUNT };
     const meshes = DISTRICT_CHANGE_M500_FILES.reduce((sum, file) => sum + file[3], 0);
     const parents = DISTRICT_CHANGE_M1000_FILES.reduce((sum, file) => sum + file[3], 0);
     const input = (layerId: string, datasetId: string) => ([key, bytes, hash, records]: readonly [string, number, string, number]) => ({
@@ -270,7 +271,7 @@ describe('配信定義と承認済み入力', () => {
       ],
       aggregate,
       quality: {
-        expectedAreas: 47, detailAreas: 47, conservationChecks: 47,
+        expectedAreas: PREFECTURE_COUNT, detailAreas: PREFECTURE_COUNT, conservationChecks: PREFECTURE_COUNT,
         sourceRecords: meshes + parents, derivedRecords: meshes, populatedMeshes: meshes,
         parentMeshes: parents, halvedMeshes: 1, maxDetailBytes: 1046,
       },

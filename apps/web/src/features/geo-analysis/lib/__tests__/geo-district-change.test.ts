@@ -2,11 +2,8 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
-import {
-  DISTRICT_CHANGE_SLUG as slug,
-  buildDistrictChangePrefDetail,
-  districtChangeMeshBounds,
-} from '@stats47/gis';
+import { PREFECTURE_AREA_CODES, to2DigitPrefCode } from '@stats47/area';
+import { districtChangeMeshBounds } from '@stats47/gis';
 import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
@@ -26,24 +23,33 @@ import {
 } from '../load-geo-analysis-evidence';
 import { loadGeoAnalysisBundle, parseGeoAnalysisSnapshot } from '../load-geo-analysis-snapshot';
 
-/** 区分の境界と、名称の無いコード・またがる区画を含む小さな県詳細。 */
-const detail = buildDistrictChangePrefDetail({
-  generatedAt: '2026-11-30T05:00:00.000Z',
-  areaCode: '31000',
-  areaName: '鳥取県',
-  cells: [
-    { meshId: '523351131', municipalityCode: '31401', population2020: 20, population2050: 10.0001, secrecy2050: null },
-    { meshId: '523351132', municipalityCode: '31401', population2020: 15, population2050: 15, secrecy2050: null },
-    { meshId: '523351133', municipalityCode: '31401', population2020: 20, population2050: 10, secrecy2050: '@' },
-    { meshId: '523351134', municipalityCode: '31402', population2020: 3, population2050: 0.9999, secrecy2050: '*' },
-    { meshId: '523351141', municipalityCode: '31401_31402', population2020: 7.0021, population2050: 0, secrecy2050: null },
-  ],
-  parents: [
-    { meshId: '52335113', population2020: 58, population2050: 36 },
-    { meshId: '52335114', population2020: 7.0021, population2050: 0 },
-  ],
-  municipalityNames: new Map([['31401', '日南町']]),
-});
+import {
+  DISTRICT_CHANGE_FIXTURE_AREA_CODE as fixtureAreaCode,
+  DISTRICT_CHANGE_SLUG as slug,
+  districtChangeBundleFixture,
+} from './geo-district-change-fixture';
+
+// 実artifactで確認するときは GEO_ARTIFACT_ROOT=../../.local/r2/app/geo。未指定なら合成fixtureで同じ契約を実行する。
+// 合成fixtureが県詳細を持つのは1県 (鳥取県) だけ。47県の県詳細を読む検査は実artifactのときに行う。
+const root = process.env.GEO_ARTIFACT_ROOT;
+const fixture = districtChangeBundleFixture();
+const detail = fixture.detail;
+const fixturePref = to2DigitPrefCode(fixtureAreaCode);
+const prefix = `app/geo/${slug}/`;
+function read(key: string): any {
+  if (root !== undefined)
+    return JSON.parse(readFileSync(resolve(root, slug, `${key}.json`), 'utf8'));
+  if (!fixture.objects.has(key)) throw new Error(`Missing fixture: ${key}`);
+  return structuredClone(fixture.objects.get(key));
+}
+function mockObjects(overrides = new Map<string, unknown>()) {
+  vi.mocked(fetchFromR2AsJson).mockImplementation(async (key) => {
+    if (!key.startsWith(prefix) || !key.endsWith('.json'))
+      throw new Error(`Unexpected artifact key: ${key}`);
+    const short = key.slice(prefix.length, -5);
+    return overrides.has(short) ? structuredClone(overrides.get(short)) : read(short);
+  });
+}
 
 describe('市区町村の中の人口の残り方: 登録と表示の組み立て (合成データ)', () => {
   it('分析がGeoの公開slug・設定として登録され、段階は人口と重なりの2つ', () => {
@@ -58,10 +64,10 @@ describe('市区町村の中の人口の残り方: 登録と表示の組み立�
 
   it('県詳細は共通の入口 (parseGeoAnalysisPrefDetail) で検証を通り、書き換えると通らない', () => {
     const body = JSON.parse(JSON.stringify(detail));
-    expect(parseGeoAnalysisPrefDetail(body, slug, '31000')).toEqual(detail);
+    expect(parseGeoAnalysisPrefDetail(body, slug, fixtureAreaCode)).toEqual(detail);
     const shifted = JSON.parse(JSON.stringify(detail));
     shifted.meshes[0][3] = 9;
-    expect(parseGeoAnalysisPrefDetail(shifted, slug, '31000')).toBeNull();
+    expect(parseGeoAnalysisPrefDetail(shifted, slug, fixtureAreaCode)).toBeNull();
     expect(parseGeoAnalysisPrefDetail(body, slug, '32000')).toBeNull();
   });
 
@@ -105,65 +111,51 @@ describe('市区町村の中の人口の残り方: 登録と表示の組み立�
   });
 });
 
-// 実artifactで確認するときは GEO_ARTIFACT_ROOT=../../.local/r2/app/geo。
-// manifest は承認済み入力の件数 (466,792区画) と一致を要求するため、合成fixtureでは代替しない。
-const root = process.env.GEO_ARTIFACT_ROOT;
-const prefix = `app/geo/${slug}/`;
-function read(key: string): any {
-  return JSON.parse(readFileSync(resolve(root ?? '', slug, `${key}.json`), 'utf8'));
-}
-function mockObjects(overrides = new Map<string, unknown>()) {
-  vi.mocked(fetchFromR2AsJson).mockImplementation(async (key) => {
-    if (!key.startsWith(prefix) || !key.endsWith('.json'))
-      throw new Error(`Unexpected artifact key: ${key}`);
-    const short = key.slice(prefix.length, -5);
-    return overrides.has(short) ? structuredClone(overrides.get(short)) : read(short);
-  });
-}
-
-describe.skipIf(!root)('市区町村の中の人口の残り方: 配信契約 (実artifact)', () => {
+describe(`市区町村の中の人口の残り方: 配信契約 (${root ? '実artifact' : '合成fixture'})`, () => {
   beforeEach(() => {
     vi.mocked(fetchFromR2AsJson).mockReset();
     mockObjects();
   });
 
-  it('manifest・集計・47県が検証を通り、loader経由でも同じ束が得られる', async () => {
+  it('manifest・集計・県詳細が検証を通り、loader経由でも同じ束が得られる', async () => {
     const manifest = parseGeoAnalysisManifest(read('manifest'), slug);
     expect(manifest).not.toBeNull();
-    expect(manifest?.quality.conservationChecks).toBe(47);
+    expect(manifest?.quality.conservationChecks).toBe(PREFECTURE_AREA_CODES.length);
     const snapshot = parseGeoAnalysisSnapshot(read('item'), slug);
-    expect(snapshot?.rows).toHaveLength(47);
+    expect(snapshot?.rows).toHaveLength(PREFECTURE_AREA_CODES.length);
     expect(snapshot?.primaryMetricKey).toBe('halvedMeshShare');
     const bundle = await loadGeoAnalysisBundle(slug);
     expect(bundle?.manifest.generatedAt).toBe(snapshot?.generatedAt);
+    // 実artifactは47県すべて、合成fixtureは県詳細を持つ1県を読む。
+    const prefs = root ? PREFECTURE_AREA_CODES.map(to2DigitPrefCode) : [fixturePref];
     let meshes = 0;
-    for (let i = 1; i <= 47; i++) {
-      const pref = String(i).padStart(2, '0');
+    for (const pref of prefs) {
       const loaded = await loadGeoAnalysisPrefBundle(slug, pref);
       expect(loaded, pref).not.toBeNull();
       if (loaded?.detail.slug !== slug) throw new Error('slug');
       meshes += loaded.detail.meshes.length;
       expect(districtChangeSpatialMeshes(loaded.detail)).toHaveLength(loaded.detail.meshes.length);
     }
-    expect(meshes).toBe(manifest?.quality.populatedMeshes);
+    expect(meshes).toBe(root ? manifest?.quality.populatedMeshes : detail.meshes.length);
   }, 120_000);
 
   it('県詳細の改変・版混在・集計行との乖離・入力の差し替えを拒否する', async () => {
-    const pref = read('pref/31');
+    const key = `pref/${fixturePref}`;
+    const pref = read(key);
     const manifest = read('manifest');
     const item = read('item');
     const reject = async (overrides: Record<string, unknown>) => {
       mockObjects(new Map(Object.entries(overrides)));
-      return loadGeoAnalysisPrefBundle(slug, '31');
+      return loadGeoAnalysisPrefBundle(slug, fixturePref);
     };
     expect(await reject({})).not.toBeNull();
-    expect(await reject({ 'pref/31': { ...pref, areaName: '改変' } })).toBeNull();
+    expect(await reject({ [key]: { ...pref, areaName: '改変' } })).toBeNull();
     const shifted = structuredClone(pref);
     shifted.meshes[0][3] += 1;
-    expect(await reject({ 'pref/31': shifted })).toBeNull();
+    expect(await reject({ [key]: shifted })).toBeNull();
     expect(await reject({ manifest: { ...manifest, generatedAt: '2026-01-01T00:00:00.000Z' } })).toBeNull();
     const row = structuredClone(item);
-    row.rows.find((r: any) => r.areaCode === '31000').values.halvedMeshShare += 1;
+    row.rows.find((r: any) => r.areaCode === fixtureAreaCode).values.halvedMeshShare += 1;
     expect(await reject({ item: row })).toBeNull();
     const swapped = structuredClone(manifest);
     swapped.inputs[3].sha256 = '2'.repeat(64);
@@ -171,5 +163,7 @@ describe.skipIf(!root)('市区町村の中の人口の残り方: 配信契約 (�
     const dropped = structuredClone(manifest);
     dropped.stages.splice(1, 1);
     expect(parseGeoAnalysisManifest(dropped, slug)).toBeNull();
+    // 県詳細を持たない県 (manifest の行だけ) は、束として読めない。
+    if (!root) expect(await loadGeoAnalysisPrefBundle(slug, to2DigitPrefCode(PREFECTURE_AREA_CODES[0]!))).toBeNull();
   }, 60_000);
 });
