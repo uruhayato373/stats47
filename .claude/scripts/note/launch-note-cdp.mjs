@@ -1,13 +1,16 @@
 #!/usr/bin/env node
 /**
  * note の専用プロファイル (.local/playwright-note-profile) を Playwright で起動し、browser-use が
- * CDP でつなげる口を開けたまま待つ。Chrome の Profile 5 を読めない環境で note を公開するときに使う。
+ * CDP でつなげる口を開けたまま待つ。browser-use で note を操作するスクリプト (publish-new-note.sh など) の
+ * ブラウザはこれだけで、オーナーの Chrome や browser-use の一時プロファイルは使わない (入口は note-browser.sh)。
  *
  *   node .claude/scripts/note/launch-note-cdp.mjs [--port 9333] [--headless]
  *
  * 起動して stats47 のログインを確かめると `NOTE_BU_CDP=http://127.0.0.1:<port>` を 1 行出す。
  * 別の端末でその値を付けて publish-new-note.sh などを実行し、終わったら Ctrl+C (SIGINT) で閉じる。
- * 未ログイン・別アカウントのときは何も操作せずに終了する (パスワードは入れない。入り直しは note:login)。
+ * 未ログイン・別アカウントのときは何も操作せずに終了する。パスワードは入れない。入り直しは
+ * `node packages/ops/src/measurement/refresh-session.mjs note` (保存済みセッションは起動時に launchContext が取り込む)。
+ * browser-use の close は接続を外すだけなので、まとめて処理する間も起動したままにしておける。
  *
  * 専用プロファイルを素の Chrome で開かない (memory: feedback_note_profile_launch)。
  * ダイアログの競合で落ちない理由は lib/dialog-race-guard.mjs の冒頭。

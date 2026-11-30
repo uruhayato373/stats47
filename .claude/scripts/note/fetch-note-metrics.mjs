@@ -1,23 +1,21 @@
 #!/usr/bin/env node
 /** Read-only dashboard collector. Shell entry delegates here; remove the wrapper when scheduled callers use this CLI directly. */
-import { execFile, execFileSync } from "node:child_process";
-import { promisify } from "node:util";
-import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync, rmSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
-import { homedir } from "node:os";
 import { fileURLToPath } from "node:url";
 import { extractDashboardDom, collectDashboardPages } from "../../../packages/ops/src/note/lib/dashboard-dom.mjs";
 import { buildDashboardSnapshot, buildCoverMetricsReport, coverMetricsCsv, defaultPeriod, validatePeriod } from "../../../packages/ops/src/note/lib/dashboard-metrics.mjs";
 import { measurementContext, unattended } from '../../../packages/ops/src/measurement/browser-session.mjs';
+import { assertAccount, launchContext, pruneProfileCaches } from '../../../packages/ops/src/note/lib/note-session.mjs';
 import { acceptedNoteGap, noteMetricsExitCode } from '../../../packages/ops/src/measurement/note-inventory.mjs';
 import { datasetDir } from "../../../config/datasets.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
-const run = promisify(execFile);
 const pause = ms => new Promise(r => setTimeout(r, ms));
 const options = { ...defaultPeriod(), outputDir: join(ROOT, datasetDir("note.dashboard")),
-  coverAudit: join(ROOT, `${datasetDir("note.operation-evidence")}/note-cover-audit-latest.json`), profile: "Profile 5" };
-const flags = { "--start": "start", "--end": "end", "--output-dir": "outputDir", "--cover-audit": "coverAudit", "--profile": "profile" };
+  coverAudit: join(ROOT, `${datasetDir("note.operation-evidence")}/note-cover-audit-latest.json`) };
+const flags = { "--start": "start", "--end": "end", "--output-dir": "outputDir", "--cover-audit": "coverAudit" };
 for (let i = 2; i < process.argv.length; i++) {
   if (process.argv[i] === "--help") {
     console.log("Usage: npm run note:metrics:fetch -- [--start YYYY-MM-DD --end YYYY-MM-DD] [--output-dir PATH] [--cover-audit PATH]\nDefault: yesterday-ending 28 days (JST). Read-only. Exit 0=complete, 2=incomplete/error. New PV never overwrites legacy views.");
@@ -31,27 +29,22 @@ for (let i = 2; i < process.argv.length; i++) {
 }
 const period = { start: options.start, end: options.end };
 try { validatePeriod(period); } catch (error) { console.error(error.message); process.exit(2); }
-const cliDefault = join(homedir(), ".browser-use-env/bin/browser-use");
-const cli = process.env.BROWSER_USE_BIN || (existsSync(cliDefault) ? cliDefault : "browser-use");
-const session = `note-metrics-${process.pid}-${Date.now()}`;
 const outputDir = resolve(options.outputDir);
 let closed = false;
 let playwrightContext;
 let playwrightPage;
 
+// ブラウザは note の専用プロファイル (note-session.mjs の launchContext) だけ。計測基盤から呼ばれたときは一時セッションを使う。
+// browser-use とオーナーの Chrome は使わない。専用プロファイルは開いた直後に stats47 を照合し、切れていれば入り直しのコマンドを出して止まる。
 async function browser(command, ...args) {
-  if (unattended()) {
-    playwrightContext ??= await measurementContext('note');
-    playwrightPage ??= await playwrightContext.newPage();
-    if (command === 'open') { await playwrightPage.goto(args[0], { waitUntil: 'domcontentloaded', timeout: 45000 }); return {}; }
-    if (command === 'eval') return { result: await playwrightPage.evaluate(args[0]) };
-    throw new Error('unsupported_browser_command');
+  if (!playwrightContext) {
+    playwrightContext = unattended() ? await measurementContext('note') : await launchContext();
+    if (!unattended()) await assertAccount(playwrightContext);
   }
-  const { stdout } = await run(cli, ["--session", session, "--json", ...(command === "open" ? ["--headed", "--profile", options.profile] : []), command, ...args],
-    { timeout: 45_000, maxBuffer: 12_000_000 });
-  const reply = JSON.parse(stdout);
-  if (!reply.success) throw new Error(`browser_${command}_failed: ${JSON.stringify(reply.error ?? reply.data)}`);
-  return reply.data;
+  playwrightPage ??= await playwrightContext.newPage();
+  if (command === 'open') { await playwrightPage.goto(args[0], { waitUntil: 'domcontentloaded', timeout: 45000 }); return {}; }
+  if (command === 'eval') return { result: await playwrightPage.evaluate(args[0]) };
+  throw new Error('unsupported_browser_command');
 }
 async function evaluate(code) {
   const data = await browser("eval", code);
@@ -66,31 +59,11 @@ async function until(read, accept, label) {
   }
   throw new Error(`timeout: ${label}`);
 }
-function processList() {
-  return execFileSync("ps", ["-axo", "pid=,ppid=,command="], { encoding: "utf8" }).split("\n")
-    .map(line => line.match(/^\s*(\d+)\s+(\d+)\s+(.+)$/)).filter(Boolean)
-    .map(m => ({ pid: Number(m[1]), ppid: Number(m[2]), command: m[3] }));
-}
 async function cleanup() {
   if (closed) return;
   closed = true;
-  if (unattended()) { await playwrightContext?.close(); return; }
-  // Own named session only. Never pkill another task's browser/daemon or close user's tabs.
-  const before = processList();
-  const daemon = before.find(p => p.command.includes("browser_use.skill_cli.daemon") && p.command.split(/\s+/).includes(session));
-  const owned = new Set(daemon ? [daemon.pid] : []);
-  for (let changed = true; changed;) {
-    changed = false;
-    for (const p of before) if (owned.has(p.ppid) && !owned.has(p.pid)) { owned.add(p.pid); changed = true; }
-  }
-  const profiles = before.filter(p => owned.has(p.pid)).map(p => p.command.match(/--user-data-dir=([^ ]*browser-use-user-data-dir-[^ ]*)/)?.[1]).filter(Boolean);
-  try { await run(cli, ["--session", session, "--json", "close"], { timeout: 15_000 }); } catch { /* own process fallback below */ }
-  await pause(400);
-  const remaining = processList().filter(p => owned.has(p.pid) && before.some(b => b.pid === p.pid && b.command === p.command));
-  for (const p of remaining.reverse()) { try { process.kill(p.pid, "SIGKILL"); } catch { /* already closed */ } }
-  for (const dir of new Set(profiles)) rmSync(dir, { recursive: true, force: true });
-  const leaked = processList().some(p => p.command.includes("browser_use.skill_cli.daemon") && p.command.split(/\s+/).includes(session));
-  if (leaked) throw new Error("cleanup_failed");
+  await playwrightContext?.close();
+  if (playwrightContext && !unattended()) pruneProfileCaches();
 }
 for (const signal of ["SIGINT", "SIGTERM"]) process.once(signal, () => { cleanup().finally(() => process.exit(2)); });
 function writeJson(name, data) {

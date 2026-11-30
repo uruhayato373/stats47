@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
-import { spawnSync } from "node:child_process";
-import { chmodSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { spawn, spawnSync } from "node:child_process";
+import { chmodSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { createServer } from "node:http";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import test from "node:test";
@@ -14,12 +15,14 @@ const KAKEI = readFileSync(join(NOTE_DIR, "publish-kakei-one.sh"), "utf8");
 const PUBLISH_LIB = readFileSync(join(NOTE_DIR, "note-publish-lib.sh"), "utf8");
 const HASHTAG_UPDATER = readFileSync(join(NOTE_DIR, "update-published-hashtags.mjs"), "utf8");
 const CATALOG_ENTRIES_BUILDER = readFileSync(join(NOTE_DIR, "build-kakei-catalog-entries.mjs"), "utf8");
+const BROWSER = readFileSync(join(NOTE_DIR, "note-browser.sh"), "utf8");
 
-test("new note publication serializes Profile 5 access and removes temporary Chrome state", () => {
-  assert.match(PUBLISHER, /stats47-note-profile5\.lock/);
-  assert.match(PUBLISHER, /kill -0 "\$holder"/);
-  assert.match(PUBLISHER, /browser-use-user-data-dir-\*/);
-  assert.match(PUBLISHER, /URL of t contains "editor\.note\.com"/);
+test("new note publication serializes access to the one note browser through the shared entry", () => {
+  assert.match(PUBLISHER, /source "\$ROOT\/\.claude\/scripts\/note\/note-browser\.sh"\nnote_session_begin\n/);
+  assert.match(BROWSER, /stats47-note-browser\.lock/);
+  assert.match(BROWSER, /kill -0 "\$holder"/);
+  // 公開設定を目視した後の確定は、準備の段が残した画面を動かさない (照合でページを開き直さない)
+  assert.match(PUBLISHER, /if \[ "\$PUBLISH" != "--commit-publish" \] && \[ "\$\{NOTE_PROFILE_LOCK_HELD:-0\}" != "1" \]; then\n  note_assert_account \|\| exit 1\nfi/);
 });
 
 test("publisher fails closed on image, magazine, settings, and submit failures", () => {
@@ -47,7 +50,8 @@ test("magazine assignment falls back to an owned published note lookup", () => {
 
 test("nested kakei publication owns the full-session lock, cleanup, and payload guard", () => {
   assert.match(PUBLISHER, /NOTE_PROFILE_LOCK_HELD/);
-  assert.match(KAKEI, /stats47-note-profile5\.lock/);
+  assert.match(KAKEI, /^note_session_begin$/m);
+  assert.match(KAKEI, /^note_assert_account \|\| exit 1$/m);
   assert.match(KAKEI, /NOTE_PROFILE_LOCK_HELD=1 bash/);
   assert.match(KAKEI, /np_install_publish_guard/);
   assert.match(KAKEI, /np_verify_publish_guard/);
@@ -58,12 +62,15 @@ test("nested kakei publication owns the full-session lock, cleanup, and payload 
   assert.match(PUBLISH_LIB, /hashtag_notes\?\.length \|\| 0\) >= 95/);
 });
 
-test("published hashtag updates lock Profile 5 and clean only resolved temporary profiles", () => {
-  assert.match(HASHTAG_UPDATER, /stats47-note-profile5\.lock/);
-  assert.match(HASHTAG_UPDATER, /acquireProfileLock\(\)/);
-  assert.match(HASHTAG_UPDATER, /entry\.name\.startsWith\('browser-use-user-data-dir-'\)/);
-  assert.doesNotMatch(HASHTAG_UPDATER, /rm -rf .*browser-use-user-data-dir/);
-  assert.match(HASHTAG_UPDATER, /if \(options\.auditOnly\) return;\s+\n\s*acquireProfileLock\(\)/);
+test("published hashtag updates share the note browser lock and stop before locking when the launcher is absent", () => {
+  assert.match(HASHTAG_UPDATER, /stats47-note-browser\.lock/);
+  assert.match(HASHTAG_UPDATER, /if \(options\.auditOnly\) return;\s+cdpUrl\(\);\n\s*acquireProfileLock\(\)/);
+  assert.match(HASHTAG_UPDATER, /const target = \['--cdp-url', cdpUrl\(\)\];/);
+  assert.match(HASHTAG_UPDATER, /node \.claude\/scripts\/note\/launch-note-cdp\.mjs/);
+  assert.match(HASHTAG_UPDATER, /node packages\/ops\/src\/measurement\/refresh-session\.mjs note/);
+  // 後始末はこの口につないだ daemon だけ。ほかの Chrome・一時プロファイル・タブには触れない
+  assert.match(HASHTAG_UPDATER, /browser_use\.skill_cli\.daemon \.\*--cdp-url \$\{process\.env\.NOTE_BU_CDP\}/);
+  assert.doesNotMatch(HASHTAG_UPDATER, /osascript|browser-use-user-data-dir|rmSync/);
 });
 
 test("kakei catalog entry builder defaults a-/d-kakei magazine to s47-kakei-reading (not s47-economy)", () => {
@@ -204,4 +211,192 @@ test("the publish skill records the ledger through the fail-closed commit script
   assert.match(skill, /commit-publish-record\.sh/);
   assert.match(skill, /PUBLISH_RECORD:/);
   assert.match(skill, /launch-note-cdp\.mjs/);
+});
+
+// --- note のログインは 1 つ (専用プロファイル + refresh-session.mjs の保存済みセッション) ---
+// browser-use で操作するスクリプトは launch-note-cdp.mjs の口 (NOTE_BU_CDP) にだけつなぎ、無ければ止まる。
+// 実物の browser-use・ブラウザ・note.com は使わない (PATH の先頭に置いた偽物と、この PC の中の偽の口だけ)。
+
+const BROWSER_USE_SHELLS = [
+  "publish-new-note.sh", "publish-kakei-one.sh", "publish-kakei-update.sh", "publish-kakei-update-batch.sh",
+  "publish-kakei-paid.sh", "publish-kakei-paid-update.sh", "publish-product-paid-update.sh", "fix-note-figure-split.sh",
+];
+const NOTE_BROWSER_FILES = [
+  ...BROWSER_USE_SHELLS, "note-browser.sh", "editor-helpers.sh", "note-publish-lib.sh", "launch-note-cdp.mjs", "check-note-session.mjs",
+  "update-published-hashtags.mjs", "update-note-covers.mjs", "fetch-note-metrics.mjs",
+];
+const REFRESH_COMMAND = "node packages/ops/src/measurement/refresh-session.mjs note";
+const LAUNCH_COMMAND = "node .claude/scripts/note/launch-note-cdp.mjs";
+
+/** 偽の browser-use・pkill・osascript・sleep を PATH の先頭に置き、呼ばれた引数を 1 行ずつ記録する。 */
+function makeFakeTools(t) {
+  const root = mkdtempSync(join(tmpdir(), "note-browser-entry-"));
+  t.after(() => rmSync(root, { recursive: true, force: true }));
+  const bin = join(root, "bin");
+  const log = join(root, "calls.log");
+  mkdirSync(bin);
+  mkdirSync(join(root, "home"));
+  mkdirSync(join(root, "tmp"));
+  const tool = (name, body) => {
+    writeFileSync(join(bin, name), `#!/bin/bash\nprintf '%s\\n' "${name} $*" >> "${log}"\n${body}\n`);
+    chmodSync(join(bin, name), 0o755);
+  };
+  // eval は current_user の urlname を返す形 (browser-use の出力は "result: <値>")
+  tool("browser-use", 'for arg in "$@"; do if [ "$arg" = "eval" ]; then echo "result: ${FAKE_NOTE_ACCOUNT:-stats47}"; fi; done');
+  tool("pkill", "exit 0");
+  tool("osascript", "exit 0");
+  tool("sleep", "exit 0");
+  const calls = () => (existsSync(log) ? readFileSync(log, "utf8").trim().split("\n").filter(Boolean) : []);
+  const run = (script, extraEnv = {}) => new Promise((resolve) => {
+    const file = join(root, "run.sh");
+    writeFileSync(file, `set -uo pipefail\nsource "${join(NOTE_DIR, "note-browser.sh")}"\n${script}\n`);
+    const env = { PATH: `${bin}:/usr/bin:/bin`, HOME: join(root, "home"), TMPDIR: join(root, "tmp"), ...extraEnv };
+    const child = spawn("bash", [file], { env });
+    let stdout = "";
+    let stderr = "";
+    child.stdout.on("data", (chunk) => { stdout += chunk; });
+    child.stderr.on("data", (chunk) => { stderr += chunk; });
+    child.on("close", (status) => resolve({ status, stdout, stderr }));
+  });
+  return { root, calls, run, lock: join(root, "tmp", "stats47-note-browser.lock") };
+}
+
+/** launch-note-cdp.mjs の口の代わり。/json/version にだけ答える。 */
+async function fakeCdpEndpoint(t) {
+  const server = createServer((request, response) => {
+    response.writeHead(request.url === "/json/version" ? 200 : 404, { "content-type": "application/json" });
+    response.end("{}");
+  });
+  await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
+  t.after(() => new Promise((resolve) => server.close(resolve)));
+  return `http://127.0.0.1:${server.address().port}`;
+}
+
+test("no note script keeps a fallback to the owner's Chrome profile or a temporary browser-use profile", () => {
+  for (const name of NOTE_BROWSER_FILES) {
+    const source = readFileSync(join(NOTE_DIR, name), "utf8");
+    assert.doesNotMatch(source, /Profile 5|profile5|--profile\b|--headed\b/, `${name}: 専用プロファイル以外のブラウザへ落とさない`);
+    assert.doesNotMatch(source, /osascript|browser-use-user-data-dir|ms-playwright\/mcp-chrome|kill -9/, `${name}: ほかの Chrome・タブ・プロセスに触れない`);
+  }
+  for (const name of ["editor-helpers.sh", "note-publish-lib.sh"]) {
+    assert.match(readFileSync(join(NOTE_DIR, name), "utf8"), /^source .*note-browser\.sh"$/m, `${name}: BU の定義は note-browser.sh の 1 つだけ`);
+  }
+  for (const name of NOTE_BROWSER_FILES.filter((file) => file.endsWith(".sh") && file !== "note-browser.sh")) {
+    assert.doesNotMatch(readFileSync(join(NOTE_DIR, name), "utf8"), /browser-use --cdp-url|pkill/, `${name}: browser-use の起動と停止は入口に任せる`);
+  }
+});
+
+test("every browser-use shell opens its session through the shared entry before the first browser command", () => {
+  for (const name of BROWSER_USE_SHELLS) {
+    const lines = readFileSync(join(NOTE_DIR, name), "utf8").split("\n");
+    const begin = lines.findIndex((line) => line === "note_session_begin");
+    assert.ok(begin >= 0, `${name}: note_session_begin が無い`);
+    const early = lines.slice(0, begin).filter((line) => /\b(N?BU|browser-use) /.test(line) && !/^BU\(\)\{ NBU "\$@"; \}$/.test(line) && !/^\s*#/.test(line));
+    assert.deepEqual(early, [], `${name}: 口の確認より前にブラウザを操作している`);
+  }
+});
+
+test("every note browser script parses", () => {
+  for (const name of NOTE_BROWSER_FILES) {
+    const result = name.endsWith(".sh")
+      ? spawnSync("bash", ["-n", join(NOTE_DIR, name)], { encoding: "utf8" })
+      : spawnSync(process.execPath, ["--check", join(NOTE_DIR, name)], { encoding: "utf8" });
+    assert.equal(result.status, 0, `${name}: ${result.stderr}`);
+  }
+});
+
+test("without the launcher endpoint a script stops before any browser command and prints how to start and re-login", async (t) => {
+  const tools = makeFakeTools(t);
+  const missing = await tools.run('note_session_begin\nBU open "https://editor.note.com/new"\necho REACHED');
+  assert.equal(missing.status, 78, missing.stderr);
+  assert.doesNotMatch(missing.stdout, /REACHED/);
+  assert.ok(missing.stderr.includes(LAUNCH_COMMAND));
+  assert.ok(missing.stderr.includes(REFRESH_COMMAND));
+  assert.deepEqual(tools.calls(), [], "no browser-use, pkill or osascript call");
+  assert.equal(existsSync(tools.lock), false, "no lock is taken");
+
+  // 口の値はあるが、起動側が終了している
+  const dead = await tools.run("note_session_begin\necho REACHED", { NOTE_BU_CDP: "http://127.0.0.1:9" });
+  assert.equal(dead.status, 78, dead.stderr);
+  assert.match(dead.stderr, /つながらない/);
+  assert.ok(dead.stderr.includes(LAUNCH_COMMAND));
+  assert.deepEqual(tools.calls(), []);
+
+  // source しただけの対話的な使い方でも、BU はほかのブラウザへ落とさない
+  const direct = await tools.run('BU open "https://editor.note.com/new"; echo "status=$?"');
+  assert.match(direct.stdout, /status=78/);
+  assert.deepEqual(tools.calls(), []);
+});
+
+test("an attached session drives only the launcher endpoint and its cleanup leaves the launcher browser running", async (t) => {
+  const tools = makeFakeTools(t);
+  const endpoint = await fakeCdpEndpoint(t);
+  const result = await tools.run(
+    'note_session_begin\nnote_assert_account || exit 1\n[ -f "$NOTE_LOCK_DIR/pid" ] && echo LOCKED\nNBU open "https://editor.note.com/new"\necho WORK_DONE',
+    { NOTE_BU_CDP: endpoint },
+  );
+  assert.equal(result.status, 0, result.stderr);
+  assert.match(result.stdout, /LOCKED\nWORK_DONE/);
+  const calls = tools.calls();
+  const driving = calls.filter((line) => line.startsWith("browser-use ") && line !== "browser-use close");
+  assert.equal(driving.length, 3);
+  assert.ok(driving.every((line) => line.startsWith(`browser-use --cdp-url ${endpoint} `)), calls.join("\n"));
+  // 後始末: 接続を切る → この口につないだ daemon だけを止める。ブラウザ本体を終了させる呼び出しは無い
+  assert.deepEqual(calls.slice(-4), [
+    "browser-use close",
+    `pkill -TERM -f browser_use.skill_cli.daemon .*--cdp-url ${endpoint}`,
+    "sleep 1",
+    `pkill -KILL -f browser_use.skill_cli.daemon .*--cdp-url ${endpoint}`,
+  ]);
+  assert.equal(calls.some((line) => line.startsWith("osascript")), false);
+  assert.equal(existsSync(tools.lock), false, "the lock is released");
+});
+
+test("a batch item under the parent's lock neither disconnects nor releases the shared launcher session", async (t) => {
+  const tools = makeFakeTools(t);
+  const endpoint = await fakeCdpEndpoint(t);
+  mkdirSync(tools.lock);
+  writeFileSync(join(tools.lock, "pid"), `${process.pid}\n`);
+  const item = await tools.run('note_session_begin\nNBU open "https://editor.note.com/notes/n0/edit"\necho ITEM_DONE',
+    { NOTE_BU_CDP: endpoint, NOTE_PROFILE_LOCK_HELD: "1" });
+  assert.equal(item.status, 0, item.stderr);
+  assert.match(item.stdout, /ITEM_DONE/);
+  assert.deepEqual(tools.calls(), [`browser-use --cdp-url ${endpoint} open https://editor.note.com/notes/n0/edit`]);
+  assert.equal(readFileSync(join(tools.lock, "pid"), "utf8"), `${process.pid}\n`, "the parent's lock is untouched");
+
+  // 親のロックが生きている間、別の操作は割り込めない
+  const rival = await tools.run("note_session_begin\necho REACHED", { NOTE_BU_CDP: endpoint });
+  assert.equal(rival.status, 75, rival.stderr);
+  assert.doesNotMatch(rival.stdout, /REACHED/);
+  assert.equal(existsSync(join(tools.lock, "pid")), true);
+});
+
+test("an expired or foreign note session stops with the refresh command and no automatic login", async (t) => {
+  const tools = makeFakeTools(t);
+  const endpoint = await fakeCdpEndpoint(t);
+  for (const account of ["unknown", "dobokunote"]) {
+    const result = await tools.run('note_session_begin\nnote_assert_account || exit 1\nBU open "https://editor.note.com/new"\necho REACHED',
+      { NOTE_BU_CDP: endpoint, FAKE_NOTE_ACCOUNT: account });
+    assert.equal(result.status, 1, result.stderr);
+    assert.doesNotMatch(result.stdout, /REACHED/);
+    assert.match(result.stderr, new RegExp(`account gate: got '${account}' \\(expected stats47\\)`));
+    assert.ok(result.stderr.includes(REFRESH_COMMAND));
+    assert.match(result.stderr, /--wait-human/);
+    assert.equal(tools.calls().some((line) => line.includes("editor.note.com")), false, "nothing is opened after a failed gate");
+  }
+  // 公開のスクリプトとその入口に、パスワードを入れる経路は無い
+  for (const name of NOTE_BROWSER_FILES) {
+    assert.doesNotMatch(readFileSync(join(NOTE_DIR, name), "utf8"), /credential-store|readCredential|refresh\(|type=password/, name);
+  }
+});
+
+test("the cover updater and the dashboard collector open only the dedicated profile and gate on the account", () => {
+  for (const name of ["update-note-covers.mjs", "fetch-note-metrics.mjs"]) {
+    const source = readFileSync(join(NOTE_DIR, name), "utf8");
+    assert.match(source, /unattended\(\) \? await measurementContext\('note'\) : await launchContext\(\)/, name);
+    assert.match(source, /await assertAccount\(playwrightContext\)/, name);
+    assert.doesNotMatch(source, /skill_cli|execFile\(|promisify|NOTE_COVER_BROWSER|BROWSER_USE_BIN|--session/, name);
+    const cleanup = source.slice(source.indexOf("async function cleanup()"));
+    assert.match(cleanup, /await playwrightContext\?\.close\(\);\s*if \(playwrightContext && !unattended\(\)\) pruneProfileCaches\(\);/, name);
+  }
 });
