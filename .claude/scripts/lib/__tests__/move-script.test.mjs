@@ -40,6 +40,26 @@ test("パスでない文字列は触らない (検査が比べる文字列・実
   assert.equal(rewriteRelative(text, OLD, NEW, moved, exists), text);
 });
 
+test("テストのファイルは import・require の指定子だけを付け替え、fixture の文字列は触らず一覧に出す", () => {
+  const reader = ".claude/scripts/blog/__tests__/quality-gate.test.mjs";
+  const text = [
+    `import { a } from "../../lib/x-lint.mjs";`,
+    `const b = require("../../lib/y-lint");`,
+    `const fixture = "../../lib/x-lint.mjs";`,
+    `const ROOT = path.resolve(__dirname, "../../lib/y-lint.mjs");`,
+  ].join("\n");
+  const skipped = [];
+  assert.equal(rewriteRelative(text, reader, reader, moved, exists, skipped), [
+    `import { a } from "../../../../packages/ops/src/blog/lint/x-lint.mjs";`,
+    `const b = require("../../../../packages/ops/src/blog/lint/y-lint");`,
+    `const fixture = "../../lib/x-lint.mjs";`,
+    `const ROOT = path.resolve(__dirname, "../../../../packages/ops/src/blog/lint/y-lint.mjs");`,
+  ].join("\n"));
+  assert.deepEqual(skipped, [{ line: 3, text: `const fixture = "../../lib/x-lint.mjs";` }]);
+  // テストでないファイルは今まで通り、文字列も付け替える
+  assert.match(rewriteRelative(text, ".claude/scripts/blog/sub/gate.mjs", ".claude/scripts/blog/sub/gate.mjs", moved, exists), /const fixture = "(?:\.\.\/)+packages\/ops\/src\/blog\/lint\/x-lint\.mjs"/);
+});
+
 test("リポジトリ直下からのパスの文字列を置き換える。入口を残すファイルは基準の JSON のキーだけ", () => {
   const moves = [{ from: OLD, to: NEW }, { from: ".claude/scripts/lib/cli.mjs", to: "packages/ops/src/cli.mjs", keepEntry: true }];
   const workflow = `run: node ${OLD} && node .claude/scripts/lib/cli.mjs`;
