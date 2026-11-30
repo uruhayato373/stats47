@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T09:06:26.240Z",
+  "updatedAt": "2026-11-30T09:28:19.939Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -17223,6 +17223,107 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-11-30T09:06:26.240Z"
+    },
+    "GEO-ANALYSIS-CONTENT-ID-DANGLING-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T09:28:19.817Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run check-datasets"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 a7a02348c。contentId 3 件を実在する機会へ直し、severity warn を外して check-datasets error 0",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T09:28:19.817Z"
+    },
+    "UNIT-VOCAB-LARGE-UNPARSED-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T09:28:19.880Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run type-check",
+              "npm run preflight:pr",
+              "npx vitest run (apps/web)"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 e40935ba1。unparsedLarge 0 件。型検査・preflight 71 件・web 3249 テスト通過。本番反映で 6 指標が万・トン表示になる (画面の確認は反映時)",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T09:28:19.880Z"
+    },
+    "ESTAT-YEAR-AVAILABILITY-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T09:28:19.939Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "verify-table-snapshot-equivalence.ts --table 0000010206 --mark-verified"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 6e15af8c1。74/74 一致・差 0。台帳なし 0",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T09:28:19.939Z"
     }
   }
 }
