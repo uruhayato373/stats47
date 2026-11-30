@@ -669,6 +669,8 @@ updated: 2026-11-01
 - **完了条件**: `node .claude/scripts/blog/audit-chart-quality.mjs` (R2 を取り込んだ `.local/r2/app/blog` と `--base contents/blog` の両方) で「出典の行に出典名が無い」0 件・「題が枠の右端を越える」0 件。年度の指標 (per-capita-income-gap の income-map と income-ranking、fiscal-health-50years-trend の fiscal-map) の公開中の図の副題が「年度」。Kindle の対応する校訂が台帳から消え、本の生成が通る。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本の上書き。理由: 型の修正は済み・11-30 に 85 記事を描き直し済み
 - **2026-11-30**: 描き直しで要らなくなる校訂 34 図を外すコミット (`wave2/blog` の 8c0fe7d19) は、描き直し (`regenerate-blog-svgs.yml`、dry_run が先) と同時にマージする。残り 7 件の校訂は当たらない
+- **2026-12-01 の dry_run (run 46524666402)**: 873 記事のうち 859 本を描き直せた (11 本は data JSON なし)。失敗は 3 本で、散布図の source.json が無い (estimated-hourly-wage-ranking の salary-vs-hours-scatter、manufacturing-aichi-dominance の fetched-employees-scatter、tokyo-real-income-after-rent の cpi-vs-di-scatter。3 記事は今の図のまま)。外した校訂 34 図の直しは描き直し後の図に中身として入っていた。公開版の「年度」が「年」になる 48 図は指標定義の yearFormat が暦年。工業用水の校訂は単位の変化 (万m³/日) に合わせた。`fixFigureTemplate` は描き直せなかった図にも当たる無害な変換なので残した。
+- **残り (2026-12-01)**: 校訂 7 件 (manufacturing-aichi-dominance の 6 図と earthquake-insurance-prefecture-gap の散布図) は、描き直し前の公開図にすでに置換元が無く、K-S1-09・K-S1-10 の生成が止まる。公開図の年の表記を指標定義と照らしてから校訂を直す。失敗した 3 記事は散布図の source.json を用意して描き直す。確認: `npm run build-book` の対象 2 冊が通る。
 
 ### [NOTE-TO-KINDLE-GUIDE-01] note の記事から同じテーマの Kindle 本へ 1 行の案内を置き、UTM と販売台帳で 6 週測る
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-11-04] [領域:商品] [待ち:ログイン]
