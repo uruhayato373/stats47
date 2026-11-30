@@ -973,6 +973,7 @@ updated: 2026-11-01
 - **完了条件**: 1 は releaseDue の件数が 0 か、残す理由が調査ごとに書いてある。2 は人口と世帯の指標が人口等基本集計の公表日で検出され、テストで固定してある。
 - **進捗 (2026-11-24・ca5f712ea)**: 2 は済み。公表暦に集計ごとの公表日を足し、国勢調査の人口等基本集計 (2026-09-29) に世帯 6・外国人 4 の指標を載せた。未婚者割合と人口集中地区は公表内容の表記に無いので、最後の集計の日付で数えるまま。残りは 1 (年次更新待ち 94 指標の R2 への反映) で、承認の後。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本の上書き。理由: 観測値を新しい年へ上げる更新
+- **2026-11-30 の確認**: 年次更新待ちの 97 指標 (stale-data-years.json の releaseDue) は、どれも R2 の最新年が config の years.to まで取り込み済みで、取り込み忘れではない。e-Stat の表自体が古い (例: 賃金の表 0003445758 は 2023 年まで)。調査ごとに新しい表を探して config を直す作業になる
 
 ### [BLOG-HEADLESS-AUTHOR-01] ブログ執筆を headless `claude -p` のバッチに移し、本数を増やしながら 1 本あたりの費用と通過率を記録する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:npx tsx packages/ai-content/src/scripts/write-blog-headless.ts --dry-run] [起票:2026-10-28] [領域:サイト] [進行中]
@@ -1380,6 +1381,7 @@ updated: 2026-11-01
 - **次**: ① national-trend は作り直せる派生物なので、sync-snapshots の該当 task で再生成する (承認不要) ② nurse-salary は config に合わせて `app/stats` を作り直す (`page-data-batch --metric nurse-salary` → `diff-push-r2 --prefix app/stats`)。`app/stats` は正本なので書き込みはオーナーの承認の後。
 - **完了条件**: 監査の実走で (h)(k) が 0 件、総合判定が OK。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本の上書き。理由: R2 のレシピが config と食い違う
+- **2026-11-30**: nurse-salary を data-refresh で取り直す (snapshotScope ranking・まず dryRun)。national-trend の鮮度 24 件は、accountant-annual-income で national-trend (11-27) が values (11-23) より新しく、解消しているように見える (全件は未確認)
 
 ### [GSC-USER-ACTIONS-01] GSC の記録と Googlebot の集計に要る、オーナーだけの 2 つの作業
 タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [起票:2026-11-11] [期日:2026-12-05] [領域:サイト] [待ち:ログイン]
@@ -1706,6 +1708,7 @@ updated: 2026-11-01
 - **停止条件**: 推計人数が小さいことだけを理由に、他の職種の指標を一括で非公開にしない (職種ごとに比を見てから決める)。
 - **完了条件**: 40 指標の比の表がそろい、本番のランキングページに推計の人数と参考値が出ている。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本の上書き。理由: 11-14 オーナー「賃金の再取得は進めて」
+- **2026-11-30 の確認**: sampleCount を持つ 40 指標のうち 39 件は 11-23 に取り直し済み (公開 R2 の values.json に sampleCount あり)。残る nurse-salary は RANKING-INTEGRITY-VIOLATIONS-1124-01 と同じ data-refresh の 1 回で取り直す (11-30 に起動)
 
 ### [SEO-CTR-CANDIDATES-01] 取りこぼしクリックの大きい 7 ページを search-growth に渡し、食い合いの 2 組を先に確かめる
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-10-07] [期日:2026-12-05] [領域:サイト]
@@ -2474,19 +2477,7 @@ updated: 2026-11-01
 - **次の手順**: ① オープンデータの台帳にデータセットを登録する (`open-data-curator`)。② 原本を非公開 R2 の写しに保存して取り込み (`packages/ops/src/open-data/ingest-metric.mjs` の `METRIC_KEYS`、`external-metric-ingest.yml`) に載せる (R2 への書き込みは承認)。③ 指標を `source.kind: "external"` に替える前に、SSDS の 2008〜2021 年度と xlsx の値を全県で照らす。
 - **進捗 (2026-11-24・bbb4e3922・15cc3a23b)**: 農水省の都道府県別食料自給率 (zikyu_10-7.xlsx、公共データ利用規約 第1.0版) を台帳と取得の recipe に登録し、カロリーベースの 2008〜2021 年度 658 値が公開 R2 の SSDS の値と差 0 件で一致することを確かめた。xlsx は 2022〜2024 年度も 47 県そろう。残りは R2 への投入 (正本の書き込み) とランキングの最新年の更新で、承認の後。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本の上書き。理由: 2008〜2021 年度の 658 値が SSDS と差 0
-
-### [DATA-MEDICAL-FACILITY-SOURCE-01] 医療施設調査の 6 指標を原典の e-Stat の表から取り、2024 年以降を足す
-
-タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-10-21] [領域:データ]
-
-- **済み (2026-11-23)**: 6 指標 (`psychiatric-bed-count`・`psychiatric-hospital-count`・`general-hospital-count`・`general-hospital-bed-count`・`general-clinic-count`・`dental-clinic-count`) に、医療施設調査の 2024 年の表 (第9表 `0004048408`・第13表 `0004048412`・第16表 `0004048415`・第21表 `0004048420`・第27表 `0004048426`、2026-03-11 公開) を `supplementalSources` で足した。都道府県が分類軸にある表なので `areaAxis` (`name`) で県に写す。e-Stat の公開 app id で調べられた (資格情報は要らなかった)。
-  - 2023 年版の同じ表 (`0004024808`・`0004024812`・`0004024815`・`0004024820`・`0004024826`) の 47 都道府県の値は、6 指標とも SSDS の 2023 年の値とすべて一致した。
-  - `page-data-batch.ts --metric <6 指標> --dry-run` は 6 件とも形状の検査を通り、県は 1975〜2024 年の 2,350 行。市区町村の行数は公開中と同じで、県の値は混ざらない。
-  - 2025 年 (令和7年) の表は e-Stat の一覧にまだ無い (2026-11-23 時点)。
-- **残り (承認)**: main に入ったあとで、6 指標を `data/data-refresh-requests.json` で取り込み、R2 の `app/stats/<key>/values.json` の最新年が 2024 になり、ランキングページの最新年が変わることを確かめる。
-- **停止条件**: 項目の定義や時点が SSDS と合わない年は足さない。R2 への反映はオーナー承認後。
-- **完了条件**: 6 指標が公式の最新年まで 47 県そろって R2 に入り、ランキングページの最新年が更新されている。
-- **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本の上書き。理由: 2023 年の 47 県が SSDS と全一致・dry-run 通過
+- **2026-11-30 の確認**: data-refresh では取れない。open-data の経路が要る: (a) `open-data-source-archive.yml` で原本を保存 (b) `ingest-metric.mjs` の METRIC_KEYS に food-self-sufficiency-rate-calorie を足す (c) 指標の source を external に替えて provenance.openData を書く (d) `data/open-data/expansion.json` の calorie-confirmed・calorie-provisional を blocked から planned へ。`external-metric-ingest.yml` は main を checkout するので (b)〜(d) を本番反映してから起動する
 
 ### [DATA-FLOOD-STATS-FILES-01] 水害統計の 9 指標に 2015 年以降を足すかを決める (e-Stat のデータベースは 2014 年まで)
 
@@ -2523,6 +2514,7 @@ updated: 2026-11-01
 - **禁止**: 確かめていない年を設定に書かない。外す年を `years` から手で消さない (`yearExclusions` に理由付きで書く)。R2 の再取り込みを承認なしに行わない。
 - **完了条件**: 上の 611 行が R2 に入って表台帳が `verified` になり、`LATEST.md` の 4 分類と台帳なしが 0 件のまま週次で保たれる。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本の上書き。理由: 73/74 が一致し、差は 611 行だけ
+- **2026-11-30**: employment-insurance-daily-receipt-rate の欠けた 13 年 (1975〜1984・1987〜1989、611 行) を data-refresh で取り込む (まず dryRun)。取り込み後に `verify-table-snapshot-equivalence.ts --table 0000010206 --mark-verified` を流す
 
 ### [YEARS-DOWNSTREAM-FOLLOW-01] 指標の年が増えたあと、AI 解説・ブログ・計算型 metric・年固定の比較カードが古い年のまま残るのを直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-07] [領域:サイト]
@@ -2672,14 +2664,7 @@ updated: 2026-11-01
 - **完了条件**: それぞれ指標が R2 に反映され、ランキングページで確認できる。
 - **棚卸し (2026-11-22)**: ① の `heatstroke-deaths-per-100k` (人口 10 万人当たり。calculated・`isActive:false`) を足した (`metrics:check` 通過、dry-run で 12 年 564 行)。残りは main に入ったあと calculated-stats で値を R2 に上げてから `isActive:true` にすること。② の 2025 年国勢調査の男女比は公表待ち。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本の上書き・公開。理由: dry-run で 564 行・検査通過
-
-### [METRIC-DEF-ELECTRICITY-DEMAND-01] 電力需要量 (electricity-demand) の config に定義・調査が無く、単位が全角の「Ｍｗｈ」
-タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:npx tsx .claude/scripts/blog/build-metric-definition-sheet.ts --keys electricity-demand] [起票:2026-10-08] [領域:データ]
-
-- **済み (2026-11-14・316df9603)**: 指標定義 data/metrics/electricity-demand.ts の単位・補正の単位・seoTitle・seoDescription を半角の MWh にそろえ、e-Stat の項目定義 H (H5105) の定義を description に書いた。
-- **残り**: 公開 R2 の app/stats/electricity-demand/values.json と app/ranking/electricity-demand/item.json は unit が「Ｍｗｈ」のままなので、electricity-demand を取り込み直す (data/data-refresh-requests.json を develop へ push するか data-refresh.yml を手動で起動し、続けて sync-snapshots の ranking-items と ranking-values を回す)。R2 への書き込みが要るため、このカードの作業では行っていない。取り込み直した後に、ランキングページ /ranking/electricity-demand とブログ cc-estat-14 の単位の表記を確かめる。表示単位の台帳 data/metrics/display-units/ledger.json は週次の作り直し (npm run weekly:audits の display-units) で「MWh」になることを確かめる。
-- **完了条件**: 公開 R2 の values.json と item.json の unit が「MWh」になり、ランキングページの単位が半角の MWh で表示され、npm run check:display-units --workspace=@stats47/data-configs が electricity-demand の unit-changed の警告を出さない。
-- **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本の上書き。理由: 定義は直し済み・R2 は「Ｍｗｈ」のまま
+- **2026-11-30 の確認**: heatstroke-deaths-per-100k の値は公開 R2 に 2013〜2024 年・564 行がある (11-27)。残りは isActive を true にして公開の経路 (ranking-items・KNOWN・本番確認) を通すこと。計算型なので data-refresh では作られない
 
 ### [SITE-RENEWAL-01] サイトをリニューアルする（Claude Design で検討した案を形にする）
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-10-19] [領域:サイト] [待ち:判断]

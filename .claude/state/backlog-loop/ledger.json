@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T04:06:34.787Z",
+  "updatedAt": "2026-11-30T04:12:42.629Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -16184,6 +16184,72 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-11-30T04:06:34.787Z"
+    },
+    "DATA-MEDICAL-FACILITY-SOURCE-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:12:42.571Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "curl https://storage.stats47.jp/app/stats/<6 指標>/values.json"
+            ],
+            "pass": true
+          },
+          "evidence": "公開 R2 の 6 指標の values.json は 1975〜2024 年・2,350 行で 2024 年は 47 県 (11-30 に psychiatric-bed-count・general-clinic-count・dental-clinic-count を確認、generatedAt 11-23)。取り込みは済んでいた",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:12:42.571Z"
+    },
+    "METRIC-DEF-ELECTRICITY-DEMAND-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:12:42.629Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "curl https://storage.stats47.jp/app/stats/electricity-demand/values.json"
+            ],
+            "pass": true
+          },
+          "evidence": "公開 R2 の values.json の unit は MWh だけ (11-30 確認)。item.json も MWh (11-26)。定義の修正 316df9603 の後に取り込み済み",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:12:42.629Z"
     }
   }
 }
