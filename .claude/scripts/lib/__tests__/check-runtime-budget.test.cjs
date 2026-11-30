@@ -114,6 +114,15 @@ test("scoped が真偽値でない登録を落とす", () => {
   const result = runIn(fixture({ steps: [{ name: "s", budgetMs: 1000, scoped: "yes" }], scopedSuiteBudgetMs: 1000 }), []);
   assert.equal(result.status, 1); assert.match(result.stderr, /scoped は true \/ false/);
 });
+test("実物の予算ファイルは差分連動の Scoped Workflow Contract Gate を別枠で登録し、step が経過秒を渡す", () => {
+  const config = JSON.parse(fs.readFileSync(path.join(ROOT, ".claude/config/check-runtime-budgets.json"), "utf8"));
+  const scoped = config.ciSteps.steps.filter((step) => step.scoped);
+  assert.deepEqual(scoped.map((step) => step.name), ["scoped-workflow-contracts"], "登録が無いと、この step の増加を止める予算が無い");
+  assert.equal(config.ciSteps.scopedSuiteBudgetMs, 200000);
+  // workflow 側の計測行が、対象の test script の後に同じ run で呼ばれる ($SECONDS は step の shell の経過秒)
+  const workflow = fs.readFileSync(path.join(ROOT, scoped[0].workflow), "utf8");
+  assert.match(workflow, /npm run test:scoped-workflow-contracts\n\s*node \.claude\/scripts\/lib\/check-runtime-budget\.cjs --ci-step scoped-workflow-contracts --elapsed-sec "\$SECONDS"\n/);
+});
 test("--ci-step は差分連動の step も予算の 2 倍で落とす", () => {
   const steps = [{ name: "scoped", budgetMs: 200000, scoped: true }];
   assert.equal(runIn(fixture({ steps, scopedSuiteBudgetMs: 200000 }), ["--ci-step", "scoped", "--elapsed-sec", "194"]).status, 0);

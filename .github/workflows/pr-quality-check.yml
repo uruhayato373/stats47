@@ -548,8 +548,11 @@ jobs:
         # (手元で 1 ファイルずつ測ると ranking 106 秒・data-refresh 64 秒・r2-overlay-server 1 秒未満)。
         # 依存は workflow YAML とテスト自身だけなので、それらが変わった PR だけ走らせる
         # (CI-SPEED-STATIC-GATES-HEAVY-STEPS-01)。全数は週次 quality-suite-weekly.yml が担う。
+        # 末尾の行は step の経過秒を予算の別枠 (ciSteps の scoped) と突き合わせ、これ以上の増加を止める (CI-TOOLING-FOLLOWUP-02)。
         if: needs.changes.outputs.workflow_contracts == 'true'
-        run: npm run test:scoped-workflow-contracts
+        run: |
+          npm run test:scoped-workflow-contracts
+          node .claude/scripts/lib/check-runtime-budget.cjs --ci-step scoped-workflow-contracts --elapsed-sec "$SECONDS"
         continue-on-error: false
 
       - name: 🧭 Affiliate Offer Taxonomy Contract
