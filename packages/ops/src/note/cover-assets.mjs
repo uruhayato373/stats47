@@ -190,8 +190,10 @@ export function recordCoverObservation(ledger, { key, noteUrl, status, url, obse
   // Unknown transport results do not erase the last known image or imply an unpublished asset.
   if (status === 'unknown') return;
   const same = coverUrlPath(row.published?.url) === coverUrlPath(url);
+  const kept = same && status === 'configured' ? row.published : null;
   row.published = { status, url: status === 'configured' ? url : null, observedAt,
-    revisionId: same && status === 'configured' ? row.published?.revisionId ?? null : null };
+    revisionId: kept?.revisionId ?? null,
+    ...(kept?.visualReview ? { visualReview: kept.visualReview } : {}) };
 }
 
 /** Only complete portfolio audits may advance public observations; unknown results keep their last evidence. */

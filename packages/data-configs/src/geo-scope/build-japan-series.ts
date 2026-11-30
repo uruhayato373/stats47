@@ -6,6 +6,9 @@ import {
 } from "./types";
 import { parseUnit } from "../unit/unit-semantics";
 
+/** e-Stat が「単位なし」を書く表記。 */
+const UNITLESS_PLACEHOLDERS: ReadonlySet<string> = new Set(["‐", "-"]);
+
 /**
  * 2 つの単位表記が同じ単位かを返す。NFKC 後の文字列が等しければ同じ。等しくなくても、
  * 両方を解釈でき、次元・基底単位・倍率・分母が一致すれば同じとみなす
@@ -16,6 +19,8 @@ function isSameUnit(a: string, b: string): boolean {
   const x = parseUnit(a);
   const y = parseUnit(b);
   if (x.normalized === y.normalized) return true;
+  // 指定の単位が空 = 単位を持たない指標 (MetricConfig.unitless)。原典の「‐」「-」は単位なしの表記
+  if (y.normalized === "") return UNITLESS_PLACEHOLDERS.has(x.normalized);
   if (x.dimension === null || y.dimension === null) return false;
   return (
     x.dimension === y.dimension &&

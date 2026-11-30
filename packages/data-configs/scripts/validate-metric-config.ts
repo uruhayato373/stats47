@@ -80,6 +80,7 @@ interface Row {
   title: string;
   subtitle: string | null;
   unit: string | null;
+  unitless: boolean;
   category: string | null;
   surveyId: string | null;
   surveyScope: string | null;
@@ -155,6 +156,7 @@ function main() {
       title: metric.title,
       subtitle: metric.subtitle ?? null,
       unit: metric.unit,
+      unitless: metric.unitless === true,
       category: metric.category,
       surveyId: metric.surveyId ?? null,
       surveyScope: metric.surveyScope ?? null,
@@ -284,8 +286,12 @@ function main() {
     }
   }
 
-  // error: unit 空 / プレースホルダ
+  // error: unit 空 / プレースホルダ。単位を出さない指標は unitless: true と空文字で宣言する (片方だけは error)
   for (const r of rows) {
+    if (r.unitless) {
+      if (r.unit !== '') errors.push(`[unit] ${r.file}: unitless の指標は unit を空文字にする ("${r.unit}")`);
+      continue;
+    }
     if (
       r.unit === null ||
       r.unit.trim() === '' ||

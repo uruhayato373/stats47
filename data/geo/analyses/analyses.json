@@ -222,7 +222,7 @@
     },
     "population-landslide-exposure": {
       "id": "m1-analysis-population-landslide-exposure",
-      "contentId": "geo-107",
+      "contentId": "geo-032",
       "themeSource": "landslide-exposure",
       "title": "土砂災害の指定区域と人口・公共施設",
       "question": "指定済み区域面に中心がある250mメッシュ人口と公共施設地点はどのくらいか",
@@ -274,7 +274,7 @@
     },
     "population-low-elevation": {
       "id": "m1-analysis-population-low-elevation",
-      "contentId": "geo-129",
+      "contentId": "geo-089",
       "title": "標高の低い土地に、どれだけの人が住んでいるか",
       "question": "標高・傾斜度3次メッシュと1kmメッシュ人口(2020年)を重ねると、標高の低い土地に住む人口の割合は県でどう違うか",
       "analysisKind": "spatial-cross",
@@ -327,7 +327,7 @@
     },
     "population-public-facility-access": {
       "id": "m1-analysis-population-public-facility-access",
-      "contentId": "geo-128",
+      "contentId": "geo-058",
       "title": "行政施設・公的集会施設までの距離と地域人口",
       "question": "市町村役場等と公的集会施設への距離帯ごとに、2020年人口と2050年推計人口はどう分布するか",
       "analysisKind": "spatial-cross",

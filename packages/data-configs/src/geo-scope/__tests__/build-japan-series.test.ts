@@ -146,6 +146,16 @@ describe("buildJapanSeriesRows", () => {
     }
   });
 
+  it("単位を持たない指標 (指定が空) は、原典の「‐」を同じとみなし、単位なしで書く (合計特殊出生率)", () => {
+    const result = buildJapanSeriesRows(
+      [{ yearCode: "2023", yearName: "2023年", value: 1.2, unit: "‐" }],
+      "",
+    );
+    expect(result).toMatchObject({ ok: true, rows: [{ value: 1.2, unit: "" }] });
+    // 単位を持つ原典は、指定が空でも受けない
+    expect(buildJapanSeriesRows([{ yearCode: "2023", yearName: "2023年", value: 1.2, unit: "人" }], "").ok).toBe(false);
+  });
+
   it("unit 未指定 (undefined) の行は不一致とみなさない (e-Stat が unit を返さない場合の緩和)", () => {
     const result = buildJapanSeriesRows(
       [{ yearCode: "2020", yearName: "2020年", value: 10 }],

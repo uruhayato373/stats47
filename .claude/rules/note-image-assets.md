@@ -51,7 +51,8 @@ JSON を直接読んで制作内容や版を探さない。正本に行の無い
 - `update-note-covers.mjs [--keys ...] [--commit]` は台帳の採用済みremote版だけを読み、
   画像専用更新と本文/価格/境界の保全・配信検証後に公開ポインタを更新する。
   新規公開はこの更新を通らないので、公開後の `note:assets archive --keys <key>` が公開画像を保全し、採用版との画素照合に通れば公開ポインタを採用版へ結ぶ。
-  減色で照合に落ちた記事は原寸で目視し、同じ画像なら `--reviewed-match <key>` を足す (`--keys` にも同じキーが要る)。
+  減色で照合に落ちた記事は原寸で目視し、同じ画像なら出力された `--reviewed-match <key>:<token>` を足して再実行する (`--keys` にも同じキーが要る)。
+  token は採用版の SHA・配信版の SHA・公開 URL の組から作るので、どれかが変われば無効になる。確認は台帳の `published.visualReview` に残り、3 つが同じ間は再指定が要らない。
   `verify-cover-refresh.mjs [--keys ...]` も台帳起点で検査する。管理画面からの保存は以下の制作内容・目視確認だけ。
 - `/content/note/covers` と `/ops/image-library` は同じ台帳を読む。非公開画像はlocalhostのGET proxyでSHAを照合して表示し、
   ローカル画像キャッシュを永続化しない。取得失敗・旧版未回収・未判定・未反映・観測の鮮度を表示する。

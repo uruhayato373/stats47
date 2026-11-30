@@ -106,6 +106,18 @@
             },
             "revisionId": {
               "$ref": "#/definitions/nullableId"
+            },
+            "visualReview": {
+              "description": "画素の照合に落ちた配信版を目視で同じと確認した記録。採用版の SHA・配信版の SHA・公開 URL の組にだけ有効",
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["adoptedSha256", "deliveredSha256", "publicUrl", "reviewedAt"],
+              "properties": {
+                "adoptedSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+                "deliveredSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+                "publicUrl": { "type": "string", "pattern": "^https://assets\\.st-note\\.com/" },
+                "reviewedAt": { "type": "string", "format": "date-time" }
+              }
             }
           }
         }

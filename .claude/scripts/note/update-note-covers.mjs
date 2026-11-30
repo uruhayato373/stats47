@@ -22,6 +22,7 @@ import {
   coverOperationVersion,
   findCoverOperation,
   assertPublicCoverPixels,
+  assertNoLocalizedChange,
 } from '../../../packages/ops/src/note/lib/cover-update.mjs';
 import { datasetDir } from "../../../config/datasets.mjs";
 
@@ -209,6 +210,8 @@ async function verifyImage(a, url, ui = false) {
     .raw()
     .toBuffer();
   const { meanPixelError, largeDeltaFraction } = assertPublicCoverPixels(actual, expected);
+  // Same automatic gate as `archive`: a sibling article of the same template differs only locally.
+  assertNoLocalizedChange(actual, expected, 1280, 670);
   return {
     width: m.width,
     height: m.height,

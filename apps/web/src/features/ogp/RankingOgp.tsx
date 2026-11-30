@@ -98,7 +98,7 @@ export function RankingOgp({ data }: Props) {
               marginTop: 6,
             }}
           >
-            {`ランキング（${data.unit}）`}
+            {data.unit ? `ランキング（${data.unit}）` : "ランキング"}
           </div>
         </div>
 

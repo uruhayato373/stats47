@@ -423,8 +423,13 @@ export interface MetricConfig {
   seriesEnd?: { lastYear: number; reason: string; successorKey?: string };
   /** 指標の定義・説明 (散文)。「統計の定義」カードに表示。 */
   description?: string;
-  /** 単位 (例: "人", "万円")。空文字・"‐" は禁止。 */
+  /** 単位 (例: "人", "万円")。"‐" は禁止。空文字は `unitless: true` の指標だけ。 */
   unit: string;
+  /**
+   * 原典に単位が無く (e-Stat の単位が「‐」)、画面にも単位を出さない指標。`unit` は空文字にする。
+   * 全国の系列の生成器は、原典の「‐」「-」をこの指標の単位 (無し) と同じとみなす。
+   */
+  unitless?: true;
   /**
    * 分母 (種類・規模・対象。2026-11-26 から共通の型 Denominator)。実数の指標は 'none'。
    * 補足 (subtitle) の分母の文言は denominatorLabel(denominator) と一致させる (validate:config が検査する)。

@@ -44,6 +44,10 @@
     "unit": {
       "type": "string"
     },
+    "unitless": {
+      "type": "boolean",
+      "const": true
+    },
     "denominator": {
       "anyOf": [
         {
