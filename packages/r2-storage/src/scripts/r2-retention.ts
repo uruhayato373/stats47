@@ -120,6 +120,12 @@ const RETENTION_TARGETS: RetentionTarget[] = [
     reason: "同上",
   },
   {
+    id: "retired-japan-day-time-population-ratio",
+    prefix: "app/japan/day-time-population-ratio/",
+    reason:
+      "昼夜間人口比率の全国値は常に 100 で意味が無く、/japan から外した (2026-10-21)。テーマの全国の推移は系列が無ければ出さず、refresh-japan-series は無い系列を作らない",
+  },
+  {
     id: "retired-geo-content-pipeline",
     prefix: "app/geo/content-pipeline/",
     reason:

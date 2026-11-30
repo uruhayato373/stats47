@@ -242,14 +242,6 @@
     },
     {
       "channel": "japan",
-      "metricKey": "total-fertility-rate",
-      "status": "blocked",
-      "reason": "config の単位「人」と e-Stat の単位「‐」が合わず、生成器が受け付けない (単位の修正が先)",
-      "decidedAt": "2026-10-09",
-      "decidedBy": "verify-japan-candidates.ts の値レベル検証 + 反証レビュー (workflow wf_d6395a0b-9e0)"
-    },
-    {
-      "channel": "japan",
       "metricKey": "agricultural-output",
       "status": "blocked",
       "reason": "外部取得の指標で、全国時系列の生成器 (official モード) が e-Stat 以外に未対応",
