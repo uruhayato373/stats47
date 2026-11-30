@@ -177,6 +177,27 @@ test("clean note product path accepts only the exact article-attributed redirect
   assert.equal(audit.warnings.some((warning) => warning.code === "redirected_site_link"), false);
 });
 
+test("親ページへ統合した見方違いの 301 は警告せず、台帳の親ページも欠けにしない", () => {
+  const source = "https://stats47.jp/ranking/dental-clinic-count-per-100k";
+  const health = { status: 301, finalStatus: 200, redirected: true,
+    finalUrl: "https://stats47.jp/ranking/dental-clinic-count?norm=per_population" };
+  const build = (linkHealth) => buildArticleAudit({
+    article: { ...article, stats47Targets: ["/ranking/dental-clinic-count"] },
+    live: live({ body: `<a href="${source}">link</a>` }),
+    magazinesByKey,
+    catalogNoteKeys: new Set(["nabc123"]),
+    eligibleRelatedNoteKeys: new Set(),
+    linkHealthByUrl: new Map([[source, linkHealth]]),
+  });
+  const merged = build(health);
+  assert.equal(merged.warnings.some((w) => w.code === "redirected_site_link"), false);
+  assert.equal(merged.errors.some((e) => e.code === "missing_catalog_site_target"), false);
+  // norm の無い転送 (URL の変更) は従来どおり警告し、親ページは欠けのまま
+  const moved = build({ ...health, finalUrl: "https://stats47.jp/ranking/other" });
+  assert.ok(moved.warnings.some((w) => w.code === "redirected_site_link"));
+  assert.ok(moved.errors.some((e) => e.code === "missing_catalog_site_target"));
+});
+
 test("profile and aggregate summaries expose growth gaps", () => {
   const profile = buildProfileAudit({ urlname: "stats47", profile: "", externalLinks: {}, headerImageUrl: null });
   assert.deepEqual(profile.warnings.map((warning) => warning.code), [

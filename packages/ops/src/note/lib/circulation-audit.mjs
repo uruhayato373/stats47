@@ -64,6 +64,24 @@ export function hasTrackingParameters(value) {
   }
 }
 
+/**
+ * 見方違いのページを親ページの計算方法 (?norm=) へ統合した 301。note は引数の付いた URL ではカードを作れないので、
+ * 記事は元の URL のままが正しい (2026-11-30)。同じサイトの /ranking/ 同士で、行き先に norm があり 200 のときだけ。
+ */
+export function isViewMergeRedirect(value, health) {
+  try {
+    const source = new URL(value);
+    const destination = new URL(health.finalUrl);
+    return source.protocol === "https:" && destination.protocol === "https:"
+      && source.hostname === "stats47.jp" && destination.hostname === "stats47.jp"
+      && source.pathname.startsWith("/ranking/") && destination.pathname.startsWith("/ranking/")
+      && destination.searchParams.has("norm")
+      && health.status === 301 && health.finalStatus === 200;
+  } catch {
+    return false;
+  }
+}
+
 /** noteカード用のclean pathが、記事別UTMへ契約どおり転送されるか。 */
 export function isExpectedNoteProductRedirect(value, health) {
   try {
@@ -231,7 +249,11 @@ export function buildArticleAudit({
   if (!livePaid && links.length === 0) warnings.push({ code: "no_navigation_links" });
 
   const targetPaths = article.stats47Targets.map(normalizedSitePath).filter(Boolean);
-  const linkedPaths = new Set(siteLinks.map(normalizedSitePath).filter(Boolean));
+  // 台帳が統合先 (親ページ) を指していても、本文の旧 URL が転送で届くなら欠けではない
+  const mergedDestinations = siteLinks
+    .filter((url) => linkHealthByUrl.get(url) && isViewMergeRedirect(url, linkHealthByUrl.get(url)))
+    .map((url) => linkHealthByUrl.get(url).finalUrl);
+  const linkedPaths = new Set([...siteLinks, ...mergedDestinations].map(normalizedSitePath).filter(Boolean));
   const missingTargets = targetPaths.filter((target) => !linkedPaths.has(target));
   if (!livePaid && missingTargets.length > 0) {
     errors.push({ code: "missing_catalog_site_target", detail: missingTargets });
@@ -249,7 +271,7 @@ export function buildArticleAudit({
     if (!health) continue;
     if (health.status === 404 || health.status === 410 || health.status >= 500 || health.error) {
       brokenSiteLinks.push({ url, ...health });
-    } else if (health.redirected && !isExpectedNoteProductRedirect(url, health)) {
+    } else if (health.redirected && !isExpectedNoteProductRedirect(url, health) && !isViewMergeRedirect(url, health)) {
       redirectedSiteLinks.push({ url, ...health });
     }
   }
