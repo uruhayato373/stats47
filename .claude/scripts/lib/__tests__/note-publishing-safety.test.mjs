@@ -434,3 +434,10 @@ test('the dedicated profile is opened in exactly one place', () => {
   assert.match(restore, /STATE = ROOT \/ "\.local\/playwright-note-state\.json"/);
   assert.ok(restore.includes(`REFRESH_COMMAND = "${noteRefreshCommand}"`));
 });
+
+test('hashtag update keeps the published body for free articles without a members-only line', () => {
+  const source = readFileSync(fileURLToPath(new URL('../../note/update-published-hashtags.mjs', import.meta.url)), 'utf8');
+  assert.match(source, /publishedBody: before\.price === 0 && !before\.separator && before\.body \? before\.body : null/);
+  assert.match(source, /if\(expected\.publishedBody!==null\)\{body\.free_body=expected\.publishedBody;/);
+  assert.match(source, /published free body changed before update/, '有料・区切りのある記事は照合して止める');
+});

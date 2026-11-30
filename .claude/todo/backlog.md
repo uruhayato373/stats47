@@ -43,7 +43,7 @@ updated: 2026-11-01
 - **起点 (2026-11-30・オーナー指示「直すべきことは直す」)**: 統合 301 を不具合と数える監査の誤りは直した (errors 23→20、警告 148→130。note は引数付き URL でカードを作れないので転送リンクは書き換えない)。
 - **残り**: ① `recovered-nf5b4ced7a736` の本文のリンクとカードを `…-15plus` から `…-10plus` へ (本文の数値 25.6%・14.0% は 10plus の 2021 年値と一致することを確認) ② `b-hottest-prefecture` のハッシュタグが 62 個 (95 以上にする。`update-published-hashtags.mjs`) ③ `a-annual-paid-leave-11-days-or-more-ratio`・`a-manufacturing-industry-annual-income` をマガジン `m4709a61adf77` へ追加 ④ 有料記事 `d-geo-*` 5 本の無料部分に導入・画像・出典と、無料記事からの導線を足す (16 件。画像の制作が要る)。①〜③の note への書き込みはログイン済みの専用プロファイルで 1 日 10 本以内
 - **2026-11-30 反映済み**: ① `recovered-nf5b4ced7a736` の 15歳以上のカードを 10歳以上への文字リンクに置き換えた (公開 API で 15plus 0 件・下書きなし)。ツールは反映後の照合で「Verified source image bytes changed」(別のカードの画像が承認時から変わった) を出したが、本文は反映済み。③ 2 記事をマガジン `m4709a61adf77` へ追加した (公開一覧 14 本)。残りは ② と ④。カード画像の照合の失敗は、次の置き換えの前に承認画像の台帳を取り直す
-- **② は未反映 (2026-11-30)**: 99 個のタグは生成して `data/note/hashtags.json` に入れた。反映は `update-published-hashtags.mjs` の守り「published free body changed before update」(編集画面が送る本文が公開本文と違う) で止まり、公開記事は 62 個のまま。**残った下書きは編集画面の自動保存**で、オーナーが note で `b-hottest-prefecture` の下書きを破棄してから、本文の差分の出どころ (古い記事の埋め込みの再整形か) を調べる。守りは緩めない
+- **② 反映済み (2026-11-30)**: 止まった原因は、編集画面がリンクカードを表示用の HTML (`external-article-widget`) に作り直して送ることだった。`update-published-hashtags.mjs` は無料で区切りの無い記事では公開中の本文をそのまま送るように直し、`b-hottest-prefecture` は本文が 1 バイトも変わらず 62 → 99 個になった
 - **完了条件**: 監査の errors が 0 で、Issue #1149 を閉じる。
 
 

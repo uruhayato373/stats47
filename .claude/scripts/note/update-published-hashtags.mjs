@@ -127,6 +127,7 @@ function noteSnapshot(note) {
     price: Number(note.price || 0),
     separator: note.separator || null,
     bodySignature: fnv1a(withoutCardText(note.body)),
+    body: note.body || '',
     bodyLength: (note.body || '').length,
     hashtagCount: Array.isArray(note.hashtag_notes) ? note.hashtag_notes.length : 0,
     hashtagSet: tagSet(note),
@@ -250,6 +251,9 @@ function installTagPatch(tags, before) {
       bodySignature: before.bodySignature,
       // A free article with a members-only line sends its whole text; only the part up to the line is public.
       publicLength: before.price === 0 && before.separator ? before.bodyLength : null,
+      // 無料で区切りの無い記事は、公開中の本文をそのまま送り、タグだけを替える。編集画面はカードを表示用の HTML
+      // (external-article-widget) に作り直して送るため、そのまま通すと本文が変わる (2026-11-30)。
+      publishedBody: before.price === 0 && !before.separator && before.body ? before.body : null,
     })};
     const signature=value=>{
       let hash=0x811c9dc5;
@@ -271,6 +275,7 @@ function installTagPatch(tags, before) {
         if(Number(body.price||0)!==expected.price)throw new Error('price changed before update');
         if(expected.separator&&body.separator!==expected.separator)throw new Error('separator changed before update');
         if(typeof body.free_body!=='string')throw new Error('free body is missing');
+        if(expected.publishedBody!==null){body.free_body=expected.publishedBody;init={...init,body:JSON.stringify(body)};}
         if(expected.price>0&&typeof body.pay_body!=='string')throw new Error('paid body is missing');
         const publicPart=expected.publicLength===null?body.free_body:body.free_body.slice(0,expected.publicLength);
         const freeBodySignature=signature(publicPart);
