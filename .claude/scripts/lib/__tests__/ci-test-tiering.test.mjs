@@ -75,7 +75,7 @@ test('workflow YAML か scoped-workflow テストの変更だけが重い workfl
   assert.equal(classifyPrQualityPaths(['.claude/scripts/lib/__tests__/r2-overlay-server.test.mjs']).workflow_contracts, true);
   assert.equal(classifyPrQualityPaths(['apps/web/src/app/page.tsx']).workflow_contracts, false);
   const pr = fs.readFileSync(path.join(ROOT, '.github/workflows/pr-quality-check.yml'), 'utf8');
-  assert.match(pr, /if: needs\.changes\.outputs\.workflow_contracts == 'true'\n\s+run: npm run test:scoped-workflow-contracts/);
+  assert.match(pr, /if: needs\.changes\.outputs\.workflow_contracts == 'true'\n\s+run: \|\n\s+npm run test:scoped-workflow-contracts/);
   const weekly = fs.readFileSync(path.join(ROOT, '.github/workflows/quality-suite-weekly.yml'), 'utf8');
   assert.match(weekly, /npm run test:scoped-workflow-contracts/, '週次は差分に関係なく全数を走らせる');
 });
