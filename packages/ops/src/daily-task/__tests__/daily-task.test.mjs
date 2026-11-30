@@ -92,7 +92,9 @@ test('手動は指定した枠だけ。時刻でも指定でき、知らない�
 
 // 意図: 時刻は plist とコードの 2 か所にある。片方だけ直すと、起こされても枠が選ばれない・枠があるのに起こされない。
 test('launchd の定義は 1 本で、時刻は SLOTS と一致し、旧 5 本の定義は無い', () => {
-  const xml = readFileSync(join(SCHEDULED, 'com.stats47.daily-task.plist'), 'utf8').replace(/<!--[\s\S]*?-->/g, '');
+  // XML コメントを外す (コメント内の語を下の検査に含めない)
+  const [head, ...rest] = readFileSync(join(SCHEDULED, 'com.stats47.daily-task.plist'), 'utf8').split('<!--');
+  const xml = head + rest.map((part) => part.slice(part.indexOf('-->') + 3)).join('');
   const cal = xml.match(/<key>StartCalendarInterval<\/key>\s*<array>([\s\S]*?)<\/array>/)[1];
   const times = [...cal.matchAll(/<dict>([\s\S]*?)<\/dict>/g)].map((m) => [Number(m[1].match(/<key>Hour<\/key>\s*<integer>(\d+)/)[1]), Number(m[1].match(/<key>Minute<\/key>\s*<integer>(\d+)/)[1])]);
   assert.deepEqual(times, SLOTS.map((s) => [s.hour, s.minute]));
