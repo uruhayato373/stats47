@@ -9,7 +9,7 @@ import { DataUsageCard } from "../DataUsageCard";
 const baseProps = {
   rankingKey: "financial-strength-index",
   areaType: "prefecture" as const,
-  displayInfo: { title: "財政力指数", subtitle: "", demographicAttr: null, normalizationBasis: null },
+  displayInfo: { title: "財政力指数", subtitle: "" },
   categoryKey: "administrativefinancial",
 };
 

@@ -21,8 +21,6 @@ const meta = {
   subtitle: rankingItems?.subtitle ?? undefined,
   unit: rankingItems?.unit ?? data.unit,
   yearName: data.yearName,
-  demographicAttr: rankingItems?.demographicAttr ?? undefined,
-  normalizationBasis: rankingItems?.normalizationBasis ?? undefined,
 };
 
 const entries = data.data.map(d => ({
@@ -44,8 +42,6 @@ export const previewData: RankingInput = {
     subtitle: "<subtitle or undefined>",
     unit: "<unit>",
     yearName: "<yearName>",
-    demographicAttr: "<demographicAttr or undefined>",
-    normalizationBasis: "<normalizationBasis or undefined>",
   },
   entries: [
     { rank: 1, areaCode: "XXXXX", areaName: "XX県", value: 12345 },

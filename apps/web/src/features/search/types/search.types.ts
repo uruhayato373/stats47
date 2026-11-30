@@ -21,8 +21,6 @@ export interface SearchDocument {
   categoryKey?: string;
   tags?: string[];
   subtitle?: string;
-  demographicAttr?: string;
-  normalizationBasis?: string;
   latestYear?: string;
   publishedAt?: string;
   updatedAt?: string;
@@ -40,8 +38,6 @@ export interface SearchResult {
   category?: string;
   tags?: string[];
   subtitle?: string;
-  demographicAttr?: string;
-  normalizationBasis?: string;
   latestYear?: string;
   score?: number;
   publishedAt?: string;

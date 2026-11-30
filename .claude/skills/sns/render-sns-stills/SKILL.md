@@ -157,8 +157,6 @@ const meta = {
   subtitle: itemMeta.subtitle || undefined,
   unit: itemMeta.unit || data.unit,
   yearName: data.yearName,
-  demographicAttr: itemMeta.demographicAttr || undefined,
-  normalizationBasis: itemMeta.normalizationBasis || undefined,
 };
 const allEntries = data.data.map(d => ({ rank: d.rank, areaCode: d.areaCode, areaName: d.areaName, value: d.value }));
 fs.writeFileSync('/tmp/sns-props.json', JSON.stringify({ theme:'light', hookText, displayTitle, meta, allEntries }));
@@ -223,8 +221,6 @@ const meta = {
   subtitle: itemMeta.subtitle,
   unit: itemMeta.unit || data.unit,
   yearName: data.yearName,
-  demographicAttr: itemMeta.demographicAttr,
-  normalizationBasis: itemMeta.normalizationBasis,
 };
 const allEntries = data.data.map(d => ({ rank: d.rank, areaCode: d.areaCode, areaName: d.areaName, value: d.value }));
 const base = { theme: 'light', hookText: caption.hookText || '', displayTitle: caption.displayTitle, meta, allEntries };

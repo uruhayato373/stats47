@@ -26,13 +26,13 @@ export function resolveRankingPresentation(item: RankingItem, normalizationType:
   if (option.type === 'series') {
     // 別の指標の公表値: 単位・桁・色はその指標の定義から配信の組み立てが焼いたもの
     return {
-      ...item, title: `${item.title}（${option.label}）`, unit: option.unit, normalizationBasis: option.label,
+      ...item, title: `${item.title}（${option.label}）`, unit: option.unit,
       valueDisplay: option.valueDisplay ?? { conversionFactor: 1, decimalPlaces: 1, displayUnit: option.unit },
       visualization: option.visualization ?? presentationForNormalizedValues(item.visualization),
     };
   }
   return {
-    ...item, title: `${item.title}（${option.label}）`, unit: option.unit, normalizationBasis: option.label,
+    ...item, title: `${item.title}（${option.label}）`, unit: option.unit,
     valueDisplay: { conversionFactor: 1, decimalPlaces: option.decimalPlaces ?? 1, displayUnit: option.unit },
     visualization: option.visualization ?? presentationForNormalizedValues(item.visualization),
   };

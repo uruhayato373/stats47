@@ -6,7 +6,6 @@ export const previewData: RankingInput & { hookText?: string; displayTitle?: str
     subtitle: "都道府県別 人口千人当たりの窃盗犯認知件数",
     unit: "件",
     yearName: "2023年",
-    normalizationBasis: "人口1,000人あたり",
   },
   entries: [
     { rank: 1, areaCode: "27000", areaName: "大阪府", value: 6.65 },

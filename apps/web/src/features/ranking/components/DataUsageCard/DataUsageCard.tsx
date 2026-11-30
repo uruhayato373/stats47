@@ -41,8 +41,6 @@ interface DataUsageCardProps {
   displayInfo: {
     title: string;
     subtitle: string;
-    demographicAttr: string | null;
-    normalizationBasis: string | null;
   };
   yearCount?: number;
   normalizationType?: string;

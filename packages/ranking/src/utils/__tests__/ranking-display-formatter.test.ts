@@ -17,8 +17,6 @@ describe("buildRankingDisplayContext", () => {
     const item = {
       title: "都道府県別人口ランキング（2023年度）",
       subtitle: null,
-      demographicAttr: null,
-      normalizationBasis: null,
       latestYear: null,
       unit: "人",
     };
@@ -26,7 +24,6 @@ describe("buildRankingDisplayContext", () => {
     expect(context.title).toBe("人口");
     expect(context.yearName).toBe("");
     expect(context.subtitle).toBe("");
-    expect(context.attributes).toBe("");
     expect(context.unit).toBe("人");
     expect(context.decimalPlaces).toBe(0);
   });
@@ -35,8 +32,6 @@ describe("buildRankingDisplayContext", () => {
     const item = {
       title: "人口",
       subtitle: "総人口",
-      demographicAttr: null,
-      normalizationBasis: null,
       latestYear: { yearCode: "2020", yearName: "2020年度" },
       unit: "人",
     };
@@ -46,51 +41,10 @@ describe("buildRankingDisplayContext", () => {
     expect(context.subtitle).toBe("総人口");
   });
 
-  it("should combine demographicAttr and normalizationBasis with dot separator", () => {
-    const item = {
-      title: "人口",
-      subtitle: null,
-      demographicAttr: "15歳未満",
-      normalizationBasis: "人口10万人あたり",
-      latestYear: null,
-      unit: "人",
-    };
-    const context = buildRankingDisplayContext(item);
-    expect(context.attributes).toBe("15歳未満・人口10万人あたり");
-  });
-
-  it("should handle only demographicAttr", () => {
-    const item = {
-      title: "人口",
-      subtitle: null,
-      demographicAttr: "15歳未満",
-      normalizationBasis: null,
-      latestYear: null,
-      unit: "人",
-    };
-    const context = buildRankingDisplayContext(item);
-    expect(context.attributes).toBe("15歳未満");
-  });
-
-  it("should handle only normalizationBasis", () => {
-    const item = {
-      title: "人口",
-      subtitle: null,
-      demographicAttr: null,
-      normalizationBasis: "人口10万人あたり",
-      latestYear: null,
-      unit: "人",
-    };
-    const context = buildRankingDisplayContext(item);
-    expect(context.attributes).toBe("人口10万人あたり");
-  });
-
   it("should handle decimalPlaces from valueDisplay", () => {
     const item = {
       title: "有効求人倍率",
       subtitle: null,
-      demographicAttr: null,
-      normalizationBasis: null,
       latestYear: null,
       unit: "倍",
       valueDisplay: { decimalPlaces: 2 },

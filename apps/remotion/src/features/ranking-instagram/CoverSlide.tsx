@@ -78,10 +78,6 @@ export const CoverSlide: React.FC<CoverSlideProps> = ({
   const line1 = meta.yearName
     ? `${meta.yearName} 都道府県ランキング`
     : "都道府県ランキング";
-  const attrParts: string[] = [];
-  if (meta.demographicAttr) attrParts.push(meta.demographicAttr);
-  if (meta.normalizationBasis) attrParts.push(meta.normalizationBasis);
-  const attrText = attrParts.join("・");
 
   const fallbackColor = isDark ? "#334155" : "#CBD5E1";
 
@@ -177,23 +173,6 @@ export const CoverSlide: React.FC<CoverSlideProps> = ({
         >
           {title}
         </div>
-        {attrText && (
-          <div
-            style={{
-              fontSize: 22,
-              fontWeight: FONT.weight.medium,
-              color: colors.muted,
-              backgroundColor: isDark
-                ? "rgba(255,255,255,0.06)"
-                : "rgba(0,0,0,0.05)",
-              padding: "3px 16px",
-              borderRadius: RADIUS.full,
-              letterSpacing: 1,
-            }}
-          >
-            {attrText}
-          </div>
-        )}
       </div>
 
       {/* メインコンテンツ */}

@@ -79,8 +79,6 @@ export async function RankingSidebarContainer({
                 title: item.title,
                 readerLabel: item.readerLabel,
                 subtitle: item.subtitle,
-                demographicAttr: item.demographicAttr,
-                normalizationBasis: item.normalizationBasis,
                 groupKey: item.groupKey,
                 top1: item.top1 ? { ...item.top1, value: top1Value?.value ?? item.top1.value } : null,
                 unit: top1Value?.unit ?? item.unit,

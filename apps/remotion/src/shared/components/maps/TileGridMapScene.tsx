@@ -367,8 +367,6 @@ export const TileGridMapScene: React.FC<TileGridMapSceneProps> = ({
   const subtitleParts: string[] = [];
   subtitleParts.push(`${meta.yearName || "最新"} 都道府県ランキング`);
   if (meta.subtitle) subtitleParts.push(meta.subtitle);
-  if (meta.demographicAttr) subtitleParts.push(meta.demographicAttr);
-  if (meta.normalizationBasis) subtitleParts.push(meta.normalizationBasis);
   const subtitleText = subtitleParts.join("・");
 
   const entryMap = buildEntryMap(entries);

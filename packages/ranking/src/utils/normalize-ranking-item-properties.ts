@@ -43,8 +43,6 @@ export function toRankingItemForDisplay(item: RankingItem): RankingItemForDispla
   return {
     title: item.title,
     subtitle: item.subtitle,
-    demographicAttr: item.demographicAttr,
-    normalizationBasis: item.normalizationBasis,
     unit: getDisplayUnit(item),
     visualization: item.visualization,
   };

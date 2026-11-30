@@ -305,8 +305,6 @@ export async function exportRankingItemsPerUrl(
         latestYear: r.latestYear ?? null,
         availableYears: r.availableYears ?? null,
         description: r.description ?? null,
-        demographicAttr: r.demographicAttr ?? null,
-        normalizationBasis: r.normalizationBasis ?? null,
         groupKey: r.groupKey ?? null,
         hook: r.hook ?? null,
         top1: r.latestTop ?? null,

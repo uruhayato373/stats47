@@ -117,8 +117,6 @@ interface RankingItemMeta {
   title?: string;
   subtitle?: string;
   unit?: string;
-  demographicAttr?: string;
-  normalizationBasis?: string;
 }
 
 interface SnsProps {
@@ -167,8 +165,6 @@ async function loadProps(
       subtitle: itemMeta.subtitle || undefined,
       unit: itemMeta.unit || dataJson.unit,
       yearName: dataJson.yearName,
-      demographicAttr: itemMeta.demographicAttr || undefined,
-      normalizationBasis: itemMeta.normalizationBasis || undefined,
     };
 
     const allEntries = dataJson.data.map((d) => ({
