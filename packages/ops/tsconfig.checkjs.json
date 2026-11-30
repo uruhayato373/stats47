@@ -9,6 +9,7 @@
   },
   "include": [
     "src/ci/**/*.mjs",
+    "src/daily-task/**/*.mjs",
     "src/datasets/**/*.mjs",
     "src/management/**/*.mjs",
     "src/management/**/*.cjs",

@@ -52,21 +52,21 @@ npx tsx .claude/skills/sns/publish-threads/publish-threads.ts --from-queue
 
 ## 補充 (自動)
 
-25 件の上限があるため、10 月末までの 76 件は一度に入らない。launchd が 09:30 / 21:30 とログイン時に
-`scripts/scheduled/threads-topup.sh` を動かし、空いた枠だけを入れる (`--fill --no-ledger`)。
+25 件の上限があるため、10 月末までの 76 件は一度に入らない。Mac の日次タスク (launchd `com.stats47.daily-task`) が
+09:30 / 21:30 の枠で `scripts/scheduled/threads-topup.sh` を動かし、空いた枠だけを入れる (`--fill --no-ledger`)。
 
-- **Mac を閉じていた場合**: スリープ中に時刻が来た回は、次に起きたときに 1 回にまとめて実行される
-  (`man launchd.plist` の StartCalendarInterval)。電源を切っていた場合はログイン時に実行される。
+- **Mac を閉じていた場合**: 時刻を過ぎて回していない枠は、次に日次タスクが起動したとき (起床時・ログイン時) に
+  1 回にまとめて実行される (`packages/ops/src/daily-task/daily-task.mjs` が記録から判定する)。
   予約は約 12 日分先まで入っているので、12 日以内に一度 Mac を開けば途切れない
 - **git は触らない**: 予約済みは `.local/threads-scheduled.jsonl` (git 管理外) に残り、posts.json は draft のまま。
   公開後は CI の公開確認が draft から直接 posted にする (下記)
-- **失敗時**: macOS の通知を出す。ログは `~/Library/Logs/stats47/threads-topup.log`。ログイン切れならオーナーが
+- **失敗時**: 日次タスクのその回の通知 (1 通) に入る。ログは `~/Library/Logs/stats47/threads-topup.log`。ログイン切れならオーナーが
   専用プロファイルでログインし直す
 - 登録 / 解除 (オーナーの操作):
   ```bash
-  cp scripts/scheduled/com.stats47.threads-topup.plist ~/Library/LaunchAgents/
-  launchctl load ~/Library/LaunchAgents/com.stats47.threads-topup.plist
-  launchctl unload ~/Library/LaunchAgents/com.stats47.threads-topup.plist
+  bash scripts/scheduled/daily-task.sh install      # 日次タスクごと登録 (Threads の補充だけの登録は無い)
+  bash scripts/scheduled/daily-task.sh uninstall
+  bash scripts/scheduled/daily-task.sh --slot threads-am   # 補充だけ手で 1 回
   ```
 
 ## 公開済みの確認 (CI)

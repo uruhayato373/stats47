@@ -3,7 +3,7 @@ import path from "node:path";
 
 import { describe, expect, it } from "vitest";
 
-import { parseLog, parsePlist, slotLabel, stripXmlComments } from "@/lib/server/mac-schedule";
+import { parseDailyRuns, parseLog, parsePlist, slotLabel, stripXmlComments } from "@/lib/server/mac-schedule";
 import { cadenceOf, scheduleSortKey } from "@/lib/server/workflows";
 
 /**
@@ -15,12 +15,20 @@ import { cadenceOf, scheduleSortKey } from "@/lib/server/workflows";
 const SCHEDULED = path.resolve(__dirname, "../../../../scripts/scheduled");
 
 describe("parsePlist", () => {
-  it("予約画像の週次確認の定義から Label・台本・日曜 07:30 を読む", () => {
-    const def = parsePlist(fs.readFileSync(path.join(SCHEDULED, "com.stats47.sns-image-review.plist"), "utf8"));
-    expect(def.label).toBe("com.stats47.sns-image-review");
-    expect(def.script).toMatch(/scripts\/scheduled\/sns-image-review\.sh$/);
-    expect(def.slots).toEqual([{ weekday: 0, hour: 7, minute: 30 }]);
-    expect(slotLabel(def.slots[0])).toBe("毎週日 07:30");
+  it("日次タスクの定義から Label・台本・4 つの時刻・ログイン時の起動を読む", () => {
+    const def = parsePlist(fs.readFileSync(path.join(SCHEDULED, "com.stats47.daily-task.plist"), "utf8"));
+    expect(def.label).toBe("com.stats47.daily-task");
+    expect(def.script).toMatch(/scripts\/scheduled\/daily-task\.sh$/);
+    expect(def.slots.map(slotLabel)).toEqual(["毎日 09:00", "毎日 09:30", "毎日 21:30", "毎日 23:40"]);
+    expect(def.runAtLoad).toBe(true);
+    expect(slotLabel({ weekday: 0, hour: 7, minute: 30 })).toBe("毎週日 07:30");
+  });
+
+  it("毎日の定期実行の登録は日次タスクの 1 本だけ (2026-11-30。旧 5 本の定義はリポジトリに置かない)", () => {
+    const old = ["session-preflight", "local-resources", "threads-topup", "sns-image-review", "x-verify-posted"];
+    for (const name of old) expect(fs.existsSync(path.join(SCHEDULED, `com.stats47.${name}.plist`))).toBe(false);
+    // 台本が自分で plist を書いて登録する形も残さない (定義と登録のずれをこの画面が出せなくなる)
+    expect(fs.readFileSync(path.join(SCHEDULED, "local-resources.sh"), "utf8")).not.toMatch(/<plist|launchctl load/);
   });
 
   it("週次の取得は launchd で自動起動しない (2026-11-08 オーナー決定。週次レビューの最初に npm run weekly:collect で手で回す)", () => {
@@ -52,6 +60,31 @@ describe("stripXmlComments", () => {
     expect(stripXmlComments("<!<!-- x -->-- y -->z")).toBe("z");
     expect(stripXmlComments("<<!-- -->!-- k -->")).toBe("");
     expect(stripXmlComments("a<!-- never closed <key>Label</key>")).toBe("a");
+  });
+});
+
+describe("parseDailyRuns", () => {
+  const line = (at: string, steps: Array<[string, boolean, number | null]>, extra: object = {}) =>
+    JSON.stringify({ at, finishedAt: at, mode: "auto", slots: [{ id: "morning", occurrence: at }], ok: steps.every((s) => s[1]), notification: "異常なし", steps: steps.map(([id, ok, rc]) => ({ id, label: `${id} の段`, ok, rc, detail: null })), ...extra });
+
+  it("段ごとに最後に回した回の結果を出し、最後の 1 回の通知と枠を読む", () => {
+    const text = [
+      line("2026-11-29T00:00:00.000Z", [["session-preflight", true, 0], ["threads-topup", false, 1]]),
+      "壊れた行 {",
+      line("2026-11-29T12:30:00.000Z", [["threads-topup", true, 0]], { slots: [{ id: "threads-pm" }], notification: "異常なし" }),
+      line("2026-11-30T00:00:00.000Z", [["session-preflight", false, 1]], { mode: "manual", notification: "失敗: session-preflight の段 (rc=1)" }),
+    ].join("\n");
+    const view = parseDailyRuns(text);
+    expect(view.last).toMatchObject({ at: "2026-11-30T00:00:00.000Z", mode: "manual", ok: false, slots: ["morning"], notification: "失敗: session-preflight の段 (rc=1)" });
+    // 最後に回した順。threads-topup は 11-29 夜の成功が最後 (朝の失敗を出さない)
+    expect(view.steps.map((s) => [s.id, s.ok, s.at])).toEqual([
+      ["session-preflight", false, "2026-11-30T00:00:00.000Z"],
+      ["threads-topup", true, "2026-11-29T12:30:00.000Z"],
+    ]);
+  });
+
+  it("記録が無ければ last は null で、段は空", () => {
+    expect(parseDailyRuns("")).toEqual({ last: null, steps: [] });
   });
 });
 

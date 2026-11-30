@@ -5,7 +5,7 @@ import { Cell, DataTable, Row, StatCard, StatusBadge, type Tone } from "@/compon
 import { Grid, Section } from "@/components/layout-primitives";
 import { ErrorNote, PageHeading } from "@/components/ops/primitives";
 import { Alert, AlertDescription } from "@stats47/components";
-import { macSchedule, slotLabel, SCHEDULE_DIR, type LogStatus, type MacJob } from "@/lib/server/mac-schedule";
+import { macSchedule, slotLabel, DAILY_TASK_RECORD, SCHEDULE_DIR, type LogStatus, type MacJob } from "@/lib/server/mac-schedule";
 import { hasError } from "@/lib/server/state-io";
 
 export const dynamic = "force-dynamic";
@@ -13,8 +13,8 @@ export const metadata = { title: "Mac の定期実行 — stats47 admin" };
 
 /**
  * /ops/mac-schedule — Mac の launchd で動く定期実行の定義・この Mac への登録・最後の結果と、週次レビューの最初に手で回す
- * 週次の取得 (npm run weekly:collect) の結果を目視する画面。
- * 読み取り専用。launchctl は呼ばず、リポジトリの plist・~/Library/LaunchAgents・~/Library/Logs/stats47 を読む。
+ * 週次の取得 (npm run weekly:collect) の結果を目視する画面。毎日の定期実行は日次タスクの 1 本で、段ごとの結果はその記録から出す。
+ * 読み取り専用。launchctl は呼ばず、リポジトリの plist・~/Library/LaunchAgents・~/Library/Logs/stats47・.local/daily-task を読む。
  * GitHub Actions の定期実行は /ops/workflows。
  */
 
@@ -161,6 +161,51 @@ export default function MacSchedulePage() {
           </p>
         </Section>
 
+        <Section title="毎日の定期実行 (日次タスク) の段">
+          {v.daily.last ? (
+            <>
+              <p className="text-sm">
+                <StatusBadge tone={v.daily.last.ok ? "good" : "bad"}>{v.daily.last.ok ? "最後の回は全段成功" : "最後の回に失敗した段がある"}</StatusBadge>{" "}
+                <span className="text-xs text-muted-foreground">
+                  {jst(v.daily.last.at)} 開始 · 枠 {v.daily.last.slots.join(" / ") || "—"}
+                  {v.daily.last.mode === "manual" ? " (手動)" : ""} · 通知: {v.daily.last.notification || "—"}
+                </span>
+              </p>
+              <DataTable columns={["段", "最後の結果", "回した時刻"]}>
+                {v.daily.steps.map((s) => (
+                  <Row key={s.id}>
+                    <Cell>
+                      <div>{s.label}</div>
+                      <div className="text-xs text-muted-foreground">
+                        <code className="font-mono text-xs">{s.id}</code>
+                      </div>
+                    </Cell>
+                    <Cell nowrap>
+                      <StatusBadge tone={s.ok ? "good" : "bad"}>
+                        {s.ok ? "成功" : "失敗"}
+                        {!s.ok && s.rc !== null ? ` (rc=${s.rc})` : ""}
+                      </StatusBadge>
+                      {s.detail ? <div className="text-xs text-muted-foreground">{s.detail}</div> : null}
+                    </Cell>
+                    <Cell nowrap muted>
+                      {jst(s.at)}
+                    </Cell>
+                  </Row>
+                ))}
+              </DataTable>
+            </>
+          ) : (
+            <p className="text-sm text-muted-foreground">
+              まだ記録が無い。<code className="font-mono text-xs">bash scripts/scheduled/daily-task.sh install</code> で登録した Mac で、最初の回が終わると出る。
+            </p>
+          )}
+          <p className="text-xs text-muted-foreground">
+            launchd の登録は <code className="font-mono text-xs">com.stats47.daily-task</code> の 1 本 (09:00 / 09:30 / 21:30 / 23:40)。1 段が落ちても次の段へ進み、1 回の実行で記録を 1 行 (
+            <code className="font-mono text-xs">{DAILY_TASK_RECORD}</code>) と通知を 1 通出す。各段のログは <code className="font-mono text-xs">~/Library/Logs/stats47/&lt;段&gt;.log</code>。
+            1 枠だけ手で回すには <code className="font-mono text-xs">bash scripts/scheduled/daily-task.sh --slot morning</code> (表示だけなら <code className="font-mono text-xs">--dry-run</code>)。
+          </p>
+        </Section>
+
         <Section title={`定期実行の定義 (${v.jobs.length})`}>
           <DataTable columns={["定期実行", "時刻", "この Mac への登録", "最後の結果"]}>
             {others.map((j) => (
@@ -177,15 +222,10 @@ export default function MacSchedulePage() {
               </Row>
             ))}
           </DataTable>
-          {v.scriptInstalled.length ? (
-            <p className="text-xs text-muted-foreground">
-              台本が自分で登録するもの (plist はリポジトリに置かない): {v.scriptInstalled.map((f) => <code key={f} className="mr-2 font-mono text-xs">{f}</code>)}
-            </p>
-          ) : null}
           {v.strayInstalled.length ? (
             <p className="text-xs text-muted-foreground">
               定義に無い登録: {v.strayInstalled.map((f) => <code key={f} className="mr-2 font-mono text-xs">{f}</code>)}
-              (リポジトリから消した定義が Mac に残っている可能性がある。外すなら <code className="font-mono text-xs">launchctl bootout gui/$(id -u)/&lt;Label&gt;</code>)
+              (リポジトリから消した定義が Mac に残っている可能性がある。2026-11-30 に日次タスクへまとめた旧 5 本は <code className="font-mono text-xs">bash scripts/scheduled/daily-task.sh install</code> が外す。ほかは <code className="font-mono text-xs">launchctl bootout gui/$(id -u)/&lt;Label&gt;</code>)
             </p>
           ) : null}
           <p className="text-xs text-muted-foreground">
