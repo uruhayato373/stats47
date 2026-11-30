@@ -544,7 +544,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git rm -q --ignore-unmatch data/data-refresh-requests.json
           if [ "$JOB_STATUS" = "success" ]; then
-            git add -A packages/data-configs/src/expected-shape-anomaly.ts || true
+            git add -A data/metrics/quality/shape-exceptions.ts || true
           fi
           if git diff --cached --quiet; then
             echo "commit する変更なし"
