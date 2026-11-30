@@ -1,6 +1,6 @@
 # note マガジン設定: 公務員 × Claude Code
 
-note.com でマガジンを作成する際の設定値とコピー。Profile 5（note.com/stats47）で作成する。
+note.com でマガジンを作成する際の設定値とコピー。note の専用プロファイル（note.com/stats47。`npm run note:session:check` で照合）で作成する。
 
 ## 課金モデル
 

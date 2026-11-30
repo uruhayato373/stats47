@@ -12,43 +12,13 @@ source "$ROOT/.claude/scripts/note/note-publish-lib.sh"
 BU(){ NBU "$@"; }
 source "$ROOT/.claude/scripts/note/editor-helpers.sh" >/dev/null 2>&1
 
-LOCK_DIR="${TMPDIR:-/tmp}/stats47-note-profile5.lock"
-if ! mkdir "$LOCK_DIR" 2>/dev/null; then
-  holder=""; [ -f "$LOCK_DIR/pid" ] && holder=$(sed -n '1p' "$LOCK_DIR/pid")
-  if [[ "$holder" =~ ^[0-9]+$ ]] && kill -0 "$holder" 2>/dev/null; then
-    echo "FAIL Profile 5 in use (pid=$holder)"; exit 75
-  fi
-  rm -rf -- "$LOCK_DIR"; mkdir "$LOCK_DIR" || { echo "FAIL lock"; exit 75; }
-fi
-printf '%s\n' "$$" > "$LOCK_DIR/pid"
-cleanup(){
-  trap - EXIT INT TERM
-  NBU close >/dev/null 2>&1 || true
-  pkill -TERM -f "browser_use.skill_cli.daemon" 2>/dev/null || true
-  sleep 1
-  pkill -KILL -f "browser_use.skill_cli.daemon" 2>/dev/null || true
-  pkill -KILL -f "user-data-dir=.*ms-playwright/mcp-chrome" 2>/dev/null || true
-  ps -Axo pid,command | grep "browser-use-user-data-dir" | grep -v grep \
-    | awk '{print $1}' | xargs -n1 kill -9 2>/dev/null || true
-  find "${TMPDIR:-/tmp}" -maxdepth 1 -type d -name 'browser-use-user-data-dir-*' \
-    -exec rm -rf -- {} + 2>/dev/null || true
-  osascript -e 'tell application "Google Chrome"
-    repeat with w in windows
-      repeat with t in tabs of w
-        if URL of t contains "editor.note.com" then close t
-      end repeat
-    end repeat
-  end tell' 2>/dev/null || true
-  rm -rf -- "$LOCK_DIR"
-}
-trap cleanup EXIT INT TERM
+# 口の確認・排他ロック・終了時の後始末 (note-browser.sh。ブラウザは launch-note-cdp.mjs の専用プロファイル)
+note_session_begin
 
 grep -q '^note_url:' "$ADIR/draft.md" && { echo "SKIP $SLUG already published"; exit 0; }
 
-NBU open "https://note.com/api/v2/current_user" >/dev/null 2>&1; sleep 4
-ACC=$(NBU eval "(()=>{try{return JSON.parse(document.body.innerText).data.urlname}catch(e){return 'unknown'}})()" 2>&1 | sed -n 's/^result: //p' | head -1)
-[ "$ACC" = "stats47" ] || { echo "FAIL account gate: '$ACC'"; exit 1; }
-echo "account gate ok: $ACC"
+note_assert_account || exit 1
+echo "account gate ok: stats47"
 
 node "$ROOT/.claude/scripts/note/prepare-article.cjs" "$SLUG" >/dev/null || { echo "FAIL prepare"; exit 1; }
 node "$ROOT/.claude/scripts/note/build-body.cjs" "$SLUG" >/dev/null || { echo "FAIL body"; exit 1; }

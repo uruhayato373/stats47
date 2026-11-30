@@ -5,7 +5,7 @@
 #     draft の位置どおりに挿す。ハッシュタグは publish guard が hashtags.txt から 95〜99 件で確定する。
 #   * 「次に読む」フッタは本文差し替えで消えるため、成功後に update-published-navigation.mjs で再付与する。
 #   * 更新後は audit-note-figure-split.mjs と audit-kakei-note-content.mjs --live を必ず実測する。
-# 使い方: publish-kakei-update.sh <slug>         (Profile 5 の Chrome をローカルで操作)
+# 使い方: NOTE_BU_CDP=http://127.0.0.1:<port> publish-kakei-update.sh <slug>   (launch-note-cdp.mjs の専用プロファイルを操作)
 set -uo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT="$(cd "$SCRIPT_DIR/../../.." && pwd)"
@@ -20,40 +20,8 @@ NOTE_URL=$(sed -n 's/^note_url: *"\(.*\)"/\1/p' "$ADIR/draft.md" | head -1)
 KEY=$(basename "$NOTE_URL")
 grep -q '^is_paid: *true' "$ADIR/draft.md" && { echo "FAIL $SLUG is paid; update mode is free-only"; exit 2; }
 
-LOCK_DIR="${TMPDIR:-/tmp}/stats47-note-profile5.lock"
-if [ "${NOTE_PROFILE_LOCK_HELD:-0}" != "1" ]; then
-if ! mkdir "$LOCK_DIR" 2>/dev/null; then
-  holder=""
-  [ -f "$LOCK_DIR/pid" ] && holder=$(sed -n '1p' "$LOCK_DIR/pid")
-  if [[ "$holder" =~ ^[0-9]+$ ]] && kill -0 "$holder" 2>/dev/null; then
-    echo "FAIL Profile 5 is already in use (pid=$holder)"; exit 75
-  fi
-  rm -rf -- "$LOCK_DIR"
-  mkdir "$LOCK_DIR" || { echo "FAIL cannot acquire Profile 5 lock"; exit 75; }
-fi
-printf '%s\n' "$$" > "$LOCK_DIR/pid"
-fi
-cleanup(){
-  trap - EXIT INT TERM
-  NBU close >/dev/null 2>&1 || true
-  pkill -TERM -f "browser_use.skill_cli.daemon" 2>/dev/null || true
-  sleep 1
-  pkill -KILL -f "browser_use.skill_cli.daemon" 2>/dev/null || true
-  pkill -KILL -f "user-data-dir=.*ms-playwright/mcp-chrome" 2>/dev/null || true
-  ps -Axo pid,command | grep "browser-use-user-data-dir" | grep -v grep \
-    | awk '{print $1}' | xargs -n1 kill -9 2>/dev/null || true
-  find "${TMPDIR:-/tmp}" -maxdepth 1 -type d -name 'browser-use-user-data-dir-*' \
-    -exec rm -rf -- {} + 2>/dev/null || true
-  osascript -e 'tell application "Google Chrome"
-    repeat with w in windows
-      repeat with t in tabs of w
-        if URL of t contains "editor.note.com" then close t
-      end repeat
-    end repeat
-  end tell' 2>/dev/null || true
-  [ "${NOTE_PROFILE_LOCK_HELD:-0}" = "1" ] || rm -rf -- "$LOCK_DIR"
-}
-[ "${NOTE_PROFILE_LOCK_HELD:-0}" = "1" ] || trap cleanup EXIT INT TERM
+# 口の確認・排他ロック・終了時の後始末 (note-browser.sh。ブラウザは launch-note-cdp.mjs の専用プロファイル)
+note_session_begin
 
 TITLE=$(sed -n 's/^title: *"\(.*\)"/\1/p' "$ADIR/draft.md" | head -1)
 [ -n "$TITLE" ] || { echo "FAIL $SLUG no title"; exit 1; }
@@ -81,10 +49,8 @@ done
 echo "[prep] $SLUG key=$KEY images=$NIMG expect_embeds=$EXPECT_EMBEDS"
 
 # ---- アカウント照合 ----
-NBU open "https://note.com/api/v2/current_user" >/dev/null 2>&1; sleep 4
-ACC=$(NBU eval "(()=>{try{return JSON.parse(document.body.innerText).data.urlname}catch(e){return 'unknown'}})()" 2>&1 | sed -n 's/^result: //p' | head -1)
-[ "$ACC" = "stats47" ] || { echo "FAIL account gate: got '$ACC' (expected stats47)"; exit 1; }
-echo "  account gate ok: $ACC"
+note_assert_account || exit 1
+echo "  account gate ok: stats47"
 
 # ---- 編集画面: 既存本文を消して差し替え ----
 # 公開済み記事は draft_reedit=true で開く (fix-note-figure-split.sh で 47 本実証済みの経路)。

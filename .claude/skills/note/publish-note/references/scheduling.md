@@ -51,7 +51,7 @@ if [ "$IS_PAID" = "true" ] && [ "$PRICE" -gt 0 ]; then
   echo "[Phase 7-Pricing] 有料記事として price=$PRICE 円を設定"
 
   # 7P-1. state を取得して 有料 ラジオの index を見つける
-  browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+  browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 
   # "有料" span の親 div (1 つ上の行) の index を取る
   # state 上のパターン:
@@ -65,7 +65,7 @@ if [ "$IS_PAID" = "true" ] && [ "$PRICE" -gt 0 ]; then
     echo "ERROR: 有料 ラジオが見つからない。販売価格設定を中断"
     exit 1
   fi
-  browser-use --headed --profile "Profile 5" click "$PAID_PARENT_IDX"
+  browser-use --cdp-url "$NOTE_BU_CDP" click "$PAID_PARENT_IDX"
   sleep 3
 
   # 7P-2. 価格 input (Shadow DOM 内 id=price) の value を JS で上書き
@@ -73,7 +73,7 @@ if [ "$IS_PAID" = "true" ] && [ "$PRICE" -gt 0 ]; then
   #         Shadow DOM 内のため CSS で querySelector できないので
   #         deep tree walk で id=price input を探す
   ESCAPED_PRICE=$(printf '%s' "$PRICE" | sed 's/"/\\"/g')
-  browser-use --headed --profile "Profile 5" eval "
+  browser-use --cdp-url "$NOTE_BU_CDP" eval "
     function findPriceInput(root) {
       if (!root) return null;
       try {
@@ -103,7 +103,7 @@ if [ "$IS_PAID" = "true" ] && [ "$PRICE" -gt 0 ]; then
   sleep 2
 
   # 7P-3. 価格が反映されたか state で確認
-  browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+  browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
   if grep -qE "input type=text id=price[^/]*value=$PRICE" /tmp/note-state.txt; then
     echo "[Phase 7-Pricing] 価格 $PRICE 円を反映済"
   else
@@ -133,15 +133,15 @@ fi
 # 前提: 「公開に進む」済 → 公開設定画面 → 記事タイプ(無料/有料)・価格(有料時 7-Pricing)設定済
 export PATH="$HOME/.browser-use-env/bin:$PATH"
 # B-1. ライン設定画面へ（無料=試し読みエリアを設定 / 有料=有料エリア設定）
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 AREA_IDX=$(grep -B1 -E "(試し読みエリアを設定|有料エリア設定)" /tmp/note-state.txt | grep -oE '\[[0-9]+\]' | tail -1 | tr -d '[]')
-browser-use --headed --profile "Profile 5" click "$AREA_IDX"; sleep 3
+browser-use --cdp-url "$NOTE_BU_CDP" click "$AREA_IDX"; sleep 3
 
 # B-2. 最下部までスクロール（state はビューポート内ボタンのみ列挙するため）
-browser-use --headed --profile "Profile 5" eval "(function(){let n=0;document.querySelectorAll('*').forEach(el=>{if(el.scrollHeight>el.clientHeight+50){el.scrollTop=el.scrollHeight;n++;}});window.scrollTo(0,document.body.scrollHeight);return 'scrolled:'+n;})();"
+browser-use --cdp-url "$NOTE_BU_CDP" eval "(function(){let n=0;document.querySelectorAll('*').forEach(el=>{if(el.scrollHeight>el.clientHeight+50){el.scrollTop=el.scrollHeight;n++;}});window.scrollTo(0,document.body.scrollHeight);return 'scrolled:'+n;})();"
 sleep 2
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-line.txt
-browser-use --headed --profile "Profile 5" screenshot /tmp/note-line-<slug>.png
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-line.txt
+browser-use --cdp-url "$NOTE_BU_CDP" screenshot /tmp/note-line-<slug>.png
 
 if [ "$IS_PAID" = "true" ]; then
   # B-3paid. segmentsPaid[0] 先頭を錨に、その直前のラインボタンを click（要・該当段落へスクロール）
@@ -152,14 +152,14 @@ else
   # B-3free. 末尾（最後の「ラインをこの場所に変更」）= 全文無料
   LINE_IDX=$(grep -B1 "ラインをこの場所に変更" /tmp/note-line.txt | grep -oE '\[[0-9]+\]' | tail -1 | tr -d '[]')
 fi
-browser-use --headed --profile "Profile 5" click "$LINE_IDX"; sleep 2
+browser-use --cdp-url "$NOTE_BU_CDP" click "$LINE_IDX"; sleep 2
 # B-4. ★更新前に screenshot 検証（ラインが意図位置=末尾/境界にあり黒反転しているか）
-browser-use --headed --profile "Profile 5" screenshot /tmp/note-line-set-<slug>.png
+browser-use --cdp-url "$NOTE_BU_CDP" screenshot /tmp/note-line-set-<slug>.png
 # 検証OKなら更新（有料は特に、ラインが境界にあることを screenshot で確認してから）
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-upd.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-upd.txt
 UPD_IDX=$(grep -B1 -E "(更新する|投稿する)" /tmp/note-upd.txt | grep -oE '\[[0-9]+\]' | tail -1 | tr -d '[]')
-browser-use --headed --profile "Profile 5" click "$UPD_IDX"; sleep 5
-browser-use --headed --profile "Profile 5" screenshot /tmp/note-done-<slug>.png   # 「記事が公開されました」確認
+browser-use --cdp-url "$NOTE_BU_CDP" click "$UPD_IDX"; sleep 5
+browser-use --cdp-url "$NOTE_BU_CDP" screenshot /tmp/note-done-<slug>.png   # 「記事が公開されました」確認
 ```
 
 ### 運用ルール（2026-06-16 更新: 境界 DOM 確定済・robust 実装は editor-helpers.sh）
@@ -185,21 +185,21 @@ browser-use --headed --profile "Profile 5" screenshot /tmp/note-done-<slug>.png 
 ### 7-0. 公開に進む → 「今すぐ公開」
 
 ```bash
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 PUB_IDX=$(find_idx "公開に進む")
-browser-use --headed --profile "Profile 5" click $PUB_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" click $PUB_IDX
 sleep 3
 
 # ハッシュタグ入力（hashtags.txt 優先・無ければ tags.txt、head -99）
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 TAG_IDX=$(find_idx "ハッシュタグを追加する")
-browser-use --headed --profile "Profile 5" click $TAG_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" click $TAG_IDX
 # タグファイル | head -99 の各タグを入力（7-2 と同じ手順）
 
 # 日時設定をスキップして「今すぐ公開」をクリック
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 NOW_IDX=$(find_idx "今すぐ公開")
-browser-use --headed --profile "Profile 5" click $NOW_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" click $NOW_IDX
 sleep 3
 ```
 
@@ -210,18 +210,18 @@ sleep 3
 ### 7-1. 公開に進む
 
 ```bash
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 PUB_IDX=$(find_idx "公開に進む")
-browser-use --headed --profile "Profile 5" click $PUB_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" click $PUB_IDX
 sleep 3
 ```
 
 ### 7-2. ハッシュタグ入力
 
 ```bash
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 TAG_IDX=$(find_idx "ハッシュタグを追加する")
-browser-use --headed --profile "Profile 5" click $TAG_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" click $TAG_IDX
 ```
 
 タグファイルの各タグについて入力する。タグファイルは **`hashtags.txt` を優先し、無ければ `tags.txt`** を使う（各記事に 99 タグのプールを持つ）。
@@ -233,8 +233,8 @@ TAGFILE="<articleDir>/hashtags.txt"
 [ -f "$TAGFILE" ] || TAGFILE="<articleDir>/tags.txt"
 while IFS= read -r tag; do
   [ -z "$tag" ] && continue
-  browser-use --headed --profile "Profile 5" type "$tag"
-  browser-use --headed --profile "Profile 5" keys Enter
+  browser-use --cdp-url "$NOTE_BU_CDP" type "$tag"
+  browser-use --cdp-url "$NOTE_BU_CDP" keys Enter
   sleep 0.5
 done < <(head -99 "$TAGFILE")
 ```
@@ -242,47 +242,47 @@ done < <(head -99 "$TAGFILE")
 ### 7-3. 予約投稿の日時設定
 
 ```bash
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 SCHED_IDX=$(find_idx "日時の設定")
-browser-use --headed --profile "Profile 5" click $SCHED_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" click $SCHED_IDX
 sleep 2
 ```
 
 カレンダーで日付を選択:
 
 ```bash
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 # aria-label="Choose YYYY年M月D日..." の要素を検索
 DATE_IDX=$(find_idx "Choose <YYYY>年<M>月<D>日")
-browser-use --headed --profile "Profile 5" click $DATE_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" click $DATE_IDX
 sleep 1
 ```
 
 時刻リストから時間を選択:
 
 ```bash
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 TIME_IDX=$(find_idx "<HH:MM>")
-browser-use --headed --profile "Profile 5" click $TIME_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" click $TIME_IDX
 sleep 1
 ```
 
 ### 7-4. 予約投稿を実行
 
 ```bash
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 RESERVE_IDX=$(find_idx "予約投稿")
-browser-use --headed --profile "Profile 5" click $RESERVE_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" click $RESERVE_IDX
 sleep 3
 ```
 
 完了ダイアログが表示されたら「閉じる」をクリック:
 
 ```bash
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 CLOSE_IDX=$(find_idx "閉じる")
 if [ -n "$CLOSE_IDX" ]; then
-  browser-use --headed --profile "Profile 5" click $CLOSE_IDX
+  browser-use --cdp-url "$NOTE_BU_CDP" click $CLOSE_IDX
   sleep 1
 fi
 ```

@@ -73,13 +73,12 @@ node .claude/scripts/note/verify-cover-refresh.mjs --keys <key>
 ```
 
 **画像の保存だけで公開カバーに即時反映される**（2026-09-12 UI実測）。「更新する」を押す必要はない。
-実際のUIで観測した画像専用POSTを認証済みProfile 5で実行し、本文・タイトル・価格・有料境界・タグ・公開日時のhashを照合する。
-Windowsのカバー専用CLIは既存の`note-session.mjs`と`.local/playwright-note-profile`を使う。
-未ログインなら`node .claude/scripts/note/login-note-profile.mjs`で人がログインし、`current_user.urlname === stats47`を確認してから再実行する。
-PCごとにChromeのProfile番号が違うため、Windowsでは番号を投稿先の証拠にしない。
+実際のUIで観測した画像専用POSTを note の専用プロファイルで実行し、本文・タイトル・価格・有料境界・タグ・公開日時のhashを照合する。
+カバー専用CLIはどのOSでも`note-session.mjs`の`launchContext`で`.local/playwright-note-profile`を開き、保存済みセッションを取り込んで`current_user.urlname === stats47`を照合する（browser-use とオーナーの Chrome は使わない）。
+未ログインなら何も送らずに止まり、入り直しのコマンド`node packages/ops/src/measurement/refresh-session.mjs note`を出す。`human_required`と出たとき・ログイン自体が切れているときだけ`--wait-human`を付け、開いたブラウザでオーナーがログインする。
 `MEASUREMENT_BROWSER_SOURCE=note`指定時は計測基盤のサービス別一時セッションを使い、同じアカウント照合を通す。
-終了時は所有するPlaywright contextとChromeを閉じる。画像の正本と採用は引き続きprivate R2と共通台帳に置く。
-通常の本文編集・再公開は行わない。独自の一意sessionを使い、終了時はそのdaemon・Chrome・一時profileだけを片付ける。
+終了時は自分が開いたPlaywright contextだけを閉じる。画像の正本と採用は引き続きprivate R2と共通台帳に置く。
+通常の本文編集・再公開は行わない。`launch-note-cdp.mjs`を起動している間は専用プロファイルを二重に開けないので、先にそちらを Ctrl+C で閉じる。
 応答不明のPOSTは再送せず、journalと記事詳細・配信画像を調べてから復旧する。
 途中で止まったバッチは同じ`--keys`で再開する。公開済みの採用版を含めてjournalの識別子を計算し、完了した行は送信しない。
 選択範囲を変えて未確認の操作を隠すことはできない。journalの`scope`と元の選択範囲を照合する。
@@ -113,10 +112,11 @@ PCごとにChromeのProfile番号が違うため、Windowsでは番号を投稿�
 
 ## 投稿先アカウント（最重要）
 
-**このスキルの投稿先は `note.com/stats47` 固定。** 専用 Chrome プロファイル **Profile 5**（表示名 `stats47` / `stats47jp@gmail.com`）にこの note アカウントをログインさせて運用する。
+**このスキルの投稿先は `note.com/stats47` 固定。** note のログインは 1 つだけで、Playwright の専用プロファイル `.local/playwright-note-profile` と、同じプロファイルから書き出す保存済みセッション `.local/playwright-note-state.json` の組である（表示名 `stats47` / `stats47jp@gmail.com`）。
 
-- 全 browser-use コマンドは `--profile "Profile 5"` で実行する（他プロファイルを使わない）
-- Profile 5 は note 投稿専用。`stats47` 以外の note アカウントを後からログインさせない
+- ログインを保つのは `node packages/ops/src/measurement/refresh-session.mjs note`（Mac のキーチェーン。週次の取得 `npm run weekly:collect` の最初でも回る）。公開・更新のスクリプトとこのスキルからパスワードは入れない
+- 全 browser-use コマンドは `node .claude/scripts/note/launch-note-cdp.mjs` が開いた専用プロファイルへ `--cdp-url "$NOTE_BU_CDP"` でつなぐ。オーナーの Chrome のプロファイル（旧 Profile 5）や browser-use の一時プロファイルは使わない。`NOTE_BU_CDP` が無ければスクリプトは何も操作せずに止まる
+- 専用プロファイルは note 投稿専用。`stats47` 以外の note アカウントをログインさせない
 - **Phase 1 でアカウント照合ゲートを必ず通す**（下記 Phase 1 参照）。プロファイル分離だけでは「セッション切れ → 別アカウントで再ログイン」のドリフトを防げないため、実行時照合を保険として併用する
 - 過去事故: 2026-05-20 に Profile 1 から誤って `note.com/dobokunote` に 3 本公開した。この照合ゲートはその再発防止策
 
@@ -150,7 +150,7 @@ node .claude/scripts/note/generate-note-hashtags.mjs --slug <slug>
 1. browser-use CLI がインストール済み
 2. 記事ファイルが存在する: `docs/31_note記事原稿/<vertical>/<slug>/draft.md` または `docs/31_note記事原稿/<slug>/draft.md`
    （存在しない場合は先に `npm run note:article -- checkout <slug>` で R2 から取り出す）
-3. Chrome **Profile 5** で `note.com/stats47` にログイン済み
+3. note の専用プロファイルが `note.com/stats47` にログイン済み（`npm run note:session:check` で確かめる。切れていたら `node packages/ops/src/measurement/refresh-session.mjs note`）で、`node .claude/scripts/note/launch-note-cdp.mjs` を別の端末で起動してある
 4. **有料記事の場合**: frontmatter に `is_paid: true` と `price_jpy: <数値>` を必ず記載。本文には有料境界の目印として `ここから先は有料部分:` 行を入れる（Phase 0 が free/paid に分割するために必要）
 5. **ダウンロード商品の場合**: `product_archive` に `.local/geo-products/` 配下の50MB以下のZIP、`product_attachment_after` に有料本文内の見出しを指定する。`prepare-article.cjs` はパス・拡張子・容量・有料設定をfail-closedで検証する
 6. **予約投稿**: note プレミアム加入アカウントでのみ可能（通常アカウントでは「日時の設定」が押せない、2026-05-18 確認）
@@ -161,48 +161,34 @@ node .claude/scripts/note/generate-note-hashtags.mjs --slug <slug>
 export PATH="$HOME/.browser-use-env/bin:$HOME/.browser-use/bin:$HOME/.local/bin:$PATH"
 ```
 
-**全コマンド**: `browser-use --headed --profile "Profile 5" <command>`
+**ブラウザの起動**: 別の端末で `node .claude/scripts/note/launch-note-cdp.mjs` を起動する。保存済みセッションを取り込み、`stats47` のログインを確かめたあとに `NOTE_BU_CDP=http://127.0.0.1:<port>` を 1 行出す。未ログイン・別アカウントなら何も操作せずに終了し、入り直しのコマンドを出す。終わったら Ctrl+C で閉じる。
+
+**全コマンド**: `browser-use --cdp-url "$NOTE_BU_CDP" <command>`（`export NOTE_BU_CDP=http://127.0.0.1:<port>` を先に行う）
 
 - `--session` 指定しない（デフォルトセッション）
-- `$BU` 変数は使わない。毎回フルコマンドを書く
-- バッチ実行中はブラウザを閉じない（最後に1回だけ `close`）
-
-**Profile 5 を読めない環境（専用プロファイルを CDP で使う）**: `node .claude/scripts/note/launch-note-cdp.mjs` を別の端末で起動する。`stats47` のログインを確かめたあとに出る `NOTE_BU_CDP=http://127.0.0.1:<port>` を付けて `publish-new-note.sh` などを実行し、終わったら Ctrl+C で閉じる。専用プロファイル `.local/playwright-note-profile` を素の Chrome や手書きの起動スクリプトで開かない。このスクリプトは、ページのダイアログを browser-use が先に閉じたときに Playwright 側で起きる `Page.handleJavaScriptDialog: No dialog is showing` だけを無視し、ほかの例外では終了する（2026-11-05 に、この例外でブラウザごと終了した）。
+- `$BU` 変数は使わない。毎回フルコマンドを書く。`--profile` や `--headed` で別のブラウザを開かない
+- シェルから使うときの入口は `.claude/scripts/note/note-browser.sh`（`BU` / `NBU`・排他ロック・照合 `note_assert_account`・後始末）。`publish-new-note.sh` などはこれを通す。`NOTE_BU_CDP` が無い・つながらないときは起動のコマンドを出して止まる
+- バッチ実行中はブラウザを閉じない。`close` は接続を外すだけで、ブラウザは `launch-note-cdp.mjs` を Ctrl+C するまで開いている
+- 専用プロファイル `.local/playwright-note-profile` を素の Chrome や手書きの起動スクリプトで開かない。`launch-note-cdp.mjs` は、ページのダイアログを browser-use が先に閉じたときに Playwright 側で起きる `Page.handleJavaScriptDialog: No dialog is showing` だけを無視し、ほかの例外では終了する（2026-11-05 に、この例外でブラウザごと終了した）
+- 起動している間は、専用プロファイルを Playwright で直接開くスクリプト（`update-note-covers.mjs`・`note:metrics:fetch`・`note:session:check` など）を同時に動かせない
 
 ### ⚠️ 必須: 終了時クリーンアップ
 
-`browser-use ... close` は page を閉じるが **daemon プロセス本体を停止しない**。さらに `--profile "Profile 5"` で起動した場合は **ユーザーの実 Chrome 内にタブを開く**ため、daemon を kill してもエディタタブが残ってしまう（2026-04-25 検証で daemon 6 個 + note エディタタブ 5 個残存を確認）。
+`--cdp-url` でつないだ browser-use の `close` は接続を外すだけで、ブラウザを終了しない（browser-use 0.12.2 の `skill_cli/daemon.py` の `shutdown`）。片付けるのは自分の daemon だけにする。オーナーの Chrome のタブ・ほかの作業の browser-use・`launch-note-cdp.mjs` のブラウザには触れない。
 
-**スキル完了時 / エラーで中断時に必ず以下 3 段すべてを実行**:
+**スキル完了時 / エラーで中断時に必ず実行**:
 
 ```bash
-# 1. Chrome ページを閉じる（best effort）
-browser-use --headed --profile "Profile 5" close 2>/dev/null || true
+# 1. 接続を切る（best effort。ブラウザは開いたまま）
+browser-use --cdp-url "$NOTE_BU_CDP" close 2>/dev/null || true
 
-# 2. daemon と紐付く chromium インスタンスを完全停止
-pkill -TERM -f "browser_use.skill_cli.daemon" 2>/dev/null
+# 2. この口につないだ daemon だけを止める
+pkill -TERM -f "browser_use.skill_cli.daemon .*--cdp-url ${NOTE_BU_CDP}" 2>/dev/null
 sleep 2
-pkill -KILL -f "browser_use.skill_cli.daemon" 2>/dev/null
-pkill -KILL -f "user-data-dir=.*ms-playwright/mcp-chrome" 2>/dev/null
-# browser-use が起動する使い捨て Chrome (一時 user-data-dir)。これを取りこぼすとドックに
-# Chrome アイコンが大量に残る。ps 経由で確実に kill する (macOS の pkill -f は取りこぼすことがある)
-ps -Axo pid,command | grep "browser-use-user-data-dir" | grep -v grep \
-  | awk '{print $1}' | xargs -n1 kill -9 2>/dev/null
-rm -rf "${TMPDIR:-/tmp}"browser-use-user-data-dir-* 2>/dev/null
-
-# 3. ユーザーの実 Chrome から残存 note エディタタブを閉じる（macOS 限定）
-osascript -e 'tell application "Google Chrome"
-  repeat with w in windows
-    repeat with t in tabs of w
-      if URL of t contains "editor.note.com" or URL of t contains "note.com/notes/" then
-        close t
-      end if
-    end repeat
-  end repeat
-end tell' 2>/dev/null || true
+pkill -KILL -f "browser_use.skill_cli.daemon .*--cdp-url ${NOTE_BU_CDP}" 2>/dev/null
 ```
 
-エラー / 中断時の自動クリーンアップ確実化のため、Node.js orchestrator では `process.on('exit')` / `process.on('SIGINT')` 等で上記 3 段を必ず叩くこと。bash スクリプトでは `trap` で同じ。
+`note-browser.sh` を通すシェルスクリプト（`note_session_begin`）は終了時にこれを自動で行う。すべての公開が終わったら、`launch-note-cdp.mjs` の端末で Ctrl+C を押してブラウザを閉じる。
 
 ## 実行フロー概要
 
@@ -218,7 +204,7 @@ end tell' 2>/dev/null || true
   Phase 6: 下書き保存
   Phase 7: 公開設定（有料価格→有料境界→タグ→予約/即時。有料は境界screenshot目視後に確定）
   Phase 8: 確認スクリーンショット
-→ 全記事完了後にブラウザを閉じる + 必須クリーンアップ（pkill daemon）
+→ 全記事完了後に必須クリーンアップ（接続を切る + 自分の daemon を止める）→ launch-note-cdp.mjs を Ctrl+C
 ```
 
 ### Phase 1: ブラウザ起動 & アカウント照合ゲート（投稿前に必ず実行）
@@ -228,8 +214,8 @@ end tell' 2>/dev/null || true
 
 ```bash
 # note のアカウント設定ページを開く（ログイン中アカウントのハンドルが分かるページ）
-browser-use --headed --profile "Profile 5" open "https://note.com/settings/account"
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-acct.txt
+browser-use --cdp-url "$NOTE_BU_CDP" open "https://note.com/settings/account"
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-acct.txt
 ```
 
 `state` の出力（または画面）から、ログイン中アカウントの URL ハンドル（`note.com/<handle>`）
@@ -237,7 +223,8 @@ browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-acct.txt
 
 - 一致 → Phase 2 以降に進む
 - **不一致 or 未ログイン → 即座に中断**。1 記事も投稿しない。ユーザーに
-  「Profile 5 が note.com/stats47 にログインしていません。投稿を中止しました」と報告して終了
+  「note の専用プロファイルが note.com/stats47 にログインしていません。投稿を中止しました」と報告し、入り直しのコマンド
+  `node packages/ops/src/measurement/refresh-session.mjs note`（`human_required` と出たとき・ログイン自体が切れているときだけ `--wait-human`）を添えて終了。パスワードを入れて続行しない
 - これはモデルの裁量判断ではなく**決定的な文字列照合**。曖昧なら必ず中断側に倒す
 
 > アカウント設定ページの DOM 構造が変わっていてハンドルが読めない場合も、

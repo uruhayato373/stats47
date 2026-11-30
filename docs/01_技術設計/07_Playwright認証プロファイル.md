@@ -2,7 +2,7 @@
 title: Playwright認証プロファイル
 type: technical-design
 status: adopted
-updated: 2026-11-14
+updated: 2026-11-30
 ---
 
 # Playwright認証プロファイル
@@ -143,7 +143,7 @@ MCP が有用なのは**セレクタ確定の探索工程**である。実機を
 | `playwright-moshimo-profile/`                         | もしもアフィリエイト | `.claude/scripts/ads/`                                                  | `config/affiliate-asp.json` の site ID を照合   |
 | `playwright-afb-profile/`                             | afb                  | `.claude/scripts/ads/`                                                  | login から完了まで同一 headed process                   |
 | `playwright-kdp-profile/`                             | Amazon KDP           | `.claude/scripts/kdp/`                                                  | `config/kdp-account.json` の account を照合     |
-| `playwright-note-profile/`                            | note                 | `.claude/scripts/note/`                                                 | `config/note-account.json` の account を照合    |
+| `playwright-note-profile/` + `playwright-note-state.json` | note                 | `.claude/scripts/note/`、`packages/ops/src/note/`                       | note のログインはこの 1 組だけ。`config/note-account.json` の account を照合 (下の「note」) |
 | `playwright-google-admin-profile/`                    | Google Admin         | `.claude/scripts/google-admin/`                                         | GSC link / GA4 Library のAPI非提供操作だけに使う         |
 
 archive skill だけが参照する profile は Active 一覧へ含めない。復活させる場合は script、profile、account assertion、cleanup を再監査してから追加する。
@@ -164,6 +164,23 @@ archive skill だけが参照する profile は Active 一覧へ含めない。�
 ### KDP
 
 専用 config の account assertion が一致しない場合は停止する。KDP の税務情報、銀行口座、2FA は自動入力しない。
+
+### note
+
+note のログインは 1 つだけで、専用プロファイル `.local/playwright-note-profile` と、同じプロファイルから書き出す保存済みセッション `.local/playwright-note-state.json` の組である。オーナーの Chrome のプロファイル (2026-11-30 まで browser-use が使っていた Profile 5)、browser-use の一時プロファイル、手で取り出した cookie は使わない。
+
+| 役割 | 入口 | 決まり |
+|---|---|---|
+| ログインを保つ | `node packages/ops/src/measurement/refresh-session.mjs note` | 専用プロファイルを開き、売上ページのパスワードの再確認だけをキーチェーンで通して、state を書き出す。ログイン自体が切れていたら `human_required` で止まるので、`--wait-human` を付けて開いたブラウザでオーナーがログインする |
+| Playwright で開く | `packages/ops/src/note/lib/note-session.mjs` の `launchContext` | 起動時に保存済みセッションから note.com の Cookie だけを読み、プロファイルに無い・期限切れ・保存済みのほうが期限が遅いものだけを足す (プロファイルの新しいログインを古い保存で上書きしない)。操作の前に `assertAccount` で `stats47` を照合する |
+| browser-use で操作する | `node .claude/scripts/note/launch-note-cdp.mjs` と `.claude/scripts/note/note-browser.sh` | 起動スクリプトが `launchContext` で専用プロファイルを開き、`NOTE_BU_CDP=http://127.0.0.1:<port>` を出す。公開・更新のシェルと `update-published-hashtags.mjs` はこの口にだけつなぎ、`NOTE_BU_CDP` が無い・つながらないときは起動のコマンドを出して止まる |
+| 無人の計測 | `packages/ops/src/measurement/browser-session.mjs` の `measurementContext('note')` | 週次の取得 (`collect.mjs`) が、state の写しで使い捨てのブラウザを開く |
+
+- **切れていたとき**: どの入口も何も操作せずに止まり、入り直しのコマンド `node packages/ops/src/measurement/refresh-session.mjs note` を出す。公開・更新・取得のスクリプトの中からパスワードは入れない (キーチェーンを読むのは `refresh-session.mjs` だけ)。
+- **同時に開けない**: 専用プロファイルを開けるのは 1 プロセスだけである。`launch-note-cdp.mjs` を起動している間は、`launchContext` を使うスクリプト (`update-note-covers.mjs`・`note:metrics:fetch`・`note:session:check`・`refresh-session.mjs note` など) を動かせない。先に Ctrl+C で閉じる。
+- **後始末**: `--cdp-url` でつないだ browser-use の `close` は接続を外すだけで、ブラウザを終了しない (browser-use 0.12.2 の `skill_cli/daemon.py` の `shutdown`)。`note-browser.sh` の後始末は接続を切って自分の daemon を止めるだけで、起動側のブラウザ・オーナーの Chrome のタブ・ほかの作業の browser-use には触れない。まとめて処理する間は同じブラウザを使い回し、最後に `launch-note-cdp.mjs` を Ctrl+C する。
+- **素の Chrome で開かない**: 専用プロファイルは Playwright が鍵を差し替えて保存している。`launchContext` 以外で開かない (`note-session.test.mjs` が、note のスクリプトにほかの開き方が無いことを検査する)。
+- **口座の記録を作り直すとき**だけ `npm run note:login` (`login-note-profile.mjs`) を使う。ふだんの入り直しは `refresh-session.mjs note`。
 
 ### Google Admin
 

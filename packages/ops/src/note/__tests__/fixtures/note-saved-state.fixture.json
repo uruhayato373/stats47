@@ -1,0 +1,15 @@
+{
+  "_comment": "テスト用の作り物。値は実在しない。期限 4102444800 = 2100-01-01、2000000000 = 2033-05-18、946684800 = 2000-01-01 (期限切れ)。",
+  "cookies": [
+    { "name": "_note_session_v5", "value": "fixture-saved-session", "domain": ".note.com", "path": "/", "expires": 4102444800, "httpOnly": true, "secure": true, "sameSite": "Lax" },
+    { "name": "fixture_renewed", "value": "fixture-saved-renewed", "domain": ".note.com", "path": "/", "expires": 4102444800, "httpOnly": false, "secure": true, "sameSite": "Lax" },
+    { "name": "fixture_older", "value": "fixture-saved-older", "domain": "note.com", "path": "/", "expires": 2000000000, "httpOnly": false, "secure": true, "sameSite": "Lax" },
+    { "name": "fixture_expired", "value": "fixture-saved-expired", "domain": ".note.com", "path": "/", "expires": 946684800, "httpOnly": false, "secure": true, "sameSite": "Lax" },
+    { "name": "fixture_session_only", "value": "fixture-saved-session-only", "domain": "editor.note.com", "path": "/", "expires": -1, "httpOnly": false, "secure": true, "sameSite": "Lax" },
+    { "name": "fixture_other_site", "value": "fixture-not-note", "domain": ".google.com", "path": "/", "expires": 4102444800, "httpOnly": false, "secure": true, "sameSite": "Lax" }
+  ],
+  "origins": [
+    { "origin": "https://note.com", "localStorage": [{ "name": "fixture", "value": "1" }] },
+    { "origin": "https://accounts.google.com", "localStorage": [{ "name": "fixture", "value": "2" }] }
+  ]
+}

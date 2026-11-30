@@ -144,8 +144,9 @@ done
 node packages/ops/src/media/svg-to-png.cjs docs/31_note記事原稿/$S/images
 node .claude/scripts/note/build-kakei-note-draft.mjs --slug $S                    # draft.md (frontmatter 保持)
 node .claude/scripts/note/audit-kakei-note-content.mjs $S                          # 9 チェック。exit 0 のみ公開可
-bash .claude/scripts/note/publish-kakei-update.sh $S                              # 公開済み記事の本文+画像差し替え (ローカル Chrome)
-# 複数本まとめて更新する場合: publish-kakei-update-batch.sh <slug1> <slug2> ... (Profile 5 を使い回し、1本失敗しても継続)
+# 先に別の端末で node .claude/scripts/note/launch-note-cdp.mjs を起動し、出てきた NOTE_BU_CDP=... を export する
+bash .claude/scripts/note/publish-kakei-update.sh $S                              # 公開済み記事の本文+画像差し替え (note の専用プロファイル)
+# 複数本まとめて更新する場合: publish-kakei-update-batch.sh <slug1> <slug2> ... (同じブラウザを使い回し、1本失敗しても継続)
 node .claude/scripts/note/audit-note-figure-split.mjs $S                          # 図の分断 0 を実測
 node .claude/scripts/note/audit-kakei-note-content.mjs $S --live                   # figure 5 / リンク 200 / OGP 200
 node packages/ops/src/note/build-kakei-related-picks.mjs --write                    # 次に読む (同費目・同向きで倍率が近い県)
@@ -153,7 +154,7 @@ node .claude/scripts/note/update-published-navigation.mjs --slug $S --commit    
 npm run note:article -- save $S                                                  # 作業コピーを R2 へ保存 (台帳の manifest を更新し作業コピーを消す)
 ```
 
-- `--all` は build-kakei-note-{evidence-data,draft}.mjs と generate-charts.js が対応。公開は 1 本ずつ (Profile 5 排他ロック)。
+- `--all` は build-kakei-note-{evidence-data,draft}.mjs と generate-charts.js が対応。公開は 1 本ずつ (note のブラウザの排他ロック)。
 - 監査の不変条件と定型文は `.claude/scripts/note/lib/kakei-note-{body,audit}.mjs`。テストは `__tests__/kakei-note-*.test.mjs`。
 - 根拠 3 枚の PNG は SVG から再生成できる (asset policy)。checkout 後に PNG が無ければ svg-to-png で作り直す。
 - 根拠ランキング2枚の note 用 canonical は `data/*-prefecture-rankings-ig.svg` (1080x1350)。横長の通常版はブログ用で、note の `images/` へはコピーしない。

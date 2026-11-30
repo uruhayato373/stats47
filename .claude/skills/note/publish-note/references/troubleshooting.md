@@ -8,7 +8,7 @@
 
 ```bash
 # state を1回取得して /tmp/note-state.txt に保存
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 
 # テキストでインデックスを検索する関数
 find_idx() {
@@ -25,12 +25,12 @@ find_idx_retry() {
   local IDX=$(find_idx "$TARGET")
   if [ -z "$IDX" ]; then
     sleep 3
-    browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+    browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
     IDX=$(find_idx "$TARGET")
   fi
   if [ -z "$IDX" ]; then
     sleep 3
-    browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+    browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
     IDX=$(find_idx "$TARGET")
   fi
   echo "$IDX"
@@ -94,16 +94,16 @@ find_idx_retry() {
 ## エラーハンドリング
 
 - **要素が見つからない場合**: `find_idx_retry` で最大2回リトライ（sleep 3 + state 再取得）。それでも見つからない場合はそのステップをスキップして続行
-- **ログインしていない場合**: 停止してユーザーに手動ログインを案内
+- **ログインしていない場合**: 何も操作せずに停止し、`node packages/ops/src/measurement/refresh-session.mjs note` を案内する（`human_required` と出たとき・ログイン自体が切れているときだけ `--wait-human` を付け、開いたブラウザでオーナーがログインする）。公開スクリプトからパスワードは入れない
 - **画像アップロード失敗**: テキストのみで下書き保存し、画像挿入はスキップ
-- **セッション切れ**: `browser-use close` → `browser-use --headed --profile "Profile 5" open` で再起動
+- **セッション切れ**: `node packages/ops/src/measurement/refresh-session.mjs note` で入り直し、`node .claude/scripts/note/launch-note-cdp.mjs` を起動し直してから再実行する（browser-use の `close` と再接続では直らない）
 - **DOM が Empty**: `sleep 3` → state 再取得
 
 ## 注意
 
-- **認証情報は扱わない**: Chrome Profile 5 のセッションに依存（note.com ログイン済み）
+- **認証情報は扱わない**: note の専用プロファイル `.local/playwright-note-profile` と保存済みセッションに依存する（ログインを保つのは `refresh-session.mjs note`）。オーナーの Chrome のプロファイルは使わない
 - **要素インデックスは毎回変わる**: state で都度確認。ハードコードしない
 - **一時ファイルは `/tmp/` に作成**: `note-data-<slug>.json`, `note-state.txt`, スクリーンショット等
-- **$BU 変数を使わない**: 毎回 `browser-use --headed --profile "Profile 5"` をフルで書く
+- **$BU 変数を使わない**: 毎回 `browser-use --cdp-url "$NOTE_BU_CDP"` をフルで書く（`NOTE_BU_CDP` が空なら実行しない。`--profile` や `--headed` で別のブラウザを開かない）
 - **`--session` は指定しない**: デフォルトセッション使用
 - **B/C/D シリーズ**: 画像配置が異なる場合あり。draft.md の `![...](...)` 行を参照して挿入先を判断

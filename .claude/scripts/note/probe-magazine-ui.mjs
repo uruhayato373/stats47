@@ -1,19 +1,18 @@
 /**
  * note.com マガジン管理 UI の read-only probe (note-operator 実装前の DOM 調査)
  *
- * 永続プロファイルを再利用して stats47 として複数の候補 URL を巡回し、ページ構造
+ * note の専用プロファイル (note-session.mjs) で stats47 として複数の候補 URL を巡回し、ページ構造
  * (title / 最終 URL / 主要ボタン・リンク・フォーム) を .local/note-operator-debug/ に dump する。
  * ★read-only: クリック・作成・送信は一切しない。
  *
  * 実行: node .claude/scripts/note/probe-magazine-ui.mjs
  */
-import { chromium } from "playwright";
+import { launchVerifiedContext } from '../../../packages/ops/src/note/lib/note-session.mjs';
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..");
-const PROFILE = join(ROOT, ".local/playwright-note-profile");
 const OUT = join(ROOT, ".local/note-operator-debug");
 mkdirSync(OUT, { recursive: true });
 
@@ -24,16 +23,8 @@ const CANDIDATES = [
   ["creator-membership", "https://note.com/sitesettings/membership_summary"],
 ];
 
-async function launch() {
-  const opts = { headless: true, viewport: { width: 1366, height: 1000 } };
-  try {
-    return await chromium.launchPersistentContext(PROFILE, { ...opts, channel: "chrome" });
-  } catch {
-    return await chromium.launchPersistentContext(PROFILE, opts);
-  }
-}
-
-const ctx = await launch();
+// 専用プロファイル + 保存済みセッション (note-session.mjs)。未ログイン・別アカウントなら入り直しのコマンドを出して止まる
+const ctx = await launchVerifiedContext();
 const page = ctx.pages()[0] ?? (await ctx.newPage());
 const report = [];
 

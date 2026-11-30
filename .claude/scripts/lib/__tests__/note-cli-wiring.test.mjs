@@ -49,12 +49,12 @@ test('無料説明文の同名言及を無視し、折り返し段落のDOM先�
   assert.doesNotMatch(shell, /keys Home|index\(\$0,h\)|startsWith/);
 });
 
-test('Windows uses the dedicated authenticated browser and closes it without a POSIX daemon lookup', () => {
+test('every OS uses the dedicated authenticated browser and closes it without a POSIX daemon lookup', () => {
   const source = fs.readFileSync(new URL('../../note/update-note-covers.mjs', import.meta.url), 'utf8');
-  assert.match(source, /process\.platform === 'win32' \|\| unattended\(\)/);
+  assert.match(source, /unattended\(\) \? await measurementContext\('note'\) : await launchContext\(\)/);
+  assert.doesNotMatch(source, /process\.platform|NOTE_COVER_BROWSER|processes\(\)/);
   assert.match(source, /await assertAccount\(playwrightContext\)/);
   const cleanup = source.slice(source.indexOf('async function cleanup()'));
-  assert.ok(cleanup.indexOf('await playwrightContext?.close()') < cleanup.indexOf('const before = processes()'));
-  assert.match(cleanup, /pruneProfileCaches\(\);\s*return;/);
+  assert.match(cleanup, /await playwrightContext\?\.close\(\);\s*if \(playwrightContext && !unattended\(\)\) pruneProfileCaches\(\);/);
   assert.match(source, /const prior = findCoverOperation\(previousJournals, a\)/);
 });

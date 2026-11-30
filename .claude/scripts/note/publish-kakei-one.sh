@@ -7,43 +7,11 @@ SLUG="$1"; VERT="${2:-stats47-note}"; EXIST_KEY="${3:-}"
 ADIR="$ROOT/docs/31_note記事原稿/$SLUG"
 source "$ROOT/.claude/scripts/note/note-publish-lib.sh"
 
-LOCK_DIR="${TMPDIR:-/tmp}/stats47-note-profile5.lock"
-if [ "${NOTE_PROFILE_LOCK_HELD:-0}" != "1" ]; then
-if ! mkdir "$LOCK_DIR" 2>/dev/null; then
-  holder=""
-  [ -f "$LOCK_DIR/pid" ] && holder=$(sed -n '1p' "$LOCK_DIR/pid")
-  if [[ "$holder" =~ ^[0-9]+$ ]] && kill -0 "$holder" 2>/dev/null; then
-    echo "FAIL Profile 5 is already in use (pid=$holder)"
-    exit 75
-  fi
-  rm -rf -- "$LOCK_DIR"
-  mkdir "$LOCK_DIR" || { echo "FAIL cannot acquire Profile 5 lock"; exit 75; }
-fi
-printf '%s\n' "$$" > "$LOCK_DIR/pid"
-fi
-cleanup(){
-  trap - EXIT INT TERM
-  NBU close >/dev/null 2>&1 || true
-  pkill -TERM -f "browser_use.skill_cli.daemon" 2>/dev/null || true
-  sleep 1
-  pkill -KILL -f "browser_use.skill_cli.daemon" 2>/dev/null || true
-  pkill -KILL -f "user-data-dir=.*ms-playwright/mcp-chrome" 2>/dev/null || true
-  ps -Axo pid,command | grep "browser-use-user-data-dir" | grep -v grep \
-    | awk '{print $1}' | xargs -n1 kill -9 2>/dev/null || true
-  find "${TMPDIR:-/tmp}" -maxdepth 1 -type d -name 'browser-use-user-data-dir-*' \
-    -exec rm -rf -- {} + 2>/dev/null || true
-  osascript -e 'tell application "Google Chrome"
-    repeat with w in windows
-      repeat with t in tabs of w
-        if URL of t contains "editor.note.com" then close t
-      end repeat
-    end repeat
-  end tell' 2>/dev/null || true
-  rm -rf -- "$LOCK_DIR"
-}
-[ "${NOTE_PROFILE_LOCK_HELD:-0}" = "1" ] || trap cleanup EXIT INT TERM
+# 口の確認・排他ロック・終了時の後始末 (note-browser.sh。ブラウザは launch-note-cdp.mjs の専用プロファイル)
+note_session_begin
 
 grep -q '^note_url:' "$ADIR/draft.md" && { echo "SKIP $SLUG (already published)"; exit 0; }
+note_assert_account || exit 1
 
 TITLE=$(python3 -c "
 import re,sys
