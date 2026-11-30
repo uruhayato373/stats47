@@ -2,7 +2,7 @@ import { chordDirected, ribbon } from 'd3-chord';
 import { arc } from 'd3-shape';
 import { REGIONS } from '../../../packages/area/src/constants/regions';
 import { prefectureShortName } from '../../../packages/area/src/utils/prefecture-short-name';
-import { LIGHT_THEME, type ChartTheme } from '../../remotion/src/features/data-cards/chart-theme';
+import { LIGHT_THEME, TEMPLATE_MIN_FONT_SIZE, type ChartTheme } from '../../remotion/src/features/data-cards/chart-theme';
 import { escapeXml, sampleFrame } from './template-sample-frame';
 import { to2DigitPrefCode, to5DigitPrefCode, PREFECTURE_COUNT } from '@stats47/area';
 
@@ -22,10 +22,11 @@ export interface MigrationPair { fromPrefCode: string; toPrefCode: string; inflo
 const CENTER = { x: 540, y: 770 } as const;
 const RADIUS = { inner: 352, outer: 380, label: 402 } as const;
 const REGION_LABEL_SIZE = 34;
-const PREF_LABEL_SIZE = 23;
+const PREF_LABEL_SIZE = TEMPLATE_MIN_FONT_SIZE;
 // Below this many nodes every label fits along the ring; above it labels turn outward and spread apart.
 const RADIAL_FROM = 10;
-const MIN_LABEL_GAP = (3.4 * Math.PI) / 180;
+// Labels one line apart along the label radius: 31px / 402px, so 30px text does not touch its neighbour.
+const MIN_LABEL_GAP = (4.5 * Math.PI) / 180;
 const SPREAD_PASSES = 60;
 
 const prefIndex = (code: string) => Number(to2DigitPrefCode(code)) - 1;
