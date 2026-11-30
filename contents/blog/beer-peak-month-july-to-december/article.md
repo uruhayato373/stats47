@@ -14,7 +14,7 @@ tags:
   - 消費支出
 publishedAt: 2026-09-06
 updatedAt: 2026-11-30
-published: false
+published: true
 ogImage: /blog/beer-peak-month-july-to-december/og.png
 ---
 

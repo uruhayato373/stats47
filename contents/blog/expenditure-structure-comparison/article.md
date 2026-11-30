@@ -12,7 +12,7 @@ tags:
 category: administrativefinancial
 publishedAt: 2026-03-09
 updatedAt: 2026-11-30
-published: false
+published: true
 ---
 
 「行政のお金の使い方」には、地域の歴史と地理が刻まれています。

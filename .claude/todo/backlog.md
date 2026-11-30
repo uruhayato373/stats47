@@ -439,6 +439,8 @@ updated: 2026-11-01
 - **移した残り (2026-11-24・旧 BLOG-ENGEL-VALUE-MISMATCH-01)**: エンゲル係数の系の記事 (用途分類) と食料の構成比 (品目分類) で、同じ年の値が 3 通りある。どの記事がどちらの分類を使うかを並べ、本文に分類を書く。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: 公開・R2 正本の上書き。理由: 3 本とも gate blocker 0・critic PASS
 - **②③ (2026-11-30・9a758a942・審査 PASS・公開待ち)**: household-spending-before-after-inflation のコーヒー豆の「約2倍」を、全日本コーヒー協会の表 (財務省の貿易統計) の生豆の輸入単価 2020 年 289 円/kg → 2024 年 677 円/kg (約 2.3 倍・円建て) へ置き換えた https://coffee.ajca.or.jp/pdf/data-gc-yunyuryou-tanka2024.pdf 。ビールの値 (2019=10,720・2024=12,934) は年次表 0004023605 と一致し、ずれていたのは beer-peak-month-july-to-december 側の月次表の合計 (1〜2 円の丸め)。注記を足した。残り: beer-peak の年間値を年次表へ直すか決める。household のアイス・焼肉・中華そば外食の原因の説明 3 件に出典が無い (critic の SHOULD)
+- **追補 (2026-11-30)**: household-spending-before-after-inflation には対象外の出典の無い数値 (実質賃金・15.3 万円の負担の試算・2 万品目の値上げ) が残る
+- **2026-11-30 公開**: 8 本 (家計・ビール・エンゲル・実質可処分所得・光熱費・費目構成・市区町村の人口) の修正を審査 PASS で公開した。**審査の MAJOR で残した直し**: expenditure の「ある費目の割合が高い県では他が下がる」は言い過ぎ (大阪は民生・商工・衛生の 3 つが上位)。beer-vs の「発泡性酒類が 155,000 円」はその他の発泡性酒類の 100,000 円が抜ける。heating の「二重の不利」は指す先が無い。engel は食文化が原因という断定が別の箇所に残る。直した範囲の外の古い誤り: real-disposable の物価地域差指数を県庁所在市の値としている (指標定義シートも同じ誤り)、household の比率の変化を 1 世帯 15.9 万円に換算、engel の群馬を低い・近畿は一様に高いとする (奈良は平均未満)
 
 ### [MUNI-THEME-INDEX-STAGING-01] 市区町村×テーマのページを、人口の多い市から段階的に検索に出す
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-11-09] [領域:サイト]
@@ -543,6 +545,7 @@ updated: 2026-11-01
 - **残り (追補・2026-11-14)**: `.claude/scripts/note/note-publish-lib.sh` の 8 行目の `NBU()` は Profile 5 を固定で開き `NOTE_BU_CDP` を読まないので、`publish-kakei-one.sh` が使う `np_install_publish_guard` と `np_update_published_hashtags` は、CDP で起動した専用プロファイルではなく Profile 5 を操作する。
 - **完了条件**: 2 本の下書きが note の下書き一覧に無く、launch-note-cdp.mjs 経由の公開が 1 回、ブラウザの終了なしで終わり、その公開の報告に `PUBLISH_RECORD: pushed <sha>` の行がある。
 - **進捗 (2026-11-24・2ee65602e)**: NBU() が NOTE_BU_CDP を読むようにした (偽の browser-use で両方の分岐を確認)。残りは専用プロファイルでの公開 1 回と下書き 2 本の削除で、どちらもオーナーと note へのログインが要る。
+- **2026-11-30 (オーナー指示)**: note のログインを専用プロファイルと refresh-session の保存済み state (キーチェーン) に一本化する。`launchContext` が `.local/playwright-note-state.json` を読み込み、Profile 5 に依存する公開・更新・カバー・指標の経路をなくす。実装は branch `wave2/note-auth` の担当が作業中
 
 ### [ISSUE-LEDGER-TOP10-01] 問いの台帳から、最初に記事にする10本を選ぶ
 タグ: [コンテンツ品質] [種類:意思決定] [実行:対話] [検証:npm run issues:check] [起票:2026-11-05] [領域:商品]
@@ -1422,6 +1425,7 @@ updated: 2026-11-01
 - **進捗 (2026-11-24・7452cdacf)**: 5 の判断 (題の「N位」の検査を引用符なしにも掛ける) を quality-gate.mjs とテストに入れた。記事台帳 898 本で新たに止まる題は公開中の 3 本だけ。残りは 3 本の題の書き直しと再公開 (承認待ち) と、4 の 2 段表示の見た目の確認。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: 公開・R2 正本。理由: 11-24 オーナー決定「(a)」
 - **2026-11-30 (題の書き直しの途中で発見)**: swimming-pool-public-vs-total-general-project-investment は本文が事実と違う。一般事業総投資額の 1 位は東京都 (1,938,965,474 千円) で北海道は 2 位 (1,634,346,338 千円)。題と本文 2 か所 (「両方の指標で1位に立つのは北海道」「水泳プール数でも投資額でも全国1位」) を事実に直して再審査中 (ブランチ fix/blog-titles-rank-suffix・未 push)。軽微: seoTitle の年が 2021 年だけで、図に 2022 年が混じる (quality-gate の warning)。cereals-group と campsite の 2 本は題を直して審査 PASS (2b902b94e)
+- **追補 (2026-11-30)**: 公開中の cc-estat-13-agri-sankey のスマホ用の図は値が 1 つも出ていない
 
 ### [BLOG-MOBILE-READABILITY-01] 長い分析記事をスマホで読める長さと形にし、目次・広告の間隔を記事の長さに合わせる
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-11-18] [領域:サイト]
@@ -1519,6 +1523,7 @@ updated: 2026-11-01
 - **2026-11-30 (data-refresh run 46352118805)**: 段「Regenerate official national series」が `nurse-salary: officialでは扱えないsource.kind: estat` で exit 1 になり、後に続く「Regenerate scoped ranking snapshots」が走らなかった (値の push は済んでいた)。(2026-11-30 に訂正) 止まるのは「R2 に公式の全国系列があるのに、今の設定では公式の作り方で作れない指標」で、古い系列を黙って残さないための意図的な止め。コードは変えない。nurse-salary は recipe を sampleCount に替えたので公式の作り方に当たらなくなった。系列を消すか作り方を替えるかを決める。今回は sync-snapshots の ranking-values を 2 指標で起動して補った (run 46352382555)
 - **追補 (2026-11-30)**: `check-agent-skill-consistency.cjs` が `audit-national-average-wording.mjs` と `audit-data-source-mismatch.mjs` を孤立と警告する
 - **追補 (2026-11-30)**: `npm run check-datasets -- --refs` が `data/sns/buzz-map/specs` の市区町村コード 01695〜01700 の参照切れを警告する
+- **追補 (2026-11-30)**: ① `deploy-workers.yml` の ingest-changed-metrics は external の指標を除かず `data-refresh.yml` へ渡すので、external の定義だけの反映で全件 skip の失敗になる (コードの読み取り。未実行) ② `data/metrics/` の 14 本の `provenance.restore` が実在しない `.claude/scripts/open-data/ingest-metric.mjs` を指す (実体は `packages/ops/src/open-data/ingest-metric.mjs`)
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
@@ -2415,6 +2420,7 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **停止条件**: 「準備中」の章が入った版を入稿しない。校訂を当たる形に機械的に書き換えない (レビュー済みの判断が消える)。
 - **完了条件**: 4 冊とも章の欠けなしで生成でき、`verify-epub` の warn が前の版より増えず、改ページの取り残しが 0。
 - **進捗 (2026-11-25・dc2b95216)**: ① manufacturing の注意の重複と「効率」は 2026-11-03 に足した校訂 2 件が今の本文に当たっている。注意書きに残っていた「地域の効率」を校訂 1 件で直した (manufacturing の校訂 28 件が当たることを実測)。「当たらなかった 2 件」がこの 2 件を指すかは確かめられていない。残り: ②・③。
+- **追補 (2026-11-30)**: 本の文の校訂が hospital-bed-utilization-map (18 件中 18) と manufacturing-aichi-dominance (28 件中 4) で当たらない。図の校訂 7 件 (製造業 6 件は本が年度・指標が暦年、地震の散布図 1 件) も当たらず、該当の本が生成できない
 
 ### [KINDLE-QUALITY-LOOP-01] 既刊 Kindle の中身を、機械の検査 → 図のスクショ評価 → NotebookLM の通読の 3 段で安く直し続ける仕組みを作る
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-11-03] [領域:商品]

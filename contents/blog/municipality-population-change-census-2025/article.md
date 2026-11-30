@@ -14,7 +14,7 @@ tags:
   - 東京都
 publishedAt: 2026-10-23
 updatedAt: 2026-11-30
-published: false
+published: true
 ogImage: /blog/municipality-population-change-census-2025/og.png
 ---
 

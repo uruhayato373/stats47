@@ -14,7 +14,7 @@ tags:
   - 地域差
 publishedAt: 2026-07-10
 updatedAt: 2026-11-30
-published: false
+published: true
 ogImage: /blog/beer-vs-happoshu-shift/og.png
 ---
 
