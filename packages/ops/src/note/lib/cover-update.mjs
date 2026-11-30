@@ -26,6 +26,9 @@ export function assertPublicCoverPixels(actual, expected) {
  * note's palette quantisation spreads a small error over the whole image; a sibling article of the same template
  * differs only in a few small text areas, which a whole-image mean hides (2026-11-04: b-ref-prc-a48/a50 passed).
  * Reject when any block's own mean error is far above anything quantisation produces.
+ * Measured on the real pairs (2026-11-30): the worst block of a correct delivery was 21.3 across 439 current covers
+ * (26.2 among the 6 that already fail the whole-image gate) and 12.0 across the 86 reference-style covers;
+ * the two sibling mix-ups that pass the whole-image gate scored 116.6 and 118.0.
  */
 const BLOCK = 32, BLOCK_MAE_LIMIT = 30;
 export function assertNoLocalizedChange(actual, expected, width, height, channels = 3) {
@@ -53,7 +56,24 @@ export async function comparePublicCover(publicBytes, approvedBytes) {
   }
 }
 
-/** The public copy is an archive of the adopted revision only when the pixels agree or an exact key was reviewed by eye. */
+/** A visual review covers one exact set: the adopted original, the delivered bytes and the public URL. */
+export const coverReviewToken = ({ adoptedSha256, deliveredSha256, publicUrl }) =>
+  sha256([adoptedSha256, deliveredSha256, assetPath(publicUrl)].join('\n')).slice(0, 16);
+
+/**
+ * The review record that applies to what was just observed, or null. A token given now must name exactly these
+ * images (a stale one stops); an earlier record applies only while all three are unchanged.
+ */
+export function resolveCoverReview({ observed, previous = null, token = null, reviewedAt }) {
+  if (token) {
+    if (token !== coverReviewToken(observed))
+      throw Error('cover review token does not match the current images; compare them again');
+    return { ...observed, reviewedAt };
+  }
+  return previous && coverReviewToken(previous) === coverReviewToken(observed) ? previous : null;
+}
+
+/** The public copy is an archive of the adopted revision only when the pixels agree or this exact pair was reviewed by eye. */
 export const publishedRevisionAfterArchive = (archivedId, approvedId, comparison, reviewedMatch = false) =>
   approvedId && (comparison?.matched || reviewedMatch) ? approvedId : archivedId;
 
