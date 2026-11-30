@@ -16,7 +16,14 @@ const REPO = path.resolve(__dirname, "../../../..");
 const HEADER = ["Gate", "通過条件", "未達時"];
 const TABLE_ROWS = GATE_NAMES.map((name) => [name, `${name} の通過条件`, `${name} の未達時`]);
 const NO_PILOT = adminStatPilotProgress(null, []);
-const NO_INPUTS: GateInputs = { measurementGate: null, pilotReadiness: null, adsenseCoverage: null, adminStatPilot: NO_PILOT };
+const NO_INPUTS: GateInputs = {
+  measurementGate: null,
+  pilotReadiness: null,
+  adsenseCoverage: null,
+  adminStatPilot: NO_PILOT,
+  traffic: null,
+  productExpansion: null,
+};
 
 describe("収益化戦略 §5 のゲート表", () => {
   afterEach(() => {
@@ -31,7 +38,7 @@ describe("収益化戦略 §5 のゲート表", () => {
     expect(board.issues).toEqual([]);
   });
 
-  it("現物の 6 行すべてが 通過・未達・判定元なし のどれかになり、判定元の無い 3 行は判定元なしと出る", () => {
+  it("現物の 6 行すべてが 通過・未達・判定元なし のどれかになり、判定元の無い B2B基盤 は判定元なしと出る", () => {
     process.env.STATS47_PROJECT_ROOT = REPO;
     const board = strategyGateBoard();
     expect(board.rows).toHaveLength(6);
@@ -40,8 +47,23 @@ describe("収益化戦略 §5 のゲート表", () => {
       expect(row.passCondition).not.toBe("");
       expect(row.onFail).not.toBe("");
     }
-    const noSource = board.rows.filter((r) => r.state === "no-source").map((r) => r.name);
-    expect(noSource).toEqual(expect.arrayContaining(["トラフィック拡大", "商品横展開", "B2B基盤"]));
+    const by = Object.fromEntries(board.rows.map((r) => [r.name, r]));
+    expect(by["B2B基盤"].state).toBe("no-source");
+    // 現物の表と記録を読めて、画面の外の判定関数の結果が出る (値は週で変わるので状態は固定しない)
+    expect(by["トラフィック拡大"].note).toMatch(/^\d{4}-W\d{2}: /);
+    expect(by["商品横展開"].note).toMatch(/^pilot \d+ 件/);
+  });
+
+  it("トラフィック拡大と商品横展開は、画面の外の判定関数の状態と理由をそのまま写す", () => {
+    const rows = gateRowsFromTable({ header: HEADER, rows: TABLE_ROWS });
+    const board = buildGateBoard(rows, {
+      ...NO_INPUTS,
+      traffic: { state: "fail", note: "2026-W47: どの段階も未到達" },
+      productExpansion: { state: "fail", note: "pilot 1 件のうち 1 件", lacking: ["KDP: 停止条件なし"] },
+    });
+    const by = Object.fromEntries(board.rows.map((r) => [r.name, r]));
+    expect(by["トラフィック拡大"]).toMatchObject({ state: "fail", note: "2026-W47: どの段階も未到達" });
+    expect(by["商品横展開"]).toMatchObject({ state: "fail", href: "/strategy/pilots", details: ["KDP: 停止条件なし"] });
   });
 
   it("表に行が増えたら、その行を判定元なしで出し、増えた行を issues に挙げる", () => {
@@ -75,6 +97,7 @@ describe("収益化戦略 §5 のゲート表", () => {
   it("計測とアフィ横展開は既存のゲートの status をそのまま写し、ready だけを通過にする", () => {
     const rows = gateRowsFromTable({ header: HEADER, rows: TABLE_ROWS });
     const board = buildGateBoard(rows, {
+      ...NO_INPUTS,
       measurementGate: { status: "ready", reasons: [], generatedAt: "2026-11-09T22:56:13.652Z" },
       pilotReadiness: { status: "blocked", reasons: ["a8-results-month-missing"], generatedAt: "2026-11-09T22:56:14.472Z" },
       adsenseCoverage: { state: "measured", note: "週次 CSV" },
@@ -99,6 +122,7 @@ describe("収益化戦略 §5 のゲート表", () => {
   it("判定元の state を読めない行は 0 や未達に読み替えず、判定元なしにして理由を出す", () => {
     const rows = gateRowsFromTable({ header: HEADER, rows: TABLE_ROWS });
     const board = buildGateBoard(rows, {
+      ...NO_INPUTS,
       measurementGate: { status: "unknown", reasons: [], generatedAt: null },
       pilotReadiness: null,
       adsenseCoverage: null,

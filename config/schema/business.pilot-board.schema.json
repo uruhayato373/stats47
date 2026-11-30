@@ -18,6 +18,16 @@
           "title": { "type": "string" },
           "route": { "type": "string" },
           "card": { "type": "string", "pattern": "^[A-Z0-9]+(-[A-Z0-9]+)+$" },
+          "criteria": {
+            "type": "object",
+            "description": "合格 (続ける) と撤退 (やめる) の基準。オーナーが決めた値だけを書く",
+            "additionalProperties": false,
+            "minProperties": 1,
+            "properties": {
+              "pass": { "type": "string", "minLength": 1 },
+              "stop": { "type": "string", "minLength": 1 }
+            }
+          },
           "schedule": {
             "oneOf": [
               {

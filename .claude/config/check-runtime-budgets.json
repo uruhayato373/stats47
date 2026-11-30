@@ -16,11 +16,13 @@
   ],
   "ciSteps": {
     "suiteBudgetMs": 100000,
+    "scopedSuiteBudgetMs": 200000,
     "steps": [
       { "name": "workflow-commit-back", "budgetMs": 5000, "workflow": ".github/workflows/pr-quality-check.yml" },
       { "name": "seo-meta-factual", "budgetMs": 18000, "workflow": ".github/workflows/pr-quality-check.yml" },
       { "name": "image-generation-pipeline", "budgetMs": 38000, "workflow": ".github/workflows/pr-quality-check.yml" },
-      { "name": "theme-portfolio-state", "budgetMs": 39000, "workflow": ".github/workflows/pr-quality-check.yml" }
+      { "name": "theme-portfolio-state", "budgetMs": 39000, "workflow": ".github/workflows/pr-quality-check.yml" },
+      { "name": "scoped-workflow-contracts", "budgetMs": 200000, "workflow": ".github/workflows/pr-quality-check.yml", "scoped": true }
     ]
   }
 }
