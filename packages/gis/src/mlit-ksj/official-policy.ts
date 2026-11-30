@@ -29,7 +29,7 @@ export const UNREGISTERED_KSJ_OFFICIAL_POLICY = new Map<string, KsjOfficialPolic
   )
 );
 
-export const EXPECTED_UNREGISTERED_POLICY_COUNT = 84;
+export const EXPECTED_UNREGISTERED_POLICY_COUNT = 85;
 export const EXPECTED_PUBLIC_ACQUISITION_COUNT = 29;
 
 /**
@@ -39,3 +39,11 @@ export const EXPECTED_PUBLIC_ACQUISITION_COUNT = 29;
 export const PUBLIC_KSJ_EXPECTED_ARCHIVE_COUNTS = new Map<string, number>(
   Object.entries(data.expectedArchiveCounts)
 );
+
+/**
+ * 公開取得 (acquire-public-ksj) の対象 = 取得してよい判定で、期待アーカイブ数を持つもの。
+ * 別の pipeline で取り込み済みの入力 (mesh1000r6) は利用条件の記録だけを持ち、ここには入らない。
+ */
+export const PUBLIC_KSJ_ACQUISITION_IDS: readonly string[] = [...UNREGISTERED_KSJ_OFFICIAL_POLICY]
+  .filter(([dataId, p]) => p.decision === 'acquire' && PUBLIC_KSJ_EXPECTED_ARCHIVE_COUNTS.has(dataId))
+  .map(([dataId]) => dataId);

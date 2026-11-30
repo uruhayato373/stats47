@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 import { PREFECTURE_AREA_CODES, to2DigitPrefCode } from '@stats47/area';
-import { districtChangeMeshBounds } from '@stats47/gis';
+import { districtChangeMeshBounds, summarizeDistrictChangeNational } from '@stats47/gis';
 import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
@@ -11,7 +11,10 @@ vi.mock('@stats47/r2-storage/server', () => ({ fetchFromR2AsJson: vi.fn() }));
 import { GEO_CROSS_ANALYSIS_CONFIGS, isGeoCrossAnalysisSlug } from '../geo-cross-analysis';
 import {
   buildSpatialMeshMap,
+  districtChangeBandTable,
+  districtChangeMunicipalityNotes,
   districtChangeMunicipalityTable,
+  districtChangeSensitivityTable,
   districtChangeSpatialMeshes,
   isGeoSpatialView,
   spatialAuditRows,
@@ -73,6 +76,7 @@ describe('市区町村の中の人口の残り方: 登録と表示の組み立�
 
   it('地図の区画はメッシュコードから境界を復元し、半減以上=1・1人未満=2・それ以外=0 で塗る', () => {
     const meshes = districtChangeSpatialMeshes(detail);
+    // 原典の 0 人 (区分 4) も「1人未満」の色で塗る
     expect(meshes.map((mesh) => mesh[7])).toEqual([0, 0, 1, 2, 2]);
     const bounds = districtChangeMeshBounds('523351133')!;
     expect(meshes[2]!.slice(1, 5)).toEqual(bounds.map((value) => Math.round(value * 1e6)));
@@ -89,25 +93,37 @@ describe('市区町村の中の人口の残り方: 登録と表示の組み立�
 
   it('検算の行は区分・市区町村・1kmメッシュの合計が県合計に戻ることを値で示す', () => {
     const rows = spatialAuditRows(detail);
-    expect(rows[0]).toMatchObject({ value: '5区画', meta: '1 + 1 + 1 + 2' });
+    expect(rows[0]).toMatchObject({ value: '5区画', meta: '1 + 1 + 1 + 1 + 1' });
     expect(rows[1]).toMatchObject({ value: '60.0%', meta: '3区画 / 5区画' });
-    expect(rows[2]).toMatchObject({ value: '5区画', meta: '4 + 1' });
-    expect(rows[3]).toMatchObject({ value: '一致', meta: '65人 / 65人' });
-    expect(rows[4]).toMatchObject({ value: '一致', meta: '36人 / 36人' });
-    expect(rows[5]!.value).toBe('1 / 2区画');
+    // 区画の割合の次に、同じ区画に住む人口の割合を並べる
+    expect(rows[2]).toMatchObject({ value: '46.2%', meta: '30人 / 65人' });
+    expect(rows[3]).toMatchObject({ value: '5区画', meta: '4 + 1' });
+    expect(rows[4]).toMatchObject({ value: '一致', meta: '65人 / 65人' });
+    expect(rows[5]).toMatchObject({ value: '一致', meta: '36人 / 36人' });
+    expect(rows[6]!.value).toBe('1 / 2区画');
   });
 
   it('市区町村の表は、コード順の行・またがる区画・県合計を出し、名称の無いコードはコードのまま示す', () => {
     const table = districtChangeMunicipalityTable(detail);
-    expect(table.columns).toHaveLength(10);
+    expect(table.columns).toHaveLength(14);
     expect(table.rows.map((row) => row.key)).toEqual(['31401', '31402', 'straddling', 'total']);
-    expect(table.rows[0]!.cells).toEqual(['日南町', '55', '35', '-36.4%', '3', '1', '1', '1', '0', '33.3%']);
+    expect(table.rows[0]!.cells).toEqual(['日南町', '55', '35', '-36.4%', '3', '1', '1', '1', '0', '0', '33.3%（参考値）', '36.4%', '1', '11.3%']);
     expect(table.rows[1]!.cells[0]).toBe('コード31402（名称の対応なし）');
     expect(table.rows[2]!.cells[0]).toBe('複数の市区町村にまたがる区画');
     const total = table.rows[3]!;
     expect(total.total).toBe(true);
-    expect(total.cells).toEqual(['鳥取県の合計', '65', '36', '-44.6%', '5', '1', '1', '1', '2', '60.0%']);
+    expect(total.cells).toEqual(['鳥取県の合計', '65', '36', '-44.6%', '5', '1', '1', '1', '1', '1', '60.0%', '46.2%', '—', '—']);
     for (const row of table.rows) expect(row.cells).toHaveLength(table.columns.length);
+    expect(districtChangeMunicipalityNotes(detail)).toEqual([expect.stringContaining('総人口の順位には使えません')]);
+  });
+
+  it('人口の規模別の表と、線を動かしたときの割合の表を出す', () => {
+    const bands = districtChangeBandTable(detail);
+    expect(bands.rows).toHaveLength(5);
+    const national = summarizeDistrictChangeNational([detail]);
+    const sensitivity = districtChangeSensitivityTable(detail, national);
+    expect(sensitivity.rows.map((row) => row.cells[0])).toContain('0.5倍以下（この分析の線）');
+    expect(sensitivity.rows[2]!.cells.slice(1)).toEqual(['60.0%', '60.0%', '鳥取県']);
   });
 });
 

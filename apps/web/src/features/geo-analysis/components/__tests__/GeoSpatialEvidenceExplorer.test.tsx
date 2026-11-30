@@ -271,13 +271,15 @@ describe('Geo表示境界の県・段階・証跡版', () => {
     ).toEqual(spatialAuditRows(district));
     const table = screen.getByTestId('district-municipalities');
     expect(table).toHaveTextContent('東京都の市区町村別の集計');
+    // 区画の数の割合の横に、区画人口の規模別の割合を出す
+    expect(screen.getByTestId('district-sensitivity')).toHaveTextContent('5人未満');
     const rows = [...table.querySelectorAll('tbody tr')].map((row) =>
       [...row.querySelectorAll('th,td')].map((cell) => cell.textContent)
     );
     expect(rows).toEqual([
-      ['品川区', '150', '100', '-33.3%', '2', '1', '0', '1', '0', '50.0%'],
-      ['複数の市区町村にまたがる区画', '2', '0', '-100.0%', '1', '0', '0', '0', '1', '100.0%'],
-      ['東京都の合計', '152', '100', '-34.2%', '3', '1', '0', '1', '1', '66.7%'],
+      ['品川区', '150', '100', '-33.3%', '2', '1', '0', '1', '0', '0', '50.0%（参考値）', '66.7%', '1', '1.3%'],
+      ['複数の市区町村にまたがる区画', '2', '0', '-100.0%', '1', '0', '0', '0', '0', '1', '100.0%', '100.0%', '—', '—'],
+      ['東京都の合計', '152', '100', '-34.2%', '3', '1', '0', '1', '0', '1', '66.7%', '67.1%', '—', '—'],
     ]);
   });
 

@@ -12,6 +12,7 @@ import {
   DISTRICT_CHANGE_SLUG,
   buildDistrictChangePrefDetail,
   districtChangeAggregateValues,
+  summarizeDistrictChangeNational,
 } from '@stats47/gis';
 
 import {
@@ -54,6 +55,28 @@ export function districtChangeDetailFixture() {
     ],
     municipalityNames: new Map([['31401', '日南町']]),
   });
+}
+
+/**
+ * 全国の集計。県詳細 1 県から作り、区画数だけを manifest の件数 (承認済み入力の合計) に合わせる。
+ * 区画数の残りは、区分と人口帯の先頭に寄せる (半分以下の件数は県詳細のまま)。
+ */
+function nationalFixture(detail: ReturnType<typeof districtChangeDetailFixture>, meshTotal: number) {
+  const base = summarizeDistrictChangeNational([detail]);
+  const rest = meshTotal - base.meshCount;
+  const pad = <T extends { meshCount: number }>(rows: readonly T[]) =>
+    rows.map((row, index) => (index === 0 ? { ...row, meshCount: row.meshCount + rest } : row));
+  return {
+    ...base,
+    meshCount: meshTotal,
+    classes: pad(base.classes),
+    populationBands: pad(base.populationBands),
+    sensitivity: base.sensitivity.map((row) => ({ ...row, topAreaCodes: PREFECTURE_AREA_CODES.slice(0, 3) })),
+    sensitivityByArea: PREFECTURE_AREA_CODES.map((areaCode) => ({
+      areaCode,
+      meshShares: detail.summary.sensitivity.map((row) => row.meshShare),
+    })),
+  };
 }
 
 /**
@@ -177,6 +200,7 @@ export function districtChangeBundleFixture() {
       halvedMeshes: detail.summary.halvedMeshCount,
       maxDetailBytes: Math.max(1000, detailEvidence.bytes),
     },
+    national: nationalFixture(detail, meshTotal),
     attribution: DISTRICT_CHANGE_ATTRIBUTION,
   };
   return {

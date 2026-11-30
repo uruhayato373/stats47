@@ -3,11 +3,16 @@ import { describe, expect, test } from 'vitest';
 
 import {
   DISTRICT_CHANGE_CLASS_LABELS,
+  DISTRICT_CHANGE_POPULATION_BANDS,
+  DISTRICT_CHANGE_SENSITIVITY_TENTHS,
   DISTRICT_CHANGE_SLUG,
   assertGeoDistrictChangeConservation,
   buildDistrictChangePrefDetail,
   districtChangeAggregateValues,
   districtChangeClass,
+  districtChangeComputedCaveats,
+  districtChangeRankCorrelation,
+  summarizeDistrictChangeNational,
   districtChangeMeshBounds,
   districtChangeScaled,
   parseGeoDistrictChangeManifest,
@@ -77,7 +82,7 @@ describe('500mメッシュの境界', () => {
 });
 
 describe('2020→2050年の変化の区分', () => {
-  test('1人未満 → 半減以上 → 減少 → 維持・増加の順に当てはめる', () => {
+  test('0人 → 1人未満 → 半減以上 → 減少 → 維持・増加の順に当てはめる', () => {
     const scaled = (value: number) => districtChangeScaled(value)!;
     expect(districtChangeClass(scaled(15), scaled(15))).toBe(0);
     expect(districtChangeClass(scaled(15), scaled(15.0001))).toBe(0);
@@ -88,7 +93,9 @@ describe('2020→2050年の変化の区分', () => {
     expect(districtChangeClass(scaled(3), scaled(0.9999))).toBe(3);
     // 2020年より増えていても、2050年が1人未満なら「1人未満」
     expect(districtChangeClass(scaled(0.5), scaled(0.6))).toBe(3);
-    expect(districtChangeClass(scaled(7), 0)).toBe(3);
+    // 原典の 0 人 (無居住化処理を含む) は、0 超 1 未満と分ける
+    expect(districtChangeClass(scaled(7), 0)).toBe(4);
+    expect(districtChangeClass(scaled(7), scaled(0.0001))).toBe(3);
   });
   test('小数5桁目以下・負・非数の人口は整数化しない', () => {
     expect(districtChangeScaled(5.0021)).toBe(50021);
@@ -109,29 +116,44 @@ describe('県別の途中artifact', () => {
     expect(detail.meshes.map((mesh) => mesh[0])).toEqual([
       '523351131', '523351132', '523351133', '523351134', '523351141', '523351142', '523351143',
     ]);
-    expect(detail.meshes.map((mesh) => mesh[4])).toEqual([1, 0, 2, 2, 3, 3, 3]);
+    expect(detail.meshes.map((mesh) => mesh[4])).toEqual([1, 0, 2, 2, 3, 3, 4]);
     expect(detail.meshes.map((mesh) => mesh[5])).toEqual([0, 0, 2, 0, 1, 0, 0]);
     const s = detail.summary;
     expect(s.classes.map((row) => row.label)).toEqual([...DISTRICT_CHANGE_CLASS_LABELS]);
-    expect(s.classes.map((row) => row.meshCount)).toEqual([1, 1, 2, 3]);
+    expect(s.classes.map((row) => row.meshCount)).toEqual([1, 1, 2, 2, 1]);
     expect(s.meshCount).toBe(7);
     expect(s.population2020).toBe(69.5021);
     expect(s.population2050).toBe(37.6);
     expect(s.halvedMeshCount).toBe(5);
     expect(s.halvedMeshShare).toBe(71.43);
-    expect(s.vanishingMeshShare).toBe(42.86);
+    expect(s.belowOneMeshShare).toBe(42.86);
+    expect(s.zeroPopulationMeshShare).toBe(14.29);
     expect(s.maintainedMeshShare).toBe(14.29);
     // (20 + 4 + 3 + 0.5 + 7.0021) / 69.5021
     expect(s.halvedPopulationShare2020).toBe(49.64);
-    expect(s.zeroPopulationMeshCount2050).toBe(1);
+    // 人口の規模別: 5人未満 (4・3・0.5) / 5〜20人未満 (15・7.0021) / 20〜100人未満 (20・20)
+    expect(s.populationBands.map((band) => [band.meshCount, band.halvedMeshCount])).toEqual([
+      [3, 3], [2, 1], [2, 1], [0, 0], [0, 0],
+    ]);
+    // 線を動かすと、0.3倍では 1人未満の3区画だけ、0.7倍では 10.0001/20 も入る
+    expect(s.sensitivity.map((row) => [row.ratio, row.meshCount])).toEqual([
+      [0.3, 4], [0.4, 4], [0.5, 5], [0.6, 6], [0.7, 6],
+    ]);
     expect(s.secrecyMeshCount2050).toBe(2);
     expect(s.municipalityCount).toBe(2);
     expect(detail.municipalities.map((row) => [row.code, row.name, row.meshCount])).toEqual([
       ['31401', '日南町', 3],
-      ['31402', null, 3], // 一覧に無いコードは名称を付けない
+      ['31402', null, 3], // 一覧にも原典コードの呼び方にも無いコードは名称を付けない
     ]);
-    expect(detail.municipalities[0]!.classMeshCounts).toEqual([1, 1, 1, 0]);
+    expect(detail.municipalities[0]!.classMeshCounts).toEqual([1, 1, 1, 0, 0]);
     expect(detail.municipalities[1]!.halvedMeshShare).toBe(100);
+    // またがる区画は、両方の市区町村の行に「行の外」として併記し、20区画未満は比べる対象にしない
+    expect(detail.municipalities[0]).toMatchObject({
+      straddlingMeshCount: 1,
+      straddlingPopulation2020: 7.0021,
+      straddlingPopulationShare2020: 11.29,
+      comparable: false,
+    });
     expect(detail.straddling).toMatchObject({ meshCount: 1, population2020: 7.0021, population2050: 0 });
     expect(s.conservation).toEqual({
       parentMeshCount: 2,
@@ -211,6 +233,79 @@ describe('県別の途中artifact', () => {
   });
 });
 
+describe('一覧に無い原典コードと全国の集計', () => {
+  const merged = () =>
+    build({
+      areaCode: '07000',
+      areaName: '福島県',
+      cells: CELLS.map((cell) => ({ ...cell, municipalityCode: '07999' })),
+      municipalityNames: new Map(),
+    });
+
+  test('合算の原典コードは呼び方と注を付け、配信JSONで外すと拒否する', () => {
+    const detail = merged();
+    expect(detail.municipalities[0]!.name).toBe('福島県の13市町村の合算');
+    expect(detail.municipalities[0]!.note).toContain('複数市町村の合算');
+    expect(parseGeoDistrictChangePrefDetail(clone(detail), '07000')).not.toBeNull();
+    for (const field of ['name', 'note'] as const) {
+      const changed = clone(detail);
+      (changed.municipalities[0] as unknown as Record<string, unknown>)[field] = null;
+      expect(parseGeoDistrictChangePrefDetail(changed, '07000'), field).toBeNull();
+    }
+  });
+
+  test('区画が20以上の市区町村だけを比べる対象にする', () => {
+    const cells = (count: number): DistrictChangeSourceCell[] =>
+      Array.from({ length: count }, (_, index) => ({
+        ...CELLS[0]!,
+        meshId: `523351${10 + Math.floor(index / 4)}${(index % 4) + 1}`,
+      }));
+    for (const [count, comparable] of [[19, false], [20, true]] as const) {
+      const list = cells(count);
+      const parents = [...new Set(list.map((cell) => cell.meshId.slice(0, 8)))].map((meshId) => {
+        const n = list.filter((cell) => cell.meshId.startsWith(meshId)).length;
+        return { meshId, population2020: 15 * n, population2050: 15 * n };
+      });
+      expect(build({ cells: list, parents }).municipalities[0]!.comparable).toBe(comparable);
+    }
+  });
+
+  test('全国の集計は線ごとの上位県を持ち、注意点は県を1つに断定しない', () => {
+    const details = [build(), merged()];
+    const national = summarizeDistrictChangeNational(details);
+    expect(national.meshCount).toBe(14);
+    expect(national.halvedMeshCount).toBe(10);
+    expect(national.sensitivity.find((row) => row.ratio === 0.5)).toMatchObject({ meshCount: 10, meshShare: 71.43 });
+    expect(national.sensitivityByArea.map((row) => row.areaCode)).toEqual([AREA, '07000']);
+    const text = districtChangeComputedCaveats(national, new Map([[AREA, '鳥取県'], ['07000', '福島県']])).join('\n');
+    expect(text).toContain('断定しない');
+    expect(text).toContain('人口増減率とは別の指標');
+    expect(districtChangeRankCorrelation([1, 2, 3], [3, 2, 1])).toBe(-1);
+  });
+});
+
+/** manifest の形の検証に通る全国の集計 (数値の中身は監査が県詳細から再計算して照合する)。 */
+function nationalFixture(meshes: number, halved: number) {
+  const empty = { meshCount: 0, population2020: 0, population2050: 0 };
+  return {
+    meshCount: meshes,
+    population2020: 1,
+    population2050: 1,
+    classes: DISTRICT_CHANGE_CLASS_LABELS.map((label, index) => ({ ...empty, label, meshCount: index === 0 ? meshes : 0 })),
+    halvedMeshCount: halved,
+    halvedMeshShare: 1,
+    halvedPopulationShare2020: 1,
+    populationBands: DISTRICT_CHANGE_POPULATION_BANDS.map((band, index) => ({
+      label: band.label, meshCount: index === 0 ? meshes : 0, halvedMeshCount: 0, halvedMeshShare: null, population2020: 0,
+    })),
+    sensitivity: DISTRICT_CHANGE_SENSITIVITY_TENTHS.map((tenths) => ({
+      ratio: tenths / 10, meshCount: halved, meshShare: 1, topAreaCodes: PREFECTURE_AREA_CODES.slice(0, 3),
+    })),
+    sensitivityByArea: PREFECTURE_AREA_CODES.map((areaCode) => ({ areaCode, meshShares: [1, 1, 1, 1, 1] })),
+    rankCorrelationWithPopulationChange: 0,
+  };
+}
+
 describe('配信定義と承認済み入力', () => {
   test('主指標は指標の定義に含まれ、入力は500mが47県・1kmが47ファイルを欠けなく持つ', () => {
     const keys = DISTRICT_CHANGE_DEFINITION.metrics.map((metric) => metric.key);
@@ -275,6 +370,7 @@ describe('配信定義と承認済み入力', () => {
         sourceRecords: meshes + parents, derivedRecords: meshes, populatedMeshes: meshes,
         parentMeshes: parents, halvedMeshes: 1, maxDetailBytes: 1046,
       },
+      national: nationalFixture(meshes, 1),
       attribution: DISTRICT_CHANGE_ATTRIBUTION,
     });
     expect(parseGeoDistrictChangeManifest(valid())).not.toBeNull();
@@ -295,6 +391,11 @@ describe('配信定義と承認済み入力', () => {
       (m) => (m.quality.maxDetailBytes = 1),
       (m) => ((m.attribution as { m500r6: string }).m500r6 = '出典なし'),
       (m) => (m.aggregate.recordCount = 46),
+      (m) => ((m as { national?: unknown }).national = undefined), // 全国の集計なし
+      (m) => (m.national.classes[0]!.meshCount += 1),
+      (m) => (m.national.halvedMeshCount = 2),
+      (m) => m.national.sensitivity.pop(), // 感度の線の欠落
+      (m) => m.national.sensitivityByArea.pop(), // 46県
     ];
     for (const [index, mutate] of mutations.entries()) {
       const manifest = clone(valid());

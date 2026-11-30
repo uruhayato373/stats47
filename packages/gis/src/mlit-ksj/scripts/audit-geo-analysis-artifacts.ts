@@ -29,9 +29,13 @@ import {
   DISTRICT_CHANGE_SLUG,
   DISTRICT_CHANGE_STAGE_IDS,
   assertGeoDistrictChangeConservation,
+  districtChangeComputedCaveats,
   parseGeoDistrictChangeManifest,
   parseGeoDistrictChangePrefDetail,
+  summarizeDistrictChangeNational,
+  type GeoDistrictChangePrefDetail,
 } from '../../geo-analysis/district-change';
+import { DISTRICT_CHANGE_DEFINITION } from '../../geo-analysis/district-change-definition';
 import { assertStationAccessConservation } from '../../geo-analysis/station-access';
 import {
   assertPublicFacilityConservation,
@@ -596,6 +600,7 @@ function auditDistrictChange(): void {
   let halvedMeshes = 0;
   let maxDetailBytes = 0;
   const national = [0, 0];
+  const details: GeoDistrictChangePrefDetail[] = [];
   for (const pref of fetchPrefectures()) {
     const key = geoAnalysisPrefKey(slug, to2DigitPrefCode(pref.prefCode));
     const { value, body } = readArtifact<unknown>(key);
@@ -618,6 +623,7 @@ function auditDistrictChange(): void {
       detail,
       aggregate.rows.find((r) => r.areaCode === pref.prefCode)
     );
+    details.push(detail);
     meshes += detail.meshes.length;
     parentMeshes += detail.summary.conservation.parentMeshCount;
     halvedMeshes += detail.summary.halvedMeshCount;
@@ -637,6 +643,23 @@ function auditDistrictChange(): void {
     counts.halvedMeshes !== halvedMeshes
   )
     throw new Error(`${slug}: 全県品質集計不一致`);
+  // 全国の集計 (区分・人口規模・線の感度・順位相関) は県詳細から再計算し、manifest と完全一致を要求する。
+  const recomputedNational = summarizeDistrictChangeNational(details);
+  if (
+    JSON.stringify(recomputedNational) !==
+    JSON.stringify((manifest as unknown as { national: unknown }).national)
+  )
+    throw new Error(`${slug}: 全国の集計がmanifestと不一致`);
+  // 県の並びを断定しない注意点は、全国の集計から作った文と一致すること (手で書き換えた数値を通さない)。
+  const expectedCaveats = [
+    ...DISTRICT_CHANGE_DEFINITION.caveats,
+    ...districtChangeComputedCaveats(
+      recomputedNational,
+      new Map(details.map((detail) => [detail.areaCode, detail.areaName]))
+    ),
+  ];
+  if (JSON.stringify(aggregate.caveats) !== JSON.stringify(expectedCaveats))
+    throw new Error(`${slug}: 注意点が配信定義と全国の集計から作った文と不一致`);
   console.log(
     `✅ ${slug}: 47/47 areas / ${manifest.inputs.length} source hashes / 500m ${meshes} meshes = 1km ${parentMeshes} parents / conservation 47/47 / national ${Math.round(national[0]! / 10000)} → ${Math.round(national[1]! / 10000)} / max ${(maxDetailBytes / 1_000_000).toFixed(2)} MB`
   );

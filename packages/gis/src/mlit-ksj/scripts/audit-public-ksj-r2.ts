@@ -19,7 +19,7 @@ import {
 import {
   EXPECTED_PUBLIC_ACQUISITION_COUNT,
   PUBLIC_KSJ_EXPECTED_ARCHIVE_COUNTS,
-  UNREGISTERED_KSJ_OFFICIAL_POLICY,
+  PUBLIC_KSJ_ACQUISITION_IDS,
 } from '../official-policy';
 
 const PROJECT_ROOT = path.resolve(
@@ -161,10 +161,7 @@ function validateManifest(options: {
 
 async function main(): Promise<void> {
   if (process.env.NODE_ENV === 'development') process.env.NODE_ENV = 'production';
-  const dataIds = [...UNREGISTERED_KSJ_OFFICIAL_POLICY]
-    .filter(([, policy]) => policy.decision === 'acquire')
-    .map(([dataId]) => dataId)
-    .sort();
+  const dataIds = [...PUBLIC_KSJ_ACQUISITION_IDS].sort();
   if (dataIds.length !== EXPECTED_PUBLIC_ACQUISITION_COUNT) {
     throw new Error(`公開取得対象数が不正です: ${dataIds.length}`);
   }

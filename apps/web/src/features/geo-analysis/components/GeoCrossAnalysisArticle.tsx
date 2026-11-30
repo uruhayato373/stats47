@@ -53,9 +53,10 @@ const inputCountLabels: Record<string, string> = {
   municipalityCodes: '市町村コード（原典・区を含む）',
   straddlingMeshes: '複数の市区町村にまたがる区画',
   halvedMeshes: '半分以下になる区画',
-  vanishingMeshes: '1人未満になる区画',
+  belowOneMeshes: '推計が1人未満になる区画（0人を含む）',
   zeroPopulationMeshes2050: '2050年の原典値が0人の区画',
   secrecyMeshes2050: '2050年の秘匿記号が付く区画',
+  sourceLabelledMunicipalityCodes: '合算・旧区の原典コード',
   unnamedMunicipalityCodes: '名称の対応が無い市町村コード',
 };
 

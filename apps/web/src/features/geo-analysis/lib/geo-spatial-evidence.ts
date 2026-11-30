@@ -1,7 +1,10 @@
+import { fetchPrefectures } from '@stats47/area';
 import {
   DISTRICT_CHANGE_CLASS_LABELS,
+  DISTRICT_CHANGE_MIN_COMPARABLE_MESHES,
   districtChangeMeshBounds,
   type GeoAnalysisPrefDetail,
+  type GeoDistrictChangeNational,
   type GeoDistrictChangePrefDetail,
 } from '@stats47/gis';
 
@@ -69,7 +72,7 @@ export type SpatialMeshTuple = readonly [
 
 /**
  * 市区町村の中の人口の残り方 (500mメッシュ) を、汎用のメッシュ地図が描ける形にする。
- * 境界はメッシュコードから復元し、判定の段階は 0=半分より多く残る / 1=半減以上 / 2=1人未満。
+ * 境界はメッシュコードから復元し、判定の段階は 0=半分より多く残る / 1=半減以上 / 2=1人未満 (原典の0人を含む)。
  */
 export function districtChangeSpatialMeshes(
   detail: Pick<GeoDistrictChangePrefDetail, 'meshes'>
@@ -78,14 +81,14 @@ export function districtChangeSpatialMeshes(
     const bounds = districtChangeMeshBounds(meshId);
     if (!bounds) throw new Error('Invalid half mesh');
     const [w, s, e, n] = bounds.map((value) => Math.round(value * 1e6)) as [number, number, number, number];
-    return [meshId, w, s, e, n, population2020, population2050, changeClass === 3 ? 2 : changeClass === 2 ? 1 : 0];
+    return [meshId, w, s, e, n, population2020, population2050, changeClass >= 3 ? 2 : changeClass === 2 ? 1 : 0];
   });
 }
 
 export const DISTRICT_CHANGE_LEVEL_LABELS = [
   '半分より多く残る',
   '半分以下になる',
-  '1人未満になる',
+  '推計が1人未満になる',
 ] as const;
 
 export function buildSpatialMeshMap(
@@ -177,17 +180,20 @@ function scaledPeopleValue(scaled: number): string {
   return `${Math.round(scaled / 10000).toLocaleString('ja-JP')}人`;
 }
 
+const sharePercent = (v: number | null) => (v === null ? '—' : `${v.toFixed(1)}%`);
+
 /**
  * 選択した県の市区町村別の集計を、共通の表 (ValueTable) の列と行にする。
  * 行は原典の市町村コード順、続いて「またがる区画」、最後に県合計。合計の行は上の行の足し算と一致する。
+ * 順位は付けない。区画が少ない市区町村の割合は参考値と書き、合算・旧区コードは「※」と表の下の注で示す。
  */
 export function districtChangeMunicipalityTable(detail: GeoDistrictChangePrefDetail) {
   const people = (v: number) => Math.round(v).toLocaleString('ja-JP');
   const rate = (v: number | null) => (v === null ? '—' : `${v > 0 ? '+' : ''}${v.toFixed(1)}%`);
-  const percent = (v: number | null) => (v === null ? '—' : `${v.toFixed(1)}%`);
   const cells = (
     label: string,
-    group: GeoDistrictChangePrefDetail['straddling']
+    group: GeoDistrictChangePrefDetail['straddling'],
+    municipality?: GeoDistrictChangePrefDetail['municipalities'][number]
   ): string[] => [
     label,
     people(group.population2020),
@@ -195,13 +201,24 @@ export function districtChangeMunicipalityTable(detail: GeoDistrictChangePrefDet
     rate(group.populationChangeRate),
     group.meshCount.toLocaleString('ja-JP'),
     ...group.classMeshCounts.map((count) => count.toLocaleString('ja-JP')),
-    percent(group.halvedMeshShare),
+    municipality && !municipality.comparable
+      ? `${sharePercent(group.halvedMeshShare)}（参考値）`
+      : sharePercent(group.halvedMeshShare),
+    sharePercent(group.halvedPopulationShare2020),
+    municipality ? municipality.straddlingMeshCount.toLocaleString('ja-JP') : '—',
+    municipality ? sharePercent(municipality.straddlingPopulationShare2020) : '—',
   ];
   const s = detail.summary;
   const rows: { key: string; cells: string[]; total?: boolean }[] = [
     ...detail.municipalities.map((row) => ({
       key: row.code,
-      cells: cells(row.name ?? `コード${row.code}（名称の対応なし）`, row),
+      cells: cells(
+        row.name === null
+          ? `コード${row.code}（名称の対応なし）`
+          : `${row.name}${row.note === null ? '' : '※'}`,
+        row,
+        row
+      ),
     })),
     ...(detail.straddling.meshCount > 0
       ? [{ key: 'straddling', cells: cells('複数の市区町村にまたがる区画', detail.straddling) }]
@@ -219,8 +236,10 @@ export function districtChangeMunicipalityTable(detail: GeoDistrictChangePrefDet
           s.classes[1]!.meshCount,
           s.classes[2]!.meshCount,
           s.classes[3]!.meshCount,
+          s.classes[4]!.meshCount,
         ],
         halvedMeshShare: s.halvedMeshShare,
+        halvedPopulationShare2020: s.halvedPopulationShare2020,
       }),
     },
   ];
@@ -232,9 +251,74 @@ export function districtChangeMunicipalityTable(detail: GeoDistrictChangePrefDet
       { key: 'changeRate', header: '増減率' },
       { key: 'meshCount', header: '500m区画' },
       ...DISTRICT_CHANGE_CLASS_LABELS.map((label, index) => ({ key: `class${index}`, header: label })),
-      { key: 'halvedMeshShare', header: '半分以下の割合' },
+      { key: 'halvedMeshShare', header: '半分以下の区画の割合' },
+      { key: 'halvedPopulationShare2020', header: '半分以下の区画の人口割合（2020年）' },
+      { key: 'straddlingMeshCount', header: 'またがる区画（この表の行の外）' },
+      { key: 'straddlingPopulationShare2020', header: 'またがる区画の人口割合（2020年）' },
     ],
     rows,
+  };
+}
+
+/** 市区町村の表の下に置く注。参考値の基準と、「※」を付けた原典コードの中身。 */
+export function districtChangeMunicipalityNotes(detail: GeoDistrictChangePrefDetail): string[] {
+  return [
+    `500m区画が${DISTRICT_CHANGE_MIN_COMPARABLE_MESHES}未満の市区町村の割合は参考値で、順位や比較の対象にしません。この表は市区町村の総人口の順位には使えません。`,
+    ...detail.municipalities
+      .filter((row) => row.note !== null)
+      .map((row) => `※${row.name}：${row.note}`),
+  ];
+}
+
+/** 2020年の区画人口の規模ごとに、半分以下になる区画の割合を並べる。 */
+export function districtChangeBandTable(detail: GeoDistrictChangePrefDetail) {
+  return {
+    columns: [
+      { key: 'band', header: '2020年の区画人口', rowHeader: true, align: 'left' as const },
+      { key: 'meshCount', header: '500m区画' },
+      { key: 'halvedMeshCount', header: '半分以下になる区画' },
+      { key: 'halvedMeshShare', header: '半分以下の区画の割合' },
+      { key: 'population2020', header: '2020年人口' },
+    ],
+    rows: detail.summary.populationBands.map((band) => ({
+      key: band.label,
+      cells: [
+        band.label,
+        band.meshCount.toLocaleString('ja-JP'),
+        band.halvedMeshCount.toLocaleString('ja-JP'),
+        sharePercent(band.halvedMeshShare),
+        Math.round(band.population2020).toLocaleString('ja-JP'),
+      ],
+    })),
+  };
+}
+
+/** 「半分以下」の線を動かしたときの割合。選んだ県と全国、全国で割合が最も高い県を並べる。 */
+export function districtChangeSensitivityTable(
+  detail: GeoDistrictChangePrefDetail,
+  national: GeoDistrictChangeNational
+) {
+  const names = new Map(fetchPrefectures().map((pref) => [pref.prefCode, pref.prefName]));
+  return {
+    columns: [
+      { key: 'ratio', header: '線（2020年人口の倍率）', rowHeader: true, align: 'left' as const },
+      { key: 'area', header: `${detail.areaName}の区画の割合` },
+      { key: 'national', header: '全国の区画の割合' },
+      { key: 'leader', header: '割合が最も高い県', align: 'left' as const },
+    ],
+    rows: detail.summary.sensitivity.map((row, index) => {
+      const all = national.sensitivity[index]!;
+      const leader = all.topAreaCodes[0]!;
+      return {
+        key: String(row.ratio),
+        cells: [
+          `${row.ratio}倍以下${row.ratio === 0.5 ? '（この分析の線）' : ''}`,
+          sharePercent(row.meshShare),
+          sharePercent(all.meshShare),
+          names.get(leader) ?? leader,
+        ],
+      };
+    }),
   };
 }
 
@@ -242,8 +326,8 @@ function districtChangeAuditRows(detail: GeoDistrictChangePrefDetail): SpatialAu
   const s = detail.summary;
   const people = (v: number) => `${Math.round(v).toLocaleString('ja-JP')}人`;
   const cells = (v: number) => `${v.toLocaleString('ja-JP')}区画`;
-  const percent = (v: number | null) => (v === null ? '—' : `${v.toFixed(1)}%`);
   const municipalityCells = detail.municipalities.reduce((sum, row) => sum + row.meshCount, 0);
+  const halvedPopulation = s.classes.slice(2).reduce((sum, row) => sum + row.population2020, 0);
   const c = s.conservation;
   return [
     {
@@ -252,9 +336,14 @@ function districtChangeAuditRows(detail: GeoDistrictChangePrefDetail): SpatialAu
       meta: s.classes.map((row) => row.meshCount.toLocaleString('ja-JP')).join(' + '),
     },
     {
-      label: '半分以下になる区画（半減以上 + 1人未満） / 2020年に人口がある区画',
-      value: percent(s.halvedMeshShare),
+      label: '半分以下になる区画（半減以上 + 1人未満 + 0人） / 2020年に人口がある区画',
+      value: sharePercent(s.halvedMeshShare),
       meta: `${cells(s.halvedMeshCount)} / ${cells(s.meshCount)}`,
+    },
+    {
+      label: '半分以下になる区画に住む人口 / 2020年の人口',
+      value: sharePercent(s.halvedPopulationShare2020),
+      meta: `${people(halvedPopulation)} / ${people(s.population2020)}`,
     },
     {
       label: '市区町村の区画 + 複数の市区町村にまたがる区画 = 県の区画',
@@ -273,7 +362,7 @@ function districtChangeAuditRows(detail: GeoDistrictChangePrefDetail): SpatialAu
     },
     {
       label: '2050年の原典値が0人の区画 / 秘匿記号が付く区画',
-      value: `${s.zeroPopulationMeshCount2050.toLocaleString('ja-JP')} / ${cells(s.secrecyMeshCount2050)}`,
+      value: `${s.classes[4]!.meshCount.toLocaleString('ja-JP')} / ${cells(s.secrecyMeshCount2050)}`,
       meta: '秘匿は年齢階級別の人口だけに掛かり、判定に使う総数には掛かりません',
     },
   ];

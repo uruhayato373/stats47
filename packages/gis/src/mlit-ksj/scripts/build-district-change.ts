@@ -1,6 +1,6 @@
 #!/usr/bin/env tsx
 /**
- * 市区町村の中で人口が残る地区・減る地区 (population-district-change) の生成。
+ * 市区町村の中で人口が残る地区・推計が1人未満になる地区 (population-district-change) の生成。
  *
  *   node --import tsx packages/gis/src/mlit-ksj/scripts/build-district-change.ts [--source-cache <dir>]
  *
@@ -23,9 +23,11 @@ import {
   assertGeoDistrictChangeConservation,
   buildDistrictChangePrefDetail,
   districtChangeAggregateValues,
+  districtChangeComputedCaveats,
   districtChangeMeshBounds,
   parseGeoDistrictChangeManifest,
   parseGeoDistrictChangePrefDetail,
+  summarizeDistrictChangeNational,
   type DistrictChangeParentCell,
   type DistrictChangeSourceCell,
   type GeoDistrictChangePrefDetail,
@@ -182,6 +184,7 @@ async function main(): Promise<void> {
   const outputs = new Map<string, Buffer>();
   const prefArtifacts: GeoAnalysisArtifactEvidence[] = [];
   const unnamedCodes = new Set<string>();
+  const notedCodes = new Set<string>();
   for (const prefecture of prefectures) {
     const pref2 = to2DigitPrefCode(prefecture.prefCode);
     const cells: DistrictChangeSourceCell[] = [];
@@ -242,7 +245,10 @@ async function main(): Promise<void> {
         ])
       ),
     });
-    for (const row of detail.municipalities) if (row.name === null) unnamedCodes.add(row.code);
+    for (const row of detail.municipalities) {
+      if (row.name === null) unnamedCodes.add(row.code);
+      if (row.note !== null) notedCodes.add(row.code);
+    }
     const key = geoAnalysisPrefKey(slug, pref2);
     const body = Buffer.from(`${JSON.stringify(detail)}\n`);
     ensure(body.byteLength <= MAX_DETAIL_BYTES, `${key}: ${body.byteLength} bytes が上限を超える`);
@@ -287,8 +293,21 @@ async function main(): Promise<void> {
       detail,
       rows.find((row) => row.areaCode === detail.areaCode)
     );
+  // 県の並びを断定しないための注意点は、全国の集計から数値を入れて作る。
+  const national = summarizeDistrictChangeNational(details);
+  ensure(
+    national.meshCount === meshes && national.halvedMeshCount === halvedMeshes,
+    '全国の集計が県別の合計と一致しない'
+  );
   const snapshot: GeoAnalysisSnapshot = {
     ...DISTRICT_CHANGE_DEFINITION,
+    caveats: [
+      ...DISTRICT_CHANGE_DEFINITION.caveats,
+      ...districtChangeComputedCaveats(
+        national,
+        new Map(details.map((detail) => [detail.areaCode, detail.areaName]))
+      ),
+    ],
     generatedAt,
     rows,
     summary: {
@@ -309,12 +328,15 @@ async function main(): Promise<void> {
         municipalityCodes: total((d) => d.municipalities.length),
         straddlingMeshes: total((d) => d.straddling.meshCount),
         halvedMeshes,
-        vanishingMeshes: total((d) => d.summary.classes[3]!.meshCount),
-        zeroPopulationMeshes2050: total((d) => d.summary.zeroPopulationMeshCount2050),
+        belowOneMeshes: total(
+          (d) => d.summary.classes[3]!.meshCount + d.summary.classes[4]!.meshCount
+        ),
+        zeroPopulationMeshes2050: total((d) => d.summary.classes[4]!.meshCount),
         secrecyMeshes2050: total((d) => d.summary.secrecyMeshCount2050),
+        sourceLabelledMunicipalityCodes: notedCodes.size,
         unnamedMunicipalityCodes: unnamedCodes.size,
       },
-      coverageNote: `47県・105ファイルの固定版をSHA-256で照合し、500mメッシュの合計が1kmメッシュに戻ることを親メッシュ${parentMeshes.toLocaleString('ja-JP')}件すべてで確かめました。現行の市区町村の一覧に無い原典コード（${[...unnamedCodes].sort().join('・') || 'なし'}）は名称を付けずコードのまま収録しています。`,
+      coverageNote: `47県・105ファイルの固定版をSHA-256で照合し、500mメッシュの合計が1kmメッシュに戻ることを親メッシュ${parentMeshes.toLocaleString('ja-JP')}件すべてで確かめました。現行の市区町村の一覧に無い原典コード${notedCodes.size}件（${[...notedCodes].sort().join('・') || 'なし'}）は、複数市町村の合算・旧区コードと明示して収録しています。`,
     },
   };
   const itemKey = `app/geo/${slug}/item.json`;
@@ -411,6 +433,7 @@ async function main(): Promise<void> {
       halvedMeshes,
       maxDetailBytes: Math.max(...prefArtifacts.map((artifact) => artifact.bytes)),
     },
+    national,
     attribution: DISTRICT_CHANGE_ATTRIBUTION,
   };
   const manifestBody = Buffer.from(`${JSON.stringify(manifest)}\n`);
@@ -426,7 +449,7 @@ async function main(): Promise<void> {
     fs.mkdirSync(path.dirname(target), { recursive: true });
     fs.writeFileSync(target, body);
   }
-  const classTotals = [0, 1, 2, 3].map((index) => total((d) => d.summary.classes[index]!.meshCount));
+  const classTotals = national.classes.map((row) => row.meshCount);
   console.log(
     JSON.stringify({
       status: 'PASS',
@@ -440,6 +463,11 @@ async function main(): Promise<void> {
       population2050: Math.round(total((d) => d.summary.population2050)),
       conservationChecks: manifest.quality.conservationChecks,
       maxDetailBytes: manifest.quality.maxDetailBytes,
+      halvedMeshShare: national.halvedMeshShare,
+      halvedPopulationShare2020: national.halvedPopulationShare2020,
+      sensitivityLeaders: national.sensitivity.map((row) => [row.ratio, row.topAreaCodes]),
+      rankCorrelationWithPopulationChange: national.rankCorrelationWithPopulationChange,
+      sourceLabelledMunicipalityCodes: [...notedCodes].sort(),
       unnamedMunicipalityCodes: [...unnamedCodes].sort(),
       files: outputs.size,
       remoteWrites: 0,

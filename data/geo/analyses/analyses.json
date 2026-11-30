@@ -2,7 +2,7 @@
   "notes": {
     "population-district-change": [
       "Site Geo analysis only. Do not add this to the M1 publication campaign or create SNS products.",
-      "backlog GEO-UNUSED-DATA-CONTENT-01 の②。500mメッシュ別将来推計人口(m500r6-24)を区画ごとに4区分へ分け、1kmメッシュ(mesh1000r6-24)へ足し上げて照合する。250m(m250r6)は県別artifactが5MBの上限を超える見込みのため採らない。生成物の検証は packages/gis の district-change.ts。status は R2 反映と本番確認まで in-progress。"
+      "backlog GEO-UNUSED-DATA-CONTENT-01 の②。500mメッシュ別将来推計人口(m500r6-24)を区画ごとに5区分へ分け、1kmメッシュ(mesh1000r6-24)へ足し上げて照合する。250m(m250r6)は県別artifactが5MBの上限を超える見込みのため採らない。生成物の検証は packages/gis の district-change.ts。status は R2 反映と本番確認まで in-progress。"
     ],
     "population-snow-designation": [
       "Site Geo analysis only. Do not add this to the M1 publication campaign or create SNS products."
@@ -385,7 +385,7 @@
     "population-district-change": {
       "id": "m1-analysis-population-district-change",
       "contentId": "geo-002",
-      "title": "2050年、市区町村の中で人口が残る地区・消える地区はどこか",
+      "title": "2050年、市区町村の中で人口が残る地区・推計が1人未満になる地区はどこか",
       "question": "2020年に人が住んでいた500mメッシュは、2050年の推計で人口がどれだけ残るか。市区町村の中で分かれる場所を調べる",
       "analysisKind": "spatial-cross",
       "sourceLayers": [
@@ -405,16 +405,17 @@
         }
       ],
       "spatialOperations": [
-        "500mメッシュを2020→2050年の変化で4区分（維持・増加／減少／半減以上／1人未満）へ排他的に分類し、原典の市町村コードで集計。2つ以上の市区町村にまたがる区画は別に分ける",
+        "500mメッシュを2020→2050年の変化で5区分（維持・増加／減少／半減以上／1人未満（0人を除く）／0人）へ排他的に分類し、原典の市町村コードで集計。2つ以上の市区町村にまたがる区画は別に分ける",
         "500mメッシュを親の1kmメッシュ（コードの先頭8桁）へ足し上げ、同じ県の1kmメッシュ人口と親メッシュごとに照合（過不足なし・差0.001人以内）",
         "区分・市区町村・親メッシュの合計が県合計に一致することを47県で検算し、県別の割合を集計。区画の位置はメッシュコードから復元する"
       ],
       "primaryMetricKey": "halvedMeshShare",
       "metricKeys": [
         "halvedMeshShare",
-        "vanishingMeshShare",
-        "maintainedMeshShare",
         "halvedPopulationShare2020",
+        "belowOneMeshShare",
+        "zeroPopulationMeshShare",
+        "maintainedMeshShare",
         "inhabitedMeshCount",
         "population2020",
         "population2050",
@@ -435,9 +436,9 @@
       "caveats": [
         "2050年の人口は仮定を置いた国土交通省の試算で、実際の将来人口や個別の集落の存続を示さない",
         "「半分以下」「1人未満」はこの分析で置いた区分で、公的な基準ではない。原典には無居住化メッシュの人口を0人とする処理がある",
-        "人口が少ない区画ほど小さな人数の変化で区分が変わる。区画の数の割合と人口の割合は分けて読む",
-        "市区町村別の値はその市区町村だけに属する500m区画の合計で、またがる区画を含まないため市区町村の総人口とは一致しない",
-        "市町村コードは原典の2023年時点。現行の市区町村の一覧に無いコード（福島県の07999、浜松市の旧行政区22131〜22137）は名称を付けない"
+        "人口が少ない区画ほど小さな人数の変化で区分が変わる。区画の数の割合と人口の割合は並べて読む。線の引き方で県の並びは入れ替わる",
+        "市区町村別の値はその市区町村だけに属する500m区画の合計で、またがる区画を含まないため市区町村の総人口とは一致せず、総人口の順位には使わない。20区画未満は参考値",
+        "市町村コードは原典の2023年時点。福島県の07999は13市町村の合算、浜松市の22131〜22137は2024年再編前の旧区コードと明示する"
       ]
     }
   }

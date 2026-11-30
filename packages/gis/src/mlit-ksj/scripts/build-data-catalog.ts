@@ -17,6 +17,7 @@ import {
 import {
   EXPECTED_PUBLIC_ACQUISITION_COUNT,
   EXPECTED_UNREGISTERED_POLICY_COUNT,
+  PUBLIC_KSJ_ACQUISITION_IDS,
   PUBLIC_KSJ_EXPECTED_ARCHIVE_COUNTS,
   UNREGISTERED_KSJ_OFFICIAL_POLICY,
   type KsjOfficialPolicy,
@@ -490,9 +491,8 @@ export function validateCatalog(catalog: Awaited<ReturnType<typeof buildCatalog>
   if (UNREGISTERED_KSJ_OFFICIAL_POLICY.size !== EXPECTED_UNREGISTERED_POLICY_COUNT) {
     errors.push(`未登録KSJの公式利用条件は${EXPECTED_UNREGISTERED_POLICY_COUNT}件である必要があります`);
   }
-  const registeredPublicTargets = [...UNREGISTERED_KSJ_OFFICIAL_POLICY]
-    .filter(([, policy]) => policy.decision === "acquire")
-    .filter(([dataId]) => catalog.items.some((item) => item.dataId === dataId && item.registered));
+  const registeredPublicTargets = PUBLIC_KSJ_ACQUISITION_IDS
+    .filter((dataId) => catalog.items.some((item) => item.dataId === dataId && item.registered));
   if (registeredPublicTargets.length !== EXPECTED_PUBLIC_ACQUISITION_COUNT) {
     errors.push(`公開取得対象の登録は${EXPECTED_PUBLIC_ACQUISITION_COUNT}件である必要があります`);
   }

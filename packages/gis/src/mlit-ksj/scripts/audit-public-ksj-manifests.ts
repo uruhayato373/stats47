@@ -9,7 +9,7 @@ import { discoverOfficialKsjArchives } from '../official-download-discovery';
 import {
   EXPECTED_PUBLIC_ACQUISITION_COUNT,
   PUBLIC_KSJ_EXPECTED_ARCHIVE_COUNTS,
-  UNREGISTERED_KSJ_OFFICIAL_POLICY,
+  PUBLIC_KSJ_ACQUISITION_IDS,
 } from '../official-policy';
 
 type Candidate = { id: string; name: string; source_url: string };
@@ -23,10 +23,7 @@ const CANDIDATE_PATH = path.join(PROJECT_ROOT, datasetPath('geo.ksj-catalog'));
 async function main(): Promise<void> {
   const candidates = JSON.parse(await readFile(CANDIDATE_PATH, 'utf8')) as Candidate[];
   const candidateById = new Map(candidates.map((candidate) => [candidate.id, candidate]));
-  const targets = [...UNREGISTERED_KSJ_OFFICIAL_POLICY]
-    .filter(([, policy]) => policy.decision === 'acquire')
-    .map(([dataId]) => dataId)
-    .sort();
+  const targets = [...PUBLIC_KSJ_ACQUISITION_IDS].sort();
   if (targets.length !== EXPECTED_PUBLIC_ACQUISITION_COUNT) {
     throw new Error(`公開取得対象数が不正です: ${targets.length}`);
   }

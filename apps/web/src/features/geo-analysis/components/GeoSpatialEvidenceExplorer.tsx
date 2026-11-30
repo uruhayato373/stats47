@@ -48,7 +48,10 @@ import {
   type PublicFacilityGroup,
 } from '../lib/geo-public-facility-evidence';
 import {
+  districtChangeBandTable,
+  districtChangeMunicipalityNotes,
   districtChangeMunicipalityTable,
+  districtChangeSensitivityTable,
   isGeoSpatialView,
   LOW_ELEVATION_POPULATION_LEGEND,
   POPULATION_LEGEND,
@@ -61,6 +64,7 @@ import { GeoLandslideAudit } from './GeoLandslideAudit';
 import type {
   GeoAnalysisEvidenceManifest,
   GeoAnalysisPrefDetail,
+  GeoDistrictChangeNational,
 } from '@stats47/gis';
 
 const SpatialMap = dynamic(
@@ -156,6 +160,8 @@ function GeoSpatialEvidenceExplorerState({
     geography: 'mesh' as const,
     dataVersion,
   };
+  // 市区町村の中の分析の manifest は全国の集計 (線の感度など) を持つ。parser が形を検証済み。
+  const districtNational = (manifest as { national?: GeoDistrictChangeNational }).national;
   useEffect(() => {
     let active = true;
     const timeout = setTimeout(() => {
@@ -424,6 +430,39 @@ function GeoSpatialEvidenceExplorerState({
               {...districtChangeMunicipalityTable(detail)}
             />
           </div>
+          <ul className="mt-3 space-y-1 text-sm text-muted-foreground">
+            {districtChangeMunicipalityNotes(detail).map((note) => (
+              <li key={note}>{note}</li>
+            ))}
+          </ul>
+        </PanelGrid>
+      ) : null}
+      {detail && !loading && detail.slug === 'population-district-change' ? (
+        <PanelGrid data-testid="district-sensitivity">
+          <SectionHeader
+            as="h3"
+            title={`${detail.areaName}の区画人口の規模と、線の引き方による違い`}
+            description="区画の数の割合は人口の割合ではありません。「半分以下」の線を動かすと、割合が最も高い県は入れ替わります。"
+            hideRule
+          />
+          <div className="overflow-x-auto">
+            <ValueTable
+              className="whitespace-nowrap"
+              scrollRegion
+              ariaLabel={`${detail.areaName}の区画人口の規模別の割合`}
+              {...districtChangeBandTable(detail)}
+            />
+          </div>
+          {districtNational ? (
+            <div className="mt-4 overflow-x-auto">
+              <ValueTable
+                className="whitespace-nowrap"
+                scrollRegion
+                ariaLabel="半分以下とする線の引き方による割合の違い"
+                {...districtChangeSensitivityTable(detail, districtNational)}
+              />
+            </div>
+          ) : null}
         </PanelGrid>
       ) : null}
       <div className="mt-4 flex flex-wrap gap-4 text-sm" {...navSurfaceProps('geo_evidence')}>

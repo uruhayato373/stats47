@@ -8,6 +8,7 @@ import {
 import {
   DISTRICT_CHANGE_ATTRIBUTION,
   DISTRICT_CHANGE_DEFINITION,
+  DISTRICT_CHANGE_SOURCE_CODE_LABELS,
 } from './district-change-definition';
 import {
   DISTRICT_CHANGE_M1000_FILES,
@@ -21,8 +22,8 @@ import type {
 } from './snapshot';
 
 /**
- * 市区町村の中で人口が残る地区・減る地区。
- * 500mメッシュ別将来推計人口 (m500r6-24) の区画を 2020→2050 年の変化で 4 区分に分け、原典の市町村コードで集計する。
+ * 市区町村の中で人口が残る地区・推計が1人未満になる地区。
+ * 500mメッシュ別将来推計人口 (m500r6-24) の区画を 2020→2050 年の変化で 5 区分に分け、原典の市町村コードで集計する。
  * 1kmメッシュ (mesh1000r6-24) は、500m を親メッシュへ足し上げた値が既存の分析の分母に戻るかの照合に使う。
  * 人口は原典の小数 4 桁を 1 万倍した整数で足し、区分の境界も整数で判定する。
  */
@@ -30,13 +31,26 @@ export const DISTRICT_CHANGE_SLUG = DISTRICT_CHANGE_DEFINITION.slug;
 export const DISTRICT_CHANGE_DATA_VERSION = DISTRICT_CHANGE_DEFINITION.dataVersion;
 export const DISTRICT_CHANGE_PRIMARY_METRIC_KEY =
   DISTRICT_CHANGE_DEFINITION.primaryMetricKey;
-/** 区分の番号 = 配列の位置。3 (1人未満) と 2 (半減以上) を合わせて「半分以下」と数える。 */
+/** 区分の番号 = 配列の位置。2〜4 を合わせて「半分以下」、3〜4 を合わせて「1人未満」と数える。 */
 export const DISTRICT_CHANGE_CLASS_LABELS = [
   '維持・増加',
   '減少（半減未満）',
   '半減以上',
-  '1人未満',
+  '1人未満（0人を除く）',
+  '0人（原典値）',
 ] as const;
+/** 2020年の区画人口の規模。下限以上・次の下限未満 (人)。小さい区画ほど小さな人数の変化で区分が変わる。 */
+export const DISTRICT_CHANGE_POPULATION_BANDS = [
+  { label: '5人未満', min: 0 },
+  { label: '5人以上20人未満', min: 5 },
+  { label: '20人以上100人未満', min: 20 },
+  { label: '100人以上500人未満', min: 100 },
+  { label: '500人以上', min: 500 },
+] as const;
+/** 「半分以下」とする線を 2020 年人口の何倍に置くかの感度 (10 倍の整数で持つ)。0.5 が主指標。 */
+export const DISTRICT_CHANGE_SENSITIVITY_TENTHS = [3, 4, 5, 6, 7] as const;
+/** 区画がこの数に満たない市区町村は、割合を参考値とし、比べる対象にしない。 */
+export const DISTRICT_CHANGE_MIN_COMPARABLE_MESHES = 20;
 /**
  * 定義 = 区分と検証の関数・配信定義・承認済み入力・生成スクリプト (リポジトリのルートからのパス)。
  * manifest の definitionSha256 はこの順に連結した本文の SHA-256。変更後に再生成していない生成物は監査が止める。
@@ -52,6 +66,7 @@ export const DISTRICT_CHANGE_PARENT_TOLERANCE = 0.001;
 const SCALE = 10000;
 const PARENT_TOLERANCE_SCALED = DISTRICT_CHANGE_PARENT_TOLERANCE * SCALE;
 const DETAIL_MAX_BYTES = 5_000_000;
+const CLASS_COUNT = DISTRICT_CHANGE_CLASS_LABELS.length;
 const COLUMNS = [
   'meshId',
   'municipalityCode',
@@ -61,7 +76,7 @@ const COLUMNS = [
   'secrecy2050',
 ] as const;
 
-export type GeoDistrictChangeClass = 0 | 1 | 2 | 3;
+export type GeoDistrictChangeClass = 0 | 1 | 2 | 3 | 4;
 /** 2050年の秘匿記号。0=なし 1=秘匿メッシュ(*) 2=合算先メッシュ(@)。年齢階級別人口にだけ掛かり、総数には掛からない。 */
 export type GeoDistrictChangeSecrecy = 0 | 1 | 2;
 /** [meshId(9桁の2分の1地域メッシュ), municipalityCode(原典SHICODE。またがる区画は_区切り), population2020, population2050, changeClass, secrecy2050] */
@@ -73,7 +88,7 @@ export type GeoDistrictChangeMesh = readonly [
   changeClass: GeoDistrictChangeClass,
   secrecy2050: GeoDistrictChangeSecrecy,
 ];
-type ClassCounts = readonly [number, number, number, number];
+type ClassCounts = readonly [number, number, number, number, number];
 
 export interface GeoDistrictChangeClassSummary {
   readonly label: string;
@@ -87,13 +102,38 @@ export interface GeoDistrictChangeGroup {
   readonly population2050: number;
   readonly populationChangeRate: number | null;
   readonly classMeshCounts: ClassCounts;
+  /** 半分以下になる区画 (区分 2〜4) の数の割合。 */
   readonly halvedMeshShare: number | null;
+  /** 半分以下になる区画に住んでいた 2020 年人口の割合。区画の割合と並べて読む。 */
+  readonly halvedPopulationShare2020: number | null;
 }
 export interface GeoDistrictChangeMunicipality extends GeoDistrictChangeGroup {
   /** 原典の市町村コード (2023年時点)。 */
   readonly code: string;
-  /** 現行の市区町村の一覧にあれば名称。無いコードは null。 */
+  /** 現行の市区町村の一覧の名称、または一覧に無い原典コードの呼び方。どちらにも無ければ null。 */
   readonly name: string | null;
+  /** 一覧に無い原典コードの注 (複数市町村の合算・旧区コード)。それ以外は null。 */
+  readonly note: string | null;
+  /** この市区町村を含む「またがる区画」の数。相手の市区町村の行にも同じ区画を数える。 */
+  readonly straddlingMeshCount: number;
+  readonly straddlingPopulation2020: number;
+  /** またがる区画の 2020 年人口 / (この行の人口 + またがる区画の人口)。この行に入っていない人口の目安。 */
+  readonly straddlingPopulationShare2020: number | null;
+  /** 区画が 20 以上あり、割合を比べる対象にできるか。 */
+  readonly comparable: boolean;
+}
+export interface GeoDistrictChangeBand {
+  readonly label: string;
+  readonly meshCount: number;
+  readonly halvedMeshCount: number;
+  readonly halvedMeshShare: number | null;
+  readonly population2020: number;
+}
+export interface GeoDistrictChangeSensitivity {
+  /** 「半分以下」とする線 (2050 年人口 ≦ 2020 年人口 × ratio。1 人未満は常に含む)。 */
+  readonly ratio: number;
+  readonly meshCount: number;
+  readonly meshShare: number | null;
 }
 export interface GeoDistrictChangeConservation {
   readonly parentMeshCount: number;
@@ -113,10 +153,12 @@ export interface GeoDistrictChangeSummary {
   readonly classes: readonly GeoDistrictChangeClassSummary[];
   readonly halvedMeshCount: number;
   readonly halvedMeshShare: number | null;
-  readonly vanishingMeshShare: number | null;
-  readonly maintainedMeshShare: number | null;
   readonly halvedPopulationShare2020: number | null;
-  readonly zeroPopulationMeshCount2050: number;
+  readonly belowOneMeshShare: number | null;
+  readonly zeroPopulationMeshShare: number | null;
+  readonly maintainedMeshShare: number | null;
+  readonly populationBands: readonly GeoDistrictChangeBand[];
+  readonly sensitivity: readonly GeoDistrictChangeSensitivity[];
   readonly secrecyMeshCount2050: number;
   readonly municipalityCount: number;
   readonly conservation: GeoDistrictChangeConservation;
@@ -134,6 +176,28 @@ export interface GeoDistrictChangePrefDetail {
   /** 2つ以上の市区町村にまたがる区画。どの市区町村の行にも入れない。 */
   readonly straddling: GeoDistrictChangeGroup;
   readonly summary: GeoDistrictChangeSummary;
+}
+/** 全国の集計。manifest に置き、県詳細からの再計算と一致することを監査する。 */
+export interface GeoDistrictChangeNational {
+  readonly meshCount: number;
+  readonly population2020: number;
+  readonly population2050: number;
+  readonly classes: readonly GeoDistrictChangeClassSummary[];
+  readonly halvedMeshCount: number;
+  readonly halvedMeshShare: number | null;
+  readonly halvedPopulationShare2020: number | null;
+  readonly populationBands: readonly GeoDistrictChangeBand[];
+  /** 線の引き方ごとの全国の割合と、割合が高い順の上位 3 県。 */
+  readonly sensitivity: readonly (GeoDistrictChangeSensitivity & {
+    readonly topAreaCodes: readonly string[];
+  })[];
+  /** 線の引き方ごとの県別の割合 (%)。県コード順。meshShares の並びは sensitivity の ratio と同じ。 */
+  readonly sensitivityByArea: readonly {
+    readonly areaCode: string;
+    readonly meshShares: readonly (number | null)[];
+  }[];
+  /** 県別の「半分以下になる区画の割合」と「人口増減率」の順位相関 (スピアマン)。 */
+  readonly rankCorrelationWithPopulationChange: number;
 }
 
 export interface DistrictChangeSourceCell {
@@ -179,16 +243,38 @@ export function districtChangeScaled(population: unknown): number | null {
 
 /**
  * 2020→2050年の変化の区分 (1万倍の整数で判定)。上から順に当てはめる。
- * 3=2050年が1人未満 / 2=2050年が2020年の半分以下 / 1=2020年を下回る / 0=維持・増加。
+ * 4=2050年が0人 / 3=0人を超え1人未満 / 2=2050年が2020年の半分以下 / 1=2020年を下回る / 0=維持・増加。
  */
 export function districtChangeClass(
   population2020Scaled: number,
   population2050Scaled: number
 ): GeoDistrictChangeClass {
+  if (population2050Scaled === 0) return 4;
   if (population2050Scaled < SCALE) return 3;
   if (population2050Scaled * 2 <= population2020Scaled) return 2;
   if (population2050Scaled < population2020Scaled) return 1;
   return 0;
+}
+
+/** 線を 2020 年人口の tenths/10 倍に置いたとき「以下」に入るか。1 人未満は線に関係なく入る (0.5 倍は主指標と同じ)。 */
+export function districtChangeBelowRatio(
+  population2020Scaled: number,
+  population2050Scaled: number,
+  tenths: number
+): boolean {
+  return (
+    population2050Scaled < SCALE ||
+    population2050Scaled * 10 <= population2020Scaled * tenths
+  );
+}
+
+/** 2020年の区画人口の規模 (DISTRICT_CHANGE_POPULATION_BANDS の位置)。 */
+export function districtChangePopulationBand(population2020Scaled: number): number {
+  let band = 0;
+  DISTRICT_CHANGE_POPULATION_BANDS.forEach((item, index) => {
+    if (population2020Scaled >= item.min * SCALE) band = index;
+  });
+  return band;
 }
 
 /** 9桁の2分の1地域メッシュコードの境界 [西, 南, 東, 北] (度)。日本の範囲外・不正なコードは null。 */
@@ -212,28 +298,36 @@ interface GroupAccumulator {
   meshCount: number;
   population2020: number;
   population2050: number;
-  classMeshCounts: [number, number, number, number];
+  halvedPopulation2020: number;
+  classMeshCounts: [number, number, number, number, number];
 }
 const emptyGroup = (): GroupAccumulator => ({
   meshCount: 0,
   population2020: 0,
   population2050: 0,
-  classMeshCounts: [0, 0, 0, 0],
+  halvedPopulation2020: 0,
+  classMeshCounts: [0, 0, 0, 0, 0],
 });
+const halvedCount = (counts: readonly number[]) => counts[2]! + counts[3]! + counts[4]!;
 const toGroup = (group: GroupAccumulator): GeoDistrictChangeGroup => ({
   meshCount: group.meshCount,
   population2020: unscale(group.population2020),
   population2050: unscale(group.population2050),
   populationChangeRate: changeRate(group.population2020, group.population2050),
   classMeshCounts: group.classMeshCounts,
-  halvedMeshShare: share(
-    group.classMeshCounts[2] + group.classMeshCounts[3],
-    group.meshCount
-  ),
+  halvedMeshShare: share(halvedCount(group.classMeshCounts), group.meshCount),
+  halvedPopulationShare2020: share(group.halvedPopulation2020, group.population2020),
+});
+const toBand = (label: string, band: readonly [number, number, number]) => ({
+  label,
+  meshCount: band[0],
+  halvedMeshCount: band[1],
+  halvedMeshShare: share(band[1], band[0]),
+  population2020: unscale(band[2]),
 });
 
 /**
- * メッシュ行から、配信する集計 (区分・市区町村・またがり・県合計) を決定的に再計算する。
+ * メッシュ行から、配信する集計 (区分・市区町村・またがり・人口規模・線の感度・県合計) を決定的に再計算する。
  * 生成と配信JSONの検証の両方がこの関数を使う。行の形が不正なら null。
  */
 export function summarizeDistrictChange(
@@ -242,11 +336,14 @@ export function summarizeDistrictChange(
 ) {
   const classes = DISTRICT_CHANGE_CLASS_LABELS.map(() => emptyGroup());
   const municipalities = new Map<string, GroupAccumulator>();
+  /** 市区町村ごとの、その市区町村を含む「またがる区画」の [数, 2020年人口]。 */
+  const straddlingBy = new Map<string, [number, number]>();
   const straddling = emptyGroup();
   const total = emptyGroup();
+  const bands = DISTRICT_CHANGE_POPULATION_BANDS.map(() => [0, 0, 0] as [number, number, number]);
+  const sensitivity = DISTRICT_CHANGE_SENSITIVITY_TENTHS.map(() => 0);
   const parents = new Set<string>();
   const ids = new Set<string>();
-  let zeroPopulationMeshCount2050 = 0;
   let secrecyMeshCount2050 = 0;
   let previousId = '';
   for (const row of meshes) {
@@ -275,20 +372,35 @@ export function summarizeDistrictChange(
     previousId = meshId;
     ids.add(meshId);
     parents.add(meshId.slice(0, 8));
-    if (p2050 === 0) zeroPopulationMeshCount2050 += 1;
     if (secrecy !== 0) secrecyMeshCount2050 += 1;
+    const klass = districtChangeClass(p2020, p2050);
+    const halved = klass >= 2;
     let group = straddling;
-    if (!isStraddlingMunicipalityCode(code)) {
+    if (isStraddlingMunicipalityCode(code)) {
+      for (const part of new Set(code.split('_'))) {
+        const entry = straddlingBy.get(part) ?? [0, 0];
+        entry[0] += 1;
+        entry[1] += p2020;
+        straddlingBy.set(part, entry);
+      }
+    } else {
       group = municipalities.get(code) ?? emptyGroup();
       municipalities.set(code, group);
     }
-    const klass = districtChangeClass(p2020, p2050);
     for (const target of [total, classes[klass]!, group]) {
       target.meshCount += 1;
       target.population2020 += p2020;
       target.population2050 += p2050;
+      if (halved) target.halvedPopulation2020 += p2020;
       target.classMeshCounts[klass] += 1;
     }
+    const band = bands[districtChangePopulationBand(p2020)]!;
+    band[0] += 1;
+    if (halved) band[1] += 1;
+    band[2] += p2020;
+    DISTRICT_CHANGE_SENSITIVITY_TENTHS.forEach((tenths, index) => {
+      if (districtChangeBelowRatio(p2020, p2050, tenths)) sensitivity[index]! += 1;
+    });
   }
   return {
     total,
@@ -296,9 +408,11 @@ export function summarizeDistrictChange(
     municipalities: [...municipalities.entries()].sort(([a], [b]) =>
       a < b ? -1 : a > b ? 1 : 0
     ),
+    straddlingBy,
     straddling,
+    bands,
+    sensitivity,
     parentMeshCount: parents.size,
-    zeroPopulationMeshCount2050,
     secrecyMeshCount2050,
   };
 }
@@ -362,6 +476,98 @@ export function reconcileDistrictChangeParents(
   };
 }
 
+type Recomputed = NonNullable<ReturnType<typeof summarizeDistrictChange>>;
+
+/** 市区町村の行。名称は現行の一覧、無ければ原典コードの呼び方 (合算・旧区コードには注を付ける)。 */
+function municipalityRows(
+  s: Recomputed,
+  nameOf: (code: string) => string | null
+): GeoDistrictChangeMunicipality[] {
+  return s.municipalities.map(([code, group]) => {
+    const [straddlingMeshCount, straddlingPopulation] = s.straddlingBy.get(code) ?? [0, 0];
+    const source = DISTRICT_CHANGE_SOURCE_CODE_LABELS[code];
+    return {
+      code,
+      name: nameOf(code) ?? source?.name ?? null,
+      note: source?.note ?? null,
+      ...toGroup(group),
+      straddlingMeshCount,
+      straddlingPopulation2020: unscale(straddlingPopulation),
+      straddlingPopulationShare2020: share(
+        straddlingPopulation,
+        group.population2020 + straddlingPopulation
+      ),
+      comparable: group.meshCount >= DISTRICT_CHANGE_MIN_COMPARABLE_MESHES,
+    };
+  });
+}
+
+function summaryOf(
+  s: Recomputed,
+  parent: Omit<
+    GeoDistrictChangeConservation,
+    'parentMatches' | 'classSumMatches' | 'municipalitySumMatches'
+  >
+): GeoDistrictChangeSummary {
+  const halved = halvedCount(s.total.classMeshCounts);
+  const sumOf = (groups: readonly GroupAccumulator[]) =>
+    groups.reduce(
+      (sum, g) => [sum[0] + g.meshCount, sum[1] + g.population2020, sum[2] + g.population2050],
+      [0, 0, 0]
+    );
+  const matches = (sum: readonly number[]) =>
+    sum[0] === s.total.meshCount &&
+    sum[1] === s.total.population2020 &&
+    sum[2] === s.total.population2050;
+  const nearTotal = (parentPopulation: number, total: number) =>
+    Math.abs((districtChangeScaled(parentPopulation) ?? Number.NaN) - total) <=
+    PARENT_TOLERANCE_SCALED * parent.parentMeshCount;
+  return {
+    meshCount: s.total.meshCount,
+    population2020: unscale(s.total.population2020),
+    population2050: unscale(s.total.population2050),
+    populationChangeRate: changeRate(s.total.population2020, s.total.population2050),
+    classes: s.classes.map((group, index) => ({
+      label: DISTRICT_CHANGE_CLASS_LABELS[index]!,
+      meshCount: group.meshCount,
+      population2020: unscale(group.population2020),
+      population2050: unscale(group.population2050),
+    })),
+    halvedMeshCount: halved,
+    halvedMeshShare: share(halved, s.total.meshCount),
+    halvedPopulationShare2020: share(s.total.halvedPopulation2020, s.total.population2020),
+    belowOneMeshShare: share(
+      s.classes[3]!.meshCount + s.classes[4]!.meshCount,
+      s.total.meshCount
+    ),
+    zeroPopulationMeshShare: share(s.classes[4]!.meshCount, s.total.meshCount),
+    maintainedMeshShare: share(s.classes[0]!.meshCount, s.total.meshCount),
+    populationBands: s.bands.map((band, index) =>
+      toBand(DISTRICT_CHANGE_POPULATION_BANDS[index]!.label, band)
+    ),
+    sensitivity: DISTRICT_CHANGE_SENSITIVITY_TENTHS.map((tenths, index) => ({
+      ratio: tenths / 10,
+      meshCount: s.sensitivity[index]!,
+      meshShare: share(s.sensitivity[index]!, s.total.meshCount),
+    })),
+    secrecyMeshCount2050: s.secrecyMeshCount2050,
+    municipalityCount: s.municipalities.length,
+    conservation: {
+      ...parent,
+      parentMatches:
+        parent.parentMeshCount === s.parentMeshCount &&
+        parent.maxParentDifference2020 <= DISTRICT_CHANGE_PARENT_TOLERANCE &&
+        parent.maxParentDifference2050 <= DISTRICT_CHANGE_PARENT_TOLERANCE &&
+        nearTotal(parent.parentPopulation2020, s.total.population2020) &&
+        nearTotal(parent.parentPopulation2050, s.total.population2050),
+      classSumMatches: matches(sumOf(s.classes)),
+      municipalitySumMatches: matches(
+        sumOf([...s.municipalities.map(([, group]) => group), s.straddling])
+      ),
+    },
+  };
+}
+
 /** 入力を書き換えずに県別の途中artifactを組み立てる。不正な区画・重複・親メッシュ不一致は例外。 */
 export function buildDistrictChangePrefDetail(input: {
   readonly generatedAt: string;
@@ -410,83 +616,18 @@ export function buildDistrictChangePrefDetail(input: {
     meshMethod: 'mesh-code-hierarchy',
     columns: COLUMNS,
     meshes,
-    municipalities: summary.municipalities.map(([code, group]) => ({
-      code,
-      name: input.municipalityNames.get(code) ?? null,
-      ...toGroup(group),
-    })),
+    municipalities: municipalityRows(
+      summary,
+      (code) => input.municipalityNames.get(code) ?? null
+    ),
     straddling: toGroup(summary.straddling),
     summary: summaryOf(summary, parent),
   };
 }
 
-type Recomputed = NonNullable<ReturnType<typeof summarizeDistrictChange>>;
-function summaryOf(
-  s: Recomputed,
-  parent: Omit<
-    GeoDistrictChangeConservation,
-    'parentMatches' | 'classSumMatches' | 'municipalitySumMatches'
-  >
-): GeoDistrictChangeSummary {
-  const halved = s.classes[2]!.meshCount + s.classes[3]!.meshCount;
-  const sumOf = (groups: readonly GroupAccumulator[]) =>
-    groups.reduce(
-      (sum, g) => [sum[0] + g.meshCount, sum[1] + g.population2020, sum[2] + g.population2050],
-      [0, 0, 0]
-    );
-  const matches = (sum: readonly number[]) =>
-    sum[0] === s.total.meshCount &&
-    sum[1] === s.total.population2020 &&
-    sum[2] === s.total.population2050;
-  return {
-    meshCount: s.total.meshCount,
-    population2020: unscale(s.total.population2020),
-    population2050: unscale(s.total.population2050),
-    populationChangeRate: changeRate(s.total.population2020, s.total.population2050),
-    classes: s.classes.map((group, index) => ({
-      label: DISTRICT_CHANGE_CLASS_LABELS[index]!,
-      meshCount: group.meshCount,
-      population2020: unscale(group.population2020),
-      population2050: unscale(group.population2050),
-    })),
-    halvedMeshCount: halved,
-    halvedMeshShare: share(halved, s.total.meshCount),
-    vanishingMeshShare: share(s.classes[3]!.meshCount, s.total.meshCount),
-    maintainedMeshShare: share(s.classes[0]!.meshCount, s.total.meshCount),
-    halvedPopulationShare2020: share(
-      s.classes[2]!.population2020 + s.classes[3]!.population2020,
-      s.total.population2020
-    ),
-    zeroPopulationMeshCount2050: s.zeroPopulationMeshCount2050,
-    secrecyMeshCount2050: s.secrecyMeshCount2050,
-    municipalityCount: s.municipalities.length,
-    conservation: {
-      ...parent,
-      parentMatches:
-        parent.parentMeshCount === s.parentMeshCount &&
-        parent.maxParentDifference2020 <= DISTRICT_CHANGE_PARENT_TOLERANCE &&
-        parent.maxParentDifference2050 <= DISTRICT_CHANGE_PARENT_TOLERANCE &&
-        Math.abs(
-          (districtChangeScaled(parent.parentPopulation2020) ?? Number.NaN) -
-            s.total.population2020
-        ) <=
-          PARENT_TOLERANCE_SCALED * parent.parentMeshCount &&
-        Math.abs(
-          (districtChangeScaled(parent.parentPopulation2050) ?? Number.NaN) -
-            s.total.population2050
-        ) <=
-          PARENT_TOLERANCE_SCALED * parent.parentMeshCount,
-      classSumMatches: matches(sumOf(s.classes)),
-      municipalitySumMatches: matches(
-        sumOf([...s.municipalities.map(([, group]) => group), s.straddling])
-      ),
-    },
-  };
-}
-
 /**
- * 県別途中artifactを検証する。メッシュ行から区分・市区町村・県合計を再計算して配信値と完全一致を要求し、
- * 1kmメッシュの合計との照合が許容差に収まることを確かめる (manifest・集計行との突合は呼び出し側)。
+ * 県別途中artifactを検証する。メッシュ行から区分・市区町村・人口規模・線の感度・県合計を再計算して配信値と
+ * 完全一致を要求し、1kmメッシュの合計との照合が許容差に収まることを確かめる (manifest・集計行との突合は呼び出し側)。
  */
 export function parseGeoDistrictChangePrefDetail(
   value: unknown,
@@ -528,13 +669,16 @@ export function parseGeoDistrictChangePrefDetail(
     to2DigitPrefCode(expectedAreaCode)
   );
   if (!recomputed) return null;
-  // 名称は一覧からの表示用。コードと数値は再計算と一致させ、名称は文字列か null だけを許す。
-  const names = value.municipalities.map((row) =>
-    record(row) && (row.name === null || (typeof row.name === 'string' && row.name.trim() !== ''))
-      ? row.name
-      : undefined
-  );
-  if (names.some((name) => name === undefined)) return null;
+  // 現行の一覧からの名称は文字列か null を許す。一覧に無い原典コードの呼び方と注は、定義と一致させる。
+  const names = new Map<string, string | null>();
+  for (const row of value.municipalities) {
+    if (!record(row) || typeof row.code !== 'string') return null;
+    if (row.name !== null && (typeof row.name !== 'string' || row.name.trim() === ''))
+      return null;
+    const source = DISTRICT_CHANGE_SOURCE_CODE_LABELS[row.code];
+    if (source && row.name !== source.name) return null;
+    names.set(row.code, row.name as string | null);
+  }
   const conservation = value.summary.conservation;
   const parent = {
     parentMeshCount: conservation.parentMeshCount,
@@ -552,11 +696,8 @@ export function parseGeoDistrictChangePrefDetail(
   )
     return null;
   const expected = {
-    municipalities: recomputed.municipalities.map(([code, group], index) => ({
-      code,
-      name: names[index],
-      ...toGroup(group),
-    })),
+    // 名称は配信値を使う。原典コードの呼び方は上で定義と照合済みなので、municipalityRows の補完と食い違わない。
+    municipalities: municipalityRows(recomputed, (code) => names.get(code) ?? null),
     straddling: toGroup(recomputed.straddling),
     summary: summaryOf(recomputed, parent as Parameters<typeof summaryOf>[1]),
   };
@@ -580,9 +721,10 @@ export function districtChangeAggregateValues(
   const s = detail.summary;
   return {
     halvedMeshShare: s.halvedMeshShare,
-    vanishingMeshShare: s.vanishingMeshShare,
-    maintainedMeshShare: s.maintainedMeshShare,
     halvedPopulationShare2020: s.halvedPopulationShare2020,
+    belowOneMeshShare: s.belowOneMeshShare,
+    zeroPopulationMeshShare: s.zeroPopulationMeshShare,
+    maintainedMeshShare: s.maintainedMeshShare,
     inhabitedMeshCount: s.meshCount,
     population2020: s.population2020,
     population2050: s.population2050,
@@ -605,6 +747,139 @@ export function assertGeoDistrictChangeConservation(
     Object.entries(expected).some(([key, value]) => row.values[key] !== value)
   )
     throw new Error(`${detail.areaCode}: DistrictChange detail/aggregate conservation failed`);
+}
+
+/** 同じ値に平均の順位を付ける (小さい順に 1 から)。 */
+function averageRanks(values: readonly number[]): number[] {
+  const order = values.map((_, index) => index).sort((a, b) => values[a]! - values[b]!);
+  const ranks = new Array<number>(values.length).fill(0);
+  for (let i = 0; i < order.length; ) {
+    let j = i;
+    while (j + 1 < order.length && values[order[j + 1]!] === values[order[i]!]) j += 1;
+    for (let k = i; k <= j; k += 1) ranks[order[k]!] = (i + j) / 2 + 1;
+    i = j + 1;
+  }
+  return ranks;
+}
+
+/** スピアマンの順位相関係数 (小数 2 桁)。 */
+export function districtChangeRankCorrelation(
+  a: readonly number[],
+  b: readonly number[]
+): number {
+  const ra = averageRanks(a);
+  const rb = averageRanks(b);
+  const mean = (xs: readonly number[]) => xs.reduce((sum, x) => sum + x, 0) / xs.length;
+  const ma = mean(ra);
+  const mb = mean(rb);
+  let covariance = 0;
+  let va = 0;
+  let vb = 0;
+  for (let i = 0; i < ra.length; i += 1) {
+    covariance += (ra[i]! - ma) * (rb[i]! - mb);
+    va += (ra[i]! - ma) ** 2;
+    vb += (rb[i]! - mb) ** 2;
+  }
+  return round2(covariance / Math.sqrt(va * vb));
+}
+
+/** 県詳細 (県コード順) から全国の集計を作る。生成と監査が同じ関数を使い、manifest の値と完全一致を要求する。 */
+export function summarizeDistrictChangeNational(
+  details: readonly GeoDistrictChangePrefDetail[]
+): GeoDistrictChangeNational {
+  const scaled = (value: number) => districtChangeScaled(value) ?? Number.NaN;
+  const classes = DISTRICT_CHANGE_CLASS_LABELS.map(() => [0, 0, 0]);
+  const bands = DISTRICT_CHANGE_POPULATION_BANDS.map(() => [0, 0, 0] as [number, number, number]);
+  const sensitivity = DISTRICT_CHANGE_SENSITIVITY_TENTHS.map(() => 0);
+  let meshCount = 0;
+  let population2020 = 0;
+  let population2050 = 0;
+  let halvedPopulation2020 = 0;
+  for (const detail of details) {
+    const s = detail.summary;
+    meshCount += s.meshCount;
+    population2020 += scaled(s.population2020);
+    population2050 += scaled(s.population2050);
+    s.classes.forEach((row, index) => {
+      classes[index]![0]! += row.meshCount;
+      classes[index]![1]! += scaled(row.population2020);
+      classes[index]![2]! += scaled(row.population2050);
+      if (index >= 2) halvedPopulation2020 += scaled(row.population2020);
+    });
+    s.populationBands.forEach((row, index) => {
+      bands[index]![0] += row.meshCount;
+      bands[index]![1] += row.halvedMeshCount;
+      bands[index]![2] += scaled(row.population2020);
+    });
+    s.sensitivity.forEach((row, index) => {
+      sensitivity[index]! += row.meshCount;
+    });
+  }
+  const halved = classes[2]![0]! + classes[3]![0]! + classes[4]![0]!;
+  return {
+    meshCount,
+    population2020: unscale(population2020),
+    population2050: unscale(population2050),
+    classes: classes.map((row, index) => ({
+      label: DISTRICT_CHANGE_CLASS_LABELS[index]!,
+      meshCount: row[0]!,
+      population2020: unscale(row[1]!),
+      population2050: unscale(row[2]!),
+    })),
+    halvedMeshCount: halved,
+    halvedMeshShare: share(halved, meshCount),
+    halvedPopulationShare2020: share(halvedPopulation2020, population2020),
+    populationBands: bands.map((band, index) =>
+      toBand(DISTRICT_CHANGE_POPULATION_BANDS[index]!.label, band)
+    ),
+    sensitivity: DISTRICT_CHANGE_SENSITIVITY_TENTHS.map((tenths, index) => ({
+      ratio: tenths / 10,
+      meshCount: sensitivity[index]!,
+      meshShare: share(sensitivity[index]!, meshCount),
+      // 割合が高い順の上位 3 県。同じ値は県コード順。
+      topAreaCodes: [...details]
+        .sort(
+          (a, b) =>
+            (b.summary.sensitivity[index]!.meshShare ?? -1) -
+              (a.summary.sensitivity[index]!.meshShare ?? -1) ||
+            (a.areaCode < b.areaCode ? -1 : 1)
+        )
+        .slice(0, 3)
+        .map((detail) => detail.areaCode),
+    })),
+    sensitivityByArea: details.map((detail) => ({
+      areaCode: detail.areaCode,
+      meshShares: detail.summary.sensitivity.map((row) => row.meshShare),
+    })),
+    rankCorrelationWithPopulationChange: districtChangeRankCorrelation(
+      details.map((detail) => detail.summary.halvedMeshShare ?? 0),
+      details.map((detail) => detail.summary.populationChangeRate ?? 0)
+    ),
+  };
+}
+
+/**
+ * 全国の集計から作る注意点。県の並びを断定しないための文で、数値はすべて集計から入れる。
+ * item.json の caveats は「配信定義の注意点 + この関数の文」と一致することを監査する。
+ */
+export function districtChangeComputedCaveats(
+  national: GeoDistrictChangeNational,
+  areaNames: ReadonlyMap<string, string>
+): string[] {
+  const percent = (value: number | null) => (value === null ? '—' : `${value.toFixed(1)}%`);
+  const name = (code: string) => areaNames.get(code) ?? code;
+  const leaders = national.sensitivity.map((row) => name(row.topAreaCodes[0]!));
+  const lines = national.sensitivity
+    .map((row, index) => `${row.ratio}倍は${leaders[index]}`)
+    .join('、');
+  const main = national.sensitivity.find((row) => row.ratio === 0.5);
+  const first = national.populationBands[0]!;
+  const last = national.populationBands[national.populationBands.length - 1]!;
+  return [
+    `県の並びは「半分以下」の線の引き方で入れ替わる。線を2020年人口の0.3〜0.7倍の間で動かすと、割合が最も高い県は${lines}になる。0.5倍の上位は${(main?.topAreaCodes ?? []).map(name).join('・')}で、最大・最小の県を1つに断定しない。県ごとの値は、県を選ぶと地図の下の感度の表で確かめられる`,
+    `全国では、人口が半分以下になる区画は区画の${percent(national.halvedMeshShare)}だが、そこに住んでいた2020年人口は全体の${percent(national.halvedPopulationShare2020)}。2020年の人口が${first.label}の区画では${percent(first.halvedMeshShare)}、${last.label}の区画では${percent(last.halvedMeshShare)}が半分以下になる`,
+    `半分以下になる区画の割合は県の人口増減率とは別の指標で、県の順位の相関係数（スピアマン）は${national.rankCorrelationWithPopulationChange.toFixed(2)}。割合が高いことを、人口減少率が高いことと読み替えない`,
+  ];
 }
 
 const STAGE_GRAPH = [
@@ -630,6 +905,92 @@ const artifact = (x: unknown): x is Record<string, unknown> =>
   count(x.recordCount);
 const sumRecords = (files: readonly (readonly [string, number, string, number])[]) =>
   files.reduce((sum, file) => sum + file[3], 0);
+const percentOrNull = (x: unknown) =>
+  x === null || (typeof x === 'number' && Number.isFinite(x) && x >= 0 && x <= 100);
+
+/** manifest の全国の集計の形。数値そのものは監査が県詳細から再計算して照合する。 */
+function isNational(value: unknown, meshes: number): value is GeoDistrictChangeNational {
+  if (
+    !record(value) ||
+    !exactKeys(value, [
+      'meshCount',
+      'population2020',
+      'population2050',
+      'classes',
+      'halvedMeshCount',
+      'halvedMeshShare',
+      'halvedPopulationShare2020',
+      'populationBands',
+      'sensitivity',
+      'sensitivityByArea',
+      'rankCorrelationWithPopulationChange',
+    ]) ||
+    value.meshCount !== meshes ||
+    districtChangeScaled(value.population2020) === null ||
+    districtChangeScaled(value.population2050) === null ||
+    !count(value.halvedMeshCount) ||
+    !percentOrNull(value.halvedMeshShare) ||
+    !percentOrNull(value.halvedPopulationShare2020) ||
+    typeof value.rankCorrelationWithPopulationChange !== 'number' ||
+    Math.abs(value.rankCorrelationWithPopulationChange) > 1 ||
+    !Array.isArray(value.classes) ||
+    value.classes.length !== CLASS_COUNT ||
+    !Array.isArray(value.populationBands) ||
+    value.populationBands.length !== DISTRICT_CHANGE_POPULATION_BANDS.length ||
+    !Array.isArray(value.sensitivity) ||
+    value.sensitivity.length !== DISTRICT_CHANGE_SENSITIVITY_TENTHS.length ||
+    !Array.isArray(value.sensitivityByArea)
+  )
+    return false;
+  const classMeshes = value.classes.reduce(
+    (sum: number, row, index) =>
+      record(row) && row.label === DISTRICT_CHANGE_CLASS_LABELS[index] && count(row.meshCount)
+        ? sum + row.meshCount
+        : Number.NaN,
+    0
+  );
+  const bandMeshes = value.populationBands.reduce(
+    (sum: number, row, index) =>
+      record(row) &&
+      row.label === DISTRICT_CHANGE_POPULATION_BANDS[index]!.label &&
+      count(row.meshCount) &&
+      count(row.halvedMeshCount) &&
+      row.halvedMeshCount <= row.meshCount
+        ? sum + row.meshCount
+        : Number.NaN,
+    0
+  );
+  const sensitivityValid = value.sensitivity.every(
+    (row, index) =>
+      record(row) &&
+      row.ratio === DISTRICT_CHANGE_SENSITIVITY_TENTHS[index]! / 10 &&
+      count(row.meshCount) &&
+      row.meshCount <= meshes &&
+      percentOrNull(row.meshShare) &&
+      Array.isArray(row.topAreaCodes) &&
+      row.topAreaCodes.length === 3 &&
+      new Set(row.topAreaCodes).size === 3 &&
+      row.topAreaCodes.every((code) => PREFECTURE_AREA_CODES.includes(String(code)))
+  );
+  const main = value.sensitivity[DISTRICT_CHANGE_SENSITIVITY_TENTHS.indexOf(5)];
+  return (
+    classMeshes === meshes &&
+    bandMeshes === meshes &&
+    sensitivityValid &&
+    record(main) &&
+    main.meshCount === value.halvedMeshCount &&
+    value.sensitivityByArea.length === PREFECTURE_COUNT &&
+    value.sensitivityByArea.every(
+      (row, index) =>
+        record(row) &&
+        exactKeys(row, ['areaCode', 'meshShares']) &&
+        row.areaCode === PREFECTURE_AREA_CODES[index] &&
+        Array.isArray(row.meshShares) &&
+        row.meshShares.length === DISTRICT_CHANGE_SENSITIVITY_TENTHS.length &&
+        row.meshShares.every(percentOrNull)
+    )
+  );
+}
 
 /**
  * manifestを検証する。入力は承認済み集合 (district-change-inputs.ts) と順序まで完全一致、
@@ -650,6 +1011,7 @@ export function parseGeoDistrictChangeManifest(
       'stages',
       'aggregate',
       'quality',
+      'national',
       'attribution',
     ]) ||
     value.schemaVersion !== 1 ||
@@ -796,7 +1158,9 @@ export function parseGeoDistrictChangeManifest(
     q.derivedRecords !== meshes ||
     !same(recordCounts, [meshes, parents, meshes]) ||
     Number(q.halvedMeshes) > meshes ||
-    q.maxDetailBytes !== maxBytes
+    q.maxDetailBytes !== maxBytes ||
+    !isNational(value.national, meshes) ||
+    value.national.halvedMeshCount !== q.halvedMeshes
   )
     return null;
   return value as unknown as GeoAnalysisEvidenceManifest;
