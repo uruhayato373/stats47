@@ -100,6 +100,7 @@ updated: 2026-11-01
 - **事象**: `critic-findings-digest.mjs` は `promotedAt` より後の指摘だけを数える。11-28 に、格上げ済み (11-14 または 11-23) の 9 型 (region・chart-text・year・structure・value・definition・reader-value・causal・title-promise) が 3〜7 本の記事で再び出て、型ごとに 9 枚起票された (2026-11-30 に 1 枚へ統合)。規約か gate が書き手に効いていない。
 - **次**: 型ごとに、規約に入れただけ (article-writer への指示) か、quality-gate の機械検査かを一覧にする。機械で判定できる型 (year・value・title-promise など) から gate を足す。公開済み記事で誤検知 0 件を確かめてから blocker にする。
 - **完了条件**: 9 型それぞれに gate があるか、gate にしない理由が書かれ、次の digest で同じ型が minArticles 未満になる。
+- **2026-11-30 の実例 (value 型)**: swimming-pool-public-vs-total-general-project-investment は、散布図の source.json が pearsonR 0.908 なのに本文が「緩やかな相関・強い相関とまでは言えない」と書いていた。source.json の pearsonR と本文の相関の強さの語の食い違いは機械で止められる (quality-gate に足す候補)
 
 ### [RANKING-VIEW-CONSOLIDATE-FOLLOWUP-01] 見方違いのページの統合 (2026-11-25) で残した後片付けと、調査で見つけたランキングの不具合
 タグ: [サイト品質] [種類:改善] [実行:対話] [起票:2026-11-25] [領域:サイト]
