@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T09:28:19.939Z",
+  "updatedAt": "2026-11-30T11:01:12.339Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -17324,6 +17324,34 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-11-30T09:28:19.939Z"
+    },
+    "NOTE-CIRCULATION-LINK-FIX-01": {
+      "class": "impl-small",
+      "status": "open",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T11:01:12.339Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "skipped",
+          "turns": null,
+          "costUsd": null,
+          "gate": null,
+          "evidence": "2026-11-30 オーナー判断で撤退。監査 439 本で broken・non_https は 0。残る redirected 18 記事は 11-25 のページ統合で、301 で読者は開ける。missing_catalog_site_target 4 本も直さない",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": null
     }
   }
 }
