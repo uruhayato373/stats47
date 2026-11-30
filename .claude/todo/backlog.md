@@ -30,6 +30,8 @@ updated: 2026-11-01
 
 
 並び順が着手順。上限 10 枚 (DG081)。2026-11-01 の月次計画で 13 枚 → 8 枚に整理した後、同日のオーナー判断で Gemini 無料枠の復旧を追加し、子育ての2枚を 🟡 へ移し、家計調査の1枚を 🔴 に上げて 8 枚。サイト重点は家計調査へ変更、商品重点は製造品出荷額を維持。10 月の重点の残り・30 日超の未着手・維持領域のカードは 🟡 へ送った。
+- **全件の照合 (2026-11-30)**: 公開中の 2,170 件を照合し、県別の値・順位の食い違いは 18 件。値の桁違いは actual-income-worker-households-per-month (単位 1/1000)・doctor/physical-therapist-annual-income (10 倍)・convenience-store-sales・dairy-cattle-count で、残りは順位の 1〜2 ずれと丸め。公開前の監査は pref-data-mismatch を blocker で止める (古い公開分が残っている)
+- **追補 (2026-11-30・作り直しの担当の指摘)**: ① 公開前の監査は構造の値と最大値超えしか見ないので、地方内の最高・最低や件数の誤り (例: 非正規雇用率で最下位の県に「次ぐ」) が通る。ほかの公開中の解説にも同じ誤りがありうる ② 年収系 5 件と actual-income は最新年より古い年のままで、stale-year として作り直しに戻る見込み ③ [仮説] コンビニの 2 指標は暦年の年計なのに item の yearName が「年度」の可能性がある。検証: e-Stat の時間軸コードを確かめる
 
 ## 🟡 中 — 2〜3ヶ月以内
 
@@ -1515,6 +1517,7 @@ updated: 2026-11-01
 - **2026-11-30 (data-refresh run 46351816008)**: 依頼ファイルを消費する段が `git add -A packages/data-configs/src/expected-shape-anomaly.ts` で (2026-11-30 に `data/metrics/quality/shape-exceptions.ts` へ直した。main 反映後に効く) `fatal: pathspec ... did not match any files` を出す (`|| true` で run は成功)。ファイルが移ったのに workflow のパスが古い。現在の置き場へ直す
 - **2026-11-30 (data-refresh run 46352118805)**: 段「Regenerate official national series」が `nurse-salary: officialでは扱えないsource.kind: estat` で exit 1 になり、後に続く「Regenerate scoped ranking snapshots」が走らなかった (値の push は済んでいた)。(2026-11-30 に訂正) 止まるのは「R2 に公式の全国系列があるのに、今の設定では公式の作り方で作れない指標」で、古い系列を黙って残さないための意図的な止め。コードは変えない。nurse-salary は recipe を sampleCount に替えたので公式の作り方に当たらなくなった。系列を消すか作り方を替えるかを決める。今回は sync-snapshots の ranking-values を 2 指標で起動して補った (run 46352382555)
 - **追補 (2026-11-30)**: `check-agent-skill-consistency.cjs` が `audit-national-average-wording.mjs` と `audit-data-source-mismatch.mjs` を孤立と警告する
+- **追補 (2026-11-30)**: `npm run check-datasets -- --refs` が `data/sns/buzz-map/specs` の市区町村コード 01695〜01700 の参照切れを警告する
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
