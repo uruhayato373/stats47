@@ -746,16 +746,6 @@ updated: 2026-11-01
 - **完了条件**: 候補台帳が最新の公開物で判定し直され、P0 候補のうち少なくとも1件がブログまたは note の記事として公開され、その地図画像が SNS に投稿されている。
 - **2026-11-30 オーナー判断 (判断表)**: ブログのみ。理由: note は定義の連続性が未確認
 
-### [MEDIA-WORKSPACE-ORPHAN-02] 画像の品質記録 10 件が、在庫の索引に無い画像を指している (索引ありの media:check が落ちる)
-タグ: [インフラ・計測] [種類:不具合] [実行:対話] [検証:npm run media:state:pull && npm run media:check] [起票:2026-11-24] [領域:SNS]
-
-- **起点**: MEDIA-WORKSPACE-ORPHAN-01 を 2026-11-24 に閉じたとき (c164ae0e8 で 9 件を外した)、在庫の索引ありの状態での pass は未確認だった。同じ日に索引を取り直して (`npm run media:state:pull`。private R2 の状態は 2026-10-17 の push のまま) 流すと、`Orphan image: IMG-ea19010e6c9b25a368d42ad3` で落ちる。索引に無い画像を指す品質記録は 10 件 (ranking・bar 2・choropleth 2・boxplot 2・summary-card 2・table)。CI には索引が無いので CI では通る。
-- **次**: 10 件の画像 ID が、10-17 より後に作って索引へ push していない画像か、消えた画像かを確かめる。前者なら在庫の索引を作り直して push し、後者なら記録を外す。12 件は持ち主を確かめていない (MEDIA-WORKSPACE-ORPHAN-01 の記録)。
-- **完了条件**: 索引を取り直した状態で `npm run media:check` が通る。
-- **観測 (2026-11-25)**: 記事の書き直しラウンドの取り込み後も `npm run media:check` が同じ `Orphan image: IMG-ea19010e6c9b25a368d42ad3` で落ちる (起点 `bc5da6187` でも同じ。手元に在庫の索引がある Mac だけ)。契約テストの段 Verify article and image workspace が手元で落ちるのもこれ。
-- **進捗 (2026-11-25・b36ad0334)**: 10 件の持ち主を 10-16 の在庫から逆引きした。3 件 (`d1-kakei-prefecture-consumption`) は 10-24 に記事台帳から外した記事の画像で、記録を外した。残り 7 件 (volunteer-activity の 6 枚・`recovered-n80e58a01f660` の 1 枚) は画像は残っていて、在庫の索引が 27 本の記事で古いだけ。索引の作り直しと push (`node .claude/scripts/media/sync-image-inventory.mjs --all --apply`。R2 への書き込み) で `media:check` が通る見込みで、実行は未。
-- **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本。理由: 残り 7 件は索引が古いだけ
-
 ### [IMAGE-PUBLISHER-REMOVAL-01] 統計画像の生成経路から発行元表記（stats47・stats47.jp）を外し、地図をタイル・実形状の2型へ寄せる
 タグ: [SNS・マーケ] [種類:改善] [実行:対話] [起票:2026-11-02] [領域:SNS]
 - **2026-11-30 の棚卸し**: 次の 1 段: DataCard.tsx の発行元表記 4 か所を外す
@@ -1317,6 +1307,7 @@ updated: 2026-11-01
   - **完了条件**: 年度の指標を使う公開記事で、図の見出しが「YYYY年度」になっている (件数を再集計して 0 件)。
 - **範囲の追加 (2026-11-14)**: `d8db2df63` で calendar に直した 12 指標も対象に足す。表示 (「◯年度」から「◯年」) は R2 の再生成後に変わる。これらを「◯年度」と書いているブログ・note・商品の本文があるかは調べていない。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 (作り直せる生成物)。理由: 公開 R2 に年度の表記が残る
+- **R2 は済み (2026-11-30 確認)**: 4 コミットで直した 422 ファイルのうち、今も calendar で有効な 386 指標は公開 R2 の `app/ranking/<key>/values.json` の yearName に「年度」が 0 件。市区町村の 4 指標 (`app/municipalities/ranking/<key>/values.json`) も「年」。確認は 1 件ずつ curl して yearName を数えた。残りは ② の本文 (ブログ・AI 解説・note・Kindle) の「年度」表記の洗い出しと、統合した図の見出しの作り直し (193 記事)
 
 ### [THEME-DETAIL-CLIENT-PRELOAD-01] テーマ詳細が全テーマの client 部品を先読みしている (約 2,267KB) のを、route 別に分ける
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-11-14]
