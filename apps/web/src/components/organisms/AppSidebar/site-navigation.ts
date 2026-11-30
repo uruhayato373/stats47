@@ -43,6 +43,18 @@ export const REGION_NAV_ITEMS = [
   { key: 'municipalities', href: '/municipalities', label: '市区町村' },
 ] as const;
 
+/**
+ * 本文がテーマの一覧そのものになっているページ (テーマの一覧・全国のテーマ)。
+ * ここではサイドバーの「テーマ」グループを出さない。同じテーマのリンクが本文とサイドバーで 2 回並び、
+ * ページ品質の duplicate_link_ratio が error になった (2026-11-28 の監査で /themes 0.42・/japan 0.37)。
+ * 主要ナビの「テーマ」(/themes) は残るので、全テーマへは 1 手で入れる。
+ */
+export const THEME_INDEX_PATHS = ['/themes', '/japan'] as const;
+
+export function isThemeIndexPath(pathname: string): boolean {
+  return (THEME_INDEX_PATHS as readonly string[]).includes(normalize(pathname));
+}
+
 export const HOME_NAV_ITEM = { href: '/', label: 'ホーム' } as const;
 export const COMPARE_NAV_ITEM = {
   href: '/category/population/compare',

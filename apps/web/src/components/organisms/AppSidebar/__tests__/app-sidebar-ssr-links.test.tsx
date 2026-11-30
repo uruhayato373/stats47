@@ -115,6 +115,26 @@ describe('AppSidebar', () => {
     expect(active[0]).toHaveAttribute('aria-current', 'page');
   });
 
+  it.each(['/themes', '/japan'])(
+    '%s は本文がテーマの一覧なので、サイドバーのテーマのグループを出さない (本文との重複を避ける)',
+    (pathname) => {
+      navigation.pathname = pathname;
+      const { container } = render(<Shell />);
+      const sidebar = container.querySelector('[data-slot="sidebar"]');
+      expect(screen.queryByRole('button', { name: 'テーマ' })).toBeNull();
+      expect(sidebar?.querySelector(`a[href="${themeHref(NAV_THEMES[0].themeKey)}"]`)).toBeNull();
+      // 主要ナビの「テーマ」(/themes) とカテゴリは残る
+      expect(sidebar?.querySelector('a[href="/themes"]')).not.toBeNull();
+      expect(screen.getByRole('button', { name: 'カテゴリ' })).toBeInTheDocument();
+    }
+  );
+
+  it('テーマの個別ページ (/themes/<key>) ではテーマのグループを出す', () => {
+    navigation.pathname = themeHref(NAV_THEMES[0].themeKey);
+    render(<Shell />);
+    expect(screen.getByRole('button', { name: 'テーマ' })).toHaveAttribute('aria-expanded', 'true');
+  });
+
   it('テーマのグループは既定で開き、カテゴリは既定で閉じる (閉じてもリンクは DOM に残り、見出しで開ける)', async () => {
     const categoryHref = hrefFor('category', {
       categoryKey: RANKING_PROMINENCE_CATEGORIES[0].categoryKey,
