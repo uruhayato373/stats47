@@ -986,10 +986,7 @@ export const DATASETS = [
     schema: "config/schema/geo.analyses.schema.json",
     refs: [
       { field: "analyses.*.relatedRankingKey", to: "registry:metrics" },
-      {
-        field: "analyses.*.contentId", to: "business-plan.content-opportunities", key: "contentOpportunities[].id", severity: "warn",
-        why: "土砂・低標高・公共施設の 3 分析の contentId (geo-107・geo-128・geo-129) が事業計画のコンテンツの機会 (geo-001〜geo-100) に無い (2026-11-11 の段 11 で宣言して判明)。機会を足すか contentId を直すかは事業計画の担当が決める",
-      },
+      { field: "analyses.*.contentId", to: "business-plan.content-opportunities", key: "contentOpportunities[].id" },
       { field: "notes.$keys", to: "geo.analyses", key: "analyses.$keys" },
       { field: "analyses.*.primaryMetricKey", to: "registry:geo-analysis-metric-names" },
     ],
