@@ -1585,7 +1585,7 @@ updated: 2026-11-01
 - **2026-11-30 の確認**: sampleCount を持つ 40 指標のうち 39 件は 11-23 に取り直し済み (公開 R2 の values.json に sampleCount あり)。残る nurse-salary は RANKING-INTEGRITY-VIOLATIONS-1124-01 と同じ data-refresh の 1 回で取り直す (11-30 に起動)
 
 ### [SEO-CTR-CANDIDATES-01] 取りこぼしクリックの大きい 7 ページを search-growth に渡し、食い合いの 2 組を先に確かめる
-タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-10-07] [期日:2026-12-05] [領域:サイト] [待ち:判断]
+タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-10-07] [期日:2026-12-05] [領域:サイト]
 
 - **GSC案07 / P2（次に着手）**: implementation-neededの8提案と既存7ページを照合し、担当・対象・完了gateを確定する。未実装を公開待ち・承認済みと扱わない。
 - **GSC案26 / P2（次に着手・CTR内優先1）**: 道の駅など表示実績のあるページのtitleをpage×queryと実SERPで検討し、1〜2ページから検証する。
@@ -1600,6 +1600,7 @@ updated: 2026-11-01
 - **停止条件**: title の一括置換をしない。食料自給率はデータの年を直す (`DATA-FOOD-SELF-SUFFICIENCY-MAFF-01`) まで title を変えない。
 - **完了条件**: 7 ページそれぞれに「変えた / 見送った」と理由が記録され、変えたページの変更日が search-growth の台帳にある。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: 本番反映。理由: 作業枠に空き 1 件
+- **2026-12-01 オーナー承認**: 未承認の CTR 候補を全部承認する。`ctr-opportunity::/blog/avg-height-high-school-2nd-male` を承認した。残る `ctr-opportunity::/blog/roadside-station-count-prefecture-gap`・`ctr-opportunity::/blog/public-phone-count` は WIP 上限 (5 件) のため通せない。承認済みの施策を measured か dismissed にして空きが出たら、再確認せずにこの 2 件を承認する (週 2 件まで)。出生率の ranking は CTR の候補が台帳に無く、striking-distance の候補が 2026-W43 に承認済み。
 
 ### [LIVABLE-COMPOSITE-CHART-DATA-01] 住みやすい県ランキングの総合スコアの図に、1 人当たり県民所得のデータが紐づいている
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-20] [領域:サイト]
