@@ -248,6 +248,8 @@ updated: 2026-11-01
 - **完了条件**: 2〜6 がそれぞれ「済み」か「やらない (理由)」になり、`CF-CPU-ISR-01` の判定期日 (2026-11-24) の実測が改善ログにある。
 - **CF-CPU-ROUTE-WEEKLY-01 を統合 (2026-11-24)**: 6 のトークンへの Observability 読み取り権限の追加で、日次 snapshot の `routeCpu.status` が `ok` になり、週次の Cloudflare の行に route 上位が出ることも確かめる (集計は `packages/ops/src/cloudflare/route-cpu.mjs` で実装済み)。
 - **2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: 判定「届いた」(11-23〜28 平均 23,414 秒/日、基準 41,062 から -17,648、目標 -15,000)。品質監査クローラーを週替わりに絞る。robots での遮断は保留 / 本番反映
+- **統合 (2026-11-30・CF-RENDER-CPU-01・PERF-THEME-HTML-SIZE-01)**: Worker の CPU 課金を月 $5〜10 へ下げる枝を 1 枚にする。(a) 本番反映後に代表 3 route の平均 CPU を前後で比べ、下がらなければ cachedFindRankingItem の移設を判断する (計測なしに最適化しない・11-30 判断) (b) household-food-spending の HTML 2.9MB (テーマは 11-23 実測 4.7MB) を、RSC payload の指標キー別の集計から目安 900KB へ縮める
+- **(CF-RENDER-CPU-01) 2026-11-30 オーナー判断 (判断表)**: 計測で下がらなければやる。理由: 停止条件「計測なしに最適化しない」。再開の条件は上の理由のとおりで、満たしたら 🟡 へ戻す
 
 ### [STRATEGY-LEDGER-JSON-01] 戦略文書の表・値・決定を `data/` の JSON 台帳へ移し、管理画面が台帳を描く形にする (8 段)
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [検証:npm run check-datasets] [起票:2026-11-13] [領域:戦略]
@@ -440,6 +442,7 @@ updated: 2026-11-01
 - **再観測 (2026-11-20・Mac)**: 同じ 1 件が同じ assert で失敗 (note のテストを packages へ移す作業中に確認。) (参照: d3ce3bac09)
 - **進捗 (2026-11-24・2782b6684)**: ins_file を attachment-dom の式へ戻し、パス区切りに依存する 2 本のテストを直した。残り: note エディタでの ins_file の実地確認、admin と web/src のテスト、CRLF の 3 ゲート、spawn の件、Windows での確認。
 - **進捗 (2026-11-25・630386cf4)**: `.gitattributes` に `*.mjs *.cjs *.mts *.cts` の `eol=lf` を足し、`apps/web/postcss.config.mjs` を LF にし、tsx の起動を `node --import tsx` に、agent-models のパス比較を `/` にそろえた。残り: Windows 実機での確認 (全件未実施)、`gone-blog-publication.test.ts` と `blog-image-render` の EBUSY、`apps/web/src` のテスト。
+- **統合 (2026-11-30・WINDOWS-LOCAL-TEST-FAILURES-01)**: Windows の手元でだけ落ちるテスト 4 種 (時間切れ・一時パス長・空の snapshot・agent-models のパス区切り) も、このカードで CI と同じく通す。完了条件は「Windows で当該のテストと検査がすべて通る」
 
 ### [AFFILIATE-PUBLISH-PROFILE-TRIGGER-01] 案件の台帳だけを変えた push で、広告の R2 への反映が走らない
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-11-11] [領域:アフィリエイト]
@@ -504,6 +507,8 @@ updated: 2026-11-01
 - **完了条件**: error が 0 になり、Issue #1014 が自動で閉じる。
 - **内訳 (2026-11-30・R2 `state/page-quality/latest.json` の 11-28 の監査)**: error 129 (11-20 の 248 から減少)。broken_images 90 (すべて blog-article)・html_bytes 14・503 は 11 (94 から減少。県の household-food-spending 10 と themes/education-culture)・console_errors 4・duplicate_link_ratio 4・page_errors 2・dom_nodes 2・-1 1・rsc_bytes 1。**画像切れ 90 件の原因**: 図ごとに暗い表示用の `-dark.svg` を併せて出し (`ResponsiveArticleImage.tsx`・`resolveDarkChartSource`)、暗い版の無い図は読み込みに失敗してから明るい版へ戻す設計。R2 に暗い版の無い図で 404 が出る (例: sme-business-sentiment-regional-gap の 3 枚、rice-spending-quantity-gap-2025 の 1 枚。明るい版は 200)。**次 (判断)**: (a) 暗い版の無い図を作り直して R2 へ出す、(b) 暗い版の有無を記事の図の台帳から引き、無い図では暗い用の img を出さない。(b) なら R2 を触らずに 404 を 0 にできる
 - **2026-11-30 の是正 (オーナー判断 (a)・run 46345326627)**: 画像切れの 90 記事のうち 85 記事の図を `regenerate-blog-svgs.yml` で描き直して R2 へ出した (候補 1,354・上げた 1,154・Workers のキャッシュを purge)。本番で 85 記事の SVG を全件 GET すると、残る 404 は 13 記事の 24 枚 (depopulation-area-medical-facilities household-spending-before-after-inflation international-cooperation-volunteer-map population-migration-tokyo-concentration precipitation-snow-regional-gap prefecture-salary-gap-career prefecture-salary-remote-gap public-phone-count-gap purchasing-power-adjusted retail-establishments-by-prefecture temperature-extremes-map vacant-house-crisis)。どれも data JSON が旧い形 (`上位5・下位5` の手書きの data。例: prefecture-salary-gap-career/software-engineer-rankings.json) で、型の生成器が暗い版・mobile 版を作らない。**外した 5 記事**: Kindle の図の校訂 (`figure-corrections.json`) と重なる 4 記事 (industrial-water-manufacturing-nexus・fiscal-health-50years-trend・per-capita-income-gap・inbound-by-nationality-regional-preference) は BLOG-FIGURE-REDRAW-REGRESSION-01 で校訂を外すのと同時に描き直す。manufacturing-aichi-dominance は散布図 `fetched-employees-scatter.json` に source.json が無く描き直しが失敗する。**次**: 13 記事の data JSON を統一 schema (`blog-data-schema.md`) へ移して描き直すか、暗い版の無い図では暗い用の img を出さない (案 b) を併用するかを決める
+- **統合 (2026-11-30・SITEWIDE-DUPLICATE-LINK-RATIO-01)**: duplicate_link_ratio の error 4 件は 11-30 に直した (66882b5fc・本番反映待ち)。設計どおりの重複 (共通ナビ・狭幅の代替 UI・図ごとの出典) を指標から分けるかは未判断。県のナビ (PrefectureNavigator) の地図と一覧の二重リンクが warning を押し上げる
+- **(SITEWIDE-DUPLICATE-LINK-RATIO-01) 2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: 指標は変えず error 4 件だけ直す / なし
 
 ### [BLOG-PHOTO-ROLLOUT-01] ブログの写真風の絵の残りとテーマの画像を片付ける
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:npm run test:image-pipeline] [起票:2026-11-07] [領域:サイト]
@@ -849,18 +854,9 @@ updated: 2026-11-01
 - **停止条件・禁止**: 了承の証跡 (日付・相手・範囲) を台帳に書く前に R2 へ置かない、検索に出さない。了承の範囲に `ad-page` が無ければ広告・アフィリエイト枠を足さない。年不明 (999) を推測で埋めない。
 - **完了条件**: 本番の `/geo/history/expressway` と `/geo/history/railway` が 200・広告なし・地図表示で確認でき、R2 の manifest と summary の SHA がローカル生成と一致する。
 - **本番の確認 (2026-11-25)**: `/geo/history/expressway`・`/railway`・`/airport` は本番で 200、サイトマップにも載っている (② は済み)。残り: 完了条件の「広告なし」と R2 の manifest・summary の SHA の一致の確認、③ 見せ方の展開、④ 注記の扱い。
-
-### [INFRA-HISTORY-R2-PUBLISH-01] 交通網の変遷の R2 反映の残り (問いのページの計算結果・旧高速道路データの削除・再現手順の書き換え)
-タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-10-29] [領域:データ] [待ち:判断]
-
-- **済み (2026-11-03)**: 3 網 (高速道路・鉄道・空港) と高速道路の接合部の 172 件を、新しい CI `.github/workflows/infra-history-publish.yml` で公式 ZIP から作り直して R2 `app/geo/history/{expressway,railway,airport}/` へ反映した (dry-run run 41576647868 をオーナーが承認 → 反映 run 41577740326。)
-- **残り 1 — 問いのページの計算結果** (`app/geo/questions/<問い>.json`、`build-geo-questions.ts`): N05・N06 の原典 ZIP から計算するので、問いのページが広告なしか・了承の範囲 (`packages/gis/src/infra-history/networks.ts` の電話の記録) に入るかを決めてから、同じ workflow に足す。`.claude/rules/r2-storage-design.md` の対応表にも `app/geo/questions/` を足す。
-- **残り 2 — 旧高速道路データの削除**: テーマの節が独自の地図をやめたので、R2 `app/highway-history/` (stats.json・highway-sections.topojson) は読み手が 0。削除は `r2-maintenance.yml` の `RETENTION_TARGETS` に exact key で足し、dry-run → 承認 → 削除の順で行う。
-- **残り 3 — 再現手順**: `GEO-QUESTION-DESIGN-01` と `INFRA-TIMELINE-01` の「別の PC で再現する手順」から「`.local` を作り直す」を外し、R2 から読む形に書き換える。
-- **停止条件・禁止**: 原典 ZIP を公開バケットに置かない。`app/geo/` の広い prefix を同期しない。承認の前に反映・削除しない。
-- **完了条件**: 問いの計算結果を反映する (または反映しないと決めて理由を残す)、`app/highway-history/` が R2 に残らない、2 枚のカードの手順が R2 前提になる。
-- **前提の誤り (2026-11-24)**: 「`app/highway-history/` は読み手 0」は誤りで、buzz-map が N06 の元データとして読んでいる (`.claude/scripts/sns/build-buzz-map-catalog.ts:371`・`.claude/skills/sns/buzz-map/SKILL.md:102`)。RETENTION_TARGETS へ足す前に、この 2 か所の参照を付け替える。
-- **2026-11-30 オーナー判断 (判断表)**: 見送る。理由: N06 の時系列は非商用の条件が未解決。見送ったのはこの操作だけで、カードの残りは続く
+- **統合 (2026-11-30・INFRA-HISTORY-R2-PUBLISH-01・ROADS-THEME-N06-LICENSE-01)**: 交通網の変遷の公開を 1 枚で扱う。問いのページの計算結果の R2 反映は N06 の利用条件が解けるまで見送る (11-30 承認の範囲)。広告のあるテーマページの N06 の時系列地図は、/geo/history/expressway への導線に置き換える (11-30 判断)
+- **(INFRA-HISTORY-R2-PUBLISH-01) 2026-11-30 オーナー判断 (判断表)**: 見送る。理由: N06 の時系列は非商用の条件が未解決。見送ったのはこの操作だけで、カードの残りは続く
+- **(ROADS-THEME-N06-LICENSE-01) 2026-11-30 オーナー判断 (判断表)**: 導線に置き換える。理由: N06 の時系列利用は非商用
 
 ### [GIS-ATTRIBUTE-LEDGER-01] GIS の属性 (各データが持つ項目と意味) と区分を data/geo/ の JSON 台帳 + Schema に集約し、地図・凡例・吹き出し・集計がそこから引く形にする
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [検証:npm run check-datasets] [起票:2026-10-29] [領域:データ]
@@ -908,25 +904,6 @@ updated: 2026-11-01
 - **停止条件・禁止**: 役割が違う部品をまとめない。名前の変更だけを先に行わない (まとめる前に名前を変えると二度手間になる)。旧名を再 export で残さない。手順 5 の R2 削除は承認の前に行わない。見た目の変化 (余白・文字の大きさ) は右ペインで変更前と比べ、テンプレートの見本 (demos.shadcndashboard.dev) から外れていないか確かめる。
 - **完了条件**: 推移・数値タイル・区分の凡例・高速道路の時系列地図が、それぞれ 1 つの部品になっている。カタログに載る部品と実物が一致する (無いものが載っていない)。旧名の import を `design-system:check` が止める。web の vitest 全件が通る。
 
-### [GEO-OVERLAY-URL-01] 交通網と人口などを重ねる画面の URL と、問いの分析の置き場 (geo・ブログ・テーマ) を決めて url-policy に載せる
-タグ: [コンテンツ品質] [種類:意思決定] [実行:対話] [起票:2026-10-29] [領域:サイト]
-
-- **なぜ**: 重ね合わせは「主題 × 年 × 範囲」の組み合わせで URL が増えやすく、広告の判定 (`apps/web/src/lib/google-adsense/ad-free-paths.ts` のパス接頭辞) と公開の判定 (網ごとの `publication.status`) に関わるが、URL の正本 `apps/web/src/lib/url-policy.ts` は `/geo` 配下を管理していない。今の `/geo` の URL は `/geo/<分析>`・`/geo/layers/<レイヤー>`・`/geo/datasets/<dataId>`・`/geo/history/<網>/<範囲>`・`/geo/compare`。
-- **決定 1 (2026-10-29 オーナー)**: 「見る重ね合わせ」は geo の仕事 (重ねて見せ、検算できる形まで)、因果の解釈はブログ・テーマ。重ねる単位は「主題」(`subject`、台帳 `data/geo/subjects/subjects.json`。描いてよい範囲 `scopes` もここ)。塗り分け (area) は同時に 1 つまでを URL の正規化で守る。
-- **決定 2**: URL は `/geo/map?base=<背景>&subjects=<重ねるもの,…>&scope=<範囲>`。背景 (塗り分け) は `base=` の 1 つ、重ねるもの (線・点) は `subjects=`。背景を選んだらスライダーは全主題に値がある期間に絞り、塗り分けの色の基準は全国の全年で固定 (人口の 1980 年比増減率を既定の背景として実装済み)。
-- **決定 3**: 公開するのは問いのページ (`/geo/<問い>`)。`/geo/map` は検索対象外の道具に下げる。問いのページの設計は `GEO-QUESTION-DESIGN-01`。
-- **これまで (2026-10-29)**: `/geo/map` を `apps/web/src/features/geo-map/` に実装 (正規化・noindex・広告なし)。鉄道の現況 (N02) と地価の地点は「準備中」表示で外している。
-- **未確定の方針 (オーナーの合意が要る)**: ① 単一網の時系列は `/geo/history/<網>/<範囲>` を正本として残し、重ね合わせ画面からリンクする。② 問いの分析は人が選んだ組み合わせだけを `/geo/<名前>` に 1 つずつ作る。③ 重ね合わせ画面は常に広告なし (クエリで非商用レイヤー N05・N06・C02 を足せるため、パスの判定では止められない)。④ 公開: 含まれるレイヤーのうち最も厳しい利用条件・公開状態でサーバーが表示可否を決める。⑤ 時間の軸: 人口 (国勢調査 5 年ごと・人口メッシュ 2020/2050 のみ) に該当年が無いときの扱いを決める。
-- **問いの分析の置き場 (`docs/01_技術設計/03_情報設計.md` に従う)**: 正本 = `/geo/<分析>` (途中の地図・空間演算・検算・限界)。ブログ = 背景と読み方 (表を複製せず分析の段階へリンク)。テーマ = 結論が県別の値に収まるときだけ着地 (前例 `/themes/earthquake-exposure`)。`/geo` の分析は実分析 3 本以上・一次資料・方法・GA4・薄さの監査が揃うまでナビと検索に出さない。非商用の N05・N06 の時系列の地図・画像は事務局の回答 (`INFRA-TIMELINE-01` ①) までブログ・テーマに載せず、最初の分析は制約のない組み合わせ (N08・N02・e-Stat) で作る。
-- **手順**:
-  1. 上の未確定の方針をオーナーと確定し、このカードに決定として書き込む。
-  2. `url-policy.ts` に `/geo` 配下 (分析・layers・datasets・history・map) の既知の URL・canonical・noindex の判定を足し、`src/__tests__/middleware.test.ts` と `.github/scripts/smoke-test-routes.sh` に代表 URL を足す。
-  3. 重ね合わせ画面のクエリの型と正規化関数で、不正な値は 404 ではなく素の画面へ寄せる (canonical を保つ)。広告なし・公開判定をサーバーで行う。
-  4. 地価の範囲別データ、問いの定義の台帳化、R2 への反映とデプロイ。最初の問いの分析を `/build-geo-analysis` で正本にし、ブログ 1 本とテーマからの導線を揃える。
-- **停止条件・禁止**: 組み合わせごとに index 対象のページを作らない。非商用レイヤーを広告のあるページ (ブログ・テーマ・問いの分析) に載せない (了承の範囲に `ad-page` が記録されるまで)。年の合わない人口を黙って近い年で埋めない。
-- **完了条件**: 方針がカードに決定として書かれ、`url-policy.ts` が `/geo` を管理し、middleware のテストと smoke に `/geo/map` と `/geo/history` の代表 URL が入っている。
-- **2026-11-30 オーナー判断 (判断表)**: 進める。理由: 決定 1〜3 と整合する運用案
-
 ### [GEO-QUESTION-DESIGN-01] 地域分析の「問いのページ」を、分析の型・問いの台帳・回遊・ナビまで設計し、試作 4 本を作り直す
 タグ: [コンテンツ品質] [種類:意思決定] [実行:対話] [検証:npm run content:check] [起票:2026-10-29] [領域:サイト]
 
@@ -944,15 +921,8 @@ updated: 2026-11-01
 - **停止条件・禁止**: 表示できるものを並べるだけの組み合わせページを公開しない (問いが先)。因果を断定する文言をページに書かない。問いの定義を feature の中に置いたまま公開しない (台帳へ移してから)。組の計算の途中結果 (どの市区町村をどの組にしたか) を捨てない。
 - **完了条件**: 分析の型と問いの台帳が決まって `data/geo/` にあり、4 つの問いのページが台帳から作られ、`data/content/` の関係で関連ブログ・ランキング・テーマとつながり (`npm run content:check` が通る)、サイドメニューと `/geo` のハブから辿れる。
 - **2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: 型を 2 つに絞り、公開は ic-population 1 本から / 公開
-
-### [ROADS-THEME-N06-LICENSE-01] 道路テーマの高速道路タイムライン地図 (N06 の時系列) を、広告のあるページから外すか条件を確かめる
-タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-29] [領域:データ]
-
-- **見つけた経緯 (2026-10-29)**: `/themes/roads` の「高速道路ネットワークの広がり（1962→2020）」(`apps/web/src/features/highway-history/`) は N06 高速道路時系列の開通年 (`N06_002`) で年別の区間数・延長 (`app/highway-history/stats.json`) を出している。N06 の公式ページは「時系列データとして使用する場合：非商用」で、テーマページは広告・アフィリエイトを載せる。生成スクリプトは git に見つからず (`stats.json` は 2026-05-24 生成)、原典は 2020 年版。
-- **次**: INFRA-TIMELINE-01 ①の問い合わせに含めて条件を確かめる。回答まで、テーマのセクションを `/geo/history/expressway` への導線に置き換えるか、最新年の現況表示 (CC BY 4.0 の範囲) だけに縮めるかをオーナーが選ぶ。
-- **停止条件**: R2 の `app/highway-history/` の削除は、読み手を外したあと承認を得て `r2-maintenance.yml` で行う。
-- **完了条件**: 広告のあるページで N06 を時系列として使う箇所が無いか、使ってよい根拠 (了承の範囲に `ad-page`) が台帳にある。
-- **2026-11-30 オーナー判断 (判断表)**: 導線に置き換える。理由: N06 の時系列利用は非商用
+- **統合 (2026-11-30・GEO-OVERLAY-URL-01)**: 問いのページの公開構造に、未確定の方針 ①〜⑤ (/geo/history を正本に残す・広告なし・公開可否の判定・人口の年の扱い) と、url-policy.ts へ /geo を載せる手順、middleware のテストと smoke に /geo/map・/geo/history の代表 URL を足す完了条件を加える
+- **(GEO-OVERLAY-URL-01) 2026-11-30 オーナー判断 (判断表)**: 進める。理由: 決定 1〜3 と整合する運用案
 
 ### [CI-LIVE-R2-TEST-FLAKE-01] 単体テストと PR のビルドが公開 R2 の一時的な不調で落ちる
 タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-10-29] [領域:サイト]
@@ -1916,18 +1886,6 @@ updated: 2026-11-01
 - **残量 (2026-11-30・公開 R2 の ai-content.json を isActive 3,090 指標ぶん読んだ。取れた 2,158 件)**: 「全国平均」を含むのは 21 件・968 回 (11-23 の 2,163 件から減少)。うち 18 件は上の作り直しが要る 18 件と同じ。残り 3 件 (general-hospital-count・pork-consumption-quantity・young-population-ratio) は 11-27〜28 の Gemini の日次生成で、県別解説の文に 1 回ずつ出た。生成の指示は averageLabel を使うが、公開前の監査 `auditRow` がこの語を見ていないので通った (監査に検査を足す作業を 11-30 に着手)
 - **2026-11-30 の是正 (4c0b04dbe)**: 公開前の監査 `auditRow` に blocker `national-average-wording` を足した。values.json に全国の行 (00000) が無い指標で、公表値を指さない「全国平均」があれば止める (`national-average-wording.mjs` の判定を流用。ops の ai-content テスト 44 件通過)。新しい生成は通らなくなる。公開 R2 の残りは 21 件 (置換できる 20・作り直しが要る 1 = wooden-housing-ratio。`audit-national-average-wording.mjs --json` の 11-30 の実測)。**次**: 置換できる 20 件を機械置換して監査を通し、outbox から公開する
 
-### [SITEWIDE-DUPLICATE-LINK-RATIO-01] サイト横断でリンク重複率が閾値超過 (本番全6,237URL実測)
-
-タグ: [UI・UX] [種類:不具合] [実行:対話] [検証:npm run page-quality:audit-weekly -- --base-url https://stats47.jp] [起票:2026-09-15] [領域:サイト]
-
-- **owner**: ranking-ui-manager (ranking) / theme-ui-manager (theme) / site-ux-manager (共通部品・横断)
-- **状況**: 2026-09-15 の本番全件監査で duplicate_link_ratio (閾値 0.3) がほぼ全テンプレートの支配的違反だった (municipality だけ異常なし)。page-quality は 2026-09-18 に PR 必須 gate から外し、検知は週次 `quality-suite-weekly.yml` の page-quality job と `check:release-local`。生データ: `data/page-quality/metrics/{latest.json,LATEST.md}`、管理画面 `/quality/page-audit`。
-- **2026-10-23 原因の切り分け** (指標は `measure-static.ts` の「全 a[href] − 一意の href」÷ 全 a[href]): header・footer・aside を除くと、ブログ 0.44 → 0.21・調査 0.22 → 0.06 (共通ナビの重複が主因)、ランキング 0.38 → 0.43・テーマ 0.48 → 0.54 (本文側に重複)。本文側の出どころは、テーマの狭幅用の代替 UI (`ThemePageLayout.tsx` の `LEFT_RAIL_NARROW_ONLY_CLASS`。`ui-components.md` が求めるもの) とチャートごとの出典 (ChartFooter)、ランキングの出典調査リンクの複数箇所 (`RANKING-SOURCE-TRIPLE-01` の判断待ち) と関連ランキングの nav / section の重なりで、多くは設計どおりの重複。
-- **次 (オーナーの判断が要る)**: 指標が捉えたい「意図しない大量重複」と、設計どおりの重複 (共通ナビ・狭幅の代替 UI・チャートごとの出典) を分けるかを決める。分けるなら指標を「header・footer・aside と狭幅専用のブロックを数えない」に変え、閾値の意味をそのまま保つ。分けないなら設計 (出典の繰り返し・`RANKING-SOURCE-TRIPLE-01`) の側を変える。指標の範囲を変えると検査を緩めることになるので勝手に変えない。修正後は `page-quality:check` (代表URL) で個別確認し、全件は次回の週次 job で確認する (毎回全件を手動実行しない)。
-- **完了条件**: 週次監査の error 件数が縮小傾向 (ラチェット化は別途検討)。
-- **2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: 指標は変えず error 4 件だけ直す / なし
-- **2026-11-30 の是正 (66882b5fc)**: error の 4 件を直した。/themes・/japan はサイドバーの「テーマ」欄を出さない (`isThemeIndexPath`。0.4177→0.098・0.3699→0.111)。/category/energy・ict は名前の一覧を表の先頭 20 行に無い残りだけにした (0.3083→0.252・0.3156→0.259)。after は本番 HTML から該当リンクを除いた見積もりで実描画ではない。/japan からはサイドバーだけにあった 12 テーマへの直リンクが消える (/themes 経由で 1 手増)。残り: 本番反映後の週次 page-quality で error 0 を確かめる。県のナビ (PrefectureNavigator) の地図と一覧が県リンク 47 件を二重に出し、ホームなどの warning を押し上げている
-
 ### [BLOG-SVG-LINEAGE-RESTORE-01] ブログSVG系譜キューの継続消化
 
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-07-22] [進行中] [領域:データ]
@@ -2045,6 +2003,8 @@ updated: 2026-11-01
 - **観測 (2026-11-14)**: 県のページの「1人当たり県民所得の推移」で、縦軸の頭が「千円」なのに目盛りも「5.8千」と書き、単位が二重になっている (`/areas/13000`)。
 - **進捗 (2026-11-24・c6b3823d2)**: テーマのページの説明文・Q&A・推移の値を、新しい `resolveMetricValueDisplay` で数値タイルと同じ表示単位にそろえた (テーマのテスト 467 件通過)。数値タイル・表・章の答えは対応済みだった。推移のツールチップの見た目は未確認。残りは AI 解説の作り直し (承認待ち) と seoTitle の扱い (判断待ち)。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: (b)。外へ出るもの: 本番反映。理由: 原稿と R2 を書き換えない方針と同じ形
+- **統合 (2026-11-30・SEO-META-FROM-VALUES-01)**: ランキングの題・説明の粗い単位 (酒類「21.65l」・物価地域差指数「104.2(全国=100)」・「0.66人口千対」など) も、(b) の表示時の整形 (formatUnitForDisplay) で直す
+- **(SEO-META-FROM-VALUES-01) 2026-11-30 オーナー判断 (判断表)**: 表示時の整形で直す。理由: UNIT-NOTATION-FORMAT-01 の (b) と同じ
 
 ### [SURVEY-PAGES-01] 統計調査のページで、調査と関係のない指標が並び、最新年が誤って見える
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-09-25] [領域:データ]
@@ -2398,14 +2358,6 @@ updated: 2026-11-01
 - **残り**: (a) `chicken-consumption-quantity` は「宮崎は最多になった年が無い」に期間を足して再審査する (実際は 2011 年に 1 位)。(b) `food-trio-prefecture-map` は 2025 年に前提が崩れた (豆腐の 1 位は富山、宮城の焼酎は 40 位) ので結論から書き直す。(c) `automotive-industry-transformation-map` (表示 14,289) の推移図を 2024 年まで手で延ばす。(d) refresh の対象外の図 (derived・estat・authored) を持つ記事約 7 本 (manufacturing-aichi-dominance・manufacturing-productivity・pharma-medical-device-production-map・welfare-expenses-squeeze・prefectural-debt-future-burden・library-museum-cultural-capital・local-tax-regional-gap) は図を手で取り直す。(e) 一覧の残り約 150 本を 15〜20 本ずつ処理する (1 本あたり critic 2 回)。(f) 例外 5 種 (healthy-life-expectancy-male-female-gap・physical-therapist-annual-income-prefecture-gap・dairy-cattle-count・it-industry-concentration・手順解説)。(g) `per-capita-income-gap` は 2020 年のデータで、quality-gate が止める「## データ出典」節を持ったまま公開されている。最低賃金の 2 本は 2024 年度のまま (BLOG-DUPLICATE-AUDIT-01 の差別化と同時に直す)。③ の年が 1 年だけのカードは `THEME-SINGLE-YEAR-CARDS-01` で扱う。
 - **完了条件**: 新しい年が R2 に入った翌週に、AI 解説が作り直しの対象になり、古い年の記事が一覧とキューに出て、計算型のランキングとテーマの比較カードが新しい年を描く。加えて、一覧の件数が週次で減っていく。
 
-### [SEO-META-FROM-VALUES-01] 値から作るランキングの題の、単位の書き方の粗さを直すか決める
-タグ: [インフラ・計測] [種類:意思決定] [実行:対話] [起票:2026-10-07] [領域:サイト]
-
-- **済み (2026-11-23・#1298)**: 題と説明文を最新年の観測値から作る形を本番に出し、一般病院数・歯科診療所数・合計特殊出生率・動物園数の `<title>` と description が R2 の最新年の値と一致することを確かめた。
-- **残り (判断)**: 一部の題の単位の書き方が粗い (酒類の「21.65l」、物価地域差指数の「104.2(全国=100)」、「0.66人口千対」など)。単位の表記の規則 (`formatUnitForDisplay`) で直すか、指標ごとの `display.displayUnit` で直すか、今のままにするかを決める。
-- **完了条件**: 決めた方針で直すか、今のままにすると決めてカードを消す。
-- **2026-11-30 オーナー判断 (判断表)**: 表示時の整形で直す。理由: UNIT-NOTATION-FORMAT-01 の (b) と同じ
-
 ### [GEO-LOW-ELEV-MANIFEST-SHA-01] 標高の低い土地の Geo 分析の manifest が SHA 照合の対象外になっている
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:npm run -s geo:audit-low-elevation] [起票:2026-10-08] [領域:データ]
 
@@ -2413,20 +2365,6 @@ updated: 2026-11-01
 - **残り (原典の取得と R2)**: 生成器を変えたので `definitionSha256` が変わった。再生成 (原典のダウンロードが要る) と R2 への反映が済むまで、`npm run geo:audit-low-elevation` は「生成スクリプトが変更されている」で止まる (この監査は CI に配線されておらず、公開前に手で回す)。
 - **完了条件**: 再生成した実物で監査が通り、R2 に反映されている。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本の上書き。理由: 生成器の変更で監査が止まっている
-
-### [PERF-THEME-HTML-SIZE-01] テーマページの HTML を目安 900KB に収める (新テーマ household-food-spending は 2.9MB)
-
-タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-10-08] [領域:サイト]
-- **2026-11-30 の棚卸し**: 次の 1 段: RSC payload を指標キー別に数える
-
-- **観測 (2026-10-08、Googlebot UA)**: `/themes/household-food-spending` と `/areas/<県>/household-food-spending` (47 ページ) の HTML が約 2.9MB、`/themes/healthcare` が 1.6MB。
-- **[仮説]** 指標 136 件と、`comparisonYear` を持つ 30 グループの値をサーバー描画で HTML に埋め込んでいる。検証: HTML 内の RSC payload を指標キーごとに数え、グループ数を減らした版をローカルで測る。
-- **関連**: Workers CPU の増加調査 `CF-CPU-SURGE-01` の候補「テーマ拡充で 1 ページが重くなった」と同じ現象。
-- **完了条件**: 新テーマと healthcare の HTML が 900KB 以下、または目安を超える理由と新しい基準を page-quality-budgets.json に記録する。
-- **実測 (2026-11-23・本番・Googlebot UA)**: 悪化していた。`/themes/household-food-spending` 4,735KB・`/areas/13000/household-food-spending` 5,604KB・`/themes/healthcare` 1,596KB・`/themes/local-economy` 833KB。`household-food-spending` の 4.4MB のうち 3.7MB がブラウザへ渡すデータ (RSC) で、その 2.5MB は `ThemeDashboardClient` の `indicatorDataMap` (189 指標)。内訳は値の行 `rankingValues` 1,572KB・`rankingItem` 465KB・`nationalSeries` 173KB・`availableYears` 168KB (`rankingItem.availableYears` と同じ中身が 2 回)。値の行は 189 指標 × 47 行で、行ごとに `metricKey`・`areaType`・`yearCode`・`yearName`・`unit` をくり返していた。
-- **済み (2026-11-23・未デプロイ)**: 指標ごとに全行で同じ項目を 1 回にまとめて渡し、`ThemeDashboardClient` で元の行の形に戻すようにした (`features/theme-dashboard/lib/indicator-transport.ts`。読み手の部品は変えない)。localhost の同じページで RSC は 4,058KB → 2,843KB (値の行 1,572KB → 555KB)。テーマの部品のテスト 387 件と表示 (東京都の食卓と家計のページの数値タイル・順位) を確かめた。
-- **残り**: 900KB の目安には遠い。次の候補は ① `availableYears` の二重 (168KB) ② `rankingItem` をブラウザが使う項目だけにする (465KB) ③ 189 指標の値を全部先に渡すのをやめ、表示する章の分だけにする (設計の変更)。本番の大きさはリリース後に同じ curl で測る。
-- **進捗 (2026-11-25・92f92193a)**: 転送データの `availableYears` の二重を 1 つにした (指標 40 件の合成テーマで 161,281 → 143,001 文字)。残り: `rankingItem` をブラウザが使う項目だけに絞る段 (約 465KB)、全指標の値を先に渡すのをやめる設計。本番の大きさは次のリリース後に測る。
 
 ### [CI-SKIPCI-HEAD-BLOCKS-PR-01] 自動コミットが develop の先頭に積まれるたびに develop→main の PR の必須検査が外れる
 
@@ -2661,6 +2599,8 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **判定 (提案値)**: 続ける = パイロットのクリックの合計が既存の家計調査ページ 1 本あたりの中央値以上で、有料記事への送客が月 10 クリック以上。やめる = 中央値の半分未満。広告の収入では評価しない。
 - **完了条件**: 8 週のクリック・検索語・送客が記録され、品目を広げるか・やめるかを決めた。
 - **2026-11-30 オーナー判断 (判断表)**: 見送る。理由: 前提カードの判定の後。再開の条件は上の理由のとおりで、満たしたら 🟡 へ戻す
+- **統合 (2026-11-30・WAGE-RULE-PAGE-01)**: 拡張候補: 賃上げ要件の地域別最低賃金 (+30〜50 円) と物価上昇率のページ。物価の指標が要領に定義されていない。このカードを再開したときに作るか決める (11-30 判断で今は作らない)
+- **(WAGE-RULE-PAGE-01) 2026-11-30 オーナー判断 (判断表)**: 作らない。理由: 再開条件が未成立。再開の条件は上の理由のとおりで、満たしたら 🟡 へ戻す
 
 ### [BLOG-LIVABILITY-PURPOSE-SERIES-01] 「住みやすい県ランキング」を目的別 (子育て・老後・一人暮らし・移住) に分けたシリーズを作るか決める
 タグ: [コンテンツ品質] [種類:意思決定] [実行:対話] [起票:2026-10-28] [領域:サイト]
@@ -2701,15 +2641,6 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **完了条件**: 台帳からの配線と計測を確認し、限定試行の結果から継続・修正・撤去を判断して記録する。全ランキングへの一律再表示を完了扱いにしない。
 - **注意 (2026-11-24)**: 参照が無かった `apps/web/src/features/ranking/funnel/funnel-cta-config.ts` を APPS-KNIP-UNUSED-01 で消した (8d3a25868)。再表示を決めたら git から戻す。
 - **2026-11-30 オーナー判断 (判断表)**: 非表示を維持。理由: 再開条件の購入者像が未整理。再開の条件は上の理由のとおりで、満たしたら 🟡 へ戻す
-
-### [WAGE-RULE-PAGE-01] 補助金の賃上げの要件に使う「都道府県別の最低賃金と物価」のページを作るかを決める
-タグ: [コンテンツ品質] [種類:意思決定] [実行:対話] [起票:2026-11-11] [領域:サイト]
-
-- **起点**: 統合補助金・省力化・デジタル化 AI・持続化の賃上げの要件は、都道府県の地域別最低賃金 (+30〜50 円) と物価上昇率を基準にする。
-- **保留の理由**: 値は公的に無料で出ている。どの物価指標を使うかは要領に定義が無い (未確認)。
-- **再開条件**: `KAKEI-MARKET-SIZE-PILOT-01` が続くと決まったとき。
-- **完了条件**: 作る・作らないを決めた。
-- **2026-11-30 オーナー判断 (判断表)**: 作らない。理由: 再開条件が未成立。再開の条件は上の理由のとおりで、満たしたら 🟡 へ戻す
 
 ### [SUBSIDY-FIELD-MAP-01] 「どの制度のどの欄に、どの統計を、どの粒度で」の対応表を無料で出し、推計ページと記事の入口にする
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-11-11] [領域:コンテンツ]
@@ -2762,18 +2693,6 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **完了条件**: 別ブランチの PR が作られ、型検査と関連テストが通っていること。本番デプロイと R2 への書き込みはしない
 - **2026-11-30 オーナー判断 (判断表)**: 後回し。理由: そのままだと OGP Alert が約 5 週続く。再開の条件は上の理由のとおりで、満たしたら 🟡 へ戻す
 
-### [CF-RENDER-CPU-01] 1 描画あたりの CPU (約 1.5 秒) を、重複読みの解消で下げる
-タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-13] [領域:サイト] [待ち:ログイン]
-
-- **済み (2026-11-14・a135113ec)**: 同じリクエストの中の重複読みを React の `cache()` で 2 か所まとめた。
-- **残り (計測)**: この変更を本番へ出した後、Workers Observability で代表 3 route (`/ranking/*`・`/themes/*`・`/areas/*`) と `_rsc=` 付きの画面遷移の 1 リクエスト平均 CPU を、2026-11-13 の観測 (1.4〜1.8 秒) と同じ方法で取り、前後の値を改善ログに記録する。下がらなかった箇所 (blog の索引・テーマの読み取りのどちらか) は元に戻す。ログインが要る画面なので、土曜の週次の記録かオーナーの依頼で取る。
-- **残り (ランキングの図)**: `components/stat-charts/.../RankingChart.tsx` は指標の定義を自分で読んだ後、`lib/metric-axis-policy.ts` の `resolveMetricAxisPolicy` が同じ指標の定義を最大 2 回読み直す。`RadarChartDashboard.tsx` も軸ごとに定義を直接読む。`RankingSidebarContainer` はランキングのページから `categoryKey` を受け取るので、そのページでは定義を読まない (対象から外してよい)。
-- **残り (判断)**: ランキングの図の重複読みをまとめるには、`features/ranking/lib/cached-ranking-item.ts` の `cachedFindRankingItem` を `components/` と `lib/` から使える場所 (`apps/web/src/lib/`) へ移す必要がある。選択肢は「上の計測で `/ranking/*` の CPU が下がらなかったときだけ行う」か「計測を待たずに行う」。推奨は前者で、根拠はカードの停止条件 (計測なしに最適化しない) と、この図が代表 3 route の描画に入る割合を測っていないこと。
-- **残り (統合元のカード)**: (1) CF-CPU-SURGE-01 の反映後 7 日で Observability の url.path 別 CPU 合計の上位 20 を取り直す。(2) 上位 route が読む R2 オブジェクトの数とサイズを数え、CPU が JSON の解析か描画かを分ける。(3) 必要な年・項目だけの派生 snapshot (R2) を 1 route で試し、localhost の本番ビルドで比べる。
-- **実測 (2026-11-21)**: フル描画 (CPU 200 ms 超) の平均は `/ranking/*` 1,674 ms、`/areas/<県>/household-food-spending` は 4.4〜4.9 秒。
-- **完了条件**: 3 route の平均 CPU の前後の値が改善ログに記録され、下がらなかった箇所は元に戻した。停止条件は、計測なしに最適化しない・永続 DB に戻さない・表示内容と SEO 構造化データを変えない。効果の観測は改善台帳の別 ID へ引き渡す。
-- **2026-11-30 オーナー判断 (判断表)**: 計測で下がらなければやる。理由: 停止条件「計測なしに最適化しない」。再開の条件は上の理由のとおりで、満たしたら 🟡 へ戻す
-
 ### [HARNESS-SMALL-COSTS-01] Stop hook 6 本の起動と、増え続ける運用の記録 (効果が小さいので、次に触るときにまとめて直す)
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:管理]
 
@@ -2782,14 +2701,6 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **次**: Stop hook を 1 プロセスにまとめる。findings は前回の位置から読む。ledger の完了分を月ごとに分ける。旧置き場も 7 日で prune する。
 - **完了条件**: 変更なしの Stop が 0.5 秒未満で、ledger.json が 200KB 未満。
 - **進捗 (2026-11-25・339bff842)**: Stop の findings 検査が transcript を前回の位置から読むようにした (79MB で約 4 秒 → 2 回目以降 1ms)。残り: Stop hook 6 本の 1 プロセス化 (`.claude/settings.json` の登録の書き換えが要る)、ledger の月ごとの分割、旧置き場の 7 日 prune。完了条件の 0.5 秒未満・200KB 未満は未測定。
-
-### [WINDOWS-LOCAL-TEST-FAILURES-01] Windows の手元でだけ落ちるテスト 3 種を、CI と同じく通るようにする
-タグ: [インフラ・計測] [種類:不具合] [実行:windows] [起票:2026-10-27] [領域:管理]
-
-- **事象 (2026-10-27、会社の Windows PC で実測。CI の Linux では通る)**: 
-- **次**: 1 は所要時間の実測に合わせて制限を延ばす。2 は一時ディレクトリを短いパスに作るか、パス長に依存しない入力にする。3 は空・壊れた snapshot を globalSetup が作り直すか、明確な理由で落とす。
-- **追記 (2026-10-27)**: 4 種目。`apps/admin` の `agent-models.test.ts`「frontmatter の無いファイルは画面を落とさず errors に載せる」が、errors の `file` を `.claude\agents\broken.md` (Windows の区切り) で返し、期待の `/` 区切りと食い違って落ちる。変更を退避した develop でも再現。台帳のパスは `/` に揃える (memory `feedback_windows_script_portability`)。
-- **完了条件**: Windows で 4 種とも通り、CI の結果は変わらない。
 
 ## 🟣 判断待ち — やるかどうかの意思決定が未了
 
