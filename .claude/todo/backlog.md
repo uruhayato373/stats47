@@ -1522,6 +1522,7 @@ updated: 2026-11-01
 - **追補 (2026-11-30)**: `check-agent-skill-consistency.cjs` が `audit-national-average-wording.mjs` と `audit-data-source-mismatch.mjs` を孤立と警告する
 - **追補 (2026-11-30)**: `npm run check-datasets -- --refs` が `data/sns/buzz-map/specs` の市区町村コード 01695〜01700 の参照切れを警告する
 - **追補 (2026-11-30)**: ① `deploy-workers.yml` の ingest-changed-metrics は external の指標を除かず `data-refresh.yml` へ渡すので、external の定義だけの反映で全件 skip の失敗になる (コードの読み取り。未実行) ② `data/metrics/` の 14 本の `provenance.restore` が実在しない `.claude/scripts/open-data/ingest-metric.mjs` を指す (実体は `packages/ops/src/open-data/ingest-metric.mjs`)
+- **追補 (2026-11-30・毎日のタスクの統合)**: ① memory `project_page_quality_ui_review.md` が旧ジョブ `com.stats47.sns-image-review` (日曜 07:30) のまま ② `local-environment.md` の「上限 15 分で終了」は Mac の実装に見当たらない ③ 朝の入り直しは「期限切れ」だけが条件で、A8 は期限を持たず事前確認が常に「確認できない」なので入り直されない (変えるなら `RELOGIN_STATES` に unknown を足すが、毎朝ブラウザが開く)
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
