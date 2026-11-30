@@ -29,7 +29,8 @@ Service (fetchPrefectureTopology, fetchMunicipalityTopology, ...)
 ### 外部 API（NII Geoshape）
 
 - 都道府県: `https://geoshape.ex.nii.ac.jp/city/topojson/20230101/jp_pref.l.topojson`
-- 市区町村: 同ベース + `{prefCode}/{prefCode}_city_dc.i.topojson`（統合） / `_city.i.topojson`（分割）
+- 市区町村: 同ベース + `{prefCode}/{prefCode}_city.i.topojson`（分割。正規の形） / `_city_dc.i.topojson`（統合。新しい読み手を作らない）
+- 政令指定都市を市全体で見せる地図は、この統合版を読まず、国土数値情報の分割版 (`gis/mlit/<版>/<県>/<県>_city.topojson`) から `fetchMunicipalityTopologyForWardMode` が作る。統合版は東京 23 区も特別区部 13100 の 1 つにまとめるため (`.claude/rules/gis-data.md`)
 
 パスは `buildGeoshapePathSegment(options)` で一元管理し、`buildGeoshapeExternalUrl(options)` で完全 URL を生成。
 
@@ -41,11 +42,11 @@ Service (fetchPrefectureTopology, fetchMunicipalityTopology, ...)
 gis/geoshape/
 ├── 20230101/
 │   ├── jp_pref.l.topojson              # 都道府県（低解像度）
-│   ├── jp_city_dc.i.topojson           # 全国市区町村（統合版）
-│   ├── jp_city.i.topojson              # 全国市区町村（分割版）
+│   ├── jp_city.i.topojson              # 全国市区町村（分割版・正規）
+│   ├── jp_city_dc.i.topojson           # 全国市区町村（統合版・新しい読み手を作らない）
 │   └── {prefCode2}/
-│       ├── {prefCode2}_city_dc.i.topojson  # 都道府県別（統合版）
-│       └── {prefCode2}_city.i.topojson     # 都道府県別（分割版）
+│       ├── {prefCode2}_city.i.topojson     # 都道府県別（分割版・正規）
+│       └── {prefCode2}_city_dc.i.topojson  # 都道府県別（統合版・新しい読み手を作らない）
 ```
 
 - 環境変数: `NEXT_PUBLIC_R2_GEOSHAPE_URL` または `NEXT_PUBLIC_R2_PUBLIC_URL` / `R2_PUBLIC_URL` をベース URL に使用。
@@ -71,7 +72,7 @@ gis/geoshape/
 | 用途 | 記号 | ファイル例 |
 |------|------|------------|
 | 都道府県 | `l` | jp_pref.l.topojson |
-| 市区町村 | `i` | jp_city_dc.i.topojson |
+| 市区町村 | `i` | jp_city.i.topojson（分割版） |
 
 ## 関連
 

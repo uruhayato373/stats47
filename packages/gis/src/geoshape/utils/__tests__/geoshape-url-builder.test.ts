@@ -2,6 +2,8 @@ import { describe, it, expect } from "vitest";
 
 import { buildGeoshapeExternalUrl } from "../geoshape-url-builder";
 
+// `_city_dc` (統合版) の URL は builder の出力を固定するだけで、統合版を正規の形として案内するものではない。
+// 正規は分割版 `_city`。政令指定都市のまとめは分割版から作る (`.claude/rules/gis-data.md`)。
 describe("buildGeoshapeExternalUrl", () => {
   const baseUrl = "https://geoshape.ex.nii.ac.jp/city/topojson/20230101";
 
