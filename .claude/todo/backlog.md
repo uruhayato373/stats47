@@ -1642,6 +1642,7 @@ updated: 2026-11-01
 - **追加 (2026-11-24)**: `check-estat-entrypoint` は `quality-gates.json` の trigger に pull_request が無く、PR の CI で走っていない (CI-SPEED-PRECOMMIT-TRIM-01 で pre-commit に残した)。PR でも走らせる。
 - **進捗 (2026-11-25・9d37d3658)**: `check-estat-entrypoint` を PR の検査でも走らせるようにした (PR 上の実行は未確認)。残り: blog-auto-publish の索引の差分更新 (索引の作り方の変更が要る)、CodeQL の二重、起動しない workflow の整理。
 - **追補 (2026-11-25)**: `build-sitemap-ranking-keys.cjs` の先頭コメントの「生成日:」は `sync-snapshots.yml` の `git diff -I '最終生成日'` に一致しないので、日付だけの差分で commit が出るかを確かめる。`pre-bash-safety.js` の `branch-workflow` advisory の `pattern` 欄は判定に使われなくなった (掃除)。`data/estat/ssds-candidates*.json` の手編集は件数の不一致でしか止まらない。node_modules のキャッシュの key 名が `node20` のまま。`internal-link-audit-weekly` の最新 run は 10-24 で、`data/blog/internal-link-audit.json` は 11-07 の記録のまま。月次の `data-refresh.yml` (11-05) は cancelled のまま。
+- **2026-11-30 (data-refresh run 46351816008)**: 依頼ファイルを消費する段が `git add -A packages/data-configs/src/expected-shape-anomaly.ts` で `fatal: pathspec ... did not match any files` を出す (`|| true` で run は成功)。ファイルが移ったのに workflow のパスが古い。現在の置き場へ直す
 
 ### [NOTE-PRODUCT-ZIP-ARCHIVE-01] note 有料記事の添付 ZIP (商品ファイル) を private R2 に保全する経路を作る
 タグ: [収益化] [種類:改善] [実行:別環境] [起票:2026-10-13] [領域:商品]
