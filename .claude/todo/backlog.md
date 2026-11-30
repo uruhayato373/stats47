@@ -523,6 +523,7 @@ updated: 2026-11-01
 - **完了条件**: 問いの詳細の市区町村の欄にリンクが出て、本番で開ける。
 - **2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: 年のずれは許さず、事業所数の 2023 年があるかを確かめてから作る / 本番反映
 - **2026-11-30 の確認**: 公開 R2 の manufacturing-establishments/cities.json は 2021〜2024 年 (45,903 行) で、2023 年がある。出荷額 (2023 年) と同じ年で割れる。指標の定義は 11-30 に着手
+- **2026-11-30 の定義 (2351d8dbb)**: `manufacturing-shipment-amount-per-establishment-city` (出荷額 C3401 ÷ 事業所数 C3403、同じ年だけ・2021〜2023 年・百万円・isActive false) を足した。計算型の生成器を市区町村 (cities.json) に広げた (都道府県の出力は不変・テスト 4 件)。公開 R2 を読む dry-run で 2023 年 1,839 市区町村・中央値 811.4・上位は和木町・直島町・田原市、札幌市 638,286 ÷ 1,287 = 495.9 と一致。残り: ① sync-snapshots の calculated-stats で cities.json を作る ② isActive を true にして市区町村の台帳に published を足す ③ municipality-ranking ④ ranking-publisher で公開 ⑤ M01 の記事から案内。監査 (m) は市区町村だけの計算型の年の範囲をまだ見ない
 
 ### [CONTENT-TYPE-FIT-01] 型に合っていない記事の処置を決めて反映する
 タグ: [コンテンツ品質] [種類:意思決定] [実行:対話] [検証:npm run content-types:check] [起票:2026-11-06] [領域:コンテンツ]
