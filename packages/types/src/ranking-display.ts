@@ -23,8 +23,6 @@ export interface RankingDisplayMeta {
   subtitle?: string;
   unit: string;
   yearName?: string;
-  demographicAttr?: string;
-  normalizationBasis?: string;
   /** SNS画像内に載せる出典名。URL・詳しい定義は投稿本文と入力manifestに保持する。 */
   sourceLabel?: string;
   /** 出典スライドに載せる、対象・期間・解釈上の注意。 */

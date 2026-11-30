@@ -45,7 +45,6 @@ export interface GroupRankingItem {
   title: string;
   subtitle: string | null;
   unit: string;
-  normalizationBasis: string | null;
 }
 
 function warnMissingR2Snapshot(bindings: Record<string, unknown>, message: string): void {
@@ -532,7 +531,6 @@ export async function readRankingItemsByGroupKeyFromR2(
       title: r.title,
       subtitle: r.subtitle ?? null,
       unit: r.unit,
-      normalizationBasis: r.normalizationBasis ?? null,
     }));
     return ok(rows);
   } catch (error) {

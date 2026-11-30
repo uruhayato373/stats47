@@ -37,8 +37,6 @@ export interface RankingPageSections {
 interface RankingPageDisplayInfo {
     title: string;
     subtitle: string;
-    demographicAttr: string | null;
-    normalizationBasis: string | null;
     description?: string | null;
 }
 

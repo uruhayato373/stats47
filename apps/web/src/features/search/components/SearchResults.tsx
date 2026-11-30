@@ -150,12 +150,6 @@ function RankingResultCard({ result }: { result: SearchResult }) {
                         {result.latestYear && (
                             <span className="font-medium text-foreground">{result.latestYear}</span>
                         )}
-                        {result.demographicAttr && (
-                            <span>{result.demographicAttr}</span>
-                        )}
-                        {result.normalizationBasis && (
-                            <span>{result.normalizationBasis}</span>
-                        )}
                         {result.category && (
                             <span className="text-muted-foreground/70">
                                 {result.category}

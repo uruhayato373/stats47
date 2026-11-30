@@ -10,7 +10,7 @@ import {
 
 /**
  * 2026-08-05 まで、このテストは selectSidebarItems のロジックをテスト内へ複製していた。
- * 複製版は group 代表選別と normalizationBasis 除外を持たず、実装と乖離したまま
+ * 複製版は group 代表選別を持たず、実装と乖離したまま
  * 常に緑になっていた。ここでは実関数だけを検証する。
  */
 
@@ -107,17 +107,7 @@ describe("getSidebarDetail", () => {
     expect(getSidebarDetail(item)).toBe("乳用牛（めす）の飼養頭数合計");
   });
 
-  it("subtitle が冗長でも demographicAttr/normalizationBasis があれば表示する", () => {
-    const item = makeItem("yokan-male", {
-      title: "ようかん消費支出額",
-      subtitle: "都道府県庁所在市の二人以上世帯の年間ようかん消費支出額",
-      demographicAttr: "男性",
-      normalizationBasis: "人口10万人あたり",
-    });
-    expect(getSidebarDetail(item)).toBe("男性・人口10万人あたり");
-  });
-
-  it("subtitle も区分もなければ null", () => {
+  it("subtitle がなければ null", () => {
     const item = makeItem("plain", { title: "総人口", subtitle: null });
     expect(getSidebarDetail(item)).toBeNull();
   });

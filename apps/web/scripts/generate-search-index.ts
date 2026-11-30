@@ -59,8 +59,6 @@ const STORE_FIELDS = [
   "categoryKey",
   "tags",
   "subtitle",
-  "demographicAttr",
-  "normalizationBasis",
   "latestYear",
   "publishedAt",
   "updatedAt",
@@ -134,8 +132,6 @@ async function main() {
         category: (item.categoryKey ? getCategoryName(item.categoryKey) : null) ?? undefined,
         categoryKey: item.categoryKey ?? undefined,
         subtitle: item.subtitle ?? undefined,
-        demographicAttr: item.demographicAttr ?? undefined,
-        normalizationBasis: item.normalizationBasis ?? undefined,
         latestYear: item.latestYear?.yearName,
       });
     }

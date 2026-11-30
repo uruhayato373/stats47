@@ -31,8 +31,6 @@ export function getMockRankingData(key: MockDataKey): RankingInput {
     subtitle: item.subtitle || undefined,
     unit: item.unit,
     yearName: item.latestYear?.yearName,
-    demographicAttr: item.demographicAttr || undefined,
-    normalizationBasis: item.standardizedUnit || undefined,
   };
 
   // RankingEntry 型に変換

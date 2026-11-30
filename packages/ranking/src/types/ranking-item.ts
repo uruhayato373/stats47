@@ -119,10 +119,6 @@ export interface RankingItem {
   readerLabel?: string;
   /** サブタイトル（補足的なタイトル） */
   subtitle?: string;
-  /** 対象属性（例: "15歳以上"） */
-  demographicAttr?: string;
-  /** 正規化の基準（例: "人口10万人あたり"） */
-  normalizationBasis?: string;
   /** 基本単位（DBに保存されている値の単位） */
   unit: string;
 
@@ -267,8 +263,6 @@ export interface CategoryRankingItem {
   latestYear: unknown;
   availableYears: unknown;
   description: string | null;
-  demographicAttr: string | null;
-  normalizationBasis: string | null;
   groupKey: string | null;
   /**
    * 問いかけコピー (RankingItem.hook からの転記)。
@@ -318,5 +312,5 @@ export interface RankingItemCounts {
  */
 export type RankingItemForDisplay = Pick<
   RankingItem,
-  "title" | "subtitle" | "unit" | "visualization" | "demographicAttr" | "normalizationBasis"
+  "title" | "subtitle" | "unit" | "visualization"
 >;
