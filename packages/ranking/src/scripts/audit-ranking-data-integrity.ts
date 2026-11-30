@@ -785,7 +785,12 @@ async function main() {
   // 分子・分母の年集合が必要なので mapPool の後に判定する。年集合は上で収集済み。
   // 依存が active 集合の外 (inactive の分母など) にある場合だけ個別 fetch する。
   for (const config of listAllMetrics().filter(
-    (c) => c.source.kind === "external" && c.source.fetcherKey === "calculated" && c.isActive,
+    // 都道府県の値を持つ指標だけ見る (市区町村だけの計算型は cities.json で、この検査の年集合 (values.json) に載らない)
+    (c) =>
+      c.source.kind === "external" &&
+      c.source.fetcherKey === "calculated" &&
+      c.isActive &&
+      c.entities.includes("prefecture"),
   )) {
     const calc = config.calculation;
     const numeratorKey = calc?.numeratorKey;

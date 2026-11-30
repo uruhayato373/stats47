@@ -1592,6 +1592,7 @@ import { manufacturingPrivateEmployees } from "../../../data/metrics/manufacturi
 import { manufacturingPrivateEstablishments } from "../../../data/metrics/manufacturing-private-establishments";
 import { manufacturingSalesPrivate } from "../../../data/metrics/manufacturing-sales-private";
 import { manufacturingShipmentAmountPerEmployee } from "../../../data/metrics/manufacturing-shipment-amount-per-employee";
+import { manufacturingShipmentAmountPerEstablishmentCity } from "../../../data/metrics/manufacturing-shipment-amount-per-establishment-city";
 import { manufacturingShipmentAmountPerEstablishment } from "../../../data/metrics/manufacturing-shipment-amount-per-establishment";
 import { manufacturingShipmentAmount } from "../../../data/metrics/manufacturing-shipment-amount";
 import { manufacturingShipment } from "../../../data/metrics/manufacturing-shipment";
@@ -4949,6 +4950,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "manufacturing-private-establishments": manufacturingPrivateEstablishments,
   "manufacturing-sales-private": manufacturingSalesPrivate,
   "manufacturing-shipment-amount-per-employee": manufacturingShipmentAmountPerEmployee,
+  "manufacturing-shipment-amount-per-establishment-city": manufacturingShipmentAmountPerEstablishmentCity,
   "manufacturing-shipment-amount-per-establishment": manufacturingShipmentAmountPerEstablishment,
   "manufacturing-shipment-amount": manufacturingShipmentAmount,
   "manufacturing-shipment": manufacturingShipment,

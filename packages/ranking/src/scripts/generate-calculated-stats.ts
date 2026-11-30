@@ -45,7 +45,18 @@ import {
 
 import type { SingleEntityRow } from "@stats47/stats-r2";
 
-const ENTITY_KIND = "prefecture" as const;
+type CalculatedEntityKind = "prefecture" | "city";
+
+/**
+ * 計算を作る粒度。config.entities にある粒度だけ作る (市区町村だけの指標に都道府県の値を作らない)。
+ * 市区町村は cities.json、都道府県は values.json に書く。分子・分母も同じ粒度の観測値から読む。
+ */
+export function calculatedEntityKinds(config: MetricConfig): CalculatedEntityKind[] {
+  const kinds: CalculatedEntityKind[] = [];
+  if (config.entities.includes("prefecture")) kinds.push("prefecture");
+  if (config.entities.includes("city")) kinds.push("city");
+  return kinds;
+}
 
 /** 計算型 metric の判別。registry の他の calculation 設定 (正規化オプション) と混ざらない */
 export function isCalculatedFetcher(config: MetricConfig): boolean {
@@ -78,7 +89,11 @@ interface Outcome {
   payloadRows?: SingleEntityRow[];
 }
 
-async function generateOne(config: MetricConfig, dryRun: boolean): Promise<Outcome> {
+async function generateOne(
+  config: MetricConfig,
+  entityKind: CalculatedEntityKind,
+  dryRun: boolean,
+): Promise<Outcome> {
   const c = config.calculation;
   const numeratorKey = c?.numeratorKey;
   const denominatorKey = c?.denominatorKey;
@@ -88,8 +103,8 @@ async function generateOne(config: MetricConfig, dryRun: boolean): Promise<Outco
 
   try {
     const [num, den] = await Promise.all([
-      readStatsValues(numeratorKey, ENTITY_KIND),
-      readStatsValues(denominatorKey, ENTITY_KIND),
+      readStatsValues(numeratorKey, entityKind),
+      readStatsValues(denominatorKey, entityKind),
     ]);
     if (!num?.rows?.length) {
       return { key: config.key, status: "failed", error: `分子 ${numeratorKey} の観測値が空` };
@@ -125,10 +140,11 @@ async function generateOne(config: MetricConfig, dryRun: boolean): Promise<Outco
       rows,
       buildRecipe(config),
       new Date().toISOString(),
+      entityKind,
     );
 
     if (!dryRun) {
-      await writeR2Staging(statsR2Key(config.key, ENTITY_KIND), JSON.stringify(payload));
+      await writeR2Staging(statsR2Key(config.key, entityKind), JSON.stringify(payload));
     }
     return {
       key: config.key,
@@ -162,7 +178,9 @@ async function main(): Promise<void> {
   // 依存の R2 読み込みが直列でも 3 件なので concurrency は不要 (増えたら mapWithConcurrency へ)
   const outcomes: Outcome[] = [];
   for (const config of targets) {
-    outcomes.push(await generateOne(config, args.dryRun));
+    for (const entityKind of calculatedEntityKinds(config)) {
+      outcomes.push(await generateOne(config, entityKind, args.dryRun));
+    }
   }
 
   for (const o of outcomes) {
