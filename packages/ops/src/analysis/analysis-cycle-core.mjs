@@ -85,6 +85,37 @@ function figureNameErrors({ articleFigures }) {
   return articleFigures.filter((figure) => figure.typeImage && !figure.recognized).map((figure) => `型の画像なのに記事の表示で判定されない名前: ${figure.name}`);
 }
 
+/** 行と系列を並べて値を描く棒の型。散布図・折れ線・箱ひげは点や分布そのものを描くので対象にしない */
+const BAR_TEMPLATES = ["grouped-bar", "stacked-bar"];
+export const FIGURE_SINGLE_VALUE = "FIG-SINGLE-VALUE";
+export const FIGURE_SPLIT_ROWS = "FIG-SPLIT-ROWS";
+
+/**
+ * 図の割り当ての形を見る。意味の判断はせず、値の数と行の共有だけを数える。
+ * - FIG-SINGLE-VALUE: 棒の図が描く値 (行 × 系列) が 1 つだけ。1 つの数字は本文に書けば足り、頑健性の確認は 1 枚にまとめる
+ * - FIG-SPLIT-ROWS: 同じ分析の棒の図が、同じ行・同じ区分・同じ単位を分けて描いている。系列を足して 1 枚にする
+ *   (単位が違う図は 1 つの軸に載らないので分けてよい)
+ */
+export function figureShapeErrors({ figures, summary }) {
+  const errors = [];
+  const bars = figures.filter((figure) => BAR_TEMPLATES.includes(figure.template) && figure.chart);
+  for (const figure of bars) {
+    const rows = summary?.[figure.chart.rows];
+    if (!Array.isArray(rows) || !figure.chart.series?.length) continue;
+    const values = rows.length * figure.chart.series.length;
+    if (values <= 1) errors.push(`${FIGURE_SINGLE_VALUE}: 図が描く値が ${values} 個だけ (行 ${rows.length} × 系列 ${figure.chart.series.length}): ${figure.id}`);
+  }
+  const seen = new Map();
+  for (const figure of bars) {
+    const { rows, category, unit } = figure.chart;
+    const key = JSON.stringify([figure.analysis, rows, category, unit]);
+    const first = seen.get(key);
+    if (first) errors.push(`${FIGURE_SPLIT_ROWS}: 同じ行 ${rows} を同じ単位で分けている: ${first} と ${figure.id}`);
+    else seen.set(key, figure.id);
+  }
+  return errors;
+}
+
 function questionErrors({ analysis, issue, article }) {
   const terms = analysis.questionTerms ?? [];
   const errors = [];
@@ -107,6 +138,7 @@ export function analysisCycleErrors({ analysis, issue, layers, summary, figures,
   if (reached(analysis, "figures")) {
     if (!figures.length) errors.push("図が台帳に無い");
     for (const figure of figures) if (!figure.reads) errors.push(`図の読み方 (reads) が無い: ${figure.id}`);
+    errors.push(...figureShapeErrors({ figures, summary }));
   }
   if (reached(analysis, "draft")) {
     errors.push(...refutationErrors({ analysis, hashes }), ...figureNameErrors({ articleFigures }));
