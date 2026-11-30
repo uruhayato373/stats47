@@ -284,6 +284,7 @@ export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
   "fresh-vegetables-consumption-expenditure": { polarity: "neutral", evidence: "生鮮野菜消費支出額は物価・世帯構成・地域の入手のしやすさを反映し、支出額の多寡を食生活の良否とはしない。" },
   "food-manufacturing-employees": { polarity: "neutral", evidence: "食料品製造業の従業者数は工場立地と産業規模を示し、生産性・賃金・労働環境の良否を示さない。" },
   "food-manufacturing-establishments": { polarity: "neutral", evidence: "食料品製造事業所数は規模と集約度に依存し、供給力や事業継続性を件数だけでは判断できない。" },
+  "manufacturing-shipment-amount-per-establishment-city": { polarity: "neutral", evidence: "1事業所当たりの製造品出荷額等は大規模工場の立地と業種構成で決まり、生産性・賃金・地域の豊かさの良否を示さない (2026-11-30 追加)" },
   "food-manufacturing-shipment-amount": { polarity: "neutral", evidence: "食料品製造品出荷総額は生産量・価格・事業所規模で変わり、純利益や一人当たり生産性とは異なる。" },
   "foreign-employing-establishment-count": { polarity: "neutral", evidence: "外国人雇用の届出事業所数は産業規模と雇用の広がりを示すが、待遇・権利保障・定着の成果を示さない。" },
   "foreign-worker-count": { polarity: "neutral", evidence: "届出対象の外国人労働者実数は人口・産業・在留資格構成に依存し、国籍や人数を地域の良否へ結び付けない。" },

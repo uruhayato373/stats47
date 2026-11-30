@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
 
+import { to2DigitPrefCode } from "@stats47/area";
+
 import type { MetricConfig } from "@stats47/data-configs";
 import type { SingleEntityRow } from "@stats47/stats-r2";
 
@@ -351,7 +353,7 @@ describe("市区町村の計算 (MUNI-SIZE-RANKING-01)", () => {
     });
   const cityRow = (areaCode: string, yearCode: string, value: number | null): SingleEntityRow => ({
     ...row(areaCode, yearCode, value),
-    prefectureCode: areaCode.slice(0, 2),
+    prefectureCode: to2DigitPrefCode(areaCode),
   });
 
   it("同じ年どうしだけ割り、年がずれた行は作らない (出荷額 2023 と事業所数 2024 は割らない)", () => {

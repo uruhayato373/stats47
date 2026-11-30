@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
+import { PREFECTURE_COUNT } from "../../../../area/mirror/prefectures.cjs";
 import { auditRow } from "../audit-ai-content.mjs";
 
 function rowWithCommentary(count) {
@@ -32,7 +33,7 @@ test("pref-countは実データ件数と生成件数が違えば警告する", (
 function rowWithWording(text) {
   const row = rowWithCommentary(47);
   row.prefectureCommentary = {
-    items: Array.from({ length: 47 }, () => ({ commentary: text.repeat(2) })),
+    items: Array.from({ length: PREFECTURE_COUNT }, () => ({ commentary: text.repeat(2) })),
   };
   return row;
 }

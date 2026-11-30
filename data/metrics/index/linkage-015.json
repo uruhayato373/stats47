@@ -11408,7 +11408,16 @@
         "manufacturing-shipment-amount"
       ],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:manufacturing-shipment-amount-per-establishment-city",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:manufacturing-shipment-amount-per-establishment-city",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
