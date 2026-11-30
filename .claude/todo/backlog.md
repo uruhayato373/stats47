@@ -636,6 +636,7 @@ updated: 2026-11-01
 - **残り (追補・2026-11-14)**: 同じ描き直しで、公開 R2 にある旧版 (目盛りで読む形) のグループ棒の図 14 記事 66 枚 (`0e4a5a8a9` で型を変えた) と、県名の置き方を変えた散布図 (`8b3b3363d`。git 管理下の 16 記事 17 枚のうち 13 枚で県名の出方が変わり、目で確かめたのは 4 枚) も描き直す。暦年の指標で data JSON の副題が「年度」の図は、描き直すと「年」に変わるので、yearFormat が疑わしい指標 (Kindle の台帳が挙げる警察庁の犯罪統計など) は描き直しの前に定義を確かめる。
 - **完了条件**: `node .claude/scripts/blog/audit-chart-quality.mjs` (R2 を取り込んだ `.local/r2/app/blog` と `--base contents/blog` の両方) で「出典の行に出典名が無い」0 件・「題が枠の右端を越える」0 件。年度の指標 (per-capita-income-gap の income-map と income-ranking、fiscal-health-50years-trend の fiscal-map) の公開中の図の副題が「年度」。Kindle の対応する校訂が台帳から消え、本の生成が通る。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本の上書き。理由: 型の修正は済み・11-30 に 85 記事を描き直し済み
+- **2026-11-30**: 描き直しで要らなくなる校訂 34 図を外すコミット (`wave2/blog` の 8c0fe7d19) は、描き直し (`regenerate-blog-svgs.yml`、dry_run が先) と同時にマージする。残り 7 件の校訂は当たらない
 
 ### [NOTE-TO-KINDLE-GUIDE-01] note の記事から同じテーマの Kindle 本へ 1 行の案内を置き、UTM と販売台帳で 6 週測る
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-11-04] [領域:商品] [待ち:ログイン]
@@ -1382,6 +1383,7 @@ updated: 2026-11-01
 - **次の手順**: ① 年をまたいだ比較について公式の注記を確かめる (比べられないなら、複数年は「その年の全国平均との差」で並べる)。② 2022〜2024 年度の全国の PDF から県別の表を抜く取り込みを作る (`national-assessment-*` の 4 教科と、4 教科を平均した `academic-achievement-test-average-rate`)。
 - **引き継ぎ (2026-11-23・旧 REFERENCE-EXPANSION-SITE-01 の追補)**: 家計調査の本 (kakei-marketing/2015) の台帳 `inventory.json` で、企画 a01-01 (学力テスト) のページ p0011〜p0014 が `new-metric` のまま指標に結ばれていない。指標 `academic-achievement-test-average-rate` ができたので、authored mapping に結んで `npm run source-vault:inventory -- build --profile <profile>` で作り直す (`analyses.json` との指標のずれはこの 1 件だけ。11-14 の 80 件から減った)。
 - **進捗 (2026-11-25・53309db8d)**: 2022〜2024 年度の小・中の 6 表から 47 県と全国 (公立) を抜くパーサ `parse-nier-achievement.mjs` を足した。出題が年度で違い過年度と単純に比べるのは適当でない、という公式の注記は令和 5・6 年度の概要にある (令和 4 年度の概要には見つからなかった)。年を並べるときは全国との差を使う。国立教育政策研究所には令和 8 年度の公表ページもある。残り: 3 年分の取り込み、記事の複数年化。
+- **2026-11-30 準備済み・未取り込み (`wave2/data` の ada10f3b5)**: 2022〜2025 年度の 5 指標 (940 行・2025 年は公開値と差 0)。本番反映後に `external-metric-ingest.yml -f ingest=national-assessment` (dry_run が先) → `sync-snapshots`。CI の pdftotext の読み取りは dry_run で確かめる
 
 ### [NOTE-LEDGER-FOLLOWUP-01] note 記事台帳への移行の後片付けと、private R2 を含む照合の定期実行
 タグ: [エージェント・SSOT] [種類:改善] [実行:別環境] [検証:npm run note:article -- verify --deep] [起票:2026-10-13] [領域:商品]
@@ -2213,6 +2215,7 @@ updated: 2026-11-01
 - **進捗 (2026-11-24・bbb4e3922・15cc3a23b)**: 農水省の都道府県別食料自給率 (zikyu_10-7.xlsx、公共データ利用規約 第1.0版) を台帳と取得の recipe に登録し、カロリーベースの 2008〜2021 年度 658 値が公開 R2 の SSDS の値と差 0 件で一致することを確かめた。xlsx は 2022〜2024 年度も 47 県そろう。残りは R2 への投入 (正本の書き込み) とランキングの最新年の更新で、承認の後。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本の上書き。理由: 2008〜2021 年度の 658 値が SSDS と差 0
 - **2026-11-30 の確認**: data-refresh では取れない。open-data の経路が要る: (a) `open-data-source-archive.yml` で原本を保存 (b) `ingest-metric.mjs` の METRIC_KEYS に food-self-sufficiency-rate-calorie を足す (c) 指標の source を external に替えて provenance.openData を書く (d) `data/open-data/expansion.json` の calorie-confirmed・calorie-provisional を blocked から planned へ。`external-metric-ingest.yml` は main を checkout するので (b)〜(d) を本番反映してから起動する
+- **2026-11-30 準備済み・未取り込み (ローカルブランチ `wave2/data` の c58d43705)**: 農水省の取得元へ切り替え (799 行・公開中の 658 値と差 0)。順に: `open-data-source-archive.yml` (maff-prefecture-food-self-sufficiency) → 本番反映 → `external-metric-ingest.yml -f ingest=food-self-sufficiency` (dry_run が先) → `sync-snapshots` の ranking-items と ranking-values
 
 ### [DATA-FLOOD-STATS-FILES-01] 水害統計の 9 指標に 2015 年以降を足すかを決める (e-Stat のデータベースは 2014 年まで)
 
@@ -2225,6 +2228,7 @@ updated: 2026-11-01
 - **完了条件**: 取り込むか見送るかを決め、取り込む場合は 9 指標が公式の最新年まで R2 に入っている。
 - **調べたこと (2026-11-23)**: e-Stat の水害統計 (統計コード 00600590) はファイルで年ごとに公表されている (令和5年は 78 ファイル、Excel が主)。令和6年の確報は公表日が未定で、2023 年が最新。国交省の資料に 2014〜2023 年の 47 都道府県別の水害被害額 (平成27年価格・百万円) の PDF 表があり、被害のない県は「0」と書かれ「-」は使われていない (https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/2-4-5.pdf)。ただし e-Stat の Excel の表の名前と「-」の注記は、一覧が動的表示のため取得できず未確認。次は、9 指標それぞれの項目が e-Stat の年ごとの Excel のどの表にあるかを、ブラウザか e-Stat API (getDataCatalog) で確かめる。
 - **調べたこと (2026-11-25)**: ① 令和5年 (tstat=000001222080) の都道府県別の表は、表-2 都道府県別水害被害・表-11-1〜3 主要異常気象別・表-15〜18 河川等種類別被害額・表-21〜24 水害原因別・表-31/32 過去10年の被害額 (名目と平成27年価格)。いずれも Excel。令和5年確報の 47 県別被害額 (当年価格) は https://www.mlit.go.jp/report/press/content/001902643.pdf 。③「-」は国交省の PDF 2 本と調査概要の利用上の注意に出てこず、意味は未確認。**取り込み設計の注意**: 価格基準が 2 通りある (令和5年の秋田は平成27年価格 149,236 百万円、当年価格 158,593 百万円)。次: 表-2 の Excel を 1 本開いて「-」の有無と凡例を確かめる (e-Stat のダウンロード)。
+- **2026-11-30 (`wave2/data` の 9459a7f2e・未取り込み)**: 2015〜2023 年の表-2 に「-」も空欄も無いことを確認した。取り込むか (推奨は取り込み) と、2014 年以前を e-Stat のまま残すかの判断が要る
 
 ### [DATA-ROAD-LENGTH-SOURCE-01] 道路統計年報の 10 指標を最新の年報まで取り、年の表記を時点に合わせる
 
@@ -2235,6 +2239,7 @@ updated: 2026-11-01
 - **停止条件**: 年の表記は、オーナーが決めるまで変えない。R2 への反映はオーナー承認後。
 - **完了条件**: 10 指標が最新の年報の時点まで R2 に入るか、待つと決めて理由が書かれている。年の表記が時点と食い違わない。
 - **2026-11-30 オーナー判断 (判断表)**: 取り込む。理由: 年がずれて見えている・自給率と同じ手順
+- **2026-11-30 判断待ち (`wave2/data` の 59e086d8c・取り込まず)**: 道路統計年報と公開値 (社会・人口統計体系) が同じ時点で一致しない (10 指標中 8 指標が 1〜5 県違う)。選択肢: (a) 社会・人口統計体系の更新を待つ (推奨) (b) 一致する 2 指標だけ取り込む (c) 年報へ寄せる
 
 ### [YEARS-DOWNSTREAM-FOLLOW-01] 指標の年が増えたあと、AI 解説・ブログ・計算型 metric・年固定の比較カードが古い年のまま残るのを直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-07] [領域:サイト]
