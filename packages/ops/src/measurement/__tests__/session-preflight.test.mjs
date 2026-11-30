@@ -206,8 +206,10 @@ test('事前確認と日次スクリプトはブラウザもネットワーク�
   assert.doesNotMatch(src, /from 'playwright'|import\('playwright'\)|launchPersistentContext|fetch\(|node:https?|readCredential|security'/);
   const sh = readFileSync(join(REPO, 'scripts/scheduled/session-preflight.sh'), 'utf8').split('\n').filter((line) => !line.startsWith('#')).join('\n');
   assert.match(sh, /session-preflight\.mjs --write --notify/);
-  assert.doesNotMatch(sh, /refresh-session|collect|curl|git /);
-  assert.ok(existsSync(join(REPO, 'scripts/scheduled/com.stats47.session-preflight.plist')));
+  assert.doesNotMatch(sh, /refresh-session|relogin|collect|curl|git /);
+  // 2026-11-30 から単独の launchd の登録は無く、日次タスク (daily-task.mjs) の朝の枠がこのスクリプトを呼ぶ
+  assert.equal(existsSync(join(REPO, 'scripts/scheduled/com.stats47.session-preflight.plist')), false);
+  assert.match(readFileSync(join(REPO, 'packages/ops/src/daily-task/daily-task.mjs'), 'utf8'), /'session-preflight': \{[^}]*sh\('session-preflight\.sh'\)/);
 });
 
 // 意図: health.mjs --check の終了コードは収集状態だけで決まる。事前確認の「切れている」を混ぜて既存の判定を変えない。

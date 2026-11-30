@@ -4,6 +4,8 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 
+import { RECORD_FILE } from "@stats47/ops/daily-task/record.mjs";
+
 import { projectRoot } from "./project-root";
 import { wrap } from "./state-io";
 
@@ -15,10 +17,13 @@ import { wrap } from "./state-io";
  *     3 本が、リポジトリだけ直して Mac では旧時刻のまま動いていたため)
  *   - 結果: ~/Library/Logs/stats47/<名前>.log の `=== <時刻> [<名前>] start / ok / FAILED rc=N ===` (_common.sh の log_run が書く)
  * 週次の取得 (npm run weekly:collect = scripts/scheduled/weekly-saturday.sh。2026-11-08 から launchd ではなく週次レビューの最初に手で回す) は段ごとのログと、週次監査の要約 .local/weekly-audits/<日付>/summary.json も読む。
+ * 毎日の定期実行は 2026-11-30 から launchd の 1 本 (com.stats47.daily-task) で、どの段がいつ通ったかは日次タスクの記録
+ * .local/daily-task/runs.jsonl (1 回の実行で 1 行。packages/ops/src/daily-task/daily-task.mjs が書く) を読む。
  */
 
 export const SCHEDULE_DIR = "scripts/scheduled";
 export const WEEKLY_AUDITS_DIR = ".local/weekly-audits";
+export const DAILY_TASK_RECORD = RECORD_FILE as string;
 const LAUNCH_AGENTS = path.join(os.homedir(), "Library/LaunchAgents");
 const LOG_DIR = path.join(os.homedir(), "Library/Logs/stats47");
 
@@ -56,14 +61,29 @@ export interface WeeklyAuditResult {
   status: "pass" | "fail" | "timeout";
   minutes: number;
 }
+export interface DailyStepStatus {
+  id: string;
+  label: string;
+  ok: boolean;
+  rc: number | null;
+  detail: string | null;
+  /** その段を最後に回した実行の開始時刻 */
+  at: string;
+}
+export interface DailyTaskView {
+  /** 最後の 1 回 (記録が無ければ null) */
+  last: { at: string; finishedAt: string | null; mode: string; slots: string[]; ok: boolean; notification: string } | null;
+  /** 段ごとの最後の結果 (最後に回した順) */
+  steps: DailyStepStatus[];
+}
 export interface MacSchedule {
   /** この端末に launchd のフォルダがあるか (Windows や別の Mac では false) */
   isLaunchdHost: boolean;
   jobs: MacJob[];
-  /** リポジトリに定義が無いのに、この Mac に stats47 の名前で登録されているもの */
+  /** リポジトリに定義が無いのに、この Mac に stats47 の名前で登録されているもの (2026-11-30 に日次タスクへまとめた旧 5 本が残っている場合を含む) */
   strayInstalled: string[];
-  /** リポジトリの台本が自分で登録を作るもの (local-resources.sh など。plist はリポジトリに置かない) */
-  scriptInstalled: string[];
+  /** 日次タスク (com.stats47.daily-task) の記録から読んだ、最後の 1 回と段ごとの最後の結果 */
+  daily: DailyTaskView;
   saturday: {
     /** 週次の取得 (npm run weekly:collect) 全体の最後の結果。weekly-saturday.log を読む (2026-11-08 から手動) */
     overall: LogStatus;
@@ -151,6 +171,58 @@ export function parseLog(text: string, name: string): LogStatus {
   return status;
 }
 
+interface DailyRecord {
+  at?: string;
+  finishedAt?: string;
+  mode?: string;
+  slots?: Array<{ id?: string }>;
+  steps?: Array<{ id?: string; label?: string; ok?: boolean; rc?: number | null; detail?: string | null }>;
+  ok?: boolean;
+  notification?: string;
+}
+
+/** 日次タスクの記録 (JSON Lines) から、最後の 1 回と段ごとの最後の結果を読む。読めない行は飛ばす */
+export function parseDailyRuns(text: string): DailyTaskView {
+  const records = text
+    .split("\n")
+    .filter((line) => line.trim())
+    .flatMap((line): DailyRecord[] => {
+      try {
+        const parsed = JSON.parse(line) as DailyRecord;
+        return typeof parsed.at === "string" && Array.isArray(parsed.steps) ? [parsed] : [];
+      } catch {
+        return [];
+      }
+    });
+  const byStep = new Map<string, DailyStepStatus>();
+  for (const record of records) {
+    for (const step of record.steps ?? []) {
+      if (!step.id) continue;
+      byStep.delete(step.id); // 入れ直して、最後に回した順に並べる
+      byStep.set(step.id, { id: step.id, label: step.label ?? step.id, ok: step.ok === true, rc: step.rc ?? null, detail: step.detail ?? null, at: record.at as string });
+    }
+  }
+  const last = records.at(-1);
+  return {
+    last: last
+      ? {
+          at: last.at as string,
+          finishedAt: last.finishedAt ?? null,
+          mode: last.mode ?? "auto",
+          slots: (last.slots ?? []).map((s) => s.id ?? "").filter(Boolean),
+          ok: last.ok === true,
+          notification: last.notification ?? "",
+        }
+      : null,
+    steps: [...byStep.values()].reverse(),
+  };
+}
+
+function readDailyRuns(): DailyTaskView {
+  const file = path.join(projectRoot(), DAILY_TASK_RECORD);
+  return parseDailyRuns(fs.existsSync(file) ? fs.readFileSync(file, "utf8") : "");
+}
+
 function readLog(name: string): LogStatus {
   const file = path.join(LOG_DIR, `${name}.log`);
   if (!fs.existsSync(file)) return parseLog("", name);
@@ -195,17 +267,14 @@ export function macSchedule() {
         };
       });
     const known = new Set(jobs.map((j) => `${j.def.label}.plist`));
-    const scripts = fs.readdirSync(dir).filter((f) => f.endsWith(".sh")).map((f) => fs.readFileSync(path.join(dir, f), "utf8")).join("\n");
-    const unlisted = isLaunchdHost
+    const strayInstalled = isLaunchdHost
       ? fs.readdirSync(LAUNCH_AGENTS).filter((f) => f.startsWith("com.stats47.") && f.endsWith(".plist") && !known.has(f)).sort()
       : [];
-    const scriptInstalled = unlisted.filter((f) => scripts.includes(f.replace(/\.plist$/, "")));
-    const strayInstalled = unlisted.filter((f) => !scriptInstalled.includes(f));
     return {
       isLaunchdHost,
       jobs,
       strayInstalled,
-      scriptInstalled,
+      daily: readDailyRuns(),
       saturday: {
         overall: readLog("weekly-saturday"),
         steps: SATURDAY_STEPS.map((s) => ({ ...s, log: readLog(s.id) })),

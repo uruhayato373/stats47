@@ -31,7 +31,7 @@
  * Usage: refresh-session.mjs SOURCE... [--headed] [--wait-human]
  *   --wait-human: 資格情報ストアを使わず、開いたブラウザで人がログインするのを最大 10 分待つ
  */
-import { existsSync, readFileSync, writeFileSync, rmSync, mkdirSync } from 'node:fs';
+import { appendFileSync, existsSync, readFileSync, writeFileSync, rmSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
@@ -157,8 +157,16 @@ async function waitForSignals(page, conf) {
   return signals;
 }
 
-/** macOS の通知 (Mac 以外は標準エラー)。session-preflight.mjs の日次確認も使う */
+/**
+ * macOS の通知 (Mac 以外は標準エラー)。session-preflight.mjs の日次確認も使う。
+ * 日次タスク (packages/ops/src/daily-task/daily-task.mjs) の中では出さず、STATS47_NOTICE_FILE へ 1 行ずつ溜める
+ * (日次タスクが 1 回の実行の最後に 1 通へまとめる。scripts/scheduled/_common.sh の notify_mac と同じ約束)。
+ */
 export function notify(message) {
+  if (process.env.STATS47_NOTICE_FILE) {
+    try { appendFileSync(process.env.STATS47_NOTICE_FILE, `${String(message).replace(/[\u0000-\u001f]+/g, ' ')}\n`); } catch { /* 通知は補助 */ }
+    return;
+  }
   if (process.platform !== 'darwin') { console.error(`[stats47 計測ログイン] ${message}`); return; }
   try { execFileSync('osascript', ['-e', `display notification ${JSON.stringify(message.replace(/[\u0000-\u001f]+/g, ' ').slice(0, 200))} with title "stats47 計測ログイン"`]); } catch { /* 通知は補助 */ }
 }

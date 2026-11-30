@@ -1,11 +1,14 @@
 #!/usr/bin/env bash
-# macOS counterpart of local-resources.ps1: register a launchd agent that runs the local
-# resource check daily, eligible generated-cache/scratch cleanup daily and the storage audit
-# monthly. No persistent process; each run exits. Windows uses Task Scheduler (the .ps1).
+# macOS counterpart of local-resources.ps1: the local resource check (daily), eligible
+# generated-cache/scratch cleanup (daily) and the storage audit (every 30 days).
+# No persistent process; each run exits. Windows uses Task Scheduler (the .ps1).
 #
-#   bash scripts/scheduled/local-resources.sh install   # register launchd agent + git maintenance
-#   bash scripts/scheduled/local-resources.sh run       # what the agent runs (cadence-aware)
-#   bash scripts/scheduled/local-resources.sh remove    # unregister
+# On macOS this is not registered on its own any more (2026-11-30): the single launchd job
+# com.stats47.daily-task (scripts/scheduled/daily-task.sh) calls `run` in its 09:00 slot.
+#
+#   bash scripts/scheduled/local-resources.sh run       # what the daily task runs (cadence-aware)
+#   bash scripts/scheduled/local-resources.sh install   # same as: bash scripts/scheduled/daily-task.sh install
+#   bash scripts/scheduled/local-resources.sh remove    # unregister the old com.stats47.local-resources agent
 set -euo pipefail
 
 ACTION="${1:-run}"
@@ -17,37 +20,7 @@ NODE_PATH_BIN="${NODE_PATH_BIN:-$(command -v node)}"
 
 case "$ACTION" in
   install)
-    mkdir -p "$HOME/Library/LaunchAgents" "$STATE_DIR"
-    cat > "$PLIST" <<PLIST
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-  <key>Label</key><string>$LABEL</string>
-  <key>ProgramArguments</key>
-  <array>
-    <string>/bin/bash</string>
-    <string>$REPO/scripts/scheduled/local-resources.sh</string>
-    <string>run</string>
-  </array>
-  <key>EnvironmentVariables</key>
-  <dict><key>NODE_PATH_BIN</key><string>$NODE_PATH_BIN</string></dict>
-  <key>WorkingDirectory</key><string>$REPO</string>
-  <key>StartCalendarInterval</key>
-  <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>0</integer></dict>
-  <key>RunAtLoad</key><true/>
-  <key>StandardOutPath</key><string>$STATE_DIR/launchd.log</string>
-  <key>StandardErrorPath</key><string>$STATE_DIR/launchd-error.log</string>
-</dict>
-</plist>
-PLIST
-    launchctl unload "$PLIST" 2>/dev/null || true
-    launchctl load "$PLIST"
-    # git schedules its own commit-graph / prefetch / incremental repack via launchd.
-    git -C "$REPO" maintenance start
-    launchctl list | grep "$LABEL" || true
-    echo "installed: $PLIST"
-    exit 0
+    exec bash "$REPO/scripts/scheduled/daily-task.sh" install
     ;;
   remove)
     launchctl unload "$PLIST" 2>/dev/null || true
