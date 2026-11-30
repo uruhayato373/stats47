@@ -14,7 +14,7 @@ vi.mock("@/features/blog/server", () => ({ readNavigationArticlesFromR2: async (
 vi.mock("../../RankingSidebar", () => ({ RankingItemsSidebar: () => null }));
 vi.mock("../../RankingSidebar/PortStatisticsMapCard", () => ({ PortStatisticsMapCard: () => null }));
 vi.mock("../../RankingSidebar/RelatedArticlesCard", () => ({ RelatedArticlesCard: () => null }));
-vi.mock("../../RankingSidebar/SurveyCard", () => ({ SurveyCard: () => null }));
+vi.mock("../../RankingSidebar/SurveyCard", () => ({ SurveyCard: () => null, SameSurveyRankings: () => null }));
 
 type NavigationProps = ComponentProps<typeof RelatedContentNavigation>;
 async function geoLinks(rankingKey: string, areaType: "prefecture" | "city" = "prefecture"): Promise<ContentRecommendation[]> {

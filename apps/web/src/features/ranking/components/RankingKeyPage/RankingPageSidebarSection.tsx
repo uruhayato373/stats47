@@ -17,7 +17,7 @@ import {
 import { RankingItemsSidebar } from "../RankingSidebar";
 import { PortStatisticsMapCard } from "../RankingSidebar/PortStatisticsMapCard";
 import { RelatedArticlesCard } from "../RankingSidebar/RelatedArticlesCard";
-import { SurveyCard } from "../RankingSidebar/SurveyCard";
+import { SameSurveyRankings, SurveyCard } from "../RankingSidebar/SurveyCard";
 
 import type { SurveyRelatedItem } from "../../services/load-ranking-page-model";
 import type { RankingItem } from "@stats47/ranking";
@@ -98,6 +98,9 @@ export function RankingPageSidebarSection({
         categoryKey={rankingItem.categoryKey}
       />
       <PortStatisticsMapCard rankingKey={rankingKey} groupKey={rankingItem.groupKey} />
+      {/* 右レールの最後 = 追従する広告 (RankingKeyPageClient の RailAdSlot sticky) の直上。PC だけ
+          (RANKING-RAIL-CIRCULATION-01・2026-11-30 オーナー決定)。調査のカードの中の同じ一覧は広い画面では隠す */}
+      <SameSurveyRankings surveyName={surveys[0]?.name} items={surveyRelatedItems ?? []} />
     </Suspense>
   );
 }
