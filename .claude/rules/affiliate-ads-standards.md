@@ -352,7 +352,7 @@ state と二重 SSOT になり、**表側が実態から乖離した** (2026-08-
 
 `affiliate-manager` がユーザーと 1 件ずつ対話しながら在庫を増やす。mode: `propose`(既定) / `register` / `direct` / `status`。
 
-- **`propose`**: **`data/affiliate/placement-map-latest.json` を読む** (§12)。目視で JOIN しない。
+- **`propose`**: **週次の配置マップを読む** (§12。`node .claude/scripts/ads/fetch-placement-map.mjs` で取得した `.local/affiliate-placement-map/placement-map-latest.json`)。目視で JOIN しない。
   `unmapped.byReason` (広告が出ていない imp) → `gaps[].kinds` (在庫欠落) → `reverseCandidates` の順に見て、
   「在庫ゼロ/手薄 × 高トラフィック」の vertical を特定 → §2 表と照合し **次に提携すべき 1 プログラム**を根拠
   (想定 imp 機会・単価帯・送客ページ) つきで提示 → ユーザーが ASP (A8 等) で提携申請。**1 回 1 件**。
@@ -510,7 +510,7 @@ text 2 しか出ないため**全登録は無意味** (`select-for-register.mjs`
     (`hasVariantBreakdown: false`) で、クリエイティブ A/B の判定にはまだ使えない。
   - **`other` を未写像ページ数として扱わない**。固定ハウスバナーなど vertical 非依存の枠も
     `other` を意図的に送るため、未写像と固定枠の合成値である。写像漏れは `other` の比率から推測せず、
-    `data/affiliate/placement-map-latest.json` の `unmapped.byReason` と ad_id / position 内訳で判定する。
+    配置マップ (§12) の `unmapped.byReason` と ad_id / position 内訳で判定する。
 - **週次改善**: imp>500 かつ CTR が vertical 中央値の 1/2 未満 → priority 1 バンド降格 (次点繰り上げ)。
   比較は experiment registry (weight 50/50) で。**週次 1 vertical 1 変更まで** (配信急変防止)。effect 判定は
   evidence-based (improvement-triage)。
@@ -745,8 +745,10 @@ banner 上位 1 + text 上位 2 で頭打ちだったため。
 ### 需要 × 供給の突合は機械が行う
 
 `.claude/scripts/ads/build-placement-map.mjs` が GSC ページ別実測 × 在庫 × 確定EPC を突合し
-`data/affiliate/placement-map-latest.json` (要約・1MB 未満) を生成する (週次 cron `affiliate-dashboard-refresh.yml`)。
-ページ別の明細 (約 6.7MB・リポジトリ衛生の上限 1MB 超) は git に置かず `.local/affiliate-placement-map/pages-latest.json` に分ける (CI では artifact)。
+配置マップ (要約・1MB 未満) とページ別の明細 (約 6.7MB) を生成する (週次 cron `affiliate-dashboard-refresh.yml`)。
+週次の生成物は workflow の artifact `affiliate-audit-state` が持ち、git には置かない (2026-11-30 オーナー判断。workflow に書き戻しの権限を足さない)。
+読むときは `node .claude/scripts/ads/fetch-placement-map.mjs` で最新の成功 run から `.local/affiliate-placement-map/` の
+`placement-map-latest.json` と `pages-latest.json` へ取得する。生成から 8 日を超える・1MB を超える・生成に失敗した run のときは取得せずに止まる。
 **目視 JOIN で propose しない** — 再現性が無く見落とすため。判定は `lib/placement-map-core.mjs` (テスト付き)。
 
 出力の読み方:
@@ -778,7 +780,7 @@ banner 上位 1 + text 上位 2 で頭打ちだったため。
 - 監査/lint: `.claude/scripts/ads/audit-affiliate-inventory.ts` (vertical カバレッジ + `--check-size`) /
   `.claude/scripts/ads/audit-affiliate-compliance.ts` (直接配置・PR 表記)
 - 配置マップ (§12): `.claude/scripts/ads/build-placement-map.mjs` + `lib/placement-map-core.mjs` (+ `__tests__/`)
-  → `data/affiliate/placement-map-latest.json` (週次 `affiliate-dashboard-refresh.yml`)
+  → 週次 `affiliate-dashboard-refresh.yml` の artifact (読むときは `.claude/scripts/ads/fetch-placement-map.mjs`)
 - 楽天動的 (§12): `apps/web/src/features/ads/lib/rakuten-api.ts` /
   `constants/{furusato-nozei,product-keywords}.ts` / `components/{FurusatoNozeiCard,RakutenItemsCard}.tsx`
 - 機械状態: `data/affiliate/{affiliate-operations-latest,inventory-latest,compliance-latest}.json` / 実験台帳 `data/affiliate/experiments.json`

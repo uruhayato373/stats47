@@ -410,9 +410,38 @@ function ngramSet(text) {
 /**
  * ページ別の明細を置く場所 (リポジトリ root からの相対パス・git 管理外)。
  * 明細は 6,000 ページ超 × 適格広告の一覧で 6.7MB になり、リポジトリ衛生の上限 1MB (LARGE_FILE) を超える。
- * git には要約 (需要・供給・不足・未解決の理由・逆引き候補) だけを置き、明細は `.local/` に分ける。
+ * 要約 (需要・供給・不足・未解決の理由・逆引き候補) と分け、明細は `.local/` に置く。
  */
 export const PLACEMENT_MAP_PAGES_DETAIL_PATH = ".local/affiliate-placement-map/pages-latest.json";
+
+// 週次の生成物は CI の artifact が持ち、git には置かない (2026-11-30 オーナー判断。workflow に書き戻しの権限を足さない)。
+/** 週次の生成物を持つ workflow と artifact の名前。 */
+export const PLACEMENT_MAP_WORKFLOW = "affiliate-dashboard-refresh.yml";
+export const PLACEMENT_MAP_ARTIFACT = "affiliate-audit-state";
+/** artifact を取得して読み手が読む要約の置き場 (git 管理外)。 */
+export const PLACEMENT_MAP_FETCHED_PATH = ".local/affiliate-placement-map/placement-map-latest.json";
+export const PLACEMENT_MAP_MAX_BYTES = 1_048_576;
+export const PLACEMENT_MAP_MAX_AGE_DAYS = 8;
+
+/**
+ * 取得した要約が読んでよい状態か (1MB 以下・生成から 8 日以内) を判定する (純関数)。
+ * 生成に失敗した週や workflow が止まった週の古い配置を、最新として読ませないため。
+ */
+export function assessPlacementMap(text, now = new Date()) {
+  const bytes = Buffer.byteLength(text, "utf8");
+  const errors = [];
+  let generatedAt = null;
+  try {
+    generatedAt = JSON.parse(text).generatedAt ?? null;
+  } catch {
+    errors.push("JSON として読めない");
+  }
+  if (bytes > PLACEMENT_MAP_MAX_BYTES) errors.push(`${bytes} バイトで上限 ${PLACEMENT_MAP_MAX_BYTES} を超える`);
+  const ageDays = (now.getTime() - Date.parse(generatedAt ?? "")) / 86_400_000;
+  if (!Number.isFinite(ageDays)) errors.push("generatedAt が無い");
+  else if (ageDays > PLACEMENT_MAP_MAX_AGE_DAYS) errors.push(`generatedAt ${generatedAt} は ${PLACEMENT_MAP_MAX_AGE_DAYS} 日より古い`);
+  return { ok: errors.length === 0, bytes, generatedAt, ageDays: Number.isFinite(ageDays) ? ageDays : null, errors };
+}
 
 /** 出力を git に置く要約と、git に置かないページ別明細へ分ける (純関数)。 */
 export function splitPlacementMapOutput(out) {

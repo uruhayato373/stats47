@@ -259,7 +259,7 @@ function main(): void {
 
   lines.push("## ページ別の配置確認");
   lines.push("");
-  lines.push("共有resolver・配信条件で生成する placement-map-latest.json を参照。検索需要の母数と実表示は別。全ページの表示確認済みとはみなさない。");
+  lines.push("共有resolver・配信条件で生成する配置マップ (fetch-placement-map.mjs で取得) を参照。検索需要の母数と実表示は別。全ページの表示確認済みとはみなさない。");
   lines.push(
     "> 在庫数だけで枠を増やさない。文脈・掲載条件・viewable impression・成果の証拠を確認する。人口/医療等には明示対象keyのゲートがある。",
   );
