@@ -37,8 +37,25 @@ trap '
 
 Node.js orchestrator では `process.on('exit')` 等で同等処理を spawn する。
 
+## note は CDP 接続なので、止めるのは自分の daemon だけ
+
+note の公開・更新は `launch-note-cdp.mjs` が開いた専用プロファイルへ `--cdp-url "$NOTE_BU_CDP"` でつなぐ
+(`.claude/scripts/note/note-browser.sh` が唯一の入口。`docs/01_技術設計/07_Playwright認証プロファイル.md`「note」)。
+この方式では browser-use は Chrome を起動せず、`close` は接続を外すだけなので、上の 3 段のうち daemon の停止だけを行う。
+一時 `user-data-dir` の kill と AppleScript のタブクローズは note では行わない (ほかの作業のブラウザやオーナーの Chrome、
+起動側のブラウザを巻き込む)。
+
+```bash
+browser-use --cdp-url "$NOTE_BU_CDP" close 2>/dev/null || true
+pkill -TERM -f "browser_use.skill_cli.daemon .*--cdp-url ${NOTE_BU_CDP}" 2>/dev/null
+sleep 1
+pkill -KILL -f "browser_use.skill_cli.daemon .*--cdp-url ${NOTE_BU_CDP}" 2>/dev/null
+```
+
+シェルスクリプトは `note_session_begin` を呼べば、終了時にこれが走る。ブラウザを閉じるのは `launch-note-cdp.mjs` の Ctrl+C だけ。
+
 ## 対象スキル
 
-`publish-note` / `fetch-note-metrics` / `post-instagram` / `post-x` / `post-tiktok` 等 browser-use 系全般。
+`post-instagram` / `post-x` / `post-tiktok` 等 browser-use 系全般。`publish-note` は上の「note は CDP 接続」に従う。`fetch-note-metrics` は browser-use を使わない (Playwright の専用プロファイル)。
 
 AppleScript の URL 条件は対象サイトに合わせて調整（note 系: `editor.note.com` `note.com/sitesettings` `note.com/login`）。

@@ -1,7 +1,7 @@
 ---
 name: fetch-note-metrics
 domain: product
-description: note.com/dashboardから記事別インプレッション・PV・スキ・コメント・売上を期間指定で収集し、カバー監査と突合する。Use when user says "noteメトリクス", "note統計", "note ビュー数取得", "fetch-note-metrics". stats47専用Chrome Profile 5を使用する読み取り専用CLI。
+description: note.com/dashboardから記事別インプレッション・PV・スキ・コメント・売上を期間指定で収集し、カバー監査と突合する。Use when user says "noteメトリクス", "note統計", "note ビュー数取得", "fetch-note-metrics". noteの専用Playwrightプロファイルを使用する読み取り専用CLI。
 disable-model-invocation: true
 primary_agent: sns-metrics-sync
 ---
@@ -14,8 +14,9 @@ noteの現行ダッシュボードを読み、期間・記事数・合計・カ�
 
 - 取得は週次の取得 `npm run weekly:collect` (`scripts/scheduled/weekly-saturday.sh`。土曜の週次レビューの最初に手で回す) の 2 段目 (`scripts/scheduled/fetch-note-metrics.sh`) が行う。セッションでは `data/note/dashboard/latest.json` を読み、
   このスキルはオーナーが会話で頼んだときだけ動かす (読むための実行は hook が止める。`.claude/rules/recorded-measurement-first.md`)。
-- Chrome **Profile 5**にstats47のログインがあること。未ログインならユーザーのログインが必要。
-- `~/.browser-use-env/bin/browser-use`を使用する。別の場所なら`BROWSER_USE_BIN`で指定する。
+- noteの専用プロファイル`.local/playwright-note-profile`にstats47のログインがあること (`note-session.mjs`の`launchContext`が保存済みセッションを取り込んで開き、`current_user`を照合する)。browser-useとオーナーのChromeは使わない。
+- 未ログインなら何も読まずに止まり、入り直しのコマンド`node packages/ops/src/measurement/refresh-session.mjs note`を`issues`に出す。CLIの中からパスワードは入れない。
+- `launch-note-cdp.mjs`を起動している間は専用プロファイルを二重に開けない。先にそちらを閉じる。
 - アカウント設定画面の`note ID === stats47`と全記事URLの帰属を照合する。不一致なら取得を止める。
 - カバー突合には24時間以内の全量監査結果が必要。未設定があっても監査の取得範囲が完全なら利用できる。
 
@@ -76,21 +77,18 @@ PV/インプレッションをカバーCTRにしない。流入元別PV・記事
 
 ## 終了時クリーンアップ
 
-CLIは実行ごとのnamed sessionを使い、正常・異常終了とも自分のsessionを`close`する。
-2026-09-12のインストール済みbrowser-useでは`close`がdaemon停止を要求する実装だが、
-session一覧が0でもOSプロセスが残る事例を確認した。OSのPIDも確認し、残存時は自分のdaemonと
-子プロセスだけを停止し、自分が複製したprofileだけを削除する。
-他のtaskのdaemonやユーザーのChromeタブをglobalな`pkill`やAppleScriptで閉じない。
+CLIは自分が開いたPlaywright contextだけを閉じ、専用プロファイルのキャッシュを削除する (Cookieは残す)。
+他のtaskのdaemonやユーザーのChromeタブには触れない。
 
 ## ログイン切れ
 
-`collection_failed`の理由が`login_required`またはアカウント確認タイムアウトなら、Profile 5で
-[アカウント設定](https://note.com/settings/account)を開き、note IDを確認する。再認証はユーザー工程。
-他アカウントにログインしたまま再実行しない。
+`collection_failed`の理由が`未ログイン`・`login_required`・アカウント確認タイムアウトなら、`node packages/ops/src/measurement/refresh-session.mjs note`で入り直してから再実行する。
+`human_required`と出たとき・ログイン自体が切れているときだけ`--wait-human`を付け、開いたブラウザでオーナーがログインする。
+`別アカウント`と出たら再実行せず、専用プロファイルのログインをオーナーが確認する。
 
 週次 (土曜) の無人収集は Mac の`measurement-collect-local.sh`から同じCLIを呼ぶ (2026-10-20 に CI から移した)。専用note profileの
 storageStateを一時Playwright contextへ読み込み、account/期間/全件ゲートをそのまま適用する。
 生データ・不完全な試行は暗号化private R2、gitには固定コードの成否だけを保存する。セッションはMacの専用profileだけが持つ。
-認証更新は`node packages/ops/src/measurement/refresh-session.mjs note --wait-human`。詳細は
+認証更新は`node packages/ops/src/measurement/refresh-session.mjs note` (人の操作が要るときだけ`--wait-human`)。詳細は
 [`Playwright認証プロファイル`](../../../../../docs/01_技術設計/07_Playwright認証プロファイル.md#macでの認証付き計測)。
 実験の開始は自動登録しない。

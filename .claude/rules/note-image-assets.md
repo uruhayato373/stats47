@@ -116,8 +116,8 @@ private R2の制作入力に固定する。最新年への自動切替・公開�
 - これとは別に、noteは保存時にまれに画像の下部へ色付きの帯を入れる (2026-10-11 実測: 減色版66件中2件・フルカラー版17件中1件)。
   形式によらないので、公開後検証で落ちた記事は下の手順で別版を上げ直す (上げ直した版はすべて合格)。
 - 登録前に `--local-review` で描画だけ行い縮小表示で全件を見る。描画は決定的なので、登録後のSHAが確認版と一致することを再描画で確かめてからレビューを付ける。
-- macOS で `update-note-covers.mjs` を Profile 5 (browser-use) ではなく Playwright の専用プロファイルで動かすときは
-  `NOTE_COVER_BROWSER=playwright` を付ける (Claude アプリから Chrome の Profile 5 が読めない環境向け)。
+- `update-note-covers.mjs` はどの OS でも note の専用プロファイル (`note-session.mjs` の `launchContext`) で動く。
+  未ログインなら何も送らずに止まり、`node packages/ops/src/measurement/refresh-session.mjs note` を出す (`launch-note-cdp.mjs` を起動中は二重に開けないので先に閉じる)。
 - 公開後の検証で画像差が出た操作は再実行しない。公開画像を点検し、新しい版を作ったうえで作業記録の操作を
   `status: superseded` + `supersededBy` + `inspection` で閉じる (点検記録の無い superseded は閉じたことにならない)。
   上げ直しは、もう一方の形式 (`NOTE_COVER_PNG=truecolor` で透過なしフルカラー、無指定で減色) で別版を作り、

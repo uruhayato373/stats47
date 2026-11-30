@@ -36,7 +36,7 @@ Phase U-4      : 本文 paste（チャンク分割。editor-operations.md Phase 
 Phase U-5      : 本文画像の再挿入（editor-operations.md Phase 5 と同じ）
 Phase U-6      : 「更新」（create の「公開」ではない）
 Phase 8 後     : note-published-urls.json の該当記事に updated_at を記録（URL は不変）
-→ 終了クリーンアップ（SKILL.md と同じ 3 段 + browser-use-user-data-dir kill）
+→ 終了クリーンアップ（SKILL.md と同じ: 接続を切って自分の daemon を止めるだけ。ブラウザは閉じない）
 ```
 
 ### Phase U-1: 既存記事の編集画面を開く
@@ -47,7 +47,7 @@ Phase 8 後     : note-published-urls.json の該当記事に updated_at を記�
 # 例: noteId を URL から抽出
 NOTE_URL="https://note.com/stats47/n/n455ec72c5d62"
 NOTE_ID=$(basename "$NOTE_URL")   # → n455ec72c5d62
-browser-use --headed --profile "Profile 5" open "https://editor.note.com/notes/$NOTE_ID/edit"
+browser-use --cdp-url "$NOTE_BU_CDP" open "https://editor.note.com/notes/$NOTE_ID/edit"
 ```
 
 > ⚠️ 編集画面 URL の正確な形式は初回実行時に確認すること。`editor.note.com/notes/<id>/edit`
@@ -61,7 +61,7 @@ browser-use --headed --profile "Profile 5" open "https://editor.note.com/notes/$
 本文 contenteditable にフォーカスし、全選択 → 削除する。
 
 ```bash
-browser-use --headed --profile "Profile 5" eval "
+browser-use --cdp-url "$NOTE_BU_CDP" eval "
   const editor = document.querySelector('[contenteditable=true]');
   if (editor) {
     editor.focus();

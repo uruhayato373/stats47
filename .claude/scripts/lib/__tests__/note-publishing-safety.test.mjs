@@ -390,6 +390,25 @@ test("an expired or foreign note session stops with the refresh command and no a
   }
 });
 
+test("the publish skill and the auth profile doc describe the one note login and its refresh command", () => {
+  const skillDir = join(NOTE_DIR, "../../skills/note/publish-note");
+  const pages = ["SKILL.md", "references/editor-operations.md", "references/scheduling.md", "references/troubleshooting.md", "references/update-mode.md"];
+  for (const page of pages) {
+    const text = readFileSync(join(skillDir, page), "utf8");
+    assert.doesNotMatch(text, /--profile "Profile 5"|--headed --profile|osascript/, `${page}: 専用プロファイル以外の手順が残っている`);
+  }
+  const skill = readFileSync(join(skillDir, "SKILL.md"), "utf8");
+  assert.ok(skill.includes(REFRESH_COMMAND));
+  assert.match(skill, /browser-use --cdp-url "\$NOTE_BU_CDP" <command>/);
+  assert.match(skill, /note-browser\.sh/);
+  const authDoc = readFileSync(join(NOTE_DIR, "../../../docs/01_技術設計/07_Playwright認証プロファイル.md"), "utf8");
+  const noteSection = authDoc.slice(authDoc.indexOf("\n### note\n"), authDoc.indexOf("\n### Google Admin\n"));
+  assert.ok(noteSection.includes(REFRESH_COMMAND), "the doc names the refresh command");
+  for (const name of ["playwright-note-profile", "playwright-note-state.json", "launchContext", "launch-note-cdp.mjs", "note-browser.sh", "--wait-human"]) {
+    assert.ok(noteSection.includes(name), `07_Playwright認証プロファイル.md「note」に ${name} が無い`);
+  }
+});
+
 test("the cover updater and the dashboard collector open only the dedicated profile and gate on the account", () => {
   for (const name of ["update-note-covers.mjs", "fetch-note-metrics.mjs"]) {
     const source = readFileSync(join(NOTE_DIR, name), "utf8");
