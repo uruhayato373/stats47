@@ -53,13 +53,13 @@ jobs:
       #   ここでは登録せず (upload: never)、解析結果を下の step で job summary に出すことだけに使う
       #   (CI-TOOLING-FOLLOWUP-04。既定の設定の結果は Security タブ・API が読めないセッションでは見えないため残す)。
       - name: 🛡️ Initialize CodeQL
-        uses: github/codeql-action/init@9b3254085494b55a0f7c4c2b3d2d52cc712ce370 # v4.39.1
+        uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           languages: javascript,typescript
 
       - name: 🔍 Perform CodeQL Analysis
         id: codeql
-        uses: github/codeql-action/analyze@9b3254085494b55a0f7c4c2b3d2d52cc712ce370 # v4.39.1
+        uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         continue-on-error: true # 警告のみ、失敗させない
         with:
           # SARIF をファイルに落として次の step で中身を出す。
