@@ -57,6 +57,11 @@ function assertString(value: unknown, path: string): string {
   return value;
 }
 
+/** 単位は空文字を許す。単位を持たない指標 (MetricConfig.unitless) は unit が "" になる */
+function assertUnit(value: unknown): void {
+  if (typeof value !== "string") throw new Error("item.unit must be a string");
+}
+
 function assertGeneratedAt(value: unknown): string {
   const generatedAt = assertString(value, "generatedAt");
   if (!Number.isFinite(Date.parse(generatedAt))) throw new Error("generatedAt must be a valid date");
@@ -82,11 +87,12 @@ function assertTags(value: unknown): void {
 function parseRankingItem(value: unknown): RankingItem {
   if (!isRecord(value)) throw new Error("ranking item must be an object");
   for (const field of [
-    "rankingKey", "areaType", "rankingName", "title", "unit", "dataSourceId", "hook",
+    "rankingKey", "areaType", "rankingName", "title", "dataSourceId", "hook",
     "createdAt", "updatedAt",
   ] as const) {
     assertString(value[field], `item.${field}`);
   }
+  assertUnit(value.unit);
   if (typeof value.isActive !== "boolean") throw new Error("item.isActive must be boolean");
   assertTags(value.tags);
   assertMetricPresentation(value.visualization);
@@ -100,9 +106,10 @@ function parseRankingItem(value: unknown): RankingItem {
 
 function parseCategoryRankingItem(value: unknown): CategoryRankingItem & { areaType: string } {
   if (!isRecord(value)) throw new Error("category ranking item must be an object");
-  for (const field of ["rankingKey", "title", "unit", "areaType"] as const) {
+  for (const field of ["rankingKey", "title", "areaType"] as const) {
     assertString(value[field], `item.${field}`);
   }
+  assertUnit(value.unit);
   return value as unknown as CategoryRankingItem & { areaType: string };
 }
 
