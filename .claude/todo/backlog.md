@@ -25,27 +25,6 @@ updated: 2026-11-01
 
 ## 🟡 中 — 2〜3ヶ月以内
 
-### [GSC-COV-SITEMAP-20261128] GSC 是正: sitemap に無い未登録ページ 10 件を sitemap へ載せるか noindex にする
-
-タグ: [インフラ・計測] [種類:改善] [実行:sweep] [検証:node .claude/scripts/gsc/build-coverage-queue.mjs --assert-handled data/gsc/coverage-remediation/backlog-batches/GSC-COV-SITEMAP-20261128.txt] [起票:2026-11-28] [領域:サイト]
-
-- **自動起票**: `sync-coverage-backlog.mjs` が是正キュー (`data/gsc/coverage-remediation/coverage-remediation-queue.json`) の pending から作った。対象 URL の一覧は `data/gsc/coverage-remediation/backlog-batches/GSC-COV-SITEMAP-20261128.txt`。手順の正典は `.claude/skills/analytics/gsc-coverage-remediation/SKILL.md` Phase 4。
-- **対象**:
-  - https://stats47.jp/api/ranking/accessories-consumption-expenditure/download?format=geojson&basis=original (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-11-16)
-  - https://stats47.jp/api/ranking/accessories-consumption-expenditure/download?format=kml&basis=original (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-11-16)
-  - https://stats47.jp/api/ranking/accident-death-30day/download?format=kml&basis=original (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-11-15)
-  - https://stats47.jp/api/ranking/accommodation-consumption-expenditure/download?format=geojson&basis=original (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-11-15)
-  - https://stats47.jp/api/ranking/accommodation-consumption-expenditure/download?format=kml&basis=original (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-11-16)
-  - https://stats47.jp/api/ranking/accountant-annual-income/download?format=geojson&basis=original (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-11-16)
-  - https://stats47.jp/api/ranking/accountant-annual-income/download?format=kml&basis=original (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-11-16)
-  - https://stats47.jp/api/ranking/actual-income-worker-households-per-month/download?format=geojson&basis=original (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-11-15)
-  - https://stats47.jp/api/ranking/actual-overnight-guests/download?format=kml&basis=original (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-11-16)
-  - https://stats47.jp/api/ranking/adult-sneakers-consumption-expenditure/download?format=kml&basis=original (HTTP 200 / GSC: crawled-not-indexed / sitemap 未掲載 / 最終クロール 2026-11-15)
-- **次**: 200 を返すが sitemap に無く、Google も登録していない。sitemap の生成元 (`apps/web/src/app/sitemap.ts` と参照している config) で除外している理由を読み、`--probe <url>` で本文量を見て、検索に出す価値があれば sitemap へ載せ、薄い・重複なら noindex にする。同じ種類の URL は同じ規則で揃える。
-- **記録**: 直した URL は `node .claude/scripts/gsc/build-coverage-queue.mjs --mark-in-progress <url> --note "<何を変えたか>"`、対応不要と判断した URL は `--mark-by-design <url> --note "<理由>"`。まとめて付けるときは `@data/gsc/coverage-remediation/backlog-batches/GSC-COV-SITEMAP-20261128.txt` を渡す。本番反映後は日次の URL Inspection が登録を確かめて done にする。
-- **停止条件**: Indexing API を使わない。本番 deploy・R2 push をしない。判断できない URL は pending のまま残し、このカードを消さない。
-- **完了条件**: 検証コマンドが exit 0 (全 URL が pending でなく、done 以外は理由 note 付き)。
-
 ### [CRITIC-PATTERN-RECUR-01] critic の同じ指摘 9 型が、規約へ格上げした後も 11-25 の記事で繰り返している
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-11-30] [領域:サイト]
 
@@ -2747,17 +2726,6 @@ updated: 2026-11-01
 - **停止条件**: restore/save込みで短縮しない、cacheが過大、または検査を弱める場合は採用しない。
 - **完了条件**: 変更種別ごとに必要な検査が必ず実行され、入力変更時のcache失効と失敗伝播を確認する。復元/保存込みの同条件比較で短縮が実測されるまで高速化完了とはしない。今回のリリースへCI構成変更を追加しない。
 
-### [GEO-DEV-LOCAL-R2-01] Mac の dev-server で公開前の Geo 生成物 (.local/r2) をローカル確認できるようにする
-
-タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-10-08] [領域:管理]
-
-- **事象**: `scripts/dev-server.ts` は R2 を `.local/r2` で上書きする仕組みが Windows の gateway にしか無く、Mac では公開前の Geo bundle を dev server で確認できない。
-- **trigger**: 次に新しい Geo 分析を公開前に確認するとき。
-- **完了条件**: Mac でも `.local/r2` を優先して読む dev server の起動方法が手順書にあり、公開前の Geo ページを表示できる。
-- **棚卸し (2026-11-22)**: 手順を `.claude/rules/local-environment.md` に書き、中継 (`.github/scripts/r2-overlay-server.mjs`) が公開前の Geo の JSON (`app/geo/<slug>/**.json`) を `.local/r2` から返すようにした (テスト 7 件)。残りは localhost で公開前の `/geo/<slug>` を開いて表示を確かめること。画像 (webp) は中継しないので 404 になる。
-- **棚卸し (2026-11-25)**: 手順は `local-environment.md` にあり、`r2-overlay-server.mjs`・launch 設定 `web-r2-overlay`・契約テストも実在する。手順書が参照する `scripts/dev-server.ts` は存在しないので記述を直す。公開前の Geo ページを localhost で開く確認が残る。
-- **進捗 (2026-11-25・c88de7a4e)**: 同日の棚卸しの「`scripts/dev-server.ts` は存在しない」は誤りで、実体は `apps/web/scripts/dev-server.ts` にある。`local-environment.md` の 2 か所を完全な path に直した。残り: 公開前の Geo ページを localhost で開く確認。
-
 ### [REFERENCE-METRIC-FOLLOWUP-01] 参考文献由来の指標の追補 (熱中症の人口当たり・男女比の 2025 年国勢調査)
 
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [待ち:承認] [起票:2026-10-08] [領域:データ]
@@ -2872,19 +2840,26 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
   ⑤ KDP の下書き: K-S3-02・03 は 2026-11-18 に作成・読み戻し検証済み (verified)。K-S3-04〜08 の 5 冊は KDP の週間タイトル作成数の上限 (「本の作成数上限に達しました」、リセットは日曜 00:00 UTC) で作れなかったので、2026-11-22 (日) 9:00 JST 以降に `kdp-publish --id <ID>` で作る (失敗の回は下書きを残していない。表紙・価格が 1 回目で入らないことがあるので、verified にならなければ 1 回だけ再実行する)。
   ⑥ K-S3-02・03 は 2026-11-18 にオーナーの指示「全部公開」で `kdp-weekly-publish --week 2026-W47 --id <ID> --owner-approved <ID> --commit` を実行し、審査に提出した (本棚 status レビュー中・ASIN 割当待ち)。KDP の審査後に本棚の状態を取り直し (`kdp-batch --phase status`)、販売中と ASIN を台帳に記録する。K-S3-04〜08 は ⑤ の下書きのあと、1 冊ずつオーナーの公開承認を得て出す (11-18 の「全部公開」はその時点で下書きのあった 2 冊への承認として扱った) (`kdp-weekly-publish -- --week <週> --id <ID> --owner-approved <ID> --commit`)。KDP の未公開は約 10 冊までなので、7 冊を一度に下書きにしない。
 - **完了条件**: 7 冊が KDP で販売中になり、出品台帳の `kdpStatus` が live。
-### [KINDLE-FRESH-CAUTION-CHECK-01] 書き下ろし原稿の検査で、指標の注記 (⚠) を書いたかを機械で確かめる
-タグ: [コンテンツ品質] [種類:改善] [実行:sweep] [検証:npx tsx packages/product-factory/scripts/verify-fresh.mts --book K-S3-08] [起票:2026-11-14] [領域:商品]
+### [KINDLE-FRESH-COMPARE-CHECK-01] 書き下ろし原稿の比較の文を実データと照らし、県の章の定型の型を検出する
+タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:npx tsx packages/product-factory/scripts/verify-fresh.mts --book K-S3-08] [起票:2026-11-30] [領域:商品]
 
-- **起点 (2026-11-14)**: K-S3-08 の意味レビュー (blog-critic) で、持ち家比率・住居の物価・医師数の注記が章によって抜けていた (should 6 件)。
-- **次**: 1県1章の本 (`isPrefectureGuide`) で、指標名が出てくる章に、その指標の注記の要点 (県庁所在市・帰属家賃) があるかを決定的に数える。注記を第1章へまとめる書き方を許すなら、本 1 冊のどこかに 1 回あればよい形にする。
-- **同じ検査に足す (2026-11-14 の書き直しで判明)**: 本文の「2022年」と「2022年度」の書き分けも見ていない。指標定義の `yearFormat` (fiscal なら「年度」、ほかは「年」。全県表 `full-tables.ts` と執筆ブリーフも同じ決め方) と、本文で指標名の近くに書かれた年が食い違えば error にする。R2 の yearName は暦年の指標でも「年度」のことがあるので照らし先にしない (`YEARFORMAT-REFLECT-01`)。
-- **比較の文と定型の型 (2026-11-14 近畿・中国のレビューで判明)**: 「最も上位にあるのは○○」「5県で最も高い」のような比較の文を実データと照らしていない (中国の本で、最も上位でない指標を最も上位と書いた原稿が通った)。県の章の冒頭 3 文と結びが同じ型になっていても検出しない。
-- **同じ本の中の同じ文 (2026-11-14 関東のレビューで判明)**: ブリーフの「⚠ の注意を本文にも書く」は、県の章ごとに同じ注記の文 (物価の指数の説明など) を生む。`dup-sentences` は本どうししか見ないので、本の中の重複も数え、第1章にまとめた注記は県の章で省略してよいとブリーフに書く。
-- **完了条件**: 注記を 1 つ消した原稿と、年度を年に書き換えた原稿で検査が error になり、今の K-S3-08 では error 0 のまま。
-- **進捗 (2026-11-24・d440c2654)**: 注記の要点 (県庁所在市・帰属家賃) と「年 / 年度」の書き分けを verify-fresh が数えるようにした (K-S3-02〜08 で error 0、注記を消すと error になるテストつき)。残り: 比較の文 (「最も上位」など) の実データとの照合、県の章の定型の型、本の中の同じ文の検出、ブリーフへの書き足し。
-- **進捗 (2026-11-25・cfdcffbbe)**: 注記と年・年度の検査は d440c2654 で入っていた。本の中の同じ文の検出 (warn) を足した (K-S3-08 で 4 件)。残り: 比較の文 (「最も上位」など) の実データ照合、県の章の冒頭と結びが同じ型になる検出。
+- **起点**: KINDLE-FRESH-CAUTION-CHECK-01 (注記と年・年度の検査。2026-11-30 に完了条件を確かめて閉じた) の残り。
+- **次**: ① 「最も上位にあるのは○○」「5県で最も高い」のような比較の文を、全県表の値と照らす (中国の本で、最も上位でない指標を最も上位と書いた原稿が通った)。② 県の章の冒頭 3 文と結びが同じ型になるのを検出する。
+- **完了条件**: 比較を誤った原稿と、定型の章を並べた原稿で検査が error か warn を出し、今の K-S3-08 では error 0 のまま。
 
 ## 🟢 低 — 再開条件を満たしたら着手する
+
+### [GEO-DEV-LOCAL-R2-01] Mac の dev-server で公開前の Geo 生成物 (.local/r2) をローカル確認できるようにする
+
+タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-10-08] [領域:管理]
+
+- **事象**: `scripts/dev-server.ts` は R2 を `.local/r2` で上書きする仕組みが Windows の gateway にしか無く、Mac では公開前の Geo bundle を dev server で確認できない。
+- **trigger**: 次に新しい Geo 分析を公開前に確認するとき。
+- **完了条件**: Mac でも `.local/r2` を優先して読む dev server の起動方法が手順書にあり、公開前の Geo ページを表示できる。
+- **棚卸し (2026-11-22)**: 手順を `.claude/rules/local-environment.md` に書き、中継 (`.github/scripts/r2-overlay-server.mjs`) が公開前の Geo の JSON (`app/geo/<slug>/**.json`) を `.local/r2` から返すようにした (テスト 7 件)。残りは localhost で公開前の `/geo/<slug>` を開いて表示を確かめること。画像 (webp) は中継しないので 404 になる。
+- **棚卸し (2026-11-25)**: 手順は `local-environment.md` にあり、`r2-overlay-server.mjs`・launch 設定 `web-r2-overlay`・契約テストも実在する。手順書が参照する `scripts/dev-server.ts` は存在しないので記述を直す。公開前の Geo ページを localhost で開く確認が残る。
+- **進捗 (2026-11-25・c88de7a4e)**: 同日の棚卸しの「`scripts/dev-server.ts` は存在しない」は誤りで、実体は `apps/web/scripts/dev-server.ts` にある。`local-environment.md` の 2 か所を完全な path に直した。残り: 公開前の Geo ページを localhost で開く確認。
+- **2026-11-30 の棚卸しで 🟢 へ**: `.local/r2/app/geo` が無く、確かめる対象が無い。再開条件は上の trigger (次に新しい Geo 分析を公開前に確認するとき)。
 
 ### [HARNESS-SMALL-COSTS-01] Stop hook 6 本の起動と、増え続ける運用の記録 (効果が小さいので、次に触るときにまとめて直す)
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:管理]
