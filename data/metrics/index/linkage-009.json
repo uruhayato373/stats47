@@ -4976,23 +4976,15 @@
       "metricKey": "food-self-sufficiency-rate-calorie",
       "pageId": "ranking:food-self-sufficiency-rate-calorie",
       "title": "食料自給率（カロリーベース）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I3301"
-          }
-        }
-      ],
+      "sources": [],
       "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I3301"
-        },
+        "kind": "external",
         "derived": false,
-        "configHash": "fc21f4f663a98d79"
+        "refetch": {
+          "sourceUrl": "https://www.maff.go.jp/j/zyukyu/zikyu_ritu/attach/xls/zikyu_10-7.xlsx"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e31bb982e37f3999"
       },
       "dependencies": [],
       "normalizationDependencies": [],

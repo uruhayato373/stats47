@@ -23,6 +23,7 @@ on:
         options:
           - ndb-questionnaire
           - open-data-rankings
+          - food-self-sufficiency
       dry_run:
         description: 'false のときだけ R2 へ上げる (それ以外は取得・検査・差分の表示のみ)'
         required: false
@@ -69,6 +70,7 @@ jobs:
         run: |
           case "$INGEST" in
             open-data-rankings) script=packages/ops/src/open-data/ingest-metric.mjs; report=.local/verification/themes/open-data-rankings-source.json ;;
+            food-self-sufficiency) script=packages/ops/src/open-data/ingest-food-self-sufficiency.mjs; report=.local/verification/themes/food-self-sufficiency-source.json ;;
             ndb-questionnaire)
               script=.claude/scripts/themes/ingest-ndb-questionnaire.mjs
               report=.local/verification/themes/ndb-questionnaire-source.json

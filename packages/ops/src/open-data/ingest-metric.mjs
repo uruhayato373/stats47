@@ -140,7 +140,7 @@ export async function prepareTable({ root, scratch, candidate, recipe, localSour
   return fs.readFileSync(localKey(scratch, `open-data/normalized/${candidate.datasetId}/${entry.version}/${candidate.table}.json`));
 }
 
-async function privateReadStore() {
+export async function privateReadStore() {
   // Explicit bucket avoids changing the public publisher's process environment.
   const { createS3ImageObjectStore } = requireTs('../../../r2-storage/src/image-pipeline.ts', import.meta.url);
   const { createR2S3Client } = await import('../../../r2-storage/src/lib/clients/r2-s3-client.mjs');

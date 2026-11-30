@@ -3030,15 +3030,15 @@
         "timeAggregation": "none"
       },
       "channel": "prefecture-ranking",
-      "status": "blocked",
+      "status": "rejected",
       "title": "食料自給率（カロリーベース）",
       "unit": "％",
       "aggregation": {
         "type": "identity"
       },
-      "reason": "公開中の指標 food-self-sufficiency-rate-calorie (社会・人口統計体系 I3301、2008〜2021年度) と同じ値の系列で、2008〜2021年度の47県658値はxlsxと全件一致した。取り込むには原本を非公開R2へ保存し (open-data-source-archive.yml)、正規化表を作り、指標の source を external へ替えて2022年度以降を足す必要があり、R2への書き込みと公開中の指標の差し替えの判断が要るため blocked に保つ (DATA-FOOD-SELF-SUFFICIENCY-MAFF-01)。",
-      "decidedAt": "2026-11-24",
-      "decidedBy": "claude / local normalization of the downloaded xlsx and comparison with published R2 values"
+      "reason": "新しい県ランキングは作らない。公開中の指標 food-self-sufficiency-rate-calorie の取得元を社会・人口統計体系 I3301 からこの表へ差し替え、多年の系列を専用の取り込み (packages/ops/src/open-data/ingest-food-self-sufficiency.mjs、external-metric-ingest.yml の food-self-sufficiency) で作る。取り込みは公開中の値と重なる年度の全県一致を毎回検査する (DATA-FOOD-SELF-SUFFICIENCY-MAFF-01、2026-11-30 オーナー承認)。",
+      "decidedAt": "2026-11-30",
+      "decidedBy": "claude / owner approval 2026-11-30"
     },
     {
       "datasetId": "maff-prefecture-food-self-sufficiency",
@@ -3062,15 +3062,15 @@
         "timeAggregation": "none"
       },
       "channel": "prefecture-ranking",
-      "status": "blocked",
+      "status": "rejected",
       "title": "食料自給率（カロリーベース）",
       "unit": "％",
       "aggregation": {
         "type": "identity"
       },
-      "reason": "公開中の指標 food-self-sufficiency-rate-calorie (社会・人口統計体系 I3301、2008〜2021年度) と同じ値の系列で、2008〜2021年度の47県658値はxlsxと全件一致した。取り込むには原本を非公開R2へ保存し (open-data-source-archive.yml)、正規化表を作り、指標の source を external へ替えて概算値の年度に印を付けて2022年度以降を足す必要があり、R2への書き込みと公開中の指標の差し替えの判断が要るため blocked に保つ (DATA-FOOD-SELF-SUFFICIENCY-MAFF-01)。",
-      "decidedAt": "2026-11-24",
-      "decidedBy": "claude / local normalization of the downloaded xlsx and comparison with published R2 values"
+      "reason": "新しい県ランキングは作らない。公開中の指標 food-self-sufficiency-rate-calorie の取得元を社会・人口統計体系 I3301 からこの表へ差し替え、多年の系列を専用の取り込み (packages/ops/src/open-data/ingest-food-self-sufficiency.mjs、external-metric-ingest.yml の food-self-sufficiency) で作る。取り込みは公開中の値と重なる年度の全県一致を毎回検査する (DATA-FOOD-SELF-SUFFICIENCY-MAFF-01、2026-11-30 オーナー承認)。",
+      "decidedAt": "2026-11-30",
+      "decidedBy": "claude / owner approval 2026-11-30"
     }
   ]
 }
