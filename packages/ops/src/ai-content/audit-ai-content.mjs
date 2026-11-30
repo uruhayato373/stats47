@@ -2,6 +2,8 @@
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { R2_PUBLIC_ORIGIN, RANKING_R2_PREFIX } from "../../../r2-storage/mirror/r2-keys.mjs";
+import { isNationalAreaCode } from "../../../area/mirror/prefectures.cjs";
+import { classifyRow } from "./lib/national-average-wording.mjs";
 /**
  * ai-content 決定的監査ゲート (ranking ページの 考察/地域傾向/FAQ/県別解説)
  *
@@ -95,6 +97,8 @@ export function auditRow(row, options = {}) {
 
   // 実データ照合 (valueContext 未提供なら判定しない = オフライン検査でも動く)
   const { valueContext = null, numbersLevel = "blocker" } = options;
+  // 公表の全国値 (areaCode 00000) が観測値にあるか。あれば「全国平均」は公表値を指しうるので許す
+  const hasPublishedNational = options.hasPublishedNational ?? valueContext?.hasPublishedNational ?? false;
   const checkNumbers = (label, text) => {
     if (!text || !valueContext) return;
     const bad = findOutOfRangeNumbers(text, valueContext);
@@ -161,6 +165,20 @@ export function auditRow(row, options = {}) {
   checkNgWords("regionalAnalysis", regionalAnalysis);
   checkNumbers("insights", insights);
   checkNumbers("regionalAnalysis", regionalAnalysis);
+
+  // 「全国平均」: 公表の全国値を指す場合を除き禁止 (47 都道府県の単純平均を全国値と誤読させる)。
+  // 生成側は averageLabel で「全国値」/「N都道府県の単純平均」と呼ぶので、残っていれば旧表記の混入
+  {
+    const { counts } = classifyRow(row, { hasPublishedNational });
+    const bad = counts.replaceable + counts.regenerate;
+    if (bad > 0) {
+      add(
+        "blocker",
+        "national-average-wording",
+        `「全国平均」が公表の全国値を指さない文脈に ${bad} 件 (公表値なしは「N都道府県の単純平均」、あれば「全国値」と書く)`,
+      );
+    }
+  }
 
   // 因果表現 (insights は因果禁止 → warn。誤検知を避け blocker にしない)
   if (insights) {
@@ -310,11 +328,16 @@ export async function loadValueContext({ key, yearCode }) {
     )[0];
   const values = target?.values ?? [];
   if (!values.length) return null;
-  return buildValueContext({
+  const ctx = buildValueContext({
     values,
     unit: values[0]?.unit,
     yearCode: target?.yearCode ?? yearCode,
   });
+  if (!ctx) return null;
+  return {
+    ...ctx,
+    hasPublishedNational: values.some((v) => isNationalAreaCode(String(v.areaCode)) || String(v.areaCode) === "00"),
+  };
 }
 
 function parseArgs(argv) {
