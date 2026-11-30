@@ -34,6 +34,7 @@ updated: 2026-11-01
 - **停止条件**: 商用が要確認のデータは、確認が済むまで公開の成果物に使わない。新しい部品は作らない。
 - **完了条件**: ②③ が公開されて対象の検索語の観測が improvements にあり、④ は実施か見送りの理由が書かれている。
 - **① の結果 (2026-11-30・一次資料)**: A33 は「CC_BY_4.0（一部制限）」で商用・再配信可、ただし一部の県が条件付公開 (どの県かは未特定) https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A33-2024.html 。A40 は条件付公開を含み、京都府・長崎県は商用利用の前に県への連絡が要る。宮城・三重・島根は各県の規約に従う https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A40-2024.html 。台帳 (license=cc-by-4.0-partial・manual-review) と一致するが、県ごとの条件と許諾の証跡を書く欄が無い。R2 には A33 49 件・A40 9 件が公開の根拠なしに置かれている (匿名で取れるかは未確認)。次: A33 の条件付公開の県を特定して台帳に記録し、県単位で使えるか決める。A40 の京都・長崎への連絡はオーナー判断
+- **③ の判定 (2026-11-30)**: 作れる。先例は low-elevation-population-ratio-5m (Geo 分析の県集計を fetcherKey manual の指標にし、relatedRankingKey で分析と結ぶ)。元は公開 R2 の `app/geo/population-flood-risk/item.json` の 47 県 (欠損 0)。2020 年の人口基準の割合は富山 69.2%・福井 64.4%・徳島 62.1%… 沖縄 5.1% (11-30 に確認)。同じ定義の既存指標は無い (flood-* は被害の実績)。題は「洪水浸水想定区域に住む人口の割合」(想定最大規模・1km メッシュ・2020 年人口)、「洪水が多い県」とは書かない。手順: 指標を isActive false で足す → item.json から値を取り込む ingest を external-metric-ingest.yml に登録して CI で上げる → isActive true → relatedRankingKey → ranking-publisher。停止条件: 上位県の差が実際の危険度でなく河川管理者の資料提供の範囲の差と分かったら、注記に書くか見送る (未検証)
 
 ### [PUBLIC-REPO-CONTENT-DECISION-01] 公開リポジトリに残る有料原稿・秘密の扱いを 1 回で決める
 タグ: [収益化] [種類:意思決定] [実行:ユーザー] [起票:2026-11-24] [領域:商品]
