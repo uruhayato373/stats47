@@ -2,12 +2,12 @@
 // 実物の state・キーチェーン・ブラウザ・note.com には触れない (作り物の fixture と偽の context だけ)。
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
-  PROFILE, STATE_PATH, REFRESH_COMMAND, assertAccount, cookiesToRestore, launchContext, readSavedCookies, restoreSavedSession,
+  PROFILE, STATE_PATH, REFRESH_COMMAND, assertAccount, cookiesToRestore, launchContext, launchVerifiedContext, readSavedCookies, restoreSavedSession,
 } from '../lib/note-session.mjs';
 
 const FIXTURE = fileURLToPath(new URL('./fixtures/note-saved-state.fixture.json', import.meta.url));
@@ -106,6 +106,40 @@ test('launchContext opens the dedicated profile and injects the saved session be
   await launchContext({ statePath: FIXTURE, chromiumImpl: flaky });
   assert.equal(attempts, 2);
   assert.ok(names(fallback.added).includes('_note_session_v5'));
+});
+
+test('launchVerifiedContext returns only an stats47 session and closes the browser when the account check fails', async () => {
+  const fake = (urlname) => {
+    const context = { ...fakeContext(), closed: 0, pages: () => [], request: { get: async () => ({ json: async () => ({ data: urlname ? { urlname } : null }) }) },
+      newPage: async () => ({ goto: async () => {}, evaluate: async () => null, close: async () => {} }), close: async () => { context.closed += 1; } };
+    return context;
+  };
+  const open = (context) => launchVerifiedContext({ statePath: FIXTURE, chromiumImpl: { launchPersistentContext: async () => context } });
+
+  const owner = fake('stats47');
+  assert.equal(await open(owner), owner);
+  assert.equal(owner.closed, 0);
+
+  const other = fake('dobokunote');
+  await assert.rejects(open(other), /別アカウント: dobokunote/);
+  assert.equal(other.closed, 1);
+
+  const loggedOut = fake(null);
+  await assert.rejects(open(loggedOut), (error) => error.message.includes(REFRESH_COMMAND));
+  assert.equal(loggedOut.closed, 1);
+});
+
+test('the dedicated profile is opened in exactly one place', () => {
+  const noteScripts = fileURLToPath(new URL('../../../../../.claude/scripts/note/', import.meta.url));
+  const offenders = readdirSync(noteScripts, { recursive: true })
+    .filter((name) => /\.(mjs|cjs|ts|py|sh)$/.test(name))
+    .filter((name) => /launchPersistentContext|storageState|browser_cookie3|Google\/Chrome\/|user-data-dir/.test(readFileSync(join(noteScripts, name), 'utf8')));
+  // ログインなしの公開ページの監査 (プロファイルを持たない chromium.launch) は対象外
+  assert.deepEqual(offenders, [], 'ログインを持つブラウザは note-session.mjs の launchContext だけ');
+  assert.equal(existsSync(join(noteScripts, 'catalog/login-note-playwright.py')), false, '別経路のログインは置かない');
+  const restore = readFileSync(join(noteScripts, 'catalog/restore-from-notecom.py'), 'utf8');
+  assert.match(restore, /STATE = ROOT \/ "\.local\/playwright-note-state\.json"/);
+  assert.ok(restore.includes(`REFRESH_COMMAND = "${REFRESH_COMMAND}"`));
 });
 
 test('a logged-out profile stops with the refresh command and no password entry', async () => {

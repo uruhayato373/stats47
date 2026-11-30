@@ -6,23 +6,14 @@
  *
  * 実行: node .claude/scripts/note/probe-magazine-create.mjs
  */
-import { chromium } from "playwright";
+import { launchVerifiedContext } from '../../../packages/ops/src/note/lib/note-session.mjs';
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..");
-const PROFILE = join(ROOT, ".local/playwright-note-profile");
 const OUT = join(ROOT, ".local/note-operator-debug");
 mkdirSync(OUT, { recursive: true });
-
-async function launch() {
-  try {
-    return await chromium.launchPersistentContext(PROFILE, { headless: true, viewport: { width: 1366, height: 1000 }, channel: "chrome" });
-  } catch {
-    return await chromium.launchPersistentContext(PROFILE, { headless: true, viewport: { width: 1366, height: 1000 } });
-  }
-}
 
 async function dumpForm(page, label) {
   await page.waitForTimeout(3000);
@@ -39,7 +30,8 @@ async function dumpForm(page, label) {
   return rec;
 }
 
-const ctx = await launch();
+// 専用プロファイル + 保存済みセッション (note-session.mjs)。未ログイン・別アカウントなら入り直しのコマンドを出して止まる
+const ctx = await launchVerifiedContext();
 const page = ctx.pages()[0] ?? (await ctx.newPage());
 const report = [];
 

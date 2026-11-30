@@ -7,39 +7,20 @@
  *
  * 別アカウント (dobokunote 等) でのログインは検知して警告する (取り違え防止)。
  *
+ * ふだんの入り直しは `node packages/ops/src/measurement/refresh-session.mjs note [--wait-human]` を使う
+ * (同じプロファイルで入り直し、保存済みセッションも書き出す)。これは口座の記録 (note-account.json) を作り直すときに使う。
+ *
  * 実行: node .claude/scripts/note/login-note-profile.mjs
  */
-import { chromium } from "playwright";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
 import { mkdirSync, writeFileSync } from "node:fs";
-import { currentUrlname } from '../../../packages/ops/src/note/lib/note-session.mjs';
-import { NOTE_ACCOUNT } from '../../../config/paths.mjs';
+import { ACCOUNT_PATH, PROFILE, currentUrlname, launchContext } from '../../../packages/ops/src/note/lib/note-session.mjs';
 
-const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..");
-const PROFILE = join(ROOT, ".local/playwright-note-profile");
-const ACCOUNT_PATH = join(ROOT, NOTE_ACCOUNT);
 const EXPECTED = "stats47";
-const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0 Safari/537.36";
 const TIMEOUT_MS = 10 * 60 * 1000;
 
 mkdirSync(PROFILE, { recursive: true });
 
-async function launch() {
-  const opts = {
-    headless: false,
-    viewport: { width: 1366, height: 1000 },
-    userAgent: UA,
-    args: ["--disable-blink-features=AutomationControlled"],
-  };
-  try {
-    return await chromium.launchPersistentContext(PROFILE, { ...opts, channel: "chrome" });
-  } catch {
-    return await chromium.launchPersistentContext(PROFILE, opts);
-  }
-}
-
-const ctx = await launch();
+const ctx = await launchContext({ headless: false });
 const page = ctx.pages()[0] ?? (await ctx.newPage());
 await page.goto("https://note.com/login", { waitUntil: "domcontentloaded" }).catch(() => {});
 console.log("[note-login] ブラウザで note.com に stats47 としてログインしてください (最大 10 分待機)…");

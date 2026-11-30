@@ -1,33 +1,24 @@
 /**
  * note.com の stats47 既存マガジン一覧を取得 (read-only・カタログ照合用)
  *
- * 永続プロファイルを再利用し、creator contents API からマガジン (kind=magazine) を全ページ取得。
+ * note の専用プロファイル (note-session.mjs) を使い、creator contents API からマガジン (kind=magazine) を全ページ取得。
  * name / key(URL) / isPaid / price / noteCount / 公開状態 を dump する。
  * これを magazines.ts の noteUrl / isPaid 照合と、記事のマガジン所属復元の入力にする。
  *
  * 実行: node .claude/scripts/note/fetch-note-magazines.mjs
  */
-import { chromium } from "playwright";
+import { launchVerifiedContext } from '../../../packages/ops/src/note/lib/note-session.mjs';
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..");
-const PROFILE = join(ROOT, ".local/playwright-note-profile");
 const OUT = join(ROOT, ".local/note-operator-debug");
 mkdirSync(OUT, { recursive: true });
 const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36";
 
-async function launch() {
-  const opts = { headless: true };
-  try {
-    return await chromium.launchPersistentContext(PROFILE, { ...opts, channel: "chrome" });
-  } catch {
-    return await chromium.launchPersistentContext(PROFILE, opts);
-  }
-}
-
-const ctx = await launch();
+// 専用プロファイル + 保存済みセッション (note-session.mjs)。未ログイン・別アカウントなら入り直しのコマンドを出して止まる
+const ctx = await launchVerifiedContext();
 const mags = [];
 for (let page = 1; page <= 10; page++) {
   const url = `https://note.com/api/v2/creators/stats47/contents?kind=magazine&page=${page}`;

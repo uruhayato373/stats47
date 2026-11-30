@@ -138,6 +138,18 @@ export async function assertAccount(ctx) {
   return name;
 }
 
+/** 専用プロファイルを開いて stats47 を照合する。照合に落ちたらブラウザを閉じてから投げる (読むだけの調査・取得スクリプト用)。 */
+export async function launchVerifiedContext(options) {
+  const context = await launchContext(options);
+  try {
+    await assertAccount(context);
+  } catch (error) {
+    await context.close().catch(() => {});
+    throw error;
+  }
+  return context;
+}
+
 /** Call only after closing the persistent context; cookies and local storage remain intact. */
 export function pruneProfileCaches() {
   for (const directory of ["Default/Cache", "Default/Code Cache", "Default/GPUCache", "GraphiteDawnCache"]) {
