@@ -2,7 +2,7 @@
 // 実物の state・キーチェーン・ブラウザ・note.com には触れない (作り物の fixture と偽の context だけ)。
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -127,19 +127,6 @@ test('launchVerifiedContext returns only an stats47 session and closes the brows
   const loggedOut = fake(null);
   await assert.rejects(open(loggedOut), (error) => error.message.includes(REFRESH_COMMAND));
   assert.equal(loggedOut.closed, 1);
-});
-
-test('the dedicated profile is opened in exactly one place', () => {
-  const noteScripts = fileURLToPath(new URL('../../../../../.claude/scripts/note/', import.meta.url));
-  const offenders = readdirSync(noteScripts, { recursive: true })
-    .filter((name) => /\.(mjs|cjs|ts|py|sh)$/.test(name))
-    .filter((name) => /launchPersistentContext|storageState|browser_cookie3|Google\/Chrome\/|user-data-dir/.test(readFileSync(join(noteScripts, name), 'utf8')));
-  // ログインなしの公開ページの監査 (プロファイルを持たない chromium.launch) は対象外
-  assert.deepEqual(offenders, [], 'ログインを持つブラウザは note-session.mjs の launchContext だけ');
-  assert.equal(existsSync(join(noteScripts, 'catalog/login-note-playwright.py')), false, '別経路のログインは置かない');
-  const restore = readFileSync(join(noteScripts, 'catalog/restore-from-notecom.py'), 'utf8');
-  assert.match(restore, /STATE = ROOT \/ "\.local\/playwright-note-state\.json"/);
-  assert.ok(restore.includes(`REFRESH_COMMAND = "${REFRESH_COMMAND}"`));
 });
 
 test('a logged-out profile stops with the refresh command and no password entry', async () => {

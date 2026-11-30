@@ -141,7 +141,7 @@
     "ui-theme:lyra": "node --import tsx packages/ui-theme/scripts/inline-lyra.mjs",
     "ui-theme:lyra:test": "node --import tsx --test packages/ui-theme/scripts/__tests__/inline-lyra.test.mjs",
     "ui-theme:line-grid": "node --import tsx .claude/scripts/ui/check-line-grid.mjs",
-    "note:covers:test": "node --test packages/ops/src/note/__tests__/cover-audit.test.mjs packages/ops/src/note/__tests__/cover-update.test.mjs .claude/scripts/lib/__tests__/note-cli-wiring.test.mjs",
+    "note:covers:test": "node --test packages/ops/src/note/__tests__/cover-audit.test.mjs packages/ops/src/note/__tests__/note-session.test.mjs packages/ops/src/note/__tests__/cover-update.test.mjs .claude/scripts/lib/__tests__/note-cli-wiring.test.mjs",
     "note:metrics:fetch": "node .claude/scripts/note/fetch-note-metrics.mjs",
     "note:metrics:test": "node --test packages/ops/src/note/__tests__/dashboard-metrics.test.mjs",
     "note:circulation:test": "node --test packages/ops/src/note/__tests__/native-cards.test.mjs packages/ops/src/note/__tests__/product-cards.test.mjs packages/ops/src/note/__tests__/circulation-audit.test.mjs packages/ops/src/note/__tests__/navigation-footer.test.mjs .claude/scripts/lib/__tests__/note-publishing-safety.test.mjs packages/ops/src/note/__tests__/update-published-navigation.test.mjs packages/ops/src/note/__tests__/unverified-disclosure.test.mjs packages/ops/src/note/__tests__/published-audit.test.mjs",

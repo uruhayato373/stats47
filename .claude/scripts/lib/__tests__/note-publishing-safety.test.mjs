@@ -1,3 +1,5 @@
+import { readdirSync } from 'node:fs';
+import { REFRESH_COMMAND as noteRefreshCommand } from '../../../../packages/ops/src/note/lib/note-session.mjs';
 import assert from "node:assert/strict";
 import { spawn, spawnSync } from "node:child_process";
 import { chmodSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
@@ -418,4 +420,17 @@ test("the cover updater and the dashboard collector open only the dedicated prof
     const cleanup = source.slice(source.indexOf("async function cleanup()"));
     assert.match(cleanup, /await playwrightContext\?\.close\(\);\s*if \(playwrightContext && !unattended\(\)\) pruneProfileCaches\(\);/, name);
   }
+});
+
+test('the dedicated profile is opened in exactly one place', () => {
+  const noteScripts = fileURLToPath(new URL('../../note/', import.meta.url));
+  const offenders = readdirSync(noteScripts, { recursive: true })
+    .filter((name) => /\.(mjs|cjs|ts|py|sh)$/.test(name))
+    .filter((name) => /launchPersistentContext|storageState|browser_cookie3|Google\/Chrome\/|user-data-dir/.test(readFileSync(join(noteScripts, name), 'utf8')));
+  // ログインなしの公開ページの監査 (プロファイルを持たない chromium.launch) は対象外
+  assert.deepEqual(offenders, [], 'ログインを持つブラウザは note-session.mjs の launchContext だけ');
+  assert.equal(existsSync(join(noteScripts, 'catalog/login-note-playwright.py')), false, '別経路のログインは置かない');
+  const restore = readFileSync(join(noteScripts, 'catalog/restore-from-notecom.py'), 'utf8');
+  assert.match(restore, /STATE = ROOT \/ "\.local\/playwright-note-state\.json"/);
+  assert.ok(restore.includes(`REFRESH_COMMAND = "${noteRefreshCommand}"`));
 });
