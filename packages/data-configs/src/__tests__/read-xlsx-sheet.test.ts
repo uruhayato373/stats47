@@ -37,9 +37,9 @@ describe("readXlsxSheet", () => {
 });
 
 describe("xlsx 読み取りの複製を持たない", () => {
-  it("ingest-nier-achievement.ts は lib/read-xlsx-sheet.ts を使い、自前の共有文字列パーサを持たない", () => {
-    const src = readFileSync(resolve(SCRIPTS, "ingest-nier-achievement.ts"), "utf8");
-    expect(src).toContain('from "./lib/read-xlsx-sheet.js"');
+  it("全国学力調査の取り込みは lib/read-xlsx-sheet.ts を使い、自前の共有文字列パーサを持たない", () => {
+    const src = readFileSync(resolve(SCRIPTS, "../../ops/src/open-data/ingest-national-assessment.mjs"), "utf8");
+    expect(src).toContain("data-configs/scripts/lib/read-xlsx-sheet.ts");
     expect(src).not.toContain("sharedStrings.xml");
   });
 });
