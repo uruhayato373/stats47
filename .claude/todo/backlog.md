@@ -1382,6 +1382,7 @@ updated: 2026-11-01
 - **完了条件**: 監査の実走で (h)(k) が 0 件、総合判定が OK。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本の上書き。理由: R2 のレシピが config と食い違う
 - **2026-11-30**: nurse-salary を data-refresh で取り直す (snapshotScope ranking・まず dryRun)。national-trend の鮮度 24 件は、accountant-annual-income で national-trend (11-27) が values (11-23) より新しく、解消しているように見える (全件は未確認)
+- **2026-11-30 の取り込み (run 46352118805)**: 公開 R2 の nurse-salary の values.json は recipe の ops が sampleCount (cdTab 13,45・factor 10・minimum 10) になり、188 行に sampleCount が付いた。ランキングの作り直しは sync-snapshots (run 46352382555) で補う
 
 ### [GSC-USER-ACTIONS-01] GSC の記録と Googlebot の集計に要る、オーナーだけの 2 つの作業
 タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [起票:2026-11-11] [期日:2026-12-05] [領域:サイト] [待ち:ログイン]
@@ -1627,6 +1628,7 @@ updated: 2026-11-01
 - **進捗 (2026-11-25・9d37d3658)**: `check-estat-entrypoint` を PR の検査でも走らせるようにした (PR 上の実行は未確認)。残り: blog-auto-publish の索引の差分更新 (索引の作り方の変更が要る)、CodeQL の二重、起動しない workflow の整理。
 - **追補 (2026-11-25)**: `build-sitemap-ranking-keys.cjs` の先頭コメントの「生成日:」は `sync-snapshots.yml` の `git diff -I '最終生成日'` に一致しないので、日付だけの差分で commit が出るかを確かめる。`pre-bash-safety.js` の `branch-workflow` advisory の `pattern` 欄は判定に使われなくなった (掃除)。`data/estat/ssds-candidates*.json` の手編集は件数の不一致でしか止まらない。node_modules のキャッシュの key 名が `node20` のまま。`internal-link-audit-weekly` の最新 run は 10-24 で、`data/blog/internal-link-audit.json` は 11-07 の記録のまま。月次の `data-refresh.yml` (11-05) は cancelled のまま。
 - **2026-11-30 (data-refresh run 46351816008)**: 依頼ファイルを消費する段が `git add -A packages/data-configs/src/expected-shape-anomaly.ts` で `fatal: pathspec ... did not match any files` を出す (`|| true` で run は成功)。ファイルが移ったのに workflow のパスが古い。現在の置き場へ直す
+- **2026-11-30 (data-refresh run 46352118805)**: 段「Regenerate official national series」が `nurse-salary: officialでは扱えないsource.kind: estat` で exit 1 になり、後に続く「Regenerate scoped ranking snapshots」が走らなかった (値の push は済んでいた)。全国の系列を持たない e-Stat の指標を refresh すると必ず止まる。`refresh-japan-series.ts` が系列の無い指標を skip するか、この段を continue-on-error にする。今回は sync-snapshots の ranking-values を 2 指標で起動して補った (run 46352382555)
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品]
@@ -2386,6 +2388,7 @@ updated: 2026-11-01
 - **完了条件**: 上の 611 行が R2 に入って表台帳が `verified` になり、`LATEST.md` の 4 分類と台帳なしが 0 件のまま週次で保たれる。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本の上書き。理由: 73/74 が一致し、差は 611 行だけ
 - **2026-11-30**: employment-insurance-daily-receipt-rate の欠けた 13 年 (1975〜1984・1987〜1989、611 行) を data-refresh で取り込む (まず dryRun)。取り込み後に `verify-table-snapshot-equivalence.ts --table 0000010206 --mark-verified` を流す
+- **2026-11-30 の取り込み (run 46352118805)**: 公開 R2 の employment-insurance-daily-receipt-rate は 1975〜2023 年の 36 年・1,692 行になった (611 行を追加)。残り: `verify-table-snapshot-equivalence.ts --table 0000010206 --mark-verified` と、ランキングの作り直し (sync-snapshots run 46352382555) の確認
 
 ### [YEARS-DOWNSTREAM-FOLLOW-01] 指標の年が増えたあと、AI 解説・ブログ・計算型 metric・年固定の比較カードが古い年のまま残るのを直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-07] [領域:サイト]
