@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T04:26:03.423Z",
+  "updatedAt": "2026-11-30T04:27:38.880Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -16636,6 +16636,40 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-11-30T04:26:03.423Z"
+    },
+    "BLOG-REFRESH-DERIVED-SCATTER-01": {
+      "class": "inbox-triage",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T04:27:38.880Z",
+          "runId": null,
+          "model": "opus",
+          "effort": "medium",
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check",
+              "node --test .claude/scripts/blog/lib/__tests__/refresh-chart-year.test.mjs"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 オーナー判断で「規約にする」。blog-data-schema.md の散布図の軸に、組の無い散布図は記事ごとにランキングの値から作り直し、両軸の年を別に書く規約を足した。自動の作り直しは 10-28 に済み (テスト 29 件)",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T04:27:38.880Z"
     }
   }
 }

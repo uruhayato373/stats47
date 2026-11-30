@@ -520,6 +520,7 @@ updated: 2026-11-01
 - **やること**: ① 出荷額 (2023 年) と事業所数 (2024 年) の年のずれを許すかを決める ② 市区町村の値の作り方を `.claude/rules/metric-config-standards.md` の多段依存に沿って決める ③ R2 へ生成して公開する (本番の反映はオーナーの指示で) ④ 記事の案内を足す。1 人あたり出荷額の市区町村ランキングも同じ手順で判断する。
 - **完了条件**: 問いの詳細の市区町村の欄にリンクが出て、本番で開ける。
 - **2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: 年のずれは許さず、事業所数の 2023 年があるかを確かめてから作る / 本番反映
+- **2026-11-30 の確認**: 公開 R2 の manufacturing-establishments/cities.json は 2021〜2024 年 (45,903 行) で、2023 年がある。出荷額 (2023 年) と同じ年で割れる。指標の定義は 11-30 に着手
 
 ### [CONTENT-TYPE-FIT-01] 型に合っていない記事の処置を決めて反映する
 タグ: [コンテンツ品質] [種類:意思決定] [実行:対話] [検証:npm run content-types:check] [起票:2026-11-06] [領域:コンテンツ]
@@ -1851,14 +1852,6 @@ updated: 2026-11-01
 - **完了条件**: `blog-images:codex queue` の targets が 0 で、リポジトリに Gemini の画像生成コードが無い。
 - **棚卸し (2026-11-22)**: 公開記事 856 本の背景を R2 の `generation.json` で全件読んだ。Gemini で作った背景は `international-cooperation-volunteer-map` の 1 本だけ (`gemini-2.5-flash-image`・10-30 生成) で、0 件ではないので Gemini の経路は消していない。次は `npm run blog-images:codex -- request-article --slug international-cooperation-volunteer-map` で Codex の背景を作り、再公開して 0 件を確かめてから削除する。
 - **2026-11-30 オーナー判断 (判断表)**: 目視のまま。理由: 新しい背景は画像に文字を載せない。見送ったのはこの操作だけで、カードの残りは続く
-
-### [BLOG-REFRESH-DERIVED-SCATTER-01] 図の年の取り直しスクリプトが、計算で作った散布図を取り直せない
-タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:node --test .claude/scripts/blog/lib/__tests__/refresh-chart-year.test.mjs] [起票:2026-10-07] [領域:サイト]
-
-- **済み (2026-10-28)**: `refresh-article-data-years.mjs` が scatter / derived-scatter / calculated / ranking-join / composite の散布図を、点と R2 の値の一致で軸の指標と年を決め、点・見出しの年・pearsonR・除外県を作り直すようにした (`lib/refresh-chart-year.mjs`・テスト 25 件)。
-- **残り**: 同じ指標の 2 年比較 (school-teacher-annual-income-prefecture-gap の手作りの `kind: calculated`) と、点が R2 と一致しない calculated (manufacturing) は手作業のまま。formula の文章に残る古い年は手作業の一覧に出る。最新年が指標ごとに違う組 (空き家率 2023 年 × 65 歳以上人口割合 2025 年。R2 の `app/correlation/by-ranking-key` に vacant-housing-rate と ratio-65-plus の組が無い) を相関 snapshot に持たせるか、記事ごとにランキングの値から作り直す運用を規約にするかは未決。
-- **完了条件**: 散布図を含む記事で取り直しが手作業なしに終わることを、テストで固定している。
-- **2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: 規約にする (記事ごとに作り直す) / なし
 
 ### [ADMIN-MCP-STATUS-01] 管理画面で、この PC が使う MCP の一覧と接続状況を見られるようにする
 タグ: [インフラ・計測] [種類:改善] [実行:windows] [起票:2026-09-28] [領域:管理]
