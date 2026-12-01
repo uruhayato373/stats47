@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { rankingChartFromNoteData, rasterSafeSvg } from '../build-ranking-type-images';
+import { noteImageUnit, rankingChartFromNoteData, rasterSafeSvg } from '../build-ranking-type-images';
 
 // 県コードは 1 桁・2 桁でも入力に使える (型の入力が 2 桁へ正規化する)
 const codes = [...Array(47).keys()].map((i) => String(i + 1));
@@ -23,4 +23,37 @@ test('47 県がそろわない指標は止める', () => {
 
 test('PNG に焼くときだけ °C を 1 文字にする', () => {
   assert.equal(rasterSafeSvg('<text>36.2°C</text>'), '<text>36.2℃</text>');
+});
+
+// 単位が空の chart-data は、値が指標定義と同じ基準だと言える場合だけ定義の単位を補う
+const emptyUnit = (key: string, value = 10) => ({
+  _meta: { rankingKey: key, year: 2024, source: 'post-note-ranking' },
+  data: [{ area_code: '13000', value }],
+});
+
+test('単位が空で、生成器が観測値をそのまま入れた chart-data は、指標定義の単位を補う', () => {
+  assert.equal(noteImageUnit(emptyUnit('total-overnight-guests'), { unit: '人泊' }), '人泊');
+});
+
+test('chart-data が単位を書いていればそのまま使う', () => {
+  assert.equal(noteImageUnit({ ...emptyUnit('x'), unit: '主世帯千世帯対' }, { unit: '別の単位' }), '主世帯千世帯対');
+});
+
+test('単位を持たない指標は、chart-data が人と書いていても単位を出さない', () => {
+  assert.equal(noteImageUnit({ ...emptyUnit('total-fertility-rate'), unit: '人' }, { unit: '', unitless: true }), '');
+});
+
+test('値を書いた生成器が分からない chart-data は、単位を補わない', () => {
+  const data = emptyUnit('total-overnight-guests');
+  assert.equal(noteImageUnit({ ...data, _meta: { ...data._meta, source: undefined } }, { unit: '人泊' }), '');
+});
+
+test('％の指標でも 0〜100 に収まらない値は別の尺度なので、単位を補わない', () => {
+  assert.equal(noteImageUnit(emptyUnit('vacant-housing-rate', 21.3), { unit: '％' }), '％');
+  assert.equal(noteImageUnit(emptyUnit('vacant-housing-rate', 2130), { unit: '％' }), '');
+});
+
+test('指標定義が無い・単位が空なら省く', () => {
+  assert.equal(noteImageUnit(emptyUnit('unknown'), undefined), '');
+  assert.equal(noteImageUnit(emptyUnit('unknown'), { unit: '' }), '');
 });
