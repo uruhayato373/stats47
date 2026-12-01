@@ -1,23 +1,22 @@
 {
-  "generatedAt": "2026-11-30T03:27:38.893Z",
+  "generatedAt": "2026-12-01T10:54:23.882Z",
   "gscSnapshot": "2026-W47",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 2624,
-    "done": 1369,
-    "needsRegen": 1255,
+    "done": 1375,
+    "needsRegen": 1249,
     "needsByReason": {
-      "stale-year": 800,
-      "missing": 454,
-      "incomplete": 1
+      "stale-year": 795,
+      "missing": 454
     },
     "notEligible": 0,
     "notEligibleByCode": {},
     "doneButUnhealthy": 0,
-    "doneImpressions": 139311,
-    "needsImpressions": 88393,
+    "doneImpressions": 141829,
+    "needsImpressions": 85875,
     "manualEscalationTier": 30,
     "geminiDailyLimit": 3
   },
@@ -565,7 +564,7 @@
         "length-short",
         "pref-len"
       ],
-      "lastModified": "Sat, 28 Nov 2026 03:59:06 GMT",
+      "lastModified": "Mon, 30 Nov 2026 09:29:19 GMT",
       "updatedAt": "2026-11-28T03:57:25.776Z"
     },
     {
@@ -611,7 +610,7 @@
         "length-short",
         "pref-len"
       ],
-      "lastModified": "Fri, 27 Nov 2026 04:18:26 GMT",
+      "lastModified": "Mon, 30 Nov 2026 09:29:19 GMT",
       "updatedAt": "2026-11-27T04:16:09.091Z"
     },
     {
@@ -647,15 +646,14 @@
       "impressions": 716,
       "clicks": 15,
       "position": 8.19,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Fri, 03 Jul 2026 22:49:26 GMT",
-      "updatedAt": null,
-      "contentYear": "2025",
-      "dataYear": "2024",
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "pref-len"
+      ],
+      "lastModified": "Mon, 30 Nov 2026 10:52:58 GMT",
+      "updatedAt": "2026-11-30T10:43:13.000Z"
     },
     {
       "rankingKey": "habitable-area",
@@ -722,7 +720,7 @@
         "length-short",
         "pref-len"
       ],
-      "lastModified": "Fri, 27 Nov 2026 04:18:26 GMT",
+      "lastModified": "Mon, 30 Nov 2026 09:29:19 GMT",
       "updatedAt": "2026-11-27T04:16:19.681Z"
     },
     {
@@ -754,7 +752,7 @@
         "length-short",
         "pref-len"
       ],
-      "lastModified": "Wed, 25 Nov 2026 04:58:38 GMT",
+      "lastModified": "Mon, 30 Nov 2026 09:29:19 GMT",
       "updatedAt": "2026-11-25T04:57:05.100Z"
     },
     {
@@ -839,18 +837,16 @@
       "impressions": 631,
       "clicks": 7,
       "position": 8.28,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
       "warns": [
         "length-short",
-        "length-short"
+        "length-short",
+        "pref-len"
       ],
-      "lastModified": "Mon, 23 Nov 2026 01:16:30 GMT",
-      "updatedAt": "2026-11-22T23:59:56.786Z",
-      "contentYear": "2024",
-      "dataYear": "2025",
-      "reviewTier": "manual-escalation"
+      "lastModified": "Mon, 30 Nov 2026 03:30:00 GMT",
+      "updatedAt": "2026-11-30T03:28:21.591Z"
     },
     {
       "rankingKey": "municipal-resident-tax",
@@ -871,15 +867,15 @@
       "impressions": 608,
       "clicks": 28,
       "position": 5.61,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Mon, 23 Nov 2026 01:27:02 GMT",
-      "updatedAt": "2026-11-22T23:59:57.233Z",
-      "contentYear": "2024",
-      "dataYear": "2025",
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 30 Nov 2026 03:30:00 GMT",
+      "updatedAt": "2026-11-30T03:28:34.396Z"
     },
     {
       "rankingKey": "miso-consumption-quantity",
@@ -1422,7 +1418,7 @@
       "updatedAt": "2026-11-22T23:59:56.911Z",
       "contentYear": "2024",
       "dataYear": "2025",
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "pm25-general-station-compliance-rate",
@@ -1432,7 +1428,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "abortion-rate",
@@ -1459,7 +1455,7 @@
       "updatedAt": "2026-11-22T23:59:56.735Z",
       "contentYear": "2024",
       "dataYear": "2025",
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "apple-consumption-quantity",
@@ -1562,17 +1558,12 @@
       "impressions": 387,
       "clicks": 10,
       "position": 5.38,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "warns": [
-        "pref-count"
-      ],
-      "lastModified": "Fri, 03 Jul 2026 22:49:26 GMT",
-      "updatedAt": null,
-      "contentYear": "2018",
-      "dataYear": "2025",
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Mon, 30 Nov 2026 10:40:07 GMT",
+      "updatedAt": "2026-11-30T10:27:15.000Z"
     },
     {
       "rankingKey": "bread-consumption-expenditure",
@@ -2863,12 +2854,9 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [
-        "length-short",
-        "pref-len"
-      ],
-      "lastModified": "Thu, 28 May 2026 11:54:28 GMT",
-      "updatedAt": "2026-05-17T04:51:22.783Z"
+      "warns": [],
+      "lastModified": "Mon, 30 Nov 2026 10:40:07 GMT",
+      "updatedAt": "2026-11-30T10:25:45.000Z"
     },
     {
       "rankingKey": "coffee-consumption-expenditure",
@@ -2906,8 +2894,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Fri, 03 Jul 2026 22:49:29 GMT",
-      "updatedAt": null
+      "lastModified": "Mon, 30 Nov 2026 10:53:00 GMT",
+      "updatedAt": "2026-11-30T10:45:02.000Z"
     },
     {
       "rankingKey": "beer-consumption-quantity",
@@ -3361,9 +3349,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Fri, 31 Jul 2026 01:48:35 GMT",
-      "updatedAt": "2026-07-31T00:32:11.054Z"
+      "warns": [
+        "pref-len"
+      ],
+      "lastModified": "Mon, 30 Nov 2026 10:53:00 GMT",
+      "updatedAt": "2026-11-30T10:44:47.000Z"
     },
     {
       "rankingKey": "individual-evacuation-plan-coverage-rate",
@@ -4113,8 +4103,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Fri, 03 Jul 2026 05:11:16 GMT",
-      "updatedAt": "2026-07-03T05:06:45.000Z"
+      "lastModified": "Mon, 30 Nov 2026 10:52:59 GMT",
+      "updatedAt": "2026-11-30T10:43:13.000Z"
     },
     {
       "rankingKey": "cod-roe-consumption-quantity",
@@ -4211,12 +4201,12 @@
       "impressions": 158,
       "clicks": 14,
       "position": 6.23,
-      "status": "needs-regen",
-      "reason": "incomplete",
-      "blockers": [
-        "missing-pref-commentary"
-      ],
-      "reviewTier": "gemini-auto"
+      "status": "done",
+      "reason": "ok",
+      "blockers": [],
+      "warns": [],
+      "lastModified": "Mon, 30 Nov 2026 10:40:07 GMT",
+      "updatedAt": "2026-11-30T10:27:15.000Z"
     },
     {
       "rankingKey": "patent-application-count",
@@ -4752,8 +4742,8 @@
         "pref-count",
         "pref-len"
       ],
-      "lastModified": "Mon, 23 Nov 2026 01:16:32 GMT",
-      "updatedAt": "2026-11-22T23:59:57.118Z",
+      "lastModified": "Mon, 30 Nov 2026 10:52:59 GMT",
+      "updatedAt": "2026-11-30T10:45:02.000Z",
       "contentYear": "2022",
       "dataYear": "2023",
       "dataWarns": [
@@ -5310,8 +5300,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Fri, 03 Jul 2026 22:49:27 GMT",
-      "updatedAt": "2026-06-21T09:47:41.810Z"
+      "lastModified": "Mon, 30 Nov 2026 10:52:58 GMT",
+      "updatedAt": "2026-11-30T10:43:13.000Z"
     },
     {
       "rankingKey": "treatment-rate-schizophrenia-outpatient",
@@ -5425,11 +5415,10 @@
       "reason": "stale-year",
       "blockers": [],
       "warns": [
-        "length-short",
         "length-short"
       ],
-      "lastModified": "Mon, 10 Aug 2026 14:03:51 GMT",
-      "updatedAt": "2026-08-10T12:00:00.000Z",
+      "lastModified": "Mon, 30 Nov 2026 10:52:59 GMT",
+      "updatedAt": "2026-11-30T10:43:54.000Z",
       "contentYear": "2022",
       "dataYear": "2023",
       "reviewTier": "gemini-auto"
@@ -5966,11 +5955,9 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [
-        "pref-len"
-      ],
-      "lastModified": "Thu, 28 May 2026 11:58:21 GMT",
-      "updatedAt": "2026-05-17T05:14:13.595Z"
+      "warns": [],
+      "lastModified": "Mon, 30 Nov 2026 10:52:59 GMT",
+      "updatedAt": "2026-11-30T10:44:47.000Z"
     },
     {
       "rankingKey": "sugar-consumption-expenditure",
@@ -6151,8 +6138,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Fri, 03 Jul 2026 22:49:29 GMT",
-      "updatedAt": "2026-06-21T09:48:51.950Z"
+      "lastModified": "Mon, 30 Nov 2026 10:52:59 GMT",
+      "updatedAt": "2026-11-30T10:43:13.000Z"
     },
     {
       "rankingKey": "air-conditioner-consumption-quantity",
@@ -6190,13 +6177,11 @@
       "reason": "stale-year",
       "blockers": [],
       "warns": [
-        "causal-insights",
-        "length-short",
-        "length-short",
-        "pref-count"
+        "pref-count",
+        "pref-len"
       ],
-      "lastModified": "Mon, 23 Nov 2026 02:21:13 GMT",
-      "updatedAt": "2026-11-22T23:59:56.758Z",
+      "lastModified": "Mon, 30 Nov 2026 10:52:58 GMT",
+      "updatedAt": "2026-11-30T10:44:47.000Z",
       "contentYear": "2022",
       "dataYear": "2023",
       "dataWarns": [
@@ -6366,8 +6351,8 @@
         "length-short",
         "pref-count"
       ],
-      "lastModified": "Mon, 23 Nov 2026 00:45:12 GMT",
-      "updatedAt": "2026-11-22T23:59:57.147Z",
+      "lastModified": "Mon, 30 Nov 2026 10:40:07 GMT",
+      "updatedAt": "2026-11-30T10:24:48.000Z",
       "contentYear": "2022",
       "dataYear": "2023",
       "reviewTier": "gemini-auto"
@@ -6707,8 +6692,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Fri, 03 Jul 2026 22:49:28 GMT",
-      "updatedAt": null
+      "lastModified": "Mon, 30 Nov 2026 10:40:07 GMT",
+      "updatedAt": "2026-11-30T10:25:45.000Z"
     },
     {
       "rankingKey": "treatment-rate-mood-disorder-inpatient",
@@ -8642,8 +8627,8 @@
       "reason": "stale-year",
       "blockers": [],
       "warns": [],
-      "lastModified": "Wed, 12 Aug 2026 21:21:55 GMT",
-      "updatedAt": "2026-08-12T00:00:00.000Z",
+      "lastModified": "Mon, 30 Nov 2026 10:52:58 GMT",
+      "updatedAt": "2026-11-30T10:43:13.000Z",
       "contentYear": "2022",
       "dataYear": "2023",
       "reviewTier": "gemini-auto"
@@ -12554,11 +12539,10 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "length-short",
         "pref-len"
       ],
-      "lastModified": "Thu, 28 May 2026 11:52:25 GMT",
-      "updatedAt": "2026-05-17T04:54:15.020Z"
+      "lastModified": "Mon, 30 Nov 2026 22:13:16 GMT",
+      "updatedAt": "2026-11-30T10:45:02.000Z"
     },
     {
       "rankingKey": "green-tea-consumption-expenditure",
@@ -12902,8 +12886,8 @@
       "reason": "stale-year",
       "blockers": [],
       "warns": [],
-      "lastModified": "Fri, 03 Jul 2026 22:49:25 GMT",
-      "updatedAt": null,
+      "lastModified": "Mon, 30 Nov 2026 22:13:16 GMT",
+      "updatedAt": "2026-11-30T10:44:47.000Z",
       "contentYear": "2024",
       "dataYear": "2025",
       "reviewTier": "gemini-auto"
@@ -14979,8 +14963,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Fri, 03 Jul 2026 22:49:26 GMT",
-      "updatedAt": null
+      "lastModified": "Mon, 30 Nov 2026 10:52:58 GMT",
+      "updatedAt": "2026-11-30T10:44:47.000Z"
     },
     {
       "rankingKey": "hobby-participation-rate-home-movie",
@@ -15718,18 +15702,12 @@
       "impressions": 18,
       "clicks": 1,
       "position": 7.33,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "warns": [
-        "causal-insights",
-        "pref-len"
-      ],
-      "lastModified": "Wed, 02 Sep 2026 03:30:40 GMT",
-      "updatedAt": "2026-09-02T03:22:26.276Z",
-      "contentYear": "2025",
-      "dataYear": "2024",
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Mon, 30 Nov 2026 10:52:59 GMT",
+      "updatedAt": "2026-11-30T10:43:13.000Z"
     },
     {
       "rankingKey": "cosmetic-cream-consumption-expenditure",
