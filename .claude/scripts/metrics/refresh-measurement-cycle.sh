@@ -16,6 +16,19 @@ if [ -z "${GA4_PROPERTY_ID:-}" ] && [ -z "${CI:-}" ]; then
   GA4_PROPERTY_ID=$(node -e 'process.stdout.write(String(require("./packages/types/mirror/site-config.cjs").GA4_PROPERTY_ID))')
   export GA4_PROPERTY_ID
 fi
+# サービスアカウントの鍵は git の外で、本体のチェックアウトの直下にだけある。週次レビューは worktree
+# (~/tmp/stats47-wr-<週>) で動くので鍵が見つからず、2026-W47 の監査は credentials-missing で空になった。
+# CI の外に限って、本体のチェックアウトの鍵を env で渡す (鍵の中身は表示しない)。
+if [ -z "${GOOGLE_SERVICE_ACCOUNT_KEY_JSON:-}" ] && [ -z "${CI:-}" ]; then
+  MAIN_ROOT=$(git worktree list --porcelain | awk 'NR==1 {print $2}')
+  for KEY_NAME in stats47-f6b5dae19196.json stats47-31b18ee67144.json; do
+    if [ ! -f "$KEY_NAME" ] && [ -f "$MAIN_ROOT/$KEY_NAME" ]; then
+      GOOGLE_SERVICE_ACCOUNT_KEY_JSON=$(cat "$MAIN_ROOT/$KEY_NAME")
+      export GOOGLE_SERVICE_ACCOUNT_KEY_JSON
+      break
+    fi
+  done
+fi
 if ! node .claude/scripts/google-admin/cli.mjs audit-api > /tmp/google-admin-audit.txt 2>&1; then
   echo "::warning::google-admin audit-api が非0終了 (AdSense 認証など identity 未達でも起きる。custom dimension は builder が status を見る)"
 fi
