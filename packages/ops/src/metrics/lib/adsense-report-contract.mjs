@@ -48,6 +48,8 @@ export const REPORT_JOBS = Object.freeze([
   { name: "daily", file: "daily.csv", dimensions: ["DATE"], metrics: METRICS_FULL, periodKind: "finalized7d" },
   { name: "devices", file: "devices.csv", dimensions: ["PLATFORM_TYPE_CODE", "PLATFORM_TYPE_NAME"], metrics: METRICS_FULL, periodKind: "finalized7d" },
   { name: "units", file: "units.csv", dimensions: ["AD_UNIT_ID", "AD_UNIT_NAME"], metrics: METRICS_IMPRESSION_BASED, periodKind: "finalized7d" },
+  // 枠 × 端末 (2026-12-01 ADSENSE-DESKTOP-YIELD-01): units は端末の内訳を持たないので別 job で取る
+  { name: "units-platforms", file: "units-platforms.csv", dimensions: ["AD_UNIT_ID", "PLATFORM_TYPE_CODE"], metrics: METRICS_IMPRESSION_BASED, periodKind: "finalized7d" },
   { name: "formats-platforms", file: "formats-platforms.csv", dimensions: ["AD_FORMAT_CODE", "PLATFORM_TYPE_CODE"], metrics: METRICS_IMPRESSION_BASED, periodKind: "finalized7d" },
   { name: "placements-platforms", file: "placements-platforms.csv", dimensions: ["AD_PLACEMENT_CODE", "PLATFORM_TYPE_CODE"], metrics: METRICS_IMPRESSION_BASED, periodKind: "finalized7d" },
   { name: "bid-types-platforms", file: "bid-types-platforms.csv", dimensions: ["BID_TYPE_CODE", "PLATFORM_TYPE_CODE"], metrics: METRICS_IMPRESSION_BASED, periodKind: "finalized7d" },
@@ -274,6 +276,8 @@ export const ADSENSE_BREAKDOWN_SPECS = Object.freeze([
   { snapshotFile: "formats-platforms.csv", historyFile: "history-formats.csv", keyDim: "AD_FORMAT_CODE" },
   { snapshotFile: "placements-platforms.csv", historyFile: "history-placements.csv", keyDim: "AD_PLACEMENT_CODE" },
   { snapshotFile: "bid-types-platforms.csv", historyFile: "history-bid-types.csv", keyDim: "BID_TYPE_CODE" },
+  // code 列は AD_UNIT_ID (ca-pub-…:<slotId>)。枠名は history-units.csv の unit_id で引く
+  { snapshotFile: "units-platforms.csv", historyFile: "history-units-platforms.csv", keyDim: "AD_UNIT_ID" },
 ]);
 
 export const ADSENSE_BREAKDOWN_FIELDS = Object.freeze([
