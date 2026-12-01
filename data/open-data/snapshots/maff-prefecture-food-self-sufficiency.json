@@ -1,0 +1,34 @@
+{
+  "datasetId": "maff-prefecture-food-self-sufficiency",
+  "versions": [
+    {
+      "schemaVersion": 1,
+      "datasetId": "maff-prefecture-food-self-sufficiency",
+      "version": "fy2024-provisional",
+      "sha256": "613ef10488fa9ed76a2c312a7a3bcc391f0059f8f21506a466a04fcc51062892",
+      "recipeSha256": "aa7734d099b53c3b53fb0d673a51fa28db16ac44b644e6d8fc8ad437a85ddb50",
+      "retrievedAt": "2026-12-01T21:29:44.770Z",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) (PDL1.0。農林水産省ウェブサイトの利用ルール)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.maff.go.jp/j/use/link.html"
+      },
+      "files": [
+        {
+          "key": "open-data/raw/maff-prefecture-food-self-sufficiency/fy2024-provisional/0001.xlsx",
+          "url": "https://www.maff.go.jp/j/zyukyu/zikyu_ritu/attach/xls/zikyu_10-7.xlsx",
+          "sha256": "354cc84ed26267de1067c06318e4e24f91786408c70f2bfe05bd6a03646b4890",
+          "bytes": 38202,
+          "contentType": "application/octet-stream",
+          "retrievedAt": "2026-12-01T21:29:44.770Z"
+        }
+      ],
+      "manifestKey": "open-data/raw/maff-prefecture-food-self-sufficiency/fy2024-provisional/manifest.json",
+      "manifestSha256": "09d0c4a5134697cd99d10dc3a9a61e1b6d1bcbc2c7b21c7e84eb0c4ce08dc6d2",
+      "bytes": 38202,
+      "status": "archived"
+    }
+  ]
+}
