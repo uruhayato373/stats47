@@ -129,6 +129,30 @@ describe("AdSense再開後の契約", () => {
     }
   });
 
+  it("右レールの最適化案の 4 枠はレスポンシブの広告コードで、右レールのセルの幅を超えて広げない (2026-12-01 オーナー決定)", () => {
+    vi.stubEnv("NEXT_PUBLIC_GOOGLE_ADSENSE_ENABLED", "true");
+    const responsive = [
+      slotConstants.RANKING_SIDEBAR_TOP,
+      slotConstants.RANKING_RAIL_MIDDLE,
+      slotConstants.RANKING_PAGE_TABLE_SIDE,
+      slotConstants.MUNICIPALITY_RAIL_STICKY,
+    ];
+    expect(responsive.every((slot) => slot.responsive === true)).toBe(true);
+
+    for (const [responsiveFormat, box] of [["rectangle", "adsense-rail-rect"], ["vertical", "adsense-rail-sticky"]] as const) {
+      const { container, unmount } = render(
+        <AdSenseAd format="rectangle" slotId="1234567890" lazyLoad={false} slotBox={adSlotBox(box)} responsiveFormat={responsiveFormat} />,
+      );
+      const ins = container.querySelector<HTMLElement>("ins.adsbygoogle");
+      expect(ins?.getAttribute("data-ad-format")).toBe(responsiveFormat);
+      expect(ins?.getAttribute("data-full-width-responsive")).toBe("false");
+      expect(ins?.style.width).toBe("100%");
+      unmount();
+    }
+    // 対象外の右レールの枠は固定サイズのまま
+    expect(slotConstants.RAIL_RECT.responsive).toBeUndefined();
+  });
+
   it("配置ごとに別の広告ユニットを使う", () => {
     const slotIds = Object.values(slotConstants)
       .filter((value): value is slotConstants.AdSlotConfig =>
