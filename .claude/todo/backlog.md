@@ -1422,6 +1422,7 @@ updated: 2026-11-01
 - **引き継ぎ (2026-11-23・旧 REFERENCE-EXPANSION-SITE-01 の追補)**: 家計調査の本 (kakei-marketing/2015) の台帳 `inventory.json` で、企画 a01-01 (学力テスト) のページ p0011〜p0014 が `new-metric` のまま指標に結ばれていない。指標 `academic-achievement-test-average-rate` ができたので、authored mapping に結んで `npm run source-vault:inventory -- build --profile <profile>` で作り直す (`analyses.json` との指標のずれはこの 1 件だけ。11-14 の 80 件から減った)。
 - **進捗 (2026-11-25・53309db8d)**: 2022〜2024 年度の小・中の 6 表から 47 県と全国 (公立) を抜くパーサ `parse-nier-achievement.mjs` を足した。出題が年度で違い過年度と単純に比べるのは適当でない、という公式の注記は令和 5・6 年度の概要にある (令和 4 年度の概要には見つからなかった)。年を並べるときは全国との差を使う。国立教育政策研究所には令和 8 年度の公表ページもある。残り: 3 年分の取り込み、記事の複数年化。
 - **2026-11-30 準備済み・未取り込み (`wave2/data` の ada10f3b5)**: 2022〜2025 年度の 5 指標 (940 行・2025 年は公開値と差 0)。本番反映後に `external-metric-ingest.yml -f ingest=national-assessment` (dry_run が先) → `sync-snapshots`。CI の pdftotext の読み取りは dry_run で確かめる
+- **済み (2026-12-02)**: `external-metric-ingest.yml -f ingest=national-assessment` を dry_run (run 46754029768・5 指標 940 行・公開値と 235 行一致・PASS) の後に本実行 (run 46754458760・5 ファイル送信)。`sync-snapshots` の ranking-values (6 指標・run 46764998074) と ranking-items (run 46766863456) を同期し、本番の `/ranking/academic-achievement-test-average-rate` に 2022〜2025 年度が出ることを確かめた。完了条件を満たした。
 
 ### [NOTE-LEDGER-FOLLOWUP-01] note 記事台帳への移行の後片付けと、private R2 を含む照合の定期実行
 タグ: [エージェント・SSOT] [種類:改善] [実行:別環境] [検証:npm run note:article -- verify --deep] [起票:2026-10-13] [領域:商品]
@@ -2259,6 +2260,7 @@ updated: 2026-11-01
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本の上書き。理由: 2008〜2021 年度の 658 値が SSDS と差 0
 - **2026-11-30 の確認**: data-refresh では取れない。open-data の経路が要る: (a) `open-data-source-archive.yml` で原本を保存 (b) `ingest-metric.mjs` の METRIC_KEYS に food-self-sufficiency-rate-calorie を足す (c) 指標の source を external に替えて provenance.openData を書く (d) `data/open-data/expansion.json` の calorie-confirmed・calorie-provisional を blocked から planned へ。`external-metric-ingest.yml` は main を checkout するので (b)〜(d) を本番反映してから起動する
 - **2026-11-30 準備済み・未取り込み (ローカルブランチ `wave2/data` の c58d43705)**: 農水省の取得元へ切り替え (799 行・公開中の 658 値と差 0)。順に: `open-data-source-archive.yml` (maff-prefecture-food-self-sufficiency) → 本番反映 → `external-metric-ingest.yml -f ingest=food-self-sufficiency` (dry_run が先) → `sync-snapshots` の ranking-items と ranking-values
+- **済み (2026-12-02)**: 原典の保存 (`open-data-source-archive.yml`・run 46749018887・private R2 に xlsx 38,202 bytes) → 版の記録を本番へ反映 (PR https://github.com/uruhayato373/stats47/pull/1321) → 取り込み (dry_run run 46760599690 で 799 行・公開値と 658 行一致・PASS、本実行 run 46761042601) → snapshot 同期 (ranking-values・ranking-items)。本番の `/ranking/food-self-sufficiency-rate-calorie` に 2008〜2024 年度が出て、2024 年度の 1 位は北海道 227%。完了条件を満たした。注: 12-01 のデプロイ後の自動取り込みはこの指標を e-Stat の更新へ渡して失敗した (8d583803a で external を除外済み)。
 
 ### [DATA-FLOOD-STATS-FILES-01] 水害統計の 9 指標に 2015 年以降を足すかを決める (e-Stat のデータベースは 2014 年まで)
 
