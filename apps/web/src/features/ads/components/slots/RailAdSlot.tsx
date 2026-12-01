@@ -9,6 +9,9 @@ import { RAIL_AD_CELL_CLASS } from "../../constants/manual-ad-policy";
 
 import { AdCell } from "./AdCell";
 
+/** 右レールの広告の幅の上限 (在庫の幅。セル 316px の中で四辺 8px の余白を残す) */
+const RAIL_AD_MAX_WIDTH_PX = 300;
+
 interface RailAdSlotProps {
   /** 表示するスロット定数（slotId が空文字なら描画しない） */
   slot: AdSlotConfig;
@@ -43,7 +46,13 @@ export function RailAdSlot({ slot, sticky = false }: RailAdSlotProps) {
         slotId={slot.slotId}
         showLabel={false}
         // 箱は広告の枠の台帳の「右レールの AdSense」(本番の実測)。追従する枠は 300×600 (adsense-rail-sticky)
-        slotBox={adSlotBox(sticky ? "adsense-rail-sticky" : "adsense-rail-rect")}
+        // レスポンシブの枠は幅の上限を 300px にする。上限が無いとセル (316px) いっぱいの 315×250 が出て、
+        // 四辺 8px の余白が消えた (2026-12-01 本番で実測)
+        slotBox={
+          slot.responsive
+            ? { ...adSlotBox(sticky ? "adsense-rail-sticky" : "adsense-rail-rect"), maxWidth: RAIL_AD_MAX_WIDTH_PX }
+            : adSlotBox(sticky ? "adsense-rail-sticky" : "adsense-rail-rect")
+        }
         // 2026-12-01 オーナー決定 (AdSense の最適化案): 対象の枠はレスポンシブの広告コード。追従する 300×600 は縦長の形に絞る
         responsiveFormat={slot.responsive ? (sticky ? "vertical" : "rectangle") : undefined}
       />
