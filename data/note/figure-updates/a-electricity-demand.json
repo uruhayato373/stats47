@@ -1,0 +1,41 @@
+{
+  "key": "a-electricity-demand",
+  "updates": [
+    {
+      "at": "2026-12-01T22:04:20.772Z",
+      "noteUrl": "https://note.com/stats47/n/n71b4f712bea4",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1788681441-ecj5OiXGVvgqz97PWQCwN8ZU.png",
+          "newSrc": "https://assets.st-note.com/img/1796162651-wOKXDg75BeizuAS1CspFhkox.png",
+          "file": ".local/note-figure-update/a-electricity-demand/choropleth-map-1080x1080.png",
+          "sha256": "28276c0913563f148d7e46acd8e3fce9114b2081caa6e2d069a9aed288bf7590",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1788681455-cybwULSX7kEq5gHmMf3DnIaz.png",
+          "newSrc": "https://assets.st-note.com/img/1796162652-Xn6yCHu5S40KB8UMPiG2Dbae.png",
+          "file": ".local/note-figure-update/a-electricity-demand/chart-x-1200x630.png",
+          "sha256": "b45437e50203ac5ae7efccfb944b66fa52157ef694551a582e9719c99145b7a6",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1788681470-TRugYwzJ5WSEvLcrhbkQ8O61.png",
+          "newSrc": "https://assets.st-note.com/img/1796162652-6XmjEnsWyUHYCNf5BdexrRiJ.png",
+          "file": ".local/note-figure-update/a-electricity-demand/boxplot-1200x630.png",
+          "sha256": "3cd7c535e7ea8105ffe8e51f378142b07c0fc9e72046efecb952e195b5a33649",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}

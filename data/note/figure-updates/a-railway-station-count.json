@@ -1,0 +1,41 @@
+{
+  "key": "a-railway-station-count",
+  "updates": [
+    {
+      "at": "2026-12-01T22:04:46.920Z",
+      "noteUrl": "https://note.com/stats47/n/nadfe03f70c45",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1788680826-ipubGLFQ4fmojV6tW9HsCAyw.png",
+          "newSrc": "https://assets.st-note.com/img/1796162678-ZmRyrno9OaFVI6fAX4d05tNQ.png",
+          "file": ".local/note-figure-update/a-railway-station-count/choropleth-map-1080x1080.png",
+          "sha256": "dc49fd694c7b30dcd26829df0682da163e9a18378dc7a006aa503beb99940dfa",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1788680842-DU7WTYKmcapxG02lvhZIAF1r.png",
+          "newSrc": "https://assets.st-note.com/img/1796162678-mifQN9on0HEIskRGU1qwa5F7.png",
+          "file": ".local/note-figure-update/a-railway-station-count/chart-x-1200x630.png",
+          "sha256": "aa18e56329bde449f26d1a8f63b5c13f8340a77701123b8e89ac4c8fb2247a82",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1788680857-3D967XTbaxAYl8meBvctLNnH.png",
+          "newSrc": "https://assets.st-note.com/img/1796162679-rbGURBPNDkQxgl5XmptwVqHO.png",
+          "file": ".local/note-figure-update/a-railway-station-count/boxplot-1200x630.png",
+          "sha256": "cda461d40bbbc03adb451cd0dd7c178831eb577834e38c79476eb6feded7b169",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}

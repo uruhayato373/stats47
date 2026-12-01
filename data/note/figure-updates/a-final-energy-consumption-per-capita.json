@@ -1,0 +1,41 @@
+{
+  "key": "a-final-energy-consumption-per-capita",
+  "updates": [
+    {
+      "at": "2026-12-01T22:05:11.667Z",
+      "noteUrl": "https://note.com/stats47/n/n1374350f7172",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1788681740-hUfmrktqGKy1RpPucCvOMiBz.png",
+          "newSrc": "https://assets.st-note.com/img/1796162703-IZyGnxWbiC5mhc2RUEqQToBY.png",
+          "file": ".local/note-figure-update/a-final-energy-consumption-per-capita/choropleth-map-1080x1080.png",
+          "sha256": "533e85e78519790dbb39be98acb0ddb08e315f451cfb1782361397754dd42303",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1788681755-xwoi6S2L1PXTMWJnEdNp7BCD.png",
+          "newSrc": "https://assets.st-note.com/img/1796162704-4QTSRjXir3oGfby806CZlW1O.png",
+          "file": ".local/note-figure-update/a-final-energy-consumption-per-capita/chart-x-1200x630.png",
+          "sha256": "5b555290902c446057167f6b5830749f0e6cb9b2cb436dd227d89face05a9b59",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1788681770-RqvuBD2rnpFH30WtzyAO1JSk.png",
+          "newSrc": "https://assets.st-note.com/img/1796162704-hn7wBXqkz4xANRWadmtue9Hc.png",
+          "file": ".local/note-figure-update/a-final-energy-consumption-per-capita/boxplot-1200x630.png",
+          "sha256": "60bb1c33f9a1a3141eddc13fe209c14a72ba06383e4c3144ee43fafce59ef96b",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}

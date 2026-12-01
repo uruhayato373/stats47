@@ -1,0 +1,41 @@
+{
+  "key": "a-road-total-length",
+  "updates": [
+    {
+      "at": "2026-12-01T22:04:59.635Z",
+      "noteUrl": "https://note.com/stats47/n/n2e5601e5d4e2",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1788681144-JiYkgA1uMBWVDrhcNyqUK6Fa.png",
+          "newSrc": "https://assets.st-note.com/img/1796162691-jGCzSco0Ik69fXbDRTxgvAsr.png",
+          "file": ".local/note-figure-update/a-road-total-length/choropleth-map-1080x1080.png",
+          "sha256": "d59aa8d1cd1dc46c4bb39b233741bd983b8a1d67e68b8fc10b25d6afdb30d689",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1788681159-yuPAq3GNoRT6X1dMz5s9ZfpV.png",
+          "newSrc": "https://assets.st-note.com/img/1796162691-edoRE5Kk1g8yGJDbswtxcMnQ.png",
+          "file": ".local/note-figure-update/a-road-total-length/chart-x-1200x630.png",
+          "sha256": "77e393c502e1d61bbf498469df99520de09f7a53029760d07730cff4a6d96e25",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1788681174-fHTpIUB32RXSF9jicMrOACsk.png",
+          "newSrc": "https://assets.st-note.com/img/1796162691-RyKoYFqNPpSk3rgM4QHaXChn.png",
+          "file": ".local/note-figure-update/a-road-total-length/boxplot-1200x630.png",
+          "sha256": "fbc0298d2c4401901289c0727e56ac4024ae31391b44f146148e5e299c8ed19b",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}
