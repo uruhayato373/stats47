@@ -1,0 +1,41 @@
+{
+  "key": "a-agricultural-output",
+  "updates": [
+    {
+      "at": "2026-12-01T21:47:36.864Z",
+      "noteUrl": "https://note.com/stats47/n/ne6c7d221803a",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787998764-VyEt0dvD5kQcHRgX6jWlwnfY.png",
+          "newSrc": "https://assets.st-note.com/img/1796161648-2cFQgXAoPGRb39jiYrkwSuys.png",
+          "file": ".local/note-figure-update/a-agricultural-output/choropleth-map-1080x1080.png",
+          "sha256": "25df440e854c64d555c5fd8727186faa74a1fedd25d13d8eaf15272c87d6e1c8",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787998779-2luKa9LnQR6YcdNkmX0gfBpx.png",
+          "newSrc": "https://assets.st-note.com/img/1796161649-S7RJPCr6wkUpQLFzvlKVc2mD.png",
+          "file": ".local/note-figure-update/a-agricultural-output/chart-x-1200x630.png",
+          "sha256": "51c34604bdd74a3c68c9d452e2f9bb6ab9651cafcf63976355812f3645ec7c4d",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787998793-i8IhZNwdLzxUGOgjkTRobJuM.png",
+          "newSrc": "https://assets.st-note.com/img/1796161649-aA2GKNRDHO4bCtvThPduIScl.png",
+          "file": ".local/note-figure-update/a-agricultural-output/boxplot-1200x630.png",
+          "sha256": "8967dbe0b8cb34fc28c2e9de69ee75c6aec85f479380927a021bde468ad229c5",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}

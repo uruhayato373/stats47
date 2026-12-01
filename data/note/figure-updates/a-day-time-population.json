@@ -1,0 +1,41 @@
+{
+  "key": "a-day-time-population",
+  "updates": [
+    {
+      "at": "2026-12-01T21:47:48.253Z",
+      "noteUrl": "https://note.com/stats47/n/n7a494830e01d",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787998249-f0ZXRhOeu7tyFNdjiDqImbrl.png",
+          "newSrc": "https://assets.st-note.com/img/1796161660-yl5CD4ciY9Np1arSb2hOKkQn.png",
+          "file": ".local/note-figure-update/a-day-time-population/choropleth-map-1080x1080.png",
+          "sha256": "c861963ce95383e9d0666ae22750fe1e115174783b0e8c1bab052751719e86b3",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787998264-ZzR6UXGEyQJmVvTlkdbfnH3A.png",
+          "newSrc": "https://assets.st-note.com/img/1796161660-UPvlo61nRz5jLyI4tgQiNrSZ.png",
+          "file": ".local/note-figure-update/a-day-time-population/chart-x-1200x630.png",
+          "sha256": "846fd23eb309b590de6acd57dd2d69aa389c79bebf6e96cb344c221fe9139a27",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787998278-RCjESPMuUWpcJ40beNDvxqL1.png",
+          "newSrc": "https://assets.st-note.com/img/1796161661-hcq4Wa8n9AU7K5jVF1PbrCu0.png",
+          "file": ".local/note-figure-update/a-day-time-population/boxplot-1200x630.png",
+          "sha256": "8173945ec6648f9dff03e0cf7354c89e2352708a0e9d43019fefd6670637ea72",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}

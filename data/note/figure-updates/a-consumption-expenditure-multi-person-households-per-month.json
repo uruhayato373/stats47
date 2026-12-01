@@ -1,0 +1,41 @@
+{
+  "key": "a-consumption-expenditure-multi-person-households-per-month",
+  "updates": [
+    {
+      "at": "2026-12-01T21:45:05.319Z",
+      "noteUrl": "https://note.com/stats47/n/n89f8035eb53d",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787997734-Y4eihBgradwk0TqFtELlfnRu.png",
+          "newSrc": "https://assets.st-note.com/img/1796161497-oiAwRN1MpztjaF3f2CDhX4eI.png",
+          "file": ".local/note-figure-update/a-consumption-expenditure-multi-person-households-per-month/choropleth-map-1080x1080.png",
+          "sha256": "d70573a0baa4d3a57376d0c69a4a086c0f5b1d87b3e0361eabf2830ae03ad631",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787997748-UPhjJSwplBRkQIvubEgm93D4.png",
+          "newSrc": "https://assets.st-note.com/img/1796161497-UvAgNCnM61ESKi3H25Za90Pq.png",
+          "file": ".local/note-figure-update/a-consumption-expenditure-multi-person-households-per-month/chart-x-1200x630.png",
+          "sha256": "5493c4ef5a350699b52b5951197c283f009cff168a9e69267f8eefc209f52289",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787997763-0kcdIbPB4Ml7LVi69n1Q5uKy.png",
+          "newSrc": "https://assets.st-note.com/img/1796161498-xc96vHClQFAma1szBpoWVwbP.png",
+          "file": ".local/note-figure-update/a-consumption-expenditure-multi-person-households-per-month/boxplot-1200x630.png",
+          "sha256": "5ce76b563a239a223afcb2f39e4549b8a9b9dead8ff47eb63c0f552a1cd54e8c",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "key": "a-manufacturing-industry-annual-income",
+  "updates": [
+    {
+      "at": "2026-12-01T21:46:51.640Z",
+      "noteUrl": "https://note.com/stats47/n/nb09980b2ef49",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1792801132-eGTSchKrAVDZCpOynws2IRjz.png",
+          "newSrc": "https://assets.st-note.com/img/1796161603-DsXw8W64EOhVxSbLUe5TCoiz.png",
+          "file": ".local/note-figure-update/a-manufacturing-industry-annual-income/choropleth-map-1080x1080.png",
+          "sha256": "d8a40986c0fbb74f313429ff8038e0ab43ea7a034c96f58d3fad5bc3516b2052",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1792801147-St4pJTeQC3faFXshkqiExmVw.png",
+          "newSrc": "https://assets.st-note.com/img/1796161604-9F2klBUb1xHz5hpQnAtNmfXr.png",
+          "file": ".local/note-figure-update/a-manufacturing-industry-annual-income/chart-x-1200x630.png",
+          "sha256": "d9b0cd1c4ae97cd90acce3571c080eecd0d9d7b58ae487484d9e429d811fec34",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1792801161-zDQI6LVCwsrcA5bSMB74yadv.png",
+          "newSrc": "https://assets.st-note.com/img/1796161604-HkWPt57uwCsU3Vi9yEJpAnfY.png",
+          "file": ".local/note-figure-update/a-manufacturing-industry-annual-income/boxplot-1200x630.png",
+          "sha256": "bd5a7937b408a77b89afaecdae66296deb6bd40501c76ea485b7e54ec6cc1c6b",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}

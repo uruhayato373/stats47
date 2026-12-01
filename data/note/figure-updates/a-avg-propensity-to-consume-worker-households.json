@@ -1,0 +1,41 @@
+{
+  "key": "a-avg-propensity-to-consume-worker-households",
+  "updates": [
+    {
+      "at": "2026-12-01T21:44:54.090Z",
+      "noteUrl": "https://note.com/stats47/n/n76446d252957",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787999783-ijetKGPVCJDYAZFExbBRo9IU.png",
+          "newSrc": "https://assets.st-note.com/img/1796161485-cYv47pEgDOQRJP36saqZFboT.png",
+          "file": ".local/note-figure-update/a-avg-propensity-to-consume-worker-households/choropleth-map-1080x1080.png",
+          "sha256": "2a32691c79a1c78b1b33fd1319d28bba008d70df905f1d98d9dd4633b48cdb92",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787999797-142WBHrDRIAnxGlgTdJb8qav.png",
+          "newSrc": "https://assets.st-note.com/img/1796161486-LpgUVjIbJZoqQThuyc4zDa0B.png",
+          "file": ".local/note-figure-update/a-avg-propensity-to-consume-worker-households/chart-x-1200x630.png",
+          "sha256": "36e8f4e6c719695b8541aa113980ff50214c5a35af591a4329c08b1e6a3d4456",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787999812-svm6PG0dQrTx2ShuBV31ZNo7.png",
+          "newSrc": "https://assets.st-note.com/img/1796161486-6RNWP2BMqmoOdx3iEpegjfZL.png",
+          "file": ".local/note-figure-update/a-avg-propensity-to-consume-worker-households/boxplot-1200x630.png",
+          "sha256": "7f2741d20d72afa7994cfa9817c52150e433f40d4f4b3a09c4796b919fc0a8de",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}

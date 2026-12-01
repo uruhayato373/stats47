@@ -1,0 +1,41 @@
+{
+  "key": "a-active-job-opening-ratio",
+  "updates": [
+    {
+      "at": "2026-12-01T21:46:29.776Z",
+      "noteUrl": "https://note.com/stats47/n/n73c710f239ef",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1792061690-VtKZAk2vbe5zEYcagMDwj7Gx.png",
+          "newSrc": "https://assets.st-note.com/img/1796161581-QbMeFydf305Bu2s8WDAgr4N7.png",
+          "file": ".local/note-figure-update/a-active-job-opening-ratio/choropleth-map-1080x1080.png",
+          "sha256": "298146793c3898b6ef1261065487f87a02df722940a6ef83072846024e017d7d",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1792061706-MOZDfa5d6HrvbKknBgNlcSu4.png",
+          "newSrc": "https://assets.st-note.com/img/1796161581-gkr0726cDm9OIUTPszFt1ZCy.png",
+          "file": ".local/note-figure-update/a-active-job-opening-ratio/chart-x-1200x630.png",
+          "sha256": "cf1b79dca9df3535d79e029665b583b8f747bb9442a01bfee7bfbc5baa9859db",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1792061721-ZW9LguOb1clEPXsyk3vhz0Qf.png",
+          "newSrc": "https://assets.st-note.com/img/1796161582-01yWARpnjuXTfMtIFdx7C3lm.png",
+          "file": ".local/note-figure-update/a-active-job-opening-ratio/boxplot-1200x630.png",
+          "sha256": "2df9b250940f47b0b2bf4b6b44a27d3670c3176dd8b0b0b3f87c9e29f89644eb",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}

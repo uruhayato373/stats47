@@ -1,0 +1,41 @@
+{
+  "key": "a-number-of-establishments-manufacturing",
+  "updates": [
+    {
+      "at": "2026-12-01T21:45:53.991Z",
+      "noteUrl": "https://note.com/stats47/n/nf28da95897e0",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787997475-t84x73ugoH5KfZrGqpFaCmSI.png",
+          "newSrc": "https://assets.st-note.com/img/1796161545-sluSqhIZGjBWgY2Nb6xyUTOM.png",
+          "file": ".local/note-figure-update/a-number-of-establishments-manufacturing/choropleth-map-1080x1080.png",
+          "sha256": "fa8659816fecf9e97fc52d5949a2d68c57bdd060e847acad7c01060cbc29956c",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787997489-G0un3qPT76K2hcWEOVjBpv4N.png",
+          "newSrc": "https://assets.st-note.com/img/1796161546-WQcGrP4zHRZd2ChtVEmLA9sF.png",
+          "file": ".local/note-figure-update/a-number-of-establishments-manufacturing/chart-x-1200x630.png",
+          "sha256": "659bd6f6b85eddf99b98035e393bdc6b058b27c6d5aa43dc08336d417908119b",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787997504-ZR9j8TXPaJoBActV364LvNig.png",
+          "newSrc": "https://assets.st-note.com/img/1796161546-tB9sCvRW0pL27ScxTjweqKFu.png",
+          "file": ".local/note-figure-update/a-number-of-establishments-manufacturing/boxplot-1200x630.png",
+          "sha256": "ddb630b341a0917a848126cc4e182ba3c8250715240b6fab730d25f581414edd",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}

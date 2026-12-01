@@ -1,0 +1,41 @@
+{
+  "key": "a-room-utilization-rate",
+  "updates": [
+    {
+      "at": "2026-12-01T21:46:05.363Z",
+      "noteUrl": "https://note.com/stats47/n/na895280512fc",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787996663-g6XnYuZ3FyaRPMlo9jepiQEO.png",
+          "newSrc": "https://assets.st-note.com/img/1796161556-Mhw1grSBTk26GoQ4RJa5pY8i.png",
+          "file": ".local/note-figure-update/a-room-utilization-rate/choropleth-map-1080x1080.png",
+          "sha256": "185e337d036e21d312d5544f8e10aff54b028916b080a45d34259db2271a30d2",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787996678-LAwzYeUX2cgZEq1mnWofkjbM.png",
+          "newSrc": "https://assets.st-note.com/img/1796161557-FYw0Ia4Nv8niVphfsoDRL1cZ.png",
+          "file": ".local/note-figure-update/a-room-utilization-rate/chart-x-1200x630.png",
+          "sha256": "9cfeec2499e9c9c29d77b6d02299b6e041e9230a6bf11e9cea107b099b48799b",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787996692-lGkFfErCboezS6I1QtgxZnLq.png",
+          "newSrc": "https://assets.st-note.com/img/1796161557-qKgpeztfIXDbSZxk8jLidM7C.png",
+          "file": ".local/note-figure-update/a-room-utilization-rate/boxplot-1200x630.png",
+          "sha256": "ddc98d1c51feded4dfd017766edde1d84fd7bd877ee7e648f774522cba8ade26",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}
