@@ -1,0 +1,41 @@
+{
+  "key": "a-general-households",
+  "updates": [
+    {
+      "at": "2026-12-01T23:53:17.386Z",
+      "noteUrl": "https://note.com/stats47/n/nd93084c0cb0c",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787996504-Th18voxFur5em2Cfs3KzqZkL.png",
+          "newSrc": "https://assets.st-note.com/img/1796169181-r9poYHgPOBZIfzmc4hydUT0F.png",
+          "file": ".local/note-figure-update/a-general-households/choropleth-map-1080x1080.png",
+          "sha256": "b833d7c604f7ea0c4d62303748ac608c695c9161ca22e429a19adb8241efb53c",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787996519-83qvmzArduiaZR1y2Se9sf0I.png",
+          "newSrc": "https://assets.st-note.com/img/1796169181-375fFNmkUJszyBRExOVDcnSe.png",
+          "file": ".local/note-figure-update/a-general-households/chart-x-1200x630.png",
+          "sha256": "131abd3d7b1f4fe49740dd14a9f7ff967670df9c6df7342175206bcb337c921c",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787996534-XV3yh48BeauHKGkt0F7pUQgd.png",
+          "newSrc": "https://assets.st-note.com/img/1796169181-tG3Jl2c8sQFBEokIALMZUWwq.png",
+          "file": ".local/note-figure-update/a-general-households/boxplot-1200x630.png",
+          "sha256": "df2aa45a53ddf4474d04c616c97295753b37dc744d08dd94b3bff8aa306a2495",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}
