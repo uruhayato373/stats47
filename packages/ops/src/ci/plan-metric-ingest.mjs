@@ -10,10 +10,13 @@
  *
  * 指標の定義は data/metrics/<key>.ts の 1 ファイル 1 指標で、下の階層 (policy/・quality/ など) は指標ではない。
  * 消したファイルは取り込まない (registry に無い key を渡すと page-data-batch が止まる)。
+ * 出どころが e-Stat 以外 (source.kind が external) の指標も渡さない。page-data-batch は取得できずに飛ばし、
+ * 1 件も上げる値が無いと止まる (2026-12-01 に食料自給率だけを渡してデプロイの後の取り込みが落ちた)。
+ * external の指標は external-metric-ingest.yml が取り込む。
  * 正典: .claude/rules/metric-config-standards.md「取り込みの確かめと反映」
  */
 import { execFileSync } from "node:child_process";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import process from "node:process";
 import { pathToFileURL } from "node:url";
 
@@ -49,7 +52,18 @@ export function changedMetricKeys({ base, head, cwd = process.cwd(), git = runGi
   const keys = metricKeysFromPaths(git(args, cwd).split(/\r?\n/));
   // 手元と比べるときだけ、未追跡の新しい指標も拾う
   if (!head) keys.push(...metricKeysFromPaths(git(["ls-files", "--others", "--exclude-standard", "--", METRICS_DIR], cwd).split(/\r?\n/)));
-  return [...new Set(keys)].filter((key) => head || existsSync(`${cwd}/${METRICS_DIR}/${key}.ts`)).sort();
+  return [...new Set(keys)]
+    .filter((key) => head || existsSync(`${cwd}/${METRICS_DIR}/${key}.ts`))
+    .filter((key) => !isExternalMetric(`${cwd}/${METRICS_DIR}/${key}.ts`))
+    .sort();
+}
+
+const EXTERNAL_SOURCE = /"?source"?\s*:\s*\{\s*"?kind"?\s*:\s*"external"/;
+
+/** 指標の定義の source.kind が external か (ファイルが無ければ false。消した指標は上で除いている) */
+export function isExternalMetric(file, read = (path) => readFileSync(path, "utf8")) {
+  if (!existsSync(file)) return false;
+  return EXTERNAL_SOURCE.test(read(file));
 }
 
 function runGit(args, cwd) {
