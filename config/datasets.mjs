@@ -319,6 +319,10 @@ export const DATASETS = [
   d("note.paid-landing", "data/note/paid-landing/{name}.json", "ledger", "product", "data", "公開済み有料記事の無料部分の文言 (patch-note-paid-landing.mjs の入力)", { schema: "data/note/paid-landing.schema.json", refs: [
       { field: "key", to: "note.articles", key: "articles[].key" },
     ] }),
+  d("note.figure-updates", "data/note/figure-updates/{name}.json", "ledger", "product", "data", "公開済み note 記事の本文画像を差し替えた記録 (記事ごとに旧 URL→新 URL・画像の sha256・公開版の検証 4 点を追記。戻すための記録。update-note-body-figures.mjs が書く)", { schema: "data/note/figure-updates.schema.json", refs: [
+      { field: "key", to: "note.articles", key: "articles[].key" },
+    ] }),
+  d("note.figure-updates-schema", "data/note/figure-updates.schema.json", "schema", "product", "data", "上の記録の JSON Schema"),
   d("note.paid-landing-schema", "data/note/paid-landing.schema.json", "schema", "product", "data", "上の文言の JSON Schema"),
   d("note.cover-assets", "data/note/cover-assets.json", "ledger", "product", "data", "note カバーの台帳の正本 (記事ごとに、どの版が候補・採用・公開かの参照と公開の観測)。制作内容と版の記録は note.cover-records に分けて持ち、読み書きは packages/ops/src/note/cover-assets.mjs だけが 2 つを結ぶ", { schema: "data/note/cover-assets.schema.json", refs: [
       { field: "articles[].articleKey", to: "note.articles", key: "articles[].key" },

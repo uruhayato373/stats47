@@ -1,0 +1,41 @@
+{
+  "key": "a-electricity-generation-capacity",
+  "updates": [
+    {
+      "at": "2026-12-01T21:48:11.069Z",
+      "noteUrl": "https://note.com/stats47/n/n5b3dbb6c7cef",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787999275-X0ws1GaP3DmYAbS62E5Nny4O.png",
+          "newSrc": "https://assets.st-note.com/img/1796161682-NAneCkV4Km7gryQY3f8hOd1I.png",
+          "file": ".local/note-figure-update/a-electricity-generation-capacity/choropleth-map-1080x1080.png",
+          "sha256": "62fe273e4ddb00a091c4e065156619cbafa15fcf2e6d224f1312ecb05ebe3788",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787999290-4uwAxgJyphaGrRDlYk3VFj2z.png",
+          "newSrc": "https://assets.st-note.com/img/1796161683-ervbhNT0OKjndWiVRGsAyZCP.png",
+          "file": ".local/note-figure-update/a-electricity-generation-capacity/chart-x-1200x630.png",
+          "sha256": "10188a9b334fd78a954ebda072f1ada3423a5722c79d374400a46d1163a6a8af",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787999304-7gbRpPlz4vqGUh6DCMf9dXTu.png",
+          "newSrc": "https://assets.st-note.com/img/1796161683-FoS7e58atNTIHsJRDZiYqEVL.png",
+          "file": ".local/note-figure-update/a-electricity-generation-capacity/boxplot-1200x630.png",
+          "sha256": "1d921a15a8786cb0e13dc5c6ef97934d70e6493f9881fa4fde0f118303f6e66a",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}

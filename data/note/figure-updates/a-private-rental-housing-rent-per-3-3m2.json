@@ -1,0 +1,41 @@
+{
+  "key": "a-private-rental-housing-rent-per-3-3m2",
+  "updates": [
+    {
+      "at": "2026-12-01T22:05:41.205Z",
+      "noteUrl": "https://note.com/stats47/n/n27d2efa9bcfb",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1788679594-0F5zfkunBXSex4qrImW9YaQt.png",
+          "newSrc": "https://assets.st-note.com/img/1796162731-r6tjElIZoLk0H4yQUMDx8CSV.png",
+          "file": ".local/note-figure-update/a-private-rental-housing-rent-per-3-3m2/choropleth-map-1080x1080.png",
+          "sha256": "5c316e3b741f855394108c2c6299e4c4d4c642380f49f410a53c762f8d48c06b",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1788679875-HGNqJWEK0mfz1bwYBhLkD5ud.png",
+          "newSrc": "https://assets.st-note.com/img/1796162731-YSXqNGH6PLCm58EJx20bvUFO.png",
+          "file": ".local/note-figure-update/a-private-rental-housing-rent-per-3-3m2/chart-x-1200x630.png",
+          "sha256": "de35d3c2ed70e2718d83df47f3ea5a43b627cd0b01780c7078166775b82fdc8f",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1788679922-w93WX0V1OQuCvqxh5gBAiUZo.png",
+          "newSrc": "https://assets.st-note.com/img/1796162732-429zIAsGOVHdM8p1FEitv3Ba.png",
+          "file": ".local/note-figure-update/a-private-rental-housing-rent-per-3-3m2/boxplot-1200x630.png",
+          "sha256": "178a45252043db5abf60c426058a830c6e17bd9540fe1fe3cef20e6fba85642f",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}

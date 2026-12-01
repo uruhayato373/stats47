@@ -1,0 +1,77 @@
+{
+  "key": "a-total-fertility-rate",
+  "updates": [
+    {
+      "at": "2026-12-01T21:45:42.282Z",
+      "noteUrl": "https://note.com/stats47/n/nf4b16d26f6e8",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787997215-IX4jiMuWPQnY8zcs5kyEaLKt.png",
+          "newSrc": "https://assets.st-note.com/img/1796161533-PG4bxQ3iuUD6O0LKMwWIJe51.png",
+          "file": ".local/note-figure-update/a-total-fertility-rate/choropleth-map-1080x1080.png",
+          "sha256": "4dbd5e9b2488bbf30c9ed1cefa37526c7a533dae7d1215dfc08961eb86563631",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787997229-QWpalPY7rSE3JBb4GghuAnFv.png",
+          "newSrc": "https://assets.st-note.com/img/1796161534-NEYLwq0s6l4vfA9uS7R8gnK1.png",
+          "file": ".local/note-figure-update/a-total-fertility-rate/chart-x-1200x630.png",
+          "sha256": "6bf2ffb71771b01a847cf85eaaa83c55e755d1b792664cfbb3f392d9118e0c94",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787997244-RXaSfBTVbA0hHmZpN6vFc9KL.png",
+          "newSrc": "https://assets.st-note.com/img/1796161534-oNxFhqL4dXlU1umpeb37M9sE.png",
+          "file": ".local/note-figure-update/a-total-fertility-rate/boxplot-1200x630.png",
+          "sha256": "73d262911bd73a63f6e77a30db41e2bed4032ad0b85d0b78b540acba2addd606",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    },
+    {
+      "at": "2026-12-01T22:06:29.310Z",
+      "noteUrl": "https://note.com/stats47/n/nf4b16d26f6e8",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1796161533-PG4bxQ3iuUD6O0LKMwWIJe51.png",
+          "newSrc": "https://assets.st-note.com/img/1796162780-u9cEeHmhWNBt0oZdj7xgivXU.png",
+          "file": ".local/note-figure-update/a-total-fertility-rate/choropleth-map-1080x1080.png",
+          "sha256": "d2a83808b80992a1426c81bcab5df62f7d9d6ef5a950cb890837b25ac6136e46",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1796161534-NEYLwq0s6l4vfA9uS7R8gnK1.png",
+          "newSrc": "https://assets.st-note.com/img/1796162781-DbFlwmInvoa2GUqS9QOxzjit.png",
+          "file": ".local/note-figure-update/a-total-fertility-rate/chart-x-1200x630.png",
+          "sha256": "c03c1d29bc4a13e8e27d5711324f3fb36f7362c7db2647febebc23d4b22cb478",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1796161534-oNxFhqL4dXlU1umpeb37M9sE.png",
+          "newSrc": "https://assets.st-note.com/img/1796162781-TluCiyxgBRpNaer9q7EtSHPX.png",
+          "file": ".local/note-figure-update/a-total-fertility-rate/boxplot-1200x630.png",
+          "sha256": "902a98087b0e1c9fffe1ad3f0489171514bf7fb083592acd4e1a1eb7fb07a80d",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "key": "a-minimum-wage-by-region",
+  "updates": [
+    {
+      "at": "2026-12-01T21:45:29.946Z",
+      "noteUrl": "https://note.com/stats47/n/n2a465fecbdec",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787997990-SpYVQt1XOlFKUCLa4Gq9o7N3.png",
+          "newSrc": "https://assets.st-note.com/img/1796161521-uT7XWPD5tmoBvxny6fQAzM0Y.png",
+          "file": ".local/note-figure-update/a-minimum-wage-by-region/choropleth-map-1080x1080.png",
+          "sha256": "672bb7ea5be924e1d343110dddb3ba486e4dc74d8dfb2b452539fa78649ad477",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787998004-7JOLMTmuYQ8yEk5A3FrHxP0C.png",
+          "newSrc": "https://assets.st-note.com/img/1796161521-HWq1yACgGxJrjDFs6lzmS3kU.png",
+          "file": ".local/note-figure-update/a-minimum-wage-by-region/chart-x-1200x630.png",
+          "sha256": "7215767ec462c2b64f1fe2c50ebb7806c38e7dbc8fd156735017d5322f7ef353",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787998019-rc4wUXg9OdlhsibHmTzxpeM5.png",
+          "newSrc": "https://assets.st-note.com/img/1796161522-skxeGTCRtHAFcf5NI7JYguSb.png",
+          "file": ".local/note-figure-update/a-minimum-wage-by-region/boxplot-1200x630.png",
+          "sha256": "a1a4888115394b8663b13ab1f1f91e881c9794e7e9b1a0421d62c7ab98a54f9a",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}

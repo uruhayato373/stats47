@@ -1,0 +1,41 @@
+{
+  "key": "a-average-temperature",
+  "updates": [
+    {
+      "at": "2026-12-01T21:44:42.114Z",
+      "noteUrl": "https://note.com/stats47/n/n97ddfadff36a",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787998504-Fsb0Iw2kgxycSMWip14365GU.png",
+          "newSrc": "https://assets.st-note.com/img/1796161473-o4KvljW7Rr5xD9IQUpGysFLe.png",
+          "file": ".local/note-figure-update/a-average-temperature/choropleth-map-1080x1080.png",
+          "sha256": "30a40046f68fe7fb629ab08388b3e7d1cbc0fa3ba32623d73b3a5a37c394f1b3",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787998519-OIUiuRMX9d36wTVYj2LBzZ47.png",
+          "newSrc": "https://assets.st-note.com/img/1796161474-G962QTHyAqNgM8bKWlsYB3rO.png",
+          "file": ".local/note-figure-update/a-average-temperature/chart-x-1200x630.png",
+          "sha256": "3f334ba06f27e16af84aa47473ba2829805159ece1e9a67ad47e3926bbe4fa9c",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787998533-JpEWz21tX4ybxFO9YmdZInV0.png",
+          "newSrc": "https://assets.st-note.com/img/1796161474-UuEODs4x6bIVcLXK0f8ajJ9M.png",
+          "file": ".local/note-figure-update/a-average-temperature/boxplot-1200x630.png",
+          "sha256": "ce75db79fa07f6f504d860667382115cf3194ffe32d171d986f9dc19a33aeaf4",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}

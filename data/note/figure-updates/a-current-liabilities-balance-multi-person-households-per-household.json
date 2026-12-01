@@ -1,0 +1,41 @@
+{
+  "key": "a-current-liabilities-balance-multi-person-households-per-household",
+  "updates": [
+    {
+      "at": "2026-12-01T21:45:16.890Z",
+      "noteUrl": "https://note.com/stats47/n/nbdbde1672cc0",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787999527-bsRSmJFNVhXGEvgMz4LpCnPi.png",
+          "newSrc": "https://assets.st-note.com/img/1796161508-CeFyHMt47GW1XQU6lSAiYoBp.png",
+          "file": ".local/note-figure-update/a-current-liabilities-balance-multi-person-households-per-household/choropleth-map-1080x1080.png",
+          "sha256": "8415383fa71b56d381676a3ab001d4daee049823223e3db219ac43ae3bca9865",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787999542-RV7nDxIgc2J90jklbs5zFit4.png",
+          "newSrc": "https://assets.st-note.com/img/1796161508-BcTQxVXarUJ3LoE4wSfnpNm9.png",
+          "file": ".local/note-figure-update/a-current-liabilities-balance-multi-person-households-per-household/chart-x-1200x630.png",
+          "sha256": "7b0884e324df3a313f295cea7990a2b26ba56cdd50498d24b7bf2c664964dae5",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787999557-ng56FUACSTNLpOJkHcXojKGD.png",
+          "newSrc": "https://assets.st-note.com/img/1796161509-LVClJaA8fWZkyScwbsdIoHpr.png",
+          "file": ".local/note-figure-update/a-current-liabilities-balance-multi-person-households-per-household/boxplot-1200x630.png",
+          "sha256": "3320c54202669ec8955b2674be75ec62121f630e18784dc3488864c64248c21d",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}

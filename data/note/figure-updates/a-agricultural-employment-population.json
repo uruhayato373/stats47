@@ -1,0 +1,41 @@
+{
+  "key": "a-agricultural-employment-population",
+  "updates": [
+    {
+      "at": "2026-12-01T21:46:16.344Z",
+      "noteUrl": "https://note.com/stats47/n/n66a286b5211b",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787999020-rN5Z3Dx9khsPoeX7V82AwREH.png",
+          "newSrc": "https://assets.st-note.com/img/1796161568-7P2Nl5zLBZY3trsKvnpCiTjx.png",
+          "file": ".local/note-figure-update/a-agricultural-employment-population/choropleth-map-1080x1080.png",
+          "sha256": "47c992dcde19a9f2535a41c85709398b3e8dccb1bcb1cad46fb1b6411bf82e76",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787999034-qiwg2lTkL5U6jIcsFxBCehNK.png",
+          "newSrc": "https://assets.st-note.com/img/1796161568-iu0aAzXM8pyNUVnC1vYOEsmG.png",
+          "file": ".local/note-figure-update/a-agricultural-employment-population/chart-x-1200x630.png",
+          "sha256": "4b1d9f23916591e856fdf363889c65cea5cf5a32e7e80a059b1645538285b778",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1787999049-s5vwBUVEZxNghoOaWf2mTMcj.png",
+          "newSrc": "https://assets.st-note.com/img/1796161569-qHmtwlj06sUa48IfSJRgOuAo.png",
+          "file": ".local/note-figure-update/a-agricultural-employment-population/boxplot-1200x630.png",
+          "sha256": "3cffcba92fb8eec3f9ae7e06a097a2f871b2ab36f0a96e5264450c475e089b58",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}

@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { fileURLToPath } from "node:url";
 
-import { changedMetricKeys, metricKeysFromPaths } from "../plan-metric-ingest.mjs";
+import { changedMetricKeys, isExternalMetric, metricKeysFromPaths } from "../plan-metric-ingest.mjs";
 
 /**
  * 守る意図: 変えた指標だけを取り込みに渡す。指標でないファイル (極性の表・形の例外の台帳など) を
@@ -52,4 +53,18 @@ test("手元と比べるときは未追跡の新しい指標も拾い、作業�
   const git = (args) => (args[0] === "ls-files" ? "data/metrics/new-metric.ts\n" : "data/metrics/deleted-metric.ts\n");
   const keys = changedMetricKeys({ base: "origin/main", git, cwd: "/nonexistent" });
   assert.deepEqual(keys, []);
+});
+
+test("出どころが external の指標は e-Stat の取り込みに渡さない (2026-12-01 食料自給率で落ちた)", () => {
+  const external = 'export const a = {\n  "key": "a",\n  "source": {\n    "kind": "external",\n    "fetcherKey": "manual"\n  }\n};';
+  const externalUnquoted = "export const b = {\n  source: {\n    kind: \"external\",\n  },\n};";
+  const estat = 'export const c = {\n  "source": {\n    "kind": "estat",\n    "config": { "kind": "external" }\n  }\n};';
+  assert.equal(isExternalMetric("package.json", () => external), true);
+  assert.equal(isExternalMetric("package.json", () => externalUnquoted), true);
+  assert.equal(isExternalMetric("package.json", () => estat), false);
+  assert.equal(isExternalMetric("does-not-exist.ts", () => external), false);
+  // 実物: 食料自給率は external、総人口は e-Stat
+  const root = fileURLToPath(new URL("../../../../../", import.meta.url));
+  assert.equal(isExternalMetric(`${root}data/metrics/food-self-sufficiency-rate-calorie.ts`), true);
+  assert.equal(isExternalMetric(`${root}data/metrics/total-population.ts`), false);
 });

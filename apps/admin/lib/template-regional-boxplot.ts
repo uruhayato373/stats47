@@ -12,6 +12,28 @@ function quantile(sorted: number[], p: number) {
   return sorted[lo] + (sorted[hi] - sorted[lo]) * (i - lo);
 }
 
+const LABEL_GAP = 12;
+/**
+ * The names of a region's lowest and highest prefecture under its row, each centred under its dot (against the frame's
+ * edge when the dot is near it). When the two dots are so close that the names would overlap (a region whose values
+ * are alike), the higher name follows the lower one to its right: low to high still reads left to right.
+ */
+function endLabels(o: { low: string; high: string; lowX: number; highX: number; y: number; left: number; right: number; color: string }) {
+  const width = (name: string) => [...name].length * TEMPLATE_MIN_FONT_SIZE;
+  const span = (x: number, w: number, edge: 'near-left' | 'near-right' | 'free') =>
+    edge === 'near-left' ? [x, x + w] : edge === 'near-right' ? [x - w, x] : [x - w / 2, x + w / 2];
+  const lowW = width(o.low), highW = width(o.high);
+  const lowEdge = o.lowX < o.left + 90 ? 'near-left' : 'free', highEdge = o.highX > o.right - 90 ? 'near-right' : 'free';
+  const [lowStart, lowEnd] = span(o.lowX, lowW, lowEdge);
+  const [highStart] = span(o.highX, highW, highEdge);
+  const text = (name: string, start: number) =>
+    `<text x="${start}" y="${o.y}" font-size="${TEMPLATE_MIN_FONT_SIZE}" fill="${o.color}">${escapeXml(name)}</text>`;
+  if (highStart >= lowEnd + LABEL_GAP) return text(o.low, lowStart) + text(o.high, highStart);
+  // Overlapping: the pair sits side by side from the lower name's start, pulled left if it would pass the frame's edge.
+  const start = Math.min(lowStart, o.right - 10 - lowW - LABEL_GAP - highW);
+  return text(o.low, start) + text(o.high, start + lowW + LABEL_GAP);
+}
+
 /**
  * Prefectures grouped by region: a box per region on one shared axis, each prefecture a dot, the highest
  * and lowest prefecture of each region named under the row. Regions keep their geographic order.
@@ -39,8 +61,7 @@ export function renderRegionalBoxplotChart(chart: RankingChart, theme: ChartThem
     const wash = i % 2 === 0 ? `<rect x="${left}" y="${y}" width="${right - left}" height="${rowHeight}" fill="${mixColor(color, theme.paper, dark ? 0.86 : 0.94)}"/>` : '';
     const name = (row: typeof high) => prefectureShortName(row.area_name);
     const dots = members.map((row) => `<circle data-area="${row.area_code}" cx="${xAt(row.value).toFixed(1)}" cy="${mid}" r="8" fill="${dot}" stroke="${theme.paper}" stroke-width="2"/>`).join('');
-    const ends = high === low ? '' : `<text x="${xAt(low.value)}" y="${labelY}" font-size="${TEMPLATE_MIN_FONT_SIZE}" text-anchor="${xAt(low.value) < left + 90 ? 'start' : 'middle'}" fill="${theme.muted}">${escapeXml(name(low))}</text>
-      <text x="${xAt(high.value)}" y="${labelY}" font-size="${TEMPLATE_MIN_FONT_SIZE}" text-anchor="${xAt(high.value) > right - 90 ? 'end' : 'middle'}" fill="${theme.muted}">${escapeXml(name(high))}</text>`;
+    const ends = high === low ? '' : endLabels({ low: name(low), high: name(high), lowX: xAt(low.value), highX: xAt(high.value), y: labelY, left, right, color: theme.muted });
     return `<g data-region="${escapeXml(region.regionName)}" data-median="${median}">${wash}
       <text x="${left + 20}" y="${y + 38}" font-size="30" font-weight="700">${escapeXml(region.regionName)}</text>
       <text x="${right - 20}" y="${y + 38}" text-anchor="end" font-size="30" font-weight="700" fill="${ink}">中央値 ${escapeXml(chart.formatValue(median))}</text>
@@ -51,7 +72,7 @@ export function renderRegionalBoxplotChart(chart: RankingChart, theme: ChartThem
   }).join('');
   return sampleFrame({
     title: `${chart.title}の地域差`,
-    meta: `${chart.yearLabel} · 単位：${chart.unit} · 範囲：${chart.formatValue(min)}–${chart.formatValue(max)}`,
+    meta: [chart.yearLabel, chart.unit && `単位：${chart.unit}`, `範囲：${chart.formatValue(min)}–${chart.formatValue(max)}`].filter(Boolean).join(' · '),
     note: chart.note,
     source: chart.source,
     ariaLabel: `${chart.title}・地方ごとの分布`,

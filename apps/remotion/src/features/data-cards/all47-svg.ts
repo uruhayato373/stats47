@@ -45,6 +45,12 @@ const escape = (s: string) =>
     .replace(/"/g, '&quot;');
 const widthOf = (s: string) =>
   [...s].reduce((a, c) => a + (/[\x20-\x7e]/.test(c) ? 0.58 : 1), 0);
+/**
+ * Width of a bold line for placing things side by side (widthOf is the shrink-to-fit estimate and runs narrow for
+ * capitals: 「万MWh」 measures 2.7 em by it and about 3.5 em as drawn, so a unit placed by it ran into the value).
+ */
+const boldWidthOf = (s: string) =>
+  [...s].reduce((a, c) => a + (/[A-Z]/.test(c) ? 0.88 : /[\d]/.test(c) ? 0.62 : /[,.]/.test(c) ? 0.35 : c === '%' ? 1 : /[\x20-\x7e]/.test(c) ? 0.62 : 1), 0);
 // Tile labels are ink or white by contrast with the tile, in either theme.
 const INK = LIGHT_THEME.ink;
 // Fallback when no metric scale is given: five steps of the brand blue.
@@ -55,9 +61,14 @@ const TILE_GAP = 4;
 // Top three go in the empty Sea of Japan area left of Hokkaido, above the Ishikawa row (site grid row 6).
 const TOP_PANEL = { rowLimit: 6, colLimit: 8, count: 3 } as const;
 // Legend rows (colour, range, count), shared with the real-shape map; a gradient bar only for a continuous scale.
-const LEGEND = { width: 360, rowHeight: 46, swatch: 30, labelSize: TEMPLATE_MIN_FONT_SIZE, barWidth: 440, barHeight: 22 } as const;
+const LEGEND = { width: 360, rowHeight: 46, swatch: 30, labelSize: TEMPLATE_MIN_FONT_SIZE, barWidth: 440, barHeight: 22, countGap: 16 } as const;
+// The legend may grow left to here, clear of the Shikoku tiles at the same height (the tiles end near x=400).
+const LEGEND_MIN_LEFT = 430;
 // Value column of the top-three panel, measured from the panel's left edge.
 const TOP_VALUE_RIGHT = 380;
+// Space between the name and the value, and between the value and its unit, in the top-three panel.
+const TOP_VALUE_GAP = 24;
+const TOP_UNIT_GAP = 4;
 
 /** Relative luminance of an `#rrggbb` or `rgb(r, g, b)` colour, for choosing white or ink text. */
 function luminance(color: string) {
@@ -213,18 +224,30 @@ export function mapValueFormatter(values: number[]) {
 /** Top three (ties share a rank), shared by the tile map and the real-shape map. */
 export function renderTopThree(
   entries: All47Entry[],
-  opts: { x: number; top: number; width: number; rowGap: number; unit: string; format: (v: number) => string; capitalCities?: boolean; theme?: ChartTheme; heading?: string }
+  opts: { x: number; top: number; width: number; /** Room for the value and unit when wider than `width` (the heading's width). */ valueRoom?: number; rowGap: number; unit: string; format: (v: number) => string; capitalCities?: boolean; theme?: ChartTheme; heading?: string }
 ) {
   const { ink, muted } = opts.theme ?? LIGHT_THEME;
   const sorted = [...entries].sort((a, b) => b.value - a.value);
   const ranked = sorted.map((r) => ({ r, rank: sorted.findIndex((o) => o.value === r.value) + 1 }));
   const top = ranked.filter(({ rank }) => rank <= TOP_PANEL.count).slice(0, TOP_PANEL.count + 1);
   const { x, unit } = opts;
+  // A long unit (主世帯千世帯対) pushes the value left onto the name when the value column is fixed. The column moves
+  // right until name, value and unit sit side by side, within the panel; a unit that still cannot fit is left to
+  // the line under the title, which states it too.
+  const rows = top.map(({ r, rank }) => ({ r, rank, value: opts.format(r.value) }));
+  const nameRight = Math.max(...rows.map(({ r }) => Math.min(boldWidthOf(nameOf(r, opts.capitalCities)) * 40, 180)));
+  const valueWidth = Math.max(...rows.map(({ value }) => Math.min(boldWidthOf(value) * 44, 150)));
+  const unitWidth = boldWidthOf(unit) * TEMPLATE_MIN_FONT_SIZE;
+  const needed = 52 + nameRight + TOP_VALUE_GAP + valueWidth + TOP_UNIT_GAP + unitWidth;
+  const unitFits = needed <= Math.max(TOP_VALUE_RIGHT, opts.valueRoom ?? opts.width);
+  const valueRight = unitFits ? Math.max(TOP_VALUE_RIGHT, needed) : TOP_VALUE_RIGHT;
+  const showUnit = Boolean(unit) && unitFits;
   return [
     text(opts.heading ?? (opts.capitalCities ? '上位3市' : '上位3県'), x, opts.top + 24, TEMPLATE_MIN_FONT_SIZE, opts.width, muted, 700),
-    ...top.map(({ r, rank }, i) => {
+    ...rows.map(({ r, rank, value }, i) => {
       const y = opts.top + 84 + i * opts.rowGap;
-      return `<g data-top="${rank}">${text(String(rank), x + 18, y, 34, 40, muted, 700, 'middle')}${text(nameOf(r, opts.capitalCities), x + 52, y, 40, 180, ink, 700)}${text(opts.format(r.value), x + TOP_VALUE_RIGHT - 4 - widthOf(unit) * TEMPLATE_MIN_FONT_SIZE, y, 44, 150, ink, 800, 'end')}${text(unit, x + TOP_VALUE_RIGHT, y, TEMPLATE_MIN_FONT_SIZE, widthOf(unit) * TEMPLATE_MIN_FONT_SIZE, muted, 700, 'end')}</g>`;
+      const valueEnd = x + valueRight - (showUnit ? TOP_UNIT_GAP + unitWidth : 0);
+      return `<g data-top="${rank}">${text(String(rank), x + 18, y, 34, 40, muted, 700, 'middle')}${text(nameOf(r, opts.capitalCities), x + 52, y, 40, 180, ink, 700)}${text(value, valueEnd, y, 44, 150, ink, 800, 'end')}${showUnit ? text(unit, x + valueRight, y, TEMPLATE_MIN_FONT_SIZE, unitWidth, muted, 700, 'end') : ''}</g>`;
     }),
   ].join('');
 }
@@ -237,7 +260,7 @@ export function renderTopThree(
 export function renderClassLegend(
   scale: All47Scale,
   values: number[],
-  opts: { right: number; bottom: number; format: (v: number) => string; countUnit?: string; theme?: ChartTheme }
+  opts: { right: number; bottom: number; format: (v: number) => string; countUnit?: string; theme?: ChartTheme; minLeft?: number }
 ) {
   const f = opts.format;
   const theme = opts.theme ?? LIGHT_THEME;
@@ -255,10 +278,17 @@ export function renderClassLegend(
       : `${f(lo)}〜${f(hi)}`;
     return { color, label, count: values.filter((v) => scale.colorAt(v) === color).length };
   }).reverse();
-  const top = opts.bottom - rows.length * LEGEND.rowHeight, left = opts.right - LEGEND.width;
+  // Unscaled quantities (17,798,932〜91,633,100) are wider than the legend column and ran into the count. With a
+  // `minLeft` the legend grows to the left, up to that edge, until the longest range fits at the type's smallest size.
+  const countUnit = opts.countUnit ?? '県';
+  const longest = Math.max(...rows.map((row) => boldWidthOf(row.label))) * LEGEND.labelSize;
+  const countWidth = Math.max(...rows.map((row) => boldWidthOf(row.count + countUnit))) * LEGEND.labelSize;
+  const width = opts.minLeft === undefined ? LEGEND.width
+    : Math.max(LEGEND.width, Math.min(opts.right - opts.minLeft, LEGEND.swatch + 14 + longest + LEGEND.countGap + countWidth));
+  const top = opts.bottom - rows.length * LEGEND.rowHeight, left = opts.right - width;
   return rows.map((row, i) => {
     const y = top + i * LEGEND.rowHeight;
-    return `<g data-legend-row="${i}"><rect x="${left}" y="${y}" width="${LEGEND.swatch}" height="${LEGEND.swatch}" rx="4" fill="${row.color}"${outlineAttrs(theme)}/>${text(row.label, left + LEGEND.swatch + 14, y + 23, LEGEND.labelSize, LEGEND.width - LEGEND.swatch - 90, theme.ink, 400)}${text(row.count + (opts.countUnit ?? '県'), opts.right, y + 23, LEGEND.labelSize, 70, theme.ink, 700, 'end')}</g>`;
+    return `<g data-legend-row="${i}"><rect x="${left}" y="${y}" width="${LEGEND.swatch}" height="${LEGEND.swatch}" rx="4" fill="${row.color}"${outlineAttrs(theme)}/>${text(row.label, left + LEGEND.swatch + 14, y + 23, LEGEND.labelSize, width > LEGEND.width ? width - LEGEND.swatch - 14 - LEGEND.countGap - countWidth : LEGEND.width - LEGEND.swatch - 90, theme.ink, 400)}${text(row.count + countUnit, opts.right, y + 23, LEGEND.labelSize, 70, theme.ink, 700, 'end')}</g>`;
   }).join('');
 }
 
@@ -283,21 +313,25 @@ export function renderAll47TileSvg(
   const panelWidth = left + TOP_PANEL.colLimit * pitch - 40 - MAP.left;
   const panelTop = MAP.top + 24, rowGap = Math.min(76, (IMAGE_TILE_LAYOUT.rowAt(TOP_PANEL.rowLimit) * pitch - 90) / TOP_PANEL.count);
   const unit = opts.unit === 'l' ? 'L' : opts.unit;
+  // The top three end well above the Ishikawa row, so their values may run right up to the first tile of the rows they share (Hokkaido, Tohoku).
+  const topThreeBottom = panelTop - MAP.top + 84 + (TOP_PANEL.count - 1) * rowGap + 16;
+  const topThreeRoom = left + Math.min(...IMAGE_TILE_LAYOUT.cells.filter(({ y }) => y * pitch < topThreeBottom).map(({ x }) => x)) * pitch - 40 - MAP.left;
   const topPanel = opts.panel
     ? [
       text(opts.panel.heading, MAP.left, panelTop + 24, TEMPLATE_MIN_FONT_SIZE, panelWidth, theme.muted, 700),
       `<g data-panel="headline">${text(opts.panel.value, MAP.left, panelTop + 120, 92, panelWidth, opts.panel.valueColor ?? theme.ink, 800)}</g>`,
       opts.panel.caption ? text(opts.panel.caption, MAP.left, panelTop + 176, 30, panelWidth, theme.ink, 700) : '',
     ].join('')
-    : renderTopThree(entries, { x: MAP.left, top: panelTop, width: panelWidth, rowGap, unit, format: fmt, capitalCities: opts.capitalCities, theme });
-  const legend = renderClassLegend(scale, entries.filter((r) => r.areaCode !== opts.baseAreaCode).map((r) => r.value), { right: MAP.left + MAP.width, bottom: MAP.bottom - 12, format: fmtBoundary, countUnit: opts.capitalCities ? '市' : '県', theme });
+    : renderTopThree(entries, { x: MAP.left, top: panelTop, width: panelWidth, valueRoom: topThreeRoom, rowGap, unit, format: fmt, capitalCities: opts.capitalCities, theme });
+  const legend = renderClassLegend(scale, entries.filter((r) => r.areaCode !== opts.baseAreaCode).map((r) => r.value), { right: MAP.left + MAP.width, bottom: MAP.bottom - 12, format: fmtBoundary, countUnit: opts.capitalCities ? '市' : '県', theme, minLeft: LEGEND_MIN_LEFT });
 
   // Minimal copy (chart-image-copy.md): metric, year, unit, the city/prefecture scope, legend and source.
   // No publisher, slogans or how-to-read notes; those belong to the post text.
   // State the capital-city scope once; skip it here when the definition line already says so.
   const scope = opts.capitalCities && !/県庁所在市/.test(opts.note ?? '') ? ' · 県庁所在市' : '';
   // A lowercase l reads as 1 at phone width; show the litre symbol as L.
-  const meta = `${opts.year} · 単位：${unit}${scope}`;
+  // A metric without a unit (合計特殊出生率) states none: no 「単位：」 with nothing after it.
+  const meta = [opts.year, unit && `単位：${unit}`].filter(Boolean).join(' · ') + scope;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" data-image-template="tile-map" data-theme="${theme.name}"><rect width="1080" height="1350" fill="${theme.paper}"/><g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif">
     ${text(opts.title, 64, 120, 72, 952, theme.ink)}${text(meta, 64, 184, 32, 952, theme.muted, 400)}
     ${opts.note ? text(opts.note, 64, 230, TEMPLATE_MIN_FONT_SIZE, 952, theme.muted, 400) : ''}

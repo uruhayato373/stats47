@@ -1,0 +1,41 @@
+{
+  "key": "a-vacant-housing-rate",
+  "updates": [
+    {
+      "at": "2026-12-01T22:05:58.105Z",
+      "noteUrl": "https://note.com/stats47/n/n002bee397931",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1788679276-R8t59YSkPJ6KZQ4rH1wWBciT.png",
+          "newSrc": "https://assets.st-note.com/img/1796162749-kpnTSWPNOri62y1AJtC54Ixa.png",
+          "file": ".local/note-figure-update/a-vacant-housing-rate/choropleth-map-1080x1080.png",
+          "sha256": "cfcd5620590d215f08d553116e69dd66931b218b0346600ba957479e27b9db8b",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1788679290-xv8KWd16GnoETw2lkL73ybZA.png",
+          "newSrc": "https://assets.st-note.com/img/1796162749-VICnhl3uY08sjxb7vDAzyUGe.png",
+          "file": ".local/note-figure-update/a-vacant-housing-rate/chart-x-1200x630.png",
+          "sha256": "0331e39da062c094123a5fdf1a18668f4e8e87e777098917e4bebab94a9e3bfc",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1788679305-4XFlsHAKvuwMrf8IySU1eZWa.png",
+          "newSrc": "https://assets.st-note.com/img/1796162750-h7PgkdZwKylatcbBNu81TrQR.png",
+          "file": ".local/note-figure-update/a-vacant-housing-rate/boxplot-1200x630.png",
+          "sha256": "247cecbdf7a9cbfcc67f5e602943939d63ed260b1aa6ea381acb07ceba90aafa",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
+    }
+  ]
+}

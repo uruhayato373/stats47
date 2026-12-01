@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "note 本文画像の差し替え記録",
+  "description": "data/note/figure-updates/<key>.json の形の契約。update-note-body-figures.mjs が --commit のたびに updates へ 1 件追記する (消さない)。旧 URL → 新 URL を持ち、戻すときの入力になる。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["key", "updates"],
+  "properties": {
+    "key": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$" },
+    "updates": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["at", "noteUrl", "images", "checks"],
+        "properties": {
+          "at": { "type": "string", "format": "date-time" },
+          "noteUrl": { "type": "string", "minLength": 1 },
+          "images": {
+            "type": "array", "minItems": 1,
+            "items": {
+              "type": "object", "additionalProperties": false, "required": ["oldSrc", "newSrc", "file", "sha256", "width", "height"],
+              "properties": {
+                "oldSrc": { "type": "string", "minLength": 1 }, "newSrc": { "type": "string", "minLength": 1 },
+                "file": { "type": "string", "minLength": 1 }, "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+                "width": { "type": "integer", "minimum": 1 }, "height": { "type": "integer", "minimum": 1 }
+              }
+            }
+          },
+          "checks": {
+            "type": "object", "additionalProperties": false, "required": ["images", "textUnchanged", "hashtags", "published"],
+            "properties": { "images": { "type": "boolean" }, "textUnchanged": { "type": "boolean" }, "hashtags": { "type": "boolean" }, "published": { "type": "boolean" } }
+          }
+        }
+      }
+    }
+  }
+}
