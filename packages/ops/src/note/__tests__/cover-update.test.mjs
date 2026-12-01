@@ -12,6 +12,8 @@ import {
   assertPublicCoverPixels,
   comparePublicCover,
   publishedRevisionAfterArchive,
+  coverReviewToken,
+  resolveCoverReview,
 } from '../lib/cover-update.mjs';
 import sharp from 'sharp';
 import { currentUrlname, assertAccount } from '../lib/note-session.mjs';
@@ -254,4 +256,20 @@ test('upload contract sends only the four observed image fields, never the artic
   assert.equal(requests[0].init.body.get('note_id'), '123');
   assert.equal(fakeWindow.__noteCoverResult.status, 201);
   assert.equal(fakeWindow.__noteCoverBytes, undefined);
+});
+
+test('a visual review holds only for the exact adopted file, delivered file and public URL that were compared', () => {
+  const observed = { adoptedSha256: 'a'.repeat(64), deliveredSha256: 'd'.repeat(64),
+    publicUrl: 'https://assets.st-note.com/production/uploads/images/1/cover.png?fit=bounds&width=1280' };
+  const token = coverReviewToken(observed);
+  const record = resolveCoverReview({ observed, token, reviewedAt: '2026-11-30T00:00:00.000Z' });
+  assert.deepEqual(record, { ...observed, reviewedAt: '2026-11-30T00:00:00.000Z' });
+  // The record keeps applying without the flag, also when only the delivery query changes.
+  const requery = { ...observed, publicUrl: observed.publicUrl.split('?')[0] };
+  assert.equal(resolveCoverReview({ observed: requery, previous: record }), record);
+  for (const changed of [{ adoptedSha256: 'b'.repeat(64) }, { deliveredSha256: 'e'.repeat(64) },
+    { publicUrl: 'https://assets.st-note.com/production/uploads/images/2/cover.png' }]) {
+    assert.equal(resolveCoverReview({ observed: { ...observed, ...changed }, previous: record }), null);
+    assert.throws(() => resolveCoverReview({ observed: { ...observed, ...changed }, token }), /does not match/);
+  }
 });

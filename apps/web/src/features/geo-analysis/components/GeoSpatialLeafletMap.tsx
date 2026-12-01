@@ -9,7 +9,10 @@ import { LeafletMapFrame } from '@/components/charts/LeafletMapFrame';
 import { GEO_MAP_COLORS } from '../lib/geo-map.palette';
 import {
   buildSpatialMeshMap,
+  DISTRICT_CHANGE_LEVEL_LABELS,
+  districtChangeSpatialMeshes,
   landPointCategory,
+  type SpatialMeshTuple,
   type SpatialView,
 } from '../lib/geo-spatial-evidence';
 
@@ -27,30 +30,48 @@ export function GeoSpatialLeafletMap({
   >;
   view: Exclude<SpatialView, 'audit'>;
 }) {
-  const features = useMemo(() => buildSpatialMeshMap(detail), [detail]);
+  // 500mメッシュの分析は境界を持たない行で配信するので、メッシュコードから境界を復元してから描く。
+  const isDistrict = detail.slug === 'population-district-change';
+  const meshes = useMemo<readonly SpatialMeshTuple[]>(
+    () =>
+      detail.slug === 'population-district-change'
+        ? districtChangeSpatialMeshes(detail)
+        : detail.meshes,
+    [detail]
+  );
+  const features = useMemo(() => buildSpatialMeshMap({ meshes }), [meshes]);
   const byId = useMemo(
-    () => new Map(detail.meshes.map((mesh) => [mesh[0], mesh])),
+    () =>
+      new Map(
+        detail.slug === 'population-land-price'
+          ? detail.meshes.map((mesh) => [mesh[0], mesh])
+          : []
+      ),
     [detail]
   );
   const center = useMemo<[number, number]>(() => {
-    const mesh = detail.meshes.reduce((best, candidate) =>
+    const mesh = meshes.reduce((best, candidate) =>
       candidate[5] > best[5] ? candidate : best
     );
     return [(mesh[2] + mesh[4]) / 2e6, (mesh[1] + mesh[3]) / 2e6];
-  }, [detail]);
-  const bounds = useMemo<LatLngBoundsExpression>(
-    () => [
-      [
-        Math.min(...detail.meshes.map((m) => m[2])) / 1e6,
-        Math.min(...detail.meshes.map((m) => m[1])) / 1e6,
-      ],
-      [
-        Math.max(...detail.meshes.map((m) => m[4])) / 1e6,
-        Math.max(...detail.meshes.map((m) => m[3])) / 1e6,
-      ],
-    ],
-    [detail]
-  );
+  }, [meshes]);
+  const bounds = useMemo<LatLngBoundsExpression>(() => {
+    // 4万区画を超える県があるので、引数に展開せず1回の走査で範囲を取る。
+    let west = Infinity,
+      south = Infinity,
+      east = -Infinity,
+      north = -Infinity;
+    for (const mesh of meshes) {
+      west = Math.min(west, mesh[1]);
+      south = Math.min(south, mesh[2]);
+      east = Math.max(east, mesh[3]);
+      north = Math.max(north, mesh[4]);
+    }
+    return [
+      [south / 1e6, west / 1e6],
+      [north / 1e6, east / 1e6],
+    ];
+  }, [meshes]);
   const focus = useMemo(
     () => ({ center, zoom: 10, label: '人口最多メッシュ周辺' }),
     [center]
@@ -58,7 +79,11 @@ export function GeoSpatialLeafletMap({
   const isLand = detail.slug === 'population-land-price';
   return (
     <LeafletMapFrame
-      ariaLabel={`${detail.areaName}の地点・1kmメッシュ地図`}
+      ariaLabel={
+        isDistrict
+          ? `${detail.areaName}の500mメッシュ地図`
+          : `${detail.areaName}の地点・1kmメッシュ地図`
+      }
       bounds={bounds}
       focus={focus}
       toolbar={
@@ -73,7 +98,13 @@ export function GeoSpatialLeafletMap({
         style={(feature) => {
           const change = feature?.properties?.change;
           const fillColor =
-            view === 'overlap' && !isLand
+            view === 'overlap' && isDistrict
+              ? feature?.properties?.level === 2
+                ? GEO_MAP_COLORS.populationChange.severeDecline
+                : feature?.properties?.level === 1
+                  ? GEO_MAP_COLORS.populationChange.moderateDecline
+                  : GEO_MAP_COLORS.spatialInclusion.excluded
+              : view === 'overlap' && !isLand
               ? feature?.properties?.included
                 ? GEO_MAP_COLORS.spatialInclusion.included
                 : GEO_MAP_COLORS.spatialInclusion.excluded
@@ -96,7 +127,9 @@ export function GeoSpatialLeafletMap({
         onEachFeature={(feature, layer) => {
           const p = feature.properties;
           const node = document.createElement('span');
-          node.textContent = `メッシュ ${String(p?.id)}｜2020年 ${Number(p?.p2020).toLocaleString('ja-JP')}人 → 2050年 ${Number(p?.p2050).toLocaleString('ja-JP')}人｜人口変化 ${typeof p?.change === 'number' ? p.change.toFixed(1) + '%' : '算出不可'}${!isLand ? (p?.included ? '｜今回の浸水包含判定：内' : '｜今回の浸水包含判定：外（安全を意味しません）') : ''}`;
+          const people = (value: unknown) =>
+            Number(value).toLocaleString('ja-JP', isDistrict ? { maximumFractionDigits: 1 } : undefined);
+          node.textContent = `${isDistrict ? '500mメッシュ' : 'メッシュ'} ${String(p?.id)}｜2020年 ${people(p?.p2020)}人 → 2050年 ${people(p?.p2050)}人｜人口変化 ${typeof p?.change === 'number' ? p.change.toFixed(1) + '%' : '算出不可'}${isDistrict ? `｜${DISTRICT_CHANGE_LEVEL_LABELS[Number(p?.level)] ?? ''}（2050年の推計）` : !isLand ? (p?.included ? '｜今回の浸水包含判定：内' : '｜今回の浸水包含判定：外（安全を意味しません）') : ''}`;
           layer.bindTooltip(node, { sticky: true });
           layer.bindPopup(node.cloneNode(true) as HTMLElement);
         }}

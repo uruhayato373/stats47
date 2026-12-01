@@ -1,5 +1,5 @@
 
-import { GEO_ANALYSES } from '@stats47/data-configs/business-plan';
+import { GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/business-plan';
 
 import { ExternalAnchor } from "@/components/atoms/ExternalAnchor";
 import Link from '@/components/atoms/SiteLink';
@@ -35,7 +35,7 @@ const SOURCE_COLUMNS: ValueTableColumn[] = [
 ];
 
 export default async function GeoDataCatalogPage() {
-  const analyses = await Promise.all(GEO_ANALYSES.map(async spec => ({
+  const analyses = await Promise.all(GEO_PUBLISHED_ANALYSES.map(async spec => ({
     spec, snapshot: isGeoCrossAnalysisSlug(spec.slug) ? await loadGeoAnalysisSnapshot(spec.slug) : null,
   })));
   return <PageShell>

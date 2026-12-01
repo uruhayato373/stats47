@@ -40,7 +40,7 @@ W47 のレビューの「来週への申し送り」43 件を照合した。
 | ranking-integrity の取得失敗と recipe.drift | `RANKING-INTEGRITY-VIOLATIONS-1124-01` | 見送り (承認待ち。データ領域で重点外) |
 | データ品質キューの更新 993 件 | `DATA-QUALITY-LOOP-01` | 見送り (重点外。期日 11-30 は todo-curator が引き直す) |
 | survey-taxonomy の blog unresolved 1 件 | 見送り | 受け皿のカードが無い (起票待ち) |
-| note の回遊の errors 23 件 | `NOTE-CIRCULATION-LINK-FIX-01` / #1149 | 見送り (note のログイン待ち) |
+| note の回遊の errors 23 件 | #1149 | 直さない (2026-11-30 オーナー判断。転送で開ける) |
 | 有料 note のカードの欠け 10 本 | #1064 / `KAKEI-PRODUCTION-REMAINS-01` | Must 3 の ③ (承認依頼まで) |
 | chart-axes の検査落ち | `CHART-TYPE-ROLLOUT-01` | 見送り (全型一律の是正は今週しない) |
 | docs-governance の warn 2 件 | `DOCS-GOVERNANCE-GAPS-01` | 見送り (重点外) |

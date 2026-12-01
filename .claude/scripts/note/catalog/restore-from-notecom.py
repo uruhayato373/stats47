@@ -14,13 +14,14 @@ note.com → R2 staging 本文復元 (一回限りの backfill)
 options:
   --limit N        先頭 N 件だけ処理 (試走用)
   --key <key>      特定 key (recovered-*/paid-*) 1 件だけ
-  --include-paid   有料記事も対象 (所有者 note ログイン cookie が必要)
-  --cookie <val>   _note_session_v5 の値 (有料取得用)
-  --cookie-file <path>  playwright が保存した cookie JSON (login-note-playwright.py の出力)
+  --include-paid   有料記事も対象 (所有者 note ログインが必要。保存済みセッションを使う)
+  --cookie-file <path>  Playwright の storage state。既定は .local/playwright-note-state.json
+                        (`node packages/ops/src/measurement/refresh-session.mjs note` が保つ note のログイン)
   --out <dir>      staging ルート (既定 .local/r2)
   --no-images      画像 DL をスキップ (本文 md のみ)
 
 無料 (recovered-*) は認証不要。有料 (paid-*) は can_read=true が要る = 所有者ログイン。
+note のログインは専用プロファイル + 保存済みセッションの 1 つだけで、Chrome のプロファイルや手で渡す cookie は読まない。
 """
 import argparse
 import datetime
@@ -38,6 +39,8 @@ ROOT = Path(__file__).resolve().parents[4]
 INDEX = ROOT / "data/note/note-published-urls.json"
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
 TODAY = datetime.date.today().isoformat()
+STATE = ROOT / ".local/playwright-note-state.json"
+REFRESH_COMMAND = "node packages/ops/src/measurement/refresh-session.mjs note"
 
 
 def load_targets():
@@ -65,35 +68,44 @@ def load_targets():
     return out
 
 
-def get_cookie_from_chrome():
-    try:
-        import browser_cookie3
+def note_cookies_from_state(raw, now=None):
+    """Playwright の storage state ({cookies:[...]}) か cookies() の配列から、期限内の note.com の Cookie だけを取り出す。"""
+    now = time.time() if now is None else now
+    items = raw.get("cookies", []) if isinstance(raw, dict) else raw
+    jar = {}
+    for c in items if isinstance(items, list) else []:
+        domain = str(c.get("domain", "")).lstrip(".")
+        if domain != "note.com" and not domain.endswith(".note.com"):
+            continue
+        expires = c.get("expires", -1)
+        if isinstance(expires, (int, float)) and 0 < expires <= now:
+            continue
+        jar[c["name"]] = c["value"]
+    return jar
 
-        for prof in ["Profile 5", "Profile 1", "Profile 7", "Default"]:
-            path = f"/Users/minamidaisuke/Library/Application Support/Google/Chrome/{prof}/Cookies"
-            if not os.path.exists(path):
-                continue
-            cj = browser_cookie3.chrome(cookie_file=path, domain_name="note.com")
-            jar = {c.name: c.value for c in cj}
-            if "_note_session_v5" not in jar:
-                continue
-            # verify it is stats47 (owner)
-            try:
-                r = httpx.get(
-                    "https://note.com/api/v2/current_user",
-                    headers={"User-Agent": UA},
-                    cookies=jar,
-                    timeout=15,
-                )
-                d = r.json().get("data")
-                urlname = d.get("urlname") if isinstance(d, dict) else None
-                if urlname == "stats47":
-                    return jar, prof
-            except Exception:
-                pass
-        return None, None
+
+def load_owner_cookies(path):
+    """保存済みセッションで stats47 としてログインしていることを確かめて Cookie を返す。確かめられなければ None。"""
+    path = Path(path)
+    if not path.exists():
+        print(f"[auth] 保存済みセッションが無い: {path}")
+        return None
+    jar = note_cookies_from_state(json.loads(path.read_text()))
+    try:
+        r = httpx.get(
+            "https://note.com/api/v2/current_user",
+            headers={"User-Agent": UA},
+            cookies=jar,
+            timeout=15,
+        )
+        d = r.json().get("data")
+        urlname = d.get("urlname") if isinstance(d, dict) else None
     except Exception:
-        return None, None
+        urlname = None
+    if urlname != "stats47":
+        print(f"[auth] 保存済みセッションは stats47 のログインではない (current_user={urlname})")
+        return None
+    return jar
 
 
 def fetch_note(note_id, cookies=None):
@@ -155,8 +167,7 @@ def main():
     ap.add_argument("--limit", type=int)
     ap.add_argument("--key")
     ap.add_argument("--include-paid", action="store_true")
-    ap.add_argument("--cookie")
-    ap.add_argument("--cookie-file")
+    ap.add_argument("--cookie-file", default=str(STATE))
     ap.add_argument("--out", default=".local/r2")
     ap.add_argument("--no-images", action="store_true")
     args = ap.parse_args()
@@ -169,23 +180,13 @@ def main():
 
     cookies = None
     if args.include_paid or (args.key and targets and targets[0]["is_paid"]):
-        if args.cookie_file:
-            raw = json.loads(Path(args.cookie_file).read_text())
-            # playwright cookies() 形式 (list of {name,value,...}) or 単純 dict
-            if isinstance(raw, list):
-                cookies = {c["name"]: c["value"] for c in raw}
-            else:
-                cookies = raw
-            print(f"[auth] cookie-file: {len(cookies)} cookies from {args.cookie_file}")
-        elif args.cookie:
-            cookies = {"_note_session_v5": args.cookie}
+        cookies = load_owner_cookies(args.cookie_file)
+        if cookies:
+            print(f"[auth] stats47 の保存済みセッション: {len(cookies)} cookies from {args.cookie_file}")
         else:
-            cookies, prof = get_cookie_from_chrome()
-            if cookies:
-                print(f"[auth] stats47 cookie from Chrome {prof}")
-            else:
-                print("[auth] stats47 の note ログイン cookie が見つかりません "
-                      "(有料記事は本文が取れません)")
+            print(f"[auth] 有料記事は読めないので止めた。入り直し: {REFRESH_COMMAND}")
+            print("       (human_required と出たとき・ログイン自体が切れているときだけ --wait-human を付ける)")
+            sys.exit(1)
 
     if args.limit:
         targets = targets[: args.limit]

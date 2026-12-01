@@ -6,12 +6,14 @@ import { ErrorNote, PageHeading } from "@/components/ops/primitives";
 import type { MetricStatus, PilotState } from "@/lib/pilot-board";
 import { PILOT_BOARD_PATH, pilotBoard } from "@/lib/server/pilot-board";
 
+import { PilotCriteria } from "./pilot-criteria";
+
 export const dynamic = "force-dynamic";
 export const metadata = { title: "pilot 判定 — stats47 admin" };
 
 /**
  * pilot 判定ボード: 収益化戦略 §3.5 の回収経路3つ・§3.6 の商品の展開順序・§6 の YouTube pilot を、
- * 開始日・判定日・指標の現在値で 1 か所に並べる。読み取り専用。入力は data/business/pilot-board.json。
+ * 開始日・判定日・指標の現在値・合格と撤退の基準で 1 か所に並べる。読み取り専用。入力は data/business/pilot-board.json。
  */
 
 const stateLabel: Record<PilotState, string> = {
@@ -61,7 +63,7 @@ export default function PilotBoardPage() {
       </Grid>
 
       <Section title="pilot 一覧" count={board.rows.length}>
-        <DataTable columns={["pilot", "状態", "開始日", "判定日", "指標と現在値", "参照"]}>
+        <DataTable columns={["pilot", "状態", "開始日", "判定日", "指標と現在値", "合格・撤退の基準", "参照"]}>
           {board.rows.map((row) => (
             <Row key={row.id}>
               <Cell>
@@ -110,6 +112,9 @@ export default function PilotBoardPage() {
                     </li>
                   ))}
                 </ul>
+              </Cell>
+              <Cell>
+                <PilotCriteria criteria={row.criteria} />
               </Cell>
               <Cell nowrap muted>
                 <code className="font-mono text-xs">{row.card}</code>

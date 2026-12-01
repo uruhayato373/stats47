@@ -162,12 +162,14 @@ node /tmp/note-prepare-<slug>.js
 ## Phase 1: ブラウザ起動 & エディタ表示
 
 ```bash
-browser-use --headed --profile "Profile 5" open "https://editor.note.com/new"
+browser-use --cdp-url "$NOTE_BU_CDP" open "https://editor.note.com/new"
 sleep 4
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 ```
 
-`/tmp/note-state.txt` に `contenteditable=true` が含まれていればログイン済み。含まれていなければ「ログイン」等を確認。
+`/tmp/note-state.txt` に `contenteditable=true` が含まれていればログイン済み。含まれていなければ「ログイン」等を確認し、ログイン画面なら何も操作せずに止めて `node packages/ops/src/measurement/refresh-session.mjs note` を案内する（パスワードは入れない）。
+
+`NOTE_BU_CDP` は `node .claude/scripts/note/launch-note-cdp.mjs` が出す値（SKILL.md「browser-use 共通設定」）。空のままコマンドを実行しない。
 
 **未ログイン時は停止**: `echo "ERROR: not logged in to note.com"` で停止し、手動ログインを案内する。
 
@@ -182,23 +184,23 @@ Codex imagegenの採用版・現行仕様・保存根拠が揃わなければ停
 ```bash
 # Phase 1 の state から取得済みの IMG_BTN を使用
 ADD_IMG_IDX=$(grep -oE '\[[0-9]+\]<button aria-label=画像を追加' /tmp/note-state.txt | grep -oE '[0-9]+')
-browser-use --headed --profile "Profile 5" click $ADD_IMG_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" click $ADD_IMG_IDX
 sleep 2
 
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 UPLOAD_IDX=$(grep -B1 '画像をアップロード' /tmp/note-state.txt | head -1 | grep -oE '\[[0-9]+\]' | tr -d '[]')
-browser-use --headed --profile "Profile 5" click $UPLOAD_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" click $UPLOAD_IDX
 sleep 2
 
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 FILE_IDX=$(grep -oE '\[[0-9]+\]<input id=note-editor-eyecatch-input' /tmp/note-state.txt | grep -oE '[0-9]+')
-browser-use --headed --profile "Profile 5" upload $FILE_IDX "$COVER_FILE"
+browser-use --cdp-url "$NOTE_BU_CDP" upload $FILE_IDX "$COVER_FILE"
 sleep 3
 
 # トリミングダイアログの「保存」ボタン（「下書き保存」と区別）
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 SAVE_IDX=$(grep -B1 '	保存$' /tmp/note-state.txt | head -1 | grep -oE '\[[0-9]+\]' | tr -d '[]')
-browser-use --headed --profile "Profile 5" click $SAVE_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" click $SAVE_IDX
 sleep 3
 ```
 
@@ -211,9 +213,9 @@ sleep 3
 
 ```bash
 # 1. 既存カバーの「削除」を押す（button の子 span に aria-label=削除）
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 DEL_IDX=$(grep -oE '\[[0-9]+\]<span aria-label=削除' /tmp/note-state.txt | grep -oE '[0-9]+' | head -1)
-browser-use --headed --profile "Profile 5" click $DEL_IDX; sleep 2
+browser-use --cdp-url "$NOTE_BU_CDP" click $DEL_IDX; sleep 2
 # 2. 以降は Phase 2 と同じ: 画像を追加 → 画像をアップロード →
 #    input#note-editor-eyecatch-input に upload → トリミング「保存」
 ```
@@ -222,11 +224,11 @@ browser-use --headed --profile "Profile 5" click $DEL_IDX; sleep 2
 
 ```bash
 # アイキャッチ設定後に state を再取得（インデックスが変わっている）
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 TITLE_IDX=$(grep -oE '\[[0-9]+\]<textarea placeholder=記事タイトル' /tmp/note-state.txt | grep -oE '[0-9]+')
 BODY_IDX=$(grep -oE '\[[0-9]+\]<div contenteditable=true role=textbox' /tmp/note-state.txt | grep -oE '[0-9]+')
-browser-use --headed --profile "Profile 5" click $TITLE_IDX
-browser-use --headed --profile "Profile 5" type "<タイトルテキスト>"
+browser-use --cdp-url "$NOTE_BU_CDP" click $TITLE_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" type "<タイトルテキスト>"
 ```
 
 ## Phase 4: 本文入力（一括 paste 方式）
@@ -242,7 +244,7 @@ browser-use --headed --profile "Profile 5" type "<タイトルテキスト>"
 
 ```bash
 BODY_IDX=$(find_idx "contenteditable=true role=textbox")
-browser-use --headed --profile "Profile 5" click $BODY_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" click $BODY_IDX
 ```
 
 ### 4-2. 全本文を 1 回 paste
@@ -264,7 +266,7 @@ require('fs').writeFileSync('/tmp/note-body-<slug>.txt', body);
 # browser-use daemon のペイロード上限に達しタイムアウトする (2026-05-20 #00 試験公開で発生)。
 # eval 1 回あたり encodeURIComponent 後で 4KB 以内に収める。日本語は 1 文字が encode 後
 # 約 9 バイトになるため、ソース 1 チャンク = 約 400 字 が安全な目安。
-browser-use --headed --profile "Profile 5" eval "window.__nb='';'init'"
+browser-use --cdp-url "$NOTE_BU_CDP" eval "window.__nb='';'init'"
 
 BODYLEN=$(node -e "process.stdout.write(String([...require('fs').readFileSync('/tmp/note-body-<slug>.txt','utf8')].length))")
 OFFSET=0
@@ -272,12 +274,12 @@ while [ "$OFFSET" -lt "$BODYLEN" ]; do
   # encodeURIComponent は `'` を変換しないため、eval の JS 文字列リテラルが破断する。
   # `'` を %27 に明示置換する（decodeURIComponent が復元する）。
   CHUNK=$(node -e "const b=[...require('fs').readFileSync('/tmp/note-body-<slug>.txt','utf8')]; process.stdout.write(encodeURIComponent(b.slice($OFFSET,$OFFSET+400).join('')).replace(/'/g,'%27'))")
-  browser-use --headed --profile "Profile 5" eval "window.__nb+=decodeURIComponent('$CHUNK');String(window.__nb.length)"
+  browser-use --cdp-url "$NOTE_BU_CDP" eval "window.__nb+=decodeURIComponent('$CHUNK');String(window.__nb.length)"
   OFFSET=$((OFFSET + 400))
 done
 
 # 全チャンク注入後、小さい eval で ClipboardEvent paste を発火
-browser-use --headed --profile "Profile 5" eval "
+browser-use --cdp-url "$NOTE_BU_CDP" eval "
   const editor = document.querySelector('[contenteditable=true]');
   if (editor) {
     editor.focus();
@@ -313,7 +315,7 @@ if [ "${URL_COUNT:-0}" -gt 0 ]; then
     ESC_URL=$(printf '%s' "$url" | sed "s/'/%27/g")
 
     # (a) 当該 URL 行の text node を発見し、キャレットを行末へ置く
-    browser-use --headed --profile "Profile 5" eval "
+    browser-use --cdp-url "$NOTE_BU_CDP" eval "
       (function(){
         const target = decodeURIComponent('$ESC_URL');
         const editor = document.querySelector('[contenteditable=true]');
@@ -335,13 +337,13 @@ if [ "${URL_COUNT:-0}" -gt 0 ]; then
       })();
     "
     # (b) 実 Enter キーを送出 → note の URL→card 変換をトリガ
-    browser-use --headed --profile "Profile 5" keys Enter
+    browser-use --cdp-url "$NOTE_BU_CDP" keys Enter
     # (c) カード変換待機（必須・4 秒未満だと次操作でレイアウトが壊れる）
     sleep 4
   done < /tmp/note-urls-<slug>.txt
 
   # (d) 変換確認: 埋め込みカード要素の数を数える（0 のままならフォールバックへ）
-  browser-use --headed --profile "Profile 5" eval "
+  browser-use --cdp-url "$NOTE_BU_CDP" eval "
     const e=document.querySelector('[contenteditable=true]');
     const cards=e?e.querySelectorAll('figure, iframe, [data-name=embed], a[contenteditable=false]').length:0;
     'cards:'+cards;
@@ -380,13 +382,13 @@ A シリーズ記事の標準画像配置（存在する画像のみ挿入）:
 ### 5-1. 目次からセクションにジャンプ
 
 ```bash
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 TOC_IDX=$(find_idx "aria-label=目次")
-browser-use --headed --profile "Profile 5" click $TOC_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" click $TOC_IDX
 sleep 1
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 SEC_IDX=$(find_idx "<セクション名の一部>")
-browser-use --headed --profile "Profile 5" click $SEC_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" click $SEC_IDX
 sleep 1
 ```
 
@@ -394,28 +396,28 @@ sleep 1
 
 ```bash
 # 見出し直後の段落にカーソルを置く
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 # 見出し直後の <p> をクリック
-browser-use --headed --profile "Profile 5" click <段落のindex>
-browser-use --headed --profile "Profile 5" keys Home
-browser-use --headed --profile "Profile 5" keys Enter
-browser-use --headed --profile "Profile 5" keys Up
+browser-use --cdp-url "$NOTE_BU_CDP" click <段落のindex>
+browser-use --cdp-url "$NOTE_BU_CDP" keys Home
+browser-use --cdp-url "$NOTE_BU_CDP" keys Enter
+browser-use --cdp-url "$NOTE_BU_CDP" keys Up
 sleep 1
 
 # メニューを開く → 画像を選択
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 MENU_IDX=$(find_idx "aria-label=メニューを開く")
-browser-use --headed --profile "Profile 5" click $MENU_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" click $MENU_IDX
 sleep 1
 
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 IMG_BTN_IDX=$(grep -B1 '画像' /tmp/note-state.txt | grep '<button' | head -1 | grep -oE '\[[0-9]+\]' | tr -d '[]')
-browser-use --headed --profile "Profile 5" click $IMG_BTN_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" click $IMG_BTN_IDX
 sleep 1
 
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 IMG_FILE_IDX=$(find_idx "note-editor-image-upload-input")
-browser-use --headed --profile "Profile 5" upload $IMG_FILE_IDX <画像ファイルの絶対パス>
+browser-use --cdp-url "$NOTE_BU_CDP" upload $IMG_FILE_IDX <画像ファイルの絶対パス>
 sleep 3
 ```
 
@@ -448,9 +450,9 @@ bash .claude/scripts/note/publish-new-note.sh <slug> <vertical> --commit-publish
 ## Phase 6: 下書き保存
 
 ```bash
-browser-use --headed --profile "Profile 5" state 2>&1 > /tmp/note-state.txt
+browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-state.txt
 DRAFT_IDX=$(find_idx "下書き保存")
-browser-use --headed --profile "Profile 5" click $DRAFT_IDX
+browser-use --cdp-url "$NOTE_BU_CDP" click $DRAFT_IDX
 sleep 3
 ```
 
@@ -460,19 +462,20 @@ sleep 3
 ## Phase 8: 確認スクリーンショット
 
 ```bash
-browser-use --headed --profile "Profile 5" screenshot /tmp/note-publish-<slug>.png
+browser-use --cdp-url "$NOTE_BU_CDP" screenshot /tmp/note-publish-<slug>.png
 ```
 
 結果を報告（下書き保存 or 予約投稿、タイトル、タグ数、画像数、予約日時）。
 
 ## バッチ実行時: 次の記事へ
 
-バッチの場合はブラウザを閉じずに Phase 1 に戻り、`browser-use --headed --profile "Profile 5" open "https://editor.note.com/new"` で新しいエディタを開く。
+バッチの場合はブラウザを閉じずに Phase 1 に戻り、`browser-use --cdp-url "$NOTE_BU_CDP" open "https://editor.note.com/new"` で新しいエディタを開く。
 
 ## 全記事完了後
 
 ```bash
-browser-use --headed --profile "Profile 5" close
+# 接続を切るだけで、ブラウザ (launch-note-cdp.mjs の専用プロファイル) は開いたまま残る
+browser-use --cdp-url "$NOTE_BU_CDP" close
 ```
 
 ---
@@ -535,13 +538,17 @@ sleep 4
 - 成功は **「記事が公開されました」モーダル**（X/Facebook/LINE 共有ボタン）で確認。後に note-published-urls.json に updated_at 記録。
 
 ### ★ハザード（長時間バッチで実際に発生・必ず対策）
-1. **ディスク満杯（ENOSPC）**: browser-use は記事ごとに一時 `$TMPDIR/browser-use-user-data-dir-*`（各 数百MB）を作り、
-   長時間バッチで**ディスクを食い潰してハーネスの出力すら書けなくなる**。**数記事ごとに必ず掃除**:
+1. **ディスク満杯（ENOSPC）**: `--profile` で起動していた頃は、browser-use が記事ごとに一時 `$TMPDIR/browser-use-user-data-dir-*`（各 数百MB）を作り、
+   長時間バッチでディスクを食い潰した。`--cdp-url` で `launch-note-cdp.mjs` のブラウザへつなぐ今の方式では、browser-use は Chrome を起動しない
+   （browser-use 0.12.2 の `skill_cli/sessions.py`。専用プロファイルでの長時間バッチは未実測なので、空き容量は区切りごとに確かめる）。
+   スクリーンショットは数記事ごとに掃除する:
    ```bash
-   rm -rf "${TMPDIR}"browser-use-user-data-dir-* /tmp/note-*.png 2>/dev/null
+   rm -f /tmp/note-*.png 2>/dev/null
    ```
+   `browser-use-user-data-dir-*` が残っていても、ほかの作業のものかもしれないので note の作業からは消さない。
 2. **daemon ハング / セッション断**: 長時間で `state`/`screenshot` が timeout。
-   `pkill -KILL -f browser_use.skill_cli.daemon` で再起動するが、**再起動後に note セッションが切れて
-   ログイン画面に飛ぶことがある**（再ログインが要る）。再開前に必ずアカウント照合ゲート（settings/account で `stats47`）を通す。
-3. **対策**: **5〜10 記事ごとに区切る**（区切りで temp 掃除 + 状態をコミット）。1 記事あたり ~25-35 browser 操作。
+   `pkill -KILL -f "browser_use.skill_cli.daemon .*--cdp-url ${NOTE_BU_CDP}"` で自分の daemon だけを止めると、次のコマンドでつなぎ直す
+   （ブラウザは `launch-note-cdp.mjs` が持っているので閉じない）。再開前に必ずアカウント照合ゲート（settings/account で `stats47`）を通す。
+   ログイン画面に飛んでいたら続行せず、`node packages/ops/src/measurement/refresh-session.mjs note` で入り直してから `launch-note-cdp.mjs` を起動し直す。
+3. **対策**: **5〜10 記事ごとに区切る**（区切りでスクリーンショットの掃除 + 状態をコミット）。1 記事あたり ~25-35 browser 操作。
    ライブ記事は「更新する」を押すまで変わらないので、途中で落ちても**ライブは無傷**（編集ドラフトをやり直すだけ）。

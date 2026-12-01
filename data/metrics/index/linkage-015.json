@@ -4378,6 +4378,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:local-government-debt-burden",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:self-financing-ratio-prefecture-gap",
           "kind": "blog"
         },

@@ -2,6 +2,15 @@
   "version": 1,
   "pages": [
     {
+      "id": "geo:population-district-change",
+      "kind": "geo",
+      "key": "population-district-change",
+      "title": "2050年、市区町村の中で人口が残る地区・推計が1人未満になる地区はどこか",
+      "href": "/geo/population-district-change",
+      "rankingKeys": [],
+      "published": false
+    },
+    {
       "id": "geo:population-flood-risk",
       "kind": "geo",
       "key": "population-flood-risk",

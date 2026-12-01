@@ -214,6 +214,27 @@ describe("語彙 — 熱量 (ジュール) と総トン数 (UNIT-VOCAB-LARGE-UNP
   });
 });
 
+describe("「量/量」の形 — 日あたりと m² あたり (UNIT-VOCAB-LARGE-UNPARSED-01)", () => {
+  it("分子の次元を読み、分母つきとして扱う", () => {
+    expect(parseUnit("人/日")).toMatchObject({ dimension: "people", hasDenominator: true, denominator: { population: "日", quantity: 1 } });
+    expect(parseUnit("ｍ3／日")).toMatchObject({ dimension: "volume", hasDenominator: true });
+    expect(parseUnit("円/㎡")).toMatchObject({ dimension: "currency", hasDenominator: true, denominator: { population: "m2", quantity: 1 } });
+    expect(conversionFactor("m3/日", "万m3/日")).toBeCloseTo(1e-4, 12);
+  });
+
+  it("★素の単位や別の分母とは換算しない", () => {
+    expect(conversionFactor("人/日", "人")).toBeNull();
+    expect(conversionFactor("円/m2", "円/日")).toBeNull();
+  });
+
+  it("★BMI の kg/m2 は先に表で読み、ほかの分母は読まない", () => {
+    expect(parseUnit("kg/m2").dimension).toBe("body-mass-index");
+    expect(parseUnit("台/12h").dimension).toBeNull();
+    expect(parseUnit("歩/日").dimension).toBeNull();
+    expect(parseUnit("人/100km2").dimension).toBeNull();
+  });
+});
+
 describe("scalePrefixMultiplier — 本文表記の接頭辞", () => {
   it("接頭辞 1 語を倍率にする", () => {
     expect(scalePrefixMultiplier("千")).toBe(1000);

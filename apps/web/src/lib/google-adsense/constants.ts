@@ -37,6 +37,12 @@ export interface AdSlotConfig {
   slotId: string;
   /** 広告フォーマット */
   format: AdFormat;
+  /**
+   * 固定サイズの広告コードではなく、レスポンシブの広告コードで出す (右レールの枠だけ。RailAdSlot が見る)。
+   * 2026-12-01 オーナー決定: AdSense の最適化案「レスポンシブ広告で収益を拡大」の対象 4 枠に付けた。
+   * 枠の箱 (予約の高さ) は変えず、幅は右レールのセル (300px) に収まる
+   */
+  responsive?: boolean;
   /** インフィード広告の data-ad-layout-key (AdSense がユニットごとに発行する) */
   layoutKey?: string;
 }
@@ -49,6 +55,7 @@ export interface AdSlotConfig {
 export const RANKING_PAGE_TABLE_SIDE: AdSlotConfig = {
   slotId: "5182030050",
   format: "rectangle",
+  responsive: true,
 };
 
 /**
@@ -66,6 +73,7 @@ export const SIDEBAR_AFFILIATE_FALLBACK: AdSlotConfig = {
 export const RANKING_SIDEBAR_TOP: AdSlotConfig = {
   slotId: "8897913786",
   format: "rectangle",
+  responsive: true,
 };
 
 /**
@@ -107,6 +115,7 @@ export const RANKING_PAGE_FOOTER: AdSlotConfig = {
 export const RANKING_RAIL_MIDDLE: AdSlotConfig = {
   slotId: "2308454706",
   format: "rectangle",
+  responsive: true,
 };
 
 /**
@@ -169,7 +178,7 @@ export const MUNICIPALITY_AFTER_TABLE: AdSlotConfig = { slotId: "4981359660", fo
  * ランキングと同じ右レール付きの枠にし、関連の一覧の後に 300×250、右レールの最後に追従する 300×600 を置いた。同日に作成
  */
 export const MUNICIPALITY_RAIL: AdSlotConfig = { slotId: "3309698695", format: "rectangle" }; // stats47-municipality-rail
-export const MUNICIPALITY_RAIL_STICKY: AdSlotConfig = { slotId: "5716370187", format: "rectangle" }; // stats47-municipality-rail-sticky (追従する 300×600)
+export const MUNICIPALITY_RAIL_STICKY: AdSlotConfig = { slotId: "5716370187", format: "rectangle", responsive: true }; // stats47-municipality-rail-sticky (追従する 300×600)
 
 /** ブログ記事内インライン広告（記事内 / fluid）。AdSense ユニット名: stats47-blog-inarticle */
 export const BLOG_ARTICLE_INLINE: AdSlotConfig = {

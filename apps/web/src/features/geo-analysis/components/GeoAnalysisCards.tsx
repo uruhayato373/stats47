@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 
-import { GEO_ANALYSES } from '@stats47/data-configs/business-plan';
+import { GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/business-plan';
 import { hrefFor } from '@stats47/data-configs/content/href';
 import { ArrowRight } from 'lucide-react';
 
@@ -69,7 +69,7 @@ export async function GeoAnalysisCards({ previewFootnote }: GeoAnalysisCardsProp
     stationDetail?.slug === 'population-station-access'
       ? geoCardLandmarks(stationDetail)
       : [];
-  const otherAnalyses = GEO_ANALYSES.filter(
+  const otherAnalyses = GEO_PUBLISHED_ANALYSES.filter(
     (analysis) => !PREVIEW_SLUGS.some((slug) => slug === analysis.slug)
   );
   return (

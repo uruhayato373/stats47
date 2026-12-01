@@ -59,6 +59,18 @@ test('frozen cover input is stored immutably and independently verified by the l
   await assert.rejects(storeCoverInput(catalog[0].key, bytes, store), /immutable remote cover conflict/);
   await assert.rejects(storeCoverInput(catalog[0].key, Buffer.from('invalid-json'), store));
 });
+test('a visual review record stays with the same public image and is dropped when the public URL changes', () => {
+  const ledger = fixture();
+  observe(ledger);
+  const review = { adoptedSha256: coverSha('adopted'), deliveredSha256: coverSha('delivered'),
+    publicUrl: 'https://assets.st-note.com/cover.png', reviewedAt: now };
+  ledger.articles[0].published.visualReview = review;
+  validateCoverLedger(ledger);
+  observe(ledger, 'https://assets.st-note.com/cover.png?width=1280', '2026-10-03T00:00:00.000Z');
+  assert.deepEqual(ledger.articles[0].published.visualReview, review);
+  observe(ledger, 'https://assets.st-note.com/other.png', '2026-10-04T00:00:00.000Z');
+  assert.equal(ledger.articles[0].published.visualReview, undefined);
+});
 test('schema rejects local file paths and alternate accounts/buckets', () => {
   const ledger = fixture(); const r = revision(); addCoverRevision(ledger.articles[0], r);
   for (const mutate of [l => l.account = 'doboku-note', l => l.articles[0].revisions[0].storage.bucket = 'doboku-note',

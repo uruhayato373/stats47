@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 import { notFound } from 'next/navigation';
 
 import { to2DigitPrefCode } from '@stats47/area';
-import { GEO_ANALYSES, GEO_LAYERS } from '@stats47/data-configs/business-plan';
+import { GEO_ANALYSES, GEO_LAYERS, GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/business-plan';
 import { hrefFor } from '@stats47/data-configs/content/href';
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 
@@ -48,6 +48,16 @@ const inputCountLabels: Record<string, string> = {
   elevationZipFiles: '標高データファイル',
   populationMeshesWithoutElevationRow: '標高の行がない人口メッシュ',
   elevationUnknownMeshesAmongPopulated: '標高不明の人口メッシュ',
+  populationMeshes500m: '人口のある500mメッシュ',
+  parentMeshes1km: '照合した1kmメッシュ',
+  municipalityCodes: '市町村コード（原典・区を含む）',
+  straddlingMeshes: '複数の市区町村にまたがる区画',
+  halvedMeshes: '半分以下になる区画',
+  belowOneMeshes: '推計が1人未満になる区画（0人を含む）',
+  zeroPopulationMeshes2050: '2050年の原典値が0人の区画',
+  secrecyMeshes2050: '2050年の秘匿記号が付く区画',
+  sourceLabelledMunicipalityCodes: '合算・旧区の原典コード',
+  unnamedMunicipalityCodes: '名称の対応が無い市町村コード',
 };
 
 interface Props {
@@ -315,6 +325,8 @@ export async function GeoCrossAnalysisArticle({
               ? '施設原典の取得日・人口原典の検証記録は各県の検算データで確認できます。上記の生成日は取得日ではありません。'
               : slug === 'population-low-elevation'
                 ? '原典の取得日は上の「原典表示」に記載しています。上記の生成日は取得日ではありません。'
+              : slug === 'population-district-change'
+                ? '国土数値情報から公開ミラーへの初回取得日時は未記録です。ミラーから取得した日時は検算データに記録しています。上記の生成日は取得日ではありません。'
                 : '原典の初回取得日時は旧パイプラインで未記録です。上記の生成日は取得日ではありません。'}
           対象版・入力ファイルのSHA-256・途中データは「検算」とデータ導線で確認できます。
         </p>
@@ -340,7 +352,7 @@ export async function GeoCrossAnalysisArticle({
       <SurfaceSection className="mt-6">
         <SectionHeader title="関連する地域分析" hideRule />
         <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm" {...navSurfaceProps('geo_analysis_list')}>
-          {GEO_ANALYSES.filter((analysis) => analysis.slug !== slug).map(
+          {GEO_PUBLISHED_ANALYSES.filter((analysis) => analysis.slug !== slug).map(
             (analysis) => (
               <Link
                 key={analysis.slug}

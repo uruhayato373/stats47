@@ -1,6 +1,7 @@
 #!/bin/bash
 # X の公開済み確認 (ローカル Mac 限定 — X はログインしないとプロフィールが 403 になり CI で読めないため)。
-# launchd から毎晩 23:40 とログイン時に発火。スリープ中に時刻が来た回は起きたときに 1 回実行される。
+# 日次タスク (daily-task.sh・launchd com.stats47.daily-task) が毎晩 23:40 の枠で呼ぶ。
+# 時刻を過ぎて回していない枠は、次に日次タスクが起動したとき (起床時・ログイン時) に 1 回だけ回る。
 #
 # 確認できた status URL は .local/x-posted.jsonl (git 管理外) に残すだけで、git も R2 も触らない
 # (並行セッションとの git 競合を避け、R2 state の書き手は CI だけという規約に従う)。
@@ -12,9 +13,9 @@ rc=0
 log_run x-verify-posted node .claude/scripts/sns/verify-x-posted.cjs --record || rc=$?
 
 if [ "$rc" -eq 3 ]; then
-  osascript -e 'display notification "予約時刻を過ぎても X で確認できない投稿があります。ログ: ~/Library/Logs/stats47/x-verify-posted.log" with title "stats47"' || true
+  notify_mac "予約時刻を過ぎても X で確認できない投稿があります。ログ: ~/Library/Logs/stats47/x-verify-posted.log"
   exit 0
 elif [ "$rc" -ne 0 ]; then
-  osascript -e 'display notification "X の公開済み確認に失敗しました (ログイン切れの可能性)。ログ: ~/Library/Logs/stats47/x-verify-posted.log" with title "stats47"' || true
+  notify_mac "X の公開済み確認に失敗しました (ログイン切れの可能性)。ログ: ~/Library/Logs/stats47/x-verify-posted.log"
   exit 1
 fi

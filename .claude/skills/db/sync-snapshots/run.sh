@@ -71,7 +71,10 @@ declare -a TASKS=(
   "station-passengers|apps/web/scripts/export-station-passengers-snapshot.ts"
   "migration-flow|apps/web/scripts/export-migration-flow-r2.ts"
   "finance-flow|apps/web/scripts/generate-finance-flow.ts"
-  "correlation|packages/correlation/src/scripts/build-correlation-snapshot.ts"
+  # ★--skip-if-unchanged: 入力 fingerprint が R2 の stats.json と同じなら何も書かない。無いと毎回 generatedAt だけが
+  #   変わった by-ranking-key-v2 を約 2,500 件作り直して全件送り直す (2026-11-30 の連続 2 run で 2,749 / 2,732 件。
+  #   fingerprint と出力の hash は 2 run で同じだった。R2-VALUES-REUPLOAD-01)。correlation-refresh.yml と同じ判定。
+  "correlation|packages/correlation/src/scripts/build-correlation-snapshot.ts --skip-if-unchanged"
 )
 
 run_task() {

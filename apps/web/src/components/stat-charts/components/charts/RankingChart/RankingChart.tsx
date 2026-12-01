@@ -49,8 +49,9 @@ export const RankingChartDashboard = async ({
         if (!isOk(metadata) || !metadata.data || !payload)
           throw new Error('Missing metric data: ' + key);
         const series = aggregateMetricTimeseries(payload.rows, area.areaCode);
-        const unit = payload.rows.find((row) => row.unit)?.unit;
-        if (!unit) throw new Error('Missing metric unit: ' + key);
+        const unit = (payload.rows.find((row) => row.unit) ?? payload.rows.find((row) => row.unit === ''))?.unit;
+        // 空文字は単位を持たない指標 (unitless)。欠けているときだけ止める
+        if (unit === undefined) throw new Error('Missing metric unit: ' + key);
         const label = labels?.[index] ?? metadata.data.title;
         const name =
           series.source === 'average' ? label + '（都道府県平均）' : label;
@@ -104,7 +105,7 @@ export const RankingChartDashboard = async ({
       chartData.lines = chartData.lines.map((line, index) => ({
         ...line,
         yAxis:
-          units[1] &&
+          units.length > 1 &&
           normalizeUnitForAxis(rawDataList[index][0]?.unit ?? '') === units[1]
             ? 'right'
             : 'left',

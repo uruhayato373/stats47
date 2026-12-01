@@ -92,7 +92,7 @@ skill、agent、prompt、READMEへ複製しない。
 | GSC カバレッジ是正キューの異常 | `coverage-alert,auto-generated` | `.github/workflows/fetch-metrics-weekly.yml` |
 | ページ肥大化・重複・速度の週次監査でerror違反 | `page-quality-alert,auto-generated` | `.github/workflows/quality-suite-weekly.yml` の page-quality job |
 | ページ UI の週次確認 (新しく出た UI 違反 + スクショを見た agent の指摘。直すものはバックログへカード化) | `ui-review-alert,auto-generated` | `.github/workflows/quality-suite-weekly.yml` の page-quality job |
-| 予約中の SNS 投稿画像の週次確認 (機械検査 + 画像を見た agent の指摘) | `sns-review-alert,auto-generated` | Mac の launchd `scripts/scheduled/sns-image-review.sh` (X / Threads の画像がこの Mac にしか無いため CI ではない) |
+| 予約中の SNS 投稿画像の週次確認 (機械検査 + 画像を見た agent の指摘) | `sns-review-alert,auto-generated` | Mac の日次タスク (launchd `com.stats47.daily-task`) が日曜に呼ぶ `scripts/scheduled/sns-image-review.sh` (X / Threads の画像がこの Mac にしか無いため CI ではない) |
 | GSC週次レビュー・候補判断・次週計画の接続異常 | `gsc-cycle-alert,auto-generated` | `.github/workflows/gsc-operations-cycle-weekly.yml` |
 | 週次・月次レビューと計画の期限切れ・必須見出しの欠落・申し送りの行き先なし (振り返りの段の停止) | `review-cadence-alert,auto-generated` | `.github/workflows/review-cadence-guard.yml` |
 | 国土数値情報カタログの更新検知 | `ksj-catalog,auto-generated` | `.github/workflows/ksj-catalog-monthly.yml` |

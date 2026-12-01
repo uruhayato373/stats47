@@ -2,18 +2,17 @@
  * note.com の各マガジンの所属記事 (member) を取得し、catalog の割当と突合 (read-only)
  *
  * 有料マガジンが無料記事も束ねているか等、catalog の magazine 割当が note.com の実態と
- * 一致するかを検証する。永続プロファイルを再利用。
+ * 一致するかを検証する。note の専用プロファイル (note-session.mjs) を使う。
  *
  * 実行: node .claude/scripts/note/fetch-magazine-members.mjs
  */
-import { chromium } from "playwright";
+import { launchVerifiedContext } from '../../../packages/ops/src/note/lib/note-session.mjs';
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
 import { datasetPath } from "../../../config/datasets.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..");
-const PROFILE = join(ROOT, ".local/playwright-note-profile");
 const OUT = join(ROOT, ".local/note-operator-debug");
 mkdirSync(OUT, { recursive: true });
 const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36";
@@ -37,14 +36,6 @@ try {
   }
 } catch {}
 
-async function launch() {
-  try {
-    return await chromium.launchPersistentContext(PROFILE, { headless: true, channel: "chrome" });
-  } catch {
-    return await chromium.launchPersistentContext(PROFILE, { headless: true });
-  }
-}
-
 async function fetchMembers(ctx, noteKey) {
   // 候補エンドポイントを順に試す (note API はバージョン差がある)
   const candidates = [
@@ -65,7 +56,8 @@ async function fetchMembers(ctx, noteKey) {
   return { url: null, notes: [] };
 }
 
-const ctx = await launch();
+// 専用プロファイル + 保存済みセッション (note-session.mjs)。未ログイン・別アカウントなら入り直しのコマンドを出して止まる
+const ctx = await launchVerifiedContext();
 const report = [];
 for (const m of MAGS) {
   const { url, notes, raw } = await fetchMembers(ctx, m.noteKey);

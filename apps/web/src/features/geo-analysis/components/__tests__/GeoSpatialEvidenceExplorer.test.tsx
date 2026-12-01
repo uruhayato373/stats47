@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 
-import { buildFloodPrefDetail, type GeoAnalysisPrefDetail } from '@stats47/gis';
+import { buildDistrictChangePrefDetail, buildFloodPrefDetail, type GeoAnalysisPrefDetail } from '@stats47/gis';
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
@@ -231,6 +231,56 @@ describe('Geo表示境界の県・段階・証跡版', () => {
     );
     for (const tile of tiles) expect(tile).not.toHaveClass('wrap-anywhere');
     expect(audit.querySelectorAll('p.tabular-nums')).toHaveLength(0);
+  });
+
+  it('500mメッシュの分析は汎用の地図と検算に加えて、選んだ県の市区町村別の表を出す', async () => {
+    const district = buildDistrictChangePrefDetail({
+      generatedAt: versionA,
+      areaCode: '13000',
+      areaName: '東京都',
+      cells: [
+        { meshId: '533945251', municipalityCode: '13109', population2020: 100, population2050: 40, secrecy2050: null },
+        { meshId: '533945252', municipalityCode: '13109', population2020: 50, population2050: 60, secrecy2050: null },
+        { meshId: '533945253', municipalityCode: '13109_13110', population2020: 2, population2050: 0, secrecy2050: null },
+      ],
+      parents: [{ meshId: '53394525', population2020: 152, population2050: 100 }],
+      municipalityNames: new Map([['13109', '品川区']]),
+    });
+    fetchMock.mockReset();
+    fetchMock.mockImplementation(async () => json(district));
+    render(
+      <GeoSpatialEvidenceExplorer
+        {...props()}
+        slug="population-district-change"
+        initialView="overlap"
+      />
+    );
+    await screen.findByTestId('map');
+    expect(String(fetchMock.mock.calls[0]![0])).toContain('/api/geo/analysis/population-district-change/13?');
+    expect(screen.getAllByRole('tab').map((tab) => tab.textContent)).toEqual([
+      '人口の分布と変化',
+      '人口が半分以下になる区画',
+    ]);
+    const tiles = [...screen.getByTestId('spatial-audit').querySelectorAll('[data-slot-kind="stat-tile"]')];
+    expect(
+      tiles.map((tile) => ({
+        label: tile.querySelector('dt')?.textContent,
+        value: tile.querySelectorAll('dd')[0]?.textContent,
+        meta: tile.querySelectorAll('dd')[1]?.textContent,
+      }))
+    ).toEqual(spatialAuditRows(district));
+    const table = screen.getByTestId('district-municipalities');
+    expect(table).toHaveTextContent('東京都の市区町村別の集計');
+    // 区画の数の割合の横に、区画人口の規模別の割合を出す
+    expect(screen.getByTestId('district-sensitivity')).toHaveTextContent('5人未満');
+    const rows = [...table.querySelectorAll('tbody tr')].map((row) =>
+      [...row.querySelectorAll('th,td')].map((cell) => cell.textContent)
+    );
+    expect(rows).toEqual([
+      ['品川区', '150', '100', '-33.3%', '2', '1', '0', '1', '0', '0', '50.0%（参考値）', '66.7%', '1', '1.3%'],
+      ['複数の市区町村にまたがる区画', '2', '0', '-100.0%', '1', '0', '0', '0', '0', '1', '100.0%', '100.0%', '—', '—'],
+      ['東京都の合計', '152', '100', '-34.2%', '3', '1', '0', '1', '0', '1', '66.7%', '67.1%', '—', '—'],
+    ]);
   });
 
   it('GETが失敗（版不一致の404や通信断）したときは地図を出さず再読み込みへ戻る', async () => {

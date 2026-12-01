@@ -558,7 +558,7 @@ jobs:
         run: npm run metrics:adsense-diagnostics -- ${{ steps.week.outputs.week }}
 
       # AdSense 施策の before/after を surface する (判定はせず improvement-triage に委ねる)。2026-09-26 に停止中のため
-      # 外し (ADSENSE-WEEKLY-STEP-01)、2026-10-11 の手動枠での再開に合わせて戻した (ADSENSE-RESTART-01)。
+      # 外し (ADSENSE-WEEKLY-STEP-01)、2026-10-11 の手動枠での再開に合わせて戻した。
       # 結果は data/adsense/impact-LATEST.md に書かれ、下の git add data/adsense で commit される。
       - name: 📐 Surface AdSense 施策 impact (before/after)
         continue-on-error: true

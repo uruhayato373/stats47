@@ -100,7 +100,8 @@ export function rankingChartFromArticleData(
   // Without a year the subtitle is the only condition the data states, and it takes the year's place.
   const yearLabel = subtitleYear ?? (/^\d{4}$/.test(text(data.year)) ? `${text(data.year)}年` : TITLE_YEAR.exec(written)?.[1] ?? text(data.subtitle));
   if (!title) return { skip: '図の名前がデータに無い' };
-  const subtitle = text(opts.metric?.subtitle);
+  // Image text takes no arrow (lintSvgContent): a period written 「2020年→2025年」 reads 「2020年から2025年」.
+  const subtitle = text(opts.metric?.subtitle).replace(/→/g, 'から');
   // A subtitle that already names the capital cities is enough; otherwise the scope is added in one word.
   const scope = isCapitalCityScope(opts.metric) && !subtitle.includes(CAPITAL_CITY_SCOPE) ? CAPITAL_CITY_SCOPE : '';
   return {

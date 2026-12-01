@@ -52,6 +52,7 @@ export function AdSenseAd({
   rootMargin,
   slotBox,
   layoutKey,
+  responsiveFormat,
 }: AdSlotProps & { slotBox: NonNullable<AdSlotProps["slotBox"]> }) {
   const adRef = useRef<HTMLDivElement>(null);
   const [isVisible, setIsVisible] = useState(!lazyLoad);
@@ -204,7 +205,7 @@ export function AdSenseAd({
             data-ad-client={clientId}
             data-ad-slot={slotId}
           />
-        ) : fixedWidth !== undefined && slotBox ? (
+        ) : fixedWidth !== undefined && slotBox && !responsiveFormat ? (
           // 固定の大きさの表示広告 (2026-10-31 オーナー決定: AdSense は全て 300×250)。data-ad-format を付けない
           // Google の固定サイズの広告コード。幅に合わせて伸びる広告は、積まれた右レールで 928×280、
           // 本文で 1200×280 まで広がっていた (同日の本番の実測)
@@ -224,10 +225,10 @@ export function AdSenseAd({
             }}
             data-ad-client={clientId}
             data-ad-slot={slotId}
-            data-ad-format={getResponsiveAdFormat(format)}
-            // 幅の上限を持つ台帳の箱 (adsense-body-responsive) では、スマホで親の幅を超えて画面いっぱいに広げない
+            data-ad-format={responsiveFormat ?? getResponsiveAdFormat(format)}
+            // 幅の上限を持つ台帳の箱 (adsense-body-responsive) と右レールでは、スマホで親の幅を超えて画面いっぱいに広げない
             // (Google: 書き換えたレスポンシブのコードはこの行を外す。support.google.com/adsense/answer/9183363・2026-11-12 確認)
-            data-full-width-responsive={slotBox?.maxWidth ? "false" : "true"}
+            data-full-width-responsive={slotBox?.maxWidth || responsiveFormat ? "false" : "true"}
           />
         )
       ) : (

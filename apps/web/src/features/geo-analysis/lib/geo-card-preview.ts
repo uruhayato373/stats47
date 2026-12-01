@@ -15,7 +15,8 @@ export function buildGeoCardPreview(
   if (
     detail.slug === 'population-snow-designation' ||
     detail.slug === 'population-landslide-exposure' ||
-    detail.slug === 'population-low-elevation'
+    detail.slug === 'population-low-elevation' ||
+    detail.slug === 'population-district-change'
   ) {
     throw new Error('This preview requires bounds-based population meshes');
   }

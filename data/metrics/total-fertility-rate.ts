@@ -4,7 +4,9 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const totalFertilityRate: MetricConfig = {
   "key": "total-fertility-rate",
   "title": "合計特殊出生率",
-  "unit": "人/女性",
+  // e-Stat の単位は「‐」。単位を出さない (2026-11-30 オーナー判断)
+  "unit": "",
+  "unitless": true,
   "category": "population",
   "source": {
     "kind": "estat",

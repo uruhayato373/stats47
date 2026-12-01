@@ -334,7 +334,7 @@ git checkout -- AGENTS.md .claude/design-system/SSOT.md
 | memory | `node .claude/scripts/lib/setup-memory-symlink.mjs` (junction) | 同左 (symlink) |
 | hooks | `git config core.hooksPath .husky` | 同左 |
 | 一時領域 | `C:\tmp` (`STATS47_WORKTREE_ROOT`) | `~/tmp` (`/tmp` は 3 日で掃除される) |
-| 定期掃除 | `scripts/scheduled/local-resources.ps1 -Action Install` | `bash scripts/scheduled/local-resources.sh install` |
+| 定期掃除 | `scripts/scheduled/local-resources.ps1 -Action Install` | `bash scripts/scheduled/daily-task.sh install` (日次タスクの 09:00 の枠が掃除を回す) |
 | 認証 | `gh auth login; codex login` (設定ファイルに token を書かない) | 同左 |
 | Codex mirror | `node .claude/scripts/lib/sync-codex-mirror.cjs --check` | 同左 |
 
@@ -476,7 +476,9 @@ hardlinkの重複は除かない。回収量はドライブ空き容量の前後
 - editorの監視・検索から `.local`、`.turbo`、生成動画、追加worktreeを除外する。
 
 Windowsの登録入口は `scripts/scheduled/local-resources.ps1 -Action Install`、Macは
-`bash scripts/scheduled/local-resources.sh install` (launchd `com.stats47.local-resources`)。どちらも毎日09:00と
+`bash scripts/scheduled/daily-task.sh install` (launchd `com.stats47.daily-task`。2026-11-30 に単独の登録
+`com.stats47.local-resources` をやめ、日次タスクの09:00の枠が `local-resources.sh run` を呼ぶ形にした。
+`local-resources.sh install` は同じ入口を呼ぶ)。どちらも毎日09:00と
 ログオン時に日次計測、日次の限定掃除、30日ごとの容量監査を実行し、同時に `git maintenance start` で
 git自身のcommit-graph・prefetch・incremental repackを登録する (2026-09-14にpackが25個・loose 6,286個まで
 溜まっていた再発防止。履歴は書き換えない)。同日重複・同時実行を避け、上限15分で終了する。

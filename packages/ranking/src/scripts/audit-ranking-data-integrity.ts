@@ -84,6 +84,8 @@ import surveysMaster from "../../../../data/surveys/master/surveys.json";
 
 import { expectedCalculatedYears } from "./lib/calculated-stats-core";
 import { findMissingCategoryMembers } from "./lib/category-membership";
+import { GONE_RANKING_KEYS } from "../config/gone-ranking-keys";
+import { REDIRECTED_RANKING_KEYS } from "../config/redirected-ranking-keys";
 import { checkFixtureGates, type FixtureViolation } from "./lib/normalized-fixtures";
 import {
   checkFreshness,
@@ -871,7 +873,12 @@ async function main() {
     categoryChecks[catKey] = { count, ok: absOk, driftOk, ...(prevCount !== undefined ? { previous: prevCount } : {}) };
   });
 
-  const categoryMissing = findMissingCategoryMembers(r2Active, categoryActualKeys);
+  // 生成側 (listRankingItemsWithTagsFromR2) は退役・転送済みのキーを一覧に載せない。同じ除外にしないと、
+  // 親ページへ統合した見方違いのページ (2026-11-25 の 118 件) が所属漏れに数えられる
+  const categoryMissing = findMissingCategoryMembers(
+    r2Active.filter((i) => !GONE_RANKING_KEYS.has(i.rankingKey) && !REDIRECTED_RANKING_KEYS.has(i.rankingKey)),
+    categoryActualKeys,
+  );
 
   const countChecksOk =
     categoryMissing.length === 0 &&

@@ -2,10 +2,8 @@
 /** Cover-only updates from approved, immutable remote ledger revisions. */
 import fs from 'node:fs';
 import path from 'node:path';
-import os from 'node:os';
 import { fileURLToPath } from 'node:url';
-import { execFile, execFileSync } from 'node:child_process';
-import { promisify } from 'node:util';
+import { execFileSync } from 'node:child_process';
 import sharp from 'sharp';
 import { readCoverLedger, updateCoverLedger, recordCoverObservation, adoptedCoverRevision, approvedCoverRevision, renameCoverFile } from '../../../packages/ops/src/note/cover-assets.mjs';
 import { readStoredCover, readStoredCoverInput, createCoverStore, fetchNoteDetail, fetchCoverSource } from '../../../packages/ops/src/note/cover-storage.mjs';
@@ -22,6 +20,7 @@ import {
   coverOperationVersion,
   findCoverOperation,
   assertPublicCoverPixels,
+  assertNoLocalizedChange,
 } from '../../../packages/ops/src/note/lib/cover-update.mjs';
 import { datasetDir } from "../../../config/datasets.mjs";
 
@@ -138,47 +137,20 @@ const writeJournal = async () => {
   );
   await renameCoverFile(journalPath + '.tmp', journalPath);
 };
-const run = promisify(execFile),
-  cli =
-    process.env.BROWSER_USE_BIN ||
-    path.join(os.homedir(), '.browser-use-env/bin/browser-use');
-const session = `note-covers-${process.pid}-${Date.now()}`;
 const pause = (ms) => new Promise((r) => setTimeout(r, ms));
-const usePlaywright = process.platform === 'win32' || unattended() || process.env.NOTE_COVER_BROWSER === 'playwright';
+// ブラウザは note の専用プロファイル (note-session.mjs の launchContext) だけ。計測基盤から呼ばれたときは一時セッションを使う。
+// どちらも assertAccount を通す。browser-use とオーナーの Chrome は使わない。
 let playwrightContext, playwrightPage;
 async function browser(command, ...args) {
-  if (usePlaywright) {
-    playwrightContext ??= unattended() ? await measurementContext('note') : await launchContext();
-    playwrightPage ??= await playwrightContext.newPage();
-    if (command === 'open') {
-      await playwrightPage.goto(args[0], { waitUntil: 'domcontentloaded', timeout: 45000 });
-      await assertAccount(playwrightContext);
-      return {};
-    }
-    if (command === 'eval') return { result: await playwrightPage.evaluate(args[0]) };
-    throw Error('unsupported browser command');
+  playwrightContext ??= unattended() ? await measurementContext('note') : await launchContext();
+  playwrightPage ??= await playwrightContext.newPage();
+  if (command === 'open') {
+    await playwrightPage.goto(args[0], { waitUntil: 'domcontentloaded', timeout: 45000 });
+    await assertAccount(playwrightContext);
+    return {};
   }
-  const { stdout } = await run(
-    cli,
-    [
-      '--session',
-      session,
-      '--json',
-      ...(command === 'open' ? ['--headed', '--profile', 'Profile 5'] : []),
-      command,
-      ...args,
-    ],
-    { timeout: 45000, maxBuffer: 4e6 }
-  );
-  const reply = JSON.parse(stdout);
-  if (!reply.success)
-    throw Error(
-      'browser ' +
-        command +
-        ' failed: ' +
-        JSON.stringify(reply.error ?? reply.data).slice(0, 500)
-    );
-  return reply.data;
+  if (command === 'eval') return { result: await playwrightPage.evaluate(args[0]) };
+  throw Error('unsupported browser command');
 }
 async function evaluate(code) {
   const data = await browser('eval', code);
@@ -209,6 +181,8 @@ async function verifyImage(a, url, ui = false) {
     .raw()
     .toBuffer();
   const { meanPixelError, largeDeltaFraction } = assertPublicCoverPixels(actual, expected);
+  // Same automatic gate as `archive`: a sibling article of the same template differs only locally.
+  assertNoLocalizedChange(actual, expected, 1280, 670);
   return {
     width: m.width,
     height: m.height,
@@ -217,63 +191,9 @@ async function verifyImage(a, url, ui = false) {
     largeDeltaFraction,
   };
 }
-function processes() {
-  return execFileSync('ps', ['-axo', 'pid=,ppid=,command='], {
-    encoding: 'utf8',
-  })
-    .split('\n')
-    .map((x) => x.match(/^\s*(\d+)\s+(\d+)\s+(.+)$/))
-    .filter(Boolean)
-    .map((m) => ({ pid: +m[1], ppid: +m[2], command: m[3] }));
-}
 async function cleanup() {
-  if (usePlaywright) {
-    await playwrightContext?.close();
-    if (playwrightContext && !unattended()) pruneProfileCaches();
-    return;
-  }
-  const before = processes(),
-    daemon = before.find(
-      (p) =>
-        p.command.includes('browser_use.skill_cli.daemon') &&
-        p.command.split(/\s+/).includes(session)
-    );
-  const owned = new Set(daemon ? [daemon.pid] : []);
-  for (let again = true; again;) {
-    again = false;
-    for (const p of before)
-      if (owned.has(p.ppid) && !owned.has(p.pid)) {
-        owned.add(p.pid);
-        again = true;
-      }
-  }
-  const profiles = before
-    .filter((p) => owned.has(p.pid))
-    .map(
-      (p) =>
-        p.command.match(
-          /--user-data-dir=([^ ]*browser-use-user-data-dir-[^ ]*)/
-        )?.[1]
-    )
-    .filter(Boolean);
-  try {
-    await run(cli, ['--session', session, '--json', 'close'], {
-      timeout: 15000,
-    });
-  } catch {}
-  for (const p of processes()
-    .filter(
-      (p) =>
-        owned.has(p.pid) &&
-        before.some((b) => b.pid === p.pid && b.command === p.command)
-    )
-    .reverse()) {
-    try {
-      process.kill(p.pid, 'SIGKILL');
-    } catch {}
-  }
-  for (const dir of new Set(profiles))
-    fs.rmSync(dir, { recursive: true, force: true });
+  await playwrightContext?.close();
+  if (playwrightContext && !unattended()) pruneProfileCaches();
 }
 let active;
 try {

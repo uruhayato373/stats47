@@ -35,6 +35,22 @@ export function mesh1000BoundsFromCode(
   return [west, south, west + 1 / 80, south + 1 / 120];
 }
 
+/**
+ * 9桁の2分の1地域メッシュコードから約500mメッシュ境界を復元する。
+ * 末尾は親の3次メッシュを2等分した位置 (1=南西 2=南東 3=北西 4=北東)。
+ */
+export function mesh500BoundsFromCode(
+  meshCode: string,
+): readonly [west: number, south: number, east: number, north: number] | null {
+  if (!/^\d{8}[1-4]$/.test(meshCode)) return null;
+  const parent = mesh1000BoundsFromCode(meshCode.slice(0, 8));
+  if (!parent) return null;
+  const quadrant = Number(meshCode[8]);
+  const west = parent[0] + (quadrant % 2 === 0 ? 1 / 160 : 0);
+  const south = parent[1] + (quadrant >= 3 ? 1 / 240 : 0);
+  return [west, south, west + 1 / 160, south + 1 / 240];
+}
+
 export interface RankedAreaRow {
   readonly areaCode: string;
   readonly areaName: string;

@@ -4838,6 +4838,14 @@
         },
         "verifiedAt": "2026-11-14T06:57:41.216Z"
       },
+      "publishedLinkRepairs": [
+        {
+          "mode": "replace-card",
+          "fromUrl": "https://stats47.jp/ranking/volunteer-activity-annual-participation-rate-15plus",
+          "toUrl": "https://stats47.jp/ranking/volunteer-activity-annual-participation-rate-10plus",
+          "linkText": "ボランティア活動の年間行動者率（10歳以上）の都道府県ランキング"
+        }
+      ],
       "stats47Targets": [
         "/ranking/volunteer-activity-annual-participation-rate-10plus"
       ]

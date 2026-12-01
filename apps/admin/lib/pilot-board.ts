@@ -29,6 +29,8 @@ export interface PilotSpec {
   card: string;
   schedule: PilotSchedule;
   metrics: PilotMetricSpec[];
+  /** 合格 (続ける) と撤退 (やめる) の基準。決めるのはオーナーで、台帳に無い pilot は「基準なし」と出す */
+  criteria?: { pass?: string; stop?: string };
 }
 
 /** GA4 週次スナップショット 1 週分。nav-click-surfaces.csv は periodEnd で締めた直近 28 日の累計 */
@@ -102,6 +104,9 @@ export interface PilotRow {
   state: PilotState;
   stateNote: string;
   metrics: PilotMetricResult[];
+  criteria: { pass: string | null; stop: string | null };
+  /** 判定日が決まっている、または開始日から数える決め方がある */
+  hasJudgeRule: boolean;
 }
 
 /** この日数より古い記録は「記録が古い」とする (週次の記録 2 回分) */
@@ -277,6 +282,8 @@ export function buildPilotBoard(specs: PilotSpec[], inp: PilotInputs): PilotRow[
     }
 
     const judgeOverdue = dates.start !== null && daysLeft !== null && daysLeft <= 0;
-    return { id: spec.id, title: spec.title, route: spec.route, card: spec.card, ...dates, daysLeft, judgeOverdue, state, stateNote, metrics };
+    const criteria = { pass: spec.criteria?.pass ?? null, stop: spec.criteria?.stop ?? null };
+    const hasJudgeRule = schedule.kind === "window" || dates.judgeDate !== null;
+    return { id: spec.id, title: spec.title, route: spec.route, card: spec.card, ...dates, daysLeft, judgeOverdue, state, stateNote, metrics, criteria, hasJudgeRule };
   });
 }

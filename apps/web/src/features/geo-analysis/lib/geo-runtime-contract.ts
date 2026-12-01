@@ -5,6 +5,7 @@ import {
   parseGeoSnowManifest,
   parseGeoLandslideManifest,
   parseGeoLowElevationManifest,
+  parseGeoDistrictChangeManifest,
   type GeoAnalysisArtifactEvidence,
   type GeoAnalysisEvidenceManifest,
 } from '@stats47/gis';
@@ -111,6 +112,7 @@ export function validateGeoManifest(
   if (slug === 'population-snow-designation') return parseGeoSnowManifest(value);
   if (slug === 'population-landslide-exposure') return parseGeoLandslideManifest(value);
   if (slug === 'population-low-elevation') return parseGeoLowElevationManifest(value);
+  if (slug === 'population-district-change') return parseGeoDistrictChangeManifest(value);
   if (
     !isRecord(value) ||
     value.schemaVersion !== 1 ||

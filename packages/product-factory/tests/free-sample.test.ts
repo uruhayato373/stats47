@@ -41,7 +41,8 @@ describe("free sample is real, pinned, and not an editable Office promise", () =
     const draft = readFileSync(join(root, report.items[0].outDir, "draft.md"), "utf8");
     expect(draft).toContain("PowerPointは非同梱");
     expect(draft).not.toContain("<!-- paid:start -->");
-  });
+    // 完全フォントを埋め込む PDF の生成は単独で約 1 秒だが、全パッケージを並べて走らせると既定の 5 秒を超えうる
+  }, 60_000);
   it("rejects unsafe product edition paths before creating output", () => {
     for (const v of ["../v1", "..", "/tmp/x", "v1/x", ""]) expect(() => reserveProductVersion("/tmp", "P-13", v)).toThrow("unsafe");
   });

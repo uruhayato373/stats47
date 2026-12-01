@@ -187,6 +187,12 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "サバ類漁獲量が最も多い県は？"
       },
       {
+        "rankingKey": "food-self-sufficiency-rate-calorie",
+        "title": "食料自給率（カロリーベース）",
+        "readerLabel": "食料自給率（カロリーベース）",
+        "hook": "食料自給率（カロリーベース）が最も高い県は？"
+      },
+      {
         "rankingKey": "fishery-species-catch-bonito",
         "title": "カツオ漁獲量",
         "readerLabel": "カツオ漁獲量",
@@ -209,12 +215,6 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "title": "ズワイガニ漁獲量",
         "readerLabel": "ズワイガニ漁獲量",
         "hook": "ズワイガニ漁獲量が最も多い県は？"
-      },
-      {
-        "rankingKey": "fishery-species-catch-tuna",
-        "title": "マグロ類漁獲量",
-        "readerLabel": "マグロ類漁獲量",
-        "hook": "マグロ類漁獲量が最も多い県は？"
       }
     ]
   },
@@ -887,11 +887,11 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "active-job-opening-ratio",
   "disabled-employment-rate",
   "fishery-species-catch-mackerel",
+  "food-self-sufficiency-rate-calorie",
   "fishery-species-catch-bonito",
   "fishery-species-catch-pacific-saury",
   "fishery-species-catch-sardine",
   "fishery-species-catch-snow-crab",
-  "fishery-species-catch-tuna",
   "manufacturing-shipment-amount",
   "manufacturing-employees",
   "manufacturing-industry-added-value",
@@ -1014,7 +1014,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "financial-debt-balance": 0.3875,
   "floor-area-per-dwelling-owner": 0.785,
   "food-expenditure-ratio-multi-person-households": 0.6625,
-  "food-self-sufficiency-rate-calorie": 0.7488,
+  "food-self-sufficiency-rate-calorie": 0.9129,
   "forest-area-ratio": 0.4049,
   "fresh-udon-soba-consumption-expenditure": 0.775,
   "future-population-change-rate-2050": 0.575,

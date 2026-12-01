@@ -2,3 +2,5 @@
 # 2026-08-28 までの追跡済み ga4-affiliate-*.json は履歴として残す (ignore は新規分にだけ効く)。
 live/
 ga4-affiliate-????-??-??.json
+# 配置マップは週次 workflow の artifact が持つ (2026-11-30 オーナー判断)。読むときは node .claude/scripts/ads/fetch-placement-map.mjs
+placement-map-latest.json

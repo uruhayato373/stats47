@@ -64,6 +64,18 @@ export const GEO_ANALYSES: readonly GeoAnalysis[] = (
   Object.keys(RECORDS) as GeoAnalysisSlug[]
 ).map(buildGeoAnalysis);
 
+/**
+ * 公開中の分析 (台帳の status が ready)。一覧・関連リンク・sitemap はこの集合だけを出す。
+ * 生成物の R2 反映と本番確認が済むまでの分析 (in-progress など) は、URL を直接開いたときだけ表示し、検索には載せない。
+ */
+export const GEO_PUBLISHED_ANALYSES: readonly GeoAnalysis[] = GEO_ANALYSES.filter(
+  (analysis) => analysis.status === 'ready'
+);
+
+export function isGeoAnalysisPublished(slug: string): boolean {
+  return GEO_PUBLISHED_ANALYSES.some((analysis) => analysis.slug === slug);
+}
+
 /** 台帳の slug から分析を引く。M1 の公開キャンペーン (m1.ts) が自分の範囲の分析を選ぶのに使う。 */
 export function getGeoAnalysis(slug: GeoAnalysisSlug): GeoAnalysis {
   const analysis = GEO_ANALYSES.find((item) => item.slug === slug);

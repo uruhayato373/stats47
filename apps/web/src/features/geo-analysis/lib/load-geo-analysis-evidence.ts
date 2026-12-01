@@ -10,6 +10,8 @@ import {
   assertGeoLowElevationConservation,
   lowElevationCensusPopulation,
   parseGeoLowElevationPrefDetail,
+  assertGeoDistrictChangeConservation,
+  parseGeoDistrictChangePrefDetail,
   buildFloodPrefDetail,
   buildLandPricePrefDetail,
   geoAnalysisManifestKey,
@@ -55,6 +57,7 @@ export function parseGeoAnalysisPrefDetail(
   if (expectedSlug === 'population-snow-designation') return parseGeoSnowPrefDetail(value, expectedAreaCode);
   if (expectedSlug === 'population-landslide-exposure') return parseGeoLandslidePrefDetail(value, expectedAreaCode);
   if (expectedSlug === 'population-low-elevation') return parseGeoLowElevationPrefDetail(value, expectedAreaCode);
+  if (expectedSlug === 'population-district-change') return parseGeoDistrictChangePrefDetail(value, expectedAreaCode);
   if (expectedSlug === 'population-public-facility-access')
     return parseGeoPublicFacilityPrefDetail(value, expectedAreaCode);
   if (expectedSlug === 'population-station-access') {
@@ -167,7 +170,7 @@ export function parseGeoAnalysisPrefDetail(
     return null;
   const detail = value as unknown as Exclude<
     GeoAnalysisPrefDetail,
-    { slug: 'population-station-access' | 'population-public-facility-access' | 'population-snow-designation' | 'population-landslide-exposure' | 'population-low-elevation' }
+    { slug: 'population-station-access' | 'population-public-facility-access' | 'population-snow-designation' | 'population-landslide-exposure' | 'population-low-elevation' | 'population-district-change' }
   >;
   const summary = value.summary;
   const input = {
@@ -287,6 +290,24 @@ export async function loadGeoAnalysisPrefBundle(
       const row = aggregate.rows.find((row) => isRecord(row) && row.areaCode === areaCode);
       if (!row) return null;
       assertGeoLowElevationConservation(detail, row as GeoAnalysisSnapshotRow);
+    }
+    if (detail.slug === 'population-district-change') {
+      // 県詳細の集計が、集計行(item.json)の数値に対応するか。
+      const aggregate = await fetchFromR2AsJson<unknown>(manifest.aggregate.key);
+      if (
+        !isRecord(aggregate) ||
+        aggregate.slug !== slug ||
+        aggregate.generatedAt !== detail.generatedAt ||
+        !Array.isArray(aggregate.rows) ||
+        !(await matchesGeoArtifact(aggregate, manifest.aggregate, true))
+      )
+        return null;
+      assertGeoDistrictChangeConservation(
+        detail,
+        aggregate.rows.find((row) => isRecord(row) && row.areaCode === areaCode) as
+          | GeoAnalysisSnapshotRow
+          | undefined
+      );
     }
     if (detail.slug === 'population-public-facility-access') {
       const sourceArtifact = manifest.stages

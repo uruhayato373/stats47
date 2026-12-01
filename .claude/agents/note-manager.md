@@ -114,7 +114,7 @@ npm run admin  # http://127.0.0.1:4747/content/note
 
 ## 一括公開時の注意
 
-- **ディスク/daemon ハザード**: browser-use は記事ごとに `$TMPDIR/browser-use-user-data-dir-*`（各数百MB）を作る。**5〜10 記事ごとに `rm -rf "${TMPDIR}"browser-use-user-data-dir-*` で掃除**し、daemon ハング時は再起動 + アカウント照合ゲート（settings/account で `stats47`）を通す。
+- **ブラウザは 1 つ**: 別の端末で `node .claude/scripts/note/launch-note-cdp.mjs` を起動し、出てきた `NOTE_BU_CDP` を付けて実行する（note の専用プロファイル。オーナーの Chrome は使わない）。未ログインで止まったら `node packages/ops/src/measurement/refresh-session.mjs note` で入り直す（スクリプトからパスワードは入れない）。**5〜10 記事ごとに区切り**、daemon ハング時は自分の daemon だけを止めて（`.claude/rules/browser-use-cleanup.md`「note は CDP 接続」）アカウント照合ゲート（settings/account で `stats47`）を通す。
 - **アカウント誤爆防止**: 投稿前に必ず `note.com/settings/account` が `stats47` であることを確認（過去に誤アカウント公開事故あり）。
 - 各記事について Step 1-2 を順次実行。state はこまめに commit して進捗を保全。
 
@@ -136,7 +136,7 @@ npm run admin  # http://127.0.0.1:4747/content/note
 - `.claude/scripts/note/note-article.mjs`（`npm run note:article`）— 作業コピーと R2 正本の取り出し・保存・照合
 - `data/note/note-published-urls.json` — 台帳から生成する公開済みURL派生index
 - `http://127.0.0.1:4747/content/note` — note運用の読み取り専用ミラー
-- `.claude/rules/browser-use-cleanup.md` — 終了時の daemon 停止 + タブクローズ
+- `.claude/rules/browser-use-cleanup.md` — 終了時の daemon 停止（note は CDP 接続なので自分の daemon だけ）
 - auto memory `feedback_note_publish_automation.md` — paste 方式の確定知見
 
 ## OGP・画像生成の役割分担

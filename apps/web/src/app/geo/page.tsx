@@ -1,5 +1,5 @@
 
-import { GEO_ANALYSES } from '@stats47/data-configs/business-plan';
+import { GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/business-plan';
 import { ArrowRight, MapPin } from 'lucide-react';
 
 import { ExternalAnchor } from "@/components/atoms/ExternalAnchor";
@@ -89,7 +89,7 @@ export default function GeoPage() {
       <PanelGrid as="section" aria-labelledby="geo-analyses-heading">
         <SectionHeader
           title={<span id="geo-analyses-heading">調べたい問いから選ぶ</span>}
-          description={`${GEO_ANALYSES.length}つの分析・対象範囲は各分析で確認`}
+          description={`${GEO_PUBLISHED_ANALYSES.length}つの分析・対象範囲は各分析で確認`}
         />
         {/* 注記は地図付きのカードの直下に置き、地図の無い分析の節 (GeoAnalysisCards 内の小見出し) より前に出す */}
         <GeoAnalysisCards

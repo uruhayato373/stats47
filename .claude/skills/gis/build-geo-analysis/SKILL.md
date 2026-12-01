@@ -24,6 +24,7 @@ Geo分析を最終順位だけにせず、入力、途中地図、空間演算�
 |---|---|---|---|
 | `population-station-access` | 1km将来人口 + S12駅形状 | 駅代表点とメッシュ中心点の800m距離判定 | 駅別乗降客数 |
 | `population-public-facility-access` | 1km将来人口 + P05-22全県施設 | 行政・集会施設を別々に全国最近傍探索し5距離帯へ分類 | なし |
+| `population-district-change` | 500m将来人口 + 1km将来人口 | 500m区画を2020→2050年の変化で5区分し市町村コードで集計、親の1kmメッシュへ足し上げて照合 | なし |
 
 ## 手順
 
@@ -36,6 +37,7 @@ Geo分析を最終順位だけにせず、入力、途中地図、空間演算�
    npm run geo:build-station-access
    ```
 
+   市区町村の中の人口の残り方は`npm run geo:build-district-change`（監査は`npm run geo:audit-district-change`）。
    公共施設は`npm run geo:build-public-facility-access`。原典取得が必要な初回は`-- --download`を付ける。固定版・SHAを確認できない原典では配信ファイルを書かない。
 
 5. 生成コマンド内でSHA、bytes、47県coverage、重複ID、stage件数、保存則まで監査する。既存artifactだけを再監査する場合は次を使う。

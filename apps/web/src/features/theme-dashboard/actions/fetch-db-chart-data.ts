@@ -232,7 +232,7 @@ async function fetchR2LineData(
           ? `${line.name}（${rawDataList[index]?.[0]?.areaName === '全国平均' ? '都道府県平均' : '全国'}）`
           : line.name,
       yAxis:
-        units[1] && normalizeUnitForAxis(unitOf[index]) === units[1]
+        units.length > 1 && normalizeUnitForAxis(unitOf[index]) === units[1]
           ? 'right'
           : 'left',
     }));
@@ -260,8 +260,9 @@ async function readR2Series(
     : payload.rows;
   const series = aggregateMetricTimeseries(rows, areaCode);
   if (series.points.length === 0) return null;
-  const unit = rows.find((row) => row.unit)?.unit;
-  if (!unit) return null;
+  // 空文字は単位を持たない指標 (unitless)。欠けているときだけ null
+  const unit = (rows.find((row) => row.unit) ?? rows.find((row) => row.unit === ''))?.unit;
+  if (unit === undefined) return null;
   return series.points.map((point): StatsSchema => ({
     areaCode,
     areaName:

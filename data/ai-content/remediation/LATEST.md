@@ -1,18 +1,18 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-11-30T03:27:38.893Z
+- 生成: 2026-12-01T10:54:23.882Z
 - GSC snapshot: 2026-W47 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 727 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 2624 件)
 
-- ✅ done: 1369 件 (52.2% / impressions 計 139311)
-- ⏳ needs-regen: 1255 件 (impressions 計 88393)
-  - 内訳: stale-year 800 / missing 454 / incomplete 1
+- ✅ done: 1375 件 (52.4% / impressions 計 141829)
+- ⏳ needs-regen: 1249 件 (impressions 計 85875)
+  - 内訳: stale-year 795 / missing 454
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
-## 🚧 quarantine — critic 常習不合格で自動生成を停止中 (11 件)
+## 🚧 quarantine — critic 常習不合格で自動生成を停止中 (10 件)
 
 `--next` から除外している。生成しても critic を通らないため。手動 agent での再是正か、
 プロンプト/データ側の是正が要る (直って PASS すれば自動で解除)。
@@ -24,7 +24,6 @@
 | manufacturing-shipment-amount | 3 | gemini-daily | 2026-11-11 |
 | inbound-visitors-by-destination | 3 | gemini-daily | 2026-11-12 |
 | raw-milk-production | 3 | gemini-daily | 2026-11-14 |
-| convenience-store-count-commercial | 3 | gemini-daily | 2026-11-15 |
 | rice-consumption-quantity | 3 | gemini-daily | 2026-11-15 |
 | total-population | 3 | gemini-daily | 2026-11-16 |
 | manufacturing-establishments | 3 | gemini-daily | 2026-11-18 |
@@ -34,27 +33,27 @@
 ## 進捗 (progress-history.csv より)
 
 - 消化ペース: **9.5 件/日** (2026-07-30 からの平均)
-- 残り 1255 件 → **完了見込み 約 132 日**
+- 残り 1249 件 → **完了見込み 約 132 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Sun, 29 Nov 2026 03:06:45 GMT | foreign-worker-count | 672 |
-| Sun, 29 Nov 2026 03:06:45 GMT | beef-consumption-quantity | 649 |
-| Sat, 28 Nov 2026 03:59:07 GMT | cup-noodles-consumption-expenditure | 867 |
-| Sat, 28 Nov 2026 03:59:06 GMT | young-population-ratio | 801 |
-| Sat, 28 Nov 2026 03:59:06 GMT | table-salt-consumption-quantity | 698 |
-| Fri, 27 Nov 2026 04:18:27 GMT | fishery-species-catch-sardine | 536 |
-| Fri, 27 Nov 2026 04:18:26 GMT | general-hospital-count | 749 |
-| Fri, 27 Nov 2026 04:18:26 GMT | pork-consumption-quantity | 691 |
-| Wed, 25 Nov 2026 04:58:39 GMT | pig-count | 843 |
-| Wed, 25 Nov 2026 04:58:38 GMT | designated-difficult-disease | 678 |
-| Tue, 24 Nov 2026 06:04:13 GMT | soba-udon-dining-consumption-expenditure | 990 |
-| Tue, 24 Nov 2026 06:04:13 GMT | fishery-species-catch-bonito | 783 |
-| Mon, 23 Nov 2026 02:48:49 GMT | bread-consumption-quantity | 1615 |
-| Mon, 23 Nov 2026 02:48:49 GMT | annual-sales-amount | 1497 |
-| Mon, 23 Nov 2026 02:48:49 GMT | specific-health-checkup-participation-rate | 1102 |
+| Mon, 30 Nov 2026 22:13:16 GMT | fiscal-strength-index-prefecture | 31 |
+| Mon, 30 Nov 2026 10:53:00 GMT | treatment-rate-mental-disorder-inpatient | 229 |
+| Mon, 30 Nov 2026 10:53:00 GMT | treatment-rate-schizophrenia-inpatient | 200 |
+| Mon, 30 Nov 2026 10:52:59 GMT | vacant-housing-rate | 163 |
+| Mon, 30 Nov 2026 10:52:59 GMT | wooden-housing-ratio | 108 |
+| Mon, 30 Nov 2026 10:52:59 GMT | treatment-rate-asthma-outpatient | 104 |
+| Mon, 30 Nov 2026 10:52:59 GMT | convenience-store-sales | 18 |
+| Mon, 30 Nov 2026 10:52:58 GMT | convenience-store-count-commercial | 716 |
+| Mon, 30 Nov 2026 10:52:58 GMT | non-regular-employment-rate | 122 |
+| Mon, 30 Nov 2026 10:52:58 GMT | freelance-count | 21 |
+| Mon, 30 Nov 2026 10:40:07 GMT | dairy-cattle-count | 387 |
+| Mon, 30 Nov 2026 10:40:07 GMT | municipal-general-administration-staff | 230 |
+| Mon, 30 Nov 2026 10:40:07 GMT | gini-coefficient-disposable-income | 158 |
+| Mon, 30 Nov 2026 10:40:07 GMT | telework-rate | 93 |
+| Mon, 30 Nov 2026 09:29:19 GMT | young-population-ratio | 801 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
@@ -69,10 +68,7 @@
 | 1432 | icecream-consumption-expenditure | stale-year | 🟠手動是正候補 | - |
 | 1349 | rice-consumption-quantity | stale-year | 🟠手動是正候補 | - |
 | 953 | food-manufacturing-establishments | missing | 🟠手動是正候補 | - |
-| 716 | convenience-store-count-commercial | stale-year | 🟠手動是正候補 | - |
 | 689 | gasoline-consumption-quantity | stale-year | 🟠手動是正候補 | - |
-| 631 | consumer-price-difference-index-housing | stale-year | 🟠手動是正候補 | - |
-| 608 | sugar-consumption-quantity | stale-year | 🟠手動是正候補 | - |
 | 598 | miso-consumption-quantity | stale-year | 🟠手動是正候補 | - |
 | 592 | tuna-consumption-quantity | stale-year | 🟠手動是正候補 | - |
 | 583 | forestry-mushroom-output-value | missing | 🟠手動是正候補 | - |
@@ -80,6 +76,9 @@
 | 572 | tissue-paper-consumption-expenditure | stale-year | 🟠手動是正候補 | - |
 | 562 | fresh-seafood-consumption-quantity | missing | 🟠手動是正候補 | - |
 | 534 | dining-out-consumption-expenditure | stale-year | 🟠手動是正候補 | - |
+| 533 | psychiatric-bed-count | stale-year | 🟠手動是正候補 | - |
+| 523 | food-manufacturing-shipment-amount | missing | 🟠手動是正候補 | - |
+| 520 | cup-noodles-consumption-quantity | stale-year | 🟠手動是正候補 | - |
 
 > 日次は **Gemini API** が author 生成 → 決定的監査 → 別リクエストの Gemini critic を通し、
 > 既定 3件を outbox 経由で R2 へ公開する。個別の独自考察改善はローカルの headless author+critic、

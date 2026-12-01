@@ -40,6 +40,7 @@ import {
 import {
   EXPECTED_PUBLIC_ACQUISITION_COUNT,
   PUBLIC_KSJ_EXPECTED_ARCHIVE_COUNTS,
+  PUBLIC_KSJ_ACQUISITION_IDS,
   UNREGISTERED_KSJ_OFFICIAL_POLICY,
 } from '../official-policy';
 import {
@@ -94,9 +95,7 @@ function targetIds(args: string[]): string[] {
   const index = args.indexOf('--data-id');
   const selected = index >= 0
     ? (args[index + 1] ?? '').split(',').map((value) => value.trim()).filter(Boolean)
-    : [...UNREGISTERED_KSJ_OFFICIAL_POLICY]
-        .filter(([, policy]) => policy.decision === 'acquire')
-        .map(([dataId]) => dataId);
+    : [...PUBLIC_KSJ_ACQUISITION_IDS];
   const unique = [...new Set(selected)].sort();
   for (const dataId of unique) {
     if (UNREGISTERED_KSJ_OFFICIAL_POLICY.get(dataId)?.decision !== 'acquire') {

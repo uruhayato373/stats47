@@ -1,111 +1,111 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-28",
+  "date": "2026-12-01",
   "period": {
-    "periodStart": "2026-11-19",
-    "periodEnd": "2026-11-25",
+    "periodStart": "2026-11-22",
+    "periodEnd": "2026-11-28",
     "windowDays": 7
   },
-  "inputHash": "fb9a2636491c4238b6fc148599993ee699b6467c0faaa9d241c90863ab2355c4",
+  "inputHash": "ebade04756b83eccc2a134c85e2867bcce0f5229e605abedae192ac10474651a",
   "movements": [
     {
-      "keyword": "実質可処分所得",
-      "targetPath": "/ranking/real-disposable-income",
-      "before": 124,
-      "after": 25,
+      "keyword": "藤沢市 人口",
+      "targetPath": "/municipalities/ranking/projected-population-2050-city",
+      "before": 365,
+      "after": 149,
       "beforeImpressions": 1,
       "impressions": 1,
-      "change": 99
+      "change": 216
     },
     {
-      "keyword": "高校の数",
-      "targetPath": "/municipalities/ranking/high-school-count",
-      "before": 107,
-      "after": 11,
+      "keyword": "インバウンド 伸び 率 都 道府県",
+      "targetPath": "/survey/inbound-consumption-survey",
+      "before": 7,
+      "after": 92,
       "beforeImpressions": 1,
       "impressions": 1,
-      "change": 96
+      "change": -85
     },
     {
-      "keyword": "長崎県 平均年収",
-      "targetPath": "/areas/42000/labor-wages",
-      "before": 100,
-      "after": 6,
+      "keyword": "空き家 件数",
+      "targetPath": "/themes/living-housing",
+      "before": 5,
+      "after": 85,
       "beforeImpressions": 1,
       "impressions": 1,
-      "change": 94
+      "change": -80
     },
     {
-      "keyword": "津山 人口",
-      "targetPath": "/areas/33000/cities/33203",
-      "before": 91,
-      "after": 7,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": 84
-    },
-    {
-      "keyword": "下水道普及率",
-      "targetPath": "/ranking/sewerage-coverage-rate",
+      "keyword": "警察 人数",
+      "targetPath": "/ranking/police-officer-count",
       "before": 3,
-      "after": 79,
+      "after": 80,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": -77
+    },
+    {
+      "keyword": "埼玉県 最低賃金",
+      "targetPath": "/areas/11000/labor-wages",
+      "before": 75,
+      "after": 2,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": 73
+    },
+    {
+      "keyword": "助産師 年収",
+      "targetPath": "/ranking/midwife-annual-income",
+      "before": 73,
+      "after": 3,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": 70
+    },
+    {
+      "keyword": "空き家 件数",
+      "targetPath": "/municipalities/themes/living-housing",
+      "before": 75,
+      "after": 8,
       "beforeImpressions": 2,
       "impressions": 1,
-      "change": -76
+      "change": 67
     },
     {
-      "keyword": "下水道 普及率",
-      "targetPath": "/ranking/sewerage-coverage-rate",
-      "before": 3,
+      "keyword": "インバウンド 県 別 ランキング",
+      "targetPath": "/survey/inbound-consumption-survey",
+      "before": 7.333333333333333,
+      "after": 72.5,
+      "beforeImpressions": 3,
+      "impressions": 2,
+      "change": -65.16666666666667
+    },
+    {
+      "keyword": "インバウンド 都 道府県",
+      "targetPath": "/survey/inbound-consumption-survey",
+      "before": 14,
       "after": 78,
-      "beforeImpressions": 1,
+      "beforeImpressions": 2,
       "impressions": 1,
-      "change": -75
+      "change": -64
     },
     {
-      "keyword": "鹿児島 人口推移",
-      "targetPath": "/areas/46000/cities/46201",
-      "before": 98,
-      "after": 23,
+      "keyword": "全国 最低 賃金",
+      "targetPath": "/survey/minimum-wage",
+      "before": 12,
+      "after": 73,
       "beforeImpressions": 1,
       "impressions": 1,
-      "change": 75
-    },
-    {
-      "keyword": "宮崎 最低賃金",
-      "targetPath": "/areas/45000/labor-wages",
-      "before": 75,
-      "after": 10,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": 65
-    },
-    {
-      "keyword": "徳島県 平均年収",
-      "targetPath": "/areas/36000/labor-wages",
-      "before": 74,
-      "after": 9,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": 65
-    },
-    {
-      "keyword": "空き家 割合",
-      "targetPath": "/municipalities/ranking/vacant-housing-ratio",
-      "before": 69,
-      "after": 4.75,
-      "beforeImpressions": 1,
-      "impressions": 4,
-      "change": 64.25
+      "change": -61
     }
   ],
   "verdicts": [],
   "selected": {
     "keyword": "豚肉購入量 ランキング",
     "targetPath": "/ranking/pork-consumption-quantity",
-    "rank": 3.44375,
-    "impressions": 320,
-    "clicks": 1,
+    "rank": 3.415151515151515,
+    "impressions": 330,
+    "clicks": 2,
     "group": 5,
     "previousMethod": null,
     "editableFile": "data/metrics/pork-consumption-quantity.ts"

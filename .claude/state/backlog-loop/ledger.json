@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T05:37:14.638Z",
+  "updatedAt": "2026-11-30T11:01:12.339Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -16985,6 +16985,373 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-11-30T05:37:14.638Z"
+    },
+    "MEDIA-WORKSPACE-ORPHAN-02": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T06:49:24.942Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run media:state:pull",
+              "npm run media:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 sync-image-inventory --all --apply (indexed 118・pruned 15) で索引を作り直し、media:state:push で非公開 R2 へ 259 ファイルを上げた。上げた索引を media:state:pull で取り直して media:check が status pass・exit 0 (作り直す前は Orphan image IMG-ea19010e6c9b25a368d42ad3 で exit 1)",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T06:49:24.942Z"
+    },
+    "CITY-UNIT-DENOMINATOR-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T07:43:08.201Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx vitest run src/geo-scope/__tests__/municipality-ranking-titles.test.ts (packages/data-configs)",
+              "curl https://stats47.jp/municipalities/ranking/<6 keys>"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 本番デプロイ (run 46363940940) と sync-snapshots (run 46369355018) の後、分母が subtitle にしか無い 6 指標 (densely-inhabited-district-population-density・department-store-count-per-100k・floor-area/tatami-per-dwelling-owner/rented) の本番の市区町村ランキングの title が「（人口10万人当たり）」「（1住宅当たり）」等の分母付きで 200。規",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T07:43:08.201Z"
+    },
+    "RANKING-INTEGRITY-VIOLATIONS-1124-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T08:46:58.400Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx packages/ranking/src/scripts/audit-ranking-data-integrity.ts"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 監査を実走して総合判定 OK (exit 0)。(h) 鮮度 0 件・(k) レシピのずれ 0 件。category の所属漏れ 118 件は 11-25 に親ページへ統合した見方違いのページを監査が数えていた誤りで、生成側と同じ除外にして 0 件",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T08:46:58.400Z"
+    },
+    "LEDGER-DB-UNIFY-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T08:46:58.465Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "gh run view 46369355018",
+              "gh run view 46375768802",
+              "curl https://stats47.jp/geo"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 段 0〜13 は main に入り済み。残っていた注意 (1) の main 反映後の sync-snapshots は今日 2 回成功、注意 (2) は blog-auto-publish 46364049600 が成功、注意 (4)(5)(6)(7) は 11-24〜11-30 の確認の記録どおり",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T08:46:58.465Z"
+    },
+    "DOCS-DRIFT-FOLLOWUP-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T09:06:26.115Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run type-check",
+              "npm run preflight:pr"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 4091b2a44 (wave1/a を取り込み)。relogin・recovery と計測の印の欄は生きたコードに当たらず、計測のテスト 65 pass/1 skip、check-datasets error 0。preflight:pr 71 件通過",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T09:06:26.115Z"
+    },
+    "CI-TOOLING-FOLLOWUP-02": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T09:06:26.177Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "node --test .claude/scripts/lib/__tests__/check-runtime-budget.test.cjs",
+              "npm run preflight:pr"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 cc009b7d2。差分連動の step を ciSteps の別枠の予算に登録 (変更前の設定では 17 件中 1 件が落ち、後は 17/17)。rm -rf の hook テスト 11/11",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T09:06:26.177Z"
+    },
+    "SUBSIDY-EVIDENCE-STRATEGY-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T09:06:26.240Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check",
+              "npm run business-plan:check"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 2043eeabd。オーナー決定どおり、読者を仮説として 02_収益化戦略 と 04_ターゲットペルソナ に反映し仕様 49 を active にした。docs:check errors 0",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T09:06:26.240Z"
+    },
+    "GEO-ANALYSIS-CONTENT-ID-DANGLING-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T09:28:19.817Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run check-datasets"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 a7a02348c。contentId 3 件を実在する機会へ直し、severity warn を外して check-datasets error 0",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T09:28:19.817Z"
+    },
+    "UNIT-VOCAB-LARGE-UNPARSED-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T09:28:19.880Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run type-check",
+              "npm run preflight:pr",
+              "npx vitest run (apps/web)"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 e40935ba1。unparsedLarge 0 件。型検査・preflight 71 件・web 3249 テスト通過。本番反映で 6 指標が万・トン表示になる (画面の確認は反映時)",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T09:28:19.880Z"
+    },
+    "ESTAT-YEAR-AVAILABILITY-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T09:28:19.939Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "verify-table-snapshot-equivalence.ts --table 0000010206 --mark-verified"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-11-30 6e15af8c1。74/74 一致・差 0。台帳なし 0",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-11-30T09:28:19.939Z"
+    },
+    "NOTE-CIRCULATION-LINK-FIX-01": {
+      "class": "impl-small",
+      "status": "open",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-11-30T11:01:12.339Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "skipped",
+          "turns": null,
+          "costUsd": null,
+          "gate": null,
+          "evidence": "2026-11-30 オーナー判断で撤退。監査 439 本で broken・non_https は 0。残る redirected 18 記事は 11-25 のページ統合で、301 で読者は開ける。missing_catalog_site_target 4 本も直さない",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": null
     }
   }
 }

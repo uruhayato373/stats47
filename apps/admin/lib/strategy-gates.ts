@@ -2,8 +2,9 @@
  * 収益化戦略 §5「意思決定ゲートと実行順」のゲート表を、既存の判定につないで 通過・未達・判定元なし に並べる。
  * ファイルは読まない (読むのは lib/server/strategy-gates.ts)。
  *
- * ★ここで判定を作らない。既存の判定 (アフィリエイト運用の measurementGate・pilot readiness・売上の計測範囲) の
- *   値を写すだけにする。判定する関数や state が無い行は「判定元なし」と出し、推測で通過・未達にしない。
+ * ★ここで判定を作らない。既存の判定 (アフィリエイト運用の measurementGate・pilot readiness・売上の計測範囲) と、
+ *   画面の外の判定関数 (@stats47/ops/metrics/strategy-gate-judges.mjs: トラフィック拡大・商品横展開) の結果を写すだけにする。
+ *   判定する関数や state が無い行は「判定元なし」と出し、推測で通過・未達にしない。
  *   表の行が増減したら issues に出し、tests/unit/strategy-gates.test.ts が現物の表で止める。
  *   B2B基盤 の行には、行政向け商品の検証の進み具合 (lib/admin-stat-pilot.ts) を並べる。聞き取り台帳は
  *   通過・未達を決める記録を持たないので、状態は「判定元なし」のままにする。
@@ -39,6 +40,16 @@ export interface GateInputs {
   adsenseCoverage: { state: "measured" | "unmeasured"; note: string } | null;
   /** data/products/admin-stat-interviews.json から導いた、行政向け商品の検証の進み具合 */
   adminStatPilot: AdminStatPilotProgress;
+  /** judgeTrafficGate の結果。閾値か記録を読めなければ null */
+  traffic: ExternalJudgment | null;
+  /** judgeProductExpansionGate の結果。pilot 判定ボードを読めなければ null */
+  productExpansion: (ExternalJudgment & { lacking: string[] }) | null;
+}
+
+/** 画面の外の判定関数が返す状態と理由 */
+export interface ExternalJudgment {
+  state: GateState;
+  note: string;
 }
 
 export interface GateView extends GateRow {
@@ -103,8 +114,17 @@ const SOURCES: Record<GateName, (inp: GateInputs) => Judgment> = {
     return { state: c.state === "measured" ? "pass" : "fail", source, href: "/revenue", note: `${c.state}: ${c.note}` };
   },
   アフィ横展開: (inp) => fromGate(inp.pilotReadiness, "アフィリエイト pilot の readiness", "/affiliate"),
-  トラフィック拡大: () => noSource("T1〜T4 のどの段階にいるかを決める判定関数・state が無い (マーケティング戦略の表は文書だけ)"),
-  商品横展開: () => noSource("pilot 判定ボードは指標と判定日だけを持ち、停止条件を持たない"),
+  トラフィック拡大: ({ traffic }) => {
+    const source = "T1〜T4 の閾値と 28 日 PV (judgeTrafficGate)";
+    if (!traffic) return { state: "no-source", source, href: null, note: "判定元の state を読めない" };
+    return { state: traffic.state, source, href: null, note: traffic.note };
+  },
+  商品横展開: ({ productExpansion }) => {
+    const source = "pilot 判定ボード (judgeProductExpansionGate)";
+    const href = "/strategy/pilots";
+    if (!productExpansion) return { state: "no-source", source, href, note: "判定元の state を読めない" };
+    return { state: productExpansion.state, source, href, note: productExpansion.note, details: productExpansion.lacking };
+  },
   B2B基盤: ({ adminStatPilot: p }) => ({
     state: "no-source",
     source: "行政向け商品の聞き取り台帳 (進み具合だけ)",

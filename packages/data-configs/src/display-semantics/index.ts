@@ -77,7 +77,8 @@ export function classifyMetric(m: MetricDeclaration): MetricSemantics {
   const nameText = [m.title, m.subtitle].filter(Boolean).join(" ").normalize("NFKC");
   let basis: MetricBasis;
   if (unit.dimension === null) basis = "unknown";
-  else if (unit.hasDenominator || RATIO_DIMENSIONS.has(unit.dimension)) basis = "rate";
+  // 「人/日」「m3/日」は 1 日あたりの総量で、規模で割った値ではないので rate にしない
+  else if ((unit.hasDenominator && unit.denominator?.population !== "日") || RATIO_DIMENSIONS.has(unit.dimension)) basis = "rate";
   // 割合の語は title/subtitle だけで見る (description の「〜の割合で算出」等の説明文で誤判定しない)
   else if (PER_DECLARATION.test(text) || SHARE_DECLARATION.test(nameText)) basis = "rate";
   else if (declaresTotal(m)) basis = "total";

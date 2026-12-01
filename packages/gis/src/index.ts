@@ -70,7 +70,7 @@ export {
   type LandPriceDetailPointInput,
 } from "./geo-analysis/content-details";
 
-export { mesh1000BoundsFromCode } from "./geo-analysis/geo-analysis-core";
+export { mesh1000BoundsFromCode, mesh500BoundsFromCode } from "./geo-analysis/geo-analysis-core";
 export { validatePublicFacilityDetail, validatePublicFacilityPoints, assertPublicFacilityConservation, publicFacilityDistanceBand } from "./geo-analysis/public-facility-access";
 
 export { SNOW_DESIGNATION_DEFINITION, SNOW_DESIGNATION_DEFINITION_SHA256 } from './geo-analysis/snow-designation-definition';
@@ -98,3 +98,26 @@ export {
   type GeoLowElevationBand,
   type GeoLowElevationThreshold,
 } from './geo-analysis/low-elevation-population';
+export {
+  DISTRICT_CHANGE_SLUG,
+  DISTRICT_CHANGE_DATA_VERSION,
+  DISTRICT_CHANGE_PRIMARY_METRIC_KEY,
+  DISTRICT_CHANGE_CLASS_LABELS,
+  districtChangeMeshBounds,
+  districtChangeClass,
+  isStraddlingMunicipalityCode,
+  buildDistrictChangePrefDetail,
+  districtChangeAggregateValues,
+  parseGeoDistrictChangePrefDetail,
+  parseGeoDistrictChangeManifest,
+  assertGeoDistrictChangeConservation,
+  summarizeDistrictChangeNational,
+  DISTRICT_CHANGE_MIN_COMPARABLE_MESHES,
+  type GeoDistrictChangeNational,
+  type GeoDistrictChangePrefDetail,
+  type GeoDistrictChangeMesh,
+  type GeoDistrictChangeMunicipality,
+  type GeoDistrictChangeGroup,
+  type GeoDistrictChangeSummary,
+} from './geo-analysis/district-change';
+export { DISTRICT_CHANGE_ATTRIBUTION, DISTRICT_CHANGE_DEFINITION } from './geo-analysis/district-change-definition';

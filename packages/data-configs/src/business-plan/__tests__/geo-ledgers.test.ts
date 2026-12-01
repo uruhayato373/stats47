@@ -18,10 +18,11 @@ const SLUGS = [
   'population-landslide-exposure',
   'population-low-elevation',
   'population-public-facility-access',
+  'population-district-change',
 ];
 
 describe('Geo分析の台帳 (geo.analyses) と読み込み口', () => {
-  it('7件を台帳の並びのまま出し、M1の3分析は同じ分析を先頭から引く', () => {
+  it('8件を台帳の並びのまま出し、M1の3分析は同じ分析を先頭から引く', () => {
     expect(GEO_ANALYSES.map((analysis) => analysis.slug)).toEqual(SLUGS);
     expect(BUSINESS_PLAN_M1_GEO_ANALYSES.map((analysis) => analysis.slug)).toEqual(SLUGS.slice(0, 3));
     BUSINESS_PLAN_M1_GEO_ANALYSES.forEach((analysis, index) => {

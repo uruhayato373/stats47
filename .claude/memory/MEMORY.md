@@ -75,6 +75,7 @@
 - [blog auto publish reconcile](project_blog_auto_publish_reconcile_limits.md) — 公開の skip と停止の条件
 - [bulk blog publish isr 404](feedback_bulk_blog_publish_isr_404.md)・[blog revise isr stale entry](feedback_blog_revise_isr_stale_entry.md) — 一括公開の ISR 404 / 改稿の公開前に本番ページを取得しない
 - [blog remediation loop](project_blog_remediation_loop.md) — 品質是正の順は remediation-queue
+- [critic same worktree](feedback_critic_same_worktree.md) — blog-critic は記事と同じ worktree で起動。審査役 1 体の PASS を鵜呑みにしない
 - [blog mass rewrite lessons](project_blog_mass_rewrite_lessons.md) — 大量リライトは 15〜20 本ずつ
 - [blog brushup risk](project_blog_brushup_risk_2026_05_25.md) — 自動 brushup は本文数値の突合が要る
 - [blog brushup dbless](project_blog_brushup_dbless_scaffold.md) — brushup の DB レスの落とし穴

@@ -5,6 +5,8 @@
  * 台帳 note.hashtags (data/note/hashtags.json) の承認済み99個へ置き換える (propose-note-hashtags.mjs が作る)。
  * 公開中のタグの集合が承認済みの集合と一致する記事は対応済みとして飛ばす。
  *
+ * ブラウザは launch-note-cdp.mjs が開いた専用プロファイルだけ (NOTE_BU_CDP)。無ければ何も操作せずに止まる。
+ *
  * Usage:
  *   node .claude/scripts/note/update-published-hashtags.mjs --slug <slug>
  *   node .claude/scripts/note/update-published-hashtags.mjs --all [--include-paid]
@@ -16,8 +18,6 @@ import {
   existsSync,
   mkdirSync,
   readFileSync,
-  readdirSync,
-  rmSync,
   rmdirSync,
   unlinkSync,
   writeFileSync,
@@ -34,7 +34,10 @@ const PUBLISHED_INDEX = join(PROJECT_ROOT, datasetPath("note.published-urls"));
 const REPORT_DIR = join(PROJECT_ROOT, datasetDir("note.operation-evidence"));
 const RUN_DATE = new Date().toISOString().slice(0, 10);
 const DEFAULT_REPORT = join(REPORT_DIR, `note-hashtag-audit-${RUN_DATE}.json`);
-const PROFILE_LOCK = join(tmpdir(), 'stats47-note-profile5.lock');
+// シェル側 (note-browser.sh の NOTE_LOCK_DIR) と同じロック。note のブラウザは 1 つなので操作を直列にする
+const PROFILE_LOCK = join(tmpdir(), 'stats47-note-browser.lock');
+const LAUNCH_COMMAND = 'node .claude/scripts/note/launch-note-cdp.mjs';
+const REFRESH_COMMAND = 'node packages/ops/src/measurement/refresh-session.mjs note';
 const BROWSER_USE_PATHS = [
   '/Users/minamidaisuke/.browser-use-env/bin',
   '/Users/minamidaisuke/.browser-use/bin',
@@ -124,6 +127,7 @@ function noteSnapshot(note) {
     price: Number(note.price || 0),
     separator: note.separator || null,
     bodySignature: fnv1a(withoutCardText(note.body)),
+    body: note.body || '',
     bodyLength: (note.body || '').length,
     hashtagCount: Array.isArray(note.hashtag_notes) ? note.hashtag_notes.length : 0,
     hashtagSet: tagSet(note),
@@ -141,7 +145,7 @@ function acquireProfileLock() {
     writeFileSync(join(PROFILE_LOCK, 'pid'), `${process.pid}\n`, 'utf8');
     profileLockHeld = true;
   } catch {
-    throw new Error(`Profile 5 は別のnote操作で使用中です: ${PROFILE_LOCK}`);
+    throw new Error(`note のブラウザは別のnote操作で使用中です: ${PROFILE_LOCK}`);
   }
 }
 
@@ -152,11 +156,22 @@ function releaseProfileLock() {
   profileLockHeld = false;
 }
 
+/** launch-note-cdp.mjs の口。無ければ、ほかのブラウザへ落とさずに止める。 */
+function cdpUrl() {
+  const url = process.env.NOTE_BU_CDP;
+  if (!url) {
+    throw new Error(`NOTE_BU_CDP が無い。note のブラウザは launch-note-cdp.mjs が開いた専用プロファイルだけを使う\n`
+      + `  1. 別の端末で起動する: ${LAUNCH_COMMAND}\n`
+      + `  2. 出てきた NOTE_BU_CDP=http://127.0.0.1:<port> を付けて実行し直す\n`
+      + `  起動側が「未ログイン」で止まるときは入り直す: ${REFRESH_COMMAND}`);
+  }
+  return url;
+}
+
 function bu(args, { allowFailure = false } = {}) {
+  const target = ['--cdp-url', cdpUrl()];
   if (args[0] !== 'close') browserSessionStarted = true;
   try {
-    // NOTE_BU_CDP drives an already-running logged-in Chrome instead of Profile 5 (same switch as publish-new-note.sh).
-    const target = process.env.NOTE_BU_CDP ? ['--cdp-url', process.env.NOTE_BU_CDP] : ['--headed', '--profile', 'Profile 5'];
     return execFileSync('browser-use', [...target, ...args], {
       cwd: PROJECT_ROOT,
       env: { ...process.env, PATH: BROWSER_USE_PATHS },
@@ -179,27 +194,13 @@ function cleanupBrowser() {
       bu(['close'], { allowFailure: true });
     } catch {}
   }
-  const cleanup = String.raw`
-pkill -TERM -f "browser_use.skill_cli.daemon" 2>/dev/null || true
-sleep 2
-pkill -KILL -f "browser_use.skill_cli.daemon" 2>/dev/null || true
-pkill -KILL -f "user-data-dir=.*ms-playwright/mcp-chrome" 2>/dev/null || true
-ps -Axo pid,command | grep "browser-use-user-data-dir" | grep -v grep | awk '{print $1}' | xargs -n1 kill -9 2>/dev/null || true
-osascript -e 'tell application "Google Chrome"
-  repeat with w in windows
-    repeat with t in tabs of w
-      if URL of t contains "editor.note.com" or URL of t contains "note.com/notes/" then close t
-    end repeat
-  end repeat
-end tell' 2>/dev/null || true
-`;
+  // 接続を切り、この口につないだ daemon だけを止める。--cdp-url の close はブラウザを終了しない (browser-use 0.12.2)。
+  // ブラウザ本体・オーナーの Chrome のタブ・ほかの作業の browser-use には触れない。
   if (browserSessionStarted) {
-    spawnSync('/bin/zsh', ['-c', cleanup], { stdio: 'ignore' });
-    for (const entry of readdirSync(tmpdir(), { withFileTypes: true })) {
-      if (entry.isDirectory() && entry.name.startsWith('browser-use-user-data-dir-')) {
-        rmSync(join(tmpdir(), entry.name), { recursive: true, force: true });
-      }
-    }
+    const pattern = `browser_use.skill_cli.daemon .*--cdp-url ${process.env.NOTE_BU_CDP}`;
+    spawnSync('pkill', ['-TERM', '-f', pattern], { stdio: 'ignore' });
+    spawnSync('sleep', ['2'], { stdio: 'ignore' });
+    spawnSync('pkill', ['-KILL', '-f', pattern], { stdio: 'ignore' });
   }
   releaseProfileLock();
 }
@@ -237,7 +238,8 @@ async function accountGate() {
     const state = bu(['state']);
     if (/note ID\s+stats47\b/.test(state) && /stats47jp@gmail\.com/.test(state)) return;
   }
-  throw new Error('Profile 5 のnoteアカウントを stats47 と照合できません');
+  throw new Error(`note のアカウントを stats47 と照合できません。入り直し: ${REFRESH_COMMAND}\n`
+    + `  (human_required と出たとき・ログイン自体が切れているときだけ --wait-human を付ける。入り直したら ${LAUNCH_COMMAND} を起動し直す)`);
 }
 
 function installTagPatch(tags, before) {
@@ -249,6 +251,9 @@ function installTagPatch(tags, before) {
       bodySignature: before.bodySignature,
       // A free article with a members-only line sends its whole text; only the part up to the line is public.
       publicLength: before.price === 0 && before.separator ? before.bodyLength : null,
+      // 無料で区切りの無い記事は、公開中の本文をそのまま送り、タグだけを替える。編集画面はカードを表示用の HTML
+      // (external-article-widget) に作り直して送るため、そのまま通すと本文が変わる (2026-11-30)。
+      publishedBody: before.price === 0 && !before.separator && before.body ? before.body : null,
     })};
     const signature=value=>{
       let hash=0x811c9dc5;
@@ -270,6 +275,7 @@ function installTagPatch(tags, before) {
         if(Number(body.price||0)!==expected.price)throw new Error('price changed before update');
         if(expected.separator&&body.separator!==expected.separator)throw new Error('separator changed before update');
         if(typeof body.free_body!=='string')throw new Error('free body is missing');
+        if(expected.publishedBody!==null){body.free_body=expected.publishedBody;init={...init,body:JSON.stringify(body)};}
         if(expected.price>0&&typeof body.pay_body!=='string')throw new Error('paid body is missing');
         const publicPart=expected.publicLength===null?body.free_body:body.free_body.slice(0,expected.publicLength);
         const freeBodySignature=signature(publicPart);
@@ -509,6 +515,7 @@ async function main() {
   console.log(`report: ${options.reportPath}`);
   if (options.auditOnly) return;
 
+  cdpUrl();
   acquireProfileLock();
   await accountGate();
   console.log('account gate: stats47 / stats47jp@gmail.com');

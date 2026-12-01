@@ -16,6 +16,7 @@ import {
   adsenseHistoryRowFromOverview,
   adsenseDeviceRowFromSnapshot,
   adsenseBreakdownRow,
+  ADSENSE_BREAKDOWN_SPECS,
   ADSENSE_HISTORY_FIELDS_V2,
   ADSENSE_DEVICE_FIELDS_V2,
   AD_UNIT_INVENTORY_FIELDS,
@@ -31,7 +32,7 @@ import {
 import { resolvePeriods } from "../periods.mjs";
 
 test("job 契約: unit/format/placement/bid-type/traffic/country は PAGE_VIEWS を要求しない", () => {
-  for (const name of ["units", "formats-platforms", "placements-platforms", "bid-types-platforms", "traffic-sources", "countries"]) {
+  for (const name of ["units", "units-platforms", "formats-platforms", "placements-platforms", "bid-types-platforms", "traffic-sources", "countries"]) {
     const job = jobByName(name);
     assert.ok(!job.metrics.includes("PAGE_VIEWS"), `${name} が PAGE_VIEWS を要求している`);
     assert.ok(!job.metrics.includes("PAGE_VIEWS_RPM"), `${name} が PAGE_VIEWS_RPM を要求している`);
@@ -400,4 +401,17 @@ test("resolveUnitMatch: inventory の slot_id が空なら unit_id の末尾の 
   assert.equal(r.matchStatus, "matched");
   assert.equal(r.slotId, "8185387982");
   assert.equal(r.codeSlot, "HUB_INCONTENT");
+});
+
+test("units-platforms: 枠 × 端末の job と履歴の対応がある (ADSENSE-DESKTOP-YIELD-01)", () => {
+  const job = jobByName("units-platforms");
+  assert.deepEqual(job.dimensions, ["AD_UNIT_ID", "PLATFORM_TYPE_CODE"]);
+  const spec = ADSENSE_BREAKDOWN_SPECS.find((s) => s.snapshotFile === job.file);
+  assert.equal(spec?.historyFile, "history-units-platforms.csv");
+  const r = adsenseBreakdownRow("2026-W48", spec.keyDim, {
+    AD_UNIT_ID: "ca-pub-9055416085403520:8897913786", PLATFORM_TYPE_CODE: "Desktop",
+    ESTIMATED_EARNINGS: "28", IMPRESSIONS: "1282", IMPRESSIONS_RPM: "22", CLICKS: "3",
+  });
+  assert.equal(r.code, "ca-pub-9055416085403520:8897913786");
+  assert.equal(r.platform, "Desktop");
 });

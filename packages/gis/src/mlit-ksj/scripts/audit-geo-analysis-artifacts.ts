@@ -23,6 +23,19 @@ import {
   parseGeoLowElevationManifest,
   parseGeoLowElevationPrefDetail,
 } from '../../geo-analysis/low-elevation-population';
+import {
+  DISTRICT_CHANGE_DEFINITION_FILES,
+  DISTRICT_CHANGE_PRIMARY_METRIC_KEY,
+  DISTRICT_CHANGE_SLUG,
+  DISTRICT_CHANGE_STAGE_IDS,
+  assertGeoDistrictChangeConservation,
+  districtChangeComputedCaveats,
+  parseGeoDistrictChangeManifest,
+  parseGeoDistrictChangePrefDetail,
+  summarizeDistrictChangeNational,
+  type GeoDistrictChangePrefDetail,
+} from '../../geo-analysis/district-change';
+import { DISTRICT_CHANGE_DEFINITION } from '../../geo-analysis/district-change-definition';
 import { assertStationAccessConservation } from '../../geo-analysis/station-access';
 import {
   assertPublicFacilityConservation,
@@ -533,7 +546,130 @@ function auditLowElevation(): void {
   );
 }
 
+/**
+ * 市区町村の中の人口の残り方。生成物(.local/r2)を再読込して、商用公開gate・承認済み入力集合・定義のSHA・
+ * 正準JSON・3段階で同じSHA/bytes・47県のメッシュ行からの再計算・県詳細と集計行の一致・全国の件数を検査する。
+ */
+function auditDistrictChange(): void {
+  const slug = DISTRICT_CHANGE_SLUG;
+  const prefix = `app/geo/${slug}`;
+  for (const dataId of ['m500r6', 'mesh1000r6']) {
+    const dataset = GIS_DATASETS.find((d) => d.dataId === dataId);
+    if (!dataset) throw new Error(`${slug}: ${dataId} が datasets.ts に未登録`);
+    assertKsjPublicStructuredOutputAllowed({
+      dataId,
+      license: dataset.license,
+      output: `${prefix}/{item,manifest,pref/*}.json`,
+    });
+  }
+  const { value: raw, body: manifestBody } = readArtifact<unknown>(
+    geoAnalysisManifestKey(slug)
+  );
+  if (!isCanonicalGeoJsonBody(raw, manifestBody))
+    throw new Error(`${slug}: manifestが正準JSON(compact)ではない`);
+  const manifest = parseGeoDistrictChangeManifest(raw);
+  if (!manifest) throw new Error(`${slug}: manifest契約(承認済み入力集合・段階・品質)不一致`);
+  // 定義 = 区分と検証の関数・配信定義・承認済み入力・生成スクリプト。変更後に再生成していない生成物は公開しない。
+  const definition = createHash('sha256')
+    .update(Buffer.concat(DISTRICT_CHANGE_DEFINITION_FILES.map((file) => fs.readFileSync(path.resolve(file)))))
+    .digest('hex');
+  if (definition !== manifest.definitionSha256)
+    throw new Error(`${slug}: 定義(関数・入力集合・生成スクリプト)が変更されている。再生成が必要`);
+  const { value: aggregate, body: aggregateBody } =
+    readArtifact<GeoAnalysisSnapshot>(manifest.aggregate.key);
+  assertArtifactEvidence(manifest.aggregate, aggregateBody);
+  if (!isCanonicalGeoJsonBody(aggregate, aggregateBody, true))
+    throw new Error(`${slug}: itemが正準JSON(2スペース)ではない`);
+  if (
+    aggregate.rows.length !== PREFECTURE_COUNT ||
+    aggregate.primaryMetricKey !== DISTRICT_CHANGE_PRIMARY_METRIC_KEY ||
+    aggregate.generatedAt !== manifest.generatedAt
+  )
+    throw new Error(`${slug}: aggregate coverage/版不一致`);
+  for (const row of aggregate.rows) {
+    const value = row.values[DISTRICT_CHANGE_PRIMARY_METRIC_KEY];
+    const rank =
+      1 + aggregate.rows.filter((other) => (other.values[DISTRICT_CHANGE_PRIMARY_METRIC_KEY] ?? 0) > (value ?? 0)).length;
+    if (value === null || value === undefined || rank !== row.rank)
+      throw new Error(`${row.areaCode}: rank不一致`);
+  }
+  if (aggregate.rows.some((row, i) => i > 0 && row.rank < aggregate.rows[i - 1]!.rank))
+    throw new Error(`${slug}: rowsが順位順ではない`);
+  let meshes = 0;
+  let parentMeshes = 0;
+  let halvedMeshes = 0;
+  let maxDetailBytes = 0;
+  const national = [0, 0];
+  const details: GeoDistrictChangePrefDetail[] = [];
+  for (const pref of fetchPrefectures()) {
+    const key = geoAnalysisPrefKey(slug, to2DigitPrefCode(pref.prefCode));
+    const { value, body } = readArtifact<unknown>(key);
+    if (!isCanonicalGeoJsonBody(value, body)) throw new Error(`${key}: 正準JSON(compact)ではない`);
+    const detail = parseGeoDistrictChangePrefDetail(value, pref.prefCode);
+    if (!detail) throw new Error(`${key}: 県詳細の契約/再計算不一致`);
+    if (detail.generatedAt !== manifest.generatedAt) throw new Error(`${key}: 生成時刻がmanifestと不一致`);
+    const expectedRecords = [
+      detail.meshes.length,
+      detail.summary.conservation.parentMeshCount,
+      detail.meshes.length,
+    ];
+    DISTRICT_CHANGE_STAGE_IDS.slice(0, 3).forEach((id, index) => {
+      const evidence = stageOutput(manifest, id, key);
+      assertArtifactEvidence(evidence, body);
+      if (evidence.recordCount !== expectedRecords[index])
+        throw new Error(`${key}: ${id}の件数不一致`);
+    });
+    assertGeoDistrictChangeConservation(
+      detail,
+      aggregate.rows.find((r) => r.areaCode === pref.prefCode)
+    );
+    details.push(detail);
+    meshes += detail.meshes.length;
+    parentMeshes += detail.summary.conservation.parentMeshCount;
+    halvedMeshes += detail.summary.halvedMeshCount;
+    national[0] += Math.round(detail.summary.population2020 * 10000);
+    national[1] += Math.round(detail.summary.population2050 * 10000);
+    maxDetailBytes = Math.max(maxDetailBytes, body.byteLength);
+  }
+  const quality = manifest.quality as unknown as Record<string, number>;
+  const counts = aggregate.dataQuality.inputCounts;
+  if (
+    meshes !== quality.populatedMeshes ||
+    parentMeshes !== quality.parentMeshes ||
+    halvedMeshes !== quality.halvedMeshes ||
+    maxDetailBytes !== quality.maxDetailBytes ||
+    counts.populationMeshes500m !== meshes ||
+    counts.parentMeshes1km !== parentMeshes ||
+    counts.halvedMeshes !== halvedMeshes
+  )
+    throw new Error(`${slug}: 全県品質集計不一致`);
+  // 全国の集計 (区分・人口規模・線の感度・順位相関) は県詳細から再計算し、manifest と完全一致を要求する。
+  const recomputedNational = summarizeDistrictChangeNational(details);
+  if (
+    JSON.stringify(recomputedNational) !==
+    JSON.stringify((manifest as unknown as { national: unknown }).national)
+  )
+    throw new Error(`${slug}: 全国の集計がmanifestと不一致`);
+  // 県の並びを断定しない注意点は、全国の集計から作った文と一致すること (手で書き換えた数値を通さない)。
+  const expectedCaveats = [
+    ...DISTRICT_CHANGE_DEFINITION.caveats,
+    ...districtChangeComputedCaveats(
+      recomputedNational,
+      new Map(details.map((detail) => [detail.areaCode, detail.areaName]))
+    ),
+  ];
+  if (JSON.stringify(aggregate.caveats) !== JSON.stringify(expectedCaveats))
+    throw new Error(`${slug}: 注意点が配信定義と全国の集計から作った文と不一致`);
+  console.log(
+    `✅ ${slug}: 47/47 areas / ${manifest.inputs.length} source hashes / 500m ${meshes} meshes = 1km ${parentMeshes} parents / conservation 47/47 / national ${Math.round(national[0]! / 10000)} → ${Math.round(national[1]! / 10000)} / max ${(maxDetailBytes / 1_000_000).toFixed(2)} MB`
+  );
+}
+
 function main(): void {
+  if (process.argv.includes('--district-change-only')) {
+    auditDistrictChange();
+    return;
+  }
   if (process.argv.includes('--low-elevation-only')) {
     auditLowElevation();
     return;

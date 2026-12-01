@@ -78,6 +78,12 @@ export interface AdSlotProps {
   layoutKey?: string;
 
   /**
+   * 固定サイズの広告コードの代わりに、この data-ad-format のレスポンシブの広告コードで出す (右レールの最適化案の 4 枠。2026-12-01)。
+   * 幅は親 (右レールのセル 300px) に収め、スマホで画面いっぱいに広げない
+   */
+  responsiveFormat?: "rectangle" | "vertical";
+
+  /**
    * data-full-width-responsive属性を強制的に設定するか
    */
   fullWidthResponsive?: boolean;

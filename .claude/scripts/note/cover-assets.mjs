@@ -8,7 +8,7 @@ import sharp from 'sharp';
 import { COVER_ROOT, readCoverLedger, validateCoverLedger, emptyCoverArticle, updateCoverLedger,
   recordCoverObservation, addCoverRevision, reviewCoverRevision, coverSha, adoptedCoverRevision } from '../../../packages/ops/src/note/cover-assets.mjs';
 import { createCoverStore, fetchCoverSource, fetchNoteDetail, storeCoverBytes, readStoredCover, readStoredCoverInput } from '../../../packages/ops/src/note/cover-storage.mjs';
-import { comparePublicCover, publishedRevisionAfterArchive } from '../../../packages/ops/src/note/lib/cover-update.mjs';
+import { comparePublicCover, coverReviewToken, publishedRevisionAfterArchive, resolveCoverReview } from '../../../packages/ops/src/note/lib/cover-update.mjs';
 import { registerCoverCandidate } from '../../../packages/ops/src/note/cover-ingest.mjs';
 import { enumerateNoteBodies } from '../../../packages/ops/src/media/gallery-collectors.mjs';
 import { R2_PUBLIC_BASE_URL } from '../../../packages/types/mirror/site-config.cjs';
@@ -83,9 +83,13 @@ if (command === 'seed') {
   const ledger = validateCoverLedger(readCoverLedger(), catalog);
   console.log(JSON.stringify({ articles: ledger.articles.length, revisions: ledger.articles.reduce((s, a) => s + a.revisions.length, 0) }));
 } else if (command === 'archive') {
-  // Palette-reduced deliveries can miss the pixel gate; only keys named here were compared by eye with their adopted revision.
-  const reviewed = new Set(options['reviewed-match']?.split(',') ?? []);
-  if ([...reviewed].some((k) => !keys.has(k))) throw Error('--reviewed-match keys must also be listed in --keys');
+  // Palette-reduced deliveries can miss the pixel gate. `key:token` names the exact images that were compared by eye:
+  // the token is printed for each unmatched cover and binds the adopted SHA, the delivered SHA and the public URL.
+  const reviewed = new Map((options['reviewed-match']?.split(',') ?? []).map((entry) => entry.split(':')));
+  for (const [key, token] of reviewed) {
+    if (!keys.has(key)) throw Error('--reviewed-match keys must also be listed in --keys');
+    if (!/^[a-f0-9]{16}$/.test(token ?? '')) throw Error(`--reviewed-match needs key:token (run archive --keys ${key} to print the token)`);
+  }
   const store = createCoverStore();
   // Network requests run concurrently, ledger mutations are queued in this process (cross-process lock remains exclusive).
   let writes = Promise.resolve();
@@ -93,8 +97,9 @@ if (command === 'seed') {
   await boundedMap(selected, async (article) => {
     const detail = await fetchNoteDetail(article.noteUrl.split('/').at(-1));
     const observedAt = now();
-    let revision = null, comparison = null;
-    const adopted = adoptedCoverRevision(readCoverLedger().articles.find((a) => a.articleKey === article.key) ?? { revisions: [] });
+    let revision = null, comparison = null, visualReview = null;
+    const current = readCoverLedger().articles.find((a) => a.articleKey === article.key);
+    const adopted = adoptedCoverRevision(current ?? { revisions: [] });
     if (detail.eyecatch) {
       const original = await fetchCoverSource(detail.eyecatch);
       const metadata = await sharp(original).metadata();
@@ -105,7 +110,13 @@ if (command === 'seed') {
         provenance: { renderer: null, sourceUrl: detail.eyecatch, sourceSha256: coverSha(original) } };
       if (adopted) {
         comparison = await comparePublicCover(original, await readStoredCover(adopted, store));
-        if (!comparison.matched && !reviewed.has(article.key)) console.log(`Public cover not linked to adopted revision: ${article.key} (${comparison.reason})`);
+        if (!comparison.matched) {
+          const observed = { adoptedSha256: adopted.sha256, deliveredSha256: coverSha(original), publicUrl: detail.eyecatch };
+          visualReview = resolveCoverReview({ observed, previous: current.published?.visualReview,
+            token: reviewed.get(article.key), reviewedAt: observedAt });
+          if (!visualReview) console.log(`Public cover not linked to adopted revision: ${article.key} (${comparison.reason}). ` +
+            `Compare at full size; if it is the same image, add --reviewed-match ${article.key}:${coverReviewToken(observed)}`);
+        }
       }
     }
     await mutate((ledger) => {
@@ -114,7 +125,9 @@ if (command === 'seed') {
         status: detail.eyecatch ? 'configured' : 'missing', url: detail.eyecatch ?? null });
       if (revision) {
         addCoverRevision(row, revision);
-        row.published.revisionId = publishedRevisionAfterArchive(revision.id, adopted?.id, comparison, reviewed.has(article.key));
+        row.published.revisionId = publishedRevisionAfterArchive(revision.id, adopted?.id, comparison, Boolean(visualReview));
+        if (visualReview) row.published.visualReview = visualReview;
+        else delete row.published.visualReview;
       }
     });
   });

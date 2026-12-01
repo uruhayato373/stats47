@@ -51,7 +51,8 @@ JSON を直接読んで制作内容や版を探さない。正本に行の無い
 - `update-note-covers.mjs [--keys ...] [--commit]` は台帳の採用済みremote版だけを読み、
   画像専用更新と本文/価格/境界の保全・配信検証後に公開ポインタを更新する。
   新規公開はこの更新を通らないので、公開後の `note:assets archive --keys <key>` が公開画像を保全し、採用版との画素照合に通れば公開ポインタを採用版へ結ぶ。
-  減色で照合に落ちた記事は原寸で目視し、同じ画像なら `--reviewed-match <key>` を足す (`--keys` にも同じキーが要る)。
+  減色で照合に落ちた記事は原寸で目視し、同じ画像なら出力された `--reviewed-match <key>:<token>` を足して再実行する (`--keys` にも同じキーが要る)。
+  token は採用版の SHA・配信版の SHA・公開 URL の組から作るので、どれかが変われば無効になる。確認は台帳の `published.visualReview` に残り、3 つが同じ間は再指定が要らない。
   `verify-cover-refresh.mjs [--keys ...]` も台帳起点で検査する。管理画面からの保存は以下の制作内容・目視確認だけ。
 - `/content/note/covers` と `/ops/image-library` は同じ台帳を読む。非公開画像はlocalhostのGET proxyでSHAを照合して表示し、
   ローカル画像キャッシュを永続化しない。取得失敗・旧版未回収・未判定・未反映・観測の鮮度を表示する。
@@ -115,8 +116,8 @@ private R2の制作入力に固定する。最新年への自動切替・公開�
 - これとは別に、noteは保存時にまれに画像の下部へ色付きの帯を入れる (2026-10-11 実測: 減色版66件中2件・フルカラー版17件中1件)。
   形式によらないので、公開後検証で落ちた記事は下の手順で別版を上げ直す (上げ直した版はすべて合格)。
 - 登録前に `--local-review` で描画だけ行い縮小表示で全件を見る。描画は決定的なので、登録後のSHAが確認版と一致することを再描画で確かめてからレビューを付ける。
-- macOS で `update-note-covers.mjs` を Profile 5 (browser-use) ではなく Playwright の専用プロファイルで動かすときは
-  `NOTE_COVER_BROWSER=playwright` を付ける (Claude アプリから Chrome の Profile 5 が読めない環境向け)。
+- `update-note-covers.mjs` はどの OS でも note の専用プロファイル (`note-session.mjs` の `launchContext`) で動く。
+  未ログインなら何も送らずに止まり、`node packages/ops/src/measurement/refresh-session.mjs note` を出す (`launch-note-cdp.mjs` を起動中は二重に開けないので先に閉じる)。
 - 公開後の検証で画像差が出た操作は再実行しない。公開画像を点検し、新しい版を作ったうえで作業記録の操作を
   `status: superseded` + `supersededBy` + `inspection` で閉じる (点検記録の無い superseded は閉じたことにならない)。
   上げ直しは、もう一方の形式 (`NOTE_COVER_PNG=truecolor` で透過なしフルカラー、無指定で減色) で別版を作り、

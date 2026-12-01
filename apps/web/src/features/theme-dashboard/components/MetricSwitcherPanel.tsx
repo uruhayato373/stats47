@@ -129,7 +129,8 @@ function assignAxes(checked: MetricKpi[]): {
   for (const m of checked) {
     axisOf.set(
       m.metricKey,
-      units[1] && sharesAxis(units[1], m.unit) ? 'right' : 'left'
+      // 単位の無い指標は空文字の単位なので、有無は件数で見る (空文字も 2 つ目の単位になる)
+      units.length > 1 && sharesAxis(units[1], m.unit) ? 'right' : 'left'
     );
   }
   return {

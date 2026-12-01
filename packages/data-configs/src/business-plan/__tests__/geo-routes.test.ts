@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { BUSINESS_PLAN_M1_X_POSTS } from '../m1';
+import { GEO_ANALYSES, GEO_PUBLISHED_ANALYSES } from '../geo-analyses';
 import {
   GEO_ANALYSIS_SLUGS,
   GEO_PREF_CODES,
@@ -30,6 +31,17 @@ describe('Geo canonical route projection', () => {
       GEO_ANALYSIS_SLUGS.length * GEO_PREF_CODES.length * GEO_STAGES.length
     );
     expect(GEO_ANALYSIS_SLUGS).toContain('population-low-elevation');
+  });
+  it('索引に載せる分析の着地は公開中 (status が ready) だけで、公開前の分析は途中URLの解決だけを受ける', () => {
+    for (const analysis of GEO_ANALYSES) {
+      const published = analysis.status === 'ready';
+      expect(GEO_PUBLISHED_ANALYSES.includes(analysis)).toBe(published);
+      expect(GEO_INDEXABLE_ROUTES.includes(`/geo/${analysis.slug}`)).toBe(published);
+      expect(resolveGeoStageRoute(`/geo/${analysis.slug}/28/overlap`)).not.toBeNull();
+    }
+    // 500mメッシュの分析は R2 反映と本番確認まで公開前。ready にした時点でこの行を外す。
+    expect(GEO_PUBLISHED_ANALYSES.map((a) => a.slug)).not.toContain('population-district-change');
+    expect(GEO_ANALYSIS_SLUGS).toContain('population-district-change');
   });
   it('空間分析9投稿は県・途中段階まで特定した索引可能URLに着地する', () => {
     const posts = BUSINESS_PLAN_M1_X_POSTS.filter(

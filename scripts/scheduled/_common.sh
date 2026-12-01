@@ -30,6 +30,16 @@ log_run() {
   fi
 }
 
+# macOS の通知。日次タスク (daily-task.sh) の中で呼ばれたときは出さず、STATS47_NOTICE_FILE へ 1 行ずつ溜める
+# (日次タスクが 1 回の実行の最後に 1 通へまとめる)。
+notify_mac() { # message
+  if [ -n "${STATS47_NOTICE_FILE:-}" ]; then
+    printf '%s\n' "$1" >> "$STATS47_NOTICE_FILE"
+    return 0
+  fi
+  osascript -e 'on run argv' -e 'display notification (item 1 of argv) with title "stats47"' -e 'end run' "$1" || true
+}
+
 # 専用 clone で作った記録のコミットを develop へ push する (cwd は clone)。
 # - 取得・監査は記録として git add しない追跡ファイル (A8・楽天の成果は CI が保管庫から develop へ戻す) と未追跡のファイルも書く。
 #   残ったままだと `pull --rebase` が拒否するので、コミットしていない変更は捨てる (2026-10-22・10-31 に記録が 2 回消えた)

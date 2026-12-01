@@ -1,7 +1,8 @@
 # note エディタ操作の再利用シェル関数（publish-note --update 用・実機検証済 2026-06-16）
 # 使い方:
-#   export PATH="$HOME/.browser-use-env/bin:$PATH"
+#   NOTE_BU_CDP=http://127.0.0.1:<port> を付ける (node .claude/scripts/note/launch-note-cdp.mjs が出す値)
 #   source .claude/scripts/note/editor-helpers.sh
+#   note_require_cdp && note_assert_account      # 口の確認と stats47 の照合 (note-browser.sh)
 #   process_article <slug> <noteId> <vertical>   # 本文クリア→ペースト→URLカード→画像→有料境界→screenshot
 #   # screenshot を目視で検証してから:
 #   do_update <slug>                              # 「更新する」→公開モーダル確認→state に updated_at 記録
@@ -10,10 +11,9 @@
 #       /tmp/note-data-<slug>.json を生成済みであること（build-body.cjs は process_article 内で呼ぶ）。
 # 詳細フロー・ハザードは .claude/skills/note/publish-note/references/editor-operations.md を参照。
 
-# NOTE_BU_CDP=http://127.0.0.1:<port> drives an already-running Chrome (e.g. the logged-in Playwright note profile)
-# instead of Profile 5, for hosts where Profile 5 cannot be read (macOS privacy protection, 2026-10-12).
+# BU() は note-browser.sh が定義する (launch-note-cdp.mjs の専用プロファイルへ NOTE_BU_CDP でつなぐ。ほかのブラウザへは落とさない)。
 NOTE_HELPERS_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)"
-BU(){ if [ -n "${NOTE_BU_CDP:-}" ]; then browser-use --cdp-url "$NOTE_BU_CDP" "$@"; else browser-use --headed --profile "Profile 5" "$@"; fi; }
+source "$NOTE_HELPERS_ROOT/.claude/scripts/note/note-browser.sh"
 
 # ---- 画像挿入: 本文中のアンカーテキストへ eval-scroll → 直後段落に画像を挿入 ----
 # 見出しでなくサブ見出し・コード行アンカーでも startsWith/includes で拾う。svg は呼び出し側で png に置換する。

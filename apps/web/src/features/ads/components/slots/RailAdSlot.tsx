@@ -44,6 +44,8 @@ export function RailAdSlot({ slot, sticky = false }: RailAdSlotProps) {
         showLabel={false}
         // 箱は広告の枠の台帳の「右レールの AdSense」(本番の実測)。追従する枠は 300×600 (adsense-rail-sticky)
         slotBox={adSlotBox(sticky ? "adsense-rail-sticky" : "adsense-rail-rect")}
+        // 2026-12-01 オーナー決定 (AdSense の最適化案): 対象の枠はレスポンシブの広告コード。追従する 300×600 は縦長の形に絞る
+        responsiveFormat={slot.responsive ? (sticky ? "vertical" : "rectangle") : undefined}
       />
     </AdCell>
   );

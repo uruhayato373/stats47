@@ -1,4 +1,4 @@
-import { GEO_ANALYSES } from '@stats47/data-configs/business-plan';
+import { GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/business-plan';
 import { hrefFor } from '@stats47/data-configs/content/href';
 
 import Link from '@/components/atoms/SiteLink';
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/geo/method' },
 };
 
-const crossAnalyses = GEO_ANALYSES.filter(
+const crossAnalyses = GEO_PUBLISHED_ANALYSES.filter(
   (analysis) => analysis.analysisKind === 'spatial-cross',
 );
 

@@ -15,6 +15,7 @@ export const GEO_HOME_ANALYSIS_LABELS = {
   'population-landslide-exposure': '土砂災害 × 人口・施設',
   'population-public-facility-access': '公共施設距離 × 人口',
   'population-low-elevation': '低い標高 × 人口',
+  'population-district-change': '500mメッシュ × 将来人口',
 } as const satisfies Record<GeoAnalysisSlug, string>;
 
 /** 公開済みで単体表示できるGISだけを、正典の表示名・順序で案内する。 */
