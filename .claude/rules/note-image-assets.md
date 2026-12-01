@@ -176,6 +176,7 @@ git に置くと有料記事の行き場が無く (公開 R2 に置けない)、
 
 2026-11-05 オーナー決定で、サイトと同じ共通の型の画像 (4:5・1080×1350) へ移した。`node .claude/scripts/note/render-ranking-images.mjs <rankingKey>` が `chart-data.json` だけから本文 3 枚を作り、`render-spec.json` を書く (`--all` 全記事 / `--stale` 古い記事だけ / `--check` 検査のみ)。R2 や `.local` のデータは読まない。
 
+- 公開済み記事の差し替えは `update-note-body-figures.mjs`。`--key` 1 記事・`--keys k1,k2` 順に複数・`--plan <json>` は `{articles:[{key,replacements:[{oldSrc,file}]}]}` で oldSrc (query 除く) と一致する画像だけを差し替える (一致が 1 件でなければ停止、他の画像は不変)。既定は dry-run で、`--commit` のたびに旧→新 URL を `data/note/figure-updates/<key>.json` (`note.figure-updates`) へ追記する。
 - 描画は `build-ranking-type-images.ts`。地図は `renderTileMapChart`、棒は `renderRankingBarsChart`、箱ひげは `renderRegionalBoxplotChart` (`apps/admin/lib/template-regional-boxplot.ts`) で、本文の地域中央値に合わせて地方ごとに箱を並べる。色と単位は指標定義から決める。発行元の表記は入れない。
 - ファイル名は `draft.md` と `publish-note` が参照するので変えていない。名前の寸法 (`1080x1080` など) は旧版のままで、中身は 1080×1350 である。
 - `chart-data.json` の順位は同値にも通し番号を振っている。型の入力は値から順位を計算し直し、同値は同順位になる。本文の順位とずれる記事は更新のときに確かめる。
