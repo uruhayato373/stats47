@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { fileURLToPath } from "node:url";
 
 import { changedMetricKeys, isExternalMetric, metricKeysFromPaths } from "../plan-metric-ingest.mjs";
 
@@ -63,6 +64,7 @@ test("出どころが external の指標は e-Stat の取り込みに渡さな�
   assert.equal(isExternalMetric("package.json", () => estat), false);
   assert.equal(isExternalMetric("does-not-exist.ts", () => external), false);
   // 実物: 食料自給率は external、総人口は e-Stat
-  assert.equal(isExternalMetric("data/metrics/food-self-sufficiency-rate-calorie.ts"), true);
-  assert.equal(isExternalMetric("data/metrics/total-population.ts"), false);
+  const root = fileURLToPath(new URL("../../../../../", import.meta.url));
+  assert.equal(isExternalMetric(`${root}data/metrics/food-self-sufficiency-rate-calorie.ts`), true);
+  assert.equal(isExternalMetric(`${root}data/metrics/total-population.ts`), false);
 });
