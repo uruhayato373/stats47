@@ -15,7 +15,7 @@ tags: [収益化, note, KDP, Brain, コンテンツ販売, AI, product-factory]
 
 ## 0. 決定
 
-stats47の公的統計、記事、地図、チャート、Remotion動画、Office生成基盤、元県庁職員としての実務知識を
+stats47の公的統計、記事、地図、チャート、Remotion動画、Office生成基盤、行政の現場での実務知識を
 共通原料として、無料コンテンツ、低単価デジタル商品、電子書籍、ノウハウ教材、業務テンプレート、受託、
 法人ライセンスへ段階展開する。
 
@@ -164,7 +164,7 @@ B2B
 |---|---|---|---|---|
 | 移住・住宅・人口移動 | ranking/blog/note | 移住チェックPDF、Kindle | 比較Excel、個別レポート | stats47全県データ |
 | 年収・仕事・生活費 | GSC/note | 有料note、Kindle | Excel、キャリア比較資料 | 職種×地域×生活費 |
-| 公務員・自治体AI実務 | note/SNS | 実務note、PDF | Brain、講座、研修 | 元県庁職員経験×実装実績 |
+| 公務員・自治体AI実務 | note/SNS | 実務note、PDF | Brain、講座、研修 | 行政の実務経験×実装実績 |
 
 医療、防災、治安、教育評価は高sensitivityとして初期販売対象から除外し、別審査を通す。
 

@@ -43,7 +43,7 @@ export function OperatorProfileCard({
             {OPERATOR_PROFILE.name}
           </p>
           <p className="text-xs text-muted-foreground">
-            元県庁職員 → AI 独学 → 転職・独立 / stats47 運営者
+            {OPERATOR_PROFILE.role}
           </p>
         </div>
       </div>
@@ -52,13 +52,6 @@ export function OperatorProfileCard({
         都道府県の統計データをわかりやすく可視化しています。
       </p>
       <div className="mt-auto flex flex-wrap gap-x-3 gap-y-1 pt-3 text-xs" {...navSurfaceProps('operator_profile')}>
-        <Link
-          href={OPERATOR_PROFILE.links.story}
-          data-nav-label="operator:story"
-          className="font-semibold text-primary underline underline-offset-2"
-        >
-          体験記を読む
-        </Link>
         <Link
           href={OPERATOR_PROFILE.links.about}
           data-nav-label="operator:about"

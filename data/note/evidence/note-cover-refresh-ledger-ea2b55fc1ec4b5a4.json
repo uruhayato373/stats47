@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "version": "ledger-ea2b55fc1ec4b5a4",
+  "account": "stats47",
+  "kind": "cover-remediation",
+  "scope": [
+    {
+      "key": "pinned-intro",
+      "sha256": "1e9396dc644987a496e43549e8153125119a2dd74d130d65285a47615e46ddda"
+    }
+  ],
+  "startedAt": "2026-12-02T02:32:10.129Z",
+  "articles": [
+    {
+      "key": "pinned-intro",
+      "noteId": "na69997771fe5",
+      "action": "improve",
+      "sourceSha256": "1e9396dc644987a496e43549e8153125119a2dd74d130d65285a47615e46ddda",
+      "previousUrl": "https://assets.st-note.com/production/uploads/images/327532277/rectangle_large_type_2_f53d496422e4543b61f534f311754cc2.png?fit=bounds&quality=85&width=1280",
+      "contentFingerprint": {
+        "id": "9b06585aa858d0e80b7a04857aca74a764b491885f16721e0f3c43bcdfd06632",
+        "key": "00ce8795c0fd1694c075c7d0b1465931fff1280ac8880f86086005f78413db16",
+        "user_id": "f67b0aff8c44638d9f68f26eb90065f5ca87002011f272bed8fb18611cdd03ef",
+        "status": "dd2653c12a35c69d362d327a778f6e79f7e182293194fe0c3f4f68f6afdc8c1b",
+        "type": "703aadee3cce3a4b2b1e1d26b959583a6a7c0d38d44341c8e4b95a0ee737e203",
+        "name": "2966dc00ea19ae2f6e61025095a43f06c5fd512f72646c84237bdbe988d8c4cb",
+        "body": "f7fa4179e3bcb6e8e88b4ffe57d658e3dfc1e3f95c5560e39c2ee5a25a5890e9",
+        "separator": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "price": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "hashtag_notes": "96de4b5ef2362cb44202a2aa6b539e40f9067b3a2f8129acedbea6f30af6e719",
+        "belonging_magazine_keys": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "publish_at": "536e3b31fac326725c66ce39df45d3728663eea31ee7883f495aec8a341e6fb0",
+        "is_pinned": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "is_profiled": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "is_r18": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "disable_comment": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "is_refund": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "is_limited": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
+      },
+      "hasDraftBefore": false,
+      "startedAt": "2026-12-02T02:32:17.876Z",
+      "status": "verified",
+      "transport": "cover-only-api",
+      "uploadedUrl": "https://assets.st-note.com/production/uploads/images/343616241/rectangle_large_type_2_537c901756cf9730e7861be97edf0b9a.png",
+      "uploadedAt": "2026-12-02T02:32:22.053Z",
+      "imageVerification": {
+        "width": 1280,
+        "height": 670,
+        "sha256": "76955b6bf8c27cef1f4f95fe531c8ea4633abfd513a2190af093adb92cf9a452",
+        "meanPixelError": 2.058563432835821,
+        "largeDeltaFraction": 0.0005523165422885572
+      },
+      "publicUrl": "https://assets.st-note.com/production/uploads/images/343616241/rectangle_large_type_2_537c901756cf9730e7861be97edf0b9a.png?fit=bounds&quality=85&width=1280",
+      "verifiedAt": "2026-12-02T02:32:22.714Z"
+    }
+  ],
+  "updatedAt": "2026-12-02T02:32:22.714Z"
+}

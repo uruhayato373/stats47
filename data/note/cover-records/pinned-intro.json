@@ -7,9 +7,9 @@
     "policyVersion": 4,
     "brief": {
       "headline": "47都道府県を\n統計で見比べる",
-      "subline": "元県庁職員がつくった\n統計サイトの自己紹介",
+      "subline": "公的統計を、使える形に\n統計サイトの自己紹介",
       "subject": "右側に白紙の見開きノートと無文字の青・黄の資料フォルダーを重ね、やわらかな紙の色面を背景にする。人物・顔・手・キャラクター・地図・日本列島の輪郭・グラフ・実在UI・架空の数値・指定外の文字を描かない。",
-      "evidence": "https://note.com/stats47/n/na69997771fe5 2026-10-15公開本文確認。県庁で統計を扱った経験、47都道府県のランキング・地域プロファイル・テーマ別ダッシュボードを紹介する自己紹介記事。変動する指標総数はカバーに載せない。人物は本人の肖像でなく汎用案内役とする。 2026-10-15ユーザー指示で人物・キャラクターを使わず、道具を主役に変更。 2026-10-23再確認。 2026-10-23再確認。"
+      "evidence": "https://note.com/stats47/n/na69997771fe5 2026-10-15公開本文確認。県庁で統計を扱った経験、47都道府県のランキング・地域プロファイル・テーマ別ダッシュボードを紹介する自己紹介記事。変動する指標総数はカバーに載せない。人物は本人の肖像でなく汎用案内役とする。 2026-10-15ユーザー指示で人物・キャラクターを使わず、道具を主役に変更。 2026-10-23再確認。 2026-10-23再確認。 2026-12-02 オーナー決定: 経歴の肩書き「元県庁職員」を対外的な訴求に使わない。記事タイトルは同日「【自己紹介】ばらばらの公的統計を、使える形に。都道府県統計サイト「stats47」」へ変更済み。"
     }
   },
   "revisions": [
@@ -267,6 +267,51 @@
           "policyId": "NCP-001",
           "policyVersion": 4,
           "planSha256": "cacebd65b6a06281219a1133c0188793160143d3e5e7e1718c73448e2a2d4574"
+        }
+      }
+    },
+    {
+      "sha256": "1e9396dc644987a496e43549e8153125119a2dd74d130d65285a47615e46ddda",
+      "storage": {
+        "provider": "r2-private",
+        "bucket": "stats47-private",
+        "key": "note/covers/pinned-intro/revisions/1e9396dc644987a496e43549e8153125119a2dd74d130d65285a47615e46ddda.png"
+      },
+      "bytes": 1711473,
+      "id": "1e9396dc644987a496e43549e8153125119a2dd74d130d65285a47615e46ddda",
+      "kind": "candidate",
+      "version": "pop-NCP-001-v4-5c9d6841c1d3",
+      "createdAt": "2026-12-02T02:31:28.701Z",
+      "width": 1280,
+      "height": 670,
+      "quality": {
+        "textBounds": "pass",
+        "textOverlap": "pass",
+        "evidenceSha256": "40f32cca3f10482034d798071af4ad626de70190bfe1b3fd83c1b1916041ded4"
+      },
+      "review": {
+        "status": "pass",
+        "reason": "2026-12-02 オーナーが候補画像を見て採用を承認。原寸と幅320pxで掲載文字6点が指定どおり、誤字・追加文言・文字切れ・重なりなし。経歴の肩書きは無い。無人のノートと資料フォルダー。",
+        "reviewedAt": "2026-12-02T02:31:39.989Z"
+      },
+      "provenance": {
+        "renderer": "note-imagegen-cover-v1",
+        "sourceUrl": null,
+        "sourceSha256": null,
+        "input": {
+          "sha256": "40f32cca3f10482034d798071af4ad626de70190bfe1b3fd83c1b1916041ded4",
+          "storage": {
+            "provider": "r2-private",
+            "bucket": "stats47-private",
+            "key": "note/covers/pinned-intro/inputs/40f32cca3f10482034d798071af4ad626de70190bfe1b3fd83c1b1916041ded4.json"
+          },
+          "bytes": 9587
+        },
+        "production": {
+          "id": "NCI-00349",
+          "policyId": "NCP-001",
+          "policyVersion": 4,
+          "planSha256": "5c9d6841c1d3db3a2986e4c68006d22d28b9471a081376d4c2609487de3889cb"
         }
       }
     }
