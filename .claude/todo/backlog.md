@@ -42,6 +42,8 @@ updated: 2026-11-01
 - **証拠 (2026-12-03)**: 是正キュー (`data/ai-content/remediation/LATEST.md`) の `missing` は 11-17 の 445 件から 12-01 の 454 件へと、2 週間減っていない。原因は、日次の Gemini 生成が 1 日 3 件 (通過 0〜3 件) と少ないこと、候補が「全国平均」の監査で落ち続けていたこと、`--next` が表示回数の順で年が古いだけのページを先に並べていたこと。
 - **済み (d8b9ed440)**: 生成の直後に「全国平均」を呼び名へ置き換える処理を足し、`--next` で `missing` を先に並べるようにした。
 - **済み (2026-12-03)**: 手動の 10 件の run (46972772454) は 7 件が通って公開、落ちた 3 件は Gemini の HTTP 503 で、`quota_failures` 0・費用 $0。日次の既定を 3 件から 10 件に上げた。定型文の生成経路はオーナー判断で削除した。
+- **2026-12-03 (86b7ec639)**: 毎朝の生成を Mac の日次タスクの段 `ai-content` (`scripts/scheduled/ai-content-daily.sh`) へ移し、Claude のスケジュール済みタスク `stats47-daily` (毎朝 09:05) が起こす形にした。この Mac の launchd の日次タスクは外した。CI の定期実行の削除が効くのは main への反映後で、それまでは CI も 1 日 3 件で動く。
+- **オーナーの作業**: `/Users/mini/stats47/.env.local` に `GEMINI_API_KEY` (無料枠の Google AI Studio の鍵) を置く。12-03 の試運転は鍵が無く生成 0 件で止まった。MacBook 側でも `bash scripts/scheduled/daily-task.sh uninstall` を 1 回実行する。
 - **次**: 隔離された表示回数の大きい 10 件は、`keys` を指定した run で作り直す。それでも落ちる key は、ローカルの Claude のバッチで作り直す。
 - **完了条件**: `build-ai-content-queue.mjs` の `missing` が 0 件。
 
