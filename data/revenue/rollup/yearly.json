@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "grain": "year",
+  "rows": [
+    {
+      "period": "2026",
+      "channel": "adsense",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "status": "partial",
+      "expectedDays": 365,
+      "coveredDays": 173,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": true,
+      "kinds": {
+        "earnings": {
+          "quantity": 0,
+          "amountYen": 4432
+        },
+        "impressions": {
+          "quantity": 135359,
+          "amountYen": 0
+        },
+        "page-views": {
+          "quantity": 104465,
+          "amountYen": 0
+        },
+        "clicks": {
+          "quantity": 757,
+          "amountYen": 0
+        }
+      },
+      "products": {}
+    },
+    {
+      "period": "2026",
+      "channel": "kdp",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "status": "partial",
+      "expectedDays": 365,
+      "coveredDays": 90,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": true,
+      "kinds": {
+        "free-orders": {
+          "quantity": 0,
+          "amountYen": 0
+        },
+        "paid-orders": {
+          "quantity": 1,
+          "amountYen": 0
+        },
+        "royalty-estimate": {
+          "quantity": 0,
+          "amountYen": 159
+        }
+      },
+      "products": {
+        "K-S2-03": {
+          "revenueYen": 159,
+          "orders": 1
+        }
+      }
+    },
+    {
+      "period": "2026",
+      "channel": "a8",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "status": "partial",
+      "expectedDays": 365,
+      "coveredDays": 123,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026",
+      "channel": "rakuten",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "status": "partial",
+      "expectedDays": 365,
+      "coveredDays": 335,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": false,
+      "kinds": {
+        "clicks": {
+          "quantity": 56,
+          "amountYen": 0
+        }
+      },
+      "products": {}
+    }
+  ]
+}
