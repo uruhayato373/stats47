@@ -35,7 +35,6 @@ export function KpiTree() {
           KPI ツリー {summary.week} <Freshness iso={summary.generatedAt} />
         </>
       }
-      note={`比較は ${summary.compareWeek} (4 週前・窓が重ならない値)。★ = 今月の重点レーン。目標は期日と根拠の計算式がある KPI だけに置く。`}
     >
       <DataTable columns={["階層", "KPI", "今週", "比較", "目標", "状態", "施策"]}>
         {summary.nodes.map((n) => {
@@ -58,7 +57,7 @@ export function KpiTree() {
               </Cell>
               <Cell>
                 <StatusBadge tone={status.tone}>{status.label}</StatusBadge>
-                {n.note ? <p className="mt-1 text-xs text-muted-foreground">{n.note}</p> : null}
+                {n.note && n.status !== "ok" ? <p className="mt-1 text-xs text-muted-foreground">{n.note}</p> : null}
               </Cell>
               <Cell nowrap>
                 {n.improvements.length ? (

@@ -36,14 +36,9 @@ export function KpiHeadline() {
   if (hasError(summary)) return <ErrorNote error={summary.error} />;
   const revenue = readWeeklyRevenue(summary.week);
   const focus = summary.nodes.filter((n) => n.focus);
-  // 合計に入るチャネルは週ごとに変わる (日別の明細が週を覆えば A8・楽天も週の値になる) ので、注記は実際の内訳から作る
-  const inTotal = hasError(revenue) ? [] : revenue.channels.filter((c) => c.inTotal).map((c) => c.label);
-  const outside = hasError(revenue) ? [] : revenue.channels.filter((c) => !c.inTotal).map((c) => `${c.label} (${c.id === "kdp" ? "ロイヤリティ見積り" : "月累計"})`);
-  const kgiNote = `合計は ${inTotal.join("・") || "—"} の週の値を足す。${outside.length ? `${outside.join("・")} は合計に入れず別に並べる。` : ""}チャネルごとの根拠・判定不能の理由は売上の画面。`;
-
   return (
     <>
-      <Section id="kgi" title={`KGI: 週次収益 ${summary.week}`} note={kgiNote}>
+      <Section id="kgi" title={`KGI: 週次収益 ${summary.week}`}>
         {hasError(revenue) ? (
           <ErrorNote error={revenue.error} />
         ) : (
@@ -53,7 +48,7 @@ export function KpiHeadline() {
                 label={`週次収益 (${revenue.weekStart}〜${revenue.weekEnd})`}
                 value={revenue.status === "ok" ? yen(revenue.totalYen ?? 0) : "判定不能"}
                 tone={revenue.status === "ok" ? "neutral" : "warn"}
-                sub={revenue.status === "ok" ? inTotal.join(" + ") : `判定できた分 ${yen(revenue.measuredYen)}`}
+                sub={revenue.status === "ok" ? undefined : `判定できた分 ${yen(revenue.measuredYen)}`}
               />
               {revenue.channels
                 .filter((c) => c.inTotal)
@@ -63,7 +58,7 @@ export function KpiHeadline() {
                     label={c.label}
                     value={c.status === "ok" ? yen(c.yen ?? 0) : "判定不能"}
                     tone={c.status === "ok" ? "neutral" : "warn"}
-                    sub={c.detail}
+                    sub={c.status === "ok" ? undefined : c.detail}
                   />
                 ))}
             </Grid>
@@ -71,7 +66,7 @@ export function KpiHeadline() {
         )}
       </Section>
 
-      <Section id="focus-kpi" title="重点 KPI" note={`★ = 今月の重点レーン。増減は ${summary.compareWeek} (4 週前) との比較。`}>
+      <Section id="focus-kpi" title="重点 KPI">
         <Grid min="sm">
           {focus.map((n) => (
             <StatCard
