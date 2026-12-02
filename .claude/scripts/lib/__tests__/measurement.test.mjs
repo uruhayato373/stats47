@@ -518,5 +518,9 @@ test('note の販売履歴は日 × 記事の行にまとめ、購入者名の�
   assert.throws(() => parseNoteSalesHistory([{ month: '2026-10', complete: true, items: [{ url, date: '2026-10-05', priceYen: 300, buyer: 'x' }] }, pages[1]], range), /report_schema_changed/);
   // 取得側はブラウザの外へ URL・日付・金額だけを出す
   const code = readFileSync('.claude/scripts/measurement/note-sales.mjs', 'utf8');
-  assert.match(code, /return \{ url: link \? link\.href\.split\('\?'\)\[0\] : null, date: .*\n\s+priceYen: /);
+  assert.match(code, /return \[\{ url: link \? link\.href\.split\('\?'\)\[0\] : null, date: .*\n\s+priceYen: /);
+  // 金額は「300円」だけを持つ要素から読む。購入 1 件の要素全体の文字では時刻 (13:53) と金額がつながり、
+  // 「53300円」と読んで ¥53,300 を書いていた (2026-12-02。API の締め額 ¥300 と照合して発見)
+  assert.match(code, /PRICE_ONLY\.exec\(prices\[0\]\.textContent/);
+  assert.doesNotMatch(code, /PRICE\.exec\(node\.textContent/);
 });

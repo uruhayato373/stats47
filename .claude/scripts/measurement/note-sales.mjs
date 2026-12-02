@@ -56,17 +56,23 @@ async function readSalesHistory(page, today) {
           if (PRICE.test(node.textContent ?? '')) { blocks.add(node); break; }
         }
       }
-      const items = [...blocks].map((node) => {
+      // 金額は「300円」だけを持つ要素から読む。購入 1 件の要素の textContent は「…13:53」と「300円」が区切りなしに
+      // つながり、正規表現が「53300円」と読んで ¥53,300 にしていた (2026-12-02 実測)。金額の要素が 1 つでなければ読めない扱い
+      const PRICE_ONLY = /^\s*([\d,]+)\s*円\s*$/;
+      let unreadable = 0;
+      const items = [...blocks].flatMap((node) => {
         const d = DATE.exec(node.textContent ?? '');
         const link = /** @type {HTMLAnchorElement|null} */ (node.querySelector('a[href*="/n/n"]'));
-        return { url: link ? link.href.split('?')[0] : null, date: `${d[1]}-${d[2].padStart(2, '0')}-${d[3].padStart(2, '0')}`,
-          priceYen: Number(PRICE.exec(node.textContent ?? '')[1].replace(/,/g, '')) };
+        const prices = [...node.querySelectorAll('*')].filter((el) => !el.children.length && PRICE_ONLY.test(el.textContent ?? ''));
+        if (prices.length !== 1) { unreadable++; return []; }
+        return [{ url: link ? link.href.split('?')[0] : null, date: `${d[1]}-${d[2].padStart(2, '0')}-${d[3].padStart(2, '0')}`,
+          priceYen: Number(PRICE_ONLY.exec(prices[0].textContent ?? '')[1].replace(/,/g, '')) }];
       });
       const dates = (text.match(/\d{4}年\d{1,2}月\d{1,2}日/g) ?? []).length;
       const more = [...main.querySelectorAll('button, a')].some((b) => /もっと|さらに|次へ|次のページ/.test(b.textContent));
       const empty = /購入者がいません/.test(text);
       // 画面の日時の数と取り出した件数が合わない・続きがある・0 件なのに「いません」の表示が無いときは不完全
-      return { month, complete: !more && items.length === dates && (items.length > 0 || empty), items };
+      return { month, complete: !more && unreadable === 0 && items.length === dates && (items.length > 0 || empty), items };
     }, month));
   }
   return parseNoteSalesHistory(pages, { start: `${first}-01`, end, observedAt: new Date().toISOString() });
