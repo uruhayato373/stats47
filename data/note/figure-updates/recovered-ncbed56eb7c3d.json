@@ -76,6 +76,42 @@
         "hashtags": true,
         "published": true
       }
+    },
+    {
+      "at": "2026-12-02T00:24:06.203Z",
+      "noteUrl": "https://note.com/stats47/n/ncbed56eb7c3d",
+      "images": [
+        {
+          "oldSrc": "https://assets.st-note.com/img/1796168671-Pk8dxDUIMzeSwA9rBHFp6uLV.png",
+          "newSrc": "https://assets.st-note.com/img/1796171037-9cANO3r4uLk0YJPGieWDI6mR.png",
+          "file": "../../../private/tmp/claude-501/-Users-minamidaisuke--claude-spares-spare-wxJE3w/d6d77d2e-a581-4ac7-b497-43d12bca24cc/scratchpad/two/population-density-per-km2-total-area/choropleth-map-1080x1080.png",
+          "sha256": "79171adf4d16f2d437a1781834e45888fe707127348e82b7530e8bca957eafc6",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1796168672-ed2JwM8tiAOSq7lvICZyrz9f.png",
+          "newSrc": "https://assets.st-note.com/img/1796171037-ICmREtL9gOcbaANP8KxpXJl3.png",
+          "file": "../../../private/tmp/claude-501/-Users-minamidaisuke--claude-spares-spare-wxJE3w/d6d77d2e-a581-4ac7-b497-43d12bca24cc/scratchpad/two/population-density-per-km2-total-area/chart-x-1200x630.png",
+          "sha256": "9ec29bdefb6bd19ce50637665a7b56a36e57f5b690ee91c5cc350ee75df676d0",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "oldSrc": "https://assets.st-note.com/img/1796168672-PLO7TVu4l9ZB5qM8ajbpCDcE.png",
+          "newSrc": "https://assets.st-note.com/img/1796171037-fuKQTEZ7WsCU6cMISk5HzlON.png",
+          "file": "../../../private/tmp/claude-501/-Users-minamidaisuke--claude-spares-spare-wxJE3w/d6d77d2e-a581-4ac7-b497-43d12bca24cc/scratchpad/two/population-density-per-km2-total-area/boxplot-1200x630.png",
+          "sha256": "010d83bcf3f0747ee4279b531dd76c71d4f4965b98d0df0246e158cc59641d53",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "checks": {
+        "images": true,
+        "textUnchanged": true,
+        "hashtags": true,
+        "published": true
+      }
     }
   ]
 }
