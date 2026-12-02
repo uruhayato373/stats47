@@ -35,7 +35,7 @@ node packages/ops/src/sns/promote-scheduled-x.cjs --apply     # scheduled→post
 
 - X の実投稿 URL (`post_url`) が確認済みの行だけ昇格する。時刻超過だけの行は `HOLD` として保留する。
 - 週次運用では先に X 側で実投稿 URL を照合・記録し、その後に実行する。
-- **自動化 (2026-09-23〜)**: Mac の日次タスク (launchd `com.stats47.daily-task` の 23:40 の枠 → `scripts/scheduled/x-verify-posted.sh`) が
+- **自動化 (2026-09-23〜)**: `scripts/scheduled/x-verify-posted.sh` (2026-12-03 に SNS の保留で日次タスクの配線から外した。今は手で回す) が
   `node .claude/scripts/sns/verify-x-posted.cjs --record` で X の実投稿 URL を照合し、`.local/x-posted.jsonl` に残す
   (24 時間たっても見つからない予約は通知)。台帳への反映はコミット時に `--apply` を実行する (本文 1 行目が一致した
   scheduled 行を posted + status URL にする)。Threads は CI (`sns-verify-threads-posted.yml`) が台帳まで反映し、

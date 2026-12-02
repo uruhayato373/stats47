@@ -52,8 +52,11 @@ npx tsx .claude/skills/sns/publish-threads/publish-threads.ts --from-queue
 
 ## 補充 (自動)
 
-25 件の上限があるため、10 月末までの 76 件は一度に入らない。Mac の日次タスク (launchd `com.stats47.daily-task`) が
-09:30 / 21:30 の枠で `scripts/scheduled/threads-topup.sh` を動かし、空いた枠だけを入れる (`--fill --no-ledger`)。
+> **2026-12-03 から止めている。** Threads は投稿方針の整理まで止め (12-02 オーナー判断)、日次タスクの配線から外した。
+> 再開するときは `packages/ops/src/daily-task/daily-task.mjs` の朝の枠に `threads-topup` を戻す。以下は配線していたときの説明。
+
+25 件の上限があるため、10 月末までの 76 件は一度に入らない。日次タスクが `scripts/scheduled/threads-topup.sh` を動かし、
+空いた枠だけを入れる (`--fill --no-ledger`)。
 
 - **Mac を閉じていた場合**: 時刻を過ぎて回していない枠は、次に日次タスクが起動したとき (起床時・ログイン時) に
   1 回にまとめて実行される (`packages/ops/src/daily-task/daily-task.mjs` が記録から判定する)。
@@ -64,7 +67,6 @@ npx tsx .claude/skills/sns/publish-threads/publish-threads.ts --from-queue
   専用プロファイルでログインし直す
 - 登録 / 解除 (オーナーの操作):
   ```bash
-  bash scripts/scheduled/daily-task.sh install      # 日次タスクごと登録 (Threads の補充だけの登録は無い)
   bash scripts/scheduled/daily-task.sh uninstall
   bash scripts/scheduled/daily-task.sh --slot threads-am   # 補充だけ手で 1 回
   ```

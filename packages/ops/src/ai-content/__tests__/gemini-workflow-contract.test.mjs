@@ -6,7 +6,8 @@ const daily = readFileSync(new URL("../../../../../.github/workflows/ai-content-
 const publisher = readFileSync(new URL("../../../../../.github/workflows/publish-ai-content.yml", import.meta.url), "utf8");
 
 test("Gemini日次は少量・直列・structured preflight・独立criticを固定する", () => {
-  assert.match(daily, /^  schedule:\n    - cron: "15 22 \* \* \*"/m);
+  // 毎朝の生成は Mac の日次タスク (ai-content-daily.sh) が行う。CI と二重に回さない (2026-12-03)
+  assert.doesNotMatch(daily, /^  schedule:/m);
   assert.match(daily, /github\.event_name == 'workflow_dispatch' && inputs\.verify_only\) \|\| vars\.GEMINI_FREE_TIER_VERIFIED == 'true'/);
   assert.match(daily, /ref: \$\{\{ inputs\.verify_only && github\.ref_name \|\| 'develop' \}\}/);
   assert.match(daily, /verify_only:[\s\S]*?default: true/);

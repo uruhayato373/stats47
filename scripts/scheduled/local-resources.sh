@@ -3,11 +3,11 @@
 # generated-cache/scratch cleanup (daily) and the storage audit (every 30 days).
 # No persistent process; each run exits. Windows uses Task Scheduler (the .ps1).
 #
-# On macOS this is not registered on its own any more (2026-11-30): the single launchd job
-# com.stats47.daily-task (scripts/scheduled/daily-task.sh) calls `run` in its 09:00 slot.
+# On macOS this is not registered on its own: the daily task (scripts/scheduled/daily-task.sh, woken every
+# morning by the Claude scheduled task stats47-daily since 2026-12-03) calls `run` in its morning slot.
 #
 #   bash scripts/scheduled/local-resources.sh run       # what the daily task runs (cadence-aware)
-#   bash scripts/scheduled/local-resources.sh install   # same as: bash scripts/scheduled/daily-task.sh install
+#   bash scripts/scheduled/local-resources.sh install   # registers git maintenance only (the daily run is the Claude task)
 #   bash scripts/scheduled/local-resources.sh remove    # unregister the old com.stats47.local-resources agent
 set -euo pipefail
 
@@ -20,7 +20,9 @@ NODE_PATH_BIN="${NODE_PATH_BIN:-$(command -v node)}"
 
 case "$ACTION" in
   install)
-    exec bash "$REPO/scripts/scheduled/daily-task.sh" install
+    git -C "$REPO" maintenance start
+    echo "git maintenance registered. The daily run is the Claude scheduled task stats47-daily (daily-task.sh)."
+    exit 0
     ;;
   remove)
     launchctl unload "$PLIST" 2>/dev/null || true

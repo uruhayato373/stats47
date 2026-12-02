@@ -196,11 +196,11 @@ export default function MacSchedulePage() {
             </>
           ) : (
             <p className="text-sm text-muted-foreground">
-              まだ記録が無い。<code className="font-mono text-xs">bash scripts/scheduled/daily-task.sh install</code> で登録した Mac で、最初の回が終わると出る。
+              まだ記録が無い。Claude のスケジュール済みタスク <code className="font-mono text-xs">stats47-daily</code> を登録した Mac で、最初の回が終わると出る。
             </p>
           )}
           <p className="text-xs text-muted-foreground">
-            launchd の登録は <code className="font-mono text-xs">com.stats47.daily-task</code> の 1 本 (09:00 / 09:30 / 21:30 / 23:40)。1 段が落ちても次の段へ進み、1 回の実行で記録を 1 行 (
+            毎朝 Claude のスケジュール済みタスク <code className="font-mono text-xs">stats47-daily</code> が起こす (2026-12-03 に launchd の登録をやめた)。1 段が落ちても次の段へ進み、1 回の実行で記録を 1 行 (
             <code className="font-mono text-xs">{DAILY_TASK_RECORD}</code>) と通知を 1 通出す。各段のログは <code className="font-mono text-xs">~/Library/Logs/stats47/&lt;段&gt;.log</code>。
             1 枠だけ手で回すには <code className="font-mono text-xs">bash scripts/scheduled/daily-task.sh --slot morning</code> (表示だけなら <code className="font-mono text-xs">--dry-run</code>)。
           </p>
@@ -225,7 +225,7 @@ export default function MacSchedulePage() {
           {v.strayInstalled.length ? (
             <p className="text-xs text-muted-foreground">
               定義に無い登録: {v.strayInstalled.map((f) => <code key={f} className="mr-2 font-mono text-xs">{f}</code>)}
-              (リポジトリから消した定義が Mac に残っている可能性がある。2026-11-30 に日次タスクへまとめた旧 5 本は <code className="font-mono text-xs">bash scripts/scheduled/daily-task.sh install</code> が外す。ほかは <code className="font-mono text-xs">launchctl bootout gui/$(id -u)/&lt;Label&gt;</code>)
+              (リポジトリから消した定義が Mac に残っている可能性がある。旧日次タスクと 2026-11-30 以前の 5 本は <code className="font-mono text-xs">bash scripts/scheduled/daily-task.sh uninstall</code> が外す。ほかは <code className="font-mono text-xs">launchctl bootout gui/$(id -u)/&lt;Label&gt;</code>)
             </p>
           ) : null}
           <p className="text-xs text-muted-foreground">

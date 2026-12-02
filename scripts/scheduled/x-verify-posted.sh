@@ -1,6 +1,6 @@
 #!/bin/bash
 # X の公開済み確認 (ローカル Mac 限定 — X はログインしないとプロフィールが 403 になり CI で読めないため)。
-# 日次タスク (daily-task.sh・launchd com.stats47.daily-task) が毎晩 23:40 の枠で呼ぶ。
+# 2026-12-03 に SNS の保留で日次タスクの配線から外した (再開するときは packages/ops/src/daily-task/daily-task.mjs の朝の枠へ戻す)。 手で回すときは直接このスクリプトを呼ぶ。
 # 時刻を過ぎて回していない枠は、次に日次タスクが起動したとき (起床時・ログイン時) に 1 回だけ回る。
 #
 # 確認できた status URL は .local/x-posted.jsonl (git 管理外) に残すだけで、git も R2 も触らない

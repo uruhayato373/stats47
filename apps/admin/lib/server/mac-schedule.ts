@@ -17,7 +17,7 @@ import { wrap } from "./state-io";
  *     3 本が、リポジトリだけ直して Mac では旧時刻のまま動いていたため)
  *   - 結果: ~/Library/Logs/stats47/<名前>.log の `=== <時刻> [<名前>] start / ok / FAILED rc=N ===` (_common.sh の log_run が書く)
  * 週次の取得 (npm run weekly:collect = scripts/scheduled/weekly-saturday.sh。2026-11-08 から launchd ではなく週次レビューの最初に手で回す) は段ごとのログと、週次監査の要約 .local/weekly-audits/<日付>/summary.json も読む。
- * 毎日の定期実行は 2026-11-30 から launchd の 1 本 (com.stats47.daily-task) で、どの段がいつ通ったかは日次タスクの記録
+ * 毎日の定期実行は 2026-12-03 から Claude のスケジュール済みタスク stats47-daily が daily-task.sh を起こす形で、どの段がいつ通ったかは日次タスクの記録
  * .local/daily-task/runs.jsonl (1 回の実行で 1 行。packages/ops/src/daily-task/daily-task.mjs が書く) を読む。
  */
 
@@ -82,7 +82,7 @@ export interface MacSchedule {
   jobs: MacJob[];
   /** リポジトリに定義が無いのに、この Mac に stats47 の名前で登録されているもの (2026-11-30 に日次タスクへまとめた旧 5 本が残っている場合を含む) */
   strayInstalled: string[];
-  /** 日次タスク (com.stats47.daily-task) の記録から読んだ、最後の 1 回と段ごとの最後の結果 */
+  /** 日次タスク (daily-task.mjs) の記録から読んだ、最後の 1 回と段ごとの最後の結果 */
   daily: DailyTaskView;
   saturday: {
     /** 週次の取得 (npm run weekly:collect) 全体の最後の結果。weekly-saturday.log を読む (2026-11-08 から手動) */

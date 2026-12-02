@@ -522,9 +522,9 @@ localhost 専用・127.0.0.1 bind 固定。2026-07-16 に旧 node:http 実装か
 
 ## 5.6 予約中の投稿画像の週次確認 (2026-09-23〜)
 
-次の 8 日間に予約・下書きがある X / Threads / Instagram 投稿の画像と本文を、毎週日曜 09:00 に Mac の日次タスク
-(launchd `com.stats47.daily-task` の朝の枠 → `scripts/scheduled/sns-image-review.sh` → `.claude/scripts/sns/review-sns-images.ts`) が確認する
-(2026-11-30 に日曜 07:30 の単独の登録から移した)。
+次の 8 日間に予約・下書きがある X / Threads / Instagram 投稿の画像と本文を、`scripts/scheduled/sns-image-review.sh` →
+`.claude/scripts/sns/review-sns-images.ts` が確認する。2026-12-03 に SNS を投稿方針の整理まで止めたので、Mac の日次タスクの配線から外した
+(Threads の補充・X の公開済み確認も同じ。再開するときは `packages/ops/src/daily-task/daily-task.mjs` の朝の枠へ戻す)。
 **CI でなく Mac で動かすのは、X / Threads の画像をこの Mac で作り `.local/r2/sns/` から上げるため**
 (作業コピーは 30 日で消える。正本は private R2 の `sns-assets/` で、確認ジョブと `publish-x` / `publish-threads` はローカルに無ければそこから照合つきで戻す。2026-11-08)。
 

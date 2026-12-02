@@ -267,7 +267,9 @@ quarantine は持たない。
 > 解説を 1 件も生成していなかった (`data/ai-content/history.csv`)。新しい無料枠キーで1件の実生成・監査・審査が通るまで、
 > 日次 job は repository variable `GEMINI_FREE_TIER_VERIFIED` で skip する。手動確認は `verify_only=true` で行い、git/R2 へ公開しない。
 
-`ai-content-gemini-daily.yml` を日次 07:15 JST に実行する (無料枠確認までは skip)。既定 10 件 (2026-12-03 に 3 件から上げた。根拠は手動の 10 件の run で quota の失敗 0・費用 $0。落ちた 3 件は Gemini の HTTP 503)、並列数 1、
+**2026-12-03 から、毎朝の生成は Mac の日次タスクの段 `ai-content` (`scripts/scheduled/ai-content-daily.sh`。Claude のスケジュール済みタスク `stats47-daily` が起こす) が行う。** 生成・監査・審査・記録は下の CI と同じスクリプトで、専用 clone `~/stats47-measurement` で動かし、通過分を送り箱に置いて develop へ push する (push を受けた `publish-ai-content.yml` が R2 へ出す)。鍵は作業フォルダの `.env.local` の `GEMINI_API_KEY`。`ai-content-gemini-daily.yml` は定期実行を外し、`keys` を指定した作り直しと確認のための手動の起動だけに残した。以下の段の説明は両方に共通する。
+
+`ai-content-gemini-daily.yml` は 2026-12-02 まで日次 07:15 JST に実行していた (無料枠確認までは skip)。既定 10 件 (2026-12-03 に 3 件から上げた。根拠は手動の 10 件の run で quota の失敗 0・費用 $0。落ちた 3 件は Gemini の HTTP 503)、並列数 1、
 `gemini-3.5-flash-lite` 固定。件数をさらに上げるのは、`history.csv` の `quota_failures` が 0 のままであることを確かめてから。2026-11-01 の無料枠キーでは `gemini-2.5-flash-lite` が structured 実生成で HTTP 404 だったため切り替えた。実行経路は次の通り。
 
 1. `build-ai-content-queue.mjs --scope all` で R2 から対象を再導出する。

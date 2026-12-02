@@ -12,9 +12,11 @@ name: 🤖 Ranking AI Content / Gemini daily
 # 2026-10-11 定期実行を停止した: 48 run 中 44 run が billing / HTTP 402 で止まり生成 0 件。
 # 新しい無料枠キーで verify_only=true・limit=1 の実生成が PASS した後だけ、
 # repository variable GEMINI_FREE_TIER_VERIFIED=true で schedule job を有効にする。
+#
+# 2026-12-03 に定期実行 (schedule) を外した。毎朝の生成は Mac の日次タスクの段 ai-content
+# (scripts/scheduled/ai-content-daily.sh。Claude のスケジュール済みタスク stats47-daily が起こす) が同じスクリプトで行う。
+# ここは keys を指定した作り直しや確認のための手動の起動だけに残す。
 on:
-  schedule:
-    - cron: "15 22 * * *" # 07:15 JST
   workflow_dispatch:
     inputs:
       limit:
