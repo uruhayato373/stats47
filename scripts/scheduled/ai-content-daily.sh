@@ -7,6 +7,9 @@
 # 計測の取得と同じ定期実行専用の clone ($CLONE_DIR) で動かす。Gemini の鍵は $PROJECT_DIR/.env.local の GEMINI_API_KEY を
 # dotenv が読む (値はログに出さない)。push のコミットには CI を止める印を付けない (付けると公開の workflow が動かない)。
 #
+# 手で特定のキーを作り直す: STATS47_AI_CONTENT_KEYS=key1,key2 bash scripts/scheduled/ai-content-daily.sh
+# 件数を変える: STATS47_AI_CONTENT_LIMIT=N (既定 10)
+#
 # 終了コード: 0 = 1 件以上通って push した / 対象なし、1 = 通過 0 件・鍵なし・push の失敗
 
 source "$(dirname "$0")/_common.sh"
@@ -42,7 +45,12 @@ mkdir -p "$WORK"
 rm -f "$WORK"/*.json "$WORK"/targets.txt
 
 node .claude/scripts/ai-content/build-ai-content-queue.mjs --scope all
-node .claude/scripts/ai-content/build-ai-content-queue.mjs --no-build --next "$LIMIT" > "$WORK/targets.txt"
+if [ -n "${STATS47_AI_CONTENT_KEYS:-}" ]; then
+  # 手で作り直すキーを指定したとき (隔離されたキーも含めて、指定どおりに回す)
+  echo "$STATS47_AI_CONTENT_KEYS" | tr ', ' '\n\n' > "$WORK/targets.txt"
+else
+  node .claude/scripts/ai-content/build-ai-content-queue.mjs --no-build --next "$LIMIT" > "$WORK/targets.txt"
+fi
 KEYS=$(sed '/^$/d' "$WORK/targets.txt" | paste -sd, -)
 if [ -z "$KEYS" ]; then
   echo "作り直しの対象なし"
