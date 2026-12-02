@@ -364,7 +364,7 @@ export function summarizeDataQuality(audit) {
  * 売上を自動で取り込む経路が無い。よって記録 0 件でも販売中の商品があれば 0 件と書かず判定不能にする
  * (週次 Issue の productRevenueLine と同じ扱い)。
  */
-export function summarizePaidPurchases({ ledger, liveProductCount, weekStart, weekEnd, revenueHistory = null }) {
+export function summarizePaidPurchases({ ledger, liveProductCount, weekStart, weekEnd, revenueHistory = null, daily = [] }) {
   const observations = Array.isArray(ledger?.observations) ? ledger.observations : null;
   if (observations == null) return { status: "missing", value: null, note: "sales-ledger.json が無い" };
   const inWeek = observations.filter((o) => typeof o?.periodEnd === "string" && o.periodEnd >= weekStart && o.periodEnd <= weekEnd);
@@ -372,8 +372,8 @@ export function summarizePaidPurchases({ ledger, liveProductCount, weekStart, we
     const total = inWeek.reduce((sum, o) => sum + (Number(o.netRevenueYen) || 0), 0);
     return { status: "ok", value: `${inWeek.length} 件・¥${total.toLocaleString("ja-JP")}` };
   }
-  if (revenueHistory) {
-    const week = weeklyProductRevenue({ revenueHistory, weekStart, weekEnd });
+  if (revenueHistory || daily.length > 0) {
+    const week = weeklyProductRevenue({ revenueHistory, weekStart, weekEnd, daily });
     const detail = Object.entries(week.channels).map(([name, r]) => describeChannel(name, r)).join(" / ");
     if (week.status === "ok") return { status: "ok", value: `${week.count ?? "件数不明"}${week.count == null ? "" : " 件"}・¥${week.yen.toLocaleString("ja-JP")}`, note: detail };
     return { status: "unmeasurable", value: null, note: detail };

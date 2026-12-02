@@ -2,8 +2,9 @@
  * 商品の週次実売 (純関数)。週次 Issue の NSM 節 (nsm-revenue-lines.mjs) と KPI ツリーの「有料購入」
  * (measurement-cycle.mjs) が同じ計算を使う。
  *
- * 入力 `revenueHistory` は認証付き収集が毎日足す `data/authenticated/revenue-history.json`
- * (summarize.mjs が書く)。チャネルごとに意味が違うので、足し方もチャネルごとに固定する。
+ * 第一の入力は収益の明細 `data/revenue/daily` (日 × 商品 × 種類)。その週の 7 日を明細が覆うチャネルは明細の集計を使う。
+ * 覆わないときだけ、取得 1 回につき 1 点の `data/authenticated/revenue-history.json` (summarize.mjs が書く) に戻る。
+ * revenue-history はチャネルごとに意味が違うので、足し方もチャネルごとに固定する。
  * - kdp      … Reports の日別「電子書籍ロイヤリティ見積り」と有料注文数。7 日そろった週だけ合計する。
  *              見積りは確定ロイヤリティではないので金額は週次の合計に入れない (オーナー契約・
  *              AUTHENTICATED-MEASUREMENT-ACTIVATION-01 の停止条件)。有料注文数だけを件数に入れる
@@ -14,6 +15,8 @@
  *
  * 欠測は 0 にしない。判定できない理由を note に書き、status を unmeasurable にする。
  */
+
+import { summarizePeriod } from "./revenue-rollup.mjs";
 
 export const REVENUE_CHANNELS = ["kdp", "note"];
 
@@ -58,15 +61,32 @@ function noteWeek(entries, { weekStart, weekEnd }) {
 }
 
 /**
+ * 収益の明細 (data/revenue/daily) がその週の 7 日を覆っていれば、明細の集計を使う。覆っていなければ null
+ * @param {Array<object>} daily
+ * @param {string} channel
+ * @param {{ weekStart: string, weekEnd: string }} window
+ * @returns {ChannelWeek|null}
+ */
+function dailyWeek(daily, channel, { weekStart, weekEnd }) {
+  const d = summarizePeriod(daily, { channel, start: weekStart, end: weekEnd });
+  if (d.status !== "ok") return null;
+  if (channel === "kdp") {
+    return { status: "ok", yen: d.revenueYen ?? 0, count: d.orders, basis: "日別の明細 7 日分・ロイヤリティ見積り・合計に含めない", estimate: true };
+  }
+  return { status: "ok", yen: d.revenueYen ?? 0, count: d.orders, basis: `日別の明細 7 日分${d.provisional ? "・未確定を含む" : ""}` };
+}
+
+/**
  * @typedef {{ status: "ok"|"unmeasurable", yen?: number, count?: number|null, basis?: string, note?: string, estimate?: boolean }} ChannelWeek
- * @param {{ revenueHistory: object|null, weekStart: string, weekEnd: string }} input
+ * @param {{ revenueHistory: object|null, weekStart: string, weekEnd: string, daily?: Array<object> }} input
+ *   daily は収益の明細の全 doc。明細で 7 日がそろうチャネルは明細を使い、そろわないときだけ revenueHistory に戻る
  * @returns {{ channels: Record<string, ChannelWeek>, status: "ok"|"unmeasurable", yen: number|null, count: number|null }}
  */
-export function weeklyProductRevenue({ revenueHistory, weekStart, weekEnd }) {
+export function weeklyProductRevenue({ revenueHistory, weekStart, weekEnd, daily = [] }) {
   const window = { weekStart, weekEnd };
   const channels = {
-    kdp: kdpWeek(entriesOf(revenueHistory, "kdp"), window),
-    note: noteWeek(entriesOf(revenueHistory, "note"), window),
+    kdp: dailyWeek(daily, "kdp", window) ?? kdpWeek(entriesOf(revenueHistory, "kdp"), window),
+    note: dailyWeek(daily, "note", window) ?? noteWeek(entriesOf(revenueHistory, "note"), window),
   };
   const all = Object.values(channels);
   const complete = all.every((c) => c.status === "ok");

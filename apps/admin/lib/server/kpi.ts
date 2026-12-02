@@ -168,7 +168,7 @@ export function readWeeklyProductRevenue(): Wrapped<WeeklyProductRevenue> {
     wrap(() => {
       const history = fileExists(REVENUE_HISTORY) ? readJson<{ entries?: { date: string }[] }>(REVENUE_HISTORY) : null;
       const window = lastCompletedWeek();
-      const week = weeklyProductRevenue({ revenueHistory: history, ...window });
+      const week = weeklyProductRevenue({ revenueHistory: history, ...window, daily: readDailyRevenue() });
       const entries = history?.entries ?? [];
       return {
         ...window,

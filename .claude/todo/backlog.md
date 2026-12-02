@@ -287,17 +287,14 @@ updated: 2026-11-01
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:node --test packages/ops/src/metrics/__tests__/revenue-rollup.test.mjs] [起票:2026-11-14] [領域:管理] [進行中]
 
 - **方針 (2026-11-14 オーナー決定)**: 売上は販売元のレポートの粒度のまま、日 × 商品 × 種類の明細を `data/revenue/daily/<チャネル>-<年月>.json` (台帳 `revenue.daily`・Schema 付き) に持ち、週・月・年は `revenue-rollup.mjs` の集計で作る。明細も git に置く。週次レビューはこの Mac のスケジュール済みタスク (X 返信の承認リストと同じ方式) にし、最後まで自動で進める。計画の全文は `~/.claude/plans/gentle-strolling-tide.md`。
-- **済み**: 明細の Schema・カタログの行・集計の関数。
+- **済み (2026-12-02)**: 5 チャネルの明細を取る経路と過去分。週次の判定 (`product-revenue.mjs`・管理画面 `/revenue`・週次 Issue・KPI の有料購入) は明細から出し、明細が週を覆わないときだけ `revenue-history.json` に戻る。集計 `data/revenue/rollup/` と AdSense の明細の書き込みは `measurement-collect-local.sh` が毎週作る。明細の範囲: Kindle 2026-09-03〜 (「ロイヤリティの見積り」の期間指定。画面は約 90 日前までで、それより前は `sales-ledger.json` の月別の確定だけ)・楽天 2026-01-01〜・A8 2026-08-01〜 (stats47 だけの日別は取れないので、サイト別の通算 0 円を根拠に行なし)・AdSense 2026-05-24〜11-21 (08-20〜28 は旧アカウントで記録も API の鍵も無く未計測)。過去分の入口は `backfill-revenue.mjs`。
 - **次**:
-  1. **Kindle の取得期間を「昨日」から直近 35 日に替える。** パーサ (`parseKdpReport`) は日付の範囲に対応済み。レポート画面でどのタブ・期間指定を選ぶと日別・書籍別の xlsx が落ちるかは、ログインした画面で確かめる (`collectKdpReport`)。それまでは週 1 回の取得で 1 日分しか明細に入らず、有料購入は判定不能のまま。
-  2. **note の明細を実取得で確かめる。** 販売履歴 (`/dashboard/sales?datespan=YYYYMM`。購入 1 件ごとに記事の URL・日時・金額) を当月と前月の 2 か月分読み、日 × 記事の行にする実装は入れた (`note-sales.mjs`・`parseNoteSalesHistory`)。購入者名はブラウザの外へ出さない。売上は閲覧数の取得より先に読む順へ替えた (再確認が約 30 分で切れるため)。画面の構造は 2026-07 の 1 件でしか確かめていないので、次の土曜の取得で `data/authenticated/latest.json` の note の `dailyRows` と `dailyCode` を読み、行が入ることを確かめる。購入が多い月の続きの表示 (ページ送り) は未確認で、検出したら不完全として書かない作り。
-  3. AdSense の日別 (API)、A8・楽天の日別を明細に入れる。入れば「月累計なので合計に入れない」の但し書きが外れる。
-  4. 集計の生成物 `data/revenue/rollup/{weekly,monthly,yearly}.json` を書くスクリプトと、管理画面 `/revenue` の週・月・年・商品別の表。`summarizePaidPurchases` を明細の集計に替え、`revenue-history.json` への依存を外す。
-  5. スケジュール済みタスク `stats47-weekly-review` を作り、1 回通す。本体は sonnet・medium、判断は `strategy-advisor` へ 1 回、収集用の agent は起動しない。`weekly-review`・`weekly-plan` の SKILL.md を無人で進める形に直す。初回のトークンを `model-usage` で記録する。
+  1. **note の過去分を入れる (オーナーの操作が要る)。** 売上の画面の前のパスワード再確認が、キーチェーンでの自動入力で通らなかった (2026-12-02。`.local/authenticated-measurement/note.autologin-failed`)。オーナーが `node packages/ops/src/measurement/refresh-session.mjs note --wait-human` で再確認したあと 30 分以内に `node .claude/scripts/measurement/bootstrap-session.mjs note` と `node .claude/scripts/measurement/backfill-revenue.mjs note --from-month 2025-12` を通す (`admin-read-guard.mjs --allow` が要る)。続きの表示 (「もっと見る」) を押す処理は入れたが実機で未確認。
+  2. **AdSense の 11-22 以降**は、土曜の週次 CI が日別の記録を書いたあと、Mac の取得が明細へ入れる。12-05 の取得の後に `data/revenue/daily/adsense-2026-11.json` の範囲が 11-30 まで延びたことを確かめる。
+  3. A8 で発生があった月は日に割れず判定不能になる。発生が出たら、案件別 (program-detail) から stats47 の分を日に割れるかを決める。あわせて、週次収益の A8 は確定額を使っていて NSM の定義 (発生額) とずれている (`weekly-revenue.mjs` の a8 の行。明細が週を覆う週は発生額に置き換わる)。
+  4. スケジュール済みタスクの週次レビュー (この Mac は `stats47-weekly-review-2`) を 1 回通し、初回のトークンを `model-usage` で記録する。
 - **停止条件**: パスワード・2 段階認証・CAPTCHA を自動で通さない。欠測を 0 円で埋めない。main へのマージと本番デプロイをタスクから行わない。
 - **完了条件**: 管理画面のホームで週次収益と有料購入が金額と件数で出る週があり、土曜のタスクがレビューと計画の保存まで 1 回通った。
-- **`revenueDaily` が空の理由 (2026-11-24)**: `summarize.mjs` は取得元が `quality.daily` を渡したときだけ明細を書く。11-21 の Mac の取得 (`8512b1f34`・`data/authenticated/latest.json`) では、note の販売履歴が `revenueStatus: verification_required` (再確認を求められた) で `daily` が null、kdp は failed、a8・rakuten・gsc は `daily` を出す実装がまだ無い (次の 3)。コードの不具合ではなく認証待ち。note の再確認と kdp の再認証の後、11-28 の取得で次の 2 (note の `dailyRows`) を読む。
-- **進捗 (2026-11-25・100619188e)**: 日 × 商品の明細から週・月・年の集計を書くスクリプトとテストを足した。`data/revenue/daily` が空なので集計はまだ生成していない。残り: 取得側の 1〜3、管理画面の表、週次タスク。
 
 ### [OPENDATA-ARCHIVE-01] e-Stat 外の原本を非公開 R2 に一度だけ固定し、共通スキーマ経由で展開する
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-14] [領域:データ] [待ち:判断]

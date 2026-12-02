@@ -59,7 +59,7 @@ function dateParts(label) {
   return { year: y, month: m, day: d };
 }
 
-async function fetchReport(adsense, account, job, periodStart, periodEnd) {
+export async function fetchReport(adsense, account, job, periodStart, periodEnd) {
   const s = dateParts(periodStart);
   const e = dateParts(periodEnd);
   const res = await adsense.accounts.reports.generate({
@@ -78,7 +78,7 @@ async function fetchReport(adsense, account, job, periodStart, periodEnd) {
   return res.data;
 }
 
-function flatten(report) {
+export function flatten(report) {
   const headers = report.headers?.map((h) => h.name) || [];
   return (report.rows || []).map((row) => {
     const out = {};

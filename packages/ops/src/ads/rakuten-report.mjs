@@ -52,6 +52,35 @@ export function buildRecords({ months, overviews, rewards, observedAt }) {
   });
 }
 
+/**
+ * 日別の応答 (/api/report/monthly?date=YYYY-MM。overview=1 を付けないと日ごとの rows が返る。2026-12-02 に実機で確認) を、
+ * 収益の明細 (data/revenue/daily/rakuten-<YYYY-MM>.json) の 1 回分にする。
+ * 取得範囲はその月の 1 日〜 min(月末, end)。範囲の日が 1 日でも応答に無ければ止める (欠けた日を 0 にしない)。
+ * 発生 (sales 件数・rewards = 成果報酬の未確定額) は occurred、クリックは clicks。0 の値は行にしない。
+ * @param {{month:string, body:any, end:string, observedAt:string}} input
+ */
+export function buildDailyBatch({ month, body, end, observedAt }) {
+  if (!Array.isArray(body?.rows)) throw new Error('report_schema_changed: monthly_rows');
+  const [y, m] = month.split('-').map(Number);
+  const monthEnd = new Date(Date.UTC(y, m, 0)).toISOString().slice(0, 10);
+  const start = `${month}-01`;
+  const last = end < monthEnd ? end : monthEnd;
+  if (last < start) return null;
+  const byDate = new Map();
+  for (const r of body.rows) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(r?.date) || ![r.clicks ?? 0, r.sales ?? 0, r.amount ?? 0, r.rewards ?? 0].every(isCount)) throw new Error('report_schema_changed: monthly_row');
+    byDate.set(r.date, r);
+  }
+  const rows = [];
+  for (let d = start; d <= last; d = new Date(Date.parse(`${d}T00:00:00Z`) + 86400000).toISOString().slice(0, 10)) {
+    const r = byDate.get(d);
+    if (!r) throw new Error(`report_incomplete: rakuten_day_missing ${d}`);
+    if (r.clicks) rows.push({ date: d, channel: 'rakuten', productId: null, kind: 'clicks', quantity: r.clicks, finality: 'provisional', observedAt });
+    if (r.sales || r.rewards) rows.push({ date: d, channel: 'rakuten', productId: null, kind: 'occurred', quantity: r.sales ?? 0, amountYen: r.rewards ?? 0, finality: 'provisional', observedAt });
+  }
+  return { channel: 'rakuten', start, end: last, rows, observedAt };
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const statePath = process.env.MEASUREMENT_BROWSER_STATE_PATH || join(ROOT, '.local/playwright-rakuten-state.json');
   if (!existsSync(statePath)) { console.error('session_missing'); process.exit(1); }
@@ -84,6 +113,26 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     mkdirSync(dirname(path), { recursive: true });
     writeFileSync(path, JSON.stringify(results, null, 2) + '\n');
     console.log(JSON.stringify({ status: 'pass', months: records.map((r) => ({ month: r.month, orders: r.orders, estimatedYen: r.estimatedYen, confirmedYen: r.confirmedYen })) }));
+    // 収益の明細の入力 (--daily-out <path>)。既定は当月と前月、過去分は --daily-months YYYY-MM,YYYY-MM,... (続いた月)
+    const flag = (name) => { const i = process.argv.indexOf(name); return i > 0 ? process.argv[i + 1] : null; };
+    const dailyOut = flag('--daily-out');
+    if (dailyOut) {
+      const dailyMonths = flag('--daily-months')?.split(',') ?? months;
+      const yesterday = new Date(Date.now() + 9 * 3600000 - 86400000).toISOString().slice(0, 10);
+      const observedAt = new Date().toISOString();
+      const batches = [];
+      for (const m of dailyMonths) {
+        if (!/^\d{4}-\d{2}$/.test(m)) throw new Error('--daily-months は YYYY-MM のカンマ区切り');
+        const body = await get(`/api/report/monthly?date=${m}`);
+        if (body?.__auth) throw new Error('auth_required: api_401');
+        if (body?.__status) throw new Error('collection_failed: api_status');
+        const batch = buildDailyBatch({ month: m, body, end: yesterday, observedAt });
+        if (batch) batches.push(batch);
+      }
+      // 続いた月を 1 回分にまとめる (summarize.mjs の quality.daily は 1 回分)
+      const merged = batches.length ? { channel: 'rakuten', start: batches[0].start, end: batches.at(-1).end, rows: batches.flatMap((b) => b.rows), observedAt } : null;
+      writeFileSync(dailyOut, JSON.stringify(merged));
+    }
   } catch (error) {
     console.error(String(error.message).slice(0, 200));
     process.exitCode = 1;

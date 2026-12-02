@@ -50,7 +50,7 @@ function adsenseChannel(history, week) {
  * @returns {{ week: string, status: "ok"|"partial"|"unmeasurable", totalYen: number|null, measuredYen: number, channels: RevenueChannel[], unmeasurable: string[] }}
  */
 export function summarizeWeeklyRevenue({ week, weekStart, weekEnd, asOf, adsenseHistory, revenueHistory, authLatest, a8Results, rakutenResults, daily = [] }) {
-  const product = weeklyProductRevenue({ revenueHistory, weekStart, weekEnd });
+  const product = weeklyProductRevenue({ revenueHistory, weekStart, weekEnd, daily });
   const note = product.channels.note;
   const kdp = product.channels.kdp;
   const a8 = a8Result({ authLatest, a8Results, asOf });

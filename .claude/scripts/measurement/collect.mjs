@@ -12,6 +12,7 @@ import { kdpDailyRows } from '../../../packages/ops/src/measurement/kdp-reports.
 import { kdpMonthlyObservations } from '../../../packages/product-factory/src/sales/ledger-core.mjs';
 import { acceptedNoteGap, noteInventoryAvailable } from '../../../packages/ops/src/measurement/note-inventory.mjs';
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
+import { a8SiteSummaryInput, zeroMonthBatch } from '../../../packages/ops/src/metrics/asp-daily.mjs';
 
 const run = promisify(execFile);
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../../..');
@@ -93,9 +94,16 @@ try {
     }
     capture(`.local/a8-ui/${marker.lastRun}`);
     for (const file of ['a8-ui-last-run.json', 'a8-results.json', 'a8-report-log.json']) capture(`${datasetDir("affiliate.audits")}/${file}`);
+    // 収益の明細 (data/revenue/daily)。stats47 だけの日別は取れないので、今月の発生が 0 円なら月初〜昨日を 0 円として渡す
+    const siteRow = (JSON.parse(/** @type {any} */ (readFileSync(join(ROOT, datasetDir("affiliate.audits"), 'a8-report-log.json')))).siteSummary ?? [])
+      .find((/** @type {any} */ r) => r.period === `${yesterday.slice(0, 4)}${yesterday.slice(5, 7)}-${yesterday.slice(0, 4)}${yesterday.slice(5, 7)}`);
+    const zero = zeroMonthBatch(a8SiteSummaryInput(siteRow));
+    result.quality = { daily: zero.batch, ...(zero.reason ? { dailyCode: zero.reason } : {}) };
   } else if (name === 'rakuten') {
-    await command('packages/ops/src/ads/rakuten-report.mjs');
+    // 収益の明細 (data/revenue/daily) の入力も同じセッションで取る (当月と前月の日別)
+    await command('packages/ops/src/ads/rakuten-report.mjs', ['--daily-out', join(work, 'rakuten-daily.json')]);
     capture(datasetPath("rakuten.results"));
+    result.quality = { daily: JSON.parse(readFileSync(join(work, 'rakuten-daily.json'), 'utf8')) };
   } else if (name === 'note') {
     // 売上と販売履歴は、パスワードの再確認を通したセッションでだけ読める。再確認は約 30 分で切れるので、
     // 表紙の監査と閲覧数の取得 (合わせて十数分) より先に読む (2026-11-14。11-08 は後に読んで売上だけ落ちた)。
@@ -149,11 +157,14 @@ try {
       const monthly = JSON.parse(readFileSync(join(work, 'status.json'), 'utf8')).monthlyRoyalties;
       if (monthly?.finality !== 'finalized-monthly-royalty' || !monthly.coverage?.complete) throw new Error('report_incomplete: monthly_missing');
       const daily = status.sales;
-      const jpy = (daily?.records ?? []).filter(r => r.kind === 'estimated-ebook-royalty');
-      const dailyRevenue = daily?.coverage?.complete === true && daily.period?.start === daily.period?.end
+      // revenue-history (取得 1 回につき 1 点) には、期間で取っても最後の日 (period.end) の分だけを書く
+      const lastDay = daily?.period?.end;
+      const dayRecords = (daily?.records ?? []).filter(r => r.date === lastDay);
+      const jpy = dayRecords.filter(r => r.kind === 'estimated-ebook-royalty');
+      const dailyRevenue = daily?.coverage?.complete === true && lastDay
         && jpy.every(r => r.currency === 'JPY')
-        ? { date: daily.period.end, royaltyYen: jpy.reduce((sum, r) => sum + (r.amount ?? 0), 0),
-          paidOrders: daily.records.filter(r => r.kind === 'processed-orders').reduce((sum, r) => sum + (r.paid ?? 0), 0) }
+        ? { date: lastDay, royaltyYen: jpy.reduce((sum, r) => sum + (r.amount ?? 0), 0),
+          paidOrders: dayRecords.filter(r => r.kind === 'processed-orders').reduce((sum, r) => sum + (r.paid ?? 0), 0) }
         : null;
       // 収益の明細 (data/revenue/daily) の入力。書籍 × 日 × 種類の行を summarize.mjs が台帳へ入れる。
       // 円以外のロイヤリティがある・レポートが不完全なら渡さない (明細に書かない)。

@@ -23,6 +23,7 @@ import { execFileSync } from "node:child_process";
 import { PROJECT_ROOT, toIsoWeek } from "../../../packages/ops/src/metrics/lib/auth.mjs";
 import { readMeasurementHealth, formatMeasurementHealth } from '../../../packages/ops/src/measurement/health.mjs';
 import { aspRevenueLines, productRevenueLine } from '../../../packages/ops/src/metrics/nsm-revenue-lines.mjs';
+import { readDailyDocs } from '../../../packages/ops/src/metrics/write-revenue-rollup.mjs';
 import { adsenseRevenueLine } from '../../../packages/ops/src/metrics/adsense-revenue.mjs';
 import { formatCycleHealth, readCycleHealth } from '../../../packages/ops/src/metrics/lib/cycle-health.mjs';
 import { createRequire } from 'node:module';
@@ -271,6 +272,7 @@ function revenueSection(week) {
       weekStart: weekMon.toISOString().slice(0, 10),
       weekEnd: sundayStr,
       revenueHistory: readJsonOrNull(`${datasetDir("revenue.authenticated")}/revenue-history.json`),
+      daily: readDailyDocs(),
     }),
   );
 
