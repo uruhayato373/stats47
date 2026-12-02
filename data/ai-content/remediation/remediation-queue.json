@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-01T10:54:23.882Z",
+  "generatedAt": "2026-12-02T17:28:29.847Z",
   "gscSnapshot": "2026-W47",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 2624,
-    "done": 1375,
-    "needsRegen": 1249,
+    "done": 1376,
+    "needsRegen": 1248,
     "needsByReason": {
-      "stale-year": 795,
+      "stale-year": 794,
       "missing": 454
     },
     "notEligible": 0,
     "notEligibleByCode": {},
     "doneButUnhealthy": 0,
-    "doneImpressions": 141829,
-    "needsImpressions": 85875,
+    "doneImpressions": 141666,
+    "needsImpressions": 86038,
     "manualEscalationTier": 30,
     "geminiDailyLimit": 3
   },
@@ -310,14 +310,17 @@
       "impressions": 1353,
       "clicks": 21,
       "position": 6.49,
-      "status": "done",
-      "reason": "ok",
+      "status": "needs-regen",
+      "reason": "stale-year",
       "blockers": [],
       "warns": [
         "length-short"
       ],
       "lastModified": "Mon, 23 Nov 2026 00:19:04 GMT",
-      "updatedAt": "2026-11-22T23:59:56.883Z"
+      "updatedAt": "2026-11-22T23:59:56.883Z",
+      "contentYear": "2021",
+      "dataYear": "2024",
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "rice-consumption-quantity",
@@ -882,15 +885,17 @@
       "impressions": 598,
       "clicks": 50,
       "position": 4.04,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Mon, 23 Nov 2026 01:44:52 GMT",
-      "updatedAt": "2026-11-22T23:59:57.017Z",
-      "contentYear": "2024",
-      "dataYear": "2025",
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Tue, 01 Dec 2026 10:57:12 GMT",
+      "updatedAt": "2026-12-01T10:55:16.631Z"
     },
     {
       "rankingKey": "voluntary-car-insurance-rate-bodily-injury",
@@ -911,15 +916,14 @@
       "impressions": 592,
       "clicks": 35,
       "position": 3.86,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Mon, 23 Nov 2026 01:42:13 GMT",
-      "updatedAt": "2026-11-22T23:59:57.273Z",
-      "contentYear": "2024",
-      "dataYear": "2025",
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "pref-len"
+      ],
+      "lastModified": "Tue, 01 Dec 2026 10:57:13 GMT",
+      "updatedAt": "2026-12-01T10:55:28.945Z"
     },
     {
       "rankingKey": "forestry-mushroom-output-value",
@@ -1470,7 +1474,7 @@
       "updatedAt": "2026-11-22T23:59:56.719Z",
       "contentYear": "2024",
       "dataYear": "2025",
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "cheese-consumption-quantity",

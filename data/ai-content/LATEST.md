@@ -1,13 +1,13 @@
 # Ranking AI content / latest run
 
-- 更新日: 2026-12-01
-- run: 46630819087-1 (GitHub Actions run id、またはローカル batch の local-<date>-<time>)
+- 更新日: 2026-12-02
+- run: 46933293128-1 (GitHub Actions run id、またはローカル batch の local-<date>-<time>)
 - モデル: gemini-3.5-flash-lite
 - 対象: 3 / PASS: 2 / REJECT: 1 / FAIL: 0 / SKIP: 0
 - 通過率: 66.7%
-- APIリクエスト: author 5 / critic 2
+- APIリクエスト: author 6 / critic 2
 - Preflight: ok / requests 1
-- トークン: input 34423 / output 25828 / thinking 0 / total 60251
+- トークン: input 39574 / output 30883 / thinking 0 / total 70457
 - quota/billing 停止: 0
 - 費用 (API 換算。OAuth 実行では実請求ではない): $0
 
