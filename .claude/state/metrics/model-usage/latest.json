@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T01:15:31.679Z",
+  "generatedAt": "2026-12-02T01:20:07.649Z",
   "window": {
     "weeks": 4,
     "subWeeks": [
+      "2026-W42",
       "2026-W45",
-      "2026-W46",
-      "2026-W47",
-      "2026-W48"
+      "2026-W48",
+      "2026-W49"
     ],
     "mainWeeks": [
-      "2026-W45",
       "2026-W46",
       "2026-W47",
-      "2026-W48"
+      "2026-W48",
+      "2026-W49"
     ]
   },
   "sources": {
@@ -27,8 +27,26 @@
       },
       {
         "platform": "mac",
-        "generatedAt": "2026-11-28T01:15:31.508Z",
-        "weeks": []
+        "generatedAt": "2026-12-02T01:20:07.418Z",
+        "weeks": [
+          "2026-W29",
+          "2026-W30",
+          "2026-W31",
+          "2026-W32",
+          "2026-W35",
+          "2026-W36",
+          "2026-W37",
+          "2026-W38",
+          "2026-W39",
+          "2026-W40",
+          "2026-W41",
+          "2026-W44",
+          "2026-W45",
+          "2026-W46",
+          "2026-W47",
+          "2026-W48",
+          "2026-W49"
+        ]
       },
       {
         "platform": "windows",
@@ -48,125 +66,126 @@
   },
   "agents": [
     {
-      "agentType": "general-purpose",
-      "runs": 69,
-      "calls": 4868,
-      "costUsd": 270.6693,
+      "agentType": "article-writer",
+      "runs": 7,
+      "calls": 225,
+      "costUsd": 14.9609,
       "unpricedCalls": 0,
       "byModel": {
-        "claude-sonnet-5-5": 2394,
-        "claude-haiku-5-5": 15,
-        "claude-opus-5-5": 2459
+        "claude-sonnet-5-5": 225
       },
       "byEffort": {
-        "medium": 983,
-        "low": 15,
-        "high": 3870
+        "high": 225
       },
-      "costPerRun": 3.9227,
+      "costPerRun": 2.1373,
+      "declaredModel": "sonnet",
+      "declaredEffort": "high",
+      "custom": true
+    },
+    {
+      "agentType": "note-critic",
+      "runs": 4,
+      "calls": 172,
+      "costUsd": 12.8473,
+      "unpricedCalls": 0,
+      "byModel": {
+        "claude-opus-5-5": 172
+      },
+      "byEffort": {
+        "high": 172
+      },
+      "costPerRun": 3.2118,
+      "declaredModel": "opus",
+      "declaredEffort": null,
+      "custom": true
+    },
+    {
+      "agentType": "general-purpose",
+      "runs": 6,
+      "calls": 173,
+      "costUsd": 10.5812,
+      "unpricedCalls": 0,
+      "byModel": {
+        "claude-opus-5-5": 93,
+        "claude-sonnet-5-5": 80
+      },
+      "byEffort": {
+        "high": 21,
+        "xhigh": 72,
+        "medium": 80
+      },
+      "costPerRun": 1.7635,
+      "declaredModel": null,
+      "declaredEffort": null,
+      "custom": false
+    },
+    {
+      "agentType": "Explore",
+      "runs": 6,
+      "calls": 117,
+      "costUsd": 8.5318,
+      "unpricedCalls": 0,
+      "byModel": {
+        "claude-sonnet-5-5": 35,
+        "claude-opus-5-5": 82
+      },
+      "byEffort": {
+        "high": 1,
+        "low": 5,
+        "medium": 111
+      },
+      "costPerRun": 1.422,
       "declaredModel": null,
       "declaredEffort": null,
       "custom": false
     },
     {
       "agentType": "blog-critic",
-      "runs": 40,
-      "calls": 636,
-      "costUsd": 36.1205,
+      "runs": 8,
+      "calls": 130,
+      "costUsd": 8.4809,
       "unpricedCalls": 0,
       "byModel": {
-        "claude-sonnet-5-5": 636
+        "claude-sonnet-5-5": 130
       },
       "byEffort": {
-        "high": 636
+        "high": 130
       },
-      "costPerRun": 0.903,
+      "costPerRun": 1.0601,
       "declaredModel": "sonnet",
       "declaredEffort": "high",
       "custom": true
     },
     {
-      "agentType": "Explore",
-      "runs": 16,
-      "calls": 405,
-      "costUsd": 22.6585,
+      "agentType": "coconala-product-manager",
+      "runs": 1,
+      "calls": 71,
+      "costUsd": 6.0136,
       "unpricedCalls": 0,
       "byModel": {
-        "claude-opus-5-5": 226,
-        "claude-sonnet-5-5": 179
+        "claude-sonnet-5-5": 71
       },
       "byEffort": {
-        "medium": 405
+        "high": 71
       },
-      "costPerRun": 1.4162,
+      "costPerRun": 6.0136,
       "declaredModel": null,
       "declaredEffort": null,
       "custom": false
     },
     {
-      "agentType": "article-writer",
-      "runs": 12,
-      "calls": 185,
-      "costUsd": 9.5562,
-      "unpricedCalls": 0,
-      "byModel": {
-        "claude-sonnet-5-5": 185
-      },
-      "byEffort": {
-        "high": 185
-      },
-      "costPerRun": 0.7964,
-      "declaredModel": "sonnet",
-      "declaredEffort": "high",
-      "custom": true
-    },
-    {
-      "agentType": "data-pack-manager",
-      "runs": 2,
-      "calls": 186,
-      "costUsd": 8.9073,
-      "unpricedCalls": 0,
-      "byModel": {
-        "claude-sonnet-5-5": 186
-      },
-      "byEffort": {
-        "high": 186
-      },
-      "costPerRun": 4.4537,
-      "declaredModel": "sonnet",
-      "declaredEffort": null,
-      "custom": true
-    },
-    {
-      "agentType": "theme-ui-manager",
-      "runs": 2,
-      "calls": 233,
-      "costUsd": 7.4241,
-      "unpricedCalls": 0,
-      "byModel": {
-        "claude-sonnet-5-5": 233
-      },
-      "byEffort": {
-        "high": 233
-      },
-      "costPerRun": 3.7121,
-      "declaredModel": "sonnet",
-      "declaredEffort": null,
-      "custom": true
-    },
-    {
       "agentType": "strategy-advisor",
       "runs": 1,
-      "calls": 39,
-      "costUsd": 4.1607,
+      "calls": 38,
+      "costUsd": 4.3751,
       "unpricedCalls": 0,
       "byModel": {
-        "claude-opus-5-5": 39
+        "claude-opus-5-5": 38
       },
       "byEffort": {
-        "medium": 39
+        "medium": 38
       },
-      "costPerRun": 4.1607,
+      "costPerRun": 4.3751,
       "declaredModel": "opus",
       "declaredEffort": null,
       "custom": true
@@ -189,36 +208,18 @@
       "custom": true
     },
     {
-      "agentType": "improvement-triage",
-      "runs": 6,
-      "calls": 31,
-      "costUsd": 2.0411,
-      "unpricedCalls": 0,
-      "byModel": {
-        "claude-sonnet-5-5": 31
-      },
-      "byEffort": {
-        "low": 4,
-        "medium": 27
-      },
-      "costPerRun": 0.3402,
-      "declaredModel": "sonnet",
-      "declaredEffort": null,
-      "custom": true
-    },
-    {
-      "agentType": "code-reviewer",
+      "agentType": "chart-author",
       "runs": 1,
-      "calls": 65,
-      "costUsd": 1.9986,
+      "calls": 51,
+      "costUsd": 2.3617,
       "unpricedCalls": 0,
       "byModel": {
-        "claude-sonnet-5-5": 65
+        "claude-sonnet-5-5": 51
       },
       "byEffort": {
-        "high": 65
+        "high": 51
       },
-      "costPerRun": 1.9986,
+      "costPerRun": 2.3617,
       "declaredModel": "sonnet",
       "declaredEffort": null,
       "custom": true
@@ -241,103 +242,18 @@
       "custom": true
     },
     {
-      "agentType": "kindle-publisher",
-      "runs": 1,
-      "calls": 45,
-      "costUsd": 1.2107,
-      "unpricedCalls": 0,
-      "byModel": {
-        "claude-sonnet-5-5": 45
-      },
-      "byEffort": {
-        "high": 45
-      },
-      "costPerRun": 1.2107,
-      "declaredModel": "sonnet",
-      "declaredEffort": null,
-      "custom": true
-    },
-    {
-      "agentType": "kdp-operator",
-      "runs": 1,
-      "calls": 27,
-      "costUsd": 0.9785,
-      "unpricedCalls": 0,
-      "byModel": {
-        "claude-sonnet-5-5": 27
-      },
-      "byEffort": {
-        "medium": 27
-      },
-      "costPerRun": 0.9785,
-      "declaredModel": "sonnet",
-      "declaredEffort": null,
-      "custom": true
-    },
-    {
-      "agentType": "estat-researcher",
-      "runs": 1,
-      "calls": 21,
-      "costUsd": 0.561,
-      "unpricedCalls": 0,
-      "byModel": {
-        "claude-sonnet-5-5": 21
-      },
-      "byEffort": {
-        "medium": 21
-      },
-      "costPerRun": 0.561,
-      "declaredModel": "sonnet",
-      "declaredEffort": null,
-      "custom": true
-    },
-    {
-      "agentType": "site-ux-manager",
-      "runs": 1,
-      "calls": 6,
-      "costUsd": 0.335,
-      "unpricedCalls": 0,
-      "byModel": {
-        "claude-sonnet-5-5": 6
-      },
-      "byEffort": {
-        "medium": 6
-      },
-      "costPerRun": 0.335,
-      "declaredModel": "sonnet",
-      "declaredEffort": null,
-      "custom": true
-    },
-    {
-      "agentType": "data-ingester",
-      "runs": 1,
-      "calls": 9,
-      "costUsd": 0.317,
-      "unpricedCalls": 0,
-      "byModel": {
-        "claude-sonnet-5-5": 9
-      },
-      "byEffort": {
-        "medium": 9
-      },
-      "costPerRun": 0.317,
-      "declaredModel": "sonnet",
-      "declaredEffort": null,
-      "custom": true
-    },
-    {
       "agentType": "web-fetch",
-      "runs": 6,
-      "calls": 18,
-      "costUsd": 0.0381,
+      "runs": 1,
+      "calls": 2,
+      "costUsd": 0,
       "unpricedCalls": 2,
       "byModel": {
-        "claude-haiku-5-5": 18
+        "claude-haiku-5-5": 2
       },
       "byEffort": {
-        "medium": 18
+        "medium": 2
       },
-      "costPerRun": 0.0064,
+      "costPerRun": 0,
       "declaredModel": null,
       "declaredEffort": null,
       "custom": false
@@ -347,26 +263,32 @@
     {
       "model": "claude-opus-5-5",
       "effort": "medium",
-      "calls": 7712,
-      "costUsd": 1040.0723
+      "calls": 1505,
+      "costUsd": 185.2598
     },
     {
-      "model": "claude-opus-5-5",
+      "model": "claude-fable-5-2",
       "effort": "high",
-      "calls": 1545,
-      "costUsd": 231.7026
+      "calls": 238,
+      "costUsd": 52.8603
     },
     {
       "model": "claude-fable-5-2",
       "effort": "medium",
-      "calls": 407,
-      "costUsd": 140.0699
+      "calls": 118,
+      "costUsd": 36.2989
     },
     {
-      "model": "claude-fable-5-2",
+      "model": "claude-opus-5-5",
       "effort": "high",
-      "calls": 390,
-      "costUsd": 111.5525
+      "calls": 250,
+      "costUsd": 30.5726
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "effort": "medium",
+      "calls": 180,
+      "costUsd": 9.4601
     }
   ],
   "ci": [
@@ -387,18 +309,33 @@
     },
     {
       "workflow": "seo-keyword-cycle",
-      "runs": 4,
-      "items": 4,
-      "costUsd": 1.0521,
+      "runs": 5,
+      "items": 5,
+      "costUsd": 1.4395,
       "errors": 0,
       "models": {
-        "claude-sonnet-5-5": 4
+        "claude-sonnet-5-5": 5
       },
       "efforts": {
-        "high": 4
+        "high": 5
       },
-      "costPerRun": 0.263,
-      "costPerItem": 0.263
+      "costPerRun": 0.2879,
+      "costPerItem": 0.2879
+    },
+    {
+      "workflow": "backlog-loop",
+      "runs": 1,
+      "items": 2,
+      "costUsd": 0.8729,
+      "errors": 0,
+      "models": {
+        "claude-sonnet-5-5": 1
+      },
+      "efforts": {
+        "high": 1
+      },
+      "costPerRun": 0.8729,
+      "costPerItem": 0.4365
     }
   ],
   "canary": [
@@ -547,5 +484,19 @@
       "generatedAt": "2026-10-07T00:53:20.054Z"
     }
   ],
-  "proposals": []
+  "proposals": [
+    {
+      "id": "model:note-critic",
+      "kind": "downgrade-model",
+      "agent": "note-critic",
+      "current": "opus (実測 claude-opus-5-5)",
+      "suggested": "claude-sonnet-5-5",
+      "costUsd": 12.8473,
+      "runs": 4,
+      "savingUsd": 6.4237,
+      "evidence": "直近 4 週の同じトークンを claude-sonnet-5-5 単価で換算すると $6.4236 (差 $6.4237)",
+      "canary": "not-run",
+      "next": "canary 未実施: node .claude/scripts/model-usage/run-canary.mjs --agent note-critic --model claude-sonnet-5-5"
+    }
+  ]
 }
