@@ -37,6 +37,14 @@ updated: 2026-11-01
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [MAC-MINI-MIGRATION-01] Mac mini への移行を完走する（ログイン・launchd・予定タスク）
+タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [起票:2026-12-02] [領域:サイト]
+
+- **起点 (2026-12-02)**: 新しい Mac mini（hostname `daisukenomac-mini`）へ移行中。clone・`npx npm@10.8.2 ci`・`.env.local` は済み。経緯と全体の残りは obsidian vault の `dairy/2026-W49.md`「Mac mini の移行の残り」。
+- **やること**: (1) `measurement:status` で「専用プロファイル・state が無い」と出る取得元（note・kdp・kdp-reports・x・threads・moshimo・gsc）に `node .claude/scripts/measurement/bootstrap-session.mjs <取得元> --login` で入り直す。a8・rakuten は直近の取得は成功しているが cookie は未確認。(2) launchd の 5 本（`local-resources`・`session-preflight`・`sns-image-review`・`threads-topup`・`x-verify-posted`）を `~/Library/LaunchAgents.staged/` から 1 本ずつ有効にする。ログインが済む前に有効にすると毎日失敗が溜まる。(3) 予定タスク `stats47-weekly-review` の権限モードと作業ディレクトリ（`~/stats47`）を画面で直し、MacBook 側を止めてから有効にする。
+- **注意**: `~/Library/Application Support/doboku-note/login-check.sh` は stats47 の「確認できない」「stale」を拾わず、誤って「全て有効」を出す。直すまで当てにしない。この Mac の npm は 11 系で、`npm ci` は `npx npm@10.8.2 ci` で通る（`packageManager` は 10.8.2）。
+- **完了条件**: `npm run measurement:status` の保存済みセッションの確認で、取得元がすべて確認できる。二重実行を避けるため MacBook 側の予定タスク・launchd を止めたことを確かめる。
+
 ### [LOCAL-DEBT-METRIC-NOTE-01] 地方債残高の指標に、満期一括償還の積立分を含まない注意が無く、選べる単位も誤っている
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-01] [領域:データ]
 
