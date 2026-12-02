@@ -1,6 +1,6 @@
-import { Cell, DataTable, Row, StatCard, StatusBadge, type StatTrend } from "@/components/admin-ui";
+import { StatCard, type StatTrend } from "@/components/admin-ui";
 import { Grid, Section } from "@/components/layout-primitives";
-import { ErrorNote, Unmeasured } from "@/components/ops/primitives";
+import { ErrorNote } from "@/components/ops/primitives";
 import { hasError } from "@/lib/server/state-io";
 import { readKpiSummary, readWeeklyRevenue, type KpiNode } from "@/lib/server/kpi";
 
@@ -39,7 +39,7 @@ export function KpiHeadline() {
   // 合計に入るチャネルは週ごとに変わる (日別の明細が週を覆えば A8・楽天も週の値になる) ので、注記は実際の内訳から作る
   const inTotal = hasError(revenue) ? [] : revenue.channels.filter((c) => c.inTotal).map((c) => c.label);
   const outside = hasError(revenue) ? [] : revenue.channels.filter((c) => !c.inTotal).map((c) => `${c.label} (${c.id === "kdp" ? "ロイヤリティ見積り" : "月累計"})`);
-  const kgiNote = `合計は ${inTotal.join("・") || "—"} の週の値を足す。${outside.length ? `${outside.join("・")} は合計に入れず別に並べる。` : ""}`;
+  const kgiNote = `合計は ${inTotal.join("・") || "—"} の週の値を足す。${outside.length ? `${outside.join("・")} は合計に入れず別に並べる。` : ""}チャネルごとの根拠・判定不能の理由は売上の画面。`;
 
   return (
     <>
@@ -67,22 +67,6 @@ export function KpiHeadline() {
                   />
                 ))}
             </Grid>
-            <DataTable columns={["チャネル", "期間", "金額", "状態", "根拠・判定不能の理由"]}>
-              {revenue.channels.map((c) => (
-                <Row key={c.id}>
-                  <Cell nowrap>{c.label}</Cell>
-                  <Cell nowrap muted>
-                    {c.period === "week" ? "週" : "月累計"}
-                    {c.inTotal ? "" : " (合計外)"}
-                  </Cell>
-                  <Cell nowrap>{c.status === "ok" && c.yen != null ? yen(c.yen) : <Unmeasured />}</Cell>
-                  <Cell nowrap>
-                    <StatusBadge tone={c.status === "ok" ? "good" : "warn"}>{c.status === "ok" ? "計測済み" : "判定不能"}</StatusBadge>
-                  </Cell>
-                  <Cell muted>{c.detail}</Cell>
-                </Row>
-              ))}
-            </DataTable>
           </>
         )}
       </Section>

@@ -4,7 +4,7 @@ import { Cell, DataGrid, DataTable, PanelCard, Row, StatCard, StatusBadge, Trend
 import { Grid, Section } from "@/components/layout-primitives";
 import { ErrorNote, PageHeading, Unmeasured } from "@/components/ops/primitives";
 import { Collapsible, CollapsibleContent, CollapsibleTrigger, Button, Tabs, TabsContent, TabsList, TabsTrigger } from "@stats47/components";
-import { readWeeklyProductRevenue } from "@/lib/server/kpi";
+import { readKpiSummary, readWeeklyRevenue } from "@/lib/server/kpi";
 import { revenueSummary } from "@/lib/server/revenue";
 import { hasError } from "@/lib/server/state-io";
 import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
@@ -30,7 +30,9 @@ export default function RevenuePage() {
   const latest = weeks[0];
   const prev = weeks[1];
   const productSales = hasError(d.productSales) ? null : d.productSales;
-  const weekly = readWeeklyProductRevenue();
+  // ホームの KGI と同じ週・同じ計算 (KPI ツリーの週)
+  const summary = readKpiSummary();
+  const weekly = hasError(summary) ? summary : readWeeklyRevenue(summary.week);
   const chronological = [...weeks].reverse().map((w) => ({
     week: String(w.week),
     earnings: num(w.earnings),
@@ -128,8 +130,8 @@ export default function RevenuePage() {
       </PanelCard>
 
       <Section
-        title="商品の週次実売 (自動取得)"
-        note="週次 Issue の NSM 節と同じ計算 (product-revenue.mjs)。KDP はロイヤリティ見積りなので合計に入れない。欠測は 0 円ではなく判定不能。"
+        title={hasError(summary) ? "週次収益" : `週次収益 ${summary.week}`}
+        note="合計に入るチャネルは、その週の 7 日が日別の明細に入っていれば明細から出す (週次 Issue・ホームと同じ計算)。Kindle はロイヤリティ見積りなので合計に入れない。欠測は 0 円ではなく判定不能。"
       >
         {hasError(weekly) ? (
           <ErrorNote error={weekly.error} />
@@ -137,23 +139,24 @@ export default function RevenuePage() {
           <>
             <Grid min="sm">
               <StatCard
-                label={`実売 ${weekly.weekStart}〜${weekly.weekEnd}`}
-                value={weekly.yen == null ? <Unmeasured /> : `¥${YEN.format(weekly.yen)}`}
-                sub={weekly.status === "ok" ? "全チャネル判定済み" : "判定不能のチャネルあり"}
+                label={`合計 ${weekly.weekStart}〜${weekly.weekEnd}`}
+                value={weekly.status === "ok" ? `¥${YEN.format(weekly.totalYen ?? 0)}` : <Unmeasured />}
+                sub={weekly.status === "ok" ? "合計に入るチャネルはすべて判定済み" : `判定できた分 ¥${YEN.format(weekly.measuredYen)}`}
               />
-              <StatCard label="件数" value={weekly.count == null ? <Unmeasured /> : YEN.format(weekly.count)} />
-              <StatCard label="日次の観測" value={YEN.format(weekly.entries)} sub={weekly.latestDate ? `最新 ${weekly.latestDate}` : "記録なし"} />
             </Grid>
-            <DataTable columns={["チャネル", "状態", "内訳"]}>
+            <DataTable columns={["チャネル", "期間", "金額", "状態", "根拠・判定不能の理由"]}>
               {weekly.channels.map((c) => (
-                <Row key={c.channel}>
-                  <Cell nowrap>{c.channel}</Cell>
-                  <Cell nowrap>
-                    <StatusBadge tone={c.status === "ok" ? (c.estimate ? "info" : "good") : "neutral"}>
-                      {c.status === "ok" ? (c.estimate ? "見積り" : "判定済み") : "判定不能"}
-                    </StatusBadge>
+                <Row key={c.id}>
+                  <Cell nowrap>{c.label}</Cell>
+                  <Cell nowrap muted>
+                    {c.period === "week" ? "週" : "月累計"}
+                    {c.inTotal ? "" : " (合計外)"}
                   </Cell>
-                  <Cell muted>{c.text}</Cell>
+                  <Cell nowrap>{c.status === "ok" && c.yen != null ? `¥${YEN.format(c.yen)}` : <Unmeasured />}</Cell>
+                  <Cell nowrap>
+                    <StatusBadge tone={c.status === "ok" ? "good" : "warn"}>{c.status === "ok" ? "計測済み" : "判定不能"}</StatusBadge>
+                  </Cell>
+                  <Cell muted>{c.detail}</Cell>
                 </Row>
               ))}
             </DataTable>
