@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T08:11:10.576Z",
-  "runId": "1796198870264",
+  "generatedAt": "2026-12-02T08:28:17.822Z",
+  "runId": "1796199816292",
   "sources": [
     {
       "source": "a8",
       "capability": "site-outcomes",
-      "observedAt": "2026-12-02T08:07:51.510Z",
+      "observedAt": "2026-12-02T08:23:37.538Z",
       "activated": true,
       "status": "pass",
       "code": null,
-      "runId": "1796198870264",
+      "runId": "1796199816292",
       "runAttempt": 1,
       "metricsAvailable": true,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "c062649f6e2912e529d27a6429c28a26e0d25a87a9e586b10caec8b868fbf98a",
+        "sha256": "1797a339dffe2f999a3bcc6a827caddb204469e6cad3bcaf1644766626ea93b7",
         "bytes": 451493
       },
       "quality": null,
@@ -26,17 +26,17 @@
     {
       "source": "note",
       "capability": "dashboard-metrics",
-      "observedAt": "2026-12-02T08:08:06.757Z",
+      "observedAt": "2026-12-02T08:23:51.858Z",
       "activated": true,
       "status": "failed",
       "code": "report_incomplete",
-      "runId": "1796198870264",
+      "runId": "1796199816292",
       "runAttempt": 1,
       "metricsAvailable": false,
       "inventoryAvailable": true,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "b258a196b275e45b1d47c12c1844198dc04ea20c935f63d7d8c62406f58fa9b0",
+        "sha256": "196a041efdee61c71824217c63883d38d569e0bcc0484f75b2d25c802a8b12c3",
         "bytes": 2619390
       },
       "quality": {
@@ -65,18 +65,18 @@
     {
       "source": "gsc",
       "capability": "verified-coverage-export",
-      "observedAt": "2026-12-02T08:08:46.361Z",
+      "observedAt": "2026-12-02T08:24:35.447Z",
       "activated": true,
-      "status": "failed",
-      "code": "account_mismatch",
-      "runId": "1796198870264",
+      "status": "pass",
+      "code": null,
+      "runId": "1796199816292",
       "runAttempt": 1,
-      "metricsAvailable": false,
+      "metricsAvailable": true,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "1d9a76d476e3888acbb6d031001ae4af2488d327a755f2ba5346c8f9b108993d",
-        "bytes": 222
+        "sha256": "071c7f13440f335a82704093fe4f182df3ef3c5b1cc7c03aa1f6a20f2d654ef4",
+        "bytes": 4582660
       },
       "quality": null,
       "knownIncomplete": null,
@@ -85,17 +85,17 @@
     {
       "source": "kdp",
       "capability": "publication-daily-and-monthly-royalties",
-      "observedAt": "2026-12-02T08:08:49.761Z",
+      "observedAt": "2026-12-02T08:25:58.032Z",
       "activated": true,
       "status": "pass",
       "code": null,
-      "runId": "1796198870264",
+      "runId": "1796199816292",
       "runAttempt": 1,
       "metricsAvailable": true,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "6a65b41517f9cd92072bc71ec84b29f34f6be9944a50f3021774cbe414ef260e",
+        "sha256": "ff38ee75165f88ea038adf0523464ed4e8135fd942a0403466edbf040a24f353",
         "bytes": 27728
       },
       "quality": {
@@ -133,7 +133,7 @@
             ],
             "evidencePath": "vault:kdp/monthly/month-9",
             "evidenceSha256": "f257e4bc18894ee0c0ac43386c64942b1cb4f9987ee805fefba475aa4a3168e2",
-            "recordedAt": "2026-12-02T08:08:49.761Z"
+            "recordedAt": "2026-12-02T08:25:58.032Z"
           }
         },
         "dailyRows": 0
@@ -144,17 +144,17 @@
     {
       "source": "rakuten",
       "capability": "monthly-outcomes",
-      "observedAt": "2026-12-02T08:11:04.470Z",
+      "observedAt": "2026-12-02T08:28:12.069Z",
       "activated": true,
       "status": "pass",
       "code": null,
-      "runId": "1796198870264",
+      "runId": "1796199816292",
       "runAttempt": 1,
       "metricsAvailable": true,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "b43c5e561a2bb891537ec1ca7dd99c8a0a66006ebb5bf09addab60eea8f9369e",
+        "sha256": "47d8152e91cb0aa6daf6ec63caaf92faf328ada42520f1c8379659c264907c6a",
         "bytes": 1705
       },
       "quality": null,
