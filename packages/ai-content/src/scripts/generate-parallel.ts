@@ -88,6 +88,7 @@ import {
   type ClaudeCliAlias,
 } from "../services/claude-cli-output";
 import { NotebookLmError, askNotebookLm } from "../services/notebooklm-text-client";
+import { fixNationalAverageWording } from "../services/national-average-fix";
 import {
   GeminiTextError,
   generateContentText,
@@ -656,6 +657,15 @@ async function processOne(
         }
         continue;
       }
+      // プロンプトの呼び名に反して書かれた「全国平均」を、文が崩れない箇所だけ置き換える (監査の前)
+      const fixed = fixNationalAverageWording(parsed, meta.input.averageLabel ?? "");
+      if (fixed.replaced > 0) {
+        process.stdout.write(
+          `[FIX] ${rankingKey}: 「全国平均」${fixed.replaced} 件 → ${meta.input.averageLabel}` +
+            (fixed.remaining ? ` (置換できない ${fixed.remaining} 件は監査へ)` : "") + "\n",
+        );
+      }
+      parsed = fixed.parsed;
 
       const now = new Date().toISOString();
       const row: AiContentSnapshotRow = {

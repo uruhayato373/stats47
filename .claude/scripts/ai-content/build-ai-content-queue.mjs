@@ -58,6 +58,7 @@ import { auditRow } from "../../../packages/ops/src/ai-content/audit-ai-content.
 import { checkValueHealth, latestPartition } from "../../../packages/ops/src/ai-content/lib/value-health.mjs";
 import { applyYearFreshness } from "../../../packages/ops/src/ai-content/lib/year-freshness.mjs";
 import { loadFailureState, quarantinedKeys } from "../../../packages/ops/src/ai-content/record-generation-outcome.mjs";
+import { orderForGeneration } from "../../../packages/ops/src/ai-content/lib/generation-order.mjs";
 import { isAnchorRow } from "../../../packages/ops/src/gsc/analyze-ctr-seesaw.mjs";
 import { datasetDir } from "../../../config/datasets.mjs";
 
@@ -536,7 +537,8 @@ async function main() {
     const eligible = queue.entries.filter(
       (e) => e.status === "needs-regen" && !quarantined.has(e.rankingKey),
     );
-    const next = eligible.slice(0, nextN);
+    // 解説の無いページを先に回す (並びは packages/ops/src/ai-content/lib/generation-order.mjs)
+    const next = orderForGeneration(eligible).slice(0, nextN);
     if (asJson) {
       process.stdout.write(JSON.stringify(next, null, 2) + "\n");
     } else {
