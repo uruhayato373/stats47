@@ -3,6 +3,34 @@
   "grain": "month",
   "rows": [
     {
+      "period": "2025-12",
+      "channel": "note",
+      "start": "2025-12-01",
+      "end": "2025-12-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": 0,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-01",
+      "channel": "note",
+      "start": "2026-01-01",
+      "end": "2026-01-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": 0,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
       "period": "2026-01",
       "channel": "rakuten",
       "start": "2026-01-01",
@@ -12,6 +40,20 @@
       "coveredDays": 31,
       "revenueYen": 0,
       "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-02",
+      "channel": "note",
+      "start": "2026-02-01",
+      "end": "2026-02-28",
+      "status": "ok",
+      "expectedDays": 28,
+      "coveredDays": 28,
+      "revenueYen": 0,
+      "orders": 0,
       "provisional": false,
       "kinds": {},
       "products": {}
@@ -32,6 +74,20 @@
     },
     {
       "period": "2026-03",
+      "channel": "note",
+      "start": "2026-03-01",
+      "end": "2026-03-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": 0,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-03",
       "channel": "rakuten",
       "start": "2026-03-01",
       "end": "2026-03-31",
@@ -40,6 +96,20 @@
       "coveredDays": 31,
       "revenueYen": 0,
       "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-04",
+      "channel": "note",
+      "start": "2026-04-01",
+      "end": "2026-04-30",
+      "status": "ok",
+      "expectedDays": 30,
+      "coveredDays": 30,
+      "revenueYen": 0,
+      "orders": 0,
       "provisional": false,
       "kinds": {},
       "products": {}
@@ -91,6 +161,30 @@
     },
     {
       "period": "2026-05",
+      "channel": "note",
+      "start": "2026-05-01",
+      "end": "2026-05-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 300,
+      "orders": 1,
+      "provisional": false,
+      "kinds": {
+        "sales": {
+          "quantity": 1,
+          "amountYen": 300
+        }
+      },
+      "products": {
+        "n1e72ba0b4a43": {
+          "revenueYen": 300,
+          "orders": 1
+        }
+      }
+    },
+    {
+      "period": "2026-05",
       "channel": "rakuten",
       "start": "2026-05-01",
       "end": "2026-05-31",
@@ -133,6 +227,30 @@
         }
       },
       "products": {}
+    },
+    {
+      "period": "2026-06",
+      "channel": "note",
+      "start": "2026-06-01",
+      "end": "2026-06-30",
+      "status": "ok",
+      "expectedDays": 30,
+      "coveredDays": 30,
+      "revenueYen": 300,
+      "orders": 1,
+      "provisional": false,
+      "kinds": {
+        "sales": {
+          "quantity": 1,
+          "amountYen": 300
+        }
+      },
+      "products": {
+        "n347f923606f1": {
+          "revenueYen": 300,
+          "orders": 1
+        }
+      }
     },
     {
       "period": "2026-06",
@@ -181,6 +299,30 @@
     },
     {
       "period": "2026-07",
+      "channel": "note",
+      "start": "2026-07-01",
+      "end": "2026-07-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 300,
+      "orders": 1,
+      "provisional": false,
+      "kinds": {
+        "sales": {
+          "quantity": 1,
+          "amountYen": 300
+        }
+      },
+      "products": {
+        "nc5a1358141a5": {
+          "revenueYen": 300,
+          "orders": 1
+        }
+      }
+    },
+    {
+      "period": "2026-07",
       "channel": "rakuten",
       "start": "2026-07-01",
       "end": "2026-07-31",
@@ -226,6 +368,20 @@
     },
     {
       "period": "2026-08",
+      "channel": "note",
+      "start": "2026-08-01",
+      "end": "2026-08-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": 0,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-08",
       "channel": "a8",
       "start": "2026-08-01",
       "end": "2026-08-31",
@@ -267,6 +423,20 @@
       "coveredDays": 30,
       "revenueYen": 0,
       "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-09",
+      "channel": "note",
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "status": "ok",
+      "expectedDays": 30,
+      "coveredDays": 30,
+      "revenueYen": 0,
+      "orders": 0,
       "provisional": false,
       "kinds": {},
       "products": {}
@@ -369,6 +539,20 @@
     },
     {
       "period": "2026-10",
+      "channel": "note",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": 0,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-10",
       "channel": "kdp",
       "start": "2026-10-01",
       "end": "2026-10-31",
@@ -447,6 +631,20 @@
     },
     {
       "period": "2026-11",
+      "channel": "note",
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "status": "ok",
+      "expectedDays": 30,
+      "coveredDays": 30,
+      "revenueYen": 0,
+      "orders": 0,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-11",
       "channel": "kdp",
       "start": "2026-11-01",
       "end": "2026-11-30",
@@ -490,6 +688,20 @@
           "amountYen": 0
         }
       },
+      "products": {}
+    },
+    {
+      "period": "2026-12",
+      "channel": "note",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "status": "partial",
+      "expectedDays": 31,
+      "coveredDays": 1,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
       "products": {}
     },
     {

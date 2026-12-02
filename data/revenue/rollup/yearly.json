@@ -3,6 +3,20 @@
   "grain": "year",
   "rows": [
     {
+      "period": "2025",
+      "channel": "note",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "status": "partial",
+      "expectedDays": 365,
+      "coveredDays": 31,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
       "period": "2026",
       "channel": "adsense",
       "start": "2026-01-01",
@@ -32,6 +46,38 @@
         }
       },
       "products": {}
+    },
+    {
+      "period": "2026",
+      "channel": "note",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "status": "partial",
+      "expectedDays": 365,
+      "coveredDays": 335,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": false,
+      "kinds": {
+        "sales": {
+          "quantity": 3,
+          "amountYen": 900
+        }
+      },
+      "products": {
+        "n1e72ba0b4a43": {
+          "revenueYen": 300,
+          "orders": 1
+        },
+        "n347f923606f1": {
+          "revenueYen": 300,
+          "orders": 1
+        },
+        "nc5a1358141a5": {
+          "revenueYen": 300,
+          "orders": 1
+        }
+      }
     },
     {
       "period": "2026",
