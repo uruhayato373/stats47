@@ -26,13 +26,12 @@ const STATUS: Record<string, { tone: Tone; label: string }> = {
 export function KpiTree() {
   const summary = readKpiSummary();
   if (hasError(summary)) return <ErrorNote error={summary.error} />;
-  const { improvements: imp } = summary;
   return (
     <Section
       id="kpi"
       title={
         <>
-          KPI ツリー {summary.week} <Freshness iso={summary.generatedAt} />
+          KPI ツリー <span className="text-sm font-normal text-muted-foreground">更新</span> <Freshness iso={summary.generatedAt} />
         </>
       }
     >
@@ -57,7 +56,6 @@ export function KpiTree() {
               </Cell>
               <Cell>
                 <StatusBadge tone={status.tone}>{status.label}</StatusBadge>
-                {n.note && n.status !== "ok" ? <p className="mt-1 text-xs text-muted-foreground">{n.note}</p> : null}
               </Cell>
               <Cell nowrap>
                 {n.improvements.length ? (
@@ -72,11 +70,6 @@ export function KpiTree() {
           );
         })}
       </DataTable>
-      <p className="m-0 text-xs text-muted-foreground">
-        施策 active {imp.active} 件 (上限 {imp.maxActive} 件)
-        {imp.active > imp.maxActive ? " — 超過中。新しい施策を足さず月次で削る" : ""}・想定効果 [target:] なし {imp.noTarget.length} 件
-        {summary.focusWithoutImprovements.length ? `・重点 KPI なのに施策 0 件: ${summary.focusWithoutImprovements.join(", ")}` : ""}
-      </p>
     </Section>
   );
 }
