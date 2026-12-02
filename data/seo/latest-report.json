@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "period": {
-    "periodStart": "2026-11-22",
-    "periodEnd": "2026-11-28",
+    "periodStart": "2026-11-23",
+    "periodEnd": "2026-11-29",
     "windowDays": 7
   },
-  "inputHash": "ebade04756b83eccc2a134c85e2867bcce0f5229e605abedae192ac10474651a",
+  "inputHash": "515e256808c0371c03d584706b181c74064e671716407b400f8fd163dde409fa",
   "movements": [
     {
       "keyword": "藤沢市 人口",
@@ -18,15 +18,6 @@
       "change": 216
     },
     {
-      "keyword": "インバウンド 伸び 率 都 道府県",
-      "targetPath": "/survey/inbound-consumption-survey",
-      "before": 7,
-      "after": 92,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": -85
-    },
-    {
       "keyword": "空き家 件数",
       "targetPath": "/themes/living-housing",
       "before": 5,
@@ -34,15 +25,6 @@
       "beforeImpressions": 1,
       "impressions": 1,
       "change": -80
-    },
-    {
-      "keyword": "警察 人数",
-      "targetPath": "/ranking/police-officer-count",
-      "before": 3,
-      "after": 80,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": -77
     },
     {
       "keyword": "埼玉県 最低賃金",
@@ -90,25 +72,43 @@
       "change": -64
     },
     {
-      "keyword": "全国 最低 賃金",
+      "keyword": "和歌山県 平均年収",
+      "targetPath": "/areas/30000/labor-wages",
+      "before": 12.333333333333334,
+      "after": 73.5,
+      "beforeImpressions": 3,
+      "impressions": 2,
+      "change": -61.166666666666664
+    },
+    {
+      "keyword": "日本 最低賃金",
       "targetPath": "/survey/minimum-wage",
-      "before": 12,
-      "after": 73,
+      "before": 65,
+      "after": 5,
       "beforeImpressions": 1,
       "impressions": 1,
-      "change": -61
+      "change": 60
+    },
+    {
+      "keyword": "山梨県 平均年収",
+      "targetPath": "/areas/19000/labor-wages",
+      "before": 9,
+      "after": 66,
+      "beforeImpressions": 2,
+      "impressions": 1,
+      "change": -57
     }
   ],
   "verdicts": [],
   "selected": {
-    "keyword": "豚肉購入量 ランキング",
-    "targetPath": "/ranking/pork-consumption-quantity",
-    "rank": 3.415151515151515,
-    "impressions": 330,
-    "clicks": 2,
+    "keyword": "村より大きい",
+    "targetPath": "/blog/towns-villages-larger-than-cities",
+    "rank": 6.429411764705883,
+    "impressions": 340,
+    "clicks": 0,
     "group": 5,
     "previousMethod": null,
-    "editableFile": "data/metrics/pork-consumption-quantity.ts"
+    "editableFile": null
   },
   "observing": [],
   "pendingPublication": [
