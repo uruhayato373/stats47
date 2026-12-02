@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T08:05:58.579Z",
-  "runId": "1796198557113",
+  "generatedAt": "2026-12-02T08:11:10.576Z",
+  "runId": "1796198870264",
   "sources": [
     {
       "source": "a8",
       "capability": "site-outcomes",
-      "observedAt": "2026-12-02T08:02:38.298Z",
+      "observedAt": "2026-12-02T08:07:51.510Z",
       "activated": true,
       "status": "pass",
       "code": null,
-      "runId": "1796198557113",
+      "runId": "1796198870264",
       "runAttempt": 1,
       "metricsAvailable": true,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "bcb7a49e2da0f3f59f3c39f7bb0d855a657027402d77c951f977a5a30fa77a09",
+        "sha256": "c062649f6e2912e529d27a6429c28a26e0d25a87a9e586b10caec8b868fbf98a",
         "bytes": 451493
       },
       "quality": null,
@@ -26,17 +26,17 @@
     {
       "source": "note",
       "capability": "dashboard-metrics",
-      "observedAt": "2026-12-02T08:02:52.665Z",
+      "observedAt": "2026-12-02T08:08:06.757Z",
       "activated": true,
       "status": "failed",
       "code": "report_incomplete",
-      "runId": "1796198557113",
+      "runId": "1796198870264",
       "runAttempt": 1,
       "metricsAvailable": false,
       "inventoryAvailable": true,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "7391aade596d69e7e6f6a0e9bb374f1418b128b1921b942dc25205d414310d69",
+        "sha256": "b258a196b275e45b1d47c12c1844198dc04ea20c935f63d7d8c62406f58fa9b0",
         "bytes": 2619390
       },
       "quality": {
@@ -65,17 +65,17 @@
     {
       "source": "gsc",
       "capability": "verified-coverage-export",
-      "observedAt": "2026-12-02T08:03:31.681Z",
+      "observedAt": "2026-12-02T08:08:46.361Z",
       "activated": true,
       "status": "failed",
       "code": "account_mismatch",
-      "runId": "1796198557113",
+      "runId": "1796198870264",
       "runAttempt": 1,
       "metricsAvailable": false,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "aeb90dcada251a843ddf2d524152243f0776a79cf9358be91074baee1dfa979b",
+        "sha256": "1d9a76d476e3888acbb6d031001ae4af2488d327a755f2ba5346c8f9b108993d",
         "bytes": 222
       },
       "quality": null,
@@ -85,17 +85,17 @@
     {
       "source": "kdp",
       "capability": "publication-daily-and-monthly-royalties",
-      "observedAt": "2026-12-02T08:03:34.858Z",
+      "observedAt": "2026-12-02T08:08:49.761Z",
       "activated": true,
       "status": "pass",
       "code": null,
-      "runId": "1796198557113",
+      "runId": "1796198870264",
       "runAttempt": 1,
       "metricsAvailable": true,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "8aad181e52d710417f5250e774168da68c1af0baa93d9d952ff5806235e8670f",
+        "sha256": "6a65b41517f9cd92072bc71ec84b29f34f6be9944a50f3021774cbe414ef260e",
         "bytes": 27728
       },
       "quality": {
@@ -133,7 +133,7 @@
             ],
             "evidencePath": "vault:kdp/monthly/month-9",
             "evidenceSha256": "f257e4bc18894ee0c0ac43386c64942b1cb4f9987ee805fefba475aa4a3168e2",
-            "recordedAt": "2026-12-02T08:03:34.858Z"
+            "recordedAt": "2026-12-02T08:08:49.761Z"
           }
         },
         "dailyRows": 0
@@ -144,17 +144,17 @@
     {
       "source": "rakuten",
       "capability": "monthly-outcomes",
-      "observedAt": "2026-12-02T08:05:52.647Z",
+      "observedAt": "2026-12-02T08:11:04.470Z",
       "activated": true,
       "status": "pass",
       "code": null,
-      "runId": "1796198557113",
+      "runId": "1796198870264",
       "runAttempt": 1,
       "metricsAvailable": true,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "97fe6ec6381232341eb1815f335ea54842a4e93acc573baa72afb4a7a5b3df8a",
+        "sha256": "b43c5e561a2bb891537ec1ca7dd99c8a0a66006ebb5bf09addab60eea8f9369e",
         "bytes": 1705
       },
       "quality": null,
@@ -169,7 +169,7 @@
     "skipped": 0,
     "conflicts": [],
     "excluded": [],
-    "coverageAdded": true
+    "coverageAdded": false
   },
   "revenueDaily": [
     {
