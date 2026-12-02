@@ -8,7 +8,10 @@ export PATH="/opt/homebrew/opt/node@22/bin:/opt/homebrew/bin:/opt/homebrew/sbin:
 export LANG="ja_JP.UTF-8"
 export LC_ALL="ja_JP.UTF-8"
 
-PROJECT_DIR="/Users/minamidaisuke/stats47"
+# このファイルの置き場所から求め、symlink を解決した実体のパスにする (pwd -P)。
+# symlink 側のパスで node のスクリプトを起動すると、ESM の「直接起動されたか」の判定 (argv[1] と import.meta.url の比較) が
+# 一致せず、本体が何もせずに exit 0 で終わる (2026-12-02 Mac mini。/Users/minamidaisuke が /Users/mini への symlink)
+PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd -P)"
 LOG_DIR="$HOME/Library/Logs/stats47"
 mkdir -p "$LOG_DIR"
 

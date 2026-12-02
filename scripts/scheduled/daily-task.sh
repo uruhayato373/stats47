@@ -24,7 +24,7 @@
 #   bash scripts/scheduled/daily-task.sh uninstall          # 登録を外す
 source "$(dirname "$0")/_common.sh"
 
-REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd -P)"
 LABEL="com.stats47.daily-task"
 AGENTS_DIR="$HOME/Library/LaunchAgents"
 LEGACY=(session-preflight local-resources threads-topup sns-image-review x-verify-posted)

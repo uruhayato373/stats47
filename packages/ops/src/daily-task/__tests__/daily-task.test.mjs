@@ -125,6 +125,24 @@ test('段は実在するスクリプトを呼び、枠が使う段はすべて�
   assert.match(steps['x-verify-posted'].argv.join(' '), /x-verify-posted\.sh$/);
 });
 
+// 意図: オーナーが止めた段 (paused) は回さず、失敗にも数えない。止めた理由を記録に残し、ほかの段は回す。
+test('止めている段はコマンドを起動せず、成功扱いで理由だけを記録する', async () => {
+  const dir = tmpRoot();
+  try {
+    const steps = {
+      paused: { label: '止めている段', argv: sh(`touch "${dir}/ran"`), paused: '方針の整理まで' },
+      last: { label: '最後', argv: sh(`echo 2 >> "${dir}/order"`) },
+    };
+    const results = await runSteps(['paused', 'last'], steps, { timeoutMs: 5000 });
+    assert.deepEqual(results.map((r) => [r.id, r.ok, r.paused ?? false]), [['paused', true, true], ['last', true, false]]);
+    assert.match(results[0].detail, /方針の整理まで/);
+    assert.equal(existsSync(join(dir, 'ran')), false);
+    assert.equal(notificationText({ steps: results }), '異常なし');
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
 // ---- 失敗の切り離し (偽のコマンドを実際に回す) ----
 
 // 意図: 1 段が落ちても・起動できなくても・止まっても・定義が無くても、後ろの段は必ず回る。
