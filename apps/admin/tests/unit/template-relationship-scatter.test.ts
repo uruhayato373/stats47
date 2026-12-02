@@ -1,16 +1,18 @@
 import { describe, expect, it } from 'vitest';
 import sharp from 'sharp';
-import { renderRelationshipScatter, renderRelationshipScatterChart, relationshipPoints, unitLabel } from '@/lib/template-relationship-scatter';
-import { CHART_THEMES } from '../../../remotion/src/features/data-cards/chart-theme';
+import { renderRelationshipScatter, renderRelationshipScatterChart, type ScatterChart, relationshipPoints, unitLabel } from '@/lib/template-relationship-scatter';
+import { CHART_THEMES, TEMPLATE_MIN_FONT_SIZE } from '../../../remotion/src/features/data-cards/chart-theme';
+import { textWidth } from '@/lib/template-sample-frame';
 import { matchScatterAxis, matchScatterYear, metricKeysInSource, prefecturesNamedNear, scatterChartFromArticleData, sourceAxisYear, sourceNamesOf } from '../../lib/type-chart-input';
+import { PREFECTURE_COUNT, to2DigitPrefCode, to5DigitPrefCode } from '@stats47/area';
 import { assertMinimalChartCopy } from '@stats47/ops/media/image-copy.mjs';
 
 // Synthetic values check the join and frame; live data stays in the SHA-verified R2 snapshots.
 const payload = (metricKey: string, unit: string, valueAt: (i: number) => number, year = '2024') => ({
   metricKey, entityKind: 'prefecture',
   meta: { rowCount: 47, yearRange: [year, year], areaCount: 47, generatedAt: '2026-10-06T00:00:00.000Z' },
-  rows: Array.from({ length: 47 }, (_, i) => ({
-    areaCode: String(i + 1).padStart(2, '0') + '000', areaName: '県' + (i + 1),
+  rows: Array.from({ length: PREFECTURE_COUNT }, (_, i) => ({
+    areaCode: to5DigitPrefCode(i + 1), areaName: '県' + (i + 1),
     yearCode: year, yearName: year + '年', value: valueAt(i), unit,
   })),
 });
@@ -47,16 +49,16 @@ describe('relationship scatter basic form', () => {
 
 // Blog scatter data: 47 labelled points without a year; the year comes from the observed values.
 const prefName = (i: number) => '県' + (i + 1);
-const prefCodeOf = (name: string) => String(Number(name.slice(1))).padStart(2, '0');
+const prefCodeOf = (name: string) => to2DigitPrefCode(Number(name.slice(1)));
 const articleData = () => ({
   xLabel: '平均給与月額', xUnit: '円', yLabel: '施設数', yUnit: '施設',
-  points: Array.from({ length: 47 }, (_, i) => ({ label: prefName(i), x: 400000 + i * 2500, y: 900 - i * 15.5 })),
+  points: Array.from({ length: PREFECTURE_COUNT }, (_, i) => ({ label: prefName(i), x: 400000 + i * 2500, y: 900 - i * 15.5 })),
 });
 const observed = (valueAt: (i: number) => number, years: Record<string, number>) => Object.entries(years).flatMap(([year, shift]) =>
-  Array.from({ length: 47 }, (_, i) => ({ areaCode: String(i + 1).padStart(2, '0') + '000', yearCode: year, yearName: year + '年', value: valueAt(i) + shift })));
+  Array.from({ length: PREFECTURE_COUNT }, (_, i) => ({ areaCode: to5DigitPrefCode(i + 1), yearCode: year, yearName: year + '年', value: valueAt(i) + shift })));
 
 describe('blog scatter as the shared type', () => {
-  const codes = Array.from({ length: 47 }, (_, i) => String(i + 1).padStart(2, '0') + '000');
+  const codes = Array.from({ length: PREFECTURE_COUNT }, (_, i) => to5DigitPrefCode(i + 1));
   it('finds the one year whose values give the points, as each point is rounded', () => {
     const ys = articleData().points.map((p) => p.y);
     // The stored values carry more digits than the article wrote; 2021 matches, 2020 is off by 3.
@@ -164,7 +166,7 @@ describe('blog scatter as the shared type', () => {
   it('keeps the written numbers and unit on an axis no metric proves, and draws full prefecture names', () => {
     const chart = scatterChartFromArticleData({ ...articleData(), xLabel: '財政力指数（2022年度）', xUnit: undefined, yLabel: '一人当たり地方交付税（万円／人・2022年度）', yUnit: undefined, labelPoints: ['県1'] }, {
       x: { year: '2022年度', asWritten: true }, y: { year: '2022年度', asWritten: true }, prefCodeOf, unitLabel, sourceNames: ['地方財政状況調査'],
-      prefNameOf: (code) => '正式' + Number(code.slice(0, 2)),
+      prefNameOf: (code) => '正式' + Number(to2DigitPrefCode(code)),
     });
     if ('skip' in chart) throw Error(chart.skip);
     expect(chart).toMatchObject({ title: '財政力指数と一人当たり地方交付税', yLabel: '一人当たり地方交付税（万円／人）', source: '地方財政状況調査', labelNames: ['正式1'] });
@@ -193,7 +195,7 @@ describe('blog scatter as the shared type', () => {
     const red = { colorScheme: 'interpolateReds', colorSchemeType: 'sequential' } as const;
     const base = { title: 't', meta: '2024年', source: 's', xLabel: 'x', yLabel: 'y', labelNames: ['県3'],
       // 県3 stands clear of the line of other points, so its label fits.
-      points: articleData().points.map((p, i) => ({ code: String(i + 1).padStart(2, '0') + '000', name: p.label, x: p.x, y: i === 2 ? p.y - 500 : p.y })) };
+      points: articleData().points.map((p, i) => ({ code: to5DigitPrefCode(i + 1), name: p.label, x: p.x, y: i === 2 ? p.y - 500 : p.y })) };
     const fills = (svg: string) => new Set([...svg.matchAll(/<circle data-pref="[^"]+"[^>]*fill="(#[0-9a-f]{6})"/g)].map((m) => m[1]));
     const blueFills = fills(renderRelationshipScatterChart({ ...base, presentation: blue }));
     expect(blueFills.size).toBe(2);
@@ -220,7 +222,7 @@ const CAPACITY: [string, number, number][] = [
 ];
 const scatterOf = (rows: [string, number, number][], labelNames: string[]) => renderRelationshipScatterChart({
   title: '大学収容力指数と進学率', meta: '2024年度', source: '学校基本調査', xLabel: '大学収容力指数', yLabel: '進学率（%）', labelNames,
-  points: rows.map(([name, x, y], i) => ({ code: String(i + 1).padStart(2, '0') + '000', name, x, y })),
+  points: rows.map(([name, x, y], i) => ({ code: to5DigitPrefCode(i + 1), name, x, y })),
 });
 /** Each prefecture name drawn in the plot, as the box its 32px glyphs cover. */
 const nameBoxes = (svg: string) => [...svg.matchAll(/<text x="([\d.-]+)" y="([\d.-]+)" text-anchor="(start|end|middle)" font-size="32" font-weight="700">([^<]+)<\/text>/g)].map((m) => {
@@ -311,5 +313,72 @@ describe('relationship scatter across municipalities', () => {
     expect(svg).toContain('>0.5</text>');
     const cx = (code: string) => Number(svg.match(new RegExp(`data-pref="${code}" cx="([0-9.]+)"`))?.[1]);
     expect(cx('a1') - cx('a0')).toBeCloseTo(cx('a2') - cx('a1'), 5);
+  });
+});
+
+// Type policy v4 (note / X / Instagram): 4:5, one colour, at most two names, years on the axes, text >= TEMPLATE_MIN_FONT_SIZE.
+describe('scatter type policy v4 options', () => {
+  const prefs = Array.from({ length: PREFECTURE_COUNT }, (_, i) => ({
+    code: to5DigitPrefCode(i + 1), name: `県${i + 1}`,
+    x: 10 + ((i * 7) % 47) * 0.2, y: 20 + ((i * 11) % 47) * 0.5 + (i % 3),
+  }));
+  const v4 = (overrides: Partial<ScatterChart> = {}): ScatterChart => ({
+    title: '一人暮らしの高齢者が多い県ほど、特養は多いか', meta: '横軸 2020年・縦軸 2023年', note: '47都道府県・点線は回帰線（因果を示さない）', source: '社会・人口統計体系',
+    xLabel: '65歳以上の単独世帯の割合（％・2020年）', yLabel: '介護老人福祉施設数（所）\n65歳以上人口10万人当たり・2023年',
+    points: prefs, labelNames: [prefs[0].name, prefs[46].name, prefs[10].name], maxLabels: 2, namedOnly: true, singleColor: true, ...overrides,
+  });
+  const texts = (svg: string) => [...svg.matchAll(/<text\b([^>]*)>([\s\S]*?)<\/text>/g)].map((m) => ({
+    attrs: m[1], body: m[2].split('<').map((part, k) => (k === 0 ? part : part.slice(part.indexOf('>') + 1))).join(''), size: Number(/font-size="([\d.]+)"/.exec(m[1])?.[1]),
+    x: Number(/ x="([-\d.]+)"/.exec(m[1])?.[1]), y: Number(/ y="([-\d.]+)"/.exec(m[1])?.[1]),
+    anchor: /text-anchor="(\w+)"/.exec(m[1])?.[1] ?? 'start', rotated: m[1].includes('rotate('),
+  }));
+
+  it('draws all 47 points in 1080 x 1350 with one fill colour', () => {
+    const svg = renderRelationshipScatterChart(v4());
+    expect(svg).toContain('width="1080" height="1350" viewBox="0 0 1080 1350"');
+    const dots = [...svg.matchAll(/<circle data-pref="[^"]+"[^>]*fill="(#[0-9a-f]{6})"/gi)].map((m) => m[1]);
+    expect(dots).toHaveLength(47);
+    expect(new Set(dots).size).toBe(1);
+  });
+
+  it('names at most two prefectures, only the ones asked for, and never an extreme added to fill the limit', () => {
+    const svg = renderRelationshipScatterChart(v4());
+    const names = texts(svg).filter((t) => t.attrs.includes('font-weight="700"') && /^県\d+$/.test(t.body)).map((t) => t.body);
+    expect(names.length).toBeGreaterThanOrEqual(1);
+    expect(names.length).toBeLessThanOrEqual(2);
+    for (const name of names) expect([prefs[0].name, prefs[46].name, prefs[10].name]).toContain(name);
+    expect(renderRelationshipScatterChart(v4({ labelNames: [] })).match(/font-weight="700">県/g)).toBeNull();
+  });
+
+  it('draws the regression as a dashed line', () => {
+    expect(renderRelationshipScatterChart(v4())).toMatch(/<line [^>]*stroke-dasharray="12 8"/);
+  });
+
+  it('keeps every text at or above the type minimum and inside the frame, including the two-line axis label', () => {
+    for (const theme of [CHART_THEMES.light, CHART_THEMES.dark]) {
+      const svg = renderRelationshipScatterChart(v4(), theme);
+      for (const t of texts(svg)) {
+        expect(t.size, t.body).toBeGreaterThanOrEqual(TEMPLATE_MIN_FONT_SIZE);
+        const width = textWidth(t.body, t.size);
+        if (t.rotated) { expect(t.x - t.size / 2, t.body).toBeGreaterThanOrEqual(0); continue; }
+        const x0 = t.anchor === 'middle' ? t.x - width / 2 : t.anchor === 'end' ? t.x - width : t.x;
+        expect(x0, t.body).toBeGreaterThanOrEqual(0);
+        expect(x0 + width, t.body).toBeLessThanOrEqual(1080);
+        expect(t.y, t.body).toBeLessThanOrEqual(1350);
+      }
+      expect(svg).toContain('介護老人福祉施設数（所）');
+      expect(svg).toContain('65歳以上人口10万人当たり・2023年');
+    }
+  });
+
+  it('is deterministic and leaves the default output of other callers alone', () => {
+    expect(renderRelationshipScatterChart(v4())).toBe(renderRelationshipScatterChart(v4()));
+    const plain = renderRelationshipScatterChart({ ...v4(), maxLabels: undefined, namedOnly: undefined, singleColor: undefined, labelNames: undefined, yLabel: '縦', note: undefined });
+    expect(new Set([...plain.matchAll(/<circle data-pref="[^"]+"[^>]*fill="(#[0-9a-f]{6})"/gi)].map((m) => m[1])).size).toBeGreaterThan(1);
+  });
+
+  it('stops on fewer than 47 points or a duplicated prefecture', () => {
+    expect(() => renderRelationshipScatterChart(v4({ points: prefs.slice(1) }))).toThrow('47都道府県');
+    expect(() => renderRelationshipScatterChart(v4({ points: [...prefs.slice(1), prefs[1]] }))).toThrow('47都道府県');
   });
 });

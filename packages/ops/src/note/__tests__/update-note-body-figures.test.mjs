@@ -70,3 +70,17 @@ test('記録の形を Schema で確かめて追記し、既存の記録は消さ
   assert.equal(doc.updates[0].images[0].oldSrc, A);
   assert.throws(() => appendUpdateRecord({ ...entry('2026-12-04T00:00:00.000Z'), checks: {} }, { root }));
 });
+
+// --- 画像の削除 (file: null) ---
+test('remove 指定はその figure ごと消し、他は同一のまま。sameExceptImages は消した分だけ許す', () => {
+  const out = swapSelectedFigureImages(sel, [{ oldSrc: A, remove: true }, { oldSrc: B, ...next }]);
+  assert.ok(!out.includes('a.png') && !out.includes(fig(A)));
+  assert.ok(out.includes(next.url));
+  assert.ok(sameExceptImages(sel, out, { removedSrcs: [A] }));
+  assert.equal(sameExceptImages(sel, out), false);
+  assert.equal(sameExceptImages(sel, out, { removedSrcs: [B] }), false);
+});
+
+test('消す指定の画像が本文に無ければ止める', () => {
+  assert.throws(() => swapSelectedFigureImages(sel, [{ oldSrc: 'https://assets.st-note.com/img/0/x.png', remove: true }]), /本文に無い/);
+});

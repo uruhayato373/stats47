@@ -53,20 +53,26 @@ export function swapFigureImages(body, images) {
   });
 }
 
-/** 画像の参照を除いて本文が同じか。文章やカードが変わっていないことの検査 */
-export function sameExceptImages(before, after) {
-  const blank = (html) => html.replace(/<img\b[^>]*>/g, '<img>');
-  return blank(before) === blank(after);
-}
-
 const stripQuery = (src) => String(src).split('?')[0];
 const imgSrc = (figure) => /<img\b[^>]*\bsrc="([^"]*)"/.exec(figure)?.[1];
+
+/**
+ * 画像の参照を除いて本文が同じか。文章やカードが変わっていないことの検査。
+ * removedSrcs (query を除く) を渡すと、その src の画像 figure だけが after から無くなっていてよい (それ以外の欠落は不一致)
+ */
+export function sameExceptImages(before, after, { removedSrcs = [] } = {}) {
+  const blank = (html) => html.replace(/<img\b[^>]*>/g, '<img>');
+  const gone = new Set(removedSrcs.map(stripQuery));
+  const expected = gone.size === 0 ? before : before.replace(IMAGE_FIGURE, (figure) => (gone.has(stripQuery(imgSrc(figure) ?? '')) ? '' : figure));
+  return blank(expected) === blank(after);
+}
 const figureImgs = (body) => (body.match(IMAGE_FIGURE) ?? []).map((figure) => imgSrc(figure) ?? '');
 
 /**
  * 指定した src (query を除く) の画像だけを差し替える。各 oldSrc は本文の figure の img とちょうど 1 件一致しなければ止める (純粋関数)
  * @param {string} body
- * @param {{oldSrc: string, url: string, width: number, height: number}[]} replacements
+ * remove: true の指定はその figure ごと本文から消す (url/width/height は不要)
+ * @param {{oldSrc: string, url?: string, width?: number, height?: number, remove?: boolean}[]} replacements
  */
 export function swapSelectedFigureImages(body, replacements) {
   const srcs = figureImgs(body).map(stripQuery);
@@ -84,6 +90,7 @@ export function swapSelectedFigureImages(body, replacements) {
     const current = imgSrc(figure);
     const r = current === undefined ? undefined : bySrc.get(stripQuery(current));
     if (!r) return figure;
+    if (r.remove) return '';
     return figure.replace(/<img\b[^>]*>/, (img) => img
       .replace(/src="[^"]*"/, `src="${r.url}"`)
       .replace(/width="\d+"/, `width="${BODY_WIDTH}"`)
@@ -116,7 +123,10 @@ export function readPlan(planPath) {
     return {
       key: a.key,
       replacements: a.replacements.map((r) => {
-        if (!r.oldSrc || !r.file) throw new Error(`plan: ${a.key} の oldSrc / file が欠けている`);
+        if (!r.oldSrc) throw new Error(`plan: ${a.key} の oldSrc が欠けている`);
+        // file: null は「その画像の figure を本文から消す」
+        if (r.file === null) return { oldSrc: r.oldSrc, file: null };
+        if (!r.file) throw new Error(`plan: ${a.key} の file が欠けている (消すなら null)`);
         const file = path.resolve(ROOT, r.file);
         if (!fs.existsSync(file)) throw new Error(`plan: ${a.key} の画像が無い ${file}`);
         return { oldSrc: r.oldSrc, file };
@@ -141,19 +151,24 @@ async function updateOne(job, commit) {
   const article = findLedgerArticle(readArticleLedger(), key);
   if (article.isPaid) throw new Error(`${key}: 有料記事は対象にしない`);
   const noteKey = noteKeyFromUrl(article.noteUrl);
-  const sizes = files.map((file) => pngSize(fs.readFileSync(file)));
+  // files[i] === null は、その画像の figure を消す指定 (oldSrcs 必須)
+  if (files.some((file) => file === null) && !oldSrcs) throw new Error(`${key}: 画像を消す指定には oldSrc が要る`);
+  const sizes = files.map((file) => (file === null ? null : pngSize(fs.readFileSync(file))));
+  const removedSrcs = oldSrcs ? oldSrcs.filter((_, i) => files[i] === null) : [];
   const before = await fetchNoteDetail(noteKey);
   const body = String(before.body ?? '');
   if (before.user?.urlname !== 'stats47' || before.status !== 'published') throw new Error(`${key}: 帰属か公開状態が不正`);
   const swap = (images) => (oldSrcs
-    ? swapSelectedFigureImages(body, oldSrcs.map((oldSrc, i) => ({ oldSrc, ...images[i] })))
+    ? swapSelectedFigureImages(body, oldSrcs.map((oldSrc, i) => (files[i] === null ? { oldSrc, remove: true } : { oldSrc, ...images[i] })))
     : swapFigureImages(body, images));
-  const preview = swap(files.map((file, i) => ({ url: `new:${path.basename(file)}`, ...sizes[i] })));
-  if (!sameExceptImages(body, preview)) throw new Error(`${key}: 画像以外が変わる`);
+  const preview = swap(files.map((file, i) => (file === null ? null : { url: `new:${path.basename(file)}`, ...sizes[i] })));
+  if (!sameExceptImages(body, preview, { removedSrcs })) throw new Error(`${key}: 画像以外が変わる`);
   console.log(`${key}: ${article.noteUrl}`);
-  console.log(`本文 ${body.length} 字 / 画像 ${files.length} 枚を差し替える / カバー・タグ ${(before.hashtag_notes ?? []).length} 件・価格 ${before.price} は変えない`);
+  console.log(`本文 ${body.length} 字 / 画像 ${files.length - removedSrcs.length} 枚を差し替え・${removedSrcs.length} 枚を削除する / カバー・タグ ${(before.hashtag_notes ?? []).length} 件・価格 ${before.price} は変えない`);
   const olds = oldSrcs ?? figureImgs(body);
-  files.forEach((file, i) => console.log(`  ${i + 1}. ${olds[i]}\n     → ${path.basename(file)} ${sizes[i].width}×${sizes[i].height}`));
+  files.forEach((file, i) => console.log(file === null
+    ? `  ${i + 1}. ${olds[i]}\n     → 削除 (figure ごと)`
+    : `  ${i + 1}. ${olds[i]}\n     → ${path.basename(file)} ${sizes[i].width}×${sizes[i].height}`));
   if (!commit) {
     console.log('dry-run: note は変えていない');
     return;
@@ -166,30 +181,36 @@ async function updateOne(job, commit) {
     if (String(published.body ?? '') !== body) throw new Error(`${key}: 所有者 API と公開 API の本文が違う`);
     const uploaded = [];
     for (const file of files) {
+      if (file === null) { uploaded.push(null); continue; }
       const { uploadedUrl, width, height } = await uploadImage(ctx, file);
       uploaded.push({ url: uploadedUrl, width, height });
     }
+    const placed = uploaded.filter(Boolean);
     const next = swap(uploaded);
     await publishEditedBody(ctx, noteKey, published, { freeBody: next, payBody: null, separator: published.separator ?? null });
     let after;
     for (let attempt = 0; attempt < 6; attempt += 1) {
       await new Promise((done) => setTimeout(done, 1500));
       after = await fetchNoteDetail(noteKey);
-      if (uploaded.every((image) => String(after.body ?? '').includes(image.url))) break;
+      if (placed.every((image) => String(after.body ?? '').includes(image.url))) break;
     }
     const checks = {
-      images: uploaded.every((image) => String(after.body ?? '').includes(image.url)),
-      textUnchanged: sameExceptImages(body, String(after.body ?? '')),
+      images: placed.every((image) => String(after.body ?? '').includes(image.url))
+        && removedSrcs.every((src) => !String(after.body ?? '').includes(stripQuery(src))),
+      textUnchanged: sameExceptImages(body, String(after.body ?? ''), { removedSrcs }),
       hashtags: (after.hashtag_notes ?? []).length === (before.hashtag_notes ?? []).length,
       published: after.status === 'published',
     };
     // 公開した以上、検証の成否にかかわらず記録を残す (どの画像へ変わったかを戻せるように)
     const entry = buildUpdateEntry({
       key, noteUrl: article.noteUrl, at: new Date().toISOString(),
-      images: files.map((file, i) => ({
-        oldSrc: olds[i], newSrc: uploaded[i].url, file: path.relative(ROOT, file),
-        sha256: createHash('sha256').update(fs.readFileSync(file)).digest('hex'), width: uploaded[i].width, height: uploaded[i].height,
-      })),
+      // 削除は newSrc/file を 'removed'、sha256 を旧 src の SHA-256、寸法を 1×1 とする (記録の Schema を変えないための約束)
+      images: files.map((file, i) => (file === null
+        ? { oldSrc: olds[i], newSrc: 'removed', file: 'removed', sha256: createHash('sha256').update(olds[i]).digest('hex'), width: 1, height: 1 }
+        : {
+          oldSrc: olds[i], newSrc: uploaded[i].url, file: path.relative(ROOT, file),
+          sha256: createHash('sha256').update(fs.readFileSync(file)).digest('hex'), width: uploaded[i].width, height: uploaded[i].height,
+        })),
       checks,
     });
     console.log(`記録: ${path.relative(ROOT, appendUpdateRecord(entry))}`);

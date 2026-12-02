@@ -5,7 +5,7 @@
  * Trustworthiness 評価を高めるために運営者情報と運営方針を明示するページ。
  *
  * 主な内容:
- * - 運営者プロフィール（KAZU、元県庁職員 20 年 → AI 独学 → 転職 → 独立）
+ * - 運営者プロフィール（KAZU。肩書きは OPERATOR_PROFILE.role）
  * - stats47 のミッションと存在意義
  * - データソース（e-Stat 等の一次情報）
  * - 編集方針（客観性・中立性・出典明示）
@@ -22,7 +22,6 @@ import { Button } from "@stats47/components/atoms/ui/button";
 import { Separator } from "@stats47/components/atoms/ui/separator";
 import { ExternalLink, Instagram, MapPin, Youtube, Briefcase, Target } from "lucide-react";
 
-import Link from "@/components/atoms/SiteLink";
 import { ThemeAwareImage } from "@/components/atoms/ThemeAwareImage";
 import { Breadcrumbs, PageShell, PageHeader } from "@/components/layout";
 import { PanelGrid } from "@/components/layout/PageShell";
@@ -62,14 +61,14 @@ const EXTERNAL_LINKS = {
 export const metadata: Metadata = {
   title: "このサイトについて",
   description:
-    "統計で見る都道府県（stats47）の運営方針と運営者情報。県庁職員を約 20 年務めたのち、在職中に独学で AI を学び、IT・データ業界へ転職・独立。e-Stat 等の一次統計データを分かりやすく可視化。編集方針・データソース・お問い合わせ。",
+    "統計で見る都道府県（stats47）の運営方針と運営者情報。省庁ごとにばらばらの公的統計を、探さず・加工せずに使える形へ。e-Stat 等の一次統計データを分かりやすく可視化。編集方針・データソース・お問い合わせ。",
   alternates: {
     canonical: "/about",
   },
   openGraph: {
     title: "このサイトについて",
     description:
-      "元県庁職員が AI を独学し、転職・独立して運営する統計可視化サイト。公的統計を正確・中立に届ける編集方針。",
+      "ばらばらの公的統計を、探さず・加工せずに使える形へ。公的統計を正確・中立に届ける統計可視化サイトの編集方針。",
     type: "website",
     url: `${SITE_ORIGIN}/about`,
     // og:image を静的 /og-image.jpg で明示 (未指定だと og:image 欠落 = SNS カード無画像)。
@@ -122,7 +121,7 @@ export default function AboutPage() {
       />
       <PageHeader
         title="このサイトについて"
-        description="統計で見る都道府県（stats47）は、47 都道府県の公的統計データを「誰でも使える形」にリデザインする個人運営サイトです。県庁職員を約 20 年務めたのち、在職中に独学で AI を学び、IT・データ業界へ転職・独立した運営者が、e-Stat などの一次データを可視化し、独自の分析と解説を添えてお届けします。"
+        description="統計で見る都道府県（stats47）は、47 都道府県の公的統計データを「誰でも使える形」にリデザインする個人運営サイトです。省庁ごとにばらばらで、探すにも加工するにも手間がかかる公的統計を、e-Stat などの一次データから可視化し、独自の分析と解説を添えてお届けします。"
       />
 
       <ThemeAwareImage
@@ -151,7 +150,7 @@ export default function AboutPage() {
                 {OPERATOR_PROFILE.name}
               </p>
               <p className="text-xs text-muted-foreground">
-                元県庁職員（約 20 年）→ AI 独学・転職 → 独立 / データ可視化
+                {OPERATOR_PROFILE.role}
               </p>
               <div className="flex items-center gap-1 mt-1">
                 <MapPin className="h-3 w-3 text-muted-foreground" />
@@ -170,16 +169,6 @@ export default function AboutPage() {
           </p>
           <p className="mb-4">
             統計を「作る側」にいたからこそ、数字がどう集計され、どこに落とし穴があるかを実感として知っています。だからこそ stats47 では、推計や孫引きを避け、<strong>総務省 e-Stat などの一次統計だけを出典に明記してそのまま可視化する</strong>方針を貫いています。元のデータに当たれること——それが、ここの数字を信じていただける理由です。
-          </p>
-          <p className="mb-4">
-            公務員から AI を独学して転職・独立するまでの体験記は、
-            <Link href="/blog/koumuin-ai-tenshoku-1500man" className="text-primary underline underline-offset-2">
-              「公務員→AI独学で転職した話」
-            </Link>
-            にまとめています。
-            <span className="text-muted-foreground">
-              （※記事内で触れる年収はあくまで個人の結果であり、同様の成果を保証するものではありません）
-            </span>
           </p>
 
           {/* SNS / 外部プロフィール */}

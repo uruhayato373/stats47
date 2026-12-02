@@ -14,10 +14,10 @@ describe('OperatorProfileCard', () => {
     expect(
       screen.getByRole('img', { name: OPERATOR_PROFILE.avatarAlt })
     ).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: '体験記を読む' })).toHaveAttribute(
-      'href',
-      OPERATOR_PROFILE.links.story
-    );
+    expect(screen.getByText(OPERATOR_PROFILE.role)).toBeInTheDocument();
+    // 2026-12-02 オーナー決定: 経歴の肩書きと体験記への導線は出さない
+    expect(screen.queryByText(/県庁/)).not.toBeInTheDocument();
+    expect(screen.queryByRole('link', { name: '体験記を読む' })).not.toBeInTheDocument();
     expect(
       screen.getByRole('link', { name: '運営者について' })
     ).toHaveAttribute('href', OPERATOR_PROFILE.links.about);

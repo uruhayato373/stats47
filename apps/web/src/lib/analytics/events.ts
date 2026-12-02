@@ -529,7 +529,7 @@ export type NavSurface =
   | 'scope_nav'
   | 'category_featured'
   // 合成クリックで残った unlabeled (2026-11-24 値追加・NAV-CLICK-COVERAGE-01 ①。登録済み dimension の値追加なので GA4 側の作業は不要):
-  // 運営者のプロフィールのカード (体験記・運営者について) / カードの見出し行の操作 (「すべて見る」など。
+  // 運営者のプロフィールのカード (運営者について。体験記のリンクは 2026-12-02 に外した) / カードの見出し行の操作 (「すべて見る」など。
   // 外側に導線名が無いときだけ共通のクリック監視が当てる)
   | 'operator_profile'
   | 'card_action';

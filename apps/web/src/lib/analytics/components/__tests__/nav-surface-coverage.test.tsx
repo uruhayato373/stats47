@@ -80,9 +80,9 @@ describe("導線名を付けた部品", () => {
 
   // Geo への導線 (2026-11-14)。10-20〜10-31 の導線名なし 4,530 件のうち行き先が geo のものが 1,085 件あり、
   // 開発サーバーの HTML で数えると /geo のページ本文のリンクはほぼすべて導線名を持っていなかった
-  it("運営者のカードの体験記・運営者についてのリンクは operator_profile で送る (2026-11-24)", () => {
+  it("運営者のカードの「運営者について」のリンクは operator_profile で送る (2026-11-24。体験記のリンクは 2026-12-02 に外した)", () => {
     const { container } = render(<OperatorProfileCard />);
-    expect(surfacesOf(container)).toEqual(["operator_profile", "operator_profile"]);
+    expect(surfacesOf(container)).toEqual(["operator_profile"]);
   });
 
   it("単体 GIS へのカードのリンクは geo_layer_list で送る", () => {

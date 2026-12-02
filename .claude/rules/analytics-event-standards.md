@@ -139,6 +139,7 @@ Geo証拠階段の`stage-population` / `stage-overlap` / `stage-audit`、公共�
 > (`nav_label` は `operator:story` / `operator:about`)。`/municipalities` の「公開中のテーマ」のカードは既存の
 > `municipalities_theme` を使い、`nav_label` は `municipality-theme:<slug>`。登録済みの `nav_surface` / `nav_label` に
 > 値を足すだけで、新しいカスタムディメンションは不要。本番での送信は反映後に確かめる。
+> 2026-12-02 のオーナー決定で運営者のカードから「体験記を読む」を外したので、`operator:story` は反映日以降は送られない (過去の記録には残る)。
 >
 > **nav_surface の値追加 (2026-09-15・県ページ回遊導線)**: 都道府県ページ右レールの
 > 共通カテゴリ一覧を `area_sidebar` として追加した。登録済み `nav_surface` / `nav_label` の

@@ -478,9 +478,31 @@
           "height": 1920,
           "createdAt": "2026-10-16T04:08:21.645Z",
           "review": null
+        },
+        {
+          "id": "387a4ae09f4a3f9ee9f1696ae8a22ef10f55fb78d3cc83aaca1d693a7b346787",
+          "basis": "8808c1ddedc084d7276735f3103a5fb954949390d0429d269288480d056ea935",
+          "storage": {
+            "provider": "r2-private",
+            "bucket": "stats47-private",
+            "key": "media-workspace/images/1e2465f48377b29ded0295766521c3d73d4d4f01d32cdd16e6c268f3c29a1228.png",
+            "sha256": "1e2465f48377b29ded0295766521c3d73d4d4f01d32cdd16e6c268f3c29a1228",
+            "bytes": 125360
+          },
+          "input": {
+            "provider": "r2-private",
+            "bucket": "stats47-private",
+            "key": "media-workspace/inputs/42e01dc6b929d419d1e7b249ed0f634810d73220403b80792304d65c9d5f793f.json",
+            "sha256": "42e01dc6b929d419d1e7b249ed0f634810d73220403b80792304d65c9d5f793f",
+            "bytes": 5425
+          },
+          "width": 1080,
+          "height": 1350,
+          "createdAt": "2026-12-02T04:16:13.265Z",
+          "review": null
         }
       ],
-      "candidateId": "9209938f29f0fd1da252cc79242bc75a71d7047b598824dd249318ac94d7a9dc",
+      "candidateId": "387a4ae09f4a3f9ee9f1696ae8a22ef10f55fb78d3cc83aaca1d693a7b346787",
       "templateId": "svg-scatter",
       "policy": "[MOBILE-PILOT-01] 横・縦軸の指標、単位、年を大きく表示。全47点と回帰を維持し、本文に登場する静岡・富山を番号で注記。 原寸と320pxの試作比較対象。保存済み数値JSON・原画像のSHAを照合。原典の再取得による値の正否は別工程。公開前に記事内の配置と対象年・分母を確認する。",
       "approvedId": null
@@ -530,9 +552,31 @@
           "height": 1920,
           "createdAt": "2026-10-16T04:08:31.790Z",
           "review": null
+        },
+        {
+          "id": "97cada05b1547cec2e6d4bab769cfd321c901d858dca793aa605f1da31185232",
+          "basis": "82876cc5307568faf822f97325f77627b3014e4ea42016e24fa0031ab4ba6789",
+          "storage": {
+            "provider": "r2-private",
+            "bucket": "stats47-private",
+            "key": "media-workspace/images/4f238ba7f4215de281835baaedad29f96be955199215181f93c93a3378051752.png",
+            "sha256": "4f238ba7f4215de281835baaedad29f96be955199215181f93c93a3378051752",
+            "bytes": 137502
+          },
+          "input": {
+            "provider": "r2-private",
+            "bucket": "stats47-private",
+            "key": "media-workspace/inputs/f96492b9f74613e67f64ac770d8bab9fe61676cdb3466f83aa942a61de68a81d.json",
+            "sha256": "f96492b9f74613e67f64ac770d8bab9fe61676cdb3466f83aa942a61de68a81d",
+            "bytes": 5470
+          },
+          "width": 1080,
+          "height": 1350,
+          "createdAt": "2026-12-02T04:16:08.521Z",
+          "review": null
         }
       ],
-      "candidateId": "62891ec142c0c3947e380c24ee8e92a3e13b58fe16cc21a730ef04efed891ffb",
+      "candidateId": "97cada05b1547cec2e6d4bab769cfd321c901d858dca793aa605f1da31185232",
       "templateId": "svg-scatter",
       "policy": "[MOBILE-PILOT-01] 異なる年と分母を軸に明記し、文字を大きくする。全47点・値を維持し、高知・島根を注記。元出典の復元一致率の制約は入力に保持。 原寸と320pxの試作比較対象。保存済み数値JSON・原画像のSHAを照合。原典の再取得による値の正否は別工程。公開前に記事内の配置と対象年・分母を確認する。",
       "approvedId": null

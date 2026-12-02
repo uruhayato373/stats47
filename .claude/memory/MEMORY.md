@@ -9,7 +9,7 @@
 - [file backlog as you go](feedback_file_backlog_as_you_go.md)・[portfolio keep decision](feedback_portfolio_keep_decision_2026_10.md) — 範囲外の課題は見つけた時点で backlog へ / SNS・テーマ・Geo・商品は継続。簡素化は系統内の是正で
 - [business vs content issues](feedback_business_vs_content_issues.md)・[content four types](feedback_content_four_types.md) — 事業イシューと問いの台帳を混ぜない / 全コンテンツは 4 型のどれか。未分類で作らない
 - [reference ui measure live](feedback_reference_ui_measure_live.md)・[kindle check by agent](feedback_kindle_check_by_agent.md) — 見本 UI は実物の computed style を測ってから / Kindle の表示確認はオーナーに頼まず自分で撮る
-- [permission grant owner only](feedback_permission_grant_owner_only.md) — GA4/GCP の権限付与は最後をオーナーへ
+- [permission grant owner only](feedback_permission_grant_owner_only.md)・[brand problem not career](feedback_brand_problem_not_career.md) — GA4/GCP の権限付与は最後をオーナーへ / 訴求は経歴「元県庁職員」でなく課題解決で。bio に絵文字も使わない
 
 ## 事業・収益化
 - [monetization contract](project_monetization_contract.md)・[affiliate strategy](affiliate-strategy.md) — AdSense の現行と口座。商品の需要は KDP を型ごとに出して 8 週の実売で確かめる (2026-11-14 に行政実務向け商品の本線をやめた)。ほかは正本への参照 / 広告の停止・文脈・重複・可視 1 秒の検証
@@ -49,119 +49,68 @@
 ## サイト (Next.js・UI)
 - [generatestaticparams r2 notfound](feedback_generatestaticparams_r2_notfound_stuck.md)・[nextjs ssg cookies](feedback_nextjs_ssg_cookies.md) — R2 依存 route の gSP は空配列だけ (キー列は notFound 固着・関数なしは毎回描画) / layout 配下で cookies() を呼ぶと SSG 崩れ
 - [home pure ssg r2 empty](feedback_home_pure_ssg_r2_empty.md)・[workers env r2 skip](feedback_cloudflare_workers_env_r2_skip.md) — トップは force-dynamic / 本番で空なら CLOUDFLARE_WORKERS の R2 skip を疑う
-- [workers self fetch](feedback_workers_self_fetch_unbundle.md) — 自ドメイン fetch は ASSETS binding で
-- [sticky aside max h](feedback_sticky_aside_max_h.md) — grid 内 sticky aside は max-h と overflow 必須
-- [page semantic dedup](feedback_page_semantic_dedup_contract.md) — 同じ意味の UI の描画担当を 1 つに
-- [no feature specific components](feedback_no_feature_specific_components.md) — 専用部品を作らず既存部品 1 つ
-- [hand synced duplication](feedback_hand_synced_duplication.md) — 手で同期する二重管理は必ずずれる
-- [client barrel heavy deps](feedback_client_barrel_heavy_deps.md) — dev が遅いときは barrel 経由の重い依存
-- [dev server web only](feedback_dev_server_web_only.md) — dev は npm run dev:web
-- [dev streaming hidden dom](feedback_dev_streaming_hidden_dom_copies.md) — localhost の DOM は hidden の写しで 2 倍に見える
-- [geo question first](feedback_geo_question_first.md) — 地域分析は問い→型→見せ方で設計
-- [geo source initial display](feedback_geo_source_initial_display.md) — GIS は操作前の初期表示も検証
-- [geo mesh evidence](feedback_geo_mesh_evidence_integrity.md) — 途中地図はメッシュ境界と丸め前で検証
-- [geo publication boundary](feedback_geo_publication_boundary.md) — Geo は全入力集合と途中 artifact を必須
-- [recurrence guard scripts](project_recurrence_guard_scripts.md) — 過去事故由来の guard 一覧
-- [page quality ui review](project_page_quality_ui_review.md) — 週次ページ品質とスクショ確認
-- [city choropleth design](project_city_choropleth_design.md) — 市区町村コロプレスの設計結論
-- [sankey landing views](project_sankey_landing_views.md) — Sankey 着地ビュー
-- [theme dashboard enhancement](project_theme_dashboard_enhancement.md) — テーマページ強化計画
-- [careerdata expansion](project_careerdata_expansion.md) — CareerData.jp 展開
-- [redesign bundle](project_redesign_bundle.md) — リデザイン案の取込と /apply-redesign
-- [bundled CJS dataset paths](feedback_bundled_cjs_dataset_paths.md) — 管理画面の CJS は __dirname が /ROOT
+- [workers self fetch](feedback_workers_self_fetch_unbundle.md)・[sticky aside max h](feedback_sticky_aside_max_h.md) — 自ドメイン fetch は ASSETS binding で / grid 内 sticky aside は max-h と overflow 必須
+- [page semantic dedup](feedback_page_semantic_dedup_contract.md)・[no feature specific components](feedback_no_feature_specific_components.md) — 同じ意味の UI の描画担当を 1 つに / 専用部品を作らず既存部品 1 つ
+- [hand synced duplication](feedback_hand_synced_duplication.md)・[client barrel heavy deps](feedback_client_barrel_heavy_deps.md) — 手で同期する二重管理は必ずずれる / dev が遅いときは barrel 経由の重い依存
+- [dev server web only](feedback_dev_server_web_only.md)・[dev streaming hidden dom](feedback_dev_streaming_hidden_dom_copies.md) — dev は npm run dev:web / localhost の DOM は hidden の写しで 2 倍に見える
+- [geo question first](feedback_geo_question_first.md)・[geo source initial display](feedback_geo_source_initial_display.md) — 地域分析は問い→型→見せ方で設計 / GIS は操作前の初期表示も検証
+- [geo mesh evidence](feedback_geo_mesh_evidence_integrity.md)・[geo publication boundary](feedback_geo_publication_boundary.md) — 途中地図はメッシュ境界と丸め前で検証 / Geo は全入力集合と途中 artifact を必須
+- [recurrence guard scripts](project_recurrence_guard_scripts.md)・[page quality ui review](project_page_quality_ui_review.md) — 過去事故由来の guard 一覧 / 週次ページ品質とスクショ確認
+- [city choropleth design](project_city_choropleth_design.md)・[sankey landing views](project_sankey_landing_views.md) — 市区町村コロプレスの設計結論 / Sankey 着地ビュー
+- [theme dashboard enhancement](project_theme_dashboard_enhancement.md)・[careerdata expansion](project_careerdata_expansion.md) — テーマページ強化計画 / CareerData.jp 展開
+- [redesign bundle](project_redesign_bundle.md)・[bundled CJS dataset paths](feedback_bundled_cjs_dataset_paths.md) — リデザイン案の取込と /apply-redesign / 管理画面の CJS は __dirname が /ROOT
 
 ## ブログ・ランキング解説
-- [blog publish cloud first](project_blog_publish_cloud_first.md) — 公開は publish-blog.yml、直列ディスパッチ
-- [blog auto publish reconcile](project_blog_auto_publish_reconcile_limits.md) — 公開の skip と停止の条件
+- [blog publish cloud first](project_blog_publish_cloud_first.md)・[blog auto publish reconcile](project_blog_auto_publish_reconcile_limits.md) — 公開は publish-blog.yml、直列ディスパッチ / 公開の skip と停止の条件
 - [bulk blog publish isr 404](feedback_bulk_blog_publish_isr_404.md)・[blog revise isr stale entry](feedback_blog_revise_isr_stale_entry.md) — 一括公開の ISR 404 / 改稿の公開前に本番ページを取得しない
-- [blog remediation loop](project_blog_remediation_loop.md) — 品質是正の順は remediation-queue
-- [critic same worktree](feedback_critic_same_worktree.md) — blog-critic は記事と同じ worktree で起動。審査役 1 体の PASS を鵜呑みにしない
-- [blog mass rewrite lessons](project_blog_mass_rewrite_lessons.md) — 大量リライトは 15〜20 本ずつ
-- [blog brushup risk](project_blog_brushup_risk_2026_05_25.md) — 自動 brushup は本文数値の突合が要る
-- [blog brushup dbless](project_blog_brushup_dbless_scaffold.md) — brushup の DB レスの落とし穴
-- [blog svg lineage](project_blog_svg_lineage_enforcement.md) — 1 画像 = 1 設定ファイル
-- [blog topic queue](project_blog_topic_queue_seo_expansion.md) — 次に書く記事は topic-queue.json
-- [blog background codex only](feedback_blog_background_codex_only.md) — 背景は Codex で作り git に置く
-- [blog photo thumbnail](project_blog_photo_thumbnail.md) — 新規サムネイルは写真風・旧経路は触らない
-- [chart ledger read first](feedback_chart_ledger_read_first.md) — 図の欠けを語る前に台帳を読む
-- [chart image copy](../rules/chart-image-copy.md) — 画像内の説明文を最小にする規約
-- [stat image type ledger](feedback_stat_image_type_ledger_first.md) — 統計画像は描く前に型を引く
-- [ai content remediation](project_ai_content_remediation_queue.md) — ranking AI 解説は全量 done
-- [ai content headless batch](project_ai_content_headless_claude_batch.md) — 個別改善は headless author+critic
+- [blog remediation loop](project_blog_remediation_loop.md)・[critic same worktree](feedback_critic_same_worktree.md) — 品質是正の順は remediation-queue / blog-critic は記事と同じ worktree で起動。審査役 1 体の PASS を鵜呑みにしない
+- [blog mass rewrite lessons](project_blog_mass_rewrite_lessons.md)・[blog brushup risk](project_blog_brushup_risk_2026_05_25.md) — 大量リライトは 15〜20 本ずつ / 自動 brushup は本文数値の突合が要る
+- [blog brushup dbless](project_blog_brushup_dbless_scaffold.md)・[blog svg lineage](project_blog_svg_lineage_enforcement.md) — brushup の DB レスの落とし穴 / 1 画像 = 1 設定ファイル
+- [blog topic queue](project_blog_topic_queue_seo_expansion.md)・[blog background codex only](feedback_blog_background_codex_only.md) — 次に書く記事は topic-queue.json / 背景は Codex で作り git に置く
+- [blog photo thumbnail](project_blog_photo_thumbnail.md)・[chart ledger read first](feedback_chart_ledger_read_first.md) — 新規サムネイルは写真風・旧経路は触らない / 図の欠けを語る前に台帳を読む
+- [chart image copy](../rules/chart-image-copy.md)・[stat image type ledger](feedback_stat_image_type_ledger_first.md) — 画像内の説明文を最小にする規約 / 統計画像は描く前に型を引く
+- [ai content remediation](project_ai_content_remediation_queue.md)・[ai content headless batch](project_ai_content_headless_claude_batch.md) — ranking AI 解説は全量 done / 個別改善は headless author+critic
 
 ## SNS・note
-- [sns reorg](project_sns_reorg_2026_07.md) — SNS の正典と投稿台帳。YouTube は手動 pilot
-- [sns growth emotion themes](feedback_sns_growth_emotion_themes.md) — 伸びは感情喚起。信頼性で差別化
-- [sns competitor search](feedback_sns_competitor_search.md) — 競合検索はテーマ別の名乗りも
-- [sns gallery console](project_sns_gallery_and_ig_cron_fix.md) — 管理コンソール npm run admin
-- [sns scheduling limits](project_sns_scheduling_limits.md) — X 予約の文字数と Threads の予約上限
-- [sns title unicode hydration](feedback_sns_title_unicode_hydration.md) — 絵文字の分断で hydration 不一致
-- [remotion resolved slide props](feedback_remotion_resolved_slide_props.md) — カルーセルは slide ごとに解決
-- [react to news](project_react_to_news_pipeline.md) — 時事ネタを即 SNS へ
-- [x post url integrity](feedback_x_post_url_integrity.md) — posted 判定は status URL と本文一致で
-- [x scheduled bulk delete](feedback_x_scheduled_bulk_delete.md) — X 予約の一括削除は残 0 まで繰り返す
-- [publish x ui](project_publish_x_ui_2026_04.md) — publish-x の UI 対応
-- [instagram paused](project_instagram_paused_2026_10_27.md) — IG 自動投稿は停止中。勝手に enable しない。[IG 10K 戦略](project_sns_10k_roadmap.md) も停止中は実行しない
-- [instagram graph api](project_instagram_graph_api_setup.md) — IG Graph API の設定
-- [note article ledger](project_note_article_ledger.md) — note 記事は台帳 + R2
-- [note image assets](project_note_image_assets_contract.md) — note 画像の契約
-- [note product card ssot](feedback_note_product_card_ssot.md) — 商品カードは実商品の正本から
-- [note publish automation](feedback_note_publish_automation.md) — 本文は 1 回の paste で入れる
-- [note publish flow](project_note_publish_flow_2026_06.md) — エディタの公開手順
-- [note profile launch](feedback_note_profile_launch.md) — note 用 profile は Playwright で起動
-- [note editor autosave](feedback_note_editor_autosave_drafts.md) — エディタは操作を自動保存する
-- [note hashtag api quirks](feedback_note_hashtag_api_quirks.md) — タグの順不同・書換・削除
-- [note paid landing patch](project_note_paid_landing_patch.md) — 有料記事の無料部分は PUT で直す
-- [note attachment limits](project_note_attachment_upload_limits.md) — 添付 upload は 1 日 10 回
-- [note update mode](project_note_update_mode_learnings.md) — カバーと本文の更新の手順
-- [note ins img bug](project_note_ins_img_heading_placement_bug.md) — 画像が見出し直後にずれる未解決バグ
-- [note internal link breaks](project_note_internal_link_breaks_on_publish.md) — 内部リンクは note URL に
-- [note cover overlap](project_note_cover_overlap_validator.md) — カバー SVG の文字重なり検査
-- [voicevox setup](reference_voicevox_setup.md) — VOICEVOX のローカル起動
+- [sns reorg](project_sns_reorg_2026_07.md)・[sns growth emotion themes](feedback_sns_growth_emotion_themes.md) — SNS の正典と投稿台帳。YouTube は手動 pilot / 伸びは感情喚起。信頼性で差別化
+- [sns competitor search](feedback_sns_competitor_search.md)・[sns gallery console](project_sns_gallery_and_ig_cron_fix.md) — 競合検索はテーマ別の名乗りも / 管理コンソール npm run admin
+- [sns scheduling limits](project_sns_scheduling_limits.md)・[sns title unicode hydration](feedback_sns_title_unicode_hydration.md) — X 予約の文字数と Threads の予約上限 / 絵文字の分断で hydration 不一致
+- [remotion resolved slide props](feedback_remotion_resolved_slide_props.md)・[react to news](project_react_to_news_pipeline.md) — カルーセルは slide ごとに解決 / 時事ネタを即 SNS へ
+- [x post url integrity](feedback_x_post_url_integrity.md)・[x scheduled bulk delete](feedback_x_scheduled_bulk_delete.md) — posted 判定は status URL と本文一致で / X 予約の一括削除は残 0 まで繰り返す
+- [publish x ui](project_publish_x_ui_2026_04.md)・[instagram paused](project_instagram_paused_2026_10_27.md) — publish-x の UI 対応 / IG 自動投稿は停止中。勝手に enable しない。[IG 10K 戦略](project_sns_10k_roadmap.md) も停止中は実行しない
+- [instagram graph api](project_instagram_graph_api_setup.md)・[note article ledger](project_note_article_ledger.md) — IG Graph API の設定 / note 記事は台帳 + R2
+- [note image assets](project_note_image_assets_contract.md)・[note product card ssot](feedback_note_product_card_ssot.md) — note 画像の契約 / 商品カードは実商品の正本から
+- [note publish automation](feedback_note_publish_automation.md)・[note publish flow](project_note_publish_flow_2026_06.md) — 本文は 1 回の paste で入れる / エディタの公開手順
+- [note profile launch](feedback_note_profile_launch.md)・[note editor autosave](feedback_note_editor_autosave_drafts.md) — note 用 profile は Playwright で起動 / エディタは操作を自動保存する
+- [note hashtag api quirks](feedback_note_hashtag_api_quirks.md)・[note paid landing patch](project_note_paid_landing_patch.md) — タグの順不同・書換・削除 / 有料記事の無料部分は PUT で直す
+- [note attachment limits](project_note_attachment_upload_limits.md)・[note update mode](project_note_update_mode_learnings.md) — 添付 upload は 1 日 10 回 / カバーと本文の更新の手順
+- [note ins img bug](project_note_ins_img_heading_placement_bug.md)・[note internal link breaks](project_note_internal_link_breaks_on_publish.md) — 画像が見出し直後にずれる未解決バグ / 内部リンクは note URL に
+- [note cover overlap](project_note_cover_overlap_validator.md)・[voicevox setup](reference_voicevox_setup.md) — カバー SVG の文字重なり検査 / VOICEVOX のローカル起動
 
 ## CI・git・開発環境
-- [fetch origin first](feedback_fetch_origin_before_implementing.md) — 実装前に fetch と origin との差分確認
-- [shared working copy git race](feedback_shared_working_copy_git_race.md) — 同じ作業ツリーの同時作業は worktree で分ける
-- [develop had no ci gate](feedback_develop_had_no_ci_gate.md) — develop の検査ゲートと preflight
-- [run full web tests](feedback_run_full_web_tests_before_push.md) — 部品・route を変えたら push 前に vitest 全件
+- [fetch origin first](feedback_fetch_origin_before_implementing.md)・[shared working copy git race](feedback_shared_working_copy_git_race.md) — 実装前に fetch と origin との差分確認 / 同じ作業ツリーの同時作業は worktree で分ける
+- [develop had no ci gate](feedback_develop_had_no_ci_gate.md)・[run full web tests](feedback_run_full_web_tests_before_push.md) — develop の検査ゲートと preflight / 部品・route を変えたら push 前に vitest 全件
 - [test and ci wait budget](feedback_test_and_ci_wait_budget.md) — 開発中は related、全件は develop 前に 1 回
 - [ci speed is wait time](feedback_ci_speed_wait_time.md)・[ci cancelled looks like failure](feedback_ci_cancelled_looks_like_failure.md) — CI 短縮は人の待ち時間で測る / cancel は失敗に見える
-- [ci foreign tree overlay](feedback_ci_foreign_tree_overlay.md) — main で生成して develop へ写すと巻き戻る
-- [typecheck scripts cache](feedback_typecheck_scripts_cache.md) — 差分キャッシュが型エラーを隠す
-- [debt baseline shrink only](feedback_debt_baseline_shrink_only.md) — 負債の baseline は縮小専用
-- [gh api rate budget](feedback_gh_api_rate_budget.md) — gh run watch は --interval 60、状態は runs API でまとめて取る
-- [exit code not via pipe](feedback_exit_code_not_via_pipe.md) — pipe 越しの exit code は常に 0
-- [mutation test passes wrongly](feedback_mutation_test_passes_wrongly.md) — 赤/緑の理由を毎回読む
-- [workflow arg vector quoted](feedback_workflow_arg_vector_quoted.md) — workflow の引数列は bash 配列で
-- [workflow policy comment import](feedback_workflow_policy_comment_import.md) — コメント内の import も依存と数えられる
-- [help flag runs script](feedback_help_flag_runs_script.md) — 自作スクリプトは --help で本処理が走る
-- [check why removed](feedback_check_why_removed_before_reviving.md) — 復活の前に削除理由を確認
-- [removed source silent fallback](feedback_removed_source_silent_fallback.md) — 出どころを消すなら読み手も同じ差分で。代わりの文字で埋めない
-- [consistency audit](project_consistency_audit_mechanism.md) — agent/skill/script のドリフト検査
-- [delete branch on merge unsafe](feedback_delete_branch_on_merge_unsafe.md) — 自動削除をオンにすると develop が消える
-- [github actions pr creation](feedback_github_actions_pr_creation.md) — Actions の PR 作成には権限設定が要る
-- [cloud github api mcp only](feedback_cloud_github_api_mcp_only.md) — クラウドでは GitHub 操作は MCP だけ
-- [cloud workflow dispatch 403](feedback_cloud_session_workflow_dispatch_403.md) — クラウドの dispatch は依頼ファイル経由
-- [review agent ran cloud write](feedback_review_agent_ran_cloud_write.md) — 検証 agent に外部書込の禁止を書く
-- [cloudflare token](project_cloudflare_token_consolidated.md) — Cloudflare token は 1 個に集約
-- [env local ci consolidation](project_env_local_ci_consolidation.md) — 秘匿値は CI 専任
-- [backlog card move fence aware](feedback_backlog_card_move_fence_aware.md) — カード移動はフェンス対応で分割
-- [next eslint unpatched braces](feedback_next_eslint_unpatched_braces.md) — braces の脆弱性は限定 override で
-- [zsh word splitting](feedback_zsh_word_splitting.md) — Bash ツールは zsh。未クォート変数が分かれない
-- [browser use cleanup](feedback_browser_use_cleanup.md) — browser-use の daemon は pkill で止める
-- [native chrome session export](feedback_native_chrome_session_export.md) — Google 認証の export は専用 profile のコピーで
+- [ci foreign tree overlay](feedback_ci_foreign_tree_overlay.md)・[typecheck scripts cache](feedback_typecheck_scripts_cache.md) — main で生成して develop へ写すと巻き戻る / 差分キャッシュが型エラーを隠す
+- [debt baseline shrink only](feedback_debt_baseline_shrink_only.md)・[gh api rate budget](feedback_gh_api_rate_budget.md) — 負債の baseline は縮小専用 / gh run watch は --interval 60、状態は runs API でまとめて取る
+- [exit code not via pipe](feedback_exit_code_not_via_pipe.md)・[mutation test passes wrongly](feedback_mutation_test_passes_wrongly.md) — pipe 越しの exit code は常に 0 / 赤/緑の理由を毎回読む
+- [workflow arg vector quoted](feedback_workflow_arg_vector_quoted.md)・[workflow policy comment import](feedback_workflow_policy_comment_import.md) — workflow の引数列は bash 配列で / コメント内の import も依存と数えられる
+- [help flag runs script](feedback_help_flag_runs_script.md)・[check why removed](feedback_check_why_removed_before_reviving.md) — 自作スクリプトは --help で本処理が走る / 復活の前に削除理由を確認
+- [removed source silent fallback](feedback_removed_source_silent_fallback.md)・[consistency audit](project_consistency_audit_mechanism.md) — 出どころを消すなら読み手も同じ差分で。代わりの文字で埋めない / agent/skill/script のドリフト検査
+- [delete branch on merge unsafe](feedback_delete_branch_on_merge_unsafe.md)・[github actions pr creation](feedback_github_actions_pr_creation.md) — 自動削除をオンにすると develop が消える / Actions の PR 作成には権限設定が要る
+- [cloud github api mcp only](feedback_cloud_github_api_mcp_only.md)・[cloud workflow dispatch 403](feedback_cloud_session_workflow_dispatch_403.md) — クラウドでは GitHub 操作は MCP だけ / クラウドの dispatch は依頼ファイル経由
+- [review agent ran cloud write](feedback_review_agent_ran_cloud_write.md)・[cloudflare token](project_cloudflare_token_consolidated.md) — 検証 agent に外部書込の禁止を書く / Cloudflare token は 1 個に集約
+- [env local ci consolidation](project_env_local_ci_consolidation.md)・[backlog card move fence aware](feedback_backlog_card_move_fence_aware.md) — 秘匿値は CI 専任 / カード移動はフェンス対応で分割
+- [next eslint unpatched braces](feedback_next_eslint_unpatched_braces.md)・[zsh word splitting](feedback_zsh_word_splitting.md) — braces の脆弱性は限定 override で / Bash ツールは zsh。未クォート変数が分かれない
+- [browser use cleanup](feedback_browser_use_cleanup.md)・[native chrome session export](feedback_native_chrome_session_export.md) — browser-use の daemon は pkill で止める / Google 認証の export は専用 profile のコピーで
 - [playwright profile dual os](feedback_playwright_profile_dual_os.md) — Playwright profile の root の決め方
 - [codex exec stdin](feedback_codex_exec_stdin.md)・[codex mcp model override](feedback_codex_mcp_model_override.md) — codex exec は </dev/null で閉じる / Codex MCP は model を上書きする
-- [codex image registered route](feedback_codex_image_registered_route_only.md) — 画像生成は登録済み経路だけ
-- [workflow worktree base and deps](feedback_workflow_worktree_base_and_deps.md) — Workflow の worktree は古い起点で deps 無し
-- [tmp worktree lost on resume](feedback_tmp_worktree_lost_on_resume.md) — scratchpad の worktree は再開で消える
-- [worktree junction deletes target](feedback_worktree_junction_deletes_target.md) — junction の worktree remove が本体を消す
+- [codex image registered route](feedback_codex_image_registered_route_only.md)・[workflow worktree base and deps](feedback_workflow_worktree_base_and_deps.md) — 画像生成は登録済み経路だけ / Workflow の worktree は古い起点で deps 無し
+- [tmp worktree lost on resume](feedback_tmp_worktree_lost_on_resume.md)・[worktree junction deletes target](feedback_worktree_junction_deletes_target.md) — scratchpad の worktree は再開で消える / junction の worktree remove が本体を消す
 - [worktree node modules resolve main](feedback_worktree_symlinked_node_modules_resolve_main.md)・[move script staged renames](feedback_move_script_staged_renames.md) — @stats47 だけ worktree へ張る / 移動の道具は改名を index に載せる。移動の commit を最初に作る
 
 ## Windows・会社 PC
-- [windows script portability](feedback_windows_script_portability.md) — Windows で落ちる書き方
-- [windows npm rolldown binding](feedback_windows_npm_install_rolldown_binding.md) — Rolldown の lock 欠落
-- [windows remotion render](feedback_windows_remotion_render.md) — Windows の Remotion 描画の準備
-- [codex blocked on windows proxy](feedback_codex_blocked_on_windows_proxy.md) — 会社 PC の Codex は一時 503
-- [proxy preload for fetch](proxy-preload-for-fetch-scripts.md) — 会社 PC で fetch を通す node --import
-- [two machine local footprint](project_two_machine_local_footprint_2026-09.md) — 2 台運用の dotfiles と mirror
+- [windows script portability](feedback_windows_script_portability.md)・[windows npm rolldown binding](feedback_windows_npm_install_rolldown_binding.md) — Windows で落ちる書き方 / Rolldown の lock 欠落
+- [windows remotion render](feedback_windows_remotion_render.md)・[codex blocked on windows proxy](feedback_codex_blocked_on_windows_proxy.md) — Windows の Remotion 描画の準備 / 会社 PC の Codex は一時 503
+- [proxy preload for fetch](proxy-preload-for-fetch-scripts.md)・[two machine local footprint](project_two_machine_local_footprint_2026-09.md) — 会社 PC で fetch を通す node --import / 2 台運用の dotfiles と mirror
