@@ -98,7 +98,8 @@ export function summarizeWeeklyRevenue({ week, weekStart, weekEnd, asOf, adsense
 export function weeklyRevenueNode(summary) {
   const missing = summary.channels.filter((c) => c.status !== "ok").map((c) => `${c.label} 判定不能 (${c.detail})`);
   const included = summary.channels.filter((c) => c.inTotal).map((c) => c.label).join("・");
-  const note = missing.length ? missing.join(" / ") : `${included} の週の合計。月累計と見積りのチャネルは別に並べる`;
+  const outside = summary.channels.filter((c) => !c.inTotal).map((c) => c.label).join("・");
+  const note = missing.length ? missing.join(" / ") : `${included} の週の合計${outside ? `。${outside} は合計に入れず別に並べる` : ""}`;
   if (summary.status === "ok") return { status: "ok", value: `${summary.totalYen}`, previous: null, note };
   if (summary.status === "partial") {
     return { status: "partial", value: null, previous: null, note: `判定できた分 ${yen(summary.measuredYen)}。${note}` };

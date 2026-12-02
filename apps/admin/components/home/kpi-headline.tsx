@@ -36,10 +36,14 @@ export function KpiHeadline() {
   if (hasError(summary)) return <ErrorNote error={summary.error} />;
   const revenue = readWeeklyRevenue(summary.week);
   const focus = summary.nodes.filter((n) => n.focus);
+  // 合計に入るチャネルは週ごとに変わる (日別の明細が週を覆えば A8・楽天も週の値になる) ので、注記は実際の内訳から作る
+  const inTotal = hasError(revenue) ? [] : revenue.channels.filter((c) => c.inTotal).map((c) => c.label);
+  const outside = hasError(revenue) ? [] : revenue.channels.filter((c) => !c.inTotal).map((c) => `${c.label} (${c.id === "kdp" ? "ロイヤリティ見積り" : "月累計"})`);
+  const kgiNote = `合計は ${inTotal.join("・") || "—"} の週の値を足す。${outside.length ? `${outside.join("・")} は合計に入れず別に並べる。` : ""}`;
 
   return (
     <>
-      <Section id="kgi" title={`KGI: 週次収益 ${summary.week}`} note="合計は週の円が分かる AdSense と note だけを足す。A8・楽天は月累計、Kindle はロイヤリティ見積りなので別に並べる。">
+      <Section id="kgi" title={`KGI: 週次収益 ${summary.week}`} note={kgiNote}>
         {hasError(revenue) ? (
           <ErrorNote error={revenue.error} />
         ) : (
@@ -49,7 +53,7 @@ export function KpiHeadline() {
                 label={`週次収益 (${revenue.weekStart}〜${revenue.weekEnd})`}
                 value={revenue.status === "ok" ? yen(revenue.totalYen ?? 0) : "判定不能"}
                 tone={revenue.status === "ok" ? "neutral" : "warn"}
-                sub={revenue.status === "ok" ? "AdSense + note" : `判定できた分 ${yen(revenue.measuredYen)}`}
+                sub={revenue.status === "ok" ? inTotal.join(" + ") : `判定できた分 ${yen(revenue.measuredYen)}`}
               />
               {revenue.channels
                 .filter((c) => c.inTotal)
