@@ -21,14 +21,18 @@ export function PageHeading({
   accessLabel?: string;
   children?: ReactNode;
 }) {
+  // データの置き場は読む人の判断に要らないので、見出しの下ではなくページの一番下に小さく出す (2026-12-02 オーナー指示)。
+  // 親は flex の縦並び (layout の本文の枠・Stack) なので order-last で末尾へ回る
   return (
-    <header className="flex flex-col gap-1">
-      <h1 className="text-2xl font-semibold tracking-tight">{title}</h1>
-      <p className="text-sm text-muted-foreground">
-        真実源: <code className="break-all rounded bg-muted px-1 font-mono text-xs">{source}</code> — {accessLabel}
+    <>
+      <header className="flex flex-col gap-1">
+        <h1 className="text-2xl font-semibold tracking-tight">{title}</h1>
+        {children}
+      </header>
+      <p className="order-last text-xs text-muted-foreground">
+        データ: <code className="break-all font-mono">{source}</code> ・ {accessLabel}
       </p>
-      {children}
-    </header>
+    </>
   );
 }
 

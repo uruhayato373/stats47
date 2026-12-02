@@ -81,7 +81,7 @@ export default function HomePage() {
     <>
       <PageHeading
         title="管理コンソール"
-        source={`${datasetDir("business.measurement-cycle")}/latest.json + 週次収益の入力 (AdSense・認証付き計測・ASP の記録)`}
+        source={`${datasetDir("business.measurement-cycle")}/latest.json`}
         accessLabel="ローカル専用 (127.0.0.1)・完全読み取り専用"
       >
         <p className="text-sm text-muted-foreground">事業の成果 (KGI・KPI) を先に見て、各画面で原因と次の作業を確かめる。</p>
