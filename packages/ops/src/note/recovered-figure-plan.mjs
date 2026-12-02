@@ -10,9 +10,10 @@ import path from 'node:path';
 
 import { datasetDir } from '../../../../config/datasets.mjs';
 import { R2_PUBLIC_BASE_URL } from '../../../types/mirror/site-config.cjs';
+import { PREFECTURE_COUNT, isPrefectureAreaCode } from '../../../area/mirror/prefectures.cjs';
+import { statsR2Key } from '../../../r2-storage/mirror/r2-keys.mjs';
 
 export const RECOVERED_SOURCE = 'recovered-fixed-copy';
-const PREF_ROW = /^(0[1-9]|[1-3]\d|4[0-7])000$/;
 
 /** 停止は理由つきの Error で表す */
 export class Blocked extends Error {
@@ -57,13 +58,13 @@ export function competitionRanks(values) {
 export async function buildRecoveredChartData(article, { fetchJson, year: auditYear, unitless = false, base = R2_PUBLIC_BASE_URL, now = new Date().toISOString() }) {
   const rankingKey = targetRankingKey(article);
   const year = articleYear(article, auditYear);
-  const sourceKey = `app/stats/${rankingKey}/values.json`;
+  const sourceKey = statsR2Key(rankingKey, 'prefecture');
   let doc;
   try { doc = await fetchJson(`${base}/${sourceKey}`); } catch (e) { throw new Blocked('values-unavailable', e.message); }
-  const rows = (doc?.rows ?? []).filter((r) => String(r.yearCode) === String(year) && PREF_ROW.test(String(r.areaCode)));
+  const rows = (doc?.rows ?? []).filter((r) => String(r.yearCode) === String(year) && isPrefectureAreaCode(r.areaCode));
   if (rows.length === 0) throw new Blocked('year-missing', `${rankingKey} ${year}`);
   const codes = new Set(rows.map((r) => r.areaCode));
-  if (rows.length !== 47 || codes.size !== 47 || rows.some((r) => !Number.isFinite(r.value))) throw new Blocked('rows-not-47', `${rankingKey} ${year}: ${rows.length} 行`);
+  if (rows.length !== PREFECTURE_COUNT || codes.size !== PREFECTURE_COUNT || rows.some((r) => !Number.isFinite(r.value))) throw new Blocked('rows-not-47', `${rankingKey} ${year}: ${rows.length} 行`);
   const units = [...new Set(rows.map((r) => (r.unit ?? '').trim()))];
   if (units.length !== 1 && !unitless) throw new Blocked('unit-inconsistent', units.join('|'));
   const ranks = competitionRanks(rows.map((r) => r.value));

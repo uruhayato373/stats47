@@ -265,7 +265,7 @@
     "geo:build-district-change": "node --import tsx packages/gis/src/mlit-ksj/scripts/build-district-change.ts",
     "geo:audit-district-change": "tsx packages/gis/src/mlit-ksj/scripts/audit-geo-analysis-artifacts.ts --district-change-only",
     "note:paid-landing:patch": "node .claude/scripts/note/patch-note-paid-landing.mjs",
-    "note:paid-landing:test": "node --test packages/ops/src/note/__tests__/paid-landing-patch.test.mjs packages/ops/src/note/__tests__/update-note-body-figures.test.mjs",
+    "note:paid-landing:test": "node --test packages/ops/src/note/__tests__/paid-landing-patch.test.mjs packages/ops/src/note/__tests__/update-note-body-figures.test.mjs packages/ops/src/note/__tests__/recovered-figure-plan.test.mjs",
     "content:sync": "tsx apps/web/scripts/sync-content-catalog.ts",
     "content:check": "tsx apps/web/scripts/sync-content-catalog.ts --check && tsx apps/web/scripts/validate-content-catalog.ts && npm run issues:check && npm run analysis:check && npm run content-types:check",
     "gis:national-city-topology": "node .claude/scripts/gis/build-national-city-topology.mjs",

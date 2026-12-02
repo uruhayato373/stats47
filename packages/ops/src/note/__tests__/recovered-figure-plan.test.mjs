@@ -1,21 +1,23 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { NATIONAL_AREA_CODE, PREFECTURE_COUNT, to5DigitPrefCode } from '../../../../area/mirror/prefectures.cjs';
+import { statsR2Key } from '../../../../r2-storage/mirror/r2-keys.mjs';
 import { Blocked, buildRecoveredChartData, buildReplacements, checkBodyAgainstCopy, competitionRanks, articleYear, targetRankingKey } from '../recovered-figure-plan.mjs';
 
-const code = (i) => `${String(i).padStart(2, '0')}000`;
-const values = (year, f = (i) => i, unit = '％') => ({ rows: Array.from({ length: 47 }, (_, k) => ({ areaCode: code(k + 1), areaName: `県${k + 1}`, yearCode: String(year), value: f(k + 1), unit })) });
+const code = (i) => to5DigitPrefCode(i);
+const values = (year, f = (i) => i, unit = '％') => ({ rows: Array.from({ length: PREFECTURE_COUNT }, (_, k) => ({ areaCode: code(k + 1), areaName: `県${k + 1}`, yearCode: String(year), value: f(k + 1), unit })) });
 const article = { key: 'recovered-nx', title: '【2021年版】テスト', stats47Targets: ['/ranking/test-key'] };
 const mk = (doc) => ({ fetchJson: async () => doc, now: '2026-12-02T00:00:00.000Z' });
 
 test('固定コピーは記事の年の 47 県だけを取り、順位を競争順位で振り直す', async () => {
-  const doc = values(2021, (i) => (i === 2 ? 47 : i));
-  doc.rows.push(...values(2022).rows, { areaCode: '00000', areaName: '全国', yearCode: '2021', value: 1, unit: '％' });
+  const doc = values(2021, (i) => (i === 2 ? PREFECTURE_COUNT : i));
+  doc.rows.push(...values(2022).rows, { areaCode: NATIONAL_AREA_CODE, areaName: '全国', yearCode: '2021', value: 1, unit: '％' });
   const c = await buildRecoveredChartData(article, { ...mk(doc), year: 2021 });
-  assert.equal(c.data.length, 47);
-  assert.deepEqual(c.data.filter((r) => r.rank === 1).map((r) => r.area_code), [code(2), code(47)]);
-  assert.equal(c.data.find((r) => r.area_code === code(46)).rank, 3);
+  assert.equal(c.data.length, PREFECTURE_COUNT);
+  assert.deepEqual(c.data.filter((r) => r.rank === 1).map((r) => r.area_code), [code(2), code(PREFECTURE_COUNT)]);
+  assert.equal(c.data.find((r) => r.area_code === code(PREFECTURE_COUNT - 1)).rank, 3);
   assert.equal(c._meta.source, 'recovered-fixed-copy');
-  assert.equal(c._meta.sourceKey, 'app/stats/test-key/values.json');
+  assert.equal(c._meta.sourceKey, statsR2Key('test-key', 'prefecture'));
   assert.equal(c.unit, '％');
   assert.ok(c.data.every((r) => r.year === 2021));
 });

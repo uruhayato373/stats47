@@ -4,14 +4,15 @@ import { renderRelationshipScatter, renderRelationshipScatterChart, type Scatter
 import { CHART_THEMES, TEMPLATE_MIN_FONT_SIZE } from '../../../remotion/src/features/data-cards/chart-theme';
 import { textWidth } from '@/lib/template-sample-frame';
 import { matchScatterAxis, matchScatterYear, metricKeysInSource, prefecturesNamedNear, scatterChartFromArticleData, sourceAxisYear, sourceNamesOf } from '../../lib/type-chart-input';
+import { PREFECTURE_COUNT, to2DigitPrefCode, to5DigitPrefCode } from '@stats47/area';
 import { assertMinimalChartCopy } from '@stats47/ops/media/image-copy.mjs';
 
 // Synthetic values check the join and frame; live data stays in the SHA-verified R2 snapshots.
 const payload = (metricKey: string, unit: string, valueAt: (i: number) => number, year = '2024') => ({
   metricKey, entityKind: 'prefecture',
   meta: { rowCount: 47, yearRange: [year, year], areaCount: 47, generatedAt: '2026-10-06T00:00:00.000Z' },
-  rows: Array.from({ length: 47 }, (_, i) => ({
-    areaCode: String(i + 1).padStart(2, '0') + '000', areaName: '県' + (i + 1),
+  rows: Array.from({ length: PREFECTURE_COUNT }, (_, i) => ({
+    areaCode: to5DigitPrefCode(i + 1), areaName: '県' + (i + 1),
     yearCode: year, yearName: year + '年', value: valueAt(i), unit,
   })),
 });
@@ -48,16 +49,16 @@ describe('relationship scatter basic form', () => {
 
 // Blog scatter data: 47 labelled points without a year; the year comes from the observed values.
 const prefName = (i: number) => '県' + (i + 1);
-const prefCodeOf = (name: string) => String(Number(name.slice(1))).padStart(2, '0');
+const prefCodeOf = (name: string) => to2DigitPrefCode(Number(name.slice(1)));
 const articleData = () => ({
   xLabel: '平均給与月額', xUnit: '円', yLabel: '施設数', yUnit: '施設',
-  points: Array.from({ length: 47 }, (_, i) => ({ label: prefName(i), x: 400000 + i * 2500, y: 900 - i * 15.5 })),
+  points: Array.from({ length: PREFECTURE_COUNT }, (_, i) => ({ label: prefName(i), x: 400000 + i * 2500, y: 900 - i * 15.5 })),
 });
 const observed = (valueAt: (i: number) => number, years: Record<string, number>) => Object.entries(years).flatMap(([year, shift]) =>
-  Array.from({ length: 47 }, (_, i) => ({ areaCode: String(i + 1).padStart(2, '0') + '000', yearCode: year, yearName: year + '年', value: valueAt(i) + shift })));
+  Array.from({ length: PREFECTURE_COUNT }, (_, i) => ({ areaCode: to5DigitPrefCode(i + 1), yearCode: year, yearName: year + '年', value: valueAt(i) + shift })));
 
 describe('blog scatter as the shared type', () => {
-  const codes = Array.from({ length: 47 }, (_, i) => String(i + 1).padStart(2, '0') + '000');
+  const codes = Array.from({ length: PREFECTURE_COUNT }, (_, i) => to5DigitPrefCode(i + 1));
   it('finds the one year whose values give the points, as each point is rounded', () => {
     const ys = articleData().points.map((p) => p.y);
     // The stored values carry more digits than the article wrote; 2021 matches, 2020 is off by 3.
@@ -165,7 +166,7 @@ describe('blog scatter as the shared type', () => {
   it('keeps the written numbers and unit on an axis no metric proves, and draws full prefecture names', () => {
     const chart = scatterChartFromArticleData({ ...articleData(), xLabel: '財政力指数（2022年度）', xUnit: undefined, yLabel: '一人当たり地方交付税（万円／人・2022年度）', yUnit: undefined, labelPoints: ['県1'] }, {
       x: { year: '2022年度', asWritten: true }, y: { year: '2022年度', asWritten: true }, prefCodeOf, unitLabel, sourceNames: ['地方財政状況調査'],
-      prefNameOf: (code) => '正式' + Number(code.slice(0, 2)),
+      prefNameOf: (code) => '正式' + Number(to2DigitPrefCode(code)),
     });
     if ('skip' in chart) throw Error(chart.skip);
     expect(chart).toMatchObject({ title: '財政力指数と一人当たり地方交付税', yLabel: '一人当たり地方交付税（万円／人）', source: '地方財政状況調査', labelNames: ['正式1'] });
@@ -194,7 +195,7 @@ describe('blog scatter as the shared type', () => {
     const red = { colorScheme: 'interpolateReds', colorSchemeType: 'sequential' } as const;
     const base = { title: 't', meta: '2024年', source: 's', xLabel: 'x', yLabel: 'y', labelNames: ['県3'],
       // 県3 stands clear of the line of other points, so its label fits.
-      points: articleData().points.map((p, i) => ({ code: String(i + 1).padStart(2, '0') + '000', name: p.label, x: p.x, y: i === 2 ? p.y - 500 : p.y })) };
+      points: articleData().points.map((p, i) => ({ code: to5DigitPrefCode(i + 1), name: p.label, x: p.x, y: i === 2 ? p.y - 500 : p.y })) };
     const fills = (svg: string) => new Set([...svg.matchAll(/<circle data-pref="[^"]+"[^>]*fill="(#[0-9a-f]{6})"/g)].map((m) => m[1]));
     const blueFills = fills(renderRelationshipScatterChart({ ...base, presentation: blue }));
     expect(blueFills.size).toBe(2);
@@ -221,7 +222,7 @@ const CAPACITY: [string, number, number][] = [
 ];
 const scatterOf = (rows: [string, number, number][], labelNames: string[]) => renderRelationshipScatterChart({
   title: '大学収容力指数と進学率', meta: '2024年度', source: '学校基本調査', xLabel: '大学収容力指数', yLabel: '進学率（%）', labelNames,
-  points: rows.map(([name, x, y], i) => ({ code: String(i + 1).padStart(2, '0') + '000', name, x, y })),
+  points: rows.map(([name, x, y], i) => ({ code: to5DigitPrefCode(i + 1), name, x, y })),
 });
 /** Each prefecture name drawn in the plot, as the box its 32px glyphs cover. */
 const nameBoxes = (svg: string) => [...svg.matchAll(/<text x="([\d.-]+)" y="([\d.-]+)" text-anchor="(start|end|middle)" font-size="32" font-weight="700">([^<]+)<\/text>/g)].map((m) => {
@@ -317,8 +318,8 @@ describe('relationship scatter across municipalities', () => {
 
 // Type policy v4 (note / X / Instagram): 4:5, one colour, at most two names, years on the axes, text >= TEMPLATE_MIN_FONT_SIZE.
 describe('scatter type policy v4 options', () => {
-  const prefs = Array.from({ length: 47 }, (_, i) => ({
-    code: String(i + 1).padStart(2, '0') + '000', name: `県${i + 1}`,
+  const prefs = Array.from({ length: PREFECTURE_COUNT }, (_, i) => ({
+    code: to5DigitPrefCode(i + 1), name: `県${i + 1}`,
     x: 10 + ((i * 7) % 47) * 0.2, y: 20 + ((i * 11) % 47) * 0.5 + (i % 3),
   }));
   const v4 = (overrides: Partial<ScatterChart> = {}): ScatterChart => ({
