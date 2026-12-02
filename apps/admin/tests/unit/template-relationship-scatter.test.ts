@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import sharp from 'sharp';
-import { renderRelationshipScatter, renderRelationshipScatterChart, relationshipPoints, unitLabel } from '@/lib/template-relationship-scatter';
-import { CHART_THEMES } from '../../../remotion/src/features/data-cards/chart-theme';
+import { renderRelationshipScatter, renderRelationshipScatterChart, type ScatterChart, relationshipPoints, unitLabel } from '@/lib/template-relationship-scatter';
+import { CHART_THEMES, TEMPLATE_MIN_FONT_SIZE } from '../../../remotion/src/features/data-cards/chart-theme';
+import { textWidth } from '@/lib/template-sample-frame';
 import { matchScatterAxis, matchScatterYear, metricKeysInSource, prefecturesNamedNear, scatterChartFromArticleData, sourceAxisYear, sourceNamesOf } from '../../lib/type-chart-input';
 import { assertMinimalChartCopy } from '@stats47/ops/media/image-copy.mjs';
 
@@ -311,5 +312,72 @@ describe('relationship scatter across municipalities', () => {
     expect(svg).toContain('>0.5</text>');
     const cx = (code: string) => Number(svg.match(new RegExp(`data-pref="${code}" cx="([0-9.]+)"`))?.[1]);
     expect(cx('a1') - cx('a0')).toBeCloseTo(cx('a2') - cx('a1'), 5);
+  });
+});
+
+// Type policy v4 (note / X / Instagram): 4:5, one colour, at most two names, years on the axes, text >= TEMPLATE_MIN_FONT_SIZE.
+describe('scatter type policy v4 options', () => {
+  const prefs = Array.from({ length: 47 }, (_, i) => ({
+    code: String(i + 1).padStart(2, '0') + '000', name: `県${i + 1}`,
+    x: 10 + ((i * 7) % 47) * 0.2, y: 20 + ((i * 11) % 47) * 0.5 + (i % 3),
+  }));
+  const v4 = (overrides: Partial<ScatterChart> = {}): ScatterChart => ({
+    title: '一人暮らしの高齢者が多い県ほど、特養は多いか', meta: '横軸 2020年・縦軸 2023年', note: '47都道府県・点線は回帰線（因果を示さない）', source: '社会・人口統計体系',
+    xLabel: '65歳以上の単独世帯の割合（％・2020年）', yLabel: '介護老人福祉施設数（所）\n65歳以上人口10万人当たり・2023年',
+    points: prefs, labelNames: [prefs[0].name, prefs[46].name, prefs[10].name], maxLabels: 2, namedOnly: true, singleColor: true, ...overrides,
+  });
+  const texts = (svg: string) => [...svg.matchAll(/<text\b([^>]*)>([\s\S]*?)<\/text>/g)].map((m) => ({
+    attrs: m[1], body: m[2].replace(/<[^>]*>/g, ''), size: Number(/font-size="([\d.]+)"/.exec(m[1])?.[1]),
+    x: Number(/ x="([-\d.]+)"/.exec(m[1])?.[1]), y: Number(/ y="([-\d.]+)"/.exec(m[1])?.[1]),
+    anchor: /text-anchor="(\w+)"/.exec(m[1])?.[1] ?? 'start', rotated: m[1].includes('rotate('),
+  }));
+
+  it('draws all 47 points in 1080 x 1350 with one fill colour', () => {
+    const svg = renderRelationshipScatterChart(v4());
+    expect(svg).toContain('width="1080" height="1350" viewBox="0 0 1080 1350"');
+    const dots = [...svg.matchAll(/<circle data-pref="[^"]+"[^>]*fill="(#[0-9a-f]{6})"/gi)].map((m) => m[1]);
+    expect(dots).toHaveLength(47);
+    expect(new Set(dots).size).toBe(1);
+  });
+
+  it('names at most two prefectures, only the ones asked for, and never an extreme added to fill the limit', () => {
+    const svg = renderRelationshipScatterChart(v4());
+    const names = texts(svg).filter((t) => t.attrs.includes('font-weight="700"') && /^県\d+$/.test(t.body)).map((t) => t.body);
+    expect(names.length).toBeGreaterThanOrEqual(1);
+    expect(names.length).toBeLessThanOrEqual(2);
+    for (const name of names) expect([prefs[0].name, prefs[46].name, prefs[10].name]).toContain(name);
+    expect(renderRelationshipScatterChart(v4({ labelNames: [] })).match(/font-weight="700">県/g)).toBeNull();
+  });
+
+  it('draws the regression as a dashed line', () => {
+    expect(renderRelationshipScatterChart(v4())).toMatch(/<line [^>]*stroke-dasharray="12 8"/);
+  });
+
+  it('keeps every text at or above the type minimum and inside the frame, including the two-line axis label', () => {
+    for (const theme of [CHART_THEMES.light, CHART_THEMES.dark]) {
+      const svg = renderRelationshipScatterChart(v4(), theme);
+      for (const t of texts(svg)) {
+        expect(t.size, t.body).toBeGreaterThanOrEqual(TEMPLATE_MIN_FONT_SIZE);
+        const width = textWidth(t.body, t.size);
+        if (t.rotated) { expect(t.x - t.size / 2, t.body).toBeGreaterThanOrEqual(0); continue; }
+        const x0 = t.anchor === 'middle' ? t.x - width / 2 : t.anchor === 'end' ? t.x - width : t.x;
+        expect(x0, t.body).toBeGreaterThanOrEqual(0);
+        expect(x0 + width, t.body).toBeLessThanOrEqual(1080);
+        expect(t.y, t.body).toBeLessThanOrEqual(1350);
+      }
+      expect(svg).toContain('介護老人福祉施設数（所）');
+      expect(svg).toContain('65歳以上人口10万人当たり・2023年');
+    }
+  });
+
+  it('is deterministic and leaves the default output of other callers alone', () => {
+    expect(renderRelationshipScatterChart(v4())).toBe(renderRelationshipScatterChart(v4()));
+    const plain = renderRelationshipScatterChart({ ...v4(), maxLabels: undefined, namedOnly: undefined, singleColor: undefined, labelNames: undefined, yLabel: '縦', note: undefined });
+    expect(new Set([...plain.matchAll(/<circle data-pref="[^"]+"[^>]*fill="(#[0-9a-f]{6})"/gi)].map((m) => m[1])).size).toBeGreaterThan(1);
+  });
+
+  it('stops on fewer than 47 points or a duplicated prefecture', () => {
+    expect(() => renderRelationshipScatterChart(v4({ points: prefs.slice(1) }))).toThrow('47都道府県');
+    expect(() => renderRelationshipScatterChart(v4({ points: [...prefs.slice(1), prefs[1]] }))).toThrow('47都道府県');
   });
 });

@@ -39,6 +39,7 @@ const LABEL_GAP = 18;
 const LABEL_INSET = 6;
 const AXIS_FONT = 30;
 const DOT_R = 10;
+const Y_LINE_GAP = 34;
 const NAMED_DOT_R = 13;
 // About a thousand municipalities share the plot: dots this small keep the cloud readable at 320px.
 const MUNICIPAL_DOT_R = 4;
@@ -85,6 +86,12 @@ export interface ScatterChart {
   labelNames?: string[];
   /** Draw both axes on a log scale, for values spanning orders of magnitude. The trend line follows, so it fits the logs. */
   logAxes?: boolean;
+  /** Most names drawn (default 4). The scatter type policy v4 for note/X/Instagram asks for 2. */
+  maxLabels?: number;
+  /** Name only the prefectures in `labelNames`; the extremes are not added to fill the limit. */
+  namedOnly?: boolean;
+  /** Every dot in one colour; the named ones differ only by size and their bold name (type policy v4: 単色). */
+  singleColor?: boolean;
 }
 
 /** 1, 2, 5 of each power of ten inside a log10 domain. */
@@ -157,8 +164,8 @@ export function renderRelationshipScatterChart(chart: ScatterChart, theme: Chart
   const placed: { x0: number; x1: number; y: number }[] = [];
   const namedPoints = new Set<ScatterPoint>();
   const half = LABEL_FONT / 2;
-  for (const p of new Set([...named, ...extremes])) {
-    if (labels.length === MAX_LABELS) break;
+  for (const p of new Set(chart.namedOnly ? named : [...named, ...extremes])) {
+    if (labels.length === (chart.maxLabels ?? MAX_LABELS)) break;
     const cx = sx(p.x), cy = sy(p.y), toLeft = cx > (PLOT.left + PLOT.right) / 2;
     const width = p.name.length * LABEL_FONT;
     const beside = (left: boolean) => ({ x0: left ? cx - LABEL_GAP - width : cx + LABEL_GAP, y: cy, x: left ? cx - LABEL_GAP : cx + LABEL_GAP, anchor: left ? 'end' : 'start' });
@@ -182,12 +189,20 @@ export function renderRelationshipScatterChart(chart: ScatterChart, theme: Chart
       labels.push(`<text x="${spot.x}" y="${spot.y + 11}" text-anchor="${spot.anchor}" font-size="${LABEL_FONT}" font-weight="700">${escapeXml(p.name)}</text>`);
     }
   }
+  const uniformDot = dark ? ink.dot : mixColor(color, '#FFFFFF', 0.15);
   const dot = (p: ScatterPoint) => {
     const isNamed = namedPoints.has(p);
-    return `<circle data-pref="${p.code}" cx="${sx(p.x)}" cy="${sy(p.y)}" r="${isNamed ? namedDotR : dotR}" fill="${isNamed ? ink.named : ink.dot}" stroke="${ink.dotEdge}" stroke-width="${municipal ? 1 : 2}"/>`;
+    const fill = chart.singleColor ? uniformDot : isNamed ? ink.named : ink.dot;
+    return `<circle data-pref="${p.code}" cx="${sx(p.x)}" cy="${sy(p.y)}" r="${isNamed ? namedDotR : dotR}" fill="${fill}" stroke="${ink.dotEdge}" stroke-width="${municipal ? 1 : 2}"/>`;
   };
   // Long axis labels shrink to their side of the plot, as the title does, but not below the type's smallest size.
-  const axisFont = (label: string, length: number) => Math.max(TEMPLATE_MIN_FONT_SIZE, Math.min(AXIS_FONT, Math.floor(length / label.length)));
+  // A "\n" in a label starts a new line (the longer wording of a two-line axis); each line is fitted to the side alone.
+  const axisFont = (label: string, length: number) => Math.max(TEMPLATE_MIN_FONT_SIZE, Math.min(AXIS_FONT, Math.floor(length / Math.max(...label.split('\n').map((line) => line.length)))));
+  const yLines = chart.yLabel.split('\n'), xLines = chart.xLabel.split('\n');
+  const yMid = (PLOT.top + PLOT.bottom) / 2;
+  const yAxisText = yLines.map((line, i) => { const x = 56 + (i - (yLines.length - 1) / 2) * Y_LINE_GAP;
+    return `<text x="${x}" y="${yMid}" text-anchor="middle" font-size="${axisFont(chart.yLabel, PLOT.bottom - PLOT.top)}" transform="rotate(-90 ${x} ${yMid})">${escapeXml(line)}</text>`; }).join('');
+  const xAxisText = xLines.map((line, i) => `<text x="${(PLOT.left + PLOT.right) / 2}" y="${PLOT.bottom + 100 + i * Y_LINE_GAP}" text-anchor="middle" font-size="${axisFont(chart.xLabel, PLOT.right - PLOT.left)}">${escapeXml(line)}</text>`).join('');
   return sampleFrame({
     // Two metric names can run long; shrink the title to the frame width instead of letting it overflow.
     title: chart.title, titleSize: Math.max(TEMPLATE_MIN_FONT_SIZE, Math.min(64, Math.floor((SAMPLE_FRAME.right - SAMPLE_FRAME.left) / chart.title.length))), meta: everyPrefecture ? chart.meta : `${chart.meta}・${areaCount}`, note: chart.note, source: chart.source, theme,
@@ -198,7 +213,7 @@ export function renderRelationshipScatterChart(chart: ScatterChart, theme: Chart
       <line x1="${PLOT.left}" x2="${PLOT.right}" y1="${sy(reg.slope * xDomain[0] + reg.intercept)}" y2="${sy(reg.slope * xDomain[1] + reg.intercept)}" stroke="${ink.reg}" stroke-width="3" stroke-dasharray="12 8" clip-path="url(#scatter-plot)"/>
       ${points.filter((p) => !namedPoints.has(p)).map(dot).join('')}${[...namedPoints].map(dot).join('')}
       ${labels.join('')}
-      <text x="${(PLOT.left + PLOT.right) / 2}" y="${PLOT.bottom + 100}" text-anchor="middle" font-size="${axisFont(chart.xLabel, PLOT.right - PLOT.left)}">${escapeXml(chart.xLabel)}</text>
-      <text x="56" y="${(PLOT.top + PLOT.bottom) / 2}" text-anchor="middle" font-size="${axisFont(chart.yLabel, PLOT.bottom - PLOT.top)}" transform="rotate(-90 56 ${(PLOT.top + PLOT.bottom) / 2})">${escapeXml(chart.yLabel)}</text>`,
+      ${xAxisText}
+      ${yAxisText}`,
   });
 }
