@@ -270,6 +270,7 @@
     "content:check": "tsx apps/web/scripts/sync-content-catalog.ts --check && tsx apps/web/scripts/validate-content-catalog.ts && npm run issues:check && npm run analysis:check && npm run content-types:check",
     "gis:national-city-topology": "node .claude/scripts/gis/build-national-city-topology.mjs",
     "gis:prefecture-svg-topology": "node .claude/scripts/gis/build-prefecture-svg-topology.mjs",
+    "issues:triage-local": "node .claude/scripts/local-ai/guard.mjs -- node .claude/scripts/local-ai/triage-github-issues.mjs",
     "issues:check": "node .claude/scripts/issues/check-issue-graph.mjs",
     "content-types:check": "node .claude/scripts/content-types/check-content-types.mjs",
     "content-types:fit": "node .claude/scripts/content-types/build-type-fit-review.mjs",

@@ -1,7 +1,8 @@
 {
-  "hash": "305e9f0123246622726cc259ae32bba76d868fe24691a617e09b77164ab2ae1c",
-  "audited_at": "2026-11-24T03:35:26",
+  "hash": "b537c75d303100ecd52cb6348324d616770069fa7743175d3311a58ac2976223",
+  "audited_at": "2026-12-02T07:14:42",
   "files": [
-    ".claude/rules/chart-component-standards.md"
+    ".claude/scripts/local-ai/guard.mjs",
+    ".claude/scripts/local-ai/triage-github-issues.mjs"
   ]
 }
