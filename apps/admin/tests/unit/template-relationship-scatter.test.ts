@@ -328,7 +328,7 @@ describe('scatter type policy v4 options', () => {
     points: prefs, labelNames: [prefs[0].name, prefs[46].name, prefs[10].name], maxLabels: 2, namedOnly: true, singleColor: true, ...overrides,
   });
   const texts = (svg: string) => [...svg.matchAll(/<text\b([^>]*)>([\s\S]*?)<\/text>/g)].map((m) => ({
-    attrs: m[1], body: m[2].replace(/<[^>]*>/g, ''), size: Number(/font-size="([\d.]+)"/.exec(m[1])?.[1]),
+    attrs: m[1], body: m[2].split('<').map((part, k) => (k === 0 ? part : part.slice(part.indexOf('>') + 1))).join(''), size: Number(/font-size="([\d.]+)"/.exec(m[1])?.[1]),
     x: Number(/ x="([-\d.]+)"/.exec(m[1])?.[1]), y: Number(/ y="([-\d.]+)"/.exec(m[1])?.[1]),
     anchor: /text-anchor="(\w+)"/.exec(m[1])?.[1] ?? 'start', rotated: m[1].includes('rotate('),
   }));
