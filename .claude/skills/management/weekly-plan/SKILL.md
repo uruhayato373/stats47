@@ -164,6 +164,12 @@ primary_agent: strategy-advisor
   → Tier 1 は Must 優先、Tier 2 は Should 候補として計画に組み込む
   → due が今週以内のエントリを最優先
 
+- 施策の表（AdSense のページ種別ごとの収益から、今週張る施策の順。LLM を使わない。手順は `.claude/skills/management/growth-levers/SKILL.md`）
+  ```bash
+  node .claude/scripts/metrics/growth-levers.mjs
+  ```
+  → 「待ち」でない上位 2 つを Must / Should の候補にする。選んだ理由は表の数字で書く
+
 - 検索成長candidate（候補生成は決定的、採用は人間判断）
   ```bash
   npm run search-growth:status

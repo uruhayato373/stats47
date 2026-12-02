@@ -2,7 +2,7 @@
 
 `.claude/agents/` に定義されたサブエージェント群。Agent tool の `subagent_type` または直接起動で利用する。
 
-**現在61体（READMEを除く実ファイル数）**。ドメイン × フェーズで責務を分け、各agentに
+**現在60体（READMEを除く実ファイル数）**。ドメイン × フェーズで責務を分け、各agentに
 `name` / `description` / `model` / `Output Contract`を必須化している。件数とprompt契約は
 `check-agent-skill-consistency.cjs`が機械検査する。
 
@@ -18,7 +18,7 @@
 
 `task-router` は agent ファイルではなく **skill** (`.claude/skills/management/task-router/SKILL.md`)。 Claude が内部参照 (`user-invocable: false`) で agent / skill 選択に利用。 全 agent から呼ばれる dispatcher なので Tier 0 として明示する。
 
-## Tier 1: Strategy / Planning (7 体)
+## Tier 1: Strategy / Planning (8 体)
 
 | agent | 領域 | role | 派生元 |
 |---|---|---|---|
@@ -29,6 +29,7 @@
 | `knowledge-curator` 🆕 | ops | 失敗・学びの記録 + auto memory 整理 | strategy-advisor 分離 |
 | `improvement-triage` 🆕 | plan | 改善バックログ整理 + status 更新 (`.claude/todo/improvements.md` 排他 append) | strategy-advisor 分離 |
 | `blog-seo-strategist` 🆕 | site | ブログSEO拡充戦略の戦略ハブ (施策 done/todo 台帳 + 型配分 + 四半期再学習)。真実源 `data/blog/seo-strategy.json`。実行は trend-scout(記事)/ranking-expander(ランキング)/gsc-analyst(KPI)/improvement-triage(effect) に委譲。戦略全文は本 agent §戦略コンテキスト (旧 docs/02 doc 15 を統合し SSOT を .claude に一本化) | 2026-07-12 新設 |
+| `growth-orchestrator` 🆕 | strategy | AdSense のページ種別ごとの収益から今週張る施策 (ランキング・ブログ・市区町村・テーマ・都道府県・SEO・家計調査) を最大 2 つ選び、担当の agent へ渡す週次ループ。表は決定的な `.claude/scripts/metrics/growth-levers.mjs`、重い文章は NotebookLM・ローカル AI・Codex へ回す。skill `.claude/skills/management/growth-levers/SKILL.md` | 2026-12-02 新設 |
 | `theme-portfolio-manager` 🆕 | data | テーマ群 (22) のポートフォリオ管理ハブ (blog-seo-strategist のテーマ版)。テーマ別 GSC/GA4/データ品質を評価し keep/improve/merge/split/rename/retire を実測根拠つきで判定、実験 baseline/効果測定を台帳管理。真実源 `data/themes/{portfolio,experiments}.json` (validator: `.claude/scripts/themes/validate-theme-state.mjs`)。実行は theme-researcher(調査)/theme-designer(カタログ設計)/improvement-triage(effect ラベル・排他 writer) に委譲。判定基準の正典 = `.claude/skills/theme/manage-theme-portfolio/reference/theme-taxonomy-reorganization.md`、運用設計 = `.claude/skills/theme/manage-theme-portfolio/reference/テーマポートフォリオ運用.md` | 2026-07-13 新設 |
 
 ## Tier 2: Data / Infra

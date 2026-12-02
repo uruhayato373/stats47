@@ -1,8 +1,10 @@
 {
-  "hash": "b537c75d303100ecd52cb6348324d616770069fa7743175d3311a58ac2976223",
-  "audited_at": "2026-12-02T07:14:42",
+  "hash": "002b5941047c1b4fd976e1eebc69238c82e0ee2a1f016b5873a38eb9c0bbd0c1",
+  "audited_at": "2026-12-02T12:27:50",
   "files": [
-    ".claude/scripts/local-ai/guard.mjs",
-    ".claude/scripts/local-ai/triage-github-issues.mjs"
+    ".claude/agents/growth-orchestrator.md",
+    ".claude/scripts/metrics/growth-levers.mjs",
+    ".claude/skills/management/growth-levers/SKILL.md",
+    ".claude/skills/management/weekly-plan/SKILL.md"
   ]
 }
