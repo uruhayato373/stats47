@@ -36,6 +36,15 @@ updated: 2026-11-01
 - **2026-11-30 公開**: 値の桁違い・順位のずれ・全国平均の言い回しがあった 20 件を、内容の審査を通して公開した (PASS 5 件 + 直して PASS の 15 件)。コンビニ 3 指標の yearFormat は calendar に直した (画面の年は main 反映と ranking-values の作り直し後に「年」になる)。残り: ② 喘息・財政力・木造住宅率・操縦士の「県」の件数の単位 (都道府県を含む) ③ 公開の検査に最新年との照合を足すか決める
 - **済み (2026-12-02)**: ① 全件の照合を流し直した。公開中の ai-content 2,052 件 (解説の無いキー 454 件を除く既知のキー 2,506 件) を `audit-ai-content.mjs` の `auditRow` と実データ照合 (`loadValueContext`) で調べ、pref-data-mismatch を含む blocker は 0 件
 
+### [AI-CONTENT-MISSING-01] 解説の無い都道府県ランキング 454 件に解説を付ける
+タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [検証:node .claude/scripts/ai-content/build-ai-content-queue.mjs] [起票:2026-12-03] [領域:データ]
+
+- **証拠 (2026-12-03)**: 是正キュー (`data/ai-content/remediation/LATEST.md`) の `missing` は 11-17 の 445 件から 12-01 の 454 件へと、2 週間減っていない。原因は、日次の Gemini 生成が 1 日 3 件 (通過 0〜3 件) と少ないこと、候補が「全国平均」の監査で落ち続けていたこと、`--next` が表示回数の順で年が古いだけのページを先に並べていたこと。
+- **済み (d8b9ed440)**: 生成の直後に「全国平均」を呼び名へ置き換える処理を足し、`--next` で `missing` を先に並べるようにした。
+- **済み (2026-12-03)**: 手動の 10 件の run (46972772454) は 7 件が通って公開、落ちた 3 件は Gemini の HTTP 503 で、`quota_failures` 0・費用 $0。日次の既定を 3 件から 10 件に上げた。定型文の生成経路はオーナー判断で削除した。
+- **次**: 隔離された表示回数の大きい 10 件は、`keys` を指定した run で作り直す。それでも落ちる key は、ローカルの Claude のバッチで作り直す。
+- **完了条件**: `build-ai-content-queue.mjs` の `missing` が 0 件。
+
 ## 🟡 中 — 2〜3ヶ月以内
 
 ### [MAC-MINI-MIGRATION-01] Mac mini への移行を完走する（ログイン・launchd・予定タスク）
@@ -1876,6 +1885,7 @@ updated: 2026-11-01
 - **進捗 (2026-11-25・bdbc1cf24)**: 置換できる文脈の判定と公開 R2 を数える dry-run を足した。R2 の 2,169 件で「全国平均」が残るのは 18 件、うち置換できる 17・作り直しが要る 1 (`wooden-housing-ratio`)。置換後の 17 件のうち 16 件は `audit-ai-content.mjs` を通り、1 件は置換前から落ちる。次: 16 件を送り箱に出して publish-ai-content で公開 (2026-11-23 のオーナー判断「機械置換で出し直す」の範囲)、残り 2 件を作り直しの経路へ。
 - **残量 (2026-11-30・公開 R2 の ai-content.json を isActive 3,090 指標ぶん読んだ。取れた 2,158 件)**: 「全国平均」を含むのは 21 件・968 回 (11-23 の 2,163 件から減少)。うち 18 件は上の作り直しが要る 18 件と同じ。残り 3 件 (general-hospital-count・pork-consumption-quantity・young-population-ratio) は 11-27〜28 の Gemini の日次生成で、県別解説の文に 1 回ずつ出た。生成の指示は averageLabel を使うが、公開前の監査 `auditRow` がこの語を見ていないので通った (監査に検査を足す作業を 11-30 に着手)
 - **2026-11-30 の是正 (4c0b04dbe)**: 公開前の監査 `auditRow` に blocker `national-average-wording` を足した。values.json に全国の行 (00000) が無い指標で、公表値を指さない「全国平均」があれば止める (`national-average-wording.mjs` の判定を流用。ops の ai-content テスト 44 件通過)。新しい生成は通らなくなる。公開 R2 の残りは 21 件 (置換できる 20・作り直しが要る 1 = wooden-housing-ratio。`audit-national-average-wording.mjs --json` の 11-30 の実測)。**次**: 置換できる 20 件を機械置換して監査を通し、outbox から公開する
+- **2026-12-03 (d8b9ed440)**: 新しく生成する解説では、監査の前に「全国平均」を呼び名へ置き換えるようにした。日次の生成がこの監査で落ち続けていたため。
 - **2026-11-30 (3def66177)**: 置換できる 20 件のうち公開ゲートを通った 4 件を送り箱へ置いた (公開は develop の push)。残り 17 件は作り直し: actual-income-worker-households-per-month・convenience-store-count-commercial・convenience-store-sales・dairy-cattle-count・doctor-annual-income・fiscal-strength-index-prefecture・freelance-count・gini-coefficient-disposable-income・municipal-general-administration-staff・non-regular-employment-rate・physical-therapist-annual-income・telework-rate・treatment-rate-asthma-outpatient・treatment-rate-mental-disorder-inpatient・treatment-rate-schizophrenia-inpatient・vacant-housing-rate・wooden-housing-ratio
 
 ### [BLOG-SVG-LINEAGE-RESTORE-01] ブログSVG系譜キューの継続消化
@@ -1988,7 +1998,7 @@ updated: 2026-11-01
 - **済み (2026-11-14・ea02c74f4)**: 文章の中の単位 (FAQ・ランキングの注記・市区町村ランキングの解説・記事カードの題と説明・ブログ記事の題と本文) を、表示時に `normalizeUnitsInText` で表と同じ半角にそろえた。
 - **残り (観測)**: 本番へ反映した後の最初の週次 page-quality で `unit_symbol_mixing` が 0 ページかを確かめる。残っていれば `ui_findings` の場所から描画元を特定して `normalizeUnitsInText` か `formatUnitForDisplay` に通す。
 - **残り (実装)**: テーマのページ (`/themes/*` と `/areas/<県>/<テーマ>`) の数値タイル・表・章の答え・Q&A が「113,685,917百万円」「36,624,970人泊」と書く。`MetricKpi` (`apps/web/src/features/theme-dashboard/components/metric-kpi.ts`) に `resolveRankingValueDisplay` の結果を 1 回だけ持たせ、`MetricStatTile`・`metric-table-rows.tsx`・`section-answer.ts`・`area-theme-highlights.ts`・`theme-seo.ts` の 5 か所が同じ単位・倍率・小数桁で書く。同じ指標の推移の図の軸 (県のページで「千円」のまま) も同じ単位にそろえる。
-- **残り (承認)**: AI 解説と FAQ を生成し直して R2 へ反映する。生成処理は半角で書くように直してあるので、対象の指標を決めて `generate-deterministic-backfill.ts` などの既存の経路で作り直す。R2 への書き込みはオーナーの承認後に行う。
+- **残り (承認)**: AI 解説と FAQ を生成し直して R2 へ反映する。生成処理は半角で書くように直してあるので、対象の指標を決めて `generate-parallel.ts` (LLM の author + critic) の経路で作り直す (定型文の経路は 2026-12-03 に削除)。R2 への書き込みはオーナーの承認後に行う。
 - **残り (判断)**: 指標の定義の `seoTitle`・`seoDescription` は 322 指標が「1位北海道（46％）」と全角で書いていて、検索結果とタブの題に出る。選択肢は、(a) そのままにする、(b) `generate-meta-data.ts` で表示時に半角へそろえる (1 行。322 ページの題が 1 回変わり、週次の `title_changed` が出る)、(c) 定義を書き換えて R2 の item.json を更新する。推奨は (b) で、根拠は原稿と R2 を書き換えないこれまでの方針と同じ形で済み、画面の表記と題がそろうこと。検索結果に出る文字が変わるので、題の効果を測っている施策があればその判定の後にする。
 - **残り (判断)**: 指標の題「可住地面積１km2当たり人口密度」「総面積1km2当たり」は全角の数字と上付きでない指数のまま、関連ランキング・相関の表・一覧に出る。題は検索の入口でもあるので、定義 (`data/metrics/*.ts` の title) を「1km²当たり」に直すか、表示時だけ直すかを決める。推奨は定義を直すことで、根拠は題を描く場所が多く表示時の整形では漏れが出ること。
 - **完了条件**: 週次 page-quality の %/％ 混在が 0 ページ。テーマのページの代表 (`/themes/local-economy`・`/areas/13000/economy`・`/areas/01000/tourism`) で 7 桁以上の値が画面に出ない。値の換算は表示だけで、配信値は変えない。
