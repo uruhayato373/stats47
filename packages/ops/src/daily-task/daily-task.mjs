@@ -61,11 +61,13 @@ export function buildSteps(root) {
     'session-preflight': { label: '保存済みセッションの事前確認', argv: sh('session-preflight.sh') },
     'local-resources': { label: 'ローカルの掃除と容量の点検', argv: sh('local-resources.sh', 'run') },
     'morning-summary': { label: '朝の要約 (CI・アラート・期日・承認待ち)', argv: node('packages/ops/src/daily-task/morning-summary.mjs', '--json'), capture: 'summary' },
-    'sns-image-review': { label: '予約中の SNS 画像の週次確認', argv: sh('sns-image-review.sh') },
+    'sns-image-review': { label: '予約中の SNS 画像の週次確認', argv: sh('sns-image-review.sh'),
+      paused: 'SNS は投稿方針を整理するまで止める (2026-12-02 オーナー判断)' },
     // paused: 段を回さず「止めている」と記録する (失敗に数えない)。再開は paused の行を消す
     'threads-topup': { label: 'Threads 予約の補充', argv: sh('threads-topup.sh'),
       paused: 'Threads は投稿方針を整理するまで止める (2026-12-02 オーナー判断)' },
-    'x-verify-posted': { label: 'X の公開済み確認', argv: sh('x-verify-posted.sh') },
+    'x-verify-posted': { label: 'X の公開済み確認', argv: sh('x-verify-posted.sh'),
+      paused: 'X は投稿方針を整理するまで止める (2026-12-02 オーナー判断)' },
   };
 }
 

@@ -42,10 +42,18 @@ updated: 2026-11-01
 
 - **起点 (2026-12-02)**: 新しい Mac mini（hostname `daisukenomac-mini`）へ移行中。clone・`npx npm@10.8.2 ci`・`.env.local` は済み。経緯と全体の残りは obsidian vault の `dairy/2026-W49.md`「Mac mini の移行の残り」。
 - **済み (2026-12-02)**: キーチェーン 8 件・`vault-key`・a8 / note / kdp / rakuten / x / gsc のログイン・取得用 clone `~/stats47-measurement`・Playwright の Chromium・`.local/kdp-account.local.json`（knownAsin）。この Mac で週次の取得を通し 5 件中 4 件が pass（`e7348740c`。note は記事 2 本の欠けで `report_incomplete`、今朝の MacBook の実行と同じ）。A8 の state は `~/.local/share/asp-sessions/a8-state.json` へ移して symlink を張った。GSC は `uruhayato373@gmail.com` でログインする（`auth-credentials.json` の gsc の loginId は `stats47jp@gmail.com` のままで、そのアカウントでは `account_mismatch`）。
-- **やること**: (1) threads・moshimo のログイン（threads は `threads-topup` を有効にする前に要る）。`auth-credentials.json` の gsc の loginId を直すかを決める。(2) launchd の 5 本（`local-resources`・`session-preflight`・`sns-image-review`・`threads-topup`・`x-verify-posted`）を `~/Library/LaunchAgents.staged/` から 1 本ずつ有効にする。ログインが済む前に有効にすると毎日失敗が溜まる。(3) 予定タスク `stats47-weekly-review` の権限モードと作業ディレクトリ（`~/stats47`）を画面で直し、MacBook 側を止めてから有効にする。
+- **やること**: (1) `auth-credentials.json` の gsc の loginId を直すかを決める。threads・moshimo はログインしない (2026-12-02 オーナー判断。Threads は投稿方針の整理まで止め、日次タスクの `threads-topup` は `paused`。doboku-note 側の `~/Library/Application Support/doboku-note/login-check.sh` の点検対象からも外した。元は同じ場所の `.bak-20261202`)。(2) 済み: 日次タスク `com.stats47.daily-task` を登録 (staged の 5 本は 11-30 にこの 1 本へまとめた旧登録なので有効にしない)、予定タスク `stats47-weekly-review-2` (土曜 07:30) を登録。(3) MacBook 側の日次タスク・予定タスクを止めたことを確かめる (明朝 09:00 から A8・KDP・note の入り直しが 2 台で重なる)。
 - **注意**: `~/Library/Application Support/doboku-note/login-check.sh` は stats47 の「確認できない」「stale」を拾わず、誤って「全て有効」を出す。直すまで当てにしない。この Mac の npm は 11 系で、`npm ci` は `npx npm@10.8.2 ci` で通る（`packageManager` は 10.8.2）。
 - **完了条件**: `npm run measurement:status` の保存済みセッションの確認で、取得元がすべて確認できる。二重実行を避けるため MacBook 側の予定タスク・launchd を止めたことを確かめる。
 - **追記 (2026-12-02)**: この Mac で日次タスクを登録した (`daily-task.sh install`。初回は全段 ok、Threads の補充は `paused` で止めている)。`.claude/scripts/model-usage/collect-local-usage.mjs` がこの Mac の会話記録 1 件だけで `.claude/state/metrics/model-usage/local-mac.json` を書き直し、MacBook で積んだ 58 件・W29〜W49 の集計が消える差分になった (コミットせず戻した)。同じ `local-mac.json` を 2 台の Mac が書く限り毎回起きるので、MacBook を止めたあとも、この Mac の書き込みが過去の週を消さないこと (既存の週を残して足す) を確かめてから差分をコミットする。
+
+### [X-SCHEDULED-UNVERIFIED-01] X の予約投稿 62 件が、予約時刻から 24 時間たっても公開を確認できない
+タグ: [SNS・マーケ] [種類:不具合] [実行:対話] [起票:2026-12-02] [領域:SNS]
+
+- **実測 (2026-12-02 17:33・Mac mini の日次タスク)**: `x-verify-posted.sh` が rc=3。`~/Library/Logs/stats47/x-verify-posted.log` に「未確認 (24h 超) 62 件」。古いものは 2026-10-12 予約の分 (例: `28000-2024`・`01000`・`annual-precipitation`)。同じ実行で記録への追記 26 件 (一致した分) もあった。
+- **[仮説]** ① 予約が X 側で実際には公開されていない ② 公開はされているが照合 (`verify-x-posted.cjs`) が見つけられない ③ 台帳の予約が X に入っていない。どれも未確認。
+- **次**: 未確認の 1〜2 件について、X のアカウントの投稿一覧に実在するかを確かめ、①〜③ のどれかを決める。
+- **完了条件**: 原因が 1 つに絞られ、未確認の件数が直すべきもの (未公開) だけになっている。
 
 ### [GOOGLE-ADMIN-PROFILE-WIPE-01] Google 用の専用プロファイルを Playwright の既定の起動で開くと、ログインの cookie が消える
 タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-02] [領域:サイト]
