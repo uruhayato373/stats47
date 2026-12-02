@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T01:20:07.418Z",
+  "generatedAt": "2026-12-02T04:15:28.430Z",
   "platform": "mac",
   "pricing": {
     "source": "https://platform.claude.com/docs/en/about-claude/pricing",
@@ -8,7 +8,7 @@
   },
   "scan": {
     "dirs": 9,
-    "transcripts": 56,
+    "transcripts": 58,
     "skipped": 0,
     "weeks": [
       "2026-W29",
@@ -919,6 +919,23 @@
       "week": "2026-W49",
       "scope": "main",
       "agentType": "(main)",
+      "model": "claude-fable-5-2",
+      "effort": "medium",
+      "runs": 0,
+      "calls": 105,
+      "tokens": {
+        "input": 210,
+        "output": 61467,
+        "cacheWrite5m": 0,
+        "cacheWrite1h": 577871,
+        "cacheRead": 38569824
+      },
+      "costUsd": 19.4203
+    },
+    {
+      "week": "2026-W49",
+      "scope": "main",
+      "agentType": "(main)",
       "model": "claude-opus-5-5",
       "effort": "medium",
       "runs": 0,
@@ -939,15 +956,15 @@
       "model": "claude-sonnet-5-5",
       "effort": "medium",
       "runs": 2,
-      "calls": 180,
+      "calls": 287,
       "tokens": {
-        "input": 360,
-        "output": 102746,
+        "input": 574,
+        "output": 149257,
         "cacheWrite5m": 0,
-        "cacheWrite1h": 1281470,
-        "cacheRead": 33060769
+        "cacheWrite1h": 1563386,
+        "cacheRead": 86755666
       },
-      "costUsd": 9.4601
+      "costUsd": 16.4228
     },
     {
       "week": "2026-W49",
@@ -955,16 +972,16 @@
       "agentType": "chart-author",
       "model": "claude-sonnet-5-5",
       "effort": "high",
-      "runs": 1,
-      "calls": 51,
+      "runs": 2,
+      "calls": 84,
       "tokens": {
-        "input": 104,
-        "output": 42830,
-        "cacheWrite5m": 312378,
+        "input": 172,
+        "output": 69437,
+        "cacheWrite5m": 595865,
         "cacheWrite1h": 0,
-        "cacheRead": 11522124
+        "cacheRead": 18675043
       },
-      "costUsd": 2.3617
+      "costUsd": 4.0519
     },
     {
       "week": "2026-W49",
@@ -999,6 +1016,23 @@
         "cacheRead": 10031991
       },
       "costUsd": 3.313
+    },
+    {
+      "week": "2026-W49",
+      "scope": "sub",
+      "agentType": "image-prompt-curator",
+      "model": "claude-sonnet-5-5",
+      "effort": "medium",
+      "runs": 1,
+      "calls": 17,
+      "tokens": {
+        "input": 34,
+        "output": 7462,
+        "cacheWrite5m": 138304,
+        "cacheWrite1h": 0,
+        "cacheRead": 1915536
+      },
+      "costUsd": 0.612
     }
   ]
 }
