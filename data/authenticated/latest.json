@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T22:31:26.175Z",
-  "runId": "1796164100144",
+  "generatedAt": "2026-12-02T08:02:00.180Z",
+  "runId": "1796198454421",
   "sources": [
     {
       "source": "a8",
       "capability": "site-outcomes",
-      "observedAt": "2026-12-01T22:28:22.046Z",
+      "observedAt": "2026-12-02T08:00:55.769Z",
       "activated": true,
-      "status": "failed",
-      "code": "auth_required",
-      "runId": "1796164100144",
+      "status": "pass",
+      "code": null,
+      "runId": "1796198454421",
       "runAttempt": 1,
-      "metricsAvailable": false,
+      "metricsAvailable": true,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "aa2ca5708eb2ae2f137ec75b5b2e70aa440a104b61e91a4dc652aa1e6e8c8c04",
-        "bytes": 1027
+        "sha256": "d6b8f3ec39579a63818e3298f5a3e3833da199d86473c6240bf7fd7bd7086e0f",
+        "bytes": 451493
       },
       "quality": null,
       "knownIncomplete": null,
@@ -26,18 +26,18 @@
     {
       "source": "note",
       "capability": "dashboard-metrics",
-      "observedAt": "2026-12-01T22:28:35.653Z",
+      "observedAt": "2026-12-02T08:01:10.357Z",
       "activated": true,
       "status": "failed",
       "code": "report_incomplete",
-      "runId": "1796164100144",
+      "runId": "1796198454421",
       "runAttempt": 1,
       "metricsAvailable": false,
       "inventoryAvailable": true,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "a3e83709514b26944a4aecdadeb4036f9a90d4854319a299f6e026a5b7db6d8d",
-        "bytes": 2618872
+        "sha256": "391e4067940afed7ea3622d599c6b3c98dbd43bf93f6022e2d7fec947eae42cf",
+        "bytes": 2619390
       },
       "quality": {
         "expectedRows": 439,
@@ -45,10 +45,19 @@
         "missingRows": 2,
         "totalsMatched": true,
         "paginationComplete": true,
-        "revenue": null,
-        "revenueStatus": "verification_required",
-        "revenueEvidenceAvailable": false,
-        "dailyRows": null
+        "revenue": {
+          "date": "2026-12-02",
+          "month": "2026-12",
+          "monthToDateYen": 0,
+          "closedMonths": {
+            "2026-07": 300,
+            "2026-06": 300,
+            "2026-05": 300
+          }
+        },
+        "revenueStatus": "pass",
+        "revenueEvidenceAvailable": true,
+        "dailyRows": 0
       },
       "knownIncomplete": null,
       "remaining": null
@@ -60,7 +69,7 @@
       "activated": true,
       "status": "failed",
       "code": "runner_failed",
-      "runId": "1796164100144",
+      "runId": "1796198454421",
       "runAttempt": null,
       "metricsAvailable": false,
       "inventoryAvailable": false,
@@ -73,19 +82,16 @@
     {
       "source": "kdp",
       "capability": "publication-daily-and-monthly-royalties",
-      "observedAt": "2026-12-01T22:30:07.949Z",
+      "observedAt": null,
       "activated": true,
       "status": "failed",
-      "code": "auth_required",
-      "runId": "1796164100144",
-      "runAttempt": 1,
+      "code": "runner_failed",
+      "runId": "1796198454421",
+      "runAttempt": null,
       "metricsAvailable": false,
       "inventoryAvailable": false,
-      "collectionAttempted": true,
-      "evidence": {
-        "sha256": "431456232d03edaf62b422a567fb658813016918fc0e095cd0cff936f209e6d5",
-        "bytes": 1460
-      },
+      "collectionAttempted": null,
+      "evidence": null,
       "quality": null,
       "knownIncomplete": null,
       "remaining": "payout_and_net_profit_not_collected"
@@ -93,17 +99,17 @@
     {
       "source": "rakuten",
       "capability": "monthly-outcomes",
-      "observedAt": "2026-12-01T22:31:19.692Z",
+      "observedAt": "2026-12-02T08:01:54.297Z",
       "activated": true,
       "status": "pass",
       "code": null,
-      "runId": "1796164100144",
+      "runId": "1796198454421",
       "runAttempt": 1,
       "metricsAvailable": true,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "db35a172482cb27226c70dca9e063beaeedbffdc815fd89c87a127b63a61c138",
+        "sha256": "db7ffa207afa98bff70f28d327aaa7cb850d1a3c917e439a9ede2a2cb5ff14b1",
         "bytes": 1705
       },
       "quality": null,
