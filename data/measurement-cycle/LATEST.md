@@ -10,18 +10,18 @@
 | improvements | ok（active 12 件） |
 | effectVerdicts | ok（verdicts-2026-W47.json） |
 
-**KPI ツリー**（正典: 事業計画 catalog → `data/business-plan/kpi-tree.json`。比較は 4 週前 2026-W43 = 窓が重ならない値。★ = 今月の重点レーンの KPI）
+**KPI ツリー**（正典: 事業計画 catalog → `data/business-plan/kpi-tree.json`。比較は直前の同じ長さの期間 (28 日の値は 4 週前 2026-W43、1 週間の値は前の週)。★ = 今月の重点レーンの KPI）
 
 | 階層 | KPI | 今週 | 比較 | 目標 | 状態 | 施策 |
 |---|---|---|---|---|---|---|
-| NSM | 週次収益 | 784 | — | — | ok（AdSense・note・A8・楽天 の週の合計。月累計と見積りのチャネルは別に並べる） | — |
+| NSM | 週次収益 | 784 | — | — | ok（AdSense・note・A8・楽天 の週の合計。Kindle は合計に入れず別に並べる） | — |
 | 駆動 | ★ 有料購入 | 0 件・¥0 | — | — | ok（KDP 見積り ¥0・0 件（日別の明細 7 日分・ロイヤリティ見積り・合計に含めない） / note ¥0・0 件（日別の明細 7 日分）） | `NOTE-FISCAL-PEER-SALES-01`, `MUNI-PRODUCT-CARD-EFFECT-01`, `PRODUCT-REFERRAL-OBS-01`, `KDP-LISTING-COPY-OBS-01` |
-| 駆動 | ★ 検索クリック (GSC rolling28d) | 19196 | 14733 | 20,000（2026-W52） | ok | `MUNI-PREF-RANKING-OBS-01`, `OPENDATA-RANKING-EFFECT-01`, `OPENDATA-NDB-EFFECT-01`, `KAKEI-REFLECT-EFFECT-01` |
-| 駆動 | ★ ページビュー (GA4 Japan 確定7日×4週) | 60437 | 48338 | 79,000（2026-W52） | ok | — |
-| 駆動 | 広告収益効率 (AdSense) | 40 | — | — | ok（28 日の AdSense 収益 ¥2,416） | `ADSENSE-PLACEMENT-01`, `ADSENSE-DESKTOP-AUTOADS-01` |
-| 駆動 | ★ サイト内回遊率 (代表値: ブログ→ランキング) | 7.8% | 9.7% | — | ok | `RELATED-ARTICLES-EFFECT-01` |
+| 駆動 | ★ 検索クリック | 19196 | 14733 | 20,000（2026-W52） | ok | `MUNI-PREF-RANKING-OBS-01`, `OPENDATA-RANKING-EFFECT-01`, `OPENDATA-NDB-EFFECT-01`, `KAKEI-REFLECT-EFFECT-01` |
+| 駆動 | ★ ページビュー | 60437 | 48338 | 79,000（2026-W52） | ok | — |
+| 駆動 | 広告収益効率 | 40 | — | — | ok（28 日の AdSense 収益 ¥2,416） | `ADSENSE-PLACEMENT-01`, `ADSENSE-DESKTOP-AUTOADS-01` |
+| 駆動 | ★ サイト内回遊率 | 7.8% | 8.4% | — | ok | `RELATED-ARTICLES-EFFECT-01` |
 | 駆動 | アフィリエイト収益効率 | GA4 7日 imp 46・click 0 | — | — | partial（最終観測 2026-11-21。収益効率 (確定収益/1,000 imp) は ASP 成果と合わせて NSM 節で判定する） | — |
-| 駆動 | ★ 業務文脈の着地セッション | 5229 | 4555 | — | ok | — |
+| 駆動 | ★ 業務文脈セッション | 5229 | 4555 | — | ok | — |
 | 守り | データ品質ゲート通過率 | 100.0% (2623/2624) | 100.0% | — | ok（監査 2026-11-28・不合格 recipe.drift 1） | — |
 | 守り | サイト健全性 | PSI モバイル中央値 73・Workers error 0.2% | — | — | ok | — |
 | 守り | 運用コスト | 閾値違反 20 件・R2 保存 65.693 GB | — | — | ok | `CF-CPU-URL-01` |

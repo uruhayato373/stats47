@@ -276,6 +276,27 @@ test('search clicks compare with the non-overlapping week, not the adjacent one'
   assert.deepEqual(node.improvements, ['SEO-01']);
 });
 
+// 意図: 比べる相手は「直前の同じ長さの期間」。28 日の値は 4 週前 (窓が重ならない前の 28 日)、1 週間の値は前の週。
+// 1 週間の値を 4 週前と比べると、直前の週からの変化が読めない (2026-12-02 オーナー決定)。
+test('weekly metrics compare with the previous week, 28-day metrics with four weeks back, and each node records its compare week', () => {
+  const nodes = [
+    { id: 'site-circulation-rate', label: '回遊率', tier: 'driver' },
+    { id: 'work-context-sessions', label: '着地', tier: 'driver' },
+    { id: 'search-clicks', label: '検索', tier: 'driver' },
+  ];
+  const cycleHistory = [
+    { week: '2026-W34', blogToRankingRate: '0.10', workContextSessions: '1000' },
+    { week: '2026-W37', blogToRankingRate: '0.05', workContextSessions: '2000' },
+  ];
+  const t = kpi({ nodes, cycleHistory });
+  const get = (id) => t.nodes.find((n) => n.id === id);
+  assert.equal(get('site-circulation-rate').previous, '5.0%', '1 週間の値は前の週 (W37)');
+  assert.equal(get('site-circulation-rate').compareWeek, '2026-W37');
+  assert.equal(get('work-context-sessions').previous, '1000', '28 日の値は 4 週前 (W34)');
+  assert.equal(get('work-context-sessions').compareWeek, '2026-W34');
+  assert.equal(get('search-clicks').compareWeek, '2026-W34');
+});
+
 test('site pageviews sum four finalized weeks and compare with the non-overlapping window', () => {
   // AdSense の月額 = GA4 PV × 収益効率。PV は確定 7 日 × 4 週の和で、4 週前の窓 (重ならない) と比べる
   const weeks = ['2026-W31', '2026-W32', '2026-W33', '2026-W34', '2026-W35', '2026-W36', '2026-W37', '2026-W38'];

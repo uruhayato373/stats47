@@ -35,6 +35,8 @@ export interface KpiNode {
   value: string | null;
   previous: string | null;
   note?: string;
+  /** 比べた相手の週 (28 日の値は 4 週前、1 週間の値は前の週) */
+  compareWeek?: string;
   improvements: string[];
   target: KpiTarget | null;
 }

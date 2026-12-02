@@ -22,7 +22,7 @@
     },
     {
       "id": "search-clicks",
-      "label": "検索クリック (GSC rolling28d)",
+      "label": "検索クリック",
       "tier": "driver",
       "cadence": "weekly",
       "measurementStatus": "measured",
@@ -36,7 +36,7 @@
     },
     {
       "id": "site-pageviews",
-      "label": "ページビュー (GA4 Japan 確定7日×4週)",
+      "label": "ページビュー",
       "tier": "driver",
       "cadence": "weekly",
       "measurementStatus": "measured",
@@ -50,7 +50,7 @@
     },
     {
       "id": "ad-yield",
-      "label": "広告収益効率 (AdSense)",
+      "label": "広告収益効率",
       "tier": "driver",
       "cadence": "weekly",
       "measurementStatus": "measured",
@@ -59,7 +59,7 @@
     },
     {
       "id": "site-circulation-rate",
-      "label": "サイト内回遊率 (代表値: ブログ→ランキング)",
+      "label": "サイト内回遊率",
       "tier": "driver",
       "cadence": "weekly",
       "measurementStatus": "measured",
@@ -77,7 +77,7 @@
     },
     {
       "id": "work-context-sessions",
-      "label": "業務文脈の着地セッション",
+      "label": "業務文脈セッション",
       "tier": "driver",
       "cadence": "weekly",
       "measurementStatus": "measured",
