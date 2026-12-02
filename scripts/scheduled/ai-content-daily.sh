@@ -14,7 +14,8 @@ source "$(dirname "$0")/_common.sh"
 CLONE_DIR="${STATS47_MEASUREMENT_CLONE:-$HOME/stats47-measurement}"
 LIMIT="${STATS47_AI_CONTENT_LIMIT:-10}"
 
-if ! grep -q '^GEMINI_API_KEY=.' "$PROJECT_DIR/.env.local" 2>/dev/null; then
+# 行頭の空白・export を許す (dotenv と同じ読み方。値は読まない)
+if ! grep -qE '^[[:space:]]*(export[[:space:]]+)?GEMINI_API_KEY[[:space:]]*=[[:space:]]*[^[:space:]#]' "$PROJECT_DIR/.env.local" 2>/dev/null; then
   echo "GEMINI_API_KEY が $PROJECT_DIR/.env.local に無い。無料枠の鍵をオーナーが置くまで生成しない" >&2
   notify_mac "AI 解説: GEMINI_API_KEY が .env.local に無いので生成していない"
   exit 1
