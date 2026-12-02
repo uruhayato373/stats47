@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "week": "2026-W47",
   "asOf": "2026-11-22",
-  "generatedAt": "2026-11-28T01:01:22.528Z",
+  "generatedAt": "2026-12-02T11:02:53.416Z",
   "sources": {
     "ga4": {
       "status": "ok",
@@ -20,7 +20,7 @@
     },
     "improvements": {
       "status": "ok",
-      "detail": "active 11 件"
+      "detail": "active 12 件"
     },
     "effectVerdicts": {
       "status": "ok",
@@ -39,10 +39,10 @@
         "unit": "円/月換算",
         "source": "data/",
         "focus": false,
-        "status": "partial",
-        "value": null,
+        "status": "ok",
+        "value": "784",
         "previous": null,
-        "note": "判定できた分 ¥784。note 判定不能 (最終観測 2026-10-17 が週より前) / Kindle 判定不能 (日別の観測 0/7 日)",
+        "note": "AdSense・note・A8・楽天 の週の合計。月累計と見積りのチャネルは別に並べる",
         "improvements": []
       },
       {
@@ -54,10 +54,10 @@
         "unit": "件/累計",
         "source": "note / product ledger",
         "focus": true,
-        "status": "unmeasurable",
-        "value": null,
+        "status": "ok",
+        "value": "0 件・¥0",
         "previous": null,
-        "note": "KDP 判定不能（日別の観測 0/7 日） / note 判定不能（最終観測 2026-10-17 が週より前）",
+        "note": "KDP 見積り ¥0・0 件（日別の明細 7 日分・ロイヤリティ見積り・合計に含めない） / note ¥0・0 件（日別の明細 7 日分）",
         "improvements": [
           "NOTE-FISCAL-PEER-SALES-01",
           "MUNI-PRODUCT-CARD-EFFECT-01",
@@ -122,7 +122,8 @@
         "previous": null,
         "note": "28 日の AdSense 収益 ¥2,416",
         "improvements": [
-          "ADSENSE-PLACEMENT-01"
+          "ADSENSE-PLACEMENT-01",
+          "ADSENSE-DESKTOP-AUTOADS-01"
         ]
       },
       {
@@ -240,18 +241,19 @@
         "source": "data/measurement-cycle/latest.json",
         "focus": false,
         "status": "degraded",
-        "value": "8/11",
+        "value": "10/11",
         "previous": null,
-        "note": "欠測・古い・認証切れ: note(runner_failed), gsc(runner_failed), kdp(runner_failed)",
+        "note": "欠測・古い・認証切れ: note(report_incomplete)",
         "improvements": []
       }
     ],
     "improvements": {
-      "active": 3,
+      "active": 4,
       "maxActive": 5,
       "unlinked": [],
       "noTarget": [
         "ADSENSE-PLACEMENT-01",
+        "ADSENSE-DESKTOP-AUTOADS-01",
         "MUNI-PREF-RANKING-OBS-01",
         "RELATED-ARTICLES-EFFECT-01",
         "NOTE-FISCAL-PEER-SALES-01",
@@ -568,7 +570,7 @@
     ]
   },
   "improvements": {
-    "active": 11,
+    "active": 12,
     "overdue": []
   }
 }

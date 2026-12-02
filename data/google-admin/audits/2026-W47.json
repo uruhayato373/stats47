@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T01:01:22.226Z",
+  "generatedAt": "2026-12-02T11:02:53.301Z",
   "kind": "audit-api",
   "audit": {
     "propertyId": "463218070",
@@ -13,7 +13,7 @@
       "status": "error",
       "property": "sc-domain:stats47.jp",
       "present": null,
-      "error": "Service account key not found. Set GOOGLE_SERVICE_ACCOUNT_KEY_JSON env or place one of stats47-f6b5dae19196.json, stats47-31b18ee67144.json at /Users/minamidaisuke/tmp/stats47-wr-W47"
+      "error": "Service account key not found. Set GOOGLE_SERVICE_ACCOUNT_KEY_JSON env or place one of stats47-f6b5dae19196.json, stats47-31b18ee67144.json at /Users/mini/stats47"
     },
     "adsense": {
       "account": {
