@@ -18,9 +18,9 @@ on:
   workflow_dispatch:
     inputs:
       limit:
-        description: "生成件数 (1〜10、既定 3)"
+        description: "生成件数 (1〜10、既定 10)"
         required: false
-        default: "3"
+        default: "10"
         type: string
       keys:
         description: "優先するランキングキー (カンマ区切り、空ならキュー順。要needs-regen)"
@@ -80,7 +80,7 @@ jobs:
           TARGET_KEYS: ${{ inputs.keys || '' }}
         run: |
           set -euo pipefail
-          LIMIT="${{ inputs.verify_only && '1' || inputs.limit || '3' }}"
+          LIMIT="${{ inputs.verify_only && '1' || inputs.limit || '10' }}"
           if ! [[ "$LIMIT" =~ ^[0-9]+$ ]] || [ "$LIMIT" -lt 1 ] || [ "$LIMIT" -gt 10 ]; then
             echo "::error::limit は 1〜10 の整数です: $LIMIT"
             exit 1

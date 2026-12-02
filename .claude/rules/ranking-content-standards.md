@@ -267,12 +267,14 @@ quarantine は持たない。
 > 解説を 1 件も生成していなかった (`data/ai-content/history.csv`)。新しい無料枠キーで1件の実生成・監査・審査が通るまで、
 > 日次 job は repository variable `GEMINI_FREE_TIER_VERIFIED` で skip する。手動確認は `verify_only=true` で行い、git/R2 へ公開しない。
 
-`ai-content-gemini-daily.yml` を日次 07:15 JST に実行する (無料枠確認までは skip)。既定 3 件、並列数 1、
-`gemini-3.5-flash-lite` 固定で開始し、クォータ実測なしに件数を上げない。2026-11-01 の無料枠キーでは `gemini-2.5-flash-lite` が structured 実生成で HTTP 404 だったため切り替えた。実行経路は次の通り。
+`ai-content-gemini-daily.yml` を日次 07:15 JST に実行する (無料枠確認までは skip)。既定 10 件 (2026-12-03 に 3 件から上げた。根拠は手動の 10 件の run で quota の失敗 0・費用 $0。落ちた 3 件は Gemini の HTTP 503)、並列数 1、
+`gemini-3.5-flash-lite` 固定。件数をさらに上げるのは、`history.csv` の `quota_failures` が 0 のままであることを確かめてから。2026-11-01 の無料枠キーでは `gemini-2.5-flash-lite` が structured 実生成で HTTP 404 だったため切り替えた。実行経路は次の通り。
 
 1. `build-ai-content-queue.mjs --scope all` で R2 から対象を再導出する。
 2. 極小の structured generateContent で preflight する。ListModels は失敗時の候補提示にしか使わない。
 3. author は response schema で FAQ 5 件を固定する。県別解説の件数・順位は schema に持たせず (47 件の制約付き配列は 2026-11-22 まで HTTP 400 だった)、`audit-ai-content.mjs` の blocker が観測地域全件を検査する。既存の決定的監査に落ちた候補は公開しない。
+3a. 監査の前に、プロンプトの呼び名に反して書かれた「全国平均」を呼び名 (「N都道府県の単純平均」) へ置き換える。置き換えるのは文が崩れない箇所だけで、崩れる箇所は残して監査に落とさせる (`packages/ai-content/src/services/national-average-fix.ts`。2026-12-03)。
+3b. 対象の並びは、解説の無いページ (`missing`) が先、年が古いだけのページ (`stale-year`) が後。それぞれの中は表示回数の順 (`packages/ops/src/ai-content/lib/generation-order.mjs`。2026-12-03)。
 4. 生成と別の Gemini リクエストが意味品質を `PASS | REVISE` で審査する。`REVISE` は指摘付きで最大 1 回だけ全体再生成する。
 5. PASS 分だけ outbox へ書き、develop へコミットする。CI からの push は後続 workflow を発火しないため、`publish-ai-content.yml` を明示 dispatch し、run 成功まで待つ。
 6. 件数・通過率・author/critic リクエスト数・トークン数を `data/ai-content/` へ記録する。生成本文と prompt は記録しない。

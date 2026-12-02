@@ -18,10 +18,8 @@ ranking 詳細ページの AI コンテンツ (insights=考察 / regionalAnalysi
 - `generate-parallel.ts` (`ai:gen`): buildInput → claude/gemini CLI 生成 → audit ゲート (blocker 0 のみ採用) →
   staging `.local/r2/app/ranking/<key>/ai-content.json` 書込。**claude CLI は Claude Code セッション内で stdin 制限により
   動かない** → 大量バッチはユーザー端末/CI。少数はエージェント駆動 (ranking-content-author) でセッション内可。
-- `generate-deterministic-backfill.ts` (`ai:backfill -- --manifest <json>`): immutable manifest を対象に、R2 観測値から
-  順位・同率・平均との差・地域内順位・上位集中度を決定的に計算して 4 セクションを生成する大規模 backfill 経路。
-  既存ファイルは既定で skip、再生成は `--force`。全件 audit + R2 SHA readback を必須とし、モデルは代表的な境界ケースの
-  意味レビューに限定する。通常の個別改善・独自考察は従来の author + critic 経路を使う。
+- 定型文で 4 セクションを埋める経路 (`generate-deterministic-backfill.ts`・`ai:backfill`) は 2026-12-03 のオーナー判断
+  「定型文はやめよう」で削除した。解説は LLM の author + critic 経路 (Gemini 日次・Claude ローカルバッチ) だけで作る。
 - 実行 env: `NODE_OPTIONS='--conditions react-server' R2_PUBLIC_FETCH_URL=https://storage.stats47.jp`。
 - 出力 = `AiContentSnapshotRow` (faq/prefectureCommentary は **JSON 文字列**、insights/regionalAnalysis は Markdown)。
 

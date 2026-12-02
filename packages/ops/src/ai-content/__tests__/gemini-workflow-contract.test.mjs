@@ -10,11 +10,11 @@ test("Gemini日次は少量・直列・structured preflight・独立criticを固
   assert.match(daily, /github\.event_name == 'workflow_dispatch' && inputs\.verify_only\) \|\| vars\.GEMINI_FREE_TIER_VERIFIED == 'true'/);
   assert.match(daily, /ref: \$\{\{ inputs\.verify_only && github\.ref_name \|\| 'develop' \}\}/);
   assert.match(daily, /verify_only:[\s\S]*?default: true/);
-  assert.match(daily, /LIMIT="\$\{\{ inputs\.verify_only && '1' \|\| inputs\.limit \|\| '3' \}\}"/);
+  assert.match(daily, /LIMIT="\$\{\{ inputs\.verify_only && '1' \|\| inputs\.limit \|\| '10' \}\}"/);
   assert.match(daily, /GEMINI_TEXT_MODEL:.*gemini-3\.5-flash-lite/);
   assert.doesNotMatch(daily, /GEMINI_TEXT_MODEL:.*vars\.GEMINI_TEXT_MODEL/);
   assert.match(daily, /NODE_OPTIONS: --conditions react-server/);
-  assert.match(daily, /default: "3"/);
+  assert.match(daily, /default: "10"/);
   assert.match(daily, /--model gemini-api/);
   assert.match(daily, /--critic gemini-api/);
   assert.match(daily, /--concurrency 1/);
