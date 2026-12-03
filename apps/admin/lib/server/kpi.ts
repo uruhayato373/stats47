@@ -11,7 +11,7 @@ import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
 /**
  * KPI ツリーと商品の週次実売 (読み取り専用)。
  * - KPI の値・比較・状態・施策は週次 CI が書く measurement-cycle/latest.json が正典
- * - 目標は事業計画 catalog から生成する kpi-tree.json が正典 (週次 CI の再生成を待たずに出すため id で結合する)
+ * - 目標は metrics.json から生成する kpi-tree.json が正典 (週次 CI の再生成を待たずに出すため id で結合する)
  * - 商品の週次実売は revenue-history.json を、週次 Issue と同じ関数 (product-revenue.mjs) で計算する
  */
 

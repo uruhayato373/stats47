@@ -27,9 +27,9 @@
       "role": "input",
       "cadence": "weekly",
       "source": "GA4",
-      "measurementStatus": "not-instrumented",
+      "measurementStatus": "partially-measured",
       "unit": "%",
-      "note": "地域分析ページ公開後にイベント登録・反映確認して計測する。"
+      "note": "イベント geo_map_interaction は GA4 に登録済みで集まっている。地域分析の閲覧に対する率を出す集計はまだ無い。"
     },
     {
       "id": "owned-leads",

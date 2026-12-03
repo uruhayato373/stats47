@@ -295,7 +295,7 @@ X 投稿に添付できる画像種の正本は台帳 `sns.x-catalog` の `image
 - **量産の既定は `ranking-card`** (quick-still.ts で決定的・数秒生成)。tile-map/scatter/compare は
   Remotion レンダが要るため瞬発量産には重い (バッチは ranking-card を主軸に、多様性のため一部 tile-map)。
 - **Geoは一般量産の対象外**。`domain=geo`は`/operate-geo-content`だけで生成し、ranking-card/tile-mapを
-  流用しない。15件構成はbaseline 3 / spatial cross 9 / method 2 / decision 1を機械検証する。
+  流用しない。キューの構成 (baseline は全体の 2 割まで・cross-analysis が主役) は `x-strategist` が組むときに確かめる (旧 M1 の 15 件の機械検証は外した)。
 - SVG→PNG 変換は `packages/ops/src/media/svg-to-png.cjs` に一本化 (sharp 失敗時は exit≠0 で確実化)。
 
 ### 2-9a. SNS画像の構図提案と実データ制作 (2026-10-11 オーナー指定)
@@ -484,7 +484,7 @@ localhost 専用・127.0.0.1 bind 固定。2026-07-16 に旧 node:http 実装か
 全チャネルの制作・公開状態は `/content`、参考文献からサイト・ブログ・note・Kindleへの展開状況は
 `/content/references`、X / Instagramの投稿確認は `/channel/{x,instagram}` または共通 `/channel`、Geo契約は`/content/geo`、OGP/リンクカード/note カバー・
 記事内画像/動画 master とブログ SVG カタログは `/content/image-library` (SVG は `?format=svg`)、**経営状況 (今週の判断の要約・週次メトリクス) は `/strategy/status`**、
-進捗キューは `/site/queues`、Geo契約の明細は `/content/geo`・`/content/geo-posts` で横断閲覧する
+進捗キューは `/site/queues`、Geo契約の明細は `/content/geo` で横断閲覧する
 (画像資産の列挙 collector は CI 静的ギャラリー `build-image-gallery.mjs` と `packages/ops/src/media/gallery-collectors.mjs` を共用。
 現況 collector は `apps/admin/lib/server/dashboard.ts`、state/md を読み取り専用ミラーでライブ読み)。
 

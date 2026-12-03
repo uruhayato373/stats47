@@ -688,7 +688,7 @@ export const DATASETS = [
   d("products.geo-note-products", "data/products/geo-note-products.json", "ledger", "product", "data", "Geo 分析の再現手順を売る note の有料記事 (題・価格・読者が得るもの・納品物・状態)。Geo のライフサイクルの有料面と販売カタログが読む", {
     schema: "config/schema/products.geo-note-products.schema.json",
     refs: [
-      { field: "products[].sourceContentIds[]", to: "business-plan.content-opportunities", key: "contentOpportunities[].id" },
+      { field: "products[].sourceContentIds[]", to: "geo.content-lifecycle", key: "contents.$keys" },
       { field: "products[].articleKey", to: "note.articles", key: "articles[].key" },
     ],
   }),
@@ -822,46 +822,8 @@ export const DATASETS = [
   d("effect.verdicts", "data/effect-verdict/verdicts-{week}.json", "ledger", "strategy", "data", "改善施策の効果判定 (閾値エンジン)", { schema: "config/schema/effect.verdicts.schema.json" }),
   d("page-quality.findings", "data/page-quality/{name}", "state", "site", "data", "UI 指摘のキュー"),
   d("page-quality.backlog-batches", "data/page-quality/backlog-batches/{**}", "state", "site", "data", "UI 指摘を backlog カードへ束ねた記録"),
-  d("business-plan.state", "data/business-plan/{name}.json", "state", "strategy", "data", "事業計画 SSOT から派生した最新状態と KPI ツリー", { schema: "config/schema/business-plan.state.schema.json" }),
-  d("business-plan.history", "data/business-plan/history/{date}.json", "series", "strategy", "data", "事業計画の派生状態の履歴", { retain: "business-plan" }),
-  d("business-plan.catalog", "data/business-plan/plan/catalog.json", "master", "strategy", "data", "事業計画の見出し (ID・版・取り込んだ原本の記録・ビジョン・標語・原則・収益の層・重点テーマ)。読み込みは packages/data-configs/src/business-plan/catalog.ts (BUSINESS_PLAN_2026)", { schema: "config/schema/business-plan.catalog.schema.json" }),
-  d("business-plan.documents", "data/business-plan/plan/documents.json", "master", "strategy", "data", "事業計画が拠り所にする正典文書の一覧。読み込みは packages/data-configs/src/business-plan/catalog.ts (BUSINESS_PLAN_DOCUMENTS)", { schema: "config/schema/business-plan.documents.schema.json" }),
-  d("business-plan.decisions", "data/business-plan/plan/decisions.json", "ledger", "strategy", "data", "外部の事業計画書 25 章の章ごとの採否 (採用・適合変更・保留・不採用と理由・正典・担当)。読み込みは packages/data-configs/src/business-plan/catalog.ts (BUSINESS_PLAN_DECISIONS)", {
-    schema: "config/schema/business-plan.decisions.schema.json",
-    refs: [{ field: "decisions[].metricIds[]", to: "business-plan.metrics", key: "metrics[].id" }],
-  }),
+  d("business-plan.state", "data/business-plan/kpi-tree.json", "state", "strategy", "data", "KPI ツリー (business-plan.metrics の kpiTier を持つ指標の写し。npm run business-plan:build-state が生成する。施策とレーンが [kpi: id] で指せる id の集合)", { schema: "config/schema/business-plan.state.schema.json" }),
   d("business-plan.metrics", "data/business-plan/plan/metrics.json", "master", "strategy", "data", "事業計画の指標と KPI ツリーの階層 (kpiTier を持つものが data/business-plan/kpi-tree.json に載り、施策とレーンが [kpi: id] で指せる)。読み込みは packages/data-configs/src/business-plan/catalog.ts (BUSINESS_PLAN_METRICS・buildKpiTree)", { schema: "config/schema/business-plan.metrics.schema.json" }),
-  d("business-plan.events", "data/business-plan/plan/events.json", "master", "strategy", "data", "事業計画が測る行動イベントと計測状況。読み込みは packages/data-configs/src/business-plan/catalog.ts (BUSINESS_PLAN_EVENTS)", { schema: "config/schema/business-plan.events.schema.json" }),
-  d("business-plan.initiatives", "data/business-plan/plan/initiatives.json", "master", "strategy", "data", "事業計画の施策 (段階・着手の条件・測る指標)。読み込みは packages/data-configs/src/business-plan/catalog.ts (BUSINESS_PLAN_INITIATIVES)", {
-    schema: "config/schema/business-plan.initiatives.schema.json",
-    refs: [{ field: "initiatives[].metricIds[]", to: "business-plan.metrics", key: "metrics[].id" }],
-  }),
-  d("business-plan.pilot-specs", "data/business-plan/plan/pilot-specs.json", "ledger", "strategy", "data", "最初に実行するコンテンツの機会ごとの問い・使うデータ・方法・出し先・品質ゲート。読み込みは packages/data-configs/src/business-plan/catalog.ts (BUSINESS_PLAN_PILOT_SPECS)", {
-    schema: "config/schema/business-plan.pilot-specs.schema.json",
-    refs: [
-      { field: "pilotSpecs[].contentId", to: "business-plan.content-opportunities", key: "contentOpportunities[].id" },
-      { field: "pilotSpecs[].dataRefs[].id", where: { kind: "metric" }, to: "registry:metrics" },
-      { field: "pilotSpecs[].dataRefs[].id", where: { kind: "gis" }, to: "geo.ksj-datasets", key: "datasets.$keys" },
-      { field: "pilotSpecs[].dataRefs[].id", where: { kind: "open-data" }, to: "open-data.datasets", key: "datasets[].id" },
-    ],
-  }),
-  d("business-plan.content-opportunities", "data/business-plan/plan/content-opportunities.json", "ledger", "strategy", "data", "事業計画書のコンテンツの機会 (geo-NNN)・X の投稿の案・note の商品の案。ID は明示して固定する (2026-11-11 まで配列の位置から作っていた)。読み込みは packages/data-configs/src/business-plan/content-opportunities.ts", { schema: "config/schema/business-plan.content-opportunities.schema.json" }),
-  d("business-plan.m1", "data/business-plan/plan/m1.json", "ledger", "strategy", "data", "M1 (2026 年 9 月) の実行計画 (基準分析・Geo 分析の並び・X の初期投稿・note の商品・経路と作業と公開ゲート)。Geo 分析と商品の題・価格は読み込み口が結ぶ。読み込みは packages/data-configs/src/business-plan/m1.ts (BUSINESS_PLAN_M1)", {
-    schema: "config/schema/business-plan.m1.schema.json",
-    refs: [
-      { field: "baselineAnalysis.contentId", to: "business-plan.content-opportunities", key: "contentOpportunities[].id" },
-      { field: "baselineAnalysis.rankingKey", to: "registry:metrics" },
-      { field: "baselineAnalysis.metricKeys[]", to: "registry:metrics" },
-      { field: "geoAnalysisSlugs[]", to: "geo.analyses", key: "analyses.$keys" },
-      { field: "xPosts[].campaign", to: "business-plan.content-opportunities", key: "contentOpportunities[].id" },
-      { field: "xPosts[].claimMetricKey", to: "registry:geo-post-metric-keys" },
-      { field: "xPosts[].metricKeys[]", to: "registry:geo-post-metric-keys" },
-      { field: "noteProducts[].id", to: "business-plan.content-opportunities", key: "noteProducts[].id" },
-      { field: "noteProducts[].sourceContentIds[]", to: "business-plan.content-opportunities", key: "contentOpportunities[].id" },
-      { field: "noteProducts[].articleKey", to: "note.articles", key: "articles[].key" },
-      { field: "plan.eventIds[]", to: "business-plan.events", key: "events[].id" },
-    ],
-  }),
   d("business.experiments", "data/business/experiments.json", "ledger", "strategy", "data", "実験の台帳 (PDCA)", { schema: "config/schema/business.experiments.schema.json", refs: [
       { field: "experiments[].pilot_videos[].survey_ids[]", to: "surveys.master", key: "[].id" },
       { field: "experiments[].pilot_videos[].metric_keys[]", to: "registry:metrics" },
@@ -989,7 +951,6 @@ export const DATASETS = [
     schema: "config/schema/geo.analyses.schema.json",
     refs: [
       { field: "analyses.*.relatedRankingKey", to: "registry:metrics" },
-      { field: "analyses.*.contentId", to: "business-plan.content-opportunities", key: "contentOpportunities[].id" },
       { field: "notes.$keys", to: "geo.analyses", key: "analyses.$keys" },
       { field: "analyses.*.primaryMetricKey", to: "registry:geo-analysis-metric-names" },
     ],
@@ -1005,8 +966,6 @@ export const DATASETS = [
   d("geo.content-lifecycle", "data/geo/analyses/content-lifecycle.json", "ledger", "data", "data", "Geo コンテンツの公開ライフサイクルの手書き部分 (contentId ごとのテーマ・記事の slug と題案・公開計画と、公開ゲートの文言。無料面・SNS・有料面の結合とゲートの並びは読み込み口)。読み込みは packages/data-configs/src/geo/content-lifecycle.ts", {
     schema: "config/schema/geo.content-lifecycle.schema.json",
     refs: [
-      { field: "contents.$keys", to: "business-plan.content-opportunities", key: "contentOpportunities[].id" },
-      { field: "baselineAnalysis.contentId", to: "business-plan.content-opportunities", key: "contentOpportunities[].id" },
       { field: "baselineAnalysis.rankingKey", to: "registry:metrics" },
       { field: "baselineAnalysis.metricKeys[]", to: "registry:metrics" },
       { field: "contents.*.themeKeys[]", to: "themes.catalogs", key: "key" },
@@ -1560,6 +1519,17 @@ export const RETIRED = [
   { from: ".claude/config/model-pricing.json", to: "config/model-pricing.json", since: "2026-11-14" },
   { from: "data/business/pilot-board.json", to: "data/business/experiments.json (pilot 欄を持つ実験)", since: "2026-12-03" },
   { from: "data/business/issue-map.json", to: "docs/00_プロジェクト管理/02_事業戦略.md (主イシューと仮説) と data/business/experiments.json (検証)", since: "2026-12-03" },
+  // 事業計画の台帳を KPI の定義 (metrics.json) と KPI ツリーだけにした (2026-12-03)
+  { from: "data/business-plan/plan/catalog.json", to: "docs/00_プロジェクト管理/02_収益化戦略.md (戦略の文書。見出し・ビジョン・原則・収益の層)", since: "2026-12-03" },
+  { from: "data/business-plan/plan/documents.json", to: "戦略の文書 (docs/00_プロジェクト管理/)", since: "2026-12-03" },
+  { from: "data/business-plan/plan/decisions.json", to: "戦略の文書 (docs/00_プロジェクト管理/02_収益化戦略.md)", since: "2026-12-03" },
+  { from: "data/business-plan/plan/events.json", to: ".claude/rules/analytics-event-standards.md (計測イベント)", since: "2026-12-03" },
+  { from: "data/business-plan/plan/initiatives.json", to: "data/business/experiments.json と .claude/todo/improvements.md", since: "2026-12-03" },
+  { from: "data/business-plan/plan/pilot-specs.json", to: "data/geo/analyses/ (analyses.json の分析ごとの定義) と data/business/experiments.json", since: "2026-12-03" },
+  { from: "data/business-plan/plan/content-opportunities.json", to: "data/geo/analyses/ (分析の contentId) と data/products/geo-note-products.json", since: "2026-12-03" },
+  { from: "data/business-plan/plan/m1.json", to: "data/geo/analyses/ (content-lifecycle.json の基準分析) と data/products/geo-note-products.json", since: "2026-12-03" },
+  { from: "data/business-plan/latest.json", to: "(廃止。KPI ツリーは data/business-plan/kpi-tree.json、鮮度は各台帳の更新日)", since: "2026-12-03" },
+  { from: "data/business-plan/history/", to: "(廃止。履歴は git の履歴を読む)", since: "2026-12-03" },
 ];
 
 const BY_ID = new Map(DATASETS.map((ds) => [ds.id, ds]));

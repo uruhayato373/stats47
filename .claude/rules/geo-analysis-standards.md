@@ -237,7 +237,7 @@ Xは必ず該当stageを示す`/geo/<slug>/<NN>/<stage>`へ着地させる。ペ
 
 ## SSOTとR2
 
-- authored分析定義: 台帳 `geo.analyses` (読み込み口の`GEO_ANALYSES`)。サイトの分析追加と、`m1.ts`のSNS・有料商品キャンペーン対象は独立して管理する。
+- authored分析定義: 台帳 `geo.analyses` (読み込み口の`GEO_ANALYSES`)。公開計画は台帳 `geo.content-lifecycle`、有料記事は `products.geo-note-products` に置き、サイトの分析追加とは独立して管理する。
 - 原典GIS: `gis/<provider>/<dataset>/<version>/...`
 - 最終集計: `app/geo/<slug>/item.json`
 - lineage: `app/geo/<slug>/manifest.json`
@@ -268,7 +268,7 @@ npm run geo:audit-analysis
 
 ## 管理画面とagent境界
 
-管理画面`/strategy`は分析定義、入力/補助レイヤー、stage、47県artifact、保存則、最大bytesを読み取り表示する。
+管理画面`/content/geo`は分析定義、公開ライフサイクル、GIS カタログを読み取り表示する。
 生成、編集、投稿、予約、R2 push、子プロセス起動は持たない。
 
 | owner | 責務 |

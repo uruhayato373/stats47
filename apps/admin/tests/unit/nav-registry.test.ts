@@ -33,11 +33,11 @@ describe("nav-registry (左メニューの SSOT)", () => {
     expect(existsSync(path.join(APP_DIR, "domains", "[id]", "page.tsx"))).toBe(true);
   });
 
-  it("戦略のグループは判断の画面だけで、資料 (事業計画の詳細・共通方針・文書) をメニューに出さない", () => {
+  it("戦略のグループは判断の画面だけで、資料 (共通方針・文書) をメニューに出さない", () => {
     const strategy = NAV_GROUPS.find((g) => g.title === "戦略");
     const items = navHrefs(strategy ? [strategy] : []);
     expect(items).toContain("/strategy");
-    for (const reference of ["/strategy/business-plan", "/strategy/policy", "/docs"]) expect(hrefs).not.toContain(reference);
+    for (const reference of ["/strategy/policy", "/docs"]) expect(hrefs).not.toContain(reference);
   });
 
   it("href が重複しない (同じ画面が二重に出ない)", () => {

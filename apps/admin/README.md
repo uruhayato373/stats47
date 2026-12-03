@@ -33,7 +33,7 @@ PORT=5000 npm run admin    # ポート上書き
 | `/channel`                            | 投稿台帳 (X/IG と YouTube 過去実績/pilot 記録)・素材再生・caption・投稿状態・残枠・IG 整合性警告の読み取りビュー                                                                                   |
 | `/data/research`                       | 政府・自治体の公式ダッシュボード、ストーリー、指標・可視化、stats47テーマ接続の読み取り専用ミラー                                                                                                  |
 | `/strategy/status`                      | 経営状況。実験と pilot・施策の同時進行・領域の警告の要約とリンク + 週次メトリクス (60 秒キャッシュ)                                                                                               |
-| `/strategy`                       | 方針。事業計画の題目・事業原則・設計と方針の文書。明細は `/strategy/business-plan` (計画の詳細)・`/content/geo` (Geo 分析)・`/content/geo-posts` (X 企画)・`/product/note-plan` (note 商品) へ割り振った |
+| `/strategy`                        | 方針。収益モデル・AdSense に要る PV・力を入れる領域・実験と文書へのリンク                                                                                                                         |
 | `/site/queues`                    | サイトの是正キュー (ブログ品質・AI 解説・企画キュー・SNS・実験)。旧 経営状況ページの進捗キュー                                                                                                      |
 | `/domains/<id>`                   | 領域の概要 (サイドメニューのグループ名から開く)。判断に使う画面・構えと狙い・タスク・文書・担当エージェント/スキル                                                                                  |
 | `/docs` `/docs/<path>`            | docs/ の全文書を領域ごとに一覧し、本文を表示する (docs/ の外は開かない)                                                                                                                            |
@@ -77,7 +77,7 @@ tests/          unit + integration (Vitest) / e2e (Playwright)
 | 配信素材                 | R2 (`storage.stats47.jp`)                                                                                                | 公開 URL で読む。list しない                                                                                                     |
 | dashboard                | state JSON / metrics CSV / docs md                                                                                       | 読み取り専用ミラー (`lib/server/dashboard.ts`)                                                                                   |
 | 調査カタログ             | `data/themes/research/public-dashboards.json`                                    | 読み取り専用ミラー (`lib/server/dashboard-catalog.ts`)                                                                           |
-| 事業計画                 | `packages/data-configs/src/business-plan/` + `data/business-plan/latest.json`                                            | authored SSOTとderived運用stateの読み取り専用ミラー (`lib/server/business-plan.ts`)                                              |
+| KPI                      | `data/business-plan/kpi-tree.json` (`data/business-plan/plan/metrics.json` から生成)                                       | 派生した KPI ツリーの読み取り専用ミラー (`lib/server/kpi.ts`)                                                                     |
 | 資産列挙                 | `packages/ops/src/media/gallery-collectors.mjs` + `svg-classify.mjs`                                                        | **CI 静的ギャラリーと共有 — 削除禁止**。`lib/server/collectors.ts` (+ .d.ts) 経由で import                                       |
 
 ## SNSのID台帳

@@ -6,7 +6,7 @@ export const GEO_WORK_STATUSES = [
   'candidate',
 ] as const;
 
-/** 作業の状態。事業計画の BusinessPlanWorkStatus と同じ値の並び (geo は business-plan を import しない)。 */
+/** 作業の状態 (ready / in-progress / blocked / gated / candidate)。Geo の分析・商品・公開計画が使う。 */
 export type GeoWorkStatus = (typeof GEO_WORK_STATUSES)[number];
 
 export type GeoContentSurfaceStatus =

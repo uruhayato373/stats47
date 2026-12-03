@@ -40,7 +40,7 @@ Geo企画を一度きりの作業にせず、git TSカタログから無料閲�
 
 ## Phase 1: カタログとGeo証拠
 
-1. `/business-plan-operate`の契約でカタログ整合性を確認する。
+1. `npm run business-plan:check`でKPI定義とGeo分析・公開ライフサイクルの整合性を確認する。
 2. `/build-geo-analysis`の契約で47県artifact、lineage、保存則を再監査する。
 3. canonical、方法、データカタログをGooglebot UAで確認する。
 
@@ -71,17 +71,8 @@ node .claude/scripts/blog/quality-gate.mjs contents/blog/<slug>/article.md
 
 ## Phase 3: X
 
-`/operate-geo-content`で15件の役割比、caption、画像SHA、観測値SHA、canonical着地を監査する。
-
-```bash
-npm run business-plan:export-m1-x
-node .claude/skills/sns/post-x-batch/scripts/lint-x-captions.cjs \
-  --in .local/r2/sns/_queue/business-plan-m1-x.json
-npm run business-plan:render-m1-x-geo
-npm run business-plan:audit-m1-x-geo
-node .claude/skills/sns/post-x-batch/scripts/register-drafts.cjs \
-  --in .local/r2/sns/_queue/business-plan-m1-x.json --sync-draft
-```
+`/operate-geo-content`で役割比、caption、画像SHA、観測値SHA、canonical着地を監査する。
+キューの作り方・レンダ・draft同期の手順は同スキルが正典で、ここに複写しない。
 
 `--publish`時だけ`/publish-x --from-queue --filter-domain geo --content-prefix geo-001-x-`へ渡す。
 Xは`/geo`一覧ではなく、該当分析の県別stage、`/geo/method`、
@@ -124,7 +115,7 @@ mainがdevelopより先行していれば、先にmainをdevelopへ同期する�
 
 | 領域 | owner / skill |
 |---|---|
-| 企画順・停止条件 | business-plan catalog / strategy-advisor |
+| 企画順・停止条件 | 台帳 `geo.content-lifecycle` (`data/geo/analyses/`) / strategy-advisor |
 | GIS原典・分析証拠 | gis-curator / gis-pipeline-runner / `/build-geo-analysis` |
 | ブログ | article-writer → blog-critic → blog-editor |
 | X | x-strategist / sns-renderer / `/operate-geo-content` → `/publish-x` |

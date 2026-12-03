@@ -131,11 +131,6 @@ export const RETENTION_POLICIES = Object.freeze({
     pattern: /^\d{4}-\d{2}-\d{2}-.+\.json$/,
     keep: 20,
   },
-  "business-plan": {
-    directory: datasetDir("business-plan.history"),
-    pattern: /^\d{4}-\d{2}-\d{2}\.json$/,
-    keep: 12,
-  },
   "search-growth-manifests": {
     directory: datasetDir("search-growth.manifests"),
     pattern: /^\d{4}-W\d{2}\.json$/,

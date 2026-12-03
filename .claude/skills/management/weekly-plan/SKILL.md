@@ -116,10 +116,9 @@ primary_agent: strategy-advisor
 
 ```
 調査項目:
-- **事業計画の実行state**: 先に `npm run business-plan:check` と
+- **KPI ツリーと実行の状態**: 先に `npm run business-plan:check` と
   `npm run business-plan:build-state` を実行し、
-  次の行動と開始ゲートは `data/business/domain-stances.json` の構えとゲート・`data/business/experiments.json` の実行中の実験と判定日・`.claude/todo/monthly.md`、計測の鮮度は `data/measurement-cycle/latest.json` の sources と `npm run measurement:status`、イベントの計装状態は `.claude/rules/analytics-event-standards.md` の台帳から読む。`ready` / `in-progress` だけを候補にし、
-  `gated` をMustへ入れる場合はreadinessGateを満たす証拠を明記する。未計測は0へ変換しない。
+  次の行動と開始ゲートは `data/business/domain-stances.json` の構えとゲート・`data/business/experiments.json` の実行中の実験と判定日・`.claude/todo/monthly.md`、計測の鮮度は `data/measurement-cycle/latest.json` の sources と `npm run measurement:status`、イベントの計装状態は `.claude/rules/analytics-event-standards.md` の台帳から読む。開始ゲートを満たしていない施策をMustへ入れる場合は、満たす証拠を明記する。未計測は0へ変換しない。
 - **今月の月次計画（重点テーマ）**: `.claude/todo/monthly.md` の frontmatter `focus_themes` と「構成タスク」を Read
   ```bash
   cat .claude/todo/monthly.md 2>/dev/null || echo "月次計画なし → /monthly-plan の実行を Should で提案"

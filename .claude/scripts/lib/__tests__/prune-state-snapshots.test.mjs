@@ -131,7 +131,7 @@ test("追跡中の日付名 state は必ず寿命 (policy / 恒久宣言 / basel
   const root = resolve(fileURLToPath(new URL("../../../..", import.meta.url)));
   const tracked = execFileSync(
     "git",
-    ["ls-files", "-z", ".claude/state/metrics", "data/business-plan", "data/search-growth", ".claude/skills/analytics", "data"],
+    ["ls-files", "-z", ".claude/state/metrics", "data/search-growth", ".claude/skills/analytics", "data"],
     { cwd: root, encoding: "utf8" },
   )
     .split("\0")

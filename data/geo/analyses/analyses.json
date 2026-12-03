@@ -1,5 +1,8 @@
 {
   "notes": {
+    "population-station-access": [
+      "分析を更新するときの品質条件: 廃駅・データの年度・同じ駅の重複 (駅グループ) を数に入れる前に確かめる。交通の便利さを駅の数だけで断定しない (駅数とアクセスできる人口は別の指標にする)。"
+    ],
     "population-district-change": [
       "Site Geo analysis only. Do not add this to the M1 publication campaign or create SNS products.",
       "backlog GEO-UNUSED-DATA-CONTENT-01 の②。500mメッシュ別将来推計人口(m500r6-24)を区画ごとに5区分へ分け、1kmメッシュ(mesh1000r6-24)へ足し上げて照合する。250m(m250r6)は県別artifactが5MBの上限を超える見込みのため採らない。生成物の検証は packages/gis の district-change.ts。status は R2 反映と本番確認まで in-progress。"

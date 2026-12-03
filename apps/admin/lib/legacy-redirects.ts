@@ -12,6 +12,8 @@ export const LEGACY_REDIRECTS: readonly LegacyRedirect[] = [
   { source: "/dashboard", destination: "/strategy/status" },
   { source: "/revenue", destination: "/strategy/revenue" },
   { source: "/strategy/issue-map", destination: "/strategy" },
+  { source: "/strategy/business-plan", destination: "/strategy" },
+  { source: "/strategy/doc/:id", destination: "/strategy" },
   // 計画 (週次・月次のレビュー記録は計画の隣へ)
   { source: "/strategy/reviews/:cadence(weekly|monthly)", destination: "/plan/reviews/:cadence" },
   // 広告 (旧 アフィリエイト)
@@ -19,13 +21,14 @@ export const LEGACY_REDIRECTS: readonly LegacyRedirect[] = [
   { source: "/affiliate/:page(placements|layout|programs)", destination: "/ads/:page" },
   // 商品
   { source: "/strategy/products", destination: "/product/ledger" },
+  { source: "/product/note-plan", destination: "/product/ledger" },
   { source: "/strategy/competitors", destination: "/product/competitors" },
   // サイト
   { source: "/quality/page-audit", destination: "/site/page-audit" },
   { source: "/quality/layout-review", destination: "/site/layout-review" },
   // チャネル (旧 SNS と、商品の下にあった note・Kindle)
   { source: "/product/status", destination: "/channel/status" },
-  { source: "/sns/geo-plan", destination: "/content/geo-posts" },
+  { source: "/sns/geo-plan", destination: "/content/geo" },
   { source: "/sns", destination: "/channel" },
   { source: "/sns/:id", destination: "/channel/:id" },
   { source: "/buzz-map", destination: "/channel/buzz-map" },
@@ -37,6 +40,7 @@ export const LEGACY_REDIRECTS: readonly LegacyRedirect[] = [
   { source: "/ops/image-templates/:rest*", destination: "/content/image-templates/:rest*" },
   { source: "/ops/image-library", destination: "/content/image-library" },
   { source: "/data/geo", destination: "/content/geo" },
+  { source: "/content/geo-posts", destination: "/content/geo" },
   // データ
   { source: "/research", destination: "/data/research" },
   { source: "/quality/catalog-audit", destination: "/data/catalog-audit" },

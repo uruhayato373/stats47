@@ -176,10 +176,6 @@
           "read": "data/business/experiments.json"
         },
         {
-          "label": "事業計画の state",
-          "read": "data/business-plan/latest.json"
-        },
-        {
           "label": "Cloudflare 月次 snapshot",
           "read": "data/cloudflare/monthly-snapshots"
         },

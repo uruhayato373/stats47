@@ -1,5 +1,4 @@
 import { describe, expect, it } from 'vitest';
-import { BUSINESS_PLAN_M1_X_POSTS } from '../../business-plan/m1';
 import { GEO_ANALYSES, GEO_PUBLISHED_ANALYSES } from '../analyses';
 import {
   GEO_ANALYSIS_SLUGS,
@@ -43,13 +42,11 @@ describe('Geo canonical route projection', () => {
     expect(GEO_PUBLISHED_ANALYSES.map((a) => a.slug)).not.toContain('population-district-change');
     expect(GEO_ANALYSIS_SLUGS).toContain('population-district-change');
   });
-  it('空間分析9投稿は県・途中段階まで特定した索引可能URLに着地する', () => {
-    const posts = BUSINESS_PLAN_M1_X_POSTS.filter(
-      (p) => p.geoRole === 'cross-analysis'
-    );
-    expect(posts).toHaveLength(9);
-    for (const post of posts)
-      expect(resolveGeoStageRoute(post.canonicalUrl)?.kind).toBe('landing');
+  it('索引に載せる途中段階の着地はすべて landing に解決され、重複しない', () => {
+    expect(GEO_STAGE_LANDINGS.length).toBeGreaterThan(0);
+    for (const path of GEO_STAGE_LANDINGS)
+      expect(resolveGeoStageRoute(path)?.kind).toBe('landing');
+    expect(new Set(GEO_STAGE_LANDINGS).size).toBe(GEO_STAGE_LANDINGS.length);
   });
   it('存在しないslug/県/段階を転送で救済しない', () => {
     for (const path of [

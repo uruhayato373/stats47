@@ -58,11 +58,11 @@ npm run weekly:collect   # = scripts/scheduled/weekly-saturday.sh。ログは ~/
 node .claude/scripts/metrics/snapshot-weekly-metrics.mjs [YYYY-Www]
 ```
 
-同じ週次証拠として事業計画stateを検証・記録する。
+同じ週次証拠として KPI ツリーを検証・再生成する (履歴は git の履歴を読む)。
 
 ```bash
 npm run business-plan:check
-npm run business-plan:build-state -- --snapshot
+npm run business-plan:build-state
 ```
 
 計測の鮮度は `data/measurement-cycle/latest.json` の sources と `npm run measurement:status`、イベントの計装状態は `.claude/rules/analytics-event-standards.md` の台帳、次の行動と開始ゲートは `data/business/domain-stances.json` の構えとゲート・`data/business/experiments.json` の実行中の実験と判定日・`.claude/todo/monthly.md` を読み、
@@ -159,7 +159,7 @@ FAIL項目はレビュー本文の`Blockers`へ転記する。レビュー作成
 | noteカード表示 | `npm run note:cards:audit -- --browser-verify --previous data/note/card-visibility-latest.json --output data/note/card-visibility-latest.json` の `summary`。公開HTMLで空の候補はブラウザ描画で確定し、カード前の余分な空段落も検出。ブラウザ検証失敗があれば `--retry-unknown-from <直前report> --output <同report>` で失敗記事だけ再確認。取得・検証失敗は0件扱いしない。スクショは異常時だけ `--screenshots /tmp/note-card-screenshots --max-screenshots 3` で一時取得 |
 | note公開記事の採点 | `npm run note:published:audit` の `summary` (`data/note/published-audit-latest.json`)。公開ページの実物から、型でない本文画像・画像の重複・元データカードの行き先・古い年を記事ごとに採点する。ログイン不要・noteへは書かない。点数の低い記事から是正する |
 | ページUI週次確認 | `data/page-quality/metrics/ui-review-latest.json` (`quality-suite-weekly` の page-quality job が毎週土曜に更新)。`auditGeneratedAt` が当週か、`reviewStatus`、`readCoverage` の読んだ切り出し / 読むべき枚数、agent 指摘件数 (`findings`)、新規の機械検出件数 (`newViolationCount`) を書く。監査が当週に無い・`reviewStatus` が `not-run`/`blocked`・読み残し (`readCoverage.unreadScreens`) がある週は Blockers へ。読み残したページは確認済みに数えない。正典 `.claude/rules/page-quality-standards.md` |
-| 事業計画 | `data/business/domain-stances.json` + `data/business/experiments.json` + `packages/data-configs/src/business-plan/` |
+| 事業計画 | `data/business/domain-stances.json` + `data/business/experiments.json` + `data/business-plan/kpi-tree.json` |
 | モデル使用量 | `npm run model-usage:collect && npm run model-usage:report` → `.claude/state/metrics/model-usage/latest.json` の `proposals` / `canary`。提案は採否だけ決め、frontmatter・workflow は canary 合格を見てから変える (`.claude/rules/model-prompting.md`「継続最適化サイクル」)。canary 未実施で費用の大きい提案は今週の Should に 1 件まで |
 | Kindle | `data/products/kdp/listings.json` + `data/products/sales-ledger.json` + `data/products/kdp-weekly-publication.json` |
 
@@ -208,7 +208,7 @@ Kindle は既刊の売上 (`data/products/sales-ledger.json`) を収益として
 - 課題、繰り返しパターン、学び
 - 来週への申し送り
 - 参照したsnapshot / backlog ID / file
-- 事業計画のready/in-progress、開始ゲート、計測欠損、Go/Pivot/Stop判断
+- 実行中の実験、開始ゲート、計測欠損、Go/Pivot/Stop判断
 - Kindle 既刊の売上 (販売台帳。未計測を 0 にしない)
 - note画像資産 (docs/31 の追跡ファイル数・公開 R2 の欠落。違反があれば契約番号と該当記事を示す。正典 `.claude/rules/note-image-assets.md`)
 - 教材の展開 (展開先ごとの未着手数と前週差。増えた展開先の担当)
@@ -259,7 +259,7 @@ node .claude/scripts/management/check-alert-triage.mjs
 - search-growth候補は最大3件で、未承認候補を`.claude/todo/improvements.md`へ自動追加していない。
 - current-weekの未完了項目を申し送りへ反映している。
 - 判定日を過ぎたマスが、実測で更新されているか、判定不能の理由つきで残っている。
-- 事業計画stateが当週に生成され、未計測・手動・部分計測を区別している。
+- KPI ツリーが metrics.json と一致し、未計測・手動・部分計測を区別している。
 - GSC証拠がfreshで候補がある場合、approve/dismissが最低1件記録されている。
 - 保存先が`data/reviews/weekly/YYYY-Www.md`である。
 - `check-review-cadence.mjs` が error 0 (必須見出し・申し送りの振り分けを含む)。

@@ -27,15 +27,15 @@ PORT=5000 npm run admin    # ポート変更
 | パス | セクション | 内容 |
 |---|---|---|
 | `/` | ホーム | 各領域へのナビ + 件数サマリ (`GET /api/assets/summary`)。領域 id が URL の先頭 (正本 `data/business/domains.json`・旧 URL の転送表 `apps/admin/lib/legacy-redirects.ts`) |
-| `/strategy` `/strategy/status` `/strategy/revenue` | 戦略 | 事業計画とM1 Geo分析・経営状況 (メトリクス + 進捗キュー + 効果測定サマリ + STP戦略。state JSON / md の読み取り専用ミラー・60秒キャッシュ)・AdSense 収益。効果の判定待ちは `/strategy/effects` (KPI ごとに束ねる)。共通方針は `/strategy/policy` |
+| `/strategy` `/strategy/status` `/strategy/revenue` | 戦略 | 方針・領域と構え・経営状況 (メトリクス + 進捗キュー + 効果測定サマリ + STP戦略。state JSON / md の読み取り専用ミラー・60秒キャッシュ)・AdSense 収益。効果の判定待ちは `/strategy/effects` (KPI ごとに束ねる)。共通方針は `/strategy/policy` |
 | `/plan/backlog` `/plan/week` `/plan/month` `/plan/year` | 計画 | TODO 台帳 (`.claude/todo`)。層ごとの URL (旧 `/todo?f=weekly|monthly|annual`)。週次・月次の記録は `/plan/reviews/{weekly,monthly}` |
 | `/ads/results` `/ads/placements` `/ads/layout` `/ads/programs` | 広告 | 成果・掲載先・配置レイアウト (撮影)・提携案件 (旧 `/affiliate*`) |
-| `/product/ledger` `/product/competitors` `/product/note-plan` | 商品 | 商品台帳・競合・note 計画 (旧 `/strategy/products`・`/strategy/competitors`) |
+| `/product/ledger` `/product/competitors` | 商品 | 商品台帳・競合 (旧 `/strategy/products`・`/strategy/competitors`) |
 | `/site/queues` `/site/page-audit` `/site/layout-review` `/site/design-references` | サイト | 進捗キュー・ページ監査・レイアウト確認 (旧 `/quality/page-audit`・`/quality/layout-review`) |
 | `/channel` `/channel/<id>` `/channel/{x,instagram}` | SNS | 投稿ギャラリー (旧 `/sns`・`/sns/<id>`)。ID検索・画像一覧/台帳・caption・投稿状態・残枠を表示し、下書き本文を編集。`/channel/{x,instagram}` は共通コンポーネントをチャネル別に初期絞り込みし Geo role・素材を閲覧。YouTube は過去実績とpilot台帳 |
 | `/channel/status` `/channel/note` `/channel/note/covers` `/channel/kindle` `/channel/kindle/<id>` | note・Kindle | 販売状態 (件数・公開段階)・note 記事台帳 + R2本文所在 + 公開URL・カバー制作 (方針・制作ID・進捗。コピー/題材/根拠の保存、画像の採用/修正の記録)・Kindle の book catalog + manuscripts + KDP 状態。読み取り専用 (カバー制作を除く) |
 | `/channel/buzz-map` | buzz-map | 企画キューと素材生成の read-only gallery (旧 `/buzz-map`) |
-| `/content` `/content/quality` `/content/references` `/content/geo` `/content/geo-posts` | コンテンツ | X / Instagram / note / Kindle の件数・段階・SSOT監査を横断表示、記事品質 (旧 `/product/content-quality`)・参考文献展開・Geo契約 (旧 `/data/geo`)・Geo投稿計画 (旧 `/sns/geo-plan`) |
+| `/content` `/content/quality` `/content/references` `/content/geo` | コンテンツ | X / Instagram / note / Kindle の件数・段階・SSOT監査を横断表示、記事品質 (旧 `/product/content-quality`)・参考文献展開・Geo契約 (旧 `/data/geo`) |
 | `/content/image-library` `/content/image-templates` | 画像 | OGP・リンクカード・ブログSVG (`?format=svg`)・note・SNS・素材の画像、入力、使用先、改善方針 (旧 `/ops/image-library`・`/ops/image-templates`。旧 `/assets`・`/svg` は 2026-10-27 に廃止) と、型の見本 |
 | `/data/research` `/data/catalog-audit` `/data/theme-viewpoints` | データ | 調査カタログ (旧 `/research`)・テーマカタログ監査 (旧 `/quality/catalog-audit`)・テーマ視点 (旧 `/quality/theme-viewpoints`) |
 | `/ops` `/ops/quality` `/ops/workflows` `/ops/agents` | 管理 | workflow健全性・R2鮮度・Claude利用量・agents/skills/memory台帳・8監査の残欠陥と鮮度 (旧 `/quality`) |

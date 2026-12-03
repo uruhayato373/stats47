@@ -622,7 +622,6 @@ jobs:
             data/authenticated data/blog data/ai-content data/affiliate 2>/dev/null || true
           git add data/nsm/weekly-snapshots
           # state:snapshots:prune の削除分 (週次 append する state の古い世代)
-          git add data/business-plan/history 2>/dev/null || true
           git add data/search-growth/manifests 2>/dev/null || true
           # 是正ループの自動再構築物
           git add data/blog/remediation-queue.json 2>/dev/null || true
