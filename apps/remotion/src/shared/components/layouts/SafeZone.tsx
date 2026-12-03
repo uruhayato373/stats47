@@ -12,7 +12,7 @@ interface SafeZoneProps {
 /**
  * SNS セーフゾーンレイアウト
  *
- * Instagram / TikTok 等の UI 要素（いいね、コメント、プロフィール等）が
+ * Instagram 等の UI 要素（いいね、コメント、プロフィール等）が
  * 被らないよう、コンテンツを内側に配置するレイアウト。
  * `showGuides` を true にするとセーフゾーン境界を可視化できる。
  */

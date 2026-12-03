@@ -563,7 +563,6 @@ snapshot の `manifest.json` が `status: error` の週は本節の数値を書�
 | プラットフォーム | 計測投稿数 | インプレッション / 再生数 | いいね |
 |---|---|---|---|
 | X | N | N imp | N |
-| TikTok | N | N views | N |
 | Instagram | N | N reach | N |
 
 最終取得日: YYYY-MM-DD（未取得の場合は「`/update-sns-metrics` 未実行」と記載）

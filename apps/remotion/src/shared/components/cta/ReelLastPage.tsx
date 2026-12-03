@@ -13,7 +13,7 @@ interface ReelLastPageProps {
   siteUrl?: string;
   theme?: ThemeName;
   /** プラットフォーム別バリアント */
-  variant?: "instagram" | "x" | "tiktok";
+  variant?: "instagram" | "x";
 }
 
 /**

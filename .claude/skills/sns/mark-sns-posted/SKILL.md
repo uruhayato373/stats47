@@ -58,7 +58,6 @@ contentType に応じたディレクトリを確認する:
 |---|---|
 | `x/` | `x` |
 | `instagram/` | `instagram` |
-| `tiktok/` | `tiktok` |
 | `note/` | `note` |
 
 ### 3. posts.json に記録
@@ -72,7 +71,7 @@ const now = new Date().toISOString();
 
 // 既存レコードがなければ新規 INSERT
 store.insert({
-  platform: '<platform>',       // 'x' | 'instagram' | 'tiktok' | 'note'
+  platform: '<platform>',       // 'x' | 'instagram' | 'note'
   domain: '<contentType>',      // 'ranking' | 'compare' | 'correlation'
   content_key: '<contentKey>',
   caption: '<caption.txt の内容>',  // あれば

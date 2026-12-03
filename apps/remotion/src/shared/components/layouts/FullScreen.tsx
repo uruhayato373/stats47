@@ -11,7 +11,7 @@ interface FullScreenProps {
 /**
  * 縦型フルスクリーンレイアウト（1080x1920）
  *
- * リール・SNSカード・TikTok 等の縦型コンテンツ用。
+ * リール・SNSカード等の縦型コンテンツ用。
  * テーマに応じた背景色・テキスト色を自動適用する。
  */
 export const FullScreen: React.FC<FullScreenProps> = ({

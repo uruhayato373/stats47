@@ -243,7 +243,7 @@ export const BarChartRaceShortSchema = z.object({
   unit: z.string().optional(),
   topN: z.number().optional(),
   framesPerYear: z.number().optional(),
-  variant: z.enum(["instagram", "x", "tiktok"]).optional(),
+  variant: z.enum(["instagram", "x"]).optional(),
   showSafeAreas: z.boolean().optional(),
   hookText: z.string().max(20).optional(),
   eventLabels: z.any().optional(),
@@ -259,7 +259,7 @@ export const RankingShortSchema = z.object({
   theme: z.enum(["light", "dark"]).optional(),
   meta: z.any().optional(),
   allEntries: z.any().optional(),
-  variant: z.enum(["instagram", "tiktok"]).optional(),
+  variant: z.enum(["instagram"]).optional(),
   showSafeAreas: z.boolean().optional(),
   /** AI 生成フックテキスト（15文字以内）。--props で渡して冒頭シーンに反映 */
   hookText: z.string().max(20).optional(),

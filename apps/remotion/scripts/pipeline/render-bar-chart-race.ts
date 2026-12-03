@@ -125,7 +125,7 @@ async function loadBcrData(
 
 function buildInputProps(
   config: BcrConfig,
-  variant: "instagram" | "x" | "tiktok"
+  variant: "instagram" | "x"
 ): Record<string, unknown> {
   return {
     theme: "dark",
@@ -148,7 +148,7 @@ function buildInputProps(
 
 const PLATFORM_CONFIG: Array<{
   platform: string;
-  variant: "instagram" | "x" | "tiktok";
+  variant: "instagram" | "x";
   compositionId: string;
   outputFile: string;
 }> = [

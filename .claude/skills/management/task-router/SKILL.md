@@ -78,7 +78,7 @@ user-invocable: false
 2. snapshot-exporter + r2-publisher: `/sync-snapshots`
 3. SNS: X は `/post-x` → `/publish-x`、IG は `/generate-instagram-schedule`、動画は `/bar-chart-race` (週次は `/sns-weekly-plan`)
 4. sns-renderer: `/render-sns-stills`
-5. browser-publisher: `/publish-x`, `/publish-tiktok`
+5. browser-publisher: `/publish-x`
 
 ## 判断に迷った場合
 

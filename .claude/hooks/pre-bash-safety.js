@@ -86,7 +86,7 @@ const ADVISORY_PATTERNS = [
     id: "sns-content-standards",
     pattern: /\b(publish-x|post-instagram|post-from-schedule|publish-note)\b/,
     context: [
-      "[sns-content-standards] 頻度上限 (X 1日3本・IG 25/24h)、TikTok 投稿禁止、posts.json は store 経由のみ。",
+      "[sns-content-standards] 頻度上限 (X 1日3本・IG 25/24h)、TikTok・YouTube 投稿禁止、posts.json は store 経由のみ。",
       "投稿は outward-facing。ユーザーの明示指示が無ければ draft / 予約止まりにする。",
       "正典: .claude/rules/sns-content-standards.md",
     ].join("\n"),

@@ -50,7 +50,6 @@ Studio で表示されるデータは `src/utils/preview-data.ts` が提供す�
 | ID | サイズ | 用途 |
 |----|--------|------|
 | `RankingInstagram-Reel` | 1080x1920 | Instagram リール動画 |
-| `RankingShort-TikTok` | 1080x1920 | TikTok リール動画（全47都道府県） |
 | `RankingShort-GES` | 1080x1920 | GES 背景版リール動画 |
 | `RankCard` | 1080x1920 | ランクカード |
 | `RankCard-GES` | 1080x1920 | ランクカード（GES 背景） |
