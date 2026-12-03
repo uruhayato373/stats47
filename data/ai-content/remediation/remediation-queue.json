@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-02T22:10:24.107Z",
+  "generatedAt": "2026-12-03T00:06:47.687Z",
   "gscSnapshot": "2026-W47",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 2624,
-    "done": 1396,
-    "needsRegen": 1228,
+    "done": 1397,
+    "needsRegen": 1227,
     "needsByReason": {
-      "stale-year": 786,
+      "stale-year": 785,
       "missing": 442
     },
     "notEligible": 0,
     "notEligibleByCode": {},
     "doneButUnhealthy": 0,
-    "doneImpressions": 168992,
-    "needsImpressions": 58712,
+    "doneImpressions": 169681,
+    "needsImpressions": 58023,
     "manualEscalationTier": 30,
     "geminiDailyLimit": 3
   },
@@ -750,15 +750,16 @@
       "impressions": 689,
       "clicks": 33,
       "position": 4.37,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Mon, 23 Nov 2026 00:11:35 GMT",
-      "updatedAt": "2026-11-22T23:59:56.897Z",
-      "contentYear": "2024",
-      "dataYear": "2025",
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Wed, 02 Dec 2026 22:23:24 GMT",
+      "updatedAt": "2026-12-02T22:16:20.486Z"
     },
     {
       "rankingKey": "designated-difficult-disease",
@@ -2084,7 +2085,7 @@
       "updatedAt": "2026-11-22T23:59:57.003Z",
       "contentYear": "2024",
       "dataYear": "2025",
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "public-school-closures-cumulative",
