@@ -561,6 +561,6 @@ node .claude/scripts/ai-content/build-ai-content-queue.mjs --no-build --next 40 
   `.claude/scripts/ai-content/__tests__/*.test.mjs`、CI 配線は `pr-quality-check.yml` の AI Content Gate Guard
 - 生成 0 件ゲート: `packages/ai-content/src/services/generation-outcome.ts` (`src/services/__tests__/` にテスト)
 - セッション側の入口: skill `/generate-ai-content` (agent: `ranking-content-author`) / prompt 取得: `build-input.ts --prompt-only`
-- 公開: `.github/workflows/publish-ai-content.yml` (自動化インベントリ参照)
+- 公開: `.github/workflows/publish-ai-content.yml` (一覧は `/ops/workflows`)
 - agent: `ranking-content-author` (生成) / `ranking-content-critic` (審査) / `ranking-publisher` (公開) / `ranking-ui-manager` (UI)
 - 関連 rule: `.claude/rules/metric-config-standards.md` (title/seoTitle) / `blog-quality-standards.md` (ですます調・archetype A) / `evidence-based-judgment.md`

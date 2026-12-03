@@ -846,7 +846,7 @@ export const DATASETS = [
   d("blog.articles-schema", "data/blog/ledger/articles.schema.json", "schema", "site", "data", "上の台帳の JSON Schema"),
   d("blog.winning-pattern-reports", "data/blog/winning-pattern-reports/{date}.md", "report", "site", "data", "ブログの勝ち要因の比較用レポート (analyze-winning-patterns.mjs が書く。最新の状態は data/blog/winning-patterns.json)"),
   d("blog.critic-findings", "data/blog/critic-findings/{date}.jsonl", "series", "site", "data", "ブログの審査 (critic) の BLOCK・MAJOR の指摘。日付ごとに追記し、型ごとに数えて規約・gate への格上げに使う", { retain: "blog-critic-findings" }),
-  d("ci.health", "data/ci/{name}", "state", "ops", "data", "workflow の健全性・R2 の鮮度・認証付き計測の追いつき"),
+  d("ci.health", "data/ci/r2-freshness.json", "state", "ops", "data", "R2 配信データの鮮度 (audit-r2-freshness.mjs が書く)"),
   d("content.quality", "data/content-operations/quality.json", "ledger", "product", "data", "記事と画像の改善方針・目視確認・候補の参照", { schema: "data/content-operations/quality.schema.json" }),
   d("content.quality-schema", "data/content-operations/quality.schema.json", "schema", "product", "data", "記事と画像の改善台帳のJSON Schema"),
   d("content.image-templates-schema", "data/content-operations/image-templates.schema.json", "schema", "ops", "data", "図の型と媒体方針のJSON Schema"),
@@ -1529,6 +1529,11 @@ export const RETIRED = [
   { from: "data/business-plan/plan/m1.json", to: "data/geo/analyses/ (content-lifecycle.json の基準分析) と data/products/geo-note-products.json", since: "2026-12-03" },
   { from: "data/business-plan/latest.json", to: "(廃止。KPI ツリーは data/business-plan/kpi-tree.json、鮮度は各台帳の更新日)", since: "2026-12-03" },
   { from: "data/business-plan/history/", to: "(廃止。履歴は git の履歴を読む)", since: "2026-12-03" },
+  // CI の実行の事実を 1 ファイルにした (2026-12-03)。cron の健全性は workflows.json の workflows[].health
+  { from: "data/ci/workflow-health.json", to: ".local/ci/workflows.json (workflows[].health。GitHub から作り直す手元の写しで git に置かない)", since: "2026-12-03" },
+  { from: ".local/ci/workflow-catalog.json", to: ".local/ci/workflows.json", since: "2026-12-03" },
+  { from: "data/ci/LATEST.md", to: "(廃止。cron の異常は週次監査 ci-health の出力と workflows.json を読む)", since: "2026-12-03" },
+  { from: "data/ci/authenticated-catchup.json", to: "(廃止。読み書きするコードが無かった)", since: "2026-12-03" },
 ];
 
 const BY_ID = new Map(DATASETS.map((ds) => [ds.id, ds]));

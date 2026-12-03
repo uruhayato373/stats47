@@ -22,23 +22,9 @@ PORT=5000 npm run admin    # ポート変更
 
 - **ローカル専用** (127.0.0.1 bind)。デプロイしない。エージェント起動時は `run_in_background: true` + Ready polling。
 
-## 画面 (セクション)
+## 画面
 
-| パス | セクション | 内容 |
-|---|---|---|
-| `/` | ホーム | 各領域へのナビ + 件数サマリ (`GET /api/assets/summary`)。領域 id が URL の先頭 (正本 `data/business/domains.json`・旧 URL の転送表 `apps/admin/lib/legacy-redirects.ts`) |
-| `/strategy` `/strategy/status` `/strategy/revenue` | 戦略 | 方針・領域と構え・経営状況 (メトリクス + 進捗キュー + 効果測定サマリ + STP戦略。state JSON / md の読み取り専用ミラー・60秒キャッシュ)・AdSense 収益。効果の判定待ちは `/strategy/effects` (KPI ごとに束ねる)。共通方針は `/strategy/policy` |
-| `/plan/backlog` `/plan/week` `/plan/month` `/plan/year` | 計画 | TODO 台帳 (`.claude/todo`)。層ごとの URL (旧 `/todo?f=weekly|monthly|annual`)。週次・月次の記録は `/plan/reviews/{weekly,monthly}` |
-| `/ads/results` `/ads/placements` `/ads/layout` `/ads/programs` | 広告 | 成果・掲載先・配置レイアウト (撮影)・提携案件 (旧 `/affiliate*`) |
-| `/product/ledger` `/product/competitors` | 商品 | 商品台帳・競合 (旧 `/strategy/products`・`/strategy/competitors`) |
-| `/site/queues` `/site/page-audit` `/site/layout-review` `/site/design-references` | サイト | 進捗キュー・ページ監査・レイアウト確認 (旧 `/quality/page-audit`・`/quality/layout-review`) |
-| `/channel` `/channel/<id>` `/channel/{x,instagram}` | SNS | 投稿ギャラリー (旧 `/sns`・`/sns/<id>`)。ID検索・画像一覧/台帳・caption・投稿状態・残枠を表示し、下書き本文を編集。`/channel/{x,instagram}` は共通コンポーネントをチャネル別に初期絞り込みし Geo role・素材を閲覧 |
-| `/channel/status` `/channel/note` `/channel/note/covers` `/channel/kindle` `/channel/kindle/<id>` | note・Kindle | 販売状態 (件数・公開段階)・note 記事台帳 + R2本文所在 + 公開URL・カバー制作 (方針・制作ID・進捗。コピー/題材/根拠の保存、画像の採用/修正の記録)・Kindle の book catalog + manuscripts + KDP 状態。読み取り専用 (カバー制作を除く) |
-| `/channel/buzz-map` | buzz-map | 企画キューと素材生成の read-only gallery (旧 `/buzz-map`) |
-| `/content` `/content/quality` `/content/references` `/content/geo` | コンテンツ | X / Instagram / note / Kindle の件数・段階・SSOT監査を横断表示、記事品質 (旧 `/product/content-quality`)・参考文献展開・Geo契約 (旧 `/data/geo`) |
-| `/content/image-library` `/content/image-templates` | 画像 | OGP・リンクカード・ブログSVG (`?format=svg`)・note・SNS・素材の画像、入力、使用先、改善方針 (旧 `/ops/image-library`・`/ops/image-templates`。旧 `/assets`・`/svg` は 2026-10-27 に廃止) と、型の見本 |
-| `/data/research` `/data/catalog-audit` `/data/theme-viewpoints` | データ | 調査カタログ (旧 `/research`)・テーマカタログ監査 (旧 `/quality/catalog-audit`)・テーマ視点 (旧 `/quality/theme-viewpoints`) |
-| `/ops` `/ops/quality` `/ops/workflows` `/ops/agents` | 管理 | workflow健全性・R2鮮度・Claude利用量・agents/skills/memory台帳・8監査の残欠陥と鮮度 (旧 `/quality`) |
+メニューの正本は `data/business/domains.json`。画面の一覧はホーム (`/`) と領域ごとの `/domains/<id>` で見る。ここに複製しない。
 
 ## API
 
@@ -59,7 +45,7 @@ PORT=5000 npm run admin    # ポート変更
 |---|---|
 | SNS 素材ギャラリー閲覧 (動画再生・画像) | 投稿IDのR2画像正本を優先。旧Drive画像・動画も表示 |
 | caption / 予約日時 / 投稿状態の確認・下書き本文編集 | `/channel/{x,instagram}` と `/channel` |
-| Geo role・分析ID・claim metricの確認 | `/content/x` と `/strategy` |
+| Geo role・分析ID・claim metricの確認 | `/channel/x` と `/strategy` |
 | 画像資産の所在・欠落状態の確認 | `/content/image-library` |
 | SVG カタログの分類確認 | `/content/image-library?format=svg` (dark 対応の厳密確認は静的 `build-svg-gallery-tabbed.mjs`) |
 
@@ -84,7 +70,7 @@ PORT=5000 npm run admin    # ポート変更
 
 ## 関連
 
-- 実装: `apps/admin/` (Next.js App Router。app/=18画面+API、lib/content-operations/=正規化・監査、README に構成・ガード詳細)
+- 実装: `apps/admin/` (Next.js App Router。app/=画面+API、lib/content-operations/=正規化・監査、README に構成・ガード詳細)
 - 共有 collector: `packages/ops/src/media/gallery-collectors.mjs` / SVG 分類: `packages/ops/src/media/svg-classify.mjs`
 - CI 静的ギャラリー (collector 共用): `.claude/scripts/ogp/build-image-gallery.mjs` (`--audit` 週次ゲート)
 - 台帳ストア (admin外のwriter用): `packages/ops/src/sns/sns-posts-store.cjs`
@@ -97,4 +83,4 @@ PORT=5000 npm run admin    # ポート変更
 未登録ディレクトリを既存IDに照合・候補登録する入口は `node .claude/scripts/sns/reconcile-materials.mjs --input /tmp/materials.json --report /tmp/plan.json`（既定dry-run、適用は `--apply`）。入力・保全・削除済みの扱いは `apps/admin/README.md`「SNSのID台帳」。
 画像・本文・承認・素材の別名は `posts.json` の同じIDに紐付く。確認用プレビューと投稿用画像を区別し、候補整理だけで予約・公開しない。
 
-記事・画像の改善は同じ台帳を使う3ページで管理する。型の見本は `/content/image-templates`、実画像・元データ・使用先は `/content/image-library`、記事・投稿の改善は `/content/quality`。型の見本は上部の型・媒体切替から1型ずつ確認し、画像詳細から共通ナビで同じ確認位置へ戻れる。旧 `?view=templates` / `?view=articles` は専用ページへ転送し、旧資産・SVG画面は画像ライブラリへ転送する。保存・復元・棚卸し・検査の手順は `apps/admin/README.md`「記事・画像の改善管理」を使う。
+記事・画像の改善は同じ台帳を使う3ページで管理する。型の見本は `/content/image-templates`、実画像・元データ・使用先は `/content/image-library`、記事・投稿の改善は `/content/quality`。型の見本は上部の型・媒体切替から1型ずつ確認し、画像詳細から共通ナビで同じ確認位置へ戻れる。保存・復元・棚卸し・検査の手順は `apps/admin/README.md`「記事・画像の改善管理」を使う。

@@ -107,10 +107,10 @@ export default async function PageQualityAuditPage({
           HTML/RSC肥大化・DOM過剰・リンク重複・広告重複・構造化データ異常・表示速度を継続監視する。
           変更時は影響テンプレートの代表URLだけ、週次は公開対象の全URLを検査する。
           既存のPSI/Cloudflare日次監視とは別系統 (それらは
-          <Link className={LINK} href="/ops">
-            /ops
+          <Link className={LINK} href="/ops/workflows">
+            CI ワークフロー
           </Link>
-          参照)。
+          を参照)。
         </p>
       </PageHeading>
 

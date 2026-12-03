@@ -1,6 +1,6 @@
 import "server-only";
 
-import { datasetDir } from "../../../../config/datasets.mjs";
+import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
 
 import { catalogAuditSummary } from "./catalog-audit";
 import { contentOperations } from "./content-operations";
@@ -263,6 +263,39 @@ export function qualitySummary(): QualitySummary {
       queues,
       queuesWithDefects: queues.filter((x) => (x.defects ?? 0) > 0).length,
     };
+  });
+}
+
+/** R2 配信データの鮮度 (audit-r2-freshness.mjs が書く data/ci/r2-freshness.json の画面で使う部分) */
+export interface R2FreshnessRow {
+  key: string;
+  status: string;
+  ageDays: number | null;
+  maxAgeDays: number | null;
+  why: string | null;
+}
+export interface R2Freshness {
+  generatedAt: string | null;
+  rows: R2FreshnessRow[];
+  problemCount: number;
+}
+
+interface R2FreshnessFile {
+  generatedAt?: string;
+  results?: Array<{ key: string; status?: string; error?: string | null; ageDays?: number | null; maxAgeDays?: number | null; why?: string }>;
+}
+
+export function r2Freshness(): Wrapped<R2Freshness> {
+  return wrap(() => {
+    const d = readJson<R2FreshnessFile>(datasetPath("ci.health"));
+    const rows = (d.results ?? []).map((r) => ({
+      key: r.key,
+      status: r.status ?? (r.error ? "error" : "unknown"),
+      ageDays: r.ageDays ?? null,
+      maxAgeDays: r.maxAgeDays ?? null,
+      why: r.why ?? null,
+    }));
+    return { generatedAt: d.generatedAt ?? null, rows, problemCount: rows.filter((r) => r.status !== "fresh").length };
   });
 }
 

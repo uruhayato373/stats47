@@ -98,6 +98,8 @@ skill、agent、prompt、READMEへ複製しない。
 | 国土数値情報カタログの更新検知 | `ksj-catalog,auto-generated` | `.github/workflows/ksj-catalog-monthly.yml` |
 | 本番デプロイ後スモークテスト (health check / Playwright) の失敗 | `post-deploy-alert,auto-generated` | `.github/workflows/post-deploy-smoke.yml` |
 
+定期監視の domain alert は、日付ごとに Issue を増やさず「1障害=1 open Issue」とし、タイトルへ日付を入れず最新の本文へ置換する。正常復帰を検知した実行で自動 Close する。PR では `npm run test:alert-lifecycle` がこの契約を検査する。PSI・GSC URL Inspection・Cloudflare の生 snapshot は `npm run state:snapshots:prune` でそれぞれ最新 1・7・30 件に限定し、`history.csv`、`LATEST`、queue、台帳は削除しない。
+
 **アラート workflow は自分のラベルを同じ step で ensure する** (`gh label create <name> --force 2>/dev/null || true` → `gh issue create`)。ラベルが未登録だと `gh issue create` が `could not add label` で落ち、**通知が 1 度も飛ばない**。2026-08-12 に `rakuten-alert` 未登録でこれが起き、楽天同期が 9 日間死んでいたことを誰も知らなかった (ログの最終行も真因ではなくラベルエラーになり原因を隠す)。機械検査は `.claude/scripts/lib/__tests__/alert-issue-lifecycle.test.cjs` が workflow を glob で走査して行う。
 
 ### 判定フロー

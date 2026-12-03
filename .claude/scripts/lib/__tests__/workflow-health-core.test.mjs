@@ -311,11 +311,59 @@ test('週次契約の workflow が予定枠から猶予を過ぎても起動し�
   assert.equal(evaluateSchedule('quality-suite-weekly.yml', [lastWeek], Date.parse('2026-11-08T00:00:00Z')).code, 'scheduled_run_stale');
 });
 
-test('API取得はscheduleで絞り込み、eventを判定層まで維持する', async () => {
+test('API取得はscheduleで絞り込み、eventと時刻を判定層まで維持する', async () => {
   const fs = await import('node:fs');
-  const source = fs.readFileSync(new URL('../../ci/audit-workflow-health.mjs', import.meta.url), 'utf8');
-  assert.match(source, /runs\?event=schedule&per_page=/);
-  assert.match(source, /event: r\.event/);
+  const source = fs.readFileSync(new URL('../../ci/workflow-catalog.mjs', import.meta.url), 'utf8');
+  // 全イベントの履歴 (画面用) とは別に、schedule だけを取る (push・手動の run が cron の履歴を押し出さない)
+  assert.match(source, /"--event", "schedule"/);
+  const { toHealthRuns } = await import('../../ci/workflow-catalog.mjs');
+  const [mapped] = toHealthRuns([
+    { databaseId: 7, event: 'schedule', conclusion: 'cancelled', createdAt: '2026-12-01T00:00:00Z', startedAt: '2026-12-01T00:00:05Z', updatedAt: '2026-12-01T01:00:00Z' },
+  ]);
+  assert.deepEqual(mapped, {
+    id: 7,
+    event: 'schedule',
+    conclusion: 'cancelled',
+    createdAt: '2026-12-01T00:00:00Z',
+    runStartedAt: '2026-12-01T00:00:05Z',
+    updatedAt: '2026-12-01T01:00:00Z',
+  });
+});
+
+test('カタログの health は core と同じ規則: 30 分以上走った cancelled は失敗、連続失敗は minStreak で異常', async () => {
+  const { healthOf, judgeHealth } = await import('../../ci/workflow-catalog.mjs');
+  const gh = (id, conclusion, minutes) => ({
+    databaseId: id,
+    event: 'schedule',
+    conclusion,
+    createdAt: '2026-12-01T00:00:00Z',
+    startedAt: '2026-12-01T00:00:00Z',
+    updatedAt: new Date(Date.parse('2026-12-01T00:00:00Z') + minutes * 60000).toISOString(),
+  });
+  const nowMs = Date.parse('2026-12-02T00:00:00Z');
+  // 90 分走って取り消された run (timeout) は失敗。2 回続けば異常
+  const timedOut = healthOf('a.yml', [gh(2, 'cancelled', 90), gh(1, 'failure', 5)], { nowMs, minStreak: 2 });
+  assert.equal(timedOut.failureStreak, 2);
+  assert.equal(timedOut.unhealthy, true);
+  assert.equal('workflow' in timedOut, false);
+  // 直後に潰された cancelled (2 分) は失敗に数えない
+  const superseded = healthOf('a.yml', [gh(2, 'cancelled', 2), gh(1, 'failure', 5)], { nowMs, minStreak: 2 });
+  assert.equal(superseded.failureStreak, 1);
+  assert.equal(superseded.unhealthy, false);
+
+  // 判定: health を持つ workflow だけ数える。cron の取得に失敗した workflow は健全とみなさず ok にならない
+  const wf = (file, health, schedules = [{ cron: '0 0 * * *', jst: '' }]) => ({ file, schedules, ...(health ? { health } : {}) });
+  const good = judgeHealth([wf('a.yml', timedOut), wf('b.yml', superseded), wf('manual.yml', null, [])], []);
+  assert.deepEqual(good.unhealthy.map((r) => r.workflow), ['a.yml']);
+  assert.equal(good.checked, 2);
+  assert.equal(good.ok, false);
+  const clean = judgeHealth([wf('b.yml', superseded)], []);
+  assert.equal(clean.ok, true);
+  const noFetch = judgeHealth([wf('b.yml', superseded), wf('c.yml', null)], [{ file: 'c.yml', kind: 'schedule', error: 'HTTP 502' }]);
+  assert.equal(noFetch.fetchErrors.length, 1);
+  assert.equal(noFetch.ok, false);
+  // 全イベントの履歴の取得失敗 (kind: runs) は cron の健全性に関わらない
+  assert.equal(judgeHealth([wf('b.yml', superseded)], [{ file: 'b.yml', kind: 'runs', error: 'x' }]).ok, true);
 });
 
 // ── isScheduled ──────────────────────────────────────────────────────────────

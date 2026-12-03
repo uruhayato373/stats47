@@ -82,7 +82,7 @@ OAuth scope、必要ロールまで公式リファレンスとローカル `goog
 | code slot定義 | `apps/web/src/lib/google-adsense/constants.ts` |
 | AdSense report契約 | `packages/ops/src/metrics/lib/adsense-report-contract.mjs` |
 | secret / env名 | `config/env-registry.json` |
-| 自動処理の索引 | `docs/01_技術設計/06_自動化インベントリ.md` |
+| 自動処理の方針と手順 | `docs/01_技術設計/06_自動化インベントリ.md` |
 | 生成された監査state | `.claude/state/metrics/google-admin/` |
 
 status、期日、実測件数を本READMEへ複製しない。
@@ -360,9 +360,7 @@ workflow契約:
 3. Environment reviewerが承認する。
 4. applyがlive planを再計算し、一致時だけ計画の件数 (最大10件) を1件ずつ変更・verifyする。
 
-workflow追加時は
-`docs/01_技術設計/06_自動化インベントリ.md`と
-`.github/workflows/README.md`を同じ差分で更新する。
+workflow追加時は yml の冒頭コメントに目的と正典を書き、`npm run ci:workflows` で `.local/ci/workflows.json` を作り直す。手順は`docs/01_技術設計/06_自動化インベントリ.md`。
 
 ### Phase 4: ローカルPlaywrightをresidual専用にする
 
@@ -387,7 +385,7 @@ AdSense unit作成・改名は管理画面で人が行い、その後API invento
 3. `analytics-event-standards.md`の登録方法をAPI-firstへ更新する。
 4. `ga4-analyst.md`の担当外記述をAPI/UI residualへ更新する。
 5. 本README、Playwright認証設計、機能バックログ間の重複を作らない。
-6. workflow追加後だけ自動化インベントリを更新する。
+6. workflow追加後は yml の冒頭コメントを書き、`npm run ci:workflows` を実行する。
 7. 文書変更後に`npm run docs:fix`と`npm run docs:check`を実行する。
 
 ## 人間が行う工程

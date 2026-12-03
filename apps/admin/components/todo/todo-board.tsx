@@ -32,7 +32,6 @@ type Query = TodoQuery & { f?: LayerId };
 
 /**
  * 層ごとの URL (領域 id = URL の先頭)。計画の層は計画の領域、効果の判定待ちは戦略の領域に置く。
- * 旧 URL /todo?f=<層> の転送 (app/todo/page.tsx) もこの表を引く。
  */
 export const LAYER_PATH: Record<LayerId, string> = {
   weekly: "/plan/week",

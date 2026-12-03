@@ -20,31 +20,19 @@ PORT=5000 npm run admin    # ポート上書き
 
 ## 画面
 
-| パス                              | 内容                                                                                                                                                                                               |
-| --------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `/`                               | 導線 + 件数サマリ                                                                                                                                                                                  |
-| `/channel/status`                 | 商品チャネル (note・Kindle) の件数・公開段階。チャネルの定義は `lib/channel-registry.ts`                                                                                                 |
-| `/content`                        | X / Instagram / note / Kindle の制作・公開状態・次アクション・SSOT監査の横断サマリ                                                                                                                 |
-| `/channel/x` `/channel/instagram` | 投稿台帳をチャネル別に初期絞り込み。XはGeo role・分析ID・claim metricも表示                                                                                                                        |
-| `/channel/note`                   | Git記事台帳 (`data/note/articles.json`)・R2本文所在・公開URL・公開ゲートの読み取り専用ミラー。未公開レコードを本文未作成・同題重複・販売条件・カバー・内容レビューで絞り込む。note.comエディタの下書き件数とは区別する |
-| `/channel/note/covers`            | カテゴリ別方針・固定の制作ID・制作状況・公開画像/候補の比較。制作内容を保存してプロンプトと制作仕様を取得し、候補の採用/修正を記録して次の記事へ進む。画像はprivate R2からGET proxyでSHA確認し配信 |
-| `/channel/kindle`                 | Kindle catalog・manuscript・ローカルEPUB/表紙・R2暗号化archive・KDPの下書き/審査中/販売中・価格/ロイヤリティ/KUの読み取り専用ミラー                                                                |
-| `/content/references`             | 解決済みinventoryをranking・survey・theme・area・japan・world・blog・note・Kindle・Instagram・Xへ突合した全展開ポートフォリオ。context-onlyは公式資料単位の補強プールとして別表示         |
-| `/channel`                            | 投稿台帳 (X/IG と撤退前の YouTube 履歴行)・素材再生・caption・投稿状態・残枠・IG 整合性警告の読み取りビュー                                                                                   |
-| `/data/research`                       | 政府・自治体の公式ダッシュボード、ストーリー、指標・可視化、stats47テーマ接続の読み取り専用ミラー                                                                                                  |
-| `/strategy/status`                      | 経営状況。実験と pilot・施策の同時進行・領域の警告の要約とリンク + 週次メトリクス (60 秒キャッシュ)                                                                                               |
-| `/strategy`                        | 方針。収益モデル・AdSense に要る PV・力を入れる領域・実験と文書へのリンク                                                                                                                         |
-| `/site/queues`                    | サイトの是正キュー (ブログ品質・AI 解説・企画キュー・SNS・実験)。旧 経営状況ページの進捗キュー                                                                                                      |
-| `/domains/<id>`                   | 領域の概要 (サイドメニューのグループ名から開く)。判断に使う画面・構えと狙い・タスク・文書・担当エージェント/スキル                                                                                  |
-| `/docs` `/docs/<path>`            | docs/ の全文書を領域ごとに一覧し、本文を表示する (docs/ の外は開かない)                                                                                                                            |
-| `/channel/buzz-map`                       | curated catalog・score・evidence・landing・素材previewの読み取り専用ギャラリー。実行は `/channel/buzz-map` skill                                                                                           |
-| `/ops/agents`                     | agent・skill・CI 無人実行・backlog-loop のモデル/effort 割り当て一覧。正本の frontmatter・workflow・routing policy を表示のたびに読む                                                              |
-| `/ops/mcp`                        | この PC が使う MCP の一覧 (用途・有効か・認証方式・トークンの有無・HTTP サーバーへの `initialize` の応答コード)。設定ファイルを表示のたびに読み、結果は保存しない。用途の正本は `.claude/config/mcp-servers.json`                 |
+メニューの正本は `data/business/domains.json` (`lib/nav-registry.ts` が読む)。画面の一覧はホーム (`/`) と、領域ごとの概要 `/domains/<id>` で見る。ここには複製しない。URL の転送は持たない (旧 URL は 404)。
+
+「管理」領域の画面が読むデータは次のとおり。
+
+- `/ops/workflows`: `.local/ci/workflows.json` (GitHub から作り直す手元の写し。git に置かない)。`npm run ci:workflows` (`.claude/scripts/ci/workflow-catalog.mjs`) が `.github/workflows/*.yml` と GitHub の実行履歴から作る。全 workflow の名前・目的・起動条件・cron・有効/無効・直近の実行と、定期実行のものの健全性 (不発の検出・30 分超の cancelled は失敗に数える) を 1 画面に出す。`preadmin` と週次監査 `ci-health.sh` も同じコマンドを呼ぶ
+- `/ops/quality`: 品質の残欠陥と鮮度、R2 配信データの鮮度
+- `/ops/agents`: agent・skill のモデル/effort 割り当て、Claude の生成ループの費用、エージェントが読む記憶 (`.claude/memory`)
+- `/ops/mac-schedule` `/ops/auth` `/ops/mcp`: Mac の定期実行、ログインと資格情報、MCP の接続状況 (MCP の用途の正本は `.claude/config/mcp-servers.json`)
 
 ## 構成
 
 ```
-app/            管理画面 + api/** (Route Handler) + media/ pilot/ (ローカルファイル配信)
+app/            管理画面 + api/** (Route Handler) + media/ (ローカルファイル配信)
 components/     共有 (console-nav / async-state / media-preview) + ページ別
 components/admin-ui/  組み立て部品 (TableFrame / DataTable / DataGrid / TrendChart / PanelCard / StatCard / StatusBadge / LinkCard。公式 chart.tsx の写しもここ)。layout-primitives.tsx は Stack / Grid / Section
 components/content/note-covers-browser.tsx  shadcn Table + TanStack Table v8で制作ID/分類/状況を検索・比較。表示条件はURLに保持
@@ -72,7 +60,7 @@ tests/          unit + integration (Vitest) / e2e (Playwright)
 | Kindle設計 / 原稿 / 出品 | `products.kindle-books` / `manuscripts/<id>/` / `data/products/kdp/listings.json` / `data/products/kindle-archives.json`              | `/channel/kindle` は突合表示のみ。ローカル成果物とR2 revision、KDP状態を別々に表示                                               |
 | 参考文献展開             | `data/source-inventory/` + Theme/Japan/survey/blog/note/Kindle/SNSの既存SSOT + `contents/blog/`・`docs/31_note記事原稿/` | `/content/references` は制作単位×12チャネルを実行時に重複排除し、context-onlyも全件集約する。原本・OCR・crop・Drive IDは読まない |
 | IG 予約                  | `data/sns/instagram-w*-schedule.json`                                                                                    | adminはposts.jsonとの差分表示だけ。予約agentが更新                                                                               |
-| ローカル素材             | `.local/r2/sns` / `.local/ogp-pilot`                                                                                     | `/media` `/pilot` で配信 (読み取り)                                                                                              |
+| ローカル素材             | `.local/r2/sns` / `.local/ogp-pilot`                                                                                     | `/media` で配信 (読み取り)                                                                                              |
 | X 成功時刻               | `.local/sns-gallery-state.json`                                                                                          | 投稿agentが更新し、adminは残枠表示のために読む                                                                                   |
 | 配信素材                 | R2 (`storage.stats47.jp`)                                                                                                | 公開 URL で読む。list しない                                                                                                     |
 | dashboard                | state JSON / metrics CSV / docs md                                                                                       | 読み取り専用ミラー (`lib/server/dashboard.ts`)                                                                                   |
@@ -82,7 +70,7 @@ tests/          unit + integration (Vitest) / e2e (Playwright)
 
 ## SNSのID台帳
 
-`/channel` と `/content/{x,instagram}` で画像一覧 / 台帳表示を切り替える。IDは既存の `posts.json` を使い、別台帳を作らない。
+`/channel` と `/channel/{x,instagram}` で画像一覧 / 台帳表示を切り替える。IDは既存の `posts.json` を使い、別台帳を作らない。
 ID検索 (`#1109`、`1109,1110,1111`)、本文・キー・template検索、媒体・投稿状態・画像の型の絞り込み、予約順、24件ごとのページ送りに対応。表示条件はURLに保持し、日時はJSTに統一する。
 「展開候補」 (`/channel?scope=candidates`) は予約前の下書きを表示。出どころ（新しい型の追加企画 / 既存素材）、準備状況、型で絞り込み、企画名も検索できる。
 候補の `planning`（企画名・出どころ・整理日・確認用画像の区別・確認事項）と `material_keys`（媒体/ドメイン/元ディレクトリキー）は同じ投稿IDの行に保存する。

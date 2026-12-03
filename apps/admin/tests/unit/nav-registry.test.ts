@@ -79,9 +79,20 @@ describe("nav-registry (左メニューの SSOT)", () => {
     expect(isNavItemActive("/strategy/effects", params(), "/strategy", hrefs)).toBe(false);
   });
 
+  it("メニューの全 href の先頭は領域 id と一致する (check-domains と同じ規則)", () => {
+    for (const d of domainsConfig.domains) {
+      const domainHrefs = d.nav.flatMap((n) =>
+        "href" in n ? [n.href as string] : "children" in n ? (n.children as { href: string }[]).map((c) => c.href) : [],
+      );
+      for (const href of domainHrefs) {
+        expect(href.split("?")[0].split("/")[1], `${d.id}: ${href}`).toBe(d.id);
+      }
+    }
+  });
+
   it("ホームは / だけ", () => {
     expect(isNavItemActive("/", params(), "/", hrefs)).toBe(true);
-    expect(isNavItemActive("/ops", params(), "/", hrefs)).toBe(false);
+    expect(isNavItemActive("/ops/quality", params(), "/", hrefs)).toBe(false);
   });
 
   it("上部バーの現在地は、メニューと同じ判定でグループ ＞ 枝 ＞ ページを返す", () => {

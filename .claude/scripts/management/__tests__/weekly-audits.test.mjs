@@ -88,12 +88,14 @@ test("ランキング整合: 公開データ契約・計算型 ranking・再取�
 
 test("CI の健全性: 監査がどれか 1 つでも異常なら exit 1。成果物が無くても認証付き計測の検査は走る", () => {
   assert.equal(runScript("ci-health").status, 0);
-  for (const failOn of ["audit-workflow-health", "audit-r2-freshness", "check-affiliate-portfolio-freshness", "audit-superseded-dispatches", "measurement/health.mjs"]) {
+  for (const failOn of ["workflow-catalog", "audit-r2-freshness", "check-affiliate-portfolio-freshness", "audit-superseded-dispatches", "measurement/health.mjs"]) {
     assert.equal(runScript("ci-health", { FAIL_ON: failOn }).status, 1, `${failOn} の異常が伝わらない`);
   }
   const noArtifact = runScript("ci-health", { GH_NO_RUN: "1" });
   assert.equal(noArtifact.status, 1, "アフィリエイトの成果物が無いのに通った");
   assert.match(noArtifact.calls, /measurement\/health\.mjs --check/, "成果物が無いと認証付き計測の検査が飛ぶ");
+  // cron の健全性は workflow の手元の写し (.local/ci/workflows.json) と同じ実行で判定し、異常があれば exit 1 にする
+  assert.match(script("ci-health"), /workflow-catalog\.mjs --strict/);
   // 手動の backfill の成果物で週次の成功を偽装しない
   assert.match(script("ci-health"), /gh run list --workflow affiliate-ga4-weekly\.yml --event schedule --status success/);
 });

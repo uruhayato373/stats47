@@ -28,7 +28,7 @@ note.com 記事のライフサイクル管理を担当する専門エージェ�
 - 公開済み URL のトラッキング（記事台帳 `data/note/articles.json` の `status` / `noteUrl` / `publishedAt` を更新し、派生indexを再生成）
 - 公開ワークフロー（投稿確認 → state 記録 → メモリ更新）
 - 記事ステータスの把握（記事台帳の `status` と `body.store` / `body.manifest` で判定。作業コピーの状態は `npm run note:article -- status`）
-- 管理画面 `/content/note` でcatalog / R2本文所在 / 公開状態 / 監査結果を突合確認
+- 管理画面 `/channel/note` でcatalog / R2本文所在 / 公開状態 / 監査結果を突合確認
 - 教材 (参考文献) の note 企画の受け取り (下の節)
 
 ## 担当外（各スキルが担当）
@@ -105,7 +105,7 @@ npm run audit:content-operations
 npx tsx -e 'import {NOTE_ARTICLES} from "./packages/ops/src/note/catalog/index.ts"; for (const a of NOTE_ARTICLES) console.log(a.status,a.vertical,a.key,a.noteUrl??"-")'
 
 # 管理画面（SSOT監査を含む）
-npm run admin  # http://127.0.0.1:4747/content/note
+npm run admin  # http://127.0.0.1:4747/channel/note
 ```
 
 ## 一括公開時の注意
@@ -131,7 +131,7 @@ npm run admin  # http://127.0.0.1:4747/content/note
 - `data/note/articles.json` / `data/note/magazines.json` — 記事台帳とマガジン定義（規約は `.claude/scripts/note/catalog/README.md`）
 - `.claude/scripts/note/note-article.mjs`（`npm run note:article`）— 作業コピーと R2 正本の取り出し・保存・照合
 - `data/note/note-published-urls.json` — 台帳から生成する公開済みURL派生index
-- `http://127.0.0.1:4747/content/note` — note運用の読み取り専用ミラー
+- `http://127.0.0.1:4747/channel/note` — note運用の読み取り専用ミラー
 - `.claude/rules/browser-use-cleanup.md` — 終了時の daemon 停止（note は CDP 接続なので自分の daemon だけ）
 - auto memory `feedback_note_publish_automation.md` — paste 方式の確定知見
 

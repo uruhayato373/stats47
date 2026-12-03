@@ -1,5 +1,5 @@
 {
-  "$comment": "テーマページの指標を選ぶ視点の正本。採用基準 (adoptionCriteria) の定義と、提案・レビューで使う判断規則を持つ。check.kind=machine の規則は packages/data-configs/src/theme-catalog/selection-viewpoints.ts の同名関数が該当を数え、管理画面 /quality/catalog-audit に出す。review の規則は提案文書 (.claude/skills/theme/manage-theme-portfolio/reference/theme-proposal-format.md) の表で人が確かめる。採用基準の id は types.ts の ADOPTION_CRITERIA と JSON Schema の enum と一致させる (selection-viewpoints.test.ts が検査)。",
+  "$comment": "テーマページの指標を選ぶ視点の正本。採用基準 (adoptionCriteria) の定義と、提案・レビューで使う判断規則を持つ。check.kind=machine の規則は packages/data-configs/src/theme-catalog/selection-viewpoints.ts の同名関数が該当を数え、管理画面 /data/catalog-audit に出す。review の規則は提案文書 (.claude/skills/theme/manage-theme-portfolio/reference/theme-proposal-format.md) の表で人が確かめる。採用基準の id は types.ts の ADOPTION_CRITERIA と JSON Schema の enum と一致させる (selection-viewpoints.test.ts が検査)。",
   "version": 1,
   "adoptionCriteria": [
     {

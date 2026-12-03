@@ -25,7 +25,8 @@ const PAGES = [
   { path: "/ads/programs", heading: "アフィリエイト 提携・案件" },
   { path: "/strategy/status", heading: "経営状況" },
   { path: "/ops/quality", heading: "品質" },
-  { path: "/ops", heading: "CI・台帳" },
+  { path: "/ops/workflows", heading: "CI ワークフロー" },
+  { path: "/ops/agents", heading: "エージェントとモデル" },
   { path: "/plan/backlog", heading: "TODO" },
 ] as const;
 
@@ -173,10 +174,9 @@ test.describe("smoke: 管理画面の疎通", () => {
     await expect(page.getByRole("heading", { name: /効果の判定待ち/ }).first()).toBeVisible();
   });
 
-  test("TODO は内部の実行分類を表示せず旧 URL を正規化する", async ({ page }) => {
-    await page.goto("/todo?e=sweep");
+  test("やることは内部の実行分類を表示しない", async ({ page }) => {
+    await page.goto("/plan/backlog");
 
-    await expect(page).toHaveURL(/\/plan\/backlog$/);
     await expect(page.getByRole("heading", { name: "実行", exact: true })).toHaveCount(0);
     await expect(page.getByText(/^実行:/)).toHaveCount(0);
     await expect(page.getByText("確認が必要", { exact: true }).first()).toBeVisible();

@@ -301,7 +301,7 @@ updated: 2026-11-01
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:node --test packages/ops/src/metrics/__tests__/revenue-rollup.test.mjs] [起票:2026-11-14] [領域:管理] [進行中]
 
 - **方針 (2026-11-14 オーナー決定)**: 売上は販売元のレポートの粒度のまま、日 × 商品 × 種類の明細を `data/revenue/daily/<チャネル>-<年月>.json` (台帳 `revenue.daily`・Schema 付き) に持ち、週・月・年は `revenue-rollup.mjs` の集計で作る。明細も git に置く。週次レビューはこの Mac のスケジュール済みタスク (X 返信の承認リストと同じ方式) にし、最後まで自動で進める。計画の全文は `~/.claude/plans/gentle-strolling-tide.md`。
-- **済み (2026-12-02)**: 5 チャネルの明細を取る経路と過去分。週次の判定 (`product-revenue.mjs`・管理画面 `/revenue`・週次 Issue・KPI の有料購入) は明細から出し、明細が週を覆わないときだけ `revenue-history.json` に戻る。集計 `data/revenue/rollup/` と AdSense の明細の書き込みは `measurement-collect-local.sh` が毎週作る。明細の範囲: Kindle 2026-09-03〜 (「ロイヤリティの見積り」の期間指定。画面は約 90 日前までで、それより前は `sales-ledger.json` の月別の確定だけ)・楽天 2026-01-01〜・A8 2026-08-01〜 (stats47 だけの日別は取れないので、サイト別の通算 0 円を根拠に行なし)・AdSense 2026-05-24〜11-21 (08-20〜28 は旧アカウントで記録も API の鍵も無く未計測)・note 2025-12-01〜 (販売履歴。月別の合計が売上 API の締め額と一致することを確かめた)。過去分の入口は `backfill-revenue.mjs`。
+- **済み (2026-12-02)**: 5 チャネルの明細を取る経路と過去分。週次の判定 (`product-revenue.mjs`・管理画面 `/strategy/revenue`・週次 Issue・KPI の有料購入) は明細から出し、明細が週を覆わないときだけ `revenue-history.json` に戻る。集計 `data/strategy/revenue/rollup/` と AdSense の明細の書き込みは `measurement-collect-local.sh` が毎週作る。明細の範囲: Kindle 2026-09-03〜 (「ロイヤリティの見積り」の期間指定。画面は約 90 日前までで、それより前は `sales-ledger.json` の月別の確定だけ)・楽天 2026-01-01〜・A8 2026-08-01〜 (stats47 だけの日別は取れないので、サイト別の通算 0 円を根拠に行なし)・AdSense 2026-05-24〜11-21 (08-20〜28 は旧アカウントで記録も API の鍵も無く未計測)・note 2025-12-01〜 (販売履歴。月別の合計が売上 API の締め額と一致することを確かめた)。過去分の入口は `backfill-revenue.mjs`。
 - **次**:
   1. **AdSense の 11-22 以降**は、土曜の週次 CI が日別の記録を書いたあと、Mac の取得が明細へ入れる。12-05 の取得の後に `data/revenue/daily/adsense-2026-11.json` の範囲が 11-30 まで延びたことを確かめる。
   2. A8 で発生があった月は日に割れず判定不能になる。発生が出たら、案件別 (program-detail) から stats47 の分を日に割れるかを決める。あわせて、週次収益の A8 は確定額を使っていて NSM の定義 (発生額) とずれている (`weekly-revenue.mjs` の a8 の行。明細が週を覆う週は発生額に置き換わる)。
@@ -352,7 +352,7 @@ updated: 2026-11-01
 
 - **済み (2026-11-14・414b30d4e)**: 段 3 として、事業計画の見出しを台帳 business-plan.catalog へ移しました (2026-12-03 に台帳ごと廃止)。
 - **残り (段 2 の続き)**: .claude/todo/todo-standards.md の [領域:X] の行は、まだ「§5 の領域表」を指しています。doboku-note と同じ文の規約なので、両方のリポジトリへ同じ差分を当てて台帳 business.domain-stances を指すように直します。.claude/todo/monthly.md の参照は、次の /monthly-plan の上書きで直します。
-- **残り (段 4)**: 文書の台帳 (business-plan.documents・2026-12-03 に廃止) を 1 本にまとめ、02 §9 と各文書の「関連ドキュメント」を寄せます。/strategy/doc/[id] は /docs/[...path] へ寄せます。/docs と /strategy/policy をナビに載せます。domains.ts の readDocument の基点を引数にして、改善ログ 7 本と週次・月次レビューの全文を管理画面で開けるようにします。
+- **残り (段 4)**: 文書の台帳 (business-plan.documents・2026-12-03 に廃止) を 1 本にまとめ、02 §9 と各文書の「関連ドキュメント」を寄せます。/docs と /strategy/policy をナビに載せます。domains.ts の readDocument の基点を引数にして、改善ログ 7 本と週次・月次レビューの全文を管理画面で開けるようにします。
 - **残り (段 5)**: data/business/monetization.json (収益モデル・ページ種別の責務・ゲート・チャネル配分) と data/business/decisions.json (02 §3.1 の日付つきオーナー決定) を足します。ゲートと行政検証の段階は、STRATEGY-GATE-TABLE-01 と STRATEGY-GATE-ADMIN-PILOT-01 の禁止に従い、聞き取り台帳から導ける値を手で写しません。
 - **残り (段 6)**: data/business/{project,audiences,competitors}.json を足し、01・03・04 と 02 §2.1・§2.2・§3.6 にある重複した表を消します。競合は 03 の版を元にします。
 - **残り (段 7)**: data/business/traffic-roadmap.json を足し、閾値を KPI の id に refs で結びます。
@@ -537,7 +537,7 @@ updated: 2026-11-01
 - **2026-11-30 の棚卸し**: 次の 1 段: 件数最大の 503 (94 件) の原因の特定
 
 - **観測 (2026-11-06 の監査・Issue #1014)**: 対象 9,400 URL で error 164・warning 4,303 (HTML/RSC 肥大化・DOM 過剰・リンク重複・広告重複・構造化データ・画像切れ)。前の受け皿カード `PAGE-QUALITY-ERROR-BACKLOG-01` は既に無い。
-- **次**: 管理画面 `/quality/page-audit` で error を種類別に数え、件数の多い 1 種類から原因を直す。
+- **次**: 管理画面 `/site/page-audit` で error を種類別に数え、件数の多い 1 種類から原因を直す。
 - **進捗 (2026-11-25・5014b5b91)**: 2026-11-20 の全件で error 248 (http_status 96 うち 503 が 94・broken_images 90・duplicate_link_ratio 54・console_errors 6・page_errors 2)。`/geo/datasets/*` 50 件のリンク重複 (モバイルの開閉と右レールが同じ一覧を二重に描画) を直した。デプロイ後の監査で減ったかを確かめる。残り: 503 の 94 件 (`/areas/*/household-food-spending` と `/ranking/*`。再取得は 200 だが 7〜14 秒かかる)、画像切れ 90 件、`/themes`・`/japan`・`/category/energy`・`/category/ict` のリンク重複率 0.3 超 (原因未調査)。`geo-analysis-standards.md` の「狭い画面は本文上部の開閉式一覧」の記述が今回の変更と食い違うので直す。
 - **完了条件**: error が 0 になり、Issue #1014 が自動で閉じる。
 - **内訳 (2026-11-30・R2 `state/page-quality/latest.json` の 11-28 の監査)**: error 129 (11-20 の 248 から減少)。broken_images 90 (すべて blog-article)・html_bytes 14・503 は 11 (94 から減少。県の household-food-spending 10 と themes/education-culture)・console_errors 4・duplicate_link_ratio 4・page_errors 2・dom_nodes 2・-1 1・rsc_bytes 1。**画像切れ 90 件の原因**: 図ごとに暗い表示用の `-dark.svg` を併せて出し (`ResponsiveArticleImage.tsx`・`resolveDarkChartSource`)、暗い版の無い図は読み込みに失敗してから明るい版へ戻す設計。R2 に暗い版の無い図で 404 が出る (例: sme-business-sentiment-regional-gap の 3 枚、rice-spending-quantity-gap-2025 の 1 枚。明るい版は 200)。**次 (判断)**: (a) 暗い版の無い図を作り直して R2 へ出す、(b) 暗い版の有無を記事の図の台帳から引き、無い図では暗い用の img を出さない。(b) なら R2 を触らずに 404 を 0 にできる
@@ -1082,7 +1082,7 @@ updated: 2026-11-01
   7. 見え方が良ければ、残りのランキング記事へ広げる前にオーナーへ確認する。
 - **完了条件**: 型にできるランキング記事の公開版の図が新しい型になり、更新後のページを確かめた。対象と本数は最高気温の結果を見てオーナーと決める。
 - **進捗 (2026-12-02・オーナー決定「データの図すべて」・1 日の上限なし)**: ランキング記事 97 本の本文の図を型 (1080×1350) へ差し替えた。chart-data あり 31 本 (最高気温を含む) と回収記事 66 本。全件で画像・本文不変 (外した図以外)・タグ・公開の 4 検査が通過し、旧 URL→新 URL は `data/note/figure-updates/<key>.json` (台帳 `note.figure-updates`)。回収記事は記事の年の R2 の値から固定コピー (`chart-data.json`・`_meta.source: recovered-fixed-copy`) を作り、本文の 1 位・47 位と照らしてから差し替え、下位5 の画像は外して a-* と同じ 3 枚の構成にした (`plan-recovered-figures.mjs`)。型の不具合 3 点 (長い単位・桁の多い凡例・空の単位。合計特殊出生率は単位を出さない) も直した (4cd380679)。
-- **残り (実行順)**: ① 止めた 7 本: 未公開の下書きがある `recovered-n36624f1c4134` (オーナーが note で下書きを消すか公開するか決める)、本文の 1 位の行の形が違い照合できない 4 本 (`recovered-n04d95ae14bc1`・`recovered-n48dff1df249f`・`recovered-n80e58a01f660`・`recovered-nf962c6702b93`)、地域別の画像が無い `recovered-n5ced125edb74`、本文が 2 回入っている `a-general-households` と `recovered-ncbed56eb7c3d` (後半を外してから差し替える) ② 家計などの図 243 枚: オーナーが `/ops/image-library?q=MOBILE-PILOT-01` の型の候補を採択してから (`NOTE-BODY-QUALITY-PILOT-01`) ③ 段落が単語の途中で切れている記事 (無料ランキング記事 103 本の機械検査で 91 本に候補。見出し風の 1 行も拾うので要確認): 直すかをオーナーが決める ④ 回収記事の R2 の正本の draft.md は旧画像 (下位5 を含む) を指したまま。固定コピーから画像は再現できるが、本文の正本と公開版の差は残る。
+- **残り (実行順)**: ① 止めた 7 本: 未公開の下書きがある `recovered-n36624f1c4134` (オーナーが note で下書きを消すか公開するか決める)、本文の 1 位の行の形が違い照合できない 4 本 (`recovered-n04d95ae14bc1`・`recovered-n48dff1df249f`・`recovered-n80e58a01f660`・`recovered-nf962c6702b93`)、地域別の画像が無い `recovered-n5ced125edb74`、本文が 2 回入っている `a-general-households` と `recovered-ncbed56eb7c3d` (後半を外してから差し替える) ② 家計などの図 243 枚: オーナーが `/content/image-library?q=MOBILE-PILOT-01` の型の候補を採択してから (`NOTE-BODY-QUALITY-PILOT-01`) ③ 段落が単語の途中で切れている記事 (無料ランキング記事 103 本の機械検査で 91 本に候補。見出し風の 1 行も拾うので要確認): 直すかをオーナーが決める ④ 回収記事の R2 の正本の draft.md は旧画像 (下位5 を含む) を指したまま。固定コピーから画像は再現できるが、本文の正本と公開版の差は残る。
 - **2026-11-11 実測 (`npm run note:published:audit`・公開 439 本を公開 API から全件取得・取得失敗 0)**: 無料のランキング記事 103 本のうち、公開版の本文画像が型 (1080×1350) の記事は 0 本。実物は 1080×1080 + 1200×630 が 101 本。103 本のうち 72 本は回収した旧記事 (`recovered-*`) で `chart-data.json` が無く、今の `render-ranking-images.mjs` では作れない (R2 の値と記事の年から固定コピーを作る手順が要る)。旧記事は上位 5 県・下位 5 県の同じ図を 2 か所に貼っており、同じ画像の重複は全体で 111 本。進捗は `data/note/published-audit-latest.json` の `ranking_image_not_type` の本数で追う。
 - **進捗 (2026-12-02 続き)**: 止めた 7 本のうち 5 本を直した。照合の文の形が違った 2 本 (`recovered-n04d95ae14bc1`・`recovered-nf962c6702b93`) と地域別の画像が無いゴルフ (`recovered-n5ced125edb74`) は、固定コピーの 1 位・最下位が本文と一致することを確かめてから見出しで枠を決めて差し替えた。総人口と人口密度の 2 指標の `recovered-ncbed56eb7c3d` は本文の重複ではなかった (定型文の繰り返しを検査が拾った) ので、2 指標分の図を差し替え、固定コピー 2 つを正本に保存した (人口密度の単位は指標定義と同じ「人」。分母 1km²当たりは題名と `denominator` が持つ規約: unit-semantics-standards §4。いったん「人/km²」で出した図は 12-02 に「人」へ差し替え直した)。`a-general-households` は本文が 2 回入っていたので、R2 の正本と一致する前半を残し、後半から「次に読む」の節だけを付け直してから図を差し替えた。**残り 2 本**: `recovered-n48dff1df249f` (日曜大工) は未公開の下書きがあり止めた (`recovered-n36624f1c4134` と同じくオーナーが note で下書きを決める)。`recovered-n80e58a01f660` (1人当たり県民所得 2020 年度) は本文の値 (東京都 5,214・沖縄県 2,167 千円) が今の R2 (5,204・2,179) と違う (県民経済計算の改訂とみられる) ので、図だけ新しい値にすると本文と食い違うため差し替えない。本文の数値ごと直すかはオーナーが決める。
 
@@ -1197,7 +1197,7 @@ updated: 2026-11-01
 ### [STRATEGY-GATE-TABLE-01] 事業戦略 §5 のゲート表6行の通過・未達を管理画面に並べる
 タグ: [収益化] [種類:改善] [実行:sweep] [検証:npm run test -w apps/admin] [起票:2026-10-27] [領域:戦略] [待ち:判断]
 
-- **済み (2026-11-14・43aba4052)**: `/dashboard` の「今週の判断」に事業戦略 §5 のゲート表6行を「通過・未達・判定元なし」で並べた。
+- **済み (2026-11-14・43aba4052)**: `/strategy/status` の「今週の判断」に事業戦略 §5 のゲート表6行を「通過・未達・判定元なし」で並べた。
 - **残り (判断)**: トラフィック拡大の行は、何をもって通過とするかが未決なので「判定元なし」のままである。選択肢は、(a) 事業戦略 §6の T1〜T4 の表の閾値と KPI `site-pageviews` (`data/measurement-cycle/latest.json`) を比べて現在の段階を出す判定関数を `.claude/scripts/metrics/lib/` に作り、画面はその結果を読む、(b) この行は手順の規則であって通過・未達を持たないと決め、「判定元なし」を恒久の表示にする、の2つ。推奨は (a) で、根拠は、閾値 (月3万・10万・30万・100万 PV) と 28日 PV の実測がどちらも既に記録されており、判定関数を画面の外に置けばカードの禁止事項 (画面側で判定を作らない) を守れるからである。ただし「通過」をどの段階の達成とするかはオーナーが決める。
 - **残り (判断)**: pilot ボードに合格・撤退の基準の列を出す (追記③)。基準がどの pilot カードにも事業戦略にも書かれていないので、オーナーが pilot ごとの合格・撤退の基準を決め、`data/business/experiments.json の pilot 欄` に項目を足すか事業戦略に書く。画面はそれを読むだけにする。
 - **残り**: 商品横展開と B2B基盤の行は `STRATEGY-GATE-ADMIN-PILOT-01` が判定元を作ったら、`apps/admin/lib/strategy-gates.ts` の `SOURCES` の2行をその判定につなぐ。
@@ -1255,6 +1255,7 @@ updated: 2026-11-01
 - **確かめ方**: `--dry-run` の件数が11-11の実測 (違う1,606・同じ1,591) と大きく違わない。書いた後に `node .claude/scripts/note/update-published-navigation.mjs --slug recovered-n581a1409b2c9` (dry-run) を流し、トップ・`/ranking/final-education-university-graduate-school-ratio`・`/blog/university-advancement-capacity` のカードで公開後の検証が落ちない。
 - **完了条件**: ブログのサムネイル工程が週次で成功し、リンクカード台帳が配信物と一致している (ranking分の条件は `990e1d6b9` で不要になった)。
 - **2026-11-30 の確認**: 11-28 の週次監査 (run 46084997983) の欠落は ranking-ogp の 1 件 (commercial-and-neighborhood-commercial-area-ratio) だけ。11-30 に本番の og:image を GET すると 200 (last-modified 10-30)。手元の監査は R2 のランキング一覧を持たず 30 件しか調べられないので再現できない。12-05 の週次監査で同じ 1 件が残るかを見る。残れば監査が probe する URL と og:image の URL の違いを調べる
+- **2026-12-03 の観測**: `quality-suite-weekly.yml` は 5 回続けて失敗している (最後の成功 2026-10-25)。11-28 の run 46084997983 も段「OGP image audit (self-heal)」が exit 1 で落ちた。`/ops/workflows` の「cron の異常」に出る。
 
 ### [BLOG-AUTOMOTIVE-BIRTHDEATH-FOLLOWUP-01] 自動車産業の記事の題名と中身のずれ、出生と死亡の記事に残る critic の MAJOR 6 件を直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-26] [領域:サイト]
@@ -1501,6 +1502,7 @@ updated: 2026-11-01
 - **確認 (2026-11-27)**: 11-26 に観測した React の key の警告 (`RankingKeyPageClient`) は、dev で `/ranking/total-population`・`/ranking/actual-overnight-guests` を開き直しても出なかった。11-26 に市区町村へのリンクを共通の切り替えに替えたときに消えたと見ている。再び出たら同じ手順で調べる。
 - **追加 (2026-11-26・本番デプロイ 45817142016 の後のスモークテスト run 45820304500)**: `/themes/education-culture` の selection-controls が 1 回落ちて再実行で通った (不安定)。続けて落ちるなら原因を調べる。`/geo` のレールと `/areas` の失敗は、どちらも 11-20 の意図した変更にテストが追従していなかったので、2026-11-27 にテストを直した。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本・公開。理由: 11-24 オーナー決定「A」
+- **追補 (2026-12-03・管理画面)**: `npm run test:e2e -w apps/admin` の全体の実行で、1 回に 1 件ほど React のハイドレーションの不一致が WebServer のログに出る (テストは通る。2 回の実行の両方で出て、変更前から出ていた)。差分は上部バー `SiteHeader` のパンくずで、サーバーは 1 項目、ブラウザは `/domains/plan` へのリンクを先頭にした 2 項目を描いている (`navTrail` がサーバーとブラウザで違う現在地を返している)。`/plan/no-such-page` と変えた 6 画面では再現しなかった。どのテストの画面かを `PWDEBUG` か `DEBUG=pw:browser` でログに URL を出して特定し、`navTrail` に渡す pathname / searchParams の食い違いを直す。完了条件: e2e の全体の実行で Hydration の行が 0。
 
 ### [BLOG-FIGURE-FOLLOWUP-01] ブログの図の型に残る不具合 (第 3 波の実行で見つけた分)
 タグ: [コンテンツ品質] [種類:不具合] [実行:sweep] [起票:2026-11-14]
@@ -1615,6 +1617,7 @@ updated: 2026-11-01
 - **追補 (2026-11-30)**: `npm run check-datasets -- --refs` が `data/sns/buzz-map/specs` の市区町村コード 01695〜01700 の参照切れを警告する
 - **追補 (2026-11-30)**: ① `deploy-workers.yml` の ingest-changed-metrics は external の指標を除かず `data-refresh.yml` へ渡すので、external の定義だけの反映で全件 skip の失敗になる (コードの読み取り。未実行) ② `data/metrics/` の 14 本の `provenance.restore` が実在しない `.claude/scripts/open-data/ingest-metric.mjs` を指す (実体は `packages/ops/src/open-data/ingest-metric.mjs`)
 - **追補 (2026-11-30・毎日のタスクの統合)**: ① memory `project_page_quality_ui_review.md` が旧ジョブ `com.stats47.sns-image-review` (日曜 07:30) のまま ② `local-environment.md` の「上限 15 分で終了」は Mac の実装に見当たらない ③ 朝の入り直しは「期限切れ」だけが条件で、A8 は期限を持たず事前確認が常に「確認できない」なので入り直されない (変えるなら `RELOGIN_STATES` に unknown を足すが、毎朝ブラウザが開く)
+- **追補 (2026-12-03・CI ワークフローの画面で定期実行の異常として出た 2 本)**: ① `affiliate-ga4-weekly.yml` が 10 回続けて失敗 (最後の成功 2026-10-26)。run 46569959773 の fetch の段は「snapshot が無い」で終わる。GA4 の取得が snapshot を書けていない原因 (サービスアカウントの鍵の Secret か、取得の失敗か) を `gh run view 46569959773 --log-failed` で切り分ける。② `post-deploy-smoke.yml` が 2 回続けて失敗 (最後の成功 2026-11-14)。run 46099991961 で `tests/smoke/rail-layout.spec.ts:84`「共通レールの全境界と左メニュー開閉」が /・/ranking/total-population・/blog/prefecture-salary-gap-career で落ちる。本番の画面が変わったのか、検査が古いのかを `gh run view 46099991961 --log-failed` と本番の画面で確かめる。どちらも `/ops/workflows` の「cron の異常」で見える。
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
@@ -2135,9 +2138,9 @@ updated: 2026-11-01
 - **旧ID**: `NOTE-ARTICLE-QUALITY-PILOT-01` (2026-10-18 改名。調査記録 `data/note/evidence/note-article-quality-audit-20261016.json` は旧IDのまま)
 - **owner**: note-manager（本文・導線と公開段取り）/ chart-author（決定的な統計図）
 - **調査と方針**: 上記 evidence、`docs/30_note記事企画/note戦略.md`「本文品質の改善方針」。既存note画像是正の実行単位として `MEDIA-AFFILIATE-RELEASE-01` ④へ接続する。カバーの残計画は `NOTE-COVER-IMAGEGEN-ROLLOUT-01`。
-- **済み (〜2026-11-02)**: 管理画面 `/ops/image-templates`・`/ops/image-library`・`/product/content-quality` と R2 保存・照合・復元の基盤は実装済み (契約は `apps/admin/README.md`)。
-- **画像型の再開地点**: `/ops/image-library?q=MOBILE-PILOT-01` の6候補（ランキング・地理形状地図・散布図を各2枚）を採択・修正し、型の方針を確定する。家計は固定した検討見本の表示と候補採用を分け、`candidateMatches=false` で隠さず4媒体に表示できるようにする。note2記事の色の説明・順位・30℃未満の記述の矛盾、散布図2記事の過去入力復元の確証を解決してから公開する。その後に全件を標準適合・再生成・個別判断・入力不足へ分類する。青の統一・旧候補再確認・未登録媒体の試作も継続。
-- **分類の再開地点**: `/ops/image-library?queue=classification` と `/ops/image-templates?template=table&medium=compare&purpose=ranking`。SNSの未分類347枚 (旧Drive原本の取得・照合待ち215・保存原本の記録なし129・現行型に確定できない3) を継続する。分類履歴・個別方針は `data/content-operations/quality.json` の画像レコード、noteカバーは既存専用台帳。分類の確定と品質合格・公開採用を混同しない。
+- **済み (〜2026-11-02)**: 管理画面 `/content/image-templates`・`/content/image-library`・`/content/quality` と R2 保存・照合・復元の基盤は実装済み (契約は `apps/admin/README.md`)。
+- **画像型の再開地点**: `/content/image-library?q=MOBILE-PILOT-01` の6候補（ランキング・地理形状地図・散布図を各2枚）を採択・修正し、型の方針を確定する。家計は固定した検討見本の表示と候補採用を分け、`candidateMatches=false` で隠さず4媒体に表示できるようにする。note2記事の色の説明・順位・30℃未満の記述の矛盾、散布図2記事の過去入力復元の確証を解決してから公開する。その後に全件を標準適合・再生成・個別判断・入力不足へ分類する。青の統一・旧候補再確認・未登録媒体の試作も継続。
+- **分類の再開地点**: `/content/image-library?queue=classification` と `/content/image-templates?template=table&medium=compare&purpose=ranking`。SNSの未分類347枚 (旧Drive原本の取得・照合待ち215・保存原本の記録なし129・現行型に確定できない3) を継続する。分類履歴・個別方針は `data/content-operations/quality.json` の画像レコード、noteカバーは既存専用台帳。分類の確定と品質合格・公開採用を混同しない。
 - **保全の残作業**: `data/content-operations/live/image-migration.json` (正本は private R2、`npm run media:state:pull`) の未取得をDrive接続端末で `media:migrate -- --all --verify-existing --apply` により再開する。不一致は元ハッシュの画像を回収するまで停止。note-only本文回収は `NOTE-BODY-RECOVERY-01`。元データ未保全の図は値を推定せず入力を回収する。台帳上の保存記録は全記事の固定数値・図版入力が揃う保証ではない (根拠は evidence の `imageReproducibility`)。
 - **対象候補（3記事ずつ・試作の上限）**: ①`recovered-n80e58a01f660`・`recovered-nf962c6702b93`・`recovered-n023501038bd5`。②`a-kakei-aichi`・`recovered-n03e45e40d3a7`・`d-geo-ipss-prefecture-map`。
 - **次・実行順**: ①stats47の最新完全な期間集計を取得し、対象・維持記事・既存下書き・最近のカバー変更時刻を固定する (取得失敗を古い正常値で隠さない)。②前半3記事の旧図と候補を390px/320pxで比較する。③見出しと図の対応、短い導入、記事末の出典、主CTA1つ＋副最大2つを本文差分として提示する。④後半3記事へ型を適用し、マガジンの実所属と読む順を確認する。⑤承認された記事だけ保存・公開し、同じURLで図とカードの表示・クリック先を読み戻す。

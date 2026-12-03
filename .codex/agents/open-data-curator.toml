@@ -78,7 +78,7 @@ npm run geo:check-data-catalog                          # KSJ 参照を触った
 - dataset ファイルは 1 ファイル 300 行超 or 同一 source 20 dataset 超で分割する。
 - 月次監査の自動化は手動運用 2 回以上の後に判断する。自動化する場合は決定的な URL・更新日・
   カタログ diff のみを GitHub Actions で検査し、LLM 調査を cron 実行しない。追加時は
-  `docs/01_技術設計/06_自動化インベントリ.md` を更新する。
+  yml の冒頭コメントを書き、`npm run ci:workflows` を実行する (手順は `docs/01_技術設計/06_自動化インベントリ.md`)。
 
 ## 引き渡しフォーマット (実装 agent へ渡す情報)
 

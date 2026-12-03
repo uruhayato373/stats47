@@ -1,10 +1,10 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 
-import { datasetDir } from "../../../../config/datasets.mjs";
+import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
 import { cleanupFixtureRoot, makeFixtureRoot } from "../helpers/fixture-root";
 
 /**
- * 管理 4 ページのサーバー層 (ads / revenue / quality / ops-ledger)。
+ * 管理ページのサーバー層 (ads / revenue / quality / workflows / claude-usage / agent-memory)。
  *
  * ★各モジュールで必ず 2 方向を見る:
  *   ①正常系の集計値が意図どおりか ②ファイル欠損で throw せず {error} に畳むか。
@@ -210,46 +210,157 @@ describe("quality server", () => {
   });
 });
 
-describe("ops-ledger server", () => {
+describe("workflows server (.local/ci/workflows.json)", () => {
   let root: string;
   afterEach(() => root && cleanupFixtureRoot(root));
 
-  it("不健全な workflow を先頭に並べ、台帳は frontmatter だけ読む", async () => {
-    root = makeFixtureRoot({
-      stateFiles: {
-        "data/ci/workflow-health.json": JSON.stringify({
-          generatedAt: "2026-08-18T00:00:00.000Z",
-          checked: 3,
-          results: [
-            { workflow: "ok.yml", unhealthy: false, failureStreak: 0, everSucceeded: true },
-            { workflow: "bad.yml", unhealthy: true, failureStreak: 12, everSucceeded: false },
-            { workflow: "warn.yml", unhealthy: true, failureStreak: 2, everSucceeded: true },
-          ],
-        }),
-        [`${datasetDir("agent.memory")}/alpha.md`]:
-          "---\nname: alpha\ndescription: A の記憶\nmetadata:\n  type: project\n---\n\n" + "本文".repeat(5000),
-      },
-    });
-    const { opsSummary } = await load(root, "@/lib/server/ops-ledger");
-    const d = opsSummary();
-
-    expect(d.ci.unhealthyCount).toBe(2);
-    expect(d.ci.workflows.map((w: any) => w.workflow)).toEqual(["bad.yml", "warn.yml", "ok.yml"]);
-
-    expect(d.memories).toEqual([expect.objectContaining({ name: "alpha", description: "A の記憶" })]);
-    // 本文は読み込んでいない (description は frontmatter 由来で 200 字以内)
-    expect(d.memories[0].description.length).toBeLessThanOrEqual(200);
-    expect(JSON.stringify(d.memories)).not.toContain("本文本文");
-    // agents / skills は /ops/agents (agent-models.ts) が持つ。同じ一覧を 2 画面で描かない
-    expect(d).not.toHaveProperty("agents");
-    expect(d).not.toHaveProperty("skills");
+  const entry = (file: string, health?: Record<string, unknown>) => ({
+    file,
+    name: file,
+    purpose: null,
+    triggers: ["schedule"],
+    schedules: [{ cron: "0 0 * * *", jst: "毎日 09:00" }],
+    state: "active",
+    runs: [],
+    last: null,
+    lastSuccessAt: null,
+    failureStreak: 0,
+    successRate: null,
+    inspected: 0,
+    ...(health ? { health } : {}),
   });
 
-  it("CI state が無くても {error} に畳む", async () => {
+  it("手元の写し .local/ci/workflows.json を読み、cron の健全性は health から区分と理由にする", async () => {
+    root = makeFixtureRoot({
+      stateFiles: {
+        [".local/ci/workflows.json"]: JSON.stringify({
+          generatedAt: "2026-12-03T00:00:00.000Z",
+          perWorkflow: 10,
+          scheduleRuns: 12,
+          minStreak: 2,
+          errors: [],
+          workflows: [
+            entry("ok.yml", { unhealthy: false, failureStreak: 0, runsInspected: 12, schedule: null }),
+            entry("bad.yml", { unhealthy: true, failureStreak: 3, runsInspected: 12, schedule: null }),
+            entry("stale.yml", { unhealthy: true, failureStreak: 0, runsInspected: 5, schedule: { code: "scheduled_run_stale" } }),
+            entry("nofetch.yml"),
+            { ...entry("manual.yml"), schedules: [] },
+          ],
+        }),
+      },
+    });
+    const { workflowCatalog, healthState, healthReason } = await load(root, "@/lib/server/workflows");
+    const v = workflowCatalog();
+    const byFile = (f: string) => v.workflows.find((w: any) => w.file === f);
+
+    expect(v.workflows.map((w: any) => healthState(w))).toEqual(["healthy", "unhealthy", "unhealthy", "unknown", "unknown"]);
+    expect(healthReason(byFile("bad.yml"), 2)).toContain("3 回連続で失敗");
+    expect(healthReason(byFile("stale.yml"), 2)).toContain("予定の枠に定期実行が起動していない");
+    expect(healthReason(byFile("ok.yml"), 2)).toContain("12 回");
+    // 取得に失敗した cron は健全とは言わない。cron が無いものは判定の対象外と言い分ける
+    expect(healthReason(byFile("nofetch.yml"), 2)).toContain("取得に失敗");
+    expect(healthReason(byFile("manual.yml"), 2)).toContain("定期実行が無い");
+  });
+
+  it("まだ書かれていなければ null (画面は実行コマンドを案内する)、壊れた JSON は {error} に畳む", async () => {
     root = makeFixtureRoot({});
-    const { opsSummary } = await load(root, "@/lib/server/ops-ledger");
-    const d = opsSummary();
-    expect(d.ci).toHaveProperty("error");
-    expect(d.usage).toHaveProperty("error");
+    const missing = await load(root, "@/lib/server/workflows");
+    expect(missing.workflowCatalog()).toBeNull();
+    cleanupFixtureRoot(root);
+    root = makeFixtureRoot({ stateFiles: { [".local/ci/workflows.json"]: "{" } });
+    const broken = await load(root, "@/lib/server/workflows");
+    expect(broken.workflowCatalog()).toHaveProperty("error");
+  });
+});
+
+describe("r2Freshness (quality server)", () => {
+  let root: string;
+  afterEach(() => root && cleanupFixtureRoot(root));
+
+  it("fresh 以外は鮮度切れに数える (読めなかった key を健全と混同しない)", async () => {
+    root = makeFixtureRoot({
+      stateFiles: {
+        [datasetPath("ci.health")]: JSON.stringify({
+          generatedAt: "2026-12-03T00:00:00.000Z",
+          results: [
+            { key: "a.json", status: "fresh", ageDays: 1, maxAgeDays: 14, why: "A の書き手" },
+            { key: "b.json", status: "stale", ageDays: 30, maxAgeDays: 14 },
+            { key: "c.json", error: "HTTP 404", ageDays: null, maxAgeDays: 10 },
+          ],
+        }),
+      },
+    });
+    const { r2Freshness } = await load(root, "@/lib/server/quality");
+    const d = r2Freshness();
+    expect(d.problemCount).toBe(2);
+    expect(d.rows.map((r: any) => r.status)).toEqual(["fresh", "stale", "error"]);
+    expect(d.rows[0].why).toBe("A の書き手");
+  });
+
+  it("ファイルが無くても throw せず {error} に畳む", async () => {
+    root = makeFixtureRoot({});
+    const { r2Freshness } = await load(root, "@/lib/server/quality");
+    expect(r2Freshness()).toHaveProperty("error");
+  });
+});
+
+describe("claude-usage server", () => {
+  let root: string;
+  afterEach(() => root && cleanupFixtureRoot(root));
+
+  it("history.csv を新しい順の run と日次の推移 (古い順) にする", async () => {
+    root = makeFixtureRoot({
+      stateFiles: {
+        [`${datasetDir("claude.usage")}/history.csv`]: [
+          "date,workflow,run_id,limit,items,turns,duration_ms,cost_usd,is_error",
+          "2026-12-01,blog,1,1,1,3,60000,1.234,0",
+          "2026-12-01,ai-content,2,5,4,3,120000,2.005,1",
+          "2026-12-02,blog,3,1,0,3,60000,,0",
+        ].join("\n"),
+      },
+    });
+    const { claudeUsage } = await load(root, "@/lib/server/claude-usage");
+    const d = claudeUsage();
+    expect(d.runs.map((r: any) => r.date)).toEqual(["2026-12-02", "2026-12-01", "2026-12-01"]);
+    // 費用が空の run は 0 と区別して null で持ち、日次の合計には 0 として足す
+    expect(d.runs[0].costUsd).toBeNull();
+    expect(d.runs[1].isError).toBe(true);
+    expect(d.daily).toEqual([
+      { date: "2026-12-01", cost: 3.24, items: 5, runs: 2 },
+      { date: "2026-12-02", cost: 0, items: 0, runs: 1 },
+    ]);
+  });
+
+  it("history.csv が無ければ {error} に畳む", async () => {
+    root = makeFixtureRoot({});
+    const { claudeUsage } = await load(root, "@/lib/server/claude-usage");
+    expect(claudeUsage()).toHaveProperty("error");
+  });
+});
+
+describe("agent-memory server", () => {
+  let root: string;
+  afterEach(() => root && cleanupFixtureRoot(root));
+
+  it("記憶は frontmatter だけ読む (本文・索引の MEMORY は読まない)", async () => {
+    root = makeFixtureRoot({
+      stateFiles: {
+        [`${datasetDir("agent.memory")}/alpha.md`]:
+          "---\nname: alpha\ndescription: A の記憶\nmetadata:\n  type: project\n---\n\n" + "本文".repeat(5000),
+        [`${datasetDir("agent.memory")}/MEMORY.md`]: "---\nname: MEMORY\n---\n索引",
+      },
+    });
+    const { agentMemories } = await load(root, "@/lib/server/agent-memory");
+    const d = agentMemories();
+    expect(d).toEqual([expect.objectContaining({ name: "alpha", description: "A の記憶" })]);
+    // 本文は読み込んでいない (description は frontmatter 由来で 200 字以内)
+    expect(d[0].description.length).toBeLessThanOrEqual(200);
+    expect(JSON.stringify(d)).not.toContain("本文本文");
+  });
+
+  it("記憶の置き場が無ければ空の一覧", async () => {
+    root = makeFixtureRoot({});
+    const { agentMemories } = await load(root, "@/lib/server/agent-memory");
+    expect(agentMemories()).toEqual([]);
   });
 });

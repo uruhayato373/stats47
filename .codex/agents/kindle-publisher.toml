@@ -48,7 +48,7 @@ stats47 の統計データを Amazon KDP 向け電子書籍 (EPUB3) として量
   `kindle-publishing-standards.md`「既刊の点検と改訂」。トークンを使う段ほど対象を絞る: ① `npm run kindle:quality` (機械・0 トークン)
   ② `capture-figures.mjs` → Haiku (印の付いた図だけ・評価済みの図は sha256 で飛ばす) ③ `notebooklm-review.ts` (1 冊 1 notebook)。
   改訂の版は `/channel/kindle/<id>?version=<版>` で見比べ、全県表を付けた版は `capture-pages.mjs` で改ページの取り残し 0 を確かめてから渡す。
-- `/content/kindle` でcatalog / manuscripts / `.local` EPUB・表紙 / KDP listingの集合と状態を確認し、
+- `/channel/kindle` でcatalog / manuscripts / `.local` EPUB・表紙 / KDP listingの集合と状態を確認し、
   `npm run audit:content-operations` がerror 0であることを出品前の横断ゲートにする。
 
 ## 委譲
@@ -92,5 +92,5 @@ BEHAVIOR CONTRACT（命令）:
 
 - 規約: `.claude/rules/kindle-publishing-standards.md` / skill: `.claude/skills/product/build-kindle-book/SKILL.md`
 - 企画・市場判断: `.claude/rules/kindle-publishing-standards.md` / 台帳 `products.kindle-books`
-- 運用ミラー: `http://127.0.0.1:4747/content/kindle` / 横断監査: `npm run audit:content-operations`
+- 運用ミラー: `http://127.0.0.1:4747/channel/kindle` / 横断監査: `npm run audit:content-operations`
 - 品質基準（書き下ろし）: `.claude/rules/blog-quality-standards.md` / 実証判定: `.claude/rules/evidence-based-judgment.md`'''

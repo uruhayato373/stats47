@@ -118,7 +118,6 @@
       "manages": "文書・品質検査・エージェントとスキル・自動化・CI・計測の仕組み",
       "nav": [
         { "label": "品質", "href": "/ops/quality", "kind": "results" },
-        { "label": "CI・台帳", "href": "/ops", "kind": "actions" },
         { "label": "CI ワークフロー", "href": "/ops/workflows", "kind": "results" },
         { "label": "Mac の定期実行", "href": "/ops/mac-schedule", "kind": "results" },
         { "label": "エージェントとモデル", "href": "/ops/agents", "kind": "inventory" },

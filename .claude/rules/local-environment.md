@@ -623,7 +623,7 @@ npx tsc --noEmit -p apps/web/tsconfig.json
 cd apps/remotion && npx tsc --noEmit
 
 # 管理コンソール（ローカル専用・Next.js 16・127.0.0.1:4747）
-# 領域 id が URL の先頭 (正本 data/business/domains.json・旧 URL の転送表 apps/admin/lib/legacy-redirects.ts):
+# 領域 id が URL の先頭 (正本 data/business/domains.json):
 #   戦略 /strategy (経営状況 /strategy/status・収益 /strategy/revenue・効果 /strategy/effects)
 #   計画 /plan (/plan/backlog・/plan/week・/plan/month・/plan/year・/plan/reviews/{weekly,monthly})
 #   広告 /ads (成果 /ads/results・掲載先 /ads/placements・配置 /ads/layout・提携 /ads/programs)

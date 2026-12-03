@@ -196,7 +196,7 @@ agent の「問題なし」は自己申告なので、execution file の `Read` 
 ## 管理画面
 
 `apps/admin/app/site/page-audit/` で読み取り専用のドリルダウン表示 (テンプレート別集計・
-悪化ランキング・全URL現在値・トレンド)。既存の `/quality` ページにも1行のキューサマリを追加している
+悪化ランキング・全URL現在値・トレンド)。既存の `/ops/quality` ページにも1行のキューサマリを追加している
 (`apps/admin/lib/server/quality.ts` の `qualityQueues()`)。書き換え機能は追加しない。
 
 ## 広告・リンク重複の検出方法 (マークアップ変更なし)

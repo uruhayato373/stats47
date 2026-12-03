@@ -58,7 +58,7 @@
 | `chart-author` 🆕 | site | SVG / Remotion チャート生成 (blog / note 共通) | blog-editor + note-manager 分離 |
 | `blog-critic` 🆕 | site | expert review / panel review | blog-editor 分割 |
 | `analysis-critic` 🆕 | site | 問いの分析の点検 (plan: 結論を見ない確認項目 / refute: 反証)。read-only | 2026-11-06 新設 |
-| `note-manager` | product | note.com 公開LC / 公開URLトラッキング (本文SSOT=R2、editorialメタ/URL=git TS note-catalog、派生indexは手編集禁止。`/content/note`で運用確認。chartはchart-authorへ委譲) | 既存縮退 |
+| `note-manager` | product | note.com 公開LC / 公開URLトラッキング (本文SSOT=R2、editorialメタ/URL=git TS note-catalog、派生indexは手編集禁止。`/channel/note`で運用確認。chartはchart-authorへ委譲) | 既存縮退 |
 | `note-critic` 🆕 | product | note 記事 (A/B/C/D シリーズ) の意味レビュー専任。read-only、verdict を review.md に書き出す。blog-critic の note 版 | 2026-06-22 新設 |
 | `ranking-content-author` 🆕 | data | ranking ページの ai-content (考察/地域傾向/FAQ/県別解説) 生成・是正 + 決定的ゲート (audit-ai-content.mjs)。生成は image-prompt-curator/data-ingester から移管 | 2026-06-21 新設 |
 | `ranking-content-critic` 🆕 | data | ranking ai-content の意味レビュー (重複/読者価値/トーン)。read-only、修正は author に委譲。blog-critic の ranking 版 | 2026-06-21 新設 |
@@ -90,7 +90,7 @@
 | `a8-csv-auditor` 🆕 | affiliate | 収集した A8 CSV の**データ品質だけ**を検査する Evaluator (行数/sha256/encoding/rejects/重複/サイト帰属/共用プログラム/取りこぼし)。audit-only・ネットワーク不可。収集者が自分の成果物を採点しないための分離 | 2026-07-28 新設 (doboku-note から移植) |
 | `affiliate-operator` 🆕 | affiliate | 3 ASP (A8 / もしも / afb) 横断の**提携運用** (状態照合 `affiliate-status` / 申請 `affiliate-apply` dry-run→commit / afb 走査 `afb-scan` / 承認済み afb 広告コードのローカル取得 `afb-harvest` / ASP 間比較 / 台帳 `affiliate-catalog.json`)。3 ASP とも stats47 と doboku-note が同一口座に同居するため全操作でサイト帰属 assert (不一致は例外停止)。案件開拓は asp-scout、SSOT 追記は affiliate-manager、成果 CSV は a8-report-collector に委譲。skill `/affiliate-operate`。必読 `.claude/rules/affiliate-ads-standards.md` §11 | 2026-07-28 新設 (doboku-note から移植) |
 | `data-pack-manager` | product | データパック (`packages/product-factory` の catalog・build・note チャネル) 単一所有。テーマ別 14 パック P-01〜P-14 のカタログ・ジェネレータ (pptx/xlsx/pdf/csv/svg/png)・生成・検証と、note 有料記事の販売準備 (納品版台帳 `data/products/note-pack-deliveries.json`)。Kindle は kindle-publisher、note 公開は note-manager。skill `/build-data-pack`。必読 `.claude/rules/data-pack-standards.md` | 2026-11-08 coconala-product-manager から改名 |
-| `kindle-publisher` 🆕 | product | Kindle出版ファクトリー単一所有。書籍カタログSSOT=台帳 `products.kindle-books` (32冊)、原稿=`manuscripts/<id>/*.md`、EPUB3生成・30%比率ゲート・生成台帳を管理し、`/content/kindle`+`audit:content-operations`でKDP状態と横断確認。KDP出品操作はkdp-operatorへ委譲 | 2026-07-23 新設 |
+| `kindle-publisher` 🆕 | product | Kindle出版ファクトリー単一所有。書籍カタログSSOT=台帳 `products.kindle-books` (32冊)、原稿=`manuscripts/<id>/*.md`、EPUB3生成・30%比率ゲート・生成台帳を管理し、`/channel/kindle`+`audit:content-operations`でKDP状態と横断確認。KDP出品操作はkdp-operatorへ委譲 | 2026-07-23 新設 |
 | `kdp-operator` 🆕 | product | Amazon KDP (★**kdp.amazon.co.jp** — .com ではアカウントが見つからない) 出品の**フォーム操作自動化** (Playwright: 下書き作成/内容修正/公開)。出品内容 SoT=`data/products/kdp/listings.json` を KINDLE_BOOKS/EPUB から生成し 1 冊ずつ出品。安全弁=account assert (★別アカウント取り違え防止) / ログイン・2FA・税務情報 (Tax interview)・銀行口座は人間工程 (代行しない) / draft-first + `--commit` gate + オーナー承認 / KDP は React SPA で `--probe` 構造 dump→セレクタ調整。書籍生成・カタログ=kindle-publisher に委譲。skill `/kdp-publish`・`.claude/scripts/kdp/`。必読 `.claude/rules/kindle-publishing-standards.md` | 2026-07-23 新設 |
 
 ## Tier 6: Theme / UI
