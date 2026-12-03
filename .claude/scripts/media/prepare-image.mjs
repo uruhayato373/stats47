@@ -27,7 +27,7 @@ try{
   const request={schemaVersion:1,imageId:image.id,owner:image.owner,basis:image.basis,policy:image.policy,classification:image.classification,tasks:image.tasks,
     template:readTemplates(ROOT).templates.find(t=>t.id===image.templateId),generation:image.generation,sourceLinks:image.sourceLinks,restored,
     reproducibility:image.inputFiles.some(f=>f.role==='data'||(f.role==='input'&&/\.(json|csv)$/.test(f.name)))?'fixed-inputs-restored-render-unverified':'numeric-inputs-unverified',
-    instruction:'Use these exact input values, year and units. Render through the referenced deterministic renderer. Upload candidate and evidence in /ops/image-library. A restore is not a successful re-render.'};
+    instruction:'Use these exact input values, year and units. Render through the referenced deterministic renderer. Upload candidate and evidence in /content/image-library. A restore is not a successful re-render.'};
   fs.writeFileSync(path.join(work,'request.json'),JSON.stringify(request,null,2)+'\n');
   console.log(JSON.stringify({directory:work,...request}));
 }catch(error){

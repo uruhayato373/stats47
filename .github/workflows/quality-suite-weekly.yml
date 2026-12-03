@@ -663,7 +663,7 @@ jobs:
             echo "## ページ品質 週次監査 ($DATE)"
             echo ""
             echo "HTML/RSC肥大化・DOM過剰・リンク重複・広告重複・構造化データ異常・画像切れのerror違反を検出しました。"
-            echo "詳細は管理コンソール \`/quality/page-audit\` または以下を参照。"
+            echo "詳細は管理コンソール \`/site/page-audit\` または以下を参照。"
             echo ""
             echo '```'
             sed -n '/\[page-quality\] 違反/,$p' /tmp/page-quality-audit.log | head -80

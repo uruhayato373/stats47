@@ -172,7 +172,7 @@ export function imageLibrary(root = ROOT) {
       add(owner, '@cover', published ? { ...published.storage, sha256: published.sha256, bytes: published.bytes } : null,
         { kind: 'cover', width:published?.width, height:published?.height, coverUrl: published ? '/note-cover/' + a.key + '?revision=' + published.id : cover.published?.url ?? null,
           coverCandidateUrl: cover.candidateRevisionId ? '/note-cover/' + a.key + '?revision=' + cover.candidateRevisionId : null,
-          coverManagement: '/content/note/covers?view=gallery&q=' + encodeURIComponent(cover.production?.id ?? a.key),
+          coverManagement: '/channel/note/covers?view=gallery&q=' + encodeURIComponent(cover.production?.id ?? a.key),
           coverWorkflow: { id:cover.production?.id??a.key, policyId:cover.production?.policyId??null,
             candidateId:cover.candidateRevisionId,approvedId:cover.approvedRevisionId,publishedId:cover.published?.revisionId??null },
           inputFiles: [], inventoryStatus: entry?.status ?? (a.body.manifest ? 'unindexed' : 'unavailable') });

@@ -50,11 +50,10 @@ updated: 2026-11-01
 ## 🟡 中 — 2〜3ヶ月以内
 
 ### [ADMIN-DOMAIN-URL-RECUT-01] 領域を収益の流れで切り直し、領域 id = 管理画面の URL の先頭にする
-タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [進行中] [検証:npm run check-domains] [起票:2026-12-03] [領域:管理]
+タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [検証:npm run check-domains] [起票:2026-12-03] [領域:管理]
 
 - **計画**: `/Users/mini/.claude/plans/declarative-greeting-bird-of-15036e01-e5c6-4bda-b1cf-392bcc92650e.md` (オーナー承認 2026-12-03)。ブランチ `feature/admin-nav-review-plan`。
-- **済み**: 段 1〜3 (メニューと URL の切り直し・ページ移動・旧 URL の転送・領域 id の改名と note・Kindle の付け替え)。
-- **次 (実行順)**: ① 段 4 文書・ルール・スキル本文・スクリプトの旧 URL (約 170 行) を書き換える ② 全体の検査と e2e、ブラウザ確認。
+- **済み (2026-12-03)**: 段 1〜5 すべて。コミット 6ba78daec (段 1〜3) と段 4 の文書のコミット。証拠: check-domains・check-datasets・docs:check が error 0、admin の vitest 641 件・e2e 114 件が通過、旧 URL 22 本が localhost:4747 で新 URL へ転送されること (クエリも保つ) を curl で確認。残作業なし。次の週次レビューで消す。
 - **完了条件**: `npm run check-domains`・`check-datasets`・`docs:check` が error 0、管理画面の unit と e2e が通り、旧 URL の `git grep` が転送表とテストだけになる。
 
 ### [ADMIN-CATALOG-AUDIT-THEME-LINK-01] カタログ監査の画面が公開サイトのテーマのパスを管理画面で開き 404 になる

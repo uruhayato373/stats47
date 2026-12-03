@@ -660,7 +660,7 @@ export interface CatalogValidationResult {
 
 /**
  * カタログ検証の本体 (CLI の print/exit を含まない)。
- * admin のカタログ監査画面 (`/quality/catalog-audit`) が `npm run validate:catalog` と
+ * admin のカタログ監査画面 (`/data/catalog-audit`) が `npm run validate:catalog` と
  * 同じ判定ロジックを再利用するための入口 — 判定を admin 側へ複製しない。
  */
 export function runCatalogValidation(): CatalogValidationResult {

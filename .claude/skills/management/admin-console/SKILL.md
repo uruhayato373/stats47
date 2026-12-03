@@ -26,20 +26,19 @@ PORT=5000 npm run admin    # ポート変更
 
 | パス | セクション | 内容 |
 |---|---|---|
-| `/` | ホーム | 各セクションへのナビ + 件数サマリ (`GET /api/assets/summary`) |
-| `/product/status` | 販売状態 | 商品チャネル (note・Kindle) の件数・公開段階。左メニューは「商品」グループの下に「チャネル別」の枝 (定義は `apps/admin/lib/channel-registry.ts`) |
-| `/content` | コンテンツ運用 | X / Instagram / note / Kindle の件数・制作段階・次アクション・SSOT監査を横断表示 |
-| `/content/{x,instagram}` | SNSチャネル別 | `/sns` の共通コンポーネントをチャネル別に初期絞り込み。Geo role・素材・caption・状態を閲覧 |
-| `/content/note` | note運用 | 記事台帳 + R2本文所在 + 公開URL/準備状態。読み取り専用 |
-| `/content/note/covers` | カバー制作 | カテゴリ方針・制作ID・進捗・公開画像/候補を確認。コピー/題材/根拠を保存、制作仕様を取得し、画像の採用/修正を記録して順次進める |
-| `/content/kindle` | Kindle運用 | book catalog + manuscripts + `.local`成果物 + R2暗号化archive + KDP審査/販売状態・価格・ロイヤリティ・KU。読み取り専用 |
-| `/content/references` | 参考文献展開 | 制作単位×12チャネルとcontext-only補強プールを、既存SSOTから全件派生。読み取り専用 |
-| `/sns` | SNS 投稿ギャラリー | ID検索・画像一覧/台帳・caption・投稿状態・残枠を表示し、下書き本文を編集。YouTube は過去実績とpilot台帳を表示 |
-| `/ops/image-library` | 画像ライブラリ | OGP・リンクカード・ブログSVG (`?format=svg`)・note・SNS・素材の画像、入力、使用先、改善方針を統合 (旧 `/assets`・`/svg` は 2026-10-27 に廃止) |
-| `/strategy` | 事業戦略 | 事業計画とM1 Geo分析のレイヤー・空間演算・metric・X role 3/9/2/1・機械契約を表示 |
-| `/research` | 調査カタログ | 政府・自治体の公式ダッシュボード、ストーリー、指標・可視化、stats47テーマ接続と監査状態を読み取り専用で表示 |
-| `/dashboard` | 経営状況 (旧: 現況レビュー) | メトリクス(GSC/GA4/AdSense/PSI/カバレッジ) + 進捗キュー(blog是正/ai-content/記事ネタ/SNS/実験) + 効果測定サマリ + 機能バックログ + 戦略(STP)。改善の全件表は `/todo?f=improvements` に一本化。state JSON / md を**読み取り専用ミラー**でライブ表示 (60秒キャッシュ)。編集は各 SSOT 側で |
-| `/todo` | TODO | 左サイドバーで「収益」「品質・運用」と同列の独立グループとして、やること（未着手）(旧: 実行バックログ)・今週の計画・今月の計画を計画グループに、効果の判定待ち (旧: 効果測定・改善。`/todo?f=improvements`・KPI ごとに束ねて表示) を戦略グループに置く。週次・月次の記録は計画グループの「週次レビュー記録」「月次レビュー記録」。全件・Owner・Metricはここで確認し、編集は各 SSOT 側で |
+| `/` | ホーム | 各領域へのナビ + 件数サマリ (`GET /api/assets/summary`)。領域 id が URL の先頭 (正本 `data/business/domains.json`・旧 URL の転送表 `apps/admin/lib/legacy-redirects.ts`) |
+| `/strategy` `/strategy/status` `/strategy/revenue` | 戦略 | 事業計画とM1 Geo分析・経営状況 (メトリクス + 進捗キュー + 効果測定サマリ + STP戦略。state JSON / md の読み取り専用ミラー・60秒キャッシュ)・AdSense 収益。効果の判定待ちは `/strategy/effects` (KPI ごとに束ねる)。共通方針は `/strategy/policy` |
+| `/plan/backlog` `/plan/week` `/plan/month` `/plan/year` | 計画 | TODO 台帳 (`.claude/todo`)。層ごとの URL (旧 `/todo?f=weekly|monthly|annual`)。週次・月次の記録は `/plan/reviews/{weekly,monthly}` |
+| `/ads/results` `/ads/placements` `/ads/layout` `/ads/programs` | 広告 | 成果・掲載先・配置レイアウト (撮影)・提携案件 (旧 `/affiliate*`) |
+| `/product/ledger` `/product/competitors` `/product/note-plan` | 商品 | 商品台帳・競合・note 計画 (旧 `/strategy/products`・`/strategy/competitors`) |
+| `/site/queues` `/site/page-audit` `/site/layout-review` `/site/design-references` | サイト | 進捗キュー・ページ監査・レイアウト確認 (旧 `/quality/page-audit`・`/quality/layout-review`) |
+| `/channel` `/channel/<id>` `/channel/{x,instagram}` | SNS | 投稿ギャラリー (旧 `/sns`・`/sns/<id>`)。ID検索・画像一覧/台帳・caption・投稿状態・残枠を表示し、下書き本文を編集。`/channel/{x,instagram}` は共通コンポーネントをチャネル別に初期絞り込みし Geo role・素材を閲覧。YouTube は過去実績とpilot台帳 |
+| `/channel/status` `/channel/note` `/channel/note/covers` `/channel/kindle` `/channel/kindle/<id>` | note・Kindle | 販売状態 (件数・公開段階)・note 記事台帳 + R2本文所在 + 公開URL・カバー制作 (方針・制作ID・進捗。コピー/題材/根拠の保存、画像の採用/修正の記録)・Kindle の book catalog + manuscripts + KDP 状態。読み取り専用 (カバー制作を除く) |
+| `/channel/buzz-map` | buzz-map | 企画キューと素材生成の read-only gallery (旧 `/buzz-map`) |
+| `/content` `/content/quality` `/content/references` `/content/geo` `/content/geo-posts` | コンテンツ | X / Instagram / note / Kindle の件数・段階・SSOT監査を横断表示、記事品質 (旧 `/product/content-quality`)・参考文献展開・Geo契約 (旧 `/data/geo`)・Geo投稿計画 (旧 `/sns/geo-plan`) |
+| `/content/image-library` `/content/image-templates` | 画像 | OGP・リンクカード・ブログSVG (`?format=svg`)・note・SNS・素材の画像、入力、使用先、改善方針 (旧 `/ops/image-library`・`/ops/image-templates`。旧 `/assets`・`/svg` は 2026-10-27 に廃止) と、型の見本 |
+| `/data/research` `/data/catalog-audit` `/data/theme-viewpoints` | データ | 調査カタログ (旧 `/research`)・テーマカタログ監査 (旧 `/quality/catalog-audit`)・テーマ視点 (旧 `/quality/theme-viewpoints`) |
+| `/ops` `/ops/quality` `/ops/workflows` `/ops/agents` | 管理 | workflow健全性・R2鮮度・Claude利用量・agents/skills/memory台帳・8監査の残欠陥と鮮度 (旧 `/quality`) |
 
 ## API
 
@@ -59,10 +58,10 @@ PORT=5000 npm run admin    # ポート変更
 | 操作 | 実装 |
 |---|---|
 | SNS 素材ギャラリー閲覧 (動画再生・画像) | 投稿IDのR2画像正本を優先。旧Drive画像・動画も表示 |
-| caption / 予約日時 / 投稿状態の確認・下書き本文編集 | `/content/{x,instagram}` と `/sns` |
+| caption / 予約日時 / 投稿状態の確認・下書き本文編集 | `/channel/{x,instagram}` と `/channel` |
 | Geo role・分析ID・claim metricの確認 | `/content/x` と `/strategy` |
-| 画像資産の所在・欠落状態の確認 | `/ops/image-library` |
-| SVG カタログの分類確認 | `/ops/image-library?format=svg` (dark 対応の厳密確認は静的 `build-svg-gallery-tabbed.mjs`) |
+| 画像資産の所在・欠落状態の確認 | `/content/image-library` |
+| SVG カタログの分類確認 | `/content/image-library?format=svg` (dark 対応の厳密確認は静的 `build-svg-gallery-tabbed.mjs`) |
 
 ## 規約 (正典: `.claude/rules/sns-content-standards.md` §5.5 / `.claude/rules/ogp-image-standards.md`)
 
@@ -94,8 +93,8 @@ PORT=5000 npm run admin    # ポート変更
 
 ### 展開候補と未登録素材の整理
 
-`/sns?scope=candidates` で予約前の候補を画像付きで確認する。`origin=new-format` は新しい型の追加企画、`origin=material-import` は既存素材から整理した候補。準備状況と型で絞り込める。
+`/channel?scope=candidates` で予約前の候補を画像付きで確認する。`origin=new-format` は新しい型の追加企画、`origin=material-import` は既存素材から整理した候補。準備状況と型で絞り込める。
 未登録ディレクトリを既存IDに照合・候補登録する入口は `node .claude/scripts/sns/reconcile-materials.mjs --input /tmp/materials.json --report /tmp/plan.json`（既定dry-run、適用は `--apply`）。入力・保全・削除済みの扱いは `apps/admin/README.md`「SNSのID台帳」。
 画像・本文・承認・素材の別名は `posts.json` の同じIDに紐付く。確認用プレビューと投稿用画像を区別し、候補整理だけで予約・公開しない。
 
-記事・画像の改善は同じ台帳を使う3ページで管理する。型の見本は `/ops/image-templates`、実画像・元データ・使用先は `/ops/image-library`、記事・投稿の改善は `/product/content-quality`。型の見本は上部の型・媒体切替から1型ずつ確認し、画像詳細から共通ナビで同じ確認位置へ戻れる。旧 `?view=templates` / `?view=articles` は専用ページへ転送し、旧資産・SVG画面は画像ライブラリへ転送する。保存・復元・棚卸し・検査の手順は `apps/admin/README.md`「記事・画像の改善管理」を使う。
+記事・画像の改善は同じ台帳を使う3ページで管理する。型の見本は `/content/image-templates`、実画像・元データ・使用先は `/content/image-library`、記事・投稿の改善は `/content/quality`。型の見本は上部の型・媒体切替から1型ずつ確認し、画像詳細から共通ナビで同じ確認位置へ戻れる。旧 `?view=templates` / `?view=articles` は専用ページへ転送し、旧資産・SVG画面は画像ライブラリへ転送する。保存・復元・棚卸し・検査の手順は `apps/admin/README.md`「記事・画像の改善管理」を使う。

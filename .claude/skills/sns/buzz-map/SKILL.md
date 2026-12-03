@@ -23,8 +23,8 @@ co_agents: [x-strategist, instagram-strategist, gis-curator]
 
 > **★バッチ量産の既定経路 (2026-07-17〜)**: 単発の下記工程に加え、**`npx tsx .claude/scripts/sns/prepare-buzz-map-batch.ts`**
 > (dry-run 既定・`--apply` で spec→render→R2→caption→**landing contract + isPostable ゲート通過分のみ** posts.json draft)
-> が選定〜draft を一括処理する。管理画面は **read-only gallery `/buzz-map`**
-> (`npm run admin` → 127.0.0.1:4747/buzz-map — catalog横断表示・素材previewのみ)。
+> が選定〜draft を一括処理する。管理画面は **read-only gallery `/channel/buzz-map`**
+> (`npm run admin` → 127.0.0.1:4747/channel/buzz-map — catalog横断表示・素材previewのみ)。
 > landing再判定/レンダ/R2 push/draft登録は本skillを実行するagentが担う。ゲート仕様の正典 = `buzz-map-standards.md` §5。
 
 | step | 内容 | 出力 |

@@ -221,7 +221,7 @@ Markdown 見出しを再解析しない。空回答・不正見出し・重複�
 - **不採用にした候補は `rejectedCandidates` に残す** (`{ rankingKey, reason }`)。再調査の重複を防ぐ。
 - **採用基準の定義と、提案・レビューで使う判断規則の正本は `data/themes/viewpoints/selection.json`**。
   機械で数えられる規則 (カードと図の重複・単年の推移・他テーマの主指標・選定根拠の欠け) は
-  `theme-catalog/selection-viewpoints.ts` が数え、管理画面 `/quality/theme-viewpoints` に全テーマの該当箇所を出す (gate ではない)。
+  `theme-catalog/selection-viewpoints.ts` が数え、管理画面 `/data/theme-viewpoints` に全テーマの該当箇所を出す (gate ではない)。
   同じ画面に次に見直すテーマの候補 (GSC 表示回数順) と、週次監査が記録した該当件数の推移も出す。
   提案文書の形は `.claude/skills/theme/manage-theme-portfolio/reference/theme-proposal-format.md`。
 - 出典は URL + アクセス日を必須とする (`.claude/rules/evidence-based-judgment.md`)。推測で「白書由来」と書かない。
@@ -455,9 +455,9 @@ harmRelevance: [
 | `metrics` (role≠context)                           | ページ上部の指標カード群の数値タイル (値 + 順位)。**押した数値タイルの指標が下の折れ線に重なる**                                                                               | `to-theme-config.ts` の `tabIndicators` → `ThemeMetricsDashboard` → `MetricSwitcherPanel`         |
 | **`metricGroups`**                                 | **1 グループ = 指標カード 1 枚**。1 ページに複数枚が縦に並ぶ。省略時は非 context 指標を 1 枚に倒す                                                                     | `ThemePageLayout` が `THEME_CATALOGS` を直読み → `ThemeDashboardClient` → `ThemeMetricsDashboard` |
 | `metrics` (全 role・context 含む)                  | 左レールの折りたたみ「全指標」。狭幅は本文上部の同等 UI                                                                                                                | `ThemeSideNav` / `ThemePageLayout`                                                                |
-| `metrics.selection` (adoptionCriteria/readerQuestion/targetReaderOrDecision 含む) | **UI 非表示**。採否・再調査用の内部 provenance として SSOT に保持。`/quality/catalog-audit` (§8.1) が読み取り専用表示 | —                                                                                                 |
-| `charts.comparisonBasis` / `charts.visualizationRationale` | **UI 非表示**。監査・意味レビュー用の内部メタデータ。`/quality/catalog-audit` (§8.1) だけが表示                                                                       | —                                                                                                 |
-| `harmRelevance`                                    | **UI 非表示**。企画側の参照材料。`/quality/catalog-audit` (§8.1) が読み取り専用表示                                                                                    | —                                                                                                 |
+| `metrics.selection` (adoptionCriteria/readerQuestion/targetReaderOrDecision 含む) | **UI 非表示**。採否・再調査用の内部 provenance として SSOT に保持。`/data/catalog-audit` (§8.1) が読み取り専用表示 | —                                                                                                 |
+| `charts.comparisonBasis` / `charts.visualizationRationale` | **UI 非表示**。監査・意味レビュー用の内部メタデータ。`/data/catalog-audit` (§8.1) だけが表示                                                                       | —                                                                                                 |
+| `harmRelevance`                                    | **UI 非表示**。企画側の参照材料。`/data/catalog-audit` (§8.1) が読み取り専用表示                                                                                    | —                                                                                                 |
 | `charts.componentProps`                            | チャート本体 (line/mixed/composition/donut/cpi/pyramid)                                                                                                                | `ThemeDbChartRenderer`                                                                            |
 | `charts.annotation`                                | 系列断絶・母集団差・比較不能条件など、この可視化固有の誤読防止注釈                                                                                                     | generator → `componentProps.annotation` → `ChartFooter`                                           |
 | `charts.sourceName` / `sourceLink`                 | チャートの下の「出典・指標の定義」のボタンから開く Sheet の出典 (2026-10-30。注記はチャートの下に見せる)                                                                 | `ChartFooter` (ThemeMetricsDashboard の ChartPanel footer)                                        |
@@ -478,10 +478,10 @@ harmRelevance: [
 > 財政の流れは埋め込みの章 (`finance-overview` / `finance-sustainability` / `finance-flow`) として共通の部品が描く。
 > テーマに専用ページを作らない (`metric-groups-reachability.test.ts` が `app/themes/<slug>/page.tsx` を拒否する)。
 
-## 8.1 管理画面 (`/quality/catalog-audit`) — 2026-09-15 新設
+## 8.1 管理画面 (`/data/catalog-audit`) — 2026-09-15 新設
 
-`apps/admin/app/quality/catalog-audit/page.tsx` で読み取り専用のカタログ完全性監査を表示する
-(既存 `/quality` へ1行のキューサマリを追加。書き換え機能は追加しない)。表示内容:
+`apps/admin/app/data/catalog-audit/page.tsx` で読み取り専用のカタログ完全性監査を表示する
+(既存 `/ops/quality` へ1行のキューサマリを追加。書き換え機能は追加しない)。表示内容:
 
 - テーマ別: metrics 件数、selection/adoptionCriteria/readerQuestion の充足率、harmRelevance の有無
 - validator (`validate-theme-catalog.ts`) の error/warn を種別ごとに集計、テーマ別の内訳

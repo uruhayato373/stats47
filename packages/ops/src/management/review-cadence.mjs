@@ -6,7 +6,7 @@
  *   - Stop hook check-weekly-cadence-on-stop.js (書き漏れの通知)
  *   - review-cadence-guard.yml (毎朝、期限切れ・契約違反を Issue にして直ったら閉じる)
  *   - docs:check DG084 (書いたレビューの契約違反を pre-commit / PR で止める)
- *   - 管理画面 /strategy/reviews/{weekly,monthly} と週次メトリクス Issue の「サイクルの健全性」節
+ *   - 管理画面 /plan/reviews/{weekly,monthly} と週次メトリクス Issue の「サイクルの健全性」節
  *
  * 判定の考え方 (doboku-note の移植。2026-10-01):
  *   - 週次レビュー: 完了した週 (日曜まで) ごとに 1 本。週 X のレビューは翌週の dueWeekday (正本の weekly) に必須になり、

@@ -1,7 +1,7 @@
 /**
  * 指標を選ぶ視点の該当件数を週ごとに `data/themes/viewpoint-history.csv` へ記録する。
  *
- * 管理画面 `/quality/theme-viewpoints` は今の件数しか出さない。テーマを直したぶん件数が減っているかを
+ * 管理画面 `/data/theme-viewpoints` は今の件数しか出さない。テーマを直したぶん件数が減っているかを
  * 見るため、週次のテーマ監査 (`run-theme-portfolio-audit.sh`) がこれを呼び、同じ週の行は上書きする
  * (1 週 1 規則 1 行)。判定は data-configs の selection-viewpoints.ts を使い、ここでは数を書くだけ。
  *

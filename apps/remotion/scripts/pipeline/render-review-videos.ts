@@ -1,7 +1,7 @@
 #!/usr/bin/env tsx
 import { rankingR2Key, statsR2Key } from '@stats47/r2-storage/keys';
 /**
- * 型の最終確認の画面 (/ops/image-templates/review) で再生する動画の見本を作る。
+ * 型の最終確認の画面 (/content/image-templates/review) で再生する動画の見本を作る。
  *
  * 残している 2 種類 (ランキングのショート・バーチャートレース) を、公開 R2 の実データで半分の大きさに描く。
  * R2 へは書かない。出力は .local/video-review/ (git に置かない)。

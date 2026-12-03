@@ -99,7 +99,7 @@ v3記事詳細APIで確認し、一覧サムネイルに代用された本文画
 
 ## 制作IDを使ったポップなカバー
 
-新方式は8カテゴリの最新版方針・共通プロンプトから、記事ごとに日本語を含む完成画像をimagegenで作る。管理画面 `/content/note/covers` で
+新方式は8カテゴリの最新版方針・共通プロンプトから、記事ごとに日本語を含む完成画像をimagegenで作る。管理画面 `/channel/note/covers` で
 カテゴリ方針・制作IDを確認し、コピー、補足、描く題材、本文の根拠を保存する。「制作仕様をダウンロード」で
 方針の版と入力を固定したJSONを受け取り、画像担当へ渡す。記事本文の確認を省いてタイトルから数値を推測しない。
 
@@ -179,7 +179,7 @@ noteへの差し替えは下の既存公開工程を使う。候補ごとの目�
 画像の正本は非公開R2、台帳は `data/note/cover-assets.json` (候補・採用・公開の参照) と記事ごとの
 `data/note/cover-records/<key>.json` (制作内容と版の記録)、形の契約は同ディレクトリのJSON Schema。
 公開済み記事もドラフトも記事keyで結び、タイトルや分類は記事台帳から読む。
-管理画面の `/content/note/covers` と `/ops/image-library` は共通台帳を読む。特定PCのPNGや絶対パスに依存しない。
+管理画面の `/channel/note/covers` と `/content/image-library` は共通台帳を読む。特定PCのPNGや絶対パスに依存しない。
 
 1. 記事台帳登録後は `generate-note-catalog.ts --apply` で制作IDも同期する。現在の公開画像は `note:assets archive --keys <key>` で保全する。
 2. 上の「制作IDを使ったポップなカバー」に従い、本文根拠・コピー・題材を保存して最新版仕様をexportする。

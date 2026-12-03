@@ -622,14 +622,15 @@ npm run docs:check:all # テスト + 鮮度 + orphan候補
 npx tsc --noEmit -p apps/web/tsconfig.json
 cd apps/remotion && npx tsc --noEmit
 
-# 管理コンソール（ローカル専用・Next.js 15・127.0.0.1:4747）
-# 10 画面:
-#   制作・投稿 : /sns (動画再生→投稿/予約/caption/メトリクス) ・ /buzz-map (企画キューと素材生成)
-#   資産       : /assets (OGP/カード/note/動画・欠落チェック/再生成) ・ /svg (ブログSVGカタログ)
-#   収益       : /revenue (AdSense 週次・内訳。他チャネルは未計測と明示) ・ /affiliate (成果: ASP 別成果・掲載位置別クリック・ゲート/実験) ・ /affiliate/placements (掲載先: 自動配置・直貼り・在庫・規約検査) ・ /affiliate/programs (提携・案件: ASP ごとの状態・報酬・掲載終了日)。doboku-note と同じ 3 画面。旧 /ads は転送
-#   品質・運用 : /dashboard (メトリクス・進捗キュー・STP戦略) ・ /quality (8監査の残欠陥と鮮度)
-#                /ops (workflow健全性・R2鮮度・Claude利用量・agents/skills/memory台帳) ・ /todo (.claude/todo 台帳)
-# 書き込みは /sns の投稿予約と /buzz-map の素材生成だけで、他はすべて読み取り専用。
+# 管理コンソール（ローカル専用・Next.js 16・127.0.0.1:4747）
+# 領域 id が URL の先頭 (正本 data/business/domains.json・旧 URL の転送表 apps/admin/lib/legacy-redirects.ts):
+#   戦略 /strategy (経営状況 /strategy/status・収益 /strategy/revenue・効果 /strategy/effects)
+#   計画 /plan (/plan/backlog・/plan/week・/plan/month・/plan/year・/plan/reviews/{weekly,monthly})
+#   広告 /ads (成果 /ads/results・掲載先 /ads/placements・配置 /ads/layout・提携 /ads/programs)
+#   商品 /product ・ サイト /site (進捗キュー /site/queues・監査 /site/page-audit)
+#   チャネル /channel (SNS 投稿 /channel・/channel/<id>・note・Kindle・/channel/buzz-map)
+#   コンテンツ /content (画像 /content/image-library) ・ データ /data ・ 管理 /ops (/ops/quality)
+# 書き込みは /channel の投稿予約と /channel/buzz-map の素材生成だけで、他はすべて読み取り専用。
 #   起動後にブラウザで http://127.0.0.1:4747/（file:// で直接開かない）。
 # 常駐プロセスなので run_in_background + Ready polling で起動する。skill: /admin-console
 # 実装は独立 Next.js アプリ apps/admin (localhost 専用・127.0.0.1 bind 固定・PORT= で上書き可)。

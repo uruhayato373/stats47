@@ -98,7 +98,7 @@ npm run products:kindle:validate --workspace=@stats47/product-factory
 
 ```
 npm run kindle:quality -- --write                                    # 1 段目: 機械の検査 → data/products/kindle-quality.json
-npm run admin                                                        # 2 段目の前に管理画面を起動 (/content/kindle/<id> を撮る)
+npm run admin                                                        # 2 段目の前に管理画面を起動 (/channel/kindle/<id> を撮る)
 node .claude/scripts/kdp/capture-figures.mjs K-S1-07 K-S1-02         # 2 段目: 図を 600px 幅で 1 枚ずつ撮る → .local/kindle-quality/<id>/manifest.json
 npx tsx .claude/scripts/kdp/notebooklm-review.ts K-S1-07 K-S1-02     # 3 段目: NotebookLM に本文を入れ、決めた問いを 1 冊 1 回で聞く
 node .claude/scripts/kdp/capture-pages.mjs K-S1-02 --version <版>    # 改訂の確認: 本の CSS のまま 1 段 = 1 ページに分け (600×800 / 390×700)、全県表の見出しから注記までの全ページを撮り、見出し・つづきの小見出しの取り残しを数える

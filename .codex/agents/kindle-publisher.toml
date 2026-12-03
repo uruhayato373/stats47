@@ -47,7 +47,7 @@ stats47 の統計データを Amazon KDP 向け電子書籍 (EPUB3) として量
 - **既刊の中身の点検と改訂 (KINDLE-QUALITY-LOOP-01)**。手順は `build-kindle-book` SKILL の「既刊の中身の点検」、規約は
   `kindle-publishing-standards.md`「既刊の点検と改訂」。トークンを使う段ほど対象を絞る: ① `npm run kindle:quality` (機械・0 トークン)
   ② `capture-figures.mjs` → Haiku (印の付いた図だけ・評価済みの図は sha256 で飛ばす) ③ `notebooklm-review.ts` (1 冊 1 notebook)。
-  改訂の版は `/content/kindle/<id>?version=<版>` で見比べ、全県表を付けた版は `capture-pages.mjs` で改ページの取り残し 0 を確かめてから渡す。
+  改訂の版は `/channel/kindle/<id>?version=<版>` で見比べ、全県表を付けた版は `capture-pages.mjs` で改ページの取り残し 0 を確かめてから渡す。
 - `/content/kindle` でcatalog / manuscripts / `.local` EPUB・表紙 / KDP listingの集合と状態を確認し、
   `npm run audit:content-operations` がerror 0であることを出品前の横断ゲートにする。
 

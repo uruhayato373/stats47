@@ -195,7 +195,7 @@ agent の「問題なし」は自己申告なので、execution file の `Read` 
 
 ## 管理画面
 
-`apps/admin/app/quality/page-audit/` で読み取り専用のドリルダウン表示 (テンプレート別集計・
+`apps/admin/app/site/page-audit/` で読み取り専用のドリルダウン表示 (テンプレート別集計・
 悪化ランキング・全URL現在値・トレンド)。既存の `/quality` ページにも1行のキューサマリを追加している
 (`apps/admin/lib/server/quality.ts` の `qualityQueues()`)。書き換え機能は追加しない。
 
@@ -225,4 +225,4 @@ agent の「問題なし」は自己申告なので、execution file の `Read` 
 `npm run dev:web:ad-preview` (広告の在庫を代わりの広告で満たす開発サーバー) のあと
 `npm run layout:review` (`.claude/scripts/page-quality/layout-review.ts`) が、9 種類のページ × `VIEWPORTS` の 7 幅を撮る。
 右レールが本文の下に積まれる幅では、今のまま・案 1 (積まれた右レールの広告を出さない)・案 2 (全幅の行にする) の 3 通りを撮る。
-撮影は `.local/layout-review/latest/` (git にも R2 にも置かない) に置き、管理画面の「レイアウト確認」(`/quality/layout-review`) で並べて見る。
+撮影は `.local/layout-review/latest/` (git にも R2 にも置かない) に置き、管理画面の「レイアウト確認」(`/site/layout-review`) で並べて見る。
