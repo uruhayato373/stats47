@@ -1,9 +1,9 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "商品戦略の台帳",
-  "description": "data/products/product-strategy.json の形状契約。商品群ごとの判断、決定の記録、次に議論する論点を人が書く。価格と実績は持たない",
+  "description": "data/products/product-strategy.json の形状契約。商品群ごとの判断と決めた日・理由の節、次に議論する論点を人が書く。決定の経緯は持たず、今の判断を上書きする。価格と実績は持たない",
   "type": "object",
-  "required": ["schemaVersion", "fees", "lines", "decisions", "agenda"],
+  "required": ["schemaVersion", "fees", "lines", "agenda"],
   "additionalProperties": false,
   "properties": {
     "schemaVersion": { "const": 1 },
@@ -52,6 +52,16 @@
           "priceRule": { "type": "string", "minLength": 1 },
           "demandEvidence": { "type": "string", "minLength": 1 },
           "nextReviewOn": { "type": "string", "format": "date" },
+          "basis": {
+            "description": "構えと価格の決まりを決めた日と、理由を書いた戦略の文書の節。経緯は持たず、決め直したら上書きする",
+            "type": "object",
+            "required": ["decidedOn", "sections"],
+            "additionalProperties": false,
+            "properties": {
+              "decidedOn": { "type": "string", "format": "date" },
+              "sections": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^§[0-9.]+$" } }
+            }
+          },
           "match": {
             "type": "object",
             "required": ["channel", "status"],
@@ -64,21 +74,6 @@
               "maxYen": { "type": "integer" }
             }
           }
-        }
-      }
-    },
-    "decisions": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "required": ["date", "topic", "decision", "reason", "by"],
-        "additionalProperties": false,
-        "properties": {
-          "date": { "type": "string", "format": "date" },
-          "topic": { "type": "string", "minLength": 1 },
-          "decision": { "type": "string", "minLength": 1 },
-          "reason": { "type": "string", "minLength": 1 },
-          "by": { "enum": ["owner"] }
         }
       }
     },

@@ -873,12 +873,6 @@ export const DATASETS = [
       { field: "lanes[].kpis[]", to: "business-plan.metrics", key: "metrics[].id" },
     ],
   }),
-  d("business.issue-map", "data/business/issue-map.json", "ledger", "strategy", "data", "事業イシューマップの入力 (主イシュー・仮説・前提・4 型 × 3 収益源の 12 マス・ストーリーライン・注記)。判定日と進み具合は写さず ID で台帳を指す", {
-    schema: "config/schema/business.issue-map.schema.json",
-    refs: [{ field: "rows[].contentType", to: "content.types", key: "types[].id" }],
-  }),
-
-  // ── data/ : 2026-10-06 の第 2 段階で .claude/state から移した事業の記録・運用状態 ──
   d("blog.operations", "data/blog/{name}", "state", "site", "data", "ブログの週次指標・是正キュー・トピックキュー・図の系譜と監査・勝ち要因"),
   d("blog.articles", "data/blog/ledger/articles.json", "ledger", "site", "data", "ブログ記事の ID 台帳 (slug・題・状態・公開日・更新日・使う指標・タグ・本文の所在)。記事の一覧の正本で、ページの索引 (content.pages の blog) はここから作る。本文と図の実体は R2。sync-content-catalog が R2 の app/blog/all.json を読んだときだけ upsert し、一覧から消えた記事は消さず状態を gone にする", {
     schema: "data/blog/ledger/articles.schema.json",
@@ -1565,6 +1559,7 @@ export const RETIRED = [
   { from: ".claude/config/env-registry.json", to: "config/env-registry.json", since: "2026-11-14" },
   { from: ".claude/config/model-pricing.json", to: "config/model-pricing.json", since: "2026-11-14" },
   { from: "data/business/pilot-board.json", to: "data/business/experiments.json (pilot 欄を持つ実験)", since: "2026-12-03" },
+  { from: "data/business/issue-map.json", to: "docs/00_プロジェクト管理/02_事業戦略.md (主イシューと仮説) と data/business/experiments.json (検証)", since: "2026-12-03" },
 ];
 
 const BY_ID = new Map(DATASETS.map((ds) => [ds.id, ds]));

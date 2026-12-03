@@ -22,7 +22,7 @@ function priceRange(line: ProductLineSummary) {
   return line.priceMinYen === line.priceMaxYen ? yen(line.priceMinYen) : `${yen(line.priceMinYen)}〜${yen(line.priceMaxYen)}`;
 }
 
-/** 商品の台帳 (型 B: 一覧)。商品群ごとの判断と実績、次の論点、決定の記録を並べる。読み取り専用 */
+/** 商品の台帳 (型 B: 一覧)。商品群ごとの判断と実績、決めた日と理由の節、次の論点を並べる。決定の経緯は持たない (戦略の文書と台帳を上書きする)。読み取り専用 */
 export default function ProductLedgerPage() {
   const { ledger, strategy } = readProductLedger();
   const source = `${PRODUCT_LEDGER_PATH} + ${PRODUCT_STRATEGY_PATH}`;
@@ -69,7 +69,7 @@ export default function ProductLedgerPage() {
             </Row>
           ))}
         </DataTable>
-        <DataTable columns={["商品群", "読者", "HARM", "支払う理由", "価格の考え方", "需要の証拠"]}>
+        <DataTable columns={["商品群", "読者", "HARM", "支払う理由", "価格の考え方", "需要の証拠", "決めた日"]}>
           {ledger.lines.map((line) => {
             const reason = reasons.get(line.id);
             return (
@@ -80,6 +80,9 @@ export default function ProductLedgerPage() {
                 <Cell>{reason?.payReason ?? "—"}</Cell>
                 <Cell>{reason?.priceRule ?? "—"}</Cell>
                 <Cell>{reason?.demandEvidence ?? "—"}</Cell>
+                <Cell nowrap muted>
+                  {reason?.basis ? `${reason.basis.decidedOn} (${reason.basis.sections.join("・")})` : "—"}
+                </Cell>
               </Row>
             );
           })}
@@ -91,20 +94,6 @@ export default function ProductLedgerPage() {
                 <Cell nowrap>{item.topic}</Cell>
                 <Cell>{item.question}</Cell>
                 <Cell muted>{item.evidenceNeeded}</Cell>
-              </Row>
-            ))}
-          </DataTable>
-        </PanelCard>
-        <PanelCard title="決定の記録">
-          <DataTable columns={["日付", "論点", "決定", "理由"]}>
-            {[...strategy.decisions].reverse().map((item) => (
-              <Row key={`${item.date}-${item.topic}`}>
-                <Cell nowrap muted>
-                  {item.date}
-                </Cell>
-                <Cell nowrap>{item.topic}</Cell>
-                <Cell>{item.decision}</Cell>
-                <Cell muted>{item.reason}</Cell>
               </Row>
             ))}
           </DataTable>

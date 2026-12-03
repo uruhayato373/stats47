@@ -11,6 +11,7 @@ export const LEGACY_REDIRECTS: readonly LegacyRedirect[] = [
   // 戦略
   { source: "/dashboard", destination: "/strategy/status" },
   { source: "/revenue", destination: "/strategy/revenue" },
+  { source: "/strategy/issue-map", destination: "/strategy" },
   // 計画 (週次・月次のレビュー記録は計画の隣へ)
   { source: "/strategy/reviews/:cadence(weekly|monthly)", destination: "/plan/reviews/:cadence" },
   // 広告 (旧 アフィリエイト)

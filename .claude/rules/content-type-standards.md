@@ -45,7 +45,7 @@ paths:
 | `npm run content-types:check` (`content:check` の一部。PR CI・pre-commit) | 全ページ・公開待ちの原稿・note・投稿・本の型が決まらない |
 | `.claude/scripts/blog/quality-gate.mjs` | 型の決まらないブログの公開 (`blog-auto-publish.yml` もここを通る) |
 | `sns-posts-store.cjs` の `insert` | 型の決まらない domain の下書きの追加。投稿済みの記録は失わないよう止めない |
-| `npm run check-datasets` | 規則が指す型の実在と、事業イシューマップの行が持つ型の定義の写しのずれ |
+| `npm run check-datasets` | 規則が指す型の実在 |
 | `npm run content-types:test` | 判定そのものの回帰 |
 
 管理画面の `/content/expansion` は同じ判定で 4 型 × 媒体の件数を出し、`/content/types` が型ごとの一覧を出す。
@@ -56,7 +56,7 @@ paths:
 - 検査を通すためだけに、内容を読まずに型を指定しない。`reason` には判定の理由を書く。
 - 型に合わせるためだけに公開済みの本文を書き換えない。下の洗い出しを通す。
 - 型を URL・ナビ・タグにしない。読者向けの分類ではなく、制作の見方である。
-- 事業の問い (`data/business/issue-map.json`) と社会の問い (`data/content/issues.json`) を混ぜない。型は語彙として共有するだけで、回収の判断は型の台帳へ持ち込まない。
+- 事業の問い (戦略の文書 `docs/00_プロジェクト管理/02_収益化戦略.md` の主イシューと `data/business/experiments.json`) と社会の問い (`data/content/issues.json`) を混ぜない。型は語彙として共有するだけで、回収の判断は型の台帳へ持ち込まない。
 
 ## 型に合っていない記事の洗い出し
 

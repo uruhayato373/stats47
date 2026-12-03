@@ -19,12 +19,12 @@ primary_agent: strategy-advisor
 
 1. `npm run business-plan:check` で章・企画数・owner・skill・文書・metric参照を検証する。
 2. `npm run business-plan:build-state` で管理画面用
-   `data/business-plan/latest.json` を再生成する。
+   `data/business-plan/kpi-tree.json` などの state を再生成する。
 3. `npm run business-plan:build-state -- --snapshot` は週次レビュー時だけ実行し、
    同日のsnapshotを上書きする。
 4. 管理画面 `npm run admin` → `http://127.0.0.1:4747/strategy` で、
    判断・文書・施策・KPI・イベント・コンテンツ在庫を確認する。
-5. `ready` または `in-progress` の施策だけを週次計画候補にする。
+5. `ready` または `in-progress` の施策だけを週次計画候補にする。状態は `data/business/domain-stances.json` と `data/business/experiments.json` から読む。
    `gated` は `readinessGate` の証拠が揃うまで着手しない。
 6. 実装後はカタログ状態と計測状態を証拠に合わせて更新し、再度1〜2を通す。
 
