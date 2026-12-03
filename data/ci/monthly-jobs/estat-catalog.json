@@ -4,6 +4,17 @@
   "runs": [
     {
       "job": "estat-catalog",
+      "month": "2026-12",
+      "status": "ok",
+      "ranAt": "2026-12-03T19:40:20.281Z",
+      "runUrl": "https://github.com/uruhayato373/stats47/actions/runs/47184524494",
+      "fields": {
+        "trigger": "schedule"
+      },
+      "summary": null
+    },
+    {
+      "job": "estat-catalog",
       "month": "2026-11",
       "status": "ok",
       "ranAt": "2026-11-15T01:58:37.432Z",
