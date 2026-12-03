@@ -72,12 +72,12 @@ export function judgeTrafficGate({ gates, week, pageviews28d, weeklyClicks, pass
 }
 
 /**
- * 「商品横展開」の通過条件は「各商品の pilot に指標・判定日・停止条件がある」。pilot 判定ボードの全行について、
+ * 「商品横展開」の通過条件は「各商品の pilot に指標・判定日・停止条件がある」。実験の台帳の pilot (pilot 欄を持つ実験) の全件について、
  * 3 つがそろっているかを数える。判定日は、日付が決まる前でも「開始日 + N 日」の決め方があれば有りとする。
  * @param {Array<{ title: string, metricCount: number, hasJudgeRule: boolean, stopCriterion: string | null }>} pilots
  */
 export function judgeProductExpansionGate(pilots) {
-  if (pilots.length === 0) return { state: /** @type {const} */ ("no-source"), note: "pilot 判定ボードに行が無い", lacking: [] };
+  if (pilots.length === 0) return { state: /** @type {const} */ ("no-source"), note: "実験の台帳に pilot が無い", lacking: [] };
   const lacking = pilots.flatMap((p) => {
     const missing = [p.metricCount > 0 ? null : "指標", p.hasJudgeRule ? null : "判定日", p.stopCriterion ? null : "停止条件"].filter(Boolean);
     return missing.length ? [`${p.title}: ${missing.join("・")}なし`] : [];

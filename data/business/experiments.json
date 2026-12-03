@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-08T21:51:52.235Z",
+  "updated_at": "2026-12-03T05:24:55.472Z",
   "experiments": [
     {
       "id": "EXP-001",
@@ -381,7 +381,7 @@
         "youtube_current_baseline": null,
         "youtube_baseline_note": "OAuth/APIは撤去済み。pilot開始時にYouTube Studioでチャンネル状態と直近28日中央値を人間が記録する。"
       },
-      "status": "running",
+      "status": "paused",
       "created_at": "2026-08-22T21:39:54.195Z",
       "started_at": "2026-08-22T21:39:54.198Z",
       "result": null,
@@ -416,6 +416,11 @@
           "date": "2026-09-23",
           "action": "paused",
           "summary": "オーナー判断で YouTube を保留 (新規投稿しない。sns-content-standards.md §0)。状態モデルに paused が無いため status は running のまま、次の確認は 2026-12-01 の月次計画で再開か打ち切りかを決める。2026-10-26 に記録 (SNS-YT-STALE-RECORDS-01)。"
+        },
+        {
+          "date": "2026-12-03T00:00:00.000Z",
+          "action": "status_backfilled",
+          "summary": "状態モデルに paused を足したので、2026-09-23 からの保留を status に反映した。続けるか打ち切るかはオーナー判断 (判定日 2026-12-01 を過ぎている)。"
         }
       ],
       "experiment_window": {
@@ -568,6 +573,20 @@
         "rule": "台本で使う metric は survey taxonomy resolved のものだけ。未解決の派生指標は解決するまで動画の数値根拠に使わない。",
         "checked_at": "2026-08-23",
         "result": "PASS (7 unique metric keys resolved)"
+      },
+      "pilot": {
+        "route": "SNS: 限定 pilot",
+        "schedule": {
+          "kind": "experiment",
+          "id": "EXP-006"
+        },
+        "metrics": [
+          {
+            "label": "公開と記録値",
+            "kind": "experiment",
+            "id": "EXP-006"
+          }
+        ]
       }
     },
     {
@@ -801,12 +820,12 @@
         "source": "vault memos/stats47_悩み起点リサーチ.md・data/products/sales-ledger.json",
         "note": "KDP 実売2冊 (¥254・¥159)、全冊セレクト未登録"
       },
-      "status": "running",
+      "status": "abandoned",
       "created_at": "2026-10-28T03:14:01.495Z",
       "started_at": "2026-11-04",
       "result": null,
       "learnings": null,
-      "closed_at": null,
+      "closed_at": "2026-12-03T00:00:00.000Z",
       "actions": [
         "[done] 2026-11-04 K-S1-13 を KDP セレクト登録・70%・¥500 で出版 (登録期間 2026-11-03〜2027-02-01 PST、自動更新オン)",
         "[done] 2026-11-12 から K-S1-05 がセレクト登録 (期間〜2027-02-10 PST、自動更新オフ)。2026-11-13 にオーナーが継続を決定し台帳を kuEnrolled:true に直した",
@@ -831,6 +850,11 @@
           "date": "2026-11-16",
           "action": "progress",
           "summary": "オーナー判断: 観測を続ける (止めない)。判定日 2026-12-05 に 3 冊の 2026-11 の既読ページと販売を読むには、KDP の月次レポートの取得が 2026-09 から進まない不具合 (KDP-LEDGER-AUTO-01 の ③) をそれまでに直す必要がある。"
+        },
+        {
+          "date": "2026-12-03T00:00:00.000Z",
+          "action": "abandoned",
+          "summary": "2026-12-03 のオーナー決定で KDP を収益化の対象から外した (収益化戦略 §2.3・§3.4)。KDP セレクトの登録を広げる判断が無くなったので、判定せずに終える。登録済みの本はそのまま。"
         }
       ],
       "card": "KDP-ROYALTY-RATE-CHECK-01",
@@ -991,6 +1015,188 @@
         "PRODUCT-FUNNEL-DEPLOY-01"
       ],
       "kgi": "月の確定収益 (AdSense＋KDP の販売と KENP＋note)。PV は目標にしない。アトリビューション分析はしない"
+    },
+    {
+      "id": "EXP-014",
+      "title": "物販 (Amazon アソシエイトと Kindle 自社本への導線)",
+      "hypothesis": "ランキングの右レールの自社本 (Kindle) と物販の案内で、雑学の流入から売上を得られるか",
+      "target_metric": "ランキング右レールの自社本クリック・Amazon の売上",
+      "target_delta": "",
+      "status": "running",
+      "created_at": "2026-12-03T00:00:00.000Z",
+      "started_at": "2026-10-07T13:39:00.000Z",
+      "result": null,
+      "learnings": null,
+      "closed_at": null,
+      "actions": [],
+      "pending_user_actions": [],
+      "next_check_date": null,
+      "history": [
+        {
+          "date": "2026-12-03T00:00:00.000Z",
+          "action": "proposed",
+          "summary": "pilot の判定ボード (data/business/pilot-board.json の amazon-associate) を実験の台帳へ統合した (2026-12-03)。窓・指標・判定規則はそのまま移した。"
+        },
+        {
+          "date": "2026-10-07T13:39:00.000Z",
+          "action": "running",
+          "summary": "開始の証拠: PR #1099 を main へマージ (2026-10-07 22:28 JST)・同コミットの Post-Deploy Smoke Test 成功 (2026-10-07T13:39Z)"
+        }
+      ],
+      "card": "AMAZON-ASSOCIATE-PILOT-01",
+      "pilot": {
+        "route": "雑学の回収経路: アクセス集客の換金",
+        "schedule": {
+          "kind": "window",
+          "start": "2026-10-07",
+          "startEvidence": "PR #1099 を main へマージ (2026-10-07 22:28 JST)・同コミットの Post-Deploy Smoke Test 成功 (2026-10-07T13:39Z)",
+          "windowDays": 28
+        },
+        "metrics": [
+          {
+            "label": "ランキング右レールの自社本クリック",
+            "kind": "ga4-nav-click",
+            "surface": "ranking_product"
+          },
+          {
+            "label": "Amazon の売上",
+            "kind": "unrecorded",
+            "reason": "Amazon アソシエイトの成果は自動収集の対象外"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EXP-015",
+      "title": "AI × 公的統計の実務ノウハウ商品",
+      "hypothesis": "AI × 公的統計の実務ノウハウの note 商品が、出して 4 週で売れるか",
+      "target_metric": "4 週の実売 (販売台帳の note)",
+      "target_delta": "",
+      "status": "proposed",
+      "created_at": "2026-12-03T00:00:00.000Z",
+      "started_at": null,
+      "result": null,
+      "learnings": null,
+      "closed_at": null,
+      "actions": [],
+      "pending_user_actions": [],
+      "next_check_date": null,
+      "history": [
+        {
+          "date": "2026-12-03T00:00:00.000Z",
+          "action": "proposed",
+          "summary": "pilot の判定ボード (data/business/pilot-board.json の knowhow-product) を実験の台帳へ統合した (2026-12-03)。窓・指標・判定規則はそのまま移した。"
+        }
+      ],
+      "card": "KNOWHOW-PRODUCT-PILOT-01",
+      "pilot": {
+        "route": "雑学の回収経路: ノウハウ商品",
+        "schedule": {
+          "kind": "window",
+          "start": null,
+          "startEvidence": "商品が未選定で未公開",
+          "windowDays": 28
+        },
+        "metrics": [
+          {
+            "label": "4週の実売",
+            "kind": "sales-ledger",
+            "channel": "note",
+            "productIds": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "EXP-016",
+      "title": "note 財政比較 2 本 (コードを書く層 / 書かない層)",
+      "hypothesis": "財政比較の note 2 本で、コードを書く層と書かない層のどちらが買うかを比べ、次の商品を作る前に判定する",
+      "target_metric": "2 本の閲覧と売上 (note のダッシュボード)",
+      "target_delta": "",
+      "status": "running",
+      "created_at": "2026-12-03T00:00:00.000Z",
+      "started_at": "2026-10-12T00:00:00.000Z",
+      "result": null,
+      "learnings": null,
+      "closed_at": null,
+      "actions": [],
+      "pending_user_actions": [],
+      "next_check_date": null,
+      "history": [
+        {
+          "date": "2026-12-03T00:00:00.000Z",
+          "action": "proposed",
+          "summary": "pilot の判定ボード (data/business/pilot-board.json の note-fiscal) を実験の台帳へ統合した (2026-12-03)。窓・指標・判定規則はそのまま移した。"
+        },
+        {
+          "date": "2026-10-12T00:00:00.000Z",
+          "action": "running",
+          "summary": "note 2 本 (12-fiscal-peer-comparison・13-fiscal-peer-no-code) を 2026-10-12 に公開 (記事台帳 data/note/articles.json の公開日)。判定日は施策 NOTE-FISCAL-PEER-SALES-01 の期日に従う。"
+        }
+      ],
+      "card": "NOTE-FISCAL-PEER-SALES-01",
+      "pilot": {
+        "route": "商品の展開順序: 新しい商品を作る前の判定",
+        "schedule": {
+          "kind": "improvement",
+          "id": "NOTE-FISCAL-PEER-SALES-01"
+        },
+        "metrics": [
+          {
+            "label": "閲覧・売上",
+            "kind": "note-dashboard",
+            "noteIds": [
+              "n527e817995e9",
+              "n20299fc77b17"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "EXP-017",
+      "title": "職場から読まれるブログ 10 記事の商品案内",
+      "hypothesis": "職場から読まれるブログ 10 記事の商品案内が、商品へのクリックを生むか",
+      "target_metric": "ブログの商品案内のクリック (nav_click の blog_product)",
+      "target_delta": "",
+      "status": "running",
+      "created_at": "2026-12-03T00:00:00.000Z",
+      "started_at": "2026-10-17T04:48:00.000Z",
+      "result": null,
+      "learnings": null,
+      "closed_at": null,
+      "actions": [],
+      "pending_user_actions": [],
+      "next_check_date": null,
+      "history": [
+        {
+          "date": "2026-12-03T00:00:00.000Z",
+          "action": "proposed",
+          "summary": "pilot の判定ボード (data/business/pilot-board.json の blog-product) を実験の台帳へ統合した (2026-12-03)。窓・指標・判定規則はそのまま移した。"
+        },
+        {
+          "date": "2026-10-17T04:48:00.000Z",
+          "action": "running",
+          "summary": "開始の証拠: PR #1143 の本番デプロイ成功 (2026-10-17 04:48Z)"
+        }
+      ],
+      "card": "PRODUCT-FUNNEL-DEPLOY-01",
+      "pilot": {
+        "route": "商品の展開順序 1",
+        "schedule": {
+          "kind": "window",
+          "start": "2026-10-17",
+          "startEvidence": "PR #1143 の本番デプロイ成功 (2026-10-17 04:48Z)",
+          "windowDays": 28
+        },
+        "metrics": [
+          {
+            "label": "ブログの商品案内クリック",
+            "kind": "ga4-nav-click",
+            "surface": "blog_product"
+          }
+        ]
+      }
     }
   ]
 }

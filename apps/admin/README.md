@@ -32,7 +32,7 @@ PORT=5000 npm run admin    # ポート上書き
 | `/content/references`             | 解決済みinventoryをranking・survey・theme・area・japan・world・blog・note・Kindle・YouTube・Instagram・Xへ突合した全展開ポートフォリオ。context-onlyは公式資料単位の補強プールとして別表示         |
 | `/channel`                            | 投稿台帳 (X/IG と YouTube 過去実績/pilot 記録)・素材再生・caption・投稿状態・残枠・IG 整合性警告の読み取りビュー                                                                                   |
 | `/data/research`                       | 政府・自治体の公式ダッシュボード、ストーリー、指標・可視化、stats47テーマ接続の読み取り専用ミラー                                                                                                  |
-| `/strategy/status`                      | 経営状況。pilot 判定・施策の同時進行・領域の警告の要約とリンク + 週次メトリクス (60 秒キャッシュ)                                                                                               |
+| `/strategy/status`                      | 経営状況。実験と pilot・施策の同時進行・領域の警告の要約とリンク + 週次メトリクス (60 秒キャッシュ)                                                                                               |
 | `/strategy`                       | 方針。事業計画の題目・事業原則・設計と方針の文書。明細は `/strategy/business-plan` (計画の詳細)・`/content/geo` (Geo 分析)・`/content/geo-posts` (X 企画)・`/product/note-plan` (note 商品) へ割り振った |
 | `/site/queues`                    | サイトの是正キュー (ブログ品質・AI 解説・企画キュー・SNS・実験)。旧 経営状況ページの進捗キュー                                                                                                      |
 | `/domains/<id>`                   | 領域の概要 (サイドメニューのグループ名から開く)。判断に使う画面・構えと狙い・タスク・文書・担当エージェント/スキル                                                                                  |

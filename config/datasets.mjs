@@ -866,7 +866,6 @@ export const DATASETS = [
       { field: "experiments[].pilot_videos[].survey_ids[]", to: "surveys.master", key: "[].id" },
       { field: "experiments[].pilot_videos[].metric_keys[]", to: "registry:metrics" },
     ] }),
-  d("business.pilot-board", "data/business/pilot-board.json", "ledger", "strategy", "data", "収益化 pilot の判定ボードの入力 (開始日・窓・判定に使う指標)", { schema: "config/schema/business.pilot-board.schema.json" }),
   d("business.domain-stances", "data/business/domain-stances.json", "ledger", "strategy", "data", "領域ごとの構え・狙い・構えを変える条件・改善 Metric・KPI (優先順位の正本。月次の重点・週次 Must・backlog の領域タグが従う)", {
     schema: "config/schema/business.domain-stances.schema.json",
     refs: [
@@ -1565,6 +1564,7 @@ export const RETIRED = [
   // 品質ゲートの基準ではないシステムの設定を .claude/config/ から config/ へ (2026-11-14 DIR-PLACEMENT-CLEANUP-01)
   { from: ".claude/config/env-registry.json", to: "config/env-registry.json", since: "2026-11-14" },
   { from: ".claude/config/model-pricing.json", to: "config/model-pricing.json", since: "2026-11-14" },
+  { from: "data/business/pilot-board.json", to: "data/business/experiments.json (pilot 欄を持つ実験)", since: "2026-12-03" },
 ];
 
 const BY_ID = new Map(DATASETS.map((ds) => [ds.id, ds]));

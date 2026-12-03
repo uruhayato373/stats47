@@ -42,7 +42,7 @@ export interface GateInputs {
   adminStatPilot: AdminStatPilotProgress;
   /** judgeTrafficGate の結果。閾値か記録を読めなければ null */
   traffic: ExternalJudgment | null;
-  /** judgeProductExpansionGate の結果。pilot 判定ボードを読めなければ null */
+  /** judgeProductExpansionGate の結果。実験と pilot を読めなければ null */
   productExpansion: (ExternalJudgment & { lacking: string[] }) | null;
 }
 
@@ -120,7 +120,7 @@ const SOURCES: Record<GateName, (inp: GateInputs) => Judgment> = {
     return { state: traffic.state, source, href: null, note: traffic.note };
   },
   商品横展開: ({ productExpansion }) => {
-    const source = "pilot 判定ボード (judgeProductExpansionGate)";
+    const source = "実験と pilot (judgeProductExpansionGate)";
     const href = "/strategy/pilots";
     if (!productExpansion) return { state: "no-source", source, href, note: "判定元の state を読めない" };
     return { state: productExpansion.state, source, href, note: productExpansion.note, details: productExpansion.lacking };

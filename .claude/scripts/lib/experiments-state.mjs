@@ -15,6 +15,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 import { pathToFileURL } from "node:url";
 import { datasetPath } from "../../../config/datasets.mjs";
+import { assertDatasetShape } from "../../../packages/ops/src/datasets/dataset-shape.mjs";
 
 const STATE_PATH = datasetPath("business.experiments");
 
@@ -27,8 +28,10 @@ export function readState() {
   return JSON.parse(readFileSync(STATE_PATH, "utf-8"));
 }
 
+/** 書く前に台帳の schema (config/schema/business.experiments.schema.json) で形を確かめる。合わなければ書かずに例外 */
 export function writeState(state) {
   const next = { ...state, updated_at: new Date().toISOString() };
+  assertDatasetShape("business.experiments", next);
   mkdirSync(dirname(STATE_PATH), { recursive: true });
   writeFileSync(STATE_PATH, JSON.stringify(next, null, 2) + "\n", "utf-8");
   return next;
@@ -76,8 +79,10 @@ export function addExperiment(partial) {
     hypothesis: partial.hypothesis || "",
     target_metric: partial.target_metric || "",
     target_delta: partial.target_delta || "",
-    rubric: partial.rubric || null,
-    baseline: partial.baseline || null,
+    ...(partial.rubric ? { rubric: partial.rubric } : {}),
+    ...(partial.baseline ? { baseline: partial.baseline } : {}),
+    ...(partial.card ? { card: partial.card } : {}),
+    ...(partial.pilot ? { pilot: partial.pilot } : {}),
     status: "proposed",
     created_at: now,
     started_at: null,
@@ -103,10 +108,12 @@ export function updateExperiment(id, patch) {
   return state.experiments[idx];
 }
 
+/** 状態の遷移。paused (保留) は続けるか打ち切るかの判断待ちで、running に戻すか終える (2026-12-03 に追加) */
 const ALLOWED = {
   proposed: ["running", "abandoned"],
-  running: ["measuring", "running", "abandoned"],
-  measuring: ["running", "done", "abandoned"],
+  running: ["measuring", "running", "paused", "abandoned"],
+  measuring: ["running", "paused", "done", "abandoned"],
+  paused: ["running", "done", "abandoned"],
   done: [],
   abandoned: [],
 };
@@ -126,7 +133,7 @@ export function transitionStatus(id, newStatus, meta = {}) {
   const entry = { date: now, action: newStatus, ...meta };
   exp.status = newStatus;
   if (newStatus === "running" && !exp.started_at) exp.started_at = now;
-  if (newStatus === "done" && !exp.closed_at) exp.closed_at = now;
+  if ((newStatus === "done" || newStatus === "abandoned") && !exp.closed_at) exp.closed_at = now;
   exp.history = [...(exp.history || []), entry];
   state.experiments[idx] = exp;
   writeState(state);

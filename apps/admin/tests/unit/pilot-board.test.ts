@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { buildPilotBoard, type PilotInputs, type PilotSpec } from "@/lib/pilot-board";
+import { buildPilotBoard, pilotSpecsFrom, type PilotInputs, type PilotSpec } from "@/lib/pilot-board";
 
 const BASE: PilotInputs = {
   today: "2026-10-27",
@@ -138,5 +138,34 @@ describe("pilot 判定ボード", () => {
     expect(row).toMatchObject({ start: "2026-08-23", judgeDate: "2026-10-18", state: "paused" });
     expect(row.stateNote).toBe("2026-09-23 から保留・次の確認 2026-12-01");
     expect(row.metrics[0]).toMatchObject({ status: "missing", value: "公開 0/2 本 (script-next・brief-ready)" });
+  });
+});
+
+// 意図: pilot は実験の台帳の pilot 欄を持つ実験から作る (2026-12-03 に pilot-board.json を統合)。
+// 終えた実験を判定ボードに残さず、保留の実験は保留として出す
+describe("pilotSpecsFrom (実験の台帳から pilot を作る)", () => {
+  const pilot = { route: "展開順序 1", schedule: blogProduct.schedule, metrics: blogProduct.metrics };
+  const exp = (id: string, status: string, extra: object = {}) => ({ id, title: `実験 ${id}`, status, history: [], ...extra });
+
+  it("pilot 欄を持ち、終えていない実験だけを pilot にする。card が無ければ実験の id を使う", () => {
+    const specs = pilotSpecsFrom([
+      exp("EXP-001", "running", { pilot, card: "PRODUCT-FUNNEL-DEPLOY-01" }),
+      exp("EXP-002", "running"),
+      exp("EXP-003", "done", { pilot }),
+      exp("EXP-004", "abandoned", { pilot }),
+      exp("EXP-005", "paused", { pilot }),
+    ]);
+    expect(specs.map((s) => [s.id, s.card])).toEqual([
+      ["EXP-001", "PRODUCT-FUNNEL-DEPLOY-01"],
+      ["EXP-005", "EXP-005"],
+    ]);
+    expect(specs[0]).toMatchObject({ title: "実験 EXP-001", route: "展開順序 1", schedule: blogProduct.schedule });
+  });
+
+  it("状態が paused の実験は、履歴に paused が無くても保留として判定する", () => {
+    const own = { ...pilot, schedule: { kind: "experiment" as const, id: "EXP-005" } };
+    const [spec] = pilotSpecsFrom([exp("EXP-005", "paused", { pilot: own })]);
+    const [row] = buildPilotBoard([spec], { ...BASE, experiments: [exp("EXP-005", "paused", { started_at: "2026-10-01", experiment_window: { start: "2026-10-01" } })] });
+    expect(row.state).toBe("paused");
   });
 });

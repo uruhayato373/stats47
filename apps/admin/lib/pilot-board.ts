@@ -1,10 +1,10 @@
 /**
- * 収益化 pilot の判定ボード。台帳 `data/business/pilot-board.json` と週次の記録から、
+ * 収益化 pilot の判定ボード。実験の台帳 `data/business/experiments.json` の `pilot` 欄と週次の記録から、
  * pilot ごとの開始日・判定日・指標の現在値・状態を決める。ファイルは読まない (読むのは lib/server/pilot-board.ts)。
  *
  * 状態の決め方 (上から順に最初に当たったもの):
  *   未開始   = 開始日が無い
- *   保留     = 実験台帳の最新の履歴が paused
+ *   保留     = 実験の状態か最新の履歴が paused
  *   判定不能 = 指標のどれかが記録なし、または記録が古い
  *   計測中   = 今日が判定日より前
  *   判定待ち = 判定日を過ぎ、指標がそろっている
@@ -66,6 +66,16 @@ export interface ExperimentRecord {
   measuring_observations?: unknown[];
   pilot_videos?: Array<{ title: string; status: string }>;
   history?: Array<{ date: string; action: string }>;
+}
+
+/** 実験の台帳の 1 件のうち、pilot として読む部分 (pilot 欄は 2026-12-03 に pilot-board.json から統合) */
+export type ExperimentWithPilot = ExperimentRecord & { card?: string; pilot?: Omit<PilotSpec, "id" | "title" | "card"> };
+
+/** pilot 欄を持つ実験を、判定ボードの入力 (PilotSpec) にする。終えた実験 (done・abandoned) は出さない */
+export function pilotSpecsFrom(experiments: ExperimentWithPilot[]): PilotSpec[] {
+  return experiments
+    .filter((e) => e.pilot && e.status !== "done" && e.status !== "abandoned")
+    .map((e) => ({ id: e.id, title: e.title, card: e.card ?? e.id, ...e.pilot! }));
 }
 
 export interface PilotInputs {
@@ -215,7 +225,7 @@ function resolveDates(spec: PilotSpec, inp: PilotInputs): Pick<PilotRow, "start"
       start: s.start,
       startEvidence: s.startEvidence,
       judgeDate: s.start ? addDays(s.start, s.windowDays) : null,
-      judgeSource: `開始日 + ${s.windowDays} 日 (pilot-board.json)`,
+      judgeSource: `開始日 + ${s.windowDays} 日 (実験の台帳の pilot 欄)`,
     };
   }
   if (s.kind === "improvement") {
@@ -267,9 +277,12 @@ export function buildPilotBoard(specs: PilotSpec[], inp: PilotInputs): PilotRow[
     if (!dates.start) {
       state = "not-started";
       stateNote = dates.startEvidence;
-    } else if (lastAction?.action === "paused") {
+    } else if (exp?.status === "paused" || lastAction?.action === "paused") {
       state = "paused";
-      stateNote = `${lastAction.date.slice(0, 10)} から保留${exp?.next_check_date ? `・次の確認 ${exp.next_check_date}` : ""}`;
+      // 保留を始めた日は、履歴の最後の paused の行 (状態の付け直しなど後の記録に引きずられない)
+      const pausedEntry = [...(exp?.history ?? [])].reverse().find((h) => h.action === "paused");
+      const pausedAt = pausedEntry ? `${pausedEntry.date.slice(0, 10)} から` : "";
+      stateNote = `${pausedAt}保留${exp?.next_check_date ? `・次の確認 ${exp.next_check_date}` : ""}`;
     } else if (gaps.length > 0) {
       state = "no-data";
       stateNote = gaps.map((m) => `${m.label}: ${m.status === "stale" ? "記録が古い" : m.note}`).join(" / ");

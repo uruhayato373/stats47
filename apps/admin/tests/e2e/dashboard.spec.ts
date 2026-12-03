@@ -16,8 +16,8 @@ test.describe("/strategy/status 経営状況", () => {
     await expect(page.getByRole("heading", { name: "経営状況", level: 1 })).toBeVisible();
     await expect(page.getByRole("heading", { name: "今週の判断" })).toBeVisible();
     await expect(page.getByRole("heading", { name: "メトリクス (週次)" })).toBeVisible();
-    // 判断ゲートの表にも pilot 判定ボードへのリンクがあるので、カード (見出し + 判定待ちの件数) に絞る
-    await expect(page.locator("main").getByRole("link", { name: /^pilot 判定 判定待ち/ })).toHaveAttribute("href", "/strategy/pilots");
+    // 判断ゲートの表にも 実験と pilot へのリンクがあるので、カード (見出し + 判定待ちの件数) に絞る
+    await expect(page.locator("main").getByRole("link", { name: /^実験と pilot 判定待ち/ })).toHaveAttribute("href", "/strategy/pilots");
   });
 
   test("施策の同時進行から効果の判定待ちの台帳へ移れる", async ({ page }) => {

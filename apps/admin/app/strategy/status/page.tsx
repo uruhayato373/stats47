@@ -39,7 +39,7 @@ export default function DashboardPage() {
   const cards = [
     {
       href: "/strategy/pilots",
-      title: "pilot 判定",
+      title: "実験と pilot",
       value: `判定待ち ${pilotCount("due")}・判定不能 ${pilotCount("no-data")}`,
       sub: `${overdueNoData ? `判定不能のうち ${overdueNoData} 件は判定日を過ぎた・` : ""}計測中 ${pilotCount("measuring")} / 全 ${pilots.rows.length} 件`,
     },
@@ -61,12 +61,12 @@ export default function DashboardPage() {
 
   return (
     <>
-      <PageHeading title="経営状況" source="pilot-board.json + improvements.md + 収益化戦略 §5 + data/ の週次記録" />
+      <PageHeading title="経営状況" source="experiments.json + improvements.md + 収益化戦略 §5 + data/ の週次記録" />
       {/* ホームから移した KPI の一覧 (2026-12-02)。ホームのタイルの見出しからここへ飛ぶ */}
       <KpiTree />
       <Section
         title="今週の判断"
-        note={`判断ゲートの表は ${gates.source} の §5。状態は判定関数の結果 (アフィリエイト運用の measurementGate・pilot の readiness・売上の計測範囲・T1〜T4 の閾値と 28 日 PV・pilot 判定ボードの定義) を写したもので、判定する関数や記録が無い行、判定を保留する行は「判定元なし」と出す。B2B基盤 の行には、行政向け商品の検証 (§5 の 4 段階) の進み具合を聞き取り台帳 ${ADMIN_STAT_INTERVIEWS_PATH} から導いて並べ、台帳から導けない値は「未記録」と出す。`}
+        note={`判断ゲートの表は ${gates.source} の §5。状態は判定関数の結果 (アフィリエイト運用の measurementGate・pilot の readiness・売上の計測範囲・T1〜T4 の閾値と 28 日 PV・実験の台帳の pilot 欄) を写したもので、判定する関数や記録が無い行、判定を保留する行は「判定元なし」と出す。B2B基盤 の行には、行政向け商品の検証 (§5 の 4 段階) の進み具合を聞き取り台帳 ${ADMIN_STAT_INTERVIEWS_PATH} から導いて並べ、台帳から導けない値は「未記録」と出す。`}
       >
         <Grid min="sm">
           {cards.map((c) => (

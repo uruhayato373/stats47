@@ -4,17 +4,25 @@ import { Cell, DataTable, Row, StatCard, StatusBadge } from "@/components/admin-
 import { Grid, Section } from "@/components/layout-primitives";
 import { ErrorNote, PageHeading } from "@/components/ops/primitives";
 import type { MetricStatus, PilotState } from "@/lib/pilot-board";
-import { PILOT_BOARD_PATH, pilotBoard } from "@/lib/server/pilot-board";
+import { EXPERIMENTS_PATH, otherExperiments, pilotBoard } from "@/lib/server/pilot-board";
 
 import { PilotCriteria } from "./pilot-criteria";
 
 export const dynamic = "force-dynamic";
-export const metadata = { title: "pilot 判定 — stats47 admin" };
+export const metadata = { title: "実験と pilot — stats47 admin" };
 
 /**
- * pilot 判定ボード: 収益化戦略 §3.5 の回収経路3つ・§3.6 の商品の展開順序・§6 の YouTube pilot を、
- * 開始日・判定日・指標の現在値・合格と撤退の基準で 1 か所に並べる。読み取り専用。入力は data/business/pilot-board.json。
+ * 実験と pilot: 実験の台帳 (data/business/experiments.json) のうち、収益化の pilot (pilot 欄を持つ実験) を
+ * 開始日・判定日・指標の現在値・合格と撤退の基準で並べ、その下に終えていないほかの実験を出す。読み取り専用。
+ * 書き手は実験のスキル (nsm-experiment) と .claude/scripts/lib/experiments-state.mjs。
  */
+
+const experimentStatusLabel: Record<string, string> = {
+  proposed: "提案中",
+  running: "実行中",
+  measuring: "計測中",
+  paused: "保留",
+};
 
 const stateLabel: Record<PilotState, string> = {
   "not-started": "未開始",
@@ -38,19 +46,17 @@ const metricTone: Record<MetricStatus, "good" | "warn" | "bad" | "info"> = {
 };
 const metricLabel: Record<MetricStatus, string> = { ok: "記録あり", waiting: "窓待ち", missing: "記録なし", stale: "記録が古い" };
 
-/** pilot 判定 (型 B: 一覧・キュー)。件数 → pilot 一覧 */
+/** 実験と pilot (型 B: 一覧・キュー)。件数 → 収益化の pilot → そのほかの実験 → 決まり */
 export default function PilotBoardPage() {
   const board = pilotBoard();
   const count = (s: PilotState) => board.rows.filter((r) => r.state === s).length;
   const overdueNoData = board.rows.filter((r) => r.state === "no-data" && r.judgeOverdue).length;
+  const others = otherExperiments();
 
   return (
     <>
-      <PageHeading title="pilot 判定" source={`${PILOT_BOARD_PATH} + data/ の週次記録`}>
-        <p className="max-w-4xl text-sm text-muted-foreground">
-          収益化の pilot を、開始日・判定日・判定に使う指標の現在値で並べる。記録が無い指標や古い記録は 0 と読まずに「判定不能」と出す。
-          GA4 の導線クリックは直近 28 日の累計なので、開始日より前の日を含む窓は使わない。開始日や指標を変えるときは台帳を編集する。
-        </p>
+      <PageHeading title="実験と pilot" source={`${EXPERIMENTS_PATH} + data/ の週次記録`}>
+        <p className="max-w-4xl text-sm text-muted-foreground">試している施策が、判定日までに判定できる状態か、判定日を過ぎていないかを見る。</p>
       </PageHeading>
 
       {board.error ? <ErrorNote error={board.error} /> : null}
@@ -59,11 +65,11 @@ export default function PilotBoardPage() {
         <StatCard label="計測中" icon={<TimerIcon />} value={String(count("measuring"))} sub={`今日 ${board.today}`} tone="good" />
         <StatCard label="判定待ち" icon={<HourglassIcon />} value={String(count("due"))} sub="判定日を過ぎた" tone={count("due") ? "warn" : "good"} />
         <StatCard label="判定不能" icon={<CircleHelpIcon />} value={String(count("no-data"))} sub={overdueNoData ? `うち ${overdueNoData} 件は判定日を過ぎた` : "記録なし・古い記録"} tone={count("no-data") ? "bad" : "good"} />
-        <StatCard label="未開始・保留" icon={<CirclePauseIcon />} value={String(count("not-started") + count("paused"))} sub="開始日なし / 実験台帳で保留" tone="neutral" />
+        <StatCard label="未開始・保留" icon={<CirclePauseIcon />} value={String(count("not-started") + count("paused"))} sub="開始日なし / 保留" tone="neutral" />
       </Grid>
 
-      <Section title="pilot 一覧" count={board.rows.length}>
-        <DataTable columns={["pilot", "状態", "開始日", "判定日", "指標と現在値", "合格・撤退の基準", "参照"]}>
+      <Section title="収益化の pilot" count={board.rows.length}>
+        <DataTable columns={["pilot", "状態", "開始日", "判定日", "指標と現在値", "合格・撤退の基準"]}>
           {board.rows.map((row) => (
             <Row key={row.id}>
               <Cell>
@@ -116,12 +122,35 @@ export default function PilotBoardPage() {
               <Cell>
                 <PilotCriteria criteria={row.criteria} />
               </Cell>
+            </Row>
+          ))}
+        </DataTable>
+      </Section>
+
+      <Section title="そのほかの実験" count={others.length}>
+        <DataTable columns={["実験", "状態", "次の確認"]}>
+          {others.map((e) => (
+            <Row key={e.id}>
+              <Cell>{e.title}</Cell>
+              <Cell nowrap>
+                <StatusBadge tone={e.status === "paused" ? "neutral" : e.status === "proposed" ? "neutral" : "info"}>
+                  {experimentStatusLabel[e.status] ?? e.status}
+                </StatusBadge>
+              </Cell>
               <Cell nowrap muted>
-                <code className="font-mono text-xs">{row.card}</code>
+                {e.nextCheckDate ?? "—"}
               </Cell>
             </Row>
           ))}
         </DataTable>
+      </Section>
+
+      <Section title="この画面の決まり">
+        <ul className="m-0 flex max-w-4xl list-disc flex-col gap-1 pl-5 text-xs text-muted-foreground">
+          <li>記録が無い指標や古い記録は 0 と読まずに「判定不能」と出す。</li>
+          <li>GA4 の導線クリックは直近 28 日の累計なので、開始日より前の日を含む窓は使わない。</li>
+          <li>開始日・指標・状態を変えるときは、実験のスキル (nsm-experiment) で実験の台帳を書き換える。</li>
+        </ul>
       </Section>
     </>
   );
