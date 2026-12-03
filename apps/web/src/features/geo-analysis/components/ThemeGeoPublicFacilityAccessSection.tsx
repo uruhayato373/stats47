@@ -1,5 +1,5 @@
-import { GEO_ANALYSES } from '@stats47/data-configs/geo';
 import { hrefFor } from '@stats47/data-configs/content/href';
+import { GEO_ANALYSES } from '@stats47/data-configs/geo';
 
 import Link from '@/components/atoms/SiteLink';
 import { SectionHeader } from '@/components/section';

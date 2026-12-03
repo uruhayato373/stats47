@@ -4,11 +4,11 @@ import {
   SidebarMenuItem,
   SidebarMenuSubButton,
 } from '@stats47/components/atoms/ui/sidebar';
+import { hrefFor } from '@stats47/data-configs/content/href';
 import {
   findGeoLayer,
   type GeoLayerSlug,
 } from '@stats47/data-configs/geo';
-import { hrefFor } from '@stats47/data-configs/content/href';
 
 import Link from '@/components/atoms/SiteLink';
 import { RailStack } from '@/components/rail';

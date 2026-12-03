@@ -9,6 +9,8 @@
  * 県名が観測値に無い項目は触らずに残す (監査が pref-unknown-area / pref-data-mismatch で落とす)。監査は緩めない。
  */
 
+import { prefectureShortName } from "@stats47/area/short-name";
+
 export interface PrefectureFact {
   areaName: string;
   areaCode?: string;
@@ -24,9 +26,9 @@ interface CommentaryItem {
   [key: string]: unknown;
 }
 
-/** 「岡山県」と「岡山」、前後の空白の違いを吸収する。北海道の「道」は落とさない */
+/** 「岡山県」と「岡山」、前後の空白の違いを吸収する。北海道の「道」は落とさない (短縮は単一実装の prefectureShortName) */
 function normalizeName(name: string): string {
-  return name.trim().replace(/[都府県]$/, "");
+  return prefectureShortName(name.trim());
 }
 
 export function fillPrefectureFacts<T extends { prefectureCommentary?: unknown }>(

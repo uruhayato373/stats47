@@ -3,8 +3,8 @@ import type { ReactNode } from 'react';
 import { notFound } from 'next/navigation';
 
 import { to2DigitPrefCode } from '@stats47/area';
-import { GEO_ANALYSES, GEO_LAYERS, GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/geo';
 import { hrefFor } from '@stats47/data-configs/content/href';
+import { GEO_ANALYSES, GEO_LAYERS, GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/geo';
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 
 import Link from '@/components/atoms/SiteLink';
