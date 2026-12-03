@@ -1626,8 +1626,9 @@ updated: 2026-11-01
 - **事象**: `pr-skip-ci-head-guard.yml` の pull_request_target の run が 2026-12-03 08:49 UTC から 3 回続けて startup_failure (run 47070026797・47072091113・47074434093。最後の成功は 2026-12-02 05:45 UTC)。注記は「GitHub restricts `pull_request_target` on public repositories by default」。GitHub 公式 (https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target#default-policy-for-pull_request_target、2026-12-03 確認) は、公開リポジトリで pull_request_target を止める既定の方針を 2026-12-02 から強制すると書いている。
 - **影響**: PR #1323 のマージ (squash `abf396f45`、本文に skip 指定) で本番デプロイが自動起動せず、手で `gh workflow run deploy-workers.yml --ref main` を起動した (run 47089197462)。先頭が skip 指定のコミットのとき品質チェックを起動し直す job も動かない。workflow_run の job (承認待ちの起動し直し) は影響を受けない。
 - **済み (2026-12-03)**: オーナー指示で ① を採り、squash の設定を `squash_merge_commit_title=PR_TITLE`・`squash_merge_commit_message=PR_BODY` に変えた (`gh api repos/uruhayato373/stats47 --jq .squash_merge_commit_message` で PR_BODY を確認)。`branch-workflow.md` に節を足した。
-- **残り**: ① 次の develop→main のマージで、手を触れずに `deploy-workers.yml` の push の run ができることを確かめる。② `pr-skip-ci-head-guard.yml` の `pull_request_target` の 2 job は動かず、PR の更新ごとに startup_failure の run を積む。trigger と 2 job と契約テストを外すか、オーナーが方針で許可するかを決める。
-- **完了条件**: ① の run が確認でき、② の扱いが決まって workflow・冒頭コメント・テストがそれに合っている。
+- **済み (2026-12-03)**: オーナー指示で、動かなくなった `pull_request_target` の 2 job と `deploy-workers.yml` の job `post-deploy-smoke`、その契約テストを外した。
+- **残り**: 次の develop→main のマージで、手を触れずに `deploy-workers.yml` の push の run ができ、続けて Post-Deploy Smoke が workflow_run で走ることを確かめる。
+- **完了条件**: 上の 2 つの run が確認できる。
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
