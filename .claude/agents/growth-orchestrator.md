@@ -1,5 +1,6 @@
 ---
 name: growth-orchestrator
+domain: strategy
 description: AdSense のページ種別ごとの収益から今週張る施策を決め、担当のスキルへ 1 件ずつ渡す週次ループの担当 (スキル growth-levers)。数字の表は決定的なスクリプトが作り、背景の調査は NotebookLM、短い下書きはローカル AI、独立したレビューは Codex に回して Claude のトークンを節約する。施策の中身は担当の agent が持ち、本 agent は選ぶことと振り分けと記録だけを持つ。
 model: sonnet
 effort: medium

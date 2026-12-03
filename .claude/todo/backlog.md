@@ -49,6 +49,14 @@ updated: 2026-11-01
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [ADMIN-TODO-ID-LINK-01] 領域の概要から開くカードのリンク (/todo?id=) が、そのカードを示さない
+タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npm run test -w apps/admin -- todo] [起票:2026-12-03] [領域:管理]
+
+- **現状**: 領域の概要 `apps/admin/app/domains/[id]/page.tsx:86` はカードを `/todo?id=<ID>` へリンクするが、`apps/admin/app/todo/page.tsx` の Query は `id` を読まないので、やること（未着手）の一覧の先頭が開くだけになる (2026-12-03 に `/domains/strategy` の STRATEGY-LEDGER-JSON-01 で確認)。
+- **次**: `/todo` で `id` を受け、そのカードだけを表示する (層は自動で決める) か、リンク先をエディタで開く形 (今週の計画のカード列と同じ) に揃えるかを選んで直す。
+- **完了条件**: `/domains/<id>` のカードのリンクを押すと、そのカードが表示されるかエディタで開き、todo の単体テストか e2e がそれを固定している。
+
+
 ### [MAC-MINI-MIGRATION-01] Mac mini への移行を完走する（ログイン・launchd・予定タスク）
 タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [起票:2026-12-02] [領域:サイト]
 
