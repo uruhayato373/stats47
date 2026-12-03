@@ -106,14 +106,14 @@ function fromGate(gate: GateStatus | null, source: string, href: string): Judgme
 const noSource = (note: string): Judgment => ({ state: "no-source", source: "なし", href: null, note });
 
 const SOURCES: Record<GateName, (inp: GateInputs) => Judgment> = {
-  計測: (inp) => fromGate(inp.measurementGate, "アフィリエイト運用の measurementGate", "/affiliate"),
+  計測: (inp) => fromGate(inp.measurementGate, "アフィリエイト運用の measurementGate", "/ads/results"),
   AdSense: (inp) => {
     const source = "売上の計測範囲 (AdSense)";
     const c = inp.adsenseCoverage;
-    if (!c) return { state: "no-source", source, href: "/revenue", note: "判定元の state を読めない" };
-    return { state: c.state === "measured" ? "pass" : "fail", source, href: "/revenue", note: `${c.state}: ${c.note}` };
+    if (!c) return { state: "no-source", source, href: "/strategy/revenue", note: "判定元の state を読めない" };
+    return { state: c.state === "measured" ? "pass" : "fail", source, href: "/strategy/revenue", note: `${c.state}: ${c.note}` };
   },
-  アフィ横展開: (inp) => fromGate(inp.pilotReadiness, "アフィリエイト pilot の readiness", "/affiliate"),
+  アフィ横展開: (inp) => fromGate(inp.pilotReadiness, "アフィリエイト pilot の readiness", "/ads/results"),
   トラフィック拡大: ({ traffic }) => {
     const source = "T1〜T4 の閾値と 28 日 PV (judgeTrafficGate)";
     if (!traffic) return { state: "no-source", source, href: null, note: "判定元の state を読めない" };

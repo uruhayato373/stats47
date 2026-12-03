@@ -2,7 +2,7 @@
 paths:
   - ".claude/scripts/page-quality/**"
   - ".claude/skills/analytics/performance-improvement/page-quality-budgets.json"
-  - "apps/admin/app/quality/page-audit/**"
+  - "apps/admin/app/site/page-audit/**"
   - "apps/admin/lib/server/page-quality.ts"
   - ".github/workflows/quality-suite-weekly.yml"
 ---

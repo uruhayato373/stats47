@@ -1,6 +1,6 @@
 ---
 name: generate-note-charts
-domain: product
+domain: channel
 description: note 記事用 SVG チャートを生成し PNG に変換する。Use when user says "noteチャート生成", "note画像生成". 本文の散布図・横棒グラフ等に対応. カバーはCodex imagegenへ. 記事本文完成後に実行.
 disable-model-invocation: true
 primary_agent: chart-author

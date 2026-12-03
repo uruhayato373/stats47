@@ -3,7 +3,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { cleanupFixtureRoot, makeFixtureRoot } from "../helpers/fixture-root";
 
 /**
- * 広告の配置 (/affiliate/layout) のサーバー層。
+ * 広告の配置 (/ads/layout) のサーバー層。
  *
  * 意図: ①撮影は日付ごとに残るので、manifest のある最新の日付を読む (撮影の途中で止まった日・日付でない置き場を拾わない)
  *   ②台帳の行の AdSense のユニットは撮影スクリプトと同じ規則で決める (adsenseSlot → marker の定数名 → ページ末の枠)。

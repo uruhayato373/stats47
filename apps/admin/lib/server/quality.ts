@@ -222,7 +222,7 @@ export function qualityQueues(): QualityQueue[] {
           generatedAt: d.generated_at,
           total: Array.isArray(d.results) ? d.results.length : null,
           defects: errorUrls.size,
-          detail: `${d.mode ?? "-"} / warning ${violations.length - errorUrls.size} 件。詳細は /quality/page-audit`,
+          detail: `${d.mode ?? "-"} / warning ${violations.length - errorUrls.size} 件。詳細は /site/page-audit`,
         };
       },
     ),
@@ -246,7 +246,7 @@ function catalogAuditQueue(): QualityQueue {
     total: summary.themeCount,
     defects: summary.totalErrorCount,
     defectLabel: "error",
-    detail: `warning ${summary.totalWarnCount} 件 / HARM該当 ${summary.harmThemes.length} テーマ。詳細は /quality/catalog-audit`,
+    detail: `warning ${summary.totalWarnCount} 件 / HARM該当 ${summary.harmThemes.length} テーマ。詳細は /data/catalog-audit`,
   };
 }
 

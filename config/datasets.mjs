@@ -256,27 +256,27 @@ export const DATASETS = [
   d("config.paths", "config/paths.{name}", "config", "ops", "config", "config/ の置き場の定数 (コードが import する)"),
   d("config.inbound-utm", "config/inbound-utm.{name}", "config", "product", "config", "商品 (Kindle・note) からサイトへ戻るリンクの UTM 規約 (コードが import する)"),
   d("config.datasets", "config/datasets.{name}", "config", "ops", "config", "この台帳"),
-  d("kdp.listings", P.KDP_LISTINGS, "ledger", "product", "data", "KDP の出品内容と公開・審査状態", { schema: "config/schema/kdp.listings.schema.json", refs: [
+  d("kdp.listings", P.KDP_LISTINGS, "ledger", "channel", "data", "KDP の出品内容と公開・審査状態", { schema: "config/schema/kdp.listings.schema.json", refs: [
       { field: "listings.$keys", to: "products.kindle-books", key: "books.$keys" },
       { field: "listings.*.id", to: "products.kindle-books", key: "books.$keys" },
     ] }),
   d("image.routes", "config/image-generation-routes.json", "config", "ops", "config", "AI 画像の生成経路の登録 (未登録の画像 API 呼び出しを止める)", { schema: "config/schema/image-generation-routes.schema.json" }),
-  d("kdp.listing-copy", P.KDP_LISTING_COPY, "ledger", "product", "data", "KDP の紹介文とキーワードの原稿 (台帳の description と keywords の正本)", {
+  d("kdp.listing-copy", P.KDP_LISTING_COPY, "ledger", "channel", "data", "KDP の紹介文とキーワードの原稿 (台帳の description と keywords の正本)", {
     schema: "config/schema/kdp.listing-copy.schema.json",
     // 出品台帳の keywords はこの原稿の写し (export-kdp-listings.ts が書く)。出品台帳だけを手で直すとずれるので止める。
     // 向きは原稿 → 出品台帳 (原稿の無い本が出品台帳に 20 冊あるため)。draft の原稿は出品台帳へ写さないので見ない。
     // description は原稿から組み立てた文章で写しではないため、ここでは比べない
     refs: [{ field: "books.$keys", unless: { status: "draft" }, to: "kdp.listings", key: "listings.$keys", copies: ["keywords"] }],
   }),
-  d("kdp.cover-thumbnail-checks", P.KDP_COVER_THUMBNAIL_CHECKS, "ledger", "product", "data", "KDP の表紙を検索結果の大きさに縮めて目で確かめた記録 (表紙の SHA ごと。公開の前提)", { schema: "config/schema/kdp.cover-thumbnail-checks.schema.json", refs: [
+  d("kdp.cover-thumbnail-checks", P.KDP_COVER_THUMBNAIL_CHECKS, "ledger", "channel", "data", "KDP の表紙を検索結果の大きさに縮めて目で確かめた記録 (表紙の SHA ごと。公開の前提)", { schema: "config/schema/kdp.cover-thumbnail-checks.schema.json", refs: [
       { field: "books.$keys", to: "kdp.listings", key: "listings.$keys" },
     ] }),
-  d("kdp.account", P.KDP_ACCOUNT, "config", "product", "config", "KDP の期待アカウント (個人情報は .local 側)", { schema: "config/schema/kdp.account.schema.json" }),
-  d("note.account", P.NOTE_ACCOUNT, "config", "product", "config", "note の期待アカウント", { schema: "config/schema/note.account.schema.json" }),
-  d("asp.connection", P.AFFILIATE_ASP, "config", "affiliate", "config", "A8 / もしも / afb の接続設定とサイト帰属", { schema: "config/schema/asp.connection.schema.json" }),
-  d("a8.report-automation", P.A8_REPORT_AUTOMATION, "config", "affiliate", "config", "A8 レポート収集の設定と programIdMap", { schema: "config/schema/a8.report-automation.schema.json" }),
-  d("a8.curated", P.A8_CURATED, "config", "affiliate", "config", "A8 scout の申請上限・採点の係数・NG ジャンル・vertical の写像・priority のバンド", { schema: "config/schema/a8.curated.schema.json" }),
-  d("affiliate.eligibility-policy", P.AFFILIATE_ELIGIBILITY_POLICY, "config", "affiliate", "config", "アフィリエイト広告の掲載可否の語彙 (状態・リスクの印・ページの種類・判定者)", { schema: "config/schema/affiliate.eligibility-policy.schema.json" }),
+  d("kdp.account", P.KDP_ACCOUNT, "config", "channel", "config", "KDP の期待アカウント (個人情報は .local 側)", { schema: "config/schema/kdp.account.schema.json" }),
+  d("note.account", P.NOTE_ACCOUNT, "config", "channel", "config", "note の期待アカウント", { schema: "config/schema/note.account.schema.json" }),
+  d("asp.connection", P.AFFILIATE_ASP, "config", "ads", "config", "A8 / もしも / afb の接続設定とサイト帰属", { schema: "config/schema/asp.connection.schema.json" }),
+  d("a8.report-automation", P.A8_REPORT_AUTOMATION, "config", "ads", "config", "A8 レポート収集の設定と programIdMap", { schema: "config/schema/a8.report-automation.schema.json" }),
+  d("a8.curated", P.A8_CURATED, "config", "ads", "config", "A8 scout の申請上限・採点の係数・NG ジャンル・vertical の写像・priority のバンド", { schema: "config/schema/a8.curated.schema.json" }),
+  d("affiliate.eligibility-policy", P.AFFILIATE_ELIGIBILITY_POLICY, "config", "ads", "config", "アフィリエイト広告の掲載可否の語彙 (状態・リスクの印・ページの種類・判定者)", { schema: "config/schema/affiliate.eligibility-policy.schema.json" }),
   d("admin.domains", P.DOMAINS, "master", "strategy", "data", "領域の正本 (管理画面のメニュー・backlog の領域タグ)", { schema: "config/schema/admin.domains.schema.json" }),
   d("config.schemas", "config/schema/{name}.schema.json", "schema", "ops", "config", "マスタ・台帳・設定の JSON の形の契約 (JSON Schema。ファイル名はカタログの id)"),
   d("psi.urls", P.PSI_URLS, "config", "site", "config", "PSI の計測対象 URL"),
@@ -287,60 +287,60 @@ export const DATASETS = [
   d("claude.model-pricing", "config/model-pricing.json", "config", "ops", "config", "Claude モデルの API 単価 (USD / 100 万トークン)。読むのは .claude/scripts/model-usage/", { schema: "config/schema/claude.model-pricing.schema.json" }),
 
   // ── data/ : 事業の記録 ──
-  d("note.kakei-expense-evidence", "data/note/kakei-expense-evidence.json", "ledger", "product", "data", "note 家計シリーズの十大費目→根拠指標の対応表 (build-kakei-note-evidence-data.mjs の入力)", { schema: "data/note/kakei-expense-evidence.schema.json", refs: [
+  d("note.kakei-expense-evidence", "data/note/kakei-expense-evidence.json", "ledger", "channel", "data", "note 家計シリーズの十大費目→根拠指標の対応表 (build-kakei-note-evidence-data.mjs の入力)", { schema: "data/note/kakei-expense-evidence.schema.json", refs: [
       { field: "entries[].evidence[].metricKey", to: "registry:metrics" },
       { field: "entries[].shareMetricKey", to: "registry:metrics" },
     ] }),
-  d("note.kakei-expense-evidence-schema", "data/note/kakei-expense-evidence.schema.json", "schema", "product", "data", "上の対応表の JSON Schema"),
-  d("note.series", "data/note/series.json", "master", "product", "data", "note のシリーズ (シリーズ ID をキーにした名前・読者・サイトへ戻す既定の遷移先と、パックのテーマ → シリーズの対応。シリーズごとのテーマの一覧は読み込み口が導く)。読み込みは packages/product-factory/src/channels/note/series.ts", {
+  d("note.kakei-expense-evidence-schema", "data/note/kakei-expense-evidence.schema.json", "schema", "channel", "data", "上の対応表の JSON Schema"),
+  d("note.series", "data/note/series.json", "master", "channel", "data", "note のシリーズ (シリーズ ID をキーにした名前・読者・サイトへ戻す既定の遷移先と、パックのテーマ → シリーズの対応。シリーズごとのテーマの一覧は読み込み口が導く)。読み込みは packages/product-factory/src/channels/note/series.ts", {
     schema: "config/schema/note.series.schema.json",
     refs: [
       { field: "seriesByTheme.*", to: "note.series", key: "series.$keys" },
       { field: "seriesByTheme.$keys", to: "products.packs", key: "packs.*.theme" },
     ],
   }),
-  d("note.articles", "data/note/articles.json", "ledger", "product", "data", "note 記事の ID 台帳 (編集メタ・本文の所在とマニフェストの SHA)。本文と画像の実体は R2", { schema: "data/note/articles.schema.json" }),
-  d("note.articles-schema", "data/note/articles.schema.json", "schema", "product", "data", "上の台帳の JSON Schema"),
-  d("note.body-figures", "data/note/body-figures.json", "ledger", "product", "data", "note 本文の図の台帳。記事ごとの図・指標・年と今の R2 との照合 (build-note-figure-ledger.mjs の生成物。有料本文は書かない)", { schema: "data/note/body-figures.schema.json", refs: [
+  d("note.articles", "data/note/articles.json", "ledger", "channel", "data", "note 記事の ID 台帳 (編集メタ・本文の所在とマニフェストの SHA)。本文と画像の実体は R2", { schema: "data/note/articles.schema.json" }),
+  d("note.articles-schema", "data/note/articles.schema.json", "schema", "channel", "data", "上の台帳の JSON Schema"),
+  d("note.body-figures", "data/note/body-figures.json", "ledger", "channel", "data", "note 本文の図の台帳。記事ごとの図・指標・年と今の R2 との照合 (build-note-figure-ledger.mjs の生成物。有料本文は書かない)", { schema: "data/note/body-figures.schema.json", refs: [
       { field: "articles[].key", to: "note.articles", key: "articles[].key" },
       { field: "articles[].rankingKey", to: "registry:metrics" },
     ] }),
-  d("note.body-figures-schema", "data/note/body-figures.schema.json", "schema", "product", "data", "上の台帳の JSON Schema"),
-  d("note.body-figure-reviews", "data/note/body-figure-reviews.json", "ledger", "product", "data", "note 本文の照合で人が読んで誤検知と確かめた主張と理由", { schema: "data/note/body-figure-reviews.schema.json", refs: [
+  d("note.body-figures-schema", "data/note/body-figures.schema.json", "schema", "channel", "data", "上の台帳の JSON Schema"),
+  d("note.body-figure-reviews", "data/note/body-figure-reviews.json", "ledger", "channel", "data", "note 本文の照合で人が読んで誤検知と確かめた主張と理由", { schema: "data/note/body-figure-reviews.schema.json", refs: [
       { field: "reviews.$keys", to: "note.body-figures", key: "articles[].key" },
       { field: "metricOverrides.$keys", to: "note.articles", key: "articles[].key" },
       { field: "metricOverrides.*.rankingKey", to: "registry:metrics" },
     ] }),
-  d("note.body-figure-reviews-schema", "data/note/body-figure-reviews.schema.json", "schema", "product", "data", "上の台帳の JSON Schema"),
-  d("note.magazines", "data/note/magazines.json", "ledger", "product", "data", "note マガジンの台帳 (記事台帳の magazine が参照するキーの正本)", { schema: "data/note/magazines.schema.json", refs: [
+  d("note.body-figure-reviews-schema", "data/note/body-figure-reviews.schema.json", "schema", "channel", "data", "上の台帳の JSON Schema"),
+  d("note.magazines", "data/note/magazines.json", "ledger", "channel", "data", "note マガジンの台帳 (記事台帳の magazine が参照するキーの正本)", { schema: "data/note/magazines.schema.json", refs: [
       { field: "magazines[].paidProductId", to: "products.packs", key: "packs.$keys" },
     ] }),
-  d("note.magazines-schema", "data/note/magazines.schema.json", "schema", "product", "data", "上の台帳の JSON Schema"),
-  d("note.paid-landing", "data/note/paid-landing/{name}.json", "ledger", "product", "data", "公開済み有料記事の無料部分の文言 (patch-note-paid-landing.mjs の入力)", { schema: "data/note/paid-landing.schema.json", refs: [
+  d("note.magazines-schema", "data/note/magazines.schema.json", "schema", "channel", "data", "上の台帳の JSON Schema"),
+  d("note.paid-landing", "data/note/paid-landing/{name}.json", "ledger", "channel", "data", "公開済み有料記事の無料部分の文言 (patch-note-paid-landing.mjs の入力)", { schema: "data/note/paid-landing.schema.json", refs: [
       { field: "key", to: "note.articles", key: "articles[].key" },
     ] }),
-  d("note.figure-updates", "data/note/figure-updates/{name}.json", "ledger", "product", "data", "公開済み note 記事の本文画像を差し替えた記録 (記事ごとに旧 URL→新 URL・画像の sha256・公開版の検証 4 点を追記。戻すための記録。update-note-body-figures.mjs が書く)", { schema: "data/note/figure-updates.schema.json", refs: [
+  d("note.figure-updates", "data/note/figure-updates/{name}.json", "ledger", "channel", "data", "公開済み note 記事の本文画像を差し替えた記録 (記事ごとに旧 URL→新 URL・画像の sha256・公開版の検証 4 点を追記。戻すための記録。update-note-body-figures.mjs が書く)", { schema: "data/note/figure-updates.schema.json", refs: [
       { field: "key", to: "note.articles", key: "articles[].key" },
     ] }),
-  d("note.figure-updates-schema", "data/note/figure-updates.schema.json", "schema", "product", "data", "上の記録の JSON Schema"),
-  d("note.paid-landing-schema", "data/note/paid-landing.schema.json", "schema", "product", "data", "上の文言の JSON Schema"),
-  d("note.cover-assets", "data/note/cover-assets.json", "ledger", "product", "data", "note カバーの台帳の正本 (記事ごとに、どの版が候補・採用・公開かの参照と公開の観測)。制作内容と版の記録は note.cover-records に分けて持ち、読み書きは packages/ops/src/note/cover-assets.mjs だけが 2 つを結ぶ", { schema: "data/note/cover-assets.schema.json", refs: [
+  d("note.figure-updates-schema", "data/note/figure-updates.schema.json", "schema", "channel", "data", "上の記録の JSON Schema"),
+  d("note.paid-landing-schema", "data/note/paid-landing.schema.json", "schema", "channel", "data", "上の文言の JSON Schema"),
+  d("note.cover-assets", "data/note/cover-assets.json", "ledger", "channel", "data", "note カバーの台帳の正本 (記事ごとに、どの版が候補・採用・公開かの参照と公開の観測)。制作内容と版の記録は note.cover-records に分けて持ち、読み書きは packages/ops/src/note/cover-assets.mjs だけが 2 つを結ぶ", { schema: "data/note/cover-assets.schema.json", refs: [
       { field: "articles[].articleKey", to: "note.articles", key: "articles[].key" },
       { field: "articles[].candidateRevisionId", to: "note.cover-records", key: "revisions[].id" },
       { field: "articles[].approvedRevisionId", to: "note.cover-records", key: "revisions[].id" },
       { field: "articles[].published.revisionId", to: "note.cover-records", key: "revisions[].id" },
     ] }),
-  d("note.cover-assets-schema", "data/note/cover-assets.schema.json", "schema", "product", "data", "上の台帳の JSON Schema"),
-  d("note.cover-records", "data/note/cover-records/{name}.json", "ledger", "product", "data", "note カバーの記事ごとの記録 (1 記事 1 ファイル。ファイル名は記事 key。制作 ID・方針・コピー・題材・根拠と、版の保存先・SHA・レビュー・生成元を登録順に持つ。正本 note.cover-assets の候補版・採用版・公開版の参照が指す先)", {
+  d("note.cover-assets-schema", "data/note/cover-assets.schema.json", "schema", "channel", "data", "上の台帳の JSON Schema"),
+  d("note.cover-records", "data/note/cover-records/{name}.json", "ledger", "channel", "data", "note カバーの記事ごとの記録 (1 記事 1 ファイル。ファイル名は記事 key。制作 ID・方針・コピー・題材・根拠と、版の保存先・SHA・レビュー・生成元を登録順に持つ。正本 note.cover-assets の候補版・採用版・公開版の参照が指す先)", {
     schema: "data/note/cover-records.schema.json",
     refs: [{ field: "articleKey", to: "note.cover-assets", key: "articles[].articleKey" },
       { field: "production.policyId", to: "note.cover-policies", key: "policies[].id" },
       { field: "revisions[].provenance.production.policyId", to: "note.cover-policies", key: "policies[].id" }],
   }),
-  d("note.cover-records-schema", "data/note/cover-records.schema.json", "schema", "product", "data", "上の記録の JSON Schema"),
-  d("note.cover-policies", "data/note/cover-policies.json", "master", "product", "data", "noteカバーのカテゴリ別方針ID・版・プロンプト", { schema: "data/note/cover-policies.schema.json" }),
-  d("note.cover-policies-schema", "data/note/cover-policies.schema.json", "schema", "product", "data", "カバー方針のJSON Schema"),
-  d("note.hashtags", "data/note/hashtags.json", "ledger", "product", "data", "note 記事ごとの承認済みハッシュタグ (記事の ID → タグ・本文の SHA・モデル・生成日時)。題・URL・系統は記事台帳から結ぶ。生成の記録を持ち書き手も別なので、記事台帳の列にはしない", {
+  d("note.cover-records-schema", "data/note/cover-records.schema.json", "schema", "channel", "data", "上の記録の JSON Schema"),
+  d("note.cover-policies", "data/note/cover-policies.json", "master", "channel", "data", "noteカバーのカテゴリ別方針ID・版・プロンプト", { schema: "data/note/cover-policies.schema.json" }),
+  d("note.cover-policies-schema", "data/note/cover-policies.schema.json", "schema", "channel", "data", "カバー方針のJSON Schema"),
+  d("note.hashtags", "data/note/hashtags.json", "ledger", "channel", "data", "note 記事ごとの承認済みハッシュタグ (記事の ID → タグ・本文の SHA・モデル・生成日時)。題・URL・系統は記事台帳から結ぶ。生成の記録を持ち書き手も別なので、記事台帳の列にはしない", {
     schema: "config/schema/note.hashtags.schema.json",
     refs: [{ field: "hashtags.$keys", to: "note.articles", key: "articles[].key" }],
   }),
@@ -539,15 +539,15 @@ export const DATASETS = [
   d("cloudflare.snapshots", "data/cloudflare/snapshots/{date}.json", "series", "ops", "data", "Cloudflare 日次 usage", { retain: "cloudflare" }),
   d("cloudflare.history", "data/cloudflare/history.csv", "series", "ops", "data", "Cloudflare usage の推移"),
   d("cloudflare.latest", "data/cloudflare/LATEST.md", "report", "ops", "data", "Cloudflare usage の最新要約"),
-  d("adsense.history", "data/adsense/history{name}", "series", "affiliate", "data", "AdSense の週次履歴 (2026-08-29〜10-10 は配信停止、2026-10-11 に手動枠で再開)"),
-  d("adsense.reports", "data/adsense/{name}.md", "report", "affiliate", "data", "AdSense の要約・施策 before/after"),
-  d("adsense.candidates", "data/adsense/candidates-latest.json", "state", "affiliate", "data", "AdSense の改善候補 (adsense-diagnostics・最大 3 件)"),
-  d("adsense.past-effects", "data/adsense/past-effects.json", "ledger", "affiliate", "data", "AdSense 施策の効果判定", { schema: "config/schema/adsense.past-effects.schema.json" }),
-  d("a8.report-log", "data/affiliate/a8-report-log.json", "ledger", "affiliate", "data", "A8 の月次レポート (成果・報酬)", { schema: "config/schema/a8.report-log.schema.json" }),
-  d("a8.results", "data/affiliate/a8-results.json", "state", "affiliate", "data", "A8 の確定成果", { schema: "config/schema/a8.results.schema.json" }),
-  d("a8.ui-last-run", "data/affiliate/a8-ui-last-run.json", "state", "affiliate", "data", "A8 の画面取得を最後に回した記録"),
-  d("moshimo.results", "data/affiliate/moshimo-results.json", "state", "affiliate", "data", "もしもアフィリエイトの成果"),
-  d("rakuten.results", "data/affiliate/rakuten-results.json", "state", "affiliate", "data", "楽天アフィリエイトの成果", { schema: "config/schema/rakuten.results.schema.json" }),
+  d("adsense.history", "data/adsense/history{name}", "series", "ads", "data", "AdSense の週次履歴 (2026-08-29〜10-10 は配信停止、2026-10-11 に手動枠で再開)"),
+  d("adsense.reports", "data/adsense/{name}.md", "report", "ads", "data", "AdSense の要約・施策 before/after"),
+  d("adsense.candidates", "data/adsense/candidates-latest.json", "state", "ads", "data", "AdSense の改善候補 (adsense-diagnostics・最大 3 件)"),
+  d("adsense.past-effects", "data/adsense/past-effects.json", "ledger", "ads", "data", "AdSense 施策の効果判定", { schema: "config/schema/adsense.past-effects.schema.json" }),
+  d("a8.report-log", "data/affiliate/a8-report-log.json", "ledger", "ads", "data", "A8 の月次レポート (成果・報酬)", { schema: "config/schema/a8.report-log.schema.json" }),
+  d("a8.results", "data/affiliate/a8-results.json", "state", "ads", "data", "A8 の確定成果", { schema: "config/schema/a8.results.schema.json" }),
+  d("a8.ui-last-run", "data/affiliate/a8-ui-last-run.json", "state", "ads", "data", "A8 の画面取得を最後に回した記録"),
+  d("moshimo.results", "data/affiliate/moshimo-results.json", "state", "ads", "data", "もしもアフィリエイトの成果"),
+  d("rakuten.results", "data/affiliate/rakuten-results.json", "state", "ads", "data", "楽天アフィリエイトの成果", { schema: "config/schema/rakuten.results.schema.json" }),
   d("revenue.authenticated", "data/authenticated/latest.json", "state", "strategy", "data", "認証付き計測 (土曜の Mac) の取得元ごとの最新の成否", { schema: "config/schema/revenue.authenticated.schema.json" }),
   d("revenue.daily", "data/revenue/daily/{name}.json", "ledger", "strategy", "data", "収益の明細 (日 × 商品 × 種類。<チャネル>-<年月>.json)。週・月・年の集計の正本", {
     schema: "config/schema/revenue.daily.schema.json",
@@ -560,12 +560,12 @@ export const DATASETS = [
   d("business.measurement-cycle-history", "data/measurement-cycle/history.csv", "series", "strategy", "data", "週次サイクルの推移"),
   d("ai-content.history", "data/ai-content/history.csv", "series", "data", "data", "ランキング AI 解説の生成の推移"),
   d("ai-content.latest", "data/ai-content/LATEST.md", "report", "data", "data", "ランキング AI 解説の最新要約"),
-  d("note.metrics", "data/note/metrics/note-{date}.json", "series", "product", "data", "note のダッシュボード指標", { retain: "note" }),
-  d("note.dashboard", "data/note/dashboard/{name}", "series", "product", "data", "note ダッシュボードの期間別取得とカバーの指標"),
-  d("note.navigation-pilot", "data/note/navigation/note-navigation-pilot-{date}.json", "series", "product", "data", "note 回遊パイロットの計測", { retain: "note-navigation" }),
-  d("note.cover-rollout", "data/note/{name}-latest.json", "state", "product", "data", "note カバー・カード展開の最新の検査結果"),
-  d("note.operation-evidence", "data/note/evidence/note-{name}.json", "evidence", "product", "data", "note の一回きりの監査・更新・展開の記録"),
-  d("sns.instagram-publish-log", "data/sns/instagram-publish-log.csv", "ledger", "sns", "data", "Instagram 自動投稿の実行記録"),
+  d("note.metrics", "data/note/metrics/note-{date}.json", "series", "channel", "data", "note のダッシュボード指標", { retain: "note" }),
+  d("note.dashboard", "data/note/dashboard/{name}", "series", "channel", "data", "note ダッシュボードの期間別取得とカバーの指標"),
+  d("note.navigation-pilot", "data/note/navigation/note-navigation-pilot-{date}.json", "series", "channel", "data", "note 回遊パイロットの計測", { retain: "note-navigation" }),
+  d("note.cover-rollout", "data/note/{name}-latest.json", "state", "channel", "data", "note カバー・カード展開の最新の検査結果"),
+  d("note.operation-evidence", "data/note/evidence/note-{name}.json", "evidence", "channel", "data", "note の一回きりの監査・更新・展開の記録"),
+  d("sns.instagram-publish-log", "data/sns/instagram-publish-log.csv", "ledger", "channel", "data", "Instagram 自動投稿の実行記録"),
   d("page-quality.metrics", "data/page-quality/metrics/{name}", "series", "site", "data", "ページ品質の週次監査の推移と UI 確認"),
   d("claude.usage", `${SM}/claude-usage/{name}`, "series", "ops", "state", "Claude routine のトークン実績"),
   d("claude.model-usage", `${SM}/model-usage/{name}.json`, "state", "ops", "state", "モデル使用量と最適化提案"),
@@ -574,17 +574,17 @@ export const DATASETS = [
   d("ops.ci-requests", "data/{name}-requests.json", "state", "ops", "data", "cloud セッションが CI に頼む実行依頼 (workflow の代理起動など)。CI が消費して git rm するので普段は 0 件", { transient: true }),
   d("ops.monthly-jobs", "data/ci/monthly-jobs/{name}.json", "state", "ops", "data", "月次ジョブの最終実行"),
   d("ops.releases", "data/releases/{date}-{name}.json", "evidence", "ops", "data", "release の検証証跡", { retain: "releases" }),
-  d("instagram.token", "data/sns/instagram-token.json", "state", "sns", "data", "Instagram トークンの更新日と期限 (トークン本体は置かない)"),
+  d("instagram.token", "data/sns/instagram-token.json", "state", "channel", "data", "Instagram トークンの更新日と期限 (トークン本体は置かない)"),
   d("themes.rollout-evidence", "data/themes/evidence/{date}-{name}.json", "evidence", "data", "data", "テーマ拡充の段階ごとの検証記録"),
-  d("affiliate.placement-baseline", "data/affiliate/affiliate-placement-baseline-{date}.json", "evidence", "affiliate", "data", "広告配置変更前の基準値"),
+  d("affiliate.placement-baseline", "data/affiliate/affiliate-placement-baseline-{date}.json", "evidence", "ads", "data", "広告配置変更前の基準値"),
   d("content.release-evidence", "data/content-operations/content-release-{date}.json", "evidence", "data", "data", "コンテンツ公開の検証記録"),
   d("geo.operation-evidence", "data/geo/evidence/geo-{name}-{date}.json", "evidence", "data", "data", "Geo 分析の修復・監査・公開の記録"),
 
   // ── data/ : アフィリエイト・商品・SNS・検索・判定・事業計画 ──
-  d("affiliate.catalog", "data/affiliate/affiliate-catalog.json", "state", "affiliate", "data", "3 ASP の提携台帳", { schema: "config/schema/affiliate.catalog.schema.json" }),
-  d("a8.catalog", "data/affiliate/a8-catalog.json", "state", "affiliate", "data", "A8 の提携案件の一覧"),
-  d("affiliate.experiments", "data/affiliate/experiments.json", "ledger", "affiliate", "data", "アフィリエイト実験の台帳", { schema: "config/schema/affiliate.experiments.schema.json" }),
-  d("affiliate.ads", "data/affiliate/ledger/ads.json", "ledger", "affiliate", "data", "アフィリエイト広告 (クリエイティブ) の台帳 (登録順。意図軸 vertical・置き場所・案件の参照・A/B 実験)。案件の判断の写しと配信の保留は読み込み口が結合する。R2 の app/affiliate-ads/all.json はここから作る (publish-affiliate-ads)。A8 の機械追記は append-affiliate-ads.ts。読み込みは apps/web/scripts/affiliate-ads-data.ts (AFFILIATE_ADS)", {
+  d("affiliate.catalog", "data/affiliate/affiliate-catalog.json", "state", "ads", "data", "3 ASP の提携台帳", { schema: "config/schema/affiliate.catalog.schema.json" }),
+  d("a8.catalog", "data/affiliate/a8-catalog.json", "state", "ads", "data", "A8 の提携案件の一覧"),
+  d("affiliate.experiments", "data/affiliate/experiments.json", "ledger", "ads", "data", "アフィリエイト実験の台帳", { schema: "config/schema/affiliate.experiments.schema.json" }),
+  d("affiliate.ads", "data/affiliate/ledger/ads.json", "ledger", "ads", "data", "アフィリエイト広告 (クリエイティブ) の台帳 (登録順。意図軸 vertical・置き場所・案件の参照・A/B 実験)。案件の判断の写しと配信の保留は読み込み口が結合する。R2 の app/affiliate-ads/all.json はここから作る (publish-affiliate-ads)。A8 の機械追記は append-affiliate-ads.ts。読み込みは apps/web/scripts/affiliate-ads-data.ts (AFFILIATE_ADS)", {
     schema: "config/schema/affiliate.ads.schema.json",
     refs: [
       { field: "ads[].programRef", to: "affiliate.offer-profiles", key: "profiles[].programRef" },
@@ -596,14 +596,14 @@ export const DATASETS = [
       { field: "ads[].experimentId", to: "affiliate.experiments", key: "experiments[].experimentId" },
     ],
   }),
-  d("affiliate.offer-profiles", "data/affiliate/ledger/offer-profiles.json", "ledger", "affiliate", "data", "アフィリエイト案件の台帳 (案件ごとの成果条件・負担・lane・掲載してよいページの種類と、案件の参照を持たない広告 → 案件)。報酬・EPC などの変動値は持たない。読み込みは apps/web/scripts/affiliate-offer-profiles-data.ts (AFFILIATE_OFFER_PROFILES・AFFILIATE_PROGRAM_REF_BY_AD_ID)", {
+  d("affiliate.offer-profiles", "data/affiliate/ledger/offer-profiles.json", "ledger", "ads", "data", "アフィリエイト案件の台帳 (案件ごとの成果条件・負担・lane・掲載してよいページの種類と、案件の参照を持たない広告 → 案件)。報酬・EPC などの変動値は持たない。読み込みは apps/web/scripts/affiliate-offer-profiles-data.ts (AFFILIATE_OFFER_PROFILES・AFFILIATE_PROGRAM_REF_BY_AD_ID)", {
     schema: "config/schema/affiliate.offer-profiles.schema.json",
     refs: [
       { field: "programRefByAdId.$keys", to: "affiliate.ads", key: "ads[].id" },
       { field: "programRefByAdId.*", to: "affiliate.offer-profiles", key: "profiles[].programRef" },
     ],
   }),
-  d("affiliate.direct-placements", "data/affiliate/ledger/direct-placements.json", "ledger", "affiliate", "data", "記事本文に直書きしたアフィリエイト配置の台帳 (監査用。アプリと R2 の配信は読まない。notes は配置ごとの判断の記録)。読み込みは apps/web/scripts/affiliate-direct-placements-data.ts (AFFILIATE_DIRECT_PLACEMENTS)", {
+  d("affiliate.direct-placements", "data/affiliate/ledger/direct-placements.json", "ledger", "ads", "data", "記事本文に直書きしたアフィリエイト配置の台帳 (監査用。アプリと R2 の配信は読まない。notes は配置ごとの判断の記録)。読み込みは apps/web/scripts/affiliate-direct-placements-data.ts (AFFILIATE_DIRECT_PLACEMENTS)", {
     schema: "config/schema/affiliate.direct-placements.schema.json",
     refs: [
       { field: "placements[].placements[].slug", where: { channel: "blog" }, to: "blog.articles", key: "articles[].slug" },
@@ -611,7 +611,7 @@ export const DATASETS = [
       { field: "notes.$keys", to: "affiliate.direct-placements", key: "placements[].id" },
     ],
   }),
-  d("affiliate.vertical-map", "data/affiliate/ledger/vertical-map.json", "master", "affiliate", "data", "ページの内容 → 広告の意図軸 (vertical の 10 軸) の対応表 6 つ (カテゴリ・カテゴリ一覧の枠・テーマ・タグ・市区町村テーマ・出典調査)。notes は判断の記録。読み込みは apps/web/src/features/ads/constants/affiliate-category.ts (解決の関数もそこ)", {
+  d("affiliate.vertical-map", "data/affiliate/ledger/vertical-map.json", "master", "ads", "data", "ページの内容 → 広告の意図軸 (vertical の 10 軸) の対応表 6 つ (カテゴリ・カテゴリ一覧の枠・テーマ・タグ・市区町村テーマ・出典調査)。notes は判断の記録。読み込みは apps/web/src/features/ads/constants/affiliate-category.ts (解決の関数もそこ)", {
     schema: "config/schema/affiliate.vertical-map.schema.json",
     refs: [
       { field: "category.$keys", to: "categories.master", key: "categories[].key" },
@@ -620,11 +620,11 @@ export const DATASETS = [
       { field: "survey.$keys", to: "surveys.master", key: "[].id" },
     ],
   }),
-  d("affiliate.experiment-history", "data/affiliate/affiliate-experiment-history.csv", "series", "affiliate", "data", "アフィリエイト実験の推移"),
-  d("ga4.affiliate-history", "data/affiliate/ga4-affiliate-history.csv", "series", "affiliate", "data", "GA4 のアフィリエイト実測の週次集約"),
-  d("ga4.affiliate-snapshots", "data/affiliate/ga4-affiliate-{date}.json", "series", "affiliate", "data", "GA4 のアフィリエイト実測の生 JSON (2026-09-14 以降は R2)"),
-  d("affiliate.inventory", "data/affiliate/inventory-{date}.json", "state", "affiliate", "data", "広告在庫の棚卸しの日付ごとの記録 (最新は affiliate.audits)"),
-  d("affiliate.audits", "data/affiliate/{name}-latest.json", "state", "affiliate", "data", "広告の compliance・配置・関連度・突合などの最新の検査結果"),
+  d("affiliate.experiment-history", "data/affiliate/affiliate-experiment-history.csv", "series", "ads", "data", "アフィリエイト実験の推移"),
+  d("ga4.affiliate-history", "data/affiliate/ga4-affiliate-history.csv", "series", "ads", "data", "GA4 のアフィリエイト実測の週次集約"),
+  d("ga4.affiliate-snapshots", "data/affiliate/ga4-affiliate-{date}.json", "series", "ads", "data", "GA4 のアフィリエイト実測の生 JSON (2026-09-14 以降は R2)"),
+  d("affiliate.inventory", "data/affiliate/inventory-{date}.json", "state", "ads", "data", "広告在庫の棚卸しの日付ごとの記録 (最新は affiliate.audits)"),
+  d("affiliate.audits", "data/affiliate/{name}-latest.json", "state", "ads", "data", "広告の compliance・配置・関連度・突合などの最新の検査結果"),
   d("sales.ledger", "data/products/sales-ledger.json", "ledger", "product", "data", "商品の販売台帳", {
     schema: "config/schema/sales.ledger.schema.json",
     // 販売の観測は出品台帳にある商品だけを指す。CLI の手入力 (sales/cli.ts) は書くときに確かめるが、自動記録と手編集は通らない
@@ -651,7 +651,7 @@ export const DATASETS = [
   d("products.licenses", "data/products/packs/licenses.json", "master", "product", "data", "商品のライセンス定義 (ライセンス ID をキーにした利用範囲・クライアントワーク可否。再販売は常に不可)。読み込みは packages/product-factory/src/catalog/licenses.ts (LICENSE_REGISTRY)", {
     schema: "config/schema/products.licenses.schema.json",
   }),
-  d("products.kindle-books", "data/products/kindle/books.json", "master", "product", "data", "Kindle 書籍の企画 (書籍 ID をキーにした書名・章立て・編集設計・状態。表紙設計と ranking の章のキーは読み込み口が結合する。notes は書籍ごとの判断の記録)。読み込みは packages/product-factory/src/channels/kindle/book-catalog.ts (KINDLE_BOOKS)", {
+  d("products.kindle-books", "data/products/kindle/books.json", "master", "channel", "data", "Kindle 書籍の企画 (書籍 ID をキーにした書名・章立て・編集設計・状態。表紙設計と ranking の章のキーは読み込み口が結合する。notes は書籍ごとの判断の記録)。読み込みは packages/product-factory/src/channels/kindle/book-catalog.ts (KINDLE_BOOKS)", {
     schema: "config/schema/products.kindle-books.schema.json",
     refs: [
       { field: "books.*.chapters[].blogSlug", to: "blog.articles", key: "articles[].slug" },
@@ -659,10 +659,10 @@ export const DATASETS = [
       { field: "books.*.chapters[].lensIds[]", to: "surveys.lenses", key: "lenses[].id" },
     ],
   }),
-  d("products.kindle-region-codes", "data/products/kindle/region-codes.json", "master", "product", "data", "Kindle S3 (地域別) の 8 地方ブロックの構成県コード (キーは書籍 K-S3-<キー> の接尾辞)。読み込みは packages/product-factory/src/channels/kindle/book-catalog.ts (S3_REGION_CODES)", {
+  d("products.kindle-region-codes", "data/products/kindle/region-codes.json", "master", "channel", "data", "Kindle S3 (地域別) の 8 地方ブロックの構成県コード (キーは書籍 K-S3-<キー> の接尾辞)。読み込みは packages/product-factory/src/channels/kindle/book-catalog.ts (S3_REGION_CODES)", {
     schema: "config/schema/products.kindle-region-codes.schema.json",
   }),
-  d("products.kindle-book-ranking-keys", "data/products/kindle/book-ranking-keys.json", "ledger", "product", "data", "Kindle 書籍の章に載せる指標の採否 (書籍 ID ごとの指標キーと選定理由・『日本国勢図会』の論点の接続結果)。読み込みは packages/product-factory/src/channels/kindle/book-ranking-keys.ts", {
+  d("products.kindle-book-ranking-keys", "data/products/kindle/book-ranking-keys.json", "ledger", "channel", "data", "Kindle 書籍の章に載せる指標の採否 (書籍 ID ごとの指標キーと選定理由・『日本国勢図会』の論点の接続結果)。読み込みは packages/product-factory/src/channels/kindle/book-ranking-keys.ts", {
     schema: "config/schema/products.kindle-book-ranking-keys.schema.json",
     refs: [
       { field: "books.*.[]", to: "registry:metrics" },
@@ -673,7 +673,7 @@ export const DATASETS = [
       { field: "notes.$keys", to: "products.kindle-books", key: "books.$keys" },
     ],
   }),
-  d("products.kindle-editorial-corrections", "data/products/kindle/editorial-corrections.json", "ledger", "product", "data", "Kindle 書籍版だけの本文の校訂 (ブログ記事の slug ごとの置換前後と理由。公開ブログは書き換えない) と、書籍版で持つ章末の旧「データ出典」節 (sourceSections)。読み込みは packages/product-factory/src/channels/kindle/editorial-corrections.ts (correctBookArticle)", {
+  d("products.kindle-editorial-corrections", "data/products/kindle/editorial-corrections.json", "ledger", "channel", "data", "Kindle 書籍版だけの本文の校訂 (ブログ記事の slug ごとの置換前後と理由。公開ブログは書き換えない) と、書籍版で持つ章末の旧「データ出典」節 (sourceSections)。読み込みは packages/product-factory/src/channels/kindle/editorial-corrections.ts (correctBookArticle)", {
     schema: "config/schema/products.kindle-editorial-corrections.schema.json",
     refs: [
       { field: "corrections.$keys", to: "blog.articles", key: "articles[].slug" },
@@ -681,7 +681,7 @@ export const DATASETS = [
       { field: "notes.$keys", to: "products.kindle-editorial-corrections", key: "corrections.$keys" },
     ],
   }),
-  d("products.kindle-figure-corrections", "data/products/kindle/figure-corrections.json", "ledger", "product", "data", "Kindle 書籍版だけの図の中の文字の校訂 (<記事 slug>/<図の名前> ごとの置換前後と理由。PNG 化の直前に当てる)。読み込みは packages/product-factory/src/channels/kindle/figure-corrections.ts (correctBookFigure)", {
+  d("products.kindle-figure-corrections", "data/products/kindle/figure-corrections.json", "ledger", "channel", "data", "Kindle 書籍版だけの図の中の文字の校訂 (<記事 slug>/<図の名前> ごとの置換前後と理由。PNG 化の直前に当てる)。読み込みは packages/product-factory/src/channels/kindle/figure-corrections.ts (correctBookFigure)", {
     schema: "config/schema/products.kindle-figure-corrections.schema.json",
     refs: [{ field: "notes.$keys", to: "products.kindle-figure-corrections", key: "corrections.$keys" }],
   }),
@@ -730,18 +730,18 @@ export const DATASETS = [
   d("products.free-sample-delivery", "data/products/free-sample-delivery.json", "ledger", "product", "data", "無料見本の配布の記録", { schema: "config/schema/products.free-sample-delivery.schema.json" }),
   d("products.knowhow-questions", "data/products/knowhow-questions.json", "ledger", "product", "data", "ノウハウ商品の質問台帳 (公開の質問掲示板で見つけた統計・地図・e-Stat の困りごとを手作業で追記し、4 週後に theme 別に数える。検索語は 5 テーマ×3 語で固定。KNOWHOW-QA-BOARD-01)", { schema: "config/schema/products.knowhow-questions.schema.json" }),
   d("products.interviews", "data/products/admin-stat-interviews.json", "evidence", "product", "data", "行政実務向け商品の聞き取り"),
-  d("kindle.archives", "data/products/kindle-archives.json", "ledger", "product", "data", "KDP へ送った版の暗号化保全の台帳", { schema: "config/schema/kindle.archives.schema.json", refs: [
+  d("kindle.archives", "data/products/kindle-archives.json", "ledger", "channel", "data", "KDP へ送った版の暗号化保全の台帳", { schema: "config/schema/kindle.archives.schema.json", refs: [
       { field: "books.$keys", to: "products.kindle-books", key: "books.$keys" },
       { field: "books.*.id", to: "products.kindle-books", key: "books.$keys" },
     ] }),
   d("products.publication-receipts", "data/products/{name}-{date}.json", "evidence", "product", "data", "商品の公開・準備の受領記録"),
-  d("kdp.weekly-publication", "data/products/kdp-weekly-publication.json", "state", "product", "data", "KDP 週次公開の判定"),
-  d("kindle.figure-reviews", "data/products/kindle-figure-reviews.json", "state", "product", "data", "既刊 Kindle の図の評価 (図の sha256 ごと。同じ図を二度評価しない。KINDLE-QUALITY-LOOP-01)"),
-  d("kdp.search-ranks", "data/products/kdp-search-ranks/{date}.json", "series", "product", "data", "KDP の本の Kindle 検索 1 ページ目の順位"),
-  d("kindle.quality", "data/products/kindle-quality.json", "state", "product", "data", "既刊 Kindle の中身の機械の検査 (章ごとの図・全県表・リンクと印。KINDLE-QUALITY-LOOP-01)"),
+  d("kdp.weekly-publication", "data/products/kdp-weekly-publication.json", "state", "channel", "data", "KDP 週次公開の判定"),
+  d("kindle.figure-reviews", "data/products/kindle-figure-reviews.json", "state", "channel", "data", "既刊 Kindle の図の評価 (図の sha256 ごと。同じ図を二度評価しない。KINDLE-QUALITY-LOOP-01)"),
+  d("kdp.search-ranks", "data/products/kdp-search-ranks/{date}.json", "series", "channel", "data", "KDP の本の Kindle 検索 1 ページ目の順位"),
+  d("kindle.quality", "data/products/kindle-quality.json", "state", "channel", "data", "既刊 Kindle の中身の機械の検査 (章ごとの図・全県表・リンクと印。KINDLE-QUALITY-LOOP-01)"),
   d("products.status", "data/products/{name}-status.json", "state", "product", "data", "商品・書籍・note の生成と販売準備の状態"),
-  d("kindle.verification", "data/products/kindle-{name}-verification.json", "evidence", "product", "data", "Kindle 版ごとの検証記録"),
-  d("sns.posts", "data/sns/posts.json", "ledger", "sns", "data", "SNS 投稿台帳 (投稿履歴の正本)", {
+  d("kindle.verification", "data/products/kindle-{name}-verification.json", "evidence", "channel", "data", "Kindle 版ごとの検証記録"),
+  d("sns.posts", "data/sns/posts.json", "ledger", "channel", "data", "SNS 投稿台帳 (投稿履歴の正本)", {
     schema: "data/sns/posts.schema.json",
     refs: [
       { field: "posts[].parent_post_id", to: "sns.posts", key: "posts[].id" },
@@ -772,37 +772,37 @@ export const DATASETS = [
       { field: "posts[].claim_metric_key", to: "registry:geo-post-metric-keys" },
     ],
   }),
-  d("sns.x-catalog", "data/sns/x-catalog.json", "master", "sns", "data", "X の量産カタログ (投稿上限 quota・キャプションの型 templates・カテゴリと切り口の相性 affinity・添付できる画像種 imageKinds)。頻度ガード・候補選定・lint・下書き登録が読む。改訂は .claude/rules/sns-content-standards.md §2-10 の承認を経る。読み込みは .claude/scripts/lib/x-catalog.cjs", {
+  d("sns.x-catalog", "data/sns/x-catalog.json", "master", "channel", "data", "X の量産カタログ (投稿上限 quota・キャプションの型 templates・カテゴリと切り口の相性 affinity・添付できる画像種 imageKinds)。頻度ガード・候補選定・lint・下書き登録が読む。改訂は .claude/rules/sns-content-standards.md §2-10 の承認を経る。読み込みは .claude/scripts/lib/x-catalog.cjs", {
     schema: "config/schema/sns.x-catalog.schema.json",
     refs: [
       { field: "templates[].imageKind", to: "sns.x-catalog", key: "imageKinds[].id" },
       { field: "affinity.$keys", to: "categories.master", key: "categories[].key" },
     ],
   }),
-  d("sns.post-log", "data/sns/post-log.md", "report", "sns", "data", "SNS 投稿の人が読む記録"),
-  d("sns.weekly-reports", "data/sns/weekly-reports/{week}.md", "report", "sns", "data", "SNS 横断の週次レポート (プラットフォーム別の集計と上位の投稿。sns-weekly-report.mjs が日曜の workflow で書き、分析の節は /sns-weekly-report が足す)"),
-  d("sns.competitor-scans", "data/sns/competitor-scans/{date}.md", "report", "sns", "data", "競合アカウントの定点観測のレポート (/competitor-scan が書く。月次レビューの実施状況が対象月の日付のものを読む)"),
-  d("sns.x-winning-pattern-reports", "data/sns/x-winning-pattern-reports/{date}-{name}.md", "report", "sns", "data", "X の勝ち要因の比較用レポート (analyze-x-winning-patterns.mjs の月次レポート <date>-winning-patterns.md と /x-viral-research の調査レポート <date>-viral-research.md。同じ日に両方を書いても上書きしない。最新の状態は同じスクリプトが書く x-winning-patterns.json)", { planned: true }),
-  d("sns.image-replacements", "data/sns/image-replacements/{name}.json", "evidence", "sns", "data", "予約済み投稿の画像差し替えの記録 (決定・対象 ID・差し替え前後)"),
-  d("sns.material-reconciliation", "data/sns/material-reconciliation-{date}.json", "series", "sns", "data", "素材キーから投稿IDへの照合証跡。候補の正本はposts.json"),
-  d("sns.posts-schema", "data/sns/posts.schema.json", "schema", "sns", "data", "SNS 投稿台帳の JSON Schema"),
-  d("sns.scripts", "data/sns/scripts/{name}.json", "ledger", "sns", "data", "長尺投稿 (YouTube 等) の台本。台帳の script_path から参照", { planned: true, schema: "data/sns/scripts.schema.json" }),
-  d("sns.scripts-schema", "data/sns/scripts.schema.json", "schema", "sns", "data", "長尺投稿の台本の JSON Schema"),
-  d("sns.buzz-map-attribution", "data/sns/buzz-map-attribution-{name}.json", "series", "sns", "data", "バズマップ投稿の流入の計測"),
-  d("sns.buzz-map-curated-ideas", "data/sns/buzz-map-curated-ideas.json", "ledger", "sns", "data", "地図カード (buzz-map) の企画の台帳 (人が選んで足す。1 件 1 企画)。build-buzz-map-catalog.ts が機械の候補と統合して作例カタログを作る。読み込み口は .claude/scripts/sns/data/buzz-map-curated-ideas.ts", { schema: "config/schema/sns.buzz-map-curated-ideas.schema.json", refs: [
+  d("sns.post-log", "data/sns/post-log.md", "report", "channel", "data", "SNS 投稿の人が読む記録"),
+  d("sns.weekly-reports", "data/sns/weekly-reports/{week}.md", "report", "channel", "data", "SNS 横断の週次レポート (プラットフォーム別の集計と上位の投稿。sns-weekly-report.mjs が日曜の workflow で書き、分析の節は /sns-weekly-report が足す)"),
+  d("sns.competitor-scans", "data/sns/competitor-scans/{date}.md", "report", "channel", "data", "競合アカウントの定点観測のレポート (/competitor-scan が書く。月次レビューの実施状況が対象月の日付のものを読む)"),
+  d("sns.x-winning-pattern-reports", "data/sns/x-winning-pattern-reports/{date}-{name}.md", "report", "channel", "data", "X の勝ち要因の比較用レポート (analyze-x-winning-patterns.mjs の月次レポート <date>-winning-patterns.md と /x-viral-research の調査レポート <date>-viral-research.md。同じ日に両方を書いても上書きしない。最新の状態は同じスクリプトが書く x-winning-patterns.json)", { planned: true }),
+  d("sns.image-replacements", "data/sns/image-replacements/{name}.json", "evidence", "channel", "data", "予約済み投稿の画像差し替えの記録 (決定・対象 ID・差し替え前後)"),
+  d("sns.material-reconciliation", "data/sns/material-reconciliation-{date}.json", "series", "channel", "data", "素材キーから投稿IDへの照合証跡。候補の正本はposts.json"),
+  d("sns.posts-schema", "data/sns/posts.schema.json", "schema", "channel", "data", "SNS 投稿台帳の JSON Schema"),
+  d("sns.scripts", "data/sns/scripts/{name}.json", "ledger", "channel", "data", "長尺投稿 (YouTube 等) の台本。台帳の script_path から参照", { planned: true, schema: "data/sns/scripts.schema.json" }),
+  d("sns.scripts-schema", "data/sns/scripts.schema.json", "schema", "channel", "data", "長尺投稿の台本の JSON Schema"),
+  d("sns.buzz-map-attribution", "data/sns/buzz-map-attribution-{name}.json", "series", "channel", "data", "バズマップ投稿の流入の計測"),
+  d("sns.buzz-map-curated-ideas", "data/sns/buzz-map-curated-ideas.json", "ledger", "channel", "data", "地図カード (buzz-map) の企画の台帳 (人が選んで足す。1 件 1 企画)。build-buzz-map-catalog.ts が機械の候補と統合して作例カタログを作る。読み込み口は .claude/scripts/sns/data/buzz-map-curated-ideas.ts", { schema: "config/schema/sns.buzz-map-curated-ideas.schema.json", refs: [
       { field: "ideas[].metricKeys[]", to: "registry:metrics" },
       { field: "ideas[].landingPlan.primaryKey", to: "registry:metrics" },
       { field: "ideas[].landingPlan.themeSlug", to: "themes.catalogs", key: "key" },
     ] }),
-  d("sns.buzz-map-catalog", "data/sns/buzz-map{name}catalog.json", "state", "sns", "data", "バズマップの作例カタログ"),
-  d("sns.buzz-map-specs", "data/sns/buzz-map/specs/{name}.json", "ledger", "sns", "data", "地図カード (buzz-map) の制作の仕様 (1 枚 1 ファイル。ファイル名は spec.id。題・出典・凡例・使うデータで、そのまま Remotion の --props に渡す)。書き手は .claude/scripts/sns/build-buzz-map-spec*.ts と merge-buzz-map-specs.ts。見本の sample-*.json は Remotion の specs/ に残す", {
+  d("sns.buzz-map-catalog", "data/sns/buzz-map{name}catalog.json", "state", "channel", "data", "バズマップの作例カタログ"),
+  d("sns.buzz-map-specs", "data/sns/buzz-map/specs/{name}.json", "ledger", "channel", "data", "地図カード (buzz-map) の制作の仕様 (1 枚 1 ファイル。ファイル名は spec.id。題・出典・凡例・使うデータで、そのまま Remotion の --props に渡す)。書き手は .claude/scripts/sns/build-buzz-map-spec*.ts と merge-buzz-map-specs.ts。見本の sample-*.json は Remotion の specs/ に残す", {
     schema: "config/schema/sns.buzz-map-specs.schema.json",
     refs: [
       { field: "spec.data.values.$keys", to: "areas.cities", key: "[].cityCode", severity: "warn", why: "北方領土の 6 村 (01695〜01700) は国土数値情報の行政区域 (地図の境界) にあるが、市区町村マスタ areas.cities には無い (統計が無いので載せていない)。地図カードはそのまま塗り分けに入れている" },
     ],
   
   }),
-  d("sns.drafts", "data/sns/{name}-drafts.md", "state", "sns", "data", "SNS シリーズの下書き"),
+  d("sns.drafts", "data/sns/{name}-drafts.md", "state", "channel", "data", "SNS シリーズの下書き"),
   d("gsc.coverage-queue", "data/gsc/coverage-remediation/coverage-remediation-queue.json", "state", "site", "data", "GSC カバレッジ是正キュー", { schema: "config/schema/gsc.coverage-queue.schema.json" }),
   d("gsc.coverage-queue-latest", "data/gsc/coverage-remediation/LATEST.md", "report", "site", "data", "是正キューの要約"),
   d("gsc.coverage-backlog-batches", "data/gsc/coverage-remediation/backlog-batches/{**}", "state", "site", "data", "是正キューを backlog カードへ束ねた URL の一覧"),
@@ -894,7 +894,7 @@ export const DATASETS = [
   d("content.web-image-parts", "data/content-operations/live/web-images/{name}.json", "state", "ops", "data", "画像索引のowner別ハッシュ分割。索引のSHAで照合し、1ファイル1MB未満に保つ", { r2State: "state/content-operations/" }),
   d("content.image-migration", "data/content-operations/live/image-migration.json", "state", "ops", "data", "旧SNS画像のR2移行とハッシュ照合の結果", { r2State: "state/content-operations/" }),
   d("content.storage-sync", "data/content-operations/storage-sync-{name}.json", "evidence", "ops", "data", "端末の画像素材・入力の非公開R2保全と内容照合の記録"),
-  d("content.note-blockers", "data/content-operations/note-generation-blockers.json", "state", "product", "data", "note 記事生成の止まっている理由"),
+  d("content.note-blockers", "data/content-operations/note-generation-blockers.json", "state", "channel", "data", "note 記事生成の止まっている理由"),
   d("data-quality.state", "data/data-quality/{name}", "state", "data", "data", "データ品質の要約・再取り込みキュー・ページ横断の事前検査・SEO メタの基準"),
   d("data-quality.checks", "data/data-quality/checks/{name}", "state", "data", "data", "データ品質の検査キュー"),
   d("data-quality.expected-empty", "data/data-quality/allowlists/expected-empty.json", "ledger", "data", "data", "観測値が 0 件でよいと明示的に認めた指標 (理由・追跡先・失効日つき。取り込み・snapshot の生成・週次の live 監査が同じ定義を読む)。読み込みと判定の関数は packages/data-configs/src/expected-empty.ts", {
@@ -1145,9 +1145,9 @@ export const DATASETS = [
       { field: "areaCode", to: "areas.prefectures", key: "[].prefCode" },
     ],
   }),
-  d("note.draft-index", "data/note/note-draft-index.json", "state", "product", "data", "note 下書きの索引", { schema: "config/schema/note.draft-index.schema.json" }),
-  d("note.published-urls", "data/note/note-published-urls.json", "state", "product", "data", "note の公開 URL の派生索引 (記事台帳 data/note/articles.json から generate-note-catalog.ts が作る。手編集しない)", { schema: "config/schema/note.published-urls.schema.json" }),
-  d("note.r2-missing", "data/note/r2-missing-inventory.md", "report", "product", "data", "R2 に無い note 素材の一覧"),
+  d("note.draft-index", "data/note/note-draft-index.json", "state", "channel", "data", "note 下書きの索引", { schema: "config/schema/note.draft-index.schema.json" }),
+  d("note.published-urls", "data/note/note-published-urls.json", "state", "channel", "data", "note の公開 URL の派生索引 (記事台帳 data/note/articles.json から generate-note-catalog.ts が作る。手編集しない)", { schema: "config/schema/note.published-urls.schema.json" }),
+  d("note.r2-missing", "data/note/r2-missing-inventory.md", "report", "channel", "data", "R2 に無い note 素材の一覧"),
   d("ogp.inventory", "data/ogp/{name}", "state", "site", "data", "OGP・カード画像の棚卸し"),
   d("provenance.reference-sources", "data/provenance/reference-sources/sources.json", "master", "data", "data", "調査以外の共通出典 (編成統計・地図データ) の名前・機関・URL。指標の原典調査は surveys.master と既存の導出辞書を使い、このマスタには重複登録しない", { schema: "data/provenance/reference-sources/sources.schema.json" }),
   d("provenance.reference-sources-schema", "data/provenance/reference-sources/sources.schema.json", "schema", "data", "data", "調査以外の共通出典の JSON Schema"),
@@ -1197,10 +1197,10 @@ export const DATASETS = [
   d("site.gone-ranking-keys", "data/site/url-history/gone-ranking-keys.json", "ledger", "site", "data", "退役した ranking キー (410 Gone を返し、一覧・sitemap のリンクからも外す。追加は KNOWN 再生成と指標の isActive:false とセット。middleware と packages/ranking の R2 リーダが読む)", {
     schema: "config/schema/site.gone-ranking-keys.schema.json",
   }),
-  d("sns.ig-posted-log", "data/sns/ig-posted-log.jsonl", "ledger", "sns", "data", "Instagram の投稿済みログ (二重投稿の防止)"),
-  d("sns.instagram-schedules", "data/sns/instagram-w{name}-schedule.json", "state", "sns", "data", "Instagram の週ごとの予約表"),
-  d("sns.threads-schedule", "data/sns/threads-schedule.json", "state", "sns", "data", "Threads の予約表"),
-  d("sns.port-bubble-captions", "data/sns/port-bubble-captions/{name}", "state", "sns", "data", "港湾バブルチャート投稿のキャプション"),
+  d("sns.ig-posted-log", "data/sns/ig-posted-log.jsonl", "ledger", "channel", "data", "Instagram の投稿済みログ (二重投稿の防止)"),
+  d("sns.instagram-schedules", "data/sns/instagram-w{name}-schedule.json", "state", "channel", "data", "Instagram の週ごとの予約表"),
+  d("sns.threads-schedule", "data/sns/threads-schedule.json", "state", "channel", "data", "Threads の予約表"),
+  d("sns.port-bubble-captions", "data/sns/port-bubble-captions/{name}", "state", "channel", "data", "港湾バブルチャート投稿のキャプション"),
   d("source-inventory.manifests", "data/source-inventory/{name}/{name}/source-bundle-manifest.json", "evidence", "data", "data", "参考文献 (教材) の資料・版ごとの source bundle manifest (Drive の版 folder の全 file の SHA)"),
   d("source-inventory.analyses", "data/source-inventory/{name}/{name}/analyses.json", "master", "data", "data", "参考文献 (教材) の分析企画。1 冊・1 版の問い・主張・採否・一次資料・展開先 (人と agent が判断して書く正本。展開先ごとの結果は expansion.json)", {
     schema: "data/source-inventory/analyses.schema.json",
@@ -1364,8 +1364,8 @@ export const DATASETS = [
       { field: "sizes[].adIds[]", to: "affiliate.ads", key: "ads[].id" },
     ] }),
   d("design.components", "data/design/components.json", "ledger", "site", "data", "部品の台帳 (部品の種類ごとの役割・正典の実装・枠・寸法・見本の採用元・使わない場面・検査)。props との一致は apps/web の design-components-ledger テストが照合する", { schema: "config/schema/design.components.schema.json" }),
-  d("note.assets", "assets/note/{**}", "asset", "product", "assets", "note の背景・見出し・マガジン表紙の原本と生成の説明・マニフェスト"),
-  d("affiliate.banners", "assets/affiliate-banners/{name}", "asset", "affiliate", "assets", "note 記事に貼るアフィリエイトのバナー画像"),
+  d("note.assets", "assets/note/{**}", "asset", "channel", "assets", "note の背景・見出し・マガジン表紙の原本と生成の説明・マニフェスト"),
+  d("affiliate.banners", "assets/affiliate-banners/{name}", "asset", "ads", "assets", "note 記事に貼るアフィリエイトのバナー画像"),
 
   // ── data/ : 改善ログ・計測スナップショット・レビュー ──
   d("improvement.logs", "data/improvement/{name}/improvement-log.md", "ledger", "strategy", "data", "改善施策の詳細ログ (検証コマンド・仮説・判定)"),
@@ -1375,10 +1375,10 @@ export const DATASETS = [
   d("gsc.snapshots", "data/gsc/snapshots/{week}/{**}", "series", "site", "data", "GSC の週次生 CSV。長期の需要推移に使うため削除しない (2026-10-29 オーナー判断)"),
   d("ga4.snapshots", "data/ga4/snapshots/{week}/{**}", "series", "site", "data", "GA4 の週次生 CSV", { retain: "analytics-ga4" }),
   d("ga4.admin-audits", "data/google-admin/audits/{week}.json", "series", "site", "data", "GA4 Admin の週次監査の記録 (custom dimension・キーイベント。前の週との差分は計測の記録に出る。履歴なので削除しない)"),
-  d("adsense.snapshots", "data/adsense/snapshots/{week}/{**}", "series", "affiliate", "data", "AdSense の週次生 CSV", { retain: "analytics-adsense" }),
+  d("adsense.snapshots", "data/adsense/snapshots/{week}/{**}", "series", "ads", "data", "AdSense の週次生 CSV", { retain: "analytics-adsense" }),
   d("cloudflare.cost-snapshots", "data/cloudflare/{name}-snapshots/{name}", "series", "ops", "data", "Cloudflare の月次・週次コストの snapshot"),
   d("psi.metric-snapshots", "data/psi/metric-snapshots/{date}/{name}", "series", "site", "data", "性能指標の snapshot"),
-  d("sns.metric-snapshots", "data/sns/metric-snapshots/{date}/{name}", "series", "sns", "data", "SNS 投稿の指標の時系列", { retain: "sns-metric-snapshots" }),
+  d("sns.metric-snapshots", "data/sns/metric-snapshots/{date}/{name}", "series", "channel", "data", "SNS 投稿の指標の時系列", { retain: "sns-metric-snapshots" }),
   d("business.nsm-weekly", "data/nsm/weekly-snapshots/{name}.json", "series", "strategy", "data", "週次収益 (NSM) の snapshot", { schema: "config/schema/business.nsm-weekly.schema.json" }),
   d("business.weekly-reviews", "data/reviews/weekly/{week}.md", "report", "strategy", "data", "週次レビュー"),
   d("business.monthly-reviews", "data/reviews/monthly/{month}.md", "report", "strategy", "data", "月次レビュー"),

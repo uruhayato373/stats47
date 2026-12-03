@@ -12,7 +12,7 @@ import { hasError, mdTableAfter, readCsv, readJson, readText, wrap } from "./sta
 
 /**
  * 収益化戦略 §5 のゲート表と、各行の判定元の state を読む。**読み取り専用**。
- * 判定は持たない: 表は文書を解析し、状態は /affiliate と /revenue が出しているのと同じ read model から引く
+ * 判定は持たない: 表は文書を解析し、状態は /ads/results と /strategy/revenue が出しているのと同じ read model から引く
  * (同じ state を別の読み方で二重に読まない)。対応づけは lib/strategy-gates.ts。
  * 行政向け商品の検証の進み具合は、同じ §5 の「行政向け商品の検証順序」の表 (段階名) と聞き取り台帳から導く
  * (lib/admin-stat-pilot.ts)。段階を別の state へ書き写さない。

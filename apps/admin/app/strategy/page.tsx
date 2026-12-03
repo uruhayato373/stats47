@@ -17,7 +17,7 @@ const LINKS = [
 
 /**
  * /strategy — 方針 (判断の基準)。事業計画の明細は各領域のページへ割り振った
- * (Geo は /data/geo、X は /sns/geo-plan、note 商品は /product/note-plan、計画の詳細は /strategy/business-plan)。
+ * (Geo は /content/geo、X は /content/geo-posts、note 商品は /product/note-plan、計画の詳細は /strategy/business-plan)。
  */
 /** 型 D: 文書。題目 → 入口 → 原則 → 文書の一覧 */
 export default function StrategyPolicyPage() {

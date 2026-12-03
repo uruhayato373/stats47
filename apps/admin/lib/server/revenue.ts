@@ -151,7 +151,7 @@ function readCandidates(): RevenueSummary["candidates"] {
   });
 }
 
-/** 販売台帳 (証拠つきの実測だけ)。/revenue が読む */
+/** 販売台帳 (証拠つきの実測だけ)。/strategy/revenue が読む */
 export function readProductSales(): RevenueSummary["productSales"] {
   return wrap(() => {
     const ledger = readJson<ProductSalesLedger>(

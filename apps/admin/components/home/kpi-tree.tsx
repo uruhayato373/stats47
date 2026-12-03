@@ -8,7 +8,7 @@ import { readKpiSummary } from "@/lib/server/kpi";
 
 /**
  * トップの KPI ツリー (NSM → 駆動 KPI → ガードレール)。値は週次 CI の measurement-cycle が正典で、
- * 画面は読むだけ。値の無い KPI は 0 にせず「—」と状態の理由を出す。施策は /todo の改善台帳へ飛ぶ。
+ * 画面は読むだけ。値の無い KPI は 0 にせず「—」と状態の理由を出す。施策は /plan/backlog の改善台帳へ飛ぶ。
  */
 
 const TIER_LABEL = { nsm: "NSM", driver: "駆動", guardrail: "守り" } as const;
@@ -59,7 +59,7 @@ export function KpiTree() {
               </Cell>
               <Cell nowrap>
                 {n.improvements.length ? (
-                  <Link href="/todo?f=improvements" className="font-medium underline-offset-4 hover:underline" title={n.improvements.join("\n")}>
+                  <Link href="/strategy/effects" className="font-medium underline-offset-4 hover:underline" title={n.improvements.join("\n")}>
                     {n.improvements.length} 件
                   </Link>
                 ) : (

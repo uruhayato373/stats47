@@ -1,7 +1,7 @@
 /**
  * 事業計画 (packages/data-configs/src/business-plan/) の表示部品。
  * 旧 /strategy の1ページ (991 行) を、領域の正本 data/business/domains.json の割り振りに合わせて部品へ分けた (2026-10-27)。
- * 方針は /strategy、計画の詳細は /strategy/business-plan、Geo は /data/geo、X は /sns/geo-plan、note 商品は /product/note-plan が組み立てる。
+ * 方針は /strategy、計画の詳細は /strategy/business-plan、Geo は /content/geo、X は /content/geo-posts、note 商品は /product/note-plan が組み立てる。
  * 各部品は自分の見出し (Section / PanelCard) を持ち、ページは並べるだけにする (.claude/rules/admin-ui.md「ページの型と並べ方」)。
  */
 import Link from "next/link";
@@ -412,7 +412,7 @@ export function GisCatalog({ data }: { data: BusinessPlanData }) {
 export function M1XAudit({ data }: { data: BusinessPlanData }) {
   return (
     <Section title="X初回15投稿 · Geo契約監査">
-      <Link href="/content/x" className={`${LINK} self-start`}>
+      <Link href="/channel/x" className={`${LINK} self-start`}>
         X読取画面で本文を確認 →
       </Link>
       {hasError(data.m1.x) ? null : (
@@ -468,7 +468,7 @@ export function M1XAudit({ data }: { data: BusinessPlanData }) {
 export function M1NoteProducts({ data }: { data: BusinessPlanData }) {
   return (
     <Section title="note有料商品15件" count={data.m1.note.products.length}>
-      <Link href="/content/note" className={`${LINK} self-start`}>
+      <Link href="/channel/note" className={`${LINK} self-start`}>
         note運用画面で本文を確認 →
       </Link>
       <DataTable columns={["商品", "価格", "本文", "カタログ", "制作ゲート"]}>

@@ -85,7 +85,7 @@ export function KpiHeadline() {
         title={
           <>
             KGI: 週次収益
-            <DetailLink href="/revenue" label="売上の画面でチャネル別を見る" />
+            <DetailLink href="/strategy/revenue" label="売上の画面でチャネル別を見る" />
           </>
         }
       >
@@ -121,9 +121,9 @@ export function KpiHeadline() {
         title={
           <>
             重点 KPI
-            <DetailLink href="/dashboard#kpi" label="経営状況で全指標の一覧を見る" />
+            <DetailLink href="/strategy/status#kpi" label="経営状況で全指標の一覧を見る" />
             {attention > 0 ? (
-              <Link href="/dashboard#kpi" className="ml-2 align-middle">
+              <Link href="/strategy/status#kpi" className="ml-2 align-middle">
                 <StatusBadge tone="warn">要確認 {attention} 件</StatusBadge>
               </Link>
             ) : null}

@@ -3,7 +3,8 @@ paths:
   - ".claude/todo/**"
   - "packages/ops/src/management/backlog-lib.cjs"
   - ".claude/scripts/backlog-loop/**"
-  - "apps/admin/app/todo/**"
+  - "apps/admin/app/plan/**"
+  - "apps/admin/components/todo/**"
   - ".claude/agents/{todo-curator,backlog-processor,improvement-triage}.md"
 ---
 # TODO 管理標準 (v3-unified — doboku-note と共通のカード構文・語彙の正典)
@@ -147,6 +148,6 @@ vault の `.claude/scripts/todo/setup-todo-links.mjs` で張る。SSOT は常に
 - 自動処理 (行削除・gate): `.claude/rules/backlog-loop.md`
 - 文書ガバナンス (検査コード DG050/055-059): `.claude/rules/docs-vs-issues.md` /
   `.claude/scripts/lib/check-docs-governance.cjs`
-- 管理画面: `apps/admin/app/todo/page.tsx` (アダプタ `apps/admin/lib/server/todo.ts`)
+- 管理画面: `apps/admin/components/todo/todo-board.tsx` (層ごとの画面 `apps/admin/app/plan/*`・`app/strategy/effects`、アダプタ `apps/admin/lib/server/todo.ts`)
 - doboku-note 側: `scripts/lib/backlog-lib.mjs` / `tools/admin-app/src/lib/todo.ts` /
   agent `todo-planner`・`backlog-curator` / skill `/backlog-sweep`

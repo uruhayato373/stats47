@@ -7,6 +7,7 @@
  * 検査: 領域 id / label の重複なし・role が 5 役割のどれか・nav の kind が navKinds にある・
  * nav は href (管理画面のページが実在)・channels (チャネル別の枝)・children (固定の枝。各子の href が実在) のどれか 1 つ・href の重複なし・
  * documents の値が既知の領域 id でパスが実在。
+ * 項目の URL の先頭の区切りがその領域の id と同じ (領域 id = 管理画面の URL の先頭。2026-12-03 オーナー決定)。
  * エージェント (.claude/agents 直下の .md) とスキル (.claude/skills 配下の SKILL.md) の frontmatter `domain:` が
  * ちょうど 1 つあり、既知の領域 id であること、docs/ 配下の Markdown が documents で 1 つの領域に決まること (DOMAIN-AGENT-01)。
  * 領域 0 件は検査不成立として exit 2 (全 PASS が何も見ていない状態と区別する)。
@@ -16,7 +17,12 @@ const path = require("node:path");
 const { DOMAINS } = require("../../../../config/paths.mjs");
 
 const ROLES = ["決める", "売る", "集める", "つくる", "支える"];
-const CHANNEL_GROUPS = ["product", "sns"];
+const CHANNEL_GROUPS = ["books", "social"];
+
+/** URL の先頭の区切り ("/strategy/lanes?x=1" → "strategy"、"/" → "") */
+function firstSegment(href) {
+  return href.split("?")[0].split("/")[1] ?? "";
+}
 
 function checkDomains(cfg, { pageExists, pathExists }) {
   const errors = [];
@@ -62,6 +68,7 @@ function checkDomains(cfg, { pageExists, pathExists }) {
           continue;
         }
         if (hrefs.has(leaf.href)) errors.push(`${at}: href が重複: ${leaf.href}`);
+        if (firstSegment(leaf.href) !== d.id) errors.push(`${at}: URL の先頭が領域 id (${d.id}) と違う: ${leaf.href}`);
         hrefs.add(leaf.href);
         if (!pageExists(leaf.href)) errors.push(`${at}: 管理画面のページが無い: ${leaf.href}`);
       }

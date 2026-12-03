@@ -10,23 +10,23 @@ import { expect, test, type Page } from "@playwright/test";
 const PAGES = [
   { path: "/", heading: "管理コンソール" },
   { path: "/content", heading: "コンテンツ運用" },
-  { path: "/product/status", heading: "販売状態" },
-  { path: "/content/x", heading: "X運用" },
-  { path: "/content/instagram", heading: "Instagram運用" },
-  { path: "/content/note", heading: "note運用" },
-  { path: "/content/kindle", heading: "Kindle運用" },
+  { path: "/channel/status", heading: "note・Kindle の状態" },
+  { path: "/channel/x", heading: "X運用" },
+  { path: "/channel/instagram", heading: "Instagram運用" },
+  { path: "/channel/note", heading: "note運用" },
+  { path: "/channel/kindle", heading: "Kindle運用" },
   { path: "/content/references", heading: "参考文献の活用・展開管理" },
-  { path: "/sns", heading: "SNS 投稿台帳" },
-  { path: "/buzz-map", heading: null },
-  { path: "/research", heading: "調査カタログ" },
-  { path: "/revenue", heading: "収益" },
-  { path: "/affiliate", heading: "アフィリエイト 成果" },
-  { path: "/affiliate/placements", heading: "アフィリエイト 掲載先" },
-  { path: "/affiliate/programs", heading: "アフィリエイト 提携・案件" },
-  { path: "/dashboard", heading: "経営状況" },
-  { path: "/quality", heading: "品質" },
+  { path: "/channel", heading: "SNS 投稿台帳" },
+  { path: "/channel/buzz-map", heading: null },
+  { path: "/data/research", heading: "調査カタログ" },
+  { path: "/strategy/revenue", heading: "収益" },
+  { path: "/ads/results", heading: "アフィリエイト 成果" },
+  { path: "/ads/placements", heading: "アフィリエイト 掲載先" },
+  { path: "/ads/programs", heading: "アフィリエイト 提携・案件" },
+  { path: "/strategy/status", heading: "経営状況" },
+  { path: "/ops/quality", heading: "品質" },
   { path: "/ops", heading: "CI・台帳" },
-  { path: "/todo", heading: "TODO" },
+  { path: "/plan/backlog", heading: "TODO" },
 ] as const;
 
 function collectPageErrors(page: Page) {
@@ -108,40 +108,40 @@ test.describe("smoke: 管理画面の疎通", () => {
     await (await sidebarOf(page)).getByRole("link", { name: "コンテンツ横断・監査", exact: true }).click();
     await expect(page).toHaveURL(/\/content$/);
 
-    await (await sidebarOf(page)).getByRole("link", { name: "販売状態", exact: true }).click();
-    await expect(page).toHaveURL(/\/product\/status$/);
+    await (await sidebarOf(page)).getByRole("link", { name: "note・Kindle の状態", exact: true }).click();
+    await expect(page).toHaveURL(/\/channel\/status$/);
 
-    // チャネルは「チャネル別」の枝 (折りたたみ) の中。現在地を含まない枝は閉じているので開いてから押す
+    // チャネルは「note・Kindle」の枝 (折りたたみ) の中。現在地を含まない枝は閉じているので開いてから押す
     let sidebar = await sidebarOf(page);
     // 2026-10-27: 枝は <details> から公式の Collapsible (ボタン) に変わった。Collapsible は画面の準備 (hydration) の後にしか
     // 開かないので、開いた状態 (aria-expanded) になるまで押し直す
-    const branch = sidebar.getByRole("button", { name: "チャネル別" }).first();
+    const branch = sidebar.getByRole("button", { name: "note・Kindle" }).first();
     const kindle = sidebar.getByRole("link", { name: "Kindle", exact: true });
     await expect(async () => {
       if ((await branch.getAttribute("aria-expanded")) !== "true") await branch.click();
       await expect(kindle).toBeVisible({ timeout: 1_000 });
     }).toPass();
     await kindle.click();
-    await expect(page).toHaveURL(/\/content\/kindle$/);
+    await expect(page).toHaveURL(/\/channel\/kindle$/);
     // 現在地を含む枝は開いた状態で描かれる
     sidebar = await sidebarOf(page);
     await expect(sidebar.getByRole("link", { name: "Kindle", exact: true })).toHaveAttribute("aria-current", "page");
 
     await (await sidebarOf(page)).getByRole("link", { name: "投稿状況", exact: true }).click();
-    await expect(page).toHaveURL(/\/sns$/);
+    await expect(page).toHaveURL(/\/channel$/);
 
     // 2026-10-18: 「画像資産」「SVG カタログ」は画像ライブラリと型の見本に置き換わった (/assets・/svg は互換の転送)
     await (await sidebarOf(page)).getByRole("link", { name: "型の見本", exact: true }).click();
-    await expect(page).toHaveURL(/\/ops\/image-templates$/);
+    await expect(page).toHaveURL(/\/content\/image-templates$/);
 
     await (await sidebarOf(page)).getByRole("link", { name: "画像ライブラリ", exact: true }).click();
-    await expect(page).toHaveURL(/\/ops\/image-library$/);
+    await expect(page).toHaveURL(/\/content\/image-library$/);
 
     await (await sidebarOf(page)).getByRole("link", { name: "調査カタログ", exact: true }).click();
-    await expect(page).toHaveURL(/\/research$/);
+    await expect(page).toHaveURL(/\/data\/research$/);
 
     await (await sidebarOf(page)).getByRole("link", { name: "経営状況", exact: true }).click();
-    await expect(page).toHaveURL(/\/dashboard$/);
+    await expect(page).toHaveURL(/\/strategy\/status$/);
 
     await (await sidebarOf(page)).getByRole("link", { name: "ホーム", exact: true }).click();
     await expect(page).toHaveURL(/\/$/);
@@ -159,7 +159,7 @@ test.describe("smoke: 管理画面の疎通", () => {
     await expect(sidebar.getByRole("link", { name: "月次レビュー記録", exact: true })).toBeVisible();
 
     await sidebar.getByRole("link", { name: "今週の計画", exact: true }).click();
-    await expect(page).toHaveURL(/\/todo\?f=weekly$/);
+    await expect(page).toHaveURL(/\/plan\/week$/);
     await expect(page.getByRole("heading", { name: /計画 — 今週/ })).toBeVisible();
     sidebar = await sidebarOf(page);
     await expect(sidebar.getByRole("link", { name: "今週の計画", exact: true })).toHaveAttribute(
@@ -169,14 +169,14 @@ test.describe("smoke: 管理画面の疎通", () => {
 
     // 効果の判定待ちは戦略グループのリンク (計画グループには無い)
     await sidebar.getByRole("link", { name: "効果の判定待ち", exact: true }).click();
-    await expect(page).toHaveURL(/\/todo\?f=improvements$/);
+    await expect(page).toHaveURL(/\/strategy\/effects$/);
     await expect(page.getByRole("heading", { name: /効果の判定待ち/ }).first()).toBeVisible();
   });
 
   test("TODO は内部の実行分類を表示せず旧 URL を正規化する", async ({ page }) => {
     await page.goto("/todo?e=sweep");
 
-    await expect(page).toHaveURL(/\/todo$/);
+    await expect(page).toHaveURL(/\/plan\/backlog$/);
     await expect(page.getByRole("heading", { name: "実行", exact: true })).toHaveCount(0);
     await expect(page.getByText(/^実行:/)).toHaveCount(0);
     await expect(page.getByText("確認が必要", { exact: true }).first()).toBeVisible();

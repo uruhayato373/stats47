@@ -51,13 +51,14 @@
       ]
     },
     {
-      "domain": "affiliate",
+      "domain": "ads",
       "order": 4,
-      "stance": "維持",
-      "aim": "既存アフィリエイト配置の効果判定を終える。枠と案件は増やさない。AdSense は 2026-10-11 に手動枠で再開済みで、配置は `/adsense-improvement` の判定で変える",
-      "gate": "管理が維持へ移り、配置の効果判定が1件以上確定したら攻めるを検討する",
+      "stance": "攻める",
+      "aim": "収益の主の AdSense で、配置と 1,000 PV あたりの収益を上げる（`ADSENSE-DESKTOP-YIELD-01`・`ADSENSE-PLACEMENT-01`。収益化戦略 §2.3・§3.1、オーナー決定 2026-12-03）。アフィリエイトは既存配置の効果判定だけで、枠と案件は増やさない",
+      "gate": "AdSense の 1,000 PV あたりの収益が 4 週続けて伸びなくなったら維持へ。PV の伸びはサイトの領域で見る",
       "improvementMetrics": [
-        "affiliate"
+        "affiliate",
+        "adsense"
       ],
       "kpis": [
         "affiliate-yield",
@@ -82,10 +83,10 @@
       ]
     },
     {
-      "domain": "sns",
+      "domain": "channel",
       "order": 6,
       "stance": "維持",
-      "aim": "予約済みの運用と不具合修正だけ。新しい媒体や量産はしない",
+      "aim": "note・Kindle・X・Instagram の既存の運用と不具合修正だけ。新しい媒体や量産はしない。KDP の新しい本・改訂には投資しない（2026-12-03 オーナー決定）",
       "gate": "サイト送客または収益への寄与を計測で示せたら攻めるを検討する",
       "improvementMetrics": [
         "brand"

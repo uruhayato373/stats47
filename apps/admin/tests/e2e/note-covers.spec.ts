@@ -21,7 +21,7 @@ test.beforeEach(async ({ page }) => {
 test.describe.configure({ timeout: 120_000 });
 
 test('分類・検索・並べ替え・ページ送りが同じURL条件を保持する', async ({ page }) => {
-  await page.goto('/content/note/covers?category=household&view=complete');
+  await page.goto('/channel/note/covers?category=household&view=complete');
   const main = page.locator('main');
   const body = main.locator('tbody');
   await expect(body.locator('tr')).toHaveCount(12);
@@ -71,7 +71,7 @@ test('制作IDで探し、内容の保存と制作仕様の受け渡しができ
     } };
     await route.fulfill({ json: { row } });
   });
-  await page.goto(`/content/note/covers?category=household&q=${source.production.id}`);
+  await page.goto(`/channel/note/covers?category=household&q=${source.production.id}`);
   await expect(page.getByText('このカテゴリの制作方針', { exact: true })).toBeVisible();
   const dialog = page.getByRole('dialog', { name: 'カバーを比較' });
   // 画面の準備 (hydration) 前のクリックは効かないので、比較画面が開くまで押し直す
@@ -96,7 +96,7 @@ test('制作IDで探し、内容の保存と制作仕様の受け渡しができ
 });
 
 test('表からカバーを大きく比較し、ギャラリーへ条件を引き継げる', async ({ page }) => {
-  await page.goto('/content/note/covers?category=household&q=aichi');
+  await page.goto('/channel/note/covers?category=household&q=aichi');
   await page.getByRole('button', { name: /のカバーを比較/ }).click();
   const dialog = page.getByRole('dialog', { name: 'カバーを比較' });
   await expect(dialog).toBeVisible();
@@ -120,7 +120,7 @@ test('表からカバーを大きく比較し、ギャラリーへ条件を引�
 
 test('選んだ記事だけの修正前後を比較し、同じ集合を順に確認できる', async ({ page }) => {
   const ids = ['NCI-00215', 'NCI-00118'];
-  await page.goto(`/content/note/covers?view=gallery&ids=${ids.join(',')}`);
+  await page.goto(`/channel/note/covers?view=gallery&ids=${ids.join(',')}`);
   await expect(page.getByRole('heading', { name: '今回の修正対象' })).toBeVisible();
   await expect(page.getByRole('button', { name: '大きく比較', exact: true })).toHaveCount(2);
   await expect(page.getByText('修正後の候補', { exact: true })).toHaveCount(2);

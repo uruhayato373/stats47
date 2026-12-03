@@ -1,6 +1,6 @@
 ---
 name: adsense-improvement
-domain: affiliate
+domain: ads
 description: AdSense の週次メトリクスを広告ユニット別に追い、配置の改善施策を立てて効果を判定する。2026-10-11 に新アカウントの手動枠 11 ユニットで再開した。配置を変える・外す・効果を判定するときに使う。
 primary_agent: affiliate-manager
 ---

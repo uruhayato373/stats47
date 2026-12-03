@@ -14,7 +14,7 @@ export const metadata = { title: "事業計画の詳細 — stats47 admin" };
 
 /**
  * /strategy/business-plan — 事業計画の資料 (調べるときに引く)。サイドメニューには出さず、方針 (/strategy) から開く。
- * Geo・X・note 商品の明細は担当の領域のページ (/data/geo・/sns/geo-plan・/product/note-plan) にある。
+ * Geo・X・note 商品の明細は担当の領域のページ (/content/geo・/content/geo-posts・/product/note-plan) にある。
  */
 export default function BusinessPlanDetailPage() {
   const data = businessPlanAdminData();

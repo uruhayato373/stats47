@@ -7,14 +7,14 @@
       "id": "strategy",
       "label": "戦略",
       "role": "決める",
-      "manages": "方針と KPI ツリー・打った施策の効果判定・領域の構え・競合・事業計画",
+      "manages": "方針と KPI ツリー・収益・打った施策の効果判定・領域の構え・事業計画",
       "nav": [
-        { "label": "経営状況", "href": "/dashboard", "kind": "actions" },
-        { "label": "効果の判定待ち", "href": "/todo?f=improvements", "kind": "results" },
+        { "label": "経営状況", "href": "/strategy/status", "kind": "actions" },
+        { "label": "売上", "href": "/strategy/revenue", "kind": "results" },
+        { "label": "効果の判定待ち", "href": "/strategy/effects", "kind": "results" },
         { "label": "領域と構え", "href": "/strategy/lanes", "kind": "actions" },
         { "label": "事業イシューマップ", "href": "/strategy/issue-map", "kind": "results" },
         { "label": "pilot 判定", "href": "/strategy/pilots", "kind": "results" },
-        { "label": "商品の台帳", "href": "/strategy/products", "kind": "results" },
         { "label": "方針", "href": "/strategy", "kind": "policy" }
       ]
     },
@@ -24,94 +24,93 @@
       "role": "決める",
       "manages": "週間・月間・年間の計画と、その前提になるレビューの記録・未着手の作業",
       "nav": [
-        { "label": "今週の計画", "href": "/todo?f=weekly", "kind": "actions" },
-        { "label": "週次レビュー記録", "href": "/strategy/reviews/weekly", "kind": "results" },
-        { "label": "今月の計画", "href": "/todo?f=monthly", "kind": "actions" },
-        { "label": "月次レビュー記録", "href": "/strategy/reviews/monthly", "kind": "results" },
-        { "label": "年間計画", "href": "/todo?f=annual", "kind": "actions" },
-        { "label": "やること（未着手）", "href": "/todo", "kind": "actions" }
+        { "label": "今週の計画", "href": "/plan/week", "kind": "actions" },
+        { "label": "週次レビュー記録", "href": "/plan/reviews/weekly", "kind": "results" },
+        { "label": "今月の計画", "href": "/plan/month", "kind": "actions" },
+        { "label": "月次レビュー記録", "href": "/plan/reviews/monthly", "kind": "results" },
+        { "label": "年間計画", "href": "/plan/year", "kind": "actions" },
+        { "label": "やること（未着手）", "href": "/plan/backlog", "kind": "actions" }
+      ]
+    },
+    {
+      "id": "ads",
+      "label": "広告",
+      "role": "売る",
+      "manages": "AdSense（収益の主）の配置と収益・アフィリエイトの掲載先・成果・提携と案件",
+      "nav": [
+        { "label": "広告の配置", "href": "/ads/layout", "kind": "inventory" },
+        { "label": "成果", "href": "/ads/results", "kind": "results" },
+        { "label": "掲載先", "href": "/ads/placements", "kind": "inventory" },
+        { "label": "提携・案件", "href": "/ads/programs", "kind": "actions" }
       ]
     },
     {
       "id": "product",
       "label": "商品",
       "role": "売る",
-      "manages": "行政資料・note・Kindle・売上・商品品質",
+      "manages": "データ商品（収益の付加）の品揃え・価格・実績と判断",
       "nav": [
-        { "label": "販売状態", "href": "/product/status", "kind": "actions" },
-        { "label": "note 商品企画", "href": "/product/note-plan", "kind": "inventory" },
-        { "label": "チャネル別", "channels": "product", "kind": "actions" },
-        { "label": "売上", "href": "/revenue", "kind": "results" }
-      ]
-    },
-    {
-      "id": "affiliate",
-      "label": "アフィリエイト",
-      "role": "売る",
-      "manages": "掲載先・成果・提携と案件",
-      "nav": [
-        { "label": "掲載先", "href": "/affiliate/placements", "kind": "inventory" },
-        { "label": "広告の配置", "href": "/affiliate/layout", "kind": "inventory" },
-        { "label": "成果", "href": "/affiliate", "kind": "results" },
-        { "label": "提携・案件", "href": "/affiliate/programs", "kind": "actions" }
+        { "label": "商品の台帳", "href": "/product/ledger", "kind": "results" }
       ]
     },
     {
       "id": "site",
       "label": "サイト",
       "role": "集める",
-      "manages": "記事・SEO・サイト内の動線・計測 (GSC・GA4・PSI)・OGP",
+      "manages": "記事・SEO・サイト内の動線・計測 (GSC・GA4・PSI)・OGP・ページ品質",
       "nav": [
-        { "label": "ページ品質", "href": "/quality/page-audit", "kind": "results" },
-        { "label": "レイアウト確認", "href": "/quality/layout-review", "kind": "results" },
         { "label": "是正キュー", "href": "/site/queues", "kind": "actions" },
+        { "label": "ページ品質", "href": "/site/page-audit", "kind": "results" },
+        { "label": "レイアウト確認", "href": "/site/layout-review", "kind": "results" },
         { "label": "参考サイト", "href": "/site/design-references", "kind": "inventory" }
       ]
     },
     {
-      "id": "sns",
-      "label": "SNS",
+      "id": "channel",
+      "label": "チャネル",
       "role": "集める",
-      "manages": "投稿・各 SNS・動画・バズ地図",
+      "manages": "note・Kindle・X・Instagram の運用と投稿・バズ地図",
       "nav": [
-        { "label": "投稿状況", "href": "/sns", "kind": "actions" },
-        { "label": "チャネル別", "channels": "sns", "kind": "actions" },
-        { "label": "Geo 投稿企画", "href": "/sns/geo-plan", "kind": "inventory" },
-        { "label": "バズ地図", "href": "/buzz-map", "kind": "inventory" }
+        { "label": "投稿状況", "href": "/channel", "kind": "actions" },
+        { "label": "note・Kindle の状態", "href": "/channel/status", "kind": "actions" },
+        { "label": "note・Kindle", "channels": "books", "kind": "actions" },
+        { "label": "SNS", "channels": "social", "kind": "actions" },
+        { "label": "バズ地図", "href": "/channel/buzz-map", "kind": "inventory" }
       ]
     },
     {
       "id": "content",
       "label": "コンテンツ",
       "role": "つくる",
-      "manages": "4 つの型の展開・問い・図と画像・記事と投稿の改善・参考文献",
+      "manages": "4 つの型の展開・問い・Geo 分析・図と画像・記事と投稿の改善・参考文献",
       "nav": [
         { "label": "展開状況", "href": "/content/expansion", "kind": "inventory" },
         { "label": "参照型", "href": "/content/types?type=reference", "kind": "inventory" },
         { "label": "教科書型", "href": "/content/types?type=textbook", "kind": "inventory" },
         { "label": "論文型", "href": "/content/types?type=paper", "kind": "inventory" },
         { "label": "ノウハウ型", "href": "/content/types?type=howto", "kind": "inventory" },
+        { "label": "Geo 分析", "href": "/content/geo", "kind": "inventory" },
+        { "label": "Geo 投稿企画", "href": "/content/geo-posts", "kind": "inventory" },
         { "label": "記事の処置の案", "href": "/content/fit", "kind": "actions" },
+        { "label": "記事・投稿の改善", "href": "/content/quality", "kind": "actions" },
         { "label": "コンテンツ横断・監査", "href": "/content", "kind": "inventory" },
-        { "label": "記事・投稿の改善", "href": "/product/content-quality", "kind": "actions" },
         { "label": "参考文献管理", "href": "/content/references", "kind": "inventory" },
-        { "label": "型の見本", "href": "/ops/image-templates", "kind": "assets" },
-        { "label": "画像ライブラリ", "href": "/ops/image-library", "kind": "assets" }
+        { "label": "型の見本", "href": "/content/image-templates", "kind": "assets" },
+        { "label": "画像ライブラリ", "href": "/content/image-library", "kind": "assets" }
       ]
     },
     {
       "id": "data",
       "label": "データ",
       "role": "つくる",
-      "manages": "ランキング・テーマ・Geo・データ品質・出典",
+      "manages": "ランキング・テーマ・指標の台帳・データ品質・出典",
       "nav": [
-        { "label": "Geo 分析", "href": "/data/geo", "kind": "inventory" },
         { "label": "月次データの台帳", "href": "/data/monthly", "kind": "inventory" },
         { "label": "内訳の台帳", "href": "/data/compositions", "kind": "inventory" },
         { "label": "外部データの台帳", "href": "/data/open-data", "kind": "inventory" },
-        { "label": "調査カタログ", "href": "/research", "kind": "inventory" },
-        { "label": "カタログ監査", "href": "/quality/catalog-audit", "kind": "results" },
-        { "label": "指標を選ぶ視点", "href": "/quality/theme-viewpoints", "kind": "results" }
+        { "label": "調査カタログ", "href": "/data/research", "kind": "inventory" },
+        { "label": "カタログ監査", "href": "/data/catalog-audit", "kind": "results" },
+        { "label": "指標を選ぶ視点", "href": "/data/theme-viewpoints", "kind": "results" }
       ]
     },
     {
@@ -120,7 +119,7 @@
       "role": "支える",
       "manages": "文書・品質検査・エージェントとスキル・自動化・CI・計測の仕組み",
       "nav": [
-        { "label": "品質", "href": "/quality", "kind": "results" },
+        { "label": "品質", "href": "/ops/quality", "kind": "results" },
         { "label": "CI・台帳", "href": "/ops", "kind": "actions" },
         { "label": "CI ワークフロー", "href": "/ops/workflows", "kind": "results" },
         { "label": "Mac の定期実行", "href": "/ops/mac-schedule", "kind": "results" },
@@ -134,10 +133,10 @@
     "docs/00_プロジェクト管理/": "strategy",
     "docs/01_技術設計/": "ops",
     "docs/02_実装計画/": "ops",
-    "docs/10_SNS戦略/": "sns",
+    "docs/10_SNS戦略/": "channel",
     "contents/blog/": "site",
-    "docs/30_note記事企画/": "product",
-    "docs/31_note記事原稿/": "product",
+    "docs/30_note記事企画/": "channel",
+    "docs/31_note記事原稿/": "channel",
     ".claude/todo/": "plan",
     "docs/INDEX.md": "ops",
     "assets/page-heroes/": "ops"
@@ -152,8 +151,8 @@
   "navRules": [
     "サイドメニューは各領域の判断に使う画面だけを置く（種類は navKinds）",
     "並びは役割の順（決める → 売る → 集める → つくる → 支える）。domains の並びがそのままメニューの並びになる",
-    "チャネル（note・Kindle・X・Instagram）は最上位に並べず、商品・SNS の「チャネル別」の枝に入れる（中身は apps/admin/lib/channel-registry.ts から作る）",
-    "既存の URL は変えない。新しい画面は /<領域 id>/… に作る",
+    "画面の URL の先頭は、その画面が答える問いを持つ領域の id と同じにする（/<領域 id>/…）。どの領域の画面かは URL で決まり、メニューはその並びと表示名だけを持つ。領域に属さない共通部分は /（ホーム）・/domains/<id>・/docs・/api と、ファイル配信のルートだけ。検査は npm run check-domains（2026-12-03 オーナー決定。それまでの「既存の URL は変えない」をやめた）",
+    "チャネル（note・Kindle・X・Instagram）は最上位に並べず、チャネルの領域の枝に入れる（中身は apps/admin/lib/channel-registry.ts から作る）",
     "横断する視点（計測・品質・動線）は独立した領域にせず、対象の領域に割り振る",
     "領域の概要はグループ名から開く（/domains/<id>。判断に使う画面・構え・タスク・担当・文書を 1 画面に）",
     "文書（docs/）はサイドメニューに置かず、各領域の概要の「文書」欄から開く。全体の一覧は /docs",

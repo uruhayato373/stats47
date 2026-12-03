@@ -1,7 +1,7 @@
 ---
 paths:
   - "apps/remotion/src/features/buzz-map/**"
-  - "apps/admin/app/buzz-map/**"
+  - "apps/admin/app/channel/buzz-map/**"
   - ".claude/{scripts/sns,skills/sns/buzz-map}/**"
   - ".claude/agents/{sns-renderer,x-strategist,instagram-strategist,gis-curator}.md"
 ---

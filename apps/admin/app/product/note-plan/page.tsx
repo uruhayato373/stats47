@@ -5,7 +5,7 @@ import { businessPlanAdminData } from "@/lib/server/business-plan";
 export const dynamic = "force-dynamic";
 export const metadata = { title: "note 商品企画 — stats47 admin" };
 
-/** /product/note-plan — 事業計画の note 有料商品の品揃えと実装契約 (旧 /strategy の note 部分)。販売の状態は /product/status。 */
+/** /product/note-plan — 事業計画の note 有料商品の品揃えと実装契約 (旧 /strategy の note 部分)。販売の状態は /channel/status。 */
 export default function ProductNotePlanPage() {
   const data = businessPlanAdminData();
 

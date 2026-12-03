@@ -44,18 +44,19 @@ describe("nav-registry (左メニューの SSOT)", () => {
     expect(new Set(hrefs).size).toBe(hrefs.length);
   });
 
-  it("全チャネルがメニューに載り、商品・SNS の各グループの「チャネル別」の枝に channel-registry の順で入る", () => {
-    for (const [title, group] of [["商品", "product"], ["SNS", "sns"]] as const) {
-      const branch = NAV_GROUPS.find((g) => g.title === title)?.items.find(isBranch);
-      expect(branch?.children.map((c) => c.href), title).toEqual(channelsOf(group).map((c) => c.href));
+  it("全チャネルがメニューに載り、「チャネル」グループの 2 つの枝 (note・Kindle = books / SNS = social) に channel-registry の順で入る", () => {
+    const branches = NAV_GROUPS.find((g) => g.title === "チャネル")?.items.filter(isBranch) ?? [];
+    expect(branches.map((b) => b.label)).toEqual(["note・Kindle", "SNS"]);
+    for (const [branch, group] of [[branches[0], "books"], [branches[1], "social"]] as const) {
+      expect(branch?.children.map((c) => c.href), group).toEqual(channelsOf(group).map((c) => c.href));
     }
     // 新しいチャネルを registry に足したらメニューにも出る (直書きの取り残しを防ぐ)
     for (const channel of CHANNELS) expect(hrefs).toContain(channel.href);
   });
 
-  it("チャネルのサブ画面 (/content/note/covers) でも、そのチャネルが現在地になる", () => {
-    expect(isNavItemActive("/content/note/covers", params(), "/content/note", hrefs)).toBe(true);
-    expect(isNavItemActive("/content/note/covers", params(), "/content", hrefs)).toBe(false);
+  it("チャネルのサブ画面 (/channel/note/covers) でも、そのチャネルが現在地になる", () => {
+    expect(isNavItemActive("/channel/note/covers", params(), "/channel/note", hrefs)).toBe(true);
+    expect(isNavItemActive("/channel/note/covers", params(), "/channel", hrefs)).toBe(false);
   });
 
   it("より具体的な項目が一致するとき、親 (/strategy) は現在地にならない", () => {
@@ -64,17 +65,18 @@ describe("nav-registry (左メニューの SSOT)", () => {
     expect(isNavItemActive("/strategy", params(), "/strategy", hrefs)).toBe(true);
   });
 
-  it("/content は完全一致だけ (子の /content/note が親を点灯させない)", () => {
-    expect(isNavItemActive("/content/note", params(), "/content", hrefs)).toBe(false);
-    expect(isNavItemActive("/content", params(), "/content", hrefs)).toBe(true);
+  it("/channel は完全一致だけ (子の /channel/note が親を点灯させない)", () => {
+    expect(isNavItemActive("/channel/note", params(), "/channel", hrefs)).toBe(false);
+    expect(isNavItemActive("/channel", params(), "/channel", hrefs)).toBe(true);
   });
 
-  it("TODO は ?f=層 まで比較し、未知の f はバックログへフォールバックする", () => {
-    expect(isNavItemActive("/todo", params(), "/todo", hrefs)).toBe(true);
-    expect(isNavItemActive("/todo", params("f=unknown"), "/todo", hrefs)).toBe(true);
-    expect(isNavItemActive("/todo", params("f=weekly"), "/todo", hrefs)).toBe(false);
-    expect(isNavItemActive("/todo", params("f=weekly"), "/todo?f=weekly", hrefs)).toBe(true);
-    expect(isNavItemActive("/todo", params(), "/todo?f=weekly", hrefs)).toBe(false);
+  it("TODO の層は URL のパスで現在地が決まる (/plan/week は今週、/strategy/effects は効果の判定待ち。他の層を点灯させない)", () => {
+    expect(isNavItemActive("/plan/week", params(), "/plan/week", hrefs)).toBe(true);
+    expect(isNavItemActive("/plan/week", params(), "/plan/month", hrefs)).toBe(false);
+    expect(isNavItemActive("/plan/week", params("t=high"), "/plan/week", hrefs)).toBe(true);
+    expect(isNavItemActive("/plan/backlog", params(), "/plan/backlog", hrefs)).toBe(true);
+    expect(isNavItemActive("/strategy/effects", params(), "/strategy/effects", hrefs)).toBe(true);
+    expect(isNavItemActive("/strategy/effects", params(), "/strategy", hrefs)).toBe(false);
   });
 
   it("ホームは / だけ", () => {
@@ -84,9 +86,9 @@ describe("nav-registry (左メニューの SSOT)", () => {
 
   it("上部バーの現在地は、メニューと同じ判定でグループ ＞ 枝 ＞ ページを返す", () => {
     const labels = (p: string, q?: string) => navTrail(p, params(q)).map((c) => c.label);
-    const covers = labels("/content/note/covers");
+    const covers = labels("/channel/note/covers");
     expect(covers.at(-1)).toBe("note");
-    expect(covers).toContain("チャネル別");
+    expect(covers).toContain("note・Kindle");
     expect(labels("/strategy/lanes").at(-1)).toBe("領域と構え");
     expect(labels("/")).toEqual(["ホーム"]);
     expect(labels("/no-such-page")).toEqual([]);

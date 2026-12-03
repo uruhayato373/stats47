@@ -7,7 +7,7 @@ import { buildGateBoard, GATE_NAMES, gateRowsFromTable, type GateInputs } from "
 import { strategyGateBoard } from "@/lib/server/strategy-gates";
 
 /**
- * 収益化戦略 §5 のゲート表 (/dashboard の「今週の判断」) を守る。
+ * 収益化戦略 §5 のゲート表 (/strategy/status の「今週の判断」) を守る。
  * 画面は判定を作らず、既存の判定 (measurementGate・pilot readiness・売上の計測範囲) を読むだけにする。
  * 表の行が増減したら、判定元の対応を決め直すまでここで止める。
  */
@@ -104,12 +104,12 @@ describe("収益化戦略 §5 のゲート表", () => {
       adminStatPilot: NO_PILOT,
     });
     const by = Object.fromEntries(board.rows.map((r) => [r.name, r]));
-    expect(by["計測"]).toMatchObject({ state: "pass", href: "/affiliate" });
+    expect(by["計測"]).toMatchObject({ state: "pass", href: "/ads/results" });
     expect(by["計測"].note).toContain("status=ready");
     expect(by["計測"].note).toContain("2026-11-09");
     expect(by["アフィ横展開"].state).toBe("fail");
     expect(by["アフィ横展開"].note).toContain("a8-results-month-missing");
-    expect(by["AdSense"]).toMatchObject({ state: "pass", href: "/revenue" });
+    expect(by["AdSense"]).toMatchObject({ state: "pass", href: "/strategy/revenue" });
     expect(board.issues).toEqual([]);
   });
 

@@ -435,7 +435,7 @@ function SnsLedger({ initialPlatform }: { initialPlatform: string }) {
                     {item.id ? (
                       <a
                         className="font-mono font-semibold underline-offset-4 hover:underline"
-                        href={`/sns/${item.id}`}
+                        href={`/channel/${item.id}`}
                       >
                         #{item.id}
                       </a>

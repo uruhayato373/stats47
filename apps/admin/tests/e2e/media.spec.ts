@@ -74,9 +74,9 @@ test.describe("/media Range 配信", () => {
   });
 });
 
-test.describe("/sns ページ内 video の seek", () => {
+test.describe("/channel ページ内 video の seek", () => {
   test("ローカル mp4 を持つ投稿カードで video.currentTime を設定できる", async ({ page }) => {
-    await page.goto("/sns");
+    await page.goto("/channel");
     await page.waitForLoadState("networkidle");
     // 一覧が読み込まれる前に video を探すと、素材があっても「無い」としてスキップしてしまう
     // 件数は一覧の上の表示 (sns-count) で見る。2026-10-27 に先頭へ件数の要約 (「表示の記録あり N 件」等) が増えたため、文言では探さない

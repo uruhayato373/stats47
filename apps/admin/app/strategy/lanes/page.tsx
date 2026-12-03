@@ -180,7 +180,7 @@ export default function StrategyLanesPage() {
           ))}
         </DataTable>
         <p className="text-xs text-muted-foreground">
-          詳細は <Link className="font-medium underline-offset-4 hover:underline" href="/todo?f=weekly">今週の計画</Link>。
+          詳細は <Link className="font-medium underline-offset-4 hover:underline" href="/plan/week">今週の計画</Link>。
         </p>
       </Section>
 

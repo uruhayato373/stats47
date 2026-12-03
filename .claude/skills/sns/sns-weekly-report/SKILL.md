@@ -1,6 +1,6 @@
 ---
 name: sns-weekly-report
-domain: sns
+domain: channel
 description: >-
   data/sns/metric-snapshots の週次 CSV
   スナップショットから SNS パフォーマンスレポートを Markdown で生成する。Use when user
