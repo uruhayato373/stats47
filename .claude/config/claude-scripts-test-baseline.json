@@ -106,7 +106,6 @@
     ".claude/scripts/lib/__tests__/record-claude-usage.test.mjs": "モデルの利用量の計測のテスト",
     ".claude/scripts/lib/__tests__/release-status.test.mjs": "CI の検査の配線と範囲の契約のテスト",
     ".claude/scripts/lib/__tests__/remove-worktree.test.mjs": "ローカル環境の道具 (掃除・worktree・memory のリンク) のテスト",
-    ".claude/scripts/lib/__tests__/revenue-guards-wiring.test.mjs": "収益計測ガードを、.claude/config の閾値 SSOT (revenue-guards.json) と週次 Issue の生成器の本文の実物で確かめるテスト",
     ".claude/scripts/lib/__tests__/root-script-tools.test.cjs": "CI の検査の配線と範囲の契約のテスト",
     ".claude/scripts/lib/__tests__/scheduled-audit-propagation.test.cjs": "workflow の YAML の契約のテスト",
     ".claude/scripts/lib/__tests__/scripts-checkjs-scope.test.cjs": "CI の検査の配線と範囲の契約のテスト",

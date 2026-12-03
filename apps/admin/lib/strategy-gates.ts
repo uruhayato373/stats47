@@ -10,6 +10,8 @@
  *   通過・未達を決める記録を持たないので、状態は「判定元なし」のままにする。
  */
 
+import { MEASUREMENT_MAX_AGE_MS } from "@stats47/ops/measurement/sources.mjs";
+
 import type { AdminStatPilotProgress } from "./admin-stat-pilot";
 
 export type GateState = "pass" | "fail" | "no-source";
@@ -44,6 +46,8 @@ export interface GateInputs {
   traffic: ExternalJudgment | null;
   /** judgeProductExpansionGate の結果。実験と pilot を読めなければ null */
   productExpansion: (ExternalJudgment & { lacking: string[] }) | null;
+  /** 判定した時刻 (ISO)。既存のゲートの state がこれより古すぎれば判定に使わない */
+  asOf: string;
 }
 
 /** 画面の外の判定関数が返す状態と理由 */
@@ -95,9 +99,19 @@ export function gateRowsFromTable(table: { header: string[]; rows: string[][] } 
   }));
 }
 
-function fromGate(gate: GateStatus | null, source: string, href: string): Judgment {
+/**
+ * 既存のゲートの state を写す。state を作った時刻が、計測の記録を「今の値」として使える期間 (MEASUREMENT_MAX_AGE_MS = 8 日) より
+ * 古ければ判定に使わない (作る処理が止まった state を「通過」と出し続けないため。2026-12-03 に週次のアフィリエイトの取得を消した)。
+ */
+function fromGate(gate: GateStatus | null, source: string, href: string, asOf: string): Judgment {
   if (!gate) return { state: "no-source", source, href, note: "判定元の state を読めない" };
   if (!gate.status || gate.status === "unknown") return { state: "no-source", source, href, note: "判定元の state に status が無い" };
+  if (gate.generatedAt) {
+    const ageMs = Date.parse(asOf) - Date.parse(gate.generatedAt);
+    if (ageMs > MEASUREMENT_MAX_AGE_MS) {
+      return { state: "no-source", source, href, note: `state が ${Math.floor(ageMs / 86_400_000)} 日前 (${gate.generatedAt.slice(0, 10)}) で古く、判定に使わない` };
+    }
+  }
   const at = gate.generatedAt ? `・${gate.generatedAt.slice(0, 10)} 時点` : "";
   const reasons = gate.reasons.length ? `: ${gate.reasons.join(" / ")}` : "";
   return { state: gate.status === READY ? "pass" : "fail", source, href, note: `status=${gate.status}${reasons}${at}` };
@@ -106,14 +120,14 @@ function fromGate(gate: GateStatus | null, source: string, href: string): Judgme
 const noSource = (note: string): Judgment => ({ state: "no-source", source: "なし", href: null, note });
 
 const SOURCES: Record<GateName, (inp: GateInputs) => Judgment> = {
-  計測: (inp) => fromGate(inp.measurementGate, "アフィリエイト運用の measurementGate", "/ads/results"),
+  計測: (inp) => fromGate(inp.measurementGate, "アフィリエイト運用の measurementGate", "/ads/results", inp.asOf),
   AdSense: (inp) => {
     const source = "売上の計測範囲 (AdSense)";
     const c = inp.adsenseCoverage;
     if (!c) return { state: "no-source", source, href: "/strategy/revenue", note: "判定元の state を読めない" };
     return { state: c.state === "measured" ? "pass" : "fail", source, href: "/strategy/revenue", note: `${c.state}: ${c.note}` };
   },
-  アフィ横展開: (inp) => fromGate(inp.pilotReadiness, "アフィリエイト pilot の readiness", "/ads/results"),
+  アフィ横展開: (inp) => fromGate(inp.pilotReadiness, "アフィリエイト pilot の readiness", "/ads/results", inp.asOf),
   トラフィック拡大: ({ traffic }) => {
     const source = "T1〜T4 の閾値と 28 日 PV (judgeTrafficGate)";
     if (!traffic) return { state: "no-source", source, href: null, note: "判定元の state を読めない" };

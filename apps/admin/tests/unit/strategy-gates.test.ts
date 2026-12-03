@@ -23,6 +23,7 @@ const NO_INPUTS: GateInputs = {
   adminStatPilot: NO_PILOT,
   traffic: null,
   productExpansion: null,
+  asOf: "2026-11-12T00:00:00Z",
 };
 
 describe("事業戦略 §5 のゲート表", () => {
@@ -111,6 +112,20 @@ describe("事業戦略 §5 のゲート表", () => {
     expect(by["アフィ横展開"].note).toContain("a8-results-month-missing");
     expect(by["AdSense"]).toMatchObject({ state: "pass", href: "/strategy/revenue" });
     expect(board.issues).toEqual([]);
+  });
+
+  it("既存のゲートの state が 8 日より古ければ、ready でも通過にせず判定元なしにする (作る処理が止まった state を通過と出し続けない)", () => {
+    const rows = gateRowsFromTable({ header: HEADER, rows: TABLE_ROWS });
+    const board = buildGateBoard(rows, {
+      ...NO_INPUTS,
+      asOf: "2026-12-10T00:00:00Z",
+      measurementGate: { status: "ready", reasons: [], generatedAt: "2026-12-01T00:00:00Z" },
+      pilotReadiness: { status: "ready", reasons: [], generatedAt: "2026-12-03T00:00:00Z" },
+    });
+    const by = Object.fromEntries(board.rows.map((r) => [r.name, r]));
+    expect(by["計測"].state).toBe("no-source");
+    expect(by["計測"].note).toContain("9 日前 (2026-12-01)");
+    expect(by["アフィ横展開"].state).toBe("pass");
   });
 
   it("売上の計測範囲が unmeasured なら AdSense は未達にする", () => {

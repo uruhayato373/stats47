@@ -80,6 +80,7 @@ function readInputs(): GateInputs {
     adminStatPilot: adminStatPilotProgress(hasError(interviews) ? null : interviews),
     traffic: readTraffic(),
     productExpansion: readProductExpansion(),
+    asOf: new Date().toISOString(),
   };
 }
 

@@ -184,15 +184,9 @@ node .claude/scripts/metrics/snapshot-weekly-metrics.mjs [YYYY-Www]
    (権限切れ等) なら 0 行なので、数値を書かず Blockers に載せる。改善の判断は `/adsense-improvement`。
    再開後 4 週 (2026-W42〜W45) はベースライン期間で、配置を変える提案を出さない。
 
-   **アフィリエイトの週次観測**: `data/affiliate/ga4-affiliate-history.csv` と
-   `data/affiliate/affiliate-operations-latest.json` を見る。評価の主指標は
-   確定収益 / 1,000 viewable impression で、クリック数だけで勝敗を決めない。
-
-   **計測の健全性は機械が判定する**。`node .claude/scripts/metrics/check-revenue-guards.mjs`
-   を実行し、exit 0 なら健全。破れていたら markdown で理由が出る（観測の鮮度、意図軸が
-   未解決な表示の比率）。週次 cron `fetch-metrics-weekly.yml` が同じ判定を行い、破れていれば
-   `revenue-alert` ラベルの Issue を起票・更新し、回復したら自動クローズする。
-   閾値の SSOT は `.claude/config/revenue-guards.json` で、スクリプトへ直書きしない。
+   **アフィリエイトの週次観測**: 2026-11-12 にアフィリエイトの掲載を止め、2026-12-03 に週次の GA4 の取得
+   (`affiliate-ga4-weekly.yml`) と、その観測だけを見ていた収益計測ガード (`check-revenue-guards.mjs`) を消した。
+   `data/affiliate/ga4-affiliate-history.csv` は 2026-11-28 までの記録で、今は読まない。掲載を再開するときは取得とガードを戻す。
    - 候補は最大3件・**AdSense 実験の採用は最大1件/週・active WIP≤2**。1実験1レバーのみ。
    - CPC は**公式 `cost_per_click`** を使う。`earnings_per_click_legacy`（旧 cpc 列）は公式 CPC ではない。
    - unit/format/placement の比較は `IMPRESSIONS_RPM`（unit の Page RPM は分母0で無意味）。
