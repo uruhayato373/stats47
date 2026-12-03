@@ -12,7 +12,7 @@ primary_agent: strategy-advisor
 # business-plan-operate
 
 事業計画の運用の正典は、KPI の定義 `data/business-plan/plan/metrics.json` と既存の戦略・設計文書
-(`docs/00_プロジェクト管理/02_収益化戦略.md`) である。
+(`docs/00_プロジェクト管理/02_事業戦略.md`) である。
 管理画面 `/strategy` はこれらを読み取るだけで、独自の判断や状態を書き戻さない。
 
 ## 実行

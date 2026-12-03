@@ -6,7 +6,7 @@
  * 正典: 台帳 business.domain-stances (data/business/domain-stances.json)。領域の構え・順番・狙い・KPI はそこだけに書く。
  *       領域の id と表示名は領域のマスタ (data/business/domains.json) が持ち、台帳は id で指す。
  *       ここに領域名の写しを持たない (手で二重管理すると必ずずれる)。
- *       構えの考え方と行政向け商品の検証順序は docs/00_プロジェクト管理/02_収益化戦略.md §5 に残る。
+ *       構えの理由の記述は docs/00_プロジェクト管理/02_事業戦略.md §5 にある。
  *
  * KPI: 台帳の kpis と improvements.md の `[kpi: id]` は、事業計画 catalog の KPI ツリー
  *      (`data/business-plan/kpi-tree.json`、`npm run business-plan:build-state` が生成) の id だけを参照できる。
@@ -39,7 +39,7 @@ const DOMAINS_JSON = DOMAINS;
 /**
  * 同時に判定まで回す active 施策の上限。超えている間は新しい施策を足さず、月次計画で削る。
  * 2026-09-27 に active 29 件・判定済み 5 件 (improvements.md) だった実測から、一人運用で週次に判定を回せる量として置いた運用方針値。
- * 2026-10-27 オーナー決定で収益化戦略 §7「active WIP は 5 以下」に揃えた (10 と 5 の二重基準を解消)。
+ * 2026-10-27 オーナー決定で事業戦略 §7「active WIP は 5 以下」に揃えた (10 と 5 の二重基準を解消)。
  */
 const MAX_ACTIVE_IMPROVEMENTS = 5;
 /**
@@ -135,7 +135,7 @@ const DISPLAY_TEXT_RULES = [
   [/`/, 'コードの印 (バッククォート) を書かない'],
   [/\b[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)+\b/, 'カード・施策の ID を書かない (refs に置く)'],
   [/\d{4}-\d{2}-\d{2}/, '決めた日付を書かない (basis に置く)'],
-  [/§/, '収益化戦略の節番号を書かない (basis に置く)'],
+  [/§/, '事業戦略の節番号を書かない (basis に置く)'],
   [/オーナー(決定|判断|変更)/, '決定の出典を書かない (basis に置く)'],
 ];
 
@@ -415,14 +415,14 @@ function auditLaneAlignment({ stances, domains = null, backlogText, annualText =
   // 月次の重点領域
   const focusLanes = parseFocusLanes(monthlyText);
   if (focusLanes === null) {
-    add('warning', 'DG076', f.monthly, 'frontmatter に focus_domains が無い。収益化戦略の「攻める」領域から1〜2個選ぶ');
+    add('warning', 'DG076', f.monthly, 'frontmatter に focus_domains が無い。事業戦略の「攻める」領域から1〜2個選ぶ');
   } else {
     if (focusLanes.length === 0 || focusLanes.length > 2) {
       add('warning', 'DG076', f.monthly, `focus_domains は1〜2個にする (現在 ${focusLanes.length} 個)`);
     }
     for (const name of focusLanes) {
       const lane = byName.get(name);
-      if (!lane) add('error', 'DG076', f.monthly, `focus_domains の領域が収益化戦略に無い: ${name}`);
+      if (!lane) add('error', 'DG076', f.monthly, `focus_domains の領域が事業戦略に無い: ${name}`);
       else if (lane.stance !== ATTACK) {
         add('error', 'DG076', f.monthly, `focus_domains に「${lane.stance}」の領域は置けない: ${name} (攻めるだけ)`);
       }

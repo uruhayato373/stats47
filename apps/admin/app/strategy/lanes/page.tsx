@@ -40,8 +40,8 @@ const weeklyLabel = {
 } as const;
 const tierLabel = { high: "高", mid: "中", low: "低", hold: "判断待ち" } as const;
 
-/** 収益化戦略の文書 (出典の節のリンク先) */
-const STRATEGY_DOC = "docs/00_プロジェクト管理/02_収益化戦略.md";
+/** 事業戦略の文書 (出典の節のリンク先) */
+const STRATEGY_DOC = "docs/00_プロジェクト管理/02_事業戦略.md";
 
 /** 施策の題名は長い説明を含むので、最初の句点・かっこの前までを見出しとして使う */
 const headline = (title: string) => title.split(/[。（(\[]/)[0].trim().slice(0, 60);
@@ -72,7 +72,7 @@ function detailOf(lane: LaneView, kpis: Map<string, KpiNode>, refs: Map<string, 
       return { label: n?.label ?? id, value: n?.value ?? null, target: n?.target ? `${n.target.value.toLocaleString("ja-JP")} (${n.target.dueWeek})` : null };
     }),
     refs: lane.refs.map((id) => refs.get(id) ?? { title: id, href: null }),
-    basis: lane.basis ? { text: `収益化戦略 ${lane.basis.sections.join("・")} (${lane.basis.decidedOn} に決定)`, href: docHref(STRATEGY_DOC) } : null,
+    basis: lane.basis ? { text: `事業戦略 ${lane.basis.sections.join("・")} (${lane.basis.decidedOn} に決定)`, href: docHref(STRATEGY_DOC) } : null,
     cardsHref: `/domains/${lane.domain}`,
     cardCount: lane.cards.length + lane.improvementIds.length,
   };
@@ -257,7 +257,7 @@ export default function StrategyLanesPage() {
         <ul className="m-0 flex max-w-4xl list-disc flex-col gap-1 pl-5 text-xs text-muted-foreground">
           <li>構えは、どこに投資を増やすか (攻める)・現状のままか (維持)・止めるか (凍結)。</li>
           <li>月次の重点は「攻める」領域から 1〜2 個選び、週次の Must は重点の領域のカードか不具合から選ぶ。</li>
-          <li>構えを変えるときは台帳を編集し、理由を収益化戦略 §5 に書く。表に出す文は 1 文にし、カードは refs、決めた日と節は basis に置く。</li>
+          <li>構えを変えるときは台帳を編集し、理由を事業戦略 §5 に書く。表に出す文は 1 文にし、カードは refs、決めた日と節は basis に置く。</li>
           <li>領域の名前を押すと、構えを変える条件・補足・KPI の目標・関連カード・出典が右に開く。</li>
           <li>
             配線の検査は <code className="rounded bg-muted px-1 font-mono">npm run docs:check</code> (DG073〜080) と同じ判定。KPI 列は構えを変える判断に使う KPI の今週の値。

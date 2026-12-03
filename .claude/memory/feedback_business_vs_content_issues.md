@@ -5,7 +5,7 @@ metadata:
   type: feedback
 ---
 
-事業の主イシューと仮説 (戦略の文書 `docs/00_プロジェクト管理/02_収益化戦略.md` の 1 段落と、実験の台帳 `data/business/experiments.json`) と問いの台帳 (`data/content/issues.json`、画面 `/content/questions`) は別物として保つ。片方の項目をもう片方の画面へ持ち込まず、問いの `revenue` と事業側の実験も対応づけない。
+事業の主イシューと仮説 (戦略の文書 `docs/00_プロジェクト管理/02_事業戦略.md` の 1 段落と、実験の台帳 `data/business/experiments.json`) と問いの台帳 (`data/content/issues.json`、画面 `/content/questions`) は別物として保つ。片方の項目をもう片方の画面へ持ち込まず、問いの `revenue` と事業側の実験も対応づけない。
 
 **Why:** 2026-11-06 にオーナーが「事業収益化のためのイシューとコンテンツのためのイシューは混在しないように」と指示した。
 

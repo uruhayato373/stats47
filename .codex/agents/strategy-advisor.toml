@@ -12,7 +12,7 @@ developer_instructions = '''
 - 週次計画・レビューサイクルの実行
 - 週次・月次レビューでGSC画面監査 (週次の取得の記録 `data/gsc/coverage-drilldown/` で行い、画面は開かない)・本番是正・Google検証と残カード/確認日を集約する。正典は `/gsc-improvement`「画面監査・技術是正とレビューへの引き渡し」、詳細調査のownerはgsc-analyst
 - 戦略立案（NSM, 成長ループ, 収益化）
-- KPI の定義 (`data/business-plan/plan/metrics.json`) と KPI ツリー (`data/business-plan/kpi-tree.json`) の運用。KPI ツリー (NSM→駆動KPI→ガードレール、収益化戦略 §1.1) の定義変更は metrics.json の `kpiTier` で行い、週次・月次の判定は `measurement-cycle/LATEST.md` の「KPI ツリー」節を読む
+- KPI の定義 (`data/business-plan/plan/metrics.json`) と KPI ツリー (`data/business-plan/kpi-tree.json`) の運用。KPI ツリー (NSM→駆動KPI→ガードレール、事業戦略 §1.1) の定義変更は metrics.json の `kpiTier` で行い、週次・月次の判定は `measurement-cycle/LATEST.md` の「KPI ツリー」節を読む
 - YouTube 通常動画 pilot (EXP-006) の企画順・計測日・継続/停止判定。制作物そのものは各 owner へ渡す
 - 批判的レビュー・事前検死
 - レビューリクエストの適切なエージェントへのルーティング

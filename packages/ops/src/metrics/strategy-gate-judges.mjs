@@ -1,5 +1,5 @@
 /**
- * 収益化戦略 §5 のゲート表のうち、「トラフィック拡大」と「商品横展開」の判定 (純関数・ファイルは読まない)。
+ * 事業戦略 §5 のゲート表のうち、「トラフィック拡大」と「商品横展開」の判定 (純関数・ファイルは読まない)。
  * 管理画面はこの結果を表示するだけにする (apps/admin/lib/strategy-gates.ts)。
  *
  * 状態は pass (通過) / fail (未達) / no-source (判定できない・判定を保留)。記録が欠けていれば未達にせず保留する。
@@ -16,7 +16,7 @@ const PHASES = ["T1", "T2", "T3", "T4"];
 export const TRAFFIC_PASS_PHASE = null;
 
 /**
- * マーケティング戦略「T1〜T4 のフェーズゲート」の表を閾値にする。閾値をコードに写さないため。
+ * 事業戦略 §6「T1〜T4 のフェーズゲート」の表を閾値にする。閾値をコードに写さないため。
  * @param {{ header: string[], rows: string[][] } | null} table
  */
 export function parseTrafficGates(table) {
@@ -38,7 +38,7 @@ const num = (/** @type {number} */ value) => value.toLocaleString("ja-JP");
 
 /**
  * 28 日 PV (GA4 Japan 確定 7 日 × 4 週) と同じ週の GSC 確定 7 日クリックから、到達した段階を出す。
- * 月間の閾値は 28/30 倍して 28 日と比べる (マーケティング戦略の里程標の表と同じ換算)。
+ * 月間の閾値は 28/30 倍して 28 日と比べる (事業戦略 §6 の里程標の表と同じ換算)。
  * @param {{ gates: ReturnType<typeof parseTrafficGates>, week: string, pageviews28d: number | null, weeklyClicks: number | null, passPhase?: string | null }} input
  */
 export function judgeTrafficGate({ gates, week, pageviews28d, weeklyClicks, passPhase = TRAFFIC_PASS_PHASE }) {

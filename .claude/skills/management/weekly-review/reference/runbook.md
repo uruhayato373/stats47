@@ -177,7 +177,7 @@ node .claude/scripts/metrics/snapshot-weekly-metrics.mjs [YYYY-Www]
    **欠測は 0 円ではなく「判定不能」と出る**。判定不能が出たらその原因（多くは週次 cron の停止）を
    レビューの課題欄に書き、放置しない。
 
-   **AdSense は 2026-10-11 に新アカウントの手動枠 11 ユニットで再開した**（正典 `docs/00_プロジェクト管理/02_収益化戦略.md` §3.1、
+   **AdSense は 2026-10-11 に新アカウントの手動枠 11 ユニットで再開した**（正典 `docs/00_プロジェクト管理/02_事業戦略.md` §4.1、
    残りの手順は 2026-10-11 に再開済み。配置の見直しは improvements `ADSENSE-PLACEMENT-01`）。snapshot は `fetch-metrics-weekly.yml` が土曜 02:00 に `data/adsense/snapshots/<週>/` へ取得し、
    `history.csv` / `history-units.csv` / `LATEST.md` / `impact-LATEST.md` を更新する。レビューでは下の「AdSense」節を埋め、
    KPI `ad-yield` (`data/measurement-cycle/LATEST.md` の KPI ツリー) を 1 行書く。`manifest.json` の `status` が `error`
@@ -295,7 +295,7 @@ node .claude/scripts/metrics/snapshot-weekly-metrics.mjs [YYYY-Www]
 ### Phase 2.5: 実測値の反映先確認
 
 旧「実装ロードマップ」文書は廃止済み。実測値は `.claude/todo/monthly.md` の重点判断と
-`.claude/todo/improvements.md` の effect 判定に反映し、収益判断は `docs/00_プロジェクト管理/02_収益化戦略.md` のゲートに従う。
+`.claude/todo/improvements.md` の effect 判定に反映し、収益判断は `docs/00_プロジェクト管理/02_事業戦略.md` のゲートに従う。
 
 #### 取得するデータ
 
@@ -663,7 +663,7 @@ snapshot の `manifest.json` が `status: error` の週は本節の数値を書�
 - `data/adsense/snapshots/` — AdSense週次snapshot
 - `.claude/todo/improvements.md` — 施策status・due・ownerのSSOT
 - `docs/02_実装計画/00_INDEX.md` — 実装計画の現在地
-- `docs/00_プロジェクト管理/02_収益化戦略.md` — NSM・収益レーン・意思決定ゲート
+- `docs/00_プロジェクト管理/02_事業戦略.md` — NSM・収益レーン・意思決定ゲート
 - `data/sns/posts.json` / `data/sns/metric-snapshots/` — SNSコンテンツ状況・メトリクス
 - `.claude/skills/analytics/fetch-ga4-data/SKILL.md` — GA4 データ取得手順（snapshot モード）
 - `.claude/skills/analytics/fetch-gsc-data/SKILL.md` — GSC データ取得手順（snapshot モード）

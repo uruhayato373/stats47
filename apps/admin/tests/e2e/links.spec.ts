@@ -47,5 +47,5 @@ test("領域と構えの表は ID を出さず、領域名を押すと詳細の�
   const panel = page.getByRole("dialog");
   await expect(panel.getByRole("heading", { name: "構えを変える条件" })).toBeVisible();
   await expect(panel.locator('a[href^="/plan/backlog?id="]').first()).toBeVisible();
-  await expect(panel.getByRole("link", { name: /^収益化戦略/ })).toBeVisible();
+  await expect(panel.getByRole("link", { name: /^事業戦略/ })).toBeVisible();
 });

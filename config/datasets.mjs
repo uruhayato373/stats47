@@ -1520,9 +1520,9 @@ export const RETIRED = [
   { from: "data/business/pilot-board.json", to: "data/business/experiments.json (pilot 欄を持つ実験)", since: "2026-12-03" },
   { from: "data/business/issue-map.json", to: "docs/00_プロジェクト管理/02_事業戦略.md (主イシューと仮説) と data/business/experiments.json (検証)", since: "2026-12-03" },
   // 事業計画の台帳を KPI の定義 (metrics.json) と KPI ツリーだけにした (2026-12-03)
-  { from: "data/business-plan/plan/catalog.json", to: "docs/00_プロジェクト管理/02_収益化戦略.md (戦略の文書。見出し・ビジョン・原則・収益の層)", since: "2026-12-03" },
+  { from: "data/business-plan/plan/catalog.json", to: "docs/00_プロジェクト管理/02_事業戦略.md (戦略の文書。見出し・ビジョン・原則・収益の層)", since: "2026-12-03" },
   { from: "data/business-plan/plan/documents.json", to: "戦略の文書 (docs/00_プロジェクト管理/)", since: "2026-12-03" },
-  { from: "data/business-plan/plan/decisions.json", to: "戦略の文書 (docs/00_プロジェクト管理/02_収益化戦略.md)", since: "2026-12-03" },
+  { from: "data/business-plan/plan/decisions.json", to: "戦略の文書 (docs/00_プロジェクト管理/02_事業戦略.md)", since: "2026-12-03" },
   { from: "data/business-plan/plan/events.json", to: ".claude/rules/analytics-event-standards.md (計測イベント)", since: "2026-12-03" },
   { from: "data/business-plan/plan/initiatives.json", to: "data/business/experiments.json と .claude/todo/improvements.md", since: "2026-12-03" },
   { from: "data/business-plan/plan/pilot-specs.json", to: "data/geo/analyses/ (analyses.json の分析ごとの定義) と data/business/experiments.json", since: "2026-12-03" },

@@ -7,7 +7,7 @@ primary_agent: affiliate-manager
 
 > **2026-10-11: 新アカウント (`pub-9055416085403520`) の手動枠 11 ユニットで再開した** (自動広告・広告インテントはオフ)。
 > 2026-09-20 の「恒久停止」で凍結していたこのループを、再開に合わせて戻した。経緯と残りの手順は 2026-10-11 に再開済み。配置の見直しは improvements `ADSENSE-PLACEMENT-01`、
-> 恒久事実は `.claude/memory/project_monetization_contract.md`、収益モデルの正典は `docs/00_プロジェクト管理/02_収益化戦略.md` §3.1。
+> 恒久事実は `.claude/memory/project_monetization_contract.md`、収益モデルの正典は `docs/00_プロジェクト管理/02_事業戦略.md` §4.1。
 >
 > - **ベースライン期間**: 再開後 4 週 (2026-W42〜W45 = 10-11〜11-07) は配置を変えない。表示の不具合 (0 幅・TagError 等) の修正だけ行う。
 >   最初の判定は W45 の週次計測 (2026-11-13 実行) のあとで、施策 ID は `ADSENSE-PLACEMENT-01`。

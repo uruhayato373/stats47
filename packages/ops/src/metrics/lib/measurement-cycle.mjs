@@ -307,7 +307,7 @@ const pct = (v) => (v == null ? "—" : `${(v * 100).toFixed(1)}%`);
 
 /**
  * 比べる相手は「直前の、同じ長さの期間」。28 日の値 (rolling28d・確定 7 日 × 4 週) は、隣の週と比べると 21 日が重複して
- * WoW と呼べないので、4 週前 (窓が重ならない前の 28 日) と比べる (収益化戦略 §1・search-growth weekly-cycle-contract)。
+ * WoW と呼べないので、4 週前 (窓が重ならない前の 28 日) と比べる (事業戦略 §1・search-growth weekly-cycle-contract)。
  * 1 週間の値 (サイト内回遊率・データ品質ゲート通過率) は、直前の週と比べる (2026-12-02 オーナー決定)。
  */
 export const KPI_COMPARE_WEEKS_BACK = 4;

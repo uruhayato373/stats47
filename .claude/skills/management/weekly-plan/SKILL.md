@@ -133,7 +133,7 @@ primary_agent: strategy-advisor
     前週から残った Must は同じ形で再掲しない。完了条件を 1 週で届く大きさに分割して見出しに `[分割]` を付けるか、Should へ降格する。
     前週レビューの結果表で未達だった Must の主 ID (項目で最初に書く ID) を `[分割]` なしで Must に置くと、`npm run docs:check` の DG082 が error にする。
     同じ表の「完了済みなのに週次計画が参照する ID」に出た ID は計画に残さない。
-- **KDP は 2026-12-03 のオーナー決定で外した** (収益化戦略 §3.4)。新しい本・改訂の設計・生成・公開を計画に入れず、KDP の公開ゲートの節も書かない。既刊の売上は収益の記録として読むだけにする。
+- **KDP は 2026-12-03 のオーナー決定で外した** (事業戦略 §4.4)。新しい本・改訂の設計・生成・公開を計画に入れず、KDP の公開ゲートの節も書かない。既刊の売上は収益の記録として読むだけにする。
 - docs/02_実装計画/00_INDEX.md の現在地と、`.claude/todo/04`〜`06` の未完了タスク
 - 未着手の Issue 一覧（`gh issue list --state open --label enhancement`、PR で close される機能改修）+ .claude/todo/backlog.md の tier 見出し (🔴🟡🟢🟣) で優先度判定
 
@@ -261,7 +261,7 @@ primary_agent: strategy-advisor
 
 5エージェントの結果を統合し、以下を分析する:
 
-1. **KPI との距離**: `data/measurement-cycle/LATEST.md` の「KPI ツリー」節（正典: 収益化戦略 §1.1）で、
+1. **KPI との距離**: `data/measurement-cycle/LATEST.md` の「KPI ツリー」節（正典: 事業戦略 §1.1）で、
    今月の重点領域の KPI（★）の今週値と 4 週前（窓が重ならない週）との差、ガードレールの悪化、判定不能の KPI を確認する。
    PV・記事数そのものは KPI ではなく、どの駆動 KPI を動かすかで評価する
 2. **ギャップ**: 計画と実行の乖離。特に繰り返し未達のタスク
@@ -455,7 +455,7 @@ tags: []
 ## 参照
 
 - `docs/02_実装計画/00_INDEX.md` — 実装計画の現在地
-- `docs/00_プロジェクト管理/02_収益化戦略.md` — NSM・収益レーン・意思決定ゲート
+- `docs/00_プロジェクト管理/02_事業戦略.md` — NSM・収益レーン・意思決定ゲート
 - `gh issue list --state open --label enhancement` — 未解決の機能改善 Issue（残存ラベル）
 - `.claude/todo/weekly.md` / `data/reviews/weekly/` — 現在計画と過去レビュー
 - 投稿台帳 `data/sns/posts.json`（`sns-posts-store.cjs` 経由）+ `data/sns/metric-snapshots/` — SNS コンテンツ状況・メトリクス

@@ -182,4 +182,4 @@ npm run test:run   --workspace=@stats47/product-factory
 - モジュール: `packages/product-factory/`（README + `src/`）
 - 納品版の固定値: `data/products/note-pack-deliveries.json` / 照合: `packages/ops/src/products/lib/pack-evidence.mjs`
 - 完全DBレス: `.claude/rules/data-storage.md` / データ保存先: `.claude/rules/data-storage.md`
-- 実証判定: `.claude/rules/evidence-based-judgment.md` / 収益化戦略: `docs/00_プロジェクト管理/02_収益化戦略.md`
+- 実証判定: `.claude/rules/evidence-based-judgment.md` / 事業戦略: `docs/00_プロジェクト管理/02_事業戦略.md`

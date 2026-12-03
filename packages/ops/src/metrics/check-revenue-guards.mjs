@@ -186,7 +186,7 @@ export function main({ configPath: CONFIG_PATH, scriptPath }) {
   lines.push("```");
   lines.push("");
   lines.push(`閾値の SSOT: \`${CONFIG_PATH}\``);
-  lines.push("正典: `docs/00_プロジェクト管理/02_収益化戦略.md` §1 /");
+  lines.push("正典: `docs/00_プロジェクト管理/02_事業戦略.md` §1 /");
   lines.push(`\`${datasetDir("agent.memory")}/project_monetization_contract.md\``);
   process.stdout.write(`${lines.join("\n")}\n`);
   process.exit(1);

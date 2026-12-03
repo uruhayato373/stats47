@@ -22,7 +22,7 @@ const gateTone: Record<GateState, Tone> = { pass: "good", fail: "bad", "no-sourc
 /**
  * /strategy/status — 経営状況。今週の判断に要る要約とリンクだけを置き、明細は各画面に任せる
  * (data/business/domains.json の navRules「1 画面は 1 つの問いに答える」)。
- * 旧ページの進捗キューは /site/queues、効果測定と機能バックログは /todo、STP はマーケティング戦略の文書へ移した。
+ * 旧ページの進捗キューは /site/queues、効果測定と機能バックログは /todo、STP は事業戦略の文書 §6 へ移した。
  */
 export default function DashboardPage() {
   const pilots = pilotBoard();
@@ -61,7 +61,7 @@ export default function DashboardPage() {
 
   return (
     <>
-      <PageHeading title="経営状況" source="experiments.json + improvements.md + 収益化戦略 §5 + data/ の週次記録" />
+      <PageHeading title="経営状況" source="experiments.json + improvements.md + 事業戦略 §5 + data/ の週次記録" />
       {/* ホームから移した KPI の一覧 (2026-12-02)。ホームのタイルの見出しからここへ飛ぶ */}
       <KpiTree />
       <Section
@@ -74,7 +74,7 @@ export default function DashboardPage() {
           ))}
         </Grid>
         <h3 className="m-0 mt-2 text-sm font-semibold">
-          判断ゲート (収益化戦略 §5)
+          判断ゲート (事業戦略 §5)
           <span className="ml-2 font-normal text-muted-foreground">({gates.rows.length})</span>
         </h3>
         {gates.error ? <ErrorNote error={gates.error} /> : null}

@@ -37,7 +37,7 @@ stats47 の統計データを Amazon KDP 向け電子書籍 (EPUB3) として量
 - EPUB 生成器 (`src/generators/epub.ts`) と kindle チャネル (`fetch-content` / `md-to-xhtml` / `cover` / `build-book`) の保守。
 - 生成（`products:kindle:generate`）・書き下ろし比率の確認（30% 規定）・台帳（`products:kindle:report` →
   `data/products/kindle-status.json`）。
-- 書き下ろし章（freshFile）の配線と、企画の manuscript 昇格（型ごとに複数冊を出し 8 週の実売で判定。収益化戦略 §3.4）。
+- 書き下ろし章（freshFile）の配線と、企画の manuscript 昇格（型ごとに複数冊を出し 8 週の実売で判定。事業戦略 §4.4）。
 - **生成物の検証（`products:kindle:verify-epub`）を生成のたびに実行する**。EPUB は `.local` にしか
   無く CI で検証できないため、これは**公開前のローカルゲート**であり自動では走らない。
   3 層 = ① `epubcheck`（仕様適合）② レイアウト不変量（`scripts/verify-epub.mts`）

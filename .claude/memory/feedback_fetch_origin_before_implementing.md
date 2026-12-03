@@ -11,7 +11,7 @@ metadata:
 
 **事故 (2026-06-14)**: 「回遊性 + AdSense 動線最適化」依頼で、ランキングのモバイル本文中広告を考察直下へ移設する変更を実装したが、**全く同じ変更が同日 PR #479 (commit 96635294) で既に本番デプロイ済み**だった。原因はローカル main (830b14de) が origin/main (96635294) より 1 commit 古く、stale な版に編集していたこと。バックログにも ADSENSE-MOBILE-INCONTENT-01 が既登録だった。
 
-**How to apply**: 実装系タスク（特に改善バックログ/収益化戦略の施策）に着手する前に必ず:
+**How to apply**: 実装系タスク（特に改善バックログ/事業戦略の施策）に着手する前に必ず:
 1. `git fetch origin main develop`
 2. `git rev-list --count HEAD..origin/main`（>0 ならローカルが古い → 先に ff 同期）
 3. 着手予定の施策が `.claude/todo/improvements.md`（origin/develop 版）と `git log origin/develop -S "<施策ID/キーワード>"` に既存でないか検索

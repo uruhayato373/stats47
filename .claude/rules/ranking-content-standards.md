@@ -13,7 +13,7 @@ ranking の ai-content (考察/構造解釈/時系列/相関/FAQ/県別解説) �
 critic (`ranking-content-critic`) / 人間はこれに従う。2026-07-12 に旧ランキング品質改修計画の
 運用スペック（コンテンツ仕様・パイプライン・分業）を本 rule へ抽出し、運用 SSOT を `.claude/` に一本化した。旧版が必要な場合は Git 履歴を参照する。
 
-> **役割分担**: 戦略・KPI 目標は `docs/00_プロジェクト管理/03_マーケティング戦略.md`
+> **役割分担**: 戦略・KPI 目標は `docs/00_プロジェクト管理/02_事業戦略.md`
 > （T1〜T4・成長レバー）。
 > Wave 進捗・生成の状態は **ai-content 是正キュー** (`data/ai-content/remediation/` + `build-ai-content-queue.mjs`、
 > memory `project_ai_content_remediation_queue`) と backlog (AICONTENT-02 / RANK-WAVE) が持つ。
@@ -554,7 +554,7 @@ node .claude/scripts/ai-content/build-ai-content-queue.mjs --no-build --next 40 
 
 ## 関連
 
-- 戦略・KPI: `docs/00_プロジェクト管理/03_マーケティング戦略.md`（T1〜T4・SEO品質レバー）
+- 戦略・KPI: `docs/00_プロジェクト管理/02_事業戦略.md`（T1〜T4・SEO品質レバー）
 - ai-content 是正キュー: memory `project_ai_content_remediation_queue` / `.claude/scripts/ai-content/build-ai-content-queue.mjs`
 - 決定的ゲート: `.claude/scripts/ai-content/audit-ai-content.mjs` (生成物) /
   `packages/ops/src/ai-content/lib/value-health.mjs` (接地データ)。テストは

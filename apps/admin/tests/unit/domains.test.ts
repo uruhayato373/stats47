@@ -25,10 +25,10 @@ describe("domains (領域の概要と文書)", () => {
     expect([...listed].sort()).toEqual(docs.map((d) => d.path));
   }, 60_000);
 
-  it("戦略の概要に収益化戦略の文書・台帳の構え・[領域:戦略] のカードが出る", () => {
+  it("戦略の概要に事業戦略の文書・台帳の構え・[領域:戦略] のカードが出る", () => {
     process.env.STATS47_PROJECT_ROOT = REPO;
     const o = domainOverview("strategy");
-    expect(o?.documents.map((d) => d.path)).toContain("docs/00_プロジェクト管理/02_収益化戦略.md");
+    expect(o?.documents.map((d) => d.path)).toContain("docs/00_プロジェクト管理/02_事業戦略.md");
     expect(o?.stance).toBe("維持");
     expect(o?.cards.length).toBeGreaterThan(0);
     expect(domainOverview("nope")).toBeNull();
@@ -36,10 +36,10 @@ describe("domains (領域の概要と文書)", () => {
 
   it("docHref は区切りごとに符号化し、readDocument は同じパスで本文を開く", () => {
     process.env.STATS47_PROJECT_ROOT = REPO;
-    const href = docHref("docs/00_プロジェクト管理/02_収益化戦略.md");
-    expect(href).toBe(`/docs/${encodeURIComponent("00_プロジェクト管理")}/${encodeURIComponent("02_収益化戦略")}`);
+    const href = docHref("docs/00_プロジェクト管理/02_事業戦略.md");
+    expect(href).toBe(`/docs/${encodeURIComponent("00_プロジェクト管理")}/${encodeURIComponent("02_事業戦略")}`);
     const doc = readDocument(href.replace(/^\/docs\//, "").split("/"));
-    expect(doc?.title).toBe("収益化戦略");
+    expect(doc?.title).toBe("事業戦略");
     expect(doc?.domainId).toBe("strategy");
     expect(doc?.body.startsWith("---")).toBe(false);
   });

@@ -1,6 +1,6 @@
 # NSM 定義と計測指標（サマリ）
 
-`/nsm-experiment` および関連スキル（`/weekly-plan`, `/weekly-review`）が参照する **NSM の計測側の実装サマリ**。戦略的な定義の真実源は `docs/00_プロジェクト管理/02_収益化戦略.md`。本ファイルはそれを計測実装と繋ぐリファレンス。
+`/nsm-experiment` および関連スキル（`/weekly-plan`, `/weekly-review`）が参照する **NSM の計測側の実装サマリ**。戦略的な定義の真実源は `docs/00_プロジェクト管理/02_事業戦略.md`。本ファイルはそれを計測実装と繋ぐリファレンス。
 
 **progressive disclosure**: 本ファイルは必要時のみ skill から読み込まれる。
 
@@ -15,7 +15,7 @@
 | **定義** | GA4 の `engagedSessions` 全チャネル合計（週次） |
 | **実装** | `packages/ops/src/metrics/metrics-reader.mjs` の `ga4.total.thisEngagedSessions` |
 | **3 ヶ月目標** | 週 2,000 セッション |
-| **判断根拠** | `docs/00_プロジェクト管理/02_収益化戦略.md` |
+| **判断根拠** | `docs/00_プロジェクト管理/02_事業戦略.md` |
 
 ### 採用理由
 
@@ -95,7 +95,7 @@ NSM（週間エンゲージドセッション数）
 
 ## 関連ドキュメント
 
-- `docs/00_プロジェクト管理/02_収益化戦略.md` — NSM の完全な定義
-- `docs/00_プロジェクト管理/03_マーケティング戦略.md` — 成長ループ・トラフィック戦略
+- `docs/00_プロジェクト管理/02_事業戦略.md` — NSM の完全な定義
+- `docs/00_プロジェクト管理/02_事業戦略.md` — 成長ループ・トラフィック戦略
 - `.claude/skills/management/nsm-experiment/reference/playbook.md` — 実験パターンカタログ
 - `.claude/skills/management/nsm-experiment/reference/rubric.md` — 優先順位評価軸

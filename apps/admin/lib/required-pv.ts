@@ -3,7 +3,7 @@
  * 2026-12-03 に事業イシューマップの画面から切り出した (表示は方針の画面)。
  */
 
-/** オーナー目標の AdSense 月額 (マーケティング戦略「広告収益との換算」) */
+/** オーナー目標の AdSense 月額 (事業戦略 §6「広告収益との換算」) */
 export const MONTHLY_AD_REVENUE_TARGET_YEN = 10_000;
 /** KPI `site-pageviews`・`ad-yield` の窓は 28 日。月額は 28/30 で窓へ直す (同じ節の T2・T3 のゲートと同じ換算) */
 const KPI_WINDOW_DAYS = 28;

@@ -1,12 +1,12 @@
 /**
- * 収益化戦略 §5「意思決定ゲートと実行順」のゲート表を、既存の判定につないで 通過・未達・判定元なし に並べる。
+ * 事業戦略 §5「意思決定ゲートと実行順」のゲート表を、既存の判定につないで 通過・未達・判定元なし に並べる。
  * ファイルは読まない (読むのは lib/server/strategy-gates.ts)。
  *
  * ★ここで判定を作らない。既存の判定 (アフィリエイト運用の measurementGate・pilot readiness・売上の計測範囲) と、
  *   画面の外の判定関数 (@stats47/ops/metrics/strategy-gate-judges.mjs: トラフィック拡大・商品横展開) の結果を写すだけにする。
  *   判定する関数や state が無い行は「判定元なし」と出し、推測で通過・未達にしない。
  *   表の行が増減したら issues に出し、tests/unit/strategy-gates.test.ts が現物の表で止める。
- *   B2B基盤 の行には、行政向け商品の検証の進み具合 (lib/admin-stat-pilot.ts) を並べる。聞き取り台帳は
+ *   B2B基盤 の行には、行政向け商品の聞き取りの件数 (lib/admin-stat-pilot.ts) を並べる。聞き取り台帳は
  *   通過・未達を決める記録を持たないので、状態は「判定元なし」のままにする。
  */
 
@@ -84,9 +84,9 @@ function plainText(cell: string): string {
 
 /** mdTableAfter (state-io) の結果を行にする。列の見出しが変わっていたら読まない */
 export function gateRowsFromTable(table: { header: string[]; rows: string[][] } | null): GateRow[] {
-  if (!table) throw new Error("収益化戦略 §5 にゲートの表が無い");
+  if (!table) throw new Error("事業戦略 §5 にゲートの表が無い");
   if (table.header.join("|") !== EXPECTED_HEADER.join("|")) {
-    throw new Error(`収益化戦略 §5 のゲート表の列が変わった: ${table.header.join(" / ")} (想定 ${EXPECTED_HEADER.join(" / ")})`);
+    throw new Error(`事業戦略 §5 のゲート表の列が変わった: ${table.header.join(" / ")} (想定 ${EXPECTED_HEADER.join(" / ")})`);
   }
   return table.rows.map(([name, passCondition, onFail]) => ({
     name: plainText(name ?? ""),
@@ -127,14 +127,12 @@ const SOURCES: Record<GateName, (inp: GateInputs) => Judgment> = {
   },
   B2B基盤: ({ adminStatPilot: p }) => ({
     state: "no-source",
-    source: "行政向け商品の聞き取り台帳 (進み具合だけ)",
+    source: "行政向け商品の聞き取り台帳 (件数だけ)",
     href: null,
     note: "通過・未達を決める記録 (支払者・購入条件の確定、有償取引の需要) を置く欄が台帳に無い",
     details: [
       `聞き取り: ${p.interviewCount}`,
-      `段階: ${p.stage}`,
       `次の判断点: ${p.nextDecision}`,
-      `有料 pilot の初回判断点 (開始から 30 日): ${p.paidPilotDecision}`,
       ...p.gaps.map((gap) => `台帳の欠け: ${gap}`),
     ],
   }),

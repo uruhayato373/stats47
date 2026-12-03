@@ -20,13 +20,13 @@ paths:
 > 台帳 `affiliate.vertical-map` に集約する。広告は `vertical` を正として持ち、解決は **ページ → vertical → 広告**。
 > 完全DBレス: SSOT は `data/` の台帳、配信は R2 (永続 DB を持たない)。
 
-> **方針の変更 (2026-11-03 オーナー・収益化戦略 §3.2)**: アフィリエイトは、ページ → vertical の文脈一致で分野ごとの案件を出す方式から、
+> **方針の変更 (2026-11-03 オーナー・事業戦略 §4.2)**: アフィリエイトは、ページ → vertical の文脈一致で分野ごとの案件を出す方式から、
 > **多くの読者に共通し、報酬単価か成約率が高い商品**を本文の中段・下段に出す方式へ切り替える。案件は 1,000 表示あたりの見込み収益
 > (クリック率 × 成約率 × 確定率 × 報酬単価) で選び、同じ枠の AdSense の 1,000 表示あたり収益を基準にする。文脈一致の案件は、その文脈の
 > ページで共通の案件を上回ると実測できた場合だけ残す。下の vertical の解決は切り替えが済むまでの現行の実装で、切り替えの実装と
 > 本文の広告の段の試験は backlog `AFFILIATE-COMMON-PRODUCTS-01`。案件の条件記録・評価指標・同時入れ替えの禁止は変えない。
 
-> **アフィリエイトの停止 (2026-11-12 オーナー決定・収益化戦略 §3.1)**: 成約 0 件が続くため、戦略を練り直すまでアフィリエイトを止める。
+> **アフィリエイトの停止 (2026-11-12 オーナー決定・事業戦略 §4.1)**: 成約 0 件が続くため、戦略を練り直すまでアフィリエイトを止める。
 > 枠は消さず AdSense のレスポンシブへ替えた (11-12 に全ページの PR の枠を替え終えた。分野・調査・タグ・比較・一覧・市区町村のハブ・ブログ一覧の右レール・
 > 記事に手で置いた `<affiliate-text>` も含む。記録は backlog `ADSENSE-FORMAT-EXPERIMENT-01`)。今はどのページにも PR は出ない。
 > 解決の関数・部品・案件の台帳は戦略を練り直すときのために残している。下の記述は止める前の配置である。
@@ -706,7 +706,7 @@ banner 上位 1 + text 上位 2 で頭打ちだったため。
 > (`.claude/rules/evidence-based-judgment.md`)。impression を増やすのは
 > **計装の網羅と枠の追加だけ**で行う。
 
-> **AdSense は 2026-10-11 に手動枠だけで再開した** (正典 `docs/00_プロジェクト管理/02_収益化戦略.md` §3.1・
+> **AdSense は 2026-10-11 に手動枠だけで再開した** (正典 `docs/00_プロジェクト管理/02_事業戦略.md` §4.1・
 > 2026-10-11 に再開済み。配置の見直しは improvements `ADSENSE-PLACEMENT-01`)。`ADSENSE_DISPLAY_ENABLED` は `true`。本文書に残る「AdSense 停止中」の枠
 > (ranking 本文中段の banner・右レール上段への移設・areas 県の本文中段) は、再開で AdSense に戻った。
 > 再開日を境に、これらの枠を含むアフィリエイトの効果判定は前後の窓を比べない。止めるときは
@@ -788,6 +788,6 @@ banner 上位 1 + text 上位 2 で頭打ちだったため。
 - GA4 計測: `.claude/scripts/ads/fetch-affiliate-ga4.cjs` / `apps/web/src/lib/analytics/events.ts`
 - agent: `.claude/agents/affiliate-manager.md` / `.claude/agents/affiliate-operator.md` (§11)
 - skill: `/register-affiliate-banner` / `/affiliate-improvement` / `/audit-affiliate-compliance` / `/manage-affiliate-experiment` / `/affiliate-operate` (§11)
-- 戦略: `docs/00_プロジェクト管理/02_収益化戦略.md` §3-6 / 実装規約: 本書 §0-6・§12
+- 戦略: `docs/00_プロジェクト管理/02_事業戦略.md` §4.9-6 / 実装規約: 本書 §0-6・§12
 - ASP継続運用の実装状況: `docs/02_実装計画/42_アフィリエイトPlaywright継続運用・安全化実装仕様.md` /
   `.claude/todo/backlog.md` の `AFF-A8-EXPANSION-2026-10`

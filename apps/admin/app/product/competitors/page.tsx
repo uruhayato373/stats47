@@ -125,7 +125,7 @@ export default async function CompetitorScanPage({ searchParams }: { searchParam
           </p>
           <p>ランサーズは検索画面が人間確認で取れず、Web 検索で見つかった出品だけを載せている。関心の目安は未取得で、金額が未確認の出品がある。</p>
           <p>
-            無料の公的サービスや書籍を含めた層ごとの表と読み取りは <Link href={docHref(COMPETITOR_SCAN_DOC)}>収益化戦略 §2.2「販売されている競合」</Link> にある。
+            無料の公的サービスや書籍を含めた層ごとの表と読み取りは <Link href={docHref(COMPETITOR_SCAN_DOC)}>事業戦略 §2.7「販売されている競合」</Link> にある。
           </p>
         </AlertDescription>
       </Alert>

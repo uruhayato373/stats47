@@ -254,7 +254,7 @@ KDP固有gate:
 ### 4.4 ココナラ（撤退済み）
 
 2026-10-19 に撤退し、2026-11-08 に出品台帳・出品自動化・担当 agent を削除した。データパックは note で売る
-（`.claude/rules/data-pack-standards.md`）。地図・資料の受注を再開するかは収益化戦略の未決事項として扱う。
+（`.claude/rules/data-pack-standards.md`）。地図・資料の受注を再開するかは事業戦略の未決事項として扱う。
 
 ### 4.5 BOOTH / Gumroad / 自社販売
 
@@ -874,7 +874,7 @@ MODEL ROUTING:
 
 必読:
 - CLAUDE.md
-- docs/00_プロジェクト管理/02_収益化戦略.md
+- docs/00_プロジェクト管理/02_事業戦略.md
 - .claude/rules/data-pack-standards.md
 - .claude/skills/product/build-data-pack/reference/multi-channel-content-product-factory.md
 - docs/30_note記事企画/note戦略.md

@@ -86,7 +86,7 @@
 - メトリクスツリー
 - 計測方法と `/weekly-plan` への統合提案
 
-**保存先**: 定義は `docs/00_プロジェクト管理/02_収益化戦略.md`、未完了策は `.claude/todo/improvements.md`
+**保存先**: 定義は `docs/00_プロジェクト管理/02_事業戦略.md`、未完了策は `.claude/todo/improvements.md`
 
 ### `/growth-loops`
 
@@ -136,7 +136,7 @@
 - 低コスト検証実験の設計
 - 実装ロードマップ
 
-**保存先**: 決定事項は `docs/00_プロジェクト管理/02_収益化戦略.md`、未完了策は `.claude/todo/`
+**保存先**: 決定事項は `docs/00_プロジェクト管理/02_事業戦略.md`、未完了策は `.claude/todo/`
 
 ### `/weekly-plan`, `/weekly-review`
 
@@ -193,8 +193,8 @@ npm run docs:check
 | `/weekly-plan` | `.claude/todo/weekly.md` | `weekly-plan` |
 | `/weekly-review` | `data/reviews/weekly/YYYY-Www.md` | `weekly-review` |
 | `/critical-review` | 対象SSOT + `.claude/todo/` | 全文はセッション出力 |
-| `/north-star-metric` | `02_収益化戦略.md` + 改善バックログ | 週次値はsnapshot |
+| `/north-star-metric` | `02_事業戦略.md` + 改善バックログ | 週次値はsnapshot |
 | `/growth-loops` | 戦略SSOT + 改善バックログ | 全文はセッション出力 |
-| `/monetization-strategy` | `02_収益化戦略.md` + `.claude/todo/` | 全文はセッション出力 |
+| `/monetization-strategy` | `02_事業戦略.md` + `.claude/todo/` | 全文はセッション出力 |
 | `/pre-mortem` | `.claude/todo/` | 採択した未完了策のみ |
 | `/performance-report` | PSI state + improvement log + 改善バックログ | 定期値とTODOを分離 |

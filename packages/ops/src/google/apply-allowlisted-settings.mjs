@@ -69,7 +69,7 @@ export const MAX_ITEMS_PER_APPROVAL = 10;
 
 /**
  * 承認付き API で作成してよい GA4 key event の **authored 定義**。
- * 収益化戦略の成果 (広告クリック・商品/深掘り CTA・CSV 取得・問い合わせ) に対応する。
+ * 事業戦略の成果 (広告クリック・商品/深掘り CTA・CSV 取得・問い合わせ) に対応する。
  * countingMethod は API の enum。
  */
 export const AUTHORED_KEY_EVENTS = Object.freeze([

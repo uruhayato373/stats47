@@ -73,7 +73,7 @@ export const KDP_APPLY_DRM = true;
  * KDPポートフォリオの運用判断SSOT (管理画面の /content が読む)。
  *
  * 2026-11-14 オーナー決定: 需要は出して確かめる。型ごとに複数冊を作り直して出し、
- * 公開日から 8 週の実売で型ごとに続ける・増やす・止めるを決める (収益化戦略 §3.4)。
+ * 公開日から 8 週の実売で型ごとに続ける・増やす・止めるを決める (事業戦略 §4.4)。
  */
 export const KDP_PORTFOLIO_POLICY = {
   mode: "active" as const,
@@ -81,7 +81,7 @@ export const KDP_PORTFOLIO_POLICY = {
   title: "KDP を型ごとに作り直して出す",
   reason: "型ごとに複数冊を出し、公開日から8週の販売数とKENPで型ごとに続ける・増やす・止めるを決める",
   resumeCondition: "1冊ずつのオーナーの明示承認",
-  source: "docs/00_プロジェクト管理/02_収益化戦略.md §3.4",
+  source: "docs/00_プロジェクト管理/02_事業戦略.md §4.4",
 };
 
 /**

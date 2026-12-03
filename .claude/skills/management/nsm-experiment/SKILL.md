@@ -64,7 +64,7 @@ abandoned  abandoned paused (保留) → running / done / abandoned
 ### 収益化の pilot
 
 収益化の pilot は、`pilot` 欄を持つ実験として同じ台帳に置く（2026-12-03 に `pilot-board.json` を統合）。`pilot` 欄には
-`route`（収益化戦略のどの経路の検証か）・`schedule`（開始日と窓の日数、または判定日を引く施策・実験）・`metrics`（判定に使う指標）・
+`route`（事業戦略のどの経路の検証か）・`schedule`（開始日と窓の日数、または判定日を引く施策・実験）・`metrics`（判定に使う指標）・
 `criteria`（合格と撤退の基準。オーナーが決めた値だけ）を書く。管理画面の「実験と pilot」と経営状況の判断ゲート「商品横展開」がこれを読む。
 
 ## サブモードの実行手順
@@ -181,7 +181,7 @@ abandoned  abandoned paused (保留) → running / done / abandoned
 
 ## 担当外
 
-- **NSM 定義の変更**: `docs/00_プロジェクト管理/02_収益化戦略.md` の更新は `/north-star-metric` スキルの担当
+- **NSM 定義の変更**: `docs/00_プロジェクト管理/02_事業戦略.md` の更新は `/north-star-metric` スキルの担当
 - **コンテンツそのものの編集**: blog-editor / theme-component-builder 配下のスキルが担当
 - **週次レポート生成**: `/weekly-review` の担当（本スキルは experiments-state を提供するのみ）
 
@@ -242,6 +242,6 @@ abandoned  abandoned paused (保留) → running / done / abandoned
 - `reference/definition.md` — NSM 定義と目標値のサマリ
 - `reference/playbook.md` — 実験パターンカタログ
 - `reference/rubric.md` — 優先順位評価軸
-- `docs/00_プロジェクト管理/02_収益化戦略.md` — NSM の完全な定義
+- `docs/00_プロジェクト管理/02_事業戦略.md` — NSM の完全な定義
 - `.claude/scripts/lib/experiments-state.mjs` — state 実装
 - `packages/ops/src/metrics/metrics-reader.mjs` — 計測実装

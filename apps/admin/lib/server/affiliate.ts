@@ -20,7 +20,7 @@ import { cached, fileExists, readCsv, readJson, TTL, wrap, type Wrapped } from "
  * - 掲載先: 広告の台帳 (`affiliate.ads` = 自動配置、`affiliate.direct-placements` = 記事への直貼り) を
  *   apps/web/scripts の読み込み口から読む。配信と同じ定義を読むので、画面と本番がずれない
  * - 提携・案件: `data/affiliate/{a8-catalog,affiliate-catalog}.json`
- * 欠測は 0 にせず、取得できなかった理由を返す (収益化戦略 §1)。
+ * 欠測は 0 にせず、取得できなかった理由を返す (事業戦略 §1)。
  */
 
 const METRICS = datasetDir("affiliate.audits");
