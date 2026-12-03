@@ -14,13 +14,13 @@ import { todoBoard } from "@/lib/server/todo";
 import type { Metadata } from "next";
 
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "現況レビュー — stats47 admin" };
+export const metadata: Metadata = { title: "経営状況 — stats47 admin" };
 
 const gateLabel: Record<GateState, string> = { pass: "通過", fail: "未達", "no-source": "判定元なし" };
 const gateTone: Record<GateState, Tone> = { pass: "good", fail: "bad", "no-source": "neutral" };
 
 /**
- * /dashboard — 現況レビュー。今週の判断に要る要約とリンクだけを置き、明細は各画面に任せる
+ * /dashboard — 経営状況。今週の判断に要る要約とリンクだけを置き、明細は各画面に任せる
  * (data/business/domains.json の navRules「1 画面は 1 つの問いに答える」)。
  * 旧ページの進捗キューは /site/queues、効果測定と機能バックログは /todo、STP はマーケティング戦略の文書へ移した。
  */
@@ -55,13 +55,13 @@ export default function DashboardPage() {
       value: `error ${errors}・warning ${warnings}`,
       sub: `今月の重点 ${lanes.focusLanes?.join(" / ") ?? "未設定"}`,
     },
-    { href: "/strategy/reviews/weekly", title: "週次レビュー", value: "今週の振り返り", sub: "計測 → 判断 → 計画の記録" },
+    { href: "/strategy/reviews/weekly", title: "週次レビュー記録", value: "今週の振り返り", sub: "計測 → 判断 → 計画の記録" },
     { href: "/revenue", title: "売上", value: "週次収益 (NSM)", sub: "AdSense・KDP・note の実測と判定不能" },
   ];
 
   return (
     <>
-      <PageHeading title="現況レビュー" source="pilot-board.json + improvements.md + 収益化戦略 §5 + data/ の週次記録" />
+      <PageHeading title="経営状況" source="pilot-board.json + improvements.md + 収益化戦略 §5 + data/ の週次記録" />
       {/* ホームから移した KPI の一覧 (2026-12-02)。ホームのタイルの見出しからここへ飛ぶ */}
       <KpiTree />
       <Section

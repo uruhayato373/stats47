@@ -23,7 +23,7 @@ const PAGES = [
   { path: "/affiliate", heading: "アフィリエイト 成果" },
   { path: "/affiliate/placements", heading: "アフィリエイト 掲載先" },
   { path: "/affiliate/programs", heading: "アフィリエイト 提携・案件" },
-  { path: "/dashboard", heading: "現況レビュー" },
+  { path: "/dashboard", heading: "経営状況" },
   { path: "/quality", heading: "品質" },
   { path: "/ops", heading: "CI・台帳" },
   { path: "/todo", heading: "TODO" },
@@ -140,7 +140,7 @@ test.describe("smoke: 管理画面の疎通", () => {
     await (await sidebarOf(page)).getByRole("link", { name: "調査カタログ", exact: true }).click();
     await expect(page).toHaveURL(/\/research$/);
 
-    await (await sidebarOf(page)).getByRole("link", { name: "現況レビュー", exact: true }).click();
+    await (await sidebarOf(page)).getByRole("link", { name: "経営状況", exact: true }).click();
     await expect(page).toHaveURL(/\/dashboard$/);
 
     await (await sidebarOf(page)).getByRole("link", { name: "ホーム", exact: true }).click();
@@ -153,8 +153,10 @@ test.describe("smoke: 管理画面の疎通", () => {
 
     await expect(sidebar.getByRole("button", { name: "計画", exact: true })).toHaveCount(0);
     await expect(sidebar.getByText("計画", { exact: true })).toBeVisible();
-    await expect(sidebar.getByRole("link", { name: "実行バックログ", exact: true })).toBeVisible();
+    await expect(sidebar.getByRole("link", { name: "やること（未着手）", exact: true })).toBeVisible();
     await expect(sidebar.getByRole("link", { name: "今月の計画", exact: true })).toBeVisible();
+    await expect(sidebar.getByRole("link", { name: "週次レビュー記録", exact: true })).toBeVisible();
+    await expect(sidebar.getByRole("link", { name: "月次レビュー記録", exact: true })).toBeVisible();
 
     await sidebar.getByRole("link", { name: "今週の計画", exact: true }).click();
     await expect(page).toHaveURL(/\/todo\?f=weekly$/);
@@ -165,9 +167,10 @@ test.describe("smoke: 管理画面の疎通", () => {
       "page",
     );
 
-    await sidebar.getByRole("link", { name: "効果測定・改善", exact: true }).click();
+    // 効果の判定待ちは戦略グループのリンク (計画グループには無い)
+    await sidebar.getByRole("link", { name: "効果の判定待ち", exact: true }).click();
     await expect(page).toHaveURL(/\/todo\?f=improvements$/);
-    await expect(page.getByRole("heading", { name: /効果測定・改善/ })).toBeVisible();
+    await expect(page.getByRole("heading", { name: /効果の判定待ち/ }).first()).toBeVisible();
   });
 
   test("TODO は内部の実行分類を表示せず旧 URL を正規化する", async ({ page }) => {
@@ -180,7 +183,10 @@ test.describe("smoke: 管理画面の疎通", () => {
     // 外部作業のカードが 1 ページ目 (20 件) に来るかは実物の backlog の並びで変わる
     // (2026-11-28 に週次レビューのカードが前に入り、最初の外部作業のカードが 12 番目から 23 番目へずれて落ちた)。
     // 表示件数を最大にして、並びに依らず「外部作業あり」が表示に使われることを確かめる
-    await page.getByLabel("表示件数", { exact: true }).selectOption("100");
+    // 表示件数の切り替えは狭い画面では出さない (DataGrid の hidden sm:flex)。mobile ではこの確認を省く
+    const pageSize = page.getByLabel("表示件数", { exact: true });
+    if (!(await pageSize.isVisible())) return;
+    await pageSize.selectOption("100");
     await expect(page.getByText("外部作業あり", { exact: true }).first()).toBeVisible();
   });
 });

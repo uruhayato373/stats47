@@ -6,12 +6,12 @@ import { Section } from "@/components/layout-primitives";
 import { MetricsSection, type MetricsData } from "./metrics-section";
 import { useDashboardSummary } from "./use-dashboard-summary";
 
-/** /api/dashboard/summary のうち、現況レビューが使う週次メトリクスの部分 */
+/** /api/dashboard/summary のうち、経営状況が使う週次メトリクスの部分 */
 interface DashboardSummary extends MetricsData {
   generatedAt: string;
 }
 
-/** 現況レビューの週次メトリクス (GSC・GA4・AdSense・PSI・カバレッジ)。進捗キューはサイトの是正キュー (/site/queues) へ移した。 */
+/** 経営状況の週次メトリクス (GSC・GA4・AdSense・PSI・カバレッジ)。進捗キューはサイトの是正キュー (/site/queues) へ移した。 */
 export function DashboardView() {
   const { data, error, loading, load } = useDashboardSummary<DashboardSummary>();
 

@@ -5,8 +5,12 @@ import { BugIcon, CalendarClockIcon, CircleAlertIcon, ListTodoIcon } from "lucid
 import { Cell, DataGrid, DataTable, Row, StatCard, StatusBadge, type Tone } from "@/components/admin-ui";
 import { Grid, Section } from "@/components/layout-primitives";
 import { ErrorNote, PageHeading } from "@/components/ops/primitives";
+import { groupImprovementsByKpi } from "@/lib/improvements-by-kpi";
+import { readKpiSummary, type KpiNode } from "@/lib/server/kpi";
+import { hasError } from "@/lib/server/state-io";
+import { TASK_SECTION, type WeeklyTask } from "@/lib/weekly-tasks";
 import { Button, buttonVariants, Collapsible, CollapsibleContent, CollapsibleTrigger } from "@stats47/components";
-import { todoBoard, type ImprovementRow, type LayerId, type Tier, type TodoCard } from "@/lib/server/todo";
+import { todoBoard, type ImprovementRow, type LayerId, type Tier, type TodoBoard, type TodoCard } from "@/lib/server/todo";
 import { datasetDir } from "../../../../config/datasets.mjs";
 
 export const dynamic = "force-dynamic";
@@ -39,11 +43,11 @@ const TIERS: { key: TierKey; label: string; tone: Tone }[] = [
 const TIER_ORDER = new Map(TIERS.map((t, i) => [t.key, i]));
 
 const LAYER_TITLES: Record<LayerId, string> = {
-  backlog: "実行バックログ",
+  backlog: "やること（未着手）",
   annual: "計画 — 年間",
   weekly: "計画 — 今週",
   monthly: "計画 — 今月",
-  improvements: "効果測定・改善",
+  improvements: "効果の判定待ち",
 };
 
 const LAYER_HINTS: Record<LayerId, string> = {
@@ -51,7 +55,7 @@ const LAYER_HINTS: Record<LayerId, string> = {
   annual: "時期や判定日が来るまで着手できないカードを月ごとに置いた計画。週次・月次の計画が期日で引く",
   weekly: "バックログから今週実行する項目を選んだ計画",
   monthly: "バックログから選んだ今月の重点とゴール",
-  improvements: "実装後の効果判定・期限・Owner・Metricを持つ専用台帳",
+  improvements: "実装を終え、効いたかどうかの判定日を待つ施策。KPI ごとに束ねる (やること = 未着手の作業とは別の台帳)",
 };
 
 const LINK = "font-medium underline-offset-4 hover:underline";
@@ -205,8 +209,9 @@ function AnnualMonths({ cards, today }: { cards: TodoCard[]; today: string }) {
   );
 }
 
-function ImprovementsGrid({ rows, abs, today }: { rows: ImprovementRow[]; abs: string; today: string }) {
-  const groups = [...new Set(rows.map((r) => r.tierLabel))];
+/** grouped: KPI ごとの表として並べるとき。表ごとの検索と区分の絞り込みを出さない */
+function ImprovementsGrid({ rows, abs, today, grouped = false }: { rows: ImprovementRow[]; abs: string; today: string; grouped?: boolean }) {
+  const groups = grouped ? [] : [...new Set(rows.map((r) => r.tierLabel))];
   return (
     <DataGrid
       columns={[
@@ -244,7 +249,7 @@ function ImprovementsGrid({ rows, abs, today }: { rows: ImprovementRow[]; abs: s
             </span>,
           ],
           sort: [r.id, r.title, r.tierLabel, r.status, r.due || null, r.owner, null],
-          search: `${r.id} ${r.title} ${r.owner} ${r.metric}`,
+          search: grouped ? undefined : `${r.id} ${r.title} ${r.owner} ${r.metric}`,
           facet: r.tierLabel,
           tone: overdue ? ("bad" as const) : undefined,
         };
@@ -252,6 +257,123 @@ function ImprovementsGrid({ rows, abs, today }: { rows: ImprovementRow[]; abs: s
       facets={groups.map((g) => ({ value: g, label: g }))}
       searchPlaceholder="ID・タイトル・Owner で絞り込み"
     />
+  );
+}
+
+/**
+ * 効果の判定待ちを KPI ごとに束ねる。見出しに KPI の今週の値と目標を出し、経営状況の KPI ツリーの続きとして読めるようにする。
+ * KPI ツリーが読めないときは束ねず、台帳の順の 1 枚の表に戻す (行を隠さない)。
+ */
+function ImprovementsByKpi({ rows, abs, today }: { rows: ImprovementRow[]; abs: string; today: string }) {
+  const summary = readKpiSummary();
+  if (hasError(summary)) return <ImprovementsGrid rows={rows} abs={abs} today={today} />;
+  const state = (n: KpiNode) =>
+    `今週 ${n.value ?? "—"}・目標 ${n.target ? `${n.target.value.toLocaleString("ja-JP")} (${n.target.dueWeek})` : "—"}`;
+  return (
+    <>
+      {groupImprovementsByKpi(rows, summary.nodes).map((g) => (
+        <Section
+          key={g.id}
+          title={g.node ? g.node.label : "KPI 未設定"}
+          count={`${g.rows.length} 件`}
+          note={g.node ? undefined : "タイトルに [kpi: id] が無いか、KPI ツリーに無い id の行"}
+        >
+          {g.node ? <p className="m-0 text-xs text-muted-foreground">{state(g.node)}</p> : null}
+          <ImprovementsGrid rows={g.rows} abs={abs} today={today} grouped />
+        </Section>
+      ))}
+    </>
+  );
+}
+
+/** カード ID → エディタで開く先。やること・年間計画のカードと効果の判定待ちの行から引く (計画が指すカードが今も台帳にあるか) */
+function cardLocator(board: TodoBoard): Map<string, { href: string; where: string }> {
+  const m = new Map<string, { href: string; where: string }>();
+  for (const c of board.items) if (c.id && (c.layer === "backlog" || c.layer === "annual")) m.set(c.id, { href: editorHref(c.abs, c.line), where: c.layerLabel });
+  const imp = board.layers.find((l) => l.id === "improvements");
+  for (const r of board.improvements) if (imp) m.set(r.id, { href: editorHref(imp.abs, r.line), where: imp.label });
+  return m;
+}
+
+/**
+ * 今週の計画: 「今週のタスク」のチェック項目を 1 行ずつ並べる (区分・状態・カード・規模)。
+ * weekly.md の見出しはカードではないので、タスク以外の節 (申し送り・振り返り・オーナー作業など) は表の下に参照として並べる。
+ */
+function WeeklyPlan({ tasks, sections, board, abs }: { tasks: WeeklyTask[]; sections: TodoCard[]; board: TodoBoard; abs: string }) {
+  const cards = cardLocator(board);
+  const done = tasks.filter((t) => t.done).length;
+  const must = tasks.filter((t) => t.group === "Must");
+  return (
+    <>
+      <Grid min="sm">
+        <StatCard label="タスク" icon={<ListTodoIcon />} value={tasks.length} sub={`済み ${done} 件`} />
+        <StatCard
+          label="Must の済み"
+          icon={<CircleAlertIcon />}
+          value={`${must.filter((t) => t.done).length} / ${must.length}`}
+          tone={must.length && must.every((t) => t.done) ? "good" : "neutral"}
+        />
+      </Grid>
+      <Section title={TASK_SECTION} count={`${tasks.length} 件`}>
+        <DataTable columns={["区分", "状態", "タスク", "カード", "規模"]}>
+          {tasks.map((t) => (
+            <Row key={t.line}>
+              <Cell nowrap>{t.group || "—"}</Cell>
+              <Cell nowrap>
+                <StatusBadge tone={t.done ? "good" : "neutral"}>{t.done ? "済み" : "未"}</StatusBadge>
+              </Cell>
+              <Cell>
+                <div className="flex flex-col gap-1.5">
+                  <a href={editorHref(abs, t.line)} className={LINK} title={`weekly.md:${t.line} を VS Code で開く`}>
+                    {t.title}
+                  </a>
+                  {t.body ? (
+                    <Collapsible className="flex flex-col gap-1.5">
+                      <CollapsibleTrigger render={<Button variant="ghost" size="sm" className="self-start" />}>手順と完了条件</CollapsibleTrigger>
+                      <CollapsibleContent>
+                        <pre className="max-h-96 overflow-auto whitespace-pre-wrap rounded bg-muted p-2 font-mono text-xs leading-relaxed text-foreground">{t.body}</pre>
+                      </CollapsibleContent>
+                    </Collapsible>
+                  ) : null}
+                </div>
+              </Cell>
+              <Cell>
+                <div className="flex flex-col gap-1">
+                  {t.cardIds.length
+                    ? t.cardIds.map((id) => {
+                        const at = cards.get(id);
+                        return at ? (
+                          <a key={id} href={at.href} className={`${LINK} break-all font-mono text-xs`} title={`${at.where} のカードを開く`}>
+                            {id}
+                          </a>
+                        ) : (
+                          <span key={id} className="break-all font-mono text-xs text-muted-foreground" title="やること・年間計画・効果の判定待ちのどれにも無い (閉じたか、ID の誤り)">
+                            {id} (台帳に無い)
+                          </span>
+                        );
+                      })
+                    : "—"}
+                </div>
+              </Cell>
+              <Cell nowrap muted>
+                {t.size ?? "—"}
+              </Cell>
+            </Row>
+          ))}
+        </DataTable>
+      </Section>
+      <Section title="計画の本文" count={`${sections.length} 節`} note="タスク以外の節。見出しから weekly.md の該当行を開く">
+        <DataTable columns={["節"]}>
+          {sections.map((c) => (
+            <Row key={c.line}>
+              <Cell>
+                <TodoCardCell c={c} today="" />
+              </Cell>
+            </Row>
+          ))}
+        </DataTable>
+      </Section>
+    </>
   );
 }
 
@@ -338,6 +460,13 @@ export default async function TodoPage({ searchParams }: { searchParams: Promise
           </Grid>
           <AnnualMonths cards={layerCards} today={today} />
         </>
+      ) : layer === "weekly" && board.weeklyTasks.length ? (
+        <WeeklyPlan
+          tasks={board.weeklyTasks}
+          sections={layerCards.filter((c) => c.title !== TASK_SECTION)}
+          board={board}
+          abs={layerMeta?.abs ?? ""}
+        />
       ) : layer === "improvements" ? (
         <>
           <Grid min="sm">
@@ -350,7 +479,7 @@ export default async function TodoPage({ searchParams }: { searchParams: Promise
             />
           </Grid>
           <p className="text-xs text-muted-foreground">improvement-triage の排他 write。効果測定項目の 6 列テーブル (v3-unified カードの対象外)。</p>
-          <ImprovementsGrid rows={board.improvements} abs={layerMeta?.abs ?? ""} today={today} />
+          <ImprovementsByKpi rows={board.improvements} abs={layerMeta?.abs ?? ""} today={today} />
         </>
       ) : (
         <>

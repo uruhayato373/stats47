@@ -116,7 +116,7 @@ doboku-note = `scripts/lib/backlog-lib.mjs` (admin・CI・検査はすべてこ�
 
 閲覧は管理画面 `npm run admin` → http://127.0.0.1:4747/todo (読み取り専用・層タブ + 優先度/種類の
 ファセット)。`[実行:]` は自動処理の安全判定として内部に保持し、画面では必要なカードだけ
-「確認が必要」「外部作業あり」へ要約する。検査は `npm run docs:check`
+「確認が必要」「外部作業あり」へ要約する。メニュー上の名前は、backlog = 「やること（未着手）」(計画グループ)、improvements = 「効果の判定待ち」(戦略グループに置き KPI ごとに束ねて表示) である。検査は `npm run docs:check`
 (`check-docs-governance.cjs` が backlog-lib で card を検査)。
 
 ## 7. 書き込み先の判断 (stats47)

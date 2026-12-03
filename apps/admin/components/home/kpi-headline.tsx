@@ -121,7 +121,7 @@ export function KpiHeadline() {
         title={
           <>
             重点 KPI
-            <DetailLink href="/dashboard#kpi" label="現況レビューで全指標の一覧を見る" />
+            <DetailLink href="/dashboard#kpi" label="経営状況で全指標の一覧を見る" />
             {attention > 0 ? (
               <Link href="/dashboard#kpi" className="ml-2 align-middle">
                 <StatusBadge tone="warn">要確認 {attention} 件</StatusBadge>

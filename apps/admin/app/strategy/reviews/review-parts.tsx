@@ -212,7 +212,7 @@ const CYCLE: Record<Cadence, string> = {
 /** 週次・月次ページの本体。page.tsx はこれを cadence 違いで呼ぶだけ */
 export async function ReviewPage({ cadence, searchParams }: { cadence: Cadence; searchParams: Promise<{ run?: string }> }) {
   const { run } = await searchParams;
-  const title = cadence === "weekly" ? "週次レビュー" : "月次レビュー";
+  const title = cadence === "weekly" ? "週次レビュー記録" : "月次レビュー記録";
   const v = reviewRunView(cadence, run);
   if (hasError(v)) {
     return (

@@ -7,7 +7,7 @@ import { datasetDir } from "../../../config/datasets.mjs";
 
 export const dynamic = "force-dynamic";
 
-/** トップ (型 A: 概況)。KGI (週次収益) → 重点 KPI の順。KPI の一覧は現況レビュー、各画面への入口は左のメニュー。 */
+/** トップ (型 A: 概況)。KGI (週次収益) → 重点 KPI の順。KPI の一覧は経営状況、各画面への入口は左のメニュー。 */
 export default function HomePage() {
   // 見出しに、この画面の週と日付の範囲を 1 回だけ出す。週は KPI ツリーの週 (記録の週) で、収益・有料購入はこの 7 日。
   // 28 日の指標の期間は、増減のチップに乗せたときの詳細に出る
