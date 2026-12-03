@@ -94,6 +94,9 @@ function lanesFromLedger(doc, domains = null) {
     if (!Number.isInteger(row.order)) errors.push(`${name} の順が整数でない: ${row.order}`);
     if (!STANCES.includes(row.stance)) errors.push(`${name} の構えが語彙外: ${row.stance} (${STANCES.join(' / ')})`);
     if (lanes.some((l) => l.domain === domain)) errors.push(`領域が重複: ${name}`);
+    for (const [field, text] of [['狙い', row.aim], ['構えを変える条件', row.gate], ...(row.notes ?? []).map((n) => ['補足', n])]) {
+      for (const problem of displayTextProblems(text, field === '狙い' ? AIM_MAX_CHARS : null)) errors.push(`${name} の${field}: ${problem}`);
+    }
     lanes.push({
       order: row.order,
       domain,
@@ -101,6 +104,9 @@ function lanesFromLedger(doc, domains = null) {
       stance: row.stance,
       aim: row.aim ?? '',
       gate: row.gate ?? '',
+      notes: [...(row.notes ?? [])],
+      refs: [...(row.refs ?? [])],
+      basis: row.basis ?? null,
       improvementMetrics: [...(row.improvementMetrics ?? [])],
       kpis: [...(row.kpis ?? [])],
     });
@@ -120,6 +126,27 @@ function lanesFromLedger(doc, domains = null) {
   }
   lanes.sort((x, y) => x.order - y.order);
   return { lanes, errors };
+}
+
+/** 表に出す 1 文の上限 (管理画面の表の 1 マスに収める。2026-12-03 オーナー指摘で台帳を短文・補足・カード・出典に分けた) */
+const AIM_MAX_CHARS = 60;
+const DISPLAY_TEXT_RULES = [
+  [/`/, 'コードの印 (バッククォート) を書かない'],
+  [/\b[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)+\b/, 'カード・施策の ID を書かない (refs に置く)'],
+  [/\d{4}-\d{2}-\d{2}/, '決めた日付を書かない (basis に置く)'],
+  [/§/, '収益化戦略の節番号を書かない (basis に置く)'],
+  [/オーナー(決定|判断|変更)/, '決定の出典を書かない (basis に置く)'],
+];
+
+/**
+ * 管理画面に出す台帳の文 (狙い・条件・補足) が人に読める短文かを見る。ID・日付・節番号・出典は
+ * 別の欄 (refs・basis) に置き、画面はリンクと詳細のパネルで出す (.claude/rules/admin-ui.md「表示する文」)。
+ */
+function displayTextProblems(text, maxChars) {
+  const value = String(text ?? '');
+  const problems = DISPLAY_TEXT_RULES.filter(([re]) => re.test(value)).map(([, message]) => message);
+  if (maxChars !== null && [...value].length > maxChars) problems.push(`${maxChars} 字を超える (${[...value].length} 字。補足は notes に置く)`);
+  return problems;
 }
 
 /** improvements.md の Metric 値から領域を引く。`ga4/note` は対応のある最後の語で決める。 */
@@ -508,6 +535,8 @@ function laneBoard(root, today = new Date().toISOString().slice(0, 10)) {
 
 module.exports = {
   LANES_LEDGER,
+  AIM_MAX_CHARS,
+  displayTextProblems,
   STANCES,
   KPI_TREE,
   MAX_ACTIVE_IMPROVEMENTS,

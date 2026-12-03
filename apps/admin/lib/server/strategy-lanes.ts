@@ -17,10 +17,19 @@ type Tier = "high" | "mid" | "low" | "hold";
 
 interface LibLane {
   order: number;
+  /** 領域の id (data/business/domains.json。管理画面の URL の先頭) */
+  domain: string;
   name: string;
   stance: Stance;
+  /** 表に出す 1 文 (ID・日付・節番号を含まない。検査は strategy-lanes.cjs の displayTextProblems) */
   aim: string;
   gate: string;
+  /** 狙いの補足。詳細のパネルにだけ出す */
+  notes: string[];
+  /** 関連するカード・施策の ID。画面は題名のリンクで出す */
+  refs: string[];
+  /** 構えと狙いを決めた日と、理由を書いた収益化戦略の節 */
+  basis: { decidedOn: string; sections: string[] } | null;
   improvementMetrics: string[];
   /** レーンの構えを変える判断に使う KPI ツリーの id (収益化戦略 §1.1) */
   kpis: string[];

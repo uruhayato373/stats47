@@ -32,3 +32,20 @@ test("カタログ監査のテーマ名は、ローカルの公開サイトの�
   const hrefs = await themeLinks.evaluateAll((as) => as.map((a) => a.getAttribute("href") ?? ""));
   for (const href of hrefs) expect(href).toMatch(/^http:\/\/localhost:3000\/themes\/[^/]+$/);
 });
+
+// 意図: 表には狙いの 1 文だけを置き、条件・関連カード・出典は領域名を押すと開くパネルに出す (2026-12-03 オーナー指摘)
+test("領域と構えの表は ID を出さず、領域名を押すと詳細のパネルが開いて関連カードを題名のリンクで出す", async ({ page }) => {
+  await page.goto("/strategy/lanes");
+  const table = page.locator("main table").first();
+  await expect(table.getByText(/\b[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)+\b/)).toHaveCount(0);
+
+  const open = page.getByRole("button", { name: "広告", exact: true });
+  await expect(async () => {
+    await open.click();
+    await expect(page.getByRole("dialog")).toBeVisible({ timeout: 1_000 });
+  }).toPass();
+  const panel = page.getByRole("dialog");
+  await expect(panel.getByRole("heading", { name: "構えを変える条件" })).toBeVisible();
+  await expect(panel.locator('a[href^="/plan/backlog?id="]').first()).toBeVisible();
+  await expect(panel.getByRole("link", { name: /^収益化戦略/ })).toBeVisible();
+});

@@ -103,6 +103,39 @@ test('台帳の破損 (語彙外の構え・領域の重複・lanes の欠落) �
   assert.ok(codes(run({ stances: null })).includes('error:DG073'));
 });
 
+// 意図: 管理画面の表は台帳の文をそのまま出す。ID・日付・節番号・決定の出典が混ざると人が読めない
+// (2026-12-03 オーナー指摘)。それらは refs・basis に置き、画面はリンクと詳細のパネルで出す
+test('表に出す文に ID・日付・節番号・出典・バッククォートが入るか、狙いが長すぎると DG073', () => {
+  const bad = withLane('SNS', {
+    aim: '収益の主の AdSense で配置を直す (`ADSENSE-PLACEMENT-01`。収益化戦略 §2.3、オーナー決定 2026-12-03)',
+    gate: 'EXP-008 の判定が済んだら維持へ',
+    notes: ['2026-11-25 に上限を変えた'],
+  });
+  const text = lanesFromLedger(bad).errors.join('\n');
+  assert.match(text, /狙い: コードの印/);
+  assert.match(text, /狙い: カード・施策の ID/);
+  assert.match(text, /狙い: 決めた日付/);
+  assert.match(text, /狙い: 収益化戦略の節番号/);
+  assert.match(text, /狙い: 決定の出典/);
+  assert.match(text, /構えを変える条件: カード・施策の ID/);
+  assert.match(text, /補足: 決めた日付/);
+  assert.match(lanesFromLedger(withLane('SNS', { aim: 'あ'.repeat(61) })).errors.join(), /狙い: 60 字を超える/);
+});
+
+test('短い狙い・判定日 (月-日) や T1〜T4 のような語は止めず、refs・basis はそのまま渡す', () => {
+  const ok = withLane('SNS', {
+    aim: 'AdSense の配置と 1,000 PV あたりの収益を上げる',
+    gate: '今月の判定 (12-16・12-30) と T1〜T4 の里程標で見る',
+    refs: ['ADSENSE-PLACEMENT-01'],
+    basis: { decidedOn: '2026-12-03', sections: ['§2.3'] },
+  });
+  const { lanes, errors } = lanesFromLedger(ok);
+  assert.deepStrictEqual(errors, []);
+  const sns = lanes.find((l) => l.domain === 'SNS');
+  assert.deepStrictEqual(sns.refs, ['ADSENSE-PLACEMENT-01']);
+  assert.deepStrictEqual(sns.basis, { decidedOn: '2026-12-03', sections: ['§2.3'] });
+});
+
 test('改善Metric は対応のある最後の語で領域を引く', () => {
   const { lanes } = lanesFromLedger(STANCES_DOC);
   assert.strictEqual(resolveImprovementLane('ga4', lanes), '計測');
