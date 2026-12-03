@@ -49,35 +49,6 @@ updated: 2026-11-01
 
 ## 🟡 中 — 2〜3ヶ月以内
 
-### [ADMIN-DOMAIN-URL-RECUT-01] 領域を収益の流れで切り直し、領域 id = 管理画面の URL の先頭にする
-タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [検証:npm run check-domains] [起票:2026-12-03] [領域:管理]
-
-- **計画**: `/Users/mini/.claude/plans/declarative-greeting-bird-of-15036e01-e5c6-4bda-b1cf-392bcc92650e.md` (オーナー承認 2026-12-03)。ブランチ `feature/admin-nav-review-plan`。
-- **済み (2026-12-03)**: 段 1〜5 すべて。コミット 6ba78daec (段 1〜3) と段 4 の文書のコミット。証拠: check-domains・check-datasets・docs:check が error 0、admin の vitest 641 件・e2e 114 件が通過、旧 URL 22 本が localhost:4747 で新 URL へ転送されること (クエリも保つ) を curl で確認。残作業なし。次の週次レビューで消す。
-- **完了条件**: `npm run check-domains`・`check-datasets`・`docs:check` が error 0、管理画面の unit と e2e が通り、旧 URL の `git grep` が転送表とテストだけになる。
-
-### [ADMIN-CATALOG-AUDIT-THEME-LINK-01] カタログ監査の画面が公開サイトのテーマのパスを管理画面で開き 404 になる
-タグ: [UI・UX] [種類:不具合] [実行:sweep] [起票:2026-12-03] [領域:データ]
-
-- **現状**: `apps/admin/app/quality/catalog-audit/page.tsx` (切り直し後は `app/data/catalog-audit/`) の 92・132 行の `Link` が `/themes/<key>` を開くが、管理画面に `/themes` は無い (2026-12-03 の URL 棚卸しで確認)。
-- **次**: 公開サイトの URL (`https://stats47.jp/themes/<key>`、または開発時のローカルの公開サイト) を外部リンクとして開く形に直す。
-- **完了条件**: リンク先が存在するページになり、管理画面の単体テストか e2e がそれを固定している。
-
-### [STRATEGY-LANE-METRIC-MAP-01] 改善施策の Metric のうち kdp・cloudflare・gsc-manual が、どの領域にも対応しない
-タグ: [エージェント・SSOT] [種類:不具合] [実行:sweep] [検証:npm run docs:check] [起票:2026-12-03] [領域:管理]
-
-- **現状**: `.claude/todo/improvements.md` の Metric 列の `kdp`・`cloudflare`・`gsc-manual` が `data/business/domain-stances.json` のどの `improvementMetrics` にも無く、`strategy-lanes.cjs` の resolveImprovementLane で領域を引けない (2026-12-03 の調査。`adsense` は同日に広告の領域へ足した)。
-- **次**: `cloudflare` は管理、`gsc-manual` はサイト、`kdp` はチャネル (外した KDP の既存施策が残る間だけ) の `improvementMetrics` に足すか、施策側の Metric を既存の名前へ寄せる。
-- **完了条件**: improvements.md の全行の Metric が 1 つの領域に解決し、`npm run docs:check` がその件で警告しない。
-
-### [ADMIN-TODO-ID-LINK-01] 領域の概要から開くカードのリンク (/todo?id=) が、そのカードを示さない
-タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npm run test -w apps/admin -- todo] [起票:2026-12-03] [領域:管理]
-
-- **現状**: 領域の概要 `apps/admin/app/domains/[id]/page.tsx:86` はカードを `/todo?id=<ID>` へリンクするが、`apps/admin/app/todo/page.tsx` の Query は `id` を読まないので、やること（未着手）の一覧の先頭が開くだけになる (2026-12-03 に `/domains/strategy` の STRATEGY-LEDGER-JSON-01 で確認)。
-- **次**: `/todo` で `id` を受け、そのカードだけを表示する (層は自動で決める) か、リンク先をエディタで開く形 (今週の計画のカード列と同じ) に揃えるかを選んで直す。
-- **完了条件**: `/domains/<id>` のカードのリンクを押すと、そのカードが表示されるかエディタで開き、todo の単体テストか e2e がそれを固定している。
-
-
 ### [MAC-MINI-MIGRATION-01] Mac mini への移行を完走する（ログイン・launchd・予定タスク）
 タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [起票:2026-12-02] [領域:サイト]
 

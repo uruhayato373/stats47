@@ -4,6 +4,7 @@ import { CircleAlertIcon, HeartPulseIcon, LayersIcon, TriangleAlertIcon } from "
 import { Cell, DataGrid, DataTable, Row, StatCard, StatusBadge } from "@/components/admin-ui";
 import { Grid, Section } from "@/components/layout-primitives";
 import { PageHeading } from "@/components/ops/primitives";
+import { localSiteHref } from "@/lib/local-site";
 import { catalogAuditSummary } from "@/lib/server/catalog-audit";
 
 import { datasetDir } from "../../../../../config/datasets.mjs";
@@ -89,9 +90,10 @@ export default async function CatalogAuditPage({
             {summary.harmThemes.map((row, i) => (
               <Row key={`${row.key}-${row.axis}-${i}`}>
                 <Cell>
-                  <Link className={LINK} href={`/themes/${row.key}`}>
+                  {/* テーマは公開サイトのページ。管理画面に /themes は無いので、ローカルの公開サイトで開く */}
+                  <a className={LINK} href={localSiteHref(`/themes/${row.key}`)} target="_blank" rel="noreferrer">
                     {row.title}
-                  </Link>
+                  </a>
                 </Cell>
                 <Cell nowrap>
                   <StatusBadge tone="info">{HARM_LABELS[row.axis] ?? row.axis}</StatusBadge>
@@ -129,9 +131,9 @@ export default async function CatalogAuditPage({
             id: t.key,
             cells: [
               <div key="t">
-                <Link className={LINK} href={`/themes/${t.key}`}>
+                <a className={LINK} href={localSiteHref(`/themes/${t.key}`)} target="_blank" rel="noreferrer">
                   {t.title}
-                </Link>
+                </a>
                 <div className="text-xs text-muted-foreground">{t.key}</div>
               </div>,
               t.metricCount,

@@ -26,7 +26,8 @@ import { datasetDir } from "../../../../config/datasets.mjs";
  */
 
 /** 絞り込みのクエリ。f は層 (URL のパスで表し、クエリには出さない) */
-export type TodoQuery = { t?: string; k?: string; w?: string };
+/** id はカード 1 枚だけを表示する (領域の概要などからのリンク)。絞り込みを押すと外れる */
+export type TodoQuery = { t?: string; k?: string; w?: string; id?: string };
 type Query = TodoQuery & { f?: LayerId };
 
 /**
@@ -403,7 +404,10 @@ export function TodoBoardView({ layer, q }: { layer: LayerId; q: TodoQuery }) {
   }
 
   const layerMeta = board.layers.find((l) => l.id === layer);
-  const layerCards = board.items.filter((c) => c.layer === layer);
+  const allLayerCards = board.items.filter((c) => c.layer === layer);
+  // ?id= はその 1 枚だけを表示する。この層に無ければ 0 枚になり、下で「見つからない」と出す
+  const pinned = q.id ?? null;
+  const layerCards = pinned ? allLayerCards.filter((c) => c.id === pinned) : allLayerCards;
   // 種類タグを持つのは backlog だけ。他層で空の絞り込みを出さない
   const faceted = layer === "backlog";
 
@@ -490,7 +494,7 @@ export function TodoBoardView({ layer, q }: { layer: LayerId; q: TodoQuery }) {
       ) : (
         <>
           <Grid min="sm">
-            <StatCard label="表示中のカード" icon={<ListTodoIcon />} value={items.length} sub={`この台帳 ${layerCards.length} 件`} />
+            <StatCard label="表示中のカード" icon={<ListTodoIcon />} value={items.length} sub={`この台帳 ${allLayerCards.length} 件`} />
             <StatCard
               label="優先度 高"
               icon={<CircleAlertIcon />}
@@ -539,10 +543,17 @@ export function TodoBoardView({ layer, q }: { layer: LayerId; q: TodoQuery }) {
                 items={waitKeys.map((v) => ({ key: v, label: v === NO_WAIT ? "なし" : v, count: waitCounts.get(v) ?? 0 }))}
               />
             ) : null}
-            {tier || kind || wait ? (
+            {tier || kind || wait || pinned ? (
               <Link href={href({}, { f: now.f })} className={`${LINK} self-start text-xs`}>
                 すべて解除
               </Link>
+            ) : null}
+            {pinned ? (
+              <p className="m-0 text-xs text-muted-foreground">
+                {layerCards.length
+                  ? `ID ${pinned} の 1 枚だけを表示しています。`
+                  : `ID ${pinned} のカードはこの台帳にありません (閉じたか、ほかの台帳にあります)。`}
+              </p>
             ) : null}
           </div>
 
