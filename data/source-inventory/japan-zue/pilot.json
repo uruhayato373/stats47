@@ -18,7 +18,6 @@
         "theme",
         "area",
         "blog",
-        "youtube",
         "instagram",
         "x"
       ],
@@ -44,7 +43,6 @@
       "placements": [
         "theme",
         "blog",
-        "youtube",
         "instagram",
         "x"
       ],
@@ -69,7 +67,6 @@
         "theme",
         "area",
         "blog",
-        "youtube",
         "instagram",
         "x"
       ],
@@ -92,7 +89,6 @@
         "theme",
         "area",
         "blog",
-        "youtube",
         "instagram",
         "x"
       ],
@@ -118,7 +114,6 @@
         "theme",
         "area",
         "blog",
-        "youtube",
         "instagram",
         "x"
       ],
@@ -144,7 +139,6 @@
         "theme",
         "area",
         "blog",
-        "youtube",
         "instagram",
         "x"
       ],
@@ -171,7 +165,6 @@
         "theme",
         "area",
         "blog",
-        "youtube",
         "instagram",
         "x"
       ],
@@ -197,7 +190,6 @@
         "theme",
         "area",
         "blog",
-        "youtube",
         "instagram",
         "x"
       ],
@@ -222,7 +214,6 @@
         "theme",
         "area",
         "blog",
-        "youtube",
         "instagram",
         "x"
       ],
@@ -247,7 +238,6 @@
         "theme",
         "area",
         "blog",
-        "youtube",
         "instagram",
         "x"
       ],
@@ -259,6 +249,7 @@
     "contentKey": "japanese-instruction-support-2025",
     "title": "日本語の支援が必要な子どもは、どこに多い？",
     "question": "都道府県別人数の差は、外国人住民数だけで説明できるのか？",
+    "claim": "支援ニーズは大都市だけの問題ではなく、人数と受入体制を分けて見る必要がある",
     "metricKeys": [
       "students-requiring-japanese-instruction",
       "resident-foreigner-population"
@@ -274,7 +265,7 @@
       "evidenceId": "japan-zue-2025-26-p436-table02",
       "landingRoute": "/ranking/students-requiring-japanese-instruction",
       "landingStatus": "inactive-publication-pending",
-      "primaryContentRole": "youtube",
+      "primaryContentRole": "blog",
       "derivativeContentRoles": [
         "instagram",
         "x"
@@ -324,88 +315,6 @@
         "地域・学校・児童生徒を優劣で評価しない",
         "書籍の見出し・文章・図表表現を転用しない"
       ]
-    },
-    "youtube": {
-      "experimentId": "EXP-006",
-      "status": "brief-ready-slot-pending",
-      "experimentCapacity": {
-        "maxMasters": 3,
-        "plannedMasters": 3,
-        "availableSlots": 0,
-        "assignment": "unassigned",
-        "reason": "EXP-006の3枠は実収入・子育て・納豆で計画済み。置換はオーナー判断と実験SSOT更新後に行う"
-      },
-      "registration": {
-        "status": "not-registered-no-slot",
-        "postsSsot": "data/sns/posts.json",
-        "utmPolicy": ".claude/scripts/lib/sns-utm.cjs"
-      },
-      "targetDurationMinutes": 8,
-      "claim": "支援ニーズは大都市だけの問題ではなく、人数と受入体制を分けて見る必要がある",
-      "chapters": [
-        {
-          "start": "00:00",
-          "title": "地図で最初の違和感を確認"
-        },
-        {
-          "start": "00:45",
-          "title": "調査が数えている児童生徒の定義"
-        },
-        {
-          "start": "02:00",
-          "title": "47都道府県の分布"
-        },
-        {
-          "start": "04:00",
-          "title": "外国籍・日本国籍を分けて見る"
-        },
-        {
-          "start": "05:30",
-          "title": "人口規模だけでは読めない点"
-        },
-        {
-          "start": "07:00",
-          "title": "地域の支援体制へ問いをつなぐ"
-        }
-      ]
-    },
-    "derivatives": [
-      {
-        "contentKey": "japanese-instruction-support-2025",
-        "platform": "instagram",
-        "postType": "reel",
-        "parentContentKey": "japanese-instruction-support-2025",
-        "parentPlatform": "youtube",
-        "sourceTimecode": "00:00-00:35",
-        "status": "planned-unregistered"
-      },
-      {
-        "contentKey": "japanese-instruction-support-2025",
-        "platform": "instagram",
-        "postType": "reel",
-        "parentContentKey": "japanese-instruction-support-2025",
-        "parentPlatform": "youtube",
-        "sourceTimecode": "03:40-04:20",
-        "status": "planned-unregistered"
-      },
-      {
-        "contentKey": "japanese-instruction-support-2025",
-        "platform": "x",
-        "postType": "video",
-        "parentContentKey": "japanese-instruction-support-2025",
-        "parentPlatform": "youtube",
-        "sourceTimecode": "00:00-00:35",
-        "status": "planned-unregistered"
-      },
-      {
-        "contentKey": "japanese-instruction-support-2025",
-        "platform": "x",
-        "postType": "video",
-        "parentContentKey": "japanese-instruction-support-2025",
-        "parentPlatform": "youtube",
-        "sourceTimecode": "05:30-06:10",
-        "status": "planned-unregistered"
-      }
-    ]
+    }
   }
 }

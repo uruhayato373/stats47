@@ -33,7 +33,7 @@ test("広告コンポーネントの変更は全テンプレートを返す", ()
 });
 
 test("無関係なファイルの変更は空配列を返す", () => {
-  const result = affectedTemplates(["docs/00_プロジェクト管理/02_収益化戦略.md"]);
+  const result = affectedTemplates(["docs/00_プロジェクト管理/02_事業戦略.md"]);
   assert.deepEqual(result, []);
 });
 

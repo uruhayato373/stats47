@@ -5,7 +5,8 @@
  * パス別名 (@/…) を使わない純モジュールにする。
  */
 
-export type ChannelGroup = "product" | "sns";
+/** チャネルの群。books = note・Kindle (記事と本の配信)、social = X・Instagram。メニューではチャネルの領域の 2 つの枝になる */
+export type ChannelGroup = "books" | "social";
 export type ChannelId = "note" | "kindle" | "x" | "instagram";
 
 export type ChannelDef = {
@@ -17,10 +18,10 @@ export type ChannelDef = {
 };
 
 export const CHANNELS: readonly ChannelDef[] = [
-  { id: "note", label: "note", href: "/content/note", group: "product" },
-  { id: "kindle", label: "Kindle", href: "/content/kindle", group: "product" },
-  { id: "x", label: "X", href: "/content/x", group: "sns" },
-  { id: "instagram", label: "Instagram", href: "/content/instagram", group: "sns" },
+  { id: "note", label: "note", href: "/channel/note", group: "books" },
+  { id: "kindle", label: "Kindle", href: "/channel/kindle", group: "books" },
+  { id: "x", label: "X", href: "/channel/x", group: "social" },
+  { id: "instagram", label: "Instagram", href: "/channel/instagram", group: "social" },
 ];
 
 export function channelsOf(group: ChannelGroup): readonly ChannelDef[] {

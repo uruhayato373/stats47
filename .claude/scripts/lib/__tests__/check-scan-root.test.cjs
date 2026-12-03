@@ -29,7 +29,6 @@ const ROOT_READERS = [
   ".claude/scripts/lib/audit-workflow-policy.cjs",
   ".claude/scripts/lib/remove-worktree.mjs",
   "packages/ops/src/datasets/state-pull.mjs",
-  "packages/ops/src/ads/append-ga4-affiliate-history.mjs",
   ".claude/scripts/note/audit-note-image-assets.mjs",
 ];
 

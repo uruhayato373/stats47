@@ -4,12 +4,11 @@ import { RankingShort, getShortTimeline } from '@/shared';
 import React from 'react';
 import { Composition, Folder } from 'remotion';
 import { z } from 'zod';
-// Shorts (shared)
+// リール (shared)
 import { BarChartRaceShortPreview } from './shared/components/shorts/previews/BarChartRaceShortPreview';
 import { RankingTablePreview } from './shared/components/shorts/previews/RankingTablePreview';
 import { ReelLastPagePreview } from './shared/components/shorts/previews/ReelLastPagePreview';
 // Maps (shared)
-// ranking-youtube-ges
 // Layouts
 import { LandscapePreview } from './features/layouts/previews/LandscapePreview';
 import { PortraitPreview } from './features/layouts/previews/PortraitPreview';
@@ -30,8 +29,6 @@ import { ChoroplethMapStillPreview } from './features/ranking-x/previews/Choropl
 import { RankingChartXPreview } from './features/ranking-x/previews/RankingChartXPreview';
 import { GeoInsightCardPreview } from './features/geo-x/previews/GeoInsightCardPreview';
 import type { GeoInsightCardProps } from './features/geo-x/GeoInsightCard';
-// ranking-youtube
-import { ThumbnailPreview } from './features/ranking-youtube/previews/ThumbnailPreview';
 // ranking-note
 import { NoteCoverPreview } from './features/ranking-note/previews/NoteCoverPreview';
 // kazu-note
@@ -48,7 +45,7 @@ import { AreaProfileCarouselPreview } from './features/area-profile-instagram/pr
 // Utils
 import { VIDEO_CONFIG } from './utils/constants';
 import { barChartRacePreviewData } from './utils/preview-data-bar-chart-race';
-import { KazuNoteCoverSchema, AreaProfileCarouselSchema, BarChartRaceShortSchema, CarouselPreviewSchema, CommonPreviewSchema, CompareCarouselInstagramSchema, ComparisonCarouselSchema, MapCarouselInstagramSchema, LayoutPreviewSchema, RankingShortSchema, RankingQuizCarouselSchema, AreaInstagramCarouselSchema, CorrelationInstagramCarouselSchema, RankingTablePreviewSchema, ThumbnailPreviewSchema } from './utils/schema';
+import { KazuNoteCoverSchema, AreaProfileCarouselSchema, BarChartRaceShortSchema, CarouselPreviewSchema, CommonPreviewSchema, CompareCarouselInstagramSchema, ComparisonCarouselSchema, MapCarouselInstagramSchema, LayoutPreviewSchema, RankingShortSchema, RankingQuizCarouselSchema, AreaInstagramCarouselSchema, CorrelationInstagramCarouselSchema, RankingTablePreviewSchema } from './utils/schema';
 
 export const RemotionRoot: React.FC = () => {
 
@@ -210,79 +207,9 @@ export const RemotionRoot: React.FC = () => {
 
         </Folder>
 
-        <Folder name="YouTube">
-          <Folder name="Shorts">
-            {/* YouTube Shorts A: 上位5件 + 全47件テーブル（~32秒） */}
-            <Composition
-              id="RankingYouTube-Short"
-              component={RankingShort}
-              durationInFrames={getShortTimeline("youtube-short").totalDuration}
-              fps={VIDEO_CONFIG.fps}
-              width={VIDEO_CONFIG.width}
-              height={VIDEO_CONFIG.height}
-              schema={RankingShortSchema}
-              defaultProps={{
-                theme: "dark",
-                variant: "youtube-short",
-                showSafeAreas: false,
-                hookText: '',
-                displayTitle: '',
-                gesBackground: true,
-              } as any}
-            />
-          </Folder>
-
-          <Folder name="Normal">
-
-
-
-
-            {/* YouTube サムネイル: 衝撃数字型 (16:9) */}
-            <Composition
-              id="RankingYouTube-Thumb-Hero"
-              component={ThumbnailPreview}
-              width={CANVAS.youtube.width}
-              height={CANVAS.youtube.height}
-              fps={1}
-              durationInFrames={1}
-              schema={ThumbnailPreviewSchema}
-              defaultProps={{
-                variant: 'hero' as const,
-                theme: 'dark' as const,
-                showGuides: false,
-                showSafeAreas: false,
-              }}
-            />
-          </Folder>
-        </Folder>
-
-
       </Folder>
 
       <Folder name="BarChartRace">
-        {/* Bar Chart Race: YouTube Shorts */}
-        <Composition
-          id="BarChartRace-YouTubeShort"
-          component={BarChartRaceShortPreview}
-          durationInFrames={getBarChartRaceTimeline({ frameCount: barChartRacePreviewData.frames.length }).totalDuration}
-          fps={VIDEO_CONFIG.fps}
-          width={VIDEO_CONFIG.width}
-          height={VIDEO_CONFIG.height}
-          schema={BarChartRaceShortSchema}
-          defaultProps={{
-            theme: "dark",
-            variant: "youtube",
-            topN: 15,
-            showSafeAreas: false,
-            frames: barChartRacePreviewData.frames,
-            title: barChartRacePreviewData.title,
-            unit: barChartRacePreviewData.unit,
-            eventLabels: barChartRacePreviewData.eventLabels,
-            hookText: barChartRacePreviewData.hookText,
-            enableSpoilerHook: barChartRacePreviewData.enableSpoilerHook,
-          } as any}
-        />
-
         {/* Bar Chart Race: Instagram Reel */}
         <Composition
           id="BarChartRace-InstagramReel"
@@ -488,26 +415,10 @@ export const RemotionRoot: React.FC = () => {
           }}
         />
 
-        {/* プレビュー: 横型レイアウト (YouTube サムネイル) */}
-        <Composition
-          id="LayoutPreview-YouTube"
-          component={LandscapePreview}
-          width={CANVAS.youtube.width}
-          height={CANVAS.youtube.height}
-          fps={1}
-          durationInFrames={1}
-          schema={LayoutPreviewSchema}
-          defaultProps={{
-            theme: 'dark' as const,
-            showGuides: true,
-          }}
-        />
       </Folder>
 
 
       {/* 47都道府県 × 1976-2024 年次前年度比 コロプレス時系列 */}
-
-      {/* 都道府県間 人口移動フロー (YouTube 16:9) */}
 
       {/* 駅別乗降客数バブルマップ (国土数値情報 S12) */}
 
@@ -571,7 +482,7 @@ export const RemotionRoot: React.FC = () => {
           durationInFrames={1}
           defaultProps={{ ratio: '11' as const }}
         />
-        {/* 型A 静止画 (16:9 OGP/YouTube。本土トリム・沖縄インセットなし) */}
+        {/* 型A 静止画 (16:9 OGP。本土トリム・沖縄インセットなし) */}
         <Composition
           id="BuzzMap-Still-169"
           component={BuzzMapStillPreview}
@@ -600,8 +511,8 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="SiteIntro"
           component={React.lazy(() => import('./features/site-intro/SiteIntro').then(m => ({ default: m.SiteIntro })))}
-          width={CANVAS.youtube16x9.width}
-          height={CANVAS.youtube16x9.height}
+          width={CANVAS.landscapeFullHd.width}
+          height={CANVAS.landscapeFullHd.height}
           fps={VIDEO_CONFIG.fps}
           durationInFrames={1170}
           schema={z.object({

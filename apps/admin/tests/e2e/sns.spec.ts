@@ -29,12 +29,12 @@ async function fixture(page: Page) {
   return posts;
 }
 
-test.describe('/sns 投稿ID台帳', () => {
+test.describe('/channel 投稿ID台帳', () => {
   test('画像と型・ページ送り・ID検索・台帳切替・再読込後の条件維持', async ({
     page,
   }) => {
     await fixture(page);
-    await page.goto('/sns');
+    await page.goto('/channel');
     await expect(page.getByTestId('sns-count')).toHaveText('30 件');
     await expect(
       page.getByRole('link', { name: '#1129', exact: true })
@@ -101,7 +101,7 @@ test.describe('/sns 投稿ID台帳', () => {
       };
       return r.fulfill({ json: { post: posts[29] } });
     });
-    await page.goto('/sns?status=draft');
+    await page.goto('/channel?status=draft');
     await page
       .getByRole('button', {
         name: '投稿 #1129 の画像と本文を開く',
@@ -142,7 +142,7 @@ test.describe('/sns 投稿ID台帳', () => {
     page,
   }) => {
     await fixture(page);
-    await page.goto('/sns?q=1109');
+    await page.goto('/channel?q=1109');
     await page
       .getByRole('button', {
         name: '投稿 #1109 の画像と本文を開く',
@@ -174,7 +174,7 @@ test('展開候補は予約前だけを表示し、出どころと準備状況�
     { id: 1201, platform: 'instagram', status: 'draft', domain: 'ranking', caption: '', planning: { origin: 'material-import', batch: '2026-10-11', title: '確認用の素材', preview_only: true, note: '表紙だけ' }, media_candidates: [{url:pixel, source:'local'}] },
     { id: 1202, platform: 'x', status: 'scheduled', scheduled_at: '2026-10-12', domain: 'area-atlas' },
   ], extras: [] } }));
-  await page.goto('/sns?scope=candidates');
+  await page.goto('/channel?scope=candidates');
   await expect(page.getByTestId('sns-count')).toHaveText('2 件');
   await expect(page.getByRole('link', {name:'#1202',exact:true})).toHaveCount(0);
   await page.getByRole('combobox', {name:'候補の出どころ'}).selectOption('new-format');

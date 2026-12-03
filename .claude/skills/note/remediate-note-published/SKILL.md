@@ -1,6 +1,6 @@
 ---
 name: remediate-note-published
-domain: product
+domain: channel
 description: 公開中の note 記事を採点結果の並びから少量ずつ直す。旧文言のカード・型でない本文画像を、dry-run → 反映 → 採点し直しの繰り返しで是正する。Use when user says "note記事の是正", "note公開記事を直す", "採点の続き", "note監査の修正".
 disable-model-invocation: true
 argument-hint: "[dataset-card-wording | ranking-image-type] [本数 (既定 10)]"

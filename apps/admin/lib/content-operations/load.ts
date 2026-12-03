@@ -196,6 +196,7 @@ function loadJapanTargets(root: string, metricKeys: string[]) {
   });
 }
 
+/** 投稿済みの履歴行のドメイン対応。YouTube は撤退したが、過去の投稿の行を読み分けるため残す */
 const SNS_HOST_CHANNEL: Record<string, 'x' | 'instagram' | 'youtube'> = {
   'x.com': 'x',
   'twitter.com': 'x',
@@ -335,7 +336,7 @@ function loadNoteGenerationBlockers(root: string) {
 function referenceMediaPlans(): ReferenceMediaPlanSource[] {
   const sourcePath = datasetPath('source-inventory.japan-zue-pilot');
   const pilotPlans = JAPAN_ZUE_PILOT_ITEMS.flatMap((item) =>
-    (['youtube', 'instagram', 'x'] as const)
+    (['instagram', 'x'] as const)
       .filter((channel) => item.placements.includes(channel))
       .map(
         (channel) =>
@@ -346,7 +347,7 @@ function referenceMediaPlans(): ReferenceMediaPlanSource[] {
             stage: item.status === 'existing-live' ? 'ready' : 'blocked',
             detail:
               item.status === 'existing-live'
-                ? `${item.question} — master採択後に派生制作可能`
+                ? `${item.question} — 展開先の投稿企画として制作可能`
                 : `${item.question} — landing page公開待ち`,
             sourcePath,
           }) satisfies ReferenceMediaPlanSource
@@ -370,22 +371,6 @@ function referenceMediaPlans(): ReferenceMediaPlanSource[] {
       detail: 'ブログ複製ではなくnote向けに再編集する共通原稿を保存済み',
       sourcePath,
     },
-    {
-      id: `${JAPAN_ZUE_MASTER_CONTENT.contentKey}:youtube`,
-      metricKeys: [...JAPAN_ZUE_MASTER_CONTENT.metricKeys],
-      channel: 'youtube',
-      stage: 'draft',
-      detail: `8分brief保存済み。${JAPAN_ZUE_MASTER_CONTENT.youtube.experimentCapacity.reason}`,
-      sourcePath,
-    },
-    ...JAPAN_ZUE_MASTER_CONTENT.derivatives.map((derivative, index) => ({
-      id: `${derivative.contentKey}:${derivative.platform}:${index + 1}`,
-      metricKeys: [...JAPAN_ZUE_MASTER_CONTENT.metricKeys],
-      channel: derivative.platform,
-      stage: 'draft' as const,
-      detail: `${derivative.postType} ${derivative.sourceTimecode} の派生lineageを保存済み`,
-      sourcePath,
-    })),
   ];
   return [...pilotPlans, ...masterPlans];
 }

@@ -20,7 +20,7 @@ INSERT INTO dashboard_components (
 
 ## アスペクト比
 
-デフォルト: **16:9**（Remotion/YouTube 互換）
+デフォルト: **16:9**（Remotion 互換）
 
 変更する場合は `componentProps` に `aspectRatio` を指定:
 

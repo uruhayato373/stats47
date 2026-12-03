@@ -174,7 +174,7 @@ export default async function QuestionDetailPage({ params }: { params: Promise<{
             {relatedPosts.map((p) => (
               <Row key={`${p.id}:${p.via}`}>
                 <Cell nowrap>
-                  <Link className={LINK} href={`/sns/${p.id}`} target="_blank">
+                  <Link className={LINK} href={`/channel/${p.id}`} target="_blank">
                     {p.id}
                   </Link>
                 </Cell>
@@ -273,7 +273,7 @@ export default async function QuestionDetailPage({ params }: { params: Promise<{
             {posts.map((p) => (
               <Row key={p.id}>
                 <Cell nowrap>
-                  <Link className={LINK} href={`/sns/${p.id}`} target="_blank">
+                  <Link className={LINK} href={`/channel/${p.id}`} target="_blank">
                     {p.id}
                   </Link>
                 </Cell>

@@ -72,6 +72,10 @@
       "ageDays": 14
     },
     {
+      "path": ".local/ai-content-daily",
+      "ageDays": 7
+    },
+    {
       "path": ".local/analysis/*",
       "ageDays": 30
     },
@@ -539,7 +543,7 @@
     {
       "pattern": "daily-task",
       "kind": "state",
-      "why": "日次タスク (launchd com.stats47.daily-task) の実行の記録 runs.jsonl。直近 400 行だけ残す (daily-task.mjs が切り詰める)。枠の重複実行の判定と管理画面 /ops/mac-schedule が読む"
+      "why": "日次タスク (daily-task.sh。Claude のタスク stats47-daily が毎朝起こす) の実行の記録 runs.jsonl。直近 400 行だけ残す (daily-task.mjs が切り詰める)。枠の重複実行の判定と管理画面 /ops/mac-schedule が読む"
     },
     {
       "pattern": "note-card-repair-journal.json",

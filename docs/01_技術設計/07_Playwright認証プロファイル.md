@@ -19,7 +19,7 @@ Playwright を使う運用スクリプトのログイン状態、アカウント
   - **資格情報の読み口 (2026-09-28)**: `packages/ops/src/measurement/credential-store.mjs` が唯一の入口。Mac はキーチェーン、Windows は資格情報マネージャー (`cmdkey /generic:stats47-measurement-<source> /user:<ID> /pass` で登録。Win32 `CredRead` を PowerShell 5.1 から読むので追加モジュール不要)、それ以外 (CI) は読まない。サービス名は両 OS で同じ。直接読む書き方は `credential-store-contract.test.mjs` が止める。Bitwarden 等の外部サービスは使わない (オーナー判断)。
   - **資格情報の正本 (2026-10-01 オーナー決定)**: ログインが必要な全サービスの一覧と自動ログインの可否は `.claude/config/auth-credentials.json` が正本 (ID/PW は書かない)。この PC の登録状況は管理画面 `/ops/auth`「ログインと資格情報」で見る (登録の有無と ID だけを読み、パスワードは読まない)。ログインは Mac だけが持ち、CI と GitHub Secrets には ID・パスワード・セッションを置かない (2026-10-20 オーナー判断。下の「Macでの認証付き計測」)。**楽天アフィリエイト (2026-10-01)**: 成果 API が無いので、`rakuten-report.mjs` がログイン済みセッションで管理画面と同じ JSON (`/api/report/monthly?overview=1`・`/api/report/reward`) を読み `rakuten-results.json` に当月・前月を書く。照合テストは `__tests__/auth-credential-ssot.test.mjs`。
   - **2FA は認証アプリ方式 (TOTP) だけ自動化する**: `stats47-measurement-<source>-totp` に秘密鍵 (base32) を登録した口座だけ、`/ap/mfa` の画面でコードを計算して 1 回入力する (RFC 6238 の試験値でテスト済み)。SMS / メールのコード、追加確認 (`/ap/cvf`)、CAPTCHA は従来どおり停止する。Amazon の MFA 画面のセレクタは実機未確認で、外れた場合も停止する。
-  - **朝の入り直し (2026-11-30 オーナー承認)**: 日次タスク (launchd `com.stats47.daily-task` の 09:00 の枠。`docs/01_技術設計/06_自動化インベントリ.md`「launchd」) が、保存済みセッションの事前確認で「切れている」と出た a8・kdp・note だけを `refresh-session.mjs <取得元>` で 1 回ずつ入り直す (`packages/ops/src/measurement/relogin-expired.mjs`)。上の例外と同じ約束で動く: キーチェーンの ID/PW で 1 回だけ、失敗・2FA・CAPTCHA は突破せず失敗印を残して停止する。失敗印 `.autologin-failed` がある取得元は起動せず、人が確認して印を消すまで再試行しない。有効・期限が近い・確認できない (A8 の認証 cookie は期限を持たず、cookie が残る間は常に「確認できない」) 取得元も起動しない。X・楽天・もしもは朝の対象に含めない。この段は公開・投稿・外部への書き込みをしない。
+  - **朝の入り直し (2026-11-30 オーナー承認)**: 日次タスク (Claude のスケジュール済みタスク `stats47-daily` が毎朝起こす `daily-task.sh` の朝の枠。`docs/01_技術設計/06_自動化インベントリ.md`「launchd」) が、保存済みセッションの事前確認で「切れている」と出た a8・kdp・note だけを `refresh-session.mjs <取得元>` で 1 回ずつ入り直す (`packages/ops/src/measurement/relogin-expired.mjs`)。上の例外と同じ約束で動く: キーチェーンの ID/PW で 1 回だけ、失敗・2FA・CAPTCHA は突破せず失敗印を残して停止する。失敗印 `.autologin-failed` がある取得元は起動せず、人が確認して印を消すまで再試行しない。有効・期限が近い・確認できない (A8 の認証 cookie は期限を持たず、cookie が残る間は常に「確認できない」) 取得元も起動しない。X・楽天・もしもは朝の対象に含めない。この段は公開・投稿・外部への書き込みをしない。
   - **同時に 2 台でログインしない**: 下の state 共用の理由と同じく、自動ログインは 1 台 (現状は Mac で、週次レビューの最初にオーナーが手で回す `npm run weekly:collect` の `refresh-session.mjs` と、上の朝の入り直し。週次の取得の launchd の自動起動は 2026-11-08 にやめた) だけにする。Windows で `refresh-session.mjs` を使うのは、Mac で回せない週に手動で 1 回だけ回すときに限る。
 - A8 / もしもの state (`playwright-{a8,moshimo}-state.json`) は stats47 と doboku-note で共用する (2026-09-26)。実体は `~/.local/share/asp-sessions/{a8,moshimo}-state.json` (mode 600) で、両リポジトリの `.local/` にはそこへの symlink を置く。ログインするのは stats47 の Mac の `refresh-session.mjs` (`npm run weekly:collect` の 1 段目) だけで、doboku-note は読むだけにする (同じ口座へ別々にログインすると互いのセッションを切る恐れがある)。新しいマシンでは symlink を張り直す。state を rename で置き換える書き方は symlink を壊すので使わない。
 - 2FA、CAPTCHA、税務・銀行情報、規約同意は人の操作として残す。
@@ -53,7 +53,7 @@ product code、対応format、scope、必要roleまで確認する。
 **Playwright 自体は CI で動く。** `pr-quality-check.yml` と `post-deploy-smoke.yml` が `ubuntu-latest`（GitHub ホストランナー）で実行している。ただし**ログインが要る取得は CI で行わない** (2026-10-20 オーナー判断)。認証付き計測の CI 実行 (`authenticated-measurement.yml`)・補完起動・CI 再ログインと、セッション・ID/PW を持たせていた Secrets は撤去した。セッションを CI へ移送すると KDP などが毎回入り直しを求めて失敗し、そのたびにオーナーの手が止まっていたためである。
 
 - **セルフホストランナーは本 repo では使えない。** stats47 は PUBLIC で、GitHub 公式が「セルフホストランナーは private repository のみ推奨。public repository の fork が危険なコードをランナー上で実行しうる」と警告している。
-- CI に残るのは、Mac が保管庫へ書いた証跡を読む復元 (`restore.mjs`。`affiliate-ga4-weekly.yml` と `fetch-metrics-weekly.yml`) だけで、そのための Secret は `MEASUREMENT_VAULT_KEY` と R2 の資格情報である。CI は保管庫へ書かない (`vault.mjs` が Mac の定期実行以外の書き込みを止める)。
+- CI に残るのは、Mac が保管庫へ書いた証跡を読む復元 (`restore.mjs`。`fetch-metrics-weekly.yml`。もう 1 つの `affiliate-ga4-weekly.yml` は 2026-12-03 に削除した) だけで、そのための Secret は `MEASUREMENT_VAULT_KEY` と R2 の資格情報である。CI は保管庫へ書かない (`vault.mjs` が Mac の定期実行以外の書き込みを止める)。
 
 ### Macでの認証付き計測
 
@@ -216,7 +216,7 @@ profile path の実装を統一する変更は、全サービスを一括置換�
 - セッションが使えても、公開・送信・申請・出品などの外へ出る操作は、従来どおりオーナーの承認が要る (`todo-standards.md` §7)。
   カードには `[待ち:承認]` を付け、`[待ち:ログイン]` は上の表の下 2 行に当たるときだけ付ける。
 - 計測値を読むための管理画面は、従来どおり土曜の記録から読む (`recorded-measurement-first.md`。hook が止める)。
-- 期限の事前確認は launchd の日次タスク (`scripts/scheduled/com.stats47.daily-task.plist` の 09:00 の枠が `session-preflight.sh` を呼ぶ) が行い、
+- 期限の事前確認は日次タスク (Claude のタスク `stats47-daily` が起こす `daily-task.sh` の朝の枠が `session-preflight.sh` を呼ぶ) が行い、
   期限が近い・切れている・失敗印ありを、その回の 1 通の通知に入れる。同じ枠の前の段が、切れている a8・kdp・note を 1 回だけ入り直す (本文書「原則」)。
   状態は管理画面 `/ops/auth` の「保存済みセッション」に出る。cookie の期限は上限で、提供元が先に切ることはある。
 

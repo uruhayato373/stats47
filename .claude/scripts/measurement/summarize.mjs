@@ -5,7 +5,13 @@ import { SOURCES } from '../../../packages/ops/src/measurement/sources.mjs';
 import { mergeSalesCoverage, mergeSalesObservations } from '../../../packages/product-factory/src/sales/ledger-core.mjs';
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import { assertDatasetShape } from "../../../packages/ops/src/datasets/dataset-shape.mjs";
-import { dailyFileName, mergeDaily, partitionByMonth } from "../../../packages/ops/src/metrics/revenue-rollup.mjs";
+import { writeDailyBatch } from "../../../packages/ops/src/metrics/write-revenue-daily.mjs";
+
+// note の売上は棚卸し (閲覧数) と独立した取得範囲。棚卸しが欠けても、売上の読み取りが検証済み・private 保管済みなら使う
+const noteRevenueVerified = (s) => s.source === 'note' && s.quality?.revenueStatus === 'pass'
+  && s.quality.revenueEvidenceAvailable === true && s.collectionAttempted === true
+  && /^[a-f0-9]{64}$/.test(s.evidence?.sha256 ?? '') && s.evidence.bytes > 0
+  && (s.status === 'pass' || (s.status === 'failed' && s.code === 'report_incomplete'));
 
 const input = process.argv[2] || '.local/authenticated-ci-public';
 const output = `${datasetDir("revenue.authenticated")}/latest.json`;
@@ -85,18 +91,11 @@ for (const s of sources) {
   if (!s.quality || !('daily' in s.quality)) continue;
   const { daily: _daily, ...rest } = s.quality;
   s.quality = { ...rest, dailyRows: batch?.rows?.length ?? null };
-  if (!batch || s.status !== 'pass') continue;
+  // note は閲覧数の棚卸しが欠けても (report_incomplete)、売上の読み取りが検証済みなら書く (revenue-history と同じ条件)
+  if (!batch || !(s.status === 'pass' || noteRevenueVerified(s))) continue;
   try {
-    const parts = partitionByMonth({ channel: batch.channel, start: batch.start, end: batch.end, rows: batch.rows,
-      observedAt: s.observedAt, ...(/^[a-f0-9]{64}$/.test(s.evidence?.sha256 ?? '') ? { evidenceSha256: s.evidence.sha256 } : {}) });
-    const docs = parts.map(part => {
-      const path = `${datasetDir("revenue.daily")}/${dailyFileName(part.channel, part.month)}.json`;
-      const doc = mergeDaily(existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : null, part);
-      assertDatasetShape("revenue.daily", doc);
-      return { path, doc };
-    });
-    // 全部の月が形に合ってから書く (途中の月だけ書かない)
-    for (const { path, doc } of docs) { mkdirSync(dirname(path), { recursive: true }); writeFileSync(path, JSON.stringify(doc, null, 2) + '\n'); }
+    writeDailyBatch({ channel: batch.channel, start: batch.start, end: batch.end, rows: batch.rows,
+      observedAt: s.observedAt, ...(/^[a-f0-9]{64}$/.test(s.evidence?.sha256 ?? '') ? { evidenceSha256: s.evidence.sha256 } : {}) }, { root: process.cwd() });
     revenueDaily.push({ channel: batch.channel, status: 'pass', start: batch.start, end: batch.end, rows: batch.rows.length });
   } catch (error) {
     revenueDaily.push({ channel: batch.channel, status: 'failed', code: String(error.message).slice(0, 200) });
@@ -112,11 +111,7 @@ writeFileSync(output, JSON.stringify(state, null, 2) + '\n');
 const historyPath = `${datasetDir("revenue.authenticated")}/revenue-history.json`;
 const history = existsSync(historyPath) ? JSON.parse(readFileSync(historyPath, 'utf8')) : { schemaVersion: 1, entries: [] };
 for (const s of sources) {
-  const noteRevenueVerified = s.source === 'note' && s.quality?.revenueStatus === 'pass'
-    && s.quality.revenueEvidenceAvailable === true && s.collectionAttempted === true
-    && /^[a-f0-9]{64}$/.test(s.evidence?.sha256 ?? '') && s.evidence.bytes > 0
-    && (s.status === 'pass' || (s.status === 'failed' && s.code === 'report_incomplete'));
-  const revenue = (s.source === 'note' ? noteRevenueVerified : s.status === 'pass') ? s.quality?.revenue : null;
+  const revenue = (s.source === 'note' ? noteRevenueVerified(s) : s.status === 'pass') ? s.quality?.revenue : null;
   if (!revenue || !/^\d{4}-\d{2}-\d{2}$/.test(revenue.date ?? '')) continue;
   history.entries = history.entries.filter(e => !(e.channel === s.source && e.date === revenue.date));
   history.entries.push({ channel: s.source, ...revenue, observedAt: s.observedAt });

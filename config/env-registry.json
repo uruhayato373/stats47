@@ -38,6 +38,20 @@
       ]
     },
     {
+      "name": "OLLAMA_HOST",
+      "visibility": "server",
+      "contexts": [
+        "process"
+      ]
+    },
+    {
+      "name": "TMPDIR",
+      "visibility": "server",
+      "contexts": [
+        "process"
+      ]
+    },
+    {
       "name": "XDG_CONFIG_HOME",
       "visibility": "server",
       "contexts": [

@@ -112,12 +112,12 @@ function rolesFor(
   geoScopes: readonly EvidenceGeoScope[],
 ): EvidenceContentRole[] {
   if (resolution === "reuse-existing-metric" || resolution === "new-metric") {
-    const roles: EvidenceContentRole[] = ["survey", "theme", "blog", "youtube", "instagram", "x"];
+    const roles: EvidenceContentRole[] = ["survey", "theme", "blog", "instagram", "x"];
     if (geoScopes.includes("prefecture-set")) roles.unshift("ranking", "area");
     return roles;
   }
-  if (resolution === "combined-analysis") return ["theme", "blog", "youtube", "instagram", "x"];
-  if (resolution === "context-only") return ["blog", "note", "youtube"];
+  if (resolution === "combined-analysis") return ["theme", "blog", "instagram", "x"];
+  if (resolution === "context-only") return ["blog", "note"];
   return [];
 }
 

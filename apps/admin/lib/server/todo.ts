@@ -3,6 +3,8 @@ import "server-only";
 import fs from "node:fs";
 import path from "node:path";
 
+import { parseWeeklyTasks, TASK_SECTION, type WeeklyTask } from "../weekly-tasks";
+
 import { projectRoot } from "./project-root";
 
 /**
@@ -74,12 +76,12 @@ interface LayerMeta {
 
 /** 表示メタだけを持つ。「どのファイルが層か」は backlog-lib の TODO_LAYER_FILES と ANNUAL_FILE が真実源。 */
 const LAYER_META: Record<string, LayerMeta> = {
-  "backlog.md": { id: "backlog", label: "実行バックログ", mode: "backlog" },
+  "backlog.md": { id: "backlog", label: "やること（未着手）", mode: "backlog" },
   "weekly.md": { id: "weekly", label: "今週", mode: "sections", level: 2 },
   "monthly.md": { id: "monthly", label: "今月", mode: "sections", level: 3 },
   "improvements.md": {
     id: "improvements",
-    label: "効果測定・改善",
+    label: "効果の判定待ち",
     mode: "improvements",
   },
   "annual.md": { id: "annual", label: "年間計画", mode: "annual" },
@@ -137,6 +139,8 @@ export interface TodoBoard {
   /** backlog / annual / weekly / monthly のカード (improvements は表なので rows 側) */
   items: TodoCard[];
   improvements: ImprovementRow[];
+  /** 今週の計画の「今週のタスク」節のチェック項目 (weekly.md の見出しはカードではないので別に読む) */
+  weeklyTasks: WeeklyTask[];
   /** ファセットの語彙 (宣言順で固定 — 件数順にすると押すたびに並びが動く) */
   kinds: string[];
   executors: string[];
@@ -212,6 +216,16 @@ function parseSections(
   return out;
 }
 
+/** weekly.md の「## 今週のタスク」節を切り出して読む。節が無ければ空 (画面は見出しの一覧だけを出す) */
+function weeklyTasksOf(md: string): WeeklyTask[] {
+  const lines = md.split(/\r?\n/);
+  const start = lines.findIndex((ln) => ln.trim() === `## ${TASK_SECTION}`);
+  if (start < 0) return [];
+  const end = lines.findIndex((ln, i) => i > start && /^#{1,2}\s/.test(ln));
+  // 本文の 1 行目は見出しの次の行 (0 始まりの start + 1) で、ファイル上の行番号は start + 2
+  return parseWeeklyTasks(lines.slice(start + 1, end < 0 ? undefined : end).join("\n"), start + 2);
+}
+
 /** improvements.md: `## Tier N` 見出し + 6 列 pipe テーブル */
 function parseImprovements(md: string): ImprovementRow[] {
   const rows: ImprovementRow[] = [];
@@ -238,6 +252,7 @@ export function todoBoard(): TodoBoard {
     const layers: TodoLayerSummary[] = [];
     const items: TodoCard[] = [];
     let improvements: ImprovementRow[] = [];
+    let weeklyTasks: WeeklyTask[] = [];
 
     // 年間計画は層の一覧 (TODO_LAYER_FILES = docs-governance の層) とは別の定数で持つので、画面の層として後ろに足す
     for (const file of [...l.TODO_LAYER_FILES, l.ANNUAL_FILE]) {
@@ -280,6 +295,7 @@ export function todoBoard(): TodoBoard {
         const cards = parseSections(md, meta, rel, abs, l.TIER);
         items.push(...cards);
         count = cards.length;
+        if (meta.id === "weekly") weeklyTasks = weeklyTasksOf(md);
       } else {
         improvements = parseImprovements(md);
         count = improvements.length;
@@ -295,12 +311,13 @@ export function todoBoard(): TodoBoard {
       });
     }
 
-    return { layers, items, improvements, kinds: l.KINDS, executors: l.EXECUTORS, waits: l.WAITS };
+    return { layers, items, improvements, weeklyTasks, kinds: l.KINDS, executors: l.EXECUTORS, waits: l.WAITS };
   } catch (e) {
     return {
       layers: [],
       items: [],
       improvements: [],
+      weeklyTasks: [],
       kinds: [],
       executors: [],
       waits: [],

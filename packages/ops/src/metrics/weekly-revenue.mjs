@@ -1,7 +1,7 @@
 /**
  * 週次収益 (NSM) の内訳を構造化して返す (純関数)。
  *
- * 収益化戦略 §1 の定義は「週次収益 = AdSense 確定額 + アフィリエイト発生額 + 商品の実売額」。
+ * 事業戦略 §1 の定義は「週次収益 = AdSense 確定額 + アフィリエイト発生額 + 商品の実売額」。
  * 週次 Issue の NSM 節 (generate-weekly-metrics-issue.mjs) は同じ入力を文章の行にするが、KPI ツリーの
  * `weekly-revenue` は値を持たず「内訳あり」とだけ出していた (2026-11-14 ADMIN-HOME-KPI-01)。
  * KPI ツリーと管理画面のホームはこの関数の結果を使う。
@@ -50,7 +50,7 @@ function adsenseChannel(history, week) {
  * @returns {{ week: string, status: "ok"|"partial"|"unmeasurable", totalYen: number|null, measuredYen: number, channels: RevenueChannel[], unmeasurable: string[] }}
  */
 export function summarizeWeeklyRevenue({ week, weekStart, weekEnd, asOf, adsenseHistory, revenueHistory, authLatest, a8Results, rakutenResults, daily = [] }) {
-  const product = weeklyProductRevenue({ revenueHistory, weekStart, weekEnd });
+  const product = weeklyProductRevenue({ revenueHistory, weekStart, weekEnd, daily });
   const note = product.channels.note;
   const kdp = product.channels.kdp;
   const a8 = a8Result({ authLatest, a8Results, asOf });
@@ -98,7 +98,8 @@ export function summarizeWeeklyRevenue({ week, weekStart, weekEnd, asOf, adsense
 export function weeklyRevenueNode(summary) {
   const missing = summary.channels.filter((c) => c.status !== "ok").map((c) => `${c.label} 判定不能 (${c.detail})`);
   const included = summary.channels.filter((c) => c.inTotal).map((c) => c.label).join("・");
-  const note = missing.length ? missing.join(" / ") : `${included} の週の合計。月累計と見積りのチャネルは別に並べる`;
+  const outside = summary.channels.filter((c) => !c.inTotal).map((c) => c.label).join("・");
+  const note = missing.length ? missing.join(" / ") : `${included} の週の合計${outside ? `。${outside} は合計に入れず別に並べる` : ""}`;
   if (summary.status === "ok") return { status: "ok", value: `${summary.totalYen}`, previous: null, note };
   if (summary.status === "partial") {
     return { status: "partial", value: null, previous: null, note: `判定できた分 ${yen(summary.measuredYen)}。${note}` };

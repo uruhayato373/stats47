@@ -376,7 +376,7 @@ export const PR_GATES = [
   },
   {
     name: "Business Plan",
-    why: `カタログの source・KPI を変えると生成物 ${datasetDir("business-plan.state")}/kpi-tree.json が古くなる (2026-10-06 に 2 回 CI で落ちた)`,
+    why: `KPI の定義 (metrics.json) を変えると生成物 ${datasetDir("business-plan.state")}/kpi-tree.json が古くなる (2026-10-06 に 2 回 CI で落ちた)`,
     run: () => tryRun("npm", ["run", "business-plan:check"]),
     hint: "npm run business-plan:build-state (生成物のうち kpi-tree.json だけを commit する)",
   },

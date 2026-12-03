@@ -1,7 +1,7 @@
 
 import { to2DigitPrefCode } from '@stats47/area';
 import { cn } from '@stats47/components';
-import { BUSINESS_PLAN_GEO_CONTENT_LIFECYCLE } from '@stats47/data-configs/business-plan';
+import { GEO_CONTENT_LIFECYCLE } from '@stats47/data-configs/geo';
 
 import Link from '@/components/atoms/SiteLink';
 import { PanelGrid } from '@/components/layout/PageShell';
@@ -21,7 +21,7 @@ interface Props {
 
 export async function AreaGeoInsightsSection({ areaCode, areaName }: Props) {
   const prefCode2 = to2DigitPrefCode(areaCode);
-  const candidates = BUSINESS_PLAN_GEO_CONTENT_LIFECYCLE.filter((item) =>
+  const candidates = GEO_CONTENT_LIFECYCLE.filter((item) =>
     isGeoCrossAnalysisSlug(item.analysisSlug)
   );
   const resolved = await Promise.all(

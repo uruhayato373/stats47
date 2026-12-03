@@ -22,7 +22,7 @@ primary_agent: strategy-advisor
 が、取得 → このレビュー → `/weekly-plan` までを人の確認を待たずに進める (2026-11-14 オーナー決定)。無人のときは次のように読み替える。
 
 - オーナーに入り直してもらう箇所は行わない。2 段階認証・CAPTCHA で止まった取得元は「判定不能」と理由を書き、報告の「オーナーの入力が要るもの」に載せる。
-- 人の承認が要る選択 (KDP の公開・search-growth 候補の承認・構えの変更・実測が足りないマスの評価) は「見送り・承認待ち」を既定にし、選んだ理由を本文に残す。
+- 人の承認が要る選択 (search-growth 候補の承認・構えの変更・実測が足りないマスの評価) は「見送り・承認待ち」を既定にし、選んだ理由を本文に残す。
 - Phase 4 の次週計画まで実行する (タスクの依頼範囲に含まれる)。
 - 分業は、決定的な収集 = sonnet の agent 1 回、施策の記録 = `improvement-triage`、本文と計画 = `strategy-advisor` 1 回。収集・再確認のための agent を足さない (`.claude/rules/model-prompting.md`)。
 - **CI の週次計測を待ってから集める。** 02:00 の `fetch-metrics-weekly` は遅れて 07 時台に走ることがある (2026-11-21 は 07:35〜08:42)。
@@ -58,14 +58,14 @@ npm run weekly:collect   # = scripts/scheduled/weekly-saturday.sh。ログは ~/
 node .claude/scripts/metrics/snapshot-weekly-metrics.mjs [YYYY-Www]
 ```
 
-同じ週次証拠として事業計画stateを検証・記録する。
+同じ週次証拠として KPI ツリーを検証・再生成する (履歴は git の履歴を読む)。
 
 ```bash
 npm run business-plan:check
-npm run business-plan:build-state -- --snapshot
+npm run business-plan:build-state
 ```
 
-`data/business-plan/latest.json` の `sourceFreshness`、`eventCounts`、`nextActions` を読み、
+計測の鮮度は `data/measurement-cycle/latest.json` の sources と `npm run measurement:status`、イベントの計装状態は `.claude/rules/analytics-event-standards.md` の台帳、次の行動と開始ゲートは `data/business/domain-stances.json` の構えとゲート・`data/business/experiments.json` の実行中の実験と判定日・`.claude/todo/monthly.md` を読み、
 未計測を0にせず、開始ゲート未達の施策を実行済みと扱わない。
 
 既存snapshotがあれば再生成しない。上書きが必要な根拠がある時だけ`--force`を使う。
@@ -144,11 +144,11 @@ FAIL項目はレビュー本文の`Blockers`へ転記する。レビュー作成
 | NSM実験 | `.claude/skills/management/nsm-experiment/reference/` |
 | 週次収益 (NSM) | `node .claude/scripts/metrics/generate-weekly-metrics-issue.mjs --week <YYYY-Www>` の「週次収益 (NSM)」節。欠測は 0 円ではなく「判定不能」。AdSense は 2026-10-11 に手動枠で再開し、再開後に取得できなかった週は判定不能 (停止中の 2026-W35〜W41 だけ ¥0) |
 | AdSense の配置 | `data/adsense/LATEST.md`・`history-units.csv`・`impact-LATEST.md` と KPI `ad-yield`。運用は `/adsense-improvement`。再開後 4 週 (W42〜W45) はベースライン期間で配置を変えない。取得が 0 行 (`manifest.json` の `status: error`) なら Blockers へ (`ADSENSE-PLACEMENT-01` 手順⑤) |
-| 広告の配置 (撮影) | `weekly:collect` の段 ad-layout が書く `.local/ad-layout/<日付>/manifest.json` (管理画面 `/affiliate/layout`)。管理画面の警告の件数と、manifest の `adTraffic.leaked` (通った広告・計測の通信。0 件であること) と `passedThirdPartyHosts` に広告・計測の host が無いことを読む。通信が 1 件でも通った週は本番の撮影をやめ、開発サーバーで撮る案へ戻すかをオーナーに聞く (AD-LAYOUT-WEEKLY-CAPTURE-01)。段が落ちた週は Phase 0b のログで原因を読む |
+| 広告の配置 (撮影) | `weekly:collect` の段 ad-layout が書く `.local/ad-layout/<日付>/manifest.json` (管理画面 `/ads/layout`)。管理画面の警告の件数と、manifest の `adTraffic.leaked` (通った広告・計測の通信。0 件であること) と `passedThirdPartyHosts` に広告・計測の host が無いことを読む。通信が 1 件でも通った週は本番の撮影をやめ、開発サーバーで撮る案へ戻すかをオーナーに聞く (AD-LAYOUT-WEEKLY-CAPTURE-01)。段が落ちた週は Phase 0b のログで原因を読む |
 | 楽天アフィリエイト成果 | 認証付き収集の `rakuten` (毎週土曜。`rakuten-report.mjs` が管理画面の JSON から当月・前月の発生と確定を読み `data/affiliate/rakuten-results.json` へ) を週次 Issue の「週次収益 (NSM)」の楽天行で確認する。収集が失敗・10 日超なら判定不能として Blockers へ。**収集が止まっている週だけ**、オーナーに管理画面の成果レポートを見てもらい `npm run rakuten:record -- --month <YYYY-MM> --orders <件> --estimated-yen <円> [--confirmed-yen <円>]` で記録する。値を推測で入れない |
 | 認証付き計測 | `npm run measurement:status` + `data/authenticated/latest.json`。48時間超・取得失敗・status-only・成果未取得をBlockersへ分離する。生データはprivate R2、現在の収集状態を過去週の実測にしない |
 | 計測→記録→改善サイクル | `data/measurement-cycle/LATEST.md`（Phase 0b で作り直したもの。週次メトリクス Issue の「🔁」節と同じ。GA4 回遊・GSC 判定目印・PSI / Cloudflare / SNS の週次要約を含む）。state の週が当週と違う・Phase 0b の記録を終えていない週は Blockers、未登録 custom dimension の登録と再ログインはオーナー作業として申し送る。個別の再照会は `node .claude/scripts/metrics/ga4-query.mjs`。Cloudflare の行は Worker の CPU の 1 日平均と月換算額・route 上位 3 (CPU 割合と 1 URL あたりの描画回数) を読み、月換算が $10 を超えるか `workers-route-*` の違反がある週は performance-auditor に切り分けを頼む (CF-CPU-ISR-01)。GSC は毎週、送信済みビューの登録済み・未登録と前週差、理由別の件数と検証の状態、「ブロックされましたが登録」の件数、Googlebot の POST と HTML の件数を読む（表の行は runbook の「計測→記録→改善サイクル」。未取得は 0 と書かない） |
-| 商品 | `data/products/PRODUCT-LEDGER.md` (Phase 0b で作り直す)。期日の来た価格実験と商品群は、`data/products/price-history.json` の判定基準で続ける・変える・止めるを決め、決定を `data/products/product-strategy.json` の `decisions` に書く |
+| 商品 | `data/products/PRODUCT-LEDGER.md` (Phase 0b で作り直す)。期日の来た価格実験と商品群は、`data/products/price-history.json` の判定基準で続ける・変える・止めるを決め、決めたら `data/products/product-strategy.json` の該当する商品群の `stance`・`priceRule`・`nextReviewOn` と `basis` (`decidedOn` = 決めた日、`sections` = 理由を書いた戦略の文書の節) を上書きし、理由そのものは戦略の文書へ書く (履歴の一覧は作らない) |
 | GA4の設定 | `data/measurement-cycle/LATEST.md` の「GA4 の設定の変化」(週次の記録は `data/google-admin/audits/<週>.json`)。追加・削除・問題があれば意図した変更か確かめ、意図しないものはバックログへ起票して改善につなげる |
 | SEOの提案 | `data/seo/latest-review.json` と `data/seo/proposals/`。サイトを変えない提案は PR を作らず develop へ記録されるので、ここで読み、担当へ渡すものを起票する |
 | データ品質キュー | `data/data-quality/checks/{LATEST.md,queue.json}`（Phase 0b の `npm run weekly:audits` (ranking-integrity) が毎週生成。`npx tsx packages/ranking/src/scripts/build-data-quality-queue.ts` で再生成）。処置 1 誤り〜4 noindex 候補の件数を前週と比べ、「新規検出 ≤ 処置件数」かを書く (DATA-QUALITY-LOOP-01)。2〜4 は配信年からの推定候補で、公式の最新公表は未照会 |
@@ -159,7 +159,7 @@ FAIL項目はレビュー本文の`Blockers`へ転記する。レビュー作成
 | noteカード表示 | `npm run note:cards:audit -- --browser-verify --previous data/note/card-visibility-latest.json --output data/note/card-visibility-latest.json` の `summary`。公開HTMLで空の候補はブラウザ描画で確定し、カード前の余分な空段落も検出。ブラウザ検証失敗があれば `--retry-unknown-from <直前report> --output <同report>` で失敗記事だけ再確認。取得・検証失敗は0件扱いしない。スクショは異常時だけ `--screenshots /tmp/note-card-screenshots --max-screenshots 3` で一時取得 |
 | note公開記事の採点 | `npm run note:published:audit` の `summary` (`data/note/published-audit-latest.json`)。公開ページの実物から、型でない本文画像・画像の重複・元データカードの行き先・古い年を記事ごとに採点する。ログイン不要・noteへは書かない。点数の低い記事から是正する |
 | ページUI週次確認 | `data/page-quality/metrics/ui-review-latest.json` (`quality-suite-weekly` の page-quality job が毎週土曜に更新)。`auditGeneratedAt` が当週か、`reviewStatus`、`readCoverage` の読んだ切り出し / 読むべき枚数、agent 指摘件数 (`findings`)、新規の機械検出件数 (`newViolationCount`) を書く。監査が当週に無い・`reviewStatus` が `not-run`/`blocked`・読み残し (`readCoverage.unreadScreens`) がある週は Blockers へ。読み残したページは確認済みに数えない。正典 `.claude/rules/page-quality-standards.md` |
-| 事業計画 | `data/business-plan/latest.json` + `packages/data-configs/src/business-plan/` |
+| 事業計画 | `data/business/domain-stances.json` + `data/business/experiments.json` + `data/business-plan/kpi-tree.json` |
 | モデル使用量 | `npm run model-usage:collect && npm run model-usage:report` → `.claude/state/metrics/model-usage/latest.json` の `proposals` / `canary`。提案は採否だけ決め、frontmatter・workflow は canary 合格を見てから変える (`.claude/rules/model-prompting.md`「継続最適化サイクル」)。canary 未実施で費用の大きい提案は今週の Should に 1 件まで |
 | Kindle | `data/products/kdp/listings.json` + `data/products/sales-ledger.json` + `data/products/kdp-weekly-publication.json` |
 
@@ -174,23 +174,7 @@ GSC/GA4は次の用途を混在させない。
 
 詳細なcommand、field、backlog/alert対応は`reference/runbook.md`のPhase 0〜2だけを参照する。
 
-Kindleは、販売中のS1と、型ごとに作り直して出す本（2026-11-14〜。各冊の公開日から8週で計測）を、週次レビューで次の順に判定する。
-
-```bash
-# draft / in_review がある週はKDP本棚をread-backしてから判定する（書き込みは状態同期だけ、公開しない）
-node .claude/scripts/kdp/kdp-batch.mjs --phase status --ids K-S1-01,K-S1-02,K-S1-03,K-S1-04,K-S1-05,K-S1-06,K-S1-07,K-S1-08,K-S1-09,K-S1-10,K-S1-11,K-S1-12
-
-# listings + sales-ledger から週次ゲートを決定的に再生成
-npm run kdp:weekly -- --week [YYYY-Www] --write
-
-# 既刊の中身の機械の検査 (Mac だけ。EPUB は .local にしか無い。KINDLE-QUALITY-LOOP-01)
-npm run kindle:quality -- --write
-```
-
-本棚同期がログイン・2FA・UI変更で失敗した場合は、古い状態をfreshとみなさず`Blockers`へ記録する。
-`data/products/kdp-weekly-publication.json`の`status`をレビューに転載し、未計測を0需要へ変換しない。
-`ready-for-owner-approval`でもレビュー単独では公開しない。公開はPhase 4で週次計画まで依頼され、かつ対象IDを
-オーナーがその場で明示承認した場合だけ`/weekly-plan`の公開工程へ渡す。
+Kindle は既刊の売上 (`data/products/sales-ledger.json`) を収益として読むだけにする。**KDP は 2026-12-03 のオーナー決定で外した** (事業戦略 §4.4)。本棚の同期・週次ゲートの再生成・既刊の品質の検査はしない。
 
 ## Phase 2: 差分分析
 
@@ -203,11 +187,10 @@ npm run kindle:quality -- --write
 7. CTR候補はpage×query、現行title/content、past effectを確認する。大量title書換えを提案しない。
 8. 候補は人間承認前に改善バックログへ追加しない。search-growth候補のWIP（approved / in-progress）は5以下を守る（`triage.mjs` の `WIP_LIMIT`。improvements.md全体の上限10件とは別）。
 9. gsc/coverage/inspectionがfreshで候補がある週は、最大3件を審査し、最低1件を`search-growth:approve`または`search-growth:dismiss`で記録する。採用を強制せず、採用しない場合もdismiss理由を残す。
-10. KPIツリーを判定する（`LATEST.md` の「KPI ツリー」節、正典は収益化戦略 §1.1）。今月の重点レーンのKPI（★）は、今週の値・4週前（窓が重ならない週）との比較・ぶら下がる施策を書き、動いた/動かなかったを1文で判定する。値が `not-connected` / `missing` / `stale` / `degraded` のKPIは0と読まず、理由を書いてBlockersに入れる。ガードレールが悪化した週は、重点に関係なく是正を次週Mustの候補にする。
+10. KPIツリーを判定する（`LATEST.md` の「KPI ツリー」節、正典は事業戦略 §1.1）。今月の重点レーンのKPI（★）は、今週の値・4週前（窓が重ならない週）との比較・ぶら下がる施策を書き、動いた/動かなかったを1文で判定する。値が `not-connected` / `missing` / `stale` / `degraded` のKPIは0と読まず、理由を書いてBlockersに入れる。ガードレールが悪化した週は、重点に関係なく是正を次週Mustの候補にする。
 11. 施策の配線を確認する。「重点レーンのKPIなのに施策が0件」「KPI未接続」「active上限超過」が出ていれば、申し送りに対処（施策の起票・降格・判定）とIDを書く。
 12. 🔴 の着手順を確認する。週次メトリクス Issue の「サイクルの健全性」節 (DG083 の行) で、🔴 の上位 3 枚 (オーナー作業を除く) がこの週の Must に入り、どこまで進んだかを 1 枚 1 行で書く。
     上位が 2 週続けて進まなければ、申し送りに「分割する・順番を入れ替える・🟡 へ下げる」のどれかを理由付きで書く (並び替え自体は月次計画か、オーナーの判断)。
-13. 事業イシューマップを更新する。管理画面 `/strategy/issue-map` の「判定日」で「過ぎた」が付いた行のマスを、実測で `data/business/issue-map.json` の `rating`・`ratingLabel`・`states`・`evidence` に反映する。評価を変えるときは `.claude/rules/evidence-based-judgment.md` に従い、想定・実測・取得元をレビューに書く。実測が足りない週は評価を変えず、`states` を判定不能にして理由をレビューに書く。判定日と進み具合は写さず参照先の台帳を直す。「台帳の確認が要る」が出ていれば参照の ID を直す。4 型 × 3 収益源の構成はオーナーの判断なしに変えない。変更の履歴は git に任せる。
 
 ## Phase 3: 記録
 
@@ -225,8 +208,8 @@ npm run kindle:quality -- --write
 - 課題、繰り返しパターン、学び
 - 来週への申し送り
 - 参照したsnapshot / backlog ID / file
-- 事業計画のready/in-progress、開始ゲート、計測欠損、Go/Pivot/Stop判断
-- KDP公開ゲート（S1 live数、型ごとの公開・審査中・検証済みの冊数、8週販売/KENP計測、判定に進める型、承認候補、停止理由）
+- 実行中の実験、開始ゲート、計測欠損、Go/Pivot/Stop判断
+- Kindle 既刊の売上 (販売台帳。未計測を 0 にしない)
 - note画像資産 (docs/31 の追跡ファイル数・公開 R2 の欠落。違反があれば契約番号と該当記事を示す。正典 `.claude/rules/note-image-assets.md`)
 - 教材の展開 (展開先ごとの未着手数と前週差。増えた展開先の担当)
 - noteカード表示（検査記事数・ブラウザで確定した空白カード数・余分な空段落数・未確認カード数・影響記事数・取得/ブラウザ検証失敗数・新規/継続/解消。検証失敗があれば解消数は判定不能として扱う。詳細は `data/note/card-visibility-latest.json`）
@@ -276,9 +259,7 @@ node .claude/scripts/management/check-alert-triage.mjs
 - search-growth候補は最大3件で、未承認候補を`.claude/todo/improvements.md`へ自動追加していない。
 - current-weekの未完了項目を申し送りへ反映している。
 - 判定日を過ぎたマスが、実測で更新されているか、判定不能の理由つきで残っている。
-- 事業計画stateが当週に生成され、未計測・手動・部分計測を区別している。
-- KDP週次stateが当週に生成され、未計測と計測済み0を区別し、候補が最大1冊である。
-- KDPの実公開を週次レビュー単独の副作用として実行していない。
+- KPI ツリーが metrics.json と一致し、未計測・手動・部分計測を区別している。
 - GSC証拠がfreshで候補がある場合、approve/dismissが最低1件記録されている。
 - 保存先が`data/reviews/weekly/YYYY-Www.md`である。
 - `check-review-cadence.mjs` が error 0 (必須見出し・申し送りの振り分けを含む)。

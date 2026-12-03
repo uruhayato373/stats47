@@ -35,18 +35,11 @@ describe("japan-zue research server", () => {
     if ("error" in result) return;
     expect(result.summary.counts.total).toBe(1416);
     expect(result.pilot).toHaveLength(10);
-    expect(result.masterContent.youtube.experimentId).toBe("EXP-006");
-    expect(result.masterContent.youtube.experimentCapacity).toMatchObject({
-      maxMasters: 3,
-      plannedMasters: 3,
-      availableSlots: 0,
-      assignment: "unassigned",
-    });
+    expect(result.masterContent).not.toHaveProperty("youtube");
+    expect(result.masterContent.lineage.primaryContentRole).toBe("blog");
     expect(result.masterContent.article.status).toBe("draft-ready-review-pending");
     expect(result.masterContent.article.sections.every((section) => section.body.length >= 100)).toBe(true);
-    expect(result.masterContent.derivatives.map((item) => item.platform)).toEqual([
-      "instagram", "instagram", "x", "x",
-    ]);
+    expect(result.masterContent).not.toHaveProperty("derivatives");
   });
 
   it("state欠損を500にせず読み取り失敗として返す", async () => {

@@ -673,7 +673,7 @@ Phase 0 で再確認し、既存機能と重複する場合は新規ファイル
 | `apps/web/src/features/ads/services/resolve-affiliate-ad.ts`      | blog economy fallback 廃止                                         |
 | `apps/web/src/features/ads/repositories/affiliate-ad-snapshot.ts` | targetRankingKeys hard allowlist                                   |
 | `docs/01_技術設計/07_Playwright認証プロファイル.md`                    | 変動するログイン状態を削除                                         |
-| `docs/01_技術設計/06_自動化インベントリ.md`                       | cron追加・変更時に更新                                             |
+| `.local/ci/workflows.json`                                          | cron追加・変更時に `npm run ci:workflows` で再生成                 |
 
 想定する新規 pure core。Phase 0 で既存 core に収まるなら統合し、ファイルを増やさない。
 

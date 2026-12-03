@@ -11,7 +11,6 @@ const strategy = {
     line('note', { channel: 'note', status: ['published'] }),
     line('kdp', { channel: 'kdp', status: ['live'] }),
   ],
-  decisions: [{ date: '2026-11-04', topic: '価格', decision: '下げる' }],
   agenda: [{ topic: '導線', question: 'どこから来るか', evidenceNeeded: 'クリック' }],
 };
 const articles = [

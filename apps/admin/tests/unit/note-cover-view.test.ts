@@ -16,7 +16,7 @@ describe('カバー一覧の共有URL', () => {
   });
   it('解除は別分類・状態の取りこぼしを残さない', () => {
     const url = coverViewUrl('category=household&q=愛知&publication=published&review=pass&sort=title&view=gallery&page=3', { category: undefined, q: undefined, review: undefined, publication: undefined });
-    expect(url).toBe('/content/note/covers?sort=title&view=gallery');
+    expect(url).toBe('/channel/note/covers?sort=title&view=gallery');
   });
   it('全角IDと前後の空白でも検索できる', () => {
     expect(coverSearchText(' Ａ－ＫＡＫＥＩ－ＡＩＣＨＩ ')).toBe('a-kakei-aichi');

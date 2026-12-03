@@ -30,8 +30,7 @@ export type ProductLedger = {
 };
 
 export type ProductStrategy = {
-  lines: { id: string; audience: string; harm: string; payReason: string; priceRule: string; demandEvidence: string }[];
-  decisions: { date: string; topic: string; decision: string; reason: string }[];
+  lines: { id: string; audience: string; harm: string; payReason: string; priceRule: string; demandEvidence: string; basis?: { decidedOn: string; sections: string[] } }[];
   agenda: { topic: string; question: string; evidenceNeeded: string }[];
 };
 

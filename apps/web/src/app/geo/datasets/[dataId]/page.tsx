@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 
-import { findGeoSourcePage } from '@stats47/data-configs/business-plan';
+import { findGeoSourcePage } from '@stats47/data-configs/geo';
 import { findInfraNetworksForDataset } from '@stats47/gis/infra-history';
 import { GIS_DATASETS_BY_ID, getKsjLicensePolicy } from '@stats47/gis/mlit-ksj/catalog';
 import { findKsjClassification } from '@stats47/gis/mlit-ksj/classifications';

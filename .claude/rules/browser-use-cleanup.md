@@ -56,6 +56,6 @@ pkill -KILL -f "browser_use.skill_cli.daemon .*--cdp-url ${NOTE_BU_CDP}" 2>/dev/
 
 ## 対象スキル
 
-`post-instagram` / `post-x` / `post-tiktok` 等 browser-use 系全般。`publish-note` は上の「note は CDP 接続」に従う。`fetch-note-metrics` は browser-use を使わない (Playwright の専用プロファイル)。
+`post-instagram` / `post-x` 等 browser-use 系全般。`publish-note` は上の「note は CDP 接続」に従う。`fetch-note-metrics` は browser-use を使わない (Playwright の専用プロファイル)。
 
 AppleScript の URL 条件は対象サイトに合わせて調整（note 系: `editor.note.com` `note.com/sitesettings` `note.com/login`）。

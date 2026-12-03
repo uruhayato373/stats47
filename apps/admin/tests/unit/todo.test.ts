@@ -180,6 +180,20 @@ describe("todo server (v3-unified)", () => {
     expect(weekly.map((c) => c.title)).toEqual(["今週やること", "今週やらないこと"]);
     expect(weekly[0].body).toContain("タスク 1");
     expect(weekly[0].kind).toBeNull();
+    // 「今週のタスク」節が無い計画ではチェック項目を読まない (画面は見出しの一覧に戻る)
+    expect(b.weeklyTasks).toEqual([]);
+  });
+
+  // 意図: 画面がエディタで開く先 (weekly.md の行番号) と、次の ## 見出しで節が終わることを、実ファイルを通して確かめる
+  it("weekly の「今週のタスク」節のチェック項目を、ファイル上の行番号つきで読む", async () => {
+    const md = `---\ntitle: 今週の計画\n---\n\n## 今週のタスク\n\n### Must（1件）\n\n- [ ] **やる** [S] — \`A-01\`\n\n## オーナー作業\n\n- [ ] **節の外**\n`;
+    root = makeFixtureRoot({ todoFiles: { "weekly.md": md } });
+    const { todoBoard } = await loadTodo(root);
+    const b = todoBoard();
+
+    expect(b.weeklyTasks).toEqual([
+      expect.objectContaining({ group: "Must", title: "やる", cardIds: ["A-01"], size: "S", line: 9 }),
+    ]);
   });
 
   it("improvements は 6 列テーブルとして読む (カードにしない)", async () => {
@@ -195,7 +209,7 @@ describe("todo server (v3-unified)", () => {
       due: "2026-08-30",
     });
     expect(b.layers.find((l) => l.id === "improvements")?.count).toBe(2);
-    expect(b.layers.find((l) => l.id === "improvements")?.label).toBe("効果測定・改善");
+    expect(b.layers.find((l) => l.id === "improvements")?.label).toBe("効果の判定待ち");
     // improvements の行はカード items に混ざらない
     expect(b.items.filter((c) => c.layer === "improvements")).toEqual([]);
   });

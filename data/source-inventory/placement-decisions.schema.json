@@ -14,7 +14,7 @@
         "additionalProperties": false,
         "required": ["channel", "metricKey", "status", "reason", "decidedAt", "decidedBy"],
         "properties": {
-          "channel": { "enum": ["theme", "area", "japan", "blog", "note", "youtube", "instagram", "x"] },
+          "channel": { "enum": ["theme", "area", "japan", "blog", "note", "instagram", "x"] },
           "metricKey": { "type": "string", "minLength": 1 },
           "status": { "enum": ["planned", "rejected", "blocked"] },
           "target": { "type": "string", "minLength": 1 },

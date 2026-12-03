@@ -2,7 +2,7 @@
 /**
  * capture-figures.mjs — 既刊 Kindle の図を、6 インチ相当の幅で 1 枚ずつ撮る (KINDLE-QUALITY-LOOP-01 の 2 段目の入力)。
  *
- *   npm run admin                                  # 先に管理画面を起動しておく (本文画面 /content/kindle/<id> を撮る)
+ *   npm run admin                                  # 先に管理画面を起動しておく (本文画面 /channel/kindle/<id> を撮る)
  *   node .claude/scripts/kdp/capture-figures.mjs K-S1-07 K-S1-02 [--width 600] [--base http://127.0.0.1:4747]
  *
  * 出力: .local/kindle-quality/<id>/<章>-<n>.png と manifest.json (図ごとの sha256・章・alt・前後の段落の文)。
@@ -37,7 +37,7 @@ const browser = await chromium.launch();
 try {
   const page = await browser.newPage({ viewport: { width, height: 1000 }, deviceScaleFactor: 2 });
   for (const id of ids) {
-    const response = await page.goto(`${base}/content/kindle/${id}`, { waitUntil: 'networkidle' });
+    const response = await page.goto(`${base}/channel/kindle/${id}`, { waitUntil: 'networkidle' });
     if (!response?.ok()) throw new Error(`admin page ${id}: HTTP ${response?.status()} (npm run admin を起動しているか)`);
     const outDir = join(ROOT, '.local/kindle-quality', id);
     mkdirSync(outDir, { recursive: true });

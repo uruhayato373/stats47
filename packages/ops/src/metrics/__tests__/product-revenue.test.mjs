@@ -85,3 +85,35 @@ test("note の売上 API は今月と締め済み月だけを読み、再確認�
   assert.throws(() => parseNoteSales({ error: { code: "user_verification_needed" } }, "2026-09-30"), /verification_required/);
   assert.throws(() => parseNoteSales({ data: { start_date: "2026/09/01", total_sales: [] } }, "2026-09-30"), /report_schema_changed/);
 });
+
+// 意図: 週 1 回の取得では revenue-history が週に 1 点しか増えず、KDP は永久に 7/7 日にならない (2026-12-02 に判定不能が続いた)。
+// 日 × 商品の明細がその週を覆えば明細から出し、覆わない週だけ従来の履歴に戻る。
+test("明細が週の 7 日を覆うチャネルは明細から出し、覆わないチャネルは履歴に戻る", () => {
+  const at = "2026-10-01T00:00:00Z";
+  const daily = [
+    { schemaVersion: 1, channel: "kdp", month: "2026-09", coverage: [{ start: "2026-09-01", end: "2026-09-30", observedAt: at }],
+      rows: [
+        { date: "2026-09-22", channel: "kdp", productId: "K-S1-01", kind: "paid-orders", quantity: 2, finality: "provisional", marketplace: "Amazon.co.jp", observedAt: at },
+        { date: "2026-09-22", channel: "kdp", productId: "K-S1-01", kind: "royalty-estimate", amountYen: 400, finality: "provisional", marketplace: "Amazon.co.jp", observedAt: at },
+      ] },
+    // note は 9/21〜9/24 しか覆わない (7 日に足りない)
+    { schemaVersion: 1, channel: "note", month: "2026-09", coverage: [{ start: "2026-09-21", end: "2026-09-24", observedAt: at }], rows: [] },
+  ];
+  const week = weeklyProductRevenue({
+    revenueHistory: history(
+      { channel: "note", date: "2026-09-20", month: "2026-09", monthToDateYen: 500, closedMonths: {} },
+      { channel: "note", date: "2026-09-26", month: "2026-09", monthToDateYen: 800, closedMonths: {} },
+    ),
+    ...WEEK,
+    daily,
+  });
+  assert.equal(week.channels.kdp.status, "ok", "履歴に KDP の日は 1 つも無いが、明細で 7 日そろう");
+  assert.equal(week.channels.kdp.yen, 400);
+  assert.equal(week.channels.kdp.count, 2);
+  assert.equal(week.channels.kdp.estimate, true, "明細から出しても見積りは合計の外");
+  assert.equal(week.channels.note.yen, 300, "明細が足りない note は履歴の差分に戻る");
+  assert.equal(week.yen, 300);
+  assert.equal(week.count, null, "履歴から出した note の件数は分からないので、合計の件数は出さない");
+  // 明細が無ければ従来どおり判定不能 (欠測を 0 にしない)
+  assert.equal(weeklyProductRevenue({ revenueHistory: history(), ...WEEK }).channels.kdp.status, "unmeasurable");
+});

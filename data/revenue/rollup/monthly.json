@@ -1,0 +1,750 @@
+{
+  "schemaVersion": 1,
+  "grain": "month",
+  "rows": [
+    {
+      "period": "2025-12",
+      "channel": "note",
+      "start": "2025-12-01",
+      "end": "2025-12-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": 0,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-01",
+      "channel": "note",
+      "start": "2026-01-01",
+      "end": "2026-01-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": 0,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-01",
+      "channel": "rakuten",
+      "start": "2026-01-01",
+      "end": "2026-01-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-02",
+      "channel": "note",
+      "start": "2026-02-01",
+      "end": "2026-02-28",
+      "status": "ok",
+      "expectedDays": 28,
+      "coveredDays": 28,
+      "revenueYen": 0,
+      "orders": 0,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-02",
+      "channel": "rakuten",
+      "start": "2026-02-01",
+      "end": "2026-02-28",
+      "status": "ok",
+      "expectedDays": 28,
+      "coveredDays": 28,
+      "revenueYen": 0,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-03",
+      "channel": "note",
+      "start": "2026-03-01",
+      "end": "2026-03-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": 0,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-03",
+      "channel": "rakuten",
+      "start": "2026-03-01",
+      "end": "2026-03-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-04",
+      "channel": "note",
+      "start": "2026-04-01",
+      "end": "2026-04-30",
+      "status": "ok",
+      "expectedDays": 30,
+      "coveredDays": 30,
+      "revenueYen": 0,
+      "orders": 0,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-04",
+      "channel": "rakuten",
+      "start": "2026-04-01",
+      "end": "2026-04-30",
+      "status": "ok",
+      "expectedDays": 30,
+      "coveredDays": 30,
+      "revenueYen": 0,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-05",
+      "channel": "adsense",
+      "start": "2026-05-01",
+      "end": "2026-05-31",
+      "status": "partial",
+      "expectedDays": 31,
+      "coveredDays": 8,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": true,
+      "kinds": {
+        "earnings": {
+          "quantity": 0,
+          "amountYen": 111
+        },
+        "impressions": {
+          "quantity": 2248,
+          "amountYen": 0
+        },
+        "page-views": {
+          "quantity": 2641,
+          "amountYen": 0
+        },
+        "clicks": {
+          "quantity": 26,
+          "amountYen": 0
+        }
+      },
+      "products": {}
+    },
+    {
+      "period": "2026-05",
+      "channel": "note",
+      "start": "2026-05-01",
+      "end": "2026-05-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 300,
+      "orders": 1,
+      "provisional": false,
+      "kinds": {
+        "sales": {
+          "quantity": 1,
+          "amountYen": 300
+        }
+      },
+      "products": {
+        "n1e72ba0b4a43": {
+          "revenueYen": 300,
+          "orders": 1
+        }
+      }
+    },
+    {
+      "period": "2026-05",
+      "channel": "rakuten",
+      "start": "2026-05-01",
+      "end": "2026-05-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-06",
+      "channel": "adsense",
+      "start": "2026-06-01",
+      "end": "2026-06-30",
+      "status": "ok",
+      "expectedDays": 30,
+      "coveredDays": 30,
+      "revenueYen": 610,
+      "orders": null,
+      "provisional": true,
+      "kinds": {
+        "clicks": {
+          "quantity": 118,
+          "amountYen": 0
+        },
+        "earnings": {
+          "quantity": 0,
+          "amountYen": 610
+        },
+        "impressions": {
+          "quantity": 10013,
+          "amountYen": 0
+        },
+        "page-views": {
+          "quantity": 11764,
+          "amountYen": 0
+        }
+      },
+      "products": {}
+    },
+    {
+      "period": "2026-06",
+      "channel": "note",
+      "start": "2026-06-01",
+      "end": "2026-06-30",
+      "status": "ok",
+      "expectedDays": 30,
+      "coveredDays": 30,
+      "revenueYen": 300,
+      "orders": 1,
+      "provisional": false,
+      "kinds": {
+        "sales": {
+          "quantity": 1,
+          "amountYen": 300
+        }
+      },
+      "products": {
+        "n347f923606f1": {
+          "revenueYen": 300,
+          "orders": 1
+        }
+      }
+    },
+    {
+      "period": "2026-06",
+      "channel": "rakuten",
+      "start": "2026-06-01",
+      "end": "2026-06-30",
+      "status": "ok",
+      "expectedDays": 30,
+      "coveredDays": 30,
+      "revenueYen": 0,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-07",
+      "channel": "adsense",
+      "start": "2026-07-01",
+      "end": "2026-07-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 657,
+      "orders": null,
+      "provisional": true,
+      "kinds": {
+        "clicks": {
+          "quantity": 138,
+          "amountYen": 0
+        },
+        "earnings": {
+          "quantity": 0,
+          "amountYen": 657
+        },
+        "impressions": {
+          "quantity": 18774,
+          "amountYen": 0
+        },
+        "page-views": {
+          "quantity": 16706,
+          "amountYen": 0
+        }
+      },
+      "products": {}
+    },
+    {
+      "period": "2026-07",
+      "channel": "note",
+      "start": "2026-07-01",
+      "end": "2026-07-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 300,
+      "orders": 1,
+      "provisional": false,
+      "kinds": {
+        "sales": {
+          "quantity": 1,
+          "amountYen": 300
+        }
+      },
+      "products": {
+        "nc5a1358141a5": {
+          "revenueYen": 300,
+          "orders": 1
+        }
+      }
+    },
+    {
+      "period": "2026-07",
+      "channel": "rakuten",
+      "start": "2026-07-01",
+      "end": "2026-07-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-08",
+      "channel": "adsense",
+      "start": "2026-08-01",
+      "end": "2026-08-31",
+      "status": "partial",
+      "expectedDays": 31,
+      "coveredDays": 22,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": true,
+      "kinds": {
+        "clicks": {
+          "quantity": 71,
+          "amountYen": 0
+        },
+        "earnings": {
+          "quantity": 0,
+          "amountYen": 283
+        },
+        "impressions": {
+          "quantity": 8360,
+          "amountYen": 0
+        },
+        "page-views": {
+          "quantity": 8407,
+          "amountYen": 0
+        }
+      },
+      "products": {}
+    },
+    {
+      "period": "2026-08",
+      "channel": "note",
+      "start": "2026-08-01",
+      "end": "2026-08-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": 0,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-08",
+      "channel": "a8",
+      "start": "2026-08-01",
+      "end": "2026-08-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-08",
+      "channel": "rakuten",
+      "start": "2026-08-01",
+      "end": "2026-08-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": null,
+      "provisional": false,
+      "kinds": {
+        "clicks": {
+          "quantity": 3,
+          "amountYen": 0
+        }
+      },
+      "products": {}
+    },
+    {
+      "period": "2026-09",
+      "channel": "adsense",
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "status": "ok",
+      "expectedDays": 30,
+      "coveredDays": 30,
+      "revenueYen": 0,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-09",
+      "channel": "note",
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "status": "ok",
+      "expectedDays": 30,
+      "coveredDays": 30,
+      "revenueYen": 0,
+      "orders": 0,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-09",
+      "channel": "kdp",
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "status": "partial",
+      "expectedDays": 30,
+      "coveredDays": 28,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": true,
+      "kinds": {
+        "free-orders": {
+          "quantity": 0,
+          "amountYen": 0
+        },
+        "paid-orders": {
+          "quantity": 1,
+          "amountYen": 0
+        },
+        "royalty-estimate": {
+          "quantity": 0,
+          "amountYen": 159
+        }
+      },
+      "products": {
+        "K-S2-03": {
+          "revenueYen": 159,
+          "orders": 1
+        }
+      }
+    },
+    {
+      "period": "2026-09",
+      "channel": "a8",
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "status": "ok",
+      "expectedDays": 30,
+      "coveredDays": 30,
+      "revenueYen": 0,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-09",
+      "channel": "rakuten",
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "status": "ok",
+      "expectedDays": 30,
+      "coveredDays": 30,
+      "revenueYen": 0,
+      "orders": null,
+      "provisional": false,
+      "kinds": {
+        "clicks": {
+          "quantity": 30,
+          "amountYen": 0
+        }
+      },
+      "products": {}
+    },
+    {
+      "period": "2026-10",
+      "channel": "adsense",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 668,
+      "orders": null,
+      "provisional": true,
+      "kinds": {
+        "earnings": {
+          "quantity": 0,
+          "amountYen": 668
+        },
+        "impressions": {
+          "quantity": 30293,
+          "amountYen": 0
+        },
+        "page-views": {
+          "quantity": 30379,
+          "amountYen": 0
+        },
+        "clicks": {
+          "quantity": 88,
+          "amountYen": 0
+        }
+      },
+      "products": {}
+    },
+    {
+      "period": "2026-10",
+      "channel": "note",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": 0,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-10",
+      "channel": "kdp",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": 0,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-10",
+      "channel": "a8",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-10",
+      "channel": "rakuten",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "status": "ok",
+      "expectedDays": 31,
+      "coveredDays": 31,
+      "revenueYen": 0,
+      "orders": null,
+      "provisional": false,
+      "kinds": {
+        "clicks": {
+          "quantity": 10,
+          "amountYen": 0
+        }
+      },
+      "products": {}
+    },
+    {
+      "period": "2026-11",
+      "channel": "adsense",
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "status": "partial",
+      "expectedDays": 30,
+      "coveredDays": 21,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": true,
+      "kinds": {
+        "clicks": {
+          "quantity": 316,
+          "amountYen": 0
+        },
+        "earnings": {
+          "quantity": 0,
+          "amountYen": 2103
+        },
+        "impressions": {
+          "quantity": 65671,
+          "amountYen": 0
+        },
+        "page-views": {
+          "quantity": 34568,
+          "amountYen": 0
+        }
+      },
+      "products": {}
+    },
+    {
+      "period": "2026-11",
+      "channel": "note",
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "status": "ok",
+      "expectedDays": 30,
+      "coveredDays": 30,
+      "revenueYen": 0,
+      "orders": 0,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-11",
+      "channel": "kdp",
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "status": "ok",
+      "expectedDays": 30,
+      "coveredDays": 30,
+      "revenueYen": 0,
+      "orders": 0,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-11",
+      "channel": "a8",
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "status": "ok",
+      "expectedDays": 30,
+      "coveredDays": 30,
+      "revenueYen": 0,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-11",
+      "channel": "rakuten",
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "status": "ok",
+      "expectedDays": 30,
+      "coveredDays": 30,
+      "revenueYen": 0,
+      "orders": null,
+      "provisional": false,
+      "kinds": {
+        "clicks": {
+          "quantity": 13,
+          "amountYen": 0
+        }
+      },
+      "products": {}
+    },
+    {
+      "period": "2026-12",
+      "channel": "note",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "status": "partial",
+      "expectedDays": 31,
+      "coveredDays": 1,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-12",
+      "channel": "kdp",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "status": "partial",
+      "expectedDays": 31,
+      "coveredDays": 1,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-12",
+      "channel": "a8",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "status": "partial",
+      "expectedDays": 31,
+      "coveredDays": 1,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-12",
+      "channel": "rakuten",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "status": "partial",
+      "expectedDays": 31,
+      "coveredDays": 1,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    }
+  ]
+}

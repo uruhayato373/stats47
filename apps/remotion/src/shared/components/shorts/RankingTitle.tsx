@@ -14,7 +14,7 @@ interface RankingTitleProps {
 }
 
 /**
- * YouTube Shorts 用 冒頭シーン (1080x1920)
+ * リール用 冒頭シーン (1080x1920)
  * 巨大な文字と動きで視聴者の離脱を防ぐ「フック」としての役割を持つ。
  */
 export const RankingTitle: React.FC<RankingTitleProps> = ({

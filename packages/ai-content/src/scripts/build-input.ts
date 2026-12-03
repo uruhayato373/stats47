@@ -108,7 +108,7 @@ export async function buildRankingContentInput(
     yearName: yearLabel(item.latestYear?.yearName, yearCode),
     top10: sorted.slice(0, 10).map(toRow),
     bottom10: sorted.slice(-10).map(toRow),
-    allPrefectures: sorted.map(toRow),
+    allPrefectures: sorted.map((v) => ({ ...toRow(v), areaCode: v.areaCode })),
     average: Math.round(
       (national?.kind === "national-value" ? national.value : avg) * 100,
     ) / 100,

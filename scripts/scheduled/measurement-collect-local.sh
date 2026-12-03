@@ -37,7 +37,11 @@ git add data/authenticated/latest.json data/authenticated/revenue-history.json d
 # ここで積まないと次回の reset で消える (2026-11-11。週フォルダの submitted-totals.json は保管庫経由で CI が戻す)。
 if [ -f data/gsc/coverage-submitted-history.csv ]; then git add data/gsc/coverage-submitted-history.csv; fi
 # 収益の明細 (日 × 商品) は summarize.mjs がここで書く。積まないと次回の reset で消える (2026-11-14)。
-if [ -d data/revenue/daily ]; then git add data/revenue/daily; fi
+# AdSense の明細は週次の CI が書いた日別の記録 (data/adsense/snapshots) から作り、全チャネルの週・月・年の集計を作り直す (2026-12-02)。
+# どちらも失敗しても取得の記録は積む (明細の欠けは週次の判定が「判定不能」で示す)
+node .claude/scripts/metrics/write-adsense-daily.mjs || printf '\nAdSense の明細 (write-adsense-daily.mjs) を書けなかった。\n' >> /tmp/authenticated-measurement-summary.md
+node packages/ops/src/metrics/write-revenue-rollup.mjs || printf '\n収益の集計 (write-revenue-rollup.mjs) を書けなかった。\n' >> /tmp/authenticated-measurement-summary.md
+if [ -d data/revenue ]; then git add data/revenue; fi
 if ! git diff --cached --quiet; then
   # データだけの記録なので pre-commit (型検査など数分) は通さない。CI の record job も同じ扱いだった。
   git -c core.hooksPath=/dev/null commit --quiet -m 'chore(metrics): authenticated measurement status (Mac)'

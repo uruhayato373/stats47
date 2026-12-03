@@ -1,5 +1,5 @@
 // @vitest-environment node
-import { GEO_LAYERS } from '@stats47/data-configs/business-plan';
+import { GEO_LAYERS } from '@stats47/data-configs/geo';
 import { describe, expect, it } from 'vitest';
 
 import { buildGeoCardPreview } from '../geo-card-preview';

@@ -5,7 +5,7 @@
  * 背景: ctr-improvement-monthly / estat-catalog-monthly / ksj-catalog-monthly は結果を GitHub の
  * 実行サマリー (Workflow Summary) にしか残さず、月次レビューと管理画面がファイルから「走ったか・何が出たか」を
  * 判定できなかった。各 workflow の最後 (if: always()) でこれを呼び、develop へ commit する。
- * 読み手: review-cadence.mjs (月次レビューの手順「月次の自動処理」と /strategy/reviews/monthly)。
+ * 読み手: review-cadence.mjs (月次レビューの手順「月次の自動処理」と /plan/reviews/monthly)。
  *
  * ジョブごとに 1 ファイル・月ごとに 1 件 (同じ月の再実行は上書き)・直近 KEEP_MONTHS 件を保持する。
  * 日付入りのファイル名にしない (check-repo-hygiene の DATED_STATE_ARTIFACT)。

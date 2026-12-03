@@ -66,9 +66,6 @@ async function readItemShards(): Promise<ItemShard[]> {
   return Promise.all(ITEM_SHARD_PATHS.map(async (shardPath) => JSON.parse(await readFile(shardPath, "utf8")) as ItemShard));
 }
 const SURVEYS_PATH = path.join(PROJECT_ROOT, datasetPath("surveys.master"));
-const EXPERIMENTS_PATH = path.join(PROJECT_ROOT, datasetPath("business.experiments"));
-const SNS_POSTS_PATH = path.join(PROJECT_ROOT, datasetPath("sns.posts"));
-const SNS_UTM_POLICY_PATH = path.join(PROJECT_ROOT, "packages/ops/src/sns/sns-utm.cjs");
 
 type EvidenceKind = JapanZueCandidate["source"]["kind"];
 
@@ -777,12 +774,6 @@ async function validatePilot(document: CandidateDocument, items: readonly JapanZ
   const metricKeys = new Set(Object.keys(buildMetricLineages()));
   const surveys = JSON.parse(await readFile(SURVEYS_PATH, "utf8")) as Array<{ id: string }>;
   const surveyIds = new Set(surveys.map(({ id }) => id));
-  const experimentsDocument = JSON.parse(await readFile(EXPERIMENTS_PATH, "utf8")) as {
-    experiments: Array<{ id: string; pilot_videos?: unknown[] }>;
-  };
-  const postsDocument = JSON.parse(await readFile(SNS_POSTS_PATH, "utf8")) as {
-    posts: Array<{ content_key?: string | null }>;
-  };
   if (JAPAN_ZUE_PILOT_ITEMS.length !== 10) errors.push(`pilot count ${JAPAN_ZUE_PILOT_ITEMS.length} != 10`);
   if (new Set(JAPAN_ZUE_PILOT_ITEMS.map(({ evidenceId }) => evidenceId)).size !== JAPAN_ZUE_PILOT_ITEMS.length) {
     errors.push("duplicate pilot evidenceId");
@@ -817,44 +808,6 @@ async function validatePilot(document: CandidateDocument, items: readonly JapanZ
     if (section.heading.length < 10 || section.body.length < 100) errors.push(`master: thin article section ${section.heading}`);
     for (const metricKey of section.metricKeys) {
       if (!master.metricKeys.includes(metricKey)) errors.push(`master: article lineage drift ${metricKey}`);
-    }
-  }
-  const experiment = experimentsDocument.experiments.find(({ id }) => id === master.youtube.experimentId);
-  const plannedMasters = experiment?.pilot_videos?.length ?? 0;
-  const capacity = master.youtube.experimentCapacity;
-  if (!experiment) errors.push(`master: unknown experiment ${master.youtube.experimentId}`);
-  if (capacity.maxMasters !== 3 || capacity.plannedMasters !== plannedMasters) {
-    errors.push(`master: experiment capacity drift ${plannedMasters}/${capacity.maxMasters}`);
-  }
-  if (capacity.availableSlots !== Math.max(0, capacity.maxMasters - plannedMasters)) {
-    errors.push("master: available experiment slots drift");
-  }
-  const registeredPosts = postsDocument.posts.filter(({ content_key }) => content_key === master.contentKey);
-  if (capacity.availableSlots === 0 && registeredPosts.length > 0) {
-    errors.push(`master: ${registeredPosts.length} post(s) registered without experiment slot`);
-  }
-  if (capacity.availableSlots === 0 && master.youtube.registration.status !== "not-registered-no-slot") {
-    errors.push("master: no-slot registration state drift");
-  }
-  await readFile(SNS_UTM_POLICY_PATH, "utf8");
-  const derivativeCounts = JAPAN_ZUE_MASTER_CONTENT.derivatives.reduce<Record<string, number>>((counts, derivative) => {
-    counts[derivative.platform] = (counts[derivative.platform] ?? 0) + 1;
-    return counts;
-  }, {});
-  if ((derivativeCounts.instagram ?? 0) < 2 || (derivativeCounts.instagram ?? 0) > 4) errors.push("Instagram derivatives must be 2-4");
-  if ((derivativeCounts.x ?? 0) < 2 || (derivativeCounts.x ?? 0) > 4) errors.push("X derivatives must be 2-4");
-  if (JAPAN_ZUE_MASTER_CONTENT.youtube.targetDurationMinutes < 6 || JAPAN_ZUE_MASTER_CONTENT.youtube.targetDurationMinutes > 12) {
-    errors.push("YouTube master duration must be 6-12 minutes");
-  }
-  for (const derivative of master.derivatives) {
-    if (derivative.contentKey !== master.contentKey || derivative.parentContentKey !== master.contentKey) {
-      errors.push(`master: derivative lineage drift ${derivative.platform}/${derivative.sourceTimecode}`);
-    }
-    if (derivative.parentPlatform !== "youtube" || derivative.status !== "planned-unregistered") {
-      errors.push(`master: derivative registration drift ${derivative.platform}/${derivative.sourceTimecode}`);
-    }
-    if (!/^\d{2}:\d{2}-\d{2}:\d{2}$/.test(derivative.sourceTimecode)) {
-      errors.push(`master: invalid source timecode ${derivative.sourceTimecode}`);
     }
   }
   return errors;
@@ -954,7 +907,7 @@ async function main(): Promise<void> {
     ]).concat([
       { id: "master:title", text: JAPAN_ZUE_MASTER_CONTENT.title },
       { id: "master:question", text: JAPAN_ZUE_MASTER_CONTENT.question },
-      { id: "master:claim", text: JAPAN_ZUE_MASTER_CONTENT.youtube.claim },
+      { id: "master:claim", text: JAPAN_ZUE_MASTER_CONTENT.claim },
       { id: "master:article-lead", text: JAPAN_ZUE_MASTER_CONTENT.article.lead },
       ...JAPAN_ZUE_MASTER_CONTENT.article.sections.flatMap((section, index) => [
         { id: `master:article-heading-${index + 1}`, text: section.heading },

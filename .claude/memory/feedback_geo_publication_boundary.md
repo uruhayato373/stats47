@@ -97,8 +97,8 @@ developを読む公開workflowにも変更を届け、競合時は最新R2から
 
 **問題**: `/geo/2050-population`が、単一指標の都道府県コロプレスと順位比較だけをGeo分析として公開していた。Geoハブとテーマ導線もこのbaselineを空間分析の1件として数え、ランキングページと責務が重複した。
 
-**原因**: データ定義は`analysisKind: 'baseline'`と正しく分類していたが、`BUSINESS_PLAN_M1_GEO_ANALYSES`がbaselineとspatial-crossを同じ配列に保持し、公開UIが全件を無条件に列挙していた。さらにbaselineだけ専用static routeを持ち、snapshot・lineage manifest・県別途中artifactを必須にする共通Geo routeを迂回していた。当時の受入条件も「地図・上位下位・県比較」を完了条件にしており、空間演算の有無を検証していなかった。
+**原因**: データ定義は`analysisKind: 'baseline'`と正しく分類していたが、当時の事業計画カタログのGeo公開集合 (現 `GEO_LIFECYCLE_ANALYSES`) がbaselineとspatial-crossを同じ配列に保持し、公開UIが全件を無条件に列挙していた。さらにbaselineだけ専用static routeを持ち、snapshot・lineage manifest・県別途中artifactを必須にする共通Geo routeを迂回していた。当時の受入条件も「地図・上位下位・県比較」を完了条件にしており、空間演算の有無を検証していなかった。
 
-**対策**: Geo公開用`BUSINESS_PLAN_M1_GEO_ANALYSES`はspatial-crossだけを保持し、baselineを含む全系列は別の`BUSINESS_PLAN_M1_ANALYSES`で管理する。validatorとunit testで、Geo公開対象に計算入力2層以上、都道府県より細かいgeometry、R2 snapshot、evidence manifest、47県別artifact契約を要求する。単一指標baselineのcanonicalはランキングとし、旧Geo URLはUTMを保持して301する。ハブ・テーマ・関連分析はGeo公開集合だけから生成する。
+**対策**: Geo公開用`GEO_LIFECYCLE_ANALYSES`はspatial-crossだけを保持し、baselineを含む全系列は別の`GEO_LIFECYCLE_ALL_ANALYSES`で管理する。validatorとunit testで、Geo公開対象に計算入力2層以上、都道府県より細かいgeometry、R2 snapshot、evidence manifest、47県別artifact契約を要求する。単一指標baselineのcanonicalはランキングとし、旧Geo URLはUTMを保持して301する。ハブ・テーマ・関連分析はGeo公開集合だけから生成する。
 
-**証拠**: `packages/data-configs/src/business-plan/m1.ts`、`packages/data-configs/scripts/validate-business-plan.ts`、`packages/data-configs/src/business-plan/__tests__/catalog.test.ts`、`apps/web/src/app/geo/page.tsx`、`apps/web/src/middleware.ts`、`.claude/rules/geo-analysis-standards.md`（2026-09-05）。
+**証拠**: `packages/data-configs/src/geo/lifecycle-analyses.ts`、`packages/data-configs/scripts/validate-business-plan.ts`、`packages/data-configs/src/geo/__tests__/validate.test.ts`、`apps/web/src/app/geo/page.tsx`、`apps/web/src/middleware.ts`、`.claude/rules/geo-analysis-standards.md`（2026-09-05）。

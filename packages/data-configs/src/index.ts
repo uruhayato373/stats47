@@ -186,30 +186,9 @@ export {
 } from "../../../data/metrics/policy/polarity";
 export { fillMissingTimeFromSurveyDate } from "./estat-time";
 export {
-  BUSINESS_PLAN_2026,
-  BUSINESS_PLAN_CONTENT_OPPORTUNITIES,
-  BUSINESS_PLAN_DECISIONS,
-  BUSINESS_PLAN_DOCUMENTS,
-  BUSINESS_PLAN_EVENTS,
-  BUSINESS_PLAN_INITIATIVES,
   BUSINESS_PLAN_METRICS,
-  BUSINESS_PLAN_NOTE_PRODUCTS,
-  BUSINESS_PLAN_PILOT_SPECS,
-  BUSINESS_PLAN_X_IDEAS,
-  type BusinessPlanCatalog,
-  type BusinessPlanChannelIdea,
-  type BusinessPlanContentOpportunity,
-  type BusinessPlanDecision,
-  type BusinessPlanDecisionStatus,
-  type BusinessPlanDocument,
-  type BusinessPlanEvent,
-  type BusinessPlanInitiative,
   type BusinessPlanMeasurementStatus,
   type BusinessPlanMetric,
-  type BusinessPlanProductIdea,
-  type BusinessPlanPilotSpec,
-  type BusinessPlanSource,
-  type BusinessPlanWorkStatus,
 } from "./business-plan";
 
 export { WELL_KNOWN_DENOMINATORS, type WellKnownDenominator } from "../../../data/metrics/defaults/normalization";

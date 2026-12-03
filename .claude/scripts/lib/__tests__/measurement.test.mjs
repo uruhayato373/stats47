@@ -311,6 +311,28 @@ test('rerun artifacts select the latest attempt and never resurrect an older suc
   } finally { rmSync(temp, { recursive: true, force: true }); }
 });
 
+// 意図: note の売上は閲覧数の棚卸しと独立に取る。棚卸しが欠けた週 (report_incomplete) でも、
+// 検証済みの売上の明細は台帳へ入れる (入れないと、その週の note の売上が判定不能になる)。
+test('note daily sales rows are written even when only the views inventory is incomplete', () => {
+  const temp = mkdtempSync(join(tmpdir(), 'stats47-note-daily-'));
+  try {
+    const input = join(temp, 'input'); mkdirSync(input);
+    const observedAt = new Date().toISOString();
+    const day = observedAt.slice(0, 10);
+    const base = { source: 'note', capability: SOURCES.note.capability, observedAt, runId: 'note-daily', runAttempt: 1,
+      collectionAttempted: true, evidence: { sha256: 'a'.repeat(64), bytes: 10 } };
+    const daily = { channel: 'note', start: day, end: day, rows: [{ date: day, channel: 'note', productId: 'n0123456789ab', kind: 'sales', quantity: 1, amountYen: 300, finality: 'final', observedAt }] };
+    const run = (extra) => {
+      writeFileSync(join(input, 'note-1.json'), JSON.stringify({ ...base, ...extra }));
+      execFileSync(process.execPath, [resolve('.claude/scripts/measurement/summarize.mjs'), input], { cwd: temp, env: { ...process.env, GITHUB_RUN_ID: 'note-daily', GITHUB_RUN_ATTEMPT: '1' } });
+      const file = join(temp, `data/revenue/daily/note-${day.slice(0, 7)}.json`);
+      return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')).rows.length : 0;
+    };
+    assert.equal(run({ status: 'failed', code: 'report_incomplete', quality: { revenueStatus: 'verification_required', daily } }), 0, '売上が未検証なら書かない');
+    assert.equal(run({ status: 'failed', code: 'report_incomplete', quality: { revenueStatus: 'pass', revenueEvidenceAvailable: true, daily } }), 1);
+  } finally { rmSync(temp, { recursive: true, force: true }); }
+});
+
 // 意図: 認証切れの案内は、今ある手順 (Mac で本人が入り直して取り直す) だけを指す。撤去した「Secrets へ送る」手順を案内しない。
 test('KDP auth recovery points to a human login on the Mac instead of re-exporting stale state', () => {
   const temp = mkdtempSync(join(tmpdir(), 'stats47-kdp-recovery-test-'));
@@ -496,5 +518,9 @@ test('note の販売履歴は日 × 記事の行にまとめ、購入者名の�
   assert.throws(() => parseNoteSalesHistory([{ month: '2026-10', complete: true, items: [{ url, date: '2026-10-05', priceYen: 300, buyer: 'x' }] }, pages[1]], range), /report_schema_changed/);
   // 取得側はブラウザの外へ URL・日付・金額だけを出す
   const code = readFileSync('.claude/scripts/measurement/note-sales.mjs', 'utf8');
-  assert.match(code, /return \{ url: link \? link\.href\.split\('\?'\)\[0\] : null, date: .*\n\s+priceYen: /);
+  assert.match(code, /return \[\{ url: link \? link\.href\.split\('\?'\)\[0\] : null, date: .*\n\s+priceYen: /);
+  // 金額は「300円」だけを持つ要素から読む。購入 1 件の要素全体の文字では時刻 (13:53) と金額がつながり、
+  // 「53300円」と読んで ¥53,300 を書いていた (2026-12-02。API の締め額 ¥300 と照合して発見)
+  assert.match(code, /PRICE_ONLY\.exec\(prices\[0\]\.textContent/);
+  assert.doesNotMatch(code, /PRICE\.exec\(node\.textContent/);
 });

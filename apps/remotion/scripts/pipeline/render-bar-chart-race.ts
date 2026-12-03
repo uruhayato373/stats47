@@ -3,8 +3,8 @@
  * Bar Chart Race 動画 一括生成
  *
  * .local/r2/sns/bar-chart-race/ 配下の全ディレクトリを走査し、
- * Instagram Reel / X 用の動画を生成する。
- * YouTube pilot は通常動画 master-first、TikTok は撤退済みのため自動生成しない。
+ * Instagram Reel / X 用の動画を生成する。X は同じ縦型のコンポジションを使い、最後の画面だけ X 向けの文言にする。
+ * YouTube・TikTok は撤退済みのため生成しない。
  *
  * 前提:
  *   - config.json, data.json が各ディレクトリに存在すること
@@ -125,7 +125,7 @@ async function loadBcrData(
 
 function buildInputProps(
   config: BcrConfig,
-  variant: "youtube" | "instagram" | "tiktok"
+  variant: "instagram" | "x"
 ): Record<string, unknown> {
   return {
     theme: "dark",
@@ -148,7 +148,7 @@ function buildInputProps(
 
 const PLATFORM_CONFIG: Array<{
   platform: string;
-  variant: "youtube" | "instagram" | "tiktok";
+  variant: "instagram" | "x";
   compositionId: string;
   outputFile: string;
 }> = [
@@ -160,8 +160,8 @@ const PLATFORM_CONFIG: Array<{
   },
   {
     platform: "x",
-    variant: "youtube",
-    compositionId: "BarChartRace-YouTubeShort",
+    variant: "x",
+    compositionId: "BarChartRace-InstagramReel",
     outputFile: "x/video.mp4",
   },
 ];

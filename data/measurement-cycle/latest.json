@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "week": "2026-W47",
   "asOf": "2026-11-22",
-  "generatedAt": "2026-11-28T01:01:22.528Z",
+  "generatedAt": "2026-12-02T12:10:23.358Z",
   "sources": {
     "ga4": {
       "status": "ok",
@@ -20,7 +20,7 @@
     },
     "improvements": {
       "status": "ok",
-      "detail": "active 11 件"
+      "detail": "active 12 件"
     },
     "effectVerdicts": {
       "status": "ok",
@@ -39,10 +39,11 @@
         "unit": "円/月換算",
         "source": "data/",
         "focus": false,
-        "status": "partial",
-        "value": null,
+        "status": "ok",
+        "value": "784",
         "previous": null,
-        "note": "判定できた分 ¥784。note 判定不能 (最終観測 2026-10-17 が週より前) / Kindle 判定不能 (日別の観測 0/7 日)",
+        "note": "AdSense・note・A8・楽天 の週の合計。Kindle は合計に入れず別に並べる",
+        "compareWeek": "2026-W43",
         "improvements": []
       },
       {
@@ -54,10 +55,11 @@
         "unit": "件/累計",
         "source": "note / product ledger",
         "focus": true,
-        "status": "unmeasurable",
-        "value": null,
+        "status": "ok",
+        "value": "0 件・¥0",
         "previous": null,
-        "note": "KDP 判定不能（日別の観測 0/7 日） / note 判定不能（最終観測 2026-10-17 が週より前）",
+        "note": "KDP 見積り ¥0・0 件（日別の明細 7 日分・ロイヤリティ見積り・合計に含めない） / note ¥0・0 件（日別の明細 7 日分）",
+        "compareWeek": "2026-W43",
         "improvements": [
           "NOTE-FISCAL-PEER-SALES-01",
           "MUNI-PRODUCT-CARD-EFFECT-01",
@@ -67,7 +69,7 @@
       },
       {
         "id": "search-clicks",
-        "label": "検索クリック (GSC rolling28d)",
+        "label": "検索クリック",
         "tier": "driver",
         "cadence": "weekly",
         "measurementStatus": "measured",
@@ -82,6 +84,7 @@
         "status": "ok",
         "value": "19196",
         "previous": "14733",
+        "compareWeek": "2026-W43",
         "improvements": [
           "MUNI-PREF-RANKING-OBS-01",
           "OPENDATA-RANKING-EFFECT-01",
@@ -91,7 +94,7 @@
       },
       {
         "id": "site-pageviews",
-        "label": "ページビュー (GA4 Japan 確定7日×4週)",
+        "label": "ページビュー",
         "tier": "driver",
         "cadence": "weekly",
         "measurementStatus": "measured",
@@ -106,11 +109,12 @@
         "status": "ok",
         "value": "60437",
         "previous": "48338",
+        "compareWeek": "2026-W43",
         "improvements": []
       },
       {
         "id": "ad-yield",
-        "label": "広告収益効率 (AdSense)",
+        "label": "広告収益効率",
         "tier": "driver",
         "cadence": "weekly",
         "measurementStatus": "measured",
@@ -121,13 +125,15 @@
         "value": "40",
         "previous": null,
         "note": "28 日の AdSense 収益 ¥2,416",
+        "compareWeek": "2026-W43",
         "improvements": [
-          "ADSENSE-PLACEMENT-01"
+          "ADSENSE-PLACEMENT-01",
+          "ADSENSE-DESKTOP-AUTOADS-01"
         ]
       },
       {
         "id": "site-circulation-rate",
-        "label": "サイト内回遊率 (代表値: ブログ→ランキング)",
+        "label": "サイト内回遊率",
         "tier": "driver",
         "cadence": "weekly",
         "measurementStatus": "measured",
@@ -136,7 +142,8 @@
         "focus": true,
         "status": "ok",
         "value": "7.8%",
-        "previous": "9.7%",
+        "previous": "8.4%",
+        "compareWeek": "2026-W46",
         "improvements": [
           "RELATED-ARTICLES-EFFECT-01"
         ]
@@ -154,11 +161,12 @@
         "value": "GA4 7日 imp 46・click 0",
         "previous": null,
         "note": "最終観測 2026-11-21。収益効率 (確定収益/1,000 imp) は ASP 成果と合わせて NSM 節で判定する",
+        "compareWeek": "2026-W43",
         "improvements": []
       },
       {
         "id": "work-context-sessions",
-        "label": "業務文脈の着地セッション",
+        "label": "業務文脈セッション",
         "tier": "driver",
         "cadence": "weekly",
         "measurementStatus": "measured",
@@ -168,6 +176,7 @@
         "status": "ok",
         "value": "5229",
         "previous": "4555",
+        "compareWeek": "2026-W43",
         "improvements": []
       },
       {
@@ -183,6 +192,7 @@
         "value": "100.0% (2623/2624)",
         "previous": "100.0%",
         "note": "監査 2026-11-28・不合格 recipe.drift 1",
+        "compareWeek": "2026-W46",
         "improvements": []
       },
       {
@@ -197,6 +207,7 @@
         "status": "ok",
         "value": "PSI モバイル中央値 73・Workers error 0.2%",
         "previous": null,
+        "compareWeek": "2026-W43",
         "improvements": []
       },
       {
@@ -211,6 +222,7 @@
         "status": "ok",
         "value": "閾値違反 20 件・R2 保存 65.693 GB",
         "previous": null,
+        "compareWeek": "2026-W43",
         "improvements": [
           "CF-CPU-URL-01"
         ]
@@ -228,6 +240,7 @@
         "value": "84.6%",
         "previous": null,
         "note": "2026-W47・登録済み 7,967・未登録 1,448",
+        "compareWeek": "2026-W43",
         "improvements": []
       },
       {
@@ -240,18 +253,20 @@
         "source": "data/measurement-cycle/latest.json",
         "focus": false,
         "status": "degraded",
-        "value": "8/11",
+        "value": "10/11",
         "previous": null,
-        "note": "欠測・古い・認証切れ: note(runner_failed), gsc(runner_failed), kdp(runner_failed)",
+        "note": "欠測・古い・認証切れ: note(report_incomplete)",
+        "compareWeek": "2026-W43",
         "improvements": []
       }
     ],
     "improvements": {
-      "active": 3,
+      "active": 4,
       "maxActive": 5,
       "unlinked": [],
       "noTarget": [
         "ADSENSE-PLACEMENT-01",
+        "ADSENSE-DESKTOP-AUTOADS-01",
         "MUNI-PREF-RANKING-OBS-01",
         "RELATED-ARTICLES-EFFECT-01",
         "NOTE-FISCAL-PEER-SALES-01",
@@ -568,7 +583,7 @@
     ]
   },
   "improvements": {
-    "active": 11,
+    "active": 12,
     "overdue": []
   }
 }

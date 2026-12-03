@@ -43,12 +43,6 @@
       "lastFailedAt": "2026-09-05",
       "firstFailedAt": "2026-09-05"
     },
-    "mayonnaise-consumption-quantity": {
-      "failCount": 3,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-09-05",
-      "firstFailedAt": "2026-09-05"
-    },
     "total-area-including-northern-territories-and-takeshima": {
       "failCount": 2,
       "lastReason": "claude-local",
@@ -73,71 +67,11 @@
       "lastFailedAt": "2026-09-05",
       "firstFailedAt": "2026-09-05"
     },
-    "natto-consumption-expenditure": {
-      "failCount": 3,
-      "lastReason": "gemini-daily",
-      "lastFailedAt": "2026-11-11",
-      "firstFailedAt": "2026-11-09"
-    },
-    "manufacturing-shipment-amount": {
-      "failCount": 3,
-      "lastReason": "gemini-daily",
-      "lastFailedAt": "2026-11-11",
-      "firstFailedAt": "2026-11-09"
-    },
-    "inbound-visitors-by-destination": {
-      "failCount": 3,
-      "lastReason": "gemini-daily",
-      "lastFailedAt": "2026-11-12",
-      "firstFailedAt": "2026-11-10"
-    },
-    "raw-milk-production": {
-      "failCount": 3,
-      "lastReason": "gemini-daily",
-      "lastFailedAt": "2026-11-14",
-      "firstFailedAt": "2026-11-12"
-    },
     "convenience-store-count-commercial": {
       "failCount": 3,
       "lastReason": "gemini-daily",
       "lastFailedAt": "2026-11-15",
       "firstFailedAt": "2026-11-12"
-    },
-    "rice-consumption-quantity": {
-      "failCount": 3,
-      "lastReason": "gemini-daily",
-      "lastFailedAt": "2026-11-15",
-      "firstFailedAt": "2026-11-13"
-    },
-    "total-population": {
-      "failCount": 3,
-      "lastReason": "gemini-daily",
-      "lastFailedAt": "2026-11-16",
-      "firstFailedAt": "2026-11-14"
-    },
-    "manufacturing-establishments": {
-      "failCount": 3,
-      "lastReason": "gemini-daily",
-      "lastFailedAt": "2026-11-18",
-      "firstFailedAt": "2026-11-16"
-    },
-    "food-manufacturing-establishments": {
-      "failCount": 3,
-      "lastReason": "gemini-daily",
-      "lastFailedAt": "2026-11-18",
-      "firstFailedAt": "2026-11-16"
-    },
-    "icecream-consumption-expenditure": {
-      "failCount": 3,
-      "lastReason": "gemini-daily",
-      "lastFailedAt": "2026-11-22",
-      "firstFailedAt": "2026-11-20"
-    },
-    "gasoline-consumption-quantity": {
-      "failCount": 3,
-      "lastReason": "gemini-daily",
-      "lastFailedAt": "2026-12-01",
-      "firstFailedAt": "2026-11-29"
     }
   }
 }

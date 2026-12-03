@@ -2,8 +2,8 @@
 name: business-plan-operate
 domain: strategy
 description: >
-  stats47 2.0事業計画を型付きSSOT、管理画面、計測state、週次PDCAへ同期する。
-  25章の採用判断、100コンテンツ候補、X案、note商品、KPI、開始ゲートの整合を検証し、
+  KPI の定義 (metrics.json) と KPI ツリー、週次PDCAを同期する。
+  KPI ツリーのずれと Geo 分析の契約を検証し、
   実測に基づき次の実行候補を選ぶ。Use when user says "事業計画", "方針を実装",
   "地域分析事業", "business plan", "事業計画の進捗".
 primary_agent: strategy-advisor
@@ -11,22 +11,19 @@ primary_agent: strategy-advisor
 
 # business-plan-operate
 
-事業計画書は参考入力であり、運用の正典は
-`packages/data-configs/src/business-plan/` と既存の戦略・設計文書である。
+事業計画の運用の正典は、KPI の定義 `data/business-plan/plan/metrics.json` と既存の戦略・設計文書
+(`docs/00_プロジェクト管理/02_事業戦略.md`) である。
 管理画面 `/strategy` はこれらを読み取るだけで、独自の判断や状態を書き戻さない。
 
 ## 実行
 
-1. `npm run business-plan:check` で章・企画数・owner・skill・文書・metric参照を検証する。
-2. `npm run business-plan:build-state` で管理画面用
-   `data/business-plan/latest.json` を再生成する。
-3. `npm run business-plan:build-state -- --snapshot` は週次レビュー時だけ実行し、
-   同日のsnapshotを上書きする。
-4. 管理画面 `npm run admin` → `http://127.0.0.1:4747/strategy` で、
-   判断・文書・施策・KPI・イベント・コンテンツ在庫を確認する。
-5. `ready` または `in-progress` の施策だけを週次計画候補にする。
-   `gated` は `readinessGate` の証拠が揃うまで着手しない。
-6. 実装後はカタログ状態と計測状態を証拠に合わせて更新し、再度1〜2を通す。
+1. `npm run business-plan:check` で KPI ツリーと metrics.json のずれ、Geo 分析・公開ライフサイクルの契約を検証する。
+2. `npm run business-plan:build-state` で `data/business-plan/kpi-tree.json` を再生成する。
+3. 管理画面 `npm run admin` → `http://127.0.0.1:4747/strategy` で、
+   方針・領域と構え・KPI を確認する。
+4. 次の行動の候補は `data/business/domain-stances.json` と `data/business/experiments.json` から読む。
+   開始ゲートは実験の判定条件と戦略文書の証拠が揃うまで満たしたと扱わない。
+5. 実装後は metrics.json の計測状況を証拠に合わせて更新し、再度1〜2を通す。
 
 ## 判断契約
 
@@ -37,7 +34,7 @@ primary_agent: strategy-advisor
   `.claude/rules/analytics-event-standards.md` の登録台帳、GA4反映確認の3点で
   `measured` に昇格する。
 - 原案のD1/PostGISは採用しない。git TS/R2/エフェメラル集計の正典を守る。
-- 100企画は在庫であり制作ノルマではない。pilot後の需要・品質・収益・更新工数で昇格する。
+- コンテンツの在庫は制作ノルマではない。pilot後の需要・品質・収益・更新工数で昇格する。
 - AIは質問理解と説明に限定し、数値計算・空間交差・順位を決めない。
 - 新ドメイン、SaaS、Pro、AI検索、B2B基盤は需要ゲート前に作らない。
 
@@ -56,19 +53,18 @@ primary_agent: strategy-advisor
 
 ## 書き込み境界
 
-- authored SSOT: `packages/data-configs/src/business-plan/**`
-- derived state: `data/business-plan/**`（generator以外で手編集しない）
+- authored SSOT: `data/business-plan/plan/metrics.json` (読み込み口 `packages/data-configs/src/business-plan/catalog.ts`)
+- derived state: `data/business-plan/kpi-tree.json`（generator以外で手編集しない）
 - 恒久方針: 既存 `docs/00_プロジェクト管理/**`・`docs/01_技術設計/**`
 - 一時レビュー文書を新設しない。未完了作業だけを既存TODOへ統合する。
 - 管理画面、公開、外部投稿、販売、デプロイは勝手に実行しない。
 
 ## Gate
 
-- decisions=25、content=100、X=30、note products=15。
-- 全owner・skill・canonical path・metric参照が実在する。
-- 25章の適合差分が `adopted/adapted/deferred/rejected` で説明されている。
+- KPI ツリーに NSM がちょうど 1 つあり、kpi-tree.json が metrics.json と一致する。
+- Geo 分析・公開ライフサイクルの契約 (`geo/validate.ts`) が通る。
 - `/strategy` がSSOTとstateを表示し、未計測を0表示しない。
-- 週次計画・レビューがbusiness-plan stateを参照する。
+- 週次計画・レビューが KPI ツリーを参照する。
 - `npm run business-plan:check`、対象type-check、docs gateがPASSする。
 
 ## Output Contract

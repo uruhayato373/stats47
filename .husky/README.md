@@ -59,7 +59,7 @@ git commit --no-verify -m "message"
 
 ## 関連ドキュメント
 
-- [CI/CD ガイド](../.github/workflows/README.md)
+- [CI の設定値とトラブルシューティング](../.github/workflows/README.md)
 
 ## pre-push
 

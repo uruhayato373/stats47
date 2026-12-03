@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 
-import { GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/business-plan';
 import { hrefFor } from '@stats47/data-configs/content/href';
+import { GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/geo';
 import { ArrowRight } from 'lucide-react';
 
 import { SectionHeader } from '@/components/section';

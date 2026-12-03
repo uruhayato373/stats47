@@ -2,24 +2,25 @@
 /**
  * daily-task.mjs — この Mac の毎日の定期実行を 1 本にまとめた入口 (2026-11-30)。
  *
- * launchd の登録は com.stats47.daily-task の 1 本だけで、scripts/scheduled/daily-task.sh がここを呼ぶ。
- * 起動されるたびに「時刻を過ぎていて、まだ回していない枠」を選んで回す (launchd はどの時刻で起こしたかを渡さないため)。
+ * 起こすのは Claude のスケジュール済みタスク「【毎朝】stats47 毎日のまとめ」(stats47-daily) だけで、
+ * scripts/scheduled/daily-task.sh がここを呼ぶ (2026-12-03 に launchd の登録をやめた)。
+ * 起動されるたびに「時刻を過ぎていて、まだ回していない枠」を選んで回す。
  *
- *   09:00 morning    切れたセッションの入り直し → セッションの事前確認 → ローカルの掃除 → 朝の要約 → (日曜) 予約画像の確認
- *   09:30 threads-am Threads 予約の補充
- *   21:30 threads-pm Threads 予約の補充
- *   23:40 night      X の公開済み確認
+ *   09:00 morning    切れたセッションの入り直し → セッションの事前確認 → ローカルの掃除 → AI 解説の生成 (Gemini) → 朝の要約
+ *
+ * Threads の補充・X の公開済み確認・SNS 画像の週次確認は、SNS を投稿方針の整理まで止めたので配線から外した
+ * (2026-12-03 オーナー判断。スクリプトは scripts/scheduled/ に残る)。
  *
  * 約束:
  *   - 段は 1 つずつ別のプロセスで回す。1 段が失敗・時間切れ・起動不能でも次の段へ進む
  *   - 眠っていて逃した枠は、次に起動したときに 1 回だけ回す (同じ段が重なったら 1 回にまとめる)
  *   - 1 回の実行の最後に、記録を 1 行 (.local/daily-task/runs.jsonl) と macOS の通知を 1 通だけ出す。
  *     段の中のスクリプトが出す通知は STATS47_NOTICE_FILE に溜めさせ、最後の 1 通へまとめる
- *   - 中身は既存のスクリプト (scripts/scheduled/*.sh) を呼ぶだけで、処理をここへ写さない。AI は呼ばない
+ *   - 中身は既存のスクリプト (scripts/scheduled/*.sh) を呼ぶだけで、処理をここへ写さない。Claude は呼ばない (AI 解説の段は Gemini API)
  *
  * Usage: daily-task.mjs [--slot ID|HH:MM] [--dry-run]
- *   引数なし        いまの時刻で、まだ回していない枠を回す (launchd)
- *   --slot ID       その枠だけを回す (手動)。ID: morning | threads-am | threads-pm | night (09:00 などの時刻でもよい)
+ *   引数なし        いまの時刻で、まだ回していない枠を回す
+ *   --slot ID       その枠だけを回す (手動)。ID: morning (09:00 などの時刻でもよい)
  *   --dry-run       回す段を表示するだけ (実行・記録・通知をしない)
  *   終了コード: 0 = 全段成功か回す枠なし / 1 = 失敗した段がある / 2 = 引数の誤り
  */
@@ -31,7 +32,7 @@ import { fileURLToPath } from 'node:url';
 import { summaryAttention } from './morning-summary.mjs';
 import { RECORD_FILE } from './record.mjs';
 
-/** 残す記録の行数 (1 日 4〜5 行なので約 3 か月分) */
+/** 残す記録の行数 */
 export const RECORD_KEEP = 400;
 /** 1 段の上限。止まった段が後ろの段と次の枠をふさがないための天井で、所要時間の見積もりではない */
 export const STEP_TIMEOUT_MS = 60 * 60000;
@@ -41,15 +42,12 @@ const TOLERANCE_MS = 60000;
 const MAX_ROUNDS = 3;
 
 /**
- * 枠。時刻は Mac の現地時刻 (日本時間) で、scripts/scheduled/com.stats47.daily-task.plist の StartCalendarInterval と同じ
- * (テストが一致を固定する)。steps はその枠の日付から段の ID を返す。
+ * 枠。時刻は Mac の現地時刻 (日本時間) で、Claude のスケジュール済みタスク stats47-daily の時刻より前に置く
+ * (タスクが 09:00 過ぎに起こせば、その日の分として回る)。steps はその枠の日付から段の ID を返す。
  */
 export const SLOTS = [
   { id: 'morning', hour: 9, minute: 0, label: '朝の確認',
-    steps: (day) => ['session-relogin', 'session-preflight', 'local-resources', 'morning-summary', ...(day.getDay() === 0 ? ['sns-image-review'] : [])] },
-  { id: 'threads-am', hour: 9, minute: 30, label: 'Threads 予約の補充 (朝)', steps: () => ['threads-topup'] },
-  { id: 'threads-pm', hour: 21, minute: 30, label: 'Threads 予約の補充 (夜)', steps: () => ['threads-topup'] },
-  { id: 'night', hour: 23, minute: 40, label: 'X の公開済み確認', steps: () => ['x-verify-posted'] },
+    steps: () => ['session-relogin', 'session-preflight', 'local-resources', 'ai-content', 'morning-summary'] },
 ];
 
 /** 段。既存のスクリプトを呼ぶだけ。capture: 'summary' の段は標準出力の JSON を記録の summary に入れる */
@@ -60,10 +58,8 @@ export function buildSteps(root) {
     'session-relogin': { label: '切れたセッションの入り直し (a8・kdp・note)', argv: node('packages/ops/src/measurement/relogin-expired.mjs') },
     'session-preflight': { label: '保存済みセッションの事前確認', argv: sh('session-preflight.sh') },
     'local-resources': { label: 'ローカルの掃除と容量の点検', argv: sh('local-resources.sh', 'run') },
+    'ai-content': { label: 'ランキングの AI 解説の生成 (Gemini API・10 件)', argv: sh('ai-content-daily.sh') },
     'morning-summary': { label: '朝の要約 (CI・アラート・期日・承認待ち)', argv: node('packages/ops/src/daily-task/morning-summary.mjs', '--json'), capture: 'summary' },
-    'sns-image-review': { label: '予約中の SNS 画像の週次確認', argv: sh('sns-image-review.sh') },
-    'threads-topup': { label: 'Threads 予約の補充', argv: sh('threads-topup.sh') },
-    'x-verify-posted': { label: 'X の公開済み確認', argv: sh('x-verify-posted.sh') },
   };
 }
 
@@ -154,6 +150,10 @@ export async function runSteps(stepIds, steps, { env = process.env, timeoutMs = 
   const results = [];
   for (const id of stepIds) {
     const step = steps[id];
+    if (step?.paused) {
+      results.push({ id, label: step.label, ok: true, rc: null, detail: `止めている: ${step.paused}`, seconds: 0, paused: true });
+      continue;
+    }
     const started = Date.now();
     let r;
     try {

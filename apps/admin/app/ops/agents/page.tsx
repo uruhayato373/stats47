@@ -1,19 +1,25 @@
-import { AlertTriangleIcon, BotIcon, CircleDollarSignIcon, CpuIcon, LightbulbIcon, PuzzleIcon, TerminalIcon, UsersIcon } from "lucide-react";
+import { AlertTriangleIcon, BotIcon, BrainIcon, CircleDollarSignIcon, CpuIcon, LightbulbIcon, PuzzleIcon, TerminalIcon, UsersIcon } from "lucide-react";
 import Link from "next/link";
 
-import { Cell, DataGrid, DataTable, Row, StatCard, StatusBadge, type Tone } from "@/components/admin-ui";
+import { Cell, DataGrid, DataTable, Row, StatCard, StatusBadge, TrendChart, type Tone } from "@/components/admin-ui";
 import { Grid, Section } from "@/components/layout-primitives";
+import { DetailSheet, SheetBlock } from "@/components/ops/detail-sheet";
 import { ErrorNote, PageHeading } from "@/components/ops/primitives";
 import { buttonVariants } from "@stats47/components";
 import { AGENT_MODEL_SOURCES, agentModelCatalog } from "@/lib/server/agent-models";
+import { agentMemories } from "@/lib/server/agent-memory";
+import { claudeUsage } from "@/lib/server/claude-usage";
 import { hasError } from "@/lib/server/state-io";
+import { datasetDir } from "../../../../../config/datasets.mjs";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "エージェントとモデル — stats47 admin" };
 
 /**
- * /ops/agents — agent / skill / CI 無人実行 / backlog-loop がどのモデルで動くかを一覧する画面。
+ * /ops/agents — agent / skill / CI 無人実行 / backlog-loop がどのモデルで動き、いくら使っているかを一覧する画面。
  * 読み取り専用。表示のたびに正本 (frontmatter・workflow・routing policy) を読む。
+ * CI の無人実行の費用は model-usage の集計 (usage.ci) を合計の唯一の出どころにする。claude-usage の日次の推移は同じ run の
+ * 時系列で、合計は出さない。run の一覧は CI の無人実行の行の詳細に置く。末尾にエージェントが読む記憶 (.claude/memory) を置く。
  * モデルや effort を変えるときは `.claude/rules/model-prompting.md` の canary 比較を通してから。
  */
 
@@ -58,6 +64,8 @@ const firstSentence = (s: string) => {
   return cut.length > 90 ? `${cut.slice(0, 90)}…` : cut;
 };
 
+const dayShort = (d: string) => d.slice(5);
+
 export default async function AgentsPage({ searchParams }: { searchParams: Promise<{ model?: string }> }) {
   const { model: modelFilter } = await searchParams;
   const v = agentModelCatalog();
@@ -86,10 +94,19 @@ export default async function AgentsPage({ searchParams }: { searchParams: Promi
   const subCost = (usage?.agents ?? []).reduce((n, a) => n + a.costUsd, 0);
   const mainCost = (usage?.main ?? []).reduce((n, m) => n + m.costUsd, 0);
   const ciCost = (usage?.ci ?? []).reduce((n, c) => n + c.costUsd, 0);
+  const cu = claudeUsage();
+  const memories = agentMemories();
+  const daily = hasError(cu) ? [] : cu.daily;
+  const ranges = [
+    { label: "全期間", last: daily.length },
+    { label: "直近 30 日", last: 30 },
+  ];
 
   return (
     <>
-      <PageHeading title="エージェントとモデル" source={AGENT_MODEL_SOURCES} />
+      <PageHeading title="エージェントとモデル" source={`${AGENT_MODEL_SOURCES} + ${datasetDir("claude.usage")}/history.csv + ${datasetDir("agent.memory")}/*.md`}>
+        <p className="max-w-4xl text-sm text-muted-foreground">どのエージェント・スキル・CI の無人実行が、どのモデルでいくら動いているか。</p>
+      </PageHeading>
         <Grid min="sm">
           <StatCard label="エージェント" icon={<BotIcon />} value={v.agents.length} sub={models.map((m) => `${m} ${countBy(m)}`).join("・")} />
           <StatCard label="スキル" icon={<PuzzleIcon />} value={v.skills.length} sub={`担当 agent のモデルが引けない ${unowned}`} tone={unowned ? "warn" : "good"} />
@@ -154,6 +171,32 @@ export default async function AgentsPage({ searchParams }: { searchParams: Promi
             使用量の集計がまだ無い。<code className="font-mono text-xs">npm run model-usage:collect &amp;&amp; npm run model-usage:report</code> を実行してから再読み込みする。
           </p>
         )}
+
+        {daily.length >= 3 ? (
+          <Grid min="lg">
+            <TrendChart
+              title="CI の無人実行の費用の推移"
+              icon={<CircleDollarSignIcon />}
+              description={`日次 (${daily.length} 日・USD。合計は上の「CI の無人実行」)`}
+              data={daily}
+              xKey="date"
+              series={[{ key: "cost", label: "費用 (USD)" }]}
+              valueFormat="decimal"
+              kind="bar"
+              ranges={ranges}
+            />
+            <TrendChart
+              title="CI で生成した件数の推移"
+              icon={<BotIcon />}
+              description="日次・items の合計"
+              data={daily}
+              xKey="date"
+              series={[{ key: "items", label: "件数" }]}
+              kind="bar"
+              ranges={ranges}
+            />
+          </Grid>
+        ) : null}
 
         <div className="flex flex-wrap gap-2">
           <Link href="/ops/agents" className={buttonVariants({ variant: !modelFilter ? "default" : "outline", size: "sm" })}>
@@ -266,14 +309,43 @@ export default async function AgentsPage({ searchParams }: { searchParams: Promi
           />
         </Section>
 
-        <Section id="ci" title="CI の無人実行 (claude --model)" count={v.ciRuns.length}>
+        <Section
+          id="ci"
+          title="CI の無人実行 (claude --model)"
+          count={v.ciRuns.length}
+          note="workflow を押すと、その実行 1 回ごとの費用・件数・所要時間を開く。件数を上げる判断はこの実測に基づく (行数が少ないうちは粒度が粗い)。"
+        >
           <DataTable columns={["ワークフロー", "モデル", "effort", "直近の実測"]}>
             {v.ciRuns.map((r, i) => {
               const m = usage?.ci.find((c) => r.workflow.startsWith(c.workflow) || c.workflow.startsWith(r.workflow.replace(/-(daily|weekly)\.ya?ml$/, "")));
+              const runs = m && !hasError(cu) ? cu.runs.filter((x) => x.workflow === m.workflow) : [];
               return (
                 <Row key={`${r.workflow}-${i}`}>
                   <Cell nowrap>
-                    <code className="font-mono text-xs">{r.workflow}</code>
+                    {runs.length > 0 ? (
+                      <DetailSheet label={r.workflow} title={r.workflow} description={`実行 ${runs.length} 回の記録 (新しい順)`}>
+                        <SheetBlock title="実行ごとの実績">
+                          <DataTable columns={["日", "上限", "件数", "費用", "所要", ""]}>
+                            {runs.map((x, k) => (
+                              <Row key={`${x.date}-${k}`}>
+                                <Cell nowrap>{dayShort(x.date)}</Cell>
+                                <Cell nowrap muted>
+                                  {x.limit ?? "—"}
+                                </Cell>
+                                <Cell nowrap>{x.items ?? "—"}</Cell>
+                                <Cell nowrap>{usd(x.costUsd)}</Cell>
+                                <Cell nowrap muted>
+                                  {x.durationMs !== null ? `${Math.round(x.durationMs / 60000)} 分` : "—"}
+                                </Cell>
+                                <Cell nowrap>{x.isError ? <StatusBadge tone="bad">失敗</StatusBadge> : null}</Cell>
+                              </Row>
+                            ))}
+                          </DataTable>
+                        </SheetBlock>
+                      </DetailSheet>
+                    ) : (
+                      <code className="font-mono text-xs">{r.workflow}</code>
+                    )}
                   </Cell>
                   <Cell nowrap>{modelBadge(r.model)}</Cell>
                   <Cell nowrap muted>
@@ -369,6 +441,38 @@ export default async function AgentsPage({ searchParams }: { searchParams: Promi
             </DataTable>
           </Section>
         ) : null}
+
+        <Section id="memory" title="エージェントが読む記憶" count={hasError(memories) ? undefined : memories.length}>
+          {hasError(memories) ? (
+            <ErrorNote error={memories.error} />
+          ) : (
+            <DataGrid
+              columns={[
+                { id: "name", header: "名前", sortable: true },
+                { id: "type", header: "種類", sortable: true, nowrap: true },
+                { id: "description", header: "内容" },
+              ]}
+              rows={memories.map((e) => ({
+                id: e.relPath,
+                cells: [
+                  <span key="n" className="break-all font-medium">
+                    {e.name}
+                  </span>,
+                  e.type ? <span className="text-muted-foreground">{e.type}</span> : "",
+                  <span key="d" className="line-clamp-2 text-muted-foreground">
+                    {e.description}
+                  </span>,
+                ],
+                sort: [e.name, e.type ?? null, null],
+                search: `${e.name} ${e.description}`,
+                facet: e.type ?? "",
+              }))}
+              facets={[...new Set(memories.map((e) => e.type).filter((t): t is string => Boolean(t)))].map((t) => ({ value: t, label: t }))}
+              pageSize={20}
+              searchPlaceholder="名前・内容で絞り込み"
+            />
+          )}
+        </Section>
     </>
   );
 }

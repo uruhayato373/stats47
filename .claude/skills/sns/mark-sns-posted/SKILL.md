@@ -1,6 +1,6 @@
 ---
 name: mark-sns-posted
-domain: sns
+domain: channel
 description: 投稿済み SNS コンテンツを posts.json に記録しメディアファイルを削除する。Use when user says "投稿済みにする", "mark posted", "SNS投稿完了". テキスト/JSON はリモート R2 に保持.
 disable-model-invocation: true
 primary_agent: sns-metrics-sync
@@ -35,7 +35,7 @@ node packages/ops/src/sns/promote-scheduled-x.cjs --apply     # scheduled→post
 
 - X の実投稿 URL (`post_url`) が確認済みの行だけ昇格する。時刻超過だけの行は `HOLD` として保留する。
 - 週次運用では先に X 側で実投稿 URL を照合・記録し、その後に実行する。
-- **自動化 (2026-09-23〜)**: Mac の日次タスク (launchd `com.stats47.daily-task` の 23:40 の枠 → `scripts/scheduled/x-verify-posted.sh`) が
+- **自動化 (2026-09-23〜)**: `scripts/scheduled/x-verify-posted.sh` (2026-12-03 に SNS の保留で日次タスクの配線から外した。今は手で回す) が
   `node .claude/scripts/sns/verify-x-posted.cjs --record` で X の実投稿 URL を照合し、`.local/x-posted.jsonl` に残す
   (24 時間たっても見つからない予約は通知)。台帳への反映はコミット時に `--apply` を実行する (本文 1 行目が一致した
   scheduled 行を posted + status URL にする)。Threads は CI (`sns-verify-threads-posted.yml`) が台帳まで反映し、
@@ -58,7 +58,6 @@ contentType に応じたディレクトリを確認する:
 |---|---|
 | `x/` | `x` |
 | `instagram/` | `instagram` |
-| `tiktok/` | `tiktok` |
 | `note/` | `note` |
 
 ### 3. posts.json に記録
@@ -72,7 +71,7 @@ const now = new Date().toISOString();
 
 // 既存レコードがなければ新規 INSERT
 store.insert({
-  platform: '<platform>',       // 'x' | 'instagram' | 'tiktok' | 'note'
+  platform: '<platform>',       // 'x' | 'instagram' | 'note'
   domain: '<contentType>',      // 'ranking' | 'compare' | 'correlation'
   content_key: '<contentKey>',
   caption: '<caption.txt の内容>',  // あれば

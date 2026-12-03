@@ -2,7 +2,7 @@
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync, realpathSync } from "node:fs";
 import { isAbsolute, join, relative, resolve } from "node:path";
-import { BUSINESS_PLAN_M1_NOTE_PRODUCTS } from "@stats47/data-configs/business-plan";
+import { GEO_NOTE_PRODUCTS } from "@stats47/data-configs/products";
 import { ALL_PRODUCTS } from "../catalog/products";
 import { KINDLE_BOOKS } from "../channels/kindle/book-catalog";
 import { CANONICAL_ARTICLES } from "../channels/note/article-plan";
@@ -170,7 +170,7 @@ export function buildSalesCatalog(root: string, checkedAt: string, kindleVersion
     if (l.royaltyPlan === 70 && l.kuEnrolled === false) o.channels[0].blockers.push("70%設定は日本での70%収益を保証しない。Select未加入の条件で収益計画を再確認する");
     offers.push(o);
   }
-  for (const p of BUSINESS_PLAN_M1_NOTE_PRODUCTS) {
+  for (const p of GEO_NOTE_PRODUCTS) {
     const n = obj(notes[p.articleKey]), url = str(n.url), dir = `.local/geo-products/${p.articleKey}`;
     const o: SalesOffer = { id: p.id, title: str(n.title) || p.title, kind: "article", catalogStatus: p.status, scope: p.readerOutcome,
       free: false, candidate: !url, buildStatus: "missing", artifactDirectory: existsSync(join(root, dir)) ? dir : null,

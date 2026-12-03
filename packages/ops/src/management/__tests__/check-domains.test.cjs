@@ -9,7 +9,7 @@ const { checkDomains, checkOwners, checkDocuments, documentDomain, frontmatterDo
 const ROOT = path.resolve(__dirname, "../../../../..");
 const always = { pageExists: () => true, pathExists: () => true };
 const kinds = { navKinds: { actions: "要対応", results: "成果" } };
-const domain = (over = {}) => ({ id: "plan", label: "計画", role: "決める", nav: [{ label: "今週", href: "/todo?f=weekly", kind: "actions" }], ...over });
+const domain = (over = {}) => ({ id: "plan", label: "計画", role: "決める", nav: [{ label: "今週", href: "/plan/week", kind: "actions" }], ...over });
 
 test("正本の domains.json は error 0 で、全領域とメニュー項目を検査する", () => {
   const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, DOMAINS), "utf8"));
@@ -39,7 +39,7 @@ test("navKinds に無い画面の種類・href と channels の両持ち・id �
   const cfg = {
     ...kinds,
     domains: [
-      domain({ nav: [{ label: "x", href: "/a", kind: "unknown" }, { label: "y", href: "/b", channels: "sns", kind: "actions" }] }),
+      domain({ nav: [{ label: "x", href: "/a", kind: "unknown" }, { label: "y", href: "/b", channels: "social", kind: "actions" }] }),
       domain({ label: "計画2" }),
     ],
   };
@@ -51,16 +51,29 @@ test("navKinds に無い画面の種類・href と channels の両持ち・id �
 
 // 意図: レビュー (週次・月次) のような固定の枝は children で持つ。子のページ実在と href 重複も葉と同じに検査する
 test("children の枝は子ごとにページ実在と href 重複を検査し、空の枝と href の両持ちを error にする", () => {
-  const branch = { label: "レビュー", kind: "results", children: [{ label: "週次", href: "/r/weekly" }, { label: "月次", href: "/r/monthly" }] };
+  const branch = { label: "レビュー", kind: "results", children: [{ label: "週次", href: "/plan/r/weekly" }, { label: "月次", href: "/plan/r/monthly" }] };
   assert.deepEqual(checkDomains({ ...kinds, domains: [domain({ nav: [branch] })] }, always).errors, []);
-  const missing = checkDomains({ ...kinds, domains: [domain({ nav: [branch] })] }, { ...always, pageExists: (h) => h !== "/r/monthly" });
+  const missing = checkDomains({ ...kinds, domains: [domain({ nav: [branch] })] }, { ...always, pageExists: (h) => h !== "/plan/r/monthly" });
   assert.match(missing.errors.join("\n"), /レビュー > 月次: 管理画面のページが無い/);
   const bad = checkDomains(
-    { ...kinds, domains: [domain({ nav: [{ ...branch, children: [] }, { ...branch, label: "両持ち", href: "/x" }, { label: "重複", href: "/r/weekly", kind: "actions" }] })] },
+    { ...kinds, domains: [domain({ nav: [{ ...branch, children: [] }, { ...branch, label: "両持ち", href: "/plan/x" }, { label: "重複", href: "/plan/r/weekly", kind: "actions" }] })] },
     always,
   ).errors.join("\n");
   assert.match(bad, /children が空/);
   assert.match(bad, /どれか 1 つだけ/);
+});
+
+// 意図: どの領域の画面かを URL で決め、メニューはその並びを表示するだけにする (2026-12-03 オーナー決定)。
+// URL の先頭と所属がずれた項目を足すと、置き場の迷いが再び生まれる
+test("項目の URL の先頭が領域 id と違えば error にし、クエリ付き・領域の根の URL は通す", () => {
+  const nav = [
+    { label: "根", href: "/plan", kind: "actions" },
+    { label: "クエリ", href: "/plan/week?t=high", kind: "actions" },
+    { label: "よそ", href: "/strategy/reviews/weekly", kind: "results" },
+  ];
+  const text = checkDomains({ ...kinds, domains: [domain({ nav })] }, always).errors.join("\n");
+  assert.match(text, /よそ: URL の先頭が領域 id \(plan\) と違う: \/strategy\/reviews\/weekly/);
+  assert.doesNotMatch(text, /根|クエリ/);
 });
 
 test("documents が未知の領域を指したら error にする", () => {

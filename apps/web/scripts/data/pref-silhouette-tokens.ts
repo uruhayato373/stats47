@@ -102,7 +102,7 @@ export interface PrefCardRatioSpec {
  * - 45 : IG フィード縦 (4:5)
  * - 11 : IG 正方形
  * - 916: IG リール / ストーリーズ (9:16)
- * - 169: YouTube / 横長 (16:9)
+ * - 169: 横長 (16:9)
  */
 export const PREF_CARD_RATIOS = {
   ogp: { width: 1200, height: 630, margin: 1.45, labelFs: 54, brandFs: 26 },

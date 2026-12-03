@@ -92,11 +92,13 @@ skill、agent、prompt、READMEへ複製しない。
 | GSC カバレッジ是正キューの異常 | `coverage-alert,auto-generated` | `.github/workflows/fetch-metrics-weekly.yml` |
 | ページ肥大化・重複・速度の週次監査でerror違反 | `page-quality-alert,auto-generated` | `.github/workflows/quality-suite-weekly.yml` の page-quality job |
 | ページ UI の週次確認 (新しく出た UI 違反 + スクショを見た agent の指摘。直すものはバックログへカード化) | `ui-review-alert,auto-generated` | `.github/workflows/quality-suite-weekly.yml` の page-quality job |
-| 予約中の SNS 投稿画像の週次確認 (機械検査 + 画像を見た agent の指摘) | `sns-review-alert,auto-generated` | Mac の日次タスク (launchd `com.stats47.daily-task`) が日曜に呼ぶ `scripts/scheduled/sns-image-review.sh` (X / Threads の画像がこの Mac にしか無いため CI ではない) |
+| 予約中の SNS 投稿画像の週次確認 (機械検査 + 画像を見た agent の指摘) | `sns-review-alert,auto-generated` | `scripts/scheduled/sns-image-review.sh` (X / Threads の画像がこの Mac にしか無いため CI ではない)。2026-12-03 に SNS の保留で日次タスクの配線から外した。再開するときは日次タスクの朝の枠へ戻す |
 | GSC週次レビュー・候補判断・次週計画の接続異常 | `gsc-cycle-alert,auto-generated` | `.github/workflows/gsc-operations-cycle-weekly.yml` |
 | 週次・月次レビューと計画の期限切れ・必須見出しの欠落・申し送りの行き先なし (振り返りの段の停止) | `review-cadence-alert,auto-generated` | `.github/workflows/review-cadence-guard.yml` |
 | 国土数値情報カタログの更新検知 | `ksj-catalog,auto-generated` | `.github/workflows/ksj-catalog-monthly.yml` |
 | 本番デプロイ後スモークテスト (health check / Playwright) の失敗 | `post-deploy-alert,auto-generated` | `.github/workflows/post-deploy-smoke.yml` |
+
+定期監視の domain alert は、日付ごとに Issue を増やさず「1障害=1 open Issue」とし、タイトルへ日付を入れず最新の本文へ置換する。正常復帰を検知した実行で自動 Close する。PR では `npm run test:alert-lifecycle` がこの契約を検査する。PSI・GSC URL Inspection・Cloudflare の生 snapshot は `npm run state:snapshots:prune` でそれぞれ最新 1・7・30 件に限定し、`history.csv`、`LATEST`、queue、台帳は削除しない。
 
 **アラート workflow は自分のラベルを同じ step で ensure する** (`gh label create <name> --force 2>/dev/null || true` → `gh issue create`)。ラベルが未登録だと `gh issue create` が `could not add label` で落ち、**通知が 1 度も飛ばない**。2026-08-12 に `rakuten-alert` 未登録でこれが起き、楽天同期が 9 日間死んでいたことを誰も知らなかった (ログの最終行も真因ではなくラベルエラーになり原因を隠す)。機械検査は `.claude/scripts/lib/__tests__/alert-issue-lifecycle.test.cjs` が workflow を glob で走査して行う。
 
@@ -183,7 +185,7 @@ updated: 2026-MM-DD
 - backlog のカードは tier セクション（🔴🟡🟢🟣）の中に置き、`タグ:` 行（カテゴリ/種類/実行/検証/起票/期日）を付ける。タグ無しは分類待ちとして検査が集計する。
 - 実行中のカードには完了条件を本文に付ける。外部変更や破壊的操作には停止条件・禁止・承認境界も付ける。作業中は `[進行中]` を立てる。
 - 月次・週次計画はカードのIDを参照し、タグや詳細を複製しない。
-- 領域と構え: 優先順位の正典は領域の台帳 `data/business/domain-stances.json` (構えの考え方は `docs/00_プロジェクト管理/02_収益化戦略.md` §5)。backlog の `[領域:]`・月次 `focus_domains`・週次 Must の整合は `strategy-lanes.cjs` が DG073〜078 で検査する (管理画面 `/strategy/lanes`)。
+- 領域と構え: 優先順位の正典は領域の台帳 `data/business/domain-stances.json` (構えの考え方は `docs/00_プロジェクト管理/02_事業戦略.md` §5)。backlog の `[領域:]`・月次 `focus_domains`・週次 Must の整合は `strategy-lanes.cjs` が DG073〜078 で検査する (管理画面 `/strategy/lanes`)。
 - 完了・撤退・supersededはカードまたは行を削除し、Git履歴へ委ねる。
 - カードには未完了の行動だけを書く。済んだ作業の経緯 (何日に何をした・どのコミットで入れた) は書かず、「済み」は 1 行の要約に留める。backlog.md が 1 ファイルの上限 (1 MiB) の 9 割を超えると DG085、1 枚が 8KB を超えると DG086 が警告する (`docs-governance.json` の `todo.sizeBudget`)。上限を超えると、起票した人だけでなく作業ツリー全体のコミットが止まる。
 
@@ -246,7 +248,7 @@ Claude Code は `CLAUDE.md` と、`.claude/rules/*.md` のうち frontmatter `pa
 | `blog-data-schema.md` | ブログ data/*.json の統一 schema・3 点セット系譜・wave 命名 | 同上 |
 | `blog-svg-chart-standards.md` | ブログ SVG チャート (svg-builder カタログ・サイズ gate) | packages/svg-builder・contents/blog data |
 | `chart-image-copy.md` | 4媒体の統計画像内テキスト最小化・冗長説明の再混入防止 | admin型見本・Remotion・svg-builder・画像生成 |
-| `sns-content-standards.md` | SNS 投稿 (X/IG/YouTube pilot/note) の企画・生成・投稿・計測。管理コンソールは `npm run admin` (skill `/admin-console`) | scripts/sns・skills/sns・apps/remotion・admin |
+| `sns-content-standards.md` | SNS 投稿 (X/IG/Threads/note) の企画・生成・投稿・計測。管理コンソールは `npm run admin` (skill `/admin-console`) | scripts/sns・skills/sns・apps/remotion・admin |
 | `buzz-map-standards.md` | 日本地図×統計のバズカード (型A〜E・spec・カタログ) | remotion buzz-map・skills/sns/buzz-map |
 | `analytics-event-standards.md` | GA4 計装イベント追加・変更 (custom dimension 登録台帳) | apps/web/src/lib/analytics |
 | `admin-ui.md` | 管理画面 apps/admin の UI 規約 (Tailwind v4・shadcn 公式部品・組み立て部品・parity/debt 検査) | apps/admin・scripts/admin-ui |
@@ -257,7 +259,7 @@ Claude Code は `CLAUDE.md` と、`.claude/rules/*.md` のうち frontmatter `pa
 | `ogp-image-standards.md` | OGP / リンクカード / note カバー画像の生成・差分反映 | features/ogp・scripts/ogp・skills/image-prompt |
 | `r2-storage-design.md` | snapshot 追加・変更・R2 キー設計・保持ポリシー | packages/r2-storage・skills/db/push-r2 等 |
 | `shared-business-policy.md` | 3プロジェクト共通事業方針(HARM)の同期・検証・管理画面表示 (正本はObsidian vault) | .claude/shared-policy・apps/admin/app/strategy/policy |
-| `page-quality-standards.md` | ページ肥大化・重複・速度の継続監視 (変更時代表URL/週次全URL、PSI/Cloudflare監視とは別系統) | .claude/scripts/page-quality・apps/admin/app/quality/page-audit |
+| `page-quality-standards.md` | ページ肥大化・重複・速度の継続監視 (変更時代表URL/週次全URL、PSI/Cloudflare監視とは別系統) | .claude/scripts/page-quality・apps/admin/app/site/page-audit |
 | `data-storage.md` | データの置き場の規則 (DB は `data/`・設定は `config/`・カタログと検査・置き場を移す手順) | .claude/skills・state・todo・docs |
 | `gis-data.md` | 国土数値情報 (KSJ) GIS の取り込み・管理 (台帳 geo.ksj-datasets / ライセンス境界) | packages/gis・skills/gis |
 | `recorded-measurement-first.md` | ログインが要る計測は週次 (土曜) に Mac が記録し、セッションではブラウザで取りに行かず記録から判断する (hook が止める) | skills/{ads,analytics,management,product,sns,note}・計測/ASP系 agent・scripts/{measurement,ads,note,gsc,kdp}・計測の data |

@@ -36,6 +36,15 @@ paths:
 6. **ページに生のカード・表・style を増やさない。** 生の `card` / `badge` クラス・`<table>`・`style={{…}}`・`text-[11px]` などの任意値・`<details>`・リンクとして描く Button は
    `.claude/config/admin-ui-debt-baseline.json` (縮小専用・全項目 0) を超えると止まる。
 
+## 表示する文 (2026-12-03 オーナー指摘)
+
+管理画面は人が読む画面なので、本文と表のセルには判断に要る最小限の文だけを置く。
+
+- **カード ID・日付・事業戦略の節番号・決定の出典を、本文や表のセルに書かない。** ID は題名のリンク (やることは `/plan/backlog?id=<ID>`) にし、出典と決めた日は詳細に回す。
+- **表は判断に要る列だけにする。** 条件・補足・関連カード・出典は、行を押すと右から開く詳細のパネル (`@stats47/components` の Sheet) に置く。見本は「領域と構え」(`app/strategy/lanes/page.tsx` と `components/strategy/lane-detail.tsx`)。
+- **画面の冒頭はその画面が答える問いを 1 文で書く。** 決まりや使い方の説明はページの末尾に置く。
+- **台帳の文をそのまま画面に出す場合は、台帳で表示用の短い文と記録を分ける。** 構えの台帳 (`domain-stances.json`) は狙い (1 文・60 字まで)・補足 (`notes`)・関連カード (`refs`)・出典 (`basis`) に分け、狙い・条件・補足に ID・日付・節番号・出典が入ると `strategy-lanes.cjs` の `displayTextProblems` が DG073 で止める。
+
 ## 機械検査
 
 | コマンド | 内容 |

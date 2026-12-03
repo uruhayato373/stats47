@@ -47,15 +47,25 @@ Act        : close で learnings 記録 → 次施策へフィードバック
 
 ```
 proposed → running → measuring → done
-    ↓         ↓          ↓
-abandoned  abandoned  running (re-measure)
+    ↓         ↓  ↕       ↓  ↕
+abandoned  abandoned paused (保留) → running / done / abandoned
 ```
 
 - **proposed**: 候補として作成済み、まだ実行していない
 - **running**: 実行中（started_at 記録）
 - **measuring**: 計測中（baseline と比較可能）
+- **paused**: 保留。続けるか打ち切るかの判断待ち（理由と次の確認日を history と `next_check_date` に書く）
 - **done**: 学びを記録して完了
 - **abandoned**: 中止（理由を history に記録）
+
+**台帳への書き込みは必ず `.claude/scripts/lib/experiments-state.mjs` の関数を通す**（`addExperiment`・`updateExperiment`・`transitionStatus`）。
+書く前に台帳の schema で形を確かめ、合わなければ書かない。`experiments.json` を Edit tool や手で直接書き換えない（状態の遷移の規則と形の検査を飛ばすため）。
+
+### 収益化の pilot
+
+収益化の pilot は、`pilot` 欄を持つ実験として同じ台帳に置く（2026-12-03 に `pilot-board.json` を統合）。`pilot` 欄には
+`route`（事業戦略のどの経路の検証か）・`schedule`（開始日と窓の日数、または判定日を引く施策・実験）・`metrics`（判定に使う指標）・
+`criteria`（合格と撤退の基準。オーナーが決めた値だけ）を書く。管理画面の「実験と pilot」と経営状況の判断ゲート「商品横展開」がこれを読む。
 
 ## サブモードの実行手順
 
@@ -93,7 +103,7 @@ abandoned  abandoned  running (re-measure)
    a. action 名と参照ファイル（`reference`）を表示
    b. 残 URL / sub-items を 1 つずつ surface
    c. ユーザーに完了確認を取る（「完了」「スキップ」「中止」）
-   d. 完了した項目を pending から削除（Edit tool で `experiments.json` を更新、history にも `manual_action_completed` エントリを追記）
+   d. 完了した項目を pending から削除（`updateExperiment` で `pending_user_actions` を書き換え、history にも `manual_action_completed` エントリを追記）
 4. 残作業がなくなれば「pending 作業はすべて完了。次は `/nsm-experiment measure` で効果計測に移れます」と誘導
 
 ### propose: 候補提案
@@ -105,7 +115,7 @@ abandoned  abandoned  running (re-measure)
 5. 各候補を rubric で採点（インパクト 40% / 工数 30% / 学習価値 20% / 確実性 10%）
 6. 加重合計降順で上位 3-5 件を表示
 7. ユーザーに「どれを experiments.json に追加するか」尋ねる
-8. 採用する候補を Write/Edit で `data/business/experiments.json` に追加。id は `EXP-NNN` 形式で連番（`experiments-state.mjs` の `addExperiment` を使うか、JSON を直接編集）
+8. 採用する候補を `experiments-state.mjs` の `addExperiment` で `data/business/experiments.json` に追加する。id は `EXP-NNN` 形式で連番（関数が採番する）。収益化の pilot なら `pilot` 欄も渡す
 
 **出力例**:
 ```
@@ -171,7 +181,7 @@ abandoned  abandoned  running (re-measure)
 
 ## 担当外
 
-- **NSM 定義の変更**: `docs/00_プロジェクト管理/02_収益化戦略.md` の更新は `/north-star-metric` スキルの担当
+- **NSM 定義の変更**: `docs/00_プロジェクト管理/02_事業戦略.md` の更新は `/north-star-metric` スキルの担当
 - **コンテンツそのものの編集**: blog-editor / theme-component-builder 配下のスキルが担当
 - **週次レポート生成**: `/weekly-review` の担当（本スキルは experiments-state を提供するのみ）
 
@@ -232,6 +242,6 @@ abandoned  abandoned  running (re-measure)
 - `reference/definition.md` — NSM 定義と目標値のサマリ
 - `reference/playbook.md` — 実験パターンカタログ
 - `reference/rubric.md` — 優先順位評価軸
-- `docs/00_プロジェクト管理/02_収益化戦略.md` — NSM の完全な定義
+- `docs/00_プロジェクト管理/02_事業戦略.md` — NSM の完全な定義
 - `.claude/scripts/lib/experiments-state.mjs` — state 実装
 - `packages/ops/src/metrics/metrics-reader.mjs` — 計測実装

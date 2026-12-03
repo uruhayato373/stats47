@@ -3,18 +3,6 @@ import { buildAffiliateOfferQueues } from "./affiliate-offer-core.mjs";
 export const AFFILIATE_PORTFOLIO_SCHEMA_VERSION = 1;
 export const REQUIRED_GA4_SCHEMA_VERSION = 3;
 
-export function evaluateAffiliatePortfolioFreshness(state, nowIso, maxAgeDays = 10) {
-  if (!state) return { status: "blocked", ageDays: null, reasons: ["affiliate-portfolio-state-missing"] };
-  const generated = Date.parse(state.generatedAt ?? "");
-  const now = Date.parse(nowIso ?? "");
-  if (!Number.isFinite(generated) || !Number.isFinite(now)) {
-    return { status: "blocked", ageDays: null, reasons: ["affiliate-portfolio-generated-at-invalid"] };
-  }
-  const ageDays = Math.floor((now - generated) / 86400000);
-  const reasons = ageDays > maxAgeDays ? [`affiliate-portfolio-state-stale(${ageDays}d>${maxAgeDays}d)`] : [];
-  return { status: reasons.length === 0 ? "ready" : "blocked", ageDays, reasons };
-}
-
 function ratio(numerator, denominator) {
   return denominator > 0 && numerator != null ? numerator / denominator : null;
 }

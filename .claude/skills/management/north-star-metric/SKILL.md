@@ -24,11 +24,11 @@ stats47 は都道府県統計データの可視化サイト。以下の特性を
 
 - **プロダクト**: 47都道府県の統計ランキング・チャート・比較を無料提供
 - **ビジョン**: 「統計で見る都道府県」— 統計データを分かりやすく可視化し、データリテラシー向上に貢献
-- **収益モデル**: アフィリエイト + 商品 (現行 NSM は週次収益。正典 `docs/00_プロジェクト管理/02_収益化戦略.md` §1)
+- **収益モデル**: アフィリエイト + 商品 (現行 NSM は週次収益。正典 `docs/00_プロジェクト管理/02_事業戦略.md` §1)
 - **ユーザー**: 統計好き一般層、学生、ライター、メディア関係者
 - **技術基盤**: Next.js + Cloudflare（運用コスト極小）
 - **運営**: 個人開発
-- **成長チャネル**: SEO、SNS（X/Instagram、YouTube通常動画pilot）、note.com。TikTokは撤退
+- **成長チャネル**: SEO、SNS（X/Instagram）、note.com。TikTok・YouTubeは撤退
 
 ## North Star Metric の要件
 
@@ -163,18 +163,18 @@ NSM を駆動する 3-5 の Input Metrics を定義する。各 Input Metric は
 
 ### Step 6: SSOTとTODOへ反映する
 
-NSM定義・Input Metrics・意思決定ゲートは `docs/00_プロジェクト管理/02_収益化戦略.md` へ直接反映する。
+NSM定義・Input Metrics・意思決定ゲートは `docs/00_プロジェクト管理/02_事業戦略.md` へ直接反映する。
 未完了の計測・改善だけを `.claude/todo/improvements.md` へ具体化する。レビュー全文は保存しない。
 週次snapshotは `data/nsm/weekly-snapshots/{YYYY-Www}.json` を継続使用する。
 
 ### Step 7: 変遷を確認する
 
-`git log -p -- docs/00_プロジェクト管理/02_収益化戦略.md` と週次snapshotを参照する。
+`git log -p -- docs/00_プロジェクト管理/02_事業戦略.md` と週次snapshotを参照する。
 
 ## 参照
 
 - `docs/02_実装計画/00_INDEX.md` — 実装計画の現在地
-- `docs/00_プロジェクト管理/02_収益化戦略.md` — NSM・先行指標・意思決定ゲート
+- `docs/00_プロジェクト管理/02_事業戦略.md` — NSM・先行指標・意思決定ゲート
 - `docs/00_プロジェクト管理/01_プロジェクト定義.md` — プロジェクト概要・ビジョン
 - `.claude/skills/management/weekly-plan/SKILL.md` — 週次計画（NSM 統合先）
 - `.claude/skills/management/growth-loops/SKILL.md` — 成長ループ分析

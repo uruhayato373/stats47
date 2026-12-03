@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "channel": "kdp",
+  "month": "2026-09",
+  "coverage": [
+    {
+      "start": "2026-09-03",
+      "end": "2026-09-30",
+      "observedAt": "2026-12-02T10:46:09.609Z"
+    }
+  ],
+  "rows": [
+    {
+      "date": "2026-09-13",
+      "channel": "kdp",
+      "productId": "K-S2-03",
+      "kind": "free-orders",
+      "quantity": 0,
+      "finality": "provisional",
+      "marketplace": "Amazon.co.jp",
+      "observedAt": "2026-12-02T10:46:09.609Z"
+    },
+    {
+      "date": "2026-09-13",
+      "channel": "kdp",
+      "productId": "K-S2-03",
+      "kind": "paid-orders",
+      "quantity": 1,
+      "finality": "provisional",
+      "marketplace": "Amazon.co.jp",
+      "observedAt": "2026-12-02T10:46:09.609Z"
+    },
+    {
+      "date": "2026-09-13",
+      "channel": "kdp",
+      "productId": "K-S2-03",
+      "kind": "royalty-estimate",
+      "amountYen": 159,
+      "finality": "provisional",
+      "marketplace": "Amazon.co.jp",
+      "observedAt": "2026-12-02T10:46:09.609Z"
+    }
+  ]
+}

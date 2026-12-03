@@ -8,7 +8,7 @@ test("調査カタログをテーマで絞り込み、公式出典を確認で�
       response.url().endsWith("/api/research/dashboard-catalog") &&
       response.ok()
   );
-  await page.goto("/research");
+  await page.goto("/data/research");
   await catalogResponse;
 
   await expect(

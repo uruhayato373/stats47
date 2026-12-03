@@ -1,4 +1,4 @@
-import type { GeoSourceField } from '@stats47/data-configs/business-plan';
+import type { GeoSourceField } from '@stats47/data-configs/geo';
 
 export function visibleGeoSourceFields(
   fields: GeoSourceField[],

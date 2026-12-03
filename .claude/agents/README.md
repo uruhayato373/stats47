@@ -2,7 +2,7 @@
 
 `.claude/agents/` に定義されたサブエージェント群。Agent tool の `subagent_type` または直接起動で利用する。
 
-**現在61体（READMEを除く実ファイル数）**。ドメイン × フェーズで責務を分け、各agentに
+**現在60体（READMEを除く実ファイル数）**。ドメイン × フェーズで責務を分け、各agentに
 `name` / `description` / `model` / `Output Contract`を必須化している。件数とprompt契約は
 `check-agent-skill-consistency.cjs`が機械検査する。
 
@@ -18,17 +18,18 @@
 
 `task-router` は agent ファイルではなく **skill** (`.claude/skills/management/task-router/SKILL.md`)。 Claude が内部参照 (`user-invocable: false`) で agent / skill 選択に利用。 全 agent から呼ばれる dispatcher なので Tier 0 として明示する。
 
-## Tier 1: Strategy / Planning (7 体)
+## Tier 1: Strategy / Planning (8 体)
 
 | agent | 領域 | role | 派生元 |
 |---|---|---|---|
-| `strategy-advisor` | strategy | 週次 PDCA・NSM・事業計画SSOT/Go-Pivot-Stop・批判的 review (knowledge / triage は分離)。skill `/business-plan-operate` | 既存拡張 |
+| `strategy-advisor` | strategy | 週次 PDCA・NSM・KPI 定義/Go-Pivot-Stop・批判的 review (knowledge / triage は分離)。skill `/business-plan-operate` | 既存拡張 |
 | `backlog-processor` 🆕 | plan | `.claude/todo/{05,06,01}` を分類して処理し、**機械ゲートを通ったものだけ**行削除する消化ループの主体。証拠は `.claude/state/backlog-loop/ledger.json` に残り、gate 無しの削除は verify が exit 1 で止める。04 は触らない (improvement-triage の排他 write)。正典 `.claude/rules/backlog-loop.md`、skill `/process-backlog` | 2026-08-17 新設 |
 | `backlog-solver-hard` 🆕 | plan | backlog-loop の難物 (impl-large / indicator-expansion / sonnet が失敗した案件) を **1 起動 1 件**で解く。CI の run 本体は sonnet 固定なので、上位モデル (fable) は本 agent への委譲でのみ使う | 2026-08-17 新設 |
 | `todo-curator` 🆕 | plan | `.claude/todo` の台帳を**整える** (消化ではない)。01 受信箱の triage、期限超過・鮮度切れの棚卸し提案、`todo-standards.md` の整合維持、台帳外に散った TODO の回収。**行削除はしない** (gate 証拠付きの backlog-loop CI が専権)、04 も触らない | 2026-08-18 新設 |
 | `knowledge-curator` 🆕 | ops | 失敗・学びの記録 + auto memory 整理 | strategy-advisor 分離 |
 | `improvement-triage` 🆕 | plan | 改善バックログ整理 + status 更新 (`.claude/todo/improvements.md` 排他 append) | strategy-advisor 分離 |
 | `blog-seo-strategist` 🆕 | site | ブログSEO拡充戦略の戦略ハブ (施策 done/todo 台帳 + 型配分 + 四半期再学習)。真実源 `data/blog/seo-strategy.json`。実行は trend-scout(記事)/ranking-expander(ランキング)/gsc-analyst(KPI)/improvement-triage(effect) に委譲。戦略全文は本 agent §戦略コンテキスト (旧 docs/02 doc 15 を統合し SSOT を .claude に一本化) | 2026-07-12 新設 |
+| `growth-orchestrator` 🆕 | strategy | AdSense のページ種別ごとの収益から今週張る施策 (ランキング・ブログ・市区町村・テーマ・都道府県・SEO・家計調査) を最大 2 つ選び、担当の agent へ渡す週次ループ。表は決定的な `.claude/scripts/metrics/growth-levers.mjs`、重い文章は NotebookLM・ローカル AI・Codex へ回す。skill `.claude/skills/management/growth-levers/SKILL.md` | 2026-12-02 新設 |
 | `theme-portfolio-manager` 🆕 | data | テーマ群 (22) のポートフォリオ管理ハブ (blog-seo-strategist のテーマ版)。テーマ別 GSC/GA4/データ品質を評価し keep/improve/merge/split/rename/retire を実測根拠つきで判定、実験 baseline/効果測定を台帳管理。真実源 `data/themes/{portfolio,experiments}.json` (validator: `.claude/scripts/themes/validate-theme-state.mjs`)。実行は theme-researcher(調査)/theme-designer(カタログ設計)/improvement-triage(effect ラベル・排他 writer) に委譲。判定基準の正典 = `.claude/skills/theme/manage-theme-portfolio/reference/theme-taxonomy-reorganization.md`、運用設計 = `.claude/skills/theme/manage-theme-portfolio/reference/テーマポートフォリオ運用.md` | 2026-07-13 新設 |
 
 ## Tier 2: Data / Infra
@@ -57,7 +58,7 @@
 | `chart-author` 🆕 | site | SVG / Remotion チャート生成 (blog / note 共通) | blog-editor + note-manager 分離 |
 | `blog-critic` 🆕 | site | expert review / panel review | blog-editor 分割 |
 | `analysis-critic` 🆕 | site | 問いの分析の点検 (plan: 結論を見ない確認項目 / refute: 反証)。read-only | 2026-11-06 新設 |
-| `note-manager` | product | note.com 公開LC / 公開URLトラッキング (本文SSOT=R2、editorialメタ/URL=git TS note-catalog、派生indexは手編集禁止。`/content/note`で運用確認。chartはchart-authorへ委譲) | 既存縮退 |
+| `note-manager` | product | note.com 公開LC / 公開URLトラッキング (本文SSOT=R2、editorialメタ/URL=git TS note-catalog、派生indexは手編集禁止。`/channel/note`で運用確認。chartはchart-authorへ委譲) | 既存縮退 |
 | `note-critic` 🆕 | product | note 記事 (A/B/C/D シリーズ) の意味レビュー専任。read-only、verdict を review.md に書き出す。blog-critic の note 版 | 2026-06-22 新設 |
 | `ranking-content-author` 🆕 | data | ranking ページの ai-content (考察/地域傾向/FAQ/県別解説) 生成・是正 + 決定的ゲート (audit-ai-content.mjs)。生成は image-prompt-curator/data-ingester から移管 | 2026-06-21 新設 |
 | `ranking-content-critic` 🆕 | data | ranking ai-content の意味レビュー (重複/読者価値/トーン)。read-only、修正は author に委譲。blog-critic の ranking 版 | 2026-06-21 新設 |
@@ -65,9 +66,7 @@
 ## Tier 4: SNS (primary 4 体 + trend-scout / strategy-advisor が SNS 責務を兼務)
 
 > SNS 実行規約の正典は `.claude/rules/sns-content-standards.md` (チャネル戦略・頻度・雛形・投稿台帳)。
-> 現行チャネル: **IG (主力・10K)** / **X (自動化 1-2K)** / **note (衛星)** / **YouTube (6週間・通常動画3本の限定 pilot)**。TikTok は撤退恒久。
-> YouTube pilot は専任 agent を復活させない。`strategy-advisor` が実験を所有し、`article-writer` が構成・台本、
-> `chart-author` が図表素材、`sns-metrics-sync` が計測を担当する。最終編集・確認・YouTube Studio 投稿は人間工程。
+> 現行チャネル: **IG (主力・10K)** / **X (自動化 1-2K)** / **note (衛星)** / **Threads**。TikTok・YouTube は撤退恒久 (YouTube は 2026-12-03・収益化の見込みが無い)。
 
 | agent | 領域 | role | 派生元 |
 |---|---|---|---|
@@ -91,7 +90,7 @@
 | `a8-csv-auditor` 🆕 | affiliate | 収集した A8 CSV の**データ品質だけ**を検査する Evaluator (行数/sha256/encoding/rejects/重複/サイト帰属/共用プログラム/取りこぼし)。audit-only・ネットワーク不可。収集者が自分の成果物を採点しないための分離 | 2026-07-28 新設 (doboku-note から移植) |
 | `affiliate-operator` 🆕 | affiliate | 3 ASP (A8 / もしも / afb) 横断の**提携運用** (状態照合 `affiliate-status` / 申請 `affiliate-apply` dry-run→commit / afb 走査 `afb-scan` / 承認済み afb 広告コードのローカル取得 `afb-harvest` / ASP 間比較 / 台帳 `affiliate-catalog.json`)。3 ASP とも stats47 と doboku-note が同一口座に同居するため全操作でサイト帰属 assert (不一致は例外停止)。案件開拓は asp-scout、SSOT 追記は affiliate-manager、成果 CSV は a8-report-collector に委譲。skill `/affiliate-operate`。必読 `.claude/rules/affiliate-ads-standards.md` §11 | 2026-07-28 新設 (doboku-note から移植) |
 | `data-pack-manager` | product | データパック (`packages/product-factory` の catalog・build・note チャネル) 単一所有。テーマ別 14 パック P-01〜P-14 のカタログ・ジェネレータ (pptx/xlsx/pdf/csv/svg/png)・生成・検証と、note 有料記事の販売準備 (納品版台帳 `data/products/note-pack-deliveries.json`)。Kindle は kindle-publisher、note 公開は note-manager。skill `/build-data-pack`。必読 `.claude/rules/data-pack-standards.md` | 2026-11-08 coconala-product-manager から改名 |
-| `kindle-publisher` 🆕 | product | Kindle出版ファクトリー単一所有。書籍カタログSSOT=台帳 `products.kindle-books` (32冊)、原稿=`manuscripts/<id>/*.md`、EPUB3生成・30%比率ゲート・生成台帳を管理し、`/content/kindle`+`audit:content-operations`でKDP状態と横断確認。KDP出品操作はkdp-operatorへ委譲 | 2026-07-23 新設 |
+| `kindle-publisher` 🆕 | product | Kindle出版ファクトリー単一所有。書籍カタログSSOT=台帳 `products.kindle-books` (32冊)、原稿=`manuscripts/<id>/*.md`、EPUB3生成・30%比率ゲート・生成台帳を管理し、`/channel/kindle`+`audit:content-operations`でKDP状態と横断確認。KDP出品操作はkdp-operatorへ委譲 | 2026-07-23 新設 |
 | `kdp-operator` 🆕 | product | Amazon KDP (★**kdp.amazon.co.jp** — .com ではアカウントが見つからない) 出品の**フォーム操作自動化** (Playwright: 下書き作成/内容修正/公開)。出品内容 SoT=`data/products/kdp/listings.json` を KINDLE_BOOKS/EPUB から生成し 1 冊ずつ出品。安全弁=account assert (★別アカウント取り違え防止) / ログイン・2FA・税務情報 (Tax interview)・銀行口座は人間工程 (代行しない) / draft-first + `--commit` gate + オーナー承認 / KDP は React SPA で `--probe` 構造 dump→セレクタ調整。書籍生成・カタログ=kindle-publisher に委譲。skill `/kdp-publish`・`.claude/scripts/kdp/`。必読 `.claude/rules/kindle-publishing-standards.md` | 2026-07-23 新設 |
 
 ## Tier 6: Theme / UI
@@ -202,6 +201,6 @@
 ## 旧 README 互換 (Tier 1-3 表記)
 
 過去のドキュメント / commit メッセージ参照のため、旧 Tier 表記との対応:
-- 旧 Tier 1 (主力 4 体): x/youtube/instagram-strategist + seo-auditor → 新 Tier 4-5 に分散 (`youtube-strategist` は 2026-07-27 に廃止。2026-08-23 の限定 pilot でも復活させず既存 owner で分担)
+- 旧 Tier 1 (主力 4 体): x/youtube/instagram-strategist + seo-auditor → 新 Tier 4-5 に分散 (`youtube-strategist` は 2026-07-27 に廃止。YouTube は 2026-12-03 に撤退)
 - 旧 Tier 2 (Specialist 12 体): theme / data / db / blog / sns / note / code / ui / devops / tdd / strategy → 新 Tier 1-7 に分散
 - 旧 Tier 3 (Worker 1 体): article-writer → 新 Tier 3 維持

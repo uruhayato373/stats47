@@ -19,7 +19,7 @@ import { SurfaceCard } from '@/components/surface';
 import { findGeoSourceInitialAsset } from '../lib/geo-source-initial-asset';
 
 import type { GeoSourceItem } from '../lib/geo-source-catalog';
-import type { GeoSourceField } from '@stats47/data-configs/business-plan';
+import type { GeoSourceField } from '@stats47/data-configs/geo';
 import type { KsjAttributeClassification } from '@stats47/gis/mlit-ksj/classifications';
 const SourceMap = dynamic(
   () => import('./GeoSourceMap').then((m) => m.GeoSourceMap),

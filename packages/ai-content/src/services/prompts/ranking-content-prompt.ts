@@ -13,7 +13,8 @@ export interface RankingContentInput {
   yearName: string;
   top10: { rank: number; areaName: string; value: number }[];
   bottom10: { rank: number; areaName: string; value: number }[];
-  allPrefectures: { rank: number; areaName: string; value: number }[];
+  /** areaCode は観測値の地域コード。プロンプトには出さず、生成後に県別解説のコードを埋めるのに使う */
+  allPrefectures: { rank: number; areaName: string; value: number; areaCode?: string }[];
   /** 比較の基準値。公表の全国値 (率・1 人あたり) があればそれ、無ければ都道府県の単純平均 */
   average: number;
   /**
@@ -162,10 +163,10 @@ ${regionMapText}${regionRankSection}
   "prefectureCommentary": {
     "items": [
       {
-        "areaCode": "<提供データの順位リストに含まれる5桁都道府県コードを推定。北海道=01000, 青森=02000, ..., 沖縄=47000>",
+        "areaCode": "<空文字のままでよい。プログラムが観測値から埋める>",
         "areaName": "<都道府県名>",
-        "rank": 1,
-        "value": 12345,
+        "rank": 0,
+        "value": 0,
         "commentary": "<60〜120字。順位の位置づけ、属する地方区分内での傾向、${averageLabel}との比較を述べる>"
       }
     ]
@@ -230,7 +231,7 @@ ${regionMapText}${regionRankSection}
   - 「ワースト」「ベスト」「衝撃」等の感情的表現
   - 他県名を 2 県以上引用しない（同地方の代表として 1 県までは可）
 - 文体は中立・客観的。読者が「自分の県」を検索した時に「ふむふむ」と納得できるトーン
-- areaCode は提供リスト中の都道府県名から正しく対応付ける。間違えると地図上で別の県にひも付くため致命的
+- areaCode・rank・value はプログラムが観測値から都道府県名で引いて上書きする。areaName は提供リストの表記のまま書く (別の表記にすると引けずに監査で落ちる)
 
 ### 文体ルール（全セクション共通）
 

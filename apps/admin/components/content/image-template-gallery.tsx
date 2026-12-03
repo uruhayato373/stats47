@@ -62,7 +62,7 @@ function MapVariants({ template }: { template: EditableTemplate }) {
           </li>
         ))}
       </ul>
-      {hasBuzzMap && <Link href="/buzz-map" className={buttonVariants({ variant: 'ghost', size: 'sm' })}>バズ地図の候補を見る</Link>}
+      {hasBuzzMap && <Link href="/channel/buzz-map" className={buttonVariants({ variant: 'ghost', size: 'sm' })}>バズ地図の候補を見る</Link>}
     </PanelCard>
   );
 }

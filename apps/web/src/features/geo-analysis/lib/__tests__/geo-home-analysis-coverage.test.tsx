@@ -1,4 +1,4 @@
-import { GEO_ANALYSES, GEO_LAYERS, GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/business-plan';
+import { GEO_ANALYSES, GEO_LAYERS, GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/geo';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { expect, it, vi } from 'vitest';
 

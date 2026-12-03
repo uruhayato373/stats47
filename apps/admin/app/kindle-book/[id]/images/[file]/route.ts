@@ -4,7 +4,7 @@ import { BOOK_ID, readKindleImage } from "@/lib/server/kindle-epub";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-/** 出品台帳の入稿版 EPUB の中の図を 1 枚だけ返す読み取り専用ルート (/content/kindle/[id] の本文表示用)。 */
+/** 出品台帳の入稿版 EPUB の中の図を 1 枚だけ返す読み取り専用ルート (/channel/kindle/[id] の本文表示用)。 */
 export async function GET(
   request: Request,
   { params }: { params: Promise<{ id: string; file: string }> },

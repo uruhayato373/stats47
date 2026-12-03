@@ -32,7 +32,7 @@ export function StageBadge({ stage }: { stage: ContentStageDTO }) {
   return <StatusBadge tone={tone}>{STAGE_LABEL[stage]}</StatusBadge>;
 }
 
-/** チャネル 1 つの現在地 (件数と段階)。/content と /product/status が同じ見た目で並べる (LinkCard の title / value / sub) */
+/** チャネル 1 つの現在地 (件数と段階)。/content と /channel/status が同じ見た目で並べる (LinkCard の title / value / sub) */
 export function ChannelSummaryCard({ channel }: { channel: Omit<ContentChannelSummaryDTO, 'channel'> }) {
   return (
     <LinkCard
@@ -54,7 +54,7 @@ export function ChannelSummaryCard({ channel }: { channel: Omit<ContentChannelSu
   );
 }
 
-/** 判断待ちの一覧。/content と /product/status が同じ見た目で並べる */
+/** 判断待ちの一覧。/content と /channel/status が同じ見た目で並べる */
 export function DecisionPanel({ decisions }: { decisions: ContentOperationsResponse['decisions'] }) {
   const pending = decisions.filter((x) => x.status === 'pending').length;
   return (

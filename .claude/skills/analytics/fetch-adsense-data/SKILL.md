@@ -1,6 +1,6 @@
 ---
 name: fetch-adsense-data
-domain: affiliate
+domain: ads
 description: AdSense Management API から広告ユニット別・ページ別・デバイス別の実績を取得する。週次 snapshot は fetch-metrics-weekly.yml が金曜に自動取得する。ad hoc の分析や取得失敗の調査で使う。
 primary_agent: affiliate-manager
 ---

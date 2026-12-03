@@ -534,7 +534,7 @@ jobs:
     env:
       # claude_args と使用量の記録が同じ値を読む (1 か所で変える)
       CLAUDE_EFFORT: medium
-      # スクショを R2 state/page-quality/ へ push する diff-push-r2.ts の認証 (affiliate-ga4-weekly.yml と同じ導出)
+      # スクショを R2 state/page-quality/ へ push する diff-push-r2.ts の認証 (sync-snapshots.yml と同じ導出)
       R2_S3_ENDPOINT: https://${{ vars.CLOUDFLARE_ACCOUNT_ID }}.r2.cloudflarestorage.com
       R2_ACCESS_KEY_ID: ${{ secrets.CLOUDFLARE_R2_ACCESS_KEY_ID }}
       R2_SECRET_ACCESS_KEY: ${{ secrets.CLOUDFLARE_R2_SECRET_ACCESS_KEY }}
@@ -663,7 +663,7 @@ jobs:
             echo "## ページ品質 週次監査 ($DATE)"
             echo ""
             echo "HTML/RSC肥大化・DOM過剰・リンク重複・広告重複・構造化データ異常・画像切れのerror違反を検出しました。"
-            echo "詳細は管理コンソール \`/quality/page-audit\` または以下を参照。"
+            echo "詳細は管理コンソール \`/site/page-audit\` または以下を参照。"
             echo ""
             echo '```'
             sed -n '/\[page-quality\] 違反/,$p' /tmp/page-quality-audit.log | head -80

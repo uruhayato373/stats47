@@ -5,7 +5,7 @@
  * ★job の成否と別に要る理由 (2026-08-13)
  * 楽天カタログ同期は 9 日間「赤」で失敗し続けたが、**緑でも同じ被害は起きうる**。
  * 「例外は出ないが 0 件書いた」「push ステップに到達しなかった」は成否から見えず、
- * generatedAt を見て初めて分かる。ジョブの健全性 (audit-workflow-health.mjs) と
+ * generatedAt を見て初めて分かる。ジョブの健全性 (workflow-catalog.mjs の health) と
  * データの健全性は別の問いなので、別に測る。
  *
  * 使い方: node .claude/scripts/ci/audit-r2-freshness.mjs
@@ -34,11 +34,6 @@ export const WATCHED = [
     key: "app/blog/all.json",
     maxAgeDays: 14,
     why: "blog-auto-publish.yml (公開のたび)。止まると新規記事が一覧に出ない",
-  },
-  {
-    key: "state/ads/ga4-affiliate/latest.json",
-    maxAgeDays: 10,
-    why: "affiliate-ga4-weekly.yml (週次+翌日再取得)。古いと収益施策のeffectを判定できない",
   },
   {
     key: "state/page-quality/screenshots/latest/index.json",

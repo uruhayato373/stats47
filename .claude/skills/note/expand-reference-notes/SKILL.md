@@ -1,6 +1,6 @@
 ---
 name: expand-reference-notes
-domain: product
+domain: channel
 description: 教材 (参考文献) の分析企画を note 記事にする。R2 の観測値から数値・図・出典を決定的に作り、問いへの答えだけを執筆し、数値照合の検査を通して R2 へ保存する。Use when user says "教材をnoteに展開", "参考文献の企画を記事化", "reference note".
 disable-model-invocation: true
 primary_agent: note-manager

@@ -83,7 +83,7 @@ export default async function DomainPage({ params }: { params: Promise<{ id: str
               id: c.id ?? `card-${i}`,
               cells: [
                 c.id ? (
-                  <Link key="i" href={`/todo?id=${encodeURIComponent(c.id)}`} className="font-mono text-xs font-medium underline-offset-4 hover:underline">
+                  <Link key="i" href={`/plan/backlog?id=${encodeURIComponent(c.id)}`} className="font-mono text-xs font-medium underline-offset-4 hover:underline">
                     {c.id}
                   </Link>
                 ) : (

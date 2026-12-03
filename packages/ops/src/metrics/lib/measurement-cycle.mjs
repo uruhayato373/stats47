@@ -306,10 +306,13 @@ export function countOpsImprovements(entries) {
 const pct = (v) => (v == null ? "—" : `${(v * 100).toFixed(1)}%`);
 
 /**
- * rolling28d の値を比べる相手。隣の週は 21 日が重複するので WoW と呼べない。4 週前なら窓が重ならない
- * (収益化戦略 §1・search-growth weekly-cycle-contract)。
+ * 比べる相手は「直前の、同じ長さの期間」。28 日の値 (rolling28d・確定 7 日 × 4 週) は、隣の週と比べると 21 日が重複して
+ * WoW と呼べないので、4 週前 (窓が重ならない前の 28 日) と比べる (事業戦略 §1・search-growth weekly-cycle-contract)。
+ * 1 週間の値 (サイト内回遊率・データ品質ゲート通過率) は、直前の週と比べる (2026-12-02 オーナー決定)。
  */
 export const KPI_COMPARE_WEEKS_BACK = 4;
+/** 1 週間の指標が比べる相手 (直前の週) */
+export const KPI_COMPARE_WEEKS_BACK_WEEKLY = 1;
 
 /** YYYY-Www を n 週ずらす (週の月曜を日付でずらし、ISO 週へ戻す)。 */
 export function shiftIsoWeek(week, n) {
@@ -364,7 +367,7 @@ export function summarizeDataQuality(audit) {
  * 売上を自動で取り込む経路が無い。よって記録 0 件でも販売中の商品があれば 0 件と書かず判定不能にする
  * (週次 Issue の productRevenueLine と同じ扱い)。
  */
-export function summarizePaidPurchases({ ledger, liveProductCount, weekStart, weekEnd, revenueHistory = null }) {
+export function summarizePaidPurchases({ ledger, liveProductCount, weekStart, weekEnd, revenueHistory = null, daily = [] }) {
   const observations = Array.isArray(ledger?.observations) ? ledger.observations : null;
   if (observations == null) return { status: "missing", value: null, note: "sales-ledger.json が無い" };
   const inWeek = observations.filter((o) => typeof o?.periodEnd === "string" && o.periodEnd >= weekStart && o.periodEnd <= weekEnd);
@@ -372,8 +375,8 @@ export function summarizePaidPurchases({ ledger, liveProductCount, weekStart, we
     const total = inWeek.reduce((sum, o) => sum + (Number(o.netRevenueYen) || 0), 0);
     return { status: "ok", value: `${inWeek.length} 件・¥${total.toLocaleString("ja-JP")}` };
   }
-  if (revenueHistory) {
-    const week = weeklyProductRevenue({ revenueHistory, weekStart, weekEnd });
+  if (revenueHistory || daily.length > 0) {
+    const week = weeklyProductRevenue({ revenueHistory, weekStart, weekEnd, daily });
     const detail = Object.entries(week.channels).map(([name, r]) => describeChannel(name, r)).join(" / ");
     if (week.status === "ok") return { status: "ok", value: `${week.count ?? "件数不明"}${week.count == null ? "" : " 件"}・¥${week.yen.toLocaleString("ja-JP")}`, note: detail };
     return { status: "unmeasurable", value: null, note: detail };
@@ -454,6 +457,10 @@ export function summarizeKpiTree({ nodes, week, asOf, gscHistory, ga4Finalized =
   const gscNow = gscHistory?.find((r) => r.week === week) ?? null;
   const gscPrev = gscHistory?.find((r) => r.week === prevWeek) ?? null;
   const cyclePrev = cycleHistory?.find((r) => r.week === prevWeek) ?? null;
+  // 1 週間の指標は直前の週と比べる。どの週と比べたかは節点ごとに compareWeek へ残す
+  const prevWeekWeekly = shiftIsoWeek(week, -KPI_COMPARE_WEEKS_BACK_WEEKLY);
+  const cyclePrevWeekly = cycleHistory?.find((r) => r.week === prevWeekWeekly) ?? null;
+  const WEEKLY_COMPARE = new Set(["site-circulation-rate", "data-quality-pass-rate"]);
   const num = (v) => (v === "" || v == null || Number.isNaN(Number(v)) ? null : Number(v));
   // 確定 7 日の 4 週の和。1 週でも欠ける・欠測日があれば null (部分和を 28 日 PV と呼ばない)
   const pageviews28d = (endWeek) => {
@@ -507,7 +514,7 @@ export function summarizeKpiTree({ nodes, week, asOf, gscHistory, ga4Finalized =
       }
       case "site-circulation-rate":
         return journey
-          ? { status: "ok", value: pct(journey.blogToRanking.rate), previous: num(cyclePrev?.blogToRankingRate) == null ? null : pct(num(cyclePrev.blogToRankingRate)) }
+          ? { status: "ok", value: pct(journey.blogToRanking.rate), previous: num(cyclePrevWeekly?.blogToRankingRate) == null ? null : pct(num(cyclePrevWeekly.blogToRankingRate)) }
           : { status: "missing", value: null, previous: null, note: "GA4 internal-transitions / pages-clean が無い" };
       case "work-context-sessions":
         return workContext
@@ -528,7 +535,7 @@ export function summarizeKpiTree({ nodes, week, asOf, gscHistory, ga4Finalized =
         return {
           status: stale ? "stale" : "ok",
           value: `${pct(dataQuality.passRate)} (${dataQuality.active - dataQuality.failing}/${dataQuality.active})`,
-          previous: num(cyclePrev?.dataQualityPassRate) == null ? null : pct(num(cyclePrev.dataQualityPassRate)),
+          previous: num(cyclePrevWeekly?.dataQualityPassRate) == null ? null : pct(num(cyclePrevWeekly.dataQualityPassRate)),
           note: `監査 ${dataQuality.generatedAt?.slice(0, 10) ?? "?"}${detail ? `・不合格 ${detail}` : ""}`,
         };
       }
@@ -568,7 +575,7 @@ export function summarizeKpiTree({ nodes, week, asOf, gscHistory, ga4Finalized =
   // active は観測だけの effect/pending を数えない (文書の検査 DG080 の ACTIVE_LIMIT_STATUSES と同じ数え方。strategy-lanes.cjs は循環 import になるので読まない)
   return {
     compareWeek: prevWeek,
-    nodes: nodes.map((n) => ({ ...n, focus: focus.has(n.id), ...valueOf(n.id), improvements: linked.get(n.id) })),
+    nodes: nodes.map((n) => ({ ...n, focus: focus.has(n.id), ...valueOf(n.id), compareWeek: WEEKLY_COMPARE.has(n.id) ? prevWeekWeekly : prevWeek, improvements: linked.get(n.id) })),
     improvements: { active: improvementRows.filter((r) => r.status !== "effect/pending").length, maxActive, unlinked, noTarget: improvementRows.filter((r) => !r.hasTarget).map((r) => r.id) },
     focusWithoutImprovements: nodes.filter((n) => focus.has(n.id) && linked.get(n.id).length === 0).map((n) => n.id),
   };
@@ -578,7 +585,7 @@ const TIER_LABEL = { nsm: "NSM", driver: "駆動", guardrail: "守り" };
 
 function renderKpiTree(k) {
   const lines = [];
-  lines.push(`**KPI ツリー**（正典: 事業計画 catalog → \`${datasetDir("business-plan.state")}/kpi-tree.json\`。比較は ${KPI_COMPARE_WEEKS_BACK} 週前 ${k.compareWeek} = 窓が重ならない値。★ = 今月の重点レーンの KPI）`);
+  lines.push(`**KPI ツリー**（正典: 事業計画 catalog → \`${datasetDir("business-plan.state")}/kpi-tree.json\`。比較は直前の同じ長さの期間 (28 日の値は ${KPI_COMPARE_WEEKS_BACK} 週前 ${k.compareWeek}、1 週間の値は前の週)。★ = 今月の重点レーンの KPI）`);
   lines.push("");
   lines.push("| 階層 | KPI | 今週 | 比較 | 目標 | 状態 | 施策 |");
   lines.push("|---|---|---|---|---|---|---|");

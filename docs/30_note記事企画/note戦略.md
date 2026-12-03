@@ -4,7 +4,7 @@
 > **このファイルは note の戦略の SSOT**。記事メタ（vertical/series/**magazine**/有料無料/送客先/公開URL）の機械的な
 > 真実源は **`data/note/articles.json`**。本文・図版の正本はR2（正典: `.claude/scripts/note/catalog/README.md`）。
 > 各記事の状態・公開数はカタログとダッシュボード（`data/note/dashboard/`）を見る。収益上の位置づけは
-> [収益化戦略](../00_プロジェクト管理/02_収益化戦略.md) §3.3・§3.5。管理者: note-manager agent。
+> [事業戦略](../00_プロジェクト管理/02_事業戦略.md) §4.3・§4.6。管理者: note-manager agent。
 
 ## 全体戦略
 
@@ -24,7 +24,7 @@ stats47.jp への送客に使う。**有料にするのはノウハウ商品だ�
 無料記事（A/B/C/D）
   Google 検索・note のレコメンド・マガジンで流入
   → 同テーマの「次の1本」・マガジンで回遊
-  → 記事内の stats47.jp の素 URL で送客 → ランキング・地図・比較（収益は広告・物販 = 収益化戦略 §3.5 の経路 a）
+  → 記事内の stats47.jp の素 URL で送客 → ランキング・地図・比較（収益は広告・物販 = 事業戦略 §4.6 の経路 a）
 
 ノウハウ記事・マガジン（有料）
   note の検索・レコメンドと、実務記事の無料部分から流入 → 購入（経路 b）
@@ -246,4 +246,4 @@ note内由来PVでも個々のカバー表示との対応を確認できなけ�
 
 ### 改善を管理する場所
 
-記事ごとの改善方針・未確認項目は `/product/content-quality`、実画像・入力・旧新比較は `/ops/image-library`、共通の型は `/ops/image-templates` に集約する。運用契約は `apps/admin/README.md`「記事・画像の改善管理」。R2保存済みと再生成成功は区別し、本文の公開反映は採用後の既存工程で確認する。
+記事ごとの改善方針・未確認項目は `/content/quality`、実画像・入力・旧新比較は `/content/image-library`、共通の型は `/content/image-templates` に集約する。運用契約は `apps/admin/README.md`「記事・画像の改善管理」。R2保存済みと再生成成功は区別し、本文の公開反映は採用後の既存工程で確認する。

@@ -282,11 +282,10 @@ npm run blog-images:codex -- request --slug example
   assert.match(result.stdout, /\[E10\].*mcp-server/);
 });
 
-test("accepts YouTube master-first pilot and TikTok withdrawal policy", (t) => {
+test("accepts YouTube and TikTok withdrawal policy", (t) => {
   const root = fixture({
     ".claude/rules/sns-content-standards.md": [
-      "| **YouTube** | **限定 pilot** |",
-      "通常動画をマスターコンテンツにする",
+      "| **YouTube** | **撤退 (恒久)** |",
       "| **TikTok** | **撤退 (恒久)** |",
     ].join("\n"),
     "apps/remotion/scripts/pipeline/render-sns-all.ts": "// IG/X/note only",
@@ -294,14 +293,6 @@ test("accepts YouTube master-first pilot and TikTok withdrawal policy", (t) => {
       'const allowed = new Set(["instagram", "x"]);',
     ".claude/skills/sns/generate-compare/reference/captions.md":
       "X / Instagram only",
-    ".claude/skills/sns/update-sns-metrics/SKILL.md": `---
-name: update-sns-metrics
-description: YouTube pilot uses manual Studio metrics
-primary_agent: worker
----
-
-YouTube pilot は Studio 手動計測
-`,
     ".claude/agents/worker.md": VALID_AGENT,
   });
   t.after(() => fs.rmSync(root, { recursive: true }));
@@ -312,8 +303,7 @@ YouTube pilot は Studio 手動計測
 test("rejects legacy YouTube Shorts or TikTok batch paths", (t) => {
   const root = fixture({
     ".claude/rules/sns-content-standards.md": [
-      "| **YouTube** | **限定 pilot** |",
-      "通常動画をマスターコンテンツにする",
+      "| **YouTube** | **撤退 (恒久)** |",
       "| **TikTok** | **撤退 (恒久)** |",
     ].join("\n"),
     "apps/remotion/scripts/pipeline/render-sns-all.ts":
@@ -324,14 +314,6 @@ test("rejects legacy YouTube Shorts or TikTok batch paths", (t) => {
     ].join("\n"),
     ".claude/skills/sns/generate-compare/reference/captions.md":
       "youtube/shorts.json\ntiktok/caption.json",
-    ".claude/skills/sns/update-sns-metrics/SKILL.md": `---
-name: update-sns-metrics
-description: YouTube pilot uses manual Studio metrics
-primary_agent: worker
----
-
-YouTube pilot は Studio 手動計測
-`,
     ".claude/agents/worker.md": VALID_AGENT,
   });
   t.after(() => fs.rmSync(root, { recursive: true }));

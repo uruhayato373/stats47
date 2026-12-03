@@ -650,7 +650,7 @@ function ImageEditor({
         </div>
       </Section>
       {image.kind === 'cover' ? (
-        <Link href={image.coverManagement ?? '/content/note/covers'} className={buttonVariants()}>
+        <Link href={image.coverManagement ?? '/channel/note/covers'} className={buttonVariants()}>
             カバーの制作・採用画面を開く
           </Link>
       ) : (
@@ -1258,7 +1258,7 @@ export function MediaWorkspace({
                 <Link
                   className="text-primary underline"
                   href={
-                    '/product/content-quality?owner=' +
+                    '/content/quality?owner=' +
                     encodeURIComponent(gap.owner)
                   }
                 >

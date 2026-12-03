@@ -334,7 +334,7 @@ git checkout -- AGENTS.md .claude/design-system/SSOT.md
 | memory | `node .claude/scripts/lib/setup-memory-symlink.mjs` (junction) | 同左 (symlink) |
 | hooks | `git config core.hooksPath .husky` | 同左 |
 | 一時領域 | `C:\tmp` (`STATS47_WORKTREE_ROOT`) | `~/tmp` (`/tmp` は 3 日で掃除される) |
-| 定期掃除 | `scripts/scheduled/local-resources.ps1 -Action Install` | `bash scripts/scheduled/daily-task.sh install` (日次タスクの 09:00 の枠が掃除を回す) |
+| 定期掃除 | `scripts/scheduled/local-resources.ps1 -Action Install` | Claude のスケジュール済みタスク `stats47-daily` を登録し (毎朝 `daily-task.sh` の朝の枠が掃除を回す)、`git maintenance start` を 1 回 |
 | 認証 | `gh auth login; codex login` (設定ファイルに token を書かない) | 同左 |
 | Codex mirror | `node .claude/scripts/lib/sync-codex-mirror.cjs --check` | 同左 |
 
@@ -476,10 +476,9 @@ hardlinkの重複は除かない。回収量はドライブ空き容量の前後
 - editorの監視・検索から `.local`、`.turbo`、生成動画、追加worktreeを除外する。
 
 Windowsの登録入口は `scripts/scheduled/local-resources.ps1 -Action Install`、Macは
-`bash scripts/scheduled/daily-task.sh install` (launchd `com.stats47.daily-task`。2026-11-30 に単独の登録
-`com.stats47.local-resources` をやめ、日次タスクの09:00の枠が `local-resources.sh run` を呼ぶ形にした。
-`local-resources.sh install` は同じ入口を呼ぶ)。どちらも毎日09:00と
-ログオン時に日次計測、日次の限定掃除、30日ごとの容量監査を実行し、同時に `git maintenance start` で
+Claude のスケジュール済みタスク `stats47-daily` (毎朝 `scripts/scheduled/daily-task.sh` を起こし、朝の枠が `local-resources.sh run` を呼ぶ。
+2026-12-03 に launchd `com.stats47.daily-task` から移した。旧登録は `daily-task.sh uninstall` で外す)。どちらも毎朝
+日次計測、日次の限定掃除、30日ごとの容量監査を実行する。Mac では別に `git maintenance start` を 1 回実行して
 git自身のcommit-graph・prefetch・incremental repackを登録する (2026-09-14にpackが25個・loose 6,286個まで
 溜まっていた再発防止。履歴は書き換えない)。同日重複・同時実行を避け、上限15分で終了する。
 ログイン中かつ端末が稼働できるときの処理であり、電源OFF中は実行されない。通知はCodexの
@@ -623,14 +622,15 @@ npm run docs:check:all # テスト + 鮮度 + orphan候補
 npx tsc --noEmit -p apps/web/tsconfig.json
 cd apps/remotion && npx tsc --noEmit
 
-# 管理コンソール（ローカル専用・Next.js 15・127.0.0.1:4747）
-# 10 画面:
-#   制作・投稿 : /sns (動画再生→投稿/予約/caption/メトリクス) ・ /buzz-map (企画キューと素材生成)
-#   資産       : /assets (OGP/カード/note/動画・欠落チェック/再生成) ・ /svg (ブログSVGカタログ)
-#   収益       : /revenue (AdSense 週次・内訳。他チャネルは未計測と明示) ・ /affiliate (成果: ASP 別成果・掲載位置別クリック・ゲート/実験) ・ /affiliate/placements (掲載先: 自動配置・直貼り・在庫・規約検査) ・ /affiliate/programs (提携・案件: ASP ごとの状態・報酬・掲載終了日)。doboku-note と同じ 3 画面。旧 /ads は転送
-#   品質・運用 : /dashboard (メトリクス・進捗キュー・STP戦略) ・ /quality (8監査の残欠陥と鮮度)
-#                /ops (workflow健全性・R2鮮度・Claude利用量・agents/skills/memory台帳) ・ /todo (.claude/todo 台帳)
-# 書き込みは /sns の投稿予約と /buzz-map の素材生成だけで、他はすべて読み取り専用。
+# 管理コンソール（ローカル専用・Next.js 16・127.0.0.1:4747）
+# 領域 id が URL の先頭 (正本 data/business/domains.json):
+#   戦略 /strategy (経営状況 /strategy/status・収益 /strategy/revenue・効果 /strategy/effects)
+#   計画 /plan (/plan/backlog・/plan/week・/plan/month・/plan/year・/plan/reviews/{weekly,monthly})
+#   広告 /ads (成果 /ads/results・掲載先 /ads/placements・配置 /ads/layout・提携 /ads/programs)
+#   商品 /product ・ サイト /site (進捗キュー /site/queues・監査 /site/page-audit)
+#   チャネル /channel (SNS 投稿 /channel・/channel/<id>・note・Kindle・/channel/buzz-map)
+#   コンテンツ /content (画像 /content/image-library) ・ データ /data ・ 管理 /ops (/ops/quality)
+# 書き込みは /channel の投稿予約と /channel/buzz-map の素材生成だけで、他はすべて読み取り専用。
 #   起動後にブラウザで http://127.0.0.1:4747/（file:// で直接開かない）。
 # 常駐プロセスなので run_in_background + Ready polling で起動する。skill: /admin-console
 # 実装は独立 Next.js アプリ apps/admin (localhost 専用・127.0.0.1 bind 固定・PORT= で上書き可)。

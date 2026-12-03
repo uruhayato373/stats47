@@ -13,7 +13,7 @@ import Ajv from 'ajv';
 import { datasetDir, datasetPath } from '../../../../../config/datasets.mjs';
 
 export const EXPANSION_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../../..');
-export const CHANNELS = ['ranking', 'survey', 'theme', 'area', 'japan', 'blog', 'note', 'kindle', 'x', 'instagram', 'youtube'];
+export const CHANNELS = ['ranking', 'survey', 'theme', 'area', 'japan', 'blog', 'note', 'kindle', 'x', 'instagram'];
 /** 指標・調査が公開ページに載っていれば、記録なしで済みとみなす展開先 */
 export const DERIVED_CHANNELS = new Set(['ranking', 'survey', 'theme', 'japan']);
 const ADOPTED = new Set(['reuse-existing-metric', 'new-metric', 'combined-analysis']);
@@ -29,7 +29,6 @@ const TARGET_KINDS = {
   kindle: ['kindle'],
   x: ['sns'],
   instagram: ['sns'],
-  youtube: ['sns'],
 };
 
 const readJson = (file) => JSON.parse(fs.readFileSync(file, 'utf8'));

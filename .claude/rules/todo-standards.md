@@ -3,7 +3,8 @@ paths:
   - ".claude/todo/**"
   - "packages/ops/src/management/backlog-lib.cjs"
   - ".claude/scripts/backlog-loop/**"
-  - "apps/admin/app/todo/**"
+  - "apps/admin/app/plan/**"
+  - "apps/admin/components/todo/**"
   - ".claude/agents/{todo-curator,backlog-processor,improvement-triage}.md"
 ---
 # TODO 管理標準 (v3-unified — doboku-note と共通のカード構文・語彙の正典)
@@ -65,7 +66,7 @@ doboku-note = `scripts/lib/backlog-lib.mjs` (admin・CI・検査はすべてこ�
 | `[検証:cmd]` | 任意 | 完了を判定できる決定的コマンド (自動処理の gate 第一候補) |
 | `[起票:YYYY-MM-DD]` | 任意 | 鮮度測定 |
 | `[期日:YYYY-MM-DD]` | 任意 | 期限。超過は admin がバッジで出す |
-| `[領域:X]` | **stats47 のみ**。語彙は台帳 `data/business/domain-stances.json` (カタログ id `business.domain-stances`) | 領域と構え (収益までの流れの上の所属)。月次 `focus_domains`・週次 Must との整合を `strategy-lanes.cjs` が検査 (DG074〜078)。未設定は集計 warning |
+| `[領域:X]` | **stats47 のみ**。タグに書く表示名の正本は `data/business/domains.json` の label (領域ごとの構えは `data/business/domain-stances.json`) | 領域と構え (収益までの流れの上の所属)。月次 `focus_domains`・週次 Must との整合を `strategy-lanes.cjs` が検査 (DG074〜078)。未設定は集計 warning |
 | `[Codex候補]` | flag | バルク処理向き |
 | `[進行中]` | flag | 作業中 (人または別 run)。**自動処理はこのカードに触らない** |
 | **`[待ち:X]`** | 承認 / 時期 / 観測 / ログイン / 判断 (複数可) | いま着手できない理由。**無ければ「いま着手できる」**。`承認` = 公開・本番反映・正本の上書きなど、オーナーの可否を待つ (週次レビューでまとめて可否を取る)。`時期` = 期日が来るまで着手できない (置き場は `annual.md`・`[期日:]` 必須)。`観測` = 変更は済み、判定日・確認日を待つ (`[期日:]` 必須。置き場は `annual.md`。KPI と目標値を持つ施策の効果判定は stats47 では `improvements.md` の `effect/pending`)。`ログイン` = サービス側の制約で人の操作が要る (2 段階認証・税務・銀行・規約同意・毎回ログイン)。保存済みセッションで足りる操作には付けない。`判断` = 本文に選択肢があり、決まれば着手できる (やるかどうか自体が未決なら tier を 🟣 にする) |
@@ -114,9 +115,9 @@ doboku-note = `scripts/lib/backlog-lib.mjs` (admin・CI・検査はすべてこ�
 | `monthly.md` | `/monthly-plan` skill (Write 上書き) |
 | `weekly.md` | `/weekly-plan` skill (Write 上書き) |
 
-閲覧は管理画面 `npm run admin` → http://127.0.0.1:4747/todo (読み取り専用・層タブ + 優先度/種類の
+閲覧は管理画面 `npm run admin` → http://127.0.0.1:4747/plan/backlog (読み取り専用・層タブ + 優先度/種類の
 ファセット)。`[実行:]` は自動処理の安全判定として内部に保持し、画面では必要なカードだけ
-「確認が必要」「外部作業あり」へ要約する。検査は `npm run docs:check`
+「確認が必要」「外部作業あり」へ要約する。メニュー上の名前は、backlog = 「やること（未着手）」(計画グループ)、improvements = 「効果の判定待ち」(戦略グループに置き KPI ごとに束ねて表示) である。検査は `npm run docs:check`
 (`check-docs-governance.cjs` が backlog-lib で card を検査)。
 
 ## 7. 書き込み先の判断 (stats47)
@@ -147,6 +148,6 @@ vault の `.claude/scripts/todo/setup-todo-links.mjs` で張る。SSOT は常に
 - 自動処理 (行削除・gate): `.claude/rules/backlog-loop.md`
 - 文書ガバナンス (検査コード DG050/055-059): `.claude/rules/docs-vs-issues.md` /
   `.claude/scripts/lib/check-docs-governance.cjs`
-- 管理画面: `apps/admin/app/todo/page.tsx` (アダプタ `apps/admin/lib/server/todo.ts`)
+- 管理画面: `apps/admin/components/todo/todo-board.tsx` (層ごとの画面 `apps/admin/app/plan/*`・`app/strategy/effects`、アダプタ `apps/admin/lib/server/todo.ts`)
 - doboku-note 側: `scripts/lib/backlog-lib.mjs` / `tools/admin-app/src/lib/todo.ts` /
   agent `todo-planner`・`backlog-curator` / skill `/backlog-sweep`

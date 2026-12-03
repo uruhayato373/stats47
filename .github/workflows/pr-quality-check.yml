@@ -591,9 +591,8 @@ jobs:
           npm run note:reference:test
         continue-on-error: false
 
-      - name: 🧭 Business Plan SSOT Contract Gate
-        # 25章の採用差分、100企画、owner/skill、設計文書、KPI参照を決定的に検査する。
-        # 原案のD1/PostGISをDBレス正典へ戻すドリフトも拒否する。
+      - name: 🧭 KPI Definition / Geo Contract Gate
+        # KPI の定義 (metrics.json) と KPI ツリーのずれ、Geo 分析・公開ライフサイクルの契約を決定的に検査する。
         run: npm run business-plan:check
         continue-on-error: false
 

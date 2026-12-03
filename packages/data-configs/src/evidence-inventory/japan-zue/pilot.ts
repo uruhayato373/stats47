@@ -21,17 +21,4 @@ export interface JapanZuePilotItem {
  */
 export const JAPAN_ZUE_PILOT_ITEMS = data.items as readonly JapanZuePilotItem[];
 
-type MasterContentDerivative = (typeof data.masterContent.derivatives)[number];
-
-/** 派生の投稿の出し先 (Schema の derivatives[].platform の列挙と同じ) */
-export type JapanZueMediaChannel = "blog" | "note" | "youtube" | "instagram" | "x";
-
-export const JAPAN_ZUE_MASTER_CONTENT = data.masterContent as Omit<
-  typeof data.masterContent,
-  "derivatives"
-> & {
-  readonly derivatives: readonly (Omit<MasterContentDerivative, "platform" | "parentPlatform"> & {
-    readonly platform: JapanZueMediaChannel;
-    readonly parentPlatform: JapanZueMediaChannel;
-  })[];
-};
+export const JAPAN_ZUE_MASTER_CONTENT = data.masterContent;

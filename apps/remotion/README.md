@@ -49,8 +49,7 @@ Studio で表示されるデータは `src/utils/preview-data.ts` が提供す�
 
 | ID | サイズ | 用途 |
 |----|--------|------|
-| `RankingShort-YouTube` | 1080x1920 | YouTube Shorts / Instagram リール動画 |
-| `RankingShort-TikTok` | 1080x1920 | TikTok リール動画（全47都道府県） |
+| `RankingInstagram-Reel` | 1080x1920 | Instagram リール動画 |
 | `RankingShort-GES` | 1080x1920 | GES 背景版リール動画 |
 | `RankCard` | 1080x1920 | ランクカード |
 | `RankCard-GES` | 1080x1920 | ランクカード（GES 背景） |
@@ -64,7 +63,6 @@ Studio で表示されるデータは `src/utils/preview-data.ts` が提供す�
 |----|--------|------|
 | `LayoutPreview-Portrait` | 1080x1920 | 縦型レイアウトプレビュー |
 | `LayoutPreview-OGP` | 1200x630 | OGP レイアウトプレビュー |
-| `LayoutPreview-YouTube` | 1280x720 | YouTube レイアウトプレビュー |
 
 ### Carousel
 
@@ -114,13 +112,6 @@ props.json はそれぞれ `.claude/scripts/sns/build-ig-area-props.ts` / `build
 npx tsx .claude/scripts/sns/render-ig-carousel.ts --domain area --props <area props.json>
 npx tsx .claude/scripts/sns/render-ig-carousel.ts --domain correlation --props <correlation props.json>
 ```
-
-### Social-Media
-
-| ID | サイズ | 用途 |
-|----|--------|------|
-| `Thumb-HeroNum` | 1280x720 | YouTube サムネイル（hero） |
-| `Thumb-VsSplit` | 1280x720 | YouTube サムネイル（vs） |
 
 ### Image-Assets
 
@@ -177,7 +168,6 @@ src/
 ├── Root.tsx                   コンポジション定義
 ├── features/
 │   ├── instagram/             Instagram（カルーセル・投稿画像）
-│   ├── youtube/               YouTube サムネイル
 │   ├── x/                     X 用画像（チャート・ハイライト・箱ひげ図）
 │   ├── shorts/                縦型ショート動画
 │   ├── shorts-ges/            GES 背景ショート動画

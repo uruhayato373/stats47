@@ -19,9 +19,9 @@ export function isBranch(entry: NavEntry): entry is NavBranch {
   return "children" in entry;
 }
 
-/** チャネル別の枝。中身は channel-registry.ts から作り、ここにチャネル名を直書きしない */
-function channelBranch(group: ChannelGroup): NavBranch {
-  return { label: "チャネル別", children: channelsOf(group).map(({ href, label }) => ({ href, label })) };
+/** チャネルの枝。枝の名前は domains.json の nav の label、中身は channel-registry.ts から作り、ここにチャネル名を直書きしない */
+function channelBranch(label: string, group: ChannelGroup): NavBranch {
+  return { label, children: channelsOf(group).map(({ href, label }) => ({ href, label })) };
 }
 
 type DomainNavEntry = { label: string; kind: string } & ({ href: string } | { channels: ChannelGroup } | { children: readonly NavItem[] });
@@ -30,7 +30,7 @@ type Domain = { id: string; label: string; role: string; nav: readonly DomainNav
 /**
  * グループ = 領域。並び・見出し・項目は領域の正本 `data/business/domains.json` から作り、ここに直書きしない
  * (役割の順: 決める → 売る → 集める → つくる → 支える。検査は `npm run check-domains`)。
- * チャネルは最上位に並べず、商品・SNS の「チャネル別」の枝に入れる。
+ * チャネルは最上位に並べず、チャネルの領域の枝 (note・Kindle / SNS) に入れる。
  */
 export const NAV_GROUPS: readonly NavGroup[] = [
   { title: null, items: [{ href: "/", label: "ホーム" }] },
@@ -39,7 +39,7 @@ export const NAV_GROUPS: readonly NavGroup[] = [
     href: `/domains/${d.id}`,
     items: d.nav.map((n): NavEntry =>
       "channels" in n
-        ? channelBranch(n.channels)
+        ? channelBranch(n.label, n.channels)
         : "children" in n
           ? { label: n.label, children: n.children.map(({ href, label }) => ({ href, label })) }
           : { href: n.href, label: n.label },
@@ -52,12 +52,7 @@ export function navHrefs(groups: readonly NavGroup[]): string[] {
   return groups.flatMap((g) => g.items.flatMap((e) => (isBranch(e) ? e.children.map((c) => c.href) : [e.href])));
 }
 
-const TODO_LAYERS =new Set(["annual", "weekly", "monthly", "improvements"]);
-
-/**
- * ルート以外は前方一致。TODO だけは同じ pathname 内の f=層まで比較する。
- * 未知の f はページ側と同じくバックログへフォールバックする。
- */
+/** ルート以外は前方一致。コンテンツの型の一覧だけは ?type= まで比較する。 */
 export function isActive(
   pathname: string,
   searchParams: Pick<URLSearchParams, "get">,
@@ -65,13 +60,6 @@ export function isActive(
 ): boolean {
   const [path, query = ""] = href.split("?");
   if (href === "/") return pathname === "/";
-  if (path === "/todo") {
-    if (pathname !== "/todo") return false;
-    const expectedLayer = new URLSearchParams(query).get("f");
-    const currentLayer = searchParams.get("f");
-    if (expectedLayer) return currentLayer === expectedLayer;
-    return currentLayer === null || !TODO_LAYERS.has(currentLayer);
-  }
   if (path === "/content") return pathname === "/content";
   if (path === "/content/types") {
     const type = new URLSearchParams(query).get("type");

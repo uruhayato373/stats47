@@ -42,7 +42,7 @@
 
 どちらも週次の重い収集を再実行せず集約する軽量設計。期限・必須見出し・申し送りの振り分け・入力の配線の正本は
 `.claude/config/review-wiring.json` で、`node .claude/scripts/management/check-review-cadence.mjs` が検査する
-(毎朝 `review-cadence-guard.yml` が Issue 化、書いた時点は docs:check DG084、管理画面 `/strategy/reviews/{weekly,monthly}`)。
+(毎朝 `review-cadence-guard.yml` が Issue 化、書いた時点は docs:check DG084、管理画面 `/plan/reviews/{weekly,monthly}`)。
 
 ### 週次運用（毎週のルーティン）
 
@@ -86,7 +86,7 @@
 - メトリクスツリー
 - 計測方法と `/weekly-plan` への統合提案
 
-**保存先**: 定義は `docs/00_プロジェクト管理/02_収益化戦略.md`、未完了策は `.claude/todo/improvements.md`
+**保存先**: 定義は `docs/00_プロジェクト管理/02_事業戦略.md`、未完了策は `.claude/todo/improvements.md`
 
 ### `/growth-loops`
 
@@ -105,7 +105,7 @@
 2. SNS バイラルループ（投稿 → シェア → 新規流入 → 自発シェア）
 3. UGC ループ（ユーザーがデータ引用 → 被リンク → SEO）
 4. データ引用ループ（CSV/チャート提供 → メディア利用 → 権威性）
-5. クロスプラットフォームループ（YouTube → IG → X → サイト）
+5. クロスプラットフォームループ（IG → X → サイト）
 
 **出力**:
 - 各ループの適合度・成熟度・コスト・速度・複利効果の評価
@@ -136,7 +136,7 @@
 - 低コスト検証実験の設計
 - 実装ロードマップ
 
-**保存先**: 決定事項は `docs/00_プロジェクト管理/02_収益化戦略.md`、未完了策は `.claude/todo/`
+**保存先**: 決定事項は `docs/00_プロジェクト管理/02_事業戦略.md`、未完了策は `.claude/todo/`
 
 ### `/weekly-plan`, `/weekly-review`
 
@@ -193,8 +193,8 @@ npm run docs:check
 | `/weekly-plan` | `.claude/todo/weekly.md` | `weekly-plan` |
 | `/weekly-review` | `data/reviews/weekly/YYYY-Www.md` | `weekly-review` |
 | `/critical-review` | 対象SSOT + `.claude/todo/` | 全文はセッション出力 |
-| `/north-star-metric` | `02_収益化戦略.md` + 改善バックログ | 週次値はsnapshot |
+| `/north-star-metric` | `02_事業戦略.md` + 改善バックログ | 週次値はsnapshot |
 | `/growth-loops` | 戦略SSOT + 改善バックログ | 全文はセッション出力 |
-| `/monetization-strategy` | `02_収益化戦略.md` + `.claude/todo/` | 全文はセッション出力 |
+| `/monetization-strategy` | `02_事業戦略.md` + `.claude/todo/` | 全文はセッション出力 |
 | `/pre-mortem` | `.claude/todo/` | 採択した未完了策のみ |
 | `/performance-report` | PSI state + improvement log + 改善バックログ | 定期値とTODOを分離 |

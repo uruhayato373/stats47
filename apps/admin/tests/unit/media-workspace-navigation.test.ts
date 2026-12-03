@@ -9,8 +9,8 @@ import {
 
 describe('画像管理の専用ページと確認位置', () => {
   it('分類待ちを型の見本の一種として戻り先にしない',()=>{
-    expect(templateReturnUrl('/ops/image-templates?template=unclassified&medium=compare')).toBeNull();
-    expect(mediaUrl('templates',{template:'unclassified'})).toBe('/ops/image-templates');
+    expect(templateReturnUrl('/content/image-templates?template=unclassified&medium=compare')).toBeNull();
+    expect(mediaUrl('templates',{template:'unclassified'})).toBe('/content/image-templates');
   });
   it('古い見本・改善ページのURLでも絞り込みと選択を失わない', () => {
     expect(
@@ -20,14 +20,14 @@ describe('画像管理の専用ページと確認位置', () => {
         medium: 'x',
         'ratio-x': '4:5',
       })
-    ).toBe('/ops/image-templates?template=map&medium=x&ratio-x=4%3A5');
+    ).toBe('/content/image-templates?template=map&medium=x&ratio-x=4%3A5');
     expect(
       mediaViewRedirect({
         view: 'articles',
         owner: 'note/article',
         channel: 'note',
       })
-    ).toBe('/product/content-quality?owner=note%2Farticle&channel=note');
+    ).toBe('/content/quality?owner=note%2Farticle&channel=note');
     expect(mediaViewRedirect({ view: 'images', image: 'IMG-1' })).toBeNull();
     expect(new Set(Object.values(MEDIA_PAGES)).size).toBe(3);
   });
@@ -50,8 +50,8 @@ describe('画像管理の専用ページと確認位置', () => {
     for (const value of [
       'https://example.com',
       '//example.com',
-      '/ops/image-library?image=x',
-      '/ops/image-templates/other?x=1',
+      '/content/image-library?image=x',
+      '/content/image-templates/other?x=1',
     ]) {
       expect(templateReturnUrl(value)).toBeNull();
     }

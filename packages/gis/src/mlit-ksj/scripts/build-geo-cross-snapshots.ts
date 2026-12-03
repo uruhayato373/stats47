@@ -7,7 +7,7 @@ import { pipeline } from "node:stream/promises";
 import { Readable } from "node:stream";
 
 import { PREFECTURE_COUNT, fetchPrefectures, prefectureAreaCodeOf, to2DigitPrefCode } from "@stats47/area";
-import { BUSINESS_PLAN_M1_GEO_ANALYSES } from "@stats47/data-configs/business-plan";
+import { GEO_LIFECYCLE_ANALYSES } from "@stats47/data-configs/geo";
 import { feature as topologyFeature } from "topojson-client";
 import type {
   Feature,
@@ -915,7 +915,7 @@ function writeStationAccessManifest(input: {
   stationGroups: number;
   populatedMeshes: number;
 }): GeoAnalysisEvidenceManifest {
-  const definition = BUSINESS_PLAN_M1_GEO_ANALYSES.find(
+  const definition = GEO_LIFECYCLE_ANALYSES.find(
     (analysis) => analysis.slug === "population-station-access",
   );
   if (!definition) throw new Error("station access analysis定義がありません");
@@ -1060,7 +1060,7 @@ function writeLandPriceManifest(input: {
   }[];
   aggregate: GeoAnalysisArtifactEvidence;
 }): GeoAnalysisEvidenceManifest {
-  const definition = BUSINESS_PLAN_M1_GEO_ANALYSES.find(
+  const definition = GEO_LIFECYCLE_ANALYSES.find(
     (analysis) => analysis.slug === "population-land-price",
   );
   if (!definition) throw new Error("land price analysis定義がありません");
@@ -1190,7 +1190,7 @@ function writeFloodManifest(input: {
   }[];
   aggregate: GeoAnalysisArtifactEvidence;
 }): GeoAnalysisEvidenceManifest {
-  const definition = BUSINESS_PLAN_M1_GEO_ANALYSES.find(
+  const definition = GEO_LIFECYCLE_ANALYSES.find(
     (analysis) => analysis.slug === "population-flood-risk",
   );
   if (!definition) throw new Error("flood analysis定義がありません");

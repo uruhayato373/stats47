@@ -16,7 +16,7 @@ model: sonnet
 > **2026-09-15 追加フィールドも本 agent が編集する**: `selection.adoptionCriteria`(採用基準) /
 > `selection.readerQuestion` / `selection.targetReaderOrDecision`、`charts[].comparisonBasis` /
 > `charts[].visualizationRationale`、`ThemeCatalog.harmRelevance` (HARM該当・任意)。
-> いずれも読者向け UI には描画しない内部メタデータで、`/quality/catalog-audit` が監査表示する。
+> いずれも読者向け UI には描画しない内部メタデータで、`/data/catalog-audit` が監査表示する。
 > 定型文で埋めず、根拠不足なら未記入のまま採用を保留してよい (validator は warn に留める)。
 > 規約: `.claude/rules/theme-catalog-standards.md` §4/§4.7/§4.8。調査・提案の前段は `theme-researcher` が担い、採択分を本 agent がカタログ化する。
 > **selection の置き場**: 全テーマとも `data/themes/catalogs/<key>.json` の各 metric の `selection` (§4「置き場」)。

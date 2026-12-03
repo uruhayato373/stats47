@@ -23,7 +23,7 @@ describe('reference content read model', () => {
         0
       )
     ).toBe(portfolio.summary.contextEvidence);
-    expect(portfolio.units.every((unit) => unit.channels.length === 12)).toBe(
+    expect(portfolio.units.every((unit) => unit.channels.length === 11)).toBe(
       true
     );
     expect(
@@ -64,7 +64,7 @@ describe('reference content read model', () => {
     expect(
       student?.channels
         .filter((channel) =>
-          ['blog', 'note', 'youtube', 'instagram', 'x'].includes(
+          ['blog', 'note', 'instagram', 'x'].includes(
             channel.channel
           )
         )
@@ -72,9 +72,8 @@ describe('reference content read model', () => {
     ).toEqual([
       ['blog', 'draft'],
       ['note', 'draft'],
-      ['youtube', 'draft'],
-      ['instagram', 'draft'],
-      ['x', 'draft'],
+      ['instagram', 'blocked'],
+      ['x', 'blocked'],
     ]);
   });
 });

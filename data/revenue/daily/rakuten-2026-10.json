@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "channel": "rakuten",
+  "month": "2026-10",
+  "coverage": [
+    {
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "observedAt": "2026-12-02T10:48:39.199Z"
+    }
+  ],
+  "rows": [
+    {
+      "date": "2026-10-03",
+      "channel": "rakuten",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 1,
+      "finality": "provisional",
+      "observedAt": "2026-12-02T10:48:39.199Z"
+    },
+    {
+      "date": "2026-10-05",
+      "channel": "rakuten",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 2,
+      "finality": "provisional",
+      "observedAt": "2026-12-02T10:48:39.199Z"
+    },
+    {
+      "date": "2026-10-10",
+      "channel": "rakuten",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 1,
+      "finality": "provisional",
+      "observedAt": "2026-12-02T10:48:39.199Z"
+    },
+    {
+      "date": "2026-10-13",
+      "channel": "rakuten",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 1,
+      "finality": "provisional",
+      "observedAt": "2026-12-02T10:48:39.199Z"
+    },
+    {
+      "date": "2026-10-16",
+      "channel": "rakuten",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 1,
+      "finality": "provisional",
+      "observedAt": "2026-12-02T10:48:39.199Z"
+    },
+    {
+      "date": "2026-10-17",
+      "channel": "rakuten",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 1,
+      "finality": "provisional",
+      "observedAt": "2026-12-02T10:48:39.199Z"
+    },
+    {
+      "date": "2026-10-20",
+      "channel": "rakuten",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 1,
+      "finality": "provisional",
+      "observedAt": "2026-12-02T10:48:39.199Z"
+    },
+    {
+      "date": "2026-10-30",
+      "channel": "rakuten",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 2,
+      "finality": "provisional",
+      "observedAt": "2026-12-02T10:48:39.199Z"
+    }
+  ]
+}

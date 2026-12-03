@@ -1,6 +1,6 @@
 ---
 name: bar-chart-race
-domain: sns
+domain: channel
 description: Bar Chart Race (BCR) 動画を「データ生成 → レンダリング → キャプション」の一連で作る統合スキル。Use when user says "バーチャートレース", "bar chart race", "BCR作成", "BCR動画". Instagram リール / X 向けの動画フォーマット。--step で工程を指定。
 disable-model-invocation: true
 argument-hint: "<rankingKey> [--step generate|render|captions|all] [--platform instagram|x] [--dry-run]"
@@ -14,7 +14,7 @@ Bar Chart Race (全年度推移の順位変動アニメ動画) を 1 本の線�
 `render-bar-chart-race` / `post-bar-chart-race-captions` の 3 スキルを統合した (詳細手順は `reference/` に温存)。
 
 > **位置づけ**: BCR は Instagram リール / X 向けの動画フォーマット。
-> YouTube pilot は通常動画 master-first、TikTok は撤退済みのため対象外 (`.claude/rules/sns-content-standards.md` §0)。レンダは 1 本 4-20 分かかるため
+> YouTube・TikTok は撤退済みのため対象外 (`.claude/rules/sns-content-standards.md` §0)。レンダは 1 本 4-20 分かかるため
 > 瞬発力トラック (react-to-news) からは外す。投稿は本スキルでは行わず、各チャネルの既存投稿フローに委ねる。
 > **Remotion BCR レンダの正典入口は本スキル** (静止画/動画一般は `/render-sns-stills`、プレビューは `/preview-remotion`)。
 >

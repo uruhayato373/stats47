@@ -23,6 +23,7 @@ import { execFileSync } from "node:child_process";
 import { PROJECT_ROOT, toIsoWeek } from "../../../packages/ops/src/metrics/lib/auth.mjs";
 import { readMeasurementHealth, formatMeasurementHealth } from '../../../packages/ops/src/measurement/health.mjs';
 import { aspRevenueLines, productRevenueLine } from '../../../packages/ops/src/metrics/nsm-revenue-lines.mjs';
+import { readDailyDocs } from '../../../packages/ops/src/metrics/write-revenue-rollup.mjs';
 import { adsenseRevenueLine } from '../../../packages/ops/src/metrics/adsense-revenue.mjs';
 import { formatCycleHealth, readCycleHealth } from '../../../packages/ops/src/metrics/lib/cycle-health.mjs';
 import { createRequire } from 'node:module';
@@ -201,7 +202,7 @@ function daysBetween(from, to) {
  * アフィリエイト観測が 2026-08-28 で止まっていたのに、誰も見ない state ファイルの中で
  * 止まっていたため気づけなかった。**欠測を 0 円と印字しない** のがこの節の要点で、
  * ソースが古い項目は「判定不能」と出して毎週目に入るようにする
- * (正典: docs/00_プロジェクト管理/02_収益化戦略.md §1・§3.2)。
+ * (正典: docs/00_プロジェクト管理/02_事業戦略.md §1・§4.2)。
  */
 function readJsonOrNull(relativePath) {
   try {
@@ -236,7 +237,7 @@ function revenueSection(week) {
     if (ageDays > REVENUE_SOURCE_MAX_AGE_DAYS) {
       lines.push(
         `- アフィリエイト: **判定不能**（最終観測 ${latestAff.date} / ${ageDays} 日前。` +
-          `上限 ${REVENUE_SOURCE_MAX_AGE_DAYS} 日。週次 cron affiliate-ga4-weekly.yml を確認する）`,
+          `上限 ${REVENUE_SOURCE_MAX_AGE_DAYS} 日。週次の GA4 取得 affiliate-ga4-weekly.yml は 2026-12-03 に廃止済みで、アフィリエイト広告も停止中）`,
       );
     } else {
       lines.push(
@@ -271,6 +272,7 @@ function revenueSection(week) {
       weekStart: weekMon.toISOString().slice(0, 10),
       weekEnd: sundayStr,
       revenueHistory: readJsonOrNull(`${datasetDir("revenue.authenticated")}/revenue-history.json`),
+      daily: readDailyDocs(),
     }),
   );
 

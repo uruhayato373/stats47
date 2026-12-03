@@ -13,8 +13,8 @@ tags: [geo, gis, population, x, note, analytics, admin]
 ## 0. 位置づけ
 
 本書は、2026年9月（M1）に実際に動かす範囲を固定する実装契約である。戦略を増やす文書ではない。
-実行正典は台帳 `business-plan.m1`、運用確認はローカル管理画面
-`/strategy`、公開サイトの実装は `apps/web/src/app/geo/` とする。
+実行正典は台帳 `geo.analyses`・`geo.content-lifecycle` (`data/geo/analyses/`)、運用確認はローカル管理画面
+`/content/geo`、公開サイトの実装は `apps/web/src/app/geo/` とする。
 
 本書の自動承認範囲はローカル実装・テスト・投稿draft登録までである。初回3空間分析のR2 writeは
 2026年8月29日のオーナー明示指示に基づき完了した。Geo X固有画像15枚のexact R2 writeは、画像是正の
@@ -120,7 +120,7 @@ M1
 
 各`sourceLayer`は`calculation-input`または`context-only`を宣言し、`usedInCalculation`と矛盾できない。
 途中artifactを持つ分析は`evidenceManifestKey`と`detailR2KeyPattern`を両方持ち、片方だけの定義をvalidatorが拒否する。
-Geo公開集合`BUSINESS_PLAN_M1_GEO_ANALYSES`はspatial-crossだけを保持し、計算入力2層以上、細粒度geometry、
+Geo公開集合`GEO_LIFECYCLE_ANALYSES`はspatial-crossだけを保持し、計算入力2層以上、細粒度geometry、
 R2 snapshot・manifest・県別artifactの欠落をvalidatorとunit testが拒否する。
 
 Authored設定はgit TS、ランキング観測値はR2、X投稿実績は`data/sns/posts.json`、
@@ -128,21 +128,13 @@ note本文はR2という既存境界を維持する。管理画面用の第三�
 
 ## 4. X初回15投稿
 
-15件の本文、型、予定日時、画像種別、UTM campaignは`BUSINESS_PLAN_M1_X_POSTS`で確定する。
-ランキング投稿への退行を防ぐため、構成を`baseline=3 / spatial cross=9 / method=2 / decision=1`に固定する。
+15件の本文、型、予定日時、画像種別、UTM campaignは、2026-12-03 まで台帳 `business-plan.m1` の `xPosts` で確定していた。
+この台帳と生成コマンド (`business-plan:export-m1-x`・`business-plan:render-m1-x-geo`・`business-plan:audit-m1-x-geo`) は廃止した。
+以降のGeo投稿の生成・検証・登録は `/publish-geo-portfolio` と `/operate-geo-content` の手順に従い、`data/sns/posts.json` へ登録する。
+構成 (`baseline=3 / spatial cross=9 / method=2 / decision=1`) は、ランキング投稿への退行を防ぐための当時の固定である。
 baselineは単一指標の入口、crossは人口×地価・人口×洪水・人口×駅を各3件、methodは空間演算と限界、
 decisionは3分析の統合判断を担当する。一般の`post-x-batch`候補選定へGeoを混ぜない。
 baseline投稿のcanonicalはGeo旧URLではなく2050年人口増減率ランキングとする。
-生成・検証・登録は次の順序を固定する。
-
-```bash
-npm run business-plan:render-m1-x-geo
-node .claude/skills/sns/post-x-batch/scripts/lint-x-captions.cjs \
-  --in .local/r2/sns/_queue/business-plan-m1-x.json
-npm run business-plan:audit-m1-x-geo
-node .claude/skills/sns/post-x-batch/scripts/register-drafts.cjs \
-  --in .local/r2/sns/_queue/business-plan-m1-x.json --sync-draft
-```
 
 登録はdraftまでで、投稿ではない。各件は`geo-001-x-01`〜`geo-001-x-15`の固有keyを持つ。
 画像は`GeoX-InsightCard`で1080×1350（4:5、Xフィード既定）として投稿別に生成する。地図を主役にし、

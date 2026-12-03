@@ -3,7 +3,6 @@ import test from "node:test";
 
 import {
   buildAffiliatePortfolioState,
-  evaluateAffiliatePortfolioFreshness,
   validateAffiliatePortfolioState,
 } from "../lib/affiliate-portfolio-core.mjs";
 
@@ -100,20 +99,6 @@ test("discoveryだけでは二層比較を開始せずpilot gateをblockedにす
   assert.equal(state.gates.portfolio.status, "ready");
   assert.equal(state.gates.pilot.status, "blocked");
   assert.ok(state.gates.pilot.reasons.includes("eligible-lane-pair-missing"));
-});
-
-test("portfolio stateの欠損・10日超過をworkflow healthで検出する", () => {
-  assert.equal(evaluateAffiliatePortfolioFreshness(null, "2026-08-28T00:00:00Z").status, "blocked");
-  const stale = evaluateAffiliatePortfolioFreshness(
-    { generatedAt: "2026-08-01T00:00:00Z" },
-    "2026-08-28T00:00:00Z",
-  );
-  assert.equal(stale.status, "blocked");
-  assert.equal(stale.ageDays, 27);
-  assert.equal(
-    evaluateAffiliatePortfolioFreshness({ generatedAt: "2026-08-27T00:00:00Z" }, "2026-08-28T00:00:00Z").status,
-    "ready",
-  );
 });
 
 test("queue stateは除外profile本体を重複保存せず理由件数へ畳む", () => {

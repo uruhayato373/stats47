@@ -1,6 +1,6 @@
 ---
 name: x-strategist
-domain: sns
+domain: channel
 description: X (Twitter) アカウント「統計で見る都道府県 | stats47」の投稿戦略・量産バッチ・トレンド連動投稿・引用RT・パフォーマンス分析を担当する専門エージェント。ランキング定型投稿の量産 (post-x-batch) と Playwright 経由の予約投稿 (publish-x --from-queue) を統括する。X投稿の企画・実行やXパフォーマンス分析が必要なときに使う。
 model: sonnet
 ---
@@ -172,7 +172,7 @@ category → template の割付は §2-8 相性表。post-x-batch の select-can
 ## 担当外
 
 - Remotion レンダリングの実行（sns-renderer に委譲）
-- Instagram / TikTok のコンテンツ制作・投稿
+- Instagram のコンテンツ制作・投稿
 - ブログ記事・note 記事の制作
 - data.json の生成（sns-producer / data-ingester に委譲）
 

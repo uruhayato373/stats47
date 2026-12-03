@@ -27,7 +27,7 @@ import Image from "next/image";
 import { Badge } from "@stats47/components/atoms/ui/badge";
 import { Button } from "@stats47/components/atoms/ui/button";
 import { Separator } from "@stats47/components/atoms/ui/separator";
-import { ExternalLink, Instagram, MapPin, Youtube } from "lucide-react";
+import { ExternalLink, Instagram, MapPin } from "lucide-react";
 
 import { ArticleShell, PageHeader } from "@/components/layout";
 import { PanelGrid } from "@/components/layout/PageShell";
@@ -173,18 +173,6 @@ export default function PrivacyPage() {
               <Button variant="outline" size="sm" className="w-full">
                 <Instagram className="h-4 w-4 text-[#E1306C]" />
                 <span className="text-xs">@stats47jp</span>
-                <ExternalLink className="h-3 w-3 ml-auto" />
-              </Button>
-            </a>
-            <a
-              href={OPERATOR_PROFILE.links.youtube}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block"
-            >
-              <Button variant="outline" size="sm" className="w-full">
-                <Youtube className="h-4 w-4 text-[#FF0000]" />
-                <span className="text-xs">YouTube チャンネル</span>
                 <ExternalLink className="h-3 w-3 ml-auto" />
               </Button>
             </a>

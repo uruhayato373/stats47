@@ -1,6 +1,6 @@
 # アフィリエイト戦略メモ
 
-現行の運用正典は `.claude/rules/affiliate-ads-standards.md`、収益戦略は `docs/00_プロジェクト管理/02_収益化戦略.md`。
+現行の運用正典は `.claude/rules/affiliate-ads-standards.md`、収益戦略は `docs/00_プロジェクト管理/02_事業戦略.md`。
 
 ## 楽天返礼品の検索分類 (2026-09-08)
 

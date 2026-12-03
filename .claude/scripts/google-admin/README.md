@@ -26,7 +26,7 @@ custom dimensionの登録待ちは `.claude/rules/analytics-event-standards.md`�
 | GSC URL Inspection | API + Actions | 現状維持 | `fetch-metrics-weekly.yml` の url-inspection job |
 | GSC property 存在・権限監査 | API | API-only CIへ統合 | `audit-gsc.mjs`を再利用 |
 | GA4 週次 snapshot | Data API + Actions | 現状維持 | `fetch-metrics-weekly.yml` |
-| affiliate GA4 集計 | Data API + Actions | 現状維持 | `affiliate-ga4-weekly.yml` |
+| affiliate GA4 集計 | Data API + Actions | 廃止 (2026-12-03・アフィリエイト広告の停止に伴い workflow を削除) | `fetch-affiliate-ga4.cjs` は手動実行用に残す |
 | GA4 property / stream 監査 | Playwright | Admin APIへ移行 | property IDとstats47.jpを照合 |
 | GA4 custom dimensions 監査 | Playwright | Admin APIへ移行 | 台帳との突合は既存pure関数を再利用 |
 | GA4 custom dimension / key event 作成 | Playwright | Admin API + 承認付き手動Workflow | `analytics.edit`、1承認 最大10件 |
@@ -82,7 +82,7 @@ OAuth scope、必要ロールまで公式リファレンスとローカル `goog
 | code slot定義 | `apps/web/src/lib/google-adsense/constants.ts` |
 | AdSense report契約 | `packages/ops/src/metrics/lib/adsense-report-contract.mjs` |
 | secret / env名 | `config/env-registry.json` |
-| 自動処理の索引 | `docs/01_技術設計/06_自動化インベントリ.md` |
+| 自動処理の方針と手順 | `docs/01_技術設計/06_自動化インベントリ.md` |
 | 生成された監査state | `.claude/state/metrics/google-admin/` |
 
 status、期日、実測件数を本READMEへ複製しない。
@@ -360,9 +360,7 @@ workflow契約:
 3. Environment reviewerが承認する。
 4. applyがlive planを再計算し、一致時だけ計画の件数 (最大10件) を1件ずつ変更・verifyする。
 
-workflow追加時は
-`docs/01_技術設計/06_自動化インベントリ.md`と
-`.github/workflows/README.md`を同じ差分で更新する。
+workflow追加時は yml の冒頭コメントに目的と正典を書き、`npm run ci:workflows` で `.local/ci/workflows.json` を作り直す。手順は`docs/01_技術設計/06_自動化インベントリ.md`。
 
 ### Phase 4: ローカルPlaywrightをresidual専用にする
 
@@ -387,7 +385,7 @@ AdSense unit作成・改名は管理画面で人が行い、その後API invento
 3. `analytics-event-standards.md`の登録方法をAPI-firstへ更新する。
 4. `ga4-analyst.md`の担当外記述をAPI/UI residualへ更新する。
 5. 本README、Playwright認証設計、機能バックログ間の重複を作らない。
-6. workflow追加後だけ自動化インベントリを更新する。
+6. workflow追加後は yml の冒頭コメントを書き、`npm run ci:workflows` を実行する。
 7. 文書変更後に`npm run docs:fix`と`npm run docs:check`を実行する。
 
 ## 人間が行う工程

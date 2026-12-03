@@ -324,13 +324,6 @@
       "s3Client": 0,
       "reason": "配信を疎通確認する shell スクリプトは TS を直接 import できない"
     },
-    ".github/workflows/affiliate-ga4-weekly.yml": {
-      "stats": 0,
-      "ranking": 0,
-      "origin": 1,
-      "s3Client": 0,
-      "reason": "workflow の YAML 設定・shell ステップは TS を直接 import できない"
-    },
     ".github/workflows/ai-content-gemini-daily.yml": {
       "stats": 0,
       "ranking": 0,

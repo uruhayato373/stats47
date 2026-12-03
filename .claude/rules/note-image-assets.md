@@ -54,7 +54,7 @@ JSON を直接読んで制作内容や版を探さない。正本に行の無い
   減色で照合に落ちた記事は原寸で目視し、同じ画像なら出力された `--reviewed-match <key>:<token>` を足して再実行する (`--keys` にも同じキーが要る)。
   token は採用版の SHA・配信版の SHA・公開 URL の組から作るので、どれかが変われば無効になる。確認は台帳の `published.visualReview` に残り、3 つが同じ間は再指定が要らない。
   `verify-cover-refresh.mjs [--keys ...]` も台帳起点で検査する。管理画面からの保存は以下の制作内容・目視確認だけ。
-- `/content/note/covers` と `/ops/image-library` は同じ台帳を読む。非公開画像はlocalhostのGET proxyでSHAを照合して表示し、
+- `/channel/note/covers` と `/content/image-library` は同じ台帳を読む。非公開画像はlocalhostのGET proxyでSHAを照合して表示し、
   ローカル画像キャッシュを永続化しない。取得失敗・旧版未回収・未判定・未反映・観測の鮮度を表示する。
 - Wrangler OAuthの期限切れは、既存sessionを非対話で更新し、同時画像取得は1回の更新を共有する。
   更新後の認証を読み直し、子プロセスもTLSを検証する。失効などで更新不能なら接続案内を表示して停止する。
@@ -198,4 +198,4 @@ git に置くと有料記事の行き場が無く (公開 R2 に置けない)、
 
 ## 本文画像の改善台帳
 
-本文画像の使用先・元データ・旧新比較・スマホ確認は `/ops/image-library` で管理する。手順・R2候補保存・入力復元・失効条件は `apps/admin/README.md`「記事・画像の改善管理」。統計図は保存した数値・年・単位を使う決定的rendererで生成し、カバーの画像生成経路とは分ける。
+本文画像の使用先・元データ・旧新比較・スマホ確認は `/content/image-library` で管理する。手順・R2候補保存・入力復元・失効条件は `apps/admin/README.md`「記事・画像の改善管理」。統計図は保存した数値・年・単位を使う決定的rendererで生成し、カバーの画像生成経路とは分ける。

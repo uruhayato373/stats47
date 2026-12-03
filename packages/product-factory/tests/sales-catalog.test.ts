@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { BUSINESS_PLAN_M1_NOTE_PRODUCTS } from "@stats47/data-configs/business-plan";
+import { GEO_NOTE_PRODUCTS } from "@stats47/data-configs/products";
 import { KDP_LISTINGS } from "../../../config/paths.mjs";
 import { buildSalesCatalog, CURRENT_SALES_REVISIONS, csvCell, escapeHtml, localPath, renderSalesCsv, renderSalesHtml, verifyManifest } from "../src/build/sales-catalog";
 
@@ -24,7 +24,7 @@ describe("sales readiness does not conflate generation and publication", () => {
   });
   it('treats a note product saved and read back in private R2 as verified without a local build (2026-11-08)', () => {
     const root = fixture();
-    const product = BUSINESS_PLAN_M1_NOTE_PRODUCTS[0];
+    const product = GEO_NOTE_PRODUCTS[0];
     json(root, 'data/note/articles.json', { articles: [{ key: product.articleKey, status: 'published',
       body: { store: 'r2-private', manifest: { sha256: 'a'.repeat(64), files: 10 }, verifiedAt: '2026-11-08T00:00:00Z' } }] });
     const offer = buildSalesCatalog(root, '2026-11-08').offers.find((item) => item.id === product.id)!;

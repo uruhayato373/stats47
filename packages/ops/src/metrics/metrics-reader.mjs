@@ -8,7 +8,7 @@
  * GA4 KPI は country=Japan clean slice。GSC は日別欠損を検出し insufficient-data で WoW を止める。
  *
  * stats47 の NSM は週次収益。engagedSessions は流入品質の補助KPI。
- * 定義は `docs/00_プロジェクト管理/02_収益化戦略.md` を参照。
+ * 定義は `docs/00_プロジェクト管理/02_事業戦略.md` を参照。
  *
  * 必要な資源:
  *   - サービスアカウント鍵（env GOOGLE_SERVICE_ACCOUNT_KEY_JSON かリポジトリルートの stats47-*.json。packages/ops/src/google/google-client.cjs が読む）
@@ -465,7 +465,7 @@ export async function fetchWeeklyNsmMetrics({ week = null, asOf = null } = {}) {
       `週次期間契約: KPI/WoW は finalized7d (GSC ${ranges.gsc.this.start}〜${ranges.gsc.this.end} / GA4 ${ranges.ga4.this.start}〜${ranges.ga4.this.end}) と直前の重複しない previous7d のみ`,
       "GA4 は country=Japan clean slice (raw は pollution 監視専用)",
       "NSM = 週次収益。GA4 engagedSessions は Japan-only 期間集計の補助KPI (チャネル行の合算ではない)",
-      "NSM 定義: docs/00_プロジェクト管理/02_収益化戦略.md",
+      "NSM 定義: docs/00_プロジェクト管理/02_事業戦略.md",
     ],
   };
 }

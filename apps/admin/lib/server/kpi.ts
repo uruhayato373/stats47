@@ -1,9 +1,8 @@
-import { addDays, isoWeekOf, isoWeekRange, jstDateOf } from "@stats47/ops/metrics/periods.mjs";
+import { isoWeekRange } from "@stats47/ops/metrics/periods.mjs";
 import "server-only";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
-import { describeChannel, weeklyProductRevenue } from "@stats47/ops/metrics/product-revenue.mjs";
 import { summarizeWeeklyRevenue, weeklyRevenueNode } from "@stats47/ops/metrics/weekly-revenue.mjs";
 
 import { cached, fileExists, hasError, readCsv, readJson, statePath, TTL, wrap, type Wrapped } from "./state-io";
@@ -12,7 +11,7 @@ import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
 /**
  * KPI ツリーと商品の週次実売 (読み取り専用)。
  * - KPI の値・比較・状態・施策は週次 CI が書く measurement-cycle/latest.json が正典
- * - 目標は事業計画 catalog から生成する kpi-tree.json が正典 (週次 CI の再生成を待たずに出すため id で結合する)
+ * - 目標は metrics.json から生成する kpi-tree.json が正典 (週次 CI の再生成を待たずに出すため id で結合する)
  * - 商品の週次実売は revenue-history.json を、週次 Issue と同じ関数 (product-revenue.mjs) で計算する
  */
 
@@ -36,6 +35,8 @@ export interface KpiNode {
   value: string | null;
   previous: string | null;
   note?: string;
+  /** 比べた相手の週 (28 日の値は 4 週前、1 週間の値は前の週) */
+  compareWeek?: string;
   improvements: string[];
   target: KpiTarget | null;
 }
@@ -133,59 +134,6 @@ export function readWeeklyRevenue(week: string): Wrapped<WeeklyRevenue> {
         daily: readDailyRevenue(),
       });
       return { ...result, weekStart: monday, weekEnd: sunday } as WeeklyRevenue;
-    }),
-  );
-}
-
-export interface ChannelRevenue {
-  channel: string;
-  status: "ok" | "unmeasurable";
-  yen: number | null;
-  count: number | null;
-  estimate: boolean;
-  text: string;
-}
-
-export interface WeeklyProductRevenue {
-  weekStart: string;
-  weekEnd: string;
-  status: "ok" | "unmeasurable";
-  yen: number | null;
-  count: number | null;
-  channels: ChannelRevenue[];
-  entries: number;
-  latestDate: string | null;
-}
-
-/** 直近の月曜〜日曜 (JST) を返す。今週はまだ終わっていないので、終わった直近の週を使う。 */
-function lastCompletedWeek(now = new Date()): { weekStart: string; weekEnd: string } {
-  const thisMonday = isoWeekRange(isoWeekOf(jstDateOf(now))).monday; // 正本は packages/ops/src/metrics/periods.mjs (JST の暦日で数える。SCRIPT-ISO-WEEK-UNIFY-01)
-  return { weekStart: addDays(thisMonday, -7), weekEnd: addDays(thisMonday, -1) };
-}
-
-export function readWeeklyProductRevenue(): Wrapped<WeeklyProductRevenue> {
-  return cached("weekly-product-revenue", TTL.weekly, () =>
-    wrap(() => {
-      const history = fileExists(REVENUE_HISTORY) ? readJson<{ entries?: { date: string }[] }>(REVENUE_HISTORY) : null;
-      const window = lastCompletedWeek();
-      const week = weeklyProductRevenue({ revenueHistory: history, ...window });
-      const entries = history?.entries ?? [];
-      return {
-        ...window,
-        status: week.status,
-        yen: week.yen,
-        count: week.count,
-        entries: entries.length,
-        latestDate: entries.map((e) => e.date).sort().at(-1) ?? null,
-        channels: Object.entries(week.channels).map(([channel, r]) => ({
-          channel,
-          status: r.status,
-          yen: r.yen ?? null,
-          count: r.count ?? null,
-          estimate: Boolean(r.estimate),
-          text: describeChannel(channel, r),
-        })),
-      };
     }),
   );
 }

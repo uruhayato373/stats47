@@ -175,7 +175,15 @@
             ]
           },
           "status": {
-            "type": "string"
+            "enum": [
+              "proposed",
+              "running",
+              "measuring",
+              "paused",
+              "done",
+              "abandoned"
+            ],
+            "description": "実験の状態。paused は保留 (続けるか打ち切るかの判断待ち)。遷移の許可は .claude/scripts/lib/experiments-state.mjs の ALLOWED"
           },
           "created_at": {
             "type": "string"
@@ -607,6 +615,138 @@
                     "type": "string"
                   },
                   "description": "案内を置くブログの slug"
+                }
+              }
+            }
+          },
+          "pilot": {
+            "type": "object",
+            "description": "収益化の pilot の判定に使う項目 (2026-12-03 に data/business/pilot-board.json から統合)。管理画面の「実験と pilot」と経営状況の判断ゲートが読む",
+            "required": [
+              "route",
+              "schedule",
+              "metrics"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "route": {
+                "type": "string"
+              },
+              "criteria": {
+                "type": "object",
+                "description": "合格 (続ける) と撤退 (やめる) の基準。オーナーが決めた値だけを書く",
+                "additionalProperties": false,
+                "minProperties": 1,
+                "properties": {
+                  "pass": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "stop": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "schedule": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "required": [
+                      "kind",
+                      "start",
+                      "startEvidence",
+                      "windowDays"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "kind": {
+                        "const": "window"
+                      },
+                      "start": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                      },
+                      "startEvidence": {
+                        "type": "string"
+                      },
+                      "windowDays": {
+                        "type": "integer",
+                        "minimum": 1
+                      }
+                    }
+                  },
+                  {
+                    "type": "object",
+                    "required": [
+                      "kind",
+                      "id"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "improvement",
+                          "experiment"
+                        ]
+                      },
+                      "id": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                ]
+              },
+              "metrics": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "label",
+                    "kind"
+                  ],
+                  "properties": {
+                    "label": {
+                      "type": "string"
+                    },
+                    "kind": {
+                      "enum": [
+                        "ga4-nav-click",
+                        "sales-ledger",
+                        "note-dashboard",
+                        "experiment",
+                        "unrecorded"
+                      ]
+                    },
+                    "surface": {
+                      "type": "string"
+                    },
+                    "channel": {
+                      "type": "string"
+                    },
+                    "productIds": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "noteIds": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "reason": {
+                      "type": "string"
+                    }
+                  }
                 }
               }
             }

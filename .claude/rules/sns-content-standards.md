@@ -8,7 +8,7 @@ paths:
 ---
 # SNS コンテンツ標準 (チャネル戦略 + 投稿雛形 + 頻度リミットの正典)
 
-stats47 の SNS 運用 (X / Instagram / YouTube pilot / note) における**実行規約の単一ソース (SSOT)**。
+stats47 の SNS 運用 (X / Instagram / Threads / note) における**実行規約の単一ソース (SSOT)**。
 SNS 投稿を企画・生成・投稿・計測する agent / skill / 人間はこれに従う。
 統計画像内の文言は4媒体共通の[最小テキスト規約](chart-image-copy.md)に従う。
 投稿画像の発行元表現は [`デザインシステム`](../../docs/01_技術設計/04_デザインシステム.md) の「地域のデータアトラス」を共有し、画像種別の寸法・生成・配信は `.claude/rules/ogp-image-standards.md` を参照する。投稿本文・データ・画像形式の個別契約は本規約を正典とする。
@@ -19,7 +19,7 @@ SNS 投稿を企画・生成・投稿・計測する agent / skill / 人間は�
 
 ---
 
-## 0. チャネル別の位置づけ (2026-09-23 更新)
+## 0. チャネル別の位置づけ (2026-12-03 更新)
 
 | チャネル | 位置づけ | 目標 | 頻度上限 | 主フォーマット | primary agent |
 |---|---|---|---|---|---|
@@ -27,18 +27,8 @@ SNS 投稿を企画・生成・投稿・計測する agent / skill / 人間は�
 | **X** | 自動化・トレンド瞬発 | 1-2K 維持・サイト送客 | 予約 3 / 日 (引用RT を含め 1 日 ≤ 3) | ランキング / 地域 / テーマ投稿 / 引用RT | `x-strategist` |
 | **note** | 外部衛星 | stats47 への送客 | 上限なし (2026-08-03 オーナー判断で撤廃・下記) | 広い検索意図の記事 | `note-manager` |
 | **Threads** | 新規 (2026-09-23〜) | サイト送客・IG 以外の Meta 面の反応検証 | 予約 2 / 日 (X の朝枠・昼枠の題材を 10 時台・17 時台に転用。Playwright で Threads Web の予約機能を使う `/publish-threads`。予約は同時 25 件までなので枠が空いたら補充) | テキスト + 画像 1 枚 | `x-strategist` |
-| **YouTube** | **保留 (2026-09-23 オーナー判断)** | — | **新規投稿しない** | — | `strategy-advisor` (実験 owner) |
+| **YouTube** | **撤退 (恒久・2026-12-03 オーナー判断: 収益化の見込みが無い)** | — | **0 (投稿しない)** | — | — |
 | **TikTok** | **撤退 (恒久)** | — | **0 (投稿しない)** | — | — |
-
-### YouTube pilot の方式 (2026-08-23〜、EXP-006・2026-09-23 から保留)
-
-- **通常動画をマスターコンテンツにする**。YouTube 用の 6〜12 分動画を先に編集し、そこから Instagram Reels / X 用に各 2〜4 本を切り出す
-  (IG の予想クイズ型リールはこの切り出しとは別枠で、pilot を待たずに出す。§2-4)
-- マスターは台本・ナレーション・実写/ストック・図表を NLE で編集する。**Remotion は図表・地図・短いアニメーション素材に限る**。Remotion の自動ランキング動画をマスターにしない
-- 1 本ごとにランキング / ブログ / テーマの根拠 URL、使用 metric、`surveyId` / provenance を台本と説明欄へ引き継ぐ。出典確認なしで公開しない
-- Shorts-first、Bar Chart Race の横流し、47県分割、同一動画の自動量産は pilot 対象外
-- 編集・事実確認・Studio 投稿は人間承認。OAuth / 自動アップロード / 定期 cron は pilot 成功判定後まで再実装しない
-- pilot の企画・基準・結果は `data/business/experiments.json` の `EXP-006`、投稿実績は `posts.json` を SSOT とする
 
 ### 差別化軸
 
@@ -53,9 +43,7 @@ SNS 投稿を企画・生成・投稿・計測する agent / skill / 人間は�
 
 | ルール | 値 | 根拠 |
 |---|---|---|
-| **TikTok に投稿しない** | 0 | 撤退恒久 |
-| **YouTube 通常動画は pilot 中3本まで** | ≤ 3 / 6週間 | 少量で制作工数・視聴維持・送客を検証する。Shorts 単独量産は禁止 |
-| **YouTube マスター1本からの派生** | Reels / X 各 2〜4 本 | マスター先行。派生は同じ主張・出典を保ち、切り抜きだけで意味を歪めない |
+| **TikTok・YouTube に投稿しない** | 0 | 撤退恒久 (YouTube は 2026-12-03・収益化の見込みが無い) |
 | **X は 1 日 3 本まで** (`X_DAILY_MAX=3`) | ≤ 3 / 日 | スパム判定回避。予約 + 引用RT + ニュース連動の合算 |
 | **X 定型ストックは 1 日 3 本** (`X_WEEKLY_TARGET_MIN=21` / `X_WEEKLY_TARGET_MAX=21`) | 21 / 週 | 2026-09-23 夕方のオーナー判断で同日朝の「週 2-3 本」を撤回。1 日の 3 枠は時間をずらし、ランキング・地域・テーマなど型を混ぜる。同じ指標・同じ県・同じテーマを再投稿しない |
 | **X 引用RT は 1 日 3 本まで** | ≤ 3 / 日 | 上記 1 日上限の内数。スパム判定回避 |
@@ -208,8 +196,9 @@ X 投稿の「型」は台帳 `sns.x-catalog` (`data/sns/x-catalog.json`) の `t
 
 ### 2-4. 動画は 2 種類だけ (2026-11-06 オーナー決定)
 
-作る動画は**ランキングのショート** (`RankingYouTube-Short`・`RankingInstagram-Reel`) と**バーチャートレース** (`BarChartRace-YouTubeShort`・`BarChartRace-InstagramReel`) だけにする。
-実績 (`data/sns/metric-snapshots/` の投稿ごとの最新値): YouTube ショート 63 本の再生数の中央値 663、バーチャートレース 2 本の中央値 1,440。
+作る動画は**ランキングのリール** (`RankingInstagram-Reel`) と**バーチャートレース** (`BarChartRace-InstagramReel`) だけにする。
+X にバーチャートレースを出すときは同じ縦型の構成を使い、最後の画面だけ X 向けの文言にする (`render-bar-chart-race.ts --platform x`。`variant: "x"`)。
+実績 (`data/sns/metric-snapshots/` の投稿ごとの最新値): バーチャートレース 2 本の再生数の中央値 1,440。YouTube は 2026-12-03 に撤退し、YouTube 用の構成 (`RankingYouTube-Short`・`BarChartRace-YouTubeShort`) は削除した。
 予想クイズのリール、バズ地図の動画、人の移動と駅の動画は撤去した。予想クイズのカルーセル (§2-3b) とバズ地図の静止画は残す。動画を増やすときは、実績を示してから決める。
 人の移動の動画の投稿 workflow (`migration-flow-{weekly,monthly,annual}.yml`) も 2026-11-14 のオーナー決定「一旦やめる」で削除した。再開するときは git の履歴 (削除したコミットの 1 つ前) から戻す。
 
@@ -295,7 +284,7 @@ X 投稿に添付できる画像種の正本は台帳 `sns.x-catalog` の `image
 - **量産の既定は `ranking-card`** (quick-still.ts で決定的・数秒生成)。tile-map/scatter/compare は
   Remotion レンダが要るため瞬発量産には重い (バッチは ranking-card を主軸に、多様性のため一部 tile-map)。
 - **Geoは一般量産の対象外**。`domain=geo`は`/operate-geo-content`だけで生成し、ranking-card/tile-mapを
-  流用しない。15件構成はbaseline 3 / spatial cross 9 / method 2 / decision 1を機械検証する。
+  流用しない。キューの構成 (baseline は全体の 2 割まで・cross-analysis が主役) は `x-strategist` が組むときに確かめる (旧 M1 の 15 件の機械検証は外した)。
 - SVG→PNG 変換は `packages/ops/src/media/svg-to-png.cjs` に一本化 (sharp 失敗時は exit≠0 で確実化)。
 
 ### 2-9a. SNS画像の構図提案と実データ制作 (2026-10-11 オーナー指定)
@@ -366,8 +355,7 @@ Instagramは同じ入力から表紙・データ本体・出典/案内の3枚を
   quote_url / media_path / status / scheduled_at / posted_at / impressions / likes / reposts /
   replies / bookmarks / metrics_updated_at / template / metric_keys / parent_post_id / source_timecode /
   survey_ids / provenance_urls / ...`
-- **YouTube master と派生投稿の関係**: master は `platform=youtube` / `post_type=video`、派生 Reels / X は
-  master と同じ `content_key` を持ち、`parent_post_id=<YouTube row id>` と `source_timecode=<開始>-<終了>` を記録する。
+- `parent_post_id` / `source_timecode` と `platform=youtube` の行は、撤退前 (〜2026-12-03) の履歴行だけが持つ。新規行では使わない。
   使用した調査と出典は全行で `survey_ids` / `provenance_urls` を引き継ぐ
 - メトリクスは投稿後に `/update-sns-metrics` が UPDATE。時系列 snapshot は
   `data/sns/metric-snapshots/` が SSOT
@@ -380,13 +368,13 @@ Instagram は予約表のエントリを `register-ig-schedule.cjs` で登録し
 
 | たどる先 | 置き場 |
 |---|---|
-| 台本 | 短文・カルーセル = 行の `caption`。長尺 (YouTube) = `script_path` → `data/sns/scripts/<id>.json` (`scripts.schema.json`) |
+| 台本 | 短文・カルーセル = 行の `caption`。長尺 (撤退前の YouTube 履歴行のみ) = `script_path` → `data/sns/scripts/<id>.json` (`scripts.schema.json`) |
 | 状態 | `status` (draft / scheduled / posted / deleted。store が語彙外を拒否) |
 | 承認 | `approval` = `{state: pending/approved/rejected/unrecorded, by, at, via, note}` |
 | 外部 ID | `store.externalIdOf(row)` が `post_url` から導出。導出できない Instagram の media_id だけ `external_id` に保存 |
 | 素材 | `assets[]` = `{role, order, state: archived/missing, drive_path, sha256, bytes, mime, source, reason}`。画像実体はprivate R2 `sns-assets/<platform>/<id>/<role>-<order>/<sha>.*`。旧画像と動画はGoogle Drive `stats47/SNS素材/` |
 | 観測値 | 最新値は行の `impressions` 等。時系列は `metric-snapshots` を `sns_post_id = id` で引く (Instagram は週次 CI の `link-ig-media.cjs` が media_id で結ぶ) |
-| 確認画面 | 管理画面 `http://127.0.0.1:4747/sns/<id>` (読み取り専用) |
+| 確認画面 | 管理画面 `http://127.0.0.1:4747/channel/<id>` (読み取り専用) |
 
 - **新規投稿は承認必須**。承認は `node .claude/scripts/sns/approve-posts.cjs --list` で一覧し、オーナーの指示で
   `--ids` / `--schedule instagram-wNN` / `--content-key` を記録する (承認できるのは draft だけ)。予約・投稿の道具
@@ -398,8 +386,7 @@ Instagram は予約表のエントリを `register-ig-schedule.cjs` で登録し
   `archive-sns-assets.mjs` が取得元 (`media_path` → IG 予約表の slides と R2 命名規約 → `.local/r2`) から複製し、読み戻して
   sha256 を照合する。`publish-x` / `publish-threads` (`--sync-ledger` を含む) / `post-instagram` は予約・投稿後に自動で呼ぶ。
   CI 投稿の Instagram は `/sns-weekly-plan` で Mac から `--since` 実行する。取得元が消えた素材は `state: "missing"` と理由を残す。
-- 過去分の補完は `backfill-post-trace.mjs` (2026-10-09 実行済み。YouTube の予約 30 件を oEmbed で公開確認、台帳に無い公開動画 7 本を追加)。
-  URL の無い YouTube posted 42 行と content_key 不明の 2 本はオーナーの Studio 確認待ち
+- 過去分の補完は `backfill-post-trace.mjs` (2026-10-09 実行済み)。YouTube は撤退したため、URL の無い YouTube の履歴行は補完しない
 
 ---
 
@@ -427,7 +414,7 @@ SNS 投稿の stats47.jp リンクには UTM を付ける。note は付けない
 
 | パラメータ | 値 |
 |---|---|
-| `utm_source` | `x` / `instagram` / `youtube` / `threads` |
+| `utm_source` | `x` / `instagram` / `threads` |
 | `utm_medium` | `social` |
 | `utm_campaign` | ranking: `<rankingKey>` / compare: `compare-<areaA>-vs-<areaB>` / correlation: `correlation-<keyX>--<keyY>` / geo: `<analysis contentId>` / theme: `theme-<themeKey>` / area: `area-<areaCode>` |
 | `utm_content` | `<template>` (例: `shock`, `paradox`) |
@@ -452,7 +439,6 @@ https://stats47.jp/ranking/taxable-income-per-capita
 | **X (瞬発)** | `find-quote-rt` / `react-to-news` | (キャプション) | `publish-x` → `mark-sns-posted` | `update-sns-metrics` |
 | **X (Geo地域分析)** | `operate-geo-content` (問い・layer・operation・role契約) | `GeoX-InsightCard` → PNG/source SHA監査 → draft同期 | ユーザー明示時だけagentが`publish-x` | `update-sns-metrics` + Geo landing events |
 | **IG** | `generate-instagram-schedule` (+ `post-ig-6angles`) → `register-ig-schedule.cjs` (台帳登録) → `approve-posts.cjs --schedule` | `render-sns-stills` | `post-instagram` (GHA cron・承認済みだけ) → `record-posted.cjs` | `update-sns-metrics` |
-| **YouTube pilot** | EXP-006 の brief → draft 行 + `article-writer` が台本 `data/sns/scripts/<id>.json` (構成・出典表) → 承認 | NLE で通常動画を編集 (`chart-author` / Remotion は図表素材のみ) | 人間が事実確認 → YouTube Studio へ手動投稿 → `sns-posts-store.cjs` で記録 | Studio の 30秒維持率・平均視聴率・視聴数を14日後に手動記録 + GA4 YouTube UTM |
 | **buzz-map (X/IG 横断)** | curated catalog (`build-buzz-map-catalog.ts --next`・正典 `buzz-map-standards.md` §4-5) | agentが`prepare-buzz-map-batch.ts` (landing contract+isPostable→R2→draft)を実行。adminは閲覧のみ | 既存 guarded flow (`publish-x` / IG cron — draft からの昇格は人間判断) | `buzz-map-attribution.mjs` (campaign 別) → score 還流 |
 
 - **buzz-map の deep-click 計測は要ユーザー操作 (GA4 custom dimension)**: `buzz-map-attribution.mjs` は
@@ -468,8 +454,6 @@ https://stats47.jp/ranking/taxable-income-per-capita
   `caption.txt` を R2 push → posts.json draft `template=buzzmap-<型>`)、`preview-remotion` はプレビュー専用 (レンダしない)
 - 週次運用は `/sns-weekly-plan` が上記を 1 コマンドで束ねる
 - 競合の定点観測は `/competitor-scan` (月次)。示唆は §2-10 の承認ゲート経由でカタログへ反映
-- **YouTube 自動化の停止線**: pilot 中は Data API / OAuth / upload cron を持たない。3本の結果を EXP-006 で判定し、
-  継続が決まった場合だけ専用 skill / uploader / 自動計測の要否を設計する
 
 ---
 
@@ -482,9 +466,9 @@ draft登録・予約・即時投稿・dry-run・レンダ・R2 push・再生成�
 (skill `.agents/skills/management/admin-console/SKILL.md`、実装 `apps/admin/` — 独立 Next.js App Router アプリ、
 localhost 専用・127.0.0.1 bind 固定。2026-07-16 に旧 node:http 実装から完全移管、`sns:gallery` alias 廃止)。
 全チャネルの制作・公開状態は `/content`、参考文献からサイト・ブログ・note・Kindleへの展開状況は
-`/content/references`、X / Instagramの投稿確認は `/content/{x,instagram}` または共通 `/sns`、Geo契約は`/data/geo`、OGP/リンクカード/note カバー・
-記事内画像/動画 master とブログ SVG カタログは `/ops/image-library` (SVG は `?format=svg`)、**現況レビュー (今週の判断の要約・週次メトリクス) は `/dashboard`**、
-進捗キューは `/site/queues`、Geo契約の明細は `/data/geo`・`/sns/geo-plan` で横断閲覧する
+`/content/references`、X / Instagramの投稿確認は `/channel/{x,instagram}` または共通 `/channel`、Geo契約は`/content/geo`、OGP/リンクカード/note カバー・
+記事内画像/動画 master とブログ SVG カタログは `/content/image-library` (SVG は `?format=svg`)、**経営状況 (今週の判断の要約・週次メトリクス) は `/strategy/status`**、
+進捗キューは `/site/queues`、Geo契約の明細は `/content/geo` で横断閲覧する
 (画像資産の列挙 collector は CI 静的ギャラリー `build-image-gallery.mjs` と `packages/ops/src/media/gallery-collectors.mjs` を共用。
 現況 collector は `apps/admin/lib/server/dashboard.ts`、state/md を読み取り専用ミラーでライブ読み)。
 
@@ -515,16 +499,15 @@ localhost 専用・127.0.0.1 bind 固定。2026-07-16 に旧 node:http 実装か
 
 - サムネイル (.png) / caption.txt / posts.json の投稿記録・メトリクスは**永続**
 - **台帳の `assets[]` に Drive へ保全済みの動画 (role=video, state=archived) が無い content_key の mp4 は削除しない** (§3-1。2026-10-09〜)
-- YouTube pilot の通常動画 master は再編集可能なソース資産のため `video/<slug>/master.mp4` に保持し、30日削除の対象外とする
 - draft / scheduled が残る content_key の素材は削除しない (再投稿予定を守る)
 - 削除済み動画を再投稿したい場合は **Remotion で再レンダー**する (素材は再生成可能な派生物)
 - 背景: R2 は無料枠 10GB を超過し課金中 (2026-07 時点 20.65GB)。動画の無制限保持は肥大の主因になる
 
 ## 5.6 予約中の投稿画像の週次確認 (2026-09-23〜)
 
-次の 8 日間に予約・下書きがある X / Threads / Instagram 投稿の画像と本文を、毎週日曜 09:00 に Mac の日次タスク
-(launchd `com.stats47.daily-task` の朝の枠 → `scripts/scheduled/sns-image-review.sh` → `.claude/scripts/sns/review-sns-images.ts`) が確認する
-(2026-11-30 に日曜 07:30 の単独の登録から移した)。
+次の 8 日間に予約・下書きがある X / Threads / Instagram 投稿の画像と本文を、`scripts/scheduled/sns-image-review.sh` →
+`.claude/scripts/sns/review-sns-images.ts` が確認する。2026-12-03 に SNS を投稿方針の整理まで止めたので、Mac の日次タスクの配線から外した
+(Threads の補充・X の公開済み確認も同じ。再開するときは `packages/ops/src/daily-task/daily-task.mjs` の朝の枠へ戻す)。
 **CI でなく Mac で動かすのは、X / Threads の画像をこの Mac で作り `.local/r2/sns/` から上げるため**
 (作業コピーは 30 日で消える。正本は private R2 の `sns-assets/` で、確認ジョブと `publish-x` / `publish-threads` はローカルに無ければそこから照合つきで戻す。2026-11-08)。
 
@@ -557,6 +540,6 @@ localhost 専用・127.0.0.1 bind 固定。2026-07-16 に旧 node:http 実装か
 - **バズ地図カード (日本地図×統計)**: 規約 `.claude/rules/buzz-map-standards.md` / スキル `.claude/skills/sns/buzz-map/SKILL.md` / Remotion feature `apps/remotion/src/features/buzz-map/` (owner: sns-renderer、co: X配信=x-strategist / IG配信=instagram-strategist / 地理データ=gis-curator)
 - メトリクス時系列: `.claude/skills/analytics/sns-metrics-improvement/`
 - agent 責務: `.claude/agents/README.md` (Tier 4 SNS) / X オーナー `.claude/agents/x-strategist.md`
-- 収益化での SNS 位置づけ: `docs/00_プロジェクト管理/02_収益化戦略.md` §6
+- 収益化での SNS 位置づけ: `docs/00_プロジェクト管理/02_事業戦略.md` §6
 - 競合 memory: `project_competitor_riskmap_jp` / `feedback_sns_competitor_search` / `project_competitor_indicator_benchmark`
 - SNS 10K ロードマップ memory: `project_sns_10k_roadmap`

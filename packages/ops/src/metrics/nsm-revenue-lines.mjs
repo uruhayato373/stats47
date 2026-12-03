@@ -1,7 +1,7 @@
 /**
  * 週次収益 (NSM) の ASP 別の行と商品の行を作る (純関数)。
  *
- * 収益化戦略 §1 は「週次収益 = AdSense 確定額 + アフィリエイト発生額 + 商品の実売額」と定めるが、
+ * 事業戦略 §1 は「週次収益 = AdSense 確定額 + アフィリエイト発生額 + 商品の実売額」と定めるが、
  * 週次 Issue は GA4 の表示・クリックしか出さず、ASP の成果を読んでいなかった (2026-09-25 NSM-ASP-REVENUE-01)。
  *
  * 入力と意味:
@@ -123,12 +123,13 @@ export function rakutenResult(rakutenResults, asOf) {
  * KDP の売上を自動で取り込む経路はまだ無い。よって台帳が空でも、販売中の商品があれば ¥0 ではなく未計測。
  * 以前は台帳が空なら「¥0」と書き、記録があっても存在しない `date` / `amountYen` を読んで常に ¥0 になっていた (2026-09-25)。
  *
- * @param {{ ledger: any, liveProductCount: number|null, weekStart: string, weekEnd: string, revenueHistory?: object|null }} input
+ * @param {{ ledger: any, liveProductCount: number|null, weekStart: string, weekEnd: string, revenueHistory?: object|null, daily?: Array<object> }} input
+ *   daily … 収益の明細 (data/revenue/daily の全 doc)。週の 7 日を覆うチャネルは明細から出す
  *   liveProductCount … 販売中と分かっている商品の数 (KDP の `kdp-weekly-publication.json` の s1Live + pilotLive)。
  *                      S1 シリーズと試行分だけなので全体の数ではなく下限。読めなければ null
  *   weekStart / weekEnd … 週の月曜・日曜 (YYYY-MM-DD)
  */
-export function productRevenueLine({ ledger, liveProductCount, weekStart, weekEnd, revenueHistory = null }) {
+export function productRevenueLine({ ledger, liveProductCount, weekStart, weekEnd, revenueHistory = null, daily = [] }) {
   const observations = Array.isArray(ledger?.observations) ? ledger.observations : null;
   if (observations == null) return "- 商品: **判定不能**（sales-ledger.json が無いか observations 配列が無い）";
   const inWeek = observations.filter(
@@ -138,9 +139,9 @@ export function productRevenueLine({ ledger, liveProductCount, weekStart, weekEn
     const total = inWeek.reduce((sum, o) => sum + (Number(o.netRevenueYen) || 0), 0);
     return `- 商品: **${yen(total)}**（期間末が今週の実売記録 ${inWeek.length} 件の手取り合計）`;
   }
-  // 台帳に手入力の記録が無い週は、認証付き収集の日次履歴 (revenue-history.json) から出す。
-  if (revenueHistory) {
-    const week = weeklyProductRevenue({ revenueHistory, weekStart, weekEnd });
+  // 台帳に手入力の記録が無い週は、収益の明細 (data/revenue/daily) と認証付き収集の履歴 (revenue-history.json) から出す。
+  if (revenueHistory || daily.length > 0) {
+    const week = weeklyProductRevenue({ revenueHistory, weekStart, weekEnd, daily });
     const detail = Object.entries(week.channels).map(([name, r]) => describeChannel(name, r)).join(" / ");
     return week.status === "ok" ? `- 商品: **${yen(week.yen)}**（${detail}）` : `- 商品: **判定不能**（${detail}）`;
   }

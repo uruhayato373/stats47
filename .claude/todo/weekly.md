@@ -3,7 +3,7 @@ title: 今週の計画
 type: weekly-plan
 week: 2026-W49
 date: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-03
 status: active
 tags: []
 ---
@@ -13,8 +13,9 @@ tags: []
 期間: 2026-11-30（月）〜 2026-12-06（日）。木曜が 12 月なので 12 月の第 1 週に数える。
 入力は W47 のレビュー (`data/reviews/weekly/2026-W47.md`、11-28) と、11-28 時点の W48 の計画の状態、`monthly.md` (11 月の重点)。
 12 月の月次計画はまだ書かれていない (11 月の月次レビューと 12 月の月次計画は 12-03 まで)。それまでは 11 月の重点 (家計調査・製造品出荷額の商品) を引き継ぎ、月次計画が書かれたら Should 以下を組み替える。
-無人の定例実行で書いた。人の承認が要る選択 (本番反映・R2 の正本の上書き・KDP の公開・search-growth の採否) は「承認待ち」とし、Must の完了条件に入れていない。
+無人の定例実行で書いた。人の承認が要る選択 (本番反映・R2 の正本の上書き・search-growth の採否) は「承認待ち」とし、Must の完了条件に入れていない。
 W48 のレビューは 12-05（土）に書き、続けて W50 の計画を書く。
+2026-12-03 のオーナー決定（AdSense を収益の主、データ商品を付加とし、KDP を外す。事業戦略 §3・§4.4）を、KDP に触れる箇所に反映した。
 
 ## 週
 
@@ -29,12 +30,12 @@ W47 のレビューの「来週への申し送り」43 件を照合した。
 | 申し送り | 振り分け | W49 での扱い |
 |---|---|---|
 | note・KDP の自動ログイン失敗の印 | `AUTH-CREDENTIAL-REGISTER-01` | オーナー作業 |
-| KDP の再ログイン | `PRODUCT-REFERRAL-MEASURE-01` | オーナー作業 |
+| KDP の再ログイン | `PRODUCT-REFERRAL-MEASURE-01` | オーナー作業。12-03 に KDP を外したので、要るのは EXP-013 の注文 (K-S1-02) を読むときだけ |
 | 計測の鮮度 8/11 の取得元ごとの確認 | `MEASUREMENT-MAC-DIRECT-01` | 定常 (土曜の取得のたびに読む。Must には再掲しない) |
 | GSC 画面の session_missing と URL Inspection の古さ | `GSC-SOURCE-FRESHNESS-01` | **Must 2** |
 | URL Inspection の結果コミットの rebase の衝突 | `CI-TOOLING-FOLLOWUP-03` | Must 2 の ① に併せる |
 | `effect-target-ratchet` の想定効果値の欠け | 見送り | 受け皿のカードが無い (起票待ち)。12-05 のレビュー入力の検査で再び FAIL になれば、improvement-triage に想定効果値を登録してもらう |
-| `affiliate-ga4-weekly` 8 回連続の失敗・#1207 | `AFF-GA4-WEEKLY-GATE-01` / `AFFILIATE-MEASUREMENT-GATE-A8-01` | Should 3 |
+| `affiliate-ga4-weekly` 8 回連続の失敗・#1207 (2026-12-03 に workflow を削除。#1207 はオーナーが閉じる) | `AFF-GA4-WEEKLY-GATE-01` / `AFFILIATE-MEASUREMENT-GATE-A8-01` | Should 3 |
 | `quality-suite-weekly` 4 回連続の失敗 | `QUALITY-SUITE-WEEKLY-RED-01` | Could 1 (期日 11-30) |
 | ASP の巡回が 5 週失敗 | `AFF-SCOUT-OFFER-PROFILE-01` | 見送り (ログイン待ち。アフィリエイトは維持の領域) |
 | ranking-integrity の取得失敗と recipe.drift | `RANKING-INTEGRITY-VIOLATIONS-1124-01` | 見送り (承認待ち。データ領域で重点外) |
@@ -57,10 +58,9 @@ W47 のレビューの「来週への申し送り」43 件を照合した。
 | 検索クリック -35.1% の仮説の検証 | 定常 | 12-05 のレビューで 6 週の推移を読む |
 | search-growth 候補の dismiss | 定常 | オーナー作業 |
 | `site-pageviews`・`work-context-sessions` に施策 0 件 | 定常 | 11 月の月次レビュー (12-03 まで) で判断 |
-| KDP の次の本 | `KDP-EXPANSION-01` | 見送り (KDP の計測が blocked で、出した本の 8 週の実売を読めない間は新しい本を増やさない) |
+| KDP の次の本 | `KDP-EXPANSION-01` | やらない (2026-12-03 のオーナー決定で KDP を外した。カードは 12-05 のレビューで class `stale` として閉じる) |
 | 製造品出荷額の商品の判定 12-16 | EXP-007 | 定常 (観測を続ける) |
-| KDP セレクトの判定 12-05 | EXP-011 | 定常 (KDP の再ログインが無ければ判定不能と書く) |
-| YouTube pilot の人の作業 | EXP-006 | オーナー作業 |
+| KDP セレクトの判定 12-05 | EXP-011 | 判定しない (12-03 に KDP を外し、セレクト登録を広げる判断が無くなった。打ち手の台帳の終了の記録は 12-05 のレビュー) |
 | 事業イシューマップの判定日 | 定常 | 11 月の月次レビューで台帳の判定日を確かめる |
 | ページ UI の読み残し 63 画面 | `PAGE-UI-REVIEW-COVERAGE-01` | 見送り (重点外) |
 | 自動アラート #1295・#1287 | #1295 / #1287 | 定常 (振り分けのコメントは付いている。#1287 は Should 2 の結果で更新する) |
@@ -84,7 +84,7 @@ W48 は 11-29 まで続く。11-28 時点の checkbox とカードの記録か�
 | 家計調査の要修正 2 件と一括反映の範囲 (W48 Must 2) | Must | 完了 | checkbox。家計調査の反映は 11-22 の #1296 で本番に出て、観測は `KAKEI-REFLECT-EFFECT-01` へ |
 | テーマページのチャートの説明を出典の Sheet へ寄せる (W48 Must 3) | Must | 完了 | 11-22 に 24 章を寄せ終えてカードを閉じた。残りの地図の章は `UI-FOLLOWUP-02` |
 | 県別の市区町村ランキングの 4 週記録 `MUNI-PREF-RANKING-OBS-01` | Should | 未達 | 期日 11-26 を過ぎた。記録なし |
-| `affiliate-ga4-weekly` の失敗の原因 `AFF-GA4-WEEKLY-GATE-01` | Should | 一部 | 11-24 に原因 (A8 の取得が site-summary だけ) を直した。11-28 の取得の後の run の成否は未確認 |
+| `affiliate-ga4-weekly` の失敗の原因 `AFF-GA4-WEEKLY-GATE-01` | Should | 一部 | 11-24 に原因 (A8 の取得が site-summary だけ) を直した。11-28 の取得の後の run の成否は未確認 → 2026-12-03 に workflow を削除したので確認不要 |
 | AdSense のユニット数のデプロイ日 `ADSENSE-FORMAT-BY-PAGE-01` | Should | 完了 | 11-12〜11-13 のデプロイ。ベースライン窓の後で矛盾なし |
 | 無人のレビューを計測の完了まで待たせる `CI-TOOLING-FOLLOWUP-03` | Could | 完了 | 11-23 に SKILL に待つ手順が入った。11-28 は CI の run の後に収集した |
 | 日次収益の明細が空の原因 `NSM-REVENUE-INPUTS-01` | Could | 完了 | 11-24 に原因 (認証待ち・明細の実装前) をカードに記録 |
@@ -109,7 +109,6 @@ W48 は 11-29 まで続く。11-28 時点の checkbox とカードの記録か�
 | 公開記事数 | not-measured (家計調査の記事 3 本を 11-22 に公開) | — |
 | SNS 投稿 | X・Threads は記録なし | SNS は後回し |
 | GSC運用サイクル | review-input PASS 8 / FAIL 2 (`effect-target-ratchet`・`url-inspection-freshness`) | FAIL 0 |
-| KDP公開ゲート | prepare | 下の節 |
 | backlog | 253 枚 / 目安 200 | 期日超過 25 枚・W49 期日 28 枚 |
 
 ## トレンド機会
@@ -119,7 +118,7 @@ W48 は 11-29 まで続く。11-28 時点の checkbox とカードの記録か�
 ## 前週からの持ち越し
 
 - [ ] **県別の市区町村ランキングの 4 週記録** — 元: W48 Should 1 (`MUNI-PREF-RANKING-OBS-01`) → 今週 Should 1
-- [ ] **`affiliate-ga4-weekly` の run の成否の確認** — 元: W48 Should 2 (`AFF-GA4-WEEKLY-GATE-01`) → 今週 Should 3
+- [x] **`affiliate-ga4-weekly` の run の成否の確認 (2026-12-03 に workflow を削除したので不要)** — 元: W48 Should 2 (`AFF-GA4-WEEKLY-GATE-01`) → 今週 Should 3
 
 ## 改善ログ pending (今週着手対象)
 
@@ -162,7 +161,7 @@ W48 は 11-29 まで続く。11-28 時点の checkbox とカードの記録か�
 
 - [ ] **県別の市区町村ランキングの 4 週記録を取る** [S] — `MUNI-PREF-RANKING-OBS-01`（サイト領域・KPI `search-clicks`）。期日 11-26 を過ぎた。470 URL の登録数と表示を改善ログの手順で取り、記録は improvement-triage に渡す。判定に要る窓が足りなければ pending のまま理由と次の期日を書く。同じ領域の年間計画 `MUNI-CITY-PAGE-SNIPPET-01`・`MUNI-TITLE-MAGNITUDE-01` (期日 11-27 超過) は、この記録を見てから着手か期日の引き直しかを決める。
 - [ ] **Workers CPU の施策を判定し、月換算 $26.49 の内訳を切り分ける** [S] — `CF-CPU-URL-01` / `CF-CPU-FOLLOWUP-01`（サイト領域・KPI `operating-cost`）。期日 11-27 を過ぎた施策を閾値エンジンで判定し、improvement-triage が記録する。月換算が $10 を超えるので、route 上位 3 の CPU 割合と 1 URL あたりの描画回数を performance-auditor に切り分けてもらい、#1287 の振り分けを更新する。ISR の本番確認は `CF-CPU-FOLLOWUP-01` の承認待ちの段なので、承認が無ければ観測だけ。
-- [ ] **`affiliate-ga4-weekly` が 11-28 の取得の後に通ったかを確かめる** [S] — `AFF-GA4-WEEKLY-GATE-01` / `AFFILIATE-MEASUREMENT-GATE-A8-01`（アフィリエイト領域・不具合）。`gh run list --workflow affiliate-ga4-weekly.yml --limit 1` が success なら #1207 を閉じる。まだ落ちるなら、`data/affiliate/a8-report-log.json` の `crossCheck` で「当月 0 件」と「当月未取得」を切り分ける (カードの ①)。ゲートの閾値は緩めない。
+- [x] **~~`affiliate-ga4-weekly` が 11-28 の取得の後に通ったかを確かめる~~ (2026-12-03 に workflow を削除したので不要。#1207 はオーナーが閉じる)** [S] — `AFF-GA4-WEEKLY-GATE-01` / `AFFILIATE-MEASUREMENT-GATE-A8-01`（アフィリエイト領域・不具合）。`gh run list --workflow affiliate-ga4-weekly.yml --limit 1` が success なら #1207 を閉じる。まだ落ちるなら、`data/affiliate/a8-report-log.json` の `crossCheck` で「当月 0 件」と「当月未取得」を切り分ける (カードの ①)。ゲートの閾値は緩めない。
 
 ### Could（余力があれば、2件）
 
@@ -172,7 +171,7 @@ W48 は 11-29 まで続く。11-28 時点の checkbox とカードの記録か�
 ### 定常
 
 - 12-05（土）: `npm run weekly:collect` → `/weekly-review 2026-W48` → `/weekly-plan 2026-W50` を続けて行う。CI の週次計測の commit を待ってから集める。
-- 12-05（土）のレビュー: `ADSENSE-PLACEMENT-01` の判定 (ベースライン 4/4 週)・EXP-011 の判定日・GSC の確定 7 日のクリック -35.1% の仮説の検証 (6 週の推移) を行う。KDP の再ログインが無ければ EXP-011 は判定不能と書く。
+- 12-05（土）のレビュー: `ADSENSE-PLACEMENT-01` の判定 (ベースライン 4/4 週)・GSC の確定 7 日のクリック -35.1% の仮説の検証 (6 週の推移) を行う。KDP を外した決定に合わせ、EXP-011 を判定せずに終わったと打ち手の台帳へ記録し、前提が消えた Kindle のカード 11 枚 (各カードに 12-03 の追記がある) を class `stale` で閉じる。
 - 12-05（土）の取得の後: `MEASUREMENT-MAC-DIRECT-01` — 取得元ごとの成否を記録する (再掲しない定常の確認)。
 - 12-03（木）まで: 11 月の月次レビュー (`/monthly-review 2026-11`) と 12 月の月次計画 (`/monthly-plan`)。`site-pageviews`・`work-context-sessions` に施策が 0 件の件、事業イシューマップの判定日、EXP-008 (子育て) の開始の再判断をここで扱う。
 - W49 が期日のカード 28 枚 (`npm run backlog:waits -- due --week 2026-W49`) は Must 1 の仕分けに含める。観測・時期待ちの年間計画 (`CI-SPEED-STATIC-GATES-HEAVY-STEPS-01`・`UI-CHART-TEXT-LOOP-01`・`DATA-QUALITY-LOOP-01`・`CORRELATION-SNAPSHOT-YEAR-ALIGN-01`・`GSC-MOBILE-PERF-PLAN-01`・`GSC-PARAM-URL-POLICY-01`・`SSDS-DEMAND-BATCH-01`・`BACKLOG-GROWTH-WATCH-01` ほか) は、契機が来ていなければ todo-curator が期日を延ばす。
@@ -180,26 +179,21 @@ W48 は 11-29 まで続く。11-28 時点の checkbox とカードの記録か�
 
 ## オーナー作業
 
-- **note・KDP・GSC 画面の再ログイン**: `node packages/ops/src/measurement/refresh-session.mjs note --wait-human` と同 `kdp` (2 段階認証)、GSC 画面のセッションの取り直し (`bash scripts/scheduled/measurement-session-refresh.sh`)。商品の週次収益・EXP-011・EXP-013 の注文・KDP の 8 週計測・GSC 画面の除外理由が止まっている (`AUTH-CREDENTIAL-REGISTER-01`・`PRODUCT-REFERRAL-MEASURE-01`)。
+- **note・GSC 画面の再ログイン**: `node packages/ops/src/measurement/refresh-session.mjs note --wait-human`、GSC 画面のセッションの取り直し (`bash scripts/scheduled/measurement-session-refresh.sh`)。商品の週次収益と GSC 画面の除外理由が止まっている (`AUTH-CREDENTIAL-REGISTER-01`)。KDP (`refresh-session.mjs kdp`・2 段階認証) は 12-03 に外したので、EXP-013 の注文を読むときだけ入り直す (`PRODUCT-REFERRAL-MEASURE-01`)。
 - **本番反映の可否**: `npm run release:status` で main との差分 224 件 (本番に効く 93 件、11-28 時点)。develop→main の PR はオーナーの指示があるまで開かない。
 - **`GSC-USER-ACTIONS-01`** (期日 12-05): Cloudflare の API トークンにゾーンの analytics の読み取り権限を足す作業と、GSC の記録に要る作業。
 - **期日が W49 のログイン待ちのカード**: `STATE-R2-LIFECYCLE-01` (R2 の lifecycle rule)・`AMAZON-ASSOCIATE-PILOT-01`・`CONFIG-SECRET-CLAUDE-JSON-01` (いずれも 12-05)。
 - **承認待ちの 52 枚** (W47 のレビューの「オーナーへの確認」)。今週期日の `PACKAGES-DEPS-FOLLOWUP-01` (11-30)・`SEO-CTR-CANDIDATES-01` (12-05) を先に見てほしい。
 - **search-growth 候補の dismiss** (`/api/ranking/*/download` の crawled-not-indexed。推奨は dismiss、理由は W47 のレビュー)。
-- **EXP-006**: YouTube のチャンネルの所有の確認と、各動画の手動投稿。
 
-## KDP公開ゲート
+## KDP
 
-- **判定**: `prepare`（`data/products/kdp-weekly-publication.json`、2026-W47 で 11-28 に再生成）
-- **候補**: なし（blocker: 検証済みの本が 0 冊）
-- **需要証拠**: 販売数・KENP は not-measured (KDP の取得は 11-28 に自動ログイン失敗の印で blocked)。S1 は販売中 13 冊・審査中 1、prefecture-guide は審査中 2。0 需要ではない
-- **停止条件**: KDP の計測が戻り、出した本の 8 週の実売を読めるまで新しい本を作らない (今週は `KDP-EXPANSION-01` の設計・生成を計画に入れない)
-- **承認境界**: この計画への記載は公開承認ではない。対象 ID の明示承認と `--commit` が別途必要
+- **2026-12-03 に外した** (オーナー決定。事業戦略 §4.4)。新しい本・改訂・表紙の作り直しに投資しないので、公開ゲートは置かない。既刊は出品したまま置く。
 
 ## NSM実験
 
-- running は EXP-006 (YouTube pilot・人の作業)・EXP-007 (製造品出荷額の商品、判定日 12-16)・EXP-011 (KDP セレクト、判定日 12-05)・EXP-013 (K-S1-02 とブログ 10 記事の商品案内の 6 週計測)。
-- `/nsm-experiment propose` は実行していない。active が 4 件あり、12 月の打ち手は月次計画で決める。EXP-011・EXP-013 の注文は KDP の再ログインまで判定不能。
+- running は EXP-007 (製造品出荷額の商品、判定日 12-16)・EXP-011 (KDP セレクト。12-03 に KDP を外したので判定せずに終える)・EXP-013 (K-S1-02 とブログ 10 記事の商品案内の 6 週計測)。
+- `/nsm-experiment propose` は実行していない。12 月の打ち手は月次計画で決める。EXP-013 の注文は KDP の再ログインまで判定不能。
 
 ## 批判的レビュー
 
@@ -207,7 +201,7 @@ W48 は 11-29 まで続く。11-28 時点の checkbox とカードの記録か�
 
 > **先週と同じ失敗を繰り返していないか？** 計測の Must は W45・W46 と未達で W47 から定常にした。今週の Must 2 はログインの回復ではなく、オーナーなしで直せる CI の衝突だけに絞った (ログインはオーナー作業)。Should の観測の記録 (`MUNI-PREF-RANKING-OBS-01`) は W48 で手が付かなかったので S のまま 1 番目に置き、Workers CPU の比較のように 4 週持ち越さないよう、12-05 までに進まなければ改善施策から外すかを improvement-triage に諮る。
 
-> **今週でなければ意味がないことは？** W49 は 12 月の第 1 週で、11 月の月次レビューと 12 月の月次計画が 12-03 まで、`ADSENSE-PLACEMENT-01` と EXP-011 の判定が 12-05 に来る。`CF-CPU-URL-01` と `MUNI-PREF-RANKING-OBS-01` は期日を過ぎている。
+> **今週でなければ意味がないことは？** W49 は 12 月の第 1 週で、11 月の月次レビューと 12 月の月次計画が 12-03 まで、`ADSENSE-PLACEMENT-01` の判定が 12-05 に来る。`CF-CPU-URL-01` と `MUNI-PREF-RANKING-OBS-01` は期日を過ぎている。
 > Must 1 の計画領域は重点 (サイト・商品) の外で `npm run docs:check` の DG077 の警告になりうるが、Phase 0b の決まり (目安超過の週は削減を Must に入れる) を優先した。🔴 の節は 11-28 時点で 0 枚なので、DG083 の上位 3 枚の対象は無い。
 
 ## 関連ドキュメント・施策
@@ -215,10 +209,10 @@ W48 は 11-29 まで続く。11-28 時点の checkbox とカードの記録か�
 - 前週レビュー: `data/reviews/weekly/2026-W47.md` (W48 のレビューは 12-05)
 - 11 月の重点: `.claude/todo/monthly.md` (12 月の月次計画は 12-03 まで)
 - 計測サイクル: `data/measurement-cycle/latest.json` (W47、11-28)
-- backlog: `SIMPLIFY-REVIEW-LOOP-EXECUTION-01` / `KAKEI-PRODUCTION-REMAINS-01` / `CI-TOOLING-FOLLOWUP-03` / `AFF-GA4-WEEKLY-GATE-01` / `AFFILIATE-MEASUREMENT-GATE-A8-01` / `CF-CPU-FOLLOWUP-01` / `UI-FOLLOWUP-02` / `PRODUCT-REFERRAL-MEASURE-01` / `AUTH-CREDENTIAL-REGISTER-01` / `KDP-EXPANSION-01` / `GSC-USER-ACTIONS-01`
+- backlog: `SIMPLIFY-REVIEW-LOOP-EXECUTION-01` / `KAKEI-PRODUCTION-REMAINS-01` / `CI-TOOLING-FOLLOWUP-03` / `AFF-GA4-WEEKLY-GATE-01` / `AFFILIATE-MEASUREMENT-GATE-A8-01` / `CF-CPU-FOLLOWUP-01` / `UI-FOLLOWUP-02` / `PRODUCT-REFERRAL-MEASURE-01` / `AUTH-CREDENTIAL-REGISTER-01` / `GSC-USER-ACTIONS-01`
 - 年間計画: `GSC-SOURCE-FRESHNESS-01` / `MEASUREMENT-MAC-DIRECT-01` / `QUALITY-SUITE-WEEKLY-RED-01` / `SIMPLIFY-FAILING-AUTOMATION-01` / `MUNI-CITY-PAGE-SNIPPET-01` / `MUNI-TITLE-MAGNITUDE-01`
 - 改善施策: `MUNI-PREF-RANKING-OBS-01` / `CF-CPU-URL-01` / `ADSENSE-PLACEMENT-01` / `RELATED-ARTICLES-EFFECT-01` / `KAKEI-REFLECT-EFFECT-01`
-- 打ち手の台帳: `data/business/experiments.json` (EXP-006・EXP-007・EXP-011・EXP-013)
+- 打ち手の台帳: `data/business/experiments.json` (EXP-006・EXP-007・EXP-013。EXP-011 は 12-05 に終える)
 
 ## 次週への申し送り候補
 

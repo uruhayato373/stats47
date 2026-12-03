@@ -18,9 +18,8 @@ export const SCENE_DURATION = {
   rank3: 90,    // 3秒
   rank2: 90,    // 3秒
   rank1: 90,    // 3秒
-  table: 150,   // 5秒
   last: 150,    // 5秒
-  mapStatic: 90, // 3秒（YouTube/Instagram の静的タイルマップ）
+  mapStatic: 90, // 3秒（Instagram の静的タイルマップ）
 } as const;
 
 /**

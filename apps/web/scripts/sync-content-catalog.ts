@@ -8,8 +8,8 @@ import { METRICS_REGISTRY } from '@stats47/data-configs';
 import {
   GEO_ANALYSES,
   GEO_LAYERS,
-  BUSINESS_PLAN_GEO_CONTENT_LIFECYCLE,
-} from '@stats47/data-configs/business-plan';
+  GEO_CONTENT_LIFECYCLE,
+} from '@stats47/data-configs/geo';
 import {
   CONTENT_ROUTES,
   CONTENT_TAGS,
@@ -266,7 +266,7 @@ async function run() {
       link(`ranking:${analysis.relatedRankingKey}`, id, 'geo');
       link(id, `ranking:${analysis.relatedRankingKey}`, 'uses');
     }
-    const lifecycle = BUSINESS_PLAN_GEO_CONTENT_LIFECYCLE.find(
+    const lifecycle = GEO_CONTENT_LIFECYCLE.find(
       (item) => item.analysisSlug === analysis.slug
     );
     if (lifecycle) {

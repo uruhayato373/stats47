@@ -15,20 +15,30 @@ import { cadenceOf, scheduleSortKey } from "@/lib/server/workflows";
 const SCHEDULED = path.resolve(__dirname, "../../../../scripts/scheduled");
 
 describe("parsePlist", () => {
-  it("日次タスクの定義から Label・台本・4 つの時刻・ログイン時の起動を読む", () => {
-    const def = parsePlist(fs.readFileSync(path.join(SCHEDULED, "com.stats47.daily-task.plist"), "utf8"));
-    expect(def.label).toBe("com.stats47.daily-task");
-    expect(def.script).toMatch(/scripts\/scheduled\/daily-task\.sh$/);
-    expect(def.slots.map(slotLabel)).toEqual(["毎日 09:00", "毎日 09:30", "毎日 21:30", "毎日 23:40"]);
+  it("定義から Label・台本・時刻・ログイン時の起動を読む", () => {
+    const xml = `<plist><dict>
+      <key>Label</key><string>com.stats47.example</string>
+      <key>ProgramArguments</key><array><string>/bin/bash</string><string>/Users/x/stats47/scripts/scheduled/example.sh</string></array>
+      <key>StartCalendarInterval</key><array>
+        <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>0</integer></dict>
+        <dict><key>Hour</key><integer>21</integer><key>Minute</key><integer>30</integer></dict>
+      </array>
+      <key>RunAtLoad</key><true/>
+    </dict></plist>`;
+    const def = parsePlist(xml);
+    expect(def.label).toBe("com.stats47.example");
+    expect(def.script).toMatch(/scripts\/scheduled\/example\.sh$/);
+    expect(def.slots.map(slotLabel)).toEqual(["毎日 09:00", "毎日 21:30"]);
     expect(def.runAtLoad).toBe(true);
     expect(slotLabel({ weekday: 0, hour: 7, minute: 30 })).toBe("毎週日 07:30");
   });
 
-  it("毎日の定期実行の登録は日次タスクの 1 本だけ (2026-11-30。旧 5 本の定義はリポジトリに置かない)", () => {
-    const old = ["session-preflight", "local-resources", "threads-topup", "sns-image-review", "x-verify-posted"];
+  it("毎日の定期実行は launchd に置かない (2026-12-03。Claude のタスク stats47-daily が daily-task.sh を起こす)", () => {
+    const old = ["daily-task", "session-preflight", "local-resources", "threads-topup", "sns-image-review", "x-verify-posted"];
     for (const name of old) expect(fs.existsSync(path.join(SCHEDULED, `com.stats47.${name}.plist`))).toBe(false);
     // 台本が自分で plist を書いて登録する形も残さない (定義と登録のずれをこの画面が出せなくなる)
     expect(fs.readFileSync(path.join(SCHEDULED, "local-resources.sh"), "utf8")).not.toMatch(/<plist|launchctl load/);
+    expect(fs.readFileSync(path.join(SCHEDULED, "daily-task.sh"), "utf8")).not.toMatch(/launchctl bootstrap/);
   });
 
   it("週次の取得は launchd で自動起動しない (2026-11-08 オーナー決定。週次レビューの最初に npm run weekly:collect で手で回す)", () => {

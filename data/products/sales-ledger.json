@@ -94,6 +94,29 @@
       "evidencePath": ".local/product-sales-evidence/kdp/kdp-monthly-2026-09.json",
       "evidenceSha256": "ec4fdcfc1d3de7a3ad19574fa1f008f2983bbc472fc25056cc16f3146447922c",
       "recordedAt": "2026-11-03T04:10:45.050Z"
+    },
+    {
+      "channel": "kdp",
+      "periodStart": "2026-10-01",
+      "periodEnd": "2026-10-31",
+      "productIds": [
+        "K-S1-01",
+        "K-S1-02",
+        "K-S1-03",
+        "K-S1-04",
+        "K-S1-05",
+        "K-S1-06",
+        "K-S1-07",
+        "K-S1-08",
+        "K-S1-09",
+        "K-S1-10",
+        "K-S1-11",
+        "K-S1-12",
+        "K-S2-03"
+      ],
+      "evidencePath": "vault:kdp/monthly/month-9",
+      "evidenceSha256": "f257e4bc18894ee0c0ac43386c64942b1cb4f9987ee805fefba475aa4a3168e2",
+      "recordedAt": "2026-12-02T08:03:34.858Z"
     }
   ]
 }

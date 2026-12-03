@@ -4,7 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 
 import { apiGet, ApiError } from "@/lib/client/api-client";
 
-/** /api/dashboard/summary を読む (現況レビューのメトリクスと、サイトの是正キューが共用)。 */
+/** /api/dashboard/summary を読む (経営状況のメトリクスと、サイトの是正キューが共用)。 */
 export function useDashboardSummary<T>() {
   const [data, setData] = useState<T | null>(null);
   const [error, setError] = useState<string | null>(null);

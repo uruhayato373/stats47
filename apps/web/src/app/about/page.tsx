@@ -20,7 +20,7 @@ import Image from "next/image";
 import { Badge } from "@stats47/components/atoms/ui/badge";
 import { Button } from "@stats47/components/atoms/ui/button";
 import { Separator } from "@stats47/components/atoms/ui/separator";
-import { ExternalLink, Instagram, MapPin, Youtube, Briefcase, Target } from "lucide-react";
+import { ExternalLink, Instagram, MapPin, Briefcase, Target } from "lucide-react";
 
 import { ThemeAwareImage } from "@/components/atoms/ThemeAwareImage";
 import { Breadcrumbs, PageShell, PageHeader } from "@/components/layout";
@@ -192,13 +192,6 @@ export default function AboutPage() {
               <Button variant="outline" size="sm" className="w-full">
                 <Instagram className="h-3 w-3" />
                 <span className="text-xs">インフォグラフィック</span>
-                <ExternalLink className="h-3 w-3 ml-auto" />
-              </Button>
-            </a>
-            <a href={OPERATOR_PROFILE.links.youtube} target="_blank" rel="noopener noreferrer">
-              <Button variant="outline" size="sm" className="w-full">
-                <Youtube className="h-3 w-3" />
-                <span className="text-xs">ランキング動画</span>
                 <ExternalLink className="h-3 w-3 ml-auto" />
               </Button>
             </a>

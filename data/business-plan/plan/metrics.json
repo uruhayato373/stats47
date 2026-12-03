@@ -9,7 +9,7 @@
       "source": "data/",
       "measurementStatus": "partially-measured",
       "unit": "円/月換算",
-      "note": "現行の収益化NSM。M3・M6・M12 の目標値は戦略に根拠が無いため 2026-11-25 のオーナー決定で消した。「届いた」の線は収益化戦略 §3.4 の月の確定売上 ¥1,846。"
+      "note": "現行の収益化NSM。M3・M6・M12 の目標値は戦略に根拠が無いため 2026-11-25 のオーナー決定で消した。「届いた」の線は事業戦略 §4.4 の月の確定売上 ¥1,846。"
     },
     {
       "id": "regional-decision-sessions",
@@ -27,9 +27,9 @@
       "role": "input",
       "cadence": "weekly",
       "source": "GA4",
-      "measurementStatus": "not-instrumented",
+      "measurementStatus": "partially-measured",
       "unit": "%",
-      "note": "地域分析ページ公開後にイベント登録・反映確認して計測する。"
+      "note": "イベント geo_map_interaction は GA4 に登録済みで集まっている。地域分析の閲覧に対する率を出す集計はまだ無い。"
     },
     {
       "id": "owned-leads",
@@ -95,7 +95,7 @@
     },
     {
       "id": "search-clicks",
-      "label": "検索クリック (GSC rolling28d)",
+      "label": "検索クリック",
       "role": "input",
       "kpiTier": "driver",
       "cadence": "weekly",
@@ -111,7 +111,7 @@
     },
     {
       "id": "site-pageviews",
-      "label": "ページビュー (GA4 Japan 確定7日×4週)",
+      "label": "ページビュー",
       "role": "input",
       "kpiTier": "driver",
       "cadence": "weekly",
@@ -123,11 +123,11 @@
         "dueWeek": "2026-W52",
         "basis": "search-clicks の目標 20,000 (2026-W52) × PV/検索クリック 3.98 (W37〜W40 の GA4 Japan PV 43,907 ÷ GSC rolling28d 11,023) ≈ 79,600 を切り下げ (2026-10-07 設定)"
       },
-      "note": "AdSense の月額 = PV × ad-yield ÷ 1,000 の PV 側。月¥1万に要る PV は ad-yield で決まる (W30〜W33 の ¥22 なら 28日 約42万 PV、手動枠だけの ¥6.7 なら約140万 PV)。段階目標はマーケティング戦略の T1〜T4。"
+      "note": "AdSense の月額 = PV × ad-yield ÷ 1,000 の PV 側。月¥1万に要る PV は ad-yield で決まる (W30〜W33 の ¥22 なら 28日 約42万 PV、手動枠だけの ¥6.7 なら約140万 PV)。段階目標は事業戦略 §6の T1〜T4。"
     },
     {
       "id": "ad-yield",
-      "label": "広告収益効率 (AdSense)",
+      "label": "広告収益効率",
       "role": "input",
       "kpiTier": "driver",
       "cadence": "weekly",
@@ -138,7 +138,7 @@
     },
     {
       "id": "site-circulation-rate",
-      "label": "サイト内回遊率 (代表値: ブログ→ランキング)",
+      "label": "サイト内回遊率",
       "role": "input",
       "kpiTier": "driver",
       "cadence": "weekly",
@@ -156,11 +156,11 @@
       "source": "GA4 ga4-affiliate-history.csv + ASP 確定成果",
       "measurementStatus": "partially-measured",
       "unit": "円/1,000 viewable imp",
-      "note": "確定収益 ÷ 1,000 viewable impression (収益化戦略 §3)。ASP 成果が認証切れの間は GA4 の表示・クリックだけを出し、収益効率は判定不能とする。"
+      "note": "確定収益 ÷ 1,000 viewable impression (事業戦略 §4)。ASP 成果が認証切れの間は GA4 の表示・クリックだけを出し、収益効率は判定不能とする。"
     },
     {
       "id": "work-context-sessions",
-      "label": "業務文脈の着地セッション",
+      "label": "業務文脈セッション",
       "role": "input",
       "kpiTier": "driver",
       "cadence": "weekly",

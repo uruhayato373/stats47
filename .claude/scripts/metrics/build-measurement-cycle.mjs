@@ -227,6 +227,7 @@ function main() {
       weekStart: isoWeekToDateRange(week).startDate,
       weekEnd: asOf,
       revenueHistory: readJsonIfExists(`${datasetDir("revenue.authenticated")}/revenue-history.json`),
+      daily: readDailyRevenue(),
     }),
   });
 

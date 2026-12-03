@@ -6,7 +6,7 @@ import { findGeoSourceThumbnail } from '../lib/geo-source-thumbnail';
 
 import { GeoSourceLinkCard } from './GeoSourceLinkCard';
 
-import type { GeoSourcePageContent } from '@stats47/data-configs/business-plan';
+import type { GeoSourcePageContent } from '@stats47/data-configs/geo';
 
 export function GeoSourceReading({
   content,

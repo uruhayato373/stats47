@@ -45,6 +45,6 @@ export function coverViewUrl(current: string, patch: Record<string, string | und
   for (const [key, value] of Object.entries(patch)) {
     if (value) params.set(key, value); else params.delete(key);
   }
-  return `/content/note/covers${params.size ? `?${params}` : ''}`;
+  return `/channel/note/covers${params.size ? `?${params}` : ''}`;
 }
 export const coverSearchText = (value: string) => value.normalize('NFKC').trim().toLocaleLowerCase('ja');

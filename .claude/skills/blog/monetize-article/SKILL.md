@@ -6,7 +6,7 @@ primary_agent: article-writer
 ---
 
 > **`<ad-slot>` は配置しない。** AdSense は 2026-10-11 に再開したが
-> (`docs/00_プロジェクト管理/02_収益化戦略.md` §3.1)、本文中段と記事末尾の枠は表示側
+> (`docs/00_プロジェクト管理/02_事業戦略.md` §4.1)、本文中段と記事末尾の枠は表示側
 > (`md-content.tsx` の `injectAdSlots`) が自動で入れる。手で書くと自動挿入が止まる。
 > このスキルで扱うのは `<affiliate-banner>` だけとし、以下の ad-slot 配置手順は凍結記録として残す。
 

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
-import { GEO_LAYERS } from '../../../../data-configs/src/business-plan/geo-layers';
-import { GEO_SOURCE_PAGES } from '../../../../data-configs/src/business-plan/geo-source-pages';
+import { GEO_LAYERS } from '../../../../data-configs/src/geo/layers';
+import { GEO_SOURCE_PAGES } from '../../../../data-configs/src/geo/source-pages';
 import { METRICS_REGISTRY } from '../../../../data-configs/src/registry';
 import { INFRA_PUBLICATION_REQUIRED_SCOPES } from '../../infra-history/types';
 import { INFRA_NETWORKS, infraNetworkPageUrl, infraNetworkTerms, isInfraNetworkAdFree } from '../../infra-history/networks';

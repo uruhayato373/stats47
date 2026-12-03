@@ -1,5 +1,5 @@
-import { GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/business-plan';
 import { hrefFor } from '@stats47/data-configs/content/href';
+import { GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/geo';
 
 import Link from '@/components/atoms/SiteLink';
 import { Breadcrumbs, PageHeader, PageShell } from '@/components/layout';

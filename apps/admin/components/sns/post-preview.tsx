@@ -154,7 +154,7 @@ export function PostPreview({
               </div>
             )}
             {item.id && (
-              <a href={`/sns/${item.id}`} onClick={(e) => {
+              <a href={`/channel/${item.id}`} onClick={(e) => {
                     if (
                       dirty &&
                       !window.confirm(

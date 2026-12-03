@@ -905,7 +905,7 @@ node .claude/scripts/blog/audit-published-blog.mjs
 - **新規記事の戦略 (型ポートフォリオ・ネタ選定・KPI): `.claude/agents/blog-seo-strategist.md` §戦略コンテキスト** ★何を書くかはまずこれ
 - **是正ループの正典 (計画的に順次品質向上): `.claude/skills/blog/brushup-blog/reference/blog-remediation-loop.md`** ★既存記事を直すときはまずこれ
 - 勝ち要因分析スキル: `.claude/skills/blog/analyze-winning-patterns/SKILL.md`
-- 親方針: `docs/00_プロジェクト管理/03_マーケティング戦略.md`「成長レバー > SEO品質」
+- 親方針: `docs/00_プロジェクト管理/02_事業戦略.md`「成長レバー > SEO品質」
 - 実測判定ルール: `.claude/rules/evidence-based-judgment.md`
 - 改善バックログ: `.claude/todo/improvements.md` (BLOG-CTR-03 / BLOG-CTR-04)
 - 既存スキル: `.claude/skills/blog/brushup-blog/SKILL.md` (`--target queue` が是正の実行エンジン)

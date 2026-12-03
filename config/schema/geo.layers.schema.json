@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Geo の単一レイヤー表示の台帳",
-  "description": "data/geo/analyses/layers.json の形状契約。layers のキーが層の slug (GeoLayerSlug) で、公開 URL /geo/layers/<slug> になる。検証済みで描画できる表現だけが経路を持つ。dataId は geo.ksj-datasets の ID、sourceAnalysis と related は geo.analyses の slug。kind の列挙は読み込み口 packages/data-configs/src/business-plan/geo-layers.ts の GEO_LAYER_KINDS と同じ。",
+  "description": "data/geo/analyses/layers.json の形状契約。layers のキーが層の slug (GeoLayerSlug) で、公開 URL /geo/layers/<slug> になる。検証済みで描画できる表現だけが経路を持つ。dataId は geo.ksj-datasets の ID、sourceAnalysis と related は geo.analyses の slug。kind の列挙は読み込み口 packages/data-configs/src/geo/layers.ts の GEO_LAYER_KINDS と同じ。",
   "type": "object",
   "required": ["layers"],
   "additionalProperties": false,

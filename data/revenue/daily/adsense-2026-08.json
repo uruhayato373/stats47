@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "channel": "adsense",
+  "month": "2026-08",
+  "coverage": [
+    {
+      "start": "2026-08-01",
+      "end": "2026-08-19",
+      "observedAt": "2026-08-23T11:14:24.412Z"
+    },
+    {
+      "start": "2026-08-29",
+      "end": "2026-08-31",
+      "observedAt": "2026-10-11T06:43:00.000Z"
+    }
+  ],
+  "rows": [
+    {
+      "date": "2026-08-01",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 3,
+      "finality": "provisional",
+      "observedAt": "2026-08-02T11:56:16.152Z"
+    },
+    {
+      "date": "2026-08-01",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "earnings",
+      "amountYen": 26,
+      "finality": "provisional",
+      "observedAt": "2026-08-02T11:56:16.152Z"
+    },
+    {
+      "date": "2026-08-01",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 604,
+      "finality": "provisional",
+      "observedAt": "2026-08-02T11:56:16.152Z"
+    },
+    {
+      "date": "2026-08-01",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 462,
+      "finality": "provisional",
+      "observedAt": "2026-08-02T11:56:16.152Z"
+    },
+    {
+      "date": "2026-08-02",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 3,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-02",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "earnings",
+      "amountYen": 15,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-02",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 461,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-02",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 627,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-03",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 8,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-03",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "earnings",
+      "amountYen": 32,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-03",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 1020,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-03",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 744,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-04",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 3,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-04",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "earnings",
+      "amountYen": 18,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-04",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 759,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-04",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 866,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-05",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 5,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-05",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "earnings",
+      "amountYen": 19,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-05",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 535,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-05",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 619,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-06",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 3,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-06",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "earnings",
+      "amountYen": 18,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-06",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 496,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-06",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 780,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-07",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 4,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-07",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "earnings",
+      "amountYen": 19,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-07",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 473,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-07",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 461,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-08",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 8,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-08",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "earnings",
+      "amountYen": 10,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-08",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 408,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-08",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 372,
+      "finality": "provisional",
+      "observedAt": "2026-08-09T11:22:19.954Z"
+    },
+    {
+      "date": "2026-08-09",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 4,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-09",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "earnings",
+      "amountYen": 6,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-09",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 226,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-09",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 367,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-10",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 1,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-10",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "earnings",
+      "amountYen": 17,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-10",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 501,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-10",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 426,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-11",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 2,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-11",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "earnings",
+      "amountYen": 24,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-11",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 497,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-11",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 389,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-12",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 6,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-12",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "earnings",
+      "amountYen": 19,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-12",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 594,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-12",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 481,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-13",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 8,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-13",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "earnings",
+      "amountYen": 18,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-13",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 488,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-13",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 455,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-14",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 1,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-14",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "earnings",
+      "amountYen": 20,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-14",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 544,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-14",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 519,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-15",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 7,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-15",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "earnings",
+      "amountYen": 14,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-15",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 468,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-15",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 515,
+      "finality": "provisional",
+      "observedAt": "2026-08-16T11:13:11.404Z"
+    },
+    {
+      "date": "2026-08-16",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 5,
+      "finality": "provisional",
+      "observedAt": "2026-08-23T11:14:24.412Z"
+    },
+    {
+      "date": "2026-08-16",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "earnings",
+      "amountYen": 8,
+      "finality": "provisional",
+      "observedAt": "2026-08-23T11:14:24.412Z"
+    },
+    {
+      "date": "2026-08-16",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 284,
+      "finality": "provisional",
+      "observedAt": "2026-08-23T11:14:24.412Z"
+    },
+    {
+      "date": "2026-08-16",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 246,
+      "finality": "provisional",
+      "observedAt": "2026-08-23T11:14:24.412Z"
+    },
+    {
+      "date": "2026-08-17",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 1,
+      "finality": "provisional",
+      "observedAt": "2026-08-23T11:14:24.412Z"
+    },
+    {
+      "date": "2026-08-17",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 35,
+      "finality": "provisional",
+      "observedAt": "2026-08-23T11:14:24.412Z"
+    },
+    {
+      "date": "2026-08-18",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 26,
+      "finality": "provisional",
+      "observedAt": "2026-08-23T11:14:24.412Z"
+    },
+    {
+      "date": "2026-08-19",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "impressions",
+      "quantity": 1,
+      "finality": "provisional",
+      "observedAt": "2026-08-23T11:14:24.412Z"
+    },
+    {
+      "date": "2026-08-19",
+      "channel": "adsense",
+      "productId": null,
+      "kind": "page-views",
+      "quantity": 17,
+      "finality": "provisional",
+      "observedAt": "2026-08-23T11:14:24.412Z"
+    }
+  ]
+}

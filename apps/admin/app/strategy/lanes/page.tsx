@@ -5,7 +5,13 @@ import { Cell, DataTable, Row, StatCard, StatusBadge } from "@/components/admin-
 import { Grid, Section, Stack } from "@/components/layout-primitives";
 import { ErrorNote, PageHeading } from "@/components/ops/primitives";
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@stats47/components";
-import { strategyLaneBoard, type Stance } from "@/lib/server/strategy-lanes";
+import { LaneDetail, type LaneDetailData } from "@/components/strategy/lane-detail";
+import { LAYER_PATH } from "@/components/todo/todo-board";
+import { docHref } from "@/lib/server/domains";
+import { readKpiSummary, type KpiNode } from "@/lib/server/kpi";
+import { hasError } from "@/lib/server/state-io";
+import { strategyLaneBoard, type LaneView, type Stance } from "@/lib/server/strategy-lanes";
+import { todoBoard } from "@/lib/server/todo";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "領域と構え — stats47 admin" };
@@ -34,21 +40,42 @@ const weeklyLabel = {
 } as const;
 const tierLabel = { high: "高", mid: "中", low: "低", hold: "判断待ち" } as const;
 
-/** 台帳の狙い・条件の文は Markdown の書き方を含む。`ID` だけを code として描き、他は素のテキストにする */
-function InlineText({ text }: { text: string }) {
-  return (
-    <>
-      {text.split(/(`[^`]+`)/).map((part, i) =>
-        part.startsWith("`") && part.endsWith("`") ? (
-          <code key={i} className="rounded bg-muted px-1 font-mono text-xs">
-            {part.slice(1, -1)}
-          </code>
-        ) : (
-          <span key={i}>{part}</span>
-        ),
-      )}
-    </>
-  );
+/** 事業戦略の文書 (出典の節のリンク先) */
+const STRATEGY_DOC = "docs/00_プロジェクト管理/02_事業戦略.md";
+
+/** 施策の題名は長い説明を含むので、最初の句点・かっこの前までを見出しとして使う */
+const headline = (title: string) => title.split(/[。（(\[]/)[0].trim().slice(0, 60);
+
+/** カード・施策の ID → 題名とリンク先 (やること・年間計画は ?id= でその 1 枚、施策は効果の判定待ち) */
+function refIndex(): Map<string, { title: string; href: string }> {
+  const board = todoBoard();
+  const m = new Map<string, { title: string; href: string }>();
+  for (const c of board.items) {
+    if (!c.id || (c.layer !== "backlog" && c.layer !== "annual")) continue;
+    m.set(c.id, { title: headline(c.title), href: `${LAYER_PATH[c.layer]}?id=${encodeURIComponent(c.id)}` });
+  }
+  for (const r of board.improvements) m.set(r.id, { title: headline(r.title), href: LAYER_PATH.improvements });
+  return m;
+}
+
+/** 表と詳細のパネルに出す値を、台帳と KPI ツリーとカードの台帳から組み立てる */
+function detailOf(lane: LaneView, kpis: Map<string, KpiNode>, refs: Map<string, { title: string; href: string }>): LaneDetailData {
+  return {
+    name: lane.name,
+    stance: lane.stance,
+    stanceTone: stanceTone[lane.stance],
+    aim: lane.aim,
+    gate: lane.gate,
+    notes: lane.notes,
+    kpis: lane.kpis.map((id) => {
+      const n = kpis.get(id);
+      return { label: n?.label ?? id, value: n?.value ?? null, target: n?.target ? `${n.target.value.toLocaleString("ja-JP")} (${n.target.dueWeek})` : null };
+    }),
+    refs: lane.refs.map((id) => refs.get(id) ?? { title: id, href: null }),
+    basis: lane.basis ? { text: `事業戦略 ${lane.basis.sections.join("・")} (${lane.basis.decidedOn} に決定)`, href: docHref(STRATEGY_DOC) } : null,
+    cardsHref: `/domains/${lane.domain}`,
+    cardCount: lane.cards.length + lane.improvementIds.length,
+  };
 }
 
 /** 領域と構え (型 B: 一覧・キュー)。件数 → 領域の表 → 警告 → 今週の計画 → 領域別のバックログ */
@@ -59,15 +86,14 @@ export default function StrategyLanesPage() {
   const must = board.weekly.filter((w) => w.section === "Must");
   const mustAligned = must.filter((w) => w.status === "aligned").length;
   const laned = board.totalCards - board.unlanedCards.length;
+  const summary = readKpiSummary();
+  const kpis = new Map(hasError(summary) ? [] : summary.nodes.map((n) => [n.id, n]));
+  const refs = refIndex();
 
   return (
     <>
       <PageHeading title="領域と構え" source={board.source}>
-        <p className="max-w-4xl text-sm text-muted-foreground">
-          施策を収益までの流れの上の領域に分け、どこに投資を増やすか（攻める）・現状維持か・止めるかを示す。
-          月次の重点は「攻める」領域から選び、週次の Must は重点領域のタスクか不具合から選ぶ。
-          構えを変えるときは台帳を編集し、理由を収益化戦略 §5 に書く。判定は <code className="rounded bg-muted px-1 font-mono text-xs">npm run docs:check</code>（DG073〜080）と同じ。KPI 列は領域の構えを変える判断に使う KPI ツリーの id。
-        </p>
+        <p className="max-w-4xl text-sm text-muted-foreground">どの領域に力を入れるか (構え) と、今月・今週の計画がそれに沿っているかを見る。</p>
       </PageHeading>
 
       {board.error ? <ErrorNote error={board.error} /> : null}
@@ -104,45 +130,47 @@ export default function StrategyLanesPage() {
       </Grid>
 
       <Section title="領域と構え" count={board.lanes.length}>
-        <DataTable columns={["順", "領域", "構え", "今の狙い", "構えを変える条件", "KPI", "backlog", "改善", "今週"]}>
-          {board.lanes.map((lane) => (
-            <Row key={lane.name}>
-              <Cell nowrap muted>{lane.order}</Cell>
-              <Cell nowrap>
-                <span className="font-semibold">{lane.name}</span>
-                {lane.isFocus ? (
-                  <span className="ml-1.5">
-                    <StatusBadge tone="info">今月の重点</StatusBadge>
-                  </span>
-                ) : null}
-              </Cell>
-              <Cell nowrap>
-                <StatusBadge tone={stanceTone[lane.stance]}>{lane.stance}</StatusBadge>
-              </Cell>
-              <Cell>
-                <div className="min-w-64">
-                  <InlineText text={lane.aim} />
-                </div>
-              </Cell>
-              <Cell muted>
-                <div className="min-w-56">
-                  <InlineText text={lane.gate} />
-                </div>
-              </Cell>
-              <Cell nowrap muted>
-                {lane.kpis.length ? lane.kpis.map((id) => <code key={id} className="mr-1 font-mono text-xs">{id}</code>) : "—"}
-              </Cell>
-              <Cell nowrap>
-                {lane.cards.length}
-                <span className="ml-1 text-xs text-muted-foreground">
-                  (高{lane.tierCounts.high}・中{lane.tierCounts.mid}・低{lane.tierCounts.low}・判断待ち
-                  {lane.tierCounts.hold})
-                </span>
-              </Cell>
-              <Cell nowrap>{lane.improvementIds.length}</Cell>
-              <Cell nowrap>{lane.weeklyCount}</Cell>
-            </Row>
-          ))}
+        {/* 表は判断に要る 5 列だけ。条件・補足・関連カード・出典は領域名を押すと開く詳細のパネルに置く */}
+        <DataTable columns={["領域", "構え", "今の狙い", "KPI (今週)", "カード"]}>
+          {board.lanes.map((lane) => {
+            const detail = detailOf(lane, kpis, refs);
+            return (
+              <Row key={lane.name}>
+                <Cell nowrap>
+                  <LaneDetail lane={detail} />
+                  {lane.isFocus ? (
+                    <span className="ml-1.5">
+                      <StatusBadge tone="info">今月の重点</StatusBadge>
+                    </span>
+                  ) : null}
+                </Cell>
+                <Cell nowrap>
+                  <StatusBadge tone={stanceTone[lane.stance]}>{lane.stance}</StatusBadge>
+                </Cell>
+                <Cell>
+                  <span className="min-w-56">{lane.aim}</span>
+                </Cell>
+                <Cell muted>
+                  {detail.kpis.length ? (
+                    <ul className="m-0 flex flex-col gap-0.5 text-xs">
+                      {detail.kpis.map((k) => (
+                        <li key={k.label} className="whitespace-nowrap">
+                          {k.label} <span className="text-foreground">{k.value ?? "—"}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    "—"
+                  )}
+                </Cell>
+                <Cell nowrap>
+                  <Link className="font-medium underline-offset-4 hover:underline" href={detail.cardsHref}>
+                    {detail.cardCount} 枚
+                  </Link>
+                </Cell>
+              </Row>
+            );
+          })}
         </DataTable>
       </Section>
 
@@ -161,16 +189,13 @@ export default function StrategyLanesPage() {
       ) : null}
 
       <Section title="今週の計画と領域" count={board.weekly.length}>
-        <DataTable columns={["節", "タスク", "参照 ID", "領域", "判定"]}>
+        <DataTable columns={["節", "タスク", "領域", "判定"]}>
           {board.weekly.map((item) => (
             <Row key={item.line}>
               <Cell nowrap muted>{item.section}</Cell>
               <Cell>
                 {item.done ? <span className="mr-1 text-positive">✓</span> : null}
-                {item.text}
-              </Cell>
-              <Cell nowrap muted>
-                {item.refs.length ? item.refs.map((r) => r.id).join(", ") : "—"}
+                {item.text.replace(/`/g, "")}
               </Cell>
               <Cell nowrap>{item.lanes.length ? item.lanes.join(", ") : "—"}</Cell>
               <Cell nowrap>
@@ -180,7 +205,7 @@ export default function StrategyLanesPage() {
           ))}
         </DataTable>
         <p className="text-xs text-muted-foreground">
-          詳細は <Link className="font-medium underline-offset-4 hover:underline" href="/todo?f=weekly">今週の計画</Link>。
+          詳細は <Link className="font-medium underline-offset-4 hover:underline" href="/plan/week">今週の計画</Link>。
         </p>
       </Section>
 
@@ -198,18 +223,26 @@ export default function StrategyLanesPage() {
               </CollapsibleTrigger>
               <CollapsibleContent>
               <ul className="mt-2 flex flex-col gap-1 text-sm">
+                {/* ID は出さず、題名をそのカード 1 枚へのリンクにする */}
                 {lane.cards.map((card) => (
-                  <li key={card.id ?? card.title} className="flex flex-wrap gap-2">
+                  <li key={card.id ?? card.title} className="flex flex-wrap items-center gap-2">
                     <StatusBadge>{tierLabel[card.tier]}</StatusBadge>
                     {card.kind ? <StatusBadge tone={card.kind === "不具合" ? "bad" : "neutral"}>{card.kind}</StatusBadge> : null}
-                    <code className="font-mono text-xs text-muted-foreground">{card.id}</code>
-                    <span>{card.title}</span>
+                    {card.id ? (
+                      <Link className="underline-offset-4 hover:underline" href={`${LAYER_PATH.backlog}?id=${encodeURIComponent(card.id)}`}>
+                        {card.title}
+                      </Link>
+                    ) : (
+                      <span>{card.title}</span>
+                    )}
                   </li>
                 ))}
                 {lane.improvementIds.map((id) => (
-                  <li key={id} className="flex gap-2">
-                    <StatusBadge tone="info">改善</StatusBadge>
-                    <code className="font-mono text-xs text-muted-foreground">{id}</code>
+                  <li key={id} className="flex flex-wrap items-center gap-2">
+                    <StatusBadge tone="info">効果の判定待ち</StatusBadge>
+                    <Link className="underline-offset-4 hover:underline" href={LAYER_PATH.improvements}>
+                      {refs.get(id)?.title ?? id}
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -217,6 +250,19 @@ export default function StrategyLanesPage() {
             </Collapsible>
           ))}
         </Stack>
+      </Section>
+
+      {/* 決まりの説明は判断に毎回は要らないので末尾に置く (2026-12-03 オーナー指摘) */}
+      <Section title="この画面の決まり">
+        <ul className="m-0 flex max-w-4xl list-disc flex-col gap-1 pl-5 text-xs text-muted-foreground">
+          <li>構えは、どこに投資を増やすか (攻める)・現状のままか (維持)・止めるか (凍結)。</li>
+          <li>月次の重点は「攻める」領域から 1〜2 個選び、週次の Must は重点の領域のカードか不具合から選ぶ。</li>
+          <li>構えを変えるときは台帳を編集し、理由を事業戦略 §5 に書く。表に出す文は 1 文にし、カードは refs、決めた日と節は basis に置く。</li>
+          <li>領域の名前を押すと、構えを変える条件・補足・KPI の目標・関連カード・出典が右に開く。</li>
+          <li>
+            配線の検査は <code className="rounded bg-muted px-1 font-mono">npm run docs:check</code> (DG073〜080) と同じ判定。KPI 列は構えを変える判断に使う KPI の今週の値。
+          </li>
+        </ul>
       </Section>
     </>
   );

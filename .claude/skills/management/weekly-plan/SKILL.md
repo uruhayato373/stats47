@@ -46,7 +46,7 @@ primary_agent: strategy-advisor
   node -e 'const s=require("./packages/ops/src/sns/sns-posts-store.cjs");const by={};for(const p of s.loadAll()){const k=(p.domain||"?")+"/"+(p.platform||"?")+"/"+(p.status||"?");by[k]=(by[k]||0)+1}console.log(JSON.stringify(by,null,2))'
   ```
 - .local/r2/blog/ 配下の記事数（公開済み / 下書き）
-- ブログ記事の未実行企画（`ls docs/22_YouTube企画/backlog/ docs/30_note記事企画/backlog/ 2>/dev/null | head -20` 件数）
+- ブログ記事の未実行企画（`ls docs/30_note記事企画/backlog/ 2>/dev/null | head -20` 件数）
 
 出力形式: 「投稿可能なコンテンツ数」「記事パイプラインの状態」「ボトルネック」
 ```
@@ -116,10 +116,9 @@ primary_agent: strategy-advisor
 
 ```
 調査項目:
-- **事業計画の実行state**: 先に `npm run business-plan:check` と
-  `npm run business-plan:build-state` を実行し、`data/business-plan/latest.json` の
-  `nextActions`・`sourceFreshness`・`eventCounts` を読む。`ready` / `in-progress` だけを候補にし、
-  `gated` をMustへ入れる場合はreadinessGateを満たす証拠を明記する。未計測は0へ変換しない。
+- **KPI ツリーと実行の状態**: 先に `npm run business-plan:check` と
+  `npm run business-plan:build-state` を実行し、
+  次の行動と開始ゲートは `data/business/domain-stances.json` の構えとゲート・`data/business/experiments.json` の実行中の実験と判定日・`.claude/todo/monthly.md`、計測の鮮度は `data/measurement-cycle/latest.json` の sources と `npm run measurement:status`、イベントの計装状態は `.claude/rules/analytics-event-standards.md` の台帳から読む。開始ゲートを満たしていない施策をMustへ入れる場合は、満たす証拠を明記する。未計測は0へ変換しない。
 - **今月の月次計画（重点テーマ）**: `.claude/todo/monthly.md` の frontmatter `focus_themes` と「構成タスク」を Read
   ```bash
   cat .claude/todo/monthly.md 2>/dev/null || echo "月次計画なし → /monthly-plan の実行を Should で提案"
@@ -134,15 +133,7 @@ primary_agent: strategy-advisor
     前週から残った Must は同じ形で再掲しない。完了条件を 1 週で届く大きさに分割して見出しに `[分割]` を付けるか、Should へ降格する。
     前週レビューの結果表で未達だった Must の主 ID (項目で最初に書く ID) を `[分割]` なしで Must に置くと、`npm run docs:check` の DG082 が error にする。
     同じ表の「完了済みなのに週次計画が参照する ID」に出た ID は計画に残さない。
-- **KDP週次公開ゲート**: APIやブラウザは呼ばず、weekly-reviewが同期した状態から決定的stateを再生成して読む。
-  ```bash
-  npm run kdp:weekly -- --week [YYYY-Www] --write
-  jq '{status,portfolio,formats,eligibleCandidateIds,cohortMeasurement,blockers,nextAction}' data/products/kdp-weekly-publication.json
-  ```
-  → `hold`は出版タスクを作らず、S1の審査状態の同期だけを計画へ反映する。
-  → `prepare`は`KDP-EXPANSION-01`の順で、まだ出ていない型から次の本の設計・生成・全章review・Previewer確認を計画する (型ごとに複数冊を並行してよい。2026-11-14 オーナー決定)。
-  → `ready-for-owner-approval`は`eligibleCandidateIds`の本を当週の出版候補にできる。候補はstateのIDと完全一致させる。
-  → `formats[].readyForJudgement`がtrueの型は、8週の実測で続ける・増やす・止めるをオーナーに判断してもらう項目として計画に入れる。
+- **KDP は 2026-12-03 のオーナー決定で外した** (事業戦略 §4.4)。新しい本・改訂の設計・生成・公開を計画に入れず、KDP の公開ゲートの節も書かない。既刊の売上は収益の記録として読むだけにする。
 - docs/02_実装計画/00_INDEX.md の現在地と、`.claude/todo/04`〜`06` の未完了タスク
 - 未着手の Issue 一覧（`gh issue list --state open --label enhancement`、PR で close される機能改修）+ .claude/todo/backlog.md の tier 見出し (🔴🟡🟢🟣) で優先度判定
 
@@ -163,6 +154,12 @@ primary_agent: strategy-advisor
   ```
   → Tier 1 は Must 優先、Tier 2 は Should 候補として計画に組み込む
   → due が今週以内のエントリを最優先
+
+- 施策の表（AdSense のページ種別ごとの収益から、今週張る施策の順。LLM を使わない。手順は `.claude/skills/management/growth-levers/SKILL.md`）
+  ```bash
+  node .claude/scripts/metrics/growth-levers.mjs
+  ```
+  → 「待ち」でない上位 2 つを Must / Should の候補にする。選んだ理由は表の数字で書く
 
 - 検索成長candidate（候補生成は決定的、採用は人間判断）
   ```bash
@@ -264,7 +261,7 @@ primary_agent: strategy-advisor
 
 5エージェントの結果を統合し、以下を分析する:
 
-1. **KPI との距離**: `data/measurement-cycle/LATEST.md` の「KPI ツリー」節（正典: 収益化戦略 §1.1）で、
+1. **KPI との距離**: `data/measurement-cycle/LATEST.md` の「KPI ツリー」節（正典: 事業戦略 §1.1）で、
    今月の重点領域の KPI（★）の今週値と 4 週前（窓が重ならない週）との差、ガードレールの悪化、判定不能の KPI を確認する。
    PV・記事数そのものは KPI ではなく、どの駆動 KPI を動かすかで評価する
 2. **ギャップ**: 計画と実行の乖離。特に繰り返し未達のタスク
@@ -305,9 +302,6 @@ continue 中の実験の measure 実行予定は Must 候補に加える。
 #### Could（余力があれば: 1-2件）
 - 改善・実験・新規探索
 - 各タスクに同上
-
-KDPタスクを採用する場合は、読者の課題 / HARMと理由 / 提供価値・支払う理由 / 需要の実測または未検証 / 次の検証を
-`KindleBook.design`と週次ゲートから短く記載する。売上・KENPが未計測なら公開タスクへ昇格させない。
 
 ### Phase 4: 批判的レビュー（セルフレビュー）
 
@@ -395,7 +389,6 @@ tags: []
 | SNS 投稿済み | N 件 | — |
 | 直近14日 imp (X) | N | — |
 | GSC運用サイクル | PASS/WARN/FAIL | FAIL 0 |
-| KDP公開ゲート | hold/prepare/ready-for-owner-approval | 型ごとに複数冊・各冊の公開日から8週実測・1冊ずつ承認 |
 
 ## トレンド機会
 
@@ -428,14 +421,6 @@ tags: []
 ### Could（余力あれば、1-3 件）
 - [ ] **タスク名** [S/M/L] — 理由 / 成功基準 / 使用スキル
 
-## KDP公開ゲート
-
-- **判定**: `<status>`（`data/products/kdp-weekly-publication.json`）
-- **候補**: `<eligibleCandidateIds またはなし>`（承認は1冊ずつ）
-- **需要証拠**: `<型ごとの8週の販売数/KENP、未計測、または計測済み0>`
-- **停止条件**: `<blockers>`
-- **承認境界**: この計画への記載は公開承認ではない。対象IDの明示承認 + `--commit` が別途必要。
-
 ## 批判的レビュー
 
 <!-- Phase 4 の結果を引用形式で記載 -->
@@ -460,19 +445,6 @@ tags: []
 - 前週の計画で未達のタスクは、自動的に今週の Must 候補に昇格させて検討する
 - 計画ドキュメントのタスク状態（完了/未達）は、**週中にユーザーが checkbox を docs ファイルで編集**して更新する（Edit tool or エディタ）
 - 計画ドキュメントは蓄積せず毎週上書きする。過去の結果は週次レビューと git 履歴に残す
-- KDPは週次ゲートの候補を最大1冊だけ扱う。週次計画の生成・checkbox・過去の包括承認を公開承認に読み替えない
-
-### 対象IDがその場で明示承認された場合だけ公開
-
-`ready-for-owner-approval`の候補について、ユーザーが同じturnで対象IDを指定して公開を明示承認した場合だけ実行する。
-承認が無い場合はコマンドを計画へ記すだけで止める。
-
-```bash
-npm run kdp:weekly-publish -- --week [YYYY-Www] --id <KINDLE_ID> --owner-approved <KINDLE_ID> --commit
-```
-
-専用入口は実行直前に週次ゲートを再生成し、対象IDが検証済みの候補にあることと対象IDの承認を再照合してから、
-既存のKDP preflight / release archive / verify / 本棚read-backへ渡す。`submitted`は販売開始と報告せず、`live`確認を待つ。
 
 ## 保存先
 
@@ -483,7 +455,7 @@ npm run kdp:weekly-publish -- --week [YYYY-Www] --id <KINDLE_ID> --owner-approve
 ## 参照
 
 - `docs/02_実装計画/00_INDEX.md` — 実装計画の現在地
-- `docs/00_プロジェクト管理/02_収益化戦略.md` — NSM・収益レーン・意思決定ゲート
+- `docs/00_プロジェクト管理/02_事業戦略.md` — NSM・収益レーン・意思決定ゲート
 - `gh issue list --state open --label enhancement` — 未解決の機能改善 Issue（残存ラベル）
 - `.claude/todo/weekly.md` / `data/reviews/weekly/` — 現在計画と過去レビュー
 - 投稿台帳 `data/sns/posts.json`（`sns-posts-store.cjs` 経由）+ `data/sns/metric-snapshots/` — SNS コンテンツ状況・メトリクス

@@ -1,6 +1,6 @@
 ---
 name: generate-compare
-domain: sns
+domain: channel
 description: 2 地域比較の data.json を生成し、キャプションまで作る (compare 統合スキル)。Use when user says "比較データ生成", "compare 生成", "2地域比較", "比較キャプション". --step data|captions|all。テーマプリセット対応.
 disable-model-invocation: true
 argument-hint: "<areaA> <areaB> [--step data|captions|all] [--theme fiscal|salary|spending|governor|debt]"
@@ -15,7 +15,7 @@ R2 観測値から 2 地域の比較データを取得し、`.local/r2/sns/compa
 | step | 内容 | 詳細 |
 |---|---|---|
 | `data` | 比較 data.json 生成 (下記手順) | 本ファイル |
-| `captions` | X / IG キャプション生成 (YouTube pilot は通常動画 master-first、TikTok は撤退) | `reference/captions.md` |
+| `captions` | X / IG キャプション生成 (YouTube・TikTok は撤退) | `reference/captions.md` |
 | `all` (既定) | data → captions | — |
 
 ## ディレクトリ構造

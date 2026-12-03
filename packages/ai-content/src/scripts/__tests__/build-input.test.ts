@@ -56,9 +56,9 @@ describe("buildRankingContentInput canonical observations", () => {
     expect(readStatsValues).toHaveBeenCalledWith("road-national-route-length", "prefecture");
     expect(result?.yearCode).toBe("2023");
     expect(result?.input.allPrefectures).toEqual([
-      { rank: 1, areaName: "北海道", value: 6815.9 },
-      { rank: 2, areaName: "青森県", value: 100 },
-      { rank: 3, areaName: "岩手県", value: 0 },
+      { rank: 1, areaName: "北海道", value: 6815.9, areaCode: "01000" },
+      { rank: 2, areaName: "青森県", value: 100, areaCode: "02000" },
+      { rank: 3, areaName: "岩手県", value: 0, areaCode: "03000" },
     ]);
     expect(result?.input).toMatchObject({ average: 2305.3, min: 0, max: 6815.9, totalCount: 3 });
   });

@@ -6,7 +6,7 @@ import { loadContentOperations } from '../../lib/content-operations/load';
 
 const projectRoot = path.resolve(process.cwd(), '../..');
 
-function channelRowPattern(channel: 'theme' | 'youtube', label: string) {
+function channelRowPattern(channel: 'theme' | 'instagram', label: string) {
   const counts = loadContentOperations(projectRoot).references.summary.byChannel[
     channel
   ];
@@ -18,7 +18,7 @@ function channelRowPattern(channel: 'theme' | 'youtube', label: string) {
 test.describe('/content/references 参考文献の活用・展開管理', () => {
   // 全量のポートフォリオを描く重い画面。開発サーバーが初回に組み立てる時間を含めると 30 秒では足りない (2026-10-27 実測)
   test.describe.configure({ timeout: 120_000 });
-  test('日本語の資料名と12展開先、企画・補強の全量サマリを表示する', async ({
+  test('日本語の資料名と11展開先、企画・補強の全量サマリを表示する', async ({
     page,
   }) => {
     await page.goto('/content/references', { waitUntil: 'load' });
@@ -37,7 +37,7 @@ test.describe('/content/references 参考文献の活用・展開管理', () => 
     ).toBeVisible();
     await expect(
       page.getByRole('row', {
-        name: channelRowPattern('youtube', 'YouTube動画'),
+        name: channelRowPattern('instagram', 'Instagram投稿'),
       })
     ).toBeVisible();
     const analyses = page.locator('section#analyses');
@@ -65,7 +65,7 @@ test.describe('/content/references 参考文献の活用・展開管理', () => 
       has: page.getByRole('heading', { name: /検索・絞り込み/ }),
     });
     await filters.getByRole('link', { name: '制作中', exact: true }).click();
-    await filters.getByLabel('展開先').selectOption('youtube');
+    await filters.getByLabel('展開先').selectOption('blog');
     await filters
       .getByLabel('展開テーマを検索')
       .fill('日本語指導が必要な児童生徒数');
@@ -78,13 +78,13 @@ test.describe('/content/references 参考文献の活用・展開管理', () => 
       portfolio.getByText('日本語指導が必要な児童生徒数')
     ).toBeVisible();
     await expect(
-      portfolio.getByText('YouTube動画', { exact: true }).first()
+      portfolio.getByText('ブログ記事', { exact: true }).first()
     ).toBeVisible();
     await expect(
       portfolio.getByText('制作中', { exact: true }).first()
     ).toBeVisible();
-    await expect(portfolio.getByText(/8分/)).toBeVisible();
-    await expect(page).toHaveURL(/channel=youtube/);
+    await expect(portfolio.getByText(/4節共通原稿/)).toBeVisible();
+    await expect(page).toHaveURL(/channel=blog/);
     await expect(page).toHaveURL(/stage=draft/);
   });
 

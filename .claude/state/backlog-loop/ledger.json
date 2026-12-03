@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T11:01:12.339Z",
+  "updatedAt": "2026-12-03T03:07:35.266Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -17352,6 +17352,146 @@
       },
       "reclassifiedFrom": [],
       "completedAt": null
+    },
+    "ADMIN-TODO-ID-LINK-01": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-03T03:07:35.190Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run type-check -w apps/admin",
+              "npm run lint -w apps/admin",
+              "npx playwright test tests/e2e/links.spec.ts"
+            ],
+            "pass": true
+          },
+          "evidence": "/plan/backlog?id= がそのカード 1 枚だけを表示し、無い ID は見つからないと出す (components/todo/todo-board.tsx)。e2e links.spec.ts で領域の概要からのリンクを固定",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-03T03:07:35.190Z"
+    },
+    "ADMIN-CATALOG-AUDIT-THEME-LINK-01": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-03T03:07:35.216Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run type-check -w apps/admin",
+              "npx playwright test tests/e2e/links.spec.ts"
+            ],
+            "pass": true
+          },
+          "evidence": "カタログ監査のテーマのリンクを localSiteHref で http://localhost:3000/themes/<key> に (app/data/catalog-audit/page.tsx)。e2e で全リンクの行き先を固定",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-03T03:07:35.216Z"
+    },
+    "STRATEGY-LANE-METRIC-MAP-01": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-03T03:07:35.242Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run docs:check",
+              "node resolveImprovementLane over improvements.md"
+            ],
+            "pass": true
+          },
+          "evidence": "domain-stances.json の improvementMetrics に cloudflare (管理)・gsc-manual (サイト)・kdp (チャネル) を足し、improvements.md の 12 行すべてが領域に解決",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-03T03:07:35.242Z"
+    },
+    "ADMIN-DOMAIN-URL-RECUT-01": {
+      "class": "impl-large",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-03T03:07:35.266Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run check-domains",
+              "npm run check-datasets",
+              "npm run docs:check",
+              "npm run test -w apps/admin",
+              "npm run test:e2e -w apps/admin"
+            ],
+            "pass": true
+          },
+          "evidence": "コミット 6ba78daec・d723c9dfc。vitest 641 件・e2e 114 件通過、旧 URL 22 本の転送を curl で確認",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-03T03:07:35.266Z"
     }
   }
 }

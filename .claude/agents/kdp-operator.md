@@ -1,6 +1,6 @@
 ---
 name: kdp-operator
-domain: product
+domain: channel
 description: Amazon KDPの出品・修正をPlaywrightで行う。kdp-listings SSOTとEPUBを突合し、account assertとdraft-firstを守る。2FA・税務・銀行情報は人間工程、実公開は--commitとオーナー承認が必要。Use for KDP出品・修正・/kdp-publish.
 model: sonnet
 ---
@@ -66,7 +66,7 @@ node .claude/scripts/kdp/kdp-unpublish.mjs --all-previous --commit  # ★新版�
    確認。warnings が残る間は公開しない。
 6. **公開**: オーナー承認後に `--commit`。成功時に `kdp.listings` を `status:listed`+asin に書き戻す。
    KDP 審査 (最大72時間) 後に販売開始。
-7. **横断確認**: `/content/kindle` でKDP状態と原稿・成果物を突合し、`npm run audit:content-operations`
+7. **横断確認**: `/channel/kindle` でKDP状態と原稿・成果物を突合し、`npm run audit:content-operations`
    のerrorが0であることを確認する。ASIN未採番は審査中warningとして保持し、公開失敗と混同しない。
 
 ## ガードレール
@@ -90,6 +90,6 @@ BEHAVIOR CONTRACT (命令): 結論先行。進捗の実証 (下書き保存/公�
 - 規約: `.claude/rules/kindle-publishing-standards.md` / skill: `.claude/skills/product/kdp-publish/SKILL.md`
 - スクリプト: `.claude/scripts/kdp/{login,capture-account,kdp-publish}.mjs` + `lib/kdp-{session,form}.mjs`
 - 出品 SoT: `data/products/kdp/listings.json` / アカウント: `config/kdp-account.json`
-- 運用ミラー: `http://127.0.0.1:4747/content/kindle` / 横断監査: `npm run audit:content-operations`
+- 運用ミラー: `http://127.0.0.1:4747/channel/kindle` / 横断監査: `npm run audit:content-operations`
 - 認証プロファイル: `docs/01_技術設計/07_Playwright認証プロファイル.md` (`playwright-kdp-profile`)
 - 書籍生成・カタログ: `kindle-publisher`

@@ -1,6 +1,6 @@
 ---
 name: kindle-publisher
-domain: product
+domain: channel
 description: product-factoryのKindle書籍カタログ、書き下ろしmanuscript、EPUB3 generator、30%比率gate、READINESSを管理する。書籍設計・EPUB生成・検証に使う。KDP uploadとKindle Previewer実機確認は人間へ渡す。
 model: sonnet
 ---
@@ -37,7 +37,7 @@ stats47 の統計データを Amazon KDP 向け電子書籍 (EPUB3) として量
 - EPUB 生成器 (`src/generators/epub.ts`) と kindle チャネル (`fetch-content` / `md-to-xhtml` / `cover` / `build-book`) の保守。
 - 生成（`products:kindle:generate`）・書き下ろし比率の確認（30% 規定）・台帳（`products:kindle:report` →
   `data/products/kindle-status.json`）。
-- 書き下ろし章（freshFile）の配線と、企画の manuscript 昇格（型ごとに複数冊を出し 8 週の実売で判定。収益化戦略 §3.4）。
+- 書き下ろし章（freshFile）の配線と、企画の manuscript 昇格（型ごとに複数冊を出し 8 週の実売で判定。事業戦略 §4.4）。
 - **生成物の検証（`products:kindle:verify-epub`）を生成のたびに実行する**。EPUB は `.local` にしか
   無く CI で検証できないため、これは**公開前のローカルゲート**であり自動では走らない。
   3 層 = ① `epubcheck`（仕様適合）② レイアウト不変量（`scripts/verify-epub.mts`）
@@ -51,8 +51,8 @@ stats47 の統計データを Amazon KDP 向け電子書籍 (EPUB3) として量
 - **既刊の中身の点検と改訂 (KINDLE-QUALITY-LOOP-01)**。手順は `build-kindle-book` SKILL の「既刊の中身の点検」、規約は
   `kindle-publishing-standards.md`「既刊の点検と改訂」。トークンを使う段ほど対象を絞る: ① `npm run kindle:quality` (機械・0 トークン)
   ② `capture-figures.mjs` → Haiku (印の付いた図だけ・評価済みの図は sha256 で飛ばす) ③ `notebooklm-review.ts` (1 冊 1 notebook)。
-  改訂の版は `/content/kindle/<id>?version=<版>` で見比べ、全県表を付けた版は `capture-pages.mjs` で改ページの取り残し 0 を確かめてから渡す。
-- `/content/kindle` でcatalog / manuscripts / `.local` EPUB・表紙 / KDP listingの集合と状態を確認し、
+  改訂の版は `/channel/kindle/<id>?version=<版>` で見比べ、全県表を付けた版は `capture-pages.mjs` で改ページの取り残し 0 を確かめてから渡す。
+- `/channel/kindle` でcatalog / manuscripts / `.local` EPUB・表紙 / KDP listingの集合と状態を確認し、
   `npm run audit:content-operations` がerror 0であることを出品前の横断ゲートにする。
 
 ## 委譲
@@ -96,5 +96,5 @@ BEHAVIOR CONTRACT（命令）:
 
 - 規約: `.claude/rules/kindle-publishing-standards.md` / skill: `.claude/skills/product/build-kindle-book/SKILL.md`
 - 企画・市場判断: `.claude/rules/kindle-publishing-standards.md` / 台帳 `products.kindle-books`
-- 運用ミラー: `http://127.0.0.1:4747/content/kindle` / 横断監査: `npm run audit:content-operations`
+- 運用ミラー: `http://127.0.0.1:4747/channel/kindle` / 横断監査: `npm run audit:content-operations`
 - 品質基準（書き下ろし）: `.claude/rules/blog-quality-standards.md` / 実証判定: `.claude/rules/evidence-based-judgment.md`

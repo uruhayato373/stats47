@@ -10,7 +10,7 @@
 #   4. 週次監査 11 本: 専用 clone で `npm run weekly:audits` を回し、監査が書いた記録を develop へ push する。
 #      要約とログは作業フォルダの .local/weekly-audits/<日付>/ にも写す (レビューはそこを読む)
 #   5. 広告の配置の撮影: 本番 (https://stats47.jp) を全ページの種類 × 3 幅で撮り、作業フォルダの .local/ad-layout/<日付>/ へ書く
-#      (管理画面 /affiliate/layout が読む)。広告・計測・アフィリエイトの通信はブラウザから出る前に止め、通った通信が
+#      (管理画面 /ads/layout が読む)。広告・計測・アフィリエイトの通信はブラウザから出る前に止め、通った通信が
 #      1 件でもあれば失敗にする。古い撮影は直近 8 回だけ残す (AD-LAYOUT-WEEKLY-CAPTURE-01)
 #   6. SEO 文案 (Claude を使わない): NotebookLM に検索候補の上位 10 ページの seoTitle / seoDescription の案を出させ、
 #      決定的な検査 (新しい数値・県名を書かない・字数・NG ワード) を通った案を .local/notebooklm-seo/<日付>/ へ書く。

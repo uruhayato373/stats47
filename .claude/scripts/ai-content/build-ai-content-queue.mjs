@@ -58,6 +58,7 @@ import { auditRow } from "../../../packages/ops/src/ai-content/audit-ai-content.
 import { checkValueHealth, latestPartition } from "../../../packages/ops/src/ai-content/lib/value-health.mjs";
 import { applyYearFreshness } from "../../../packages/ops/src/ai-content/lib/year-freshness.mjs";
 import { loadFailureState, quarantinedKeys } from "../../../packages/ops/src/ai-content/record-generation-outcome.mjs";
+import { orderForGeneration } from "../../../packages/ops/src/ai-content/lib/generation-order.mjs";
 import { isAnchorRow } from "../../../packages/ops/src/gsc/analyze-ctr-seesaw.mjs";
 import { datasetDir } from "../../../config/datasets.mjs";
 
@@ -505,7 +506,7 @@ function writeLatestMd(queue, progress = null) {
     ``,
     `> 日次は **Gemini API** が author 生成 → 決定的監査 → 別リクエストの Gemini critic を通し、`,
     `> 既定 ${queue.summary.geminiDailyLimit ?? 3}件を outbox 経由で R2 へ公開する。個別の独自考察改善はローカルの headless author+critic、`,
-    `> 大規模な構造補完は \`ai:backfill\` + 全件監査 + 境界サンプル意味レビューを使う。Agent tool 経路の Claude は例外是正のみ。`,
+    `> 生成は Gemini の日次 run (author + critic + 監査) が回す。定型文の経路は 2026-12-03 に削除した。Agent tool 経路の Claude は例外是正のみ。`,
     `> 🟠手動是正候補は GSC 流入上位${queue.summary.manualEscalationTier ?? 30}件。自動失敗が続いた場合だけ agent で是正する。`,
   ];
   writeFileSync(LATEST_MD, lines.join("\n") + "\n");
@@ -536,7 +537,8 @@ async function main() {
     const eligible = queue.entries.filter(
       (e) => e.status === "needs-regen" && !quarantined.has(e.rankingKey),
     );
-    const next = eligible.slice(0, nextN);
+    // 解説の無いページを先に回す (並びは packages/ops/src/ai-content/lib/generation-order.mjs)
+    const next = orderForGeneration(eligible).slice(0, nextN);
     if (asJson) {
       process.stdout.write(JSON.stringify(next, null, 2) + "\n");
     } else {

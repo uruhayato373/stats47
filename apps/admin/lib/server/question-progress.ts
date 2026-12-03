@@ -15,7 +15,7 @@ import { buildQuestionProgress, type ExternalLink, type QuestionAnalysis, type Q
 import { projectRoot } from "./project-root";
 import { fileExists, readJson, readText, statePath, type Wrapped } from "./state-io";
 
-/** 問いの進み具合の入力を読む。読み取りのみで、事業の台帳 (business.issue-map) は読まない */
+/** 問いの進み具合の入力を読む。読み取りのみで、事業の台帳 (収益・実験) は読まない */
 export function questionProgress(): Wrapped<QuestionProgress> {
   try {
     const pagesDir = datasetDir("content.pages");

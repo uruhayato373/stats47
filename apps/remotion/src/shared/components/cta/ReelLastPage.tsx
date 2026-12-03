@@ -13,7 +13,7 @@ interface ReelLastPageProps {
   siteUrl?: string;
   theme?: ThemeName;
   /** プラットフォーム別バリアント */
-  variant?: "youtube" | "youtube-short" | "youtube-short-full" | "instagram" | "tiktok";
+  variant?: "instagram" | "x";
 }
 
 /**
@@ -27,7 +27,7 @@ export const ReelLastPage: React.FC<ReelLastPageProps> = ({
   subtext,
   siteUrl = SITE.domain,
   theme = "dark",
-  variant = "youtube",
+  variant = "instagram",
 }) => {
   const isInstagram = variant === "instagram";
   const resolvedHeadline = headline ?? (isInstagram

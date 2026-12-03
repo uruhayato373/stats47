@@ -77,7 +77,7 @@
           "enum": ["scale", "single", "none"]
         },
         "review": {
-          "description": "型の確認の状態。確認ページ (/ops/image-templates/review) はこの台帳から行を作る。done = 決定、review = 確認待ち、unused = どの媒体も未使用、undecided = 見本が無く型として持つかが未定",
+          "description": "型の確認の状態。確認ページ (/content/image-templates/review) はこの台帳から行を作る。done = 決定、review = 確認待ち、unused = どの媒体も未使用、undecided = 見本が無く型として持つかが未定",
           "type": "object",
           "additionalProperties": false,
           "required": ["status", "summary"],

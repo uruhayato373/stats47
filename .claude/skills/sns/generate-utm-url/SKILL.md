@@ -1,6 +1,6 @@
 ---
 name: generate-utm-url
-domain: sns
+domain: channel
 description: SNS や note 記事の stats47.jp リンクに付与する UTM パラメータの生成ルールを提供する。Use when user says "UTM生成", "UTMパラメータ". 各 post-* スキルから参照される.
 disable-model-invocation: true
 primary_agent: sns-metrics-sync
@@ -12,9 +12,9 @@ UTM 生成ルールの正典は **`.claude/rules/sns-content-standards.md` §4 (
 ## 要約 (詳細は rules §4)
 
 - SNS リンクには UTM を付ける。**note は付けない** (素の URL)
-- `utm_source` = `x` / `instagram` / `youtube`、`utm_medium` = `social`
+- `utm_source` = `x` / `instagram` / `threads`、`utm_medium` = `social`
 - `utm_campaign` = ranking `<rankingKey>` / compare `compare-<A>-vs-<B>` / correlation `correlation-<X>--<Y>`
-- `utm_content` = `<template>` (例 `shock` / `paradox`)。YouTube pinned_comment は `<template>-pinned`
+- `utm_content` = `<template>` (例 `shock` / `paradox`)
 
 例:
 ```

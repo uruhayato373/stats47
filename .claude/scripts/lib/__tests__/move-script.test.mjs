@@ -67,7 +67,7 @@ test("リポジトリ直下からのパスの文字列を置き換える。入�
   const baseline = `{ "exceptions": { ".claude/scripts/lib/cli.mjs": { "n": 1 } } }`;
   assert.equal(replaceRepoPaths(baseline, ".claude/config/area-year-entrypoint-baseline.json", moves), `{ "exceptions": { "packages/ops/src/cli.mjs": { "n": 1 } } }`);
   // 日本語のファイル名の文書も同じ関数を通る (ファイルの一覧は core.quotepath=off で取る)
-  assert.equal(replaceRepoPaths(`\`${OLD}\` が読む`, "docs/00_プロジェクト管理/02_収益化戦略.md", moves), `\`${NEW}\` が読む`);
+  assert.equal(replaceRepoPaths(`\`${OLD}\` が読む`, "docs/00_プロジェクト管理/02_事業戦略.md", moves), `\`${NEW}\` が読む`);
 });
 
 test("人が確かめる行: ROOT を求める式 (複数行に分かれていても) と .claude の文字列。コメントは出さない", () => {

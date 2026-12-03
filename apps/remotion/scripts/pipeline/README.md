@@ -7,7 +7,7 @@ SNS コンテンツ向け動画・静止画の一括生成スクリプト群。
 | ファイル | npm コマンド | 説明 |
 |---|---|---|
 | `render-sns-all.ts` | `pipeline:sns` | X/Instagram/note 向け静止画 + 動画を一括生成（renderStill + renderMedia） |
-| `render-bar-chart-race.ts` | `pipeline:bar-chart-race` | バーチャートレース動画を生成（YouTube/Instagram/TikTok/X/YouTube-Normal） |
+| `render-bar-chart-race.ts` | `pipeline:bar-chart-race` | バーチャートレース動画を生成（Instagram Reel） |
 
 ## 実行
 

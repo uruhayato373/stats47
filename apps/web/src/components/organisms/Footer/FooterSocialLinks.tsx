@@ -1,4 +1,4 @@
-import { Instagram, Twitter, Youtube, PenLine } from 'lucide-react';
+import { Instagram, Twitter, PenLine } from 'lucide-react';
 
 import { OPERATOR_PROFILE } from '@/config/operator-profile';
 
@@ -29,15 +29,6 @@ export function FooterSocialLinks() {
         aria-label="Instagram"
       >
         <Instagram className="h-4 w-4" />
-      </a>
-      <a
-        href={OPERATOR_PROFILE.links.youtube}
-        target="_blank"
-        rel="noopener noreferrer"
-        className={`${linkClassName} hover:text-[#FF0000]`}
-        aria-label="YouTube"
-      >
-        <Youtube className="h-5 w-5" />
       </a>
       <a
         href={OPERATOR_PROFILE.links.note}

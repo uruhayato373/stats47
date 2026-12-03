@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "channel": "note",
+  "month": "2026-05",
+  "coverage": [
+    {
+      "start": "2026-05-01",
+      "end": "2026-05-31",
+      "observedAt": "2026-12-02T10:56:42.616Z"
+    }
+  ],
+  "rows": [
+    {
+      "date": "2026-05-22",
+      "channel": "note",
+      "productId": "n1e72ba0b4a43",
+      "kind": "sales",
+      "quantity": 1,
+      "amountYen": 300,
+      "finality": "final",
+      "observedAt": "2026-12-02T10:56:42.616Z"
+    }
+  ]
+}

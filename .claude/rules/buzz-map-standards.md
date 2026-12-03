@@ -1,7 +1,7 @@
 ---
 paths:
   - "apps/remotion/src/features/buzz-map/**"
-  - "apps/admin/app/buzz-map/**"
+  - "apps/admin/app/channel/buzz-map/**"
   - ".claude/{scripts/sns,skills/sns/buzz-map}/**"
   - ".claude/agents/{sns-renderer,x-strategist,instagram-strategist,gis-curator}.md"
 ---
@@ -19,10 +19,10 @@ paths:
 
 ## 1. 型（フォーマット）
 
-> **画像の型の正本は型台帳**（`data/content-operations/image-templates.json`・管理画面 `/ops/image-templates`。2026-11-02 オーナー決定）。
+> **画像の型の正本は型台帳**（`data/content-operations/image-templates.json`・管理画面 `/content/image-templates`。2026-11-02 オーナー決定）。
 > バズ地図は独立した型ではなく、型台帳の「地図（実際の形）」(`choropleth`) の描き分け (`variants`) に当たる:
 > ★動画は 2026-11-06 に撤去した (`sns-content-standards.md` §2-4)。型B・型D も `BuzzMap-Still-*` の静止画だけを作り、下の Reel の記述は経緯として残す。型A=地域の塗り / 型B=塗りの時系列 / 型C=点 / 型D=線 / 型E=組み合わせ / 型F=メッシュの塗り（未実装） / flow=流れの矢印（未実装）。
-> 候補台帳 (`buzz-map-catalog.json`) の `recommendedType` は A〜F・flow のまま持ち、管理画面 `/buzz-map` は型台帳の言葉に読み替えて表示する。
+> 候補台帳 (`buzz-map-catalog.json`) の `recommendedType` は A〜F・flow のまま持ち、管理画面 `/channel/buzz-map` は型台帳の言葉に読み替えて表示する。
 > 新しい描き分けを足すときは型台帳の `variants` に先に足す。下の表は描画仕様の詳細であり、型の一覧の正本ではない。
 
 | 型 | 内容 | コンポジション | 用途 |
@@ -60,7 +60,7 @@ paths:
 |---|---|---|
 | `45` | 1080×1350 | **静止画の既定**（X・IG フィード） |
 | `11` | 1080×1080 | X 動画・IG 正方形 |
-| `916` | 1080×1920 | IG リール・TikTok（※TikTok は投稿禁止=素材のみ）・リール表紙 |
+| `916` | 1080×1920 | IG リール・リール表紙 |
 | `169` | 1920×1080 | OGP。**本土左寄せトリム・沖縄インセット非表示** |
 
 ### 型B の演出規約
@@ -236,7 +236,7 @@ builder が `renderClass`（KSJ/DPF）または `lane`（e-Stat）から機械�
 - **landing router / contract**: 企画→着地の判定は `lib/buzz-map-router-core.mjs`（判定順: 既存ranking→既存blog→
   theme→新規、readiness は live 実測で確定）、SNS と landing の整合検証は `lib/buzz-map-contract-core.mjs`
   （live 200 / canonical クリーン / noindex なし / requiredTerms / metricKeys / 年次）。**contract pass 前の draft 登録は禁止**
-- **管理画面はread-only gallery `/buzz-map`**（`npm run admin` → http://127.0.0.1:4747/buzz-map）:
+- **管理画面は read-only gallery `/channel/buzz-map`**（`npm run admin` → http://127.0.0.1:4747/channel/buzz-map）:
   catalog横断表示 (filter/score/evidence/landing/素材preview) だけを提供する。landing再判定/spec生成/
   レンダ/R2 push/draft登録/投稿/予約は管理画面から実行せず、`/buzz-map`と各配信skillのagentが担う
 - **Geo地域分析とは別ドメイン**: buzz-mapは分布を直感把握する地図カード。複数layerの空間演算と
@@ -348,7 +348,7 @@ builder が `renderClass`（KSJ/DPF）または `lane`（e-Stat）から機械�
   (2) **landing router / contract** (`lib/buzz-map-{router,contract,inventory}-core.mjs`) — §5 の運用フローで strategy/readiness
   確定・機械検証 (contract pass 前の draft 禁止)。(3) **batch CLI** `prepare-buzz-map-batch.ts` (dry-run 既定・
   limit12・動画3・idempotent・CT 検証・isPostable ゲート)。初回実行で X draft 2 件 (vacant-housing-muni /
-  migration-inflow-top-decile-muni)・R2 代表 5 型 push・実投稿 0。(4) **gallery `/buzz-map`** 管理画面 (job 分離・
+  migration-inflow-top-decile-muni)・R2 代表 5 型 push・実投稿 0。(4) **gallery `/channel/buzz-map`** 管理画面 (job 分離・
   確認ダイアログ・allowlist)。(5) **2 パターン比較モード** を spec-gsi に追加 (`--pattern-a/--pattern-b` — 谷 vs 沢・澤
   等の対比。kind 2 色と別分岐・単一 pattern は不変)。初回レンダが admin/nature 既定色で「谷vs沢」の問いに答えて
   いなかった目視差し戻しから生まれた教訓: **比較系ネタは凡例が問いの 2 項になっているかを目視必須**。

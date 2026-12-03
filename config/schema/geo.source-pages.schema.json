@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Geo 原典ページの読み方の台帳",
-  "description": "data/geo/source-pages/pages.json の形状契約。単体 GIS ページ /geo/datasets/<dataId> の読み方・対象時点・範囲・注意点・属性の単位を、版付きで持つ。配列の並びが公開と監査の順になるので変えない。dataId と relatedIds は geo.ksj-datasets の ID、version は GIS 台帳の版で現在の年ではない。読み込みは packages/data-configs/src/business-plan/geo-source-pages.ts。",
+  "description": "data/geo/source-pages/pages.json の形状契約。単体 GIS ページ /geo/datasets/<dataId> の読み方・対象時点・範囲・注意点・属性の単位を、版付きで持つ。配列の並びが公開と監査の順になるので変えない。dataId と relatedIds は geo.ksj-datasets の ID、version は GIS 台帳の版で現在の年ではない。読み込みは packages/data-configs/src/geo/source-pages.ts。",
   "type": "object",
   "required": ["pages"],
   "additionalProperties": false,

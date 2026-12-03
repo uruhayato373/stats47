@@ -130,7 +130,7 @@ export interface AssetsCheckResponse {
   result: Record<string, { ok: boolean; status: number; ct: string } | unknown>;
 }
 
-// ─── official dashboard research catalog (/research) ───────────────
+// ─── official dashboard research catalog (/data/research) ───────────────
 
 export type DashboardPublisherTypeDTO =
   'national-government' | 'prefecture' | 'municipality';
@@ -334,7 +334,6 @@ export type ReferenceProductionChannelDTO =
   | 'blog'
   | 'note'
   | 'kindle'
-  | 'youtube'
   | 'instagram'
   | 'x';
 export type ReferenceProductionStageDTO =
@@ -447,7 +446,7 @@ export interface ContentOperationsResponse {
   references: ReferenceContentPortfolioDTO;
 }
 
-// ─── buzz-map (gallery /buzz-map) ─────────────────────
+// ─── buzz-map (gallery /channel/buzz-map) ─────────────────────
 
 export interface BuzzMapAssetStatusDTO {
   hasLocalAssets: boolean;

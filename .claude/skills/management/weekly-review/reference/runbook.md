@@ -177,22 +177,16 @@ node .claude/scripts/metrics/snapshot-weekly-metrics.mjs [YYYY-Www]
    **欠測は 0 円ではなく「判定不能」と出る**。判定不能が出たらその原因（多くは週次 cron の停止）を
    レビューの課題欄に書き、放置しない。
 
-   **AdSense は 2026-10-11 に新アカウントの手動枠 11 ユニットで再開した**（正典 `docs/00_プロジェクト管理/02_収益化戦略.md` §3.1、
+   **AdSense は 2026-10-11 に新アカウントの手動枠 11 ユニットで再開した**（正典 `docs/00_プロジェクト管理/02_事業戦略.md` §4.1、
    残りの手順は 2026-10-11 に再開済み。配置の見直しは improvements `ADSENSE-PLACEMENT-01`）。snapshot は `fetch-metrics-weekly.yml` が土曜 02:00 に `data/adsense/snapshots/<週>/` へ取得し、
    `history.csv` / `history-units.csv` / `LATEST.md` / `impact-LATEST.md` を更新する。レビューでは下の「AdSense」節を埋め、
    KPI `ad-yield` (`data/measurement-cycle/LATEST.md` の KPI ツリー) を 1 行書く。`manifest.json` の `status` が `error`
    (権限切れ等) なら 0 行なので、数値を書かず Blockers に載せる。改善の判断は `/adsense-improvement`。
    再開後 4 週 (2026-W42〜W45) はベースライン期間で、配置を変える提案を出さない。
 
-   **アフィリエイトの週次観測**: `data/affiliate/ga4-affiliate-history.csv` と
-   `data/affiliate/affiliate-operations-latest.json` を見る。評価の主指標は
-   確定収益 / 1,000 viewable impression で、クリック数だけで勝敗を決めない。
-
-   **計測の健全性は機械が判定する**。`node .claude/scripts/metrics/check-revenue-guards.mjs`
-   を実行し、exit 0 なら健全。破れていたら markdown で理由が出る（観測の鮮度、意図軸が
-   未解決な表示の比率）。週次 cron `fetch-metrics-weekly.yml` が同じ判定を行い、破れていれば
-   `revenue-alert` ラベルの Issue を起票・更新し、回復したら自動クローズする。
-   閾値の SSOT は `.claude/config/revenue-guards.json` で、スクリプトへ直書きしない。
+   **アフィリエイトの週次観測**: 2026-11-12 にアフィリエイトの掲載を止め、2026-12-03 に週次の GA4 の取得
+   (`affiliate-ga4-weekly.yml`) と、その観測だけを見ていた収益計測ガード (`check-revenue-guards.mjs`) を消した。
+   `data/affiliate/ga4-affiliate-history.csv` は 2026-11-28 までの記録で、今は読まない。掲載を再開するときは取得とガードを戻す。
    - 候補は最大3件・**AdSense 実験の採用は最大1件/週・active WIP≤2**。1実験1レバーのみ。
    - CPC は**公式 `cost_per_click`** を使う。`earnings_per_click_legacy`（旧 cpc 列）は公式 CPC ではない。
    - unit/format/placement の比較は `IMPRESSIONS_RPM`（unit の Page RPM は分母0で無意味）。
@@ -295,7 +289,7 @@ node .claude/scripts/metrics/snapshot-weekly-metrics.mjs [YYYY-Www]
 ### Phase 2.5: 実測値の反映先確認
 
 旧「実装ロードマップ」文書は廃止済み。実測値は `.claude/todo/monthly.md` の重点判断と
-`.claude/todo/improvements.md` の effect 判定に反映し、収益判断は `docs/00_プロジェクト管理/02_収益化戦略.md` のゲートに従う。
+`.claude/todo/improvements.md` の effect 判定に反映し、収益判断は `docs/00_プロジェクト管理/02_事業戦略.md` のゲートに従う。
 
 #### 取得するデータ
 
@@ -563,27 +557,9 @@ snapshot の `manifest.json` が `status: error` の週は本節の数値を書�
 | プラットフォーム | 計測投稿数 | インプレッション / 再生数 | いいね |
 |---|---|---|---|
 | X | N | N imp | N |
-| TikTok | N | N views | N |
 | Instagram | N | N reach | N |
 
 最終取得日: YYYY-MM-DD（未取得の場合は「`/update-sns-metrics` 未実行」と記載）
-
-### KDP公開ゲート
-
-`data/products/kdp-weekly-publication.json`を参照し、推測で補完しない。
-
-| 項目 | 実測 |
-|---|---|
-| S1 | live N/12・in_review N |
-| 作り直しの本 | 型ごとに live N・in_review N・verified N |
-| 8週計測 | complete / window-open / not-measured（対象IDも記載）。判定に進める型 |
-| 需要シグナル | measured-positive / measured-zero / not-measured |
-| 当週ゲート | hold / prepare / ready-for-owner-approval |
-| 候補 | eligibleCandidateIds またはなし（承認は1冊ずつ） |
-
-`ready-for-owner-approval`でもレビューは公開しない。来週への申し送りには候補ID、停止条件、
-`KDP-EXPANSION-01`、対象書籍の読者課題 / HARMと理由 / 支払う理由 / 需要証拠 / 次の検証を短く記す。
-販売数/KENPが未計測なら0件とは書かず`not-measured`とする。
 
 ## KPI ツリー
 
@@ -680,7 +656,7 @@ snapshot の `manifest.json` が `status: error` の週は本節の数値を書�
 - `data/adsense/snapshots/` — AdSense週次snapshot
 - `.claude/todo/improvements.md` — 施策status・due・ownerのSSOT
 - `docs/02_実装計画/00_INDEX.md` — 実装計画の現在地
-- `docs/00_プロジェクト管理/02_収益化戦略.md` — NSM・収益レーン・意思決定ゲート
+- `docs/00_プロジェクト管理/02_事業戦略.md` — NSM・収益レーン・意思決定ゲート
 - `data/sns/posts.json` / `data/sns/metric-snapshots/` — SNSコンテンツ状況・メトリクス
 - `.claude/skills/analytics/fetch-ga4-data/SKILL.md` — GA4 データ取得手順（snapshot モード）
 - `.claude/skills/analytics/fetch-gsc-data/SKILL.md` — GSC データ取得手順（snapshot モード）

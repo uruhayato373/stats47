@@ -17,7 +17,7 @@
  *
  * 1 投稿 = 1 行 = 1 id。id から台本 (caption / script_path)・状態 (status)・承認 (approval)・
  * 外部 ID (externalIdOf)・素材 (assets[] → Google Drive)・観測値 (metric-snapshots の sns_post_id)・
- * 確認画面 (管理画面 /sns/<id>) をたどる。形の契約は data/sns/posts.schema.json、
+ * 確認画面 (管理画面 /channel/<id>) をたどる。形の契約は data/sns/posts.schema.json、
  * 検査は .claude/scripts/sns/check-post-trace.mjs。
  */
 

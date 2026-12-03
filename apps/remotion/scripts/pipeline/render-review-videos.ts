@@ -1,7 +1,7 @@
 #!/usr/bin/env tsx
 import { rankingR2Key, statsR2Key } from '@stats47/r2-storage/keys';
 /**
- * 型の最終確認の画面 (/ops/image-templates/review) で再生する動画の見本を作る。
+ * 型の最終確認の画面 (/content/image-templates/review) で再生する動画の見本を作る。
  *
  * 残している 2 種類 (ランキングのショート・バーチャートレース) を、公開 R2 の実データで半分の大きさに描く。
  * R2 へは書かない。出力は .local/video-review/ (git に置かない)。
@@ -64,9 +64,7 @@ async function main() {
   const [ranking, race] = [await rankingProps('instagram'), await raceProps('instagram')];
   const jobs = [
     { id: 'RankingInstagram-Reel', file: 'ranking-reel', label: 'ランキングのショート (Instagram)', source: RANKING_KEY, props: ranking as Json },
-    { id: 'RankingYouTube-Short', file: 'ranking-short', label: 'ランキングのショート (YouTube)', source: RANKING_KEY, props: await rankingProps('youtube-short') as Json },
     { id: 'BarChartRace-InstagramReel', file: 'race-reel', label: 'バーチャートレース (Instagram)', source: RACE_KEY, props: race as Json, frames: raceDuration(race) },
-    { id: 'BarChartRace-YouTubeShort', file: 'race-short', label: 'バーチャートレース (YouTube)', source: RACE_KEY, props: await raceProps('youtube') as Json, frames: raceDuration(race) },
   ];
   const serveUrl = await bundle({ entryPoint: path.join(ROOT, 'apps/remotion/src/index.ts'), webpackOverride: makeWebpackOverride(path.join(ROOT, 'apps/remotion/src')), publicDir: path.join(ROOT, 'apps/remotion/public') });
   const browserExecutable = process.platform === 'win32' && fs.existsSync(WINDOWS_CHROME) ? WINDOWS_CHROME : null;

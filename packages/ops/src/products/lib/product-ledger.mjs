@@ -119,8 +119,6 @@ export function renderLedgerMarkdown(ledger, strategy) {
   if (due.length) lines.push(`**判定の期日が来た価格実験**: ${due.map((e) => e.id).join("・")}`, "");
   lines.push("## 次に議論する論点", "");
   for (const item of strategy.agenda) lines.push(`- **${item.topic}**: ${item.question} (必要な材料: ${item.evidenceNeeded})`);
-  lines.push("", "## 直近の決定", "");
-  for (const item of strategy.decisions.slice(-5).reverse()) lines.push(`- ${item.date} ${item.topic}: ${item.decision}`);
   lines.push("");
   return lines.join("\n");
 }

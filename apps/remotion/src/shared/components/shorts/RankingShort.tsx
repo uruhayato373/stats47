@@ -3,7 +3,6 @@ import { Audio, Sequence, continueRender, delayRender, staticFile } from "remoti
 import type { Topology } from "topojson-specification";
 
 import {
-  RankingTable,
   ReelLastPage,
   SafetyZoneOverlay,
   computePrefectureSilhouette,
@@ -38,7 +37,7 @@ export interface RankingShortProps {
   /** テーマ */
   theme?: ThemeName;
   /** プラットフォーム別のバリアント */
-  variant?: "youtube" | "youtube-short" | "youtube-short-full" | "instagram" | "tiktok";
+  variant?: "instagram";
   /** SNS セーフエリアを表示するか */
   showSafeAreas?: boolean;
   /** AI 生成フックテキスト（15文字以内）。冒頭シーンの赤帯テロップに反映 */
@@ -58,82 +57,24 @@ export interface RankingShortProps {
 /**
  * 構成と持続時間を動的に取得するヘルパー
  */
-export const getShortTimeline = (variant: "youtube" | "youtube-short" | "youtube-short-full" | "instagram" | "tiktok" = "youtube", entryCount = 47) => {
-  const isTikTok = variant === "tiktok";
-  const isInstagram = variant === "instagram";
-  const isYouTubeShort = variant === "youtube-short";
-  const isYouTubeShortFull = variant === "youtube-short-full";
-  // youtube-short: 上位5件 + テーブル（~32秒）
-  // youtube-short-full: 全47件を高速表示（~55秒）
-  const isFullRanking = !isInstagram && !isYouTubeShort; // youtube-short-full は全件
+export const getShortTimeline = (_variant: "instagram" = "instagram") => {
+  // 上位5件を 1 件 3 秒 (fps=30) で発表し、そのあと静的なタイルマップを出す
+  const count = 5;
+  const sceneDurations = Array.from({ length: count }, () => 90);
 
-  // 1. 表示するエントリ数（Instagram/YouTube Short: 上位5件、それ以外: 全件）
-  const count = (isFullRanking || isYouTubeShortFull) ? entryCount : 5;
-
-  // 2. 各エントリの持続時間 (fps=30)
-  const getDurationByIndex = (idx: number) => {
-    if (!isFullRanking && !isYouTubeShortFull) return 90; // 3.0s (Instagram / YouTube Short)
-    const posFromTop = (isYouTubeShortFull ? entryCount : count) - 1 - idx;
-    if (isYouTubeShortFull) {
-      // YouTube Short Full: 全47件を55秒以内に収める高速表示
-      if (posFromTop >= 10) return 24;   // 0.8s (11位以下)
-      if (posFromTop >= 3) return 36;    // 1.2s (10-4位)
-      return 48;                         // 1.6s (3-1位)
-    }
-    if (posFromTop >= 10) return 60;   // 2.0s (11位以下)
-    if (posFromTop >= 3) return 75;    // 2.5s (10-4位)
-    return 90;                         // 3.0s (3-1位)
-  };
-
-  // 3. カウントアップアニメーションを有効にするか
-  const shouldAnimateByIndex = (idx: number) => {
-    if (isYouTubeShortFull) return false; // Full: 全件モーション無効（即表示）
-    if (!isFullRanking) return true;
-    const posFromTop = count - 1 - idx;
-    return posFromTop <= 9;
-  };
-
-  const indices = Array.from({ length: count }, (_, i) => i);
-  const sceneDurations = indices.map(i => getDurationByIndex(i));
-
-  // 4. 各シーンの開始オフセット計算
   let currentOffset = SCENE_DURATION.intro;
-  const starts = indices.map((_, i) => {
+  const starts = sceneDurations.map((duration) => {
     const start = currentOffset;
-    currentOffset += sceneDurations[i];
+    currentOffset += duration;
     return start;
   });
 
-  // マップシーンの計算
-  // YouTube/Instagram: RankCards の後に静的マップを追加
-  // TikTok: RankCards をプログレッシブマップに置き換え（starts/sceneDurations はマップ内スケジュールとして流用）
-  const mapStart = isTikTok ? SCENE_DURATION.intro : currentOffset;
-  const mapDuration = isTikTok
-    ? sceneDurations.reduce((a, b) => a + b, 0)
-    : SCENE_DURATION.mapStatic;
-
-  // テーブルシーン: youtube-short のみ有効（上位5件 → 全47件テーブル）
-  const showTable = isYouTubeShort;
-  const tableStart = isTikTok
-    ? mapStart + mapDuration
-    : currentOffset + SCENE_DURATION.mapStatic;
-  const lastStart = showTable
-    ? tableStart + SCENE_DURATION.table
-    : tableStart;
+  const mapStart = currentOffset;
+  const mapDuration = SCENE_DURATION.mapStatic;
+  const lastStart = mapStart + mapDuration;
   const totalDuration = lastStart + SCENE_DURATION.last;
 
-  return {
-    count,
-    sceneDurations,
-    starts,
-    mapStart,
-    mapDuration,
-    showTable,
-    tableStart,
-    lastStart,
-    totalDuration,
-    shouldAnimateByIndex,
-  };
+  return { count, sceneDurations, starts, mapStart, mapDuration, lastStart, totalDuration };
 };
 
 /**
@@ -141,9 +82,9 @@ export const getShortTimeline = (variant: "youtube" | "youtube-short" | "youtube
  *
  * シーン構成:
  * 1. RankingTitle（イントロフック）
- * 2. RankCard 47位〜1位 または 5位〜1位 (バリアント別)
- * 3. RankingTable（全体テーブル）
- * 4. CTASlide（エンディング）
+ * 2. RankCard 5位〜1位
+ * 3. タイルマップ
+ * 4. ReelLastPage（エンディング）
  */
 export const RankingShort: React.FC<RankingShortProps> = ({
   meta: propsMeta,
@@ -151,7 +92,7 @@ export const RankingShort: React.FC<RankingShortProps> = ({
   allEntries: propsAllEntries,
   musicPath,
   theme = "dark",
-  variant = "youtube",
+  variant = "instagram",
   showSafeAreas = false,
   hookText,
   displayTitle,
@@ -166,56 +107,21 @@ export const RankingShort: React.FC<RankingShortProps> = ({
   const finalAllEntries = entries;
   const bgmPath = musicPath || staticFile("music/bgm.mp3");
 
-  const isTikTok = variant === "tiktok";
-  const isInstagram = variant === "instagram";
-
-  // rank 降順（47位→1位）に並べた全件
-  const sortedAllEntries = useMemo(
-    () => [...entries].sort((a, b) => b.rank - a.rank || b.value - a.value),
-    [entries],
-  );
-
-  // Instagram: 上位5件のみ（5位→1位の順）
-  const top5Entries = useMemo(
+  // 上位5件（5位→1位の順）
+  const rankCardEntries = useMemo(
     () => [...entries].sort((a, b) => a.rank - b.rank || b.value - a.value).slice(0, 5).reverse(),
     [entries],
   );
 
-  const isYouTubeShortVariant = variant === "youtube-short";
-
-  // RankCard で表示するエントリ一覧
-  // TikTok: マップ表示なので空
-  // Instagram / YouTube Short: 上位5件
-  // YouTube / その他: 全件
-  const rankCardEntries = useMemo(
-    () => (isTikTok ? [] : (isInstagram || isYouTubeShortVariant) ? top5Entries : sortedAllEntries),
-    [isTikTok, isInstagram, isYouTubeShortVariant, top5Entries, sortedAllEntries],
-  );
-
   // タイムライン計算
-  const usesTop5Only = isInstagram || isYouTubeShortVariant;
-  const {
-    count,
-    sceneDurations,
-    starts,
-    mapStart,
-    mapDuration,
-    showTable,
-    tableStart,
-    lastStart,
-    shouldAnimateByIndex,
-  } = getShortTimeline(variant, usesTop5Only ? 5 : sortedAllEntries.length);
+  const { sceneDurations, starts, mapStart, mapDuration, lastStart } = getShortTimeline(variant);
 
-  // 都道府県シルエット（YouTube/Instagram のみ — RankCard を使うバリアント）
-  const usesSilhouette = !isTikTok;
-  const [silhouetteHandle] = useState(() =>
-    usesSilhouette ? delayRender("Loading TopoJSON for silhouettes") : null
-  );
+  // 都道府県シルエット
+  const [silhouetteHandle] = useState(() => delayRender("Loading TopoJSON for silhouettes"));
   const [silhouetteMap, setSilhouetteMap] = useState<Map<string, PrefectureSilhouette>>(new Map());
 
   useEffect(() => {
-    if (!usesSilhouette || silhouetteHandle === null) return;
-    const handle = silhouetteHandle as number; // narrowed above
+    const handle = silhouetteHandle;
 
     let cancelled = false;
 
@@ -244,7 +150,7 @@ export const RankingShort: React.FC<RankingShortProps> = ({
 
     loadSilhouettes();
     return () => { cancelled = true; };
-  }, [usesSilhouette, silhouetteHandle, rankCardEntries]);
+  }, [silhouetteHandle, rankCardEntries]);
 
   return (
     <>
@@ -266,30 +172,7 @@ export const RankingShort: React.FC<RankingShortProps> = ({
         />
       </Sequence>
 
-      {/* ランク発表 + マップシーン */}
-      {isTikTok ? (
-        /* TikTok: プログレッシブタイルマップ（RankCard の代替） */
-        <Sequence from={mapStart} durationInFrames={mapDuration} name="TileGridMap">
-          <TileGridMapScene
-            entries={sortedAllEntries}
-            meta={meta}
-            theme={theme}
-            mode="progressive"
-            precision={precision}
-            colorScheme={colorScheme}
-            colorSchemeType={colorSchemeType}
-            divergingMidpointValue={divergingMidpointValue}
-            gesBackground={gesBackground}
-            displayTitle={displayTitle}
-            revealSchedule={starts.map((s, i) => ({
-              startFrame: s - mapStart,
-              duration: sceneDurations[i],
-            }))}
-          />
-        </Sequence>
-      ) : (
-        <>
-          {/* YouTube/Instagram: RankCard で順位発表 */}
+      {/* ランク発表 */}
           {rankCardEntries.map((entry, i) => (
             <Sequence
               key={entry.areaCode}
@@ -306,7 +189,7 @@ export const RankingShort: React.FC<RankingShortProps> = ({
                 precision={precision}
                 totalCount={entries.length}
                 theme={theme}
-                animated={shouldAnimateByIndex(i)}
+                animated
                 prefSilhouette={silhouetteMap.get(entry.areaCode)}
                 areaCode={entry.areaCode}
                 gesBackground={gesBackground}
@@ -314,7 +197,7 @@ export const RankingShort: React.FC<RankingShortProps> = ({
             </Sequence>
           ))}
 
-          {/* 静的タイルマップシーン */}
+      {/* 静的タイルマップシーン */}
           <Sequence from={mapStart} durationInFrames={mapDuration} name="TileGridMap">
             <TileGridMapScene
               entries={finalAllEntries}
@@ -328,25 +211,6 @@ export const RankingShort: React.FC<RankingShortProps> = ({
               divergingMidpointValue={divergingMidpointValue}
             />
           </Sequence>
-        </>
-      )}
-
-      {/* テーブル全体（Instagram では除外：サイト誘導を優先） */}
-      {showTable && (
-        <Sequence
-          from={tableStart}
-          durationInFrames={SCENE_DURATION.table}
-          name="Table"
-        >
-          <RankingTable
-            meta={meta}
-            entries={finalAllEntries}
-            tableStyle="neon"
-            theme={theme}
-            displayTitle={title}
-          />
-        </Sequence>
-      )}
 
       {/* エンディング */}
       <Sequence

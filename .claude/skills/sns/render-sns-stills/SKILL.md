@@ -1,6 +1,6 @@
 ---
 name: render-sns-stills
-domain: sns
+domain: channel
 description: Remotion で SNS 用静止画・動画をレンダリングしローカルに保存する。Use when user says "SNSレンダリング", "画像生成", "動画レンダリング". Chrome 必須. キャプション生成後に実行.
 disable-model-invocation: true
 primary_agent: instagram-strategist
@@ -31,7 +31,7 @@ Remotion で SNS 用静止画・動画を生成してローカルに保存する
 | パラメータ | 必須 | デフォルト | 説明 |
 |---|---|---|---|
 | **domain** | - | `ranking` | `ranking` / `compare` / `correlation` |
-| **sns** | 必須 | - | `x` / `youtube` / `youtube-short` / `youtube-short-full` / `youtube-normal` / `note` / `instagram` / `all` |
+| **sns** | 必須 | - | `x` / `note` / `instagram` / `all` |
 
 ### ranking ドメイン
 - **rankingKey**: ランキングキー（必須）
@@ -90,8 +90,6 @@ npx tsx .claude/scripts/sns/render-note-household.ts --input <固定snapshot.jso
 |---|---|---|
 | X | `RankingX-Chart` | `x/stills/chart-x-1200x630.png` |
 | X | `RankingX-ChoroplethMap` | `x/stills/choropleth-map-1200x630.png` |
-| YouTube Short A | `RankingYouTube-Short` | `youtube-short/shorts-a.mp4` |
-| YouTube Normal Thumb | `RankingYouTube-Thumb-Hero` | `youtube/stills/thumbnail-1280x720.png` |
 | note | `RankingNote-Cover` | `note/images/cover-1280x670.png` |
 | Instagram（カルーセル表紙） | `RankingInstagram-Cover` | `instagram/stills/slide-1-cover-1080x1350.png` |
 | Instagram（全47位テーブル） | `RankingInstagram-Table` | `instagram/stills/slide-2-table-1080x1350.png` |
@@ -137,7 +135,7 @@ npx tsx .claude/scripts/sns/render-ig-carousel.ts --domain correlation --props <
 1. data.json と caption.json を読み込む
 2. stills ディレクトリを作成:
 ```bash
-mkdir -p <baseDir>/{x,youtube,youtube-short}/stills <baseDir>/note/images
+mkdir -p <baseDir>/x/stills <baseDir>/note/images
 ```
 
 3. **props JSON ファイルを生成する**
@@ -160,8 +158,6 @@ const meta = {
 };
 const allEntries = data.data.map(d => ({ rank: d.rank, areaCode: d.areaCode, areaName: d.areaName, value: d.value }));
 fs.writeFileSync('/tmp/sns-props.json', JSON.stringify({ theme:'light', hookText, displayTitle, meta, allEntries }));
-fs.writeFileSync('/tmp/sns-props-yt.json', JSON.stringify({ theme:'dark', hookText, displayTitle, meta, allEntries, variant:'youtube' }));
-fs.writeFileSync('/tmp/sns-props-thumb.json', JSON.stringify({ theme:'dark', variant:'hero', hookText, displayTitle, meta, allEntries }));
 console.log('Props generated for:', meta.title);
 "
 ```
@@ -185,21 +181,6 @@ data.json の scatterData から CorrelationScatterOgp の props を構築。
 cd apps/remotion && npx remotion still src/index.ts RankingX-Chart \
   "../../<baseDir>/x/stills/chart-x-1200x630.png" \
   --props /tmp/sns-props.json
-```
-
-**`youtube` 指定時の挙動**:
-- `sns=youtube` → YouTube Short (`youtube-short/shorts-a.mp4`) + サムネイル
-- `sns=youtube-short` → YouTube Short のみ
-
-**YouTube Short**: `RankingYouTube-Short` (上位 5 件と全 47 件の表)。props の `variant` は `youtube-short`、出力は `youtube-short/shorts-a.mp4`。
-
-**注意**: YouTube Normal は `remotion render`（動画）を使用する。`remotion still`（静止画）ではない。ScrollGes はGES背景動画付きのためレンダリング時間が長い（約30分）。他のレンダリングと並列実行を推奨。レンダリング後のmp4は投稿完了後に削除してディスクを回収すること（~700MB）。
-
-コマンド例（YouTube Normal サムネイル — 静止画、動画レンダリングと並列実行可）:
-```bash
-cd apps/remotion && npx remotion still src/index.ts RankingYouTube-Thumb-Hero \
-  "../../<baseDir>/youtube/stills/thumbnail-1280x720.png" \
-  --props /tmp/sns-props-thumb.json
 ```
 
 **Instagram の命名規約**:

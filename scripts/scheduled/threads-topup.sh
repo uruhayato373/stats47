@@ -1,6 +1,6 @@
 #!/bin/bash
 # Threads 予約の補充 (ローカル Mac 限定 — Threads にログインした Playwright プロファイルが .local にあるため)。
-# 日次タスク (daily-task.sh・launchd com.stats47.daily-task) が 9:30 / 21:30 の枠で呼ぶ。詳細: .claude/skills/sns/publish-threads/SKILL.md
+# 2026-12-03 に SNS の保留で日次タスクの配線から外した (再開するときは packages/ops/src/daily-task/daily-task.mjs の朝の枠へ戻す)。詳細: .claude/skills/sns/publish-threads/SKILL.md
 #
 # Threads の予約は同時 25 件まで (約 12 日分)。空いた枠だけを台帳 posts.json の Threads 下書きから入れる。
 # 時刻を過ぎて回していない枠は、次に日次タスクが起動したとき (起床時・ログイン時) に 1 回だけ回る。

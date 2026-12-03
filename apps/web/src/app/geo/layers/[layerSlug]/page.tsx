@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 
 import { PREFECTURE_CODE_2DIGIT_RE } from '@stats47/area';
-import { findGeoLayer } from '@stats47/data-configs/business-plan';
+import { findGeoLayer } from '@stats47/data-configs/geo';
 
 import Link from '@/components/atoms/SiteLink';
 import { Breadcrumbs, PageHeader, PageShell } from '@/components/layout';
