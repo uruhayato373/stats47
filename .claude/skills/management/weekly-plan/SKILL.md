@@ -134,15 +134,7 @@ primary_agent: strategy-advisor
     前週から残った Must は同じ形で再掲しない。完了条件を 1 週で届く大きさに分割して見出しに `[分割]` を付けるか、Should へ降格する。
     前週レビューの結果表で未達だった Must の主 ID (項目で最初に書く ID) を `[分割]` なしで Must に置くと、`npm run docs:check` の DG082 が error にする。
     同じ表の「完了済みなのに週次計画が参照する ID」に出た ID は計画に残さない。
-- **KDP週次公開ゲート**: APIやブラウザは呼ばず、weekly-reviewが同期した状態から決定的stateを再生成して読む。
-  ```bash
-  npm run kdp:weekly -- --week [YYYY-Www] --write
-  jq '{status,portfolio,formats,eligibleCandidateIds,cohortMeasurement,blockers,nextAction}' data/products/kdp-weekly-publication.json
-  ```
-  → `hold`は出版タスクを作らず、S1の審査状態の同期だけを計画へ反映する。
-  → `prepare`は`KDP-EXPANSION-01`の順で、まだ出ていない型から次の本の設計・生成・全章review・Previewer確認を計画する (型ごとに複数冊を並行してよい。2026-11-14 オーナー決定)。
-  → `ready-for-owner-approval`は`eligibleCandidateIds`の本を当週の出版候補にできる。候補はstateのIDと完全一致させる。
-  → `formats[].readyForJudgement`がtrueの型は、8週の実測で続ける・増やす・止めるをオーナーに判断してもらう項目として計画に入れる。
+- **KDP は 2026-12-03 のオーナー決定で外した** (収益化戦略 §3.4)。新しい本・改訂の設計・生成・公開を計画に入れず、KDP の公開ゲートの節も書かない。既刊の売上は収益の記録として読むだけにする。
 - docs/02_実装計画/00_INDEX.md の現在地と、`.claude/todo/04`〜`06` の未完了タスク
 - 未着手の Issue 一覧（`gh issue list --state open --label enhancement`、PR で close される機能改修）+ .claude/todo/backlog.md の tier 見出し (🔴🟡🟢🟣) で優先度判定
 
@@ -312,9 +304,6 @@ continue 中の実験の measure 実行予定は Must 候補に加える。
 - 改善・実験・新規探索
 - 各タスクに同上
 
-KDPタスクを採用する場合は、読者の課題 / HARMと理由 / 提供価値・支払う理由 / 需要の実測または未検証 / 次の検証を
-`KindleBook.design`と週次ゲートから短く記載する。売上・KENPが未計測なら公開タスクへ昇格させない。
-
 ### Phase 4: 批判的レビュー（セルフレビュー）
 
 Phase 3 の提案を以下の3つの視点で攻撃する:
@@ -401,7 +390,6 @@ tags: []
 | SNS 投稿済み | N 件 | — |
 | 直近14日 imp (X) | N | — |
 | GSC運用サイクル | PASS/WARN/FAIL | FAIL 0 |
-| KDP公開ゲート | hold/prepare/ready-for-owner-approval | 型ごとに複数冊・各冊の公開日から8週実測・1冊ずつ承認 |
 
 ## トレンド機会
 
@@ -434,14 +422,6 @@ tags: []
 ### Could（余力あれば、1-3 件）
 - [ ] **タスク名** [S/M/L] — 理由 / 成功基準 / 使用スキル
 
-## KDP公開ゲート
-
-- **判定**: `<status>`（`data/products/kdp-weekly-publication.json`）
-- **候補**: `<eligibleCandidateIds またはなし>`（承認は1冊ずつ）
-- **需要証拠**: `<型ごとの8週の販売数/KENP、未計測、または計測済み0>`
-- **停止条件**: `<blockers>`
-- **承認境界**: この計画への記載は公開承認ではない。対象IDの明示承認 + `--commit` が別途必要。
-
 ## 批判的レビュー
 
 <!-- Phase 4 の結果を引用形式で記載 -->
@@ -466,19 +446,6 @@ tags: []
 - 前週の計画で未達のタスクは、自動的に今週の Must 候補に昇格させて検討する
 - 計画ドキュメントのタスク状態（完了/未達）は、**週中にユーザーが checkbox を docs ファイルで編集**して更新する（Edit tool or エディタ）
 - 計画ドキュメントは蓄積せず毎週上書きする。過去の結果は週次レビューと git 履歴に残す
-- KDPは週次ゲートの候補を最大1冊だけ扱う。週次計画の生成・checkbox・過去の包括承認を公開承認に読み替えない
-
-### 対象IDがその場で明示承認された場合だけ公開
-
-`ready-for-owner-approval`の候補について、ユーザーが同じturnで対象IDを指定して公開を明示承認した場合だけ実行する。
-承認が無い場合はコマンドを計画へ記すだけで止める。
-
-```bash
-npm run kdp:weekly-publish -- --week [YYYY-Www] --id <KINDLE_ID> --owner-approved <KINDLE_ID> --commit
-```
-
-専用入口は実行直前に週次ゲートを再生成し、対象IDが検証済みの候補にあることと対象IDの承認を再照合してから、
-既存のKDP preflight / release archive / verify / 本棚read-backへ渡す。`submitted`は販売開始と報告せず、`live`確認を待つ。
 
 ## 保存先
 

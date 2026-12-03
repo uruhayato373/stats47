@@ -22,7 +22,7 @@ primary_agent: strategy-advisor
 が、取得 → このレビュー → `/weekly-plan` までを人の確認を待たずに進める (2026-11-14 オーナー決定)。無人のときは次のように読み替える。
 
 - オーナーに入り直してもらう箇所は行わない。2 段階認証・CAPTCHA で止まった取得元は「判定不能」と理由を書き、報告の「オーナーの入力が要るもの」に載せる。
-- 人の承認が要る選択 (KDP の公開・search-growth 候補の承認・構えの変更・実測が足りないマスの評価) は「見送り・承認待ち」を既定にし、選んだ理由を本文に残す。
+- 人の承認が要る選択 (search-growth 候補の承認・構えの変更・実測が足りないマスの評価) は「見送り・承認待ち」を既定にし、選んだ理由を本文に残す。
 - Phase 4 の次週計画まで実行する (タスクの依頼範囲に含まれる)。
 - 分業は、決定的な収集 = sonnet の agent 1 回、施策の記録 = `improvement-triage`、本文と計画 = `strategy-advisor` 1 回。収集・再確認のための agent を足さない (`.claude/rules/model-prompting.md`)。
 - **CI の週次計測を待ってから集める。** 02:00 の `fetch-metrics-weekly` は遅れて 07 時台に走ることがある (2026-11-21 は 07:35〜08:42)。
@@ -174,23 +174,7 @@ GSC/GA4は次の用途を混在させない。
 
 詳細なcommand、field、backlog/alert対応は`reference/runbook.md`のPhase 0〜2だけを参照する。
 
-Kindleは、販売中のS1と、型ごとに作り直して出す本（2026-11-14〜。各冊の公開日から8週で計測）を、週次レビューで次の順に判定する。
-
-```bash
-# draft / in_review がある週はKDP本棚をread-backしてから判定する（書き込みは状態同期だけ、公開しない）
-node .claude/scripts/kdp/kdp-batch.mjs --phase status --ids K-S1-01,K-S1-02,K-S1-03,K-S1-04,K-S1-05,K-S1-06,K-S1-07,K-S1-08,K-S1-09,K-S1-10,K-S1-11,K-S1-12
-
-# listings + sales-ledger から週次ゲートを決定的に再生成
-npm run kdp:weekly -- --week [YYYY-Www] --write
-
-# 既刊の中身の機械の検査 (Mac だけ。EPUB は .local にしか無い。KINDLE-QUALITY-LOOP-01)
-npm run kindle:quality -- --write
-```
-
-本棚同期がログイン・2FA・UI変更で失敗した場合は、古い状態をfreshとみなさず`Blockers`へ記録する。
-`data/products/kdp-weekly-publication.json`の`status`をレビューに転載し、未計測を0需要へ変換しない。
-`ready-for-owner-approval`でもレビュー単独では公開しない。公開はPhase 4で週次計画まで依頼され、かつ対象IDを
-オーナーがその場で明示承認した場合だけ`/weekly-plan`の公開工程へ渡す。
+Kindle は既刊の売上 (`data/products/sales-ledger.json`) を収益として読むだけにする。**KDP は 2026-12-03 のオーナー決定で外した** (収益化戦略 §3.4)。本棚の同期・週次ゲートの再生成・既刊の品質の検査はしない。
 
 ## Phase 2: 差分分析
 
@@ -226,7 +210,7 @@ npm run kindle:quality -- --write
 - 来週への申し送り
 - 参照したsnapshot / backlog ID / file
 - 事業計画のready/in-progress、開始ゲート、計測欠損、Go/Pivot/Stop判断
-- KDP公開ゲート（S1 live数、型ごとの公開・審査中・検証済みの冊数、8週販売/KENP計測、判定に進める型、承認候補、停止理由）
+- Kindle 既刊の売上 (販売台帳。未計測を 0 にしない)
 - note画像資産 (docs/31 の追跡ファイル数・公開 R2 の欠落。違反があれば契約番号と該当記事を示す。正典 `.claude/rules/note-image-assets.md`)
 - 教材の展開 (展開先ごとの未着手数と前週差。増えた展開先の担当)
 - noteカード表示（検査記事数・ブラウザで確定した空白カード数・余分な空段落数・未確認カード数・影響記事数・取得/ブラウザ検証失敗数・新規/継続/解消。検証失敗があれば解消数は判定不能として扱う。詳細は `data/note/card-visibility-latest.json`）
@@ -277,8 +261,6 @@ node .claude/scripts/management/check-alert-triage.mjs
 - current-weekの未完了項目を申し送りへ反映している。
 - 判定日を過ぎたマスが、実測で更新されているか、判定不能の理由つきで残っている。
 - 事業計画stateが当週に生成され、未計測・手動・部分計測を区別している。
-- KDP週次stateが当週に生成され、未計測と計測済み0を区別し、候補が最大1冊である。
-- KDPの実公開を週次レビュー単独の副作用として実行していない。
 - GSC証拠がfreshで候補がある場合、approve/dismissが最低1件記録されている。
 - 保存先が`data/reviews/weekly/YYYY-Www.md`である。
 - `check-review-cadence.mjs` が error 0 (必須見出し・申し送りの振り分けを含む)。

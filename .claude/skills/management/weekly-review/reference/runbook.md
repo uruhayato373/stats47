@@ -568,23 +568,6 @@ snapshot の `manifest.json` が `status: error` の週は本節の数値を書�
 
 最終取得日: YYYY-MM-DD（未取得の場合は「`/update-sns-metrics` 未実行」と記載）
 
-### KDP公開ゲート
-
-`data/products/kdp-weekly-publication.json`を参照し、推測で補完しない。
-
-| 項目 | 実測 |
-|---|---|
-| S1 | live N/12・in_review N |
-| 作り直しの本 | 型ごとに live N・in_review N・verified N |
-| 8週計測 | complete / window-open / not-measured（対象IDも記載）。判定に進める型 |
-| 需要シグナル | measured-positive / measured-zero / not-measured |
-| 当週ゲート | hold / prepare / ready-for-owner-approval |
-| 候補 | eligibleCandidateIds またはなし（承認は1冊ずつ） |
-
-`ready-for-owner-approval`でもレビューは公開しない。来週への申し送りには候補ID、停止条件、
-`KDP-EXPANSION-01`、対象書籍の読者課題 / HARMと理由 / 支払う理由 / 需要証拠 / 次の検証を短く記す。
-販売数/KENPが未計測なら0件とは書かず`not-measured`とする。
-
 ## KPI ツリー
 
 | KPI (重点レーン ★) | 今週 | 4 週前 (窓が重ならない週) | 判定 | ぶら下がる施策 |
