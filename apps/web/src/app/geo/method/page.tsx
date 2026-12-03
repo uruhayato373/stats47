@@ -1,4 +1,4 @@
-import { GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/business-plan';
+import { GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/geo';
 import { hrefFor } from '@stats47/data-configs/content/href';
 
 import Link from '@/components/atoms/SiteLink';

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { listAllMetrics } from '../../registry';
-import { findGeoAnalysisByRankingKey, GEO_ANALYSES } from '../geo-analyses';
+import { findGeoAnalysisByRankingKey, GEO_ANALYSES } from '../analyses';
 
 describe('Geo分析と単独ランキングの接続', () => {
   const linked = GEO_ANALYSES.flatMap((analysis) =>

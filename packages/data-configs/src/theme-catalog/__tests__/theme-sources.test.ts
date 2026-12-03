@@ -4,7 +4,7 @@ import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 
 import geoAnalyses from "../../../../../data/geo/analyses/analyses.json";
-import { GEO_ANALYSIS_THEME_SOURCES } from "../../business-plan/geo-analysis-theme-sources";
+import { GEO_ANALYSIS_THEME_SOURCES } from "../../geo/analysis-theme-sources";
 import { pinLiterals } from "../source-literals";
 
 /**

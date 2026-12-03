@@ -5,7 +5,7 @@ import { pathToFileURL } from 'node:url';
 import { datasetPath } from '../../../config/datasets.mjs';
 
 import { PREFECTURE_LIST_2DIGIT } from '@stats47/area';
-import { GEO_SOURCE_PAGES } from '../../../packages/data-configs/src/business-plan/geo-source-pages';
+import { GEO_SOURCE_PAGES } from '../../../packages/data-configs/src/geo/source-pages';
 import {
   GEO_SOURCE_CATALOG_KEY,
   parseGeoSourceCatalog,

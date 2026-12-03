@@ -11,6 +11,7 @@ import {
   BUSINESS_PLAN_WORK_STATUSES,
   buildM1XCanonicalUrl,
 } from '../src/business-plan';
+import { GEO_LIFECYCLE_ALL_ANALYSES, validateGeoAnalyses } from '../src/geo';
 import { datasetDir } from "../../../config/datasets.mjs";
 
 const repoRoot = path.resolve(
@@ -306,59 +307,7 @@ for (const route of BUSINESS_PLAN_2026.m1.routes) {
 const m1Analyses = new Map(
   BUSINESS_PLAN_2026.m1.analyses.map((analysis) => [analysis.id, analysis])
 );
-for (const analysis of BUSINESS_PLAN_2026.m1.analyses) {
-  if (analysis.sourceLayers.length === 0) {
-    errors.push(`m1.analysis:${analysis.id}: sourceLayers が空です`);
-  }
-  if (analysis.spatialOperations.length === 0) {
-    errors.push(`m1.analysis:${analysis.id}: spatialOperations が空です`);
-  }
-  if (!analysis.metricKeys.includes(analysis.primaryMetricKey)) {
-    errors.push(
-      `m1.analysis:${analysis.id}: primaryMetricKey がmetricKeys外です`
-    );
-  }
-  for (const layer of analysis.sourceLayers) {
-    if (
-      (layer.role === 'calculation-input' && !layer.usedInCalculation) ||
-      (layer.role === 'context-only' && layer.usedInCalculation)
-    ) {
-      errors.push(
-        `m1.analysis:${analysis.id}: layer ${layer.id} のroleとusedInCalculationが矛盾しています`
-      );
-    }
-  }
-  const calculationInputs = analysis.sourceLayers.filter(
-    (layer) => layer.role === 'calculation-input'
-  );
-  if (
-    analysis.analysisKind === 'spatial-cross' &&
-    (calculationInputs.length < 2 ||
-      calculationInputs.every((layer) => layer.geometry === 'prefecture'))
-  ) {
-    errors.push(
-      `m1.analysis:${analysis.id}: spatial-cross は複数レイヤーと空間geometryが必要です`
-    );
-  }
-  if (
-    analysis.analysisKind === 'spatial-cross' &&
-    (!analysis.r2Key ||
-      !analysis.evidenceManifestKey ||
-      !analysis.detailR2KeyPattern)
-  ) {
-    errors.push(
-      `m1.analysis:${analysis.id}: Geo公開にはsnapshot・manifest・県別artifact契約が必要です`
-    );
-  }
-  if (
-    Boolean(analysis.evidenceManifestKey) !==
-    Boolean(analysis.detailR2KeyPattern)
-  ) {
-    errors.push(
-      `m1.analysis:${analysis.id}: evidenceManifestKeyとdetailR2KeyPatternは同時に定義してください`
-    );
-  }
-}
+errors.push(...validateGeoAnalyses(GEO_LIFECYCLE_ALL_ANALYSES));
 const geoRoleCounts = new Map<string, number>();
 const crossAnalysisCounts = new Map<string, number>();
 for (const post of BUSINESS_PLAN_2026.m1.xPosts) {

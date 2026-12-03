@@ -16,7 +16,7 @@ Cell content: ≤ 16 words each. No prose before/after.
 
 ## 担当範囲
 
-- `packages/data-configs/src/business-plan/`のGeo分析定義、layer role、operation、R2 key
+- `packages/data-configs/src/geo/`のGeo分析定義、layer role、operation、R2 key
 - `packages/gis/src/geo-analysis/`のstage型、純関数、保存則、artifact監査
 - `app/geo/<slug>/{item,manifest,pref/<NN>}.json`のlineage契約
 - `/geo/<slug>`の「入力→重ね合わせ→検算→集計」接続とcanonical landingの整合

@@ -6,7 +6,7 @@ import path from 'node:path';
 import { setTimeout } from 'node:timers/promises';
 import { gunzipSync } from 'node:zlib';
 
-import { findGeoSourcePage } from '@stats47/data-configs/business-plan';
+import { findGeoSourcePage } from '@stats47/data-configs/geo';
 import { GIS_DATASETS_BY_ID } from '@stats47/gis/mlit-ksj';
 import { chromium } from 'playwright';
 

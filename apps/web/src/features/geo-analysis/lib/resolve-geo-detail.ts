@@ -1,5 +1,5 @@
 import { to5DigitPrefCode } from '@stats47/area';
-import { GEO_PREF_CODES } from '@stats47/data-configs/business-plan';
+import { GEO_PREF_CODES } from '@stats47/data-configs/geo';
 
 import { GEO_CROSS_ANALYSIS_SLUGS } from './geo-cross-analysis';
 import { isTimestamp } from './geo-runtime-contract';

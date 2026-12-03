@@ -12,7 +12,7 @@
 import { PREFECTURE_AREA_CODES } from '@stats47/area';
 import { readCategoriesFromR2 } from '@stats47/category/server';
 import { CATEGORY_KEYS } from '@stats47/data-configs';
-import { GEO_INDEXABLE_ROUTES } from '@stats47/data-configs/business-plan';
+import { GEO_INDEXABLE_ROUTES } from '@stats47/data-configs/geo';
 import { hrefFor, SURVEY_HUB_ALIASES } from "@stats47/data-configs/content/href";
 import {
   KNOWN_MUNICIPALITY_RANKING_KEYS,

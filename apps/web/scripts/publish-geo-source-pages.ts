@@ -15,7 +15,7 @@ import {
   createS3ImageObjectStoreFromEnv,
   listFromR2WithSize,
 } from '@stats47/r2-storage/tooling';
-import { GEO_SOURCE_PAGES } from '../../../packages/data-configs/src/business-plan/geo-source-pages';
+import { GEO_SOURCE_PAGES } from '../../../packages/data-configs/src/geo/source-pages';
 import { downloadSourceArchive } from '../../../packages/gis/src/mlit-ksj/scripts/rebuild-source-page-data';
 import {
   REPAIR_VERSIONS,

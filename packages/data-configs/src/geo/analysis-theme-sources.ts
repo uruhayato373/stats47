@@ -3,7 +3,7 @@ import { SNOW_DESIGNATION_SOURCE as SNOW } from '../theme-catalog/snow-designati
 
 /**
  * 出典をテーマの出典の台帳 `themes.sources` (読み込み口 theme-catalog/*-source.ts) に持つ Geo 分析の、出典に由来する 7 項目 (台帳 `geo.analyses` の themeSource)。
- * 台帳には書かず、読み込み口 (geo-analyses.ts) がここで埋める。slug は台帳のキーと一致しなければ throw する。
+ * 台帳には書かず、読み込み口 (analyses.ts) がここで埋める。slug は台帳のキーと一致しなければ throw する。
  */
 export const GEO_ANALYSIS_THEME_SOURCES = {
   'snow-designation': () => ({

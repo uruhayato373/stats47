@@ -1,4 +1,4 @@
-import { GEO_ANALYSES, GEO_LAYERS } from '@stats47/data-configs/business-plan';
+import { GEO_ANALYSES, GEO_LAYERS } from '@stats47/data-configs/geo';
 
 type GeoAnalysisSlug = (typeof GEO_ANALYSES)[number]['slug'];
 type GeoLayerSlug = (typeof GEO_LAYERS)[number]['slug'];

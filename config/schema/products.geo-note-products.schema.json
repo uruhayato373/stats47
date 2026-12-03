@@ -1,0 +1,86 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Geo の note 商品",
+  "description": "data/products/geo-note-products.json の形状契約。Geo 分析の再現手順を売る note の有料記事の正本 (題・価格・読者が得るもの・納品物・状態)。",
+  "type": "object",
+  "required": [
+    "products"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "description": {
+      "type": "string"
+    },
+    "products": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "articleKey",
+          "title",
+          "priceYen",
+          "sourceContentIds",
+          "readerOutcome",
+          "deliverables",
+          "status",
+          "readinessGate"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "description": "商品の id",
+            "type": "string",
+            "pattern": "^note-product-\\d{2}$"
+          },
+          "articleKey": {
+            "description": "note の記事 (note.articles の key)",
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "priceYen": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "sourceContentIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^geo-\\d{3}$"
+            }
+          },
+          "readerOutcome": {
+            "type": "string",
+            "minLength": 1
+          },
+          "deliverables": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "status": {
+            "enum": [
+              "ready",
+              "in-progress",
+              "blocked",
+              "gated",
+              "candidate"
+            ]
+          },
+          "readinessGate": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

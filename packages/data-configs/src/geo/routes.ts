@@ -1,19 +1,14 @@
-import { BUSINESS_PLAN_M1_X_POSTS } from './m1';
-import { GEO_ANALYSES, GEO_PUBLISHED_ANALYSES } from './geo-analyses';
-import { GEO_LAYERS } from './geo-layers';
+import data from '../../../../data/geo/analyses/content-lifecycle.json';
+import { GEO_ANALYSES, GEO_PUBLISHED_ANALYSES } from './analyses';
+import { GEO_LAYERS } from './layers';
 import { PREFECTURE_AREA_CODES, to2DigitPrefCode } from '@stats47/area';
 
 /** Geoの公開・索引・リダイレクトを同じ集合から決定する。 */
 export const GEO_STAGES = ['population', 'overlap', 'audit'] as const;
 export const GEO_PREF_CODES = PREFECTURE_AREA_CODES.map(to2DigitPrefCode);
 export const GEO_ANALYSIS_SLUGS = GEO_ANALYSES.map((a) => a.slug);
-export const GEO_STAGE_LANDINGS = [
-  ...new Set(
-    BUSINESS_PLAN_M1_X_POSTS.map((p) => p.canonicalUrl).filter((path) =>
-      /^\/geo\/[^/]+\/\d{2}\/(population|overlap|audit)$/.test(path)
-    )
-  ),
-];
+/** 索引に載せる途中段階の着地 (県×段階)。記録の正本は台帳 `geo.content-lifecycle` の stageLandings。 */
+export const GEO_STAGE_LANDINGS: readonly string[] = [...new Set(data.stageLandings)];
 export const GEO_INDEXABLE_ROUTES = [
   '/geo',
   '/geo/compare',

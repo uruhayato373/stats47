@@ -3,7 +3,7 @@ import { resolve, dirname } from 'node:path';
 import { createHash } from 'node:crypto';
 import { parseArgs } from 'node:util';
 import { PREFECTURE_COUNT, fetchPrefectures, to5DigitPrefCode } from '@stats47/area';
-import { GEO_ANALYSES } from '@stats47/data-configs/business-plan';
+import { GEO_ANALYSES } from '@stats47/data-configs/geo';
 import { feature } from 'topojson-client';
 import type { Topology, GeometryObject } from 'topojson-specification';
 import unzipper from 'unzipper';

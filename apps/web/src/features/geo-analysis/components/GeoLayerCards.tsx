@@ -1,4 +1,4 @@
-import { GEO_LAYERS } from '@stats47/data-configs/business-plan';
+import { GEO_LAYERS } from '@stats47/data-configs/geo';
 
 import { ArticleTeaserCard, CardGrid } from '@/components/surface';
 

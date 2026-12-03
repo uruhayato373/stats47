@@ -4,11 +4,11 @@ import { describe, expect, it } from 'vitest';
 
 import ksj from '../../../../../data/geo/ksj/datasets.json';
 import analysesLedger from '../../../../../data/geo/analyses/analyses.json';
-import { GEO_ANALYSIS_THEME_SOURCES } from '../geo-analysis-theme-sources';
-import { GEO_ANALYSES } from '../geo-analyses';
-import { BUSINESS_PLAN_GEO_CONTENT_LIFECYCLE } from '../geo-content-lifecycle';
-import { findGeoLayer, GEO_LAYERS } from '../geo-layers';
-import { BUSINESS_PLAN_M1_ANALYSES, BUSINESS_PLAN_M1_GEO_ANALYSES } from '../m1';
+import { GEO_ANALYSIS_THEME_SOURCES } from '../analysis-theme-sources';
+import { GEO_ANALYSES } from '../analyses';
+import { GEO_CONTENT_LIFECYCLE } from '../content-lifecycle';
+import { findGeoLayer, GEO_LAYERS } from '../layers';
+import { GEO_LIFECYCLE_ALL_ANALYSES, GEO_LIFECYCLE_ANALYSES } from '../lifecycle-analyses';
 
 const SLUGS = [
   'population-land-price',
@@ -22,10 +22,10 @@ const SLUGS = [
 ];
 
 describe('Geo分析の台帳 (geo.analyses) と読み込み口', () => {
-  it('8件を台帳の並びのまま出し、M1の3分析は同じ分析を先頭から引く', () => {
+  it('8件を台帳の並びのまま出し、ライフサイクルの3分析は同じ分析を先頭から引く', () => {
     expect(GEO_ANALYSES.map((analysis) => analysis.slug)).toEqual(SLUGS);
-    expect(BUSINESS_PLAN_M1_GEO_ANALYSES.map((analysis) => analysis.slug)).toEqual(SLUGS.slice(0, 3));
-    BUSINESS_PLAN_M1_GEO_ANALYSES.forEach((analysis, index) => {
+    expect(GEO_LIFECYCLE_ANALYSES.map((analysis) => analysis.slug)).toEqual(SLUGS.slice(0, 3));
+    GEO_LIFECYCLE_ANALYSES.forEach((analysis, index) => {
       expect(analysis).toBe(GEO_ANALYSES[index]);
     });
   });
@@ -75,8 +75,8 @@ describe('Geo層の台帳 (geo.layers)', () => {
 });
 
 describe('Geoコンテンツ公開ライフサイクルの台帳 (geo.content-lifecycle)', () => {
-  it('手書きの4件をM1の分析と結合し、contentIdの並びが分析と一致する', () => {
-    expect(BUSINESS_PLAN_GEO_CONTENT_LIFECYCLE.map((content) => content.contentId)).toEqual([
+  it('手書きの4件をライフサイクルの分析と結合し、contentIdの並びが分析と一致する', () => {
+    expect(GEO_CONTENT_LIFECYCLE.map((content) => content.contentId)).toEqual([
       'geo-001',
       'geo-016',
       'geo-031',
@@ -90,12 +90,12 @@ describe('Geoコンテンツ公開ライフサイクルの台帳 (geo.content-li
     );
     const gates = ledger.publicationGates;
     expect(gates?.common?.length).toBe(3);
-    for (const content of BUSINESS_PLAN_GEO_CONTENT_LIFECYCLE) {
-      const analysis = BUSINESS_PLAN_M1_ANALYSES.find((item) => item.id === content.analysisId);
+    for (const content of GEO_CONTENT_LIFECYCLE) {
+      const analysis = GEO_LIFECYCLE_ALL_ANALYSES.find((item) => item.id === content.analysisId);
       const middle = analysis?.analysisKind === 'spatial-cross' ? gates.spatialCross : gates.baseline;
       expect(content.publicationGates).toEqual([...gates.common, ...middle, ...gates.closing]);
     }
-    const loader = readFileSync(new URL('../geo-content-lifecycle.ts', import.meta.url), 'utf8');
+    const loader = readFileSync(new URL('../content-lifecycle.ts', import.meta.url), 'utf8');
     for (const text of [...gates.common, ...gates.spatialCross, ...gates.baseline, ...gates.closing]) {
       expect(loader).not.toContain(text);
     }

@@ -2,11 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import {
-  BUSINESS_PLAN_M1_ANALYSES,
-  BUSINESS_PLAN_M1_X_POSTS,
-} from '../src/business-plan';
-import type { BusinessPlanM1Analysis } from '../src/business-plan/types';
+import { BUSINESS_PLAN_M1_X_POSTS } from '../src/business-plan';
+import { GEO_LIFECYCLE_ALL_ANALYSES, type GeoAnalysis } from '../src/geo';
 
 const repoRoot = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
@@ -17,8 +14,8 @@ const outputPath = path.join(
   '.local/r2/sns/_queue/business-plan-m1-x.json'
 );
 
-const analysesById = new Map<string, BusinessPlanM1Analysis>(
-  BUSINESS_PLAN_M1_ANALYSES.map((analysis) => [analysis.id, analysis])
+const analysesById = new Map<string, GeoAnalysis>(
+  GEO_LIFECYCLE_ALL_ANALYSES.map((analysis) => [analysis.id, analysis])
 );
 
 const queue = BUSINESS_PLAN_M1_X_POSTS.map((post) => ({

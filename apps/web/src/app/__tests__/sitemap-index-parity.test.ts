@@ -1,5 +1,5 @@
 // @vitest-environment node
-import { GEO_INDEXABLE_ROUTES } from '@stats47/data-configs/business-plan';
+import { GEO_INDEXABLE_ROUTES } from '@stats47/data-configs/geo';
 import { GIS_DATASETS, getKsjLicensePolicy } from '@stats47/gis/mlit-ksj';
 import { describe, expect, it, vi } from "vitest";
 

@@ -18,7 +18,7 @@ import type {
   ImageObjectStore,
   StoredImageObject,
 } from '../../../packages/r2-storage/src/image-pipeline';
-import { GEO_SOURCE_PAGES } from '../../../packages/data-configs/src/business-plan/geo-source-pages';
+import { GEO_SOURCE_PAGES } from '../../../packages/data-configs/src/geo/source-pages';
 import {
   CATALOG_KEY,
   GEO_SOURCE_MAX_IN_FLIGHT,

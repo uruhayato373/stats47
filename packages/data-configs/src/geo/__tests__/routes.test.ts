@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { BUSINESS_PLAN_M1_X_POSTS } from '../m1';
-import { GEO_ANALYSES, GEO_PUBLISHED_ANALYSES } from '../geo-analyses';
+import { BUSINESS_PLAN_M1_X_POSTS } from '../../business-plan/m1';
+import { GEO_ANALYSES, GEO_PUBLISHED_ANALYSES } from '../analyses';
 import {
   GEO_ANALYSIS_SLUGS,
   GEO_PREF_CODES,
@@ -8,7 +8,7 @@ import {
   GEO_STAGE_LANDINGS,
   GEO_INDEXABLE_ROUTES,
   resolveGeoStageRoute,
-} from '../geo-routes';
+} from '../routes';
 
 describe('Geo canonical route projection', () => {
   it('全分析×47県×3段階の途中URLを投稿着地またはquery付き分析への転送に一意分類する', () => {

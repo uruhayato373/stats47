@@ -685,6 +685,13 @@ export const DATASETS = [
     schema: "config/schema/products.kindle-figure-corrections.schema.json",
     refs: [{ field: "notes.$keys", to: "products.kindle-figure-corrections", key: "corrections.$keys" }],
   }),
+  d("products.geo-note-products", "data/products/geo-note-products.json", "ledger", "product", "data", "Geo 分析の再現手順を売る note の有料記事 (題・価格・読者が得るもの・納品物・状態)。Geo のライフサイクルの有料面と販売カタログが読む", {
+    schema: "config/schema/products.geo-note-products.schema.json",
+    refs: [
+      { field: "products[].sourceContentIds[]", to: "business-plan.content-opportunities", key: "contentOpportunities[].id" },
+      { field: "products[].articleKey", to: "note.articles", key: "articles[].key" },
+    ],
+  }),
   d("products.ledger", "data/products/product-ledger.json", "state", "product", "data", "商品の台帳 (価格・状態・閲覧・売上を既存の記録から集めたもの)"),
   d("products.ledger-summary", "data/products/PRODUCT-LEDGER.md", "report", "product", "data", "商品の台帳の要約 (週次・月次レビューが読む)"),
   d("products.note-cover-urls", "data/products/note-cover-urls.json", "state", "product", "data", "note の販売記事の表紙画像の URL。サイトの商品カードが使う"),
@@ -985,7 +992,7 @@ export const DATASETS = [
       { field: "notes.$keys", to: "geo.infra-history-networks", key: "networks[].key" },
     ],
   }),
-  d("geo.analyses", "data/geo/analyses/analyses.json", "master", "data", "data", "Geo 分析の台帳 (slug をキーにした定義。公開 URL /geo/<slug> と R2 の app/geo/<slug>/ を決める。計算入力・空間演算・集計値の名前・出典と限界。豪雪と土砂は themeSource で出典 7 項目を読み込み口が結ぶ。notes は判断の記録)。読み込みは packages/data-configs/src/business-plan/geo-analyses.ts", {
+  d("geo.analyses", "data/geo/analyses/analyses.json", "master", "data", "data", "Geo 分析の台帳 (slug をキーにした定義。公開 URL /geo/<slug> と R2 の app/geo/<slug>/ を決める。計算入力・空間演算・集計値の名前・出典と限界。豪雪と土砂は themeSource で出典 7 項目を読み込み口が結ぶ。notes は判断の記録)。読み込みは packages/data-configs/src/geo/analyses.ts", {
     schema: "config/schema/geo.analyses.schema.json",
     refs: [
       { field: "analyses.*.relatedRankingKey", to: "registry:metrics" },
@@ -994,7 +1001,7 @@ export const DATASETS = [
       { field: "analyses.*.primaryMetricKey", to: "registry:geo-analysis-metric-names" },
     ],
   }),
-  d("geo.layers", "data/geo/analyses/layers.json", "master", "data", "data", "Geo の単一レイヤー表示の台帳 (slug をキーにした定義。公開 URL /geo/layers/<slug>)。読み込みは packages/data-configs/src/business-plan/geo-layers.ts", {
+  d("geo.layers", "data/geo/analyses/layers.json", "master", "data", "data", "Geo の単一レイヤー表示の台帳 (slug をキーにした定義。公開 URL /geo/layers/<slug>)。読み込みは packages/data-configs/src/geo/layers.ts", {
     schema: "config/schema/geo.layers.schema.json",
     refs: [
       { field: "layers.*.dataId", to: "geo.ksj-datasets", key: "datasets.$keys" },
@@ -1002,15 +1009,18 @@ export const DATASETS = [
       { field: "layers.*.related[]", to: "geo.analyses", key: "analyses.$keys" },
     ],
   }),
-  d("geo.content-lifecycle", "data/geo/analyses/content-lifecycle.json", "ledger", "data", "data", "Geo コンテンツの公開ライフサイクルの手書き部分 (contentId ごとのテーマ・記事の slug と題案・公開計画と、公開ゲートの文言。無料面・SNS・有料面の結合とゲートの並びは読み込み口)。読み込みは packages/data-configs/src/business-plan/geo-content-lifecycle.ts", {
+  d("geo.content-lifecycle", "data/geo/analyses/content-lifecycle.json", "ledger", "data", "data", "Geo コンテンツの公開ライフサイクルの手書き部分 (contentId ごとのテーマ・記事の slug と題案・公開計画と、公開ゲートの文言。無料面・SNS・有料面の結合とゲートの並びは読み込み口)。読み込みは packages/data-configs/src/geo/content-lifecycle.ts", {
     schema: "config/schema/geo.content-lifecycle.schema.json",
     refs: [
       { field: "contents.$keys", to: "business-plan.content-opportunities", key: "contentOpportunities[].id" },
+      { field: "baselineAnalysis.contentId", to: "business-plan.content-opportunities", key: "contentOpportunities[].id" },
+      { field: "baselineAnalysis.rankingKey", to: "registry:metrics" },
+      { field: "baselineAnalysis.metricKeys[]", to: "registry:metrics" },
       { field: "contents.*.themeKeys[]", to: "themes.catalogs", key: "key" },
       { field: "contents.*.blogSlug", to: "blog.articles", key: "articles[].slug" },
     ],
   }),
-  d("geo.source-pages", "data/geo/source-pages/pages.json", "ledger", "data", "data", "Geo 原典ページ (単体 GIS /geo/datasets/<dataId>) の読み方の台帳 (版付きの要約・対象時点・範囲・注意点・属性の単位。並びが公開と監査の順)。読み込みは packages/data-configs/src/business-plan/geo-source-pages.ts", {
+  d("geo.source-pages", "data/geo/source-pages/pages.json", "ledger", "data", "data", "Geo 原典ページ (単体 GIS /geo/datasets/<dataId>) の読み方の台帳 (版付きの要約・対象時点・範囲・注意点・属性の単位。並びが公開と監査の順)。読み込みは packages/data-configs/src/geo/source-pages.ts", {
     schema: "config/schema/geo.source-pages.schema.json",
     refs: [
       { field: "pages[].dataId", to: "geo.ksj-datasets", key: "datasets.$keys" },

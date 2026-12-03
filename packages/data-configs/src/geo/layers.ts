@@ -1,5 +1,5 @@
 import data from '../../../../data/geo/analyses/layers.json';
-import type { GeoAnalysisSlug } from './geo-analyses';
+import type { GeoAnalysisSlug } from './analyses';
 
 /**
  * Public single-layer views. Only verified, renderable representations get routes.

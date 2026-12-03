@@ -29,7 +29,7 @@ import { fetchGeoLayerAction } from '../actions';
 import { GEO_CROSS_ANALYSIS_CONFIGS } from '../lib/geo-cross-analysis';
 import { populationLayerColor, type GeoLayerData } from '../lib/geo-layer-data';
 
-import type { GeoLayer } from '@stats47/data-configs/business-plan';
+import type { GeoLayer } from '@stats47/data-configs/geo';
 import type { GeoAnalysisEvidenceManifest } from '@stats47/gis';
 
 const LayerMap = dynamic(

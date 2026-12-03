@@ -1,6 +1,6 @@
 'use server';
 
-import { findGeoLayer } from '@stats47/data-configs/business-plan';
+import { findGeoLayer } from '@stats47/data-configs/geo';
 
 import { projectGeoLayer } from '../lib/geo-layer-data';
 import { resolveGeoDetail } from '../lib/resolve-geo-detail';

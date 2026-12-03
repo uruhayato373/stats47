@@ -1,8 +1,8 @@
 import { to2DigitPrefCode } from '@stats47/area/area-code';
 import {
-  BUSINESS_PLAN_GEO_CONTENT_LIFECYCLE,
-  BUSINESS_PLAN_M1_GEO_ANALYSES,
-} from '@stats47/data-configs/business-plan';
+  GEO_CONTENT_LIFECYCLE,
+  GEO_LIFECYCLE_ANALYSES,
+} from '@stats47/data-configs/geo';
 
 import Link from '@/components/atoms/SiteLink';
 import { LinkRowFrame, linkRowItemClass } from '@/components/navigation/StatisticsScopeNav';
@@ -18,7 +18,7 @@ interface Props {
 }
 
 const GEO_ANALYSIS_SLUGS = new Set<string>(
-  BUSINESS_PLAN_M1_GEO_ANALYSES.map((analysis) => analysis.slug)
+  GEO_LIFECYCLE_ANALYSES.map((analysis) => analysis.slug)
 );
 
 /**
@@ -27,7 +27,7 @@ const GEO_ANALYSIS_SLUGS = new Set<string>(
  * 28 日に 2 回前後だった (2026-W45 の nav-click-surfaces)。値は分析のページが見せるので、ここでは読まない。
  */
 export function ThemeGeoInsightsSection({ themeKey, areaCode, areaName }: Props) {
-  const content = BUSINESS_PLAN_GEO_CONTENT_LIFECYCLE.filter(
+  const content = GEO_CONTENT_LIFECYCLE.filter(
     (item) =>
       GEO_ANALYSIS_SLUGS.has(item.analysisSlug) &&
       item.themeKeys.includes(themeKey)

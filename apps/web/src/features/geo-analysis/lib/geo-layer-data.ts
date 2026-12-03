@@ -1,4 +1,4 @@
-import { findGeoLayer } from '@stats47/data-configs/business-plan';
+import { findGeoLayer } from '@stats47/data-configs/geo';
 
 import { GEO_MAP_COLORS } from './geo-map.palette';
 

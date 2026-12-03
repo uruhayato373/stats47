@@ -1,7 +1,7 @@
 import { type NextRequest, NextResponse } from 'next/server';
 
 import { to5DigitPrefCode } from '@stats47/area/area-code';
-import { resolveGeoStageRoute } from '@stats47/data-configs/business-plan';
+import { resolveGeoStageRoute } from '@stats47/data-configs/geo';
 import { hrefFor, SURVEY_HUB_ALIASES } from '@stats47/data-configs/content/href';
 import {
   MUNICIPALITY_THEME_FOR_PREFECTURE_THEME,

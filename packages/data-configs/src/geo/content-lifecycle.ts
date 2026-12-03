@@ -1,20 +1,14 @@
 import data from '../../../../data/geo/analyses/content-lifecycle.json';
-import {
-  BUSINESS_PLAN_M1_ANALYSES,
-  BUSINESS_PLAN_M1_NOTE_PRODUCTS,
-} from './m1';
-
-import type {
-  BusinessPlanGeoContentLifecycle,
-  BusinessPlanGeoLaunchPlan,
-} from './types';
+import { GEO_NOTE_PRODUCTS } from '../products';
+import { GEO_LIFECYCLE_ALL_ANALYSES } from './lifecycle-analyses';
+import type { GeoContentLifecycle, GeoLaunchPlan } from './types';
 
 /** 手で決める部分 (コンテンツごとの定義と公開ゲートの文言) の正本は台帳 `geo.content-lifecycle` (data/geo/analyses/content-lifecycle.json + Schema)。結合は下の関数が行う。 */
 interface GeoContentDefinition {
   readonly themeKeys: readonly string[];
   readonly blogSlug: string;
   readonly suggestedTitle: string;
-  readonly launch: BusinessPlanGeoLaunchPlan;
+  readonly launch: GeoLaunchPlan;
 }
 
 const CONTENT_DEFINITIONS = data.contents as Record<string, GeoContentDefinition>;
@@ -22,10 +16,10 @@ const CONTENT_DEFINITIONS = data.contents as Record<string, GeoContentDefinition
 /** 公開ゲートの文言。全分析に共通の前段・分析の種類ごとの中段・共通の後段を台帳から読む。 */
 const PUBLICATION_GATES = data.publicationGates;
 
-export const BUSINESS_PLAN_GEO_CONTENT_LIFECYCLE: readonly BusinessPlanGeoContentLifecycle[] =
-  BUSINESS_PLAN_M1_ANALYSES.map((analysis) => {
+export const GEO_CONTENT_LIFECYCLE: readonly GeoContentLifecycle[] =
+  GEO_LIFECYCLE_ALL_ANALYSES.map((analysis) => {
     const content = CONTENT_DEFINITIONS[analysis.contentId];
-    const paid = BUSINESS_PLAN_M1_NOTE_PRODUCTS.find((product) =>
+    const paid = GEO_NOTE_PRODUCTS.find((product) =>
       product.sourceContentIds.includes(analysis.contentId)
     );
     if (!content || !paid) {

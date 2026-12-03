@@ -130,6 +130,7 @@ function lanesFromLedger(doc, domains = null) {
 
 /** 表に出す 1 文の上限 (管理画面の表の 1 マスに収める。2026-12-03 オーナー指摘で台帳を短文・補足・カード・出典に分けた) */
 const AIM_MAX_CHARS = 60;
+/** @type {Array<[RegExp, string]>} */
 const DISPLAY_TEXT_RULES = [
   [/`/, 'コードの印 (バッククォート) を書かない'],
   [/\b[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)+\b/, 'カード・施策の ID を書かない (refs に置く)'],

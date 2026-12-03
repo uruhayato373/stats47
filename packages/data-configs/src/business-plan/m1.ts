@@ -1,19 +1,24 @@
 import data from '../../../../data/business-plan/plan/m1.json';
 import { to2DigitPrefCode } from '@stats47/area';
-import { BUSINESS_PLAN_NOTE_PRODUCTS } from './content-opportunities';
-import { getGeoAnalysis, type GeoAnalysisSlug } from './geo-analyses';
+import {
+  GEO_BASELINE_ANALYSIS,
+  GEO_CONTENT_LIFECYCLE,
+  GEO_LIFECYCLE_ALL_ANALYSES,
+  GEO_LIFECYCLE_ANALYSES,
+} from '../geo';
+import { GEO_NOTE_PRODUCTS } from '../products';
 import type {
   BusinessPlanM1Analysis,
   BusinessPlanM1ExecutionPlan,
-  BusinessPlanM1NoteProduct,
   BusinessPlanM1Route,
   BusinessPlanM1XPost,
 } from './types';
 
 /**
  * 2026 年 9 月の M1 計画の読み込み口。記録の正本は台帳 `business-plan.m1`
- * (data/business-plan/plan/m1.json + Schema)。Geo 分析は slug の並びだけを台帳に持ち、ここで
- * getGeoAnalysis から結ぶ。note 商品の題と価格は事業計画の商品 (business-plan.content-opportunities) から結ぶ。
+ * (data/business-plan/plan/m1.json + Schema)。X 投稿と実行計画 (plan) だけを台帳から読む。
+ * Geo の分析・note 商品は Geo の読み込み口 (`@stats47/data-configs/geo`・`/products`) が持ち、
+ * ここの BUSINESS_PLAN_M1_* はその別名 (移行用。読み手を付け替えたら消す)。
  */
 export function buildM1XCanonicalUrl(input: {
   analysisCount: number;
@@ -36,22 +41,13 @@ export function buildM1XCanonicalUrl(input: {
   return `/geo/${input.analysisSlug}/${prefCode2}/overlap`;
 }
 
-export const BUSINESS_PLAN_M1_BASELINE_ANALYSIS =
-  data.baselineAnalysis as BusinessPlanM1Analysis & {
-    readonly analysisKind: 'baseline';
-    readonly rankingKey: string;
-  };
+export const BUSINESS_PLAN_M1_BASELINE_ANALYSIS = GEO_BASELINE_ANALYSIS;
 
 /** Geo公開面に出せる、証拠manifest付きの複数レイヤー空間分析だけを保持する。 */
-export const BUSINESS_PLAN_M1_GEO_ANALYSES = (
-  data.geoAnalysisSlugs as readonly GeoAnalysisSlug[]
-).map((slug) => getGeoAnalysis(slug)) satisfies readonly BusinessPlanM1Analysis[];
+export const BUSINESS_PLAN_M1_GEO_ANALYSES = GEO_LIFECYCLE_ANALYSES;
 
 /** X・note・横断比較では、基準ランキングを含む全4系列を参照する。 */
-export const BUSINESS_PLAN_M1_ANALYSES = [
-  BUSINESS_PLAN_M1_BASELINE_ANALYSIS,
-  ...BUSINESS_PLAN_M1_GEO_ANALYSES,
-] as const satisfies readonly BusinessPlanM1Analysis[];
+export const BUSINESS_PLAN_M1_ANALYSES = GEO_LIFECYCLE_ALL_ANALYSES;
 
 /**
  * 2026年9月の初期15投稿。URL・素材のパスは台帳に最終形で書く (buildM1XCanonicalUrl の結果と一致することはテストが固定する)。
@@ -67,17 +63,10 @@ for (const post of BUSINESS_PLAN_M1_X_POSTS) {
   }
 }
 
-type RawM1NoteProduct = Omit<BusinessPlanM1NoteProduct, 'title' | 'priceYen'>;
+export const BUSINESS_PLAN_M1_NOTE_PRODUCTS = GEO_NOTE_PRODUCTS;
 
-export const BUSINESS_PLAN_M1_NOTE_PRODUCTS: readonly BusinessPlanM1NoteProduct[] = (
-  data.noteProducts as readonly RawM1NoteProduct[]
-).map(({ id, articleKey, ...rest }) => {
-  const idea = BUSINESS_PLAN_NOTE_PRODUCTS.find((item) => item.id === id);
-  if (!idea) {
-    throw new Error(`M1 の note 商品が事業計画の商品にありません: ${id}`);
-  }
-  return { id, articleKey, title: idea.title, priceYen: idea.priceYen, ...rest };
-});
+/** Geo コンテンツの公開ライフサイクル。正本の読み込み口は `@stats47/data-configs/geo` の GEO_CONTENT_LIFECYCLE。 */
+export const BUSINESS_PLAN_GEO_CONTENT_LIFECYCLE = GEO_CONTENT_LIFECYCLE;
 
 type RawM1Plan = Pick<
   BusinessPlanM1ExecutionPlan,

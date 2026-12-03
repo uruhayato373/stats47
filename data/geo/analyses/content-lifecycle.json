@@ -150,6 +150,53 @@
       }
     }
   },
+  "baselineAnalysis": {
+    "id": "m1-analysis-population-2050",
+    "contentId": "geo-001",
+    "slug": "2050-population",
+    "title": "2050年、人口が維持されやすい都道府県はどこか",
+    "question": "2020年から2050年の人口増減率には、どれくらいの地域差があるか",
+    "analysisKind": "baseline",
+    "sourceLayers": [
+      {
+        "id": "ipss-prefecture-population",
+        "label": "都道府県別将来人口",
+        "geometry": "prefecture",
+        "role": "calculation-input",
+        "usedInCalculation": true
+      }
+    ],
+    "spatialOperations": [
+      "2020年基準の2050年増減率を算出"
+    ],
+    "primaryMetricKey": "future-population-change-rate-2050",
+    "metricKeys": [
+      "future-population-change-rate-2050"
+    ],
+    "rankingKey": "future-population-change-rate-2050",
+    "status": "ready",
+    "geography": "prefecture",
+    "comparisonLimit": 3,
+    "expectedObservationCount": 47,
+    "dataVersion": "2050",
+    "evidenceCheckedAt": "2026-08-29",
+    "sourceName": "国立社会保障・人口問題研究所「日本の地域別将来推計人口（令和5年推計）」",
+    "sourceUrl": "https://www.ipss.go.jp/pp-shicyoson/j/shicyoson23/t-page.asp",
+    "caveats": [
+      "2020年を基準にした2050年推計人口の増減率であり、将来を保証する値ではない",
+      "人口規模そのものや県内の市区町村差はこの都道府県値だけでは判断できない",
+      "市区町村・1kmメッシュ版は地域コード、境界、coverageの検証完了後に別段階で扱う"
+    ]
+  },
+  "stageLandings": [
+    "/geo/population-land-price/47/overlap",
+    "/geo/population-land-price/27/overlap",
+    "/geo/population-flood-risk/15/overlap",
+    "/geo/population-flood-risk/13/overlap",
+    "/geo/population-flood-risk/01/overlap",
+    "/geo/population-station-access/13/overlap",
+    "/geo/population-station-access/01/overlap"
+  ],
   "publicationGates": {
     "common": [
       "公式入力の版・利用条件・SHA-256を確認する",

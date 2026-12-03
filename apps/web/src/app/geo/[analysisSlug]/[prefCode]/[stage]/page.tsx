@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 
 import { PREFECTURE_LIST_2DIGIT } from '@stats47/area';
-import { resolveGeoStageRoute } from '@stats47/data-configs/business-plan';
+import { resolveGeoStageRoute } from '@stats47/data-configs/geo';
 import { hrefFor } from '@stats47/data-configs/content/href';
 
 import {

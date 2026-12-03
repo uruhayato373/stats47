@@ -146,6 +146,16 @@
       "import": "./src/business-plan/index.ts",
       "require": "./src/business-plan/index.ts"
     },
+    "./geo": {
+      "types": "./src/geo/index.ts",
+      "import": "./src/geo/index.ts",
+      "require": "./src/geo/index.ts"
+    },
+    "./products": {
+      "types": "./src/products/index.ts",
+      "import": "./src/products/index.ts",
+      "require": "./src/products/index.ts"
+    },
     "./evidence-inventory": {
       "types": "./src/evidence-inventory/index.ts",
       "import": "./src/evidence-inventory/index.ts",

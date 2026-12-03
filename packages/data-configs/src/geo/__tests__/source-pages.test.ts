@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { findGeoSourcePage, GEO_SOURCE_PAGES } from '../geo-source-pages';
+import { findGeoSourcePage, GEO_SOURCE_PAGES } from '../source-pages';
 
 // 台帳 geo.source-pages の並びは公開と監査の順 (export-geo-source-catalog.ts・geo-source-properties.test.ts が頼る)
 const EXPECTED_ORDER = [

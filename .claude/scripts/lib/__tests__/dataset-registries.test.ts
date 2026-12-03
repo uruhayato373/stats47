@@ -10,7 +10,7 @@ import { resolve } from "node:path";
 import { describe, it } from "node:test";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { METRICS_REGISTRY } from "@stats47/data-configs/registry";
-import { GEO_ANALYSES } from "@stats47/data-configs/business-plan";
+import { GEO_ANALYSES } from "@stats47/data-configs/geo";
 import { REGISTRIES } from "../../../../config/datasets.mjs";
 import { resolveRegistry } from "../check-datasets.mjs";
 

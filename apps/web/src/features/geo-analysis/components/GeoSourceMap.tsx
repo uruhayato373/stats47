@@ -33,7 +33,7 @@ import {
 import { resolveCssColor } from '../lib/resolve-css-color';
 
 
-import type { GeoSourceField } from '@stats47/data-configs/business-plan';
+import type { GeoSourceField } from '@stats47/data-configs/geo';
 import type { FeatureCollection } from 'geojson';
 
 type MapStatus =

@@ -1,5 +1,5 @@
 
-import { GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/business-plan';
+import { GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/geo';
 
 import { ExternalAnchor } from "@/components/atoms/ExternalAnchor";
 import Link from '@/components/atoms/SiteLink';

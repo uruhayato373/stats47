@@ -7,7 +7,7 @@ import {
 import {
   findGeoLayer,
   type GeoLayerSlug,
-} from '@stats47/data-configs/business-plan';
+} from '@stats47/data-configs/geo';
 import { hrefFor } from '@stats47/data-configs/content/href';
 
 import Link from '@/components/atoms/SiteLink';
