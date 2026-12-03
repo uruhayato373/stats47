@@ -69,7 +69,7 @@ primary_agent: sns-renderer
 
 | 用途 | dest プレフィックス | 例 |
 |---|---|---|
-| YouTube / web 埋め込み用 master | `video/<slug>/` | `video/migration-flow-47/master.mp4` |
+| web 埋め込み用 master | `video/<slug>/` | `video/migration-flow-47/master.mp4` |
 | SNS 47 分割など再投稿候補 | `sns/<slug>/` | `sns/migration-flow/tokyo.mp4` |
 | メタ (description / caption / thumbnail) | `video/<slug>/metadata/` | `video/migration-flow-47/metadata/description.txt` |
 

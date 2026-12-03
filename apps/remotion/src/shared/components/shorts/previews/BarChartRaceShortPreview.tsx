@@ -11,7 +11,7 @@ interface BarChartRaceShortPreviewProps {
   topN?: number;
   framesPerYear?: number;
   theme?: ThemeName;
-  variant?: "youtube" | "instagram" | "tiktok";
+  variant?: "instagram" | "x" | "tiktok";
   showSafeAreas?: boolean;
   hookText?: string;
   eventLabels?: EventLabel[];

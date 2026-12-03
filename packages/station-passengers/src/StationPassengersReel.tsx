@@ -39,7 +39,7 @@ interface LayoutConfig {
 
 /** フォーマット別レイアウト */
 const LAYOUTS: Record<StationPassengersFormat, LayoutConfig> = {
-  // YouTube・X 用 16:9 — 左に地図、右に縦パネル
+  // X・横型用 16:9 — 左に地図、右に縦パネル
   landscape: {
     width: 1920,
     height: 1080,
@@ -48,7 +48,7 @@ const LAYOUTS: Record<StationPassengersFormat, LayoutConfig> = {
     mode: "side",
     rMax: 52,
   },
-  // Instagram Reels・YouTube Shorts・TikTok 用 9:16 — 県名上・地図中央・ランキング下
+  // Instagram Reels 用 9:16 — 県名上・地図中央・ランキング下
   portrait: {
     width: 1080,
     height: 1920,

@@ -35,13 +35,6 @@ export const CommonPreviewSchema = z.object({
 });
 
 /**
- * 地図サムネイル用スキーマ（回転調整付き）
- */
-export const MapThumbnailPreviewSchema = CommonPreviewSchema.extend({
-  rotation: z.number().min(-180).max(180).optional(),
-});
-
-/**
  * ランク選択が必要なプレビュー用スキーマ
  */
 export const RankCardPreviewSchema = CommonPreviewSchema.extend({
@@ -89,13 +82,6 @@ export const CorrelationInstagramCarouselSchema = CommonPreviewSchema.extend(
   CorrelationCarouselSpecSchema.partial().shape,
 ).extend({
   slide: z.enum(CORRELATION_CAROUSEL_SLIDES).optional(),
-});
-
-/**
- * サムネイル用スキーマ
- */
-export const ThumbnailPreviewSchema = CommonPreviewSchema.extend({
-  variant: z.enum(["hero", "vs"]).optional(),
 });
 
 /**
@@ -257,7 +243,7 @@ export const BarChartRaceShortSchema = z.object({
   unit: z.string().optional(),
   topN: z.number().optional(),
   framesPerYear: z.number().optional(),
-  variant: z.enum(["youtube", "youtube-short", "youtube-short-full", "instagram", "tiktok"]).optional(),
+  variant: z.enum(["instagram", "x", "tiktok"]).optional(),
   showSafeAreas: z.boolean().optional(),
   hookText: z.string().max(20).optional(),
   eventLabels: z.any().optional(),
@@ -273,7 +259,7 @@ export const RankingShortSchema = z.object({
   theme: z.enum(["light", "dark"]).optional(),
   meta: z.any().optional(),
   allEntries: z.any().optional(),
-  variant: z.enum(["youtube", "youtube-short", "youtube-short-full", "instagram", "tiktok"]).optional(),
+  variant: z.enum(["instagram", "tiktok"]).optional(),
   showSafeAreas: z.boolean().optional(),
   /** AI 生成フックテキスト（15文字以内）。--props で渡して冒頭シーンに反映 */
   hookText: z.string().max(20).optional(),

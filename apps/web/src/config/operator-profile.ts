@@ -24,7 +24,6 @@ export const OPERATOR_PROFILE = {
     note: 'https://note.com/stats47',
     x: 'https://x.com/stats47jp373',
     instagram: 'https://www.instagram.com/stats47jp/',
-    youtube: 'https://www.youtube.com/@stats47jp',
   },
 } as const;
 
@@ -40,5 +39,4 @@ export const OPERATOR_SOCIAL_URLS = [
   OPERATOR_PROFILE.links.note,
   OPERATOR_PROFILE.links.x,
   OPERATOR_PROFILE.links.instagram,
-  OPERATOR_PROFILE.links.youtube,
 ] as const;

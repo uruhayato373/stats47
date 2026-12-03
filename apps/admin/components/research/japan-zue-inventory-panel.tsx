@@ -1,4 +1,4 @@
-import { BookOpenCheckIcon, ClipboardCheckIcon, FileStackIcon, LockIcon, RocketIcon, ShieldAlertIcon, VideoIcon, NewspaperIcon, LayoutTemplateIcon } from "lucide-react";
+import { BookOpenCheckIcon, ClipboardCheckIcon, FileStackIcon, LockIcon, RocketIcon, ShieldAlertIcon, NewspaperIcon, LayoutTemplateIcon } from "lucide-react";
 
 import type { JapanZueResearchData } from "@/lib/server/japan-zue";
 
@@ -103,7 +103,6 @@ export function JapanZueInventoryPanel({ data }: { data: JapanZueResearchData })
         note={
           <>
             公開導線: <code className="font-mono text-xs">{masterContent.lineage.landingRoute}</code>（{masterContent.lineage.landingStatus}）。
-            EXP-006の既存3本を置換する場合だけ、実験SSOTと投稿台帳を更新します。
           </>
         }
       >
@@ -115,13 +114,6 @@ export function JapanZueInventoryPanel({ data }: { data: JapanZueResearchData })
             value="原稿ready / review待ち"
             sub={`${masterContent.article.sections.length}セクションの一次資料由来・独自原稿`}
             tone="info"
-          />
-          <StatCard
-            label="YouTube master候補"
-            icon={<VideoIcon />}
-            value={`${masterContent.youtube.targetDurationMinutes}分 / 枠待ち`}
-            sub={`EXP-006 残り${masterContent.youtube.experimentCapacity.availableSlots}枠 / 未登録 / 派生 ${masterContent.derivatives.length}本`}
-            tone="warn"
           />
         </Grid>
       </Section>

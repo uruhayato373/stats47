@@ -1,14 +1,14 @@
 ---
 name: update-sns-metrics
 domain: channel
-description: SNS メトリクスを `data/sns/metric-snapshots/YYYY-MM-DD/metrics.csv` に記録する。Use when user says "メトリクス更新", "SNS数値取得". Instagram は公式 API、X は browser-use CLI。YouTube pilot は Studio 手動値と GA4 UTM を記録する（API自動取得なし）。
+description: SNS メトリクスを `data/sns/metric-snapshots/YYYY-MM-DD/metrics.csv` に記録する。Use when user says "メトリクス更新", "SNS数値取得". Instagram は公式 API、X は browser-use CLI。
 disable-model-invocation: true
 argument-hint: [--platform x|instagram|all]
 primary_agent: sns-metrics-sync
 co_agents: [x-strategist, instagram-strategist]
 ---
 
-各 SNS プラットフォームからメトリクスを取得し、時系列履歴は `data/sns/metric-snapshots/YYYY-MM-DD/metrics.csv` に、最新値キャッシュは投稿台帳 `data/sns/posts.json` の各レコード（impressions / likes / reposts / replies / bookmarks / metrics_updated_at カラム）に `sns-posts-store.cjs` の `updateById` で記録する。Instagram は Graph API v21、X は browser-use CLI を使用する。YouTube pilot は公開14日後に Studio から views / 30秒維持率 / 平均視聴率 / 平均視聴時間を手動取得し、GA4 の `utm_source=youtube` と合わせて EXP-006 に記録する。pilot 成功までは YouTube OAuth/API を再構築しない。
+各 SNS プラットフォームからメトリクスを取得し、時系列履歴は `data/sns/metric-snapshots/YYYY-MM-DD/metrics.csv` に、最新値キャッシュは投稿台帳 `data/sns/posts.json` の各レコード（impressions / likes / reposts / replies / bookmarks / metrics_updated_at カラム）に `sns-posts-store.cjs` の `updateById` で記録する。Instagram は Graph API v21、X は browser-use CLI を使用する。
 
 **記録先の統一原則（.claude/rules/data-storage.md）**:
 - 時系列履歴 → `data/sns/metric-snapshots/YYYY-MM-DD/metrics.csv`（ヘルパ: `packages/ops/src/sns/sns-metrics-store.cjs`）
@@ -52,7 +52,7 @@ bash .claude/scripts/lib/cleanup-browser.sh --force 2>/dev/null
 
 ## マッチング優先順位（全プラットフォーム共通）
 
-1. `post_url` の videoId / tweetId / shortcode で完全一致
+1. `post_url` の tweetId / shortcode で完全一致
 2. stats47.jp URL in text → `content_key` で照合
 3. caption prefix 先頭80文字で前方一致
 4. ranking_name in text（部分一致）

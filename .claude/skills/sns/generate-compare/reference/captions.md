@@ -1,8 +1,7 @@
 # Compare reference: captions (キャプション生成)
 
 > `/generate-compare --step captions` の詳細手順。スキル本体は `../SKILL.md`。
-> 生成対象は X / Instagram のみ。YouTube pilot は通常動画 master-first のため Shorts キャプションを自動生成せず、
-> TikTok は撤退済み (`.claude/rules/sns-content-standards.md` §0-1)。UTM は rules §4。
+> 生成対象は X / Instagram のみ。YouTube・TikTok は撤退済み (`.claude/rules/sns-content-standards.md` §0-1)。UTM は rules §4。
 
 2地域比較（Compare）動画の SNS キャプションを生成し posts.json に draft 登録する。
 

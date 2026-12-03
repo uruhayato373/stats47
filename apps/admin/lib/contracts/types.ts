@@ -334,7 +334,6 @@ export type ReferenceProductionChannelDTO =
   | 'blog'
   | 'note'
   | 'kindle'
-  | 'youtube'
   | 'instagram'
   | 'x';
 export type ReferenceProductionStageDTO =

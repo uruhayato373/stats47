@@ -34,7 +34,7 @@ export interface BarChartRaceShortProps {
   topN?: number;
   framesPerYear?: number;
   theme?: ThemeName;
-  variant?: "youtube" | "instagram" | "tiktok";
+  variant?: "instagram" | "x" | "tiktok";
   showSafeAreas?: boolean;
   hookText?: string;
   eventLabels?: EventLabel[];
@@ -125,7 +125,7 @@ export const BarChartRaceShort: React.FC<BarChartRaceShortProps> = ({
   topN = 15,
   framesPerYear = 36,
   theme = "dark",
-  variant = "youtube",
+  variant = "instagram",
   showSafeAreas = false,
   hookText,
   eventLabels: propsEventLabels,

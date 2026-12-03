@@ -1,4 +1,4 @@
-export type ExpansionChannel = 'ranking' | 'survey' | 'theme' | 'area' | 'japan' | 'blog' | 'note' | 'kindle' | 'x' | 'instagram' | 'youtube';
+export type ExpansionChannel = 'ranking' | 'survey' | 'theme' | 'area' | 'japan' | 'blog' | 'note' | 'kindle' | 'x' | 'instagram';
 export type ExpansionState = 'done' | 'derived' | 'planned' | 'declined' | 'pending';
 export interface ReferenceAnalysis {
   id: string; sourceKey: string; edition: string; chapter: number; question: string; thesis: string; resolution: string;

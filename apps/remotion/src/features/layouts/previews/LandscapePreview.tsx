@@ -17,7 +17,7 @@ interface LandscapePreviewProps {
  * 横型レイアウトのプレビュー用コンポジション
  *
  * Landscape + SafeZone の動作確認に使用。
- * OGP 画像 (1200x630) や YouTube サムネイル (1280x720) のプレビュー。
+ * OGP 画像 (1200x630) のプレビュー。
  */
 export const LandscapePreview: React.FC<LandscapePreviewProps> = ({
   theme = "light",
@@ -73,7 +73,7 @@ export const LandscapePreview: React.FC<LandscapePreviewProps> = ({
                 opacity: 0.6,
               }}
             >
-              OGP: 1200x630 / YouTube: 1280x720
+              OGP: 1200x630
             </p>
           </div>
 

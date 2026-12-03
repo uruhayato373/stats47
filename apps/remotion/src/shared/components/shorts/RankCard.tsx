@@ -3,7 +3,7 @@ import { AbsoluteFill, OffthreadVideo, interpolate, spring, useCurrentFrame, use
 import { formatValueWithPrecision } from "@stats47/utils";
 
 import { BRAND, COLOR_SCHEMES, FONT, RANK_COLORS, SafetyZoneOverlay, type PrefectureSilhouette, type ThemeName } from "@/shared";
-import { getGesVideoPath } from "@/features/ranking-youtube-ges/get-ges-video-path";
+import { getGesVideoPath } from "@/features/ranking-ges/get-ges-video-path";
 import { DARK_PAPER_RGB } from "../../themes/brand";
 
 
@@ -37,7 +37,7 @@ interface RankCardProps {
 }
 
 /**
- * YouTube Shorts 用 ランキング発表シーン (1080x1920)
+ * リール用 ランキング発表シーン (1080x1920)
  * リッチな背景装飾、プログレスバー、巨大な順位表示、グラスモーフィズムを採用。
  */
 export const RankCard: React.FC<RankCardProps> = ({
@@ -68,7 +68,7 @@ export const RankCard: React.FC<RankCardProps> = ({
   const rankAccent = rankColor?.from ?? (gesBackground ? "#FFFFFF" : BRAND.primary);
   const rankAccentEnd = rankColor?.to ?? (gesBackground ? "#FFFFFF" : BRAND.primary);
 
-  // animated=false のときはモーションを完全スキップ（youtube-short の高速表示用）
+  // animated=false のときはモーションを完全スキップ（高速表示用）
   const skipMotion = !animated;
 
   // アニメーション設定

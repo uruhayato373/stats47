@@ -21,7 +21,6 @@ export type ReferencePlacementChannel =
   | "japan"
   | "blog"
   | "note"
-  | "youtube"
   | "instagram"
   | "x";
 

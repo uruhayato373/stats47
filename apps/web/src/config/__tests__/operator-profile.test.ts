@@ -9,7 +9,6 @@ describe('operator-profile SSOT', () => {
       OPERATOR_PROFILE.links.note,
       OPERATOR_PROFILE.links.x,
       OPERATOR_PROFILE.links.instagram,
-      OPERATOR_PROFILE.links.youtube,
     ]);
   });
 

@@ -44,7 +44,7 @@ npx tsx scripts/generate-projects.ts --aspect 1920-1080
 | ファイル | サイズ | 用途 |
 |---------|--------|------|
 | `templates/1080-1920.esp` | 縦 (9:16) | Reels / TikTok 向け |
-| `templates/1920-1080.esp` | 横 (16:9) | YouTube / Web 向け |
+| `templates/1920-1080.esp` | 横 (16:9) | Web 向け |
 
 テンプレートは神戸（lat=34.691269, lng=135.183025）を基準とした GES プロジェクトです。GES で調整・保存した .esp ファイルをこのパスに置くと、本番に近い動画になります。
 

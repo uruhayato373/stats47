@@ -165,7 +165,7 @@ Drive への保全だけでは stats47 への採用を意味しない。OCR、in
 - 利用実装仕様書の更新は設計判断が変わった時だけ行い、実行履歴は backlog / state / 既存運用台帳へ置く。
 - コンテンツ展開の進捗は管理コンソール`/content/references`で確認する。同画面は解決済みinventoryを
   metric / area単位へ重複排除し、ranking / survey / theme / area / japan / world / blog / note / Kindle /
-  YouTube / Instagram / X の既存SSOTと実行時に突合する派生read modelである。`context-only`は一次資料・役割・
+  Instagram / X の既存SSOTと実行時に突合する派生read modelである。`context-only`は一次資料・役割・
   地理粒度単位の補強プールとして全件を集約し、独立制作単位と混在させない。
   手編集の別台帳、資料候補1件ごとのTODO、Drive IDの保存を禁止する。
 - `context-only`は既存記事の分析文脈にだけ使い、単独の制作単位へ昇格しない。`rights-hold`、
@@ -173,7 +173,7 @@ Drive への保全だけでは stats47 への採用を意味しない。OCR、in
   `reuse-existing-metric`、`new-metric`、`combined-analysis`だけを制作単位にする。
 - 制作状況は各チャネルSSOTの実在証跡で判定する。サイトはactive metricまたはarea editorial、ブログはページID台帳
   `data/content/pages/blog.json` の公開記事の`rankingKeys` (手元のR2の写しは読まない)、noteは記事台帳`data/note/articles.json`の`stats47Targets`、
-  Kindleはbook catalogの`rankingKeys`または`blogSlug`、note と X / Instagram / YouTube はページID台帳の外部公開物
+  Kindleはbook catalogの`rankingKeys`または`blogSlug`、note と X / Instagram はページID台帳の外部公開物
   (`data/content/external.json`。note のカタログと投稿台帳`data/sns/posts.json`から`content:sync`が作り、URL のある公開物だけを載せる)。
   集計は同じ関数 (`packages/data-configs/src/content/external.ts`) で正本の最新の中身から作り、台帳ファイルの更新待ちで遅れない。ブログの「着手できる」には
   候補キュー`data/blog/topic-queue.json`の未着手の候補を添える (2026-10-10)。
@@ -203,7 +203,7 @@ Drive への保全だけでは stats47 への採用を意味しない。OCR、in
 - 入口は`npm run reference:expansion -- <status|pending|record|check>`。記録は`record`だけで書き (`--by` に担当 agent の名前)、`check`が PR・pre-commit で
   企画の実在・展開先・ページ ID の種類・SNS の媒体・公開状態を検査する。
 - 担当: ブログ = blog-seo-strategist (`/plan-article-queue`)・note = note-manager (`/expand-reference-notes`)・Kindle = kindle-publisher (`/build-kindle-book`)・X / Threads = x-strategist (`/post-x-batch`)・
-  Instagram = instagram-strategist・YouTube = strategy-advisor (pilot 保留中)・テーマと全国 = theme-designer・県 = area-curator・
+  Instagram = instagram-strategist・テーマと全国 = theme-designer・県 = area-curator・
   ランキング = ranking-expander・調査 = survey-curator。各担当は企画・制作の前に自分の展開先の`pending`を読み、作ったら`done`、
   作らないと決めたら`declined`を記録する。週次は`/weekly-review`が`status --json`の未着手数を読む。
 - 指標単位の判断 (テーマ・県・全国に載せる指標の planned / rejected / blocked) は従来どおり`placement-decisions.json`に置く。

@@ -7,7 +7,7 @@ describe('FooterSocialLinks', () => {
   it('SNSリンクの見た目を変えずに24px以上の操作領域を持つ', () => {
     render(<FooterSocialLinks />);
 
-    for (const name of ['X (Twitter)', 'Instagram', 'YouTube', 'note']) {
+    for (const name of ['X (Twitter)', 'Instagram', 'note']) {
       expect(screen.getByRole('link', { name })).toHaveClass(
         'inline-flex',
         'min-h-6',

@@ -39,7 +39,7 @@ stats47.jp の **OGP 画像 / note カバー画像 / サイト内リンクカー
 | 種類 | 担当 | 対象 |
 |---|---|---|
 | 1. AI で作る絵・写真風の画像 | **Codex built-in imagegen** | ブログ背景 (新規は写真風)・note 表紙・リンクカード背景・Kindle 表紙・特産品イラスト |
-| 2. データから作る図 | **プログラム (Remotion・Satori・SVG)** | SNS・YouTube の図とサムネイル・OGP・グラフ・地図。図の型は `data/content-operations/image-templates.json` |
+| 2. データから作る図 | **プログラム (Remotion・Satori・SVG)** | SNS の図とサムネイル・OGP・グラフ・地図。図の型は `data/content-operations/image-templates.json` |
 | 3. 文章 | Claude (ランキング解説の日次処理だけ Gemini) | 記事・紹介文・解説 |
 
 経路の正本は **`config/image-generation-routes.json`** で、種類 1 の入口・正本の置き場所・制作記録をここに登録する。

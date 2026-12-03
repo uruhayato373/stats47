@@ -22,7 +22,7 @@ import {
   type ThemeName,
 } from "@/shared/themes/brand";
 import type { RankingEntry, RankingMeta } from "@/shared/types/ranking";
-import { getGesVideoPath } from "@/features/ranking-youtube-ges/get-ges-video-path";
+import { getGesVideoPath } from "@/features/ranking-ges/get-ges-video-path";
 import { PORTRAIT_TILE_LAYOUT } from "../../utils/video-tile-layout";
 import { to2DigitPrefCode } from "@stats47/area";
 import { DARK_PAPER_RGB } from "../../themes/brand";

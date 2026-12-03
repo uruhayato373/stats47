@@ -32,7 +32,7 @@ PORT=5000 npm run admin    # ポート変更
 | `/ads/results` `/ads/placements` `/ads/layout` `/ads/programs` | 広告 | 成果・掲載先・配置レイアウト (撮影)・提携案件 (旧 `/affiliate*`) |
 | `/product/ledger` `/product/competitors` | 商品 | 商品台帳・競合 (旧 `/strategy/products`・`/strategy/competitors`) |
 | `/site/queues` `/site/page-audit` `/site/layout-review` `/site/design-references` | サイト | 進捗キュー・ページ監査・レイアウト確認 (旧 `/quality/page-audit`・`/quality/layout-review`) |
-| `/channel` `/channel/<id>` `/channel/{x,instagram}` | SNS | 投稿ギャラリー (旧 `/sns`・`/sns/<id>`)。ID検索・画像一覧/台帳・caption・投稿状態・残枠を表示し、下書き本文を編集。`/channel/{x,instagram}` は共通コンポーネントをチャネル別に初期絞り込みし Geo role・素材を閲覧。YouTube は過去実績とpilot台帳 |
+| `/channel` `/channel/<id>` `/channel/{x,instagram}` | SNS | 投稿ギャラリー (旧 `/sns`・`/sns/<id>`)。ID検索・画像一覧/台帳・caption・投稿状態・残枠を表示し、下書き本文を編集。`/channel/{x,instagram}` は共通コンポーネントをチャネル別に初期絞り込みし Geo role・素材を閲覧 |
 | `/channel/status` `/channel/note` `/channel/note/covers` `/channel/kindle` `/channel/kindle/<id>` | note・Kindle | 販売状態 (件数・公開段階)・note 記事台帳 + R2本文所在 + 公開URL・カバー制作 (方針・制作ID・進捗。コピー/題材/根拠の保存、画像の採用/修正の記録)・Kindle の book catalog + manuscripts + KDP 状態。読み取り専用 (カバー制作を除く) |
 | `/channel/buzz-map` | buzz-map | 企画キューと素材生成の read-only gallery (旧 `/buzz-map`) |
 | `/content` `/content/quality` `/content/references` `/content/geo` | コンテンツ | X / Instagram / note / Kindle の件数・段階・SSOT監査を横断表示、記事品質 (旧 `/product/content-quality`)・参考文献展開・Geo契約 (旧 `/data/geo`) |

@@ -72,7 +72,7 @@
 - [ai content remediation](project_ai_content_remediation_queue.md)・[ai content headless batch](project_ai_content_headless_claude_batch.md) — ranking AI 解説は全量 done / 個別改善は headless author+critic
 
 ## SNS・note
-- [sns reorg](project_sns_reorg_2026_07.md)・[sns growth emotion themes](feedback_sns_growth_emotion_themes.md) — SNS の正典と投稿台帳。YouTube は手動 pilot / 伸びは感情喚起。信頼性で差別化
+- [sns reorg](project_sns_reorg_2026_07.md)・[sns growth emotion themes](feedback_sns_growth_emotion_themes.md) — SNS の正典と投稿台帳。YouTube は 2026-12-03 に撤退 / 伸びは感情喚起。信頼性で差別化
 - [sns competitor search](feedback_sns_competitor_search.md)・[sns gallery console](project_sns_gallery_and_ig_cron_fix.md) — 競合検索はテーマ別の名乗りも / 管理コンソール npm run admin
 - [sns scheduling limits](project_sns_scheduling_limits.md)・[sns title unicode hydration](feedback_sns_title_unicode_hydration.md) — X 予約の文字数と Threads の予約上限 / 絵文字の分断で hydration 不一致
 - [remotion resolved slide props](feedback_remotion_resolved_slide_props.md)・[react to news](project_react_to_news_pipeline.md) — カルーセルは slide ごとに解決 / 時事ネタを即 SNS へ

@@ -23,7 +23,6 @@ export const EXPANSION_OWNERS: Record<ExpansionChannel, string> = {
   kindle: "kindle-publisher",
   x: "x-strategist",
   instagram: "instagram-strategist",
-  youtube: "strategy-advisor",
 };
 
 export interface ReferenceExpansionSummary {

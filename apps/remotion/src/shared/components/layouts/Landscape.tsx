@@ -9,9 +9,9 @@ interface LandscapeProps {
 }
 
 /**
- * 横型レイアウト（1200x630 OGP / 1280x720 YouTube サムネイル）
+ * 横型レイアウト（1200x630 OGP）
  *
- * OGP画像・YouTubeサムネイル等の横型コンテンツ用。
+ * OGP 画像等の横型コンテンツ用。
  * テーマに応じた背景色・テキスト色を自動適用する。
  */
 export const Landscape: React.FC<LandscapeProps> = ({

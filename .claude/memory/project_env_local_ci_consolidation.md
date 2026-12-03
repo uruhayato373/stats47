@@ -25,6 +25,8 @@ shadowban (SUGGESTED_VIDEO=0) + 低 ROI (32 subs / 81本 / ~7 views/日) + 戦�
 - `.env.local` から `GOOGLE_OAUTH_{CLIENT_ID,CLIENT_SECRET,REFRESH_TOKEN}` 削除
 - 撤去 (**PR #376 → develop マージ済 2026-05-29**, 64 ファイル削除): CI 3 (`youtube-audit-daily` / `youtube-weekly-review` / `oauth-token-health-check`) + `.claude/scripts/youtube/*` (12) + `check-youtube-duplicate.cjs` + skills 8 (post-youtube / publish-youtube-normal / plan-youtube-normal / fetch-youtube-data / analyze-youtube / diagnose-youtube-shadowban / record-youtube-experiment / recover-youtube-shadowban)
 
+> **2026-12-03 update**: YouTube は完全撤退した (pilot の EXP-006 は abandoned)。以下は撤退前の履歴。
+>
 > **2026-08-23 update**: チャネル方針は通常動画3本・6週間の限定 pilot (EXP-006) へ変更したが、
 > OAuth / upload script / CI は復活させない。pilot は YouTube Studio の手動投稿・手動計測で行う。
 - `sns-metrics-weekly.yml` は IG のみに外科的縮小 (YT step + Compose .env.local step 削除)

@@ -38,7 +38,7 @@
           "metricKeys": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" } },
           "primarySource": { "$ref": "#/definitions/primarySource" },
           "primarySources": { "type": "array", "items": { "$ref": "#/definitions/primarySource" } },
-          "contentRoles": { "type": "array", "items": { "enum": ["ranking", "survey", "theme", "area", "japan", "blog", "note", "kindle", "youtube", "instagram", "x", "agent", "skill", "internal-documentation"] } },
+          "contentRoles": { "type": "array", "items": { "enum": ["ranking", "survey", "theme", "area", "japan", "blog", "note", "kindle", "instagram", "x", "agent", "skill", "internal-documentation"] } },
           "units": { "type": "array", "items": { "type": "string", "minLength": 1 } },
           "geoScopes": { "type": "array", "items": { "enum": ["prefecture-set", "prefecture", "municipality-set", "japan", "world"] } }
         }

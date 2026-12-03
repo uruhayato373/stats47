@@ -113,7 +113,7 @@ export const BUZZ_MAP_RATIOS = {
   "11": { width: 1080, height: 1080 },
   /** IG リール・TikTok */
   "916": { width: 1080, height: 1920 },
-  /** YouTube・OGP（本土トリム・沖縄インセット非表示） */
+  /** OGP・横型（本土トリム・沖縄インセット非表示） */
   "169": { width: 1920, height: 1080 },
 } as const;
 

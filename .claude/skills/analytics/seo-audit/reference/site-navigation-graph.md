@@ -48,7 +48,7 @@ ranking / blog / survey
 
 ## 2. 非目的
 
-- TikTok/YouTube型の無限feed。
+- TikTok型の無限feed。
 - 個人ごとの行動profile、cookie based personalization。
 - LLMによるrequest時recommendation。
 - 内部link数を増やすだけのSEO施策。

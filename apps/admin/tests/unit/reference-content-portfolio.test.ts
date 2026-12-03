@@ -125,7 +125,7 @@ describe('reference content portfolio', () => {
       ['note', 'ready'],
       ['kindle', 'integrated'],
     ]);
-    expect(metric.channels).toHaveLength(12);
+    expect(metric.channels).toHaveLength(11);
     expect(metric.nextAction).toBe('note記事を需要の高い順に制作へ送る');
     expect(result.contextGroups).toEqual([
       expect.objectContaining({
@@ -389,14 +389,6 @@ describe('reference content portfolio', () => {
         kindleBooks: [],
         mediaPlans: [
           {
-            id: 'master:youtube',
-            metricKeys: ['sample-metric'],
-            channel: 'youtube',
-            stage: 'draft',
-            detail: '8分brief保存済み',
-            sourcePath: 'pilot.ts',
-          },
-          {
             id: 'master:instagram:1',
             metricKeys: ['sample-metric'],
             channel: 'instagram',
@@ -409,13 +401,10 @@ describe('reference content portfolio', () => {
     );
     const metric = result.units[0];
 
-    expect(metric.channels).toHaveLength(12);
+    expect(metric.channels).toHaveLength(11);
     expect(
       metric.channels.find((entry) => entry.channel === 'world')?.stage
     ).toBe('blocked');
-    expect(
-      metric.channels.find((entry) => entry.channel === 'youtube')?.stage
-    ).toBe('draft');
     expect(
       metric.channels.find((entry) => entry.channel === 'instagram')?.stage
     ).toBe('draft');

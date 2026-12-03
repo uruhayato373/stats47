@@ -116,8 +116,8 @@ describe("pilot 判定ボード", () => {
 
   it("実験台帳で保留中の pilot は保留と出し、開始日・判定日は experiment_window から引く", () => {
     const spec: PilotSpec = {
-      id: "youtube",
-      title: "YouTube",
+      id: "paused-pilot",
+      title: "保留中の pilot",
       route: "SNS",
       card: "EXP-006",
       schedule: { kind: "experiment", id: "EXP-006" },
@@ -126,7 +126,7 @@ describe("pilot 判定ボード", () => {
     const experiments = [
       {
         id: "EXP-006",
-        title: "YouTube",
+        title: "保留中の pilot",
         status: "running",
         experiment_window: { start: "2026-08-23", final_measurement: "2026-10-18" },
         next_check_date: "2026-12-01",

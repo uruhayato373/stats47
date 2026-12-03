@@ -22,14 +22,11 @@ let filled = 0;
 
 {
   for (const row of nullCaptions) {
-    // platform → ディレクトリ名のマッピング
-    const platformDir = row.platform === "youtube" && row.post_type === "short"
-      ? "youtube-short" : row.platform;
+    const platformDir = row.platform;
 
     // caption.txt のパス候補
     const candidates = [
       path.join(".local/r2/sns", row.domain, row.content_key, platformDir, "caption.txt"),
-      path.join(".local/r2/sns", row.domain, row.content_key, platformDir, "shorts.txt"),
     ];
 
     for (const capPath of candidates) {

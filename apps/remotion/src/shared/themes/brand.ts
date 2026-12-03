@@ -82,10 +82,8 @@ export const CANVAS = {
   portrait: { width: 1080, height: 1920 },
   /** OGP (約1.91:1) */
   ogp: { width: 1200, height: 630 },
-  /** YouTubeサムネイル (16:9) */
-  youtube: { width: 1280, height: 720 },
-  /** YouTube 通常動画 (16:9 Full HD) */
-  youtube16x9: { width: 1920, height: 1080 },
+  /** 横型動画 (16:9 Full HD) */
+  landscapeFullHd: { width: 1920, height: 1080 },
   /** カルーセル (4:5) */
   carousel: { width: 1080, height: 1350 },
   /** 正方形 (1:1) */

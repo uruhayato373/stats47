@@ -9,7 +9,7 @@ import {
  *
  * .local/r2/sns/ranking/ 配下の全ランキングディレクトリを走査し、
  * 現行チャネルの Instagram/X/note 用素材を生成する。
- * YouTube pilot は通常動画 master-first のため本バッチで Shorts を生成せず、TikTok は撤退済み。
+ * YouTube・TikTok は撤退済みのため生成しない。
  *
  * 前提:
  *   - data.json, ranking_items.json が各ディレクトリに存在すること

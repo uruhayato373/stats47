@@ -18,7 +18,7 @@
  *   [E8] subagent 委譲 skill が共通契約を参照し、同時起動上限 3 以下か
  *   [E9] agent/skill frontmatter に YAML として危険な plain scalar が無いか
  *   [E10] Claude Code → Codex MCP と blog画像skillの入口がSSOTどおりか
- *   [E11] SNSチャネル方針 (YouTube master-first pilot / TikTok撤退) と生成経路が整合するか
+ *   [E11] SNSチャネル方針 (YouTube・TikTok撤退) と生成経路が整合するか
  *   [E12] Codex が読む生成物 (.agents/skills / .codex/agents) が .claude の SSOT と一致するか
  *         (再生成: node .claude/scripts/lib/sync-codex-mirror.cjs)
  *   [E13] 横断の方針を 4 体以上の agent 本文へ同文で写していないか (正典 rule への 1 行参照にする)
@@ -612,7 +612,6 @@ function checkSnsChannelPolicy(findings, scope) {
     batch: "apps/remotion/scripts/pipeline/render-sns-all.ts",
     bcr: "apps/remotion/scripts/pipeline/render-bar-chart-race.ts",
     compare: ".claude/skills/sns/generate-compare/reference/captions.md",
-    metrics: ".claude/skills/sns/update-sns-metrics/SKILL.md",
   };
   const relevant = Object.values(files);
   if (scope && !relevant.some((file) => scope.has(file))) return;
@@ -622,12 +621,9 @@ function checkSnsChannelPolicy(findings, scope) {
   if (!rule) return;
 
   const errors = [];
-  // 2026-09-23 オーナー判断で YouTube は「保留 (新規投稿なし)」。pilot より厳しい状態なので同じく許容する
-  if (!rule.includes("| **YouTube** | **限定 pilot**") && !rule.includes("| **YouTube** | **保留")) {
-    errors.push([files.rule, "YouTube 限定 pilot (または保留) のチャネル行が無い"]);
-  }
-  if (!rule.includes("通常動画をマスターコンテンツにする")) {
-    errors.push([files.rule, "YouTube master-first 契約が無い"]);
+  // 2026-12-03 オーナー判断で YouTube は恒久撤退 (収益化の見込みが無い)
+  if (!rule.includes("| **YouTube** | **撤退 (恒久")) {
+    errors.push([files.rule, "YouTube 恒久撤退のチャネル行が無い"]);
   }
   if (!rule.includes("| **TikTok** | **撤退 (恒久)**")) {
     errors.push([files.rule, "TikTok 恒久撤退のチャネル行が無い"]);
@@ -649,8 +645,8 @@ function checkSnsChannelPolicy(findings, scope) {
   if (bcr.includes('platform: "tiktok"')) {
     errors.push([files.bcr, "BCR の TikTok 自動生成が復活している"]);
   }
-  if (bcr && !bcr.includes('new Set(["instagram", "x"])')) {
-    errors.push([files.bcr, "BCR --platform の IG/X allowlist が無い"]);
+  if (bcr && !/new Set\(\["instagram"(, "x")?\]\)/.test(bcr)) {
+    errors.push([files.bcr, "BCR --platform の IG (/X) allowlist が無い"]);
   }
 
   const compare = readSafe(path.join(ROOT, files.compare));
@@ -658,11 +654,6 @@ function checkSnsChannelPolicy(findings, scope) {
     if (compare.includes(forbidden)) {
       errors.push([files.compare, `比較キャプションの旧出力 '${forbidden}' が復活している`]);
     }
-  }
-
-  const metrics = readSafe(path.join(ROOT, files.metrics));
-  if (metrics && (!metrics.includes("YouTube pilot") || !metrics.includes("Studio"))) {
-    errors.push([files.metrics, "YouTube pilot の Studio 手動計測契約が無い"]);
   }
 
   for (const [file, msg] of errors) {

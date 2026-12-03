@@ -31,7 +31,6 @@ export const EVIDENCE_CONTENT_ROLES = [
   "blog",
   "note",
   "kindle",
-  "youtube",
   "instagram",
   "x",
   "agent",

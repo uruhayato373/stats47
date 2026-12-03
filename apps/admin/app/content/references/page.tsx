@@ -97,7 +97,6 @@ const TARGET_LABELS: Record<string, string> = {
   '/japan': '日本全体ページ',
   '/blog': 'ブログ',
   note: 'note記事',
-  YouTube: 'YouTube動画',
   '/world（基盤完成後）': '世界比較（基盤完成後）',
 };
 
@@ -842,8 +841,8 @@ export default async function ReferenceContentPage({
           <PanelCard title="Kindle・データ商品" icon={<BanIcon />}>
             <p className="text-sm text-muted-foreground">1指標ごとに商品化せず、既存書籍への追加、無料コンテンツでの需要確認、少数の試験販売、実売確認の順で進めます。</p>
           </PanelCard>
-          <PanelCard title="YouTube・SNS" icon={<BanIcon />}>
-            <p className="text-sm text-muted-foreground">YouTubeの通常動画を基礎に、Instagram・X向け素材を作ります。TikTokは撤退済みのため再開しません。</p>
+          <PanelCard title="SNS" icon={<BanIcon />}>
+            <p className="text-sm text-muted-foreground">Instagram・X向け素材を作ります。TikTokは撤退済みのため再開しません。</p>
           </PanelCard>
           <PanelCard title="補強専用資料" icon={<BanIcon />}>
             <p className="text-sm text-muted-foreground">既存コンテンツ補強専用。単独ページ・記事・書籍への水増しを禁止します。</p>

@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 
 /**
- * SNS (TikTok, Reels, Shorts) のセーフティゾーンを可視化するオーバーレイ
+ * SNS (Reels) のセーフティゾーンを可視化するオーバーレイ
  */
 export const SafetyZoneOverlay: React.FC = () => {
     return (

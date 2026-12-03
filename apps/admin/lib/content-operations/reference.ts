@@ -87,7 +87,7 @@ export interface ReferenceThemePlanSource {
 export interface ReferenceMediaPlanSource {
   id: string;
   metricKeys: string[];
-  channel: 'blog' | 'note' | 'youtube' | 'instagram' | 'x';
+  channel: 'blog' | 'note' | 'instagram' | 'x';
   stage: 'draft' | 'ready' | 'blocked';
   detail: string;
   sourcePath: string;
@@ -115,7 +115,7 @@ export interface ReferenceContentInput {
   /** ID 台帳の公開済み note が扱った指標 (指標 → note 記事 key) */
   notePublishedMetrics?: Record<string, string[]>;
   /** ID 台帳の公開済み SNS の投稿が扱った指標 (展開先 → 指標 → 投稿 ID)。台帳は data/sns/posts.json から作る */
-  snsPostedMetrics?: Partial<Record<'x' | 'instagram' | 'youtube', Record<string, number[]>>>;
+  snsPostedMetrics?: Partial<Record<'x' | 'instagram', Record<string, number[]>>>;
   /** ブログの候補キューの未着手の候補 (data/blog/topic-queue.json) */
   blogTopicQueue?: Array<{ topicKey: string; metricKeys: string[] }>;
   surveys?: Array<{ id: string }>;
@@ -136,7 +136,6 @@ export const REFERENCE_PRODUCTION_CHANNELS = [
   'blog',
   'note',
   'kindle',
-  'youtube',
   'instagram',
   'x',
 ] as const satisfies readonly ReferenceProductionChannelDTO[];
@@ -154,7 +153,6 @@ export const REFERENCE_PRODUCTION_CHANNEL_LABELS: Record<
   blog: 'ブログ記事',
   note: 'note記事',
   kindle: 'Kindle書籍',
-  youtube: 'YouTube動画',
   instagram: 'Instagram投稿',
   x: 'X投稿',
 };
@@ -222,7 +220,7 @@ function finalizeChannels(
         return coverage('note', 'integrated', noteKeys.map((noteKey) => `note:${noteKey}`), 'ID 台帳に公開済みの note 記事あり');
       }
     }
-    if (channel.channel === 'x' || channel.channel === 'instagram' || channel.channel === 'youtube') {
+    if (channel.channel === 'x' || channel.channel === 'instagram') {
       const postIds = input.snsPostedMetrics?.[channel.channel]?.[key] ?? [];
       if (postIds.length > 0) {
         return coverage(channel.channel, 'integrated', postIds.map((id) => `sns:${id}`), 'ID 台帳に公開済みの投稿あり');
@@ -304,7 +302,6 @@ function contextTargetPaths(
   if (roles.includes('japan')) targets.push('/japan');
   if (roles.includes('blog')) targets.push('/blog');
   if (roles.includes('note')) targets.push('note');
-  if (roles.includes('youtube')) targets.push('YouTube');
   if (geoScopes.includes('world')) targets.push('/world（基盤完成後）');
   return unique(targets);
 }
@@ -402,7 +399,7 @@ function buildContextGroups(
 function mediaCoverage(
   input: ReferenceContentInput,
   key: string,
-  channel: 'blog' | 'note' | 'youtube' | 'instagram' | 'x'
+  channel: 'blog' | 'note' | 'instagram' | 'x'
 ): ReferenceChannelCoverageDTO | null {
   const plans = (input.mediaPlans ?? []).filter(
     (plan) => plan.channel === channel && plan.metricKeys.includes(key)
@@ -572,7 +569,6 @@ export function buildReferenceContentPortfolio(
     const siteReady = Boolean(metric?.active);
     const blogMedia = mediaCoverage(input, key, 'blog');
     const noteMedia = mediaCoverage(input, key, 'note');
-    const youtube = mediaCoverage(input, key, 'youtube');
     const instagram = mediaCoverage(input, key, 'instagram');
     const x = mediaCoverage(input, key, 'x');
 
@@ -722,27 +718,13 @@ export function buildReferenceContentPortfolio(
             [],
             '1指標1冊にせず、需要確認済みの既存書籍ポートフォリオだけへ採択'
           ),
-      youtube ??
-        (roles.includes('youtube')
-          ? coverage(
-              'youtube',
-              'blocked',
-              [],
-              'YouTube試行企画の採択枠が無いため停止'
-            )
-          : coverage(
-              'youtube',
-              'not-applicable',
-              [],
-              '基礎となる通常動画が未採択'
-            )),
       instagram ??
         (roles.includes('instagram')
           ? coverage(
               'instagram',
               'blocked',
               [],
-              '基礎となる通常動画の確定前は派生しない'
+              '投稿企画が未採択のため停止'
             )
           : coverage(
               'instagram',
@@ -756,7 +738,7 @@ export function buildReferenceContentPortfolio(
               'x',
               'blocked',
               [],
-              '基礎となる通常動画の確定前は派生しない'
+              '投稿企画が未採択のため停止'
             )
           : coverage('x', 'not-applicable', [], '基礎コンテンツが未採択')),
     ];

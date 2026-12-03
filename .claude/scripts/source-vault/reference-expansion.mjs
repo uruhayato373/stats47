@@ -10,7 +10,7 @@
  *                                             記録を 1 件足す (検査に通ったものだけ書く)
  *   check                                     展開記録の Schema・企画の実在・展開先・ページ ID を検査する (PR・pre-commit)
  *
- * 展開先: ranking survey theme area japan blog note x instagram youtube。
+ * 展開先: ranking survey theme area japan blog note x instagram。
  * ページ ID: data/content の id 体系 (blog:<slug>・note:<記事key>・sns:<投稿ID>・theme:<key>・area-theme:<code>:<theme> など)。
  */
 import fs from 'node:fs';

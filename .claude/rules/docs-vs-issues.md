@@ -246,7 +246,7 @@ Claude Code は `CLAUDE.md` と、`.claude/rules/*.md` のうち frontmatter `pa
 | `blog-data-schema.md` | ブログ data/*.json の統一 schema・3 点セット系譜・wave 命名 | 同上 |
 | `blog-svg-chart-standards.md` | ブログ SVG チャート (svg-builder カタログ・サイズ gate) | packages/svg-builder・contents/blog data |
 | `chart-image-copy.md` | 4媒体の統計画像内テキスト最小化・冗長説明の再混入防止 | admin型見本・Remotion・svg-builder・画像生成 |
-| `sns-content-standards.md` | SNS 投稿 (X/IG/YouTube pilot/note) の企画・生成・投稿・計測。管理コンソールは `npm run admin` (skill `/admin-console`) | scripts/sns・skills/sns・apps/remotion・admin |
+| `sns-content-standards.md` | SNS 投稿 (X/IG/Threads/note) の企画・生成・投稿・計測。管理コンソールは `npm run admin` (skill `/admin-console`) | scripts/sns・skills/sns・apps/remotion・admin |
 | `buzz-map-standards.md` | 日本地図×統計のバズカード (型A〜E・spec・カタログ) | remotion buzz-map・skills/sns/buzz-map |
 | `analytics-event-standards.md` | GA4 計装イベント追加・変更 (custom dimension 登録台帳) | apps/web/src/lib/analytics |
 | `admin-ui.md` | 管理画面 apps/admin の UI 規約 (Tailwind v4・shadcn 公式部品・組み立て部品・parity/debt 検査) | apps/admin・scripts/admin-ui |

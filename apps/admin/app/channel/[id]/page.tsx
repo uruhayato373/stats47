@@ -239,7 +239,7 @@ export default async function SnsPostPage({ params }: { params: Promise<{ id: st
         )}
       </PanelCard>
 
-      <PanelCard title="関連投稿" icon={<LinkIcon />} description="YouTube マスターと派生 (parent_post_id)、同じ題材の他媒体投稿">
+      <PanelCard title="関連投稿" icon={<LinkIcon />} description="親の投稿と派生 (parent_post_id)、同じ題材の他媒体投稿">
         <Stack gap="sm">
           {related.parent ? (
             <p className="m-0 text-sm">親: <PostLink post={related.parent} /></p>

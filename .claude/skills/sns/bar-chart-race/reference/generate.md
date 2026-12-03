@@ -158,4 +158,3 @@ DISTINCT year_code: `Object.keys(byYear).sort()`
 
 - `.local/r2/sns/bar-chart-race/<rankingKey>/config.json` — 設定ファイル
 - `.local/r2/sns/bar-chart-race/<rankingKey>/data.json` — フレームデータ
-- `.local/r2/sns/ranking/<rankingKey>/youtube/shorts.json` — 既存ランキングの hookText 参考

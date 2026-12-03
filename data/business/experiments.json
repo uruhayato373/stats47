@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T05:24:55.472Z",
+  "updated_at": "2026-12-03T06:42:15.491Z",
   "experiments": [
     {
       "id": "EXP-001",
@@ -381,12 +381,12 @@
         "youtube_current_baseline": null,
         "youtube_baseline_note": "OAuth/APIは撤去済み。pilot開始時にYouTube Studioでチャンネル状態と直近28日中央値を人間が記録する。"
       },
-      "status": "paused",
+      "status": "abandoned",
       "created_at": "2026-08-22T21:39:54.195Z",
       "started_at": "2026-08-22T21:39:54.198Z",
       "result": null,
       "learnings": null,
-      "closed_at": null,
+      "closed_at": "2026-12-03T06:42:15.491Z",
       "actions": [
         "[done] 恒久撤退を限定pilotへ変更し、rules/docs/agent/skill/admin/R2保持のSSOTをmaster-firstで統一",
         "[done] 旧Remotion一括レンダからYouTube Shorts/TikTok生成を除外し、BCRをIG/X限定にした",
@@ -421,6 +421,11 @@
           "date": "2026-12-03T00:00:00.000Z",
           "action": "status_backfilled",
           "summary": "状態モデルに paused を足したので、2026-09-23 からの保留を status に反映した。続けるか打ち切るかはオーナー判断 (判定日 2026-12-01 を過ぎている)。"
+        },
+        {
+          "date": "2026-12-03T06:42:15.491Z",
+          "action": "abandoned",
+          "note": "2026-12-03 オーナー決定: YouTube は収益化の見込みが立たないので完全撤退する"
         }
       ],
       "experiment_window": {
