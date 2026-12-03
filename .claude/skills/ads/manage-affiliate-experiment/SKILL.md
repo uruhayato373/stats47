@@ -71,11 +71,13 @@ co_agents: [improvement-triage, ga4-analyst]
 
 ### observe — 進行状況を確認する
 
-`affiliate-operations-latest.json` の `experiments` を読む (週次 CI が自動更新)。手動更新は
+`affiliate-operations-latest.json` の `experiments` を読む (週次 CI は 2026-12-03 に廃止。生成は 2026-11-28 で凍っている)。更新は
 `node .claude/scripts/ads/fetch-affiliate-ga4.cjs 28` (要 GA4 鍵) → `build-affiliate-operations-state.ts`。
 
-`portfolioPilot: true` の実験は `data/affiliate/affiliate-experiment-history.csv` に
-非重複の確定7日 variant値を蓄積し、`affiliate-pilot-readiness-latest.json` が開始日以後を累積する。
+`portfolioPilot: true` の実験の `data/affiliate/affiliate-experiment-history.csv` と `affiliate-pilot-readiness-latest.json` は、
+週次 CI の廃止 (2026-12-03) で 2026-11-28 から更新されない (履歴として残す。pilot の状態を作る
+`build-affiliate-pilot-state.ts` と履歴を追記する `append-ga4-affiliate-history.mjs` も削除した)。pilot を再開するときは、先にこれらを作り直す。
+以下は pilot の手順の記録。
 最新7日 snapshot だけを合算値とみなさない。sample・最短期間に到達したら、勝者を決めず次の露出停止へ進む。
 
 ### mature — portfolio pilot の露出を止めて成果を成熟させる

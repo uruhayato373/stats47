@@ -2,7 +2,6 @@
   "version": 1,
   "exceptions": [
     { "type": "continue-on-error", "path": ".github/workflows/affiliate-dashboard-refresh.yml", "count": 1, "owner": "affiliate-manager", "reason": "state publication must run after audit collection", "expiresAt": "2026-12-31" },
-    { "type": "continue-on-error", "path": ".github/workflows/affiliate-ga4-weekly.yml", "count": 1, "owner": "ga4-analyst", "reason": "independent affiliate providers continue after one provider failure", "expiresAt": "2026-12-31" },
     { "type": "continue-on-error", "path": ".github/workflows/backlog-loop-daily.yml", "count": 1, "owner": "backlog-processor", "reason": "failure evidence must reach the backlog ledger", "expiresAt": "2026-12-31" },
     { "type": "continue-on-error", "path": ".github/workflows/data-refresh.yml", "count": 3, "owner": "data-ingester", "reason": "independent datasets preserve partial refresh evidence", "expiresAt": "2026-12-31" },
     { "type": "continue-on-error", "path": ".github/workflows/deploy-workers.yml", "count": 3, "owner": "devops-runner", "reason": "post-deploy observations do not mask deploy result", "expiresAt": "2026-12-31" },

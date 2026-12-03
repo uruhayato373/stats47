@@ -36,7 +36,7 @@ if [ "$(cat .local/measurement-lock-hash 2>/dev/null)" != "$LOCK_HASH" ]; then
 fi
 
 export DOTENV_CONFIG_PATH="$PROJECT_DIR/.env.local"
-export R2_PUBLIC_FETCH_URL="https://storage.stats47.jp"
+export R2_PUBLIC_FETCH_URL="${R2_PUBLIC_FETCH_URL:-$(node --input-type=module -e 'import { R2_PUBLIC_ORIGIN } from "./packages/r2-storage/mirror/r2-keys.mjs"; process.stdout.write(R2_PUBLIC_ORIGIN)')}"
 export GEMINI_TEXT_MODEL="gemini-3.5-flash-lite"
 export NODE_OPTIONS="--conditions react-server"
 RUN_ID="mac-$(date +%Y%m%d-%H%M%S)"

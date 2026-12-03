@@ -26,7 +26,7 @@ custom dimensionの登録待ちは `.claude/rules/analytics-event-standards.md`�
 | GSC URL Inspection | API + Actions | 現状維持 | `fetch-metrics-weekly.yml` の url-inspection job |
 | GSC property 存在・権限監査 | API | API-only CIへ統合 | `audit-gsc.mjs`を再利用 |
 | GA4 週次 snapshot | Data API + Actions | 現状維持 | `fetch-metrics-weekly.yml` |
-| affiliate GA4 集計 | Data API + Actions | 現状維持 | `affiliate-ga4-weekly.yml` |
+| affiliate GA4 集計 | Data API + Actions | 廃止 (2026-12-03・アフィリエイト広告の停止に伴い workflow を削除) | `fetch-affiliate-ga4.cjs` は手動実行用に残す |
 | GA4 property / stream 監査 | Playwright | Admin APIへ移行 | property IDとstats47.jpを照合 |
 | GA4 custom dimensions 監査 | Playwright | Admin APIへ移行 | 台帳との突合は既存pure関数を再利用 |
 | GA4 custom dimension / key event 作成 | Playwright | Admin API + 承認付き手動Workflow | `analytics.edit`、1承認 最大10件 |

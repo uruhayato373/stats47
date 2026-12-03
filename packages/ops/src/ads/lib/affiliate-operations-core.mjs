@@ -313,7 +313,7 @@ export function buildRecommendedActions({ measurementGate, coverage, directPlace
     actions.push({
       id: "fix-measurement-gate",
       reason: measurementGate.reasons.join(", "),
-      command: "gh workflow run affiliate-ga4-weekly.yml / GA4 custom dimension 登録 (rules §6)",
+      command: "node .claude/scripts/ads/fetch-affiliate-ga4.cjs --weekly-finalized (週次 CI は 2026-12-03 に廃止) / GA4 custom dimension 登録 (rules §6)",
     });
   }
   if ((directPlacements?.orphaned ?? []).length > 0 || (directPlacements?.missingDisclosure ?? []).length > 0) {

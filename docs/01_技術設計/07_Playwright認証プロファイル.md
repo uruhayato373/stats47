@@ -53,7 +53,7 @@ product code、対応format、scope、必要roleまで確認する。
 **Playwright 自体は CI で動く。** `pr-quality-check.yml` と `post-deploy-smoke.yml` が `ubuntu-latest`（GitHub ホストランナー）で実行している。ただし**ログインが要る取得は CI で行わない** (2026-10-20 オーナー判断)。認証付き計測の CI 実行 (`authenticated-measurement.yml`)・補完起動・CI 再ログインと、セッション・ID/PW を持たせていた Secrets は撤去した。セッションを CI へ移送すると KDP などが毎回入り直しを求めて失敗し、そのたびにオーナーの手が止まっていたためである。
 
 - **セルフホストランナーは本 repo では使えない。** stats47 は PUBLIC で、GitHub 公式が「セルフホストランナーは private repository のみ推奨。public repository の fork が危険なコードをランナー上で実行しうる」と警告している。
-- CI に残るのは、Mac が保管庫へ書いた証跡を読む復元 (`restore.mjs`。`affiliate-ga4-weekly.yml` と `fetch-metrics-weekly.yml`) だけで、そのための Secret は `MEASUREMENT_VAULT_KEY` と R2 の資格情報である。CI は保管庫へ書かない (`vault.mjs` が Mac の定期実行以外の書き込みを止める)。
+- CI に残るのは、Mac が保管庫へ書いた証跡を読む復元 (`restore.mjs`。`fetch-metrics-weekly.yml`。もう 1 つの `affiliate-ga4-weekly.yml` は 2026-12-03 に削除した) だけで、そのための Secret は `MEASUREMENT_VAULT_KEY` と R2 の資格情報である。CI は保管庫へ書かない (`vault.mjs` が Mac の定期実行以外の書き込みを止める)。
 
 ### Macでの認証付き計測
 

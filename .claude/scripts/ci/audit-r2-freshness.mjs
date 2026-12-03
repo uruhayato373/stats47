@@ -36,11 +36,6 @@ export const WATCHED = [
     why: "blog-auto-publish.yml (公開のたび)。止まると新規記事が一覧に出ない",
   },
   {
-    key: "state/ads/ga4-affiliate/latest.json",
-    maxAgeDays: 10,
-    why: "affiliate-ga4-weekly.yml (週次+翌日再取得)。古いと収益施策のeffectを判定できない",
-  },
-  {
     key: "state/page-quality/screenshots/latest/index.json",
     maxAgeDays: 10,
     why: "quality-suite-weekly.yml の page-quality job (週次)。止まると翌週のスクショ比較元と UI 確認が古いまま",

@@ -77,7 +77,7 @@ node .claude/scripts/ads/normalize-a8-csv.mjs --latest
 - **正規化は download に成功した run にだけ流す。** 失敗した run (`status=incomplete`) を normalize すると
   a8-report-log.json の期間が null に上書きされる (2026-09-27 実測)。
 - 毎週土曜の Mac の取得 (`scripts/scheduled/measurement-collect-local.sh`。2026-10-20 に CI から移した) はサイト別集計だけを取り、結果は暗号化保管庫に置く。
-  git への反映は週次 `affiliate-ga4-weekly.yml` の restore + commit-back。案件別明細はローカルの本手順で取る。
+  git への反映 (週次 `affiliate-ga4-weekly.yml` の restore + commit-back) は、アフィリエイト広告の停止に伴い 2026-12-03 に廃止した。必要なら `node .claude/scripts/measurement/restore.mjs a8 --if-activated` で手元に取り出す。案件別明細はローカルの本手順で取る。
 
 ## トラブル時
 

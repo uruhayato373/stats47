@@ -107,26 +107,20 @@ node .claude/scripts/ads/fetch-affiliate-ga4.cjs \
 
 > ⚠ **2 つの前提** (満たさないと内訳が取れない):
 > 1. **GA4 鍵**: `stats47-*.json` がリポジトリルートに必要。**鍵はローカルに置かず、実測は GitHub Actions で行う**
->    (2026-09-14 オーナー決定: API key は CI 限定) → `.github/workflows/affiliate-ga4-weekly.yml`
->    (週次 cron + `workflow_dispatch`)。シークレット `GOOGLE_SERVICE_ACCOUNT_KEY_JSON` を鍵ファイルに
->    復元して `fetch-affiliate-ga4.cjs` を実行し、**生 snapshot は R2 `state/ads/ga4-affiliate/`
->    (`<date>.json` / `latest.json` / `index.json`) へ push、git には週次集約
->    `data/affiliate/ga4-affiliate-history.csv` (`append-ga4-affiliate-history.mjs`) だけを commit-back する**。
->    ローカルで生 snapshot が要るときは `npm run state:pull -- ads/ga4-affiliate` (公開 URL・認証不要) で
->    `data/affiliate/live/ga4-affiliate/` に取得する (gitignore 済み)。CIの運用経路は確定7日だけを受理し、
->    日曜22:00 JSTに本実行、月曜22:00 JSTに同じ窓を自動再取得する。T14d / T28d はhistory.csvの
->    非重複2週 / 4週で判定する。R2 object/indexのread-back、develop上の確定7日履歴行、measurementGateを全て検証し、
->    schedule失敗は即時Issueへupsert、月曜の復旧成功で自動closeする。
->    `workflow_dispatch` は7日間の `start_date` / `end_date` を同時指定できる。過去期間のbackfillは
->    日付objectへ追加するがR2 `latest.json` を巻き戻さず、運用アラートの復旧判定にも使わない。
+>    (2026-09-14 オーナー決定: API key は CI 限定)。**週次の CI `.github/workflows/affiliate-ga4-weekly.yml` は、
+>    アフィリエイト広告が全ページで止まった (2026-11-12) ため 2026-12-03 のオーナー決定で削除した**。
+>    最後の確定7日は 2026-11-28 で、`data/affiliate/ga4-affiliate-history.csv` と
+>    `affiliate-operations-latest.json` はその時点で凍っている (履歴として残す)。R2 `state/ads/ga4-affiliate/`
+>    の既存 object も残る (`npm run state:pull -- ads/ga4-affiliate` で `data/affiliate/live/ga4-affiliate/` に取得できる)。
+>    広告を再開するときは、先にこの節を直して週次の取得を作り直す。履歴 CSV へ追記する
+>    `append-ga4-affiliate-history.mjs` も同時に削除した。
 > 2. **custom dimension 登録**: `affiliate_vertical` / `affiliate_category` / `link_position` を GA4 管理画面で
 >    イベントスコープのカスタムディメンションとして登録済みでないと内訳が引けない (登録手順の正典:
 >    `.claude/rules/affiliate-ads-standards.md` §6)。未登録時はスクリプトが `eventName` 単位の総数に
 >    フォールバックする (内訳は登録後に再取得)。
 
-> 注: 外部連携トークンは `actions:write` を持たず `workflow_dispatch` を起動できない (403) ことがある。
-> その場合は週次 cron の自動実行を待つか、`gh` の使えるローカルから dispatch する
-> (`.claude/rules/branch-workflow.md` の実行環境判定)。
+> 注: 週次の CI は 2026-12-03 に廃止したので、`workflow_dispatch` で起動する経路は無い。
+> 取得が要るときは、GA4 鍵のある環境で上のコマンドを手で実行する。
 
 ### Step 3: CTR 集計 + 弱枠特定
 

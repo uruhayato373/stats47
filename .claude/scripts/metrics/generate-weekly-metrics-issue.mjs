@@ -237,7 +237,7 @@ function revenueSection(week) {
     if (ageDays > REVENUE_SOURCE_MAX_AGE_DAYS) {
       lines.push(
         `- アフィリエイト: **判定不能**（最終観測 ${latestAff.date} / ${ageDays} 日前。` +
-          `上限 ${REVENUE_SOURCE_MAX_AGE_DAYS} 日。週次 cron affiliate-ga4-weekly.yml を確認する）`,
+          `上限 ${REVENUE_SOURCE_MAX_AGE_DAYS} 日。週次の GA4 取得 affiliate-ga4-weekly.yml は 2026-12-03 に廃止済みで、アフィリエイト広告も停止中）`,
       );
     } else {
       lines.push(

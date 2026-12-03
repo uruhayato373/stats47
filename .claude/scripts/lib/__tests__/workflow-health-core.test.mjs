@@ -401,15 +401,8 @@ test('実在の workflow で scheduled 判定が妥当な件数になる', async
 
 // ── workflow の配線 ──────────────────────────────────────────────────────────
 
-// 監査の配線 (cron・鮮度・アフィリエイト・認証付き計測のどれかが異常なら失敗) は、2026-10-26 に週次レビューへ移した
+// 監査の配線 (cron・鮮度・認証付き計測のどれかが異常なら失敗) は、2026-10-26 に週次レビューへ移した
 // 台本 ci-health.sh の振る舞いテスト (.claude/scripts/management/__tests__/weekly-audits.test.mjs) が持つ。
-
-test('R2鮮度監査がaffiliate GA4 latestを公開read pathから監視する', async () => {
-  const { WATCHED } = await import('../../ci/audit-r2-freshness.mjs');
-  const target = WATCHED.find((entry) => entry.key === 'state/ads/ga4-affiliate/latest.json');
-  assert.ok(target, 'affiliate GA4 latestがR2鮮度監査から漏れている');
-  assert.equal(target.maxAgeDays, 10);
-});
 
 test('findSupersededDispatches: ジョブ 0 件で取り消された手動起動を拾い、後の成功・ジョブあり・窓の外・schedule は拾わない', async () => {
   const { findSupersededDispatches } = await import('../workflow-health-core.mjs');

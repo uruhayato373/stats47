@@ -117,15 +117,15 @@ export const R2_KEY_CLASSES: readonly R2KeyClassRule[] = [
 
   // ── CI が書く観測 state。git には週次集約だけ ──
   row(P, "state/", "CI が書く観測 state の日付 snapshot (PSI・page-quality・広告計測など)", "authoritative", "ci",
-    ["affiliate-ga4-weekly.yml", "fetch-metrics-weekly.yml", "quality-suite-weekly.yml"],
+    ["fetch-metrics-weekly.yml", "quality-suite-weekly.yml"],
     `${DESIGN} 削除ポリシー state/ (CI が書く観測 state の生 snapshot)`),
   // state-publish.mjs の規約の domain は latest.json が最新の日付 snapshot の写し、index.json が object 一覧。
   // 日付 snapshot から作り直せる。page-quality の latest.json は唯一の写しなのでここに入れない。
   row(P, "state/psi/", "PSI 計測の latest.json・index.json (日付 snapshot の写しと一覧)", "regenerable", "ci", ["fetch-metrics-weekly.yml"],
     ".claude/scripts/lib/state-publish.mjs 冒頭 (latest.json・index.json は日付 snapshot から作る)",
     /^state\/psi\/(latest|index)\.json$/),
-  row(P, "state/ads/ga4-affiliate/", "GA4 アフィリエイト計測の latest.json・index.json (日付 snapshot の写しと一覧)", "regenerable", "ci", ["affiliate-ga4-weekly.yml"],
-    "affiliate-ga4-weekly.yml (latest.json は日付 snapshot の写し、index.json は一覧)",
+  row(P, "state/ads/ga4-affiliate/", "GA4 アフィリエイト計測の latest.json・index.json (日付 snapshot の写しと一覧)", "regenerable", "ci", ["affiliate-ga4-weekly.yml (停止 2026-12-03・アフィリエイト広告の停止に伴い workflow を削除。既存 object は残る)"],
+    "affiliate-ga4-weekly.yml (停止 2026-12-03。latest.json は日付 snapshot の写し、index.json は一覧)",
     /^state\/ads\/ga4-affiliate\/(latest|index)\.json$/),
 
   // ── 原典ミラー・動画 (作り直せるとの記載なし) ──

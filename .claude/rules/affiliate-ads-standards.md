@@ -377,7 +377,7 @@ state と二重 SSOT になり、**表側が実態から乖離した** (2026-08-
 | compliance 監査 (孤立配置 / PR 表記 / 台帳未登録タグ) | `affiliate-manager` (skill `/audit-affiliate-compliance`、週次 CI `affiliate-dashboard-refresh.yml`) |
 | 関連性監査 (記事意図 / survey / tag / 明示policy) | `affiliate-manager` (skill `/audit-affiliate-relevance`、同週次 CI) |
 | クリエイティブ A/B 実験 (plan/start/observe/decide/close) | `affiliate-manager` (skill `/manage-affiliate-experiment`。勝者の自動反映は禁止) |
-| 集約状態 (`affiliate-operations-latest.json`) の生成・計測ゲート判定 | 決定的スクリプト `build-affiliate-operations-state.ts` (週次 CI `affiliate-ga4-weekly.yml`) |
+| 集約状態 (`affiliate-operations-latest.json`) の生成・計測ゲート判定 | 決定的スクリプト `build-affiliate-operations-state.ts` (手動実行。週次 CI `affiliate-ga4-weekly.yml` は広告停止に伴い 2026-12-03 に削除したので、`affiliate-operations-latest.json` は 2026-11-28 の生成で凍っている) |
 | サイズ / vertical 規約の enforcement | `affiliate-manager` (audit `--check-size` + export validation + pre-commit §6.7/6.8) |
 | imp / click / CTR の実測値取得 | `ga4-analyst` (分析は `affiliate-manager`) |
 | effect/* 判定・改善ログ status | `improvement-triage` |

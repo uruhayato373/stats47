@@ -1,8 +1,8 @@
 name: 📊 Refresh Affiliate Inventory & Compliance
 
 # アフィリエイト在庫の棚卸し JSON と直接配置 compliance snapshot を再生成し、
-# artifact と job summary に残す (週次運用ループの前半。後半 = GA4 + 集約 state は
-# affiliate-ga4-weekly.yml が 1 時間後に実行)。
+# artifact と job summary に残す。(後半だった GA4 + 集約 state の週次 workflow
+# affiliate-ga4-weekly.yml は、アフィリエイト広告の停止に伴い 2026-12-03 に削除した)
 #
 # - SSOT (台帳 affiliate.ads・affiliate.offer-profiles・affiliate.direct-placements と読み込み口) が変わったら自動で state を同期
 # - 週次 cron で棚卸し snapshot を artifact として残す

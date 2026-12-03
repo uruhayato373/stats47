@@ -97,7 +97,7 @@ export function evaluateGuards({ thresholds, affiliateCsv, asof }) {
     failures.push({
       id: "affiliate-observation-missing",
       title: "アフィリエイト観測ファイルが無い",
-      detail: `\`${AFFILIATE_HISTORY}\` が存在しない。週次 cron \`affiliate-ga4-weekly.yml\` を確認する。`,
+      detail: `\`${AFFILIATE_HISTORY}\` が存在しない。週次の GA4 取得 \`affiliate-ga4-weekly.yml\` は 2026-12-03 に廃止済み (アフィリエイト広告の停止)。`,
     });
     return failures;
   }
@@ -123,8 +123,8 @@ export function evaluateGuards({ thresholds, affiliateCsv, asof }) {
       id: "affiliate-observation-stale",
       title: `アフィリエイト観測が ${ageDays} 日古い (上限 ${maxAge} 日)`,
       detail:
-        `最終観測 ${latest.date}。週次 cron \`affiliate-ga4-weekly.yml\` の GA4 取得か ` +
-        `commit-back が止まっている可能性が高い。この状態では週次収益 (NSM) の ` +
+        `最終観測 ${latest.date}。週次の GA4 取得 \`affiliate-ga4-weekly.yml\` は 2026-12-03 に廃止済み ` +
+        `(アフィリエイト広告の停止)。この状態では週次収益 (NSM) の ` +
         `アフィリエイト項目が「判定不能」になり、施策の effect 判定もできない。`,
     });
   }

@@ -18,12 +18,6 @@ const script = (id) => readFileSync(join(ROOT, DIR, `${id}.sh`), "utf8");
 const FAKE = `#!/usr/bin/env bash
 echo "$(basename "$0") $*" >> "$CALLS"
 if [ -n "\${FAIL_ON:-}" ] && [[ "$*" == *"$FAIL_ON"* ]]; then exit 1; fi
-if [ "$(basename "$0")" = gh ]; then
-  case "$1 $2" in
-    "run list") [ -n "\${GH_NO_RUN:-}" ] || echo 123 ;;
-    "run download") while [ $# -gt 0 ]; do [ "$1" = --dir ] && { mkdir -p "$2"; echo '{}' > "$2/affiliate-portfolio-latest.json"; }; shift; done ;;
-  esac
-fi
 if [ "$(basename "$0")" = node ] && [ "$1" = -e ]; then echo 0; fi
 exit 0
 `;
@@ -86,18 +80,14 @@ test("ランキング整合: 公開データ契約・計算型 ranking・再取�
   }
 });
 
-test("CI の健全性: 監査がどれか 1 つでも異常なら exit 1。成果物が無くても認証付き計測の検査は走る", () => {
+test("CI の健全性: 監査がどれか 1 つでも異常なら exit 1。認証付き計測の検査も走る", () => {
   assert.equal(runScript("ci-health").status, 0);
-  for (const failOn of ["workflow-catalog", "audit-r2-freshness", "check-affiliate-portfolio-freshness", "audit-superseded-dispatches", "measurement/health.mjs"]) {
+  for (const failOn of ["workflow-catalog", "audit-r2-freshness", "audit-superseded-dispatches", "measurement/health.mjs"]) {
     assert.equal(runScript("ci-health", { FAIL_ON: failOn }).status, 1, `${failOn} の異常が伝わらない`);
   }
-  const noArtifact = runScript("ci-health", { GH_NO_RUN: "1" });
-  assert.equal(noArtifact.status, 1, "アフィリエイトの成果物が無いのに通った");
-  assert.match(noArtifact.calls, /measurement\/health\.mjs --check/, "成果物が無いと認証付き計測の検査が飛ぶ");
+  assert.match(runScript("ci-health").calls, /measurement\/health\.mjs --check/, "認証付き計測の検査が走らない");
   // cron の健全性は workflow の手元の写し (.local/ci/workflows.json) と同じ実行で判定し、異常があれば exit 1 にする
   assert.match(script("ci-health"), /workflow-catalog\.mjs --strict/);
-  // 手動の backfill の成果物で週次の成功を偽装しない
-  assert.match(script("ci-health"), /gh run list --workflow affiliate-ga4-weekly\.yml --event schedule --status success/);
 });
 
 test("ブログ是正キュー: 縮小専用ラチェット 3 種と散布図の検査を持ち、増えた queue は HEAD に戻す", () => {

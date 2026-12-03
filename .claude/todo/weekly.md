@@ -35,7 +35,7 @@ W47 のレビューの「来週への申し送り」43 件を照合した。
 | GSC 画面の session_missing と URL Inspection の古さ | `GSC-SOURCE-FRESHNESS-01` | **Must 2** |
 | URL Inspection の結果コミットの rebase の衝突 | `CI-TOOLING-FOLLOWUP-03` | Must 2 の ① に併せる |
 | `effect-target-ratchet` の想定効果値の欠け | 見送り | 受け皿のカードが無い (起票待ち)。12-05 のレビュー入力の検査で再び FAIL になれば、improvement-triage に想定効果値を登録してもらう |
-| `affiliate-ga4-weekly` 8 回連続の失敗・#1207 | `AFF-GA4-WEEKLY-GATE-01` / `AFFILIATE-MEASUREMENT-GATE-A8-01` | Should 3 |
+| `affiliate-ga4-weekly` 8 回連続の失敗・#1207 (2026-12-03 に workflow を削除。#1207 はオーナーが閉じる) | `AFF-GA4-WEEKLY-GATE-01` / `AFFILIATE-MEASUREMENT-GATE-A8-01` | Should 3 |
 | `quality-suite-weekly` 4 回連続の失敗 | `QUALITY-SUITE-WEEKLY-RED-01` | Could 1 (期日 11-30) |
 | ASP の巡回が 5 週失敗 | `AFF-SCOUT-OFFER-PROFILE-01` | 見送り (ログイン待ち。アフィリエイトは維持の領域) |
 | ranking-integrity の取得失敗と recipe.drift | `RANKING-INTEGRITY-VIOLATIONS-1124-01` | 見送り (承認待ち。データ領域で重点外) |
@@ -84,7 +84,7 @@ W48 は 11-29 まで続く。11-28 時点の checkbox とカードの記録か�
 | 家計調査の要修正 2 件と一括反映の範囲 (W48 Must 2) | Must | 完了 | checkbox。家計調査の反映は 11-22 の #1296 で本番に出て、観測は `KAKEI-REFLECT-EFFECT-01` へ |
 | テーマページのチャートの説明を出典の Sheet へ寄せる (W48 Must 3) | Must | 完了 | 11-22 に 24 章を寄せ終えてカードを閉じた。残りの地図の章は `UI-FOLLOWUP-02` |
 | 県別の市区町村ランキングの 4 週記録 `MUNI-PREF-RANKING-OBS-01` | Should | 未達 | 期日 11-26 を過ぎた。記録なし |
-| `affiliate-ga4-weekly` の失敗の原因 `AFF-GA4-WEEKLY-GATE-01` | Should | 一部 | 11-24 に原因 (A8 の取得が site-summary だけ) を直した。11-28 の取得の後の run の成否は未確認 |
+| `affiliate-ga4-weekly` の失敗の原因 `AFF-GA4-WEEKLY-GATE-01` | Should | 一部 | 11-24 に原因 (A8 の取得が site-summary だけ) を直した。11-28 の取得の後の run の成否は未確認 → 2026-12-03 に workflow を削除したので確認不要 |
 | AdSense のユニット数のデプロイ日 `ADSENSE-FORMAT-BY-PAGE-01` | Should | 完了 | 11-12〜11-13 のデプロイ。ベースライン窓の後で矛盾なし |
 | 無人のレビューを計測の完了まで待たせる `CI-TOOLING-FOLLOWUP-03` | Could | 完了 | 11-23 に SKILL に待つ手順が入った。11-28 は CI の run の後に収集した |
 | 日次収益の明細が空の原因 `NSM-REVENUE-INPUTS-01` | Could | 完了 | 11-24 に原因 (認証待ち・明細の実装前) をカードに記録 |
@@ -118,7 +118,7 @@ W48 は 11-29 まで続く。11-28 時点の checkbox とカードの記録か�
 ## 前週からの持ち越し
 
 - [ ] **県別の市区町村ランキングの 4 週記録** — 元: W48 Should 1 (`MUNI-PREF-RANKING-OBS-01`) → 今週 Should 1
-- [ ] **`affiliate-ga4-weekly` の run の成否の確認** — 元: W48 Should 2 (`AFF-GA4-WEEKLY-GATE-01`) → 今週 Should 3
+- [x] **`affiliate-ga4-weekly` の run の成否の確認 (2026-12-03 に workflow を削除したので不要)** — 元: W48 Should 2 (`AFF-GA4-WEEKLY-GATE-01`) → 今週 Should 3
 
 ## 改善ログ pending (今週着手対象)
 
@@ -161,7 +161,7 @@ W48 は 11-29 まで続く。11-28 時点の checkbox とカードの記録か�
 
 - [ ] **県別の市区町村ランキングの 4 週記録を取る** [S] — `MUNI-PREF-RANKING-OBS-01`（サイト領域・KPI `search-clicks`）。期日 11-26 を過ぎた。470 URL の登録数と表示を改善ログの手順で取り、記録は improvement-triage に渡す。判定に要る窓が足りなければ pending のまま理由と次の期日を書く。同じ領域の年間計画 `MUNI-CITY-PAGE-SNIPPET-01`・`MUNI-TITLE-MAGNITUDE-01` (期日 11-27 超過) は、この記録を見てから着手か期日の引き直しかを決める。
 - [ ] **Workers CPU の施策を判定し、月換算 $26.49 の内訳を切り分ける** [S] — `CF-CPU-URL-01` / `CF-CPU-FOLLOWUP-01`（サイト領域・KPI `operating-cost`）。期日 11-27 を過ぎた施策を閾値エンジンで判定し、improvement-triage が記録する。月換算が $10 を超えるので、route 上位 3 の CPU 割合と 1 URL あたりの描画回数を performance-auditor に切り分けてもらい、#1287 の振り分けを更新する。ISR の本番確認は `CF-CPU-FOLLOWUP-01` の承認待ちの段なので、承認が無ければ観測だけ。
-- [ ] **`affiliate-ga4-weekly` が 11-28 の取得の後に通ったかを確かめる** [S] — `AFF-GA4-WEEKLY-GATE-01` / `AFFILIATE-MEASUREMENT-GATE-A8-01`（アフィリエイト領域・不具合）。`gh run list --workflow affiliate-ga4-weekly.yml --limit 1` が success なら #1207 を閉じる。まだ落ちるなら、`data/affiliate/a8-report-log.json` の `crossCheck` で「当月 0 件」と「当月未取得」を切り分ける (カードの ①)。ゲートの閾値は緩めない。
+- [x] **~~`affiliate-ga4-weekly` が 11-28 の取得の後に通ったかを確かめる~~ (2026-12-03 に workflow を削除したので不要。#1207 はオーナーが閉じる)** [S] — `AFF-GA4-WEEKLY-GATE-01` / `AFFILIATE-MEASUREMENT-GATE-A8-01`（アフィリエイト領域・不具合）。`gh run list --workflow affiliate-ga4-weekly.yml --limit 1` が success なら #1207 を閉じる。まだ落ちるなら、`data/affiliate/a8-report-log.json` の `crossCheck` で「当月 0 件」と「当月未取得」を切り分ける (カードの ①)。ゲートの閾値は緩めない。
 
 ### Could（余力があれば、2件）
 
