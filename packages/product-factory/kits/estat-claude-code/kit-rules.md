@@ -47,3 +47,5 @@
 | `tools/` | e-Stat を呼ぶスクリプト (Node.js 18 以上。追加のインストールは不要) |
 | `.claude/skills/` | 探す・構造を見る・取って CSV にする の 3 つの手順書 |
 | `.claude/settings.json` | `node tools/*` の実行を毎回の確認なしで許し、`.env` を読ませない |
+
+道具は `node tools/search.mjs …` のように、`/` 区切りの相対パスで呼ぶ (Windows でも `.\tools\…` にしない。許可設定がこの形に合わせてある)。
