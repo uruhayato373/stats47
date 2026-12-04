@@ -148,6 +148,8 @@ spatial crossは失敗とする。隣接`source.json`に観測値snapshot SHAと
 
 ## 5. note商品15件
 
+> 2026-12-04: この節は当時の記録である。売れなかった Geo の有料記事と未公開の有料の下書きは note・記事台帳・R2 から削除し、Geo は有料記事なしで成り立つ形にした（事業戦略 §4.5）。以下の登録は現在は残っていない。
+
 15商品は記事台帳 `data/note/articles.json` に有料draftとして登録する (本文は private R2。`npm run note:article -- save`)。
 価格、記事key、読者成果、必要deliverable、制作開始条件はM1カタログで管理する。
 

@@ -7,6 +7,18 @@
   },
   "lines": [
     {
+      "id": "knowhow-kit",
+      "name": "e-Stat × Claude Code キット",
+      "stance": "keep",
+      "products": 1,
+      "priceMinYen": 1980,
+      "priceMaxYen": 1980,
+      "pageViews": null,
+      "salesYen": null,
+      "nextReviewOn": "2026-12-30",
+      "reviewDue": false
+    },
+    {
       "id": "data-pack-theme",
       "name": "テーマ別データ集",
       "stance": "price-test",
@@ -31,38 +43,14 @@
       "reviewDue": false
     },
     {
-      "id": "note-howto",
-      "name": "手順・Geo の有料記事",
-      "stance": "keep",
-      "products": 0,
-      "priceMinYen": null,
-      "priceMaxYen": null,
-      "pageViews": null,
-      "salesYen": null,
-      "nextReviewOn": "2026-12-30",
-      "reviewDue": false
-    },
-    {
       "id": "note-short",
-      "name": "短い有料記事",
+      "name": "¥300 のノウハウ記事",
       "stance": "keep",
       "products": 5,
       "priceMinYen": 300,
       "priceMaxYen": 300,
       "pageViews": 67,
       "salesYen": 0,
-      "nextReviewOn": "2026-12-30",
-      "reviewDue": false
-    },
-    {
-      "id": "note-draft-hold",
-      "name": "有料の下書き",
-      "stance": "hold",
-      "products": 1,
-      "priceMinYen": 1980,
-      "priceMaxYen": 1980,
-      "pageViews": null,
-      "salesYen": null,
       "nextReviewOn": "2026-12-30",
       "reviewDue": false
     },
@@ -80,9 +68,9 @@
     },
     {
       "id": "kdp-stopped",
-      "name": "Kindle 取り下げ・保留",
-      "stance": "hold",
-      "products": 10,
+      "name": "Kindle 取り下げ・未出品",
+      "stance": "stop",
+      "products": 15,
       "priceMinYen": 500,
       "priceMaxYen": 800,
       "pageViews": null,
@@ -105,13 +93,7 @@
       "due": false
     }
   ],
-  "unassigned": [
-    "kdp:K-S3-04",
-    "kdp:K-S3-05",
-    "kdp:K-S3-06",
-    "kdp:K-S3-07",
-    "kdp:K-S3-08"
-  ],
+  "unassigned": [],
   "products": [
     {
       "channel": "note",
@@ -420,7 +402,7 @@
       "channel": "note",
       "key": "kit-estat-claude-code",
       "title": "e-Stat × Claude Code キット｜統計の数字を AI に作らせない設定フォルダと手順書",
-      "line": "note-draft-hold",
+      "line": "knowhow-kit",
       "status": "draft",
       "priceYen": 1980,
       "netPerSaleYen": 1692,
@@ -654,7 +636,7 @@
       "channel": "kdp",
       "key": "K-S3-04",
       "title": "中部 移住の県選びデータブック",
-      "line": null,
+      "line": "kdp-stopped",
       "status": "prepared",
       "priceYen": 500,
       "netPerSaleYen": null,
@@ -667,7 +649,7 @@
       "channel": "kdp",
       "key": "K-S3-05",
       "title": "近畿 移住の県選びデータブック",
-      "line": null,
+      "line": "kdp-stopped",
       "status": "prepared",
       "priceYen": 500,
       "netPerSaleYen": null,
@@ -680,7 +662,7 @@
       "channel": "kdp",
       "key": "K-S3-06",
       "title": "中国 移住の県選びデータブック",
-      "line": null,
+      "line": "kdp-stopped",
       "status": "prepared",
       "priceYen": 500,
       "netPerSaleYen": null,
@@ -693,7 +675,7 @@
       "channel": "kdp",
       "key": "K-S3-07",
       "title": "四国 移住の県選びデータブック",
-      "line": null,
+      "line": "kdp-stopped",
       "status": "prepared",
       "priceYen": 500,
       "netPerSaleYen": null,
@@ -706,7 +688,7 @@
       "channel": "kdp",
       "key": "K-S3-08",
       "title": "九州・沖縄 移住の県選びデータブック",
-      "line": null,
+      "line": "kdp-stopped",
       "status": "prepared",
       "priceYen": 500,
       "netPerSaleYen": null,

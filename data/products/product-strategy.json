@@ -16,6 +16,34 @@
   },
   "lines": [
     {
+      "id": "knowhow-kit",
+      "name": "e-Stat × Claude Code キット",
+      "stance": "keep",
+      "audience": "AI と公的統計を仕事や個人開発に使いたい人 (支払者は未確認)",
+      "harm": "A (技能・仕事の達成)",
+      "payReason": "手順書・設定フォルダ・頼み方の 3 点で、調べて試す時間を短くできる",
+      "priceRule": "¥1,980 の買い切り 1 本。有料マガジン 3 つ (公務員×Claude Code・e-Stat×Claude Code・D3.js 配色) はキットの公開日に新規購入の受け付けを止める。使い道別の単品は判定が出るまで作らない",
+      "demandEvidence": "note の通算売上 ¥900 は Claude Code を使う実務記事 3 件 (¥300×3)。キット自体は未公開で未検証",
+      "nextReviewOn": "2026-12-30",
+      "basis": {
+        "decidedOn": "2026-12-04",
+        "sections": [
+          "§3",
+          "§4.4"
+        ]
+      },
+      "match": {
+        "channel": "note",
+        "status": [
+          "draft",
+          "published"
+        ],
+        "keys": [
+          "kit-estat-claude-code"
+        ]
+      }
+    },
+    {
       "id": "data-pack-theme",
       "name": "テーマ別データ集",
       "stance": "price-test",
@@ -67,32 +95,14 @@
       }
     },
     {
-      "id": "note-howto",
-      "name": "手順・Geo の有料記事",
-      "stance": "keep",
-      "audience": "GIS や統計処理を自分で再現したい実務者",
-      "harm": "A (技能の習得)",
-      "payReason": "再現できる手順・コード・検算を買う。結論は無料で読める",
-      "priceRule": "¥980〜2,980 のまま",
-      "demandEvidence": "未確認。2026-10 の売上 ¥0",
-      "nextReviewOn": "2026-12-30",
-      "match": {
-        "channel": "note",
-        "status": [
-          "published"
-        ],
-        "minYen": 980
-      }
-    },
-    {
       "id": "note-short",
-      "name": "短い有料記事",
+      "name": "¥300 のノウハウ記事",
       "stance": "keep",
-      "audience": "特定の指標を詳しく読みたい読者",
-      "harm": "M・H など記事ごとに違う",
-      "payReason": "1 テーマの読み解きを安く読む",
-      "priceRule": "¥200〜500 のまま。増やさない",
-      "demandEvidence": "2026-05〜07 に月 ¥300 の売上。2026-10 は ¥0",
+      "audience": "Claude Code と e-Stat・財政データを仕事に使いたい人",
+      "harm": "A (技能・仕事の達成)",
+      "payReason": "1 つの手順を安く読む",
+      "priceRule": "¥300 のまま。増やさない。売れていない有料記事 79 本は 2026-12-04 に削除し、売れた 3 本と財政比較の 2 本だけを残した",
+      "demandEvidence": "2026-05〜07 に 3 件・計 ¥900。2026-10 以降は ¥0",
       "nextReviewOn": "2026-12-30",
       "match": {
         "channel": "note",
@@ -100,28 +110,11 @@
           "published"
         ],
         "maxYen": 979
-      }
-    },
-    {
-      "id": "note-draft-hold",
-      "name": "有料の下書き",
-      "stance": "hold",
-      "audience": "未確認",
-      "harm": "未分類",
-      "payReason": "未確認",
-      "priceRule": "公開しない。データ集の価格実験の判定後に、公開するかを 1 本ずつ決める",
-      "demandEvidence": "なし",
-      "nextReviewOn": "2026-12-30",
-      "basis": {
-        "decidedOn": "2026-11-04",
-        "sections": [
-          "§4.4"
-        ]
       },
-      "match": {
-        "channel": "note",
-        "status": [
-          "draft"
+      "basis": {
+        "decidedOn": "2026-12-04",
+        "sections": [
+          "§3"
         ]
       }
     },
@@ -152,12 +145,12 @@
     },
     {
       "id": "kdp-stopped",
-      "name": "Kindle 取り下げ・保留",
-      "stance": "hold",
+      "name": "Kindle 取り下げ・未出品",
+      "stance": "stop",
       "audience": "未確認",
       "harm": "未分類",
       "payReason": "未確認",
-      "priceRule": "販売していない",
+      "priceRule": "販売していない。2026-12-03 に KDP を外したので、準備済みの本 (地域データブック) も出品しない",
       "demandEvidence": "なし",
       "nextReviewOn": "2026-12-30",
       "basis": {
@@ -171,7 +164,8 @@
         "status": [
           "withdrawn",
           "blocked-design",
-          "previous_unpublished"
+          "previous_unpublished",
+          "prepared"
         ]
       }
     }
@@ -179,7 +173,7 @@
   "agenda": [
     {
       "topic": "買う人の確認",
-      "question": "どのデータ商品にお金が払われるか。データ集の価格実験 (2026-12-30)・市区町村データ (EXP-007・2026-12-16)・商品案内 (EXP-013・2026-12-26) の判定で確かめる (2026-12-03 に KDP を外した)",
+      "question": "どの商品にお金が払われるか。キット (公開から 4 週・EXP-015)・データ集の価格実験 (2026-12-30)・市区町村データ (EXP-007・2026-12-16)・商品案内 (EXP-013・2026-12-26) の判定で確かめる (2026-12-03 に KDP を外し、2026-12-04 にノウハウ商品をキット 1 本にした)",
       "evidenceNeeded": "販売台帳の実売と、商品導線のクリック"
     },
     {

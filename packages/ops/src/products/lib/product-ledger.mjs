@@ -31,6 +31,7 @@ export function collectProducts({ articles, listings }) {
 const matches = (rule, product) =>
   rule.channel === product.channel
   && rule.status.includes(product.status)
+  && (rule.keys === undefined || rule.keys.includes(product.key))
   && (rule.vertical === undefined || rule.vertical === product.vertical)
   && (rule.minYen === undefined || (product.priceYen ?? 0) >= rule.minYen)
   && (rule.maxYen === undefined || (product.priceYen ?? 0) <= rule.maxYen);

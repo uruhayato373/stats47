@@ -1027,12 +1027,12 @@
       "hypothesis": "ランキングの右レールの自社本 (Kindle) と物販の案内で、雑学の流入から売上を得られるか",
       "target_metric": "ランキング右レールの自社本クリック・Amazon の売上",
       "target_delta": "",
-      "status": "running",
+      "status": "abandoned",
       "created_at": "2026-12-03T00:00:00.000Z",
       "started_at": "2026-10-07T13:39:00.000Z",
       "result": null,
       "learnings": null,
-      "closed_at": null,
+      "closed_at": "2026-12-04T00:00:00.000Z",
       "actions": [],
       "pending_user_actions": [],
       "next_check_date": null,
@@ -1046,6 +1046,11 @@
           "date": "2026-10-07T13:39:00.000Z",
           "action": "running",
           "summary": "開始の証拠: PR #1099 を main へマージ (2026-10-07 22:28 JST)・同コミットの Post-Deploy Smoke Test 成功 (2026-10-07T13:39Z)"
+        },
+        {
+          "date": "2026-12-04T00:00:00.000Z",
+          "action": "abandoned",
+          "summary": "アフィリエイト広告の停止 (2026-11-12) と、KDP を収益化の対象から外した決定 (2026-12-03。事業戦略 §3・§4.4) で、物販と自社本へ案内する前提が無くなった。判定せずに終える。"
         }
       ],
       "card": "AMAZON-ASSOCIATE-PILOT-01",
@@ -1073,10 +1078,10 @@
     },
     {
       "id": "EXP-015",
-      "title": "AI × 公的統計の実務ノウハウ商品",
-      "hypothesis": "AI × 公的統計の実務ノウハウの note 商品が、出して 4 週で売れるか",
+      "title": "e-Stat × Claude Code キット (¥1,980) を note で売る",
+      "hypothesis": "手順書・設定フォルダ・頼み方の 3 点をまとめたキット 1 本が、note に出して 4 週で売れるか (売れたのは Claude Code を使う実務記事 ¥300×3 だけで、キット自体の需要は未検証)",
       "target_metric": "4 週の実売 (販売台帳の note)",
-      "target_delta": "",
+      "target_delta": "公開から 4 週で購入 3 件以上なら続ける。閲覧 300 以上で購入 0 ならやめる。閲覧 300 未満なら導線を足して 1 回だけ 4 週延ばす",
       "status": "proposed",
       "created_at": "2026-12-03T00:00:00.000Z",
       "started_at": null,
@@ -1091,6 +1096,11 @@
           "date": "2026-12-03T00:00:00.000Z",
           "action": "proposed",
           "summary": "pilot の判定ボード (data/business/pilot-board.json の knowhow-product) を実験の台帳へ統合した (2026-12-03)。窓・指標・判定規則はそのまま移した。"
+        },
+        {
+          "date": "2026-12-04T00:00:00.000Z",
+          "action": "progress",
+          "summary": "2026-12-04 のオーナー決定で商品を e-Stat × Claude Code キット (¥1,980) 1 本に決めた。有料マガジン 3 つは公開日に新規購入の受け付けを止める (事業戦略 §4.4)。設定フォルダと手順書は作成済みで、残りは Windows での確認・ZIP・無料の入口記事・公開の承認 (KNOWHOW-PRODUCT-PILOT-01)。"
         }
       ],
       "card": "KNOWHOW-PRODUCT-PILOT-01",
@@ -1099,7 +1109,7 @@
         "schedule": {
           "kind": "window",
           "start": null,
-          "startEvidence": "商品が未選定で未公開",
+          "startEvidence": "未公開。Windows での動作確認とオーナーの承認のあとに公開し、公開日を start に入れる",
           "windowDays": 28
         },
         "metrics": [
