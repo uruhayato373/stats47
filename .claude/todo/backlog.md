@@ -2450,6 +2450,16 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 
 ## 🟣 判断待ち — やるかどうかの意思決定が未了
 
+### [DOCS-CONSOLIDATION-2026-12] 文書・カード・agent の構造の統合を、オーナーが 1 つずつ決めて進める
+タグ: [エージェント・SSOT] [種類:意思決定] [実行:対話] [検証:npm run docs:check] [起票:2026-12-04] [領域:管理]
+
+- **起点 (2026-12-04)**: オーナーの指摘「ドキュメントが多すぎる」。戦略・計画・カード・規約・メモリを棚卸しし、決定と食い違う記述の修正と、前提の無いカード 24 枚の削除までは済んだ (cf6e0761f・4bfdcbbbf・35f113237)。構造を変える統合は判断が要るので残した。
+- **判断 (効果が大きい順)**: ① 事業戦略 (761 行) を方針だけに絞り、商品ごとの価格・判定の数値・期日は台帳 (`product-strategy.json`・`experiments.json`) を正本にして参照だけにする ② `annual.md` を `backlog.md` に統合し、待ちのタグと期日で絞り込む (2026-11-14 の決定と検査 DG090・DG091 の変更が要る。annual の 80 枚のうち期日超過が約 40 枚) ③ 親子のカードをまとめる (GSC 11 枚・AdSense 5 枚・CI 6 枚・ノウハウ商品の入口 4 枚) ④ 今月・今週の計画から KPI の値と施策の行の写しをやめる (計画を作る skill の書式の変更) ⑤ rules の統合 2 組 (`admin-ui.md` → `ui-components.md`、`browser-use-cleanup.md` → `local-environment.md`) と `docs/INDEX.md` 62〜139 行の規則の写しの削除 ⑥ agent 60 体のうち effort を書いていない 54 体に、canary で比べたうえで effort を書く (`note-critic` の opus → sonnet の提案は canary 未実施)。
+- **実物を確かめて見送ったもの (判断が要る)**: (a) アフィリエイトの agent 3 体 (`asp-scout`・`affiliate-operator`・`a8-csv-auditor`) と skill 6 本の退役。`affiliate-ads-standards.md` に「部品と台帳は戦略を練り直すときのために残している」とあり、`scout-asp` は土曜の定期実行・`package.json`・A8 の取得に、`audit-affiliate-relevance` は PR の検査に配線されているので、消すなら停止ではなく撤退の決定と配線の撤去が要る (b) `docs/10_SNS戦略/04_地方財政テーマSNS展開.md` の削除。`sns/generate-compare` の SKILL がテーマ定義として読んでいる (c) `docs/30_note記事企画/backlog/` の整理。コンテンツ backlog の置き場として CLAUDE.md と `weekly-plan` が指しており、`H-howto-maps-data.md` は進行中のカードが使う。D 系 16 本の「有料化候補」の一文だけ直した (d) `sns-content-standards.md`・`ogp-image-standards.md`・`recorded-measurement-first.md` に残る YouTube・TikTok・Kindle の表紙・A8・KDP の記述の削除 (土曜の取得がまだ読んでいるかを先に確かめる)。
+- **見つけた不具合 (小さいもの)**: 広告の停止後も `affiliate-dashboard-refresh.yml`・`publish-affiliate-ads.yml`・`scripts/scheduled/scout-asp-weekly.sh` が残っている (動いているかは未確認) / `docs/INDEX.md` 53〜60・117 行が `00_プロジェクト管理` を 4 ファイルと書いている (実物は 2) / `improvements.md` 11 行の詳細ログの置き場が旧パス / `data/note/paid-landing/` に無料化した 3 本の spec が残る / カテゴリのタグが語彙外・無しのカードが約 13 枚 / キット (e-Stat × Claude Code) を扱う rule・agent・skill が無い。
+- **完了条件**: ①〜⑥ と (a)〜(d) のそれぞれに、やる・やらないの決定が記録され、やるものは実行して `npm run docs:check`・`npm run check-datasets`・`node .claude/scripts/lib/check-agent-skill-consistency.cjs` が error 0。
+- **禁止**: 事業戦略の方針の段落を承認なしに変えない。配線の残るスクリプト・skill を、参照を確かめずに消さない。
+
 ### [BLOG-GEMINI-AUTHOR-01] Gemini 無料枠でブログ下書き3本を小試験し、型別の通過率を比べる
 タグ: [コンテンツ品質] [種類:制作] [実行:ユーザー] [起票:2026-10-28] [領域:サイト] [待ち:ログイン]
 

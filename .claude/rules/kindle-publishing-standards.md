@@ -15,6 +15,9 @@ Amazon KDP 向けの電子書籍 (EPUB3) の企画・生成・検証・出品の
 KDP の出品フォーム操作は agent `kdp-operator` (skill `/kdp-publish`) が担い、どちらもこのファイルに従う。
 データパック (note で売る PowerPoint / Excel / CSV) の規約は `data-pack-standards.md` で、Kindle はそれに依存しない。
 
+> **KDP は収益化の対象から外した (2026-12-03 オーナー決定・事業戦略 §3・§4.4)。** 新しい本・改訂・表紙の作り直しには投資しない。
+> 既刊は出品したまま置く。この規約は既刊を直す必要が出たときのために残しており、新刊の企画・設計の記述は当時の手順である。
+
 ## 1. 位置づけと SSOT
 
 
@@ -24,7 +27,7 @@ product-factory の **kindle チャネル** が Amazon KDP 向けの電子書籍
 - **別PC復元の正典**は `data/products/kindle-archives.json`（Git）+ 上記R2暗号化bundle。`book.epub / cover.jpg / cover.png / metadata.json / READINESS.md`（`review.md`があれば同梱）のSHA-256からimmutable revisionを作る。暗号鍵はR2/Gitへ置かず、`KINDLE_ARCHIVE_KEY`、未設定時は当該PCの`R2_SECRET_ACCESS_KEY`からHKDFで導出する。認証Cookie・2FA・KDP profileはarchive対象外。
 - **主エンジンは EPUB3 リフロー型**（`src/generators/epub.ts`・jszip）。図表は章内ブロック画像として SVG→PNG 化して同梱（sharp・density 288）。カバーは satori→sharp で 1600×2560 自動生成。**KDP は電子で PDF を実質受け付けない**ため EPUB を採る（PDF 生成器 `databook-pdf.ts` は目次・画像・チャート非対応でそもそも書籍に不向き）。
 
-### 既刊の点検と改訂 (KINDLE-QUALITY-LOOP-01)
+### 既刊の点検と改訂
 
 - **全県表**: 図だけでは中位の県の値が本に無いので、ブログ章の末尾に「全47都道府県の値」を付ける (`full-tables.ts`・catalog の `fullTables: true`)。
   表は**図と同じデータ** (R2 `app/blog/<slug>/data/<name>.json`、無ければ同じ年の `app/ranking/<key>/values.json`) から作り、年が違えば作らない。
@@ -55,7 +58,7 @@ product-factory の **kindle チャネル** が Amazon KDP 向けの電子書籍
 
 `products:kindle:generate` は design の無い書籍を生成しない。`validate` は design の無い manuscript 以降の
 書籍を `design-missing` で warn する (2026-09-19 時点で 31 冊。S1-01 だけ設計済み)。既存 31 冊は
-backlog `KDP-EXPANSION-01` の順で設計してから再生成する。design を埋めるだけで需要ありとは判定しない
+再生成する場合は先に設計する (順番を持っていたカード `KDP-EXPANSION-01` は KDP を外した決定で閉じた)。design を埋めるだけで需要ありとは判定しない
 (共通方針の原則)。表紙の主題は読点でも折る (`splitTitle`)。
 
 ### 章の中身の作り方（2026-08-12 確定・S2/S3/S4 の 20 冊）

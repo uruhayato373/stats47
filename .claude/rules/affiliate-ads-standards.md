@@ -789,5 +789,4 @@ banner 上位 1 + text 上位 2 で頭打ちだったため。
 - agent: `.claude/agents/affiliate-manager.md` / `.claude/agents/affiliate-operator.md` (§11)
 - skill: `/register-affiliate-banner` / `/affiliate-improvement` / `/audit-affiliate-compliance` / `/manage-affiliate-experiment` / `/affiliate-operate` (§11)
 - 戦略: `docs/00_プロジェクト管理/02_事業戦略.md` §4.9-6 / 実装規約: 本書 §0-6・§12
-- ASP継続運用の実装状況: `docs/02_実装計画/42_アフィリエイトPlaywright継続運用・安全化実装仕様.md` /
-  `.claude/todo/backlog.md` の `AFF-A8-EXPANSION-2026-10`
+- ASP継続運用の実装の記録: `docs/02_実装計画/42_アフィリエイトPlaywright継続運用・安全化実装仕様.md` (停止中。未完了のカードは 2026-12-04 に閉じた)

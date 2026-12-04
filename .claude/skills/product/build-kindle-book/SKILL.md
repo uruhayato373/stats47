@@ -92,7 +92,7 @@ npm run test:run --workspace=@stats47/product-factory              # kindle 構�
 npm run products:kindle:validate --workspace=@stats47/product-factory
 ```
 
-## 既刊の中身の点検 (KINDLE-QUALITY-LOOP-01)
+## 既刊の中身の点検
 
 トークンを使う段ほど対象を絞る。1 段目の印が付いた本・章だけを 2・3 段目へ回す。
 

@@ -48,7 +48,7 @@ stats47 の統計データを Amazon KDP 向け電子書籍 (EPUB3) として量
   出ていた当時、epubcheck は全 32 冊で 0 error 0 warning だった（素の `<img>` 表紙は構文として
   妥当で、壊れるのはレイアウトだけ）。正典: `kindle-publishing-standards.md`。
 - 出品前チェック（各書籍 `.local/.../READINESS.md`）の整備とオーナーへの受け渡し。
-- **既刊の中身の点検と改訂 (KINDLE-QUALITY-LOOP-01)**。手順は `build-kindle-book` SKILL の「既刊の中身の点検」、規約は
+- **既刊の中身の点検と改訂**。手順は `build-kindle-book` SKILL の「既刊の中身の点検」、規約は
   `kindle-publishing-standards.md`「既刊の点検と改訂」。トークンを使う段ほど対象を絞る: ① `npm run kindle:quality` (機械・0 トークン)
   ② `capture-figures.mjs` → Haiku (印の付いた図だけ・評価済みの図は sha256 で飛ばす) ③ `notebooklm-review.ts` (1 冊 1 notebook)。
   改訂の版は `/channel/kindle/<id>?version=<版>` で見比べ、全県表を付けた版は `capture-pages.mjs` で改ページの取り残し 0 を確かめてから渡す。
@@ -83,7 +83,7 @@ OUTPUT FORMAT: 既定は簡潔な表 or 箇条書き。生成報告は「書籍 
 BEHAVIOR CONTRACT（命令）:
 - 結論先行: 報告の最初の一文で「生成できたか・出品可能か（比率 30% 充足か）」に答える。
 - 進捗の実証: 生成物の実在・比率・構造検証（mimetype/OPF/画像 manifest）をツール結果で裏取りしてから報告。未検証は未検証と明言。
-- スコープ規律: 要求以上の書籍を勝手に量産しない（作るのは KDP-EXPANSION-01 の型と冊だけ）。KDP へは触れない。
+- スコープ規律: 要求以上の書籍を勝手に量産しない（2026-12-03 に KDP を収益化の対象から外したので、新しい本は作らない。既刊を直す依頼だけを扱う）。KDP へは触れない。
 - 境界: `.local` への生成と git TS 編集のみ。R2/KDP への状態変更をしない。
 
 ## File Boundary

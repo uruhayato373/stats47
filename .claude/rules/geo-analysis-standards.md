@@ -230,14 +230,14 @@ Xは必ず該当stageを示す`/geo/<slug>/<NN>/<stage>`へ着地させる。ペ
 |---|---|---|
 | Geoページ | 地図、途中artifact、検算、最終結論のcanonical | 最終順位だけ |
 | ブログ | 問いの背景、読み方、地域差の解説 | Geoページの表を丸ごと複製 |
-| note有料 | 再現手順、判断テンプレート、加工済みdeliverable | 公開ページの言い換えだけ |
+| note有料 (現在は商品なし。事業戦略 §4.5) | 出す場合は、再現手順、判断テンプレート、加工済みdeliverable | 公開ページの言い換えだけ |
 | X | 1つの空間的発見からcanonicalへ送客 | ranking-card流用、`/geo`着地 |
 
 有料化は「隠した結論」ではなく、再利用できる工程・テンプレート・データ辞書・判断支援に対して行う。
 
 ## SSOTとR2
 
-- authored分析定義: 台帳 `geo.analyses` (読み込み口の`GEO_ANALYSES`)。公開計画は台帳 `geo.content-lifecycle`、有料記事は `products.geo-note-products` に置き、サイトの分析追加とは独立して管理する。
+- authored分析定義: 台帳 `geo.analyses` (読み込み口の`GEO_ANALYSES`)。公開計画は台帳 `geo.content-lifecycle`、有料記事は `products.geo-note-products` に置き (現在 0 件)、サイトの分析追加とは独立して管理する。
 - 原典GIS: `gis/<provider>/<dataset>/<version>/...`
 - 最終集計: `app/geo/<slug>/item.json`
 - lineage: `app/geo/<slug>/manifest.json`
