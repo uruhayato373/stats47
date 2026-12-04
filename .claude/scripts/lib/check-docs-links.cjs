@@ -66,7 +66,9 @@ function walk(dir, out = []) {
   for (const e of entries) {
     const p = path.join(dir, e.name);
     if (e.isDirectory()) {
-      if (e.name === "node_modules" || e.name === ".git" || e.name === ".next") continue;
+      // `.open-next` は OpenNext のビルド出力 (gitignore 済み)。記事の旧パスを持つ生成物が入り、
+      // ローカルでビルドした後のコミットが「新規 broken」で止まる (2026-12-04 に 9 件)。
+      if (e.name === "node_modules" || e.name === ".git" || e.name === ".next" || e.name === ".open-next") continue;
       // `.local/` は git の追跡外の作業出力 (ローカルの本番ビルド `apps/web/.local/next-release` など)。
       // ビルドの出力には記事の旧パスを持つ生成物が入り、リリース確認の後のコミットが「新規 broken」で
       // 止まる (2026-11-23 に 21 件)。追跡しているファイルは 1 つも無い。
