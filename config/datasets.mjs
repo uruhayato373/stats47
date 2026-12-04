@@ -161,6 +161,7 @@ export const OUTSIDE_DATA = [
   { path: "apps/web/regconfig.json", why: "app", note: "画像比較の設定" },
   { path: "packages/types/src/site.json", why: "app", note: "サイトの識別子" },
   { path: "packages/product-factory/src/channels/kindle/kdp-category-tree.json", why: "generated", note: "KDP の分類表の写し" },
+  { path: "packages/product-factory/kits/", why: "app", note: "note で売る設定フォルダの原本 (Claude Code の許可設定など。build-estat-kit.mjs が配布物に組み立てる)" },
   { path: "packages/data-configs/src/registry.ts", why: "generated", note: "data/metrics から作る一覧 (build-registry.ts)" },
   { path: "apps/remotion/src/features/buzz-map/specs/sample-anim.json", why: "app", note: "地図カードの見本 (実際のカードの仕様は sns.buzz-map-specs)" },
   { path: "apps/remotion/src/features/buzz-map/specs/sample-landlocked.json", why: "app", note: "地図カードの見本 (Studio のプレビューが import する)" },
