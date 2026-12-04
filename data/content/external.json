@@ -20,15 +20,6 @@
       "rankingKeys": []
     },
     {
-      "id": "note:01-claude-code-setup-complete",
-      "kind": "note",
-      "key": "01-claude-code-setup-complete",
-      "title": "自治体職員のための Claude Code 環境構築 完全版 (Windows / Mac / WSL 別)",
-      "href": "https://note.com/stats47/n/nc5126820c00d",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
       "id": "note:01-estat-api-key-setup",
       "kind": "note",
       "key": "01-estat-api-key-setup",
@@ -47,38 +38,11 @@
       "rankingKeys": []
     },
     {
-      "id": "note:02-search-estat-statsdataid",
-      "kind": "note",
-      "key": "02-search-estat-statsdataid",
-      "title": "e-Stat の統計表 ID を最短で特定する — search-estat スキルで政府統計を 1 分で見つける",
-      "href": "https://note.com/stats47/n/n7e4572d23a1b",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
       "id": "note:03-fetch-prefecture-ranking",
       "kind": "note",
       "key": "03-fetch-prefecture-ranking",
       "title": "47 都道府県データを 1 コマンドで取得する — fetch-estat-data スキルの使い方",
       "href": "https://note.com/stats47/n/n914ee28ff773",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:03-it-dept-security-doc",
-      "kind": "note",
-      "key": "03-it-dept-security-doc",
-      "title": "自治体 IT 担当に渡せる Claude Code セキュリティ説明資料",
-      "href": "https://note.com/stats47/n/nedcf6ded5c36",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:04-excel-download-and-parse",
-      "kind": "note",
-      "key": "04-excel-download-and-parse",
-      "title": "e-Stat の Excel/CSV を Claude Code で整形する — 多シート・セル結合・元号西暦の処理",
-      "href": "https://note.com/stats47/n/n23262330a5e5",
       "published": true,
       "rankingKeys": []
     },
@@ -92,83 +56,11 @@
       "rankingKeys": []
     },
     {
-      "id": "note:05-assembly-answer-prompts",
-      "kind": "note",
-      "key": "05-assembly-answer-prompts",
-      "title": "議会答弁原稿を Claude Code で 3 案出す prompt 集",
-      "href": "https://note.com/stats47/n/ne4e746d2b0cf",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:05-pandas-duckdb-derived-metrics",
-      "kind": "note",
-      "key": "05-pandas-duckdb-derived-metrics",
-      "title": "人口当たり指標・順位・偏差を計算する — pandas / DuckDB で派生指標を 5 行で出す",
-      "href": "https://note.com/stats47/n/n0477d544669b",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:06-ordinance-revision-review",
-      "kind": "note",
-      "key": "06-ordinance-revision-review",
-      "title": "条例改正案を Claude Code でレビュー: 矛盾検出 + 文体統一",
-      "href": "https://note.com/stats47/n/ne23e18ce9289",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:06-prefecture-code-and-merge",
-      "kind": "note",
-      "key": "06-prefecture-code-and-merge",
-      "title": "都道府県コードと地域階層を扱う — JIS X 0401・e-Stat 5 桁・市区町村コード変換",
-      "href": "https://note.com/stats47/n/n7ba7ee560bbb",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:07-official-doc-skills",
-      "kind": "note",
-      "key": "07-official-doc-skills",
-      "title": "公文書ライティングを校正させる .claude/skills 完全版",
-      "href": "https://note.com/stats47/n/n1c78ab40901f",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:07-year-on-year-diff",
-      "kind": "note",
-      "key": "07-year-on-year-diff",
-      "title": "e-Stat 統計の前年比較・5 年トレンド・増減ランキングを自動化する",
-      "href": "https://note.com/stats47/n/n0bd95dda8588",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
       "id": "note:08-benchmark-table-5min",
       "kind": "note",
       "key": "08-benchmark-table-5min",
       "title": "他自治体ベンチマーク表を 5 分で作る — 議会答弁・議事用の比較資料を自動生成",
       "href": "https://note.com/stats47/n/nd4afc48385a3",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:08-proposal-doc-checklist-20",
-      "kind": "note",
-      "key": "08-proposal-doc-checklist-20",
-      "title": "起案文・決裁文の AI 査読チェックリスト 20 項目",
-      "href": "https://note.com/stats47/n/n59c27bbc973e",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:09-assembly-chart-generation",
-      "kind": "note",
-      "key": "09-assembly-chart-generation",
-      "title": "議会答弁・県民向けチャートを Claude Code で生成 — D3 / Recharts / matplotlib 使い分け",
-      "href": "https://note.com/stats47/n/nce1681932f40",
       "published": true,
       "rankingKeys": []
     },
@@ -191,38 +83,11 @@
       "rankingKeys": []
     },
     {
-      "id": "note:10-claude-skills-routinize",
-      "kind": "note",
-      "key": "10-claude-skills-routinize",
-      "title": "月次の e-Stat 集計を .claude/skills で 1 コマンド化する — 定型業務をスキル化する設計",
-      "href": "https://note.com/stats47/n/n53c16adaf2c7",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:11-hooks-personal-info-masking",
-      "kind": "note",
-      "key": "11-hooks-personal-info-masking",
-      "title": "Claude Code Hooks で個人情報マスキングを自動化する",
-      "href": "https://note.com/stats47/n/ne54920337944",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
       "id": "note:11-mcp-sqlite-search",
       "kind": "note",
       "key": "11-mcp-sqlite-search",
       "title": "MCP sqlite で自前 DB と e-Stat を連携 — stats47 のような統計ダッシュボードを職場で再現",
       "href": "https://note.com/stats47/n/n347f923606f1",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:12-audit-ready-settings",
-      "kind": "note",
-      "key": "12-audit-ready-settings",
-      "title": "監査に耐える AI 活用ログを残す .claude/settings.json",
-      "href": "https://note.com/stats47/n/nc53fa60114f8",
       "published": true,
       "rankingKeys": []
     },
@@ -263,65 +128,11 @@
       "rankingKeys": []
     },
     {
-      "id": "note:15-data-preprocessing-intro",
-      "kind": "note",
-      "key": "15-data-preprocessing-intro",
-      "title": "統計データ加工: 公務員のための Claude Code × データ前処理入門",
-      "href": "https://note.com/stats47/n/naf04e81afb7b",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:16-subsidy-doc-consistency",
-      "kind": "note",
-      "key": "16-subsidy-doc-consistency",
-      "title": "補助金申請書類の整合性チェックを Claude Code で",
-      "href": "https://note.com/stats47/n/nb62db0d2826f",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:17-year-on-year-analysis",
-      "kind": "note",
-      "key": "17-year-on-year-analysis",
-      "title": "決算書類の前年比較分析を 5 分で出す手順",
-      "href": "https://note.com/stats47/n/n5afa58e8e1e4",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:18-pr-magazine-rewrite",
-      "kind": "note",
-      "key": "18-pr-magazine-rewrite",
-      "title": "広報誌の原稿を Claude Code でリライト: 読みやすさスコア化",
-      "href": "https://note.com/stats47/n/nef4df902db37",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
       "id": "note:19-faq-auto-generation",
       "kind": "note",
       "key": "19-faq-auto-generation",
       "title": "住民問い合わせ FAQ を Claude Code で自動生成",
       "href": "https://note.com/stats47/n/nb149e4940b5f",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:20-complaint-reply-patterns",
-      "kind": "note",
-      "key": "20-complaint-reply-patterns",
-      "title": "苦情メール返信案を 5 パターン出す prompt",
-      "href": "https://note.com/stats47/n/n311eeeba660b",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:21-disaster-sns-multilang",
-      "kind": "note",
-      "key": "21-disaster-sns-multilang",
-      "title": "災害時の SNS 発信文を Claude Code で多言語化",
-      "href": "https://note.com/stats47/n/nf01a62d2dc16",
       "published": true,
       "rankingKeys": []
     },
@@ -2937,15 +2748,6 @@
       "rankingKeys": []
     },
     {
-      "id": "note:paid-n02da130aae01",
-      "kind": "note",
-      "key": "paid-n02da130aae01",
-      "title": "【第3章】発散データ編：プラスとマイナスの対立を可視化する（全30種）",
-      "href": "https://note.com/stats47/n/n02da130aae01",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
       "id": "note:paid-n0642ad7f7fdd",
       "kind": "note",
       "key": "paid-n0642ad7f7fdd",
@@ -2964,38 +2766,11 @@
       "rankingKeys": []
     },
     {
-      "id": "note:paid-n143a9f6a0050",
-      "kind": "note",
-      "key": "paid-n143a9f6a0050",
-      "title": "e-Stat 統計の前年比較・5 年トレンド・増減ランキングを自動化する",
-      "href": "https://note.com/stats47/n/n143a9f6a0050",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:paid-n2207f3039fd3",
-      "kind": "note",
-      "key": "paid-n2207f3039fd3",
-      "title": ".claude/skills で「毎月の定型業務」を 1 コマンド化する",
-      "href": "https://note.com/stats47/n/n2207f3039fd3",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
       "id": "note:paid-n2406ded99484",
       "kind": "note",
       "key": "paid-n2406ded99484",
       "title": "【格差7.3倍】都道府県「一般行政部門職員数」ランキング｜東京2万人超、地方は3千人以下",
       "href": "https://note.com/stats47/n/n2406ded99484",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:paid-n2c2df066e865",
-      "kind": "note",
-      "key": "paid-n2c2df066e865",
-      "title": "上司に Claude Code 導入を承認させた説明資料 (実例加工)",
-      "href": "https://note.com/stats47/n/n2c2df066e865",
       "published": true,
       "rankingKeys": []
     },
@@ -3054,29 +2829,11 @@
       "rankingKeys": []
     },
     {
-      "id": "note:paid-n66ffb10aa41b",
-      "kind": "note",
-      "key": "paid-n66ffb10aa41b",
-      "title": "【第5章】実践テクニック編：凡例（Legend）とアクセシビリティ",
-      "href": "https://note.com/stats47/n/n66ffb10aa41b",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
       "id": "note:paid-n67de9d45c426",
       "kind": "note",
       "key": "paid-n67de9d45c426",
       "title": "【2021年】趣味・娯楽時間ランキング！1位は茨城・大阪、最下位は沖縄・鹿児島で1.4倍の格差",
       "href": "https://note.com/stats47/n/n67de9d45c426",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:paid-n68eafab07946",
-      "kind": "note",
-      "key": "paid-n68eafab07946",
-      "title": "Subagents で「複数案件の並行調査」を回す",
-      "href": "https://note.com/stats47/n/n68eafab07946",
       "published": true,
       "rankingKeys": []
     },
@@ -3099,38 +2856,11 @@
       "rankingKeys": []
     },
     {
-      "id": "note:paid-n79fefdbd4d4c",
-      "kind": "note",
-      "key": "paid-n79fefdbd4d4c",
-      "title": "【第4章】カテゴリ・循環データ編：定性データの分類と特殊用途（全28種）",
-      "href": "https://note.com/stats47/n/n79fefdbd4d4c",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:paid-n823d76c5cbac",
-      "kind": "note",
-      "key": "paid-n823d76c5cbac",
-      "title": "【第6章・完結】特典・付録：全98種 D3.jsカラーパレット辞書 & 実装チートシート",
-      "href": "https://note.com/stats47/n/n823d76c5cbac",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
       "id": "note:paid-n82a4168eaa19",
       "kind": "note",
       "key": "paid-n82a4168eaa19",
       "title": "中学2年女子の平均体重、地域差は3.1kg！2022年都道府県ランキング",
       "href": "https://note.com/stats47/n/n82a4168eaa19",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:paid-n8558c1a6503a",
-      "kind": "note",
-      "key": "paid-n8558c1a6503a",
-      "title": "退職後のキャリア: AI × 公的セクター経験者の市場価値",
-      "href": "https://note.com/stats47/n/n8558c1a6503a",
       "published": true,
       "rankingKeys": []
     },
@@ -3149,15 +2879,6 @@
       "key": "paid-n92b846280d1a",
       "title": "年収で「塾代」は56倍違う──家計調査 五分位階級別 159品目×25年分CSVデータセット",
       "href": "https://note.com/stats47/n/n92b846280d1a",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:paid-n9f666946d105",
-      "kind": "note",
-      "key": "paid-n9f666946d105",
-      "title": "庁内勉強会の進め方: 30 分で職員を Claude Code 入門させる",
-      "href": "https://note.com/stats47/n/n9f666946d105",
       "published": true,
       "rankingKeys": []
     },
@@ -3185,15 +2906,6 @@
       "key": "paid-naa6eba6efec2",
       "title": "脳血管疾患死亡率、最大2.6倍の地域格差！2022年都道府県ランキングから見る日本の健康課題",
       "href": "https://note.com/stats47/n/naa6eba6efec2",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:paid-naf942acdbe59",
-      "kind": "note",
-      "key": "paid-naf942acdbe59",
-      "title": "災害時の SNS 発信文を Claude Code で多言語化",
-      "href": "https://note.com/stats47/n/naf942acdbe59",
       "published": true,
       "rankingKeys": []
     },
@@ -3248,24 +2960,6 @@
       "key": "paid-nba8bf272cc2b",
       "title": "【格差2.5歳】都道府県「初婚年齢（夫・妻）」ランキング2022：東京と山口の「2.5歳」の差と性別による違い",
       "href": "https://note.com/stats47/n/nba8bf272cc2b",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:paid-nbead1fe772c7",
-      "kind": "note",
-      "key": "paid-nbead1fe772c7",
-      "title": "MCP server を庁内システムにつなぐ実験 (架空 LGWAN 想定)",
-      "href": "https://note.com/stats47/n/nbead1fe772c7",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:paid-ncab0d7b04228",
-      "kind": "note",
-      "key": "paid-ncab0d7b04228",
-      "title": "AI 導入を渋る上席への対応 Q&A 集 (現場感あり)",
-      "href": "https://note.com/stats47/n/ncab0d7b04228",
       "published": true,
       "rankingKeys": []
     },
@@ -3338,42 +3032,6 @@
       "key": "paid-nefecfbe76bd2",
       "title": "【2021年】都道府県の未来への投資力に6倍の格差！投資的経費の割合ランキング、あなたの県は？",
       "href": "https://note.com/stats47/n/nefecfbe76bd2",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:paid-nf0c82ce9cee0",
-      "kind": "note",
-      "key": "paid-nf0c82ce9cee0",
-      "title": "苦情メール返信案を 5 パターン出す prompt",
-      "href": "https://note.com/stats47/n/nf0c82ce9cee0",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:paid-nf80da34b28c3",
-      "kind": "note",
-      "key": "paid-nf80da34b28c3",
-      "title": "【D3.js×Next.js】ダサい地図から脱却するデータ可視化の配色理論。AIへの的確な指示にも使える全98種コード付き",
-      "href": "https://note.com/stats47/n/nf80da34b28c3",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:paid-nfd3ab8213e1f",
-      "kind": "note",
-      "key": "paid-nfd3ab8213e1f",
-      "title": "既存の Excel マクロを Claude Code で Python 移植する",
-      "href": "https://note.com/stats47/n/nfd3ab8213e1f",
-      "published": true,
-      "rankingKeys": []
-    },
-    {
-      "id": "note:paid-nfe2c65e669a8",
-      "kind": "note",
-      "key": "paid-nfe2c65e669a8",
-      "title": "【第2章】順序データの配色カタログ40選＆TypeScript実装レシピ",
-      "href": "https://note.com/stats47/n/nfe2c65e669a8",
       "published": true,
       "rankingKeys": []
     },

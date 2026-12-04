@@ -27,18 +27,6 @@
       "r2_access": "public",
       "status": "r2_ready"
     },
-    "01-claude-code-setup-complete": {
-      "vertical": "koumuin-claude-code",
-      "title": "自治体職員のための Claude Code 環境構築 完全版 (Windows / Mac / WSL 別)",
-      "url": "https://note.com/stats47/n/nc5126820c00d",
-      "is_paid": true,
-      "published_at": "2026-05-21",
-      "r2_path": "note/koumuin-claude-code/01-claude-code-setup-complete",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
     "01-estat-api-key-setup": {
       "vertical": "koumuin-estat-claude-code",
       "title": "e-Stat API キー取得から Claude Code 連携まで — 30 分で完了する初期設定",
@@ -62,18 +50,6 @@
       "r2_access": "public",
       "status": "r2_ready"
     },
-    "02-search-estat-statsdataid": {
-      "vertical": "koumuin-estat-claude-code",
-      "title": "e-Stat の統計表 ID を最短で特定する — search-estat スキルで政府統計を 1 分で見つける",
-      "url": "https://note.com/stats47/n/n7e4572d23a1b",
-      "is_paid": true,
-      "published_at": "2026-06-14",
-      "r2_path": "note/koumuin-estat-claude-code/02-search-estat-statsdataid",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
     "03-fetch-prefecture-ranking": {
       "vertical": "koumuin-estat-claude-code",
       "title": "47 都道府県データを 1 コマンドで取得する — fetch-estat-data スキルの使い方",
@@ -84,30 +60,6 @@
       "r2_body": true,
       "r2_access": "public",
       "status": "r2_ready"
-    },
-    "03-it-dept-security-doc": {
-      "vertical": "koumuin-claude-code",
-      "title": "自治体 IT 担当に渡せる Claude Code セキュリティ説明資料",
-      "url": "https://note.com/stats47/n/nedcf6ded5c36",
-      "is_paid": true,
-      "published_at": "2026-05-21",
-      "r2_path": "note/koumuin-claude-code/03-it-dept-security-doc",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
-    "04-excel-download-and-parse": {
-      "vertical": "koumuin-estat-claude-code",
-      "title": "e-Stat の Excel/CSV を Claude Code で整形する — 多シート・セル結合・元号西暦の処理",
-      "url": "https://note.com/stats47/n/n23262330a5e5",
-      "is_paid": true,
-      "published_at": "2026-06-14",
-      "r2_path": "note/koumuin-estat-claude-code/04-excel-download-and-parse",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
     },
     "04-meeting-minutes-30min-to-5min": {
       "vertical": "koumuin-claude-code",
@@ -120,78 +72,6 @@
       "r2_access": "public",
       "status": "r2_ready"
     },
-    "05-assembly-answer-prompts": {
-      "vertical": "koumuin-claude-code",
-      "title": "議会答弁原稿を Claude Code で 3 案出す prompt 集",
-      "url": "https://note.com/stats47/n/ne4e746d2b0cf",
-      "is_paid": true,
-      "published_at": "2026-05-21",
-      "r2_path": "note/koumuin-claude-code/05-assembly-answer-prompts",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
-    "05-pandas-duckdb-derived-metrics": {
-      "vertical": "koumuin-estat-claude-code",
-      "title": "人口当たり指標・順位・偏差を計算する — pandas / DuckDB で派生指標を 5 行で出す",
-      "url": "https://note.com/stats47/n/n0477d544669b",
-      "is_paid": true,
-      "published_at": "2026-06-14",
-      "r2_path": "note/koumuin-estat-claude-code/05-pandas-duckdb-derived-metrics",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
-    "06-ordinance-revision-review": {
-      "vertical": "koumuin-claude-code",
-      "title": "条例改正案を Claude Code でレビュー: 矛盾検出 + 文体統一",
-      "url": "https://note.com/stats47/n/ne23e18ce9289",
-      "is_paid": true,
-      "published_at": "2026-05-21",
-      "r2_path": "note/koumuin-claude-code/06-ordinance-revision-review",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
-    "06-prefecture-code-and-merge": {
-      "vertical": "koumuin-estat-claude-code",
-      "title": "都道府県コードと地域階層を扱う — JIS X 0401・e-Stat 5 桁・市区町村コード変換",
-      "url": "https://note.com/stats47/n/n7ba7ee560bbb",
-      "is_paid": true,
-      "published_at": "2026-06-14",
-      "r2_path": "note/koumuin-estat-claude-code/06-prefecture-code-and-merge",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
-    "07-official-doc-skills": {
-      "vertical": "koumuin-claude-code",
-      "title": "公文書ライティングを校正させる .claude/skills 完全版",
-      "url": "https://note.com/stats47/n/n1c78ab40901f",
-      "is_paid": true,
-      "published_at": "2026-05-21",
-      "r2_path": "note/koumuin-claude-code/07-official-doc-skills",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
-    "07-year-on-year-diff": {
-      "vertical": "koumuin-estat-claude-code",
-      "title": "e-Stat 統計の前年比較・5 年トレンド・増減ランキングを自動化する",
-      "url": "https://note.com/stats47/n/n0bd95dda8588",
-      "is_paid": true,
-      "published_at": "2026-06-14",
-      "r2_path": "note/koumuin-estat-claude-code/07-year-on-year-diff",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
     "08-benchmark-table-5min": {
       "vertical": "koumuin-estat-claude-code",
       "title": "他自治体ベンチマーク表を 5 分で作る — 議会答弁・議事用の比較資料を自動生成",
@@ -202,30 +82,6 @@
       "r2_body": true,
       "r2_access": "public",
       "status": "r2_ready"
-    },
-    "08-proposal-doc-checklist-20": {
-      "vertical": "koumuin-claude-code",
-      "title": "起案文・決裁文の AI 査読チェックリスト 20 項目",
-      "url": "https://note.com/stats47/n/n59c27bbc973e",
-      "is_paid": true,
-      "published_at": "2026-05-21",
-      "r2_path": "note/koumuin-claude-code/08-proposal-doc-checklist-20",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
-    "09-assembly-chart-generation": {
-      "vertical": "koumuin-estat-claude-code",
-      "title": "議会答弁・県民向けチャートを Claude Code で生成 — D3 / Recharts / matplotlib 使い分け",
-      "url": "https://note.com/stats47/n/nce1681932f40",
-      "is_paid": true,
-      "published_at": "2026-06-14",
-      "r2_path": "note/koumuin-estat-claude-code/09-assembly-chart-generation",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
     },
     "09-assembly-question-points": {
       "vertical": "koumuin-claude-code",
@@ -249,30 +105,6 @@
       "r2_access": "public",
       "status": "r2_ready"
     },
-    "10-claude-skills-routinize": {
-      "vertical": "koumuin-estat-claude-code",
-      "title": "月次の e-Stat 集計を .claude/skills で 1 コマンド化する — 定型業務をスキル化する設計",
-      "url": "https://note.com/stats47/n/n53c16adaf2c7",
-      "is_paid": true,
-      "published_at": "2026-06-14",
-      "r2_path": "note/koumuin-estat-claude-code/10-claude-skills-routinize",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
-    "11-hooks-personal-info-masking": {
-      "vertical": "koumuin-claude-code",
-      "title": "Claude Code Hooks で個人情報マスキングを自動化する",
-      "url": "https://note.com/stats47/n/ne54920337944",
-      "is_paid": true,
-      "published_at": "2026-05-21",
-      "r2_path": "note/koumuin-claude-code/11-hooks-personal-info-masking",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
     "11-mcp-sqlite-search": {
       "vertical": "koumuin-estat-claude-code",
       "title": "MCP sqlite で自前 DB と e-Stat を連携 — stats47 のような統計ダッシュボードを職場で再現",
@@ -280,18 +112,6 @@
       "is_paid": true,
       "published_at": "2026-06-14",
       "r2_path": "note/koumuin-estat-claude-code/11-mcp-sqlite-search",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
-    "12-audit-ready-settings": {
-      "vertical": "koumuin-claude-code",
-      "title": "監査に耐える AI 活用ログを残す .claude/settings.json",
-      "url": "https://note.com/stats47/n/nc53fa60114f8",
-      "is_paid": true,
-      "published_at": "2026-05-21",
-      "r2_path": "note/koumuin-claude-code/12-audit-ready-settings",
       "r2_body": true,
       "r2_access": "private",
       "status": "r2_ready",
@@ -344,54 +164,6 @@
       "r2_access": "public",
       "status": "r2_ready"
     },
-    "15-data-preprocessing-intro": {
-      "vertical": "koumuin-claude-code",
-      "title": "統計データ加工: 公務員のための Claude Code × データ前処理入門",
-      "url": "https://note.com/stats47/n/naf04e81afb7b",
-      "is_paid": true,
-      "published_at": "2026-05-22",
-      "r2_path": "note/koumuin-claude-code/15-data-preprocessing-intro",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
-    "16-subsidy-doc-consistency": {
-      "vertical": "koumuin-claude-code",
-      "title": "補助金申請書類の整合性チェックを Claude Code で",
-      "url": "https://note.com/stats47/n/nb62db0d2826f",
-      "is_paid": true,
-      "published_at": "2026-05-22",
-      "r2_path": "note/koumuin-claude-code/16-subsidy-doc-consistency",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
-    "17-year-on-year-analysis": {
-      "vertical": "koumuin-claude-code",
-      "title": "決算書類の前年比較分析を 5 分で出す手順",
-      "url": "https://note.com/stats47/n/n5afa58e8e1e4",
-      "is_paid": true,
-      "published_at": "2026-05-22",
-      "r2_path": "note/koumuin-claude-code/17-year-on-year-analysis",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
-    "18-pr-magazine-rewrite": {
-      "vertical": "koumuin-claude-code",
-      "title": "広報誌の原稿を Claude Code でリライト: 読みやすさスコア化",
-      "url": "https://note.com/stats47/n/nef4df902db37",
-      "is_paid": true,
-      "published_at": "2026-05-22",
-      "r2_path": "note/koumuin-claude-code/18-pr-magazine-rewrite",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
     "19-faq-auto-generation": {
       "vertical": "koumuin-claude-code",
       "title": "住民問い合わせ FAQ を Claude Code で自動生成",
@@ -402,30 +174,6 @@
       "r2_body": true,
       "r2_access": "public",
       "status": "r2_ready"
-    },
-    "20-complaint-reply-patterns": {
-      "vertical": "koumuin-claude-code",
-      "title": "苦情メール返信案を 5 パターン出す prompt",
-      "url": "https://note.com/stats47/n/n311eeeba660b",
-      "is_paid": true,
-      "published_at": "2026-06-16",
-      "r2_path": "note/koumuin-claude-code/20-complaint-reply-patterns",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
-    "21-disaster-sns-multilang": {
-      "vertical": "koumuin-claude-code",
-      "title": "災害時の SNS 発信文を Claude Code で多言語化",
-      "url": "https://note.com/stats47/n/nf01a62d2dc16",
-      "is_paid": true,
-      "published_at": "2026-06-16",
-      "r2_path": "note/koumuin-claude-code/21-disaster-sns-multilang",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
     },
     "31-claude-code-how-to-ask": {
       "vertical": "koumuin-claude-code",
@@ -2893,18 +2641,6 @@
       "status": "r2_ready",
       "price_jpy": 200
     },
-    "paid-n02da130aae01": {
-      "vertical": "stats47-note",
-      "title": "【第3章】発散データ編：プラスとマイナスの対立を可視化する（全30種）",
-      "url": "https://note.com/stats47/n/n02da130aae01",
-      "is_paid": true,
-      "published_at": "2025-12-17",
-      "r2_path": "note/stats47-note/n02da130aae01",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 200
-    },
     "paid-n0642ad7f7fdd": {
       "vertical": "stats47-note",
       "title": "農業所得ランキング2003：トップ北海道は最下位滋賀の17倍！驚きの地域格差",
@@ -2929,30 +2665,6 @@
       "status": "r2_ready",
       "price_jpy": 200
     },
-    "paid-n143a9f6a0050": {
-      "vertical": "koumuin-estat-claude-code",
-      "title": "e-Stat 統計の前年比較・5 年トレンド・増減ランキングを自動化する",
-      "url": "https://note.com/stats47/n/n143a9f6a0050",
-      "is_paid": true,
-      "published_at": "2026-06-14",
-      "r2_path": "note/koumuin-estat-claude-code/n143a9f6a0050",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
-    "paid-n2207f3039fd3": {
-      "vertical": "stats47-note",
-      "title": ".claude/skills で「毎月の定型業務」を 1 コマンド化する",
-      "url": "https://note.com/stats47/n/n2207f3039fd3",
-      "is_paid": true,
-      "published_at": "2026-05-22",
-      "r2_path": "note/stats47-note/n2207f3039fd3",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
     "paid-n2406ded99484": {
       "vertical": "stats47-note",
       "title": "【格差7.3倍】都道府県「一般行政部門職員数」ランキング｜東京2万人超、地方は3千人以下",
@@ -2964,18 +2676,6 @@
       "r2_access": "private",
       "status": "r2_ready",
       "price_jpy": 200
-    },
-    "paid-n2c2df066e865": {
-      "vertical": "stats47-note",
-      "title": "上司に Claude Code 導入を承認させた説明資料 (実例加工)",
-      "url": "https://note.com/stats47/n/n2c2df066e865",
-      "is_paid": true,
-      "published_at": "2026-05-22",
-      "r2_path": "note/stats47-note/n2c2df066e865",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
     },
     "paid-n2d43e8cd6054": {
       "vertical": "stats47-note",
@@ -3048,18 +2748,6 @@
       "status": "r2_ready",
       "price_jpy": 200
     },
-    "paid-n66ffb10aa41b": {
-      "vertical": "stats47-note",
-      "title": "【第5章】実践テクニック編：凡例（Legend）とアクセシビリティ",
-      "url": "https://note.com/stats47/n/n66ffb10aa41b",
-      "is_paid": true,
-      "published_at": "2025-12-17",
-      "r2_path": "note/stats47-note/n66ffb10aa41b",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 200
-    },
     "paid-n67de9d45c426": {
       "vertical": "stats47-note",
       "title": "【2021年】趣味・娯楽時間ランキング！1位は茨城・大阪、最下位は沖縄・鹿児島で1.4倍の格差",
@@ -3070,18 +2758,6 @@
       "r2_body": true,
       "r2_access": "public",
       "status": "r2_ready"
-    },
-    "paid-n68eafab07946": {
-      "vertical": "stats47-note",
-      "title": "Subagents で「複数案件の並行調査」を回す",
-      "url": "https://note.com/stats47/n/n68eafab07946",
-      "is_paid": true,
-      "published_at": "2026-05-22",
-      "r2_path": "note/stats47-note/n68eafab07946",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
     },
     "paid-n7290144784d4": {
       "vertical": "stats47-note",
@@ -3107,30 +2783,6 @@
       "status": "r2_ready",
       "price_jpy": 200
     },
-    "paid-n79fefdbd4d4c": {
-      "vertical": "stats47-note",
-      "title": "【第4章】カテゴリ・循環データ編：定性データの分類と特殊用途（全28種）",
-      "url": "https://note.com/stats47/n/n79fefdbd4d4c",
-      "is_paid": true,
-      "published_at": "2025-12-17",
-      "r2_path": "note/stats47-note/n79fefdbd4d4c",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 200
-    },
-    "paid-n823d76c5cbac": {
-      "vertical": "stats47-note",
-      "title": "【第6章・完結】特典・付録：全98種 D3.jsカラーパレット辞書 & 実装チートシート",
-      "url": "https://note.com/stats47/n/n823d76c5cbac",
-      "is_paid": true,
-      "published_at": "2025-12-17",
-      "r2_path": "note/stats47-note/n823d76c5cbac",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 200
-    },
     "paid-n82a4168eaa19": {
       "vertical": "stats47-note",
       "title": "中学2年女子の平均体重、地域差は3.1kg！2022年都道府県ランキング",
@@ -3142,18 +2794,6 @@
       "r2_access": "private",
       "status": "r2_ready",
       "price_jpy": 200
-    },
-    "paid-n8558c1a6503a": {
-      "vertical": "stats47-note",
-      "title": "退職後のキャリア: AI × 公的セクター経験者の市場価値",
-      "url": "https://note.com/stats47/n/n8558c1a6503a",
-      "is_paid": true,
-      "published_at": "2026-05-22",
-      "r2_path": "note/stats47-note/n8558c1a6503a",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
     },
     "paid-n925aa92c4ee4": {
       "vertical": "stats47-note",
@@ -3178,18 +2818,6 @@
       "r2_access": "private",
       "status": "r2_ready",
       "price_jpy": 500
-    },
-    "paid-n9f666946d105": {
-      "vertical": "koumuin-claude-code",
-      "title": "庁内勉強会の進め方: 30 分で職員を Claude Code 入門させる",
-      "url": "https://note.com/stats47/n/n9f666946d105",
-      "is_paid": true,
-      "published_at": "2026-05-22",
-      "r2_path": "note/koumuin-claude-code/n9f666946d105",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
     },
     "paid-na16afa534c77": {
       "vertical": "stats47-note",
@@ -3226,18 +2854,6 @@
       "r2_access": "private",
       "status": "r2_ready",
       "price_jpy": 200
-    },
-    "paid-naf942acdbe59": {
-      "vertical": "stats47-note",
-      "title": "災害時の SNS 発信文を Claude Code で多言語化",
-      "url": "https://note.com/stats47/n/naf942acdbe59",
-      "is_paid": true,
-      "published_at": "2026-05-22",
-      "r2_path": "note/stats47-note/naf942acdbe59",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
     },
     "paid-nafcc04dcd988": {
       "vertical": "stats47-note",
@@ -3309,30 +2925,6 @@
       "r2_body": true,
       "r2_access": "public",
       "status": "r2_ready"
-    },
-    "paid-nbead1fe772c7": {
-      "vertical": "stats47-note",
-      "title": "MCP server を庁内システムにつなぐ実験 (架空 LGWAN 想定)",
-      "url": "https://note.com/stats47/n/nbead1fe772c7",
-      "is_paid": true,
-      "published_at": "2026-05-22",
-      "r2_path": "note/stats47-note/nbead1fe772c7",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
-    "paid-ncab0d7b04228": {
-      "vertical": "stats47-note",
-      "title": "AI 導入を渋る上席への対応 Q&A 集 (現場感あり)",
-      "url": "https://note.com/stats47/n/ncab0d7b04228",
-      "is_paid": true,
-      "published_at": "2026-05-22",
-      "r2_path": "note/stats47-note/ncab0d7b04228",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
     },
     "paid-ncf695ba6eb35": {
       "vertical": "stats47-note",
@@ -3425,54 +3017,6 @@
       "is_paid": true,
       "published_at": "2025-12-22",
       "r2_path": "note/stats47-note/nefecfbe76bd2",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 200
-    },
-    "paid-nf0c82ce9cee0": {
-      "vertical": "stats47-note",
-      "title": "苦情メール返信案を 5 パターン出す prompt",
-      "url": "https://note.com/stats47/n/nf0c82ce9cee0",
-      "is_paid": true,
-      "published_at": "2026-05-22",
-      "r2_path": "note/stats47-note/nf0c82ce9cee0",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
-    "paid-nf80da34b28c3": {
-      "vertical": "koumuin-gis",
-      "title": "【D3.js×Next.js】ダサい地図から脱却するデータ可視化の配色理論。AIへの的確な指示にも使える全98種コード付き",
-      "url": "https://note.com/stats47/n/nf80da34b28c3",
-      "is_paid": true,
-      "published_at": "2025-12-16",
-      "r2_path": "note/koumuin-gis/nf80da34b28c3",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 200
-    },
-    "paid-nfd3ab8213e1f": {
-      "vertical": "stats47-note",
-      "title": "既存の Excel マクロを Claude Code で Python 移植する",
-      "url": "https://note.com/stats47/n/nfd3ab8213e1f",
-      "is_paid": true,
-      "published_at": "2026-05-22",
-      "r2_path": "note/stats47-note/nfd3ab8213e1f",
-      "r2_body": true,
-      "r2_access": "private",
-      "status": "r2_ready",
-      "price_jpy": 300
-    },
-    "paid-nfe2c65e669a8": {
-      "vertical": "stats47-note",
-      "title": "【第2章】順序データの配色カタログ40選＆TypeScript実装レシピ",
-      "url": "https://note.com/stats47/n/nfe2c65e669a8",
-      "is_paid": true,
-      "published_at": "2025-12-17",
-      "r2_path": "note/stats47-note/nfe2c65e669a8",
       "r2_body": true,
       "r2_access": "private",
       "status": "r2_ready",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "account": "stats47",
-  "updatedAt": "2026-12-02T02:32:22.794Z",
+  "updatedAt": "2026-12-04T00:55:28.477Z",
   "articles": [
     {
       "articleKey": "00-claude-code-intro-for-public-servants",
@@ -28,21 +28,6 @@
         "url": "https://assets.st-note.com/production/uploads/images/324640102/rectangle_large_type_2_c80876c5b71c1693c27ecc8a38f193ad.png?fit=bounds&quality=85&width=1280",
         "observedAt": "2026-11-28T00:16:40.570Z",
         "revisionId": "c1ce799077d238d7601e4e0ad1f89ad198d05d754476d8827d20c7f59809dc8e"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "01-claude-code-setup-complete",
-      "noteUrl": "https://note.com/stats47/n/nc5126820c00d",
-      "candidateRevisionId": "79e66d2966dc863740103370566ec0fc05391f8817b362904562dbae8bffbd21",
-      "approvedRevisionId": "79e66d2966dc863740103370566ec0fc05391f8817b362904562dbae8bffbd21",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/331995956/rectangle_large_type_2_97edd257a30e5eb74a1bae6cf34b3412.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:41.576Z",
-        "revisionId": "79e66d2966dc863740103370566ec0fc05391f8817b362904562dbae8bffbd21"
       },
       "missingVersions": [
         "2026-09-28-v4"
@@ -79,21 +64,6 @@
       ]
     },
     {
-      "articleKey": "02-search-estat-statsdataid",
-      "noteUrl": "https://note.com/stats47/n/n7e4572d23a1b",
-      "candidateRevisionId": "907533fb49f2ea21627037fcb72902912d872fbea20145458585b1c6105fce8a",
-      "approvedRevisionId": "907533fb49f2ea21627037fcb72902912d872fbea20145458585b1c6105fce8a",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/331996002/rectangle_large_type_2_7d4a6facd45e516565c29661b79f99f2.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.384Z",
-        "revisionId": "907533fb49f2ea21627037fcb72902912d872fbea20145458585b1c6105fce8a"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
       "articleKey": "03-fetch-prefecture-ranking",
       "noteUrl": "https://note.com/stats47/n/n914ee28ff773",
       "candidateRevisionId": "8a10042eef4e0d0250af873edff85d2382f77b1ffda5341b3f075e88129e2b3a",
@@ -103,36 +73,6 @@
         "url": "https://assets.st-note.com/production/uploads/images/331996023/rectangle_large_type_2_53feceb80a3994de21ea67ff1618b965.png?fit=bounds&quality=85&width=1280",
         "observedAt": "2026-11-28T00:16:40.437Z",
         "revisionId": "8a10042eef4e0d0250af873edff85d2382f77b1ffda5341b3f075e88129e2b3a"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "03-it-dept-security-doc",
-      "noteUrl": "https://note.com/stats47/n/nedcf6ded5c36",
-      "candidateRevisionId": "f8846229fc9eec8bd3a669f891c3b2b865c1b6dc18e167e96d83076f1a718948",
-      "approvedRevisionId": "f8846229fc9eec8bd3a669f891c3b2b865c1b6dc18e167e96d83076f1a718948",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/331996047/rectangle_large_type_2_426d3c23661be1357dcd1a6f5f2f1853.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:41.492Z",
-        "revisionId": "f8846229fc9eec8bd3a669f891c3b2b865c1b6dc18e167e96d83076f1a718948"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "04-excel-download-and-parse",
-      "noteUrl": "https://note.com/stats47/n/n23262330a5e5",
-      "candidateRevisionId": "77fbae31230eec781e0524f78b3286eb7610ee1f361fb0ada1cb21d6732eba81",
-      "approvedRevisionId": "77fbae31230eec781e0524f78b3286eb7610ee1f361fb0ada1cb21d6732eba81",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/331996073/rectangle_large_type_2_6ef7d7cde6586cf78ed9c723d02e32e5.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.326Z",
-        "revisionId": "77fbae31230eec781e0524f78b3286eb7610ee1f361fb0ada1cb21d6732eba81"
       },
       "missingVersions": [
         "2026-09-28-v4"
@@ -154,96 +94,6 @@
       ]
     },
     {
-      "articleKey": "05-assembly-answer-prompts",
-      "noteUrl": "https://note.com/stats47/n/ne4e746d2b0cf",
-      "candidateRevisionId": "2bd3312074e684490fd26522307c485d672440bbf77d8f753d211f6ccf7d298c",
-      "approvedRevisionId": "2bd3312074e684490fd26522307c485d672440bbf77d8f753d211f6ccf7d298c",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/331996114/rectangle_large_type_2_579b4cec0e0aa5a3161665acdf6a6813.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:41.443Z",
-        "revisionId": "2bd3312074e684490fd26522307c485d672440bbf77d8f753d211f6ccf7d298c"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "05-pandas-duckdb-derived-metrics",
-      "noteUrl": "https://note.com/stats47/n/n0477d544669b",
-      "candidateRevisionId": "13b9407e485296a9ff2cd561f511f25d19597560a3f7ed3365e836c5aa0adfa4",
-      "approvedRevisionId": "13b9407e485296a9ff2cd561f511f25d19597560a3f7ed3365e836c5aa0adfa4",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/331996155/rectangle_large_type_2_8633d038e2ee16b805f0127767e09965.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.320Z",
-        "revisionId": "13b9407e485296a9ff2cd561f511f25d19597560a3f7ed3365e836c5aa0adfa4"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "06-ordinance-revision-review",
-      "noteUrl": "https://note.com/stats47/n/ne23e18ce9289",
-      "candidateRevisionId": "cf3b7911b278ad0b90e2446abae20f150bec36a72b96af452021161146ed02c5",
-      "approvedRevisionId": "cf3b7911b278ad0b90e2446abae20f150bec36a72b96af452021161146ed02c5",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/331999216/rectangle_large_type_2_4fdd4f45d7461ea13c09175622373d12.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:41.337Z",
-        "revisionId": "cf3b7911b278ad0b90e2446abae20f150bec36a72b96af452021161146ed02c5"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "06-prefecture-code-and-merge",
-      "noteUrl": "https://note.com/stats47/n/n7ba7ee560bbb",
-      "candidateRevisionId": "985234fbf5c46515adf4c4d118e26e85239dd91bee322e065459f519a05053bb",
-      "approvedRevisionId": "985234fbf5c46515adf4c4d118e26e85239dd91bee322e065459f519a05053bb",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/331999237/rectangle_large_type_2_0ee911e9a67982a8fec67a9ff18371f5.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.259Z",
-        "revisionId": "985234fbf5c46515adf4c4d118e26e85239dd91bee322e065459f519a05053bb"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "07-official-doc-skills",
-      "noteUrl": "https://note.com/stats47/n/n1c78ab40901f",
-      "candidateRevisionId": "2225b07d4bf0816b3e431df9a81b61bca635d5ecc1c6adfce4d0bbe85b8b7a87",
-      "approvedRevisionId": "2225b07d4bf0816b3e431df9a81b61bca635d5ecc1c6adfce4d0bbe85b8b7a87",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/331999250/rectangle_large_type_2_171f93b57a7841c04c4fad95cfda1d50.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:41.292Z",
-        "revisionId": "2225b07d4bf0816b3e431df9a81b61bca635d5ecc1c6adfce4d0bbe85b8b7a87"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "07-year-on-year-diff",
-      "noteUrl": "https://note.com/stats47/n/n0bd95dda8588",
-      "candidateRevisionId": "2ef33a0d1b2c7a56bf246316616cf3edb3ab4e774a202e083a94bba253f7b637",
-      "approvedRevisionId": "2ef33a0d1b2c7a56bf246316616cf3edb3ab4e774a202e083a94bba253f7b637",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/331999281/rectangle_large_type_2_25bb5aad8976a1db7d8ceaaeeed382b8.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.149Z",
-        "revisionId": "2ef33a0d1b2c7a56bf246316616cf3edb3ab4e774a202e083a94bba253f7b637"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
       "articleKey": "08-benchmark-table-5min",
       "noteUrl": "https://note.com/stats47/n/nd4afc48385a3",
       "candidateRevisionId": "dc30805f22ed59c8ae288dc6f9c5b789ad802c6f0c75260704524d24939ca495",
@@ -253,36 +103,6 @@
         "url": "https://assets.st-note.com/production/uploads/images/331999296/rectangle_large_type_2_2e8647544a11d873ca0ad80590384a03.png?fit=bounds&quality=85&width=1280",
         "observedAt": "2026-11-28T00:16:40.426Z",
         "revisionId": "dc30805f22ed59c8ae288dc6f9c5b789ad802c6f0c75260704524d24939ca495"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "08-proposal-doc-checklist-20",
-      "noteUrl": "https://note.com/stats47/n/n59c27bbc973e",
-      "candidateRevisionId": "9855b8595030686284e7d5bad339be5819922ec0e2bbe8c963abc4284455842e",
-      "approvedRevisionId": "9855b8595030686284e7d5bad339be5819922ec0e2bbe8c963abc4284455842e",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/331999321/rectangle_large_type_2_dd0c45653e40f771b49f6e1bb0f2a0d9.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:41.270Z",
-        "revisionId": "9855b8595030686284e7d5bad339be5819922ec0e2bbe8c963abc4284455842e"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "09-assembly-chart-generation",
-      "noteUrl": "https://note.com/stats47/n/nce1681932f40",
-      "candidateRevisionId": "8aa0ec238cdd0e3266fb107e859912f2a9b814f3ab129d8888cbdc923a110975",
-      "approvedRevisionId": "8aa0ec238cdd0e3266fb107e859912f2a9b814f3ab129d8888cbdc923a110975",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/331999348/rectangle_large_type_2_c6fe685e58a9d816e4cf7ec1469a6292.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.076Z",
-        "revisionId": "8aa0ec238cdd0e3266fb107e859912f2a9b814f3ab129d8888cbdc923a110975"
       },
       "missingVersions": [
         "2026-09-28-v4"
@@ -319,36 +139,6 @@
       ]
     },
     {
-      "articleKey": "10-claude-skills-routinize",
-      "noteUrl": "https://note.com/stats47/n/n53c16adaf2c7",
-      "candidateRevisionId": "b3144122e72a969108cb077373181f9c7f2fa980e7b904306dd8197554f2ef5d",
-      "approvedRevisionId": "b3144122e72a969108cb077373181f9c7f2fa980e7b904306dd8197554f2ef5d",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/331999408/rectangle_large_type_2_669f3e3d90bc625bab865b7ca2395295.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.205Z",
-        "revisionId": "b3144122e72a969108cb077373181f9c7f2fa980e7b904306dd8197554f2ef5d"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "11-hooks-personal-info-masking",
-      "noteUrl": "https://note.com/stats47/n/ne54920337944",
-      "candidateRevisionId": "6cf9eda395a0e017c9ba59f169a797a7ecbd6530a6f1ed8fef59cd7f5e7bff1e",
-      "approvedRevisionId": "6cf9eda395a0e017c9ba59f169a797a7ecbd6530a6f1ed8fef59cd7f5e7bff1e",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/332002645/rectangle_large_type_2_4c4a0b6c0459900c0417e028e0e31a98.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:41.169Z",
-        "revisionId": "6cf9eda395a0e017c9ba59f169a797a7ecbd6530a6f1ed8fef59cd7f5e7bff1e"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
       "articleKey": "11-mcp-sqlite-search",
       "noteUrl": "https://note.com/stats47/n/n347f923606f1",
       "candidateRevisionId": "bb23a4b4fe5d28617191096382669f3040d19122aa8380fced502ae0673b7ab7",
@@ -358,21 +148,6 @@
         "url": "https://assets.st-note.com/production/uploads/images/332002691/rectangle_large_type_2_7f7c518fe096a14445302c90b12ca95d.png?fit=bounds&quality=85&width=1280",
         "observedAt": "2026-11-28T00:16:40.195Z",
         "revisionId": "bb23a4b4fe5d28617191096382669f3040d19122aa8380fced502ae0673b7ab7"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "12-audit-ready-settings",
-      "noteUrl": "https://note.com/stats47/n/nc53fa60114f8",
-      "candidateRevisionId": "93e7569a69004364b9911cca6d6907e6b69a878b8252b8154ba92980a5833ac8",
-      "approvedRevisionId": "93e7569a69004364b9911cca6d6907e6b69a878b8252b8154ba92980a5833ac8",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/332002727/rectangle_large_type_2_0f566758fdb02456dce7f3c52a46b47e.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:41.160Z",
-        "revisionId": "93e7569a69004364b9911cca6d6907e6b69a878b8252b8154ba92980a5833ac8"
       },
       "missingVersions": [
         "2026-09-28-v4"
@@ -435,66 +210,6 @@
       ]
     },
     {
-      "articleKey": "15-data-preprocessing-intro",
-      "noteUrl": "https://note.com/stats47/n/naf04e81afb7b",
-      "candidateRevisionId": "6fea13a2da391f5bf578c18c0c9c1274bb0d3aba28efb9699b498d0be6c32e5e",
-      "approvedRevisionId": "6fea13a2da391f5bf578c18c0c9c1274bb0d3aba28efb9699b498d0be6c32e5e",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/332002852/rectangle_large_type_2_fe5f1351edb7e1d9041693933abbea42.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:41.047Z",
-        "revisionId": "6fea13a2da391f5bf578c18c0c9c1274bb0d3aba28efb9699b498d0be6c32e5e"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "16-subsidy-doc-consistency",
-      "noteUrl": "https://note.com/stats47/n/nb62db0d2826f",
-      "candidateRevisionId": "a8603e79f4ded47b62620e34c2c1342c31d392636aab9be46f98ec37ed54028b",
-      "approvedRevisionId": "a8603e79f4ded47b62620e34c2c1342c31d392636aab9be46f98ec37ed54028b",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/332002883/rectangle_large_type_2_3f8baf113b71ed87be65a65f60464610.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:41.042Z",
-        "revisionId": "a8603e79f4ded47b62620e34c2c1342c31d392636aab9be46f98ec37ed54028b"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "17-year-on-year-analysis",
-      "noteUrl": "https://note.com/stats47/n/n5afa58e8e1e4",
-      "candidateRevisionId": "2958b4bd77d0c7fd668ded19bca79882f9acf42e1585f27f44264c4b32cc8aa4",
-      "approvedRevisionId": "2958b4bd77d0c7fd668ded19bca79882f9acf42e1585f27f44264c4b32cc8aa4",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/332002901/rectangle_large_type_2_4a0ca3b17ec9b6d1933fa9c9bd5172ce.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:41.020Z",
-        "revisionId": "2958b4bd77d0c7fd668ded19bca79882f9acf42e1585f27f44264c4b32cc8aa4"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "18-pr-magazine-rewrite",
-      "noteUrl": "https://note.com/stats47/n/nef4df902db37",
-      "candidateRevisionId": "b3dda2d939b1318b453521144ad32ed0009567b640d94ae2633299976890b053",
-      "approvedRevisionId": "b3dda2d939b1318b453521144ad32ed0009567b640d94ae2633299976890b053",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/332002930/rectangle_large_type_2_3a4e34a8de40c53f41c5db3c25acba82.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.970Z",
-        "revisionId": "b3dda2d939b1318b453521144ad32ed0009567b640d94ae2633299976890b053"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
       "articleKey": "19-faq-auto-generation",
       "noteUrl": "https://note.com/stats47/n/nb149e4940b5f",
       "candidateRevisionId": "435d9d803322476a4dd05d9c48f7ad2c7d9385a52e2af83169b8a236e774352c",
@@ -504,36 +219,6 @@
         "url": "https://assets.st-note.com/production/uploads/images/324640133/rectangle_large_type_2_7fa6f33be91625133df883479e005f90.png?fit=bounds&quality=85&width=1280",
         "observedAt": "2026-11-28T00:16:40.110Z",
         "revisionId": "435d9d803322476a4dd05d9c48f7ad2c7d9385a52e2af83169b8a236e774352c"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "20-complaint-reply-patterns",
-      "noteUrl": "https://note.com/stats47/n/n311eeeba660b",
-      "candidateRevisionId": "170b339a8f15cb65cdf964716536b1b3f98d580f510fc863fe200fe21a4334a2",
-      "approvedRevisionId": "170b339a8f15cb65cdf964716536b1b3f98d580f510fc863fe200fe21a4334a2",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/332003301/rectangle_large_type_2_6c1911b3c93329bcd7861acb64d4f790.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.069Z",
-        "revisionId": "170b339a8f15cb65cdf964716536b1b3f98d580f510fc863fe200fe21a4334a2"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "21-disaster-sns-multilang",
-      "noteUrl": "https://note.com/stats47/n/nf01a62d2dc16",
-      "candidateRevisionId": "2a9d1a3234ff8d9a5cf03bbc92276d22bc7da98ac7338d7880745e4456ec1162",
-      "approvedRevisionId": "2a9d1a3234ff8d9a5cf03bbc92276d22bc7da98ac7338d7880745e4456ec1162",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/332006631/rectangle_large_type_2_430f6214476060b17837371593a0c5a5.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.026Z",
-        "revisionId": "2a9d1a3234ff8d9a5cf03bbc92276d22bc7da98ac7338d7880745e4456ec1162"
       },
       "missingVersions": [
         "2026-09-28-v4"
@@ -3965,21 +3650,6 @@
       ]
     },
     {
-      "articleKey": "paid-n02da130aae01",
-      "noteUrl": "https://note.com/stats47/n/n02da130aae01",
-      "candidateRevisionId": "c35e7a0e99a1c0f05f3b0a005525b51041fc4566048455c296384d0c61e2b842",
-      "approvedRevisionId": "c35e7a0e99a1c0f05f3b0a005525b51041fc4566048455c296384d0c61e2b842",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/324652878/rectangle_large_type_2_dc8c307414299b5aa2b0d53a13247829.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:45.674Z",
-        "revisionId": "c35e7a0e99a1c0f05f3b0a005525b51041fc4566048455c296384d0c61e2b842"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
       "articleKey": "paid-n0642ad7f7fdd",
       "noteUrl": "https://note.com/stats47/n/n0642ad7f7fdd",
       "candidateRevisionId": "75bd5eda3b6a10c23e4c14c82a97b1621b0cf41ebe6cb38e55481233f1d20e1c",
@@ -4010,36 +3680,6 @@
       ]
     },
     {
-      "articleKey": "paid-n143a9f6a0050",
-      "noteUrl": "https://note.com/stats47/n/n143a9f6a0050",
-      "candidateRevisionId": "3abc51d4fb8b8ce98d5bacdaab3cc76c480635d3f750b93325ff841da53204c3",
-      "approvedRevisionId": "3abc51d4fb8b8ce98d5bacdaab3cc76c480635d3f750b93325ff841da53204c3",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/332036277/rectangle_large_type_2_e8e9b606287a21a40eabcfbef7856ef5.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.206Z",
-        "revisionId": "3abc51d4fb8b8ce98d5bacdaab3cc76c480635d3f750b93325ff841da53204c3"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "paid-n2207f3039fd3",
-      "noteUrl": "https://note.com/stats47/n/n2207f3039fd3",
-      "candidateRevisionId": "2673ff9791903e9125290f65f702ffe62ed27ceaf12466b36c3cb1e863903628",
-      "approvedRevisionId": "2673ff9791903e9125290f65f702ffe62ed27ceaf12466b36c3cb1e863903628",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/327607736/rectangle_large_type_2_ea559318c0989eb98f085074256fd4dd.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.860Z",
-        "revisionId": "2673ff9791903e9125290f65f702ffe62ed27ceaf12466b36c3cb1e863903628"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
       "articleKey": "paid-n2406ded99484",
       "noteUrl": "https://note.com/stats47/n/n2406ded99484",
       "candidateRevisionId": "e84c9d09e175bee29855c955a407ca3d2ce4ad14bff9b3626490ee4c578faf20",
@@ -4049,21 +3689,6 @@
         "url": "https://assets.st-note.com/production/uploads/images/327704619/rectangle_large_type_2_dcb2dd1d414537918f3984f19fdb50dd.png?fit=bounds&quality=85&width=1280",
         "observedAt": "2026-11-28T00:16:45.428Z",
         "revisionId": "e84c9d09e175bee29855c955a407ca3d2ce4ad14bff9b3626490ee4c578faf20"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "paid-n2c2df066e865",
-      "noteUrl": "https://note.com/stats47/n/n2c2df066e865",
-      "candidateRevisionId": "47b630f46a42478ee2b7ef3bfc78882238e2f74993e22d7d64566599593cc0af",
-      "approvedRevisionId": "47b630f46a42478ee2b7ef3bfc78882238e2f74993e22d7d64566599593cc0af",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/327607901/rectangle_large_type_2_20a8105ccc80076317b300b2f0619446.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.734Z",
-        "revisionId": "47b630f46a42478ee2b7ef3bfc78882238e2f74993e22d7d64566599593cc0af"
       },
       "missingVersions": [
         "2026-09-28-v4"
@@ -4160,21 +3785,6 @@
       ]
     },
     {
-      "articleKey": "paid-n66ffb10aa41b",
-      "noteUrl": "https://note.com/stats47/n/n66ffb10aa41b",
-      "candidateRevisionId": "d905880e66b3456b9679a7d77f7b2ed4aa0724a1d72ce1eb7cff718d0c5c4837",
-      "approvedRevisionId": "d905880e66b3456b9679a7d77f7b2ed4aa0724a1d72ce1eb7cff718d0c5c4837",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/324640858/rectangle_large_type_2_0a29d0c6a03f4d560446a283b988a393.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:45.645Z",
-        "revisionId": "d905880e66b3456b9679a7d77f7b2ed4aa0724a1d72ce1eb7cff718d0c5c4837"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
       "articleKey": "paid-n67de9d45c426",
       "noteUrl": "https://note.com/stats47/n/n67de9d45c426",
       "candidateRevisionId": "da4b681c4d3c38d247a00f48597174a4d0f53df21a3072e55504f3faa8b84bad",
@@ -4184,21 +3794,6 @@
         "url": "https://assets.st-note.com/production/uploads/images/327699058/rectangle_large_type_2_ee40711ea3cc943c8ad156c5dadbd807.png?fit=bounds&quality=85&width=1280",
         "observedAt": "2026-11-28T00:16:45.000Z",
         "revisionId": "da4b681c4d3c38d247a00f48597174a4d0f53df21a3072e55504f3faa8b84bad"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "paid-n68eafab07946",
-      "noteUrl": "https://note.com/stats47/n/n68eafab07946",
-      "candidateRevisionId": "36a6327c3813138b11efdfaf50e0e7b0883caa255f23c639dbc24161fef5246f",
-      "approvedRevisionId": "36a6327c3813138b11efdfaf50e0e7b0883caa255f23c639dbc24161fef5246f",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/327608067/rectangle_large_type_2_482392c788ec03acd0dee07ebc5ba478.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.815Z",
-        "revisionId": "36a6327c3813138b11efdfaf50e0e7b0883caa255f23c639dbc24161fef5246f"
       },
       "missingVersions": [
         "2026-09-28-v4"
@@ -4235,36 +3830,6 @@
       ]
     },
     {
-      "articleKey": "paid-n79fefdbd4d4c",
-      "noteUrl": "https://note.com/stats47/n/n79fefdbd4d4c",
-      "candidateRevisionId": "47120581c865fde259f3be5b7c2a2400a0da6b5d0a487d551229cabf61d4d0ca",
-      "approvedRevisionId": "47120581c865fde259f3be5b7c2a2400a0da6b5d0a487d551229cabf61d4d0ca",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/324652917/rectangle_large_type_2_93dc654624699e382eb6eff10afb5af3.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:45.650Z",
-        "revisionId": "47120581c865fde259f3be5b7c2a2400a0da6b5d0a487d551229cabf61d4d0ca"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "paid-n823d76c5cbac",
-      "noteUrl": "https://note.com/stats47/n/n823d76c5cbac",
-      "candidateRevisionId": "a89d06079aa1067fc7ed663698f037c000b35142d18a90150573301f46073fd0",
-      "approvedRevisionId": "a89d06079aa1067fc7ed663698f037c000b35142d18a90150573301f46073fd0",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/324652968/rectangle_large_type_2_dae37e986c20b4e0919f12478fd55eef.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:45.618Z",
-        "revisionId": "a89d06079aa1067fc7ed663698f037c000b35142d18a90150573301f46073fd0"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
       "articleKey": "paid-n82a4168eaa19",
       "noteUrl": "https://note.com/stats47/n/n82a4168eaa19",
       "candidateRevisionId": "447be8705e85d825984cee8ceed0fc682e537b8453b2f1dacc41b844b74d5bab",
@@ -4274,21 +3839,6 @@
         "url": "https://assets.st-note.com/production/uploads/images/327701959/rectangle_large_type_2_5ebb2bdb86b3c330aa9845f0dfacd6d0.png?fit=bounds&quality=85&width=1280",
         "observedAt": "2026-11-28T00:16:45.056Z",
         "revisionId": "447be8705e85d825984cee8ceed0fc682e537b8453b2f1dacc41b844b74d5bab"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "paid-n8558c1a6503a",
-      "noteUrl": "https://note.com/stats47/n/n8558c1a6503a",
-      "candidateRevisionId": "0ae5377b84f7a18286f3cb812ca06327e7ce5fb447b66e39ce741524e740941b",
-      "approvedRevisionId": "0ae5377b84f7a18286f3cb812ca06327e7ce5fb447b66e39ce741524e740941b",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/327608201/rectangle_large_type_2_8149a3ef4cc6ecebfb9476de980e3814.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.607Z",
-        "revisionId": "0ae5377b84f7a18286f3cb812ca06327e7ce5fb447b66e39ce741524e740941b"
       },
       "missingVersions": [
         "2026-09-28-v4"
@@ -4319,21 +3869,6 @@
         "url": "https://assets.st-note.com/production/uploads/images/327689746/rectangle_large_type_2_d04932d3d350b99599038bdc914e6df1.png?fit=bounds&quality=85&width=1280",
         "observedAt": "2026-11-28T00:16:44.131Z",
         "revisionId": "8b1fa73cfc2d3489b01b8897e13d77fdbc3f9b2ec095c892d1b42d1a3e01bdca"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "paid-n9f666946d105",
-      "noteUrl": "https://note.com/stats47/n/n9f666946d105",
-      "candidateRevisionId": "b99e8b8ce69b82e717cd14c6642cd7389ea522405218ecbf26a377d825d3a4ef",
-      "approvedRevisionId": "b99e8b8ce69b82e717cd14c6642cd7389ea522405218ecbf26a377d825d3a4ef",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/332036306/rectangle_large_type_2_e03f78d5d3d945479f9439e5c33fce99.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.698Z",
-        "revisionId": "b99e8b8ce69b82e717cd14c6642cd7389ea522405218ecbf26a377d825d3a4ef"
       },
       "missingVersions": [
         "2026-09-28-v4"
@@ -4379,21 +3914,6 @@
         "url": "https://assets.st-note.com/production/uploads/images/327701999/rectangle_large_type_2_8d7b6589e93b3c0723b5094f5291b5c0.png?fit=bounds&quality=85&width=1280",
         "observedAt": "2026-11-28T00:16:45.131Z",
         "revisionId": "d026f7f21c0fd763dc22732905dedf6d08d4f52f52e82a12a22828e86407f606"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "paid-naf942acdbe59",
-      "noteUrl": "https://note.com/stats47/n/naf942acdbe59",
-      "candidateRevisionId": "0bd925cef91734c233e82ea570fb1b07be7cce3a4f2068cabdf7fa9cad2b04fa",
-      "approvedRevisionId": "0bd925cef91734c233e82ea570fb1b07be7cce3a4f2068cabdf7fa9cad2b04fa",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/327608362/rectangle_large_type_2_e963457545ec9903e9e61b91c8c5a0f0.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.896Z",
-        "revisionId": "0bd925cef91734c233e82ea570fb1b07be7cce3a4f2068cabdf7fa9cad2b04fa"
       },
       "missingVersions": [
         "2026-09-28-v4"
@@ -4484,36 +4004,6 @@
         "url": "https://assets.st-note.com/production/uploads/images/327706848/rectangle_large_type_2_b3babdbcf59d0c1113649550e6cf146a.png?fit=bounds&quality=85&width=1280",
         "observedAt": "2026-11-28T00:16:46.089Z",
         "revisionId": "eb536f0644e3c2f7ff077be8aa8a6a1b8b3cf6da78acdaf8ea6e5bdca3d9883a"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "paid-nbead1fe772c7",
-      "noteUrl": "https://note.com/stats47/n/nbead1fe772c7",
-      "candidateRevisionId": "1b21da243f3cab5d17f539f877be7c4c4e337d30c175b79d7009a2aec66bf3c8",
-      "approvedRevisionId": "1b21da243f3cab5d17f539f877be7c4c4e337d30c175b79d7009a2aec66bf3c8",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/327608537/rectangle_large_type_2_6125570e598b71b12b857b294a416c91.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.818Z",
-        "revisionId": "1b21da243f3cab5d17f539f877be7c4c4e337d30c175b79d7009a2aec66bf3c8"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "paid-ncab0d7b04228",
-      "noteUrl": "https://note.com/stats47/n/ncab0d7b04228",
-      "candidateRevisionId": "e916807ce59204a791e6d62bbd23b6480ddff972b4a59618efbfe7d6232d0af2",
-      "approvedRevisionId": "e916807ce59204a791e6d62bbd23b6480ddff972b4a59618efbfe7d6232d0af2",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/327608758/rectangle_large_type_2_93d1b013bdd11b3011a40a5d9e60e8cd.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.657Z",
-        "revisionId": "e916807ce59204a791e6d62bbd23b6480ddff972b4a59618efbfe7d6232d0af2"
       },
       "missingVersions": [
         "2026-09-28-v4"
@@ -4634,66 +4124,6 @@
         "url": "https://assets.st-note.com/production/uploads/images/327702166/rectangle_large_type_2_3be9488aea86c6f9e615fab261ab458c.png?fit=bounds&quality=85&width=1280",
         "observedAt": "2026-11-28T00:16:45.303Z",
         "revisionId": "41b7c68c8a781d0b1d60fa4bf94e39e6a4322ffebe18580fffb004ed93b59be6"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "paid-nf0c82ce9cee0",
-      "noteUrl": "https://note.com/stats47/n/nf0c82ce9cee0",
-      "candidateRevisionId": "e2d60fceb7d54e43f007535a07b8820c64858cb47777a22c7e595aa545f9cc57",
-      "approvedRevisionId": "e2d60fceb7d54e43f007535a07b8820c64858cb47777a22c7e595aa545f9cc57",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/327617062/rectangle_large_type_2_6ec123246340956d159ad777fcc4bdd3.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.930Z",
-        "revisionId": "e2d60fceb7d54e43f007535a07b8820c64858cb47777a22c7e595aa545f9cc57"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "paid-nf80da34b28c3",
-      "noteUrl": "https://note.com/stats47/n/nf80da34b28c3",
-      "candidateRevisionId": "b215ee01636ae084f6162b01787562a4c29cf225c56659efc55aed27dd1dfbc7",
-      "approvedRevisionId": "b215ee01636ae084f6162b01787562a4c29cf225c56659efc55aed27dd1dfbc7",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/324653006/rectangle_large_type_2_e2fea89f824dcdef214362fa88003f00.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:45.842Z",
-        "revisionId": "b215ee01636ae084f6162b01787562a4c29cf225c56659efc55aed27dd1dfbc7"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "paid-nfd3ab8213e1f",
-      "noteUrl": "https://note.com/stats47/n/nfd3ab8213e1f",
-      "candidateRevisionId": "0c38b810ee6fd1e3352fc2a251bd5ee8e7836b239d19f6193dda9c0113334473",
-      "approvedRevisionId": "0c38b810ee6fd1e3352fc2a251bd5ee8e7836b239d19f6193dda9c0113334473",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/327608926/rectangle_large_type_2_6857042516418c73a2e7821f9cf7065f.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:40.784Z",
-        "revisionId": "0c38b810ee6fd1e3352fc2a251bd5ee8e7836b239d19f6193dda9c0113334473"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "paid-nfe2c65e669a8",
-      "noteUrl": "https://note.com/stats47/n/nfe2c65e669a8",
-      "candidateRevisionId": "550d15f8b485ea7771ea6960f0e7132181666378ee1c54bb453e1ef8ab75802f",
-      "approvedRevisionId": "550d15f8b485ea7771ea6960f0e7132181666378ee1c54bb453e1ef8ab75802f",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/324653049/rectangle_large_type_2_7bb2006cb1d22a40e78dcc526a1aff7a.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:45.728Z",
-        "revisionId": "550d15f8b485ea7771ea6960f0e7132181666378ee1c54bb453e1ef8ab75802f"
       },
       "missingVersions": [
         "2026-09-28-v4"

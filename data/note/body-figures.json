@@ -1,15 +1,14 @@
 {
   "schemaVersion": 1,
   "summary": {
-    "articles": 439,
-    "figures": 1336,
+    "articles": 401,
+    "figures": 1234,
     "byValueCheck": {
-      "no-data-figure": 210,
-      "unmapped": 1,
-      "match": 104,
+      "no-data-figure": 173,
+      "match": 173,
       "year-gone": 1,
       "body-differs": 2,
-      "body-match": 104,
+      "body-match": 35,
       "no-year": 1,
       "product-sample": 2,
       "product-untyped": 14
@@ -49,55 +48,6 @@
         },
         {
           "file": "images/structure-1-magazine-map.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "01-claude-code-setup-complete",
-      "noteUrl": "https://note.com/stats47/n/nc5126820c00d",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/infographic-1-route-comparison.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-1.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/screenshot-2-node-version.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-1-project-dir.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/screenshot-3-wsl-install.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-2-wsl-vscode.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-2.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/screenshot-5-common-errors.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-2-cost-pie.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/flow-1-hooks-audit.png",
           "kind": "diagram"
         }
       ],
@@ -158,27 +108,6 @@
       "valueCheck": "no-data-figure"
     },
     {
-      "key": "02-search-estat-statsdataid",
-      "noteUrl": "https://note.com/stats47/n/n7e4572d23a1b",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/flow-1-search-workflow.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-1-estat-hierarchy.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-1-search-examples.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
       "key": "03-fetch-prefecture-ranking",
       "noteUrl": "https://note.com/stats47/n/n914ee28ff773",
       "isPaid": false,
@@ -194,68 +123,6 @@
         },
         {
           "file": "images/infographic-1-47-prefectures-grid.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "03-it-dept-security-doc",
-      "noteUrl": "https://note.com/stats47/n/nedcf6ded5c36",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/infographic-1-3concerns-pie.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-1.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-1-a4-4pages.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-2.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/flow-1-data-flow.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/flow-2-audit-log.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-3.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-4.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "04-excel-download-and-parse",
-      "noteUrl": "https://note.com/stats47/n/n23262330a5e5",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/flow-1-excel-pipeline.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-1-multi-sheet.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-1-tools-comparison.png",
           "kind": "diagram"
         }
       ],
@@ -311,176 +178,6 @@
       "valueCheck": "no-data-figure"
     },
     {
-      "key": "05-assembly-answer-prompts",
-      "noteUrl": "https://note.com/stats47/n/ne4e746d2b0cf",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/infographic-1-time-compare.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-1-project-dir.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/screenshot-1-draft-3-options.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-2-subagents.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/flow-1-skill-flow.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-1.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-2-5fields-compare.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "05-pandas-duckdb-derived-metrics",
-      "noteUrl": "https://note.com/stats47/n/n0477d544669b",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/flow-1-derived-pipeline.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-1-formulas.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-1-rank-vs-zscore.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "06-ordinance-revision-review",
-      "noteUrl": "https://note.com/stats47/n/ne23e18ce9289",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/flow-1-review-comparison.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/screenshot-1-tree-directory-layout.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-1-directory-layout.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-1.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-2.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-3.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-4.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/flow-2-skill-pipeline.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "06-prefecture-code-and-merge",
-      "noteUrl": "https://note.com/stats47/n/n7ba7ee560bbb",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/structure-1-code-systems.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/flow-1-merge-pipeline.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-1-municipalities-hierarchy.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "07-official-doc-skills",
-      "noteUrl": "https://note.com/stats47/n/n1c78ab40901f",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/flow-1-doc-workflow.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-1-skill-dir.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/screenshot-1-tree-skill-directory.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-1.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-1-team-impact.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "07-year-on-year-diff",
-      "noteUrl": "https://note.com/stats47/n/n0bd95dda8588",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/flow-1-yoy-pipeline.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-1-time-series-shape.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-1-trend-types.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
       "key": "08-benchmark-table-5min",
       "noteUrl": "https://note.com/stats47/n/nd4afc48385a3",
       "isPaid": false,
@@ -496,57 +193,6 @@
         },
         {
           "file": "images/structure-1-output-formats.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "08-proposal-doc-checklist-20",
-      "noteUrl": "https://note.com/stats47/n/n59c27bbc973e",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/flow-1-decision-loop.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-1.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/screenshot-1-checklist-markdown-table.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-1-impact.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-2.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "09-assembly-chart-generation",
-      "noteUrl": "https://note.com/stats47/n/nce1681932f40",
-      "isPaid": true,
-      "store": "r2-private",
-      "rankingKey": "total-population",
-      "figures": [
-        {
-          "file": "images/flow-1-chart-pipeline.svg",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-1-chart-types.svg",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-1-library-comparison.svg",
           "kind": "diagram"
         }
       ],
@@ -607,64 +253,6 @@
       "valueCheck": "no-data-figure"
     },
     {
-      "key": "10-claude-skills-routinize",
-      "noteUrl": "https://note.com/stats47/n/n53c16adaf2c7",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/structure-1-skill-anatomy.svg",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-1-routine-vs-skill.svg",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/flow-1-monthly-skill-flow.svg",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "11-hooks-personal-info-masking",
-      "noteUrl": "https://note.com/stats47/n/ne54920337944",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/flow-1-mask-pii-pipeline.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-1-hooks-matrix.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/screenshot-1-mask-pii-demo.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-1.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-2.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-3.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-1-masking-coverage.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
       "key": "11-mcp-sqlite-search",
       "noteUrl": "https://note.com/stats47/n/n347f923606f1",
       "isPaid": true,
@@ -680,35 +268,6 @@
         },
         {
           "file": "images/infographic-1-stats47-architecture.svg",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "12-audit-ready-settings",
-      "noteUrl": "https://note.com/stats47/n/nc53fa60114f8",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/flow-1-audit-log-pipeline.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-1.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-1-hook-timeline.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/screenshot-1-settings-and-audit-log.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-1-log-volume-comparison.png",
           "kind": "diagram"
         }
       ],
@@ -855,110 +414,6 @@
       "valueCheck": "no-data-figure"
     },
     {
-      "key": "15-data-preprocessing-intro",
-      "noteUrl": "https://note.com/stats47/n/naf04e81afb7b",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/flow-1-estat-tidy-pipeline.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-1.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-1-wide-vs-tidy.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-2.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-3.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-1-map-time-comparison.png",
-          "kind": "ranking-map"
-        }
-      ],
-      "valueCheck": "unmapped"
-    },
-    {
-      "key": "16-subsidy-doc-consistency",
-      "noteUrl": "https://note.com/stats47/n/nb62db0d2826f",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/flow-1-check-pipeline.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-1-document-layout.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/screenshot-1-extracted-txt-vscode.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-1-pitfalls.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "17-year-on-year-analysis",
-      "noteUrl": "https://note.com/stats47/n/n5afa58e8e1e4",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/flow-1-kessan-pipeline.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-1-request-matrix.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-1-fuyou-definitions.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "18-pr-magazine-rewrite",
-      "noteUrl": "https://note.com/stats47/n/nef4df902db37",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/flow-1-rewrite-pipeline.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-1-score-axes.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/screenshot-1-koho-score-output.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-1-pitfalls.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
       "key": "19-faq-auto-generation",
       "noteUrl": "https://note.com/stats47/n/nb149e4940b5f",
       "isPaid": false,
@@ -974,60 +429,6 @@
         },
         {
           "file": "images/structure-1-monthly-cycle.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "20-complaint-reply-patterns",
-      "noteUrl": "https://note.com/stats47/n/n311eeeba660b",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/flow-1-reply-pipeline.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-1-pattern-matrix.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/screenshot-1-five-reply-patterns.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-1-pitfalls.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "21-disaster-sns-multilang",
-      "noteUrl": "https://note.com/stats47/n/nf01a62d2dc16",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/flow-1-translate-pipeline.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/screenshot-1-disaster-translate-7lang.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/table-1.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/structure-1-responsibility.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/infographic-1-before-after.png",
           "kind": "diagram"
         }
       ],
@@ -6128,14 +5529,6 @@
       "valueCheck": "no-data-figure"
     },
     {
-      "key": "paid-n02da130aae01",
-      "noteUrl": "https://note.com/stats47/n/n02da130aae01",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
       "key": "paid-n0642ad7f7fdd",
       "noteUrl": "https://note.com/stats47/n/n0642ad7f7fdd",
       "isPaid": true,
@@ -6152,32 +5545,8 @@
       "valueCheck": "no-data-figure"
     },
     {
-      "key": "paid-n143a9f6a0050",
-      "noteUrl": "https://note.com/stats47/n/n143a9f6a0050",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-n2207f3039fd3",
-      "noteUrl": "https://note.com/stats47/n/n2207f3039fd3",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
       "key": "paid-n2406ded99484",
       "noteUrl": "https://note.com/stats47/n/n2406ded99484",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-n2c2df066e865",
-      "noteUrl": "https://note.com/stats47/n/n2c2df066e865",
       "isPaid": true,
       "store": "r2-private",
       "figures": [],
@@ -6232,26 +5601,10 @@
       "valueCheck": "no-data-figure"
     },
     {
-      "key": "paid-n66ffb10aa41b",
-      "noteUrl": "https://note.com/stats47/n/n66ffb10aa41b",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
       "key": "paid-n67de9d45c426",
       "noteUrl": "https://note.com/stats47/n/n67de9d45c426",
       "isPaid": false,
       "store": "r2-public",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-n68eafab07946",
-      "noteUrl": "https://note.com/stats47/n/n68eafab07946",
-      "isPaid": true,
-      "store": "r2-private",
       "figures": [],
       "valueCheck": "no-data-figure"
     },
@@ -6272,32 +5625,8 @@
       "valueCheck": "no-data-figure"
     },
     {
-      "key": "paid-n79fefdbd4d4c",
-      "noteUrl": "https://note.com/stats47/n/n79fefdbd4d4c",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-n823d76c5cbac",
-      "noteUrl": "https://note.com/stats47/n/n823d76c5cbac",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
       "key": "paid-n82a4168eaa19",
       "noteUrl": "https://note.com/stats47/n/n82a4168eaa19",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-n8558c1a6503a",
-      "noteUrl": "https://note.com/stats47/n/n8558c1a6503a",
       "isPaid": true,
       "store": "r2-private",
       "figures": [],
@@ -6314,14 +5643,6 @@
     {
       "key": "paid-n92b846280d1a",
       "noteUrl": "https://note.com/stats47/n/n92b846280d1a",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-n9f666946d105",
-      "noteUrl": "https://note.com/stats47/n/n9f666946d105",
       "isPaid": true,
       "store": "r2-private",
       "figures": [],
@@ -6346,14 +5667,6 @@
     {
       "key": "paid-naa6eba6efec2",
       "noteUrl": "https://note.com/stats47/n/naa6eba6efec2",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-naf942acdbe59",
-      "noteUrl": "https://note.com/stats47/n/naf942acdbe59",
       "isPaid": true,
       "store": "r2-private",
       "figures": [],
@@ -6404,22 +5717,6 @@
       "noteUrl": "https://note.com/stats47/n/nba8bf272cc2b",
       "isPaid": false,
       "store": "r2-public",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-nbead1fe772c7",
-      "noteUrl": "https://note.com/stats47/n/nbead1fe772c7",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-ncab0d7b04228",
-      "noteUrl": "https://note.com/stats47/n/ncab0d7b04228",
-      "isPaid": true,
-      "store": "r2-private",
       "figures": [],
       "valueCheck": "no-data-figure"
     },
@@ -6482,38 +5779,6 @@
     {
       "key": "paid-nefecfbe76bd2",
       "noteUrl": "https://note.com/stats47/n/nefecfbe76bd2",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-nf0c82ce9cee0",
-      "noteUrl": "https://note.com/stats47/n/nf0c82ce9cee0",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-nf80da34b28c3",
-      "noteUrl": "https://note.com/stats47/n/nf80da34b28c3",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-nfd3ab8213e1f",
-      "noteUrl": "https://note.com/stats47/n/nfd3ab8213e1f",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-nfe2c65e669a8",
-      "noteUrl": "https://note.com/stats47/n/nfe2c65e669a8",
       "isPaid": true,
       "store": "r2-private",
       "figures": [],
@@ -6765,7 +6030,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n03844512d58a",
@@ -6846,7 +6111,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n04d95ae14bc1",
@@ -6873,7 +6138,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n0654ddf27920",
@@ -6900,7 +6165,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n08eb33492a93",
@@ -6927,7 +6192,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n0b7373c9648a",
@@ -6954,7 +6219,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n0e8fd0068d4e",
@@ -7025,7 +6290,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n15ee88b5169d",
@@ -7083,7 +6348,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n16950238dfd8",
@@ -7272,7 +6537,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n279776fbbbb1",
@@ -7299,7 +6564,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n27cb4242cb67",
@@ -7326,7 +6591,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n285e0ba282d0",
@@ -7353,7 +6618,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n28943c36410a",
@@ -7380,7 +6645,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n2b4298e9ac07",
@@ -7438,7 +6703,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n36624f1c4134",
@@ -7565,7 +6830,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n3e67c2f80ec1",
@@ -7592,7 +6857,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n3e69a23bb946",
@@ -7619,7 +6884,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n3f65c01be9a8",
@@ -7720,7 +6985,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n4dae901ea3e8",
@@ -7774,7 +7039,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n5158c5766a07",
@@ -7824,7 +7089,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n523b6fbeabdf",
@@ -7851,7 +7116,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n55cd6de6a733",
@@ -7878,7 +7143,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n567416b632f6",
@@ -7932,7 +7197,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n581a1409b2c9",
@@ -7968,7 +7233,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n5867882dd7ab",
@@ -7995,7 +7260,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n598a096ecbff",
@@ -8022,7 +7287,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n5ced125edb74",
@@ -8045,7 +7310,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n5ddcfb6bf233",
@@ -8072,7 +7337,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n5f183fcf5b97",
@@ -8126,7 +7391,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n67729e8be7c4",
@@ -8153,7 +7418,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n68f5e09c8d62",
@@ -8218,7 +7483,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n73a4d300e045",
@@ -8253,7 +7518,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n7ea3a816d39b",
@@ -8280,7 +7545,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n7ff099157abd",
@@ -8307,7 +7572,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n80e58a01f660",
@@ -8356,7 +7621,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n863f429319ca",
@@ -8406,7 +7671,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n8df3cf170cf4",
@@ -8433,7 +7698,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n91e82ac3b13c",
@@ -8508,7 +7773,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n991a75be91ce",
@@ -8535,7 +7800,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-n99561600d4fe",
@@ -8620,7 +7885,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-na21015ac366d",
@@ -8647,7 +7912,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-na25ccb15a6cb",
@@ -8674,7 +7939,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-na2720854b1d9",
@@ -8701,7 +7966,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-naa474d085c7b",
@@ -8728,7 +7993,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-nabd65a1c893d",
@@ -8755,7 +8020,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-nafc693255794",
@@ -8782,7 +8047,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-nb16c0b751d01",
@@ -8809,7 +8074,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-nb2d65c42c28b",
@@ -8845,7 +8110,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-nbedecc99f3a3",
@@ -8872,7 +8137,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-nbf1373427ca3",
@@ -8899,7 +8164,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-nc0e7474b34e1",
@@ -8926,7 +8191,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-nc18fa33ec65e",
@@ -8974,7 +8239,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-ncaddeaf3e2ff",
@@ -9001,7 +8266,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-ncbed56eb7c3d",
@@ -9085,7 +8350,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-nd5f8b5072cdb",
@@ -9121,7 +8386,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-ndc600ddb7c44",
@@ -9265,7 +8530,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-ne4a6ec30706a",
@@ -9292,7 +8557,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-ne5b9d2b01255",
@@ -9319,7 +8584,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-ne62fa955bcff",
@@ -9346,7 +8611,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-ne82a6c83ed45",
@@ -9400,7 +8665,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-nead586305cdb",
@@ -9427,7 +8692,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-ned30a382334d",
@@ -9463,7 +8728,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-nf0c533293f5b",
@@ -9490,7 +8755,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-nf0fc2a7eb326",
@@ -9517,7 +8782,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-nf1a5abab3d5e",
@@ -9544,7 +8809,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-nf5b4ced7a736",
@@ -9567,7 +8832,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-nf962c6702b93",
@@ -9590,7 +8855,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-nfa4057b9b8de",
@@ -9617,7 +8882,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-nfbdfd99fee1b",
@@ -9644,7 +8909,7 @@
           "kind": "diagram"
         }
       ],
-      "valueCheck": "body-match"
+      "valueCheck": "match"
     },
     {
       "key": "recovered-nfe69996fb5c9",
