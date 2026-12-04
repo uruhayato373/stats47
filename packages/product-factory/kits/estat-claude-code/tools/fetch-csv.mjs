@@ -4,7 +4,7 @@
 // 出力は Excel で文字化けしない UTF-8 (BOM 付き) の CSV と、出典を書いた <名前>.source.json。
 import fs from "node:fs";
 import path from "node:path";
-import { KIT_ROOT, PRELIMINARY, asArray, callEstat, fail, parseArgs, sourceUrl, tableName } from "./estat.mjs";
+import { KIT_ROOT, PRELIMINARY, asArray, callEstat, csvCell, fail, parseArgs, sourceUrl, tableName } from "./estat.mjs";
 
 const PAGE_SIZE = 100000;
 const MAX_ROWS = 1000000;
@@ -68,6 +68,7 @@ const source = {
   作成機関: table.GOV_ORG?.$,
   調査年月: table.SURVEY_DATE,
   公開日: table.OPEN_DATE,
+  取得日: localDate(new Date()),
   取得日時: new Date().toISOString(),
   取得条件: filters,
   取得URL_appId抜き: sourceUrl("getStatsData", { statsDataId: id, ...filters }),
@@ -78,7 +79,7 @@ const source = {
 fs.writeFileSync(out.replace(/\.csv$/i, "") + ".source.json", JSON.stringify(source, null, 2));
 
 console.log(`${rows.length} 行を書き出しました: ${path.relative(process.cwd(), out)}`);
-console.log(`出典: ${source.出典} (統計表ID ${id}、取得 ${source.取得日時.slice(0, 10)})`);
+console.log(`出典: ${source.出典} (統計表ID ${id}、取得 ${source.取得日})`);
 if (source.確定前の数字) console.log(`注意: 確定前の数字 (${spec}) です。確定値の表があればそちらを使い、使う場合は「速報値」と明記する。`);
 const blanks = rows.filter((r) => r[r.length - 2] === "").length;
 if (blanks) console.log(`注意: 数値でない値が ${blanks} 行あります (「注記」列と source.json の凡例を見る)。`);
@@ -91,7 +92,7 @@ if (areaCodes.size > 0 && areaCodes.size !== PREFECTURE_COUNT) {
   console.log("都道府県: 47 件そろっています。");
 }
 
-function csvCell(s) {
-  const t = String(s ?? "");
-  return /[",\r\n]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t;
+// 答えに書く取得日は、パソコンの時刻での日付 (取得日時は世界標準時なので、日本の朝 9 時前は前日になる)
+function localDate(d) {
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 }
