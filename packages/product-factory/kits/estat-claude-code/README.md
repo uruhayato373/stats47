@@ -1,6 +1,7 @@
 # e-Stat × Claude Code キット (試作)
 
 e-Stat (政府統計の総合窓口) の数字を、Claude Code に「数字を作らせず・出典付きで」扱わせるための設定フォルダ。
+詳しい手順は `GUIDE.md`、頼み方の例は `PROMPTS.md` にある。
 
 ## 必要なもの
 
@@ -23,7 +24,7 @@ Claude は `CLAUDE.md` の決まりに従い、探す → 構造を見る → �
 ## 手で動かす場合
 
 ```bash
-node tools/search.mjs 人口推計 都道府県 --pref
+node tools/search.mjs 人口推計 都道府県
 node tools/inspect.mjs 0004021102
 node tools/fetch-csv.mjs 0004021102 --cdCat01 000 --cdCat02 001 --cdTime 2020000000 --lvArea 2 --out output/population-2020.csv
 ```

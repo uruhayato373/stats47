@@ -2,7 +2,7 @@
 //   node packages/product-factory/scripts/build-estat-kit.mjs [--version v1]
 // 原本 packages/product-factory/kits/estat-claude-code/ は、リポジトリの中で Claude Code の設定として
 // 読まれないように小文字の名前で置いている。ここで買った人向けの名前に置き換える:
-//   kit-rules.md → CLAUDE.md / env.example → .env.example (ルートの .gitignore の .env* を避ける) / skills/<名前>.md → .claude/skills/<名前>/SKILL.md / settings.json → .claude/settings.json
+//   kit-rules.md → CLAUDE.md / guide.md → GUIDE.md / prompts.md → PROMPTS.md / env.example → .env.example (ルートの .gitignore の .env* を避ける) / skills/<名前>.md → .claude/skills/<名前>/SKILL.md / settings.json → .claude/settings.json
 // 出力: .local/note-products/estat-claude-code-kit/<version>/ (フォルダと ZIP)。.env と output/ の中身は入れない。
 import fs from "node:fs";
 import path from "node:path";
@@ -34,6 +34,8 @@ for (const f of fs.readdirSync(path.join(SRC, "skills"))) {
 }
 for (const f of fs.readdirSync(path.join(SRC, "tools"))) copy(path.join("tools", f), path.join("tools", f));
 copy("README.md", "README.md");
+copy("guide.md", "GUIDE.md");
+copy("prompts.md", "PROMPTS.md");
 copy("env.example", ".env.example");
 copy(".gitignore", ".gitignore");
 copy("input/README.md", "input/README.md");
