@@ -19,6 +19,18 @@
       "reviewDue": false
     },
     {
+      "id": "muni-data",
+      "name": "市区町村データ",
+      "stance": "price-test",
+      "products": 1,
+      "priceMinYen": 1980,
+      "priceMaxYen": 1980,
+      "pageViews": 36,
+      "salesYen": 0,
+      "nextReviewOn": "2027-01-05",
+      "reviewDue": false
+    },
+    {
       "id": "data-pack-theme",
       "name": "テーマ別データ集",
       "stance": "price-test",
@@ -34,10 +46,10 @@
       "id": "data-pack-all",
       "name": "総合集",
       "stance": "price-test",
-      "products": 2,
-      "priceMinYen": 1980,
+      "products": 1,
+      "priceMinYen": 2980,
       "priceMaxYen": 2980,
-      "pageViews": 60,
+      "pageViews": 24,
       "salesYen": 0,
       "nextReviewOn": "2026-12-30",
       "reviewDue": false
@@ -385,7 +397,7 @@
       "channel": "note",
       "key": "muni-manufacturing-shipment-data",
       "title": "市区町村別 製造品出荷額等 1980〜2023年＋業種別 CSV＋境界GeoJSON（1,719自治体・最新境域の時系列）",
-      "line": "data-pack-all",
+      "line": "muni-data",
       "status": "published",
       "priceYen": 1980,
       "netPerSaleYen": 1692,

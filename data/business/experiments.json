@@ -1106,6 +1106,10 @@
       "card": "KNOWHOW-PRODUCT-PILOT-01",
       "pilot": {
         "route": "雑学の回収経路: ノウハウ商品",
+        "criteria": {
+          "pass": "公開から 4 週で購入 3 件以上",
+          "stop": "閲覧 300 以上で購入 0。閲覧 300 未満なら導線を足して 1 回だけ 4 週延ばす"
+        },
         "schedule": {
           "kind": "window",
           "start": null,

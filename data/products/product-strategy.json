@@ -44,6 +44,32 @@
       }
     },
     {
+      "id": "muni-data",
+      "name": "市区町村データ",
+      "stance": "price-test",
+      "audience": "仕事で市区町村データを使う人・資料作成の担当者 (EXP-007・PRICE-MUNI-INDUSTRY-2026-11 の仮説)",
+      "harm": "M・A",
+      "payReason": "最新の境域でそろえた 1 テーマの時系列の表・業種別の表・境界 GeoJSON を、自分で組み替えずに使える",
+      "priceRule": "¥1,980 (PRICE-MUNI-INDUSTRY-2026-11)。2026-11-10 に ¥980 から上げ、中身 (業種別の表) と題名を同時に変えた",
+      "demandEvidence": "未確認。¥980 のとき閲覧 10・売上 ¥0。売れるかの判定は EXP-007 (6 週で販売 3 件以上なら 2 テーマ目、0 件で停止)",
+      "nextReviewOn": "2027-01-05",
+      "basis": {
+        "decidedOn": "2026-11-10",
+        "sections": [
+          "§4.4"
+        ]
+      },
+      "match": {
+        "channel": "note",
+        "status": [
+          "published"
+        ],
+        "keys": [
+          "muni-manufacturing-shipment-data"
+        ]
+      }
+    },
+    {
       "id": "data-pack-theme",
       "name": "テーマ別データ集",
       "stance": "price-test",
