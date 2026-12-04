@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:20:54.623Z",
+  "generatedAt": "2026-12-04T07:33:16.152Z",
   "account": "stats47",
   "mode": "commit",
   "measurementContract": {
@@ -10,14 +10,14 @@
   },
   "articles": [
     {
-      "key": "recovered-nfe69996fb5c9",
-      "noteKey": "nfe69996fb5c9",
-      "noteUrl": "https://note.com/stats47/n/nfe69996fb5c9",
+      "key": "recovered-n391d3ef70d29",
+      "noteKey": "n391d3ef70d29",
+      "noteUrl": "https://note.com/stats47/n/n391d3ef70d29",
       "baselineViews": null,
       "nextBestArticle": null,
       "nextNoteUrl": null,
       "nextBaselineViews": null,
-      "magazine": "s47-economy",
+      "magazine": "s47-safety",
       "magazineUrl": null,
       "siteUrl": null,
       "productUrl": null,
@@ -25,17 +25,22 @@
       "linkRepairs": [
         {
           "mode": "remove-deleted-note",
-          "noteId": "n317c673b1e81",
-          "fromUrl": "https://note.com/stats47/n/n317c673b1e81"
+          "noteId": "n7290144784d4",
+          "fromUrl": "https://note.com/stats47/n/n7290144784d4"
+        },
+        {
+          "mode": "remove-deleted-note",
+          "noteId": "nb17d039bc1aa",
+          "fromUrl": "https://note.com/stats47/n/nb17d039bc1aa"
         }
       ],
       "forceNormalizeLegacy": false,
       "before": {
-        "bodySignature": "28644c2d",
+        "bodySignature": "a2107c09",
         "hashtagCount": 99,
         "price": 0,
         "separator": null,
-        "hasDraft": false
+        "hasDraft": true
       },
       "pending": true,
       "wouldAddNextNote": false,
