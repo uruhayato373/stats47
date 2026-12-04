@@ -1339,7 +1339,7 @@ updated: 2026-11-01
 - **背景**: improvements.md の期限 (2026-10-12) を超過し、改善台帳の上限 10 件を塞いでいたため、オーナー指示で 2026-10-13 に active から外した。効果は未確定 (effect ラベルなし)。
 - **実測**: renovate.json はあるが未稼働。
 - **次 (オーナー)**: GitHub App のインストール。DEPS-MAJOR-SECURITY-01 は Dependabot security alerts で解消済みなので緊急度は低い。
-- **観測 (2026-12-05)**: Dependabot の警告 #259 が 2026-12-01 から開いたまま (`glob`・深刻度 中・`package-lock.json`・修正版 14.0.6。`gh api repos/uruhayato373/stats47/dependabot/alerts/259`)。対応の PR は開いていない。
+- **観測 (2026-12-05)**: Dependabot の警告 #259 (`glob`・深刻度 中) は、警告が既定のブランチ main の `package-lock.json` (glob 13.0.6) を見るので開いたまま。develop は `a75570232` で 14.0.7 に上げ済みで、次の本番反映で閉じる見込み。閉じなければ `gh api repos/uruhayato373/stats47/dependabot/alerts/259` で状態を確かめる。
 - **完了条件**: インストール後の最初の月曜 (renovate.json の schedule は月曜 6 時前) の翌日に、上の検証コマンドで 1 件以上。無ければオーナーへ再依頼する。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: 外部設定(GitHub App)。理由: renovate.json あり・緊急度は低い
 
