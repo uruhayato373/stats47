@@ -41,6 +41,16 @@ test('商品群は上から最初に当たったものにし、当たらなけ�
   assert.equal(lineOf(strategy.lines, { channel: 'kdp', status: 'withdrawn', priceYen: 500 }), null);
 });
 
+test('keys を持つ商品群は、そのキーの商品だけを先に取る', () => {
+  const lines = [
+    line('kit', { channel: 'note', status: ['draft', 'published'], keys: ['kit'] }),
+    line('pack', { channel: 'note', status: ['published'], vertical: 'product-sales' }),
+  ];
+  const product = { channel: 'note', status: 'published', vertical: 'product-sales', priceYen: 1980 };
+  assert.equal(lineOf(lines, { ...product, key: 'kit' }), 'kit');
+  assert.equal(lineOf(lines, { ...product, key: 'other' }), 'pack');
+});
+
 test('どの商品群にも入らない商品を未分類として出す', () => {
   assert.deepEqual(build().unassigned, ['note:b']);
 });

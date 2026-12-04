@@ -19997,7 +19997,101 @@
               "constraints": [
                 "ga4.engagementRatePvWeighted: missing-or-low-sample"
               ]
+            },
+            {
+              "observedAt": "2026-12-05",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 83,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-25",
+                  "periodEnd": "2026-11-21",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 525,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-23",
+                  "periodEnd": "2026-11-19",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-25",
+                  "periodEnd": "2026-11-21",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample"
+              ],
+              "constraints": [
+                "ga4.engagementRatePvWeighted: missing-or-low-sample"
+              ]
             }
+          ]
+        },
+        "d56": {
+          "observedAt": "2026-12-05",
+          "values": {
+            "ga4.pageViews": {
+              "value": 145,
+              "status": "measured",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 1476,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 56,
+              "periodStart": "2026-09-25",
+              "periodEnd": "2026-11-19",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "ga4.engagementRatePvWeighted": {
+              "value": 0.7941,
+              "status": "measured",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "window-includes-pre-publication"
+          ],
+          "constraints": [
+            "gsc.impressions: window-includes-pre-publication",
+            "ga4.engagementRatePvWeighted: window-includes-pre-publication"
           ]
         }
       },
@@ -20273,7 +20367,108 @@
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
+            },
+            {
+              "observedAt": "2026-12-05",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 16,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-25",
+                  "periodEnd": "2026-11-21",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 108,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-23",
+                  "periodEnd": "2026-11-19",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-25",
+                  "periodEnd": "2026-11-21",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
             }
+          ]
+        },
+        "d56": {
+          "observedAt": "2026-12-05",
+          "values": {
+            "ga4.pageViews": {
+              "value": 31,
+              "status": "measured-low",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 211,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 56,
+              "periodStart": "2026-09-25",
+              "periodEnd": "2026-11-19",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "ga4.engagementRatePvWeighted": {
+              "value": null,
+              "status": "measured-low",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "missing-or-low-sample",
+            "window-includes-pre-publication",
+            "baseline-missing-or-low-sample"
+          ],
+          "constraints": [
+            "gsc.impressions: window-includes-pre-publication",
+            "ga4.engagementRatePvWeighted: missing-or-low-sample",
+            "ga4.engagementRatePvWeighted: window-includes-pre-publication",
+            "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
           ]
         }
       },
@@ -20549,7 +20744,109 @@
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
+            },
+            {
+              "observedAt": "2026-12-05",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 63,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-25",
+                  "periodEnd": "2026-11-21",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 82,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-23",
+                  "periodEnd": "2026-11-19",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-25",
+                  "periodEnd": "2026-11-21",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
             }
+          ]
+        },
+        "d56": {
+          "observedAt": "2026-12-05",
+          "values": {
+            "ga4.pageViews": {
+              "value": 80,
+              "status": "measured-low",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 136,
+              "status": "measured-low",
+              "scope": "search-console",
+              "windowDays": 56,
+              "periodStart": "2026-09-25",
+              "periodEnd": "2026-11-19",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "ga4.engagementRatePvWeighted": {
+              "value": null,
+              "status": "measured-low",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "missing-or-low-sample",
+            "window-includes-pre-publication",
+            "baseline-missing-or-low-sample"
+          ],
+          "constraints": [
+            "gsc.impressions: missing-or-low-sample",
+            "gsc.impressions: window-includes-pre-publication",
+            "ga4.engagementRatePvWeighted: missing-or-low-sample",
+            "ga4.engagementRatePvWeighted: window-includes-pre-publication",
+            "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
           ]
         }
       },
@@ -20829,7 +21126,111 @@
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
+            },
+            {
+              "observedAt": "2026-12-05",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 54,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-25",
+                  "periodEnd": "2026-11-21",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 8,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-23",
+                  "periodEnd": "2026-11-19",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-25",
+                  "periodEnd": "2026-11-21",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "gsc.impressions: baseline-missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
             }
+          ]
+        },
+        "d56": {
+          "observedAt": "2026-12-05",
+          "values": {
+            "ga4.pageViews": {
+              "value": 82,
+              "status": "measured-low",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 52,
+              "status": "measured-low",
+              "scope": "search-console",
+              "windowDays": 56,
+              "periodStart": "2026-09-25",
+              "periodEnd": "2026-11-19",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "ga4.engagementRatePvWeighted": {
+              "value": null,
+              "status": "measured-low",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "missing-or-low-sample",
+            "window-includes-pre-publication",
+            "baseline-missing-or-low-sample"
+          ],
+          "constraints": [
+            "gsc.impressions: missing-or-low-sample",
+            "gsc.impressions: window-includes-pre-publication",
+            "gsc.impressions: baseline-missing-or-low-sample",
+            "ga4.engagementRatePvWeighted: missing-or-low-sample",
+            "ga4.engagementRatePvWeighted: window-includes-pre-publication",
+            "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
           ]
         }
       },
@@ -21109,7 +21510,111 @@
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
+            },
+            {
+              "observedAt": "2026-12-05",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 13,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-25",
+                  "periodEnd": "2026-11-21",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 10,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-23",
+                  "periodEnd": "2026-11-19",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-25",
+                  "periodEnd": "2026-11-21",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "gsc.impressions: baseline-missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
             }
+          ]
+        },
+        "d56": {
+          "observedAt": "2026-12-05",
+          "values": {
+            "ga4.pageViews": {
+              "value": 33,
+              "status": "measured-low",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 21,
+              "status": "measured-low",
+              "scope": "search-console",
+              "windowDays": 56,
+              "periodStart": "2026-09-25",
+              "periodEnd": "2026-11-19",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "ga4.engagementRatePvWeighted": {
+              "value": null,
+              "status": "measured-low",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "missing-or-low-sample",
+            "window-includes-pre-publication",
+            "baseline-missing-or-low-sample"
+          ],
+          "constraints": [
+            "gsc.impressions: missing-or-low-sample",
+            "gsc.impressions: window-includes-pre-publication",
+            "gsc.impressions: baseline-missing-or-low-sample",
+            "ga4.engagementRatePvWeighted: missing-or-low-sample",
+            "ga4.engagementRatePvWeighted: window-includes-pre-publication",
+            "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
           ]
         }
       },
@@ -21389,7 +21894,111 @@
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
+            },
+            {
+              "observedAt": "2026-12-05",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 34,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-25",
+                  "periodEnd": "2026-11-21",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 79,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-23",
+                  "periodEnd": "2026-11-19",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-25",
+                  "periodEnd": "2026-11-21",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "gsc.impressions: baseline-missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
             }
+          ]
+        },
+        "d56": {
+          "observedAt": "2026-12-05",
+          "values": {
+            "ga4.pageViews": {
+              "value": 50,
+              "status": "measured-low",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 91,
+              "status": "measured-low",
+              "scope": "search-console",
+              "windowDays": 56,
+              "periodStart": "2026-09-25",
+              "periodEnd": "2026-11-19",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "ga4.engagementRatePvWeighted": {
+              "value": null,
+              "status": "measured-low",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "missing-or-low-sample",
+            "window-includes-pre-publication",
+            "baseline-missing-or-low-sample"
+          ],
+          "constraints": [
+            "gsc.impressions: missing-or-low-sample",
+            "gsc.impressions: window-includes-pre-publication",
+            "gsc.impressions: baseline-missing-or-low-sample",
+            "ga4.engagementRatePvWeighted: missing-or-low-sample",
+            "ga4.engagementRatePvWeighted: window-includes-pre-publication",
+            "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
           ]
         }
       },
@@ -21669,7 +22278,111 @@
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
+            },
+            {
+              "observedAt": "2026-12-05",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 64,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-25",
+                  "periodEnd": "2026-11-21",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 61,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-23",
+                  "periodEnd": "2026-11-19",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-25",
+                  "periodEnd": "2026-11-21",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "gsc.impressions: baseline-missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
             }
+          ]
+        },
+        "d56": {
+          "observedAt": "2026-12-05",
+          "values": {
+            "ga4.pageViews": {
+              "value": 87,
+              "status": "measured-low",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 169,
+              "status": "measured-low",
+              "scope": "search-console",
+              "windowDays": 56,
+              "periodStart": "2026-09-25",
+              "periodEnd": "2026-11-19",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "ga4.engagementRatePvWeighted": {
+              "value": null,
+              "status": "measured-low",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "missing-or-low-sample",
+            "window-includes-pre-publication",
+            "baseline-missing-or-low-sample"
+          ],
+          "constraints": [
+            "gsc.impressions: missing-or-low-sample",
+            "gsc.impressions: window-includes-pre-publication",
+            "gsc.impressions: baseline-missing-or-low-sample",
+            "ga4.engagementRatePvWeighted: missing-or-low-sample",
+            "ga4.engagementRatePvWeighted: window-includes-pre-publication",
+            "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
           ]
         }
       },
@@ -21889,6 +22602,56 @@
                 "gsc.impressions: missing-or-low-sample"
               ]
             }
+          ]
+        },
+        "d56": {
+          "observedAt": "2026-12-05",
+          "values": {
+            "ga4.pageViews": {
+              "value": 265,
+              "status": "measured",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 129,
+              "status": "measured-low",
+              "scope": "search-console",
+              "windowDays": 56,
+              "periodStart": "2026-09-25",
+              "periodEnd": "2026-11-19",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "ga4.engagementRatePvWeighted": {
+              "value": 0.9451,
+              "status": "measured",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "window-includes-pre-publication"
+          ],
+          "constraints": [
+            "gsc.impressions: missing-or-low-sample",
+            "gsc.impressions: window-includes-pre-publication",
+            "ga4.engagementRatePvWeighted: window-includes-pre-publication"
           ]
         }
       },
@@ -22168,7 +22931,110 @@
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
+            },
+            {
+              "observedAt": "2026-12-05",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 48,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-25",
+                  "periodEnd": "2026-11-21",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 116,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-23",
+                  "periodEnd": "2026-11-19",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-25",
+                  "periodEnd": "2026-11-21",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "gsc.impressions: baseline-missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
             }
+          ]
+        },
+        "d56": {
+          "observedAt": "2026-12-05",
+          "values": {
+            "ga4.pageViews": {
+              "value": 84,
+              "status": "measured-low",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 244,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 56,
+              "periodStart": "2026-09-25",
+              "periodEnd": "2026-11-19",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "ga4.engagementRatePvWeighted": {
+              "value": null,
+              "status": "measured-low",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "missing-or-low-sample",
+            "window-includes-pre-publication",
+            "baseline-missing-or-low-sample"
+          ],
+          "constraints": [
+            "gsc.impressions: window-includes-pre-publication",
+            "gsc.impressions: baseline-missing-or-low-sample",
+            "ga4.engagementRatePvWeighted: missing-or-low-sample",
+            "ga4.engagementRatePvWeighted: window-includes-pre-publication",
+            "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
           ]
         }
       },
@@ -22436,7 +23302,105 @@
                 "gsc.impressions: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: missing-or-low-sample"
               ]
+            },
+            {
+              "observedAt": "2026-12-05",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 69,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-25",
+                  "periodEnd": "2026-11-21",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 46,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-23",
+                  "periodEnd": "2026-11-19",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-10-25",
+                  "periodEnd": "2026-11-21",
+                  "weeks": [
+                    "2026-W47"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample"
+              ]
             }
+          ]
+        },
+        "d56": {
+          "observedAt": "2026-12-05",
+          "values": {
+            "ga4.pageViews": {
+              "value": 95,
+              "status": "measured-low",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 120,
+              "status": "measured-low",
+              "scope": "search-console",
+              "windowDays": 56,
+              "periodStart": "2026-09-25",
+              "periodEnd": "2026-11-19",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            },
+            "ga4.engagementRatePvWeighted": {
+              "value": null,
+              "status": "measured-low",
+              "scope": "Japan",
+              "windowDays": 56,
+              "periodStart": "2026-09-27",
+              "periodEnd": "2026-11-21",
+              "weeks": [
+                "2026-W43",
+                "2026-W47"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "missing-or-low-sample",
+            "window-includes-pre-publication"
+          ],
+          "constraints": [
+            "gsc.impressions: missing-or-low-sample",
+            "gsc.impressions: window-includes-pre-publication",
+            "ga4.engagementRatePvWeighted: missing-or-low-sample",
+            "ga4.engagementRatePvWeighted: window-includes-pre-publication"
           ]
         }
       },

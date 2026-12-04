@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T00:27:08.006Z",
+  "generatedAt": "2026-12-04T23:17:56.694Z",
   "published": 863,
   "withRankingRefs": 819,
   "stale": [
@@ -80,6 +80,28 @@
       ]
     },
     {
+      "slug": "food-self-sufficiency-rate-calorie-vs-national-assessment",
+      "title": "食料自給率が高い県は学習塾が少ないのか?",
+      "stale": [
+        {
+          "rankingKey": "food-self-sufficiency-rate-calorie",
+          "articleYear": "2021",
+          "latestYear": "2024"
+        }
+      ]
+    },
+    {
+      "slug": "food-self-sufficiency-rate-calorie-vs-passport-issuance",
+      "title": "食料自給率が高い県ほど旅券発行が少ないのは本当か？",
+      "stale": [
+        {
+          "rankingKey": "food-self-sufficiency-rate-calorie",
+          "articleYear": "2021",
+          "latestYear": "2024"
+        }
+      ]
+    },
+    {
       "slug": "local-tax-regional-gap",
       "title": "埼玉に733万人いても地方税が薄い真因──法人税収が東京に流れるベッドタウン構造",
       "stale": [
@@ -129,7 +151,7 @@
     },
     {
       "slug": "welfare-expenses-squeeze",
-      "title": "民生費が土木費を逆転｜30年で3倍、なぜ福祉が財政を縛るのか",
+      "title": "民生費が土木費を逆転したのは2009年度",
       "stale": [
         {
           "rankingKey": "total-population",
@@ -1469,7 +1491,7 @@
     },
     {
       "slug": "manufacturing-aichi-dominance",
-      "title": "製造業の王者は愛知58兆円、なのに効率で抜くのは大分",
+      "title": "製造業の王者は愛知58兆円、1人当たりは大分が首位",
       "stale": [
         {
           "rankingKey": "manufacturing-shipment-amount",
@@ -2138,7 +2160,7 @@
     }
   ],
   "releaseDue": {
-    "asOf": "2026-11-28",
+    "asOf": "2026-12-04",
     "calendarSurveys": [
       "kakei-chousa",
       "household-survey",
@@ -2483,7 +2505,7 @@
             ],
             "articleYear": "2021",
             "siteLatestYear": "2021",
-            "releasedYear": "2022",
+            "releasedYear": "2023",
             "action": "ingest-metric"
           }
         ]
@@ -2661,6 +2683,22 @@
             "articleYear": "2022",
             "siteLatestYear": "2022",
             "releasedYear": "2024",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
+        "slug": "ai-claude-code-pref-analysis",
+        "title": "なぜ公務員の統計づくりは半日かかるのか",
+        "due": [
+          {
+            "rankingKey": "per-capita-prefectural-income-h27",
+            "surveyIds": [
+              "prefectural-accounts"
+            ],
+            "articleYear": "2021",
+            "siteLatestYear": "2021",
+            "releasedYear": "2023",
             "action": "ingest-metric"
           }
         ]
@@ -3267,6 +3305,22 @@
         ]
       },
       {
+        "slug": "it-industry-concentration",
+        "title": "IT産業が東京に偏るのは人口が多いから?",
+        "due": [
+          {
+            "rankingKey": "gross-prefectural-product-information-communication-h27",
+            "surveyIds": [
+              "prefectural-accounts"
+            ],
+            "articleYear": "2021",
+            "siteLatestYear": "2021",
+            "releasedYear": "2023",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
         "slug": "local-tax-regional-gap",
         "title": "埼玉に733万人いても地方税が薄い真因──法人税収が東京に流れるベッドタウン構造",
         "due": [
@@ -3317,7 +3371,7 @@
       },
       {
         "slug": "middle-school-height-east-west-puzzle",
-        "title": "中2男子の身長はなぜ東北が高い?秋田163.6cm・高知159.7cm",
+        "title": "中2男子の身長、秋田と高知で3.9cm差",
         "due": [
           {
             "rankingKey": "average-height-middle-school-second-grade-male",
@@ -3402,6 +3456,38 @@
             "articleYear": "2022",
             "siteLatestYear": "2022",
             "releasedYear": "2024",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
+        "slug": "per-capita-income-gap",
+        "title": "県民所得は東京521万 vs 沖縄217万｜なぜ工業県が大都市を上回るのか",
+        "due": [
+          {
+            "rankingKey": "per-capita-prefectural-income-h27",
+            "surveyIds": [
+              "prefectural-accounts"
+            ],
+            "articleYear": "2021",
+            "siteLatestYear": "2021",
+            "releasedYear": "2023",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
+        "slug": "per-capita-prefectural-income-h27-prefecture-gap",
+        "title": "1人当たり県民所得、東京都は2位の何千円上か",
+        "due": [
+          {
+            "rankingKey": "per-capita-prefectural-income-h27",
+            "surveyIds": [
+              "prefectural-accounts"
+            ],
+            "articleYear": "2021",
+            "siteLatestYear": "2021",
+            "releasedYear": "2023",
             "action": "ingest-metric"
           }
         ]
@@ -3540,6 +3626,32 @@
             "articleYear": "2023",
             "siteLatestYear": "2023",
             "releasedYear": "2025",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
+        "slug": "prefectural-income-gdp-ranking",
+        "title": "所得上位の福井がGDPでは下位なのはなぜ?",
+        "due": [
+          {
+            "rankingKey": "per-capita-prefectural-income-h27",
+            "surveyIds": [
+              "prefectural-accounts"
+            ],
+            "articleYear": "2021",
+            "siteLatestYear": "2021",
+            "releasedYear": "2023",
+            "action": "ingest-metric"
+          },
+          {
+            "rankingKey": "total-production-in-the-prefecture",
+            "surveyIds": [
+              "prefectural-accounts"
+            ],
+            "articleYear": "2021",
+            "siteLatestYear": "2021",
+            "releasedYear": "2023",
             "action": "ingest-metric"
           }
         ]
@@ -3733,6 +3845,69 @@
             ],
             "articleYear": "2023",
             "siteLatestYear": "2023",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
+        "slug": "purchasing-power-adjusted",
+        "title": "物価補正で逆転する県の豊かさ",
+        "due": [
+          {
+            "rankingKey": "per-capita-prefectural-income-h27",
+            "surveyIds": [
+              "prefectural-accounts"
+            ],
+            "articleYear": "2021",
+            "siteLatestYear": "2021",
+            "releasedYear": "2023",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
+        "slug": "real-disposable-income-reversal",
+        "title": "物価補正で東京が首位を落とすのはなぜ",
+        "due": [
+          {
+            "rankingKey": "per-capita-prefectural-income-h27",
+            "surveyIds": [
+              "prefectural-accounts"
+            ],
+            "articleYear": "2021",
+            "siteLatestYear": "2021",
+            "releasedYear": "2023",
+            "action": "ingest-metric"
+          },
+          {
+            "rankingKey": "disposable-income-after-rent",
+            "surveyIds": [
+              "household-survey",
+              "kakei-chousa"
+            ],
+            "articleYear": "2024",
+            "siteLatestYear": "2024",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
+          },
+          {
+            "rankingKey": "disposable-income-worker-households",
+            "surveyIds": [
+              "household-survey"
+            ],
+            "articleYear": "2024",
+            "siteLatestYear": "2025",
+            "releasedYear": "2025",
+            "action": "refresh-article"
+          },
+          {
+            "rankingKey": "real-disposable-income",
+            "surveyIds": [
+              "household-survey"
+            ],
+            "articleYear": "2024",
+            "siteLatestYear": "2024",
             "releasedYear": "2025",
             "action": "ingest-metric"
           }
@@ -4032,7 +4207,7 @@
       },
       {
         "slug": "welfare-expenses-squeeze",
-        "title": "民生費が土木費を逆転｜30年で3倍、なぜ福祉が財政を縛るのか",
+        "title": "民生費が土木費を逆転したのは2009年度",
         "due": [
           {
             "rankingKey": "total-population",
@@ -4060,22 +4235,6 @@
             "siteLatestYear": "2025",
             "releasedYear": "2025",
             "action": "refresh-article"
-          }
-        ]
-      },
-      {
-        "slug": "ai-claude-code-pref-analysis",
-        "title": "なぜ公務員の統計づくりは半日かかるのか",
-        "due": [
-          {
-            "rankingKey": "per-capita-prefectural-income-h27",
-            "surveyIds": [
-              "prefectural-accounts"
-            ],
-            "articleYear": "2021",
-            "siteLatestYear": "2021",
-            "releasedYear": "2022",
-            "action": "ingest-metric"
           }
         ]
       },
@@ -5894,22 +6053,6 @@
         ]
       },
       {
-        "slug": "it-industry-concentration",
-        "title": "IT産業が東京に偏るのは人口が多いから?",
-        "due": [
-          {
-            "rankingKey": "gross-prefectural-product-information-communication-h27",
-            "surveyIds": [
-              "prefectural-accounts"
-            ],
-            "articleYear": "2021",
-            "siteLatestYear": "2021",
-            "releasedYear": "2022",
-            "action": "ingest-metric"
-          }
-        ]
-      },
-      {
         "slug": "junior-high-school-students-count-prefecture-gap",
         "title": "中学校生徒数、1位と47位は約22倍の差？",
         "due": [
@@ -6341,38 +6484,6 @@
         ]
       },
       {
-        "slug": "per-capita-income-gap",
-        "title": "県民所得は東京521万 vs 沖縄217万｜なぜ工業県が大都市を上回るのか",
-        "due": [
-          {
-            "rankingKey": "per-capita-prefectural-income-h27",
-            "surveyIds": [
-              "prefectural-accounts"
-            ],
-            "articleYear": "2021",
-            "siteLatestYear": "2021",
-            "releasedYear": "2022",
-            "action": "ingest-metric"
-          }
-        ]
-      },
-      {
-        "slug": "per-capita-prefectural-income-h27-prefecture-gap",
-        "title": "1人当たり県民所得、東京都は2位の何千円上か",
-        "due": [
-          {
-            "rankingKey": "per-capita-prefectural-income-h27",
-            "surveyIds": [
-              "prefectural-accounts"
-            ],
-            "articleYear": "2021",
-            "siteLatestYear": "2021",
-            "releasedYear": "2022",
-            "action": "ingest-metric"
-          }
-        ]
-      },
-      {
         "slug": "persimmon-consumption-expenditure-prefecture-gap",
         "title": "柿への支出、奈良は群馬の約5倍も多い？",
         "due": [
@@ -6454,32 +6565,6 @@
         ]
       },
       {
-        "slug": "prefectural-income-gdp-ranking",
-        "title": "所得上位の福井がGDPでは下位なのはなぜ?",
-        "due": [
-          {
-            "rankingKey": "per-capita-prefectural-income-h27",
-            "surveyIds": [
-              "prefectural-accounts"
-            ],
-            "articleYear": "2021",
-            "siteLatestYear": "2021",
-            "releasedYear": "2022",
-            "action": "ingest-metric"
-          },
-          {
-            "rankingKey": "total-production-in-the-prefecture",
-            "surveyIds": [
-              "prefectural-accounts"
-            ],
-            "articleYear": "2021",
-            "siteLatestYear": "2021",
-            "releasedYear": "2022",
-            "action": "ingest-metric"
-          }
-        ]
-      },
-      {
         "slug": "public-bath-consumption-expenditure-prefecture-gap",
         "title": "温泉・銭湯への支出が最も多い県はどこ？",
         "due": [
@@ -6492,69 +6577,6 @@
             "siteLatestYear": "2025",
             "releasedYear": "2025",
             "action": "refresh-article"
-          }
-        ]
-      },
-      {
-        "slug": "purchasing-power-adjusted",
-        "title": "物価補正で逆転する県の豊かさ",
-        "due": [
-          {
-            "rankingKey": "per-capita-prefectural-income-h27",
-            "surveyIds": [
-              "prefectural-accounts"
-            ],
-            "articleYear": "2021",
-            "siteLatestYear": "2021",
-            "releasedYear": "2022",
-            "action": "ingest-metric"
-          }
-        ]
-      },
-      {
-        "slug": "real-disposable-income-reversal",
-        "title": "物価補正で東京が首位を落とすのはなぜ",
-        "due": [
-          {
-            "rankingKey": "disposable-income-after-rent",
-            "surveyIds": [
-              "household-survey",
-              "kakei-chousa"
-            ],
-            "articleYear": "2024",
-            "siteLatestYear": "2024",
-            "releasedYear": "2025",
-            "action": "ingest-metric"
-          },
-          {
-            "rankingKey": "disposable-income-worker-households",
-            "surveyIds": [
-              "household-survey"
-            ],
-            "articleYear": "2024",
-            "siteLatestYear": "2025",
-            "releasedYear": "2025",
-            "action": "refresh-article"
-          },
-          {
-            "rankingKey": "per-capita-prefectural-income-h27",
-            "surveyIds": [
-              "prefectural-accounts"
-            ],
-            "articleYear": "2021",
-            "siteLatestYear": "2021",
-            "releasedYear": "2022",
-            "action": "ingest-metric"
-          },
-          {
-            "rankingKey": "real-disposable-income",
-            "surveyIds": [
-              "household-survey"
-            ],
-            "articleYear": "2024",
-            "siteLatestYear": "2024",
-            "releasedYear": "2025",
-            "action": "ingest-metric"
           }
         ]
       },

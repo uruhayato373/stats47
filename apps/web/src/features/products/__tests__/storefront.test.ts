@@ -57,7 +57,7 @@ describe("product storefront", () => {
 
   it("財政記事だけに既存P-04を案内し、書籍とデータ集を混同しない", () => {
     expect(
-      findDataProductForBlog("local-government-debt-burden")
+      findDataProductForBlog("assembly-answer-chatgpt-5steps")
     ).toMatchObject({
       id: "P-04",
       channel: "note",
@@ -85,21 +85,30 @@ describe("product storefront", () => {
     expect(findDataProductForRanking("foreign-residents", "international")).toBeNull();
     expect(findDataProductForRanking("total-population", undefined)).toBeNull();
   });
-  it("職場から読まれる記事に、読者の仕事に合う販売中のデータ集と用途文を対応させる", () => {
-    const cases = [
-      ["local-tax-revenue-gap", "P-04"],
-      ["assembly-answer-chatgpt-5steps", "P-04"],
-      ["aging-solo-living-crisis", "P-05"],
-      ["farmland-crisis-abandoned-land", "P-09"],
-      ["water-sewage-crisis", "P-10"],
-      ["household-solo-vs-dualincome", "P-14"],
-    ] as const;
-    for (const [slug, productId] of cases) {
-      const product = findDataProductForBlog(slug);
-      expect(product?.id).toBe(productId);
-      expect(product?.channel).toBe("note");
-      expect(findDataProductUseCase(slug)).toMatch(/方へ。$/);
+  it("データ集を案内するブログ記事は、残した 1 記事だけにする", () => {
+    const product = findDataProductForBlog("assembly-answer-chatgpt-5steps");
+    expect(product?.id).toBe("P-04");
+    expect(product?.channel).toBe("note");
+    expect(findDataProductUseCase("assembly-answer-chatgpt-5steps")).toMatch(/方へ。$/);
+    // 4 週でクリックが 0 だった 10 記事の案内は外した (EXP-017・2026-12-05 オーナー決定)。戻すときは実験を立て直す
+    const withdrawn = [
+      "local-government-debt-burden",
+      "local-tax-revenue-gap",
+      "aging-solo-living-crisis",
+      "health-life-expectancy-structure",
+      "rice-harvest-volume-prefecture-gap",
+      "farmland-crisis-abandoned-land",
+      "automotive-industry-transformation-map",
+      "water-sewage-crisis",
+      "household-solo-vs-dualincome",
+      "noodle-consumption-prefecture-character",
+    ];
+    for (const slug of withdrawn) {
+      expect(findDataProductForBlog(slug), slug).toBeNull();
+      expect(findDataProductUseCase(slug), slug).toBeNull();
     }
+  });
+  it("財政の書籍とデータ集を、商品の詳細で互いに案内する", () => {
     expect(findFiscalCompanionProduct("kindle-k-s1-06")?.id).toBe("P-04");
     expect(findFiscalCompanionProduct("data-p-04")?.id).toBe("K-S1-06");
     expect(findFiscalCompanionProduct("data-p-10")).toBeNull();

@@ -28,7 +28,7 @@ const readJsonc = (rel) => {
  * **ファイルシステムから scripts ディレクトリを列挙して**全件の被覆を要求する。
  */
 
-const IGNORED_SEGMENTS = new Set(["node_modules", "dist", ".next", ".local", ".git", "out"]);
+const IGNORED_SEGMENTS = new Set(["node_modules", "dist", ".next", ".open-next", ".local", ".git", "out"]);
 
 /** .ts / .mts / .tsx を含む "scripts" ディレクトリを列挙する */
 function findScriptDirs(dir = ROOT, found = [], checkoutRoot = ROOT) {

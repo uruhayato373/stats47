@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "note 下書きの索引",
-  "description": "data/note/note-draft-index.json の形状契約。記事台帳 data/note/articles.json の status: draft の記事から .claude/scripts/note/catalog/generate-note-catalog.ts --apply が作る派生インデックス (記事キー → 系統・本文の R2 の所在)。内容は台帳だけで決まり、--check が手編集と再生成漏れを検出する。手で編集しない。読み手: .claude/scripts/note/generate-note-covers.mjs・generate-note-hashtags.mjs・aggregate-koumuin-metrics.cjs、.claude/scripts/ads/audit-affiliate-compliance.ts、apps/web/scripts/generate-ogp-images.ts、apps/admin/lib/content-operations/load.ts、packages/ops/src/media/gallery-collectors.mjs。",
+  "description": "data/note/note-draft-index.json の形状契約。記事台帳 data/note/articles.json の status: draft の記事から .claude/scripts/note/catalog/generate-note-catalog.ts --apply が作る派生インデックス (記事キー → 系統・本文の R2 の所在)。内容は台帳だけで決まり、--check が手編集と再生成漏れを検出する。手で編集しない。読み手: .claude/scripts/note/generate-note-covers.mjs・generate-note-hashtags.mjs、.claude/scripts/ads/audit-affiliate-compliance.ts、apps/web/scripts/generate-ogp-images.ts、apps/admin/lib/content-operations/load.ts、packages/ops/src/media/gallery-collectors.mjs。",
   "type": "object",
   "required": ["_meta", "drafts"],
   "properties": {

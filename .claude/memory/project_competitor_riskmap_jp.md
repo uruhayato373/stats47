@@ -4,7 +4,7 @@ description: 都道府県別ランキング × Instagram Reel/TikTok の直接�
 type: project
 originSessionId: c8417f1f-0b16-4d1a-afe9-f4b7fa18c5a6
 ---
-2026-04-27、stats47 の SNS 競合調査中に発見した直接競合。
+2026-04-27、stats47 の SNS 競合調査中に発見した直接競合。(stats47 自身は 2026-12-03 までに TikTok・YouTube から撤退済みで、IG・X に集中する。競合の観測は IG が対象)
 
 ## 概要
 

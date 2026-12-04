@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T06:42:15.491Z",
+  "updated_at": "2026-12-04T20:29:26.271Z",
   "experiments": [
     {
       "id": "EXP-001",
@@ -989,7 +989,8 @@
       "learnings": null,
       "closed_at": null,
       "actions": [
-        "2026-11-15 群の外の記事 assembly-answer-chatgpt-5steps にも P-04 の案内 (blog_product) を足した (develop。本番反映日は反映時に追記する)。集計 (.claude/scripts/metrics/lib/journey-ga4-reports.mjs) は product_id × link_position で記事のパスを持たないので、反映日以降の blog_product × P-04 の表示とクリックには、workplace-blog-10 の 10 記事のほかにこの記事の分が加わる。判定のときは GA4 の pagePath で分けて読むか、この記事を群に含めたと明記する (どちらにするかはオーナーが決める)"
+        "2026-11-15 群の外の記事 assembly-answer-chatgpt-5steps にも P-04 の案内 (blog_product) を足した (develop。本番反映日は反映時に追記する)。集計 (.claude/scripts/metrics/lib/journey-ga4-reports.mjs) は product_id × link_position で記事のパスを持たないので、反映日以降の blog_product × P-04 の表示とクリックには、workplace-blog-10 の 10 記事のほかにこの記事の分が加わる。判定のときは GA4 の pagePath で分けて読むか、この記事を群に含めたと明記する (どちらにするかはオーナーが決める)",
+        "2026-12-05 EXP-017 の撤退 (オーナー決定) で、workplace-blog-10 の 10 記事からデータ集の案内 (blog_product) を外した (develop。本番反映日は反映時に追記する)。反映日以降、この群の表示とクリックは増えない。群の外の記事 assembly-answer-chatgpt-5steps の P-04 の案内は残っているので、blog_product × P-04 の値はこの記事だけの分になる。2026-12-26 の判定で workplace-blog-10 をどう扱うか (反映日までの記録で読むか、対象から外すか) はオーナーが決める。"
       ],
       "pending_user_actions": [],
       "next_check_date": "2026-12-26",
@@ -1027,12 +1028,12 @@
       "hypothesis": "ランキングの右レールの自社本 (Kindle) と物販の案内で、雑学の流入から売上を得られるか",
       "target_metric": "ランキング右レールの自社本クリック・Amazon の売上",
       "target_delta": "",
-      "status": "running",
+      "status": "abandoned",
       "created_at": "2026-12-03T00:00:00.000Z",
       "started_at": "2026-10-07T13:39:00.000Z",
       "result": null,
       "learnings": null,
-      "closed_at": null,
+      "closed_at": "2026-12-04T00:00:00.000Z",
       "actions": [],
       "pending_user_actions": [],
       "next_check_date": null,
@@ -1046,6 +1047,11 @@
           "date": "2026-10-07T13:39:00.000Z",
           "action": "running",
           "summary": "開始の証拠: PR #1099 を main へマージ (2026-10-07 22:28 JST)・同コミットの Post-Deploy Smoke Test 成功 (2026-10-07T13:39Z)"
+        },
+        {
+          "date": "2026-12-04T00:00:00.000Z",
+          "action": "abandoned",
+          "summary": "アフィリエイト広告の停止 (2026-11-12) と、KDP を収益化の対象から外した決定 (2026-12-03。事業戦略 §3・§4.4) で、物販と自社本へ案内する前提が無くなった。判定せずに終える。"
         }
       ],
       "card": "AMAZON-ASSOCIATE-PILOT-01",
@@ -1073,10 +1079,10 @@
     },
     {
       "id": "EXP-015",
-      "title": "AI × 公的統計の実務ノウハウ商品",
-      "hypothesis": "AI × 公的統計の実務ノウハウの note 商品が、出して 4 週で売れるか",
+      "title": "e-Stat × Claude Code キット (¥1,980) を note で売る",
+      "hypothesis": "手順書・設定フォルダ・頼み方の 3 点をまとめたキット 1 本が、note に出して 4 週で売れるか (売れたのは Claude Code を使う実務記事 ¥300×3 だけで、キット自体の需要は未検証)",
       "target_metric": "4 週の実売 (販売台帳の note)",
-      "target_delta": "",
+      "target_delta": "公開から 4 週で購入 3 件以上なら続ける。閲覧 300 以上で購入 0 ならやめる。閲覧 300 未満なら導線を足して 1 回だけ 4 週延ばす",
       "status": "proposed",
       "created_at": "2026-12-03T00:00:00.000Z",
       "started_at": null,
@@ -1091,15 +1097,24 @@
           "date": "2026-12-03T00:00:00.000Z",
           "action": "proposed",
           "summary": "pilot の判定ボード (data/business/pilot-board.json の knowhow-product) を実験の台帳へ統合した (2026-12-03)。窓・指標・判定規則はそのまま移した。"
+        },
+        {
+          "date": "2026-12-04T00:00:00.000Z",
+          "action": "progress",
+          "summary": "2026-12-04 のオーナー決定で商品を e-Stat × Claude Code キット (¥1,980) 1 本に決めた。有料マガジン 3 つは公開日に新規購入の受け付けを止める (事業戦略 §4.4)。設定フォルダと手順書は作成済みで、残りは Windows での確認・ZIP・無料の入口記事・公開の承認 (KNOWHOW-PRODUCT-PILOT-01)。"
         }
       ],
       "card": "KNOWHOW-PRODUCT-PILOT-01",
       "pilot": {
         "route": "雑学の回収経路: ノウハウ商品",
+        "criteria": {
+          "pass": "公開から 4 週で購入 3 件以上",
+          "stop": "閲覧 300 以上で購入 0。閲覧 300 未満なら導線を足して 1 回だけ 4 週延ばす"
+        },
         "schedule": {
           "kind": "window",
           "start": null,
-          "startEvidence": "商品が未選定で未公開",
+          "startEvidence": "未公開。Windows での動作確認とオーナーの承認のあとに公開し、公開日を start に入れる",
           "windowDays": 28
         },
         "metrics": [
@@ -1118,12 +1133,12 @@
       "hypothesis": "財政比較の note 2 本で、コードを書く層と書かない層のどちらが買うかを比べ、次の商品を作る前に判定する",
       "target_metric": "2 本の閲覧と売上 (note のダッシュボード)",
       "target_delta": "",
-      "status": "running",
+      "status": "abandoned",
       "created_at": "2026-12-03T00:00:00.000Z",
       "started_at": "2026-10-12T00:00:00.000Z",
       "result": null,
       "learnings": null,
-      "closed_at": null,
+      "closed_at": "2026-12-04T20:29:26.251Z",
       "actions": [],
       "pending_user_actions": [],
       "next_check_date": null,
@@ -1137,6 +1152,11 @@
           "date": "2026-10-12T00:00:00.000Z",
           "action": "running",
           "summary": "note 2 本 (12-fiscal-peer-comparison・13-fiscal-peer-no-code) を 2026-10-12 に公開 (記事台帳 data/note/articles.json の公開日)。判定日は施策 NOTE-FISCAL-PEER-SALES-01 の期日に従う。"
+        },
+        {
+          "date": "2026-12-04T20:29:26.251Z",
+          "action": "abandoned",
+          "summary": "2026-12-05 オーナー決定で、判定せずに終える。2026-12-04 に e-Stat × Claude Code キット (¥1,980) を商品の本体に決めたので、次の商品を作る前にどちらの層が買うかを比べる目的が無くなった。終了時点の記録 (note ダッシュボード、2026-10-24〜2026-11-20) は、コードを書く層向け (n527e817995e9) が閲覧 1・売上 ¥0、書かない層向け (n20299fc77b17) が閲覧 13・売上 ¥0。記事 2 本は ¥300 のまま残す。"
         }
       ],
       "card": "NOTE-FISCAL-PEER-SALES-01",
@@ -1164,12 +1184,12 @@
       "hypothesis": "職場から読まれるブログ 10 記事の商品案内が、商品へのクリックを生むか",
       "target_metric": "ブログの商品案内のクリック (nav_click の blog_product)",
       "target_delta": "",
-      "status": "running",
+      "status": "abandoned",
       "created_at": "2026-12-03T00:00:00.000Z",
       "started_at": "2026-10-17T04:48:00.000Z",
       "result": null,
       "learnings": null,
-      "closed_at": null,
+      "closed_at": "2026-12-04T20:29:26.270Z",
       "actions": [],
       "pending_user_actions": [],
       "next_check_date": null,
@@ -1183,11 +1203,19 @@
           "date": "2026-10-17T04:48:00.000Z",
           "action": "running",
           "summary": "開始の証拠: PR #1143 の本番デプロイ成功 (2026-10-17 04:48Z)"
+        },
+        {
+          "date": "2026-12-04T20:29:26.270Z",
+          "action": "abandoned",
+          "summary": "2026-12-05 オーナー決定で撤退。撤退の基準「4 週でクリック 0」は、記録を見たあとで決めた。直近 28 日 (2026-10-25〜2026-11-21、GA4 の nav_click の blog_product) で、データ集の案内のクリックは 0。表示の計測は 2026-11-14 の本番反映からで、同じ窓の note データ集の表示は 57 回 (product_impression の blog_product × note)・クリック 0 (product_click)。表示 57 回は EXP-013 の基準では標本不足 (300 未満) に当たるので、効果のラベルは付けない。ブログ 10 記事からデータ集の案内を外す (apps/web/src/features/products/storefront.ts。本番反映日は反映時に追記する)。"
         }
       ],
       "card": "PRODUCT-FUNNEL-DEPLOY-01",
       "pilot": {
         "route": "商品の展開順序 1",
+        "criteria": {
+          "stop": "4 週でクリック 0 (2026-12-05 オーナー決定)"
+        },
         "schedule": {
           "kind": "window",
           "start": "2026-10-17",

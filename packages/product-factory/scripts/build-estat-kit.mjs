@@ -1,0 +1,50 @@
+// e-Stat × Claude Code キットの配布用フォルダと ZIP を組み立てる (KNOWHOW-PRODUCT-PILOT-01)。
+//   node packages/product-factory/scripts/build-estat-kit.mjs [--version v1]
+// 原本 packages/product-factory/kits/estat-claude-code/ は、リポジトリの中で Claude Code の設定として
+// 読まれないように小文字の名前で置いている。買った人向けの名前への対応は原本の layout.json が持つ
+// (env.example → .env.example はルートの .gitignore の .env* を避けるため)。
+// 出力: .local/note-products/estat-claude-code-kit/<version>/ (フォルダと ZIP)。.env と output/ の中身は入れない。
+import fs from "node:fs";
+import path from "node:path";
+import { spawnSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../..");
+const SRC = path.join(ROOT, "packages/product-factory/kits/estat-claude-code");
+const FOLDER = "estat-claude-code-kit";
+const versionIndex = process.argv.indexOf("--version");
+const version = versionIndex > 0 ? process.argv[versionIndex + 1] : "v1";
+const outRoot = path.join(ROOT, ".local/note-products", FOLDER, version);
+const dest = path.join(outRoot, FOLDER);
+
+if (fs.existsSync(outRoot)) {
+  console.error(`既にあります: ${path.relative(ROOT, outRoot)}。別の --version を指定してください。`);
+  process.exit(1);
+}
+
+const copy = (from, to) => {
+  fs.mkdirSync(path.dirname(path.join(dest, to)), { recursive: true });
+  fs.copyFileSync(path.join(SRC, from), path.join(dest, to));
+};
+
+const layout = JSON.parse(fs.readFileSync(path.join(SRC, "layout.json"), "utf8"));
+for (const [from, to] of layout.files) copy(from, to);
+for (const { from, to } of layout.directories) {
+  for (const file of fs.readdirSync(path.join(SRC, from))) {
+    copy(path.join(from, file), to.replace("{name}", file.replace(/\.[^.]+$/, "")).replace("{file}", file));
+  }
+}
+
+const zip = path.join(outRoot, `${FOLDER}-${version}.zip`);
+const r = spawnSync("zip", ["-r", "-X", "-q", zip, FOLDER], { cwd: outRoot, stdio: "inherit" });
+if (r.status !== 0) { console.error("zip に失敗しました (zip コマンドが要る)"); process.exit(1); }
+
+const files = spawnSync("zipinfo", ["-1", zip], { encoding: "utf8" }).stdout.trim().split("\n");
+if (files.some((f) => f.endsWith("/.env") || /\/output\/(?!\.gitkeep$)./.test(f))) {
+  console.error("ZIP に .env か output/ の取得物が入っています。中止します。");
+  fs.rmSync(zip);
+  process.exit(1);
+}
+const MAX_BYTES = 50 * 1024 * 1024; // note の添付の上限 (1 ファイル 50MB)
+const size = fs.statSync(zip).size;
+console.log(`${files.length} 項目・${(size / 1024).toFixed(1)} KB (note の上限 50MB ${size < MAX_BYTES ? "以内" : "超過"}): ${path.relative(ROOT, zip)}`);

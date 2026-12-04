@@ -48,6 +48,18 @@ npx tsx packages/product-factory/scripts/build-prefecture-boundary.mts [--source
 人口 (形の人口 + 水面調査区の人口 = R2 の国勢調査 2020 総人口 `total-population` と全県で一致)・重なり (各県の面積の合計と和集合)。
 結果は `.meta.json` に残る。CI には境界が無いので、本物の境界を読むテストは skip になり、生成物の構造のテストは `tests/helpers/synthetic-geometry.ts` を使う。
 
+### e-Stat × Claude Code キット (`kits/estat-claude-code/`)
+
+`KNOWHOW-PRODUCT-PILOT-01` の試作 (2026-12-04)。note の有料記事に ZIP で添付して配る設定フォルダの原本。`kit-rules.md` (数字を作らせない・出典必須・速報値の扱い)、
+`skills/` の手順書 3 本、`settings.json`、`tools/` の Node 標準だけで動くスクリプト (探す・構造を見る・取って CSV・並べ替え) を持ち、stats47 の部品を読まない。
+リポジトリの中で Claude Code の設定として読まれないよう小文字の名前で置き、配布用の名前 (`CLAUDE.md`・`.claude/skills/<名前>/SKILL.md`・`.claude/settings.json`) には組み立て時に置き換える。
+appId は買った人が `.env` に書く。
+
+```bash
+# .local/note-products/estat-claude-code-kit/<version>/ にフォルダと ZIP を作る (.env と output/ の取得物が入っていたら止まる)
+node packages/product-factory/scripts/build-estat-kit.mjs --version v1
+```
+
 ## CLI
 
 ```bash

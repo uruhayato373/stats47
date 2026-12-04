@@ -1,6 +1,6 @@
 ---
 name: project_sns_reorg_2026_07
-description: SNS/Remotion スキル・エージェント整理 + SSOT 化。sns-content-standards.md が正典、posts.json が投稿台帳。YouTube は2026-08-23から通常動画3本のmaster-first pilot、TikTok撤退恒久
+description: SNS/Remotion スキル・エージェント整理 + SSOT 化。sns-content-standards.md が正典、posts.json が投稿台帳。YouTube は2026-12-03に完全撤退 (旧 pilot は履歴)、TikTok撤退恒久
 metadata: 
   node_type: memory
   type: project
@@ -18,7 +18,7 @@ metadata:
 
 ## チャネル方針 (2026-07)
 
-- IG=主力 (10K)・X=自動化 1-2K・**YouTube=月1本の慎重再開**・note=衛星・**TikTok 撤退恒久**。
+- IG=主力 (10K)・X=自動化 1-2K・~~YouTube=月1本の慎重再開~~ (**2026-12-03 に撤退**)・note=衛星・**TikTok 撤退恒久**。
 - W19-W25 で 6 週投稿ゼロ → 週次運用ルーチン `/sns-weekly-plan` (strategy-advisor) を新設。
 
 ## チャネル方針 (2026-12-03 更新)
@@ -39,12 +39,12 @@ metadata:
 - post-compare-captions → `/generate-compare --step captions` に吸収 (reference/captions.md)。
 - 新規: `/bar-chart-race` `/competitor-scan` (trend-scout) `/sns-weekly-plan` (strategy-advisor)。
 
-## YouTube 月1復元 (撤退 commit 24b74ac6 から)
+## YouTube 月1復元 (撤退 commit 24b74ac6 から) — 2026-12-03 に YouTube 撤退、以下は履歴で再開しない
 
 - 復元: upload.js / oauth-setup.js / diagnose-shadowban.js / check-youtube-duplicate.cjs。
 - **DBレス移植**: upload.js `recordToD1`→`recordToLedger`、check-youtube-duplicate `checkD1`→`checkLedger` (posts.json 読み)。
-- `check-youtube-post-budget.cjs` を週3→**月1上限**に変更 (MONTHLY_LIMIT=1)。
-- `/post-youtube` は月1版で新設 (ガード3点: budget→duplicate→翌日 diagnose-shadowban)。初回 OAuth 再認証必須。
+- `check-youtube-post-budget.cjs` を週3→**月1上限**に変更 (MONTHLY_LIMIT=1)。(2026-12-04 時点でリポジトリに実体なし)
+- `/post-youtube` は月1版で新設 (ガード3点: budget→duplicate→翌日 diagnose-shadowban)。(同、スキルも実体なし)
 - youtube-strategist.md を月1ガード役に全面書き換え。旧削除スクリプト (sync-inventory 等) の参照を除去。
 
 ## 競合 (2026-07 実測)

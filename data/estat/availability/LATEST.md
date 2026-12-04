@@ -1,7 +1,7 @@
 # e-Stat の実在年と metric config の years の差分 (LATEST)
 
-- 生成: 2026-11-28T00:14:02.557Z
-- 対象: 県の値を e-Stat (estat / kakei-chousa) から取り込む有効な metric 2373 件 (表 148・取り出し条件 2370)。市区町村の値は対象外
+- 生成: 2026-12-04T23:02:26.915Z
+- 対象: 県の値を e-Stat (estat / kakei-chousa) から取り込む有効な metric 2372 件 (表 148・取り出し条件 2369)。市区町村の値は対象外
 - 台帳: `data/estat/availability/tables/<statsDataId>.json`。取り込みと同じ取得と県の判定で、`years` で絞らずに年ごとの値のある県を数えたもの
 - 全県: その条件で最も多く値が出た年の県の数 (港湾・漁業のように 47 県がそろわない統計があるため 47 に固定しない)。一部の県だけの年は分類に入れない (diff.json の `partial`)
 - 作り直し: `npx tsx packages/data-configs/scripts/build-estat-availability.ts` (`--offline` で報告だけ)。差分は `npx tsx packages/data-configs/scripts/sync-estat-years.ts` が years に反映する
@@ -15,9 +15,9 @@
 | 新しい年が出ている | 0 | 設定の最後の年より後に、全県の値がある年がある |
 | e-Stat に無い年がある | 0 | 設定にあるのに e-Stat に 1 県も値が無い年がある (補完元の年は除く) |
 | 範囲より前にも年がある | 0 | 設定の最初の年より前に、全県の値がある年がある (基準の切り替えで外した年もここに出る) |
-| 差分なし | 2320 | 設定の年が全県の値のある年と一致する |
-| years: "all" | 53 | 許可リストが無く、取り込みは e-Stat の全年を使う |
-| 台帳なし・取得失敗・打ち切り・重複行 | 0 | 差分を比べていない (下の表。取得失敗は次の実行で取り直し、打ち切りと重複行は metric config の軸を直す) |
+| 差分なし | 2300 | 設定の年が全県の値のある年と一致する |
+| years: "all" | 52 | 許可リストが無く、取り込みは e-Stat の全年を使う |
+| 台帳なし・取得失敗・打ち切り・重複行 | 20 | 差分を比べていない (下の表。取得失敗は次の実行で取り直し、打ち切りと重複行は metric config の軸を直す) |
 | 未判断の除外 | 0 | 移行時に当時の years から引き継いだ除外。根拠を書くか、外して年を戻す (下の表) |
 | 理由付きの除外 | 2 | 判断して書いた除外 |
 
@@ -96,4 +96,25 @@
 
 ## 台帳なし・取得失敗・打ち切り・重複行
 
-なし
+| 指標 | 表 | 状態 | 理由 |
+|---|---|---|---|
+| `births-first-child` | 0003411918 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `births-mother-age25to29` | 0003411631 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `births-mother-age30to34` | 0003411631 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `births-mother-age35to39` | 0003411631 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `births-mother-age40plus` | 0003411631 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `births-mother-under25` | 0003411631 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `births-second-child` | 0003411918 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `births-third-child-plus` | 0003411918 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `deaths-cerebral-infarction-per-100k` | 0003411663 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `dementia-death-rate` | 0003411663 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `kidney-failure-death-count` | 0003412078 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `kidney-failure-death-rate` | 0003411663 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `liver-disease-death-count` | 0003412078 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `liver-disease-death-rate` | 0003411663 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `mothers-age-at-first-birth` | 0003411610 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `pneumonia-death-count` | 0003412078 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `pneumonia-death-rate` | 0003411663 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `senility-death-count` | 0003412078 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `senility-death-rate` | 0003411663 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |
+| `traffic-accident-death-by-age` | 0003411708 | fetch-error | R2 authentication unavailable (S3 or wrangler login required) |

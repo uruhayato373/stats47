@@ -15,6 +15,7 @@ import {
   resolveProductCardText,
   datasetCardLead,
   rewriteLegacyDatasetCardWording,
+  removeDeletedNoteReferences,
 } from "../lib/navigation-footer.mjs";
 
 // apps/web/src/features/products/storefront.generated.ts の実商品 (kindle-k-s1-01) と
@@ -490,4 +491,35 @@ test("説明文の言い回しが違う旧文言 (表計算ソフトで開ける
   assert.match(rewritten, /「家計データセット」で、同じテーマのデータを表計算ソフトで開ける形で配布しています。/);
   const prose = "<p>この記事の元データを確かめると、定義が違っていました。</p>";
   assert.strictEqual(rewriteLegacyDatasetCardWording(prose), prose);
+});
+
+// 2026-12-04 に売れていない有料記事 79 本を note から削除した後、無料記事 114 本に残ったカードを外す。
+const DELETED = "n137cfc540d23";
+const KEPT = "ne47eb45f8a15";
+const card = (id) => `<figure name="f" id="f" data-src="https://note.com/stats47/n/${id}" data-identifier="${id}" embedded-service="note" embedded-content-key="emb1"> </figure>`;
+const lead = (heading) => `<p name="l" id="l"><strong>${heading}</strong><br>「題」で、この記事の元データを手元で開ける形で配布しています。</p>`;
+const blank = `<p name="b" id="b"><br></p>`;
+
+test("a deleted article's card and its lead paragraph are removed, other cards and the footer heading stay", () => {
+  const body = `<hr><h2 name="h" id="h">次に読む</h2>${lead("この記事の元データを手元で使う")}${blank}${card(DELETED)}${lead("もう一歩深掘りする")}${card(KEPT)}`;
+  const out = removeDeletedNoteReferences(body, [DELETED]);
+  assert.equal(out, `<hr><h2 name="h" id="h">次に読む</h2>${lead("もう一歩深掘りする")}${card(KEPT)}`);
+});
+
+test("a hand-written data guide (intro, heading, card) is removed as one block", () => {
+  const body = `<p>前</p><p><br>全品目のデータ（CSV）は、こちらの記事で公開しています。</p><h3>データ（CSV）を入手する</h3>${card(DELETED)}<p><strong><br>stats47</strong> は可視化サービスです。</p>`;
+  assert.equal(removeDeletedNoteReferences(body, [DELETED]), `<p>前</p><p><strong><br>stats47</strong> は可視化サービスです。</p>`);
+});
+
+test("a paragraph that only links to a deleted article is removed with its intro", () => {
+  const body = `<p>前</p><p>データは、こちらの記事で公開しています。</p><p><a href="https://note.com/stats47/n/${DELETED}" target="_blank">入手する</a></p><p>後</p>`;
+  assert.equal(removeDeletedNoteReferences(body, [DELETED]), `<p>前</p><p>後</p>`);
+});
+
+test("the remove-deleted-note repair is a no-op on a body that no longer references the article", () => {
+  const body = `${lead("もう一歩深掘りする")}${card(KEPT)}`;
+  const result = applyPublishedLinkRepairs(body, [{ mode: "remove-deleted-note", noteId: DELETED, fromUrl: `https://note.com/stats47/n/${DELETED}` }]);
+  assert.equal(result.body, body);
+  assert.equal(result.repairs[0].changed, false);
+  assert.throws(() => removeDeletedNoteReferences(body, ["https://note.com/x"]), /記事 ID が不正/);
 });

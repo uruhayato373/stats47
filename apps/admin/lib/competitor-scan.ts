@@ -60,7 +60,8 @@ export type CompetitorView = {
   options: { platforms: FilterOption[]; queries: FilterOption[]; categories: FilterOption[] };
 };
 
-const PLATFORM_LABELS: Record<string, string> = { booth: "BOOTH", coconala: "ココナラ", note: "note", lancers: "ランサーズ" };
+/** public = 無料の公的サービス、direct = 事業者が自分のサイトで出すもの (書籍・法人向けデータベース・白地図データ・無料配布)。販売面の検索で取った行ではないので関心の目安は無い */
+const PLATFORM_LABELS: Record<string, string> = { booth: "BOOTH", coconala: "ココナラ", note: "note", lancers: "ランサーズ", public: "公的サービス", direct: "事業者のサイト" };
 const PLATFORM_ORDER = Object.keys(PLATFORM_LABELS);
 
 /** 分類は納品物で分ける (定義は config/datasets.mjs の products.competitor-scan と同じ) */

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T00:56:23.771Z",
+  "generatedAt": "2026-12-04T23:20:26.085Z",
   "gscWeek": "2026-W47",
-  "auditGeneratedAt": "2026-11-28T00:56:23.739Z",
+  "auditGeneratedAt": "2026-12-04T23:20:26.047Z",
   "scoring": "combined = 0.6*norm(GSC expectedLift) + 0.4*norm(blockers*3+warnings); lane: must-fix > data-refresh > opportunity",
   "reviewTier": "GSC impressions 上位 30 件 = opus critic (tier2), 他 = sonnet (tier1)",
   "summary": {
@@ -10,8 +10,8 @@
     "inProgress": 0,
     "done": 9,
     "mustFixPending": 41,
-    "dataRefreshPending": 152,
-    "opportunityPending": 393,
+    "dataRefreshPending": 154,
+    "opportunityPending": 391,
     "valueMismatchArticles": 0
   },
   "queue": [
@@ -478,9 +478,9 @@
       "quality": {
         "blockers": 1,
         "warnings": 1,
-        "prose": 4029,
+        "prose": 3955,
         "chartCount": 2,
-        "prosePerChart": 2015,
+        "prosePerChart": 1978,
         "conformance": null,
         "flags": [
           "blocker: internalLinks 1<3",
@@ -1398,9 +1398,9 @@
       "quality": {
         "blockers": 0,
         "warnings": 0,
-        "prose": 4479,
+        "prose": 4159,
         "chartCount": 7,
-        "prosePerChart": 640,
+        "prosePerChart": 594,
         "conformance": 0.56,
         "flags": [
           "data-refresh: 図の年が古い (manufacturing-shipment-amount 2023 → 2024)"
@@ -1420,50 +1420,11 @@
       "reviewTier": "opus"
     },
     {
-      "slug": "welfare-expenses-squeeze",
-      "lane": "data-refresh",
-      "status": "pending",
-      "priority": 44,
-      "combinedScore": 0.356,
-      "gsc": {
-        "impressions": 1480,
-        "clicks": 14,
-        "ctr": 0.0095,
-        "position": 3.64,
-        "expectedLift": 417
-      },
-      "quality": {
-        "blockers": 0,
-        "warnings": 2,
-        "prose": 3576,
-        "chartCount": 4,
-        "prosePerChart": 894,
-        "conformance": 0.78,
-        "flags": [
-          "warning: [offtopic-link] 指標名がそのセクションの本文に出てこない source-link が 1 件 (welfare-expenditure-ratio-pref-finance(民生費割合)) — 本文で触れていないランキングへ誘導していないか確認する",
-          "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 5 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L30大阪府（約6,781億円） / L30神奈川県               （約5,427億円） / L30愛知県（約4,632億円）",
-          "data-refresh: 図の年が古い (total-population 2022 → 2025)"
-        ]
-      },
-      "staleData": [
-        {
-          "rankingKey": "total-population",
-          "articleYear": "2022",
-          "latestYear": "2025"
-        }
-      ],
-      "wave_id": null,
-      "remediated_at": null,
-      "in_progress_at": null,
-      "last_brushup": null,
-      "reviewTier": "opus"
-    },
-    {
       "slug": "pharma-medical-device-production-map",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 45,
-      "combinedScore": 0.302,
+      "priority": 44,
+      "combinedScore": 0.359,
       "gsc": {
         "impressions": 2388,
         "clicks": 51,
@@ -1473,12 +1434,13 @@
       },
       "quality": {
         "blockers": 0,
-        "warnings": 2,
-        "prose": 3348,
+        "warnings": 3,
+        "prose": 3275,
         "chartCount": 6,
-        "prosePerChart": 558,
+        "prosePerChart": 546,
         "conformance": 0.62,
         "flags": [
+          "warning: prose/図 546<550 (図あたりやや薄い)",
           "warning: [offtopic-link] 指標名がそのセクションの本文に出てこない source-link が 2 件 (manufacturing-shipment-amount(製造品出荷額等), manufacturing-industry-added-value(製造業付加価値額)) — 本文で触れていないランキングへ誘導していないか確認する",
           "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 9 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L11兵庫県（約2.0兆円） / L11神奈川県（約1.9兆円） / L15山口県               （約1.8兆円）",
           "data-refresh: 図の年が古い (manufacturing-shipment-amount 2023 → 2024)"
@@ -1501,7 +1463,7 @@
       "slug": "manufacturing-productivity",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 46,
+      "priority": 45,
       "combinedScore": 0.243,
       "gsc": {
         "impressions": 1881,
@@ -1513,13 +1475,13 @@
       "quality": {
         "blockers": 0,
         "warnings": 3,
-        "prose": 2691,
+        "prose": 2650,
         "chartCount": 6,
-        "prosePerChart": 449,
+        "prosePerChart": 442,
         "conformance": 0.65,
         "flags": [
           "warning: [legacy-auto-normalized] [adjacent-callouts] callout が通常本文・見出し・図表を挟まず連続している (1 箇所・1 組・最大 2 個連続: L84 NOTE→WARNING) — 最も重要な注意だけ callout に残し、分析・読み方・補足は通常本文へ戻すか、対応する節へ分散する",
-          "warning: prose/図 449<550 (図あたりやや薄い)",
+          "warning: prose/図 442<550 (図あたりやや薄い)",
           "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 1 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L17静岡県（約19.8兆円）",
           "data-refresh: 図の年が古い (manufacturing-employees 2022 → 2025)",
           "data-refresh: 図の年が古い (manufacturing-industry-added-value 2022 → 2024)",
@@ -1541,6 +1503,43 @@
           "rankingKey": "manufacturing-shipment-amount",
           "articleYear": "2022",
           "latestYear": "2024"
+        }
+      ],
+      "wave_id": null,
+      "remediated_at": null,
+      "in_progress_at": null,
+      "last_brushup": null,
+      "reviewTier": "opus"
+    },
+    {
+      "slug": "welfare-expenses-squeeze",
+      "lane": "data-refresh",
+      "status": "pending",
+      "priority": 46,
+      "combinedScore": 0.242,
+      "gsc": {
+        "impressions": 1480,
+        "clicks": 14,
+        "ctr": 0.0095,
+        "position": 3.64,
+        "expectedLift": 417
+      },
+      "quality": {
+        "blockers": 0,
+        "warnings": 0,
+        "prose": 2522,
+        "chartCount": 4,
+        "prosePerChart": 631,
+        "conformance": 0.78,
+        "flags": [
+          "data-refresh: 図の年が古い (total-population 2022 → 2025)"
+        ]
+      },
+      "staleData": [
+        {
+          "rankingKey": "total-population",
+          "articleYear": "2022",
+          "latestYear": "2025"
         }
       ],
       "wave_id": null,
@@ -1686,13 +1685,13 @@
       "quality": {
         "blockers": 0,
         "warnings": 3,
-        "prose": 2303,
+        "prose": 2262,
         "chartCount": 5,
-        "prosePerChart": 461,
+        "prosePerChart": 452,
         "conformance": 0.59,
         "flags": [
-          "warning: prose 2303<2400 (やや薄い)",
-          "warning: prose/図 461<550 (図あたりやや薄い)",
+          "warning: prose 2262<2400 (やや薄い)",
+          "warning: prose/図 452<550 (図あたりやや薄い)",
           "warning: [offtopic-link] 指標名がそのセクションの本文に出てこない source-link が 2 件 (fresh-udon-soba-consumption-quantity(生うどん・そば消費量), ramen-dining-consumption-expenditure(中華そば消費支出額)) — 本文で触れていないランキングへ誘導していないか確認する",
           "data-refresh: 図の年が古い (fresh-udon-soba-consumption-quantity 2024 → 2025)",
           "data-refresh: 図の年が古い (ramen-dining-consumption-expenditure 2024 → 2025)"
@@ -1939,9 +1938,9 @@
       "quality": {
         "blockers": 0,
         "warnings": 2,
-        "prose": 3055,
+        "prose": 2957,
         "chartCount": 5,
-        "prosePerChart": 611,
+        "prosePerChart": 591,
         "conformance": 0.77,
         "flags": [
           "warning: [legacy-auto-normalized] [adjacent-callouts] callout が通常本文・見出し・図表を挟まず連続している (1 箇所・1 組・最大 2 個連続: L29 NOTE→WARNING) — 最も重要な注意だけ callout に残し、分析・読み方・補足は通常本文へ戻すか、対応する節へ分散する",
@@ -2664,48 +2663,10 @@
       "reviewTier": "sonnet"
     },
     {
-      "slug": "heating-cost-vs-disposable-income",
-      "lane": "data-refresh",
-      "status": "pending",
-      "priority": 73,
-      "combinedScore": 0.06,
-      "gsc": {
-        "impressions": 101,
-        "clicks": 3,
-        "ctr": 0.0297,
-        "position": 6.41,
-        "expectedLift": 5
-      },
-      "quality": {
-        "blockers": 0,
-        "warnings": 1,
-        "prose": 3699,
-        "chartCount": 3,
-        "prosePerChart": 1233,
-        "conformance": 0.87,
-        "flags": [
-          "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 7 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L31大阪府（75,240円） / L31愛知県（73,117円） / L31京都府（68,413円）",
-          "data-refresh: 図の年が古い (kerosene-consumption-expenditure 2024 → 2025)"
-        ]
-      },
-      "staleData": [
-        {
-          "rankingKey": "kerosene-consumption-expenditure",
-          "articleYear": "2024",
-          "latestYear": "2025"
-        }
-      ],
-      "wave_id": null,
-      "remediated_at": null,
-      "in_progress_at": null,
-      "last_brushup": null,
-      "reviewTier": "sonnet"
-    },
-    {
       "slug": "psychiatric-bed-count-vs-neighborhood-park-count",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 74,
+      "priority": 73,
       "combinedScore": 0.06,
       "gsc": {
         "impressions": 36,
@@ -2743,7 +2704,7 @@
       "slug": "lipstick-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 75,
+      "priority": 74,
       "combinedScore": 0.06,
       "gsc": {
         "impressions": 22,
@@ -2781,7 +2742,7 @@
       "slug": "persimmon-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 76,
+      "priority": 75,
       "combinedScore": 0.06,
       "gsc": {
         "impressions": 27,
@@ -2819,7 +2780,7 @@
       "slug": "notebooks-paper-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 77,
+      "priority": 76,
       "combinedScore": 0.059,
       "gsc": {
         "impressions": 13,
@@ -2857,7 +2818,7 @@
       "slug": "other-stationery-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 78,
+      "priority": 77,
       "combinedScore": 0.059,
       "gsc": {
         "impressions": 66,
@@ -2895,7 +2856,7 @@
       "slug": "peach-consumption-quantity-vs-disaster-relief-expenses",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 79,
+      "priority": 78,
       "combinedScore": 0.058,
       "gsc": {
         "impressions": 15,
@@ -2933,7 +2894,7 @@
       "slug": "fried-tofu-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 80,
+      "priority": 79,
       "combinedScore": 0.058,
       "gsc": {
         "impressions": 17,
@@ -2971,7 +2932,7 @@
       "slug": "game-console-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 81,
+      "priority": 80,
       "combinedScore": 0.058,
       "gsc": {
         "impressions": 5,
@@ -3009,7 +2970,7 @@
       "slug": "gunma-food-culture",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 82,
+      "priority": 81,
       "combinedScore": 0.058,
       "gsc": {
         "impressions": 16,
@@ -3197,7 +3158,7 @@
       "slug": "ketchup-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 83,
+      "priority": 82,
       "combinedScore": 0.058,
       "gsc": {
         "impressions": 38,
@@ -3235,7 +3196,7 @@
       "slug": "other-vegetable-pickles-consumption-expenditure-prefecture",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 84,
+      "priority": 83,
       "combinedScore": 0.058,
       "gsc": {
         "impressions": 36,
@@ -3273,7 +3234,7 @@
       "slug": "toothbrush-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 85,
+      "priority": 84,
       "combinedScore": 0.058,
       "gsc": {
         "impressions": 4,
@@ -3311,7 +3272,7 @@
       "slug": "toothpaste-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 86,
+      "priority": 85,
       "combinedScore": 0.058,
       "gsc": {
         "impressions": 12,
@@ -3349,7 +3310,7 @@
       "slug": "cc-estat-16-commerce-bubble",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 87,
+      "priority": 86,
       "combinedScore": 0.058,
       "gsc": {
         "impressions": 5,
@@ -3387,7 +3348,7 @@
       "slug": "mens-clothing-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 88,
+      "priority": 87,
       "combinedScore": 0.058,
       "gsc": {
         "impressions": 4,
@@ -3425,7 +3386,7 @@
       "slug": "electricity-bill-hike-impact",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 89,
+      "priority": 88,
       "combinedScore": 0.057,
       "gsc": {
         "impressions": 69,
@@ -3463,7 +3424,7 @@
       "slug": "nurse-income-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 90,
+      "priority": 89,
       "combinedScore": 0.057,
       "gsc": {
         "impressions": 301,
@@ -3501,7 +3462,7 @@
       "slug": "accommodation-expenditure-ranking",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 91,
+      "priority": 90,
       "combinedScore": 0.057,
       "gsc": {
         "impressions": 27,
@@ -3539,7 +3500,7 @@
       "slug": "childrens-clothes-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 92,
+      "priority": 91,
       "combinedScore": 0.057,
       "gsc": {
         "impressions": 3,
@@ -3577,7 +3538,7 @@
       "slug": "coffee-drink-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 93,
+      "priority": 92,
       "combinedScore": 0.057,
       "gsc": {
         "impressions": 11,
@@ -3615,7 +3576,7 @@
       "slug": "confectionery-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 94,
+      "priority": 93,
       "combinedScore": 0.057,
       "gsc": {
         "impressions": 217,
@@ -3653,7 +3614,7 @@
       "slug": "eyeglasses-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 95,
+      "priority": 94,
       "combinedScore": 0.057,
       "gsc": {
         "impressions": 104,
@@ -3691,7 +3652,7 @@
       "slug": "game-software-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 96,
+      "priority": 95,
       "combinedScore": 0.057,
       "gsc": {
         "impressions": 7,
@@ -3729,7 +3690,7 @@
       "slug": "household-income-tokyo-okinawa",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 97,
+      "priority": 96,
       "combinedScore": 0.057,
       "gsc": {
         "impressions": 271,
@@ -3767,7 +3728,7 @@
       "slug": "other-japanese-sweets-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 98,
+      "priority": 97,
       "combinedScore": 0.057,
       "gsc": {
         "impressions": 63,
@@ -3805,7 +3766,7 @@
       "slug": "other-processed-meat-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 99,
+      "priority": 98,
       "combinedScore": 0.057,
       "gsc": {
         "impressions": 12,
@@ -3843,7 +3804,7 @@
       "slug": "peach-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 100,
+      "priority": 99,
       "combinedScore": 0.057,
       "gsc": {
         "impressions": 2,
@@ -3881,7 +3842,7 @@
       "slug": "public-bath-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 101,
+      "priority": 100,
       "combinedScore": 0.057,
       "gsc": {
         "impressions": 9,
@@ -3919,7 +3880,7 @@
       "slug": "savory-bread-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 102,
+      "priority": 101,
       "combinedScore": 0.057,
       "gsc": {
         "impressions": 83,
@@ -3957,7 +3918,7 @@
       "slug": "tuition-expenditure-ranking",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 103,
+      "priority": 102,
       "combinedScore": 0.057,
       "gsc": {
         "impressions": 11,
@@ -3969,9 +3930,9 @@
       "quality": {
         "blockers": 0,
         "warnings": 1,
-        "prose": 3230,
+        "prose": 3160,
         "chartCount": 2,
-        "prosePerChart": 1615,
+        "prosePerChart": 1580,
         "conformance": null,
         "flags": [
           "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 12 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L15東京都（197,982円） / L15千葉県（191,438円） / L15埼玉県（183,716円）",
@@ -3995,7 +3956,7 @@
       "slug": "umbrella-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 104,
+      "priority": 103,
       "combinedScore": 0.057,
       "gsc": {
         "impressions": 62,
@@ -4033,7 +3994,7 @@
       "slug": "tuna-consumption-quantity-vs-sex-ratio-total",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 105,
+      "priority": 104,
       "combinedScore": 0.047,
       "gsc": {
         "impressions": 873,
@@ -4070,7 +4031,7 @@
       "slug": "food-consumption-prefecture-battle",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 106,
+      "priority": 105,
       "combinedScore": 0.034,
       "gsc": {
         "impressions": 800,
@@ -4155,7 +4116,7 @@
       "slug": "fresh-vegetables-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 107,
+      "priority": 106,
       "combinedScore": 0.014,
       "gsc": {
         "impressions": 367,
@@ -4192,7 +4153,7 @@
       "slug": "manufacturing-shipment-amount-vs-manufacturing",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 108,
+      "priority": 107,
       "combinedScore": 0.012,
       "gsc": {
         "impressions": 150,
@@ -4235,7 +4196,7 @@
       "slug": "sausage-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 109,
+      "priority": 108,
       "combinedScore": 0.012,
       "gsc": {
         "impressions": 107,
@@ -4272,7 +4233,7 @@
       "slug": "fish-catch-vs-consumption-prefecture",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 110,
+      "priority": 109,
       "combinedScore": 0.011,
       "gsc": {
         "impressions": 215,
@@ -4315,7 +4276,7 @@
       "slug": "other-meat-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 111,
+      "priority": 110,
       "combinedScore": 0.009,
       "gsc": {
         "impressions": 210,
@@ -4340,6 +4301,43 @@
           "rankingKey": "other-meat-consumption-quantity",
           "articleYear": "2024",
           "latestYear": "2025"
+        }
+      ],
+      "wave_id": null,
+      "remediated_at": null,
+      "in_progress_at": null,
+      "last_brushup": null,
+      "reviewTier": "sonnet"
+    },
+    {
+      "slug": "food-self-sufficiency-rate-calorie-vs-national-assessment",
+      "lane": "data-refresh",
+      "status": "pending",
+      "priority": 111,
+      "combinedScore": 0.008,
+      "gsc": {
+        "impressions": 206,
+        "clicks": 2,
+        "ctr": 0.0097,
+        "position": 8.99,
+        "expectedLift": 14
+      },
+      "quality": {
+        "blockers": 0,
+        "warnings": 0,
+        "prose": 3061,
+        "chartCount": 3,
+        "prosePerChart": 1020,
+        "conformance": null,
+        "flags": [
+          "data-refresh: 図の年が古い (food-self-sufficiency-rate-calorie 2021 → 2024)"
+        ]
+      },
+      "staleData": [
+        {
+          "rankingKey": "food-self-sufficiency-rate-calorie",
+          "articleYear": "2021",
+          "latestYear": "2024"
         }
       ],
       "wave_id": null,
@@ -4666,9 +4664,9 @@
       "quality": {
         "blockers": 0,
         "warnings": 0,
-        "prose": 3621,
+        "prose": 3788,
         "chartCount": 2,
-        "prosePerChart": 1811,
+        "prosePerChart": 1894,
         "conformance": null,
         "flags": [
           "data-refresh: 図の年が古い (beer-consumption-expenditure 2024 → 2025)",
@@ -4916,10 +4914,84 @@
       "reviewTier": "sonnet"
     },
     {
-      "slug": "information-communication-coefficient-ranking",
+      "slug": "food-self-sufficiency-rate-calorie-vs-passport-issuance",
       "lane": "data-refresh",
       "status": "pending",
       "priority": 127,
+      "combinedScore": 0.003,
+      "gsc": {
+        "impressions": 107,
+        "clicks": 1,
+        "ctr": 0.0093,
+        "position": 9.72,
+        "expectedLift": 6
+      },
+      "quality": {
+        "blockers": 0,
+        "warnings": 0,
+        "prose": 2779,
+        "chartCount": 3,
+        "prosePerChart": 926,
+        "conformance": null,
+        "flags": [
+          "data-refresh: 図の年が古い (food-self-sufficiency-rate-calorie 2021 → 2024)"
+        ]
+      },
+      "staleData": [
+        {
+          "rankingKey": "food-self-sufficiency-rate-calorie",
+          "articleYear": "2021",
+          "latestYear": "2024"
+        }
+      ],
+      "wave_id": null,
+      "remediated_at": null,
+      "in_progress_at": null,
+      "last_brushup": null,
+      "reviewTier": "sonnet"
+    },
+    {
+      "slug": "heating-cost-vs-disposable-income",
+      "lane": "data-refresh",
+      "status": "pending",
+      "priority": 128,
+      "combinedScore": 0.003,
+      "gsc": {
+        "impressions": 101,
+        "clicks": 3,
+        "ctr": 0.0297,
+        "position": 6.41,
+        "expectedLift": 5
+      },
+      "quality": {
+        "blockers": 0,
+        "warnings": 0,
+        "prose": 3812,
+        "chartCount": 3,
+        "prosePerChart": 1271,
+        "conformance": 0.87,
+        "flags": [
+          "data-refresh: 図の年が古い (kerosene-consumption-expenditure 2024 → 2025)"
+        ]
+      },
+      "staleData": [
+        {
+          "rankingKey": "kerosene-consumption-expenditure",
+          "articleYear": "2024",
+          "latestYear": "2025"
+        }
+      ],
+      "wave_id": null,
+      "remediated_at": null,
+      "in_progress_at": null,
+      "last_brushup": null,
+      "reviewTier": "sonnet"
+    },
+    {
+      "slug": "information-communication-coefficient-ranking",
+      "lane": "data-refresh",
+      "status": "pending",
+      "priority": 129,
       "combinedScore": 0.003,
       "gsc": {
         "impressions": 14,
@@ -4962,7 +5034,7 @@
       "slug": "tissue-paper-consumption-expenditure-vs-average-weight",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 128,
+      "priority": 130,
       "combinedScore": 0.003,
       "gsc": {
         "impressions": 117,
@@ -4999,7 +5071,7 @@
       "slug": "clothing-footwear-expenditure-total-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 129,
+      "priority": 131,
       "combinedScore": 0.003,
       "gsc": {
         "impressions": 29,
@@ -5036,7 +5108,7 @@
       "slug": "consumer-price-regional-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 130,
+      "priority": 132,
       "combinedScore": 0.003,
       "gsc": {
         "impressions": 140,
@@ -5133,7 +5205,7 @@
       "slug": "hamburger-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 131,
+      "priority": 133,
       "combinedScore": 0.003,
       "gsc": {
         "impressions": 14,
@@ -5170,7 +5242,7 @@
       "slug": "tutoring-cost-university-advancement-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 132,
+      "priority": 134,
       "combinedScore": 0.002,
       "gsc": {
         "impressions": 62,
@@ -5207,7 +5279,7 @@
       "slug": "burdock-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 133,
+      "priority": 135,
       "combinedScore": 0.002,
       "gsc": {
         "impressions": 17,
@@ -5244,7 +5316,7 @@
       "slug": "carrot-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 134,
+      "priority": 136,
       "combinedScore": 0.002,
       "gsc": {
         "impressions": 175,
@@ -5281,7 +5353,7 @@
       "slug": "cocoa-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 135,
+      "priority": 137,
       "combinedScore": 0.002,
       "gsc": {
         "impressions": 36,
@@ -5318,7 +5390,7 @@
       "slug": "cup-noodles-consumption-expenditure-vs-sports-annual",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 136,
+      "priority": 138,
       "combinedScore": 0.002,
       "gsc": {
         "impressions": 28,
@@ -5355,7 +5427,7 @@
       "slug": "lettuce-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 137,
+      "priority": 139,
       "combinedScore": 0.002,
       "gsc": {
         "impressions": 17,
@@ -5392,7 +5464,7 @@
       "slug": "engineer-telework-prefecture",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 138,
+      "priority": 140,
       "combinedScore": 0.002,
       "gsc": {
         "impressions": 61,
@@ -5429,7 +5501,7 @@
       "slug": "beef-unmarried-ratio",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 139,
+      "priority": 141,
       "combinedScore": 0.002,
       "gsc": {
         "impressions": 20,
@@ -5466,7 +5538,7 @@
       "slug": "cup-noodles-consumption-expenditure-vs-fire-damage",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 140,
+      "priority": 142,
       "combinedScore": 0.002,
       "gsc": {
         "impressions": 67,
@@ -5503,7 +5575,7 @@
       "slug": "agriculture-output-employment-productivity-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 141,
+      "priority": 143,
       "combinedScore": 0.002,
       "gsc": {
         "impressions": 275,
@@ -5540,7 +5612,7 @@
       "slug": "cabbage-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 142,
+      "priority": 144,
       "combinedScore": 0.002,
       "gsc": {
         "impressions": 19,
@@ -5577,7 +5649,7 @@
       "slug": "frozen-food-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 143,
+      "priority": 145,
       "combinedScore": 0.002,
       "gsc": {
         "impressions": 17,
@@ -5614,7 +5686,7 @@
       "slug": "delivery-fee-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 144,
+      "priority": 146,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 60,
@@ -5651,7 +5723,7 @@
       "slug": "cup-noodles-consumption-expenditure-vs-secondary-activity",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 145,
+      "priority": 147,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 49,
@@ -5688,7 +5760,7 @@
       "slug": "psychiatric-bed-count-vs-standard-fiscal-demand-municipality",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 146,
+      "priority": 148,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 17,
@@ -5725,7 +5797,7 @@
       "slug": "beef-consumption-quantity-vs-municipal-road-paving-rate",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 147,
+      "priority": 149,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 77,
@@ -5762,7 +5834,7 @@
       "slug": "average-height-primary-school-fifth-grade-male-vs-other",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 148,
+      "priority": 150,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 77,
@@ -5799,7 +5871,7 @@
       "slug": "birth-death-gap-decline",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 149,
+      "priority": 151,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 57,
@@ -5836,7 +5908,7 @@
       "slug": "daikon-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 150,
+      "priority": 152,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 49,
@@ -5873,7 +5945,7 @@
       "slug": "fertility-fiscal-nexus",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 151,
+      "priority": 153,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 64,
@@ -5910,7 +5982,7 @@
       "slug": "main-road-paving-rate-vs-apple-consumption-quantity",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 152,
+      "priority": 154,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 13,
@@ -5947,7 +6019,7 @@
       "slug": "other-fresh-fruit-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 153,
+      "priority": 155,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 121,
@@ -5984,7 +6056,7 @@
       "slug": "pickled-plum-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 154,
+      "priority": 156,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 62,
@@ -6021,7 +6093,7 @@
       "slug": "school-teacher-annual-income",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 155,
+      "priority": 157,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 206,
@@ -6064,7 +6136,7 @@
       "slug": "clam-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 156,
+      "priority": 158,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 9,
@@ -6101,7 +6173,7 @@
       "slug": "cooking-oil-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 157,
+      "priority": 159,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 97,
@@ -6138,7 +6210,7 @@
       "slug": "fresh-seafood-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 158,
+      "priority": 160,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 203,
@@ -6175,7 +6247,7 @@
       "slug": "gasoline-consumption-quantity-vs-public-assistance",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 159,
+      "priority": 161,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 72,
@@ -6212,7 +6284,7 @@
       "slug": "manufacturing-shipment-amount-vs-regional-industry-co2",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 160,
+      "priority": 162,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 19,
@@ -6249,7 +6321,7 @@
       "slug": "vinegar-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 161,
+      "priority": 163,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 7,
@@ -6286,7 +6358,7 @@
       "slug": "western-food-dining-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 162,
+      "priority": 164,
       "combinedScore": 0.001,
       "gsc": {
         "impressions": 6,
@@ -6323,7 +6395,7 @@
       "slug": "safe-driving-5-features",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 163,
+      "priority": 165,
       "combinedScore": 0,
       "gsc": {
         "impressions": 220,
@@ -6366,7 +6438,7 @@
       "slug": "lotus-root-green-beans-mandarin-consumption",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 164,
+      "priority": 166,
       "combinedScore": 0,
       "gsc": {
         "impressions": 128,
@@ -6415,7 +6487,7 @@
       "slug": "home-ownership-rate-ranking",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 165,
+      "priority": 167,
       "combinedScore": 0,
       "gsc": {
         "impressions": 178,
@@ -6452,7 +6524,7 @@
       "slug": "bread-consumption-expenditure-vs-site-area-per-dwelling",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 166,
+      "priority": 168,
       "combinedScore": 0,
       "gsc": {
         "impressions": 28,
@@ -6489,7 +6561,7 @@
       "slug": "dining-out-expenditure-ranking",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 167,
+      "priority": 169,
       "combinedScore": 0,
       "gsc": {
         "impressions": 276,
@@ -6538,7 +6610,7 @@
       "slug": "soba-udon-dining-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 168,
+      "priority": 170,
       "combinedScore": 0,
       "gsc": {
         "impressions": 65,
@@ -6575,7 +6647,7 @@
       "slug": "tuna-medical-expense",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 169,
+      "priority": 171,
       "combinedScore": 0,
       "gsc": {
         "impressions": 31,
@@ -6612,7 +6684,7 @@
       "slug": "beef-consumption-quantity-vs-unmarried-ratio-male-45-49",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 170,
+      "priority": 172,
       "combinedScore": 0,
       "gsc": {
         "impressions": 9,
@@ -6649,7 +6721,7 @@
       "slug": "bread-consumption-expenditure-vs-final-education-university",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 171,
+      "priority": 173,
       "combinedScore": 0,
       "gsc": {
         "impressions": 15,
@@ -6686,7 +6758,7 @@
       "slug": "blanket-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 172,
+      "priority": 174,
       "combinedScore": 0,
       "gsc": {
         "impressions": 0,
@@ -6723,7 +6795,7 @@
       "slug": "bread-consumption-expenditure-vs-high-school-advancement",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 173,
+      "priority": 175,
       "combinedScore": 0,
       "gsc": {
         "impressions": 8,
@@ -6760,7 +6832,7 @@
       "slug": "cc-estat-10-wage-box-plot",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 174,
+      "priority": 176,
       "combinedScore": 0,
       "gsc": {
         "impressions": 0,
@@ -6797,7 +6869,7 @@
       "slug": "culture-recreation-expenditure-total-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 175,
+      "priority": 177,
       "combinedScore": 0,
       "gsc": {
         "impressions": 44,
@@ -6834,7 +6906,7 @@
       "slug": "dental-clinic-count-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 176,
+      "priority": 178,
       "combinedScore": 0,
       "gsc": {
         "impressions": 2,
@@ -6871,7 +6943,7 @@
       "slug": "dried-udon-soba-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 177,
+      "priority": 179,
       "combinedScore": 0,
       "gsc": {
         "impressions": 54,
@@ -6908,7 +6980,7 @@
       "slug": "fabric-softener-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 178,
+      "priority": 180,
       "combinedScore": 0,
       "gsc": {
         "impressions": 40,
@@ -6945,7 +7017,7 @@
       "slug": "fresh-fruit-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 179,
+      "priority": 181,
       "combinedScore": 0,
       "gsc": {
         "impressions": 79,
@@ -6982,7 +7054,7 @@
       "slug": "fresh-shiitake-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 180,
+      "priority": 182,
       "combinedScore": 0,
       "gsc": {
         "impressions": 0,
@@ -7019,7 +7091,7 @@
       "slug": "intellectual-crime-tokyo-kagawa-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 181,
+      "priority": 183,
       "combinedScore": 0,
       "gsc": {
         "impressions": 0,
@@ -7056,7 +7128,7 @@
       "slug": "manufacturing-industry-added-value-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 182,
+      "priority": 184,
       "combinedScore": 0,
       "gsc": {
         "impressions": 2,
@@ -7093,7 +7165,7 @@
       "slug": "other-fresh-fish-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 183,
+      "priority": 185,
       "combinedScore": 0,
       "gsc": {
         "impressions": 97,
@@ -7130,7 +7202,7 @@
       "slug": "pear-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 184,
+      "priority": 186,
       "combinedScore": 0,
       "gsc": {
         "impressions": 2,
@@ -7167,7 +7239,7 @@
       "slug": "persimmon-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 185,
+      "priority": 187,
       "combinedScore": 0,
       "gsc": {
         "impressions": 263,
@@ -7204,7 +7276,7 @@
       "slug": "pickled-plum-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 186,
+      "priority": 188,
       "combinedScore": 0,
       "gsc": {
         "impressions": 0,
@@ -7241,7 +7313,7 @@
       "slug": "pneumonia-death-rate-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 187,
+      "priority": 189,
       "combinedScore": 0,
       "gsc": {
         "impressions": 27,
@@ -7278,7 +7350,7 @@
       "slug": "psychiatric-hospital-count-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 188,
+      "priority": 190,
       "combinedScore": 0,
       "gsc": {
         "impressions": 85,
@@ -7315,7 +7387,7 @@
       "slug": "real-disposable-income-reversal",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 189,
+      "priority": 191,
       "combinedScore": 0,
       "gsc": {
         "impressions": 1,
@@ -7327,9 +7399,9 @@
       "quality": {
         "blockers": 0,
         "warnings": 0,
-        "prose": 5321,
+        "prose": 5330,
         "chartCount": 6,
-        "prosePerChart": 887,
+        "prosePerChart": 888,
         "conformance": null,
         "flags": [
           "data-refresh: 図の年が古い (consumer-price-difference-index-overall 2024 → 2025)",
@@ -7358,7 +7430,7 @@
       "slug": "regular-cash-salary-male-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 190,
+      "priority": 192,
       "combinedScore": 0,
       "gsc": {
         "impressions": 1,
@@ -7395,7 +7467,7 @@
       "slug": "table-salt-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 191,
+      "priority": 193,
       "combinedScore": 0,
       "gsc": {
         "impressions": 0,
@@ -7432,7 +7504,7 @@
       "slug": "toilet-paper-consumption-expenditure-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 192,
+      "priority": 194,
       "combinedScore": 0,
       "gsc": {
         "impressions": 0,
@@ -7469,7 +7541,7 @@
       "slug": "white-bread-consumption-quantity-prefecture-gap",
       "lane": "data-refresh",
       "status": "pending",
-      "priority": 193,
+      "priority": 195,
       "combinedScore": 0,
       "gsc": {
         "impressions": 1052,
@@ -7506,7 +7578,7 @@
       "slug": "middle-school-height-east-west-puzzle",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 194,
+      "priority": 196,
       "combinedScore": 0.394,
       "gsc": {
         "impressions": 5863,
@@ -7518,12 +7590,12 @@
       "quality": {
         "blockers": 0,
         "warnings": 1,
-        "prose": 2994,
+        "prose": 2373,
         "chartCount": 1,
-        "prosePerChart": 2994,
+        "prosePerChart": 2373,
         "conformance": 0.69,
         "flags": [
-          "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 9 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L13秋田県(163.6cm) / L13高知県(159.7cm) / L15富山(ともに162.5cm)"
+          "warning: prose 2373<2400 (やや薄い)"
         ]
       },
       "wave_id": null,
@@ -7536,7 +7608,7 @@
       "slug": "avg-height-high-school-2nd-male",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 195,
+      "priority": 197,
       "combinedScore": 0.382,
       "gsc": {
         "impressions": 5514,
@@ -7566,7 +7638,7 @@
       "slug": "foreign-residents-diversity-map",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 196,
+      "priority": 198,
       "combinedScore": 0.365,
       "gsc": {
         "impressions": 2859,
@@ -7597,7 +7669,7 @@
       "slug": "temperature-extremes-map",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 197,
+      "priority": 199,
       "combinedScore": 0.338,
       "gsc": {
         "impressions": 3444,
@@ -7628,7 +7700,7 @@
       "slug": "rice-harvest-volume-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 198,
+      "priority": 200,
       "combinedScore": 0.336,
       "gsc": {
         "impressions": 6446,
@@ -7658,7 +7730,7 @@
       "slug": "municipality-count-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 199,
+      "priority": 201,
       "combinedScore": 0.322,
       "gsc": {
         "impressions": 5566,
@@ -7686,7 +7758,7 @@
       "slug": "self-financing-ratio-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 200,
+      "priority": 202,
       "combinedScore": 0.308,
       "gsc": {
         "impressions": 2261,
@@ -7717,7 +7789,7 @@
       "slug": "extreme-heat-days-prefecture",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 201,
+      "priority": 203,
       "combinedScore": 0.25,
       "gsc": {
         "impressions": 3168,
@@ -7729,12 +7801,12 @@
       "quality": {
         "blockers": 0,
         "warnings": 1,
-        "prose": 2937,
+        "prose": 2278,
         "chartCount": 2,
-        "prosePerChart": 1469,
+        "prosePerChart": 1139,
         "conformance": 0.73,
         "flags": [
-          "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 7 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L23熊本(36.2℃) / L23山口(35.9℃) / L23愛知(35.8℃)"
+          "warning: prose 2278<2400 (やや薄い)"
         ]
       },
       "wave_id": null,
@@ -7747,7 +7819,7 @@
       "slug": "per-capita-income-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 202,
+      "priority": 204,
       "combinedScore": 0.249,
       "gsc": {
         "impressions": 213,
@@ -7759,13 +7831,13 @@
       "quality": {
         "blockers": 0,
         "warnings": 4,
-        "prose": 2351,
+        "prose": 2294,
         "chartCount": 6,
-        "prosePerChart": 392,
+        "prosePerChart": 382,
         "conformance": 0.76,
         "flags": [
-          "warning: prose 2351<2400 (やや薄い)",
-          "warning: prose/図 392<550 (図あたりやや薄い)",
+          "warning: prose 2294<2400 (やや薄い)",
+          "warning: prose/図 382<550 (図あたりやや薄い)",
           "warning: [offtopic-link] 指標名がそのセクションの本文に出てこない source-link が 1 件 (per-capita-prefectural-income-h27(1人当たり県民所得)) — 本文で触れていないランキングへ誘導していないか確認する",
           "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 14 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L30愛知県（約343万円） / L32福井県（318万円） / L32栃木県（313万円）"
         ]
@@ -7780,7 +7852,7 @@
       "slug": "unmarried-rate-40years-crisis",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 203,
+      "priority": 205,
       "combinedScore": 0.247,
       "gsc": {
         "impressions": 385,
@@ -7792,13 +7864,13 @@
       "quality": {
         "blockers": 0,
         "warnings": 4,
-        "prose": 2311,
+        "prose": 2254,
         "chartCount": 6,
-        "prosePerChart": 385,
+        "prosePerChart": 376,
         "conformance": null,
         "flags": [
-          "warning: prose 2311<2400 (やや薄い)",
-          "warning: prose/図 385<550 (図あたりやや薄い)",
+          "warning: prose 2254<2400 (やや薄い)",
+          "warning: prose/図 376<550 (図あたりやや薄い)",
           "warning: [offtopic-link] 指標名がそのセクションの本文に出てこない source-link が 1 件 (unmarried-ratio-male-30-34(未婚者割合)) — 本文で触れていないランキングへ誘導していないか確認する",
           "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 5 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L32青森県（51.4%） / L32徳島県（49.7%） / L34東京都（39.9%）"
         ]
@@ -7813,7 +7885,7 @@
       "slug": "convenience-store-density-map",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 204,
+      "priority": 206,
       "combinedScore": 0.238,
       "gsc": {
         "impressions": 490,
@@ -7825,13 +7897,13 @@
       "quality": {
         "blockers": 0,
         "warnings": 4,
-        "prose": 2181,
+        "prose": 2124,
         "chartCount": 4,
-        "prosePerChart": 545,
+        "prosePerChart": 531,
         "conformance": 0.59,
         "flags": [
-          "warning: prose 2181<2400 (やや薄い)",
-          "warning: prose/図 545<550 (図あたりやや薄い)",
+          "warning: prose 2124<2400 (やや薄い)",
+          "warning: prose/図 531<550 (図あたりやや薄い)",
           "warning: [offtopic-link] 指標名がそのセクションの本文に出てこない source-link が 1 件 (convenience-store-count-per-100k(コンビニエンスストア数)) — 本文で触れていないランキングへ誘導していないか確認する",
           "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 13 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L12山梨県（33.3所） / L12岩手県（30.9所） / L12栃木県（30.7所）"
         ]
@@ -7846,7 +7918,7 @@
       "slug": "roadside-station-count-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 205,
+      "priority": 207,
       "combinedScore": 0.234,
       "gsc": {
         "impressions": 2894,
@@ -7876,7 +7948,7 @@
       "slug": "suicide-rate-aging-nexus",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 206,
+      "priority": 208,
       "combinedScore": 0.222,
       "gsc": {
         "impressions": 2694,
@@ -7888,13 +7960,13 @@
       "quality": {
         "blockers": 0,
         "warnings": 3,
-        "prose": 2299,
+        "prose": 2258,
         "chartCount": 5,
-        "prosePerChart": 460,
+        "prosePerChart": 452,
         "conformance": 0.62,
         "flags": [
-          "warning: prose 2299<2400 (やや薄い)",
-          "warning: prose/図 460<550 (図あたりやや薄い)",
+          "warning: prose 2258<2400 (やや薄い)",
+          "warning: prose/図 452<550 (図あたりやや薄い)",
           "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 7 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L12宮崎県（21.5人） / L12福島県（20.2人） / L14鳥取県               （14.3人）"
         ]
       },
@@ -7908,7 +7980,7 @@
       "slug": "annual-precipitation-rainy-season-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 207,
+      "priority": 209,
       "combinedScore": 0.214,
       "gsc": {
         "impressions": 4557,
@@ -7938,7 +8010,7 @@
       "slug": "nuclear-power-plant-count-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 208,
+      "priority": 210,
       "combinedScore": 0.197,
       "gsc": {
         "impressions": 1130,
@@ -7966,7 +8038,7 @@
       "slug": "wind-power-capacity-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 209,
+      "priority": 211,
       "combinedScore": 0.193,
       "gsc": {
         "impressions": 495,
@@ -8010,13 +8082,13 @@
       "quality": {
         "blockers": 0,
         "warnings": 3,
-        "prose": 1889,
+        "prose": 1787,
         "chartCount": 4,
-        "prosePerChart": 472,
+        "prosePerChart": 447,
         "conformance": 0.59,
         "flags": [
-          "warning: prose 1889<2400 (やや薄い)",
-          "warning: prose/図 472<550 (図あたりやや薄い)",
+          "warning: prose 1787<2400 (やや薄い)",
+          "warning: prose/図 447<550 (図あたりやや薄い)",
           "warning: [offtopic-link] 指標名がそのセクションの本文に出てこない source-link が 1 件 (waste-recycling-rate(ごみのリサイクル率)) — 本文で触れていないランキングへ誘導していないか確認する"
         ]
       },
@@ -8029,7 +8101,7 @@
       "slug": "fishery-catch-aquaculture-shift",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 210,
+      "priority": 212,
       "combinedScore": 0.178,
       "gsc": {
         "impressions": 1264,
@@ -8060,7 +8132,7 @@
       "slug": "barber-beauty-salon-regional-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 211,
+      "priority": 213,
       "combinedScore": 0.178,
       "gsc": {
         "impressions": 517,
@@ -8092,7 +8164,7 @@
       "slug": "natural-increase-rate-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 212,
+      "priority": 214,
       "combinedScore": 0.177,
       "gsc": {
         "impressions": 1024,
@@ -8122,7 +8194,7 @@
       "slug": "commercial-sales-productivity-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 213,
+      "priority": 215,
       "combinedScore": 0.177,
       "gsc": {
         "impressions": 75,
@@ -8154,7 +8226,7 @@
       "slug": "household-solo-vs-dualincome",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 214,
+      "priority": 216,
       "combinedScore": 0.175,
       "gsc": {
         "impressions": 627,
@@ -8186,7 +8258,7 @@
       "slug": "foreign-resident-five-percent-municipalities",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 215,
+      "priority": 217,
       "combinedScore": 0.174,
       "gsc": {
         "impressions": 35,
@@ -8218,7 +8290,7 @@
       "slug": "sports-facility-regional-divide",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 216,
+      "priority": 218,
       "combinedScore": 0.174,
       "gsc": {
         "impressions": 94,
@@ -8230,12 +8302,12 @@
       "quality": {
         "blockers": 0,
         "warnings": 3,
-        "prose": 2942,
+        "prose": 2830,
         "chartCount": 6,
-        "prosePerChart": 490,
+        "prosePerChart": 472,
         "conformance": null,
         "flags": [
-          "warning: prose/図 490<550 (図あたりやや薄い)",
+          "warning: prose/図 472<550 (図あたりやや薄い)",
           "warning: [offtopic-link] 指標名がそのセクションの本文に出てこない source-link が 1 件 (sports-annual-participation-rate-10plus(スポーツの年間行動者率)) — 本文で触れていないランキングへ誘導していないか確認する",
           "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 15 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L6秋田県（906.9） / L6鳥取県（901.6） / L6長野県（899.2）"
         ]
@@ -8250,7 +8322,7 @@
       "slug": "development-history-place-name-map",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 217,
+      "priority": 219,
       "combinedScore": 0.173,
       "gsc": {
         "impressions": 963,
@@ -8281,7 +8353,7 @@
       "slug": "small-business-dominance-map",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 218,
+      "priority": 220,
       "combinedScore": 0.173,
       "gsc": {
         "impressions": 147,
@@ -8293,12 +8365,12 @@
       "quality": {
         "blockers": 0,
         "warnings": 3,
-        "prose": 2628,
+        "prose": 2587,
         "chartCount": 6,
-        "prosePerChart": 438,
+        "prosePerChart": 431,
         "conformance": 0.51,
         "flags": [
-          "warning: prose/図 438<550 (図あたりやや薄い)",
+          "warning: prose/図 431<550 (図あたりやや薄い)",
           "warning: [offtopic-link] 指標名がそのセクションの本文に出てこない source-link が 1 件 (establishment-ratio-1-4-employees-private(従業者1～4人の事業所割合)) — 本文で触れていないランキングへ誘導していないか確認する",
           "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 10 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L12山梨県（62.00%） / L12徳島県（61.17%） / L12長野県（61.00%）"
         ]
@@ -8313,7 +8385,7 @@
       "slug": "homeownership-vacancy-four-types",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 219,
+      "priority": 221,
       "combinedScore": 0.173,
       "gsc": {
         "impressions": 39,
@@ -8342,10 +8414,42 @@
       "reviewTier": "sonnet"
     },
     {
+      "slug": "population-migration-tokyo-concentration",
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 222,
+      "combinedScore": 0.173,
+      "gsc": {
+        "impressions": 55,
+        "clicks": 1,
+        "ctr": 0.0182,
+        "position": 6.96,
+        "expectedLift": 3
+      },
+      "quality": {
+        "blockers": 0,
+        "warnings": 3,
+        "prose": 2347,
+        "chartCount": 4,
+        "prosePerChart": 587,
+        "conformance": null,
+        "flags": [
+          "warning: [legacy-auto-normalized] [adjacent-callouts] callout が通常本文・見出し・図表を挟まず連続している (1 箇所・1 組・最大 2 個連続: L39 WARNING→TIP) — 最も重要な注意だけ callout に残し、分析・読み方・補足は通常本文へ戻すか、対応する節へ分散する",
+          "warning: prose 2347<2400 (やや薄い)",
+          "warning: [offtopic-link] 指標名がそのセクションの本文に出てこない source-link が 1 件 (population-growth-rate(人口増減率)) — 本文で触れていないランキングへ誘導していないか確認する"
+        ]
+      },
+      "wave_id": null,
+      "remediated_at": null,
+      "in_progress_at": null,
+      "last_brushup": "2026-05-25",
+      "reviewTier": "sonnet"
+    },
+    {
       "slug": "income-1000man-which-prefecture",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 220,
+      "priority": 223,
       "combinedScore": 0.172,
       "gsc": {
         "impressions": 6,
@@ -8377,7 +8481,7 @@
       "slug": "academic-achievement-test-prefecture-ranking",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 221,
+      "priority": 224,
       "combinedScore": 0.168,
       "gsc": {
         "impressions": 4669,
@@ -8405,7 +8509,7 @@
       "slug": "communication-cost-burden",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 222,
+      "priority": 225,
       "combinedScore": 0.15,
       "gsc": {
         "impressions": 421,
@@ -8417,9 +8521,9 @@
       "quality": {
         "blockers": 0,
         "warnings": 2,
-        "prose": 2799,
+        "prose": 2758,
         "chartCount": 5,
-        "prosePerChart": 560,
+        "prosePerChart": 552,
         "conformance": null,
         "flags": [
           "warning: [legacy-auto-normalized] [adjacent-callouts] callout が通常本文・見出し・図表を挟まず連続している (2 箇所・2 組・最大 2 個連続: L39 WARNING→TIP, L55 TIP→WARNING) — 最も重要な注意だけ callout に残し、分析・読み方・補足は通常本文へ戻すか、対応する節へ分散する",
@@ -8436,7 +8540,7 @@
       "slug": "marriage-unmarried-crisis",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 223,
+      "priority": 226,
       "combinedScore": 0.149,
       "gsc": {
         "impressions": 959,
@@ -8467,7 +8571,7 @@
       "slug": "public-bath-count-per-100k-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 224,
+      "priority": 227,
       "combinedScore": 0.147,
       "gsc": {
         "impressions": 2462,
@@ -8479,9 +8583,9 @@
       "quality": {
         "blockers": 0,
         "warnings": 0,
-        "prose": 3308,
+        "prose": 2875,
         "chartCount": 2,
-        "prosePerChart": 1654,
+        "prosePerChart": 1438,
         "conformance": null,
         "flags": []
       },
@@ -8495,7 +8599,7 @@
       "slug": "urban-parks-green-infrastructure",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 225,
+      "priority": 228,
       "combinedScore": 0.145,
       "gsc": {
         "impressions": 498,
@@ -8526,7 +8630,7 @@
       "slug": "manufacturing-output-outlier-cities",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 226,
+      "priority": 229,
       "combinedScore": 0.144,
       "gsc": {
         "impressions": 524,
@@ -8557,7 +8661,7 @@
       "slug": "habitable-area-land-use",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 227,
+      "priority": 230,
       "combinedScore": 0.133,
       "gsc": {
         "impressions": 1623,
@@ -8587,7 +8691,7 @@
       "slug": "piano-ownership-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 228,
+      "priority": 231,
       "combinedScore": 0.131,
       "gsc": {
         "impressions": 484,
@@ -8618,7 +8722,7 @@
       "slug": "firefighting-capacity-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 229,
+      "priority": 232,
       "combinedScore": 0.129,
       "gsc": {
         "impressions": 243,
@@ -8649,7 +8753,7 @@
       "slug": "peach-expenditure-ranking",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 230,
+      "priority": 233,
       "combinedScore": 0.126,
       "gsc": {
         "impressions": 194,
@@ -8680,7 +8784,7 @@
       "slug": "students-per-teacher-class-size-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 231,
+      "priority": 234,
       "combinedScore": 0.125,
       "gsc": {
         "impressions": 377,
@@ -8740,7 +8844,7 @@
       "slug": "post-office-last-window",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 232,
+      "priority": 235,
       "combinedScore": 0.124,
       "gsc": {
         "impressions": 140,
@@ -8771,7 +8875,7 @@
       "slug": "education-cost-per-child",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 233,
+      "priority": 236,
       "combinedScore": 0.124,
       "gsc": {
         "impressions": 210,
@@ -8783,12 +8887,12 @@
       "quality": {
         "blockers": 0,
         "warnings": 2,
-        "prose": 2390,
+        "prose": 2349,
         "chartCount": 4,
-        "prosePerChart": 598,
+        "prosePerChart": 587,
         "conformance": 0.78,
         "flags": [
-          "warning: prose 2390<2400 (やや薄い)",
+          "warning: prose 2349<2400 (やや薄い)",
           "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 27 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L12北海道（1,016千円） / L12青森県（1,001千円） / L14滋賀県               （687千円）"
         ]
       },
@@ -8802,7 +8906,7 @@
       "slug": "workplace-accident-regional-map",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 234,
+      "priority": 237,
       "combinedScore": 0.122,
       "gsc": {
         "impressions": 534,
@@ -8814,9 +8918,9 @@
       "quality": {
         "blockers": 0,
         "warnings": 2,
-        "prose": 3971,
+        "prose": 3912,
         "chartCount": 5,
-        "prosePerChart": 794,
+        "prosePerChart": 782,
         "conformance": 0.65,
         "flags": [
           "warning: [offtopic-link] 指標名がそのセクションの本文に出てこない source-link が 4 件 (frequency-of-occupational-accidents(労働災害発生の頻度), work-accident-severity(労働災害の重さの程度), average-payment-amount-of-workers-compensation-insurance-benefits(労働者災害補償保険給付平均支給額) 他) — 本文で触れていないランキングへ誘導していないか確認する",
@@ -8833,7 +8937,7 @@
       "slug": "aging-rate-akita-vs-okinawa",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 235,
+      "priority": 238,
       "combinedScore": 0.122,
       "gsc": {
         "impressions": 111,
@@ -8864,7 +8968,7 @@
       "slug": "dog-registration-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 236,
+      "priority": 239,
       "combinedScore": 0.121,
       "gsc": {
         "impressions": 207,
@@ -8895,7 +8999,7 @@
       "slug": "towns-villages-larger-than-cities",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 237,
+      "priority": 240,
       "combinedScore": 0.121,
       "gsc": {
         "impressions": 156,
@@ -8926,7 +9030,7 @@
       "slug": "unemployment-structure",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 238,
+      "priority": 241,
       "combinedScore": 0.12,
       "gsc": {
         "impressions": 1201,
@@ -8956,7 +9060,7 @@
       "slug": "brazilian-resident-population-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 239,
+      "priority": 242,
       "combinedScore": 0.12,
       "gsc": {
         "impressions": 250,
@@ -8987,7 +9091,7 @@
       "slug": "high-school-teacher-salary-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 240,
+      "priority": 243,
       "combinedScore": 0.12,
       "gsc": {
         "impressions": 1257,
@@ -9018,7 +9122,7 @@
       "slug": "unemployment-tertiary-industry-link",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 241,
+      "priority": 244,
       "combinedScore": 0.12,
       "gsc": {
         "impressions": 64,
@@ -9049,7 +9153,7 @@
       "slug": "wage-vs-living-cost",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 242,
+      "priority": 245,
       "combinedScore": 0.119,
       "gsc": {
         "impressions": 72,
@@ -9080,7 +9184,7 @@
       "slug": "truck-driver-2024-crisis",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 243,
+      "priority": 246,
       "combinedScore": 0.118,
       "gsc": {
         "impressions": 32,
@@ -9111,7 +9215,7 @@
       "slug": "inbound-overnight-regional-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 244,
+      "priority": 247,
       "combinedScore": 0.117,
       "gsc": {
         "impressions": 48,
@@ -9123,12 +9227,12 @@
       "quality": {
         "blockers": 0,
         "warnings": 2,
-        "prose": 2647,
+        "prose": 2574,
         "chartCount": 5,
-        "prosePerChart": 529,
+        "prosePerChart": 515,
         "conformance": 0.68,
         "flags": [
-          "warning: prose/図 529<550 (図あたりやや薄い)",
+          "warning: prose/図 515<550 (図あたりやや薄い)",
           "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 13 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L6大阪府（約2,266万人泊） / L6京都府（約1,410万人泊） / L6北海道（約929万人泊）"
         ]
       },
@@ -9142,7 +9246,7 @@
       "slug": "avg-salary-admin-prefecture-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 245,
+      "priority": 248,
       "combinedScore": 0.117,
       "gsc": {
         "impressions": 218,
@@ -9173,7 +9277,7 @@
       "slug": "occupation-income-gap-pilot-vs-careworker",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 246,
+      "priority": 249,
       "combinedScore": 0.117,
       "gsc": {
         "impressions": 48,
@@ -9204,7 +9308,7 @@
       "slug": "prefecture-salary-remote-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 247,
+      "priority": 250,
       "combinedScore": 0.117,
       "gsc": {
         "impressions": 141,
@@ -9235,7 +9339,7 @@
       "slug": "university-new-graduates-unemployment-rate-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 248,
+      "priority": 251,
       "combinedScore": 0.117,
       "gsc": {
         "impressions": 61,
@@ -9266,7 +9370,7 @@
       "slug": "commercial-land-price-trend",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 249,
+      "priority": 252,
       "combinedScore": 0.116,
       "gsc": {
         "impressions": 15,
@@ -9278,44 +9382,13 @@
       "quality": {
         "blockers": 0,
         "warnings": 2,
-        "prose": 1924,
+        "prose": 1857,
         "chartCount": 5,
-        "prosePerChart": 385,
+        "prosePerChart": 371,
         "conformance": null,
         "flags": [
-          "warning: prose 1924<2400 (やや薄い)",
-          "warning: prose/図 385<550 (図あたりやや薄い)"
-        ]
-      },
-      "wave_id": null,
-      "remediated_at": null,
-      "in_progress_at": null,
-      "last_brushup": "2026-05-25",
-      "reviewTier": "sonnet"
-    },
-    {
-      "slug": "population-migration-tokyo-concentration",
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 250,
-      "combinedScore": 0.116,
-      "gsc": {
-        "impressions": 55,
-        "clicks": 1,
-        "ctr": 0.0182,
-        "position": 6.96,
-        "expectedLift": 3
-      },
-      "quality": {
-        "blockers": 0,
-        "warnings": 2,
-        "prose": 2407,
-        "chartCount": 4,
-        "prosePerChart": 602,
-        "conformance": null,
-        "flags": [
-          "warning: [legacy-auto-normalized] [adjacent-callouts] callout が通常本文・見出し・図表を挟まず連続している (1 箇所・1 組・最大 2 個連続: L39 WARNING→TIP) — 最も重要な注意だけ callout に残し、分析・読み方・補足は通常本文へ戻すか、対応する節へ分散する",
-          "warning: [offtopic-link] 指標名がそのセクションの本文に出てこない source-link が 1 件 (population-growth-rate(人口増減率)) — 本文で触れていないランキングへ誘導していないか確認する"
+          "warning: prose 1857<2400 (やや薄い)",
+          "warning: prose/図 371<550 (図あたりやや薄い)"
         ]
       },
       "wave_id": null,
@@ -9328,7 +9401,7 @@
       "slug": "industrial-water-manufacturing-nexus",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 251,
+      "priority": 253,
       "combinedScore": 0.115,
       "gsc": {
         "impressions": 168,
@@ -9340,9 +9413,9 @@
       "quality": {
         "blockers": 0,
         "warnings": 2,
-        "prose": 3797,
+        "prose": 3707,
         "chartCount": 6,
-        "prosePerChart": 633,
+        "prosePerChart": 618,
         "conformance": 0.61,
         "flags": [
           "warning: [offtopic-link] 指標名がそのセクションの本文に出てこない source-link が 1 件 (manufacturing-shipment-amount(製造品出荷額等)) — 本文で触れていないランキングへ誘導していないか確認する",
@@ -9359,7 +9432,7 @@
       "slug": "pollution-complaints-regional-map",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 252,
+      "priority": 254,
       "combinedScore": 0.115,
       "gsc": {
         "impressions": 49,
@@ -9371,9 +9444,9 @@
       "quality": {
         "blockers": 0,
         "warnings": 2,
-        "prose": 2745,
+        "prose": 2702,
         "chartCount": 4,
-        "prosePerChart": 686,
+        "prosePerChart": 676,
         "conformance": 0.68,
         "flags": [
           "warning: [offtopic-link] 指標名がそのセクションの本文に出てこない source-link が 1 件 (general-dust-emission-facility-count(一般粉じん発生施設数)) — 本文で触れていないランキングへ誘導していないか確認する",
@@ -9390,7 +9463,7 @@
       "slug": "international-cooperation-volunteer-map",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 253,
+      "priority": 255,
       "combinedScore": 0.115,
       "gsc": {
         "impressions": 22,
@@ -9421,7 +9494,7 @@
       "slug": "foreign-population-growth-rate",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 254,
+      "priority": 256,
       "combinedScore": 0.115,
       "gsc": {
         "impressions": 35,
@@ -9452,7 +9525,7 @@
       "slug": "car-ownership-household-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 255,
+      "priority": 257,
       "combinedScore": 0.115,
       "gsc": {
         "impressions": 54,
@@ -9483,7 +9556,7 @@
       "slug": "foreign-overnight-guests-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 256,
+      "priority": 258,
       "combinedScore": 0.115,
       "gsc": {
         "impressions": 16,
@@ -9514,7 +9587,7 @@
       "slug": "golf-participation-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 257,
+      "priority": 259,
       "combinedScore": 0.115,
       "gsc": {
         "impressions": 38,
@@ -9545,7 +9618,7 @@
       "slug": "inflation-rate-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 258,
+      "priority": 260,
       "combinedScore": 0.115,
       "gsc": {
         "impressions": 38,
@@ -9576,7 +9649,7 @@
       "slug": "minimum-wage-1000yen-breakthrough",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 259,
+      "priority": 261,
       "combinedScore": 0.115,
       "gsc": {
         "impressions": 47,
@@ -9607,7 +9680,7 @@
       "slug": "vacant-housing-aging-correlation",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 260,
+      "priority": 262,
       "combinedScore": 0.115,
       "gsc": {
         "impressions": 28,
@@ -9638,7 +9711,7 @@
       "slug": "housing-cost-livability-trend",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 261,
+      "priority": 263,
       "combinedScore": 0.115,
       "gsc": {
         "impressions": 164,
@@ -9669,7 +9742,7 @@
       "slug": "minimum-wage-gap-regional-economy",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 262,
+      "priority": 264,
       "combinedScore": 0.115,
       "gsc": {
         "impressions": 14,
@@ -9700,7 +9773,7 @@
       "slug": "system-consultant-income-ranking",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 263,
+      "priority": 265,
       "combinedScore": 0.115,
       "gsc": {
         "impressions": 24,
@@ -9731,7 +9804,7 @@
       "slug": "female-lecture-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 264,
+      "priority": 266,
       "combinedScore": 0.115,
       "gsc": {
         "impressions": 6,
@@ -9762,7 +9835,7 @@
       "slug": "ict-digital-divide-composite-analysis",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 265,
+      "priority": 267,
       "combinedScore": 0.115,
       "gsc": {
         "impressions": 32,
@@ -9823,7 +9896,7 @@
       "slug": "winter-coat-bargain-purchase-price",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 266,
+      "priority": 268,
       "combinedScore": 0.115,
       "gsc": {
         "impressions": 9,
@@ -9854,7 +9927,7 @@
       "slug": "distinctive-place-name-kanji-by-prefecture",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 267,
+      "priority": 269,
       "combinedScore": 0.111,
       "gsc": {
         "impressions": 858,
@@ -9884,7 +9957,7 @@
       "slug": "forest-coverage-woodland-economy",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 268,
+      "priority": 270,
       "combinedScore": 0.108,
       "gsc": {
         "impressions": 703,
@@ -9914,7 +9987,7 @@
       "slug": "precipitation-snow-regional-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 269,
+      "priority": 271,
       "combinedScore": 0.107,
       "gsc": {
         "impressions": 2427,
@@ -9944,7 +10017,7 @@
       "slug": "population-density-urbanization",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 270,
+      "priority": 272,
       "combinedScore": 0.106,
       "gsc": {
         "impressions": 920,
@@ -9974,7 +10047,7 @@
       "slug": "elementary-school-children-count",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 271,
+      "priority": 273,
       "combinedScore": 0.104,
       "gsc": {
         "impressions": 990,
@@ -10004,7 +10077,7 @@
       "slug": "prefectural-income-gdp-ranking",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 272,
+      "priority": 274,
       "combinedScore": 0.102,
       "gsc": {
         "impressions": 1472,
@@ -10034,7 +10107,7 @@
       "slug": "rice-consumption-quantity-ranking",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 273,
+      "priority": 275,
       "combinedScore": 0.101,
       "gsc": {
         "impressions": 1890,
@@ -10062,7 +10135,7 @@
       "slug": "sushi-dining-consumption-expenditure",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 274,
+      "priority": 276,
       "combinedScore": 0.101,
       "gsc": {
         "impressions": 527,
@@ -10092,7 +10165,7 @@
       "slug": "minimum-wage-1000yen-prefecture",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 275,
+      "priority": 277,
       "combinedScore": 0.101,
       "gsc": {
         "impressions": 331,
@@ -10122,7 +10195,7 @@
       "slug": "public-phone-count",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 276,
+      "priority": 278,
       "combinedScore": 0.096,
       "gsc": {
         "impressions": 955,
@@ -10152,7 +10225,7 @@
       "slug": "sewage-treatment-coverage-rate-vs-flush-toilet-population",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 277,
+      "priority": 279,
       "combinedScore": 0.093,
       "gsc": {
         "impressions": 784,
@@ -10182,7 +10255,7 @@
       "slug": "sports-participation-rate-basketball-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 278,
+      "priority": 280,
       "combinedScore": 0.089,
       "gsc": {
         "impressions": 316,
@@ -10212,7 +10285,7 @@
       "slug": "police-officer-density-vs-crime-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 279,
+      "priority": 281,
       "combinedScore": 0.088,
       "gsc": {
         "impressions": 914,
@@ -10242,7 +10315,7 @@
       "slug": "manufacturing-shipment-prefecture-ranking",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 280,
+      "priority": 282,
       "combinedScore": 0.087,
       "gsc": {
         "impressions": 659,
@@ -10301,7 +10374,7 @@
       "slug": "sports-participation-rate-softball-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 281,
+      "priority": 283,
       "combinedScore": 0.083,
       "gsc": {
         "impressions": 288,
@@ -10331,7 +10404,7 @@
       "slug": "garbage-total-output",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 282,
+      "priority": 284,
       "combinedScore": 0.082,
       "gsc": {
         "impressions": 461,
@@ -10361,7 +10434,7 @@
       "slug": "okinawa-food-culture",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 283,
+      "priority": 285,
       "combinedScore": 0.076,
       "gsc": {
         "impressions": 311,
@@ -10391,7 +10464,7 @@
       "slug": "chinese-noodles-expenditure-ranking",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 284,
+      "priority": 286,
       "combinedScore": 0.076,
       "gsc": {
         "impressions": 430,
@@ -10450,7 +10523,7 @@
       "slug": "aging-solo-living-crisis",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 285,
+      "priority": 287,
       "combinedScore": 0.075,
       "gsc": {
         "impressions": 1640,
@@ -10462,9 +10535,9 @@
       "quality": {
         "blockers": 0,
         "warnings": 1,
-        "prose": 2541,
+        "prose": 2484,
         "chartCount": 4,
-        "prosePerChart": 635,
+        "prosePerChart": 621,
         "conformance": 0.72,
         "flags": [
           "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 4 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L15鹿児島県（16.4%） / L15和歌山県（16.37%） / L17宮城県（9.92%）"
@@ -10480,7 +10553,7 @@
       "slug": "prefectural-height-male-female-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 286,
+      "priority": 288,
       "combinedScore": 0.075,
       "gsc": {
         "impressions": 434,
@@ -10510,7 +10583,7 @@
       "slug": "road-infrastructure-density",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 287,
+      "priority": 289,
       "combinedScore": 0.074,
       "gsc": {
         "impressions": 630,
@@ -10540,7 +10613,7 @@
       "slug": "convenience-store-count-commercial-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 288,
+      "priority": 290,
       "combinedScore": 0.074,
       "gsc": {
         "impressions": 367,
@@ -10570,7 +10643,7 @@
       "slug": "paved-road-total-length",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 289,
+      "priority": 291,
       "combinedScore": 0.073,
       "gsc": {
         "impressions": 231,
@@ -10629,7 +10702,7 @@
       "slug": "convenience-store-count-commercial-vs-ratio-of-general",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 290,
+      "priority": 292,
       "combinedScore": 0.073,
       "gsc": {
         "impressions": 238,
@@ -10659,7 +10732,7 @@
       "slug": "electricity-demand-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 291,
+      "priority": 293,
       "combinedScore": 0.072,
       "gsc": {
         "impressions": 181,
@@ -10671,9 +10744,9 @@
       "quality": {
         "blockers": 0,
         "warnings": 1,
-        "prose": 2782,
+        "prose": 2673,
         "chartCount": 4,
-        "prosePerChart": 696,
+        "prosePerChart": 668,
         "conformance": 0.87,
         "flags": [
           "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 12 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L11愛知県（56,119,552MWh） / L11大阪府（53,301,121MWh） / L11神奈川県（46,168,289MWh）"
@@ -10689,7 +10762,7 @@
       "slug": "railway-theme-overview",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 292,
+      "priority": 294,
       "combinedScore": 0.072,
       "gsc": {
         "impressions": 1092,
@@ -10719,7 +10792,7 @@
       "slug": "crime-rate-regional-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 293,
+      "priority": 295,
       "combinedScore": 0.071,
       "gsc": {
         "impressions": 345,
@@ -10731,9 +10804,9 @@
       "quality": {
         "blockers": 0,
         "warnings": 1,
-        "prose": 3167,
+        "prose": 3086,
         "chartCount": 5,
-        "prosePerChart": 633,
+        "prosePerChart": 617,
         "conformance": null,
         "flags": [
           "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 12 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L12茨城県（5.24件） / L12群馬県（5.21件） / L12埼玉県（4.96件）"
@@ -10749,7 +10822,7 @@
       "slug": "annual-sunshine-duration-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 294,
+      "priority": 296,
       "combinedScore": 0.07,
       "gsc": {
         "impressions": 1441,
@@ -10777,7 +10850,7 @@
       "slug": "retail-sales-amount-by-prefecture-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 295,
+      "priority": 297,
       "combinedScore": 0.07,
       "gsc": {
         "impressions": 226,
@@ -10807,7 +10880,7 @@
       "slug": "main-road-paving-rate-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 296,
+      "priority": 298,
       "combinedScore": 0.07,
       "gsc": {
         "impressions": 250,
@@ -10866,7 +10939,7 @@
       "slug": "day-time-population-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 297,
+      "priority": 299,
       "combinedScore": 0.068,
       "gsc": {
         "impressions": 517,
@@ -10896,7 +10969,7 @@
       "slug": "gasoline-car-society-map",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 298,
+      "priority": 300,
       "combinedScore": 0.068,
       "gsc": {
         "impressions": 353,
@@ -10908,9 +10981,9 @@
       "quality": {
         "blockers": 0,
         "warnings": 1,
-        "prose": 3031,
+        "prose": 2939,
         "chartCount": 5,
-        "prosePerChart": 606,
+        "prosePerChart": 588,
         "conformance": null,
         "flags": [
           "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 17 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L21愛知県（2,764,861kl） / L21大阪府（2,252,639kl） / L21埼玉県（2,204,054kl）"
@@ -10923,40 +10996,10 @@
       "reviewTier": "sonnet"
     },
     {
-      "slug": "local-government-debt-burden",
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 299,
-      "combinedScore": 0.068,
-      "gsc": {
-        "impressions": 1321,
-        "clicks": 50,
-        "ctr": 0.0379,
-        "position": 5.78,
-        "expectedLift": 18
-      },
-      "quality": {
-        "blockers": 0,
-        "warnings": 1,
-        "prose": 2034,
-        "chartCount": 3,
-        "prosePerChart": 678,
-        "conformance": 0.93,
-        "flags": [
-          "warning: prose 2034<2400 (やや薄い)"
-        ]
-      },
-      "wave_id": null,
-      "remediated_at": null,
-      "in_progress_at": null,
-      "last_brushup": "2026-06-07",
-      "reviewTier": "sonnet"
-    },
-    {
       "slug": "water-sewage-crisis",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 300,
+      "priority": 301,
       "combinedScore": 0.067,
       "gsc": {
         "impressions": 154,
@@ -10986,7 +11029,7 @@
       "slug": "toyama-food-culture",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 301,
+      "priority": 302,
       "combinedScore": 0.067,
       "gsc": {
         "impressions": 216,
@@ -11016,7 +11059,7 @@
       "slug": "kochi-migration-flow",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 302,
+      "priority": 303,
       "combinedScore": 0.066,
       "gsc": {
         "impressions": 186,
@@ -11046,7 +11089,7 @@
       "slug": "osaka-food-culture",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 303,
+      "priority": 304,
       "combinedScore": 0.066,
       "gsc": {
         "impressions": 87,
@@ -11076,7 +11119,7 @@
       "slug": "yato-yatsu-place-name-boundary",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 304,
+      "priority": 305,
       "combinedScore": 0.066,
       "gsc": {
         "impressions": 263,
@@ -11100,36 +11143,6 @@
       "remediated_at": null,
       "in_progress_at": null,
       "last_brushup": null,
-      "reviewTier": "sonnet"
-    },
-    {
-      "slug": "expenditure-structure-comparison",
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 305,
-      "combinedScore": 0.066,
-      "gsc": {
-        "impressions": 106,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 7.23,
-        "expectedLift": 15
-      },
-      "quality": {
-        "blockers": 0,
-        "warnings": 1,
-        "prose": 2518,
-        "chartCount": 3,
-        "prosePerChart": 839,
-        "conformance": 0.86,
-        "flags": [
-          "warning: paren-number: 都道府県名の直後に値・順位を括弧で併記 7 件 — 括弧内の数値は factual-check の照合対象外になり検証不能になる。「愛知県は746.0万人で4位」のように散文へ開くこと (blog-quality-standards.md「数値の書き方」)。例: L17埼玉県               （18.66%） / L17大阪府               （17.41%） / L19福島県（11.49%）"
-        ]
-      },
-      "wave_id": null,
-      "remediated_at": null,
-      "in_progress_at": null,
-      "last_brushup": "2026-05-25",
       "reviewTier": "sonnet"
     },
     {
@@ -15101,10 +15114,38 @@
       "reviewTier": "sonnet"
     },
     {
-      "slug": "bread-vs-rice-expenditure",
+      "slug": "local-government-debt-burden",
       "lane": "opportunity",
       "status": "pending",
       "priority": 440,
+      "combinedScore": 0.01,
+      "gsc": {
+        "impressions": 1321,
+        "clicks": 50,
+        "ctr": 0.0379,
+        "position": 5.78,
+        "expectedLift": 18
+      },
+      "quality": {
+        "blockers": 0,
+        "warnings": 0,
+        "prose": 2738,
+        "chartCount": 3,
+        "prosePerChart": 913,
+        "conformance": 0.93,
+        "flags": []
+      },
+      "wave_id": null,
+      "remediated_at": null,
+      "in_progress_at": null,
+      "last_brushup": "2026-06-07",
+      "reviewTier": "sonnet"
+    },
+    {
+      "slug": "bread-vs-rice-expenditure",
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 441,
       "combinedScore": 0.01,
       "gsc": {
         "impressions": 192,
@@ -15132,7 +15173,7 @@
       "slug": "necktie-stockings-market-shrink",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 441,
+      "priority": 442,
       "combinedScore": 0.01,
       "gsc": {
         "impressions": 133,
@@ -15160,7 +15201,7 @@
       "slug": "healthy-life-expectancy-male-female-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 442,
+      "priority": 443,
       "combinedScore": 0.01,
       "gsc": {
         "impressions": 359,
@@ -15188,7 +15229,7 @@
       "slug": "average-age-of-first-marriage-wife-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 443,
+      "priority": 444,
       "combinedScore": 0.009,
       "gsc": {
         "impressions": 238,
@@ -15216,7 +15257,7 @@
       "slug": "department-supermarket-count-per-100k-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 444,
+      "priority": 445,
       "combinedScore": 0.009,
       "gsc": {
         "impressions": 146,
@@ -15241,10 +15282,38 @@
       "reviewTier": "sonnet"
     },
     {
+      "slug": "expenditure-structure-comparison",
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 446,
+      "combinedScore": 0.009,
+      "gsc": {
+        "impressions": 106,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7.23,
+        "expectedLift": 15
+      },
+      "quality": {
+        "blockers": 0,
+        "warnings": 0,
+        "prose": 2587,
+        "chartCount": 3,
+        "prosePerChart": 862,
+        "conformance": 0.86,
+        "flags": []
+      },
+      "wave_id": null,
+      "remediated_at": null,
+      "in_progress_at": null,
+      "last_brushup": "2026-05-25",
+      "reviewTier": "sonnet"
+    },
+    {
       "slug": "air-conditioner-consumption-quantity-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 445,
+      "priority": 447,
       "combinedScore": 0.009,
       "gsc": {
         "impressions": 256,
@@ -15272,7 +15341,7 @@
       "slug": "dual-income-household-ratio-vs-rooms-per-dwelling",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 446,
+      "priority": 448,
       "combinedScore": 0.009,
       "gsc": {
         "impressions": 172,
@@ -15300,7 +15369,7 @@
       "slug": "it-industry-concentration",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 447,
+      "priority": 449,
       "combinedScore": 0.009,
       "gsc": {
         "impressions": 254,
@@ -15328,7 +15397,7 @@
       "slug": "new-housing-starts-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 448,
+      "priority": 450,
       "combinedScore": 0.009,
       "gsc": {
         "impressions": 278,
@@ -15356,7 +15425,7 @@
       "slug": "pasta-consumption-quantity",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 449,
+      "priority": 451,
       "combinedScore": 0.008,
       "gsc": {
         "impressions": 103,
@@ -15384,7 +15453,7 @@
       "slug": "pachinko-education-cost",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 450,
+      "priority": 452,
       "combinedScore": 0.008,
       "gsc": {
         "impressions": 220,
@@ -15412,7 +15481,7 @@
       "slug": "beer-peak-month-july-to-december",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 451,
+      "priority": 453,
       "combinedScore": 0.008,
       "gsc": {
         "impressions": 137,
@@ -15424,37 +15493,9 @@
       "quality": {
         "blockers": 0,
         "warnings": 0,
-        "prose": 3900,
+        "prose": 3992,
         "chartCount": 3,
-        "prosePerChart": 1300,
-        "conformance": null,
-        "flags": []
-      },
-      "wave_id": null,
-      "remediated_at": null,
-      "in_progress_at": null,
-      "last_brushup": null,
-      "reviewTier": "sonnet"
-    },
-    {
-      "slug": "food-self-sufficiency-rate-calorie-vs-national-assessment",
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 452,
-      "combinedScore": 0.008,
-      "gsc": {
-        "impressions": 206,
-        "clicks": 2,
-        "ctr": 0.0097,
-        "position": 8.99,
-        "expectedLift": 14
-      },
-      "quality": {
-        "blockers": 0,
-        "warnings": 0,
-        "prose": 3061,
-        "chartCount": 3,
-        "prosePerChart": 1020,
+        "prosePerChart": 1331,
         "conformance": null,
         "flags": []
       },
@@ -15468,7 +15509,7 @@
       "slug": "sleep-avg-time-female-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 453,
+      "priority": 454,
       "combinedScore": 0.008,
       "gsc": {
         "impressions": 154,
@@ -15496,7 +15537,7 @@
       "slug": "squid-consumption-quantity",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 454,
+      "priority": 455,
       "combinedScore": 0.008,
       "gsc": {
         "impressions": 262,
@@ -15524,7 +15565,7 @@
       "slug": "2050-population-map-reading",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 455,
+      "priority": 456,
       "combinedScore": 0.008,
       "gsc": {
         "impressions": 96,
@@ -15552,7 +15593,7 @@
       "slug": "inpatient-rate-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 456,
+      "priority": 457,
       "combinedScore": 0.008,
       "gsc": {
         "impressions": 98,
@@ -15580,7 +15621,7 @@
       "slug": "kagawa-food-culture",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 457,
+      "priority": 458,
       "combinedScore": 0.008,
       "gsc": {
         "impressions": 98,
@@ -15608,7 +15649,7 @@
       "slug": "metabolic-syndrome-prevalence-among-checkup-recipients",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 458,
+      "priority": 459,
       "combinedScore": 0.008,
       "gsc": {
         "impressions": 28,
@@ -15636,7 +15677,7 @@
       "slug": "natto-production-vs-consumption",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 459,
+      "priority": 460,
       "combinedScore": 0.007,
       "gsc": {
         "impressions": 169,
@@ -15664,7 +15705,7 @@
       "slug": "hokkaido-food-culture",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 460,
+      "priority": 461,
       "combinedScore": 0.007,
       "gsc": {
         "impressions": 117,
@@ -15692,7 +15733,7 @@
       "slug": "early-neonatal-deaths-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 461,
+      "priority": 462,
       "combinedScore": 0.007,
       "gsc": {
         "impressions": 96,
@@ -15720,7 +15761,7 @@
       "slug": "floor-area-per-dwelling-owner-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 462,
+      "priority": 463,
       "combinedScore": 0.007,
       "gsc": {
         "impressions": 87,
@@ -15748,7 +15789,7 @@
       "slug": "dual-income-household-ratio-vs-tatami-per-dwelling-owner",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 463,
+      "priority": 464,
       "combinedScore": 0.006,
       "gsc": {
         "impressions": 93,
@@ -15776,7 +15817,7 @@
       "slug": "hospital-bed-utilization-map",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 464,
+      "priority": 465,
       "combinedScore": 0.006,
       "gsc": {
         "impressions": 139,
@@ -15804,7 +15845,7 @@
       "slug": "dual-income-house-size",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 465,
+      "priority": 466,
       "combinedScore": 0.006,
       "gsc": {
         "impressions": 130,
@@ -15832,7 +15873,7 @@
       "slug": "coffee-consumption-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 466,
+      "priority": 467,
       "combinedScore": 0.006,
       "gsc": {
         "impressions": 269,
@@ -15860,7 +15901,7 @@
       "slug": "garbage-final-disposal-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 467,
+      "priority": 468,
       "combinedScore": 0.006,
       "gsc": {
         "impressions": 182,
@@ -15888,7 +15929,7 @@
       "slug": "unhealthy-period-gender-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 468,
+      "priority": 469,
       "combinedScore": 0.006,
       "gsc": {
         "impressions": 112,
@@ -15916,7 +15957,7 @@
       "slug": "waiting-children-progress",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 469,
+      "priority": 470,
       "combinedScore": 0.006,
       "gsc": {
         "impressions": 75,
@@ -15944,7 +15985,7 @@
       "slug": "konbu-consumption-quantity",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 470,
+      "priority": 471,
       "combinedScore": 0.006,
       "gsc": {
         "impressions": 229,
@@ -15972,7 +16013,7 @@
       "slug": "elderly-ratio-rise-2020-2025",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 471,
+      "priority": 472,
       "combinedScore": 0.006,
       "gsc": {
         "impressions": 133,
@@ -16000,7 +16041,7 @@
       "slug": "junior-high-school-students-count-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 472,
+      "priority": 473,
       "combinedScore": 0.006,
       "gsc": {
         "impressions": 131,
@@ -16028,7 +16069,7 @@
       "slug": "local-allocation-tax-prefecture-vs-cultivated-area",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 473,
+      "priority": 474,
       "combinedScore": 0.006,
       "gsc": {
         "impressions": 103,
@@ -16056,7 +16097,7 @@
       "slug": "shrimp-consumption-quantity-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 474,
+      "priority": 475,
       "combinedScore": 0.006,
       "gsc": {
         "impressions": 136,
@@ -16084,7 +16125,7 @@
       "slug": "dual-income-household-ratio-vs-public-assistance-housing",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 475,
+      "priority": 476,
       "combinedScore": 0.005,
       "gsc": {
         "impressions": 49,
@@ -16112,7 +16153,7 @@
       "slug": "tissue-paper-consumption-expenditure-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 476,
+      "priority": 477,
       "combinedScore": 0.005,
       "gsc": {
         "impressions": 149,
@@ -16140,7 +16181,7 @@
       "slug": "construction-employed-residents-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 477,
+      "priority": 478,
       "combinedScore": 0.005,
       "gsc": {
         "impressions": 73,
@@ -16168,7 +16209,7 @@
       "slug": "final-disposal-site-remaining-capacity-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 478,
+      "priority": 479,
       "combinedScore": 0.005,
       "gsc": {
         "impressions": 224,
@@ -16196,7 +16237,7 @@
       "slug": "road-length-per-km2-vs-local-special-grant-prefecture",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 479,
+      "priority": 480,
       "combinedScore": 0.005,
       "gsc": {
         "impressions": 75,
@@ -16224,7 +16265,7 @@
       "slug": "koumuin-claude-code-estat-automation",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 480,
+      "priority": 481,
       "combinedScore": 0.005,
       "gsc": {
         "impressions": 57,
@@ -16252,7 +16293,7 @@
       "slug": "advancement-plus-employment-rate-prefecture",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 481,
+      "priority": 482,
       "combinedScore": 0.005,
       "gsc": {
         "impressions": 93,
@@ -16280,7 +16321,7 @@
       "slug": "avg-height-high-school-2nd-male-vs-floor-area-new-owner",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 482,
+      "priority": 483,
       "combinedScore": 0.005,
       "gsc": {
         "impressions": 59,
@@ -16308,7 +16349,7 @@
       "slug": "allocation-tax-area",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 483,
+      "priority": 484,
       "combinedScore": 0.005,
       "gsc": {
         "impressions": 183,
@@ -16336,7 +16377,7 @@
       "slug": "library-lending-books-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 484,
+      "priority": 485,
       "combinedScore": 0.005,
       "gsc": {
         "impressions": 36,
@@ -16364,7 +16405,7 @@
       "slug": "road-length-per-km2-vs-average-road-traffic-volume",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 485,
+      "priority": 486,
       "combinedScore": 0.005,
       "gsc": {
         "impressions": 263,
@@ -16392,7 +16433,7 @@
       "slug": "shochu-consumption-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 486,
+      "priority": 487,
       "combinedScore": 0.005,
       "gsc": {
         "impressions": 121,
@@ -16420,7 +16461,7 @@
       "slug": "spinach-consumption-ranking",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 487,
+      "priority": 488,
       "combinedScore": 0.004,
       "gsc": {
         "impressions": 48,
@@ -16448,7 +16489,7 @@
       "slug": "butter-vs-margarine-expenditure",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 488,
+      "priority": 489,
       "combinedScore": 0.004,
       "gsc": {
         "impressions": 86,
@@ -16476,7 +16517,7 @@
       "slug": "layer-hen-count-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 489,
+      "priority": 490,
       "combinedScore": 0.004,
       "gsc": {
         "impressions": 237,
@@ -16504,7 +16545,7 @@
       "slug": "national-treasury-disbursement-prefecture-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 490,
+      "priority": 491,
       "combinedScore": 0.004,
       "gsc": {
         "impressions": 234,
@@ -16532,7 +16573,7 @@
       "slug": "pc-ownership-multi-person-households-per-1000-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 491,
+      "priority": 492,
       "combinedScore": 0.004,
       "gsc": {
         "impressions": 53,
@@ -16560,7 +16601,7 @@
       "slug": "public-phone-count-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 492,
+      "priority": 493,
       "combinedScore": 0.004,
       "gsc": {
         "impressions": 62,
@@ -16588,7 +16629,7 @@
       "slug": "treatment-rate-hypertension-outpatient-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 493,
+      "priority": 494,
       "combinedScore": 0.004,
       "gsc": {
         "impressions": 81,
@@ -16616,7 +16657,7 @@
       "slug": "fishery-species-prefecture-specialty",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 494,
+      "priority": 495,
       "combinedScore": 0.003,
       "gsc": {
         "impressions": 34,
@@ -16644,7 +16685,7 @@
       "slug": "general-households-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 495,
+      "priority": 496,
       "combinedScore": 0.003,
       "gsc": {
         "impressions": 43,
@@ -16672,7 +16713,7 @@
       "slug": "school-nonattendance-pattern",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 496,
+      "priority": 497,
       "combinedScore": 0.003,
       "gsc": {
         "impressions": 263,
@@ -16700,7 +16741,7 @@
       "slug": "iwate-food-culture",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 497,
+      "priority": 498,
       "combinedScore": 0.003,
       "gsc": {
         "impressions": 157,
@@ -16728,7 +16769,7 @@
       "slug": "female-scheduled-earnings-prefecture-gap",
       "lane": "opportunity",
       "status": "pending",
-      "priority": 498,
+      "priority": 499,
       "combinedScore": 0.003,
       "gsc": {
         "impressions": 20,
@@ -16743,34 +16784,6 @@
         "prose": 3154,
         "chartCount": 2,
         "prosePerChart": 1577,
-        "conformance": null,
-        "flags": []
-      },
-      "wave_id": null,
-      "remediated_at": null,
-      "in_progress_at": null,
-      "last_brushup": null,
-      "reviewTier": "sonnet"
-    },
-    {
-      "slug": "food-self-sufficiency-rate-calorie-vs-passport-issuance",
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 499,
-      "combinedScore": 0.003,
-      "gsc": {
-        "impressions": 107,
-        "clicks": 1,
-        "ctr": 0.0093,
-        "position": 9.72,
-        "expectedLift": 6
-      },
-      "quality": {
-        "blockers": 0,
-        "warnings": 0,
-        "prose": 2779,
-        "chartCount": 3,
-        "prosePerChart": 926,
         "conformance": null,
         "flags": []
       },
@@ -17664,9 +17677,9 @@
       "quality": {
         "blockers": 0,
         "warnings": 0,
-        "prose": 3479,
+        "prose": 3806,
         "chartCount": 3,
-        "prosePerChart": 1160,
+        "prosePerChart": 1269,
         "conformance": null,
         "flags": []
       },
@@ -18868,9 +18881,9 @@
       "quality": {
         "blockers": 0,
         "warnings": 0,
-        "prose": 2778,
+        "prose": 2780,
         "chartCount": 3,
-        "prosePerChart": 926,
+        "prosePerChart": 927,
         "conformance": null,
         "flags": []
       },

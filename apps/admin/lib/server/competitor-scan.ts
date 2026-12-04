@@ -10,7 +10,7 @@ import { readText } from "./state-io";
  */
 
 export const COMPETITOR_SCAN_PATH = datasetPath("products.competitor-scan");
-/** 表と読み取り (§2.7「販売されている競合」) がある文書 */
+/** 読み取り (§2.7「販売されている競合」) がある文書。表は 2026-12-04 に台帳の CSV へ移した */
 export const COMPETITOR_SCAN_DOC = "docs/00_プロジェクト管理/02_事業戦略.md";
 
 export function competitorScan(filter: CompetitorFilter): { view: CompetitorView | null; error: string | null } {

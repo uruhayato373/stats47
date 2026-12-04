@@ -65,6 +65,7 @@ export interface GeoContentLifecycle {
     readonly canonicalPolicy: string;
     readonly status: GeoContentSurfaceStatus;
   };
+  /** 有料 note 記事。有料記事は分析と独立に管理するので、無い分析は null (geo-analysis-standards.md)。 */
   readonly paid: {
     readonly productId: string;
     readonly articleKey: string;
@@ -73,7 +74,7 @@ export interface GeoContentLifecycle {
     readonly readerOutcome: string;
     readonly deliverables: readonly string[];
     readonly status: GeoContentSurfaceStatus;
-  };
+  } | null;
   readonly publicationGates: readonly string[];
 }
 

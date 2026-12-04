@@ -154,6 +154,35 @@ function figureByDataSrcPattern(url) {
  * OGP 側の原因を直した直後に一度だけ全カードへ新しい解決機会を与えるための一回限りの手段。
  * 通常運用 (週次 check・通常 commit) では false のまま、文言一致による無変更判定を維持する。
  */
+/** 削除済み記事のカードの直前に付けた説明段落の見出し (「<strong>見出し</strong><br>「題」で…」の形)。 */
+const DELETED_CARD_LEAD_HEADINGS = ["この記事の元データを手元で使う", "もう一歩深掘りする", "関連するデータを手元で使う"];
+const REMOVED = "\u0000";
+
+/**
+ * 公開本文から、note で削除した記事 (noteId) への参照を外す (2026-12-04 の売れていない有料記事の削除の後始末)。
+ * 外すもの: その記事の note カード、カード直前の説明段落 (見出しが DELETED_CARD_LEAD_HEADINGS のもの)、
+ * その記事へのリンクだけの段落、外した要素の直前にある案内の見出しと「こちらの記事」で始まる紹介文。
+ * 外した要素の前後にある空段落は残す (本文のほかの部分の間隔を変えない)。
+ */
+export function removeDeletedNoteReferences(body, noteIds) {
+  let output = String(body);
+  const blank = String.raw`<p\b[^>]*>\s*<br>\s*<\/p>\s*`;
+  const heads = DELETED_CARD_LEAD_HEADINGS.map(escapeRegExp).join("|");
+  for (const noteId of noteIds) {
+    if (!/^n[0-9a-f]{12}$/.test(noteId)) throw new Error(`note の記事 ID が不正: ${noteId}`);
+    const figure = String.raw`<figure\b[^>]*\bdata-identifier="${noteId}"[^>]*>[\s\S]*?<\/figure>`;
+    output = output
+      .replace(new RegExp(String.raw`<p\b[^>]*><strong>(?:${heads})<\/strong><br>(?:(?!<\/p>)[\s\S])*<\/p>\s*(?:${blank})*${figure}`, "g"), REMOVED)
+      .replace(new RegExp(figure, "g"), REMOVED)
+      .replace(new RegExp(String.raw`<p\b[^>]*>\s*<a\b[^>]*href="https:\/\/note\.com\/stats47\/n\/${noteId}"[^>]*>(?:(?!<\/p>)[\s\S])*<\/a>\s*<\/p>`, "g"), REMOVED);
+  }
+  // 外した要素の直前にある、その要素を案内するだけの見出しと紹介文を外す (手書きのデータ案内 3 本の形)。
+  // 見出しは、後ろに別のカード (説明段落付きを含む) が続かないときだけ外す (「次に読む」の見出しを残すため)。
+  const intro = new RegExp(String.raw`(?:<h[2-4]\b[^>]*>(?:(?!<\/h[2-4]>)[\s\S])*<\/h[2-4]>\s*(?=${REMOVED}+\s*(?:${blank})*(?!<figure\b|<p\b[^>]*><strong>(?!<br>)))|<p\b[^>]*>(?:(?!<\/p>)[\s\S])*こちらの記事(?:(?!<\/p>)[\s\S])*<\/p>\s*(?=${REMOVED}))`);
+  for (let guard = 0; intro.test(output) && guard < 10; guard += 1) output = output.replace(intro, REMOVED);
+  return output.replaceAll(REMOVED, "");
+}
+
 export function applyPublishedLinkRepairs(
   body,
   repairs,
@@ -164,6 +193,13 @@ export function applyPublishedLinkRepairs(
   const results = [];
 
   for (const repair of repairs || []) {
+    if (repair.mode === "remove-deleted-note") {
+      // 削除済みの note 記事への参照を外す。本文に無ければ何もしない (外し終えた記事の再実行を許す)。
+      const before = output;
+      output = removeDeletedNoteReferences(output, [repair.noteId]);
+      results.push({ mode: repair.mode, fromUrl: repair.fromUrl, toUrl: null, changed: output !== before });
+      continue;
+    }
     const fromUrl = assertCleanCardUrl(repair.fromUrl, "stats47.jp");
     const before = output;
 

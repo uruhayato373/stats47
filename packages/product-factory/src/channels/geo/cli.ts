@@ -32,7 +32,8 @@ interface PipelineItem {
 interface Pipeline {
   schemaVersion: number;
   generatedAt: string;
-  items: PipelineItem[];
+  /** 有料記事の無い分析は paid が null。 */
+  items: Array<Omit<PipelineItem, 'paid'> & { paid: PipelineItem['paid'] | null }>;
 }
 
 interface ProductManifest {
@@ -518,7 +519,8 @@ async function validate(items: PipelineItem[]): Promise<void> {
 }
 
 async function main(): Promise<void> {
-  const allItems = loadPipeline().items;
+  // 有料記事の無い分析はパックを作らない (有料記事は分析と独立に管理する)。
+  const allItems = loadPipeline().items.filter((item): item is PipelineItem => item.paid !== null);
   const items = requestedArticleKey
     ? allItems.filter((item) => item.paid.articleKey === requestedArticleKey)
     : allItems;

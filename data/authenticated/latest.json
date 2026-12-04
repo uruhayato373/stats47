@@ -1,83 +1,77 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T08:28:17.822Z",
-  "runId": "1796199816292",
+  "generatedAt": "2026-12-04T22:38:22.008Z",
+  "runId": "1796423668463",
   "sources": [
     {
       "source": "a8",
       "capability": "site-outcomes",
-      "observedAt": "2026-12-02T08:23:37.538Z",
+      "observedAt": "2026-12-04T22:34:30.143Z",
       "activated": true,
       "status": "pass",
       "code": null,
-      "runId": "1796199816292",
+      "runId": "1796423668463",
       "runAttempt": 1,
       "metricsAvailable": true,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "1797a339dffe2f999a3bcc6a827caddb204469e6cad3bcaf1644766626ea93b7",
-        "bytes": 451493
-      },
-      "quality": null,
-      "knownIncomplete": null,
-      "remaining": null
-    },
-    {
-      "source": "note",
-      "capability": "dashboard-metrics",
-      "observedAt": "2026-12-02T08:23:51.858Z",
-      "activated": true,
-      "status": "failed",
-      "code": "report_incomplete",
-      "runId": "1796199816292",
-      "runAttempt": 1,
-      "metricsAvailable": false,
-      "inventoryAvailable": true,
-      "collectionAttempted": true,
-      "evidence": {
-        "sha256": "196a041efdee61c71824217c63883d38d569e0bcc0484f75b2d25c802a8b12c3",
-        "bytes": 2619390
+        "sha256": "6dbd75455cbec41b0bdb503a956fdcf43dd7edb665c7b5993c335a03ec8ea82d",
+        "bytes": 451566
       },
       "quality": {
-        "expectedRows": 439,
-        "observedRows": 437,
-        "missingRows": 2,
-        "totalsMatched": true,
-        "paginationComplete": true,
-        "revenue": {
-          "date": "2026-12-02",
-          "month": "2026-12",
-          "monthToDateYen": 0,
-          "closedMonths": {
-            "2026-07": 300,
-            "2026-06": 300,
-            "2026-05": 300
-          }
-        },
-        "revenueStatus": "pass",
-        "revenueEvidenceAvailable": true,
         "dailyRows": 0
       },
       "knownIncomplete": null,
       "remaining": null
     },
     {
-      "source": "gsc",
-      "capability": "verified-coverage-export",
-      "observedAt": "2026-12-02T08:24:35.447Z",
+      "source": "note",
+      "capability": "dashboard-metrics",
+      "observedAt": "2026-12-04T22:34:48.118Z",
       "activated": true,
       "status": "pass",
       "code": null,
-      "runId": "1796199816292",
+      "runId": "1796423668463",
       "runAttempt": 1,
       "metricsAvailable": true,
-      "inventoryAvailable": false,
+      "inventoryAvailable": true,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "071c7f13440f335a82704093fe4f182df3ef3c5b1cc7c03aa1f6a20f2d654ef4",
-        "bytes": 4582660
+        "sha256": "339ba56ebcac4c1f1bf5f4d367f7a9f4a72be27de2bccce00e99151fbb82a538",
+        "bytes": 2175112
       },
+      "quality": {
+        "expectedRows": 360,
+        "observedRows": 359,
+        "missingRows": 1,
+        "totalsMatched": true,
+        "paginationComplete": true,
+        "revenue": null,
+        "revenueStatus": "verification_required",
+        "revenueEvidenceAvailable": false,
+        "dailyRows": null
+      },
+      "knownIncomplete": {
+        "code": "note_dashboard_row_hidden",
+        "missingRows": 1,
+        "acceptedBy": "owner-2026-09-27"
+      },
+      "remaining": null
+    },
+    {
+      "source": "gsc",
+      "capability": "verified-coverage-export",
+      "observedAt": null,
+      "activated": true,
+      "status": "failed",
+      "code": "runner_failed",
+      "runId": "1796423668463",
+      "runAttempt": null,
+      "metricsAvailable": false,
+      "inventoryAvailable": false,
+      "collectionAttempted": null,
+      "evidence": null,
       "quality": null,
       "knownIncomplete": null,
       "remaining": null
@@ -85,25 +79,25 @@
     {
       "source": "kdp",
       "capability": "publication-daily-and-monthly-royalties",
-      "observedAt": "2026-12-02T08:25:58.032Z",
+      "observedAt": "2026-12-04T22:35:47.552Z",
       "activated": true,
       "status": "pass",
       "code": null,
-      "runId": "1796199816292",
+      "runId": "1796423668463",
       "runAttempt": 1,
       "metricsAvailable": true,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "ff38ee75165f88ea038adf0523464ed4e8135fd942a0403466edbf040a24f353",
-        "bytes": 27728
+        "sha256": "1ef9dd381be4e32dabc0dc76794aeb7c2d67afa434c4467eced2a71765d79956",
+        "bytes": 45536
       },
       "quality": {
         "monthlyPeriod": "2026-10",
         "monthlyRows": 0,
         "monthlyComplete": true,
         "revenue": {
-          "date": "2026-12-01",
+          "date": "2026-12-04",
           "royaltyYen": 0,
           "paidOrders": 0
         },
@@ -133,7 +127,7 @@
             ],
             "evidencePath": "vault:kdp/monthly/month-9",
             "evidenceSha256": "f257e4bc18894ee0c0ac43386c64942b1cb4f9987ee805fefba475aa4a3168e2",
-            "recordedAt": "2026-12-02T08:25:58.032Z"
+            "recordedAt": "2026-12-04T22:35:47.552Z"
           }
         },
         "dailyRows": 0
@@ -144,20 +138,22 @@
     {
       "source": "rakuten",
       "capability": "monthly-outcomes",
-      "observedAt": "2026-12-02T08:28:12.069Z",
+      "observedAt": "2026-12-04T22:38:15.131Z",
       "activated": true,
       "status": "pass",
       "code": null,
-      "runId": "1796199816292",
+      "runId": "1796423668463",
       "runAttempt": 1,
       "metricsAvailable": true,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "47d8152e91cb0aa6daf6ec63caaf92faf328ada42520f1c8379659c264907c6a",
+        "sha256": "ebc9f3c0614ab3d92421071e60ff697bb428cad2132ac5581adae949312f0dc8",
         "bytes": 1705
       },
-      "quality": null,
+      "quality": {
+        "dailyRows": 8
+      },
       "knownIncomplete": null,
       "remaining": null
     }
@@ -173,11 +169,25 @@
   },
   "revenueDaily": [
     {
-      "channel": "kdp",
+      "channel": "a8",
       "status": "pass",
       "start": "2026-12-01",
-      "end": "2026-12-01",
+      "end": "2026-12-04",
       "rows": 0
+    },
+    {
+      "channel": "kdp",
+      "status": "pass",
+      "start": "2026-10-31",
+      "end": "2026-12-04",
+      "rows": 0
+    },
+    {
+      "channel": "rakuten",
+      "status": "pass",
+      "start": "2026-11-01",
+      "end": "2026-12-04",
+      "rows": 8
     }
   ],
   "status": "action_required"

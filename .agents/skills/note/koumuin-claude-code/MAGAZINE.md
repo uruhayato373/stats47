@@ -1,1 +1,0 @@
-../../../../.claude/skills/note/koumuin-claude-code/MAGAZINE.md
