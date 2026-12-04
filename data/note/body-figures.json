@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "summary": {
-    "articles": 401,
+    "articles": 371,
     "figures": 1234,
     "byValueCheck": {
-      "no-data-figure": 173,
+      "no-data-figure": 143,
       "match": 173,
       "year-gone": 1,
       "body-differs": 2,
@@ -5521,82 +5521,10 @@
       "valueCheck": "product-sample"
     },
     {
-      "key": "paid-n0135c75ca76c",
-      "noteUrl": "https://note.com/stats47/n/n0135c75ca76c",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-n0642ad7f7fdd",
-      "noteUrl": "https://note.com/stats47/n/n0642ad7f7fdd",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-n066d8687ef00",
-      "noteUrl": "https://note.com/stats47/n/n066d8687ef00",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-n2406ded99484",
-      "noteUrl": "https://note.com/stats47/n/n2406ded99484",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-n2d43e8cd6054",
-      "noteUrl": "https://note.com/stats47/n/n2d43e8cd6054",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
       "key": "paid-n2ed31d721531",
       "noteUrl": "https://note.com/stats47/n/n2ed31d721531",
       "isPaid": false,
       "store": "r2-public",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-n317c673b1e81",
-      "noteUrl": "https://note.com/stats47/n/n317c673b1e81",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-n44bedb732274",
-      "noteUrl": "https://note.com/stats47/n/n44bedb732274",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-n48a11cea7b31",
-      "noteUrl": "https://note.com/stats47/n/n48a11cea7b31",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-n4b8346d9c17b",
-      "noteUrl": "https://note.com/stats47/n/n4b8346d9c17b",
-      "isPaid": true,
-      "store": "r2-private",
       "figures": [],
       "valueCheck": "no-data-figure"
     },
@@ -5609,178 +5537,10 @@
       "valueCheck": "no-data-figure"
     },
     {
-      "key": "paid-n7290144784d4",
-      "noteUrl": "https://note.com/stats47/n/n7290144784d4",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-n772ff041af18",
-      "noteUrl": "https://note.com/stats47/n/n772ff041af18",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-n82a4168eaa19",
-      "noteUrl": "https://note.com/stats47/n/n82a4168eaa19",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-n925aa92c4ee4",
-      "noteUrl": "https://note.com/stats47/n/n925aa92c4ee4",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-n92b846280d1a",
-      "noteUrl": "https://note.com/stats47/n/n92b846280d1a",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-na16afa534c77",
-      "noteUrl": "https://note.com/stats47/n/na16afa534c77",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-na76caacd17c3",
-      "noteUrl": "https://note.com/stats47/n/na76caacd17c3",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-naa6eba6efec2",
-      "noteUrl": "https://note.com/stats47/n/naa6eba6efec2",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-nafcc04dcd988",
-      "noteUrl": "https://note.com/stats47/n/nafcc04dcd988",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-nb17d039bc1aa",
-      "noteUrl": "https://note.com/stats47/n/nb17d039bc1aa",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-nb216c5776aab",
-      "noteUrl": "https://note.com/stats47/n/nb216c5776aab",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-nb3c79a94e53a",
-      "noteUrl": "https://note.com/stats47/n/nb3c79a94e53a",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-nb8f3e05d244b",
-      "noteUrl": "https://note.com/stats47/n/nb8f3e05d244b",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
       "key": "paid-nba8bf272cc2b",
       "noteUrl": "https://note.com/stats47/n/nba8bf272cc2b",
       "isPaid": false,
       "store": "r2-public",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-ncf695ba6eb35",
-      "noteUrl": "https://note.com/stats47/n/ncf695ba6eb35",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-nd2fd5adb4bed",
-      "noteUrl": "https://note.com/stats47/n/nd2fd5adb4bed",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-nd54b2958dc0e",
-      "noteUrl": "https://note.com/stats47/n/nd54b2958dc0e",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-nd5edff320928",
-      "noteUrl": "https://note.com/stats47/n/nd5edff320928",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-nead1c21768b5",
-      "noteUrl": "https://note.com/stats47/n/nead1c21768b5",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-neecba2a1752d",
-      "noteUrl": "https://note.com/stats47/n/neecba2a1752d",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-nef7e875ba364",
-      "noteUrl": "https://note.com/stats47/n/nef7e875ba364",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "paid-nefecfbe76bd2",
-      "noteUrl": "https://note.com/stats47/n/nefecfbe76bd2",
-      "isPaid": true,
-      "store": "r2-private",
       "figures": [],
       "valueCheck": "no-data-figure"
     },
