@@ -1,8 +1,8 @@
 // e-Stat × Claude Code キットの配布用フォルダと ZIP を組み立てる (KNOWHOW-PRODUCT-PILOT-01)。
 //   node packages/product-factory/scripts/build-estat-kit.mjs [--version v1]
 // 原本 packages/product-factory/kits/estat-claude-code/ は、リポジトリの中で Claude Code の設定として
-// 読まれないように小文字の名前で置いている。ここで買った人向けの名前に置き換える:
-//   kit-rules.md → CLAUDE.md / guide.md → GUIDE.md / prompts.md → PROMPTS.md / env.example → .env.example (ルートの .gitignore の .env* を避ける) / skills/<名前>.md → .claude/skills/<名前>/SKILL.md / settings.json → .claude/settings.json
+// 読まれないように小文字の名前で置いている。買った人向けの名前への対応は原本の layout.json が持つ
+// (env.example → .env.example はルートの .gitignore の .env* を避けるため)。
 // 出力: .local/note-products/estat-claude-code-kit/<version>/ (フォルダと ZIP)。.env と output/ の中身は入れない。
 import fs from "node:fs";
 import path from "node:path";
@@ -27,19 +27,13 @@ const copy = (from, to) => {
   fs.copyFileSync(path.join(SRC, from), path.join(dest, to));
 };
 
-copy("kit-rules.md", "CLAUDE.md");
-copy("settings.json", ".claude/settings.json");
-for (const f of fs.readdirSync(path.join(SRC, "skills"))) {
-  copy(path.join("skills", f), path.join(".claude/skills", f.replace(/\.md$/, ""), "SKILL.md"));
+const layout = JSON.parse(fs.readFileSync(path.join(SRC, "layout.json"), "utf8"));
+for (const [from, to] of layout.files) copy(from, to);
+for (const { from, to } of layout.directories) {
+  for (const file of fs.readdirSync(path.join(SRC, from))) {
+    copy(path.join(from, file), to.replace("{name}", file.replace(/\.[^.]+$/, "")).replace("{file}", file));
+  }
 }
-for (const f of fs.readdirSync(path.join(SRC, "tools"))) copy(path.join("tools", f), path.join("tools", f));
-copy("README.md", "README.md");
-copy("guide.md", "GUIDE.md");
-copy("prompts.md", "PROMPTS.md");
-copy("env.example", ".env.example");
-copy(".gitignore", ".gitignore");
-copy("input/README.md", "input/README.md");
-copy("output/.gitkeep", "output/.gitkeep");
 
 const zip = path.join(outRoot, `${FOLDER}-${version}.zip`);
 const r = spawnSync("zip", ["-r", "-X", "-q", zip, FOLDER], { cwd: outRoot, stdio: "inherit" });
