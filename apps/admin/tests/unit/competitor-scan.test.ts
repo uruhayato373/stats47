@@ -129,14 +129,16 @@ describe("競合の観測の実データ", () => {
   const rows = parseCompetitorScan(fs.readFileSync(path.join(repoRoot, datasetPath("products.competitor-scan")), "utf8"));
 
   it("台帳の CSV を全行読めて、全行が統計データ・地図・受注・その他のどれかに分類されている", () => {
-    expect(rows.length).toBeGreaterThanOrEqual(271);
+    expect(rows.length).toBeGreaterThanOrEqual(286);
     expect(rows.filter((row) => row.category === "unclassified").map((row) => row.url)).toEqual([]);
     expect(rows.every((row) => /^\d{4}-\d{2}-\d{2}$/.test(row.observedAt) && /^https:\/\//.test(row.url))).toBe(true);
   });
 
-  it("2026-11-05 の観測は BOOTH 48・ココナラ 217・note 3・ランサーズ 3 で、統計データ・地図・受注のどれも 1 件以上ある", () => {
+  // 意図: 販売面の検索で取った行 (BOOTH・ココナラ・ランサーズ・note の 3 件) に加えて、事業戦略 §2.7 の表にあった
+  // 無料の公的サービス・書籍・法人向けデータベース・白地図データの行もこの台帳が持つ (2026-12-04 に表を台帳へ移した)
+  it("2026-11-05 の観測は BOOTH 48・ココナラ 217・note 5・ランサーズ 3・公的サービス 4・事業者のサイト 9 で、統計データ・地図・受注のどれも 1 件以上ある", () => {
     const view = buildCompetitorView(rows.filter((row) => row.observedAt === "2026-11-05"), {});
-    expect(Object.fromEntries(view.platforms.map((p) => [p.id, p.count]))).toEqual({ booth: 48, coconala: 217, note: 3, lancers: 3 });
+    expect(Object.fromEntries(view.platforms.map((p) => [p.id, p.count]))).toEqual({ booth: 48, coconala: 217, note: 5, lancers: 3, public: 4, direct: 9 });
     for (const id of ["stats-data", "map", "commission"]) expect(view.options.categories.find((c) => c.id === id)?.count, id).toBeGreaterThan(0);
   });
 });
