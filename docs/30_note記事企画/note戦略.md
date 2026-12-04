@@ -238,7 +238,7 @@ note内由来PVでも個々のカバー表示との対応を確認できなけ�
 | **B: ランキング読み物** | ランキングの背景・考察 | 無料 | 認知・回遊 | `/validate-note-idea` → `/investigate-note-data` → `/design-note-structure` → `/write-note-section` → `/edit-note-draft` |
 | **C: 統計調査ガイド** | 「〇〇調査でわかること」 | 無料 | 信頼・被リンク | 同上 |
 | **D: 深掘り分析** | 複数指標のクロス分析 | 無料 | エンゲージメント | 同上 |
-| **ノウハウ** | AI×公的統計の実務（`koumuin-claude-code/`・`koumuin-estat-claude-code/` ほか） | 有料 | 収益（経路 b） | `KNOWHOW-PRODUCT-PILOT-01` |
+| **ノウハウ** | AI×公的統計の実務 = e-Stat × Claude Code キット（原本 `packages/product-factory/kits/estat-claude-code/`）と使い道別の単品。旧マガジン 2 つ（公務員×Claude Code・e-Stat×Claude Code）の企画と下書きの索引は販売停止の決定で 2026-12-04 に削除した | 有料 | 収益（経路 b） | `KNOWHOW-PRODUCT-PILOT-01` |
 
 記事の構成・表題・数値の取り方は各スキルが正典。旧版にあった投稿スケジュール（Sprint 3〜5）、M3/M4 の目標、
 進捗サマリー、B/C/D の骨子と C-1〜C-12 の企画表、送客の施策ログは、カタログ・スキル・計測と重複し古くなっていたので

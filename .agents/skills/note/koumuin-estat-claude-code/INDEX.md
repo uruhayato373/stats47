@@ -1,1 +1,0 @@
-../../../../.claude/skills/note/koumuin-estat-claude-code/INDEX.md
