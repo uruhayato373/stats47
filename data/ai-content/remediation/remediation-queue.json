@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-03T00:06:47.687Z",
+  "generatedAt": "2026-12-04T00:06:41.786Z",
   "gscSnapshot": "2026-W47",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 2624,
-    "done": 1397,
-    "needsRegen": 1227,
+    "done": 1407,
+    "needsRegen": 1217,
     "needsByReason": {
       "stale-year": 785,
-      "missing": 442
+      "missing": 432
     },
     "notEligible": 0,
     "notEligibleByCode": {},
     "doneButUnhealthy": 0,
-    "doneImpressions": 169681,
-    "needsImpressions": 58023,
+    "doneImpressions": 172307,
+    "needsImpressions": 55397,
     "manualEscalationTier": 30,
     "geminiDailyLimit": 3
   },
@@ -2205,10 +2205,14 @@
       "impressions": 302,
       "clicks": 8,
       "position": 6.04,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "pref-len"
+      ],
+      "lastModified": "Thu, 03 Dec 2026 00:10:43 GMT",
+      "updatedAt": "2026-12-03T00:07:02.676Z"
     },
     {
       "rankingKey": "cake-consumption-expenditure",
@@ -2278,20 +2282,30 @@
       "impressions": 296,
       "clicks": 27,
       "position": 4.76,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-long",
+        "pref-len"
+      ],
+      "lastModified": "Thu, 03 Dec 2026 00:10:42 GMT",
+      "updatedAt": "2026-12-03T00:07:16.732Z"
     },
     {
       "rankingKey": "roundwood-production-volume",
       "impressions": 295,
       "clicks": 14,
       "position": 5.97,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Thu, 03 Dec 2026 00:10:43 GMT",
+      "updatedAt": "2026-12-03T00:07:27.761Z"
     },
     {
       "rankingKey": "average-road-traffic-volume",
@@ -2312,10 +2326,16 @@
       "impressions": 292,
       "clicks": 9,
       "position": 7.47,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Thu, 03 Dec 2026 00:10:42 GMT",
+      "updatedAt": "2026-12-03T00:07:40.333Z"
     },
     {
       "rankingKey": "complainant-count",
@@ -2475,10 +2495,16 @@
       "impressions": 263,
       "clicks": 19,
       "position": 8,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Thu, 03 Dec 2026 00:10:42 GMT",
+      "updatedAt": "2026-12-03T00:07:52.745Z"
     },
     {
       "rankingKey": "mandarin-consumption-quantity",
@@ -2582,10 +2608,14 @@
       "impressions": 253,
       "clicks": 8,
       "position": 6.64,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "pref-len"
+      ],
+      "lastModified": "Thu, 03 Dec 2026 00:10:42 GMT",
+      "updatedAt": "2026-12-03T00:08:16.378Z"
     },
     {
       "rankingKey": "high-school-teacher-annual-income",
@@ -2670,10 +2700,14 @@
       "impressions": 247,
       "clicks": 12,
       "position": 5.11,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "pref-len"
+      ],
+      "lastModified": "Thu, 03 Dec 2026 00:10:42 GMT",
+      "updatedAt": "2026-12-03T00:08:28.124Z"
     },
     {
       "rankingKey": "chocolate-consumption-expenditure",
@@ -2836,10 +2870,17 @@
       "impressions": 233,
       "clicks": 11,
       "position": 5.82,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Thu, 03 Dec 2026 00:10:42 GMT",
+      "updatedAt": "2026-12-03T00:08:40.358Z"
     },
     {
       "rankingKey": "aquaculture-harvest",
@@ -3099,10 +3140,15 @@
       "impressions": 224,
       "clicks": 9,
       "position": 5.59,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Thu, 03 Dec 2026 00:10:42 GMT",
+      "updatedAt": "2026-12-03T00:09:04.275Z"
     },
     {
       "rankingKey": "port-count",
@@ -3163,10 +3209,17 @@
       "impressions": 221,
       "clicks": 8,
       "position": 4.43,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-count",
+        "pref-len"
+      ],
+      "lastModified": "Thu, 03 Dec 2026 00:10:43 GMT",
+      "updatedAt": "2026-12-03T00:09:14.741Z"
     },
     {
       "rankingKey": "taro-consumption-quantity",
