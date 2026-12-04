@@ -274,7 +274,7 @@ Claude Code は `CLAUDE.md` と、`.claude/rules/*.md` のうち frontmatter `pa
 | `survey-linkage-standards.md` | ranking↔統計調査の紐付け (surveys.json / provenance 辞書 / 監査) | packages/ranking survey・skills/db/audit-survey-linkage |
 | `survey-content-standards.md` | survey ハブの編集コンテンツ | features/survey・skills/survey |
 | `ranking-content-standards.md` | ランキング AI 解説の生成パイプライン (都道府県専用) | packages/ai-content・scripts/ai-content |
-| `affiliate-ads-standards.md` | アフィリエイト広告 (vertical ハブ・配置・ASP 運用・計測) | features/ads・scripts/ads・skills/ads |
+| `affiliate-ads-standards.md` | アフィリエイト広告 (vertical ハブ・配置・ASP 運用・計測) と AdSense の配置の規則 | features/ads・scripts/ads・skills/ads |
 | `data-pack-standards.md` | データパック (P-01〜P-14) の生成と note 販売 | product-factory の catalog・build・note チャネル・skills/product/build-data-pack |
 | `kindle-publishing-standards.md` | Kindle 書籍の生成・検証と KDP 出品 | product-factory の kindle チャネル・scripts/kdp・skills の kindle/kdp |
 | `branch-workflow.md` | PR・デプロイ・DB データ反映 (develop→main・skip-ci トークン・main 同期) | .github・.husky・skills/dev/deploy |
