@@ -1,0 +1,55 @@
+{
+  "generatedAt": "2026-12-04T06:20:54.623Z",
+  "account": "stats47",
+  "mode": "commit",
+  "measurementContract": {
+    "site": "GA4 sessionSource=note.com × landingPagePlusQueryString（計測用UTMは付けず、検証済み画像版s47_ogpだけを付与）",
+    "noteToNote": "遷移先記事のnote月間views差分（noteは記事間clickを提供しない）",
+    "magazine": "note側の直接click指標なし。所属一致と遷移先記事viewsを代替指標にする",
+    "product": "有料noteへの直接カードはnote内遷移（記事間clickは取得不可）。サイト商品ページ経由のカードは /products/<slug>/from/note/<noteId> と検証済み画像版s47_ogpを使い、サイト側で utm_source=note / utm_campaign=note_product / utm_content=<noteId> へ転送して記事単位で集計"
+  },
+  "articles": [
+    {
+      "key": "recovered-nfe69996fb5c9",
+      "noteKey": "nfe69996fb5c9",
+      "noteUrl": "https://note.com/stats47/n/nfe69996fb5c9",
+      "baselineViews": null,
+      "nextBestArticle": null,
+      "nextNoteUrl": null,
+      "nextBaselineViews": null,
+      "magazine": "s47-economy",
+      "magazineUrl": null,
+      "siteUrl": null,
+      "productUrl": null,
+      "datasetNoteUrls": [],
+      "linkRepairs": [
+        {
+          "mode": "remove-deleted-note",
+          "noteId": "n317c673b1e81",
+          "fromUrl": "https://note.com/stats47/n/n317c673b1e81"
+        }
+      ],
+      "forceNormalizeLegacy": false,
+      "before": {
+        "bodySignature": "28644c2d",
+        "hashtagCount": 99,
+        "price": 0,
+        "separator": null,
+        "hasDraft": false
+      },
+      "pending": true,
+      "wouldAddNextNote": false,
+      "wouldAddMagazine": false,
+      "wouldAddSite": false,
+      "wouldAddProduct": false,
+      "wouldAddDataset": false,
+      "wouldDedupeFooterHeading": false,
+      "wouldRewriteDatasetWording": false,
+      "wouldNormalizeLegacyLinks": false,
+      "result": {
+        "status": "failed",
+        "error": "Verified source image bytes changed"
+      }
+    }
+  ]
+}
