@@ -1,41 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-03T00:06:47.687Z
+- 生成: 2026-12-04T00:06:41.786Z
 - GSC snapshot: 2026-W47 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 727 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 2624 件)
 
-- ✅ done: 1397 件 (53.2% / impressions 計 169681)
-- ⏳ needs-regen: 1227 件 (impressions 計 58023)
-  - 内訳: stale-year 785 / missing 442
+- ✅ done: 1407 件 (53.6% / impressions 計 172307)
+- ⏳ needs-regen: 1217 件 (impressions 計 55397)
+  - 内訳: stale-year 785 / missing 432
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
 - 消化ペース: **9.5 件/日** (2026-07-30 からの平均)
-- 残り 1227 件 → **完了見込み 約 129 日**
+- 残り 1217 件 → **完了見込み 約 128 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
+| Thu, 03 Dec 2026 00:10:43 GMT | beef-cattle-count | 302 |
+| Thu, 03 Dec 2026 00:10:43 GMT | roundwood-production-volume | 295 |
+| Thu, 03 Dec 2026 00:10:43 GMT | tsunami-evacuation-tower-count | 221 |
+| Thu, 03 Dec 2026 00:10:42 GMT | milk-consumption-quantity | 296 |
+| Thu, 03 Dec 2026 00:10:42 GMT | regional-industry-co2-emissions-estimate | 292 |
+| Thu, 03 Dec 2026 00:10:42 GMT | inbound-travel-consumption-by-destination | 263 |
+| Thu, 03 Dec 2026 00:10:42 GMT | road-tunnel-diagnosed-count | 253 |
+| Thu, 03 Dec 2026 00:10:42 GMT | fresh-fruit-consumption-quantity | 247 |
+| Thu, 03 Dec 2026 00:10:42 GMT | registered-museum-visitors | 233 |
+| Thu, 03 Dec 2026 00:10:42 GMT | fresh-vegetables-consumption-quantity | 224 |
 | Wed, 02 Dec 2026 22:23:24 GMT | gasoline-consumption-quantity | 689 |
 | Wed, 02 Dec 2026 22:02:25 GMT | natto-consumption-expenditure | 1795 |
 | Wed, 02 Dec 2026 21:59:02 GMT | total-population | 4065 |
 | Wed, 02 Dec 2026 21:59:01 GMT | raw-milk-production | 1895 |
 | Wed, 02 Dec 2026 21:59:01 GMT | food-manufacturing-establishments | 953 |
-| Wed, 02 Dec 2026 21:59:01 GMT | mayonnaise-consumption-quantity | 31 |
-| Wed, 02 Dec 2026 21:59:00 GMT | manufacturing-shipment-amount | 5514 |
-| Wed, 02 Dec 2026 21:59:00 GMT | inbound-visitors-by-destination | 3320 |
-| Wed, 02 Dec 2026 21:59:00 GMT | manufacturing-establishments | 1663 |
-| Wed, 02 Dec 2026 21:59:00 GMT | icecream-consumption-expenditure | 1432 |
-| Wed, 02 Dec 2026 21:59:00 GMT | rice-consumption-quantity | 1349 |
-| Wed, 02 Dec 2026 21:52:45 GMT | food-manufacturing-shipment-amount | 523 |
-| Wed, 02 Dec 2026 21:23:06 GMT | forestry-mushroom-output-value | 583 |
-| Wed, 02 Dec 2026 21:23:06 GMT | fresh-seafood-consumption-quantity | 562 |
-| Wed, 02 Dec 2026 21:23:06 GMT | pm25-general-station-compliance-rate | 433 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
