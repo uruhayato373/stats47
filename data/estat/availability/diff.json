@@ -1,23 +1,148 @@
 {
-  "generatedAt": "2026-11-28T00:14:02.557Z",
+  "generatedAt": "2026-12-04T23:02:26.915Z",
   "summary": {
-    "metrics": 2373,
-    "queries": 2370,
+    "metrics": 2372,
+    "queries": 2369,
     "tables": 148,
     "missingInside": 0,
     "newer": 0,
     "notInEstat": 0,
     "older": 0,
-    "clean": 2320,
-    "yearsAll": 53,
+    "clean": 2300,
+    "yearsAll": 52,
     "noLedger": 0,
-    "fetchError": 0,
+    "fetchError": 20,
     "truncated": 0,
     "duplicateRows": 0,
     "inheritedExclusions": 0,
     "judgedExclusions": 2
   },
   "metrics": {
+    "births-first-child": {
+      "statsDataId": "0003411918",
+      "themes": [
+        "population-dynamics"
+      ],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "births-mother-age25to29": {
+      "statsDataId": "0003411631",
+      "themes": [
+        "population-dynamics"
+      ],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "births-mother-age30to34": {
+      "statsDataId": "0003411631",
+      "themes": [
+        "population-dynamics"
+      ],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "births-mother-age35to39": {
+      "statsDataId": "0003411631",
+      "themes": [
+        "population-dynamics"
+      ],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "births-mother-age40plus": {
+      "statsDataId": "0003411631",
+      "themes": [
+        "population-dynamics"
+      ],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "births-mother-under25": {
+      "statsDataId": "0003411631",
+      "themes": [
+        "population-dynamics"
+      ],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "births-second-child": {
+      "statsDataId": "0003411918",
+      "themes": [
+        "population-dynamics"
+      ],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "births-third-child-plus": {
+      "statsDataId": "0003411918",
+      "themes": [
+        "population-dynamics"
+      ],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "deaths-cerebral-infarction-per-100k": {
+      "statsDataId": "0003411663",
+      "themes": [
+        "healthcare"
+      ],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "dementia-death-rate": {
+      "statsDataId": "0003411663",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "kidney-failure-death-count": {
+      "statsDataId": "0003412078",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "kidney-failure-death-rate": {
+      "statsDataId": "0003411663",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "liver-disease-death-count": {
+      "statsDataId": "0003412078",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "liver-disease-death-rate": {
+      "statsDataId": "0003411663",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "mothers-age-at-first-birth": {
+      "statsDataId": "0003411610",
+      "themes": [
+        "aging-society"
+      ],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
     "patent-inventor-count": {
       "statsDataId": "0003398338",
       "themes": [
@@ -37,6 +162,20 @@
         2014,
         2015
       ]
+    },
+    "pneumonia-death-count": {
+      "statsDataId": "0003412078",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "pneumonia-death-rate": {
+      "statsDataId": "0003411663",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
     },
     "retail-employees": {
       "statsDataId": "0000010103",
@@ -69,6 +208,27 @@
         2014,
         2016
       ]
+    },
+    "senility-death-count": {
+      "statsDataId": "0003412078",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "senility-death-rate": {
+      "statsDataId": "0003411663",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "traffic-accident-death-by-age": {
+      "statsDataId": "0003411708",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
     }
   },
   "citySummary": {

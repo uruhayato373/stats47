@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T00:14:11.259Z",
+  "generatedAt": "2026-12-04T23:02:35.710Z",
   "source": "estat-catalog (index/tables/00200502.json の集計地域区分 2 + meta/<statsDataId>.json)",
   "ssdsTablesProbed": 26,
   "ssdsTablesFound": 26,
   "totalSsdsIndicators": 5356,
-  "existingPairs": 2876,
-  "newCandidates": 4065,
+  "existingPairs": 2875,
+  "newCandidates": 4066,
   "topUnits": [
     [
       "人",
@@ -13,7 +13,7 @@
     ],
     [
       "％",
-      219
+      220
     ],
     [
       "分",
@@ -141,7 +141,7 @@
       "statsDataId": "0000010109",
       "title": "Ｉ　健康・医療",
       "indicators": 405,
-      "newCandidates": 369
+      "newCandidates": 370
     },
     {
       "statsDataId": "0000010110",

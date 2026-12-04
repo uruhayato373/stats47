@@ -1,124 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T00:17:53.730Z",
+  "generatedAt": "2026-12-04T23:05:03.912Z",
   "account": "stats47",
   "summary": {
-    "catalogArticles": 439,
-    "checked": 439,
+    "catalogArticles": 360,
+    "checked": 360,
     "fetchFailed": 0,
     "browserVerifyFailedArticles": 0,
-    "affectedArticles": 47,
+    "affectedArticles": 46,
     "emptyCards": 0,
     "unregisteredCards": 0,
     "unknownCards": 0,
     "unverifiableCards": 0,
     "missingCards": 0,
     "footerWithoutCards": 0,
-    "spacingIssues": 175,
+    "spacingIssues": 141,
     "newIssues": 0,
-    "continuedIssues": 175,
-    "resolvedIssues": 0
+    "continuedIssues": 141,
+    "resolvedIssues": 34
   },
   "articles": [
     {
-      "key": "d-geo-ipss-prefecture-map",
-      "noteUrl": "https://note.com/stats47/n/n137cfc540d23",
-      "storedCards": 4,
-      "renderedCards": 4,
-      "issues": []
-    },
-    {
-      "key": "d-geo-region-code-checklist",
-      "noteUrl": "https://note.com/stats47/n/nfb3e5e44f7ed",
-      "storedCards": 4,
-      "renderedCards": 4,
-      "issues": []
-    },
-    {
-      "key": "d-geo-flood-population-mesh",
-      "noteUrl": "https://note.com/stats47/n/nfe50fb61efc0",
-      "storedCards": 3,
-      "renderedCards": 3,
-      "issues": []
-    },
-    {
-      "key": "d-geo-ksj-qgis-guide",
-      "noteUrl": "https://note.com/stats47/n/n346d566772a1",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
-      "key": "d-geo-land-price-future-population",
-      "noteUrl": "https://note.com/stats47/n/n23a2071a016f",
-      "storedCards": 3,
-      "renderedCards": 3,
-      "issues": []
-    },
-    {
-      "key": "d-geo-x-ogp-map-automation",
-      "noteUrl": "https://note.com/stats47/n/n78a43a4c53a4",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
-      "key": "d-geo-data-quality-management",
-      "noteUrl": "https://note.com/stats47/n/n4e5aaa5dc946",
-      "storedCards": 4,
-      "renderedCards": 4,
-      "issues": [
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://stats47.jp/geo/data-catalog?s47_ogp=048ec186469d",
-          "key": "emb70e5e99d1057"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://nlftp.mlit.go.jp/ksj/other/agreement_02.html",
-          "key": "emb9618c9a24988"
-        }
-      ]
-    },
-    {
-      "key": "d-geo-station-access-analysis",
-      "noteUrl": "https://note.com/stats47/n/n041e38af8fb5",
-      "storedCards": 3,
-      "renderedCards": 3,
-      "issues": []
-    },
-    {
-      "key": "d-geo-poi-license-practice",
-      "noteUrl": "https://note.com/stats47/n/n502188b7d2c9",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
-      "key": "d-geo-natural-language-region-filter",
-      "noteUrl": "https://note.com/stats47/n/na9ba449d2c8b",
-      "storedCards": 1,
-      "renderedCards": 1,
-      "issues": []
-    },
-    {
       "key": "a-agricultural-employment-population",
       "noteUrl": "https://note.com/stats47/n/n66a286b5211b",
-      "storedCards": 12,
-      "renderedCards": 12,
+      "storedCards": 9,
+      "renderedCards": 9,
       "issues": []
     },
     {
       "key": "a-agricultural-output",
       "noteUrl": "https://note.com/stats47/n/ne6c7d221803a",
-      "storedCards": 12,
-      "renderedCards": 12,
+      "storedCards": 9,
+      "renderedCards": 9,
       "issues": [
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/n0642ad7f7fdd",
-          "key": "emb135abf41a1b9"
-        },
         {
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/m/md6aa26278129?s47_ogp=ef86441e0d01",
@@ -128,19 +42,14 @@
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/n/n2ced199ed715",
           "key": "emb15873b99abd8"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/n44bedb732274",
-          "key": "emb6ab364eee678"
         }
       ]
     },
     {
       "key": "a-average-temperature",
       "noteUrl": "https://note.com/stats47/n/n97ddfadff36a",
-      "storedCards": 10,
-      "renderedCards": 10,
+      "storedCards": 9,
+      "renderedCards": 9,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -162,8 +71,8 @@
     {
       "key": "a-avg-propensity-to-consume-worker-households",
       "noteUrl": "https://note.com/stats47/n/n76446d252957",
-      "storedCards": 10,
-      "renderedCards": 10,
+      "storedCards": 9,
+      "renderedCards": 9,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -185,8 +94,8 @@
     {
       "key": "a-consumption-expenditure-multi-person-households-per-month",
       "noteUrl": "https://note.com/stats47/n/n89f8035eb53d",
-      "storedCards": 11,
-      "renderedCards": 11,
+      "storedCards": 10,
+      "renderedCards": 10,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -208,8 +117,8 @@
     {
       "key": "a-current-liabilities-balance-multi-person-households-per-household",
       "noteUrl": "https://note.com/stats47/n/nbdbde1672cc0",
-      "storedCards": 10,
-      "renderedCards": 10,
+      "storedCards": 9,
+      "renderedCards": 9,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -231,8 +140,8 @@
     {
       "key": "a-day-time-population",
       "noteUrl": "https://note.com/stats47/n/n7a494830e01d",
-      "storedCards": 13,
-      "renderedCards": 13,
+      "storedCards": 10,
+      "renderedCards": 10,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -248,16 +157,6 @@
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/n/ne47eb45f8a15",
           "key": "emb750ce4af706e"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/n137cfc540d23",
-          "key": "emb5a0c7e72e75d"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/nd2fd5adb4bed",
-          "key": "embc5a4743b4172"
         }
       ]
     },
@@ -287,8 +186,8 @@
     {
       "key": "a-general-households",
       "noteUrl": "https://note.com/stats47/n/nd93084c0cb0c",
-      "storedCards": 19,
-      "renderedCards": 19,
+      "storedCards": 10,
+      "renderedCards": 10,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -304,35 +203,15 @@
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/n/ne47eb45f8a15",
           "key": "embf3fad96d65bc"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/n137cfc540d23",
-          "key": "emb501487de45a1"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/nafcc04dcd988",
-          "key": "embe5dc4b698f8d"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/nef7e875ba364",
-          "key": "emb03fd17229df2"
         }
       ]
     },
     {
       "key": "a-late-elderly-medical-expense-per-insured",
       "noteUrl": "https://note.com/stats47/n/ncd0aea7cd435",
-      "storedCards": 11,
-      "renderedCards": 11,
+      "storedCards": 8,
+      "renderedCards": 8,
       "issues": [
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/n48a11cea7b31",
-          "key": "embdedd634dd5d1"
-        },
         {
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/m/m83c357247e0c?s47_ogp=fb8cc66d86e0",
@@ -342,25 +221,15 @@
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/n/nbdad7c99d4b5",
           "key": "emb3af5777329b4"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/n066d8687ef00",
-          "key": "emb2d13af3ad815"
         }
       ]
     },
     {
       "key": "a-minimum-wage-by-region",
       "noteUrl": "https://note.com/stats47/n/n2a465fecbdec",
-      "storedCards": 10,
-      "renderedCards": 10,
+      "storedCards": 8,
+      "renderedCards": 8,
       "issues": [
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/neecba2a1752d",
-          "key": "embe9a36c1d094c"
-        },
         {
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/m/m4709a61adf77?s47_ogp=ed54a2a84ae1",
@@ -422,8 +291,8 @@
     {
       "key": "a-total-fertility-rate",
       "noteUrl": "https://note.com/stats47/n/nf4b16d26f6e8",
-      "storedCards": 12,
-      "renderedCards": 12,
+      "storedCards": 10,
+      "renderedCards": 10,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -442,11 +311,6 @@
         },
         {
           "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/n137cfc540d23",
-          "key": "embd90b9a6d71ac"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/n/nba8bf272cc2b",
           "key": "emb8e04974946fd"
         }
@@ -455,8 +319,8 @@
     {
       "key": "a-maximum-temperature",
       "noteUrl": "https://note.com/stats47/n/n91e96edf3950",
-      "storedCards": 11,
-      "renderedCards": 11,
+      "storedCards": 10,
+      "renderedCards": 10,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -472,11 +336,6 @@
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/n/n323af74c09cc",
           "key": "emb48cdf77388dd"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/nd54b2958dc0e",
-          "key": "emb8e2fb440ab48"
         }
       ]
     },
@@ -567,8 +426,8 @@
     {
       "key": "d-education-income-gap",
       "noteUrl": "https://note.com/stats47/n/n7c8391d4c639",
-      "storedCards": 11,
-      "renderedCards": 11,
+      "storedCards": 10,
+      "renderedCards": 10,
       "issues": []
     },
     {
@@ -593,101 +452,10 @@
       "issues": []
     },
     {
-      "key": "paid-n0135c75ca76c",
-      "noteUrl": "https://note.com/stats47/n/n0135c75ca76c",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-n02da130aae01",
-      "noteUrl": "https://note.com/stats47/n/n02da130aae01",
-      "storedCards": 1,
-      "renderedCards": 1,
-      "issues": []
-    },
-    {
-      "key": "paid-n0642ad7f7fdd",
-      "noteUrl": "https://note.com/stats47/n/n0642ad7f7fdd",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-n066d8687ef00",
-      "noteUrl": "https://note.com/stats47/n/n066d8687ef00",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-n2207f3039fd3",
-      "noteUrl": "https://note.com/stats47/n/n2207f3039fd3",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-n2406ded99484",
-      "noteUrl": "https://note.com/stats47/n/n2406ded99484",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-n2c2df066e865",
-      "noteUrl": "https://note.com/stats47/n/n2c2df066e865",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-n2d43e8cd6054",
-      "noteUrl": "https://note.com/stats47/n/n2d43e8cd6054",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
       "key": "paid-n2ed31d721531",
       "noteUrl": "https://note.com/stats47/n/n2ed31d721531",
       "storedCards": 9,
       "renderedCards": 9,
-      "issues": []
-    },
-    {
-      "key": "paid-n317c673b1e81",
-      "noteUrl": "https://note.com/stats47/n/n317c673b1e81",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-n44bedb732274",
-      "noteUrl": "https://note.com/stats47/n/n44bedb732274",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-n48a11cea7b31",
-      "noteUrl": "https://note.com/stats47/n/n48a11cea7b31",
-      "storedCards": 4,
-      "renderedCards": 4,
-      "issues": []
-    },
-    {
-      "key": "paid-n4b8346d9c17b",
-      "noteUrl": "https://note.com/stats47/n/n4b8346d9c17b",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-n66ffb10aa41b",
-      "noteUrl": "https://note.com/stats47/n/n66ffb10aa41b",
-      "storedCards": 0,
-      "renderedCards": 0,
       "issues": []
     },
     {
@@ -698,227 +466,10 @@
       "issues": []
     },
     {
-      "key": "paid-n68eafab07946",
-      "noteUrl": "https://note.com/stats47/n/n68eafab07946",
-      "storedCards": 1,
-      "renderedCards": 1,
-      "issues": []
-    },
-    {
-      "key": "paid-n7290144784d4",
-      "noteUrl": "https://note.com/stats47/n/n7290144784d4",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-n772ff041af18",
-      "noteUrl": "https://note.com/stats47/n/n772ff041af18",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-n79fefdbd4d4c",
-      "noteUrl": "https://note.com/stats47/n/n79fefdbd4d4c",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-n823d76c5cbac",
-      "noteUrl": "https://note.com/stats47/n/n823d76c5cbac",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
-      "key": "paid-n82a4168eaa19",
-      "noteUrl": "https://note.com/stats47/n/n82a4168eaa19",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-n8558c1a6503a",
-      "noteUrl": "https://note.com/stats47/n/n8558c1a6503a",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-n925aa92c4ee4",
-      "noteUrl": "https://note.com/stats47/n/n925aa92c4ee4",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-n92b846280d1a",
-      "noteUrl": "https://note.com/stats47/n/n92b846280d1a",
-      "storedCards": 4,
-      "renderedCards": 4,
-      "issues": []
-    },
-    {
-      "key": "paid-na16afa534c77",
-      "noteUrl": "https://note.com/stats47/n/na16afa534c77",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-na76caacd17c3",
-      "noteUrl": "https://note.com/stats47/n/na76caacd17c3",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-naa6eba6efec2",
-      "noteUrl": "https://note.com/stats47/n/naa6eba6efec2",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-naf942acdbe59",
-      "noteUrl": "https://note.com/stats47/n/naf942acdbe59",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-nafcc04dcd988",
-      "noteUrl": "https://note.com/stats47/n/nafcc04dcd988",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-nb17d039bc1aa",
-      "noteUrl": "https://note.com/stats47/n/nb17d039bc1aa",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-nb216c5776aab",
-      "noteUrl": "https://note.com/stats47/n/nb216c5776aab",
-      "storedCards": 3,
-      "renderedCards": 3,
-      "issues": []
-    },
-    {
-      "key": "paid-nb3c79a94e53a",
-      "noteUrl": "https://note.com/stats47/n/nb3c79a94e53a",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-nb8f3e05d244b",
-      "noteUrl": "https://note.com/stats47/n/nb8f3e05d244b",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
       "key": "paid-nba8bf272cc2b",
       "noteUrl": "https://note.com/stats47/n/nba8bf272cc2b",
       "storedCards": 4,
       "renderedCards": 4,
-      "issues": []
-    },
-    {
-      "key": "paid-nbead1fe772c7",
-      "noteUrl": "https://note.com/stats47/n/nbead1fe772c7",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-ncab0d7b04228",
-      "noteUrl": "https://note.com/stats47/n/ncab0d7b04228",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-ncf695ba6eb35",
-      "noteUrl": "https://note.com/stats47/n/ncf695ba6eb35",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-nd2fd5adb4bed",
-      "noteUrl": "https://note.com/stats47/n/nd2fd5adb4bed",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-nd54b2958dc0e",
-      "noteUrl": "https://note.com/stats47/n/nd54b2958dc0e",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-nd5edff320928",
-      "noteUrl": "https://note.com/stats47/n/nd5edff320928",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-nead1c21768b5",
-      "noteUrl": "https://note.com/stats47/n/nead1c21768b5",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-neecba2a1752d",
-      "noteUrl": "https://note.com/stats47/n/neecba2a1752d",
-      "storedCards": 3,
-      "renderedCards": 3,
-      "issues": []
-    },
-    {
-      "key": "paid-nef7e875ba364",
-      "noteUrl": "https://note.com/stats47/n/nef7e875ba364",
-      "storedCards": 3,
-      "renderedCards": 3,
-      "issues": []
-    },
-    {
-      "key": "paid-nefecfbe76bd2",
-      "noteUrl": "https://note.com/stats47/n/nefecfbe76bd2",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-nf0c82ce9cee0",
-      "noteUrl": "https://note.com/stats47/n/nf0c82ce9cee0",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-nfd3ab8213e1f",
-      "noteUrl": "https://note.com/stats47/n/nfd3ab8213e1f",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-nfe2c65e669a8",
-      "noteUrl": "https://note.com/stats47/n/nfe2c65e669a8",
-      "storedCards": 1,
-      "renderedCards": 1,
       "issues": []
     },
     {
@@ -937,8 +488,8 @@
     {
       "key": "recovered-n023501038bd5",
       "noteUrl": "https://note.com/stats47/n/n023501038bd5",
-      "storedCards": 13,
-      "renderedCards": 13,
+      "storedCards": 12,
+      "renderedCards": 12,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -949,11 +500,6 @@
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/n/n323af74c09cc",
           "key": "emb04c6d2cc482c"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/nd54b2958dc0e",
-          "key": "embc272b08b7b58"
         }
       ]
     },
@@ -983,8 +529,8 @@
     {
       "key": "recovered-n03844512d58a",
       "noteUrl": "https://note.com/stats47/n/n03844512d58a",
-      "storedCards": 15,
-      "renderedCards": 15,
+      "storedCards": 13,
+      "renderedCards": 13,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -1013,8 +559,8 @@
     {
       "key": "recovered-n04c2737daf2c",
       "noteUrl": "https://note.com/stats47/n/n04c2737daf2c",
-      "storedCards": 11,
-      "renderedCards": 11,
+      "storedCards": 10,
+      "renderedCards": 10,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -1036,8 +582,8 @@
     {
       "key": "recovered-n04d95ae14bc1",
       "noteUrl": "https://note.com/stats47/n/n04d95ae14bc1",
-      "storedCards": 10,
-      "renderedCards": 10,
+      "storedCards": 7,
+      "renderedCards": 7,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -1053,16 +599,6 @@
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/n/n5da8a99b3506",
           "key": "emb1e829c36c3b2"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/n2406ded99484",
-          "key": "embace2d6b90977"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/nefecfbe76bd2",
-          "key": "emb48ed1d0f73e4"
         }
       ]
     },
@@ -1092,8 +628,8 @@
     {
       "key": "recovered-n08eb33492a93",
       "noteUrl": "https://note.com/stats47/n/n08eb33492a93",
-      "storedCards": 11,
-      "renderedCards": 11,
+      "storedCards": 10,
+      "renderedCards": 10,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -1133,14 +669,9 @@
     {
       "key": "recovered-n0e8fd0068d4e",
       "noteUrl": "https://note.com/stats47/n/n0e8fd0068d4e",
-      "storedCards": 7,
-      "renderedCards": 7,
+      "storedCards": 4,
+      "renderedCards": 4,
       "issues": [
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/n48a11cea7b31",
-          "key": "emb04fa0a3d8eb8"
-        },
         {
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/m/m83c357247e0c?s47_ogp=fb8cc66d86e0",
@@ -1155,26 +686,21 @@
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/n/nbdad7c99d4b5",
           "key": "embfa42689e3ab9"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/naa6eba6efec2",
-          "key": "emb3be9a88d659a"
         }
       ]
     },
     {
       "key": "recovered-n144d350fc14e",
       "noteUrl": "https://note.com/stats47/n/n144d350fc14e",
-      "storedCards": 19,
-      "renderedCards": 19,
+      "storedCards": 15,
+      "renderedCards": 15,
       "issues": []
     },
     {
       "key": "recovered-n14f716fcd76d",
       "noteUrl": "https://note.com/stats47/n/n14f716fcd76d",
-      "storedCards": 11,
-      "renderedCards": 11,
+      "storedCards": 10,
+      "renderedCards": 10,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -1196,14 +722,9 @@
     {
       "key": "recovered-n15ee88b5169d",
       "noteUrl": "https://note.com/stats47/n/n15ee88b5169d",
-      "storedCards": 7,
-      "renderedCards": 7,
+      "storedCards": 4,
+      "renderedCards": 4,
       "issues": [
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/n48a11cea7b31",
-          "key": "emb35c13b35f29d"
-        },
         {
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/m/m83c357247e0c?s47_ogp=fb8cc66d86e0",
@@ -1218,11 +739,6 @@
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/n/nbdad7c99d4b5",
           "key": "embd9b71f24832e"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/na76caacd17c3",
-          "key": "emb155032afccee"
         }
       ]
     },
@@ -1252,8 +768,8 @@
     {
       "key": "recovered-n16950238dfd8",
       "noteUrl": "https://note.com/stats47/n/n16950238dfd8",
-      "storedCards": 10,
-      "renderedCards": 10,
+      "storedCards": 8,
+      "renderedCards": 8,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -1269,30 +785,15 @@
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/n/n5da8a99b3506",
           "key": "embaa689ff4ed4c"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/n2406ded99484",
-          "key": "emb55023475fc03"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/nefecfbe76bd2",
-          "key": "emb7d9f61a4ee9d"
         }
       ]
     },
     {
       "key": "recovered-n1b943c7d414d",
       "noteUrl": "https://note.com/stats47/n/n1b943c7d414d",
-      "storedCards": 12,
-      "renderedCards": 12,
+      "storedCards": 9,
+      "renderedCards": 9,
       "issues": [
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/n48a11cea7b31",
-          "key": "embe658d296a312"
-        },
         {
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/m/m83c357247e0c?s47_ogp=fb8cc66d86e0",
@@ -1302,30 +803,15 @@
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/n/nbdad7c99d4b5",
           "key": "emb35518875ce4a"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/naa6eba6efec2",
-          "key": "emb788fe4c6f111"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/na76caacd17c3",
-          "key": "embb634e4cf4843"
         }
       ]
     },
     {
       "key": "recovered-n1e63abcfba72",
       "noteUrl": "https://note.com/stats47/n/n1e63abcfba72",
-      "storedCards": 5,
-      "renderedCards": 5,
+      "storedCards": 4,
+      "renderedCards": 4,
       "issues": [
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/nead1c21768b5",
-          "key": "emb53cc5b357155"
-        },
         {
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/m/mef7c42c1c86c?s47_ogp=dbf37ba2d5c2",
@@ -1341,15 +827,15 @@
     {
       "key": "recovered-n218588ef2f67",
       "noteUrl": "https://note.com/stats47/n/n218588ef2f67",
-      "storedCards": 7,
-      "renderedCards": 7,
+      "storedCards": 5,
+      "renderedCards": 5,
       "issues": []
     },
     {
       "key": "recovered-n21cb13582fe6",
       "noteUrl": "https://note.com/stats47/n/n21cb13582fe6",
-      "storedCards": 12,
-      "renderedCards": 12,
+      "storedCards": 9,
+      "renderedCards": 9,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -1365,35 +851,15 @@
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/n/n2ced199ed715",
           "key": "emb9a57dfc6106f"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/n772ff041af18",
-          "key": "emb3b45ca064b5f"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/n44bedb732274",
-          "key": "emb2eacd7144e85"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/n0642ad7f7fdd",
-          "key": "emb08816131094e"
         }
       ]
     },
     {
       "key": "recovered-n24b5000d587f",
       "noteUrl": "https://note.com/stats47/n/n24b5000d587f",
-      "storedCards": 6,
-      "renderedCards": 6,
+      "storedCards": 5,
+      "renderedCards": 5,
       "issues": [
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/nead1c21768b5",
-          "key": "emb1ab3a52d47a5"
-        },
         {
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/m/mef7c42c1c86c?s47_ogp=dbf37ba2d5c2",
@@ -1414,8 +880,8 @@
     {
       "key": "recovered-n250b7aab145f",
       "noteUrl": "https://note.com/stats47/n/n250b7aab145f",
-      "storedCards": 11,
-      "renderedCards": 11,
+      "storedCards": 10,
+      "renderedCards": 10,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -1524,14 +990,9 @@
     {
       "key": "recovered-n2b4298e9ac07",
       "noteUrl": "https://note.com/stats47/n/n2b4298e9ac07",
-      "storedCards": 5,
-      "renderedCards": 5,
+      "storedCards": 4,
+      "renderedCards": 4,
       "issues": [
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/nead1c21768b5",
-          "key": "emb626f492d741d"
-        },
         {
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/m/mef7c42c1c86c?s47_ogp=dbf37ba2d5c2",
@@ -1582,22 +1043,22 @@
     {
       "key": "recovered-n3908e5981967",
       "noteUrl": "https://note.com/stats47/n/n3908e5981967",
-      "storedCards": 27,
-      "renderedCards": 27,
+      "storedCards": 26,
+      "renderedCards": 26,
       "issues": []
     },
     {
       "key": "recovered-n391d3ef70d29",
       "noteUrl": "https://note.com/stats47/n/n391d3ef70d29",
-      "storedCards": 6,
-      "renderedCards": 6,
+      "storedCards": 4,
+      "renderedCards": 4,
       "issues": []
     },
     {
       "key": "recovered-n3a4efa70c02a",
       "noteUrl": "https://note.com/stats47/n/n3a4efa70c02a",
-      "storedCards": 13,
-      "renderedCards": 13,
+      "storedCards": 11,
+      "renderedCards": 11,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -1608,16 +1069,6 @@
           "code": "card_extra_blank_paragraph",
           "url": "https://note.com/stats47/n/ne47eb45f8a15",
           "key": "emb260ec575aa8f"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/n137cfc540d23",
-          "key": "emb4976a5a5d48e"
-        },
-        {
-          "code": "card_extra_blank_paragraph",
-          "url": "https://note.com/stats47/n/nef7e875ba364",
-          "key": "embe899c47a461d"
         },
         {
           "code": "card_extra_blank_paragraph",
@@ -1657,8 +1108,8 @@
     {
       "key": "recovered-n46a8eb03072b",
       "noteUrl": "https://note.com/stats47/n/n46a8eb03072b",
-      "storedCards": 11,
-      "renderedCards": 11,
+      "storedCards": 8,
+      "renderedCards": 8,
       "issues": []
     },
     {
@@ -1678,8 +1129,8 @@
     {
       "key": "recovered-n4dae901ea3e8",
       "noteUrl": "https://note.com/stats47/n/n4dae901ea3e8",
-      "storedCards": 6,
-      "renderedCards": 6,
+      "storedCards": 5,
+      "renderedCards": 5,
       "issues": []
     },
     {
@@ -1692,8 +1143,8 @@
     {
       "key": "recovered-n5158c5766a07",
       "noteUrl": "https://note.com/stats47/n/n5158c5766a07",
-      "storedCards": 8,
-      "renderedCards": 8,
+      "storedCards": 4,
+      "renderedCards": 4,
       "issues": []
     },
     {
@@ -1720,8 +1171,8 @@
     {
       "key": "recovered-n567416b632f6",
       "noteUrl": "https://note.com/stats47/n/n567416b632f6",
-      "storedCards": 10,
-      "renderedCards": 10,
+      "storedCards": 8,
+      "renderedCards": 8,
       "issues": []
     },
     {
@@ -1734,8 +1185,8 @@
     {
       "key": "recovered-n581a1409b2c9",
       "noteUrl": "https://note.com/stats47/n/n581a1409b2c9",
-      "storedCards": 13,
-      "renderedCards": 13,
+      "storedCards": 9,
+      "renderedCards": 9,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -1807,8 +1258,8 @@
     {
       "key": "recovered-n5f183fcf5b97",
       "noteUrl": "https://note.com/stats47/n/n5f183fcf5b97",
-      "storedCards": 10,
-      "renderedCards": 10,
+      "storedCards": 8,
+      "renderedCards": 8,
       "issues": []
     },
     {
@@ -1828,15 +1279,15 @@
     {
       "key": "recovered-n68f5e09c8d62",
       "noteUrl": "https://note.com/stats47/n/n68f5e09c8d62",
-      "storedCards": 11,
-      "renderedCards": 11,
+      "storedCards": 10,
+      "renderedCards": 10,
       "issues": []
     },
     {
       "key": "recovered-n6f8a367906d1",
       "noteUrl": "https://note.com/stats47/n/n6f8a367906d1",
-      "storedCards": 11,
-      "renderedCards": 11,
+      "storedCards": 10,
+      "renderedCards": 10,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -1901,22 +1352,22 @@
     {
       "key": "recovered-n80e58a01f660",
       "noteUrl": "https://note.com/stats47/n/n80e58a01f660",
-      "storedCards": 5,
-      "renderedCards": 5,
+      "storedCards": 4,
+      "renderedCards": 4,
       "issues": []
     },
     {
       "key": "recovered-n827191af8c1c",
       "noteUrl": "https://note.com/stats47/n/n827191af8c1c",
-      "storedCards": 10,
-      "renderedCards": 10,
+      "storedCards": 9,
+      "renderedCards": 9,
       "issues": []
     },
     {
       "key": "recovered-n863f429319ca",
       "noteUrl": "https://note.com/stats47/n/n863f429319ca",
-      "storedCards": 10,
-      "renderedCards": 10,
+      "storedCards": 9,
+      "renderedCards": 9,
       "issues": []
     },
     {
@@ -1943,8 +1394,8 @@
     {
       "key": "recovered-n93a6656b2096",
       "noteUrl": "https://note.com/stats47/n/n93a6656b2096",
-      "storedCards": 13,
-      "renderedCards": 13,
+      "storedCards": 10,
+      "renderedCards": 10,
       "issues": []
     },
     {
@@ -1964,15 +1415,15 @@
     {
       "key": "recovered-n99561600d4fe",
       "noteUrl": "https://note.com/stats47/n/n99561600d4fe",
-      "storedCards": 5,
-      "renderedCards": 5,
+      "storedCards": 4,
+      "renderedCards": 4,
       "issues": []
     },
     {
       "key": "recovered-n99f53e7a1f33",
       "noteUrl": "https://note.com/stats47/n/n99f53e7a1f33",
-      "storedCards": 7,
-      "renderedCards": 7,
+      "storedCards": 4,
+      "renderedCards": 4,
       "issues": []
     },
     {
@@ -2107,8 +1558,8 @@
     {
       "key": "recovered-ncbed56eb7c3d",
       "noteUrl": "https://note.com/stats47/n/ncbed56eb7c3d",
-      "storedCards": 11,
-      "renderedCards": 11,
+      "storedCards": 8,
+      "renderedCards": 8,
       "issues": []
     },
     {
@@ -2121,8 +1572,8 @@
     {
       "key": "recovered-nd5f8b5072cdb",
       "noteUrl": "https://note.com/stats47/n/nd5f8b5072cdb",
-      "storedCards": 12,
-      "renderedCards": 12,
+      "storedCards": 10,
+      "renderedCards": 10,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -2161,8 +1612,8 @@
     {
       "key": "recovered-ndc600ddb7c44",
       "noteUrl": "https://note.com/stats47/n/ndc600ddb7c44",
-      "storedCards": 6,
-      "renderedCards": 6,
+      "storedCards": 5,
+      "renderedCards": 5,
       "issues": []
     },
     {
@@ -2175,8 +1626,8 @@
     {
       "key": "recovered-nded2d34fc978",
       "noteUrl": "https://note.com/stats47/n/nded2d34fc978",
-      "storedCards": 13,
-      "renderedCards": 13,
+      "storedCards": 10,
+      "renderedCards": 10,
       "issues": []
     },
     {
@@ -2189,8 +1640,8 @@
     {
       "key": "recovered-ne31a2574e231",
       "noteUrl": "https://note.com/stats47/n/ne31a2574e231",
-      "storedCards": 11,
-      "renderedCards": 11,
+      "storedCards": 8,
+      "renderedCards": 8,
       "issues": []
     },
     {
@@ -2224,8 +1675,8 @@
     {
       "key": "recovered-ne82a6c83ed45",
       "noteUrl": "https://note.com/stats47/n/ne82a6c83ed45",
-      "storedCards": 13,
-      "renderedCards": 13,
+      "storedCards": 10,
+      "renderedCards": 10,
       "issues": []
     },
     {
@@ -2245,8 +1696,8 @@
     {
       "key": "recovered-ned30a382334d",
       "noteUrl": "https://note.com/stats47/n/ned30a382334d",
-      "storedCards": 13,
-      "renderedCards": 13,
+      "storedCards": 9,
+      "renderedCards": 9,
       "issues": [
         {
           "code": "card_extra_blank_paragraph",
@@ -2311,8 +1762,8 @@
     {
       "key": "recovered-nf5b4ced7a736",
       "noteUrl": "https://note.com/stats47/n/nf5b4ced7a736",
-      "storedCards": 8,
-      "renderedCards": 8,
+      "storedCards": 7,
+      "renderedCards": 7,
       "issues": []
     },
     {
@@ -2339,8 +1790,8 @@
     {
       "key": "recovered-nfe69996fb5c9",
       "noteUrl": "https://note.com/stats47/n/nfe69996fb5c9",
-      "storedCards": 6,
-      "renderedCards": 6,
+      "storedCards": 5,
+      "renderedCards": 5,
       "issues": []
     },
     {
@@ -2381,15 +1832,15 @@
     {
       "key": "a-railway-station-count",
       "noteUrl": "https://note.com/stats47/n/nadfe03f70c45",
-      "storedCards": 11,
-      "renderedCards": 11,
+      "storedCards": 10,
+      "renderedCards": 10,
       "issues": []
     },
     {
       "key": "a-road-total-length",
       "noteUrl": "https://note.com/stats47/n/n2e5601e5d4e2",
-      "storedCards": 10,
-      "renderedCards": 10,
+      "storedCards": 9,
+      "renderedCards": 9,
       "issues": []
     },
     {
@@ -2416,393 +1867,386 @@
     {
       "key": "a-kakei-aichi",
       "noteUrl": "https://note.com/stats47/n/nda72a0bed2c4",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-aomori",
       "noteUrl": "https://note.com/stats47/n/n85831c0c47aa",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-hokkaido",
       "noteUrl": "https://note.com/stats47/n/n39016e5f0002",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-hiroshima",
       "noteUrl": "https://note.com/stats47/n/n0be24c40b88d",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-akita",
       "noteUrl": "https://note.com/stats47/n/n5e9502c6507c",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-chiba",
       "noteUrl": "https://note.com/stats47/n/n1d5481680c03",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-ehime",
       "noteUrl": "https://note.com/stats47/n/nb627534c8b66",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-fukui",
       "noteUrl": "https://note.com/stats47/n/n18bb5a58060c",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-fukuoka",
       "noteUrl": "https://note.com/stats47/n/nb7cfd81af156",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-fukushima",
       "noteUrl": "https://note.com/stats47/n/n4c363c356b63",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-gifu",
       "noteUrl": "https://note.com/stats47/n/n6136c0f13156",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-gunma",
       "noteUrl": "https://note.com/stats47/n/n1b9bf465327d",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-hyogo",
       "noteUrl": "https://note.com/stats47/n/n6f5ab18ba6ff",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-ibaraki",
       "noteUrl": "https://note.com/stats47/n/n65d95575f7a5",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-ishikawa",
       "noteUrl": "https://note.com/stats47/n/ndf2afaef16c0",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-iwate",
       "noteUrl": "https://note.com/stats47/n/na3020a08cef7",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-kagawa",
       "noteUrl": "https://note.com/stats47/n/ne69b740f702e",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-kagoshima",
       "noteUrl": "https://note.com/stats47/n/n555435ada7ed",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-kanagawa",
       "noteUrl": "https://note.com/stats47/n/nd0326279977a",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-kochi",
       "noteUrl": "https://note.com/stats47/n/n29417de32c83",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-kumamoto",
       "noteUrl": "https://note.com/stats47/n/n7e98a46bf791",
-      "storedCards": 5,
-      "renderedCards": 5,
+      "storedCards": 4,
+      "renderedCards": 4,
       "issues": []
     },
     {
       "key": "a-kakei-kyoto",
       "noteUrl": "https://note.com/stats47/n/n2a18f8e7098c",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-mie",
       "noteUrl": "https://note.com/stats47/n/n8113876eaeab",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-miyagi",
       "noteUrl": "https://note.com/stats47/n/nb479aff3cf05",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-miyazaki",
       "noteUrl": "https://note.com/stats47/n/n7f0be4fef37c",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-nagano",
       "noteUrl": "https://note.com/stats47/n/nb6061a164201",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-nagasaki",
       "noteUrl": "https://note.com/stats47/n/nd547ff50cbe6",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-nara",
       "noteUrl": "https://note.com/stats47/n/n366d898d8107",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-niigata",
       "noteUrl": "https://note.com/stats47/n/ndd0bb1c14aa4",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-oita",
       "noteUrl": "https://note.com/stats47/n/n37ab621d01ad",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-okayama",
       "noteUrl": "https://note.com/stats47/n/ne788feae75bf",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-okinawa",
       "noteUrl": "https://note.com/stats47/n/n757284230786",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-osaka",
       "noteUrl": "https://note.com/stats47/n/n7ac1079b6f20",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-saga",
       "noteUrl": "https://note.com/stats47/n/n1972caf5203d",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-saitama",
       "noteUrl": "https://note.com/stats47/n/ne760e2866251",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-shiga",
       "noteUrl": "https://note.com/stats47/n/ne5569b417135",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-shimane",
       "noteUrl": "https://note.com/stats47/n/n75d68c2bb7e9",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-shizuoka",
       "noteUrl": "https://note.com/stats47/n/n35ce2a1b9248",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-tochigi",
       "noteUrl": "https://note.com/stats47/n/n0fd0305a6b8c",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-tokushima",
       "noteUrl": "https://note.com/stats47/n/ne2abc0fc7530",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-tokyo",
       "noteUrl": "https://note.com/stats47/n/n9d384a674462",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-tottori",
       "noteUrl": "https://note.com/stats47/n/n24d6b689079d",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-toyama",
       "noteUrl": "https://note.com/stats47/n/n13bca568c98a",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-wakayama",
       "noteUrl": "https://note.com/stats47/n/ncc56ff8990d0",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-yamagata",
       "noteUrl": "https://note.com/stats47/n/na3d645a7d50c",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-yamaguchi",
       "noteUrl": "https://note.com/stats47/n/n88dde65e0774",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "a-kakei-yamanashi",
       "noteUrl": "https://note.com/stats47/n/n3416a225e0c6",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "b-kakei-academic-food",
       "noteUrl": "https://note.com/stats47/n/n78ffa2c7da3b",
-      "storedCards": 5,
-      "renderedCards": 5,
+      "storedCards": 2,
+      "renderedCards": 2,
       "issues": []
     },
     {
       "key": "b-kakei-advancement-employment",
       "noteUrl": "https://note.com/stats47/n/n2d53f8a5fbb8",
-      "storedCards": 5,
-      "renderedCards": 5,
+      "storedCards": 2,
+      "renderedCards": 2,
       "issues": []
     },
     {
       "key": "b-kakei-beer-peak-month",
       "noteUrl": "https://note.com/stats47/n/n5b11edb996f3",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "b-kakei-bread-giffen",
       "noteUrl": "https://note.com/stats47/n/nc3a7ebf40516",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "b-kakei-gyoza-counting",
       "noteUrl": "https://note.com/stats47/n/n2f50bb479647",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "b-kakei-necktie-decline",
       "noteUrl": "https://note.com/stats47/n/ncbfe818867f4",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "b-kakei-quantity-price",
       "noteUrl": "https://note.com/stats47/n/n7ba6c516c1e9",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
       "key": "b-kakei-winter-bargain",
       "noteUrl": "https://note.com/stats47/n/neb44a932f9f2",
-      "storedCards": 4,
-      "renderedCards": 4,
-      "issues": []
-    },
-    {
-      "key": "d-kakei-category-dataset",
-      "noteUrl": "https://note.com/stats47/n/na416c57e461c",
-      "storedCards": 1,
-      "renderedCards": 1,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {
@@ -2813,13 +2257,6 @@
       "issues": []
     },
     {
-      "key": "01-claude-code-setup-complete",
-      "noteUrl": "https://note.com/stats47/n/nc5126820c00d",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
       "key": "02-internal-network-workarounds",
       "noteUrl": "https://note.com/stats47/n/n974a0b7cde75",
       "storedCards": 2,
@@ -2827,45 +2264,10 @@
       "issues": []
     },
     {
-      "key": "03-it-dept-security-doc",
-      "noteUrl": "https://note.com/stats47/n/nedcf6ded5c36",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
       "key": "04-meeting-minutes-30min-to-5min",
       "noteUrl": "https://note.com/stats47/n/n967644e00ad9",
       "storedCards": 2,
       "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "05-assembly-answer-prompts",
-      "noteUrl": "https://note.com/stats47/n/ne4e746d2b0cf",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
-      "key": "06-ordinance-revision-review",
-      "noteUrl": "https://note.com/stats47/n/ne23e18ce9289",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
-      "key": "07-official-doc-skills",
-      "noteUrl": "https://note.com/stats47/n/n1c78ab40901f",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
-      "key": "08-proposal-doc-checklist-20",
-      "noteUrl": "https://note.com/stats47/n/n59c27bbc973e",
-      "storedCards": 0,
-      "renderedCards": 0,
       "issues": []
     },
     {
@@ -2883,20 +2285,6 @@
       "issues": []
     },
     {
-      "key": "11-hooks-personal-info-masking",
-      "noteUrl": "https://note.com/stats47/n/ne54920337944",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
-      "key": "12-audit-ready-settings",
-      "noteUrl": "https://note.com/stats47/n/nc53fa60114f8",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
       "key": "13-ollama-offline-local-llm",
       "noteUrl": "https://note.com/stats47/n/n1e72ba0b4a43",
       "storedCards": 0,
@@ -2911,52 +2299,10 @@
       "issues": []
     },
     {
-      "key": "15-data-preprocessing-intro",
-      "noteUrl": "https://note.com/stats47/n/naf04e81afb7b",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
-      "key": "16-subsidy-doc-consistency",
-      "noteUrl": "https://note.com/stats47/n/nb62db0d2826f",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
-      "key": "17-year-on-year-analysis",
-      "noteUrl": "https://note.com/stats47/n/n5afa58e8e1e4",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
-      "key": "18-pr-magazine-rewrite",
-      "noteUrl": "https://note.com/stats47/n/nef4df902db37",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
       "key": "19-faq-auto-generation",
       "noteUrl": "https://note.com/stats47/n/nb149e4940b5f",
       "storedCards": 2,
       "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "20-complaint-reply-patterns",
-      "noteUrl": "https://note.com/stats47/n/n311eeeba660b",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
-      "key": "21-disaster-sns-multilang",
-      "noteUrl": "https://note.com/stats47/n/nf01a62d2dc16",
-      "storedCards": 0,
-      "renderedCards": 0,
       "issues": []
     },
     {
@@ -2969,13 +2315,6 @@
     {
       "key": "32-claude-skills-getting-started",
       "noteUrl": "https://note.com/stats47/n/nac5e44284865",
-      "storedCards": 2,
-      "renderedCards": 2,
-      "issues": []
-    },
-    {
-      "key": "paid-n9f666946d105",
-      "noteUrl": "https://note.com/stats47/n/n9f666946d105",
       "storedCards": 2,
       "renderedCards": 2,
       "issues": []
@@ -3002,13 +2341,6 @@
       "issues": []
     },
     {
-      "key": "02-search-estat-statsdataid",
-      "noteUrl": "https://note.com/stats47/n/n7e4572d23a1b",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
       "key": "03-fetch-prefecture-ranking",
       "noteUrl": "https://note.com/stats47/n/n914ee28ff773",
       "storedCards": 1,
@@ -3016,52 +2348,10 @@
       "issues": []
     },
     {
-      "key": "04-excel-download-and-parse",
-      "noteUrl": "https://note.com/stats47/n/n23262330a5e5",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
-      "key": "05-pandas-duckdb-derived-metrics",
-      "noteUrl": "https://note.com/stats47/n/n0477d544669b",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
-      "key": "06-prefecture-code-and-merge",
-      "noteUrl": "https://note.com/stats47/n/n7ba7ee560bbb",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
-      "key": "07-year-on-year-diff",
-      "noteUrl": "https://note.com/stats47/n/n0bd95dda8588",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
       "key": "08-benchmark-table-5min",
       "noteUrl": "https://note.com/stats47/n/nd4afc48385a3",
       "storedCards": 3,
       "renderedCards": 3,
-      "issues": []
-    },
-    {
-      "key": "09-assembly-chart-generation",
-      "noteUrl": "https://note.com/stats47/n/nce1681932f40",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
-      "key": "10-claude-skills-routinize",
-      "noteUrl": "https://note.com/stats47/n/n53c16adaf2c7",
-      "storedCards": 0,
-      "renderedCards": 0,
       "issues": []
     },
     {
@@ -3086,13 +2376,6 @@
       "issues": []
     },
     {
-      "key": "paid-n143a9f6a0050",
-      "noteUrl": "https://note.com/stats47/n/n143a9f6a0050",
-      "storedCards": 0,
-      "renderedCards": 0,
-      "issues": []
-    },
-    {
       "key": "recovered-n73a4d300e045",
       "noteUrl": "https://note.com/stats47/n/n73a4d300e045",
       "storedCards": 1,
@@ -3102,15 +2385,8 @@
     {
       "key": "koumuin-gis-01-depopulation-medical",
       "noteUrl": "https://note.com/stats47/n/n686dcc017bbe",
-      "storedCards": 6,
-      "renderedCards": 6,
-      "issues": []
-    },
-    {
-      "key": "paid-nf80da34b28c3",
-      "noteUrl": "https://note.com/stats47/n/nf80da34b28c3",
-      "storedCards": 4,
-      "renderedCards": 4,
+      "storedCards": 3,
+      "renderedCards": 3,
       "issues": []
     },
     {

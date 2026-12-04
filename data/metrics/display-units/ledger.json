@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T08:49:07.285Z",
+  "generatedAt": "2026-12-04T23:02:54.284Z",
   "source": {
     "values": "R2 app/ranking/<key>/values.json (最新年・40 県以上)",
     "rule": "packages/data-configs/src/unit/chart-display-scale.ts"
@@ -745,7 +745,7 @@
     {"key":"food-manufacturing-shipment-amount","title":"食料品製造業の製造品出荷額等","unit":"百万円","year":"2023","count":47,"max":2455157,"min":64896,"minNonZeroAbs":64896,"chartUnit":"億円","factor":0.01,"decimals":0,"reason":"rescaled"},
     {"key":"food-retail-store-count-per-1000","title":"飲食料品小売店数","unit":"店","year":"2006","count":47,"max":5.28,"min":2.42,"minNonZeroAbs":2.42,"chartUnit":"店","factor":1,"decimals":null,"reason":"small"},
     {"key":"food-sanitation-inspection","title":"食品収去試験数（都道府県別）","unit":"点","year":"2020","count":47,"max":12425,"min":298,"minNonZeroAbs":298,"chartUnit":"点","factor":1,"decimals":null,"reason":"unparsed"},
-    {"key":"food-self-sufficiency-rate-calorie","title":"食料自給率（カロリーベース）","unit":"％","year":"2021","count":47,"max":223,"min":0,"minNonZeroAbs":1,"chartUnit":"%","factor":1,"decimals":null,"reason":"not-quantity"},
+    {"key":"food-self-sufficiency-rate-calorie","title":"食料自給率（カロリーベース）","unit":"％","year":"2024","count":47,"max":227,"min":0,"minNonZeroAbs":1,"chartUnit":"%","factor":1,"decimals":null,"reason":"not-quantity"},
     {"key":"footwear-group-consumption-expenditure","title":"履物類消費支出額","unit":"円","year":"2025","count":47,"max":23406,"min":11324,"minNonZeroAbs":11324,"chartUnit":"円","factor":1,"decimals":null,"reason":"small"},
     {"key":"foreign-employing-establishment-count","title":"外国人雇用事業所数","unit":"所","year":"2025","count":47,"max":87512,"min":795,"minNonZeroAbs":795,"chartUnit":"所","factor":1,"decimals":null,"reason":"small"},
     {"key":"foreign-resident-count","title":"外国人人口","unit":"人","year":"2020","count":47,"max":483372,"min":3651,"minNonZeroAbs":3651,"chartUnit":"万人","factor":0.0001,"decimals":1,"reason":"rescaled"},
@@ -1841,7 +1841,7 @@
     {"key":"public-assistance-medical-beneficiaries-per-1000","title":"生活保護医療扶助人員","unit":"人","year":"2023","count":47,"max":25.97,"min":3.36,"minNonZeroAbs":3.36,"chartUnit":"人","factor":1,"decimals":null,"reason":"small"},
     {"key":"public-assistance-nursing-beneficiaries-per-1000","title":"生活保護介護扶助人員","unit":"人","year":"2023","count":47,"max":7.6,"min":0.95,"minNonZeroAbs":0.95,"chartUnit":"人","factor":1,"decimals":null,"reason":"small"},
     {"key":"public-bath-consumption-expenditure","title":"温泉・銭湯入浴料消費支出額","unit":"円","year":"2025","count":47,"max":3542,"min":382,"minNonZeroAbs":382,"chartUnit":"円","factor":1,"decimals":null,"reason":"small"},
-    {"key":"public-bath-count","title":"公衆浴場数","unit":"所","year":"2023","count":47,"max":443,"min":0,"minNonZeroAbs":1,"chartUnit":"所","factor":1,"decimals":null,"reason":"small"},
+    {"key":"public-bath-count","title":"一般公衆浴場数","unit":"所","year":"2023","count":47,"max":443,"min":0,"minNonZeroAbs":1,"chartUnit":"所","factor":1,"decimals":null,"reason":"small"},
     {"key":"public-bond-expenses-nature-prefecture","title":"公債費","unit":"千円","year":"2022","count":47,"max":399371320,"min":50160830,"minNonZeroAbs":50160830,"chartUnit":"億円","factor":0.00001,"decimals":0,"reason":"rescaled"},
     {"key":"public-bond-expenses-purpose-prefecture","title":"公債費","unit":"千円","year":"2022","count":47,"max":400607932,"min":50212379,"minNonZeroAbs":50212379,"chartUnit":"億円","factor":0.00001,"decimals":0,"reason":"rescaled"},
     {"key":"public-construction-contract-amount","title":"公共工事の請負契約額","unit":"百万円","year":"2024","count":47,"max":1949932,"min":116147,"minNonZeroAbs":116147,"chartUnit":"億円","factor":0.01,"decimals":0,"reason":"rescaled"},
