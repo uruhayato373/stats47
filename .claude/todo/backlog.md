@@ -406,6 +406,7 @@ updated: 2026-11-01
 - **停止条件・禁止**: 「採択される」「通る」と書かない。欄にそのまま貼れる文例・埋めるだけのひな形を載せない。制度の回・締切は要領の版と確認日つきで書く (持続化 一般型 第 20 回は 2026-12-15 締切)。note への公開・価格の変更はオーナーの承認と人手のログインを経てから。
 - **完了条件**: 4 週の実売 (0 件なら 0 件と、考えられる理由) が台帳にあり、続ける・直す・やめるをオーナーが決めた。
 - **2026-11-30 オーナー判断 (判断表)**: 進める。理由: 判定の数値が決まっている・公開は別承認
+- **2026-12-04 前提の変更**: ノウハウ商品はキット 1 本が本体になり、この記事は使い道別の単品の 1 つになった。使い道別の単品はキットの判定 (`EXP-015`) が出るまで作らないので、着手はその後 (`KNOWHOW-PRODUCT-PILOT-01` の 2026-12-04 の決定、事業戦略 §4.4)。判定の数値はこのカードと展開仕様 §8 が正本で、事業戦略には写していない。
 
 ### [KNOWHOW-FREE-COURSE-ENTRY-01] 無料の入口記事「統計局の講座で Excel でやった集計を、Claude Code で 5 分にする」を出し、有料記事へ流れる数を 4 週測る
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-11-11] [領域:商品]
@@ -2457,6 +2458,7 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **判断 (効果が大きい順)**: ① 事業戦略 (761 行) を方針だけに絞り、商品ごとの価格・判定の数値・期日は台帳 (`product-strategy.json`・`experiments.json`) を正本にして参照だけにする ② `annual.md` を `backlog.md` に統合し、待ちのタグと期日で絞り込む (2026-11-14 の決定と検査 DG090・DG091 の変更が要る。annual の 80 枚のうち期日超過が約 40 枚) ③ 親子のカードをまとめる (GSC 11 枚・AdSense 5 枚・CI 6 枚・ノウハウ商品の入口 4 枚) ④ 今月・今週の計画から KPI の値と施策の行の写しをやめる (計画を作る skill の書式の変更) ⑤ rules の統合 2 組 (`admin-ui.md` → `ui-components.md`、`browser-use-cleanup.md` → `local-environment.md`) と `docs/INDEX.md` 62〜139 行の規則の写しの削除 ⑥ agent 60 体のうち effort を書いていない 54 体に、canary で比べたうえで effort を書く (`note-critic` の opus → sonnet の提案は canary 未実施)。
 - **実物を確かめて見送ったもの (判断が要る)**: (a) アフィリエイトの agent 3 体 (`asp-scout`・`affiliate-operator`・`a8-csv-auditor`) と skill 6 本の退役。`affiliate-ads-standards.md` に「部品と台帳は戦略を練り直すときのために残している」とあり、`scout-asp` は土曜の定期実行・`package.json`・A8 の取得に、`audit-affiliate-relevance` は PR の検査に配線されているので、消すなら停止ではなく撤退の決定と配線の撤去が要る (b) `docs/10_SNS戦略/04_地方財政テーマSNS展開.md` の削除。`sns/generate-compare` の SKILL がテーマ定義として読んでいる (c) `docs/30_note記事企画/backlog/` の整理。コンテンツ backlog の置き場として CLAUDE.md と `weekly-plan` が指しており、`H-howto-maps-data.md` は進行中のカードが使う。D 系 16 本の「有料化候補」の一文だけ直した (d) `sns-content-standards.md`・`ogp-image-standards.md`・`recorded-measurement-first.md` に残る YouTube・TikTok・Kindle の表紙・A8・KDP の記述の削除 (土曜の取得がまだ読んでいるかを先に確かめる)。
 - **見つけた不具合 (小さいもの)**: 広告の停止後も `affiliate-dashboard-refresh.yml`・`publish-affiliate-ads.yml`・`scripts/scheduled/scout-asp-weekly.sh` が残っている (動いているかは未確認) / `docs/INDEX.md` 53〜60・117 行が `00_プロジェクト管理` を 4 ファイルと書いている (実物は 2) / `improvements.md` 11 行の詳細ログの置き場が旧パス / `data/note/paid-landing/` に無料化した 3 本の spec が残る / カテゴリのタグが語彙外・無しのカードが約 13 枚 / キット (e-Stat × Claude Code) を扱う rule・agent・skill が無い。
+- **① の経過 (2026-12-04)**: 商品の細目は外した (オーナー指示「事業戦略を絞る」)。§3・§4.4・§4.6 から価格・判定の数値・期日を消し、§4.4 の表を「商品群・方針・正本の台帳」の形にした。以後、商品の決定は台帳と表の 1 行で済む。行数は 764 → 761 でほぼ変わらない (戦略の大半は方針と、方針に近い規則だった)。行数を大きく減らすには、置き場を変える判断が要る次の塊を移す: §4.1 の手置きの広告の規則と自動広告の設定 (約 30 行。CLAUDE.md が事業戦略を「広告配置の SSOT」と定めている) / §4.2 の再開するときの選び方と守ること (約 27 行。停止中。`affiliate-ads-standards.md` が同じ方針を要約している) / §2.5〜2.7 のペルソナと競合の表 (約 75 行。CLAUDE.md が「ペルソナ §2」を SSOT と定め、競合の表のうち公的・書籍・法人の行は `competitor-scan.csv` に無い) / §6 のメディアの競合の表と広告収益の換算 (約 50 行)。
 - **完了条件**: ①〜⑥ と (a)〜(d) のそれぞれに、やる・やらないの決定が記録され、やるものは実行して `npm run docs:check`・`npm run check-datasets`・`node .claude/scripts/lib/check-agent-skill-consistency.cjs` が error 0。
 - **禁止**: 事業戦略の方針の段落を承認なしに変えない。配線の残るスクリプト・skill を、参照を確かめずに消さない。
 
