@@ -124,20 +124,6 @@ updated: 2026-11-25
 - **停止条件**: Workers の CPU が閾値を超える場合 (KML 生成は未計測。`CF-CPU-SURGE-01` と照合) は地図形式を外す。
 - **完了条件**: 本番で 3 つの導線が表示・動作し、4 週の計測の開始日が improvements に記録された。
 
-### [AFF-A8-EXPANSION-2026-10] A8 の個人向け高 EPC 案件を提携し、対象ランキングに限って配信する (2026-10-19 オーナー指示)
-タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-10-19] [領域:広告] [待ち:時期] [期日:2026-11-28]
-
-- **経緯**: オーナー指示「提携できるものは提携して、サイトに展開」。A8 の 572 件を既存の台帳と突き合わせて整理し (法人向け・美容医療・融資・投資勧誘・婚活・占い・探偵・FX と doboku-note との共用案件は除外)、2026-10-19 に 21 件を申請 (申請サイト = 統計で見る都道府県、即時承認 0 件。案件 ID は `data/affiliate/a8-catalog.json`。一覧はこのカードの旧版 `git log -p -- .claude/todo/backlog.md`)。提携済みの 13 件は登録して R2 へ公開し、本番で対象ページだけに出ることを確かめた (`5410e2285`・`e3b8d12fe`、run 39218494350・39220151882)。BBIQ (九州のみ) と創建リフォーム (13 都府県のみ) は地域で絞る手段が無いので見送った。
-- **次**: 週次の `check-approval` で申請 21 件の承認を拾い、承認されたものから同じ手順 (案件プロファイル: decision レーン・F3/F4・allowedPageTypes=ranking、広告: `targetRankingKeys` を実在 key 2〜8 件に限定 → develop へ push → `publish-affiliate-ads.yml` → 本番で対象ページだけに出ることを確認) で登録する。掲載 URL の事前提出などを求める案件は、三井住友カードと同じく先に提出する。広告は「ページの意図軸 = 広告の軸」かつ対象ランキングのときだけ出るので、軸の合う対象が 0 件にならないよう確かめる。
-- **停止条件**: `targetRankingKeys` なしで decision レーンの案件を登録しない。広告主が求める事前手続きを済ませずに配信しない。
-- **完了条件**: 承認済みの対象案件が本番の対象ページに出て、ほかのページに出ない。効果の観測は improvements の別 ID (`[kpi: affiliate-yield]`) へ引き渡す。
-- **統合 (2026-10-26 オーナー判断): `AFF-SMBC-NL-01`** 三井住友カード（NL）を A8 で提携し、家計・所得のランキングに限って配信する
-  - **本文の欠け (2026-11-13 確認)**: この統合のコミットで、元カード 8 行のうち 5 行 (字下げした続きの行と番号付きの手順) が落ちた。着手の前に `git show 47aa651d1^:.claude/todo/backlog.md` で `[AFF-SMBC-NL-01]` の全文を読み、今の実装と突き合わせて残りを決める。
-  - **次 (実行順)**: ① (済) ② `check-approval` で承認を確かめる ③ `harvest --id` で広告コードを取り、案件プロファイル (台帳 `affiliate.offer-profiles`、lane=decision・F4・allowedPageTypes=ranking) と広告 (台帳 `affiliate.ads`、`targetRankingKeys` を提出したページだけに限定) を登録 ④ develop へ push して `publish-affiliate-ads.yml` で R2 へ公開し、本番の対象ページだけにバナーが出て、ほかのページに出ないことを確かめる。
-  - **停止条件**: 提出していないページに出る設定 (`targetRankingKeys` なし) で登録しない。承認前にバナーを置かない。
-  - **完了条件**: 提出したページの本番 HTML に広告が出て、それ以外のページに出ない。効果の観測は improvements の別 ID (`[kpi: affiliate-yield]`) へ引き渡す。
-- **再確認日 (2026-11-14 設定)**: 期日は契機を確かめる日である (申請済みの案件に A8 側の承認が出たかを見る)。まだなら期日を延ばす。
-
 ### [CI-SPEED-STATIC-GATES-HEAVY-STEPS-01] Static Gates の重い step (Commit-back Contract 115 秒 / SEO Meta Factual 46 秒) を軽くするか scheduled へ寄せる
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:node .claude/scripts/lib/check-runtime-budget.cjs] [起票:2026-09-18] [期日:2026-11-30] [領域:管理] [待ち:観測]
 
@@ -246,16 +232,6 @@ updated: 2026-11-25
 - **追補 (2026-11-21・週次レビュー W46)**: backlog は 377 枚で目安 200 枚を超え、W45・W47 は削減を定常に置いて進まなかった。W48 の Must 1 (377 枚から 20 枚以上減らす) の主 ID をこのカードにした。手順: 期日超過のカード (`npm run backlog:waits -- due --week <週>`) を今週やる・期日を引き直す・消すのどれかに決め、完了カードは `record-backlog-outcome.mjs` で記録してから消す。完了の目安: `npm run backlog:waits -- flow` の総枚数 ≤ 200。
 - **判定 (2026-11-24)**: 完了条件は未達。Must の達成率は W40〜W47 が 2/2・1/2・1/2・3/3・— (W44 は記録なし)・2/3・2/3・3/3 で、「4 週連続で 2/3 以上」は W44 の欠けで数えられない (W45〜W47 の 3 週は満たす)。`[target:]` の無い施策は 5 件 (DG080)。W48 の期日超過 22 枚は処置を記録した (消す 4・今週やる 2・期日の引き直し 16)。総枚数は 357。次は W48 の Must の達成で 4 週連続を確かめ、`[target:]` なしを improvement-triage で減らす。
 - **期日の引き直し (2026-11-24)**: W48 の Must 1 の主 ID。W48 末に Must の達成率と [target:] なしの件数を読み直す
-
-### [AFF-GA4-WEEKLY-GATE-01] 週次のアフィリエイト計測 (affiliate-ga4-weekly) が計測ゲートで 6 回続けて落ち、アフィリエイトの観測が 11-14 で止まっている
-タグ: [収益化] [種類:不具合] [実行:対話] [検証:test ! -e .github/workflows/affiliate-ga4-weekly.yml] [起票:2026-11-21] [領域:広告] [待ち:観測] [期日:2026-11-29]
-
-- **観測 (2026-11-21・週次レビュー W46)**: `affiliate-ga4-weekly.yml` は 6 回連続失敗・最終成功から 25 日 (`.local/weekly-audits/2026-11-21/ci-health.log`)。 (参照: run 43973234812・#1207)
-- **次**: ① 在庫 snapshot (Refresh Affiliate Inventory & Compliance) が 10 日を超えて古い理由を run 履歴で確かめる ② A8 の照合不足と当月の成果欠落が、土曜の認証付き計測 (a8 は 2026-11-20 に pass) の記録と workflow の読む場所の食い違いかを確かめる。
-- **完了条件 (2026-12-03 に変更)**: workflow を削除済みで、#1207 が閉じている (#1207 は GitHub 側の操作なのでオーナーが閉じる)。
-- **禁止**: ゲートの閾値を緩めて通さない (`.claude/config/` の基準はオーナー判断)。
-- **進捗 (2026-11-24・1cd4e2279)**: 原因は週次の A8 取得が site-summary だけを取っていたこと (11 月は案件別の行が 0 件で、ゲートが shortfall と month-missing で止まった)。取得を program-detail と合わせて 2 本にした。残りだった run の成否の確認は不要になった。
-- **解決 (2026-12-03・オーナー決定)**: アフィリエイト広告が 2026-11-12 から全ページで止まっていて、準備ゲートが `pilotReadiness=blocked (baselineClicks-invalid)` で毎週失敗するのは設計どおりなので、`affiliate-ga4-weekly.yml` を削除した (関連の取得・履歴追記・pilot の状態を作る部品、R2 鮮度の監視、週次監査の portfolio 検査も外した)。過去の記録 (`data/affiliate/*`・改善ログ) は残す。この時点の最後の確定7日は 2026-11-28。
 
 ### [PAGE-UI-REVIEW-COVERAGE-01] ページ UI の週次確認で読むべき画面の 9 割が読まれず、新しい指摘の行き先が無い
 タグ: [UI・UX] [種類:不具合] [実行:対話] [起票:2026-11-08] [領域:サイト] [待ち:観測] [期日:2026-11-29]
@@ -379,7 +355,7 @@ updated: 2026-11-25
 
 ### [KINDLE-DATA-SOURCE-01] Kindle の章の出典をブログ本文の手書き節から切り離し、据え置き 61 本の本文も移行する
 タグ: [収益化] [種類:改善] [実行:対話] [検証:npx tsx packages/ranking/src/scripts/audit-survey-taxonomy.ts --offline --check] [起票:2026-09-25] [領域:チャネル] [期日:2026-12-05] [待ち:観測]
-- **2026-12-03 オーナー決定で前提が消えた**: KDP を外した (新しい本・改訂・表紙の作り直しに投資しない。既刊は出品したまま置く。事業戦略 §3・§4.4)。次の週次レビューで class `stale` として閉じる。
+- **2026-12-04 前提の変更**: Kindle の書籍を生成できるかの確認は進めない (KDP を外した)。残すのは、週次監査の実測で `survey-taxonomy-ratchet.json` の `maxLegacyDataSourceSectionArticles` を下げる作業だけ。
 
 - **済み (2026-11-14・3c808f65a)**: Kindle の 46 章の旧「データ出典」節を、台帳 `products.kindle-editorial-corrections` の `sourceSections` に逐語で写しました。
 - **残り (判断)**: 次の 9 記事は R2 の本文が書き直されたため、移行とは関係なく校訂が当たりません: black-tea-income-gap、crab-expenditure-ranking、earthquake-insurance-prefecture-gap、mackerel-expenditure-ranking、miso-consumption-quantity-prefecture-gap、movie-theater-expenditure-ranking、personal-computer-expenditure-ranking、sugar-consumption-prefecture-gap、university-advancement-capacity。この 9 本には旧節が無く、一括移行の対象にもなりません。選択肢は (a) 9 本を別カードで新しい本文に合わせて校閲し直し、一括移行は先に進める、(b) 9 本が直るまで一括移行を止める、の 2 つです。推奨は (a) です。移行しても 9 本の生成は良くも悪くもならず、移行する 46 本の章の本文は変わらないことを確かめてあるためです。
@@ -425,6 +401,7 @@ updated: 2026-11-25
 
 ### [MONETIZE-BROAD-ROLLOUT-01] 収益の打ち手 12 本を先に広く並走させ、4 週の配置別 CTR・成約・ad-yield で絞る (2026-10-19 オーナー指示「まず広く展開してから絞る」)
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-10-19] [領域:広告] [期日:2026-12-31] [待ち:時期]
+- **2026-12-04 前提の変更**: アフィリエイトの打ち手 (B1〜B5・C3) は停止中で対象外。AdSense の打ち手だけを判定する。
 
 - **方針 (10-19 オーナー指示)**: 母数の無い打ち手を先に落とさず、12 本を「案件 × 位置 × 4 週」の表で並走させ、絞る規則を先に決める。本番反映 (B1・B5・C1・C2) は 1 回のデプロイにまとめる。
 - **保留 (10-19 オーナー判断)**: アフィリエイトの追加 (B1〜B5・C3) は PV が伸びるまで保留する。申請済みの A8 21 件と三井住友カード NL は承認待ち。先に `PV-100K-LEVERS-01` #1 (`SEO-CTR-CANDIDATES-01`) を進め、再開は 11 月の `/monthly-plan` で W41 比の 28 日 PV を見て決める。
@@ -458,17 +435,6 @@ updated: 2026-11-25
 - **反映日 (2026-11-24・`gh run list --workflow deploy-workers.yml --branch main` とデプロイの SHA の `apps/web/src/lib/google-adsense/constants.ts`)**: ユニットの定義は 11-11 08:49Z のデプロイまで約 10 で変わらず、11-12 12:54Z (`e3ac001a7`・定義 28)、11-12 22:37Z (`78400b8ad`・37)、11-13 03:48Z の手動起動 (run 43361405284・`bd6f1bb35` #1257・49) の 3 回で増えた。`ADSENSE-PLACEMENT-01` のベースライン窓 (W42〜W45 = 10-11〜11-07) の後なので窓とは矛盾しない。W46 (11-09〜15) は週の途中で配置が変わった週なので、配置の後の比較は W47 (11-16〜) から始める。
 - **移した残り (2026-11-24・旧 ADSENSE-FIXED-UNITS-01)**: ページ末の 2 枠 (RANKING_PAGE_FOOTER・CONTENT_FOOTER) は 2026-11-03 の `50258e1d4` で専用ユニットに替えた。固定サイズの変更 (`e7eefcafa`・11-01 本番) が W42〜W45 の途中に入ったので、stats47-hub-rail・themes-content とページ末の枠は W43 以前と比べない。
 - **2026-11-30 オーナー判断 (判断表)**: 2 週実績の後。理由: 新ユニットは実績なし
-
-### [AFFILIATE-MEASUREMENT-GATE-A8-01] アフィリエイト計測ゲートが A8 の当月成果の欠けと突合不足で止まっている (#1207)
-タグ: [アフィリエイト] [種類:不具合] [実行:sweep] [検証:node .claude/scripts/management/check-alert-triage.mjs] [起票:2026-11-28] [領域:広告] [期日:2026-12-06] [待ち:観測]
-
-- **2026-11-30 の棚卸しで annual へ移した**: a8-results.json に 2026-11 の 84 行があり、a8-report-log の hasShortfall は false (11-30 の棚卸し)。
-- **2026-12-03 (オーナー決定)**: このゲートを動かしていた `affiliate-ga4-weekly.yml` を削除した。run の成否で #1207 を閉じる条件は無くなったので、#1207 はオーナーが閉じる。a8-results.json などの git への書き戻しも止まる (Mac の週次取得は暗号化保管庫に置くだけ)
-
-- **事象**: 自動アラート #1207 (2026-11-01 起票、11-24 更新) の measurement gate が failure。outcome・portfolio・pilot の全段が `a8-cross-check-shortfall` と `a8-results-month-missing` で blocked。2026-11-28 時点の `data/affiliate/a8-results.json` の月は 2026-08・09・10 だけで、2026-11 の行が無い (updatedAt 2026-11-20T22:35Z)。
-- **判定箇所**: `packages/ops/src/ads/lib/a8-report-period-core.mjs` の 148 行 (`reportLog.crossCheck.hasShortfall`) と 154 行 (当月の結果が無い)。
-- **次**: ① `data/affiliate/a8-report-log.json` の `crossCheck` を読み、不足が収集の取りこぼしか、月替わり直後で当月の行がまだ無いだけかを切り分ける ② 当月の行が無いのが仕様 (成果 0 の月は行を作らない等) なら、ゲートが「当月 0 件」と「当月未取得」を区別するよう直す ③ 取りこぼしなら `a8-report-collector` の収集範囲を直す。
-- **完了条件**: 次の affiliate measurement の run で measurement gate が success になるか、blocked の理由が実測で説明できる別の理由に変わり、#1207 が閉じる。
 
 ### [NOTEBOOKLM-SEO-LANE-01] NotebookLM の SEO 文案レーンを初回運用し、Claude レーンと効果を比べる
 タグ: [SEO] [種類:改善] [実行:対話] [検証:node --test packages/ops/src/search-growth/__tests__/notebooklm-seo.test.mjs] [起票:2026-11-29] [領域:サイト] [期日:2026-12-05] [待ち:時期]
@@ -671,6 +637,7 @@ updated: 2026-11-25
 
 ### [RANKING-MAKING-OF-LINK-01] 閲覧の多い雑学ランキングに「このランキングの作り方」の 1 行を置き、ノウハウ記事への導線を測る
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-10-07] [領域:商品] [期日:2026-12-13] [待ち:観測]
+- **2026-12-04 前提の変更**: 案内先は有料のノウハウ記事ではなく e-Stat × Claude Code キットにする (キットの公開後)。
 
 - **経緯**: `KNOWHOW-PRODUCT-PILOT-01` の「雑学の読者から拾う導線」案 (a)。「年収1000万円」のような事実でない収益の主張の代わりに、作り方への興味という事実に基づく入口を試す。
 - **済み (2026-10-19・未デプロイ)**: ①② を実装した。GSC 2026-W41 の 28 日クリック上位の食の雑学 5 件 (納豆支出・米数量・カップ麺支出・アイスクリーム支出・緑茶数量) の出典の欄の下に `/blog/cc-estat-01-setup` への 1 行を置いた (`RankingMakingOfLink.tsx`、対象は `RANKING_MAKING_OF_KEYS`)。クリックは共通の監視が `nav_surface=ranking_making_of` で数える。
@@ -949,35 +916,11 @@ updated: 2026-11-25
 
 ## 2027-01
 
-### [NOTE-PAID-MANUSCRIPT-SYNC-01] API パッチで変えた有料記事 6 本の private R2 原稿を live 本文に追従させる
-タグ: [エージェント・SSOT] [種類:改善] [実行:sweep] [起票:2026-09-20] [領域:チャネル] [待ち:時期] [期日:2027-01-31]
-
-- **owner**: note-manager
-- **背景**: 2026-09-20 に `patch-note-paid-landing.mjs` で d-kakei / d-geo 4 本 / 財政 ¥200 の無料部分を live で直接更新した。
-  変更内容は `data/note/paid-landing/<key>.json` (git) にあるが、private R2 (`stats47-private/note/…/draft.md`) の原稿は改稿前のまま。
-- **trigger**: 有料記事の原稿を private R2 から復元して再公開する作業が発生したとき、または paid-landing spec を持つ記事が 10 本を超えたとき。
-- **次**: `npm run note:article -- checkout <key>` で原稿を取り出し、spec 適用後の無料部分を draft.md に反映して `save` する
-  (所有者 API の全文から作る `--from-live` が要るなら note-article.mjs に足す)。d-kakei は 2026-10-13 に台帳と private R2 へ入った。
-- **完了条件**: spec を持つ全記事について private R2 の原稿 SHA が live 本文から再現できる。
-- **再確認日 (2026-11-14 設定)**: 期日は契機を確かめる日である (原稿の復元・再公開が発生したか、spec 付き記事が 10 本を超えたかを見る)。まだなら期日を延ばす。
-
 ### [STP-AI-WATCH-01] AI Overviews による雑学系流入の侵食を四半期で定点観測する
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-10-05] [領域:サイト] [待ち:時期] [期日:2027-01-05]
 
 - 2026-10 月次計画で improvements から降格。再開条件: 2026-10 の四半期観測枠。手順: S1 代表クエリを GSC finalized 期間で固定 → 重複しない期間の clicks/impressions/CTR/position を比較 → AI Overviews 表示有無が取れなければ「S1 CTR 低下の観測」に限定 → 対照群と比較し持続的低下のみ次候補を最大 3 件 (`[kpi: search-clicks]`)。
 - 効果判定エンジン対象外 (S1 代表クエリ群と S2・S3 対照群の query 集合比較)。
-
-### [ISSUE-PAYING-NEED-01] イシュー: 雑学の読者で広告を伸ばすのか、統計を仕事に使う人から売上を得るのか
-タグ: [収益化] [種類:意思決定] [実行:対話] [起票:2026-11-05] [領域:商品] [期日:2027-01-02] [待ち:時期]
-
-- **問い**: stats47 が解く問題は、好奇心ではなく、むしろ仕事の問題なのか。統計を仕事に使う人は、お金を払うほど困っているのか。
-- **仮説**: 今解いているのは「地元や話題の数字が気になる」という好奇心。仕事で払う人はまだ確かめられていない。
-- **実測 (2026-11-05 観測)**: 検索 14,733 クリック/28日、食べ物の消費量が約 31%。
-- **位置づけ**: どの顧客を選ぶかの上位の問い。2026-11-14 にオーナーが、聞き取りで先に確かめる進め方 (行政資料の pilot。聞き取り 0/3 件で停止していた) をやめ、商品を出して実売で確かめると決めた (事業戦略 §4.4)。
-- **問いの台帳との配線**: `data/content/issues.json` の `revenue` が `実務`・`データ` の問いを、聞き取りで「仕事で使うか」を尋ねる材料にする。
-- **次**: 仕事の読者に向けた商品 (データパック・市区町村データ・ノウハウ) と KDP の実売の判定 (`MUNI-DATA-PRODUCT-PILOT-01`・`KNOWHOW-PRODUCT-PILOT-01`・`KDP-EXPANSION-01`) を待ち、どちらの読者で売上が立つかを月次計画で決める。
-- **別の仕事の読者の候補 (2026-11-11)**: 補助金・創業計画を書く事業者とその支援者。根拠と試す順番は `SUBSIDY-EVIDENCE-STRATEGY-01`。
-- **完了条件**: 上の判定の実売から、どちらの読者へ進むかをオーナーが決めて `02_事業戦略.md` へ反映している。
 
 ## 2027-03
 

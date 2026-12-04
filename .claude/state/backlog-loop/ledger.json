@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T03:07:35.266Z",
+  "updatedAt": "2026-12-04T10:44:54.191Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -15163,8 +15163,8 @@
       "completedAt": null
     },
     "AFFILIATE-MEASUREMENT-GATE-A8-01": {
-      "class": "inbox-triage",
-      "status": "completed",
+      "class": "stale",
+      "status": "open",
       "sourceFile": null,
       "title": null,
       "attempts": [
@@ -15185,15 +15185,52 @@
           "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
           "failReason": null,
           "followUps": []
+        },
+        {
+          "at": "2026-12-04T10:44:31.564Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "test ! -e .github/workflows/affiliate-ga4-weekly.yml"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-12-03 workflow deleted; gate source gone, annual card removed",
+          "failReason": null,
+          "followUps": []
+        },
+        {
+          "at": "2026-12-04T10:44:54.166Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "deferred",
+          "turns": null,
+          "costUsd": null,
+          "gate": null,
+          "evidence": "annual.md is outside allowed paths; row restored, caller deletes",
+          "failReason": null,
+          "followUps": []
         }
       ],
       "quarantine": {
-        "failCount": 0,
+        "failCount": 1,
         "lastReason": null,
-        "since": null
+        "since": "2026-12-04T10:44:54.166Z"
       },
-      "reclassifiedFrom": [],
-      "completedAt": "2026-11-30T02:22:57.266Z"
+      "reclassifiedFrom": [
+        {
+          "from": "inbox-triage",
+          "to": "stale",
+          "at": "2026-12-04T10:44:31.564Z"
+        }
+      ],
+      "completedAt": "2026-12-04T10:44:31.564Z"
     },
     "NOTEBOOKLM-SEO-LANE-01": {
       "class": "inbox-triage",
@@ -17492,6 +17529,53 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-12-03T03:07:35.266Z"
+    },
+    "NOTE-PAID-MANUSCRIPT-SYNC-01": {
+      "class": "stale",
+      "status": "open",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-04T10:44:31.586Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "test ! -e data/note/paid-landing/d-kakei-category-dataset.json",
+              "test ! -e data/note/paid-landing/d-geo-flood-population-mesh.json"
+            ],
+            "pass": true
+          },
+          "evidence": "6 paid articles deleted 2026-12-04; paid-landing specs removed (69f2f2670)",
+          "failReason": null,
+          "followUps": []
+        },
+        {
+          "at": "2026-12-04T10:44:54.191Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "deferred",
+          "turns": null,
+          "costUsd": null,
+          "gate": null,
+          "evidence": "annual.md is outside allowed paths; row restored, caller deletes",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 1,
+        "lastReason": null,
+        "since": "2026-12-04T10:44:54.191Z"
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-04T10:44:31.586Z"
     }
   }
 }
