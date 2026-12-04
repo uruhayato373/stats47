@@ -103,7 +103,7 @@ const output = {
       (sum, item) => sum + item.themeKeys.length,
       0
     ),
-    paidProducts: items.length,
+    paidProducts: items.filter((item) => item.paid !== null).length,
   },
   items,
 };

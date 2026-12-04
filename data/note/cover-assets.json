@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "account": "stats47",
-  "updatedAt": "2026-12-04T04:32:48.820Z",
+  "updatedAt": "2026-12-04T04:56:39.087Z",
   "articles": [
     {
       "articleKey": "00-claude-code-intro-for-public-servants",
@@ -3019,34 +3019,6 @@
       "missingVersions": []
     },
     {
-      "articleKey": "d-geo-data-quality-management",
-      "noteUrl": "https://note.com/stats47/n/n4e5aaa5dc946",
-      "candidateRevisionId": "8b362bb062e2e69e3b245eb675c261b39d7cb219f5d8f2e3131488e4046ad876",
-      "approvedRevisionId": "8b362bb062e2e69e3b245eb675c261b39d7cb219f5d8f2e3131488e4046ad876",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/328121243/rectangle_large_type_2_8a4a434cb9ff1727c54043524015a4b2.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:33.849Z",
-        "revisionId": "8b362bb062e2e69e3b245eb675c261b39d7cb219f5d8f2e3131488e4046ad876"
-      },
-      "missingVersions": []
-    },
-    {
-      "articleKey": "d-geo-flood-population-mesh",
-      "noteUrl": "https://note.com/stats47/n/nfe50fb61efc0",
-      "candidateRevisionId": "f4bf65c297576d9f116ba8b692e712c47e2fae332997e03a93f730cb7d93abd6",
-      "approvedRevisionId": "f4bf65c297576d9f116ba8b692e712c47e2fae332997e03a93f730cb7d93abd6",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/331973194/rectangle_large_type_2_c3a82750f737111ca5d0ab326729cbd0.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:39.461Z",
-        "revisionId": "f4bf65c297576d9f116ba8b692e712c47e2fae332997e03a93f730cb7d93abd6"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
       "articleKey": "d-geo-geopackage-parquet-pmtiles",
       "noteUrl": null,
       "candidateRevisionId": null,
@@ -3055,80 +3027,11 @@
       "missingVersions": []
     },
     {
-      "articleKey": "d-geo-ipss-prefecture-map",
-      "noteUrl": "https://note.com/stats47/n/n137cfc540d23",
-      "candidateRevisionId": "65212bed11bee5f9fb5f1315f2e1a4111c5bfd993ae6e258253e508baffad081",
-      "approvedRevisionId": "65212bed11bee5f9fb5f1315f2e1a4111c5bfd993ae6e258253e508baffad081",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/324640825/rectangle_large_type_2_82a6d9f734d7d8f55357958211d4d1ab.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:39.493Z",
-        "revisionId": "65212bed11bee5f9fb5f1315f2e1a4111c5bfd993ae6e258253e508baffad081"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
-      "articleKey": "d-geo-ksj-qgis-guide",
-      "noteUrl": "https://note.com/stats47/n/n346d566772a1",
-      "candidateRevisionId": "476de4c551aba6727ea0c951876ab96214f034cc183d9f847cc2ea5e869786c6",
-      "approvedRevisionId": "476de4c551aba6727ea0c951876ab96214f034cc183d9f847cc2ea5e869786c6",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/328139833/rectangle_large_type_2_0fd428bd67558da430effb66190a2a1b.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:33.763Z",
-        "revisionId": "476de4c551aba6727ea0c951876ab96214f034cc183d9f847cc2ea5e869786c6"
-      },
-      "missingVersions": []
-    },
-    {
-      "articleKey": "d-geo-land-price-future-population",
-      "noteUrl": "https://note.com/stats47/n/n23a2071a016f",
-      "candidateRevisionId": "c84b1aca81d32e1175e7b8df8629bf25de769066b68096f166930918f9b010c1",
-      "approvedRevisionId": "c84b1aca81d32e1175e7b8df8629bf25de769066b68096f166930918f9b010c1",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/332036265/rectangle_large_type_2_6b8052d62d3a55cd14911d306d13fdab.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:39.451Z",
-        "revisionId": "c84b1aca81d32e1175e7b8df8629bf25de769066b68096f166930918f9b010c1"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
       "articleKey": "d-geo-medical-access-analysis",
       "noteUrl": null,
       "candidateRevisionId": null,
       "approvedRevisionId": null,
       "published": null,
-      "missingVersions": []
-    },
-    {
-      "articleKey": "d-geo-natural-language-region-filter",
-      "noteUrl": "https://note.com/stats47/n/na9ba449d2c8b",
-      "candidateRevisionId": "a2ab6ff5aacfffa56771879dca658632d3b7f91af95159e256f17807b6604e15",
-      "approvedRevisionId": "a2ab6ff5aacfffa56771879dca658632d3b7f91af95159e256f17807b6604e15",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/328126212/rectangle_large_type_2_b9e4c2ba0c9ddb38755267c1e48d4fbd.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:33.811Z",
-        "revisionId": "a2ab6ff5aacfffa56771879dca658632d3b7f91af95159e256f17807b6604e15"
-      },
-      "missingVersions": []
-    },
-    {
-      "articleKey": "d-geo-poi-license-practice",
-      "noteUrl": "https://note.com/stats47/n/n502188b7d2c9",
-      "candidateRevisionId": "a074341db38a2f1e4260e6db229bfd3802e1ce7444c6309d15909f49c38f1c67",
-      "approvedRevisionId": "a074341db38a2f1e4260e6db229bfd3802e1ce7444c6309d15909f49c38f1c67",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/328149822/rectangle_large_type_2_79a6e804e03bbc726a217a2587b910e2.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:33.745Z",
-        "revisionId": "a074341db38a2f1e4260e6db229bfd3802e1ce7444c6309d15909f49c38f1c67"
-      },
       "missingVersions": []
     },
     {
@@ -3140,68 +3043,12 @@
       "missingVersions": []
     },
     {
-      "articleKey": "d-geo-region-code-checklist",
-      "noteUrl": "https://note.com/stats47/n/nfb3e5e44f7ed",
-      "candidateRevisionId": "9231b9a13cc88515af59dc6f29cfa8d6d283690021771fb74926db722c58cad6",
-      "approvedRevisionId": "9231b9a13cc88515af59dc6f29cfa8d6d283690021771fb74926db722c58cad6",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/328114882/rectangle_large_type_2_d2f26ba7eb9167a52532db3824b9e8e1.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:33.870Z",
-        "revisionId": "9231b9a13cc88515af59dc6f29cfa8d6d283690021771fb74926db722c58cad6"
-      },
-      "missingVersions": []
-    },
-    {
-      "articleKey": "d-geo-station-access-analysis",
-      "noteUrl": "https://note.com/stats47/n/n041e38af8fb5",
-      "candidateRevisionId": "3530725648706708a3990326a204bab40f428c438d5be025e3166baacb9117b8",
-      "approvedRevisionId": "3530725648706708a3990326a204bab40f428c438d5be025e3166baacb9117b8",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/324652844/rectangle_large_type_2_e12b6a7b3999396b5d7c538894306a7a.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:39.426Z",
-        "revisionId": "3530725648706708a3990326a204bab40f428c438d5be025e3166baacb9117b8"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
-    },
-    {
       "articleKey": "d-geo-trade-area-analysis",
       "noteUrl": null,
       "candidateRevisionId": null,
       "approvedRevisionId": null,
       "published": null,
       "missingVersions": []
-    },
-    {
-      "articleKey": "d-geo-x-ogp-map-automation",
-      "noteUrl": "https://note.com/stats47/n/n78a43a4c53a4",
-      "candidateRevisionId": "188cc19b4e9b58ce8d9505fa530b813223e5e91a48030baa950650e17af05364",
-      "approvedRevisionId": "188cc19b4e9b58ce8d9505fa530b813223e5e91a48030baa950650e17af05364",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/328129913/rectangle_large_type_2_5d908ee623066f08c2eb3a90bdfc0494.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:33.789Z",
-        "revisionId": "188cc19b4e9b58ce8d9505fa530b813223e5e91a48030baa950650e17af05364"
-      },
-      "missingVersions": []
-    },
-    {
-      "articleKey": "d-kakei-category-dataset",
-      "noteUrl": "https://note.com/stats47/n/na416c57e461c",
-      "candidateRevisionId": "f9cffd1cd48bb05148ab82529ea8cd5098ab51383014fdf5479e23e4aaaaf983",
-      "approvedRevisionId": "f9cffd1cd48bb05148ab82529ea8cd5098ab51383014fdf5479e23e4aaaaf983",
-      "published": {
-        "status": "configured",
-        "url": "https://assets.st-note.com/production/uploads/images/324594429/rectangle_large_type_2_24d6c28d94938ec09ba6b604f244d24c.png?fit=bounds&quality=85&width=1280",
-        "observedAt": "2026-11-28T00:16:37.647Z",
-        "revisionId": "f9cffd1cd48bb05148ab82529ea8cd5098ab51383014fdf5479e23e4aaaaf983"
-      },
-      "missingVersions": [
-        "2026-09-28-v4"
-      ]
     },
     {
       "articleKey": "d-kakei-spending-personality",

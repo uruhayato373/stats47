@@ -157,13 +157,19 @@ export function GeoLifecycle({ data }: { data: GeoCatalogData }) {
                 <code className="mt-1 block font-mono text-xs text-muted-foreground">{content.social.canonicalPolicy}</code>
               </Cell>
               <Cell>
-                <StatusBadge tone={content.paidHasBody ? "good" : lifecycleTone[content.paid.status]}>
-                  {content.paidHasBody ? "本文あり" : content.paid.status}
-                </StatusBadge>
-                <div className="mt-1 text-xs text-muted-foreground">
-                  {content.paid.productId} · {content.paid.priceYen.toLocaleString("ja-JP")}円
-                </div>
-                <div className="mt-1 text-xs text-muted-foreground">{content.paid.readerOutcome}</div>
+                {content.paid ? (
+                  <>
+                    <StatusBadge tone={content.paidHasBody ? "good" : lifecycleTone[content.paid.status]}>
+                      {content.paidHasBody ? "本文あり" : content.paid.status}
+                    </StatusBadge>
+                    <div className="mt-1 text-xs text-muted-foreground">
+                      {content.paid.productId} · {content.paid.priceYen.toLocaleString("ja-JP")}円
+                    </div>
+                    <div className="mt-1 text-xs text-muted-foreground">{content.paid.readerOutcome}</div>
+                  </>
+                ) : (
+                  <span className="text-xs text-muted-foreground">有料記事なし</span>
+                )}
               </Cell>
               <Cell>
                 <StatusBadge tone={content.publicationGates.length >= 5 ? "good" : "warn"}>{content.publicationGates.length}条件</StatusBadge>

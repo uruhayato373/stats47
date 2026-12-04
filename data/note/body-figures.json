@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "summary": {
-    "articles": 371,
-    "figures": 1234,
+    "articles": 360,
+    "figures": 1223,
     "byValueCheck": {
-      "no-data-figure": 143,
+      "no-data-figure": 132,
       "match": 173,
       "year-gone": 1,
       "body-differs": 2,
@@ -5140,141 +5140,6 @@
         }
       ],
       "valueCheck": "body-match"
-    },
-    {
-      "key": "d-geo-data-quality-management",
-      "noteUrl": "https://note.com/stats47/n/n4e5aaa5dc946",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "d-geo-flood-population-mesh",
-      "noteUrl": "https://note.com/stats47/n/nfe50fb61efc0",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "d-geo-ipss-prefecture-map",
-      "noteUrl": "https://note.com/stats47/n/n137cfc540d23",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "d-geo-ksj-qgis-guide",
-      "noteUrl": "https://note.com/stats47/n/n346d566772a1",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [
-        {
-          "file": "images/01-add-vector-layer-menu.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/02-data-source-vector.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/03-boundaries-loaded.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/04-attribute-table.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/05-csv-no-geometry.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/06-add-vector-join.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/07-joined-attribute-table.png",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/08-layout-export-pdf.png",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "d-geo-land-price-future-population",
-      "noteUrl": "https://note.com/stats47/n/n23a2071a016f",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "d-geo-natural-language-region-filter",
-      "noteUrl": "https://note.com/stats47/n/na9ba449d2c8b",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "d-geo-poi-license-practice",
-      "noteUrl": "https://note.com/stats47/n/n502188b7d2c9",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "d-geo-region-code-checklist",
-      "noteUrl": "https://note.com/stats47/n/nfb3e5e44f7ed",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "d-geo-station-access-analysis",
-      "noteUrl": "https://note.com/stats47/n/n041e38af8fb5",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "d-geo-x-ogp-map-automation",
-      "noteUrl": "https://note.com/stats47/n/n78a43a4c53a4",
-      "isPaid": true,
-      "store": "r2-private",
-      "figures": [],
-      "valueCheck": "no-data-figure"
-    },
-    {
-      "key": "d-kakei-category-dataset",
-      "noteUrl": "https://note.com/stats47/n/na416c57e461c",
-      "isPaid": true,
-      "store": "r2-private",
-      "rankingKey": "household-survey-education-expenditure",
-      "figures": [
-        {
-          "file": "images/sample-ratio-table.svg",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/sample-timeseries-table.svg",
-          "kind": "diagram"
-        },
-        {
-          "file": "images/category-spread-range.svg",
-          "kind": "diagram"
-        }
-      ],
-      "valueCheck": "no-data-figure"
     },
     {
       "key": "d-kakei-spending-personality",

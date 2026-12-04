@@ -22,7 +22,7 @@ export const GEO_CONTENT_LIFECYCLE: readonly GeoContentLifecycle[] =
     const paid = GEO_NOTE_PRODUCTS.find((product) =>
       product.sourceContentIds.includes(analysis.contentId)
     );
-    if (!content || !paid) {
+    if (!content) {
       throw new Error(
         `Geoコンテンツライフサイクル定義がありません: ${analysis.contentId}`
       );
@@ -67,15 +67,17 @@ export const GEO_CONTENT_LIFECYCLE: readonly GeoContentLifecycle[] =
             : `${canonicalPath}/{NN}/{stage}`,
         status: hasEvidenceContract ? 'ready' : 'gated',
       },
-      paid: {
-        productId: paid.id,
-        articleKey: paid.articleKey,
-        channel: 'note',
-        priceYen: paid.priceYen,
-        readerOutcome: paid.readerOutcome,
-        deliverables: paid.deliverables,
-        status: paid.status === 'in-progress' ? 'draft' : 'gated',
-      },
+      paid: paid
+        ? {
+            productId: paid.id,
+            articleKey: paid.articleKey,
+            channel: 'note' as const,
+            priceYen: paid.priceYen,
+            readerOutcome: paid.readerOutcome,
+            deliverables: paid.deliverables,
+            status: paid.status === 'in-progress' ? 'draft' : 'gated',
+          }
+        : null,
       publicationGates: [
         ...PUBLICATION_GATES.common,
         ...(analysis.analysisKind === 'spatial-cross'

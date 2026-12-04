@@ -35,8 +35,8 @@ describe("sales readiness does not conflate generation and publication", () => {
   });
   it("keeps the entire authored population when all evidence is missing", () => {
     const c = buildSalesCatalog(fixture(), "2026-09-06");
-    expect(c.offers).toHaveLength(67);
-    expect(new Set(c.offers.map(o => o.id)).size).toBe(67);
+    expect(c.offers).toHaveLength(57);
+    expect(new Set(c.offers.map(o => o.id)).size).toBe(57);
     expect(c.summary.free).toBe(1);
     expect(c.offers.filter(o => o.kind === "book")).toHaveLength(38);
     expect(c.offers.every(o => o.buildStatus === "missing")).toBe(true);
@@ -86,6 +86,6 @@ describe("sales readiness does not conflate generation and publication", () => {
     const c = buildSalesCatalog(fixture(), "today");
     c.offers[0].title = "<img src=x onerror=alert(1)>";
     expect(renderSalesHtml(c)).not.toContain("<img src=x");
-    expect(renderSalesCsv(c).split("\r\n")).toHaveLength(69); // 67 offers × 1 販路 (パックは note・本は Kindle・Geo は note) + header + terminator
+    expect(renderSalesCsv(c).split("\r\n")).toHaveLength(59); // 57 offers × 1 販路 (パックは note・本は Kindle・Geo は note) + header + terminator
   });
 });

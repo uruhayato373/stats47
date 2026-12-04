@@ -2,108 +2,6 @@
   "description": "Geo 分析の再現手順を売る note の有料記事 (ノウハウ商品)。題・価格・読者が得るもの・納品物・状態の正本。Geo のライフサイクルの有料面 (packages/data-configs/src/geo/content-lifecycle.ts) と販売カタログ (packages/product-factory/src/build/sales-catalog.ts) が読む。2026-12-03 に事業計画の台帳 (m1.json の noteProducts と content-opportunities.json の noteProducts) から移した。",
   "products": [
     {
-      "id": "note-product-01",
-      "articleKey": "d-geo-ipss-prefecture-map",
-      "title": "IPSS将来人口を都道府県地図データにする",
-      "priceYen": 1980,
-      "sourceContentIds": [
-        "geo-001"
-      ],
-      "readerOutcome": "IPSSの将来人口を47都道府県コード付きで比較し、地図用データとして再利用できる",
-      "deliverables": [
-        "本文",
-        "再現手順",
-        "検証チェックリスト",
-        "出典・利用条件"
-      ],
-      "status": "in-progress",
-      "readinessGate": "本文・図・一次資料・再現テストが揃い、note公開前レビューを通過する"
-    },
-    {
-      "id": "note-product-02",
-      "articleKey": "d-geo-region-code-checklist",
-      "title": "地域コード結合の完全チェックリスト",
-      "priceYen": 980,
-      "sourceContentIds": [],
-      "readerOutcome": "県・市区町村コードの欠落、桁、境界変更を公開前に検査できる",
-      "deliverables": [
-        "本文",
-        "再現手順",
-        "検証チェックリスト",
-        "出典・利用条件"
-      ],
-      "status": "in-progress",
-      "readinessGate": "本文・図・一次資料・再現テストが揃い、note公開前レビューを通過する"
-    },
-    {
-      "id": "note-product-03",
-      "articleKey": "d-geo-flood-population-mesh",
-      "title": "洪水×人口メッシュ分析",
-      "priceYen": 2980,
-      "sourceContentIds": [
-        "geo-031"
-      ],
-      "readerOutcome": "洪水ポリゴンと人口メッシュの重なりを再現可能な手順で集計できる",
-      "deliverables": [
-        "本文",
-        "再現手順",
-        "検証チェックリスト",
-        "出典・利用条件"
-      ],
-      "status": "gated",
-      "readinessGate": "対応する無料分析の需要とデータ品質を確認してから本文制作を開始する"
-    },
-    {
-      "id": "note-product-04",
-      "articleKey": "d-geo-ksj-qgis-guide",
-      "title": "国土数値情報をQGISで扱う",
-      "priceYen": 1980,
-      "sourceContentIds": [],
-      "readerOutcome": "国土数値情報をQGISで読み込み、CRSと属性を検証できる",
-      "deliverables": [
-        "本文",
-        "再現手順",
-        "検証チェックリスト",
-        "出典・利用条件"
-      ],
-      "status": "gated",
-      "readinessGate": "対応する無料分析の需要とデータ品質を確認してから本文制作を開始する"
-    },
-    {
-      "id": "note-product-05",
-      "articleKey": "d-geo-land-price-future-population",
-      "title": "地価公示×将来人口",
-      "priceYen": 2980,
-      "sourceContentIds": [
-        "geo-016"
-      ],
-      "readerOutcome": "地価地点と将来人口を混同せず都道府県単位で比較できる",
-      "deliverables": [
-        "本文",
-        "再現手順",
-        "検証チェックリスト",
-        "出典・利用条件"
-      ],
-      "status": "gated",
-      "readinessGate": "対応する無料分析の需要とデータ品質を確認してから本文制作を開始する"
-    },
-    {
-      "id": "note-product-06",
-      "articleKey": "d-geo-x-ogp-map-automation",
-      "title": "X/OGP地図カード自動生成",
-      "priceYen": 1980,
-      "sourceContentIds": [],
-      "readerOutcome": "1つの地図からX画像とOGPを規約どおり派生できる",
-      "deliverables": [
-        "本文",
-        "再現手順",
-        "検証チェックリスト",
-        "出典・利用条件"
-      ],
-      "status": "gated",
-      "readinessGate": "対応する無料分析の需要とデータ品質を確認してから本文制作を開始する"
-    },
-    {
       "id": "note-product-07",
       "articleKey": "d-geo-medical-access-analysis",
       "title": "医療アクセス分析",
@@ -136,78 +34,12 @@
       "readinessGate": "対応する無料分析の需要とデータ品質を確認してから本文制作を開始する"
     },
     {
-      "id": "note-product-09",
-      "articleKey": "d-geo-data-quality-management",
-      "title": "stats47型データ品質管理",
-      "priceYen": 2980,
-      "sourceContentIds": [],
-      "readerOutcome": "provenance、単位、分布、coverageの品質ゲートを構築できる",
-      "deliverables": [
-        "本文",
-        "再現手順",
-        "検証チェックリスト",
-        "出典・利用条件"
-      ],
-      "status": "gated",
-      "readinessGate": "対応する無料分析の需要とデータ品質を確認してから本文制作を開始する"
-    },
-    {
-      "id": "note-product-10",
-      "articleKey": "d-geo-station-access-analysis",
-      "title": "駅アクセス分析",
-      "priceYen": 2980,
-      "sourceContentIds": [
-        "geo-062"
-      ],
-      "readerOutcome": "駅代表点と1km人口メッシュ中心の直線800m判定による47都道府県集計を検算・再利用できる",
-      "deliverables": [
-        "本文",
-        "再現手順",
-        "検証チェックリスト",
-        "出典・利用条件"
-      ],
-      "status": "gated",
-      "readinessGate": "対応する無料分析の需要とデータ品質を確認してから本文制作を開始する"
-    },
-    {
       "id": "note-product-11",
       "articleKey": "d-geo-trade-area-analysis",
       "title": "商圏分析の基本",
       "priceYen": 2980,
       "sourceContentIds": [],
       "readerOutcome": "人口、競合、アクセスを使った基礎商圏分析を再現できる",
-      "deliverables": [
-        "本文",
-        "再現手順",
-        "検証チェックリスト",
-        "出典・利用条件"
-      ],
-      "status": "gated",
-      "readinessGate": "対応する無料分析の需要とデータ品質を確認してから本文制作を開始する"
-    },
-    {
-      "id": "note-product-12",
-      "articleKey": "d-geo-poi-license-practice",
-      "title": "POIデータのライセンスと実務",
-      "priceYen": 1980,
-      "sourceContentIds": [],
-      "readerOutcome": "POIデータの利用条件を確認し、公開可否を判断できる",
-      "deliverables": [
-        "本文",
-        "再現手順",
-        "検証チェックリスト",
-        "出典・利用条件"
-      ],
-      "status": "gated",
-      "readinessGate": "対応する無料分析の需要とデータ品質を確認してから本文制作を開始する"
-    },
-    {
-      "id": "note-product-13",
-      "articleKey": "d-geo-natural-language-region-filter",
-      "title": "自然言語→地域フィルタJSON",
-      "priceYen": 2980,
-      "sourceContentIds": [],
-      "readerOutcome": "自然言語の条件を検証可能な地域フィルタJSONへ変換できる",
       "deliverables": [
         "本文",
         "再現手順",
