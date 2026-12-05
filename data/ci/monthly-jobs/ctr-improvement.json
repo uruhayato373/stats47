@@ -4,6 +4,17 @@
   "runs": [
     {
       "job": "ctr-improvement",
+      "month": "2026-12",
+      "status": "ok",
+      "ranAt": "2026-12-05T04:54:18.130Z",
+      "runUrl": "https://github.com/uruhayato373/stats47/actions/runs/47481024858",
+      "fields": {
+        "max": "10"
+      },
+      "summary": "## CTR 改善候補 (期間: 2026-W48, 抽出: 10 件 / 候補 551 件)\n\nsource: `data/gsc/snapshots/2026-W48/queries.csv`\n\n| Query | Position | Impr | CTR (%) | Industry Avg (%) | 期待 +Clicks/month |\n|---|---|---|---|---|---|\n| 阿波市 人口 | 7 | 953 | 0.10 | 3.9 | +36.2 |\n| 住みやすい県ランキング | 6 | 1129 | 1.77 | 4.9 | +35.3 |\n| 金沢市 人口 | 7 | 756 | 0.00 | 3.9 | +29.5 |\n| 鳥取市 人口 | 8 | 882 | 0.11 | 3.3 | +28.1 |\n| 酷暑日の都道府県数 | 9 | 988 | 0.00 | 2.7 | +26.7 |\n| 高崎市 人口 | 7 | 678 | 0.00 | 3.9 | +26.4 |\n| 岡山市 人口 | 9 | 856 | 0.00 | 2.7 | +23.1 |\n| 上田市 人口 | 6 | 384 | 0.00 | 4.9 | +18.8 |\n| 倉吉市 人口 | 10 | 783 | 0.00 | 2.4 | +18.8 |\n| 餃子消費量ランキング | 5 | 398 | 1.76 | 6.3 | +18.1 |\n\n### 改善提案\n- 上位 3 クエリは `/brushup-blog --target article <slug>` で seoTitle/description 改訂を検討\n- position 5-10 帯は CTR 倍増効果が大きい (industry avg 比 3-7x の改善余地)\n- 業界平均値の出典: Backlinko 2023 (https://backlinko.com/google-ctr-stats)\n"
+    },
+    {
+      "job": "ctr-improvement",
       "month": "2026-11",
       "status": "ok",
       "ranAt": "2026-11-05T03:55:07.972Z",
