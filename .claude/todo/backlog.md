@@ -238,6 +238,7 @@ updated: 2026-11-01
 - **完了条件**: 素の Chrome でログインしたあと `npm run google-admin:audit-ui` を実行しても、プロファイルの認証 cookie（SID・__Secure-1PSID）が残ることを、cookie の名前の件数で確かめた。
 - **観測 (2026-12-05・Mac mini)**: 週次の取得で GSC 画面が 1 回目 `native_profile_open` (専用 Chrome が開いたまま)、取り直しで `auth_required`。`measurement:status` では cookie の期限は有効と出ており、原因は未特定 ([仮説] この cookie の消失と同じ仕組み。検証: 取得前後の Cookies の SID 件数を数える。次の土曜 2026-12-12 までに)。GSC の除外理由は W48 分が欠ける。
 - **観測 (2026-12-06・Mac mini)**: オーナーが `cli.mjs login` で入り直した。ウィンドウを閉じても専用プロファイルの Chrome (pid 19091) は動き続け、SIGTERM で終了したあとも、終了したプロセスを指す `SingletonLock`・`SingletonCookie`・`SingletonSocket` が残った。`native-profile.mjs` はロックがあるだけで `native_profile_open` を投げるので、12-05 の 1 回目の失敗はこの残り方だった可能性がある (未検証)。Chrome の終了を確かめてロックを消し、認証 cookie は SID・__Secure-1PSID など 7 種・google.com 46 件が残っていることを名前の件数で確かめた。`cli.mjs login` の案内の 4 番目 (`npm run google-admin:audit-ui`) はこのカードの理由で実行しなかった。次: 2026-12-12 の週次の取得で GSC が pass するかを見る。失敗したら `auth_required` か `native_profile_open` かで切り分ける。
+- **是正 (2026-12-06)**: ① 終了したプロセスのロックは自動で片付ける (`native-profile.mjs` の `profileLockState`。この端末の pid が居ないときだけ消す。生きている Chrome・別端末・判定できないロックは従来どおり止める)。② 実ログイン確認 `packages/ops/src/measurement/gsc-login-probe.mjs` を足し、日次タスクが金曜の朝に回して、だめなら通知する (12-06 の実行は `ok`、実行後も認証 cookie 7 種が残った)。③ `cli.mjs login` の案内から audit-ui の再実行を外した。**このカードの本体 (`launchAdminContext` が元のプロファイルを既定の起動で開く) は未修正**。
 
 ### [LOCAL-DEBT-METRIC-NOTE-01] 地方債残高の指標に、満期一括償還の積立分を含まない注意が無く、選べる単位も誤っている
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-01] [領域:データ]

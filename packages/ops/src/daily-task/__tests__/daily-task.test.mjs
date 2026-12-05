@@ -43,6 +43,16 @@ test('枠は朝の 1 つだけで、入り直し → 事前確認 → 掃除 →
   }
 });
 
+// 意図: cookie の期限だけでは GSC の取得の失敗を見抜けなかった (2026-12-05)。土曜の無人の取得の前日だけ、実際に開いて確かめる。
+test('金曜だけ、事前確認の後に GSC の実ログイン確認を回す', () => {
+  const friday = 27; // 2026-11-27 は金曜
+  assert.equal(at(friday, 9, 0).getDay(), 5);
+  assert.deepEqual(planRun(at(friday, 9, 0), coveredUntil(at(friday, 8, 0))).steps,
+    ['session-relogin', 'session-preflight', 'gsc-login-probe', 'local-resources', 'ai-content', 'morning-summary']);
+  assert.ok(!planRun(at(28, 9, 0), coveredUntil(at(28, 8, 0))).steps.includes('gsc-login-probe'), '土曜は回さない');
+  assert.match(buildSteps(REPO)['gsc-login-probe'].argv.join(' '), /gsc-login-probe\.mjs --notify$/);
+});
+
 // 意図: 同じログインで何度起こされても (RunAtLoad・手動の kickstart)、回した枠は次の時刻まで回さない。
 test('回した枠は、次の時刻が来るまで選ばない', () => {
   assert.deepEqual(ids(planRun(at(30, 9, 10), coveredUntil(at(30, 9, 5)))), []);
@@ -87,7 +97,7 @@ test('launchd の日次の定義は無く、daily-task.sh の uninstall が旧�
 // 意図: 中身は既存のスクリプトを呼ぶだけ。呼び先が消えたら、その段だけ毎日落ち続ける。
 test('段は実在するスクリプトを呼び、枠が使う段はすべて定義されている', () => {
   const steps = buildSteps(REPO);
-  for (const slot of SLOTS) for (const id of slot.steps(at(29, 9, 0))) assert.ok(steps[id], `${slot.id}: ${id}`);
+  for (const slot of SLOTS) for (const day of [27, 29]) for (const id of slot.steps(at(day, 9, 0))) assert.ok(steps[id], `${slot.id}: ${id}`);
   for (const [id, step] of Object.entries(steps)) {
     const file = step.argv.find((a) => /\.(sh|mjs)$/.test(a));
     assert.ok(file && existsSync(file), `${id}: ${file}`);

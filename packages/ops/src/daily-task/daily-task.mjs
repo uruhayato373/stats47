@@ -45,9 +45,13 @@ const MAX_ROUNDS = 3;
  * 枠。時刻は Mac の現地時刻 (日本時間) で、Claude のスケジュール済みタスク stats47-daily の時刻より前に置く
  * (タスクが 09:00 過ぎに起こせば、その日の分として回る)。steps はその枠の日付から段の ID を返す。
  */
+/** GSC の実ログイン確認を回す曜日 (5 = 金曜。週次の取得は土曜の朝) */
+export const GSC_PROBE_DAY = 5;
 export const SLOTS = [
   { id: 'morning', hour: 9, minute: 0, label: '朝の確認',
-    steps: () => ['session-relogin', 'session-preflight', 'local-resources', 'ai-content', 'morning-summary'] },
+    // 金曜だけ、Google (GSC) に実際に入れるかを取得と同じ経路で確かめる (土曜の無人の取得の前に入り直せるように)
+    steps: (day) => ['session-relogin', 'session-preflight', ...(day.getDay() === GSC_PROBE_DAY ? ['gsc-login-probe'] : []),
+      'local-resources', 'ai-content', 'morning-summary'] },
 ];
 
 /** 段。既存のスクリプトを呼ぶだけ。capture: 'summary' の段は標準出力の JSON を記録の summary に入れる */
@@ -57,6 +61,7 @@ export function buildSteps(root) {
   return {
     'session-relogin': { label: '切れたセッションの入り直し (a8・kdp・note)', argv: node('packages/ops/src/measurement/relogin-expired.mjs') },
     'session-preflight': { label: '保存済みセッションの事前確認', argv: sh('session-preflight.sh') },
+    'gsc-login-probe': { label: 'Google (GSC) の実ログイン確認 (金曜)', argv: node('packages/ops/src/measurement/gsc-login-probe.mjs', '--notify') },
     'local-resources': { label: 'ローカルの掃除と容量の点検', argv: sh('local-resources.sh', 'run') },
     'ai-content': { label: 'ランキングの AI 解説の生成 (Gemini API・10 件)', argv: sh('ai-content-daily.sh') },
     'morning-summary': { label: '朝の要約 (CI・アラート・期日・承認待ち)', argv: node('packages/ops/src/daily-task/morning-summary.mjs', '--json'), capture: 'summary' },

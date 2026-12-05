@@ -5,19 +5,19 @@
  * ここは、その Chrome が閉じられるのを待ち、閉じたあとに専用プロファイルの認証 cookie の有無を確かめるだけ。
  * cookie は名前と期限だけを読む (session-preflight.mjs の runPreflight。値は読まない)。
  *
- * Chrome は起動中、プロファイルに SingletonLock を置き、終了すると消す (native-profile.mjs と同じ見方)。
+ * Chrome は起動中、プロファイルに SingletonLock を置き、終了すると消す。強制終了などで残ったロックは、
+ * 指しているプロセスがもう居なければ消して「閉じている」とみなす (判定は measurement/native-profile.mjs)。
  * 新しい認証 cookie は Chrome を閉じるまでディスクに書かれないことがあるので、閉じてから読む。
  */
-import { lstatSync } from 'node:fs';
-import { join } from 'node:path';
+import { nativeProfileOpen } from '../measurement/native-profile.mjs';
 
 export const APPEAR_TIMEOUT_MS = 60_000;
 export const CLOSE_TIMEOUT_MS = 600_000;
 const POLL_MS = 2_000;
 
-/** SingletonLock は壊れた symlink のこともあるので lstat で見る */
-export function profileOpen(profileDir, lstat = lstatSync) {
-  try { lstat(join(profileDir, 'SingletonLock')); return true; } catch { return false; }
+/** 専用プロファイルの Chrome が開いているか (終了したプロセスの残したロックは消してから答える) */
+export function profileOpen(profileDir, options = {}) {
+  return nativeProfileOpen(profileDir, options);
 }
 
 /**
