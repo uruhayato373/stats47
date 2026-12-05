@@ -29,7 +29,7 @@ W48 のレビューの「来週への申し送り」41 件を照合した。
 |---|---|---|
 | GSC 画面の `auth_required` (cookie の消失の仮説・12-12 に検証) | `GOOGLE-ADMIN-PROFILE-WIPE-01` | Should 2 |
 | URL Inspection の段が 2 週続けて失敗・#1327 | `GSC-SOURCE-FRESHNESS-01` | **Must 1** ([分割]) |
-| MacBook の旧予定タスクの停止・未 push のブランチ | `MAC-MINI-MIGRATION-01` | オーナー作業 |
+| 12-12 の週次の取得が Mac mini で 1 回だけ起動したかの確認 (MacBook の予定タスクは 12-06 に退避済み) | `MACBOOK-SCHEDULED-TASKS-RETIRE-01` | 12-12 の週次レビュー |
 | note の売上の `verification_required`・note-published 308/360 | `AUTH-CREDENTIAL-REGISTER-01` | オーナー作業 |
 | 計測の鮮度 10/11・ci-health の authenticated-measurement | `MEASUREMENT-MAC-DIRECT-01` | 定常 (土曜の取得のたびに読む) |
 | `effect-target-ratchet` FAIL 2 週 | `CONTENT-FOLLOWUP-01` | Could 2 |
@@ -182,7 +182,6 @@ W49 は 12-06 まで続く。12-05 時点の記録から拾った (正式な判�
 
 ## オーナー作業
 
-- **MacBook の旧予定タスクの停止** (`MAC-MINI-MIGRATION-01` の (3)): 12-05 に 2 台の取得が並走し、Mac mini 側の収益明細の commit が取得用 clone の `unpushed/2026-12-05-measurement` に残った。止めないと 12-12 も並走しうる。ブランチを取り込むか捨てるかも決めてほしい。
 - **note の入り直し** (`AUTH-CREDENTIAL-REGISTER-01`): note の売上が `verification_required` で、EXP-007 (12-16) の判定が判定不能になる。`node packages/ops/src/measurement/refresh-session.mjs note --wait-human`。
 - **GSC 画面の入り直し**: Should 2 の修正の後で要るかを判断する (`GOOGLE-ADMIN-PROFILE-WIPE-01`)。
 - **`GEMINI_API_KEY` を `.env.local` に置く** (`AI-CONTENT-MISSING-01`): 解説の無いランキング 454 件の生成が 0 件で止まっている。
