@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "fetched_at": "2026-12-05T00:01:41.317Z",
+  "fetched_at": "2026-12-05T23:24:09.526Z",
   "account_tag": "cc10e4d021f2b259238dc98dfeebe907",
   "d1": {
     "readQueries": 0,
@@ -29,9 +29,9 @@
   },
   "r2_operations": {
     "classA": 10532,
-    "classB": 669642,
+    "classB": 669649,
     "otherOps": 1920,
-    "totalEgressBytes": 106864413940,
+    "totalEgressBytes": 106867885477,
     "byBucket": {
       "doboku-note-archive": {
         "classA": 78,
@@ -47,34 +47,34 @@
       },
       "stats47": {
         "classA": 10187,
-        "classB": 639570,
+        "classB": 639576,
         "other": 1628,
-        "egressBytes": 97755489773
+        "egressBytes": 97758961310
       },
       "doboku-note": {
         "classA": 65,
-        "classB": 15877,
+        "classB": 15878,
         "other": 0,
         "egressBytes": 482220166
       }
     }
   },
   "r2_storage": {
-    "totalBytes": 76638245421,
-    "totalObjects": 197659,
+    "totalBytes": 76849585685,
+    "totalObjects": 197754,
     "byBucket": {
       "stats47-private": {
-        "bytes": 7989145575,
-        "objects": 39060,
+        "bytes": 7982013539,
+        "objects": 38769,
         "uploads": 0
       },
       "stats47": {
-        "bytes": 57404677234,
-        "objects": 137124,
+        "bytes": 57612973944,
+        "objects": 137503,
         "uploads": 0
       },
       "doboku-note": {
-        "bytes": 2002812286,
+        "bytes": 2002812334,
         "objects": 16617,
         "uploads": 0
       },
@@ -84,15 +84,15 @@
         "uploads": 0
       },
       "doboku-note-archive": {
-        "bytes": 9241610326,
-        "objects": 4858,
+        "bytes": 9251785868,
+        "objects": 4865,
         "uploads": 0
       }
     }
   },
   "googlebot": {
     "status": "unavailable",
-    "reason": "GraphQL error: [{\"message\":\"Actor 'com.cloudflare.api.token.e2eb322c6ca11a0db09b74ea50a83720' does not have permission 'com.cloudflare.api.account.zone.analytics.read' for zone 4caf2866b609a964805ec6a78298ca24\",\"path\":null,\"extensions\":{\"code\":\"authz\",\"timestamp\":\"2026-12-05T00:00:58.467454474Z\",\"ra"
+    "reason": "GraphQL error: [{\"message\":\"Actor 'com.cloudflare.api.token.e2eb322c6ca11a0db09b74ea50a83720' does not have permission 'com.cloudflare.api.account.zone.analytics.read' for zone 4caf2866b609a964805ec6a78298ca24\",\"path\":null,\"extensions\":{\"code\":\"authz\",\"timestamp\":\"2026-12-05T23:24:08.435901421Z\",\"ra"
   },
   "routeCpu": {
     "status": "unavailable",
