@@ -218,6 +218,7 @@ updated: 2026-11-01
 - **注意**: `~/Library/Application Support/doboku-note/login-check.sh` は stats47 の「確認できない」「stale」を拾わず、誤って「全て有効」を出す。直すまで当てにしない。この Mac の npm は 11 系で、`npm ci` は `npx npm@10.8.2 ci` で通る（`packageManager` は 10.8.2）。
 - **完了条件**: `npm run measurement:status` の保存済みセッションの確認で、取得元がすべて確認できる。二重実行を避けるため MacBook 側の予定タスク・launchd を止めたことを確かめる。
 - **追記 (2026-12-02)**: この Mac で日次タスクを登録した (`daily-task.sh install`。初回は全段 ok、Threads の補充は `paused` で止めている)。`.claude/scripts/model-usage/collect-local-usage.mjs` がこの Mac の会話記録 1 件だけで `.claude/state/metrics/model-usage/local-mac.json` を書き直し、MacBook で積んだ 58 件・W29〜W49 の集計が消える差分になった (コミットせず戻した)。同じ `local-mac.json` を 2 台の Mac が書く限り毎回起きるので、MacBook を止めたあとも、この Mac の書き込みが過去の週を消さないこと (既存の週を残して足す) を確かめてから差分をコミットする。
+- **観測 (2026-12-05)**: 土曜 07:34 に MacBook 側の旧予定タスク (`stats47-weekly-review`) とこの Mac の `stats47-weekly-review-2` の取得が 1 分違いで並走した (develop の 0ab8b43a4 が MacBook の実行)。Mac mini 側の収益明細の commit は rebase 衝突で push できず、取得用 clone のブランチ `unpushed/2026-12-05-measurement` に残る (取り直しの ea8221c67 で記録は入った)。(3) の MacBook の予定タスクの停止はまだ済んでいない。
 
 ### [X-SCHEDULED-UNVERIFIED-01] X の予約投稿 62 件が、予約時刻から 24 時間たっても公開を確認できない
 タグ: [SNS・マーケ] [種類:不具合] [実行:対話] [起票:2026-12-02] [領域:チャネル]
@@ -235,6 +236,7 @@ updated: 2026-11-01
 - **次**: `launchAdminContext` の対話経路も、元のプロファイルを直接開かず一時コピーで開くか、`ignoreDefaultArgs` に 2 つの引数を足す。どちらにするかは、一時コピーではログイン状態の書き戻しが要る操作があるかで決める。
 - **禁止**: 確かめるために元のプロファイルを既定の起動で開かない（ログインが消え、オーナーの入り直しが要る）。
 - **完了条件**: 素の Chrome でログインしたあと `npm run google-admin:audit-ui` を実行しても、プロファイルの認証 cookie（SID・__Secure-1PSID）が残ることを、cookie の名前の件数で確かめた。
+- **観測 (2026-12-05・Mac mini)**: 週次の取得で GSC 画面が 1 回目 `native_profile_open` (専用 Chrome が開いたまま)、取り直しで `auth_required`。`measurement:status` では cookie の期限は有効と出ており、原因は未特定 ([仮説] この cookie の消失と同じ仕組み。検証: 取得前後の Cookies の SID 件数を数える。次の土曜 2026-12-12 までに)。GSC の除外理由は W48 分が欠ける。
 
 ### [LOCAL-DEBT-METRIC-NOTE-01] 地方債残高の指標に、満期一括償還の積立分を含まない注意が無く、選べる単位も誤っている
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-01] [領域:データ]
@@ -258,6 +260,7 @@ updated: 2026-11-01
 - **残りの候補 (2026-12-01・未実施)**: ① ブログ減少上位で検索語の言い方が本文に無いもの (粗い文字照合): foreign-residents (外国人が少ない県)、household-spending (生活費が高い県ランキング)、childcare (子育て支援)、konbu (昆布消費量ランキング) ② ランキングの説明の追記案: dual-income-household-ratio (共働き率・記事 household-solo-vs-dualincome との食い合いも確認)、市区町村の total-area (一番大きい市) と total-population (市町村 人口)、middle-school-height の記事 (中学二年生) ③ 索引の除外の急増 (10-31→11-21 で redirect 1,148→3,269・クロール済み未登録 2,068→4,280・代替 canonical 1,226→4,688) の内訳確認 ④ 市区町村ページは「市名 人口」で順位 10〜11 位 (語は title と見出しにある)。内部リンクの見直しを検討。
 - **停止条件**: 原因が分かるまで、title や URL の構造を広い範囲で変えない。
 - **完了条件**: 原因の候補が実測で 1 つに絞られるか、絞れない理由が週次レビューに記録されている。
+- **観測 (2026-12-05・W48 週次レビュー)**: annual の `SEARCH-IMPRESSIONS-STEP-1112-01` (期日 12-09) と同じ段差を扱っていて重複。次に触る人がこのカードへ統合し、annual 側を消す。
 
 ### [ADSENSE-DESKTOP-YIELD-01] パソコンの 1,000 PV あたりの広告収益がスマホの 4 分の 1 である理由を、枠とページ種別ごとに調べて実験を 1 つ決める
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-11-30] [領域:広告]
@@ -666,6 +669,7 @@ updated: 2026-11-01
 - **2026-11-30 の是正 (オーナー判断 (a)・run 46345326627)**: 画像切れの 90 記事のうち 85 記事の図を `regenerate-blog-svgs.yml` で描き直して R2 へ出した (候補 1,354・上げた 1,154・Workers のキャッシュを purge)。本番で 85 記事の SVG を全件 GET すると、残る 404 は 13 記事の 24 枚 (depopulation-area-medical-facilities household-spending-before-after-inflation international-cooperation-volunteer-map population-migration-tokyo-concentration precipitation-snow-regional-gap prefecture-salary-gap-career prefecture-salary-remote-gap public-phone-count-gap purchasing-power-adjusted retail-establishments-by-prefecture temperature-extremes-map vacant-house-crisis)。どれも data JSON が旧い形 (`上位5・下位5` の手書きの data。例: prefecture-salary-gap-career/software-engineer-rankings.json) で、型の生成器が暗い版・mobile 版を作らない。**外した 5 記事**: Kindle の図の校訂 (`figure-corrections.json`) と重なる 4 記事 (industrial-water-manufacturing-nexus・fiscal-health-50years-trend・per-capita-income-gap・inbound-by-nationality-regional-preference) は BLOG-FIGURE-REDRAW-REGRESSION-01 で校訂を外すのと同時に描き直す。manufacturing-aichi-dominance は散布図 `fetched-employees-scatter.json` に source.json が無く描き直しが失敗する。**次**: 13 記事の data JSON を統一 schema (`blog-data-schema.md`) へ移して描き直すか、暗い版の無い図では暗い用の img を出さない (案 b) を併用するかを決める
 - **統合 (2026-11-30・SITEWIDE-DUPLICATE-LINK-RATIO-01)**: duplicate_link_ratio の error 4 件は 11-30 に直した (66882b5fc・本番反映待ち)。設計どおりの重複 (共通ナビ・狭幅の代替 UI・図ごとの出典) を指標から分けるかは未判断。県のナビ (PrefectureNavigator) の地図と一覧の二重リンクが warning を押し上げる
 - **(SITEWIDE-DUPLICATE-LINK-RATIO-01) 2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: 指標は変えず error 4 件だけ直す / なし
+- **観測 (2026-12-05・W48 週次レビュー)**: `data/page-quality/metrics/ui-review-latest.json` が 2026-11-20 のまま更新されず、読んだ切り出しは 8/208。ページ UI の週次確認は W48 で判定不能。
 
 ### [BLOG-PHOTO-ROLLOUT-01] ブログの写真風の絵の残りとテーマの画像を片付ける
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:npm run test:image-pipeline] [起票:2026-11-07] [領域:サイト]
@@ -1631,6 +1635,7 @@ updated: 2026-11-01
 - **2026-11-29 観測 (改稿の修正担当)**: ⑥ `manufacturing-aichi-dominance` の旧形式の図 11 枚は `generate-article-charts --validate` でエラーになるが quality-gate は通る。⑦ 47 県がそろわない 10 件のデータで図を作り直すと、題・単位・年の無いカードが警告なしで出る。⑧ quality-gate の `ratio-wrong` が「民生費の32年で約3.6倍」を図の別の比と比べて誤検知する。⑨ ①の指標名は厚労省 令和5年度衛生行政報告例の概況の一般公衆浴場の値と 47 県合計が一致することを確認済み。
 - **2026-11-29 観測 (再審査)**: ⑩ `quality-gate.mjs <slug>` の形では下書きの PASS の `review.md` が認識されず、`contents/blog/<slug>` を渡すと認識される (同じ下書きで blocker の数が変わる)。①指標名 (一般公衆浴場)・④重複記事・③誤検知は上記と同じ。②公開中の民生費の推移図は空のままなので、改稿の公開で差し替える。
 - **2026-11-29 対応と残り**: 検査の穴 ②③⑥⑦⑧⑩ はコードを直した (⑥は公開中に 123 記事・230 枚あるため warning)。①の指標名は「一般公衆浴場数」へ直した。残り: ⑪ 旧形式の図 230 枚を型で描き直し、warning を blocker に上げる。⑫ `quality-gate.content-followup.test.mjs` と新しい検査を `blog-quality-standards.md` の対応表と CI のテスト一覧へ登録する。⑬ 公開版の `welfare-civil-edu-trend` は空のままで、改稿 (#1310) の公開で差し替える。⑭ `annual-clear-days` は最新の 2020 年が 11 県分だけで順位と倍率を出している。
+- **観測 (2026-12-05・W48 週次レビュー)**: `BLOG-WAVE-2026-11-16-manual` の `[target:]` 欠けで GSC 入力契約の effect-target-ratchet が 2 週続けて FAIL (`audit-operations-cycle.mjs --stage review-input --week 2026-W48`)。
 
 ### [CI-TOOLING-FOLLOWUP-03] CI と開発の道具に残る穴 (第 4 波の実行で見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:sweep] [起票:2026-11-14]
@@ -1653,6 +1658,7 @@ updated: 2026-11-01
 - **進捗 (2026-11-25・be584216d)**: `ranking-header-density-contract.test.ts` をテストファイルの位置基準にし、ルートからでも通るようにした。ほかの `process.cwd()` 基準のテストは未調査。
 - **追補 (2026-11-25)**: `products:analysis:check` と `products:landing:check` は `.local` の生成物 (data-packs・product-portfolio) が無い環境で必ず落ちる。「生成物なし」と分かる出力にするか、生成してから走らせる。
 - **移動の道具の穴は 2026-11-30 に直した (cd7805d14)**: テストのファイルでは、import・require・mock・ROOT の式にある相対パスだけを書き換え、ほかの文字列は書き換えずに「書き換えなかった相対パスの文字列」として一覧に出す (move-script のテスト 12 件通過。直す前は fixture が書き換わって落ちた)。テスト以外のファイルの同じ形の文字列は今までどおり書き換える。残り: themes の型エラー 76 件、geo.analyses の contentId 3 件の判断、Worker 全体のサイズの計測
+- **観測 (2026-12-05・W48 週次レビュー)**: ① の衝突が 2 週続いた。run 47443889786 の「GSC URL Inspection」の step「💾 Commit results」が `.claude/todo/backlog.md` の rebase 衝突で落ち、url-inspection-freshness が FAIL (最新 11-21・14 日)。この job が backlog.md を書かないようにするのが先 ② の credentials-missing が Mac mini の本体のチェックアウトで再発 (`refresh-measurement-cycle.sh` の google-admin audit-api が非 0、`dims=unreadable`) ④ `weekly:collect` (`scripts/scheduled/weekly-saturday.sh`) がアフィリエイト停止 (2026-11-12) 後も ASP の巡回の段 scout-asp を回し、offer profile 不在 8 件で毎週失敗する。段を外すか止める ⑤ DG077 が W50 計画の `RELATED-ARTICLES-EFFECT-01` (サイト回遊の施策) を Metric が ga4 なので領域「管理」に数える。`strategy-lanes.cjs` の領域の対応を確かめる。
 
 ### [AGENT-DORMANT-CONSOLIDATE-01] 起動の記録が無い agent 40 本を、統合するか休眠にするかを決める
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:管理]

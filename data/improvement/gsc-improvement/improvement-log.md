@@ -1003,6 +1003,9 @@ clicks 930 は期間最高。週次計画の「CTR -0.42pp」はこのピーク�
 - **取得コマンド**: `node .claude/scripts/metrics/gsc-query.mjs --start 2026-09-30 --end 2026-10-27 --dims page --filter 'page*=/municipalities/ranking/' --limit 500` (全国版)、`--start 2026-10-28 --end 2026-10-29 --limit 2000` の出力から `/<key>/<5 桁>` の行を集計 (県別)。
 - **想定効果**: 置かない [根拠が無い: 県別ページの前例が無く、全国版の流入と置き換わる分を分けられない]。判定エンジンの対象外 (完了条件が記録であり増減判定でないため)。
 - **観測期限**: 2026-11-26。記録する項目と期日後の次の一手は improvements.md の行に書いた。
+- **観測結果 (2026-12-05 記録、完了)**: 週次 snapshot `data/gsc/snapshots/2026-W48/pages.csv` (rolling28d 2026-10-30〜11-26。計画の 11-01〜11-25 と 2 日ずれるが 28 日で同じ長さ) から集計。(a) 県別 470 URL のうち imp が付いたのは 464 件 (98.7%)。(b) 県別 URL 合計は 1,137 click / 35,615 imp。(c) 全国版 10 指標は 522 click / 6,081 imp で、baseline 546 click / 3,855 imp に対し click は -24、imp は +2,226。県別が全国版と競合して全体を減らした形は出ていない (県別と全国版の合計 1,659 click / 41,696 imp)。県別の click 上位は小学校児童数 399・中学校生徒数 337・財政力指数 101・出生数 85。(d) 「ページ」レポートの登録数と除外理由は認証付き取得が要るため今回は未記録 (上の (a) は GSC 検索実績に現れた件数であり、登録数そのものではない)。
+- **判定**: 完了条件 (4 週の登録・表示の記録) を満たしたので行を削除。増減の判定ではなく effect ラベルは付けない。県別 URL の追加が検索全体を押し上げたかは、同窓で `MUNI-PAGE-SEO-01` (索引対象拡大 1,741 件) と交絡するため断定しない。
+- **再現コマンド**: `node .claude/scripts/metrics/gsc-query.mjs --start 2026-10-30 --end 2026-11-26 --dims page --filter 'page*=/municipalities/ranking/' --limit 2000` (snapshot の pages.csv を `data/municipalities/catalog/prefecture-ranking.json` の 10 キーで絞り、`/<key>/<5 桁>` を県別、`/<key>` を全国版として合算)。
 
 ### [GSC-INDEXING-2026-11-01] 内部リンク・blog 分割ページ canonical の是正と sitemap 再送信
 

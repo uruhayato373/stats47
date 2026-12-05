@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T01:55:47.735Z",
-  "stage": "monthly",
+  "generatedAt": "2026-12-05T00:15:52.474Z",
+  "stage": "review",
   "status": "fail",
-  "measurementWeek": "2026-W47",
+  "measurementWeek": "2026-W48",
   "expectedCompletedWeek": "2026-W48",
-  "expectedPlanWeek": "2026-W49",
-  "currentMonth": "2026-11",
+  "expectedPlanWeek": "2026-W50",
+  "currentMonth": "2026-12",
   "summary": {
-    "pass": 8,
+    "pass": 10,
     "warn": 0,
-    "fail": 6
+    "fail": 2
   },
   "checks": [
     {
       "code": "snapshot-period",
       "level": "pass",
-      "detail": "2026-W47 finalized7d coverage complete",
+      "detail": "2026-W48 finalized7d coverage complete",
       "action": null
     },
     {
       "code": "snapshot-freshness",
-      "level": "fail",
-      "detail": "latest=2026-W47, expected>=2026-W48",
-      "action": "npm run fetch-gsc-snapshot -- 2026-W48"
+      "level": "pass",
+      "detail": "latest=2026-W48, expected>=2026-W48",
+      "action": null
     },
     {
       "code": "effect-verdict",
       "level": "pass",
-      "detail": "2026-W47 verdict 2件 / data/effect-verdict/verdicts-2026-W47.json / decidedAt=2026-11-28T00:58:17.807Z",
+      "detail": "2026-W48 verdict 2件 / data/effect-verdict/verdicts-2026-W48.json / decidedAt=2026-12-05T00:05:09.248Z",
       "action": null
     },
     {
@@ -52,7 +52,7 @@
     {
       "code": "search-growth-freshness",
       "level": "pass",
-      "detail": "week=2026-W48, age=2d",
+      "detail": "week=2026-W48, age=7d",
       "action": null
     },
     {
@@ -63,38 +63,26 @@
     },
     {
       "code": "search-growth-decision",
-      "level": "fail",
-      "detail": "2026-W47 の承認/却下 0件（必要 1件以上）",
-      "action": "npm run search-growth:triage で最大3件を確認し、approve または dismiss を最低1件記録"
+      "level": "pass",
+      "detail": "2026-W48 の承認/却下 2件（必要 1件以上）",
+      "action": null
     },
     {
       "code": "url-inspection-freshness",
       "level": "fail",
-      "detail": "latest=2026-11-21, age=9d",
+      "detail": "latest=2026-11-21, age=14d",
       "action": "fetch-metrics-weekly の url-inspection job を確認"
     },
     {
       "code": "submitted-view-freshness",
-      "level": "fail",
-      "detail": "latest captured=2026-11-21, age=9d > 8d",
-      "action": "npm run weekly:collect を再実行し、送信済みビューの概要 zip を取り込む"
+      "level": "pass",
+      "detail": "latest captured=2026-12-02, age=3d",
+      "action": null
     },
     {
       "code": "weekly-review",
       "level": "pass",
-      "detail": "2026-W47 review の search-growth 節=あり",
-      "action": null
-    },
-    {
-      "code": "monthly-plan",
-      "level": "fail",
-      "detail": "month=2026-12, GSC運用サイクル節=あり",
-      "action": "/monthly-plan 2026-11"
-    },
-    {
-      "code": "monthly-review-coverage",
-      "level": "pass",
-      "detail": "直近4週レビュー 4/4（必要 3以上）",
+      "detail": "2026-W48 review の search-growth 節=あり",
       "action": null
     }
   ]
