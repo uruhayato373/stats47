@@ -2618,6 +2618,14 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 
 ## 🟣 判断待ち — やるかどうかの意思決定が未了
 
+### [MACBOOK-SCHEDULED-TASKS-RETIRE-01] MacBook の Claude 予定タスクを退避した。Mac mini で必要な定例を決めて登録し、MacBook で再発しないことを確かめる
+タグ: [エージェント・SSOT] [種類:意思決定] [実行:対話] [起票:2026-12-06]
+
+- **証拠 (2026-12-06)**: 2026-12-05 07:32 JST の認証付き計測 (実行 ID 1796423668463・commit 0ab8b43a4) は、MacBook の Claude デスクトップの予定タスク `stats47-weekly-review` が起動したものだった。launchd・cron には stats47 の項目が無く、予定タスクの一覧ツールも空を返していた。それでも実行されたので、スケジュール定義の保存先は未特定。
+- **対応済み**: 定義ファイルを `~/.claude/scheduled-tasks-disabled/` へ退避した (削除はしていない)。stats47 の `stats47-weekly-review`・`stats47-daily`・`stats47-cpu-isr-judge`・`stats47-measurement-cycle-first-scheduled-check`・`threads-topup-log-check-0924` と、両リポジトリ共用の `morning-login-check`。土木ノートの 9 件は doboku-note の backlog に別カードがある。
+- **次**: (1) Mac mini で必要な定例を決めて登録する (退避した SKILL.md が元の指示文)。(2) 2026-12-12 07:30 以降に MacBook の `~/Library/Logs/stats47/weekly-saturday.log` へ新しい start が出ないことを確かめる。出たら別の起動元があるので調べ直す。(3) 2026-12-05 に MacBook が書いた週次レビュー (commit 1f0bef3df4 など) と Mac mini 側の W48 レビューが重複・競合していないか照合する。
+- **完了条件**: Mac mini の定例が決まり、12-12 に MacBook からの起動が無かったと確認できる。
+
 ### [DOCS-CONSOLIDATION-2026-12] 文書・カード・agent の構造の統合を、オーナーが 1 つずつ決めて進める
 タグ: [エージェント・SSOT] [種類:意思決定] [実行:対話] [検証:npm run docs:check] [起票:2026-12-04] [領域:管理]
 
