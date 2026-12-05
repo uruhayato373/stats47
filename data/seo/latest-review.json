@@ -1,56 +1,64 @@
 {
   "schemaVersion": 1,
-  "id": "45351527681-1",
+  "id": "47469712876-1",
   "status": "implementation-needed",
-  "keyword": "鳥取市 人口",
-  "targetPath": "/areas/31000/cities/31201",
-  "needs": "鳥取市の現在の人口と、その数字が国勢調査と住民基本台帳のどちらに基づくか、減少の度合いを知りたい人が検索すると考えます。県庁所在地の人口として、直近の値と過去からの変化をまず確認したい意図です。",
-  "gap": "対象ページは17.9万人(179,243人・2025年)と2020年比-4.89%を示しますが、出典の表記がありません。複数年の推移や将来推計はなく、住民基本台帳(2024年179,215人)との違いも説明していません。比較先は国勢調査2020年(188,465人)と住民基本台帳2025年(179,215人)を併記しますが、差の説明はありません。",
-  "done": "今回は適用なしです。selected.editableFileがnullで、置換できる文字列がないためpatchesは空です。残る実装は、鳥取市ページの人口ブロックに出典(総務省統計局の国勢調査、住民基本台帳)と調査年を明記し、国勢調査と住民基本台帳の違いを一文で説明する本文追加です。追加するファイルは市区町村ページのテンプレートで、事前に所有者の確認が要ります。人口値は既存の209指標の値だけを使い、新しい観測値は入れません。完了条件は公開本文に出典と違いの説明が出ることです。",
+  "keyword": "村より大きいのは",
+  "targetPath": "/blog/towns-villages-larger-than-cities",
+  "needs": "検索者は「村の上にある区分は何か」(町・市・郡・都道府県の位置づけ)、あるいは「村より人口が大きい町や市はどれか」を短く知りたいと考えられる。意図が割れた語なので、どちらの問いにも冒頭近くで答える必要がある。",
+  "gap": "対象ページは「市より人口が多い町」が主題で、村については「最大の村の人口は記事から確認できない」状態。タイトル・説明文に「村」の語がなく、「村より大きいのは何か」への直接の答え(市町村は法律上並列で、村は人口要件なし、市は原則5万人以上、町は都道府県条例)と、最大の村の人口との比較が無い。上位に出た辞書(kotobank)は「村は郡を構成する最小の自治団体」と定義し、総務省ページは市の区分のみで町村要件は載せていない。1位は9.9位で表示381回・クリック0。",
+  "done": "editableFileがnullで既存文字列の置換では実装できないため、パッチは出さない。残る実装は、(1)2020年国勢調査から最大の村(人口・村名)を一次資料で確認し既存のbloggerデータ/記事本文に「村との比較」節を追加すること、(2)地方自治法第8条の市の要件と町村の扱いをe-Gov法令検索の原文で確認して「数字を読むときの注意」へ1段落足すこと。完了条件は、記事内で村の最大人口が出典付きで示され、冒頭要旨が「村→町→市は法律上並列」に答えていること。",
   "method": "content",
   "competitors": [
     {
-      "url": "https://www.seikatsu-guide.com/keyword/1500/31/31201/",
-      "findings": "検索ニーズへの回答は、国勢調査2020年の総人口188,465人(全国815市区中145位)と、住民基本台帳2025年1月1日の179,215人を並べて示す形です。各数値に出典名と用語解説が付き、男女別、世帯数、昼間人口、年齢3区分、外国人人口を載せます。対象範囲は鳥取市のみで、隣接地域として津山市も並べます。国勢調査と住民基本台帳の差の説明はなく、将来推計も指数の定義だけで数値は表示されません。対象ページは最新値と全国1,741市区町村内の順位で優位ですが、出典の明記が弱いです。"
+      "url": "https://stats47.jp/blog/towns-villages-larger-than-cities",
+      "findings": "対象ページ。2020年国勢調査で最大の町は広島県府中町(51,155人)、全国792市のうち304市を上回ると説明。歌志内市(2,989人)が最小の市。大きな町は大都市圏周辺の郊外で、市にならなかったのは必要や機会がなかったためと説明。村だけの最大人口は示しておらず、「村より大きい」という問いへの直接回答や法律上の区分説明は薄い。"
+    },
+    {
+      "url": "https://kotobank.jp/word/村",
+      "findings": "辞書形式。村は市・町と並ぶ都道府県内の地方公共団体で、『精選版日本国語大辞典』では町とともに郡を構成する最小の地方自治団体と定義。「村より大きい単位=郡・都道府県」という行政区画の意味で答えており、人口比較やデータは無い。取得できたのは先頭10万字のみ。"
+    },
+    {
+      "url": "https://www.soumu.go.jp/main_sosiki/jichi_gyousei/bunken/chihou-koukyoudantai_kubun.html",
+      "findings": "総務省の公式ページ。指定都市(50万以上)、中核市(20万以上)、市(一般に5万以上)を示すが、町村の要件や村より大きい区分には触れていない。市の人口要件の一次資料として使えるが、町・村の説明は別の資料が必要。"
     }
   ],
   "patches": [],
   "research": {
     "targetPage": {
-      "url": "https://stats47.jp/areas/31000/cities/31201",
+      "url": "https://stats47.jp/blog/towns-villages-larger-than-cities",
       "status": 200,
-      "fetchedAt": "2026-11-24T07:55:15.522Z",
-      "inputHash": "f155d34727df6b4bec651befa6496f9d7e4c2714bdfcbb5be01437354d9b2dbb",
+      "fetchedAt": "2026-12-05T02:50:19.111Z",
+      "inputHash": "949bb7d2cf3b7686c877ff2751c063bac4cdf5183ea069ee4dab79acf7594370",
       "htmlFile": ".local/seo-rank-watch/target-page.html",
-      "htmlSha256": "5529545c7de2fba3b12ec8ada58be5336f967e99b232270ae8544673764279e2",
+      "htmlSha256": "09512696ce476f2a7159321f5bc119060e432d16f6179b286cc04e6679e5f843",
       "textFile": ".local/seo-rank-watch/target-page.txt",
-      "textSha256": "80a79f5ec745fe79e98c09b5f1eabc8a7cc2e1cf27252b6c168c25c54b197ce0"
+      "textSha256": "71b4fa3c0dc006df01b665d25226e462edfa87a2e5d53df9492687ded4272c80"
     },
     "toolCalls": [
       {
         "name": "WebSearch",
-        "target": "鳥取市 人口"
+        "target": "村より大きいのは"
       },
       {
         "name": "WebFetch",
-        "target": "https://stats47.jp/areas/31000/cities/31201"
+        "target": "https://stats47.jp/blog/towns-villages-larger-than-cities"
       },
       {
         "name": "WebFetch",
-        "target": "https://www.seikatsu-guide.com/keyword/1500/31/31201/"
-      },
-      {
-        "name": "WebFetch",
-        "target": "https://www.city.tottori.lg.jp/uploaded/attachment/45818.pdf"
+        "target": "https://kotobank.jp/word/村"
       },
       {
         "name": "WebSearch",
-        "target": "鳥取市 人口 推計人口 月別 鳥取市公式"
+        "target": "村より大きいのは 町 市 人口 要件 違い"
+      },
+      {
+        "name": "WebFetch",
+        "target": "https://www.soumu.go.jp/main_sosiki/jichi_gyousei/bunken/chihou-koukyoudantai_kubun.html"
       }
     ]
   },
-  "selectedAt": "2026-11-24",
-  "inputHash": "f155d34727df6b4bec651befa6496f9d7e4c2714bdfcbb5be01437354d9b2dbb",
+  "selectedAt": "2026-12-05",
+  "inputHash": "949bb7d2cf3b7686c877ff2751c063bac4cdf5183ea069ee4dab79acf7594370",
   "methods": [],
   "files": []
 }
