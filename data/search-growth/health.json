@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-11-28T02:35:28.589Z",
-  "week": "2026-W48",
+  "generatedAt": "2026-12-05T00:06:34.422Z",
+  "week": "2026-W49",
   "sources": {
     "gsc": {
       "status": "success",
       "freshness": "fresh",
-      "observedAt": "2026-11-28T00:55:18.290Z",
-      "count": 34848
+      "observedAt": "2026-12-05T00:03:52.883Z",
+      "count": 35800
     },
     "ga4": {
       "status": "partial",
       "freshness": "partial",
-      "observedAt": "2026-11-28T00:55:39.186Z",
-      "count": 31876
+      "observedAt": "2026-12-05T00:04:13.206Z",
+      "count": 33516
     },
     "psi": {
       "status": "success",
       "freshness": "fresh",
-      "observedAt": "2026-11-28T00:15:34.821Z",
+      "observedAt": "2026-12-04T23:25:16.080Z",
       "count": 228
     },
     "coverage": {
-      "status": "success",
-      "freshness": "fresh",
+      "status": "partial",
+      "freshness": "stale",
       "observedAt": "2026-11-21",
-      "count": 4482
+      "count": 4472
     },
     "inspection": {
-      "status": "success",
-      "freshness": "fresh",
+      "status": "partial",
+      "freshness": "stale",
       "observedAt": "2026-11-21T00:00:00Z",
       "count": 2499
     },
     "cloudflare": {
       "status": "success",
       "freshness": "fresh",
-      "observedAt": "2026-11-28T00:38:40.495Z",
+      "observedAt": "2026-12-05T00:01:41.317Z",
       "count": 2
     },
     "sitemap": {
@@ -63,5 +63,5 @@
       "count": 0
     }
   },
-  "totalObservations": 73935
+  "totalObservations": 76517
 }
