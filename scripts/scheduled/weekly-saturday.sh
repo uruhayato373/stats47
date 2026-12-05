@@ -1,7 +1,9 @@
 #!/bin/bash
-# 週次の取得 (`npm run weekly:collect`)。週次レビュー (/weekly-review) の最初の段で、オーナーがいるときに手で回す
-# (2026-11-08 オーナー決定。launchd の毎週土曜 07:00 の自動起動はやめた。無人だとログイン切れ・時間切れで 2 週続けて
-# 落ち、誰も気づかなかったため。レビューの場ならその場で入り直せる。やっていない週は review-cadence-guard が Issue にする)。
+# 週次の取得 (`npm run weekly:collect`)。週次レビュー (/weekly-review) の最初の段で回す。
+# 起動するのは Mac mini の Claude の予定タスク `stats47-weekly-review-2` (毎週土曜 07:30・無人) で、取得 → レビュー → 次週の計画まで続ける
+# (2026-11-14 オーナー決定。launchd の自動起動は 2026-11-08 にやめたまま。予定タスクは失敗した取得元を「判定不能」として
+# 報告に載せるので、黙って落ちることはない)。手で回すときも同じコマンド。定期実行は 1 か所だけにする (2026-12-05 に旧 Mac の
+# 予定タスクと二重に走った。MACBOOK-SCHEDULED-TASKS-RETIRE-01)。やっていない週は review-cadence-guard が Issue にする。
 # ログインが要る取得と週次監査を、この Mac で順に回す。
 #   0. GSC のログイン: Google の認証 cookie が切れていれば、専用プロファイルの Chrome を開いて人のログインを最大 10 分待つ
 #   1. 認証付き計測: measurement-session-refresh.sh (ログインを保ち、専用 clone で取得・記録して develop へ push)
