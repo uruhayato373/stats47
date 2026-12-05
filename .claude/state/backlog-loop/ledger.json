@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T10:44:54.191Z",
+  "updatedAt": "2026-12-05T22:47:38.734Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -17576,6 +17576,62 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-12-04T10:44:31.586Z"
+    },
+    "BLOG-SCATTER-SOURCE-YEAR-01": {
+      "class": "impl-large",
+      "status": "open",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-05T22:47:37.266Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "skipped",
+          "turns": null,
+          "costUsd": null,
+          "gate": null,
+          "evidence": "[1]不具合 [2]重点(サイト) [3]🟡 [4]起票2026-10-28 / 残りは xYear/yYear の schema 決定・4 枚の source.json 修正と R2 正本の上書き・kind correlation 59 枚の照合対象追加で、CI では R2 に書けず draft PR 級の実装のため着手せず",
+          "failReason": "class-needs-pr",
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": null
+    },
+    "BLOG-STACKED-MOBILE-WEB-01": {
+      "class": "impl-small",
+      "status": "open",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-05T22:47:38.734Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "deferred",
+          "turns": null,
+          "costUsd": null,
+          "gate": null,
+          "evidence": "[1]不具合 [2]重点(サイト) [3]🟡 [4]起票2026-10-28 / コード側 (responsive-chart.ts) は済みだが、残りは公開済み積み上げ棒約 4 枚の作り直しと R2 正本の上書きで、CI では R2 push 不可。gate 未実行のため completed にしない",
+          "failReason": "r2-push-not-allowed-in-ci",
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 1,
+        "lastReason": "r2-push-not-allowed-in-ci",
+        "since": "2026-12-05T22:47:38.734Z"
+      },
+      "reclassifiedFrom": [],
+      "completedAt": null
     }
   }
 }
