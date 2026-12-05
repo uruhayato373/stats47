@@ -49,6 +49,19 @@ updated: 2026-11-01
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [ADSENSE-AUTO-TOP-CLS-01] スマホで自動広告が見出しの真上に入り、ページ全体が 395px 下へずれる (CLS 0.39〜0.47) のを止める
+タグ: [収益化] [種類:不具合] [実行:ユーザー] [起票:2026-12-05] [期日:2026-12-12] [領域:広告]
+
+- **実測 (2026-12-05 06:01 JST・PageSpeed Insights・`/ranking/total-population`・スマホ)**: Lighthouse の性能 50・LCP 11.1 秒・CLS 0.423・ユーザー補助 99・SEO 100。実ユーザーの 28 日 (CrUX) は LCP 4.2 秒・INP 134ms・CLS 0.22・TTFB 2.5 秒で、ウェブに関する主な指標は「不合格」。PSI のずれの原因の欄は `div[data-slot=panel-grid]` (AdSense が祖先に付ける `style="height: auto !important"` 付き) の 1 件だけ。
+- **発生源 (2026-12-05・本番を 375×812 で開き `PerformanceObserver` の layout-shift を読んだ)**: 読み込みから約 10.2 秒後に、自動広告の `div.google-auto-placed` (高さ 375px・`ins` は filled) が ArticleShell の header の `div.min-w-0` の先頭、つまり h1 の真上に差し込まれた。この 1 回で h1 104→499px・操作 161→556px・地図と表の格子 261→656px と動き、CLS 0.390。ほかの自動広告 (出典の見出しの上・body 末尾・アンカー) は画面の外か固定なので、ずれに数えられていない。
+- **履歴**: `data/psi/history.csv` のスマホの CLS は 10-21〜11-06 が 0、11-13 が 0.23、11-20 が 0、11-28 は全 19 URL で 0.37〜0.47 (自動広告は 11-04 から管理画面でオン)。差し込む位置が回によって違うと考えられるが、11-28 の位置は記録が無く未確認。
+- **採らなかった案と理由**: パネルの直後に高さを固定した手動の枠を置く案は、本文の下に手動の広告の段がすでにあるのに自動広告が上に入っているので、見出しの上への差し込みを止める根拠が無いとして見送った (2026-12-05 オーナー決定)。広告インテントは 2026-12-04 の調査で LCP の要素「統計データを調べる」の出元と疑ったが、ランキングページでは `google-anno-skip` で止まっている (`apps/web/src/lib/google-adsense/ad-intent-scope.ts`) ので誤り。この文言の出元は未確認。CSS で `.google-auto-placed` を隠すのは AdSense の広告コードの改変に当たりうるのでしない。
+- **方針 (2026-12-05 オーナー決定)**: 自動広告は残し、AdSense の「除外エリア」(support.google.com/adsense/answer/12626543・2026-12-05 参照) でランキングの見出しの周りだけ in-page の自動広告を止める。
+- **次**: ① オーナーが AdSense の「広告」→「サイト別」→ stats47.jp の編集 → プレビューをスマホにし、ランキングページの見出しの周りを除外エリアにして保存する ② 翌日、本番の `/ranking/total-population`・`/ranking/annual-sunshine-duration`・`/areas/13000`・`/` を 375×812 で開き、上と同じ方法で h1 より上に `.google-auto-placed` が無いことと CLS を測る (1 ページで設定した除外が同じ型のページ全体に効くかは未確認なので、型ごとに見る) ③ 2 週間、ランキングのスマホの 1,000 PV あたり収益を設定前の 2 週と比べ、`data/improvement/adsense-improvement/improvement-log.md` に記録する。
+- **停止条件**: 除外の後に 1,000 PV あたり収益が 20% 以上下がり、かつ CLS が 0.1 以下に下がっていないなら、除外を戻してほかの案 (広告の量の調整) を比べる。
+- **完了条件**: 型ごとの代表ページのスマホの lab CLS が 0.1 以下で、28 日後の CrUX の CLS (p75) が 0.1 以下に向かっているか、向かっていない理由が記録されている。
+- **関連**: `ADSENSE-OVERLAY-AB-01` (アンカーと全画面の A/B。CLS 0.224 の基準値はこのカード)、`GSC-CRAWL-WASTE-01` の 6 (TTFB)、`GSC-IMPRESSION-DROP-1113-01`。
+
 ### [GSC-COV-SITEMAP-20261205] GSC 是正: sitemap に無い未登録ページ 10 件を sitemap へ載せるか noindex にする
 
 タグ: [インフラ・計測] [種類:改善] [実行:sweep] [検証:node .claude/scripts/gsc/build-coverage-queue.mjs --assert-handled data/gsc/coverage-remediation/backlog-batches/GSC-COV-SITEMAP-20261205.txt] [起票:2026-12-05] [領域:サイト]
@@ -258,6 +271,7 @@ updated: 2026-11-01
 - **直す候補**: ① の語の戻し (定義の訂正は残し、「借金」「県債」は地方債残高の言い換えとして説明する。「財政赤字」は別の概念なので順位表の言い換えにしない)。
 - **直した 1 本 (2026-12-01 公開)**: local-government-debt-burden に借金・県債の説明と積立分の注意を足した (blog-critic PASS・R2 反映済み)。効果は 2026-12-29 以降に、12-02〜12-29 の 28 日クリックと「県債 ランキング」「都道府県 借金 ランキング」の表示を W44 (73 クリック) と比べる。順位や表示の差を改稿の因果とは断定しない。同じ形の改稿を他の記事へ広げるのはその後。
 - **残りの候補 (2026-12-01・未実施)**: ① ブログ減少上位で検索語の言い方が本文に無いもの (粗い文字照合): foreign-residents (外国人が少ない県)、household-spending (生活費が高い県ランキング)、childcare (子育て支援)、konbu (昆布消費量ランキング) ② ランキングの説明の追記案: dual-income-household-ratio (共働き率・記事 household-solo-vs-dualincome との食い合いも確認)、市区町村の total-area (一番大きい市) と total-population (市町村 人口)、middle-school-height の記事 (中学二年生) ③ 索引の除外の急増 (10-31→11-21 で redirect 1,148→3,269・クロール済み未登録 2,068→4,280・代替 canonical 1,226→4,688) の内訳確認 ④ 市区町村ページは「市名 人口」で順位 10〜11 位 (語は title と見出しにある)。内部リンクの見直しを検討。
+- **追補 (2026-12-05)**: リポジトリの GSC の記録は W47 (11-19 までのデータ) が最新で、W48 以降が無い。続きは土曜の `npm run weekly:collect` の後に読む。表示の減少と同じ時期に、スマホの CLS が 11-28 から 0.4 台になっている (`ADSENSE-AUTO-TOP-CLS-01`)。ページ体験が順位に効くかはこのカードでは断定しない。
 - **停止条件**: 原因が分かるまで、title や URL の構造を広い範囲で変えない。
 - **完了条件**: 原因の候補が実測で 1 つに絞られるか、絞れない理由が週次レビューに記録されている。
 - **観測 (2026-12-05・W48 週次レビュー)**: annual の `SEARCH-IMPRESSIONS-STEP-1112-01` (期日 12-09) と同じ段差を扱っていて重複。次に触る人がこのカードへ統合し、annual 側を消す。
@@ -1468,7 +1482,7 @@ updated: 2026-11-01
   3. (期限 2026-11-18) storage の robots.txt の反映後も OGP 画像・ブログの図が 200 のままで、市区町村ランキングの Dataset (contentUrl の values.json) がリッチリザルトテストで読めるかを確かめる。Allow が効かなければ robots.txt を直し `publish-storage-robots.yml` を流し直す。
   4. 反映から 4 週後に、GSC のクロール統計「その他のファイル形式」の例に反映日以後の県×テーマ・テーマの URL が出なくなったかを読み、効果観測 (送信済み「検出 - 未登録」1,134 件・HTML 比率) を `improvements.md` の別 ID へ引き渡す。
   5. ダウンロード API を Disallow に戻すかを、`GSC-ROBOTS-INDEXED-01` の 23 件が 0 になった後に決める。
-  6. キャッシュに無いときの応答 (TTFB 2.4〜3.1 秒) と HTML の大きさ (0.5〜1.0MB) を減らす案を、テンプレート別の実測から 1 つ選ぶ。Tiered Cache が Workers の cache で効くかは公式文書で確かめる (設定の変更はオーナーの承認後)。共通のサイドバーとヘッダー (約 116.5KB) と HTML 900KB 超のページは、やるなら `ui-consistency-reviewer` に案を出させる。
+  6. キャッシュに無いときの応答 (TTFB 2.4〜3.1 秒) と HTML の大きさ (0.5〜1.0MB) を減らす案を、テンプレート別の実測から 1 つ選ぶ。Tiered Cache が Workers の cache で効くかは公式文書で確かめる (設定の変更はオーナーの承認後)。共通のサイドバーとヘッダー (約 116.5KB) と HTML 900KB 超のページは、やるなら `ui-consistency-reviewer` に案を出させる。 **追補 (2026-12-05)**: PSI の実ユーザーの 28 日 (`/ranking/total-population`・スマホ) も TTFB 2.5 秒・FCP 3 秒で、lab の TTFB 10ms (キャッシュに当たった回) との差が大きい。
 - **見送り**: `GeoLayerExplorer` で県を切り替えたときの `fetchGeoLayerAction` の POST は、利用者の操作時だけなので変えない。
 - **根拠の扱い**: Google「大規模サイトのクロール予算管理」(developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget) は着手時に読み直してアクセス日を書く。
 - **停止条件・禁止**: 画像のクロールを止めない。Dataset 構造化データの検証を壊さない。R2・本番への反映は別途指示で行う。
