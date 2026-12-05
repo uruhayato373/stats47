@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 2,
+  "source": "gsc",
+  "weekId": "2026-W48",
+  "anchor": "2026-11-29",
+  "delayDays": 3,
+  "generatedAt": "2026-12-05T00:03:52.883Z",
+  "finalized7d": {
+    "periodStart": "2026-11-20",
+    "periodEnd": "2026-11-26",
+    "windowDays": 7,
+    "isFinalized": true,
+    "generatedAt": "2026-12-05T00:03:52.883Z",
+    "source": "gsc",
+    "limitations": [
+      "取得遅延 3 日を考慮 (anchor=2026-11-29)",
+      "position は日別 impressions 加重平均 (GSC API の期間集計と ±0.01 程度ずれうる)"
+    ],
+    "kpis": {
+      "clicks": 3480,
+      "impressions": 106795,
+      "ctr": 0.0326,
+      "position": 7.27
+    },
+    "coverage": {
+      "status": "complete",
+      "missingDates": [],
+      "presentCount": 7,
+      "expectedCount": 7
+    }
+  },
+  "previous7d": {
+    "periodStart": "2026-11-13",
+    "periodEnd": "2026-11-19",
+    "windowDays": 7,
+    "isFinalized": true,
+    "generatedAt": "2026-12-05T00:03:52.883Z",
+    "source": "gsc",
+    "limitations": [
+      "取得遅延 3 日を考慮 (anchor=2026-11-29)",
+      "position は日別 impressions 加重平均 (GSC API の期間集計と ±0.01 程度ずれうる)"
+    ],
+    "kpis": {
+      "clicks": 3401,
+      "impressions": 99473,
+      "ctr": 0.0342,
+      "position": 7.39
+    },
+    "coverage": {
+      "status": "complete",
+      "missingDates": [],
+      "presentCount": 7,
+      "expectedCount": 7
+    }
+  },
+  "rolling28d": {
+    "periodStart": "2026-10-30",
+    "periodEnd": "2026-11-26",
+    "windowDays": 28,
+    "isFinalized": true,
+    "generatedAt": "2026-12-05T00:03:52.883Z",
+    "source": "gsc",
+    "limitations": [
+      "取得遅延 3 日を考慮 (anchor=2026-11-29)",
+      "position は日別 impressions 加重平均 (GSC API の期間集計と ±0.01 程度ずれうる)",
+      "機会発見用。前回 snapshot と 21 日重複するため WoW 比較禁止"
+    ],
+    "kpis": {
+      "clicks": 17634,
+      "impressions": 615555,
+      "ctr": 0.0286,
+      "position": 7.22
+    },
+    "coverage": {
+      "status": "complete",
+      "missingDates": [],
+      "presentCount": 28,
+      "expectedCount": 28
+    }
+  },
+  "wow": {
+    "clicks": {
+      "delta": 79,
+      "pct": 2.3
+    },
+    "impressions": {
+      "delta": 7322,
+      "pct": 7.4
+    },
+    "ctr": {
+      "delta": -0.0016,
+      "pct": -4.7
+    },
+    "position": {
+      "delta": -0.12,
+      "pct": -1.6
+    }
+  },
+  "wowBlockedReason": null,
+  "details": {
+    "rolling28d": {
+      "periodStart": "2026-10-30",
+      "periodEnd": "2026-11-26",
+      "siteClicks": 17634,
+      "queryClicks": 3477,
+      "pageClicks": 17899,
+      "queryRows": 23052,
+      "pageRows": 8950,
+      "queryCaptureRate": 0.1972,
+      "pageCaptureRate": 1.015
+    },
+    "finalized7d": {
+      "periodStart": "2026-11-20",
+      "periodEnd": "2026-11-26",
+      "siteClicks": 3480,
+      "queryClicks": 643,
+      "pageClicks": 3542,
+      "queryRows": 8054,
+      "pageRows": 7015,
+      "queryCaptureRate": 0.1848,
+      "pageCaptureRate": 1.0178
+    }
+  }
+}
