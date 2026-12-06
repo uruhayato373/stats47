@@ -25,6 +25,7 @@ import "dotenv/config";
  *   --research-dir  <dir>/<slug>.md か <dir>/<topicKey>.md を research.md として取り込む
  *   --notebook      指定のノートへ背景を聞いて research.md に保存する (Claude のトークンを使わない)
  *   --dry-run       選んだ対象を出すだけで、何も書かない
+ *   --fix-majors    審査が PASS でも major の指摘が残る記事を、書き手に 1 周だけ直させる (write-blog-headless.ts へ渡す)
  *
  * 正典: .claude/rules/blog-quality-standards.md「量産バッチ」 / skill /write-prepared-article
  */
@@ -75,6 +76,7 @@ const REVISE_ROUNDS = getArg("--revise-rounds") ?? "2";
 const RESEARCH_DIR = getArg("--research-dir");
 const NOTEBOOK = getArg("--notebook");
 const DRY_RUN = args.includes("--dry-run");
+const FIX_MAJORS = args.includes("--fix-majors");
 const RUN_ID = getArg("--run-id") ?? `blog-batch-${new Date().toISOString().slice(0, 19).replace(/[-:T]/g, "")}`;
 
 function log(msg: string) {
@@ -260,6 +262,7 @@ async function main() {
       "--slugs", ready.map((c) => c.slug).join(","),
       "--retries", RETRIES,
       "--revise-rounds", REVISE_ROUNDS,
+      ...(FIX_MAJORS ? ["--fix-majors"] : []),
       "--concurrency", CONCURRENCY,
       "--run-id", RUN_ID,
     ]);
