@@ -4,16 +4,16 @@
   "scoring": "combined = 0.35*queryGap + 0.25*seasonality + 0.20*surprise + 0.20*competitionGap; lane: must-write (imp>=300) > opportunity",
   "summary": {
     "total": 187,
-    "pending": 105,
+    "pending": 66,
     "inProgress": 1,
-    "done": 81,
-    "mustWritePending": 42,
+    "done": 120,
+    "mustWritePending": 30,
     "byArchetype": {
-      "B": 21,
-      "D2": 14,
-      "A": 40,
+      "B": 18,
+      "A": 17,
       "G": 15,
-      "F": 15
+      "F": 15,
+      "D2": 1
     }
   },
   "correlationExclusions": {
@@ -60,8 +60,10 @@
       "suggestedTitle": "第1次産業就業者が多い県は課税対象所得が少ない?",
       "combinedScore": 0.833,
       "lane": "must-write",
-      "status": "pending",
-      "priority": 1
+      "status": "done",
+      "priority": 1,
+      "done_at": "2026-12-06",
+      "published_slug": "employed-people-ratio-primary-vs-per-taxpayer-taxable-income"
     },
     {
       "topicKey": "corr-annual-sunshine-duration--manufacturing-industry-annual-income",
@@ -312,8 +314,10 @@
       "suggestedTitle": "共働き世帯が多い県は生活保護被保護実人員が少ない?",
       "combinedScore": 0.606,
       "lane": "must-write",
-      "status": "pending",
-      "priority": 8
+      "status": "done",
+      "priority": 8,
+      "done_at": "2026-12-06",
+      "published_slug": "dual-income-household-ratio-vs-persons-on-public-assistance"
     },
     {
       "topicKey": "corr-habitable-area--total-assessed-land-area",
@@ -780,8 +784,10 @@
       "suggestedTitle": "特定健診受診が多い県は民間生命保険保険金も多い?",
       "combinedScore": 0.558,
       "lane": "must-write",
-      "status": "pending",
-      "priority": 21
+      "status": "done",
+      "priority": 21,
+      "done_at": "2026-12-06",
+      "published_slug": "specific-health-checkup-participation-rate-vs-private-life"
     },
     {
       "topicKey": "gap-inbound-travel-consumption-by-destination",
@@ -807,8 +813,10 @@
       "suggestedTitle": "訪日外国人旅行者の県内消費消費量 日本一はどこ",
       "combinedScore": 0.43,
       "lane": "must-write",
-      "status": "pending",
-      "priority": 22
+      "status": "done",
+      "priority": 22,
+      "done_at": "2026-12-06",
+      "published_slug": "inbound-travel-consumption-by-destination-prefecture-gap"
     },
     {
       "topicKey": "gap-total-population",
@@ -834,8 +842,10 @@
       "suggestedTitle": "総人口が多い県はどこ",
       "combinedScore": 0.427,
       "lane": "must-write",
-      "status": "pending",
-      "priority": 23
+      "status": "done",
+      "priority": 23,
+      "done_at": "2026-12-06",
+      "published_slug": "total-population-prefecture-gap"
     },
     {
       "topicKey": "gap-fishery-species-catch-mackerel",
@@ -888,8 +898,10 @@
       "suggestedTitle": "すぎの素材が多い県はどこ",
       "combinedScore": 0.36,
       "lane": "must-write",
-      "status": "pending",
-      "priority": 25
+      "status": "done",
+      "priority": 25,
+      "done_at": "2026-12-06",
+      "published_slug": "roundwood-sugi-production-volume-prefecture-gap"
     },
     {
       "topicKey": "gap-pig-count",
@@ -915,8 +927,10 @@
       "suggestedTitle": "豚飼養頭が多い県はどこ",
       "combinedScore": 0.355,
       "lane": "must-write",
-      "status": "pending",
-      "priority": 26
+      "status": "done",
+      "priority": 26,
+      "done_at": "2026-12-06",
+      "published_slug": "pig-count-prefecture-gap"
     },
     {
       "topicKey": "gap-physical-disability-certificates-issued",
@@ -1158,8 +1172,10 @@
       "suggestedTitle": "離職が多い県はどこ",
       "combinedScore": 0.335,
       "lane": "must-write",
-      "status": "pending",
-      "priority": 35
+      "status": "done",
+      "priority": 35,
+      "done_at": "2026-12-06",
+      "published_slug": "turnover-rate-prefecture-gap"
     },
     {
       "topicKey": "gap-fishery-species-catch-yellowtail",
@@ -1239,8 +1255,10 @@
       "suggestedTitle": "食料品製造業の製造品出荷額等が多い県はどこ",
       "combinedScore": 0.331,
       "lane": "must-write",
-      "status": "pending",
-      "priority": 38
+      "status": "done",
+      "priority": 38,
+      "done_at": "2026-12-06",
+      "published_slug": "food-manufacturing-shipment-amount-prefecture-gap"
     },
     {
       "topicKey": "gap-waste-recycling-rate",
@@ -1266,8 +1284,10 @@
       "suggestedTitle": "ごみのリサイクルが多い県はどこ",
       "combinedScore": 0.327,
       "lane": "must-write",
-      "status": "pending",
-      "priority": 39
+      "status": "done",
+      "priority": 39,
+      "done_at": "2026-12-06",
+      "published_slug": "waste-recycling-rate-prefecture-gap"
     },
     {
       "topicKey": "gap-abortion-rate",
@@ -1320,8 +1340,10 @@
       "suggestedTitle": "客室稼働が多い県はどこ",
       "combinedScore": 0.325,
       "lane": "must-write",
-      "status": "pending",
-      "priority": 41
+      "status": "done",
+      "priority": 41,
+      "done_at": "2026-12-06",
+      "published_slug": "room-utilization-rate-prefecture-gap"
     },
     {
       "topicKey": "gap-road-tunnel-diagnosed-count",
@@ -1347,8 +1369,10 @@
       "suggestedTitle": "道路トンネルの診断済総が多い県はどこ",
       "combinedScore": 0.324,
       "lane": "must-write",
-      "status": "pending",
-      "priority": 42
+      "status": "done",
+      "priority": 42,
+      "done_at": "2026-12-06",
+      "published_slug": "road-tunnel-diagnosed-count-prefecture-gap"
     },
     {
       "topicKey": "migration-13000",
@@ -1973,8 +1997,10 @@
       "suggestedTitle": "平均貯蓄が多い県はどこ",
       "combinedScore": 0.556,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 58
+      "status": "done",
+      "priority": 58,
+      "done_at": "2026-12-06",
+      "published_slug": "avg-savings-rate-worker-households-prefecture-gap"
     },
     {
       "topicKey": "gap-university-professor-annual-income",
@@ -2000,8 +2026,10 @@
       "suggestedTitle": "大学教授の平均年収が多い県はどこ",
       "combinedScore": 0.55,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 59
+      "status": "done",
+      "priority": 59,
+      "done_at": "2026-12-06",
+      "published_slug": "university-professor-annual-income-prefecture-gap"
     },
     {
       "topicKey": "gap-per-taxpayer-income",
@@ -2054,8 +2082,10 @@
       "suggestedTitle": "大学准教授の平均年収が多い県はどこ",
       "combinedScore": 0.546,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 61
+      "status": "done",
+      "priority": 61,
+      "done_at": "2026-12-06",
+      "published_slug": "associate-professor-annual-income-prefecture-gap"
     },
     {
       "topicKey": "gap-per-taxpayer-taxable-income",
@@ -2081,8 +2111,10 @@
       "suggestedTitle": "課税対象所得が多い県はどこ",
       "combinedScore": 0.544,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 62
+      "status": "done",
+      "priority": 62,
+      "done_at": "2026-12-06",
+      "published_slug": "per-taxpayer-taxable-income-prefecture-gap"
     },
     {
       "topicKey": "gap-gini-coefficient-disposable-income",
@@ -2162,8 +2194,10 @@
       "suggestedTitle": "中華そば消費量 日本一はどこ",
       "combinedScore": 0.538,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 65
+      "status": "done",
+      "priority": 65,
+      "done_at": "2026-12-06",
+      "published_slug": "ramen-dining-consumption-expenditure-prefecture-gap"
     },
     {
       "topicKey": "gap-nursery-teacher-annual-income",
@@ -2189,8 +2223,10 @@
       "suggestedTitle": "保育士の平均年収が多い県はどこ",
       "combinedScore": 0.534,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 66
+      "status": "done",
+      "priority": 66,
+      "done_at": "2026-12-06",
+      "published_slug": "nursery-teacher-annual-income-prefecture-gap"
     },
     {
       "topicKey": "gap-architect-annual-income",
@@ -2216,8 +2252,10 @@
       "suggestedTitle": "建築技術者の平均年収が多い県はどこ",
       "combinedScore": 0.526,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 67
+      "status": "done",
+      "priority": 67,
+      "done_at": "2026-12-06",
+      "published_slug": "architect-annual-income-prefecture-gap"
     },
     {
       "topicKey": "migration-17000",
@@ -2271,8 +2309,10 @@
       "suggestedTitle": "転出者が多い県はどこ",
       "combinedScore": 0.523,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 68
+      "status": "done",
+      "priority": 68,
+      "done_at": "2026-12-06",
+      "published_slug": "japanese-movers-out-prefecture-gap"
     },
     {
       "topicKey": "gap-designer-annual-income",
@@ -2298,8 +2338,10 @@
       "suggestedTitle": "デザイナーの平均年収が多い県はどこ",
       "combinedScore": 0.521,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 69
+      "status": "done",
+      "priority": 69,
+      "done_at": "2026-12-06",
+      "published_slug": "designer-annual-income-prefecture-gap"
     },
     {
       "topicKey": "gap-auto-mechanic-annual-income",
@@ -2325,8 +2367,10 @@
       "suggestedTitle": "自動車整備が多い県はどこ",
       "combinedScore": 0.52,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 70
+      "status": "done",
+      "priority": 70,
+      "done_at": "2026-12-06",
+      "published_slug": "auto-mechanic-annual-income-prefecture-gap"
     },
     {
       "topicKey": "gap-midwife-annual-income",
@@ -2352,8 +2396,10 @@
       "suggestedTitle": "助産師の平均年収が多い県はどこ",
       "combinedScore": 0.518,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 71
+      "status": "done",
+      "priority": 71,
+      "done_at": "2026-12-06",
+      "published_slug": "midwife-annual-income-prefecture-gap"
     },
     {
       "topicKey": "gap-security-guard-annual-income",
@@ -2379,8 +2425,10 @@
       "suggestedTitle": "警備員の平均年収が多い県はどこ",
       "combinedScore": 0.518,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 72
+      "status": "done",
+      "priority": 72,
+      "done_at": "2026-12-06",
+      "published_slug": "security-guard-annual-income-prefecture-gap"
     },
     {
       "topicKey": "gap-taxable-income-total",
@@ -2433,8 +2481,10 @@
       "suggestedTitle": "転入者が多い県はどこ",
       "combinedScore": 0.505,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 74
+      "status": "done",
+      "priority": 74,
+      "done_at": "2026-12-06",
+      "published_slug": "japanese-movers-in-prefecture-gap"
     },
     {
       "topicKey": "finance-gap-13000",
@@ -2483,8 +2533,10 @@
       "suggestedTitle": "日本人旅行者の県内消費消費量 日本一はどこ",
       "combinedScore": 0.398,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 76
+      "status": "done",
+      "priority": 76,
+      "done_at": "2026-12-06",
+      "published_slug": "domestic-travel-consumption-by-destination-prefecture-gap"
     },
     {
       "topicKey": "finance-gap-04000",
@@ -2750,8 +2802,10 @@
       "suggestedTitle": "消費支出総消費量 日本一はどこ",
       "combinedScore": 0.337,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 85
+      "status": "done",
+      "priority": 85,
+      "done_at": "2026-12-06",
+      "published_slug": "consumption-expenditure-total-prefecture-gap"
     },
     {
       "topicKey": "gap-commuter-ratio-from-other-municipalities",
@@ -2777,8 +2831,10 @@
       "suggestedTitle": "他市区町村からの通勤者が多い県はどこ",
       "combinedScore": 0.337,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 86
+      "status": "done",
+      "priority": 86,
+      "done_at": "2026-12-06",
+      "published_slug": "commuter-ratio-from-other-municipalities-prefecture-gap"
     },
     {
       "topicKey": "finance-gap-44000",
@@ -2994,8 +3050,10 @@
       "suggestedTitle": "脳梗塞による死亡者が多い県はどこ",
       "combinedScore": 0.322,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 93
+      "status": "done",
+      "priority": 93,
+      "done_at": "2026-12-06",
+      "published_slug": "deaths-cerebral-infarction-per-100k-prefecture-gap"
     },
     {
       "topicKey": "gap-marine-fishery-aquaculture-output-value",
@@ -3021,8 +3079,10 @@
       "suggestedTitle": "海面漁業が多い県はどこ",
       "combinedScore": 0.322,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 94
+      "status": "done",
+      "priority": 94,
+      "done_at": "2026-12-06",
+      "published_slug": "marine-fishery-aquaculture-output-value-prefecture-gap"
     },
     {
       "topicKey": "finance-gap-05000",
@@ -3123,8 +3183,10 @@
       "suggestedTitle": "ヘアカラーリング剤消費量 日本一はどこ",
       "combinedScore": 0.306,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 96
+      "status": "done",
+      "priority": 96,
+      "done_at": "2026-12-06",
+      "published_slug": "hair-coloring-consumption-expenditure-prefecture-gap"
     },
     {
       "topicKey": "gap-hamburg-steak-consumption-expenditure",
@@ -3150,8 +3212,10 @@
       "suggestedTitle": "ハンバーグ消費量 日本一はどこ",
       "combinedScore": 0.302,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 97
+      "status": "done",
+      "priority": 97,
+      "done_at": "2026-12-06",
+      "published_slug": "hamburg-steak-consumption-expenditure-prefecture-gap"
     },
     {
       "topicKey": "gap-other-soy-products-consumption-expenditure",
@@ -3177,8 +3241,10 @@
       "suggestedTitle": "他の大豆製品消費量 日本一はどこ",
       "combinedScore": 0.298,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 98
+      "status": "done",
+      "priority": 98,
+      "done_at": "2026-12-06",
+      "published_slug": "other-soy-products-consumption-expenditure-prefecture-gap"
     },
     {
       "topicKey": "gap-soy-products-group-consumption-expenditure",
@@ -3204,8 +3270,10 @@
       "suggestedTitle": "大豆加工品消費量 日本一はどこ",
       "combinedScore": 0.298,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 99
+      "status": "done",
+      "priority": 99,
+      "done_at": "2026-12-06",
+      "published_slug": "soy-products-group-consumption-expenditure-prefecture-gap"
     },
     {
       "topicKey": "gap-eggs-group-consumption-quantity",
@@ -3231,8 +3299,10 @@
       "suggestedTitle": "卵消費量消費量 日本一はどこ",
       "combinedScore": 0.287,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 100
+      "status": "done",
+      "priority": 100,
+      "done_at": "2026-12-06",
+      "published_slug": "eggs-group-consumption-quantity-prefecture-gap"
     },
     {
       "topicKey": "gap-yakitori-consumption-expenditure",
@@ -3258,8 +3328,10 @@
       "suggestedTitle": "やきとり消費量 日本一はどこ",
       "combinedScore": 0.287,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 101
+      "status": "done",
+      "priority": 101,
+      "done_at": "2026-12-06",
+      "published_slug": "yakitori-consumption-expenditure-prefecture-gap"
     },
     {
       "topicKey": "gap-umbrella-consumption-quantity",
@@ -3312,8 +3384,10 @@
       "suggestedTitle": "バス代消費量 日本一はどこ",
       "combinedScore": 0.283,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 103
+      "status": "done",
+      "priority": 103,
+      "done_at": "2026-12-06",
+      "published_slug": "bus-fare-consumption-expenditure-prefecture-gap"
     },
     {
       "topicKey": "gap-household-survey-consumption-expenditure",
@@ -3339,8 +3413,10 @@
       "suggestedTitle": "全国家計構造調査の消費支出消費量 日本一はどこ",
       "combinedScore": 0.283,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 104
+      "status": "done",
+      "priority": 104,
+      "done_at": "2026-12-06",
+      "published_slug": "household-survey-consumption-expenditure-prefecture-gap"
     },
     {
       "topicKey": "gap-orange-consumption-quantity",
@@ -3366,8 +3442,10 @@
       "suggestedTitle": "オレンジ消費量 日本一はどこ",
       "combinedScore": 0.277,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 105
+      "status": "done",
+      "priority": 105,
+      "done_at": "2026-12-06",
+      "published_slug": "orange-consumption-quantity-prefecture-gap"
     },
     {
       "topicKey": "finance-gap-17000",
