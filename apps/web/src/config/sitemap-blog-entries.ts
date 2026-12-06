@@ -6,8 +6,8 @@
  * ビルド時は R2 に到達できないため、sitemap.ts はこの git 定数を読む。
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
- * 最終生成日: 2026-12-01
- * 件数: blog 863 / tag 73 / survey 149
+ * 最終生成日: 2026-12-06
+ * 件数: blog 874 / tag 73 / survey 149
  */
 
 export interface SitemapBlogEntry {
@@ -67,6 +67,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "avg-salary-admin-prefecture-prefecture-gap", lastModified: "2026-08-30" },
   { slug: "avg-salary-police-prefecture-prefecture-gap", lastModified: "2026-08-31" },
   { slug: "avg-salary-police-prefecture-vs-community-sports-facility", lastModified: "2026-10-28" },
+  { slug: "avg-savings-rate-worker-households-prefecture-gap", lastModified: "2026-12-06" },
   { slug: "bacon-consumption-expenditure-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "banana-consumption-quantity", lastModified: "2026-06-21" },
   { slug: "bank-deposit-balance-shikoku-anomaly", lastModified: "2026-05-29" },
@@ -227,6 +228,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "dual-income-house-size", lastModified: "2026-08-28" },
   { slug: "dual-income-household-ratio-vs-elderly-on-public-assistance", lastModified: "2026-10-28" },
   { slug: "dual-income-household-ratio-vs-floor-area-per-dwelling-owner", lastModified: "2026-08-03" },
+  { slug: "dual-income-household-ratio-vs-persons-on-public-assistance", lastModified: "2026-12-06" },
   { slug: "dual-income-household-ratio-vs-public-assistance-housing", lastModified: "2026-08-15" },
   { slug: "dual-income-household-ratio-vs-public-assistance-medical", lastModified: "2026-10-28" },
   { slug: "dual-income-household-ratio-vs-rooms-per-dwelling", lastModified: "2026-08-14" },
@@ -251,6 +253,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "elementary-school-teachers-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "emergency-hospital-general-clinic-count-per-100k-prefecture", lastModified: "2026-10-28" },
   { slug: "employed-people-ratio-primary-prefecture-gap", lastModified: "2026-10-28" },
+  { slug: "employed-people-ratio-primary-vs-per-taxpayer-taxable-income", lastModified: "2026-12-06" },
   { slug: "energy-consumption-structure-shift", lastModified: "2026-03-06" },
   { slug: "energy-infrastructure-gas-electricity", lastModified: "2026-03-06" },
   { slug: "engel-coefficient-living-standard-myth", lastModified: "2026-11-09" },
@@ -351,8 +354,10 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "grilled-eel-consumption-expenditure-prefecture-gap", lastModified: "2026-08-29" },
   { slug: "gunma-food-culture", lastModified: "2026-07-10" },
   { slug: "habitable-area-land-use", lastModified: "2026-03-09" },
+  { slug: "hair-coloring-consumption-expenditure-prefecture-gap", lastModified: "2026-12-06" },
   { slug: "half-population-elderly-municipalities", lastModified: "2026-07-16" },
   { slug: "hama-ura-tsu-coastal-place-names", lastModified: "2026-07-17" },
+  { slug: "hamburg-steak-consumption-expenditure-prefecture-gap", lastModified: "2026-12-06" },
   { slug: "hamburger-consumption-expenditure-prefecture-gap", lastModified: "2026-09-01" },
   { slug: "health-life-expectancy-structure", lastModified: "2026-03-06" },
   { slug: "health-supplements-group-consumption-expenditure-prefecture", lastModified: "2026-11-04" },
@@ -400,6 +405,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "inbound-overnight-guests-prefecture", lastModified: "2026-05-29" },
   { slug: "inbound-overnight-regional-gap", lastModified: "2026-03-06" },
   { slug: "inbound-overnight-stay-concentration", lastModified: "2026-03-06" },
+  { slug: "inbound-travel-consumption-by-destination-prefecture-gap", lastModified: "2026-12-06" },
   { slug: "income-1000man-which-prefecture", lastModified: "2026-06-02" },
   { slug: "income-quintile-alcohol", lastModified: "2026-07-11" },
   { slug: "income-quintile-appliance", lastModified: "2026-07-11" },
@@ -566,6 +572,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "nuclear-power-plant-count-prefecture-gap", lastModified: "2026-09-01" },
   { slug: "nurse-income-prefecture-gap", lastModified: "2026-06-13" },
   { slug: "nursery-shortage-urban-prefecture", lastModified: "2026-11-23" },
+  { slug: "nursery-teacher-annual-income-prefecture-gap", lastModified: "2026-12-06" },
   { slug: "nursing-care-shortage-2040", lastModified: "2026-03-04" },
   { slug: "occupation-income-gap-pilot-vs-careworker", lastModified: "2026-03-29" },
   { slug: "oils-seasonings-group-consumption-expenditure-prefecture-gap", lastModified: "2026-11-04" },
@@ -673,6 +680,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "purchasing-power-adjusted", lastModified: "2026-03-06" },
   { slug: "railway-station-count-prefecture-gap", lastModified: "2026-08-30" },
   { slug: "railway-theme-overview", lastModified: "2026-08-30" },
+  { slug: "ramen-dining-consumption-expenditure-prefecture-gap", lastModified: "2026-12-06" },
   { slug: "real-disposable-income-reversal", lastModified: "2026-07-20" },
   { slug: "real-disposable-income-vs-per-capita-social-welfare", lastModified: "2026-08-30" },
   { slug: "real-disposable-income-vs-taxpayer-ratio-per-pref-resident", lastModified: "2026-08-29" },
@@ -798,6 +806,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "tokyo-food-culture", lastModified: "2026-07-10" },
   { slug: "toothbrush-consumption-expenditure-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "toothpaste-consumption-expenditure-prefecture-gap", lastModified: "2026-10-28" },
+  { slug: "total-population-prefecture-gap", lastModified: "2026-12-06" },
   { slug: "tottori-food-culture", lastModified: "2026-07-10" },
   { slug: "towns-villages-larger-than-cities", lastModified: "2026-07-16" },
   { slug: "toyama-food-culture", lastModified: "2026-07-10" },
@@ -834,6 +843,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "university-advancement-capacity", lastModified: "2026-03-09" },
   { slug: "university-advancement-rate-definitions", lastModified: "2026-11-09" },
   { slug: "university-new-graduates-unemployment-rate-prefecture-gap", lastModified: "2026-08-30" },
+  { slug: "university-professor-annual-income-prefecture-gap", lastModified: "2026-12-06" },
   { slug: "unmarried-rate-40years-crisis", lastModified: "2026-03-06" },
   { slug: "urban-parks-green-infrastructure", lastModified: "2026-03-06" },
   { slug: "utilities-expenditure-total-prefecture-gap", lastModified: "2026-11-04" },
@@ -880,6 +890,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "working-hours-overtime-gap", lastModified: "2026-06-02" },
   { slug: "workplace-accident-regional-map", lastModified: "2026-03-09" },
   { slug: "yakiniku-spending-prefecture-gap", lastModified: "2026-05-31" },
+  { slug: "yakitori-consumption-expenditure-prefecture-gap", lastModified: "2026-12-06" },
   { slug: "yamagata-food-culture", lastModified: "2026-07-10" },
   { slug: "yamaguchi-food-culture", lastModified: "2026-07-10" },
   { slug: "yamanashi-food-culture", lastModified: "2026-07-10" },
