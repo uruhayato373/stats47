@@ -330,7 +330,7 @@ export function buildPlans(source, views, options) {
         ...(options.products ? [] : article.publishedLinkRepairs || []),
         ...(options.repairRedirects ? liveRepair.repairs : []),
         ...(options.slug === article.key
-          ? options.removeNoteIds.map((noteId) => ({ mode: "remove-deleted-note", noteId, fromUrl: `https://note.com/stats47/n/${noteId}` }))
+          ? (options.removeNoteIds ?? []).map((noteId) => ({ mode: "remove-deleted-note", noteId, fromUrl: `https://note.com/stats47/n/${noteId}` }))
           : []),
         // あるべき商品カード状態を常に計算し、公開済み本文との差分だけを直す。
         // catalog へ記事ごとに手書きしない (是正対象は productTarget を持つ記事すべて)。
