@@ -580,7 +580,8 @@ jobs:
       - name: 🤖 Review screenshots (Claude・読み取り専用)
         id: review
         if: always() && hashFiles('.local/ci/page-quality/review-input.json') != ''
-        # 代表URL 12 件 + データの型の違い (variants) 8 件 = 約 20 ページ。2026-09-23 の試行は 11 ページで 73 回のやり取り
+        # 代表URL 12 件 + データの型の違い (variants) 8 件 = 約 20 ページ。2026-09-23 の試行は 11 ページで 73 回のやり取り。
+        # 2026-12-05 は 214 回で上限 200 を超えて落ちたので 300 にした
         timeout-minutes: 30
         uses: anthropics/claude-code-base-action@6755bea638d102f3666ab5ef00ea7077fbfc5380 # Claude Code v2.1.287 (base-action main 2026-10-01。sonnet / opus の別名が 5.5 に解決される版)
         env:
@@ -594,7 +595,7 @@ jobs:
             --model sonnet
             --json-schema '{"type":"object","properties":{"status":{"type":"string","enum":["reviewed","no-issues","blocked"]},"summary":{"type":"string","minLength":10,"maxLength":800},"findings":{"type":"array","maxItems":20,"items":{"type":"object","properties":{"template":{"type":"string"},"device":{"type":"string","enum":["mobile-390","tablet-768","desktop-1440"]},"severity":{"type":"string","enum":["high","medium","low"]},"location":{"type":"string","minLength":5},"issue":{"type":"string","minLength":10},"suggestion":{"type":"string","minLength":5}},"required":["template","device","severity","location","issue","suggestion"],"additionalProperties":false}}},"required":["status","summary","findings"],"additionalProperties":false}'
             --effort ${{ env.CLAUDE_EFFORT }}
-            --max-turns 200
+            --max-turns 300
             --no-session-persistence
             --setting-sources project
             --permission-mode dontAsk
@@ -649,7 +650,17 @@ jobs:
             exit 0
           fi
           git commit -m "chore(page-quality): weekly full audit $(date -u +%Y-%m-%d) [skip ci]"
-          git pull --rebase origin develop
+          # 起票したカードの backlog.md は、その間に週次レビューなどが同じファイルを変えると衝突する (2026-12-05 に落ちた)。
+          # 衝突が backlog.md だけならカード単位の 3 方向マージで解き、解けなければ rebase を戻して落とす (fetch-metrics-weekly と同じ)
+          if ! git pull --rebase origin develop; then
+            if node .claude/scripts/management/resolve-backlog-conflict.mjs; then
+              GIT_EDITOR=true git rebase --continue
+            else
+              git rebase --abort
+              echo "::error::rebase の衝突を解けなかった (backlog.md の同じカードの両側の変更か、ほかのファイルの衝突)"
+              exit 1
+            fi
+          fi
           git push origin develop
 
       - name: 🚨 Open issue on regressions

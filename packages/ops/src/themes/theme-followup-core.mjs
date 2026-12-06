@@ -30,12 +30,12 @@ export function planFollowup(experiments, today, force = false) {
   };
 }
 
+// 章に何が描かれるかは地域の観測値で決まる (観測の少ない指標は出さない・同じ指標だけの図はカードの推移に畳む・
+// 内訳の図と同じ指標だけのカードは出さない。ThemeMetricsDashboard)。カタログから枚数を予測すると描き方の決まりを
+// 写すことになるので、描かれた章が空でないことだけを確かめる。埋め込みの章を持つ章は部品の形が違い、
+// 地域によって出さないもの (家計の世帯区分別は全国だけ) もあるので、空・不在を所見にしない
 export function expectedSectionPanels(catalog, section) {
-  const groups = section.metricGroupKeys.map((key) =>
-    catalog.metricGroups?.find((group) => group.key === key)
-  );
-  // 年を固定した県別の比較表は 2026-10-31 に撤去した (県の比較はランキングのページ)。章のカードはすべて指標カード
-  return { expectedCards: groups.filter(Boolean).length };
+  return { mayBeEmpty: (section.embeddedSectionKeys ?? []).length > 0 };
 }
 
 export function runtimeFindings(r) {
@@ -49,13 +49,11 @@ export function runtimeFindings(r) {
   )
     findings.push('invalid-heading');
   for (const s of r.sections ?? [])
-    if (s.count !== 1) findings.push(`section:${s.key}:${s.count}`);
+    if (s.count !== 1 && !(s.mayBeEmpty && s.count === 0))
+      findings.push(`section:${s.key}:${s.count}`);
   for (const s of r.sections ?? [])
-    if (s.expectedCards !== undefined && s.cards !== s.expectedCards)
-      findings.push(`section-cards:${s.key}:${s.cards}/${s.expectedCards}`);
-  for (const key of r.expectedChartKeys ?? [])
-    if (!(r.charts ?? []).some((c) => c.key === key))
-      findings.push(`missing-chart:${key}`);
+    if (s.count === 1 && !s.mayBeEmpty && s.cards === 0)
+      findings.push(`section-empty:${s.key}`);
   for (const c of r.cards ?? [])
     if (c.state !== 'ready') findings.push(`card:${c.state}`);
   for (const c of r.charts ?? []) {
