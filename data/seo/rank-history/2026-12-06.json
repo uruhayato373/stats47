@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "siteUrl": "sc-domain:stats47.jp",
+  "asOf": "2026-12-06",
+  "generatedAt": "2026-12-06T03:02:39.575Z",
+  "limitations": [
+    "GSC reports average position, not a universal SERP rank.",
+    "Anonymous and omitted query rows are unknown, never rank zero."
+  ],
+  "current": {
+    "period": {
+      "periodStart": "2026-11-27",
+      "periodEnd": "2026-12-03",
+      "windowDays": 7
+    },
+    "dataState": "final",
+    "coverage": {
+      "status": "complete",
+      "missingDates": [],
+      "presentCount": 7,
+      "expectedCount": 7
+    },
+    "excludedNonCanonicalRows": 1216,
+    "rows": [
+      {
+        "keyword": "住みやすい県ランキング",
+        "targetPath": "/blog/livable-prefecture-composite-ranking",
+        "rank": 5.541062801932367,
+        "impressions": 207,
+        "clicks": 5
+      },
+      {
+        "keyword": "外国人",
+        "targetPath": "/blog/foreign-residents-diversity-map",
+        "rank": 3.3703703703703702,
+        "impressions": 27,
+        "clicks": 1
+      },
+      {
+        "keyword": "2023年現在 銭湯の数が人口比で最も多い都道府県はどこ",
+        "targetPath": "/blog/public-bath-count-per-100k-prefecture-gap",
+        "rank": 8.673684210526316,
+        "impressions": 95,
+        "clicks": 0
+      },
+      {
+        "keyword": "2023年現在 銭湯の数が人口比で最も多い都道府県はどこ",
+        "targetPath": "/ranking/public-bath-count",
+        "rank": 6.509433962264151,
+        "impressions": 159,
+        "clicks": 0
+      },
+      {
+        "keyword": "中2男子 平均身長",
+        "targetPath": "/blog/middle-school-height-east-west-puzzle",
+        "rank": 6.55,
+        "impressions": 20,
+        "clicks": 0
+      },
+      {
+        "keyword": "全国の公衆電話の数",
+        "targetPath": "/blog/public-phone-count",
+        "rank": 10,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "全国の公衆電話の数",
+        "targetPath": "/blog/public-phone-count-prefecture-gap",
+        "rank": 4,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "全国の公衆電話の数",
+        "targetPath": "/ranking/public-phone-count",
+        "rank": 5,
+        "impressions": 3,
+        "clicks": 0
+      },
+      {
+        "keyword": "全国の公衆電話の数",
+        "targetPath": "/ranking/public-phone-count-per-1000",
+        "rank": 4,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "外国人",
+        "targetPath": "/ranking/inbound-visitors-by-destination",
+        "rank": 13,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "村より大きいのは",
+        "targetPath": "/blog/towns-villages-larger-than-cities",
+        "rank": 9.791878172588833,
+        "impressions": 394,
+        "clicks": 0
+      },
+      {
+        "keyword": "漁港が多い県",
+        "targetPath": "/ranking/fishing-port-count-by-type",
+        "rank": 8,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "道の駅多い県",
+        "targetPath": "/blog/roadside-station-count-prefecture-gap",
+        "rank": 9.333333333333334,
+        "impressions": 3,
+        "clicks": 0
+      },
+      {
+        "keyword": "阿波市 人口",
+        "targetPath": "/areas/36000/cities/36206",
+        "rank": 10.2,
+        "impressions": 5,
+        "clicks": 0
+      },
+      {
+        "keyword": "高校2年生 平均身長",
+        "targetPath": "/blog/avg-height-high-school-2nd-male",
+        "rank": 8.575757575757576,
+        "impressions": 33,
+        "clicks": 0
+      },
+      {
+        "keyword": "高校2年生 平均身長",
+        "targetPath": "/ranking/avg-height-high-school-2nd-male",
+        "rank": 10.909090909090908,
+        "impressions": 11,
+        "clicks": 0
+      }
+    ]
+  },
+  "previous": {
+    "period": {
+      "periodStart": "2026-11-20",
+      "periodEnd": "2026-11-26",
+      "windowDays": 7
+    },
+    "dataState": "final",
+    "coverage": {
+      "status": "complete",
+      "missingDates": [],
+      "presentCount": 7,
+      "expectedCount": 7
+    },
+    "excludedNonCanonicalRows": 1337,
+    "rows": [
+      {
+        "keyword": "住みやすい県ランキング",
+        "targetPath": "/blog/livable-prefecture-composite-ranking",
+        "rank": 3.492857142857143,
+        "impressions": 140,
+        "clicks": 1
+      },
+      {
+        "keyword": "2023年現在 銭湯の数が人口比で最も多い都道府県はどこ",
+        "targetPath": "/blog/public-bath-count-per-100k-prefecture-gap",
+        "rank": 6.230769230769231,
+        "impressions": 13,
+        "clicks": 0
+      },
+      {
+        "keyword": "2023年現在 銭湯の数が人口比で最も多い都道府県はどこ",
+        "targetPath": "/ranking/public-bath-count",
+        "rank": 7,
+        "impressions": 5,
+        "clicks": 0
+      },
+      {
+        "keyword": "2023年現在 銭湯の数が人口比で最も多い都道府県はどこ",
+        "targetPath": "/ranking/public-bath-count-per-100k",
+        "rank": 5.428571428571429,
+        "impressions": 7,
+        "clicks": 0
+      },
+      {
+        "keyword": "中2男子 平均身長",
+        "targetPath": "/blog/middle-school-height-east-west-puzzle",
+        "rank": 6.7,
+        "impressions": 20,
+        "clicks": 0
+      },
+      {
+        "keyword": "全国の公衆電話の数",
+        "targetPath": "/ranking/public-phone-count",
+        "rank": 3.3333333333333335,
+        "impressions": 3,
+        "clicks": 0
+      },
+      {
+        "keyword": "公衆電話の数 日本",
+        "targetPath": "/blog/public-phone-count",
+        "rank": 8,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "公衆電話の数 日本",
+        "targetPath": "/ranking/public-phone-count",
+        "rank": 7,
+        "impressions": 2,
+        "clicks": 0
+      },
+      {
+        "keyword": "外国人",
+        "targetPath": "/blog/foreign-residents-diversity-map",
+        "rank": 3,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "外国人",
+        "targetPath": "/ranking/inbound-visitors-by-destination",
+        "rank": 10,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "漁港が多い県",
+        "targetPath": "/ranking/fishing-port-count-by-type",
+        "rank": 9,
+        "impressions": 3,
+        "clicks": 0
+      },
+      {
+        "keyword": "漁港が多い県",
+        "targetPath": "/ranking/fishing-port-count-ksj",
+        "rank": 8.333333333333332,
+        "impressions": 3,
+        "clicks": 0
+      },
+      {
+        "keyword": "道の駅多い県",
+        "targetPath": "/blog/roadside-station-count-prefecture-gap",
+        "rank": 4.333333333333334,
+        "impressions": 3,
+        "clicks": 0
+      },
+      {
+        "keyword": "金沢市 人口",
+        "targetPath": "/areas/17000/cities/17201",
+        "rank": 39,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "阿波市 人口",
+        "targetPath": "/areas/36000/cities/36206",
+        "rank": 10.636363636363637,
+        "impressions": 11,
+        "clicks": 0
+      },
+      {
+        "keyword": "高校2年生 平均身長",
+        "targetPath": "/blog/avg-height-high-school-2nd-male",
+        "rank": 8.173076923076923,
+        "impressions": 52,
+        "clicks": 0
+      },
+      {
+        "keyword": "高校2年生 平均身長",
+        "targetPath": "/ranking/avg-height-high-school-2nd-male",
+        "rank": 11,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "鳥取市 人口",
+        "targetPath": "/areas/31000/cities/31201",
+        "rank": 10,
+        "impressions": 1,
+        "clicks": 0
+      }
+    ]
+  }
+}
