@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "period": {
-    "periodStart": "2026-11-26",
-    "periodEnd": "2026-12-02",
+    "periodStart": "2026-11-27",
+    "periodEnd": "2026-12-03",
     "windowDays": 7
   },
-  "inputHash": "949bb7d2cf3b7686c877ff2751c063bac4cdf5183ea069ee4dab79acf7594370",
+  "inputHash": "db5ea7badc22a74f635f05cc8ce04bf816b528c5b7233248357c01cd1ace6708",
   "movements": [
     {
-      "keyword": "地方自治体営業 会社 実績",
-      "targetPath": "/municipalities/ranking/other-services-private-sales",
-      "before": 79,
-      "after": 5,
-      "beforeImpressions": 2,
-      "impressions": 1,
-      "change": 74
-    },
-    {
-      "keyword": "空き家 件数",
-      "targetPath": "/municipalities/themes/living-housing",
-      "before": 77,
-      "after": 8,
+      "keyword": "インバウンド 伸び 率 都 道府県",
+      "targetPath": "/survey/inbound-consumption-survey",
+      "before": 92,
+      "after": 20,
       "beforeImpressions": 1,
       "impressions": 1,
-      "change": 69
+      "change": 72
+    },
+    {
+      "keyword": "高校の数",
+      "targetPath": "/ranking/high-school-count",
+      "before": 1,
+      "after": 68,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": -67
     },
     {
       "keyword": "和歌山県 平均年収",
@@ -45,13 +45,31 @@
       "change": 61.5
     },
     {
-      "keyword": "隠岐の島 人口",
-      "targetPath": "/areas/32000/cities/32528",
-      "before": 83,
-      "after": 22,
+      "keyword": "地方自治体営業 会社 実績",
+      "targetPath": "/municipalities/ranking/other-services-private-sales",
+      "before": 79,
+      "after": 19,
+      "beforeImpressions": 2,
+      "impressions": 2,
+      "change": 60
+    },
+    {
+      "keyword": "マグロの漁獲量",
+      "targetPath": "/ranking/fishery-species-catch-tuna",
+      "before": 1,
+      "after": 59,
       "beforeImpressions": 1,
       "impressions": 1,
-      "change": 61
+      "change": -58
+    },
+    {
+      "keyword": "福岡県 不動産 売買 価格",
+      "targetPath": "/areas/40000/land-property-market",
+      "before": 58,
+      "after": 1,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": 57
     },
     {
       "keyword": "高齢 化 率 都 道府県",
@@ -63,33 +81,6 @@
       "change": -55
     },
     {
-      "keyword": "全国 小学校の数",
-      "targetPath": "/municipalities/ranking/elementary-school-count",
-      "before": 9,
-      "after": 63,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": -54
-    },
-    {
-      "keyword": "大崎市人口",
-      "targetPath": "/areas/04000/cities/04215",
-      "before": 67,
-      "after": 13,
-      "beforeImpressions": 1,
-      "impressions": 3,
-      "change": 54
-    },
-    {
-      "keyword": "空き家 数",
-      "targetPath": "/municipalities/themes/living-housing",
-      "before": 65,
-      "after": 11,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": 54
-    },
-    {
       "keyword": "注文住宅 シェア",
       "targetPath": "/ranking/new-condo-starts",
       "before": 33.5,
@@ -97,18 +88,27 @@
       "beforeImpressions": 6,
       "impressions": 4,
       "change": -53.25
+    },
+    {
+      "keyword": "日本 高校 数",
+      "targetPath": "/ranking/high-school-count",
+      "before": 8,
+      "after": 61,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": -53
     }
   ],
   "verdicts": [],
   "selected": {
-    "keyword": "村より大きいのは",
-    "targetPath": "/blog/towns-villages-larger-than-cities",
-    "rank": 9.853018372703412,
-    "impressions": 381,
+    "keyword": "2023年現在 銭湯の数が人口比で最も多い都道府県はどこ",
+    "targetPath": "/ranking/public-bath-count",
+    "rank": 6.509433962264151,
+    "impressions": 159,
     "clicks": 0,
     "group": 5,
     "previousMethod": null,
-    "editableFile": null
+    "editableFile": "data/metrics/public-bath-count.ts"
   },
   "observing": [],
   "pendingPublication": [
@@ -181,6 +181,11 @@
       "keyword": "鳥取市 人口",
       "targetPath": "/areas/31000/cities/31201",
       "proposalId": "45351527681-1"
+    },
+    {
+      "keyword": "村より大きいのは",
+      "targetPath": "/blog/towns-villages-larger-than-cities",
+      "proposalId": "47469712876-1"
     }
   ]
 }
