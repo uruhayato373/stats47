@@ -28,10 +28,14 @@ const LOGIN_COMMAND = 'cd ~/stats47 && node .claude/scripts/google-admin/cli.mjs
 /** bootstrap-session.mjs の一時コピーと同じ除外 (ロックとキャッシュを写さない) */
 const COPY_SKIP = /(?:^|\/)(?:Singleton[^/]*|Cache|Code Cache|GPUCache|Crashpad)(?:\/|$)/;
 
-/** 到達した URL から分ける。Search Console に居れば ok、Google のログイン・確認の画面なら auth_required */
+/**
+ * 到達した URL から分ける。Search Console に居れば ok、Google のログイン・確認の画面なら auth_required。
+ * 未ログインで開くと紹介ページ `/search-console/about` に着く (2026-12-06 に一時コピーで確認) ので、これも auth_required。
+ */
 export function classifyLanding(url) {
   const text = String(url ?? '');
   if (/accounts\.google\.com|ServiceLogin|signin\/v2|challenge\//.test(text)) return 'auth_required';
+  if (/^https:\/\/search\.google\.com\/search-console\/about/.test(text)) return 'auth_required';
   if (/^https:\/\/search\.google\.com\/search-console/.test(text)) return 'ok';
   return 'undetermined';
 }

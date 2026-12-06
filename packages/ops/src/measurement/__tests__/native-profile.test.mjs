@@ -67,6 +67,7 @@ test('到達した URL で ok / auth_required / undetermined を分ける', () =
   assert.equal(classifyLanding('https://search.google.com/search-console'), 'ok');
   assert.equal(classifyLanding('https://accounts.google.com/v3/signin/identifier'), 'auth_required');
   assert.equal(classifyLanding('https://accounts.google.com/signin/v2/challenge/pwd'), 'auth_required');
+  assert.equal(classifyLanding('https://search.google.com/search-console/about'), 'auth_required', '未ログインの紹介ページ');
   assert.equal(classifyLanding('about:blank'), 'undetermined');
   assert.equal(classifyLanding(undefined), 'undetermined');
 });

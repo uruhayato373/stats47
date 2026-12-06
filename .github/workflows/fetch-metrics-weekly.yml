@@ -295,8 +295,18 @@ jobs:
             # 素の push は毎日 non-fast-forward で拒否される (2026-07-11〜17 に 7 日連続 fail)。
             # --autostash: 選択 add (state dir のみ) の後に working tree に残る未ステージの
             # 変更 (npm ci 等の副作用) が rebase を止める事象 (2026-07-18 run 29622319874) を回避する。
-            # commit 済みの snapshot と resubmit 側は互いに素なので rebase は常にクリーン。
-            git pull --rebase --autostash origin develop
+            # backlog.md (判断が要る是正をカードにした差分) は、その間に週次レビューなどが同じファイルを変えると衝突する
+            # (2026-11-28・12-05 の 2 週続けて「Commit results」が落ち、URL Inspection の記録が欠けた)。
+            # 衝突が backlog.md だけならカード単位の 3 方向マージで解き、解けなければ rebase を戻して落とす。
+            if ! git pull --rebase --autostash origin develop; then
+              if node .claude/scripts/management/resolve-backlog-conflict.mjs; then
+                GIT_EDITOR=true git rebase --continue
+              else
+                git rebase --abort
+                echo "::error::rebase の衝突を解けなかった (backlog.md の同じカードの両側の変更か、ほかのファイルの衝突)"
+                exit 1
+              fi
+            fi
             # 投稿/計測 state は develop へ commit-back する (main 直推しは branch-workflow 違反。2026-08-16 是正)
             git push origin develop
           fi
