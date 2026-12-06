@@ -50,12 +50,14 @@ const REASONS = {
 };
 
 /**
- * @param {{ root: string, open?: (profileCopy: string, url: string) => Promise<string> }} options
- *   open は一時コピーを開いて到達した URL を返す (テストで差し替える)
- * @returns {Promise<{ source: 'gsc', status: string, reason: string, clearedStaleLock: boolean, recover?: string }>}
+ * @typedef {{ source: 'gsc', status: string, reason: string, clearedStaleLock: boolean, recover?: string }} GscProbeResult
+ * @param {{ root: string, open?: (profileCopy: string, url: string) => Promise<string>, lockOptions?: { host?: string, isAlive?: (pid: number) => boolean } }} options
+ *   open は一時コピーを開いて到達した URL を返す (テストで差し替える)。lockOptions はロックの判定の差し替え (テスト用)
+ * @returns {Promise<GscProbeResult>}
  */
 export async function probeGscLogin({ root, open = openHeadless, lockOptions = {} }) {
   const profile = join(root, PROFILE);
+  /** @type {(status: keyof typeof REASONS, extra?: { clearedStaleLock?: boolean, reason?: string }) => GscProbeResult} */
   const result = (status, extra = {}) => ({ source: 'gsc', status, reason: REASONS[status], clearedStaleLock: false,
     ...(status === 'ok' ? {} : { recover: LOGIN_COMMAND }), ...extra });
   if (!existsSync(profile)) return result('session_missing');

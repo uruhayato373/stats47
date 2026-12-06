@@ -374,7 +374,13 @@
     "gaxios": {
       "rimraf": "6.1.4"
     },
-    "minimatch@^10": "11.0.9"
+    "minimatch@^10": "11.0.9",
+    "archiver-utils": {
+      "glob": "14.0.7"
+    },
+    "fstream": {
+      "glob": "14.0.7"
+    }
   },
   "packageManager": "npm@10.8.2",
   "engines": {
