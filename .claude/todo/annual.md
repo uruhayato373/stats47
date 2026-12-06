@@ -36,6 +36,17 @@ updated: 2026-11-25
   上位: tuna-consumption-quantity-vs-sex-ratio-total (表示 1,599 の 100%。「マグロ消費量 ランキング」265・順位 6.6)、automotive-industry-transformation-map (812 の 84%。「自動車 生産量 ランキング」140)、alcohol-prefecture-map (1,686 の 58%。「アルコール 消費量 日本 ランキング」343)、public-bath-count-per-100k-prefecture-gap (41%)、roadside-station-count-prefecture-gap (22%。「道の駅 一番多い県」235)、avg-height-high-school-2nd-male (21%。「新潟県 身長 高い理由」308)、municipality-count-prefecture-gap (19%)。
   ずれがほぼ無いのに表示が多くクリックが少ない記事 (middle-school-height-east-west-puzzle 表示 9,057・クリック 4、livable-prefecture-composite-ranking 8,206・56、bonito-catch-prefecture 7,415・32) は語の戻しの対象ではない。
   再現: `node .claude/scripts/metrics/gsc-query.mjs --start 2026-11-01 --end 2026-11-28 --dims page,query --filter 'page*=/blog/' --limit 25000` と本番の記事の本文の照合 (照合は粗い文字の組で、意味の判定ではない)。
+- **切り分けの結果 (2026-12-06・GSC API の日次とページ別・検索語別。窓は P0=10-08〜14 / A=11-05〜11 / B=11-14〜20 / C=11-27〜12-03。GSC の日付は米国太平洋時間)**:
+  - 段差は 12-03 まで続いている (1 日の表示 1.2〜1.6 万・クリック 350〜540)。端末 (スマホ -59%・パソコン -52%) と国 (日本だけ) に偏りは無い。
+  - 段差の前 (W44〜W45) は 3 週間の上振れだった。週の表示は W41〜W42 の 11.4〜11.7 万から W45 の 20.8 万へ増え、W47〜W48 は 9.0〜11.4 万。A→C で失った表示 (ページ別の合計で約 11.9 万) のうち約 8.1 万 (68%) は上振れの戻りで、中身は地域ページ (`/areas/…/cities/…`。「阿波市 人口」のようにクリックがほぼ 0 の検索語の 7〜10 位) 5.5 万とブログ 2.3 万。検索語別では 7〜10 位の表示が 48,346 → 8,575。
+  - 残り約 3.8 万 (32%) は、上振れの前より下がった分。P0 と C の週のクリックは、ブログ 1,382 → 876 (63%)、県のランキング 1,932 → 1,186 (61%)、調査ページ 42 → 26、トップ 46 → 19。市区町村ランキング 223 → 720 と地域ページ 260 → 371 は増えた。減りは広く、ブログの減りは上位 20 記事で 50%。順位は動かず表示だけ減ったページが多い (例: `/ranking/real-disposable-income` 4.8 位 → 5.1 位でクリック 30 → 1)。
+  - 11-14 の重複記事の 301 は段差 (GSC の 11-12〜13) より後で、原因ではない。市のページは 200・index 可・canonical は自身 (Googlebot の UA で確認)。
+- **同じ時期に起きたこと (どちらも事実。どちらが効いたかは未確定)**:
+  - Google: November 2026 core update (開始 11-10・13 日 20 時間) と December 2026 core update (開始 11-24・12-06 時点で継続中)。出典: Google Search Status Dashboard の Ranking の履歴 https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history (2026-12-06 閲覧)。
+  - サイト: 11-11〜13 にブログ・県・市区町村・ランキングの広告の段を AdSense へ入れ替えた (0546cee5c・f1560b2e0・b697b1846・37cf41e12 ほか)。週次の PSI (`data/psi/history.csv`) のスマホの CLS は、19 ページすべてで 11-06 の 0.000〜0.030 から 11-13 に 0.13〜0.33、11-28 と 12-04 は 0.15〜0.47 (19/19 が 0.1 超)。パソコンは 0/19。原因の要素は `ADSENSE-AUTOADS-TOP-CLS-01` (backlog)。
+- **[仮説 1]** 下がった分はコアアップデートによる再評価。**[仮説 2]** スマホの CLS の悪化がその評価に効いた。**検証**: December core update の完了を上の履歴で確かめ、完了から 7 日以上あとの 1 週と 11-03〜11-09 を `node .claude/scripts/metrics/gsc-query.mjs --start <開始> --end <終了> --dims page --limit 25000` で比べる (Google の勧める比べ方: https://developers.google.com/search/docs/appearance/core-updates 2026-12-06 閲覧)。CLS を直した場合は、直した日から 28 日のブログと県のランキングのクリックを P0 と比べる。**判定**: 完了後の週でブログと県のランキングのクリックが P0 の 8 割 (1,106・1,546) を超えれば閉じる。超えなければ、順位が 3 以上落ちたページを内容の見直しの対象に並べる。コアアップデートの継続中は、順位を理由に記事を書き直さない。
+- **再現**: `node .claude/scripts/metrics/gsc-query.mjs --start 2026-08-10 --end 2026-12-03 --dims date --limit 200` (全体)、`--filter 'page*=/blog/'` などで種類別、上の 4 つの窓で `--dims page` と `--dims query`。
+
 ### [STRATEGY-GATE-UNIT-ECONOMICS-01] 商品 pilot の限界利益と工数込み採算を、記録から計算して管理画面に出す
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-10-27] [領域:戦略] [期日:2026-12-28] [待ち:観測]
 

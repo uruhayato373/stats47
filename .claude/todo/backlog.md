@@ -36,6 +36,16 @@ updated: 2026-11-01
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [ADSENSE-AUTOADS-TOP-CLS-01] スマホで自動広告がページの最上部に後から差し込まれ、本文が 432px 下がる (CLS 0.44)
+タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-12-06] [領域:広告] [待ち:判断]
+
+- **観測 (2026-12-06・本番 `/about`・幅 412px・CPU 4 倍・Slow 4G)**: 読み込みから 6.5 秒後に、AdSense の自動広告 (`div.google-auto-placed` の中の `ins.adsbygoogle`・412×412) が見出しの上に入り、h1 が y=100 から y=532 へ下がる。このずれ 1 回で CLS 0.4415。週次の PSI (`data/psi/history.csv`) のスマホは 11-06 まで 0.000〜0.030、11-13 から 19 ページすべてで 0.1 超 (12-04 は 0.15〜0.47)。CLS の目安は 0.1 未満 (https://web.dev/articles/cls 2026-12-06 閲覧)。実利用者の値 (CrUX) は記録が無く未確認。
+- **再現**: chrome-devtools でスマホの画面と UA にして `https://stats47.jp/about` を開き、14 秒待って `PerformanceObserver` の `layout-shift` (buffered) の sources を読む。
+- **収益との関係**: スマホの広告収益は 1,000 PV あたり ¥160 のうち ¥142 が自動広告 (`ADSENSE-DESKTOP-AUTOADS-01` の W47 の数字)。自動広告を全部止める案は採らない。
+- **選択肢 (オーナーの判断・AdSense の管理画面の設定)**: (A) 自動広告の「除外エリア」でページの最上部 (見出しより上) を外す。(B) 自動広告のページ内広告の数を減らす。(C) そのまま。推奨は (A)。アンカー広告と本文の中の自動広告は残る。
+- **完了条件**: 設定を変えた後、同じ手順で `/about`・`/ranking/total-population`・`/blog/telework-gap-tokyo-6x` のスマホの CLS が 0.1 未満になり、次の週次の PSI で 0.1 超が 19 ページ中 0 になる。AdSense の週次の記録でスマホの 1,000 PV あたりの収益の変化を `improvements.md` の施策として観測する (improvement-triage へ引き渡す)。
+- **停止条件**: 管理画面の設定はオーナーが変える。コードで自動広告の要素を隠さない (AdSense の規約に触れるおそれがある)。
+
 ### [UI-FIX-THEME-20261206] UI 是正: theme の週次 UI 検査の指摘 3 件を直す
 
 タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-THEME-20261206.txt] [起票:2026-12-06] [領域:サイト]
