@@ -13,6 +13,8 @@
  *   node .claude/scripts/note/update-published-navigation.mjs --products --check
  *   node .claude/scripts/note/update-published-navigation.mjs --magazine s47-kakei-reading [--commit]
  *     (そのマガジンの無料記事だけに footer を適用。magazine.datasetArticle の有料記事カードもここで付く)
+ *   node .claude/scripts/note/update-published-navigation.mjs --slug <key> --repairs-only --remove-note-ids n0123456789ab,... [--commit]
+ *     (note で削除した記事へのカード・説明段落・リンクを外す。removeDeletedNoteReferences)
  */
 
 import { execFileSync } from "node:child_process";
@@ -62,6 +64,9 @@ function parseArgs(argv) {
   if (magazineIndex >= 0 && !magazine) throw new Error("--magazine <key> を指定してください");
   const check = argv.includes("--check");
   const repairsOnly = argv.includes("--repairs-only");
+  const removeIndex = argv.indexOf("--remove-note-ids");
+  const removeNoteIds = removeIndex >= 0 ? String(argv[removeIndex + 1] || "").split(",").filter(Boolean) : [];
+  if (removeIndex >= 0 && (!removeNoteIds.length || !slug)) throw new Error("--remove-note-ids は ID の一覧と --slug <key> を指定してください");
   if (repairsOnly && !slug) throw new Error("--repairs-only は --slug <key> と同時に指定してください");
   if (check && !products) throw new Error("--check は --products と同時に指定してください");
   const forceRegenerateCards = argv.includes("--force-regenerate-cards");
@@ -87,6 +92,7 @@ function parseArgs(argv) {
     check,
     forceRegenerateCards,
     repairsOnly,
+    removeNoteIds,
     commit: argv.includes("--commit"),
   };
 }
@@ -323,6 +329,9 @@ export function buildPlans(source, views, options) {
       const repairs = [
         ...(options.products ? [] : article.publishedLinkRepairs || []),
         ...(options.repairRedirects ? liveRepair.repairs : []),
+        ...(options.slug === article.key
+          ? (options.removeNoteIds ?? []).map((noteId) => ({ mode: "remove-deleted-note", noteId, fromUrl: `https://note.com/stats47/n/${noteId}` }))
+          : []),
         // あるべき商品カード状態を常に計算し、公開済み本文との差分だけを直す。
         // catalog へ記事ごとに手書きしない (是正対象は productTarget を持つ記事すべて)。
         ...(productUrl && !paidProduct
@@ -667,7 +676,8 @@ async function publishPlan(ctx, plan, before, publicBefore) {
       );
       const repairsOk = plan.repairs.every(
         (repair) => repair.mode === "regenerate-card"
-          || (!includesExactUrl(live.body, repair.fromUrl) && includesExactUrl(live.body, repair.toUrl)),
+          || (repair.mode === "remove-deleted-note" ? !live.body.includes(repair.noteId)
+            : !includesExactUrl(live.body, repair.fromUrl) && includesExactUrl(live.body, repair.toUrl)),
       );
       if (footerOk && repairsOk) break;
       await sleep(1_000);
@@ -691,6 +701,10 @@ async function publishPlan(ctx, plan, before, publicBefore) {
     // 正しさは末尾の bodySignature 完全一致チェックが保証するので、ここでは対象外にする。
     for (const repair of plan.repairs) {
       if (repair.mode === "regenerate-card") continue;
+      if (repair.mode === "remove-deleted-note") {
+        if (live.body.includes(repair.noteId)) throw new Error(`更新後本文に削除済み記事の参照が残る: ${repair.noteId}`);
+        continue;
+      }
       if (includesExactUrl(live.body, repair.fromUrl) || !includesExactUrl(live.body, repair.toUrl)) {
         throw new Error(`更新後本文でリンク修復を確認できません: ${repair.fromUrl}`);
       }

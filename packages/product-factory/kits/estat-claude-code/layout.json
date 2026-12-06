@@ -1,0 +1,18 @@
+{
+  "description": "キットの原本 (このフォルダ) から配布用フォルダへの置き場の対応。build-estat-kit.mjs が読む。原本はリポジトリの中で Claude Code の設定として読まれないよう小文字の名前で置き、ここで買った人向けの名前に置き換える。この表に無いファイル (windows-check.md など) は配布しない。",
+  "files": [
+    ["kit-rules.md", "CLAUDE.md"],
+    ["settings.json", ".claude/settings.json"],
+    ["README.md", "README.md"],
+    ["guide.md", "GUIDE.md"],
+    ["prompts.md", "PROMPTS.md"],
+    ["env.example", ".env.example"],
+    [".gitignore", ".gitignore"],
+    ["input/README.md", "input/README.md"],
+    ["output/.gitkeep", "output/.gitkeep"]
+  ],
+  "directories": [
+    { "from": "skills", "to": ".claude/skills/{name}/SKILL.md" },
+    { "from": "tools", "to": "tools/{file}" }
+  ]
+}

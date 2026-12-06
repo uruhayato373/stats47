@@ -161,6 +161,7 @@ export const OUTSIDE_DATA = [
   { path: "apps/web/regconfig.json", why: "app", note: "画像比較の設定" },
   { path: "packages/types/src/site.json", why: "app", note: "サイトの識別子" },
   { path: "packages/product-factory/src/channels/kindle/kdp-category-tree.json", why: "generated", note: "KDP の分類表の写し" },
+  { path: "packages/product-factory/kits/", why: "app", note: "note で売る設定フォルダの原本 (Claude Code の許可設定など。build-estat-kit.mjs が配布物に組み立てる)" },
   { path: "packages/data-configs/src/registry.ts", why: "generated", note: "data/metrics から作る一覧 (build-registry.ts)" },
   { path: "apps/remotion/src/features/buzz-map/specs/sample-anim.json", why: "app", note: "地図カードの見本 (実際のカードの仕様は sns.buzz-map-specs)" },
   { path: "apps/remotion/src/features/buzz-map/specs/sample-landlocked.json", why: "app", note: "地図カードの見本 (Studio のプレビューが import する)" },
@@ -730,7 +731,7 @@ export const DATASETS = [
     refs: [{ field: "products[].articleKey", to: "note.articles", key: "articles[].key" },
       { field: "products[].licenseId", to: "products.licenses", key: "licenses.$keys" }],
   }),
-  d("products.competitor-scan", "data/products/competitor-scan.csv", "series", "product", "data", "販売面ごとの競合の観測 (出品・価格・関心の目安。関心の目安は販売数ではない。再調査は行を追記する。category は納品物の分類で stats-data=公的統計や公開データの表・データセット / map=既製の地図データ・素材・ツール / commission=依頼ごとに作る受注 / other=どれでもない。読む画面は管理画面 /strategy/competitors)"),
+  d("products.competitor-scan", "data/products/competitor-scan.csv", "series", "product", "data", "販売面ごとの競合の観測 (出品・価格・関心の目安。関心の目安は販売数ではない。再調査は行を追記する。platform は販売面 booth / coconala / note / lancers と、販売面の検索では取れない public=無料の公的サービス / direct=事業者が自分のサイトで出すもの (書籍・法人向けデータベース・白地図データ・無料配布)。category は納品物の分類で stats-data=公的統計や公開データの表・データセット / map=既製の地図データ・素材・ツール / commission=依頼ごとに作る受注 / other=どれでもない。読む画面は管理画面 /product/competitors)"),
   d("products.price-history", "data/products/price-history.json", "ledger", "product", "data", "商品の価格実験と価格変更の履歴", { schema: "config/schema/products.price-history.schema.json", refs: [
       { field: "changes[].productKey", to: "products.landings", key: "articleKey" },
     ] }),

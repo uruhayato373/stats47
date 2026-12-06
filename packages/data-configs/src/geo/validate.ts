@@ -130,7 +130,7 @@ export function validateGeoContentLifecycle(
     if (content.themeKeys.length === 0) {
       errors.push(`geoContent:${content.contentId}: themeKeys が空です`);
     }
-    if (content.paid.priceYen <= 0 || content.paid.deliverables.length === 0) {
+    if (content.paid && (content.paid.priceYen <= 0 || content.paid.deliverables.length === 0)) {
       errors.push(`geoContent:${content.contentId}: 有料価値の定義が不十分です`);
     }
     if (content.publicationGates.length < 5) {

@@ -4,7 +4,7 @@
  "statName": "人口動態調査",
  "govOrg": "厚生労働省",
  "surveyDate": "202401-202412",
- "overallTotalNumber": 94392,
+ "overallTotalNumber": 103569,
  "dimensions": [
   {
    "id": "tab",
@@ -1133,7 +1133,7 @@
   {
    "id": "time",
    "name": "時間軸(年次)",
-   "valueCount": 10,
+   "valueCount": 11,
    "sampleValues": [
     {
      "code": "2024000000",
@@ -1183,6 +1183,11 @@
     {
      "code": "2015000000",
      "name": "2015年",
+     "unit": null
+    },
+    {
+     "code": "2014000000",
+     "name": "2014年",
      "unit": null
     }
    ],

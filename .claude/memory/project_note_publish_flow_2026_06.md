@@ -17,6 +17,7 @@ docs/31 は gitignore された作業場で、`npm run note:article -- checkout 
 - Phase0: `prepare-article.cjs <slug>` → `/tmp/note-data-<slug>.json`、`build-body.cjs <slug>` → 本文txt
 - update: `process_article <slug> <noteId> <vertical>` → **screenshot を Read で目視** → `do_update <slug>`
 - 新規無料: `new_post_cover_title` → 本文paste → `ins_img`×N → `new_post_tags` → `new_post_magazine` → 試し読みライン**末尾**(全文無料) → 投稿する
+- **新規有料記事は原則作らない (2026-12-04 決定: 売れていない有料記事 79 本と未公開の有料下書き 54 本を削除、残る有料記事は 19 本、新しい有料記事は「e-Stat × Claude Code キット」だけ)。以下は既存有料記事の保守・キット用の手順**
 - 新規有料: 上記 + 記事タイプ「有料」**span を click**(div では選択されない・価格は既定¥300) → `有料エリア設定` → `paid_setline`(paidHead直前) → screenshot目視 → 投稿する
 
 **今回ハマった gotchas（再発防止）**:

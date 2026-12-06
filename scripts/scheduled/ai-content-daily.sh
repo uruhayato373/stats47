@@ -8,14 +8,14 @@
 # dotenv が読む (値はログに出さない)。push のコミットには CI を止める印を付けない (付けると公開の workflow が動かない)。
 #
 # 手で特定のキーを作り直す: STATS47_AI_CONTENT_KEYS=key1,key2 bash scripts/scheduled/ai-content-daily.sh
-# 件数を変える: STATS47_AI_CONTENT_LIMIT=N (既定 10)
+# 件数を変える: STATS47_AI_CONTENT_LIMIT=N (既定 20。2026-12-04 に 10 から上げた)
 #
 # 終了コード: 0 = 1 件以上通って push した / 対象なし、1 = 通過 0 件・鍵なし・push の失敗
 
 source "$(dirname "$0")/_common.sh"
 
 CLONE_DIR="${STATS47_MEASUREMENT_CLONE:-$HOME/stats47-measurement}"
-LIMIT="${STATS47_AI_CONTENT_LIMIT:-10}"
+LIMIT="${STATS47_AI_CONTENT_LIMIT:-20}"
 
 # 行頭の空白・export を許す (dotenv と同じ読み方。値は読まない)
 if ! grep -qE '^[[:space:]]*(export[[:space:]]+)?GEMINI_API_KEY[[:space:]]*=[[:space:]]*[^[:space:]#]' "$PROJECT_DIR/.env.local" 2>/dev/null; then

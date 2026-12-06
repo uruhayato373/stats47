@@ -1,4 +1,4 @@
-# GSC カバレッジ是正 — 2026-W47 (2026-11-30)
+# GSC カバレッジ是正 — 2026-W47 (2026-12-05)
 
 > SSOT: `data/gsc/coverage-remediation/coverage-remediation-queue.json` / 正典: `.claude/skills/analytics/gsc-coverage-remediation/SKILL.md`
 > 入力観測日: 2026-11-21 / 入力週齢: 1 週

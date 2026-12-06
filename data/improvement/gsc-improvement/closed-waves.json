@@ -64,6 +64,14 @@
       "decision": "SEO-TITLE-CTR-CLOSE-01 の選択肢 (a) 終了。近傍ページとの比較観測 (差の差) は続けない",
       "reason": "title を変えた 10 ページは事前の想定効果値に置ける根拠が無く、2026-11-01 に判定不能として improvements.md の行を閉じていた。ブログ是正 wave と同じ扱いで終了を記録する",
       "evidence": { "before": "09-11〜10-08 の 10 ページ合計 clicks 701 / imp 55,048 / CTR 1.27% (improvement-log の SEO-TITLE-CTR-EFFECT-01)", "after": "未取得 (after 窓 10-21〜11-17 は取得していない)", "guards": ["insufficient-target"] }
+    },
+    {
+      "waveId": "2026-11-16-manual",
+      "closedAt": "2026-12-06",
+      "decidedBy": "owner",
+      "decision": "2026-12-06 オーナー判断 (W48 週次レビューの後の対話) で判定不能のまま終了",
+      "reason": "是正の前に想定効果値 ([target:]) を登録していなかった。結果 (clicks 85 → 93) を見た後から目標を足すのは状況 4 で書けない。同じ期間のサイト全体の確定 7 日のクリックは 0.66 倍に下がっていて、wave の効果を切り分けられない",
+      "evidence": { "before": "W46 clicks 85 / imp 1,039", "after": "W48 clicks 93 / imp 1,808", "siteGrowth": "確定 7 日のクリック W46 5,241 → W48 3,480 (0.66 倍)", "guards": ["insufficient-target", "insufficient-window"] }
     }
   ],
   "reproduce": "node .claude/scripts/lib/effect-verdict/cli.mjs --dry-run (終了前の値。数値の出典は backlog EFFECT-TARGET-MARKERS-01 の 2026-10-05 の表と data/gsc/history.csv)"

@@ -3,7 +3,6 @@ import { createHash } from "node:crypto";
 import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { GEO_NOTE_PRODUCTS } from "@stats47/data-configs/products";
 import { KDP_LISTINGS } from "../../../config/paths.mjs";
 import { buildSalesCatalog, CURRENT_SALES_REVISIONS, csvCell, escapeHtml, localPath, renderSalesCsv, renderSalesHtml, verifyManifest } from "../src/build/sales-catalog";
 
@@ -22,21 +21,10 @@ describe("sales readiness does not conflate generation and publication", () => {
       checkedAt: '2026-10-26T02:00:00Z', blockers: [] });
     expect(offer.buildStatus).toBe('missing');
   });
-  it('treats a note product saved and read back in private R2 as verified without a local build (2026-11-08)', () => {
-    const root = fixture();
-    const product = GEO_NOTE_PRODUCTS[0];
-    json(root, 'data/note/articles.json', { articles: [{ key: product.articleKey, status: 'published',
-      body: { store: 'r2-private', manifest: { sha256: 'a'.repeat(64), files: 10 }, verifiedAt: '2026-11-08T00:00:00Z' } }] });
-    const offer = buildSalesCatalog(root, '2026-11-08').offers.find((item) => item.id === product.id)!;
-    expect(offer).toMatchObject({ buildStatus: 'hash-verified', artifactSha256: 'a'.repeat(64), artifactDirectory: null });
-    expect(offer.blockers.join()).not.toContain('本文・添付');
-    json(root, 'data/note/articles.json', { articles: [{ key: product.articleKey, status: 'draft', body: { store: 'r2-private', manifest: null } }] });
-    expect(buildSalesCatalog(root, '2026-11-08').offers.find((item) => item.id === product.id)!.buildStatus).toBe('missing');
-  });
   it("keeps the entire authored population when all evidence is missing", () => {
     const c = buildSalesCatalog(fixture(), "2026-09-06");
-    expect(c.offers).toHaveLength(67);
-    expect(new Set(c.offers.map(o => o.id)).size).toBe(67);
+    expect(c.offers).toHaveLength(52);
+    expect(new Set(c.offers.map(o => o.id)).size).toBe(52);
     expect(c.summary.free).toBe(1);
     expect(c.offers.filter(o => o.kind === "book")).toHaveLength(38);
     expect(c.offers.every(o => o.buildStatus === "missing")).toBe(true);
@@ -86,6 +74,6 @@ describe("sales readiness does not conflate generation and publication", () => {
     const c = buildSalesCatalog(fixture(), "today");
     c.offers[0].title = "<img src=x onerror=alert(1)>";
     expect(renderSalesHtml(c)).not.toContain("<img src=x");
-    expect(renderSalesCsv(c).split("\r\n")).toHaveLength(69); // 67 offers × 1 販路 (パックは note・本は Kindle・Geo は note) + header + terminator
+    expect(renderSalesCsv(c).split("\r\n")).toHaveLength(54); // 52 offers × 1 販路 (パックは note・本は Kindle・Geo は note) + header + terminator
   });
 });

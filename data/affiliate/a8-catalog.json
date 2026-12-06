@@ -14619,7 +14619,7 @@
       "score": 0.44000000000000006,
       "rewardYen": 10000,
       "rewardType": "fixed",
-      "status": "applied",
+      "status": "harvested",
       "history": [
         {
           "from": null,
@@ -14630,6 +14630,66 @@
           "from": "candidate",
           "to": "applied",
           "at": "2026-10-30T23:01:19.535Z"
+        },
+        {
+          "from": "applied",
+          "to": "approved",
+          "at": "2026-12-04T22:39:57.260Z"
+        },
+        {
+          "from": "approved",
+          "to": "harvested",
+          "at": "2026-12-04T22:40:05.694Z"
+        }
+      ],
+      "_priority": 10,
+      "_ce": 0,
+      "selectedForRegister": true,
+      "priority": 10,
+      "adDraft": {
+        "id": "af_fp_a8_001",
+        "title": "独立FPが保険・資産運用を丸ごと無料診断！【マネカフェ】",
+        "htmlContent": "https://px.a8.net/svt/ejp?a8mat=4BESU5+E22GZ6+5YVA+5YZ75",
+        "programRef": "a8:s00000027847001",
+        "areaCode": null,
+        "vertical": "economy",
+        "categoryKey": null,
+        "locationCode": "blog-bottom",
+        "isActive": true,
+        "priority": 50,
+        "startDate": null,
+        "endDate": null,
+        "targetCategories": null,
+        "adType": "banner",
+        "imageUrl": "https://www29.a8.net/svt/bgt?aid=261031037850&wid=001&eno=01&mid=s00000027847001003000&mc=1",
+        "trackingPixelUrl": "https://www10.a8.net/0.gif?a8mat=4BESU5+E22GZ6+5YVA+5YZ75",
+        "width": 300,
+        "height": 250,
+        "createdAt": null,
+        "updatedAt": null
+      },
+      "pendingDrafts": [
+        {
+          "id": "af_fp_a8_text_001",
+          "title": "独立FPが保険・資産運用を丸ごと無料診断！【マネカフェ】",
+          "htmlContent": "https://px.a8.net/svt/ejp?a8mat=4BESU5+E22GZ6+5YVA+5YJRM",
+          "programRef": "a8:s00000027847001",
+          "areaCode": null,
+          "vertical": "economy",
+          "categoryKey": null,
+          "locationCode": "sidebar-bottom",
+          "isActive": true,
+          "priority": 50,
+          "startDate": null,
+          "endDate": null,
+          "targetCategories": null,
+          "adType": "text",
+          "imageUrl": null,
+          "trackingPixelUrl": "https://www17.a8.net/0.gif?a8mat=4BESU5+E22GZ6+5YVA+5YJRM",
+          "width": null,
+          "height": null,
+          "createdAt": null,
+          "updatedAt": null
         }
       ]
     },
@@ -17026,5 +17086,5 @@
       ]
     }
   },
-  "updatedAt": "2026-11-07T23:20:14.477Z"
+  "updatedAt": "2026-12-04T22:40:05.694Z"
 }

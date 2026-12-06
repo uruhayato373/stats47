@@ -37,4 +37,4 @@ Node.js orchestrator なら `process.on('exit')` / `SIGINT` で同等。AppleScr
 
 - CLAUDE.md 作業規約に横断ルールあり（PR #105）
 - `scripts/note/fetch-note-metrics.sh` の trap で実装済（launchd 経由で週次自動掃除）
-- 対象スキル: `publish-note` / `fetch-note-metrics` / `post-instagram` / `post-x` / `post-tiktok` / `post-youtube` / `find-quote-rt` 等 browser-use 系全般
+- 対象スキル: `publish-note` / `fetch-note-metrics` / `post-instagram` / `post-x` / `find-quote-rt` 等 browser-use 系全般

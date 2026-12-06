@@ -10,7 +10,12 @@ describe("KDP publication plan (2026-11-14 オーナー決定)", () => {
   it("各冊を公開日から 8 週で計測し、週の冊数上限を持たない", () => {
     expect(KDP_PUBLICATION_PLAN.cohortMeasurementWeeks).toBe(8);
     expect(KDP_PUBLICATION_PLAN).not.toHaveProperty("maxNewPublicationsPerWeek");
-    expect(KDP_PORTFOLIO_POLICY.mode).toBe("active");
+  });
+
+  it("2026-12-03 に KDP を外したので、管理画面には出版保留 (paused) として出す", () => {
+    // 管理画面が「型ごとに作り直して出す」を決定済みとして出し続けると、事業戦略 §3・§4.4 と食い違う
+    expect(KDP_PORTFOLIO_POLICY.mode).toBe("paused");
+    expect(KDP_PORTFOLIO_POLICY.title).not.toContain("作り直して出す");
   });
 
   it("型の接頭辞は重ならず、カタログの本に実在する", () => {

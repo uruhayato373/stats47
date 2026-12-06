@@ -1,33 +1,22 @@
 name: 🛟 PR head skip-ci guard
 
-# develop→main の PR の先頭が CI の記録コミット ([skip ci] 付き) になると、GitHub は pull_request を発火させず、
-# 必須チェック「Code Quality Check」が付かないまま PR が BLOCKED で止まる
-# (https://docs.github.com/en/actions/how-tos/manage-workflow-runs/skip-workflow-runs。2026-10-20 に PR #1161 で 2 回)。
-# pull_request_target は [skip ci] で止まらないのでそれで更新を受け取り、先頭が skip 指定のときだけ
-# pr-quality-check.yml を develop で起動する。GITHUB_TOKEN でも workflow_dispatch は新しい run を作れる
-# (https://docs.github.com/en/actions/concepts/security/github_token)。
-# PR のコードは checkout しない (pull_request_target で外部のコードを実行しないため)。
-# pull_request_target は base (main) の定義で動くので、main にマージされてから効く。
-#
-# もう一つの経路: CI が GITHUB_TOKEN で develop へ push した記録コミット ([skip ci] なし) が先頭になると、
-# pull_request の run は「承認待ち (action_required)」で作られて実行されず、pull_request_target の run は作られない
+# CI が GITHUB_TOKEN で develop へ push した記録コミット ([skip ci] なし) が develop→main の PR の先頭になると、
+# pull_request の品質チェックは「承認待ち (action_required)」で作られて実行されず、必須チェック「Code Quality Check」が
+# 付かないまま PR が BLOCKED で止まる
 # (https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow。
 # 2026-10-25 確認。同日 PR #1176 で先頭 569a88c44 の品質チェックが承認待ちのまま止まった)。
 # 品質チェックが承認待ちで完了したことを workflow_run で受け、それが open な develop→main PR の先頭なら
-# 同じく workflow_dispatch で起動し直す。workflow_run も default branch (main) の定義で動く。
+# pr-quality-check.yml を workflow_dispatch で起動し直す。GITHUB_TOKEN でも workflow_dispatch は新しい run を作れる
+# (https://docs.github.com/en/actions/concepts/security/github_token)。workflow_run は default branch (main) の定義で動く。
 #
-# 三つ目の経路: main へのマージコミットの本文に skip 指定が入ると、main への push の run が 1 本も作られず、
-# 本番デプロイ (deploy-workers.yml) が起動しない。squash の既定の本文は取り込んだコミットの件名を並べるので、
-# develop に CI の記録コミット ([skip ci] 付き) が 1 つでもあると起きる (2026-11-13 に PR #1257 の squash bd6f1bb35 で発生)。
-# skip 指定が効くのは push と pull_request だけなので (上の Skipping workflow runs、2026-11-14 確認)、
-# PR の closed (merged) を pull_request_target で受け、マージコミットの本文に skip 指定があれば
-# deploy-workers.yml を workflow_dispatch で main に起動する。skip 指定が無いときは push のデプロイが走るので何もしない。
-# workflow_dispatch のデプロイは範囲の判定 (plan-deploy-scope.mjs) を通らず、必ずデプロイする。
+# 以前は pull_request_target で「先頭が skip 指定のときの品質チェックの起動し直し」と「マージコミットに skip 指定が
+# 入ったときの本番デプロイの起動」も受け持っていた。GitHub が公開リポジトリで pull_request_target を既定で止める方針を
+# 2026-12-02 から強制し、run が startup_failure になったので 2026-12-03 に外した
+# (https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target#default-policy-for-pull_request_target)。
+# 代わりにリポジトリの squash の本文を PR の説明にした。経緯と対処は .claude/rules/branch-workflow.md。
+# PR のコードは checkout しない。
 
 on:
-  pull_request_target:
-    branches: [main]
-    types: [opened, synchronize, reopened, closed]
   workflow_run:
     workflows: ["🔍 Pull Request Quality Check"]
     types: [completed]
@@ -38,32 +27,10 @@ permissions:
   pull-requests: read
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.event.workflow_run.head_sha }}
+  group: ${{ github.workflow }}-${{ github.event.workflow_run.head_sha }}
   cancel-in-progress: true
 
 jobs:
-  redispatch:
-    name: Re-run quality check for a skip-ci head
-    if: github.event.action != 'closed' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'develop'
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - name: 🔁 Dispatch the quality check when the head commit skips CI
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
-          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-        run: |
-          MESSAGE=$(gh api "repos/$REPO/commits/$HEAD_SHA" --jq .commit.message)
-          if ! printf '%s' "$MESSAGE" | grep -qiE '\[(skip ci|ci skip|no ci|skip actions|actions skip)\]'; then
-            echo "先頭 ${HEAD_SHA} は skip 指定ではない。pull_request の品質チェックが走るので何もしない"
-            exit 0
-          fi
-          echo "先頭 ${HEAD_SHA} が skip 指定。pr-quality-check.yml を develop で起動する (PR #${PR_NUMBER})"
-          gh workflow run pr-quality-check.yml --repo "$REPO" --ref develop -f pr_number="$PR_NUMBER" -f base_sha="$BASE_SHA"
-
   redispatch-approval-required:
     name: Re-run a quality check left waiting for approval
     if: >-
@@ -93,24 +60,3 @@ jobs:
           fi
           echo "先頭 ${HEAD_SHA} の品質チェックが承認待ち。pr-quality-check.yml を develop で起動する (PR #${PR_NUMBER})"
           gh workflow run pr-quality-check.yml --repo "$REPO" --ref develop -f pr_number="$PR_NUMBER" -f base_sha="$BASE_SHA"
-
-  deploy-after-skip-ci-merge:
-    name: Deploy when the merge commit skips CI
-    if: github.event.action == 'closed' && github.event.pull_request.merged == true
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - name: 🚀 Dispatch the production deploy when the merge commit skips CI
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
-          MERGE_SHA: ${{ github.event.pull_request.merge_commit_sha }}
-        run: |
-          MESSAGE=$(gh api "repos/$REPO/commits/$MERGE_SHA" --jq .commit.message)
-          if ! printf '%s' "$MESSAGE" | grep -qiE '\[(skip ci|ci skip|no ci|skip actions|actions skip)\]'; then
-            echo "マージコミット ${MERGE_SHA} は skip 指定を含まない。push の本番デプロイが走るので何もしない"
-            exit 0
-          fi
-          echo "マージコミット ${MERGE_SHA} が skip 指定を含み、push の run が作られない。deploy-workers.yml を main で起動する (PR #${PR_NUMBER})"
-          gh workflow run deploy-workers.yml --repo "$REPO" --ref main

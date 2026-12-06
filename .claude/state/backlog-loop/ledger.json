@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T03:07:35.266Z",
+  "updatedAt": "2026-12-06T02:12:21.416Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -15163,8 +15163,8 @@
       "completedAt": null
     },
     "AFFILIATE-MEASUREMENT-GATE-A8-01": {
-      "class": "inbox-triage",
-      "status": "completed",
+      "class": "stale",
+      "status": "open",
       "sourceFile": null,
       "title": null,
       "attempts": [
@@ -15185,15 +15185,52 @@
           "evidence": "2026-11-30 の棚卸しで観測・時期を待つカードと判定し、本文ごと .claude/todo/annual.md の 2026-12 へ移した ([期日:]・[待ち:] 付き。DG090/091)。backlog からは置き場の移動として消した",
           "failReason": null,
           "followUps": []
+        },
+        {
+          "at": "2026-12-04T10:44:31.564Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "test ! -e .github/workflows/affiliate-ga4-weekly.yml"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-12-03 workflow deleted; gate source gone, annual card removed",
+          "failReason": null,
+          "followUps": []
+        },
+        {
+          "at": "2026-12-04T10:44:54.166Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "deferred",
+          "turns": null,
+          "costUsd": null,
+          "gate": null,
+          "evidence": "annual.md is outside allowed paths; row restored, caller deletes",
+          "failReason": null,
+          "followUps": []
         }
       ],
       "quarantine": {
-        "failCount": 0,
+        "failCount": 1,
         "lastReason": null,
-        "since": null
+        "since": "2026-12-04T10:44:54.166Z"
       },
-      "reclassifiedFrom": [],
-      "completedAt": "2026-11-30T02:22:57.266Z"
+      "reclassifiedFrom": [
+        {
+          "from": "inbox-triage",
+          "to": "stale",
+          "at": "2026-12-04T10:44:31.564Z"
+        }
+      ],
+      "completedAt": "2026-12-04T10:44:31.564Z"
     },
     "NOTEBOOKLM-SEO-LANE-01": {
       "class": "inbox-triage",
@@ -17492,6 +17529,278 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-12-03T03:07:35.266Z"
+    },
+    "NOTE-PAID-MANUSCRIPT-SYNC-01": {
+      "class": "stale",
+      "status": "open",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-04T10:44:31.586Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "test ! -e data/note/paid-landing/d-kakei-category-dataset.json",
+              "test ! -e data/note/paid-landing/d-geo-flood-population-mesh.json"
+            ],
+            "pass": true
+          },
+          "evidence": "6 paid articles deleted 2026-12-04; paid-landing specs removed (69f2f2670)",
+          "failReason": null,
+          "followUps": []
+        },
+        {
+          "at": "2026-12-04T10:44:54.191Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "deferred",
+          "turns": null,
+          "costUsd": null,
+          "gate": null,
+          "evidence": "annual.md is outside allowed paths; row restored, caller deletes",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 1,
+        "lastReason": null,
+        "since": "2026-12-04T10:44:54.191Z"
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-04T10:44:31.586Z"
+    },
+    "BLOG-SCATTER-SOURCE-YEAR-01": {
+      "class": "impl-large",
+      "status": "open",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-05T22:47:37.266Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "skipped",
+          "turns": null,
+          "costUsd": null,
+          "gate": null,
+          "evidence": "[1]不具合 [2]重点(サイト) [3]🟡 [4]起票2026-10-28 / 残りは xYear/yYear の schema 決定・4 枚の source.json 修正と R2 正本の上書き・kind correlation 59 枚の照合対象追加で、CI では R2 に書けず draft PR 級の実装のため着手せず",
+          "failReason": "class-needs-pr",
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": null
+    },
+    "BLOG-STACKED-MOBILE-WEB-01": {
+      "class": "impl-small",
+      "status": "open",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-05T22:47:38.734Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "deferred",
+          "turns": null,
+          "costUsd": null,
+          "gate": null,
+          "evidence": "[1]不具合 [2]重点(サイト) [3]🟡 [4]起票2026-10-28 / コード側 (responsive-chart.ts) は済みだが、残りは公開済み積み上げ棒約 4 枚の作り直しと R2 正本の上書きで、CI では R2 push 不可。gate 未実行のため completed にしない",
+          "failReason": "r2-push-not-allowed-in-ci",
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 1,
+        "lastReason": "r2-push-not-allowed-in-ci",
+        "since": "2026-12-05T22:47:38.734Z"
+      },
+      "reclassifiedFrom": [],
+      "completedAt": null
+    },
+    "GEMINI-DAILY-EVAL-01": {
+      "class": "stale",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-06T02:12:21.315Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "grep -nE '^on:|schedule|workflow_dispatch' .github/workflows/ai-content-gemini-daily.yml",
+              "git log --oneline -3 -- .github/workflows/ai-content-gemini-daily.yml"
+            ],
+            "pass": true
+          },
+          "evidence": "前提が変わった。日次の件数は 293d6a9c8 で 1 日 10 件に決まり、workflow の定期実行は 12-03 に外して Mac の日次タスクへ移した (ai-content-gemini-daily.yml の on は workflow_dispatch だけ)",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-06T02:12:21.315Z"
+    },
+    "RELEASE-1122-CHECK-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-06T02:12:21.341Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "gh api search-growth-weekly runs?event=workflow_run",
+              "gh run list --workflow backlog-loop-daily.yml",
+              "ls contents/blog"
+            ],
+            "pass": true
+          },
+          "evidence": "12-06 実測: ① search-growth の workflow_run 起動 2 回 (最新 12-05 success) ② contents/blog の残りは 236 本から 12 件 ③ backlog-loop-daily の定期実行は 11-28・12-05 に success ④ Gemini の日次は 12-03 に定期実行を外したので対象外",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-06T02:12:21.341Z"
+    },
+    "MEASUREMENT-MAC-DIRECT-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-06T02:12:21.365Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run measurement:status",
+              "git log --grep 'authenticated measurement status'"
+            ],
+            "pass": true
+          },
+          "evidence": "12-06 実測: 撤去後のコードでの Mac の取得のコミットが 12-02・12-05 に入り (ea8221c67 ほか)、measurement:status に stale と失敗が無い (kdp は有効・最後の成功 12-05)",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-06T02:12:21.365Z"
+    },
+    "ACADEMIC-TEST-YEARS-01": {
+      "class": "stale",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-06T02:12:21.390Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "curl https://stats47.jp/ranking/academic-achievement-test-average-rate"
+            ],
+            "pass": true
+          },
+          "evidence": "カードの本文に完了の記録がある (12-02 に取り込み run 46754458760 と同期 run 46764998074・46766863456、本番で 2022〜2025 年度を確認)。12-06 に本番のページが 200 を返すことだけ確かめ直した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-06T02:12:21.390Z"
+    },
+    "BLOG-DUPLICATE-AUDIT-01": {
+      "class": "stale",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-06T02:12:21.416Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "curl -s -o /dev/null -w %{http_code} https://stats47.jp/blog/<9 slugs>"
+            ],
+            "pass": true
+          },
+          "evidence": "12-06 実測: まとめる側の 9 URL がすべて 301。統合 9 組の 301 は 11-23 に本番で確認済み、差別化 3 本は 11-25 に再公開して確認済み (カードの記録)。残る最低賃金の 2 本の取り直しは、最低賃金の取り込みを待つので annual の MINIMUM-WAGE-2026-01 へ 1 行で引き継いだ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-06T02:12:21.416Z"
     }
   }
 }

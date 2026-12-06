@@ -5,8 +5,8 @@ on:
     branches:
       - main
     types: [opened, synchronize, reopened]
-  # PR の先頭が [skip ci] の記録コミットになると pull_request が発火せず必須チェックが付かない。
-  # pr-skip-ci-head-guard.yml がそれを検知してここを develop で起動する (PR の値は inputs で受け取る)。
+  # PR の先頭が GITHUB_TOKEN の記録コミットになると pull_request の run が承認待ちで止まり必須チェックが付かない。
+  # pr-skip-ci-head-guard.yml がそれを workflow_run で検知してここを develop で起動する (PR の値は inputs で受け取る)。
   workflow_dispatch:
     inputs:
       pr_number:

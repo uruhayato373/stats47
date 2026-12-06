@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 
-import { OGP_TABS, buildTab } from '../gallery-collectors.mjs';
+import { OGP_TABS, buildTab, probe } from '../gallery-collectors.mjs';
 
 test('noteカバーは有料・専用デザインも共通台帳から列挙し、本文用の公開R2除外を引き継がない', async () => {
   const { mkdtempSync, mkdirSync, writeFileSync } = await import('node:fs');
@@ -85,4 +85,19 @@ test('note 本文画像の監査対象は有料記事と専用デザインのシ
 test('ranking カード WebP のタブは持たない (生成を止めたので監査が欠落を数えない)', () => {
   assert.ok(!OGP_TABS.includes('ranking-card'));
   assert.ok(OGP_TABS.includes('ranking-ogp'));
+});
+
+// 一時的な失敗 (通信・5xx・429) だけ 1 回取り直し、404 は取り直さずに欠落とする
+test('probe retries a transient failure once but not a 404', async (t) => {
+  const image = () => new Response('x', { status: 200, headers: { 'content-type': 'image/png' } });
+  const replies = [new Response('', { status: 503 }), image()];
+  t.mock.method(globalThis, 'fetch', async () => replies.shift());
+  assert.equal((await probe('https://example.test/a.png')).ok, true);
+  assert.equal(replies.length, 0);
+
+  let calls = 0;
+  t.mock.method(globalThis, 'fetch', async () => { calls++; return new Response('', { status: 404 }); });
+  const missing = await probe('https://example.test/b.png');
+  assert.equal(missing.ok, false);
+  assert.equal(calls, 1);
 });

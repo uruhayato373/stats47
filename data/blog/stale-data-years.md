@@ -1,8 +1,8 @@
 # 図の年が古い公開記事 (stale-data-years)
 
-- 生成: 2026-11-28T00:27:08.006Z
+- 生成: 2026-12-04T23:17:56.694Z
 - 公開記事 863 件のうち、使う指標を snapshot から読めた記事 819 件を判定
-- 図の年が指標の最新年より古い記事: **158 件**。遅れの大きい順
+- 図の年が指標の最新年より古い記事: **160 件**。遅れの大きい順
 - 直し方: `node .claude/scripts/blog/refresh-article-data-years.mjs --slug <slug> --pull --apply` で図を最新年で作り直す → 本文の年と数値を書き直して critic を通す (`/brushup-blog` の focus `最新データ更新`)。本文がその年そのものを主題にした図だけ、取り直さず source.json に `yearPinnedReason` を書く (本文が図の年を語っていない図は図だけの食い違いなので取り直す)
 
 | 記事 | 指標 (図の年 → 最新年) |
@@ -13,6 +13,8 @@
 | `manufacturing-labor-productivity-pref` | `manufacturing-employees` 2021 → 2025<br>`manufacturing-shipment-amount` 2021 → 2024 |
 | `retail-establishments-by-prefecture` | `total-population` 2021 → 2025 |
 | `fiscal-health-50years-trend` | `total-population` 2022 → 2025 |
+| `food-self-sufficiency-rate-calorie-vs-national-assessment` | `food-self-sufficiency-rate-calorie` 2021 → 2024 |
+| `food-self-sufficiency-rate-calorie-vs-passport-issuance` | `food-self-sufficiency-rate-calorie` 2021 → 2024 |
 | `local-tax-regional-gap` | `total-population` 2022 → 2025 |
 | `manufacturing-productivity` | `manufacturing-employees` 2022 → 2025<br>`manufacturing-industry-added-value` 2022 → 2024<br>`manufacturing-shipment-amount` 2022 → 2024 |
 | `prefectural-debt-future-burden` | `production-age-population-ratio` 2022 → 2025<br>`ratio-65-plus` 2022 → 2025 |
@@ -55,14 +57,12 @@
 | `coffee-drink-consumption-expenditure-prefecture-gap` | `coffee-drink-consumption-expenditure` 2024 → 2025 |
 | `confectionery-consumption-expenditure-prefecture-gap` | `confectionery-consumption-expenditure` 2024 → 2025 |
 | `consumer-price-difference-index-utilities-prefecture-gap` | `consumer-price-difference-index-utilities` 2024 → 2025 |
-| `consumer-price-regional-gap` | `consumer-price-difference-index-clothing-footwear` 2024 → 2025<br>`consumer-price-difference-index-culture-recreation` 2024 → 2025<br>`consumer-price-difference-index-education` 2024 → 2025<br>`consumer-price-difference-index-food` 2024 → 2025<br>`consumer-price-difference-index-furniture-household` 2024 → 2025<br>`consumer-price-difference-index-healthcare` 2024 → 2025<br>`consumer-price-difference-index-housing` 2024 → 2025<br>`consumer-price-difference-index-miscellaneous` 2024 → 2025<br>`consumer-price-difference-index-overall` 2024 → 2025<br>`consumer-price-difference-index-transport-communication` 2024 → 2025<br>`consumer-price-difference-index-utilities` 2024 → 2025 |
-| `cooking-oil-consumption-quantity-prefecture-gap` | `cooking-oil-consumption-quantity` 2024 → 2025 |
 
-ほか 108 件 (全件は stale-data-years.json)
+ほか 110 件 (全件は stale-data-years.json)
 
 ## 公表済みなのに古い年のままの記事 (公表暦)
 
-- 基準日 2026-11-28。公表暦 (`data/surveys/release-calendar/release-calendar.json`) の 11 調査について、公表月の翌月 1 日から公表済みとみなす。指標の調査が 1 つでも公表暦に無い図は判定しない
+- 基準日 2026-12-04。公表暦 (`data/surveys/release-calendar/release-calendar.json`) の 11 調査について、公表月の翌月 1 日から公表済みとみなす。指標の調査が 1 つでも公表暦に無い図は判定しない
 - 該当する記事: **234 件**。うち指標の年次更新が先 (`ingest-metric`) の指標 97 件、記事の更新だけで済む行 (`refresh-article`) 188 件
 - 順番: 先に `ingest-metric` の指標を公表済みの年まで取り込み、次に記事の数値と図を最新年にする (上の直し方)。検索実績のある既存 URL を新規記事より先にする
 
@@ -78,7 +78,7 @@
 | `household-structure-daytime-population-gap` | `nuclear-family-households-ratio` 2020 / 2020 / 2025・ingest-metric |
 | `household-structure-transformation` | `average-persons-per-general-household` 2020 / 2020 / 2025・ingest-metric<br>`single-person-household-ratio` 2020 / 2020 / 2025・ingest-metric |
 | `population-migration-tokyo-concentration` | `social-increase-rate` 2019 / 2019 / 2024・ingest-metric |
-| `engel-coefficient-vs-prefectural-income` | `engel-coefficient` 2021 / 2025 / 2025・refresh-article<br>`information-communication-coefficient` 2021 / 2025 / 2025・refresh-article<br>`per-capita-prefectural-income-h27` 2021 / 2021 / 2022・ingest-metric |
+| `engel-coefficient-vs-prefectural-income` | `engel-coefficient` 2021 / 2025 / 2025・refresh-article<br>`information-communication-coefficient` 2021 / 2025 / 2025・refresh-article<br>`per-capita-prefectural-income-h27` 2021 / 2021 / 2023・ingest-metric |
 | `library-museum-cultural-capital` | `japanese-population` 2020 / 2024 / 2024・refresh-article |
 | `birth-death-gap-decline` | `marriages-per-total-population` 2022 / 2022 / 2025・ingest-metric<br>`total-fertility-rate` 2022 / 2023 / 2025・ingest-metric |
 | `engineer-telework-prefecture` | `software-engineer-annual-income` 2022 / 2023 / 2025・ingest-metric |
@@ -88,6 +88,7 @@
 | `retail-establishments-by-prefecture` | `total-population` 2021 / 2025 / 2024・refresh-article |
 | `advancement-plus-employment-rate-prefecture` | `high-school-advancement-rate` 2023 / 2023 / 2025・ingest-metric<br>`high-school-graduates-job-ratio` 2023 / 2023 / 2025・ingest-metric |
 | `aging-rate-akita-vs-okinawa` | `young-population-index` 2022 / 2022 / 2024・ingest-metric |
+| `ai-claude-code-pref-analysis` | `per-capita-prefectural-income-h27` 2021 / 2021 / 2023・ingest-metric |
 | `average-age-of-first-marriage-wife-prefecture-gap` | `average-age-of-first-marriage-wife` 2023 / 2023 / 2025・ingest-metric |
 | `average-height-primary-school-fifth-grade-male-vs-other` | `average-height-primary-school-fifth-grade-male` 2023 / 2023 / 2025・ingest-metric<br>`other-processed-fish-ext-consumption-expenditure` 2024 / 2025 / 2025・refresh-article |
 | `avg-height-high-school-2nd-male` | `avg-height-high-school-2nd-male` 2023 / 2023 / 2025・ingest-metric |
@@ -117,6 +118,5 @@
 | `fire-department-pump-car-count-per-100-thousand-people` | `fire-department-pump-car-count-per-100-thousand-people` 2022 / 2022 / 2024・ingest-metric |
 | `firefighting-capacity-gap` | `fire-department-member-count-per-100-thousand-people` 2022 / 2022 / 2024・ingest-metric |
 | `fiscal-health-50years-trend` | `total-population` 2022 / 2025 / 2024・refresh-article |
-| `fish-catch-vs-consumption-prefecture` | `tuna-consumption-expenditure` 2023 / 2025 / 2025・refresh-article<br>`yellowtail-consumption-expenditure` 2023 / 2025 / 2025・refresh-article |
 
 ほか 184 件 (全件は stale-data-years.json の releaseDue)

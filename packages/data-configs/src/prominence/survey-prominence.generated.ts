@@ -37,15 +37,15 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "公立小学校6年生の国語・算数と公立中学校3年生の国語・数学の平均正答率の単純平均"
       },
       {
+        "rankingKey": "national-assessment-junior-high-mathematics-correct-rate",
+        "title": "中学生の数学平均正答率",
+        "readerLabel": "中学生の数学平均正答率",
+        "subtitle": "公立中学校・3年生"
+      },
+      {
         "rankingKey": "national-assessment-elementary-breakfast-rate",
         "title": "朝食を毎日食べている小学生の割合",
         "readerLabel": "朝食を毎日食べている小学生の割合",
-        "subtitle": "全国学力・学習状況調査(公立・小6)"
-      },
-      {
-        "rankingKey": "national-assessment-elementary-reading-like-rate",
-        "title": "読書が好きな小学生の割合",
-        "readerLabel": "読書が好きな小学生の割合",
         "subtitle": "全国学力・学習状況調査(公立・小6)"
       }
     ]
@@ -382,9 +382,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "総数"
       },
       {
-        "rankingKey": "k6-known-score-estimated-persons-12plus",
-        "title": "K6の点数が判明している推計人数（12歳以上）",
-        "readerLabel": "K6の点数が判明している推計人数（12歳以上）"
+        "rankingKey": "k6-score10plus-estimated-persons-12plus",
+        "title": "K6が10点以上の推計人数（12歳以上）",
+        "readerLabel": "K6が10点以上の推計人数（12歳以上）"
       }
     ]
   },
@@ -813,14 +813,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "栽培きのこ類産出額"
       },
       {
-        "rankingKey": "forestry-output-value",
-        "title": "林業産出額",
-        "readerLabel": "林業産出額"
-      },
-      {
         "rankingKey": "forestry-timber-output-value",
         "title": "木材生産産出額",
         "readerLabel": "木材生産産出額"
+      },
+      {
+        "rankingKey": "forestry-output-value",
+        "title": "林業産出額",
+        "readerLabel": "林業産出額"
       }
     ]
   },
@@ -1293,14 +1293,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "administrativefinancial",
     "representatives": [
       {
-        "rankingKey": "voter-turnout-governor",
-        "title": "都道府県知事選挙投票率",
-        "readerLabel": "都道府県知事選挙投票率"
-      },
-      {
         "rankingKey": "voter-turnout-mayor",
         "title": "市区町村長選挙投票率",
         "readerLabel": "市区町村長選挙投票率"
+      },
+      {
+        "rankingKey": "voter-turnout-governor",
+        "title": "都道府県知事選挙投票率",
+        "readerLabel": "都道府県知事選挙投票率"
       },
       {
         "rankingKey": "voter-turnout-pref-assembly",
@@ -1558,10 +1558,10 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "都道府県・市町村財政合計"
       },
       {
-        "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
-        "title": "固定資産税",
-        "readerLabel": "固定資産税",
-        "subtitle": "都道府県・市町村財政合計・人口1人当たり"
+        "rankingKey": "standard-fiscal-demand-municipality",
+        "title": "基準財政需要額",
+        "readerLabel": "基準財政需要額",
+        "subtitle": "市町村財政"
       }
     ]
   },
@@ -1579,10 +1579,10 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "educationsports",
     "representatives": [
       {
-        "rankingKey": "elementary5-weekly-exercise-420min-rate-female",
-        "title": "小学5年女子の週420分以上運動割合",
-        "readerLabel": "小学5年女子の週420分以上運動割合",
-        "subtitle": "公立・体育授業を除く・有効回答者"
+        "rankingKey": "elementary5-fitness-score-female",
+        "title": "小学5年女子の体力合計点",
+        "readerLabel": "小学5年女子の体力合計点",
+        "subtitle": "公立・指定都市込み・有効標本の平均"
       },
       {
         "rankingKey": "elementary5-fitness-score-male",
@@ -1591,9 +1591,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "公立・指定都市込み・有効標本の平均"
       },
       {
-        "rankingKey": "elementary5-weekly-exercise-420min-rate-male",
-        "title": "小学5年男子の週420分以上運動割合",
-        "readerLabel": "小学5年男子の週420分以上運動割合",
+        "rankingKey": "elementary5-weekly-exercise-420min-rate-female",
+        "title": "小学5年女子の週420分以上運動割合",
+        "readerLabel": "小学5年女子の週420分以上運動割合",
         "subtitle": "公立・体育授業を除く・有効回答者"
       }
     ]
@@ -1658,9 +1658,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "女性の野菜摂取量（年齢調整値）"
       },
       {
-        "rankingKey": "vegetable-intake-male-age-adjusted",
-        "title": "男性の野菜摂取量（年齢調整値）",
-        "readerLabel": "男性の野菜摂取量（年齢調整値）"
+        "rankingKey": "daily-steps-female-20to64-age-adjusted",
+        "title": "女性の歩数（20〜64歳・年齢調整値）",
+        "readerLabel": "女性の歩数（20〜64歳・年齢調整値）"
       }
     ]
   },
@@ -1754,15 +1754,15 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "人口1人当たり"
       },
       {
+        "rankingKey": "national-tax-collected",
+        "title": "国税収納済額",
+        "readerLabel": "国税収納済額"
+      },
+      {
         "rankingKey": "alcohol-sales-per-adult-beer",
         "title": "成人1人あたり酒類販売(消費)数量",
         "readerLabel": "成人1人あたり酒類販売(消費)数量",
         "subtitle": "ビール"
-      },
-      {
-        "rankingKey": "national-tax-collected",
-        "title": "国税収納済額",
-        "readerLabel": "国税収納済額"
       }
     ]
   },
@@ -2129,11 +2129,6 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "socialsecurity",
     "representatives": [
       {
-        "rankingKey": "vaccination-recipients-disease",
-        "title": "ＨＰＶワクチン定期予防接種者数（都道府県別）",
-        "readerLabel": "ＨＰＶワクチン定期予防接種者数"
-      },
-      {
         "rankingKey": "maternal-health-guidance-per-100-births",
         "title": "妊産婦保健指導数",
         "readerLabel": "妊産婦保健指導数",
@@ -2144,6 +2139,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "歯科健診受診延人員",
         "readerLabel": "歯科健診受診延人員",
         "subtitle": "総数"
+      },
+      {
+        "rankingKey": "vaccination-recipients-disease",
+        "title": "ＨＰＶワクチン定期予防接種者数（都道府県別）",
+        "readerLabel": "ＨＰＶワクチン定期予防接種者数"
       }
     ]
   },
@@ -2434,15 +2434,15 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "educationsports",
     "representatives": [
       {
-        "rankingKey": "junior-high-school-long-absence-ratio-over-30days-per-1000",
-        "title": "中学校長期欠席生徒比率",
-        "readerLabel": "中学校長期欠席生徒比率",
-        "subtitle": "生徒千人当たり"
-      },
-      {
         "rankingKey": "long-absence-middle-school-illness-per-1000",
         "title": "病気による中学校長期欠席生徒比率",
         "readerLabel": "病気による中学校長期欠席生徒比率",
+        "subtitle": "生徒千人当たり"
+      },
+      {
+        "rankingKey": "junior-high-school-long-absence-ratio-over-30days-per-1000",
+        "title": "中学校長期欠席生徒比率",
+        "readerLabel": "中学校長期欠席生徒比率",
         "subtitle": "生徒千人当たり"
       },
       {
@@ -2553,9 +2553,10 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "総数"
       },
       {
-        "rankingKey": "large-scale-park-count",
-        "title": "大規模公園数",
-        "readerLabel": "大規模公園数"
+        "rankingKey": "neighborhood-park-count",
+        "title": "近隣公園数",
+        "readerLabel": "近隣公園数",
+        "subtitle": "総数"
       }
     ]
   },
@@ -2773,15 +2774,15 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
+        "rankingKey": "roundwood-sugi-production-volume",
+        "title": "すぎの素材生産量",
+        "readerLabel": "すぎの素材生産量"
+      },
+      {
         "rankingKey": "roundwood-production-volume",
         "title": "素材生産量",
         "readerLabel": "素材生産量",
         "subtitle": "木材需給報告書・国産材"
-      },
-      {
-        "rankingKey": "roundwood-sugi-production-volume",
-        "title": "すぎの素材生産量",
-        "readerLabel": "すぎの素材生産量"
       },
       {
         "rankingKey": "sawmill-count",

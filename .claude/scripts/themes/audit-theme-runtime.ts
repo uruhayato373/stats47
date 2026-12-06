@@ -12,6 +12,9 @@ import {
 } from '../../../packages/ops/src/themes/theme-followup-core.mjs';
 import { SITE_ORIGIN } from '../../../packages/types/mirror/site-config.cjs';
 
+// 監査で開く県 (東京都)。全章の指標がそろう県として使う
+const AUDIT_PREFECTURE = '13000';
+
 async function main() {
   const ROOT = path.resolve(
     path.dirname(fileURLToPath(import.meta.url)),
@@ -58,10 +61,10 @@ async function main() {
     sections: {
       key: string;
       count: number;
+      // 章の中に描かれた部品 (カード・図・文章) の数
       cards: number;
-      expectedCards: number;
+      mayBeEmpty: boolean;
     }[];
-    expectedChartKeys: string[];
     cards: { state: string | null }[];
     charts: Chart[];
     pageErrors: string[];
@@ -101,7 +104,10 @@ async function main() {
         startedAt: new Date().toISOString(),
         durationMs: 0,
         width,
-        url: `${base.origin}/themes/${catalog.key}?pref=all`,
+        // 県を 1 つ覚えた状態で開く。全国のページは全国の値が無い章を出さない (2026-11-01 オーナー決定) ので、
+        // 全章がそろうのは県のページ。県のページを持つテーマは Cookie を見て /areas/<県>/<テーマ> へ移り、
+        // 持たないテーマ (港湾・鉄道・道路) は ?pref の県で描く。どちらにするかはページ自身が決める (一覧を写さない)
+        url: `${base.origin}/themes/${catalog.key}?pref=${AUDIT_PREFECTURE}`,
         http: null,
         htmlClosed: false,
         htmlIntegrity: null,
@@ -109,11 +115,6 @@ async function main() {
         headers: {},
         h1: [],
         sections: [],
-        expectedChartKeys: catalog.charts
-          .filter(
-            (c) => !['kpi-card', 'markdown-section'].includes(c.componentType)
-          )
-          .map((c) => c.componentKey),
         cards: [],
         charts: [],
         pageErrors: [],
@@ -134,6 +135,7 @@ async function main() {
       try {
         await context.addCookies([
           { name: 'stats47_consent', value: 'denied', url: base.origin },
+          { name: 'preferred-prefecture', value: AUDIT_PREFECTURE, url: base.origin },
         ]);
         await context.addInitScript(() =>
           localStorage.setItem('stats47_cookie_consent', 'denied')
@@ -235,7 +237,7 @@ async function main() {
         for (const section of r.sections) {
           section.cards = await page
             .locator(
-              `#theme-section-${section.key} [data-theme-component-type="kpi-card"]`
+              `#theme-section-${section.key} :is([data-theme-component-type], table)`
             )
             .count();
         }
@@ -258,8 +260,10 @@ async function main() {
         r.scrollWidth = await page.evaluate(
           () => document.documentElement.scrollWidth
         );
+        // 地域はパンくずの右端の「地域を変える」ボタンから選ぶ (2026-10-31 に選択欄から替えた。ThemeRegionNav)。
+        // パンくずの「全国」も同じ名前を持つので、右端のボタンだけが持つ title で数える
         r.selectors = await page
-          .getByRole('combobox', { name: '都道府県を選択' })
+          .locator('button[title="地域を変える"]')
           .count();
       } catch (error) {
         r.findings.push(String(error));

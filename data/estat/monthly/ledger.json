@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "summary": {
-    "catalogTables": 227534,
-    "monthlyTables": 8695,
+    "catalogTables": 227577,
+    "monthlyTables": 8699,
     "surveys": 48
   },
   "surveys": [
@@ -30,7 +30,7 @@
       "govOrg": "総務省",
       "tables": 113,
       "prefectureTables": 0,
-      "latestUpdate": "2026-10-30",
+      "latestUpdate": "2026-12-01",
       "pinned": []
     },
     {
@@ -68,7 +68,7 @@
       "govOrg": "総務省",
       "tables": 61,
       "prefectureTables": 0,
-      "latestUpdate": "2026-11-10",
+      "latestUpdate": "2026-12-03",
       "pinned": []
     },
     {
@@ -113,7 +113,7 @@
       "govOrg": "国土交通省",
       "tables": 36,
       "prefectureTables": 0,
-      "latestUpdate": "2026-06-08",
+      "latestUpdate": "2026-11-18",
       "pinned": []
     },
     {
@@ -140,17 +140,17 @@
       "govOrg": "法務省",
       "tables": 32,
       "prefectureTables": 0,
-      "latestUpdate": "2026-10-26",
+      "latestUpdate": "2026-11-25",
       "pinned": [
         {
           "statsDataId": "0003449063",
           "title": "総括 港別　出入国者",
-          "updatedDate": "2026-10-26"
+          "updatedDate": "2026-11-25"
         },
         {
           "statsDataId": "0003449064",
           "title": "総括 港別　入国外国人の国籍・地域",
-          "updatedDate": "2026-10-26"
+          "updatedDate": "2026-11-25"
         }
       ]
     },
@@ -198,7 +198,7 @@
       "govOrg": "法務省",
       "tables": 17,
       "prefectureTables": 7,
-      "latestUpdate": "2026-10-26",
+      "latestUpdate": "2026-11-25",
       "pinned": []
     },
     {
@@ -207,17 +207,17 @@
       "govOrg": "総務省",
       "tables": 15,
       "prefectureTables": 0,
-      "latestUpdate": "2026-10-27",
+      "latestUpdate": "2026-11-26",
       "pinned": [
         {
           "statsDataId": "0003420473",
           "title": "男女別都道府県内移動者数，他都道府県からの転入者数及び他都道府県への転出者数－全国，都道府県，３大都市圏（東京圏，名古屋圏，大阪圏），21大都市（移動者，日本人移動者，外国人移動者）（2005年4月～）",
-          "updatedDate": "2026-10-27"
+          "updatedDate": "2026-11-26"
         },
         {
           "statsDataId": "0003423613",
           "title": "男女，移動前の住所地別都道府県間移動者数－都道府県，３大都市圏（東京圏，名古屋圏，大阪圏），21大都市（移動者）（2019年1月～）",
-          "updatedDate": "2026-10-27"
+          "updatedDate": "2026-11-26"
         }
       ]
     },
@@ -227,7 +227,7 @@
       "govOrg": "国土交通省",
       "tables": 14,
       "prefectureTables": 0,
-      "latestUpdate": "2026-10-30",
+      "latestUpdate": "2026-11-30",
       "pinned": []
     },
     {
@@ -236,7 +236,16 @@
       "govOrg": "内閣府",
       "tables": 12,
       "prefectureTables": 0,
-      "latestUpdate": "2026-10-23",
+      "latestUpdate": "2026-11-25",
+      "pinned": []
+    },
+    {
+      "statCode": "00200524",
+      "statName": "人口推計",
+      "govOrg": "総務省",
+      "tables": 12,
+      "prefectureTables": 0,
+      "latestUpdate": "2026-11-20",
       "pinned": []
     },
     {
@@ -245,7 +254,7 @@
       "govOrg": "国土交通省",
       "tables": 11,
       "prefectureTables": 0,
-      "latestUpdate": "2026-09-29",
+      "latestUpdate": "2026-11-27",
       "pinned": []
     },
     {
@@ -254,7 +263,7 @@
       "govOrg": "国土交通省",
       "tables": 10,
       "prefectureTables": 0,
-      "latestUpdate": "2026-10-13",
+      "latestUpdate": "2026-12-02",
       "pinned": []
     },
     {
@@ -263,16 +272,7 @@
       "govOrg": "内閣府",
       "tables": 8,
       "prefectureTables": 0,
-      "latestUpdate": "2026-10-15",
-      "pinned": []
-    },
-    {
-      "statCode": "00200524",
-      "statName": "人口推計",
-      "govOrg": "総務省",
-      "tables": 8,
-      "prefectureTables": 0,
-      "latestUpdate": "2026-10-20",
+      "latestUpdate": "2026-11-19",
       "pinned": []
     },
     {
@@ -281,7 +281,7 @@
       "govOrg": "法務省",
       "tables": 8,
       "prefectureTables": 0,
-      "latestUpdate": "2026-10-26",
+      "latestUpdate": "2026-11-25",
       "pinned": []
     },
     {
@@ -308,7 +308,7 @@
       "govOrg": "国土交通省",
       "tables": 7,
       "prefectureTables": 0,
-      "latestUpdate": "2026-10-23",
+      "latestUpdate": "2026-11-25",
       "pinned": []
     },
     {
@@ -353,7 +353,7 @@
       "govOrg": "国土交通省",
       "tables": 5,
       "prefectureTables": 0,
-      "latestUpdate": "2026-11-11",
+      "latestUpdate": "2026-11-17",
       "pinned": []
     },
     {
@@ -362,7 +362,7 @@
       "govOrg": "総務省",
       "tables": 4,
       "prefectureTables": 0,
-      "latestUpdate": "2026-10-23",
+      "latestUpdate": "2026-11-24",
       "pinned": []
     },
     {
@@ -371,7 +371,7 @@
       "govOrg": "法務省",
       "tables": 4,
       "prefectureTables": 0,
-      "latestUpdate": "2026-11-12",
+      "latestUpdate": "2026-11-25",
       "pinned": []
     },
     {
@@ -398,7 +398,7 @@
       "govOrg": "国土交通省",
       "tables": 3,
       "prefectureTables": 0,
-      "latestUpdate": "2026-10-30",
+      "latestUpdate": "2026-11-30",
       "pinned": []
     },
     {
@@ -407,7 +407,7 @@
       "govOrg": "国土交通省",
       "tables": 3,
       "prefectureTables": 0,
-      "latestUpdate": "2026-10-23",
+      "latestUpdate": "2026-11-27",
       "pinned": []
     },
     {
@@ -416,7 +416,7 @@
       "govOrg": "総務省",
       "tables": 2,
       "prefectureTables": 0,
-      "latestUpdate": "2026-10-30",
+      "latestUpdate": "2026-11-27",
       "pinned": []
     },
     {
@@ -425,7 +425,7 @@
       "govOrg": "法務省",
       "tables": 2,
       "prefectureTables": 0,
-      "latestUpdate": "2026-11-12",
+      "latestUpdate": "2026-11-25",
       "pinned": []
     },
     {

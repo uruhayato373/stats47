@@ -84,7 +84,15 @@ export async function fetchText(url) {
 }
 
 /** GET でステータス + content-type を確認 (本文はダウンロードしない)。 */
+// 3,000 枚超を並列で確かめると、R2 にある画像の 1〜2 枚が一時的に取れない (2026-12-05 の週次で blog・ranking の
+// 各 1 枚を「欠落」とした。どちらも 10〜11 月から R2 にあった)。通信の失敗・5xx・429 だけ 1 回取り直す
 export async function probe(url) {
+  const first = await probeOnce(url);
+  if (first.ok || !(first.status === 0 || first.status === 429 || first.status >= 500)) return first;
+  return probeOnce(url);
+}
+
+async function probeOnce(url) {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), 15000);
   try {

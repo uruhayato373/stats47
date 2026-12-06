@@ -21,3 +21,8 @@ test("credential files are never read, and prose/recorded evidence is not execut
   for (const path of [".env", "apps/web/.env.development", "docs/foo.md", "data/report.json"]) assert.equal(isSource(path), false);
   assert.deepEqual(auditSources([{ path: "packages/estat-api/src/core/client/ingest-client.ts", text }], {}), []);
 });
+test("the standalone kit shipped to buyers is out of scope, but other product-factory code is not", () => {
+  assert.equal(isSource("packages/product-factory/kits/estat-claude-code/tools/estat.mjs"), false);
+  assert.equal(isSource("packages/product-factory/kits/estat-claude-code/env.example"), false);
+  assert.equal(isSource("packages/product-factory/scripts/build-estat-kit.mjs"), true);
+});

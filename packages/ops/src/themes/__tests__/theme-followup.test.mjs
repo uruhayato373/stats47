@@ -140,14 +140,12 @@ test('insufficient measurement stays pending and unchanged recurring findings pr
   assert.equal(input.experiments[0].verdict, 'pending');
 });
 
-test('missing rendered cards or charts cannot pass as an empty list', () => {
+test('a drawn section with nothing in it cannot pass as an empty list', () => {
   const findings = runtimeFindings({
-    sections: [{ key: 'overview', count: 1, expectedCards: 2, cards: 1 }],
-    expectedChartKeys: ['trend'],
+    sections: [{ key: 'overview', count: 1, cards: 0, mayBeEmpty: false }],
     charts: [],
   });
-  assert.ok(findings.includes('section-cards:overview:1/2'));
-  assert.ok(findings.includes('missing-chart:trend'));
+  assert.ok(findings.includes('section-empty:overview'));
 });
 
 test('a passing canary cannot be recorded as a complete all-theme audit', () => {
@@ -189,15 +187,18 @@ test('unchanged reviewed evidence stays quiet but unfinished source checks resum
   );
 });
 
-test('every metric group in a section counts as a card (no fixed-year comparison tables since 2026-10-31)', () => {
-  const expected = expectedSectionPanels(
-    { metricGroups: [{ key: 'trend' }, { key: 'latest' }] },
-    { metricGroupKeys: ['trend', 'latest', 'missing'] }
-  );
-  assert.deepEqual(expected, { expectedCards: 2 });
-  const section = { key: 'overview', count: 1, cards: 2, ...expected };
+// 章の枚数は地域の観測値と描き方の決まりで変わるので予測しない。空でないことだけを見る (2026-12-06)
+test('a section is checked for being empty, not for a predicted number of cards', () => {
+  const plain = expectedSectionPanels({}, { metricGroupKeys: ['trend'] });
+  const embedded = expectedSectionPanels({}, { metricGroupKeys: [], embeddedSectionKeys: ['flow'] });
+  assert.deepEqual(plain, { mayBeEmpty: false });
+  assert.deepEqual(embedded, { mayBeEmpty: true });
+  const section = { key: 'overview', count: 1, cards: 1, ...plain };
   assert.deepEqual(runtimeFindings({ ...good(), sections: [section] }), []);
-  assert.deepEqual(runtimeFindings({ ...good(), sections: [{ ...section, cards: 1 }] }), ['section-cards:overview:1/2']);
+  assert.deepEqual(runtimeFindings({ ...good(), sections: [{ ...section, cards: 0 }] }), ['section-empty:overview']);
+  assert.deepEqual(runtimeFindings({ ...good(), sections: [{ key: 'flow', count: 1, cards: 0, ...embedded }] }), []);
+  assert.deepEqual(runtimeFindings({ ...good(), sections: [{ key: 'flow', count: 0, cards: 0, ...embedded }] }), []);
+  assert.deepEqual(runtimeFindings({ ...good(), sections: [{ key: 'overview', count: 0, cards: 0, ...plain }] }), ['section:overview:0']);
 });
 
 

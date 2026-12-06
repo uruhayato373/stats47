@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-02",
+  "fetched_at": "2026-12-03T19:00:30.780Z",
+  "account_tag": "cc10e4d021f2b259238dc98dfeebe907",
+  "d1": {
+    "readQueries": 0,
+    "writeQueries": 0,
+    "rowsRead": 0,
+    "rowsWritten": 0,
+    "databases": []
+  },
+  "workers": {
+    "totalRequests": 65028,
+    "totalErrors": 22,
+    "totalSubrequests": 536,
+    "byScript": {
+      "stats47": {
+        "requests": 64972,
+        "errors": 22,
+        "subrequests": 536,
+        "cpu_p50_us": 1186,
+        "cpu_p99_us": 3225823,
+        "wall_p50_us": 979223,
+        "wall_p99_us": 11204797
+      },
+      "__unknown__": {
+        "requests": 56,
+        "errors": 0,
+        "subrequests": 0,
+        "cpu_p50_us": 572,
+        "cpu_p99_us": 1369,
+        "wall_p50_us": 756889,
+        "wall_p99_us": 2031614
+      }
+    },
+    "totalCpuTimeUs": 22295263695,
+    "cpuTimeError": null
+  },
+  "r2_operations": {
+    "classA": 9719,
+    "classB": 595920,
+    "otherOps": 30,
+    "totalEgressBytes": 101889031641,
+    "byBucket": {
+      "doboku-note-archive": {
+        "classA": 4,
+        "classB": 16741,
+        "other": 0,
+        "egressBytes": 10360812764
+      },
+      "stats47": {
+        "classA": 9331,
+        "classB": 564559,
+        "other": 30,
+        "egressBytes": 90861358857
+      },
+      "stats47-private": {
+        "classA": 338,
+        "classB": 598,
+        "other": 0,
+        "egressBytes": 175789150
+      },
+      "doboku-note": {
+        "classA": 46,
+        "classB": 14022,
+        "other": 0,
+        "egressBytes": 491070870
+      }
+    }
+  },
+  "r2_storage": {
+    "totalBytes": 70275041435,
+    "totalObjects": 192817,
+    "byBucket": {
+      "stats47-private": {
+        "bytes": 7989125613,
+        "objects": 39056,
+        "uploads": 0
+      },
+      "stats47": {
+        "bytes": 51084924467,
+        "objects": 132337,
+        "uploads": 0
+      },
+      "doboku-note": {
+        "bytes": 1999606966,
+        "objects": 16586,
+        "uploads": 0
+      },
+      "stats47-cache": {
+        "bytes": 0,
+        "objects": 0,
+        "uploads": 0
+      },
+      "doboku-note-archive": {
+        "bytes": 9201384389,
+        "objects": 4838,
+        "uploads": 0
+      }
+    }
+  },
+  "googlebot": {
+    "status": "unavailable",
+    "reason": "GraphQL error: [{\"message\":\"Actor 'com.cloudflare.api.token.e2eb322c6ca11a0db09b74ea50a83720' does not have permission 'com.cloudflare.api.account.zone.analytics.read' for zone 4caf2866b609a964805ec6a78298ca24\",\"path\":null,\"extensions\":{\"code\":\"authz\",\"timestamp\":\"2026-12-03T19:00:29.694072501Z\",\"ra"
+  },
+  "routeCpu": {
+    "status": "unavailable",
+    "reason": "telemetry query total: HTTP 403 [{\"message\":\"Forbidden\"}]"
+  }
+}

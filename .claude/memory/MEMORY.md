@@ -6,18 +6,18 @@
 - [agent output contract](feedback_agent_output_contract.md)・[codex delegation](feedback_codex_delegation_token_saving.md) — Agent prompt 冒頭に Task Capsule と OUTPUT FORMAT。読み取りの確認・調査は Codex に分担
 - [commit in batches](feedback_commit_in_batches.md)・[no deploy per iteration](feedback_no_deploy_per_iteration.md) — 修正を重ねる間は毎回コミットせず、まとまりで 1 回 / 指示なしに main へ出さない。本番は 1 日 1 回
 - [release squash skip token](feedback_release_squash_skip_token.md)・[batch production builds](feedback_batch_production_builds.md) — squash 本文の skip-ci 印で本番デプロイが起動しない。マージ後に run を確認 / 本番ビルドは修正ごとに回さず節目に 1 回
-- [file backlog as you go](feedback_file_backlog_as_you_go.md)・[portfolio keep decision](feedback_portfolio_keep_decision_2026_10.md) — 範囲外の課題は見つけた時点で backlog へ / SNS・テーマ・Geo・商品は継続。簡素化は系統内の是正で
+- [file backlog as you go](feedback_file_backlog_as_you_go.md)・[portfolio keep decision](feedback_portfolio_keep_decision_2026_10.md) — 範囲外の課題は見つけた時点で backlog へ / 2026-10-11 は SNS・テーマ・Geo・商品を継続と決めたが、2026-12-03 に YouTube・TikTok・KDP は撤退。簡素化は系統内の是正で
 - [business vs content issues](feedback_business_vs_content_issues.md)・[content four types](feedback_content_four_types.md) — 事業イシューと問いの台帳を混ぜない / 全コンテンツは 4 型のどれか。未分類で作らない
 - [reference ui measure live](feedback_reference_ui_measure_live.md)・[kindle check by agent](feedback_kindle_check_by_agent.md) — 見本 UI は実物の computed style を測ってから / Kindle の表示確認はオーナーに頼まず自分で撮る
 - [permission grant owner only](feedback_permission_grant_owner_only.md)・[brand problem not career](feedback_brand_problem_not_career.md) — GA4/GCP の権限付与は最後をオーナーへ / 訴求は経歴「元県庁職員」でなく課題解決で。bio に絵文字も使わない
 
 ## 事業・収益化
-- [monetization contract](project_monetization_contract.md)・[affiliate strategy](affiliate-strategy.md) — AdSense の現行と口座。商品の需要は KDP を型ごとに出して 8 週の実売で確かめる (2026-11-14 に行政実務向け商品の本線をやめた)。ほかは正本への参照 / 広告の停止・文脈・重複・可視 1 秒の検証
+- [monetization contract](project_monetization_contract.md) — AdSense の現行と口座。収益の主は AdSense・データ商品は付加 (2026-12-03 に KDP を外し、2026-12-04 にノウハウ商品を e-Stat × Claude Code キット 1 本に集約)。アフィリエイト広告は 2026-11-12 に停止
 - [business plan adaptation](project_business_plan_adaptation_contract.md)・[product ledger](project_product_ledger.md) — 外部事業計画は 25 章の適合差分で取り込む / 商品の判断・価格実験の台帳。12-30 判定まで価格固定
 - [coconala withdrawal](project_coconala_withdrawal.md)・[product catalog contract](project_coconala_product_factory.md) — 2026-10-19 撤退、11-08 に台帳と自動化を削除 / 商品定義・公開記録・納品版・販売準備を分ける
-- [note product rollout](project_note_product_rollout.md)・[kindle publishing factory](project_kindle_publishing_factory.md) — note 商品は固定 SHA の納品版から作る / EPUB3 生成・30% 書き下ろし必須・KDP は人手
-- [kdp bookshelf archived view](reference_kdp_bookshelf_archived_view.md)・[kdp weekly title limit](reference_kdp_weekly_title_limit.md) — 本棚の既定表示はアーカイブ済みを出さない / 新規タイトルは週の作成数に上限 (日曜 9:00 JST に戻る)
-- [asp site attribution](project_asp_site_attribution.md)・[affiliate banner text asymmetry](project_affiliate_banner_text_asymmetry.md) — 共用 ASP 口座のサイト帰属を assert / text 広告は locationCode で弾かれる
+- [note product rollout](project_note_product_rollout.md)・[kindle publishing factory](project_kindle_publishing_factory.md) — note 商品は固定 SHA の納品版から作る / EPUB3 生成・30% 書き下ろし必須・KDP は人手 (2026-12-03 から新規投資なし)
+- [kdp bookshelf archived view](reference_kdp_bookshelf_archived_view.md) — 本棚の既定表示はアーカイブ済みを出さない (KDP は 2026-12-03 に事業から外れ、既刊の保守のみ)
+- [asp site attribution](project_asp_site_attribution.md) — 共用 ASP 口座のサイト帰属を assert (stats47 のアフィリエイトは 2026-11-12 に停止。再開時と doboku-note 用)
 - [competitor indicator benchmark](project_competitor_indicator_benchmark.md)・[competitor riskmap jp](project_competitor_riskmap_jp.md) — 指標数は競合超え。課題は需要と CTR / SNS 直接競合 @riskmap.jp
 
 ## 計測・分析

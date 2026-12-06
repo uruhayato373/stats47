@@ -74,26 +74,37 @@ export function releaseLock() {
  *   使う呼び元だけが true を渡す。true のとき download の自動 cancel も外れるため、
  *   呼び元は保存先と対象ファイルを自分で限定すること。
  */
+/**
+ * 専用プロファイルを開くときの起動の設定。
+ *
+ * このプロファイルは `cli.mjs login` で素の Chrome がログインしたもので、認証 cookie は OS のキーチェーンの鍵で
+ * 暗号化されている (v11)。Playwright は既定で `--use-mock-keychain` と `--password-store=basic` を付けるので、
+ * そのまま開くと Chrome は cookie を復号できず、認証 cookie を捨てる (2026-12-02 に 48 件 → 3 件。
+ * GOOGLE-ADMIN-PROFILE-WIPE-01)。この 2 つを外して、素の Chrome と同じ鍵で開く。
+ * Google はサインイン画面で automation 検知を行い「安全でないブラウザ」として拒否するので、
+ * 実 Chrome channel + AutomationControlled 抑制でログイン済み session を使う。サインイン自体が拒否される場合は
+ * `cli.mjs login` (CDP 非接続の素の Chrome) で人間が一度ログインし、このプロファイルを再利用する (credential には触れない)。
+ */
+export function adminLaunchOptions({ acceptDownloads = false, headless = false } = {}) {
+  return {
+    channel: "chrome",
+    headless,
+    locale: "ja-JP",
+    timezoneId: "Asia/Tokyo",
+    viewport: { width: 1440, height: 1000 },
+    acceptDownloads,
+    args: ["--disable-blink-features=AutomationControlled", "--no-first-run", "--no-default-browser-check"],
+    ignoreDefaultArgs: ["--enable-automation", "--use-mock-keychain", "--password-store=basic"],
+  };
+}
+
 export async function launchAdminContext({ acceptDownloads = false } = {}) {
   if (unattended()) {
     const context = await measurementContext('gsc', { acceptDownloads });
     return { context, page: await context.newPage() };
   }
   fs.mkdirSync(PROFILE_DIR, { recursive: true });
-  const context = await chromium.launchPersistentContext(PROFILE_DIR, {
-    channel: "chrome",
-    headless: false,
-    locale: "ja-JP",
-    timezoneId: "Asia/Tokyo",
-    viewport: { width: 1440, height: 1000 },
-    acceptDownloads,
-    // Google はサインイン画面で automation 検知を行い「安全でないブラウザ」として拒否する。
-    // 実 Chrome channel + AutomationControlled 抑制でログイン済み session の利用を可能にする。
-    // それでもサインイン自体が拒否される場合は `cli.mjs login` (CDP 非接続の素の Chrome) で
-    // 人間が一度ログインし、このプロファイルを再利用する (credential には一切触れない)。
-    args: ["--disable-blink-features=AutomationControlled", "--no-first-run", "--no-default-browser-check"],
-    ignoreDefaultArgs: ["--enable-automation"],
-  });
+  const context = await chromium.launchPersistentContext(PROFILE_DIR, adminLaunchOptions({ acceptDownloads }));
   // download は既定で受け付けない (opt-in したときだけ呼び元に委ねる)
   if (!acceptDownloads) {
     context.on("page", (p) => p.on("download", (d) => d.cancel().catch(() => {})));

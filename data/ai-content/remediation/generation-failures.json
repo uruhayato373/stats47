@@ -72,6 +72,12 @@
       "lastReason": "gemini-daily",
       "lastFailedAt": "2026-11-15",
       "firstFailedAt": "2026-11-12"
+    },
+    "census-population-change-5y": {
+      "failCount": 2,
+      "lastReason": "gemini-daily",
+      "lastFailedAt": "2026-12-06",
+      "firstFailedAt": "2026-12-05"
     }
   }
 }

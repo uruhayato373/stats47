@@ -103,8 +103,11 @@ noteだけは`node .claude/scripts/measurement/restore.mjs note --inventory-only
 npm run weekly:collect
 # 切れた取得元に本人が入り直す (2FA を含め、開いたブラウザで最大 10 分待つ。KDP は Reports の認証まで待つ)
 node packages/ops/src/measurement/refresh-session.mjs kdp --wait-human
-# Googleは通常Chromeの専用profileで本人ログイン後、その専用Chromeを終了する。取得時に profile から取り出す。
-node .claude/scripts/google-admin/cli.mjs login
+# Googleは通常Chromeの専用profileで本人ログイン後、その専用Chromeを Cmd+Q で終了する (--wait は終了まで待つ)。取得時に profile から取り出す。
+node .claude/scripts/google-admin/cli.mjs login --wait
+# Google に実際に入れるかを、取得と同じ経路 (専用 profile の一時コピー) で確かめる。cookie の期限では分からない失敗を見る。
+# 終了した Chrome が残したロックは自動で片付ける。日次タスクが金曜の朝に回し、だめなら通知する。
+node packages/ops/src/measurement/gsc-login-probe.mjs
 # 入り直したあと、ログインの保ち直しと取得だけをやり直す
 bash scripts/scheduled/measurement-session-refresh.sh
 npm run measurement:status -- --check

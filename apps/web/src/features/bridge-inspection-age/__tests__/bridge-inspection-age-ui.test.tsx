@@ -56,7 +56,8 @@ beforeEach(() => {
 });
 afterEach(cleanup);
 describe('共通県選択に連動する架設年度表', () => {
-  it('全国→全47県→全国で7帯の人数と不明を含む分母を切り替える', () => {
+  // 全47県を総当たりするので、週次の coverage 計測付きの全件実行では既定の 10 秒を超える (2026-12-05 に時間切れ)
+  it('全国→全47県→全国で7帯の人数と不明を含む分母を切り替える', { timeout: 30_000 }, () => {
     const { container } = render(
       <Context>
         <ThemeBridgeInspectionAgeClient snapshot={snapshot} />

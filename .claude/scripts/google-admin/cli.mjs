@@ -366,14 +366,16 @@ async function runLogin() {
   console.log("素の Chrome (automation 非接続) を専用プロファイルで開きます。");
   console.log("1. 開いたウィンドウで Google にログイン (stats47 のアカウント)");
   console.log("2. analytics.google.com が表示できることを確認");
-  console.log("3. その Chrome ウィンドウを完全に終了 (Cmd+Q)");
-  console.log("4. `npm run google-admin:audit-ui` を再実行\n");
+  console.log("3. その Chrome を完全に終了 (Cmd+Q。ウィンドウを閉じるだけでは終了しない)");
+  console.log("4. 入れたかの確認: `node packages/ops/src/measurement/gsc-login-probe.mjs` (取得と同じ経路で確かめる)");
+  console.log("   `npm run google-admin:audit-ui` は実行しない (専用プロファイルの認証 cookie が消える。GOOGLE-ADMIN-PROFILE-WIPE-01)\n");
   spawn(
     "open",
     ["-na", "Google Chrome", "--args", `--user-data-dir=${PROFILE_DIR}`, "--no-first-run", "--no-default-browser-check", "https://accounts.google.com/"],
     { detached: true, stdio: "ignore" },
   ).unref();
   if (!argv.includes("--wait")) return;
+  console.log("Chrome の終了を待ちます (最大 10 分)。");
   const waited = await waitForProfileClosed(PROFILE_DIR);
   const after = check();
   console.log(JSON.stringify({ source: "gsc", status: after.usable ? "ok" : waited === "closed" ? "not_logged_in" : waited, state: after.state, opened: true }));

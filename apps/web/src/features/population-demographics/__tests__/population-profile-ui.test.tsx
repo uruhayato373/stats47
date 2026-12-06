@@ -142,7 +142,8 @@ describe("synthetic profileとカードの同一計算", () => {
       ),
     ).toBeNull();
   });
-  it("全47県・3男女・21年齢の県間in/outが全相手県の合計に一致する", () => {
+  // 全47県を総当たりするので、週次の coverage 計測付きの全件実行では既定の 10 秒を超える (2026-12-05 に時間切れ)
+  it("全47県・3男女・21年齢の県間in/outが全相手県の合計に一致する", { timeout: 30_000 }, () => {
     let n = 0;
     for (const area of migration.areas)
       for (const sex of ["0", "1", "2"] as const)

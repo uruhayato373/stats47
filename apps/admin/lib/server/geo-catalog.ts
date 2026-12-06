@@ -128,7 +128,7 @@ export function geoCatalogData(): GeoCatalogData {
     };
   });
   const lifecycle = GEO_CONTENT_LIFECYCLE.map((content) => {
-    const article = noteByKey.get(content.paid.articleKey);
+    const article = content.paid ? noteByKey.get(content.paid.articleKey) : undefined;
     return { ...content, paidHasBody: article !== undefined && article.r2Body !== false };
   });
   const gisCatalog = wrap(() =>
