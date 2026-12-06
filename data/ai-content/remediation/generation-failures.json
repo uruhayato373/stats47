@@ -74,15 +74,9 @@
       "firstFailedAt": "2026-11-12"
     },
     "census-population-change-5y": {
-      "failCount": 1,
+      "failCount": 2,
       "lastReason": "gemini-daily",
-      "lastFailedAt": "2026-12-05",
-      "firstFailedAt": "2026-12-05"
-    },
-    "natural-disaster-destroyed-houses": {
-      "failCount": 1,
-      "lastReason": "gemini-daily",
-      "lastFailedAt": "2026-12-05",
+      "lastFailedAt": "2026-12-06",
       "firstFailedAt": "2026-12-05"
     }
   }

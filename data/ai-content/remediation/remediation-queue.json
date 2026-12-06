@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-05T00:06:30.132Z",
+  "generatedAt": "2026-12-06T00:06:32.393Z",
   "gscSnapshot": "2026-W48",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 2624,
-    "done": 1421,
-    "needsRegen": 1203,
+    "done": 1439,
+    "needsRegen": 1185,
     "needsByReason": {
       "stale-year": 785,
-      "missing": 418
+      "missing": 400
     },
     "notEligible": 0,
     "notEligibleByCode": {},
     "doneButUnhealthy": 0,
-    "doneImpressions": 167869,
-    "needsImpressions": 48773,
+    "doneImpressions": 170872,
+    "needsImpressions": 45770,
     "manualEscalationTier": 30,
     "geminiDailyLimit": 3
   },
@@ -546,10 +546,16 @@
       "impressions": 776,
       "clicks": 31,
       "position": 4.76,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Sat, 05 Dec 2026 00:14:00 GMT",
+      "updatedAt": "2026-12-05T00:06:47.496Z"
     },
     {
       "rankingKey": "forestry-mushroom-output-value",
@@ -2195,7 +2201,7 @@
       "updatedAt": "2026-11-22T23:59:57.140Z",
       "contentYear": "2023",
       "dataYear": "2024",
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "roundwood-production-volume",
@@ -3007,10 +3013,14 @@
       "impressions": 206,
       "clicks": 10,
       "position": 4.26,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "pref-len"
+      ],
+      "lastModified": "Sat, 05 Dec 2026 00:13:59 GMT",
+      "updatedAt": "2026-12-05T00:07:07.713Z"
     },
     {
       "rankingKey": "konnyaku-consumption-expenditure",
@@ -3265,10 +3275,16 @@
       "impressions": 193,
       "clicks": 14,
       "position": 5.08,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Sat, 05 Dec 2026 00:13:59 GMT",
+      "updatedAt": "2026-12-05T00:07:25.629Z"
     },
     {
       "rankingKey": "nurse-count",
@@ -3346,10 +3362,16 @@
       "impressions": 186,
       "clicks": 3,
       "position": 5.41,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Sat, 05 Dec 2026 00:13:59 GMT",
+      "updatedAt": "2026-12-05T00:07:43.182Z"
     },
     {
       "rankingKey": "post-office-count",
@@ -3448,10 +3470,16 @@
       "impressions": 178,
       "clicks": 18,
       "position": 6.73,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Sat, 05 Dec 2026 00:13:59 GMT",
+      "updatedAt": "2026-12-05T00:08:01.822Z"
     },
     {
       "rankingKey": "sports-participation-rate-swimming",
@@ -3525,10 +3553,14 @@
       "impressions": 173,
       "clicks": 7,
       "position": 4.68,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "pref-len"
+      ],
+      "lastModified": "Sat, 05 Dec 2026 00:13:59 GMT",
+      "updatedAt": "2026-12-05T00:08:16.216Z"
     },
     {
       "rankingKey": "gpp-manufacturing",
@@ -4870,10 +4902,16 @@
       "impressions": 122,
       "clicks": 9,
       "position": 4.76,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Sat, 05 Dec 2026 00:14:00 GMT",
+      "updatedAt": "2026-12-05T00:08:33.682Z"
     },
     {
       "rankingKey": "bonus-admin-prefecture",
@@ -4906,10 +4944,16 @@
       "impressions": 120,
       "clicks": 3,
       "position": 7.91,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Sat, 05 Dec 2026 00:13:59 GMT",
+      "updatedAt": "2026-12-05T00:08:50.973Z"
     },
     {
       "rankingKey": "garbage-collection-population",
@@ -5013,10 +5057,16 @@
       "impressions": 118,
       "clicks": 11,
       "position": 4.61,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Sat, 05 Dec 2026 00:14:00 GMT",
+      "updatedAt": "2026-12-05T00:09:06.383Z"
     },
     {
       "rankingKey": "new-owner-occupied-starts",
@@ -5264,10 +5314,16 @@
       "impressions": 112,
       "clicks": 7,
       "position": 6.32,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Sat, 05 Dec 2026 00:13:59 GMT",
+      "updatedAt": "2026-12-05T00:09:23.769Z"
     },
     {
       "rankingKey": "households-on-public-assistance",
@@ -5330,10 +5386,16 @@
       "impressions": 111,
       "clicks": 5,
       "position": 5.49,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Sat, 05 Dec 2026 00:14:00 GMT",
+      "updatedAt": "2026-12-05T00:09:42.622Z"
     },
     {
       "rankingKey": "nursery-teacher-annual-income",
@@ -5410,10 +5472,16 @@
       "impressions": 109,
       "clicks": 5,
       "position": 6,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Sat, 05 Dec 2026 00:13:59 GMT",
+      "updatedAt": "2026-12-05T00:10:28.298Z"
     },
     {
       "rankingKey": "junior-high-club-per100-badminton",
@@ -5434,10 +5502,15 @@
       "impressions": 108,
       "clicks": 7,
       "position": 6.55,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Sat, 05 Dec 2026 00:13:59 GMT",
+      "updatedAt": "2026-12-05T00:10:46.745Z"
     },
     {
       "rankingKey": "natural-disaster-missing-persons",
@@ -5593,10 +5666,16 @@
       "impressions": 104,
       "clicks": 2,
       "position": 5.68,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Sat, 05 Dec 2026 00:14:00 GMT",
+      "updatedAt": "2026-12-05T00:11:01.488Z"
     },
     {
       "rankingKey": "gasoline-sales-volume",
@@ -5771,10 +5850,17 @@
       "impressions": 100,
       "clicks": 0,
       "position": 7.76,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Sat, 05 Dec 2026 00:13:59 GMT",
+      "updatedAt": "2026-12-05T00:11:21.500Z"
     },
     {
       "rankingKey": "green-beans-consumption-quantity",
@@ -5874,10 +5960,16 @@
       "impressions": 98,
       "clicks": 5,
       "position": 6.18,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Sat, 05 Dec 2026 00:14:00 GMT",
+      "updatedAt": "2026-12-05T00:11:36.406Z"
     },
     {
       "rankingKey": "other-vegetable-pickles-consumption-expenditure",
@@ -6048,10 +6140,15 @@
       "impressions": 95,
       "clicks": 3,
       "position": 3.73,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Sat, 05 Dec 2026 00:14:00 GMT",
+      "updatedAt": "2026-12-05T00:11:52.469Z"
     },
     {
       "rankingKey": "tomato-consumption-quantity",
@@ -6116,10 +6213,16 @@
       "impressions": 94,
       "clicks": 3,
       "position": 5.39,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Sat, 05 Dec 2026 00:13:59 GMT",
+      "updatedAt": "2026-12-05T00:12:10.019Z"
     },
     {
       "rankingKey": "large-scale-park-count",
