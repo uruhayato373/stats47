@@ -23,6 +23,7 @@ import { describe, expect, it } from "vitest";
 
 import {
   buildRankingContentPrompt,
+  prefCounter,
   type RankingContentInput,
 } from "../prompts/ranking-content-prompt";
 
@@ -110,5 +111,23 @@ describe("括弧禁止ルールの配置", () => {
   it("末尾の詳細ルールも残っている (冒頭は要約・詳細は文体ルール)", () => {
     const prompt = buildRankingContentPrompt(input);
     expect(prompt).toContain("括弧による数値挿入を全面禁止");
+  });
+});
+
+// 「平均を上回る県: 16 県」という見本が、都・道・府を含む集合を「16県」と書く誤りを公開中の 1,878 件に入れていた
+// (2026-12-06。検査 pref-count-unit が止める)。数え方を機械で決めて渡し、見本に「N県」を残さない
+describe("集合の数え方を機械で渡す", () => {
+  it("含まれる字を 都・道・府・県 の順に並べる", () => {
+    expect(prefCounter([{ areaName: "東京都" }, { areaName: "秋田県" }])).toBe("都県");
+    expect(prefCounter([{ areaName: "北海道" }, { areaName: "大阪府" }, { areaName: "京都府" }, { areaName: "青森県" }])).toBe("道府県");
+    expect(prefCounter([{ areaName: "秋田県" }])).toBe("県");
+  });
+
+  it("平均の上下の数を正しい数え方で書き、見本に「N県」を残さない", () => {
+    const prompt = buildRankingContentPrompt(input);
+    // 兵庫県 43047・京都府 41000 が平均 30000 を上回り、沖縄県が下回る
+    expect(prompt).toContain("平均を上回る数: 2府県");
+    expect(prompt).toContain("平均を下回る数: 1県");
+    expect(prompt).not.toMatch(/上位5県の値|上回る県: \d/);
   });
 });

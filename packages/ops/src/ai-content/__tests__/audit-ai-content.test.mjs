@@ -71,3 +71,42 @@ test("national-average-wording: 文が公表値だと言っていれば許し、
     false,
   );
 });
+
+// 件数の単位 (2026-12-06): 東京都を含む集合を「上位5県」「上回るのは2県」と数えると誤り。
+// 地方の中の数え方と、県だけの集合は許す
+function ctxWithAreas(extra = {}) {
+  const areas = [
+    { areaName: "東京都", value: 90, rank: 1 },
+    { areaName: "秋田県", value: 80, rank: 2 },
+    { areaName: "山形県", value: 30, rank: 3 },
+    { areaName: "岩手県", value: 20, rank: 4 },
+    { areaName: "青森県", value: 10, rank: 5 },
+  ];
+  return { count: 5, byAreaName: new Map(), allowed: [], min: 0, max: 100, unitMult: 1, areas, ...extra };
+}
+const hasCode = (result, code) => result.blockers.some((finding) => finding.code === code);
+
+test("pref-count-unit: 都を含む上位の集合と平均の上下の件数を「県」で数えると blocker", () => {
+  const row = rowWithCommentary(5);
+  row.insights = "上位2県は高い水準にある。単純平均を上回るのは2県、下回るのは3県である。";
+  const result = auditRow(row, { valueContext: ctxWithAreas() });
+  assert.equal(hasCode(result, "pref-count-unit"), true);
+  assert.match(result.blockers.find((f) => f.code === "pref-count-unit").msg, /2 件/);
+});
+
+test("pref-count-unit: 県だけの集合・地方の中の数え方・都道府県と書いた件数は許す", () => {
+  const row = rowWithCommentary(5);
+  row.insights = "下位3県はいずれも低い。東北の上位2県は高い。単純平均を上回るのは2都道府県である。";
+  assert.equal(hasCode(auditRow(row, { valueContext: ctxWithAreas() }), "pref-count-unit"), false);
+});
+
+test("stale-year: 解説の年が観測値の最新年より古ければ blocker、同じ年なら通す", () => {
+  const row = { ...rowWithCommentary(5), yearCode: "2022" };
+  assert.equal(hasCode(auditRow(row, { valueContext: ctxWithAreas({ latestYearCode: "2023" }) }), "stale-year"), true);
+  assert.equal(
+    hasCode(auditRow({ ...row, yearCode: "2023" }, { valueContext: ctxWithAreas({ latestYearCode: "2023" }) }), "stale-year"),
+    false,
+  );
+  // 照合コンテキストが無いオフライン検査では判定しない (作り直しの列の判定は year-freshness が持つ)
+  assert.equal(hasCode(auditRow(row), "stale-year"), false);
+});

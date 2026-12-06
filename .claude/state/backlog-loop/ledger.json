@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T02:12:21.416Z",
+  "updatedAt": "2026-12-06T02:52:32.710Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -17801,6 +17801,41 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-12-06T02:12:21.416Z"
+    },
+    "AI-CONTENT-PREF-VALUE-SCALE-01": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-06T02:52:32.710Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "node --test packages/ops/src/ai-content/__tests__/ packages/ai-content/src/audit/__tests__/",
+              "npx vitest run src/services/__tests__/ (packages/ai-content)",
+              "npx tsc --noEmit -p packages/ai-content"
+            ],
+            "pass": true
+          },
+          "evidence": "値の食い違いは 12-02 の全件照合で blocker 0。12-06: ③ 公開の検査に stale-year (最新年より古い年) を blocker で追加、② 件数の数え方の検査 pref-count-unit とプロンプトの数え方を追加。公開中の 1,878 件の直しは AI-CONTENT-COUNT-UNIT-01 へ引き継ぐ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-06T02:52:32.710Z"
     }
   }
 }

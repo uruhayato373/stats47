@@ -115,6 +115,8 @@ GSC 表示のあるランキングは全キーの ~40% で、imp の大半は He
 | テキストの数値 (insights / regionalAnalysis / faq / commentary) | 実データの**最大値を超える**もののみ | **blocker** `out-of-range-number` |
 | 観測値が無い県の解説 | 未収録・対象外の可能性 | warn `pref-unknown-area` |
 | values.json に同名の県が複数行 | どの行が正か決定できず照合不能 | warn `values-duplicate-areas` |
+| 都・道・府を含む全国の集合 (上位 N・下位 N・単純平均の上下) を「N県」と数える | 件数が全国の集合と一致し、文に地方の語が無いときだけ (2026-12-06) | **blocker** `pref-count-unit` |
+| 解説の年が values.json の最新年より古い | 古い年の解説は既定の年の表示に出ないので公開せず最新年で作り直す (2026-12-06) | **blocker** `stale-year` |
 
 **テキスト側を「厳密一致」にできない理由** (公開済み 153 件で 2 度実測して失敗した):
 

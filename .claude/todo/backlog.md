@@ -21,20 +21,7 @@ updated: 2026-11-01
 
 ## 🔴 高 — 今月中に着手したい
 
-### [AI-CONTENT-PREF-VALUE-SCALE-01] 公開中の AI 解説の県別の値が観測値と 10〜1000 倍ずれているのを直す
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [検証:node .claude/scripts/ai-content/audit-ai-content.mjs] [起票:2026-11-30] [領域:データ]
-
-- **証拠 (2026-11-30)**: 公開 R2 の `app/ranking/doctor-annual-income/ai-content.json` が「21,288.1万円」と書くが、同じ指標の values.json の 2020 年の値は 1,800〜2,100 万円台 (実データ 2,128.81 の 10 倍)。agent の `audit-ai-content.mjs` の pref-data-mismatch では physical-therapist-annual-income・convenience-store-sales・actual-income-worker-households-per-month も同じ型 (この 3 件は未確認)。
-- **次**: 全件に `audit-ai-content.mjs` の pref-data-mismatch を当てて数え、作り直して公開する。公開前の監査がこの型を止めているかも確かめる (止めていなければ blocker を足す)。
-- **完了条件**: 公開中の ai-content の県別の値が観測値と食い違う件が 0。
-
-
 並び順が着手順。上限 10 枚 (DG081)。2026-11-01 の月次計画で 13 枚 → 8 枚に整理した後、同日のオーナー判断で Gemini 無料枠の復旧を追加し、子育ての2枚を 🟡 へ移し、家計調査の1枚を 🔴 に上げて 8 枚。サイト重点は家計調査へ変更、商品重点は製造品出荷額を維持。10 月の重点の残り・30 日超の未着手・維持領域のカードは 🟡 へ送った。
-- **全件の照合 (2026-11-30)**: 公開中の 2,170 件を照合し、県別の値・順位の食い違いは 18 件。値の桁違いは actual-income-worker-households-per-month (単位 1/1000)・doctor/physical-therapist-annual-income (10 倍)・convenience-store-sales・dairy-cattle-count で、残りは順位の 1〜2 ずれと丸め。公開前の監査は pref-data-mismatch を blocker で止める (古い公開分が残っている)
-- **追補 (2026-11-30・作り直しの担当の指摘)**: ① 公開前の監査は構造の値と最大値超えしか見ないので、地方内の最高・最低や件数の誤り (例: 非正規雇用率で最下位の県に「次ぐ」) が通る。ほかの公開中の解説にも同じ誤りがありうる ② 年収系 5 件と actual-income は最新年より古い年のままで、stale-year として作り直しに戻る見込み ③ [仮説] コンビニの 2 指標は暦年の年計なのに item の yearName が「年度」の可能性がある。検証: e-Stat の時間軸コードを確かめる
-- **追補 (2026-11-30・内容の審査)**: ③の対象は `data/metrics/convenience-store-sales.ts`・`convenience-store-count-commercial.ts` の `yearFormat` (年度表示。e-Stat 表 0004032502 の時間軸で暦年か確かめて直す)。②の 6 指標 (actual-income・carpenter・doctor・physical-therapist・pilot・public-health-nurse) は最新年より古い年の解説なので、公開しても既定の年の表示に出ない。公開の検査に最新年との照合が無いことも直す候補
-- **2026-11-30 公開**: 値の桁違い・順位のずれ・全国平均の言い回しがあった 20 件を、内容の審査を通して公開した (PASS 5 件 + 直して PASS の 15 件)。コンビニ 3 指標の yearFormat は calendar に直した (画面の年は main 反映と ranking-values の作り直し後に「年」になる)。残り: ② 喘息・財政力・木造住宅率・操縦士の「県」の件数の単位 (都道府県を含む) ③ 公開の検査に最新年との照合を足すか決める
-- **済み (2026-12-02)**: ① 全件の照合を流し直した。公開中の ai-content 2,052 件 (解説の無いキー 454 件を除く既知のキー 2,506 件) を `audit-ai-content.mjs` の `auditRow` と実データ照合 (`loadValueContext`) で調べ、pref-data-mismatch を含む blocker は 0 件
 
 ### [AI-CONTENT-MISSING-01] 解説の無い都道府県ランキング 454 件に解説を付ける
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [検証:node .claude/scripts/ai-content/build-ai-content-queue.mjs] [起票:2026-12-03] [領域:データ]
@@ -48,6 +35,14 @@ updated: 2026-11-01
 - **完了条件**: `build-ai-content-queue.mjs` の `missing` が 0 件。
 
 ## 🟡 中 — 2〜3ヶ月以内
+
+### [AI-CONTENT-COUNT-UNIT-01] 公開中の AI 解説 1,878 件が東京都・北海道・大阪府を含む集合を「N県」と数えているのを直す
+タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [待ち:判断] [検証:node .claude/scripts/ai-content/audit-ai-content.mjs] [起票:2026-12-06] [期日:2026-12-12] [領域:データ]
+
+- **証拠 (2026-12-06)**: 公開中の ai-content 2,125 件に検査 `pref-count-unit` を当てると 1,878 件が該当した (例: 喘息の外来受療率「平均を上回るのは16県」= 東京都を含む、財政力指数「26県が…下回って」= 北海道を含む)。多い形は「上回る県はN県」1,534・「上位N県」1,187・「下回る県はN県」1,105。原因は生成プロンプトの見本 (「平均を上回る県: N 県」「上位5県の値の合計」) で、同じ日にプロンプトを直し、検査を公開前の blocker にした (新しく作る解説には入らない)。同じ照合で、最新年より古い年の解説が 781 件あった (作り直しの列 `stale-year` が拾う)
+- **決めること**: 公開中の分を (a) 文が崩れない箇所だけ機械で置き換えて上書きする (「全国平均」の言い換え `national-average-fix.ts` と同じ型。数え方は観測値の集合から決める) か、(b) 毎朝の作り直しで順に置き換わるのを待つか。(a) は R2 の正本の上書きなのでオーナーの承認が要る
+- **次**: (a) なら置き換えの規則を書き、全件で置き換え前後の検査の件数を出して、崩れる文の割合を見てから承認を取る
+- **完了条件**: 公開中の ai-content の `pref-count-unit` が 0 件
 
 ### [GSC-COV-SITEMAP-20261205] GSC 是正: sitemap に無い未登録ページ 10 件を sitemap へ載せるか noindex にする
 
