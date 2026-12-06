@@ -32,6 +32,10 @@ on:
         description: "公開する rankingKey (空白/カンマ区切り)。空なら outbox 全件"
         required: false
         type: string
+      rewrite:
+        description: "公開中の解説を機械で直す (count-unit = 「N県」の数え方。R2 の正本の上書きなのでオーナーの承認後だけ)。空なら通常の公開"
+        required: false
+        type: string
   push:
     branches: [develop]
     paths:
@@ -58,6 +62,7 @@ env:
 
 jobs:
   publish:
+    if: ${{ !inputs.rewrite }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -185,4 +190,52 @@ jobs:
           {
             echo "- ✅ 公開: ${PUBLISHED:-なし}"
             echo "- ⏭️ ゲート未達スキップ: ${SKIPPED:-なし}"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  # 公開中の解説の「N県」の数え方を機械で直す (AI-CONTENT-COUNT-UNIT-01)。送り箱を通さず、CI の中で公開 R2 から読んで
+  # 置き換え、置き換え後に新しい blocker が出ない解説だけを R2 へ戻す (1,990 件を送り箱に置くと git に数十 MB 残るため)。
+  # R2 の正本の上書きなので、dry-run (node .claude/scripts/ai-content/fix-count-unit.mjs) の件数と例をオーナーが承認してから起動する
+  rewrite-count-unit:
+    if: ${{ inputs.rewrite == 'count-unit' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: 🧰 Checkout develop
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: develop
+
+      - name: 🟢 Setup Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: 📦 Install dependencies
+        run: npm ci
+
+      - name: ✏️ Rewrite count unit
+        run: |
+          node .claude/scripts/ai-content/fix-count-unit.mjs --apply --out .local/r2 --keys-out "$RUNNER_TEMP/count-unit-keys.txt" | tee "$RUNNER_TEMP/count-unit.log"
+          COUNT=$(grep -c . "$RUNNER_TEMP/count-unit-keys.txt" || true)
+          echo "REWRITTEN=$COUNT" >> "$GITHUB_ENV"
+          [ "$COUNT" -gt 0 ] || { echo "::error::置き換える解説が 0 件"; exit 1; }
+
+      - name: 📤 Push rewritten ai-content to R2
+        # ai-content.json は R2 が正本。オーナーの承認を得た置き換えで上書きするため許す
+        run: npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --allow-authoritative-overwrite --prefix app/ranking
+
+      - name: 🧹 Purge CDN (書き換えた ranking ページ)
+        run: |
+          URLS=()
+          while read -r KEY; do [ -n "$KEY" ] && URLS+=("https://stats47.jp/ranking/$KEY"); done < "$RUNNER_TEMP/count-unit-keys.txt"
+          npx tsx packages/r2-storage/src/scripts/purge-cache.ts --urls "${URLS[@]}" || true
+          npx tsx packages/r2-storage/src/scripts/purge-worker-cache.ts --urls "${URLS[@]}"
+
+      - name: 📝 Summary
+        if: always()
+        run: |
+          {
+            echo "- ✏️ 数え方を直した解説: ${REWRITTEN:-0} 件"
+            head -3 "$RUNNER_TEMP/count-unit.log" 2>/dev/null | sed 's/^/- /'
           } >> "$GITHUB_STEP_SUMMARY"

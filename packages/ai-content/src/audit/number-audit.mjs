@@ -251,6 +251,8 @@ export function buildValueContext({ values, unit, yearCode } = {}) {
     unitMult,
     allowed: [...allowed].filter((n) => Number.isFinite(n)),
     byAreaName,
+    /** 県名・値・順位の一覧 (件数の単位の検査が上位 N・平均の上下の集合を作るのに使う) */
+    areas: rows.map((r) => ({ areaName: r.areaName, value: r.value, rank: r.rank })),
     count: rows.length,
     /** 同名複数行を含むか (含む場合 partition の素性が怪しいので照合は緩める) */
     hasDuplicateAreas: [...byAreaName.values()].some((l) => l.length > 1),

@@ -682,3 +682,14 @@ import しただけで 38 URL の PSI 計測が走り、`.claude/state/metrics/p
   - 並び順の変更: `git show 212d2611d4 -- apps/web/src/features/ranking/components/RankingKeyPage/RankingKeyPageClient.tsx`
 - **判定**: カードの完了条件 (3 週連続でベースライン 9,347ms 未満) は満たした。ベースライン値は更新していない。effect ラベルは付けない (実測は LCP 要素の入れ替わりを示し、地図タイル自体の改善を示さないため)。
 - **未確定 / 仮説**: **[仮説]** 地図は依然として mobile の LCP 候補になり得るが、初期表示の外にあるため lab の LCP に選ばれなくなっただけで、タイルの発見遅延は残っている。検証コマンド: 地図が初期表示に入る幅・高さ (412x915 など) で `ranking/total-population` を実ブラウザで開き、`largest-contentful-paint-element` と `resourceLoadDelay` を取り直す。検証期日: 次回 PERF 系の監査。期日後の判定: 地図が初期表示の外で、LCP がバナー・見出しのままなら仮説支持 (地図の LCP 改善は不要と判断できる)。
+
+### [UI-FOLLOWUP-02-CLS] Sankey 図とヒストグラムのページのスマホ CLS (計測のみ・施策なし)
+
+- **計測日**: 2026-12-06 13:45 JST / 本番 (main b667e9491)
+- **計測方法**: 公開 PSI API はこの日の上限に達して失敗した (`Quota exceeded ... Queries per day`)。代わりに chrome-devtools のパフォーマンストレース (Lighthouse と同じ trace engine) を、幅 412px・mobile・CPU 4 倍の制限・Slow 4G・キャッシュなしで 1 回ずつ取った。PSI の値そのものではなく lab の 1 回の観測。
+- **実測**:
+  - `/themes/labor-mobility` (通勤の Sankey 図): CLS 0.18 / LCP 3,624 ms。ずれた要素は `div#mys-content.GoogleActiveViewElement` の 1 件 (score 0.1785、読み込み開始から 9.9 秒後)。Sankey 図の要素はずれの一覧に出なかった。
+  - `/municipalities/ranking/manufacturing-shipment-amount/13000` (ヒストグラム): CLS 0.01 / LCP 3,088 ms。
+- **判定**: Sankey 図とヒストグラムの、幅を測ってから高さが変わる描画は、この計測では CLS を生んでいない。`/themes/labor-mobility` の 0.18 は広告の枠の出現によるもので、チャートの直しの対象ではない。
+- **未確定**: 広告の枠のずれが実利用者でも出ているかは、CrUX にこのページの記録が無く未確認。広告の配置はオーナーの判断待ちの AdSense の配置の決定と一緒に扱う。
+- **再計測**: `curl "https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https%3A%2F%2Fstats47.jp%2Fthemes%2Flabor-mobility&strategy=mobile"` の `audits["layout-shifts"]`。

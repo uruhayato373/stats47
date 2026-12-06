@@ -13,50 +13,40 @@
  * 前回配信と同じ中身なら引き継がれる (generate-ranking-values.ts)。年次の統計は数か月変わらないので、
  * 毎週作り直す正規化 snapshot のほうが新しいのが正常で、差の絶対値で見るとその全件が違反になる。
  * 違反にするのは「values.json は変わったのに、正規化がそれより 8 日を超えて古いまま」の向きだけ。
- * 正規化の writer が止まったこと自体は、下の絶対鮮度が捕まえる。
+ * 正規化の writer が止まったこと自体は、sync-snapshots の run の失敗で見える (下の注記)。
  */
 export const NORMALIZED_STALE_DAYS = 8;
 
-/**
- * 正規化 snapshot の **絶対鮮度** の上限日数 (現在時刻との差)。
- *
- * NORMALIZED_STALE_DAYS は values.json との**相対**比較なので、values.json 自身も同時に
- * 凍結していると素通りする (2026-07-29 実測: inpatient-rate-per-100k は values.json 05-22 /
- * 正規化 05-21 で 1 日差のため検知できず、100 倍の誤値が残っていた)。
- * writer は sync-snapshots のたびに全 target を上書きするので、正常運用なら 30 日を超えない。
- * 「writer が動かなくなった」ものを相対比較の死角なしに捕まえる。
+/*
+ * 2026-12-06 に「現在から 30 日を超えたら違反」とする絶対鮮度 (07-29 追加) を外した。
+ * 前提だった「writer は sync-snapshots のたびに全 target を上書きする」が、11-14 の時刻の引き継ぎ
+ * (中身が同じなら前回の generatedAt を残す。4d4b0436c) で成り立たなくなり、中身の変わらない snapshot が
+ * 31 日目にそろって違反になった (12-05 の監査で 359 件。書き手は 11-30 も failed=0 で動いていた)。
+ * writer が止まったことは sync-snapshots の run の失敗 (failed>0 で exitCode=1) で見え、値が変わったのに
+ * 追従しないことは下の相対鮮度が捕まえる。
  */
-export const NORMALIZED_ABSOLUTE_STALE_DAYS = 30;
 
 export interface StaleArtifact {
   key: string;
   artifact: string;
   ageDays: number;
-  kind: "relative" | "absolute";
+  kind: "relative";
 }
 
 /**
- * 正規化 artifact の鮮度を 2 軸で検査する。
- * - relative: values.json より古い日数 (values.json は変わったのに正規化が追従していないケース)
- * - absolute: 現在時刻との差 (正規化の writer が止まったケース = 相対比較の死角)
+ * 正規化 artifact の鮮度を検査する: values.json は変わったのに、正規化がそれより 8 日を超えて古いままか。
  */
 export function checkFreshness(
   key: string,
   artifact: string,
   baseGeneratedAt: string | undefined,
   artifactGeneratedAt: string | undefined,
-  now: number,
 ): StaleArtifact[] {
-  const out: StaleArtifact[] = [];
   const rel = daysBehind(baseGeneratedAt, artifactGeneratedAt);
   if (rel !== null && rel > NORMALIZED_STALE_DAYS) {
-    out.push({ key, artifact, ageDays: Math.round(rel), kind: "relative" });
+    return [{ key, artifact, ageDays: Math.round(rel), kind: "relative" }];
   }
-  const abs = artifactGeneratedAt ? (now - Date.parse(artifactGeneratedAt)) / 86_400_000 : null;
-  if (abs !== null && Number.isFinite(abs) && abs > NORMALIZED_ABSOLUTE_STALE_DAYS) {
-    out.push({ key, artifact, ageDays: Math.round(abs), kind: "absolute" });
-  }
-  return out;
+  return [];
 }
 
 /** artifact が base より何日古いか (base − artifact)。artifact のほうが新しければ負。パース不能なら null */

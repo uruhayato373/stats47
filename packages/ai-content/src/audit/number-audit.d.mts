@@ -20,6 +20,8 @@ export interface AuditValueContext {
   min: number;
   max: number;
   count: number;
+  /** 県名・値・順位の一覧 (件数の単位の検査 pref-count-unit が使う) */
+  areas?: AuditValueRow[];
 }
 
 export interface AuditOutOfRange {

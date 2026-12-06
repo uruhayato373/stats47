@@ -74,6 +74,10 @@ export function buildRankingContentPrompt(
   // FAQ の「平均を上回る県数」をモデルに数えさせない (batch2 で 2 件が誤集計・critic MAJOR)。機械計算して渡す
   const aboveAverage = input.allPrefectures.filter((r) => r.value > input.average).length;
   const belowAverage = input.allPrefectures.filter((r) => r.value < input.average).length;
+  // 数え方も機械で決めて渡す。「平均を上回る県: 16 県」と見本を示していたため、東京都・北海道・大阪府を含む集合を
+  // 「16県」と書く誤りが公開中の 2,125 件中 1,878 件に入っていた (2026-12-06 実測。検査 pref-count-unit が止める)
+  const aboveCounter = prefCounter(input.allPrefectures.filter((r) => r.value > input.average));
+  const belowCounter = prefCounter(input.allPrefectures.filter((r) => r.value < input.average));
   const regionRankText = buildRegionRankText(input.allPrefectures);
   const regionRankSection = regionRankText
     ? `
@@ -116,7 +120,8 @@ ${options.extraContext}
 - ${averageLabel}: ${input.average.toLocaleString()}${unit}（この値を「全国平均」と呼ばない。必ず「${averageLabel}」と書く）
 - 最大値: ${input.max.toLocaleString()}${unit}
 - 最小値: ${input.min.toLocaleString()}${unit}
-- 平均を上回る県: ${aboveAverage} 県 / 平均を下回る県: ${belowAverage} 県（平均と同値の県は含めない。FAQ ではこの数をそのまま使い、自分で数え直さない）
+- 平均を上回る数: ${aboveAverage}${aboveCounter} / 平均を下回る数: ${belowAverage}${belowCounter}（平均と同値は含めない。FAQ ではこの数と数え方をそのまま「${aboveAverage}${aboveCounter}」「${belowAverage}${belowCounter}」と書き、自分で数え直さない）
+- 数え方: 東京都・北海道・大阪府・京都府を含む集合を「N県」と数えない。上位・下位の集合は「上位5都道府県」「下位10都道府県」と書く（集合が県だけのときに限り「上位5県」でよい）
 
 ${allPrefText}
 
@@ -143,7 +148,7 @@ ${regionMapText}${regionRankSection}
       },
       {
         "question": "<${averageLabel}はいくつ？という趣旨の質問文>",
-        "answer": "<平均値と、上の「平均を上回る県 / 下回る県」の県数をそのまま使った回答。自分で数え直さない>",
+        "answer": "<平均値と、上の「平均を上回る数 / 下回る数」をその数え方のまま使った回答。自分で数え直さない>",
         "type": "average"
       },
       {
@@ -189,9 +194,9 @@ ${regionMapText}${regionRankSection}
 - 各項目100〜200字。全体で400〜700字程度
 - **個別都道府県の数値列挙は禁止**。数値はチャート・テーブルで確認できるため、テキストでは集計・比較から導かれるパターンや傾向のみ記述する
 - 書くべき内容の例:
-  - 上位5県の値の合計が全体の何%を占めるか（集中度）
+  - 上位5都道府県の値の合計が全体の何%を占めるか（集中度）
   - 1位と47位の倍率（格差の大きさ）
-  - 中位帯の厚み（平均付近に何県が集まるか、分布は偏っているか）
+  - 中位帯の厚み（平均付近にいくつの都道府県が集まるか、分布は偏っているか）
   - 上位県・下位県に共通する地理的特徴（太平洋側/日本海側、都市部/地方部 等）
 - **regionalAnalysis と同じ結論を別の言葉で繰り返さない**。「どの地方が高く、どの地方が低いか」は
   regionalAnalysis の担当。insights は地方単位ではなく、全国横断の集計・分布・格差の読みに徹する
@@ -247,4 +252,10 @@ ${regionMapText}${regionRankSection}
 - 数値を引用する場合は、傾向を裏付ける代表例として最小限（1地方あたり1県）に留め、文章の流れの中に自然に組み込む
 - 年を参照する場合は「${input.yearName}」と表記する (「年」と「年度」を入れ替えない)
 - 「ワースト」「ベスト」「激減」「急増」は使わない。「上位」「下位」「最も多い」「最も少ない」を使う`;
+}
+
+/** 集合の数え方 (「都県」「道府県」「県」など)。含まれる末尾の字を 都・道・府・県 の順に並べる */
+export function prefCounter(rows: ReadonlyArray<{ areaName: string }>): string {
+  const present = new Set(rows.map((r) => r.areaName.slice(-1)));
+  return ["都", "道", "府", "県"].filter((c) => present.has(c)).join("") || "県";
 }

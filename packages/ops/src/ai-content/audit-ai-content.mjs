@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { R2_PUBLIC_ORIGIN, RANKING_R2_PREFIX } from "../../../r2-storage/mirror/r2-keys.mjs";
 import { isNationalAreaCode } from "../../../area/mirror/prefectures.cjs";
 import { classifyRow } from "./lib/national-average-wording.mjs";
+import { findPrefCountUnitErrors } from "./lib/pref-count-unit.mjs";
 /**
  * ai-content 決定的監査ゲート (ranking ページの 考察/地域傾向/FAQ/県別解説)
  *
@@ -287,6 +288,30 @@ export function auditRow(row, options = {}) {
     }
   }
 
+  // 解説の年が観測値の最新年より古い (2026-12-06 決定: 公開を止める)。
+  // 古い年の解説は既定の年の表示に出ず、作り直しの列 (build-ai-content-queue の stale-year) に戻るだけなので、
+  // 文言だけ直して公開せず最新年で作り直す。照合コンテキストが無いオフライン検査では判定しない
+  if (valueContext?.latestYearCode && row.yearCode && String(row.yearCode).localeCompare(valueContext.latestYearCode) < 0) {
+    add(
+      "blocker",
+      "stale-year",
+      `解説の年 ${row.yearCode} が観測値の最新年 ${valueContext.latestYearCode} より古い (最新年で作り直す)`,
+    );
+  }
+
+  // 都・道・府を含む集合を「N県」と数えている (例: 東京都を含む上位5件を「上位5県」)
+  if (valueContext?.areas?.length) {
+    const texts = [insights, regionalAnalysis, faq, prefectureCommentary].filter((t) => typeof t === "string");
+    const bad = texts.flatMap((t) => findPrefCountUnitErrors(t, valueContext.areas));
+    if (bad.length) {
+      add(
+        "blocker",
+        "pref-count-unit",
+        `都・道・府を含む集合を「県」で数えている ${bad.length} 件 (「都道府県」か「道県」「都府県」と書く)。例: ${bad.slice(0, 3).join(" / ")}`,
+      );
+    }
+  }
+
   const blockers = findings.filter((f) => f.level === "blocker");
   const warns = findings.filter((f) => f.level === "warn");
   return { rankingKey, blockers, warns, ok: blockers.length === 0 };
@@ -334,8 +359,13 @@ export async function loadValueContext({ key, yearCode }) {
     yearCode: target?.yearCode ?? yearCode,
   });
   if (!ctx) return null;
+  // 最新年 (公開の検査は最新年より古い年の解説を止める。既定の年の表示に出ないため)
+  const latestYearCode = [...partitions]
+    .map((p) => String(p.yearCode))
+    .sort((a, b) => b.localeCompare(a))[0];
   return {
     ...ctx,
+    latestYearCode,
     hasPublishedNational: values.some((v) => isNationalAreaCode(String(v.areaCode)) || String(v.areaCode) === "00"),
   };
 }

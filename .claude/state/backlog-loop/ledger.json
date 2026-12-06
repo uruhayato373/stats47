@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T02:12:21.416Z",
+  "updatedAt": "2026-12-06T03:39:09.605Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -17801,6 +17801,108 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-12-06T02:12:21.416Z"
+    },
+    "AI-CONTENT-PREF-VALUE-SCALE-01": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-06T02:52:32.710Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "node --test packages/ops/src/ai-content/__tests__/ packages/ai-content/src/audit/__tests__/",
+              "npx vitest run src/services/__tests__/ (packages/ai-content)",
+              "npx tsc --noEmit -p packages/ai-content"
+            ],
+            "pass": true
+          },
+          "evidence": "値の食い違いは 12-02 の全件照合で blocker 0。12-06: ③ 公開の検査に stale-year (最新年より古い年) を blocker で追加、② 件数の数え方の検査 pref-count-unit とプロンプトの数え方を追加。公開中の 1,878 件の直しは AI-CONTENT-COUNT-UNIT-01 へ引き継ぐ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-06T02:52:32.710Z"
+    },
+    "AI-CONTENT-COUNT-UNIT-01": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-06T03:17:24.114Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "node .claude/scripts/ai-content/fix-count-unit.mjs (置き換える 0 件)",
+              "node .claude/scripts/ai-content/audit-ai-content.mjs treatment-rate-asthma-outpatient"
+            ],
+            "pass": true
+          },
+          "evidence": "publish-ai-content.yml run 47601391159 (rewrite=count-unit) で 1,990 件・7,170 か所を置き換え、アップロード成功 1990・エラー 0。置き換え後の dry-run は置き換える 0 件 / 該当なし 2,243",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-06T03:17:24.114Z"
+    },
+    "GSC-IMPRESSION-DROP-1113-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-06T03:39:09.605Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "grep -n 原因の候補 data/reviews/weekly/2026-W48.md (121・333 行に絞れない理由の記録あり)"
+            ],
+            "pass": true
+          },
+          "evidence": "完了条件「絞れない理由が週次レビューに記録」を W48 レビューが満たす。残りの確認は annual の SEARCH-IMPRESSIONS-STEP-1112-01 へ統合",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-06T03:39:09.605Z"
     }
   }
 }
