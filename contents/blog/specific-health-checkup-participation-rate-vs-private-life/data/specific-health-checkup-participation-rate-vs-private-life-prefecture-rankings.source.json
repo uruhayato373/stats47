@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "specific-health-checkup-participation-rate",
+  "year": "2024",
+  "unit": "％",
+  "label": "特定健診受診率",
+  "readerLabel": "特定健診受診率",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/specific-health-checkup-participation-rate/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug specific-health-checkup-participation-rate-vs-private-life --keys specific-health-checkup-participation-rate --data-name specific-health-checkup-participation-rate-vs-private-life-prefecture-rankings",
+  "fetchedAt": "2026-12-06T09:07:05.108Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

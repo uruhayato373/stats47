@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "turnover-rate",
+  "year": "2022",
+  "unit": "％",
+  "label": "離職率",
+  "readerLabel": "離職率",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/turnover-rate/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug turnover-rate-prefecture-gap --keys turnover-rate --data-name turnover-rate-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-06T09:07:27.483Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

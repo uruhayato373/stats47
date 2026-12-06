@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "road-tunnel-diagnosed-count",
+  "year": "2025",
+  "unit": "本",
+  "label": "道路トンネルの診断済総数",
+  "readerLabel": "道路トンネルの診断済総数",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/road-tunnel-diagnosed-count/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug road-tunnel-diagnosed-count-prefecture-gap --keys road-tunnel-diagnosed-count --with-map",
+  "fetchedAt": "2026-12-06T09:27:36.804Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

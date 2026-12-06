@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "pig-count",
+  "year": "2024",
+  "unit": "頭",
+  "label": "豚飼養頭数",
+  "readerLabel": "豚飼養頭数",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/pig-count/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug pig-count-prefecture-gap --keys pig-count --with-map",
+  "fetchedAt": "2026-12-06T09:07:08.782Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

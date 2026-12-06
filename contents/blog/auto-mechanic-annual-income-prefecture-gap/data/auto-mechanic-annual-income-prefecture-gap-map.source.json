@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "auto-mechanic-annual-income",
+  "year": "2023",
+  "unit": "万円",
+  "label": "自動車整備・修理従事者の平均年収",
+  "readerLabel": "自動車整備・修理従事者の平均年収",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/auto-mechanic-annual-income/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug auto-mechanic-annual-income-prefecture-gap --keys auto-mechanic-annual-income --with-map",
+  "fetchedAt": "2026-12-06T09:08:00.977Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

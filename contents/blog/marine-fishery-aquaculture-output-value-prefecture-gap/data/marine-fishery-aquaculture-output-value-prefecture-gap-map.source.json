@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "marine-fishery-aquaculture-output-value",
+  "year": "2023",
+  "unit": "百万円",
+  "label": "海面漁業・養殖業産出額",
+  "readerLabel": "海面漁業・養殖業産出額",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/marine-fishery-aquaculture-output-value/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug marine-fishery-aquaculture-output-value-prefecture-gap --keys marine-fishery-aquaculture-output-value --with-map",
+  "fetchedAt": "2026-12-06T09:07:39.285Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

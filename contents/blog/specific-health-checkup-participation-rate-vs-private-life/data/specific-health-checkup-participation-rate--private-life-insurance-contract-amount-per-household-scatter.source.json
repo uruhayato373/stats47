@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "specific-health-checkup-participation-rate",
+  "pair": "private-life-insurance-contract-amount-per-household",
+  "xKey": "specific-health-checkup-participation-rate",
+  "yKey": "private-life-insurance-contract-amount-per-household",
+  "pearsonR": 0.671858296945958,
+  "partialRPopulation": 0.6347755053180932,
+  "unit": "％ × 万円",
+  "label": "特定健診受診率 と 民間生命保険保険金額 の関係",
+  "source": "r2:app/correlation/by-ranking-key-v2/specific-health-checkup-participation-rate.json",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug specific-health-checkup-participation-rate-vs-private-life --base specific-health-checkup-participation-rate --pair private-life-insurance-contract-amount-per-household --data-name specific-health-checkup-participation-rate--private-life-insurance-contract-amount-per-household",
+  "axes": {
+    "x": {
+      "metricKey": "specific-health-checkup-participation-rate",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "private-life-insurance-contract-amount-per-household",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "household-survey-consumption-expenditure",
+  "year": "2024",
+  "unit": "円",
+  "label": "全国家計構造調査の消費支出",
+  "readerLabel": "全国家計構造調査の消費支出",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/household-survey-consumption-expenditure/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug household-survey-consumption-expenditure-prefecture-gap --keys household-survey-consumption-expenditure --with-map",
+  "fetchedAt": "2026-12-06T09:08:03.226Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}
