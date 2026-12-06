@@ -3730,6 +3730,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:yakitori-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:yakitori-consumption-expenditure",
           "kind": "ranking"
         }

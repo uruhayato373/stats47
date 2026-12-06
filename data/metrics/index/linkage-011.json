@@ -2703,6 +2703,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:hair-coloring-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:hair-coloring-consumption-expenditure",
           "kind": "ranking"
         }
@@ -2985,6 +2989,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:hamburg-steak-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:hamburg-steak-consumption-expenditure",
           "kind": "ranking"
