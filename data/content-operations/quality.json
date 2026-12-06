@@ -71,20 +71,6 @@
       "basis": "95c0640878e14ff45b92314bce0f955e7b0578f87b70c8b2a30f8f4744665639",
       "updatedAt": "2026-10-16T01:13:23.655Z"
     },
-    "note/d-geo-ipss-prefecture-map": {
-      "priority": "normal",
-      "policy": "2026-10-16に無料公開部分だけを確認。導入の対象読者・得られることは維持する。CSV見本に加えて分析結果の地図プレビューを無料部分へ配置する案を検証する。有料部分の品質は未確認。",
-      "checks": {
-        "data": "unchecked",
-        "images": "unchecked",
-        "placement": "issue",
-        "intro": "unchecked",
-        "sources": "unchecked",
-        "links": "unchecked"
-      },
-      "basis": "ed84bfcc017b23fe63516bf3e512a9dac7d6a8e749109181dc39def3fc978b23",
-      "updatedAt": "2026-10-16T01:13:23.798Z"
-    },
     "note/a-maximum-temperature": {
       "priority": "high",
       "policy": "[MOBILE-PILOT-01] 地図は分布の見出し直後を維持し、その直後の解説に接続する。縦積みランキングは「上位5・下位5の比較」に見出しを変えるか上下2図に分割する。保存本文には青系の地図を「九州全体が赤く染まる」と説明する不一致、「北海道が唯一30℃未満」と青森29.7℃の矛盾、同値の順位表記ゆれがある。指標定義・年/年度・観測地点を原典と確認し、本文を修正してから公開する。候補は保存JSONとの一致のみ確認し、原典再監査未実施。",

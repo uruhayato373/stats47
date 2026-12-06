@@ -39,7 +39,11 @@ const PREF_2DIGIT = /^(0[1-9]|[1-3]\d|4[0-7])$/;
 const COUNT_CONST_NAME = /(COUNT|_PREFS?|PREFECTURES?)/;
 const names = new Set(PREF_NAMES.flatMap((name) => [name, name.replace(/[都府県]$/, "")]));
 
+// 買った人に ZIP で渡すキット (packages/product-factory/kits/) は、リポジトリの部品を import できない単体の配布物なので数えない。
+// 中の道具は e-Stat の URL・アプリケーション ID の変数名・地域コードを自分で持つ必要がある (2026-12-06)。
+export const STANDALONE_KIT = /^packages\/product-factory\/kits\//;
 export function isSource(path) {
+  if (STANDALONE_KIT.test(path)) return false;
   if (/^\.env(?:\.|$)/.test(basename(path))) return false;
   if (/(?:^|\/)(?:node_modules|\.git)\//.test(path) || /^(?:\.agents|\.codex)\//.test(path)) return false;
   return /\.[cm]?[jt]sx?$/.test(path);

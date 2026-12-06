@@ -11,7 +11,11 @@ import { fileURLToPath } from "node:url";
 const ROOT = fileURLToPath(new URL("../../../", import.meta.url));
 const ALLOWLIST = ".claude/config/estat-entrypoint-baseline.json";
 const ENTRY = new Set(["packages/estat-api/src/core/config/index.ts", "packages/estat-api/src/core/client/ingest-client.ts"]);
+// 買った人に ZIP で渡すキット (packages/product-factory/kits/) は、リポジトリの部品を import できない単体の配布物なので数えない。
+// 中の道具は e-Stat の URL・アプリケーション ID の変数名・地域コードを自分で持つ必要がある (2026-12-06)。
+export const STANDALONE_KIT = /^packages\/product-factory\/kits\//;
 export function isSource(path) {
+  if (STANDALONE_KIT.test(path)) return false;
   if (/^\.env(?:\.|$)/.test(basename(path)) || /(?:^|\/)node_modules\//.test(path)) return false;
   // JSON under data/state is recorded evidence, not executable configuration. TS metric definitions remain checked.
   if (/^(data|\.claude\/(?:state|memory))\//.test(path) && !/\.[cm]?[jt]sx?$/.test(path)) return false;

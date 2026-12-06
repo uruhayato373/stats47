@@ -9,7 +9,8 @@ const YAML = require('yaml');
 const ROOT = process.env.STATS47_SCAN_ROOT || path.resolve(__dirname, '../../..');
 const REGISTRY = '.claude/config/quality-exceptions.json';
 const TEXT_EXT = /\.(?:[cm]?[jt]sx?)$/;
-const EXCLUDED_DIRS = new Set(['node_modules', 'dist', '.next', '.local', 'coverage']);
+// .open-next は手元の OpenNext のビルド出力 (git の対象外)。中にテストと設定の写しがあり、未登録の例外として数えていた (2026-12-06)
+const EXCLUDED_DIRS = new Set(['node_modules', 'dist', '.next', '.open-next', '.local', 'coverage']);
 
 function normalize(file) {
   return path.relative(ROOT, file).split(path.sep).join('/');
