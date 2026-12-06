@@ -89,7 +89,6 @@ import { REDIRECTED_RANKING_KEYS } from "../config/redirected-ranking-keys";
 import { checkFixtureGates, type FixtureViolation } from "./lib/normalized-fixtures";
 import {
   checkFreshness,
-  NORMALIZED_ABSOLUTE_STALE_DAYS,
   NORMALIZED_STALE_DAYS,
   type StaleArtifact,
 } from "./lib/normalized-freshness";
@@ -275,7 +274,7 @@ interface NormalizedChecks {
   trendPresent: number;
   /** 欠落 (宣言しているのに 200 でない) */
   missing: Array<{ key: string; artifact: string }>;
-  /** 鮮度違反。kind="relative" = values.json より古い日数 / "absolute" = 現在時刻との差 */
+  /** 鮮度違反。values.json は変わったのに正規化がそれより古い日数 (relative) */
   stale: StaleArtifact[];
   /** 値域違反 */
   fixtureViolations: FixtureViolation[];
@@ -497,7 +496,6 @@ async function main() {
   const concurrency = concIdx >= 0 ? Number(args[concIdx + 1]) : 25;
 
   const previous = loadPreviousSnapshot(jsonOutPath);
-  const now = Date.now();
 
   console.log(`# ranking データ整合性 監査 (${new Date().toISOString()})`);
   console.log(`R2 base: ${R2_BASE}\n`);
@@ -731,7 +729,7 @@ async function main() {
     if (trendRes.status === 200 && (trendRes.body?.series?.length ?? 0) > 0) {
       normalized.trendPresent++;
       normalized.stale.push(
-        ...checkFreshness(key, "national-trend.json", baseGeneratedAt, trendRes.body?.generatedAt, now),
+        ...checkFreshness(key, "national-trend.json", baseGeneratedAt, trendRes.body?.generatedAt),
       );
     } else if (trendRes.status !== 0) {
       normalized.missing.push({ key, artifact: "national-trend.json" });
@@ -750,7 +748,7 @@ async function main() {
       normalized.perType[normType].present++;
 
       normalized.stale.push(
-        ...checkFreshness(key, artifact, baseGeneratedAt, res.body.generatedAt, now),
+        ...checkFreshness(key, artifact, baseGeneratedAt, res.body.generatedAt),
       );
 
       // (g) 値域: 最新年 partition を fixture ゲートにかける
@@ -998,11 +996,8 @@ async function main() {
     `  (g) 値域違反: ${normalized.fixtureViolations.length} 件 (期待レンジは lib/normalized-fixtures.ts)`,
   );
   for (const v of normalized.fixtureViolations.slice(0, 10)) console.log(`      ${v.message}`);
-  const staleRel = normalized.stale.filter((s) => s.kind === "relative").length;
-  const staleAbs = normalized.stale.filter((s) => s.kind === "absolute").length;
   console.log(
-    `  (h) 鮮度違反: ${normalized.stale.length} 件 ` +
-      `(relative>${NORMALIZED_STALE_DAYS}日=${staleRel} / absolute>${NORMALIZED_ABSOLUTE_STALE_DAYS}日=${staleAbs})`,
+    `  (h) 鮮度違反: ${normalized.stale.length} 件 (values.json より ${NORMALIZED_STALE_DAYS} 日を超えて古い)`,
   );
   for (const s of normalized.stale.slice(0, 10))
     console.log(`      ${s.key} / ${s.artifact} (${s.kind} ${s.ageDays} 日)`);

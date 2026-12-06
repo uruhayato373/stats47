@@ -14,6 +14,15 @@ updated: 2026-11-25
 
 ## 2026-12
 
+### [GOOGLE-ADMIN-PROFILE-WIPE-01] Google 用の専用プロファイルを開いてもログインの cookie が消えないことを、12-12 の週次の取得で確かめる
+タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-02] [領域:サイト] [期日:2026-12-12] [待ち:観測]
+
+- **済み (2026-12-06・57f25c2f9、同日の本番反映に含む)**: `launchAdminContext` の起動から Playwright 既定の `--use-mock-keychain`・`--password-store=basic` を外し (`adminLaunchOptions`)、終了した Chrome の残したロックを自動で片付け、金曜の朝に実ログイン確認 (`gsc-login-probe.mjs`) を回すようにした。一時コピー 2 つの比較では、旧設定は認証 cookie 7 → 0 件、新設定は 7 → 7 件
+- **確かめ方**: 週次の GSC の取得 (`.claude/scripts/gsc/export-coverage-playwright.mjs`) も `launchAdminContext` で元のプロファイルを開くので、12-11 (金) の実ログイン確認と 12-12 (土) の取得がそのまま完了条件の確認になる。取得の前後で `.local/playwright-google-admin-profile/Default/Cookies` の SID・__Secure-1PSID の件数を数える
+- **期日後の判定**: GSC が pass し、取得後も認証 cookie が残っていれば閉じる。`auth_required` なら cookie の件数で、起動の設定の問題か Google 側の失効かを切り分ける。`native_profile_open` ならロックの残り方を調べる
+- **禁止**: 確かめるために元のプロファイルを手で開かない (直しが効いていなければログインが消え、取得の前にオーナーの入り直しが要る)
+- **完了条件**: 週次の取得のあとも、プロファイルの認証 cookie (SID・__Secure-1PSID) が残ることを名前の件数で確かめた
+
 ### [SEARCH-IMPRESSIONS-STEP-1112-01] 11-12〜13 に検索の表示回数が半分に落ちた段差が続いているかを確かめ、原因を割り当てる
 タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-02] [領域:サイト] [期日:2026-12-09] [待ち:観測]
 
@@ -873,6 +882,7 @@ updated: 2026-11-25
 - **棚卸し (2026-11-25)**: 手元の `integrity-audit.json` は 11-14 のまま (913KB)。11-28 の週次監査で 1 MiB 未満で記録に残るかを見てから 4 週の推移を並べる。
 - **観測 (2026-12-05・W48 週次レビュー)**: データ品質ゲートの通過率が 100% → 87.4% (normalized.stale 359)。週次監査 ranking-integrity は異常ありだが、前回の受け皿カード (RANKING-INTEGRITY-VIOLATIONS-1124-01) は閉じていて行き先が無い。違反の振り分けもこのカードで扱う。
 - **期日の引き直し (2026-12-06)**: W50 の Should 3 で扱う。12-12 の週次レビューで結果を読む
+- **切り分け (2026-12-06)**: 12-05 の通過率 87.4% の不合格 (normalized.stale 359 件・332 指標) は、すべて検査側の誤検知だった。11-14 から正規化 snapshot は中身が同じなら前回の generatedAt を引き継ぐ (4d4b0436c) ので、「現在から 30 日超え」の絶対鮮度 (07-29 追加。前提は「書き手が毎回上書きする」) に、11-04 から中身の変わらない snapshot が 31 日目にそろって掛かった。書き手は 11-30 の sync-snapshots でも written=616・時刻を引き継いだ=1,823・failed=0 で動いていた (R2 の作り直しも承認も不要)。絶対鮮度の判定を外し (`packages/ranking/src/scripts/lib/normalized-freshness.ts`)、直した監査を R2 に当てて鮮度違反 0 件・通過率 100% (2,624 指標) を確かめた。書き手が止まったことは sync-snapshots の run の失敗で、値が変わったのに追従しないことは相対鮮度 (8 日) で見る
 
 ## 2027-01
 

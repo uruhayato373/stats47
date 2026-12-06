@@ -215,19 +215,6 @@ updated: 2026-11-01
 - **次**: 未確認の 1〜2 件について、X のアカウントの投稿一覧に実在するかを確かめ、①〜③ のどれかを決める。
 - **完了条件**: 原因が 1 つに絞られ、未確認の件数が直すべきもの (未公開) だけになっている。
 
-### [GOOGLE-ADMIN-PROFILE-WIPE-01] Google 用の専用プロファイルを Playwright の既定の起動で開くと、ログインの cookie が消える
-タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-02] [領域:サイト]
-
-- **実測 (2026-12-02・Mac mini)**: `cli.mjs login`（素の Chrome）でログインした直後は `.local/playwright-google-admin-profile/Default/Cookies` に Google の cookie 48 件（SID・__Secure-1PSID を含む、すべて `v11` 暗号）があった。`launchAdminContext()`（`packages/ops/src/google-admin/browser-context.mjs`。対話時は元のプロファイルを `launchPersistentContext` で直接開き、Playwright 既定の `--use-mock-keychain` / `--password-store=basic` を外していない）で一度開いたあとは 3 件（`__Host-GAPS` だけ）になり、取得は `session_missing` で止まった。2 回再現した。`bootstrap-session.mjs` の一時コピー + 2 つの引数を外す経路では消えない。
-- **[仮説]** 11-14 に MacBook で「Google の専用プロファイルに認証 cookie が無い」と出た件（`AUTH-CREDENTIAL-REGISTER-01` の追補）も同じ仕組み。`cli.mjs login` の案内の 4 番目が `npm run google-admin:audit-ui`（`launchAdminContext` を使う）なので、案内どおりに動かすとログインが消える。audit-ui は未実行で、消えることは確かめていない。
-- **次**: `launchAdminContext` の対話経路も、元のプロファイルを直接開かず一時コピーで開くか、`ignoreDefaultArgs` に 2 つの引数を足す。どちらにするかは、一時コピーではログイン状態の書き戻しが要る操作があるかで決める。
-- **禁止**: 確かめるために元のプロファイルを既定の起動で開かない（ログインが消え、オーナーの入り直しが要る）。
-- **完了条件**: 素の Chrome でログインしたあと `npm run google-admin:audit-ui` を実行しても、プロファイルの認証 cookie（SID・__Secure-1PSID）が残ることを、cookie の名前の件数で確かめた。
-- **観測 (2026-12-05・Mac mini)**: 週次の取得で GSC 画面が 1 回目 `native_profile_open` (専用 Chrome が開いたまま)、取り直しで `auth_required`。`measurement:status` では cookie の期限は有効と出ており、原因は未特定 ([仮説] この cookie の消失と同じ仕組み。検証: 取得前後の Cookies の SID 件数を数える。次の土曜 2026-12-12 までに)。GSC の除外理由は W48 分が欠ける。
-- **観測 (2026-12-06・Mac mini)**: オーナーが `cli.mjs login` で入り直した。ウィンドウを閉じても専用プロファイルの Chrome (pid 19091) は動き続け、SIGTERM で終了したあとも、終了したプロセスを指す `SingletonLock`・`SingletonCookie`・`SingletonSocket` が残った。`native-profile.mjs` はロックがあるだけで `native_profile_open` を投げるので、12-05 の 1 回目の失敗はこの残り方だった可能性がある (未検証)。Chrome の終了を確かめてロックを消し、認証 cookie は SID・__Secure-1PSID など 7 種・google.com 46 件が残っていることを名前の件数で確かめた。`cli.mjs login` の案内の 4 番目 (`npm run google-admin:audit-ui`) はこのカードの理由で実行しなかった。次: 2026-12-12 の週次の取得で GSC が pass するかを見る。失敗したら `auth_required` か `native_profile_open` かで切り分ける。
-- **是正 (2026-12-06)**: ① 終了したプロセスのロックは自動で片付ける (`native-profile.mjs` の `profileLockState`。この端末の pid が居ないときだけ消す。生きている Chrome・別端末・判定できないロックは従来どおり止める)。② 実ログイン確認 `packages/ops/src/measurement/gsc-login-probe.mjs` を足し、日次タスクが金曜の朝に回して、だめなら通知する (12-06 の実行は `ok`、実行後も認証 cookie 7 種が残った)。③ `cli.mjs login` の案内から audit-ui の再実行を外した。
-- **本体の是正 (2026-12-06)**: `launchAdminContext` の起動の設定を `adminLaunchOptions` に切り出し、`--use-mock-keychain`・`--password-store=basic` を外した (一時コピーを開く案ではなく、ログイン状態の書き戻しが要る audit-ui のために元のプロファイルを正しい鍵で開く案を採った)。専用プロファイルの一時コピー 2 つで比べ、旧設定は認証 cookie 7 → 0 件で未ログインの紹介ページ `/search-console/about` に着き、新設定は 7 → 7 件で Search Console 本体に着いた (元のプロファイルは開いていない)。あわせて `gsc-login-probe.mjs` が `/search-console/about` を ok と判定していた穴を直した。残り: 次に audit-ui を実際に使ったとき、実行後の認証 cookie の件数を数えて完了条件を満たしたらカードを消す。
-
 ### [LOCAL-DEBT-METRIC-NOTE-01] 地方債残高の指標に、満期一括償還の積立分を含まない注意が無く、選べる単位も誤っている
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-01] [領域:データ]
 
