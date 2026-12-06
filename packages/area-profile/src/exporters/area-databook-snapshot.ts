@@ -193,6 +193,23 @@ async function collectKakeiTopCandidates(
   return candidatesByArea;
 }
 
+/**
+ * 県の「特徴」に出す出典名。空だと特徴の候補から外れる (select-area-highlights)。
+ * e-Stat 以外の取得元 (例: 農水省の食料自給率) は出典名を sourceConfig.source にだけ持つので、最後にそれを見る
+ * (2026-12-06。11-30 に食料自給率の取得元を切り替えた後、静岡県の下位が 3 件になり全県の更新が止まった)。
+ */
+export function resolveHighlightSource(
+  item: Pick<RankingItem, "source" | "attribution" | "sourceConfig">,
+): string {
+  return (
+    item.source?.name ||
+    item.attribution?.compilation?.name ||
+    item.attribution?.originalSurveys?.[0]?.name ||
+    item.sourceConfig?.source?.name ||
+    ""
+  );
+}
+
 /** item.json から県の「特徴」の候補メタ (県に依存しない部分) を作る。margin は県ごとに足す。 */
 function buildHighlightBase(
   key: string,
@@ -202,11 +219,7 @@ function buildHighlightBase(
   const isKakei = item.sourceConfig?.recipe?.kind === "kakei-chousa";
   const baseLabel = item.readerLabel || item.title || item.rankingName || key;
   const subtitle = item.subtitle || undefined;
-  const source =
-    item.source?.name ||
-    item.attribution?.compilation?.name ||
-    item.attribution?.originalSurveys?.[0]?.name ||
-    "";
+  const source = resolveHighlightSource(item);
   return {
     label: buildQualifiedLabel(baseLabel, buildSubtitleQualifier(subtitle, isKakei)),
     ...(subtitle ? { subtitle } : {}),

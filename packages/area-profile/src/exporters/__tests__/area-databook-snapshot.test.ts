@@ -63,7 +63,29 @@ vi.mock("@stats47/ranking/server", () => ({
   ),
 }));
 
-import { buildAreaDatabookSnapshots } from "../area-databook-snapshot";
+import { buildAreaDatabookSnapshots, resolveHighlightSource } from "../area-databook-snapshot";
+
+describe("resolveHighlightSource", () => {
+  it("e-Stat 以外の取得元は sourceConfig.source の出典名を使う (空だと県の特徴の候補から外れる)", () => {
+    // 2026-11-30 に農水省の公表値へ切り替えた食料自給率の item.json と同じ形
+    const item = {
+      source: null,
+      sourceConfig: {
+        recipe: { kind: "external", derived: false },
+        source: { name: "農林水産省「都道府県別食料自給率」" },
+      },
+    } as unknown as Parameters<typeof resolveHighlightSource>[0];
+    expect(resolveHighlightSource(item)).toBe("農林水産省「都道府県別食料自給率」");
+  });
+
+  it("source の出典名があるときはそちらを優先し、既存の指標の出典名を変えない", () => {
+    const item = {
+      source: { name: "社会・人口統計体系" },
+      sourceConfig: { recipe: { kind: "estat" }, source: { name: "別名" } },
+    } as unknown as Parameters<typeof resolveHighlightSource>[0];
+    expect(resolveHighlightSource(item)).toBe("社会・人口統計体系");
+  });
+});
 
 describe("buildAreaDatabookSnapshots の家計調査の上位品目", () => {
   beforeEach(() => vi.clearAllMocks());
