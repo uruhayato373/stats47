@@ -20,7 +20,7 @@ updated: 2026-11-25
 - **完了条件**: ①〜④ の結果がこのカードに書かれ、カードを消した。
 
 ### [GSC-SOURCE-FRESHNESS-01] GSCのUI監査と既存計測の観測日・取得範囲を揃える
-タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-10-16] [期日:2026-11-28] [領域:サイト] [待ち:観測]
+タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-10-16] [期日:2026-12-12] [領域:サイト] [待ち:観測]
 
 - **済み**: 週次CIのHTML index signal検査の12分上限超過を直して全量2,751 URLを保存した (2026-10-17)。送信済みビューの概要export (`export-coverage-playwright.mjs`) と、`submitted-totals.json`・`data/gsc/coverage-submitted-history.csv` (台帳 `gsc.coverage-submitted`) への記録、鮮度検査 `submitted-view-freshness` (`submittedViewMaxAgeDays: 8`)、KPI `index-coverage-rate` を実装した (11-11、画面操作は未検証)。
 - **基準値 (GSC 11-06更新)**: 送信済みは登録6,729・未登録1,977 (検出-未登録1,134 / noindex 578 / クロール済-未登録127 / robots 58 / 404 48 / リダイレクト17 / リダイレクトエラー10 / 5xx 5)、未送信は登録764。追う指標は送信済みの登録率 6,729 / 8,706。
@@ -35,6 +35,7 @@ updated: 2026-11-25
 - **完了条件**: 各sourceの鮮度・取得範囲・成功/部分成功/欠測が追跡でき、キュー更新の前後差分とgate結果が残る。source未取得を成功扱いしない。
 - **期日の引き直し (2026-11-24)**: 1・2 は済み。11-28 の計測の後に KPI の出方 (4) を読み、3・5 に進む
 - **追補 (2026-11-30)**: `data/gsc/history-finalized7d.csv` の W47 は表示 99,473 件で W46 の 208,092 件の半分以下 (`missing_days` は 0)。収益化ゲートの判定はこの行を読むので、欠けでないかを確かめる
+- **期日の引き直し (2026-12-06)**: URL Inspection の段の失敗は、記録の書き戻しの rebase が backlog.md で衝突して止まるのが原因 (fetch-metrics-weekly.yml の書き戻しの段)。57f25c2f9 (12-06・develop) がカード単位の 3 方向マージ (resolve-backlog-conflict.mjs) で解くようにした。定期実行は main の定義で動くので、main 反映後の週次の run で URL Inspection の記録が進むかを見る。それまで url-inspection-freshness は合格にならない
 
 ### [MEASUREMENT-MAC-DIRECT-01] 認証付き計測を土曜の Mac の取得だけにし、残っている CI 専用のコードと Secrets を撤去する
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:npm run measurement:test] [起票:2026-10-19] [期日:2026-11-28] [領域:管理] [待ち:観測]

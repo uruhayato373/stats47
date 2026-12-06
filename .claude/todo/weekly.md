@@ -116,7 +116,7 @@ W49 は 12-06 まで続く。12-05 時点の記録から拾った (正式な判�
 
 ## 前週からの持ち越し
 
-- [ ] **URL Inspection の段の失敗を直す** — 元: W49 Must 2 (`GSC-SOURCE-FRESHNESS-01`) → 今週 Must 1 ([分割])
+- [x] **URL Inspection の段の失敗を直す** — 元: W49 Must 2 (`GSC-SOURCE-FRESHNESS-01`) → 今週 Must 1 ([分割])
 - [ ] **backlog の期日超過の処置** — 元: W49 Must 1 (`SIMPLIFY-REVIEW-LOOP-EXECUTION-01`) → 今週 Must 3 (主 ID は月次計画の受け皿 `BACKLOG-GROWTH-WATCH-01`)
 - [ ] **家計調査の貯蓄・負債のテーマ** — 元: W49 Must 3 (`KAKEI-PRODUCTION-REMAINS-01`) → 見送り (12 月の月次計画で今月は見送り)
 - [ ] **Workers CPU の施策の判定** — 元: W49 Should 2 (`CF-CPU-URL-01`) → オーナー作業 (本番反映の判断。期日 12-19)
@@ -141,7 +141,7 @@ W49 は 12-06 まで続く。12-05 時点の記録から拾った (正式な判�
 
 ### Must（絶対達成、3件）
 
-- [ ] **[分割] fetch-metrics-weekly の URL Inspection の段が 2 週続けて落ちる原因を特定し、直す変更を develop に入れる** [S] — `GSC-SOURCE-FRESHNESS-01`（サイト領域・ガードレール KPI のインデックス登録率と計測の鮮度）。
+- [x] **[分割] fetch-metrics-weekly の URL Inspection の段が 2 週続けて落ちる原因を特定し、直す変更を develop に入れる** [S] — `GSC-SOURCE-FRESHNESS-01`（サイト領域・ガードレール KPI のインデックス登録率と計測の鮮度）。
   W49 の Must 2 が 12-05 時点で未達のため、完了条件を「原因の特定と develop への修正」までに切った。URL Inspection の最新は 11-21 で 14 日更新が無く、カバレッジ是正キューの再構築も失敗した (#1327)。GSC 画面のログインと違い、オーナーなしで直せる。
   ① run 47443889786 と W47 の run 46085381744 の URL Inspection の段のログを並べ、失敗の場所 (取得・結果コミット・rebase の衝突) が同じかを確かめる。原因を実証データ付きで `GSC-SOURCE-FRESHNESS-01` に書く
   ② 直す変更を develop に入れ、url-inspection の段を手で 1 回動かして `data/gsc/url-inspection/` に 12-07 以降の結果が入るかを確かめる (workflow の定義は main で動くので、main への反映が要るなら承認依頼を書いて止める)
