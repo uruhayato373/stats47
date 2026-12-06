@@ -32,7 +32,10 @@ updated: 2026-11-25
 - **足りない記録**: GA4 の snapshot には記事別の週次の PV が無い (`pages-clean.csv` は 28 日窓だけ)。記事別の週の比較は GSC の 7 日のクリックで代える。
 - **期日後の判定**: 日次の表示回数が 2 万を超えて戻っていれば一時的な上振れとして閉じる。1.4 万前後が続けば、上位の検索語ごとの表示回数の変化を出し、減少の 8 割以上を原因 (検索語・ページ・301) に割り当てる。原因が決まるまで、記事の書き直しで対処しない。
 - **統合 (2026-12-06)**: backlog の `GSC-IMPRESSION-DROP-1113-01` は完了条件 (候補が絞れない理由を W48 レビューに記録) を満たしたので閉じ、残りをこのカードに寄せた。W49 の snapshot は 12-12 の週次計測で入るので期日を 12-12 へ引き直す。12-29 以降に local-government-debt-burden の語の戻し (12-01 公開) の効果を、12-02〜12-29 の 28 日クリックと「県債 ランキング」「都道府県 借金 ランキング」の表示で W44 (73 クリック) と比べる。同じ形の改稿を他の記事 (foreign-residents・household-spending・childcare・konbu) へ広げるのはその後。停止条件: 原因が分かるまで title や URL の構造を広い範囲で変えない。
-
+- **語の戻しを広げるときの候補 (2026-12-06・GSC page×query 11-01〜11-28、表示の上位 60 記事)**: 検索語から「ランキング・都道府県・県・日本・全国」を除き、2 文字の組が本文 (題を含む) に 6 割未満しかない検索語の表示を記事ごとに足した。
+  上位: tuna-consumption-quantity-vs-sex-ratio-total (表示 1,599 の 100%。「マグロ消費量 ランキング」265・順位 6.6)、automotive-industry-transformation-map (812 の 84%。「自動車 生産量 ランキング」140)、alcohol-prefecture-map (1,686 の 58%。「アルコール 消費量 日本 ランキング」343)、public-bath-count-per-100k-prefecture-gap (41%)、roadside-station-count-prefecture-gap (22%。「道の駅 一番多い県」235)、avg-height-high-school-2nd-male (21%。「新潟県 身長 高い理由」308)、municipality-count-prefecture-gap (19%)。
+  ずれがほぼ無いのに表示が多くクリックが少ない記事 (middle-school-height-east-west-puzzle 表示 9,057・クリック 4、livable-prefecture-composite-ranking 8,206・56、bonito-catch-prefecture 7,415・32) は語の戻しの対象ではない。
+  再現: `node .claude/scripts/metrics/gsc-query.mjs --start 2026-11-01 --end 2026-11-28 --dims page,query --filter 'page*=/blog/' --limit 25000` と本番の記事の本文の照合 (照合は粗い文字の組で、意味の判定ではない)。
 ### [STRATEGY-GATE-UNIT-ECONOMICS-01] 商品 pilot の限界利益と工数込み採算を、記録から計算して管理画面に出す
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-10-27] [領域:戦略] [期日:2026-12-28] [待ち:観測]
 
@@ -89,7 +92,9 @@ updated: 2026-11-25
   | ランキングに着地した訪問 / 1 訪問のページ数 | 6,821 / 2.06 | 8,752 / 2.05 | 回遊は落ちていない |
   結論: ブログ→ランキングの減少は、ブログに足した導線 (検索・テーマ・地域・調査) への置き換わりで、ブログからの出口の合計は減っていない。ブログ着地の回遊の低下の最大は local-government-debt-burden (着地 465→51・2 ページ目以降 423→16、10-02 の改稿後の検索の減少。語の戻しの効果は annual の SEARCH-IMPRESSIONS-STEP-1112-01 が 12-29 以降に読む)。記事あたりの率が下がった記事 (rice-harvest 1.85→1.20・academic-achievement 1.54→1.27 など) は、本番の記事内のランキングへのリンク数 (1〜8 本) と回遊の高低が対応せず、「リンクを足せば戻る」は支持されなかった。
   注意: landing-context の行数が W41 355 → W48 569 と違い (上位の打ち切りの差)、着地の訪問数の比較には取り込み範囲の差が混ざる。ホーム着地の 1 訪問のページ数が W48 で 0.95 (1 未満) で、着地の集計に page_view の無い訪問が混ざっている [仮説]。検証: `ga4-query.mjs --dims landingPage --metrics sessions,screenPageViews --filter 'landingPage==/'` を GA4 のキーがある環境で取り、page_view 0 の訪問の数を出す。記事別の遷移 (pageReferrer × pagePath) は、この Mac に GA4 のキーが無く取れていない (`AUTH-CREDENTIAL-REGISTER-01`)。
-
+- **記事別の遷移 (2026-12-06・GA4 の pageReferrer × pagePath、09-13〜10-10 と 11-01〜11-28)**: ブログ→ランキングは 858→721 (8.23%→6.97%)。差 -137 = 遷移率の高い記事の流入減 -193 (local-government-debt-burden 12.5%・PV 630→64、academic-achievement 15.1%・430→172、rice-consumption 22.1%・163→76) + 記事あたりの率の低下 -110 + 新しい記事 +228 + 消えた記事 -46。
+  流入が増えた記事は遷移率が低い (automotive-industry 3.8%・PV 442、childcare-friendly 1.6%・316、livable-composite 0.9%・217、suicide-rate 0%・132)。総合ランキングの記事は本文に順位表を持つので、ランキングへの遷移率の低さはリンクの不足と決められない [仮説]。検証: 遷移率の低い 4 本で、記事を読み終えた人 (read-progress 100%) の次のページの内訳を GA4 で出す。
+  再現: `node .claude/scripts/metrics/ga4-query.mjs --start 2026-11-01 --end 2026-11-28 --dims pageReferrer --metrics screenPageViews --filter 'pagePath^=/ranking/' --filter 'pageReferrer*=stats47.jp/blog/' --japan --limit 5000`。
 ### [THEME-SEO-UNIFY-01] テーマの題・説明文・FAQ を地域の単位に関係なく 1 か所で作り、検索の表示回数を測る
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-11-12] [領域:サイト] [期日:2026-12-12] [待ち:観測]
 
@@ -831,6 +836,7 @@ updated: 2026-11-25
 - **観測 (2026-11-25)**: main の直近 4 回 (10-30・11-06・11-13・11-20) はすべて failure、Issue #1202 は OPEN。修正 (7c91e5215) の後の週次はまだ走っていない。Theme quality audit の error 18 件は 77aa6447b で 0 になった (手元の再実行)。OGP の r2-static 欠落 2 件が残る。
 - **12-05 の run の失敗 job を直した (2026-12-06・未デプロイ)**: テーマの画面の監査は全国のページを開いていたので東京都を覚えた状態で開き、地域の切り替えはボタンで数え、章は空でないかだけを見る (手元で 55 テーマ通過)。総当たりの unit 2 件は 30 秒に、ページ品質の画面確認は上限 300 回に、その書き戻しの backlog.md の衝突は fetch-metrics-weekly と同じ解き方に、OGP の欠落 2 件 (R2 に実在) は存在確認の一時的な失敗なので 1 回取り直すようにした。main 反映後の週次が success になるかで確かめる。
 - **期日の引き直し (2026-12-06)**: 失敗 4 job の直し (866b06f00) は develop にあり未反映。main 反映後の週次の run が緑になるかを見る
+- **main 反映後の run (2026-12-06・47604255224・b667e9491)**: 10 job 中 8 job が success (E2E・unit・ページ品質を含む)。残る 2 job の原因: ① Theme quality audit は `npm run theme:quality:test` の glob が 11-21 にテストを packages/ops へ移した後の空の置き場 `.claude/scripts/themes/__tests__/` を指して「Could not find」で落ちていた (develop で glob を外した。手元で 569 件通過) ② OGP はランキング画像 1,956 件の R2 の manifest が `manifest-invalid` で、自己修復が 1 回 500 件ずつしか直さず 1,456 件残った (画像の欠落は 0)。generate-ogp-images.yml を 500 件 × 3 回回して消化中。次: ① の main 反映後と ② の消化後に quality-suite-weekly を 1 回 dispatch して緑を確かめる
 
 ### [CI-SPEED-STATIC-GATES-HEAVY-STEPS-01] Static Gates の重い step (Commit-back Contract 115 秒 / SEO Meta Factual 46 秒) を軽くするか scheduled へ寄せる
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:node .claude/scripts/lib/check-runtime-budget.cjs] [起票:2026-09-18] [期日:2026-12-19] [領域:管理] [待ち:観測]
