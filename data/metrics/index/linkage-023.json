@@ -8054,6 +8054,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:specific-health-checkup-participation-rate-vs-private-life",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:private-life-insurance-contract-amount-per-household",
           "kind": "ranking"
         }

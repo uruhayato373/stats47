@@ -1586,6 +1586,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:inbound-travel-consumption-by-destination-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:inbound-travel-consumption-by-destination",
           "kind": "ranking"
         },
@@ -10638,6 +10642,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:japanese-movers-in-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:japanese-movers-in",
           "kind": "municipality-ranking"
         },
@@ -10684,6 +10692,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:japanese-movers-out-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:japanese-movers-out",
           "kind": "municipality-ranking"

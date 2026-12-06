@@ -6486,5 +6486,5 @@
   "alertBody": "# テーマ継続確認\n\n結果: `data/themes/ci-followup.json`。HTML・応答・cf-ray・スクリーンショットは実行runのtheme-followup-evidence artifactを参照。\n再現: `node --import tsx .claude/scripts/themes/audit-theme-runtime.ts` と `npm run theme:portfolio:audit`。\n",
   "reviewInputSha256": "b49c34c35d7d877654145ee4454c4c7ddfd4aa25dfaad48b8ae2c705554b1765",
   "reviewRequired": true,
-  "runUrl": "https://github.com/uruhayato373/stats47/actions/runs/47604255224"
+  "runUrl": "https://github.com/uruhayato373/stats47/actions/runs/47619855883"
 }

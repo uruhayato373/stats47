@@ -93,6 +93,7 @@ npm run blog:batch -- --source kakei-chousa --count 6
 - 送り箱に dir がある slug は選ばない。別の作業が持っている記事に触らないため。topic-queue の status も書かない
 - `--dry-run` は対象を出すだけで何も書かない。`--topics` は topicKey の直接指定、`--notebook` / `--research-dir` は調査材料の取り込み
 - `--ingest` が公開フラグ後のゲートで背景の blocker だけを返す記事は「背景待ち」と数える (失敗ではない)
+- `--fix-majors` を付けると、審査が PASS でも major の指摘が残る記事を書き手 (sonnet) に 1 周だけ直させ、新しいプロセスで審査し直す。直した版が PASS しなければ、PASS した元の版に戻す。2026-12-06 の 11 本は、PASS の後の major の修正を subagent 3 体で行い、執筆と審査 (37.7 万トークン) とほぼ同じ 30.7 万トークンを上のモデルで使ったので、修正を書き手の側へ移した
 
 ### 書く前の材料 (2026-11-04〜)
 

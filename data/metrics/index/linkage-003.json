@@ -9558,6 +9558,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:commuter-ratio-from-other-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:commuter-ratio-from-other-municipalities",
           "kind": "municipality-ranking"
         },

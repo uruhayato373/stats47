@@ -1,45 +1,41 @@
 {
-  "status": "blocked",
-  "summary": "ランタイム監査は 112/112 件が失敗し、前回（11-14）と同じ結果です。全件 HTTP 200・x-html-integrity=complete で、503 ではありません。ソースを読んだ限り、監査の期待値が現行の設計に合っていないことが原因です。確証ではありません。(1) 監査は常に「都道府県を選択」という combobox がちょうど 1 つあることを要求します（theme-followup-core.mjs:74）。通常テーマの地域切替は ThemeRegionNav（「地域を変える」ボタンと Sheet）で、PrefectureSelect を描くのは local-finance 専用の ThemeSideNav だけです。(2) 監査は URL に ?pref=all を付け、カタログの全章と全カード数を要求します（audit-theme-runtime.ts:208-241）。しかし 2026-11-01 の設計決定は「全国表示では全国値のある指標だけを出し、描くものが無い章は出さない」です。consumer-prices の保存 HTML では 6 章中 3 章だけが出ていて、CPI 図は「全国表示には対応していません」と表示されています。監査と判定ロジックは変更禁止のため、コード修正は行いません。本番が最新カタログより古い可能性は、Bash が拒否されて curl や release:status を実行できず、確認できていません。実験判定（d7 は 2026-11-19 期日の THEME-COPY-20261112-* 群）と evaluate-theme-experiments.mjs、validate-theme-state.mjs も実行していません。d7 の品質入力は 112/112 失敗で汚染されているため、合否のどちらにも使わないことを推奨します。実験の日付・baseline・保存済み観測は未変更です。前回 review と同じ月で unreviewedThemes が 55 件残っていますが、今回は公式原典を確認できていないため sourceReviews は空です。次の条件: オーナーまたは監査担当が、期待値を ThemeRegionNav と全国表示の章構成に合わせて直すこと、または本番とのビルド差を確認することです。",
+  "status": "no-change",
+  "summary": "今回のランタイム監査は pass（theme 56 件、112/112 チェック、failed 0、problems 空）で、前回 11-21 の blocked 要因（112/112 失敗）は再現しませんでした。plan.json の due が空のため、今回期日の実験チェックポイントはありません。証拠の揃った修正対象は見つからず、コードは変更していません。月が 2026-11 から 12 に変わったため、候補105（earthquake-exposure の住宅部分）の残り①だけ公式原典を確認しました。総務省統計局の地域メッシュ統計ページの読み取れた範囲には国勢調査と経済センサスだけが載り、住宅・土地統計調査は載っていません。ただしページの文字が崩れており、検索でも統計GISの境界データとの対応は確認できないので、不存在とは断定しません。住宅の全国空間原典は引き続き未充足で、人口・世帯・建物による代用はしません。他の全テーマの原典確認は未実施で、CIが未確認として計算します。Bash が拒否されたため、evaluate-theme-experiments.mjs、validate-theme-state.mjs、テストは実行できませんでした。実験の日付・baseline・保存済み観測は変更していません。次の条件は、統計GISの画面で住宅・土地統計調査のメッシュ区画の有無を確認することと、見つからなければオーナー許可のうえ総務省統計局へ照会することです。",
   "findings": [
     {
-      "themeKey": "consumer-prices",
-      "detail": "1440px の case は HTTP 200・htmlIntegrity=complete・h1=「全国の物価・消費」で、503 や空応答ではありません。sections の実測は overall=0 / expenses=1 / historical-change=1 / food-prices-and-expenditure=0 / utilities-prices-and-expenditure=0 / reading=1 で、章が欠けているため section と section-cards の finding が出ています。CPI の 2 つの図は state=no-data で、本文は「全国平均を100とする指数のため、全国表示には対応していません」でした。監査は ?pref=all で全章を期待するため、全国表示で章を出さない 2026-11-01 の設計決定（theme-catalog-standards.md）と食い違います。[仮説] 監査の期待値が現行設計より古い。検証期日: 次回の週次レビュー（2026-11-28）。仮説の棄却条件: 本番がリポジトリの現行ビルドと一致し、県表示でも章が欠けていれば表示退行として原因調査に進む。検証コマンド: curl -s 'https://stats47.jp/themes/consumer-prices?pref=all' | grep -o 'theme-section-[a-z-]*'",
+      "themeKey": "earthquake-exposure",
+      "detail": "候補105の住宅部分は原典が未充足のままです。2026-12-06 に総務省統計局の地域メッシュ統計ページ（https://www.stat.go.jp/data/mesh/index.htm）を取得すると、読み取れた断片に国勢調査と経済センサスだけがあり、住宅・土地統計調査は見つかりませんでした。ページの文字が崩れて断片しか読めず、検索でも統計GISの境界データとの対応は出ませんでした。そのため「存在しない」とは書かず、「確認範囲で見つからなかった」とします。令和5年住宅・土地統計調査の結果の地域区分は、検索結果の説明では全国・都道府県・市区・人口1万5千人以上の町村です。メッシュ区画の提供は確認できていません。停止条件（人口・一般世帯・建物棟数・部分PLATEAUを住宅戸数の代用にしない）は維持します。残りは e-Stat 統計GIS画面の確認と、オーナー許可後の外部照会です（backlog THEME-EXPANSION-IMPLEMENT-01）。",
       "evidenceRefs": [
-        ".local/ci/theme-followup/runtime.json",
-        ".local/ci/theme-followup/consumer-prices-1440-document.html",
-        "data/themes/catalogs/consumer-prices.json",
-        ".claude/scripts/themes/audit-theme-runtime.ts",
-        "packages/ops/src/themes/theme-followup-core.mjs"
-      ]
-    },
-    {
-      "themeKey": "aging-society",
-      "detail": "全テーマ共通の prefecture-selector 失敗は、監査側の期待のずれである可能性が高いです。監査は getByRole('combobox',{name:'都道府県を選択'}) がちょうど 1 件であることを要求します（audit-theme-runtime.ts:261-263、theme-followup-core.mjs:74）。通常テーマの ThemePageLayout は ThemeRegionNav（ThemePageLayout.tsx:239）を描画し、ThemeRegionNav.tsx の aria-label は「地域を変える」「県名で探す」「市区町村名で探す」などで、combobox ロールも「都道府県を選択」という名前も持ちません。PrefectureSelect を描く ThemeSideNav は local-finance 専用です（ThemeSideNav.tsx:67 のコメント）。保存 HTML の「都道府県を選択」2 件がどの要素かは未確認です。水和後の DOM は保存されていません。検査側の不具合の可能性として記録するだけで、検証基準は変更していません。次の条件: 本番 1 テーマで水和後の DOM を取得し、地域切替の role を確認する。",
-      "evidenceRefs": [
-        ".local/ci/theme-followup/runtime.json",
-        ".local/ci/theme-followup/aging-society-1440-document.html",
-        "apps/web/src/features/theme-dashboard/components/ThemeRegionNav.tsx",
-        "apps/web/src/features/theme-dashboard/components/ThemePageLayout.tsx",
-        "apps/web/src/features/theme-dashboard/components/ThemeSideNav.tsx",
-        "packages/ops/src/themes/theme-followup-core.mjs"
+        "https://www.stat.go.jp/data/mesh/index.htm",
+        "https://www.stat.go.jp/data/jyutaku/",
+        "data/themes/evidence/2026-09-10-all-expansion.json",
+        ".claude/todo/backlog.md"
       ]
     },
     {
       "themeKey": "population-dynamics",
-      "detail": "今回の plan.json では THEME-COPY-20261112-* 群（manufacturing・population-dynamics・aging-society ほか）の d7 が 2026-11-19 期日で due になっています。ただし今回の runtime 失敗は 112/112 で、原因は上の 2 件のとおり監査の期待値のずれが疑われます。そのため d7 の品質判定は、監査側の期待値が確定するまで保留を推奨します。evaluate-theme-experiments.mjs --launch-review と validate-theme-state.mjs は、Bash 拒否のため今回実行していません。実験の日付・baseline・保存済み観測は変更していません。d56 前の insufficient-data 終了や新規 launch への effect ラベル付与も行っていません。",
+      "detail": "ランタイム監査は pass です（expected 112、checked 112、failed 0、problems 空、observedAt 2026-12-06）。前回の blocked 判断（112/112 失敗）は今回の観測と一致しないため、前回の d7 保留理由は今回は当てはまりません。plan.json は run=true、weekly=false、monthly=false、due=[] で、今回期日の実験チェックポイントはありません。ci-followup.json の THEME-EXP-001 d28/d56 は window-includes-pre-publication・baseline 不足などで insufficient-data のままですが、d56 前後の終了判定は既存ゲートの管轄で、今回は変更していません。evaluate-theme-experiments.mjs と validate-theme-state.mjs は Bash 拒否のため未実行です。",
       "evidenceRefs": [
-        ".local/ci/theme-followup/plan.json",
         "data/themes/ci-followup.json",
-        "data/themes/experiments.json"
+        ".local/ci/theme-followup/plan.json",
+        ".local/ci/theme-followup/alert.md"
       ]
     }
   ],
-  "sourceReviews": [],
+  "sourceReviews": [
+    {
+      "themeKey": "earthquake-exposure",
+      "detail": "2026-12-06 に総務省統計局の地域メッシュ統計ページを取得し、住宅・土地統計調査のメッシュ統計の記載が見つかるか確認しました。読み取れた断片に出た調査は国勢調査と経済センサスだけで、住宅・土地統計調査はありませんでした。ページの文字が崩れており、確認範囲での結果にとどまります。令和5年住宅・土地統計調査は統計局の調査ページに公表されていますが、メッシュ区画の提供はこの確認では見つかっていません。更新が明示された年・定義・公開範囲として記録できるものは無く、候補105の住宅部分は未充足のままです。",
+      "evidenceRefs": [
+        "https://www.stat.go.jp/data/mesh/index.htm",
+        "https://www.stat.go.jp/data/jyutaku/"
+      ]
+    }
+  ],
   "tests": [
-    "未実行: Bash が don't ask モードで拒否されたため、テスト・curl・release:status・evaluate-theme-experiments.mjs・validate-theme-state.mjs はいずれも実行できなかった。コードは変更していないので対象テストも無い。",
-    "参照のみ: .local/ci/theme-followup/runtime.json（2026-11-20T22:34:41Z〜22:37:48Z、112 件中 112 件失敗、buildId=BEdPY1B_nfVQLnuKOSHzd）と data/themes/ci-followup.json（failed=112）。前段 CI の結果で、今回は再実行していない。",
-    "参照のみ（ソース読解）: audit-theme-runtime.ts、theme-followup-core.mjs、ThemePageLayout.tsx、ThemeRegionNav.tsx、ThemeSideNav.tsx、app/themes/[themeSlug]/page.tsx。ブラウザでの再現は行っていない。"
+    "未実行: Bash がこのセッションの途中から don't ask モードで拒否されたため、テスト・evaluate-theme-experiments.mjs・validate-theme-state.mjs は実行していない。コードを変更していないので対象テストも無い。",
+    "参照のみ: data/themes/ci-followup.json（status pass、runtime expected 112 / checked 112 / failed 0）と .local/ci/theme-followup/plan.json（due 空）。前段 CI の結果で、今回は再実行していない。",
+    "未確認: data/themes/quality.json は出力が長く内容を読めていない（grep の結果が省略された）。品質の個別判断はしていない。"
   ],
   "unreviewedThemes": [
     "aging-society",
@@ -54,7 +50,6 @@
     "cultural-participation",
     "daily-time-use",
     "disability-support",
-    "earthquake-exposure",
     "education-culture",
     "environmental-quality",
     "fishery-marine",
@@ -99,7 +94,7 @@
     "water-services"
   ],
   "schemaVersion": 1,
-  "inputSha256": "ee46e45e7926094f5ca13916544add511057399ed5a6ce034b794dc67a75ddb2",
-  "reviewedAt": "2026-11-21",
-  "month": "2026-11"
+  "inputSha256": "b49c34c35d7d877654145ee4454c4c7ddfd4aa25dfaad48b8ae2c705554b1765",
+  "reviewedAt": "2026-12-06",
+  "month": "2026-12"
 }

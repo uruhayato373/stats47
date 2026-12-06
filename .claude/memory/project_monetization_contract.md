@@ -10,7 +10,10 @@
   1 個 (計 11 個) で、配置はオーナー指示「色々と試しながら計測記録改善」によりユニット別の実測で決める。
   **「AdSense は恒久停止」と答えない** (2026-10-07 に古い記述だけを見てそう答え、オーナーの決定と食い違った)。
 - **アカウントの所在**: AdSense の所有者は **stats47 専用の Google アカウント** (uruhayato373 ではない)。内部ブラウザでは
-  uruhayato373 が `authuser=0` で AdSense に権限が無く、stats47 アカウントは `authuser=1`。uruhayato373 は GA4 にも
+  uruhayato373 が `authuser=0` で AdSense に権限が無く、stats47 アカウントは `authuser=1` だった (2026-10)。**2026-12-06 の
+  内部ブラウザでは `authuser=1` は doboku-note のアカウント (`pub-8504035087322664`) で、stats47 のアカウントは未ログイン**
+  (`/adsense/u/1/pub-9055416085403520/home` は「アクセスが拒否されました」)。`authuser` の番号は当てにせず、開いた画面の
+  URL の `pub-…` が `pub-9055416085403520` であることを確かめてから操作する。uruhayato373 は GA4 にも
   権限が無い (GA4 プロパティ 463218070 の管理者は別アカウント)。2026-10-13 に stats47 アカウントを GA4 の管理者に足し、GA4 と新 AdSense をリンクした (GA4 は作り直していない)。週次取得の API は Variable `GOOGLE_ADSENSE_ACCOUNT_ID` を 2026-10-13 に新 ID へ替えたが、refresh token も 2026-10-13 に stats47 アカウントで再発行して Secret を差し替えた。
 - **改善サイクル (2026-10-13 凍結解除)**: 再開後も NSM が「恒久停止で ¥0」固定、KPI `ad-yield` 未接続、`/adsense-improvement` 凍結、
   週次計画が AdSense 候補を不採用のままだった。同日に全部戻した (2026-10-11 に再開済み。配置の見直しは improvements `ADSENSE-PLACEMENT-01`)。`ad-yield` は AdSense 確定 7 日 × 4 週 ÷

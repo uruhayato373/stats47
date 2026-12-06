@@ -2262,6 +2262,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:other-soy-products-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:shiga-food-culture",
           "kind": "blog"
         },

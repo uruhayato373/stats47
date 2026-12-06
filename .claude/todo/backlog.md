@@ -36,6 +36,17 @@ updated: 2026-11-01
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [ADSENSE-AUTOADS-TOP-CLS-01] スマホで自動広告がページの最上部に後から差し込まれ、本文が 432px 下がる (CLS 0.44)
+タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-12-06] [領域:広告] [待ち:ログイン]
+
+- **観測 (2026-12-06・本番 `/about`・幅 412px・CPU 4 倍・Slow 4G)**: 読み込みから 6.5 秒後に、AdSense の自動広告 (`div.google-auto-placed` の中の `ins.adsbygoogle`・412×412) が見出しの上に入り、h1 が y=100 から y=532 へ下がる。このずれ 1 回で CLS 0.4415。週次の PSI (`data/psi/history.csv`) のスマホは 11-06 まで 0.000〜0.030、11-13 から 19 ページすべてで 0.1 超 (12-04 は 0.15〜0.47)。CLS の目安は 0.1 未満 (https://web.dev/articles/cls 2026-12-06 閲覧)。実利用者の値 (CrUX) は記録が無く未確認。
+- **再現**: chrome-devtools でスマホの画面と UA にして `https://stats47.jp/about` を開き、14 秒待って `PerformanceObserver` の `layout-shift` (buffered) の sources を読む。
+- **収益との関係**: スマホの広告収益は 1,000 PV あたり ¥160 のうち ¥142 が自動広告 (`ADSENSE-DESKTOP-AUTOADS-01` の W47 の数字)。自動広告を全部止める案は採らない。
+- **オーナー決定 (2026-12-06)**: (A) 自動広告の「除外エリア」でページの最上部 (見出しより上) を外す。アンカー広告と本文の中の自動広告は残す。
+- **止まっている理由 (2026-12-06)**: 内部ブラウザにログイン中の 2 つの Google アカウント (uruhayato373・doboku-note) は `pub-9055416085403520` に権限が無く、stats47 専用のアカウントは未ログイン。オーナーが内部ブラウザで stats47 のアカウントにログインするか、自分で設定する (広告 → サイトごと → stats47.jp の編集 → スマホのプレビュー → 除外エリア → 最上部を囲む → サイトに適用)。
+- **完了条件**: 設定を変えた後、同じ手順で `/about`・`/ranking/total-population`・`/blog/telework-gap-tokyo-6x` のスマホの CLS が 0.1 未満になり、次の週次の PSI で 0.1 超が 19 ページ中 0 になる。AdSense の週次の記録でスマホの 1,000 PV あたりの収益の変化を `improvements.md` の施策として観測する (improvement-triage へ引き渡す)。
+- **停止条件**: 管理画面の設定はオーナーが変える。コードで自動広告の要素を隠さない (AdSense の規約に触れるおそれがある)。
+
 ### [UI-FIX-THEME-20261206] UI 是正: theme の週次 UI 検査の指摘 3 件を直す
 
 タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-THEME-20261206.txt] [起票:2026-12-06] [領域:サイト]
@@ -593,6 +604,7 @@ updated: 2026-11-01
 - **残り (2026-11-25)**: ① sme の審査の結果と公開の承認 ② 公開中の `vacant-housing-rate-inherited-home-risk` に、副題「上位5県は西日本に集中」(4 位は山梨県) と、人口の流出を原因と言い切る文が残っている。直すには再公開の承認が要る ③ 送り箱の `population-decline-land-price-divergence` は公開済みの記事の古い下書き (`published: false`) で、消してよいかを確かめる ④ 10-28 の headless の 3 本と、送り箱の掃除を公開の成否だけに結びつける件。
 - **sme の審査し直し (2026-11-25)**: blog-critic は REVISE (BLOCK 1・MAJOR 4)。副題・節見出し 2 つ・冒頭の注記・8 地域の区分の説明を data に合わせて直し、品質ゲートは blocker 0。再審査 (差分) の結果待ち。未対応の MINOR 3 件 (九州・沖縄の全産業の低下を製造業の節に置いた書き方、短観の主語の崩れ、「本州の4地域」) は review.md にある。**公開が 2026-12-11 (第 186 回の公表予定) より後になるなら、「2026年7-9月期」「最新」の書き方と値を第 186 回に更新してから出す。** 審査の指摘の台帳への記録 (`record-critic-findings.mjs`) は未実行。
 - **2026-11-30 オーナー判断 (判断表)**: 見送る。理由: 検査を通るのは 1 本だけ。見送ったのはこの操作だけで、カードの残りは続く
+- **2026-12-06 の確認 (新規 11 本の公開のとき)**: 10-28 の headless の 3 本は今の品質ゲートを通るが、公開しなかった。`dried-udon-soba-consumption-quantity-prefecture-gap` は 2024 年の値で書かれ、指標の最新年は 2025 年 (`app/ranking/dried-udon-soba-consumption-quantity/item.json`)、同じ品目の支出額の記事が 10-28 に公開済み。`general-hospital-count-vs-elderly-single-person-households` は 2023 年と 2005 年の件数どうしの組、`avg-salary-police-prefecture-vs-national-assessment` は仕組みを書けない組。次: 3 本を送り箱から消すかをオーナーが決める (推奨は消す。乾うどん・そばの数量は、書くなら 2025 年の値で書き直す)。
 
 ### [CRITIC-PATTERN-RECUR-01] critic の同じ指摘 9 型が、規約へ格上げした後も 11-25 の記事で繰り返している
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-11-30] [領域:サイト]
@@ -1815,26 +1827,18 @@ updated: 2026-11-01
 - **完了条件**: 週次の weekly:audits で ledger-r2-verify が合格として記録され、R2 の取り残しの件数と扱いが決まり、verify --deep の 2 回合格の後に控えが消えていて、provenance の source の食い違いが解消している。
 
 ### [UI-FOLLOWUP-02] 画面と図に残る表示の不具合 (第 4 波の実行で見つけた分)
-タグ: [UI・UX] [種類:不具合] [実行:対話] [起票:2026-11-14] [待ち:承認]
+タグ: [UI・UX] [種類:不具合] [実行:対話] [起票:2026-11-14]
 
 - **済み (2026-11-14・22076b73a)**: Items 1, 2, 3 and 6 are fixed with tests. These are the admin table cell nowrap and the freshness badge's Japan-time date, the Geo check values (populations as whole people, and 対象外 with the reason as a note), the 44px link height on touch devices, and the ranking map's decimal places now matching the table.
-- **残り (判断)**: Item 4. On the national page of `/themes/aging-society`, the chapter 「出生と高齢化の現在地」 drops total-fertility-rate because it has no official national value (`hasOfficialNational` in ThemeMetricsDashboard). Only one tile shows, and the three blank cells are the fillers required by the 2026-10-29 owner decision. Option A is to add the official national TFR series to the R2 snapshot, which needs an R2 write. Option B is to keep the current layout. A is recommended because the chapter is meant to compare ageing rate with fertility.
-- **残り (判断)**: Item 5. On `/areas/13000/population-dynamics`, the chart 「合計特殊出生率と出生数の推移」 puts both lines on the left axis because `data/metrics/total-fertility-rate.ts` sets the unit to 「人」, the same as births, and `assignAxes` in MetricSwitcherPanel splits axes only by unit. Option A is to change the TFR unit to a rate-type value; the Kindle rules already treat 「（人）」 on TFR as an error. That change then needs metrics:regen-derived, the R2 snapshot republished, and the effect on ranking-page wording checked. Option B is to split axes when two same-unit series differ in size by 100 times or more. A is recommended because B adds a guessing rule.
-- **残り (計測)**: Item 7. Measure mobile CLS with PSI for the Sankey chart and the histogram, which change height after their width is measured (at 375px the Sankey goes from 116px to 359px). Record the result in `data/improvement/performance-improvement/improvement-log.md`.
-- **完了条件**: Items 4 and 5 are fixed according to the owner's decision and checked with before/after images at 375px and 1280px, and the PSI result for item 7 is recorded.
+- **済み (2026-12-06・本番で確認)**: Item 4 (全国の合計特殊出生率の系列を R2 に足し、`/themes/aging-society` の章に 1.20 のタイル)・Item 5 (単位なしにして県データブックを作り直し、`/areas/13000/population-dynamics` のカードから「人」が消え、図が左右 2 本の軸)・Item 7 (CLS はチャート起因なし。performance の improvement-log `UI-FOLLOWUP-02-CLS`)。どれも 375px と 1280px で確かめた
+- **完了条件 (残り)**: 下の追補・追加 (地図の章の注記・`SourcesSheet` の文言・本番での axe の再確認・`/geo/layers` の線の 2 重・スモークテストの不安定・管理画面のハイドレーションの不一致) をそれぞれ直すか、不要と判断して消す
 - **追補 (2026-11-22・THEME-DASHBOARD-TEXT-TRIM-01 を閉じたときの残り)**: テーマの埋め込み章の説明は出典の Sheet へ寄せ終えた (24 章)。地図が主役で形の違う `apps/web/src/features/geo-analysis/components/` の土砂災害・公共施設・駅アクセスの章に、注記の段落と箇条書きが図の周りに残る。同じ形 (`ChartFooter placement="header"`) に寄せられるかを確かめる。
 - **追補 (2026-11-24・UI-FIX-SURVEY-POLICE-20261121 の処理から)**: 出典の Sheet を開くボタン (`SourcesSheet`) は、読むときの注意があると右上の点だけで示し、見える文言は「出典・指標の定義」のまま。週次の UI 確認が点を「意図の分からない黒い丸」と再び指摘する恐れがある。文言に「・読むときの注意」を足すかは見た目の判断 (今回は by-design で記録した)。
-- **オーナー決定 (2026-11-24)**: 推奨どおり Item 4 は (A) 全国の合計特殊出生率の公式系列を R2 snapshot へ足す、Item 5 は (A) 合計特殊出生率の単位を率の型へ直す を採る (判断待ちのカードは推奨どおりで進めてよいとの指示)。次: Item 4・5 の変更の設計と before/after 画像の用意から。実行 (R2 への書き込み・metrics:regen-derived・snapshot 再公開) はオーナーの承認の後
 - **追加 (2026-11-24・本番の /ranking/total-population で広告を止めて axe を実測)**: 自前の要素の違反が 2 つある。文字色 `text-amber-600` の「1位」の color-contrast と、推移の svg の nested-interactive。
 - **進捗 (2026-11-24・57dea1359)**: ランキングの「1位」の文字色 (color-contrast) と推移の図の役割 (nested-interactive) を直した。残り: 4・5 は R2 への書き込みと合計特殊出生率の単位の変更、7 は PSI の計測が要る。本番での axe の再確認と見た目の確認は反映後。
-- **進捗 (2026-11-25・70be041b3)**: Item 5 の単位を「人」から「人/女性」へ直し、出生数と別の軸に分かれることをテストで固定した (`metrics:regen-derived` の生成物に差分なし)。残り: Item 5 は本番反映後の 375/1280px の画像と `/ranking/*` の表記確認、週次 display-units 台帳の `unit-changed` 差分の確認。Item 4 (R2 書き込み) と Item 7 (PSI) は未着手。
 - **追加 (2026-11-25・線の 2 重の全ページ計測から)**: `/geo/layers` の本文は、検索欄 (データ名・分野の選択) と件数とカードの格子を 1 つの段に直に持ち、入力欄の左の線が外枠の線と、選択の右の線が右レールの線と 1px で並ぶ (dev・1440px で実測)。検索欄と件数をカードと別のセル (余白 16px) に分ける。ブログ詳細のタグの丸いピルの下端が区切り線に 1px で接する箇所も同じ計測で 1 件出た (`/blog/sme-business-sentiment-regional-gap`・y=1954)。
-- **確認 (2026-11-27)**: 11-26 に観測した React の key の警告 (`RankingKeyPageClient`) は、dev で `/ranking/total-population`・`/ranking/actual-overnight-guests` を開き直しても出なかった。11-26 に市区町村へのリンクを共通の切り替えに替えたときに消えたと見ている。再び出たら同じ手順で調べる。
 - **追加 (2026-11-26・本番デプロイ 45817142016 の後のスモークテスト run 45820304500)**: `/themes/education-culture` の selection-controls が 1 回落ちて再実行で通った (不安定)。続けて落ちるなら原因を調べる。`/geo` のレールと `/areas` の失敗は、どちらも 11-20 の意図した変更にテストが追従していなかったので、2026-11-27 にテストを直した。
-- **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本・公開。理由: 11-24 オーナー決定「A」
 - **追補 (2026-12-03・管理画面)**: `npm run test:e2e -w apps/admin` の全体の実行で、1 回に 1 件ほど React のハイドレーションの不一致が WebServer のログに出る (テストは通る。2 回の実行の両方で出て、変更前から出ていた)。差分は上部バー `SiteHeader` のパンくずで、サーバーは 1 項目、ブラウザは `/domains/plan` へのリンクを先頭にした 2 項目を描いている (`navTrail` がサーバーとブラウザで違う現在地を返している)。`/plan/no-such-page` と変えた 6 画面では再現しなかった。どのテストの画面かを `PWDEBUG` か `DEBUG=pw:browser` でログに URL を出して特定し、`navTrail` に渡す pathname / searchParams の食い違いを直す。完了条件: e2e の全体の実行で Hydration の行が 0。
-- **本番の確認 (2026-12-06)**: Item 5 は本番で直っていない。`/areas/13000/population-dynamics` の推移の図は軸が 1 本 (0〜15 万人) で、合計特殊出生率の線が 0 に張り付き、カードと meta description は「0.99人」。原因は観測値: 定義は 11-30 のオーナー判断で単位なし (`unitless`) になり `app/ranking/total-fertility-rate/item.json` (12-01 生成) も単位が空だが、公開 R2 の `app/stats/total-fertility-rate/values.json` は 1,880 行すべて `"unit":"人"` で、`app/ranking/.../values.json` (11-04 生成) もそれを引き継ぐ。取り込み (`packages/data-configs/src/ingest/process-one.ts` の `unit: config.unit`) は取り込んだ時点の定義の単位を各行に写すので、11-30 より前の取り込みの「人」が残った。画面の部品 (`area-theme-highlights.ts` の `target.unit || rankingItem.unit` と図の軸の振り分け) は行の単位を優先する。次: 合計特殊出生率 1 件を data-refresh で取り込み直す (観測値は正本なのでオーナーの承認が要る。dry-run の run 47604252891 は成功し、e-Stat の取得は 1,880 行で形の検証 ok。起動は `gh workflow run data-refresh.yml --ref main -f metric=total-fertility-rate -f dry_run=false`)。取り込み後に 375/1280px の画像を撮る。定義の単位を後から変えた他の指標にも同じずれ (観測値の行の単位が古い) があるかは未確認 (週次 display-units 台帳の `unit-changed` と観測値の行の単位を突き合わせる)。Item 7 は 12-06 に公開 PSI API が日次上限で失敗した (計測対象: `/themes/labor-mobility` の Sankey、`/municipalities/ranking/manufacturing-shipment-amount/13000` のヒストグラム)。
-- **12-06 の取り込み run の結果 (47612238380・success)**: `app/stats`・`app/ranking` の values は単位が空になった。本番の `/areas/13000/population-dynamics` はまだ「0.99人」(8 か所)。この画面は県データブック `app/areas/13000/databook.json` を読み、その生成は 11-30 08:00 で `unit: "人/女性"` のまま。47 県のデータブックの更新は県の特徴の検査で止まっており、直し (efd6b9eb2) は develop にある。**次**: main 反映後の data-refresh (snapshot_scope=all) でデータブックが作り直されたら、2 つの画面を 375px と 1280px で確かめる。**Item 4 済み (2026-12-06)**: `refresh-japan-series` は R2 に無い系列を作らない (`skip-missing`) ので、`generate-japan-series --metric total-fertility-rate --source-mode official` で作り、新しいキー `app/japan/total-fertility-rate/series.json` を `ALLOW_LOCAL_R2_WRITE=1` の diff-push-r2 で足した (1980〜2023 の 40 年・2023 年 1.20・読み戻し一致。以後は data-refresh が作り直す)。本番の `/themes/aging-society` の章「出生と高齢化の現在地」に高齢化率と並んで 1.20 のタイルが出ることを 1280px と 375px で確かめた。残りは Item 5 (上のデータブック待ち) だけ。Item 7 は 12-06 に PSI の上限のためトレースで計測し、performance の improvement-log の `UI-FOLLOWUP-02-CLS` に記録済み (チャート起因の CLS は無し)
 
 ### [BLOG-FIGURE-FOLLOWUP-01] ブログの図の型に残る不具合 (第 3 波の実行で見つけた分)
 タグ: [コンテンツ品質] [種類:不具合] [実行:sweep] [起票:2026-11-14]

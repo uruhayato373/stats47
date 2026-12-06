@@ -31,6 +31,8 @@ import "dotenv/config";
  *   --slugs 省略時は article.prompt.txt があり article.md が無い slug を名前順に --limit 件
  *   --concurrency は同時に書く本数 (1〜3)
  *   --dry-run は LLM を呼ばず、対象と prompt 長だけ出す
+ *   --fix-majors は、審査が PASS でも major の指摘が残るとき、指摘を author に返して 1 周だけ書き直し、
+ *     新しいプロセスで審査し直す。書き直した版が PASS しなければ、PASS した元の版に戻す
  *
  * 正典: .claude/rules/blog-quality-standards.md / skill /write-blog-headless
  */
@@ -95,6 +97,7 @@ const CONCURRENCY = Number(getArg("--concurrency") ?? "1");
 /** critic REVISE のあと指摘を返して書き直す回数 */
 const REVISE_ROUNDS = Number(getArg("--revise-rounds") ?? "1");
 const DRY_RUN = args.includes("--dry-run");
+const FIX_MAJORS = args.includes("--fix-majors");
 const RUN_ID = getArg("--run-id") ?? `blog-${new Date().toISOString().slice(0, 19).replace(/[-:T]/g, "")}`;
 /** thinking の上限。ランキング解説の実測で output (費用の主因) を直接減らした値 */
 const MAX_THINKING = 1024;
@@ -301,7 +304,19 @@ async function processSlug(slug: string): Promise<SlugResult> {
   try {
     // critic の指摘は author 側へ返して直させる (critic は毎回新しいプロセスで本文だけを読むので独立は保たれる)。
     let revision: { article: string; findings: string[] } | null = null;
-    for (let round = 0; round <= REVISE_ROUNDS; round++) {
+    // --fix-majors: PASS した版を控え、major を直す 1 周を足す。直した版が PASS しなければ控えに戻す
+    let passed: { article: string; review: string } | null = null;
+    const restorePassed = (kept: { article: string; review: string }): SlugResult => {
+      fs.writeFileSync(path.join(dir, "article.md"), kept.article);
+      fs.writeFileSync(path.join(dir, "review.md"), kept.review);
+      log(`  [fix-majors] ${slug}: 書き直した版が PASS しないので、PASS した版に戻した`);
+      result.status = "pass";
+      result.verdict = "PASS";
+      result.blockers = [];
+      return result;
+    };
+    let maxRound = REVISE_ROUNDS;
+    for (let round = 0; round <= maxRound; round++) {
       let blockers: string[] = [];
       for (let attempt = 0; attempt <= RETRIES; attempt++) {
         // ゲートを緩めずに書き直させる。prompt 本体は同じで、直す材料だけを足す
@@ -316,6 +331,7 @@ async function processSlug(slug: string): Promise<SlugResult> {
       }
       result.blockers = blockers;
       if (blockers.length > 0) {
+        if (passed) return restorePassed(passed);
         result.status = "gate-rejected";
         return result;
       }
@@ -336,14 +352,20 @@ async function processSlug(slug: string): Promise<SlugResult> {
       });
       result.verdict = verdict;
       log(`  [critic] ${slug} round ${round + 1}: ${verdict ?? "verdict 不明"}`);
+      const findings = review.split("\n").filter((l) => /^- \[(blocker|major)\]/.test(l));
       if (verdict === "PASS") {
+        if (FIX_MAJORS && !passed && findings.length > 0) {
+          passed = { article, review };
+          maxRound = round + 1;
+          revision = { article, findings };
+          log(`  [fix-majors] ${slug}: major ${findings.length} 件を author に返す`);
+          continue;
+        }
         result.status = "pass";
         return result;
       }
-      revision = {
-        article,
-        findings: review.split("\n").filter((l) => /^- \[(blocker|major)\]/.test(l)),
-      };
+      if (passed) return restorePassed(passed);
+      revision = { article, findings };
     }
     result.status = "revise";
     return result;
