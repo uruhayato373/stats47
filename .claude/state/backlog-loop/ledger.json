@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T03:17:24.114Z",
+  "updatedAt": "2026-12-06T03:39:09.605Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -17870,6 +17870,39 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-12-06T03:17:24.114Z"
+    },
+    "GSC-IMPRESSION-DROP-1113-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-06T03:39:09.605Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "grep -n 原因の候補 data/reviews/weekly/2026-W48.md (121・333 行に絞れない理由の記録あり)"
+            ],
+            "pass": true
+          },
+          "evidence": "完了条件「絞れない理由が週次レビューに記録」を W48 レビューが満たす。残りの確認は annual の SEARCH-IMPRESSIONS-STEP-1112-01 へ統合",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-06T03:39:09.605Z"
     }
   }
 }

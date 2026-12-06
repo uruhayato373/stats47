@@ -222,24 +222,6 @@ updated: 2026-11-01
 - **併せて直す (2026-12-01・審査の残り)**: 記事の確認項目 1 つ目に主語が無く、将来負担比率などにも積立分の扱いが当てはまるように読める (「地方債現在高とその歳出比には」を足す。次の改稿で)。指標定義シート (`packages/ops/src/blog/build-metric-definition-sheet.ts`) が将来負担比率・実質公債費比率の対象・分母を「企業 / 割合」と出す。
 - **完了条件**: 単位が金額の単位になり、2 指標に積立分の注意が入って、指標の分母・期間の判定が前後で変わらないことを確かめて本番に出ている。
 
-### [GSC-IMPRESSION-DROP-1113-01] 2026-11-13 に検索の表示回数が段差で下がった原因を切り分ける
-タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-01] [期日:2026-12-09] [領域:サイト]
-
-- **実測 (2026-12-01)**: `data/gsc/snapshots/2026-W46`・`W47` の daily.csv で、表示は平日 3.2〜3.5 万 (11-09〜11-11) から 1.3〜1.6 万 (11-13〜11-19) に下がった。平均順位は 7 前後で大きくは変わらない。確定 7 日の比較 (11-06〜12 → 11-13〜19) はクリック 5,322→3,443。表示はブログ -56%・市区町村ページ -70%・ランキング -35%・市区町村ランキング -31%。
-- **同じ時期の出来事**: Google の November 2026 core update が 11-10 に始まり約 11-24 まで ([Search Status Dashboard](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history)、2026-12-01 確認)。main への反映は 11-13・11-14。GSC の索引の集計は 10-31→11-21 で redirect 1,148→3,269・未登録 (クロール済み) 2,068→4,280・代替 canonical 1,226→4,688。
-- **[仮説]**: ① core update の影響 ② 自分たちの反映 (11-13 前後の URL・canonical・転送の変更) ③ 一時的な表示の変動。どれも未確認。
-- **追加の実測 (2026-12-01・日別×端末 10-27〜11-28)**: 11-28 まで戻っていない (火曜の表示 11-10 35,330 → 11-17 13,875 → 11-24 16,387。両端末とも)。ただし 10 月上旬も 1 日 1.3〜1.6 万で、増加は 10-26 ごろから。確定 7 日 (11-13〜19) の断片を除く合計は 3,441 クリック・106,862 表示で、09-11〜10-08 の週平均 3,105・96,881 を下回らない。**下回るのはブログだけ** (1,380→824 クリック・表示 47,134→31,194)。減少 882 のうち上位 30 本が 601 (最大は local-government-debt-burden 92→7、foreign-residents-diversity-map 81→9、livable-prefecture-composite-ranking 47→7)。週平均は 28 日の値を 4 で割った近似。
-- **次**: ブログの減少上位について、順位が下がったのか検索の表示が減ったのかを検索語で分け、11-10〜14 の変更 (ブログの広告の追加・重複記事の転送) と突き合わせる。検証期日 2026-12-05。
-- **上位 10 本の推移 (2026-12-01・28 日窓 W41〜W47)**: 多くは 11-13 の段差ではなく 9 月からの漸減 (local-government-debt-burden 368→209→137→73→…→50、foreign-residents-diversity-map 325→114、convenience-store-density-map 99→12)。直近 7 日に急落したのは livable-prefecture-composite-ranking (順位 6.5→9.3)。検索語ごとの内訳は未取得。
-- **検索語の内訳 (2026-12-01・09-11〜10-08 と 11-01〜11-28 の query×page)**: ① local-government-debt-burden は 28 日クリックが W41 368→W44 73 で、10-02 の改稿 (2a4ac89a5e・定義の訂正) を境に下がった。消えた検索語は「県債 ランキング」「都道府県 借金 ランキング」「財政赤字」系で、今の本文と見出しに県債・赤字は無く借金は frontmatter の 1 回だけ ([仮説] 改稿で検索の語が抜けた。改稿前の本文は git に無く未確認)。② foreign-residents-diversity-map は「外国人」1 語がクリック 123→6 (順位 2.8 のまま、表示 1,516→579)。③ noodle・childcare・household は主要語の順位が少し下がり (例 2.4→3.0、1.4→1.6)、クリック率が大きく下がった。④ livable・alcohol・bonito は順位が保たれていて表示か検索の減少。
-- **直す候補**: ① の語の戻し (定義の訂正は残し、「借金」「県債」は地方債残高の言い換えとして説明する。「財政赤字」は別の概念なので順位表の言い換えにしない)。
-- **直した 1 本 (2026-12-01 公開)**: local-government-debt-burden に借金・県債の説明と積立分の注意を足した (blog-critic PASS・R2 反映済み)。効果は 2026-12-29 以降に、12-02〜12-29 の 28 日クリックと「県債 ランキング」「都道府県 借金 ランキング」の表示を W44 (73 クリック) と比べる。順位や表示の差を改稿の因果とは断定しない。同じ形の改稿を他の記事へ広げるのはその後。
-- **残りの候補 (2026-12-01・未実施)**: ① ブログ減少上位で検索語の言い方が本文に無いもの (粗い文字照合): foreign-residents (外国人が少ない県)、household-spending (生活費が高い県ランキング)、childcare (子育て支援)、konbu (昆布消費量ランキング) ② ランキングの説明の追記案: dual-income-household-ratio (共働き率・記事 household-solo-vs-dualincome との食い合いも確認)、市区町村の total-area (一番大きい市) と total-population (市町村 人口)、middle-school-height の記事 (中学二年生) ③ 索引の除外の急増 (10-31→11-21 で redirect 1,148→3,269・クロール済み未登録 2,068→4,280・代替 canonical 1,226→4,688) の内訳確認 ④ 市区町村ページは「市名 人口」で順位 10〜11 位 (語は title と見出しにある)。内部リンクの見直しを検討。
-- **停止条件**: 原因が分かるまで、title や URL の構造を広い範囲で変えない。
-- **完了条件**: 原因の候補が実測で 1 つに絞られるか、絞れない理由が週次レビューに記録されている。
-- **観測 (2026-12-05・W48 週次レビュー)**: annual の `SEARCH-IMPRESSIONS-STEP-1112-01` (期日 12-09) と同じ段差を扱っていて重複。次に触る人がこのカードへ統合し、annual 側を消す。
-- **期日の引き直し (2026-12-06)**: W50 の Could 1。annual の SEARCH-IMPRESSIONS-STEP-1112-01 (期日 12-09・仮説と検証コマンドを持つ) と同じ日に W49 の snapshot を読み、そのときに 1 枚へ統合する
-
 ### [ADSENSE-DESKTOP-YIELD-01] パソコンの 1,000 PV あたりの広告収益がスマホの 4 分の 1 である理由を、枠とページ種別ごとに調べて実験を 1 つ決める
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-11-30] [領域:広告]
 
@@ -1529,7 +1511,7 @@ updated: 2026-11-01
 - **完了条件**: 週次の weekly:audits で ledger-r2-verify が合格として記録され、R2 の取り残しの件数と扱いが決まり、verify --deep の 2 回合格の後に控えが消えていて、provenance の source の食い違いが解消している。
 
 ### [UI-FOLLOWUP-02] 画面と図に残る表示の不具合 (第 4 波の実行で見つけた分)
-タグ: [UI・UX] [種類:不具合] [実行:sweep] [起票:2026-11-14] [待ち:判断]
+タグ: [UI・UX] [種類:不具合] [実行:対話] [起票:2026-11-14] [待ち:承認]
 
 - **済み (2026-11-14・22076b73a)**: Items 1, 2, 3 and 6 are fixed with tests. These are the admin table cell nowrap and the freshness badge's Japan-time date, the Geo check values (populations as whole people, and 対象外 with the reason as a note), the 44px link height on touch devices, and the ranking map's decimal places now matching the table.
 - **残り (判断)**: Item 4. On the national page of `/themes/aging-society`, the chapter 「出生と高齢化の現在地」 drops total-fertility-rate because it has no official national value (`hasOfficialNational` in ThemeMetricsDashboard). Only one tile shows, and the three blank cells are the fillers required by the 2026-10-29 owner decision. Option A is to add the official national TFR series to the R2 snapshot, which needs an R2 write. Option B is to keep the current layout. A is recommended because the chapter is meant to compare ageing rate with fertility.
@@ -1547,6 +1529,7 @@ updated: 2026-11-01
 - **追加 (2026-11-26・本番デプロイ 45817142016 の後のスモークテスト run 45820304500)**: `/themes/education-culture` の selection-controls が 1 回落ちて再実行で通った (不安定)。続けて落ちるなら原因を調べる。`/geo` のレールと `/areas` の失敗は、どちらも 11-20 の意図した変更にテストが追従していなかったので、2026-11-27 にテストを直した。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本・公開。理由: 11-24 オーナー決定「A」
 - **追補 (2026-12-03・管理画面)**: `npm run test:e2e -w apps/admin` の全体の実行で、1 回に 1 件ほど React のハイドレーションの不一致が WebServer のログに出る (テストは通る。2 回の実行の両方で出て、変更前から出ていた)。差分は上部バー `SiteHeader` のパンくずで、サーバーは 1 項目、ブラウザは `/domains/plan` へのリンクを先頭にした 2 項目を描いている (`navTrail` がサーバーとブラウザで違う現在地を返している)。`/plan/no-such-page` と変えた 6 画面では再現しなかった。どのテストの画面かを `PWDEBUG` か `DEBUG=pw:browser` でログに URL を出して特定し、`navTrail` に渡す pathname / searchParams の食い違いを直す。完了条件: e2e の全体の実行で Hydration の行が 0。
+- **本番の確認 (2026-12-06)**: Item 5 は本番で直っていない。`/areas/13000/population-dynamics` の推移の図は軸が 1 本 (0〜15 万人) で、合計特殊出生率の線が 0 に張り付き、カードと meta description は「0.99人」。原因は観測値: 定義は 11-30 のオーナー判断で単位なし (`unitless`) になり `app/ranking/total-fertility-rate/item.json` (12-01 生成) も単位が空だが、公開 R2 の `app/stats/total-fertility-rate/values.json` は 1,880 行すべて `"unit":"人"` で、`app/ranking/.../values.json` (11-04 生成) もそれを引き継ぐ。取り込み (`packages/data-configs/src/ingest/process-one.ts` の `unit: config.unit`) は取り込んだ時点の定義の単位を各行に写すので、11-30 より前の取り込みの「人」が残った。画面の部品 (`area-theme-highlights.ts` の `target.unit || rankingItem.unit` と図の軸の振り分け) は行の単位を優先する。次: 合計特殊出生率 1 件を data-refresh で取り込み直す (観測値は正本なのでオーナーの承認が要る。dry-run の run 47604252891 は成功し、e-Stat の取得は 1,880 行で形の検証 ok。起動は `gh workflow run data-refresh.yml --ref main -f metric=total-fertility-rate -f dry_run=false`)。取り込み後に 375/1280px の画像を撮る。定義の単位を後から変えた他の指標にも同じずれ (観測値の行の単位が古い) があるかは未確認 (週次 display-units 台帳の `unit-changed` と観測値の行の単位を突き合わせる)。Item 7 は 12-06 に公開 PSI API が日次上限で失敗した (計測対象: `/themes/labor-mobility` の Sankey、`/municipalities/ranking/manufacturing-shipment-amount/13000` のヒストグラム)。
 
 ### [BLOG-FIGURE-FOLLOWUP-01] ブログの図の型に残る不具合 (第 3 波の実行で見つけた分)
 タグ: [コンテンツ品質] [種類:不具合] [実行:sweep] [起票:2026-11-14]

@@ -171,8 +171,10 @@ W49 は 12-06 まで続く。12-05 時点の記録から拾った (正式な判�
 
 ### Could（余力があれば、2件）
 
-- [ ] **検索クリックの低下の調査を締め、重複カードを統合する** [S] — `GSC-IMPRESSION-DROP-1113-01`（サイト領域・不具合）。W48 のレビューで「恒常的な低下・原因の候補 3 つは絞れない」と記録した。カードの完了条件 (絞れない理由がレビューに記録されている) を満たすかを判断し、残りの候補 (語の戻しの効果を 12-29 以降に読む) の行き先を決める。同じ段差を扱う `SEARCH-IMPRESSIONS-STEP-1112-01` (期日 12-09) は統合して閉じる (todo-curator)。
-- [ ] **`BLOG-WAVE-2026-11-16-manual` の想定効果値を登録する** [S] — `CONTENT-FOLLOWUP-01`（コンテンツ品質・不具合）。`effect-target-ratchet` が 2 週続けて FAIL。根拠のある `[target: ±N 単位]` を書くか、target を持たない施策として扱う理由を improvement-triage に記録してもらう。
+- [x] **検索クリックの低下の調査を締め、重複カードを統合する** [S] — `GSC-IMPRESSION-DROP-1113-01`（サイト領域・不具合）。W48 のレビューで「恒常的な低下・原因の候補 3 つは絞れない」と記録した。カードの完了条件 (絞れない理由がレビューに記録されている) を満たすかを判断し、残りの候補 (語の戻しの効果を 12-29 以降に読む) の行き先を決める。同じ段差を扱う `SEARCH-IMPRESSIONS-STEP-1112-01` (期日 12-09) は統合して閉じる (todo-curator)。
+  - 結果 (2026-12-06): 完了条件は W48 レビュー (121・333 行) で満たすので `GSC-IMPRESSION-DROP-1113-01` を閉じ (実行台帳に記録)、残りの確認 (W49 の日次・12-29 以降の語の戻しの効果) を annual の `SEARCH-IMPRESSIONS-STEP-1112-01` (期日 12-12) へ寄せて 1 枚にした。
+- [x] **`BLOG-WAVE-2026-11-16-manual` の想定効果値を登録する** [S] — `CONTENT-FOLLOWUP-01`（コンテンツ品質・不具合）。`effect-target-ratchet` が 2 週続けて FAIL。根拠のある `[target: ±N 単位]` を書くか、target を持たない施策として扱う理由を improvement-triage に記録してもらう。
+  - 結果 (2026-12-06): オーナー判断で判定不能のまま終了 (`closed-waves.json`)。`audit-operations-cycle.mjs --stage review-input --week 2026-W48` の effect-target-ratchet は PASS (想定効果値欠落 0)。
 
 ### 定常
 
