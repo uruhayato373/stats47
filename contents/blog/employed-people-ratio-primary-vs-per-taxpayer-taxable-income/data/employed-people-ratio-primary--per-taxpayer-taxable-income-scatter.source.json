@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "employed-people-ratio-primary",
+  "pair": "per-taxpayer-taxable-income",
+  "xKey": "employed-people-ratio-primary",
+  "yKey": "per-taxpayer-taxable-income",
+  "pearsonR": -0.7795029098181381,
+  "partialRPopulation": -0.6349223361952753,
+  "unit": "％ × 千円",
+  "label": "第1次産業就業者比率 と 課税対象所得 の関係",
+  "source": "r2:app/correlation/by-ranking-key-v2/employed-people-ratio-primary.json",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug employed-people-ratio-primary-vs-per-taxpayer-taxable-income --base employed-people-ratio-primary --pair per-taxpayer-taxable-income --data-name employed-people-ratio-primary--per-taxpayer-taxable-income",
+  "axes": {
+    "x": {
+      "metricKey": "employed-people-ratio-primary",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "per-taxpayer-taxable-income",
+      "year": "2020年度",
+      "proof": "values"
+    }
+  }
+}

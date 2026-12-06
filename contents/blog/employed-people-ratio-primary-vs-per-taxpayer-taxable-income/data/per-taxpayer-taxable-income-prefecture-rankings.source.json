@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "per-taxpayer-taxable-income",
+  "year": "2024",
+  "unit": "千円",
+  "label": "課税対象所得",
+  "readerLabel": "課税対象所得",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/per-taxpayer-taxable-income/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employed-people-ratio-primary-vs-per-taxpayer-taxable-income --keys per-taxpayer-taxable-income --data-name per-taxpayer-taxable-income-prefecture-rankings",
+  "fetchedAt": "2026-12-06T08:43:42.206Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

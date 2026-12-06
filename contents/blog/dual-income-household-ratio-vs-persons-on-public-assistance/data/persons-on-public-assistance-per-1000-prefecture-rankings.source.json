@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "persons-on-public-assistance-per-1000",
+  "year": "2023",
+  "unit": "人",
+  "label": "生活保護被保護実人員",
+  "readerLabel": "生活保護被保護実人員",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/persons-on-public-assistance-per-1000/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dual-income-household-ratio-vs-persons-on-public-assistance --keys persons-on-public-assistance-per-1000 --data-name persons-on-public-assistance-per-1000-prefecture-rankings",
+  "fetchedAt": "2026-12-06T08:43:38.707Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "avg-savings-rate-worker-households",
+  "year": "2024",
+  "unit": "％",
+  "label": "平均貯蓄率",
+  "readerLabel": "平均貯蓄率",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/avg-savings-rate-worker-households/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug avg-savings-rate-worker-households-prefecture-gap --keys avg-savings-rate-worker-households --with-map",
+  "fetchedAt": "2026-12-06T08:43:51.046Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

@@ -557,3 +557,14 @@ blog-20261109222932,2026-11-09,kumamoto-food-culture,claude-sonnet,claude-sonnet
 blog-20261109222932,2026-11-09,oita-food-culture,claude-sonnet,claude-sonnet,low,3,3,56472,18922,0.4151,pass,REVISE,127
 blog-20261109222932,2026-11-09,kagoshima-food-culture,claude-sonnet,claude-sonnet,low,2,0,18860,7543,0.1509,reject,,43
 blog-20261109222932,2026-11-09,miyazaki-food-culture,claude-sonnet,claude-sonnet,low,4,3,68194,24465,0.5174,pass,REVISE,184
+blog-batch-20261206a,2026-12-06,total-population-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,9571,5193,0.0902,pass,PASS,44
+blog-batch-20261206a,2026-12-06,employed-people-ratio-primary-vs-per-taxpayer-taxable-income,claude-sonnet,claude-sonnet,low,1,1,12459,7912,0.1289,pass,PASS,63
+blog-batch-20261206a,2026-12-06,dual-income-household-ratio-vs-persons-on-public-assistance,claude-sonnet,claude-sonnet,low,2,1,19161,14102,0.2177,pass,PASS,109
+blog-batch-20261206a,2026-12-06,inbound-travel-consumption-by-destination-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,10061,6382,0.1041,pass,PASS,51
+blog-batch-20261206a,2026-12-06,hair-coloring-consumption-expenditure-prefecture-gap,claude-sonnet,claude-sonnet,low,3,1,20080,12872,0.1895,pass,PASS,100
+blog-batch-20261206a,2026-12-06,avg-savings-rate-worker-households-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,31108,21780,0.3422,pass,PASS,161
+blog-batch-20261206a,2026-12-06,university-professor-annual-income-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,45351,22898,0.4104,pass,PASS,168
+blog-batch-20261206a,2026-12-06,nursery-teacher-annual-income-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,36287,25432,0.3994,pass,PASS,189
+blog-batch-20261206a,2026-12-06,ramen-dining-consumption-expenditure-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,9628,9090,0.1294,pass,PASS,70
+blog-batch-20261206a,2026-12-06,yakitori-consumption-expenditure-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,9443,6107,0.0988,pass,PASS,48
+blog-batch-20261206a,2026-12-06,hamburg-steak-consumption-expenditure-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,26319,15329,0.2585,pass,PASS,111

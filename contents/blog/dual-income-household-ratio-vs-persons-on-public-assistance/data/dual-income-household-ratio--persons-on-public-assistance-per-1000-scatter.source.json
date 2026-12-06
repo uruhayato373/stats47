@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "dual-income-household-ratio",
+  "pair": "persons-on-public-assistance-per-1000",
+  "xKey": "dual-income-household-ratio",
+  "yKey": "persons-on-public-assistance-per-1000",
+  "pearsonR": -0.8017389187027907,
+  "partialRPopulation": -0.7970530854418236,
+  "unit": "％ × 人",
+  "label": "共働き世帯割合 と 生活保護被保護実人員 の関係",
+  "source": "r2:app/correlation/by-ranking-key-v2/dual-income-household-ratio.json",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug dual-income-household-ratio-vs-persons-on-public-assistance --base dual-income-household-ratio --pair persons-on-public-assistance-per-1000 --data-name dual-income-household-ratio--persons-on-public-assistance-per-1000",
+  "axes": {
+    "x": {
+      "metricKey": "dual-income-household-ratio",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "persons-on-public-assistance-per-1000",
+      "year": "2020年度",
+      "proof": "values"
+    }
+  }
+}
