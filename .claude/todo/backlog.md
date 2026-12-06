@@ -36,16 +36,6 @@ updated: 2026-11-01
 
 ## 🟡 中 — 2〜3ヶ月以内
 
-### [AI-CONTENT-COUNT-UNIT-01] 公開中の AI 解説 1,878 件が東京都・北海道・大阪府を含む集合を「N県」と数えているのを直す
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [待ち:承認] [検証:node .claude/scripts/ai-content/audit-ai-content.mjs] [起票:2026-12-06] [期日:2026-12-12] [領域:データ]
-
-- **証拠 (2026-12-06)**: 公開中の ai-content 2,125 件に検査 `pref-count-unit` を当てると 1,878 件が該当した (例: 喘息の外来受療率「平均を上回るのは16県」= 東京都を含む、財政力指数「26県が…下回って」= 北海道を含む)。多い形は「上回る県はN県」1,534・「上位N県」1,187・「下回る県はN県」1,105。原因は生成プロンプトの見本 (「平均を上回る県: N 県」「上位5県の値の合計」) で、同じ日にプロンプトを直し、検査を公開前の blocker にした (新しく作る解説には入らない)。同じ照合で、最新年より古い年の解説が 781 件あった (作り直しの列 `stale-year` が拾う)
-- **決定 (2026-12-06・オーナー)**: 機械で置き換えて上書きする。道具は `node .claude/scripts/ai-content/fix-count-unit.mjs` (dry-run が既定。判定は検査と同じ `packages/ops/src/ai-content/lib/pref-count-unit.mjs`)。「上回る県は16県」は「上回るのは16都県」、「上位5県」は「上位5都府県」のように、集合から数え方を決める
-- **dry-run (2026-12-06)**: 解説のある 2,243 件のうち 1,990 件・7,170 か所を置き換える。置き換え後に新しい blocker が出る解説は 0 件、同名の県が複数行で触らない解説は 0 件。無作為の 45 件の置き換え箇所を読み、文が崩れた例は無かった
-- **承認の対象**: `gh workflow run publish-ai-content.yml --ref develop -f rewrite=count-unit`。CI が公開 R2 から読んで置き換え、1,990 件の `app/ranking/<key>/ai-content.json` を上書きし、該当ページの CDN を消す
-- **次**: 承認後に起動し、終わったら dry-run をもう一度流して置き換える件数が 0 になったことを確かめる
-- **完了条件**: 公開中の ai-content の `pref-count-unit` が 0 件
-
 ### [GSC-COV-SITEMAP-20261205] GSC 是正: sitemap に無い未登録ページ 10 件を sitemap へ載せるか noindex にする
 
 タグ: [インフラ・計測] [種類:改善] [実行:sweep] [検証:node .claude/scripts/gsc/build-coverage-queue.mjs --assert-handled data/gsc/coverage-remediation/backlog-batches/GSC-COV-SITEMAP-20261205.txt] [起票:2026-12-05] [領域:サイト]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T02:52:32.710Z",
+  "updatedAt": "2026-12-06T03:17:24.114Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -17836,6 +17836,40 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-12-06T02:52:32.710Z"
+    },
+    "AI-CONTENT-COUNT-UNIT-01": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-06T03:17:24.114Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "node .claude/scripts/ai-content/fix-count-unit.mjs (置き換える 0 件)",
+              "node .claude/scripts/ai-content/audit-ai-content.mjs treatment-rate-asthma-outpatient"
+            ],
+            "pass": true
+          },
+          "evidence": "publish-ai-content.yml run 47601391159 (rewrite=count-unit) で 1,990 件・7,170 か所を置き換え、アップロード成功 1990・エラー 0。置き換え後の dry-run は置き換える 0 件 / 該当なし 2,243",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-06T03:17:24.114Z"
     }
   }
 }
