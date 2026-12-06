@@ -117,7 +117,7 @@ W49 は 12-06 まで続く。12-05 時点の記録から拾った (正式な判�
 ## 前週からの持ち越し
 
 - [x] **URL Inspection の段の失敗を直す** — 元: W49 Must 2 (`GSC-SOURCE-FRESHNESS-01`) → 今週 Must 1 ([分割])
-- [ ] **backlog の期日超過の処置** — 元: W49 Must 1 (`SIMPLIFY-REVIEW-LOOP-EXECUTION-01`) → 今週 Must 3 (主 ID は月次計画の受け皿 `BACKLOG-GROWTH-WATCH-01`)
+- [x] **backlog の期日超過の処置** — 元: W49 Must 1 (`SIMPLIFY-REVIEW-LOOP-EXECUTION-01`) → 今週 Must 3 (主 ID は月次計画の受け皿 `BACKLOG-GROWTH-WATCH-01`)
 - [ ] **家計調査の貯蓄・負債のテーマ** — 元: W49 Must 3 (`KAKEI-PRODUCTION-REMAINS-01`) → 見送り (12 月の月次計画で今月は見送り)
 - [ ] **Workers CPU の施策の判定** — 元: W49 Should 2 (`CF-CPU-URL-01`) → オーナー作業 (本番反映の判断。期日 12-19)
 - [ ] **`quality-suite-weekly` を直すか止めるか** — 元: W49 Could 1 (`QUALITY-SUITE-WEEKLY-RED-01`) → 見送り
@@ -153,7 +153,7 @@ W49 は 12-06 まで続く。12-05 時点の記録から拾った (正式な判�
   ② GA4 の rolling28d で、blog→ranking の遷移の減少をブログの記事別 (遷移元の上位 10 本) に分け、記事の流入の減少 (`GSC-IMPRESSION-DROP-1113-01` のブログの減少) によるものか、記事あたりの遷移率の低下かを切り分けて `NAV-CLICK-COVERAGE-01` に書く
   ③ `site-pageviews`・`work-context-sessions` に施策が 0 件の件は、②の結果で根拠のある `[target:]` を置ける施策があるかを `PV-100K-LEVERS-01` に書く (起票は improvement-triage)。
   完了条件: ①の判定が improvement-log に記録され、②の切り分けの表がカードにあり、③の結論 (施策を起票するか・置けない理由) が書かれている。導線の変更の本番反映はオーナーの承認なしに行わない。
-- [ ] **期日を過ぎて残るカード 55 枚に処置を決め、backlog を目安 200 枚以下に戻す** [M] — `BACKLOG-GROWTH-WATCH-01`（管理領域。運用の健全性で、動かす KPI は無い）。
+- [x] **期日を過ぎて残るカード 55 枚に処置を決め、backlog を目安 200 枚以下に戻す** [M] — `BACKLOG-GROWTH-WATCH-01`（管理領域。運用の健全性で、動かす KPI は無い）。
   月次計画の W50 のマイルストーン「期日超過の処置」。12-05 の `backlog:waits -- due --week 2026-W50` で、12-07 より前の期日のカードが 55 枚残り、総枚数は 201 枚で目安を 1 枚超える。
   ① 55 枚を 1 枚ずつ、今週やる・期日を引き直す・消すに決める。年間計画の観測待ちで契機が来ていないものは todo-curator に期日の引き直しを渡す
   ② 本文に完了の証拠があり残作業の無いカードを、`record-backlog-outcome.mjs` で実行台帳に記録してから消す (統合・前提の消えたカードは class `stale`)

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T22:47:38.734Z",
+  "updatedAt": "2026-12-06T02:12:21.416Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -17632,6 +17632,175 @@
       },
       "reclassifiedFrom": [],
       "completedAt": null
+    },
+    "GEMINI-DAILY-EVAL-01": {
+      "class": "stale",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-06T02:12:21.315Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "grep -nE '^on:|schedule|workflow_dispatch' .github/workflows/ai-content-gemini-daily.yml",
+              "git log --oneline -3 -- .github/workflows/ai-content-gemini-daily.yml"
+            ],
+            "pass": true
+          },
+          "evidence": "前提が変わった。日次の件数は 293d6a9c8 で 1 日 10 件に決まり、workflow の定期実行は 12-03 に外して Mac の日次タスクへ移した (ai-content-gemini-daily.yml の on は workflow_dispatch だけ)",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-06T02:12:21.315Z"
+    },
+    "RELEASE-1122-CHECK-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-06T02:12:21.341Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "gh api search-growth-weekly runs?event=workflow_run",
+              "gh run list --workflow backlog-loop-daily.yml",
+              "ls contents/blog"
+            ],
+            "pass": true
+          },
+          "evidence": "12-06 実測: ① search-growth の workflow_run 起動 2 回 (最新 12-05 success) ② contents/blog の残りは 236 本から 12 件 ③ backlog-loop-daily の定期実行は 11-28・12-05 に success ④ Gemini の日次は 12-03 に定期実行を外したので対象外",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-06T02:12:21.341Z"
+    },
+    "MEASUREMENT-MAC-DIRECT-01": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-06T02:12:21.365Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run measurement:status",
+              "git log --grep 'authenticated measurement status'"
+            ],
+            "pass": true
+          },
+          "evidence": "12-06 実測: 撤去後のコードでの Mac の取得のコミットが 12-02・12-05 に入り (ea8221c67 ほか)、measurement:status に stale と失敗が無い (kdp は有効・最後の成功 12-05)",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-06T02:12:21.365Z"
+    },
+    "ACADEMIC-TEST-YEARS-01": {
+      "class": "stale",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-06T02:12:21.390Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "curl https://stats47.jp/ranking/academic-achievement-test-average-rate"
+            ],
+            "pass": true
+          },
+          "evidence": "カードの本文に完了の記録がある (12-02 に取り込み run 46754458760 と同期 run 46764998074・46766863456、本番で 2022〜2025 年度を確認)。12-06 に本番のページが 200 を返すことだけ確かめ直した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-06T02:12:21.390Z"
+    },
+    "BLOG-DUPLICATE-AUDIT-01": {
+      "class": "stale",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-06T02:12:21.416Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "curl -s -o /dev/null -w %{http_code} https://stats47.jp/blog/<9 slugs>"
+            ],
+            "pass": true
+          },
+          "evidence": "12-06 実測: まとめる側の 9 URL がすべて 301。統合 9 組の 301 は 11-23 に本番で確認済み、差別化 3 本は 11-25 に再公開して確認済み (カードの記録)。残る最低賃金の 2 本の取り直しは、最低賃金の取り込みを待つので annual の MINIMUM-WAGE-2026-01 へ 1 行で引き継いだ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-06T02:12:21.416Z"
     }
   }
 }
