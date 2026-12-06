@@ -10642,6 +10642,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:japanese-movers-in-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:japanese-movers-in",
           "kind": "municipality-ranking"
         },
@@ -10688,6 +10692,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:japanese-movers-out-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:japanese-movers-out",
           "kind": "municipality-ranking"

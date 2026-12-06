@@ -3295,6 +3295,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:road-tunnel-diagnosed-count-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:road-tunnel-diagnosed-count",
           "kind": "ranking"
         },
@@ -3980,6 +3984,10 @@
         },
         {
           "pageId": "blog:inbound-overnight-guests-prefecture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:room-utilization-rate-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -5028,6 +5036,10 @@
         {
           "pageId": "area-theme:47000:forestry-timber",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:roundwood-sugi-production-volume-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:roundwood-sugi-production-volume",

@@ -69,6 +69,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:eggs-group-consumption-quantity-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:eggs-group-consumption-quantity",
           "kind": "ranking"
         }
