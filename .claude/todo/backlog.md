@@ -1638,6 +1638,7 @@ updated: 2026-11-01
 - **2026-11-29 観測 (改稿の修正担当)**: ⑥ `manufacturing-aichi-dominance` の旧形式の図 11 枚は `generate-article-charts --validate` でエラーになるが quality-gate は通る。⑦ 47 県がそろわない 10 件のデータで図を作り直すと、題・単位・年の無いカードが警告なしで出る。⑧ quality-gate の `ratio-wrong` が「民生費の32年で約3.6倍」を図の別の比と比べて誤検知する。⑨ ①の指標名は厚労省 令和5年度衛生行政報告例の概況の一般公衆浴場の値と 47 県合計が一致することを確認済み。
 - **2026-11-29 観測 (再審査)**: ⑩ `quality-gate.mjs <slug>` の形では下書きの PASS の `review.md` が認識されず、`contents/blog/<slug>` を渡すと認識される (同じ下書きで blocker の数が変わる)。①指標名 (一般公衆浴場)・④重複記事・③誤検知は上記と同じ。②公開中の民生費の推移図は空のままなので、改稿の公開で差し替える。
 - **2026-11-29 対応と残り**: 検査の穴 ②③⑥⑦⑧⑩ はコードを直した (⑥は公開中に 123 記事・230 枚あるため warning)。①の指標名は「一般公衆浴場数」へ直した。残り: ⑪ 旧形式の図 230 枚を型で描き直し、warning を blocker に上げる。⑫ `quality-gate.content-followup.test.mjs` と新しい検査を `blog-quality-standards.md` の対応表と CI のテスト一覧へ登録する。⑬ 公開版の `welfare-civil-edu-trend` は空のままで、改稿 (#1310) の公開で差し替える。⑭ `annual-clear-days` は最新の 2020 年が 11 県分だけで順位と倍率を出している。
+- **① 済み (2026-12-06・オーナー判断)**: `BLOG-WAVE-2026-11-16-manual` は判定不能のまま終了し、`data/improvement/gsc-improvement/closed-waves.json` に理由と証拠を記録した。effect-target-ratchet は PASS に戻った。
 - **観測 (2026-12-05・W48 週次レビュー)**: `BLOG-WAVE-2026-11-16-manual` の `[target:]` 欠けで GSC 入力契約の effect-target-ratchet が 2 週続けて FAIL (`audit-operations-cycle.mjs --stage review-input --week 2026-W48`)。
 
 ### [CI-TOOLING-FOLLOWUP-03] CI と開発の道具に残る穴 (第 4 波の実行で見つけた分)

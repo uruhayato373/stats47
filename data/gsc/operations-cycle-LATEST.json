@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T00:15:52.474Z",
+  "generatedAt": "2026-12-06T00:11:01.430Z",
   "stage": "review",
   "status": "fail",
   "measurementWeek": "2026-W48",
@@ -33,9 +33,9 @@
     },
     {
       "code": "effect-target-ratchet",
-      "level": "fail",
-      "detail": "新規の想定効果値欠落: BLOG-WAVE-2026-11-16-manual",
-      "action": "デプロイ前の improvement-log に [target: ±N unit] を登録"
+      "level": "pass",
+      "detail": "想定効果値欠落0",
+      "action": null
     },
     {
       "code": "baseline-observation",
@@ -52,31 +52,31 @@
     {
       "code": "search-growth-freshness",
       "level": "pass",
-      "detail": "week=2026-W48, age=7d",
+      "detail": "week=2026-W49, age=1d",
       "action": null
     },
     {
       "code": "search-growth-sources",
-      "level": "pass",
-      "detail": "gsc/coverage/inspection は利用可能",
-      "action": null
+      "level": "fail",
+      "detail": "stale/missing: coverage, inspection",
+      "action": "npm run search-growth:collect && npm run search-growth:all"
     },
     {
       "code": "search-growth-decision",
       "level": "pass",
-      "detail": "2026-W48 の承認/却下 2件（必要 1件以上）",
+      "detail": "証拠不足または候補0のため判断を強制しない",
       "action": null
     },
     {
       "code": "url-inspection-freshness",
       "level": "fail",
-      "detail": "latest=2026-11-21, age=14d",
+      "detail": "latest=2026-11-21, age=15d",
       "action": "fetch-metrics-weekly の url-inspection job を確認"
     },
     {
       "code": "submitted-view-freshness",
       "level": "pass",
-      "detail": "latest captured=2026-12-02, age=3d",
+      "detail": "latest captured=2026-12-02, age=4d",
       "action": null
     },
     {
