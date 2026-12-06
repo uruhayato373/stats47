@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { R2_PUBLIC_ORIGIN, RANKING_R2_PREFIX } from "../../../r2-storage/mirror/r2-keys.mjs";
 import { isNationalAreaCode } from "../../../area/mirror/prefectures.cjs";
 import { classifyRow } from "./lib/national-average-wording.mjs";
+import { findPrefCountUnitErrors } from "./lib/pref-count-unit.mjs";
 /**
  * ai-content 決定的監査ゲート (ranking ページの 考察/地域傾向/FAQ/県別解説)
  *
@@ -314,44 +315,6 @@ export function auditRow(row, options = {}) {
   const blockers = findings.filter((f) => f.level === "blocker");
   const warns = findings.filter((f) => f.level === "warn");
   return { rankingKey, blockers, warns, ok: blockers.length === 0 };
-}
-
-const NON_KEN_SUFFIX = /[都道府]$/;
-// 地方の中の数え方 (「九州・沖縄の8県」「中部の上位3県」) は全国の集合ではないので対象外にする
-const REGION_WORD_RE = /北海道・東北|東北|関東|中部|北陸|東海|近畿|関西|中国|四国|九州|地方|地域|圏/;
-
-/**
- * 全国の集合 (上位 N・下位 N・単純平均の上下) に都・道・府が入るのに「N県」と数えた箇所を返す。
- * 誤検知を避けるため、平均の上下は件数が全国の集合の件数と一致するときだけ、
- * 文に地方の語があるときは判定しない。
- */
-export function findPrefCountUnitErrors(text, areas) {
-  if (!text || !areas?.length) return [];
-  const byRank = [...areas].sort((a, b) => a.rank - b.rank);
-  const mean = areas.reduce((s, a) => s + a.value, 0) / areas.length;
-  const sets = {
-    上回: areas.filter((a) => a.value > mean),
-    下回: areas.filter((a) => a.value < mean),
-  };
-  const hasNonKen = (list) => list.some((a) => NON_KEN_SUFFIX.test(a.areaName ?? ""));
-  const out = [];
-  for (const sentence of text.split(/[。\n]/)) {
-    if (REGION_WORD_RE.test(sentence)) continue;
-    for (const m of sentence.matchAll(/(上位|下位)(\d+)県/g)) {
-      const n = Number(m[2]);
-      const list = m[1] === "上位" ? byRank.slice(0, n) : byRank.slice(-n);
-      if (n <= areas.length && hasNonKen(list)) out.push(m[0]);
-    }
-    const counts = [
-      ...[...sentence.matchAll(/(上回|下回)[^。、]{0,10}?(\d+)県/g)].map((m) => [m[1], m[2], m[0]]),
-      ...[...sentence.matchAll(/(\d+)県が[^。]{0,25}?(上回|下回)/g)].map((m) => [m[2], m[1], m[0]]),
-    ];
-    for (const [dir, num, raw] of counts) {
-      const list = sets[dir];
-      if (Number(num) === list.length && hasNonKen(list)) out.push(raw);
-    }
-  }
-  return out;
 }
 
 // row を R2 公開 URL / ローカル file から取得 (import 側でも再利用可)
