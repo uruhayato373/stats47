@@ -12052,6 +12052,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:annual-minimum-relative-humidity-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:annual-minimum-relative-humidity",
           "kind": "ranking"
         }

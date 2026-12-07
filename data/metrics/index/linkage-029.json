@@ -8473,6 +8473,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:theft-offenses-recognized-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:theft-offenses-recognized",
           "kind": "ranking"
         },

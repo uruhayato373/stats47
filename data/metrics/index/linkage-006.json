@@ -5881,6 +5881,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:drug-enforcement-arrest-count-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:drug-enforcement-arrest-count",
           "kind": "ranking"
         }
