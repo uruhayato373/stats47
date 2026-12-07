@@ -7,7 +7,7 @@ import sharp from 'sharp';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { blogRendererSources } from '../../data/image-generator-registry';
 import { createArticleImagegenRequest, resolveArticleBackgroundSource } from '../blog-article-background';
-import { FULLBLEED_SCENES, FULLBLEED_LIGHTING, createFullbleedImagegenRequest, fullbleedBackgroundScene, fullbleedBackgroundLighting, hasLocalArticleBackground, ingestFullbleedBackgroundAsset, resolvePreferredArticleBackgroundSource } from '../blog-fullbleed-background';
+import { FULLBLEED_SCENES, FULLBLEED_LIGHTING, FULLBLEED_SUBJECT_OVERRIDES, createFullbleedImagegenRequest, fullbleedBackgroundScene, fullbleedBackgroundLighting, hasLocalArticleBackground, ingestFullbleedBackgroundAsset, resolvePreferredArticleBackgroundSource } from '../blog-fullbleed-background';
 import { blogRendererSourcesForBackground, renderBlogImageBundleForBackground } from '../blog-fullbleed-render';
 import { decideBlogBackgroundStatus } from '../blog-background-status';
 import { calculateRendererHash, sha256 } from '../image-generation-manifest';
@@ -46,6 +46,16 @@ describe('full-bleed article backgrounds', () => {
     expect(request.prompt).toContain('Device and document constraints:');
     expect(createFullbleedImagegenRequest(context)).toEqual(request);
     expect(createFullbleedImagegenRequest({ ...context, title: 'changed' }).promptHash).not.toBe(request.promptHash);
+  });
+  it('names the subject only for listed slugs and keeps every shared prohibition', () => {
+    const slug = 'dementia-death-rate-prefecture-gap';
+    const overridden = createFullbleedImagegenRequest({ ...context, slug }).prompt;
+    expect(overridden).toContain(FULLBLEED_SUBJECT_OVERRIDES[slug]);
+    expect(overridden).not.toContain('choose one immediately recognisable');
+    expect(overridden).toContain('people, body parts, hands, faces, animals in distress, buildings, shops, vehicles on roads, streets, landscapes, or any place.');
+    const plain = createFullbleedImagegenRequest(context).prompt;
+    expect(plain).toContain('Subject: choose one immediately recognisable real-world still life of at most two main physical objects that hints at the question of the article at a glance. Use only generic everyday objects');
+    for (const subject of Object.values(FULLBLEED_SUBJECT_OVERRIDES)) expect(plain).not.toContain(subject);
   });
   it('preserves the legacy resolution and fingerprint until a full-bleed asset exists', async () => {
     const dir = root(); const bytes = await jpeg();

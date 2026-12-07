@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "foreign-employing-establishment-count",
+  "year": "2025",
+  "unit": "所",
+  "label": "外国人雇用事業所数",
+  "readerLabel": "外国人雇用事業所数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/foreign-employing-establishment-count/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug foreign-employing-establishment-count-prefecture-gap --keys foreign-employing-establishment-count --data-name foreign-employing-establishment-count-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-07T10:42:27.322Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

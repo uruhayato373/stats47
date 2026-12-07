@@ -4,12 +4,12 @@
   "scoring": "combined = 0.35*queryGap + 0.25*seasonality + 0.20*surprise + 0.20*competitionGap; lane: must-write (imp>=300) > opportunity; source=correlation は must-write にせず最後に並べる",
   "summary": {
     "total": 242,
-    "pending": 58,
+    "pending": 52,
     "inProgress": 1,
-    "done": 183,
+    "done": 189,
     "mustWritePending": 1,
     "byArchetype": {
-      "A": 8,
+      "A": 2,
       "G": 15,
       "F": 15,
       "D2": 1,
@@ -1925,8 +1925,10 @@
       "suggestedTitle": "認知症死亡が多い県はどこ",
       "combinedScore": 0.297,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 33
+      "status": "done",
+      "priority": 33,
+      "done_at": "2026-12-07",
+      "published_slug": "dementia-death-rate-prefecture-gap"
     },
     {
       "topicKey": "gap-annual-minimum-relative-humidity",
@@ -2248,8 +2250,10 @@
       "suggestedTitle": "PM2.5の環境基準達成局が多い県はどこ",
       "combinedScore": 0.288,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 38
+      "status": "done",
+      "priority": 38,
+      "done_at": "2026-12-07",
+      "published_slug": "pm25-compliant-general-station-count-prefecture-gap"
     },
     {
       "topicKey": "gap-specialized-school-students",
@@ -2507,8 +2511,10 @@
       "suggestedTitle": "娯楽業の事業所が多い県はどこ",
       "combinedScore": 0.285,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 47
+      "status": "done",
+      "priority": 47,
+      "done_at": "2026-12-07",
+      "published_slug": "amusement-industry-establishments-prefecture-gap"
     },
     {
       "topicKey": "gap-treatment-rate-asthma-outpatient",
@@ -2849,8 +2855,10 @@
       "suggestedTitle": "外国人雇用事業所が多い県はどこ",
       "combinedScore": 0.28,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 59
+      "status": "done",
+      "priority": 59,
+      "done_at": "2026-12-07",
+      "published_slug": "foreign-employing-establishment-count-prefecture-gap"
     },
     {
       "topicKey": "gap-sports-participation-rate-jogging",
@@ -2992,8 +3000,10 @@
       "suggestedTitle": "補助費等が多い県はどこ",
       "combinedScore": 0.276,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 64
+      "status": "done",
+      "priority": 64,
+      "done_at": "2026-12-07",
+      "published_slug": "subsidy-expenses-prefecture-prefecture-gap"
     },
     {
       "topicKey": "gap-accidental-deaths-per-100k",
@@ -3074,8 +3084,10 @@
       "suggestedTitle": "情報通信業事業所が多い県はどこ",
       "combinedScore": 0.275,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 66
+      "status": "done",
+      "priority": 66,
+      "done_at": "2026-12-07",
+      "published_slug": "information-private-establishments-prefecture-gap"
     },
     {
       "topicKey": "gap-hobby-participation-rate-knitting",

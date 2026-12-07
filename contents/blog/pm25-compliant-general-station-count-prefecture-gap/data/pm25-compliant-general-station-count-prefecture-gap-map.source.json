@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "pm25-compliant-general-station-count",
+  "year": "2024",
+  "unit": "局",
+  "label": "PM2.5の環境基準達成局数",
+  "readerLabel": "PM2.5の環境基準達成局数",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/pm25-compliant-general-station-count/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug pm25-compliant-general-station-count-prefecture-gap --keys pm25-compliant-general-station-count --with-map",
+  "fetchedAt": "2026-12-07T10:42:10.008Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

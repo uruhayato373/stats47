@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "amusement-industry-establishments",
+  "year": "2021",
+  "unit": "事業所",
+  "label": "娯楽業の事業所数",
+  "readerLabel": "娯楽業の事業所数",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/amusement-industry-establishments/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug amusement-industry-establishments-prefecture-gap --keys amusement-industry-establishments --with-map",
+  "fetchedAt": "2026-12-07T10:42:56.964Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

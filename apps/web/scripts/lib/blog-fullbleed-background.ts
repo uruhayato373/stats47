@@ -44,6 +44,22 @@ export function fullbleedBackgroundCamera(slug: string) {
   return FULLBLEED_CAMERA[createHash('sha256').update(slug).digest()[5] % FULLBLEED_CAMERA.length];
 }
 
+const SUBJECT_CHOICE = "Subject: choose one immediately recognisable real-world still life of at most two main physical objects that hints at the question of the article at a glance.";
+const SUBJECT_RULES = "Use only generic everyday objects, food, produce, tools, or materials. Show food cooked and ready to eat on the table, never raw meat or raw fish. For abstract topics, use one simple physical metaphor made of such objects. Never show paper money, banknotes, cheques, ID cards, uniforms, caps with insignia, badges, medals, flags, emblems, official seals, people, body parts, hands, faces, animals in distress, buildings, shops, vehicles on roads, streets, landscapes, or any place. Do not illustrate every example mentioned in the article.";
+
+/**
+ * 同じ指示文で 3 回作っても禁止項目が出るか、題と関係の薄い絵になった記事だけ、題材を名指しする。
+ * 指示文の hash が変わるのはここに載せた slug だけで、ほかの記事の背景は作り直しにならない。
+ */
+export const FULLBLEED_SUBJECT_OVERRIDES: Readonly<Record<string, string>> = {
+  'amusement-industry-establishments-prefecture-gap': 'Subject: exactly one paper tub of popcorn beside a short roll of plain unprinted admission tickets. No game controllers, consoles, cards, dice, or electronic devices.',
+  'foreign-employing-establishment-count-prefecture-gap': 'Subject: exactly one shared workplace lunch: an open plain bento box with a pair of chopsticks and a metal fork laid side by side across it. No globes, maps, flags, passports, or documents.',
+  'information-private-establishments-prefecture-gap': 'Subject: exactly one neatly coiled blue network cable with plain clear connectors, beside a small plain white plastic cable reel. No computers, laptops, phones, keyboards, screens, or any branded device.',
+  'pm25-compliant-general-station-count-prefecture-gap': 'Subject: exactly one new white pleated air filter cartridge beside a small sprig of fresh green leaves, suggesting clean air. No jars of marbles, beads, smoke, factories, or sky.',
+  'subsidy-expenses-prefecture-prefecture-gap': 'Subject: exactly one large plain ceramic teapot pouring tea into a row of small matching teacups, suggesting money shared out from one source. No rice bowls, pancakes, coins, or gift boxes.',
+  'dementia-death-rate-prefecture-gap': 'Subject: exactly one pair of plain reading glasses resting on a folded knitted blanket beside a cup of green tea. No heads, profiles, faces, brains, puzzle pieces, or human silhouettes.',
+};
+
 export function buildFullbleedBackgroundPrompt(context: BlogArticleImageContext): string {
   return [
     "Use case: photorealistic-natural",
@@ -52,7 +68,7 @@ export function buildFullbleedBackgroundPrompt(context: BlogArticleImageContext)
     `Article title (context only; do not draw it): ${context.title}`,
     context.description ? `Article summary: ${context.description}` : 'Article summary: Use the introduction below.',
     context.introduction ? `Article introduction: ${context.introduction}` : '',
-    "Subject: choose one immediately recognisable real-world still life of at most two main physical objects that hints at the question of the article at a glance. Use only generic everyday objects, food, produce, tools, or materials. Show food cooked and ready to eat on the table, never raw meat or raw fish. For abstract topics, use one simple physical metaphor made of such objects. Never show paper money, banknotes, cheques, ID cards, uniforms, caps with insignia, badges, medals, flags, emblems, official seals, people, body parts, hands, faces, animals in distress, buildings, shops, vehicles on roads, streets, landscapes, or any place. Do not illustrate every example mentioned in the article.",
+    `${FULLBLEED_SUBJECT_OVERRIDES[context.slug] ?? SUBJECT_CHOICE} ${SUBJECT_RULES}`,
     `Scene/backdrop: the objects rest on ${fullbleedBackgroundScene(context.slug)}. Full-bleed to all four edges, with soft out-of-focus depth. No frame.`,
     `Lighting: ${fullbleedBackgroundLighting(context.slug)}.`,
     `Camera: ${fullbleedBackgroundCamera(context.slug)}.`,
