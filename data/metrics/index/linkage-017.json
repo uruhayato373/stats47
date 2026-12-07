@@ -3234,6 +3234,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:municipal-resident-tax-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:municipal-resident-tax",
           "kind": "municipality-ranking"
         },

@@ -7479,6 +7479,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:physical-disability-certificates-issued-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:physical-disability-certificates-issued",
           "kind": "ranking"
         }

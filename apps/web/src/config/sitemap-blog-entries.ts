@@ -6,8 +6,8 @@
  * ビルド時は R2 に到達できないため、sitemap.ts はこの git 定数を読む。
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
- * 最終生成日: 2026-12-06
- * 件数: blog 902 / tag 73 / survey 149
+ * 最終生成日: 2026-12-07
+ * 件数: blog 904 / tag 73 / survey 149
  */
 
 export interface SitemapBlogEntry {
@@ -554,6 +554,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "mobile-contracts-over-population", lastModified: "2026-03-06" },
   { slug: "mochi-consumption-prefecture-gap", lastModified: "2026-05-31" },
   { slug: "movie-theater-expenditure-ranking", lastModified: "2026-07-10" },
+  { slug: "municipal-resident-tax-prefecture-gap", lastModified: "2026-12-07" },
   { slug: "municipalities-without-general-hospitals", lastModified: "2026-07-16" },
   { slug: "municipalities-without-schools", lastModified: "2026-07-16" },
   { slug: "municipality-count-prefecture-gap", lastModified: "2026-08-29" },
@@ -650,6 +651,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "pharma-medical-device-production-map", lastModified: "2026-03-06" },
   { slug: "pharmacist-income-prefecture-gap", lastModified: "2026-05-31" },
   { slug: "pharmacy-count-prefecture-ranking", lastModified: "2026-06-07" },
+  { slug: "physical-disability-certificates-issued-prefecture-gap", lastModified: "2026-12-07" },
   { slug: "physical-therapist-annual-income-prefecture-gap", lastModified: "2026-08-31" },
   { slug: "physical-therapist-income-prefecture-gap", lastModified: "2026-06-13" },
   { slug: "piano-ownership-prefecture-gap", lastModified: "2026-06-02" },
