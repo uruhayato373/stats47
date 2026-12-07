@@ -21,6 +21,7 @@ PORT=5000 npm run admin    # ポート上書き
 ## 画面
 
 メニューの正本は `data/business/domains.json` (`lib/nav-registry.ts` が読む)。画面の一覧はホーム (`/`) と、領域ごとの概要 `/domains/<id>` で見る。ここには複製しない。URL の転送は持たない (旧 URL は 404)。
+コンテンツは種類ごとに管理する。自サイトの中身 (ランキング・テーマ・ブログ) は `/site`、外に出す媒体 (note・Kindle・SNS) は `/channel` に画面があり、4 つの型 (参照型など) は各画面の絞り込みで選ぶ。型 × 媒体の件数の表は `/strategy/expansion`。
 
 「管理」領域の画面が読むデータは次のとおり。
 

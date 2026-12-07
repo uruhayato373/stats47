@@ -33,6 +33,7 @@ updated: 2026-11-01
 - **オーナーの作業**: `/Users/mini/stats47/.env.local` に `GEMINI_API_KEY` (無料枠の Google AI Studio の鍵) を置く。12-03 の試運転は鍵が無く生成 0 件で止まった。MacBook 側でも `bash scripts/scheduled/daily-task.sh uninstall` を 1 回実行する。
 - **次**: 隔離された表示回数の大きい 10 件は、`keys` を指定した run で作り直す。それでも落ちる key は、ローカルの Claude のバッチで作り直す。
 - **完了条件**: `build-ai-content-queue.mjs` の `missing` が 0 件。
+- **観測 (2026-12-07)**: 是正キューの 2,624 件のうち 118 件はページ台帳で未公開の指標で、是正待ち 1,166 件にも未公開の指標が 4 件ある。未公開の指標をキューに入れるのが意図どおりかを確かめ、意図でなければ対象から外す。
 
 ## 🟡 中 — 2〜3ヶ月以内
 

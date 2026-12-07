@@ -10,6 +10,9 @@ import { expect, test, type Page } from "@playwright/test";
 const PAGES = [
   { path: "/", heading: "管理コンソール" },
   { path: "/strategy/expansion", heading: "展開状況" },
+  { path: "/site/rankings", heading: "ランキング" },
+  { path: "/site/themes", heading: "テーマ" },
+  { path: "/site/blog", heading: "ブログ" },
   { path: "/channel/status", heading: "note・Kindle の状態" },
   { path: "/channel/x", heading: "X運用" },
   { path: "/channel/instagram", heading: "Instagram運用" },
