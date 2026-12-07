@@ -111,6 +111,9 @@ function PaperPage({ title, question }: { title: string; question: string }) {
     <>
       <PageHeading title={title} source="問いの台帳 + issue-links / 図の台帳 / external">
         <p className="m-0 text-sm text-muted-foreground">{question}</p>
+        <Link className={`${LINK} text-sm`} href="/content/geo">
+          Geo 分析の品揃えと公開の工程を見る
+        </Link>
       </PageHeading>
       {hasError(data) ? (
         <ErrorNote error={data.error} />

@@ -1,4 +1,4 @@
-import { ChannelSummaryCard, DecisionPanel } from "@/components/content/content-ui";
+import { ChannelSummaryCard, ContentAuditPanel, DecisionPanel } from "@/components/content/content-ui";
 import { Grid, Section } from "@/components/layout-primitives";
 import { ErrorNote, PageHeading } from "@/components/ops/primitives";
 import { channelsOf } from "@/lib/channel-registry";
@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 export const metadata = { title: "note・Kindle の状態 — stats47 admin" };
 
 /**
- * 商品 2 チャネル (note・Kindle) の現在地を横断で並べる。型 A (概況): チャネルのカード → 判断待ち。
+ * 商品 2 チャネル (note・Kindle) の現在地を横断で並べる。型 A (概況): チャネルのカード → 判断待ち・台帳の整合の監査。
  * 各チャネルの詳細は左メニューの「チャネル」
  */
 export default function ProductStatusPage() {
@@ -31,7 +31,12 @@ export default function ProductStatusPage() {
         </Grid>
       </Section>
 
-      {hasError(content) ? null : <DecisionPanel decisions={content.decisions} />}
+      {hasError(content) ? null : (
+        <Grid min="lg">
+          <DecisionPanel decisions={content.decisions} />
+          <ContentAuditPanel status={content.audit.status} findings={content.audit.findings} />
+        </Grid>
+      )}
     </>
   );
 }

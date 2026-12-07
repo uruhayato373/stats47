@@ -62,7 +62,7 @@ export default async function Page({
   return (
     <div className="flex h-[calc(100dvh-6rem)] min-h-[520px] flex-col gap-3 md:h-[calc(100dvh-4rem)]">
       <PageHeading
-        title="型の基本形"
+        title="型の見本"
         source={datasetPath('content.image-templates')}
         accessLabel="型の方針を保存できます"
       >

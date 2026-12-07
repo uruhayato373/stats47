@@ -52,7 +52,7 @@ PORT=5000 npm run admin    # ポート変更
 ## 規約 (正典: `.claude/rules/sns-content-standards.md` §5.5 / `.claude/rules/ogp-image-standards.md`)
 
 - 投稿台帳 SSOT は `data/sns/posts.json`。adminの下書き本文保存と、owner agent/skillの書込は `sns-posts-store.cjs` 経由で行う
-- note は `data/note/articles.json` + R2本文。カバーの方針・制作ID・画像は既存note台帳群に統合する。手順は `.claude/scripts/note/catalog/README.md`。Kindleは book-catalog/manuscripts + kdp-listings がSSOT。`/content`用の複製台帳を作らない
+- note は `data/note/articles.json` + R2本文。カバーの方針・制作ID・画像は既存note台帳群に統合する。手順は `.claude/scripts/note/catalog/README.md`。Kindleは book-catalog/manuscripts + kdp-listings がSSOT。`/channel/status`用の複製台帳を作らない
 - 参考文献展開は `data/source-inventory/` と既存コンテンツSSOTを実行時に突合する派生read model。制作可能単位は12チャネル、context-onlyは補強専用として全件集約し、別台帳・Drive ID・原本/OCR/cropを保持しない
 - `npm run audit:content-operations` は duplicate ID、公開証跡、catalog/listings集合差、draft索引孤児、個別制作物のTODO二重登録、参考文献inventoryとmetric/area接続を検査し、errorで失敗する。PRのadmin-qualityはbuild + lint + audit + 参考文献E2Eをblocking実行
 - 頻度リミット (§1) は画面の残枠バッジ + 各ガードで enforce

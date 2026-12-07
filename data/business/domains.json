@@ -84,29 +84,46 @@
       "manages": "4 つの型の展開・問い・Geo 分析・図と画像・記事と投稿の改善・参考文献",
       "nav": [
         { "label": "展開状況", "href": "/content/expansion", "kind": "inventory" },
-        { "label": "参照型", "href": "/content/types?type=reference", "kind": "inventory" },
-        { "label": "教科書型", "href": "/content/types?type=textbook", "kind": "inventory" },
-        { "label": "論文型", "href": "/content/types?type=paper", "kind": "inventory" },
-        { "label": "ノウハウ型", "href": "/content/types?type=howto", "kind": "inventory" },
-        { "label": "Geo 分析", "href": "/content/geo", "kind": "inventory" },
-        { "label": "記事の処置の案", "href": "/content/fit", "kind": "actions" },
-        { "label": "記事・投稿の改善", "href": "/content/quality", "kind": "actions" },
-        { "label": "コンテンツ横断・監査", "href": "/content", "kind": "inventory" },
-        { "label": "参考文献管理", "href": "/content/references", "kind": "inventory" },
-        { "label": "型の見本", "href": "/content/image-templates", "kind": "assets" },
-        { "label": "画像ライブラリ", "href": "/content/image-library", "kind": "assets" }
+        {
+          "label": "型ごとの明細",
+          "kind": "inventory",
+          "children": [
+            { "label": "参照型", "href": "/content/types?type=reference" },
+            { "label": "教科書型", "href": "/content/types?type=textbook" },
+            { "label": "論文型", "href": "/content/types?type=paper" },
+            { "label": "ノウハウ型", "href": "/content/types?type=howto" }
+          ]
+        },
+        {
+          "label": "直す",
+          "kind": "actions",
+          "children": [
+            { "label": "記事の処置の案", "href": "/content/fit" },
+            { "label": "記事・投稿の改善", "href": "/content/quality" }
+          ]
+        },
+        {
+          "label": "図と画像",
+          "kind": "assets",
+          "children": [
+            { "label": "型の見本", "href": "/content/image-templates" },
+            { "label": "画像ライブラリ", "href": "/content/image-library" }
+          ]
+        },
+        { "label": "参考文献の活用・展開", "href": "/content/references", "kind": "inventory" }
       ]
     },
     {
       "id": "data",
       "label": "データ",
       "role": "つくる",
-      "manages": "ランキング・テーマ・指標の台帳・データ品質・出典",
+      "manages": "ランキング・テーマ・指標の台帳・GIS の取得状況・データ品質・出典",
       "nav": [
         { "label": "月次データの台帳", "href": "/data/monthly", "kind": "inventory" },
         { "label": "内訳の台帳", "href": "/data/compositions", "kind": "inventory" },
         { "label": "外部データの台帳", "href": "/data/open-data", "kind": "inventory" },
         { "label": "調査カタログ", "href": "/data/research", "kind": "inventory" },
+        { "label": "GIS カタログ", "href": "/data/gis", "kind": "inventory" },
         { "label": "カタログ監査", "href": "/data/catalog-audit", "kind": "results" },
         { "label": "指標を選ぶ視点", "href": "/data/theme-viewpoints", "kind": "results" }
       ]

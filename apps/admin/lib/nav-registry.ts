@@ -60,7 +60,6 @@ export function isActive(
 ): boolean {
   const [path, query = ""] = href.split("?");
   if (href === "/") return pathname === "/";
-  if (path === "/content") return pathname === "/content";
   if (path === "/content/types") {
     const type = new URLSearchParams(query).get("type");
     if (pathname.startsWith("/content/questions/")) return type === "paper";

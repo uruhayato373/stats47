@@ -465,7 +465,7 @@ https://stats47.jp/ranking/taxable-income-per-capita
 draft登録・予約・即時投稿・dry-run・レンダ・R2 push・再生成はowner agent/skillが担う
 (skill `.agents/skills/management/admin-console/SKILL.md`、実装 `apps/admin/` — 独立 Next.js App Router アプリ、
 localhost 専用・127.0.0.1 bind 固定。2026-07-16 に旧 node:http 実装から完全移管、`sns:gallery` alias 廃止)。
-全チャネルの制作・公開状態は `/content`、参考文献からサイト・ブログ・note・Kindleへの展開状況は
+note・Kindle の制作・公開状態と台帳の整合の監査は `/channel/status`、参考文献からサイト・ブログ・note・Kindleへの展開状況は
 `/content/references`、X / Instagramの投稿確認は `/channel/{x,instagram}` または共通 `/channel`、Geo契約は`/content/geo`、OGP/リンクカード/note カバー・
 記事内画像/動画 master とブログ SVG カタログは `/content/image-library` (SVG は `?format=svg`)、**経営状況 (今週の判断の要約・週次メトリクス) は `/strategy/status`**、
 進捗キューは `/site/queues`、Geo契約の明細は `/content/geo` で横断閲覧する
@@ -474,7 +474,7 @@ localhost 専用・127.0.0.1 bind 固定。2026-07-16 に旧 node:http 実装か
 
 - **管理画面からは投稿しない**: 下書き本文保存を除くposts.jsonへの書込、投稿、予約、素材生成はowner agent/skillが行う。
   APIは原則GET、例外は下書き本文PATCHだけ。§1の残枠は表示し、enforceは投稿agentが担う
-- **コンテンツ運用画面は派生 read model**: `/content` はposts.json、note 記事台帳 (`data/note/articles.json`) + R2本文、Kindle
+- **コンテンツ運用画面は派生 read model**: `/channel/status` と `/channel` はposts.json、note 記事台帳 (`data/note/articles.json`) + R2本文、Kindle
   book-catalog/manuscripts + kdp-listingsをライブ突合する。`/content/references`は解決済み参考文献inventoryを
   metric / area単位へ重複排除し、各コンテンツSSOTの実在証跡と突合する。統合用の別SSOTや永続DBを作らない。
   `npm run audit:content-operations` をPRでblocking実行し、個別制作物をTODOカードへ複製しない

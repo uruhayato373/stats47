@@ -1,5 +1,5 @@
 // 意図: /content/geo の読み込み口が、Geo の台帳 (geo.analyses・geo.content-lifecycle) の分析とライフサイクルを欠けずに出し、
-// GIS カタログの R2 写しが無いときは画面全体を落とさず error に畳むこと。
+// /data/gis の読み込み口が、GIS カタログの R2 写しが無いときに画面全体を落とさず error に畳むこと。
 import { afterEach, describe, expect, it, vi } from "vitest";
 
 import { cleanupFixtureRoot, makeFixtureRoot } from "../helpers/fixture-root";
@@ -16,7 +16,7 @@ describe("geoCatalogData", () => {
     root = makeFixtureRoot({ stateFiles: {} });
     process.env.STATS47_PROJECT_ROOT = root;
     vi.resetModules();
-    const { geoCatalogData } = await import("@/lib/server/geo-catalog");
+    const { geoCatalogData, gisCatalogData } = await import("@/lib/server/geo-catalog");
     const data = geoCatalogData();
 
     expect(data.analyses).toHaveLength(4);
@@ -27,6 +27,6 @@ describe("geoCatalogData", () => {
     );
     // fixture root には R2 の写しが無いので、manifest も snapshot も「無い」と出す (あると偽らない)
     expect(data.analyses.every((analysis) => !analysis.evidenceManifestReady)).toBe(true);
-    expect(data.gisCatalog).toHaveProperty("error");
+    expect(gisCatalogData()).toHaveProperty("error");
   });
 });
