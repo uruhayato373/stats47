@@ -9,8 +9,6 @@ import { datasetDir } from "../../../../config/datasets.mjs";
 import { projectRoot } from "./project-root";
 import { cached, readCsv, TTL, wrap, type Wrapped } from "./state-io";
 
-/** 合計する週数。処置の案 (build-type-fit-review.mjs) と同じ直近 4 週 */
-const WEEKS = 4;
 
 export interface PageTraffic {
   clicks: number;
@@ -20,7 +18,7 @@ export interface PageTraffic {
 export interface GscPages {
   /** 合計した週 (古い順)。記録が無い週は入らない */
   weeks: string[];
-  /** サイトのパス (/blog/<slug> など) → 直近 4 週の合計 */
+  /** サイトのパス (/blog/<slug> など) → 直近 28 日の合計 (最新の週の pages.csv) */
   byPath: Map<string, PageTraffic>;
 }
 
@@ -33,12 +31,15 @@ export function gscPages(): Wrapped<GscPages> {
   return wrap(() =>
     cached("gsc-pages", TTL.weekly, () => {
       const dir = datasetDir("gsc.snapshots");
-      const weeks = fs
+      // pages.csv は 1 週ぶんで直近 28 日の集計なので、最新の 1 週だけを読む (週を足すと重複して数える)
+      const latest = fs
         .readdirSync(path.join(projectRoot(), dir))
         .filter((w) => /^\d{4}-W\d{2}$/.test(w))
         .sort()
-        .slice(-WEEKS)
-        .filter((w) => fs.existsSync(path.join(projectRoot(), dir, w, "pages.csv")));
+        .filter((w) => fs.existsSync(path.join(projectRoot(), dir, w, "pages.csv")))
+        .at(-1);
+      if (!latest) throw new Error(`${dir} に pages.csv のある週が無い`);
+      const weeks = [latest];
       const byPath = new Map<string, PageTraffic>();
       for (const week of weeks) {
         for (const row of readCsv(`${dir}/${week}/pages.csv`)) {

@@ -13,10 +13,9 @@ const SOURCE = "4 型の台帳 + ページ索引 / posts / note 記事台帳 / �
 const LINK = "font-medium underline-offset-4 hover:underline";
 
 /** 4 型 × 媒体の公開件数 (型 A: 概況)。押すと型の一覧へ移る */
-/** 件数のリンク先。種類ごとの管理画面があるものはそこへ、無いものは明細へ送る */
+/** 件数のリンク先。サイトの件数はランキング・テーマ・ブログなどを合わせた数なので、種類ごとの画面ではなく同じ集合を出す明細へ送る */
 function cellHref(type: string, channel: string): string {
   if (type === "type:paper") return "/site/questions";
-  if (channel === "site") return type === "type:reference" ? "/site/rankings" : `/site/blog?type=${type}`;
   return `/strategy/expansion/items?type=${type.replace("type:", "")}&channel=${channel}`;
 }
 

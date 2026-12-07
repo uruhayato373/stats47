@@ -76,7 +76,7 @@ export default function RankingsPage() {
         <Grid min="sm">
           <StatCard label="公開の指標" value={summary.published.toLocaleString("ja-JP")} />
           <StatCard label="未公開の指標" value={summary.unpublished.toLocaleString("ja-JP")} />
-          <StatCard label="直近 4 週にクリックがあった指標" value={summary.withClicks?.toLocaleString("ja-JP") ?? "—"} />
+          <StatCard label="直近 28 日にクリックがあった指標" value={summary.withClicks?.toLocaleString("ja-JP") ?? "—"} />
           <StatCard label="AI 解説の是正待ち" value={summary.aiPending?.toLocaleString("ja-JP") ?? "—"} />
         </Grid>
         {board.gscError ? <ErrorNote error={`GSC: ${board.gscError}`} /> : null}

@@ -23,7 +23,7 @@ export type BlogRowData = {
   status: BlogStatus;
   publishedAt: string | null;
   type: string;
-  /** 直近 4 週の GSC。記録に無い記事は null (0 と区別する) */
+  /** 直近 28 日の GSC。記録に無い記事は null (0 と区別する) */
   traffic: Traffic | null;
 };
 

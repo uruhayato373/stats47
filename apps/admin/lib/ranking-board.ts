@@ -1,5 +1,5 @@
 /**
- * ランキング管理画面の純関数。指標の配線 (reference-metrics) に、直近 4 週の GSC と AI 解説の是正の状態を重ねて一覧の行にする。読み取りのみ。
+ * ランキング管理画面の純関数。指標の配線 (reference-metrics) に、直近 28 日の GSC と AI 解説の是正の状態を重ねて一覧の行にする。読み取りのみ。
  * 記録が無い値 (GSC に載らないページ・是正キューに無い指標) は 0 や「最新」にせず null のまま残し、画面で「—」にする。
  */
 
@@ -14,7 +14,7 @@ export const AI_LABEL: Record<string, string> = { ok: "最新", "stale-year": "�
 export const AI_PENDING_STATUS = "needs-regen";
 
 export type RankingRowData = MetricRow & {
-  /** 直近 4 週の GSC。記録に無い指標は null (0 と区別する) */
+  /** 直近 28 日の GSC。記録に無い指標は null (0 と区別する) */
   traffic: Traffic | null;
   /** AI 解説の是正の状態。キューに載っていない指標は null */
   ai: AiEntry | null;
@@ -35,7 +35,7 @@ export function buildRankingRows(metrics: MetricRow[], trafficOf: (href: string)
 export type RankingSummary = {
   published: number;
   unpublished: number;
-  /** 直近 4 週にクリックがあった指標の数。GSC の記録が読めなかったときは null */
+  /** 直近 28 日にクリックがあった指標の数。GSC の記録が読めなかったときは null */
   withClicks: number | null;
   /** AI 解説の是正待ち (キューの status が needs-regen) の件数。キューが読めなかったときは null */
   aiPending: number | null;

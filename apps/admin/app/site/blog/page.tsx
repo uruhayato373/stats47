@@ -54,9 +54,9 @@ function toArticleRow(r: BlogRowData, typeTitle: (id: string) => string): GridRo
     id: r.slug,
     facet: r.type,
     search: `${r.title} ${r.slug} ${STATUS_LABEL[r.status]}`,
-    sort: [r.title, typeTitle(r.type), STATUS_LABEL[r.status], r.publishedAt, r.traffic?.clicks ?? null, r.traffic?.impressions ?? null],
+    sort: [r.title ?? r.slug, typeTitle(r.type), STATUS_LABEL[r.status], r.publishedAt, r.traffic?.clicks ?? null, r.traffic?.impressions ?? null],
     cells: [
-      r.title,
+      r.title ?? r.slug,
       typeTitle(r.type),
       <StatusBadge key="status" tone={STATUS_TONE[r.status]}>
         {STATUS_LABEL[r.status]}
@@ -153,7 +153,7 @@ export default async function BlogPage({ searchParams }: { searchParams: Promise
           title="記事の一覧"
           description={
             <>
-              直近 4 週の GSC。{only ? <>{typeTitle(only)}だけを表示中。<Link className="underline underline-offset-4" href="/site/blog">すべての型を見る</Link></> : null}
+              直近 28 日の GSC。{only ? <>{typeTitle(only)}だけを表示中。<Link className="underline underline-offset-4" href="/site/blog">すべての型を見る</Link></> : null}
             </>
           }
         >
