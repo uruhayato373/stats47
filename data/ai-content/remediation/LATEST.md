@@ -1,41 +1,50 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-07T00:06:48.452Z
+- 生成: 2026-12-07T12:01:18.224Z
 - GSC snapshot: 2026-W48 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 727 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 2624 件)
 
-- ✅ done: 1458 件 (55.6% / impressions 計 172374)
-- ⏳ needs-regen: 1166 件 (impressions 計 44268)
-  - 内訳: stale-year 785 / missing 381
+- ✅ done: 1477 件 (56.3% / impressions 計 173402)
+- ⏳ needs-regen: 1147 件 (impressions 計 43240)
+  - 内訳: stale-year 785 / missing 362
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
+
+## 🚧 quarantine — critic 常習不合格で自動生成を停止中 (1 件)
+
+`--next` から除外している。生成しても critic を通らないため。手動 agent での再是正か、
+プロンプト/データ側の是正が要る (直って PASS すれば自動で解除)。
+
+| key | 連続失敗 | 直近理由 | 最終失敗日 |
+|---|---|---|---|
+| census-population-change-5y | 3 | gemini-daily | 2026-12-07 |
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **9.7 件/日** (2026-07-30 からの平均)
-- 残り 1166 件 → **完了見込み 約 121 日**
+- 消化ペース: **9.9 件/日** (2026-07-30 からの平均)
+- 残り 1147 件 → **完了見込み 約 117 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Sun, 06 Dec 2026 03:15:44 GMT | young-population-ratio | 1188 |
-| Sun, 06 Dec 2026 03:15:44 GMT | zoo-count | 156 |
-| Sun, 06 Dec 2026 03:15:44 GMT | youth-class-lecture-count-per-million | 3 |
-| Sun, 06 Dec 2026 03:15:44 GMT | young-population-index | 0 |
-| Sun, 06 Dec 2026 03:15:44 GMT | youth-education-facility-count-per-million | 0 |
-| Sun, 06 Dec 2026 03:15:43 GMT | workers-compensation-insurance-benefits-rate | 0 |
-| Sun, 06 Dec 2026 03:15:42 GMT | woodland-area | 379 |
-| Sun, 06 Dec 2026 03:15:42 GMT | wooden-housing-ratio | 87 |
-| Sun, 06 Dec 2026 03:15:42 GMT | work-avg-time-employed-female | 3 |
-| Sun, 06 Dec 2026 03:15:42 GMT | workers-agriculture-forestry-fishery | 3 |
-| Sun, 06 Dec 2026 03:15:42 GMT | work-accident-severity | 0 |
-| Sun, 06 Dec 2026 03:15:42 GMT | work-avg-time-employed-male | 0 |
-| Sun, 06 Dec 2026 03:15:41 GMT | womens-stockings-consumption-quantity | 22 |
-| Sun, 06 Dec 2026 03:15:41 GMT | womens-stockings-consumption-expenditure | 16 |
-| Sun, 06 Dec 2026 03:15:38 GMT | wind-power-capacity | 88 |
+| Mon, 07 Dec 2026 00:14:07 GMT | vacant-housing-for-rent | 64 |
+| Mon, 07 Dec 2026 00:14:07 GMT | internet-usage-rate-10plus | 58 |
+| Mon, 07 Dec 2026 00:14:07 GMT | national-assessment-elementary-reading-like-rate | 57 |
+| Mon, 07 Dec 2026 00:14:07 GMT | natural-disaster-deaths | 56 |
+| Mon, 07 Dec 2026 00:14:07 GMT | vacant-housing-excluding-rental-sale-secondary | 49 |
+| Mon, 07 Dec 2026 00:14:07 GMT | single-mother-public-assistance-households | 48 |
+| Mon, 07 Dec 2026 00:14:07 GMT | tsunami-evacuation-building-count | 47 |
+| Mon, 07 Dec 2026 00:14:06 GMT | regional-waste-co2-emissions-estimate | 63 |
+| Mon, 07 Dec 2026 00:14:06 GMT | alcohol-sales-per-adult-total | 61 |
+| Mon, 07 Dec 2026 00:14:06 GMT | ambulance-transported-severe | 61 |
+| Mon, 07 Dec 2026 00:14:06 GMT | construction-employed-residents | 60 |
+| Mon, 07 Dec 2026 00:14:06 GMT | prefectural-eltax-online-application-rate | 55 |
+| Mon, 07 Dec 2026 00:14:06 GMT | births-second-child | 52 |
+| Mon, 07 Dec 2026 00:14:06 GMT | heatstroke-emergency-transports | 52 |
+| Mon, 07 Dec 2026 00:14:06 GMT | fresh-vegetables-group-consumption-quantity | 51 |
 
 ## 次にやるべき上位20 (impressions 降順)
 

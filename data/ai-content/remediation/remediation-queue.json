@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-07T00:06:48.452Z",
+  "generatedAt": "2026-12-07T12:01:18.224Z",
   "gscSnapshot": "2026-W48",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 2624,
-    "done": 1458,
-    "needsRegen": 1166,
+    "done": 1477,
+    "needsRegen": 1147,
     "needsByReason": {
       "stale-year": 785,
-      "missing": 381
+      "missing": 362
     },
     "notEligible": 0,
     "notEligibleByCode": {},
     "doneButUnhealthy": 0,
-    "doneImpressions": 172374,
-    "needsImpressions": 44268,
+    "doneImpressions": 173402,
+    "needsImpressions": 43240,
     "manualEscalationTier": 30,
     "geminiDailyLimit": 3
   },
@@ -8482,10 +8482,15 @@
       "impressions": 64,
       "clicks": 0,
       "position": 63.31,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:07 GMT",
+      "updatedAt": "2026-12-07T00:07:27.073Z"
     },
     {
       "rankingKey": "bus-fare-consumption-expenditure",
@@ -8592,10 +8597,16 @@
       "impressions": 63,
       "clicks": 2,
       "position": 6.86,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:06 GMT",
+      "updatedAt": "2026-12-07T00:07:39.882Z"
     },
     {
       "rankingKey": "road-traffic-law-violation-arrest-count-per-population",
@@ -8768,20 +8779,33 @@
       "impressions": 61,
       "clicks": 3,
       "position": 6.92,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-count",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:06 GMT",
+      "updatedAt": "2026-12-07T00:07:51.966Z"
     },
     {
       "rankingKey": "ambulance-transported-severe",
       "impressions": 61,
       "clicks": 1,
       "position": 7.16,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:06 GMT",
+      "updatedAt": "2026-12-07T00:08:03.786Z"
     },
     {
       "rankingKey": "gpp-public-service",
@@ -8877,10 +8901,17 @@
       "impressions": 60,
       "clicks": 1,
       "position": 4.87,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:06 GMT",
+      "updatedAt": "2026-12-07T00:08:16.338Z"
     },
     {
       "rankingKey": "dental-clinic-count",
@@ -9034,10 +9065,16 @@
       "impressions": 58,
       "clicks": 0,
       "position": 7.69,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:07 GMT",
+      "updatedAt": "2026-12-07T00:08:28.361Z"
     },
     {
       "rankingKey": "treatment-rate-circulatory-outpatient",
@@ -9068,10 +9105,16 @@
       "impressions": 57,
       "clicks": 4,
       "position": 4.47,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:07 GMT",
+      "updatedAt": "2026-12-07T00:08:40.478Z"
     },
     {
       "rankingKey": "refrigerator-consumption-quantity",
@@ -9213,10 +9256,17 @@
       "impressions": 56,
       "clicks": 2,
       "position": 7.5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:07 GMT",
+      "updatedAt": "2026-12-07T00:08:52.075Z"
     },
     {
       "rankingKey": "number-of-establishments-construction",
@@ -9366,10 +9416,16 @@
       "impressions": 55,
       "clicks": 2,
       "position": 4.8,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:06 GMT",
+      "updatedAt": "2026-12-07T00:09:05.135Z"
     },
     {
       "rankingKey": "sanitation-expense-municipal",
@@ -9594,10 +9650,15 @@
       "impressions": 52,
       "clicks": 1,
       "position": 7.29,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:06 GMT",
+      "updatedAt": "2026-12-07T00:09:18.086Z"
     },
     {
       "rankingKey": "electricity-demand",
@@ -9636,10 +9697,16 @@
       "impressions": 52,
       "clicks": 1,
       "position": 6.42,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:06 GMT",
+      "updatedAt": "2026-12-07T00:09:29.963Z"
     },
     {
       "rankingKey": "oyster-consumption-expenditure",
@@ -9719,10 +9786,16 @@
       "impressions": 51,
       "clicks": 3,
       "position": 4.96,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:06 GMT",
+      "updatedAt": "2026-12-07T00:09:41.021Z"
     },
     {
       "rankingKey": "ham-consumption-expenditure",
@@ -9746,10 +9819,17 @@
       "impressions": 51,
       "clicks": 2,
       "position": 7,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:06 GMT",
+      "updatedAt": "2026-12-07T00:09:52.695Z"
     },
     {
       "rankingKey": "moving-out-rate",
@@ -9923,10 +10003,15 @@
       "impressions": 49,
       "clicks": 2,
       "position": 4.86,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:06 GMT",
+      "updatedAt": "2026-12-07T00:10:17.526Z"
     },
     {
       "rankingKey": "junior-high-club-per100-soccer",
@@ -10010,10 +10095,16 @@
       "impressions": 49,
       "clicks": 0,
       "position": 35.22,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:07 GMT",
+      "updatedAt": "2026-12-07T00:10:29.152Z"
     },
     {
       "rankingKey": "bento-consumption-expenditure",
@@ -10123,10 +10214,16 @@
       "impressions": 48,
       "clicks": 3,
       "position": 6.48,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:07 GMT",
+      "updatedAt": "2026-12-07T00:10:40.878Z"
     },
     {
       "rankingKey": "wheat-flour-consumption-expenditure",
@@ -10150,10 +10247,15 @@
       "impressions": 47,
       "clicks": 1,
       "position": 7.47,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:06 GMT",
+      "updatedAt": "2026-12-07T00:10:53.059Z"
     },
     {
       "rankingKey": "business-tax",
@@ -10193,10 +10295,15 @@
       "impressions": 47,
       "clicks": 4,
       "position": 5.74,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:06 GMT",
+      "updatedAt": "2026-12-07T00:11:05.518Z"
     },
     {
       "rankingKey": "deaths-hypertensive-diseases-per-100k",
@@ -10261,10 +10368,17 @@
       "impressions": 47,
       "clicks": 2,
       "position": 5.32,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short",
+        "pref-count",
+        "pref-len"
+      ],
+      "lastModified": "Mon, 07 Dec 2026 00:14:07 GMT",
+      "updatedAt": "2026-12-07T00:11:16.397Z"
     },
     {
       "rankingKey": "whisky-consumption-quantity",
