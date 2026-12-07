@@ -31,11 +31,11 @@ export default async function Page({
     legacy.queue === 'classification' ||
     legacy.purpose === 'undecided'
   )
-    redirect('/content/image-library?queue=classification');
+    redirect('/channel/image-library?queue=classification');
   const query = basicTemplateQuery(raw);
   if (JSON.stringify(raw) !== JSON.stringify(query))
     redirect(
-      '/content/image-templates?' +
+      '/channel/image-templates?' +
         new URLSearchParams(
           Object.entries(query).filter(
             (entry): entry is [string, string] => typeof entry[1] === 'string'
@@ -51,7 +51,7 @@ export default async function Page({
     !templateCatalog(templates).some((template) => template.id === query.template)
   )
     redirect(
-      '/content/image-library?' +
+      '/channel/image-library?' +
         new URLSearchParams(
           Object.entries({
             template: query.template,
@@ -66,7 +66,7 @@ export default async function Page({
         source={datasetPath('content.image-templates')}
         accessLabel="型の方針を保存できます"
       >
-        <Link href="/content/image-templates/review" className={buttonVariants({ variant: 'outline', size: 'sm' })}>型の最終確認</Link>
+        <Link href="/channel/image-templates/review" className={buttonVariants({ variant: 'outline', size: 'sm' })}>型の最終確認</Link>
       </PageHeading>
       <ImageTemplateWorkspace
         initial={{ templates, samples: loadStatisticalSamples(projectRoot()) }}

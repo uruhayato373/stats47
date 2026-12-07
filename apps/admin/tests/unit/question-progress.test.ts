@@ -82,7 +82,7 @@ describe("段階", () => {
 
 describe("事業の問いと混ぜない", () => {
   it("問いの進み具合のコードは事業の台帳と収益の項目を読まない", () => {
-    for (const file of ["lib/question-progress.ts", "lib/server/question-progress.ts", "app/content/questions/[id]/page.tsx"]) {
+    for (const file of ["lib/question-progress.ts", "lib/server/question-progress.ts", "app/site/questions/[id]/page.tsx"]) {
       const code = readFileSync(resolve(__dirname, "../..", file), "utf8").split("\n").filter((l) => !/^\s*(\*|\/\/|\/\*)/.test(l)).join("\n");
       expect(code, file).not.toMatch(/business\.|issue-map|biz:|\.revenue|"revenue"/);
     }

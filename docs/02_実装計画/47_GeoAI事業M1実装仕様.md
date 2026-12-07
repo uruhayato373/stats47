@@ -14,7 +14,7 @@ tags: [geo, gis, population, x, note, analytics, admin]
 
 本書は、2026年9月（M1）に実際に動かす範囲を固定する実装契約である。戦略を増やす文書ではない。
 実行正典は台帳 `geo.analyses`・`geo.content-lifecycle` (`data/geo/analyses/`)、運用確認はローカル管理画面
-`/content/geo`、公開サイトの実装は `apps/web/src/app/geo/` とする。
+`/site/geo`、公開サイトの実装は `apps/web/src/app/geo/` とする。
 
 本書の自動承認範囲はローカル実装・テスト・投稿draft登録までである。初回3空間分析のR2 writeは
 2026年8月29日のオーナー明示指示に基づき完了した。Geo X固有画像15枚のexact R2 writeは、画像是正の

@@ -1,6 +1,6 @@
 ---
 name: manage-issue-ledger
-domain: content
+domain: site
 description: 問いの台帳 (data/content/issues.json・issue-links.json) を回す。検査と棚卸しで状況を見て、検索語と白書から問いを足し、ページへ配線し、答えの無い問いを既存の生産スキルへ渡し、不要な問いを見送る。Use when user says "問いの台帳", "問いを足す", "問いを見送る", "答えの無い問い", "issues:coverage".
 primary_agent: blog-seo-strategist
 ---
@@ -24,7 +24,7 @@ npm run issues:candidates   # 問いの候補の検索語 (--limit N / --weeks N
 npm run issues:view         # 人が読む一覧の HTML (既定 /tmp/stats47-issue-view.html。Artifact に載せる)
 ```
 
-問いの一覧は管理画面の論文型 (`/content/types?type=paper`) で見る。問いを押すと分析・記事・図・投稿・商品の配線が見える。事業イシューマップ (`/strategy`) とは別物で、片方の台帳をもう片方の画面へ持ち込まない。
+問いの一覧は管理画面の「問い」 (`/site/questions`) で見る。問いを押すと分析・記事・図・投稿・商品の配線が見える。事業イシューマップ (`/strategy`) とは別物で、片方の台帳をもう片方の画面へ持ち込まない。
 
 形と外部キーは `node .claude/scripts/lib/check-datasets.mjs` が見る。GSC は土曜の週次記録 (`data/gsc/snapshots/`) を読むので、最新週が古ければ棚卸しの結果にそう書く。
 

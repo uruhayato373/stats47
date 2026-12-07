@@ -14,7 +14,7 @@ vi.mock('next/navigation', () => ({
     throw Error('redirect:' + url);
   },
 }));
-import Page from '@/app/content/image-templates/page';
+import Page from '@/app/channel/image-templates/page';
 import { PATCH } from '@/app/api/media-templates/[id]/route';
 import {
   ROOT,
@@ -63,7 +63,7 @@ describe('basic-form route does not require articles or image inventory', () => 
         }),
       })
     ).rejects.toThrow(
-      'redirect:/content/image-templates?template=bar&purpose=ranking'
+      'redirect:/channel/image-templates?template=bar&purpose=ranking'
     );
   });
   it('returns a current revision after saving a type policy without reading article inventory', async () => {

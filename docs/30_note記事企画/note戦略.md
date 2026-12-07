@@ -246,4 +246,4 @@ note内由来PVでも個々のカバー表示との対応を確認できなけ�
 
 ### 改善を管理する場所
 
-記事ごとの改善方針・未確認項目は `/content/quality`、実画像・入力・旧新比較は `/content/image-library`、共通の型は `/content/image-templates` に集約する。運用契約は `apps/admin/README.md`「記事・画像の改善管理」。R2保存済みと再生成成功は区別し、本文の公開反映は採用後の既存工程で確認する。
+記事ごとの改善方針・未確認項目は `/channel/quality`、実画像・入力・旧新比較は `/channel/image-library`、共通の型は `/channel/image-templates` に集約する。運用契約は `apps/admin/README.md`「記事・画像の改善管理」。R2保存済みと再生成成功は区別し、本文の公開反映は採用後の既存工程で確認する。

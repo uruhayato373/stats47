@@ -1,4 +1,4 @@
-// 意図: /content/geo の読み込み口が、Geo の台帳 (geo.analyses・geo.content-lifecycle) の分析とライフサイクルを欠けずに出し、
+// 意図: /site/geo の読み込み口が、Geo の台帳 (geo.analyses・geo.content-lifecycle) の分析とライフサイクルを欠けずに出し、
 // /data/gis の読み込み口が、GIS カタログの R2 写しが無いときに画面全体を落とさず error に畳むこと。
 import { afterEach, describe, expect, it, vi } from "vitest";
 

@@ -5,7 +5,7 @@ import { gisCatalogData } from "@/lib/server/geo-catalog";
 export const dynamic = "force-dynamic";
 export const metadata = { title: "GIS カタログ — stats47 admin" };
 
-/** /data/gis — どの GIS データを取得済みで、利用条件はどうか。Geo 分析の品揃えは /content/geo */
+/** /data/gis — どの GIS データを取得済みで、利用条件はどうか。Geo 分析の品揃えは /site/geo */
 export default function DataGisPage() {
   return (
     <>

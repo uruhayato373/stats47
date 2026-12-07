@@ -5,7 +5,7 @@ import { geoCatalogData } from "@/lib/server/geo-catalog";
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Geo 分析 — stats47 admin" };
 
-/** /content/geo — Geo 分析の品揃えと公開ライフサイクル。論文型の一覧から開く。GIS カタログは /data/gis */
+/** /site/geo — Geo 分析の品揃えと公開ライフサイクル。論文型の一覧から開く。GIS カタログは /data/gis */
 export default function DataGeoPage() {
   const data = geoCatalogData();
 

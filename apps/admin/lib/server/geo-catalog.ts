@@ -92,7 +92,7 @@ export interface GeoCatalogData {
   lifecycle: Array<(typeof GEO_CONTENT_LIFECYCLE)[number] & { paidHasBody: boolean }>;
 }
 
-/** /content/geo の読み込み口。Geo 分析 (data/geo/analyses/) と公開ライフサイクルを `@stats47/data-configs/geo` から読む。 */
+/** /site/geo の読み込み口。Geo 分析 (data/geo/analyses/) と公開ライフサイクルを `@stats47/data-configs/geo` から読む。 */
 export function geoCatalogData(): GeoCatalogData {
   const noteByKey = new Map(NOTE_ARTICLES.map((article) => [article.key, article]));
   const analyses = GEO_LIFECYCLE_ALL_ANALYSES.map((analysis) => {

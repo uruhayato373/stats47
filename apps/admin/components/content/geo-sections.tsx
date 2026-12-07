@@ -1,5 +1,5 @@
 /**
- * /content/geo (Geo 分析・公開ライフサイクル) と /data/gis (GIS カタログ) の表示部品。
+ * /site/geo (Geo 分析・公開ライフサイクル) と /data/gis (GIS カタログ) の表示部品。
  * 読み込みは lib/server/geo-catalog.ts (`@stats47/data-configs/geo` と GIS カタログの R2 写し)。
  * 各部品は自分の見出し (Section) を持ち、ページは並べるだけにする (.claude/rules/admin-ui.md「ページの型と並べ方」)。
  */

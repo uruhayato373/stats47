@@ -46,8 +46,8 @@ PORT=5000 npm run admin    # ポート変更
 | SNS 素材ギャラリー閲覧 (動画再生・画像) | 投稿IDのR2画像正本を優先。旧Drive画像・動画も表示 |
 | caption / 予約日時 / 投稿状態の確認・下書き本文編集 | `/channel/{x,instagram}` と `/channel` |
 | Geo role・分析ID・claim metricの確認 | `/channel/x` と `/strategy` |
-| 画像資産の所在・欠落状態の確認 | `/content/image-library` |
-| SVG カタログの分類確認 | `/content/image-library?format=svg` (dark 対応の厳密確認は静的 `build-svg-gallery-tabbed.mjs`) |
+| 画像資産の所在・欠落状態の確認 | `/channel/image-library` |
+| SVG カタログの分類確認 | `/channel/image-library?format=svg` (dark 対応の厳密確認は静的 `build-svg-gallery-tabbed.mjs`) |
 
 ## 規約 (正典: `.claude/rules/sns-content-standards.md` §5.5 / `.claude/rules/ogp-image-standards.md`)
 
@@ -83,4 +83,4 @@ PORT=5000 npm run admin    # ポート変更
 未登録ディレクトリを既存IDに照合・候補登録する入口は `node .claude/scripts/sns/reconcile-materials.mjs --input /tmp/materials.json --report /tmp/plan.json`（既定dry-run、適用は `--apply`）。入力・保全・削除済みの扱いは `apps/admin/README.md`「SNSのID台帳」。
 画像・本文・承認・素材の別名は `posts.json` の同じIDに紐付く。確認用プレビューと投稿用画像を区別し、候補整理だけで予約・公開しない。
 
-記事・画像の改善は同じ台帳を使う3ページで管理する。型の見本は `/content/image-templates`、実画像・元データ・使用先は `/content/image-library`、記事・投稿の改善は `/content/quality`。型の見本は上部の型・媒体切替から1型ずつ確認し、画像詳細から共通ナビで同じ確認位置へ戻れる。保存・復元・棚卸し・検査の手順は `apps/admin/README.md`「記事・画像の改善管理」を使う。
+記事・画像の改善は同じ台帳を使う3ページで管理する。型の見本は `/channel/image-templates`、実画像・元データ・使用先は `/channel/image-library`、記事・投稿の改善は `/channel/quality`。型の見本は上部の型・媒体切替から1型ずつ確認し、画像詳細から共通ナビで同じ確認位置へ戻れる。保存・復元・棚卸し・検査の手順は `apps/admin/README.md`「記事・画像の改善管理」を使う。

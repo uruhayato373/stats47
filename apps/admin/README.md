@@ -58,7 +58,7 @@ tests/          unit + integration (Vitest) / e2e (Playwright)
 | SNS 投稿台帳             | `data/sns/posts.json`                                                                                                    | ID台帳・画像一覧から確認。下書き本文の保存だけadminから既存store経由で実行。予約・投稿はowner agent/skill                        |
 | note編集メタ / 本文      | `.claude/scripts/note/catalog/` (git TS) / R2 `note/<vertical>/<slug>/`                                                  | `/channel/note` は正規化表示のみ。`note-published-urls.json` は派生で手編集しない                                                |
 | Kindle設計 / 原稿 / 出品 | `products.kindle-books` / `manuscripts/<id>/` / `data/products/kdp/listings.json` / `data/products/kindle-archives.json`              | `/channel/kindle` は突合表示のみ。ローカル成果物とR2 revision、KDP状態を別々に表示                                               |
-| 参考文献展開             | `data/source-inventory/` + Theme/Japan/survey/blog/note/Kindle/SNSの既存SSOT + `contents/blog/`・`docs/31_note記事原稿/` | `/content/references` は制作単位×12チャネルを実行時に重複排除し、context-onlyも全件集約する。原本・OCR・crop・Drive IDは読まない |
+| 参考文献展開             | `data/source-inventory/` + Theme/Japan/survey/blog/note/Kindle/SNSの既存SSOT + `contents/blog/`・`docs/31_note記事原稿/` | `/data/references` は制作単位×12チャネルを実行時に重複排除し、context-onlyも全件集約する。原本・OCR・crop・Drive IDは読まない |
 | IG 予約                  | `data/sns/instagram-w*-schedule.json`                                                                                    | adminはposts.jsonとの差分表示だけ。予約agentが更新                                                                               |
 | ローカル素材             | `.local/r2/sns` / `.local/ogp-pilot`                                                                                     | `/media` で配信 (読み取り)                                                                                              |
 | X 成功時刻               | `.local/sns-gallery-state.json`                                                                                          | 投稿agentが更新し、adminは残枠表示のために読む                                                                                   |
@@ -115,9 +115,9 @@ cd apps/admin && npx playwright test       # desktop/mobile E2E。参考文献�
 
 統計画像の文言は4媒体共通の[画像内テキスト規約](../../.claude/rules/chart-image-copy.md)に従う。管理画面の共通ルールには `packages/ops/src/media/image-copy.mjs` の同じ方針を表示し、ランキング見本のPNG生成前に定型説明の再混入を検査する。詳細な定義・制作条件・出典記録は保持し、画像内には必要な条件を短く1回だけ示す。
 
-- 型の基本形 (`/content/image-templates`): 左側は「目的 → 図の形」の二階層だけを選ぶ。右側は型ごとに固定した代表統計を使い、note・サイト・X・Instagramの4媒体を並べて確認する。「比較する題材」や記事の大量選択は置かない。共通ルールは見本の下へ、編集はshadcn標準Sheetへまとめる。未保存の編集は分類切り替えで保持し、ページ移動・再読込では警告する。
-- 画像ライブラリ (`/content/image-library`): 型の画面の「この型の使用先」から同じ型・目的で絞り込み、記事・投稿の実画像、原本、固定入力、旧新比較、確認結果、候補・採用履歴を管理する。カバーは既存の専用制作画面で扱う。
-- 記事・投稿の改善 (`/content/quality`): 本文・画像・配置・導入・出典・リンクの改善を、既存のnote/SNS台帳と結合して管理する。
+- 型の見本 (`/channel/image-templates`): 左側は「目的 → 図の形」の二階層だけを選ぶ。右側は型ごとに固定した代表統計を使い、note・サイト・X・Instagramの4媒体を並べて確認する。「比較する題材」や記事の大量選択は置かない。共通ルールは見本の下へ、編集はshadcn標準Sheetへまとめる。未保存の編集は分類切り替えで保持し、ページ移動・再読込では警告する。
+- 画像ライブラリ (`/channel/image-library`): 型の画面の「この型の使用先」から同じ型・目的で絞り込み、記事・投稿の実画像、原本、固定入力、旧新比較、確認結果、候補・採用履歴を管理する。カバーは既存の専用制作画面で扱う。
+- 記事・投稿の改善 (`/channel/quality`): 本文・画像・配置・導入・出典・リンクの改善を、既存のnote/SNS台帳と結合して管理する。
 
 型分類と代表統計の少数の固定カタログは `lib/image-template-basics.ts`、実画像の解決は `lib/server/template-statistical-samples.ts`、表示は `components/content/template-statistical-preview.tsx` が所有する。分類は型カタログから導出し、記事数や画像の登録・分類状態に依存しない。代表統計は家計支出の10分類・最高気温・エンゲル係数の推移などの実統計を使い、架空の値へ置き換えない。家計は検討済みの名古屋市・青森市・札幌市を維持し、主見本以外は「ほかの検討見本」で開く。現在の共通試作は4:5（1080×1350）1枚。古い寸法の実画像は「参考図・形式調整前」と明示し、固定した参照元を4媒体で共有しても各媒体の資産登録・採用済みとは扱わない。未制作は「サンプル画像を準備中」、代表統計未決定は「代表統計を選定中」とし、無関係な記事画像で穴埋めしない。型の検討は代表統計から始め、使用先の画像修正は型が決まってから行う。
 ランキング画像の指標・単位・出典・表示桁は `data/metrics/<key>.ts`、入力は正典R2 `app/stats/<key>/values.json` に接続する。e-Statカタログは取得対象のメタ情報を管理し、配色は指標の `visualization` が正典。サイトは生成した `item.json` の同設定を読み、画像は同じ authored 定義を読む。`lib/template-ranking-data.ts` が代表年とSHA固定の参照を持ち、更新時は入力の同一性・年・全47県・単位・同順位を検査する。地図の塗りと凡例はサイトと同じ `resolveChoroplethScale` で解決し、SVG builderへ解決結果を渡す。発散の中心・対称範囲・反転・区分境界を画像側で再計算しない。棒の軸は指標の `visualization.barDomain` と共通 `resolveBarDomain` に接続する。既定の `extent` は全47県の実測最小〜最大を使い、`zero` は0を含む範囲、`fixed` は最小・最大を丸めず反映する。画像の軸目盛り・目盛線は既定で表示せず、0を含まない範囲は短い「範囲：最小–最大」で示し、最小値は端点でも残す。値が収まらなければ生成を止める。省略時の既定値も型パッケージで一元管理し、サイトの点図用 `comparisonDomain` と混用しない。型画面の参照情報も同じ定義から派生し、家計の検討済み画像は維持する。

@@ -62,7 +62,7 @@ export default async function MetricDetailPage({ params }: { params: Promise<{ k
               市区町村ランキングを開く
             </a>
           ) : null}
-          <Link className={LINK} href="/content/types?type=reference">
+          <Link className={LINK} href="/site/rankings">
             参照型の一覧へ戻る
           </Link>
         </div>

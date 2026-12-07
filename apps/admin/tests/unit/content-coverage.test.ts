@@ -123,7 +123,7 @@ describe("台帳の配線", () => {
   });
 
   it("展開状況のコードは事業の台帳と収益の判断を読まない", () => {
-    for (const file of ["lib/content-coverage.ts", "lib/server/content-coverage.ts", "app/content/expansion/page.tsx"]) {
+    for (const file of ["lib/content-coverage.ts", "lib/server/content-coverage.ts", "app/strategy/expansion/page.tsx"]) {
       const code = readFileSync(resolve(__dirname, "../..", file), "utf8").split("\n").filter((l) => !/^\s*(\*|\/\/|\/\*)/.test(l)).join("\n");
       expect(code, file).not.toMatch(/business\.|issue-map|biz:|revenue|priceYen|salesYen/);
     }

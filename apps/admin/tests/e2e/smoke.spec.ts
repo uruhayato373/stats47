@@ -9,13 +9,13 @@ import { expect, test, type Page } from "@playwright/test";
 
 const PAGES = [
   { path: "/", heading: "管理コンソール" },
-  { path: "/content/expansion", heading: "展開状況" },
+  { path: "/strategy/expansion", heading: "展開状況" },
   { path: "/channel/status", heading: "note・Kindle の状態" },
   { path: "/channel/x", heading: "X運用" },
   { path: "/channel/instagram", heading: "Instagram運用" },
   { path: "/channel/note", heading: "note運用" },
   { path: "/channel/kindle", heading: "Kindle運用" },
-  { path: "/content/references", heading: "参考文献の活用・展開管理" },
+  { path: "/data/references", heading: "参考文献の活用・展開管理" },
   { path: "/channel", heading: "SNS 投稿台帳" },
   { path: "/channel/buzz-map", heading: null },
   { path: "/data/research", heading: "調査カタログ" },
@@ -107,7 +107,7 @@ test.describe("smoke: 管理画面の疎通", () => {
     // 左メニューは shadcn 公式の Sidebar。旧 aside/nav ではない (2026-09-30)
 
     await (await sidebarOf(page)).getByRole("link", { name: "展開状況", exact: true }).click();
-    await expect(page).toHaveURL(/\/content\/expansion$/);
+    await expect(page).toHaveURL(/\/strategy\/expansion$/);
 
     await (await sidebarOf(page)).getByRole("link", { name: "note・Kindle の状態", exact: true }).click();
     await expect(page).toHaveURL(/\/channel\/status$/);
@@ -141,10 +141,10 @@ test.describe("smoke: 管理画面の疎通", () => {
       await expect(templates).toBeVisible({ timeout: 1_000 });
     }).toPass();
     await templates.click();
-    await expect(page).toHaveURL(/\/content\/image-templates$/);
+    await expect(page).toHaveURL(/\/channel\/image-templates$/);
 
     await (await sidebarOf(page)).getByRole("link", { name: "画像ライブラリ", exact: true }).click();
-    await expect(page).toHaveURL(/\/content\/image-library$/);
+    await expect(page).toHaveURL(/\/channel\/image-library$/);
 
     await (await sidebarOf(page)).getByRole("link", { name: "調査カタログ", exact: true }).click();
     await expect(page).toHaveURL(/\/data\/research$/);

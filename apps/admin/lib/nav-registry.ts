@@ -52,20 +52,14 @@ export function navHrefs(groups: readonly NavGroup[]): string[] {
   return groups.flatMap((g) => g.items.flatMap((e) => (isBranch(e) ? e.children.map((c) => c.href) : [e.href])));
 }
 
-/** ルート以外は前方一致。コンテンツの型の一覧だけは ?type= まで比較する。 */
+/** ルート以外は前方一致。 */
 export function isActive(
   pathname: string,
   searchParams: Pick<URLSearchParams, "get">,
   href: string,
 ): boolean {
-  const [path, query = ""] = href.split("?");
+  const [path] = href.split("?");
   if (href === "/") return pathname === "/";
-  if (path === "/content/types") {
-    const type = new URLSearchParams(query).get("type");
-    if (pathname.startsWith("/content/questions/")) return type === "paper";
-    if (pathname.startsWith("/content/metrics/")) return type === "reference";
-    return pathname === path && (searchParams.get("type") ?? "reference") === type;
-  }
   return pathname === path || pathname.startsWith(path + "/");
 }
 

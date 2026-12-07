@@ -29,7 +29,7 @@ export default async function Page({
   const query = taxonomyQuery(raw);
   if (JSON.stringify(raw) !== JSON.stringify(query))
     redirect(
-      '/content/image-library?' +
+      '/channel/image-library?' +
         new URLSearchParams(
           Object.entries(query).filter(
             (entry): entry is [string, string] => typeof entry[1] === 'string'

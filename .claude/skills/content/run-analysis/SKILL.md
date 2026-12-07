@@ -1,6 +1,6 @@
 ---
 name: run-analysis
-domain: content
+domain: site
 description: 問いの分析を、計画・計算・反証・下書き・審査の順に実行役で進める。順番はコード、判断は Codex、最終審査だけ Claude が持つ。Use when user says "分析を回す", "問いを記事まで進める", "analysis:run", "/run-analysis".
 primary_agent: analysis-critic
 ---

@@ -268,7 +268,7 @@ npm run geo:audit-analysis
 
 ## 管理画面とagent境界
 
-管理画面`/content/geo`は分析定義と公開ライフサイクル、`/data/gis`は GIS カタログを読み取り表示する。
+管理画面`/site/geo`は分析定義と公開ライフサイクル、`/data/gis`は GIS カタログを読み取り表示する。
 生成、編集、投稿、予約、R2 push、子プロセス起動は持たない。
 
 | owner | 責務 |

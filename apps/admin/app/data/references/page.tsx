@@ -160,7 +160,7 @@ function href(query: Query, patch: Partial<Query>, anchor?: string) {
     if (value) params.set(key, value);
   }
   const text = params.toString();
-  const path = text ? `/content/references?${text}` : '/content/references';
+  const path = text ? `/data/references?${text}` : '/data/references';
   return anchor ? `${path}#${anchor}` : path;
 }
 
@@ -339,7 +339,7 @@ export default async function ReferenceContentPage({
           </div>
           <form
             className="flex flex-wrap gap-2"
-            action="/content/references#portfolio"
+            action="/data/references#portfolio"
           >
             {stage ? <input type="hidden" name="stage" value={stage} /> : null}
             <NativeSelect name="kind" defaultValue={kind} aria-label="展開テーマの種類">
@@ -366,7 +366,7 @@ export default async function ReferenceContentPage({
               検索する
             </Button>
             {hasFilters ? (
-              <a href="/content/references#portfolio" className={buttonVariants({ variant: "ghost" })}>条件を解除</a>
+              <a href="/data/references#portfolio" className={buttonVariants({ variant: "ghost" })}>条件を解除</a>
             ) : null}
           </form>
           <p className="text-xs text-muted-foreground">
