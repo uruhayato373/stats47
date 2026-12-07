@@ -4,13 +4,13 @@
   "scoring": "combined = 0.35*queryGap + 0.25*seasonality + 0.20*surprise + 0.20*competitionGap; lane: must-write (imp>=300) > opportunity; source=correlation は must-write にせず最後に並べる",
   "summary": {
     "total": 242,
-    "pending": 52,
+    "pending": 51,
     "inProgress": 1,
-    "done": 189,
+    "done": 190,
     "mustWritePending": 1,
     "byArchetype": {
       "A": 2,
-      "G": 15,
+      "G": 14,
       "F": 15,
       "D2": 1,
       "B": 19
@@ -76,8 +76,10 @@
       "suggestedTitle": "東京都の人はどこへ移住する",
       "combinedScore": 0.695,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 2
+      "status": "done",
+      "priority": 2,
+      "done_at": "2026-12-07",
+      "published_slug": "tokyo-migration-flow"
     },
     {
       "topicKey": "migration-04000",

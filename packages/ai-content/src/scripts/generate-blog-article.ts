@@ -53,7 +53,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { buildArticleMaterials } from "../services/blog-article-materials";
-import { slugForTopic, type TopicEntry } from "../services/blog-batch";
+import { migrationPrefecture, slugForTopic, type TopicEntry } from "../services/blog-batch";
 import { gateTopicData, type GroundedRow } from "../services/blog-topic-gate";
 import { decideOutcome } from "../services/generation-outcome";
 import {
@@ -108,6 +108,43 @@ function run(cmd: string, cmdArgs: string[]): { ok: boolean; stdout: string; std
     maxBuffer: 64 * 1024 * 1024,
   });
   return { ok: r.status === 0, stdout: r.stdout ?? "", stderr: r.stderr ?? "" };
+}
+
+/**
+ * 型G (移動の流れ) の接地・図・執筆指示を用意する。失敗したら理由を返す。
+ * 図とリンクの組み方は公開済みの G 型記事 (kanagawa-migration-flow など) と同じにする。
+ */
+function prepareMigrationFlow(
+  slug: string,
+  pref: { prefCode: string; prefName: string },
+  titleHint: string,
+): string | null {
+  const fetched = run("node", [".claude/scripts/blog/fetch-migration-flow.mjs", "--slug", slug, "--pref", pref.prefCode]);
+  if (!fetched.ok) return `移動の流れの接地に失敗: ${fetched.stderr.trim().slice(0, 200)}`;
+  const charted = run("npx", ["tsx", ".claude/scripts/blog/generate-article-charts.ts", "--slug", slug]);
+  if (!charted.ok) return `チャート生成に失敗: ${charted.stderr.trim().slice(0, 200)}`;
+  const links = [
+    `/areas/${pref.prefCode}|${pref.prefName}のデータ`,
+    ...(pref.prefCode === "13000" ? [] : ["/areas/13000|東京都のデータ"]),
+    "/category/population|人口のカテゴリ",
+    "/themes/population-dynamics|人口動態のテーマ",
+  ];
+  const figures = [
+    `${slug}-migration-ranking.svg|${pref.prefName}と各県の純移動`,
+    `${slug}-migration-map.svg|${pref.prefName}と各県の純移動の地理分布`,
+    `${slug}-migration-timeseries.svg|${pref.prefName}の転入・転出の推移`,
+  ];
+  const prompted = run("node", [
+    ".claude/scripts/blog/build-article-prompt.mjs",
+    "--slug", slug,
+    "--archetype", "G",
+    "--title-hint", titleHint,
+    "--links", links.join(","),
+    "--source-links", "moving-in-excess-rate|転入超過率ランキング",
+    "--figures", figures.join(","),
+  ]);
+  if (!prompted.ok) return `執筆指示の作成に失敗: ${prompted.stderr.trim().slice(0, 200)}`;
+  return null;
 }
 
 /** quality-gate を回して blocker 一覧を返す */
@@ -299,6 +336,26 @@ async function main() {
     }
     targets.push(slug);
     log(`\n=== ${slug} (型${topic.archetype}) ===`);
+
+    // 型G はランキングの値ではなく県間の移動の流れで接地し、執筆指示も型 F/G/E 共通の組み立てを使う。
+    const migration = migrationPrefecture(topic);
+    if (topic.archetype === "G") {
+      const failure = migration ? prepareMigrationFlow(slug, migration, topic.suggestedTitle) : "県コードを題材から読めない";
+      if (failure) {
+        log(`[reject] ${failure}`);
+        fs.rmSync(dir, { recursive: true, force: true });
+        counters.rejected++;
+        continue;
+      }
+      if (DRY_RUN) {
+        log(`[dry-run] 移動の流れを接地 / 図 3 枚 / prompt を作成`);
+        fs.rmSync(dir, { recursive: true, force: true });
+      } else {
+        log(`[ready] ${slug} — 移動の流れ (${migration?.prefName}) / 図 3 枚。prompt: ${path.relative(PROJECT_ROOT, path.join(dir, "article.prompt.txt"))}`);
+      }
+      counters.ok++;
+      continue;
+    }
 
     // --- 1. データ接地 ---
     // 型B は 2 指標のランキング + 散布図で構成するため地図は作らない (図が多すぎると

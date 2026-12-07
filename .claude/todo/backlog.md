@@ -37,15 +37,6 @@ updated: 2026-11-01
 
 ## 🟡 中 — 2〜3ヶ月以内
 
-### [BLOG-IMAGEGEN-FOLLOWUP-01] ブログの背景の生成で見つかった穴 (2026-12-07 の 30 本の量産)
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-07]
-- **依頼ファイルが無くても生成が止まらない**: `.local/blog-imagegen/requests/<slug>.json` が無い slug で Codex に生成を頼むと、指示文なしで無関係の絵 (パンケーキ) を作った。生成の前に依頼ファイルの有無を確かめ、無ければ止める。
-- **指示文が禁じる生魚が出る**: `marine-fishery-catch-prefecture-gap` は「生魚を出さない」指示なのに 2 回とも刺身の海鮮丼になった。1 回目の絵で公開待ちにした。
-- **絵が似通う**: 「大小の器」の構図が多く、`japanese-population` と `population-density-per-km2-inhabitable-area` はどちらも大小の茶碗のご飯、`mothers-age-at-first-birth` と `crude-birth-rate` はどちらも赤ちゃんの靴。記事ごとに見分けられる絵という決まり (`generate-blog-images` SKILL) に届いていない。
-- **絵が似通う (続き)**: `bonus-admin-prefecture` と `sales-amount-private` がどちらもギフト箱 (いずれも末尾 `-prefecture-gap`)。同じ指示文で通らない記事は `blog-fullbleed-background.ts` の `FULLBLEED_SUBJECT_OVERRIDES` に題材を名指しして作り直せる (この方法で 6 本を公開待ちにした)。
-- **待ち行列の移動の流れ (G 型) の題材が書けない**: `migration-13000` などは指標 `population-migration-inter-prefecture` を使うが、R2 の `app/ranking/population-migration-inter-prefecture/values.json` が 404 で、量産の準備で落ちた。待ち行列の書けない題材の除外 (`build-topic-queue.mjs` の gap-filter) は単一指標の題材にしか効いていない。
-- **完了条件**: 上の 4 点を直す (依頼ファイルが無いときに止める・生魚の禁止が効く・似た構図を避ける・書けない G 型の題材を待ち行列から外す)。
-
 ### [ADSENSE-AUTOADS-TOP-CLS-01] スマホで自動広告がページの最上部に後から差し込まれ、本文が 432px 下がる (CLS 0.44)
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-12-06] [領域:広告] [待ち:ログイン]
 

@@ -1,0 +1,98 @@
+{
+  "title": "東京都の都道府県間の転入・転出の推移",
+  "unit": "人",
+  "label": "東京都の転入・転出",
+  "year": "2025",
+  "rankingKey": "population-migration-inter-prefecture",
+  "source": "住民基本台帳人口移動報告",
+  "generatedBy": "fetch-migration-flow.mjs",
+  "series": [
+    {
+      "label": "他県からの転入",
+      "data": [
+        {
+          "year": "2020",
+          "value": 432930
+        },
+        {
+          "year": "2021",
+          "value": 420167
+        },
+        {
+          "year": "2022",
+          "value": 439787
+        },
+        {
+          "year": "2023",
+          "value": 454133
+        },
+        {
+          "year": "2024",
+          "value": 461454
+        },
+        {
+          "year": "2025",
+          "value": 451843
+        }
+      ]
+    },
+    {
+      "label": "他県への転出",
+      "data": [
+        {
+          "year": "2020",
+          "value": 401805
+        },
+        {
+          "year": "2021",
+          "value": 414734
+        },
+        {
+          "year": "2022",
+          "value": 401764
+        },
+        {
+          "year": "2023",
+          "value": 385848
+        },
+        {
+          "year": "2024",
+          "value": 382169
+        },
+        {
+          "year": "2025",
+          "value": 386624
+        }
+      ]
+    },
+    {
+      "label": "純移動",
+      "data": [
+        {
+          "year": "2020",
+          "value": 31125
+        },
+        {
+          "year": "2021",
+          "value": 5433
+        },
+        {
+          "year": "2022",
+          "value": 38023
+        },
+        {
+          "year": "2023",
+          "value": 68285
+        },
+        {
+          "year": "2024",
+          "value": 79285
+        },
+        {
+          "year": "2025",
+          "value": 65219
+        }
+      ]
+    }
+  ]
+}

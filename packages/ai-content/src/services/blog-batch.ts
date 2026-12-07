@@ -7,6 +7,8 @@
  * 正典: .claude/rules/blog-quality-standards.md「量産バッチ」
  */
 
+import { createRequire } from "node:module";
+
 export interface TopicEntry {
   topicKey: string;
   archetype: string;
@@ -31,11 +33,38 @@ export interface MetricSourceInfo {
 const MAX_SLUG_LENGTH = 60;
 const GAP_SUFFIX = "-prefecture-gap";
 
+const { PREFECTURES } = createRequire(import.meta.url)("../../../area/mirror/prefectures.cjs") as {
+  PREFECTURES: { prefCode: string; prefName: string; romaji: string }[];
+};
+const PREFECTURE_BY_CODE = new Map(PREFECTURES.map((p) => [p.prefCode, p]));
+
+/** 型G の題材の県 (県コード・県名)。型G でないか台帳に無い県なら null */
+export function migrationPrefecture(
+  topic: Pick<TopicEntry, "topicKey" | "archetype">,
+): { prefCode: string; prefName: string } | null {
+  const prefCode = migrationPrefCode(topic);
+  const pref = prefCode ? PREFECTURE_BY_CODE.get(prefCode) : undefined;
+  return pref ? { prefCode: pref.prefCode, prefName: pref.prefName } : null;
+}
+
+/** 型G の題材 (`migration-<5 桁の県コード>`) の県コード。型G でなければ null */
+export function migrationPrefCode(topic: Pick<TopicEntry, "topicKey" | "archetype">): string | null {
+  if (topic.archetype !== "G") return null;
+  return topic.topicKey.match(/^migration-(\d{5})$/)?.[1] ?? null;
+}
+
 /**
  * topicKey → slug。**決定的**にする (毎回同じ slug になる)。
  * 既存記事と同じ命名 (`<metric>-prefecture-gap`) に寄せ、URL が長くなりすぎないよう切る。
+ * 型G は 1 県 1 本なので、公開済みの記事と同じ `<県のローマ字>-migration-flow` にする (指標は全県で同じ)。
  */
 export function slugForTopic(topic: Pick<TopicEntry, "topicKey" | "metricKeys" | "archetype">): string {
+  const prefCode = migrationPrefCode(topic);
+  if (prefCode) {
+    const romaji = PREFECTURE_BY_CODE.get(prefCode)?.romaji;
+    if (!romaji) throw new Error(`型G の県コードが都道府県の台帳に無い: ${topic.topicKey}`);
+    return `${romaji}-migration-flow`;
+  }
   const primary = topic.metricKeys[0] ?? topic.topicKey;
   // 型B は 2 指標の関係が主題なので slug も両方を含める。切り詰めで衝突しても
   // 「既に存在」でスキップされるだけなので安全側に倒れる。

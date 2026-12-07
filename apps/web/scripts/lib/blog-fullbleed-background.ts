@@ -58,6 +58,12 @@ export const FULLBLEED_SUBJECT_OVERRIDES: Readonly<Record<string, string>> = {
   'pm25-compliant-general-station-count-prefecture-gap': 'Subject: exactly one new white pleated air filter cartridge beside a small sprig of fresh green leaves, suggesting clean air. No jars of marbles, beads, smoke, factories, or sky.',
   'subsidy-expenses-prefecture-prefecture-gap': 'Subject: exactly one large plain ceramic teapot pouring tea into a row of small matching teacups, suggesting money shared out from one source. No rice bowls, pancakes, coins, or gift boxes.',
   'dementia-death-rate-prefecture-gap': 'Subject: exactly one pair of plain reading glasses resting on a folded knitted blanket beside a cup of green tea. No heads, profiles, faces, brains, puzzle pieces, or human silhouettes.',
+  // 2026-12-07: 共通の指示文のままでは生の魚 (海鮮丼) が出た
+  'marine-fishery-catch-prefecture-gap': 'Subject: exactly one whole salt-grilled mackerel, fully cooked with browned crisp skin, on a long plain ceramic plate beside a small mound of grated daikon radish. No sashimi, sushi, raw fish, raw seafood, fish roe, or seafood rice bowls.',
+  // 2026-12-07: 以下 3 本は同じ日に作った別の記事 (日本人の人口・第 1 子の母の年齢・公務員のボーナス) と同じ構図になった
+  'population-density-per-km2-inhabitable-area-prefecture-gap': 'Subject: exactly one shallow wooden seedling tray crowded edge to edge with many small green sprouts, beside a single sprout standing alone in a wide empty clay pot, suggesting crowded and sparse land. No rice, rice bowls, buildings, or maps.',
+  'crude-birth-rate-prefecture-gap': 'Subject: exactly one simple wooden baby rattle resting on a neatly folded soft white cotton swaddling blanket. No shoes, socks, feet, babies, or people.',
+  'sales-amount-private-prefecture-gap': 'Subject: exactly one tall neat stack of plain brown cardboard shipping boxes beside a single small cardboard box, suggesting a large and a small volume of business. No gift wrapping, ribbons, bows, coins, labels, or printing.',
 };
 
 export function buildFullbleedBackgroundPrompt(context: BlogArticleImageContext): string {

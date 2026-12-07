@@ -157,3 +157,5 @@
 {"key":"c9f6aec5e1d4770d","date":"2026-12-07","slug":"microwave-ownership-multi-person-households-prefecture-gap","mode":null,"verdict":"PASS","severity":"MAJOR","type":"chart-text","summary":"「地図で見ると大都市圏の順位が低めです」の節は、大半が各県の台数と順位の読み上げです。"}
 {"key":"ff760a1b00548fdb","date":"2026-12-07","slug":"microwave-ownership-multi-person-households-prefecture-gap","mode":null,"verdict":"PASS","severity":"MAJOR","type":"structure","summary":"住まいの広さと世帯の人数・同居の形という仮説が、「上位は茨城県と徳島県が僅差です」の第3段落と「上位と下位の背景をどう考えるか」で重複しています。"}
 {"key":"2fb8168352692b4e","date":"2026-12-07","slug":"restaurant-count-per-1000-prefecture-gap","mode":null,"verdict":"PASS","severity":"MAJOR","type":"causal","summary":"「多い県の背景」の「大都市とは条件の異なるこれらの県が上位にあることは、…個人経営の小さな店の多さといった要素が影響している可能性を示します」は、推論に飛躍があります。"}
+{"key":"ca89ab652e7e8a81","date":"2026-12-07","slug":"tokyo-migration-flow","mode":null,"verdict":"PASS","severity":"MAJOR","type":"chart-text","summary":"「転入超過の総数はどう変化したか」の前半2段落は、図の転入者数と転出者数を年順に並べる記述が大半です。"}
+{"key":"5fb181d2408eebdb","date":"2026-12-07","slug":"tokyo-migration-flow","mode":null,"verdict":"PASS","severity":"MAJOR","type":"reader-value","summary":"「純移動が大きい相手はどこか」は10位までの県名と人数の読み上げが続きます。"}
