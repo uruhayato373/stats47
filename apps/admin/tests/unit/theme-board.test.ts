@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { buildThemeRows, isCandidate, summarizeThemes, type ThemePage, type ThemePortfolio } from "@/lib/theme-board";
+import { buildThemeDetail, buildThemeRows, isCandidate, summarizeThemes, type ThemePage, type ThemePortfolio } from "@/lib/theme-board";
 
 /**
  * テーマ管理画面が守る意図:
@@ -39,5 +39,46 @@ describe("summarizeThemes", () => {
   it("候補は -candidate で終わる段階だけ", () => {
     for (const v of ["merge-candidate", "split-candidate", "rename-candidate", "retire-candidate"]) expect(isCandidate(v)).toBe(true);
     for (const v of ["keep", "improve", "insufficient-data", null]) expect(isCandidate(v)).toBe(false);
+  });
+});
+
+describe("buildThemeDetail", () => {
+  const full: ThemePortfolio = {
+    primaryMetricCount: 2,
+    secondaryMetricCount: 9,
+    contextMetricCount: 14,
+    chartCount: 5,
+    currentHypothesis: "  県別ページの題名を直す  ",
+    nextReviewAt: "2026-12-20",
+    metricsAllRoutes28d: {
+      routes: [
+        { route: "/themes/[themeSlug]", pages: 1, clicks: 7, impressions: 295 },
+        { route: "/areas/[areaCode]/[themeSlug]", pages: 37, clicks: 33, impressions: 2175 },
+        { route: "/new/route", pages: 0, clicks: 0, impressions: 0 },
+      ],
+    },
+  };
+
+  it("ルートを日本語の名前にして表示回数の多い順に並べ、知らないルートはそのまま出す", () => {
+    expect(buildThemeDetail(full).routes).toEqual([
+      { label: "県別", pages: 37, clicks: 33, impressions: 2175 },
+      { label: "全国版", pages: 1, clicks: 7, impressions: 295 },
+      { label: "/new/route", pages: 0, clicks: 0, impressions: 0 },
+    ]);
+  });
+
+  it("指標とチャートの数・仮説・見直し日を読み、仮説の前後の空白は取る", () => {
+    expect(buildThemeDetail(full)).toMatchObject({ primaryMetrics: 2, secondaryMetrics: 9, contextMetrics: 14, charts: 5, hypothesis: "県別ページの題名を直す", nextReviewAt: "2026-12-20" });
+  });
+
+  it("記録が無い値は 0 や空文字にせず null のまま残す (画面は「未設定」「—」にする)", () => {
+    expect(buildThemeDetail(undefined)).toEqual({ routes: [], primaryMetrics: null, secondaryMetrics: null, contextMetrics: null, charts: null, hypothesis: null, nextReviewAt: null });
+    expect(buildThemeDetail({ currentHypothesis: "  ", nextReviewAt: "" }).hypothesis).toBeNull();
+    expect(buildThemeDetail({ chartCount: 0 }).charts).toBe(0);
+  });
+
+  it("buildThemeRows が各テーマの詳細を持つ", () => {
+    expect(rows[0].detail.routes).toEqual([]);
+    expect(buildThemeRows(pages, () => full, () => undefined)[0].detail.charts).toBe(5);
   });
 });

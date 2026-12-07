@@ -10,7 +10,16 @@ export type ThemePortfolio = {
   lifecycleStatus?: string;
   reviewStatus?: string;
   dataQualityStatus?: string;
-  metricsAllRoutes28d?: { gsc?: { clicks?: number; impressions?: number } };
+  primaryMetricCount?: number;
+  secondaryMetricCount?: number;
+  contextMetricCount?: number;
+  chartCount?: number;
+  currentHypothesis?: string | null;
+  nextReviewAt?: string | null;
+  metricsAllRoutes28d?: {
+    gsc?: { clicks?: number; impressions?: number };
+    routes?: Array<{ route: string; pages?: number; clicks?: number; impressions?: number }>;
+  };
 };
 export type ThemeAudit = { errorCount: number; warnCount: number };
 
@@ -29,6 +38,51 @@ export function isCandidate(lifecycle: string | null): boolean {
   return lifecycle !== null && lifecycle.endsWith("-candidate");
 }
 
+/** ルートの型 (一覧表の routes[].route) の表示名。知らないルートはそのまま出す */
+export const ROUTE_LABEL: Record<string, string> = {
+  "/themes/[themeSlug]": "全国版",
+  "/areas/[areaCode]/[themeSlug]": "県別",
+  "/municipalities/themes/[themeSlug]": "市区町村別 (全国)",
+  "/areas/[areaCode]/[themeSlug]/cities": "県内の市区町村一覧",
+  "/areas/[areaCode]/cities/[cityCode]/[themeSlug]": "県内の市区町村",
+};
+
+export type ThemeRouteTraffic = { label: string; pages: number | null; clicks: number | null; impressions: number | null };
+
+/** テーマの詳細のパネルに出す値。記録が無い項目は null (0 や空にしない) */
+export type ThemeDetailData = {
+  /** ルート別の直近 28 日の検索実績。表示回数の多い順 */
+  routes: ThemeRouteTraffic[];
+  primaryMetrics: number | null;
+  secondaryMetrics: number | null;
+  contextMetrics: number | null;
+  charts: number | null;
+  /** 一覧表の currentHypothesis。無ければ null */
+  hypothesis: string | null;
+  nextReviewAt: string | null;
+};
+
+const numOrNull = (v: unknown): number | null => (typeof v === "number" ? v : null);
+
+export function buildThemeDetail(pf: ThemePortfolio | undefined): ThemeDetailData {
+  const routes = (pf?.metricsAllRoutes28d?.routes ?? []).map((r) => ({
+    label: ROUTE_LABEL[r.route] ?? r.route,
+    pages: numOrNull(r.pages),
+    clicks: numOrNull(r.clicks),
+    impressions: numOrNull(r.impressions),
+  }));
+  routes.sort((a, b) => (b.impressions ?? -1) - (a.impressions ?? -1) || a.label.localeCompare(b.label));
+  return {
+    routes,
+    primaryMetrics: numOrNull(pf?.primaryMetricCount),
+    secondaryMetrics: numOrNull(pf?.secondaryMetricCount),
+    contextMetrics: numOrNull(pf?.contextMetricCount),
+    charts: numOrNull(pf?.chartCount),
+    hypothesis: pf?.currentHypothesis?.trim() ? pf.currentHypothesis.trim() : null,
+    nextReviewAt: pf?.nextReviewAt || null,
+  };
+}
+
 export type ThemeRowData = {
   key: string;
   title: string;
@@ -40,6 +94,8 @@ export type ThemeRowData = {
   dataQuality: string | null;
   /** カタログ監査の件数。監査の対象に無いテーマは null */
   audit: ThemeAudit | null;
+  /** 詳細のパネルに出す値 */
+  detail: ThemeDetailData;
 };
 
 export function buildThemeRows(pages: ThemePage[], portfolioOf: (key: string) => ThemePortfolio | undefined, auditOf: (key: string) => ThemeAudit | undefined): ThemeRowData[] {
@@ -55,6 +111,7 @@ export function buildThemeRows(pages: ThemePage[], portfolioOf: (key: string) =>
       impressions: typeof gsc?.impressions === "number" ? gsc.impressions : null,
       dataQuality: pf?.dataQualityStatus ?? null,
       audit: auditOf(p.key) ?? null,
+      detail: buildThemeDetail(pf),
     };
   });
 }

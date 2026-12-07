@@ -7,7 +7,7 @@ import type { MetricRow } from "./reference-metrics";
 
 export type Traffic = { clicks: number; impressions: number };
 /** 是正キュー (data/ai-content/remediation/remediation-queue.json) の entries[] のうち、画面が使う項目 */
-export type AiEntry = { rankingKey: string; status: string; reason: string };
+export type AiEntry = { rankingKey: string; status: string; reason: string; impressions?: number | null; position?: number | null };
 
 export const AI_LABEL: Record<string, string> = { ok: "最新", "stale-year": "年が古い", missing: "未生成" };
 /** 是正が要る状態 (キューの status) */
@@ -48,4 +48,32 @@ export function summarizeRankings(rows: RankingRowData[], entries: AiEntry[] | n
     withClicks: trafficKnown ? rows.filter((r) => (r.traffic?.clicks ?? 0) > 0).length : null,
     aiPending: entries ? entries.filter(aiPending).length : null,
   };
+}
+
+export type RemediationRow = {
+  key: string;
+  title: string;
+  /** 是正が要る理由の表示名 (知らない値はキューの値のまま) */
+  reason: string;
+  /** キューが記録した直近の表示回数と平均順位。記録が無ければ null */
+  impressions: number | null;
+  position: number | null;
+};
+
+/**
+ * AI 解説の是正待ち (status が needs-regen) を、検索で見られている回数の多い順に limit 件選ぶ。
+ * 表示回数が同じなら key の順。表示回数の記録が無いものは最後に回す (0 とは区別して null のまま残す)。
+ */
+export function remediationRows(entries: AiEntry[], titleOf: (key: string) => string | undefined, limit: number): RemediationRow[] {
+  return entries
+    .filter(aiPending)
+    .map((e) => ({
+      key: e.rankingKey,
+      title: titleOf(e.rankingKey) ?? e.rankingKey,
+      reason: aiLabel(e),
+      impressions: typeof e.impressions === "number" ? e.impressions : null,
+      position: typeof e.position === "number" ? e.position : null,
+    }))
+    .sort((a, b) => (b.impressions ?? -1) - (a.impressions ?? -1) || a.key.localeCompare(b.key))
+    .slice(0, limit);
 }

@@ -2,8 +2,11 @@ import Link from "next/link";
 
 import { DataGrid, PanelCard, StatCard, StatusBadge, type GridColumn, type GridRow } from "@/components/admin-ui";
 import { ErrorNote, PageHeading } from "@/components/ops/primitives";
-import { Grid, Stack } from "@/components/layout-primitives";
+import { Grid, Section, Stack } from "@/components/layout-primitives";
+import { NextActions } from "@/components/site/next-actions";
+import { ThemeDetail } from "@/components/site/theme-detail";
 import { localSiteHref } from "@/lib/local-site";
+import { candidatesOf, searchGrowth } from "@/lib/server/search-growth";
 import { isCandidate, LIFECYCLE_LABEL, type ThemeRowData } from "@/lib/theme-board";
 import { themeBoard } from "@/lib/server/theme-board";
 import { hasError } from "@/lib/server/state-io";
@@ -11,7 +14,7 @@ import { hasError } from "@/lib/server/state-io";
 export const dynamic = "force-dynamic";
 export const metadata = { title: "テーマ — stats47 admin" };
 
-const LINK = "font-medium underline-offset-4 hover:underline";
+const NEXT_ACTIONS_LIMIT = 20;
 const UNKNOWN_LIFECYCLE = "unknown";
 
 const THEME_COLUMNS: GridColumn[] = [
@@ -36,10 +39,8 @@ function toThemeRow(r: ThemeRowData): GridRow {
     search: `${r.title} ${r.key}`,
     sort: [r.title, lifecycle, r.clicks, r.impressions, quality, r.audit?.errorCount ?? null, r.audit?.warnCount ?? null],
     cells: [
-      // テーマは公開サイトのページ。管理画面に /themes は無いので、ローカルの公開サイトで開く
-      <a key="title" className={LINK} href={localSiteHref(r.href)} target="_blank" rel="noreferrer">
-        {r.title}
-      </a>,
+      // 題名を押すと詳細が開く。公開サイトのページ (管理画面に /themes は無い) へのリンクも詳細の中に置く
+      <ThemeDetail key="title" themeKey={r.key} title={r.title} siteHref={localSiteHref(r.href)} detail={r.detail} audit={r.audit} />,
       r.lifecycle === null ? (
         "—"
       ) : (
@@ -74,6 +75,7 @@ export default function ThemesPage() {
     );
   }
   const { summary } = board;
+  const growth = searchGrowth();
   const lifecycles = [...new Set(board.rows.map((r) => r.lifecycle ?? UNKNOWN_LIFECYCLE))];
   return (
     <>
@@ -87,6 +89,14 @@ export default function ThemesPage() {
           <StatCard label="改善中" value={summary.improve} />
           <StatCard label="統合・分割などの候補" value={summary.candidates} sub="人の判断を待つ" />
         </Grid>
+        <Section title="次にやること" note={!hasError(growth) && growth.stale ? `候補が古い (${growth.generatedAt.slice(0, 10)} 作成)。週次の取得が止まっていないか確かめる。` : undefined}>
+          <p className="m-0 text-sm text-muted-foreground">検索の実績から、手を入れると流入が増えそうなページ。</p>
+          {hasError(growth) ? (
+            <ErrorNote error={growth.error} />
+          ) : (
+            <NextActions rows={candidatesOf(growth, "theme", NEXT_ACTIONS_LIMIT)} titles={Object.fromEntries(board.rows.map((r) => [r.key, r.title]))} />
+          )}
+        </Section>
         <PanelCard title="テーマの一覧" description={`検索の実績は全ルート込みの直近 28 日${board.gscWeek ? ` (${board.gscWeek} まで)` : ""}。`}>
           <DataGrid
             columns={THEME_COLUMNS}

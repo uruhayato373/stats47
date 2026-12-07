@@ -1,16 +1,21 @@
 import Link from "next/link";
 
-import { DataGrid, StatCard, StatusBadge, type GridColumn, type GridRow } from "@/components/admin-ui";
+import { Cell, DataGrid, DataTable, Row, StatCard, StatusBadge, type GridColumn, type GridRow } from "@/components/admin-ui";
 import { ErrorNote, PageHeading } from "@/components/ops/primitives";
-import { Grid, Stack } from "@/components/layout-primitives";
+import { Grid, Section, Stack } from "@/components/layout-primitives";
+import { NextActions } from "@/components/site/next-actions";
 import { aiLabel, aiPending, type RankingRowData } from "@/lib/ranking-board";
 import { rankingBoard } from "@/lib/server/ranking-board";
+import { candidatesOf, searchGrowth } from "@/lib/server/search-growth";
 import { hasError } from "@/lib/server/state-io";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "ランキング — stats47 admin" };
 
 const LINK = "font-medium underline-offset-4 hover:underline";
+const NEXT_ACTIONS_LIMIT = 20;
+
+const num = (v: number | null) => (v == null ? "—" : v.toLocaleString("ja-JP"));
 
 const METRIC_COLUMNS: GridColumn[] = [
   { id: "title", header: "ランキング", sortable: true },
@@ -67,6 +72,7 @@ export default function RankingsPage() {
     );
   }
   const { summary } = board;
+  const growth = searchGrowth();
   return (
     <>
       <PageHeading title="ランキング" source="ページ索引 + external + GSC + AI 解説の是正キュー">
@@ -81,6 +87,33 @@ export default function RankingsPage() {
         </Grid>
         {board.gscError ? <ErrorNote error={`GSC: ${board.gscError}`} /> : null}
         {board.aiError ? <ErrorNote error={`AI 解説の是正キュー: ${board.aiError}`} /> : null}
+        <Section title="次にやること" note={!hasError(growth) && growth.stale ? `候補が古い (${growth.generatedAt.slice(0, 10)} 作成)。週次の取得が止まっていないか確かめる。` : undefined}>
+          <p className="m-0 text-sm text-muted-foreground">検索の実績から、手を入れると流入が増えそうなページ。</p>
+          {hasError(growth) ? (
+            <ErrorNote error={growth.error} />
+          ) : (
+            <NextActions rows={candidatesOf(growth, "ranking", NEXT_ACTIONS_LIMIT)} titles={Object.fromEntries(board.rows.map((r) => [r.key, r.title]))} />
+          )}
+        </Section>
+        {board.remediation.length ? (
+          <Section title="AI 解説の是正待ち">
+            <p className="m-0 text-sm text-muted-foreground">AI 解説の作り直しが要る指標を、検索で表示された回数の多い順に出す。</p>
+            <DataTable columns={["指標", "理由", "表示回数", "順位"]}>
+              {board.remediation.map((r) => (
+                <Row key={r.key}>
+                  <Cell>
+                    <Link className={LINK} href={`/site/rankings/${encodeURIComponent(r.key)}`}>
+                      {r.title}
+                    </Link>
+                  </Cell>
+                  <Cell nowrap>{r.reason}</Cell>
+                  <Cell nowrap>{num(r.impressions)}</Cell>
+                  <Cell nowrap>{r.position == null ? "—" : r.position.toFixed(1)}</Cell>
+                </Row>
+              ))}
+            </DataTable>
+          </Section>
+        ) : null}
         <DataGrid
           columns={METRIC_COLUMNS}
           rows={board.rows.map(toMetricRow)}

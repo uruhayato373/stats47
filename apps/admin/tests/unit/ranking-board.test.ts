@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import { buildMetricRows } from "@/lib/reference-metrics";
-import { aiLabel, aiPending, buildRankingRows, summarizeRankings, type AiEntry } from "@/lib/ranking-board";
+import { aiLabel, aiPending, buildRankingRows, remediationRows, summarizeRankings, type AiEntry } from "@/lib/ranking-board";
 
 /**
  * ランキング管理画面が守る意図:
@@ -56,5 +56,36 @@ describe("buildRankingRows", () => {
 
   it("GSC や是正キューが読めなかったときは 0 でなく null にする", () => {
     expect(summarizeRankings(rows, null, false)).toMatchObject({ withClicks: null, aiPending: null });
+  });
+});
+
+describe("remediationRows", () => {
+  const e = (rankingKey: string, status: string, reason: string, impressions?: number | null, position?: number | null): AiEntry => ({ rankingKey, status, reason, impressions, position });
+  const queue = [
+    e("done-1", "done", "ok", 9999, 1),
+    e("low", "needs-regen", "missing", 10, 20.5),
+    e("high", "needs-regen", "stale-year", 500, 4.2),
+    e("none", "needs-regen", "missing", null, null),
+    e("tie-b", "needs-regen", "missing", 50, 3),
+    e("tie-a", "needs-regen", "odd-reason", 50, 3),
+  ];
+
+  it("是正待ち (needs-regen) だけを、表示回数の多い順に選ぶ。最新のものは表示回数が多くても入れない", () => {
+    expect(remediationRows(queue, () => undefined, 10).map((r) => r.key)).toEqual(["high", "tie-a", "tie-b", "low", "none"]);
+  });
+
+  it("表示回数が同じなら key の順、記録の無いものは 0 より後ろに回し null のまま残す", () => {
+    const rows = remediationRows(queue, () => undefined, 10);
+    expect(rows.at(-1)).toMatchObject({ key: "none", impressions: null, position: null });
+  });
+
+  it("理由は日本語の表示名にし、知らない値はそのまま出す", () => {
+    const byKey = Object.fromEntries(remediationRows(queue, () => undefined, 10).map((r) => [r.key, r.reason]));
+    expect(byKey).toMatchObject({ high: "年が古い", low: "未生成", "tie-a": "odd-reason" });
+  });
+
+  it("題名は渡した対応から引き、無い指標は key を出す。件数は limit で切る", () => {
+    const rows = remediationRows(queue, (k) => (k === "high" ? "高い指標" : undefined), 2);
+    expect(rows.map((r) => r.title)).toEqual(["高い指標", "tie-a"]);
   });
 });

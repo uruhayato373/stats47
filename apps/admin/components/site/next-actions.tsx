@@ -113,6 +113,8 @@ export function NextActions({
         <Row key={r.id}>
           <Cell>
             <CandidateDetail row={r} title={titles[r.key] ?? r.url} />
+            {/* 県別のページは題名がテーマ名と同じになるので、どの県のページかを URL で区別する */}
+            {titles[r.key] && r.url.startsWith("/areas/") ? <span className="ml-2 text-xs text-muted-foreground">{r.url}</span> : null}
           </Cell>
           {showArea ? <Cell nowrap>{AREA_TEXT[r.area]}</Cell> : null}
           <Cell nowrap>{r.typeLabel}</Cell>

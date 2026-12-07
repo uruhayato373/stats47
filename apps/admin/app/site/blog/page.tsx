@@ -2,16 +2,20 @@ import Link from "next/link";
 
 import { DataGrid, DataTable, PanelCard, StatCard, StatusBadge, Cell, Row, type GridColumn, type GridRow } from "@/components/admin-ui";
 import { ErrorNote, PageHeading } from "@/components/ops/primitives";
-import { Grid, Stack } from "@/components/layout-primitives";
+import { Grid, Section, Stack } from "@/components/layout-primitives";
+import { NextActions } from "@/components/site/next-actions";
 import { buildBlogRows, currentMonthJst, monthCount, monthlyTarget, STATUS_LABEL, UNCLASSIFIED_TYPE, type BlogRowData } from "@/lib/blog-board";
 import { openFitItems, type FitItem, type FitProposal } from "@/lib/content-coverage";
 import { blogBoard } from "@/lib/server/blog-board";
 import { typeFitReview } from "@/lib/server/content-coverage";
 import { gscPages } from "@/lib/server/gsc-pages";
+import { candidatesOf, searchGrowth } from "@/lib/server/search-growth";
 import { hasError } from "@/lib/server/state-io";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "ブログ — stats47 admin" };
+
+const NEXT_ACTIONS_LIMIT = 20;
 
 const FIT_LABEL: Record<FitProposal, string> = { rewrite: "書き直し", merge: "統合", retire: "撤去" };
 const FIT_COLUMNS: GridColumn[] = [
@@ -74,6 +78,7 @@ export default async function BlogPage({ searchParams }: { searchParams: Promise
   const board = blogBoard();
   const gsc = gscPages();
   const review = typeFitReview();
+  const growth = searchGrowth();
 
   if (hasError(board)) {
     return (
@@ -91,6 +96,8 @@ export default async function BlogPage({ searchParams }: { searchParams: Promise
   // DataGrid は絞り込みの初期値を受け取れないので、型の指定はサーバー側で行を絞って表す
   const only = typeParam && typeIds.includes(typeParam) ? typeParam : null;
   const rows = only ? allRows.filter((r) => r.type === only) : allRows;
+
+  const nextRows = hasError(growth) ? [] : candidatesOf(growth, "blog", NEXT_ACTIONS_LIMIT);
 
   const published = board.articles.filter((a) => a.status === "published").length;
   const thisMonth = monthCount(board.articles, currentMonthJst());
@@ -112,6 +119,19 @@ export default async function BlogPage({ searchParams }: { searchParams: Promise
           <StatCard label="待ち行列の残り" value={board.queue.pending ?? "—"} />
           <StatCard label="送り箱の下書き" value={board.drafts.length} />
         </Grid>
+
+        <Section title="次にやること" note={!hasError(growth) && growth.stale ? `候補が古い (${growth.generatedAt.slice(0, 10)} 作成)。週次の取得が止まっていないか確かめる。` : undefined}>
+          <p className="m-0 text-sm text-muted-foreground">検索の実績から、手を入れると流入が増えそうなページ。</p>
+          {hasError(growth) ? (
+            <ErrorNote error={growth.error} />
+          ) : (
+            <NextActions
+              rows={nextRows}
+              titles={Object.fromEntries(board.articles.map((a) => [a.slug, a.title]))}
+              extra={{ label: "型", values: Object.fromEntries(nextRows.map((r) => [r.key, typeTitle(board.typeBySlug.get(r.key) ?? UNCLASSIFIED_TYPE)])) }}
+            />
+          )}
+        </Section>
 
         <PanelCard title="待ち行列" description="次に書く題材の上位。優先度の高い順。">
           <DataTable columns={["題材", "型", "レーン"]}>
