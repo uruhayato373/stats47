@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "marriages",
+  "year": "2023",
+  "unit": "組",
+  "label": "婚姻件数",
+  "readerLabel": "婚姻件数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/marriages/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug marriages-prefecture-gap --keys marriages --data-name marriages-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-07T10:42:13.658Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

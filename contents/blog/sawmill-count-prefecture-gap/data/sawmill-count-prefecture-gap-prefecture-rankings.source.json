@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sawmill-count",
+  "year": "2024",
+  "unit": "工場",
+  "label": "製材工場数",
+  "readerLabel": "製材工場数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/sawmill-count/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sawmill-count-prefecture-gap --keys sawmill-count --data-name sawmill-count-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-07T10:42:51.603Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "volunteer-activity-annual-participation-rate-15plus",
+  "year": "2021",
+  "unit": "％",
+  "label": "ボランティア活動の年間行動者率",
+  "readerLabel": "ボランティア活動をした人の割合",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/volunteer-activity-annual-participation-rate-15plus/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug volunteer-activity-annual-participation-rate-prefecture-gap --keys volunteer-activity-annual-participation-rate-15plus --with-map",
+  "fetchedAt": "2026-12-07T10:42:38.793Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

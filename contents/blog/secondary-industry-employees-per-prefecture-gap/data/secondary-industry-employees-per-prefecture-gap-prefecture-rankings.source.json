@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "secondary-industry-employees-per-establishment-census",
+  "year": "2006",
+  "unit": "人",
+  "label": "第2次産業従業者数",
+  "readerLabel": "第2次産業従業者数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/secondary-industry-employees-per-establishment-census/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug secondary-industry-employees-per-prefecture-gap --keys secondary-industry-employees-per-establishment-census --data-name secondary-industry-employees-per-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-07T10:41:59.123Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

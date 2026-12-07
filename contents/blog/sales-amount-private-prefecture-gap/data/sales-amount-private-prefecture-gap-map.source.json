@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sales-amount-private",
+  "year": "2020",
+  "unit": "百万円",
+  "label": "売上金額",
+  "readerLabel": "売上金額",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/sales-amount-private/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sales-amount-private-prefecture-gap --keys sales-amount-private --with-map",
+  "fetchedAt": "2026-12-07T10:42:11.890Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

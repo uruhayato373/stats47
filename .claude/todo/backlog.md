@@ -43,7 +43,9 @@ updated: 2026-11-01
 - **認知症の記事 (`dementia-death-rate-prefecture-gap`) の背景が作れない**: 同じ指示文で 2 回とも人の頭の横顔のパズルになった。指示文の生成 (`blog-fullbleed-background.ts`) に頭・顔の形を禁じる行を足してから作り直す。下書きは送り箱に残してある (公開待ちにしていない)。
 - **指示文が禁じる生魚が出る**: `marine-fishery-catch-prefecture-gap` は「生魚を出さない」指示なのに 2 回とも刺身の海鮮丼になった。1 回目の絵で公開待ちにした。
 - **絵が似通う**: 「大小の器」の構図が多く、`japanese-population` と `population-density-per-km2-inhabitable-area` はどちらも大小の茶碗のご飯、`mothers-age-at-first-birth` と `crude-birth-rate` はどちらも赤ちゃんの靴。記事ごとに見分けられる絵という決まり (`generate-blog-images` SKILL) に届いていない。
-- **完了条件**: 上の 4 点を直し、認知症の記事を公開待ちにする。
+- **同じ依頼の文面では通らない記事が 5 本ある (2026-12-07 の 38 本の量産)**: 3 回作っても、`amusement-industry-establishments` は実在のゲーム機に似たコントローラー、`foreign-employing-establishment-count` は禁止しているはずの地球儀、`information-private-establishments` は実在の製品に似た形か文字の入ったキー、`pm25-compliant-general-station-count` と `subsidy-expenses-prefecture` は題と関係の薄い絵になった (いずれも末尾 `-prefecture-gap`)。依頼の文面に題材を指定する手段が無く、取り込みは文面の hash と一致する画像しか受け付けないため、指示文の生成 (`blog-fullbleed-background.ts`) を直すまで作れない。5 本の下書きは送り箱に残してある (公開待ちにしていない)。似た構図の重なりも続いている (`bonus-admin-prefecture` と `sales-amount-private` がどちらもギフト箱)。
+- **待ち行列の移動の流れ (G 型) の題材が書けない**: `migration-13000` などは指標 `population-migration-inter-prefecture` を使うが、R2 の `app/ranking/population-migration-inter-prefecture/values.json` が 404 で、量産の準備で落ちた。待ち行列の書けない題材の除外 (`build-topic-queue.mjs` の gap-filter) は単一指標の題材にしか効いていない。
+- **完了条件**: 上の 6 点を直し、認知症の記事と上の 5 本を公開待ちにする。
 
 ### [ADSENSE-AUTOADS-TOP-CLS-01] スマホで自動広告がページの最上部に後から差し込まれ、本文が 432px 下がる (CLS 0.44)
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-12-06] [領域:広告] [待ち:ログイン]

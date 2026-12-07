@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "bonus-admin-prefecture",
+  "year": "2024",
+  "unit": "円",
+  "label": "一般行政職 期末・勤勉手当（ボーナス）",
+  "readerLabel": "一般行政職期末・勤勉手当（ボーナス）",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/bonus-admin-prefecture/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bonus-admin-prefecture-prefecture-gap --keys bonus-admin-prefecture --with-map",
+  "fetchedAt": "2026-12-07T10:42:42.337Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "study-participation-rate-arts-culture",
+  "year": "2021",
+  "unit": "％",
+  "label": "芸術・文化の行動者率",
+  "readerLabel": "芸術・文化をした人の割合",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/study-participation-rate-arts-culture/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug study-participation-rate-arts-culture-prefecture-gap --keys study-participation-rate-arts-culture --data-name study-participation-rate-arts-culture-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-07T10:42:53.448Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "marriages",
+  "year": "2023",
+  "unit": "組",
+  "label": "婚姻件数",
+  "readerLabel": "婚姻件数",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/marriages/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug marriages-prefecture-gap --keys marriages --with-map",
+  "fetchedAt": "2026-12-07T10:42:13.658Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hobby-participation-rate-knitting",
+  "year": "2021",
+  "unit": "％",
+  "label": "編み物・手芸の行動者率",
+  "readerLabel": "編み物・手芸をした人の割合",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/hobby-participation-rate-knitting/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hobby-participation-rate-knitting-prefecture-gap --keys hobby-participation-rate-knitting --with-map",
+  "fetchedAt": "2026-12-07T10:42:08.133Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-07T10:21:43.804Z",
+  "generatedAt": "2026-12-07T10:41:34.933Z",
   "gscWeek": "2026-W48",
   "scoring": "combined = 0.35*queryGap + 0.25*seasonality + 0.20*surprise + 0.20*competitionGap; lane: must-write (imp>=300) > opportunity; source=correlation は must-write にせず最後に並べる",
   "summary": {
-    "total": 213,
-    "pending": 61,
+    "total": 242,
+    "pending": 58,
     "inProgress": 1,
-    "done": 151,
+    "done": 183,
     "mustWritePending": 1,
     "byArchetype": {
-      "A": 11,
+      "A": 8,
       "G": 15,
       "F": 15,
       "D2": 1,
@@ -678,9 +678,10 @@
       "combinedScore": 0.542,
       "lane": "opportunity",
       "status": "done",
-      "priority": 17,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "gini-coefficient-disposable-income-prefecture-gap"
+      "published_slug": "gini-coefficient-disposable-income-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "migration-17000",
@@ -731,7 +732,7 @@
       "combinedScore": 0.445,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 18
+      "priority": 17
     },
     {
       "topicKey": "finance-gap-04000",
@@ -754,7 +755,7 @@
       "combinedScore": 0.377,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 19
+      "priority": 18
     },
     {
       "topicKey": "finance-gap-14000",
@@ -803,7 +804,7 @@
       "combinedScore": 0.359,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 20
+      "priority": 19
     },
     {
       "topicKey": "finance-gap-39000",
@@ -852,7 +853,7 @@
       "combinedScore": 0.357,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 21
+      "priority": 20
     },
     {
       "topicKey": "finance-gap-22000",
@@ -875,7 +876,7 @@
       "combinedScore": 0.35,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 22
+      "priority": 21
     },
     {
       "topicKey": "finance-gap-27000",
@@ -898,7 +899,7 @@
       "combinedScore": 0.344,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 23
+      "priority": 22
     },
     {
       "topicKey": "finance-gap-10000",
@@ -921,7 +922,7 @@
       "combinedScore": 0.339,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 24
+      "priority": 23
     },
     {
       "topicKey": "finance-gap-28000",
@@ -944,7 +945,7 @@
       "combinedScore": 0.339,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 25
+      "priority": 24
     },
     {
       "topicKey": "finance-gap-44000",
@@ -967,7 +968,7 @@
       "combinedScore": 0.331,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 26
+      "priority": 25
     },
     {
       "topicKey": "finance-gap-30000",
@@ -990,7 +991,7 @@
       "combinedScore": 0.328,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 27
+      "priority": 26
     },
     {
       "topicKey": "finance-gap-34000",
@@ -1013,7 +1014,7 @@
       "combinedScore": 0.328,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 28
+      "priority": 27
     },
     {
       "topicKey": "finance-gap-15000",
@@ -1062,7 +1063,7 @@
       "combinedScore": 0.325,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 29
+      "priority": 28
     },
     {
       "topicKey": "finance-gap-42000",
@@ -1085,7 +1086,7 @@
       "combinedScore": 0.325,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 30
+      "priority": 29
     },
     {
       "topicKey": "finance-gap-46000",
@@ -1108,7 +1109,7 @@
       "combinedScore": 0.325,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 31
+      "priority": 30
     },
     {
       "topicKey": "finance-gap-47000",
@@ -1161,9 +1162,10 @@
       "combinedScore": 0.322,
       "lane": "opportunity",
       "status": "done",
-      "priority": 32,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "child-consultation-center-cases-prefecture-gap"
+      "published_slug": "child-consultation-center-cases-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-population-density-per-km2-inhabitable-area",
@@ -1190,9 +1192,10 @@
       "combinedScore": 0.322,
       "lane": "opportunity",
       "status": "done",
-      "priority": 33,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "population-density-per-km2-inhabitable-area-prefecture-gap"
+      "published_slug": "population-density-per-km2-inhabitable-area-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "finance-gap-05000",
@@ -1215,7 +1218,7 @@
       "combinedScore": 0.321,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 34
+      "priority": 31
     },
     {
       "topicKey": "finance-gap-20000",
@@ -1268,9 +1271,10 @@
       "combinedScore": 0.319,
       "lane": "opportunity",
       "status": "done",
-      "priority": 35,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "young-population-ratio-prefecture-gap"
+      "published_slug": "young-population-ratio-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-marine-fishery-catch",
@@ -1297,9 +1301,10 @@
       "combinedScore": 0.316,
       "lane": "opportunity",
       "status": "done",
-      "priority": 36,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "marine-fishery-catch-prefecture-gap"
+      "published_slug": "marine-fishery-catch-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-theft-offenses-recognized",
@@ -1326,9 +1331,10 @@
       "combinedScore": 0.314,
       "lane": "opportunity",
       "status": "done",
-      "priority": 37,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "theft-offenses-recognized-prefecture-gap"
+      "published_slug": "theft-offenses-recognized-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-municipal-general-administration-staff",
@@ -1355,9 +1361,10 @@
       "combinedScore": 0.311,
       "lane": "opportunity",
       "status": "done",
-      "priority": 38,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "municipal-general-administration-staff-prefecture-gap"
+      "published_slug": "municipal-general-administration-staff-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-hobby-participation-rate-video-games",
@@ -1384,9 +1391,10 @@
       "combinedScore": 0.309,
       "lane": "opportunity",
       "status": "done",
-      "priority": 39,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "hobby-participation-rate-video-games-prefecture-gap"
+      "published_slug": "hobby-participation-rate-video-games-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "finance-gap-16000",
@@ -1439,9 +1447,10 @@
       "combinedScore": 0.308,
       "lane": "opportunity",
       "status": "done",
-      "priority": 40,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "child-abuse-consultation-cases-prefecture-gap"
+      "published_slug": "child-abuse-consultation-cases-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-crude-birth-rate",
@@ -1468,9 +1477,10 @@
       "combinedScore": 0.308,
       "lane": "opportunity",
       "status": "done",
-      "priority": 41,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "crude-birth-rate-prefecture-gap"
+      "published_slug": "crude-birth-rate-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-voter-turnout-mayor",
@@ -1497,9 +1507,10 @@
       "combinedScore": 0.307,
       "lane": "opportunity",
       "status": "done",
-      "priority": 42,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "voter-turnout-mayor-prefecture-gap"
+      "published_slug": "voter-turnout-mayor-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-railway-passengers",
@@ -1526,9 +1537,10 @@
       "combinedScore": 0.307,
       "lane": "opportunity",
       "status": "done",
-      "priority": 43,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "railway-passengers-prefecture-gap"
+      "published_slug": "railway-passengers-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-laspeyres-index-prefecture",
@@ -1555,9 +1567,10 @@
       "combinedScore": 0.307,
       "lane": "opportunity",
       "status": "done",
-      "priority": 44,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "laspeyres-index-prefecture-prefecture-gap"
+      "published_slug": "laspeyres-index-prefecture-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-japanese-population",
@@ -1584,9 +1597,10 @@
       "combinedScore": 0.307,
       "lane": "opportunity",
       "status": "done",
-      "priority": 45,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "japanese-population-prefecture-gap"
+      "published_slug": "japanese-population-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-ordinary-construction-expenses-prefecture",
@@ -1613,9 +1627,10 @@
       "combinedScore": 0.305,
       "lane": "opportunity",
       "status": "done",
-      "priority": 46,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "ordinary-construction-expenses-prefecture-prefecture-gap"
+      "published_slug": "ordinary-construction-expenses-prefecture-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-employed-people-ratio-tertiary",
@@ -1642,9 +1657,10 @@
       "combinedScore": 0.304,
       "lane": "opportunity",
       "status": "done",
-      "priority": 47,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "employed-people-ratio-tertiary-prefecture-gap"
+      "published_slug": "employed-people-ratio-tertiary-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-mothers-age-at-first-birth",
@@ -1671,9 +1687,10 @@
       "combinedScore": 0.302,
       "lane": "opportunity",
       "status": "done",
-      "priority": 48,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "mothers-age-at-first-birth-prefecture-gap"
+      "published_slug": "mothers-age-at-first-birth-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-hobby-participation-rate-calligraphy",
@@ -1700,9 +1717,10 @@
       "combinedScore": 0.301,
       "lane": "opportunity",
       "status": "done",
-      "priority": 49,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "hobby-participation-rate-calligraphy-prefecture-gap"
+      "published_slug": "hobby-participation-rate-calligraphy-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-pharmaceutical-sales-count",
@@ -1729,9 +1747,10 @@
       "combinedScore": 0.301,
       "lane": "opportunity",
       "status": "done",
-      "priority": 50,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "pharmaceutical-sales-count-prefecture-gap"
+      "published_slug": "pharmaceutical-sales-count-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-beef-cattle-count",
@@ -1758,9 +1777,10 @@
       "combinedScore": 0.301,
       "lane": "opportunity",
       "status": "done",
-      "priority": 51,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "beef-cattle-count-prefecture-gap"
+      "published_slug": "beef-cattle-count-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-restaurant-count-per-1000",
@@ -1786,8 +1806,10 @@
       "suggestedTitle": "飲食店が多い県はどこ",
       "combinedScore": 0.3,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 52
+      "status": "done",
+      "priority": 32,
+      "done_at": "2026-12-07",
+      "published_slug": "restaurant-count-per-1000-prefecture-gap"
     },
     {
       "topicKey": "gap-sewage-flush-toilet-population",
@@ -1814,9 +1836,10 @@
       "combinedScore": 0.298,
       "lane": "opportunity",
       "status": "done",
-      "priority": 53,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "sewage-flush-toilet-population-prefecture-gap"
+      "published_slug": "sewage-flush-toilet-population-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-sports-participation-rate-tennis",
@@ -1843,9 +1866,10 @@
       "combinedScore": 0.298,
       "lane": "opportunity",
       "status": "done",
-      "priority": 54,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "sports-participation-rate-tennis-prefecture-gap"
+      "published_slug": "sports-participation-rate-tennis-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-hobby-participation-rate-reading",
@@ -1872,9 +1896,10 @@
       "combinedScore": 0.297,
       "lane": "opportunity",
       "status": "done",
-      "priority": 55,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "hobby-participation-rate-reading-prefecture-gap"
+      "published_slug": "hobby-participation-rate-reading-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-dementia-death-rate",
@@ -1901,7 +1926,7 @@
       "combinedScore": 0.297,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 56
+      "priority": 33
     },
     {
       "topicKey": "gap-annual-minimum-relative-humidity",
@@ -1928,9 +1953,10 @@
       "combinedScore": 0.296,
       "lane": "opportunity",
       "status": "done",
-      "priority": 57,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "annual-minimum-relative-humidity-prefecture-gap"
+      "published_slug": "annual-minimum-relative-humidity-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-drug-enforcement-arrest-count",
@@ -1957,9 +1983,10 @@
       "combinedScore": 0.295,
       "lane": "opportunity",
       "status": "done",
-      "priority": 58,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "drug-enforcement-arrest-count-prefecture-gap"
+      "published_slug": "drug-enforcement-arrest-count-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-meal-avg-time-male",
@@ -1986,9 +2013,10 @@
       "combinedScore": 0.293,
       "lane": "opportunity",
       "status": "done",
-      "priority": 59,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "meal-avg-time-male-prefecture-gap"
+      "published_slug": "meal-avg-time-male-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-high-school-club-per100-rugby-male",
@@ -2015,9 +2043,10 @@
       "combinedScore": 0.292,
       "lane": "opportunity",
       "status": "done",
-      "priority": 60,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "high-school-club-per100-rugby-male-prefecture-gap"
+      "published_slug": "high-school-club-per100-rugby-male-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-serious-crime-per-100k",
@@ -2044,9 +2073,10 @@
       "combinedScore": 0.291,
       "lane": "opportunity",
       "status": "done",
-      "priority": 61,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "serious-crime-per-100k-prefecture-gap"
+      "published_slug": "serious-crime-per-100k-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-infant-deaths",
@@ -2073,9 +2103,10 @@
       "combinedScore": 0.29,
       "lane": "opportunity",
       "status": "done",
-      "priority": 62,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "infant-deaths-prefecture-gap"
+      "published_slug": "infant-deaths-prefecture-gap",
+      "measured": null
     },
     {
       "topicKey": "gap-disabled-employment-rate",
@@ -2101,8 +2132,10 @@
       "suggestedTitle": "障害者就職が多い県はどこ",
       "combinedScore": 0.289,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 63
+      "status": "done",
+      "priority": 34,
+      "done_at": "2026-12-07",
+      "published_slug": "disabled-employment-rate-prefecture-gap"
     },
     {
       "topicKey": "gap-patent-application-count",
@@ -2128,8 +2161,10 @@
       "suggestedTitle": "特許出願件が多い県はどこ",
       "combinedScore": 0.289,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 64
+      "status": "done",
+      "priority": 35,
+      "done_at": "2026-12-07",
+      "published_slug": "patent-application-count-prefecture-gap"
     },
     {
       "topicKey": "gap-specialized-school-count",
@@ -2155,8 +2190,10 @@
       "suggestedTitle": "専修学校が多い県はどこ",
       "combinedScore": 0.289,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 65
+      "status": "done",
+      "priority": 36,
+      "done_at": "2026-12-07",
+      "published_slug": "specialized-school-count-prefecture-gap"
     },
     {
       "topicKey": "gap-marriages",
@@ -2182,8 +2219,10 @@
       "suggestedTitle": "婚姻件が多い県はどこ",
       "combinedScore": 0.289,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 66
+      "status": "done",
+      "priority": 37,
+      "done_at": "2026-12-07",
+      "published_slug": "marriages-prefecture-gap"
     },
     {
       "topicKey": "gap-pm25-compliant-general-station-count",
@@ -2210,7 +2249,7 @@
       "combinedScore": 0.288,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 67
+      "priority": 38
     },
     {
       "topicKey": "gap-specialized-school-students",
@@ -2236,8 +2275,10 @@
       "suggestedTitle": "専修学校生徒が多い県はどこ",
       "combinedScore": 0.288,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 68
+      "status": "done",
+      "priority": 39,
+      "done_at": "2026-12-07",
+      "published_slug": "specialized-school-students-prefecture-gap"
     },
     {
       "topicKey": "gap-bonus-admin-prefecture",
@@ -2263,8 +2304,10 @@
       "suggestedTitle": "一般行政職 期末が多い県はどこ",
       "combinedScore": 0.288,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 69
+      "status": "done",
+      "priority": 40,
+      "done_at": "2026-12-07",
+      "published_slug": "bonus-admin-prefecture-prefecture-gap"
     },
     {
       "topicKey": "gap-business-opening-rate",
@@ -2290,8 +2333,211 @@
       "suggestedTitle": "開業が多い県はどこ",
       "combinedScore": 0.287,
       "lane": "opportunity",
+      "status": "done",
+      "priority": 41,
+      "done_at": "2026-12-07",
+      "published_slug": "business-opening-rate-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-health-checkup-breakfast-skipping-rate",
+      "archetype": "A",
+      "metricKeys": [
+        "health-checkup-breakfast-skipping-rate"
+      ],
+      "label": "朝食欠食が週3回以上の割合",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5335939536757585,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 118,
+        "gscClicks": 11,
+        "gscPosition": 4.61,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/health-checkup-breakfast-skipping-rate"
+      },
+      "suggestedTitle": "朝食欠食が週3回以上のが多い県はどこ",
+      "combinedScore": 0.287,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 42,
+      "done_at": "2026-12-07",
+      "published_slug": "health-checkup-breakfast-skipping-rate-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-new-owner-occupied-starts",
+      "archetype": "A",
+      "metricKeys": [
+        "new-owner-occupied-starts"
+      ],
+      "label": "着工新設持家数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5335939536757585,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 118,
+        "gscClicks": 6,
+        "gscPosition": 6.32,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/new-owner-occupied-starts"
+      },
+      "suggestedTitle": "着工新設持家が多い県はどこ",
+      "combinedScore": 0.287,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 43,
+      "done_at": "2026-12-07",
+      "published_slug": "new-owner-occupied-starts-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-tertiary-industry-establishment-ratio-census",
+      "archetype": "A",
+      "metricKeys": [
+        "tertiary-industry-establishment-ratio-census"
+      ],
+      "label": "第3次産業事業所数構成比",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.534528277183714,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 119,
+        "gscClicks": 3,
+        "gscPosition": 7.82,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/tertiary-industry-establishment-ratio-census"
+      },
+      "suggestedTitle": "第3次産業事業所数構成比が多い県はどこ",
+      "combinedScore": 0.287,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 44,
+      "done_at": "2026-12-07",
+      "published_slug": "tertiary-industry-establishment-ratio-census-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-census-population-change-rate-5y",
+      "archetype": "A",
+      "metricKeys": [
+        "census-population-change-rate-5y"
+      ],
+      "label": "5年間の人口増減率",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5354548468802393,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 120,
+        "gscClicks": 3,
+        "gscPosition": 5,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/census-population-change-rate-5y"
+      },
+      "suggestedTitle": "5年間の人口増減が多い県はどこ",
+      "combinedScore": 0.287,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 45,
+      "done_at": "2026-12-07",
+      "published_slug": "census-population-change-rate-5y-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-secondary-industry-employees-per-establishment-census",
+      "archetype": "A",
+      "metricKeys": [
+        "secondary-industry-employees-per-establishment-census"
+      ],
+      "label": "第2次産業従業者数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5354548468802393,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 120,
+        "gscClicks": 2,
+        "gscPosition": 8.88,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/secondary-industry-employees-per-establishment-census"
+      },
+      "suggestedTitle": "第2次産業従業者が多い県はどこ",
+      "combinedScore": 0.287,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 46,
+      "done_at": "2026-12-07",
+      "published_slug": "secondary-industry-employees-per-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-amusement-industry-establishments",
+      "archetype": "A",
+      "metricKeys": [
+        "amusement-industry-establishments"
+      ],
+      "label": "娯楽業の事業所数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5278176134977876,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 112,
+        "gscClicks": 7,
+        "gscPosition": 6.32,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/amusement-industry-establishments"
+      },
+      "suggestedTitle": "娯楽業の事業所が多い県はどこ",
+      "combinedScore": 0.285,
+      "lane": "opportunity",
       "status": "pending",
-      "priority": 70
+      "priority": 47
+    },
+    {
+      "topicKey": "gap-treatment-rate-asthma-outpatient",
+      "archetype": "A",
+      "metricKeys": [
+        "treatment-rate-asthma-outpatient"
+      ],
+      "label": "喘息の受療率（外来）",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5288013291798055,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 113,
+        "gscClicks": 5,
+        "gscPosition": 4.5,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/treatment-rate-asthma-outpatient"
+      },
+      "suggestedTitle": "喘息の受療が多い県はどこ",
+      "combinedScore": 0.285,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 48,
+      "done_at": "2026-12-07",
+      "published_slug": "treatment-rate-asthma-outpatient-prefecture-gap"
     },
     {
       "topicKey": "gap-umbrella-consumption-quantity",
@@ -2318,7 +2564,465 @@
       "combinedScore": 0.284,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 71
+      "priority": 49
+    },
+    {
+      "topicKey": "gap-manufacturing-employees",
+      "archetype": "A",
+      "metricKeys": [
+        "manufacturing-employees"
+      ],
+      "label": "製造業従業者数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5268251535617301,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 111,
+        "gscClicks": 7,
+        "gscPosition": 7.66,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/manufacturing-employees"
+      },
+      "suggestedTitle": "製造業従業者が多い県はどこ",
+      "combinedScore": 0.284,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 50,
+      "done_at": "2026-12-07",
+      "published_slug": "manufacturing-employees-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-census-population-change-5y",
+      "archetype": "A",
+      "metricKeys": [
+        "census-population-change-5y"
+      ],
+      "label": "5年間の人口増減数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5258237925209007,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 110,
+        "gscClicks": 4,
+        "gscPosition": 16.29,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/census-population-change-5y"
+      },
+      "suggestedTitle": "5年間の人口増減が多い県はどこ",
+      "combinedScore": 0.284,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 51
+    },
+    {
+      "topicKey": "gap-specific-health-guidance-completion-rate",
+      "archetype": "A",
+      "metricKeys": [
+        "specific-health-guidance-completion-rate"
+      ],
+      "label": "特定保健指導実施率",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5217260479300251,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 106,
+        "gscClicks": 13,
+        "gscPosition": 7.18,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/specific-health-guidance-completion-rate"
+      },
+      "suggestedTitle": "特定保健指導実施が多い県はどこ",
+      "combinedScore": 0.283,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 52,
+      "done_at": "2026-12-07",
+      "published_slug": "specific-health-guidance-completion-rate-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-business-closure-rate",
+      "archetype": "A",
+      "metricKeys": [
+        "business-closure-rate"
+      ],
+      "label": "廃業率",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5237937182739016,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 108,
+        "gscClicks": 7,
+        "gscPosition": 6.55,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/business-closure-rate"
+      },
+      "suggestedTitle": "廃業が多い県はどこ",
+      "combinedScore": 0.283,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 53,
+      "done_at": "2026-12-07",
+      "published_slug": "business-closure-rate-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-sales-amount-private",
+      "archetype": "A",
+      "metricKeys": [
+        "sales-amount-private"
+      ],
+      "label": "売上金額",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5237937182739016,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 108,
+        "gscClicks": 8,
+        "gscPosition": 9.04,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/sales-amount-private"
+      },
+      "suggestedTitle": "売上金が多い県はどこ",
+      "combinedScore": 0.283,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 54,
+      "done_at": "2026-12-07",
+      "published_slug": "sales-amount-private-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-sports-participation-rate-bowling",
+      "archetype": "A",
+      "metricKeys": [
+        "sports-participation-rate-bowling"
+      ],
+      "label": "ボウリングの行動者率",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5174721617069932,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 102,
+        "gscClicks": 4,
+        "gscPosition": 5.9,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/sports-participation-rate-bowling"
+      },
+      "suggestedTitle": "ボウリングの行動者が多い県はどこ",
+      "combinedScore": 0.281,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 55,
+      "done_at": "2026-12-07",
+      "published_slug": "sports-participation-rate-bowling-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-garbage-collection-population",
+      "archetype": "A",
+      "metricKeys": [
+        "garbage-collection-population"
+      ],
+      "label": "ごみ計画収集人口",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5174721617069932,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 102,
+        "gscClicks": 1,
+        "gscPosition": 4.3,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/garbage-collection-population"
+      },
+      "suggestedTitle": "ごみ計画収集人口が多い県はどこ",
+      "combinedScore": 0.281,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 56,
+      "done_at": "2026-12-07",
+      "published_slug": "garbage-collection-population-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-microwave-ownership-multi-person-households-per-1000",
+      "archetype": "A",
+      "metricKeys": [
+        "microwave-ownership-multi-person-households-per-1000"
+      ],
+      "label": "電子レンジ所有数量",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5141718916518838,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 99,
+        "gscClicks": 6,
+        "gscPosition": 3.59,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/microwave-ownership-multi-person-households-per-1000"
+      },
+      "suggestedTitle": "電子レンジ所有数量が多い県はどこ",
+      "combinedScore": 0.28,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 57,
+      "done_at": "2026-12-07",
+      "published_slug": "microwave-ownership-multi-person-households-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-nursery-waiting-children-count",
+      "archetype": "A",
+      "metricKeys": [
+        "nursery-waiting-children-count"
+      ],
+      "label": "保育所等利用待機児童数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5130497615266487,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 98,
+        "gscClicks": 5,
+        "gscPosition": 6.18,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/nursery-waiting-children-count"
+      },
+      "suggestedTitle": "保育所等利用待機児童が多い県はどこ",
+      "combinedScore": 0.28,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 58,
+      "done_at": "2026-12-07",
+      "published_slug": "nursery-waiting-children-count-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-foreign-employing-establishment-count",
+      "archetype": "A",
+      "metricKeys": [
+        "foreign-employing-establishment-count"
+      ],
+      "label": "外国人雇用事業所数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5152828561180619,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 100,
+        "gscClicks": 0,
+        "gscPosition": 7.76,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/foreign-employing-establishment-count"
+      },
+      "suggestedTitle": "外国人雇用事業所が多い県はどこ",
+      "combinedScore": 0.28,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 59
+    },
+    {
+      "topicKey": "gap-sports-participation-rate-jogging",
+      "archetype": "A",
+      "metricKeys": [
+        "sports-participation-rate-jogging"
+      ],
+      "label": "ジョギング・マラソンの行動者率",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5107710904440844,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 96,
+        "gscClicks": 6,
+        "gscPosition": 5.99,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/sports-participation-rate-jogging"
+      },
+      "suggestedTitle": "ジョギングが多い県はどこ",
+      "combinedScore": 0.279,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 60,
+      "done_at": "2026-12-07",
+      "published_slug": "sports-participation-rate-jogging-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-moped-count",
+      "archetype": "A",
+      "metricKeys": [
+        "moped-count"
+      ],
+      "label": "原動機付自転車台数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5072634404781892,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 93,
+        "gscClicks": 10,
+        "gscPosition": 4.26,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/moped-count"
+      },
+      "suggestedTitle": "原動機付自転車台が多い県はどこ",
+      "combinedScore": 0.278,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 61,
+      "done_at": "2026-12-07",
+      "published_slug": "moped-count-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-pension-benefit-total",
+      "archetype": "A",
+      "metricKeys": [
+        "pension-benefit-total"
+      ],
+      "label": "厚生年金受給権者年金総額",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5096140748295335,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 95,
+        "gscClicks": 4,
+        "gscPosition": 7.47,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/pension-benefit-total"
+      },
+      "suggestedTitle": "厚生年金受給権者年金総が多い県はどこ",
+      "combinedScore": 0.278,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 62,
+      "done_at": "2026-12-07",
+      "published_slug": "pension-benefit-total-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-large-scale-park-count",
+      "archetype": "A",
+      "metricKeys": [
+        "large-scale-park-count"
+      ],
+      "label": "大規模公園数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5084449436479752,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 94,
+        "gscClicks": 0,
+        "gscPosition": 9.84,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/large-scale-park-count"
+      },
+      "suggestedTitle": "大規模公園が多い県はどこ",
+      "combinedScore": 0.278,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 63,
+      "done_at": "2026-12-07",
+      "published_slug": "large-scale-park-count-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-subsidy-expenses-prefecture",
+      "archetype": "A",
+      "metricKeys": [
+        "subsidy-expenses-prefecture"
+      ],
+      "label": "補助費等",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5036420092570384,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 90,
+        "gscClicks": 5,
+        "gscPosition": 7.44,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/subsidy-expenses-prefecture"
+      },
+      "suggestedTitle": "補助費等が多い県はどこ",
+      "combinedScore": 0.276,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 64
+    },
+    {
+      "topicKey": "gap-accidental-deaths-per-100k",
+      "archetype": "A",
+      "metricKeys": [
+        "accidental-deaths-per-100k"
+      ],
+      "label": "不慮の事故による死亡者数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.502408283912471,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 89,
+        "gscClicks": 1,
+        "gscPosition": 7.85,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/accidental-deaths-per-100k"
+      },
+      "suggestedTitle": "不慮の事故による死亡者が多い県はどこ",
+      "combinedScore": 0.276,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 65,
+      "done_at": "2026-12-07",
+      "published_slug": "accidental-deaths-per-100k-prefecture-gap"
     },
     {
       "topicKey": "finance-gap-17000",
@@ -2345,6 +3049,178 @@
       "done_at": "2026-09-02",
       "published_slug": "ishikawa-municipal-finance",
       "measured": null
+    },
+    {
+      "topicKey": "gap-information-private-establishments",
+      "archetype": "A",
+      "metricKeys": [
+        "information-private-establishments"
+      ],
+      "label": "情報通信業事業所数（民営）",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.499899166911881,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 87,
+        "gscClicks": 3,
+        "gscPosition": 5.22,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/information-private-establishments"
+      },
+      "suggestedTitle": "情報通信業事業所が多い県はどこ",
+      "combinedScore": 0.275,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 66
+    },
+    {
+      "topicKey": "gap-hobby-participation-rate-knitting",
+      "archetype": "A",
+      "metricKeys": [
+        "hobby-participation-rate-knitting"
+      ],
+      "label": "編み物・手芸の行動者率",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.499899166911881,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 87,
+        "gscClicks": 1,
+        "gscPosition": 7.62,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/hobby-participation-rate-knitting"
+      },
+      "suggestedTitle": "編み物が多い県はどこ",
+      "combinedScore": 0.275,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 67,
+      "done_at": "2026-12-07",
+      "published_slug": "hobby-participation-rate-knitting-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-sawmill-count",
+      "archetype": "A",
+      "metricKeys": [
+        "sawmill-count"
+      ],
+      "label": "製材工場数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4960264894117317,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 84,
+        "gscClicks": 12,
+        "gscPosition": 4.9,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/sawmill-count"
+      },
+      "suggestedTitle": "製材工場が多い県はどこ",
+      "combinedScore": 0.274,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 68,
+      "done_at": "2026-12-07",
+      "published_slug": "sawmill-count-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-volunteer-activity-annual-participation-rate-15plus",
+      "archetype": "A",
+      "metricKeys": [
+        "volunteer-activity-annual-participation-rate-15plus"
+      ],
+      "label": "ボランティア活動の年間行動者率",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.49733236403677233,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 85,
+        "gscClicks": 5,
+        "gscPosition": 4.53,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/volunteer-activity-annual-participation-rate-15plus"
+      },
+      "suggestedTitle": "ボランティア活動の年間行動者が多い県はどこ",
+      "combinedScore": 0.274,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 69,
+      "done_at": "2026-12-07",
+      "published_slug": "volunteer-activity-annual-participation-rate-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-study-participation-rate-arts-culture",
+      "archetype": "A",
+      "metricKeys": [
+        "study-participation-rate-arts-culture"
+      ],
+      "label": "芸術・文化の行動者率",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4960264894117317,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 84,
+        "gscClicks": 2,
+        "gscPosition": 5.76,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/study-participation-rate-arts-culture"
+      },
+      "suggestedTitle": "芸術が多い県はどこ",
+      "combinedScore": 0.274,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 70,
+      "done_at": "2026-12-07",
+      "published_slug": "study-participation-rate-arts-culture-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-prefecture-designated-cultural-property-count",
+      "archetype": "A",
+      "metricKeys": [
+        "prefecture-designated-cultural-property-count"
+      ],
+      "label": "都道府県指定等文化財件数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.49470516029048706,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 83,
+        "gscClicks": 2,
+        "gscPosition": 7.6,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/prefecture-designated-cultural-property-count"
+      },
+      "suggestedTitle": "都道府県指定等文化財件が多い県はどこ",
+      "combinedScore": 0.273,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 71,
+      "done_at": "2026-12-07",
+      "published_slug": "prefecture-designated-cultural-property-count-prefecture-gap"
     },
     {
       "topicKey": "corr-employed-people-ratio-primary--residential-telephone-subscription-count-per-1000",

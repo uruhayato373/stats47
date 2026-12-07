@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "specialized-school-students",
+  "year": "2024",
+  "unit": "人",
+  "label": "専修学校生徒数",
+  "readerLabel": "専修学校生徒数",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/specialized-school-students/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug specialized-school-students-prefecture-gap --keys specialized-school-students --with-map",
+  "fetchedAt": "2026-12-07T10:42:02.739Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "specific-health-guidance-completion-rate",
+  "year": "2024",
+  "unit": "％",
+  "label": "特定保健指導実施率",
+  "readerLabel": "特定保健指導実施率",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/specific-health-guidance-completion-rate/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug specific-health-guidance-completion-rate-prefecture-gap --keys specific-health-guidance-completion-rate --data-name specific-health-guidance-completion-rate-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-07T10:41:55.463Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

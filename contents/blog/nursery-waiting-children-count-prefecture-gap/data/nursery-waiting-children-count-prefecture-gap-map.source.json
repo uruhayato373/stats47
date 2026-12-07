@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nursery-waiting-children-count",
+  "year": "2024",
+  "unit": "人",
+  "label": "保育所等利用待機児童数",
+  "readerLabel": "保育所等利用待機児童数",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/nursery-waiting-children-count/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nursery-waiting-children-count-prefecture-gap --keys nursery-waiting-children-count --with-map",
+  "fetchedAt": "2026-12-07T10:42:21.361Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}
