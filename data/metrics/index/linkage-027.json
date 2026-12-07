@@ -1526,6 +1526,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:secondary-industry-employees-per-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:secondary-industry-employees-per-establishment-census",
           "kind": "ranking"
         }

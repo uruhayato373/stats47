@@ -10043,6 +10043,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:large-scale-park-count-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:large-scale-park-count",
           "kind": "ranking"
         }
