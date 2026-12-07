@@ -1076,6 +1076,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:study-participation-rate-arts-culture-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:study-participation-rate-arts-culture",
           "kind": "ranking"
         }
@@ -2055,6 +2059,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:subsidy-expenses-prefecture-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:subsidy-expenses-prefecture",
           "kind": "ranking"
@@ -8054,6 +8062,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:tertiary-industry-establishment-ratio-census-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:tertiary-industry-establishment-ratio-census",
           "kind": "ranking"

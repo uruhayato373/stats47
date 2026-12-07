@@ -1244,6 +1244,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:moped-count-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:moped-count",
           "kind": "municipality-ranking"
         },

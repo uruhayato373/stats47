@@ -2240,6 +2240,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:garbage-collection-population-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:garbage-collection-population",
           "kind": "municipality-ranking"
         },

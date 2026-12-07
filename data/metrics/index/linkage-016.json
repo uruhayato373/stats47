@@ -6966,6 +6966,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:microwave-ownership-multi-person-households-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:microwave-ownership-multi-person-households-per-1000",
           "kind": "ranking"
         }

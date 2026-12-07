@@ -3818,6 +3818,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:volunteer-activity-annual-participation-rate-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:volunteer-activity-annual-participation-rate-15plus",
           "kind": "ranking"
         }
