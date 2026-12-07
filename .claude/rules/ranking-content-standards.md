@@ -269,7 +269,9 @@ quarantine は持たない。
 > 解説を 1 件も生成していなかった (`data/ai-content/history.csv`)。新しい無料枠キーで1件の実生成・監査・審査が通るまで、
 > 日次 job は repository variable `GEMINI_FREE_TIER_VERIFIED` で skip する。手動確認は `verify_only=true` で行い、git/R2 へ公開しない。
 
-**2026-12-03 から、毎朝の生成は Mac の日次タスクの段 `ai-content` (`scripts/scheduled/ai-content-daily.sh`。Claude のスケジュール済みタスク `stats47-daily` が起こす) が行う。** 生成・監査・審査・記録は下の CI と同じスクリプトで、専用 clone `~/stats47-measurement` で動かし、通過分を送り箱に置いて develop へ push する (push を受けた `publish-ai-content.yml` が R2 へ出す)。鍵は作業フォルダの `.env.local` の `GEMINI_API_KEY`。`ai-content-gemini-daily.yml` は定期実行を外し、`keys` を指定した作り直しと確認のための手動の起動だけに残した。以下の段の説明は両方に共通する。
+**2026-12-07 から、毎朝の生成はしない。** Claude の一括生成 (`run-claude-batch.sh`) で作り直し待ちを全部作った後は、作り直し待ちが新しく生まれるのは観測値の更新 (新しい年 → `stale-year`) とランキングの公開 (解説なし → `missing`) のときだけなので、その作業の最後に `bash .claude/scripts/ai-content/run-claude-batch.sh` で対象だけを作る (手順は `data-ingester`・`ranking-publisher` の agent 定義)。Gemini の経路 (`scripts/scheduled/ai-content-daily.sh`) は手で回すときのために残した。以下は 12-03〜12-06 の形の記録。
+
+2026-12-03 から、毎朝の生成は Mac の日次タスクの段 `ai-content` (`scripts/scheduled/ai-content-daily.sh`。Claude のスケジュール済みタスク `stats47-daily` が起こす) が行う。** 生成・監査・審査・記録は下の CI と同じスクリプトで、専用 clone `~/stats47-measurement` で動かし、通過分を送り箱に置いて develop へ push する (push を受けた `publish-ai-content.yml` が R2 へ出す)。鍵は作業フォルダの `.env.local` の `GEMINI_API_KEY`。`ai-content-gemini-daily.yml` は定期実行を外し、`keys` を指定した作り直しと確認のための手動の起動だけに残した。以下の段の説明は両方に共通する。
 
 `ai-content-gemini-daily.yml` は 2026-12-02 まで日次 07:15 JST に実行していた (無料枠確認までは skip)。既定 10 件 (2026-12-03 に 3 件から上げた。根拠は手動の 10 件の run で quota の失敗 0・費用 $0。落ちた 3 件は Gemini の HTTP 503。手動の起動は今も 1〜10 件)、並列数 1、Mac の日次タスクは既定 20 件 (2026-12-04 に 10 件から上げた。根拠は 12-02 に計 約 26 件・約 59 リクエストを回して quota の失敗 0。gemini-3.5-flash-lite の無料枠の 1 日の上限は公式の上限ページ https://aistudio.google.com/docs/rate-limits に載っておらず未確認)、
 `gemini-3.5-flash-lite` 固定。件数をさらに上げるのは、`history.csv` の `quota_failures` が 0 のままであることを確かめてから。2026-11-01 の無料枠キーでは `gemini-2.5-flash-lite` が structured 実生成で HTTP 404 だったため切り替えた。実行経路は次の通り。

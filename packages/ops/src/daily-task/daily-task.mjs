@@ -51,7 +51,7 @@ export const SLOTS = [
   { id: 'morning', hour: 9, minute: 0, label: '朝の確認',
     // 金曜だけ、Google (GSC) に実際に入れるかを取得と同じ経路で確かめる (土曜の無人の取得の前に入り直せるように)
     steps: (day) => ['session-relogin', 'session-preflight', ...(day.getDay() === GSC_PROBE_DAY ? ['gsc-login-probe'] : []),
-      'local-resources', 'ai-content', 'morning-summary'] },
+      'local-resources', 'morning-summary'] },
 ];
 
 /** 段。既存のスクリプトを呼ぶだけ。capture: 'summary' の段は標準出力の JSON を記録の summary に入れる */
@@ -63,7 +63,6 @@ export function buildSteps(root) {
     'session-preflight': { label: '保存済みセッションの事前確認', argv: sh('session-preflight.sh') },
     'gsc-login-probe': { label: 'Google (GSC) の実ログイン確認 (金曜)', argv: node('packages/ops/src/measurement/gsc-login-probe.mjs', '--notify') },
     'local-resources': { label: 'ローカルの掃除と容量の点検', argv: sh('local-resources.sh', 'run') },
-    'ai-content': { label: 'ランキングの AI 解説の生成 (Gemini API・10 件)', argv: sh('ai-content-daily.sh') },
     'morning-summary': { label: '朝の要約 (CI・アラート・期日・承認待ち)', argv: node('packages/ops/src/daily-task/morning-summary.mjs', '--json'), capture: 'summary' },
   };
 }

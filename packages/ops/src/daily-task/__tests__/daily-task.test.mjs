@@ -39,7 +39,7 @@ test('枠は朝の 1 つだけで、入り直し → 事前確認 → 掃除 →
   assert.deepEqual(ids(planRun(at(30, 9, 0), coveredUntil(at(30, 8, 0)))), ['morning']);
   for (const day of [29, 30]) { // 日曜も平日も同じ段
     assert.deepEqual(planRun(at(day, 9, 0), coveredUntil(at(day, 8, 0))).steps,
-      ['session-relogin', 'session-preflight', 'local-resources', 'ai-content', 'morning-summary']);
+      ['session-relogin', 'session-preflight', 'local-resources', 'morning-summary']);
   }
 });
 
@@ -48,7 +48,7 @@ test('金曜だけ、事前確認の後に GSC の実ログイン確認を回す
   const friday = 27; // 2026-11-27 は金曜
   assert.equal(at(friday, 9, 0).getDay(), 5);
   assert.deepEqual(planRun(at(friday, 9, 0), coveredUntil(at(friday, 8, 0))).steps,
-    ['session-relogin', 'session-preflight', 'gsc-login-probe', 'local-resources', 'ai-content', 'morning-summary']);
+    ['session-relogin', 'session-preflight', 'gsc-login-probe', 'local-resources', 'morning-summary']);
   assert.ok(!planRun(at(28, 9, 0), coveredUntil(at(28, 8, 0))).steps.includes('gsc-login-probe'), '土曜は回さない');
   assert.match(buildSteps(REPO)['gsc-login-probe'].argv.join(' '), /gsc-login-probe\.mjs --notify$/);
 });
@@ -104,8 +104,8 @@ test('段は実在するスクリプトを呼び、枠が使う段はすべて�
   }
   assert.match(steps['session-preflight'].argv.join(' '), /session-preflight\.sh$/);
   assert.match(steps['local-resources'].argv.join(' '), /local-resources\.sh run$/);
-  assert.match(steps['ai-content'].argv.join(' '), /ai-content-daily\.sh$/);
-  for (const id of ['threads-topup', 'sns-image-review', 'x-verify-posted']) assert.equal(steps[id], undefined, id);
+  // AI 解説は毎朝作らず、データ更新とランキング公開のときだけ作る (2026-12-07)
+  for (const id of ['ai-content', 'threads-topup', 'sns-image-review', 'x-verify-posted']) assert.equal(steps[id], undefined, id);
 });
 
 // 意図: オーナーが止めた段 (paused) は回さず、失敗にも数えない。止めた理由を記録に残し、ほかの段は回す。
@@ -163,7 +163,7 @@ test('回す関数が例外を投げても、その段の失敗として受け�
 function fakeSteps(dir, overrides = {}) {
   const ok = (name) => ({ label: name, argv: sh(`echo ${name} >> "${dir}/ran"`) });
   return {
-    'session-relogin': ok('session-relogin'), 'session-preflight': ok('session-preflight'), 'local-resources': ok('local-resources'), 'ai-content': ok('ai-content'),
+    'session-relogin': ok('session-relogin'), 'session-preflight': ok('session-preflight'), 'local-resources': ok('local-resources'),
     'morning-summary': { label: '朝の要約', capture: 'summary', argv: sh(`echo morning-summary >> "${dir}/ran"; echo '{"failedRuns":{"count":0,"items":[]},"alertIssues":{"count":0,"items":[]},"dueCards":{"count":0,"items":[]},"waitingApproval":3,"errors":[]}'`) },
     ...overrides,
   };
@@ -182,7 +182,7 @@ test('1 回の実行で記録を 1 行・通知を 1 通出し、失敗と段の
     });
     const first = await runDailyTask({ root, now: () => at(30, 9, 0), steps, notify: (t) => notified.push(t), out: () => {} });
     assert.equal(first.exitCode, 1);
-    assert.deepEqual(ran(root), ['session-relogin', 'session-preflight', 'local-resources', 'ai-content', 'morning-summary']);
+    assert.deepEqual(ran(root), ['session-relogin', 'session-preflight', 'local-resources', 'morning-summary']);
     assert.equal(notified.length, 1);
     assert.match(notified[0], /^失敗: 掃除 \(rc=1\) \/ 保存済みセッション note: 切れている \/ 承認待ち 3 枚$/);
     const records = readRecords(join(root, RECORD_FILE));
@@ -190,7 +190,7 @@ test('1 回の実行で記録を 1 行・通知を 1 通出し、失敗と段の
     const record = records[1];
     assert.deepEqual(record.slots.map((s) => s.id), ['morning']);
     assert.equal(record.ok, false);
-    assert.deepEqual(record.steps.map((s) => [s.id, s.ok]), [['session-relogin', true], ['session-preflight', true], ['local-resources', false], ['ai-content', true], ['morning-summary', true]]);
+    assert.deepEqual(record.steps.map((s) => [s.id, s.ok]), [['session-relogin', true], ['session-preflight', true], ['local-resources', false], ['morning-summary', true]]);
     assert.equal(record.summary.waitingApproval, 3);
     assert.equal(record.notification, notified[0]);
     assert.deepEqual(record.notices, ['保存済みセッション note: 切れている']);
@@ -210,7 +210,7 @@ test('全段が通れば「異常なし」。回す枠が無ければ記録も�
     const morning = await runDailyTask({ ...options, now: () => at(30, 9, 0) });
     assert.equal(morning.exitCode, 0);
     assert.deepEqual(notified, ['異常なし (承認待ち 3 枚)']);
-    assert.deepEqual(ran(root), ['session-relogin', 'session-preflight', 'local-resources', 'ai-content', 'morning-summary']);
+    assert.deepEqual(ran(root), ['session-relogin', 'session-preflight', 'local-resources', 'morning-summary']);
 
     const again = await runDailyTask({ ...options, now: () => at(30, 9, 5) });
     assert.equal(again.record, null);
@@ -232,10 +232,10 @@ test('--dry-run は段を表示するだけで、実行・記録・通知をし�
     assert.deepEqual(ran(root), []);
     assert.equal(existsSync(join(root, RECORD_FILE)), false);
     assert.equal(notified.length, 0);
-    assert.match(lines.join('\n'), /session-relogin[\s\S]*ai-content[\s\S]*dry-run: 実行・記録・通知をしない/);
+    assert.match(lines.join('\n'), /session-relogin[\s\S]*morning-summary[\s\S]*dry-run: 実行・記録・通知をしない/);
 
     const manual = await runDailyTask({ ...options, slotId: 'morning' });
-    assert.deepEqual(ran(root), ['session-relogin', 'session-preflight', 'local-resources', 'ai-content', 'morning-summary']);
+    assert.deepEqual(ran(root), ['session-relogin', 'session-preflight', 'local-resources', 'morning-summary']);
     assert.equal(manual.record.mode, 'manual');
     assert.equal(notified.length, 1);
     await assert.rejects(runDailyTask({ ...options, slotId: 'noon' }), /unknown_slot/);

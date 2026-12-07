@@ -61,6 +61,9 @@ ranking の middleware は、転送の台帳 (`data/site/url-history/ranking-red
 3. KNOWN_RANKING_KEYS 再生成        → apps/web/scripts/generate-known-ranking-keys.ts
                                        (isActive + R2 item.json 200 を KNOWN に。要 R2_PUBLIC_FETCH_URL)
                                        出力: packages/ranking/src/config/known-ranking-keys.ts → 要 git commit
+3.5 AI 解説を作る                    → bash .claude/scripts/ai-content/run-claude-batch.sh --keys <公開した key>
+                                       (解説の無い key は missing で作り直し待ちになる。毎朝の自動生成は
+                                       2026-12-07 に外したので、公開のときに作らないと解説の無いまま残る)
 4. SITEMAP / INDEXABLE 再生成       → apps/web/src/config/{sitemap,indexable}-ranking-keys.ts を整合
                                        (※ sync-snapshots 未配線。手動 or スクリプト実行が要る場合あり)
 5. GONE から除外                    → data/site/url-history/gone-ranking-keys.json から該当キーを削除
