@@ -110,7 +110,7 @@ export function ThemeDetail({
                 </li>
                 <li>
                   <Link className={LINK} href={`/data/theme-viewpoints?theme=${encodeURIComponent(themeKey)}#hits`}>
-                    指標を選ぶ視点の該当箇所
+                    指標を選ぶ視点の該当箇所 (規則ごとに切り替えて見る)
                   </Link>
                 </li>
                 <li>

@@ -54,7 +54,7 @@ export function NextMoves() {
         <NextActions rows={[...approved, ...pending]} showArea />
         {!hasError(note) && note.summary.sessions != null ? (
           <p className="m-0 text-sm text-muted-foreground">
-            note からサイトへ来た訪問は直近 28 日で {note.summary.sessions.toLocaleString("ja-JP")}。導線が弱い記事が{" "}
+            note からサイトへ来た訪問は {note.summary.sessions.toLocaleString("ja-JP")}{note.ga4Period ? ` (${note.ga4Period})` : ""}。導線が弱い記事が{" "}
             <Link className={LINK} href="/channel/note">
               {note.summary.weakCount} 本
             </Link>{" "}

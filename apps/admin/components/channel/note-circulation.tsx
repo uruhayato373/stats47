@@ -18,9 +18,9 @@ export function NoteCirculationPanel() {
     <Section title="サイトへの送客" count={`導線が弱い記事 ${s.weakCount} 本`}>
       <Stack>
         <Grid min="sm">
-          <StatCard label="note からサイトへ来た訪問" value={num(s.sessions)} sub={s.siteViews == null ? "記録なし" : `サイトで ${num(s.siteViews)} ページ・直近 28 日`} />
-          <StatCard label="note の記事の閲覧" value={num(s.noteViews)} sub={data.notePeriod} />
-          <StatCard label="サイトへ来た割合" value={s.rate == null ? "—" : `${(s.rate * 100).toFixed(1)}%`} sub="訪問 ÷ note の閲覧 (期間が少しずれる目安)" />
+          <StatCard label="note からサイトへ来た訪問" value={num(s.sessions)} sub={s.siteViews == null ? "記録なし" : `サイトで ${num(s.siteViews)} ページ・国内${data.ga4Period ? `・${data.ga4Period}` : ""}`} />
+          <StatCard label="note の記事の閲覧" value={num(s.noteViews)} sub={data.noteMissing ? `${data.notePeriod}・未取得 ${data.noteMissing} 本` : data.notePeriod} />
+          <StatCard label="サイトへ来た割合" value={s.rate == null ? "—" : `${(s.rate * 100).toFixed(1)}%`} sub="国内の訪問 ÷ note の全閲覧。期間も少しずれる目安" />
           <StatCard label="導線が弱い記事の閲覧" value={num(s.weakViews)} sub="カードを足すと送客が増える余地" />
         </Grid>
         <DataTable columns={["記事", "導線", "閲覧数", "サイトへのリンク"]}>
@@ -38,7 +38,7 @@ export function NoteCirculationPanel() {
           ))}
         </DataTable>
         <p className="m-0 text-xs text-muted-foreground">
-          無料の記事のうち、サイトへのリンクカードが無いものを閲覧数の多い順に {LIMIT} 本。どの記事から来たかは GA4 に残らないので、効果は訪問の合計で見る。回遊監査 {data.auditDate}
+          無料の記事のうち、リンクカードが 1 枚も無いものを閲覧数の多い順に {LIMIT} 本 (note 内へのカードだけの記事は入らない)。どの記事から来たかは GA4 に残らないので、効果は訪問の合計で見る。回遊監査 {data.auditDate}
           {data.ga4Week ? `・GA4 ${data.ga4Week}` : ""}。
         </p>
       </Stack>

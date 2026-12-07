@@ -16,7 +16,7 @@ export interface AuditArticle {
 /** 弱い導線の種類: リンクが無い / 文字のリンクだけでカードが無い */
 export type WeakLink = "none" | "text-only";
 
-export const WEAK_LABEL: Record<WeakLink, string> = { none: "サイトへのリンクが無い", "text-only": "カードが無い (文字のリンクだけ)" };
+export const WEAK_LABEL: Record<WeakLink, string> = { none: "サイトへのリンクが無い", "text-only": "リンクカードが無い (文字のリンクだけ)" };
 
 export interface CirculationRow {
   key: string;
@@ -28,7 +28,10 @@ export interface CirculationRow {
   siteLinks: number;
 }
 
-/** 無料の記事のうち、サイトへの導線が弱いものを閲覧数の多い順に並べる (有料の本文は導線を足す対象にしない) */
+/**
+ * 無料の記事のうち、リンクカードが 1 枚も無いものを閲覧数の多い順に並べる (有料の本文は導線を足す対象にしない)。
+ * 監査はカードの行き先を区別しないので、note 内へのカードだけがある記事はここに入らない。
+ */
 export function weakCirculation(articles: AuditArticle[], pageViewsOf: (noteKey: string) => number | undefined): CirculationRow[] {
   return articles
     .filter((a) => !a.isPaid && a.linkCounts.cards === 0)
