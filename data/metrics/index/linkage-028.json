@@ -7164,6 +7164,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:sports-participation-rate-tennis-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:sports-participation-rate-tennis",
           "kind": "ranking"
         }

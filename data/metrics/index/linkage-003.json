@@ -529,6 +529,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:child-abuse-consultation-cases-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:child-abuse-consultation-cases",
           "kind": "ranking"
         }
@@ -563,6 +567,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:child-consultation-center-cases-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:child-consultation-center-cases",
           "kind": "ranking"

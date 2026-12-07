@@ -3279,6 +3279,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:serious-crime-per-100k-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:serious-crime-per-100k",
           "kind": "ranking"
         },
@@ -3319,6 +3323,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:sewage-flush-toilet-population-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:sewage-flush-toilet-population",
           "kind": "ranking"

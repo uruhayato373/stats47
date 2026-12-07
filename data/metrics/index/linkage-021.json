@@ -6674,6 +6674,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:pharmaceutical-sales-count-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:pharmaceutical-sales-count",
           "kind": "ranking"
         }
