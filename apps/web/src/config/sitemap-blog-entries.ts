@@ -7,7 +7,7 @@
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
  * 最終生成日: 2026-12-07
- * 件数: blog 971 / tag 73 / survey 149
+ * 件数: blog 972 / tag 73 / survey 149
  */
 
 export interface SitemapBlogEntry {
@@ -895,6 +895,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "toilet-paper-consumption-expenditure-prefecture-gap", lastModified: "2026-08-31" },
   { slug: "tokushima-food-culture", lastModified: "2026-07-10" },
   { slug: "tokyo-food-culture", lastModified: "2026-07-10" },
+  { slug: "tokyo-migration-flow", lastModified: "2026-12-07" },
   { slug: "toothbrush-consumption-expenditure-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "toothpaste-consumption-expenditure-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "total-population-prefecture-gap", lastModified: "2026-12-06" },
