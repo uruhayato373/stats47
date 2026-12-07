@@ -169,10 +169,7 @@ ${regionMapText}${regionRankSection}
   "prefectureCommentary": {
     "items": [
       {
-        "areaCode": "<空文字のままでよい。プログラムが観測値から埋める>",
         "areaName": "<都道府県名>",
-        "rank": 0,
-        "value": 0,
         "commentary": "<60〜120字。順位の位置づけ、属する地方区分内での傾向、${averageLabel}との比較を述べる>"
       }
     ]
@@ -237,7 +234,7 @@ ${regionMapText}${regionRankSection}
   - 「ワースト」「ベスト」「衝撃」等の感情的表現
   - 他県名を 2 県以上引用しない（同地方の代表として 1 県までは可）
 - 文体は中立・客観的。読者が「自分の県」を検索した時に「ふむふむ」と納得できるトーン
-- areaCode・rank・value はプログラムが観測値から都道府県名で引いて上書きする。areaName は提供リストの表記のまま書く (別の表記にすると引けずに監査で落ちる)
+- prefectureCommentary の各項目は areaName と commentary の 2 つだけを書く。地域コード・順位・値はプログラムが観測値から都道府県名で引いて足すので書かない (書くと出力が長くなるだけ)。areaName は提供リストの表記のまま書く (別の表記にすると引けずに監査で落ちる)
 
 ### 文体ルール（全セクション共通）
 
