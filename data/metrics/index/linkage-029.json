@@ -2060,6 +2060,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:subsidy-expenses-prefecture-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:subsidy-expenses-prefecture",
           "kind": "ranking"
         }

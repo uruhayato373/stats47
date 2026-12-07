@@ -7,7 +7,7 @@
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
  * 最終生成日: 2026-12-07
- * 件数: blog 965 / tag 73 / survey 149
+ * 件数: blog 971 / tag 73 / survey 149
  */
 
 export interface SitemapBlogEntry {
@@ -48,6 +48,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "alcoholic-beverages-group-consumption-expenditure", lastModified: "2026-11-04" },
   { slug: "allocation-tax-area", lastModified: "2026-08-28" },
   { slug: "ambulance-hospital-arrival-time-prefecture-gap", lastModified: "2026-11-25" },
+  { slug: "amusement-industry-establishments-prefecture-gap", lastModified: "2026-12-07" },
   { slug: "annual-minimum-relative-humidity-prefecture-gap", lastModified: "2026-12-07" },
   { slug: "annual-precipitation-rainy-season-gap", lastModified: "2026-06-07" },
   { slug: "annual-sales-amount-prefecture-gap", lastModified: "2026-10-28" },
@@ -218,6 +219,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "deaths-lifestyle-diseases-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "delivery-fee-consumption-expenditure-prefecture-gap", lastModified: "2026-08-30" },
   { slug: "delivery-hospital-count-prefecture-gap", lastModified: "2026-10-28" },
+  { slug: "dementia-death-rate-prefecture-gap", lastModified: "2026-12-07" },
   { slug: "densely-inhabited-district-population-density-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "densely-populated-area-prefecture-gap", lastModified: "2026-09-01" },
   { slug: "dental-checkup-persons-per-1000-prefecture-gap", lastModified: "2026-08-30" },
@@ -324,6 +326,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "food-spending-pattern", lastModified: "2026-03-05" },
   { slug: "food-trio-prefecture-map", lastModified: "2026-04-27" },
   { slug: "footwear-group-consumption-expenditure-prefecture-gap", lastModified: "2026-11-04" },
+  { slug: "foreign-employing-establishment-count-prefecture-gap", lastModified: "2026-12-07" },
   { slug: "foreign-overnight-guests-prefecture-gap", lastModified: "2026-05-17" },
   { slug: "foreign-population-growth-rate", lastModified: "2026-03-06" },
   { slug: "foreign-resident-five-percent-municipalities", lastModified: "2026-07-16" },
@@ -462,6 +465,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "inflation-rate-prefecture-gap", lastModified: "2026-03-09" },
   { slug: "inflow-population-ratio-prefecture-gap", lastModified: "2026-05-17" },
   { slug: "information-communication-coefficient-ranking", lastModified: "2026-09-05" },
+  { slug: "information-private-establishments-prefecture-gap", lastModified: "2026-12-07" },
   { slug: "inpatient-rate-prefecture-gap", lastModified: "2026-05-17" },
   { slug: "insecticide-consumption-expenditure-prefecture-gap", lastModified: "2026-11-04" },
   { slug: "instant-noodles-consumption-prefecture-gap", lastModified: "2026-05-31" },
@@ -698,6 +702,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "pickled-plum-consumption-expenditure-prefecture-gap", lastModified: "2026-09-02" },
   { slug: "pickled-plum-consumption-quantity-prefecture-gap", lastModified: "2026-08-31" },
   { slug: "pig-count-prefecture-gap", lastModified: "2026-12-06" },
+  { slug: "pm25-compliant-general-station-count-prefecture-gap", lastModified: "2026-12-07" },
   { slug: "pm25-general-station-compliance-rate-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "pneumonia-death-rate-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "pocket-money-group-consumption-expenditure-prefecture-gap", lastModified: "2026-11-04" },
@@ -854,6 +859,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "strawberry-consumption-prefecture-gap", lastModified: "2026-05-31" },
   { slug: "students-per-teacher-class-size-gap", lastModified: "2026-06-02" },
   { slug: "study-participation-rate-arts-culture-prefecture-gap", lastModified: "2026-12-07" },
+  { slug: "subsidy-expenses-prefecture-prefecture-gap", lastModified: "2026-12-07" },
   { slug: "sugar-consumption-prefecture-gap", lastModified: "2026-05-17" },
   { slug: "suicide-rate-aging-nexus", lastModified: "2026-03-09" },
   { slug: "sunshine-pacific-vs-nihonkai", lastModified: "2026-03-09" },
