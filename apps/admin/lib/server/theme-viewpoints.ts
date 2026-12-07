@@ -113,14 +113,16 @@ const TREND_WEEKS = 8;
 /** 承認待ちとみなす提案の新しさ。これより古い proposal-ready は放置された提案として、候補に戻す */
 const PROPOSAL_FRESH_DAYS = 30;
 
-type PortfolioTheme = {
+export type PortfolioTheme = {
   themeKey: string;
+  lifecycleStatus?: string;
+  reviewStatus?: string;
   dataQualityStatus?: string;
   metricsAllRoutes28d?: { gsc?: { weeks?: string[]; impressions?: number; clicks?: number; ctr?: number } };
 };
 
 /** テーマの一覧表 (themes.portfolio) から、全ルート込みの直近 28 日の検索の実績と品質の判定を読む */
-function portfolioByTheme(): { week: string | null; byTheme: Map<string, PortfolioTheme> } {
+export function portfolioByTheme(): { week: string | null; byTheme: Map<string, PortfolioTheme> } {
   const rel = datasetPath("themes.portfolio");
   if (!fileExists(rel)) return { week: null, byTheme: new Map() };
   const themes = readJson<{ themes: PortfolioTheme[] }>(rel).themes;

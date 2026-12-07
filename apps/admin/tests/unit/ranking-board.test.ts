@@ -1,0 +1,60 @@
+import { describe, expect, it } from "vitest";
+
+import { buildMetricRows } from "@/lib/reference-metrics";
+import { aiLabel, aiPending, buildRankingRows, summarizeRankings, type AiEntry } from "@/lib/ranking-board";
+
+/**
+ * ランキング管理画面が守る意図:
+ *   - 未公開の指標も一覧に出し、公開と数え分ける (既定の buildMetricRows は公開だけのまま)
+ *   - GSC に記録が無い指標・是正キューに無い指標は 0 や「最新」でなく null (記録なし) のまま残す
+ *   - 「AI 解説の是正待ち」は是正キューの status が needs-regen の件数
+ */
+const pages = [
+  { id: "ranking:a", kind: "ranking", key: "a", title: "A", href: "/ranking/a", published: true },
+  { id: "ranking:b", kind: "ranking", key: "b", title: "B", href: "/ranking/b", published: true },
+  { id: "ranking:c", kind: "ranking", key: "c", title: "C", href: "/ranking/c", published: false },
+];
+const input = { pages, externalPages: [], externalLinks: [] };
+
+const entry = (rankingKey: string, status: string, reason: string): AiEntry => ({ rankingKey, status, reason });
+const entries = [entry("a", "done", "ok"), entry("b", "needs-regen", "stale-year"), entry("c", "needs-regen", "missing")];
+
+describe("buildMetricRows の未公開", () => {
+  it("既定は公開だけ、includeUnpublished を付けると未公開も返して published で区別する", () => {
+    expect(buildMetricRows(input).map((r) => r.key)).toEqual(["a", "b"]);
+    const all = buildMetricRows(input, { includeUnpublished: true });
+    expect(all.map((r) => [r.key, r.published])).toEqual([["a", true], ["b", true], ["c", false]]);
+  });
+});
+
+describe("buildRankingRows", () => {
+  const metrics = buildMetricRows(input, { includeUnpublished: true });
+  const rows = buildRankingRows(metrics, (href) => (href === "/ranking/a" ? { clicks: 5, impressions: 100 } : undefined), (key) => entries.find((e) => e.rankingKey === key));
+
+  it("GSC に載らない指標は traffic が null で、0 にしない", () => {
+    expect(rows.find((r) => r.key === "a")?.traffic).toEqual({ clicks: 5, impressions: 100 });
+    expect(rows.find((r) => r.key === "b")?.traffic).toBeNull();
+  });
+
+  it("是正キューに無い指標は ai が null", () => {
+    const orphan = buildRankingRows(metrics, () => undefined, () => undefined);
+    expect(orphan.every((r) => r.ai === null)).toBe(true);
+  });
+
+  it("是正の状態を日本語にし、needs-regen だけを是正待ちとみなす", () => {
+    expect(aiLabel(entry("x", "needs-regen", "stale-year"))).toBe("年が古い");
+    expect(aiLabel(entry("x", "needs-regen", "missing"))).toBe("未生成");
+    expect(aiLabel(entry("x", "done", "ok"))).toBe("最新");
+    expect(aiLabel(entry("x", "done", "new-reason"))).toBe("new-reason");
+    expect(aiPending(entry("x", "needs-regen", "missing"))).toBe(true);
+    expect(aiPending(entry("x", "done", "ok"))).toBe(false);
+  });
+
+  it("冒頭の数値: 公開と未公開を分け、クリックがあった指標と是正待ちを数える", () => {
+    expect(summarizeRankings(rows, entries, true)).toEqual({ published: 2, unpublished: 1, withClicks: 1, aiPending: 2 });
+  });
+
+  it("GSC や是正キューが読めなかったときは 0 でなく null にする", () => {
+    expect(summarizeRankings(rows, null, false)).toMatchObject({ withClicks: null, aiPending: null });
+  });
+});
