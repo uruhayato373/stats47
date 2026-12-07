@@ -1,41 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-06T00:06:32.393Z
+- 生成: 2026-12-07T00:06:48.452Z
 - GSC snapshot: 2026-W48 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 727 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 2624 件)
 
-- ✅ done: 1439 件 (54.8% / impressions 計 170872)
-- ⏳ needs-regen: 1185 件 (impressions 計 45770)
-  - 内訳: stale-year 785 / missing 400
+- ✅ done: 1458 件 (55.6% / impressions 計 172374)
+- ⏳ needs-regen: 1166 件 (impressions 計 44268)
+  - 内訳: stale-year 785 / missing 381
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **9.6 件/日** (2026-07-30 からの平均)
-- 残り 1185 件 → **完了見込み 約 123 日**
+- 消化ペース: **9.7 件/日** (2026-07-30 からの平均)
+- 残り 1166 件 → **完了見込み 約 121 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Sat, 05 Dec 2026 00:14:00 GMT | roundwood-sugi-production-volume | 776 |
-| Sat, 05 Dec 2026 00:14:00 GMT | public-water-pipe-aging-rate | 122 |
-| Sat, 05 Dec 2026 00:14:00 GMT | health-checkup-breakfast-skipping-rate | 118 |
-| Sat, 05 Dec 2026 00:14:00 GMT | noodles-group-consumption-quantity | 111 |
-| Sat, 05 Dec 2026 00:14:00 GMT | public-construction-contract-count | 104 |
-| Sat, 05 Dec 2026 00:14:00 GMT | nursery-waiting-children-count | 98 |
-| Sat, 05 Dec 2026 00:14:00 GMT | soy-products-group-consumption-expenditure | 95 |
-| Sat, 05 Dec 2026 00:13:59 GMT | child-abuse-consultation-cases | 206 |
-| Sat, 05 Dec 2026 00:13:59 GMT | general-perinatal-center-count | 193 |
-| Sat, 05 Dec 2026 00:13:59 GMT | natural-disaster-injured-persons | 186 |
-| Sat, 05 Dec 2026 00:13:59 GMT | domestic-travel-consumption-by-destination | 178 |
-| Sat, 05 Dec 2026 00:13:59 GMT | births-third-child-plus | 173 |
-| Sat, 05 Dec 2026 00:13:59 GMT | census-population-change-rate-5y | 120 |
-| Sat, 05 Dec 2026 00:13:59 GMT | amusement-industry-establishments | 112 |
-| Sat, 05 Dec 2026 00:13:59 GMT | forestry-timber-output-value | 109 |
+| Sun, 06 Dec 2026 03:15:44 GMT | young-population-ratio | 1188 |
+| Sun, 06 Dec 2026 03:15:44 GMT | zoo-count | 156 |
+| Sun, 06 Dec 2026 03:15:44 GMT | youth-class-lecture-count-per-million | 3 |
+| Sun, 06 Dec 2026 03:15:44 GMT | young-population-index | 0 |
+| Sun, 06 Dec 2026 03:15:44 GMT | youth-education-facility-count-per-million | 0 |
+| Sun, 06 Dec 2026 03:15:43 GMT | workers-compensation-insurance-benefits-rate | 0 |
+| Sun, 06 Dec 2026 03:15:42 GMT | woodland-area | 379 |
+| Sun, 06 Dec 2026 03:15:42 GMT | wooden-housing-ratio | 87 |
+| Sun, 06 Dec 2026 03:15:42 GMT | work-avg-time-employed-female | 3 |
+| Sun, 06 Dec 2026 03:15:42 GMT | workers-agriculture-forestry-fishery | 3 |
+| Sun, 06 Dec 2026 03:15:42 GMT | work-accident-severity | 0 |
+| Sun, 06 Dec 2026 03:15:42 GMT | work-avg-time-employed-male | 0 |
+| Sun, 06 Dec 2026 03:15:41 GMT | womens-stockings-consumption-quantity | 22 |
+| Sun, 06 Dec 2026 03:15:41 GMT | womens-stockings-consumption-expenditure | 16 |
+| Sun, 06 Dec 2026 03:15:38 GMT | wind-power-capacity | 88 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
