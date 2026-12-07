@@ -16,6 +16,7 @@
  * lane:
  *   - must-write:   queryGap の生 imp >= MUST_WRITE_IMP (検索需要実証済)
  *   - opportunity:  それ以外
+ *   - source=correlation (2 指標の相関の組) は must-write にせず、全候補の最後に並べる (根拠は下の DEFERRED_SOURCES)
  *
  * 真実源: data/blog/topic-queue.json (git tracked、status を upsert で保持)
  *
@@ -536,6 +537,14 @@ try {
   console.error(`[warn] Geo content pipeline が読めない (${error.message}) — H候補をスキップ`);
 }
 
+// 2 指標の相関の組 (source=correlation) は最後に並べ、must-write にしない (2026-12-07)。
+// 組の gscImp は片方の指標のランキングページの表示回数で、組そのものを探す検索の数ではない。
+// 実測 (GSC 2026-10-30〜11-26・公開 902 本): slug が -vs- の記事 88 本は 1 本あたり 2.0 クリック・中央値 1。
+// 同じ期間に型 A は 185 本で 8.7 (上位 3 本を除いて 6.3)、型 F は 7 本で 6.1、型 B でも -vs- 以外の 65 本は 8.6。
+// 見直すときは同じ集計をやり直す (記事の frontmatter の archetype と pages.csv のクリックを slug で結ぶ)。
+const DEFERRED_SOURCES = new Set(["correlation"]);
+const isDeferred = (c) => DEFERRED_SOURCES.has(c.source);
+
 // ── combined スコア + lane ──────────────────────────────────────────────────
 for (const c of candidates) {
   const s = c.scores;
@@ -547,10 +556,11 @@ for (const c of candidates) {
         WEIGHTS.competitionGap * s.competitionGap) *
         1000,
     ) / 1000;
-  c.lane = (c.evidence.gscImp || 0) >= MUST_WRITE_IMP ? "must-write" : "opportunity";
+  c.lane = !isDeferred(c) && (c.evidence.gscImp || 0) >= MUST_WRITE_IMP ? "must-write" : "opportunity";
 }
 const LANE_RANK = { "must-write": 0, opportunity: 1 };
 candidates.sort((x, y) => {
+  if (isDeferred(x) !== isDeferred(y)) return isDeferred(x) ? 1 : -1;
   if (LANE_RANK[x.lane] !== LANE_RANK[y.lane]) return LANE_RANK[x.lane] - LANE_RANK[y.lane];
   return y.combinedScore - x.combinedScore;
 });
@@ -592,7 +602,7 @@ const result = {
   generatedAt: new Date().toISOString(),
   gscWeek: week || null,
   scoring:
-    "combined = 0.35*queryGap + 0.25*seasonality + 0.20*surprise + 0.20*competitionGap; lane: must-write (imp>=300) > opportunity",
+    "combined = 0.35*queryGap + 0.25*seasonality + 0.20*surprise + 0.20*competitionGap; lane: must-write (imp>=300) > opportunity; source=correlation は must-write にせず最後に並べる",
   summary: summarize(queue),
   // 型B 候補から決定的ルールで外した組の件数 (reason code → 件数。1 組が複数 reason を持ちうる)
   correlationExclusions: { ...spuriousTally, countPairOnly, sizePairOnly },
