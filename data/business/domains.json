@@ -60,6 +60,7 @@
       "manages": "サイトの中身 (ランキング・テーマ・ブログ・問いと Geo 分析) と、SEO・サイト内の動線・計測 (GSC・GA4・PSI)・OGP・ページ品質",
       "nav": [
         { "label": "ランキング", "href": "/site/rankings", "kind": "inventory" },
+        { "label": "ブログ", "href": "/site/blog", "kind": "inventory" },
         {
           "label": "問いと分析",
           "kind": "inventory",
@@ -68,7 +69,6 @@
             { "label": "Geo 分析", "href": "/site/geo" }
           ]
         },
-        { "label": "記事の処置の案", "href": "/site/fit", "kind": "actions" },
         {
           "label": "品質と検索",
           "kind": "results",
