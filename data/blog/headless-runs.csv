@@ -601,3 +601,6 @@ blog-batch-20261206c,2026-12-06,japanese-movers-in-prefecture-gap,claude-sonnet,
 blog-batch-20261206c-retry,2026-12-06,middle-school-students-1-per-vs-fire-department-emergency,claude-sonnet,claude-sonnet,low,2,2,29735,13607,0.2278,pass,PASS,102
 blog-batch-20261206c-retry,2026-12-06,soy-products-group-consumption-expenditure-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,29159,16118,0.2395,pass,PASS,122
 blog-batch-20261206c-retry,2026-12-06,gini-coefficient-disposable-income-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,42982,26358,0.4156,pass,REVISE,195
+blog-batch-20261207082139,2026-12-07,physical-disability-certificates-issued-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,9758,5077,0.0898,pass,PASS,40
+blog-batch-20261207082139,2026-12-07,municipal-resident-tax-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,10102,5564,0.0960,pass,PASS,46
+blog-batch-20261207082139,2026-12-07,physical-disability-certificates-issued-per-1000-prefecture,claude-sonnet,claude-sonnet,low,3,0,14823,9638,0.1363,reject,,75

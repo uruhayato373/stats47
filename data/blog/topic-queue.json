@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:20:31.645Z",
+  "generatedAt": "2026-12-07T08:33:28.561Z",
   "gscWeek": "2026-W48",
   "scoring": "combined = 0.35*queryGap + 0.25*seasonality + 0.20*surprise + 0.20*competitionGap; lane: must-write (imp>=300) > opportunity; source=correlation は must-write にせず最後に並べる",
   "summary": {
@@ -7,7 +7,7 @@
     "pending": 91,
     "inProgress": 1,
     "done": 120,
-    "mustWritePending": 12,
+    "mustWritePending": 4,
     "byArchetype": {
       "A": 40,
       "G": 15,
@@ -27,33 +27,6 @@
     "sizePairOnly": 10
   },
   "queue": [
-    {
-      "topicKey": "gap-fishery-species-catch-mackerel",
-      "archetype": "A",
-      "metricKeys": [
-        "fishery-species-catch-mackerel"
-      ],
-      "label": "サバ類漁獲量",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.7554521228751853,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 867,
-        "gscClicks": 15,
-        "gscPosition": 4.95,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/fishery-species-catch-mackerel"
-      },
-      "suggestedTitle": "サバ類漁獲量が多い県はどこ",
-      "combinedScore": 0.364,
-      "lane": "must-write",
-      "status": "pending",
-      "priority": 1
-    },
     {
       "topicKey": "gap-physical-disability-certificates-issued",
       "archetype": "A",
@@ -79,34 +52,7 @@
       "combinedScore": 0.352,
       "lane": "must-write",
       "status": "pending",
-      "priority": 2
-    },
-    {
-      "topicKey": "gap-fishery-species-catch-tuna",
-      "archetype": "A",
-      "metricKeys": [
-        "fishery-species-catch-tuna"
-      ],
-      "label": "マグロ類漁獲量",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.7207294241589395,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 635,
-        "gscClicks": 6,
-        "gscPosition": 6.03,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/fishery-species-catch-tuna"
-      },
-      "suggestedTitle": "マグロ類漁獲量が多い県はどこ",
-      "combinedScore": 0.352,
-      "lane": "must-write",
-      "status": "pending",
-      "priority": 3
+      "priority": 1
     },
     {
       "topicKey": "gap-municipal-resident-tax",
@@ -133,169 +79,7 @@
       "combinedScore": 0.348,
       "lane": "must-write",
       "status": "pending",
-      "priority": 4
-    },
-    {
-      "topicKey": "gap-fishery-species-catch-pacific-saury",
-      "archetype": "A",
-      "metricKeys": [
-        "fishery-species-catch-pacific-saury"
-      ],
-      "label": "サンマ漁獲量",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.7067197172264277,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 560,
-        "gscClicks": 7,
-        "gscPosition": 7.76,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/fishery-species-catch-pacific-saury"
-      },
-      "suggestedTitle": "サンマ漁獲量が多い県はどこ",
-      "combinedScore": 0.347,
-      "lane": "must-write",
-      "status": "pending",
-      "priority": 5
-    },
-    {
-      "topicKey": "gap-fishery-species-catch-snow-crab",
-      "archetype": "A",
-      "metricKeys": [
-        "fishery-species-catch-snow-crab"
-      ],
-      "label": "ズワイガニ漁獲量",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.7012125238424649,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 533,
-        "gscClicks": 19,
-        "gscPosition": 5.61,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/fishery-species-catch-snow-crab"
-      },
-      "suggestedTitle": "ズワイガニ漁獲量が多い県はどこ",
-      "combinedScore": 0.345,
-      "lane": "must-write",
-      "status": "pending",
-      "priority": 6
-    },
-    {
-      "topicKey": "gap-port-container-count",
-      "archetype": "A",
-      "metricKeys": [
-        "port-container-count"
-      ],
-      "label": "コンテナ取扱個数（港湾統計）",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.6893094394982217,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 479,
-        "gscClicks": 5,
-        "gscPosition": 8.31,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/port-container-count"
-      },
-      "suggestedTitle": "コンテナ取扱個が多い県はどこ",
-      "combinedScore": 0.341,
-      "lane": "must-write",
-      "status": "pending",
-      "priority": 7
-    },
-    {
-      "topicKey": "gap-fishing-port-count-by-type",
-      "archetype": "A",
-      "metricKeys": [
-        "fishing-port-count-by-type"
-      ],
-      "label": "漁港数（漁港種類計）",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.6816063158762377,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 447,
-        "gscClicks": 7,
-        "gscPosition": 7.4,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/fishing-port-count-by-type"
-      },
-      "suggestedTitle": "漁港が多い県はどこ",
-      "combinedScore": 0.339,
-      "lane": "must-write",
-      "status": "pending",
-      "priority": 8
-    },
-    {
-      "topicKey": "gap-fishery-species-catch-sardine",
-      "archetype": "A",
-      "metricKeys": [
-        "fishery-species-catch-sardine"
-      ],
-      "label": "イワシ類漁獲量",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.6749309345441037,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 421,
-        "gscClicks": 7,
-        "gscPosition": 6.75,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/fishery-species-catch-sardine"
-      },
-      "suggestedTitle": "イワシ類漁獲量が多い県はどこ",
-      "combinedScore": 0.336,
-      "lane": "must-write",
-      "status": "pending",
-      "priority": 9
-    },
-    {
-      "topicKey": "gap-fishery-species-catch-yellowtail",
-      "archetype": "A",
-      "metricKeys": [
-        "fishery-species-catch-yellowtail"
-      ],
-      "label": "ブリ類漁獲量",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.6722533240215007,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 411,
-        "gscClicks": 9,
-        "gscPosition": 6.46,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/fishery-species-catch-yellowtail"
-      },
-      "suggestedTitle": "ブリ類漁獲量が多い県はどこ",
-      "combinedScore": 0.335,
-      "lane": "must-write",
-      "status": "pending",
-      "priority": 10
+      "priority": 2
     },
     {
       "topicKey": "gap-public-assistance-purpose-expense-municipal",
@@ -322,7 +106,7 @@
       "combinedScore": 0.333,
       "lane": "must-write",
       "status": "pending",
-      "priority": 11
+      "priority": 3
     },
     {
       "topicKey": "gap-abortion-rate",
@@ -349,7 +133,7 @@
       "combinedScore": 0.326,
       "lane": "must-write",
       "status": "pending",
-      "priority": 12
+      "priority": 4
     },
     {
       "topicKey": "migration-13000",
@@ -374,7 +158,7 @@
       "combinedScore": 0.695,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 13
+      "priority": 5
     },
     {
       "topicKey": "migration-04000",
@@ -399,7 +183,7 @@
       "combinedScore": 0.627,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 14
+      "priority": 6
     },
     {
       "topicKey": "migration-14000",
@@ -480,7 +264,7 @@
       "combinedScore": 0.607,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 15
+      "priority": 7
     },
     {
       "topicKey": "migration-22000",
@@ -505,7 +289,7 @@
       "combinedScore": 0.6,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 16
+      "priority": 8
     },
     {
       "topicKey": "migration-27000",
@@ -558,7 +342,7 @@
       "combinedScore": 0.589,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 17
+      "priority": 9
     },
     {
       "topicKey": "migration-28000",
@@ -583,7 +367,7 @@
       "combinedScore": 0.589,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 18
+      "priority": 10
     },
     {
       "topicKey": "migration-44000",
@@ -664,7 +448,7 @@
       "combinedScore": 0.578,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 19
+      "priority": 11
     },
     {
       "topicKey": "migration-15000",
@@ -745,7 +529,7 @@
       "combinedScore": 0.575,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 20
+      "priority": 12
     },
     {
       "topicKey": "migration-46000",
@@ -770,7 +554,7 @@
       "combinedScore": 0.575,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 21
+      "priority": 13
     },
     {
       "topicKey": "migration-47000",
@@ -795,7 +579,7 @@
       "combinedScore": 0.575,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 22
+      "priority": 14
     },
     {
       "topicKey": "migration-05000",
@@ -820,7 +604,7 @@
       "combinedScore": 0.571,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 23
+      "priority": 15
     },
     {
       "topicKey": "migration-12000",
@@ -845,7 +629,7 @@
       "combinedScore": 0.571,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 24
+      "priority": 16
     },
     {
       "topicKey": "migration-20000",
@@ -898,7 +682,7 @@
       "combinedScore": 0.571,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 25
+      "priority": 17
     },
     {
       "topicKey": "migration-01000",
@@ -923,7 +707,7 @@
       "combinedScore": 0.567,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 26
+      "priority": 18
     },
     {
       "topicKey": "migration-07000",
@@ -948,7 +732,7 @@
       "combinedScore": 0.563,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 27
+      "priority": 19
     },
     {
       "topicKey": "gap-per-taxpayer-income",
@@ -975,7 +759,7 @@
       "combinedScore": 0.548,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 28
+      "priority": 20
     },
     {
       "topicKey": "gap-gini-coefficient-disposable-income",
@@ -1002,34 +786,7 @@
       "combinedScore": 0.542,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 29
-    },
-    {
-      "topicKey": "gap-pilot-annual-income",
-      "archetype": "A",
-      "metricKeys": [
-        "pilot-annual-income"
-      ],
-      "label": "航空機操縦士の平均年収",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.5476788717984818,
-        "seasonality": 1,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 134,
-        "gscClicks": 1,
-        "gscPosition": 13.36,
-        "seasonLabel": "ボーナス・貯蓄",
-        "rankingUrl": "/ranking/pilot-annual-income"
-      },
-      "suggestedTitle": "航空機操縦士の平均年収が多い県はどこ",
-      "combinedScore": 0.542,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 30
+      "priority": 21
     },
     {
       "topicKey": "migration-17000",
@@ -1080,7 +837,7 @@
       "combinedScore": 0.445,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 31
+      "priority": 22
     },
     {
       "topicKey": "finance-gap-04000",
@@ -1103,7 +860,7 @@
       "combinedScore": 0.377,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 32
+      "priority": 23
     },
     {
       "topicKey": "finance-gap-14000",
@@ -1152,7 +909,7 @@
       "combinedScore": 0.359,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 33
+      "priority": 24
     },
     {
       "topicKey": "finance-gap-39000",
@@ -1201,7 +958,7 @@
       "combinedScore": 0.357,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 34
+      "priority": 25
     },
     {
       "topicKey": "finance-gap-22000",
@@ -1224,7 +981,7 @@
       "combinedScore": 0.35,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 35
+      "priority": 26
     },
     {
       "topicKey": "finance-gap-27000",
@@ -1247,7 +1004,7 @@
       "combinedScore": 0.344,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 36
+      "priority": 27
     },
     {
       "topicKey": "finance-gap-10000",
@@ -1270,7 +1027,7 @@
       "combinedScore": 0.339,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 37
+      "priority": 28
     },
     {
       "topicKey": "finance-gap-28000",
@@ -1293,7 +1050,7 @@
       "combinedScore": 0.339,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 38
+      "priority": 29
     },
     {
       "topicKey": "gap-commuters-to-other-prefecture",
@@ -1320,7 +1077,7 @@
       "combinedScore": 0.338,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 39
+      "priority": 30
     },
     {
       "topicKey": "finance-gap-44000",
@@ -1343,7 +1100,7 @@
       "combinedScore": 0.331,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 40
+      "priority": 31
     },
     {
       "topicKey": "finance-gap-30000",
@@ -1366,7 +1123,7 @@
       "combinedScore": 0.328,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 41
+      "priority": 32
     },
     {
       "topicKey": "finance-gap-34000",
@@ -1389,7 +1146,7 @@
       "combinedScore": 0.328,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 42
+      "priority": 33
     },
     {
       "topicKey": "finance-gap-15000",
@@ -1438,7 +1195,7 @@
       "combinedScore": 0.325,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 43
+      "priority": 34
     },
     {
       "topicKey": "finance-gap-42000",
@@ -1461,7 +1218,7 @@
       "combinedScore": 0.325,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 44
+      "priority": 35
     },
     {
       "topicKey": "finance-gap-46000",
@@ -1484,7 +1241,7 @@
       "combinedScore": 0.325,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 45
+      "priority": 36
     },
     {
       "topicKey": "finance-gap-47000",
@@ -1537,7 +1294,7 @@
       "combinedScore": 0.322,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 46
+      "priority": 37
     },
     {
       "topicKey": "gap-population-density-per-km2-inhabitable-area",
@@ -1564,7 +1321,7 @@
       "combinedScore": 0.322,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 47
+      "priority": 38
     },
     {
       "topicKey": "gap-disability-support-facility-count",
@@ -1591,7 +1348,7 @@
       "combinedScore": 0.321,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 48
+      "priority": 39
     },
     {
       "topicKey": "finance-gap-05000",
@@ -1614,7 +1371,7 @@
       "combinedScore": 0.321,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 49
+      "priority": 40
     },
     {
       "topicKey": "finance-gap-20000",
@@ -1667,7 +1424,7 @@
       "combinedScore": 0.319,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 50
+      "priority": 41
     },
     {
       "topicKey": "gap-marine-fishery-catch",
@@ -1694,7 +1451,7 @@
       "combinedScore": 0.316,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 51
+      "priority": 42
     },
     {
       "topicKey": "gap-theft-offenses-recognized",
@@ -1721,61 +1478,7 @@
       "combinedScore": 0.314,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 52
-    },
-    {
-      "topicKey": "gap-physical-disability-certificates-issued-per-1000",
-      "archetype": "A",
-      "metricKeys": [
-        "physical-disability-certificates-issued-per-1000"
-      ],
-      "label": "身体障害者手帳交付数",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.6095682239896234,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 234,
-        "gscClicks": 7,
-        "gscPosition": 6.28,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/physical-disability-certificates-issued-per-1000"
-      },
-      "suggestedTitle": "身体障害者手帳交付が多い県はどこ",
-      "combinedScore": 0.313,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 53
-    },
-    {
-      "topicKey": "gap-fishery-species-catch-scallop",
-      "archetype": "A",
-      "metricKeys": [
-        "fishery-species-catch-scallop"
-      ],
-      "label": "ホタテガイ漁獲量",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.6076514214160991,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 230,
-        "gscClicks": 3,
-        "gscPosition": 5.84,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/fishery-species-catch-scallop"
-      },
-      "suggestedTitle": "ホタテガイ漁獲量が多い県はどこ",
-      "combinedScore": 0.313,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 54
+      "priority": 43
     },
     {
       "topicKey": "gap-municipal-general-administration-staff",
@@ -1802,7 +1505,7 @@
       "combinedScore": 0.311,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 55
+      "priority": 44
     },
     {
       "topicKey": "gap-restaurant-count",
@@ -1829,7 +1532,7 @@
       "combinedScore": 0.309,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 56
+      "priority": 45
     },
     {
       "topicKey": "gap-hobby-participation-rate-video-games",
@@ -1856,34 +1559,7 @@
       "combinedScore": 0.309,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 57
-    },
-    {
-      "topicKey": "gap-annual-clear-days",
-      "archetype": "A",
-      "metricKeys": [
-        "annual-clear-days"
-      ],
-      "label": "年間快晴日数",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.5980682551156749,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 211,
-        "gscClicks": 0,
-        "gscPosition": 9.51,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/annual-clear-days"
-      },
-      "suggestedTitle": "年間快晴日が多い県はどこ",
-      "combinedScore": 0.309,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 58
+      "priority": 46
     },
     {
       "topicKey": "finance-gap-16000",
@@ -1936,7 +1612,7 @@
       "combinedScore": 0.308,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 59
+      "priority": 47
     },
     {
       "topicKey": "gap-crude-birth-rate",
@@ -1963,7 +1639,7 @@
       "combinedScore": 0.308,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 60
+      "priority": 48
     },
     {
       "topicKey": "gap-voter-turnout-mayor",
@@ -1990,7 +1666,7 @@
       "combinedScore": 0.307,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 61
+      "priority": 49
     },
     {
       "topicKey": "gap-railway-passengers",
@@ -2017,7 +1693,7 @@
       "combinedScore": 0.307,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 62
+      "priority": 50
     },
     {
       "topicKey": "gap-laspeyres-index-prefecture",
@@ -2044,7 +1720,7 @@
       "combinedScore": 0.307,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 63
+      "priority": 51
     },
     {
       "topicKey": "gap-japanese-population",
@@ -2071,7 +1747,7 @@
       "combinedScore": 0.307,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 64
+      "priority": 52
     },
     {
       "topicKey": "gap-ordinary-construction-expenses-prefecture",
@@ -2098,34 +1774,7 @@
       "combinedScore": 0.305,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 65
-    },
-    {
-      "topicKey": "gap-fishery-species-catch-pollock",
-      "archetype": "A",
-      "metricKeys": [
-        "fishery-species-catch-pollock"
-      ],
-      "label": "スケトウダラ漁獲量",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.5870046559867873,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 191,
-        "gscClicks": 6,
-        "gscPosition": 5.07,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/fishery-species-catch-pollock"
-      },
-      "suggestedTitle": "スケトウダラ漁獲量が多い県はどこ",
-      "combinedScore": 0.305,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 66
+      "priority": 53
     },
     {
       "topicKey": "gap-employed-people-ratio-tertiary",
@@ -2152,34 +1801,7 @@
       "combinedScore": 0.304,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 67
-    },
-    {
-      "topicKey": "gap-population-density-per-km2-total-area",
-      "archetype": "A",
-      "metricKeys": [
-        "population-density-per-km2-total-area"
-      ],
-      "label": "総面積１km2当たり人口密度",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.5816443782882804,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 182,
-        "gscClicks": 3,
-        "gscPosition": 7.27,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/population-density-per-km2-total-area"
-      },
-      "suggestedTitle": "総面積１km2当たり人口密度が多い県はどこ",
-      "combinedScore": 0.304,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 68
+      "priority": 54
     },
     {
       "topicKey": "gap-mothers-age-at-first-birth",
@@ -2206,31 +1828,409 @@
       "combinedScore": 0.302,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 69
+      "priority": 55
     },
     {
-      "topicKey": "gap-sports-participation-rate-judo",
+      "topicKey": "gap-hobby-participation-rate-calligraphy",
       "archetype": "A",
       "metricKeys": [
-        "sports-participation-rate-judo"
+        "hobby-participation-rate-calligraphy"
       ],
-      "label": "柔道の行動者率",
+      "label": "書道の行動者率",
       "source": "gsc-gap",
       "scores": {
-        "queryGap": 0.5785513547992004,
+        "queryGap": 0.5740719170658163,
         "seasonality": 0,
         "surprise": 0,
         "competitionGap": 0.5
       },
       "evidence": {
-        "gscImp": 177,
+        "gscImp": 170,
+        "gscClicks": 9,
+        "gscPosition": 4.79,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/hobby-participation-rate-calligraphy"
+      },
+      "suggestedTitle": "書道の行動者が多い県はどこ",
+      "combinedScore": 0.301,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 56
+    },
+    {
+      "topicKey": "gap-pharmaceutical-sales-count",
+      "archetype": "A",
+      "metricKeys": [
+        "pharmaceutical-sales-count"
+      ],
+      "label": "医薬品販売業数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5740719170658163,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 170,
+        "gscClicks": 6,
+        "gscPosition": 6.05,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/pharmaceutical-sales-count"
+      },
+      "suggestedTitle": "医薬品販売業が多い県はどこ",
+      "combinedScore": 0.301,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 57
+    },
+    {
+      "topicKey": "gap-beef-cattle-count",
+      "archetype": "A",
+      "metricKeys": [
+        "beef-cattle-count"
+      ],
+      "label": "肉用牛飼養頭数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5740719170658163,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 170,
         "gscClicks": 3,
         "gscPosition": 6.21,
         "seasonLabel": null,
-        "rankingUrl": "/ranking/sports-participation-rate-judo"
+        "rankingUrl": "/ranking/beef-cattle-count"
       },
-      "suggestedTitle": "柔道の行動者が多い県はどこ",
-      "combinedScore": 0.302,
+      "suggestedTitle": "肉用牛飼養頭が多い県はどこ",
+      "combinedScore": 0.301,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 58
+    },
+    {
+      "topicKey": "gap-sewage-flush-toilet-population",
+      "archetype": "A",
+      "metricKeys": [
+        "sewage-flush-toilet-population"
+      ],
+      "label": "下水道によるトイレ水洗化人口",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.566648270454957,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 159,
+        "gscClicks": 3,
+        "gscPosition": 6.4,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/sewage-flush-toilet-population"
+      },
+      "suggestedTitle": "下水道によるトイレ水洗化人口が多い県はどこ",
+      "combinedScore": 0.298,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 59
+    },
+    {
+      "topicKey": "gap-sports-participation-rate-tennis",
+      "archetype": "A",
+      "metricKeys": [
+        "sports-participation-rate-tennis"
+      ],
+      "label": "テニスの行動者率",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.565243836746588,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 157,
+        "gscClicks": 2,
+        "gscPosition": 5.28,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/sports-participation-rate-tennis"
+      },
+      "suggestedTitle": "テニスの行動者が多い県はどこ",
+      "combinedScore": 0.298,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 60
+    },
+    {
+      "topicKey": "gap-hobby-participation-rate-reading",
+      "archetype": "A",
+      "metricKeys": [
+        "hobby-participation-rate-reading"
+      ],
+      "label": "趣味としての読書の行動者率",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5631034962966509,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 154,
+        "gscClicks": 14,
+        "gscPosition": 4.94,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/hobby-participation-rate-reading"
+      },
+      "suggestedTitle": "趣味としての読書の行動者が多い県はどこ",
+      "combinedScore": 0.297,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 61
+    },
+    {
+      "topicKey": "gap-dementia-death-rate",
+      "archetype": "A",
+      "metricKeys": [
+        "dementia-death-rate"
+      ],
+      "label": "認知症死亡率",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5623808335300884,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 153,
+        "gscClicks": 5,
+        "gscPosition": 6.35,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/dementia-death-rate"
+      },
+      "suggestedTitle": "認知症死亡が多い県はどこ",
+      "combinedScore": 0.297,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 62
+    },
+    {
+      "topicKey": "gap-annual-minimum-relative-humidity",
+      "archetype": "A",
+      "metricKeys": [
+        "annual-minimum-relative-humidity"
+      ],
+      "label": "年間最小相対湿度",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5594424795378945,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 149,
+        "gscClicks": 2,
+        "gscPosition": 7.96,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/annual-minimum-relative-humidity"
+      },
+      "suggestedTitle": "年間最小相対湿度が多い県はどこ",
+      "combinedScore": 0.296,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 63
+    },
+    {
+      "topicKey": "gap-drug-enforcement-arrest-count",
+      "archetype": "A",
+      "metricKeys": [
+        "drug-enforcement-arrest-count"
+      ],
+      "label": "覚醒剤取締検挙件数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5571868269086944,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 146,
+        "gscClicks": 10,
+        "gscPosition": 4.08,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/drug-enforcement-arrest-count"
+      },
+      "suggestedTitle": "覚醒剤取締検挙件が多い県はどこ",
+      "combinedScore": 0.295,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 64
+    },
+    {
+      "topicKey": "gap-labor-force-population-city",
+      "archetype": "A",
+      "metricKeys": [
+        "labor-force-population-city"
+      ],
+      "label": "労働力人口",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5571868269086944,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 146,
+        "gscClicks": 5,
+        "gscPosition": 6.75,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/labor-force-population-city"
+      },
+      "suggestedTitle": "労働力人口が多い県はどこ",
+      "combinedScore": 0.295,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 65
+    },
+    {
+      "topicKey": "gap-meal-avg-time-male",
+      "archetype": "A",
+      "metricKeys": [
+        "meal-avg-time-male"
+      ],
+      "label": "食事の平均時間",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5501328388806144,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 137,
+        "gscClicks": 13,
+        "gscPosition": 5.53,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/meal-avg-time-male"
+      },
+      "suggestedTitle": "食事の平均時間が多い県はどこ",
+      "combinedScore": 0.293,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 66
+    },
+    {
+      "topicKey": "gap-high-school-club-per100-rugby-male",
+      "archetype": "A",
+      "metricKeys": [
+        "high-school-club-per100-rugby-male"
+      ],
+      "label": "高校男子 100人あたり ラグビー部員数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.548502868214805,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 135,
+        "gscClicks": 4,
+        "gscPosition": 7.01,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/high-school-club-per100-rugby-male"
+      },
+      "suggestedTitle": "高校男子 100人あたり ラグビー部員が多い県はどこ",
+      "combinedScore": 0.292,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 67
+    },
+    {
+      "topicKey": "gap-serious-crime-per-100k",
+      "archetype": "A",
+      "metricKeys": [
+        "serious-crime-per-100k"
+      ],
+      "label": "凶悪犯認知件数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.546012407912002,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 132,
+        "gscClicks": 6,
+        "gscPosition": 6.92,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/serious-crime-per-100k"
+      },
+      "suggestedTitle": "凶悪犯認知件が多い県はどこ",
+      "combinedScore": 0.291,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 68
+    },
+    {
+      "topicKey": "gap-workers-by-place-of-work",
+      "archetype": "A",
+      "metricKeys": [
+        "workers-by-place-of-work"
+      ],
+      "label": "従業地による就業者数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.546848748958516,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 133,
+        "gscClicks": 2,
+        "gscPosition": 6.09,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/workers-by-place-of-work"
+      },
+      "suggestedTitle": "従業地による就業者が多い県はどこ",
+      "combinedScore": 0.291,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 69
+    },
+    {
+      "topicKey": "gap-infant-deaths",
+      "archetype": "A",
+      "metricKeys": [
+        "infant-deaths"
+      ],
+      "label": "乳児死亡数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5426029519227831,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 128,
+        "gscClicks": 2,
+        "gscPosition": 8.92,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/infant-deaths"
+      },
+      "suggestedTitle": "乳児死亡が多い県はどこ",
+      "combinedScore": 0.29,
       "lane": "opportunity",
       "status": "pending",
       "priority": 70

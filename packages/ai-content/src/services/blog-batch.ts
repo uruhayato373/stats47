@@ -28,6 +28,9 @@ export interface MetricSourceInfo {
   displayName?: string;
 }
 
+const MAX_SLUG_LENGTH = 60;
+const GAP_SUFFIX = "-prefecture-gap";
+
 /**
  * topicKey → slug。**決定的**にする (毎回同じ slug になる)。
  * 既存記事と同じ命名 (`<metric>-prefecture-gap`) に寄せ、URL が長くなりすぎないよう切る。
@@ -39,11 +42,14 @@ export function slugForTopic(topic: Pick<TopicEntry, "topicKey" | "metricKeys" |
   const base =
     topic.archetype === "B" && topic.metricKeys.length >= 2
       ? `${topic.metricKeys[0]}-vs-${topic.metricKeys[1]}`
-      : `${primary}-prefecture-gap`;
-  if (base.length <= 60) return base;
-  const cut = base.slice(0, 60);
+      : `${primary}${GAP_SUFFIX}`;
+  if (base.length <= MAX_SLUG_LENGTH) return base;
+  // 型B 以外は末尾の `-prefecture-gap` を残して指標の側を切る。末尾が欠けると 4 型の規則 (content-types.json の
+  // suffix `-prefecture-gap`) に当たらず、書き終えた記事が「型が決まらない」で公開前の検査に落ちる (2026-12-07 の実例)。
+  const suffix = topic.archetype === "B" && topic.metricKeys.length >= 2 ? "" : GAP_SUFFIX;
+  const cut = base.slice(0, base.length - suffix.length).slice(0, MAX_SLUG_LENGTH - suffix.length);
   const boundary = cut.lastIndexOf("-");
-  return boundary > 20 ? cut.slice(0, boundary) : cut;
+  return (boundary > 20 ? cut.slice(0, boundary) : cut) + suffix;
 }
 
 /** GSC の pages.csv から、ランキングページの表示回数を key ごとに足す */
@@ -78,6 +84,14 @@ export interface RankedTopic {
  * pending のトピックを需要の大きい順に並べる。同じ需要はトピックのスコア順。
  * 既に送り箱か公開済みにある slug は外す (実行中の記事に触らない)。同じ slug のトピックは先頭だけ残す。
  */
+/**
+ * 2 指標を機械的に組んだ相関の題材 (topic-queue の source=correlation) は、需要に関係なく最後に選ぶ。
+ * 組の需要は 2 指標のランキングページの表示回数の和で、組そのものを探す検索の数ではない。
+ * 同じ規則を待ち行列の生成 (build-topic-queue.mjs の DEFERRED_SOURCES) が持ち、根拠の数字はそちらにある。
+ */
+const DEFERRED_SOURCES = new Set(["correlation"]);
+const isDeferred = (t: Pick<TopicEntry, "source">) => DEFERRED_SOURCES.has(t.source ?? "");
+
 export function rankBatchTopics(input: {
   topics: readonly TopicEntry[];
   source: string | null;
@@ -95,7 +109,12 @@ export function rankBatchTopics(input: {
       demand: topic.metricKeys.reduce((sum, key) => sum + (demand.get(key) ?? 0), 0),
     }))
     .filter((r) => !takenSlugs.has(r.slug))
-    .sort((a, b) => b.demand - a.demand || (b.topic.combinedScore ?? 0) - (a.topic.combinedScore ?? 0));
+    .sort(
+      (a, b) =>
+        Number(isDeferred(a.topic)) - Number(isDeferred(b.topic)) ||
+        b.demand - a.demand ||
+        (b.topic.combinedScore ?? 0) - (a.topic.combinedScore ?? 0),
+    );
   const seen = new Set<string>();
   return ranked.filter((r) => {
     if (seen.has(r.slug)) return false;

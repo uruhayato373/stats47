@@ -346,6 +346,77 @@ for (const [key, g] of gscRanking) {
   });
 }
 
+// ── (a') gsc-gap の後処理: 書けない題材と、同じ指標の見方違いを外す (2026-12-07 BLOG-TOPIC-QUEUE-FOLLOWUP-01) ──
+// 1. 準備 (generate-blog-article.ts) のデータ検査で必ず止まる題材を先に外す。判定の正本は
+//    packages/ai-content/src/services/blog-topic-gate.ts (行数 40〜47・値の種類 10 以上・家計調査は 0 でない県が 40 以上)。
+//    ここは待ち行列に書けない題材を並べないための前さばきで、最終の判定は準備が行う。値が取れないときは外さない。
+// 2. 実数と人口あたりのように同じ指標の見方違い (key の末尾が -per-…) は、表示回数の最も大きい 1 題だけを残す。
+//    書き終えた題材・執筆中の題材と同じ指標なら、残りも出さない (同じ問いの記事が 2 本並ぶと検索で食い合う)。
+const GATE_MIN_ROWS = 40;
+const GATE_MAX_ROWS = 47;
+const GATE_MIN_DISTINCT = 10;
+const FETCH_CONCURRENCY = 12;
+async function unwritableReason(key, isKakei) {
+  try {
+    const res = await fetch(`${R2_BASE}/app/ranking/${key}/values.json`);
+    if (!res.ok) return null;
+    const partitions = (await res.json()).partitions ?? [];
+    const latest = [...partitions].sort((a, b) => String(b.yearCode).localeCompare(String(a.yearCode)))[0];
+    if (!latest) return null;
+    const values = (latest.values ?? []).map((v) => v.value).filter((v) => typeof v === "number" && Number.isFinite(v));
+    if (values.length < GATE_MIN_ROWS || values.length > GATE_MAX_ROWS) return `${values.length} 行`;
+    if (new Set(values).size < GATE_MIN_DISTINCT) return `値が ${new Set(values).size} 種類`;
+    if (isKakei && values.filter((v) => v !== 0).length < GATE_MIN_ROWS) return "購入世帯のある県が 40 未満";
+    return null;
+  } catch {
+    return null;
+  }
+}
+const baseKeyOf = (key) => key.replace(/-per-[a-z0-9-]+$/, "");
+{
+  const settled = new Set(
+    (loadQueue()?.queue ?? [])
+      .filter((e) => e.source === "gsc-gap" && (e.status === "done" || e.status === "in-progress"))
+      .map((e) => baseKeyOf(e.metricKeys[0])),
+  );
+  const settledKeys = new Set(
+    (loadQueue()?.queue ?? []).filter((e) => e.status === "done" || e.status === "in-progress").map((e) => e.topicKey),
+  );
+  const unwritable = new Map();
+  const targets = candidates.filter((c) => !settledKeys.has(c.topicKey));
+  for (let i = 0; i < targets.length; i += FETCH_CONCURRENCY) {
+    await Promise.all(
+      targets.slice(i, i + FETCH_CONCURRENCY).map(async (c) => {
+        const reason = await unwritableReason(c.metricKeys[0], metrics.get(c.metricKeys[0])?.isKakei);
+        if (reason) unwritable.set(c.topicKey, reason);
+      }),
+    );
+  }
+  const bestOfBase = new Map();
+  for (const c of candidates) {
+    if (unwritable.has(c.topicKey) || settledKeys.has(c.topicKey)) continue;
+    const base = baseKeyOf(c.metricKeys[0]);
+    const best = bestOfBase.get(base);
+    if (!best || c.evidence.gscImp > best.evidence.gscImp) bestOfBase.set(base, c);
+  }
+  let duplicates = 0;
+  const kept = candidates.filter((c) => {
+    if (settledKeys.has(c.topicKey)) return true; // 状態の引き継ぎは下の upsert が行う
+    if (unwritable.has(c.topicKey)) return false;
+    const base = baseKeyOf(c.metricKeys[0]);
+    if (settled.has(base) || bestOfBase.get(base) !== c) {
+      duplicates++;
+      return false;
+    }
+    return true;
+  });
+  console.error(
+    `[gap-filter] 書けない題材を除外: ${unwritable.size} 件 (${[...unwritable].slice(0, 5).map(([k, r]) => `${k}: ${r}`).join(" / ")}) / 同じ指標の見方違いを除外: ${duplicates} 件`,
+  );
+  candidates.length = 0;
+  candidates.push(...kept);
+}
+
 // ── (b) correlation 候補 (B): GSC imp 上位キーの per-key top-20 からカテゴリ跨ぎ高相関 ──
 const topKeys = [...gscRanking.entries()]
   .filter(([key]) => metrics.get(key)?.isActive)
