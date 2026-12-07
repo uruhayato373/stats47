@@ -641,7 +641,7 @@
       "id": "ctr-opportunity::/blog/avg-height-high-school-2nd-male",
       "url": "/blog/avg-height-high-school-2nd-male",
       "type": "ctr-opportunity",
-      "status": "approved",
+      "status": "dismissed",
       "score": 0.0662,
       "scoreBreakdown": {
         "impact": 0.5907,
@@ -732,7 +732,9 @@
       "externalActionFlag": false,
       "pageType": "blog-detail",
       "approvedAt": "2026-11-30T20:24:07.551Z",
-      "approvedWeek": "2026-W49"
+      "approvedWeek": "2026-W49",
+      "dismissedAt": "2026-12-07T06:08:00.038Z",
+      "dismissReason": "検索の意図のずれ。10-20 の題名変更後もクリックが増えず、3 度目の変更はしない (2026-12-07 オーナー決定)"
     },
     {
       "id": "ctr-opportunity::/blog/manufacturing-aichi-dominance",
@@ -1023,7 +1025,7 @@
       "id": "ctr-opportunity::/blog/roadside-station-count-prefecture-gap",
       "url": "/blog/roadside-station-count-prefecture-gap",
       "type": "ctr-opportunity",
-      "status": "approved",
+      "status": "dismissed",
       "score": 0.0604,
       "scoreBreakdown": {
         "impact": 0.5397,
@@ -1114,7 +1116,9 @@
       "externalActionFlag": false,
       "pageType": "blog-detail",
       "approvedAt": "2026-11-30T20:29:18.366Z",
-      "approvedWeek": "2026-W49"
+      "approvedWeek": "2026-W49",
+      "dismissedAt": "2026-12-07T06:07:59.918Z",
+      "dismissReason": "検索の意図のずれ。10-20 の題名変更後もクリックが増えず、3 度目の変更はしない (2026-12-07 オーナー決定)"
     },
     {
       "id": "ctr-opportunity::/blog/area-ratio-prefecture-gap",
