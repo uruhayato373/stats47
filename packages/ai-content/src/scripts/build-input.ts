@@ -109,9 +109,9 @@ export async function buildRankingContentInput(
     top10: sorted.slice(0, 10).map(toRow),
     bottom10: sorted.slice(-10).map(toRow),
     allPrefectures: sorted.map((v) => ({ ...toRow(v), areaCode: v.areaCode })),
-    average: Math.round(
-      (national?.kind === "national-value" ? national.value : avg) * 100,
-    ) / 100,
+    // 丸めずに渡す。小数第 2 位で丸めると 0.0992 が 0.1 になり、平均の上下の県の数が審査 (丸めない単純平均) と
+    // ずれて FAQ が差し戻されていた (2026-12-08 一括生成の差し戻し 7 件)。表示の桁はプロンプト側の toLocaleString が決める
+    average: national?.kind === "national-value" ? national.value : avg,
     averageLabel:
       national?.kind === "national-value" ? national.label : simpleMeanLabel(sorted.length),
     min: Math.min(...nums),
