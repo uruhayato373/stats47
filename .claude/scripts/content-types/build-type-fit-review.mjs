@@ -20,7 +20,6 @@ const ROOT = resolve(fileURLToPath(import.meta.url), "../../../..");
 const BASE = process.env.R2_PUBLIC_FETCH_URL ?? R2_PUBLIC_BASE_URL;
 const OUT = join(ROOT, datasetPath("content.type-fit-review"));
 const CONCURRENCY = 8;
-const WEEKS = 4;
 
 async function fetchBody(slug) {
   for (let attempt = 0; attempt < 3; attempt++) {
@@ -48,13 +47,12 @@ async function fetchAll(slugs) {
 }
 
 function readTraffic() {
+  // pages.csv は 1 週ぶんで直近 28 日の集計なので、最新の 1 週だけを読む (週を足すと同じ日を重ねて数える)
   const dir = join(ROOT, datasetDir("gsc.snapshots"));
-  const weeks = readdirSync(dir).filter((w) => /^\d{4}-W\d{2}$/.test(w)).sort().slice(-WEEKS);
+  const weeks = readdirSync(dir).filter((w) => /^\d{4}-W\d{2}$/.test(w) && existsSync(join(dir, w, "pages.csv"))).sort().slice(-1);
   const traffic = new Map();
   for (const week of weeks) {
-    const file = join(dir, week, "pages.csv");
-    if (!existsSync(file)) continue;
-    for (const row of parseCsv(readFileSync(file, "utf8"))) {
+    for (const row of parseCsv(readFileSync(join(dir, week, "pages.csv"), "utf8"))) {
       const path = pathOfUrl(row.page ?? row.url ?? "");
       if (!path) continue;
       const t = traffic.get(path) ?? { clicks: 0, impressions: 0 };
