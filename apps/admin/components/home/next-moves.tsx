@@ -6,6 +6,7 @@ import { ErrorNote } from "@/components/ops/primitives";
 import { NextActions } from "@/components/site/next-actions";
 import { kpiIdOf } from "@/lib/improvements-by-kpi";
 import { AREA_LABEL, type CandidateArea } from "@/lib/search-growth";
+import { noteCirculation } from "@/lib/server/note-circulation";
 import { searchGrowth } from "@/lib/server/search-growth";
 import { hasError } from "@/lib/server/state-io";
 import { todoBoard } from "@/lib/server/todo";
@@ -29,6 +30,7 @@ export function NextMoves() {
   const approved = growth.rows.filter((r) => r.status === "approved");
   const pending = growth.rows.filter((r) => r.status === "pending").slice(0, TOP_PENDING);
   const effects = todoBoard().improvements.filter((r) => kpiIdOf(r.title) === SEARCH_KPI);
+  const note = noteCirculation();
   const areas = (Object.keys(AREA_LABEL) as CandidateArea[]).filter((a) => growth.counts[a] > 0);
   return (
     <Section title="今週の一手" note={growth.stale ? `候補が古い (${growth.generatedAt.slice(0, 10)} 作成)。週次の取得が止まっていないか確かめる。` : undefined}>
@@ -50,6 +52,15 @@ export function NextMoves() {
           件。承認済みを先に、次に審査する上位 {TOP_PENDING} 件を続けて出す。
         </p>
         <NextActions rows={[...approved, ...pending]} showArea />
+        {!hasError(note) && note.summary.sessions != null ? (
+          <p className="m-0 text-sm text-muted-foreground">
+            note からサイトへ来た訪問は直近 28 日で {note.summary.sessions.toLocaleString("ja-JP")}。導線が弱い記事が{" "}
+            <Link className={LINK} href="/channel/note">
+              {note.summary.weakCount} 本
+            </Link>{" "}
+            ある。
+          </p>
+        ) : null}
         {effects.length ? (
           <DataTable columns={["効果の判定待ち (検索のクリック)", "判定日"]}>
             {effects.map((e) => (

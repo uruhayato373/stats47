@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CircleCheckIcon, FileTextIcon, NotebookPenIcon, OctagonAlertIcon } from "lucide-react";
 
+import { NoteCirculationPanel } from "@/components/channel/note-circulation";
 import { ContentAuditPanel, FilterLink, StageBadge } from "@/components/content/content-ui";
 import { DataGrid, StatCard } from "@/components/admin-ui";
 import { Grid, Section } from "@/components/layout-primitives";
@@ -87,6 +88,8 @@ export default async function NoteContentPage({ searchParams }: { searchParams: 
           tone={data.note.some((x) => x.stage === "blocked") ? "warn" : "neutral"}
         />
       </Grid>
+
+      <NoteCirculationPanel />
 
       <div className="flex flex-col gap-2">
         <div className="flex flex-wrap gap-2">
