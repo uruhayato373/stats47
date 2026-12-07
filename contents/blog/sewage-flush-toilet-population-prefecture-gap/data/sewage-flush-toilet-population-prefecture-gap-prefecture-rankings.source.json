@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sewage-flush-toilet-population",
+  "year": "2021",
+  "unit": "人",
+  "label": "下水道によるトイレ水洗化人口",
+  "readerLabel": "下水道によるトイレ水洗化人口",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/sewage-flush-toilet-population/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sewage-flush-toilet-population-prefecture-gap --keys sewage-flush-toilet-population --data-name sewage-flush-toilet-population-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-07T10:11:40.971Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

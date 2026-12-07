@@ -85,7 +85,8 @@ export interface RankedTopic {
  * 既に送り箱か公開済みにある slug は外す (実行中の記事に触らない)。同じ slug のトピックは先頭だけ残す。
  */
 /**
- * 2 指標を機械的に組んだ相関の題材 (topic-queue の source=correlation) は、需要に関係なく最後に選ぶ。
+ * 2 指標を機械的に組んだ相関の題材 (topic-queue の source=correlation) は自動では選ばない。`--source correlation` か
+ * `--topics` で明示したときだけ書く (2026-12-07。最後に並べるだけだと、上位が書けなかった分を相関の組で埋めて 7 本書いた)。
  * 組の需要は 2 指標のランキングページの表示回数の和で、組そのものを探す検索の数ではない。
  * 同じ規則を待ち行列の生成 (build-topic-queue.mjs の DEFERRED_SOURCES) が持ち、根拠の数字はそちらにある。
  */
@@ -103,6 +104,7 @@ export function rankBatchTopics(input: {
   const ranked = topics
     .filter((t) => t.status === "pending" && t.metricKeys.length > 0)
     .filter((t) => source === null || matchesSource(t, source, metrics))
+    .filter((t) => !isDeferred(t) || source === "correlation")
     .map((topic) => ({
       topic,
       slug: slugForTopic(topic),

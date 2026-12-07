@@ -349,7 +349,7 @@ for (const [key, g] of gscRanking) {
 // ── (a') gsc-gap の後処理: 書けない題材と、同じ指標の見方違いを外す (2026-12-07 BLOG-TOPIC-QUEUE-FOLLOWUP-01) ──
 // 1. 準備 (generate-blog-article.ts) のデータ検査で必ず止まる題材を先に外す。判定の正本は
 //    packages/ai-content/src/services/blog-topic-gate.ts (行数 40〜47・値の種類 10 以上・家計調査は 0 でない県が 40 以上)。
-//    ここは待ち行列に書けない題材を並べないための前さばきで、最終の判定は準備が行う。値が取れないときは外さない。
+//    ここは待ち行列に書けない題材を並べないための前さばきで、最終の判定は準備が行う。404 は外し、通信の失敗では外さない。
 // 2. 実数と人口あたりのように同じ指標の見方違い (key の末尾が -per-…) は、表示回数の最も大きい 1 題だけを残す。
 //    書き終えた題材・執筆中の題材と同じ指標なら、残りも出さない (同じ問いの記事が 2 本並ぶと検索で食い合う)。
 const GATE_MIN_ROWS = 40;
@@ -359,6 +359,8 @@ const FETCH_CONCURRENCY = 12;
 async function unwritableReason(key, isKakei) {
   try {
     const res = await fetch(`${R2_BASE}/app/ranking/${key}/values.json`);
+    // 404 は R2 にランキングの値が無い = 準備の接地で必ず止まる (2026-12-07 に 8 題が 404 で書けなかった)
+    if (res.status === 404) return "ランキングの値が無い (404)";
     if (!res.ok) return null;
     const partitions = (await res.json()).partitions ?? [];
     const latest = [...partitions].sort((a, b) => String(b.yearCode).localeCompare(String(a.yearCode)))[0];

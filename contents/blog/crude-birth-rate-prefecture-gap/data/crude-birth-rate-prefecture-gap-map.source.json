@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "crude-birth-rate",
+  "year": "2023",
+  "unit": "人口千対",
+  "label": "粗出生率",
+  "readerLabel": "粗出生率",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/crude-birth-rate/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug crude-birth-rate-prefecture-gap --keys crude-birth-rate --with-map",
+  "fetchedAt": "2026-12-07T09:02:56.599Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

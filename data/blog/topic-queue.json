@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-07T08:33:28.561Z",
+  "generatedAt": "2026-12-07T10:21:43.804Z",
   "gscWeek": "2026-W48",
   "scoring": "combined = 0.35*queryGap + 0.25*seasonality + 0.20*surprise + 0.20*competitionGap; lane: must-write (imp>=300) > opportunity; source=correlation は must-write にせず最後に並べる",
   "summary": {
-    "total": 212,
-    "pending": 89,
+    "total": 213,
+    "pending": 61,
     "inProgress": 1,
-    "done": 122,
-    "mustWritePending": 2,
+    "done": 151,
+    "mustWritePending": 1,
     "byArchetype": {
-      "A": 38,
+      "A": 11,
       "G": 15,
       "F": 15,
       "D2": 1,
-      "B": 20
+      "B": 19
     }
   },
   "correlationExclusions": {
@@ -27,91 +27,6 @@
     "sizePairOnly": 10
   },
   "queue": [
-    {
-      "topicKey": "gap-physical-disability-certificates-issued",
-      "archetype": "A",
-      "metricKeys": [
-        "physical-disability-certificates-issued"
-      ],
-      "label": "身体障害者手帳交付数",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.7187814586747524,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 624,
-        "gscClicks": 22,
-        "gscPosition": 5.52,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/physical-disability-certificates-issued"
-      },
-      "suggestedTitle": "身体障害者手帳交付が多い県はどこ",
-      "combinedScore": 0.352,
-      "lane": "must-write",
-      "status": "done",
-      "priority": 1,
-      "done_at": "2026-12-07",
-      "published_slug": "physical-disability-certificates-issued-prefecture-gap"
-    },
-    {
-      "topicKey": "gap-municipal-resident-tax",
-      "archetype": "A",
-      "metricKeys": [
-        "municipal-resident-tax"
-      ],
-      "label": "市町村民税",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.7088877660789508,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 571,
-        "gscClicks": 8,
-        "gscPosition": 18.52,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/municipal-resident-tax"
-      },
-      "suggestedTitle": "市町村民税が多い県はどこ",
-      "combinedScore": 0.348,
-      "lane": "must-write",
-      "status": "done",
-      "priority": 2,
-      "done_at": "2026-12-07",
-      "published_slug": "municipal-resident-tax-prefecture-gap"
-    },
-    {
-      "topicKey": "gap-public-assistance-purpose-expense-municipal",
-      "archetype": "A",
-      "metricKeys": [
-        "public-assistance-purpose-expense-municipal"
-      ],
-      "label": "生活保護費",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.6655522527585921,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 387,
-        "gscClicks": 18,
-        "gscPosition": 6.11,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/public-assistance-purpose-expense-municipal"
-      },
-      "suggestedTitle": "生活保護費が多い県はどこ",
-      "combinedScore": 0.333,
-      "lane": "must-write",
-      "status": "pending",
-      "priority": 3
-    },
     {
       "topicKey": "gap-abortion-rate",
       "archetype": "A",
@@ -137,7 +52,7 @@
       "combinedScore": 0.326,
       "lane": "must-write",
       "status": "pending",
-      "priority": 4
+      "priority": 1
     },
     {
       "topicKey": "migration-13000",
@@ -162,7 +77,7 @@
       "combinedScore": 0.695,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 5
+      "priority": 2
     },
     {
       "topicKey": "migration-04000",
@@ -187,7 +102,7 @@
       "combinedScore": 0.627,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 6
+      "priority": 3
     },
     {
       "topicKey": "migration-14000",
@@ -268,7 +183,7 @@
       "combinedScore": 0.607,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 7
+      "priority": 4
     },
     {
       "topicKey": "migration-22000",
@@ -293,7 +208,7 @@
       "combinedScore": 0.6,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 8
+      "priority": 5
     },
     {
       "topicKey": "migration-27000",
@@ -346,7 +261,7 @@
       "combinedScore": 0.589,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 9
+      "priority": 6
     },
     {
       "topicKey": "migration-28000",
@@ -371,7 +286,7 @@
       "combinedScore": 0.589,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 10
+      "priority": 7
     },
     {
       "topicKey": "migration-44000",
@@ -452,7 +367,7 @@
       "combinedScore": 0.578,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 11
+      "priority": 8
     },
     {
       "topicKey": "migration-15000",
@@ -533,7 +448,7 @@
       "combinedScore": 0.575,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 12
+      "priority": 9
     },
     {
       "topicKey": "migration-46000",
@@ -558,7 +473,7 @@
       "combinedScore": 0.575,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 13
+      "priority": 10
     },
     {
       "topicKey": "migration-47000",
@@ -583,7 +498,7 @@
       "combinedScore": 0.575,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 14
+      "priority": 11
     },
     {
       "topicKey": "migration-05000",
@@ -608,7 +523,7 @@
       "combinedScore": 0.571,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 15
+      "priority": 12
     },
     {
       "topicKey": "migration-12000",
@@ -633,7 +548,7 @@
       "combinedScore": 0.571,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 16
+      "priority": 13
     },
     {
       "topicKey": "migration-20000",
@@ -686,7 +601,7 @@
       "combinedScore": 0.571,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 17
+      "priority": 14
     },
     {
       "topicKey": "migration-01000",
@@ -711,7 +626,7 @@
       "combinedScore": 0.567,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 18
+      "priority": 15
     },
     {
       "topicKey": "migration-07000",
@@ -736,34 +651,7 @@
       "combinedScore": 0.563,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 19
-    },
-    {
-      "topicKey": "gap-per-taxpayer-income",
-      "archetype": "A",
-      "metricKeys": [
-        "per-taxpayer-income"
-      ],
-      "label": "納税義務者1人当たり課税所得",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.565243836746588,
-        "seasonality": 1,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 157,
-        "gscClicks": 6,
-        "gscPosition": 7.27,
-        "seasonLabel": "ボーナス・貯蓄",
-        "rankingUrl": "/ranking/per-taxpayer-income"
-      },
-      "suggestedTitle": "納税義務者1人当たり課税所得が多い県はどこ",
-      "combinedScore": 0.548,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 20
+      "priority": 16
     },
     {
       "topicKey": "gap-gini-coefficient-disposable-income",
@@ -789,8 +677,10 @@
       "suggestedTitle": "等価可処分所得ジニ係が多い県はどこ",
       "combinedScore": 0.542,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 21
+      "status": "done",
+      "priority": 17,
+      "done_at": "2026-12-07",
+      "published_slug": "gini-coefficient-disposable-income-prefecture-gap"
     },
     {
       "topicKey": "migration-17000",
@@ -841,7 +731,7 @@
       "combinedScore": 0.445,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 22
+      "priority": 18
     },
     {
       "topicKey": "finance-gap-04000",
@@ -864,7 +754,7 @@
       "combinedScore": 0.377,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 23
+      "priority": 19
     },
     {
       "topicKey": "finance-gap-14000",
@@ -913,7 +803,7 @@
       "combinedScore": 0.359,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 24
+      "priority": 20
     },
     {
       "topicKey": "finance-gap-39000",
@@ -962,7 +852,7 @@
       "combinedScore": 0.357,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 25
+      "priority": 21
     },
     {
       "topicKey": "finance-gap-22000",
@@ -985,7 +875,7 @@
       "combinedScore": 0.35,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 26
+      "priority": 22
     },
     {
       "topicKey": "finance-gap-27000",
@@ -1008,7 +898,7 @@
       "combinedScore": 0.344,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 27
+      "priority": 23
     },
     {
       "topicKey": "finance-gap-10000",
@@ -1031,7 +921,7 @@
       "combinedScore": 0.339,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 28
+      "priority": 24
     },
     {
       "topicKey": "finance-gap-28000",
@@ -1054,34 +944,7 @@
       "combinedScore": 0.339,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 29
-    },
-    {
-      "topicKey": "gap-commuters-to-other-prefecture",
-      "archetype": "A",
-      "metricKeys": [
-        "commuters-to-other-prefecture"
-      ],
-      "label": "他県への通勤・通学者数",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.4660745449930116,
-        "seasonality": 0.3,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 64,
-        "gscClicks": 1,
-        "gscPosition": 5.92,
-        "seasonLabel": "新生活・家電",
-        "rankingUrl": "/ranking/commuters-to-other-prefecture"
-      },
-      "suggestedTitle": "他県への通勤が多い県はどこ",
-      "combinedScore": 0.338,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 30
+      "priority": 25
     },
     {
       "topicKey": "finance-gap-44000",
@@ -1104,7 +967,7 @@
       "combinedScore": 0.331,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 31
+      "priority": 26
     },
     {
       "topicKey": "finance-gap-30000",
@@ -1127,7 +990,7 @@
       "combinedScore": 0.328,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 32
+      "priority": 27
     },
     {
       "topicKey": "finance-gap-34000",
@@ -1150,7 +1013,7 @@
       "combinedScore": 0.328,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 33
+      "priority": 28
     },
     {
       "topicKey": "finance-gap-15000",
@@ -1199,7 +1062,7 @@
       "combinedScore": 0.325,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 34
+      "priority": 29
     },
     {
       "topicKey": "finance-gap-42000",
@@ -1222,7 +1085,7 @@
       "combinedScore": 0.325,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 35
+      "priority": 30
     },
     {
       "topicKey": "finance-gap-46000",
@@ -1245,7 +1108,7 @@
       "combinedScore": 0.325,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 36
+      "priority": 31
     },
     {
       "topicKey": "finance-gap-47000",
@@ -1297,8 +1160,10 @@
       "suggestedTitle": "児童相談所受付件が多い県はどこ",
       "combinedScore": 0.322,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 37
+      "status": "done",
+      "priority": 32,
+      "done_at": "2026-12-07",
+      "published_slug": "child-consultation-center-cases-prefecture-gap"
     },
     {
       "topicKey": "gap-population-density-per-km2-inhabitable-area",
@@ -1324,35 +1189,10 @@
       "suggestedTitle": "可住地面積１km2当たり人口密度が多い県はどこ",
       "combinedScore": 0.322,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 38
-    },
-    {
-      "topicKey": "gap-disability-support-facility-count",
-      "archetype": "A",
-      "metricKeys": [
-        "disability-support-facility-count"
-      ],
-      "label": "障害者支援施設等数",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.6326622494860872,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 288,
-        "gscClicks": 12,
-        "gscPosition": 7.11,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/disability-support-facility-count"
-      },
-      "suggestedTitle": "障害者支援施設等が多い県はどこ",
-      "combinedScore": 0.321,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 39
+      "status": "done",
+      "priority": 33,
+      "done_at": "2026-12-07",
+      "published_slug": "population-density-per-km2-inhabitable-area-prefecture-gap"
     },
     {
       "topicKey": "finance-gap-05000",
@@ -1375,7 +1215,7 @@
       "combinedScore": 0.321,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 40
+      "priority": 34
     },
     {
       "topicKey": "finance-gap-20000",
@@ -1427,8 +1267,10 @@
       "suggestedTitle": "15歳未満人口が多い県はどこ",
       "combinedScore": 0.319,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 41
+      "status": "done",
+      "priority": 35,
+      "done_at": "2026-12-07",
+      "published_slug": "young-population-ratio-prefecture-gap"
     },
     {
       "topicKey": "gap-marine-fishery-catch",
@@ -1454,8 +1296,10 @@
       "suggestedTitle": "海面漁業漁獲量が多い県はどこ",
       "combinedScore": 0.316,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 42
+      "status": "done",
+      "priority": 36,
+      "done_at": "2026-12-07",
+      "published_slug": "marine-fishery-catch-prefecture-gap"
     },
     {
       "topicKey": "gap-theft-offenses-recognized",
@@ -1481,8 +1325,10 @@
       "suggestedTitle": "窃盗犯認知件が多い県はどこ",
       "combinedScore": 0.314,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 43
+      "status": "done",
+      "priority": 37,
+      "done_at": "2026-12-07",
+      "published_slug": "theft-offenses-recognized-prefecture-gap"
     },
     {
       "topicKey": "gap-municipal-general-administration-staff",
@@ -1508,35 +1354,10 @@
       "suggestedTitle": "一般行政部門職員が多い県はどこ",
       "combinedScore": 0.311,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 44
-    },
-    {
-      "topicKey": "gap-restaurant-count",
-      "archetype": "A",
-      "metricKeys": [
-        "restaurant-count"
-      ],
-      "label": "飲食店数",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.5970099438019213,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 209,
-        "gscClicks": 5,
-        "gscPosition": 7.07,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/restaurant-count"
-      },
-      "suggestedTitle": "飲食店が多い県はどこ",
-      "combinedScore": 0.309,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 45
+      "status": "done",
+      "priority": 38,
+      "done_at": "2026-12-07",
+      "published_slug": "municipal-general-administration-staff-prefecture-gap"
     },
     {
       "topicKey": "gap-hobby-participation-rate-video-games",
@@ -1562,8 +1383,10 @@
       "suggestedTitle": "ゲームの行動者が多い県はどこ",
       "combinedScore": 0.309,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 46
+      "status": "done",
+      "priority": 39,
+      "done_at": "2026-12-07",
+      "published_slug": "hobby-participation-rate-video-games-prefecture-gap"
     },
     {
       "topicKey": "finance-gap-16000",
@@ -1615,8 +1438,10 @@
       "suggestedTitle": "児童相談所における児童虐待相談の対応件が多い県はどこ",
       "combinedScore": 0.308,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 47
+      "status": "done",
+      "priority": 40,
+      "done_at": "2026-12-07",
+      "published_slug": "child-abuse-consultation-cases-prefecture-gap"
     },
     {
       "topicKey": "gap-crude-birth-rate",
@@ -1642,8 +1467,10 @@
       "suggestedTitle": "粗出生が多い県はどこ",
       "combinedScore": 0.308,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 48
+      "status": "done",
+      "priority": 41,
+      "done_at": "2026-12-07",
+      "published_slug": "crude-birth-rate-prefecture-gap"
     },
     {
       "topicKey": "gap-voter-turnout-mayor",
@@ -1669,8 +1496,10 @@
       "suggestedTitle": "市区町村長選挙投票が多い県はどこ",
       "combinedScore": 0.307,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 49
+      "status": "done",
+      "priority": 42,
+      "done_at": "2026-12-07",
+      "published_slug": "voter-turnout-mayor-prefecture-gap"
     },
     {
       "topicKey": "gap-railway-passengers",
@@ -1696,8 +1525,10 @@
       "suggestedTitle": "鉄道駅 乗降客が多い県はどこ",
       "combinedScore": 0.307,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 50
+      "status": "done",
+      "priority": 43,
+      "done_at": "2026-12-07",
+      "published_slug": "railway-passengers-prefecture-gap"
     },
     {
       "topicKey": "gap-laspeyres-index-prefecture",
@@ -1723,8 +1554,10 @@
       "suggestedTitle": "ラスパイレス指が多い県はどこ",
       "combinedScore": 0.307,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 51
+      "status": "done",
+      "priority": 44,
+      "done_at": "2026-12-07",
+      "published_slug": "laspeyres-index-prefecture-prefecture-gap"
     },
     {
       "topicKey": "gap-japanese-population",
@@ -1750,8 +1583,10 @@
       "suggestedTitle": "日本人人口が多い県はどこ",
       "combinedScore": 0.307,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 52
+      "status": "done",
+      "priority": 45,
+      "done_at": "2026-12-07",
+      "published_slug": "japanese-population-prefecture-gap"
     },
     {
       "topicKey": "gap-ordinary-construction-expenses-prefecture",
@@ -1777,8 +1612,10 @@
       "suggestedTitle": "普通建設事業費が多い県はどこ",
       "combinedScore": 0.305,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 53
+      "status": "done",
+      "priority": 46,
+      "done_at": "2026-12-07",
+      "published_slug": "ordinary-construction-expenses-prefecture-prefecture-gap"
     },
     {
       "topicKey": "gap-employed-people-ratio-tertiary",
@@ -1804,8 +1641,10 @@
       "suggestedTitle": "第3次産業就業者が多い県はどこ",
       "combinedScore": 0.304,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 54
+      "status": "done",
+      "priority": 47,
+      "done_at": "2026-12-07",
+      "published_slug": "employed-people-ratio-tertiary-prefecture-gap"
     },
     {
       "topicKey": "gap-mothers-age-at-first-birth",
@@ -1831,8 +1670,10 @@
       "suggestedTitle": "第1子出生時の母の平均年齢が多い県はどこ",
       "combinedScore": 0.302,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 55
+      "status": "done",
+      "priority": 48,
+      "done_at": "2026-12-07",
+      "published_slug": "mothers-age-at-first-birth-prefecture-gap"
     },
     {
       "topicKey": "gap-hobby-participation-rate-calligraphy",
@@ -1858,8 +1699,10 @@
       "suggestedTitle": "書道の行動者が多い県はどこ",
       "combinedScore": 0.301,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 56
+      "status": "done",
+      "priority": 49,
+      "done_at": "2026-12-07",
+      "published_slug": "hobby-participation-rate-calligraphy-prefecture-gap"
     },
     {
       "topicKey": "gap-pharmaceutical-sales-count",
@@ -1885,8 +1728,10 @@
       "suggestedTitle": "医薬品販売業が多い県はどこ",
       "combinedScore": 0.301,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 57
+      "status": "done",
+      "priority": 50,
+      "done_at": "2026-12-07",
+      "published_slug": "pharmaceutical-sales-count-prefecture-gap"
     },
     {
       "topicKey": "gap-beef-cattle-count",
@@ -1912,8 +1757,37 @@
       "suggestedTitle": "肉用牛飼養頭が多い県はどこ",
       "combinedScore": 0.301,
       "lane": "opportunity",
+      "status": "done",
+      "priority": 51,
+      "done_at": "2026-12-07",
+      "published_slug": "beef-cattle-count-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-restaurant-count-per-1000",
+      "archetype": "A",
+      "metricKeys": [
+        "restaurant-count-per-1000"
+      ],
+      "label": "飲食店数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5707585876496011,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 165,
+        "gscClicks": 0,
+        "gscPosition": 8.97,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/restaurant-count-per-1000"
+      },
+      "suggestedTitle": "飲食店が多い県はどこ",
+      "combinedScore": 0.3,
+      "lane": "opportunity",
       "status": "pending",
-      "priority": 58
+      "priority": 52
     },
     {
       "topicKey": "gap-sewage-flush-toilet-population",
@@ -1939,8 +1813,10 @@
       "suggestedTitle": "下水道によるトイレ水洗化人口が多い県はどこ",
       "combinedScore": 0.298,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 59
+      "status": "done",
+      "priority": 53,
+      "done_at": "2026-12-07",
+      "published_slug": "sewage-flush-toilet-population-prefecture-gap"
     },
     {
       "topicKey": "gap-sports-participation-rate-tennis",
@@ -1966,8 +1842,10 @@
       "suggestedTitle": "テニスの行動者が多い県はどこ",
       "combinedScore": 0.298,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 60
+      "status": "done",
+      "priority": 54,
+      "done_at": "2026-12-07",
+      "published_slug": "sports-participation-rate-tennis-prefecture-gap"
     },
     {
       "topicKey": "gap-hobby-participation-rate-reading",
@@ -1993,8 +1871,10 @@
       "suggestedTitle": "趣味としての読書の行動者が多い県はどこ",
       "combinedScore": 0.297,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 61
+      "status": "done",
+      "priority": 55,
+      "done_at": "2026-12-07",
+      "published_slug": "hobby-participation-rate-reading-prefecture-gap"
     },
     {
       "topicKey": "gap-dementia-death-rate",
@@ -2021,7 +1901,7 @@
       "combinedScore": 0.297,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 62
+      "priority": 56
     },
     {
       "topicKey": "gap-annual-minimum-relative-humidity",
@@ -2047,8 +1927,10 @@
       "suggestedTitle": "年間最小相対湿度が多い県はどこ",
       "combinedScore": 0.296,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 63
+      "status": "done",
+      "priority": 57,
+      "done_at": "2026-12-07",
+      "published_slug": "annual-minimum-relative-humidity-prefecture-gap"
     },
     {
       "topicKey": "gap-drug-enforcement-arrest-count",
@@ -2074,35 +1956,10 @@
       "suggestedTitle": "覚醒剤取締検挙件が多い県はどこ",
       "combinedScore": 0.295,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 64
-    },
-    {
-      "topicKey": "gap-labor-force-population-city",
-      "archetype": "A",
-      "metricKeys": [
-        "labor-force-population-city"
-      ],
-      "label": "労働力人口",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.5571868269086944,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 146,
-        "gscClicks": 5,
-        "gscPosition": 6.75,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/labor-force-population-city"
-      },
-      "suggestedTitle": "労働力人口が多い県はどこ",
-      "combinedScore": 0.295,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 65
+      "status": "done",
+      "priority": 58,
+      "done_at": "2026-12-07",
+      "published_slug": "drug-enforcement-arrest-count-prefecture-gap"
     },
     {
       "topicKey": "gap-meal-avg-time-male",
@@ -2128,8 +1985,10 @@
       "suggestedTitle": "食事の平均時間が多い県はどこ",
       "combinedScore": 0.293,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 66
+      "status": "done",
+      "priority": 59,
+      "done_at": "2026-12-07",
+      "published_slug": "meal-avg-time-male-prefecture-gap"
     },
     {
       "topicKey": "gap-high-school-club-per100-rugby-male",
@@ -2155,8 +2014,10 @@
       "suggestedTitle": "高校男子 100人あたり ラグビー部員が多い県はどこ",
       "combinedScore": 0.292,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 67
+      "status": "done",
+      "priority": 60,
+      "done_at": "2026-12-07",
+      "published_slug": "high-school-club-per100-rugby-male-prefecture-gap"
     },
     {
       "topicKey": "gap-serious-crime-per-100k",
@@ -2182,35 +2043,10 @@
       "suggestedTitle": "凶悪犯認知件が多い県はどこ",
       "combinedScore": 0.291,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 68
-    },
-    {
-      "topicKey": "gap-workers-by-place-of-work",
-      "archetype": "A",
-      "metricKeys": [
-        "workers-by-place-of-work"
-      ],
-      "label": "従業地による就業者数",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.546848748958516,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 133,
-        "gscClicks": 2,
-        "gscPosition": 6.09,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/workers-by-place-of-work"
-      },
-      "suggestedTitle": "従業地による就業者が多い県はどこ",
-      "combinedScore": 0.291,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 69
+      "status": "done",
+      "priority": 61,
+      "done_at": "2026-12-07",
+      "published_slug": "serious-crime-per-100k-prefecture-gap"
     },
     {
       "topicKey": "gap-infant-deaths",
@@ -2235,6 +2071,224 @@
       },
       "suggestedTitle": "乳児死亡が多い県はどこ",
       "combinedScore": 0.29,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": 62,
+      "done_at": "2026-12-07",
+      "published_slug": "infant-deaths-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-disabled-employment-rate",
+      "archetype": "A",
+      "metricKeys": [
+        "disabled-employment-rate"
+      ],
+      "label": "障害者就職率",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5399757481764978,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 125,
+        "gscClicks": 10,
+        "gscPosition": 5.67,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/disabled-employment-rate"
+      },
+      "suggestedTitle": "障害者就職が多い県はどこ",
+      "combinedScore": 0.289,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 63
+    },
+    {
+      "topicKey": "gap-patent-application-count",
+      "archetype": "A",
+      "metricKeys": [
+        "patent-application-count"
+      ],
+      "label": "特許出願件数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5408583694340982,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 126,
+        "gscClicks": 7,
+        "gscPosition": 12.76,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/patent-application-count"
+      },
+      "suggestedTitle": "特許出願件が多い県はどこ",
+      "combinedScore": 0.289,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 64
+    },
+    {
+      "topicKey": "gap-specialized-school-count",
+      "archetype": "A",
+      "metricKeys": [
+        "specialized-school-count"
+      ],
+      "label": "専修学校数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5390860940060643,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 124,
+        "gscClicks": 4,
+        "gscPosition": 6.62,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/specialized-school-count"
+      },
+      "suggestedTitle": "専修学校が多い県はどこ",
+      "combinedScore": 0.289,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 65
+    },
+    {
+      "topicKey": "gap-marriages",
+      "archetype": "A",
+      "metricKeys": [
+        "marriages"
+      ],
+      "label": "婚姻件数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5408583694340982,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 126,
+        "gscClicks": 5,
+        "gscPosition": 10.08,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/marriages"
+      },
+      "suggestedTitle": "婚姻件が多い県はどこ",
+      "combinedScore": 0.289,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 66
+    },
+    {
+      "topicKey": "gap-pm25-compliant-general-station-count",
+      "archetype": "A",
+      "metricKeys": [
+        "pm25-compliant-general-station-count"
+      ],
+      "label": "PM2.5の環境基準達成局数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5372852322608681,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 122,
+        "gscClicks": 8,
+        "gscPosition": 6.21,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/pm25-compliant-general-station-count"
+      },
+      "suggestedTitle": "PM2.5の環境基準達成局が多い県はどこ",
+      "combinedScore": 0.288,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 67
+    },
+    {
+      "topicKey": "gap-specialized-school-students",
+      "archetype": "A",
+      "metricKeys": [
+        "specialized-school-students"
+      ],
+      "label": "専修学校生徒数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5381892939424704,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 123,
+        "gscClicks": 6,
+        "gscPosition": 6.52,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/specialized-school-students"
+      },
+      "suggestedTitle": "専修学校生徒が多い県はどこ",
+      "combinedScore": 0.288,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 68
+    },
+    {
+      "topicKey": "gap-bonus-admin-prefecture",
+      "archetype": "A",
+      "metricKeys": [
+        "bonus-admin-prefecture"
+      ],
+      "label": "一般行政職 期末・勤勉手当（ボーナス）",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5363737904022696,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 121,
+        "gscClicks": 5,
+        "gscPosition": 11.02,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/bonus-admin-prefecture"
+      },
+      "suggestedTitle": "一般行政職 期末が多い県はどこ",
+      "combinedScore": 0.288,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 69
+    },
+    {
+      "topicKey": "gap-business-opening-rate",
+      "archetype": "A",
+      "metricKeys": [
+        "business-opening-rate"
+      ],
+      "label": "開業率",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5335939536757585,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 118,
+        "gscClicks": 12,
+        "gscPosition": 5.19,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/business-opening-rate"
+      },
+      "suggestedTitle": "開業が多い県はどこ",
+      "combinedScore": 0.287,
       "lane": "opportunity",
       "status": "pending",
       "priority": 70
@@ -2977,40 +3031,62 @@
       "priority": 90
     },
     {
-      "topicKey": "corr-local-tax-ratio-pref-finance--physical-disability-certificates-issued",
-      "archetype": "B",
+      "topicKey": "gap-physical-disability-certificates-issued",
+      "archetype": "A",
       "metricKeys": [
-        "physical-disability-certificates-issued",
-        "local-tax-ratio-pref-finance"
+        "physical-disability-certificates-issued"
       ],
-      "label": "身体障害者手帳交付数 × 地方税割合 (r=0.75)",
-      "source": "correlation",
+      "label": "身体障害者手帳交付数",
+      "source": "gsc-gap",
       "scores": {
         "queryGap": 0.7187814586747524,
         "seasonality": 0,
-        "surprise": 0.745,
-        "competitionGap": 0.8
+        "surprise": 0,
+        "competitionGap": 0.5
       },
       "evidence": {
-        "pearsonR": 0.745,
-        "partialRPopulation": -0.579,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "socialsecurity",
-          "administrativefinancial"
-        ],
         "gscImp": 624,
-        "rankingUrls": [
-          "/ranking/physical-disability-certificates-issued",
-          "/ranking/local-tax-ratio-pref-finance"
-        ]
+        "gscClicks": 22,
+        "gscPosition": 5.52,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/physical-disability-certificates-issued"
       },
-      "suggestedTitle": "身体障害者手帳交付が多い県は地方税も多い?",
-      "combinedScore": 0.561,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 91
+      "suggestedTitle": "身体障害者手帳交付が多い県はどこ",
+      "combinedScore": 0.352,
+      "lane": "must-write",
+      "status": "done",
+      "priority": null,
+      "done_at": "2026-12-07",
+      "published_slug": "physical-disability-certificates-issued-prefecture-gap"
+    },
+    {
+      "topicKey": "gap-municipal-resident-tax",
+      "archetype": "A",
+      "metricKeys": [
+        "municipal-resident-tax"
+      ],
+      "label": "市町村民税",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.7088877660789508,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 571,
+        "gscClicks": 8,
+        "gscPosition": 18.52,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/municipal-resident-tax"
+      },
+      "suggestedTitle": "市町村民税が多い県はどこ",
+      "combinedScore": 0.348,
+      "lane": "must-write",
+      "status": "done",
+      "priority": null,
+      "done_at": "2026-12-07",
+      "published_slug": "municipal-resident-tax-prefecture-gap"
     },
     {
       "topicKey": "corr-employed-people-ratio-primary--per-taxpayer-taxable-income",

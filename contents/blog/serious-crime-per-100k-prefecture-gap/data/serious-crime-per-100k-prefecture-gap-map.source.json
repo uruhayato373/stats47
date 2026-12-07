@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "serious-crime-per-100k",
+  "year": "2023",
+  "unit": "件",
+  "label": "凶悪犯認知件数",
+  "readerLabel": "凶悪犯認知件数",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/serious-crime-per-100k/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug serious-crime-per-100k-prefecture-gap --keys serious-crime-per-100k --with-map",
+  "fetchedAt": "2026-12-07T10:12:02.486Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

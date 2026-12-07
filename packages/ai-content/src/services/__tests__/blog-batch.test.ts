@@ -81,7 +81,7 @@ describe("rankBatchTopics", () => {
     expect(ranked.map((r) => r.topic.metricKeys[0])).toEqual(["high", "tie-b", "tie-a", "low"]);
   });
 
-  it("相関の組 (source=correlation) は需要が大きくても最後に回す。相関の組だけ書いた記事は読まれていないため", () => {
+  it("相関の組 (source=correlation) は需要が大きくても自動では選ばない。相関の組だけ書いた記事は読まれていないため", () => {
     const ranked = rankBatchTopics({
       ...base,
       topics: [
@@ -90,7 +90,7 @@ describe("rankBatchTopics", () => {
       ],
       demand: new Map([["pair-a", 900], ["pair-b", 900], ["single", 10]]),
     });
-    expect(ranked.map((r) => r.topic.metricKeys[0])).toEqual(["single", "pair-a"]);
+    expect(ranked.map((r) => r.topic.metricKeys[0])).toEqual(["single"]);
   });
 
   it("2 指標の需要は足す", () => {

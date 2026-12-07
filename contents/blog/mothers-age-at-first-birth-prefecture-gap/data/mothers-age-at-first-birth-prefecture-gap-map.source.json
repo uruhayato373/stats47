@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mothers-age-at-first-birth",
+  "year": "2024",
+  "unit": "歳",
+  "label": "第1子出生時の母の平均年齢",
+  "readerLabel": "第1子出生時の母の平均年齢",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/mothers-age-at-first-birth/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mothers-age-at-first-birth-prefecture-gap --keys mothers-age-at-first-birth --with-map",
+  "fetchedAt": "2026-12-07T09:02:52.993Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

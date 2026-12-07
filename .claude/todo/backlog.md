@@ -37,6 +37,14 @@ updated: 2026-11-01
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [BLOG-IMAGEGEN-FOLLOWUP-01] ブログの背景の生成で見つかった穴 (2026-12-07 の 30 本の量産)
+タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-07]
+- **依頼ファイルが無くても生成が止まらない**: `.local/blog-imagegen/requests/<slug>.json` が無い slug で Codex に生成を頼むと、指示文なしで無関係の絵 (パンケーキ) を作った。生成の前に依頼ファイルの有無を確かめ、無ければ止める。
+- **認知症の記事 (`dementia-death-rate-prefecture-gap`) の背景が作れない**: 同じ指示文で 2 回とも人の頭の横顔のパズルになった。指示文の生成 (`blog-fullbleed-background.ts`) に頭・顔の形を禁じる行を足してから作り直す。下書きは送り箱に残してある (公開待ちにしていない)。
+- **指示文が禁じる生魚が出る**: `marine-fishery-catch-prefecture-gap` は「生魚を出さない」指示なのに 2 回とも刺身の海鮮丼になった。1 回目の絵で公開待ちにした。
+- **絵が似通う**: 「大小の器」の構図が多く、`japanese-population` と `population-density-per-km2-inhabitable-area` はどちらも大小の茶碗のご飯、`mothers-age-at-first-birth` と `crude-birth-rate` はどちらも赤ちゃんの靴。記事ごとに見分けられる絵という決まり (`generate-blog-images` SKILL) に届いていない。
+- **完了条件**: 上の 4 点を直し、認知症の記事を公開待ちにする。
+
 ### [ADSENSE-AUTOADS-TOP-CLS-01] スマホで自動広告がページの最上部に後から差し込まれ、本文が 432px 下がる (CLS 0.44)
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-12-06] [領域:広告] [待ち:ログイン]
 

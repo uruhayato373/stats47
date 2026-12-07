@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "marine-fishery-catch",
+  "year": "2023",
+  "unit": "トン",
+  "label": "海面漁業漁獲量",
+  "readerLabel": "海面漁業漁獲量",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/marine-fishery-catch/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug marine-fishery-catch-prefecture-gap --keys marine-fishery-catch --data-name marine-fishery-catch-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-07T10:11:51.223Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

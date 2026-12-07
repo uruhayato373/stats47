@@ -85,7 +85,7 @@ stats47.jp の `/blog/{slug}` 記事を新規作成または brushup する際�
 npm run blog:batch -- --source kakei-chousa --count 6
 ```
 
-対象選定 (topic-queue の pending × 直近 4 週の GSC 表示回数の順。2 指標の相関の組 `source=correlation` は最後。2026-12-07) → 準備 → research.md の取り込み → headless 最大 3 並列
+対象選定 (topic-queue の pending × 直近 4 週の GSC 表示回数の順。2 指標の相関の組 `source=correlation` は自動では選ばず、`--source correlation` か `--topics` で明示したときだけ書く。2026-12-07) → 準備 → research.md の取り込み → headless 最大 3 並列
 (`--retries 2 --revise-rounds 2`) → 合格分の `--ingest` → 結果の一覧、まで順に実行する。**公開も R2 への書き込みも
 しない。** push は人が行う。背景は Codex の工程なので、未生成の記事を一覧と作るコマンドで出す。一覧は `.local/ci/<run-id>-summary.md`。
 

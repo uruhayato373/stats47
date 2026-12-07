@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hobby-participation-rate-calligraphy",
+  "year": "2021",
+  "unit": "％",
+  "label": "書道の行動者率",
+  "readerLabel": "書道をした人の割合",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/hobby-participation-rate-calligraphy/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hobby-participation-rate-calligraphy-prefecture-gap --keys hobby-participation-rate-calligraphy --with-map",
+  "fetchedAt": "2026-12-07T10:12:04.444Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

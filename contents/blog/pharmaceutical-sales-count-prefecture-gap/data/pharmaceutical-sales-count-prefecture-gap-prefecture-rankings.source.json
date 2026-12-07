@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "pharmaceutical-sales-count",
+  "year": "2023",
+  "unit": "所",
+  "label": "医薬品販売業数",
+  "readerLabel": "医薬品販売業数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/pharmaceutical-sales-count/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug pharmaceutical-sales-count-prefecture-gap --keys pharmaceutical-sales-count --data-name pharmaceutical-sales-count-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-07T09:02:43.774Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

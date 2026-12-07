@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-club-per100-rugby-male",
+  "year": "2025",
+  "unit": "人",
+  "label": "高校男子 100人あたり ラグビー部員数",
+  "readerLabel": "高校男子100人あたりラグビー部員数",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/high-school-club-per100-rugby-male/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-club-per100-rugby-male-prefecture-gap --keys high-school-club-per100-rugby-male --with-map",
+  "fetchedAt": "2026-12-07T10:11:56.056Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}
