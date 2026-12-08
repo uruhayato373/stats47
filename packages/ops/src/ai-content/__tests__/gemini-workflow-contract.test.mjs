@@ -51,3 +51,13 @@ test("publisherは明示対象のskipとoutbox cleanup push失敗を成功扱い
   assert.match(publisher, /明示対象の公開が未完了/);
   assert.match(publisher, /outbox cleanup push failed/);
 });
+
+test("公開のあとに是正キューを R2 から作り直して書き戻す (管理画面の是正待ちが古いまま残らない)", () => {
+  // 2026-12-08: 日次の Gemini 生成を止めたあと是正キューの書き手がいなくなり、約 400 件を公開しても前日のまま残った
+  const step = publisher.split("- name: 🔁 Rebuild remediation queue from R2")[1]?.split("- name:")[0] ?? "";
+  assert.match(step, /env\.PUBLISHED != ''/);
+  assert.match(step, /build-ai-content-queue\.mjs --scope all/);
+  assert.match(step, /remediation-queue\.json/);
+  assert.match(step, /git push origin HEAD:develop/);
+  assert.match(step, /\[skip ci\]/);
+});

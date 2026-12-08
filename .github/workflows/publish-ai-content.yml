@@ -176,6 +176,27 @@ jobs:
           done
           [ "$PUSHED" = true ] || { echo "::error::outbox cleanup push failed"; exit 1; }
 
+      # 是正キューは R2 の解説から作り直す派生の台帳で、管理画面の「AI 解説の是正待ち」が読む。
+      # R2 の解説を書き換えるのはこの workflow だけなので、書いた直後に作り直す。日次の Gemini 生成を
+      # 止めたあと書き手がいなくなり、12-08 に約 400 件を公開してもキューが前日のまま残った。
+      # 公開そのものは済んでいるので、ここが失敗しても公開は赤にしない (警告だけ)。
+      - name: 🔁 Rebuild remediation queue from R2
+        if: ${{ env.PUBLISHED != '' && success() }}
+        run: |
+          Q="data/ai-content/remediation/remediation-queue.json data/ai-content/remediation/LATEST.md data/ai-content/remediation/progress-history.csv"
+          for i in 1 2 3; do
+            git fetch -q origin develop && git reset -q --hard origin/develop
+            if ! node .claude/scripts/ai-content/build-ai-content-queue.mjs --scope all; then
+              echo "::warning::是正キューの作り直しに失敗"; exit 0
+            fi
+            git add -- $Q
+            if git diff --cached --quiet; then echo "キューに変化なし"; exit 0; fi
+            git commit -q -m "chore(ai-content): 公開後に是正キューを R2 から作り直す [skip ci]"
+            if git push origin HEAD:develop; then echo "✅ 是正キューを更新"; exit 0; fi
+            echo "push retry $i"; sleep 3
+          done
+          echo "::warning::是正キューの push に失敗 (次の公開で作り直す)"
+
       - name: 🛑 Enforce explicit publish result
         if: ${{ always() && inputs.keys != '' }}
         run: |
