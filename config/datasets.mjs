@@ -1070,11 +1070,13 @@ export const DATASETS = [
       { field: "notes.$keys", to: "municipalities.housing-survey-expansion", key: "keys[]" },
     ],
   }),
-  d("municipalities.prefecture-ranking", "data/municipalities/catalog/prefecture-ranking.json", "ledger", "data", "data", "県名×市区町村ランキング (/municipalities/ranking/<指標>/<県コード>) を作る指標の選定 (全指標 × 47 県にしない。外した指標の理由を notes に持つ)。読み込みは packages/data-configs/src/geo-scope/municipality-prefecture-ranking.ts", {
+  d("municipalities.prefecture-ranking", "data/municipalities/catalog/prefecture-ranking.json", "ledger", "data", "data", "県名×市区町村ランキング (/municipalities/ranking/<指標>/<県コード>) を作る指標の選定と段階 (約 100 指標ずつ出す。外した指標の理由を excluded に持つ)。読み込みは packages/data-configs/src/geo-scope/municipality-prefecture-ranking.ts", {
     schema: "config/schema/municipalities.prefecture-ranking.schema.json",
     refs: [
-      { field: "keys[]", to: "registry:metrics" },
-      { field: "notes.$keys", to: "municipalities.prefecture-ranking", key: "keys[]" },
+      { field: "waves[].keys[]", to: "registry:metrics" },
+      { field: "waves[].commentaryKeys[]", to: "registry:metrics" },
+      { field: "queue[]", to: "registry:metrics" },
+      { field: "notes.$keys", to: "municipalities.prefecture-ranking", key: "waves[].keys[]" },
     ],
   }),
   d("areas.prefectures", "data/areas/master/prefectures.json", "master", "data", "data", "都道府県のマスタ (5 桁の都道府県コード・名前・ローマ字。JIS 順の 47 件)。読み込みは packages/area/src/data/index.ts (PREFECTURES)", {

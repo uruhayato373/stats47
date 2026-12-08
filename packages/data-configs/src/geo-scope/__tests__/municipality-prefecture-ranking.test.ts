@@ -18,4 +18,18 @@ describe('県名×市区町村ランキングの対象指標', () => {
     const excluded = new Set(ledger.excluded?.map((entry) => entry.label) ?? []);
     expect([...MUNICIPALITY_PREFECTURE_RANKING_KEYS].filter((key) => excluded.has(key))).toEqual([]);
   });
+
+  it('予定の段階の指標はまだページにしない (段階ごとに出し、4 週の判定を経てから次へ進む)', () => {
+    const planned = ledger.waves.filter((wave) => wave.status === 'planned').flatMap((wave) => wave.keys);
+    expect(planned.filter((key) => MUNICIPALITY_PREFECTURE_RANKING_KEYS.has(key))).toEqual([]);
+  });
+
+  it('1 つの指標は段階・順番待ち・外したもののどれか 1 か所にだけ載る', () => {
+    const all = [
+      ...ledger.waves.flatMap((wave) => wave.keys),
+      ...ledger.queue,
+      ...(ledger.excluded ?? []).map((entry) => entry.label),
+    ];
+    expect(all.filter((key, index) => all.indexOf(key) !== index)).toEqual([]);
+  });
 });

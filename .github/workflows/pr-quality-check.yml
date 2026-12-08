@@ -909,6 +909,14 @@ jobs:
           node .claude/scripts/estat/check-ssds-level-coverage.mjs
         continue-on-error: false
 
+      - name: 🗾 Municipality Prefecture Ranking Waves
+        run: |
+          # 県名×市区町村ランキングを約 100 指標ずつ出す段階の判定 (解説が揃うまで出さない・28 日の窓が出した後に入るまで判定しない) を担保 (2026-12-08)。
+          # 台帳: data/municipalities/catalog/prefecture-ranking.json。状況は毎週の監査が出す。
+          npm run muni:pref-waves:test
+          node .claude/scripts/municipalities/prefecture-ranking-waves.mjs
+        continue-on-error: false
+
       - name: 🧾 Kakei Ledger Gate
         run: |
           # 家計調査の台帳 (data/estat/kakei-ledger/ledger.json) が今の metric config・採否判断と一致することを担保。
