@@ -9,12 +9,17 @@ export interface RegionRankRow {
  * 地方の中の位置を言葉にする。7 県中 4 番目を「中ほどより上」と書く誤りが 2026-12-08 の一括生成で
  * 約 15 件差し戻されたので、数えさせずに言葉で渡す。ちょうど真ん中は上にも下にも入れない。
  */
-export function regionPositionLabel(position: number, size: number): string {
+export function regionPositionLabel(position: number, size: number, last: number = position): string {
   if (size <= 1) return "地方で唯一";
+  if (position === 1 && last === size) return "地方内はすべて同値";
   if (position === 1) return "最上位";
-  if (position === size) return "最下位";
-  if (size % 2 === 1 && position === (size + 1) / 2) return "ちょうど真ん中";
-  return position <= size / 2 ? "上半分" : "下半分";
+  if (last === size) return "最下位";
+  // 同値の県は並び順で上下に分けない。同値のまとまりの中心で位置を決める (2026-12-08 に同値の 2 県が
+  // 「上半分」と「下半分」に分かれた解説が 4 件差し戻された)
+  const center = (position + last) / 2;
+  const middle = (size + 1) / 2;
+  if (center === middle) return "ちょうど真ん中";
+  return center < middle ? "上半分" : "下半分";
 }
 
 /**
@@ -35,7 +40,13 @@ export function buildRegionRankText(rows: readonly RegionRankRow[]): string {
       .sort((a, b) => a.rank - b.rank);
     matched += members.length;
     const n = members.length;
-    return `- ${region.regionName}: ${members.map((r, i) => `${r.areaName} ${r.rank}位 ${n}県中${i + 1}番目 ${regionPositionLabel(i + 1, n)}`).join(", ") || "該当県なし"}`;
+    const describe = (r: RegionRankRow): string => {
+      const first = 1 + members.filter((m) => m.rank < r.rank).length;
+      const last = members.filter((m) => m.rank <= r.rank).length;
+      const order = first === last ? `${first}番目` : `${first}〜${last}番目に同値${last - first + 1}県`;
+      return `${r.areaName} ${r.rank}位 ${n}県中${order} ${regionPositionLabel(first, n, last)}`;
+    };
+    return `- ${region.regionName}: ${members.map(describe).join(", ") || "該当県なし"}`;
   });
   if (rows.length === 0 || matched < rows.length * 0.9) return "";
   return lines.join("\n");

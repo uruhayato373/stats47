@@ -278,7 +278,11 @@ export function isAllowedNumber(value, allowed, tol = REL_TOLERANCE) {
  * 差分は必ず min を下回るため下限判定は誤検知しか生まない (2026-07-30 実測)。
  */
 function isWithinUpperBound(value, ctx, tol = REL_TOLERANCE) {
-  const hi = ctx.max >= 0 ? ctx.max * (1 + tol) : ctx.max * (1 - tol);
+  // 本文の数値は符号を外して読む。値がマイナスを含む指標 (人口増減など) では「-244,342人」「差は40万人超」の
+  // 大きさが最大値を超えるので、上限を最小〜最大の幅にする (2026-12-08 census-population-change-5y が
+  // 実在の最小値と 1 位・47 位の差で 2 回止められた)
+  const top = ctx.min < 0 ? ctx.max - ctx.min : ctx.max;
+  const hi = top >= 0 ? top * (1 + tol) : top * (1 - tol);
   if (value <= hi) return true;
   if (ctx.unitMult !== 1 && value <= hi * ctx.unitMult) return true;
   return false;

@@ -34,3 +34,28 @@ describe("buildRegionRankText", () => {
     expect(text).toContain("福島県 7位 7県中7番目 最下位");
   });
 });
+
+describe("同値の県", () => {
+  it("同値のまとまりは並び順で上下に分けず、同じ位置の言葉を付ける", () => {
+    // 九州・沖縄 8 県: 熊本と宮崎が同値で 4〜5 番目 (中心 4.5 = 真ん中)
+    expect(regionPositionLabel(4, 8, 5)).toBe("ちょうど真ん中");
+    // 四国 4 県: 香川と愛媛が同値で 2〜3 番目
+    expect(regionPositionLabel(2, 4, 3)).toBe("ちょうど真ん中");
+    // 中部 9 県のうち 6 県が同値の最下位
+    expect(regionPositionLabel(4, 9, 9)).toBe("最下位");
+    expect(regionPositionLabel(1, 3, 3)).toBe("地方内はすべて同値");
+  });
+
+  it("表では同値の県に同じ番目の幅と言葉を出す", () => {
+    const rows = [
+      { areaName: "徳島県", rank: 1 },
+      { areaName: "香川県", rank: 5 },
+      { areaName: "愛媛県", rank: 5 },
+      { areaName: "高知県", rank: 9 },
+    ];
+    const others = ["北海道", "青森県", "岩手県"].map((areaName, i) => ({ areaName, rank: 20 + i }));
+    const text = buildRegionRankText([...rows, ...others]);
+    expect(text).toContain("香川県 5位 4県中2〜3番目に同値2県 ちょうど真ん中");
+    expect(text).toContain("愛媛県 5位 4県中2〜3番目に同値2県 ちょうど真ん中");
+  });
+});

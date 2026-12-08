@@ -272,3 +272,18 @@ test("県別解説: ctx なし / items 不正では判定しない", () => {
   assert.deepEqual(findPrefectureMismatches([{ areaName: "東京都", value: 1 }], null), []);
   assert.deepEqual(findPrefectureMismatches(null, CTX), []);
 });
+
+test("マイナスを含む指標: 最小値の大きさと最大最小の差は通し、幅を超える数は止める", () => {
+  // 2026-12-08 census-population-change-5y: 「-244,342人」「差は40万人を超えます」が範囲外として止められた
+  const ctx = buildValueContext({
+    values: [
+      { areaName: "東京都", value: 189029, rank: 1 },
+      { areaName: "沖縄県", value: -5000, rank: 2 },
+      { areaName: "北海道", value: -244342, rank: 3 },
+    ],
+    unit: "人",
+  });
+  assert.deepEqual(findOutOfRangeNumbers("最下位は北海道で、増減数は-244,342人です", ctx), []);
+  assert.deepEqual(findOutOfRangeNumbers("1位と47位の差は40万人を超えます", ctx), []);
+  assert.equal(findOutOfRangeNumbers("北海道は900,000人減りました", ctx).length, 1);
+});

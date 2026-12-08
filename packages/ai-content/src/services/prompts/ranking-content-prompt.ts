@@ -121,7 +121,7 @@ ${options.extraContext}
 - ${averageLabel}: ${input.average.toLocaleString()}${unit}（この値を「全国平均」と呼ばない。必ず「${averageLabel}」と書く）
 - 最大値: ${input.max.toLocaleString()}${unit}
 - 最小値: ${input.min.toLocaleString()}${unit}
-- 平均を上回る数: ${aboveAverage}${aboveCounter} / 平均を下回る数: ${belowAverage}${belowCounter}（平均と同値は含めない。FAQ ではこの数と数え方をそのまま「${aboveAverage}${aboveCounter}」「${belowAverage}${belowCounter}」と書き、自分で数え直さない）
+- 平均を上回る数: ${aboveAverage}${aboveCounter} / 平均を下回る数: ${belowAverage}${belowCounter}（平均と同値は含めない。上回る数と下回る数の合計が ${input.allPrefectures.length} に満たないときだけ同値の県がある。満ちているなら、丸めた平均と見た目が同じ県も上回るか下回るかのどちらかなので「平均と同じ」と書かない。FAQ ではこの数と数え方をそのまま「${aboveAverage}${aboveCounter}」「${belowAverage}${belowCounter}」と書き、自分で数え直さない）
 - 数え方: 東京都・北海道・大阪府・京都府を含む集合を「N県」と数えない。上位・下位の集合は「上位5都道府県」「下位10都道府県」と書く（集合が県だけのときに限り「上位5県」でよい）
 
 ${allPrefText}
@@ -192,7 +192,7 @@ ${regionMapText}${regionRankSection}
 - 各項目100〜200字。全体で400〜700字程度
 - **個別都道府県の数値列挙は禁止**。数値はチャート・テーブルで確認できるため、テキストでは集計・比較から導かれるパターンや傾向のみ記述する
 - 書くべき内容の例:
-  - 上位5都道府県の値の合計が全体の何%を占めるか（集中度）
+  - 上位5都道府県の値の合計が全体の何%を占めるか（集中度）。**値を足して意味がある総数の指標（件数・人数・金額の合計）に限る**。率・割合・1人あたり・平均・指数の指標では合計に意味がないので書かない
   - 1位と47位の倍率（格差の大きさ）
   - 中位帯の厚み（平均付近にいくつの都道府県が集まるか、分布は偏っているか）
   - 上位県・下位県に共通する地理的特徴（太平洋側/日本海側、都市部/地方部 等）
