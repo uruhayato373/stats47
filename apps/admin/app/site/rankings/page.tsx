@@ -4,7 +4,7 @@ import { Cell, DataGrid, DataTable, Row, StatCard, StatusBadge, type GridColumn,
 import { ErrorNote, PageHeading } from "@/components/ops/primitives";
 import { Grid, Section, Stack } from "@/components/layout-primitives";
 import { NextActions } from "@/components/site/next-actions";
-import { aiLabel, aiPending, type RankingRowData } from "@/lib/ranking-board";
+import { aiLabel, aiPending, UNPUBLISHED_LABEL, UNPUBLISHED_REASONS, type RankingRowData } from "@/lib/ranking-board";
 import { rankingBoard } from "@/lib/server/ranking-board";
 import { candidatesOf, searchGrowth } from "@/lib/server/search-growth";
 import { hasError } from "@/lib/server/state-io";
@@ -31,17 +31,18 @@ const METRIC_COLUMNS: GridColumn[] = [
 
 function toMetricRow(r: RankingRowData): GridRow {
   const ai = r.ai ? aiLabel(r.ai) : null;
+  const status = r.unpublishedReason ? UNPUBLISHED_LABEL[r.unpublishedReason] : "公開";
   return {
     id: r.key,
-    facet: r.published ? "published" : "unpublished",
+    facet: r.unpublishedReason ?? "published",
     search: `${r.title} ${r.key}`,
-    sort: [r.title, r.published ? "公開" : "未公開", r.hasMunicipality ? 1 : 0, r.blogs, r.notes, r.posts, r.traffic?.clicks ?? null, r.traffic?.impressions ?? null, ai],
+    sort: [r.title, status, r.hasMunicipality ? 1 : 0, r.blogs, r.notes, r.posts, r.traffic?.clicks ?? null, r.traffic?.impressions ?? null, ai],
     cells: [
       <Link key="title" className={LINK} href={`/site/rankings/${encodeURIComponent(r.key)}`}>
         {r.title}
       </Link>,
       <StatusBadge key="status" tone={r.published ? "good" : "warn"}>
-        {r.published ? "公開" : "未公開"}
+        {status}
       </StatusBadge>,
       r.hasMunicipality ? "あり" : "—",
       r.blogs,
@@ -81,7 +82,13 @@ export default function RankingsPage() {
       <Stack>
         <Grid min="sm">
           <StatCard label="公開の指標" value={summary.published.toLocaleString("ja-JP")} />
-          <StatCard label="未公開の指標" value={summary.unpublished.toLocaleString("ja-JP")} />
+          <StatCard
+            label="未公開の指標"
+            value={summary.unpublished.toLocaleString("ja-JP")}
+            sub={UNPUBLISHED_REASONS.filter((reason) => summary.unpublishedByReason[reason] > 0)
+              .map((reason) => `${UNPUBLISHED_LABEL[reason]} ${summary.unpublishedByReason[reason].toLocaleString("ja-JP")}`)
+              .join("・")}
+          />
           <StatCard label="直近 28 日にクリックがあった指標" value={summary.withClicks?.toLocaleString("ja-JP") ?? "—"} />
           <StatCard label="AI 解説の是正待ち" value={summary.aiPending?.toLocaleString("ja-JP") ?? "—"} />
         </Grid>
@@ -120,7 +127,7 @@ export default function RankingsPage() {
           searchPlaceholder="指標を検索…"
           facets={[
             { value: "published", label: "公開" },
-            { value: "unpublished", label: "未公開" },
+            ...UNPUBLISHED_REASONS.map((reason) => ({ value: reason, label: UNPUBLISHED_LABEL[reason] })),
           ]}
         />
       </Stack>

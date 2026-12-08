@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 
 import { buildMetricRows } from "@/lib/reference-metrics";
-import { aiLabel, aiPending, buildRankingRows, remediationRows, summarizeRankings, type AiEntry } from "@/lib/ranking-board";
+import { aiLabel, aiPending, buildRankingRows, remediationRows, summarizeRankings, unpublishedReason, type AiEntry } from "@/lib/ranking-board";
+import type { MetricRow } from "@/lib/reference-metrics";
 
 /**
  * ランキング管理画面が守る意図:
@@ -51,7 +52,7 @@ describe("buildRankingRows", () => {
   });
 
   it("冒頭の数値: 公開と未公開を分け、クリックがあった指標と是正待ちを数える", () => {
-    expect(summarizeRankings(rows, entries, true)).toEqual({ published: 2, unpublished: 1, withClicks: 1, aiPending: 2 });
+    expect(summarizeRankings(rows, entries, true)).toMatchObject({ published: 2, unpublished: 1, withClicks: 1, aiPending: 2 });
   });
 
   it("GSC や是正キューが読めなかったときは 0 でなく null にする", () => {
@@ -87,5 +88,30 @@ describe("remediationRows", () => {
   it("題名は渡した対応から引き、無い指標は key を出す。件数は limit で切る", () => {
     const rows = remediationRows(queue, (k) => (k === "high" ? "高い指標" : undefined), 2);
     expect(rows.map((r) => r.title)).toEqual(["高い指標", "tie-a"]);
+  });
+});
+
+/**
+ * 未公開の理由: 「未公開」の件数を、公開し直せるものと区別できるように分ける。
+ * 公開し直してはいけない転送・退役を、市区町村で公開しているかより先に判定する (転送した key が市区町村ページを持っていても「統合済み」)。
+ */
+describe("未公開の理由", () => {
+  const row = (key: string, published: boolean, hasMunicipality = false): MetricRow => ({ key, title: key, href: `/ranking/${key}`, published, hasMunicipality, blogs: 0, notes: 0, posts: 0 });
+  const history = { redirected: new Set(["moved", "both"]), gone: new Set(["retired", "both"]) };
+
+  it("転送 → 退役 → 市区町村 → テーマ用 → その他 の順に判定し、公開中は null", () => {
+    expect(unpublishedReason(row("live", true), history)).toBeNull();
+    expect(unpublishedReason(row("both", false, true), history)).toBe("redirected");
+    expect(unpublishedReason(row("retired", false, true), history)).toBe("gone");
+    expect(unpublishedReason(row("city-only", false, true), history)).toBe("municipality");
+    expect(unpublishedReason(row("theme-population-pyramid-0-4-male", false), history)).toBe("theme");
+    expect(unpublishedReason(row("port-cargo", false), history)).toBe("other");
+  });
+
+  it("理由ごとの件数の合計は未公開の件数と一致する", () => {
+    const rows = buildRankingRows([row("live", true), row("moved", false), row("retired", false), row("city-only", false, true), row("port-cargo", false)], () => undefined, () => undefined, history);
+    const summary = summarizeRankings(rows, null, false);
+    expect(summary.unpublishedByReason).toEqual({ redirected: 1, gone: 1, municipality: 1, theme: 0, other: 1 });
+    expect(Object.values(summary.unpublishedByReason).reduce((a, b) => a + b, 0)).toBe(summary.unpublished);
   });
 });
