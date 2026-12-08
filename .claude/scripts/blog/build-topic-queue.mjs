@@ -40,6 +40,7 @@ import {
   spuriousReasons,
 } from "../../../packages/ops/src/blog/lib/topic-queue-spurious-core.mjs";
 import { R2_PUBLIC_BASE_URL } from "../../../packages/types/mirror/site-config.cjs";
+import { rankingR2Key } from "../../../packages/r2-storage/mirror/r2-keys.mjs";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
@@ -358,7 +359,7 @@ const GATE_MIN_DISTINCT = 10;
 const FETCH_CONCURRENCY = 12;
 async function unwritableReason(key, isKakei) {
   try {
-    const res = await fetch(`${R2_BASE}/app/ranking/${key}/values.json`);
+    const res = await fetch(`${R2_BASE}/${rankingR2Key(key, "values")}`);
     // 404 は R2 にランキングの値が無い = 準備の接地で必ず止まる (2026-12-07 に 8 題が 404 で書けなかった)
     if (res.status === 404) return "ランキングの値が無い (404)";
     if (!res.ok) return null;

@@ -5,9 +5,9 @@ import { useState } from "react";
 import { Cell, DataTable, Row, StatusBadge } from "@/components/admin-ui";
 import type { CandidateRow } from "@/lib/search-growth";
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from "@stats47/components";
+import { SITE } from "@stats47/types";
 
 const LINK = "font-medium underline-offset-4 hover:underline";
-const SITE = "https://stats47.jp";
 
 const num = (v: number | null) => (v == null ? "—" : v.toLocaleString("ja-JP"));
 const pct = (v: number | null) => (v == null ? "—" : `${(v * 100).toFixed(2)}%`);
@@ -79,7 +79,7 @@ export function CandidateDetail({ row, title }: { row: CandidateRow; title: stri
               </Block>
             ) : null}
             <Block title="ページ">
-              <a className={LINK} href={`${SITE}${row.url}`} target="_blank" rel="noreferrer">
+              <a className={LINK} href={`${SITE.origin}${row.url}`} target="_blank" rel="noreferrer">
                 公開サイトで開く
               </a>
             </Block>

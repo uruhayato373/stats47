@@ -119,7 +119,7 @@ function prepareMigrationFlow(
   pref: { prefCode: string; prefName: string },
   titleHint: string,
 ): string | null {
-  const fetched = run("node", [".claude/scripts/blog/fetch-migration-flow.mjs", "--slug", slug, "--pref", pref.prefCode]);
+  const fetched = run("node", ["packages/ops/src/blog/fetch-migration-flow.mjs", "--slug", slug, "--pref", pref.prefCode]);
   if (!fetched.ok) return `移動の流れの接地に失敗: ${fetched.stderr.trim().slice(0, 200)}`;
   const charted = run("npx", ["tsx", ".claude/scripts/blog/generate-article-charts.ts", "--slug", slug]);
   if (!charted.ok) return `チャート生成に失敗: ${charted.stderr.trim().slice(0, 200)}`;
@@ -135,7 +135,7 @@ function prepareMigrationFlow(
     `${slug}-migration-timeseries.svg|${pref.prefName}の転入・転出の推移`,
   ];
   const prompted = run("node", [
-    ".claude/scripts/blog/build-article-prompt.mjs",
+    "packages/ops/src/blog/build-article-prompt.mjs",
     "--slug", slug,
     "--archetype", "G",
     "--title-hint", titleHint,
@@ -149,7 +149,7 @@ function prepareMigrationFlow(
 
 /** quality-gate を回して blocker 一覧を返す */
 function runQualityGate(articlePath: string): { pass: boolean; blockers: string[] } {
-  const r = run("node", [".claude/scripts/blog/quality-gate.mjs", articlePath]);
+  const r = run("node", ["packages/ops/src/blog/quality-gate.mjs", articlePath]);
   try {
     const parsed = JSON.parse(r.stdout) as { pass?: boolean; blockers?: string[] };
     return { pass: parsed.pass === true, blockers: parsed.blockers ?? [] };
