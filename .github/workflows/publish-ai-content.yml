@@ -183,13 +183,13 @@ jobs:
       - name: 🔁 Rebuild remediation queue from R2
         if: ${{ env.PUBLISHED != '' && success() }}
         run: |
-          Q="data/ai-content/remediation/remediation-queue.json data/ai-content/remediation/LATEST.md data/ai-content/remediation/progress-history.csv"
+          Q=(data/ai-content/remediation/remediation-queue.json data/ai-content/remediation/LATEST.md data/ai-content/remediation/progress-history.csv)
           for i in 1 2 3; do
             git fetch -q origin develop && git reset -q --hard origin/develop
             if ! node .claude/scripts/ai-content/build-ai-content-queue.mjs --scope all; then
               echo "::warning::是正キューの作り直しに失敗"; exit 0
             fi
-            git add -- $Q
+            git add -- "${Q[@]}"
             if git diff --cached --quiet; then echo "キューに変化なし"; exit 0; fi
             git commit -q -m "chore(ai-content): 公開後に是正キューを R2 から作り直す [skip ci]"
             if git push origin HEAD:develop; then echo "✅ 是正キューを更新"; exit 0; fi
