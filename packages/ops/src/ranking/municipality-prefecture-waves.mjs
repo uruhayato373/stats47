@@ -27,7 +27,7 @@ const PREF_PAGE = /^https:\/\/stats47\.jp\/municipalities\/ranking\/([^/?#]+)\/(
 const NATIONAL_PAGE = /^https:\/\/stats47\.jp\/municipalities\/ranking\/([^/?#]+)\/?$/;
 
 const toDate = (iso) => new Date(`${iso}T00:00:00Z`);
-const daysBetween = (fromIso, toIso) => Math.floor((toDate(toIso) - toDate(fromIso)) / DAY_MS);
+const daysBetween = (fromIso, toIso) => Math.floor((toDate(toIso).getTime() - toDate(fromIso).getTime()) / DAY_MS);
 
 /** ISO 週 (`2026-W48`) の日曜 (週の最終日) を `YYYY-MM-DD` で返す。GSC の写しはこの日までの 28 日の集計 */
 export function isoWeekEnd(week) {
