@@ -40,6 +40,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E4501"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020205",
           "filters": {
             "cdCat01": "E4501"
@@ -49,11 +56,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020205",
+          "statsDataId": "0000010105",
           "cdCat01": "E4501"
         },
         "derived": false,
-        "configHash": "2484f7ed2257262e"
+        "configHash": "d11b2d75565977f6"
       },
       "dependencies": [],
       "normalizationDependencies": [],

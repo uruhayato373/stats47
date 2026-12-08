@@ -2966,6 +2966,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D3203034"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020204",
           "filters": {
             "cdCat01": "D3203034"
@@ -2975,11 +2982,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020204",
+          "statsDataId": "0000010104",
           "cdCat01": "D3203034"
         },
         "derived": false,
-        "configHash": "9f722aee326a0d3d"
+        "configHash": "a6f88156adb64025"
       },
       "dependencies": [],
       "normalizationDependencies": [],
