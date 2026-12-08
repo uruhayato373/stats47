@@ -4,15 +4,15 @@
   "masterSurveyCount": 153,
   "ranking": {
     "metrics": 2799,
-    "activeMetrics": 2654,
+    "activeMetrics": 2655,
     "applicableMetrics": 2699,
-    "activeApplicableMetrics": 2555,
+    "activeApplicableMetrics": 2556,
     "notApplicable": 100,
     "activeNotApplicable": 99,
     "resolved": 2699,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 2555,
+    "activeResolved": 2556,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -130,7 +130,7 @@
       "boj-statistics": 6,
       "buried-cultural-property-statistics": 1,
       "care-service-facility-survey": 8,
-      "census": 130,
+      "census": 131,
       "childcare-related-status-report": 2,
       "city-planning-survey": 9,
       "closed-school-facility-survey": 1,
@@ -218,7 +218,7 @@
       "petroleum-sales-statistics": 1,
       "physician-survey": 11,
       "police-statistics": 21,
-      "population-estimates": 32,
+      "population-estimates": 33,
       "population-projection": 2,
       "population-research": 2,
       "port-statistics": 9,
@@ -253,7 +253,7 @@
       "truck-operator-statistics": 1,
       "urban-park-survey": 12,
       "vehicle-registration-statistics": 1,
-      "vital-statistics": 61,
+      "vital-statistics": 62,
       "voter-registration-statistics": 1,
       "wage-structure-survey": 79,
       "waste-management-survey": 8,
@@ -2417,7 +2417,7 @@
     },
     {
       "surveyId": "census",
-      "rankingCount": 130,
+      "rankingCount": 131,
       "themeKeys": [
         "aging-society",
         "childcare-services",
@@ -4088,7 +4088,7 @@
     },
     {
       "surveyId": "population-estimates",
-      "rankingCount": 32,
+      "rankingCount": 33,
       "themeKeys": [
         "aging-society",
         "communication-access",
@@ -4686,7 +4686,7 @@
     },
     {
       "surveyId": "vital-statistics",
-      "rankingCount": 61,
+      "rankingCount": 62,
       "themeKeys": [
         "aging-society",
         "healthcare",

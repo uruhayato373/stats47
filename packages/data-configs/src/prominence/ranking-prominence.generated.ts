@@ -588,7 +588,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "safetyenvironment",
     "categoryName": "司法・安全・環境",
-    "count": 130,
+    "count": 131,
     "representatives": [
       {
         "rankingKey": "garbage-total-output",
