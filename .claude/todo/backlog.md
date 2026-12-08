@@ -28,7 +28,8 @@ updated: 2026-11-01
 
 - **決定 (2026-12-08 オーナー)**: 条件を満たす 561 指標 × 47 県を一度に出さず、段階で出す。各段階は、表示の多い上位 10 指標に市区町村の解説を付けてから出し、出してから 4 週後に伸びを確かめて次へ進む。
 - **台帳と判定**: 段階と順番待ちは `data/municipalities/catalog/prefecture-ranking.json` (`waves`・`queue`)。状況と次の一手は `npm run muni:pref-waves` が出し、毎週の監査 (`npm run weekly:audits` の municipality-pref-waves) に載る。判定の約束は `packages/ops/src/ranking/municipality-prefecture-waves.mjs` の冒頭。
-- **今の段階**: pilot (10 指標) は出ている。wave-1 (90 指標・4,230 ページ) は予定で、解説 0/10。
+- **今の段階**: pilot (10 指標) は出ている。wave-1 (90 指標・4,230 ページ) は予定で、解説 10/10 (2026-12-08 に監査と critic を通した)。次は 2 の承認。
+- **解説を書くときの注意**: 別の指標のランキングを案内するときは、市区町村で公開中か (`KNOWN_MUNICIPALITY_RANKING_KEYS`) を確かめる (監査はこれを見ない)。
 - **次 (実行順)**:
   1. wave-1 の解説 10 指標を書く (週 5 指標を目安)。手順は `.claude/rules/ranking-content-standards.md`「市区町村の解説」: 事実を見て `data/municipalities/ai-content/<key>.json` を書き、`generate-municipality-ranking.ts` で `"aiContent": "written"` を確かめ、ranking-content-critic が PASS したら develop へ。
   2. 監査が wave-1 を `ready` と出したら、台帳の wave-1 を `status: "released"` にし `releasedAt` を入れて、本番反映の承認を取る [待ち:承認]。`releasedAt` は本番に出た日に直す。
