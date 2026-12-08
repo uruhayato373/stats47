@@ -36,7 +36,7 @@ metric 選定 (GSC ギャップ/トレンド/カテゴリ/ユーザー指示)
     各行は **to 側の県から見た値** (net = その県の純増)。逆に読むと記事の主張が丸ごと反転する。
   - 型F 市町村財政 = `fetch-municipal-finance.mjs` (`apps/web/public/finance-cards/`)。e-Stat に団体別の決算カードは無い
     (`estat-api.md`) ため、この JSON が唯一の出どころ。
-  - 執筆プロンプト (型 F/G/E) = `build-article-prompt.mjs`。型 A〜D は `generate-blog-article.ts` が出す。
+  - 執筆プロンプト (型 F/G/E) = `build-article-prompt.mjs`。型 A〜D は `generate-blog-article.ts` が出す。型G は量産 (`generate-blog-article.ts`) からも同じ接地器と `build-article-prompt.mjs` を呼ぶ (2026-12-07)。
 - 新規記事の生成・公開はクラウド版でも完結する (git push → push トリガー CI が R2 反映。R2 直書きは CI 専用)。
 
 ## 1. data/\*.json 統一 schema (Phase B で実装、ここでは規約のみ宣言)

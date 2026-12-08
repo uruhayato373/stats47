@@ -54,13 +54,11 @@ export function buildAiContentResponseSchema(): GeminiJsonSchema {
               type: "object",
               additionalProperties: false,
               properties: {
-                areaCode: { type: "string" },
+                // 地域コード・順位・値は書かせない。fillPrefectureFacts が観測値から足す (2026-12-08 出力トークンの節約)
                 areaName: { type: "string" },
-                rank: { type: "integer" },
-                value: { type: "number" },
                 commentary: { type: "string" },
               },
-              required: ["areaCode", "areaName", "rank", "value", "commentary"],
+              required: ["areaName", "commentary"],
             },
           },
         },

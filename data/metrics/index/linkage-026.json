@@ -215,6 +215,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:restaurant-count-per-1000-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:restaurant-count-per-1000",
           "kind": "municipality-ranking"
         },
@@ -5812,6 +5816,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:sales-amount-private-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:sales-amount-private",
           "kind": "municipality-ranking"
         },
@@ -9070,6 +9078,10 @@
         {
           "pageId": "area-theme:47000:forestry-timber",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:sawmill-count-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:sawmill-count",

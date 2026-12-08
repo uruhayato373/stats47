@@ -70,7 +70,7 @@ export const KDP_AI_DISCLOSURE: KdpAiDisclosure = {
 export const KDP_APPLY_DRM = true;
 
 /**
- * KDPポートフォリオの運用判断SSOT (管理画面の /content が読む)。
+ * KDPポートフォリオの運用判断SSOT (管理画面の /channel/kindle が読む)。
  *
  * 2026-12-03 オーナー決定: KDP を外した。新しい本・改訂・表紙の作り直しに投資せず、
  * 既に出品している本は取り下げずに置く (事業戦略 §3・§4.4)。

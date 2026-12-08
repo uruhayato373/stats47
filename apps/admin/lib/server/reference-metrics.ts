@@ -11,9 +11,10 @@ function readInput() {
   return { pages: readClassifyInputs(projectRoot()).pages, externalPages: external.pages, externalLinks: external.links };
 }
 
-export function metricRows(): Wrapped<MetricRow[]> {
+/** 既定は公開中のランキングだけ。{ includeUnpublished: true } で未公開も返す */
+export function metricRows(options: { includeUnpublished?: boolean } = {}): Wrapped<MetricRow[]> {
   try {
-    return buildMetricRows(readInput());
+    return buildMetricRows(readInput(), options);
   } catch (e) {
     return { error: e instanceof Error ? e.message : String(e) };
   }

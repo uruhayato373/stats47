@@ -44,9 +44,9 @@ describe("nav-registry (左メニューの SSOT)", () => {
     expect(new Set(hrefs).size).toBe(hrefs.length);
   });
 
-  it("全チャネルがメニューに載り、「チャネル」グループの 2 つの枝 (note・Kindle = books / SNS = social) に channel-registry の順で入る", () => {
+  it("全チャネルがメニューに載り、「チャネル」グループの先頭 2 つの枝 (note・Kindle = books / SNS = social。3 つ目は固定の枝「図と画像」) に channel-registry の順で入る", () => {
     const branches = NAV_GROUPS.find((g) => g.title === "チャネル")?.items.filter(isBranch) ?? [];
-    expect(branches.map((b) => b.label)).toEqual(["note・Kindle", "SNS"]);
+    expect(branches.map((b) => b.label)).toEqual(["note・Kindle", "SNS", "図と画像"]);
     for (const [branch, group] of [[branches[0], "books"], [branches[1], "social"]] as const) {
       expect(branch?.children.map((c) => c.href), group).toEqual(channelsOf(group).map((c) => c.href));
     }
@@ -103,7 +103,7 @@ describe("nav-registry (左メニューの SSOT)", () => {
     expect(labels("/strategy/lanes").at(-1)).toBe("領域と構え");
     expect(labels("/")).toEqual(["ホーム"]);
     expect(labels("/no-such-page")).toEqual([]);
-    expect(labels("/content/questions/issue%3AM01").at(-1)).toBe("論文型");
+    expect(labels("/site/questions/issue%3AM01").at(-1)).toBe("問い");
     for (const href of navHrefs(NAV_GROUPS)) {
       const [p, q] = href.split("?");
       expect(navTrail(p, params(q)).at(-1)?.href, href).toBe(href);

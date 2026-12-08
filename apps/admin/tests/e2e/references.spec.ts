@@ -15,13 +15,13 @@ function channelRowPattern(channel: 'theme' | 'instagram', label: string) {
   );
 }
 
-test.describe('/content/references 参考文献の活用・展開管理', () => {
+test.describe('/data/references 参考文献の活用・展開管理', () => {
   // 全量のポートフォリオを描く重い画面。開発サーバーが初回に組み立てる時間を含めると 30 秒では足りない (2026-10-27 実測)
   test.describe.configure({ timeout: 120_000 });
   test('日本語の資料名と11展開先、企画・補強の全量サマリを表示する', async ({
     page,
   }) => {
-    await page.goto('/content/references', { waitUntil: 'load' });
+    await page.goto('/data/references', { waitUntil: 'load' });
 
     await expect(
       page.getByRole('heading', { name: /参考文献の活用・展開管理/ })
@@ -59,7 +59,7 @@ test.describe('/content/references 参考文献の活用・展開管理', () => 
   });
 
   test('日本語UIで展開先・状態・検索条件を絞り込める', async ({ page }) => {
-    await page.goto('/content/references', { waitUntil: 'load' });
+    await page.goto('/data/references', { waitUntil: 'load' });
 
     const filters = page.locator('section').filter({
       has: page.getByRole('heading', { name: /検索・絞り込み/ }),
@@ -89,7 +89,7 @@ test.describe('/content/references 参考文献の活用・展開管理', () => 
   });
 
   test('補強候補を全件ページ送りできる', async ({ page }) => {
-    await page.goto('/content/references', { waitUntil: 'load' });
+    await page.goto('/data/references', { waitUntil: 'load' });
 
     const context = page.locator('section').filter({
       has: page.getByRole('heading', { name: /既存コンテンツの補強候補/ }),

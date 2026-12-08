@@ -2240,6 +2240,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:garbage-collection-population-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:garbage-collection-population",
           "kind": "municipality-ranking"
         },
@@ -8417,6 +8421,10 @@
         {
           "pageId": "area-theme:47000:real-income",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:gini-coefficient-disposable-income-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:gini-coefficient-disposable-income",

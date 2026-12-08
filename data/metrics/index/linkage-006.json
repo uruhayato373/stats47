@@ -1463,6 +1463,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:disabled-employment-rate-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:disabled-employment-rate",
           "kind": "ranking"
         },
@@ -5880,6 +5884,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:drug-enforcement-arrest-count-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:drug-enforcement-arrest-count",
           "kind": "ranking"

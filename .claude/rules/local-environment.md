@@ -628,8 +628,8 @@ cd apps/remotion && npx tsc --noEmit
 #   計画 /plan (/plan/backlog・/plan/week・/plan/month・/plan/year・/plan/reviews/{weekly,monthly})
 #   広告 /ads (成果 /ads/results・掲載先 /ads/placements・配置 /ads/layout・提携 /ads/programs)
 #   商品 /product ・ サイト /site (進捗キュー /site/queues・監査 /site/page-audit)
-#   チャネル /channel (SNS 投稿 /channel・/channel/<id>・note・Kindle・/channel/buzz-map)
-#   コンテンツ /content (画像 /content/image-library) ・ データ /data ・ 管理 /ops (/ops/quality)
+#   チャネル /channel (SNS 投稿 /channel・/channel/<id>・note・Kindle・/channel/buzz-map・画像 /channel/image-library)
+#   データ /data ・ 管理 /ops (/ops/quality)
 # 書き込みは /channel の投稿予約と /channel/buzz-map の素材生成だけで、他はすべて読み取り専用。
 #   起動後にブラウザで http://127.0.0.1:4747/（file:// で直接開かない）。
 # 常駐プロセスなので run_in_background + Ready polling で起動する。skill: /admin-console

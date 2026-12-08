@@ -10,7 +10,9 @@ describe("Gemini structured output schema", () => {
     const commentary = schema.properties.prefectureCommentary.properties.items;
     expect(commentary).not.toHaveProperty("minItems");
     expect(commentary).not.toHaveProperty("maxItems");
-    expect(commentary.items.properties.rank).toEqual({ type: "integer" });
+    // 地域コード・順位・値は観測値から足すので書かせない (2026-12-08)
+    expect(commentary.items.required).toEqual(["areaName", "commentary"]);
+    expect(commentary.items.properties).not.toHaveProperty("rank");
     expect(schema.required).toEqual([
       "faq",
       "regionalAnalysis",

@@ -1244,6 +1244,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:moped-count-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:moped-count",
           "kind": "municipality-ranking"
         },
@@ -1611,6 +1615,10 @@
         },
         {
           "pageId": "blog:birth-death-gap-decline",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:mothers-age-at-first-birth-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -2907,6 +2915,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:municipal-general-administration-staff-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:municipal-general-administration-staff",
           "kind": "municipality-ranking"
         },
@@ -3233,6 +3245,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:municipal-resident-tax-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:municipal-resident-tax",
           "kind": "municipality-ranking"

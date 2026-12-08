@@ -85,7 +85,7 @@ stats47.jp の `/blog/{slug}` 記事を新規作成または brushup する際�
 npm run blog:batch -- --source kakei-chousa --count 6
 ```
 
-対象選定 (topic-queue の pending × 直近 4 週の GSC 表示回数の順) → 準備 → research.md の取り込み → headless 最大 3 並列
+対象選定 (topic-queue の pending × 直近 4 週の GSC 表示回数の順。2 指標の相関の組 `source=correlation` は自動では選ばず、`--source correlation` か `--topics` で明示したときだけ書く。2026-12-07) → 準備 → research.md の取り込み → headless 最大 3 並列
 (`--retries 2 --revise-rounds 2`) → 合格分の `--ingest` → 結果の一覧、まで順に実行する。**公開も R2 への書き込みも
 しない。** push は人が行う。背景は Codex の工程なので、未生成の記事を一覧と作るコマンドで出す。一覧は `.local/ci/<run-id>-summary.md`。
 
@@ -93,6 +93,7 @@ npm run blog:batch -- --source kakei-chousa --count 6
 - 送り箱に dir がある slug は選ばない。別の作業が持っている記事に触らないため。topic-queue の status も書かない
 - `--dry-run` は対象を出すだけで何も書かない。`--topics` は topicKey の直接指定、`--notebook` / `--research-dir` は調査材料の取り込み
 - `--ingest` が公開フラグ後のゲートで背景の blocker だけを返す記事は「背景待ち」と数える (失敗ではない)
+- 移動の流れ (型G・`source=migration-flow`) も書ける (2026-12-07)。準備は `fetch-migration-flow.mjs` → 図 → `build-article-prompt.mjs --archetype G` で、slug は公開済みと同じ `<県のローマ字>-migration-flow`。需要はランキングページの表示回数で数えるので 0 になり、自動では後ろに並ぶ。書くときは `--source migration-flow` か `--topics migration-<県コード>` で指定する
 - `--fix-majors` を付けると、審査が PASS でも major の指摘が残る記事を書き手 (sonnet) に 1 周だけ直させ、新しいプロセスで審査し直す。直した版が PASS しなければ、PASS した元の版に戻す。2026-12-06 の 11 本は、PASS の後の major の修正を subagent 3 体で行い、執筆と審査 (37.7 万トークン) とほぼ同じ 30.7 万トークンを上のモデルで使ったので、修正を書き手の側へ移した
 
 ### 書く前の材料 (2026-11-04〜)

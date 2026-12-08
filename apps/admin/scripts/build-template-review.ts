@@ -1,7 +1,7 @@
 import { statsR2Key } from '@stats47/r2-storage/keys';
 /* eslint-disable no-console -- This local command reports what it wrote. */
 /**
- * 型の最終確認の画面 (/content/image-templates/review) が読む見本を作る。
+ * 型の最終確認の画面 (/channel/image-templates/review) が読む見本を作る。
  *
  * 公開 R2 の値と公開中の図を読むだけで、R2 へは書かない。出力は .local/template-review/ (git に置かない)。
  * 行の順番・題名・状態は型の台帳 (data/content-operations/image-templates.json の review) が正本で、ここは見本だけを作る。

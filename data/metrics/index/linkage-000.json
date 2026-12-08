@@ -600,6 +600,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:accidental-deaths-per-100k-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:accidental-deaths-per-100k",
           "kind": "ranking"
         },
@@ -10210,6 +10214,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:amusement-industry-establishments-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:amusement-industry-establishments",
           "kind": "ranking"
         },
@@ -12051,6 +12059,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:annual-minimum-relative-humidity-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:annual-minimum-relative-humidity",
           "kind": "ranking"

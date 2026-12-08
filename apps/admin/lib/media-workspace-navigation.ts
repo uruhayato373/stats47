@@ -1,7 +1,7 @@
 export const MEDIA_PAGES = {
-  templates: '/content/image-templates',
-  images: '/content/image-library',
-  articles: '/content/quality',
+  templates: '/channel/image-templates',
+  images: '/channel/image-library',
+  articles: '/channel/quality',
 } as const;
 
 export const TEMPLATE_MEDIA = [

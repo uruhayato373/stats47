@@ -163,7 +163,7 @@ Drive への保全だけでは stats47 への採用を意味しない。OCR、in
 - crop specは`internalUseOnly:true`、`publicOriginalReuse:"forbidden"`、出典ページ、用途、
   `primarySourceRequired:true`を必須とし、欠ける場合は共通CLIが停止する。
 - 利用実装仕様書の更新は設計判断が変わった時だけ行い、実行履歴は backlog / state / 既存運用台帳へ置く。
-- コンテンツ展開の進捗は管理コンソール`/content/references`で確認する。同画面は解決済みinventoryを
+- コンテンツ展開の進捗は管理コンソール`/data/references`で確認する。同画面は解決済みinventoryを
   metric / area単位へ重複排除し、ranking / survey / theme / area / japan / world / blog / note / Kindle /
   Instagram / X の既存SSOTと実行時に突合する派生read modelである。`context-only`は一次資料・役割・
   地理粒度単位の補強プールとして全件を集約し、独立制作単位と混在させない。

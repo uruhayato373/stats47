@@ -1791,6 +1791,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:treatment-rate-asthma-outpatient-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:treatment-rate-asthma-outpatient",
           "kind": "ranking"
         }

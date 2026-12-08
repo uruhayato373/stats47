@@ -82,8 +82,15 @@ describe("出力テンプレートが禁止パターンを実演しない", () =
 
   it("テンプレート自体が壊れていない (必須キーが残っている)", () => {
     const template = extractJsonTemplate(buildRankingContentPrompt(input));
-    for (const key of ["faq", "regionalAnalysis", "insights", "prefectureCommentary", "areaCode"]) {
+    for (const key of ["faq", "regionalAnalysis", "insights", "prefectureCommentary", "areaName", "commentary"]) {
       expect(template).toContain(`"${key}"`);
+    }
+  });
+
+  it("県別解説に地域コード・順位・値を書かせない (観測値から足すので出力トークンの無駄)", () => {
+    const template = extractJsonTemplate(buildRankingContentPrompt(input));
+    for (const key of ["areaCode", "rank", "value"]) {
+      expect(template).not.toContain(`"${key}"`);
     }
   });
 });

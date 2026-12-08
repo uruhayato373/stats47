@@ -16,6 +16,7 @@ Phase 6 (2026-05-27) の D1 → R2 移行後、本 agent は D1 stats_* テー�
 - **取り込む前に**: 既存の e-Stat カタログ (R2 `estat-catalog/`) と表の写し (非公開 R2 `estat-tables/`・台帳 `data/estat/table-snapshots.json`・`estat-table-snapshot.ts --check-updates`) を先に引く。置き場は `npm run check-datasets -- --er` と `npm run r2:classes` で確かめる。
 
 - TS-config 駆動の R2 観測値投入 (`/page-data-batch`)
+- **投入の後に AI 解説を作り直す**: 新しい年が入った指標は、解説の年が古くなり作り直し待ち (`stale-year`) になる。毎朝の自動生成は 2026-12-07 に外したので、投入を終えたら `bash .claude/scripts/ai-content/run-claude-batch.sh` で作り直し待ちを作る (35 件ずつ。1 回の push が 1 commit になる)
 - 観測値・カバレッジの確認 (R2 の `app/stats/<metric>/values.json` を読む。ローカル SQLite の整合性検証は 2026-11-21 に削除)
 
 > page_components は完全DBレス (doc12 Phase E) で **git TS SSOT** `apps/web/scripts/data/page-components/` に移行済。

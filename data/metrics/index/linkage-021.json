@@ -579,6 +579,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:patent-application-count-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:patent-application-count",
           "kind": "ranking"
         },
@@ -2262,6 +2266,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:pension-benefit-total-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:pension-benefit-total",
           "kind": "ranking"
@@ -6674,6 +6682,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:pharmaceutical-sales-count-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:pharmaceutical-sales-count",
           "kind": "ranking"
         }
@@ -7478,6 +7490,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:physical-disability-certificates-issued-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:physical-disability-certificates-issued",
           "kind": "ranking"

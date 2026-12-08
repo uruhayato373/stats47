@@ -1,4 +1,5 @@
 import { KpiHeadline } from "@/components/home/kpi-headline";
+import { NextMoves } from "@/components/home/next-moves";
 import { PageHeading } from "@/components/ops/primitives";
 import { readKpiSummary } from "@/lib/server/kpi";
 import { hasError } from "@/lib/server/state-io";
@@ -29,6 +30,7 @@ export default function HomePage() {
       </PageHeading>
 
       <KpiHeadline />
+      <NextMoves />
     </>
   );
 }

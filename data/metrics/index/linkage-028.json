@@ -3316,6 +3316,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:specialized-school-count-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:specialized-school-count",
           "kind": "ranking"
         }
@@ -3382,6 +3386,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:specialized-school-students-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:specialized-school-students",
           "kind": "ranking"
@@ -3855,6 +3863,10 @@
         {
           "pageId": "area-theme:47000:health-checkups",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:specific-health-guidance-completion-rate-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:specific-health-guidance-completion-rate",
@@ -5622,6 +5634,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:sports-participation-rate-bowling-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:sports-participation-rate-bowling",
           "kind": "ranking"
         }
@@ -6670,6 +6686,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:sports-participation-rate-jogging-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:sports-participation-rate-jogging",
           "kind": "ranking"
         }
@@ -7163,6 +7183,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:sports-participation-rate-tennis-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:sports-participation-rate-tennis",
           "kind": "ranking"

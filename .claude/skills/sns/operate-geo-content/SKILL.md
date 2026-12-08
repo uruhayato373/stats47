@@ -54,7 +54,7 @@ baseline投稿は分析の入口として全体の2割までに抑える。Geo�
      --in .local/r2/sns/_queue/geo-x.json --sync-draft
    ```
 
-9. 管理画面 `npm run admin` → `/content/geo` と `/channel/x` は監査・閲覧だけに使う。
+9. 管理画面 `npm run admin` → `/site/geo` と `/channel/x` は監査・閲覧だけに使う。
    予約、即時投稿、dry-run、caption編集、レンダ、R2 pushを管理画面から実行しない。
 10. 外部X投稿はユーザーが明示した場合だけ、`x-strategist` が `/publish-x` に委譲する。
     `/publish-x` 自身の安全dry-run契約は維持し、管理画面には露出しない。

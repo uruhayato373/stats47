@@ -664,6 +664,10 @@
           "kind": "area"
         },
         {
+          "pageId": "blog:crude-birth-rate-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:marriage-unmarried-crisis",
           "kind": "blog"
         },
@@ -10627,6 +10631,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:dementia-death-rate-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:dementia-death-rate",
           "kind": "ranking"

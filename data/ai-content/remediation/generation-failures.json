@@ -13,18 +13,6 @@
       "lastFailedAt": "2026-08-20",
       "firstFailedAt": "2026-08-20"
     },
-    "pear-consumption-expenditure": {
-      "failCount": 1,
-      "lastReason": "agent-record-missing:ranking-content-author",
-      "lastFailedAt": "2026-08-20",
-      "firstFailedAt": "2026-08-20"
-    },
-    "consumer-price-difference-index-utilities": {
-      "failCount": 1,
-      "lastReason": "agent-record-missing:ranking-content-author",
-      "lastFailedAt": "2026-08-20",
-      "firstFailedAt": "2026-08-20"
-    },
     "number-of-hotel-rooms": {
       "failCount": 1,
       "lastReason": "claude-local",
@@ -43,12 +31,6 @@
       "lastFailedAt": "2026-09-05",
       "firstFailedAt": "2026-09-05"
     },
-    "total-area-including-northern-territories-and-takeshima": {
-      "failCount": 2,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-09-05",
-      "firstFailedAt": "2026-09-05"
-    },
     "treatment-rate-diabetes-inpatient": {
       "failCount": 2,
       "lastReason": "claude-local",
@@ -61,23 +43,11 @@
       "lastFailedAt": "2026-09-05",
       "firstFailedAt": "2026-09-05"
     },
-    "enoki-consumption-expenditure": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-09-05",
-      "firstFailedAt": "2026-09-05"
-    },
     "convenience-store-count-commercial": {
       "failCount": 3,
       "lastReason": "gemini-daily",
       "lastFailedAt": "2026-11-15",
       "firstFailedAt": "2026-11-12"
-    },
-    "census-population-change-5y": {
-      "failCount": 2,
-      "lastReason": "gemini-daily",
-      "lastFailedAt": "2026-12-06",
-      "firstFailedAt": "2026-12-05"
     }
   }
 }

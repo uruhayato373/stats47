@@ -9,7 +9,7 @@ import { NOTE_ARTICLES } from "@stats47/ops/note/catalog";
 
 import { fileExists, readJson, wrap, type Wrapped } from "./state-io";
 
-interface GisCatalogState {
+export interface GisCatalogState {
   generatedAt: string;
   summary: {
     candidateCatalog: number;
@@ -90,10 +90,9 @@ export interface GeoCatalogData {
   analyses: GeoAnalysisView[];
   /** 公開ライフサイクル。paidHasBody は note の記事台帳に本文があるか */
   lifecycle: Array<(typeof GEO_CONTENT_LIFECYCLE)[number] & { paidHasBody: boolean }>;
-  gisCatalog: Wrapped<GisCatalogState>;
 }
 
-/** /content/geo の読み込み口。Geo 分析 (data/geo/analyses/) と公開ライフサイクルは `@stats47/data-configs/geo`、GIS カタログはローカルの R2 写しから読む。 */
+/** /site/geo の読み込み口。Geo 分析 (data/geo/analyses/) と公開ライフサイクルを `@stats47/data-configs/geo` から読む。 */
 export function geoCatalogData(): GeoCatalogData {
   const noteByKey = new Map(NOTE_ARTICLES.map((article) => [article.key, article]));
   const analyses = GEO_LIFECYCLE_ALL_ANALYSES.map((analysis) => {
@@ -131,10 +130,12 @@ export function geoCatalogData(): GeoCatalogData {
     const article = content.paid ? noteByKey.get(content.paid.articleKey) : undefined;
     return { ...content, paidHasBody: article !== undefined && article.r2Body !== false };
   });
-  const gisCatalog = wrap(() =>
-    readJson<GisCatalogState>(".local/r2/app/geo/data-catalog/items.json")
-  );
-  return { analyses, lifecycle, gisCatalog };
+  return { analyses, lifecycle };
+}
+
+/** /data/gis の読み込み口。GIS の取得状況とライセンスのカタログを、ローカルの R2 写しから読む。 */
+export function gisCatalogData(): Wrapped<GisCatalogState> {
+  return wrap(() => readJson<GisCatalogState>(".local/r2/app/geo/data-catalog/items.json"));
 }
 
 export const geoWorkLabels: Record<GeoWorkStatus, string> = {

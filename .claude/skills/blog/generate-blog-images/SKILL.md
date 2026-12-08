@@ -43,6 +43,9 @@ metadata:
 # 公開済み記事。公開前は --article <article.md> を付ける
 npm run blog-images:codex -- request-article --slug <slug>
 
+# Codex を呼ぶ前に依頼ファイルがあることを確かめる。無ければ Codex を呼ばない
+test -f .local/blog-imagegen/requests/<slug>.json || { echo "依頼ファイルが無い: <slug>"; exit 1; }
+
 # 生成後のpathとrequest JSONのpromptHashを渡す
 npm run blog-images:codex -- ingest-article \
   --slug <slug> --input <generated-path> --prompt-hash <sha256-...>  # 公開前は --article <article.md> も付ける
@@ -50,6 +53,18 @@ npm run blog-images:codex -- ingest-article \
 # 公開前staged記事のbundleを生成
 npx tsx apps/web/scripts/generate-blog-thumbnails.ts --slug <slug>
 ```
+
+Codex (`mcp__codex__codex`、sandbox read-only・approval-policy never・cwd は repo root) へは次の定型文だけを渡し、
+prompt を Claude 側で書き写したり言い換えたりしない。1 回ずつ順番に呼ぶ (並列に呼ぶと 429 になる)。
+
+```text
+.local/blog-imagegen/requests/<slug>.json を読み、その "prompt" フィールドの文字列を一字も変えずにそのまま $imagegen に渡して画像を 1 枚だけ生成してください。生成した PNG の絶対パスだけを返してください。ファイルが無いか読めないときは画像を作らず、MISSING とだけ返してください。ほかの作業はしないでください。
+```
+
+MISSING が返ったら、その slug は `request-article` からやり直す。生成した画像は縮小して目で確かめ、文字・人や体の一部・
+実在の製品や場所・地図・図表・生の肉や魚・題と関係の薄い絵、直前に作った記事と同じ構図のどれかがあれば作り直す。
+同じ指示文で作り直しても通らない記事は、`apps/web/scripts/lib/blog-fullbleed-background.ts` の
+`FULLBLEED_SUBJECT_OVERRIDES` に題材を名指しして依頼ファイルを作り直す (名指しした slug だけ hash が変わる)。
 
 ## Mode B: 既存記事の一括移行・重複修復
 

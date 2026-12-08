@@ -9,7 +9,8 @@ paths:
   - ".claude/skills/sns/**"
   - ".claude/skills/product/**"
   - ".claude/skills/content/**"
-  - "apps/admin/app/content/**"
+  - "apps/admin/app/site/**"
+  - "apps/admin/app/strategy/expansion/**"
 ---
 # コンテンツの 4 型
 
@@ -48,7 +49,7 @@ paths:
 | `npm run check-datasets` | 規則が指す型の実在 |
 | `npm run content-types:test` | 判定そのものの回帰 |
 
-管理画面の `/content/expansion` は同じ判定で 4 型 × 媒体の件数を出し、`/content/types` が型ごとの一覧を出す。
+管理画面の `/strategy/expansion` は同じ判定で 4 型 × 媒体の件数を出し、`/strategy/expansion/items` が型ごとの一覧を出す。型は領域やメニューにせず、種類ごとの管理画面 (`/site/blog`・`/site/rankings`・`/site/themes`・チャネルの各画面) の絞り込みとして扱う (2026-12-07 に領域「コンテンツ」を廃止)。
 
 ## 禁止
 

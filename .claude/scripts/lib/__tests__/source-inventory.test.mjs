@@ -85,7 +85,7 @@ test('prefecture-deviation inventory resolves per authored analysis, not a right
 
 test('prefecture-deviation inventory follows the authored analyses and reaches only active metrics', async () => {
   // 2026-10-13 に a32 の指標を H27年基準 (per-capita-prefectural-income-h27) へ差し替えたが、
-  // OCR 作業領域が無く台帳を作り直せなかったため、管理画面 /content/references は非公開の
+  // OCR 作業領域が無く台帳を作り直せなかったため、管理画面 /data/references は非公開の
   // prefectural-income-per-capita を接続先として出し続けた。分析企画を正本とし、台帳がずれたら止める。
   const dir = path.join(STATE_ROOT, 'prefecture-deviation/2018');
   const inventory = JSON.parse(await readFile(path.join(dir, 'inventory.json'), 'utf8'));

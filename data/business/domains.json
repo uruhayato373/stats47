@@ -7,13 +7,14 @@
       "id": "strategy",
       "label": "戦略",
       "role": "決める",
-      "manages": "方針と KPI ツリー・収益・打った施策の効果判定・領域の構え・事業計画",
+      "manages": "方針と KPI ツリー・収益・打った施策の効果判定・領域の構え・事業計画・4 つの型の展開状況",
       "nav": [
         { "label": "経営状況", "href": "/strategy/status", "kind": "actions" },
         { "label": "売上", "href": "/strategy/revenue", "kind": "results" },
         { "label": "効果の判定待ち", "href": "/strategy/effects", "kind": "results" },
         { "label": "領域と構え", "href": "/strategy/lanes", "kind": "actions" },
         { "label": "実験と pilot", "href": "/strategy/pilots", "kind": "results" },
+        { "label": "展開状況", "href": "/strategy/expansion", "kind": "inventory" },
         { "label": "方針", "href": "/strategy", "kind": "policy" }
       ]
     },
@@ -56,57 +57,65 @@
       "id": "site",
       "label": "サイト",
       "role": "集める",
-      "manages": "記事・SEO・サイト内の動線・計測 (GSC・GA4・PSI)・OGP・ページ品質",
+      "manages": "サイトの中身 (ランキング・テーマ・ブログ・問いと Geo 分析) と、SEO・サイト内の動線・計測 (GSC・GA4・PSI)・OGP・ページ品質",
       "nav": [
-        { "label": "是正キュー", "href": "/site/queues", "kind": "actions" },
-        { "label": "ページ品質", "href": "/site/page-audit", "kind": "results" },
-        { "label": "レイアウト確認", "href": "/site/layout-review", "kind": "results" },
-        { "label": "参考サイト", "href": "/site/design-references", "kind": "inventory" }
+        { "label": "ランキング", "href": "/site/rankings", "kind": "inventory" },
+        { "label": "テーマ", "href": "/site/themes", "kind": "inventory" },
+        { "label": "ブログ", "href": "/site/blog", "kind": "inventory" },
+        {
+          "label": "問いと分析",
+          "kind": "inventory",
+          "children": [
+            { "label": "問い", "href": "/site/questions" },
+            { "label": "Geo 分析", "href": "/site/geo" }
+          ]
+        },
+        {
+          "label": "品質と検索",
+          "kind": "results",
+          "children": [
+            { "label": "是正キュー", "href": "/site/queues" },
+            { "label": "ページ品質", "href": "/site/page-audit" },
+            { "label": "レイアウト確認", "href": "/site/layout-review" },
+            { "label": "参考サイト", "href": "/site/design-references" }
+          ]
+        }
       ]
     },
     {
       "id": "channel",
       "label": "チャネル",
       "role": "集める",
-      "manages": "note・Kindle・X・Instagram の運用と投稿・バズ地図",
+      "manages": "外に出す媒体 (note・Kindle・X・Instagram) の運用と投稿・バズ地図・図と画像・記事と投稿の改善",
       "nav": [
         { "label": "投稿状況", "href": "/channel", "kind": "actions" },
         { "label": "note・Kindle の状態", "href": "/channel/status", "kind": "actions" },
         { "label": "note・Kindle", "channels": "books", "kind": "actions" },
         { "label": "SNS", "channels": "social", "kind": "actions" },
-        { "label": "バズ地図", "href": "/channel/buzz-map", "kind": "inventory" }
-      ]
-    },
-    {
-      "id": "content",
-      "label": "コンテンツ",
-      "role": "つくる",
-      "manages": "4 つの型の展開・問い・Geo 分析・図と画像・記事と投稿の改善・参考文献",
-      "nav": [
-        { "label": "展開状況", "href": "/content/expansion", "kind": "inventory" },
-        { "label": "参照型", "href": "/content/types?type=reference", "kind": "inventory" },
-        { "label": "教科書型", "href": "/content/types?type=textbook", "kind": "inventory" },
-        { "label": "論文型", "href": "/content/types?type=paper", "kind": "inventory" },
-        { "label": "ノウハウ型", "href": "/content/types?type=howto", "kind": "inventory" },
-        { "label": "Geo 分析", "href": "/content/geo", "kind": "inventory" },
-        { "label": "記事の処置の案", "href": "/content/fit", "kind": "actions" },
-        { "label": "記事・投稿の改善", "href": "/content/quality", "kind": "actions" },
-        { "label": "コンテンツ横断・監査", "href": "/content", "kind": "inventory" },
-        { "label": "参考文献管理", "href": "/content/references", "kind": "inventory" },
-        { "label": "型の見本", "href": "/content/image-templates", "kind": "assets" },
-        { "label": "画像ライブラリ", "href": "/content/image-library", "kind": "assets" }
+        { "label": "バズ地図", "href": "/channel/buzz-map", "kind": "inventory" },
+        {
+          "label": "図と画像",
+          "kind": "assets",
+          "children": [
+            { "label": "記事・投稿の改善", "href": "/channel/quality" },
+            { "label": "型の見本", "href": "/channel/image-templates" },
+            { "label": "画像ライブラリ", "href": "/channel/image-library" }
+          ]
+        }
       ]
     },
     {
       "id": "data",
       "label": "データ",
       "role": "つくる",
-      "manages": "ランキング・テーマ・指標の台帳・データ品質・出典",
+      "manages": "ランキング・テーマ・指標の台帳・GIS の取得状況・データ品質・出典・参考文献の展開",
       "nav": [
         { "label": "月次データの台帳", "href": "/data/monthly", "kind": "inventory" },
         { "label": "内訳の台帳", "href": "/data/compositions", "kind": "inventory" },
         { "label": "外部データの台帳", "href": "/data/open-data", "kind": "inventory" },
         { "label": "調査カタログ", "href": "/data/research", "kind": "inventory" },
+        { "label": "GIS カタログ", "href": "/data/gis", "kind": "inventory" },
+        { "label": "参考文献の活用・展開", "href": "/data/references", "kind": "inventory" },
         { "label": "カタログ監査", "href": "/data/catalog-audit", "kind": "results" },
         { "label": "指標を選ぶ視点", "href": "/data/theme-viewpoints", "kind": "results" }
       ]

@@ -1258,7 +1258,7 @@ export function MediaWorkspace({
                 <Link
                   className="text-primary underline"
                   href={
-                    '/content/quality?owner=' +
+                    '/channel/quality?owner=' +
                     encodeURIComponent(gap.owner)
                   }
                 >

@@ -4,6 +4,7 @@ import {
   addRankingImpressions,
   classifyIngest,
   matchesSource,
+  migrationPrefecture,
   rankBatchTopics,
   renderBatchSummary,
   slugForTopic,
@@ -52,6 +53,27 @@ describe("matchesSource", () => {
   });
 });
 
+describe("slugForTopic の切り詰め", () => {
+  it("長い指標名でも末尾の -prefecture-gap を残す。欠けると 4 型の規則に当たらず公開前の検査で落ちるため", () => {
+    const slug = slugForTopic(topic("physical-disability-certificates-issued-per-1000", { archetype: "A" }));
+    expect(slug.endsWith("-prefecture-gap")).toBe(true);
+    expect(slug.length).toBeLessThanOrEqual(60);
+  });
+
+  it("60 字に収まる slug は変えない", () => {
+    expect(slugForTopic(topic("abortion-rate", { archetype: "A" }))).toBe("abortion-rate-prefecture-gap");
+  });
+
+  it("型G は県ごとに公開済みの記事と同じ <ローマ字>-migration-flow にする。全県が同じ指標なので指標名では 1 本に潰れるため", () => {
+    const g = (code: string) =>
+      topic("population-migration-inter-prefecture", { topicKey: `migration-${code}`, archetype: "G", source: "migration-flow" });
+    expect(slugForTopic(g("13000"))).toBe("tokyo-migration-flow");
+    expect(slugForTopic(g("14000"))).toBe("kanagawa-migration-flow");
+    expect(migrationPrefecture(g("01000"))).toEqual({ prefCode: "01000", prefName: "北海道" });
+    expect(migrationPrefecture(topic("abortion-rate", { archetype: "A" }))).toBeNull();
+  });
+});
+
 describe("rankBatchTopics", () => {
   const base = { source: null, metrics: NO_METRICS, takenSlugs: new Set<string>() };
 
@@ -67,6 +89,18 @@ describe("rankBatchTopics", () => {
       demand: new Map([["high", 50], ["low", 1], ["tie-a", 2], ["tie-b", 2]]),
     });
     expect(ranked.map((r) => r.topic.metricKeys[0])).toEqual(["high", "tie-b", "tie-a", "low"]);
+  });
+
+  it("相関の組 (source=correlation) は需要が大きくても自動では選ばない。相関の組だけ書いた記事は読まれていないため", () => {
+    const ranked = rankBatchTopics({
+      ...base,
+      topics: [
+        topic("pair-a", { archetype: "B", source: "correlation", metricKeys: ["pair-a", "pair-b"] }),
+        topic("single", { archetype: "A", source: "gsc-gap" }),
+      ],
+      demand: new Map([["pair-a", 900], ["pair-b", 900], ["single", 10]]),
+    });
+    expect(ranked.map((r) => r.topic.metricKeys[0])).toEqual(["single"]);
   });
 
   it("2 指標の需要は足す", () => {

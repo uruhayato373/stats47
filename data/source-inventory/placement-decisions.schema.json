@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "参考文献由来の指標の展開判断",
-  "description": "data/source-inventory/placement-decisions.json の形の契約。参考文献由来の指標を展開先ごとに planned (企画した) / rejected (見送り・理由必須) / blocked (停止中) と決めた記録。採用して載せたものは書かない (展開先の正本が持つ)。管理画面 /content/references が読む。",
+  "description": "data/source-inventory/placement-decisions.json の形の契約。参考文献由来の指標を展開先ごとに planned (企画した) / rejected (見送り・理由必須) / blocked (停止中) と決めた記録。採用して載せたものは書かない (展開先の正本が持つ)。管理画面 /data/references が読む。",
   "type": "object",
   "additionalProperties": false,
   "required": ["schemaVersion", "decisions"],

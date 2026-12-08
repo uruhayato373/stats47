@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CircleCheckIcon, FileTextIcon, NotebookPenIcon, OctagonAlertIcon } from "lucide-react";
 
+import { NoteCirculationPanel } from "@/components/channel/note-circulation";
 import { ContentAuditPanel, FilterLink, StageBadge } from "@/components/content/content-ui";
 import { DataGrid, StatCard } from "@/components/admin-ui";
 import { Grid, Section } from "@/components/layout-primitives";
@@ -70,7 +71,7 @@ export default async function NoteContentPage({ searchParams }: { searchParams: 
           <Link href="/channel/note/covers" className={buttonVariants({ variant: "outline", size: "sm" })}>
             カバー画像を分類別に確認する
           </Link>
-          <Link href="/content/quality?channel=note" className={buttonVariants({ variant: "outline", size: "sm" })}>
+          <Link href="/channel/quality?channel=note" className={buttonVariants({ variant: "outline", size: "sm" })}>
             本文・画像の改善方針を管理する
           </Link>
         </div>
@@ -87,6 +88,8 @@ export default async function NoteContentPage({ searchParams }: { searchParams: 
           tone={data.note.some((x) => x.stage === "blocked") ? "warn" : "neutral"}
         />
       </Grid>
+
+      <NoteCirculationPanel />
 
       <div className="flex flex-col gap-2">
         <div className="flex flex-wrap gap-2">
@@ -141,7 +144,7 @@ export default async function NoteContentPage({ searchParams }: { searchParams: 
               <div key="article">
                 <Link
                   className="font-medium underline-offset-4 hover:underline"
-                  href={"/content/quality?owner=" + encodeURIComponent("note/" + article.key)}
+                  href={"/channel/quality?owner=" + encodeURIComponent("note/" + article.key)}
                 >
                   {article.title}
                 </Link>

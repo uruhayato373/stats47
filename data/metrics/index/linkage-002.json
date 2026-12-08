@@ -3998,6 +3998,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:bonus-admin-prefecture-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:bonus-admin-prefecture",
           "kind": "ranking"
         }
@@ -8000,6 +8004,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:business-closure-rate-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:business-closure-rate",
           "kind": "ranking"
         },
@@ -8664,6 +8672,10 @@
         {
           "pageId": "area-theme:47000:business-demography",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:business-opening-rate-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:business-opening-rate",
@@ -12881,6 +12893,10 @@
       "consumers": [
         {
           "pageId": "blog:census-2025-population-change-rate-prefecture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:census-population-change-rate-5y-prefecture-gap",
           "kind": "blog"
         },
         {

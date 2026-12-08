@@ -16,6 +16,7 @@
  * lane:
  *   - must-write:   queryGap の生 imp >= MUST_WRITE_IMP (検索需要実証済)
  *   - opportunity:  それ以外
+ *   - source=correlation (2 指標の相関の組) は must-write にせず、全候補の最後に並べる (根拠は下の DEFERRED_SOURCES)
  *
  * 真実源: data/blog/topic-queue.json (git tracked、status を upsert で保持)
  *
@@ -39,6 +40,7 @@ import {
   spuriousReasons,
 } from "../../../packages/ops/src/blog/lib/topic-queue-spurious-core.mjs";
 import { R2_PUBLIC_BASE_URL } from "../../../packages/types/mirror/site-config.cjs";
+import { rankingR2Key } from "../../../packages/r2-storage/mirror/r2-keys.mjs";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
@@ -345,6 +347,79 @@ for (const [key, g] of gscRanking) {
   });
 }
 
+// ── (a') gsc-gap の後処理: 書けない題材と、同じ指標の見方違いを外す (2026-12-07 BLOG-TOPIC-QUEUE-FOLLOWUP-01) ──
+// 1. 準備 (generate-blog-article.ts) のデータ検査で必ず止まる題材を先に外す。判定の正本は
+//    packages/ai-content/src/services/blog-topic-gate.ts (行数 40〜47・値の種類 10 以上・家計調査は 0 でない県が 40 以上)。
+//    ここは待ち行列に書けない題材を並べないための前さばきで、最終の判定は準備が行う。404 は外し、通信の失敗では外さない。
+// 2. 実数と人口あたりのように同じ指標の見方違い (key の末尾が -per-…) は、表示回数の最も大きい 1 題だけを残す。
+//    書き終えた題材・執筆中の題材と同じ指標なら、残りも出さない (同じ問いの記事が 2 本並ぶと検索で食い合う)。
+const GATE_MIN_ROWS = 40;
+const GATE_MAX_ROWS = 47;
+const GATE_MIN_DISTINCT = 10;
+const FETCH_CONCURRENCY = 12;
+async function unwritableReason(key, isKakei) {
+  try {
+    const res = await fetch(`${R2_BASE}/${rankingR2Key(key, "values")}`);
+    // 404 は R2 にランキングの値が無い = 準備の接地で必ず止まる (2026-12-07 に 8 題が 404 で書けなかった)
+    if (res.status === 404) return "ランキングの値が無い (404)";
+    if (!res.ok) return null;
+    const partitions = (await res.json()).partitions ?? [];
+    const latest = [...partitions].sort((a, b) => String(b.yearCode).localeCompare(String(a.yearCode)))[0];
+    if (!latest) return null;
+    const values = (latest.values ?? []).map((v) => v.value).filter((v) => typeof v === "number" && Number.isFinite(v));
+    if (values.length < GATE_MIN_ROWS || values.length > GATE_MAX_ROWS) return `${values.length} 行`;
+    if (new Set(values).size < GATE_MIN_DISTINCT) return `値が ${new Set(values).size} 種類`;
+    if (isKakei && values.filter((v) => v !== 0).length < GATE_MIN_ROWS) return "購入世帯のある県が 40 未満";
+    return null;
+  } catch {
+    return null;
+  }
+}
+const baseKeyOf = (key) => key.replace(/-per-[a-z0-9-]+$/, "");
+{
+  const settled = new Set(
+    (loadQueue()?.queue ?? [])
+      .filter((e) => e.source === "gsc-gap" && (e.status === "done" || e.status === "in-progress"))
+      .map((e) => baseKeyOf(e.metricKeys[0])),
+  );
+  const settledKeys = new Set(
+    (loadQueue()?.queue ?? []).filter((e) => e.status === "done" || e.status === "in-progress").map((e) => e.topicKey),
+  );
+  const unwritable = new Map();
+  const targets = candidates.filter((c) => !settledKeys.has(c.topicKey));
+  for (let i = 0; i < targets.length; i += FETCH_CONCURRENCY) {
+    await Promise.all(
+      targets.slice(i, i + FETCH_CONCURRENCY).map(async (c) => {
+        const reason = await unwritableReason(c.metricKeys[0], metrics.get(c.metricKeys[0])?.isKakei);
+        if (reason) unwritable.set(c.topicKey, reason);
+      }),
+    );
+  }
+  const bestOfBase = new Map();
+  for (const c of candidates) {
+    if (unwritable.has(c.topicKey) || settledKeys.has(c.topicKey)) continue;
+    const base = baseKeyOf(c.metricKeys[0]);
+    const best = bestOfBase.get(base);
+    if (!best || c.evidence.gscImp > best.evidence.gscImp) bestOfBase.set(base, c);
+  }
+  let duplicates = 0;
+  const kept = candidates.filter((c) => {
+    if (settledKeys.has(c.topicKey)) return true; // 状態の引き継ぎは下の upsert が行う
+    if (unwritable.has(c.topicKey)) return false;
+    const base = baseKeyOf(c.metricKeys[0]);
+    if (settled.has(base) || bestOfBase.get(base) !== c) {
+      duplicates++;
+      return false;
+    }
+    return true;
+  });
+  console.error(
+    `[gap-filter] 書けない題材を除外: ${unwritable.size} 件 (${[...unwritable].slice(0, 5).map(([k, r]) => `${k}: ${r}`).join(" / ")}) / 同じ指標の見方違いを除外: ${duplicates} 件`,
+  );
+  candidates.length = 0;
+  candidates.push(...kept);
+}
+
 // ── (b) correlation 候補 (B): GSC imp 上位キーの per-key top-20 からカテゴリ跨ぎ高相関 ──
 const topKeys = [...gscRanking.entries()]
   .filter(([key]) => metrics.get(key)?.isActive)
@@ -536,6 +611,14 @@ try {
   console.error(`[warn] Geo content pipeline が読めない (${error.message}) — H候補をスキップ`);
 }
 
+// 2 指標の相関の組 (source=correlation) は最後に並べ、must-write にしない (2026-12-07)。
+// 組の gscImp は片方の指標のランキングページの表示回数で、組そのものを探す検索の数ではない。
+// 実測 (GSC 2026-10-30〜11-26・公開 902 本): slug が -vs- の記事 88 本は 1 本あたり 2.0 クリック・中央値 1。
+// 同じ期間に型 A は 185 本で 8.7 (上位 3 本を除いて 6.3)、型 F は 7 本で 6.1、型 B でも -vs- 以外の 65 本は 8.6。
+// 見直すときは同じ集計をやり直す (記事の frontmatter の archetype と pages.csv のクリックを slug で結ぶ)。
+const DEFERRED_SOURCES = new Set(["correlation"]);
+const isDeferred = (c) => DEFERRED_SOURCES.has(c.source);
+
 // ── combined スコア + lane ──────────────────────────────────────────────────
 for (const c of candidates) {
   const s = c.scores;
@@ -547,10 +630,11 @@ for (const c of candidates) {
         WEIGHTS.competitionGap * s.competitionGap) *
         1000,
     ) / 1000;
-  c.lane = (c.evidence.gscImp || 0) >= MUST_WRITE_IMP ? "must-write" : "opportunity";
+  c.lane = !isDeferred(c) && (c.evidence.gscImp || 0) >= MUST_WRITE_IMP ? "must-write" : "opportunity";
 }
 const LANE_RANK = { "must-write": 0, opportunity: 1 };
 candidates.sort((x, y) => {
+  if (isDeferred(x) !== isDeferred(y)) return isDeferred(x) ? 1 : -1;
   if (LANE_RANK[x.lane] !== LANE_RANK[y.lane]) return LANE_RANK[x.lane] - LANE_RANK[y.lane];
   return y.combinedScore - x.combinedScore;
 });
@@ -592,7 +676,7 @@ const result = {
   generatedAt: new Date().toISOString(),
   gscWeek: week || null,
   scoring:
-    "combined = 0.35*queryGap + 0.25*seasonality + 0.20*surprise + 0.20*competitionGap; lane: must-write (imp>=300) > opportunity",
+    "combined = 0.35*queryGap + 0.25*seasonality + 0.20*surprise + 0.20*competitionGap; lane: must-write (imp>=300) > opportunity; source=correlation は must-write にせず最後に並べる",
   summary: summarize(queue),
   // 型B 候補から決定的ルールで外した組の件数 (reason code → 件数。1 組が複数 reason を持ちうる)
   correlationExclusions: { ...spuriousTally, countPairOnly, sizePairOnly },

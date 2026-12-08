@@ -7,7 +7,7 @@ export type MetricPage = { id: string; kind: string; key: string; title: string;
 export type MetricExternalPage = { id: string; title: string; href?: string; published?: boolean };
 export type MetricLink = { from: string; to: string };
 
-export type MetricRow = { key: string; title: string; href: string; hasMunicipality: boolean; blogs: number; notes: number; posts: number };
+export type MetricRow = { key: string; title: string; href: string; published: boolean; hasMunicipality: boolean; blogs: number; notes: number; posts: number };
 export type MetricDetail = {
   key: string;
   title: string;
@@ -40,17 +40,21 @@ function index({ pages, externalPages, externalLinks }: Input) {
 
 const isNote = (p: MetricExternalPage) => p.id.startsWith("note:");
 
-/** 公開中のランキングごとの配線。つながりの多い指標を先に並べる */
-export function buildMetricRows(input: Input): MetricRow[] {
+/**
+ * ランキングごとの配線。つながりの多い指標を先に並べる。
+ * 既定は公開中だけ。includeUnpublished を付けると未公開の指標も返し、行の published で区別する (記事・note・SNS の数は公開の記事だけを数える)。
+ */
+export function buildMetricRows(input: Input, { includeUnpublished = false }: { includeUnpublished?: boolean } = {}): MetricRow[] {
   const { blogsByKey, externalByKey, municipality } = index(input);
   return input.pages
-    .filter((p) => p.kind === "ranking" && p.published)
+    .filter((p) => p.kind === "ranking" && (includeUnpublished || p.published))
     .map((p): MetricRow => {
       const external = externalByKey.get(p.key) ?? [];
       return {
         key: p.key,
         title: p.title,
         href: p.href,
+        published: p.published === true,
         hasMunicipality: municipality.has(p.key),
         blogs: blogsByKey.get(p.key)?.length ?? 0,
         notes: external.filter(isNote).length,

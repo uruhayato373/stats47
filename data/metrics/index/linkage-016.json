@@ -1659,6 +1659,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:meal-avg-time-male-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:meal-avg-time-male",
           "kind": "ranking"
         },
@@ -6961,6 +6965,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:microwave-ownership-multi-person-households-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:microwave-ownership-multi-person-households-per-1000",
           "kind": "ranking"

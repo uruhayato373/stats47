@@ -1,16 +1,46 @@
 {
   "version": 1,
-  "observedAt": "2026-11-06",
+  "observedAt": "2026-12-07",
   "gscWeeks": [
-    "2026-W40",
-    "2026-W41",
-    "2026-W42",
-    "2026-W43"
+    "2026-W48"
   ],
   "dataNote": "公開ブログの本文の信号と GSC のクリックから作る処置の案。items は作り直しで置き換わり、decisions は人が書いて残す。note の有料本文は読まない。",
-  "articlesRead": 845,
-  "articlesUnobserved": 246,
+  "articlesRead": 902,
+  "articlesUnobserved": 148,
   "items": [
+    {
+      "id": "blog:2050-population-flood-exposure",
+      "title": "人口減でも洪水区域の割合は増える？",
+      "type": "type:reference",
+      "proposal": "rewrite",
+      "signals": [
+        "順位・値の提示が無い"
+      ],
+      "clicks": 0,
+      "impressions": 12
+    },
+    {
+      "id": "blog:airport-count-vs-general-project-investment-agriculture",
+      "title": "空港数と農林水産投資に関係はある?",
+      "type": "type:reference",
+      "proposal": "retire",
+      "signals": [
+        "2 指標の相関で読者の問いの証拠が無い (28 日以上の計測でクリック 0・表示 10 未満)"
+      ],
+      "clicks": 0,
+      "impressions": 5
+    },
+    {
+      "id": "blog:airport-count-vs-physical-disability-rehabilitation",
+      "title": "空港数と福祉施設在所者数は連動する?",
+      "type": "type:reference",
+      "proposal": "retire",
+      "signals": [
+        "2 指標の相関で読者の問いの証拠が無い (28 日以上の計測でクリック 0・表示 10 未満)"
+      ],
+      "clicks": 0,
+      "impressions": 8
+    },
     {
       "id": "blog:annual-sales-amount-prefecture-gap",
       "title": "商業の販売額で東京都が突出するのはなぜか？",
@@ -20,7 +50,7 @@
         "順位・値の提示が無い"
       ],
       "clicks": 0,
-      "impressions": 0
+      "impressions": 89
     },
     {
       "id": "blog:annual-sunshine-duration-prefecture-gap",
@@ -30,8 +60,19 @@
       "signals": [
         "言える範囲の説明が無い"
       ],
-      "clicks": 73,
-      "impressions": 3831
+      "clicks": 19,
+      "impressions": 1320
+    },
+    {
+      "id": "blog:avg-salary-police-prefecture-vs-community-sports-facility",
+      "title": "警察職の給与が高い県は体育施設が少ないのか?",
+      "type": "type:reference",
+      "proposal": "retire",
+      "signals": [
+        "2 指標の相関で読者の問いの証拠が無い (28 日以上の計測でクリック 0・表示 10 未満)"
+      ],
+      "clicks": 0,
+      "impressions": 0
     },
     {
       "id": "blog:beef-unmarried-ratio",
@@ -43,7 +84,7 @@
       ],
       "mergeWith": "blog:beef-consumption-quantity-vs-unmarried-ratio-male-45-49",
       "clicks": 0,
-      "impressions": 125
+      "impressions": 15
     },
     {
       "id": "blog:designated-difficult-disease-prefecture-gap",
@@ -53,42 +94,20 @@
       "signals": [
         "順位・値の提示が無い"
       ],
-      "clicks": 14,
-      "impressions": 612
-    },
-    {
-      "id": "blog:dual-income-household-ratio-vs-floor-area-per-dwelling-owner",
-      "title": "共働きが多い県ほど家は広い、その理由は?",
-      "type": "type:reference",
-      "proposal": "merge",
-      "signals": [
-        "同じ指標の組の記事がある"
-      ],
-      "mergeWith": "blog:dual-income-house-size",
-      "clicks": 0,
-      "impressions": 356
+      "clicks": 2,
+      "impressions": 122
     },
     {
       "id": "blog:engineer-vs-professions-income",
       "title": "ソフトウェアエンジニアの年収は専門職で中位｜医師1443万 vs ソフト508万、年収を左右する「職種の壁」 (2023)",
       "type": "type:reference",
-      "proposal": "rewrite",
+      "proposal": "retire",
       "signals": [
+        "2 指標の相関で読者の問いの証拠が無い (28 日以上の計測でクリック 0・表示 10 未満)",
         "順位・値の提示が無い"
       ],
       "clicks": 0,
-      "impressions": 14
-    },
-    {
-      "id": "blog:foreign-resident-population-prefecture-gap",
-      "title": "外国人住民が最も多い都道府県はどこか？",
-      "type": "type:paper",
-      "proposal": "rewrite",
-      "signals": [
-        "言える範囲の説明が無い"
-      ],
-      "clicks": 0,
-      "impressions": 0
+      "impressions": 4
     },
     {
       "id": "blog:geothermal-power-plant-count-prefecture-gap",
@@ -98,8 +117,8 @@
       "signals": [
         "順位・値の提示が無い"
       ],
-      "clicks": 18,
-      "impressions": 816
+      "clicks": 2,
+      "impressions": 236
     },
     {
       "id": "blog:inbound-overnight-regional-gap",
@@ -111,7 +130,7 @@
       ],
       "mergeWith": "blog:overnight-guests-inbound-recovery",
       "clicks": 0,
-      "impressions": 71
+      "impressions": 42
     },
     {
       "id": "blog:inbound-overnight-stay-concentration",
@@ -123,7 +142,7 @@
       ],
       "mergeWith": "blog:overnight-guests-inbound-recovery",
       "clicks": 0,
-      "impressions": 12
+      "impressions": 5
     },
     {
       "id": "blog:income-1000man-which-prefecture",
@@ -134,7 +153,7 @@
         "順位・値の提示が無い"
       ],
       "clicks": 0,
-      "impressions": 27
+      "impressions": 5
     },
     {
       "id": "blog:income-quintile-alcohol",
@@ -145,7 +164,7 @@
         "順位・値の提示が無い"
       ],
       "clicks": 1,
-      "impressions": 23
+      "impressions": 34
     },
     {
       "id": "blog:income-quintile-appliance",
@@ -155,8 +174,8 @@
       "signals": [
         "順位・値の提示が無い"
       ],
-      "clicks": 0,
-      "impressions": 3
+      "clicks": 1,
+      "impressions": 8
     },
     {
       "id": "blog:income-quintile-beverage",
@@ -166,8 +185,8 @@
       "signals": [
         "順位・値の提示が無い"
       ],
-      "clicks": 0,
-      "impressions": 25
+      "clicks": 2,
+      "impressions": 66
     },
     {
       "id": "blog:income-quintile-car",
@@ -177,8 +196,8 @@
       "signals": [
         "順位・値の提示が無い"
       ],
-      "clicks": 0,
-      "impressions": 93
+      "clicks": 2,
+      "impressions": 36
     },
     {
       "id": "blog:income-quintile-clothing",
@@ -188,8 +207,8 @@
       "signals": [
         "順位・値の提示が無い"
       ],
-      "clicks": 0,
-      "impressions": 64
+      "clicks": 2,
+      "impressions": 51
     },
     {
       "id": "blog:income-quintile-dining",
@@ -200,7 +219,7 @@
         "順位・値の提示が無い"
       ],
       "clicks": 0,
-      "impressions": 6
+      "impressions": 0
     },
     {
       "id": "blog:income-quintile-food-gap",
@@ -211,7 +230,7 @@
         "順位・値の提示が無い"
       ],
       "clicks": 0,
-      "impressions": 21
+      "impressions": 8
     },
     {
       "id": "blog:income-quintile-lesson",
@@ -222,7 +241,7 @@
         "順位・値の提示が無い"
       ],
       "clicks": 0,
-      "impressions": 1
+      "impressions": 0
     },
     {
       "id": "blog:income-quintile-luxury-ranking",
@@ -233,7 +252,7 @@
         "順位・値の提示が無い"
       ],
       "clicks": 0,
-      "impressions": 11
+      "impressions": 24
     },
     {
       "id": "blog:income-quintile-medical-health",
@@ -244,7 +263,7 @@
         "順位・値の提示が無い"
       ],
       "clicks": 0,
-      "impressions": 49
+      "impressions": 11
     },
     {
       "id": "blog:income-quintile-overview",
@@ -254,8 +273,8 @@
       "signals": [
         "順位・値の提示が無い"
       ],
-      "clicks": 7,
-      "impressions": 325
+      "clicks": 9,
+      "impressions": 192
     },
     {
       "id": "blog:income-quintile-recreation-services",
@@ -265,8 +284,8 @@
       "signals": [
         "順位・値の提示が無い"
       ],
-      "clicks": 2,
-      "impressions": 87
+      "clicks": 0,
+      "impressions": 10
     },
     {
       "id": "blog:income-quintile-travel",
@@ -276,8 +295,8 @@
       "signals": [
         "順位・値の提示が無い"
       ],
-      "clicks": 7,
-      "impressions": 235
+      "clicks": 5,
+      "impressions": 48
     },
     {
       "id": "blog:kochi-migration-flow",
@@ -287,8 +306,20 @@
       "signals": [
         "順位・値の提示が無い"
       ],
-      "clicks": 20,
-      "impressions": 1092
+      "clicks": 4,
+      "impressions": 128
+    },
+    {
+      "id": "blog:minimum-wage-1000yen-prefecture",
+      "title": "最低賃金1000円超えは47都道府県中わずか16県｜東京1163円vs秋田951円、なぜ31県は届かないのか",
+      "type": "type:reference",
+      "proposal": "merge",
+      "signals": [
+        "同じ指標の組の記事がある"
+      ],
+      "mergeWith": "blog:minimum-wage-1000yen-breakthrough",
+      "clicks": 0,
+      "impressions": 301
     },
     {
       "id": "blog:minimum-wage-increase-rate-prefecture-gap",
@@ -299,7 +330,7 @@
         "言える範囲の説明が無い"
       ],
       "clicks": 0,
-      "impressions": 37
+      "impressions": 22
     },
     {
       "id": "blog:municipalities-without-schools",
@@ -309,20 +340,8 @@
       "signals": [
         "順位・値の提示が無い"
       ],
-      "clicks": 144,
-      "impressions": 1773
-    },
-    {
-      "id": "blog:municipality-population-decline-tiers",
-      "title": "人口1割減の街、割合1位は北海道ではない?",
-      "type": "type:reference",
-      "proposal": "merge",
-      "signals": [
-        "同じ指標の組の記事がある"
-      ],
-      "mergeWith": "blog:census-2025-population-change-rate-prefecture",
-      "clicks": 0,
-      "impressions": 181
+      "clicks": 41,
+      "impressions": 609
     },
     {
       "id": "blog:national-pension-payment-rate-prefecture-gap",
@@ -332,8 +351,8 @@
       "signals": [
         "順位・値の提示が無い"
       ],
-      "clicks": 9,
-      "impressions": 576
+      "clicks": 1,
+      "impressions": 121
     },
     {
       "id": "blog:nuclear-power-plant-count-prefecture-gap",
@@ -343,31 +362,20 @@
       "signals": [
         "順位・値の提示が無い"
       ],
-      "clicks": 7,
-      "impressions": 2619
+      "clicks": 2,
+      "impressions": 1007
     },
     {
-      "id": "blog:population-density-urbanization",
-      "title": "埼玉が昼夜人口比率で全国最下位の理由──高密度なのに昼間だれもいない",
-      "type": "type:paper",
-      "proposal": "rewrite",
-      "signals": [
-        "言える範囲の説明が無い"
-      ],
-      "clicks": 50,
-      "impressions": 8470
-    },
-    {
-      "id": "blog:pork-consumption-expenditure",
-      "title": "豚肉消費、新潟が最多3.9万円なのに、なぜ東京の隣・茨城が最少なのか (2024年)",
+      "id": "blog:peach-consumption-expenditure-prefecture-gap",
+      "title": "桃への支出、福島県は岡山県の約何倍か",
       "type": "type:reference",
       "proposal": "merge",
       "signals": [
         "同じ指標の組の記事がある"
       ],
-      "mergeWith": "blog:pork-consumption-quantity",
+      "mergeWith": "blog:peach-expenditure-ranking",
       "clicks": 0,
-      "impressions": 112
+      "impressions": 10
     },
     {
       "id": "blog:precipitation-snow-regional-gap",
@@ -377,19 +385,8 @@
       "signals": [
         "言える範囲の説明が無い"
       ],
-      "clicks": 241,
-      "impressions": 27650
-    },
-    {
-      "id": "blog:real-disposable-income-vs-per-capita-social-welfare",
-      "title": "所得が低い県ほど福祉費が高いのはなぜ?",
-      "type": "type:reference",
-      "proposal": "retire",
-      "signals": [
-        "2 指標の相関で読者の問いの証拠が無い (28 日以上の計測でクリック 0・表示 10 未満)"
-      ],
-      "clicks": 0,
-      "impressions": 8
+      "clicks": 40,
+      "impressions": 2397
     },
     {
       "id": "blog:rice-harvest-volume-prefecture-gap",
@@ -399,8 +396,8 @@
       "signals": [
         "言える範囲の説明が無い"
       ],
-      "clicks": 399,
-      "impressions": 37433
+      "clicks": 69,
+      "impressions": 8230
     },
     {
       "id": "blog:rice-spending-quantity-gap-2025",
@@ -410,8 +407,19 @@
       "signals": [
         "順位・値の提示が無い"
       ],
+      "clicks": 5,
+      "impressions": 114
+    },
+    {
+      "id": "blog:road-total-length-vs-core-agricultural-workers",
+      "title": "道路が長い県は農業の担い手も多いのか?",
+      "type": "type:reference",
+      "proposal": "retire",
+      "signals": [
+        "2 指標の相関で読者の問いの証拠が無い (28 日以上の計測でクリック 0・表示 10 未満)"
+      ],
       "clicks": 0,
-      "impressions": 0
+      "impressions": 1
     },
     {
       "id": "blog:system-consultant-income-ranking",
@@ -423,31 +431,30 @@
       ],
       "mergeWith": "blog:engineer-vs-professions-income",
       "clicks": 0,
-      "impressions": 149
+      "impressions": 22
     },
     {
-      "id": "blog:towns-villages-larger-than-cities",
-      "title": "市より人口が多い町があるのはなぜか",
+      "id": "blog:tuna-consumption-quantity-vs-annual-new-inpatients-general",
+      "title": "まぐろをよく買う県ほど入院は少ない?",
+      "type": "type:reference",
+      "proposal": "retire",
+      "signals": [
+        "2 指標の相関で読者の問いの証拠が無い (28 日以上の計測でクリック 0・表示 10 未満)"
+      ],
+      "clicks": 0,
+      "impressions": 5
+    },
+    {
+      "id": "blog:unhealthy-period-gender-prefecture-gap",
+      "title": "不健康期間の男女差はなぜ京都で最大",
       "type": "type:reference",
       "proposal": "merge",
       "signals": [
         "同じ指標の組の記事がある"
       ],
-      "mergeWith": "blog:prefecture-population-city-concentration",
+      "mergeWith": "blog:healthy-life-expectancy-male-female-gap",
       "clicks": 0,
-      "impressions": 34
-    },
-    {
-      "id": "blog:tuna-medical-expense",
-      "title": "まぐろを食べる県は医療費が安い?",
-      "type": "type:reference",
-      "proposal": "merge",
-      "signals": [
-        "同じ指標の組の記事がある"
-      ],
-      "mergeWith": "blog:tuna-consumption-quantity-vs-national-medical-expense-per",
-      "clicks": 0,
-      "impressions": 203
+      "impressions": 92
     },
     {
       "id": "blog:vacant-housing-rate-vs-dependent-population-index",
@@ -458,18 +465,7 @@
         "2 指標の相関で読者の問いの証拠が無い (28 日以上の計測でクリック 0・表示 10 未満)"
       ],
       "clicks": 0,
-      "impressions": 0
-    },
-    {
-      "id": "blog:vacant-housing-vs-land-price",
-      "title": "空き家が多い県ほど地価は下がる?",
-      "type": "type:reference",
-      "proposal": "retire",
-      "signals": [
-        "2 指標の相関で読者の問いの証拠が無い (28 日以上の計測でクリック 0・表示 10 未満)"
-      ],
-      "clicks": 0,
-      "impressions": 5
+      "impressions": 2
     },
     {
       "id": "blog:voluntary-car-insurance-rate-bodily-injury-prefecture-gap",
@@ -480,18 +476,7 @@
         "順位・値の提示が無い"
       ],
       "clicks": 0,
-      "impressions": 545
-    },
-    {
-      "id": "blog:voter-turnout-house-single-prefecture-gap",
-      "title": "衆院選の投票率、なぜ山形と山口で15ポイント違うのか",
-      "type": "type:paper",
-      "proposal": "rewrite",
-      "signals": [
-        "言える範囲の説明が無い"
-      ],
-      "clicks": 1,
-      "impressions": 50
+      "impressions": 72
     },
     {
       "id": "blog:yato-yatsu-place-name-boundary",
@@ -501,8 +486,8 @@
       "signals": [
         "順位・値の提示が無い"
       ],
-      "clicks": 20,
-      "impressions": 379
+      "clicks": 6,
+      "impressions": 242
     }
   ],
   "decisions": [

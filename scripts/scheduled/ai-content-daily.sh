@@ -1,6 +1,7 @@
 #!/bin/bash
-# ランキングの AI 解説を毎朝 Gemini API で生成し、通過したものを送り箱 (data/ai-content-staging/) に置いて develop へ push する
-# (2026-12-03。CI の ai-content-gemini-daily.yml の定期実行の置き換え。日次タスク daily-task.mjs の朝の段)。
+# ランキングの AI 解説を Gemini API (無料枠) で生成し、通過したものを送り箱 (data/ai-content-staging/) に置いて develop へ push する
+# (2026-12-03 から毎朝の段だったが、2026-12-07 に外した。今は手で回すだけ。既定の作り直しの経路は Claude の
+# .claude/scripts/ai-content/run-claude-batch.sh で、データ更新とランキング公開のときに対象だけを作る)。
 #
 # 生成・監査・審査は CI と同じスクリプト (generate-parallel.ts) で、Claude は使わない。公開は push を受けた
 # publish-ai-content.yml が監査し直して R2 へ出す (Mac から R2 には書かない)。対話の作業フォルダと git が衝突しないよう、

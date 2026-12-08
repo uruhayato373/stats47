@@ -12,7 +12,7 @@ export type ChannelId = "note" | "kindle" | "x" | "instagram";
 export type ChannelDef = {
   id: ChannelId;
   label: string;
-  /** チャネルの画面。サブ画面 (例: /content/note/covers) も前方一致でこのチャネルの現在地になる */
+  /** チャネルの画面。サブ画面 (例: /channel/note/covers) も前方一致でこのチャネルの現在地になる */
   href: string;
   group: ChannelGroup;
 };

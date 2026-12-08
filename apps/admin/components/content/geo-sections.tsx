@@ -1,5 +1,5 @@
 /**
- * /content/geo の表示部品。Geo 分析・公開ライフサイクル・GIS カタログの 3 区画。
+ * /site/geo (Geo 分析・公開ライフサイクル) と /data/gis (GIS カタログ) の表示部品。
  * 読み込みは lib/server/geo-catalog.ts (`@stats47/data-configs/geo` と GIS カタログの R2 写し)。
  * 各部品は自分の見出し (Section) を持ち、ページは並べるだけにする (.claude/rules/admin-ui.md「ページの型と並べ方」)。
  */
@@ -16,8 +16,8 @@ import { Cell, DataGrid, DataTable, Row, StatCard, StatusBadge } from "@/compone
 import { Grid, Section } from "@/components/layout-primitives";
 import { ErrorNote } from "@/components/ops/primitives";
 import { localSiteHref } from "@/lib/local-site";
-import { geoWorkLabels, type GeoCatalogData } from "@/lib/server/geo-catalog";
-import { hasError } from "@/lib/server/state-io";
+import { geoWorkLabels, type GeoCatalogData, type GisCatalogState } from "@/lib/server/geo-catalog";
+import { hasError, type Wrapped } from "@/lib/server/state-io";
 import { PREFECTURE_COUNT } from "@stats47/area";
 
 const LINK = "text-xs font-medium underline-offset-4 hover:underline";
@@ -186,38 +186,38 @@ export function GeoLifecycle({ data }: { data: GeoCatalogData }) {
   );
 }
 
-/** GIS 取得・ライセンスカタログ */
-export function GisCatalog({ data }: { data: GeoCatalogData }) {
+/** GIS 取得・ライセンスカタログ (/data/gis) */
+export function GisCatalog({ catalog }: { catalog: Wrapped<GisCatalogState> }) {
   return (
     <Section title="GIS取得・ライセンスカタログ">
       <a href={localSiteHref("/geo/data-catalog")} className={`${LINK} self-start`}>
         サイト表示を確認 →
       </a>
-      {hasError(data.gisCatalog) ? (
-        <ErrorNote error={data.gisCatalog.error} />
+      {hasError(catalog) ? (
+        <ErrorNote error={catalog.error} />
       ) : (
         <>
           <Grid min="sm">
-            <StatCard label="公式候補" icon={<BookOpenIcon />} value={String(data.gisCatalog.summary.candidateCatalog)} />
-            <StatCard label="stats47登録" icon={<ClipboardListIcon />} value={String(data.gisCatalog.summary.registered)} />
+            <StatCard label="公式候補" icon={<BookOpenIcon />} value={String(catalog.summary.candidateCatalog)} />
+            <StatCard label="stats47登録" icon={<ClipboardListIcon />} value={String(catalog.summary.registered)} />
             <StatCard
               label="R2取得"
               icon={<DatabaseIcon />}
-              value={`${data.gisCatalog.summary.r2Acquired}/${data.gisCatalog.summary.registered}`}
-              tone={data.gisCatalog.summary.registeredMissingR2 === 0 ? "good" : "warn"}
+              value={`${catalog.summary.r2Acquired}/${catalog.summary.registered}`}
+              tone={catalog.summary.registeredMissingR2 === 0 ? "good" : "warn"}
             />
-            <StatCard label="利用条件確認" icon={<ScaleIcon />} value={String(data.gisCatalog.summary.licenseReview)} tone="warn" />
+            <StatCard label="利用条件確認" icon={<ScaleIcon />} value={String(catalog.summary.licenseReview)} tone="warn" />
             <StatCard
               label="自動取得残"
               icon={<HourglassIcon />}
-              value={String(data.gisCatalog.summary.readyToAcquire)}
-              tone={data.gisCatalog.summary.readyToAcquire === 0 ? "good" : "warn"}
+              value={String(catalog.summary.readyToAcquire)}
+              tone={catalog.summary.readyToAcquire === 0 ? "good" : "warn"}
             />
             <StatCard
               label="公開条件不整合"
               icon={<TriangleAlertIcon />}
-              value={String(data.gisCatalog.summary.complianceMismatches)}
-              tone={data.gisCatalog.summary.complianceMismatches === 0 ? "good" : "warn"}
+              value={String(catalog.summary.complianceMismatches)}
+              tone={catalog.summary.complianceMismatches === 0 ? "good" : "warn"}
             />
           </Grid>
           <DataGrid
@@ -229,7 +229,7 @@ export function GisCatalog({ data }: { data: GeoCatalogData }) {
               { id: "r2", header: "R2実体", nowrap: true },
               { id: "used", header: "GeoAI利用" },
             ]}
-            rows={data.gisCatalog.items
+            rows={catalog.items
               .filter((item) => item.registered)
               .map((item) => ({
                 id: item.dataId,
