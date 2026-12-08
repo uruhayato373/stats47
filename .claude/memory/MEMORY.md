@@ -109,6 +109,7 @@
 - [codex image registered route](feedback_codex_image_registered_route_only.md)・[workflow worktree base and deps](feedback_workflow_worktree_base_and_deps.md) — 画像生成は登録済み経路だけ / Workflow の worktree は古い起点で deps 無し
 - [tmp worktree lost on resume](feedback_tmp_worktree_lost_on_resume.md)・[worktree junction deletes target](feedback_worktree_junction_deletes_target.md) — scratchpad の worktree は再開で消える / junction の worktree remove が本体を消す
 - [worktree node modules resolve main](feedback_worktree_symlinked_node_modules_resolve_main.md)・[move script staged renames](feedback_move_script_staged_renames.md) — @stats47 だけ worktree へ張る / 移動の道具は改名を index に載せる。移動の commit を最初に作る
+- [scheduled task prompt drift](feedback_scheduled_task_prompt_drift.md) — 定例 stats47-daily の指示文は git 外で台本に追従しない / 段の一覧を書かず runs.jsonl の steps を正本に
 
 ## Windows・会社 PC
 - [windows script portability](feedback_windows_script_portability.md)・[windows npm rolldown binding](feedback_windows_npm_install_rolldown_binding.md) — Windows で落ちる書き方 / Rolldown の lock 欠落
