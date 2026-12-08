@@ -1,32 +1,58 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "県名×市区町村ランキングの対象指標",
-  "description": "data/municipalities/catalog/prefecture-ranking.json の形状契約。「県名×市区町村ランキング」(/municipalities/ranking/<key>/<県コード>) を作る指標 (MUNI-PREF-RANKING-ROUTE-01)。?pref= の絞り込み表示は canonical を全国版へ向けているため検索に出ない。県名を含む検索 (「愛知県 製造品出荷額 ランキング」など) に届くよう、指標を絞って県ごとの独立ページにする。全指標 × 47 県にすると薄いページの量産になるので、keys に載せた指標だけを作る。選定 (2026-10-28): GSC 2026-W42 で表示のある市区町村ランキング、県名つきの検索語、子育て系、所得。どれも全 47 県で県内 15 自治体以上に値がある (R2 values.json で確認)。指標を足すときは、全 47 県で県内の値が MIN_MUNICIPALITIES_PER_PREFECTURE_RANKING (読み込み口の定数) 以上あることを確かめる。下回る県はページが 404 になるのに sitemap には載る。notes は指標ごとの選定理由、excluded は検討して外した指標と理由 (元の記録が名前だけで指標のキーを持たないので、名前で書く)。どちらもコードは読まない。読み込み口 packages/data-configs/src/geo-scope/municipality-prefecture-ranking.ts。",
+  "description": "data/municipalities/catalog/prefecture-ranking.json の形状契約。「県名×市区町村ランキング」(/municipalities/ranking/<key>/<県コード>) を作る指標 (MUNI-PREF-RANKING-ROUTE-01)。?pref= の絞り込み表示は canonical を全国版へ向けているため検索に出ない。県名を含む検索 (「愛知県 製造品出荷額 ランキング」など) に届くよう、県ごとの独立ページにする。選定 (2026-10-28): GSC で表示のある 10 指標で試行した。4 週で 28 日の表示が 1,223 回から 37,248 回へ伸び、全国版の市区町村ランキング約 840 ページの合計を超えたため、2026-12-08 のオーナー判断で、公開中の市区町村ランキングのうち条件を満たすものをすべて載せた (561 指標)。条件: 公開中の市区町村ランキングで、最新年の配信値 (R2 app/municipalities/ranking/<key>/values.json) が全 47 県で県内 MIN_MUNICIPALITIES_PER_PREFECTURE_RANKING (読み込み口の定数) 以上あり、最新年が 2010 年以降。下回る県はページが 404 になるのに sitemap には載るので、指標を足すときはこの条件を確かめる。notes は指標ごとの選定理由 (試行の 10 指標だけ)、excluded は検討して外した指標と理由 (label は名前か指標のキー)。どちらもコードは読まない。読み込み口 packages/data-configs/src/geo-scope/municipality-prefecture-ranking.ts。",
   "type": "object",
-  "required": ["keys", "notes"],
+  "required": [
+    "keys",
+    "notes"
+  ],
   "additionalProperties": false,
   "properties": {
-    "$schema": { "type": "string" },
+    "$schema": {
+      "type": "string"
+    },
     "keys": {
       "type": "array",
       "minItems": 1,
       "uniqueItems": true,
-      "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" }
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      }
     },
     "notes": {
       "type": "object",
-      "propertyNames": { "pattern": "^[a-z0-9][a-z0-9-]*$" },
-      "additionalProperties": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } }
+      "propertyNames": {
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
     },
     "excluded": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["label", "reason"],
+        "required": [
+          "label",
+          "reason"
+        ],
         "additionalProperties": false,
         "properties": {
-          "label": { "type": "string", "minLength": 1 },
-          "reason": { "type": "string", "minLength": 1 }
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
         }
       }
     }

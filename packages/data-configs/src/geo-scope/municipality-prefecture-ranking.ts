@@ -3,7 +3,7 @@ import data from '../../../../data/municipalities/catalog/prefecture-ranking.jso
 /**
  * 「県名×市区町村ランキング」(`/municipalities/ranking/<key>/<prefCode>`) を作る指標 (MUNI-PREF-RANKING-ROUTE-01)。
  * 選定の記録と理由は台帳 `municipalities.prefecture-ranking` (data/municipalities/catalog/prefecture-ranking.json + Schema)。
- * 全指標 × 47 県にすると薄いページの量産になるので、台帳に載せた指標だけを作る。
+ * 台帳に載せた指標だけを作る。載せる条件 (全 47 県で県内の値が下限以上・最新年が 2010 年以降) は台帳の Schema の説明にある (2026-12-08 に条件を満たす全指標へ広げた)。
  */
 export const MUNICIPALITY_PREFECTURE_RANKING_KEYS: ReadonlySet<string> = new Set(data.keys);
 
