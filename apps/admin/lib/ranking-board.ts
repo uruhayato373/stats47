@@ -18,37 +18,48 @@ export type RankingRowData = MetricRow & {
   traffic: Traffic | null;
   /** AI 解説の是正の状態。キューに載っていない指標は null */
   ai: AiEntry | null;
-  /** 未公開の理由。公開中の指標は null */
-  unpublishedReason: UnpublishedReason | null;
+  /** 都道府県ランキングの公開の状態。未公開は理由で分ける */
+  status: PrefectureStatus;
 };
 
 /**
- * 未公開の理由。都道府県のページが無い指標を、公開し直せるものと区別するために分ける。
- * 判定は上から順: 別の指標へ 301 で転送している → 410 で退役した → 市区町村ランキングだけ公開 → テーマのグラフ専用 → その他。
+ * 都道府県ランキングの公開の状態。未公開は、公開し直せるものと区別するために理由で分ける。
+ * 判定は上から順: 都道府県のページを公開 → 別の指標へ 301 で転送 → 410 で退役 → テーマのグラフ専用 → その他。
  */
-export type UnpublishedReason = "redirected" | "gone" | "municipality" | "theme" | "other";
+export type PrefectureStatus = "published" | UnpublishedReason;
+export type UnpublishedReason = "redirected" | "gone" | "theme" | "other";
 
-export const UNPUBLISHED_LABEL: Record<UnpublishedReason, string> = {
+export const STATUS_LABEL: Record<PrefectureStatus, string> = {
+  published: "公開",
   redirected: "統合済み",
   gone: "削除済み",
-  municipality: "市区町村で公開",
   theme: "テーマ用",
   other: "その他",
 };
 
-export const UNPUBLISHED_REASONS = Object.keys(UNPUBLISHED_LABEL) as UnpublishedReason[];
+export const UNPUBLISHED_REASONS: UnpublishedReason[] = ["redirected", "gone", "theme", "other"];
 
-/** URL の履歴の台帳 (転送・退役) から読んだ key の集合 */
-export type UrlHistory = { redirected: ReadonlySet<string>; gone: ReadonlySet<string> };
+/**
+ * 分け方に使う台帳の key の集合。redirected・gone は URL の履歴 (都道府県の転送・退役)、
+ * municipalityKeys は市区町村ランキングの索引に載る key (公開・未公開を問わない = 市区町村の値を持つ指標)。
+ */
+export type UrlHistory = { redirected: ReadonlySet<string>; gone: ReadonlySet<string>; municipalityKeys: ReadonlySet<string> };
 
 /** テーマのグラフだけが使う指標の key の接頭辞 (都道府県のランキングページを持たない) */
 const THEME_ONLY_PREFIX = "theme-";
 
-export function unpublishedReason(row: MetricRow, history: UrlHistory): UnpublishedReason | null {
-  if (row.published) return null;
+/**
+ * 都道府県のページを一度も持たない市区町村の指標か。市区町村ランキングの画面で扱い、都道府県の一覧には出さない。
+ * 転送・退役した key は都道府県のページを持っていたので都道府県の側に残す。
+ */
+export function isMunicipalityOnly(row: MetricRow, history: UrlHistory): boolean {
+  return !row.published && !history.redirected.has(row.key) && !history.gone.has(row.key) && history.municipalityKeys.has(row.key);
+}
+
+export function prefectureStatus(row: MetricRow, history: UrlHistory): PrefectureStatus {
+  if (row.published) return "published";
   if (history.redirected.has(row.key)) return "redirected";
   if (history.gone.has(row.key)) return "gone";
-  if (row.hasMunicipality) return "municipality";
   if (row.key.startsWith(THEME_ONLY_PREFIX)) return "theme";
   return "other";
 }
@@ -65,13 +76,16 @@ export function buildRankingRows(
   metrics: MetricRow[],
   trafficOf: (href: string) => Traffic | undefined,
   aiOf: (key: string) => AiEntry | undefined,
-  history: UrlHistory = { redirected: new Set(), gone: new Set() },
+  history: UrlHistory = { redirected: new Set(), gone: new Set(), municipalityKeys: new Set() },
 ): RankingRowData[] {
-  return metrics.map((m) => ({ ...m, traffic: trafficOf(m.href) ?? null, ai: aiOf(m.key) ?? null, unpublishedReason: unpublishedReason(m, history) }));
+  return metrics
+    .filter((m) => !isMunicipalityOnly(m, history))
+    .map((m) => ({ ...m, traffic: trafficOf(m.href) ?? null, ai: aiOf(m.key) ?? null, status: prefectureStatus(m, history) }));
 }
 
 export type RankingSummary = {
   published: number;
+  /** 都道府県のページを公開していない指標 (市区町村だけの指標は含めない) */
   unpublished: number;
   /** 未公開の理由ごとの件数 (合計は unpublished と一致する) */
   unpublishedByReason: Record<UnpublishedReason, number>;
@@ -83,9 +97,9 @@ export type RankingSummary = {
 
 export function summarizeRankings(rows: RankingRowData[], entries: AiEntry[] | null, trafficKnown: boolean): RankingSummary {
   return {
-    published: rows.filter((r) => r.published).length,
-    unpublished: rows.filter((r) => !r.published).length,
-    unpublishedByReason: Object.fromEntries(UNPUBLISHED_REASONS.map((reason) => [reason, rows.filter((r) => r.unpublishedReason === reason).length])) as Record<UnpublishedReason, number>,
+    published: rows.filter((r) => r.status === "published").length,
+    unpublished: rows.filter((r) => r.status !== "published").length,
+    unpublishedByReason: Object.fromEntries(UNPUBLISHED_REASONS.map((reason) => [reason, rows.filter((r) => r.status === reason).length])) as Record<UnpublishedReason, number>,
     withClicks: trafficKnown ? rows.filter((r) => (r.traffic?.clicks ?? 0) > 0).length : null,
     aiPending: entries ? entries.filter(aiPending).length : null,
   };

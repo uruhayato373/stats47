@@ -35,6 +35,7 @@ export function rankingBoard(): Wrapped<RankingBoard> {
       const history: UrlHistory = {
         redirected: new Set(readJson<{ redirects: Array<{ from: string }> }>(datasetPath("site.ranking-redirects")).redirects.map((r) => r.from)),
         gone: new Set(readJson<{ keys: Array<{ key: string }> }>(datasetPath("site.gone-ranking-keys")).keys.map((k) => k.key)),
+        municipalityKeys: new Set(readJson<{ pages: Array<{ key: string }> }>(`${datasetDir("content.pages")}/municipality-ranking.json`).pages.map((p) => p.key)),
       };
       const rows = buildRankingRows(metrics, (href) => (hasError(gsc) ? undefined : gsc.byPath.get(href)), (key) => aiByKey.get(key), history);
       const titleByKey = new Map(rows.map((r) => [r.key, r.title]));
