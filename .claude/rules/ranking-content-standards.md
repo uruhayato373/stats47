@@ -282,7 +282,7 @@ quarantine は持たない。
 3a. 監査の前に、プロンプトの呼び名に反して書かれた「全国平均」を呼び名 (「N都道府県の単純平均」) へ置き換える。置き換えるのは文が崩れない箇所だけで、崩れる箇所は残して監査に落とさせる (`packages/ai-content/src/services/national-average-fix.ts`。2026-12-03)。
 3c. 県別解説の地域コード・順位・値は LLM に書かせない。生成の直後に観測値 (build-input の `allPrefectures`) から県名で引いて上書きする。以前はコードを LLM に推定させていて、中国地方などで 1 つずれたコードを付けて pref-data-mismatch で落ち続けた。観測値に無い県名は残して監査に落とさせる (`packages/ai-content/src/services/prefecture-facts-fill.ts`。2026-12-03)。
 3b. 対象の並びは、解説の無いページ (`missing`) が先、年が古いだけのページ (`stale-year`) が後。それぞれの中は表示回数の順 (`packages/ops/src/ai-content/lib/generation-order.mjs`。2026-12-03)。
-4. 生成と別の Gemini リクエストが意味品質を `PASS | REVISE` で審査する。`REVISE` は指摘付きで最大 1 回だけ全体再生成する。
+4. 生成と別の Gemini リクエストが意味品質を `PASS | REVISE` で審査する。`REVISE` は指摘付きで最大 1 回だけ再生成する。指摘が一部の節だけなら、その節だけを書き直させて前回の候補に重ね、監査と審査を最初から通す (出力の約 8 割を占める県別解説を、指摘が無ければ書き直さない。`overall` を含む指摘と 4 節すべての指摘は全体を作り直す。`packages/ai-content/src/services/critic-revision.ts`。2026-12-08)。
 5. PASS 分だけ outbox へ書き、develop へコミットする。CI からの push は後続 workflow を発火しないため、`publish-ai-content.yml` を明示 dispatch し、run 成功まで待つ。
 6. 件数・通過率・author/critic リクエスト数・トークン数を `data/ai-content/` へ記録する。生成本文と prompt は記録しない。
 

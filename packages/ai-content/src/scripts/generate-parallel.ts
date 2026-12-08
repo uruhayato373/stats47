@@ -91,6 +91,14 @@ import { NotebookLmError, askNotebookLm } from "../services/notebooklm-text-clie
 import { fixNationalAverageWording } from "../services/national-average-fix";
 import { fillPrefectureFacts } from "../services/prefecture-facts-fill";
 import {
+  buildFullRevisionPrompt,
+  buildSectionRevisionPrompt,
+  mergeRevisedSections,
+  pickResponseSchema,
+  planCriticRevision,
+  type RevisableSection,
+} from "../services/critic-revision";
+import {
   GeminiTextError,
   generateContentText,
   resolveTextModel,
@@ -545,18 +553,6 @@ function pushResult(
   });
 }
 
-function criticRevisionPrompt(
-  originalPrompt: string,
-  issues: Array<{ section: string; severity: string; message: string }>,
-): string {
-  const feedback = issues
-    .filter((issue) => issue.severity !== "MINOR")
-    .slice(0, 8)
-    .map((issue) => `- [${issue.section}/${issue.severity}] ${issue.message}`)
-    .join("\n");
-  return `${originalPrompt}\n\n## 前回候補の独立レビュー指摘\n\n次の問題をすべて解消し、JSON 全体を再生成してください。\n${feedback}`;
-}
-
 /**
  * REJECT / FAIL した候補と critic 指摘を .local/ci/rejected に残す (git 管理外・outbox ではないので公開されない)。
  * 何を書いて何を指摘されたかが残らないと prompt 側を直せない。
@@ -633,12 +629,15 @@ async function processOne(
     const maxAttempts = Math.max(1, opts.retries + 1);
     let lastFailure: { kind: "parse" | "gate" | "critic"; detail: string } | null = null;
     let authorPrompt = prompt;
+    // critic の指摘が一部の節だけなら、その節だけを書き直させて前回の候補に重ねる (services/critic-revision.ts)
+    let revision: { sections: RevisableSection[]; previous: Record<string, unknown> } | null = null;
 
     for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+      const fullSchema = buildAiContentResponseSchema();
       const generated = await callAI({
         model: opts.model,
         prompt: authorPrompt,
-        responseJsonSchema: buildAiContentResponseSchema(),
+        responseJsonSchema: revision ? pickResponseSchema(fullSchema, revision.sections) : fullSchema,
       });
       authorRequests += generated.attempts;
       addUsage(usage, generated.usage);
@@ -657,6 +656,19 @@ async function processOne(
           process.stdout.write(`[RETRY ${attempt}/${maxAttempts}] ${rankingKey}: JSON parse error\n`);
         }
         continue;
+      }
+      if (revision) {
+        const merged = mergeRevisedSections(revision.previous, parsed, revision.sections);
+        if (!merged) {
+          lastFailure = { kind: "parse", detail: `書き直す節 (${revision.sections.join("・")}) が応答に無い` };
+          revision = null;
+          authorPrompt = prompt;
+          if (attempt < maxAttempts) {
+            process.stdout.write(`[RETRY ${attempt}/${maxAttempts}] ${rankingKey}: ${lastFailure.detail}\n`);
+          }
+          continue;
+        }
+        parsed = merged;
       }
       // プロンプトの呼び名に反して書かれた「全国平均」を、文が崩れない箇所だけ置き換える (監査の前)
       const fixed = fixNationalAverageWording(parsed, meta.input.averageLabel ?? "");
@@ -742,9 +754,16 @@ async function processOne(
           lastFailure = { kind: "critic", detail: detail || "semantic review" };
           lastIssues = reviewed.issues;
           if (attempt < maxAttempts) {
-            authorPrompt = criticRevisionPrompt(prompt, reviewed.issues);
+            const sections = planCriticRevision(reviewed.issues);
+            if (sections) {
+              authorPrompt = buildSectionRevisionPrompt(prompt, reviewed.issues, sections, parsed);
+              revision = { sections, previous: parsed };
+            } else {
+              authorPrompt = buildFullRevisionPrompt(prompt, reviewed.issues);
+              revision = null;
+            }
             process.stdout.write(
-              `[RETRY ${attempt}/${maxAttempts}] ${rankingKey}: critic REVISE (${detail})\n`,
+              `[RETRY ${attempt}/${maxAttempts}] ${rankingKey}: critic REVISE (${detail}) → ${sections ? `${sections.join("・")} だけ書き直す` : "全体を作り直す"}\n`,
             );
           }
           continue;
