@@ -24,11 +24,11 @@ updated: 2026-11-01
 並び順が着手順。上限 10 枚 (DG081)。2026-11-01 の月次計画で 13 枚 → 8 枚に整理した後、同日のオーナー判断で Gemini 無料枠の復旧を追加し、子育ての2枚を 🟡 へ移し、家計調査の1枚を 🔴 に上げて 8 枚。サイト重点は家計調査へ変更、商品重点は製造品出荷額を維持。10 月の重点の残り・30 日超の未着手・維持領域のカードは 🟡 へ送った。
 
 ### [MUNI-PREF-RANKING-WAVES-01] 県名×市区町村ランキングを約 100 指標ずつ段階で出し、4 週ごとの判定で 561 指標まで進める
-タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run muni:pref-waves] [起票:2026-12-08] [期日:2026-12-26] [領域:サイト]
+タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run muni:pref-waves] [起票:2026-12-08] [期日:2027-01-09] [領域:サイト]
 
 - **決定 (2026-12-08 オーナー)**: 条件を満たす 561 指標 × 47 県を一度に出さず、段階で出す。各段階は、表示の多い上位 10 指標に市区町村の解説を付けてから出し、出してから 4 週後に伸びを確かめて次へ進む。
 - **台帳と判定**: 段階と順番待ちは `data/municipalities/catalog/prefecture-ranking.json` (`waves`・`queue`)。状況と次の一手は `npm run muni:pref-waves` が出し、毎週の監査 (`npm run weekly:audits` の municipality-pref-waves) に載る。判定の約束は `packages/ops/src/ranking/municipality-prefecture-waves.mjs` の冒頭。
-- **今の段階**: pilot (10 指標) は出ている。wave-1 (90 指標・4,230 ページ) は予定で、解説 10/10 (2026-12-08 に監査と critic を通した)。次は 2 の承認。
+- **今の段階**: pilot (10 指標) と wave-1 (90 指標・4,230 ページ。解説 10 指標) を 2026-12-08 に本番へ出した (オーナー指示)。次は 3 の判定で、監査が 2027-01-04 以降の週の写しで `expand` か `stop` を出す。
 - **解説を書くときの注意**: 別の指標のランキングを案内するときは、市区町村で公開中か (`KNOWN_MUNICIPALITY_RANKING_KEYS`) を確かめる (監査はこれを見ない)。
 - **次 (実行順)**:
   1. wave-1 の解説 10 指標を書く (週 5 指標を目安)。手順は `.claude/rules/ranking-content-standards.md`「市区町村の解説」: 事実を見て `data/municipalities/ai-content/<key>.json` を書き、`generate-municipality-ranking.ts` で `"aiContent": "written"` を確かめ、ranking-content-critic が PASS したら develop へ。
