@@ -56,6 +56,8 @@ node .claude/scripts/estat/measure-expansion-impact.mjs [--week YYYY-Www]
 - key: 英語 kebab (SEO)。GONE 衝突・dup-title (lint は括弧内全除去で正規化) は gen-ssds-configs が skip。
 - 年の区切り (`yearFormat`) は gen-ssds-configs が e-Stat の定義の期間から決める。決まらない spec は書かずに exit 1 で止まるので、調査の年の呼び方を一次資料で確かめて `data/estat/ssds-year-format/decisions.json` に足す (`--dry-run` で書かずに確認できる。検査: `npm run estat:ssds-year-format:check`、規約: metric-config-standards.md「SSDS の `yearFormat`」)。
 
+- 市区町村の表だけを出典にして指標を作らない。同じ項目が都道府県の表にあるなら、出典を都道府県の表にして `entities` を `["prefecture", "city"]` にする (市区町村の値は同じ項目名で引かれる)。検査: `npm run estat:ssds-level:check` (`.claude/scripts/estat/check-ssds-level-coverage.mjs`。preflight・PR の CI。対応表は `data/estat/ssds-level-links.json`)。`--next` の先頭に並ぶ `levelGap: true` は新しい指標ではなく、`cityMetricKey` の指標の出典を替える作業 (カード `RANKING-PREF-LEVEL-GAP-01`)。
+
 ## 関連
 
 - エージェント: `.claude/agents/ranking-expander.md` (キュレーション判断のオーナー)

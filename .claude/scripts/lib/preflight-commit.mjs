@@ -336,6 +336,12 @@ export const PR_GATES = [
     hint: `${datasetDir("metrics.definitions")}/<key>.ts の yearFormat を表示された区切りに直す (根拠は npx tsx .claude/scripts/estat/check-ssds-year-format.ts --explain <key>)`,
   },
   {
+    name: "SSDS Level Coverage",
+    why: "市区町村の表だけを出典にした指標を足すと、都道府県ランキングが作られないまま残る",
+    run: () => tryRun("npm", ["run", "estat:ssds-level:check"]),
+    hint: "出典を都道府県の表にして entities を [\"prefecture\", \"city\"] にする (表示された表の ID と項目コードを使う)。都道府県版を作って解消したなら node .claude/scripts/estat/check-ssds-level-coverage.mjs --shrink",
+  },
+  {
     name: "Sitemap / Tag Keys",
     why: "公開記事の増減で sitemap・tag・prominence が古くなる (R2 実測)",
     run: async () => {

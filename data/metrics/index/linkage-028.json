@@ -3212,6 +3212,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230127"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020210",
           "filters": {
             "cdCat01": "J230127"
@@ -3221,11 +3228,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020210",
+          "statsDataId": "0000010110",
           "cdCat01": "J230127"
         },
         "derived": false,
-        "configHash": "80e2efc171dccdce"
+        "configHash": "55bf078929bb5e06"
       },
       "dependencies": [],
       "normalizationDependencies": [],

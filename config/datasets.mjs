@@ -868,6 +868,7 @@ export const DATASETS = [
   d("estat.candidate-summaries", "data/estat/{name}-candidates-summary.json", "state", "data", "data", "e-Stat 指標候補の件数要約"),
   d("estat.theme-verifications", "data/estat/theme-{name}-verification.json", "state", "data", "data", "e-Stat によるテーマ拡充の検証"),
   d("estat.expansion-queue", "data/estat/expansion-queue.json", "state", "data", "data", "e-Stat 指標拡充の実行キュー"),
+  d("estat.ssds-level-links", "data/estat/ssds-level-links.json", "state", "data", "data", "社会・人口統計体系の市区町村の表の項目と、都道府県の表の同じ項目の対応表 (生成物。enumerate-ssds-indicators.mjs が e-Stat カタログから作る)。市区町村だけの指標に都道府県版の取りこぼしが無いかの検査と、拡充の順番待ちが読む"),
   d("estat.meta-summary", "data/estat/meta-summary.json", "state", "data", "data", "fetch-estat-meta.mjs が必要時に生成するメタ情報の件数要約", { transient: true }),
   d("estat.table-snapshots", "data/estat/table-snapshots.json", "ledger", "data", "data", "e-Stat 全項目を行数上限に応じた深さで分割した値の取得台帳。目録の版・取得日時・ファイル数とmanifestのSHAを保持し、未転送をlocal-onlyで区別する", { schema: "data/estat/table-snapshots.schema.json" }),
   d("estat.table-snapshots-schema", "data/estat/table-snapshots.schema.json", "schema", "data", "data", "e-Stat 値の取得台帳のJSON Schema"),
@@ -1069,11 +1070,13 @@ export const DATASETS = [
       { field: "notes.$keys", to: "municipalities.housing-survey-expansion", key: "keys[]" },
     ],
   }),
-  d("municipalities.prefecture-ranking", "data/municipalities/catalog/prefecture-ranking.json", "ledger", "data", "data", "県名×市区町村ランキング (/municipalities/ranking/<指標>/<県コード>) を作る指標の選定 (全指標 × 47 県にしない。外した指標の理由を notes に持つ)。読み込みは packages/data-configs/src/geo-scope/municipality-prefecture-ranking.ts", {
+  d("municipalities.prefecture-ranking", "data/municipalities/catalog/prefecture-ranking.json", "ledger", "data", "data", "県名×市区町村ランキング (/municipalities/ranking/<指標>/<県コード>) を作る指標の選定と段階 (約 100 指標ずつ出す。外した指標の理由を excluded に持つ)。読み込みは packages/data-configs/src/geo-scope/municipality-prefecture-ranking.ts", {
     schema: "config/schema/municipalities.prefecture-ranking.schema.json",
     refs: [
-      { field: "keys[]", to: "registry:metrics" },
-      { field: "notes.$keys", to: "municipalities.prefecture-ranking", key: "keys[]" },
+      { field: "waves[].keys[]", to: "registry:metrics" },
+      { field: "waves[].commentaryKeys[]", to: "registry:metrics" },
+      { field: "queue[]", to: "registry:metrics" },
+      { field: "notes.$keys", to: "municipalities.prefecture-ranking", key: "waves[].keys[]" },
     ],
   }),
   d("areas.prefectures", "data/areas/master/prefectures.json", "master", "data", "data", "都道府県のマスタ (5 桁の都道府県コード・名前・ローマ字。JIS 順の 47 件)。読み込みは packages/area/src/data/index.ts (PREFECTURES)", {

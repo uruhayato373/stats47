@@ -924,6 +924,7 @@ export const SITEMAP_RANKING_LASTMOD: ReadonlyMap<string, string> = new Map<stri
   ["heater-consumption-quantity", "2026-11-05"],
   ["heating-cooling-appliances-group-consumption-expenditure", "2026-11-15"],
   ["heatstroke-deaths", "2026-10-19"],
+  ["heatstroke-deaths-per-100k", "2026-12-06"],
   ["heatstroke-emergency-transports", "2026-09-10"],
   ["heatstroke-emergency-transports-per-100k", "2026-11-15"],
   ["high-school-advancement-rate", "2026-11-05"],

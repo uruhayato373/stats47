@@ -1,7 +1,7 @@
 import "server-only";
 
-import { datasetDir } from "../../../../config/datasets.mjs";
-import { buildRankingRows, remediationRows, summarizeRankings, type AiEntry, type RankingRowData, type RankingSummary, type RemediationRow } from "../ranking-board";
+import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
+import { buildRankingRows, type UrlHistory, remediationRows, summarizeRankings, type AiEntry, type RankingRowData, type RankingSummary, type RemediationRow } from "../ranking-board";
 import { gscPages } from "./gsc-pages";
 import { metricRows } from "./reference-metrics";
 import { cached, hasError, readJson, TTL, wrap, type Wrapped } from "./state-io";
@@ -32,7 +32,12 @@ export function rankingBoard(): Wrapped<RankingBoard> {
       const entries = hasError(queue) ? null : queue;
       const aiByKey = new Map((entries ?? []).map((e) => [e.rankingKey, e]));
 
-      const rows = buildRankingRows(metrics, (href) => (hasError(gsc) ? undefined : gsc.byPath.get(href)), (key) => aiByKey.get(key));
+      const history: UrlHistory = {
+        redirected: new Set(readJson<{ redirects: Array<{ from: string }> }>(datasetPath("site.ranking-redirects")).redirects.map((r) => r.from)),
+        gone: new Set(readJson<{ keys: Array<{ key: string }> }>(datasetPath("site.gone-ranking-keys")).keys.map((k) => k.key)),
+        municipalityKeys: new Set(readJson<{ pages: Array<{ key: string }> }>(`${datasetDir("content.pages")}/municipality-ranking.json`).pages.map((p) => p.key)),
+      };
+      const rows = buildRankingRows(metrics, (href) => (hasError(gsc) ? undefined : gsc.byPath.get(href)), (key) => aiByKey.get(key), history);
       const titleByKey = new Map(rows.map((r) => [r.key, r.title]));
       return {
         rows,

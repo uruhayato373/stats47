@@ -40,5 +40,5 @@ export const heatstrokeDeathsPer100k: MetricConfig = {
     description: '熱中症による死亡数 ÷ 総人口 × 100,000。同じ年のデータ同士を割る。',
   },
   surveyId: 'vital-statistics',
-  isActive: false,
+  isActive: true,
 };

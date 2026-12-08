@@ -11237,6 +11237,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A2101"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020201",
           "filters": {
             "cdCat01": "A2101"
@@ -11246,11 +11253,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020201",
+          "statsDataId": "0000010101",
           "cdCat01": "A2101"
         },
         "derived": false,
-        "configHash": "41ccf8ef7ac90a08"
+        "configHash": "260853f7871321f0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12930,6 +12937,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H6131"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020208",
           "filters": {
             "cdCat01": "H6131"
@@ -12939,11 +12953,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020208",
+          "statsDataId": "0000010108",
           "cdCat01": "H6131"
         },
         "derived": false,
-        "configHash": "48c7a958d7e75c33"
+        "configHash": "452d8970ac13fdfb"
       },
       "dependencies": [],
       "normalizationDependencies": [],

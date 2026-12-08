@@ -59,7 +59,14 @@
       "role": "集める",
       "manages": "サイトの中身 (ランキング・テーマ・ブログ・問いと Geo 分析) と、SEO・サイト内の動線・計測 (GSC・GA4・PSI)・OGP・ページ品質",
       "nav": [
-        { "label": "ランキング", "href": "/site/rankings", "kind": "inventory" },
+        {
+          "label": "ランキング",
+          "kind": "inventory",
+          "children": [
+            { "label": "都道府県", "href": "/site/rankings" },
+            { "label": "市区町村", "href": "/site/municipality-rankings" }
+          ]
+        },
         { "label": "テーマ", "href": "/site/themes", "kind": "inventory" },
         { "label": "ブログ", "href": "/site/blog", "kind": "inventory" },
         {

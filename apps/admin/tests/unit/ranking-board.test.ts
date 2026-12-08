@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
-import { buildMetricRows } from "@/lib/reference-metrics";
-import { aiLabel, aiPending, buildRankingRows, remediationRows, summarizeRankings, type AiEntry } from "@/lib/ranking-board";
+import { buildMetricRows, type MetricRow } from "@/lib/reference-metrics";
+import { aiLabel, aiPending, buildRankingRows, remediationRows, summarizeRankings, isMunicipalityOnly, prefectureStatus, type AiEntry } from "@/lib/ranking-board";
 
 /**
  * ランキング管理画面が守る意図:
@@ -51,7 +51,7 @@ describe("buildRankingRows", () => {
   });
 
   it("冒頭の数値: 公開と未公開を分け、クリックがあった指標と是正待ちを数える", () => {
-    expect(summarizeRankings(rows, entries, true)).toEqual({ published: 2, unpublished: 1, withClicks: 1, aiPending: 2 });
+    expect(summarizeRankings(rows, entries, true)).toMatchObject({ published: 2, unpublished: 1, withClicks: 1, aiPending: 2 });
   });
 
   it("GSC や是正キューが読めなかったときは 0 でなく null にする", () => {
@@ -87,5 +87,37 @@ describe("remediationRows", () => {
   it("題名は渡した対応から引き、無い指標は key を出す。件数は limit で切る", () => {
     const rows = remediationRows(queue, (k) => (k === "high" ? "高い指標" : undefined), 2);
     expect(rows.map((r) => r.title)).toEqual(["高い指標", "tie-a"]);
+  });
+});
+
+/**
+ * 都道府県の一覧と未公開の理由: 市区町村だけの指標は市区町村ランキングの画面へ回し、都道府県の「未公開」に混ぜない。
+ * 都道府県のページを持っていた (転送・退役した) key は、市区町村の値を持っていても都道府県の側に残す。
+ */
+describe("都道府県の一覧と未公開の理由", () => {
+  const row = (key: string, published: boolean): MetricRow => ({ key, title: key, href: `/ranking/${key}`, published, hasMunicipality: false, blogs: 0, notes: 0, posts: 0 });
+  const history = { redirected: new Set(["moved"]), gone: new Set(["retired"]), municipalityKeys: new Set(["moved", "retired", "city-only", "both-live"]) };
+
+  it("市区町村だけの指標は都道府県の一覧から外し、転送・退役した key と公開中の key は残す", () => {
+    expect(isMunicipalityOnly(row("city-only", false), history)).toBe(true);
+    expect(isMunicipalityOnly(row("moved", false), history)).toBe(false);
+    expect(isMunicipalityOnly(row("retired", false), history)).toBe(false);
+    expect(isMunicipalityOnly(row("both-live", true), history)).toBe(false);
+  });
+
+  it("公開 → 転送 → 退役 → テーマ用 → その他 の順に判定する", () => {
+    expect(prefectureStatus(row("both-live", true), history)).toBe("published");
+    expect(prefectureStatus(row("moved", false), history)).toBe("redirected");
+    expect(prefectureStatus(row("retired", false), history)).toBe("gone");
+    expect(prefectureStatus(row("theme-population-pyramid-0-4-male", false), history)).toBe("theme");
+    expect(prefectureStatus(row("port-cargo", false), history)).toBe("other");
+  });
+
+  it("理由ごとの件数の合計は未公開の件数と一致し、市区町村だけの指標は数えない", () => {
+    const rows = buildRankingRows([row("both-live", true), row("moved", false), row("retired", false), row("city-only", false), row("port-cargo", false)], () => undefined, () => undefined, history);
+    expect(rows.map((r) => r.key)).not.toContain("city-only");
+    const summary = summarizeRankings(rows, null, false);
+    expect(summary).toMatchObject({ published: 1, unpublished: 3 });
+    expect(summary.unpublishedByReason).toEqual({ redirected: 1, gone: 1, theme: 0, other: 1 });
   });
 });

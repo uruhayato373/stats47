@@ -1771,6 +1771,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H1501"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020208",
           "filters": {
             "cdCat01": "H1501"
@@ -1780,11 +1787,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020208",
+          "statsDataId": "0000010108",
           "cdCat01": "H1501"
         },
         "derived": false,
-        "configHash": "a4e362e0e41234eb"
+        "configHash": "f23169f8b8c2cc33"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2869,6 +2876,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2801"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020206",
           "filters": {
             "cdCat01": "F2801"
@@ -2878,11 +2892,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020206",
+          "statsDataId": "0000010106",
           "cdCat01": "F2801"
         },
         "derived": false,
-        "configHash": "13b93794ff69b7df"
+        "configHash": "a7822b3cc7408727"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3213,6 +3227,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2701"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020206",
           "filters": {
             "cdCat01": "F2701"
@@ -3222,11 +3243,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020206",
+          "statsDataId": "0000010106",
           "cdCat01": "F2701"
         },
         "derived": false,
-        "configHash": "ebcec9ef272a6824"
+        "configHash": "4cf5ae87ff35283c"
       },
       "dependencies": [],
       "normalizationDependencies": [],

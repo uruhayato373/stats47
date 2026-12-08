@@ -49,6 +49,11 @@ export interface RankingContentPromptOptions {
    * 「再構成」素材としてのみ使用する旨を LLM 側で誘導している (転記禁止)。
    */
   extraContext?: string;
+  /**
+   * 県別解説を AI に書かせる県 (順位順)。省略時は全県。指定すると、それ以外の県は生成後に
+   * プログラムが定型文で埋める (services/prefecture-commentary-template.ts。2026-12-08 出力の節約)。
+   */
+  commentaryTargets?: string[];
 }
 
 /**
@@ -70,6 +75,13 @@ export function buildRankingContentPrompt(
 
   // 比較基準の呼び名。公表の全国値が無い指標で「全国平均」と書くと単純平均を全国値と誤読させる (2026-09-27 オーナー判断)
   const averageLabel = input.averageLabel ?? `${input.totalCount}都道府県の単純平均`;
+  const commentaryTargets = options?.commentaryTargets;
+  const isPartialCommentary = commentaryTargets !== undefined && commentaryTargets.length < input.totalCount;
+  const commentaryCount = isPartialCommentary ? commentaryTargets.length : input.totalCount;
+  const commentaryScope = isPartialCommentary
+    ? `次の ${commentaryCount} 県だけ（上位と下位の注目県。ほかの県はプログラムが観測値から書くので書かない）: ${(commentaryTargets ?? []).join("、")}`
+    : `提供されたランキングリストに含まれる全 ${input.totalCount} 都道府県`;
+  const regionLeadLimit = Math.max(2, Math.round((commentaryCount * 12) / 47));
   const regionMapText = buildRegionMapText();
   // FAQ の「平均を上回る県数」をモデルに数えさせない (batch2 で 2 件が誤集計・critic MAJOR)。機械計算して渡す
   const aboveAverage = input.allPrefectures.filter((r) => r.value > input.average).length;
@@ -131,7 +143,7 @@ ${regionMapText}${regionRankSection}
 
 ## 出力形式
 
-以下のJSON形式で出力してください。**\`prefectureCommentary.items\` は必ず ${input.totalCount} 件すべて含めること**（順位順、欠落不可）。
+以下のJSON形式で出力してください。**\`prefectureCommentary.items\` は必ず ${commentaryCount} 件すべて含めること**（順位順、欠落不可。対象は後述の prefectureCommentary のルール）。
 
 \`\`\`json
 {
@@ -206,15 +218,15 @@ ${regionMapText}${regionRankSection}
 - answer は提供データの数値のみで回答する。「〜と考えられます」等の推測は含めない
 - 各 answer は1〜3文で簡潔に
 
-### prefectureCommentary のルール（最重要 - 必ず ${input.totalCount} 件すべて含める）
+### prefectureCommentary のルール（最重要 - 必ず ${commentaryCount} 件すべて含める）
 
-- 提供されたランキングリストに含まれる全 ${input.totalCount} 都道府県について、1 件ずつ commentary を作成する
+- 対象は${commentaryScope}。1 件ずつ commentary を作成する
 - 各 commentary は **60〜120 字**。短すぎても長すぎてもいけない。59 字以下は不合格。
   「順位帯の位置づけ」と「地方内での相対位置または${averageLabel}との比較」の 2 文で組むと 60 字を下回らない
-- 47 件で同じ文型を繰り返さない。書き出し（「全国◯位の水準で」等）と述部を県ごとに変え、
+- ${commentaryCount} 件で同じ文型を繰り返さない。書き出し（「全国◯位の水準で」等）と述部を県ごとに変え、
   同順位帯の県でも着眼点（地方内の位置 / 平均との距離 / 隣接県との対比）を入れ替える
 - 内容: 「順位帯（上位 / 中位 / 下位）」は必ず入れる。それに加えて次の視点から **県ごとに 1〜2 つを選び、
-  47 件で組み合わせを入れ替える**（全県に同じ 3 要素を同じ順で書くと定型の穴埋めになり不合格）:
+  ${commentaryCount} 件で組み合わせを入れ替える**（全県に同じ 3 要素を同じ順で書くと定型の穴埋めになり不合格）:
   - 属する地方区分（北海道・東北 / 関東 / 中部 / 近畿 / 中国 / 四国 / 九州・沖縄）の中での相対位置
   - ${averageLabel}（${input.average.toLocaleString()}${unit}）との距離感（大きく上回る / わずかに下回る 等）
   - 同地方または隣接する 1 県との対比（引用は 1 県まで）
@@ -223,9 +235,9 @@ ${regionMapText}${regionRankSection}
   - 「○○地方の中では最上位に近く、全国でも上位帯に入ります。平均との差は小さくありません。」
   - 「順位は中位ですが、前後の県と僅差で並ぶ帯にあります。地方内では△△県に次ぐ位置です。」
   - 「${averageLabel}を下回る下位帯です。同じ地方の□□県とは対照的な位置にあります。」
-- **書き出しの回し方**: 「○○地方の中では」で始める解説は ${input.totalCount} 件中 12 件以下にする。残りは順位帯・
+- **書き出しの回し方**: 「○○地方の中では」で始める解説は ${commentaryCount} 件中 ${regionLeadLimit} 件以下にする。残りは順位帯・
   平均との距離・隣接県との対比・順位帯の密集度のどれかから書き始める。読者は自県の 1 件しか読まないが、
-  レビューは ${input.totalCount} 件を並べて読む
+  レビューは ${commentaryCount} 件を並べて読む
 - 「地方の中で最も高い / 最も低い」と書く前に「地方別の順位」で確認する。同じ地方の 2 県に「最も低い」と書くのは事実誤り
 - 長さは 2 文で合計 60〜120 字にする（1 文だけの解説は 60 字に届かない）
 - **禁止事項**:

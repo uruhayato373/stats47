@@ -1,57 +1,30 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "period": {
-    "periodStart": "2026-11-27",
-    "periodEnd": "2026-12-03",
+    "periodStart": "2026-11-29",
+    "periodEnd": "2026-12-05",
     "windowDays": 7
   },
-  "inputHash": "66e29af76111a31479bd325b27887780329a54d0f964da1c206f9fb90ff994d7",
+  "inputHash": "16418bcb0de962f3868d2a8d7b8b7213d5828e44f9b3e45d111de7b9a04d17b9",
   "movements": [
     {
-      "keyword": "インバウンド 伸び 率 都 道府県",
+      "keyword": "インバウンド 都 道府県",
       "targetPath": "/survey/inbound-consumption-survey",
-      "before": 92,
-      "after": 20,
+      "before": 78,
+      "after": 10,
       "beforeImpressions": 1,
+      "impressions": 3,
+      "change": 68
+    },
+    {
+      "keyword": "最低 賃金 全国",
+      "targetPath": "/survey/minimum-wage",
+      "before": 3,
+      "after": 66,
+      "beforeImpressions": 3,
       "impressions": 1,
-      "change": 72
-    },
-    {
-      "keyword": "高校の数",
-      "targetPath": "/ranking/high-school-count",
-      "before": 1,
-      "after": 68,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": -67
-    },
-    {
-      "keyword": "和歌山県 平均年収",
-      "targetPath": "/areas/30000/labor-wages",
-      "before": 11,
-      "after": 73.5,
-      "beforeImpressions": 1,
-      "impressions": 2,
-      "change": -62.5
-    },
-    {
-      "keyword": "愛媛 最低賃金",
-      "targetPath": "/areas/38000/labor-wages",
-      "before": 65,
-      "after": 3.5,
-      "beforeImpressions": 1,
-      "impressions": 2,
-      "change": 61.5
-    },
-    {
-      "keyword": "地方自治体営業 会社 実績",
-      "targetPath": "/municipalities/ranking/other-services-private-sales",
-      "before": 79,
-      "after": 19,
-      "beforeImpressions": 2,
-      "impressions": 2,
-      "change": 60
+      "change": -63
     },
     {
       "keyword": "マグロの漁獲量",
@@ -63,48 +36,75 @@
       "change": -58
     },
     {
-      "keyword": "福岡県 不動産 売買 価格",
-      "targetPath": "/areas/40000/land-property-market",
+      "keyword": "大阪 社員定着率",
+      "targetPath": "/areas/27000/labor-mobility",
+      "before": 69,
+      "after": 14,
+      "beforeImpressions": 1,
+      "impressions": 2,
+      "change": 55
+    },
+    {
+      "keyword": "東京 高校数",
+      "targetPath": "/municipalities/ranking/high-school-count",
+      "before": 65,
+      "after": 12,
+      "beforeImpressions": 1,
+      "impressions": 3,
+      "change": 53
+    },
+    {
+      "keyword": "gis 医療",
+      "targetPath": "/geo/datasets/P04",
+      "before": 66,
+      "after": 15,
+      "beforeImpressions": 1,
+      "impressions": 5,
+      "change": 51
+    },
+    {
+      "keyword": "東京 高校 数",
+      "targetPath": "/municipalities/ranking/high-school-count",
+      "before": 60,
+      "after": 12,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": 48
+    },
+    {
+      "keyword": "直島 人口",
+      "targetPath": "/areas/37000/cities/37364",
       "before": 58,
+      "after": 10,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": 48
+    },
+    {
+      "keyword": "ホテル 旅館 人流",
+      "targetPath": "/blog/ryokan-vs-hotel-overnight-shift",
+      "before": 33,
+      "after": 80,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": -47
+    },
+    {
+      "keyword": "警察官人口",
+      "targetPath": "/blog/police-officer-density-vs-crime-gap",
+      "before": 48,
       "after": 1,
       "beforeImpressions": 1,
       "impressions": 1,
-      "change": 57
-    },
-    {
-      "keyword": "高齢 化 率 都 道府県",
-      "targetPath": "/blog/aging-rate-akita-vs-okinawa",
-      "before": 26,
-      "after": 81,
-      "beforeImpressions": 2,
-      "impressions": 1,
-      "change": -55
-    },
-    {
-      "keyword": "注文住宅 シェア",
-      "targetPath": "/ranking/new-condo-starts",
-      "before": 33.5,
-      "after": 86.75,
-      "beforeImpressions": 6,
-      "impressions": 4,
-      "change": -53.25
-    },
-    {
-      "keyword": "日本 高校 数",
-      "targetPath": "/ranking/high-school-count",
-      "before": 8,
-      "after": 61,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": -53
+      "change": 47
     }
   ],
   "verdicts": [],
   "selected": {
     "keyword": "2023年現在 銭湯の数が人口比で最も多い都道府県はどこ",
     "targetPath": "/ranking/public-bath-count",
-    "rank": 6.509433962264151,
-    "impressions": 159,
+    "rank": 6.512345679012346,
+    "impressions": 162,
     "clicks": 0,
     "group": 5,
     "previousMethod": null,

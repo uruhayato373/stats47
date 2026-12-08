@@ -4,13 +4,13 @@ import { Cell, DataGrid, DataTable, Row, StatCard, StatusBadge, type GridColumn,
 import { ErrorNote, PageHeading } from "@/components/ops/primitives";
 import { Grid, Section, Stack } from "@/components/layout-primitives";
 import { NextActions } from "@/components/site/next-actions";
-import { aiLabel, aiPending, type RankingRowData } from "@/lib/ranking-board";
+import { aiLabel, aiPending, STATUS_LABEL, UNPUBLISHED_REASONS, type PrefectureStatus, type RankingRowData } from "@/lib/ranking-board";
 import { rankingBoard } from "@/lib/server/ranking-board";
 import { candidatesOf, searchGrowth } from "@/lib/server/search-growth";
 import { hasError } from "@/lib/server/state-io";
 
 export const dynamic = "force-dynamic";
-export const metadata = { title: "ランキング — stats47 admin" };
+export const metadata = { title: "都道府県ランキング — stats47 admin" };
 
 const LINK = "font-medium underline-offset-4 hover:underline";
 const NEXT_ACTIONS_LIMIT = 20;
@@ -31,17 +31,18 @@ const METRIC_COLUMNS: GridColumn[] = [
 
 function toMetricRow(r: RankingRowData): GridRow {
   const ai = r.ai ? aiLabel(r.ai) : null;
+  const status = STATUS_LABEL[r.status];
   return {
     id: r.key,
-    facet: r.published ? "published" : "unpublished",
+    facet: r.status,
     search: `${r.title} ${r.key}`,
-    sort: [r.title, r.published ? "公開" : "未公開", r.hasMunicipality ? 1 : 0, r.blogs, r.notes, r.posts, r.traffic?.clicks ?? null, r.traffic?.impressions ?? null, ai],
+    sort: [r.title, status, r.hasMunicipality ? 1 : 0, r.blogs, r.notes, r.posts, r.traffic?.clicks ?? null, r.traffic?.impressions ?? null, ai],
     cells: [
       <Link key="title" className={LINK} href={`/site/rankings/${encodeURIComponent(r.key)}`}>
         {r.title}
       </Link>,
-      <StatusBadge key="status" tone={r.published ? "good" : "warn"}>
-        {r.published ? "公開" : "未公開"}
+      <StatusBadge key="status" tone={r.status === "published" ? "good" : "warn"}>
+        {status}
       </StatusBadge>,
       r.hasMunicipality ? "あり" : "—",
       r.blogs,
@@ -66,7 +67,7 @@ export default function RankingsPage() {
   if (hasError(board)) {
     return (
       <>
-        <PageHeading title="ランキング" source="ページ索引 + external + GSC + AI 解説の是正キュー" />
+        <PageHeading title="都道府県ランキング" source="ページ索引 + external + GSC + AI 解説の是正キュー" />
         <ErrorNote error={board.error} />
       </>
     );
@@ -75,13 +76,19 @@ export default function RankingsPage() {
   const growth = searchGrowth();
   return (
     <>
-      <PageHeading title="ランキング" source="ページ索引 + external + GSC + AI 解説の是正キュー">
-        <p className="m-0 text-sm text-muted-foreground">どのランキングが公開され、読まれ、AI 解説が最新で、記事・note・SNS へ展開されているか。</p>
+      <PageHeading title="都道府県ランキング" source="ページ索引 + external + GSC + AI 解説の是正キュー">
+        <p className="m-0 text-sm text-muted-foreground">どの都道府県ランキングが公開され、読まれ、AI 解説が最新で、記事・note・SNS へ展開されているか。</p>
       </PageHeading>
       <Stack>
         <Grid min="sm">
           <StatCard label="公開の指標" value={summary.published.toLocaleString("ja-JP")} />
-          <StatCard label="未公開の指標" value={summary.unpublished.toLocaleString("ja-JP")} />
+          <StatCard
+            label="未公開の指標"
+            value={summary.unpublished.toLocaleString("ja-JP")}
+            sub={UNPUBLISHED_REASONS.filter((reason) => summary.unpublishedByReason[reason] > 0)
+              .map((reason) => `${STATUS_LABEL[reason]} ${summary.unpublishedByReason[reason].toLocaleString("ja-JP")}`)
+              .join("・")}
+          />
           <StatCard label="直近 28 日にクリックがあった指標" value={summary.withClicks?.toLocaleString("ja-JP") ?? "—"} />
           <StatCard label="AI 解説の是正待ち" value={summary.aiPending?.toLocaleString("ja-JP") ?? "—"} />
         </Grid>
@@ -119,8 +126,7 @@ export default function RankingsPage() {
           rows={board.rows.map(toMetricRow)}
           searchPlaceholder="指標を検索…"
           facets={[
-            { value: "published", label: "公開" },
-            { value: "unpublished", label: "未公開" },
+            ...(Object.keys(STATUS_LABEL) as PrefectureStatus[]).map((status) => ({ value: status, label: STATUS_LABEL[status] })),
           ]}
         />
       </Stack>

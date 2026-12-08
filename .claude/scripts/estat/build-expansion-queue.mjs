@@ -17,6 +17,11 @@
  *
  * 真実源: data/estat/expansion-queue.json (git tracked, 状態を保持)
  * 入力  : data/estat/ssds-candidates.json (enumerate-ssds-indicators.mjs → CI で再生成)
+ *         data/estat/ssds-level-links.json (同上。市区町村の表と都道府県の表の項目の対応表)
+ *
+ * ★都道府県版の取りこぼし (levelGap): 市区町村だけの指標がすでに公開している項目の都道府県版は、需要の点数に関わらず
+ *   先頭に並べる (2026-12-08。市区町村の指標と題名が同じなので、題名の重複判定で 155 件が黙って落ちていた)。
+ *   これは新しい指標ではなく既存の指標の出典を都道府県の表へ替える作業で、cityMetricKey がその指標の key。
  *
  * Usage:
  *   node .claude/scripts/estat/build-expansion-queue.mjs                 # 構築/更新 (状態を保ったまま upsert)
@@ -29,13 +34,17 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { datasetDir } from "../../../config/datasets.mjs";
+import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
+import { findLevelGaps, parseMetricSource, prefPairToCityMetric } from "../../../packages/ops/src/estat/ssds-level-coverage.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..", "..", "..");
 const CAND_FILE = path.join(ROOT, `${datasetDir("estat.candidates")}/ssds-candidates.json`);
 const QUEUE_FILE = path.join(ROOT, `${datasetDir("estat.candidates")}/expansion-queue.json`);
 const METRICS_DIR = path.join(ROOT, datasetDir("metrics.definitions"));
+const LEVEL_LINKS_FILE = path.join(ROOT, datasetPath("estat.ssds-level-links"));
+/** 都道府県版の取りこぼしを、需要の点数 (最大 8 前後 + 流入の加点 10) より必ず上に並べるための加点 */
+const LEVEL_GAP_BOOST = 100;
 const KNOWN_FILE = path.join(ROOT, "packages/ranking/src/config/known-ranking-keys.ts");
 
 const CAT = { A: "population", B: "landweather", C: "economy", D: "administrativefinancial",
@@ -53,9 +62,12 @@ const hasParen = (t) => /（[^）]+）\s*$/.test(t);
 function loadExisting() {
   const pairs = new Set(), exactTitles = new Set(), normTitles = new Set();
   const pairToKey = new Map();
+  const sources = [];
   for (const f of fs.readdirSync(METRICS_DIR)) {
     if (!f.endsWith(".ts") || f === "index.ts") continue;
     const t = fs.readFileSync(path.join(METRICS_DIR, f), "utf8");
+    const source = parseMetricSource(t);
+    if (source) sources.push(source);
     const sid = t.match(/"statsDataId":\s*"([^"]+)"/);
     const cat = t.match(/"cdCat01":\s*"([^"]+)"/);
     const ti = t.match(/"title":\s*"([^"]+)"/);
@@ -63,7 +75,7 @@ function loadExisting() {
     if (sid && cat) { pairs.add(`${sid[1]}|${cat[1]}`); if (key) pairToKey.set(`${sid[1]}|${cat[1]}`, key[1]); }
     if (ti) { exactTitles.add(ti[1]); normTitles.add(norm(ti[1])); }
   }
-  return { pairs, exactTitles, normTitles, pairToKey };
+  return { pairs, exactTitles, normTitles, pairToKey, sources };
 }
 
 function loadKnown() {
@@ -100,6 +112,9 @@ function buildQueue() {
   const prev = fs.existsSync(QUEUE_FILE) ? JSON.parse(fs.readFileSync(QUEUE_FILE, "utf8")) : { queue: [] };
   const prevById = new Map((prev.queue || []).map((e) => [e.id, e]));
 
+  // 都道府県の項目 → その項目を市区町村だけで公開している指標の key
+  const levelGapOf = prefPairToCityMetric(findLevelGaps(ex.sources, JSON.parse(fs.readFileSync(LEVEL_LINKS_FILE, "utf8")).links));
+
   const seenNorm = new Set();
   const entries = [];
   for (const c of cands) {
@@ -109,7 +124,9 @@ function buildQueue() {
     const nt = norm(title);
     // 生成済み ((statsDataId,cdCat01) に config 有り) は dedup に関わらず必ず追跡する
     const generated = ex.pairs.has(id);
-    if (!generated) {
+    const cityMetricKey = levelGapOf.get(id) ?? null;
+    // 取りこぼしは題名の重複判定を通さない (同じ題名の市区町村の指標そのものが相手なので、必ず重複に見える)
+    if (!generated && !cityMetricKey) {
       // 未生成のみ追加可否判定: 完全一致 title は真の重複 / 正規化一致は subtitle 可(括弧あり)なら追加可
       if (ex.exactTitles.has(title)) continue;
       const isVariant = ex.normTitles.has(nt) || seenNorm.has(nt);
@@ -134,7 +151,9 @@ function buildQueue() {
       category: CAT[c.cdCat01[0]] || "population", unit: c.unit || null,
       key: genKey, status,
       score: score(title, c.unit || ""),
-      fine: FINE.test(c.name),
+      // 取りこぼしは細分の除外もしない (市区町村版をすでに公開しているので、出すかどうかの判断は済んでいる)
+      fine: cityMetricKey ? false : FINE.test(c.name),
+      levelGap: Boolean(cityMetricKey), cityMetricKey,
       gsc,
     });
   }
@@ -151,6 +170,7 @@ function buildQueue() {
     // 反映されなかった (2026-09-15 に build-expansion-queue 復旧時に発覚)。
     // cap=10/divisor=100 で imp 1000 まで線形に差が付くようにする。
     p += Math.min(10, (catTraffic[e.category] || 0) / 100);
+    if (e.levelGap) p += LEVEL_GAP_BOOST;
     return p;
   };
   entries.forEach((e) => (e.priority = Math.round(prio(e) * 100) / 100));
@@ -165,6 +185,7 @@ function buildQueue() {
     summary: {
       totalCandidates: entries.length, byStatus,
       addablePending: entries.filter((e) => e.status === "candidate" && !e.fine).length,
+      levelGapPending: entries.filter((e) => e.status === "candidate" && e.levelGap).length,
       categoryTraffic: catTraffic,
     },
     queue: entries,

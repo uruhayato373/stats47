@@ -304,7 +304,8 @@ test('develop への push で起動したときだけ、派生 snapshot から p
   assert.equal(argsOf('workflow_dispatch'), '');
 });
 
-const cityKeys = 'fiscal-strength-index,taxable-income-total';
+// 市区町村だけの指標 (都道府県の値を持たない) で公開中のもの。taxable-income-total は 2026-12-08 に都道府県の値を持ったので差し替えた
+const cityKeys = 'fiscal-strength-index,real-balance-ratio-city';
 const citySequence = [validate, batch, observations, municipality].map(entry => entry.run).join('\n');
 const cityEnv = { SNAPSHOT_SCOPE: 'municipality', REFRESH_METRIC: cityKeys };
 
@@ -313,7 +314,7 @@ test('municipality scope fetches city observations, then publishes only those ra
   assert.equal(result.status, 0, result.stderr);
   assert.deepEqual(puts(result).map(args => args.slice(-2)), [
     ['--prefix', 'app/stats/fiscal-strength-index/'],
-    ['--prefix', 'app/stats/taxable-income-total/'],
+    ['--prefix', 'app/stats/real-balance-ratio-city/'],
     ['--prefix', 'app/municipalities/'],
     ['--prefix', 'app/areas/'],
   ]);

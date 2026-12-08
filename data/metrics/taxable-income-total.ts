@@ -9,12 +9,21 @@ export const taxableIncomeTotal: MetricConfig = {
   "category": "economy",
   "source": {
     "kind": "estat",
+    "statsDataId": "0000010103",
+    "cdCat01": "C120110",
+    "displayName": "社会・人口統計体系",
+    "url": "https://www.stat.go.jp/data/ssds/index.htm",
+  },
+  // 市区町村の値は、都道府県版を足す前 (2026-12-08) と同じ表・項目から取る (取り込みの値を変えないため明示する)
+  "citySource": {
+    "kind": "estat",
     "statsDataId": "0000020203",
     "cdCat01": "C120110",
     "displayName": "社会・人口統計体系（市区町村データ・廃置分合処理済）",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
   "entities": [
+    "prefecture",
     "city",
   ],
   "years": {

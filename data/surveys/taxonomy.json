@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T23:03:27.213Z",
+  "generatedAt": "2026-12-08T11:08:27.171Z",
   "masterSurveyCount": 153,
   "ranking": {
-    "metrics": 2769,
-    "activeMetrics": 2624,
-    "applicableMetrics": 2669,
-    "activeApplicableMetrics": 2525,
+    "metrics": 2799,
+    "activeMetrics": 2655,
+    "applicableMetrics": 2699,
+    "activeApplicableMetrics": 2556,
     "notApplicable": 100,
     "activeNotApplicable": 99,
-    "resolved": 2669,
+    "resolved": 2699,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 2525,
+    "activeResolved": 2556,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -129,10 +129,10 @@
       "area-survey": 6,
       "boj-statistics": 6,
       "buried-cultural-property-statistics": 1,
-      "care-service-facility-survey": 7,
-      "census": 123,
+      "care-service-facility-survey": 8,
+      "census": 130,
       "childcare-related-status-report": 2,
-      "city-planning-survey": 8,
+      "city-planning-survey": 9,
       "closed-school-facility-survey": 1,
       "commercial-dynamics-survey": 5,
       "commercial-statistics": 4,
@@ -141,9 +141,9 @@
       "construction-work-statistics": 4,
       "cpi-annual": 19,
       "crop-statistics": 7,
-      "economic-census-activity": 63,
+      "economic-census-activity": 69,
       "economic-census-basic": 19,
-      "economic-structure-survey": 14,
+      "economic-structure-survey": 15,
       "electricity-business-statistics": 2,
       "employment-insurance-annual-report": 4,
       "employment-structure-survey": 22,
@@ -168,7 +168,7 @@
       "hospital-report": 3,
       "household-survey": 25,
       "housing-finance-user-survey": 1,
-      "housing-land-survey": 38,
+      "housing-land-survey": 40,
       "housing-starts-statistics": 14,
       "inbound-consumption-survey": 3,
       "industrial-statistics": 1,
@@ -187,19 +187,19 @@
       "local-education-expense-survey": 5,
       "local-election-results": 4,
       "local-election-statistics": 2,
-      "local-finance": 132,
+      "local-finance": 139,
       "local-gov-staffing-survey": 8,
       "local-government-gender-equality-policy-status": 2,
       "local-public-employee-salary": 10,
       "local-public-enterprise-accounts-survey": 5,
-      "local-tax": 7,
+      "local-tax": 8,
       "long-term-care-insurance-annual-report": 2,
       "medical-facility-survey": 44,
       "milk-dairy-statistics": 1,
       "minimum-wage": 1,
       "mlit-ksj": 4,
       "motor-vehicle-transport-statistics": 2,
-      "municipal-settlement-survey": 29,
+      "municipal-settlement-survey": 36,
       "national-cancer-registry": 1,
       "national-child-fitness-survey": 4,
       "national-election-results": 4,
@@ -232,16 +232,16 @@
       "public-facilities-status-survey": 1,
       "regional-health-promotion-report": 13,
       "resident-registry-migration-report": 12,
-      "resident-registry-population-survey": 1,
+      "resident-registry-population-survey": 2,
       "retail-price-survey": 14,
       "road-statistics": 21,
-      "school-basic-survey": 63,
+      "school-basic-survey": 64,
       "school-health-survey": 12,
       "sewerage-statistics": 5,
       "sixth-industry-survey": 2,
-      "social-education-survey": 38,
+      "social-education-survey": 39,
       "social-life-basic-survey": 117,
-      "social-welfare-facility-survey": 34,
+      "social-welfare-facility-survey": 35,
       "sole-proprietor-survey": 3,
       "special-forest-products-statistics": 2,
       "sports-facilities-survey": 3,
@@ -253,10 +253,10 @@
       "truck-operator-statistics": 1,
       "urban-park-survey": 12,
       "vehicle-registration-statistics": 1,
-      "vital-statistics": 61,
+      "vital-statistics": 62,
       "voter-registration-statistics": 1,
       "wage-structure-survey": 79,
-      "waste-management-survey": 7,
+      "waste-management-survey": 8,
       "wastewater-treatment-coverage-report": 2,
       "water-pollution-control-law-status": 1,
       "water-pollution-survey": 3,
@@ -784,13 +784,13 @@
     }
   },
   "blog": {
-    "articles": 863,
-    "charts": 2297,
-    "applicableCharts": 2142,
+    "articles": 972,
+    "charts": 2519,
+    "applicableCharts": 2347,
     "byStatus": {
-      "resolved": 2142,
+      "resolved": 2347,
       "unresolved": 0,
-      "not-applicable": 155,
+      "not-applicable": 172,
       "missing-lineage": 0
     },
     "coveragePct": 100,
@@ -824,6 +824,7 @@
         "inbound-overnight-regional-gap",
         "inbound-overnight-stay-concentration",
         "overnight-guests-inbound-recovery",
+        "room-utilization-rate-prefecture-gap",
         "ryokan-vs-hotel-overnight-shift"
       ],
       "administrative-investment-report": [
@@ -885,9 +886,11 @@
         "cc-estat-18-cache-r2",
         "cc-estat-20-publish",
         "census-2025-population-change-rate-prefecture",
+        "census-population-change-rate-5y-prefecture-gap",
         "communication-cost-burden",
         "commute-by-bicycle-prefecture-gap",
         "commute-by-car-prefecture-gap",
+        "commuter-ratio-from-other-municipalities-prefecture-gap",
         "construction-employed-residents-prefecture-gap",
         "convenience-store-count-commercial-vs-ratio-of-general",
         "dairy-cattle-count",
@@ -897,6 +900,7 @@
         "dual-income-house-size",
         "dual-income-household-ratio-vs-elderly-on-public-assistance",
         "dual-income-household-ratio-vs-floor-area-per-dwelling-owner",
+        "dual-income-household-ratio-vs-persons-on-public-assistance",
         "dual-income-household-ratio-vs-public-assistance-housing",
         "dual-income-household-ratio-vs-public-assistance-medical",
         "dual-income-household-ratio-vs-rooms-per-dwelling",
@@ -904,6 +908,8 @@
         "elderly-ratio-rise-2020-2025",
         "elementary-school-children-count",
         "employed-people-ratio-primary-prefecture-gap",
+        "employed-people-ratio-primary-vs-per-taxpayer-taxable-income",
+        "employed-people-ratio-tertiary-prefecture-gap",
         "estat-7-techniques-from-unusable-to-usable",
         "fire-department-pump-car-count-per-100-thousand-people",
         "firefighting-capacity-gap",
@@ -930,6 +936,7 @@
         "intellectual-crime-tokyo-kagawa-gap",
         "international-cooperation-volunteer-map",
         "it-industry-concentration",
+        "japanese-population-prefecture-gap",
         "library-museum-cultural-capital",
         "livable-prefecture-composite-ranking",
         "local-allocation-tax-prefecture-vs-total-area-excluding",
@@ -948,6 +955,7 @@
         "passport-issuance-prefecture-gap",
         "per-capita-income-gap",
         "pollution-complaints-regional-map",
+        "population-density-per-km2-inhabitable-area-prefecture-gap",
         "population-density-urbanization",
         "population-migration-tokyo-concentration",
         "post-office-last-window",
@@ -961,6 +969,7 @@
         "sex-ratio-total-prefecture-gap",
         "suicide-rate-aging-nexus",
         "telework-rate-tokyo-gap",
+        "total-population-prefecture-gap",
         "towns-villages-larger-than-cities",
         "traffic-accident-deaths-regional-risk",
         "train-commuters-prefecture-gap",
@@ -975,9 +984,11 @@
         "vacant-housing-aging-correlation",
         "vacant-housing-rate-vs-dependent-population-index",
         "vacant-housing-vs-aging",
-        "welfare-expenses-squeeze"
+        "welfare-expenses-squeeze",
+        "young-population-ratio-prefecture-gap"
       ],
       "childcare-related-status-report": [
+        "nursery-waiting-children-count-prefecture-gap",
         "waiting-children-progress"
       ],
       "city-planning-survey": [
@@ -1016,6 +1027,7 @@
         "rice-harvest-volume-prefecture-gap"
       ],
       "economic-census-activity": [
+        "amusement-industry-establishments-prefecture-gap",
         "annual-sales-amount-prefecture-gap",
         "automotive-industry-transformation-map",
         "cc-estat-08-bar-chart-race",
@@ -1025,7 +1037,9 @@
         "department-supermarket-count-per-100k-prefecture-gap",
         "foreign-residents-diversity-map",
         "industrial-water-manufacturing-nexus",
+        "information-private-establishments-prefecture-gap",
         "manufacturing-aichi-dominance",
+        "manufacturing-employees-prefecture-gap",
         "manufacturing-industry-added-value-prefecture-gap",
         "manufacturing-labor-productivity-pref",
         "manufacturing-output-outlier-cities",
@@ -1039,6 +1053,7 @@
         "retail-establishments-by-prefecture",
         "retail-sales-amount-by-prefecture-prefecture-gap",
         "retail-store-count-vs-nurses-per-100k-population",
+        "sales-amount-private-prefecture-gap",
         "semiconductor-electronics-regional-map",
         "small-business-dominance-map",
         "sme-business-sentiment-regional-gap",
@@ -1059,9 +1074,11 @@
         "commercial-sales-productivity-gap",
         "food-manufacturing-establishments-prefecture-gap",
         "food-manufacturing-establishments-vs-regional-transport-co2",
+        "food-manufacturing-shipment-amount-prefecture-gap",
         "foreign-residents-diversity-map",
         "industrial-water-manufacturing-nexus",
         "manufacturing-aichi-dominance",
+        "manufacturing-employees-prefecture-gap",
         "manufacturing-industry-added-value-prefecture-gap",
         "manufacturing-labor-productivity-pref",
         "manufacturing-output-outlier-cities",
@@ -1093,14 +1110,18 @@
         "long-commute-telework-potential",
         "non-regular-employment-rate-prefecture-gap",
         "prefecture-salary-remote-gap",
-        "telework-rate-tokyo-gap"
+        "telework-rate-tokyo-gap",
+        "turnover-rate-prefecture-gap"
       ],
       "employment-trends-survey": [
         "new-hire-count-prefecture-gap"
       ],
       "establishment-enterprise-census": [
         "commercial-sales-productivity-gap",
-        "convenience-store-density-map"
+        "convenience-store-density-map",
+        "restaurant-count-per-1000-prefecture-gap",
+        "secondary-industry-employees-per-prefecture-gap",
+        "tertiary-industry-establishment-ratio-census-prefecture-gap"
       ],
       "factory-location-survey": [
         "factory-location-area-annual-prefecture-gap"
@@ -1118,7 +1139,9 @@
         "bonito-catch-zero-prefectures-gap",
         "fish-catch-vs-consumption-prefecture",
         "fishery-catch-aquaculture-shift",
-        "fishery-species-prefecture-specialty"
+        "fishery-species-prefecture-specialty",
+        "marine-fishery-aquaculture-output-value-prefecture-gap",
+        "marine-fishery-catch-prefecture-gap"
       ],
       "fishery-census": [
         "fishery-catch-aquaculture-shift",
@@ -1147,6 +1170,7 @@
         "barber-beauty-salon-regional-gap",
         "designated-difficult-disease-prefecture-gap",
         "dog-registration-prefecture-gap",
+        "pharmaceutical-sales-count-prefecture-gap",
         "pharmacy-count-prefecture-ranking",
         "public-bath-count-per-100k-prefecture-gap",
         "retail-store-count-vs-nurses-per-100k-population"
@@ -1156,6 +1180,7 @@
         "general-bed-utilization-pressure-map"
       ],
       "household-survey": [
+        "avg-savings-rate-worker-households-prefecture-gap",
         "bank-deposit-balance-shikoku-anomaly",
         "communication-cost-burden",
         "consumption-expenditure-multi-person-households-per-month",
@@ -1212,7 +1237,11 @@
         "home-ownership-rate-ranking",
         "new-condo-starts-prefecture-gap",
         "new-housing-starts-prefecture-gap",
+        "new-owner-occupied-starts-prefecture-gap",
         "new-rental-starts-prefecture-gap"
+      ],
+      "inbound-consumption-survey": [
+        "inbound-travel-consumption-by-destination-prefecture-gap"
       ],
       "industrial-statistics": [
         "industrial-water-manufacturing-nexus",
@@ -1229,6 +1258,7 @@
         "swimming-pool-public-vs-post-office-count"
       ],
       "job-placement-statistics": [
+        "disabled-employment-rate-prefecture-gap",
         "minimum-wage-1000yen-breakthrough",
         "minimum-wage-1000yen-prefecture",
         "sme-business-sentiment-regional-gap",
@@ -1280,6 +1310,7 @@
         "bread-consumption-expenditure-vs-site-area-per-dwelling",
         "bread-vs-rice-expenditure",
         "burdock-consumption-quantity-prefecture-gap",
+        "bus-fare-consumption-expenditure-prefecture-gap",
         "butter-vs-margarine-expenditure",
         "cabbage-consumption-quantity-prefecture-gap",
         "cake-consumption-expenditure-prefecture-gap",
@@ -1310,6 +1341,7 @@
         "communication-group-consumption-expenditure-prefecture-gap",
         "company-housing-rent-consumption-expenditure-prefecture-gap",
         "confectionery-consumption-expenditure-prefecture-gap",
+        "consumption-expenditure-total-prefecture-gap",
         "cooking-oil-consumption-quantity-prefecture-gap",
         "cosmetic-cream-consumption-expenditure-prefecture-gap",
         "crab-expenditure-ranking",
@@ -1335,6 +1367,7 @@
         "earthquake-insurance-prefecture-gap",
         "education-expenditure-total-prefecture-gap",
         "education-spending-income-quintile-decade",
+        "eggs-group-consumption-quantity-prefecture-gap",
         "ehime-food-culture",
         "electricity-consumption-quantity-prefecture-gap",
         "engel-coefficient-living-standard-myth",
@@ -1383,6 +1416,8 @@
         "green-tea-consumption-quantity",
         "grilled-eel-consumption-expenditure-prefecture-gap",
         "gunma-food-culture",
+        "hair-coloring-consumption-expenditure-prefecture-gap",
+        "hamburg-steak-consumption-expenditure-prefecture-gap",
         "hamburger-consumption-expenditure-prefecture-gap",
         "health-supplements-group-consumption-expenditure-prefecture",
         "heating-cost-vs-disposable-income",
@@ -1481,6 +1516,7 @@
         "okayama-food-culture",
         "okinawa-food-culture",
         "onion-consumption-quantity-prefecture-gap",
+        "orange-consumption-quantity-prefecture-gap",
         "osaka-food-culture",
         "other-bread-consumption-quantity",
         "other-clothing-group-consumption-expenditure-prefecture-gap",
@@ -1495,6 +1531,7 @@
         "other-mushroom-consumption-quantity-prefecture-gap",
         "other-noodle-dining-consumption-expenditure-prefecture-gap",
         "other-processed-meat-consumption-expenditure-prefecture-gap",
+        "other-soy-products-consumption-expenditure-prefecture-gap",
         "other-stationery-consumption-expenditure-prefecture-gap",
         "other-toys-consumption-expenditure-prefecture-gap",
         "other-vegetable-pickles-consumption-expenditure-prefecture",
@@ -1523,6 +1560,7 @@
         "public-bath-consumption-expenditure-prefecture-gap",
         "pumpkin-consumption-expenditure-prefecture-gap",
         "pumpkin-consumption-quantity-prefecture-gap",
+        "ramen-dining-consumption-expenditure-prefecture-gap",
         "real-disposable-income-reversal",
         "recreational-durables-group-consumption-expenditure",
         "recreational-goods-group-consumption-expenditure-prefecture",
@@ -1553,6 +1591,7 @@
         "single-household-spending-differences",
         "soba-udon-dining-consumption-expenditure-prefecture-gap",
         "social-expenses-group-consumption-expenditure-prefecture-gap",
+        "soy-products-group-consumption-expenditure-prefecture-gap",
         "soy-sauce-consumption-expenditure-prefecture-gap",
         "spinach-consumption-ranking",
         "sports-drink-consumption-expenditure-prefecture-gap",
@@ -1616,6 +1655,7 @@
         "winter-coat-bargain-purchase-price",
         "womens-clothing-expenditure-ranking",
         "yakiniku-spending-prefecture-gap",
+        "yakitori-consumption-expenditure-prefecture-gap",
         "yamagata-food-culture",
         "yamaguchi-food-culture",
         "yamanashi-food-culture",
@@ -1632,16 +1672,21 @@
       "late-elderly-medical-annual-report": [
         "late-elderly-medical-expense-prefecture-gap"
       ],
+      "life-insurance-business-statistics": [
+        "specific-health-checkup-participation-rate-vs-private-life"
+      ],
       "life-tables": [
         "healthy-life-expectancy-male-female-gap",
         "unhealthy-period-gender-prefecture-gap"
       ],
       "livestock-statistics": [
         "agriculture-hokkaido-dominance",
+        "beef-cattle-count-prefecture-gap",
         "dairy-cattle-count",
         "dairy-cattle-hokkaido-monopoly",
         "dairy-cattle-holdings-prefecture-gap",
-        "layer-hen-count-prefecture-gap"
+        "layer-hen-count-prefecture-gap",
+        "pig-count-prefecture-gap"
       ],
       "local-education-expense-survey": [
         "cc-estat-06-income-scatter",
@@ -1650,7 +1695,8 @@
         "pachinko-shop-density-per-10k-vs-high-school-education-cost"
       ],
       "local-election-results": [
-        "governor-election-turnout-prefecture-gap"
+        "governor-election-turnout-prefecture-gap",
+        "voter-turnout-mayor-prefecture-gap"
       ],
       "local-finance": [
         "allocation-tax-area",
@@ -1680,11 +1726,13 @@
         "local-tax-regional-gap",
         "local-tax-revenue-gap",
         "miyazaki-municipal-finance",
+        "municipal-resident-tax-prefecture-gap",
         "nagano-municipal-finance",
         "national-treasury-disbursement-prefecture-prefecture-gap",
         "niigata-municipal-finance",
         "nursing-care-shortage-2040",
         "okinawa-municipal-finance",
+        "ordinary-construction-expenses-prefecture-prefecture-gap",
         "peach-consumption-quantity-vs-disaster-relief-expenses",
         "per-capita-fixed-asset-tax-pref-municipal-prefecture-gap",
         "police-officer-density-vs-crime-gap",
@@ -1694,27 +1742,34 @@
         "road-length-per-km2-vs-local-special-grant-prefecture",
         "school-nonattendance-pattern",
         "self-financing-ratio-prefecture-gap",
+        "subsidy-expenses-prefecture-prefecture-gap",
         "toyama-municipal-finance",
         "welfare-expenses-squeeze"
       ],
       "local-gov-staffing-survey": [
+        "municipal-general-administration-staff-prefecture-gap",
         "police-officer-density-vs-crime-gap"
       ],
       "local-public-employee-salary": [
         "avg-salary-admin-prefecture-prefecture-gap",
         "avg-salary-police-prefecture-prefecture-gap",
         "avg-salary-police-prefecture-vs-community-sports-facility",
+        "bonus-admin-prefecture-prefecture-gap",
+        "laspeyres-index-prefecture-prefecture-gap",
         "nurse-income-prefecture-gap",
         "prefecture-salary-remote-gap"
       ],
       "local-tax": [
         "deposit-securities-prefecture-personality",
+        "employed-people-ratio-primary-vs-per-taxpayer-taxable-income",
         "gasoline-expenditure-ranking",
         "household-income-tokyo-okinawa",
         "kei-car-density-prefecture-gap",
         "local-tax-regional-gap",
         "local-tax-revenue-gap",
+        "moped-count-prefecture-gap",
         "overseas-travel-gap",
+        "per-taxpayer-taxable-income-prefecture-gap",
         "real-disposable-income-vs-taxpayer-ratio-per-pref-resident",
         "real-income-taxpayer",
         "specific-health-checkup-participation-rate-vs-taxpayer"
@@ -1752,6 +1807,7 @@
         "car-ownership-household-prefecture-gap",
         "lake-count-prefecture-gap",
         "local-tax-prefecture-vs-railway-passengers",
+        "railway-passengers-prefecture-gap",
         "railway-station-count-prefecture-gap",
         "railway-theme-overview"
       ],
@@ -1762,6 +1818,7 @@
         "elderly-welfare-expenditure-prefecture-gap",
         "firefighting-capacity-gap",
         "local-tax-regional-gap",
+        "municipal-resident-tax-prefecture-gap",
         "per-capita-fixed-asset-tax-pref-municipal-prefecture-gap",
         "psychiatric-bed-count-vs-standard-fiscal-demand-municipality",
         "real-disposable-income-vs-per-capita-social-welfare",
@@ -1778,9 +1835,12 @@
         "car-ownership-household-prefecture-gap",
         "cc-estat-09-radar-prefecture",
         "deposit-securities-prefecture-personality",
+        "gini-coefficient-disposable-income-prefecture-gap",
         "household-liabilities-prefecture-gap",
         "household-survey-clothing-footwear-expenditure-prefecture",
+        "household-survey-consumption-expenditure-prefecture-gap",
         "ict-digital-divide-composite-analysis",
+        "microwave-ownership-multi-person-households-prefecture-gap",
         "pc-ownership-multi-person-households-per-1000-prefecture-gap",
         "piano-ownership-prefecture-gap",
         "savings-balance-gap",
@@ -1803,10 +1863,14 @@
       "passenger-regional-flow-survey": [
         "railway-theme-overview"
       ],
+      "patent-administration-annual-report": [
+        "patent-application-count-prefecture-gap"
+      ],
       "patient-survey": [
         "hospital-bed-utilization-map",
         "inpatient-rate-prefecture-gap",
         "outpatient-rate-prefecture-gap",
+        "treatment-rate-asthma-outpatient-prefecture-gap",
         "treatment-rate-cerebrovascular-outpatient-prefecture-gap",
         "treatment-rate-diabetes-outpatient-prefecture-gap",
         "treatment-rate-hypertension-outpatient-prefecture-gap",
@@ -1816,7 +1880,8 @@
       ],
       "pension-insurance-annual-report": [
         "national-pension-full-exemption-rate-prefecture-gap",
-        "national-pension-payment-rate-prefecture-gap"
+        "national-pension-payment-rate-prefecture-gap",
+        "pension-benefit-total-prefecture-gap"
       ],
       "petroleum-sales-statistics": [
         "car-ownership-household-prefecture-gap",
@@ -1832,10 +1897,13 @@
         "cc-estat-09-radar-prefecture",
         "cc-estat-15-crime-small-multiple",
         "crime-rate-regional-gap",
+        "drug-enforcement-arrest-count-prefecture-gap",
         "intellectual-crime-tokyo-kagawa-gap",
         "livable-prefecture-composite-ranking",
         "police-officer-density-vs-crime-gap",
-        "safe-driving-5-features"
+        "safe-driving-5-features",
+        "serious-crime-per-100k-prefecture-gap",
+        "theft-offenses-recognized-prefecture-gap"
       ],
       "population-estimates": [
         "2050-population-map-reading",
@@ -1868,6 +1936,7 @@
         "inpatient-rate-prefecture-gap",
         "intellectual-crime-tokyo-kagawa-gap",
         "it-industry-concentration",
+        "japanese-population-prefecture-gap",
         "library-museum-cultural-capital",
         "local-production-local-consumption-meat",
         "local-tax-regional-gap",
@@ -1879,6 +1948,7 @@
         "pachinko-shop-density-per-10k-vs-dependent-population-index",
         "passport-issuance-prefecture-gap",
         "pollution-complaints-regional-map",
+        "population-density-per-km2-inhabitable-area-prefecture-gap",
         "population-density-urbanization",
         "population-migration-tokyo-concentration",
         "post-office-last-window",
@@ -1890,6 +1960,7 @@
         "safe-driving-5-features",
         "sex-ratio-total-prefecture-gap",
         "suicide-rate-aging-nexus",
+        "total-population-prefecture-gap",
         "towns-villages-larger-than-cities",
         "traffic-accident-deaths-regional-risk",
         "travel-behavior-gender-gap",
@@ -1899,7 +1970,8 @@
         "vacant-housing-aging-correlation",
         "vacant-housing-rate-vs-dependent-population-index",
         "vacant-housing-vs-aging",
-        "welfare-expenses-squeeze"
+        "welfare-expenses-squeeze",
+        "young-population-ratio-prefecture-gap"
       ],
       "population-projection": [
         "2050-population-map-reading",
@@ -1965,6 +2037,7 @@
         "national-treasury-disbursement-prefecture-prefecture-gap",
         "nursing-care-shortage-2040",
         "okinawa-municipal-finance",
+        "ordinary-construction-expenses-prefecture-prefecture-gap",
         "peach-consumption-quantity-vs-disaster-relief-expenses",
         "per-capita-fixed-asset-tax-pref-municipal-prefecture-gap",
         "police-officer-density-vs-crime-gap",
@@ -1973,11 +2046,13 @@
         "road-length-per-km2-vs-local-special-grant-prefecture",
         "school-nonattendance-pattern",
         "self-financing-ratio-prefecture-gap",
+        "subsidy-expenses-prefecture-prefecture-gap",
         "toyama-municipal-finance",
         "welfare-expenses-squeeze"
       ],
       "public-assistance-survey": [
         "dual-income-household-ratio-vs-elderly-on-public-assistance",
+        "dual-income-household-ratio-vs-persons-on-public-assistance",
         "dual-income-household-ratio-vs-public-assistance-housing",
         "dual-income-household-ratio-vs-public-assistance-medical",
         "gasoline-consumption-quantity-vs-public-assistance",
@@ -1994,6 +2069,8 @@
         "future-population-tokyo-paradox",
         "ibaraki-migration-flow",
         "ishikawa-migration-flow",
+        "japanese-movers-in-prefecture-gap",
+        "japanese-movers-out-prefecture-gap",
         "kanagawa-migration-flow",
         "kochi-migration-flow",
         "nagano-migration-flow",
@@ -2001,6 +2078,7 @@
         "oita-migration-flow",
         "osaka-migration-flow",
         "population-migration-tokyo-concentration",
+        "tokyo-migration-flow",
         "wakayama-migration-flow"
       ],
       "resident-registry-population-survey": [
@@ -2047,11 +2125,14 @@
         "elementary-school-teachers-prefecture-gap",
         "garbage-total-output",
         "high-school-advancement-rate",
+        "high-school-club-per100-rugby-male-prefecture-gap",
         "junior-high-school-students-count-prefecture-gap",
         "miscellaneous-school-students-prefecture-gap",
         "municipalities-without-schools",
         "psychiatric-bed-count-vs-elementary-school-count",
         "school-teacher-annual-income",
+        "specialized-school-count-prefecture-gap",
+        "specialized-school-students-prefecture-gap",
         "students-per-teacher-class-size-gap",
         "tutoring-cost-university-advancement-gap",
         "university-advancement-capacity",
@@ -2071,6 +2152,7 @@
         "tissue-paper-consumption-expenditure-vs-average-weight"
       ],
       "sewerage-statistics": [
+        "sewage-flush-toilet-population-prefecture-gap",
         "sewage-treatment-coverage-rate-vs-flush-toilet-population",
         "sewage-treatment-coverage-rate-vs-sewerage-penetration-rate",
         "sewerage-water-supply-gap",
@@ -2102,26 +2184,36 @@
         "golf-green-fee-consumption-ranking",
         "golf-participation-prefecture-gap",
         "hobby-activity-singleperson-prefecture-gap",
+        "hobby-participation-rate-calligraphy-prefecture-gap",
         "hobby-participation-rate-instrument-prefecture-gap",
+        "hobby-participation-rate-knitting-prefecture-gap",
+        "hobby-participation-rate-reading-prefecture-gap",
         "hobby-participation-rate-tea-ceremony-prefecture-gap",
+        "hobby-participation-rate-video-games-prefecture-gap",
         "ict-digital-divide-composite-analysis",
         "ict-media-consumption-gender-gap",
         "international-cooperation-volunteer-map",
+        "meal-avg-time-male-prefecture-gap",
         "overseas-travel-gap",
         "pachinko-participation-prefecture-gap",
         "sleep-avg-time-female-prefecture-gap",
         "sleep-avg-time-male-prefecture-gap",
         "sports-facility-regional-divide",
         "sports-participation-rate-basketball-prefecture-gap",
+        "sports-participation-rate-bowling-prefecture-gap",
         "sports-participation-rate-hiking-prefecture-gap",
+        "sports-participation-rate-jogging-prefecture-gap",
         "sports-participation-rate-kendo-prefecture-gap",
         "sports-participation-rate-softball-prefecture-gap",
         "sports-participation-rate-swimming-prefecture-gap",
+        "sports-participation-rate-tennis-prefecture-gap",
         "sports-spectating-consumption-expenditure-prefecture-gap",
         "sports-urban-paradox",
+        "study-participation-rate-arts-culture-prefecture-gap",
         "travel-behavior-gender-gap",
         "travel-participation-rate-homecoming-prefecture-gap",
-        "tutoring-cost-university-advancement-gap"
+        "tutoring-cost-university-advancement-gap",
+        "volunteer-activity-annual-participation-rate-prefecture-gap"
       ],
       "social-welfare-facility-survey": [
         "airport-count-vs-physical-disability-rehabilitation",
@@ -2149,22 +2241,30 @@
         "safe-driving-5-features",
         "traffic-accident-deaths-regional-risk"
       ],
+      "travel-tourism-consumption-survey": [
+        "domestic-travel-consumption-by-destination-prefecture-gap"
+      ],
       "urban-park-survey": [
         "childcare-friendly-prefecture-ranking",
+        "large-scale-park-count-prefecture-gap",
         "park-green-space-gap",
         "psychiatric-bed-count-vs-neighborhood-park-count",
         "urban-parks-green-infrastructure"
       ],
       "vital-statistics": [
         "abortion-rate-prefecture-gap",
+        "accidental-deaths-per-100k-prefecture-gap",
         "aging-rate-akita-vs-okinawa",
         "average-age-of-first-marriage-wife-prefecture-gap",
         "birth-death-gap-decline",
         "cc-estat-07-birthrate-line",
         "childcare-friendly-prefecture-ranking",
+        "crude-birth-rate-prefecture-gap",
+        "deaths-cerebral-infarction-per-100k-prefecture-gap",
         "deaths-cerebrovascular-disease-prefecture-gap",
         "deaths-hypertensive-diseases-prefecture-gap",
         "deaths-lifestyle-diseases-prefecture-gap",
+        "dementia-death-rate-prefecture-gap",
         "divorces-per-total-population",
         "divorces-prefecture-gap",
         "dual-income-childcare-dilemma",
@@ -2174,20 +2274,27 @@
         "fertility-rate-prefecture-gap",
         "future-population-disappearing-prefectures",
         "future-population-tokyo-paradox",
+        "infant-deaths-prefecture-gap",
         "livable-prefecture-composite-ranking",
         "low-birthweight-rate-prefecture-gap",
         "marriage-divorce-okinawa",
         "marriage-unmarried-crisis",
+        "marriages-prefecture-gap",
+        "mothers-age-at-first-birth-prefecture-gap",
         "pneumonia-death-rate-prefecture-gap",
         "suicide-rate-aging-nexus",
         "unmarried-rate-40years-crisis"
       ],
       "wage-structure-survey": [
+        "architect-annual-income-prefecture-gap",
+        "associate-professor-annual-income-prefecture-gap",
+        "auto-mechanic-annual-income-prefecture-gap",
         "care-worker-income-prefecture-gap",
         "carpenter-income-prefecture-gap",
         "cc-estat-10-wage-box-plot",
         "dental-hygienist-income-prefecture-gap",
         "dentist-income-prefecture-gap",
+        "designer-annual-income-prefecture-gap",
         "doctor-income-prefecture-gap",
         "engineer-telework-prefecture",
         "engineer-vs-professions-income",
@@ -2196,8 +2303,10 @@
         "high-school-teacher-salary-prefecture-gap",
         "highschool-starting-salary-gap",
         "manager-annual-income-prefecture-gap",
+        "midwife-annual-income-prefecture-gap",
         "new-graduate-scheduled-salary-university-male-prefecture-gap",
         "nurse-income-prefecture-gap",
+        "nursery-teacher-annual-income-prefecture-gap",
         "occupation-income-gap-pilot-vs-careworker",
         "pharmacist-income-prefecture-gap",
         "physical-therapist-annual-income-prefecture-gap",
@@ -2207,21 +2316,25 @@
         "public-health-nurse-annual-income-prefecture-gap",
         "regular-cash-salary-male-prefecture-gap",
         "school-teacher-annual-income",
+        "security-guard-annual-income-prefecture-gap",
         "software-engineer-salary-prefecture-gap",
         "starting-salary-university-prefecture-gap",
         "system-consultant-income-prefecture-gap",
         "system-consultant-income-ranking",
         "taxi-driver-income-prefecture-gap",
         "truck-driver-2024-crisis",
+        "university-professor-annual-income-prefecture-gap",
         "wage-vs-living-cost",
         "working-hours-overtime-gap"
       ],
       "waste-management-survey": [
         "final-disposal-site-remaining-capacity-prefecture-gap",
+        "garbage-collection-population-prefecture-gap",
         "garbage-final-disposal-prefecture-gap",
         "garbage-total-output",
         "recycling-rate-gap",
-        "waste-management-recycling-gap"
+        "waste-management-recycling-gap",
+        "waste-recycling-rate-prefecture-gap"
       ],
       "wastewater-treatment-coverage-report": [
         "sewage-treatment-coverage-rate-prefecture-gap",
@@ -2238,6 +2351,7 @@
         "water-supply-population-prefecture-gap"
       ],
       "weather-statistics": [
+        "annual-minimum-relative-humidity-prefecture-gap",
         "annual-precipitation-rainy-season-gap",
         "annual-sunshine-duration-prefecture-gap",
         "extreme-heat-days-prefecture",
@@ -2249,11 +2363,18 @@
         "temperature-extremes-map"
       ],
       "welfare-admin-report": [
+        "child-abuse-consultation-cases-prefecture-gap",
+        "child-consultation-center-cases-prefecture-gap",
+        "physical-disability-certificates-issued-prefecture-gap",
         "vacant-housing-vs-welfare-commissioner"
       ],
       "wind-power-deployment-statistics": [
         "renewable-energy-regional-gap",
         "wind-power-capacity-prefecture-gap"
+      ],
+      "wood-supply-demand-report": [
+        "roundwood-sugi-production-volume-prefecture-gap",
+        "sawmill-count-prefecture-gap"
       ],
       "workers-compensation-annual-report": [
         "workplace-accident-regional-map"
@@ -2294,6 +2415,7 @@
         "inbound-overnight-regional-gap",
         "inbound-overnight-stay-concentration",
         "overnight-guests-inbound-recovery",
+        "room-utilization-rate-prefecture-gap",
         "ryokan-vs-hotel-overnight-shift"
       ]
     },
@@ -2403,7 +2525,7 @@
     },
     {
       "surveyId": "care-service-facility-survey",
-      "rankingCount": 7,
+      "rankingCount": 8,
       "themeKeys": [
         "aging-society",
         "healthcare",
@@ -2417,7 +2539,7 @@
     },
     {
       "surveyId": "census",
-      "rankingCount": 123,
+      "rankingCount": 130,
       "themeKeys": [
         "aging-society",
         "childcare-services",
@@ -2457,9 +2579,11 @@
         "cc-estat-18-cache-r2",
         "cc-estat-20-publish",
         "census-2025-population-change-rate-prefecture",
+        "census-population-change-rate-5y-prefecture-gap",
         "communication-cost-burden",
         "commute-by-bicycle-prefecture-gap",
         "commute-by-car-prefecture-gap",
+        "commuter-ratio-from-other-municipalities-prefecture-gap",
         "construction-employed-residents-prefecture-gap",
         "convenience-store-count-commercial-vs-ratio-of-general",
         "dairy-cattle-count",
@@ -2469,6 +2593,7 @@
         "dual-income-house-size",
         "dual-income-household-ratio-vs-elderly-on-public-assistance",
         "dual-income-household-ratio-vs-floor-area-per-dwelling-owner",
+        "dual-income-household-ratio-vs-persons-on-public-assistance",
         "dual-income-household-ratio-vs-public-assistance-housing",
         "dual-income-household-ratio-vs-public-assistance-medical",
         "dual-income-household-ratio-vs-rooms-per-dwelling",
@@ -2476,6 +2601,8 @@
         "elderly-ratio-rise-2020-2025",
         "elementary-school-children-count",
         "employed-people-ratio-primary-prefecture-gap",
+        "employed-people-ratio-primary-vs-per-taxpayer-taxable-income",
+        "employed-people-ratio-tertiary-prefecture-gap",
         "estat-7-techniques-from-unusable-to-usable",
         "fire-department-pump-car-count-per-100-thousand-people",
         "firefighting-capacity-gap",
@@ -2502,6 +2629,7 @@
         "intellectual-crime-tokyo-kagawa-gap",
         "international-cooperation-volunteer-map",
         "it-industry-concentration",
+        "japanese-population-prefecture-gap",
         "library-museum-cultural-capital",
         "livable-prefecture-composite-ranking",
         "local-allocation-tax-prefecture-vs-total-area-excluding",
@@ -2520,6 +2648,7 @@
         "passport-issuance-prefecture-gap",
         "per-capita-income-gap",
         "pollution-complaints-regional-map",
+        "population-density-per-km2-inhabitable-area-prefecture-gap",
         "population-density-urbanization",
         "population-migration-tokyo-concentration",
         "post-office-last-window",
@@ -2533,6 +2662,7 @@
         "sex-ratio-total-prefecture-gap",
         "suicide-rate-aging-nexus",
         "telework-rate-tokyo-gap",
+        "total-population-prefecture-gap",
         "towns-villages-larger-than-cities",
         "traffic-accident-deaths-regional-risk",
         "train-commuters-prefecture-gap",
@@ -2547,7 +2677,8 @@
         "vacant-housing-aging-correlation",
         "vacant-housing-rate-vs-dependent-population-index",
         "vacant-housing-vs-aging",
-        "welfare-expenses-squeeze"
+        "welfare-expenses-squeeze",
+        "young-population-ratio-prefecture-gap"
       ]
     },
     {
@@ -2557,12 +2688,13 @@
         "childcare-services"
       ],
       "blogSlugs": [
+        "nursery-waiting-children-count-prefecture-gap",
         "waiting-children-progress"
       ]
     },
     {
       "surveyId": "city-planning-survey",
-      "rankingCount": 8,
+      "rankingCount": 9,
       "themeKeys": [
         "living-housing"
       ],
@@ -2661,7 +2793,7 @@
     },
     {
       "surveyId": "economic-census-activity",
-      "rankingCount": 63,
+      "rankingCount": 69,
       "themeKeys": [
         "business-demography",
         "construction-industry",
@@ -2673,6 +2805,7 @@
         "retail-commerce"
       ],
       "blogSlugs": [
+        "amusement-industry-establishments-prefecture-gap",
         "annual-sales-amount-prefecture-gap",
         "automotive-industry-transformation-map",
         "cc-estat-08-bar-chart-race",
@@ -2682,7 +2815,9 @@
         "department-supermarket-count-per-100k-prefecture-gap",
         "foreign-residents-diversity-map",
         "industrial-water-manufacturing-nexus",
+        "information-private-establishments-prefecture-gap",
         "manufacturing-aichi-dominance",
+        "manufacturing-employees-prefecture-gap",
         "manufacturing-industry-added-value-prefecture-gap",
         "manufacturing-labor-productivity-pref",
         "manufacturing-output-outlier-cities",
@@ -2696,6 +2831,7 @@
         "retail-establishments-by-prefecture",
         "retail-sales-amount-by-prefecture-prefecture-gap",
         "retail-store-count-vs-nurses-per-100k-population",
+        "sales-amount-private-prefecture-gap",
         "semiconductor-electronics-regional-map",
         "small-business-dominance-map",
         "sme-business-sentiment-regional-gap",
@@ -2718,7 +2854,7 @@
     },
     {
       "surveyId": "economic-structure-survey",
-      "rankingCount": 14,
+      "rankingCount": 15,
       "themeKeys": [
         "manufacturing",
         "retail-commerce"
@@ -2731,9 +2867,11 @@
         "commercial-sales-productivity-gap",
         "food-manufacturing-establishments-prefecture-gap",
         "food-manufacturing-establishments-vs-regional-transport-co2",
+        "food-manufacturing-shipment-amount-prefecture-gap",
         "foreign-residents-diversity-map",
         "industrial-water-manufacturing-nexus",
         "manufacturing-aichi-dominance",
+        "manufacturing-employees-prefecture-gap",
         "manufacturing-industry-added-value-prefecture-gap",
         "manufacturing-labor-productivity-pref",
         "manufacturing-output-outlier-cities",
@@ -2796,7 +2934,8 @@
         "long-commute-telework-potential",
         "non-regular-employment-rate-prefecture-gap",
         "prefecture-salary-remote-gap",
-        "telework-rate-tokyo-gap"
+        "telework-rate-tokyo-gap",
+        "turnover-rate-prefecture-gap"
       ]
     },
     {
@@ -2815,7 +2954,10 @@
       ],
       "blogSlugs": [
         "commercial-sales-productivity-gap",
-        "convenience-store-density-map"
+        "convenience-store-density-map",
+        "restaurant-count-per-1000-prefecture-gap",
+        "secondary-industry-employees-per-prefecture-gap",
+        "tertiary-industry-establishment-ratio-census-prefecture-gap"
       ]
     },
     {
@@ -2868,7 +3010,9 @@
         "bonito-catch-zero-prefectures-gap",
         "fish-catch-vs-consumption-prefecture",
         "fishery-catch-aquaculture-shift",
-        "fishery-species-prefecture-specialty"
+        "fishery-species-prefecture-specialty",
+        "marine-fishery-aquaculture-output-value-prefecture-gap",
+        "marine-fishery-catch-prefecture-gap"
       ]
     },
     {
@@ -2963,6 +3107,7 @@
         "barber-beauty-salon-regional-gap",
         "designated-difficult-disease-prefecture-gap",
         "dog-registration-prefecture-gap",
+        "pharmaceutical-sales-count-prefecture-gap",
         "pharmacy-count-prefecture-ranking",
         "public-bath-count-per-100k-prefecture-gap",
         "retail-store-count-vs-nurses-per-100k-population"
@@ -2998,6 +3143,7 @@
         "real-income"
       ],
       "blogSlugs": [
+        "avg-savings-rate-worker-households-prefecture-gap",
         "bank-deposit-balance-shikoku-anomaly",
         "communication-cost-burden",
         "consumption-expenditure-multi-person-households-per-month",
@@ -3029,7 +3175,7 @@
     },
     {
       "surveyId": "housing-land-survey",
-      "rankingCount": 38,
+      "rankingCount": 40,
       "themeKeys": [
         "earthquake-exposure",
         "living-housing",
@@ -3077,6 +3223,7 @@
         "home-ownership-rate-ranking",
         "new-condo-starts-prefecture-gap",
         "new-housing-starts-prefecture-gap",
+        "new-owner-occupied-starts-prefecture-gap",
         "new-rental-starts-prefecture-gap"
       ]
     },
@@ -3086,7 +3233,9 @@
       "themeKeys": [
         "tourism"
       ],
-      "blogSlugs": []
+      "blogSlugs": [
+        "inbound-travel-consumption-by-destination-prefecture-gap"
+      ]
     },
     {
       "surveyId": "industrial-statistics",
@@ -3135,6 +3284,7 @@
         "local-economy"
       ],
       "blogSlugs": [
+        "disabled-employment-rate-prefecture-gap",
         "minimum-wage-1000yen-breakthrough",
         "minimum-wage-1000yen-prefecture",
         "sme-business-sentiment-regional-gap",
@@ -3209,6 +3359,7 @@
         "bread-consumption-expenditure-vs-site-area-per-dwelling",
         "bread-vs-rice-expenditure",
         "burdock-consumption-quantity-prefecture-gap",
+        "bus-fare-consumption-expenditure-prefecture-gap",
         "butter-vs-margarine-expenditure",
         "cabbage-consumption-quantity-prefecture-gap",
         "cake-consumption-expenditure-prefecture-gap",
@@ -3239,6 +3390,7 @@
         "communication-group-consumption-expenditure-prefecture-gap",
         "company-housing-rent-consumption-expenditure-prefecture-gap",
         "confectionery-consumption-expenditure-prefecture-gap",
+        "consumption-expenditure-total-prefecture-gap",
         "cooking-oil-consumption-quantity-prefecture-gap",
         "cosmetic-cream-consumption-expenditure-prefecture-gap",
         "crab-expenditure-ranking",
@@ -3264,6 +3416,7 @@
         "earthquake-insurance-prefecture-gap",
         "education-expenditure-total-prefecture-gap",
         "education-spending-income-quintile-decade",
+        "eggs-group-consumption-quantity-prefecture-gap",
         "ehime-food-culture",
         "electricity-consumption-quantity-prefecture-gap",
         "engel-coefficient-living-standard-myth",
@@ -3312,6 +3465,8 @@
         "green-tea-consumption-quantity",
         "grilled-eel-consumption-expenditure-prefecture-gap",
         "gunma-food-culture",
+        "hair-coloring-consumption-expenditure-prefecture-gap",
+        "hamburg-steak-consumption-expenditure-prefecture-gap",
         "hamburger-consumption-expenditure-prefecture-gap",
         "health-supplements-group-consumption-expenditure-prefecture",
         "heating-cost-vs-disposable-income",
@@ -3410,6 +3565,7 @@
         "okayama-food-culture",
         "okinawa-food-culture",
         "onion-consumption-quantity-prefecture-gap",
+        "orange-consumption-quantity-prefecture-gap",
         "osaka-food-culture",
         "other-bread-consumption-quantity",
         "other-clothing-group-consumption-expenditure-prefecture-gap",
@@ -3424,6 +3580,7 @@
         "other-mushroom-consumption-quantity-prefecture-gap",
         "other-noodle-dining-consumption-expenditure-prefecture-gap",
         "other-processed-meat-consumption-expenditure-prefecture-gap",
+        "other-soy-products-consumption-expenditure-prefecture-gap",
         "other-stationery-consumption-expenditure-prefecture-gap",
         "other-toys-consumption-expenditure-prefecture-gap",
         "other-vegetable-pickles-consumption-expenditure-prefecture",
@@ -3452,6 +3609,7 @@
         "public-bath-consumption-expenditure-prefecture-gap",
         "pumpkin-consumption-expenditure-prefecture-gap",
         "pumpkin-consumption-quantity-prefecture-gap",
+        "ramen-dining-consumption-expenditure-prefecture-gap",
         "real-disposable-income-reversal",
         "recreational-durables-group-consumption-expenditure",
         "recreational-goods-group-consumption-expenditure-prefecture",
@@ -3482,6 +3640,7 @@
         "single-household-spending-differences",
         "soba-udon-dining-consumption-expenditure-prefecture-gap",
         "social-expenses-group-consumption-expenditure-prefecture-gap",
+        "soy-products-group-consumption-expenditure-prefecture-gap",
         "soy-sauce-consumption-expenditure-prefecture-gap",
         "spinach-consumption-ranking",
         "sports-drink-consumption-expenditure-prefecture-gap",
@@ -3545,6 +3704,7 @@
         "winter-coat-bargain-purchase-price",
         "womens-clothing-expenditure-ranking",
         "yakiniku-spending-prefecture-gap",
+        "yakitori-consumption-expenditure-prefecture-gap",
         "yamagata-food-culture",
         "yamaguchi-food-culture",
         "yamanashi-food-culture",
@@ -3582,7 +3742,9 @@
       "surveyId": "life-insurance-business-statistics",
       "rankingCount": 4,
       "themeKeys": [],
-      "blogSlugs": []
+      "blogSlugs": [
+        "specific-health-checkup-participation-rate-vs-private-life"
+      ]
     },
     {
       "surveyId": "life-tables",
@@ -3603,10 +3765,12 @@
       ],
       "blogSlugs": [
         "agriculture-hokkaido-dominance",
+        "beef-cattle-count-prefecture-gap",
         "dairy-cattle-count",
         "dairy-cattle-hokkaido-monopoly",
         "dairy-cattle-holdings-prefecture-gap",
-        "layer-hen-count-prefecture-gap"
+        "layer-hen-count-prefecture-gap",
+        "pig-count-prefecture-gap"
       ]
     },
     {
@@ -3645,7 +3809,8 @@
         "community-participation"
       ],
       "blogSlugs": [
-        "governor-election-turnout-prefecture-gap"
+        "governor-election-turnout-prefecture-gap",
+        "voter-turnout-mayor-prefecture-gap"
       ]
     },
     {
@@ -3656,7 +3821,7 @@
     },
     {
       "surveyId": "local-finance",
-      "rankingCount": 132,
+      "rankingCount": 139,
       "themeKeys": [
         "land-property-market",
         "local-finance",
@@ -3692,11 +3857,13 @@
         "local-tax-regional-gap",
         "local-tax-revenue-gap",
         "miyazaki-municipal-finance",
+        "municipal-resident-tax-prefecture-gap",
         "nagano-municipal-finance",
         "national-treasury-disbursement-prefecture-prefecture-gap",
         "niigata-municipal-finance",
         "nursing-care-shortage-2040",
         "okinawa-municipal-finance",
+        "ordinary-construction-expenses-prefecture-prefecture-gap",
         "peach-consumption-quantity-vs-disaster-relief-expenses",
         "per-capita-fixed-asset-tax-pref-municipal-prefecture-gap",
         "police-officer-density-vs-crime-gap",
@@ -3706,6 +3873,7 @@
         "road-length-per-km2-vs-local-special-grant-prefecture",
         "school-nonattendance-pattern",
         "self-financing-ratio-prefecture-gap",
+        "subsidy-expenses-prefecture-prefecture-gap",
         "toyama-municipal-finance",
         "welfare-expenses-squeeze"
       ]
@@ -3719,6 +3887,7 @@
         "safety"
       ],
       "blogSlugs": [
+        "municipal-general-administration-staff-prefecture-gap",
         "police-officer-density-vs-crime-gap"
       ]
     },
@@ -3740,6 +3909,8 @@
         "avg-salary-admin-prefecture-prefecture-gap",
         "avg-salary-police-prefecture-prefecture-gap",
         "avg-salary-police-prefecture-vs-community-sports-facility",
+        "bonus-admin-prefecture-prefecture-gap",
+        "laspeyres-index-prefecture-prefecture-gap",
         "nurse-income-prefecture-gap",
         "prefecture-salary-remote-gap"
       ]
@@ -3754,19 +3925,22 @@
     },
     {
       "surveyId": "local-tax",
-      "rankingCount": 7,
+      "rankingCount": 8,
       "themeKeys": [
         "local-economy",
         "local-finance"
       ],
       "blogSlugs": [
         "deposit-securities-prefecture-personality",
+        "employed-people-ratio-primary-vs-per-taxpayer-taxable-income",
         "gasoline-expenditure-ranking",
         "household-income-tokyo-okinawa",
         "kei-car-density-prefecture-gap",
         "local-tax-regional-gap",
         "local-tax-revenue-gap",
+        "moped-count-prefecture-gap",
         "overseas-travel-gap",
+        "per-taxpayer-taxable-income-prefecture-gap",
         "real-disposable-income-vs-taxpayer-ratio-per-pref-resident",
         "real-income-taxpayer",
         "specific-health-checkup-participation-rate-vs-taxpayer"
@@ -3844,6 +4018,7 @@
         "car-ownership-household-prefecture-gap",
         "lake-count-prefecture-gap",
         "local-tax-prefecture-vs-railway-passengers",
+        "railway-passengers-prefecture-gap",
         "railway-station-count-prefecture-gap",
         "railway-theme-overview"
       ]
@@ -3859,7 +4034,7 @@
     },
     {
       "surveyId": "municipal-settlement-survey",
-      "rankingCount": 29,
+      "rankingCount": 36,
       "themeKeys": [
         "land-property-market",
         "local-finance"
@@ -3871,6 +4046,7 @@
         "elderly-welfare-expenditure-prefecture-gap",
         "firefighting-capacity-gap",
         "local-tax-regional-gap",
+        "municipal-resident-tax-prefecture-gap",
         "per-capita-fixed-asset-tax-pref-municipal-prefecture-gap",
         "psychiatric-bed-count-vs-standard-fiscal-demand-municipality",
         "real-disposable-income-vs-per-capita-social-welfare",
@@ -3934,9 +4110,12 @@
         "car-ownership-household-prefecture-gap",
         "cc-estat-09-radar-prefecture",
         "deposit-securities-prefecture-personality",
+        "gini-coefficient-disposable-income-prefecture-gap",
         "household-liabilities-prefecture-gap",
         "household-survey-clothing-footwear-expenditure-prefecture",
+        "household-survey-consumption-expenditure-prefecture-gap",
         "ict-digital-divide-composite-analysis",
+        "microwave-ownership-multi-person-households-prefecture-gap",
         "pc-ownership-multi-person-households-per-1000-prefecture-gap",
         "piano-ownership-prefecture-gap",
         "savings-balance-gap",
@@ -4018,7 +4197,9 @@
       "themeKeys": [
         "innovation-patents"
       ],
-      "blogSlugs": []
+      "blogSlugs": [
+        "patent-application-count-prefecture-gap"
+      ]
     },
     {
       "surveyId": "patient-survey",
@@ -4031,6 +4212,7 @@
         "hospital-bed-utilization-map",
         "inpatient-rate-prefecture-gap",
         "outpatient-rate-prefecture-gap",
+        "treatment-rate-asthma-outpatient-prefecture-gap",
         "treatment-rate-cerebrovascular-outpatient-prefecture-gap",
         "treatment-rate-diabetes-outpatient-prefecture-gap",
         "treatment-rate-hypertension-outpatient-prefecture-gap",
@@ -4045,7 +4227,8 @@
       "themeKeys": [],
       "blogSlugs": [
         "national-pension-full-exemption-rate-prefecture-gap",
-        "national-pension-payment-rate-prefecture-gap"
+        "national-pension-payment-rate-prefecture-gap",
+        "pension-benefit-total-prefecture-gap"
       ]
     },
     {
@@ -4080,10 +4263,13 @@
         "cc-estat-09-radar-prefecture",
         "cc-estat-15-crime-small-multiple",
         "crime-rate-regional-gap",
+        "drug-enforcement-arrest-count-prefecture-gap",
         "intellectual-crime-tokyo-kagawa-gap",
         "livable-prefecture-composite-ranking",
         "police-officer-density-vs-crime-gap",
-        "safe-driving-5-features"
+        "safe-driving-5-features",
+        "serious-crime-per-100k-prefecture-gap",
+        "theft-offenses-recognized-prefecture-gap"
       ]
     },
     {
@@ -4129,6 +4315,7 @@
         "inpatient-rate-prefecture-gap",
         "intellectual-crime-tokyo-kagawa-gap",
         "it-industry-concentration",
+        "japanese-population-prefecture-gap",
         "library-museum-cultural-capital",
         "local-production-local-consumption-meat",
         "local-tax-regional-gap",
@@ -4140,6 +4327,7 @@
         "pachinko-shop-density-per-10k-vs-dependent-population-index",
         "passport-issuance-prefecture-gap",
         "pollution-complaints-regional-map",
+        "population-density-per-km2-inhabitable-area-prefecture-gap",
         "population-density-urbanization",
         "population-migration-tokyo-concentration",
         "post-office-last-window",
@@ -4151,6 +4339,7 @@
         "safe-driving-5-features",
         "sex-ratio-total-prefecture-gap",
         "suicide-rate-aging-nexus",
+        "total-population-prefecture-gap",
         "towns-villages-larger-than-cities",
         "traffic-accident-deaths-regional-risk",
         "travel-behavior-gender-gap",
@@ -4160,7 +4349,8 @@
         "vacant-housing-aging-correlation",
         "vacant-housing-rate-vs-dependent-population-index",
         "vacant-housing-vs-aging",
-        "welfare-expenses-squeeze"
+        "welfare-expenses-squeeze",
+        "young-population-ratio-prefecture-gap"
       ]
     },
     {
@@ -4296,6 +4486,7 @@
         "national-treasury-disbursement-prefecture-prefecture-gap",
         "nursing-care-shortage-2040",
         "okinawa-municipal-finance",
+        "ordinary-construction-expenses-prefecture-prefecture-gap",
         "peach-consumption-quantity-vs-disaster-relief-expenses",
         "per-capita-fixed-asset-tax-pref-municipal-prefecture-gap",
         "police-officer-density-vs-crime-gap",
@@ -4304,6 +4495,7 @@
         "road-length-per-km2-vs-local-special-grant-prefecture",
         "school-nonattendance-pattern",
         "self-financing-ratio-prefecture-gap",
+        "subsidy-expenses-prefecture-prefecture-gap",
         "toyama-municipal-finance",
         "welfare-expenses-squeeze"
       ]
@@ -4318,6 +4510,7 @@
       ],
       "blogSlugs": [
         "dual-income-household-ratio-vs-elderly-on-public-assistance",
+        "dual-income-household-ratio-vs-persons-on-public-assistance",
         "dual-income-household-ratio-vs-public-assistance-housing",
         "dual-income-household-ratio-vs-public-assistance-medical",
         "gasoline-consumption-quantity-vs-public-assistance",
@@ -4357,6 +4550,8 @@
         "future-population-tokyo-paradox",
         "ibaraki-migration-flow",
         "ishikawa-migration-flow",
+        "japanese-movers-in-prefecture-gap",
+        "japanese-movers-out-prefecture-gap",
         "kanagawa-migration-flow",
         "kochi-migration-flow",
         "nagano-migration-flow",
@@ -4364,12 +4559,13 @@
         "oita-migration-flow",
         "osaka-migration-flow",
         "population-migration-tokyo-concentration",
+        "tokyo-migration-flow",
         "wakayama-migration-flow"
       ]
     },
     {
       "surveyId": "resident-registry-population-survey",
-      "rankingCount": 1,
+      "rankingCount": 2,
       "themeKeys": [],
       "blogSlugs": [
         "foreign-resident-population-prefecture-gap",
@@ -4427,7 +4623,7 @@
     },
     {
       "surveyId": "school-basic-survey",
-      "rankingCount": 63,
+      "rankingCount": 64,
       "themeKeys": [
         "education-culture",
         "population-dynamics",
@@ -4441,11 +4637,14 @@
         "elementary-school-teachers-prefecture-gap",
         "garbage-total-output",
         "high-school-advancement-rate",
+        "high-school-club-per100-rugby-male-prefecture-gap",
         "junior-high-school-students-count-prefecture-gap",
         "miscellaneous-school-students-prefecture-gap",
         "municipalities-without-schools",
         "psychiatric-bed-count-vs-elementary-school-count",
         "school-teacher-annual-income",
+        "specialized-school-count-prefecture-gap",
+        "specialized-school-students-prefecture-gap",
         "students-per-teacher-class-size-gap",
         "tutoring-cost-university-advancement-gap",
         "university-advancement-capacity",
@@ -4477,6 +4676,7 @@
         "water-services"
       ],
       "blogSlugs": [
+        "sewage-flush-toilet-population-prefecture-gap",
         "sewage-treatment-coverage-rate-vs-flush-toilet-population",
         "sewage-treatment-coverage-rate-vs-sewerage-penetration-rate",
         "sewerage-water-supply-gap",
@@ -4492,7 +4692,7 @@
     },
     {
       "surveyId": "social-education-survey",
-      "rankingCount": 38,
+      "rankingCount": 39,
       "themeKeys": [
         "community-participation",
         "cultural-participation",
@@ -4538,31 +4738,41 @@
         "golf-green-fee-consumption-ranking",
         "golf-participation-prefecture-gap",
         "hobby-activity-singleperson-prefecture-gap",
+        "hobby-participation-rate-calligraphy-prefecture-gap",
         "hobby-participation-rate-instrument-prefecture-gap",
+        "hobby-participation-rate-knitting-prefecture-gap",
+        "hobby-participation-rate-reading-prefecture-gap",
         "hobby-participation-rate-tea-ceremony-prefecture-gap",
+        "hobby-participation-rate-video-games-prefecture-gap",
         "ict-digital-divide-composite-analysis",
         "ict-media-consumption-gender-gap",
         "international-cooperation-volunteer-map",
+        "meal-avg-time-male-prefecture-gap",
         "overseas-travel-gap",
         "pachinko-participation-prefecture-gap",
         "sleep-avg-time-female-prefecture-gap",
         "sleep-avg-time-male-prefecture-gap",
         "sports-facility-regional-divide",
         "sports-participation-rate-basketball-prefecture-gap",
+        "sports-participation-rate-bowling-prefecture-gap",
         "sports-participation-rate-hiking-prefecture-gap",
+        "sports-participation-rate-jogging-prefecture-gap",
         "sports-participation-rate-kendo-prefecture-gap",
         "sports-participation-rate-softball-prefecture-gap",
         "sports-participation-rate-swimming-prefecture-gap",
+        "sports-participation-rate-tennis-prefecture-gap",
         "sports-spectating-consumption-expenditure-prefecture-gap",
         "sports-urban-paradox",
+        "study-participation-rate-arts-culture-prefecture-gap",
         "travel-behavior-gender-gap",
         "travel-participation-rate-homecoming-prefecture-gap",
-        "tutoring-cost-university-advancement-gap"
+        "tutoring-cost-university-advancement-gap",
+        "volunteer-activity-annual-participation-rate-prefecture-gap"
       ]
     },
     {
       "surveyId": "social-welfare-facility-survey",
-      "rankingCount": 34,
+      "rankingCount": 35,
       "themeKeys": [
         "aging-society",
         "childcare-services",
@@ -4652,7 +4862,9 @@
       "themeKeys": [
         "tourism"
       ],
-      "blogSlugs": []
+      "blogSlugs": [
+        "domestic-travel-consumption-by-destination-prefecture-gap"
+      ]
     },
     {
       "surveyId": "truck-operator-statistics",
@@ -4671,6 +4883,7 @@
       ],
       "blogSlugs": [
         "childcare-friendly-prefecture-ranking",
+        "large-scale-park-count-prefecture-gap",
         "park-green-space-gap",
         "psychiatric-bed-count-vs-neighborhood-park-count",
         "urban-parks-green-infrastructure"
@@ -4686,7 +4899,7 @@
     },
     {
       "surveyId": "vital-statistics",
-      "rankingCount": 61,
+      "rankingCount": 62,
       "themeKeys": [
         "aging-society",
         "healthcare",
@@ -4696,14 +4909,18 @@
       ],
       "blogSlugs": [
         "abortion-rate-prefecture-gap",
+        "accidental-deaths-per-100k-prefecture-gap",
         "aging-rate-akita-vs-okinawa",
         "average-age-of-first-marriage-wife-prefecture-gap",
         "birth-death-gap-decline",
         "cc-estat-07-birthrate-line",
         "childcare-friendly-prefecture-ranking",
+        "crude-birth-rate-prefecture-gap",
+        "deaths-cerebral-infarction-per-100k-prefecture-gap",
         "deaths-cerebrovascular-disease-prefecture-gap",
         "deaths-hypertensive-diseases-prefecture-gap",
         "deaths-lifestyle-diseases-prefecture-gap",
+        "dementia-death-rate-prefecture-gap",
         "divorces-per-total-population",
         "divorces-prefecture-gap",
         "dual-income-childcare-dilemma",
@@ -4713,10 +4930,13 @@
         "fertility-rate-prefecture-gap",
         "future-population-disappearing-prefectures",
         "future-population-tokyo-paradox",
+        "infant-deaths-prefecture-gap",
         "livable-prefecture-composite-ranking",
         "low-birthweight-rate-prefecture-gap",
         "marriage-divorce-okinawa",
         "marriage-unmarried-crisis",
+        "marriages-prefecture-gap",
+        "mothers-age-at-first-birth-prefecture-gap",
         "pneumonia-death-rate-prefecture-gap",
         "suicide-rate-aging-nexus",
         "unmarried-rate-40years-crisis"
@@ -4745,11 +4965,15 @@
         "regional-transport"
       ],
       "blogSlugs": [
+        "architect-annual-income-prefecture-gap",
+        "associate-professor-annual-income-prefecture-gap",
+        "auto-mechanic-annual-income-prefecture-gap",
         "care-worker-income-prefecture-gap",
         "carpenter-income-prefecture-gap",
         "cc-estat-10-wage-box-plot",
         "dental-hygienist-income-prefecture-gap",
         "dentist-income-prefecture-gap",
+        "designer-annual-income-prefecture-gap",
         "doctor-income-prefecture-gap",
         "engineer-telework-prefecture",
         "engineer-vs-professions-income",
@@ -4758,8 +4982,10 @@
         "high-school-teacher-salary-prefecture-gap",
         "highschool-starting-salary-gap",
         "manager-annual-income-prefecture-gap",
+        "midwife-annual-income-prefecture-gap",
         "new-graduate-scheduled-salary-university-male-prefecture-gap",
         "nurse-income-prefecture-gap",
+        "nursery-teacher-annual-income-prefecture-gap",
         "occupation-income-gap-pilot-vs-careworker",
         "pharmacist-income-prefecture-gap",
         "physical-therapist-annual-income-prefecture-gap",
@@ -4769,28 +4995,32 @@
         "public-health-nurse-annual-income-prefecture-gap",
         "regular-cash-salary-male-prefecture-gap",
         "school-teacher-annual-income",
+        "security-guard-annual-income-prefecture-gap",
         "software-engineer-salary-prefecture-gap",
         "starting-salary-university-prefecture-gap",
         "system-consultant-income-prefecture-gap",
         "system-consultant-income-ranking",
         "taxi-driver-income-prefecture-gap",
         "truck-driver-2024-crisis",
+        "university-professor-annual-income-prefecture-gap",
         "wage-vs-living-cost",
         "working-hours-overtime-gap"
       ]
     },
     {
       "surveyId": "waste-management-survey",
-      "rankingCount": 7,
+      "rankingCount": 8,
       "themeKeys": [
         "waste-recycling"
       ],
       "blogSlugs": [
         "final-disposal-site-remaining-capacity-prefecture-gap",
+        "garbage-collection-population-prefecture-gap",
         "garbage-final-disposal-prefecture-gap",
         "garbage-total-output",
         "recycling-rate-gap",
-        "waste-management-recycling-gap"
+        "waste-management-recycling-gap",
+        "waste-recycling-rate-prefecture-gap"
       ]
     },
     {
@@ -4842,6 +5072,7 @@
         "climate"
       ],
       "blogSlugs": [
+        "annual-minimum-relative-humidity-prefecture-gap",
         "annual-precipitation-rainy-season-gap",
         "annual-sunshine-duration-prefecture-gap",
         "extreme-heat-days-prefecture",
@@ -4862,6 +5093,9 @@
         "single-parent-households"
       ],
       "blogSlugs": [
+        "child-abuse-consultation-cases-prefecture-gap",
+        "child-consultation-center-cases-prefecture-gap",
+        "physical-disability-certificates-issued-prefecture-gap",
         "vacant-housing-vs-welfare-commissioner"
       ]
     },
@@ -4882,7 +5116,10 @@
       "themeKeys": [
         "forestry-timber"
       ],
-      "blogSlugs": []
+      "blogSlugs": [
+        "roundwood-sugi-production-volume-prefecture-gap",
+        "sawmill-count-prefecture-gap"
+      ]
     },
     {
       "surveyId": "workers-compensation-annual-report",

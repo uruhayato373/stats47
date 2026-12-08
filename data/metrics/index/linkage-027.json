@@ -8931,6 +8931,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A840101"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020201",
           "filters": {
             "cdCat01": "A840101"
@@ -8940,11 +8947,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020201",
+          "statsDataId": "0000010101",
           "cdCat01": "A840101"
         },
         "derived": false,
-        "configHash": "9388dcb949cd9b12"
+        "configHash": "761ff76129a5742a"
       },
       "dependencies": [],
       "normalizationDependencies": [],

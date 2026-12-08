@@ -900,6 +900,23 @@ jobs:
           npm run estat:ssds-year-format:check
         continue-on-error: false
 
+      - name: 🗾 SSDS Level Coverage Gate
+        run: |
+          # 社会・人口統計体系の市区町村の表を出典にした市区町村だけの指標が、都道府県の表に同じ項目があるのに新しく作られないことを担保。
+          # 市区町村の表だけを見て 530 指標を作り、都道府県ランキング 528 件が作られないまま候補に埋もれていた再発防止 (2026-12-08)。
+          # 対応表: data/estat/ssds-level-links.json (生成: .claude/scripts/estat/enumerate-ssds-indicators.mjs)。基準 (縮小専用): .claude/config/ssds-level-coverage-baseline.json
+          npm run estat:ssds-level:test
+          node .claude/scripts/estat/check-ssds-level-coverage.mjs
+        continue-on-error: false
+
+      - name: 🗾 Municipality Prefecture Ranking Waves
+        run: |
+          # 県名×市区町村ランキングを約 100 指標ずつ出す段階の判定 (解説が揃うまで出さない・28 日の窓が出した後に入るまで判定しない) を担保 (2026-12-08)。
+          # 台帳: data/municipalities/catalog/prefecture-ranking.json。状況は毎週の監査が出す。
+          npm run muni:pref-waves:test
+          node .claude/scripts/municipalities/prefecture-ranking-waves.mjs
+        continue-on-error: false
+
       - name: 🧾 Kakei Ledger Gate
         run: |
           # 家計調査の台帳 (data/estat/kakei-ledger/ledger.json) が今の metric config・採否判断と一致することを担保。

@@ -147,7 +147,12 @@ function loadKeySets() {
       .map((page) => page.key),
   );
   if (!municipalityRanking.size) throw new Error("internal-link-lint: 市区町村ランキング集合が空です");
-  const municipalityPrefectureRanking = new Set(JSON.parse(readRequired(SOURCES.municipalityPrefectureRankingKeys)).keys);
+  // 台帳の段階 (waves) のうち出した段階 (released) の指標だけがページになる (読み込み口 municipality-prefecture-ranking.ts と同じ選び方)
+  const municipalityPrefectureRanking = new Set(
+    JSON.parse(readRequired(SOURCES.municipalityPrefectureRankingKeys))
+      .waves.filter((wave) => wave.status === "released")
+      .flatMap((wave) => wave.keys),
+  );
   if (!municipalityPrefectureRanking.size) {
     throw new Error("internal-link-lint: MUNICIPALITY_PREFECTURE_RANKING_KEYS が空です");
   }

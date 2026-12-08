@@ -23,7 +23,7 @@ import {
  * 既にある出典 (例: NDB オープンデータ) から指標を足すだけで落ち、調査マスタへの登録が済むまで指標を足せなくなるため。
  * 新しい出典 (新しい合成 id) が増えたときは、これまでどおりここで止まる。
  */
-const MAX_SYNTHETIC_SURVEY_IDS = 55;
+const MAX_SYNTHETIC_SURVEY_IDS = 54;
 
 const MASTER_NAME = new Map(
   (surveysMaster as Array<{ id: string; name: string }>).map((s) => [s.id, s.name])

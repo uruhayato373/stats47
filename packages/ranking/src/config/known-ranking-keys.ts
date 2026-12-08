@@ -15,8 +15,8 @@
  * 更新タイミング: ranking item 追加/有効化 + CI generate-ranking-items 実行後。
  *                 必ず git commit してからデプロイ。
  *
- * 最終生成日: 2026-12-07
- * 件数: 2506
+ * 最終生成日: 2026-12-08
+ * 件数: 2507
  */
 export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "abandoned-cultivated-land-area",
@@ -934,6 +934,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "heater-consumption-quantity",
   "heating-cooling-appliances-group-consumption-expenditure",
   "heatstroke-deaths",
+  "heatstroke-deaths-per-100k",
   "heatstroke-emergency-transports",
   "heatstroke-emergency-transports-per-100k",
   "high-school-advancement-rate",
