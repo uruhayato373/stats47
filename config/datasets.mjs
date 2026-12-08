@@ -868,6 +868,7 @@ export const DATASETS = [
   d("estat.candidate-summaries", "data/estat/{name}-candidates-summary.json", "state", "data", "data", "e-Stat 指標候補の件数要約"),
   d("estat.theme-verifications", "data/estat/theme-{name}-verification.json", "state", "data", "data", "e-Stat によるテーマ拡充の検証"),
   d("estat.expansion-queue", "data/estat/expansion-queue.json", "state", "data", "data", "e-Stat 指標拡充の実行キュー"),
+  d("estat.ssds-level-links", "data/estat/ssds-level-links.json", "state", "data", "data", "社会・人口統計体系の市区町村の表の項目と、都道府県の表の同じ項目の対応表 (生成物。enumerate-ssds-indicators.mjs が e-Stat カタログから作る)。市区町村だけの指標に都道府県版の取りこぼしが無いかの検査と、拡充の順番待ちが読む"),
   d("estat.meta-summary", "data/estat/meta-summary.json", "state", "data", "data", "fetch-estat-meta.mjs が必要時に生成するメタ情報の件数要約", { transient: true }),
   d("estat.table-snapshots", "data/estat/table-snapshots.json", "ledger", "data", "data", "e-Stat 全項目を行数上限に応じた深さで分割した値の取得台帳。目録の版・取得日時・ファイル数とmanifestのSHAを保持し、未転送をlocal-onlyで区別する", { schema: "data/estat/table-snapshots.schema.json" }),
   d("estat.table-snapshots-schema", "data/estat/table-snapshots.schema.json", "schema", "data", "data", "e-Stat 値の取得台帳のJSON Schema"),
