@@ -1770,6 +1770,15 @@ updated: 2026-11-01
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 (作り直せる生成物)。理由: 変更は main に入っている
 - **原因を特定 (2026-11-30・sync-snapshots を連続 2 回: run 46369355018・46375768802)**: values.json は送り直していない。2 回とも `[values] 時刻を引き継いだ=2757`、公開 R2 の values.json の Last-Modified は 11-15 のまま (キャッシュを避けた HEAD で確認)。2 回とも約 2,700 件を送っていたのは相関の `app/correlation/by-ranking-key-v2/<key>.json` (約 2,548 件) だった。fingerprint `56fd15b9775a` と出力の hash は 2 回で同じなのに、run.sh の correlation task が `--skip-if-unchanged` を付けずに呼ぶため、毎回作り直して `generatedAt` だけが変わる。08:14 に書き直されたことを HEAD で確認した。**修正 (develop・未反映)**: run.sh の correlation に `--skip-if-unchanged` を付けた (correlation-refresh.yml と同じ判定)。**残り**: main へ反映した後に sync-snapshots を 1 回流し、ログに `⏭️ correlation: 変更なし` が出て、`送信する:` が数十件以下になることを確かめる。確かめたら SKILL.md の push 時間の実測を書き換えて閉じる
 
+### [DEPS-UNZIPPER-ZIPSLIP-01] exceljs が固定する unzipper 0.10.14 の Zip Slip (GHSA-2756-j7rr-9464) で Security Scan が赤
+タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-08] [領域:管理]
+
+- **観測 (2026-12-08)**: PR #1332 の Security Scan が `check-dependency-audit.mjs` の high 2 件 (exceljs・unzipper) で失敗した (run 47996179120)。advisory の公開は 2026-12-07T22:12Z で、それ以前の PR では出ていない。必須チェックではないのでマージは止めない。
+- **再現**: `node .claude/scripts/lib/check-dependency-audit.mjs` / `npm ls exceljs unzipper`
+- **中身**: unzipper <= 0.12.3 が対象で 0.12.4 で修正。直接の依存 (packages/gis・packages/ops) は 0.12.5 で対象外。exceljs 4.4.0 (最新) が unzipper 0.10.14 を固定していて、これだけが残る。exceljs は product-factory の xlsx 生成と ops の KDP レポート・家計分類の読み込みで使う (読み込みは自分たちが取得したファイルだけ)。
+- **選択肢**: (a) package.json の overrides で exceljs の unzipper を 0.12.5 に上げ、xlsx の読み書きのテスト (product-factory・ops の measurement) を回す (b) exceljs の上流の修正を待ち、その間は runtime 依存なので例外に載せられない (Security Scan は赤のまま)。
+- **完了条件**: Security Scan が develop→main の PR で緑。
+
 ### [DEPS-PICOMATCH-REDOS-01] picomatch の ReDoS (GHSA-fc5q-39xc-vjpf) で Security Scan が全 PR で赤になっている
 タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-11-18] [領域:管理]
 
