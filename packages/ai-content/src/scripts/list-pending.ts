@@ -8,8 +8,9 @@ import "dotenv/config";
  *
  * 判定:
  *   - missing    : app/ranking/<key>/ai-content.json が R2 に存在しない
- *   - incomplete : 存在するが faq / regionalAnalysis / insights / prefectureCommentary のいずれかが空
- *   - complete   : 4 フィールドすべて埋まっている (件数整合・品質は audit-ai-content.mjs が担当)
+ *   - incomplete : 存在するが faq / regionalAnalysis / insights のいずれかが空
+ *   - complete   : 3 フィールドすべて埋まっている (件数整合・品質は audit-ai-content.mjs が担当)
+ *   県別解説 (prefectureCommentary) はサイトに表示していないので 2026-12-08 から生成せず、判定にも使わない
  *
  * これは「次に何を生成すべきか」のワークリスト。生成は generate-parallel.ts またはエージェント、
  * 生成後の品質ゲートは audit-ai-content.mjs が担う。
@@ -48,7 +49,6 @@ function classify(row: AiContentSnapshotRow | null): {
   if (!row.faq) empty.push("faq");
   if (!row.regionalAnalysis) empty.push("regionalAnalysis");
   if (!row.insights) empty.push("insights");
-  if (!row.prefectureCommentary) empty.push("prefectureCommentary");
   return {
     status: empty.length === 0 ? "complete" : "incomplete",
     emptyFields: empty,

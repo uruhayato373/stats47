@@ -1,13 +1,8 @@
 /**
  * Gemini API の structured output に渡す JSON Schema。
  *
- * JSON の構文と FAQ の件数を API 応答時点で固定する。県別解説の件数・順位・値と、意味・数値の正しさは
- * audit-ai-content.mjs が別に判定する (件数の不一致は blocker)。
- *
- * 県別解説の配列に件数 (minItems/maxItems) と順位の範囲 (minimum/maximum) を付けると、47 件の key だけが
- * HTTP 400 で落ちた (gemini-3.5-flash-lite・2026-11-10〜11-22 の日次。26・38・39 件の key は生成できた)。
- * [仮説] 制約付きの配列が長いと structured output の schema が受け付けられない。400 の本文は
- * 2026-11-22 から GeminiTextError の detail に残るので、次の run のログで確かめる。
+ * JSON の構文と FAQ の件数を API 応答時点で固定する。意味・数値の正しさは audit-ai-content.mjs が別に判定する。
+ * 県別解説 (prefectureCommentary) はサイトに表示していないので生成しない (2026-12-08 オーナー決定)。
  */
 
 export type GeminiJsonSchema = Record<string, unknown>;
@@ -44,28 +39,8 @@ export function buildAiContentResponseSchema(): GeminiJsonSchema {
       },
       regionalAnalysis: { type: "string" },
       insights: { type: "string" },
-      prefectureCommentary: {
-        type: "object",
-        additionalProperties: false,
-        properties: {
-          items: {
-            type: "array",
-            items: {
-              type: "object",
-              additionalProperties: false,
-              properties: {
-                // 地域コード・順位・値は書かせない。fillPrefectureFacts が観測値から足す (2026-12-08 出力トークンの節約)
-                areaName: { type: "string" },
-                commentary: { type: "string" },
-              },
-              required: ["areaName", "commentary"],
-            },
-          },
-        },
-        required: ["items"],
-      },
     },
-    required: ["faq", "regionalAnalysis", "insights", "prefectureCommentary"],
+    required: ["faq", "regionalAnalysis", "insights"],
   };
 }
 
@@ -83,7 +58,7 @@ export const GEMINI_CRITIC_RESPONSE_SCHEMA: GeminiJsonSchema = {
         properties: {
           section: {
             type: "string",
-            enum: ["faq", "regionalAnalysis", "insights", "prefectureCommentary", "overall"],
+            enum: ["faq", "regionalAnalysis", "insights", "overall"],
           },
           severity: { type: "string", enum: ["BLOCK", "MAJOR", "MINOR"] },
           message: { type: "string" },

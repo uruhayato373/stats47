@@ -1,18 +1,17 @@
 /**
  * 意味レビュー (critic) が REVISE を返したとき、指摘のあった節だけを書き直させる (2026-12-08)。
  *
- * なぜ要るか: 以前は指摘が 1 節でも JSON 全体を再生成していた。出力の約 8 割は 47 県の県別解説
- * (prefectureCommentary) で、出力は費用の約 6 割を占める (history.csv の 12-08 の 8 run・147 指標で
- * 作成の呼び出しは 1 指標あたり 1.44 回)。指摘が要約・FAQ だけなら県別解説を書き直す必要は無い。
+ * なぜ要るか: 以前は指摘が 1 節でも JSON 全体を再生成していた。出力は費用の約 6 割を占め
+ * (history.csv の 12-08 の 8 run・147 指標で作成の呼び出しは 1 指標あたり 1.44 回)、指摘の無い節を書き直す必要は無い。
  *
  * 約束:
  *   - MINOR は書き直しの対象にしない (従来の criticRevisionPrompt と同じ)
- *   - 指摘が "overall" を含む、または 4 節すべてにかかるときは全体を作り直す (どこを直すか決められない)
+ *   - 指摘が "overall" を含む、または全節にかかるときは全体を作り直す (どこを直すか決められない)
  *   - 書き直した節は残した節と合わせてから、監査と意味レビューを最初から通す (ゲートは緩めない)
  */
 import type { GeminiJsonSchema } from "./gemini-content-schemas";
 
-export const REVISABLE_SECTIONS = ["faq", "regionalAnalysis", "insights", "prefectureCommentary"] as const;
+export const REVISABLE_SECTIONS = ["faq", "regionalAnalysis", "insights"] as const;
 export type RevisableSection = (typeof REVISABLE_SECTIONS)[number];
 
 export type CriticIssue = { section: string; severity: string; message: string };
@@ -44,8 +43,7 @@ export function buildFullRevisionPrompt(originalPrompt: string, issues: CriticIs
 }
 
 /**
- * 指摘のあった節だけを書き直させる指示。残す節のうち短いもの (県別解説以外) は、重複を避けるために参考として渡す。
- * 県別解説は 47 件で長く、ほかの節はそれを参照しないので渡さない。
+ * 指摘のあった節だけを書き直させる指示。残す節は、重複を避けるために参考として渡す。
  */
 export function buildSectionRevisionPrompt(
   originalPrompt: string,
@@ -53,7 +51,7 @@ export function buildSectionRevisionPrompt(
   sections: RevisableSection[],
   previous: Record<string, unknown>,
 ): string {
-  const kept = REVISABLE_SECTIONS.filter((section) => !sections.includes(section) && section !== "prefectureCommentary");
+  const kept = REVISABLE_SECTIONS.filter((section) => !sections.includes(section));
   const reference = kept.length
     ? `\n\n## そのまま使う節 (参考。書き直さない・返さない)\n\n${JSON.stringify(
         Object.fromEntries(kept.map((section) => [section, previous[section]])),

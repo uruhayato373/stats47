@@ -30,6 +30,14 @@ test("pref-countは実データ件数と生成件数が違えば警告する", (
   assert.equal(result.warns.some((finding) => finding.code === "pref-count"), true);
 });
 
+// 県別解説はサイトに表示していないので 2026-12-08 から生成しない。空でも公開を止めない
+test("県別解説が無い行は県別解説の検査で止めない", () => {
+  const row = rowWithCommentary(0);
+  delete row.prefectureCommentary;
+  const result = auditRow(row);
+  assert.equal(result.blockers.some((f) => /pref/.test(f.code)), false);
+});
+
 function rowWithWording(text) {
   const row = rowWithCommentary(47);
   row.prefectureCommentary = {

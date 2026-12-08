@@ -20,7 +20,7 @@ import { R2_PUBLIC_ORIGIN, RANKING_R2_PREFIX } from "../../../packages/r2-storag
  * 判定:
  *   - missing      : ai-content.json が R2 に無い → needs-regen
  *   - blocker      : ある が auditRow で blocker>0 (旧プロンプト由来の括弧数値等) → needs-regen
- *   - incomplete   : 4フィールドのいずれか欠落 (auditRow が missing-insights / missing-pref-commentary 等で blocker) → needs-regen
+ *   - incomplete   : 必須フィールドの欠落 (auditRow が missing-insights 等で blocker) → needs-regen。県別解説は 2026-12-08 から生成しないので数えない
  *   - stale-year   : auditRow.ok だが解説の yearCode が values.json の最新年と違う → needs-regen
  *                    (新しい年が取り込まれたあとも古い年を語り続けないため。lib/year-freshness.mjs)
  *   - done         : ある かつ auditRow.ok (blocker 0) かつ解説の年が最新年
@@ -233,7 +233,7 @@ function classify(key, gsc, fetched) {
   }
   const codes = audit.blockers.map((b) => b.code);
   // incomplete (フィールド欠落) と blocker (内容違反) を reason で区別
-  const incompleteCodes = ["missing-insights", "missing-pref-commentary", "faq-parse", "pref-parse", "no-content"];
+  const incompleteCodes = ["missing-insights", "faq-parse", "pref-parse", "no-content"];
   const isIncomplete = codes.some((c) => incompleteCodes.includes(c));
   return {
     ...base,

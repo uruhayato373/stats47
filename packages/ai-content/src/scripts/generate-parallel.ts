@@ -90,13 +90,6 @@ import {
 } from "../services/claude-cli-output";
 import { NotebookLmError, askNotebookLm } from "../services/notebooklm-text-client";
 import { fixNationalAverageWording } from "../services/national-average-fix";
-import { fillPrefectureFacts } from "../services/prefecture-facts-fill";
-import {
-  applyCommentaryTemplate,
-  commentaryForCritic,
-  selectCommentaryTargets,
-  stripTemplateMarkers,
-} from "../services/prefecture-commentary-template";
 import {
   buildFullRevisionPrompt,
   buildSectionRevisionPrompt,
@@ -609,16 +602,8 @@ async function processOne(
   let lastRow: AiContentSnapshotRow | null = null;
   let lastIssues: Array<{ section: string; severity: string; message: string }> = [];
   try {
-    // 県別解説は上位・下位の注目県だけを AI に書かせ、残りは観測値から定型文で作る (services/prefecture-commentary-template.ts)
     const input = await buildRankingContentInput(rankingKey, opts.areaType);
-    const built = input
-      ? {
-          meta: input,
-          prompt: buildRankingContentPrompt(input.input, {
-            commentaryTargets: selectCommentaryTargets(input.input.allPrefectures),
-          }),
-        }
-      : null;
+    const built = input ? { meta: input, prompt: buildRankingContentPrompt(input.input) } : null;
     if (!built) {
       process.stdout.write(`[SKIP] ${rankingKey}: 入力なし (item/観測値が R2 に無い)\n`);
       counters.skip++;
@@ -662,7 +647,6 @@ async function processOne(
         faq?: unknown;
         regionalAnalysis?: string;
         insights?: string;
-        prefectureCommentary?: unknown;
       };
       try {
         parsed = JSON.parse(stripped);
@@ -686,15 +670,6 @@ async function processOne(
         }
         parsed = merged;
       }
-      {
-        const templated = applyCommentaryTemplate(parsed, meta.input.allPrefectures, meta.input.average, meta.input.averageLabel ?? `${meta.input.totalCount}都道府県の単純平均`);
-        if (templated.missing.length > 0) {
-          process.stdout.write(
-            `[TEMPLATE] ${rankingKey}: AI が書き漏らした注目県 ${templated.missing.length} 件 (${templated.missing.join("・")}) を定型文で埋めた\n`,
-          );
-        }
-        parsed = templated.parsed;
-      }
       // プロンプトの呼び名に反して書かれた「全国平均」を、文が崩れない箇所だけ置き換える (監査の前)
       const fixed = fixNationalAverageWording(parsed, meta.input.averageLabel ?? `${meta.input.totalCount}都道府県の単純平均`);
       if (fixed.replaced > 0) {
@@ -704,15 +679,6 @@ async function processOne(
         );
       }
       parsed = fixed.parsed;
-      // 県別解説の地域コード・順位・値は LLM に書かせず、観測値から県名で引いて埋める (監査の前)
-      const facts = fillPrefectureFacts(parsed, meta.input.allPrefectures);
-      if (facts.unmatched.length > 0) {
-        process.stdout.write(
-          `[FILL] ${rankingKey}: 観測値に無い県名 ${facts.unmatched.length} 件 (${facts.unmatched.slice(0, 3).join("・")}) は監査へ\n`,
-        );
-      }
-      parsed = facts.parsed;
-
       const now = new Date().toISOString();
       const row: AiContentSnapshotRow = {
         rankingKey,
@@ -720,9 +686,8 @@ async function processOne(
         faq: parsed.faq ? JSON.stringify(parsed.faq) : null,
         regionalAnalysis: parsed.regionalAnalysis ?? null,
         insights: parsed.insights ?? null,
-        prefectureCommentary: parsed.prefectureCommentary
-          ? JSON.stringify(stripTemplateMarkers(parsed).prefectureCommentary)
-          : null,
+        // 県別解説はサイトに表示していないので生成しない (2026-12-08 オーナー決定)
+        prefectureCommentary: null,
         createdAt: now,
         updatedAt: now,
       };
@@ -749,7 +714,8 @@ async function processOne(
       if (opts.critic === "gemini-api") {
         reviewed = await reviewAiContentWithGemini({
           rankingKey,
-          candidate: commentaryForCritic(parsed),
+          candidate: parsed,
+          observed: meta.input.allPrefectures,
           apiKey: process.env.GEMINI_API_KEY ?? "",
           model: resolveTextModel(),
           maxAttempts: 1,
@@ -759,7 +725,7 @@ async function processOne(
         // author の費用が無駄になる (2026-09-05 実測)。出力 ~600 トークンなので 2 ターン化の追加は ≈$0.02。
         const called = await callCli(
           opts.critic,
-          buildGeminiCriticPrompt(rankingKey, commentaryForCritic(parsed)),
+          buildGeminiCriticPrompt(rankingKey, parsed, meta.input.allPrefectures),
           GEMINI_CRITIC_RESPONSE_SCHEMA,
           "critic",
           true,
@@ -889,8 +855,7 @@ async function collectPendingKeys(opts: Options): Promise<string[]> {
           row &&
           row.faq &&
           row.regionalAnalysis &&
-          row.insights &&
-          row.prefectureCommentary;
+          row.insights;
         return complete ? null : k;
       }),
     );
