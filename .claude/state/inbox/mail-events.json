@@ -1,8 +1,18 @@
 {
   "schemaVersion": 1,
   "description": "obsidian の mail-triage（毎日 cron）がメールから拾ったイベント。売上の正本ではない——正本は各リポのスクレイパーが取るログ。辞書は obsidian .claude/mail-rules.json",
-  "updatedAt": "2026-12-04T11:14:49.271Z",
+  "updatedAt": "2026-12-08T07:51:35.430Z",
   "events": [
+    {
+      "id": "1a2530ed83f1e77a",
+      "receivedAt": "2026-12-08T00:30:11.000Z",
+      "account": "kazu",
+      "kind": "search-console-monthly",
+      "label": "Search Console 月次レポート",
+      "month": "11",
+      "clicks": "18.2K",
+      "impressions": "628K"
+    },
     {
       "id": "1a2407f1c874314c",
       "receivedAt": "2026-12-04T10:00:01.000Z",
