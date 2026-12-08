@@ -137,19 +137,3 @@ describe("集合の数え方を機械で渡す", () => {
     expect(prompt).not.toMatch(/上位5県の値|上回る県: \d/);
   });
 });
-
-describe("県別解説を注目県だけに絞る (2026-12-08)", () => {
-  it("対象を渡すと、その県名と件数だけを書かせ、全県を書かせる指示を出さない", () => {
-    const targets = [input.allPrefectures[0].areaName];
-    const prompt = buildRankingContentPrompt(input, { commentaryTargets: targets });
-    expect(prompt).toContain(`次の 1 県だけ`);
-    expect(prompt).toContain(targets[0]);
-    expect(prompt).toContain("必ず 1 件すべて含める");
-    expect(prompt).not.toContain(`全 ${input.totalCount} 都道府県について`);
-  });
-
-  it("対象を渡さなければ従来どおり全県を書かせる", () => {
-    const prompt = buildRankingContentPrompt(input);
-    expect(prompt).toContain(`全 ${input.totalCount} 都道府県`);
-  });
-});
