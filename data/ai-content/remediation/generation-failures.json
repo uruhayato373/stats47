@@ -50,22 +50,52 @@
       "firstFailedAt": "2026-11-12"
     },
     "census-population-change-5y": {
-      "failCount": 3,
-      "lastReason": "gemini-daily",
-      "lastFailedAt": "2026-12-07",
+      "failCount": 5,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-08",
       "firstFailedAt": "2026-12-05"
     },
-    "consumer-price-difference-index-food": {
+    "mens-jacket-consumption-quantity": {
       "failCount": 2,
       "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-07",
+      "lastFailedAt": "2026-12-08",
       "firstFailedAt": "2026-12-07"
     },
-    "dress-shirt-consumption-quantity": {
+    "vocational-school-consumption-expenditure": {
       "failCount": 2,
       "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-07",
+      "lastFailedAt": "2026-12-08",
       "firstFailedAt": "2026-12-07"
+    },
+    "tissue-toilet-paper-group-consumption-expenditure": {
+      "failCount": 2,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-08",
+      "firstFailedAt": "2026-12-07"
+    },
+    "furniture-household-goods-budget-share-kakei": {
+      "failCount": 2,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-08",
+      "firstFailedAt": "2026-12-08"
+    },
+    "national-assessment-elementary-mathematics-correct-rate": {
+      "failCount": 2,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-08",
+      "firstFailedAt": "2026-12-08"
+    },
+    "natural-disaster-partially-damaged-houses": {
+      "failCount": 2,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-08",
+      "firstFailedAt": "2026-12-08"
+    },
+    "national-assessment-elementary-japanese-correct-rate": {
+      "failCount": 2,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-08",
+      "firstFailedAt": "2026-12-08"
     }
   }
 }
