@@ -1,8 +1,7 @@
 import { describe, expect, it } from "vitest";
 
-import { buildMetricRows } from "@/lib/reference-metrics";
+import { buildMetricRows, type MetricRow } from "@/lib/reference-metrics";
 import { aiLabel, aiPending, buildRankingRows, remediationRows, summarizeRankings, isMunicipalityOnly, prefectureStatus, type AiEntry } from "@/lib/ranking-board";
-import type { MetricRow } from "@/lib/reference-metrics";
 
 /**
  * ランキング管理画面が守る意図:
