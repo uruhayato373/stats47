@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "山形県の2024年の人口増減率は人口千人あたり-14.9で、47都道府県中43位と下位です。自然増減率も人口千人あたり-12で43位でした。2021年はそれぞれ-12.3、-9.4で、どちらも2024年の方が低い値です。2025年の総人口は99.2万人で36位となり、1975年の122万人を下回っています。2023年の出生数は5,151人で38位、合計特殊出生率は1.22で33位です。1980年は出生数1.7万人、合計特殊出生率1.93でした。",
+  "faq": [
+    {
+      "question": "山形県の人口増減率は全国で何位？",
+      "answer": "2024年の山形県の人口増減率は人口千人あたり-14.9で、47都道府県中43位です。2021年は-12.3でした。"
+    },
+    {
+      "question": "山形県の総人口は全国で何位？",
+      "answer": "2025年の山形県の総人口は99.2万人で、47都道府県中36位です。1975年は122万人でした。"
+    },
+    {
+      "question": "山形県の合計特殊出生率は全国で何位？",
+      "answer": "2023年の山形県の合計特殊出生率は1.22で、47都道府県中33位です。1980年は1.93でした。"
+    },
+    {
+      "question": "山形県の出生数は全国で何位？",
+      "answer": "2023年の山形県の出生数は5,151人で、47都道府県中38位です。1980年は1.7万人でした。"
+    }
+  ]
+}

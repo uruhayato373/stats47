@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "宮崎県で全国の中でも目立つのは、合計特殊出生率と年少人口の水準です。2023年の合計特殊出生率は1.49で、47都道府県中2位でした。2022年の年少人口指数は15〜64歳100人に対して24.1人で、こちらも2位です。一方、高齢世帯の形も目立ちます。2020年の高齢単独世帯は一般世帯に対して15.08%で5位、高齢夫婦のみの世帯の割合は14.82%で5位でした。2025年の高齢化率は34.53%で16位であり、2005年の23.5%から上がっています。",
+  "faq": [
+    {
+      "question": "宮崎県の合計特殊出生率は全国で何位？",
+      "answer": "2023年の宮崎県の合計特殊出生率は1.49で、47都道府県中2位です。1980年は1.93でした。"
+    },
+    {
+      "question": "宮崎県の高齢化率は全国で何位？",
+      "answer": "2025年の宮崎県の高齢化率は34.53%で、47都道府県中16位です。2005年は23.5%でしたので、最新の値のほうが高くなっています。"
+    },
+    {
+      "question": "宮崎県の高齢単独世帯は全国で何位？",
+      "answer": "2020年の宮崎県の高齢単独世帯は、一般世帯に対して15.08%で、47都道府県中5位です。1980年は3.8%でした。"
+    },
+    {
+      "question": "宮崎県の婚姻率は全国で何位？",
+      "answer": "2022年の宮崎県の婚姻率は人口千人あたり3.62件で、47都道府県中26位です。1975年は人口千人あたり7.89件でした。"
+    }
+  ]
+}

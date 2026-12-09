@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "群馬県の製造業は、付加価値額が2024年に3.5兆円で47都道府県中10位、従業者数が2025年に21.7万人で10位と、上位に位置します。出荷額は2024年に10.4兆円で12位です。出荷額は1975年の1.9兆円から2024年の10.4兆円になりました。事業所数は2025年に5,505事業所で15位です。従業者1人当たりの出荷額等は2023年に4,590万円で19位で、1975年の921万円と比べて金額が大きくなっています。",
+  "faq": [
+    {
+      "question": "群馬県の製造業の出荷額は全国で何位？",
+      "answer": "群馬県の製造業の出荷額は2024年に10.4兆円で、47都道府県中12位です。1975年は1.9兆円でした。"
+    },
+    {
+      "question": "群馬県の製造業の付加価値額は全国で何位？",
+      "answer": "群馬県の製造業の付加価値額は2024年に3.5兆円で、47都道府県中10位です。2000年は2.9兆円でした。"
+    },
+    {
+      "question": "群馬県の製造業の従業者数と事業所数は全国で何位？",
+      "answer": "群馬県の製造業の従業者数は2025年に21.7万人で10位、事業所数は5,505事業所で15位です。従業者数は1975年に20.8万人でした。"
+    },
+    {
+      "question": "群馬県の食料品製造業の出荷額等は全国で何位？",
+      "answer": "群馬県の食料品製造業の出荷額等は2023年（2024年調査・再集計参考値）で9,691億円、47都道府県中11位です。事業所数は523事業所で17位、従業者数は2.9万人で13位です。"
+    }
+  ]
+}

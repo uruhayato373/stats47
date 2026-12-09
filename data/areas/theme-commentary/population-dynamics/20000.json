@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "長野県の15〜24歳の県間転入超過数は2025年に-4,197人で、47都道府県中39位でした。2020年の-4,362人からほぼ同じ水準の転出超過が続いています。一方、25〜34歳の県間転入超過数は2025年に-434人で15位です。2020年は83人でした。総人口は2025年に195万人で16位、1975年の202万人から減りました。合計特殊出生率は2023年に1.34で16位で、1980年の1.89より低くなっています。2024年の自然増減率は-9.1‰で27位でした。",
+  "faq": [
+    {
+      "question": "長野県の総人口は全国で何位？",
+      "answer": "長野県の総人口は2025年に195万人で、47都道府県中16位です。1975年は202万人で、最新の値のほうが少なくなっています。"
+    },
+    {
+      "question": "長野県の合計特殊出生率は全国で何位？",
+      "answer": "長野県の合計特殊出生率は2023年に1.34で、47都道府県中16位です。1980年は1.89でした。最新の値は、最初の年より低くなっています。"
+    },
+    {
+      "question": "長野県の15〜24歳の県間転入超過数は全国で何位？",
+      "answer": "長野県の15〜24歳の県間転入超過数は2025年に-4,197人で、47都道府県中39位です。2020年は-4,362人で、転出が転入を上回る状態が続いています。"
+    },
+    {
+      "question": "長野県の自然増減率は全国で何位？",
+      "answer": "長野県の自然増減率は2024年に-9.1‰で、47都道府県中27位です。2021年は-6.6‰でした。人口増減率は2024年に-8.4‰で23位です。"
+    }
+  ]
+}

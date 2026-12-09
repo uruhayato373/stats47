@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "兵庫県の総人口は2025年時点で532万人で、47都道府県中7位です。1975年の499万人から532万人になりました。15〜24歳の県間転入超過数は2025年に-4,423人で、47都道府県中41位と下位です。一方、25〜34歳は180人で9位、2020年の-3,153人から転入超過に変わりました。合計特殊出生率は2023年に1.29で25位、1980年の1.76より低くなっています。2024年の自然増減率は人口千人あたり-6.7人で10位です。",
+  "faq": [
+    {
+      "question": "兵庫県の総人口は全国で何位？",
+      "answer": "兵庫県の総人口は2025年時点で532万人で、47都道府県中7位です。1975年は499万人でした。"
+    },
+    {
+      "question": "兵庫県の合計特殊出生率は全国で何位？",
+      "answer": "兵庫県の合計特殊出生率は2023年に1.29で、47都道府県中25位です。1980年は1.76で、それより低くなっています。"
+    },
+    {
+      "question": "兵庫県の若者の県間転入超過数は全国で何位？",
+      "answer": "2025年の15〜24歳の県間転入超過数は-4,423人で、47都道府県中41位です。25〜34歳は180人で9位で、2020年の-3,153人から転入超過になりました。"
+    },
+    {
+      "question": "兵庫県の自然増減率は全国で何位？",
+      "answer": "兵庫県の自然増減率は2024年に人口千人あたり-6.7人で、47都道府県中10位です。2021年は人口千人あたり-4.9人でした。"
+    }
+  ]
+}

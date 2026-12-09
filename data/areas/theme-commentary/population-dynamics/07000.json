@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "福島県の15〜24歳の県間転入超過数は2025年に-4,897人で、47都道府県中45位と下位です。2020年は-5,102人でした。25〜34歳の県間転入超過数も2025年は-1,555人で39位です。人口増減率は2024年に-13.5‰で41位、2021年の-11.6‰から下がっています。総人口は2025年に171万人で21位で、1975年の197万人より少なくなっています。",
+  "faq": [
+    {
+      "question": "福島県の人口増減率は全国で何位？",
+      "answer": "福島県の人口増減率は2024年に-13.5‰で、47都道府県中41位です。2021年は-11.6‰でした。自然増減率は2024年に-10.8‰で38位です。"
+    },
+    {
+      "question": "福島県の合計特殊出生率は全国で何位？",
+      "answer": "福島県の合計特殊出生率は2023年に1.21で、47都道府県中35位です。1980年は1.99でした。2023年の出生数は9,019人で26位です。"
+    },
+    {
+      "question": "福島県の若い世代の県間転入超過数は？",
+      "answer": "2025年の15〜24歳の県間転入超過数は-4,897人で45位、25〜34歳は-1,555人で39位です。2020年はそれぞれ-5,102人、-1,222人でした。"
+    },
+    {
+      "question": "福島県の総人口は全国で何位？",
+      "answer": "福島県の総人口は2025年に171万人で、47都道府県中21位です。1975年は197万人でした。"
+    }
+  ]
+}

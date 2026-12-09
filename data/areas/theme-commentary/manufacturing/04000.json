@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮城県の製造業は、食料品製造業が目立ちます。食料品製造業の事業所数は2024年6月1日現在689事業所で47都道府県中12位、従業者数は2.8万人で14位です。出荷額等は2023年（2024年調査・再集計参考値）で7,587億円、15位でした。従業者1人当たりの出荷額等は2023年に4,701万円で18位です。製造業全体の出荷額は2024年に5.8兆円で22位、従業者数は2025年に11.3万人で24位となっています。",
+  "faq": [
+    {
+      "question": "宮城県の製造業の出荷額は全国で何位？",
+      "answer": "宮城県の製造業の出荷額は2024年に5.8兆円で、47都道府県中22位です。1975年は1.2兆円でした。"
+    },
+    {
+      "question": "宮城県の食料品製造業は全国で何位？",
+      "answer": "宮城県の食料品製造業は、事業所数689事業所が12位、従業者数2.8万人が14位です。出荷額等は7,587億円で15位です。事業所数と従業者数は2024年6月1日現在の値です。"
+    },
+    {
+      "question": "宮城県の製造業の従業者数は全国で何位？",
+      "answer": "宮城県の製造業の従業者数は2025年に11.3万人で、47都道府県中24位です。1975年は12.7万人でした。事業所数は3,013事業所で、こちらも24位です。"
+    },
+    {
+      "question": "宮城県の製造業の従業者1人当たりの出荷額等は全国で何位？",
+      "answer": "宮城県の製造業の従業者1人当たりの出荷額等は2023年に4,701万円で、47都道府県中18位です。1975年は938万円でした。"
+    }
+  ]
+}

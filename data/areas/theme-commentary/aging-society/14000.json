@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "神奈川県の少子高齢化では、婚姻率が人口千人あたり4.35件（2022年）で47都道府県中5位と上位にあります。一方、65歳以上世帯割合は35.57％（2020年）で45位、高齢化率は26.14％（2025年）で44位と、いずれも低い側です。合計特殊出生率は1.13（2023年）で42位です。高齢化率は2005年の16.8％から2025年の26.14％になりました。",
+  "faq": [
+    {
+      "question": "神奈川県の高齢化率は全国で何位？",
+      "answer": "神奈川県の高齢化率は2025年に26.14％で、47都道府県中44位です。2005年は16.8％でした。全国では低いほうに入ります。"
+    },
+    {
+      "question": "神奈川県の合計特殊出生率は全国で何位？",
+      "answer": "神奈川県の合計特殊出生率は2023年に1.13で、47都道府県中42位です。1980年は1.7でした。"
+    },
+    {
+      "question": "神奈川県の婚姻率は全国で何位？",
+      "answer": "神奈川県の婚姻率は2022年に人口千人あたり4.35件で、47都道府県中5位です。1975年は人口千人あたり9.38件でした。"
+    },
+    {
+      "question": "神奈川県の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "神奈川県の高齢者の一人暮らしの割合は2020年に19.9％で、47都道府県中14位です。1980年は7.2％でした。"
+    }
+  ]
+}

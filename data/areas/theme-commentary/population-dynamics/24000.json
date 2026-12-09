@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "三重県の2025年の総人口は169万人で、47都道府県中22位です。1975年は163万人でした。25〜34歳の県間転入超過数は2025年に-1,762人で、47都道府県中41位と下位にあたり、2020年の-1,180人から転出超過が広がっています。15〜24歳の県間転入超過数は2025年に-3,205人で31位です。2024年の人口増減率は人口千人あたり-9.4で28位、自然増減率は人口千人あたり-8.5で22位でした。2023年の合計特殊出生率は1.29で25位です。",
+  "faq": [
+    {
+      "question": "三重県の人口は全国で何位？",
+      "answer": "三重県の2025年の総人口は169万人で、47都道府県中22位です。最初の年である1975年は163万人でした。"
+    },
+    {
+      "question": "三重県の合計特殊出生率は全国で何位？",
+      "answer": "三重県の2023年の合計特殊出生率は1.29で、47都道府県中25位です。1980年は1.82でした。同じ2023年の出生数は9,524人で24位です。"
+    },
+    {
+      "question": "三重県の25〜34歳の転入超過数は全国で何位？",
+      "answer": "三重県の2025年の25〜34歳の県間転入超過数は-1,762人で、47都道府県中41位です。2020年は-1,180人でした。"
+    },
+    {
+      "question": "三重県の人口増減率と自然増減率は全国で何位？",
+      "answer": "三重県の2024年の人口増減率は人口千人あたり-9.4で、47都道府県中28位です。自然増減率は人口千人あたり-8.5で22位です。2021年はそれぞれ-8.2と-5.8でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "青森県の高齢化率は2025年に36.44%で、47都道府県中3位と最も高い側にあります。2005年の22.7%から上がりました。65歳以上世帯割合は2020年に51.49%で5位です。一方、婚姻率は2022年に人口千人あたり3.04件で45位、年少人口指数は2022年に15〜64歳100人に対して18.6人で43位と、低い側に位置します。合計特殊出生率は2023年に1.23で31位です。1980年の1.85から下がりました。",
+  "faq": [
+    {
+      "question": "青森県の高齢化率は全国で何位？",
+      "answer": "青森県の高齢化率は2025年に36.44%で、47都道府県中3位です。大きい順で上位にあたり、全国でも高齢化率が高い県の一つです。2005年は22.7%でした。"
+    },
+    {
+      "question": "青森県の合計特殊出生率は全国で何位？",
+      "answer": "青森県の合計特殊出生率は2023年に1.23で、47都道府県中31位です。1980年は1.85でした。2023年の値はそれより低くなっています。"
+    },
+    {
+      "question": "青森県の婚姻率は全国で何位？",
+      "answer": "青森県の婚姻率は2022年に人口千人あたり3.04件で、47都道府県中45位です。最も低い側にあたります。1975年は人口千人あたり7.96件でした。"
+    },
+    {
+      "question": "青森県の高齢単独世帯の割合は全国で何位？",
+      "answer": "青森県の高齢単独世帯は2020年に一般世帯の14.08%で、47都道府県中11位です。1980年は1.9%でした。高齢者の一人暮らしの割合は2020年に17.4%で21位です。"
+    }
+  ]
+}

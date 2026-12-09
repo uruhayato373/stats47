@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "石川県の合計特殊出生率は2023年で1.34で、47都道府県中16位です。1980年は1.87でした。自然増減率は2024年に-8‰で15位、15〜24歳の県間転入超過数は2025年に-1,773人で17位と、いずれも中位より上に位置します。一方、人口増減率は2024年に-10‰で30位、出生数は2023年に6,757人で31位です。総人口は2025年に109万人で33位で、1975年は107万人でした。",
+  "faq": [
+    {
+      "question": "石川県の合計特殊出生率は全国で何位？",
+      "answer": "石川県の合計特殊出生率は2023年で1.34で、47都道府県中16位です。1980年は1.87でした。"
+    },
+    {
+      "question": "石川県の総人口は全国で何位？",
+      "answer": "石川県の総人口は2025年で109万人で、47都道府県中33位です。1975年は107万人でした。"
+    },
+    {
+      "question": "石川県の人口増減率は全国で何位？",
+      "answer": "石川県の人口増減率は2024年で-10‰で、47都道府県中30位です。2021年は-6.5‰でした。"
+    },
+    {
+      "question": "石川県の15〜24歳の県間転入超過数は全国で何位？",
+      "answer": "石川県の15〜24歳の県間転入超過数は2025年で-1,773人で、47都道府県中17位です。2020年は-1,302人でした。"
+    }
+  ]
+}

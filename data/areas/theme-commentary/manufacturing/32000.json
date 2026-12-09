@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "島根県の製造業は、全国の中で規模が小さい側に位置します。食料品製造業の出荷額等は2023年（2024年調査・再集計参考値）で812億円、47都道府県中46位です。食料品製造業の従業者数は2024年6月1日現在で5,057人、45位でした。出荷額は2024年に1.4兆円、付加価値額は4,406億円で、ともに44位です。事業所数は2025年に1,169事業所で44位、従業者1人当たりの出荷額等は2023年に3,280万円で38位です。",
+  "faq": [
+    {
+      "question": "島根県の製造業の出荷額は全国で何位？",
+      "answer": "島根県の製造業の出荷額は2024年に1.4兆円で、47都道府県中44位です。1975年は3,335億円でした。"
+    },
+    {
+      "question": "島根県の製造業の事業所数と従業者数は全国で何位？",
+      "answer": "2025年の事業所数は1,169事業所、従業者数は4万人で、どちらも47都道府県中44位です。1975年は事業所数が3,526事業所、従業者数が6.1万人でした。"
+    },
+    {
+      "question": "島根県の食料品製造業は全国で何位？",
+      "answer": "食料品製造業の出荷額等は812億円で46位、従業者数は5,057人で45位、事業所数は240事業所で41位です。出荷額等は2023年（2024年調査・再集計参考値）、事業所数と従業者数は2024年6月1日現在の値です。"
+    },
+    {
+      "question": "島根県の製造業の従業者1人当たりの出荷額等は全国で何位？",
+      "answer": "2023年の従業者1人当たりの出荷額等は3,280万円で、47都道府県中38位です。1975年は543万円でした。"
+    }
+  ]
+}

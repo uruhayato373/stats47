@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "岡山県の25〜34歳の県間転入超過数は2025年に-1,975人で、47都道府県中42位と下位です。15〜24歳の県間転入超過数も-3,525人で35位でした。一方、自然増減率は2024年に人口千人あたり-7.9で14位、出生数は2023年に1.2万人で16位です。合計特殊出生率は2023年に1.32で20位で、1980年の1.86から下がりました。総人口は2025年に181万人で20位です。",
+  "faq": [
+    {
+      "question": "岡山県の25〜34歳の県間転入超過数は全国で何位？",
+      "answer": "2025年の岡山県の25〜34歳の県間転入超過数は-1,975人で、47都道府県中42位です。2020年は-875人でした。"
+    },
+    {
+      "question": "岡山県の合計特殊出生率は全国で何位？",
+      "answer": "2023年の岡山県の合計特殊出生率は1.32で、47都道府県中20位です。1980年は1.86でした。"
+    },
+    {
+      "question": "岡山県の総人口は全国で何位？",
+      "answer": "2025年の岡山県の総人口は181万人で、47都道府県中20位です。1975年も181万人でした。"
+    },
+    {
+      "question": "岡山県の出生数は全国で何位？",
+      "answer": "2023年の岡山県の出生数は1.2万人で、47都道府県中16位です。1980年は2.4万人でした。"
+    }
+  ]
+}

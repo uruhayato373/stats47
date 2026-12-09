@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "島根県の2025年の総人口は62.9万人で、47都道府県中46位と少ない方から2番目です。1975年は76.9万人でした。出生数は2023年に3,759人で44位ですが、合計特殊出生率は1.46で6位と上位です。1980年の出生数は9,959人、合計特殊出生率は2.01でした。2024年の人口増減率は人口千人あたり-11.6で34位、自然増減率は人口千人あたり-10.3で35位です。",
+  "faq": [
+    {
+      "question": "島根県の総人口は全国で何位？",
+      "answer": "島根県の2025年の総人口は62.9万人で、47都道府県中46位です。人口が少ない方から2番目にあたります。1975年は76.9万人でした。"
+    },
+    {
+      "question": "島根県の合計特殊出生率は全国で何位？",
+      "answer": "島根県の2023年の合計特殊出生率は1.46で、47都道府県中6位です。全国でも高い水準にあります。1980年は2.01でした。"
+    },
+    {
+      "question": "島根県の出生数は全国で何位？",
+      "answer": "島根県の2023年の出生数は3,759人で、47都道府県中44位です。1980年は9,959人でした。"
+    },
+    {
+      "question": "島根県の人口増減率は全国で何位？",
+      "answer": "島根県の2024年の人口増減率は人口千人あたり-11.6で、47都道府県中34位です。2021年は人口千人あたり-9.3でした。"
+    }
+  ]
+}

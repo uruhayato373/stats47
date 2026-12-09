@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "福井県の高齢者の一人暮らしの割合は2020年に13.5%で、47都道府県中46位と、全国で2番目に低い水準です。高齢単独世帯（一般世帯に対して）も10.79%で41位と、低い側に位置します。一方、65歳以上世帯割合は49.64%で10位、合計特殊出生率は2023年に1.46で6位と、どちらも高い側から数えて上位です。高齢化率は2025年に32.05%で26位で、2005年の22.6%から上がりました。",
+  "faq": [
+    {
+      "question": "福井県の高齢化率は全国で何位？",
+      "answer": "福井県の高齢化率は2025年に32.05%で、47都道府県中26位です。2005年は22.6%でした。"
+    },
+    {
+      "question": "福井県の合計特殊出生率は全国で何位？",
+      "answer": "福井県の合計特殊出生率は2023年に1.46で、47都道府県中6位です。高い方から数えた順位です。1980年は1.93でした。"
+    },
+    {
+      "question": "福井県の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "福井県の高齢者の一人暮らしの割合は2020年に13.5%で、47都道府県中46位です。値が低い方から2番目にあたります。1980年は5.5%でした。"
+    },
+    {
+      "question": "福井県の65歳以上世帯割合は全国で何位？",
+      "answer": "福井県の65歳以上世帯割合は2020年に49.64%で、47都道府県中10位です。高い方から数えた順位です。1980年は33.15%でした。"
+    }
+  ]
+}

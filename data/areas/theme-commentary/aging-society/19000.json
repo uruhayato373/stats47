@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "山梨県の2025年の高齢化率は32.77%で、47都道府県中24位です。2005年の21.9%から上がりました。高齢夫婦のみの世帯の割合は2020年に13.37%で19位、65歳以上世帯割合は46.77%で21位でした。一方、2022年の年少人口指数は15〜64歳100人に対して19.3人で36位と、下位に位置します。2023年の合計特殊出生率は1.32で20位で、1980年の1.76より低くなっています。",
+  "faq": [
+    {
+      "question": "山梨県の高齢化率は全国で何位？",
+      "answer": "山梨県の2025年の高齢化率は32.77%で、47都道府県中24位です。2005年は21.9%でした。"
+    },
+    {
+      "question": "山梨県の合計特殊出生率は全国で何位？",
+      "answer": "山梨県の2023年の合計特殊出生率は1.32で、47都道府県中20位です。1980年は1.76でした。"
+    },
+    {
+      "question": "山梨県の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "山梨県の2020年の高齢者の一人暮らしの割合は17.1%で、47都道府県中24位です。1980年は6.4%でした。"
+    },
+    {
+      "question": "山梨県の年少人口指数は全国で何位？",
+      "answer": "山梨県の2022年の年少人口指数は、15〜64歳100人に対して19.3人で、47都道府県中36位です。1975年は36.3人でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "和歌山県は、高齢者のいる世帯の割合が高い県です。高齢単独世帯は一般世帯に対して16.37%で47都道府県中3位、高齢夫婦のみの世帯の割合は15.05%で同じく3位でした（2020年）。高齢者の一人暮らしの割合は21.1%で6位です。高齢化率は2025年に34.91%で11位となり、2005年の24.1%から上がっています。一方、婚姻率は2022年に人口千人あたり3.54で31位でした。",
+  "faq": [
+    {
+      "question": "和歌山県の高齢化率は全国で何位？",
+      "answer": "2025年の和歌山県の高齢化率は34.91%で、47都道府県中11位です。2005年は24.1%でした。"
+    },
+    {
+      "question": "和歌山県の高齢単独世帯の割合は全国で何位？",
+      "answer": "2020年の和歌山県の高齢単独世帯は一般世帯に対して16.37%で、47都道府県中3位です。1980年は4.38%でした。"
+    },
+    {
+      "question": "和歌山県の合計特殊出生率は全国で何位？",
+      "answer": "2023年の和歌山県の合計特殊出生率は1.33で、47都道府県中18位です。1980年は1.8でした。"
+    },
+    {
+      "question": "和歌山県の婚姻率は全国で何位？",
+      "answer": "2022年の和歌山県の婚姻率は人口千人あたり3.54で、47都道府県中31位です。1975年は人口千人あたり7.37でした。"
+    }
+  ]
+}

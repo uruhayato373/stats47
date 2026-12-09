@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "長崎県の合計特殊出生率は2023年に1.49で、47都道府県中2位と上位にあります。1980年は1.87でした。一方、2024年の人口増減率は人口千人あたり-12.1で36位、自然増減率は人口千人あたり-10.1で34位です。2025年の総人口は123万人で30位となり、1975年の157万人から減っています。15〜24歳の県間転入超過数は2025年に-3,667人で36位です。",
+  "faq": [
+    {
+      "question": "長崎県の合計特殊出生率は全国で何位？",
+      "answer": "2023年の長崎県の合計特殊出生率は1.49で、47都道府県中2位です。全国で上位にあたります。1980年は1.87でした。"
+    },
+    {
+      "question": "長崎県の人口増減率は全国で何位？",
+      "answer": "2024年の長崎県の人口増減率は人口千人あたり-12.1で、47都道府県中36位です。2021年は人口千人あたり-11.8でした。"
+    },
+    {
+      "question": "長崎県の総人口は全国で何位？",
+      "answer": "2025年の長崎県の総人口は123万人で、47都道府県中30位です。1975年は157万人でした。"
+    },
+    {
+      "question": "長崎県の若い世代の県間転入超過数は？",
+      "answer": "2025年の県間転入超過数は、15〜24歳が-3,667人で36位、25〜34歳が-1,232人で35位です。2020年は15〜24歳が-4,513人、25〜34歳が-905人でした。"
+    }
+  ]
+}

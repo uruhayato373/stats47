@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "岡山県の婚姻率は2022年に人口千人あたり3.97件で、47都道府県中8位と上位です。年少人口指数は2022年に15〜64歳100人に対して21.2人で14位でした。一方、高齢化率は2025年に31.64％で30位、65歳以上世帯割合は2020年に43.29％で33位です。高齢化率は2005年の22.4％から上がりました。合計特殊出生率は2023年に1.32で20位で、1980年の1.86より低くなっています。",
+  "faq": [
+    {
+      "question": "岡山県の高齢化率は全国で何位？",
+      "answer": "岡山県の高齢化率は2025年に31.64％で、47都道府県中30位です。2005年は22.4％でした。"
+    },
+    {
+      "question": "岡山県の合計特殊出生率は全国で何位？",
+      "answer": "岡山県の合計特殊出生率は2023年に1.32で、47都道府県中20位です。1980年は1.86でした。"
+    },
+    {
+      "question": "岡山県の婚姻率は全国で何位？",
+      "answer": "岡山県の婚姻率は2022年に人口千人あたり3.97件で、47都道府県中8位です。1975年は人口千人あたり7.72件でした。"
+    },
+    {
+      "question": "岡山県の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "岡山県の高齢者の一人暮らしの割合は2020年に16.9％で、47都道府県中27位です。1980年は7.7％でした。"
+    }
+  ]
+}

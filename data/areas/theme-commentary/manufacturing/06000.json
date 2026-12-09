@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山形県の製造業は、事業所数が2025年に2,607事業所で47都道府県中26位、従業者数が2025年に9.5万人で27位と、全国の中位に位置します。食料品製造業の事業所数は2024年6月1日現在414事業所で25位です。一方、出荷額は2024年に3.1兆円で32位、付加価値額は2024年に1.1兆円で31位です。従業者1人当たりの出荷額等は2023年に3,425万円で31位でした。出荷額は1975年の6,603億円から2024年の3.1兆円になり、事業所数は1975年の7,609事業所から2025年は2,607事業所になっています。",
+  "faq": [
+    {
+      "question": "山形県の製造業の出荷額は全国で何位？",
+      "answer": "山形県の製造業の出荷額は2024年に3.1兆円で、47都道府県中32位です。1975年は6,603億円でした。"
+    },
+    {
+      "question": "山形県の製造業の事業所数と従業者数は全国で何位？",
+      "answer": "2025年の事業所数は2,607事業所で47都道府県中26位、従業者数は9.5万人で27位です。1975年は事業所数が7,609事業所、従業者数が11.3万人でした。"
+    },
+    {
+      "question": "山形県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、事業所数は414事業所で25位、従業者数は1.4万人で30位です。出荷額等は3,399億円で32位です。"
+    },
+    {
+      "question": "山形県の製造業の従業者1人当たり出荷額は全国で何位？",
+      "answer": "2023年の従業者1人当たりの出荷額等は3,425万円で、47都道府県中31位です。1975年は583万円でした。"
+    }
+  ]
+}

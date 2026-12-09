@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "山口県の高齢夫婦のみの世帯の割合は2020年に15.55%で、47都道府県中2位と全国で2番目に高い水準です。一般世帯に対する高齢単独世帯は15.77%で4位、高齢化率は2025年に35.81%で7位です。高齢化率は2005年の25%から上がりました。一方、合計特殊出生率は2023年に1.4で10位、1980年は1.79でした。高齢者の一人暮らしの割合は2020年に20.5%で10位です。",
+  "faq": [
+    {
+      "question": "山口県の高齢化率は全国で何位？",
+      "answer": "山口県の高齢化率は2025年に35.81%で、47都道府県中7位です。高い方から数えた順位です。2005年は25%でした。"
+    },
+    {
+      "question": "山口県の高齢夫婦のみの世帯の割合は全国で何位？",
+      "answer": "山口県の高齢夫婦のみの世帯の割合は2020年に15.55%で、47都道府県中2位です。全国で2番目に高い水準です。1985年は5.76%でした。"
+    },
+    {
+      "question": "山口県の合計特殊出生率は全国で何位？",
+      "answer": "山口県の合計特殊出生率は2023年に1.4で、47都道府県中10位です。高い方から数えた順位です。1980年は1.79でした。"
+    },
+    {
+      "question": "山口県の高齢単独世帯は全国で何位？",
+      "answer": "一般世帯に対する山口県の高齢単独世帯は2020年に15.77%で、47都道府県中4位です。1980年は3.99%でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "宮崎県の合計特殊出生率は2023年に1.49で、47都道府県中2位と、最も高い水準に近い位置にあります。1980年は1.93でした。一方、2024年の自然増減率は人口千人あたり-9.8で30位、人口増減率は人口千人あたり-8.9で26位です。2021年はそれぞれ-6.4、-7.8でした。総人口は2025年に102万人で35位、1975年の109万人から減っています。出生数は2023年に6,502人で32位です。",
+  "faq": [
+    {
+      "question": "宮崎県の合計特殊出生率は全国で何位？",
+      "answer": "宮崎県の合計特殊出生率は2023年に1.49で、47都道府県中2位です。1980年は1.93でした。"
+    },
+    {
+      "question": "宮崎県の総人口は全国で何位？",
+      "answer": "宮崎県の総人口は2025年に102万人で、47都道府県中35位です。1975年は109万人でした。"
+    },
+    {
+      "question": "宮崎県の人口増減率はどのくらい？",
+      "answer": "宮崎県の人口増減率は2024年に人口千人あたり-8.9で、47都道府県中26位です。2021年は人口千人あたり-7.8でした。"
+    },
+    {
+      "question": "宮崎県の25〜34歳の県間転入超過数は？",
+      "answer": "宮崎県の25〜34歳の県間転入超過数は2025年に-437人で、47都道府県中16位です。2020年は327人でした。"
+    }
+  ]
+}

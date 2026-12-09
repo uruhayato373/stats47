@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "鹿児島県の合計特殊出生率は2023年に1.48で、47都道府県中4位と全国でも高い水準です。1980年の1.95からは低下しています。一方、15〜24歳の県間転入超過数は2025年に-4,659人で44位と下位で、若い世代の転出が目立ちます。総人口は2025年に151万人で24位、1975年の172万人から減りました。人口増減率は2024年に-11‰で33位、2021年の-7.5‰からマイナスが大きくなっています。",
+  "faq": [
+    {
+      "question": "鹿児島県の合計特殊出生率は全国で何位？",
+      "answer": "鹿児島県の合計特殊出生率は2023年に1.48で、47都道府県中4位です。全国でも高い水準にあります。1980年は1.95でした。"
+    },
+    {
+      "question": "鹿児島県の総人口は全国で何位？",
+      "answer": "鹿児島県の総人口は2025年に151万人で、47都道府県中24位です。1975年は172万人でした。"
+    },
+    {
+      "question": "鹿児島県の15〜24歳の転入超過数は全国で何位？",
+      "answer": "鹿児島県の15〜24歳の県間転入超過数は2025年に-4,659人で、47都道府県中44位です。全国でも下位にあたります。2020年は-4,548人でした。"
+    },
+    {
+      "question": "鹿児島県の人口増減率は全国で何位？",
+      "answer": "鹿児島県の人口増減率は2024年に-11‰で、47都道府県中33位です。2021年は-7.5‰でした。自然増減率は2024年に-9.9‰で32位です。"
+    }
+  ]
+}

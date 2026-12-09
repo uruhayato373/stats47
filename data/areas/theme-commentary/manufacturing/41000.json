@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "佐賀県の製造業で順位が最も低い側にあるのは事業所数で、2025年は1,405事業所と47都道府県中42位です。食料品製造業の事業所数も2024年6月1日現在で279事業所、39位です。出荷額は2024年に2.3兆円で39位、付加価値額は7,936億円で38位、従業者数は2025年に6.3万人で36位と、いずれも下位にあります。食料品製造業の従業者数は1.7万人で24位です。事業所数は1975年の3,520事業所から2025年は1,405事業所になりました。",
+  "faq": [
+    {
+      "question": "佐賀県の製造業の出荷額は全国で何位？",
+      "answer": "佐賀県の製造業の出荷額は2024年に2.3兆円で、47都道府県中39位です。1975年は5,074億円でした。付加価値額は2024年に7,936億円で、38位です。"
+    },
+    {
+      "question": "佐賀県の製造業の事業所数は全国で何位？",
+      "answer": "佐賀県の製造業の事業所数は2025年に1,405事業所で、47都道府県中42位です。1975年は3,520事業所でした。従業者数は2025年に6.3万人で、36位です。"
+    },
+    {
+      "question": "佐賀県の食料品製造業は全国で何位？",
+      "answer": "佐賀県の食料品製造業は、2024年6月1日現在で事業所数が279事業所の39位、従業者数が1.7万人の24位です。出荷額等は2023年に4,352億円で、26位です。"
+    },
+    {
+      "question": "佐賀県の製造業の従業者1人当たり出荷額等は全国で何位？",
+      "answer": "佐賀県の製造業の従業者1人当たり出荷額等は2023年に3,626万円で、47都道府県中28位です。1975年は758万円でした。"
+    }
+  ]
+}

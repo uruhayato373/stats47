@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "三重県の製造業は、2024年の付加価値額が3.8兆円で全国8位、出荷額が13兆円で9位と上位に入っています。2023年の従業者1人当たり出荷額等は6,014万円で7位です。2025年の従業者数は20万人で15位、事業所数は3,754事業所で21位です。出荷額は1975年の2.6兆円から2024年の13兆円になりました。",
+  "faq": [
+    {
+      "question": "三重県の製造業の出荷額は全国で何位？",
+      "answer": "2024年の三重県の製造業の出荷額は13兆円で、47都道府県中9位です。1975年は2.6兆円でした。"
+    },
+    {
+      "question": "三重県の製造業の付加価値額は全国で何位？",
+      "answer": "2024年の三重県の製造業の付加価値額は3.8兆円で、47都道府県中8位です。2000年は2.7兆円でした。"
+    },
+    {
+      "question": "三重県の製造業の従業者1人当たり出荷額等は全国で何位？",
+      "answer": "2023年の三重県の製造業の従業者1人当たり出荷額等は6,014万円で、47都道府県中7位です。1975年は1,303万円でした。"
+    },
+    {
+      "question": "三重県の食料品製造業は全国で何位？",
+      "answer": "食料品製造業の出荷額等は2023年で5,772億円、47都道府県中21位です。2024年6月1日現在の事業所数は404事業所で26位、従業者数は1.7万人で23位です。"
+    }
+  ]
+}

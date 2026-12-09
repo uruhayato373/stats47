@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "岩手県の婚姻率は2022年に人口千人あたり2.97件で、47都道府県中46位と全国で2番目に低い水準です。高齢化率は2025年に36.07%で6位、65歳以上世帯割合は2020年に51.53%で4位といずれも上位です。合計特殊出生率は2023年に1.16で39位でした。高齢化率は2005年の24.5%から2025年の36.07%になり、合計特殊出生率は1980年の1.95から1.16になっています。",
+  "faq": [
+    {
+      "question": "岩手県の高齢化率は全国で何位？",
+      "answer": "岩手県の高齢化率は2025年に36.07%で、47都道府県中6位です。高い順に並べた順位で、全国の中でも高齢化率が高い県にあたります。2005年は24.5%でした。"
+    },
+    {
+      "question": "岩手県の合計特殊出生率は全国で何位？",
+      "answer": "岩手県の合計特殊出生率は2023年に1.16で、47都道府県中39位です。1980年は1.95でしたので、最初の年の値と比べると低くなっています。"
+    },
+    {
+      "question": "岩手県の婚姻率は全国で何位？",
+      "answer": "岩手県の婚姻率は2022年に人口千人あたり2.97件で、47都道府県中46位です。全国で2番目に低い水準です。1975年は人口千人あたり7.51件でした。"
+    },
+    {
+      "question": "岩手県の65歳以上世帯割合は全国で何位？",
+      "answer": "岩手県の65歳以上世帯割合は2020年に51.53%で、47都道府県中4位です。1980年は27.46%でした。高い順で全国の上位に入っています。"
+    }
+  ]
+}

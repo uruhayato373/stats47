@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "北海道は合計特殊出生率が2023年に1.06で、47都道府県中46位と、全国で2番目に低い水準です。高齢者の一人暮らしの割合は2020年に21.7%で5位、高齢単独世帯は一般世帯に対して14.65%で8位と、上位に入っています。年少人口指数は2022年に15〜64歳100人に対して18.1人で、45位です。高齢化率は2025年に33.6%で18位であり、2005年の21.4%から上がりました。",
+  "faq": [
+    {
+      "question": "北海道の合計特殊出生率は全国で何位？",
+      "answer": "北海道の合計特殊出生率は2023年に1.06で、47都道府県中46位です。大きい順で下から2番目にあたります。1980年は1.64でした。"
+    },
+    {
+      "question": "北海道の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "北海道の高齢者の一人暮らしの割合は2020年に21.7%で、47都道府県中5位です。1980年は8.3%でした。高齢単独世帯は一般世帯に対して14.65%で、8位です。"
+    },
+    {
+      "question": "北海道の高齢化率は全国で何位？",
+      "answer": "北海道の高齢化率は2025年に33.6%で、47都道府県中18位です。2005年は21.4%でした。"
+    },
+    {
+      "question": "北海道の年少人口指数は全国で何位？",
+      "answer": "北海道の年少人口指数は2022年に15〜64歳100人に対して18.1人で、47都道府県中45位です。1975年は35.9人でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "広島県の製造業は、付加価値額が2024年に3.7兆円で47都道府県中9位と最も上位に入っています。出荷額は2024年に11.3兆円で11位、従業者数は2025年に21万人で11位、従業者1人当たりの出荷額等は2023年に5,357万円で11位です。事業所数は2025年に5,673事業所で13位でした。出荷額は1975年の4兆円から2024年の11.3兆円へ、従業者数は1975年の31.4万人から2025年の21万人へと推移しています。",
+  "faq": [
+    {
+      "question": "広島県の製造業の出荷額は全国で何位？",
+      "answer": "広島県の製造業の出荷額は2024年に11.3兆円で、47都道府県中11位です。1975年は4兆円でした。"
+    },
+    {
+      "question": "広島県の製造業の付加価値額は全国で何位？",
+      "answer": "広島県の製造業の付加価値額は2024年に3.7兆円で、47都道府県中9位です。2000年は2.7兆円でした。"
+    },
+    {
+      "question": "広島県の製造業の事業所数と従業者数は全国で何位？",
+      "answer": "2025年の事業所数は5,673事業所で47都道府県中13位、従業者数は21万人で11位です。1975年は事業所数が1.5万事業所、従業者数が31.4万人でした。"
+    },
+    {
+      "question": "広島県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、事業所数は572事業所で16位、従業者数は2.7万人で15位です。2023年の出荷額等は6,451億円で18位でした。"
+    }
+  ]
+}

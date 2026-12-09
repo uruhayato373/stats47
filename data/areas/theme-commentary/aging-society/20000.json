@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "長野県の高齢者の一人暮らしの割合は2020年に14.9%で、47都道府県中40位です。最も低い側に近い位置にあります。一方、65歳以上世帯割合は2020年に48.82%で14位、高齢夫婦のみの世帯の割合は2020年に13.61%で15位と、上位に入ります。高齢化率は2025年に33.51%で19位で、2005年の23.8%から上がりました。合計特殊出生率は2023年に1.34で16位で、1980年は1.89でした。",
+  "faq": [
+    {
+      "question": "長野県の高齢化率は全国で何位？",
+      "answer": "長野県の高齢化率は2025年に33.51%で、47都道府県中19位です。2005年は23.8%でした。"
+    },
+    {
+      "question": "長野県の合計特殊出生率は全国で何位？",
+      "answer": "長野県の合計特殊出生率は2023年に1.34で、47都道府県中16位です。1980年は1.89でした。"
+    },
+    {
+      "question": "長野県の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "長野県の高齢者の一人暮らしの割合は2020年に14.9%で、47都道府県中40位です。1980年は5.3%でした。"
+    },
+    {
+      "question": "長野県の高齢夫婦のみの世帯の割合は全国で何位？",
+      "answer": "長野県の高齢夫婦のみの世帯の割合は2020年に13.61%で、47都道府県中15位です。1985年は4.45%でした。"
+    }
+  ]
+}

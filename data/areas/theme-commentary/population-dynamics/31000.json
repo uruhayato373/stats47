@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "鳥取県の2025年の総人口は52.3万人で、47都道府県中47位と最も少なく、1975年の58.1万人から減っています。2023年の出生数も3,263人で47位と最も少なく、1980年の8,196人より減りました。一方、2023年の合計特殊出生率は1.44で9位と上位ですが、1980年の1.93よりは低くなっています。2024年の人口増減率は人口千人あたり-11.6で34位、自然増減率は人口千人あたり-9.2で28位です。",
+  "faq": [
+    {
+      "question": "鳥取県の総人口は全国で何位？",
+      "answer": "2025年の鳥取県の総人口は52.3万人で、47都道府県中47位です。全国で最も少なく、1975年の58.1万人と比べると減っています。"
+    },
+    {
+      "question": "鳥取県の合計特殊出生率は全国で何位？",
+      "answer": "2023年の鳥取県の合計特殊出生率は1.44で、47都道府県中9位です。上位に入っています。1980年は1.93でした。"
+    },
+    {
+      "question": "鳥取県の出生数は全国で何位？",
+      "answer": "2023年の鳥取県の出生数は3,263人で、47都道府県中47位と最も少なくなっています。1980年は8,196人でした。"
+    },
+    {
+      "question": "鳥取県の人口増減率は全国で何位？",
+      "answer": "2024年の鳥取県の人口増減率は人口千人あたり-11.6で、47都道府県中34位です。2021年は人口千人あたり-8.6でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "奈良県は、高齢夫婦のみの世帯の割合が2020年に15.94%で、47都道府県中1位、つまり全国で最も高くなっています。婚姻率は2022年に人口千人あたり3.22件で42位と低い側にあり、1975年の8.06件から下がりました。合計特殊出生率は2023年に1.21で35位で、1980年の1.7より低くなっています。高齢化率は2025年に33.13%で21位、2005年の19.9%から上がりました。",
+  "faq": [
+    {
+      "question": "奈良県の高齢夫婦のみの世帯の割合は全国で何位？",
+      "answer": "2020年の奈良県の高齢夫婦のみの世帯の割合は15.94%で、47都道府県中1位、全国で最も高くなっています。1985年は3.5%でした。"
+    },
+    {
+      "question": "奈良県の婚姻率は全国で何位？",
+      "answer": "2022年の奈良県の婚姻率は人口千人あたり3.22件で、47都道府県中42位です。1975年は人口千人あたり8.06件でした。"
+    },
+    {
+      "question": "奈良県の合計特殊出生率は全国で何位？",
+      "answer": "2023年の奈良県の合計特殊出生率は1.21で、47都道府県中35位です。1980年は1.7でした。"
+    },
+    {
+      "question": "奈良県の高齢化率は全国で何位？",
+      "answer": "2025年の奈良県の高齢化率は33.13%で、47都道府県中21位です。2005年は19.9%でした。"
+    }
+  ]
+}

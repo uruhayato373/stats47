@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "徳島県の製造業で順位が最も高いのは、従業者1人当たりの出荷額等で、2023年は4,873万円と47都道府県中16位です。1975年は813万円でした。付加価値額は2024年が1.2兆円で29位、出荷額は2024年が2.4兆円で37位です。一方、2025年の事業所数は1,252事業所、従業者数は4.7万人で、ともに43位にとどまります。従業者数は1975年の7.1万人から4.7万人になり、事業所数も1975年の4,453事業所から1,252事業所になりました。",
+  "faq": [
+    {
+      "question": "徳島県の製造業の出荷額は全国で何位？",
+      "answer": "2024年の徳島県の製造業の出荷額は2.4兆円で、47都道府県中37位です。1975年は5,731億円でした。"
+    },
+    {
+      "question": "徳島県の製造業の従業者1人当たりの出荷額は全国で何位？",
+      "answer": "2023年の従業者1人当たりの出荷額等は4,873万円で、47都道府県中16位です。1975年は813万円でした。"
+    },
+    {
+      "question": "徳島県の製造業の事業所数と従業者数は全国で何位？",
+      "answer": "2025年の事業所数は1,252事業所、従業者数は4.7万人で、どちらも47都道府県中43位です。1975年は事業所数が4,453事業所、従業者数が7.1万人でした。"
+    },
+    {
+      "question": "徳島県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、食料品製造業の事業所数は252事業所で40位、従業者数は6,726人で44位です。出荷額等は2023年が1,588億円で42位です。"
+    }
+  ]
+}

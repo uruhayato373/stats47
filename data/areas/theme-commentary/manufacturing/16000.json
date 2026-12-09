@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "富山県の製造業は、食料品製造業の出荷額等が2023年（2024年調査・再集計参考値）で1,486億円と、47都道府県中43位で下位です。食料品製造業の従業者数も2024年6月1日現在で7,513人と40位、事業所数は286事業所と38位です。出荷額等を従業者1人当たりでみると、2023年は3,334万円で36位でした。一方、2025年の従業者数は12万人で23位、事業所数は2,830事業所で25位と中位です。2024年の出荷額は4.3兆円で27位、付加価値額は1.4兆円で25位でした。",
+  "faq": [
+    {
+      "question": "富山県の製造業の出荷額は全国で何位？",
+      "answer": "2024年の富山県の製造業の出荷額は4.3兆円で、47都道府県中27位です。1975年は1.5兆円でした。"
+    },
+    {
+      "question": "富山県の製造業の従業者数は全国で何位？",
+      "answer": "2025年の富山県の製造業の従業者数は12万人で、47都道府県中23位です。1975年は14.1万人でした。事業所数は2,830事業所で25位です。"
+    },
+    {
+      "question": "富山県の食料品製造業は全国で何位？",
+      "answer": "食料品製造業は、2024年6月1日現在で事業所数が286事業所の38位、従業者数が7,513人の40位です。出荷額等は2023年（2024年調査・再集計参考値）で1,486億円と43位です。"
+    },
+    {
+      "question": "富山県の製造業の付加価値額は全国で何位？",
+      "answer": "2024年の富山県の製造業の付加価値額は1.4兆円で、47都道府県中25位です。2000年は1.5兆円でした。"
+    }
+  ]
+}

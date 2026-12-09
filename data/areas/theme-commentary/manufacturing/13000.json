@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "東京都の製造業は、事業所数が2025年に1.5万事業所で全国3位、従業者数が2025年に25.9万人で8位と、規模の面で上位にあります。付加価値額は2024年に3.5兆円で11位、出荷額は2024年に9.4兆円で16位です。一方、従業者1人当たりの出荷額等は2023年に3,231万円で41位にとどまります。事業所数は1975年の9.8万事業所から2025年の1.5万事業所に、従業者数は1975年の105万人から25.9万人になっています。",
+  "faq": [
+    {
+      "question": "東京都の製造業の事業所数は全国で何位？",
+      "answer": "東京都の製造業の事業所数は2025年に1.5万事業所で、47都道府県中3位です。1975年は9.8万事業所でした。"
+    },
+    {
+      "question": "東京都の製造業の出荷額は全国で何位？",
+      "answer": "東京都の製造業の出荷額は2024年に9.4兆円で、47都道府県中16位です。1975年は11.2兆円でした。付加価値額は2024年に3.5兆円で11位です。"
+    },
+    {
+      "question": "東京都の製造業の従業者1人当たりの出荷額等は全国で何位？",
+      "answer": "東京都の製造業の従業者1人当たりの出荷額等は2023年に3,231万円で、47都道府県中41位です。1975年は1,071万円でした。"
+    },
+    {
+      "question": "東京都の食料品製造業は全国で何位？",
+      "answer": "東京都の食料品製造業は、2024年6月1日現在で事業所数が804事業所の8位、従業者数が3.2万人の11位です。2023年の出荷額等は8,950億円で12位です。"
+    }
+  ]
+}

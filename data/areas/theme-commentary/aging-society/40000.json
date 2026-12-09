@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "福岡県の婚姻率は2022年に人口千人あたり4.27件で、47都道府県中6位と全国で上位です。年少人口指数も2022年は15〜64歳100人に対して21.7人で11位でした。高齢者の一人暮らしの割合は2020年に20.4%で12位と高い一方、高齢夫婦のみの世帯の割合は11.15%で41位と低い水準です。高齢化率は2025年に28.79%で39位、2005年の19.8%から上がっています。",
+  "faq": [
+    {
+      "question": "福岡県の高齢化率は全国で何位？",
+      "answer": "福岡県の高齢化率は2025年に28.79%で、47都道府県中39位です。2005年は19.8%でした。"
+    },
+    {
+      "question": "福岡県の婚姻率は全国で何位？",
+      "answer": "福岡県の婚姻率は2022年に人口千人あたり4.27件で、47都道府県中6位です。1975年は人口千人あたり8.6件でした。"
+    },
+    {
+      "question": "福岡県の合計特殊出生率は全国で何位？",
+      "answer": "福岡県の合計特殊出生率は2023年に1.26で、47都道府県中28位です。1980年は1.74でした。"
+    },
+    {
+      "question": "福岡県の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "福岡県の高齢者の一人暮らしの割合は2020年に20.4%で、47都道府県中12位と高い方です。1980年は9.2%でした。"
+    }
+  ]
+}

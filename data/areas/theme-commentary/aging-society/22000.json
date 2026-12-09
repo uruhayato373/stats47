@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "静岡県の高齢単独世帯（一般世帯に対して）は2020年に11.21%で47都道府県中34位、高齢者の一人暮らしの割合は15.3%で35位と、順位は低めです。高齢化率は2025年に31.75%で28位、2005年の20.5%から上がりました。合計特殊出生率は2023年に1.25で29位、1980年の1.8から下がっています。婚姻率は2022年に人口千人あたり3.66件で22位です。",
+  "faq": [
+    {
+      "question": "静岡県の高齢化率は全国で何位？",
+      "answer": "静岡県の高齢化率は2025年に31.75%で、47都道府県中28位です。2005年は20.5%でした。2005年と2025年の値を比べると、高齢化率は上がっています。"
+    },
+    {
+      "question": "静岡県の合計特殊出生率は全国で何位？",
+      "answer": "静岡県の合計特殊出生率は2023年に1.25で、47都道府県中29位です。最初の年である1980年は1.8でしたので、1980年の値から下がっています。"
+    },
+    {
+      "question": "静岡県の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "静岡県の高齢者の一人暮らしの割合は2020年に15.3%で、47都道府県中35位です。1980年は4.5%でした。高齢単独世帯（一般世帯に対して）は11.21%で34位です。"
+    },
+    {
+      "question": "静岡県の婚姻率は全国で何位？",
+      "answer": "静岡県の婚姻率は2022年に人口千人あたり3.66件で、47都道府県中22位です。1975年は人口千人あたり8.32件でしたので、1975年の値から下がっています。"
+    }
+  ]
+}

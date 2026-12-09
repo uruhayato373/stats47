@@ -1111,6 +1111,12 @@ export const DATASETS = [
       { field: "areaCode", to: "areas.prefectures", key: "[].prefCode" },
     ],
   }),
+  d("areas.theme-commentary", "data/areas/theme-commentary/{name}/{name}.json", "ledger", "data", "data", "都道府県×テーマのページ (/areas/<県>/<テーマ>) の解説の本文 (1 テーマ 1 ディレクトリ・1 県 1 ファイル、ファイル名は areaCode。デプロイ時に配信値で監査して通ったものだけ R2 へ。generate-area-theme-commentary.ts)", {
+    schema: "config/schema/areas.theme-commentary.schema.json",
+    refs: [
+      { field: "areaCode", to: "areas.prefectures", key: "[].prefCode" },
+    ],
+  }),
   d("note.draft-index", "data/note/note-draft-index.json", "state", "channel", "data", "note 下書きの索引", { schema: "config/schema/note.draft-index.schema.json" }),
   d("note.published-urls", "data/note/note-published-urls.json", "state", "channel", "data", "note の公開 URL の派生索引 (記事台帳 data/note/articles.json から generate-note-catalog.ts が作る。手編集しない)", { schema: "config/schema/note.published-urls.schema.json" }),
   d("note.r2-missing", "data/note/r2-missing-inventory.md", "report", "channel", "data", "R2 に無い note 素材の一覧"),

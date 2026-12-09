@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "北海道は、食料品製造業の事業所数が1,856事業所、従業者数が7.4万人、出荷額等が2.5兆円で、いずれも47都道府県中1位です。製造業全体の事業所数は2025年に6,144事業所で9位です。出荷額は2024年に7兆円で19位、従業者数は2025年に16.2万人で19位です。従業者1人当たりの出荷額等は2023年に4,111万円で23位です。",
+  "faq": [
+    {
+      "question": "北海道の製造業の出荷額は全国で何位？",
+      "answer": "北海道の製造業の出荷額は2024年に7兆円で、47都道府県中19位です。1975年は3.2兆円でした。付加価値額は2024年に1.9兆円で22位です。"
+    },
+    {
+      "question": "北海道の食料品製造業は全国で何位？",
+      "answer": "北海道の食料品製造業は、事業所数1,856事業所、従業者数7.4万人、出荷額等2.5兆円のいずれも47都道府県中1位で、最も多い水準です。"
+    },
+    {
+      "question": "北海道の製造業の事業所数は全国で何位？",
+      "answer": "北海道の製造業の事業所数は2025年に6,144事業所で、47都道府県中9位です。1975年は1.5万事業所でした。"
+    },
+    {
+      "question": "北海道の製造業の従業者数は全国で何位？",
+      "answer": "北海道の製造業の従業者数は2025年に16.2万人で、47都道府県中19位です。1975年は26.6万人でした。従業者1人当たりの出荷額等は2023年に4,111万円で23位です。"
+    }
+  ]
+}

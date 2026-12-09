@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "熊本県の合計特殊出生率は2023年で1.47で、47都道府県中5位と上位にあります。1980年は1.83でした。15〜64歳人口100人に対する年少人口は2022年に23.6人で4位です。1975年は35人でした。一方、高齢化率は2025年に32.94％で23位と中位で、2005年は23.7％でした。婚姻率は2022年に人口千人あたり3.7件で17位、1975年は7.15件でした。",
+  "faq": [
+    {
+      "question": "熊本県の合計特殊出生率は全国で何位？",
+      "answer": "熊本県の合計特殊出生率は2023年で1.47で、47都道府県中5位です。最も高い側に位置しています。1980年は1.83でした。"
+    },
+    {
+      "question": "熊本県の高齢化率は全国で何位？",
+      "answer": "熊本県の高齢化率は2025年で32.94％で、47都道府県中23位です。中位にあたります。2005年は23.7％でした。"
+    },
+    {
+      "question": "熊本県の年少人口指数は全国で何位？",
+      "answer": "熊本県は、15〜64歳人口100人に対して年少人口が2022年に23.6人で、47都道府県中4位です。1975年は35人でした。"
+    },
+    {
+      "question": "熊本県の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "熊本県の高齢者の一人暮らしの割合は2020年で17.1％で、47都道府県中24位です。1980年は8.3％でした。高齢夫婦のみの世帯の割合は13.14％で20位です。"
+    }
+  ]
+}

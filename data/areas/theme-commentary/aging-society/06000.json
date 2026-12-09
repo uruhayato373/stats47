@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "山形県の高齢化率は2025年に36.34%で、47都道府県中4位（最も高い側）です。2005年の25.5%から上がっています。65歳以上世帯割合は2020年に55.21%で2位、婚姻率は2022年に人口千人あたり3.06で44位と低い側です。高齢者の一人暮らしの割合は2020年に12.1%で、47位（最も低い）でした。合計特殊出生率は2023年に1.22で33位で、1980年の1.93から下がっています。",
+  "faq": [
+    {
+      "question": "山形県の高齢化率は全国で何位？",
+      "answer": "山形県の高齢化率は2025年に36.34%で、47都道府県中4位です。高い側から数えた順位です。2005年は25.5%でした。"
+    },
+    {
+      "question": "山形県の合計特殊出生率は全国で何位？",
+      "answer": "山形県の合計特殊出生率は2023年に1.22で、47都道府県中33位です。1980年は1.93でした。"
+    },
+    {
+      "question": "山形県の婚姻率は全国で何位？",
+      "answer": "山形県の婚姻率は2022年に人口千人あたり3.06件で、47都道府県中44位です。1975年は人口千人あたり7.5件でした。"
+    },
+    {
+      "question": "山形県の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "山形県の高齢者の一人暮らしの割合は2020年に12.1%で、47都道府県中47位、最も低い値です。1980年は3.1%でした。"
+    }
+  ]
+}

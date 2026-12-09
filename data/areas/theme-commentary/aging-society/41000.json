@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "佐賀県は、年少人口指数が2022年に15〜64歳100人に対して23.6人で、47都道府県中4位と最も高い側にあります。合計特殊出生率も2023年は1.46で6位です。一方、高齢者の一人暮らしの割合は2020年に14.9%で40位と低い側です。高齢化率は2025年に32.34%で25位、2005年の22.6%から上がりました。",
+  "faq": [
+    {
+      "question": "佐賀県の高齢化率は全国で何位？",
+      "answer": "佐賀県の高齢化率は2025年に32.34%で、47都道府県中25位です。2005年は22.6%でした。"
+    },
+    {
+      "question": "佐賀県の合計特殊出生率は全国で何位？",
+      "answer": "佐賀県の合計特殊出生率は2023年に1.46で、47都道府県中6位です。1980年は1.93でした。"
+    },
+    {
+      "question": "佐賀県の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "佐賀県の高齢者の一人暮らしの割合は2020年に14.9%で、47都道府県中40位です。1980年は6.7%でした。"
+    },
+    {
+      "question": "佐賀県の年少人口指数は全国で何位？",
+      "answer": "佐賀県の年少人口指数は2022年に15〜64歳100人に対して23.6人で、47都道府県中4位です。1975年は37.1人でした。"
+    }
+  ]
+}

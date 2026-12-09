@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "茨城県の15〜24歳の県間転入超過数は2025年に-6,353人で、47都道府県中47位、つまり最も少ない結果です。25〜34歳も-2,262人で44位でした。総人口は2025年に279万人で11位、1975年の234万人より多くなっています。一方、合計特殊出生率は2023年に1.22で33位、1980年は1.87でした。人口増減率は2024年に-6.4‰で14位、2021年は-5.3‰でした。",
+  "faq": [
+    {
+      "question": "茨城県の総人口は全国で何位？",
+      "answer": "茨城県の総人口は2025年に279万人で、47都道府県中11位です。1975年は234万人でした。"
+    },
+    {
+      "question": "茨城県の合計特殊出生率は全国で何位？",
+      "answer": "茨城県の合計特殊出生率は2023年に1.22で、47都道府県中33位です。1980年は1.87でした。"
+    },
+    {
+      "question": "茨城県の若い世代の県間転入超過数は全国で何位？",
+      "answer": "2025年の15〜24歳の県間転入超過数は-6,353人で47位、最も少ない順位です。25〜34歳は-2,262人で44位です。"
+    },
+    {
+      "question": "茨城県の人口増減率は全国で何位？",
+      "answer": "茨城県の人口増減率は2024年に人口千人あたり-6.4で、47都道府県中14位です。2021年は人口千人あたり-5.3でした。"
+    }
+  ]
+}

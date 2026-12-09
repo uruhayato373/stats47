@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "広島県の15〜24歳の県間転入超過数は2025年に-5,047人で、47都道府県中46位でした。最も少ない側から2番目です。25〜34歳の県間転入超過数も2025年は-2,490人で45位です。総人口は2025年に268万人で12位となり、1975年の265万人と並べると、わずかに多くなっています。合計特殊出生率は2023年に1.33で18位で、1980年は1.84でした。",
+  "faq": [
+    {
+      "question": "広島県の総人口は全国で何位？",
+      "answer": "広島県の総人口は2025年に268万人で、47都道府県中12位です。1975年は265万人でした。"
+    },
+    {
+      "question": "広島県の合計特殊出生率は全国で何位？",
+      "answer": "広島県の合計特殊出生率は2023年に1.33で、47都道府県中18位です。1980年は1.84でした。"
+    },
+    {
+      "question": "広島県の若い世代の県間転入超過数は全国で何位？",
+      "answer": "2025年の15〜24歳の県間転入超過数は-5,047人で46位、25〜34歳は-2,490人で45位です。2020年はそれぞれ-2,784人、-1,640人でした。"
+    },
+    {
+      "question": "広島県の自然増減率は全国で何位？",
+      "answer": "広島県の自然増減率は2024年に人口千人あたり-7.2で、47都道府県中11位です。2021年は-4.4でした。"
+    }
+  ]
+}

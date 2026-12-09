@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "石川県の製造業は、事業所数が2025年に3,088事業所で47都道府県中22位、従業者数が9.7万人で25位と、中位に位置します。付加価値額は2024年に1.2兆円で28位、出荷額は3.2兆円で31位です。一方、2023年の従業者1人当たり出荷額等は3,259万円で39位と下位です。出荷額は1975年の8,661億円から2024年の3.2兆円となりました。従業者数は1975年の11.4万人から2025年の9.7万人となっています。",
+  "faq": [
+    {
+      "question": "石川県の製造業の出荷額は全国で何位？",
+      "answer": "石川県の製造業の出荷額は2024年に3.2兆円で、47都道府県中31位です。1975年は8,661億円でした。"
+    },
+    {
+      "question": "石川県の製造業の事業所数と従業者数は全国で何位？",
+      "answer": "2025年の事業所数は3,088事業所で47都道府県中22位、従業者数は9.7万人で25位です。1975年は事業所数が1.5万事業所、従業者数が11.4万人でした。"
+    },
+    {
+      "question": "石川県の製造業の従業者1人当たり出荷額等は全国で何位？",
+      "answer": "2023年の従業者1人当たり出荷額等は3,259万円で、47都道府県中39位です。1975年は757万円でした。"
+    },
+    {
+      "question": "石川県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、事業所数は353事業所で32位、従業者数は1.1万人で36位です。出荷額等は2023年に1,825億円で39位です。"
+    }
+  ]
+}

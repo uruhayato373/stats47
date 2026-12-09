@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "神奈川県の製造業は、出荷額が2024年に18.7兆円で47都道府県中5位、付加価値額も2024年に5.3兆円で5位と上位に入っています。2025年の事業所数は9,402事業所、従業者数は35.9万人で、いずれも6位です。出荷額は1975年の12兆円から2024年の18.7兆円になりました。一方、従業者数は1975年の69.9万人から2025年は35.9万人です。従業者1人当たりの出荷額等は2023年に5,166万円で12位でした。",
+  "faq": [
+    {
+      "question": "神奈川県の製造業の出荷額は全国で何位？",
+      "answer": "神奈川県の製造業の出荷額は2024年に18.7兆円で、47都道府県中5位です。1975年は12兆円でした。付加価値額も2024年に5.3兆円で5位です。"
+    },
+    {
+      "question": "神奈川県の製造業の事業所数と従業者数は全国で何位？",
+      "answer": "2025年の事業所数は9,402事業所、従業者数は35.9万人で、どちらも47都道府県中6位です。1975年は事業所数が2.3万事業所、従業者数が69.9万人でした。"
+    },
+    {
+      "question": "神奈川県の製造業は従業者1人当たりでどれくらい出荷していますか？",
+      "answer": "2023年の従業者1人当たりの出荷額等は5,166万円で、47都道府県中12位です。1975年は1,718万円でした。"
+    },
+    {
+      "question": "神奈川県の食料品製造業は全国で何位？",
+      "answer": "食料品製造業は、従業者数が2024年6月1日現在で5.1万人、出荷額等が2023年で1.7兆円と、どちらも6位です。事業所数は644事業所で15位です。"
+    }
+  ]
+}

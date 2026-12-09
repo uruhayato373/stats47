@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "愛知県の製造業は、2024年の出荷額が59.3兆円で47都道府県中1位、付加価値額も16.9兆円で1位です。2025年の従業者数は83.5万人で1位、事業所数は1.8万事業所で2位となっています。従業者1人当たりの出荷額等は2023年に6,826万円で4位で、1975年の1,334万円から水準が上がっています。出荷額は1975年の11.5兆円から2024年の59.3兆円になりました。",
+  "faq": [
+    {
+      "question": "愛知県の製造業の出荷額は全国で何位？",
+      "answer": "愛知県の2024年の製造業出荷額は59.3兆円で、47都道府県中1位です。1975年は11.5兆円でした。付加価値額も2024年に16.9兆円で1位です。"
+    },
+    {
+      "question": "愛知県の製造業の事業所数と従業者数は全国で何位？",
+      "answer": "2025年の事業所数は1.8万事業所で47都道府県中2位、従業者数は83.5万人で1位です。1975年は事業所数が5.9万事業所、従業者数が85.9万人でした。"
+    },
+    {
+      "question": "愛知県の従業者1人当たりの出荷額等は全国で何位？",
+      "answer": "2023年の従業者1人当たりの出荷額等は6,826万円で、47都道府県中4位です。1975年は1,334万円でした。"
+    },
+    {
+      "question": "愛知県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、食料品製造業の事業所数は1,140事業所で2位、従業者数は6.5万人で3位です。出荷額等は2023年に2兆円で3位となっています。"
+    }
+  ]
+}

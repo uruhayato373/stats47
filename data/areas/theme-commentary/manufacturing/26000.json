@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "京都府の製造業は、事業所数が2025年に5,053事業所で47都道府県中17位です。付加価値額は2024年に2.4兆円で18位、食料品製造業の事業所数は2024年6月1日現在517事業所で18位となっています。従業者数は2025年に14.5万人で22位、出荷額は2024年に6.4兆円で21位です。事業所数は1975年の3.4万事業所から減り、従業者数も1975年の23.2万人から14.5万人になりました。出荷額は1975年の2.3兆円から6.4兆円になっています。",
+  "faq": [
+    {
+      "question": "京都府の製造業の出荷額は全国で何位？",
+      "answer": "京都府の製造業の出荷額は、2024年に6.4兆円で47都道府県中21位です。1975年は2.3兆円で、最新の値はそれを上回っています。"
+    },
+    {
+      "question": "京都府の製造業の事業所数は全国で何位？",
+      "answer": "京都府の製造業の事業所数は、2025年に5,053事業所で47都道府県中17位です。1975年は3.4万事業所でした。"
+    },
+    {
+      "question": "京都府の製造業の従業者1人当たりの出荷額等は全国で何位？",
+      "answer": "2023年の従業者1人当たりの出荷額等は4,366万円で、47都道府県中20位です。1975年は1,001万円でした。"
+    },
+    {
+      "question": "京都府の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、食料品製造業の事業所数は517事業所で18位、従業者数は2.1万人で19位です。出荷額等は2023年に6,152億円で19位となっています。"
+    }
+  ]
+}

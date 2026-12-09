@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "東京都の2023年の合計特殊出生率は0.99で、47都道府県中47位と最も低く、1980年の1.44から下がっています。一方、2025年の総人口は1,424万人で1位です。1975年は1,167万人でした。2024年の人口増減率は人口千人あたり6.6人の増加で1位で、2021年は人口千人あたり2.7人の減少でした。自然増減率は2024年に人口千人あたり3.7人の減少ですが、順位は2位で、減少の度合いが全国で2番目に小さい位置です。2025年の15〜24歳の県間転入超過数は7万人で、1位となっています。",
+  "faq": [
+    {
+      "question": "東京都の合計特殊出生率は全国で何位？",
+      "answer": "2023年の東京都の合計特殊出生率は0.99で、47都道府県中47位です。全国で最も低い値です。1980年は1.44でした。"
+    },
+    {
+      "question": "東京都の総人口は全国で何位？",
+      "answer": "2025年の東京都の総人口は1,424万人で、47都道府県中1位です。最初の年である1975年は1,167万人でした。"
+    },
+    {
+      "question": "東京都の自然増減率は全国で何位？",
+      "answer": "2024年の東京都の自然増減率は人口千人あたり3.7人の減少で、47都道府県中2位です。減少の度合いは全国で2番目に小さい位置にあたります。2021年は人口千人あたり2.1人の減少でした。"
+    },
+    {
+      "question": "東京都の若い世代の県間転入超過数は全国で何位？",
+      "answer": "2025年の15〜24歳の県間転入超過数は7万人、25〜34歳は2.1万人で、どちらも47都道府県中1位です。2020年は15〜24歳が6.2万人、25〜34歳が7,218人でした。"
+    }
+  ]
+}

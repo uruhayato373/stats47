@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "岩手県の2024年の人口増減率は人口千人あたり-15.7人で、47都道府県中45位と下位です。自然増減率も人口千人あたり-12.7人で45位です。2021年はそれぞれ-11.6人、-9.2人でした。2023年の合計特殊出生率は1.16で39位、1980年は1.95でした。2025年の総人口は112万人で32位で、1975年の139万人より少なくなっています。",
+  "faq": [
+    {
+      "question": "岩手県の人口増減率は全国で何位？",
+      "answer": "2024年の岩手県の人口増減率は人口千人あたり-15.7人で、47都道府県中45位です。最も低い側に近い順位です。2021年は人口千人あたり-11.6人でした。"
+    },
+    {
+      "question": "岩手県の合計特殊出生率は全国で何位？",
+      "answer": "2023年の岩手県の合計特殊出生率は1.16で、47都道府県中39位です。1980年は1.95でした。同じ2023年の出生数は5,432人で、36位です。"
+    },
+    {
+      "question": "岩手県の総人口は全国で何位？",
+      "answer": "2025年の岩手県の総人口は112万人で、47都道府県中32位です。1975年は139万人でした。"
+    },
+    {
+      "question": "岩手県の若い世代の県間転入超過数は？",
+      "answer": "2025年の15〜24歳の県間転入超過数は-3,361人で33位、25〜34歳は-645人で23位です。2020年はそれぞれ-3,455人、-253人でした。"
+    }
+  ]
+}

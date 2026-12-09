@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "新潟県の製造業は、事業所数が2025年に5,570事業所で47都道府県中14位、従業者数が17.5万人で17位と、規模は上位に入ります。食料品製造業も上位で、従業者数は3.1万人で12位、事業所数は679事業所で13位です。一方、従業者1人当たりの出荷額等は2023年に3,029万円で43位と下位です。出荷額は2024年に5.6兆円で26位、付加価値額は2.1兆円で20位です。",
+  "faq": [
+    {
+      "question": "新潟県の製造業の事業所数は全国で何位？",
+      "answer": "新潟県の製造業の事業所数は2025年に5,570事業所で、47都道府県中14位です。1975年は2.3万事業所でした。"
+    },
+    {
+      "question": "新潟県の製造業の従業者数は全国で何位？",
+      "answer": "新潟県の製造業の従業者数は2025年に17.5万人で、47都道府県中17位です。1975年は25.7万人でした。"
+    },
+    {
+      "question": "新潟県の製造業の出荷額は全国で何位？",
+      "answer": "新潟県の製造業の出荷額は2024年に5.6兆円で、47都道府県中26位です。1975年は2.1兆円でした。付加価値額は2.1兆円で20位です。"
+    },
+    {
+      "question": "新潟県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、新潟県の食料品製造業は事業所数が679事業所で13位、従業者数が3.1万人で12位です。出荷額等は2023年（2024年調査・再集計参考値）で8,185億円、14位です。"
+    }
+  ]
+}

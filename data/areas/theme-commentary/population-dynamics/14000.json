@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "神奈川県の2025年の総人口は919万人で、47都道府県中2位です。1975年の640万人と比べて、人口の多い県であることが続いています。一方、2023年の合計特殊出生率は1.13で42位と低い側にあり、1980年の1.7から下がりました。2024年の自然増減率は人口千人あたりマイナス5.2人で、順位は5位です。2025年の15〜24歳の県間転入超過数は2.3万人、25〜34歳は7,035人で、いずれも2位です。",
+  "faq": [
+    {
+      "question": "神奈川県の総人口は全国で何位？",
+      "answer": "2025年の神奈川県の総人口は919万人で、47都道府県中2位です。1975年は640万人でした。"
+    },
+    {
+      "question": "神奈川県の合計特殊出生率は全国で何位？",
+      "answer": "2023年の神奈川県の合計特殊出生率は1.13で、47都道府県中42位です。1980年は1.7でした。出生数は2023年に5.4万人で、3位です。"
+    },
+    {
+      "question": "神奈川県の人口増減率は全国で何位？",
+      "answer": "2024年の神奈川県の人口増減率は人口千人あたりマイナス0.5人で、47都道府県中3位です。2021年はマイナス0.1人でした。"
+    },
+    {
+      "question": "神奈川県の若い世代の県間転入超過数は全国で何位？",
+      "answer": "2025年の神奈川県は、15〜24歳の県間転入超過数が2.3万人、25〜34歳が7,035人で、どちらも47都道府県中2位です。"
+    }
+  ]
+}

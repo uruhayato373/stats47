@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福井県の製造業で順位が最も低いのは食料品製造業です。2024年6月1日現在の従業者数は4,199人で47都道府県中47位、2023年の出荷額等は649億円で47位です。食料品製造業の事業所数は208事業所で44位でした。製造業全体では、2024年の出荷額は2.7兆円で34位、付加価値額は9,456億円で35位です。2025年の従業者数は7.5万人で31位、事業所数は2,463事業所で28位です。",
+  "faq": [
+    {
+      "question": "福井県の製造業の出荷額は全国で何位？",
+      "answer": "福井県の2024年の製造業出荷額は2.7兆円で、47都道府県中34位です。1975年は6,820億円でした。付加価値額は2024年に9,456億円で35位です。"
+    },
+    {
+      "question": "福井県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、食料品製造業の事業所数は208事業所で44位、従業者数は4,199人で47位です。2023年の出荷額等は649億円で47位です。"
+    },
+    {
+      "question": "福井県の製造業の事業所数と従業者数は全国で何位？",
+      "answer": "2025年の製造業の事業所数は2,463事業所で28位、従業者数は7.5万人で31位です。1975年は事業所数が9,762事業所、従業者数が9.8万人でした。"
+    },
+    {
+      "question": "福井県の製造業の従業者1人当たり出荷額等は全国で何位？",
+      "answer": "2023年の従業者1人当たりの出荷額等は3,535万円で、47都道府県中30位です。1975年は698万円でした。"
+    }
+  ]
+}

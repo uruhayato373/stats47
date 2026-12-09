@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "宮城県の合計特殊出生率は2023年に1.07で、47都道府県中45位と、最も低い側に近い水準です。1980年は1.86でした。高齢単独世帯は一般世帯に対して9.92%（2020年）で46位、高齢夫婦のみの世帯の割合も10.47%で45位と、いずれも低い側にあります。一方、高齢化率は2025年に30.06%で37位です。2005年は19.9%でした。婚姻率は2022年に人口千人あたり3.7件で17位です。",
+  "faq": [
+    {
+      "question": "宮城県の合計特殊出生率は全国で何位？",
+      "answer": "宮城県の合計特殊出生率は2023年に1.07で、47都道府県中45位です。全国で最も低い側に近い順位です。1980年は1.86でした。"
+    },
+    {
+      "question": "宮城県の高齢化率は全国で何位？",
+      "answer": "宮城県の高齢化率は2025年に30.06%で、47都道府県中37位です。2005年は19.9%でした。"
+    },
+    {
+      "question": "宮城県の高齢単独世帯の割合は全国で何位？",
+      "answer": "宮城県の高齢単独世帯は、2020年に一般世帯に対して9.92%で、47都道府県中46位です。1980年は1.38%でした。"
+    },
+    {
+      "question": "宮城県の婚姻率は全国で何位？",
+      "answer": "宮城県の婚姻率は2022年に人口千人あたり3.7件で、47都道府県中17位です。1975年は人口千人あたり8.58件でした。"
+    }
+  ]
+}

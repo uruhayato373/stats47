@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山口県の製造業は、従業者1人当たりの出荷額等が2023年に7,917万円で、47都道府県中2位と全国でも最も高い水準にあります。付加価値額は2024年に2.4兆円で17位、出荷額は2024年に7.3兆円で18位です。出荷額は1975年の2.6兆円から増えています。一方、2025年の事業所数は1,927事業所で34位、従業者数は9.7万人で26位です。事業所数は1975年の5,775事業所から、従業者数は1975年の14.3万人から、それぞれ減っています。",
+  "faq": [
+    {
+      "question": "山口県の製造業の出荷額は全国で何位？",
+      "answer": "山口県の製造業の出荷額は2024年に7.3兆円で、47都道府県中18位です。1975年は2.6兆円でした。付加価値額は2024年に2.4兆円で17位です。"
+    },
+    {
+      "question": "山口県の製造業の従業者1人当たり出荷額等は全国で何位？",
+      "answer": "2023年の従業者1人当たりの出荷額等は7,917万円で、47都道府県中2位です。1975年は1,816万円でした。全国でも最も高い水準の一つです。"
+    },
+    {
+      "question": "山口県の製造業の事業所数と従業者数は全国で何位？",
+      "answer": "2025年の事業所数は1,927事業所で34位、従業者数は9.7万人で26位です。1975年は事業所数が5,775事業所、従業者数が14.3万人でした。"
+    },
+    {
+      "question": "山口県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、食料品製造業の事業所数は348事業所で33位、従業者数は1.2万人で34位です。2023年の出荷額等は2,722億円で36位です。"
+    }
+  ]
+}

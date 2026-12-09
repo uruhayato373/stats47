@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "滋賀県の製造業は、従業者1人当たりの出荷額等が2023年で5,388万円と、47都道府県中10位です。付加価値額は2024年で3兆円、14位でした。出荷額は2024年で9.4兆円、15位で、1975年の1.4兆円から増えています。従業者数は2025年で17.1万人の18位、事業所数は3,020事業所の23位です。一方、食料品製造業の事業所数は222事業所で42位にとどまります。",
+  "faq": [
+    {
+      "question": "滋賀県の製造業の出荷額は全国で何位？",
+      "answer": "滋賀県の製造業の出荷額は2024年で9.4兆円で、47都道府県中15位です。1975年は1.4兆円でした。付加価値額は2024年で3兆円、14位です。"
+    },
+    {
+      "question": "滋賀県の製造業の従業者数は全国で何位？",
+      "answer": "滋賀県の製造業の従業者数は2025年で17.1万人で、47都道府県中18位です。1975年は13.3万人でした。事業所数は2025年で3,020事業所、23位です。"
+    },
+    {
+      "question": "滋賀県の製造業は従業者1人当たりの出荷額等で全国何位？",
+      "answer": "2023年の従業者1人当たりの出荷額等は5,388万円で、47都道府県中10位です。1975年は1,072万円でした。"
+    },
+    {
+      "question": "滋賀県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、食料品製造業の事業所数は222事業所で42位、従業者数は1.2万人で33位です。出荷額等は2023年で4,007億円、29位です。"
+    }
+  ]
+}

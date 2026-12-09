@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "富山県の65歳以上世帯割合は2020年に50.86%で、47都道府県中7位と上位です。1980年の32.95%から上がりました。高齢者の一人暮らしの割合は2020年に13.9%で44位と低く、1980年の4%から上がっています。高齢化率は2025年に33.47%で20位、2005年の23.2%から上がりました。合計特殊出生率は2023年に1.35で15位、1980年は1.77でした。婚姻率は2022年に人口千人あたり3.44件で34位です。",
+  "faq": [
+    {
+      "question": "富山県の高齢化率は全国で何位？",
+      "answer": "富山県の高齢化率は2025年に33.47%で、47都道府県中20位です。2005年は23.2%でした。"
+    },
+    {
+      "question": "富山県の合計特殊出生率は全国で何位？",
+      "answer": "富山県の合計特殊出生率は2023年に1.35で、47都道府県中15位です。1980年は1.77でした。"
+    },
+    {
+      "question": "富山県の65歳以上世帯割合は全国で何位？",
+      "answer": "富山県の65歳以上世帯割合は2020年に50.86%で、47都道府県中7位です。1980年は32.95%でした。"
+    },
+    {
+      "question": "富山県の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "富山県の高齢者の一人暮らしの割合は2020年に13.9%で、47都道府県中44位です。1980年は4%でした。"
+    }
+  ]
+}

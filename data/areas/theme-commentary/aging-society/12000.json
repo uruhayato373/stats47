@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "千葉県で順位が目立つのは婚姻率で、2022年は人口千人あたり3.96件、47都道府県中9位と上位です。一方、2025年の高齢化率は28.41%で40位、2005年の17.5%から上がりました。2023年の合計特殊出生率は1.14で40位、1980年は1.74でした。2022年の年少人口指数は15〜64歳100人に対して18.9人で38位、1975年は39.5人でした。",
+  "faq": [
+    {
+      "question": "千葉県の婚姻率は全国で何位？",
+      "answer": "千葉県の2022年の婚姻率は人口千人あたり3.96件で、47都道府県中9位です。大きい順で上位に入ります。1975年は人口千人あたり8.89件でした。"
+    },
+    {
+      "question": "千葉県の高齢化率は全国で何位？",
+      "answer": "千葉県の2025年の高齢化率は28.41%で、47都道府県中40位です。2005年は17.5%でした。"
+    },
+    {
+      "question": "千葉県の合計特殊出生率は全国で何位？",
+      "answer": "千葉県の2023年の合計特殊出生率は1.14で、47都道府県中40位です。1980年は1.74でした。"
+    },
+    {
+      "question": "千葉県の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "千葉県の2020年の高齢者の一人暮らしの割合は17.6%で、47都道府県中20位です。1980年は5.6%でした。"
+    }
+  ]
+}

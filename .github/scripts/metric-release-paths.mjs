@@ -21,6 +21,12 @@ export const METRIC_RELEASE_KINDS = [
     overlay: false,
     reason: "中継は本番の解説を取り次ぐ。手元で返すように変えた記録が無く、E2E で確かめるまでは今の挙動を保つ",
   },
+  {
+    id: "area-theme-commentary",
+    pattern: String.raw`areas\/[0-9]{5}\/themes\/[a-z0-9-]+\/commentary\.json`,
+    overlay: false,
+    reason: "中継は本番の解説を取り次ぐ。市区町村ランキングの解説と同じく、E2E で確かめるまでは手元から返さない",
+  },
   { id: "city-databook", pattern: String.raw`areas\/[0-9]{5}\/cities\/[0-9]{5}\/databook\.json`, overlay: true },
   {
     id: "categories",
