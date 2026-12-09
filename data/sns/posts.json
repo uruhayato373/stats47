@@ -35901,7 +35901,7 @@
     },
     {
       "id": 1103,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -35910,7 +35910,7 @@
         "note": "2026-10-09 オーナーがチャットで全件承認を指示"
       },
       "created_at": "2026-10-09T03:56:58.813Z",
-      "updated_at": "2026-11-07T22:51:18.713Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "post_type": "carousel",
       "domain": "area-carousel",
@@ -35993,11 +35993,12 @@
           "width": 1080,
           "height": 1350
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1104,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -36006,7 +36007,7 @@
         "note": "2026-10-09 オーナーがチャットで全件承認を指示"
       },
       "created_at": "2026-10-09T03:56:59.099Z",
-      "updated_at": "2026-11-07T22:51:19.901Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "post_type": "reel",
       "domain": "ranking-quiz-reel",
@@ -36024,11 +36025,12 @@
           "mime": "video/mp4",
           "source": "sns/ranking-quiz-reel/tuna-consumption-quantity/instagram/reel.mp4"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1105,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -36037,7 +36039,7 @@
         "note": "2026-10-09 オーナーがチャットで全件承認を指示"
       },
       "created_at": "2026-10-09T03:56:59.252Z",
-      "updated_at": "2026-11-07T22:51:35.631Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "post_type": "carousel",
       "domain": "correlation-carousel",
@@ -36120,11 +36122,12 @@
           "width": 1080,
           "height": 1350
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1106,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -36133,7 +36136,7 @@
         "note": "2026-10-09 オーナーがチャットで全件承認を指示"
       },
       "created_at": "2026-10-09T03:56:59.707Z",
-      "updated_at": "2026-11-07T22:51:50.698Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "post_type": "carousel",
       "domain": "ranking-quiz",
@@ -36216,11 +36219,12 @@
           "width": 1080,
           "height": 1350
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1107,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -36229,7 +36233,7 @@
         "note": "2026-10-09 オーナーがチャットで全件承認を指示"
       },
       "created_at": "2026-10-09T03:56:59.871Z",
-      "updated_at": "2026-11-07T22:52:01.588Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "post_type": "carousel",
       "domain": "compare-carousel",
@@ -36297,11 +36301,12 @@
           "width": 1080,
           "height": 1350
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1108,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -36310,7 +36315,7 @@
         "note": "2026-10-09 オーナーがチャットで全件承認を指示"
       },
       "created_at": "2026-10-09T03:57:00.139Z",
-      "updated_at": "2026-11-07T22:52:16.488Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "post_type": "carousel",
       "domain": "area-carousel",
@@ -36393,7 +36398,8 @@
           "width": 1080,
           "height": 1350
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1109,
@@ -36674,7 +36680,7 @@
     },
     {
       "id": 1115,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -36683,7 +36689,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.424Z",
-      "updated_at": "2026-10-16T01:02:21.445Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "area-carousel",
       "content_key": "02000",
@@ -36786,11 +36792,12 @@
         }
       ],
       "survey_ids": "[\"weather-statistics\",\"economic-census-activity\",\"census\",\"life-tables\",\"wage-structure-survey\",\"population-estimates\",\"social-education-survey\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://www.mhlw.go.jp/toukei/list/81-1.html\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://www.mhlw.go.jp/toukei/list/81-1.html\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1116,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -36799,7 +36806,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.440Z",
-      "updated_at": "2026-10-16T01:02:25.984Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "area-carousel",
       "content_key": "07000",
@@ -36902,11 +36909,12 @@
         }
       ],
       "survey_ids": "[\"household-survey\",\"area-survey\",\"census\",\"school-basic-survey\",\"life-tables\",\"weather-statistics\",\"accommodation-survey\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://www.mhlw.go.jp/toukei/list/81-1.html\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://www.mhlw.go.jp/toukei/list/81-1.html\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1117,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -36915,7 +36923,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.457Z",
-      "updated_at": "2026-10-16T01:02:29.915Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "area-carousel",
       "content_key": "09000",
@@ -37018,11 +37026,12 @@
         }
       ],
       "survey_ids": "[\"livestock-statistics\",\"population-estimates\",\"census\",\"household-survey\",\"police-statistics\",\"life-tables\"]",
-      "provenance_urls": "[\"https://www.maff.go.jp/j/tokei/kouhyou/tikusan/\",\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://www.mhlw.go.jp/toukei/list/81-1.html\"]"
+      "provenance_urls": "[\"https://www.maff.go.jp/j/tokei/kouhyou/tikusan/\",\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://www.mhlw.go.jp/toukei/list/81-1.html\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1118,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -37031,7 +37040,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.473Z",
-      "updated_at": "2026-10-16T01:02:35.535Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "area-carousel",
       "content_key": "10000",
@@ -37134,11 +37143,12 @@
         }
       ],
       "survey_ids": "[\"household-survey\",\"weather-statistics\",\"population-estimates\",\"census\",\"police-statistics\",\"retail-price-survey\",\"road-statistics\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1119,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -37147,7 +37157,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.489Z",
-      "updated_at": "2026-10-16T01:02:40.614Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "area-carousel",
       "content_key": "14000",
@@ -37250,11 +37260,12 @@
         }
       ],
       "survey_ids": "[\"national-household-survey\",\"census\",\"population-estimates\",\"social-education-survey\",\"health-admin-report\",\"medical-facility-survey\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1120,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -37263,7 +37274,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.504Z",
-      "updated_at": "2026-10-16T01:02:45.055Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "area-carousel",
       "content_key": "16000",
@@ -37366,11 +37377,12 @@
         }
       ],
       "survey_ids": "[\"housing-land-survey\",\"weather-statistics\",\"population-estimates\",\"census\",\"social-education-survey\",\"school-basic-survey\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1121,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -37379,7 +37391,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.519Z",
-      "updated_at": "2026-10-16T01:02:48.804Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "area-carousel",
       "content_key": "18000",
@@ -37482,11 +37494,12 @@
         }
       ],
       "survey_ids": "[\"weather-statistics\",\"population-estimates\",\"census\",\"health-admin-report\",\"job-placement-statistics\",\"labor-market-annual\",\"livestock-statistics\",\"accommodation-survey\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://www.maff.go.jp/j/tokei/kouhyou/tikusan/\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://www.maff.go.jp/j/tokei/kouhyou/tikusan/\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1122,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -37495,7 +37508,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.535Z",
-      "updated_at": "2026-10-16T01:02:53.709Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "area-carousel",
       "content_key": "19000",
@@ -37598,11 +37611,12 @@
         }
       ],
       "survey_ids": "[\"population-estimates\",\"census\",\"social-education-survey\",\"health-admin-report\",\"area-survey\",\"agriculture-forestry-census\",\"crop-statistics\",\"prefectural-land-price-survey\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1123,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -37611,7 +37625,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.551Z",
-      "updated_at": "2026-10-16T01:02:57.460Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "area-carousel",
       "content_key": "29000",
@@ -37714,11 +37728,12 @@
         }
       ],
       "survey_ids": "[\"census\",\"life-tables\",\"household-survey\",\"population-estimates\",\"prefectural-energy-consumption-statistics\",\"prefectural-accounts\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://www.mhlw.go.jp/toukei/list/81-1.html\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://www.mhlw.go.jp/toukei/list/81-1.html\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1124,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -37727,7 +37742,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.566Z",
-      "updated_at": "2026-10-16T01:03:03.487Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "area-carousel",
       "content_key": "32000",
@@ -37830,11 +37845,12 @@
         }
       ],
       "survey_ids": "[\"weather-statistics\",\"police-statistics\",\"population-estimates\",\"census\",\"social-education-survey\",\"vital-statistics\",\"accommodation-survey\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://www.mhlw.go.jp/toukei/list/81-1.html\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://www.mhlw.go.jp/toukei/list/81-1.html\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1125,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -37843,7 +37859,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.591Z",
-      "updated_at": "2026-10-16T01:03:07.796Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "area-carousel",
       "content_key": "34000",
@@ -37946,11 +37962,12 @@
         }
       ],
       "survey_ids": "[\"life-tables\",\"prefectural-energy-consumption-statistics\",\"area-survey\",\"census\",\"natural-park-area\",\"vital-statistics\",\"crop-statistics\"]",
-      "provenance_urls": "[\"https://www.mhlw.go.jp/toukei/list/81-1.html\",\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.mhlw.go.jp/toukei/list/81-1.html\",\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1126,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -37959,7 +37976,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.610Z",
-      "updated_at": "2026-10-16T01:03:11.923Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "area-carousel",
       "content_key": "41000",
@@ -38062,11 +38079,12 @@
         }
       ],
       "survey_ids": "[\"area-survey\",\"census\",\"crop-statistics\",\"population-estimates\",\"fire-annual-report\",\"medical-facility-survey\",\"accommodation-survey\",\"prefectural-accounts\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1127,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -38075,7 +38093,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.627Z",
-      "updated_at": "2026-10-16T01:03:16.015Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "area-carousel",
       "content_key": "46000",
@@ -38178,7 +38196,8 @@
         }
       ],
       "survey_ids": "[\"weather-statistics\",\"population-estimates\",\"medical-facility-survey\",\"census\",\"vital-statistics\",\"retail-price-survey\",\"local-tax\",\"prefectural-land-price-survey\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://www.mhlw.go.jp/toukei/list/81-1.html\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://www.mhlw.go.jp/toukei/list/81-1.html\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1128,
@@ -38412,7 +38431,7 @@
     },
     {
       "id": 1133,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -38421,7 +38440,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.726Z",
-      "updated_at": "2026-10-16T01:03:26.399Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "correlation-carousel",
       "content_key": "actual-income-worker-households-per-month--consumption-expenditure-total",
@@ -38525,11 +38544,12 @@
         }
       ],
       "survey_ids": "[\"household-survey\",\"kakei-chousa\",\"population-estimates\",\"census\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00200561\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00200561\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1134,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -38538,7 +38558,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.742Z",
-      "updated_at": "2026-10-16T01:03:30.161Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "correlation-carousel",
       "content_key": "employed-people-ratio-secondary--dual-income-household-ratio",
@@ -38642,7 +38662,8 @@
         }
       ],
       "survey_ids": "[\"census\",\"population-estimates\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1135,
@@ -38782,7 +38803,7 @@
     },
     {
       "id": 1137,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -38791,7 +38812,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.826Z",
-      "updated_at": "2026-10-16T01:03:35.077Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "agricultural-employment-population",
@@ -38862,11 +38883,12 @@
         }
       ],
       "survey_ids": "[\"agriculture-forestry-census\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1138,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -38875,7 +38897,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.857Z",
-      "updated_at": "2026-10-16T01:03:37.807Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "agricultural-output",
@@ -38946,7 +38968,8 @@
         }
       ],
       "survey_ids": "[\"agricultural-income-statistics\"]",
-      "provenance_urls": "[\"https://www.e-stat.go.jp/stat-search/files?layout=datalist&lid=000001478969&page=1\"]"
+      "provenance_urls": "[\"https://www.e-stat.go.jp/stat-search/files?layout=datalist&lid=000001478969&page=1\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1139,
@@ -38992,7 +39015,7 @@
     },
     {
       "id": 1140,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -39001,7 +39024,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.909Z",
-      "updated_at": "2026-10-16T01:03:42.429Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "average-temperature",
@@ -39072,11 +39095,12 @@
         }
       ],
       "survey_ids": "[\"weather-statistics\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1141,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -39085,7 +39109,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.925Z",
-      "updated_at": "2026-10-16T01:03:43.311Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "avg-propensity-to-consume-worker-households",
@@ -39156,7 +39180,8 @@
         }
       ],
       "survey_ids": "[\"household-survey\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1142,
@@ -39208,7 +39233,7 @@
     },
     {
       "id": 1143,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -39217,7 +39242,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.978Z",
-      "updated_at": "2026-10-16T01:15:29.714Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "consumption-expenditure-multi-person-households-per-month",
@@ -39288,7 +39313,8 @@
         }
       ],
       "survey_ids": "[\"household-survey\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1144,
@@ -39340,7 +39366,7 @@
     },
     {
       "id": 1145,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -39349,7 +39375,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.016Z",
-      "updated_at": "2026-10-16T01:03:48.306Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "convenience-store-sales",
@@ -39420,7 +39446,8 @@
         }
       ],
       "survey_ids": "[\"commercial-dynamics-survey\"]",
-      "provenance_urls": "[\"https://www.meti.go.jp/statistics/tyo/syoudou/\"]"
+      "provenance_urls": "[\"https://www.meti.go.jp/statistics/tyo/syoudou/\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1146,
@@ -39472,7 +39499,7 @@
     },
     {
       "id": 1147,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -39481,7 +39508,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.052Z",
-      "updated_at": "2026-10-16T01:03:51.288Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "current-liabilities-balance-multi-person-households-per-household",
@@ -39552,7 +39579,8 @@
         }
       ],
       "survey_ids": "[\"national-household-survey\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1148,
@@ -39604,7 +39632,7 @@
     },
     {
       "id": 1149,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -39613,7 +39641,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.087Z",
-      "updated_at": "2026-10-16T01:03:54.972Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "day-time-population",
@@ -39684,7 +39712,8 @@
         }
       ],
       "survey_ids": "[\"census\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1150,
@@ -39778,7 +39807,7 @@
     },
     {
       "id": 1152,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -39787,7 +39816,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.211Z",
-      "updated_at": "2026-10-16T01:03:57.231Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "final-energy-consumption-per-capita",
@@ -39858,7 +39887,8 @@
         }
       ],
       "survey_ids": "[\"prefectural-energy-consumption-statistics\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1153,
@@ -39904,7 +39934,7 @@
     },
     {
       "id": 1154,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -39913,7 +39943,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.275Z",
-      "updated_at": "2026-10-16T01:04:01.601Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "general-households",
@@ -39984,7 +40014,8 @@
         }
       ],
       "survey_ids": "[\"census\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1155,
@@ -40078,7 +40109,7 @@
     },
     {
       "id": 1157,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -40087,7 +40118,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.393Z",
-      "updated_at": "2026-10-16T01:04:03.623Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "late-elderly-medical-expense-per-insured",
@@ -40158,7 +40189,8 @@
         }
       ],
       "survey_ids": "[\"late-elderly-medical-annual-report\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1158,
@@ -40210,7 +40242,7 @@
     },
     {
       "id": 1159,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -40219,7 +40251,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.438Z",
-      "updated_at": "2026-10-16T01:04:08.339Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "minimum-wage-by-region",
@@ -40290,7 +40322,8 @@
         }
       ],
       "survey_ids": "[\"minimum-wage\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1160,
@@ -40340,7 +40373,7 @@
     },
     {
       "id": 1161,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -40349,7 +40382,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.483Z",
-      "updated_at": "2026-10-16T01:04:12.775Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "number-of-establishments-manufacturing",
@@ -40420,7 +40453,8 @@
         }
       ],
       "survey_ids": "[\"economic-census-basic\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1162,
@@ -40514,7 +40548,7 @@
     },
     {
       "id": 1164,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -40523,7 +40557,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.624Z",
-      "updated_at": "2026-10-16T01:04:15.904Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "private-rental-housing-rent-per-3-3m2",
@@ -40594,11 +40628,12 @@
         }
       ],
       "survey_ids": "[\"retail-price-survey\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1165,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -40607,7 +40642,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.668Z",
-      "updated_at": "2026-10-16T01:04:18.851Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "railway-station-count",
@@ -40678,7 +40713,8 @@
         }
       ],
       "survey_ids": "[\"mlit-ksj\"]",
-      "provenance_urls": "[\"https://nlftp.mlit.go.jp/ksj/index.html\"]"
+      "provenance_urls": "[\"https://nlftp.mlit.go.jp/ksj/index.html\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1166,
@@ -40730,7 +40766,7 @@
     },
     {
       "id": 1167,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -40739,7 +40775,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.718Z",
-      "updated_at": "2026-10-16T01:04:22.983Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "road-total-length",
@@ -40810,7 +40846,8 @@
         }
       ],
       "survey_ids": "[\"road-statistics\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1168,
@@ -40862,7 +40899,7 @@
     },
     {
       "id": 1169,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -40871,7 +40908,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.751Z",
-      "updated_at": "2026-10-16T01:04:25.633Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "room-utilization-rate",
@@ -40942,11 +40979,12 @@
         }
       ],
       "survey_ids": "[\"accommodation-survey\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1170,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -40955,7 +40993,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.836Z",
-      "updated_at": "2026-10-16T01:04:29.077Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "vacant-housing-rate",
@@ -41026,7 +41064,8 @@
         }
       ],
       "survey_ids": "[\"housing-land-survey\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/jyutaku/2023/index.html\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/jyutaku/2023/index.html\"]",
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1171,
@@ -41829,7 +41868,7 @@
     },
     {
       "id": 1187,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -41838,7 +41877,7 @@
         "note": "2026-10-12 オーナーがこの6本の予約投稿と予約日時の台帳反映を明示依頼。"
       },
       "created_at": "2026-10-12T01:54:01.936Z",
-      "updated_at": "2026-10-16T01:04:42.180Z",
+      "updated_at": "2026-12-09T13:50:01.364Z",
       "platform": "instagram",
       "post_type": "carousel",
       "domain": "tile-change",
@@ -41909,7 +41948,8 @@
             "key": "sns-assets/instagram/1187/image-3/2e025cbd5eb0a1b4a9cda7fe12fa2dbc9d025c40cab218ad25a974e1291819b8.png"
           }
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T13:50:01.286Z"
     },
     {
       "id": 1188,
