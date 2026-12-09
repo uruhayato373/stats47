@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "高知県の住宅地の取引価格標本数は2025年中で193件にとどまり、47都道府県中47位で最も少ない水準です。工業地の標準価格変動率も2024年に-0.6%と47位で、最も低くなっています。住民1人あたり固定資産税は2022年度に5.8万円で45位と低く、2010年度の5.6万円から並べて見るとほぼ近い水準です。一方、住宅地の取引単価中央値（100〜300㎡未満）は55,000円/m²で17位、公示価格中央値は45,200円/m²で18位と中位より上に位置します。",
+  "faq": [
+    {
+      "question": "高知県の住宅地の取引件数は全国で何位？",
+      "answer": "高知県の住宅地の取引価格標本数は2025年中で193件でした。47都道府県中47位で、最も少ない結果です。"
+    },
+    {
+      "question": "高知県の住宅地の地価変動率は？",
+      "answer": "高知県の住宅地地価変動率は2024年に-0.5%で、47都道府県中34位でした。1976年は1.2%でした。"
+    },
+    {
+      "question": "高知県の住宅地の公示価格は全国で何位？",
+      "answer": "高知県の住宅地の公示価格中央値（100〜300㎡未満）は2025年1月1日時点で45,200円/m²です。47都道府県中18位でした。"
+    },
+    {
+      "question": "高知県の住民1人あたり固定資産税は全国で何位？",
+      "answer": "高知県の住民1人あたり固定資産税は2022年度に5.8万円で、47都道府県中45位と低い水準です。2010年度は5.6万円でした。"
+    }
+  ]
+}

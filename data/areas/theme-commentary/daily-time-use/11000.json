@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "埼玉県は、女性有業者の趣味・娯楽時間が2021年に36分で47都道府県中2位(最も長い側)と目立ちます。男性の家事時間も30分で3位で、1991年の7分から長くなりました。一方、男性の睡眠時間は472分で44位、女性有業者の仕事時間は264分で44位と下位です。女性の家事時間は160分で9位ですが、1991年の172分からは短くなっています。",
+  "faq": [
+    {
+      "question": "埼玉県の男性の家事時間は全国で何位？",
+      "answer": "2021年の埼玉県の男性の家事時間は30分で、47都道府県中3位です。1991年は7分でした。"
+    },
+    {
+      "question": "埼玉県の女性有業者の趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の埼玉県の女性有業者の趣味・娯楽時間は36分で、47都道府県中2位です。1981年は21分でした。男性有業者は50分で15位です。"
+    },
+    {
+      "question": "埼玉県の睡眠時間は全国で何位？",
+      "answer": "2021年の埼玉県の睡眠時間は、男性が472分で47都道府県中44位、女性が464分で36位です。1986年は男性466分、女性454分でした。"
+    },
+    {
+      "question": "埼玉県の有業者の仕事時間は全国で何位？",
+      "answer": "2021年の埼玉県の女性有業者の仕事時間は264分で47都道府県中44位、男性有業者は382分で34位です。1981年は女性351分、男性433分でした。"
+    }
+  ]
+}

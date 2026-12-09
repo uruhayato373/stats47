@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "東京都は、年度内の新規成立事業所数が2024年度に1.8万所、消滅事業所数が1.4万所で、どちらも全国で最も多い都道府県です。2021年の会社・個人経営の企業総数は42.4万企業等、従業者総数は1,397万人で、これも全国1位です。開業率（雇用保険適用事業所）は2024年度に4.4%で3位、廃業率は3.5%で25位でした。開業率は2022年度も4.4%で、廃業率は2022年度の3.3%から2024年度は3.5%になっています。",
+  "faq": [
+    {
+      "question": "東京都の開業率は全国で何位？",
+      "answer": "東京都の開業率（雇用保険適用事業所）は2024年度に4.4%で、47都道府県中3位です。2022年度も4.4%でした。"
+    },
+    {
+      "question": "東京都の廃業率は全国で何位？",
+      "answer": "東京都の廃業率（雇用保険適用事業所）は2024年度に3.5%で、47都道府県中25位です。2022年度は3.3%でした。"
+    },
+    {
+      "question": "東京都の新規成立事業所数と消滅事業所数は全国で何位？",
+      "answer": "2024年度の年度内の新規成立事業所数は1.8万所、消滅事業所数は1.4万所で、どちらも47都道府県中1位（最も多い）です。2022年度はそれぞれ1.7万所、1.3万所でした。"
+    },
+    {
+      "question": "東京都の企業数や従業者数は全国で何位？",
+      "answer": "2021年の会社・個人経営の企業総数は42.4万企業等、従業者総数は1,397万人で、いずれも47都道府県中1位です。常用雇用者0〜4人の企業数も30.5万企業等で1位です。"
+    }
+  ]
+}

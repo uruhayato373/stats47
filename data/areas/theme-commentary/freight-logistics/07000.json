@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "福島県の物流と貨物輸送を順位で見ると、主要道路実延長(面積あたり)は2023年度に0.45kmで、47都道府県中38位と低い側にあります。航空貨物輸送量は2023年度に2,241kgで33位です。一方、JR貨物発送量は2023年度に459,217トンで17位、トラック事業者は1,152者で17位と中位より上にあります。JR貨物発送量は2005年度の585,153トンから2023年度の459,217トンになりました。",
+  "faq": [
+    {
+      "question": "福島県のJR貨物発送量は全国で何位？",
+      "answer": "福島県のJR貨物発送量は2023年度に459,217トンで、47都道府県中17位です。2005年度は585,153トンでした。"
+    },
+    {
+      "question": "福島県のトラック事業者数は全国で何位？",
+      "answer": "福島県のトラック事業者は2023年度に1,152者で、47都道府県中17位です。1975年度は442者でした。"
+    },
+    {
+      "question": "福島県の海上出入貨物は全国で何位？",
+      "answer": "福島県の海上出入貨物は2023年に21,866,214トンで、対象の39都道府県中25位です。2005年は22,302,611トンでした。"
+    },
+    {
+      "question": "福島県の主要道路実延長(面積あたり)は全国で何位？",
+      "answer": "福島県の主要道路実延長は面積あたりで2023年度に0.45kmあり、47都道府県中38位です。1975年度は0.41kmでした。"
+    }
+  ]
+}

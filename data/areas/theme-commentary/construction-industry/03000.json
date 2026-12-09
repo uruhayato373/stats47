@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岩手県の建設業で順位が最も高いのは、55歳以上の建設業就業者の2.5万人で、2020年は47都道府県中21位でした。従業者数は2021年に4.8万人で25位、建設業就業者総数（常住地別）は2020年に5.6万人で26位です。一方、2023年度の元請完成工事高は5,368億円で34位、許可業者数は4,030業者で36位でした。元請完成工事高は1975年度の1,721億円から、2023年度は5,368億円になっています。従業者数は2011年の5.2万人から2021年は4.8万人でした。",
+  "faq": [
+    {
+      "question": "岩手県の建設業の元請完成工事高は全国で何位？",
+      "answer": "2023年度の岩手県の元請完成工事高は5,368億円で、47都道府県中34位です。1975年度は1,721億円でした。"
+    },
+    {
+      "question": "岩手県の建設業の許可業者数は全国で何位？",
+      "answer": "2023年度の岩手県の建設業の許可業者数は4,030業者で、47都道府県中36位です。2000年度は3,590業者でした。"
+    },
+    {
+      "question": "岩手県の建設業の従業者数は全国で何位？",
+      "answer": "2021年の岩手県の建設業の従業者数は4.8万人で、47都道府県中25位です。2011年は5.2万人でした。"
+    },
+    {
+      "question": "岩手県の建築技術者の推計年収は全国で何位？",
+      "answer": "2023年の岩手県の建築技術者の推計年収（2022年）は521万円で、47都道府県中37位です。2020年は474万円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "沖縄県の水道管路の経年化率は2024年度（2025年3月31日末）で19.53%、47都道府県中44位で、高い方から数えて下位に近い位置です。水道管路の更新率は0.35%で43位、年度内に更新した水道管路延長は38.35kmで40位でした。一方、上水道給水人口比率は2023年度に98.4%で12位と上位です。水道管路の総延長は11,099.49kmで30位となっています。",
+  "faq": [
+    {
+      "question": "沖縄県の水道管路の経年化率は全国で何位？",
+      "answer": "沖縄県の水道管路の経年化率は2024年度（2025年3月31日末）で19.53%です。47都道府県中44位で、高い方から数えて下位に近い順位です。"
+    },
+    {
+      "question": "沖縄県の水道管路の更新率は全国で何位？",
+      "answer": "沖縄県の水道管路の更新率は2024年度（2025年3月31日末）で0.35%、47都道府県中43位です。年度内に更新した水道管路延長は38.35kmで、40位でした。"
+    },
+    {
+      "question": "沖縄県の上水道給水人口比率は全国で何位？",
+      "answer": "沖縄県の上水道給水人口比率は2023年度で98.4%、47都道府県中12位です。2012年度は97.9%でした。"
+    },
+    {
+      "question": "沖縄県の水道管路の総延長はどのくらい？",
+      "answer": "沖縄県の水道管路の総延長は2024年度（2025年3月31日末）で11,099.49kmで、47都道府県中30位です。法定耐用年数を経過した水道管路延長は2,167.95kmで39位でした。"
+    }
+  ]
+}

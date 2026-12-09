@@ -245,6 +245,8 @@ export interface AreaHighlight {
   isKakei: boolean;
   direction: HighlightDirection;
   tone: HighlightTone;
+  /** 1 位が最大値 (desc) か最小値 (asc) か。県のトップの解説が「多い・少ない」を取り違えないために渡す */
+  rankDirection?: "desc" | "asc";
 }
 
 export interface AreaHighlights {
@@ -286,6 +288,7 @@ function toCandidate(rankingKey: string, metric: DatabookMetricValue): ScoredCan
       isKakei: meta.isKakei,
       direction,
       tone: highlightTone(direction, meta),
+      rankDirection: meta.rankDirection,
     },
     prominence: meta.prominence,
     margin: meta.margin,

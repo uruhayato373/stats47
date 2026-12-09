@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "大阪府の2022年度の地方財政では、経常収支比率が102.2%で47都道府県中最も高く、1975年度の99.1%から上がりました。投資的経費割合は4.8%で最も低く、1975年度の25.7%から下がっています。人件費割合も17.34%で47都道府県中45位と低く、1975年度は42.97%でした。財政力指数は0.74で5位、1975年度は1.14でした。将来負担比率は123.3%で38位、2011年度の254.7%から下がりました。",
+  "faq": [
+    {
+      "question": "大阪府の経常収支比率は全国で何位？",
+      "answer": "2022年度の大阪府の経常収支比率は102.2%で、47都道府県中1位です。最も高い水準にあります。1975年度は99.1%でした。"
+    },
+    {
+      "question": "大阪府の財政力指数は全国で何位？",
+      "answer": "2022年度の大阪府の財政力指数は0.74で、47都道府県中5位です。1975年度は1.14でした。"
+    },
+    {
+      "question": "大阪府の投資的経費割合は全国で何位？",
+      "answer": "2022年度の大阪府の投資的経費割合は4.8%で、47都道府県中47位、つまり最も低い値です。1975年度は25.7%でした。"
+    },
+    {
+      "question": "大阪府の将来負担比率はどのくらい？",
+      "answer": "2022年度の大阪府の将来負担比率は123.3%で、47都道府県中38位です。2011年度は254.7%でした。"
+    }
+  ]
+}

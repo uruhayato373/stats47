@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-government-digital",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "prefectural-dx-online-procedure-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-dx-online-procedure-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-eltax-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-recruitment-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "徳島県の自治体DXは、指標によって順位に大きな差があります。オンライン化済手続数は17手続で47都道府県中2位、eLTAX申請利用率（2022年度）は85.8%で7位と上位です。一方、手続オンライン化率（2023年4月1日調査時点）は65.38%で46位、環境性能割のオンライン申請件数（2023年度）は1,037件で45位、申請総件数は8,730件で46位と下位です。環境性能割申告のオンライン利用率は11.88%で37位でした。",
+  "faq": [
+    {
+      "question": "徳島県の手続オンライン化率は全国で何位？",
+      "answer": "2023年4月1日調査時点の手続オンライン化率は65.38%で、47都道府県中46位です。全国でも低い水準にあります。一方、オンライン化済手続数は17手続で2位でした。"
+    },
+    {
+      "question": "徳島県のeLTAX申請利用率は全国で何位？",
+      "answer": "2022年度のeLTAX申請利用率は85.8%で、47都道府県中7位です。同じ年度の採用試験申請利用率は91.4%で31位でした。"
+    },
+    {
+      "question": "徳島県の環境性能割申告のオンライン利用率は何位？",
+      "answer": "2023年度の環境性能割申告のオンライン利用率は11.88%で、47都道府県中37位です。オンライン申請件数は1,037件で45位、申請総件数は8,730件で46位でした。"
+    },
+    {
+      "question": "徳島県の人件費割合は全国で何位？",
+      "answer": "2022年度の人件費割合は20.59%で、47都道府県中31位です。1975年度は35.83%でした。"
+    }
+  ]
+}

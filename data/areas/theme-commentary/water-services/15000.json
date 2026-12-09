@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "新潟県の水道管路の更新率は0.36%で、47都道府県中41位と下位にあり、更新は進みにくい状況です。経年化率は23.47%で32位です。一方、水道管路の総延長は21,139.33kmで13位、上水道給水人口比率は98.2%で15位と、規模や普及の面では上位に入ります。法定耐用年数を経過した水道管路延長は4,961.62kmで17位です。",
+  "faq": [
+    {
+      "question": "新潟県の水道管路の更新率は全国で何位？",
+      "answer": "2024年度（2025年3月31日末）の新潟県の水道管路の更新率は0.36%で、47都道府県中41位です。年度内に更新した水道管路延長は75.18kmで、23位でした。"
+    },
+    {
+      "question": "新潟県の水道管路の経年化率は全国で何位？",
+      "answer": "2024年度（2025年3月31日末）の新潟県の水道管路の経年化率は23.47%で、47都道府県中32位です。法定耐用年数を経過した水道管路延長は4,961.62kmで、17位です。"
+    },
+    {
+      "question": "新潟県の水道管路の総延長は全国で何位？",
+      "answer": "2024年度（2025年3月31日末）の新潟県の水道管路の総延長は21,139.33kmで、47都道府県中13位です。全国でも長い方に入ります。"
+    },
+    {
+      "question": "新潟県の上水道給水人口比率と上水道年間給水量は？",
+      "answer": "2023年度の上水道給水人口比率は98.2%で15位です。2012年度は98%でした。2022年度の上水道年間給水量は279,502千m³で14位で、2000年度の341,715千m³より少なくなっています。"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "高知県の母子世帯数は2020年に5,194世帯で47都道府県中37位、父子世帯数は661世帯で36位と、ともに順位は下位に近い位置です。母子世帯数は1980年の4,481世帯から5,194世帯へ、父子世帯数は1980年の930世帯から661世帯へと変わっています。父子世帯の父の就業割合は93％で41位、児童扶養手当受給者数（年度末）は2023年度に5,842人で40位です。母子世帯の母の就業割合は88.9％で30位でした。",
+  "faq": [
+    {
+      "question": "高知県の母子世帯数は全国で何位？",
+      "answer": "高知県の母子世帯数は2020年で5,194世帯、47都道府県中37位です。1980年は4,481世帯でした。"
+    },
+    {
+      "question": "高知県の父子世帯の父の就業割合は全国で何位？",
+      "answer": "高知県の父子世帯の父の就業割合（労働状態不詳を除く）は2020年で93％、47都道府県中41位です。"
+    },
+    {
+      "question": "高知県の児童扶養手当の受給者数は全国で何位？",
+      "answer": "高知県の児童扶養手当受給者数（年度末）は2023年度で5,842人、47都道府県中40位です。1975年度は3,311人でした。"
+    },
+    {
+      "question": "高知県の生活保護を受ける母子世帯は何世帯？",
+      "answer": "高知県で生活保護を受ける母子世帯数（年度平均）は2023年度で421世帯、47都道府県中29位です。1975年度は725世帯でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "富山県で目立つのは、住民1人あたり固定資産税の2022年度の8.2万円で、47都道府県中4位と最も高い側です。2010年度は7.3万円でした。一方、民営家賃は2024年に3.3㎡あたり月額3,867円で34位、住宅地の公示価格中央値(100〜300㎡未満)は2025年1月1日時点で34,000円/m²の36位、住宅地の取引単価中央値(同規模)は2025年中に33,000円/m²の37位と、中位より下です。住宅地地価変動率は2024年に-0.4%で30位でした。",
+  "faq": [
+    {
+      "question": "富山県の住民1人あたり固定資産税は全国で何位？",
+      "answer": "2022年度の富山県の住民1人あたり固定資産税は8.2万円で、47都道府県中4位です。2010年度は7.3万円でした。"
+    },
+    {
+      "question": "富山県の住宅地の公示価格は全国で何位？",
+      "answer": "2025年1月1日の富山県の住宅地の公示価格中央値(100〜300㎡未満)は34,000円/m²で、47都道府県中36位です。"
+    },
+    {
+      "question": "富山県の民営家賃は全国で何位？",
+      "answer": "2024年の富山県の民営家賃は3.3㎡あたり月額3,867円で、47都道府県中34位です。1975年は1,370円でした。"
+    },
+    {
+      "question": "富山県の住宅地の地価変動率はどうなっている？",
+      "answer": "2024年の富山県の住宅地地価変動率は-0.4%で、47都道府県中30位です。1976年は0.8%でした。工業地の標準価格変動率は2024年に0.8%で、同じく30位です。"
+    }
+  ]
+}

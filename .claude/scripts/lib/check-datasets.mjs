@@ -45,6 +45,7 @@ import {
   REGISTRIES, REGISTRY_REFS, RETIRED, SLOTS, SYSTEM_CONFIG, TARGETS,
 } from "../../../config/datasets.mjs";
 import { DOMAINS } from "../../../config/paths.mjs";
+import areaMirror from "../../../packages/area/mirror/prefectures.cjs";
 import { addCommonSchema } from "../../../packages/ops/src/datasets/dataset-shape.mjs";
 import { RETENTION_POLICIES } from "./prune-state-snapshots.mjs";
 
@@ -130,7 +131,7 @@ export function checkSchemas({ datasets, files, readJson, exists }) {
 // ── 台帳どうしの参照 (外部キー相当) ── 2026-10-26。宣言の書き方は config/datasets.mjs の REFS の説明
 
 const REGISTRY_PREFIX = "registry:";
-const REF_KEYS = new Set(["field", "to", "key", "where", "unless", "parse", "copies", "severity", "why"]);
+const REF_KEYS = new Set(["field", "to", "key", "where", "unless", "allowNational", "parse", "copies", "severity", "why"]);
 
 /**
  * where / unless の条件に要素が合うか。値が配列ならそのどれかに一致すれば合う (例: { domain: ["a", "b"] })
@@ -283,6 +284,7 @@ export function checkRefs({ datasets, files, readJson, readText, registries = {}
     if (ref.severity === "warn" && !(typeof ref.why === "string" && ref.why.length >= 10)) {
       throw new Error(`${owner}: severity: "warn" には理由 (why) を書く`);
     }
+    if (ref.allowNational !== undefined && ref.allowNational !== true) throw new Error(`${owner}: allowNational は true だけ`);
     if (ref.parse !== undefined && ref.parse !== "list") throw new Error(`${owner}: parse は "list" だけ`);
     for (const k of ["where", "unless"]) {
       if (ref[k] !== undefined && (typeof ref[k] !== "object" || ref[k] === null || Array.isArray(ref[k]) || Object.keys(ref[k]).length === 0)) {
@@ -315,6 +317,7 @@ export function checkRefs({ datasets, files, readJson, readText, registries = {}
           if (ref.where && !matchesCondition(parent, ref.where)) continue;
           if (ref.unless && matchesCondition(parent, ref.unless)) continue;
           for (const id of refValues(value, ref.parse)) {
+            if (ref.allowNational && id === areaMirror.NATIONAL_AREA_CODE) continue;
             if (!target.has(id)) {
               sink.push(`参照切れ: ${ds.id} ${file}${where(parent)} の ${ref.field}=${show(id)} が ${ref.to}${ref.key ? ` の ${ref.key}` : ""} に無い`);
               continue;

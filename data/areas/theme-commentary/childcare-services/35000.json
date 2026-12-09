@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山口県の保育の需給で目立つのは、保育士の平均年収と保育所等の利用率です。2023年の保育士の平均年収は395万円で全国47都道府県中11位、2020年は347万円でした。保育所等の利用率（在所児数／定員数）は2020年に94.9%で13位です。一方、2024年の認定こども園数は0～5歳人口10万人当たり157.5園で40位、2020年の保育士1人当たりの在所児数は7.51人で34位です。",
+  "faq": [
+    {
+      "question": "山口県の保育士の平均年収は全国で何位？",
+      "answer": "2023年の山口県の保育士の平均年収は395万円で、全国47都道府県中11位です。2020年は347万円でした。"
+    },
+    {
+      "question": "山口県の保育所等の利用率は全国で何位？",
+      "answer": "2020年の山口県の保育所等利用率（在所児数／定員数）は94.9%で、47都道府県中13位です。1975年は95%でした。"
+    },
+    {
+      "question": "山口県の認定こども園は多い？少ない？",
+      "answer": "2024年の山口県の認定こども園数は0～5歳人口10万人当たり157.5園で、47都道府県中40位です。2015年は52.2園でした。"
+    },
+    {
+      "question": "山口県の保育士1人当たりの在所児数は全国で何位？",
+      "answer": "2020年の山口県の保育所等在所児数は保育士1人当たり7.51人で、47都道府県中34位です。2002年は6.88人でした。"
+    }
+  ]
+}

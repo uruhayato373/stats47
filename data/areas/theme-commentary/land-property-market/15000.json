@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "新潟県の住宅地地価変動率は2024年に-1.1%で、47都道府県中44位と低い水準です。1976年は0.3%でした。住宅地の取引価格標本数は2025年中に998件で11位と上位です。一方、住宅地の取引単価中央値（100〜300㎡未満）は38,500円/m²で30位でした。住民1人あたり固定資産税は2022年度に7.2万円で20位で、2010年度の6.5万円から7.2万円になっています。",
+  "faq": [
+    {
+      "question": "新潟県の住宅地地価変動率は全国で何位？",
+      "answer": "新潟県の住宅地地価変動率は2024年に-1.1%で、47都道府県中44位でした。1976年は0.3%でした。全国の中では低い側に位置しています。"
+    },
+    {
+      "question": "新潟県の住宅地の取引件数は全国で何位？",
+      "answer": "新潟県の住宅地の取引価格標本数は2025年中に998件で、47都道府県中11位です。全国の中で上位に入っています。"
+    },
+    {
+      "question": "新潟県の住宅地の取引単価と公示価格はいくらで、全国何位？",
+      "answer": "2025年中の住宅地の取引単価中央値（100〜300㎡未満）は38,500円/m²で30位です。2025年1月1日の公示価格中央値（同規模）は34,900円/m²で33位でした。"
+    },
+    {
+      "question": "新潟県の民営家賃は全国で何位？",
+      "answer": "新潟県の民営家賃（3.3㎡あたり月額）は2024年に3,966円で、47都道府県中28位です。1975年は1,230円でした。"
+    }
+  ]
+}

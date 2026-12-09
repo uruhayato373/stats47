@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "沖縄県の開業率（雇用保険適用事業所）は2024年度に5.1％で、47都道府県中1位と最も高い水準です。2022年度の5.4％から並べると、やや低くなっています。廃業率は2024年度に4.1％で7位、2022年度は3.8％でした。年度内の新規成立事業所数は1,786所で11位、消滅事業所数は1,409所で17位です。2021年の会社・個人経営の企業総数は4.4万企業等で25位でした。",
+  "faq": [
+    {
+      "question": "沖縄県の開業率は全国で何位？",
+      "answer": "沖縄県の2024年度の開業率（雇用保険適用事業所）は5.1％で、47都道府県中1位です。最も高い順位にあたります。2022年度は5.4％でした。"
+    },
+    {
+      "question": "沖縄県の廃業率は全国で何位？",
+      "answer": "沖縄県の2024年度の廃業率（雇用保険適用事業所）は4.1％で、47都道府県中7位です。2022年度の3.8％と比べると、数値は高くなっています。"
+    },
+    {
+      "question": "沖縄県の年度内の新規成立事業所数は全国で何位？",
+      "answer": "沖縄県の2024年度の年度内の新規成立事業所数は1,786所で、47都道府県中11位です。2022年度は1,815所でした。消滅事業所数は1,409所で17位です。"
+    },
+    {
+      "question": "沖縄県の企業数は全国で何位？",
+      "answer": "沖縄県の2021年の会社・個人経営の企業総数は4.4万企業等で、47都道府県中25位です。常用雇用者0〜4人の企業数は3.4万企業等で、同じく25位です。"
+    }
+  ]
+}

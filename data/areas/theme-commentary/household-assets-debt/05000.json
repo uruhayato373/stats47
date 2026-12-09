@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "秋田県の県庁所在市の貯蓄現在高は2025年に1,437万円で、47都道府県中42位です。有価証券の現在高は164万円で43位、二人以上世帯の金融負債残高は2019年に366万円で45位と、いずれも下位にあります。一方、預貯金が金融資産に占める割合は2019年に66.5%で、15位でした。負債現在高は2025年に665万円で23位です。貯蓄現在高は2002年の1,264万円から1,437万円になりました。",
+  "faq": [
+    {
+      "question": "秋田県の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は2025年に1,437万円で、47都道府県中42位です。2002年は1,264万円でした。"
+    },
+    {
+      "question": "秋田県の金融負債残高は全国で何位？",
+      "answer": "二人以上世帯の金融負債残高は2019年に366万円で、47都道府県中45位です。負債が少ない側に位置しています。"
+    },
+    {
+      "question": "秋田県の預貯金が金融資産に占める割合は全国で何位？",
+      "answer": "預貯金が金融資産に占める割合は2019年に66.5%で、47都道府県中15位でした。上位に入っています。"
+    },
+    {
+      "question": "秋田県の勤労者世帯の平均貯蓄率は全国で何位？",
+      "answer": "勤労者世帯の平均貯蓄率は2024年に31.1%で、47都道府県中39位です。1975年は15.7%でした。"
+    }
+  ]
+}

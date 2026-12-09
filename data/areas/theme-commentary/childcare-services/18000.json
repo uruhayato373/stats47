@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福井県は、保育士1人当たりの保育所等在所児数が2020年に13.58人で、47都道府県中で最も多い1位です。2002年の7.68人から増えています。認定こども園数は0～5歳人口10万人当たり457.5園（2024年）で3位、2015年の102.9園から増えました。保育所等数は0～5歳人口10万人当たり827.6所（2020年）で7位、育児をしている人の就業率は90.6%（2022年）で7位です。一方、保育所等利用申込者数は2025年4月1日現在で2.2万人、39位でした。",
+  "faq": [
+    {
+      "question": "福井県の保育士1人当たりの在所児数は全国で何位？",
+      "answer": "福井県の保育所等在所児数は保育士1人当たり13.58人（2020年）で、47都道府県中1位です。2002年の7.68人と比べると、最新の値のほうが大きくなっています。"
+    },
+    {
+      "question": "福井県の認定こども園数は全国で何位？",
+      "answer": "福井県の認定こども園数は0～5歳人口10万人当たり457.5園（2024年）で、47都道府県中3位です。2015年は102.9園でした。"
+    },
+    {
+      "question": "福井県の育児をしている人の就業率は全国で何位？",
+      "answer": "福井県の育児をしている人の就業率は90.6%（2022年）で、47都道府県中7位です。全国でも高い水準にあります。"
+    },
+    {
+      "question": "福井県の保育士の平均年収は全国で何位？",
+      "answer": "福井県の保育士の平均年収は381万円（2023年）で、47都道府県中18位です。2020年は367万円でした。"
+    }
+  ]
+}

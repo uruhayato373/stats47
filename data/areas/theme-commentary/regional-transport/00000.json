@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "00000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "全国の自動車依存と移動手段を見ると、二人以上世帯千世帯当たりの自動車所有数量は1979年度の670台から2014年度には1,377台になりました。通勤・通学者数は2020年度で自家用車が2,681万人、鉄道・電車が978万人、乗合バスが126万人です。2010年度は自家用車2,635万人、鉄道・電車914万人、乗合バス142万人でした。ガソリン消費量は県庁所在市の二人以上世帯の年間値で、2000年の515.96lから2025年は440.07lです。",
+  "faq": [
+    {
+      "question": "全国の自動車所有数量はどれくらい？",
+      "answer": "二人以上世帯千世帯当たりの自動車所有数量は、2014年度に1,377台です。最初の年である1979年度は670台でした。"
+    },
+    {
+      "question": "通勤・通学で使われる手段は増えている？",
+      "answer": "2010年度から2020年度にかけて、自家用車は2,635万人から2,681万人、鉄道・電車は914万人から978万人になりました。乗合バスは142万人から126万人です。"
+    },
+    {
+      "question": "全国のバス事業者数はどれくらい？",
+      "answer": "バス事業者は2013年度に6,632社です。最初の年である1975年度は1,025社でした。"
+    },
+    {
+      "question": "ガソリン消費量や交通・通信支出はどう変わった？",
+      "answer": "県庁所在市の二人以上世帯のガソリン消費量は、2000年の515.96lから2025年は440.07lです。交通・通信支出は10〜11月の月平均で、2019年度の4.1万円から2024年度は4.3万円です。"
+    }
+  ]
+}

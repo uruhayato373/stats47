@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "静岡県の実質可処分所得は2024年に57.1万円で、47都道府県中10位と上位です。家賃差引後の参考月額は55.2万円で12位、消費支出（全費目）は30.4万円で16位でした。平均貯蓄率は2024年に36.8%で20位、可処分所得は2025年に53万円で22位です。可処分所得は1975年の21.1万円から2025年には53万円になりました。",
+  "faq": [
+    {
+      "question": "静岡県の実質可処分所得は全国で何位？",
+      "answer": "静岡県の実質可処分所得は2024年に57.1万円で、47都道府県中10位です。2013年は49.5万円でした。"
+    },
+    {
+      "question": "静岡県の可処分所得は全国で何位？",
+      "answer": "静岡県の可処分所得は2025年に53万円で、47都道府県中22位です。1975年は21.1万円でした。"
+    },
+    {
+      "question": "静岡県の平均貯蓄率は全国で何位？",
+      "answer": "静岡県の平均貯蓄率は2024年に36.8%で、47都道府県中20位です。1975年は16.7%でした。"
+    },
+    {
+      "question": "静岡県の消費支出は全国で何位？",
+      "answer": "静岡県の消費支出（全費目）は2024年に30.4万円で、47都道府県中16位です。2019年は26.9万円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "福井県の米の支出額は2025年に4.8万円で、47都道府県中7位と上位です。エンゲル係数は30.9％で13位にあり、2007年の23.6％から上がりました。食料費は110万円で22位、2000年の99.8万円から増えています。一方、消費支出総額は356万円で33位、外食の支出額は16.4万円で36位と、中位より下に位置します。",
+  "faq": [
+    {
+      "question": "福井県の米の支出額は全国で何位？",
+      "answer": "福井県の米の支出額は2025年に4.8万円で、47都道府県中7位です。大きい順で上位にあたります。2000年は4万円でした。"
+    },
+    {
+      "question": "福井県のエンゲル係数は全国で何位？",
+      "answer": "福井県のエンゲル係数は2025年に30.9％で、47都道府県中13位です。最初の年の2007年は23.6％でした。"
+    },
+    {
+      "question": "福井県の外食の支出額は全国で何位？",
+      "answer": "福井県の外食の支出額は2025年に16.4万円で、47都道府県中36位です。2000年の15.1万円から、2025年の16.4万円になっています。"
+    },
+    {
+      "question": "福井県の消費支出総額は全国で何位？",
+      "answer": "福井県の消費支出総額は2025年に356万円で、47都道府県中33位です。2000年は387万円でした。食料費は2025年に110万円で22位です。"
+    }
+  ]
+}

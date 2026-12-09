@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "00000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "全国の障害福祉と社会参加を見ると、身体障害者手帳交付数は2023年度に人口千人あたり38.5人で、1975年度の19人から増えています。知的障害者援護施設数は2011年度に人口100万人あたり8.8所で、1975年度の3.8所より多くなりました。同じ2011年度の施設定員数は人口10万人あたり39.6人、在所者数は39.8人で、1975年度はそれぞれ26.7人、24.8人でした。障害者就職率（ハローワーク）は2024年度に43.1%で、2019年度の46.2%より低くなっています。",
+  "faq": [
+    {
+      "question": "全国の身体障害者手帳交付数はどれくらい？",
+      "answer": "2023年度の全国の身体障害者手帳交付数は、人口千人あたり38.5人です。最初の年である1975年度は人口千人あたり19人でした。"
+    },
+    {
+      "question": "知的障害者援護施設は増えている？",
+      "answer": "全国の知的障害者援護施設数は、2011年度に人口100万人あたり8.8所でした。1975年度の3.8所と比べると、数値は大きくなっています。"
+    },
+    {
+      "question": "知的障害者援護施設の定員数と在所者数はどれくらい？",
+      "answer": "2011年度の全国では、人口10万人あたり定員数が39.6人、在所者数が39.8人でした。1975年度は定員数26.7人、在所者数24.8人でした。"
+    },
+    {
+      "question": "障害者の就職率は上がっている？",
+      "answer": "ハローワークの障害者就職率は、2024年度の全国で43.1%でした。最初の年である2019年度の46.2%と比べると、低い値になっています。"
+    }
+  ]
+}

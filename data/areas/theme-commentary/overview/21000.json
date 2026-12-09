@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019年"
+    },
+    {
+      "rankingKey": "healthy-life-expectancy-female",
+      "yearCode": "2022年"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022年度"
+    },
+    {
+      "rankingKey": "food-expenditure-ratio-multi-person-households",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "average-relative-humidity",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "cultivated-land-area-ratio",
+      "yearCode": "2024年度"
+    }
+  ],
+  "summary": "岐阜県は、森林面積割合が2019年に79%で、47都道府県中2位と高い県です。2022年の女性の健康寿命は76.2年で3位、2022年度の有効求人倍率は1.7倍で4位でした。一方、2020年の単独世帯割合は29.36%で45位、2025年の消費者物価地域差指数（住居）は全国を100として83.4で44位と、低い側に位置します。山がちな土地と、働き口の多さや長い健康寿命が並ぶ県といえます。",
+  "faq": [
+    {
+      "question": "岐阜県の森林面積割合は全国で何位？",
+      "answer": "岐阜県の森林面積割合は2019年に79%で、47都道府県中2位です。全国でも森林が占める割合が非常に高い県の一つです。"
+    },
+    {
+      "question": "岐阜県の女性の健康寿命は全国で何位？",
+      "answer": "岐阜県の女性の健康寿命は2022年に76.2年で、47都道府県中3位です。全国の中でも長い水準にあります。"
+    },
+    {
+      "question": "岐阜県の有効求人倍率は全国で何位？",
+      "answer": "岐阜県の有効求人倍率は2022年度に1.7倍で、47都道府県中4位です。全国の中でも高い水準にあります。"
+    },
+    {
+      "question": "岐阜県の単独世帯割合は全国で何位？",
+      "answer": "岐阜県の単独世帯割合は2020年に29.36%で、47都道府県中45位です。全国の中では低い側にあり、単独で暮らす世帯の割合が少ない県です。"
+    }
+  ]
+}

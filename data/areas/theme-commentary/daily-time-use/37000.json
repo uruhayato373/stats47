@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "香川県で全国順位が最も目立つのは、男性の家事時間です。2021年は30分で、47都道府県中3位でした。1991年は11分でした。一方、女性有業者の趣味・娯楽時間は2021年に23分で41位と低めです。男性有業者の仕事時間は399分で12位、男性有業者の趣味・娯楽時間は49分で19位でした。女性の睡眠時間は468分で20位、男性の睡眠時間は481分で21位です。",
+  "faq": [
+    {
+      "question": "香川県の男性の家事時間は全国で何位？",
+      "answer": "香川県の男性の家事時間は2021年で30分で、47都道府県中3位です。最初の年である1991年は11分でした。"
+    },
+    {
+      "question": "香川県の睡眠時間は全国で何位？",
+      "answer": "2021年の香川県の睡眠時間は、女性が468分で47都道府県中20位、男性が481分で21位です。1986年は女性が461分、男性が478分でした。"
+    },
+    {
+      "question": "香川県の女性有業者の趣味・娯楽時間は全国で何位？",
+      "answer": "香川県の女性有業者の趣味・娯楽時間は2021年で23分で、47都道府県中41位です。1981年は22分でした。男性有業者は49分で19位です。"
+    },
+    {
+      "question": "香川県の男性有業者の仕事時間は全国で何位？",
+      "answer": "香川県の男性有業者の仕事時間は2021年で399分で、47都道府県中12位です。1981年は455分でした。女性有業者は282分で31位です。"
+    }
+  ]
+}

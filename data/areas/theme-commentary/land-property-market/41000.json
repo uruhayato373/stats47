@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "佐賀県の不動産取引と地価では、工業地の標準価格変動率が2024年に5.7%で47都道府県中9位（最も高い側）と目立ちます。1976年は0.6%でした。住宅地の地価変動率も2024年は0.7%で14位です。一方、民営家賃（3.3㎡あたり月額）は2024年に3,443円で46位と低い側にあります。1975年は1,020円でした。住宅地の取引価格標本数は2025年中に238件で44位です。住民1人あたり固定資産税は2022年度に6.2万円で39位で、2010年度は5.7万円でした。",
+  "faq": [
+    {
+      "question": "佐賀県の工業地の標準価格変動率は全国で何位？",
+      "answer": "佐賀県の工業地の標準価格変動率は2024年に5.7%で、47都道府県中9位です。1976年は0.6%でした。上位に入る水準です。"
+    },
+    {
+      "question": "佐賀県の民営家賃は全国で何位？",
+      "answer": "佐賀県の民営家賃（3.3㎡あたり月額）は2024年に3,443円で、47都道府県中46位です。全国で2番目に低い水準です。1975年は1,020円でした。"
+    },
+    {
+      "question": "佐賀県の住宅地の地価変動率は全国で何位？",
+      "answer": "佐賀県の住宅地地価変動率は2024年に0.7%で、47都道府県中14位です。1976年は1.6%でした。"
+    },
+    {
+      "question": "佐賀県の住宅地の公示価格や取引単価は全国でどのくらい？",
+      "answer": "住宅地（100〜300㎡未満）の公示価格中央値は2025年1月1日時点で33,600円/m²で39位です。2025年中の取引単価中央値は36,000円/m²で32位です。"
+    }
+  ]
+}

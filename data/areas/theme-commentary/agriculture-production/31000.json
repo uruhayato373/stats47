@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "鳥取県の農業は、乳用牛まわりの指標が47都道府県中20位から25位と中位にあります。年間生乳生産量は2025年（確報）で62,037tで20位、乳用牛飼養頭数は2025年で8,520頭で22位、乳用牛の飼養戸数は2025年2月1日現在で94戸で25位です。一方、2024年の農業産出額は865億円で36位、2024年度の耕地面積は32,300haで37位と、下位に近い順位です。農業産出額は1975年の898億円から865億円となりました。耕地面積は1975年度の46,800haから32,300haになっています。",
+  "faq": [
+    {
+      "question": "鳥取県の農業産出額は全国で何位？",
+      "answer": "鳥取県の2024年の農業産出額は865億円で、47都道府県中36位です。1975年は898億円でした。"
+    },
+    {
+      "question": "鳥取県の生乳生産量は全国で何位？",
+      "answer": "鳥取県の2025年（確報）の年間生乳生産量は62,037tで、47都道府県中20位です。乳用牛飼養頭数は2025年で8,520頭、22位です。"
+    },
+    {
+      "question": "鳥取県の耕地面積は全国で何位？",
+      "answer": "鳥取県の2024年度の耕地面積は32,300haで、47都道府県中37位です。1975年度は46,800haでした。"
+    },
+    {
+      "question": "鳥取県の農家数は全国で何位？",
+      "answer": "鳥取県の2019年の農家数は23,106戸で、47都道府県中36位です。1975年は53,230戸でした。"
+    }
+  ]
+}

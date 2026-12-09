@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "高知県の農業産出額は2024年に1,226億円で、47都道府県中32位です。1975年の905億円と比べると、最新の値のほうが大きくなっています。農業就業者1人当たり農業産出額は2018年に431万円で15位と、中位より上にあります。1989年は225万円でした。一方、耕地面積は2024年度に25,000ha（42位）で、1975年度の45,200haより小さくなっています。農家数は2019年に19,924戸で41位、1975年は57,710戸でした。",
+  "faq": [
+    {
+      "question": "高知県の農業産出額は全国で何位？",
+      "answer": "高知県の農業産出額は2024年に1,226億円で、47都道府県中32位です。1975年は905億円でした。"
+    },
+    {
+      "question": "高知県の農業就業者1人当たり農業産出額は全国で何位？",
+      "answer": "2018年の農業就業者1人当たり農業産出額は431万円で、47都道府県中15位です。1989年は225万円でした。"
+    },
+    {
+      "question": "高知県の耕地面積は全国で何位？",
+      "answer": "高知県の耕地面積は2024年度に25,000haで、47都道府県中42位です。1975年度は45,200haでした。"
+    },
+    {
+      "question": "高知県の農家数は全国で何位？",
+      "answer": "高知県の農家数は2019年に19,924戸で、47都道府県中41位です。1975年は57,710戸でした。"
+    }
+  ]
+}

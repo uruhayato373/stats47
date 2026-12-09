@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岐阜県の医療体制は、全国と比べて順位が低い指標が目立ちます。病床利用率は2023年に68.4%で47都道府県中46位、一般病院の平均在院日数は18.6日で44位です。一般病院病床数は人口10万人あたり816床で43位、一般病院数は人口10万人あたり4.2施設で40位でした。医師数は2022年に人口10万人あたり231.5人で38位で、1975年の98.6人から増えています。",
+  "faq": [
+    {
+      "question": "岐阜県の病床利用率は全国で何位？",
+      "answer": "岐阜県の病床利用率は2023年に68.4%で、47都道府県中46位です。1975年は70%でした。順位は全国の中で最も低い側にあります。"
+    },
+    {
+      "question": "岐阜県の医師数は全国で何位？",
+      "answer": "岐阜県の医師数は2022年に人口10万人あたり231.5人で、47都道府県中38位です。1975年は98.6人でした。"
+    },
+    {
+      "question": "岐阜県の一般病院の平均在院日数は何日？",
+      "answer": "岐阜県の一般病院の平均在院日数は2023年に18.6日で、47都道府県中44位です。1975年の37.5日と比べると短くなっています。"
+    },
+    {
+      "question": "岐阜県の1人当たり国民医療費は全国で何位？",
+      "answer": "岐阜県の1人当たり国民医療費は2022年度に36.8万円で、47都道府県中30位です。1999年度は23万円でした。"
+    }
+  ]
+}

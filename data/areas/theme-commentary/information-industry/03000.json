@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岩手県の情報通信業は、2021年の事業所数が433事業所で47都道府県中30位です。従業者数は5,521人で33位、県内総生産（名目・2015年基準）は2021年度で1,124億円の32位でした。従業者特化係数は0.31倍で31位です。事業所数は2011年の425事業所から433事業所へ増えた一方、従業者数は2011年の6,024人から5,521人へ減っています。県内総生産は2011年度の1,121億円から1,124億円となりました。いずれの指標も全国の中位から下位に位置しています。",
+  "faq": [
+    {
+      "question": "岩手県の情報通信業の事業所数は全国で何位？",
+      "answer": "岩手県の情報通信業の事業所数は、2021年で433事業所です。47都道府県中30位でした。2011年は425事業所で、2021年はそれより多くなっています。"
+    },
+    {
+      "question": "岩手県の情報通信業の従業者数は何人で、全国何位？",
+      "answer": "2021年の岩手県の情報通信業の従業者数は5,521人で、47都道府県中33位です。2011年は6,024人でしたので、2021年のほうが少なくなっています。"
+    },
+    {
+      "question": "岩手県の情報通信業の平均年収は全国で何位？",
+      "answer": "岩手県の情報通信業の平均年収は2023年で520万円で、47都道府県中31位です。2020年は461万円でした。ソフトウェア作成者の平均年収は2023年で486万円で、33位です。"
+    },
+    {
+      "question": "岩手県の情報通信業の県内総生産はいくら？",
+      "answer": "岩手県の情報通信業の県内総生産（名目・2015年基準）は、2021年度で1,124億円です。47都道府県中32位でした。2011年度は1,121億円でした。"
+    }
+  ]
+}

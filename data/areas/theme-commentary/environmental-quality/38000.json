@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "愛媛県のPM2.5環境基準達成率（一般局）は2024年度で87.5%となり、47都道府県中47位で最も低い順位です。2022年度は100%でした。下水道処理人口普及率は2023年度に57.8%で38位です。一方、公害苦情受付件数は2023年度に人口10万人あたり46.5件で11位と多く、1975年度の78.4件から減っています。COD汚濁負荷量は2019年度に40,237.8kg/日で12位、2011年度の66,427.1kg/日より少なくなっています。",
+  "faq": [
+    {
+      "question": "愛媛県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "愛媛県の一般局のPM2.5環境基準達成率は2024年度で87.5%で、47都道府県中47位、最も低い順位です。2022年度は100%でした。達成局数は16局中14局です。"
+    },
+    {
+      "question": "愛媛県の下水道処理人口普及率は全国で何位？",
+      "answer": "愛媛県の下水道処理人口普及率は2023年度で57.8%です。47都道府県中38位にあたります。"
+    },
+    {
+      "question": "愛媛県の公害苦情受付件数は全国で何位？",
+      "answer": "愛媛県の公害苦情受付件数は2023年度で人口10万人あたり46.5件、47都道府県中11位です。1975年度は78.4件でした。"
+    },
+    {
+      "question": "愛媛県のCOD汚濁負荷量は全国で何位？",
+      "answer": "愛媛県のCOD汚濁負荷量は2019年度で40,237.8kg/日で、47都道府県中12位です。2011年度は66,427.1kg/日でした。"
+    }
+  ]
+}

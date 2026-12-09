@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "青森県で全国との差が目立つのは、鉄道・電車で通勤・通学する人の少なさです。2020年は7,678人で、47都道府県中41位（最も少ない側）でした。2010年の8,830人から減っています。交通・通信支出（二人以上世帯・10〜11月の月平均）も2024年は3.6万円で43位と低く、2019年の4.2万円より減りました。一方、乗合バスの通勤・通学者数は2020年に1.5万人で20位でした。自家用車の通勤・通学者数は40.6万人で28位、2010年の40.2万人からわずかに増えています。",
+  "faq": [
+    {
+      "question": "青森県の鉄道・電車通勤・通学者数は全国で何位？",
+      "answer": "2020年の青森県の鉄道・電車通勤・通学者数は7,678人で、47都道府県中41位です。2010年の8,830人から減りました。"
+    },
+    {
+      "question": "青森県の交通・通信支出は全国で何位？",
+      "answer": "2024年の二人以上世帯の交通・通信支出（10〜11月の月平均）は3.6万円で、47都道府県中43位でした。2019年は4.2万円でした。"
+    },
+    {
+      "question": "青森県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "2020年の自家用車通勤・通学者数は40.6万人で、47都道府県中28位です。2010年の40.2万人と比べると、わずかに増えています。"
+    },
+    {
+      "question": "青森県の自動車等関係費やガソリン消費量は全国で何位？",
+      "answer": "2025年の県庁所在市・二人以上世帯の自動車等関係費は年間31.8万円で31位、ガソリン消費量は年間471.11lで26位です。ガソリン消費量は2007年の578.5lから減りました。"
+    }
+  ]
+}

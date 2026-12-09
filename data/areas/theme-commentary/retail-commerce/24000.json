@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "三重県の小売業は、事業所数が1.3万事業所で47都道府県中24位、年間商品販売額が1.7兆円で23位です(いずれも2021年度)。売場面積は2,353,857m²で22位、小売業従業者数は9.6万人で22位(2021年)と、いずれも中位に位置します。人口10万人あたりの百貨店・総合スーパー数は2021年に0.97店で19位で、2009年の2.68店から減りました。商業の従業者1人あたり年間商品販売額は2022年に3,356万円で30位です。",
+  "faq": [
+    {
+      "question": "三重県の小売業事業所数は全国で何位？",
+      "answer": "三重県の小売業事業所数は2021年度で1.3万事業所で、47都道府県中24位です。年間商品販売額は1.7兆円で23位となっています。"
+    },
+    {
+      "question": "三重県のコンビニ店舗数は全国で何位？",
+      "answer": "三重県のコンビニ店舗数は2024年度で791店で、47都道府県中22位です。2022年度は788店でした。"
+    },
+    {
+      "question": "三重県の百貨店・総合スーパーは人口に対して多い？",
+      "answer": "2021年の人口10万人あたりの百貨店・総合スーパー数は0.97店で、47都道府県中19位です。2009年は2.68店でした。"
+    },
+    {
+      "question": "三重県の商業の1事業所あたり年間商品販売額は？",
+      "answer": "2022年の商業の1事業所あたり年間商品販売額は2.7億円で、47都道府県中27位です。1975年は6,010万円でした。"
+    }
+  ]
+}

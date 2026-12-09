@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "total-area-excluding-northern-territories-and-takeshima",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "food-self-sufficiency-rate-calorie",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "total-overnight-guests",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "average-temperature",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "population-density-per-km2-total-area",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "annual-income-per-household",
+      "yearCode": "2019年"
+    }
+  ],
+  "summary": "北海道は総面積が784.2万haで47都道府県中1位、食料自給率（カロリーベース）も227%で1位と、規模と食料供給の面で際立っています。延べ宿泊者数は3,662万人泊で3位です。一方、年平均気温は10.5°Cで最も低く、総面積1km2当たりの人口密度も64.3人で最も少ない47位です。消費者物価地域差指数（総合）は全国を100として102.4で3位でした。",
+  "faq": [
+    {
+      "question": "北海道の総面積は全国で何位？",
+      "answer": "北海道の総面積（北方地域及び竹島を除く）は2024年で784.2万haで、47都道府県中1位、最も広い県です。"
+    },
+    {
+      "question": "北海道の食料自給率は全国で何位？",
+      "answer": "北海道の食料自給率（カロリーベース）は2024年度で227%で、47都道府県中1位、最も高い水準です。"
+    },
+    {
+      "question": "北海道の年平均気温は全国で何位？",
+      "answer": "北海道の年平均気温は2024年で10.5°Cで、47都道府県中47位、最も低くなっています。人口密度も総面積1km2当たり64.3人で47位、最も少ないです。"
+    },
+    {
+      "question": "北海道の延べ宿泊者数は全国で何位？",
+      "answer": "北海道の延べ宿泊者数は2024年で3,662万人泊で、47都道府県中3位です。多くの人が宿泊に訪れていることが分かります。"
+    }
+  ]
+}

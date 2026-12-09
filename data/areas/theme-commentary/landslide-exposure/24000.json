@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "三重県の土石流の警戒区域数は5,647区域、特別警戒区域数は4,300区域で、どちらも47都道府県中16位です。急傾斜地崩壊の警戒区域数は1.1万区域で18位、特別警戒区域数は1.1万区域で17位です。土砂災害警戒区域数は1.7万区域で19位、土砂災害特別警戒区域数は1.5万区域で17位です。地滑りの警戒区域数は88区域で39位で、特別警戒区域数は0区域です。数値はいずれも2026年6月30日時点です。",
+  "faq": [
+    {
+      "question": "三重県の土砂災害警戒区域数は全国で何位？",
+      "answer": "三重県の土砂災害警戒区域数は1.7万区域で、47都道府県中19位です。土砂災害特別警戒区域数は1.5万区域で17位です。いずれも2026年6月30日時点の値です。"
+    },
+    {
+      "question": "三重県の土石流の警戒区域は全国で何位？",
+      "answer": "三重県の土石流の警戒区域数は5,647区域で、47都道府県中16位です。特別警戒区域数は4,300区域で、こちらも16位です。2026年6月30日時点の値です。"
+    },
+    {
+      "question": "三重県の急傾斜地崩壊の警戒区域数は全国で何位？",
+      "answer": "三重県の急傾斜地崩壊の警戒区域数は1.1万区域で、47都道府県中18位です。特別警戒区域数も1.1万区域で、17位です。2026年6月30日時点の値です。"
+    },
+    {
+      "question": "三重県の地滑りの警戒区域は全国で何位？",
+      "answer": "三重県の地滑りの警戒区域数は88区域で、47都道府県中39位です。特別警戒区域数は0区域です。いずれも2026年6月30日時点の値です。"
+    }
+  ]
+}

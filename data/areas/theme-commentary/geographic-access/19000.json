@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "山梨県の鉄道駅数は2024年時点で76駅で、47都道府県中46位と少ない側にあります。乗合バス通勤・通学者数も2020年に2,397人で46位でしたが、2010年は3,349人でした。自家用車通勤・通学者数は2020年に27.8万人で41位、2010年は27万人でした。一方、他市区町村への通勤者比率は2020年に41.6%で13位と高く、1975年は19.7%でした。",
+  "faq": [
+    {
+      "question": "山梨県の鉄道駅数は全国で何位？",
+      "answer": "山梨県の鉄道駅数は2024年時点で76駅です。47都道府県中46位で、全国で最も少ない側に位置しています。"
+    },
+    {
+      "question": "山梨県の乗合バス通勤・通学者数は全国で何位？",
+      "answer": "2020年の乗合バス通勤・通学者数は2,397人で、47都道府県中46位です。2010年は3,349人でした。"
+    },
+    {
+      "question": "山梨県の他市区町村への通勤者比率は全国で何位？",
+      "answer": "2020年の他市区町村への通勤者比率は41.6%で、47都道府県中13位です。1975年は19.7%でした。"
+    },
+    {
+      "question": "山梨県の道の駅は何か所ある？",
+      "answer": "山梨県の道の駅は2026年時点で22か所です。47都道府県中24位となっています。"
+    }
+  ]
+}

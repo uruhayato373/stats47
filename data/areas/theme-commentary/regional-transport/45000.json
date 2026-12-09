@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "宮崎県で順位が最も低いのは、鉄道・電車通勤・通学者数です。2020年は4,528人で、47都道府県中46位でした。2010年の4,980人から並べると少なくなっています。交通・通信支出（二人以上世帯・10〜11月の月平均）は2024年に3.8万円で42位、自動車等関係費（県庁所在市・二人以上世帯の年間値）は2025年に23万円で41位です。一方、自動車所有数量（二人以上世帯千世帯当たり）は2014年に1,719台で24位、ガソリン消費量（県庁所在市・二人以上世帯の年間値）は2025年に515.49lで23位と、中位に位置しています。",
+  "faq": [
+    {
+      "question": "宮崎県の鉄道・電車通勤・通学者数は全国で何位？",
+      "answer": "2020年の宮崎県の鉄道・電車通勤・通学者数は4,528人で、47都道府県中46位です。大きい順では下位にあたります。2010年は4,980人でした。"
+    },
+    {
+      "question": "宮崎県の自動車所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯当たりの自動車所有数量は、2014年に1,719台で47都道府県中24位です。最初の年である1979年は870台でした。"
+    },
+    {
+      "question": "宮崎県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "2020年の自家用車通勤・通学者数は35.4万人で、47都道府県中34位です。2010年は35万人でした。"
+    },
+    {
+      "question": "宮崎県のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市の二人以上世帯の年間ガソリン消費量は、2025年に515.49lで47都道府県中23位です。2007年は604.99lでした。"
+    }
+  ]
+}

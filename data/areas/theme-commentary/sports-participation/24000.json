@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "三重県の社会体育施設数は、人口100万人当たり355.4施設（2021年）で47都道府県中36位と、下位に位置します。1978年は109施設でした。スポーツ年間行動者率（10歳以上）は2021年に64.3%で21位、1996年の73.2%より低くなっています。女性の歩数（20〜64歳・年齢調整）は2024年10〜11月調査で1日7,157歩、15位と中位より上です。一方、男性は8,137歩で29位でした。",
+  "faq": [
+    {
+      "question": "三重県の社会体育施設数は全国で何位？",
+      "answer": "人口100万人当たりの社会体育施設数は355.4施設（2021年）で、47都道府県中36位です。1978年は109施設でした。"
+    },
+    {
+      "question": "三重県のスポーツ年間行動者率は全国で何位？",
+      "answer": "10歳以上のスポーツ年間行動者率は2021年に64.3%で、47都道府県中21位です。最初の年の1996年は73.2%でした。"
+    },
+    {
+      "question": "三重県の歩数は全国で何位？",
+      "answer": "20〜64歳の年齢調整後の歩数は、2024年10〜11月調査で女性が1日7,157歩の15位、男性が8,137歩の29位です。"
+    },
+    {
+      "question": "三重県の小学5年生の体力合計点は全国で何位？",
+      "answer": "2025年度の小学5年男子の体力合計点は53.08点で23位、女子は53.8点で29位です（いずれも47都道府県中）。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-government-digital",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "prefectural-dx-online-procedure-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-dx-online-procedure-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-eltax-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-recruitment-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "栃木県の自治体DXでは、eLTAX申請利用率（2022年度）が88.8%で47都道府県中1位、つまり最も高い水準です。一方、環境性能割のオンライン申請件数（2023年度）は59件で47位、環境性能割申告のオンライン利用率（2023年度）は1.84%で46位と、いずれも下位です。手続オンライン化率（2023年4月1日調査時点）は72.22%で42位、オンライン化済手続数は13手続で45位でした。eLTAX申請利用率は全国で最も高い一方、環境性能割のオンライン利用や手続のオンライン化は下位にあります。",
+  "faq": [
+    {
+      "question": "栃木県のeLTAX申請利用率は全国で何位？",
+      "answer": "栃木県のeLTAX申請利用率（2022年度）は88.8%で、47都道府県中1位です。全国で最も高い水準です。"
+    },
+    {
+      "question": "栃木県の手続オンライン化率は全国で何位？",
+      "answer": "栃木県の手続オンライン化率（2023年4月1日調査時点）は72.22%で、47都道府県中42位です。オンライン化済手続数は13手続で45位でした。"
+    },
+    {
+      "question": "栃木県の環境性能割のオンライン利用はどのくらい？",
+      "answer": "栃木県の環境性能割申告のオンライン利用率（2023年度）は1.84%で46位です。オンライン申請件数は59件で47位、申請総件数は3,208件で47位でした。"
+    },
+    {
+      "question": "栃木県の採用試験申請利用率は全国で何位？",
+      "answer": "栃木県の採用試験申請利用率（2022年度）は99.4%で、47都道府県中13位です。"
+    }
+  ]
+}

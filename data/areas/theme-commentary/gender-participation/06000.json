@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "山形県は、女性労働力人口比率が2020年に52.1%で47都道府県中6位、男性労働力人口比率が67.9%で7位と、働く人の割合が高い県です。都道府県の管理職に占める女性の割合は20.3%で8位、男性の家事時間も2021年に1日平均29分で7位でした。一方、男女間賃金比（女性／男性）は2022年に74.9%で39位、女性パートタイム時給は2024年に1,148円で40位にとどまります。男女間賃金比は2021年の76.1%から74.9%になりました。",
+  "faq": [
+    {
+      "question": "山形県の女性労働力人口比率は全国で何位？",
+      "answer": "山形県の女性労働力人口比率は2020年に52.1%で、47都道府県中6位です。1975年は53.4%でした。男性労働力人口比率は2020年に67.9%で7位です。"
+    },
+    {
+      "question": "山形県の男女間賃金比は全国で何位？",
+      "answer": "山形県の男女間賃金比（女性／男性）は2022年に74.9%で、47都道府県中39位です。2021年は76.1%でした。"
+    },
+    {
+      "question": "山形県の男性の家事時間は全国で何位？",
+      "answer": "山形県の男性の家事時間は2021年に1日平均29分で、47都道府県中7位です。1991年は12分でした。女性の家事時間は147分で36位です。"
+    },
+    {
+      "question": "山形県の管理職に占める女性の割合は全国で何位？",
+      "answer": "山形県の都道府県の管理職に占める女性の割合は、原則2025年4月1日現在で20.3%、47都道府県中8位です。都道府県議会議員に占める女性の割合は14.3%で23位です。"
+    }
+  ]
+}

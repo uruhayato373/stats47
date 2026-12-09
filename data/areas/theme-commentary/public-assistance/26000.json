@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "public-assistance",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "poverty-support-new-consultation-cases",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "persons-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-assistance-expenses-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "public-assistance-facility-capacity-per-1000",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "京都府の生活保護は、全国の中でも高い水準にあります。2023年度の被保護実人員（月平均）は人口千人あたり20.95人で、47都道府県中7位です。被保護実世帯数（月平均）は一般世帯千世帯あたり34.98世帯で8位でした。1975年度の被保護実人員は人口千人あたり15.21人でした。一方、保護施設定員数は被保護実人員千人あたり1.9人で46位と、少ない側にあります。1975年度は6.1人でした。2024年度の生活困窮者支援の新規相談受付件数は4,765件で、16位です。",
+  "faq": [
+    {
+      "question": "京都府の生活保護を受ける人の割合は全国で何位？",
+      "answer": "2023年度の京都府の被保護実人員（月平均）は人口千人あたり20.95人で、47都道府県中7位です。1975年度は15.21人でした。"
+    },
+    {
+      "question": "京都府の生活保護を受ける世帯の割合は全国で何位？",
+      "answer": "2023年度の被保護実世帯数（月平均）は一般世帯千世帯あたり34.98世帯で、47都道府県中8位です。1980年度は29.81世帯でした。"
+    },
+    {
+      "question": "京都府の保護施設の定員は全国で何位？",
+      "answer": "2023年度の保護施設定員数は被保護実人員千人あたり1.9人で、47都道府県中46位です。1975年度の6.1人と比べると、少なくなっています。"
+    },
+    {
+      "question": "京都府の生活困窮者支援の新規相談件数は全国で何位？",
+      "answer": "2024年度の生活困窮者支援の新規相談受付件数は4,765件で、47都道府県中16位です。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "京都府の物流と貨物輸送では、主要道路実延長(面積あたり)が2023年度で0.68kmで、47都道府県中14位と上位に入ります。トラック事業者は2023年度に1,145者で18位です。1975年度の403者から数が増えています。JR貨物発送量は2023年度に213,549トンで28位で、2005年度の263,116トンより少なくなっています。海上出入貨物は2023年に9,589,620トンで、集計のある39都道府県中32位です。港湾の対象港数は2025年に3港で38位です。",
+  "faq": [
+    {
+      "question": "京都府のトラック事業者数は全国で何位？",
+      "answer": "京都府のトラック事業者は2023年度で1,145者あり、47都道府県中18位です。1975年度は403者でした。"
+    },
+    {
+      "question": "京都府のJR貨物発送量は全国で何位？",
+      "answer": "京都府のJR貨物発送量は2023年度で213,549トンで、47都道府県中28位です。2005年度は263,116トンでした。"
+    },
+    {
+      "question": "京都府の海上出入貨物は全国で何位？",
+      "answer": "京都府の海上出入貨物は2023年で9,589,620トンで、集計のある39都道府県中32位です。2005年は10,423,119トンでした。"
+    },
+    {
+      "question": "京都府の主要道路実延長は全国で何位？",
+      "answer": "京都府の主要道路実延長(面積あたり)は2023年度で0.68kmで、47都道府県中14位です。1975年度は0.66kmでした。"
+    }
+  ]
+}

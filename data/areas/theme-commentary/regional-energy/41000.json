@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "佐賀県は、太陽光発電機のある住宅率が2023年に11.2%で、47都道府県中1位（最も高い）です。一方、最終エネルギー消費量は2022年度に73,507TJで43位、電力需要量は2023年度に6,405,442MWhで41位と、下位に位置します。1人当たり最終エネルギー消費量は2022年度に91.1GJで35位です。最終エネルギー消費量は2007年度の85,532TJから2022年度の73,507TJへ、1人当たりでは99.5GJから91.1GJへ、それぞれ低い値になっています。",
+  "faq": [
+    {
+      "question": "佐賀県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "佐賀県の太陽光発電機のある住宅率は2023年に11.2%で、47都道府県中1位です。全国で最も高い水準にあります。"
+    },
+    {
+      "question": "佐賀県の最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の佐賀県の最終エネルギー消費量は73,507TJで、47都道府県中43位です。2007年度は85,532TJでした。"
+    },
+    {
+      "question": "佐賀県の電力需要量は全国で何位？",
+      "answer": "2023年度の佐賀県の電力需要量は6,405,442MWhで、47都道府県中41位です。2016年度は6,615,039MWhでした。"
+    },
+    {
+      "question": "佐賀県の家庭部門のエネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）の佐賀県の家庭部門の最終エネルギー消費量は9,351.68TJで、47都道府県中43位です。家庭乗用車は7,148.28TJで41位です。"
+    }
+  ]
+}

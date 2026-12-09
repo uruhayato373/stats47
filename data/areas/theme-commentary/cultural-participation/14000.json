@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "神奈川県はクラシック音楽鑑賞の行動者率が2021年に4.8%で、47都道府県中2位です。絵画・彫刻の制作の行動者率は4%で3位、演芸・演劇・舞踊鑑賞の行動者率は7.8%で4位と、文化芸術への参加は上位に並びます。有業男性の趣味・娯楽時間も一日あたり54分で3位です。図書館館外貸出冊数は2020年度に2,559万冊で5位ですが、2007年度の3,500万冊より少なくなっています。",
+  "faq": [
+    {
+      "question": "神奈川県のクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "神奈川県のクラシック音楽鑑賞の行動者率は2021年に4.8%で、47都道府県中2位です。この分野の指標の中でも特に高い順位です。"
+    },
+    {
+      "question": "神奈川県の演芸・演劇・舞踊鑑賞や美術鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の演芸・演劇・舞踊鑑賞の行動者率は7.8%で、47都道府県中4位です。美術鑑賞の行動者率は12.3%で10位です。"
+    },
+    {
+      "question": "神奈川県の図書館の貸出冊数は増えている？",
+      "answer": "図書館館外貸出冊数は2007年度が3,500万冊、2020年度が2,559万冊で、2020年度のほうが少なくなっています。順位は2020年度で47都道府県中5位です。"
+    },
+    {
+      "question": "神奈川県の有業男性の趣味・娯楽時間は全国で何位？",
+      "answer": "有業男性の趣味・娯楽時間は2021年に一日あたり54分で、47都道府県中3位です。1981年は32分でした。"
+    }
+  ]
+}

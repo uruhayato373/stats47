@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "長崎県の文化芸術への参加は、鑑賞や制作の行動者率で全国の下位に目立つ指標があります。演芸・演劇・舞踊鑑賞の行動者率は2021年に3.6％で、47都道府県中43位です。絵画・彫刻の制作の行動者率は2.5％で39位、クラシック音楽鑑賞の行動者率は2.7％で37位でした。一方、女性の休養・くつろぎ時間は一日あたり117分で11位と上位です。図書館館外貸出冊数は2020年度に634万冊で24位で、2007年度の555万冊から増えています。",
+  "faq": [
+    {
+      "question": "長崎県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の長崎県の演芸・演劇・舞踊鑑賞の行動者率は3.6％で、47都道府県中43位です。順位が低い方に入り、少ない側に位置しています。"
+    },
+    {
+      "question": "長崎県のクラシック音楽鑑賞や絵画・彫刻の制作の行動者率は何位？",
+      "answer": "2021年のクラシック音楽鑑賞の行動者率は2.7％で47都道府県中37位、絵画・彫刻の制作の行動者率は2.5％で39位です。美術鑑賞の行動者率は8.9％で32位でした。"
+    },
+    {
+      "question": "長崎県の図書館館外貸出冊数は全国で何位？",
+      "answer": "2020年度の長崎県の図書館館外貸出冊数は634万冊で、47都道府県中24位です。2007年度は555万冊だったので、最初の年より増えています。"
+    },
+    {
+      "question": "長崎県の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の週全体の平均で、一日あたりの休養・くつろぎ時間は、女性が117分で47都道府県中11位、男性が119分で20位です。1981年は女性83分、男性76分でした。"
+    }
+  ]
+}

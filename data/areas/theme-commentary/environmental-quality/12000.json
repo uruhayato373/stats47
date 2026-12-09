@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "千葉県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中最も高い1位です。達成局数は52局、総測定局数は54局で、どちらも全国1位でした。一方、SS汚濁負荷量は2019年度に139,384.1kg/日で2位、公害苦情受付件数は2023年度に人口10万人当たり55.5件で2位と、上位に位置します。COD汚濁負荷量は2019年度に68,891.4kg/日で8位でした。",
+  "faq": [
+    {
+      "question": "千葉県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "千葉県の一般局のPM2.5環境基準達成率は2024年度に100%で、47都道府県中1位です。達成局数は52局、総測定局数は54局で、いずれも1位でした。"
+    },
+    {
+      "question": "千葉県の公害苦情受付件数は全国で何位？",
+      "answer": "千葉県の公害苦情受付件数は2023年度に人口10万人当たり55.5件で、47都道府県中2位です。1975年度は49.6件でした。"
+    },
+    {
+      "question": "千葉県の水質汚濁負荷量は全国でどのくらい？",
+      "answer": "2019年度のSS汚濁負荷量は139,384.1kg/日で2位、COD汚濁負荷量は68,891.4kg/日で8位、BOD汚濁負荷量は11,048.6kg/日で13位です。BODは2011年度の5,000.7kg/日から2019年度に11,048.6kg/日となりました。"
+    },
+    {
+      "question": "千葉県の下水道処理人口普及率は全国で何位？",
+      "answer": "千葉県の下水道処理人口普及率は2023年度に77.6%で、47都道府県中20位です。"
+    }
+  ]
+}

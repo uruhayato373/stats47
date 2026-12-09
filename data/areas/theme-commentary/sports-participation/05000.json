@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "秋田県は、社会体育施設数が人口100万人当たり906.9施設（2021年）で47都道府県中1位と最も多く、施設数では全国で際立っています。一方、女性の歩数（20〜64歳・年齢調整）は1日5,234歩で47位と最も少なく、男性も7,751歩で41位です。スポーツ年間行動者率（10歳以上）は2021年に57.1％で46位となり、1996年の67.3％より低くなっています。小学5年の体力合計点は男子55.31点で4位、女子57点で3位と上位です。",
+  "faq": [
+    {
+      "question": "秋田県の社会体育施設数は全国で何位？",
+      "answer": "秋田県の社会体育施設数は、2021年で人口100万人当たり906.9施設です。47都道府県中1位で、最も多い結果です。1978年は237.7施設でした。"
+    },
+    {
+      "question": "秋田県の女性の歩数は全国で何位？",
+      "answer": "秋田県の20〜64歳の女性の歩数（年齢調整）は、2024年10〜11月調査で1日5,234歩です。47都道府県中47位で、最も少ない結果です。男性は7,751歩で41位です。"
+    },
+    {
+      "question": "秋田県のスポーツ年間行動者率は全国で何位？",
+      "answer": "秋田県の10歳以上のスポーツ年間行動者率は、2021年で57.1％です。47都道府県中46位でした。1996年は67.3％で、最新の値はそれより低くなっています。"
+    },
+    {
+      "question": "秋田県の小学5年生の体力は全国で何位？",
+      "answer": "2025年度の小学5年の体力合計点は、男子が55.31点で47都道府県中4位、女子が57点で3位です。男女とも全国の上位に入っています。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "埼玉県は、可処分所得が2025年に63.9万円で47都道府県中1位、勤労者世帯の実収入（1世帯当たり月額）も80.4万円で1位です。平均貯蓄率は2024年に44.6%で、こちらも1位でした。実質可処分所得は2024年に61.9万円で1位、家賃差引後の参考月額は61.3万円で2位です。一方、消費支出（全費目）は2024年に29.5万円で24位と、中位にとどまります。可処分所得は1975年の22.6万円から2025年の63.9万円になりました。",
+  "faq": [
+    {
+      "question": "埼玉県の可処分所得は全国で何位？",
+      "answer": "埼玉県の可処分所得は2025年に63.9万円で、47都道府県中1位です。最も高い水準にあります。1975年は22.6万円でした。"
+    },
+    {
+      "question": "埼玉県の平均貯蓄率は全国で何位？",
+      "answer": "埼玉県の平均貯蓄率は2024年に44.6%で、47都道府県中1位です。最も高い水準にあります。1975年は15.5%でした。"
+    },
+    {
+      "question": "埼玉県の実質可処分所得や家賃差引後の月額は全国で何位？",
+      "answer": "実質可処分所得は2024年に61.9万円で47都道府県中1位です。家賃差引後の参考月額は同年に61.3万円で2位でした。2013年の実質可処分所得は48.1万円でした。"
+    },
+    {
+      "question": "埼玉県の消費支出は全国で何位？",
+      "answer": "埼玉県の消費支出（全費目）は2024年に29.5万円で、47都道府県中24位です。2019年は27.4万円でした。所得や貯蓄率の順位に比べると中位です。"
+    }
+  ]
+}

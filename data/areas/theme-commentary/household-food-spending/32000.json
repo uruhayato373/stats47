@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "島根県の消費支出総額は2025年に386万円で、47都道府県中13位です。食料費は113万円で16位と上位に入ります。一方、米の支出額は3.4万円で42位、菓子類の支出額は10.3万円で41位と、下位にあります。エンゲル係数は29.2%で34位です。食料費は2000年の95.1万円から2025年の113万円になりました。",
+  "faq": [
+    {
+      "question": "島根県の消費支出総額は全国で何位？",
+      "answer": "島根県の消費支出総額は2025年に386万円で、47都道府県中13位です。2000年は354万円でした。"
+    },
+    {
+      "question": "島根県の食料費は全国で何位？",
+      "answer": "島根県の食料費は2025年に113万円で、47都道府県中16位です。2000年の95.1万円から2025年の113万円になりました。"
+    },
+    {
+      "question": "島根県の米の支出額は全国で何位？",
+      "answer": "島根県の米の支出額は2025年に3.4万円で、47都道府県中42位です。2000年は3.6万円でした。"
+    },
+    {
+      "question": "島根県のエンゲル係数は全国で何位？",
+      "answer": "島根県のエンゲル係数は2025年に29.2%で、47都道府県中34位です。2007年は25.5%でした。"
+    }
+  ]
+}

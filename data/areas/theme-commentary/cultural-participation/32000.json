@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "島根県の文化芸術への参加では、図書館館外貸出冊数が2020年度で297万冊と、47都道府県中45位で、全国で最も少ない側に入ります。2007年度は329万冊でした。女性の休養・くつろぎ時間は2021年に毎日平均116分で17位と上位に入ります。美術鑑賞の行動者率は9.8%で24位、演芸・演劇・舞踊鑑賞は4.6%で25位、絵画・彫刻の制作は2.7%で33位です。鑑賞は中位、制作はやや下位という並びです。",
+  "faq": [
+    {
+      "question": "島根県の図書館館外貸出冊数は全国で何位？",
+      "answer": "島根県の図書館館外貸出冊数は2020年度で297万冊で、47都道府県中45位です。全国で最も少ない側に入ります。2007年度は329万冊でした。"
+    },
+    {
+      "question": "島根県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "島根県の美術鑑賞の行動者率は2021年で9.8%で、47都道府県中24位です。演芸・演劇・舞踊鑑賞は4.6%で25位、クラシック音楽鑑賞は3.2%で27位です。"
+    },
+    {
+      "question": "島根県の女性の休養・くつろぎ時間は全国で何位？",
+      "answer": "島根県の女性の休養・くつろぎ時間は2021年で毎日平均116分で、47都道府県中17位です。最初の年の1981年は93分でした。男性は2021年に118分で25位で、1981年は94分でした。"
+    },
+    {
+      "question": "島根県の絵画・彫刻の制作の行動者率は全国で何位？",
+      "answer": "島根県の絵画・彫刻の制作の行動者率は2021年で2.7%で、47都道府県中33位です。有業男性の趣味・娯楽時間は毎日平均46分で31位で、最初の年の1981年は29分でした。"
+    }
+  ]
+}

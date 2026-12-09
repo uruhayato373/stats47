@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "富山県の有効求人倍率は2022年度で1.63倍で、47都道府県中7位と高い方です。就職率（公共職業安定所）も2021年度は7.8%で10位でした。失業率は2020年に3.1%で、高い方から数えて44位と、全国でも低い側にあります。転職率は2022年に3.6%で39位と、高い方から数えて低めの側です。1975年の失業率は1.6%、1977年の転職率は2.5%でした。",
+  "faq": [
+    {
+      "question": "富山県の有効求人倍率は全国で何位？",
+      "answer": "富山県の有効求人倍率は2022年度で1.63倍で、47都道府県中7位です。1975年度は0.65倍でした。"
+    },
+    {
+      "question": "富山県の失業率は全国で何位？",
+      "answer": "富山県の失業率は2020年で3.1%です。高い方から数えて47都道府県中44位で、全国でも低い側にあります。1975年は1.6%でした。"
+    },
+    {
+      "question": "富山県の転職率は全国で何位？",
+      "answer": "富山県の転職率は2022年で3.6%で、高い方から数えて47都道府県中39位です。1977年は2.5%でした。"
+    },
+    {
+      "question": "富山県のテレワーク率は全国で何位？",
+      "answer": "富山県のテレワーク率は2022年で10.5%、47都道府県中24位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "岩手県は、社会体育施設数が人口100万人当たり724.9施設（2021年）で、47都道府県中6位と全国でも上位です。一方、男性の歩数（20〜64歳・年齢調整）は2024年10〜11月調査で1日7,563歩、45位と下位にあります。スポーツ年間行動者率（10歳以上）は2021年に59.1％で42位で、1996年の69.9％から低くなりました。小学5年女子の体力合計点は2025年度に55.3点で12位、男子は53.48点で16位です。",
+  "faq": [
+    {
+      "question": "岩手県の社会体育施設数は全国で何位？",
+      "answer": "岩手県の社会体育施設数は、人口100万人当たり724.9施設（2021年）で、47都道府県中6位です。1978年は198施設でした。"
+    },
+    {
+      "question": "岩手県のスポーツ年間行動者率は全国で何位？",
+      "answer": "岩手県の10歳以上のスポーツ年間行動者率は2021年に59.1％で、47都道府県中42位です。1996年は69.9％でした。"
+    },
+    {
+      "question": "岩手県の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の20〜64歳（年齢調整）で、男性は1日7,563歩で45位、女性は6,984歩で21位です。男性は下位、女性は中位に位置します。"
+    },
+    {
+      "question": "岩手県の小学5年生の体力は全国で何位？",
+      "answer": "2025年度の小学5年の体力合計点は、男子が53.48点で47都道府県中16位、女子が55.3点で12位です。男女とも上位に入っています。"
+    }
+  ]
+}

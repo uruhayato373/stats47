@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "島根県の住宅地の取引は、2025年中の取引単価中央値（100〜300㎡未満）が29,000円/m²で全国45位と低い水準です。取引価格の標本数も227件で45位と少なくなっています。2025年1月1日の住宅地の公示価格中央値（100〜300㎡未満）は29,900円/m²で43位です。2024年の住宅地地価変動率は-1%で43位となり、1976年の0.4%から下がっています。民営家賃（3.3㎡あたり月額）は2024年に3,871円で32位です。",
+  "faq": [
+    {
+      "question": "島根県の住宅地の取引単価は全国で何位？",
+      "answer": "2025年中の住宅地の取引単価中央値（100〜300㎡未満）は29,000円/m²で、47都道府県中45位です。全国で低いほうに位置しています。"
+    },
+    {
+      "question": "島根県の住宅地の公示価格は全国で何位？",
+      "answer": "2025年1月1日の住宅地の公示価格中央値（100〜300㎡未満）は29,900円/m²で、47都道府県中43位です。取引単価の中央値は29,000円/m²です。"
+    },
+    {
+      "question": "島根県の住宅地の地価変動率は？",
+      "answer": "2024年の住宅地地価変動率は-1%で、47都道府県中43位です。最初の年である1976年は0.4%でした。工業地の標準価格変動率は2024年に0%で40位です。"
+    },
+    {
+      "question": "島根県の民営家賃や固定資産税はどのくらい？",
+      "answer": "民営家賃（3.3㎡あたり月額）は2024年に3,871円で32位です。1975年は1,310円でした。住民1人あたり固定資産税は2022年度に6.4万円で36位で、2010年度は5.8万円でした。"
+    }
+  ]
+}

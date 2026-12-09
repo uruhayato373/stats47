@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大阪府は、2023年の刑法犯認知件数が人口千人あたり9.15件で、47都道府県中最も多い1位です。同じ年の検挙率は26.7%で、47位と最も低くなっています。2024年の高齢者事故は4,105人で2位、交通事故発生件数は人口10万人あたり283件で8位です。一方、交通事故死者数は人口10万人あたり1.5人で43位、2023年の火災出火件数は人口10万人あたり22.4件で44位と、少ない側にあります。",
+  "faq": [
+    {
+      "question": "大阪府の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の刑法犯認知件数は人口千人あたり9.15件で、47都道府県中1位、最も多い水準です。1975年は13.03件でした。"
+    },
+    {
+      "question": "大阪府の検挙率は全国で何位？",
+      "answer": "2023年の検挙率は26.7%で、47都道府県中47位、最も低い水準です。1975年は52.5%でした。"
+    },
+    {
+      "question": "大阪府の交通事故死者数は全国で何位？",
+      "answer": "2024年の交通事故死者数は人口10万人あたり1.5人で、47都道府県中43位です。1975年は5.2人でした。発生件数は283件で8位です。"
+    },
+    {
+      "question": "大阪府の火災死者は全国で何位？",
+      "answer": "2023年の火災死者は65人で、47都道府県中6位です。1975年は87人でした。出火件数は人口10万人あたり22.4件で44位です。"
+    }
+  ]
+}

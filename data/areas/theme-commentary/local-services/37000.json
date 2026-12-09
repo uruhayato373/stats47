@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "香川県の飲食・生活関連サービスは、全国の中位から下位に分かれます。洗濯・理容・美容・浴場業の企業純付加価値額は2020年（2021年調査）で124億円と47都道府県中40位、事業所数は2021年で2,852事業所の40位、従業者数は8,248人の39位です。企業売上高は362億円で34位でした。映像・音声・文字情報制作業の企業売上高は152億円で28位です。飲食店数は2006年に人口千人あたり5.64店で20位で、1975年の4.98店から並べると多くなっています。",
+  "faq": [
+    {
+      "question": "香川県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の香川県の洗濯・理容・美容・浴場業の事業所数は2,852事業所で、47都道府県中40位です。従業者数は8,248人で39位となっています。"
+    },
+    {
+      "question": "香川県の飲食店数は人口に対して多い？",
+      "answer": "2006年の香川県の飲食店数は人口千人あたり5.64店で、47都道府県中20位です。1975年は4.98店で、2006年の値はそれより高くなっています。"
+    },
+    {
+      "question": "香川県の洗濯・理容・美容・浴場業の売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の香川県の洗濯・理容・美容・浴場業の企業売上高は362億円で、47都道府県中34位です。企業純付加価値額は124億円で40位です。"
+    },
+    {
+      "question": "香川県の映像・音声・文字情報制作業は全国で何位？",
+      "answer": "2021年の事業所数は94事業所、従業者数は724人で、どちらも47都道府県中35位です。2020年（2021年調査）の企業売上高は152億円で28位です。"
+    }
+  ]
+}

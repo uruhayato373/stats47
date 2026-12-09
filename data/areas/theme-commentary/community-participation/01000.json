@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "voter-turnout-governor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "北海道の市民参加と地域活動では、選挙投票率と図書館の規模が目立ちます。都道府県知事選挙投票率は2019年に58.34％で11都道府県中3位、都道府県議会議員選挙投票率は56.63％で41都道府県中3位でした。図書館蔵書数は2021年に1,863万冊で47都道府県中6位、図書館登録者数は2020年度に126万人で6位です。一方、ボランティア年間行動者率（10歳以上）は2021年に16.3％で42位で、2001年の27.8％から下がっています。",
+  "faq": [
+    {
+      "question": "北海道の都道府県知事選挙投票率は全国で何位？",
+      "answer": "北海道の都道府県知事選挙投票率は2019年に58.34％で、投票率を比べられる11都道府県中3位でした。2007年の64.13％から下がっています。"
+    },
+    {
+      "question": "北海道のボランティア年間行動者率は全国で何位？",
+      "answer": "北海道のボランティア年間行動者率（10歳以上）は2021年に16.3％で、47都道府県中42位です。2001年は27.8％でした。"
+    },
+    {
+      "question": "北海道の図書館蔵書数は全国で何位？",
+      "answer": "北海道の図書館蔵書数は2021年に1,863万冊で、47都道府県中6位でした。2005年の1,399万冊から増えています。"
+    },
+    {
+      "question": "北海道のまちづくり活動の年間行動者率は全国で何位？",
+      "answer": "北海道のまちづくり活動の年間行動者率（10歳以上）は2021年に6.9％で、47都道府県中39位です。"
+    }
+  ]
+}

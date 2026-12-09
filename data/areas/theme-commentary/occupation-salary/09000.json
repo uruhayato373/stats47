@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "栃木県の職業別年収で最も順位が高いのはソフトウェア作成者で、2023年は587万円、47都道府県中3位です。介護職員は392万円で8位、大学教授は1,055万円で11位でした。一方、医師は1,303万円で36位、小中学校教員は525万円で、順位の付く44都道府県中36位です。介護職員は2020年の349万円から2023年の392万円になりました。",
+  "faq": [
+    {
+      "question": "栃木県のソフトウェア作成者の年収は全国で何位？",
+      "answer": "2023年の栃木県のソフトウェア作成者の年収は587万円で、47都道府県中3位です。大きい順に並べると上位に入ります。2020年は553万円でした。"
+    },
+    {
+      "question": "栃木県の介護職員の年収は全国で何位？",
+      "answer": "2023年の栃木県の介護職員の年収は392万円で、47都道府県中8位です。2020年は349万円でした。"
+    },
+    {
+      "question": "栃木県の医師の年収は全国で何位？",
+      "answer": "2023年の栃木県の医師の年収は1,303万円で、47都道府県中36位です。2020年は1,204万円でした。"
+    },
+    {
+      "question": "栃木県の保育士の年収はどのくらい？",
+      "answer": "2023年の栃木県の保育士の年収は368万円で、47都道府県中28位です。2020年は435万円でした。"
+    }
+  ]
+}

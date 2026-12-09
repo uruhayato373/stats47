@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "鳥取県で最も目立つのは米の支出額で、2025年は2.9万円と47都道府県中47位、最も少ない水準です。2000年は3.7万円でした。エンゲル係数は2025年に28.5%で42位と低い側にあり、2007年の24.7%から数値は上がっています。一方、菓子類の支出額は2025年に11.7万円で14位と上位で、2000年の7.8万円から増えました。消費支出総額は372万円で20位、食料費は106万円で34位です。",
+  "faq": [
+    {
+      "question": "鳥取県の米の支出額は全国で何位？",
+      "answer": "鳥取県の2025年の米の支出額は2.9万円で、47都道府県中47位です。全国で最も少ない水準にあたります。2000年は3.7万円でした。"
+    },
+    {
+      "question": "鳥取県の菓子類の支出額は全国で何位？",
+      "answer": "鳥取県の2025年の菓子類の支出額は11.7万円で、47都道府県中14位と上位です。2000年は7.8万円でした。"
+    },
+    {
+      "question": "鳥取県のエンゲル係数は全国で何位？",
+      "answer": "鳥取県の2025年のエンゲル係数は28.5%で、47都道府県中42位です。高い順に並べると下位にあたります。2007年は24.7%でした。"
+    },
+    {
+      "question": "鳥取県の食料費と外食の支出額は全国で何位？",
+      "answer": "鳥取県の2025年の食料費は106万円で34位、外食の支出額は17万円で32位です。2000年は食料費が91.3万円、外食が12.2万円でした。"
+    }
+  ]
+}

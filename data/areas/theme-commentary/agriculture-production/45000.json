@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "宮崎県の農業は、農業就業者1人当たり農業産出額が2018年に762万円で47都道府県中3位と、最も高い水準の一つです。農業産出額も2024年に3,725億円で7位に入り、1975年の1,918億円から増えました。乳用牛の飼養戸数は2025年2月1日現在187戸で11位、乳用牛飼養頭数は2025年に1.2万頭で12位です。一方、農家数は2019年に30,940戸で27位、耕地面積は2024年度に62,500haで20位と中位で、耕地面積は1975年度の89,200haから減っています。",
+  "faq": [
+    {
+      "question": "宮崎県の農業産出額は全国で何位？",
+      "answer": "宮崎県の農業産出額は2024年に3,725億円で、47都道府県中7位です。1975年は1,918億円でした。"
+    },
+    {
+      "question": "宮崎県の農業就業者1人当たりの農業産出額は全国で何位？",
+      "answer": "2018年の宮崎県の農業就業者1人当たり農業産出額は762万円で、47都道府県中3位です。1989年は359万円でした。"
+    },
+    {
+      "question": "宮崎県の農家数や耕地面積は全国で何位？",
+      "answer": "宮崎県の農家数は2019年に30,940戸で27位です。耕地面積は2024年度に62,500haで20位です。1975年度は89,200haでした。"
+    },
+    {
+      "question": "宮崎県の生乳生産量や乳用牛の飼養頭数は全国で何位？",
+      "answer": "宮崎県の年間生乳生産量は2025年（確報）に72,165tで14位です。乳用牛飼養頭数は2025年に1.2万頭で12位、飼養戸数は2025年2月1日現在187戸で11位です。"
+    }
+  ]
+}

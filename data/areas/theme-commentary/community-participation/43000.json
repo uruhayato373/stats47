@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "熊本県の市民参加と地域活動では、市区町村長選挙投票率が2019年に72.37%で、40都道府県中6位と上位です。ボランティア年間行動者率（10歳以上）は2021年に22.1%、まちづくり活動の年間行動者率（10歳以上）は11.3%で、どちらも47都道府県中9位です。ボランティア年間行動者率は2001年の35.4%から下がりました。図書館登録者数は2020年度に73.4万人で11位です。一方、図書館蔵書数は2021年に557万冊で31位です。",
+  "faq": [
+    {
+      "question": "熊本県のボランティア年間行動者率は全国で何位？",
+      "answer": "熊本県のボランティア年間行動者率（10歳以上）は2021年に22.1%で、47都道府県中9位です。2001年は35.4%でした。"
+    },
+    {
+      "question": "熊本県の市区町村長選挙投票率は全国で何位？",
+      "answer": "熊本県の市区町村長選挙投票率は2019年に72.37%で、40都道府県中6位です。2007年は78.44%でした。"
+    },
+    {
+      "question": "熊本県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "熊本県のまちづくり活動の年間行動者率（10歳以上）は2021年に11.3%で、47都道府県中9位です。"
+    },
+    {
+      "question": "熊本県の図書館蔵書数は全国で何位？",
+      "answer": "熊本県の図書館蔵書数は2021年に557万冊で、47都道府県中31位です。2005年は384万冊でした。"
+    }
+  ]
+}

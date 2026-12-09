@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山梨県の母子世帯の母の就業割合は2020年で90.2%、47都道府県中16位で、上位に入ります。父子世帯の父の就業割合は94.1%で28位です。一方、母子世帯数は4,339世帯で41位、父子世帯数は559世帯で39位と、世帯数は少ない側にあります。2023年度の児童扶養手当受給者数は5,029人で43位、生活保護を受ける母子世帯数（年度平均）は144世帯で43位でした。母子世帯数は1980年の3,183世帯から2020年は4,339世帯になっています。",
+  "faq": [
+    {
+      "question": "山梨県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "2020年の山梨県の母子世帯の母の就業割合（労働状態不詳を除く）は90.2%で、47都道府県中16位です。父子世帯の父の就業割合は94.1%で28位でした。"
+    },
+    {
+      "question": "山梨県の母子世帯数は全国で何位？",
+      "answer": "2020年の山梨県の母子世帯数は4,339世帯で、47都道府県中41位です。1980年は3,183世帯でした。父子世帯数は2020年に559世帯で39位です。"
+    },
+    {
+      "question": "山梨県の児童扶養手当受給者数は全国で何位？",
+      "answer": "2023年度末の山梨県の児童扶養手当受給者数は5,029人で、47都道府県中43位です。1975年度は1,511人でした。"
+    },
+    {
+      "question": "山梨県で生活保護を受ける母子世帯は何世帯？",
+      "answer": "2023年度の年度平均で144世帯、47都道府県中43位です。1975年度は290世帯でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "佐賀県の教育・文化で最も目立つのは、県内大学入学割合（同県出身入学者中）です。2024年度は17.5%で、47都道府県中45位と下位にあります。1980年度は14.7%でした。一方、図書館数は2021年に人口100万人当たり38.5館で14位、演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は5.4%で16位と、上位寄りです。教員1人当たり小学校児童数は2024年度に11.84人で37位、1975年度の23.09人から少なくなっています。",
+  "faq": [
+    {
+      "question": "佐賀県の県内大学入学割合は全国で何位？",
+      "answer": "2024年度の県内大学入学割合（同県出身入学者中）は17.5%で、47都道府県中45位です。全国では低い側にあります。1980年度は14.7%でした。"
+    },
+    {
+      "question": "佐賀県の図書館数は全国で何位？",
+      "answer": "2021年の図書館数は人口100万人当たり38.5館で、47都道府県中14位です。1975年は10.7館だったので、最初の年から値が大きくなっています。"
+    },
+    {
+      "question": "佐賀県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は5.4%で、47都道府県中16位です。全国では上位寄りの位置にあります。"
+    },
+    {
+      "question": "佐賀県の教員1人当たり小学校児童数は全国で何位？",
+      "answer": "2024年度の教員1人当たり小学校児童数は11.84人で、47都道府県中37位です。1975年度は23.09人でした。最初の年より少ない人数になっています。"
+    }
+  ]
+}

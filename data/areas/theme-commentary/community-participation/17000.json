@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "石川県の市区町村長選挙投票率は2019年に86.93%で、投票率のわかる40都道府県中2位と高い水準です。まちづくり活動の年間行動者率（10歳以上）は2021年に10.6%で47都道府県中12位、ボランティア年間行動者率（10歳以上）は20.7%で16位でした。ボランティア年間行動者率は2001年の36.1%から2021年は20.7%になっています。一方、都道府県議会議員選挙投票率は2019年に44.72%で、41都道府県中23位です。2007年は57.95%でした。",
+  "faq": [
+    {
+      "question": "石川県の市区町村長選挙の投票率は全国で何位？",
+      "answer": "石川県の市区町村長選挙投票率は2019年に86.93%で、投票率のわかる40都道府県中2位です。2007年は58.62%でした。"
+    },
+    {
+      "question": "石川県のボランティア年間行動者率は全国で何位？",
+      "answer": "石川県のボランティア年間行動者率（10歳以上）は2021年に20.7%で、47都道府県中16位です。2001年は36.1%でした。"
+    },
+    {
+      "question": "石川県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "石川県のまちづくり活動の年間行動者率（10歳以上）は2021年に10.6%で、47都道府県中12位です。"
+    },
+    {
+      "question": "石川県の図書館の蔵書数と館外貸出冊数は全国で何位？",
+      "answer": "石川県の図書館蔵書数は2021年に590万冊で47都道府県中27位です。図書館館外貸出冊数は2020年度に499万冊で30位でした。"
+    }
+  ]
+}

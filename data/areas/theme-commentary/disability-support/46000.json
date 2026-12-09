@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "鹿児島県の精神及び行動の障害の入院受療率は人口10万対413人で、47都道府県中1位と最も高い水準です。身体障害者手帳交付数も2023年度に人口千人あたり57.1人で2位で、1975年度の38.2人から増えています。知的障害者援護施設定員数は2011年に人口10万人あたり58.6人で14位でした。一方、障害者就職率(ハローワーク)は2024年度に48.8%で20位となり、2019年度の54.2%より低くなっています。",
+  "faq": [
+    {
+      "question": "鹿児島県の精神疾患の入院受療率は全国で何位？",
+      "answer": "鹿児島県の精神及び行動の障害の入院受療率は、2023年度に人口10万対413人で、47都道府県中1位です。全国で最も高い水準にあります。"
+    },
+    {
+      "question": "鹿児島県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の身体障害者手帳交付数は人口千人あたり57.1人で、47都道府県中2位です。1975年度は38.2人でした。"
+    },
+    {
+      "question": "鹿児島県の障害者就職率は全国で何位？",
+      "answer": "ハローワークでの障害者就職率は2024年度に48.8%で、47都道府県中20位です。2019年度は54.2%でした。"
+    },
+    {
+      "question": "鹿児島県の知的障害者援護施設の数は全国で何位？",
+      "answer": "2011年の知的障害者援護施設数は人口100万人あたり11.2所で、47都道府県中17位です。1975年は6.4所でした。"
+    }
+  ]
+}

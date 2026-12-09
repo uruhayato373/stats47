@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "nature-park-area-ratio",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022年度"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "employee-ratio-10-29-employee-establishments-private",
+      "yearCode": "2021年"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "sake-consumption-expenditure",
+      "yearCode": "2025年"
+    }
+  ],
+  "summary": "三重県は、自然公園面積割合が2024年度で36.1％と全国47都道府県中3位で、自然公園が占める割合が高い県です。1人当たり最終エネルギー消費量は2022年度に183.57GJで5位、県庁所在市の牛肉消費量は2025年に7,755gで6位でした。上水道給水人口比率は2023年度に99.2％で7位です。一方、完全失業率（総数）は2020年に3.1％で44位、10〜29人事業所の従業者割合は2021年に24.33％で44位となっています。",
+  "faq": [
+    {
+      "question": "三重県の自然公園面積割合は全国で何位？",
+      "answer": "三重県の自然公園面積割合は2024年度で36.1％です。47都道府県中3位で、全国の中でも高い水準にあります。"
+    },
+    {
+      "question": "三重県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の三重県の1人当たり最終エネルギー消費量は183.57GJで、47都道府県中5位です。全国で上位に入っています。"
+    },
+    {
+      "question": "三重県の認定こども園数は全国で何位？",
+      "answer": "2024年の三重県の認定こども園数は、0～5歳人口10万人当たり156園です。47都道府県中41位で、全国では少ない側に位置します。"
+    },
+    {
+      "question": "三重県の完全失業率は全国で何位？",
+      "answer": "三重県の完全失業率（総数）は2020年に3.1％で、47都道府県中44位です。全国では低い側に位置しています。"
+    }
+  ]
+}

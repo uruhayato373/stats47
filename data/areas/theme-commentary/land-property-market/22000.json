@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "静岡県の不動産取引と地価では、住民1人あたり固定資産税が2022年度に8.1万円で47都道府県中5位と最も上位に入ります。2010年度は7.8万円でした。住宅地の取引価格標本数は2025年中に1,568件で7位です。住宅地の公示価格中央値（100〜300㎡未満）は2025年1月1日時点で65,800円/m²、13位です。民営家賃は3.3㎡あたり月額4,602円で14位となり、1975年の1,380円から上がっています。一方、2024年の住宅地地価変動率は-0.3%で25位でした。",
+  "faq": [
+    {
+      "question": "静岡県の住民1人あたり固定資産税は全国で何位？",
+      "answer": "静岡県の住民1人あたり固定資産税は2022年度に8.1万円で、47都道府県中5位です。2010年度は7.8万円でした。"
+    },
+    {
+      "question": "静岡県の住宅地の公示価格は全国で何位？",
+      "answer": "静岡県の住宅地の公示価格中央値（100〜300㎡未満）は2025年1月1日時点で65,800円/m²で、47都道府県中13位です。2025年中の取引単価中央値は68,000円/m²で14位です。"
+    },
+    {
+      "question": "静岡県の民営家賃は全国で何位？",
+      "answer": "静岡県の民営家賃は2024年に3.3㎡あたり月額4,602円で、47都道府県中14位です。1975年は1,380円でした。"
+    },
+    {
+      "question": "静岡県の住宅地の地価変動率はどのくらい？",
+      "answer": "静岡県の住宅地地価変動率は2024年に-0.3%で、47都道府県中25位です。1976年は0.3%でした。工業地の標準価格変動率は2024年に0.6%で32位です。"
+    }
+  ]
+}

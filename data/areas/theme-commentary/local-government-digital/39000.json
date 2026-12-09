@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-government-digital",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "prefectural-dx-online-procedure-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-dx-online-procedure-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-eltax-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-recruitment-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "高知県の手続オンライン化率は2023年4月1日調査時点で94.12%で、47都道府県中7位と上位です。オンライン化済手続数は16手続で11位でした。一方、2023年度の環境性能割申告のオンライン利用率は8.27%で43位と下位にあります。2022年度のeLTAX申請利用率は75.9%で26位、採用試験申請利用率は98.5%で19位です。",
+  "faq": [
+    {
+      "question": "高知県の手続オンライン化率は全国で何位？",
+      "answer": "高知県の手続オンライン化率は、2023年4月1日調査時点で94.12%です。全国47都道府県中7位で、上位に入っています。"
+    },
+    {
+      "question": "高知県の環境性能割申告のオンライン利用率は全国で何位？",
+      "answer": "2023年度の高知県の環境性能割申告のオンライン利用率は8.27%で、47都道府県中43位です。オンライン申請件数は2,657件で37位、申請総件数は3.2万件で32位でした。"
+    },
+    {
+      "question": "高知県のeLTAX申請利用率は全国で何位？",
+      "answer": "2022年度の高知県のeLTAX申請利用率は75.9%で、47都道府県中26位です。同じ年度の採用試験申請利用率は98.5%で、19位でした。"
+    },
+    {
+      "question": "高知県の人件費割合は全国で何位？",
+      "answer": "2022年度の高知県の人件費割合は23.19%で、47都道府県中12位です。1975年度は30.72%でした。"
+    }
+  ]
+}

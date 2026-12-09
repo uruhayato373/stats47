@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "島根県の等価可処分所得ジニ係数（総世帯）は2019年で0.26で、47都道府県中41位です。実質可処分所得は2024年に50.1万円で32位、家賃差引後の参考月額は49.3万円で29位でした。一方、2025年の可処分所得は54.3万円で17位、勤労者世帯の実収入は1世帯当たり月額67万円で16位です。2024年の平均貯蓄率は37.7%で17位となっています。",
+  "faq": [
+    {
+      "question": "島根県の可処分所得は全国で何位？",
+      "answer": "島根県の2025年の可処分所得は54.3万円で、47都道府県中17位です。1975年は22.7万円でした。"
+    },
+    {
+      "question": "島根県の実質可処分所得は全国で何位？",
+      "answer": "島根県の2024年の実質可処分所得は50.1万円で、47都道府県中32位です。2013年は47.6万円でした。"
+    },
+    {
+      "question": "島根県の平均貯蓄率は全国で何位？",
+      "answer": "島根県の2024年の平均貯蓄率は37.7%で、47都道府県中17位です。1975年は15.4%でした。"
+    },
+    {
+      "question": "島根県の勤労者世帯の実収入は全国で何位？",
+      "answer": "島根県の2025年の実収入（勤労者世帯・1世帯当たり月額）は67万円で、47都道府県中16位です。1975年は24.9万円でした。"
+    }
+  ]
+}

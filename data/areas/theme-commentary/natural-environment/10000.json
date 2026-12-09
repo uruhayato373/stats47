@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "natural-environment",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "natural-environment-conservation-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nature-park-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "national-quasi-national-park-visits",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "群馬県の自然環境保全地域面積は2024年度で7,645.21haで、47都道府県中4位と上位です。1975年度は3,227.03haでした。森林面積は2019年に407,081haで21位、自然公園面積は2024年度に90,658haで23位です。林野面積割合は2019年に64%で26位、国立・国定公園の年間延べ利用者数は2024年（暦年）に357万人で37位でした。",
+  "faq": [
+    {
+      "question": "群馬県の自然環境保全地域面積は全国で何位？",
+      "answer": "群馬県の自然環境保全地域面積は2024年度で7,645.21haで、47都道府県中4位です。1975年度は3,227.03haでした。"
+    },
+    {
+      "question": "群馬県の森林面積は全国で何位？",
+      "answer": "群馬県の森林面積は2019年で407,081haで、47都道府県中21位です。1980年は410,598haでした。"
+    },
+    {
+      "question": "群馬県の林野面積割合は全国で何位？",
+      "answer": "群馬県の林野面積割合は2019年で64%で、47都道府県中26位です。1980年は64.6%でした。"
+    },
+    {
+      "question": "群馬県の国立・国定公園の年間延べ利用者数は全国で何位？",
+      "answer": "群馬県の国立・国定公園の年間延べ利用者数は2024年（暦年）で357万人で、47都道府県中37位です。"
+    }
+  ]
+}

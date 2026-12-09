@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "神奈川県で順位が特に目立つのは公衆電話設置台数で、2024年度は人口千人あたり0.57個と47都道府県中46位、最も少ない側です。1975年度の5.63個から減っています。一方、ブロードバンド契約数は2024年度に868万契約で3位、2012年度の346万契約から増えました。パソコン所有数量は2014年に二人以上世帯千世帯あたり1,477台で4位です。携帯電話契約数は2023年度に人口千人あたり1,365.1契約で7位でした。",
+  "faq": [
+    {
+      "question": "神奈川県のブロードバンド契約数は全国で何位？",
+      "answer": "神奈川県の2024年度のブロードバンド契約数（3.9〜4世代携帯電話アクセスを除く）は868万契約で、47都道府県中3位です。2012年度は346万契約でした。"
+    },
+    {
+      "question": "神奈川県の公衆電話設置台数は全国で何位？",
+      "answer": "2024年度の公衆電話設置台数は人口千人あたり0.57個で、47都道府県中46位と、最も少ない側です。1975年度は人口千人あたり5.63個でした。"
+    },
+    {
+      "question": "神奈川県の携帯電話通信料は全国で何位？",
+      "answer": "2025年の携帯電話通信料は1世帯の年間支出で8.8万円で、47都道府県中45位です。2000年は3万円でした。"
+    },
+    {
+      "question": "神奈川県のパソコン所有数量は全国で何位？",
+      "answer": "2014年のパソコン所有数量は二人以上世帯千世帯あたり1,477台で、47都道府県中4位です。1984年は92台でした。"
+    }
+  ]
+}

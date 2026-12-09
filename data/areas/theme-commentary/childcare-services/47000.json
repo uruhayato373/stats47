@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "沖縄県の保育の需給を見ると、保育所等利用率（在所児数／定員数）は2020年に95%で、47都道府県中12位でした。保育所等利用申込者数は2025年4月1日現在で5.9万人、13位です。一方、保育士の平均年収は2023年に340万円で40位、保育所等在所児数（保育士1人当たり）は2020年に6.86人で38位にとどまります。保育士の平均年収は2020年の337万円から340万円になりました。",
+  "faq": [
+    {
+      "question": "沖縄県の保育所等利用率は全国で何位？",
+      "answer": "2020年の保育所等利用率（在所児数／定員数）は95%で、47都道府県中12位でした。1975年は97.5%でした。"
+    },
+    {
+      "question": "沖縄県の保育士の平均年収は全国で何位？",
+      "answer": "2023年の保育士の平均年収は340万円で、47都道府県中40位です。2020年は337万円でした。"
+    },
+    {
+      "question": "沖縄県の保育所等利用申込者数は全国で何位？",
+      "answer": "2025年4月1日現在の保育所等利用申込者数は5.9万人で、47都道府県中13位です。"
+    },
+    {
+      "question": "沖縄県の保育士1人当たりの在所児数は全国で何位？",
+      "answer": "2020年の保育所等在所児数は保育士1人当たり6.86人で、47都道府県中38位でした。2002年は5.97人でした。"
+    }
+  ]
+}

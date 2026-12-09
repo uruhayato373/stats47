@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "education-expenditure-ratio-multi-person-households",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "layer-hen-count",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "ambulance-hospital-arrival-time",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "cleaning-shop-count-per-100k",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022年度"
+    },
+    {
+      "rankingKey": "salt-intake-female-age-adjusted",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019年"
+    }
+  ],
+  "summary": "千葉県は、2024年の採卵鶏の成鶏めす飼養羽数が1,119万羽で47都道府県中1位、複数人世帯の教育費割合も6%で1位です。2025年の消費者物価地域差指数（住居）は111.8（全国=100）で2位、2024年の救急搬送病院収容所要時間は54.9分で2位でした。一方、2022年度の有効求人倍率は0.96倍で46位、2019年の森林面積割合は30.1%で46位と、低い側にも目立つ指標があります。",
+  "faq": [
+    {
+      "question": "千葉県の採卵鶏の飼養羽数は全国で何位？",
+      "answer": "2024年の千葉県の採卵鶏の成鶏めす飼養羽数（6か月以上の成鶏めす・種鶏とひなを除く）は1,119万羽で、47都道府県中1位、最も多い結果です。"
+    },
+    {
+      "question": "千葉県の住居の物価地域差指数は全国で何位？",
+      "answer": "2025年の千葉県の消費者物価地域差指数（住居）は111.8（全国=100）で、47都道府県中2位です。全国で2番目に高い水準にあたります。"
+    },
+    {
+      "question": "千葉県の救急搬送にかかる病院収容所要時間は何位？",
+      "answer": "2024年の千葉県の救急搬送病院収容所要時間は54.9分で、47都道府県中2位です。全国で2番目に長い結果となっています。"
+    },
+    {
+      "question": "千葉県の有効求人倍率や森林面積割合は全国で何位？",
+      "answer": "2022年度の千葉県の有効求人倍率は0.96倍で47都道府県中46位です。2019年の森林面積割合は30.1%で、こちらも46位でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "茨城県で順位が目立つのは、就寝前2時間以内の夕食が週3回以上の人の割合で、2023年度は28.53%と47都道府県中8位です。特定健診受診者のメタボ該当割合も2024年度は18.28%で10位と高い側にあります。一方、歯科健診受診延人員は人口千人あたり16.5人で44位と低く、2021年度の18.7人から2023年度は16.5人になりました。特定健診受診率は58.94%で27位、特定保健指導実施率は27.18%で32位です。",
+  "faq": [
+    {
+      "question": "茨城県の特定健診受診率は全国で何位？",
+      "answer": "茨城県の特定健診受診率は2024年度で58.94%で、47都道府県中27位です。県別推計対象者を分母とした値です。特定保健指導実施率は27.18%で32位です。"
+    },
+    {
+      "question": "茨城県のメタボ該当割合は全国で何位？",
+      "answer": "2024年度の茨城県の特定健診受診者のメタボ該当割合は18.28%で、47都道府県中10位です。順位は割合が高い方から数えたもので、高い側に位置しています。"
+    },
+    {
+      "question": "茨城県の歯科健診受診延人員は全国で何位？",
+      "answer": "2023年度の茨城県の歯科健診受診延人員は人口千人あたり16.5人で、47都道府県中44位です。2021年度は人口千人あたり18.7人でした。"
+    },
+    {
+      "question": "茨城県の夕食や朝食の習慣は全国でどのくらい？",
+      "answer": "2023年度、就寝前2時間以内の夕食が週3回以上の人は28.53%で8位、朝食を抜くことが週3回以上の人は18.89%で14位です。いずれも割合が高い方から数えた順位です。"
+    }
+  ]
+}

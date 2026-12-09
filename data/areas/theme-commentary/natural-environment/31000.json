@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "natural-environment",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "natural-environment-conservation-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nature-park-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "national-quasi-national-park-visits",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "鳥取県の林野面積割合は2019年に73.4%で、47都道府県中13位と上位に入ります。1980年は73.9%でした。森林面積は2019年に257,355haで33位、1980年は258,012haでした。自然公園面積は2024年度に49,056haで37位、1975年度の42,314haから変わっています。自然環境保全地域面積は2024年度に153.7haで38位で、1975年度は0haでした。",
+  "faq": [
+    {
+      "question": "鳥取県の林野面積割合は全国で何位？",
+      "answer": "2019年の鳥取県の林野面積割合は73.4%で、47都道府県中13位です。全国の中で高い側に位置します。1980年は73.9%でした。"
+    },
+    {
+      "question": "鳥取県の森林面積は全国で何位？",
+      "answer": "2019年の鳥取県の森林面積は257,355haで、47都道府県中33位です。1980年の森林面積は258,012haでした。"
+    },
+    {
+      "question": "鳥取県の自然公園面積は全国で何位？",
+      "answer": "2024年度の鳥取県の自然公園面積は49,056haで、47都道府県中37位です。1975年度は42,314haでした。"
+    },
+    {
+      "question": "鳥取県の国立・国定公園の年間延べ利用者数は全国で何位？",
+      "answer": "2024年（暦年）の鳥取県の国立・国定公園の年間延べ利用者数は451万人で、47都道府県中32位です。"
+    }
+  ]
+}

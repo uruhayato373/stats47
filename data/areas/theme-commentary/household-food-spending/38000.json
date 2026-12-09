@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "愛媛県の食卓と家計では、パンの購入量が2025年に43,907gで47都道府県中7位と上位に入っています。牛肉の購入量も6,540gで15位です。一方、食料費は99.7万円で45位、消費支出総額は341万円で39位と下位です。米の支出額は3.5万円で41位でした。エンゲル係数は29.2%で34位で、2007年の24.8%から上がっています。",
+  "faq": [
+    {
+      "question": "愛媛県のパンの購入量は全国で何位？",
+      "answer": "愛媛県のパンの購入量は2025年に43,907gで、47都道府県中7位です。全国の中でも多い方に入ります。2007年は46,789gでした。"
+    },
+    {
+      "question": "愛媛県の食料費は全国で何位？",
+      "answer": "愛媛県の食料費は2025年に99.7万円で、47都道府県中45位です。全国の中でも少ない方に入ります。2000年は87.5万円でした。"
+    },
+    {
+      "question": "愛媛県のエンゲル係数は全国で何位？",
+      "answer": "愛媛県のエンゲル係数は2025年に29.2%で、47都道府県中34位です。2007年は24.8%で、最新の値はそれより高くなっています。"
+    },
+    {
+      "question": "愛媛県の消費支出総額は全国で何位？",
+      "answer": "愛媛県の消費支出総額は2025年に341万円で、47都道府県中39位です。2000年は355万円で、最新の値はそれより低くなっています。"
+    }
+  ]
+}

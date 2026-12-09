@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "岩手県の核家族世帯率は2020年に51.34%で、47都道府県中45位と下位です。一方、持ち家の延べ面積は1住宅当たり145.8m²で9位と上位にあり、1978年の127.9m²から広がりました。空き家率は2023年に17.3%で11位、1978年の5%から上がっています。持ち家率は70.3%で14位、1978年の73%から下がりました。",
+  "faq": [
+    {
+      "question": "岩手県の空き家率は全国で何位？",
+      "answer": "岩手県の2023年の空き家率は17.3%で、47都道府県中11位です。最も高い方から数えた順位です。1978年は5%でした。"
+    },
+    {
+      "question": "岩手県の持ち家の広さは全国で何位？",
+      "answer": "岩手県の2023年の持ち家延べ面積は1住宅当たり145.8m²で、47都道府県中9位です。1978年は127.9m²でした。"
+    },
+    {
+      "question": "岩手県の核家族世帯率は全国で何位？",
+      "answer": "岩手県の2020年の核家族世帯率は51.34%で、47都道府県中45位と低い方です。1980年は51.91%でした。"
+    },
+    {
+      "question": "岩手県の持ち家率は全国で何位？",
+      "answer": "岩手県の2023年の持ち家率は70.3%で、47都道府県中14位です。1978年は73%でした。"
+    }
+  ]
+}

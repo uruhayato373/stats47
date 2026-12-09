@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "滋賀県で目立つのは、絵画・彫刻の制作の行動者率が2021年に3.9%で47都道府県中4位、女性の休養・くつろぎ時間が一日平均120分で3位、有業男性の趣味・娯楽時間が一日平均54分で3位と、上位にある点です。図書館館外貸出冊数は2020年度に974万冊で16位で、2007年度の1,264万冊より少なくなっています。美術鑑賞の行動者率は11.1%で18位、クラシック音楽鑑賞は3.1%で30位でした。",
+  "faq": [
+    {
+      "question": "滋賀県の絵画・彫刻の制作の行動者率は全国で何位？",
+      "answer": "2021年の滋賀県の絵画・彫刻の制作の行動者率は3.9%で、47都道府県中4位です。最も高い側に入っており、この分野で目立つ指標の一つです。"
+    },
+    {
+      "question": "滋賀県の図書館の貸出冊数は全国で何位？",
+      "answer": "2020年度の滋賀県の図書館館外貸出冊数は974万冊で、47都道府県中16位です。2007年度は1,264万冊だったので、最新の値のほうが少なくなっています。"
+    },
+    {
+      "question": "滋賀県の女性の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の滋賀県の女性の休養・くつろぎ時間は週全体の総平均で一日120分、47都道府県中3位です。1981年は74分でした。男性は119分で20位です。"
+    },
+    {
+      "question": "滋賀県の美術鑑賞やクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の滋賀県の美術鑑賞の行動者率は11.1%で18位、演芸・演劇・舞踊鑑賞は5.2%で20位、クラシック音楽鑑賞は3.1%で30位です。順位はいずれも47都道府県中です。"
+    }
+  ]
+}

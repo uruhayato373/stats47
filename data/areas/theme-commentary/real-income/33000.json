@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "岡山県の可処分所得は2025年で48.5万円で、47都道府県中39位です。1975年は21.6万円でした。実収入（勤労者世帯・1世帯当たり月額）は2025年に59.1万円で37位、1975年は23.6万円です。一方、平均貯蓄率は2024年に36.3%で21位、1975年は15.8%でした。実質可処分所得は2024年に51.5万円で28位、2013年は41.7万円です。収入の順位は下位寄りですが、実質で見ると中位に近い位置にあります。",
+  "faq": [
+    {
+      "question": "岡山県の可処分所得は全国で何位？",
+      "answer": "岡山県の可処分所得は2025年で48.5万円で、47都道府県中39位です。1975年は21.6万円でした。"
+    },
+    {
+      "question": "岡山県の実質可処分所得は全国で何位？",
+      "answer": "岡山県の実質可処分所得は2024年で51.5万円で、47都道府県中28位です。2013年は41.7万円でした。"
+    },
+    {
+      "question": "岡山県の平均貯蓄率は全国で何位？",
+      "answer": "岡山県の平均貯蓄率は2024年で36.3%で、47都道府県中21位です。1975年は15.8%でした。"
+    },
+    {
+      "question": "岡山県の消費支出は全国で何位？",
+      "answer": "岡山県の消費支出（全費目）は2024年で28.3万円で、47都道府県中30位です。2019年は29.1万円でした。"
+    }
+  ]
+}

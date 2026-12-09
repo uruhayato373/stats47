@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "大分県の2024年（確報）の素材生産量は1,019千m³で、47都道府県中5位です。内訳ではすぎが835千m³で3位、ひのきが170千m³で6位となっています。製材品出荷量は409千m³で4位、製材工場数（7.5kW以上）は104工場で11位と、木材の生産から加工まで上位に入っています。森林面積は2019年に448,629haで19位、林野面積割合は70.8%で16位です。林道延長は2022年度に2,425kmで18位、1980年度は1,502kmでした。",
+  "faq": [
+    {
+      "question": "大分県の素材生産量は全国で何位？",
+      "answer": "大分県の2024年（確報）の素材生産量は1,019千m³で、47都道府県中5位です。すぎは835千m³で3位、ひのきは170千m³で6位です。"
+    },
+    {
+      "question": "大分県の製材品出荷量は全国で何位？",
+      "answer": "大分県の2024年（確報）の製材品出荷量は409千m³で、47都道府県中4位です。製材工場数（7.5kW以上）は104工場で、11位となっています。"
+    },
+    {
+      "question": "大分県の森林面積は全国で何位？",
+      "answer": "大分県の2019年の森林面積は448,629haで、47都道府県中19位です。1980年は448,746haでした。林野面積割合は2019年に70.8%で16位です。"
+    },
+    {
+      "question": "大分県の林道延長はどのくらい？",
+      "answer": "大分県の2022年度の林道延長は2,425kmで、47都道府県中18位です。1980年度は1,502kmでした。"
+    }
+  ]
+}

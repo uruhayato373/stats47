@@ -13,10 +13,15 @@ export type AreaThemeCommentaryRevision = MunicipalityCommentaryRevision;
 /** 監査の範囲 (150〜450 字・答え 30〜200 字) より内側を狙わせる */
 export const AREA_THEME_PROMPT_LENGTHS = { summary: [200, 380], faqAnswer: [40, 160] } as const;
 
+/** 事実に順位が 1 つも無い (全国の値だけ) か。テーマのトップ (全国) の解説がこれに当たる */
+function hasNoRank(facts: AreaThemeFacts): boolean {
+  return facts.metrics.every((m) => m.rank === null);
+}
+
 function factsBlock(facts: AreaThemeFacts): string {
   return JSON.stringify(
     {
-      県: facts.areaName,
+      [hasNoRank(facts) ? "地域" : "県"]: facts.areaName,
       テーマ: facts.themeTitle,
       指標: facts.metrics.map((m) => ({
         名前: m.label,
@@ -37,8 +42,9 @@ export function buildAreaThemeCommentaryPrompt(
 ): string {
   const [sMin, sMax] = AREA_THEME_PROMPT_LENGTHS.summary;
   const [aMin, aMax] = AREA_THEME_PROMPT_LENGTHS.faqAnswer;
+  const noRank = hasNoRank(facts);
   const lines = [
-    `「${facts.areaName}の${facts.themeTitle}」のページに載せる解説を書いてください。読者はこの県のこの分野の状況を知りたい人です。`,
+    `「${facts.areaName}の${facts.themeTitle}」のページに載せる解説を書いてください。読者は${noRank ? "日本全体" : "この県"}のこの分野の状況を知りたい人です。`,
     "",
     "## 絶対ルール (1 つでも破ると公開されない)",
     "- 書いてよい数は、下の「事実」にある値・年・順位・都道府県の数だけ。",
@@ -49,6 +55,11 @@ export function buildAreaThemeCommentaryPrompt(
     "- 「人口千対」「指数」は「人口千人あたり5.36件」「15〜64歳100人に対して16.5人」のように意味の分かる言い方に直す (数は変えない)。",
     "- 「のはず」「と思われる」「だろう」「と考えられる」「壊滅」「致命的」を使わない。原因・背景・将来の予測を書かない。",
     "- 他の県の名前や値を書かない (事実に無い)。",
+    ...(noRank
+      ? [
+          "- この事実には順位が無い (全国の値だけ)。「47都道府県中」「全国○位」「1位」「上位・下位」など順位や県の比較を書かない。全国の値・最新の年・最初の年の値だけで書く。",
+        ]
+      : []),
     "",
     "## 事実 (配信値から機械で作った値)",
     "```json",
@@ -56,8 +67,12 @@ export function buildAreaThemeCommentaryPrompt(
     "```",
     "",
     "## 書く欄",
-    `- summary (${sMin}〜${sMax}字): ${facts.areaName}のこの分野を、順位が上位または下位で目立つ指標から順に 3〜5 指標で説明する。県名で書き始める。`,
-    `- faq (3〜4 問): 「${facts.areaName}の〇〇は全国で何位？」のように検索する人が聞く問いと、事実だけで答える答え (各 ${aMin}〜${aMax}字)。`,
+    noRank
+      ? `- summary (${sMin}〜${sMax}字): ${facts.areaName}のこの分野を、主な 3〜5 指標の最新の値と、最初の年からの変化で説明する。「${facts.areaName}の」で書き始める。`
+      : `- summary (${sMin}〜${sMax}字): ${facts.areaName}のこの分野を、順位が上位または下位で目立つ指標から順に 3〜5 指標で説明する。県名で書き始める。`,
+    noRank
+      ? `- faq (3〜4 問): 「${facts.areaName}の〇〇はどれくらい？」「〇〇は増えている？」のように検索する人が聞く問いと、事実だけで答える答え (各 ${aMin}〜${aMax}字)。`
+      : `- faq (3〜4 問): 「${facts.areaName}の〇〇は全国で何位？」のように検索する人が聞く問いと、事実だけで答える答え (各 ${aMin}〜${aMax}字)。`,
     "",
     "## 出力",
     "次の形の JSON だけを出力してください。前置きや説明は書かない。",

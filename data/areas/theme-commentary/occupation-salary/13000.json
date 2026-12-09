@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "東京都の職業別年収では、保育士が2023年に453万円で47都道府県中1位、大学教授が1,225万円、大学准教授が975万円でいずれも1位です。介護職員は411万円で2位、小中学校教員は796万円で44都道府県中4位となっています。保育士は2020年の398万円から453万円へ、介護職員は2020年の388万円から411万円へ変わりました。一方、小中学校教員は2020年の814万円から796万円になっています。",
+  "faq": [
+    {
+      "question": "東京都の保育士の年収は全国で何位？",
+      "answer": "東京都の保育士の年収は2023年に453万円で、47都道府県中1位(最も高い)です。2020年は398万円でした。"
+    },
+    {
+      "question": "東京都の大学教授と准教授の年収は全国で何位？",
+      "answer": "2023年の東京都の大学教授の年収は1,225万円、大学准教授は975万円で、どちらも47都道府県中1位(最も高い)です。"
+    },
+    {
+      "question": "東京都の介護職員の年収は全国で何位？",
+      "answer": "東京都の介護職員の年収は2023年に411万円で、47都道府県中2位です。2020年の388万円から、411万円になりました。"
+    },
+    {
+      "question": "東京都の医師の年収は全国で何位？",
+      "answer": "東京都の医師の年収は2023年に1,521万円で、47都道府県中14位です。2020年は1,065万円でした。"
+    }
+  ]
+}

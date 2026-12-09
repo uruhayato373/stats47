@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "山口県の可処分所得は2025年に60.2万円で、47都道府県中6位です。1975年の24.9万円から上がりました。実収入（勤労者世帯・1世帯当たり月額）も2025年は74.2万円で6位です。一方、等価金融資産残高ジニ係数（総世帯）は2019年に0.61で46位、平均貯蓄率は2024年に37.2%で19位でした。実質可処分所得は2024年に52.2万円で24位です。",
+  "faq": [
+    {
+      "question": "山口県の可処分所得は全国で何位？",
+      "answer": "山口県の可処分所得は2025年に60.2万円で、47都道府県中6位です。1975年は24.9万円でした。"
+    },
+    {
+      "question": "山口県の実収入は全国で何位？",
+      "answer": "山口県の実収入（勤労者世帯・1世帯当たり月額）は2025年に74.2万円で、47都道府県中6位です。1975年は27.6万円でした。"
+    },
+    {
+      "question": "山口県の実質可処分所得は全国で何位？",
+      "answer": "山口県の実質可処分所得は2024年に52.2万円で、47都道府県中24位です。2013年は44.7万円でした。"
+    },
+    {
+      "question": "山口県の平均貯蓄率は全国で何位？",
+      "answer": "山口県の平均貯蓄率は2024年に37.2%で、47都道府県中19位です。1975年は19.2%でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "長崎県では、インターネット接続料の1世帯の年間支出が2025年に2.4万円で、47都道府県中46位と最も低い方から2番目です。携帯電話通信料の1世帯の年間支出も2025年に9.2万円で44位と低い水準です。一方、公衆電話の設置台数は2024年度に人口千人あたり0.93個で18位でした。ブロードバンド契約数は2024年度に82.3万契約で31位で、2012年度の31.1万契約から増えています。携帯電話契約数は2023年度に人口千人あたり1,047.4契約で34位です。",
+  "faq": [
+    {
+      "question": "長崎県のインターネット接続料は全国で何位？",
+      "answer": "2025年の1世帯あたり年間支出は2.4万円で、47都道府県中46位です。2002年は4,952円でした。順位は最も低い方から2番目にあたります。"
+    },
+    {
+      "question": "長崎県の携帯電話通信料は全国で何位？",
+      "answer": "2025年の1世帯あたり年間支出は9.2万円で、47都道府県中44位です。2000年は2.1万円でした。"
+    },
+    {
+      "question": "長崎県のブロードバンド契約数は全国で何位？",
+      "answer": "2024年度は82.3万契約で、47都道府県中31位です。2012年度の31.1万契約から増えています。"
+    },
+    {
+      "question": "長崎県の公衆電話の設置台数は全国で何位？",
+      "answer": "2024年度の設置台数は人口千人あたり0.93個で、47都道府県中18位です。1975年度は人口千人あたり5.73個でした。"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "北海道の物価は、2025年の光熱・水道が全国を100として117.8で、47都道府県中1位と最も高い水準です。家賃を除く総合も103.2で1位です。総合は102.4で3位、食料は102.5で6位と、いずれも全国平均を上回っています。一方、住居は92.6で24位です。総合は2013年の99.2から2025年の102.4へ、光熱・水道は2013年の108.8から117.8へ高くなっています。",
+  "faq": [
+    {
+      "question": "北海道の物価(総合)は全国で何位？",
+      "answer": "2025年の北海道の総合は、全国を100として102.4で、47都道府県中3位です。2013年は99.2でした。"
+    },
+    {
+      "question": "北海道の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の北海道の光熱・水道は、全国を100として117.8で、47都道府県中1位と最も高くなっています。2013年は108.8でした。"
+    },
+    {
+      "question": "北海道の食料の物価は全国より高い？",
+      "answer": "2025年の北海道の食料は、全国を100として102.5で、47都道府県中6位です。2013年の99から2025年の102.5へ高くなっています。"
+    },
+    {
+      "question": "北海道の住居の物価は全国で何位？",
+      "answer": "2025年の北海道の住居は、全国を100として92.6で、47都道府県中24位です。2013年は88.8でした。"
+    }
+  ]
+}

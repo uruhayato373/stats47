@@ -195,7 +195,7 @@ export const SLOTS = {
 /**
  * REFS の書き方 (台帳どうしの ID 参照。check-datasets が参照先の実在を検査し、無ければ error で止める)
  *
- *   refs: [{ field, to, key?, where?, unless?, parse?, copies?, severity?, why? }]
+ *   refs: [{ field, to, key?, where?, unless?, allowNational?, parse?, copies?, severity?, why? }]
  *     field    この台帳のファイルの中の ID の場所。"." 区切りで、`name[]` は配列の各要素、`*` はオブジェクトの各値、
  *              末尾の `$keys` はオブジェクトのキー (例: "posts[].parent_post_id" / "listings.$keys")。値が無い要素は見ない
  *     to       参照先。台帳の id か "registry:<REGISTRIES の名前>" (TS 側の正本)
@@ -203,6 +203,8 @@ export const SLOTS = {
  *     where    field を持つ要素の兄弟の項目がこの値のときだけ検査する (例: { channel: "kdp" })。値を配列にすると
  *              そのどれか (例: { domain: ["ranking-quiz", "map-carousel"] })
  *     unless   where と同じ書き方で、合う要素を検査しない (例: { status: ["posted", "deleted"] })
+ *     allowNational true = 値が全国の地域コードなら検査しない (全国コードは検査側が共通の部品から読む。
+ *              このファイルは fixture が一時フォルダへ写して使うので、外のファイルを読まない)
  *     parse    "list" = 値が配列・JSON 配列の文字列・カンマ区切りの文字列のどれでも ID の並びとして読む
  *     copies   参照先の要素の写しとして持つ項目。値が参照先と違えば error (二重の事実のずれを止める)
  *     severity "warn" = 既存データの違反を一覧するだけで止めない。why に理由を書く (書かない参照は error)。
@@ -1111,10 +1113,10 @@ export const DATASETS = [
       { field: "areaCode", to: "areas.prefectures", key: "[].prefCode" },
     ],
   }),
-  d("areas.theme-commentary", "data/areas/theme-commentary/{name}/{name}.json", "ledger", "data", "data", "都道府県×テーマのページ (/areas/<県>/<テーマ>) の解説の本文 (1 テーマ 1 ディレクトリ・1 県 1 ファイル、ファイル名は areaCode。デプロイ時に配信値で監査して通ったものだけ R2 へ。generate-area-theme-commentary.ts)", {
+  d("areas.theme-commentary", "data/areas/theme-commentary/{name}/{name}.json", "ledger", "data", "data", "都道府県×テーマのページ (/areas/<県>/<テーマ>) の解説の本文 (1 テーマ 1 ディレクトリ・1 県 1 ファイル、ファイル名は areaCode。00000 はテーマのトップ (全国)、ディレクトリ overview は県のトップ。デプロイ時に配信値で監査して通ったものだけ R2 へ。generate-area-theme-commentary.ts)", {
     schema: "config/schema/areas.theme-commentary.schema.json",
     refs: [
-      { field: "areaCode", to: "areas.prefectures", key: "[].prefCode" },
+      { field: "areaCode", allowNational: true, to: "areas.prefectures", key: "[].prefCode" },
     ],
   }),
   d("note.draft-index", "data/note/note-draft-index.json", "state", "channel", "data", "note 下書きの索引", { schema: "config/schema/note.draft-index.schema.json" }),

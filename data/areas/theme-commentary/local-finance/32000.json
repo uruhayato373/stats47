@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "島根県の2022年度の歳出決算総額は人口1人当たり160万円で、47都道府県中1位、最も多い水準です。1975年度は37万円でした。財政力指数は0.25で47位、最も低く、1975年度も0.25でした。実質公債費比率は6.4%で46位、低い側にあり、2008年度の17.9%から下がっています。投資的経費割合は20.9%で8位、経常収支比率は90.1%で41位でした。",
+  "faq": [
+    {
+      "question": "島根県の財政力指数は全国で何位？",
+      "answer": "島根県の2022年度の財政力指数は0.25で、47都道府県中47位、最も低い値です。1975年度の値も0.25でした。"
+    },
+    {
+      "question": "島根県の人口1人当たり歳出決算総額は全国で何位？",
+      "answer": "島根県の2022年度の人口1人当たり歳出決算総額は160万円で、47都道府県中1位、最も多い値です。1975年度は37万円でした。"
+    },
+    {
+      "question": "島根県の実質公債費比率は全国で何位？",
+      "answer": "島根県の2022年度の実質公債費比率は6.4%で、47都道府県中46位、低い側にあります。2008年度は17.9%でした。"
+    },
+    {
+      "question": "島根県の投資的経費割合は全国で何位？",
+      "answer": "島根県の2022年度の投資的経費割合は20.9%で、47都道府県中8位です。1975年度は38%でした。"
+    }
+  ]
+}

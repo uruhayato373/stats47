@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "三重県の保育の需給では、認定こども園数（0～5歳人口10万人当たり）が2024年に156園で47都道府県中41位と下位です。保育士の平均年収も2023年に340万円で41位、保育所等利用率（在所児数／定員数）は2020年に87%で40位でした。育児をしている人の就業率は2022年に83.8%で37位です。一方、保育所等数（0～5歳人口10万人当たり）は2020年に572所で24位と中位でした。",
+  "faq": [
+    {
+      "question": "三重県の認定こども園数は全国で何位？",
+      "answer": "三重県の認定こども園数（0～5歳人口10万人当たり）は2024年に156園で、47都道府県中41位です。2015年は9.3園でした。"
+    },
+    {
+      "question": "三重県の保育士の平均年収は全国で何位？",
+      "answer": "三重県の保育士の平均年収は2023年に340万円で、47都道府県中41位です。2020年は355万円でした。"
+    },
+    {
+      "question": "三重県の保育所等利用率は全国で何位？",
+      "answer": "三重県の保育所等利用率（在所児数／定員数）は2020年に87%で、47都道府県中40位です。1975年は93.9%でした。"
+    },
+    {
+      "question": "三重県の保育所等利用申込者数は全国で何位？",
+      "answer": "三重県の保育所等利用申込者数は2025年4月1日現在で3.8万人で、47都道府県中23位です。"
+    }
+  ]
+}

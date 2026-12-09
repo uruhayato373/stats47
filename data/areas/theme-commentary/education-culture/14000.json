@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "神奈川県は、人口100万人あたりの図書館数が2021年に9.2館で、47都道府県中で最も少ない47位です。1975年は5.6館でした。公民館数も人口100万人あたり17.4館で45位と下位です。一方、可住地100km²あたりの小学校数は2024年度に59.69校、中学校数は31.95校、高等学校数は15.4校で、いずれも3位です。演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は2021年に7.8%で4位でした。",
+  "faq": [
+    {
+      "question": "神奈川県の図書館数は全国で何位？",
+      "answer": "神奈川県の図書館数は、人口100万人あたり9.2館（2021年）で、47都道府県中47位です。最も少ない順位にあたります。1975年は5.6館でした。"
+    },
+    {
+      "question": "神奈川県の小学校数は全国で何位？",
+      "answer": "神奈川県の小学校数は、可住地100km²あたり59.69校（2024年度）で、47都道府県中3位です。1975年度は45.62校でした。中学校数と高等学校数も3位です。"
+    },
+    {
+      "question": "神奈川県の公民館数は全国で何位？",
+      "answer": "神奈川県の公民館数は、人口100万人あたり17.4館（2021年）で、47都道府県中45位です。1975年は20.2館でした。"
+    },
+    {
+      "question": "神奈川県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "神奈川県の演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は、2021年に7.8%で、47都道府県中4位です。"
+    }
+  ]
+}

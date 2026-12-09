@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "富山県は、二人以上世帯千世帯あたりの自動車所有数量が2014年に2,057台で、47都道府県中3位です。1979年は832台でした。県庁所在市の二人以上世帯の自動車等関係費は2025年に年間56.2万円で2位、ガソリン消費量は年間596.05lで6位と、いずれも上位です。一方、バス事業者は2013年度に53社で44位、乗合バスで通勤・通学する人は2020年に4,745人で36位です。自家用車で通勤・通学する人は2020年に41万人で26位でした。",
+  "faq": [
+    {
+      "question": "富山県の自動車所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯あたりの自動車所有数量は、2014年に2,057台で47都道府県中3位です。最初に記録のある1979年は832台でした。"
+    },
+    {
+      "question": "富山県の自動車等関係費は全国で何位？",
+      "answer": "県庁所在市の二人以上世帯の年間値で、2025年は56.2万円となり、47都道府県中2位です。2000年は31万円でした。"
+    },
+    {
+      "question": "富山県の乗合バスで通勤・通学する人は何人？",
+      "answer": "2020年の乗合バスによる通勤・通学者数は4,745人で、47都道府県中36位です。2010年は5,146人でした。"
+    },
+    {
+      "question": "富山県のバス事業者は何社で、全国では何位？",
+      "answer": "2013年度のバス事業者は53社で、47都道府県中44位です。1975年度は17社でした。"
+    }
+  ]
+}

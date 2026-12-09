@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "京都府の職業別年収で最も目立つのはソフトウェア作成者で、2023年は608万円と47都道府県中1位(最も高い)です。保育士は453万円で2位、小中学校教員は807万円で44都道府県中2位でした。一方、医師は1,273万円で40位と下位にあります。医師は2020年の1,498万円から2023年の1,273万円となりました。保育士は2020年の400万円から453万円、ソフトウェア作成者は533万円から608万円です。",
+  "faq": [
+    {
+      "question": "京都府のソフトウェア作成者の年収は全国で何位?",
+      "answer": "京都府のソフトウェア作成者の年収は2023年に608万円で、47都道府県中1位(最も高い)です。2020年は533万円でした。"
+    },
+    {
+      "question": "京都府の保育士の年収は全国で何位?",
+      "answer": "京都府の保育士の年収は2023年に453万円で、47都道府県中2位です。2020年の400万円から、2023年は453万円となっています。"
+    },
+    {
+      "question": "京都府の医師の年収は全国で何位?",
+      "answer": "京都府の医師の年収は2023年に1,273万円で、47都道府県中40位です。2020年は1,498万円でした。"
+    },
+    {
+      "question": "京都府の看護師と介護職員の年収は全国で何位?",
+      "answer": "2023年の京都府の看護師の年収は532万円、介護職員は383万円で、どちらも47都道府県中11位です。2020年は看護師が507万円、介護職員が376万円でした。"
+    }
+  ]
+}

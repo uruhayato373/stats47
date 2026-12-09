@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "宮崎県の物価水準を全国を100とした指数で見ると、2025年の住居は101.3で47都道府県中6位と上位にあり、全国の水準を上回っています。2013年は83.5でした。光熱・水道は100.5で30位、家賃除く総合は98.9で30位です。食料は98.6で33位、総合は98で32位となっています。総合は2013年の96.1から2025年の98になりました。",
+  "faq": [
+    {
+      "question": "宮崎県の住居の物価は全国で何位？",
+      "answer": "2025年の宮崎県の住居は、全国を100とした指数で101.3となり、47都道府県中6位です。2013年は83.5でした。今回取り上げた指標のなかで最も順位が高くなっています。"
+    },
+    {
+      "question": "宮崎県の総合物価は全国で何位？",
+      "answer": "2025年の宮崎県の総合は、全国を100とした指数で98となり、47都道府県中32位です。2013年は96.1でした。家賃除く総合は98.9で30位です。"
+    },
+    {
+      "question": "宮崎県の食料の物価は全国で何位？",
+      "answer": "2025年の宮崎県の食料は、全国を100とした指数で98.6となり、47都道府県中33位です。2013年は96.7でした。全国の100をやや下回っています。"
+    },
+    {
+      "question": "宮崎県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の宮崎県の光熱・水道は、全国を100とした指数で100.5となり、47都道府県中30位です。2013年は99.3でした。全国の100をわずかに上回っています。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "滋賀県の職業別年収(2023年)では、大学教授が1,109万円で47都道府県中5位と上位に入ります。小中学校教員は707万円で44都道府県中10位、医師は1,539万円で13位、介護職員は373万円で16位です。一方、大学准教授は733万円で45位と下位にあります。大学准教授は2020年の915万円から2023年は733万円となり、ソフトウェア作成者も593万円から492万円へ下がりました。",
+  "faq": [
+    {
+      "question": "滋賀県の大学教授の年収は全国で何位?",
+      "answer": "2023年の滋賀県の大学教授の年収は1,109万円で、47都道府県中5位です。2020年は1,148万円でした。"
+    },
+    {
+      "question": "滋賀県の大学准教授の年収は全国で何位?",
+      "answer": "2023年の滋賀県の大学准教授の年収は733万円で、47都道府県中45位と下位です。2020年は915万円でした。"
+    },
+    {
+      "question": "滋賀県の医師の年収はいくらで、全国で何位?",
+      "answer": "2023年の滋賀県の医師の年収は1,539万円で、47都道府県中13位です。2020年は1,623万円でした。"
+    },
+    {
+      "question": "滋賀県の看護師や介護職員の年収は全国で何位?",
+      "answer": "2023年の滋賀県の看護師の年収は476万円で32位、介護職員は373万円で16位です。介護職員は2020年の355万円から2023年は373万円になりました。"
+    }
+  ]
+}

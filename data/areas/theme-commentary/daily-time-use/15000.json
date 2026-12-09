@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "新潟県の男性の家事時間は2021年に30分で、47都道府県中3位と上位に入ります。1991年の12分から長くなりました。女性の睡眠時間は472分で11位です。一方、男性有業者の仕事時間は381分で38位、女性の家事時間は148分で34位と、下位に位置します。女性の家事時間は1991年の164分から短くなりました。男性の睡眠時間は480分で25位です。",
+  "faq": [
+    {
+      "question": "新潟県の男性の家事時間は全国で何位？",
+      "answer": "2021年の新潟県の男性の家事時間は30分で、47都道府県中3位です。1991年は12分でした。"
+    },
+    {
+      "question": "新潟県の女性の睡眠時間は全国で何位？",
+      "answer": "2021年の新潟県の女性の睡眠時間は472分で、47都道府県中11位です。1986年は467分でした。男性は480分で25位です。"
+    },
+    {
+      "question": "新潟県の男性有業者の仕事時間は全国で何位？",
+      "answer": "2021年の新潟県の男性有業者の仕事時間は381分で、47都道府県中38位です。1981年は448分でした。女性有業者は288分で26位です。"
+    },
+    {
+      "question": "新潟県の女性の家事時間は全国で何位？",
+      "answer": "2021年の新潟県の女性の家事時間は148分で、47都道府県中34位です。1991年の164分から短くなりました。"
+    }
+  ]
+}

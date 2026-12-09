@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "神奈川県のスポーツ年間行動者率（10歳以上）は2021年で71.8%で、47都道府県中2位です。1996年は80.8%でした。女性の歩数（20〜64歳・年齢調整）は2024年10〜11月調査で1日8,861歩と全国1位、男性は9,354歩で4位です。一方、社会体育施設数は人口100万人当たり171.6施設で45位にとどまります。小学5年の体力合計点は2025年度で男子が51.98点の45位、女子が52.04点の47位です。",
+  "faq": [
+    {
+      "question": "神奈川県のスポーツ年間行動者率は全国で何位？",
+      "answer": "神奈川県の10歳以上のスポーツ年間行動者率は2021年で71.8%で、47都道府県中2位です。1996年は80.8%でした。"
+    },
+    {
+      "question": "神奈川県の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の20〜64歳（年齢調整）では、女性が1日8,861歩で47都道府県中1位、男性が9,354歩で4位です。"
+    },
+    {
+      "question": "神奈川県の社会体育施設数は全国で何位？",
+      "answer": "2021年の社会体育施設数は人口100万人当たり171.6施設で、47都道府県中45位です。1978年は51.7施設でした。"
+    },
+    {
+      "question": "神奈川県の小学5年生の体力合計点は全国で何位？",
+      "answer": "2025年度の小学5年の体力合計点は、男子が51.98点で47都道府県中45位、女子が52.04点で47位です。女子は最も低い順位です。"
+    }
+  ]
+}

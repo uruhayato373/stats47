@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "福島県の市区町村長選挙投票率は2019年に87.85%で、投票率を比べた40都道府県中で最も高い1位です。2007年は72.58%でした。まちづくり活動の年間行動者率（10歳以上）は2021年に10.1%で47都道府県中17位、図書館蔵書数は2021年に716万冊で20位です。ボランティア年間行動者率（10歳以上）は2021年に19.7%で21位ですが、2001年の33.1%より低くなっています。",
+  "faq": [
+    {
+      "question": "福島県の市区町村長選挙投票率は全国で何位？",
+      "answer": "福島県の市区町村長選挙投票率は2019年に87.85%で、40都道府県中1位、最も高い水準です。2007年は72.58%でした。"
+    },
+    {
+      "question": "福島県のボランティア年間行動者率は全国で何位？",
+      "answer": "福島県のボランティア年間行動者率（10歳以上）は2021年に19.7%で、47都道府県中21位です。2001年は33.1%でした。"
+    },
+    {
+      "question": "福島県のまちづくり活動の行動者率は何位？",
+      "answer": "福島県のまちづくり活動の年間行動者率（10歳以上）は2021年に10.1%で、47都道府県中17位です。"
+    },
+    {
+      "question": "福島県の図書館の蔵書数や貸出冊数は全国で何位？",
+      "answer": "福島県の図書館蔵書数は2021年に716万冊で20位です。館外貸出冊数は2020年度に553万冊で27位で、2007年度は1,193万冊でした。"
+    }
+  ]
+}

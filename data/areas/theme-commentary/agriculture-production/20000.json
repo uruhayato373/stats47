@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "長野県の農家数は2019年に89,786戸で、47都道府県中で最も多い1位です。基幹的農業従事者数（販売農家）は2014年に7.3万人で3位でした。乳用牛の飼養戸数は2025年2月1日現在203戸で9位です。農業産出額は2024年に3,206億円で11位で、1975年の3,003億円から3,206億円になりました。耕地面積は2024年度に103,800haで13位で、1975年度の155,500haより少なくなっています。",
+  "faq": [
+    {
+      "question": "長野県の農家数は全国で何位？",
+      "answer": "長野県の農家数は2019年に89,786戸で、47都道府県中1位、つまり最も多い県です。1975年は199,130戸でした。"
+    },
+    {
+      "question": "長野県の農業産出額は全国で何位？",
+      "answer": "長野県の農業産出額は2024年に3,206億円で、47都道府県中11位です。1975年は3,003億円でした。"
+    },
+    {
+      "question": "長野県の耕地面積は全国で何位？",
+      "answer": "長野県の耕地面積は2024年度に103,800haで、47都道府県中13位です。1975年度は155,500haでした。"
+    },
+    {
+      "question": "長野県の生乳生産量は全国で何位？",
+      "answer": "長野県の年間生乳生産量は2025年（確報）に82,762tで、47都道府県中12位です。乳用牛の飼養頭数は2025年に1.3万頭で11位です。"
+    }
+  ]
+}

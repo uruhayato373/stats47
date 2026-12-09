@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "沖縄県の失業率は2020年に5.5%で、47都道府県中で最も高い1位です。就業異動率は2022年に9.3%で2位、離職率は4.4%、転職率は5.2%でどちらも3位と、人の出入りが目立ちます。一方、有効求人倍率は2022年度に0.99倍で45位と低い位置にあります。離職率は1977年の7.4%から2022年は4.4%になりました。",
+  "faq": [
+    {
+      "question": "沖縄県の失業率は全国で何位？",
+      "answer": "沖縄県の失業率は2020年に5.5%で、47都道府県中1位、つまり最も高い水準です。1975年は8.1%でした。"
+    },
+    {
+      "question": "沖縄県の離職率と転職率は全国で何位？",
+      "answer": "2022年の沖縄県の離職率は4.4%、転職率は5.2%で、どちらも47都道府県中3位です。離職率は1977年に7.4%、転職率は1977年に4.4%でした。"
+    },
+    {
+      "question": "沖縄県の有効求人倍率は全国で何位？",
+      "answer": "沖縄県の有効求人倍率は2022年度に0.99倍で、47都道府県中45位と低い方です。1975年度は0.17倍でした。"
+    },
+    {
+      "question": "沖縄県の男性の月間平均実労働時間は全国で何位？",
+      "answer": "沖縄県の男性の月間平均実労働時間は2024年に172時間で、47都道府県中45位と短い方です。2020年は180時間でした。"
+    }
+  ]
+}

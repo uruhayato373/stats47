@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "岡山県の女性の睡眠時間は2021年に457分で、47都道府県中47位と最も短い順位でした。1986年は455分です。男性の睡眠時間は477分で34位、1986年は476分でした。女性の家事時間は159分で12位と上位にあり、1991年の169分から短くなっています。女性有業者の趣味・娯楽時間は32分で10位、1981年の24分より長くなりました。一方、男性有業者の仕事時間は380分で41位と下位です。",
+  "faq": [
+    {
+      "question": "岡山県の女性の睡眠時間は全国で何位？",
+      "answer": "2021年の岡山県の女性の睡眠時間は457分で、47都道府県中47位です。全国で最も短い順位にあたります。1986年は455分でした。"
+    },
+    {
+      "question": "岡山県の男性の睡眠時間は全国で何位？",
+      "answer": "2021年の岡山県の男性の睡眠時間は477分で、47都道府県中34位です。1986年は476分でした。"
+    },
+    {
+      "question": "岡山県の女性の家事時間は全国で何位？",
+      "answer": "2021年の岡山県の女性の家事時間は159分で、47都道府県中12位です。1991年は169分でした。男性の家事時間は27分で17位、1991年は18分でした。"
+    },
+    {
+      "question": "岡山県の有業者の趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の岡山県の女性有業者の趣味・娯楽時間は32分で47都道府県中10位です。男性有業者は47分で25位です。1981年は女性が24分、男性が35分でした。"
+    }
+  ]
+}

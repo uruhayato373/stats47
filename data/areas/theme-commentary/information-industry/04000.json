@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮城県の情報通信業は、従業者特化係数が0.61倍で47都道府県中7位と上位です。従業者数は2021年に2.1万人で11位、事業所数は1,145事業所で13位、県内総生産（名目・2015年基準）は2021年度に3,206億円で13位でした。2011年と比べると、従業者数は2.4万人から2.1万人に、県内総生産は2011年度の3,637億円から減っています。事業所数は2011年の1,093事業所から1,145事業所になりました。",
+  "faq": [
+    {
+      "question": "宮城県の情報通信業の事業所数は全国で何位？",
+      "answer": "2021年の宮城県の情報通信業の事業所数は1,145事業所で、47都道府県中13位です。2011年は1,093事業所でした。"
+    },
+    {
+      "question": "宮城県の情報通信業の従業者数は全国で何位？",
+      "answer": "2021年の従業者数は2.1万人で、47都道府県中11位です。2011年は2.4万人でした。従業者特化係数は0.61倍で、7位です。"
+    },
+    {
+      "question": "宮城県の情報通信業の平均年収は全国で何位？",
+      "answer": "2023年の情報通信業の平均年収は560万円で、47都道府県中19位です。2020年は573万円でした。"
+    },
+    {
+      "question": "宮城県のソフトウェア作成者の平均年収は全国で何位？",
+      "answer": "2023年のソフトウェア作成者の平均年収は495万円で、47都道府県中27位です。2020年は455万円でした。"
+    }
+  ]
+}

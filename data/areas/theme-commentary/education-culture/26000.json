@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "京都府は、演芸・演劇・舞踊鑑賞の行動者率（10歳以上）が2021年に8.8%で、47都道府県中2位と高い水準です。可住地100km²当たりの高等学校数は2024年度に8.83校で4位、中学校数は15.88校で5位、小学校数は30.58校で6位と、学校の数は上位に並びます。同県出身の大学入学者のうち県内の大学に入学した割合は53.5%で7位です。一方、人口100万人当たりの公民館数は56.2館で39位、図書館数は26.6館で35位にとどまります。",
+  "faq": [
+    {
+      "question": "京都府の小学校数・中学校数・高等学校数は全国で何位？",
+      "answer": "可住地100km²当たりでは、2024年度に小学校数が30.58校で47都道府県中6位、中学校数が15.88校で5位、高等学校数が8.83校で4位です。"
+    },
+    {
+      "question": "京都府の図書館数や公民館数は全国で何位？",
+      "answer": "2021年の人口100万人当たりの図書館数は26.6館で47都道府県中35位、公民館数は56.2館で39位です。図書館数は1975年の8.7館から増えています。"
+    },
+    {
+      "question": "京都府の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は8.8%で、47都道府県中2位です。全国でも高い水準にあります。"
+    },
+    {
+      "question": "京都府の県内大学入学割合は全国で何位？",
+      "answer": "2024年度の県内大学入学割合（同県出身入学者中）は53.5%で、47都道府県中7位です。1980年度は49.3%でした。"
+    }
+  ]
+}

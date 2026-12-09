@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "福島県の2025年の菓子類の支出額は12.4万円で、47都道府県中2位と非常に上位です。米の支出額は4.7万円で9位、食料費は116万円で12位と、いずれも上位に入っています。一方、牛肉の購入量は2,968gで45位、パンの購入量は31,376gで43位と下位です。牛肉の購入量は2007年の3,613gから減りました。エンゲル係数は29.6%で30位でした。",
+  "faq": [
+    {
+      "question": "福島県の菓子類の支出額は全国で何位？",
+      "answer": "福島県の2025年の菓子類の支出額は12.4万円で、47都道府県中2位です。2000年の9.2万円から増えており、全国でも最も高い水準に入っています。"
+    },
+    {
+      "question": "福島県の米の支出額は全国で何位？",
+      "answer": "福島県の2025年の米の支出額は4.7万円で、47都道府県中9位です。2000年は3.9万円でした。食料費は116万円で12位です。"
+    },
+    {
+      "question": "福島県の牛肉やパンの購入量は全国で何位？",
+      "answer": "福島県の2025年の牛肉の購入量は2,968gで47都道府県中45位、パンの購入量は31,376gで43位です。牛肉は2007年の3,613gから減っています。"
+    },
+    {
+      "question": "福島県のエンゲル係数は全国で何位？",
+      "answer": "福島県の2025年のエンゲル係数は29.6%で、47都道府県中30位です。2007年は23.4%でした。消費支出総額は393万円で11位です。"
+    }
+  ]
+}

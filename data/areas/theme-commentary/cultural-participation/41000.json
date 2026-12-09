@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "佐賀県の文化芸術への参加は、休養・くつろぎ時間の短さが目立ちます。2021年の女性の休養・くつろぎ時間は日あたり108分で47都道府県中46位、男性は111分で45位で、いずれも全国で最も少ない側です。一方、演芸・演劇・舞踊鑑賞の行動者率は5.4%、絵画・彫刻の制作の行動者率は3.2%で、どちらも16位でした。図書館館外貸出冊数は2020年度に427万冊で35位となり、2007年度の535万冊より少なくなっています。",
+  "faq": [
+    {
+      "question": "佐賀県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の佐賀県の演芸・演劇・舞踊鑑賞の行動者率は5.4%で、47都道府県中16位です。絵画・彫刻の制作の行動者率も3.2%で16位でした。"
+    },
+    {
+      "question": "佐賀県の女性と男性の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の休養・くつろぎ時間は、日あたりで女性が108分、47都道府県中46位、男性が111分で45位です。1981年は女性が87分、男性が79分でした。"
+    },
+    {
+      "question": "佐賀県の図書館館外貸出冊数は全国で何位？",
+      "answer": "2020年度の佐賀県の図書館館外貸出冊数は427万冊で、47都道府県中35位です。最初の年である2007年度は535万冊でした。"
+    },
+    {
+      "question": "佐賀県の美術鑑賞やクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の佐賀県の美術鑑賞の行動者率は10.3%で47都道府県中22位、クラシック音楽鑑賞の行動者率は3.7%で21位です。"
+    }
+  ]
+}

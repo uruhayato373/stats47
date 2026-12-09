@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "石川県の平均貯蓄率は2024年に44.3%で、47都道府県中3位と最も高い水準に近い位置にあります。消費支出（全費目）は2024年に32.8万円で4位、実質可処分所得は2024年に57.3万円で9位です。一方、等価可処分所得ジニ係数（総世帯）は2019年に0.26で46位、等価金融資産残高ジニ係数（総世帯）は2019年に0.62で44位でした。可処分所得は2025年に53.6万円で20位で、1975年の22.6万円から並べると上がっています。",
+  "faq": [
+    {
+      "question": "石川県の平均貯蓄率は全国で何位？",
+      "answer": "石川県の平均貯蓄率は2024年に44.3%で、47都道府県中3位です。1975年は22.1%でした。"
+    },
+    {
+      "question": "石川県の実質可処分所得は全国で何位？",
+      "answer": "石川県の実質可処分所得は2024年に57.3万円で、47都道府県中9位です。2013年は47.4万円でした。"
+    },
+    {
+      "question": "石川県の可処分所得は全国で何位？",
+      "answer": "石川県の可処分所得は2025年に53.6万円で、47都道府県中20位です。1975年の22.6万円と比べると、値は上がっています。"
+    },
+    {
+      "question": "石川県の消費支出は全国で何位？",
+      "answer": "石川県の消費支出（全費目）は2024年に32.8万円で、47都道府県中4位です。2019年は28.7万円でした。"
+    }
+  ]
+}

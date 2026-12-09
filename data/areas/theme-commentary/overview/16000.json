@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "average-relative-humidity",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "museum-count-per-million",
+      "yearCode": "2021年"
+    },
+    {
+      "rankingKey": "taxpayer-ratio-per-pref-resident",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "kindergarten-count-per-100k-3-5",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "ambulance-hospital-arrival-time",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "annual-sunshine-duration",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020年"
+    }
+  ],
+  "summary": "富山県は、持ち家住宅の延べ面積（1住宅当たり）が2023年に167.5m²で、47都道府県中1位、最も広い水準です。年平均相対湿度も2024年に77%で1位です。博物館数は2021年に人口100万人あたり36.1館で2位、納税義務者割合は2024年度に人口100人あたり49.1%で3位でした。一方、幼稚園数は2024年度に3～5歳人口10万人あたり119.1園で47位、救急搬送の病院収容所要時間は2024年に33.1分で47位です。",
+  "faq": [
+    {
+      "question": "富山県の持ち家の広さは全国で何位？",
+      "answer": "富山県の持ち家住宅の延べ面積（1住宅当たり）は2023年に167.5m²で、47都道府県中1位です。全国で最も広い水準にあります。"
+    },
+    {
+      "question": "富山県の博物館数は全国で何位？",
+      "answer": "富山県の博物館数は2021年に人口100万人あたり36.1館で、47都道府県中2位です。全国でも上位に入っています。"
+    },
+    {
+      "question": "富山県の救急搬送にかかる時間は全国で何位？",
+      "answer": "富山県の救急搬送病院収容所要時間は2024年に33.1分で、47都道府県中47位です。順位の上では最も長い時間となっています。"
+    },
+    {
+      "question": "富山県の日照時間や完全失業率は全国でどのくらい？",
+      "answer": "日照時間は2024年に1,725.2時間で44位です。完全失業率（総数）は2020年に3.1%で、こちらも47都道府県中44位です。"
+    }
+  ]
+}

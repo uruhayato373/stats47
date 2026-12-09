@@ -1,4 +1,9 @@
+import { NATIONAL_AREA_CODE } from '@stats47/area/area-code';
 import { formatReadableMagnitude } from '@stats47/data-configs/unit';
+
+import { formatFeaturedValueDisplay } from '../utils/ranking-value-display';
+
+import type { RankingItem } from '../types/ranking-item';
 
 /**
  * 都道府県×テーマのページ (`/areas/<県>/<テーマ>`) の解説 (AREA-THEME-COMMENTARY-01)。
@@ -199,9 +204,105 @@ export function parseAreaThemeCommentary(raw: unknown): AreaThemeCommentary {
   return value as AreaThemeCommentary;
 }
 
-/** R2 のキー。ページと公開の段が同じ関数で引く */
+/**
+ * 県のトップ (`/areas/<県>`) の解説に使う予約のテーマキー。カタログのテーマではなく、県のデータブックの「特徴」から事実を作る。
+ * 本文の置き場は `data/areas/theme-commentary/overview/<県>.json`。
+ */
+export const AREA_OVERVIEW_THEME_KEY = 'overview';
+export const AREA_OVERVIEW_THEME_TITLE = 'データで見る特徴';
+/** 県のトップの「特徴」カードと同じ件数 (上位・下位それぞれ) */
+export const AREA_OVERVIEW_HIGHLIGHTS_PER_GROUP = 4;
+/** テーマのトップ (`/themes/<テーマ>`) の全国の解説で、事実の県名の欄に入れる名前 */
+export const NATIONAL_AREA_NAME = '全国';
+
+/**
+ * R2 のキー。ページと公開の段が同じ関数で引く。
+ * 全国 (00000) はテーマのトップの URL に合わせて `app/themes/<テーマ>/commentary.json`、
+ * 県のトップ (overview) は `app/areas/<県>/commentary.json`、それ以外は都道府県×テーマのページ。
+ */
 export function areaThemeCommentaryKeyPath(areaCode: string, themeKey: string): string {
   if (!/^\d{5}$/.test(areaCode) || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(themeKey))
     throw new Error(`area theme commentary のキーが不正: ${areaCode}/${themeKey}`);
+  const isNational = areaCode === NATIONAL_AREA_CODE;
+  const isOverview = themeKey === AREA_OVERVIEW_THEME_KEY;
+  if (isNational && isOverview) throw new Error(`area theme commentary のキーが不正: 全国の overview は無い`);
+  if (isNational) return `app/themes/${themeKey}/commentary.json`;
+  if (isOverview) return `app/areas/${areaCode}/commentary.json`;
   return `app/areas/${areaCode}/themes/${themeKey}/commentary.json`;
+}
+
+/** 公式の全国の系列 (R2 `app/japan/<key>/series.json` の rows) の 1 行 */
+export interface NationalSeriesRow {
+  yearCode: string;
+  yearName: string;
+  value: number;
+  unit: string;
+}
+
+/**
+ * 公式の全国の系列を、事実の組み立て (`buildAreaThemeFacts`) が読む配信値の形に直す。
+ * 地域は全国 (00000) の 1 行だけで、順位は無い (null)。
+ */
+export function nationalSeriesToValuesInput(rankingKey: string, rows: readonly NationalSeriesRow[]): AreaThemeValuesInput {
+  return {
+    rankingKey,
+    partitions: rows.map((row) => ({
+      yearCode: row.yearCode,
+      values: [
+        { areaCode: NATIONAL_AREA_CODE, areaName: NATIONAL_AREA_NAME, yearName: row.yearName, value: row.value, unit: row.unit, rank: null },
+      ],
+    })),
+  };
+}
+
+/**
+ * 県のトップの「特徴」1 件 (`selectAreaHighlights` の結果) のうち、事実に使う部分。
+ * ranking は area-profile に依存できない (逆向きの依存がある) ので、形だけを受け取る。
+ */
+export interface AreaOverviewHighlightInput {
+  rankingKey: string;
+  label: string;
+  value: number;
+  unit: string;
+  rank: number;
+  /** 表示用の年 (yearName) */
+  year: string;
+  isKakei: boolean;
+  /** 1 位が最大値 (desc) か最小値 (asc) か */
+  rankDirection?: 'desc' | 'asc';
+  /** 指標の定義の表示単位 (`getMetricConfig(key)?.display`)。ページの「特徴」の表と同じ書き方にするため */
+  valueDisplay?: RankingItem['valueDisplay'];
+}
+
+/**
+ * 県のトップの解説の事実を「特徴」から作る。値はページの「特徴」の表 (AreaHighlightList) と同じ書き方
+ * (`formatFeaturedValueDisplay` = 表示単位・倍率・小数桁)。年は yearName をそのまま yearCode に使い、
+ * データブックの年や選ばれる指標が変わったら basedOn の監査で公開を止める。
+ */
+export function buildAreaOverviewFacts(input: {
+  areaCode: string;
+  areaName: string;
+  areaCount: number;
+  highlights: readonly AreaOverviewHighlightInput[];
+}): AreaThemeFacts {
+  return {
+    themeKey: AREA_OVERVIEW_THEME_KEY,
+    themeTitle: AREA_OVERVIEW_THEME_TITLE,
+    areaCode: input.areaCode,
+    areaName: input.areaName,
+    metrics: input.highlights.map((h) => {
+      const shown = formatFeaturedValueDisplay({ unit: h.unit, valueDisplay: h.valueDisplay }, String(h.value));
+      return {
+        rankingKey: h.rankingKey,
+        label: h.isKakei ? `${h.label} (県庁所在市の値)` : h.label,
+        yearCode: h.year,
+        yearName: h.year,
+        value: `${shown.value}${shown.unit}`,
+        rank: h.rank,
+        areaCount: input.areaCount,
+        rankOrder: h.rankDirection === 'desc' ? '大きい順' : h.rankDirection === 'asc' ? '小さい順' : null,
+        earliest: null,
+      };
+    }),
+  };
 }

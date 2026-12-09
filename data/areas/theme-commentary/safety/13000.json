@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "東京都の安全では、火災死者が2023年に88人で47都道府県中1位(最も多い)、高齢者事故が2024年に6,346人で1位(最も多い)です。一方、交通事故死者数は2024年に人口10万人あたり1人で47位(最も少ない)でした。刑法犯認知件数は2023年に人口千人あたり6.33件で7位、検挙率は35%で41位です。刑法犯認知件数は1975年の17.9件から減っています。",
+  "faq": [
+    {
+      "question": "東京都の刑法犯認知件数は全国で何位?",
+      "answer": "2023年の東京都の刑法犯認知件数は人口千人あたり6.33件で、47都道府県中7位です。1975年は人口千人あたり17.9件でした。"
+    },
+    {
+      "question": "東京都の検挙率は全国で何位?",
+      "answer": "2023年の東京都の検挙率は35%で、47都道府県中41位です。1975年は49.9%でした。"
+    },
+    {
+      "question": "東京都の交通事故死者数は全国で何位?",
+      "answer": "2024年の東京都の交通事故死者数は人口10万人あたり1人で、47都道府県中47位、つまり最も少ない水準です。1975年は人口10万人あたり3.3人でした。"
+    },
+    {
+      "question": "東京都の火災死者は全国で何位?",
+      "answer": "2023年の東京都の火災死者は88人で、47都道府県中1位、つまり最も多い数です。1975年は150人でした。火災出火件数は人口10万人あたり31件で29位です。"
+    }
+  ]
+}

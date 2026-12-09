@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "埼玉県の男性の歩数（20〜64歳・年齢調整）は2024年10〜11月調査で1日9,437歩で、47都道府県中2位です。スポーツ年間行動者率（10歳以上）は2021年に69.3%で3位ですが、1996年の79.8%より低くなっています。一方、人口100万人当たりの社会体育施設数は2021年に239.6施設で、42位と少ない側です。中学校体育館設置箇所数は2024年10月1日現在409箇所で4位です。",
+  "faq": [
+    {
+      "question": "埼玉県のスポーツ年間行動者率は全国で何位？",
+      "answer": "埼玉県のスポーツ年間行動者率（10歳以上）は2021年に69.3%で、47都道府県中3位です。1996年は79.8%でした。"
+    },
+    {
+      "question": "埼玉県の社会体育施設数は全国で何位？",
+      "answer": "埼玉県の社会体育施設数は、人口100万人当たり239.6施設（2021年）で、47都道府県中42位です。1978年は89.5施設でした。"
+    },
+    {
+      "question": "埼玉県の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の20〜64歳（年齢調整）では、男性が1日9,437歩で2位、女性が1日7,326歩で12位です。"
+    },
+    {
+      "question": "埼玉県の小学5年生の体力は全国で何位？",
+      "answer": "2025年度の小学5年の体力合計点は、男子が54.86点で47都道府県中7位、女子が56.59点で6位です。"
+    }
+  ]
+}

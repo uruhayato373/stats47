@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岡山県のPM2.5環境基準達成率（一般局）は2024年度に91.67%で、47都道府県中46位でした。2022年度は95.83%でした。一方、SS汚濁負荷量は2019年度に36,427.7kg/日で10位、PM2.5の測定局数は24局で11位です。公害苦情受付件数は2023年度に人口10万人当たり24.6件で40位となり、1975年度の59.7件から減っています。下水道処理人口普及率は2023年度に70.5%で25位でした。",
+  "faq": [
+    {
+      "question": "岡山県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "岡山県のPM2.5環境基準達成率（一般局）は2024年度に91.67%で、47都道府県中46位です。2022年度は95.83%でした。"
+    },
+    {
+      "question": "岡山県のSS汚濁負荷量は全国で何位？",
+      "answer": "岡山県のSS汚濁負荷量は2019年度に36,427.7kg/日で、47都道府県中10位です。2011年度は20,071.8kg/日でした。"
+    },
+    {
+      "question": "岡山県の公害苦情受付件数は全国で何位？",
+      "answer": "岡山県の公害苦情受付件数は2023年度に人口10万人当たり24.6件で、47都道府県中40位です。1975年度は59.7件でした。"
+    },
+    {
+      "question": "岡山県の下水道処理人口普及率は全国で何位？",
+      "answer": "岡山県の下水道処理人口普及率は2023年度に70.5%で、47都道府県中25位です。"
+    }
+  ]
+}

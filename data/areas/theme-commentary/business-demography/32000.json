@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "島根県の起業と開廃業は、規模を示す指標が全国の下位に並びます。2024年度の開業率（雇用保険適用事業所）は2.4%で47都道府県中46位、年度内の新規成立事業所数は311所で46位です。2021年の会社・個人経営の企業総数は2万企業等、従業者総数は17.3万人で、どちらも46位でした。廃業率は2024年度に3.4%で30位です。開業率は2022年度の2.6%から2.4%へ、廃業率は3.1%から3.4%になりました。",
+  "faq": [
+    {
+      "question": "島根県の開業率は全国で何位？",
+      "answer": "2024年度の島根県の開業率（雇用保険適用事業所）は2.4%で、47都道府県中46位です。順位は低い方から2番目にあたります。2022年度は2.6%でした。"
+    },
+    {
+      "question": "島根県の廃業率は全国で何位？",
+      "answer": "2024年度の島根県の廃業率（雇用保険適用事業所）は3.4%で、47都道府県中30位です。2022年度は3.1%でした。"
+    },
+    {
+      "question": "島根県の新規成立事業所数と消滅事業所数は？",
+      "answer": "2024年度の年度内の新規成立事業所数は311所で46位、消滅事業所数は450所で45位です。2022年度は新規成立が350所、消滅が411所でした。"
+    },
+    {
+      "question": "島根県の企業数や従業者数は全国で何位？",
+      "answer": "2021年の島根県の会社・個人経営の企業総数は2万企業等、従業者総数は17.3万人で、いずれも47都道府県中46位です。常用雇用者0〜4人の企業数は1.5万企業等で46位です。"
+    }
+  ]
+}

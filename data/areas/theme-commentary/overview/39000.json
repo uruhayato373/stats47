@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "annual-sunshine-duration",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019年"
+    },
+    {
+      "rankingKey": "average-age-of-first-marriage-wife",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021年"
+    },
+    {
+      "rankingKey": "chinese-noodles-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "self-financing-ratio",
+      "yearCode": "2022年度"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "healthy-life-expectancy-male",
+      "yearCode": "2022年"
+    }
+  ],
+  "summary": "高知県は、2024年の日照時間が2,309時間で47都道府県中1位、2019年の森林面積割合が83.3%で1位と、自然環境の面で全国で最も高い水準にあります。一方、2022年度の自主財源の割合は25.7%で47位、2024年の製造品出荷額等（総額）は6,487億円で46位、2022年の健康寿命（男性）は71.19年で46位です。2023年の平均初婚年齢（妻）は29.9歳で4位でした。",
+  "faq": [
+    {
+      "question": "高知県の日照時間は全国で何位？",
+      "answer": "2024年の高知県の日照時間は2,309時間で、47都道府県中1位です。全国で最も長い日照時間となっています。"
+    },
+    {
+      "question": "高知県の森林面積割合は全国で何位？",
+      "answer": "2019年の高知県の森林面積割合は83.3%で、47都道府県中1位です。全国で最も高い割合です。"
+    },
+    {
+      "question": "高知県の自主財源の割合は全国で何位？",
+      "answer": "2022年度の高知県の自主財源の割合（都道府県財政）は25.7%で、47都道府県中47位です。全国で最も低い割合です。"
+    },
+    {
+      "question": "高知県の健康寿命（男性）は全国で何位？",
+      "answer": "2022年の高知県の男性の健康寿命は71.19年で、47都道府県中46位です。全国で下から数えて早い順位にあたります。"
+    }
+  ]
+}

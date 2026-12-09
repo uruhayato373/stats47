@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大分県の情報通信業は、2021年の事業所数が394事業所で全国32位、従業者数は5,861人で30位です。県内総生産（名目・2015年基準）は2021年度で1,260億円、30位でした。2023年の情報通信業の平均年収は534万円で25位、ソフトウェア作成者の平均年収は487万円で32位です。事業所数は2011年の407事業所から2021年に394事業所となり、従業者数も2011年の6,197人から5,861人になりました。",
+  "faq": [
+    {
+      "question": "大分県の情報通信業の事業所数は全国で何位？",
+      "answer": "2021年の大分県の情報通信業の事業所数は394事業所で、47都道府県中32位です。2011年は407事業所でした。"
+    },
+    {
+      "question": "大分県の情報通信業の従業者数は全国で何位？",
+      "answer": "2021年の大分県の情報通信業の従業者数は5,861人で、47都道府県中30位です。2011年は6,197人でした。"
+    },
+    {
+      "question": "大分県の情報通信業の平均年収は全国で何位？",
+      "answer": "2023年の大分県の情報通信業の平均年収は534万円で、47都道府県中25位です。2020年は506万円でした。"
+    },
+    {
+      "question": "大分県のソフトウェア作成者の平均年収はいくらですか？",
+      "answer": "2023年の大分県のソフトウェア作成者の平均年収は487万円で、47都道府県中32位です。2020年は409万円でした。"
+    }
+  ]
+}

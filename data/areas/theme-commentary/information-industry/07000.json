@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福島県の情報通信業で順位が最も高いのはソフトウェア作成者の平均年収で、2023年は541万円と47都道府県中14位です。2020年の438万円から並べると、値は上がっています。一方、従業者特化係数は2021年6月1日現在で0.25倍、47都道府県中39位にとどまります。情報通信業の平均年収は2023年に512万円で35位、2020年は514万円でした。事業所数は2021年に551事業所で23位、2011年の617事業所より少なくなっています。",
+  "faq": [
+    {
+      "question": "福島県のソフトウェア作成者の平均年収は全国で何位？",
+      "answer": "2023年の福島県のソフトウェア作成者の平均年収は541万円で、47都道府県中14位です。2020年は438万円でした。"
+    },
+    {
+      "question": "福島県の情報通信業の事業所数は全国で何位？",
+      "answer": "2021年の福島県の情報通信業の事業所数は551事業所で、47都道府県中23位です。2011年は617事業所でした。"
+    },
+    {
+      "question": "福島県の情報通信業の従業者数は何人で、全国で何位？",
+      "answer": "2021年の福島県の情報通信業の従業者数は6,845人で、47都道府県中25位です。2011年は7,508人でした。"
+    },
+    {
+      "question": "福島県の情報通信業の平均年収は全国で何位？",
+      "answer": "2023年の福島県の情報通信業の平均年収は512万円で、47都道府県中35位です。2020年は514万円でした。"
+    }
+  ]
+}

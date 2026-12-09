@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "岐阜県は、二人以上世帯千世帯当たりの自動車所有数量が2014年に1,960台で、47都道府県中5位と上位です。1979年は918台でした。自動車等関係費（県庁所在市・二人以上世帯の年間値）は2025年に42.3万円で13位、2000年は33.3万円でした。自家用車通勤・通学者数は2020年に68万人で14位です。一方、乗合バス通勤・通学者数は2020年に1.2万人で24位、鉄道・電車通勤・通学者数は4.4万人で18位でした。",
+  "faq": [
+    {
+      "question": "岐阜県の自動車所有数量は全国で何位？",
+      "answer": "2014年の二人以上世帯千世帯当たりの自動車所有数量は1,960台で、47都道府県中5位です。最も古い1979年は918台でした。"
+    },
+    {
+      "question": "岐阜県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "2020年の自家用車通勤・通学者数は68万人で、47都道府県中14位です。2010年は67.4万人でした。"
+    },
+    {
+      "question": "岐阜県の自動車等関係費は全国で何位？",
+      "answer": "県庁所在市・二人以上世帯の年間値で、2025年は42.3万円、47都道府県中13位です。2000年は33.3万円でした。"
+    },
+    {
+      "question": "岐阜県の鉄道・電車通勤・通学者数は全国で何位？",
+      "answer": "2020年の鉄道・電車通勤・通学者数は4.4万人で、47都道府県中18位です。2010年も4.4万人でした。"
+    }
+  ]
+}

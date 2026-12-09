@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "茨城県のエンゲル係数は2025年に28.3%で、47都道府県中43位（最も低い側）です。2007年は22.3%でした。消費支出総額は2025年に388万円で12位、菓子類の支出額は11.5万円で16位と上位に入ります。一方、米の支出額は3.6万円で40位、牛肉の購入量は3,841gで37位です。食料費は2025年に110万円で24位、2000年は95.1万円でした。",
+  "faq": [
+    {
+      "question": "茨城県のエンゲル係数は全国で何位？",
+      "answer": "茨城県のエンゲル係数は2025年に28.3%で、47都道府県中43位です。2007年は22.3%でした。"
+    },
+    {
+      "question": "茨城県の消費支出総額は全国で何位？",
+      "answer": "茨城県の消費支出総額は2025年に388万円で、47都道府県中12位です。2000年は383万円でした。"
+    },
+    {
+      "question": "茨城県の菓子類の支出額は全国で何位？",
+      "answer": "茨城県の菓子類の支出額は2025年に11.5万円で、47都道府県中16位です。2000年は9万円でした。"
+    },
+    {
+      "question": "茨城県の米の支出額は全国で何位？",
+      "answer": "茨城県の米の支出額は2025年に3.6万円で、47都道府県中40位です。2000年は3.2万円でした。"
+    }
+  ]
+}

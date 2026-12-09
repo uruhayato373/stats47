@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "長崎県は医療の供給体制が全国の上位にあります。1人当たり国民医療費は2022年度に44.8万円で47都道府県中3位、医師数は2022年に人口10万人あたり327.6人、看護師・准看護師数は1,523.5人で、いずれも4位です。一般病院病床数は2023年に人口10万人あたり1,433.8床で6位です。一般病院の平均在院日数は25.6日で8位、1975年の56.9日から短くなっています。",
+  "faq": [
+    {
+      "question": "長崎県の医師数は全国で何位？",
+      "answer": "長崎県の医師数は2022年に人口10万人あたり327.6人で、47都道府県中4位です。1975年は142.1人でした。"
+    },
+    {
+      "question": "長崎県の1人当たり国民医療費は全国で何位？",
+      "answer": "長崎県の1人当たり国民医療費は2022年度に44.8万円で、47都道府県中3位です。1999年度は31.2万円でした。"
+    },
+    {
+      "question": "長崎県の一般病院の病床数は全国で何位？",
+      "answer": "長崎県の一般病院病床数は2023年に人口10万人あたり1,433.8床で、47都道府県中6位です。1975年は898床でした。"
+    },
+    {
+      "question": "長崎県の一般病院の平均在院日数は何日？",
+      "answer": "長崎県の一般病院の平均在院日数は2023年に25.6日で、47都道府県中8位です。1975年は56.9日でした。"
+    }
+  ]
+}

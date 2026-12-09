@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "奈良県の水道管路の経年化率は2024年度末で32.07%で、47都道府県中7位と、全国で高い方に入ります。一方、水道管路の更新率は0.53%で19位、年度内に更新した水道管路延長は53.35kmで33位です。水道管路の総延長は9,979.56kmで37位、法定耐用年数を経過した水道管路延長は3,200.53kmで25位でした。上水道給水人口比率は2023年度に97.8%で17位、2012年度も97.8%でした。",
+  "faq": [
+    {
+      "question": "奈良県の水道管路の経年化率は全国で何位？",
+      "answer": "奈良県の水道管路の経年化率は2024年度末で32.07%です。47都道府県中7位で、全国の中では高い方に位置します。"
+    },
+    {
+      "question": "奈良県の水道管路の更新率は全国で何位？",
+      "answer": "奈良県の水道管路の更新率は2024年度末で0.53%で、47都道府県中19位です。年度内に更新した水道管路延長は53.35kmで、33位でした。"
+    },
+    {
+      "question": "奈良県の水道管路の総延長はどれくらい？",
+      "answer": "奈良県の水道管路の総延長は2024年度末で9,979.56kmで、47都道府県中37位です。そのうち法定耐用年数を経過した延長は3,200.53kmで、25位でした。"
+    },
+    {
+      "question": "奈良県の上水道給水人口比率は以前と比べてどうなった？",
+      "answer": "奈良県の上水道給水人口比率は2023年度が97.8%で、47都道府県中17位です。最初の年の2012年度も97.8%でした。"
+    }
+  ]
+}

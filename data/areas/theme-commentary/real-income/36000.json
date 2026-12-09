@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "徳島県の実質可処分所得は2024年に56.3万円で、47都道府県中11位と上位です。家賃差引後の参考月額は54.5万円で13位、平均貯蓄率は38.5%で13位でした。一方、消費支出（全費目）は27.9万円で35位にとどまります。2025年の可処分所得は51.6万円で29位で、1975年の22万円から増えています。",
+  "faq": [
+    {
+      "question": "徳島県の実質可処分所得は全国で何位？",
+      "answer": "徳島県の実質可処分所得は2024年に56.3万円で、47都道府県中11位です。2013年の46.2万円から、2024年の56.3万円へと増えています。"
+    },
+    {
+      "question": "徳島県の可処分所得は全国で何位？",
+      "answer": "徳島県の可処分所得は2025年に51.6万円で、47都道府県中29位です。1975年は22万円でした。勤労者世帯の実収入（1世帯当たり月額）は62.5万円で、同じく29位です。"
+    },
+    {
+      "question": "徳島県の平均貯蓄率は全国で何位？",
+      "answer": "徳島県の平均貯蓄率は2024年に38.5%で、47都道府県中13位です。1975年は19.6%で、最新の値はそれより高くなっています。"
+    },
+    {
+      "question": "徳島県の消費支出は全国で何位？",
+      "answer": "徳島県の消費支出（全費目）は2024年に27.9万円で、47都道府県中35位です。2019年は26万円でした。"
+    }
+  ]
+}

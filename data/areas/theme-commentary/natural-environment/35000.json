@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "natural-environment",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "natural-environment-conservation-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nature-park-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "national-quasi-national-park-visits",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "山口県の自然環境保全地域面積は2024年度で0haで、47都道府県中46位と全国で最も少ない水準です。1975年度も0haでした。自然公園面積は2024年度に42,943haで39位、1975年度の37,408haから広がっています。国立・国定公園の年間延べ利用者数は2024年（暦年）に409万人で35位です。一方、林野面積割合は2019年に71.4%で15位、森林面積は436,534haで20位と中位より上にあります。",
+  "faq": [
+    {
+      "question": "山口県の林野面積割合は全国で何位？",
+      "answer": "山口県の林野面積割合は2019年に71.4%で、47都道府県中15位です。1980年は70.8%でした。"
+    },
+    {
+      "question": "山口県の森林面積は全国で何位？",
+      "answer": "山口県の森林面積は2019年に436,534haで、47都道府県中20位です。1980年は432,192haでした。"
+    },
+    {
+      "question": "山口県の自然公園面積は全国で何位？",
+      "answer": "山口県の自然公園面積は2024年度に42,943haで、47都道府県中39位です。1975年度は37,408haでした。"
+    },
+    {
+      "question": "山口県の国立・国定公園の年間延べ利用者数は全国で何位？",
+      "answer": "山口県の国立・国定公園の年間延べ利用者数は2024年（暦年）に409万人で、47都道府県中35位です。"
+    }
+  ]
+}

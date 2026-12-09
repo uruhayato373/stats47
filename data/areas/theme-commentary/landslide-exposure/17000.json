@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "石川県の土砂災害警戒区域数は2026年6月30日時点で4,697区域で、47都道府県中44位です。特別警戒区域数は3,578区域で、これも44位です。種類別では、急傾斜地崩壊の警戒区域数が1,917区域、特別警戒区域数が1,871区域で、どちらも46位です。一方、地滑りの警戒区域数は661区域で8位、特別警戒区域数は0区域で2位です。土石流の警戒区域数は2,119区域で38位です。",
+  "faq": [
+    {
+      "question": "石川県の土砂災害警戒区域数は全国で何位？",
+      "answer": "石川県の土砂災害警戒区域数は2026年6月30日時点で4,697区域です。47都道府県中44位で、全国の中では少ないほうに入ります。"
+    },
+    {
+      "question": "石川県の急傾斜地崩壊の警戒区域は全国で何位？",
+      "answer": "石川県の急傾斜地崩壊の警戒区域数は1,917区域で、47都道府県中46位です。特別警戒区域数は1,871区域で、こちらも46位です。"
+    },
+    {
+      "question": "石川県の地滑りの警戒区域数は全国で何位？",
+      "answer": "石川県の地滑りの警戒区域数は661区域で、47都道府県中8位です。特別警戒区域数は0区域ですが、順位は47都道府県中2位です。"
+    },
+    {
+      "question": "石川県の土石流の警戒区域数は全国で何位？",
+      "answer": "石川県の土石流の警戒区域数は2,119区域で、47都道府県中38位です。特別警戒区域数は1,707区域で、47都道府県中37位です。"
+    }
+  ]
+}

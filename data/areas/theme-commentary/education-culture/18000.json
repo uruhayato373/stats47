@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "福井県は、人口100万人あたりの図書館数が2021年に48.7館で、47都道府県中8位と上位です。公民館数も人口100万人あたり271.1館で10位です。一方、高等学校数は可住地100km²あたり2.97校で35位、教員1人あたりの小学校児童数は11.77人で38位と下位です。小学校数は可住地100km²あたり17.73校で18位でした。小学校数は1975年度の25.3校から2024年度は17.73校になっています。",
+  "faq": [
+    {
+      "question": "福井県の図書館数は全国で何位？",
+      "answer": "福井県の図書館数は、人口100万人あたり48.7館（2021年）で、47都道府県中8位です。1975年は10.3館でした。"
+    },
+    {
+      "question": "福井県の公民館数は全国で何位？",
+      "answer": "福井県の公民館数は、人口100万人あたり271.1館（2021年）で、47都道府県中10位です。1975年は263.7館でした。"
+    },
+    {
+      "question": "福井県の高等学校数は全国で何位？",
+      "answer": "福井県の高等学校数は、可住地100km²あたり2.97校（2024年度）で、47都道府県中35位です。1975年度は3.34校でした。"
+    },
+    {
+      "question": "福井県の県内大学入学割合は全国で何位？",
+      "answer": "福井県出身の大学入学者のうち、県内の大学に入学した割合は31.3%（2024年度）で、47都道府県中22位です。1980年度は20.8%でした。"
+    }
+  ]
+}

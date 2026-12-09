@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "徳島県の文化芸術への参加では、鑑賞系の行動者率が全国で低めです。クラシック音楽鑑賞は2%で47都道府県中46位、美術鑑賞は7.2%で45位でした。絵画・彫刻の制作は2.5%で39位、演芸・演劇・舞踊鑑賞は4%で36位です。一方、時間の使い方では、有業男性の趣味・娯楽時間が週全体の総平均で54分と3位、男性の休養・くつろぎ時間も126分で3位と上位に入っています。",
+  "faq": [
+    {
+      "question": "徳島県のクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "2021年のクラシック音楽鑑賞の行動者率は2%で、47都道府県中46位です。全国でも低い方に入ります。"
+    },
+    {
+      "question": "徳島県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の美術鑑賞の行動者率は7.2%で、47都道府県中45位でした。演芸・演劇・舞踊鑑賞は4%で36位です。"
+    },
+    {
+      "question": "徳島県の図書館館外貸出冊数は全国で何位？",
+      "answer": "2020年度の図書館館外貸出冊数は346万冊で、47都道府県中40位です。2007年度は366万冊でした。"
+    },
+    {
+      "question": "徳島県の男性の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の男性の休養・くつろぎ時間は週全体の総平均で126分で、47都道府県中3位です。1981年は70分でした。女性は114分で22位です。"
+    }
+  ]
+}

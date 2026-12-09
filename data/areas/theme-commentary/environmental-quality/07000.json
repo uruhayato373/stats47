@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福島県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中最も高い1位です。一方、2019年度の汚濁負荷量はBOD が1日あたり41,039.5kg、CODが107,874.9kgでいずれも3位、SSが39,946.7kgで9位と、上位に並びます。下水道処理人口普及率は2023年度に56%で40位です。公害苦情受付件数は2023年度に人口10万人あたり20.1件で、43位の少ない側です。",
+  "faq": [
+    {
+      "question": "福島県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "福島県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。2024年度は一般局10局すべてが基準を達成しています。"
+    },
+    {
+      "question": "福島県のBOD・COD汚濁負荷量は全国で何位？",
+      "answer": "2019年度の福島県のBOD汚濁負荷量は1日あたり41,039.5kgで3位、COD汚濁負荷量は107,874.9kgで同じく3位です。2011年度はBODが4,650.2kg、CODが81,021.1kgでした。"
+    },
+    {
+      "question": "福島県の下水道処理人口普及率は全国で何位？",
+      "answer": "福島県の下水道処理人口普及率は2023年度に56%で、47都道府県中40位です。順位では下位に位置しています。"
+    },
+    {
+      "question": "福島県の公害苦情受付件数は全国で何位？",
+      "answer": "福島県の公害苦情受付件数は2023年度に人口10万人あたり20.1件で、多い順に数えて43位です。1975年度は39.3件でした。"
+    }
+  ]
+}

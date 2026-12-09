@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "静岡県の母子世帯数は2020年に1.9万世帯で、47都道府県中10位です。父子世帯数も2,380世帯で10位でした。児童扶養手当の受給者数は2023年度末に2万人で11位、生活保護を受ける母子世帯数は2023年度の年度平均で1,005世帯、14位です。母子世帯の母の就業割合は90.2%で16位、父子世帯の父の就業割合は94.8%で14位となっています。",
+  "faq": [
+    {
+      "question": "静岡県の母子世帯数は全国で何位？",
+      "answer": "静岡県の母子世帯数は2020年に1.9万世帯で、47都道府県中10位です。1980年は1.3万世帯でした。"
+    },
+    {
+      "question": "静岡県の父子世帯数は全国で何位？",
+      "answer": "静岡県の父子世帯数は2020年に2,380世帯で、47都道府県中10位です。1980年は2,572世帯でした。"
+    },
+    {
+      "question": "静岡県の児童扶養手当の受給者数は全国で何位？",
+      "answer": "静岡県の児童扶養手当受給者数は2023年度末に2万人で、47都道府県中11位です。1975年度は6,169人でした。"
+    },
+    {
+      "question": "静岡県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "静岡県の母子世帯の母の就業割合（労働状態不詳を除く）は2020年に90.2%で、47都道府県中16位です。父子世帯の父は94.8%で14位でした。"
+    }
+  ]
+}

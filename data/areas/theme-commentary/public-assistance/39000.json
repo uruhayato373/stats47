@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "public-assistance",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "poverty-support-new-consultation-cases",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "persons-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-assistance-expenses-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "public-assistance-facility-capacity-per-1000",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "高知県の生活保護は、全国の中でも高い水準にあります。2023年度の被保護実人員は月平均で人口千人あたり25.64人で、47都道府県中4位です。被保護実世帯数は一般世帯千世帯あたり44.39世帯で5位でした。1980年度は44.83世帯でした。保護施設定員数は被保護実人員千人あたり7.8人で35位、1975年度は11.6人でした。生活困窮者支援の新規相談受付件数は2024年度に1,870件で、37位です。",
+  "faq": [
+    {
+      "question": "高知県の生活保護の被保護実人員は全国で何位？",
+      "answer": "2023年度の高知県の被保護実人員は、月平均で人口千人あたり25.64人です。47都道府県中4位で、全国の中でも高い順位にあります。1975年度は28人でした。"
+    },
+    {
+      "question": "高知県の生活保護の被保護実世帯数は全国で何位？",
+      "answer": "2023年度の高知県の被保護実世帯数は、月平均で一般世帯千世帯あたり44.39世帯です。47都道府県中5位でした。1980年度は44.83世帯でした。"
+    },
+    {
+      "question": "高知県の生活困窮者支援の新規相談受付件数は全国で何位？",
+      "answer": "2024年度の高知県の生活困窮者支援の新規相談受付件数は1,870件です。47都道府県中37位で、件数は少ない側に位置しています。"
+    },
+    {
+      "question": "高知県の保護施設定員数は全国で何位？",
+      "answer": "2023年度の高知県の保護施設定員数は、被保護実人員千人あたり7.8人です。47都道府県中35位でした。1975年度は11.6人でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "東京都の知的障害者援護施設は、2011年時点で人口100万人当たり3.4所、人口10万人当たりの定員数が13.4人、在所者数が12.6人で、いずれも47都道府県中47位と、最も少ない水準です。障害者就職率（ハローワーク）も2024年度は34%で47位でした。2019年度も34%で、値は同じです。身体障害者手帳交付数は2023年度に人口千人当たり34.6人で40位、精神及び行動の障害の入院受療率は人口10万対110人で45位です。",
+  "faq": [
+    {
+      "question": "東京都の知的障害者援護施設数は全国で何位？",
+      "answer": "2011年の東京都は人口100万人当たり3.4所で、47都道府県中47位です。最も少ない水準にあたります。1975年は1.1所でした。"
+    },
+    {
+      "question": "東京都の障害者就職率は全国で何位？",
+      "answer": "ハローワークを通じた障害者就職率は2024年度が34%で、47都道府県中47位と最も低い水準です。2019年度も34%でした。"
+    },
+    {
+      "question": "東京都の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の身体障害者手帳交付数は人口千人当たり34.6人で、47都道府県中40位です。1975年度は11.3人でした。"
+    },
+    {
+      "question": "東京都の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の受療率は、外来が人口10万対163人で38位、入院が人口10万対110人で45位です。いずれも47都道府県中の順位です。"
+    }
+  ]
+}

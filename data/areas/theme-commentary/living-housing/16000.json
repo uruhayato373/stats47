@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "富山県の持ち家延べ面積（1住宅当たり）は2023年に167.5m²で、47都道府県中1位、最も広い水準です。持ち家率も74.9%で3位と高く、1978年の85%からは下がっています。一方、単独世帯割合は2020年に29.66%で44位と低い側にあり、1980年の8.28%からは上がりました。DID人口密度（DID面積1km²当たり）は3,711.8人で45位、2000年の4,051.4人より低くなっています。空き家率は2023年に14.7%で31位です。",
+  "faq": [
+    {
+      "question": "富山県の持ち家の広さは全国で何位？",
+      "answer": "富山県の持ち家延べ面積（1住宅当たり）は2023年に167.5m²で、47都道府県中1位です。1978年は154.2m²でした。借家は49m²で24位です。"
+    },
+    {
+      "question": "富山県の持ち家率は全国で何位？",
+      "answer": "富山県の持ち家率は2023年に74.9%で、47都道府県中3位です。1978年は85%でした。全国でも高い側に位置しています。"
+    },
+    {
+      "question": "富山県の空き家率は全国で何位？",
+      "answer": "富山県の空き家率は2023年に14.7%で、47都道府県中31位です。1978年は5.6%でした。"
+    },
+    {
+      "question": "富山県の単独世帯割合は全国で何位？",
+      "answer": "富山県の単独世帯割合は2020年に29.66%で、47都道府県中44位です。1980年の8.28%から上がっていますが、全国では低い側です。"
+    }
+  ]
+}

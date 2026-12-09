@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-government-digital",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "prefectural-dx-online-procedure-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-dx-online-procedure-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-eltax-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-recruitment-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "福島県の自治体DXでは、eLTAX申請利用率（2022年度）が86.1%で47都道府県中5位と上位にあります。採用試験申請利用率（2022年度）は97.2%で24位です。一方、手続オンライン化率（2023年4月1日調査時点）は77.78%で36位、オンライン化済手続数は14手続で37位と、下位に近い位置です。環境性能割申告のオンライン利用率（2023年度）は16.63%で26位となっています。",
+  "faq": [
+    {
+      "question": "福島県のeLTAX申請利用率は全国で何位？",
+      "answer": "福島県のeLTAX申請利用率（2022年度）は86.1%で、47都道府県中5位です。今回の指標の中では最も順位が高く、全国でも上位に入っています。"
+    },
+    {
+      "question": "福島県の手続オンライン化率は全国で何位？",
+      "answer": "福島県の手続オンライン化率は、2023年4月1日調査時点で77.78%、47都道府県中36位です。オンライン化済手続数は14手続で37位となっています。"
+    },
+    {
+      "question": "福島県の環境性能割申告のオンライン利用率は全国で何位？",
+      "answer": "福島県の環境性能割申告のオンライン利用率（2023年度）は16.63%で、47都道府県中26位です。オンライン申請件数は2.7万件で15位、申請総件数は16.1万件で14位です。"
+    },
+    {
+      "question": "福島県の採用試験申請利用率は全国で何位？",
+      "answer": "福島県の採用試験申請利用率（2022年度）は97.2%で、47都道府県中24位です。eLTAX申請利用率の5位に比べると、順位は中位にあたります。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "群馬県は、刑法犯認知件数が2023年に人口千人あたり7.01件で、47都道府県中2位と上位にあります。1975年は9.23件でした。交通事故も目立ち、2024年の発生件数は人口10万人あたり479.3件、負傷者数は592.3人で、どちらも2位です。一方、検挙率は2023年に40.1%で35位、1975年の74.6%から下がっています。交通事故死者数は2024年に人口10万人あたり2.6人で25位です。",
+  "faq": [
+    {
+      "question": "群馬県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の刑法犯認知件数は人口千人あたり7.01件で、47都道府県中2位です。1975年は9.23件でした。"
+    },
+    {
+      "question": "群馬県の交通事故の発生件数は全国で何位？",
+      "answer": "2024年の交通事故発生件数は人口10万人あたり479.3件で、47都道府県中2位です。負傷者数も人口10万人あたり592.3人で2位です。"
+    },
+    {
+      "question": "群馬県の検挙率は全国で何位？",
+      "answer": "2023年の検挙率は40.1%で、47都道府県中35位です。1975年は74.6%でした。"
+    },
+    {
+      "question": "群馬県の交通事故死者数は全国で何位？",
+      "answer": "2024年の交通事故死者数は人口10万人あたり2.6人で、47都道府県中25位です。1975年は12.6人でした。"
+    }
+  ]
+}

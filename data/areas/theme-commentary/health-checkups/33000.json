@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "岡山県で順位が目立つのは特定保健指導実施率で、2024年度は35.56%と47都道府県中7位、全国でも上位です。一方、野菜摂取量（年齢調整）は2024年10〜11月に男性が235g/日で42位、女性が235g/日で37位と、下位に位置します。特定健診受診率は60.21%で22位、メタボ該当割合は17.33%で21位と、いずれも中位です。就寝前2時間以内の夕食が週3回以上の人は26.22%で19位でした。",
+  "faq": [
+    {
+      "question": "岡山県の特定保健指導実施率は全国で何位？",
+      "answer": "岡山県の特定保健指導実施率は2024年度で35.56%です。47都道府県中7位で、高い方から数えて上位に入っています。"
+    },
+    {
+      "question": "岡山県の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の年齢調整した野菜摂取量は、男性が235g/日で47都道府県中42位、女性が235g/日で37位です。いずれも少ない方に入ります。"
+    },
+    {
+      "question": "岡山県の特定健診受診率は全国で何位？",
+      "answer": "岡山県の特定健診受診率は2024年度で60.21%です。47都道府県中22位で、全国の中ほどに位置します。特定健診受診者のメタボ該当割合は17.33%で21位です。"
+    },
+    {
+      "question": "岡山県の歯科健診受診延人員は増えている？",
+      "answer": "人口千人当たりの歯科健診受診延人員は、2021年度が21.9人、2023年度が21.2人です。2023年度の順位は47都道府県中24位でした。"
+    }
+  ]
+}

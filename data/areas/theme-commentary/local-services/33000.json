@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "岡山県の飲食店数は、2006年に人口千人あたり4.33店で、47都道府県中43位と下位にあります。1975年は4.4店でした。洗濯・理容・美容・浴場業は、2021年の事業所数が5,251事業所で21位、従業者数が1.4万人で22位です。2020年の企業売上高は595億円、企業純付加価値額は254億円で、どちらも19位です。映像・音声・文字情報制作業は、2021年の事業所数が140事業所、従業者数が1,246人で、どちらも21位です。",
+  "faq": [
+    {
+      "question": "岡山県の飲食店数（人口千人当たり）は全国で何位？",
+      "answer": "2006年の岡山県の飲食店数は人口千人あたり4.33店で、47都道府県中43位でした。1975年は4.4店でした。"
+    },
+    {
+      "question": "岡山県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の岡山県の洗濯・理容・美容・浴場業は5,251事業所で、47都道府県中21位です。従業者数は1.4万人で22位となっています。"
+    },
+    {
+      "question": "岡山県の洗濯・理容・美容・浴場業の企業売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の岡山県の洗濯・理容・美容・浴場業の企業売上高は595億円で、47都道府県中19位です。企業純付加価値額は254億円で、同じく19位です。"
+    },
+    {
+      "question": "岡山県の映像・音声・文字情報制作業は全国で何位？",
+      "answer": "2021年の岡山県の映像・音声・文字情報制作業は、事業所数が140事業所、従業者数が1,246人で、どちらも47都道府県中21位です。2020年（2021年調査）の企業売上高は198億円で19位です。"
+    }
+  ]
+}

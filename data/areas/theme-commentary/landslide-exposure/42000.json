@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "長崎県の急傾斜地崩壊の警戒区域数は3.4万区域で全国1位、特別警戒区域数も3.4万区域で全国1位です。土砂災害警戒区域数は4.1万区域、土砂災害特別警戒区域数は3.9万区域で、いずれも全国2位です。土石流の特別警戒区域数は5,487区域で6位、地滑りの警戒区域数は1,213区域で3位となっています。数値はいずれも2026年6月30日時点です。",
+  "faq": [
+    {
+      "question": "長崎県の土砂災害警戒区域数は全国で何位？",
+      "answer": "2026年6月30日時点で、長崎県の土砂災害警戒区域数は4.1万区域で、47都道府県中2位(最も多い側から2番目)です。特別警戒区域数は3.9万区域で、こちらも2位です。"
+    },
+    {
+      "question": "長崎県の急傾斜地崩壊の警戒区域数は全国で何位？",
+      "answer": "長崎県の急傾斜地崩壊の警戒区域数は3.4万区域で、47都道府県中1位で、全国で最も多くなっています。特別警戒区域数も3.4万区域で1位です。2026年6月30日時点の値です。"
+    },
+    {
+      "question": "長崎県の土石流の警戒区域数は全国で何位？",
+      "answer": "長崎県の土石流の警戒区域数は5,918区域で、47都道府県中14位です。特別警戒区域数は5,487区域で6位です。いずれも2026年6月30日時点の値です。"
+    },
+    {
+      "question": "長崎県の地滑りの警戒区域数は全国で何位？",
+      "answer": "長崎県の地滑りの警戒区域数は1,213区域で、47都道府県中3位です。地滑りの特別警戒区域数は0区域で、順位は2位です。2026年6月30日時点の値です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "奈良県の飲食店数は2006年に人口千人あたり3.59店で、47都道府県中47位と最も少ない水準です。1975年は2.48店でした。映像・音声・文字情報制作業の企業売上高は2020年（2021年調査）で60億円、44位です。同業の従業者数は2021年に626人で40位、事業所数は92事業所で37位でした。洗濯・理容・美容・浴場業は2021年に事業所数が2,882事業所で39位、従業者数は1.1万人で27位となっています。",
+  "faq": [
+    {
+      "question": "奈良県の飲食店数（人口千人あたり）は全国で何位？",
+      "answer": "2006年の奈良県は人口千人あたり3.59店で、47都道府県中47位です。全国で最も少ない水準にあたります。1975年は2.48店でした。"
+    },
+    {
+      "question": "奈良県の映像・音声・文字情報制作業の企業売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の企業売上高は60億円で、47都道府県中44位です。2021年の従業者数は626人で40位、事業所数は92事業所で37位です。"
+    },
+    {
+      "question": "奈良県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の事業所数は2,882事業所で、47都道府県中39位です。同じ年の従業者数は1.1万人で27位となっています。"
+    },
+    {
+      "question": "奈良県の洗濯・理容・美容・浴場業の企業売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の企業売上高は366億円で、47都道府県中33位です。企業純付加価値額は156億円で32位でした。"
+    }
+  ]
+}

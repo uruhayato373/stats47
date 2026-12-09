@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "栃木県の保育の需給を見ると、順位が最も低いのは保育所等在所児数（保育士1人当たり）で、2020年は7.36人と47都道府県中36位です。2002年は6.58人でした。認定こども園数（0～5歳人口10万人当たり）は2024年に200.3園で34位、2015年の60園から2024年の200.3園になりました。保育所等利用率は2020年に90.3%で30位、1975年は94.8%でした。保育所等利用申込者数は2025年4月1日現在で4万人、21位です。",
+  "faq": [
+    {
+      "question": "栃木県の保育所等利用申込者数は全国で何位？",
+      "answer": "栃木県の保育所等利用申込者数（2025年4月1日現在）は4万人で、47都道府県中21位です。事実にある指標の中では、順位が最も上位に近い指標です。"
+    },
+    {
+      "question": "栃木県の保育士の平均年収は全国で何位？",
+      "answer": "栃木県の保育士の平均年収は2023年に368万円で、47都道府県中28位です。2020年は435万円でした。"
+    },
+    {
+      "question": "栃木県の認定こども園数は全国で何位？",
+      "answer": "栃木県の認定こども園数（0～5歳人口10万人当たり）は2024年に200.3園で、47都道府県中34位です。2015年は60園でした。"
+    },
+    {
+      "question": "栃木県の保育士1人当たりの在所児数は全国で何位？",
+      "answer": "栃木県の保育所等在所児数（保育士1人当たり）は2020年に7.36人で、47都道府県中36位です。2002年は6.58人でした。"
+    }
+  ]
+}

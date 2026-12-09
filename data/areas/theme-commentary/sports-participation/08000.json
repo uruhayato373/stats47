@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "茨城県の小学5年の体力合計点は、2025年度に男子54.99点、女子56.78点で、どちらも47都道府県中5位と上位です。中学校体育館設置箇所数は205箇所で13位、小学校体育館設置箇所数は422箇所で14位でした。スポーツ年間行動者率（10歳以上）は2021年に65.8％で14位ですが、1996年は73.5％でした。一方、男性の歩数（20〜64歳・年齢調整）は2024年10〜11月調査で1日8,027歩、34位です。",
+  "faq": [
+    {
+      "question": "茨城県の小学5年生の体力合計点は全国で何位？",
+      "answer": "2025年度の小学5年の体力合計点は、男子が54.99点、女子が56.78点です。どちらも47都道府県中5位で、全国の中でも上位にあります。"
+    },
+    {
+      "question": "茨城県のスポーツ年間行動者率は全国で何位？",
+      "answer": "2021年の茨城県のスポーツ年間行動者率（10歳以上）は65.8％で、47都道府県中14位です。1996年の値は73.5％でした。"
+    },
+    {
+      "question": "茨城県の学校の体育館は全国で何位？",
+      "answer": "2024年10月1日現在、小学校体育館設置箇所数は422箇所で47都道府県中14位、中学校体育館設置箇所数は205箇所で13位です。"
+    },
+    {
+      "question": "茨城県の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の20〜64歳（年齢調整）では、男性が1日8,027歩で34位、女性が1日7,082歩で18位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福井県の建設業は、許可業者数が2023年度で3,684業者、47都道府県中39位です。2000年度は3,620業者でした。2020年の建設業就業者総数は常住地別で3.7万人で38位、女性の建設業就業者は6,194人で同じく38位です。2021年の従業者数は3.2万人で37位でした。2023年度の元請完成工事高は5,772億円で30位、1975年度は1,336億円でした。一方、建築技術者の推計年収は2023年で569万円、18位と比較的上位で、2020年は495万円でした。",
+  "faq": [
+    {
+      "question": "福井県の建設業の元請完成工事高は全国で何位？",
+      "answer": "福井県の2023年度の元請完成工事高は5,772億円で、47都道府県中30位です。1975年度は1,336億円でした。"
+    },
+    {
+      "question": "福井県の建設業の許可業者数は全国で何位？",
+      "answer": "福井県の2023年度の建設業許可業者数は3,684業者で、47都道府県中39位です。2000年度は3,620業者でした。"
+    },
+    {
+      "question": "福井県の建築技術者の推計年収は全国で何位？",
+      "answer": "福井県の建築技術者の推計年収は2023年で569万円、47都道府県中18位です。2020年は495万円でした。"
+    },
+    {
+      "question": "福井県の建設業で働く女性や30歳未満は何人で何位？",
+      "answer": "2020年の福井県の女性の建設業就業者は6,194人で38位、30歳未満の建設業就業者は4,028人で36位です。順位はいずれも47都道府県中のものです。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "島根県の図書館数は2021年に人口100万人当たり61.7館で、47都道府県中2位と全国でも上位です。公民館数は人口100万人当たり234.6館で14位でした。一方、教員1人当たりの小学校児童数は2024年度に10.63人で、47都道府県中45位と少ない方です。県内大学入学割合は同県出身入学者中17.8%で43位にとどまります。小学校数は可住地100km²当たり15.27校で27位です。",
+  "faq": [
+    {
+      "question": "島根県の図書館数は全国で何位？",
+      "answer": "島根県の図書館数は2021年に人口100万人当たり61.7館で、47都道府県中2位です。1975年は15.6館でした。"
+    },
+    {
+      "question": "島根県の公民館数は全国で何位？",
+      "answer": "島根県の公民館数は2021年に人口100万人当たり234.6館で、47都道府県中14位です。1975年は372館でした。"
+    },
+    {
+      "question": "島根県の教員1人当たりの小学校児童数は全国で何位？",
+      "answer": "島根県の教員1人当たりの小学校児童数は2024年度に10.63人で、47都道府県中45位と少ない方です。1975年度は17.97人でした。"
+    },
+    {
+      "question": "島根県の県内大学入学割合は全国で何位？",
+      "answer": "島根県の県内大学入学割合は2024年度に同県出身入学者中17.8%で、47都道府県中43位です。1980年度は15.5%でした。"
+    }
+  ]
+}

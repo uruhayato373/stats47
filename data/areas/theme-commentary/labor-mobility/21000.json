@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "岐阜県で目立つのは、月間平均実労働時間（男性）が2024年に179時間で47都道府県中2位（最も長い側）である点です。有効求人倍率は2022年度に1.7倍で4位と高い水準です。一方、失業率は2020年に3.3%で41位、離職率は2022年に3.4%で40位と、順位は低い側（少ない側）です。1975年の失業率は1.3%でした。転職率は2022年に4.1%で19位です。",
+  "faq": [
+    {
+      "question": "岐阜県の有効求人倍率は全国で何位？",
+      "answer": "岐阜県の有効求人倍率は2022年度に1.7倍で、47都道府県中4位です。大きい順で上位に入っています。1975年度は1.21倍でした。"
+    },
+    {
+      "question": "岐阜県の男性の月間平均実労働時間は全国で何位？",
+      "answer": "岐阜県の男性の月間平均実労働時間は2024年に179時間で、47都道府県中2位です。2020年は180時間でした。"
+    },
+    {
+      "question": "岐阜県の失業率は全国で何位？",
+      "answer": "岐阜県の失業率は2020年に3.3%で、47都道府県中41位です。1975年は1.3%でした。"
+    },
+    {
+      "question": "岐阜県の離職率と転職率は全国で何位？",
+      "answer": "岐阜県の離職率は2022年に3.4%で40位、転職率は同じ2022年に4.1%で19位です。1977年は離職率が3.2%、転職率が2.8%でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "静岡県の障害福祉と社会参加では、障害者就職率（ハローワーク）が2024年度に40.2%で、47都道府県中42位と下位です。2019年度の49.1%から下がりました。身体障害者手帳交付数は2023年度に人口千人あたり33人で42位です。精神及び行動の障害の入院受療率は人口10万人あたり133人で40位、外来は162人で39位でした。知的障害者援護施設数は2011年に人口100万人あたり6.1所で38位です。",
+  "faq": [
+    {
+      "question": "静岡県の障害者就職率（ハローワーク）は全国で何位？",
+      "answer": "静岡県の障害者就職率（ハローワーク）は2024年度に40.2%で、47都道府県中42位です。2019年度は49.1%でした。"
+    },
+    {
+      "question": "静岡県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の身体障害者手帳交付数は人口千人あたり33人で、47都道府県中42位です。1975年度は人口千人あたり16.4人でした。"
+    },
+    {
+      "question": "静岡県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の受療率は、外来が人口10万人あたり162人で39位、入院が人口10万人あたり133人で40位です。いずれも47都道府県中の順位です。"
+    },
+    {
+      "question": "静岡県の知的障害者援護施設は全国で何位？",
+      "answer": "2011年の知的障害者援護施設数は人口100万人あたり6.1所で、47都道府県中38位です。定員数は人口10万人あたり25.6人、在所者数は26.6人で、どちらも38位でした。"
+    }
+  ]
+}

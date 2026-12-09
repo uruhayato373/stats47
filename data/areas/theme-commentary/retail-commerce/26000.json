@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "京都府の小売業では、百貨店・総合スーパー数が人口10万人あたり1.25店で47都道府県中6位と上位です。2009年の1.97店からは低くなっています。小売業事業所数は1.9万事業所で13位、小売業従業者数は14.1万人で13位、小売業年間商品販売額は2.6兆円で14位です。コンビニ店舗数は2024年度に1,045店で14位でした。小売業売場面積は2,376,126m²で21位です。",
+  "faq": [
+    {
+      "question": "京都府の小売業事業所数は全国で何位？",
+      "answer": "京都府の小売業事業所数は2021年度に1.9万事業所で、47都道府県中13位です。小売業従業者数も2021年に14.1万人で13位となっています。"
+    },
+    {
+      "question": "京都府の百貨店・総合スーパーは人口に対して多い？",
+      "answer": "2021年の京都府の百貨店・総合スーパー数は人口10万人あたり1.25店で、47都道府県中6位です。2009年は1.97店でした。"
+    },
+    {
+      "question": "京都府のコンビニ店舗数は全国で何位？",
+      "answer": "京都府のコンビニ店舗数は2024年度に1,045店で、47都道府県中14位です。2022年度は1,056店でした。"
+    },
+    {
+      "question": "京都府の商業の1事業所あたり年間商品販売額は？",
+      "answer": "2022年の京都府の商業の1事業所あたり年間商品販売額は3.5億円で、47都道府県中18位です。1975年は1.1億円でした。従業者1人あたりは3,887万円で20位です。"
+    }
+  ]
+}

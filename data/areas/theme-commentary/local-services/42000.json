@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "長崎県の飲食・生活関連サービスは、全国で中位から下位に位置する指標が目立ちます。洗濯・理容・美容・浴場業の企業売上高は325億円、企業純付加価値額は136億円で、どちらも47都道府県中37位です。同業の従業者数は1万人で33位、事業所数は4,143事業所で30位です。飲食店数は2006年に人口千人あたり5.3店で30位でした。1975年は人口千人あたり4.27店でした。",
+  "faq": [
+    {
+      "question": "長崎県の洗濯・理容・美容・浴場業の企業売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の長崎県の洗濯・理容・美容・浴場業の企業売上高は325億円で、47都道府県中37位です。企業純付加価値額は136億円で、こちらも37位です。"
+    },
+    {
+      "question": "長崎県の洗濯・理容・美容・浴場業の事業所数と従業者数は全国で何位？",
+      "answer": "2021年の事業所数は4,143事業所で47都道府県中30位、従業者数は1万人で33位です。事業所数のほうが、従業者数より順位が高くなっています。"
+    },
+    {
+      "question": "長崎県の飲食店数は人口千人あたりで全国何位？",
+      "answer": "2006年の長崎県の飲食店数は人口千人あたり5.3店で、47都道府県中30位でした。最初の年である1975年は人口千人あたり4.27店でした。"
+    },
+    {
+      "question": "長崎県の映像・音声・文字情報制作業の規模は全国でどのくらい？",
+      "answer": "2021年の事業所数は96事業所で33位、従業者数は841人で32位です。2020年（2021年調査）の企業売上高は94.7億円で、47都道府県中37位です。"
+    }
+  ]
+}

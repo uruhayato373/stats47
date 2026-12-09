@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福岡県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。達成局数は33局で、総測定局数も33局あり、どちらも8位でした。2022年度も33局で100%でした。下水道処理人口普及率は2023年度に84.3%で11位です。公害苦情受付件数は2023年度に人口10万人当たり41.6件で17位、1975年度の52.2件から変わりました。",
+  "faq": [
+    {
+      "question": "福岡県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "福岡県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。"
+    },
+    {
+      "question": "福岡県の下水道処理人口普及率は全国で何位？",
+      "answer": "福岡県の下水道処理人口普及率は2023年度に84.3%で、47都道府県中11位です。"
+    },
+    {
+      "question": "福岡県の公害苦情受付件数は全国で何位？",
+      "answer": "福岡県の公害苦情受付件数は2023年度に人口10万人当たり41.6件で、47都道府県中17位です。1975年度は52.2件でした。"
+    },
+    {
+      "question": "福岡県のBOD汚濁負荷量は全国で何位？",
+      "answer": "福岡県のBOD汚濁負荷量は2019年度に9,934kg/日で、47都道府県中14位です。2011年度は8,576kg/日でした。"
+    }
+  ]
+}

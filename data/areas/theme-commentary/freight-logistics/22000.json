@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "静岡県の物流と貨物輸送では、トラック事業者が2023年度に1,688者で、47都道府県中12位です。JR貨物発送量は2023年度に533,794トンで14位となっています。2005年度の979,321トンと比べると、2023年度は少ない値です。港湾の対象港数は2025年に14港で17位です。海上出入貨物は2023年に23,574,220トンで、39都道府県中24位でした。2005年は32,989,162トンでした。",
+  "faq": [
+    {
+      "question": "静岡県のトラック事業者数は全国で何位？",
+      "answer": "静岡県のトラック事業者は2023年度に1,688者で、47都道府県中12位です。1975年度は790者でした。"
+    },
+    {
+      "question": "静岡県のJR貨物発送量は全国で何位？",
+      "answer": "静岡県のJR貨物発送量は2023年度に533,794トンで、47都道府県中14位です。2005年度は979,321トンでした。"
+    },
+    {
+      "question": "静岡県の海上出入貨物は全国で何位？",
+      "answer": "静岡県の海上出入貨物は2023年に23,574,220トンで、39都道府県中24位です。2005年は32,989,162トンでした。"
+    },
+    {
+      "question": "静岡県の港湾の対象港数は全国で何位？",
+      "answer": "静岡県の港湾の対象港数は2025年に14港で、47都道府県中17位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "鹿児島県の乗合バス通勤・通学者数は2020年に2.3万人で、47都道府県中17位です。2010年の2.9万人から数字は下がっています。バス事業者は2013年度に151社で19位、1975年度は37社でした。ガソリン消費量は県庁所在市の二人以上世帯の年間値で2025年に531.8lと19位で、2007年は587.69lでした。自家用車通勤・通学者数は2020年に48.8万人で23位です。",
+  "faq": [
+    {
+      "question": "鹿児島県の乗合バス通勤・通学者数は全国で何位？",
+      "answer": "2020年の鹿児島県の乗合バス通勤・通学者数は2.3万人で、47都道府県中17位です。2010年は2.9万人でした。"
+    },
+    {
+      "question": "鹿児島県のバス事業者数は全国で何位？",
+      "answer": "2013年度の鹿児島県のバス事業者は151社で、47都道府県中19位です。最初の年の1975年度は37社でした。"
+    },
+    {
+      "question": "鹿児島県のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市の二人以上世帯の年間値で、2025年は531.8lで47都道府県中19位です。2007年は587.69lでした。"
+    },
+    {
+      "question": "鹿児島県の自家用車で通勤・通学する人は全国で何位？",
+      "answer": "2020年の自家用車通勤・通学者数は48.8万人で、47都道府県中23位です。2010年は46.4万人でした。"
+    }
+  ]
+}

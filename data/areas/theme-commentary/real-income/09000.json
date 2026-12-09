@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "栃木県は、2024年の実質可処分所得が59.9万円で47都道府県中4位と上位です。家賃差引後の参考月額は58万円で5位です。等価可処分所得のジニ係数は2019年に0.3で4位でした。平均貯蓄率は2024年に38.5%で13位、消費支出（全費目）は30.9万円で12位です。2025年の可処分所得は53.9万円で19位でした。",
+  "faq": [
+    {
+      "question": "栃木県の実質可処分所得は全国で何位？",
+      "answer": "栃木県の実質可処分所得は2024年に59.9万円で、47都道府県中4位です。2013年は47.7万円でした。家賃差引後の参考月額も58万円で5位と上位です。"
+    },
+    {
+      "question": "栃木県の可処分所得は全国で何位？",
+      "answer": "2025年の栃木県の可処分所得は53.9万円で、47都道府県中19位です。1975年は22.4万円でした。勤労者世帯の実収入（1世帯当たり月額）は66.4万円で18位です。"
+    },
+    {
+      "question": "栃木県の平均貯蓄率は全国で何位？",
+      "answer": "栃木県の平均貯蓄率は2024年に38.5%で、47都道府県中13位です。1975年は20.8%でした。同じ年の消費支出（全費目）は30.9万円で12位です。"
+    },
+    {
+      "question": "栃木県の所得や資産の格差を示すジニ係数は全国で何位？",
+      "answer": "2019年の栃木県の等価可処分所得ジニ係数（総世帯）は0.3で、47都道府県中4位です。等価金融資産残高ジニ係数（総世帯）は0.67で11位です。"
+    }
+  ]
+}

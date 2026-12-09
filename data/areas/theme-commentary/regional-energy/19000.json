@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山梨県の太陽光発電機のある住宅率は2023年に9.7%で、47都道府県中3位と最も上位に入る指標です。一方、産業部門の最終エネルギー消費量は2023年度（暫定値）に14,215.17TJで45位、最終エネルギー消費量は2022年度に67,507TJで45位と、下位に位置します。電力需要量は2023年度に5,725,526MWhで43位です。最終エネルギー消費量は2007年度の83,504TJから2022年度の67,507TJへと低い値になっています。",
+  "faq": [
+    {
+      "question": "山梨県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "山梨県の太陽光発電機のある住宅率は2023年で9.7%で、47都道府県中3位です。県内の指標の中では最も上位にあたります。"
+    },
+    {
+      "question": "山梨県の最終エネルギー消費量は全国で何位？",
+      "answer": "山梨県の最終エネルギー消費量は2022年度に67,507TJで、47都道府県中45位です。2007年度は83,504TJでした。"
+    },
+    {
+      "question": "山梨県の1人当たり最終エネルギー消費量はどのくらい？",
+      "answer": "2022年度の1人当たり最終エネルギー消費量は83.07GJで、47都道府県中39位です。2007年度は95.24GJでした。"
+    },
+    {
+      "question": "山梨県の部門別のエネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）の最終エネルギー消費量は、産業部門が14,215.17TJで45位、業務他部門が11,612.1TJで42位、家庭部門が10,697.08TJで42位です。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山梨県の保育所等利用率（在所児数／定員数）は2020年に76.3%で、47都道府県中46位と全国で2番目に低い水準です。1975年は91%でした。保育所等利用申込者数は2025年4月1日現在1.9万人で42位、保育士の平均年収は2023年に340万円で42位です。一方、保育士1人あたりの在所児数は2020年に9.81人で9位でした。保育所等数は0〜5歳人口10万人あたり706.9所で15位です。",
+  "faq": [
+    {
+      "question": "山梨県の保育所等利用率は全国で何位？",
+      "answer": "山梨県の保育所等利用率（在所児数／定員数）は2020年に76.3%で、47都道府県中46位です。全国で2番目に低い水準にあたります。1975年は91%でした。"
+    },
+    {
+      "question": "山梨県の保育士の平均年収は全国で何位？",
+      "answer": "山梨県の保育士の平均年収は2023年に340万円で、47都道府県中42位です。2020年は333万円でした。"
+    },
+    {
+      "question": "山梨県の保育士1人あたりの在所児数は全国で何位？",
+      "answer": "山梨県の保育所等在所児数は、保育士1人あたり2020年に9.81人で、47都道府県中9位です。2002年は9.2人でした。"
+    },
+    {
+      "question": "山梨県の認定こども園数は全国で何位？",
+      "answer": "山梨県の認定こども園数は、0〜5歳人口10万人あたり2024年に327.7園で、47都道府県中15位です。2015年は70.6園でした。"
+    }
+  ]
+}

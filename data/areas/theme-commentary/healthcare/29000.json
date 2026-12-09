@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "奈良県の医師数は人口10万人あたり286.8人（2022年）で、47都道府県中17位です。1975年の108.5人から増えています。一般病院病床数は人口10万人あたり1,133.6床（2023年）で22位、1人当たり国民医療費は39.2万円（2022年度）で22位です。一方、看護師・准看護師数は人口10万人あたり958.4人（2022年）で35位、病床利用率は73.2%（2023年）で30位と、順位は中位から下位寄りです。",
+  "faq": [
+    {
+      "question": "奈良県の医師数は全国で何位？",
+      "answer": "奈良県の医師数は人口10万人あたり286.8人（2022年）で、47都道府県中17位です。1975年は108.5人でしたので、最新の値はそれより多くなっています。"
+    },
+    {
+      "question": "奈良県の看護師・准看護師数は全国で何位？",
+      "answer": "奈良県の看護師・准看護師数は人口10万人あたり958.4人（2022年）で、47都道府県中35位です。1975年は240.4人でした。"
+    },
+    {
+      "question": "奈良県の1人当たり国民医療費は全国で何位？",
+      "answer": "奈良県の1人当たり国民医療費は39.2万円（2022年度）で、47都道府県中22位です。1999年度の22.1万円から増えています。"
+    },
+    {
+      "question": "奈良県の一般病院の平均在院日数は何日？",
+      "answer": "奈良県の一般病院の平均在院日数は22.7日（2023年）で、47都道府県中21位です。1975年は47.4日でした。"
+    }
+  ]
+}

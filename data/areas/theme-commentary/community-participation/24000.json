@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "voter-turnout-governor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "三重県の都道府県議会議員選挙投票率（2019年）は48.95%で、投票率を比べられる41都道府県中11位です。都道府県知事選挙投票率は46.68%で11都道府県中9位、市区町村長選挙投票率は60.83%で40都道府県中16位でした。図書館登録者数は2020年度に52.7万人で47都道府県中16位です。ボランティア年間行動者率（10歳以上）は2021年に19.3%で24位で、2001年の32.7%より低くなっています。",
+  "faq": [
+    {
+      "question": "三重県のボランティア年間行動者率は全国で何位？",
+      "answer": "2021年の三重県のボランティア年間行動者率（10歳以上）は19.3%で、47都道府県中24位です。2001年は32.7%でした。"
+    },
+    {
+      "question": "三重県の都道府県議会議員選挙の投票率は全国で何位？",
+      "answer": "2019年の三重県の都道府県議会議員選挙投票率は48.95%で、41都道府県中11位です。2007年は56.54%でした。"
+    },
+    {
+      "question": "三重県の図書館登録者数は全国で何位？",
+      "answer": "2020年度の三重県の図書館登録者数は52.7万人で、47都道府県中16位です。2007年度は40.3万人でした。"
+    },
+    {
+      "question": "三重県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "2021年の三重県のまちづくり活動の年間行動者率（10歳以上）は9.7%で、47都道府県中19位です。"
+    }
+  ]
+}

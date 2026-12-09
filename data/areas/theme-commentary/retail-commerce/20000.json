@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "長野県の百貨店・総合スーパー数は2021年に人口10万人あたり1.13店で、47都道府県中10位(最も多い側から数えて)です。2009年は2.64店でした。小売業事業所数は2021年度に1.7万事業所で15位、コンビニ店舗数は2024年度に912店で16位です。小売業の年間商品販売額は2021年度に2.1兆円で16位、従業者数は2021年に11.1万人で16位と、いずれも全国の中位より上に位置しています。",
+  "faq": [
+    {
+      "question": "長野県の小売業事業所数は全国で何位？",
+      "answer": "長野県の小売業事業所数は2021年度に1.7万事業所で、47都道府県中15位です。小売業売場面積は2,650,328m²で16位でした。"
+    },
+    {
+      "question": "長野県の小売業の年間商品販売額は全国で何位？",
+      "answer": "長野県の小売業年間商品販売額は2021年度に2.1兆円で、47都道府県中16位です。小売業従業者数は2021年に11.1万人で、同じく16位でした。"
+    },
+    {
+      "question": "長野県のコンビニ店舗数は全国で何位？",
+      "answer": "長野県のコンビニ店舗数は2024年度に912店で、47都道府県中16位です。2022年度は924店でした。"
+    },
+    {
+      "question": "長野県の商業の1事業所あたり年間商品販売額は全国で何位？",
+      "answer": "長野県の商業の1事業所あたり年間商品販売額は2022年に3億円で、47都道府県中22位です。1975年は7,350万円でした。従業者1人あたりは2022年に4,003万円で19位です。"
+    }
+  ]
+}

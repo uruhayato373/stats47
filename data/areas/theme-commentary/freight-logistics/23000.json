@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "愛知県の海上出入貨物は2023年に200,603,167トンで、集計のある39都道府県中1位、最も多い県です。主要道路実延長(面積あたり)は2023年度に1.07kmで47都道府県中3位、トラック事業者は3,130者で5位でした。航空貨物輸送量は2023年度に5,441,138kgで7位、JR貨物発送量は1,218,255トンで8位です。トラック事業者は1975年度の1,448者から2023年度は3,130者になりました。",
+  "faq": [
+    {
+      "question": "愛知県の海上出入貨物は全国で何位？",
+      "answer": "2023年の海上出入貨物は200,603,167トンで、集計のある39都道府県中1位、最も多い県です。2005年は239,700,842トンでした。"
+    },
+    {
+      "question": "愛知県のトラック事業者は全国で何位？",
+      "answer": "2023年度のトラック事業者は3,130者で、47都道府県中5位です。1975年度は1,448者でした。"
+    },
+    {
+      "question": "愛知県の航空貨物輸送量は全国で何位？",
+      "answer": "2023年度の航空貨物輸送量は5,441,138kgで、47都道府県中7位です。1985年度は7,927,706kgでした。"
+    },
+    {
+      "question": "愛知県のJR貨物発送量は全国で何位？",
+      "answer": "2023年度のJR貨物発送量は1,218,255トンで、47都道府県中8位です。2005年度は1,298,338トンでした。"
+    }
+  ]
+}

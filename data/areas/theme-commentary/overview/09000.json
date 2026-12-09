@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "sex-ratio-total",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "transport-communication-expenditure-ratio-multi-person-households",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "per-capita-prefectural-income-h27",
+      "yearCode": "2021年度"
+    },
+    {
+      "rankingKey": "food-expenditure-ratio-multi-person-households",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "life-expectancy-0-female",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "kindergarten-count-per-100k-3-5",
+      "yearCode": "2024年度"
+    }
+  ],
+  "summary": "栃木県は、乳用牛・めすの飼養頭数合計が2025年に51,400頭で47都道府県中2位、1人当たり県民所得が2021年度に330.7万円で5位と、上位に入る指標があります。2024年の交通・通信費割合は19.3%で4位です。一方、2024年の食料費割合は25.2%で47位、2023年の刑法犯検挙率は29%で46位、2020年の女性の平均余命（0歳時点）は86.89年で45位と、下位に位置する指標もあります。",
+  "faq": [
+    {
+      "question": "栃木県の乳用牛の飼養頭数は全国で何位？",
+      "answer": "栃木県の乳用牛・めすの飼養頭数合計は2025年に51,400頭で、47都道府県中2位です。最も多い順で数えた順位で、全国でも上位に入っています。"
+    },
+    {
+      "question": "栃木県の1人当たり県民所得は全国で何位？",
+      "answer": "栃木県の1人当たり県民所得（H27年基準）は2021年度に330.7万円で、47都道府県中5位です。最も高い順で数えた順位です。"
+    },
+    {
+      "question": "栃木県の刑法犯検挙率は全国で何位？",
+      "answer": "栃木県の刑法犯検挙率は2023年に29%で、47都道府県中46位です。最も高い順で数えると下位に位置しています。"
+    },
+    {
+      "question": "栃木県の女性の平均寿命は全国で何位？",
+      "answer": "栃木県の女性の平均余命（0歳時点・平均寿命）は2020年に86.89年で、47都道府県中45位です。最も長い順で数えると下位に位置しています。"
+    }
+  ]
+}

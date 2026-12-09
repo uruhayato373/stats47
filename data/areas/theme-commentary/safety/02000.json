@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "青森県の安全分野で目立つのは交通事故死者数です。2024年は人口10万人あたり3.7人で、47都道府県中6位（大きい順）でした。1975年の10.7人から減っています。火災死者は2023年に46人で11位、検挙率は2023年に52.9%で13位です。一方、刑法犯認知件数は2023年に人口千人あたり4.07件で34位でした。1975年の8.09件から減っています。",
+  "faq": [
+    {
+      "question": "青森県の交通事故死者数は全国で何位？",
+      "answer": "2024年の青森県の交通事故死者数は人口10万人あたり3.7人で、47都道府県中6位です。大きい順の順位です。1975年は10.7人でした。"
+    },
+    {
+      "question": "青森県の検挙率は全国で何位？",
+      "answer": "2023年の青森県の検挙率は52.9%で、47都道府県中13位です。大きい順の順位です。1975年は79.7%でした。"
+    },
+    {
+      "question": "青森県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の青森県の刑法犯認知件数は人口千人あたり4.07件で、47都道府県中34位です。大きい順の順位です。1975年は8.09件でした。"
+    },
+    {
+      "question": "青森県の火災死者は全国で何位？",
+      "answer": "2023年の青森県の火災死者は46人で、47都道府県中11位です。大きい順の順位です。1975年は33人でした。火災出火件数は人口10万人あたり36.8件で18位です。"
+    }
+  ]
+}

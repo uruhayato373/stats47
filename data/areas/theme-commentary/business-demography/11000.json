@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "埼玉県の2024年度の開業率（雇用保険適用事業所）は4.2%で、47都道府県中6位と上位です。2022年度は4.6%でした。年度内の新規成立事業所数は4,083所で6位、消滅事業所数は3,473所で同じく6位です。2021年の会社・個人経営の企業総数は15万企業等で5位でした。廃業率は3.5%で25位と中位で、2022年度は3.4%でした。",
+  "faq": [
+    {
+      "question": "埼玉県の開業率は全国で何位？",
+      "answer": "埼玉県の2024年度の開業率（雇用保険適用事業所）は4.2%で、47都道府県中6位です。2022年度は4.6%でした。"
+    },
+    {
+      "question": "埼玉県の廃業率は全国で何位？",
+      "answer": "埼玉県の2024年度の廃業率（雇用保険適用事業所）は3.5%で、47都道府県中25位です。2022年度は3.4%でした。"
+    },
+    {
+      "question": "埼玉県の新規成立事業所数と消滅事業所数は？",
+      "answer": "2024年度の年度内の新規成立事業所数は4,083所、消滅事業所数は3,473所で、どちらも47都道府県中6位です。2022年度は新規成立が4,356所、消滅が3,200所でした。"
+    },
+    {
+      "question": "埼玉県の企業数は全国で何位？",
+      "answer": "2021年の会社・個人経営の企業総数は15万企業等で、47都道府県中5位です。常用雇用者0〜4人の企業数は11.5万企業等で、こちらも5位です。"
+    }
+  ]
+}

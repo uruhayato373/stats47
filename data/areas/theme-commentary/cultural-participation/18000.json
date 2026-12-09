@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "福井県は、美術鑑賞の行動者率が2021年に13.8%で47都道府県中3位、クラシック音楽鑑賞の行動者率も4.6%で3位と、鑑賞活動で全国の上位に入っています。一方、女性の休養・くつろぎ時間は一日109分で40位、図書館の館外貸出冊数は2020年度に416万冊で36位です。貸出冊数は2007年度の496万冊から2020年度の416万冊になりました。演芸・演劇・舞踊鑑賞の行動者率は4.8%で24位、絵画・彫刻の制作の行動者率は3%で23位です。",
+  "faq": [
+    {
+      "question": "福井県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "福井県の美術鑑賞の行動者率は2021年に13.8%で、47都道府県中3位です。クラシック音楽鑑賞の行動者率も4.6%で3位となっています。"
+    },
+    {
+      "question": "福井県の図書館の館外貸出冊数は全国で何位？",
+      "answer": "福井県の図書館館外貸出冊数は2020年度に416万冊で、47都道府県中36位です。2007年度は496万冊でしたので、最初の年より少なくなっています。"
+    },
+    {
+      "question": "福井県の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の一日あたりの休養・くつろぎ時間は、男性が119分で20位、女性が109分で40位です。1981年は男性73分、女性78分でした。"
+    },
+    {
+      "question": "福井県の演劇や絵画・彫刻制作の行動者率は全国で何位？",
+      "answer": "2021年の演芸・演劇・舞踊鑑賞の行動者率は4.8%で24位、絵画・彫刻の制作の行動者率は3%で23位です。どちらも47都道府県の中ほどに位置します。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "京都府の女性パートタイム時給は2024年に1,555円で、47都道府県中2位です。都道府県議会議員に占める女性の割合は2024年12月31日現在22.4%で3位、女性の家事時間は2021年に1日平均164分で4位でした。一方、女性労働力人口比率は2020年に44.9%で45位、男性労働力人口比率は58.8%で44位と、下位に位置します。男女間賃金比（女性／男性）は2022年に76.8%で19位で、2021年の77.5%から2022年は76.8%となりました。",
+  "faq": [
+    {
+      "question": "京都府の女性パートタイム時給は全国で何位？",
+      "answer": "京都府の女性パートタイム時給は2024年に1,555円で、47都道府県中2位です。2020年は1,437円でした。"
+    },
+    {
+      "question": "京都府の都道府県議会議員に占める女性の割合は全国で何位？",
+      "answer": "京都府の都道府県議会議員に占める女性の割合は、2024年12月31日現在22.4%で、47都道府県中3位です。都道府県の管理職に占める女性の割合は原則2025年4月1日現在16.9%で16位です。"
+    },
+    {
+      "question": "京都府の女性労働力人口比率は全国で何位？",
+      "answer": "京都府の女性労働力人口比率は2020年に44.9%で、47都道府県中45位です。1975年は45.6%でした。男性は2020年に58.8%で44位で、1975年の81.5%から低くなっています。"
+    },
+    {
+      "question": "京都府の男女の家事時間は全国で何位？",
+      "answer": "京都府の2021年の家事時間は、15歳以上の1日平均で女性が164分で4位、男性が27分で17位です。1991年は女性が178分、男性が9分でした。"
+    }
+  ]
+}

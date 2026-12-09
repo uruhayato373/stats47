@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "神奈川県は、交通事故死者数が人口10万人あたり1.2人で47都道府県中46位と、全国で最も少ない側に入ります。火災出火件数も人口10万人あたり22.2件で45位と少なめです。一方、高齢者事故は2024年に3,796人で4位、検挙率は38.6%で38位でした。刑法犯認知件数は人口千人あたり4.75件で21位です。1975年は人口千人あたり11.17件でした。",
+  "faq": [
+    {
+      "question": "神奈川県の交通事故死者数は全国で何位？",
+      "answer": "2024年の人口10万人あたりの交通事故死者数は1.2人で、47都道府県中46位です。全国で最も少ない側に位置します。1975年は6.3人でした。"
+    },
+    {
+      "question": "神奈川県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の人口千人あたりの刑法犯認知件数は4.75件で、47都道府県中21位です。1975年は11.17件でした。"
+    },
+    {
+      "question": "神奈川県の検挙率は全国で何位？",
+      "answer": "2023年の検挙率は38.6%で、47都道府県中38位です。1975年は56.1%でした。"
+    },
+    {
+      "question": "神奈川県の高齢者事故は全国で何位？",
+      "answer": "2024年の高齢者事故は3,796人で、47都道府県中4位です。最初の年である1986年は1,401人でした。"
+    }
+  ]
+}

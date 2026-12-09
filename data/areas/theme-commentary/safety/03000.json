@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岩手県は、2023年の刑法犯認知件数が人口千人あたり2.46件で、47都道府県中47位と最も少ない県です。1975年は6.84件でした。交通事故発生件数は2024年に人口10万人あたり121.5件で44位、負傷者数は148.5人で43位と、いずれも少ない側にあります。検挙率は2023年に53.7%で12位です。1975年は76.5%でした。交通事故死者数は2024年に人口10万人あたり2.4人で30位、1975年は12.4人でした。",
+  "faq": [
+    {
+      "question": "岩手県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の刑法犯認知件数は人口千人あたり2.46件で、47都道府県中47位です。最も少ない順位にあたります。1975年は6.84件でした。"
+    },
+    {
+      "question": "岩手県の検挙率は全国で何位？",
+      "answer": "2023年の検挙率は53.7%で、47都道府県中12位です。1975年は76.5%でした。"
+    },
+    {
+      "question": "岩手県の交通事故は全国で何位？",
+      "answer": "2024年の人口10万人あたりの交通事故発生件数は121.5件で44位、負傷者数は148.5人で43位です。死者数は2.4人で30位です。"
+    },
+    {
+      "question": "岩手県の火災出火件数と火災死者は全国で何位？",
+      "answer": "2023年の火災出火件数は人口10万人あたり32.9件で26位です。火災死者は34人で18位です。1975年の火災死者は24人でした。"
+    }
+  ]
+}

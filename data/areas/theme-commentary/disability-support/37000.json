@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "香川県で順位が高めなのは精神及び行動の障害の受療率です。2023年度の外来は人口10万人あたり258人で47都道府県中11位、入院は239人で13位です。身体障害者手帳交付数は2023年度に人口千人あたり42人で24位で、1975年度の29.8人から42人になりました。障害者就職率（ハローワーク）は2024年度に45.7%で27位で、2019年度は46.9%でした。知的障害者援護施設在所者数は2011年に人口10万人あたり34人で34位です。",
+  "faq": [
+    {
+      "question": "香川県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の外来は人口10万人あたり258人で47都道府県中11位、入院は239人で13位です。どちらも全国の中で上位にあたります。"
+    },
+    {
+      "question": "香川県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の交付数は人口千人あたり42人で、47都道府県中24位です。1975年度は29.8人でした。"
+    },
+    {
+      "question": "香川県の障害者就職率は全国で何位？",
+      "answer": "ハローワークを通じた障害者就職率は2024年度に45.7%で、47都道府県中27位です。2019年度は46.9%でした。"
+    },
+    {
+      "question": "香川県の知的障害者援護施設は全国で何位？",
+      "answer": "2011年の施設数は人口100万人あたり9.1所で28位、定員数は人口10万人あたり37.8人で30位、在所者数は34人で34位です。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "鳥取県で目立つのは、育児をしている人の就業率が2022年に93.4%で、47都道府県中最も高い1位であることです。一方、2025年4月1日現在の保育所等利用申込者数は1.5万人で、47都道府県中47位と最も少なくなっています。保育所等数は0～5歳人口10万人当たり739.2所で13位、保育所等利用率（在所児数／定員数）は88.1%で37位です。1975年の利用率は93.1%でした。保育士の平均年収は2023年に358万円で33位です。",
+  "faq": [
+    {
+      "question": "鳥取県の育児をしている人の就業率は全国で何位？",
+      "answer": "鳥取県の育児をしている人の就業率は2022年に93.4%で、47都道府県中1位です。全国で最も高い値になっています。"
+    },
+    {
+      "question": "鳥取県の保育所等数は全国で何位？",
+      "answer": "2020年の鳥取県の保育所等数は、0～5歳人口10万人当たり739.2所で、47都道府県中13位です。1975年は369.3所でした。"
+    },
+    {
+      "question": "鳥取県の保育所等利用率は全国で何位？",
+      "answer": "2020年の鳥取県の保育所等利用率（在所児数／定員数）は88.1%で、47都道府県中37位です。1975年は93.1%でした。"
+    },
+    {
+      "question": "鳥取県の保育士の平均年収はいくら？",
+      "answer": "鳥取県の保育士の平均年収は2023年に358万円で、47都道府県中33位です。2020年は355万円でした。"
+    }
+  ]
+}

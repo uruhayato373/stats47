@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "静岡県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。SS汚濁負荷量は2019年度に66,034.2kg/日で5位、COD汚濁負荷量は71,096.7kg/日で7位と、水環境の負荷量は上位に入っています。一方、下水道処理人口普及率は2023年度に66%で、30位です。公害苦情受付件数は人口10万人当たり43.5件で、14位でした。",
+  "faq": [
+    {
+      "question": "静岡県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "静岡県の一般局のPM2.5環境基準達成率は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。達成局数は32局で、9位です。"
+    },
+    {
+      "question": "静岡県のCOD汚濁負荷量は全国で何位？",
+      "answer": "静岡県のCOD汚濁負荷量は2019年度に71,096.7kg/日で、47都道府県中7位です。2011年度は77,037.5kg/日でした。"
+    },
+    {
+      "question": "静岡県の下水道処理人口普及率は全国で何位？",
+      "answer": "静岡県の下水道処理人口普及率は2023年度に66%で、47都道府県中30位です。"
+    },
+    {
+      "question": "静岡県の公害苦情受付件数は全国で何位？",
+      "answer": "静岡県の公害苦情受付件数は2023年度に人口10万人当たり43.5件で、47都道府県中14位です。1975年度は51.9件でした。"
+    }
+  ]
+}

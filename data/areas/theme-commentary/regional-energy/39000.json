@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "高知県の最終エネルギー消費量は2022年度に64,610TJで、47都道府県中46位と、最も少ない側に入ります。2007年度は88,411TJでした。電力需要量も2023年度は3,753,874MWhで46位です。業務他部門と家庭部門の最終エネルギー消費量は、2023年度（暫定値）にそれぞれ9,127.36TJ、7,731.67TJで、どちらも46位です。一方、1人当たり最終エネルギー消費量は2022年度に94.33GJで33位、太陽光発電機のある住宅率は2023年に6.1%で28位と、中位に位置します。",
+  "faq": [
+    {
+      "question": "高知県の最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の最終エネルギー消費量は64,610TJで、47都道府県中46位です。全国でも少ない側にあたります。2007年度は88,411TJでした。"
+    },
+    {
+      "question": "高知県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の1人当たり最終エネルギー消費量は94.33GJで、47都道府県中33位です。2007年度は112.95GJでした。"
+    },
+    {
+      "question": "高知県の電力需要量は全国で何位？",
+      "answer": "2023年度の電力需要量は3,753,874MWhで、47都道府県中46位です。2016年度は4,288,676MWhでした。"
+    },
+    {
+      "question": "高知県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "2023年の太陽光発電機のある住宅率は6.1%で、47都道府県中28位です。全国の中位に当たります。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "鳥取県のバス事業者数は2013年度で27社と、47都道府県中47位で最も少ない水準です。1975年度は4社でした。鉄道駅数は2024年に78駅で45位、自家用車通勤・通学者数は2020年に19.6万人で46位と、いずれも下位です。一方、空港数は2007年に2か所で8位と上位に入ります。乗合バスで通勤・通学する人は2020年に2,826人で42位で、2010年の3,057人から減っています。",
+  "faq": [
+    {
+      "question": "鳥取県の鉄道駅数は全国で何位？",
+      "answer": "鳥取県の鉄道駅数は2024年に78駅で、47都道府県中45位です。全国の中でも少ない側に位置しています。"
+    },
+    {
+      "question": "鳥取県のバス事業者数は全国で何位？",
+      "answer": "鳥取県のバス事業者数は2013年度に27社で、47都道府県中47位、つまり最も少ない順位です。1975年度は4社でした。"
+    },
+    {
+      "question": "鳥取県の乗合バス通勤・通学者数は増えていますか？",
+      "answer": "乗合バスで通勤・通学する人は、2010年の3,057人から2020年の2,826人へと減っています。2020年の順位は47都道府県中42位です。"
+    },
+    {
+      "question": "鳥取県の空港数や道の駅数は全国で何位？",
+      "answer": "空港数は2007年に2か所で47都道府県中8位です。道の駅数は2026年に17か所で、47都道府県中37位です。"
+    }
+  ]
+}

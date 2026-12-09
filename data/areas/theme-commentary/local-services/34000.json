@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "広島県の映像・音声・文字情報制作業は、2020年（2021年調査）の企業売上高が502億円で、47都道府県中7位と最も上位です。従業者数は2021年に2,563人で10位、事業所数は301事業所で12位でした。洗濯・理容・美容・浴場業は、従業者数が2021年に2.4万人で11位、事業所数が7,848事業所で13位です。飲食店数は2006年に人口千人あたり5.82店で14位で、1975年の5.11店から数値が上がっています。",
+  "faq": [
+    {
+      "question": "広島県の映像・音声・文字情報制作業の企業売上高は全国で何位？",
+      "answer": "広島県の映像・音声・文字情報制作業の企業売上高は、2020年（2021年調査）で502億円です。47都道府県中7位で、この分野の指標の中で最も上位にあります。"
+    },
+    {
+      "question": "広島県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "広島県の洗濯・理容・美容・浴場業の事業所数は、2021年に7,848事業所で、47都道府県中13位です。従業者数は2.4万人で11位でした。"
+    },
+    {
+      "question": "広島県の飲食店数は人口に対して多いの？",
+      "answer": "2006年の広島県の飲食店数は人口千人あたり5.82店で、47都道府県中14位です。1975年は人口千人あたり5.11店でした。"
+    },
+    {
+      "question": "広島県の映像・音声・文字情報制作業の従業者数は全国で何位？",
+      "answer": "広島県の映像・音声・文字情報制作業の従業者数は、2021年に2,563人で、47都道府県中10位です。事業所数は301事業所で12位でした。"
+    }
+  ]
+}

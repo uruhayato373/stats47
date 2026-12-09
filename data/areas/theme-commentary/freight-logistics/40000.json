@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "福岡県の物流と貨物輸送では、航空貨物輸送量が2023年度に67,406,833kgで47都道府県中4位と上位です。海上出入貨物は2023年に168,891,109トンで39都道府県中5位、主要道路実延長(面積あたり)は2023年度に0.94kmで5位でした。トラック事業者は2023年度に2,489者で8位です。JR貨物発送量は2023年度に981,747トンで9位ですが、2005年度の1,311,869トンより少なくなっています。",
+  "faq": [
+    {
+      "question": "福岡県の航空貨物輸送量は全国で何位？",
+      "answer": "福岡県の航空貨物輸送量は2023年度に67,406,833kgで、47都道府県中4位です。1985年度は54,862,757kgでした。"
+    },
+    {
+      "question": "福岡県の海上出入貨物は全国で何位？",
+      "answer": "福岡県の海上出入貨物は2023年に168,891,109トンで、39都道府県中5位です。2005年は171,374,951トンでした。"
+    },
+    {
+      "question": "福岡県のトラック事業者数は全国で何位？",
+      "answer": "福岡県のトラック事業者は2023年度に2,489者で、47都道府県中8位です。1975年度は1,296者でした。"
+    },
+    {
+      "question": "福岡県のJR貨物発送量は増えている？減っている？",
+      "answer": "福岡県のJR貨物発送量は、2005年度の1,311,869トンから、2023年度は981,747トンになりました。2023年度の順位は47都道府県中9位です。"
+    }
+  ]
+}

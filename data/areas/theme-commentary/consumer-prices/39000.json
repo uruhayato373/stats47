@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "高知県の物価を全国を100とした指数で見ると、2025年の家賃除く総合は100.8で47都道府県中7位と上位です。食料は101.4で13位、住居は94.8で16位でした。総合は99.9で11位です。家賃除く総合は2013年の100.1から2025年は100.8になり、総合は2013年の99.2から2025年は99.9になりました。食料は2013年の101.8から2025年は101.4になっています。",
+  "faq": [
+    {
+      "question": "高知県の物価（総合）は全国で何位？",
+      "answer": "2025年の高知県の総合は全国を100として99.9で、47都道府県中11位です。2013年は99.2でした。"
+    },
+    {
+      "question": "高知県の家賃を除いた物価は全国で何位？",
+      "answer": "2025年の高知県の家賃除く総合は全国を100として100.8で、47都道府県中7位です。2013年は100.1でした。"
+    },
+    {
+      "question": "高知県の食料の物価は全国と比べてどうですか？",
+      "answer": "2025年の高知県の食料は全国を100として101.4で、47都道府県中13位です。2013年の101.8から2025年は101.4になっています。"
+    },
+    {
+      "question": "高知県の住居の物価は全国で何位？",
+      "answer": "2025年の高知県の住居は全国を100として94.8で、47都道府県中16位です。2013年は89.9でした。"
+    }
+  ]
+}

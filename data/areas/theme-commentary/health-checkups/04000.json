@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "宮城県の特定健診受診者のメタボ該当割合は2024年度で19.65%で、47都道府県中4位と、最も高い方から数えて上位です。女性の野菜摂取量（年齢調整）は2024年10〜11月で1日293gと3位に入っています。特定健診受診率は65.12%で9位です。一方、特定保健指導実施率は30.01%で23位、男性の野菜摂取量（年齢調整）は271g/日で23位でした。",
+  "faq": [
+    {
+      "question": "宮城県の特定健診受診率は全国で何位？",
+      "answer": "宮城県の特定健診受診率（県別推計対象者が分母）は2024年度で65.12%です。47都道府県中9位で、高い方から数えて上位に入ります。"
+    },
+    {
+      "question": "宮城県のメタボ該当割合は全国で何位？",
+      "answer": "宮城県の特定健診受診者のメタボ該当割合は2024年度で19.65%です。47都道府県中4位で、割合が高い方から数えて上位にあたります。"
+    },
+    {
+      "question": "宮城県の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の年齢調整した野菜摂取量は、女性が1日293gで47都道府県中3位、男性が1日271gで23位です。"
+    },
+    {
+      "question": "宮城県の歯科健診受診延人員は増えている？",
+      "answer": "宮城県の歯科健診受診延人員は人口千人あたり、2021年度が26.7人、2023年度が24.9人でした。2023年度は47都道府県中15位です。"
+    }
+  ]
+}

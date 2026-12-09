@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "秋田県の実質可処分所得は2024年に43.7万円で、47都道府県中45位と下位です。家賃差引後の参考月額も2024年は43.1万円で44位にとどまります。平均貯蓄率は2024年に31.1%で39位です。一方、可処分所得は2025年に54.3万円で18位と中位で、1975年の22.2万円から増えています。実収入（勤労者世帯・1世帯当たり月額）は2025年に66.3万円で19位です。",
+  "faq": [
+    {
+      "question": "秋田県の実質可処分所得は全国で何位？",
+      "answer": "秋田県の実質可処分所得は2024年に43.7万円で、47都道府県中45位です。2013年は38.1万円でした。全国では下位に位置しています。"
+    },
+    {
+      "question": "秋田県の可処分所得は全国で何位？",
+      "answer": "秋田県の可処分所得は2025年に54.3万円で、47都道府県中18位です。1975年は22.2万円でした。実質可処分所得に比べると順位は高い位置にあります。"
+    },
+    {
+      "question": "秋田県の平均貯蓄率は全国で何位？",
+      "answer": "秋田県の平均貯蓄率は2024年に31.1%で、47都道府県中39位です。1975年は15.7%でした。全国では下位に近い順位です。"
+    },
+    {
+      "question": "秋田県の消費支出は全国で何位？",
+      "answer": "秋田県の消費支出（全費目）は2024年に27.7万円で、47都道府県中36位です。2019年は26万円でした。"
+    }
+  ]
+}

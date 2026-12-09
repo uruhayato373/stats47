@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "natural-environment",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "natural-environment-conservation-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nature-park-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "national-quasi-national-park-visits",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "長野県は、森林面積が2019年に1,021,559haで、47都道府県中3位と全国で最も広い部類に入ります。自然公園面積も2024年度に278,582haで3位です。国立・国定公園の年間延べ利用者数は2024年（暦年）に3,587万人で4位でした。林野面積割合は2019年に75.3%で9位です。自然環境保全地域面積は2024年度に790.42haで21位となっています。",
+  "faq": [
+    {
+      "question": "長野県の森林面積は全国で何位？",
+      "answer": "長野県の森林面積は2019年に1,021,559haで、47都道府県中3位です。1980年は1,022,918haでした。"
+    },
+    {
+      "question": "長野県の自然公園面積は全国で何位？",
+      "answer": "長野県の自然公園面積は2024年度に278,582haで、47都道府県中3位です。1975年度は276,073haでした。"
+    },
+    {
+      "question": "長野県の国立・国定公園の利用者数は全国で何位？",
+      "answer": "長野県の国立・国定公園の年間延べ利用者数は2024年（暦年）に3,587万人で、47都道府県中4位です。"
+    },
+    {
+      "question": "長野県の林野面積割合は全国で何位？",
+      "answer": "長野県の林野面積割合は2019年に75.3%で、47都道府県中9位です。1980年も75.3%でした。"
+    }
+  ]
+}

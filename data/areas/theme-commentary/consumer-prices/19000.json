@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "山梨県の2025年の物価水準は、総合が97.7(全国=100)で47都道府県中37位です。食料は98(全国=100)で38位、家賃を除く総合は98.3(全国=100)で38位と、いずれも全国の中では低いほうに位置します。住居は94.5(全国=100)で18位、光熱・水道は101.2(全国=100)で26位でした。総合は2013年の98.5(全国=100)から2025年の97.7(全国=100)になりました。",
+  "faq": [
+    {
+      "question": "山梨県の物価(総合)は全国で何位？",
+      "answer": "2025年の山梨県の総合は97.7(全国=100)で、47都道府県中37位です。2013年は98.5(全国=100)でした。"
+    },
+    {
+      "question": "山梨県の食料の物価は全国で何位？",
+      "answer": "2025年の山梨県の食料は98(全国=100)で、47都道府県中38位です。2013年は99.6(全国=100)でした。"
+    },
+    {
+      "question": "山梨県の住居や光熱・水道の物価は全国でどのくらい？",
+      "answer": "2025年の山梨県の住居は94.5(全国=100)で18位、光熱・水道は101.2(全国=100)で26位です。光熱・水道は2013年の96.9(全国=100)から2025年の101.2(全国=100)になりました。"
+    },
+    {
+      "question": "山梨県の家賃を除く総合は全国で何位？",
+      "answer": "2025年の山梨県の家賃を除く総合は98.3(全国=100)で、47都道府県中38位です。2013年は99.1(全国=100)でした。"
+    }
+  ]
+}

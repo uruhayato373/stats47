@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮城県の老人ホーム定員数は65歳以上人口千人あたり32人で47都道府県中40位、在所者数も同じく千人あたり28.7人で40位と、全国では少ない側です。65歳以上の一人暮らしの割合は15.2%で37位です。一方、要支援・要介護認定者数は2024年度末に13万人で15位、介護保険給付費用額は2023年度に1,939億円で16位と中位より上にあります。給付費用額は2000年度の535億円から増えています。",
+  "faq": [
+    {
+      "question": "宮城県の老人ホーム定員数は全国で何位？",
+      "answer": "2023年の宮城県の老人ホーム定員数は、65歳以上人口千人あたり32人で、47都道府県中40位です。2000年の16人から増えていますが、全国では少ない側にあります。"
+    },
+    {
+      "question": "宮城県の要支援・要介護認定者数は全国で何位？",
+      "answer": "2024年度末（2025年3月31日）の宮城県の要支援・要介護認定者数は13万人で、47都道府県中15位です。全国では多い側に入ります。"
+    },
+    {
+      "question": "宮城県の介護保険給付費用額はどのくらい？",
+      "answer": "2023年度の宮城県の介護保険給付費用額は1,939億円で、47都道府県中16位です。2000年度は535億円でした。"
+    },
+    {
+      "question": "宮城県の介護職員の平均年収は全国で何位？",
+      "answer": "2023年の宮城県の介護職員の平均年収は364万円で、47都道府県中22位です。2020年は317万円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "福岡県は、男性の歩数（20〜64歳・年齢調整）が2024年10〜11月調査で1日9,330歩と全国5位で、女性も7,605歩で7位です。スポーツ年間行動者率（10歳以上）は2021年に67%で7位ですが、1996年の74.9%よりは低くなっています。小学校と中学校の体育館設置箇所数はどちらも9位です。一方、社会体育施設数は人口100万人当たり250.6施設で39位にとどまります。小学5年女子の体力合計点は53.61点で35位です。",
+  "faq": [
+    {
+      "question": "福岡県のスポーツ年間行動者率は全国で何位？",
+      "answer": "2021年の福岡県のスポーツ年間行動者率（10歳以上）は67%で、47都道府県中7位です。1996年は74.9%でした。"
+    },
+    {
+      "question": "福岡県の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の20〜64歳（年齢調整）で、男性は1日9,330歩で47都道府県中5位、女性は7,605歩で7位です。"
+    },
+    {
+      "question": "福岡県の社会体育施設数は全国で何位？",
+      "answer": "2021年の社会体育施設数は人口100万人当たり250.6施設で、47都道府県中39位です。1978年は92.4施設でした。"
+    },
+    {
+      "question": "福岡県の小学5年生の体力合計点は全国で何位？",
+      "answer": "2025年度の小学5年男子の体力合計点は53.2点で47都道府県中20位、女子は53.61点で35位です。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "宮崎県の図書館館外貸出冊数は2020年度に290万冊で、47都道府県中46位と全国で最も少ない側にあります。2007年度は324万冊でした。都道府県議会議員選挙投票率は2019年に39.76%で、41都道府県中35位です。2007年は55.38%でした。一方、市区町村長選挙投票率は2019年に62.72%で、40都道府県中14位と上位です。ボランティア年間行動者率（10歳以上）は2021年に20.1%で19位、2001年は33.3%でした。",
+  "faq": [
+    {
+      "question": "宮崎県の図書館館外貸出冊数は全国で何位？",
+      "answer": "宮崎県の図書館館外貸出冊数は2020年度に290万冊で、47都道府県中46位です。全国で最も少ない側にあたります。2007年度は324万冊でした。"
+    },
+    {
+      "question": "宮崎県の市区町村長選挙の投票率は全国で何位？",
+      "answer": "宮崎県の市区町村長選挙投票率は2019年に62.72%で、40都道府県中14位です。2007年は69.03%でした。"
+    },
+    {
+      "question": "宮崎県の都道府県議会議員選挙の投票率は何位？",
+      "answer": "宮崎県の都道府県議会議員選挙投票率は2019年に39.76%で、41都道府県中35位です。2007年は55.38%でした。"
+    },
+    {
+      "question": "宮崎県のボランティア活動をする人の割合は全国で何位？",
+      "answer": "宮崎県のボランティア年間行動者率（10歳以上）は2021年に20.1%で、47都道府県中19位です。2001年は33.3%でした。"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "栃木県の2025年の物価は、総合が全国を100として97.3で、47都道府県中43位です。家賃を除く総合は97.6で44位と、こちらも低い側に入ります。住居は86.4で39位です。食料は98.2で34位、光熱・水道は101.9で25位でした。総合は2013年の98.5から2025年の97.3へ、家賃除く総合は2013年の99から97.6へと、いずれも全国平均との開きが大きくなっています。",
+  "faq": [
+    {
+      "question": "栃木県の物価（総合）は全国で何位？",
+      "answer": "2025年の栃木県の総合は全国を100として97.3で、47都道府県中43位です。大きい順に並べた順位なので、物価水準は全国の中で低い側にあります。"
+    },
+    {
+      "question": "栃木県の家賃を除く物価は全国で何位？",
+      "answer": "2025年の家賃除く総合は全国を100として97.6で、47都道府県中44位です。2013年は99でした。"
+    },
+    {
+      "question": "栃木県の住居の物価は全国で何位？",
+      "answer": "2025年の住居は全国を100として86.4で、47都道府県中39位です。2013年の90.9から下がっています。"
+    },
+    {
+      "question": "栃木県の食料や光熱・水道の物価は全国で何位？",
+      "answer": "2025年の食料は全国を100として98.2で34位、光熱・水道は101.9で25位です。光熱・水道は全国平均の100を上回っています。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "広島県の農業産出額は2024年で1,540億円、47都道府県中24位です。1975年は1,398億円でした。農家数は2019年に45,335戸で16位と比較的上位にあり、1975年の137,600戸から減っています。耕地面積は2024年度に50,500haで27位、1975年度の89,800haより少なくなりました。農業就業者1人当たり農業産出額は2018年に313万円で26位で、1989年の145万円から上がっています。",
+  "faq": [
+    {
+      "question": "広島県の農業産出額は全国で何位？",
+      "answer": "広島県の農業産出額は2024年で1,540億円で、47都道府県中24位です。1975年は1,398億円でした。"
+    },
+    {
+      "question": "広島県の農家数は全国で何位？",
+      "answer": "広島県の農家数は2019年で45,335戸、47都道府県中16位です。1975年の137,600戸と比べると少なくなっています。"
+    },
+    {
+      "question": "広島県の生乳生産量は全国で何位？",
+      "answer": "広島県の年間生乳生産量は2025年（確報）で46,270tで、47都道府県中24位です。乳用牛の飼養頭数は2025年に7,810頭で23位です。"
+    },
+    {
+      "question": "広島県の耕地面積はどれくらい？",
+      "answer": "広島県の耕地面積は2024年度で50,500haで、47都道府県中27位です。1975年度は89,800haでした。"
+    }
+  ]
+}

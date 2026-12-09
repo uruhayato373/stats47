@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "愛媛県の物価を全国=100として見ると、2025年の住居は86.5で47都道府県中38位となり、全国より低い水準です。一方、光熱・水道は106で12位と上位です。家賃を除く総合は100で15位、食料は100.7で20位でした。総合は99.2で20位です。住居は2013年の81.7から86.5へ、光熱・水道は2013年の101.3から106へと、いずれも2013年より高くなっています。",
+  "faq": [
+    {
+      "question": "愛媛県の物価（総合）は全国で何位？",
+      "answer": "2025年の愛媛県の総合は99.2（全国=100）で、47都道府県中20位です。2013年は97.6でした。"
+    },
+    {
+      "question": "愛媛県の住居の物価は全国で何位？",
+      "answer": "2025年の愛媛県の住居は86.5（全国=100）で、47都道府県中38位です。2013年の81.7から高くなっています。"
+    },
+    {
+      "question": "愛媛県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の愛媛県の光熱・水道は106（全国=100）で、47都道府県中12位です。2013年は101.3でした。"
+    },
+    {
+      "question": "愛媛県の食料の物価は全国と比べてどうですか？",
+      "answer": "2025年の愛媛県の食料は100.7（全国=100）で、47都道府県中20位です。2013年の99.7から100.7になりました。"
+    }
+  ]
+}

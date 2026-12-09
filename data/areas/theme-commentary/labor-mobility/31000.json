@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "鳥取県の有効求人倍率は2022年度に1.61倍で、47都道府県中8位と最も高い側に入ります。一方、2022年の転職率は3.5%で43位、離職率は3.3%で42位、就業異動率は6.7%で41位、テレワーク率は7.8%で41位と、人の動きや働き方に関する指標は低い側に位置します。転職率は1977年の2.9%から3.5%に、離職率は1977年の2.9%から3.3%になりました。2024年の男性の月間平均実労働時間は177時間で11位です。",
+  "faq": [
+    {
+      "question": "鳥取県の有効求人倍率は全国で何位？",
+      "answer": "鳥取県の2022年度の有効求人倍率は1.61倍で、47都道府県中8位です。大きい順に並べた順位で、上位に入ります。1975年度は0.66倍でした。"
+    },
+    {
+      "question": "鳥取県の転職率・離職率は全国で何位？",
+      "answer": "2022年の転職率は3.5%で47都道府県中43位、離職率は3.3%で42位です。いずれも低い側に位置します。1977年はどちらも2.9%でした。"
+    },
+    {
+      "question": "鳥取県のテレワーク率は全国で何位？",
+      "answer": "鳥取県の2022年のテレワーク率は7.8%で、47都道府県中41位です。全国では低い側に位置します。"
+    },
+    {
+      "question": "鳥取県の失業率は全国で何位？",
+      "answer": "鳥取県の2020年の失業率は3.5%で、47都道府県中34位です。1975年は1.8%でした。"
+    }
+  ]
+}

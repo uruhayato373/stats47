@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "京都府の女性（20〜64歳・年齢調整）の歩数は2024年10〜11月調査で7,750歩/日となり、47都道府県中2位で最も上位に近い水準です。スポーツ年間行動者率（10歳以上）も2021年に67%で7位でしたが、1996年の76.1%からは低くなっています。一方、小学5年女子の体力合計点は2025年度に52.75点で44位、社会体育施設数は人口100万人当たり249.1施設で40位でした。男性の歩数は7,896歩/日で38位です。",
+  "faq": [
+    {
+      "question": "京都府の女性の歩数は全国で何位？",
+      "answer": "京都府の女性（20〜64歳・年齢調整）の歩数は、2024年10〜11月調査で7,750歩/日です。47都道府県中2位で、全国でも上位にあたります。"
+    },
+    {
+      "question": "京都府のスポーツ年間行動者率は全国で何位？",
+      "answer": "京都府のスポーツ年間行動者率（10歳以上）は2021年に67%で、47都道府県中7位でした。1996年は76.1%でした。"
+    },
+    {
+      "question": "京都府の社会体育施設数は全国で何位？",
+      "answer": "京都府の社会体育施設数は、2021年に人口100万人当たり249.1施設で、47都道府県中40位です。1978年は62.1施設でした。"
+    },
+    {
+      "question": "京都府の小学5年生の体力合計点は全国で何位？",
+      "answer": "2025年度の京都府の小学5年男子の体力合計点は52.67点で34位、女子は52.75点で44位です。いずれも47都道府県中の順位です。"
+    }
+  ]
+}

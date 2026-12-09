@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "滋賀県の安全に関する指標では、火災死者が2023年に8人で47都道府県中45位と、最も少ない側に近い位置にあります。交通事故死者数も2024年は人口10万人あたり2人で38位、火災出火件数は2023年に人口10万人あたり27.9件で37位でした。一方、刑法犯認知件数は2023年に人口千人あたり5.52件で15位です。1975年は10.08件でした。検挙率は2023年に47.2%で23位、1975年は63%でした。",
+  "faq": [
+    {
+      "question": "滋賀県の火災死者は全国で何位？",
+      "answer": "滋賀県の火災死者は2023年に8人で、47都道府県中45位です。順位は大きい順で、全国で最も少ない側に近い位置にあります。1975年は17人でした。"
+    },
+    {
+      "question": "滋賀県の交通事故死者数は全国で何位？",
+      "answer": "滋賀県の交通事故死者数は2024年に人口10万人あたり2人で、47都道府県中38位です。1975年は人口10万人あたり14.4人でした。"
+    },
+    {
+      "question": "滋賀県の刑法犯認知件数は全国で何位？",
+      "answer": "滋賀県の刑法犯認知件数は2023年に人口千人あたり5.52件で、47都道府県中15位です。1975年は人口千人あたり10.08件でした。"
+    },
+    {
+      "question": "滋賀県の検挙率は全国で何位？",
+      "answer": "滋賀県の検挙率は2023年に47.2%で、47都道府県中23位です。1975年は63%でした。"
+    }
+  ]
+}

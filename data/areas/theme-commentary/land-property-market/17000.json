@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "石川県で順位が目立つのは、標準価格変動率（工業地）です。2024年は-0.2%で、47都道府県中43位と下位にあります。1976年は1.3%でした。民営家賃（3.3㎡あたり月額）は2024年に3,708円で39位、1975年の987円から上がっています。一方、住宅地の公示価格中央値（100〜300㎡未満）は2025年1月1日時点で58,500円/m²の15位、住宅地の取引価格標本数は2025年中に744件の16位です。住宅地地価変動率は2024年に-0.3%で25位でした。",
+  "faq": [
+    {
+      "question": "石川県の住宅地の公示価格は全国で何位？",
+      "answer": "100〜300㎡未満の住宅地の公示価格中央値は、2025年1月1日時点で58,500円/m²です。47都道府県中15位で、上位にあたります。"
+    },
+    {
+      "question": "石川県の民営家賃は全国で何位？",
+      "answer": "2024年の民営家賃（3.3㎡あたり月額）は3,708円で、47都道府県中39位です。1975年は987円でした。"
+    },
+    {
+      "question": "石川県の工業地の地価変動率は全国で何位？",
+      "answer": "2024年の標準価格変動率（工業地）は-0.2%で、47都道府県中43位と下位です。1976年は1.3%でした。"
+    },
+    {
+      "question": "石川県の住宅地の取引件数と単価は全国でどのくらい？",
+      "answer": "2025年中の住宅地の取引価格標本数は744件で16位です。100〜300㎡未満の取引単価中央値は51,500円/m²で、18位でした。"
+    }
+  ]
+}

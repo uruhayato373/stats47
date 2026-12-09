@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "長野県の負債現在高（県庁所在市）は2025年に430万円で、47都道府県中43位と、少ないほうから数えて上位です。住宅・土地のための負債も394万円で42位でした。一方、預貯金が金融資産に占める割合は2019年に67.5%で9位、貯蓄現在高（県庁所在市）は2025年に2,232万円で10位と高い水準です。貯蓄現在高は2002年の1,886万円から増え、負債現在高は2002年の532万円から減りました。",
+  "faq": [
+    {
+      "question": "長野県の貯蓄現在高は全国で何位？",
+      "answer": "長野県の貯蓄現在高（県庁所在市）は2025年に2,232万円で、47都道府県中10位です。2002年は1,886万円でした。"
+    },
+    {
+      "question": "長野県の負債現在高は全国で何位？",
+      "answer": "長野県の負債現在高（県庁所在市）は2025年に430万円で、47都道府県中43位と、全国でも少ないほうです。2002年は532万円でした。"
+    },
+    {
+      "question": "長野県の預貯金が金融資産に占める割合は全国で何位？",
+      "answer": "長野県の預貯金が金融資産に占める割合は2019年に67.5%で、47都道府県中9位です。預貯金の比重が高い県の一つです。"
+    },
+    {
+      "question": "長野県の平均貯蓄率（勤労者世帯）は全国で何位？",
+      "answer": "長野県の勤労者世帯の平均貯蓄率は2024年に37.5%で、47都道府県中18位です。1975年は18.4%でした。"
+    }
+  ]
+}

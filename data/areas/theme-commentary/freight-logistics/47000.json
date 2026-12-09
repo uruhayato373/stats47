@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "沖縄県の物流は、空と海の輸送に特徴があります。航空貨物輸送量は2023年度に89,097,666kgで、47都道府県中2位です。1985年度の39,437,541kgから増えました。空港数も2007年時点で13か所あり、47都道府県中2位です。一方、JR貨物発送量は2023年度に0トンで、47都道府県中47位です。2005年度も0トンでした。港湾の対象港数は2025年に32港で、47都道府県中7位です。",
+  "faq": [
+    {
+      "question": "沖縄県の航空貨物輸送量は全国で何位？",
+      "answer": "沖縄県の航空貨物輸送量は2023年度に89,097,666kgで、47都道府県中2位です。1985年度は39,437,541kgで、最新の値はそれより多くなっています。"
+    },
+    {
+      "question": "沖縄県のJR貨物発送量は全国で何位？",
+      "answer": "沖縄県のJR貨物発送量は2023年度に0トンで、47都道府県中47位で、最も少ない順位です。最初の年の2005年度も0トンでした。"
+    },
+    {
+      "question": "沖縄県の空港数や港湾の数は全国で何位？",
+      "answer": "空港数は2007年に13か所で、47都道府県中2位です。港湾の対象港数は2025年に32港で、47都道府県中7位です。"
+    },
+    {
+      "question": "沖縄県の海上出入貨物は全国で何位？",
+      "answer": "沖縄県の海上出入貨物は2023年に34,052,469トンで、39都道府県中21位です。2005年は27,772,933トンで、最新の値のほうが多くなっています。"
+    }
+  ]
+}

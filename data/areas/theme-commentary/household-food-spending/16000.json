@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "富山県の食卓と家計では、消費支出総額が2025年に414万円で47都道府県中5位、食料費が121万円で6位、菓子類の支出額が12万円で6位と、上位に並びます。外食の支出額は19.7万円で15位です。一方、エンゲル係数は29.2%で34位、牛肉の購入量は4,898gで32位です。食料費は2000年の105万円から121万円へ、菓子類の支出額は8.3万円から12万円へ増えました。",
+  "faq": [
+    {
+      "question": "富山県の食料費は全国で何位？",
+      "answer": "富山県の食料費は2025年に121万円で、47都道府県中6位です。2000年は105万円でした。順位は上位にあります。"
+    },
+    {
+      "question": "富山県の菓子類の支出額は全国で何位？",
+      "answer": "富山県の菓子類の支出額は2025年に12万円で、47都道府県中6位です。2000年の8.3万円から増えています。"
+    },
+    {
+      "question": "富山県のエンゲル係数は全国で何位？",
+      "answer": "富山県のエンゲル係数は2025年に29.2%で、47都道府県中34位です。2007年は23.5%でした。"
+    },
+    {
+      "question": "富山県の米の支出額は全国で何位？",
+      "answer": "富山県の米の支出額は2025年に4.1万円で、47都道府県中21位です。2000年は4.5万円でした。"
+    }
+  ]
+}

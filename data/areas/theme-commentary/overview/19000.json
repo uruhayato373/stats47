@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021年"
+    },
+    {
+      "rankingKey": "salt-intake-male-age-adjusted",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "cleaning-shop-count-per-100k",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019年"
+    },
+    {
+      "rankingKey": "cultivated-land-area-ratio",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "total-production-in-the-prefecture",
+      "yearCode": "2021年度"
+    }
+  ],
+  "summary": "山梨県は、人口100万人当たりの図書館数が2021年に65.8館で47都道府県中1位、男性の食塩摂取量（年齢調整値）も2024年に1日11.7gで1位です。クリーニング業数は2023年度に人口10万人当たり82.5所で4位、森林面積割合は2019年に77.8%で4位と上位に入ります。一方、耕地面積比率は2024年度に5.2%で43位と下位です。",
+  "faq": [
+    {
+      "question": "山梨県の図書館数は全国で何位？",
+      "answer": "山梨県の図書館数は、2021年に人口100万人当たり65.8館で、47都道府県中1位です。全国で最も多い水準にあります。"
+    },
+    {
+      "question": "山梨県の男性の食塩摂取量は全国で何位？",
+      "answer": "山梨県の男性の食塩摂取量（年齢調整値）は、2024年に1日11.7gで、47都道府県中1位です。全国で最も多い値です。"
+    },
+    {
+      "question": "山梨県の森林面積割合は全国で何位？",
+      "answer": "山梨県の森林面積割合は、2019年に77.8%で、47都道府県中4位です。県の面積の大部分を森林が占めています。"
+    },
+    {
+      "question": "山梨県の人口や県内総生産額は全国で何位？",
+      "answer": "山梨県の人口は2025年に77.9万人で47都道府県中42位です。県内総生産額は2021年度に37,029億円で、40位となっています。"
+    }
+  ]
+}

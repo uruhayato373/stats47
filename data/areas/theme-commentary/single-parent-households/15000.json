@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "新潟県では、母子世帯の母の就業割合（労働状態不詳を除く）が2020年に90.9%で、47都道府県中7位と上位にあります。父子世帯の父の就業割合は94.6%で17位です。母子世帯数は2020年に9,016世帯で23位、父子世帯数は1,005世帯で25位です。母子世帯数は1980年の7,373世帯から2020年の9,016世帯になり、父子世帯数は1980年の1,064世帯から1,005世帯になりました。生活保護を受ける母子世帯数は2023年度に640世帯で20位です。",
+  "faq": [
+    {
+      "question": "新潟県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "2020年の新潟県の母子世帯の母の就業割合（労働状態不詳を除く）は90.9%で、47都道府県中7位です。大きい順で上位に入っています。"
+    },
+    {
+      "question": "新潟県の母子世帯数と父子世帯数は全国で何位？",
+      "answer": "2020年の新潟県の母子世帯数は9,016世帯で47都道府県中23位、父子世帯数は1,005世帯で25位です。いずれも中位に位置しています。"
+    },
+    {
+      "question": "新潟県で生活保護を受ける母子世帯はどのくらい？",
+      "answer": "2023年度の年度平均で、新潟県の生活保護を受ける母子世帯数は640世帯で、47都道府県中20位です。1975年度は1,121世帯でした。"
+    },
+    {
+      "question": "新潟県の児童扶養手当の受給者数は全国で何位？",
+      "answer": "2023年度末の新潟県の児童扶養手当受給者数は1.2万人で、47都道府県中21位です。1975年度は4,700人でした。"
+    }
+  ]
+}

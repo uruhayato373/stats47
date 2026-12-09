@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "茨城県は、火災出火件数が2023年に人口10万人あたり49件で、47都道府県中最も多い1位です。1975年の67.8件からは減っています。刑法犯認知件数は2023年に人口千人あたり7件で3位と多い側にあり、1975年の9.31件より少なくなっています。一方、検挙率は2023年に30.1%で45位と、全国の中で低い側にあり、1975年の59.6%から下がりました。交通事故死者数は2024年に人口10万人あたり3.3人で12位で、1975年の18.6人から減っています。",
+  "faq": [
+    {
+      "question": "茨城県の火災出火件数は全国で何位？",
+      "answer": "2023年の火災出火件数は人口10万人あたり49件で、47都道府県中1位(最も多い)です。1975年の67.8件から減っています。火災死者は2023年に53人で9位です。"
+    },
+    {
+      "question": "茨城県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の刑法犯認知件数は人口千人あたり7件で、47都道府県中3位です。全国の中では多い側に入ります。1975年は9.31件で、2023年はそれより少なくなっています。"
+    },
+    {
+      "question": "茨城県の検挙率は全国で何位？",
+      "answer": "2023年の検挙率は30.1%で、47都道府県中45位です。検挙率は全国の中で低い側にあたります。1975年の59.6%から下がっています。"
+    },
+    {
+      "question": "茨城県の交通事故死者数は全国で何位？",
+      "answer": "2024年の交通事故死者数は人口10万人あたり3.3人で、47都道府県中12位です。1975年の18.6人から減っています。交通事故発生件数は人口10万人あたり214件で17位です。"
+    }
+  ]
+}

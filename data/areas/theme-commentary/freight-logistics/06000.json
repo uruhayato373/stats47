@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "山形県の物流と貨物輸送では、海上出入貨物が2023年に2,714,251トンで、集計のある39都道府県中39位と最も少ない水準です。2005年は4,397,401トンでした。トラック事業者は2023年度に406者で47都道府県中45位、主要道路実延長(面積あたり)は0.39kmで44位と、いずれも下位にあります。一方、空港数は2007年に2か所で8位と上位です。JR貨物発送量は2023年度に104,038トンで35位、2005年度は172,478トンでした。",
+  "faq": [
+    {
+      "question": "山形県の海上出入貨物は全国で何位？",
+      "answer": "山形県の海上出入貨物は2023年に2,714,251トンで、集計のある39都道府県中39位で、最も少ない順位です。2005年は4,397,401トンでした。"
+    },
+    {
+      "question": "山形県のトラック事業者数は全国で何位？",
+      "answer": "山形県のトラック事業者は2023年度に406者で、47都道府県中45位です。1975年度は109者でした。"
+    },
+    {
+      "question": "山形県の空港数は全国で何位？",
+      "answer": "山形県の空港数は2007年に2か所で、47都道府県中8位です。上位に入っています。"
+    },
+    {
+      "question": "山形県のJR貨物発送量は全国で何位？",
+      "answer": "山形県のJR貨物発送量は2023年度に104,038トンで、47都道府県中35位です。2005年度は172,478トンでした。"
+    }
+  ]
+}

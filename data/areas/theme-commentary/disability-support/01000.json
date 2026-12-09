@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "北海道の障害福祉では、身体障害者手帳交付数が2023年度に人口千人あたり55.4人で、47都道府県中3位と多い水準です。1975年度の21.9人から増えています。知的障害者援護施設数は2011年に人口100万人あたり16.6所で6位、定員数は人口10万人あたり83.3人で6位です。一方、ハローワークの障害者就職率は2024年度に39.7%で、47都道府県中43位と低い位置にあります。2019年度の45.6%より低くなっています。",
+  "faq": [
+    {
+      "question": "北海道の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の北海道の身体障害者手帳交付数は人口千人あたり55.4人で、47都道府県中3位です。1975年度は21.9人でした。"
+    },
+    {
+      "question": "北海道の知的障害者援護施設は全国で何位？",
+      "answer": "2011年の北海道の知的障害者援護施設数は人口100万人あたり16.6所で6位です。定員数は人口10万人あたり83.3人で6位、在所者数は82.4人で7位でした。"
+    },
+    {
+      "question": "北海道の障害者就職率は全国で何位？",
+      "answer": "2024年度の北海道のハローワークでの障害者就職率は39.7%で、47都道府県中43位です。2019年度は45.6%でした。"
+    },
+    {
+      "question": "北海道の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の北海道の受療率は、人口10万人あたり外来295人で7位、入院245人で12位です。いずれも47都道府県中の順位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "東京都のスポーツ年間行動者率（10歳以上）は2021年に74.5%で、47都道府県中1位で、最も高い値です。1996年は78.6%でした。小学校体育館設置箇所数は1,278箇所、中学校体育館設置箇所数は662箇所で、いずれも全国1位で、最も多い数です。一方、人口100万人当たりの社会体育施設数は2021年に159.1施設で、47都道府県中46位と、下位にあります。1978年は71.4施設でした。小学5年の体力合計点は、男子52.97点が29位、女子53.71点が31位です。",
+  "faq": [
+    {
+      "question": "東京都のスポーツ年間行動者率は全国で何位？",
+      "answer": "東京都のスポーツ年間行動者率（10歳以上）は2021年に74.5%で、47都道府県中1位です。全国で最も高い値です。1996年は78.6%でした。"
+    },
+    {
+      "question": "東京都の社会体育施設数は全国で何位？",
+      "answer": "東京都の人口100万人当たりの社会体育施設数は2021年に159.1施設で、47都道府県中46位です。全国でも少ないほうに位置します。1978年は71.4施設でした。"
+    },
+    {
+      "question": "東京都の小中学校の体育館設置箇所数は全国で何位？",
+      "answer": "2024年10月1日現在、東京都の小学校体育館設置箇所数は1,278箇所、中学校体育館設置箇所数は662箇所です。どちらも47都道府県中1位で、全国で最も多い数です。"
+    },
+    {
+      "question": "東京都の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の20〜64歳（年齢調整）の歩数は、男性が1日9,005歩で47都道府県中9位、女性が1日7,375歩で11位です。"
+    }
+  ]
+}

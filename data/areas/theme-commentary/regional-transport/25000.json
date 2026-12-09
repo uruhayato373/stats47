@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "滋賀県で順位が高いのは、鉄道・電車通勤・通学者数の7.7万人（2020年）で、47都道府県中15位です。交通・通信支出（二人以上世帯・10〜11月の月平均）は2024年に4.7万円で17位、自動車等関係費（県庁所在市・二人以上世帯の年間値）は2025年に37.7万円で21位でした。一方、乗合バス通勤・通学者数は2020年に5,051人で35位、バス事業者は2013年度に62社で42位です。バス事業者は1975年度の8社から62社になりました。",
+  "faq": [
+    {
+      "question": "滋賀県の鉄道・電車通勤・通学者数は全国で何位？",
+      "answer": "2020年の鉄道・電車通勤・通学者数は7.7万人で、47都道府県中15位です。2010年は7.3万人でした。"
+    },
+    {
+      "question": "滋賀県の乗合バス通勤・通学者数は全国で何位？",
+      "answer": "2020年の乗合バス通勤・通学者数は5,051人で、47都道府県中35位です。2010年の5,878人から、2020年は5,051人になっています。"
+    },
+    {
+      "question": "滋賀県のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市・二人以上世帯の年間ガソリン消費量は2025年に409.9lで、47都道府県中32位です。2007年は609.55lでした。"
+    },
+    {
+      "question": "滋賀県の自動車所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯当たりの自動車所有数量は2014年に1,750台で、47都道府県中23位です。1979年は957台でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "富山県の教育・文化は、図書館と公民館の多さが目立ちます。図書館数は人口100万人あたり54.6館（2021年）で47都道府県中5位、1975年の32.7館から増えました。公民館数は人口100万人あたり261.5館で12位です。演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は5.8%で13位でした。一方、可住地100km²あたりの小学校数は9.39校（2024年度）で41位、中学校数は4.07校で43位と、順位は低めです。県内大学入学割合は20.3%で39位です。",
+  "faq": [
+    {
+      "question": "富山県の図書館数は全国で何位？",
+      "answer": "富山県の図書館数は人口100万人あたり54.6館（2021年）で、47都道府県中5位です。1975年は32.7館でした。"
+    },
+    {
+      "question": "富山県の小学校数は全国で何位？",
+      "answer": "可住地100km²あたりの小学校数は9.39校（2024年度）で、47都道府県中41位です。1975年度は15.34校でした。中学校数は4.07校で43位です。"
+    },
+    {
+      "question": "富山県の公民館数は全国で何位？",
+      "answer": "富山県の公民館数は人口100万人あたり261.5館（2021年）で、47都道府県中12位です。1975年は325館でした。"
+    },
+    {
+      "question": "富山県の県内大学入学割合は全国で何位？",
+      "answer": "同県出身の大学入学者のうち県内の大学に入学した割合は20.3%（2024年度）で、47都道府県中39位です。1980年度は17.8%でした。"
+    }
+  ]
+}

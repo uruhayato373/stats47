@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "長崎県の職業別年収で目立つのは、小中学校教員の687万円で、44都道府県中14位と上位に入っています。一方、介護職員は323万円で47都道府県中43位、大学准教授は755万円で42位、看護師は461万円で40位と下位です。介護職員は2020年の308万円から2023年に323万円となりました。医師は1,443万円で26位、ソフトウェア作成者は490万円で30位です。",
+  "faq": [
+    {
+      "question": "長崎県の小中学校教員の年収は全国で何位？",
+      "answer": "2023年の長崎県の小中学校教員の年収は687万円で、44都道府県中14位です。2020年は367万円でした。"
+    },
+    {
+      "question": "長崎県の介護職員の年収は全国で何位？",
+      "answer": "2023年の長崎県の介護職員の年収は323万円で、47都道府県中43位です。2020年の308万円から、2023年は323万円となっています。"
+    },
+    {
+      "question": "長崎県の看護師の年収は全国で何位？",
+      "answer": "2023年の長崎県の看護師の年収は461万円で、47都道府県中40位です。2020年は482万円でした。"
+    },
+    {
+      "question": "長崎県の医師の年収は全国で何位？",
+      "answer": "2023年の長崎県の医師の年収は1,443万円で、47都道府県中26位です。2020年は1,454万円でした。"
+    }
+  ]
+}

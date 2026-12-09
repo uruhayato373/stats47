@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "鹿児島県の通信環境で目立つのは、二人以上世帯千世帯あたりの携帯電話所有数量です。2014年は1,091台で、47都道府県中47位と最も少ない結果でした。1999年は763台でした。パソコン所有数量も2014年に千世帯あたり1,049台で43位です。一方、1世帯の年間インターネット接続料は2025年に4.1万円で4位と高く、携帯電話通信料は12万円で12位でした。ブロードバンド契約数は2024年度に98.4万契約で27位で、2012年度の34.6万契約から並べて見ると増えています。",
+  "faq": [
+    {
+      "question": "鹿児島県の携帯電話所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯あたりの携帯電話所有数量は、2014年に1,091台で47都道府県中47位、つまり最も少ない順位でした。1999年は763台でした。"
+    },
+    {
+      "question": "鹿児島県のインターネット接続料は全国で何位？",
+      "answer": "1世帯の年間インターネット接続料は2025年に4.1万円で、47都道府県中4位と高い水準です。2002年は7,254円でした。"
+    },
+    {
+      "question": "鹿児島県のブロードバンド契約数は全国で何位？",
+      "answer": "2024年度のブロードバンド契約数（3.9〜4世代携帯電話アクセスを除く）は98.4万契約で、47都道府県中27位です。2012年度は34.6万契約でした。"
+    },
+    {
+      "question": "鹿児島県の携帯電話契約数は人口千人あたりで何位？",
+      "answer": "2023年度の携帯電話契約数は人口千人あたり1,032.6契約で、47都道府県中39位です。2000年度は369契約でした。"
+    }
+  ]
+}

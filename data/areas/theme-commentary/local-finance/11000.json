@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "埼玉県の2022年度の地方財政では、人口1人当たりの歳出決算総額が71.9万円で47都道府県中47位と、最も少ない水準です。人件費割合は24.63%で2位と高く、1975年度の46.3%から下がっています。財政力指数は0.74で6位、経常収支比率は96.2%で7位です。投資的経費割合は8.7%で43位と低く、1975年度は25.5%でした。",
+  "faq": [
+    {
+      "question": "埼玉県の財政力指数は全国で何位？",
+      "answer": "埼玉県の財政力指数は2022年度で0.74、47都道府県中6位です。1975年度は0.79でした。"
+    },
+    {
+      "question": "埼玉県の人口1人当たり歳出決算総額は全国で何位？",
+      "answer": "2022年度の埼玉県の人口1人当たり歳出決算総額は71.9万円で、47都道府県中47位、最も少ない水準です。1975年度は16.8万円でした。"
+    },
+    {
+      "question": "埼玉県の経常収支比率は全国で何位？",
+      "answer": "埼玉県の経常収支比率は2022年度で96.2%、47都道府県中7位です。1975年度は88%でした。"
+    },
+    {
+      "question": "埼玉県の将来負担比率と実質公債費比率は全国で何位？",
+      "answer": "2022年度の将来負担比率は156.5%で30位、実質公債費比率は10.7%で26位です。将来負担比率は2011年度の228.7%、実質公債費比率は2008年度の12.5%から下がりました。"
+    }
+  ]
+}

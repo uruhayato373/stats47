@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "群馬県の地滑りの特別警戒区域数は0区域で、47都道府県中2位です。大きい順の2位ですが、値は0区域です。地滑りの警戒区域数は344区域で17位にあたります。一方、土砂災害警戒区域数は9,083区域で33位、土砂災害特別警戒区域数は8,083区域で32位です。急傾斜地崩壊の警戒区域数は5,881区域で32位、土石流の警戒区域数は2,858区域で32位です。数値はいずれも2026年6月30日時点です。",
+  "faq": [
+    {
+      "question": "群馬県の土砂災害警戒区域数は全国で何位？",
+      "answer": "群馬県の土砂災害警戒区域数は9,083区域で、47都道府県中33位です。土砂災害特別警戒区域数は8,083区域で32位です。数値は2026年6月30日時点です。"
+    },
+    {
+      "question": "群馬県の土石流の警戒区域は何区域？",
+      "answer": "群馬県の土石流の警戒区域数は2,858区域で、47都道府県中32位です。特別警戒区域数は2,300区域で30位です。数値は2026年6月30日時点です。"
+    },
+    {
+      "question": "群馬県の急傾斜地崩壊の警戒区域数は？",
+      "answer": "群馬県の急傾斜地崩壊の警戒区域数は5,881区域で、47都道府県中32位です。特別警戒区域数は5,783区域で、こちらも32位です。数値は2026年6月30日時点です。"
+    },
+    {
+      "question": "群馬県の地滑りの警戒区域数は全国で何位？",
+      "answer": "群馬県の地滑りの警戒区域数は344区域で、47都道府県中17位です。特別警戒区域数は0区域で2位です。数値は2026年6月30日時点です。"
+    }
+  ]
+}

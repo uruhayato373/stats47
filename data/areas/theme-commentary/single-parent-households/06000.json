@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山形県の母子世帯の母の就業割合（労働状態不詳を除く）は2020年に92.6%で、47都道府県中4位と上位です。父子世帯の父の就業割合は93.9%で32位でした。母子世帯数は2020年に4,450世帯で40位、父子世帯数は482世帯で43位です。生活保護を受ける母子世帯数（年度平均）は2023年度に147世帯で42位で、1975年度の599世帯から減っています。児童扶養手当受給者数（年度末）は2023年度に6,087人で39位でした。",
+  "faq": [
+    {
+      "question": "山形県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "2020年の山形県の母子世帯の母の就業割合（労働状態不詳を除く）は92.6%で、47都道府県中4位です。全国でも高い水準にあります。"
+    },
+    {
+      "question": "山形県の母子世帯数と父子世帯数は全国で何位？",
+      "answer": "2020年の山形県の母子世帯数は4,450世帯で47都道府県中40位、父子世帯数は482世帯で43位です。1980年は母子世帯が3,534世帯、父子世帯が471世帯でした。"
+    },
+    {
+      "question": "山形県の生活保護を受ける母子世帯は何世帯？",
+      "answer": "2023年度の年度平均で147世帯で、47都道府県中42位です。1975年度は599世帯でした。"
+    },
+    {
+      "question": "山形県の児童扶養手当の受給者数は何人？",
+      "answer": "2023年度末の児童扶養手当受給者数は6,087人で、47都道府県中39位です。1975年度は2,568人でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮崎県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。公害苦情受付件数は2023年度に人口10万人当たり47.8件で、10位にあたります。1975年度は87件でした。一方、下水道処理人口普及率は2023年度に61.8%で36位です。SS汚濁負荷量は2019年度に3,834.8kg/日で36位、2011年度の9,112.5kg/日から下がりました。",
+  "faq": [
+    {
+      "question": "宮崎県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "宮崎県の一般局でのPM2.5環境基準達成率は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。達成局数と総測定局数はどちらも11局です。"
+    },
+    {
+      "question": "宮崎県の下水道処理人口普及率は全国で何位？",
+      "answer": "宮崎県の下水道処理人口普及率は2023年度に61.8%で、47都道府県中36位です。順位は低い側に入ります。"
+    },
+    {
+      "question": "宮崎県の公害苦情受付件数は全国で何位？",
+      "answer": "宮崎県の公害苦情受付件数は2023年度に人口10万人当たり47.8件で、47都道府県中10位です。1975年度は87件でした。"
+    },
+    {
+      "question": "宮崎県のBODやCODの汚濁負荷量は全国で何位？",
+      "answer": "2019年度のBOD汚濁負荷量は3,445.1kg/日で28位、COD汚濁負荷量は8,549.3kg/日で35位です。2011年度はBODが4,001.1kg/日、CODが12,653.8kg/日でした。"
+    }
+  ]
+}

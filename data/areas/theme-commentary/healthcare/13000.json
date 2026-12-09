@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "東京都の医療・健康は、医師数が2022年に人口10万人あたり324.6人で47都道府県中5位と上位です。一方、看護師・准看護師数は人口10万人あたり792.2人で44位、一般病院病床数は2023年に人口10万人あたり803.2床で44位と下位です。生活習慣病による死亡は2023年に日本人人口10万人あたり484.7人で、多い順に並べると46位です。1975年は308.8人でした。一般病院の平均在院日数は2023年に18.6日で、1975年の33.3日から短くなりました。",
+  "faq": [
+    {
+      "question": "東京都の医師数は全国で何位？",
+      "answer": "東京都の医師数は2022年に人口10万人あたり324.6人で、47都道府県中5位です。多い順に並べた順位で、上位にあたります。1975年は133.8人でした。"
+    },
+    {
+      "question": "東京都の看護師・准看護師数は全国で何位？",
+      "answer": "東京都の看護師・准看護師数は2022年に人口10万人あたり792.2人で、47都道府県中44位です。多い順に並べた順位で、少ない側にあたります。1975年は292.3人でした。"
+    },
+    {
+      "question": "東京都の1人当たり国民医療費は全国で何位？",
+      "answer": "東京都の1人当たり国民医療費は2022年度に34.4万円で、47都道府県中41位です。高い順に並べた順位で、低い側にあたります。1999年度は23万円でした。"
+    },
+    {
+      "question": "東京都の一般病院の平均在院日数は全国で何位？",
+      "answer": "東京都の一般病院の平均在院日数は2023年に18.6日で、47都道府県中44位です。長い順に並べた順位なので、在院日数は短い側にあたります。1975年は33.3日でした。"
+    }
+  ]
+}

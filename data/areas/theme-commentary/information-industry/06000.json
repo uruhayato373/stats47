@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山形県の情報通信業は、従業者特化係数が2021年6月1日現在で0.23倍と、47都道府県中42位です。ソフトウェア作成者の平均年収は2023年に439万円で42位でした。事業所数は2021年に336事業所で38位、従業者数は3,635人で39位です。事業所数は2011年の365事業所から、従業者数は2011年の4,096人から、それぞれ2021年には減っています。",
+  "faq": [
+    {
+      "question": "山形県の情報通信業の事業所数は全国で何位？",
+      "answer": "2021年の山形県の情報通信業の事業所数は336事業所で、47都道府県中38位です。2011年は365事業所でした。"
+    },
+    {
+      "question": "山形県の情報通信業の従業者数は全国で何位？",
+      "answer": "2021年の山形県の情報通信業の従業者数は3,635人で、47都道府県中39位です。2011年の4,096人と比べると、2021年は少なくなっています。"
+    },
+    {
+      "question": "山形県の情報通信業の平均年収は全国で何位？",
+      "answer": "2023年の山形県の情報通信業の平均年収は493万円で、47都道府県中38位です。2020年は487万円でした。ソフトウェア作成者の平均年収は2023年に439万円で、42位です。"
+    },
+    {
+      "question": "山形県の情報通信業の県内総生産は全国で何位？",
+      "answer": "2021年度の山形県の情報通信業の県内総生産（名目・2015年基準）は937億円で、47都道府県中38位です。2011年度は982億円でした。"
+    }
+  ]
+}

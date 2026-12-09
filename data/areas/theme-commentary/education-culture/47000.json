@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "沖縄県の教育・文化で目立つのは、学校数の多さです。可住地100km²当たりの中学校数は2024年度に13.5校で、47都道府県中8位でした。小学校数は23.36校、高等学校数は5.77校で、いずれも9位です。一方、演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は2021年に3.5%で、44位でした。教員1人当たり小学校児童数は2024年度に14.8人で、1975年度の25.41人から少なくなっています。",
+  "faq": [
+    {
+      "question": "沖縄県の中学校数は全国で何位？",
+      "answer": "沖縄県の可住地100km²当たりの中学校数は、2024年度に13.5校で、47都道府県中8位でした。1975年度は11.32校でした。"
+    },
+    {
+      "question": "沖縄県の演劇や舞踊の鑑賞はどのくらい行われている？",
+      "answer": "沖縄県の演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は、2021年に3.5%で、47都道府県中44位でした。"
+    },
+    {
+      "question": "沖縄県の図書館数は全国で何位？",
+      "answer": "沖縄県の図書館数は、2021年に人口100万人当たり26.6館で、47都道府県中35位でした。1975年は5.8館でした。"
+    },
+    {
+      "question": "沖縄県の小学校の教員1人当たりの児童数は？",
+      "answer": "沖縄県の教員1人当たり小学校児童数は、2024年度に14.8人でした。児童数が多い順に並べると47都道府県中8位で、1975年度の25.41人から少なくなっています。"
+    }
+  ]
+}

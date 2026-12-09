@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "香川県で目立つのは、2019年の市区町村長選挙投票率69.39％で、40都道府県中9位と上位にあることです。図書館登録者数も2020年度に68.6万人で47都道府県中12位でした。一方、2019年の都道府県議会議員選挙投票率は38.4％で、41都道府県中38位にとどまります。図書館蔵書数は2021年に429万冊で39位です。ボランティアの年間行動者率（10歳以上）は2021年に18.1％で33位で、2001年の29.5％から低くなっています。",
+  "faq": [
+    {
+      "question": "香川県の市区町村長選挙投票率は全国で何位？",
+      "answer": "2019年の香川県の市区町村長選挙投票率は69.39％で、40都道府県中9位です。2007年は71.69％でした。"
+    },
+    {
+      "question": "香川県の都道府県議会議員選挙投票率は全国で何位？",
+      "answer": "2019年の香川県の都道府県議会議員選挙投票率は38.4％で、41都道府県中38位です。2007年は54.12％でした。"
+    },
+    {
+      "question": "香川県のボランティア年間行動者率は全国で何位？",
+      "answer": "2021年の香川県のボランティア年間行動者率（10歳以上）は18.1％で、47都道府県中33位です。2001年は29.5％でした。"
+    },
+    {
+      "question": "香川県の図書館登録者数は全国で何位？",
+      "answer": "2020年度の香川県の図書館登録者数は68.6万人で、47都道府県中12位です。2007年度は7.8万人でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "愛知県の映像・音声・文字情報制作業は、2021年の従業者数が8,658人で全国3位、2020年の企業売上高が2,012億円で全国3位、事業所数が757事業所で全国4位です。洗濯・理容・美容・浴場業は、2021年の事業所数が1.8万事業所で全国3位、従業者数が6万人で全国4位でした。2020年の企業売上高は2,944億円で全国4位です。飲食店数は2006年に人口千人あたり6.11店で、全国9位でした。1975年は5.34店でした。",
+  "faq": [
+    {
+      "question": "愛知県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の愛知県の洗濯・理容・美容・浴場業の事業所数は1.8万事業所で、47都道府県中3位です。従業者数は6万人で4位でした。"
+    },
+    {
+      "question": "愛知県の映像・音声・文字情報制作業の売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の愛知県の映像・音声・文字情報制作業の企業売上高は2,012億円で、47都道府県中3位です。2021年の従業者数は8,658人で3位でした。"
+    },
+    {
+      "question": "愛知県の飲食店数（人口千人あたり）は全国で何位？",
+      "answer": "2006年の愛知県の飲食店数は人口千人あたり6.11店で、47都道府県中9位です。1975年は人口千人あたり5.34店でした。"
+    },
+    {
+      "question": "愛知県の洗濯・理容・美容・浴場業の企業売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の愛知県の洗濯・理容・美容・浴場業の企業売上高は2,944億円で、47都道府県中4位です。企業純付加価値額は1,135億円で、同じく4位でした。"
+    }
+  ]
+}

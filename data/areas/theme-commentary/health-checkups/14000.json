@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "神奈川県で順位が特に高いのは食習慣に関する指標です。就寝前2時間以内の夕食が週3回以上の人の割合は30%で、47都道府県中2位と高い水準です。朝食を抜くことが週3回以上の人の割合も21.21%で5位です。一方、特定保健指導実施率は24.79%で43位、特定健診受診者のメタボ該当割合は16.03%で38位です。特定健診受診率は60.67%で18位でした。",
+  "faq": [
+    {
+      "question": "神奈川県の特定保健指導実施率は全国で何位？",
+      "answer": "2024年度の神奈川県の特定保健指導実施率は24.79%で、47都道府県中43位です。順位は低い方に位置しています。"
+    },
+    {
+      "question": "神奈川県の特定健診受診率は全国で何位？",
+      "answer": "2024年度の神奈川県の特定健診受診率は60.67%で、47都道府県中18位です。県別推計対象者を分母にした値です。"
+    },
+    {
+      "question": "神奈川県で就寝前の夕食や朝食抜きの人は多い？",
+      "answer": "2023年度、就寝前2時間以内の夕食が週3回以上の人は30%で47都道府県中2位です。朝食を抜くことが週3回以上の人は21.21%で5位です。"
+    },
+    {
+      "question": "神奈川県の歯科健診受診延人員は増えている？",
+      "answer": "人口千人当たりの歯科健診受診延人員は、2021年度の19.5人から2023年度は18.1人になりました。2023年度の順位は47都道府県中34位です。"
+    }
+  ]
+}

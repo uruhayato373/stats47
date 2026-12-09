@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "静岡県の単独世帯割合は2020年に31.88％で、47都道府県中38位です。順位は大きい順で、割合は全国で低いほう（少ない側）にあたります。1980年の10.79％からは上がっています。世帯数は2020年に148万世帯で10位、1975年の86.8万世帯から増えました。空き家率は2023年に16.7％で15位、1978年は8.3％でした。持ち家率は2023年に67.4％で25位、1978年の68.9％と並べると少し下がっています。",
+  "faq": [
+    {
+      "question": "静岡県の単独世帯割合は全国で何位？",
+      "answer": "静岡県の単独世帯割合は2020年に31.88％で、47都道府県中38位です。全国では割合が低いほうに位置します。1980年は10.79％でした。"
+    },
+    {
+      "question": "静岡県の世帯数は全国で何位？",
+      "answer": "静岡県の世帯数は2020年に148万世帯で、47都道府県中10位です。1975年は86.8万世帯でした。"
+    },
+    {
+      "question": "静岡県の空き家率は全国で何位？",
+      "answer": "静岡県の空き家率は2023年に16.7％で、47都道府県中15位です。1978年は8.3％でした。"
+    },
+    {
+      "question": "静岡県の持ち家率は全国で何位？",
+      "answer": "静岡県の持ち家率は2023年に67.4％で、47都道府県中25位です。1978年は68.9％でした。"
+    }
+  ]
+}

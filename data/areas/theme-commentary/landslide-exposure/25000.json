@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "滋賀県の土砂災害警戒区域数は2026年6月30日時点で6,902区域で、47都道府県中39位です。特別警戒区域数は5,042区域で40位にあたり、どちらも少ない側に位置します。種類別では、地滑りの警戒区域数が78区域で42位と少なく、土石流の警戒区域数は2,557区域で35位、急傾斜地崩壊の警戒区域数は4,267区域で37位です。一方、地滑りの特別警戒区域数は0区域で、大きい順では47都道府県中2位となっています。",
+  "faq": [
+    {
+      "question": "滋賀県の土砂災害警戒区域数は全国で何位？",
+      "answer": "滋賀県の土砂災害警戒区域数は2026年6月30日時点で6,902区域で、47都道府県中39位です。全国の中では少ない側に入ります。"
+    },
+    {
+      "question": "滋賀県の土砂災害特別警戒区域数は全国で何位？",
+      "answer": "滋賀県の土砂災害特別警戒区域数は2026年6月30日時点で5,042区域で、47都道府県中40位です。警戒区域数と同じく少ない側に位置します。"
+    },
+    {
+      "question": "滋賀県の土石流と急傾斜地崩壊の警戒区域数は何区域？",
+      "answer": "2026年6月30日時点で、土石流の警戒区域数は2,557区域で35位、急傾斜地崩壊の警戒区域数は4,267区域で37位です。特別警戒区域数は土石流が1,421区域で39位、急傾斜地崩壊が3,621区域で38位です。"
+    },
+    {
+      "question": "滋賀県の地滑りの警戒区域数はどのくらい？",
+      "answer": "2026年6月30日時点で、地滑りの警戒区域数は78区域で、47都道府県中42位です。地滑りの特別警戒区域数は0区域で、大きい順では2位となっています。"
+    }
+  ]
+}

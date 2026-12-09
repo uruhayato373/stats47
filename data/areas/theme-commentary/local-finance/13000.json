@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "東京都の財政力指数は2022年度に1.06指数で、47都道府県中1位です。1975年度の1.19指数から見ると、値は小さくなっています。経常収支比率は79.5%で47位、実質公債費比率は1.2%で47位、将来負担比率は17.3%で47位と、いずれも最も低い水準です。経常収支比率は1975年度の102.7%、将来負担比率は2011年度の92.7%から下がりました。人件費割合も16.95%で47位です。",
+  "faq": [
+    {
+      "question": "東京都の財政力指数は全国で何位？",
+      "answer": "東京都の財政力指数は2022年度で1.06指数で、47都道府県中1位です。全国で最も高い値です。1975年度は1.19指数でした。"
+    },
+    {
+      "question": "東京都の経常収支比率は全国で何位？",
+      "answer": "東京都の経常収支比率は2022年度で79.5%で、47都道府県中47位、つまり最も低い値です。1975年度は102.7%でした。"
+    },
+    {
+      "question": "東京都の将来負担比率はどのくらい？",
+      "answer": "東京都の将来負担比率は2022年度で17.3%で、47都道府県中47位、最も低い値です。2011年度は92.7%でした。実質公債費比率も1.2%で47位です。"
+    },
+    {
+      "question": "東京都の人件費割合や投資的経費割合は全国で何位？",
+      "answer": "東京都の人件費割合は2022年度で16.95%、47都道府県中47位で最も低い値です。投資的経費割合は8.5%で44位です。1975年度はそれぞれ39.99%と19.5%でした。"
+    }
+  ]
+}

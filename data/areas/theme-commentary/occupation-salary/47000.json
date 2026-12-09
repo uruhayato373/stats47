@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "沖縄県で目立つのは医師の年収で、2023年は1,854万円と47都道府県中1位(最も高い)です。2020年の1,402万円から数字が上がっています。一方、ソフトウェア作成者は2023年に403万円で47位(最も低い)、介護職員は312万円で46位でした。保育士は340万円で40位、看護師は471万円で37位です。ソフトウェア作成者は2020年の400万円、介護職員は299万円からそれぞれ推移しています。",
+  "faq": [
+    {
+      "question": "沖縄県の医師の年収は全国で何位?",
+      "answer": "2023年の沖縄県の医師の年収は1,854万円で、47都道府県中1位です。全国で最も高い水準にあります。2020年は1,402万円でした。"
+    },
+    {
+      "question": "沖縄県の介護職員の年収は全国で何位?",
+      "answer": "2023年の沖縄県の介護職員の年収は312万円で、47都道府県中46位です。2020年の299万円から数字が上がっています。"
+    },
+    {
+      "question": "沖縄県のソフトウェア作成者の年収は全国で何位?",
+      "answer": "2023年の沖縄県のソフトウェア作成者の年収は403万円で、47都道府県中47位で、全国で最も低い順位です。2020年は400万円でした。"
+    },
+    {
+      "question": "沖縄県の看護師や保育士の年収は全国で何位?",
+      "answer": "2023年の沖縄県の看護師の年収は471万円で37位、保育士は340万円で40位です。2020年は看護師が454万円、保育士が337万円でした。"
+    }
+  ]
+}

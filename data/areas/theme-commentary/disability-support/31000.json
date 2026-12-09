@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "鳥取県の障害者就職率（ハローワーク）は2024年度に60.3%で、47都道府県中1位、最も高い水準です。2019年度は68.8%でした。知的障害者援護施設の定員数は2011年に人口10万人あたり99.8人で3位、施設数は人口100万人あたり23.9所で4位、在所者数は人口10万人あたり97.8人で4位です。精神及び行動の障害の外来受療率は2023年度に人口10万人あたり315人で3位でした。身体障害者手帳交付数は人口千人あたり46人で14位です。",
+  "faq": [
+    {
+      "question": "鳥取県の障害者就職率は全国で何位？",
+      "answer": "ハローワークでの障害者就職率は2024年度に60.3%で、47都道府県中1位です。2019年度は68.8%でした。"
+    },
+    {
+      "question": "鳥取県の知的障害者援護施設は全国で何位？",
+      "answer": "2011年の施設数は人口100万人あたり23.9所で4位、定員数は人口10万人あたり99.8人で3位、在所者数は人口10万人あたり97.8人で4位です。"
+    },
+    {
+      "question": "鳥取県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の外来受療率は人口10万人あたり315人で3位です。入院受療率は人口10万人あたり204人で、23位となっています。"
+    },
+    {
+      "question": "鳥取県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の身体障害者手帳交付数は人口千人あたり46人で、47都道府県中14位です。1975年度は人口千人あたり27.2人でした。"
+    }
+  ]
+}

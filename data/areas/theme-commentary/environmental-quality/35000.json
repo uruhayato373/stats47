@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山口県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位（最も高い）です。2022年度も100%でした。水質では、SS汚濁負荷量が2019年度に56,118.6kg/日で7位、COD汚濁負荷量が58,490.1kg/日で10位と、いずれも多い側に入ります。一方、BOD汚濁負荷量は2,193.5kg/日で37位です。BODは2011年度の13,452.5kg/日から2019年度の2,193.5kg/日になりました。",
+  "faq": [
+    {
+      "question": "山口県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "山口県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位（最も高い）です。2022年度も100%でした。"
+    },
+    {
+      "question": "山口県のPM2.5の測定局は何局あり、全国で何位？",
+      "answer": "山口県の一般局のPM2.5総測定局数は2024年度に20局で、47都道府県中15位です。環境基準を達成した局も20局で、14位です。"
+    },
+    {
+      "question": "山口県のCODやSSの汚濁負荷量は全国で何位？",
+      "answer": "2019年度の山口県のCOD汚濁負荷量は58,490.1kg/日で10位、SS汚濁負荷量は56,118.6kg/日で7位です。BOD汚濁負荷量は2,193.5kg/日で37位です。"
+    },
+    {
+      "question": "山口県の下水道処理人口普及率と公害苦情受付件数は？",
+      "answer": "2023年度の下水道処理人口普及率は69.4%で、47都道府県中27位です。公害苦情受付件数は人口10万人当たり34.2件で29位です。1975年度は68件でした。"
+    }
+  ]
+}

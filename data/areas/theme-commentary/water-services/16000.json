@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "富山県の水道管路の更新率は0.35%で、47都道府県中42位です。大きい順に並べると下位に近い位置です。年度内に更新した管路延長は32.18kmで44位でした。一方、下水道処理人口普及率は87.7%で8位と上位です。水道管路の経年化率は29.88%で11位、法定耐用年数を経過した管路延長は2,712.1kmで34位でした。管路の総延長は9,076.87kmで39位です。",
+  "faq": [
+    {
+      "question": "富山県の水道管路の更新率は全国で何位？",
+      "answer": "2024年度（2025年3月31日末）の富山県の水道管路の更新率は0.35%で、47都道府県中42位です。年度内に更新した管路延長は32.18kmで、44位でした。"
+    },
+    {
+      "question": "富山県の水道管路の経年化率は全国で何位？",
+      "answer": "2024年度（2025年3月31日末）の富山県の水道管路の経年化率は29.88%で、47都道府県中11位です。法定耐用年数を経過した管路延長は2,712.1kmで、34位でした。"
+    },
+    {
+      "question": "富山県の下水道処理人口普及率は全国で何位？",
+      "answer": "2023年度の富山県の下水道処理人口普及率は87.7%で、47都道府県中8位です。全国の中でも高い順位に入っています。"
+    },
+    {
+      "question": "富山県の上水道年間給水量はどう変わった？",
+      "answer": "富山県の上水道年間給水量は、2000年度の129,513千m³に対し、2022年度は111,807千m³でした。2022年度の順位は47都道府県中39位です。"
+    }
+  ]
+}

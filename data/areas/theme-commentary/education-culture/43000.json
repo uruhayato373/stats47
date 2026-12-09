@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "熊本県の教育・文化で順位が高いのは、県内大学入学割合です。同県出身の入学者のうち県内の大学に入る割合は2024年度で47.4%と、47都道府県中10位で、1980年度の39.2%から上がっています。教員1人当たりの小学校児童数は13.42人で16位、演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は5.4%で16位です。一方、可住地100km²当たりの高等学校数は2.66校で38位、中学校数は6.15校で36位、小学校数は11.91校で35位と、学校数は下位に位置します。",
+  "faq": [
+    {
+      "question": "熊本県の県内大学入学割合は全国で何位？",
+      "answer": "熊本県の県内大学入学割合（同県出身入学者中）は2024年度で47.4%で、47都道府県中10位です。1980年度は39.2%でした。"
+    },
+    {
+      "question": "熊本県の小学校数は全国で何位？",
+      "answer": "熊本県の可住地100km²当たりの小学校数は2024年度で11.91校で、47都道府県中35位です。1975年度は20.27校でした。"
+    },
+    {
+      "question": "熊本県の公民館数や図書館数は全国で何位？",
+      "answer": "人口100万人当たりの公民館数は2021年で182.3館、47都道府県中20位です。図書館数は30.1館で27位で、1975年の7.6館から増えています。"
+    },
+    {
+      "question": "熊本県の教員1人当たりの小学校児童数は全国で何位？",
+      "answer": "熊本県の教員1人当たり小学校児童数は2024年度で13.42人で、47都道府県中16位です。1975年度は22.15人でした。"
+    }
+  ]
+}

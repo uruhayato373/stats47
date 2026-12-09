@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "earthquake-exposure",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "earthquake-renovation-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "earthquake-retrofit-housing",
+      "yearCode": "2008"
+    },
+    {
+      "rankingKey": "fire-earthquake-insurance-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "individual-evacuation-plan-coverage-rate",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "岩手県の地震への備えを見ると、火災・地震保険料支出（県庁所在市・二人以上世帯・年額）は2025年に8,246円で、47都道府県中43位と下位です。2000年は1.2万円でした。個別避難計画の作成率は2026年4月1日現在23.9%で18位と中位より上です。耐震工事をした住宅数（持ち家）は2008年に9,300住宅で35位で、2003年は7,900住宅でした。耐震改修工事実施率は2023年に1.8%で26位です。",
+  "faq": [
+    {
+      "question": "岩手県の火災・地震保険料支出は全国で何位？",
+      "answer": "岩手県の火災・地震保険料支出（県庁所在市・二人以上世帯・年額）は2025年に8,246円で、47都道府県中43位です。2000年は1.2万円でした。"
+    },
+    {
+      "question": "岩手県の個別避難計画の作成率は全国で何位？",
+      "answer": "岩手県の個別避難計画の作成率は2026年4月1日現在23.9%で、47都道府県中18位です。"
+    },
+    {
+      "question": "岩手県の耐震改修工事実施率は全国で何位？",
+      "answer": "岩手県の耐震改修工事実施率は2023年に1.8%で、47都道府県中26位です。"
+    },
+    {
+      "question": "岩手県で耐震工事をした持ち家は何住宅？",
+      "answer": "岩手県で耐震工事をした住宅数（持ち家）は2008年に9,300住宅で、47都道府県中35位です。2003年は7,900住宅でした。"
+    }
+  ]
+}

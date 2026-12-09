@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "和歌山県で最も目立つのは民営家賃で、2024年の3.3㎡あたり月額は3,442円と47都道府県中47位、つまり全国で最も低い水準です。1975年は1,070円でした。住宅地地価変動率は2024年に-0.6%で36位、工業地の標準価格変動率は0.1%で38位と、いずれも下位にあります。住宅地の取引単価中央値（100〜300㎡未満）は2025年中に40,000円/m²で25位、ほぼ中位です。",
+  "faq": [
+    {
+      "question": "和歌山県の民営家賃は全国で何位？",
+      "answer": "2024年の民営家賃（3.3㎡あたり月額）は3,442円で、47都道府県中47位です。大きい順で最も低く、全国で最も安い水準にあたります。1975年は1,070円でした。"
+    },
+    {
+      "question": "和歌山県の住宅地の地価変動率は全国で何位？",
+      "answer": "2024年の住宅地地価変動率は-0.6%で、47都道府県中36位です。1976年は0.4%でした。工業地の標準価格変動率は2024年に0.1%で38位です。"
+    },
+    {
+      "question": "和歌山県の住宅地の取引単価は全国でどのくらい？",
+      "answer": "2025年中の住宅地の取引単価中央値（100〜300㎡未満）は40,000円/m²で、47都道府県中25位です。取引価格の標本数は367件で31位です。"
+    },
+    {
+      "question": "和歌山県の住宅地の公示価格や固定資産税は全国で何位？",
+      "answer": "2025年1月1日の住宅地の公示価格中央値（100〜300㎡未満）は35,200円/m²で、47都道府県中31位です。住民1人あたり固定資産税は2022年度に6.4万円で35位です。"
+    }
+  ]
+}

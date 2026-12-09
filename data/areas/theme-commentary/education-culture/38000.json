@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "愛媛県の教育・文化では、公民館数が人口100万人当たり327.8館（2021年）で47都道府県中6位と、最も目立つ上位の指標です。演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は3.9%（2021年）で38位にとどまります。県内大学入学割合は同県出身入学者中34.3%（2024年度）で18位で、1980年度の27.9%から上がりました。図書館数は人口100万人当たり33.3館（2021年）で21位で、1975年の10.2館から増えています。",
+  "faq": [
+    {
+      "question": "愛媛県の公民館数は全国で何位？",
+      "answer": "愛媛県の公民館数は人口100万人当たり327.8館（2021年）で、47都道府県中6位です。1975年は276.4館でした。"
+    },
+    {
+      "question": "愛媛県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "10歳以上の演芸・演劇・舞踊鑑賞の行動者率は3.9%（2021年）で、47都道府県中38位です。"
+    },
+    {
+      "question": "愛媛県の県内大学入学割合は全国で何位？",
+      "answer": "同県出身入学者中の県内大学入学割合は34.3%（2024年度）で、47都道府県中18位です。1980年度は27.9%でした。"
+    },
+    {
+      "question": "愛媛県の小学校数は全国で何位？",
+      "answer": "可住地100km²当たりの小学校数は16.63校（2024年度）で、47都道府県中24位です。1975年度は25.98校でした。"
+    }
+  ]
+}

@@ -1,8 +1,13 @@
 import { describe, expect, it } from 'vitest';
+import { NATIONAL_AREA_CODE } from '@stats47/area/area-code';
 
 import {
+  AREA_OVERVIEW_THEME_KEY,
+  areaThemeCommentaryKeyPath,
   auditAreaThemeCommentary,
+  buildAreaOverviewFacts,
   buildAreaThemeFacts,
+  nationalSeriesToValuesInput,
   type AreaThemeCommentary,
   type AreaThemeValuesInput,
 } from '../area-theme-commentary';
@@ -60,5 +65,54 @@ describe('都道府県×テーマの解説の監査', () => {
   it('配信値の年が書いたときと違えば書き直しを求める', () => {
     const content = { ...base, basedOn: [{ rankingKey: 'ratio-65-plus', yearCode: '2024' }] };
     expect(auditAreaThemeCommentary(content, facts).blockers.join()).toContain('書き直しが要る');
+  });
+});
+
+describe('テーマのトップ (全国) の解説の事実', () => {
+  const rows = [
+    { yearCode: '2005100000', yearName: '2005年度', value: 20.1, unit: '％' },
+    { yearCode: '2024100000', yearName: '2024年度', value: 29.3, unit: '％' },
+  ];
+
+  it('公式の全国の系列を 00000「全国」の値として読み、順位なしで最新と最初の年の値を取る', () => {
+    const facts = buildAreaThemeFacts({
+      themeKey: 'aging-society',
+      themeTitle: '少子高齢化',
+      areaCode: NATIONAL_AREA_CODE,
+      metrics: [{ label: '高齢化率', values: nationalSeriesToValuesInput('ratio-65-plus', rows) }],
+    });
+    expect(facts.areaName).toBe('全国');
+    expect(facts.metrics[0]).toMatchObject({
+      yearCode: '2024100000',
+      yearName: '2024年度',
+      rank: null,
+      rankOrder: null,
+      earliest: { yearName: '2005年度' },
+    });
+    expect(facts.metrics[0].value).toContain('29.3');
+  });
+
+  it('全国の解説は app/themes/<テーマ>/commentary.json、県のトップは app/areas/<県>/commentary.json に置く', () => {
+    expect(areaThemeCommentaryKeyPath(NATIONAL_AREA_CODE, 'aging-society')).toBe('app/themes/aging-society/commentary.json');
+    expect(areaThemeCommentaryKeyPath('13000', AREA_OVERVIEW_THEME_KEY)).toBe('app/areas/13000/commentary.json');
+    expect(areaThemeCommentaryKeyPath('13000', 'aging-society')).toBe('app/areas/13000/themes/aging-society/commentary.json');
+    expect(() => areaThemeCommentaryKeyPath(NATIONAL_AREA_CODE, AREA_OVERVIEW_THEME_KEY)).toThrow();
+  });
+});
+
+describe('県のトップの解説の事実', () => {
+  it('「特徴」の値を表と同じ書き方にし、順位の向きと県庁所在市の注記を付ける', () => {
+    const facts = buildAreaOverviewFacts({
+      areaCode: '13000',
+      areaName: '東京都',
+      areaCount: 47,
+      highlights: [
+        { rankingKey: 'total-population', label: '人口（総数）', value: 14240000, unit: '人', rank: 1, year: '2025年', isKakei: false, rankDirection: 'desc', valueDisplay: { displayUnit: '万人', conversionFactor: 0.0001, decimalPlaces: 0 } },
+        { rankingKey: 'gyoza-spending', label: 'ぎょうざ', value: 4000, unit: '円', rank: 47, year: '2024年', isKakei: true, rankDirection: 'asc' },
+      ],
+    });
+    expect(facts.themeKey).toBe(AREA_OVERVIEW_THEME_KEY);
+    expect(facts.metrics[0]).toMatchObject({ value: '1,424万人', rank: 1, areaCount: 47, rankOrder: '大きい順', yearCode: '2025年', earliest: null });
+    expect(facts.metrics[1]).toMatchObject({ label: 'ぎょうざ (県庁所在市の値)', rankOrder: '小さい順' });
   });
 });

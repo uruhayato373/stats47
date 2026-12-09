@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "北海道は、中学校体育館設置箇所数が2024年10月1日現在で514箇所と47都道府県中2位、小学校体育館設置箇所数が887箇所で4位です。社会体育施設数は2021年に人口100万人当たり719.3施設で7位となり、1978年の245施設から並べると多くなっています。一方、スポーツ年間行動者率（10歳以上）は2021年に62.2%で31位で、1996年の74.8%より低くなっています。20〜64歳の歩数は男性7,912歩/日、女性6,666歩/日で、ともに36位です。",
+  "faq": [
+    {
+      "question": "北海道の中学校体育館設置箇所数は全国で何位？",
+      "answer": "北海道の中学校体育館設置箇所数は2024年10月1日現在で514箇所で、47都道府県中2位です。小学校体育館設置箇所数は887箇所で4位です。"
+    },
+    {
+      "question": "北海道の社会体育施設数は全国で何位？",
+      "answer": "北海道の社会体育施設数は2021年に人口100万人当たり719.3施設で、47都道府県中7位です。1978年は245施設でした。"
+    },
+    {
+      "question": "北海道のスポーツ年間行動者率は全国で何位？",
+      "answer": "北海道のスポーツ年間行動者率（10歳以上）は2021年に62.2%で、47都道府県中31位です。1996年は74.8%でした。"
+    },
+    {
+      "question": "北海道の20〜64歳の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査で、北海道の20〜64歳（年齢調整）の歩数は男性が1日7,912歩、女性が1日6,666歩です。順位はどちらも47都道府県中36位です。"
+    }
+  ]
+}

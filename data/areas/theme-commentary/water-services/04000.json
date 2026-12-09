@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "宮城県の水道管路の更新率は0.79%で、47都道府県中3位と最も高い側にあります。年度内に更新した水道管路延長は139.3kmで11位です。一方、水道管路の経年化率は29.27%で14位、法定耐用年数を経過した水道管路延長は5,144.74kmで15位です。水道管路の総延長は17,576.81kmで19位となっています。いずれも2024年度（2025年3月31日末）の値です。",
+  "faq": [
+    {
+      "question": "宮城県の水道管路の更新率は全国で何位？",
+      "answer": "宮城県の水道管路の更新率は0.79%で、47都道府県中3位です。2024年度（2025年3月31日末）の値で、全国でも高い水準にあります。"
+    },
+    {
+      "question": "宮城県の水道管路の経年化率は全国で何位？",
+      "answer": "宮城県の水道管路の経年化率は29.27%で、47都道府県中14位です。法定耐用年数を経過した水道管路延長は5,144.74kmで15位です。2024年度（2025年3月31日末）の値です。"
+    },
+    {
+      "question": "宮城県の水道管路の総延長はどれくらい？",
+      "answer": "宮城県の水道管路の総延長は17,576.81kmで、47都道府県中19位です。2024年度（2025年3月31日末）の値です。"
+    },
+    {
+      "question": "宮城県の上水道給水人口比率と下水道処理人口普及率は何位？",
+      "answer": "2023年度の宮城県の上水道給水人口比率は98.7%で10位、下水道処理人口普及率は83.8%で12位です。上水道給水人口比率は2012年度も98.7%でした。"
+    }
+  ]
+}

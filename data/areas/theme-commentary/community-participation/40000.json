@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "voter-turnout-governor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "福岡県は図書館の規模が全国の上位に入ります。図書館登録者数は2020年度に96.4万人で47都道府県中8位、図書館館外貸出冊数は1,791万冊で8位、図書館蔵書数は2021年に1,451万冊で9位です。一方、都道府県知事選挙投票率は2019年に42.72%で、比較できる11都道府県中10位でした。ボランティア年間行動者率（10歳以上）は2021年に19.1%で27位、まちづくり活動の年間行動者率は9%で27位です。",
+  "faq": [
+    {
+      "question": "福岡県の図書館登録者数は全国で何位？",
+      "answer": "福岡県の図書館登録者数は2020年度に96.4万人で、47都道府県中8位です。2007年度は156万人でした。"
+    },
+    {
+      "question": "福岡県の都道府県知事選挙投票率は全国で何位？",
+      "answer": "福岡県の都道府県知事選挙投票率は2019年に42.72%で、比較できる11都道府県中10位です。2007年は49.04%でした。"
+    },
+    {
+      "question": "福岡県のボランティア年間行動者率は全国で何位？",
+      "answer": "福岡県のボランティア年間行動者率（10歳以上）は2021年に19.1%で、47都道府県中27位です。2001年は30.5%でした。"
+    },
+    {
+      "question": "福岡県の図書館蔵書数は全国で何位？",
+      "answer": "福岡県の図書館蔵書数は2021年に1,451万冊で、47都道府県中9位です。2005年は1,061万冊でした。"
+    }
+  ]
+}

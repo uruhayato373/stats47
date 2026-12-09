@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "兵庫県で生活保護を受ける母子世帯数は2023年度に年度平均3,843世帯で、47都道府県中6位と多い水準です。1975年度は2,607世帯でした。母子世帯数は2020年に2.8万世帯で8位、父子世帯数は2,970世帯で9位です。母子世帯の母の就業割合は86.8%で40位と低めで、父子世帯の父の就業割合は94.2%で25位でした。",
+  "faq": [
+    {
+      "question": "兵庫県の母子世帯数は全国で何位？",
+      "answer": "兵庫県の母子世帯数は2020年に2.8万世帯で、47都道府県中8位です。1980年は1.8万世帯でした。父子世帯数は2020年に2,970世帯で9位です。"
+    },
+    {
+      "question": "兵庫県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "兵庫県の母子世帯の母の就業割合は2020年に86.8%で、労働状態不詳を除いた値です。47都道府県中40位で、全国の中では低い方に入ります。"
+    },
+    {
+      "question": "兵庫県で生活保護を受ける母子世帯はどのくらい？",
+      "answer": "兵庫県で生活保護を受ける母子世帯数は、2023年度の年度平均で3,843世帯です。47都道府県中6位で、1975年度の2,607世帯と比べた最新の値になります。"
+    },
+    {
+      "question": "兵庫県の児童扶養手当の受給者数は全国で何位？",
+      "answer": "兵庫県の児童扶養手当受給者数は、2023年度末に3.3万人で、47都道府県中8位です。1975年度末は9,619人でした。"
+    }
+  ]
+}

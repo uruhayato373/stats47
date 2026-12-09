@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "福井県の水道では、2024年度に年度内に更新した水道管路延長が25.12kmで47都道府県中47位となり、全国で最も少ない水準です。水道管路の更新率は0.32%で46位です。一方、水道管路の経年化率は31.88%で8位と高い方に入ります。水道管路の総延長は7,785.27kmで44位です。下水道処理人口普及率は2023年度に83.7%で13位でした。",
+  "faq": [
+    {
+      "question": "福井県の水道管路の更新率は全国で何位？",
+      "answer": "福井県の水道管路の更新率は2024年度（2025年3月31日末）で0.32%です。47都道府県中46位で、全国でも低い方に入ります。"
+    },
+    {
+      "question": "福井県の水道管路の経年化率は全国で何位？",
+      "answer": "福井県の水道管路の経年化率は2024年度（2025年3月31日末）で31.88%です。47都道府県中8位で、高い方に入ります。"
+    },
+    {
+      "question": "福井県で年度内に更新した水道管路は何km？",
+      "answer": "福井県が2024年度に更新した水道管路延長は25.12kmです。47都道府県中47位で、全国で最も少ない値です。水道管路の総延長は7,785.27kmです。"
+    },
+    {
+      "question": "福井県の上水道年間給水量は以前より減った？",
+      "answer": "福井県の上水道年間給水量は、2000年度の109,165千m³に対し、2022年度は93,374千m³です。2022年度の順位は47都道府県中43位です。"
+    }
+  ]
+}

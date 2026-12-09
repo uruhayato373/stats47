@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "千葉県の父子世帯数は2020年に3,782世帯で、47都道府県中6位です。生活保護を受ける母子世帯数は2023年度に年度平均2,750世帯で8位、母子世帯数は2020年に2.7万世帯で9位と、いずれも上位に入ります。一方、母子世帯の母の就業割合は2020年に88.2%で35位です。母子世帯数は1980年の1.4万世帯から2020年の2.7万世帯になりました。",
+  "faq": [
+    {
+      "question": "千葉県の父子世帯数は全国で何位？",
+      "answer": "千葉県の父子世帯数は2020年に3,782世帯で、47都道府県中6位です。1980年は3,406世帯でした。"
+    },
+    {
+      "question": "千葉県の生活保護を受ける母子世帯数は全国で何位？",
+      "answer": "千葉県で生活保護を受ける母子世帯数は、2023年度に年度平均2,750世帯で、47都道府県中8位です。1975年度は1,279世帯でした。"
+    },
+    {
+      "question": "千葉県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "千葉県の母子世帯の母の就業割合は、労働状態不詳を除いて2020年に88.2%で、47都道府県中35位です。父子世帯の父の就業割合は94.3%で22位です。"
+    },
+    {
+      "question": "千葉県の児童扶養手当の受給者数は全国で何位？",
+      "answer": "千葉県の児童扶養手当受給者数は、2023年度末に3万人で、47都道府県中9位です。1975年度は5,978人でした。"
+    }
+  ]
+}

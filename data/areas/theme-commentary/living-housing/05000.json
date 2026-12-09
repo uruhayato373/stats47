@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "秋田県の持ち家率は2023年に77.1%で、47都道府県中で最も高い1位です。持ち家の1住宅当たり延べ面積は154.3m²で5位、借家は51.3m²で8位と、住まいの広さも上位にあります。一方、単独世帯割合は2020年に30.55%で41位、世帯数は38.5万世帯で40位です。単独世帯割合は1980年の9.93%から30.55%になりました。空き家率は2023年に15.8%で22位で、1978年は4.8%でした。",
+  "faq": [
+    {
+      "question": "秋田県の持ち家率は全国で何位？",
+      "answer": "秋田県の持ち家率は2023年に77.1%で、47都道府県中1位で最も高くなっています。1978年は81.6%でした。"
+    },
+    {
+      "question": "秋田県の空き家率は全国で何位？",
+      "answer": "秋田県の空き家率は2023年に15.8%で、47都道府県中22位です。1978年の4.8%から15.8%になりました。"
+    },
+    {
+      "question": "秋田県の住宅の広さは全国でどのくらい？",
+      "answer": "2023年の1住宅当たり延べ面積は、持ち家が154.3m²で47都道府県中5位、借家が51.3m²で8位です。持ち家は1978年に140.1m²でした。"
+    },
+    {
+      "question": "秋田県の単独世帯割合は全国で何位？",
+      "answer": "秋田県の単独世帯割合は2020年に30.55%で、47都道府県中41位です。1980年は9.93%でした。核家族世帯率は52.98%で37位です。"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "茨城県の市民参加と地域活動では、市区町村長選挙投票率が2019年に43.82％で、投票率を比べられる40都道府県中37位でした。2007年は56.56％でした。ボランティアの年間行動者率（10歳以上）は2021年に17.1％で47都道府県中37位、2001年は28.3％でした。まちづくり活動の年間行動者率（10歳以上）も2021年に7.1％で37位です。一方、図書館蔵書数は2021年に1,072万冊で12位、図書館館外貸出冊数は2020年度に1,105万冊で13位と、図書館の資料面では上位に入っています。",
+  "faq": [
+    {
+      "question": "茨城県のボランティア行動者率は全国で何位？",
+      "answer": "茨城県のボランティア年間行動者率（10歳以上）は2021年に17.1％で、47都道府県中37位です。2001年は28.3％でした。"
+    },
+    {
+      "question": "茨城県の市区町村長選挙の投票率は全国で何位？",
+      "answer": "茨城県の市区町村長選挙投票率は2019年に43.82％で、40都道府県中37位でした。2007年は56.56％でした。"
+    },
+    {
+      "question": "茨城県の図書館の蔵書数は全国で何位？",
+      "answer": "茨城県の図書館蔵書数は2021年に1,072万冊で、47都道府県中12位です。2005年は779万冊でした。"
+    },
+    {
+      "question": "茨城県のまちづくり活動の行動者率は何位？",
+      "answer": "茨城県のまちづくり活動の年間行動者率（10歳以上）は2021年に7.1％で、47都道府県中37位です。"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "千葉県の2025年の物価は、全国を100とした指数で総合が100.5となり、47都道府県中5位(最も高い側)です。目立つのは住居で、111.8と2位に入ります。2013年の101.6から2025年は111.8になりました。家賃除く総合は100.4で9位です。食料は99.1で28位、光熱・水道は100.3で32位と、中位から下位寄りの順位です。",
+  "faq": [
+    {
+      "question": "千葉県の物価(総合)は全国で何位?",
+      "answer": "2025年の千葉県の総合は全国を100として100.5で、47都道府県中5位です。2013年は99.4でした。"
+    },
+    {
+      "question": "千葉県の住居の物価は全国で何位?",
+      "answer": "2025年の千葉県の住居は全国を100として111.8で、47都道府県中2位です。2013年の101.6から2025年は111.8になりました。"
+    },
+    {
+      "question": "千葉県の食料の物価は全国で何位?",
+      "answer": "2025年の千葉県の食料は全国を100として99.1で、47都道府県中28位です。2013年は98.8でした。"
+    },
+    {
+      "question": "千葉県の光熱・水道の物価は全国で何位?",
+      "answer": "2025年の千葉県の光熱・水道は全国を100として100.3で、47都道府県中32位です。2013年は101.3でした。"
+    }
+  ]
+}

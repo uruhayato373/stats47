@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "山梨県の2025年の菓子類の支出額は9.7万円で、47都道府県中45位と下位にあります。外食の支出額は15.6万円で41位、食料費は104万円で40位、パンの購入量は33,049gで39位です。一方、エンゲル係数は30.3%で18位と中位に入ります。外食の支出額は2000年の19.1万円から2025年の15.6万円になりました。",
+  "faq": [
+    {
+      "question": "山梨県の菓子類の支出額は全国で何位？",
+      "answer": "2025年の山梨県の菓子類の支出額は9.7万円で、47都道府県中45位です。全国で最も少ない側に近い順位です。2000年は8万円でした。"
+    },
+    {
+      "question": "山梨県の外食の支出額は全国で何位？",
+      "answer": "2025年の山梨県の外食の支出額は15.6万円で、47都道府県中41位です。2000年の19.1万円と比べると、2025年は15.6万円になっています。"
+    },
+    {
+      "question": "山梨県のエンゲル係数は全国で何位？",
+      "answer": "2025年の山梨県のエンゲル係数は30.3%で、47都道府県中18位です。2007年は25.5%でした。順位は中位に位置しています。"
+    },
+    {
+      "question": "山梨県の食料費は全国で何位？",
+      "answer": "2025年の山梨県の食料費は104万円で、47都道府県中40位です。2000年は100万円でした。消費支出総額は344万円で37位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福井県の1人当たり最終エネルギー消費量は2022年度に129.91GJで、47都道府県中10位と上位です。2007年度は133.1GJでした。一方、最終エネルギー消費量そのものは2022年度に98,704TJで38位で、2007年度の108,729TJから減っています。2023年度（暫定値）の部門別では、家庭乗用車が6,850.58TJで42位、業務他部門が12,485.57TJで41位、家庭部門が12,245.87TJで39位と、いずれも下位です。電力需要量は2023年度に7,139,463MWhで36位でした。",
+  "faq": [
+    {
+      "question": "福井県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の福井県の1人当たり最終エネルギー消費量は129.91GJで、47都道府県中10位です。2007年度は133.1GJでした。"
+    },
+    {
+      "question": "福井県の最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の福井県の最終エネルギー消費量は98,704TJで、47都道府県中38位です。2007年度の108,729TJと比べると、値は小さくなっています。"
+    },
+    {
+      "question": "福井県の電力需要量は全国で何位？",
+      "answer": "2023年度の福井県の電力需要量は7,139,463MWhで、47都道府県中36位です。2016年度は8,032,004MWhでした。"
+    },
+    {
+      "question": "福井県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "2023年の福井県の太陽光発電機のある住宅率は4.6%で、47都道府県中34位です。"
+    }
+  ]
+}

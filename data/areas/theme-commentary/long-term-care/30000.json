@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "和歌山県で65歳以上の一人暮らしの割合は2020年に21.1%で、47都道府県中6位と最も高い方から数えて上位です。1980年は10.8%でした。老人ホーム数は2023年に65歳以上人口10万人あたり100所で13位、1997年は36.7所でした。老人ホーム定員数は65歳以上人口千人あたり40.7人で19位です。一方、要支援・要介護認定者数は2024年度末に6.8万人で34位、介護保険給付費用額は2023年度に1,058億円で39位と、順位は中位より下です。",
+  "faq": [
+    {
+      "question": "和歌山県の65歳以上の一人暮らしの割合は全国で何位？",
+      "answer": "2020年の65歳以上の一人暮らしの割合は21.1%で、47都道府県中6位です。割合が高い方から数えた順位です。1980年は10.8%でした。"
+    },
+    {
+      "question": "和歌山県の老人ホーム数は全国で何位？",
+      "answer": "2023年の老人ホーム数は、65歳以上人口10万人あたり100所で、47都道府県中13位です。1997年は36.7所でした。"
+    },
+    {
+      "question": "和歌山県の要支援・要介護認定者数は何人で、全国で何位？",
+      "answer": "2024年度末（2025年3月31日）の要支援・要介護認定者数は6.8万人で、47都道府県中34位です。人数の多い方から数えた順位です。"
+    },
+    {
+      "question": "和歌山県の介護職員の平均年収はいくらで、全国で何位？",
+      "answer": "2023年の介護職員の平均年収は361万円で、47都道府県中24位です。2020年は350万円でした。"
+    }
+  ]
+}

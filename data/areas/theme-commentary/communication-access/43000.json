@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "熊本県で順位が際立つのは公衆電話設置台数とパソコン所有数量です。公衆電話は2024年度に人口千人あたり0.59個で47都道府県中44位と少ない側で、1975年度の5.25個から減っています。パソコン所有数量は2014年に二人以上世帯千世帯あたり1,089台で42位でした。一方、携帯電話通信料は2025年の1世帯の年間支出が11.7万円で15位と高い側にあります。ブロードバンド契約数は2024年度に118万契約で24位で、2012年度の39.2万契約から増えています。",
+  "faq": [
+    {
+      "question": "熊本県の公衆電話設置台数は全国で何位？",
+      "answer": "2024年度の熊本県の公衆電話設置台数は人口千人あたり0.59個で、47都道府県中44位です。1975年度は人口千人あたり5.25個でした。"
+    },
+    {
+      "question": "熊本県の携帯電話通信料は全国で何位？",
+      "answer": "2025年の熊本県の携帯電話通信料は1世帯の年間支出で11.7万円となり、47都道府県中15位です。2000年は3.3万円でした。"
+    },
+    {
+      "question": "熊本県のブロードバンド契約数は全国で何位？",
+      "answer": "2024年度の熊本県のブロードバンド契約数は118万契約で、47都道府県中24位です。2012年度は39.2万契約でした。"
+    },
+    {
+      "question": "熊本県のパソコン所有数量は全国で何位？",
+      "answer": "2014年の熊本県のパソコン所有数量は二人以上世帯千世帯あたり1,089台で、47都道府県中42位です。1984年は33台でした。"
+    }
+  ]
+}

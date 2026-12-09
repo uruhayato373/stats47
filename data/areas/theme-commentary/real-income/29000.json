@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "奈良県の実質可処分所得は2024年に60.7万円で、47都道府県中3位と全国でも上位です。家賃差引後の参考月額も58.8万円で4位、平均貯蓄率は41.7%で7位と高い水準にあります。一方、可処分所得は2025年に52.9万円で23位、消費支出（全費目）は2024年に29.1万円で25位と中位です。可処分所得は1975年の24万円から52.9万円になりました。",
+  "faq": [
+    {
+      "question": "奈良県の実質可処分所得は全国で何位？",
+      "answer": "奈良県の実質可処分所得は2024年に60.7万円で、47都道府県中3位です。全国でも上位に入っています。2013年は49.4万円でした。"
+    },
+    {
+      "question": "奈良県の平均貯蓄率は全国で何位？",
+      "answer": "奈良県の平均貯蓄率は2024年に41.7%で、47都道府県中7位です。1975年は15.7%でした。"
+    },
+    {
+      "question": "奈良県の可処分所得は全国で何位？",
+      "answer": "奈良県の可処分所得は2025年に52.9万円で、47都道府県中23位です。1975年の24万円から、2025年には52.9万円になりました。"
+    },
+    {
+      "question": "奈良県の家賃差引後の参考月額は全国で何位？",
+      "answer": "奈良県の家賃差引後の参考月額は2024年に58.8万円で、47都道府県中4位です。2007年は44万円でした。"
+    }
+  ]
+}

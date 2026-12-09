@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮崎県の母子世帯の母の就業割合は2020年に90.3%で、47都道府県中15位と上位です。父子世帯の父の就業割合は93.8%で34位でした。母子世帯数は8,683世帯で25位、1980年の5,651世帯から増えています。父子世帯数は875世帯で28位、1980年の946世帯より少なくなっています。生活保護を受ける母子世帯数は2023年度に468世帯で、1975年度の1,113世帯より少なくなりました。",
+  "faq": [
+    {
+      "question": "宮崎県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "2020年の宮崎県の母子世帯の母の就業割合（労働状態不詳を除く）は90.3%で、47都道府県中15位です。全国の中でも上位に入っています。"
+    },
+    {
+      "question": "宮崎県の母子世帯数と父子世帯数は全国で何位？",
+      "answer": "2020年の母子世帯数は8,683世帯で47都道府県中25位、父子世帯数は875世帯で28位です。母子世帯数は1980年の5,651世帯から増え、父子世帯数は1980年の946世帯から減っています。"
+    },
+    {
+      "question": "宮崎県で生活保護を受ける母子世帯はどのくらい？",
+      "answer": "2023年度の年度平均で468世帯あり、47都道府県中23位です。1975年度は1,113世帯でした。"
+    },
+    {
+      "question": "宮崎県の児童扶養手当の受給者数は全国で何位？",
+      "answer": "2023年度末の児童扶養手当受給者数は1.1万人で、47都道府県中24位です。1975年度の4,168人と比べると、受給者数は多くなっています。"
+    }
+  ]
+}

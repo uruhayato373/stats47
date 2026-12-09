@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "栃木県は、ガソリン消費量（県庁所在市・二人以上世帯の年間値）が2025年に630.01lで47都道府県中5位と上位です。バス事業者は2013年度に208社で9位、交通・通信支出（二人以上世帯・10〜11月の月平均）は2024年に5.4万円で8位でした。自動車所有数量は二人以上世帯千世帯当たり1,893台（2014年）で11位で、1979年の956台から増えています。一方、乗合バス通勤・通学者数は2020年に7,928人で30位です。",
+  "faq": [
+    {
+      "question": "栃木県の自動車所有数量は全国で何位？",
+      "answer": "栃木県の自動車所有数量は、二人以上世帯千世帯当たり1,893台（2014年）で、47都道府県中11位です。1979年は956台でした。"
+    },
+    {
+      "question": "栃木県のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市の二人以上世帯の年間値で、2025年は630.01lでした。47都道府県中5位です。2007年は683.77lでした。"
+    },
+    {
+      "question": "栃木県の乗合バスや鉄道で通勤・通学する人は全国で何位？",
+      "answer": "2020年の乗合バス通勤・通学者数は7,928人で30位、鉄道・電車通勤・通学者数は3.2万人で21位です。2010年はそれぞれ9,061人、3.3万人でした。"
+    },
+    {
+      "question": "栃木県の自家用車で通勤・通学する人は何人？",
+      "answer": "2020年の自家用車通勤・通学者数は66.1万人で、47都道府県中15位です。2010年は65.6万人でした。"
+    }
+  ]
+}

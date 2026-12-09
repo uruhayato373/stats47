@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "00000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "全国の教育・文化は、学校や公民館の数が減る一方で、図書館の数が増えています。小学校数は可住地100km²当たり、1975年度の20.52校から2024年度の15.31校になりました。中学校数は8.95校から8.04校、高等学校数は4.12校から3.88校です。図書館数は人口100万人当たり9.5館から2021年度に27館となりました。公民館数は人口100万人当たり140.7館から104.9館です。",
+  "faq": [
+    {
+      "question": "全国の小学校数はどれくらい？",
+      "answer": "2024年度の全国の小学校数は、可住地100km²当たり15.31校です。1975年度は20.52校で、最新の値はそれより少なくなっています。"
+    },
+    {
+      "question": "全国の図書館数は増えている？",
+      "answer": "増えています。人口100万人当たりの図書館数は、1975年度の9.5館から2021年度には27館になりました。"
+    },
+    {
+      "question": "全国の公民館数はどれくらい？",
+      "answer": "2021年度の全国の公民館数は、人口100万人当たり104.9館です。1975年度は140.7館で、最新の値はそれより少なくなっています。"
+    },
+    {
+      "question": "図書館の貸出冊数は増えている？",
+      "answer": "増えてはいません。図書館貸出冊数は、2007年度の6.3億冊に対して、2020年度は5.3億冊でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "大分県の2024年度の廃業率（雇用保険適用事業所）は4.3%で、47都道府県中3位と全国でも高い水準です。2022年度は3.5%でした。開業率は2024年度が3.5%で15位、2022年度は3.4%でした。年度内の消滅事業所数は958所で27位、2022年度の768所から並べると増えています。新規成立事業所数は776所で28位、2022年度は761所でした。",
+  "faq": [
+    {
+      "question": "大分県の廃業率は全国で何位？",
+      "answer": "大分県の2024年度の廃業率（雇用保険適用事業所）は4.3%で、47都道府県中3位です。順位は高い方から数えたもので、全国でも高い水準にあります。2022年度は3.5%でした。"
+    },
+    {
+      "question": "大分県の開業率は全国で何位？",
+      "answer": "大分県の2024年度の開業率（雇用保険適用事業所）は3.5%で、47都道府県中15位です。2022年度は3.4%でした。"
+    },
+    {
+      "question": "大分県の年度内の新規成立事業所数と消滅事業所数は？",
+      "answer": "2024年度の新規成立事業所数は776所で28位、消滅事業所数は958所で27位です。2022年度は新規成立が761所、消滅が768所でした。"
+    },
+    {
+      "question": "大分県の企業数は全国で何位？",
+      "answer": "2021年の会社・個人経営の企業総数は3.2万企業等で、47都道府県中34位です。このうち常用雇用者0〜4人の企業は2.4万企業等で36位です。"
+    }
+  ]
+}

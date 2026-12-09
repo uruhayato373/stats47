@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "voter-turnout-governor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "徳島県の市民参加と地域活動では、市区町村長選挙投票率が2019年に64.17%で、40都道府県中13位と上位です。都道府県議会議員選挙投票率は48.27%で41都道府県中14位でした。一方、図書館蔵書数は2021年に418万冊で47都道府県中41位、館外貸出冊数は2020年度に346万冊で40位と下位です。ボランティア年間行動者率（10歳以上）は2021年に17.4%で35位で、2001年の27.9%より低くなっています。",
+  "faq": [
+    {
+      "question": "徳島県の市区町村長選挙投票率は全国で何位？",
+      "answer": "2019年の徳島県の市区町村長選挙投票率は64.17%で、40都道府県中13位です。2007年は60.27%でした。"
+    },
+    {
+      "question": "徳島県のボランティア年間行動者率は全国で何位？",
+      "answer": "2021年の徳島県のボランティア年間行動者率（10歳以上）は17.4%で、47都道府県中35位です。2001年は27.9%でした。"
+    },
+    {
+      "question": "徳島県の図書館蔵書数は全国で何位？",
+      "answer": "2021年の徳島県の図書館蔵書数は418万冊で、47都道府県中41位です。2005年は358万冊でした。館外貸出冊数は2020年度に346万冊で40位です。"
+    },
+    {
+      "question": "徳島県の都道府県知事選挙投票率は何位？",
+      "answer": "2019年の徳島県の都道府県知事選挙投票率は48.34%で、11都道府県中7位です。2007年は56.51%でした。"
+    }
+  ]
+}

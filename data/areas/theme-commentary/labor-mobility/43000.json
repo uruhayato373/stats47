@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "熊本県の転職率は2022年に4.7%で、47都道府県中6位と上位です。1977年は2.6%でした。有効求人倍率は2022年度に1.58倍で11位、1975年度の0.38倍から上がっています。離職率は2022年に4%で13位、1977年は3.6%でした。男性の月間平均実労働時間は2024年に175時間で32位と、順位は下位寄りです。2020年は181時間でした。",
+  "faq": [
+    {
+      "question": "熊本県の転職率は全国で何位？",
+      "answer": "熊本県の転職率は2022年に4.7%で、47都道府県中6位です。最も高い側に入ります。1977年は2.6%でした。"
+    },
+    {
+      "question": "熊本県の有効求人倍率は全国で何位？",
+      "answer": "熊本県の有効求人倍率は2022年度に1.58倍で、47都道府県中11位です。1975年度は0.38倍でした。"
+    },
+    {
+      "question": "熊本県の失業率は全国で何位？",
+      "answer": "熊本県の失業率は2020年に3.9%で、47都道府県中19位です。1975年は2.8%でした。"
+    },
+    {
+      "question": "熊本県の男性の労働時間は全国で何位？",
+      "answer": "熊本県の男性の月間平均実労働時間は2024年に175時間で、47都道府県中32位です。2020年は181時間でした。"
+    }
+  ]
+}

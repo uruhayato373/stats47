@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "大分県の上水道給水人口比率は2023年度に90.1%で、47都道府県中45位と、全国で最も低い側に近い水準です。2012年度は89.4%でした。下水道処理人口普及率は55.8%で41位です。水道管路は、総延長が9,888.01kmで38位、法定耐用年数を経過した延長が2,150.44kmで41位と、いずれも全国で短い側です。経年化率は21.75%で36位、更新率は0.49%で30位でした。",
+  "faq": [
+    {
+      "question": "大分県の上水道給水人口比率は全国で何位？",
+      "answer": "2023年度の大分県の上水道給水人口比率は90.1%で、47都道府県中45位です。全国で最も低い側に近い位置です。2012年度は89.4%でした。"
+    },
+    {
+      "question": "大分県の水道管路の経年化率は全国で何位？",
+      "answer": "2024年度（2025年3月31日末）の大分県の水道管路の経年化率は21.75%で、47都道府県中36位です。順位は高い方から数えており、全国では比較的低い側にあたります。"
+    },
+    {
+      "question": "大分県の水道管路の更新率は全国で何位？",
+      "answer": "2024年度（2025年3月31日末）の大分県の水道管路の更新率は0.49%で、47都道府県中30位です。年度内に更新した水道管路延長は47.96kmで、35位でした。"
+    },
+    {
+      "question": "大分県の下水道処理人口普及率は全国で何位？",
+      "answer": "2023年度の大分県の下水道処理人口普及率は55.8%で、47都道府県中41位です。全国で低い側に位置しています。"
+    }
+  ]
+}

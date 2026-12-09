@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "大分県の失業率は2020年に4.2％で、47都道府県中6位（最も高い側から数えた順位）でした。就職率（公共職業安定所）も2021年度は8.1％で7位です。一方、テレワーク率は2022年に8％で38位、就業異動率は2022年に7.1％で35位と低い側にあります。有効求人倍率は2022年度に1.48倍で20位、1975年度は0.46倍でした。",
+  "faq": [
+    {
+      "question": "大分県の失業率は全国で何位？",
+      "answer": "大分県の失業率は2020年に4.2％で、47都道府県中6位です。1975年は2.6％でした。順位は高い側から数えたもので、全国でも上位に入っています。"
+    },
+    {
+      "question": "大分県の有効求人倍率は全国で何位？",
+      "answer": "大分県の有効求人倍率は2022年度に1.48倍で、47都道府県中20位です。最初の年にあたる1975年度は0.46倍でした。"
+    },
+    {
+      "question": "大分県のテレワーク率は全国で何位？",
+      "answer": "大分県のテレワーク率は2022年に8％で、47都道府県中38位です。全国では低い側に位置しています。"
+    },
+    {
+      "question": "大分県の離職率と転職率は全国で何位？",
+      "answer": "大分県の離職率は2022年に3.7％で26位、転職率は3.9％で30位です。1977年は離職率が3.9％、転職率が2.6％でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "岩手県の飲食・生活関連サービスで順位が最も高いのは、映像・音声・文字情報制作業の企業売上高で、2020年（2021年調査）は171億円、47都道府県中22位です。この業種の事業所数は2021年に138事業所、従業者数は1,107人で、どちらも23位でした。洗濯・理容・美容・浴場業の企業売上高は334億円で36位と低めです。飲食店数は人口千人あたり、1975年の4.13店に対し2006年は5.26店で、31位でした。",
+  "faq": [
+    {
+      "question": "岩手県の飲食店数（人口千人あたり）は全国で何位？",
+      "answer": "2006年の岩手県の飲食店数は人口千人あたり5.26店で、47都道府県中31位です。1975年は人口千人あたり4.13店で、2006年の値はそれより高くなっています。"
+    },
+    {
+      "question": "岩手県の洗濯・理容・美容・浴場業の売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の岩手県の洗濯・理容・美容・浴場業の企業売上高は334億円で、47都道府県中36位です。企業純付加価値額は159億円で31位でした。"
+    },
+    {
+      "question": "岩手県の洗濯・理容・美容・浴場業の事業所数と従業者数は全国で何位？",
+      "answer": "2021年の岩手県の洗濯・理容・美容・浴場業は、事業所数が4,307事業所で47都道府県中29位、従業者数が1万人で30位です。"
+    },
+    {
+      "question": "岩手県の映像・音声・文字情報制作業は全国で何位？",
+      "answer": "岩手県の映像・音声・文字情報制作業は、2021年の事業所数が138事業所、従業者数が1,107人でいずれも47都道府県中23位です。2020年（2021年調査）の企業売上高は171億円で22位でした。"
+    }
+  ]
+}

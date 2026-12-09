@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "宮城県の平均貯蓄率は2024年に39.1%で、47都道府県中11位と上位です。1975年は13.6%でした。消費支出（全費目）は2024年に30.3万円で17位、実質可処分所得は2024年に54.4万円で18位です。一方、勤労者世帯の1世帯当たり月額の実収入は2025年に61.4万円で31位にとどまります。可処分所得は2025年に51.9万円で27位で、1975年の22.5万円から上がっています。",
+  "faq": [
+    {
+      "question": "宮城県の平均貯蓄率は全国で何位？",
+      "answer": "宮城県の平均貯蓄率は2024年に39.1%で、47都道府県中11位です。大きい順の上位にあたります。1975年は13.6%でした。"
+    },
+    {
+      "question": "宮城県の実質可処分所得は全国で何位？",
+      "answer": "宮城県の実質可処分所得は2024年に54.4万円で、47都道府県中18位です。2013年の40.6万円から、最新の値は54.4万円になっています。"
+    },
+    {
+      "question": "宮城県の実収入は全国で何位？",
+      "answer": "宮城県の勤労者世帯の1世帯当たり月額の実収入は2025年に61.4万円で、47都道府県中31位です。1975年は25万円でした。"
+    },
+    {
+      "question": "宮城県の可処分所得は全国で何位？",
+      "answer": "宮城県の可処分所得は2025年に51.9万円で、47都道府県中27位です。1975年は22.5万円で、最新の値はそれより高くなっています。"
+    }
+  ]
+}

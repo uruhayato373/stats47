@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "奈良県の特定健診受診率は2024年度に53.16%で、47都道府県中45位と下位です。歯科健診受診延人員は2023年度に人口千人あたり15.9人で46位、特定健診受診者のメタボ該当割合は2024年度に15.71%で44位でした。特定保健指導実施率も24.8%で42位にとどまります。歯科健診受診延人員は2021年度の16.7人から2023年度は15.9人になりました。",
+  "faq": [
+    {
+      "question": "奈良県の特定健診受診率は全国で何位？",
+      "answer": "奈良県の特定健診受診率は2024年度に53.16%で、47都道府県中45位です。順位は大きい順で、全国でも低い水準に位置しています。"
+    },
+    {
+      "question": "奈良県の歯科健診受診延人員は全国で何位？",
+      "answer": "2023年度の奈良県の歯科健診受診延人員は人口千人あたり15.9人で、47都道府県中46位です。2021年度は16.7人でした。"
+    },
+    {
+      "question": "奈良県のメタボ該当割合は全国で何位？",
+      "answer": "奈良県の特定健診受診者のメタボ該当割合は2024年度に15.71%で、47都道府県中44位です。特定保健指導実施率は24.8%で42位です。"
+    },
+    {
+      "question": "奈良県の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の奈良県の野菜摂取量は年齢調整で男性が1日251g、女性が1日235gです。順位はどちらも47都道府県中37位です。"
+    }
+  ]
+}

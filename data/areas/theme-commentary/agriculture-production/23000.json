@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "愛知県の農家数は2019年に61,055戸で、47都道府県中6位です。基幹的農業従事者数（販売農家）は2014年に5.5万人で10位でした。農業産出額は2024年に3,551億円で8位、年間生乳生産量は2025年（確報）に129,203tで8位です。農業就業者1人当たりの農業産出額は2018年に489万円で9位です。一方、耕地面積は2024年度に72,000haで17位です。耕地面積は1975年度の106,200haから72,000haになりました。",
+  "faq": [
+    {
+      "question": "愛知県の農業産出額は全国で何位？",
+      "answer": "愛知県の農業産出額は2024年に3,551億円で、47都道府県中8位です。1975年は2,992億円でした。"
+    },
+    {
+      "question": "愛知県の農家数は全国で何位？",
+      "answer": "愛知県の農家数は2019年に61,055戸で、47都道府県中6位です。1975年は155,490戸でした。"
+    },
+    {
+      "question": "愛知県の生乳生産量は全国で何位？",
+      "answer": "愛知県の年間生乳生産量は2025年（確報）に129,203tで、47都道府県中8位です。乳用牛の飼養頭数は2025年に1.8万頭で、同じく8位です。"
+    },
+    {
+      "question": "愛知県の耕地面積は全国で何位？",
+      "answer": "愛知県の耕地面積は2024年度に72,000haで、47都道府県中17位です。1975年度は106,200haでした。"
+    }
+  ]
+}

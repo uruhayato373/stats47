@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "石川県の2022年度の地方財政では、経常収支比率が92.3%で47都道府県中33位、人件費割合が20.36%で33位でした。実質公債費比率は12.5%で12位、将来負担比率は198.2%で15位です。財政力指数は0.48で22位でした。経常収支比率は1975年度の82.2%から92.3%になり、将来負担比率は2011年度の239.7%から198.2%になっています。",
+  "faq": [
+    {
+      "question": "石川県の財政力指数は全国で何位？",
+      "answer": "石川県の2022年度の財政力指数は0.48で、47都道府県中22位です。1975年度は0.47でした。"
+    },
+    {
+      "question": "石川県の経常収支比率は全国で何位？",
+      "answer": "石川県の2022年度の経常収支比率は92.3%で、47都道府県中33位です。1975年度は82.2%でした。"
+    },
+    {
+      "question": "石川県の将来負担比率は全国で何位？",
+      "answer": "石川県の2022年度の将来負担比率は198.2%で、47都道府県中15位です。2011年度は239.7%でした。"
+    },
+    {
+      "question": "石川県の人口1人当たりの歳出決算総額は全国で何位？",
+      "answer": "石川県の2022年度の人口1人当たり歳出決算総額は114万円で、47都道府県中23位です。1975年度は27.1万円でした。"
+    }
+  ]
+}

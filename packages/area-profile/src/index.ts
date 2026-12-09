@@ -28,6 +28,7 @@ export type {
   DatabookKakeiTopItem,
   DatabookMetricValue,
 } from "./types/databook-snapshot";
+export { areaDatabookKeyPath } from "./types/databook-snapshot";
 
 // 市区町村ページの「よくある質問」(データブックの値から決まった文で組む。MUNI-CITY-PAGE-SNIPPET-01)
 export { buildCityFaq, CITY_FAQ_ELDERLY_KEY, type CityFaqItem } from "./city-faq/build-city-faq";

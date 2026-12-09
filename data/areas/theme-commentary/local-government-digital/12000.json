@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-government-digital",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "prefectural-dx-online-procedure-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-dx-online-procedure-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-eltax-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-recruitment-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "千葉県の自治体DXでは、環境性能割のオンライン申請件数が2023年度に10万件で全国7位、申請総件数が54万件で全国4位と上位です。手続オンライン化率は2023年4月1日調査時点で88.89％、全国11位でした。一方、採用試験申請利用率は2022年度に69％で全国45位、eLTAX申請利用率は67.8％で全国40位と下位にあります。環境性能割申告のオンライン利用率は2023年度に18.52％で、全国21位でした。",
+  "faq": [
+    {
+      "question": "千葉県の手続オンライン化率は全国で何位？",
+      "answer": "千葉県の手続オンライン化率は、2023年4月1日調査時点で88.89％です。全国47都道府県中11位で、上位に入っています。オンライン化済の手続数は16手続で、こちらも11位です。"
+    },
+    {
+      "question": "千葉県のeLTAX申請利用率は全国で何位？",
+      "answer": "千葉県のeLTAX申請利用率は2022年度に67.8％で、47都道府県中40位でした。同じ年度の採用試験申請利用率は69％で、47都道府県中45位となっています。"
+    },
+    {
+      "question": "千葉県の環境性能割のオンライン申請は全国でどのくらい？",
+      "answer": "2023年度の千葉県の環境性能割のオンライン申請件数は10万件で全国7位です。申請総件数は54万件で全国4位、オンライン利用率は18.52％で全国21位でした。"
+    },
+    {
+      "question": "千葉県の人件費割合は全国で何位？",
+      "answer": "千葉県の人件費割合は2022年度に23.36％で、47都道府県中11位です。1975年度は41.01％でした。"
+    }
+  ]
+}

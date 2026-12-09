@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "00000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "全国の睡眠時間は2021年度に女性が467分、男性が476分でした。女性は1986年度の459分から長くなり、男性は1986年度の476分と同じ値です。家事時間は女性が1991年度の172分から2021年度に153分へ短くなり、男性は11分から26分になりました。有業者の仕事時間は女性が1981年度の354分から282分、男性が440分から387分になっています。趣味・娯楽時間は女性が19分から31分、男性が30分から50分です。",
+  "faq": [
+    {
+      "question": "全国の睡眠時間はどれくらい？",
+      "answer": "2021年度の全国の睡眠時間は、女性が467分、男性が476分です。1986年度は女性が459分、男性が476分でした。"
+    },
+    {
+      "question": "家事時間は増えている？",
+      "answer": "女性の家事時間は1991年度の172分から2021年度の153分になりました。男性は1991年度の11分から2021年度の26分になっています。"
+    },
+    {
+      "question": "有業者の仕事時間はどれくらい？",
+      "answer": "2021年度の有業者の仕事時間は、女性が282分、男性が387分です。1981年度は女性が354分、男性が440分でした。"
+    },
+    {
+      "question": "有業者の趣味・娯楽時間は増えている？",
+      "answer": "女性有業者の趣味・娯楽時間は1981年度の19分から2021年度の31分になりました。男性有業者は1981年度の30分から2021年度の50分です。"
+    }
+  ]
+}

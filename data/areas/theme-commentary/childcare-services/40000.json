@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福岡県は、保育所等利用率（在所児数／定員数）が2020年に97.3%で、47都道府県中5位と高い水準です。保育所等利用申込者数も2025年4月1日現在で12.4万人と7位に入ります。一方、0～5歳人口10万人当たりの保育所等数は2020年に418.1所で45位、認定こども園数は2024年に114.1園で42位と、下位に位置します。保育士の平均年収は2023年に391万円で13位でした。",
+  "faq": [
+    {
+      "question": "福岡県の保育所等利用率は全国で何位？",
+      "answer": "福岡県の保育所等利用率（在所児数／定員数）は2020年に97.3%で、47都道府県中5位です。1975年は97.9%でした。"
+    },
+    {
+      "question": "福岡県の保育所等数は全国で何位？",
+      "answer": "福岡県の0～5歳人口10万人当たりの保育所等数は、2020年に418.1所で47都道府県中45位です。1975年は151.9所でした。"
+    },
+    {
+      "question": "福岡県の保育士の平均年収は全国で何位？",
+      "answer": "福岡県の保育士の平均年収は2023年に391万円で、47都道府県中13位です。2020年は356万円でした。"
+    },
+    {
+      "question": "福岡県の認定こども園数は全国で何位？",
+      "answer": "福岡県の0～5歳人口10万人当たりの認定こども園数は、2024年に114.1園で47都道府県中42位です。2015年は21.8園でした。"
+    }
+  ]
+}

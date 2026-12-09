@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "奈良県の1人当たり最終エネルギー消費量は2022年度に64.36GJで、47都道府県中46位と最も低い水準に近い位置です。産業部門の最終エネルギー消費量も2023年度（暫定値）は9,991.15TJで46位です。最終エネルギー消費量全体は2022年度に85,296TJで41位となり、2007年度の96,779TJから減っています。一方、太陽光発電機のある住宅率は2023年に6.4%で26位と、中位に位置します。",
+  "faq": [
+    {
+      "question": "奈良県の最終エネルギー消費量は全国で何位？",
+      "answer": "奈良県の最終エネルギー消費量は2022年度に85,296TJで、47都道府県中41位です。2007年度は96,779TJでした。"
+    },
+    {
+      "question": "奈良県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の奈良県の1人当たり最終エネルギー消費量は64.36GJで、47都道府県中46位です。2007年度は68.51GJでした。"
+    },
+    {
+      "question": "奈良県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "奈良県の太陽光発電機のある住宅率は2023年に6.4%で、47都道府県中26位です。全国の中ほどに位置します。"
+    },
+    {
+      "question": "奈良県の部門別の最終エネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）で、産業部門は9,991.15TJで46位、業務他部門は15,502.97TJで34位、家庭部門は17,978.38TJで28位です。家庭乗用車は9,263.59TJで33位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "高知県の飲食店数は、2006年に人口千人あたり6.91店で、47都道府県中3位です。1975年の6.22店から並べると、人口千人あたりの店数は多い水準にあります。一方、洗濯・理容・美容・浴場業は規模が小さく、2021年の事業所数は2,480事業所で44位、従業者数は5,188人で46位です。2020年の企業売上高は161億円で47位、企業純付加価値額は74.9億円で46位でした。映像・音声・文字情報制作業の従業者数は2021年に847人で31位です。",
+  "faq": [
+    {
+      "question": "高知県の飲食店数は人口あたりで全国何位？",
+      "answer": "高知県の飲食店数は、2006年に人口千人あたり6.91店で、47都道府県中3位です。1975年は人口千人あたり6.22店でした。"
+    },
+    {
+      "question": "高知県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の高知県の洗濯・理容・美容・浴場業は2,480事業所で、47都道府県中44位です。従業者数は5,188人で46位となっています。"
+    },
+    {
+      "question": "高知県の洗濯・理容・美容・浴場業の企業売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の企業売上高は161億円で、47都道府県中47位、最も少ない順位です。企業純付加価値額は74.9億円で46位です。"
+    },
+    {
+      "question": "高知県の映像・音声・文字情報制作業は全国で何位？",
+      "answer": "2021年の事業所数は71事業所で42位です。従業者数は847人で31位、2020年（2021年調査）の企業売上高は134億円で31位です。"
+    }
+  ]
+}

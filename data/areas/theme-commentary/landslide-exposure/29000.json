@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "奈良県の土砂災害関連の区域数を見ると、土石流の特別警戒区域数は3,119区域で47都道府県中21位です。急傾斜地崩壊の特別警戒区域数は7,101区域で26位、警戒区域数は7,279区域で27位です。土砂災害警戒区域数は1.1万区域で29位、特別警戒区域数は1万区域で27位です。地滑りの特別警戒区域数は0区域で、区域は指定されていません。いずれも2026年6月30日時点の値です。",
+  "faq": [
+    {
+      "question": "奈良県の土砂災害警戒区域数は全国で何位？",
+      "answer": "奈良県の土砂災害警戒区域数は1.1万区域で、47都道府県中29位です。2026年6月30日時点の値です。特別警戒区域数は1万区域で27位です。"
+    },
+    {
+      "question": "奈良県の土石流の特別警戒区域数は全国で何位？",
+      "answer": "奈良県の土石流の特別警戒区域数は3,119区域で、47都道府県中21位です。警戒区域数は3,796区域で27位です。2026年6月30日時点の値です。"
+    },
+    {
+      "question": "奈良県の急傾斜地崩壊の警戒区域数は全国で何位？",
+      "answer": "奈良県の急傾斜地崩壊の警戒区域数は7,279区域で、47都道府県中27位です。特別警戒区域数は7,101区域で26位です。2026年6月30日時点の値です。"
+    },
+    {
+      "question": "奈良県の地滑りの特別警戒区域数は何区域？",
+      "answer": "奈良県の地滑りの特別警戒区域数は0区域で、特別警戒区域は指定されていません。警戒区域数は164区域で、47都道府県中28位です。2026年6月30日時点の値です。"
+    }
+  ]
+}

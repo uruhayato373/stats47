@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "青森県の物価・消費を全国平均を100とした指数で見ると、2025年の光熱・水道は110.3で47都道府県中3位と、全国で高い水準にあります。一方、食料は97.1で45位と、全国で低い側にあります。総合は97.9で34位、家賃を除く総合は98.8で31位です。住居は94.2で19位でした。2013年と比べると、光熱・水道は106.9から110.3になり、食料は98.1から97.1になっています。",
+  "faq": [
+    {
+      "question": "青森県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の青森県の光熱・水道は、全国平均を100として110.3で、47都道府県中3位です。大きい順の上位にあたり、全国でも高い水準です。2013年は106.9でした。"
+    },
+    {
+      "question": "青森県の食料の物価は全国で何位？",
+      "answer": "2025年の青森県の食料は、全国平均を100として97.1で、47都道府県中45位です。全国で低い側にあります。2013年は98.1でした。"
+    },
+    {
+      "question": "青森県の物価の総合指数は全国で何位？",
+      "answer": "2025年の青森県の総合は、全国平均を100として97.9で、47都道府県中34位です。家賃を除く総合は98.8で31位です。2013年の総合は98.5でした。"
+    },
+    {
+      "question": "青森県の住居の物価は全国で何位？",
+      "answer": "2025年の青森県の住居は、全国平均を100として94.2で、47都道府県中19位です。2013年は95.8でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "鳥取県の勤労者世帯の平均貯蓄率は2024年に25.3%で、47都道府県中46位と最も低い側に位置します。1975年は20.9%でした。県庁所在市の貯蓄現在高は2025年に1,822万円で26位、2002年の1,389万円から増えています。有価証券の現在高は2025年に347万円で23位、2002年の92万円から増えました。負債現在高は2025年に561万円で31位、2002年は451万円でした。",
+  "faq": [
+    {
+      "question": "鳥取県の平均貯蓄率は全国で何位？",
+      "answer": "鳥取県の勤労者世帯の平均貯蓄率は2024年に25.3%で、47都道府県中46位です。最も低い側に位置します。1975年は20.9%でした。"
+    },
+    {
+      "question": "鳥取県の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は2025年に1,822万円で、47都道府県中26位です。2002年は1,389万円でした。"
+    },
+    {
+      "question": "鳥取県の負債現在高は全国で何位？",
+      "answer": "県庁所在市の負債現在高は2025年に561万円で、47都道府県中31位です。2002年の451万円から増えています。そのうち住宅・土地のための負債は514万円で、31位です。"
+    },
+    {
+      "question": "鳥取県の預貯金が金融資産に占める割合は全国で何位？",
+      "answer": "預貯金が金融資産に占める割合は2019年に64.2%で、47都道府県中30位です。同じ年の金融資産残高は二人以上世帯1世帯当たり1,343万円で、26位でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "福岡県は、朝食を抜くことが週3回以上の人の割合が2024年度でなく2023年度の23.1%で、47都道府県中4位と高い水準です。就寝前2時間以内の夕食が週3回以上の人も28.01%で10位でした。一方、野菜摂取量(年齢調整)は2024年10〜11月に男性が1日234gで43位、女性が227gで45位と少ない側です。特定健診受診率は2024年度に56.21%で37位、特定保健指導実施率は30.93%で19位でした。",
+  "faq": [
+    {
+      "question": "福岡県の特定健診受診率は全国で何位？",
+      "answer": "福岡県の特定健診受診率(県別推計対象者が分母)は2024年度に56.21%で、47都道府県中37位です。特定保健指導実施率は30.93%で19位でした。"
+    },
+    {
+      "question": "福岡県の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の年齢調整した野菜摂取量は、男性が1日234gで47都道府県中43位、女性が1日227gで45位です。男女とも少ない側に位置します。"
+    },
+    {
+      "question": "福岡県の朝食を抜く人の割合は全国で何位？",
+      "answer": "朝食を抜くことが週3回以上の人の割合は2023年度に23.1%で、47都道府県中4位です。就寝前2時間以内の夕食が週3回以上の人は28.01%で10位でした。"
+    },
+    {
+      "question": "福岡県の歯科健診の受診者数は増えている？",
+      "answer": "歯科健診受診延人員は人口千人あたり、2021年度の26.9人から2023年度は28.6人になりました。2023年度の順位は47都道府県中11位です。"
+    }
+  ]
+}

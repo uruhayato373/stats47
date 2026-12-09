@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "兵庫県は図書館関連の指標が上位です。図書館登録者数は2020年度に128万人で全国5位、図書館館外貸出冊数は2020年度に2,532万冊で6位、図書館蔵書数は2021年に1,582万冊で8位でした。一方、ボランティア年間行動者率（10歳以上）は2021年に17.7%で34位、都道府県議会議員選挙投票率は2019年に38.64%で、順位がわかる41都道府県中37位です。ボランティア年間行動者率は2001年の29.1%から下がっています。",
+  "faq": [
+    {
+      "question": "兵庫県の図書館登録者数は全国で何位？",
+      "answer": "兵庫県の図書館登録者数は2020年度に128万人で、47都道府県中5位です。2007年度は158万人でした。"
+    },
+    {
+      "question": "兵庫県のボランティア年間行動者率は全国で何位？",
+      "answer": "兵庫県のボランティア年間行動者率（10歳以上）は2021年に17.7%で、47都道府県中34位です。2001年は29.1%でした。"
+    },
+    {
+      "question": "兵庫県の選挙の投票率は全国で何位？",
+      "answer": "2019年の都道府県議会議員選挙投票率は38.64%で41都道府県中37位、市区町村長選挙投票率は46.27%で40都道府県中32位です。2007年はそれぞれ45.67%、51.36%でした。"
+    },
+    {
+      "question": "兵庫県の図書館の蔵書数と貸出冊数は全国で何位？",
+      "answer": "図書館蔵書数は2021年に1,582万冊で47都道府県中8位です。図書館館外貸出冊数は2020年度に2,532万冊で6位です。"
+    }
+  ]
+}

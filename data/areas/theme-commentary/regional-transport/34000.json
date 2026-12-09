@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "広島県の乗合バス通勤・通学者数は2020年に5.9万人で、47都道府県中6位と上位です。バス事業者も2013年度に214社あり8位で、1975年度の53社から増えています。自家用車通勤・通学者数は65.7万人で16位、鉄道・電車通勤・通学者数は9.8万人で13位です。一方、二人以上世帯千世帯当たりの自動車所有数量は2014年に1,497台で36位、県庁所在市のガソリン消費量は2025年に403.24lで33位でした。",
+  "faq": [
+    {
+      "question": "広島県の乗合バス通勤・通学者数は全国で何位？",
+      "answer": "2020年の乗合バス通勤・通学者数は5.9万人で、47都道府県中6位です。2010年は6.7万人でした。広島県の中でも順位が高い指標の一つです。"
+    },
+    {
+      "question": "広島県の自動車所有数量は全国で何位？",
+      "answer": "2014年の二人以上世帯千世帯当たりの自動車所有数量は1,497台で、47都道府県中36位です。1979年は690台でした。"
+    },
+    {
+      "question": "広島県のバス事業者は何社で、全国で何位？",
+      "answer": "2013年度のバス事業者は214社で、47都道府県中8位です。1975年度は53社でした。"
+    },
+    {
+      "question": "広島県のガソリン消費量は以前と比べてどう変わった？",
+      "answer": "県庁所在市・二人以上世帯の年間ガソリン消費量は、2007年の529.06lに対して2025年は403.24lです。2025年の順位は47都道府県中33位です。"
+    }
+  ]
+}

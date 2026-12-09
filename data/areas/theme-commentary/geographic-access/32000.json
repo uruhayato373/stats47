@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "島根県の他市区町村への通勤者比率は2020年に13.5%で、47都道府県中47位と最も低い水準です。1975年は12%でした。自家用車通勤・通学者数は2020年に24.3万人で44位、2010年は24万人でした。乗合バス通勤・通学者数は2020年に4,495人で37位、2010年は4,753人でした。一方、道の駅数は2026年に29か所で12位、空港数は2007年に3か所で7位と、上位に入っています。",
+  "faq": [
+    {
+      "question": "島根県の鉄道駅数は全国で何位？",
+      "answer": "島根県の鉄道駅数は2024年に97駅で、47都道府県中39位です。大きい順に並べると下位に近い位置になります。"
+    },
+    {
+      "question": "島根県のバス事業者数は何社？",
+      "answer": "島根県のバス事業者数は2013年度に85社で、47都道府県中34位です。1975年度は16社でした。"
+    },
+    {
+      "question": "島根県の道の駅は全国で何位？",
+      "answer": "島根県の道の駅数は2026年に29か所で、47都道府県中12位です。空港数も2007年に3か所で7位と上位です。"
+    },
+    {
+      "question": "島根県の他市区町村への通勤者比率は全国で何位？",
+      "answer": "島根県の他市区町村への通勤者比率は2020年に13.5%で、47都道府県中47位です。最も低い値で、1975年は12%でした。"
+    }
+  ]
+}

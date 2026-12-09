@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "石川県の物流と貨物輸送では、海上出入貨物が2023年に6,305,587トンで、39都道府県中35位と下位です。2005年は8,035,326トンでした。JR貨物発送量は2023年度に99,836トンで、47都道府県中36位です。2005年度は101,433トンでした。トラック事業者は2023年度に750者で27位で、1975年度の368者から増えています。主要道路実延長(面積あたり)は2023年度に0.61kmで24位です。",
+  "faq": [
+    {
+      "question": "石川県の海上出入貨物は全国で何位？",
+      "answer": "石川県の海上出入貨物は2023年に6,305,587トンで、39都道府県中35位です。2005年は8,035,326トンでした。"
+    },
+    {
+      "question": "石川県のJR貨物発送量は全国で何位？",
+      "answer": "石川県のJR貨物発送量は2023年度に99,836トンで、47都道府県中36位です。2005年度は101,433トンでした。"
+    },
+    {
+      "question": "石川県のトラック事業者数は全国で何位？",
+      "answer": "石川県のトラック事業者は2023年度に750者で、47都道府県中27位です。1975年度は368者でしたので、最初の年の値より増えています。"
+    },
+    {
+      "question": "石川県の空港数は全国で何位？",
+      "answer": "石川県の空港数は2007年の値で2か所あり、47都道府県中8位です。ほかの指標は2023年度などの値のため、年が異なる点にご注意ください。"
+    }
+  ]
+}

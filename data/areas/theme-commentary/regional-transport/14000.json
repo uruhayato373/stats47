@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "神奈川県は、乗合バス通勤・通学者数が2020年に14.9万人で47都道府県中1位、鉄道・電車通勤・通学者数が145万人で2位と、公共交通を使う人が多い県です。一方、自動車所有数量は二人以上世帯千世帯当たり917台（2014年）で45位、ガソリン消費量は県庁所在市の二人以上世帯で年間242.01l（2025年）と44位で、いずれも少ない側にあります。ガソリン消費量は2007年の339.4lから242.01lになりました。自家用車通勤・通学者数は77.2万人で10位です。",
+  "faq": [
+    {
+      "question": "神奈川県の乗合バス通勤・通学者数は全国で何位？",
+      "answer": "2020年の乗合バス通勤・通学者数は14.9万人で、47都道府県中1位です。2010年は15.7万人でした。鉄道・電車通勤・通学者数も145万人で2位です。"
+    },
+    {
+      "question": "神奈川県の自動車所有数量は全国で何位？",
+      "answer": "2014年の自動車所有数量は二人以上世帯千世帯当たり917台で、47都道府県中45位と、少ない側です。1979年は527台でした。"
+    },
+    {
+      "question": "神奈川県のガソリン消費量は全国で何位？",
+      "answer": "2025年のガソリン消費量は県庁所在市の二人以上世帯で年間242.01lで、47都道府県中44位です。2007年は339.4lでした。"
+    },
+    {
+      "question": "神奈川県の自家用車で通勤・通学する人は何人で何位？",
+      "answer": "2020年の自家用車通勤・通学者数は77.2万人で、47都道府県中10位です。2010年は79.9万人でした。"
+    }
+  ]
+}

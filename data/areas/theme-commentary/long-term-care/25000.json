@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "滋賀県は、老人ホーム数が65歳以上人口10万人あたり45所で、47都道府県中47位と最も少ない水準です。老人ホームの従事者数も65歳以上人口10万人あたり1,207.6人で46位、定員数は65歳以上人口千人あたり26.2人で45位です。一方、介護職員の平均年収は2023年に373万円で16位と、上位寄りです。要支援・要介護認定者数は2024年度末に7.3万人で31位でした。",
+  "faq": [
+    {
+      "question": "滋賀県の老人ホーム数は全国で何位？",
+      "answer": "2023年の老人ホーム数は65歳以上人口10万人あたり45所で、47都道府県中47位です。全国で最も少ない水準です。1997年は25.5所でした。"
+    },
+    {
+      "question": "滋賀県の老人ホームの定員数は全国で何位？",
+      "answer": "2023年の老人ホーム定員数は65歳以上人口千人あたり26.2人で、47都道府県中45位です。2000年の18.7人から、2023年には26.2人になりました。"
+    },
+    {
+      "question": "滋賀県の介護職員の平均年収は全国で何位？",
+      "answer": "2023年の介護職員の平均年収は373万円で、47都道府県中16位です。2020年は355万円でした。順位は上位寄りです。"
+    },
+    {
+      "question": "滋賀県の65歳以上の一人暮らしの割合は全国で何位？",
+      "answer": "2020年の65歳以上の一人暮らしの割合は14.7%で、47都道府県中42位です。割合は低いほうに入ります。1980年は5.6%でした。"
+    }
+  ]
+}

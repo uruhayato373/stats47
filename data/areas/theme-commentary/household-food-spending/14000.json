@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "神奈川県の食料費は2025年に125万円で、47都道府県中3位と上位です。菓子類の支出額は12.1万円で4位、外食の支出額は22.1万円で6位でした。消費支出総額は399万円で9位ですが、2000年の428万円より低い値です。エンゲル係数は31.4%で11位で、2007年の25%から上がっています。",
+  "faq": [
+    {
+      "question": "神奈川県の食料費は全国で何位？",
+      "answer": "神奈川県の食料費は2025年に125万円で、47都道府県中3位です。2000年は111万円でした。"
+    },
+    {
+      "question": "神奈川県の外食の支出額は全国で何位？",
+      "answer": "神奈川県の外食の支出額は2025年に22.1万円で、47都道府県中6位です。2000年も22.1万円でした。"
+    },
+    {
+      "question": "神奈川県のエンゲル係数は全国で何位？",
+      "answer": "神奈川県のエンゲル係数は2025年に31.4%で、47都道府県中11位です。2007年は25%でした。"
+    },
+    {
+      "question": "神奈川県の菓子類の支出額は全国で何位？",
+      "answer": "神奈川県の菓子類の支出額は2025年に12.1万円で、47都道府県中4位です。2000年は9.1万円でした。"
+    }
+  ]
+}

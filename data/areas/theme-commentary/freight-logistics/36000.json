@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "徳島県の物流と貨物輸送で順位が低いのは、トラック事業者の438者(2023年度)で、47都道府県中43位と少ない側です。JR貨物発送量も2023年度は60,327トンで39位で、2005年度の67,236トンより少なくなっています。海上出入貨物は2023年に16,235,175トンで、39都道府県中28位です。一方、航空貨物輸送量は2023年度に680,457kgで20位と中位にあり、1985年度の504,215kgより多くなっています。",
+  "faq": [
+    {
+      "question": "徳島県のトラック事業者数は全国で何位？",
+      "answer": "徳島県のトラック事業者は2023年度に438者で、47都道府県中43位です。順位は少ない側にあたります。1975年度は249者でした。"
+    },
+    {
+      "question": "徳島県のJR貨物発送量は全国で何位？",
+      "answer": "徳島県のJR貨物発送量は2023年度に60,327トンで、47都道府県中39位です。2005年度は67,236トンでした。"
+    },
+    {
+      "question": "徳島県の航空貨物輸送量は全国で何位？",
+      "answer": "徳島県の航空貨物輸送量は2023年度に680,457kgで、47都道府県中20位です。1985年度の504,215kgと比べると、最新の値のほうが多くなっています。"
+    },
+    {
+      "question": "徳島県の海上出入貨物は全国で何位？",
+      "answer": "徳島県の海上出入貨物は2023年に16,235,175トンで、39都道府県中28位です。2005年は21,961,286トンでした。"
+    }
+  ]
+}

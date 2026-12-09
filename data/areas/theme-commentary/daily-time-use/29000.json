@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "奈良県は、女性の家事時間が2021年に177分で、47都道府県中1位で最も長くなっています。女性有業者の仕事時間は257分で46位と、非常に短い位置にあります。女性有業者の趣味・娯楽時間は32分で10位です。男性の家事時間は23分で40位でした。女性の睡眠時間は464分で36位です。女性有業者の仕事時間は1981年の342分から257分になりました。",
+  "faq": [
+    {
+      "question": "奈良県の女性の家事時間は全国で何位?",
+      "answer": "奈良県の女性の家事時間は2021年に177分で、47都道府県中1位です。最も長い水準にあります。1991年は195分でした。"
+    },
+    {
+      "question": "奈良県の女性有業者の仕事時間は全国で何位?",
+      "answer": "奈良県の女性有業者の仕事時間は2021年に257分で、47都道府県中46位です。1981年の342分から短くなりました。男性有業者は385分で30位です。"
+    },
+    {
+      "question": "奈良県の睡眠時間は全国で何位?",
+      "answer": "2021年の奈良県の睡眠時間は、女性が464分で47都道府県中36位、男性が477分で34位です。1986年は女性が455分、男性が475分でした。"
+    },
+    {
+      "question": "奈良県の有業者の趣味・娯楽時間は全国で何位?",
+      "answer": "2021年の奈良県の趣味・娯楽時間は、女性有業者が32分で47都道府県中10位、男性有業者が47分で25位です。1981年は女性が28分、男性が29分でした。"
+    }
+  ]
+}

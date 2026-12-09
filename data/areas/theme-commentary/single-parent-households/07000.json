@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福島県の児童扶養手当受給者数は2023年度末で1.3万人で、47都道府県中18位です。母子世帯数は2020年に9,372世帯で21位、父子世帯数は1,087世帯で22位となっています。母子世帯数は1980年の7,110世帯から増え、父子世帯数は1980年の1,120世帯から2020年の1,087世帯となりました。生活保護を受ける母子世帯数は2023年度の年度平均で438世帯で27位です。母子世帯の母の就業割合は89%で29位です。",
+  "faq": [
+    {
+      "question": "福島県の母子世帯数は全国で何位？",
+      "answer": "福島県の母子世帯数は2020年に9,372世帯で、47都道府県中21位でした。1980年は7,110世帯で、2020年の値はこれより多くなっています。"
+    },
+    {
+      "question": "福島県の父子世帯数は全国で何位？",
+      "answer": "福島県の父子世帯数は2020年に1,087世帯で、47都道府県中22位です。1980年は1,120世帯でした。"
+    },
+    {
+      "question": "福島県の児童扶養手当受給者数は全国で何位？",
+      "answer": "福島県の児童扶養手当受給者数は2023年度末で1.3万人で、47都道府県中18位です。1975年度は4,850人でした。"
+    },
+    {
+      "question": "福島県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "福島県の母子世帯の母の就業割合は2020年に89%（労働状態不詳を除く）で、47都道府県中29位です。父子世帯の父の就業割合は93.8%で34位でした。"
+    }
+  ]
+}

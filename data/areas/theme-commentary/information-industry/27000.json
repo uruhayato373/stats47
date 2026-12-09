@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大阪府の情報通信業は、2021年の事業所数が6,909事業所、従業者数が18.2万人で、どちらも47都道府県中2位です。県内総生産（名目・2015年基準）は2021年度に2.2兆円で2位、従業者特化係数は1.17倍で2位でした。事業所数は2011年の6,342事業所から増え、従業者数も2011年の15.1万人から18.2万人になっています。ソフトウェア作成者の平均年収は2023年に585万円で4位、情報通信業の平均年収は611万円で8位です。",
+  "faq": [
+    {
+      "question": "大阪府の情報通信業の事業所数は全国で何位？",
+      "answer": "大阪府の情報通信業の事業所数は、2021年時点で6,909事業所で、47都道府県中2位です。2011年は6,342事業所でした。"
+    },
+    {
+      "question": "大阪府の情報通信業の従業者数は何人？",
+      "answer": "大阪府の情報通信業の従業者数は、2021年に18.2万人で、47都道府県中2位です。2011年の15.1万人から18.2万人になりました。"
+    },
+    {
+      "question": "大阪府の情報通信業の平均年収は全国で何位？",
+      "answer": "大阪府の情報通信業の平均年収は、2023年に611万円で、47都道府県中8位です。2020年は562万円でした。ソフトウェア作成者は585万円で4位です。"
+    },
+    {
+      "question": "大阪府の情報通信業の県内総生産は全国で何位？",
+      "answer": "大阪府の情報通信業の県内総生産（名目・2015年基準）は、2021年度に2.2兆円で、47都道府県中2位です。2011年度は2.1兆円でした。"
+    }
+  ]
+}

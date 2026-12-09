@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "長崎県の刑法犯認知件数は2023年に人口千人あたり2.99件で、47都道府県中43位と少ない側です。1975年の8.28件から減りました。検挙率は2023年に57.7%で7位と上位にあり、1975年は63.9%でした。交通事故死者数は2024年に人口10万人あたり2.1人で33位、交通事故発生件数は193件で25位です。火災死者は2023年に15人で34位でした。",
+  "faq": [
+    {
+      "question": "長崎県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の長崎県の刑法犯認知件数は人口千人あたり2.99件で、47都道府県中43位です。1975年は8.28件でした。"
+    },
+    {
+      "question": "長崎県の検挙率は全国で何位？",
+      "answer": "2023年の長崎県の検挙率は57.7%で、47都道府県中7位と上位です。1975年は63.9%でした。"
+    },
+    {
+      "question": "長崎県の交通事故死者数は全国で何位？",
+      "answer": "2024年の長崎県の交通事故死者数は人口10万人あたり2.1人で、47都道府県中33位です。1975年は6.7人でした。"
+    },
+    {
+      "question": "長崎県の火災出火件数は全国で何位？",
+      "answer": "2023年の長崎県の火災出火件数は人口10万人あたり34.5件で、47都道府県中22位です。1975年は50.6件でした。"
+    }
+  ]
+}

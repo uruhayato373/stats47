@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "佐賀県の起業と開廃業を見ると、2021年の会社・個人経営の企業総数は2.2万企業等で47都道府県中45位、常用雇用者0〜4人の企業数は1.7万企業等で45位と、規模の小さい側に位置します。2024年度の年度内の新規成立事業所数は496所で41位、消滅事業所数は453所で44位でした。開業率（雇用保険適用事業所）は3.3%で22位、廃業率は3%で42位です。開業率は2022年度の3.7%から2024年度は3.3%になり、廃業率は2022年度の3.1%から3%になりました。",
+  "faq": [
+    {
+      "question": "佐賀県の開業率は全国で何位？",
+      "answer": "2024年度の佐賀県の開業率（雇用保険適用事業所）は3.3%で、47都道府県中22位です。2022年度は3.7%でした。"
+    },
+    {
+      "question": "佐賀県の廃業率は全国で何位？",
+      "answer": "2024年度の佐賀県の廃業率（雇用保険適用事業所）は3%で、47都道府県中42位です。2022年度は3.1%でした。"
+    },
+    {
+      "question": "佐賀県の新規成立事業所数は全国で何位？",
+      "answer": "2024年度の佐賀県の年度内の新規成立事業所数は496所で、47都道府県中41位です。2022年度は542所でした。消滅事業所数は453所で44位です。"
+    },
+    {
+      "question": "佐賀県の企業数は全国で何位？",
+      "answer": "2021年の佐賀県の会社・個人経営の企業総数は2.2万企業等で、47都道府県中45位です。常用雇用者0〜4人の企業数は1.7万企業等で、同じく45位です。"
+    }
+  ]
+}

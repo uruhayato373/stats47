@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "宮城県で最も目立つのは男性の歩数で、20〜64歳の年齢調整値は1日9,407歩、47都道府県中3位です。中学校体育館設置箇所数は179箇所で17位、小学校体育館設置箇所数は342箇所で19位でした。スポーツ年間行動者率（10歳以上）は2021年に64.4%で20位ですが、1996年は74.5%でした。一方、人口100万人当たりの社会体育施設数は368.6施設で35位、小学5年女子の体力合計点は53.64点で34位です。",
+  "faq": [
+    {
+      "question": "宮城県の男性の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査で、宮城県の20〜64歳男性の年齢調整した歩数は1日9,407歩です。47都道府県中3位で、全国でも上位です。"
+    },
+    {
+      "question": "宮城県のスポーツ年間行動者率は全国で何位？",
+      "answer": "2021年の宮城県の10歳以上のスポーツ年間行動者率は64.4%で、47都道府県中20位です。最初の年である1996年は74.5%でした。"
+    },
+    {
+      "question": "宮城県の社会体育施設数は全国で何位？",
+      "answer": "2021年の宮城県の社会体育施設数は人口100万人当たり368.6施設で、47都道府県中35位です。1978年は110.2施設でした。"
+    },
+    {
+      "question": "宮城県の小学5年生の体力合計点は全国で何位？",
+      "answer": "2025年度の宮城県の小学5年男子の体力合計点は52.67点で33位、女子は53.64点で34位です。いずれも47都道府県中の順位です。"
+    }
+  ]
+}

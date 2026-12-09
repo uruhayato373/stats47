@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "茨城県の建設業は、女性の建設業就業者が2020年に1.8万人で47都道府県中11位と、比較的上位にあります。55歳以上の建設業就業者は4万人で12位、建設業就業者総数（常住地別）は10.3万人で13位です。許可業者数は2023年度に9,426業者で13位となり、2000年度の5,976業者から増えています。一方、従業者数は2021年に8.4万人で14位ですが、2011年の9.5万人より少なくなっています。",
+  "faq": [
+    {
+      "question": "茨城県の建設業の許可業者数は全国で何位？",
+      "answer": "茨城県の建設業の許可業者数は2023年度に9,426業者で、47都道府県中13位です。2000年度は5,976業者でした。"
+    },
+    {
+      "question": "茨城県の建設業の従業者数は増えている？減っている？",
+      "answer": "茨城県の建設業の従業者数は2021年に8.4万人で、47都道府県中14位です。2011年は9.5万人でしたので、2011年より少ない人数になっています。"
+    },
+    {
+      "question": "茨城県の建設業で働く女性は何人で全国何位？",
+      "answer": "茨城県の女性の建設業就業者は2020年に1.8万人で、47都道府県中11位です。建設業就業者総数（常住地別）は10.3万人で、13位となっています。"
+    },
+    {
+      "question": "茨城県の建築技術者の推計年収は全国で何位？",
+      "answer": "茨城県の建築技術者の推計年収は2023年に570万円で、47都道府県中17位です。2020年は572万円でした。"
+    }
+  ]
+}

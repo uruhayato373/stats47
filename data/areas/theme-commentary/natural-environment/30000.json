@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "natural-environment",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "natural-environment-conservation-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nature-park-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "national-quasi-national-park-visits",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "和歌山県の林野面積割合は2019年で76.2%で、47都道府県中6位と全国でも高い水準です。国立・国定公園の年間延べ利用者数も2024年（暦年）に1,644万人で10位に入っています。一方、森林面積は2019年に360,113haで25位、自然環境保全地域面積は2024年度に329.39haで31位、自然公園面積は2024年度に60,296haで34位です。自然公園面積は1975年度の41,808haから2024年度の60,296haになりました。",
+  "faq": [
+    {
+      "question": "和歌山県の林野面積割合は全国で何位？",
+      "answer": "和歌山県の林野面積割合は2019年で76.2%で、47都道府県中6位です。1980年は76.8%でした。"
+    },
+    {
+      "question": "和歌山県の国立・国定公園の年間延べ利用者数は全国で何位？",
+      "answer": "和歌山県の国立・国定公園の年間延べ利用者数は2024年（暦年）で1,644万人で、47都道府県中10位です。"
+    },
+    {
+      "question": "和歌山県の自然公園面積は全国で何位？",
+      "answer": "和歌山県の自然公園面積は2024年度で60,296haで、47都道府県中34位です。1975年度は41,808haでした。"
+    },
+    {
+      "question": "和歌山県の森林面積は全国で何位？",
+      "answer": "和歌山県の森林面積は2019年で360,113haで、47都道府県中25位です。1980年は362,949haでした。"
+    }
+  ]
+}

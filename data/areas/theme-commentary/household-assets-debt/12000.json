@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "千葉県の県庁所在市の貯蓄現在高は2025年に2,951万円で、47都道府県中1位です。2002年の2,010万円から増えました。有価証券の現在高も2025年に879万円で2位です。一方、預貯金が金融資産に占める割合は2019年に62.1%で43位と低い水準です。負債現在高は2025年に808万円で11位、住宅・土地のための負債は759万円で7位です。勤労者世帯の平均貯蓄率は2024年に33.8%で32位でした。",
+  "faq": [
+    {
+      "question": "千葉県の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は2025年に2,951万円で、47都道府県中1位です。最も高い水準にあります。2002年は2,010万円でした。"
+    },
+    {
+      "question": "千葉県の負債現在高は全国で何位？",
+      "answer": "県庁所在市の負債現在高は2025年に808万円で、47都道府県中11位です。2002年は489万円でした。住宅・土地のための負債は759万円で7位です。"
+    },
+    {
+      "question": "千葉県の有価証券の現在高は全国で何位？",
+      "answer": "県庁所在市の有価証券の現在高は2025年に879万円で、47都道府県中2位です。2002年は351万円でした。"
+    },
+    {
+      "question": "千葉県の預貯金が金融資産に占める割合は全国で何位？",
+      "answer": "2019年の預貯金が金融資産に占める割合は62.1%で、47都道府県中43位です。全国でも低い方に位置しています。"
+    }
+  ]
+}

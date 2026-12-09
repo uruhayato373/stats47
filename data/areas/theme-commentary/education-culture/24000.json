@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "三重県の教育・文化は、全国の順位で見ると中位から中位やや下に並びます。2024年度の中学校数は可住地100km²当たり8.04校で47都道府県中21位、小学校数は17.54校で19位です。一方、県内大学入学割合は同県出身入学者中23.9%で33位、図書館数は人口100万人当たり26.8館で34位でした。県内大学入学割合は1980年度の11.8%から上がり、小学校数は1975年度の23.82校から減っています。",
+  "faq": [
+    {
+      "question": "三重県の図書館数は全国で何位？",
+      "answer": "2021年の三重県の図書館数は人口100万人当たり26.8館で、47都道府県中34位です。1975年は8.6館でした。"
+    },
+    {
+      "question": "三重県の小学校数は全国で何位？",
+      "answer": "2024年度の小学校数は可住地100km²当たり17.54校で、47都道府県中19位です。1975年度は23.82校でした。"
+    },
+    {
+      "question": "三重県の県内大学入学割合は全国で何位？",
+      "answer": "2024年度の県内大学入学割合は同県出身入学者中23.9%で、47都道府県中33位です。1980年度は11.8%でした。"
+    },
+    {
+      "question": "三重県の公民館数は全国で何位？",
+      "answer": "2021年の公民館数は人口100万人当たり177.7館で、47都道府県中21位です。1975年は294館でした。"
+    }
+  ]
+}

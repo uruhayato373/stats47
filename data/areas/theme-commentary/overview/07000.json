@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "sake-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "transport-communication-expenditure-ratio-multi-person-households",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "total-area-excluding-northern-territories-and-takeshima",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "annual-precipitation",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "life-expectancy-0-female",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "room-utilization-rate",
+      "yearCode": "2024年"
+    }
+  ],
+  "summary": "福島県は、2024年の男性の野菜摂取量（年齢調整値）が356g/日で、47都道府県中1位です。2025年の県庁所在市の清酒への支出は9,799円で2位、2024年の交通・通信費割合は19.5%で2位でした。総面積は137.8万haで3位です。一方、2024年の年間降水量は1,101.5mmで46位、2020年の女性の平均寿命（0歳時点の平均余命）は86.81年で46位となっています。",
+  "faq": [
+    {
+      "question": "福島県の男性の野菜摂取量は全国で何位？",
+      "answer": "2024年の福島県の男性の野菜摂取量（年齢調整値）は356g/日で、47都道府県中1位です。全国で最も多い水準です。"
+    },
+    {
+      "question": "福島県の清酒への支出は全国で何位？",
+      "answer": "2025年の福島県（県庁所在市の値）の清酒への支出は9,799円で、47都道府県中2位です。全国でも上位に入っています。"
+    },
+    {
+      "question": "福島県の面積は全国で何位？",
+      "answer": "福島県の総面積（北方地域及び竹島を除く）は2024年時点で137.8万haで、47都道府県中3位です。"
+    },
+    {
+      "question": "福島県の女性の平均寿命は全国で何位？",
+      "answer": "2020年の福島県の女性の平均寿命（0歳時点の平均余命）は86.81年で、47都道府県中46位です。全国で下位に位置しています。"
+    }
+  ]
+}

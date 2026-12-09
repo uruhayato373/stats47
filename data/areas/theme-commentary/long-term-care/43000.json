@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "熊本県は、老人ホーム数が65歳以上人口10万人あたり120.3所(2023年)で47都道府県中7位と多く、従事者数も65歳以上人口10万人あたり1,926.4人で11位です。老人ホームの定員数は65歳以上人口千人あたり43人、在所者数は38.1人で、いずれも13位です。一方、介護職員の平均年収は327万円(2023年)で41位と低い水準です。要支援・要介護認定者数は2024年度末で11万人、全国20位です。",
+  "faq": [
+    {
+      "question": "熊本県の老人ホーム数は全国で何位？",
+      "answer": "2023年の老人ホーム数は、65歳以上人口10万人あたり120.3所で、47都道府県中7位(最も多い側から数えた順位)です。1997年は39.8所でした。"
+    },
+    {
+      "question": "熊本県の介護職員の平均年収は全国で何位？",
+      "answer": "2023年の介護職員の平均年収は327万円で、47都道府県中41位と低い側にあります。2020年は305万円でした。"
+    },
+    {
+      "question": "熊本県の要支援・要介護認定者数は全国で何位？",
+      "answer": "2024年度末(2025年3月31日)の要支援・要介護認定者数は11万人で、47都道府県中20位です。"
+    },
+    {
+      "question": "熊本県の介護保険給付費用額はどのくらい？",
+      "answer": "2023年度の介護保険給付費用額は1,780億円で、47都道府県中21位です。2000年度は829億円でした。"
+    }
+  ]
+}

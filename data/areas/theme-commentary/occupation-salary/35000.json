@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山口県の職業別年収で順位が高いのは看護師の536万円(2023年)で、47都道府県中8位です。保育士は395万円で11位でした。一方、大学教授は862万円で42位、大学准教授は767万円で39位と下位にあります。小中学校教員は504万円で、順位がつく44都道府県中38位です。看護師は2020年の492万円から、保育士は2020年の347万円から、それぞれ2023年の値に上がっています。",
+  "faq": [
+    {
+      "question": "山口県の看護師の年収は全国で何位？",
+      "answer": "山口県の看護師の年収は2023年で536万円、47都道府県中8位です。2020年は492万円でした。"
+    },
+    {
+      "question": "山口県の保育士の年収は全国で何位？",
+      "answer": "山口県の保育士の年収は2023年で395万円、47都道府県中11位です。2020年の347万円から上がっています。"
+    },
+    {
+      "question": "山口県の大学教授の年収は全国で何位？",
+      "answer": "山口県の大学教授の年収は2023年で862万円、47都道府県中42位です。2020年は896万円でした。大学准教授は767万円で39位です。"
+    },
+    {
+      "question": "山口県の医師の年収は全国で何位？",
+      "answer": "山口県の医師の年収は2023年で1,435万円、47都道府県中28位です。2020年は1,526万円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "高知県の外食の支出額は2025年に20.2万円で、47都道府県中13位です。2000年の17.2万円から増えました。エンゲル係数は2025年に30.2%で20位、2007年の25.1%より高くなっています。菓子類の支出額は10.5万円で37位でした。食料費は2025年に107万円で32位、消費支出総額は356万円で同じく32位です。消費支出総額は2000年の397万円より少なくなりました。",
+  "faq": [
+    {
+      "question": "高知県の外食の支出額は全国で何位？",
+      "answer": "高知県の外食の支出額は2025年に20.2万円で、47都道府県中13位です。2000年は17.2万円でした。"
+    },
+    {
+      "question": "高知県のエンゲル係数は全国で何位？",
+      "answer": "高知県のエンゲル係数は2025年に30.2%で、47都道府県中20位です。2007年は25.1%でした。"
+    },
+    {
+      "question": "高知県の食料費は全国で何位？",
+      "answer": "高知県の食料費は2025年に107万円で、47都道府県中32位です。2000年の96.2万円から増えています。"
+    },
+    {
+      "question": "高知県の菓子類の支出額は全国で何位？",
+      "answer": "高知県の菓子類の支出額は2025年に10.5万円で、47都道府県中37位です。2000年は7.1万円でした。"
+    }
+  ]
+}

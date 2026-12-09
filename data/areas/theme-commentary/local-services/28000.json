@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "兵庫県の飲食・生活関連サービスは、全国の中で上位に位置する指標が多くあります。映像・音声・文字情報制作業の企業売上高は495億円で47都道府県中8位です。洗濯・理容・美容・浴場業は2021年に事業所数が1.2万事業所、従業者数が4万人で、いずれも9位でした。同業の企業売上高は1,556億円で9位、企業純付加価値額は619億円で10位です。飲食店数は2006年に人口千人あたり5.98店で13位となり、1975年の5.36店から値が高くなっています。",
+  "faq": [
+    {
+      "question": "兵庫県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の兵庫県の洗濯・理容・美容・浴場業の事業所数は1.2万事業所で、47都道府県中9位です。従業者数も4万人で9位となっています。"
+    },
+    {
+      "question": "兵庫県の映像・音声・文字情報制作業の企業売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の兵庫県の映像・音声・文字情報制作業の企業売上高は495億円で、47都道府県中8位です。2021年の事業所数は374事業所で9位、従業者数は2,531人で11位です。"
+    },
+    {
+      "question": "兵庫県の飲食店数は人口に対してどのくらい？",
+      "answer": "2006年の兵庫県の飲食店数は人口千人あたり5.98店で、47都道府県中13位です。最初の年である1975年は人口千人あたり5.36店でした。"
+    },
+    {
+      "question": "兵庫県の洗濯・理容・美容・浴場業の企業売上高と純付加価値額は？",
+      "answer": "2020年（2021年調査）の兵庫県の洗濯・理容・美容・浴場業の企業売上高は1,556億円で47都道府県中9位です。企業純付加価値額は619億円で10位となっています。"
+    }
+  ]
+}

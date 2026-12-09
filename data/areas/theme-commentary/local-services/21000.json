@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "岐阜県の飲食・生活関連サービスでは、飲食店数が人口千人あたり6.08店（2006年）で、47都道府県中11位と上位に入っています。1975年は人口千人あたり4.64店でした。洗濯・理容・美容・浴場業は、企業売上高が735億円で16位、事業所数が6,051事業所と従業者数が1.7万人でいずれも17位、企業純付加価値額が261億円で18位です。映像・音声・文字情報制作業は、企業売上高が235億円で17位、従業者数が1,139人で22位、事業所数が134事業所で24位です。",
+  "faq": [
+    {
+      "question": "岐阜県の飲食店数は人口千人あたり何店で、全国で何位？",
+      "answer": "2006年の岐阜県の飲食店数は人口千人あたり6.08店で、47都道府県中11位です。1975年は人口千人あたり4.64店でした。"
+    },
+    {
+      "question": "岐阜県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の岐阜県の洗濯・理容・美容・浴場業の事業所数は6,051事業所で、47都道府県中17位です。従業者数は1.7万人で、こちらも17位です。"
+    },
+    {
+      "question": "岐阜県の洗濯・理容・美容・浴場業の企業売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の岐阜県の洗濯・理容・美容・浴場業の企業売上高は735億円で、47都道府県中16位です。企業純付加価値額は261億円で18位です。"
+    },
+    {
+      "question": "岐阜県の映像・音声・文字情報制作業は全国でどのくらいの位置？",
+      "answer": "2021年の事業所数は134事業所で24位、従業者数は1,139人で22位です。2020年（2021年調査）の企業売上高は235億円で、47都道府県中17位です。"
+    }
+  ]
+}

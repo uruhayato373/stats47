@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "和歌山県の物価・消費を2025年の地域差指数(全国=100)で見ると、光熱・水道は96.7で47都道府県中40位と、最も低い側に近い位置です。住居は87.4で36位、総合は97.7で37位、家賃除く総合は98.5で35位、食料は98.1で35位でした。いずれの指標も全国平均の100を下回っています。総合は2013年の100から2025年の97.7へ、食料は2013年の102.8から98.1へ、住居は2013年の97.2から87.4へと、それぞれ低くなりました。",
+  "faq": [
+    {
+      "question": "和歌山県の物価(総合)は全国で何位？",
+      "answer": "2025年の総合は97.7(全国=100)で、47都道府県中37位です。順位は物価が高い順に並べたもので、全国平均を下回っています。2013年は100でした。"
+    },
+    {
+      "question": "和歌山県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の光熱・水道は96.7(全国=100)で、47都道府県中40位です。ここで取り上げた指標のなかでは最も順位が低くなっています。2013年は99でした。"
+    },
+    {
+      "question": "和歌山県の住居の物価は全国と比べてどうですか？",
+      "answer": "2025年の住居は87.4(全国=100)で、47都道府県中36位です。全国平均を下回っています。2013年は97.2でした。"
+    },
+    {
+      "question": "和歌山県の食料の物価は全国で何位？",
+      "answer": "2025年の食料は98.1(全国=100)で、47都道府県中35位です。2013年は102.8で、全国平均を上回っていましたが、2025年は下回っています。"
+    }
+  ]
+}

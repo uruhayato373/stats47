@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "香川県の建設業で最も目立つのは、55歳以上の建設業就業者です。2020年は1.2万人で、47都道府県中44位でした。許可業者数は2023年度に3,116業者で41位、建設業就業者総数（常住地別）は2020年に3.4万人で39位です。一方、建築技術者の推計年収は2023年に582万円で13位と上位でした。2020年の546万円から、2023年の582万円になっています。",
+  "faq": [
+    {
+      "question": "香川県の建設業の許可業者数は全国で何位？",
+      "answer": "香川県の許可業者数は2023年度に3,116業者で、47都道府県中41位です。2000年度は3,280業者でした。"
+    },
+    {
+      "question": "香川県の建築技術者の推計年収は全国で何位？",
+      "answer": "香川県の建築技術者の推計年収は2023年に582万円で、47都道府県中13位です。2020年は546万円でした。"
+    },
+    {
+      "question": "香川県の建設業の就業者数は全国で何位？",
+      "answer": "香川県の建設業就業者総数（常住地別）は2020年に3.4万人で、47都道府県中39位です。従業者数は2021年に3.1万人で38位でした。"
+    },
+    {
+      "question": "香川県の元請完成工事高は全国で何位？",
+      "answer": "香川県の元請完成工事高は2023年度に6,330億円で、47都道府県中29位です。1975年度は1,575億円でした。"
+    }
+  ]
+}

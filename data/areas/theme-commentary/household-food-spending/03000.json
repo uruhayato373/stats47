@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "岩手県の牛肉の購入量は2025年に2,704gで、47都道府県中46位と最も少ない側に近い順位です。2007年は4,297gでした。パンの購入量も31,112gで44位と低い順位です。エンゲル係数は28.3%で43位、2007年の25.4%から上がっています。食料費は106万円で38位で、2000年は95.4万円でした。一方、消費支出総額は373万円で17位と中位より上にあります。",
+  "faq": [
+    {
+      "question": "岩手県の牛肉の購入量は全国で何位？",
+      "answer": "岩手県の牛肉の購入量は2025年に2,704gで、47都道府県中46位です。2007年は4,297gでした。"
+    },
+    {
+      "question": "岩手県のエンゲル係数は全国で何位？",
+      "answer": "岩手県のエンゲル係数は2025年に28.3%で、47都道府県中43位です。2007年は25.4%でした。"
+    },
+    {
+      "question": "岩手県の消費支出総額は全国で何位？",
+      "answer": "岩手県の消費支出総額は2025年に373万円で、47都道府県中17位です。2000年は381万円でした。"
+    },
+    {
+      "question": "岩手県の外食の支出額は全国で何位？",
+      "answer": "岩手県の外食の支出額は2025年に17.6万円で、47都道府県中28位です。2000年は14.8万円でした。"
+    }
+  ]
+}

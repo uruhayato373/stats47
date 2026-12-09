@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "東京都は世帯数が2020年に723万世帯で、47都道府県中で最も多くなっています。単独世帯割合も50.24％で最も高く、1980年の26.67％から上がりました。一方、核家族世帯率は45.72％で最も低く、1980年の56.43％から下がっています。持ち家率は2023年に44.7％で46位と低く、持ち家の1住宅当たり延べ面積は90.5m²、借家は39.8m²でいずれも最も小さい水準です。空き家率は10.9％で44位です。",
+  "faq": [
+    {
+      "question": "東京都の単独世帯割合は全国で何位？",
+      "answer": "東京都の単独世帯割合は2020年に50.24％で、47都道府県中1位、つまり最も高い値です。1980年は26.67％でした。"
+    },
+    {
+      "question": "東京都の持ち家率は全国で何位？",
+      "answer": "東京都の持ち家率は2023年に44.7％で、47都道府県中46位と低い順位です。1978年は40.4％でした。"
+    },
+    {
+      "question": "東京都の住宅の広さは全国と比べてどうですか？",
+      "answer": "2023年の1住宅当たり延べ面積は、持ち家が90.5m²、借家が39.8m²です。どちらも47都道府県中47位で、最も小さい値です。"
+    },
+    {
+      "question": "東京都の核家族世帯率は全国で何位？",
+      "answer": "東京都の核家族世帯率は2020年に45.72％で、47都道府県中47位、最も低い値です。1980年は56.43％でした。"
+    }
+  ]
+}

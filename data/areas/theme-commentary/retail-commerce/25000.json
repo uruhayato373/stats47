@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "滋賀県は、人口10万人あたりの百貨店・総合スーパー数が2021年に1.2店で、47都道府県中7位と上位です。ただし2009年は3.55店でした。商業の1事業所あたり年間商品販売額は2022年に2.9億円で24位、1975年は5,660万円でした。小売業売場面積は2021年度に1,855,037m²で25位、小売業年間商品販売額は1.4兆円で27位です。一方、小売業事業所数は9,409事業所で35位、商業の従業者1人あたり年間商品販売額は2022年に3,266万円で34位にとどまります。",
+  "faq": [
+    {
+      "question": "滋賀県の小売業事業所数は全国で何位？",
+      "answer": "滋賀県の小売業事業所数は2021年度に9,409事業所で、47都道府県中35位です。順位は中位より下になります。"
+    },
+    {
+      "question": "滋賀県の百貨店・総合スーパーは人口あたりで全国何位？",
+      "answer": "滋賀県の人口10万人あたりの百貨店・総合スーパー数は2021年に1.2店で、47都道府県中7位です。2009年は3.55店でした。"
+    },
+    {
+      "question": "滋賀県のコンビニ店舗数は何店で、何位？",
+      "answer": "滋賀県のコンビニ店舗数は2024年度に533店で、47都道府県中30位です。2022年度は543店でした。"
+    },
+    {
+      "question": "滋賀県の従業者1人あたり年間商品販売額は全国で何位？",
+      "answer": "滋賀県の商業の従業者1人あたり年間商品販売額は2022年に3,266万円で、47都道府県中34位です。1975年は1,530万円でした。"
+    }
+  ]
+}

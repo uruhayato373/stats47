@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "群馬県は老人ホームの整備が全国で上位です。65歳以上人口千人あたりの定員数は53.2人、在所者数は47.6人でいずれも47都道府県中3位です。従事者数は65歳以上人口10万人あたり2,225.5人で4位、施設数は10万人あたり138.9所で5位です。一方、要支援・要介護認定者数は2024年度末で10.8万人で21位、介護保険給付費用額は2023年度に1,808億円で20位と、中位に位置します。",
+  "faq": [
+    {
+      "question": "群馬県の老人ホームの定員数は全国で何位？",
+      "answer": "2023年の群馬県の老人ホーム定員数は、65歳以上人口千人あたり53.2人で、47都道府県中3位です。2000年は22.1人でした。"
+    },
+    {
+      "question": "群馬県の要支援・要介護認定者数は全国で何位？",
+      "answer": "2024年度末（2025年3月31日）の群馬県の要支援・要介護認定者数は10.8万人で、47都道府県中21位です。"
+    },
+    {
+      "question": "群馬県の介護職員の平均年収は全国で何位？",
+      "answer": "2023年の群馬県の介護職員の平均年収は372万円で、47都道府県中18位です。2020年は364万円でした。"
+    },
+    {
+      "question": "群馬県の介護保険給付費用額はどのくらい？",
+      "answer": "2023年度の群馬県の介護保険給付費用額は1,808億円で、47都道府県中20位です。2000年度は551億円でした。"
+    }
+  ]
+}

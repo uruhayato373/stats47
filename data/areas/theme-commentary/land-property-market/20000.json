@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "長野県の不動産取引と地価を見ると、住宅地の取引価格標本数は2025年中に863件で、47都道府県中13位と上位にあります。一方、民営家賃（3.3㎡あたり月額）は2024年に3,870円で33位、住宅地の取引単価中央値（100〜300㎡未満）は2025年中に36,000円/m²で32位と、下位寄りです。住宅地地価変動率は2024年に-0.2%で20位でした。家賃は1975年の1,050円から2024年の3,870円になっています。",
+  "faq": [
+    {
+      "question": "長野県の住宅地の取引件数は全国で何位？",
+      "answer": "長野県の住宅地の取引価格標本数は2025年中に863件で、47都道府県中13位です。大きい順で上位に入ります。"
+    },
+    {
+      "question": "長野県の民営家賃は全国で何位？",
+      "answer": "長野県の民営家賃（3.3㎡あたり月額）は2024年に3,870円で、47都道府県中33位です。1975年は1,050円でした。"
+    },
+    {
+      "question": "長野県の住宅地の地価変動率は全国で何位？",
+      "answer": "長野県の住宅地地価変動率は2024年に-0.2%で、47都道府県中20位です。1976年は0.9%でした。"
+    },
+    {
+      "question": "長野県の住宅地の公示価格は全国で何位？",
+      "answer": "長野県の住宅地の公示価格中央値（100〜300㎡未満）は2025年1月1日時点で43,100円/m²で、47都道府県中22位です。"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "熊本県の父子世帯の父の就業割合は2020年で92.8%で、47都道府県中43位と低めの順位です。母子世帯の母の就業割合は89.7%で20位でした。母子世帯数は1.1万世帯で17位、1980年の6,814世帯から2020年の1.1万世帯になりました。児童扶養手当の受給者数は2023年度末で1.5万人、15位です。父子世帯数は1,071世帯で24位でした。",
+  "faq": [
+    {
+      "question": "熊本県の母子世帯数は全国で何位？",
+      "answer": "熊本県の母子世帯数は2020年で1.1万世帯で、47都道府県中17位です。1980年は6,814世帯でした。"
+    },
+    {
+      "question": "熊本県の父子世帯の父の就業割合は全国で何位？",
+      "answer": "熊本県の父子世帯の父の就業割合は2020年で92.8%で、47都道府県中43位です。労働状態不詳を除いた割合です。"
+    },
+    {
+      "question": "熊本県の児童扶養手当の受給者数は全国で何位？",
+      "answer": "熊本県の児童扶養手当受給者数は2023年度末で1.5万人で、47都道府県中15位です。1975年度は5,007人でした。"
+    },
+    {
+      "question": "熊本県で生活保護を受ける母子世帯はどのくらい？",
+      "answer": "熊本県で生活保護を受ける母子世帯数は2023年度の年度平均で667世帯で、47都道府県中19位です。1975年度は1,416世帯でした。"
+    }
+  ]
+}

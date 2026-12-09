@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "奈良県の情報通信業は、従業者数が2021年に2,278人で47都道府県中47位、最も少ない水準です。従業者特化係数も2021年6月1日現在で0.15倍と47位で、最も低くなっています。ソフトウェア作成者の平均年収は2023年に408万円で46位、情報通信業の平均年収は480万円で41位でした。事業所数は2021年に334事業所で40位で、2011年の282事業所より多くなっています。一方、従業者数は2011年の2,457人から2021年は2,278人です。",
+  "faq": [
+    {
+      "question": "奈良県の情報通信業の従業者数は全国で何位？",
+      "answer": "奈良県の情報通信業の従業者数は2021年に2,278人で、47都道府県中47位です。最も少ない順位にあたります。2011年は2,457人でした。"
+    },
+    {
+      "question": "奈良県の情報通信業の事業所数は全国で何位？",
+      "answer": "奈良県の情報通信業の事業所数は2021年に334事業所で、47都道府県中40位です。2011年の282事業所と比べると、事業所数は多くなっています。"
+    },
+    {
+      "question": "奈良県の情報通信業の平均年収は全国で何位？",
+      "answer": "奈良県の情報通信業の平均年収は2023年に480万円で、47都道府県中41位です。2020年は515万円でした。ソフトウェア作成者は2023年に408万円で46位です。"
+    },
+    {
+      "question": "奈良県の情報通信業の県内総生産は全国で何位？",
+      "answer": "奈良県の情報通信業の県内総生産（名目・2015年基準）は2021年度に866億円で、47都道府県中40位です。2011年度は915億円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "福井県の農業は、全国の中では規模の小さい側にあります。2025年の生乳生産量は5,214tで47都道府県中46位、乳用牛の飼養頭数は940頭、飼養戸数は19戸で、いずれも46位です。2024年の農業産出額は593億円で44位で、1975年の676億円から減っています。2019年の農家数は16,058戸で44位、1975年の56,430戸より少なくなりました。一方、2024年度の耕地面積は39,500haで33位と、中位に近い順位です。",
+  "faq": [
+    {
+      "question": "福井県の農業産出額は全国で何位？",
+      "answer": "2024年の福井県の農業産出額は593億円で、47都道府県中44位です。最初の年である1975年は676億円でした。"
+    },
+    {
+      "question": "福井県の生乳生産量は全国で何位？",
+      "answer": "2025年（確報）の福井県の年間生乳生産量は5,214tで、47都道府県中46位です。順位は下から2番目にあたります。"
+    },
+    {
+      "question": "福井県の耕地面積は全国で何位？",
+      "answer": "2024年度の福井県の耕地面積は39,500haで、47都道府県中33位です。1975年度は51,800haでした。"
+    },
+    {
+      "question": "福井県の農家数は全国で何位？",
+      "answer": "2019年の福井県の農家数は16,058戸で、47都道府県中44位です。1975年は56,430戸でした。"
+    }
+  ]
+}

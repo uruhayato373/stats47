@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "沖縄県の物価水準は、2025年の食料が全国を100として106.6で、47都道府県中で最も高い1位です。家賃を除く総合は101.3で4位、総合は100.4で6位と、いずれも上位に入っています。光熱・水道は104.8で15位、住居は95.4で12位でした。食料は2013年の101.6から2025年の106.6へ、総合は2013年の98.4から100.4へと、どちらも2013年より高い値になっています。",
+  "faq": [
+    {
+      "question": "沖縄県の食料の物価は全国で何位？",
+      "answer": "2025年の沖縄県の食料は全国を100として106.6で、47都道府県中1位です。最も高い水準にあたります。2013年は101.6でした。"
+    },
+    {
+      "question": "沖縄県の総合物価指数は全国で何位？",
+      "answer": "2025年の沖縄県の総合は全国を100として100.4で、47都道府県中6位です。2013年の98.4から2025年は100.4になりました。"
+    },
+    {
+      "question": "沖縄県の家賃を除く総合の物価は全国と比べてどうですか？",
+      "answer": "2025年の沖縄県の家賃を除く総合は全国を100として101.3で、47都道府県中4位です。2013年は100でした。"
+    },
+    {
+      "question": "沖縄県の住居と光熱・水道の物価は何位ですか？",
+      "answer": "2025年の沖縄県の住居は全国を100として95.4で12位、光熱・水道は104.8で15位です。2013年は住居が86.6、光熱・水道が102.8でした。"
+    }
+  ]
+}

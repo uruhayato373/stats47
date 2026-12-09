@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "山梨県の乗合バス通勤・通学者数は2020年に2,397人で、47都道府県中46位と下位です。2010年は3,349人でした。一方、自動車所有数量は二人以上世帯千世帯当たり1,938台で8位と上位で、1979年の932台から並べると増えています。交通・通信支出（二人以上世帯・10〜11月の月平均）は2024年に5.5万円で7位です。自家用車通勤・通学者数は27.8万人で41位、鉄道・電車通勤・通学者数は1.3万人で33位です。",
+  "faq": [
+    {
+      "question": "山梨県の自動車所有数量は全国で何位？",
+      "answer": "2014年の自動車所有数量は二人以上世帯千世帯当たり1,938台で、47都道府県中8位です。1979年は932台でした。"
+    },
+    {
+      "question": "山梨県の乗合バス通勤・通学者数は全国で何位？",
+      "answer": "2020年の乗合バス通勤・通学者数は2,397人で、47都道府県中46位です。2010年は3,349人でした。"
+    },
+    {
+      "question": "山梨県の交通・通信支出は全国で何位？",
+      "answer": "2024年の交通・通信支出（二人以上世帯・10〜11月の月平均）は5.5万円で、47都道府県中7位です。2019年は5.4万円でした。"
+    },
+    {
+      "question": "山梨県のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市の二人以上世帯の年間ガソリン消費量は2025年に472.43lで、47都道府県中25位です。2007年は644.77lでした。"
+    }
+  ]
+}

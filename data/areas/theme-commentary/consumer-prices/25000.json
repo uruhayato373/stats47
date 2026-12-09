@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "滋賀県の物価水準は、2025年の総合で全国を100として97.7、47都道府県中37位です。目立つのは住居で、83.3と47都道府県中45位にあたり、全国の中でもかなり低い水準です。光熱・水道は95.5で44位、食料は97.4で42位でした。家賃を除く総合は98.2で40位です。住居は2013年の87.6から2025年の83.3へ、総合は2013年の99から97.7へと、いずれも全国を100とした値が下がっています。",
+  "faq": [
+    {
+      "question": "滋賀県の物価（総合）は全国で何位？",
+      "answer": "2025年の総合は全国を100として97.7で、47都道府県中37位です。2013年は99でした。全国平均を下回る水準が続いています。"
+    },
+    {
+      "question": "滋賀県の住居の物価は全国で何位？",
+      "answer": "2025年の住居は全国を100として83.3で、47都道府県中45位です。最も低い側に近い順位です。2013年は87.6でした。"
+    },
+    {
+      "question": "滋賀県の食料や光熱・水道の物価は全国で何位？",
+      "answer": "2025年の食料は全国を100として97.4で47都道府県中42位、光熱・水道は95.5で44位です。2013年は食料が99、光熱・水道が99.1でした。"
+    },
+    {
+      "question": "滋賀県の家賃を除く総合の物価は全国で何位？",
+      "answer": "2025年の家賃を除く総合は全国を100として98.2で、47都道府県中40位です。2013年は99.9でした。"
+    }
+  ]
+}

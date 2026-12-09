@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "滋賀県のスポーツ施設と利用では、女性の歩数が目立って上位です。20〜64歳の女性の歩数（年齢調整）は2024年10〜11月調査で1日7,714歩で、47都道府県中3位でした。スポーツ年間行動者率（10歳以上）も2021年に67.2％で6位です。一方、2025年度の小学5年の体力合計点は女子が52.58点で45位、男子が52.07点で43位と下位にあります。中学校体育館設置箇所数は2024年10月1日現在で91箇所、38位です。",
+  "faq": [
+    {
+      "question": "滋賀県のスポーツ年間行動者率は全国で何位？",
+      "answer": "滋賀県の10歳以上のスポーツ年間行動者率は2021年に67.2％で、47都道府県中6位です。最初の年である1996年は79.3％でした。"
+    },
+    {
+      "question": "滋賀県の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の20〜64歳（年齢調整）では、女性が1日7,714歩で3位、男性が1日8,228歩で23位です。女性の歩数は特に上位にあります。"
+    },
+    {
+      "question": "滋賀県の小学5年の体力合計点は全国で何位？",
+      "answer": "2025年度の小学5年の体力合計点は、男子が52.07点で47都道府県中43位、女子が52.58点で45位です。いずれも下位になっています。"
+    },
+    {
+      "question": "滋賀県の社会体育施設数は全国で何位？",
+      "answer": "2021年の社会体育施設数は人口100万人当たり388.4施設で、47都道府県中32位です。最初の年の1978年は124.6施設でした。"
+    }
+  ]
+}

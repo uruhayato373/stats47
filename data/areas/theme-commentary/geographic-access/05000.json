@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "秋田県の道の駅数は2026年で34か所と、47都道府県中10位で多い方です。空港数も2007年で2か所あり、8位でした。一方、他市区町村への通勤者比率は2020年で16.6%と、42位で低い側にあります。この比率は1975年の9.4%から2020年の16.6%へ上がりました。自家用車通勤・通学者数は2020年で34万人、36位で、2010年の34.8万人から2020年の34万人になっています。",
+  "faq": [
+    {
+      "question": "秋田県の道の駅は全国で何位？",
+      "answer": "秋田県の道の駅数は2026年で34か所で、47都道府県中10位です。全国の中では多い方に入ります。"
+    },
+    {
+      "question": "秋田県の空港数は全国で何位？",
+      "answer": "秋田県の空港数は2007年で2か所で、47都道府県中8位です。全国の中では多い方に入ります。"
+    },
+    {
+      "question": "秋田県の他市区町村への通勤者比率は？",
+      "answer": "2020年は16.6%で、47都道府県中42位と低い側です。1975年は9.4%で、2020年の16.6%まで上がっています。"
+    },
+    {
+      "question": "秋田県の乗合バス通勤・通学者数はどう変わった？",
+      "answer": "乗合バスで通勤・通学する人は、2010年の7,230人から2020年は5,291人になりました。2020年は47都道府県中34位です。"
+    }
+  ]
+}

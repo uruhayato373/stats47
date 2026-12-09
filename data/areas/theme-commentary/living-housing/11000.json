@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "埼玉県の空き家率は2023年に9.3%で、47都道府県中47位、全国で最も低い水準です。1978年は7.6%でした。核家族世帯率は2020年に58.57%で3位、世帯数は316万世帯で5位、DID人口密度はDID面積1km²あたり8,366人で4位と、上位に入っています。持ち家率は2023年に65.1%で30位、単独世帯割合は2020年に33.95%で24位と、中位です。持ち家の1住宅当たり延べ面積は2023年に106.4m²で43位です。",
+  "faq": [
+    {
+      "question": "埼玉県の空き家率は全国で何位？",
+      "answer": "埼玉県の空き家率は2023年に9.3%で、47都道府県中47位です。空き家率が全国で最も低いことを示します。1978年の空き家率は7.6%でした。"
+    },
+    {
+      "question": "埼玉県の核家族世帯率は全国で何位？",
+      "answer": "埼玉県の核家族世帯率は2020年に58.57%で、47都道府県中3位です。1980年は67.89%でした。"
+    },
+    {
+      "question": "埼玉県の持ち家の広さは全国で何位？",
+      "answer": "埼玉県の持ち家の1住宅当たり延べ面積は2023年に106.4m²で、47都道府県中43位です。1978年は89.2m²でした。借家は44.4m²で42位です。"
+    },
+    {
+      "question": "埼玉県の世帯数は全国で何位？",
+      "answer": "埼玉県の世帯数は2020年に316万世帯で、47都道府県中5位です。1975年は132万世帯でした。"
+    }
+  ]
+}

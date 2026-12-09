@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "群馬県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。一方、水環境の汚濁負荷量は全国で低い側にあり、2019年度のCOD汚濁負荷量は4,801.1kg/日で42位、SS汚濁負荷量は2,855.4kg/日で39位、BOD汚濁負荷量は2,157.9kg/日で38位です。下水道処理人口普及率は2023年度に56.7%で、39位でした。",
+  "faq": [
+    {
+      "question": "群馬県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "群馬県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。達成局数は10局で、32位です。"
+    },
+    {
+      "question": "群馬県のBOD汚濁負荷量は全国で何位？",
+      "answer": "群馬県のBOD汚濁負荷量は2019年度に2,157.9kg/日で、47都道府県中38位です。2011年度は3,345kg/日でした。"
+    },
+    {
+      "question": "群馬県のCODやSSの汚濁負荷量は全国で何位？",
+      "answer": "2019年度の群馬県のCOD汚濁負荷量は4,801.1kg/日で42位、SS汚濁負荷量は2,855.4kg/日で39位です。2011年度はCODが5,537.2kg/日、SSが4,138.6kg/日でした。"
+    },
+    {
+      "question": "群馬県の下水道処理人口普及率は全国で何位？",
+      "answer": "群馬県の下水道処理人口普及率は2023年度に56.7%で、47都道府県中39位です。"
+    }
+  ]
+}

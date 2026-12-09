@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "東京都は、文化芸術への参加を測る指標で全国の上位に並びます。2021年の美術鑑賞の行動者率は17.8%、演芸・演劇・舞踊鑑賞は12.6%、クラシック音楽鑑賞は6.2%で、いずれも47都道府県中1位です。絵画・彫刻の制作の行動者率も4.5%で1位でした。2020年度の図書館館外貸出冊数は8,511万冊で1位ですが、2007年度の9,291万冊からは少なくなっています。有業男性の趣味・娯楽時間は1日54分で3位です。",
+  "faq": [
+    {
+      "question": "東京都の美術鑑賞の行動者率は全国で何位？",
+      "answer": "東京都の美術鑑賞の行動者率は2021年に17.8%で、47都道府県中1位です。最も高い水準にあります。"
+    },
+    {
+      "question": "東京都の演劇やクラシック音楽の鑑賞は全国で何位？",
+      "answer": "2021年の東京都の演芸・演劇・舞踊鑑賞の行動者率は12.6%、クラシック音楽鑑賞の行動者率は6.2%で、どちらも47都道府県中1位です。"
+    },
+    {
+      "question": "東京都の図書館の貸出冊数は全国で何位？",
+      "answer": "東京都の図書館館外貸出冊数は2020年度に8,511万冊で、47都道府県中1位です。2007年度は9,291万冊でした。"
+    },
+    {
+      "question": "東京都の休養・くつろぎ時間や趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の休養・くつろぎ時間は男女とも1日117分で、男性は47都道府県中31位、女性は11位です。有業男性の趣味・娯楽時間は1日54分で3位です。"
+    }
+  ]
+}

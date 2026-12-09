@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "兵庫県の可処分所得は2025年に39.6万円で、47都道府県中47位と最も低い水準です。1975年の20.6万円から増えています。実収入（勤労者世帯・1世帯当たり月額）は2025年に48.4万円で46位です。実質可処分所得は2024年に45.4万円で43位です。一方、消費支出（全費目）は2024年に31.3万円で9位と上位です。平均貯蓄率は2024年に34.9%で27位でした。",
+  "faq": [
+    {
+      "question": "兵庫県の可処分所得は全国で何位？",
+      "answer": "兵庫県の可処分所得は2025年に39.6万円で、47都道府県中47位です。最も低い順位にあたります。1975年は20.6万円でした。"
+    },
+    {
+      "question": "兵庫県の実収入は全国で何位？",
+      "answer": "兵庫県の実収入（勤労者世帯・1世帯当たり月額）は2025年に48.4万円で、47都道府県中46位です。1975年は22.4万円でした。"
+    },
+    {
+      "question": "兵庫県の消費支出は全国で何位？",
+      "answer": "兵庫県の消費支出（全費目）は2024年に31.3万円で、47都道府県中9位です。2019年は29.2万円でした。所得の順位に比べて上位にあります。"
+    },
+    {
+      "question": "兵庫県の平均貯蓄率は全国で何位？",
+      "answer": "兵庫県の平均貯蓄率は2024年に34.9%で、47都道府県中27位です。1975年は5.4%でした。"
+    }
+  ]
+}

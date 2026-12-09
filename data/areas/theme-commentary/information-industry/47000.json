@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "沖縄県の情報通信業は、平均年収が低い一方で、従業者の集中度は全国上位です。2023年の情報通信業の平均年収は391万円で47都道府県中47位、ソフトウェア作成者の平均年収は403万円で同じく47位です。2021年6月1日現在の従業者特化係数は0.71倍で5位です。2021年の事業所数は782事業所で17位、従業者数は1.4万人で15位です。事業所数は2011年の662事業所から増えています。",
+  "faq": [
+    {
+      "question": "沖縄県の情報通信業の平均年収は全国で何位？",
+      "answer": "2023年の沖縄県の情報通信業の平均年収は391万円で、47都道府県中47位です。2020年は371万円でした。ソフトウェア作成者の平均年収も403万円で47位です。"
+    },
+    {
+      "question": "沖縄県の情報通信業の事業所数は全国で何位？",
+      "answer": "2021年の沖縄県の情報通信業の事業所数は782事業所で、47都道府県中17位です。2011年は662事業所でした。従業者数は2021年に1.4万人で15位です。"
+    },
+    {
+      "question": "沖縄県の情報通信業の従業者特化係数は全国で何位？",
+      "answer": "2021年6月1日現在の沖縄県の情報通信業の従業者特化係数は0.71倍で、47都道府県中5位です。従業者の集中度は全国の中で上位にあります。"
+    },
+    {
+      "question": "沖縄県の情報通信業の県内総生産はいくらですか？",
+      "answer": "2021年度の沖縄県の情報通信業の県内総生産（名目・2015年基準）は1,741億円で、47都道府県中20位です。2011年度は1,761億円でした。"
+    }
+  ]
+}

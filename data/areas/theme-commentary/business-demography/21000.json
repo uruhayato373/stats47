@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "岐阜県の廃業率（雇用保険適用事業所）は2024年度に5%で、47都道府県中2位と全国で2番目に高い水準です。2022年度は3.2%でした。年度内の消滅事業所数も2024年度は1,825所で11位に入り、2022年度の1,153所から多くなっています。一方、開業率は2024年度に3.3%で22位、2022年度は3.5%でした。年度内の新規成立事業所数は2024年度に1,192所で18位、2022年度は1,289所でした。",
+  "faq": [
+    {
+      "question": "岐阜県の廃業率は全国で何位？",
+      "answer": "2024年度の岐阜県の廃業率（雇用保険適用事業所）は5%で、47都道府県中2位です。全国で2番目に高い水準にあたります。2022年度は3.2%でした。"
+    },
+    {
+      "question": "岐阜県の開業率は全国で何位？",
+      "answer": "2024年度の岐阜県の開業率（雇用保険適用事業所）は3.3%で、47都道府県中22位です。2022年度は3.5%でした。"
+    },
+    {
+      "question": "岐阜県で年度内に新しく成立した事業所は何所？",
+      "answer": "2024年度の年度内の新規成立事業所数は1,192所で、47都道府県中18位です。2022年度は1,289所でした。消滅事業所数は2024年度が1,825所で11位です。"
+    },
+    {
+      "question": "岐阜県の企業数は全国で何位？",
+      "answer": "2021年の会社・個人経営の企業総数は6.5万企業等で、47都道府県中16位です。そのうち常用雇用者0〜4人の企業数は4.9万企業等で、同じく16位です。"
+    }
+  ]
+}

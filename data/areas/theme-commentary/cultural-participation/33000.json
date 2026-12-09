@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "岡山県で目立つのは、男性の休養・くつろぎ時間です。2021年は一日あたり127分で、47都道府県中2位（最も長い側）にあたり、1981年の77分から伸びました。図書館館外貸出冊数は2020年度に1,068万冊で14位、2007年度の1,025万冊より多くなっています。美術鑑賞の行動者率は2021年に11.2%で17位です。一方、演芸・演劇・舞踊鑑賞の行動者率は4.3%で32位と、順位は中位より下です。",
+  "faq": [
+    {
+      "question": "岡山県の男性の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の岡山県の男性の休養・くつろぎ時間は、週全体の総平均で一日あたり127分です。47都道府県中2位で、1981年の77分から伸びています。"
+    },
+    {
+      "question": "岡山県の図書館館外貸出冊数は全国で何位？",
+      "answer": "2020年度の岡山県の図書館館外貸出冊数は1,068万冊で、47都道府県中14位です。2007年度は1,025万冊でした。"
+    },
+    {
+      "question": "岡山県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の岡山県の美術鑑賞の行動者率は11.2%で、47都道府県中17位です。クラシック音楽鑑賞の行動者率は3.6%で22位でした。"
+    },
+    {
+      "question": "岡山県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の岡山県の演芸・演劇・舞踊鑑賞の行動者率は4.3%で、47都道府県中32位です。この分野の鑑賞系の指標では、順位が低めです。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "石川県の教育・文化では、県内大学入学割合が目立ちます。同県出身の大学入学者のうち県内の大学に入学した人は2024年度で49%、47都道府県中9位で、1980年度の27.7%から上がりました。公民館数は人口100万人当たり257.8館で13位、教員1人当たり小学校児童数は13.56人で13位です。演芸・演劇・舞踊鑑賞の行動者率は10歳以上で5.6%、14位でした。一方、可住地100km²当たりの中学校数は6.45校で32位、小学校数は14.41校で30位と、中位より下です。",
+  "faq": [
+    {
+      "question": "石川県の県内大学入学割合は全国で何位？",
+      "answer": "2024年度の県内大学入学割合は49%で、47都道府県中9位です。同県出身の大学入学者のうち、県内の大学に入学した人の割合を示します。1980年度は27.7%でした。"
+    },
+    {
+      "question": "石川県の公民館数は全国で何位？",
+      "answer": "2021年の公民館数は人口100万人当たり257.8館で、47都道府県中13位です。1975年は259.8館でした。"
+    },
+    {
+      "question": "石川県の小学校数・中学校数は全国で何位？",
+      "answer": "2024年度の可住地100km²当たりの小学校数は14.41校で30位、中学校数は6.45校で32位です。1975年度は小学校が25.68校、中学校が8.69校でした。"
+    },
+    {
+      "question": "石川県の図書館数は全国で何位？",
+      "answer": "2021年の図書館数は人口100万人当たり36.4館で、47都道府県中18位です。1975年は25.2館でした。"
+    }
+  ]
+}

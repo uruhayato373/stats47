@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "earthquake-exposure",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "earthquake-renovation-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "earthquake-retrofit-housing",
+      "yearCode": "2008"
+    },
+    {
+      "rankingKey": "fire-earthquake-insurance-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "individual-evacuation-plan-coverage-rate",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "福岡県の地震への備えを見ると、耐震改修工事実施率は2023年に1.3%で、47都道府県中45位と下位です。火災・地震保険料支出（県庁所在市・二人以上世帯・年額）も2025年は8,854円で42位にとどまります。一方、2008年に耐震工事をした持ち家は32,500住宅で9位と上位で、2003年の24,900住宅から増えています。個別避難計画の作成率は2026年4月1日現在で28.9%、11位です。",
+  "faq": [
+    {
+      "question": "福岡県の耐震改修工事実施率は全国で何位？",
+      "answer": "福岡県の耐震改修工事実施率は2023年に1.3%で、47都道府県中45位です。順位は下位にあたります。"
+    },
+    {
+      "question": "福岡県で耐震工事をした持ち家の数は全国で何位？",
+      "answer": "2008年に耐震工事をした持ち家は32,500住宅で、47都道府県中9位です。2003年は24,900住宅でした。"
+    },
+    {
+      "question": "福岡県の火災・地震保険料支出は全国で何位？",
+      "answer": "県庁所在市の二人以上世帯の年額は2025年に8,854円で、47都道府県中42位です。2000年は7,905円でした。"
+    },
+    {
+      "question": "福岡県の個別避難計画の作成率は全国で何位？",
+      "answer": "2026年4月1日現在の作成率は28.9%で、47都道府県中11位です。上位に入っています。"
+    }
+  ]
+}

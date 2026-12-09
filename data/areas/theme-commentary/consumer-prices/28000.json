@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "兵庫県の物価・消費を全国平均を100とした指数で見ると、2025年の光熱・水道は95.5で、47都道府県中44位と下位にあります。住居は92.7で23位、食料は99.8で22位です。家賃除く総合は99.6で20位、総合は99.4で17位です。総合は2013年の100.9から2025年の99.4になり、全国平均を下回る水準です。光熱・水道は2013年の96.7から2025年は95.5です。",
+  "faq": [
+    {
+      "question": "兵庫県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の兵庫県の光熱・水道の指数は95.5（全国=100）で、47都道府県中44位です。高い順に並べると下位に位置します。2013年は96.7でした。"
+    },
+    {
+      "question": "兵庫県の物価（総合）は全国で何位？",
+      "answer": "2025年の兵庫県の総合の指数は99.4（全国=100）で、47都道府県中17位です。2013年は100.9で、全国平均をわずかに上回っていました。"
+    },
+    {
+      "question": "兵庫県の食料の物価は全国平均と比べてどうですか？",
+      "answer": "2025年の兵庫県の食料の指数は99.8（全国=100）で、47都道府県中22位です。2013年の101.1から2025年は99.8になりました。"
+    },
+    {
+      "question": "兵庫県の住居の物価は全国で何位？",
+      "answer": "2025年の兵庫県の住居の指数は92.7（全国=100）で、47都道府県中23位です。2013年は102.4でした。家賃除く総合は99.6で20位です。"
+    }
+  ]
+}

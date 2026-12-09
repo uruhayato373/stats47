@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "福岡県の土砂災害特別警戒区域のうち、地滑りは0区域で、47都道府県中2位（大きい順）という位置にあります。一方、土石流の特別警戒区域数は4,928区域で12位と上位です。土砂災害特別警戒区域数は1.7万区域で14位、土砂災害警戒区域数は1.8万区域で15位です。急傾斜地崩壊の特別警戒区域数は1.2万区域で15位となっています。数値はいずれも2026年6月30日時点です。",
+  "faq": [
+    {
+      "question": "福岡県の土砂災害警戒区域数は全国で何位？",
+      "answer": "福岡県の土砂災害警戒区域数は1.8万区域で、47都道府県中15位です。2026年6月30日時点の値です。特別警戒区域数は1.7万区域で14位です。"
+    },
+    {
+      "question": "福岡県の土石流の特別警戒区域数は全国で何位？",
+      "answer": "福岡県の土石流の特別警戒区域数は4,928区域で、47都道府県中12位です。土石流の警戒区域数は5,534区域で18位です。2026年6月30日時点の値です。"
+    },
+    {
+      "question": "福岡県の急傾斜地崩壊の警戒区域数は全国で何位？",
+      "answer": "福岡県の急傾斜地崩壊の警戒区域数は1.3万区域で、47都道府県中16位です。特別警戒区域数は1.2万区域で15位です。2026年6月30日時点の値です。"
+    },
+    {
+      "question": "福岡県の地滑りの警戒区域数はどのくらい？",
+      "answer": "福岡県の地滑りの警戒区域数は238区域で、47都道府県中24位です。特別警戒区域数は0区域で、順位は2位です。2026年6月30日時点の値です。"
+    }
+  ]
+}

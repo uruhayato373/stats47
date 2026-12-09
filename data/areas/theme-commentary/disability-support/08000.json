@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "茨城県の障害福祉では、障害者就職率（ハローワーク）が2024年度に51.8%で、47都道府県中8位と上位です。2019年度は51.2%でした。一方、知的障害者援護施設数は2011年に人口100万人あたり4.1所で45位、施設の定員数は人口10万人あたり16.2人で45位と下位です。精神及び行動の障害の外来受療率も2023年度に人口10万対127人で45位でした。身体障害者手帳交付数は2023年度に人口千人あたり31.4人で、43位です。",
+  "faq": [
+    {
+      "question": "茨城県の障害者就職率は全国で何位？",
+      "answer": "茨城県の障害者就職率（ハローワーク）は2024年度に51.8%で、47都道府県中8位です。最初の年である2019年度の値は51.2%でした。"
+    },
+    {
+      "question": "茨城県の知的障害者援護施設の数は全国で何位？",
+      "answer": "茨城県の知的障害者援護施設数は、2011年に人口100万人あたり4.1所で、47都道府県中45位でした。1975年は4.3所でした。"
+    },
+    {
+      "question": "茨城県の知的障害者援護施設の定員数や在所者数は全国で何位？",
+      "answer": "2011年の定員数は人口10万人あたり16.2人、在所者数は人口10万人あたり16.6人で、どちらも47都道府県中45位です。1975年は定員数36.1人、在所者数31.7人でした。"
+    },
+    {
+      "question": "茨城県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の受療率は、外来が人口10万対127人で47都道府県中45位、入院が人口10万対161人で33位です。"
+    }
+  ]
+}

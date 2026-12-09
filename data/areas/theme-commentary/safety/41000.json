@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "佐賀県の安全では、交通事故の多さが目立ちます。2024年の人口10万人あたりの交通事故発生件数は332.9件で47都道府県中4位、負傷者数は434.4人で同じく4位で、いずれも全国の中で多い側です。一方、2023年の火災死者は9人で42位と少ない側です。刑法犯認知件数は2023年に人口千人あたり4.72件で22位、検挙率は49.4％で16位でした。刑法犯認知件数は1975年の7.95件から4.72件になっています。",
+  "faq": [
+    {
+      "question": "佐賀県の交通事故発生件数は全国で何位？",
+      "answer": "2024年の人口10万人あたりの交通事故発生件数は332.9件で、47都道府県中4位です。負傷者数も人口10万人あたり434.4人で4位でした。1975年の発生件数は581.6件でした。"
+    },
+    {
+      "question": "佐賀県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の人口千人あたりの刑法犯認知件数は4.72件で、47都道府県中22位です。1975年は7.95件でした。"
+    },
+    {
+      "question": "佐賀県の検挙率は全国で何位？",
+      "answer": "2023年の検挙率は49.4％で、47都道府県中16位です。1975年は59.1％でした。"
+    },
+    {
+      "question": "佐賀県の火災死者は全国で何位？",
+      "answer": "2023年の火災死者は9人で、47都道府県中42位です。人数の少ない側にあたります。1975年は7人でした。人口10万人あたりの火災出火件数は32.2件で27位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "京都府は、乗合バス通勤・通学者数が2020年に4.4万人で47都道府県中10位、鉄道・電車通勤・通学者数も20.4万人で10位と、公共交通の利用者数が上位です。一方、自動車所有数量は二人以上世帯千世帯当たり1,073台で44位、自家用車通勤・通学者数は32.8万人で37位、ガソリン消費量は年間249.81lで43位、自動車等関係費は年間21.5万円で43位と、自動車関連は下位に位置します。バス事業者は1975年度の15社から2013年度は75社になりました。",
+  "faq": [
+    {
+      "question": "京都府の自動車所有数量は全国で何位？",
+      "answer": "2014年の京都府の自動車所有数量は、二人以上世帯千世帯当たり1,073台で、47都道府県中44位です。1979年は616台でした。"
+    },
+    {
+      "question": "京都府の鉄道・バスで通勤・通学する人は全国で何位？",
+      "answer": "2020年の京都府の鉄道・電車通勤・通学者数は20.4万人で47都道府県中10位、乗合バス通勤・通学者数は4.4万人で同じく10位です。"
+    },
+    {
+      "question": "京都府の自家用車通勤・通学者数は全国で何位？",
+      "answer": "2020年の京都府の自家用車通勤・通学者数は32.8万人で、47都道府県中37位です。2010年は33.8万人でした。"
+    },
+    {
+      "question": "京都府のガソリン消費量や自動車等関係費は全国で何位？",
+      "answer": "2025年の県庁所在市・二人以上世帯の年間値で、京都府のガソリン消費量は249.81lで43位、自動車等関係費は21.5万円で同じく43位です。"
+    }
+  ]
+}

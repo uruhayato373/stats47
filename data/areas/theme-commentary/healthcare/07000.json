@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福島県の病床利用率は2023年に64.9%で、47都道府県中47位と最も低い水準です。医師数は2022年に人口10万人あたり218.7人で42位、一般病院の平均在院日数は2023年に20.8日で40位でした。一方、生活習慣病による死亡は日本人人口10万人あたり748人で10位と、上位に入っています。1人当たり国民医療費は2022年度に35.7万円で34位です。",
+  "faq": [
+    {
+      "question": "福島県の医師数は全国で何位？",
+      "answer": "福島県の医師数は2022年に人口10万人あたり218.7人で、47都道府県中42位です。1975年は102.5人でした。"
+    },
+    {
+      "question": "福島県の病床利用率は全国で何位？",
+      "answer": "福島県の一般病院の病床利用率は2023年に64.9%で、47都道府県中47位と最も低くなっています。1975年は75%でした。"
+    },
+    {
+      "question": "福島県の生活習慣病による死亡は全国で何位？",
+      "answer": "福島県の生活習慣病による死亡は2023年に日本人人口10万人あたり748人で、47都道府県中10位です。1975年は493人でした。"
+    },
+    {
+      "question": "福島県の1人当たり国民医療費は全国で何位？",
+      "answer": "福島県の1人当たり国民医療費は2022年度に35.7万円で、47都道府県中34位です。1999年度は24.4万円でした。"
+    }
+  ]
+}

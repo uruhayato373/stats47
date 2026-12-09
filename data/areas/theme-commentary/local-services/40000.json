@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "福岡県の飲食・生活関連サービスは、全国の上位に入る指標が多くなっています。映像・音声・文字情報制作業の従業者数は5,773人で全国5位です。洗濯・理容・美容・浴場業では、企業売上高が1,927億円、企業純付加価値額が721億円で、いずれも全国6位です。事業所数は1.3万事業所で7位、従業者数は4.1万人で8位です。一方、飲食店数は2006年に人口千人あたり5.59店で21位と中位です。1975年は5.55店でした。",
+  "faq": [
+    {
+      "question": "福岡県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の福岡県の洗濯・理容・美容・浴場業の事業所数は1.3万事業所で、47都道府県中7位です。従業者数は4.1万人で8位でした。"
+    },
+    {
+      "question": "福岡県の洗濯・理容・美容・浴場業の企業売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の企業売上高は1,927億円で、47都道府県中6位です。企業純付加価値額も721億円で6位となっています。"
+    },
+    {
+      "question": "福岡県の映像・音声・文字情報制作業は全国で何位？",
+      "answer": "2021年の従業者数は5,773人で全国5位です。事業所数は606事業所で6位です。2020年（2021年調査）の企業売上高は749億円で、こちらも6位です。"
+    },
+    {
+      "question": "福岡県の人口千人あたりの飲食店数は全国で何位？",
+      "answer": "2006年の福岡県の飲食店数は人口千人あたり5.59店で、47都道府県中21位です。1975年は人口千人あたり5.55店でした。"
+    }
+  ]
+}

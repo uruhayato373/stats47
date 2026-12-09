@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "鳥取県の小売業は、2021年度の事業所数が4,733事業所、年間商品販売額が5,805億円で、いずれも47都道府県中47位と最も少ない水準です。従業者数も2021年で3万人にとどまり、47位です。売場面積は851,886m²で46位です。一方、人口10万人あたりの百貨店・総合スーパー数は2021年に1.46店で2位と高く、2009年の1.69店から減っています。",
+  "faq": [
+    {
+      "question": "鳥取県の小売業事業所数は全国で何位？",
+      "answer": "鳥取県の小売業事業所数は2021年度で4,733事業所です。47都道府県中47位で、全国で最も少ない水準です。"
+    },
+    {
+      "question": "鳥取県の小売業年間商品販売額は全国で何位？",
+      "answer": "鳥取県の小売業年間商品販売額は2021年度で5,805億円です。47都道府県中47位で、最も少ない水準です。売場面積は851,886m²で46位です。"
+    },
+    {
+      "question": "鳥取県の百貨店・総合スーパーは人口あたりで多い？",
+      "answer": "2021年の人口10万人あたりの百貨店・総合スーパー数は1.46店で、47都道府県中2位です。2009年は1.69店でした。"
+    },
+    {
+      "question": "鳥取県の商業の1事業所あたり年間商品販売額はいくら？",
+      "answer": "2022年は2.4億円で、47都道府県中35位です。1975年は7,480万円でした。従業者1人あたりは3,270万円で33位です。"
+    }
+  ]
+}

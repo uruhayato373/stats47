@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "山口県で順位が最も低いのは、他市区町村への通勤者比率で、2020年は20.5%、47都道府県中39位です。1975年は15.9%でした。乗合バスで通勤・通学する人は2020年に1万人で27位、2010年は1.4万人でした。自家用車で通勤・通学する人は2020年に43.4万人で24位、2010年は43.6万人でした。鉄道駅数は2024年に169駅で23位です。",
+  "faq": [
+    {
+      "question": "山口県の鉄道駅数は全国で何位？",
+      "answer": "山口県の鉄道駅数は2024年で169駅です。47都道府県中23位で、順位は中位にあたります。"
+    },
+    {
+      "question": "山口県のバス事業者数は全国で何位？",
+      "answer": "山口県のバス事業者数は2013年度で103社で、47都道府県中25位です。1975年度は39社でした。"
+    },
+    {
+      "question": "山口県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "山口県の自家用車通勤・通学者数は2020年で43.4万人、47都道府県中24位です。2010年は43.6万人でした。"
+    },
+    {
+      "question": "山口県の道の駅は何か所で、全国で何位？",
+      "answer": "山口県の道の駅は2026年で24か所あり、47都道府県中21位です。空港は2007年時点で1か所で、こちらも21位です。"
+    }
+  ]
+}

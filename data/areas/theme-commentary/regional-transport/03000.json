@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "岩手県はガソリン消費量（県庁所在市・二人以上世帯の年間値）が2025年に587.38lで47都道府県中8位と上位にあります。交通・通信支出（二人以上世帯・10〜11月の月平均）は2024年に5.2万円で10位です。自動車所有数量（二人以上世帯千世帯当たり）は2014年に1,812台で18位で、1979年は625台でした。一方、鉄道・電車通勤・通学者数は2020年に1.3万人で34位となっています。",
+  "faq": [
+    {
+      "question": "岩手県のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市・二人以上世帯の年間ガソリン消費量は、2025年に587.38lで47都道府県中8位でした。2007年は550.27lでした。"
+    },
+    {
+      "question": "岩手県の自動車所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯当たりの自動車所有数量は、2014年に1,812台で47都道府県中18位でした。1979年は625台でした。"
+    },
+    {
+      "question": "岩手県の鉄道・電車通勤・通学者数は全国で何位？",
+      "answer": "2020年の鉄道・電車通勤・通学者数は1.3万人で、47都道府県中34位でした。2010年は1.5万人でした。"
+    },
+    {
+      "question": "岩手県の交通・通信支出は全国で何位？",
+      "answer": "二人以上世帯の10〜11月の月平均の交通・通信支出は、2024年に5.2万円で47都道府県中10位でした。2019年は4.5万円でした。"
+    }
+  ]
+}

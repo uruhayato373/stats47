@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "和歌山県の下水道処理人口普及率は2023年度で30.2%で、47都道府県中46位と最も低い側にあります。水道管路の年度内更新延長は2024年度に33.85kmで43位、総延長は8,548.07kmで42位でした。更新率は0.4%で38位、法定耐用年数を経過した管路延長は2,236.22kmで38位です。一方、経年化率は26.16%で22位、上水道給水人口比率は2023年度で96.7%の23位と、中位にあります。",
+  "faq": [
+    {
+      "question": "和歌山県の下水道処理人口普及率は全国で何位？",
+      "answer": "和歌山県の下水道処理人口普及率は2023年度で30.2%で、47都道府県中46位です。全国でも最も低い側に位置しています。"
+    },
+    {
+      "question": "和歌山県の水道管路の更新率は全国で何位？",
+      "answer": "和歌山県の水道管路の更新率は2024年度で0.4%で、47都道府県中38位です。年度内に更新した水道管路延長は33.85kmで、43位でした。"
+    },
+    {
+      "question": "和歌山県の水道管路の経年化率は全国で何位？",
+      "answer": "和歌山県の水道管路の経年化率は2024年度（2025年3月31日末）で26.16%で、47都道府県中22位です。法定耐用年数を経過した管路延長は2,236.22kmで、38位でした。"
+    },
+    {
+      "question": "和歌山県の上水道給水人口比率と年間給水量はどう変わった？",
+      "answer": "上水道給水人口比率は2012年度の96.1%から2023年度は96.7%でした。上水道年間給水量は2000年度の167,353千m³から2022年度は128,798千m³で、35位です。"
+    }
+  ]
+}

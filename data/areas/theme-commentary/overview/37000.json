@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "fresh-udon-soba-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "gas-station-count-per-100km",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "kindergarten-count-per-100k-3-5",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "total-area-excluding-northern-territories-and-takeshima",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "sewage-treatment-coverage-rate",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "average-age-of-first-marriage-wife",
+      "yearCode": "2023年"
+    }
+  ],
+  "summary": "香川県は、県庁所在市の生うどん・そばへの支出が2025年に6,450円で、47都道府県中1位(最も高い)です。給油所数は道路実延長100km当たり3.2箇所で4位、幼稚園数は3〜5歳人口10万人当たり467園で5位でした。一方、総面積は18.8万haで47位(最も小さい)、汚水処理人口普及率は81.9%で44位と低い位置にあります。合計特殊出生率は1.4で10位です。",
+  "faq": [
+    {
+      "question": "香川県の生うどん・そばへの支出は全国で何位?",
+      "answer": "県庁所在市の2025年の生うどん・そばへの支出は6,450円で、47都道府県中1位です。全国で最も高い支出額になっています。"
+    },
+    {
+      "question": "香川県の面積は全国で何位?",
+      "answer": "香川県の総面積は2024年時点で18.8万haです。北方地域及び竹島を除く集計で、47都道府県中47位、つまり全国で最も小さい面積です。"
+    },
+    {
+      "question": "香川県の汚水処理人口普及率は全国で何位?",
+      "answer": "2023年度の汚水処理人口普及率は81.9%で、47都道府県中44位です。全国の中でも低い方に位置しています。"
+    },
+    {
+      "question": "香川県の合計特殊出生率と平均初婚年齢は?",
+      "answer": "2023年の合計特殊出生率は1.4で47都道府県中10位です。妻の平均初婚年齢は29歳で、41位となっています。"
+    }
+  ]
+}

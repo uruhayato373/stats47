@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "tourism",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "total-overnight-guests",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "room-utilization-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "total-overnight-guests-foreign",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "actual-overnight-guests",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "inbound-visitors-by-destination",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "domestic-travel-consumption-by-destination",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "inbound-travel-consumption-by-destination",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "宮城県の延べ宿泊者数（総数）は2024年に902万人泊で、47都道府県中16位です。2009年の661万人泊から増えています。日本人旅行者の県内消費額は2025年（暦年）に3,864億円で15位、訪日外国人旅行者の県内消費額は475億円で16位です。外国人延べ宿泊者数は2024年に74.3万人泊で20位となり、2009年の11.5万人泊から増えました。一方、客室稼働率は2024年に61.5%で34位と、順位は中位より下です。",
+  "faq": [
+    {
+      "question": "宮城県の延べ宿泊者数は全国で何位？",
+      "answer": "宮城県の延べ宿泊者数（総数）は2024年に902万人泊で、47都道府県中16位です。2009年は661万人泊でした。実宿泊者数は2024年に682万人で、こちらも16位です。"
+    },
+    {
+      "question": "宮城県の客室稼働率は全国で何位？",
+      "answer": "宮城県の客室稼働率は2024年に61.5%で、47都道府県中34位です。2009年は56.5%でした。宿泊者数の順位に比べると、稼働率の順位は低めです。"
+    },
+    {
+      "question": "宮城県を訪れる外国人は全国で何位？",
+      "answer": "訪日外国人の訪問者数（推計）は2025年（暦年）に54.8万人で、47都道府県中20位です。外国人延べ宿泊者数は2024年に74.3万人泊で、同じく20位です。"
+    },
+    {
+      "question": "宮城県の旅行者の県内消費額は全国で何位？",
+      "answer": "2025年（暦年）の日本人旅行者の県内消費額は3,864億円で、47都道府県中15位です。訪日外国人旅行者の県内消費額は475億円で、16位となっています。"
+    }
+  ]
+}

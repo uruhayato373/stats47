@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "熊本県の道の駅数は2026年に38か所で、47都道府県中6位と上位です。空港数は2007年に2か所で8位、バス事業者数は2013年度に159社で16位でした。他市区町村への通勤者比率は2020年に37.3%で17位で、1975年の12.5%から上がっています。一方、鉄道駅数は2024年に171駅で22位と中位です。",
+  "faq": [
+    {
+      "question": "熊本県の道の駅数は全国で何位？",
+      "answer": "熊本県の道の駅数は2026年に38か所で、47都道府県中6位です。大きい順に並べると上位に入ります。"
+    },
+    {
+      "question": "熊本県のバス事業者数は全国で何位？",
+      "answer": "熊本県のバス事業者数は2013年度に159社で、47都道府県中16位です。1975年度は15社でした。"
+    },
+    {
+      "question": "熊本県の自家用車通勤・通学者数はどのくらい？",
+      "answer": "熊本県の自家用車通勤・通学者数は2020年に52.9万人で、47都道府県中21位です。2010年は50.3万人でした。"
+    },
+    {
+      "question": "熊本県の他市区町村への通勤者比率は？",
+      "answer": "熊本県の他市区町村への通勤者比率は2020年に37.3%で、47都道府県中17位です。1975年は12.5%でした。"
+    }
+  ]
+}

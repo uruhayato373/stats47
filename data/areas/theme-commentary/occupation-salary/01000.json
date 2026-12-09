@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "北海道の医師の年収は2023年に1,784万円で、47都道府県中2位と全国でも上位です。小中学校教員も796万円で、44都道府県中3位でした。2020年は436万円だったので、大きく伸びています。一方、大学准教授は773万円で35位、看護師は479万円で31位、保育士は361万円で31位です。大学教授は963万円で27位、介護職員は350万円で30位でした。",
+  "faq": [
+    {
+      "question": "北海道の医師の年収は全国で何位？",
+      "answer": "北海道の医師の年収は2023年に1,784万円で、47都道府県中2位です。2020年は1,578万円でした。"
+    },
+    {
+      "question": "北海道の小中学校教員の年収は全国で何位？",
+      "answer": "2023年の北海道の小中学校教員の年収は796万円で、44都道府県中3位です。2020年は436万円でした。"
+    },
+    {
+      "question": "北海道の看護師や保育士の年収は全国で何位？",
+      "answer": "2023年の北海道の看護師の年収は479万円で47都道府県中31位、保育士は361万円で同じく31位です。2020年は看護師が485万円、保育士が317万円でした。"
+    },
+    {
+      "question": "北海道の大学教授と大学准教授の年収は全国で何位？",
+      "answer": "2023年の北海道の大学教授の年収は963万円で47都道府県中27位、大学准教授は773万円で35位です。2020年は教授が938万円、准教授が830万円でした。"
+    }
+  ]
+}

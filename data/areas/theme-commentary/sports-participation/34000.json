@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "広島県のスポーツ施設と利用では、小学校体育館設置箇所数と中学校体育館設置箇所数がともに47都道府県中12位（大きい順）で、上位に入っています。小学校は433箇所、中学校は216箇所です。男性の歩数（20〜64歳・年齢調整）は1日8,562歩で14位、女性は7,111歩で17位です。スポーツ年間行動者率（10歳以上）は2021年に65.3%で17位ですが、1996年は76.2%でした。社会体育施設数は人口100万人当たり373.7施設で33位です。",
+  "faq": [
+    {
+      "question": "広島県の小学校・中学校の体育館設置箇所数は全国で何位？",
+      "answer": "2024年10月1日現在、広島県の小学校体育館設置箇所数は433箇所、中学校体育館設置箇所数は216箇所で、どちらも47都道府県中12位（大きい順）です。"
+    },
+    {
+      "question": "広島県のスポーツ年間行動者率は全国で何位？",
+      "answer": "広島県のスポーツ年間行動者率（10歳以上）は2021年に65.3%で、47都道府県中17位です。1996年は76.2%でした。"
+    },
+    {
+      "question": "広島県の社会体育施設数は全国で何位？",
+      "answer": "広島県の社会体育施設数は2021年に人口100万人当たり373.7施設で、47都道府県中33位です。1978年は96.9施設でした。"
+    },
+    {
+      "question": "広島県の1日の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査で、広島県の20〜64歳（年齢調整）の歩数は、男性が1日8,562歩で47都道府県中14位、女性が7,111歩で17位です。"
+    }
+  ]
+}

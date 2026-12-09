@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "佐賀県の就職率（公共職業安定所）は2021年度に7.9%で、47都道府県中9位と上位です。月間平均実労働時間（男性）は2024年に177時間で11位で、2020年の184時間から変わりました。離職率は2022年に3.8%で18位、転職率は4.1%で19位です。一方、テレワーク率は2022年に9%で33位、有効求人倍率は2022年度に1.34倍で29位と、順位は中位から下位に位置します。",
+  "faq": [
+    {
+      "question": "佐賀県の就職率（公共職業安定所）は全国で何位？",
+      "answer": "佐賀県の就職率（公共職業安定所）は2021年度に7.9%で、47都道府県中9位です。1975年度は3.5%でした。"
+    },
+    {
+      "question": "佐賀県の有効求人倍率は全国で何位？",
+      "answer": "佐賀県の有効求人倍率は2022年度に1.34倍で、47都道府県中29位です。1975年度は0.28倍でした。"
+    },
+    {
+      "question": "佐賀県のテレワーク率は全国で何位？",
+      "answer": "佐賀県のテレワーク率は2022年に9%で、47都道府県中33位です。順位は下位の側にあたります。"
+    },
+    {
+      "question": "佐賀県の離職率と転職率は全国で何位？",
+      "answer": "佐賀県の離職率は2022年に3.8%で18位、転職率は4.1%で19位です。1977年は離職率が3.7%、転職率が2.7%でした。"
+    }
+  ]
+}

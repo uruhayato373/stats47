@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "和歌山県の保育の需給で目立つのは、保育士の平均年収です。2023年は450万円で、47都道府県中4位と上位ですが、2020年は321万円でした。保育所等在所児数は保育士1人当たり9.66人で10位です。一方、保育所等利用申込者数は2025年4月1日現在1.9万人で44位、保育所等利用率は2020年に84.5%で41位、育児をしている人の就業率は2022年に83.7%で39位と、下位に位置します。",
+  "faq": [
+    {
+      "question": "和歌山県の保育士の平均年収は全国で何位？",
+      "answer": "2023年の和歌山県の保育士の平均年収は450万円で、47都道府県中4位です。最も高い側に入っています。2020年は321万円でした。"
+    },
+    {
+      "question": "和歌山県の保育士1人当たりの在所児数は全国で何位？",
+      "answer": "2020年の和歌山県の保育所等在所児数は、保育士1人当たり9.66人で、47都道府県中10位です。2002年は8.16人でした。"
+    },
+    {
+      "question": "和歌山県の保育所等利用率は全国で何位？",
+      "answer": "2020年の和歌山県の保育所等利用率は84.5%で、47都道府県中41位です。1975年は96.5%でした。在所児数と定員数の比で見た値です。"
+    },
+    {
+      "question": "和歌山県の育児をしている人の就業率は全国で何位？",
+      "answer": "2022年の和歌山県の育児をしている人の就業率は83.7%で、47都道府県中39位です。全国の中では低い側に位置しています。"
+    }
+  ]
+}

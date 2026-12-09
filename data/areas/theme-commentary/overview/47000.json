@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "average-temperature",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "crude-birth-rate",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "consumption-expenditure-multi-person-households-per-month",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "taxpayer-ratio-per-pref-resident",
+      "yearCode": "2024年度"
+    }
+  ],
+  "summary": "沖縄県は、2024年の年平均気温が24.4°Cで47都道府県中最も高く、2023年の粗出生率も人口千人あたり8.55人で最も高い県です。2020年の完全失業率は5.5%で最も高く、2024年の住宅地地価変動率も5.8%で最も高くなっています。一方、2024年の製造品出荷額等は5,166億円で47位、2023年の持ち家比率は42.6%で47位と、最も低い水準です。",
+  "faq": [
+    {
+      "question": "沖縄県の年平均気温は全国で何位？",
+      "answer": "沖縄県の2024年の年平均気温は24.4°Cで、47都道府県中1位です。全国で最も高い値になっています。"
+    },
+    {
+      "question": "沖縄県の粗出生率は全国で何位？",
+      "answer": "沖縄県の2023年の粗出生率は人口千人あたり8.55人で、47都道府県中1位です。全国で最も高い水準です。"
+    },
+    {
+      "question": "沖縄県の完全失業率は全国で何位？",
+      "answer": "沖縄県の2020年の完全失業率（総数）は5.5%で、47都道府県中1位です。全国で最も高い値になっています。"
+    },
+    {
+      "question": "沖縄県の持ち家比率は全国で何位？",
+      "answer": "沖縄県の2023年の持ち家比率は42.6%で、47都道府県中47位です。全国で最も低い水準になっています。"
+    }
+  ]
+}

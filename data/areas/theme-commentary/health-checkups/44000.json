@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "大分県の特定保健指導実施率は2024年度で38.36%と、47都道府県中2位で、最も高い側に位置します。2023年度の朝食を抜くことが週3回以上の人の割合は20.29%で、高い順に9位と、割合が高い側です。就寝前2時間以内の夕食が週3回以上の人の割合は24.48%で、高い順に37位と、割合が低い側です。歯科健診受診延人員は人口千人あたり17.5人で、多い順に39位と少ない側でした。",
+  "faq": [
+    {
+      "question": "大分県の特定保健指導実施率は全国で何位？",
+      "answer": "大分県の特定保健指導実施率は2024年度で38.36%で、47都道府県中2位です。高い順で上から2番目にあたり、全国でも高い水準にあります。"
+    },
+    {
+      "question": "大分県の特定健診受診率は全国で何位？",
+      "answer": "大分県の特定健診受診率は2024年度で60.52%で、47都道府県中20位です。メタボ該当割合は16.8%で、高い順では30位でした。"
+    },
+    {
+      "question": "大分県の歯科健診受診延人員は全国で何位？",
+      "answer": "2023年度の歯科健診受診延人員は人口千人あたり17.5人で、多い順に47都道府県中39位です。2021年度は人口千人あたり17.8人でした。"
+    },
+    {
+      "question": "大分県の夕食や朝食の習慣は全国でどのくらいの順位？",
+      "answer": "2023年度、就寝前2時間以内の夕食が週3回以上の人は24.48%で、高い順に37位と割合が低い側です。朝食を抜くことが週3回以上の人は20.29%で、高い順に9位と割合が高い側です。"
+    }
+  ]
+}

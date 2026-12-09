@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "千葉県の小売業は、従業者数が2021年に29.6万人で全国6位と上位にあります。小売業売場面積は2021年度に6,340,139m²、年間商品販売額は5.9兆円で、いずれも47都道府県中7位です。コンビニ店舗数は2024年度に2,619店で7位でした。一方、商業の従業者1人あたり年間商品販売額は2022年に3,848万円で21位と、中位にとどまります。",
+  "faq": [
+    {
+      "question": "千葉県の小売業年間商品販売額は全国で何位？",
+      "answer": "千葉県の小売業年間商品販売額は2021年度に5.9兆円で、47都道府県中7位です。小売業売場面積も6,340,139m²で7位となっています。"
+    },
+    {
+      "question": "千葉県の小売業従業者数は全国で何位？",
+      "answer": "千葉県の小売業従業者数は2021年に29.6万人で、47都道府県中6位です。小売業事業所数は2021年度に3.2万事業所で9位でした。"
+    },
+    {
+      "question": "千葉県のコンビニ店舗数は全国で何位？",
+      "answer": "千葉県のコンビニ店舗数は2024年度に2,619店で、47都道府県中7位です。2022年度は2,634店でした。"
+    },
+    {
+      "question": "千葉県の百貨店・総合スーパーは人口あたりで何店？",
+      "answer": "千葉県の百貨店・総合スーパー数は2021年に人口10万人あたり1.1店で、47都道府県中11位です。2009年は2.15店でした。"
+    }
+  ]
+}

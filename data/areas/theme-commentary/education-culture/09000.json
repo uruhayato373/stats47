@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "栃木県の教育・文化は、順位では全国の中位から下位に並びます。可住地100km²あたりの高等学校数は2.5校で47都道府県中40位、中学校数は5.19校で39位、小学校数は11.05校で38位です。小学校数は1975年度の16.14校から2024年度は11.05校になりました。演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は3.9%で38位です。一方、教員1人あたりの小学校児童数は13.32人で19位、1975年度の23.94人から減りました。",
+  "faq": [
+    {
+      "question": "栃木県の小学校数は全国で何位？",
+      "answer": "栃木県の可住地100km²あたりの小学校数は、2024年度で11.05校です。47都道府県中38位でした。1975年度は16.14校でした。"
+    },
+    {
+      "question": "栃木県の高等学校数は全国で何位？",
+      "answer": "栃木県の可住地100km²あたりの高等学校数は、2024年度で2.5校です。47都道府県中40位でした。1975年度は2.61校でした。"
+    },
+    {
+      "question": "栃木県の図書館数や公民館数は全国で何位？",
+      "answer": "2021年の人口100万人あたりの図書館数は28.6館で32位、公民館数は95.3館で31位です。公民館数は1975年の114.3館から95.3館になりました。"
+    },
+    {
+      "question": "栃木県の教員1人あたりの小学校児童数は全国で何位？",
+      "answer": "栃木県の教員1人あたりの小学校児童数は、2024年度で13.32人です。47都道府県中19位でした。1975年度は23.94人でした。"
+    }
+  ]
+}

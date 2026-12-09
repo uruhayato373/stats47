@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "岩手県はまちづくり活動の年間行動者率（10歳以上）が2021年に13.7%で、47都道府県中2位と全国でも高い水準です。ボランティア年間行動者率（10歳以上）も2021年に24.4%で3位ですが、2001年の32.8%と比べると低くなっています。一方、図書館の館外貸出冊数は2020年度に442万冊で33位、図書館登録者数は2020年度に27.9万人で33位です。図書館蔵書数は2021年に567万冊で28位となり、2005年の420万冊から増えています。",
+  "faq": [
+    {
+      "question": "岩手県のボランティア年間行動者率は全国で何位？",
+      "answer": "岩手県のボランティア年間行動者率（10歳以上）は2021年に24.4%で、47都道府県中3位です。2001年は32.8%でした。"
+    },
+    {
+      "question": "岩手県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "岩手県のまちづくり活動の年間行動者率（10歳以上）は2021年に13.7%で、47都道府県中2位です。全国でも特に高い水準にあります。"
+    },
+    {
+      "question": "岩手県の図書館登録者数は全国で何位？",
+      "answer": "岩手県の図書館登録者数は2020年度に27.9万人で、47都道府県中33位です。2007年度は28.8万人でした。"
+    },
+    {
+      "question": "岩手県の図書館蔵書数は全国で何位？",
+      "answer": "岩手県の図書館蔵書数は2021年に567万冊で、47都道府県中28位です。2005年の420万冊から増えています。"
+    }
+  ]
+}

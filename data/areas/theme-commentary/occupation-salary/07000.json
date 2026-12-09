@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福島県の職業別年収で最も目立つのは医師で、2023年は1,706万円、47都道府県中4位です。2020年の1,547万円から変わっています。ソフトウェア作成者は2023年に541万円で14位、2020年は438万円でした。大学教授は993万円で20位、2020年は1,124万円でした。看護師は495万円で28位、2020年は457万円でした。介護職員は354万円で28位、保育士は367万円で29位と、中位に位置しています。",
+  "faq": [
+    {
+      "question": "福島県の医師の年収は全国で何位？",
+      "answer": "福島県の医師の年収は2023年で1,706万円、47都道府県中4位です。2020年は1,547万円でした。職業別では、福島県で最も順位が高い職業です。"
+    },
+    {
+      "question": "福島県のソフトウェア作成者の年収は全国で何位？",
+      "answer": "福島県のソフトウェア作成者の年収は2023年で541万円、47都道府県中14位です。2020年は438万円でした。"
+    },
+    {
+      "question": "福島県の看護師や介護職員の年収は全国で何位？",
+      "answer": "2023年の福島県の看護師の年収は495万円、介護職員は354万円で、どちらも47都道府県中28位です。2020年は看護師が457万円、介護職員が340万円でした。"
+    },
+    {
+      "question": "福島県の大学教授の年収は2020年と比べてどうなった？",
+      "answer": "福島県の大学教授の年収は、2020年の1,124万円に対し、2023年は993万円で、47都道府県中20位です。大学准教授は2020年の889万円から2023年は798万円で、25位です。"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "宮城県の市民参加と地域活動では、市区町村長選挙投票率が2019年に70.89%で、40都道府県中7位と上位です。まちづくり活動の年間行動者率（10歳以上）は2021年に10.6%で47都道府県中12位、ボランティア年間行動者率（10歳以上）は20.7%で16位でした。ボランティア年間行動者率は2001年の33.8%から2021年は20.7%になっています。一方、図書館登録者数は2020年度に27.1万人で35位と下位に位置し、2007年度の32.8万人より少なくなっています。",
+  "faq": [
+    {
+      "question": "宮城県のボランティア年間行動者率は全国で何位？",
+      "answer": "宮城県のボランティア年間行動者率（10歳以上）は2021年に20.7%で、47都道府県中16位です。2001年は33.8%でした。"
+    },
+    {
+      "question": "宮城県の市区町村長選挙投票率は全国で何位？",
+      "answer": "宮城県の市区町村長選挙投票率は2019年に70.89%で、40都道府県中7位です。2007年は67.04%でした。"
+    },
+    {
+      "question": "宮城県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "宮城県のまちづくり活動の年間行動者率（10歳以上）は2021年に10.6%で、47都道府県中12位です。"
+    },
+    {
+      "question": "宮城県の図書館の利用状況は全国でどのくらい？",
+      "answer": "宮城県の図書館登録者数は2020年度に27.1万人で35位、館外貸出冊数は778万冊で20位です。蔵書数は2021年に634万冊で24位です。"
+    }
+  ]
+}

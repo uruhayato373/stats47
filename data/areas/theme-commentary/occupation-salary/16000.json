@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "富山県の職業別年収では、看護師が2023年に539万円で47都道府県中6位、医師が1,599万円で8位と、医療の職種が上位です。大学教授は1,008万円で16位、大学准教授は809万円で20位でした。一方、ソフトウェア作成者は450万円で41位、小中学校教員は406万円で44都道府県中41位にとどまります。小中学校教員は2020年の611万円から2023年は406万円になりました。",
+  "faq": [
+    {
+      "question": "富山県の看護師の年収は全国で何位？",
+      "answer": "富山県の看護師の年収は2023年に539万円で、47都道府県中6位です。2020年は515万円でした。"
+    },
+    {
+      "question": "富山県の医師の年収は全国で何位？",
+      "answer": "富山県の医師の年収は2023年に1,599万円で、47都道府県中8位です。2020年は1,578万円でした。"
+    },
+    {
+      "question": "富山県の小中学校教員の年収は全国で何位？",
+      "answer": "富山県の小中学校教員の年収は2023年に406万円で、44都道府県中41位です。2020年は611万円でした。"
+    },
+    {
+      "question": "富山県のソフトウェア作成者の年収は全国で何位？",
+      "answer": "富山県のソフトウェア作成者の年収は2023年に450万円で、47都道府県中41位です。2020年は437万円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "秋田県の女性の休養・くつろぎ時間は2021年に1日122分で、47都道府県中1位(最も長い)です。男性も123分で12位と上位です。一方、図書館館外貸出冊数は2020年度に246万冊で47位(最も少ない)で、2007年度の293万冊より少なくなっています。絵画・彫刻の制作の行動者率も2021年に2.1%で46位と下位です。美術鑑賞の行動者率は9%で31位でした。",
+  "faq": [
+    {
+      "question": "秋田県の女性の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の女性の休養・くつろぎ時間は週全体の総平均で1日122分で、47都道府県中1位(最も長い)です。1981年は87分でした。男性は123分で12位です。"
+    },
+    {
+      "question": "秋田県の図書館の貸出冊数は全国で何位？",
+      "answer": "2020年度の図書館館外貸出冊数は246万冊で、47都道府県中47位(最も少ない)です。2007年度は293万冊でした。"
+    },
+    {
+      "question": "秋田県の絵画・彫刻の制作をする人の割合は全国で何位？",
+      "answer": "2021年の絵画・彫刻の制作の行動者率は2.1%で、47都道府県中46位です。全国でも下位に入ります。"
+    },
+    {
+      "question": "秋田県の美術鑑賞やクラシック音楽鑑賞の行動者率は何位？",
+      "answer": "2021年の美術鑑賞の行動者率は9%で31位、演芸・演劇・舞踊鑑賞は4.4%で30位、クラシック音楽鑑賞は3.3%で25位です。いずれも47都道府県中の順位です。"
+    }
+  ]
+}

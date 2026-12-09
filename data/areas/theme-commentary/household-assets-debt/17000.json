@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "石川県の平均貯蓄率（勤労者世帯）は2024年に44.3%で、47都道府県中3位と最も高い水準に入ります。1975年は22.1%でした。県庁所在市の住宅・土地のための負債は2025年に809万円で4位、負債現在高は882万円で5位です。2002年はそれぞれ546万円、630万円でした。一方、有価証券の現在高は222万円で38位にとどまります。貯蓄現在高は1,853万円で24位です。",
+  "faq": [
+    {
+      "question": "石川県の平均貯蓄率は全国で何位？",
+      "answer": "石川県の勤労者世帯の平均貯蓄率は2024年に44.3%で、47都道府県中3位です。1975年は22.1%でした。"
+    },
+    {
+      "question": "石川県の負債現在高は全国で何位？",
+      "answer": "県庁所在市の負債現在高は2025年に882万円で、47都道府県中5位です。2002年は630万円でした。住宅・土地のための負債は809万円で4位です。"
+    },
+    {
+      "question": "石川県の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は2025年に1,853万円で、47都道府県中24位です。2002年は1,911万円でした。"
+    },
+    {
+      "question": "石川県の有価証券の現在高は全国で何位？",
+      "answer": "県庁所在市の有価証券の現在高は2025年に222万円で、47都道府県中38位です。2002年は254万円でした。"
+    }
+  ]
+}

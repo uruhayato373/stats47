@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "高知県の保育所等利用率（在所児数／定員数）は2020年に74.5%で、47都道府県中47位と最も低い水準です。1975年は92.5%でした。保育所等数は0～5歳人口10万人当たり927.9所で3位と上位です。保育所等在所児数は保育士1人当たり6.03人で46位です。認定こども園数は2024年に0～5歳人口10万人当たり170.7園で39位で、2015年の88.4園から増えています。",
+  "faq": [
+    {
+      "question": "高知県の保育所等数は全国で何位？",
+      "answer": "高知県の保育所等数は、2020年に0～5歳人口10万人当たり927.9所で、47都道府県中3位です。1975年は454.6所でした。"
+    },
+    {
+      "question": "高知県の保育所等利用率は全国で何位？",
+      "answer": "高知県の保育所等利用率（在所児数／定員数）は2020年に74.5%で、47都道府県中47位と最も低くなっています。1975年は92.5%でした。"
+    },
+    {
+      "question": "高知県の認定こども園数は全国で何位？",
+      "answer": "高知県の認定こども園数は、2024年に0～5歳人口10万人当たり170.7園で、47都道府県中39位です。2015年は88.4園でした。"
+    },
+    {
+      "question": "高知県の保育士の平均年収は全国で何位？",
+      "answer": "高知県の保育士の平均年収は2023年に371万円で、47都道府県中25位です。2020年は369万円でした。"
+    }
+  ]
+}

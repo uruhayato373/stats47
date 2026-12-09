@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "青森県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位（最も高い）です。一方、達成局数と総測定局数はどちらも3局で、47位（最も少ない）です。BOD汚濁負荷量は2019年度に49,615.3kg/日で2位、COD汚濁負荷量は131,944.3kg/日で2位と、いずれも多い側です。公害苦情受付件数は2023年度に人口10万人当たり12.9件で46位、1975年度の41.9件から少なくなっています。",
+  "faq": [
+    {
+      "question": "青森県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "青森県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。ただし測定局は3局で、全国で最も少ない数です。"
+    },
+    {
+      "question": "青森県のBOD・COD汚濁負荷量は全国で何位？",
+      "answer": "2019年度のBOD汚濁負荷量は49,615.3kg/日、COD汚濁負荷量は131,944.3kg/日で、どちらも47都道府県中2位です。2011年度はBODが2,486.2kg/日、CODが29,348.3kg/日でした。"
+    },
+    {
+      "question": "青森県の公害苦情受付件数は全国で何位？",
+      "answer": "2023年度の公害苦情受付件数は人口10万人当たり12.9件で、47都道府県中46位です。全国で2番目に少ない水準です。1975年度は41.9件でした。"
+    },
+    {
+      "question": "青森県の下水道処理人口普及率は全国で何位？",
+      "answer": "青森県の下水道処理人口普及率は2023年度に63.6%で、47都道府県中34位です。"
+    }
+  ]
+}

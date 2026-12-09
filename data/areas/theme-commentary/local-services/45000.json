@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "宮崎県で最も目立つのは、2006年の人口千人あたりの飲食店数が6.5店で、47都道府県中6位（最も多い側）にあることです。1975年は4.86店でした。一方、洗濯・理容・美容・浴場業の企業売上高は2020年（2021年調査）で273億円、47都道府県中42位と下位です。同じ業種の企業純付加価値額は126億円で38位、従業者数は2021年に9,229人で37位、事業所数は3,716事業所で33位でした。",
+  "faq": [
+    {
+      "question": "宮崎県の飲食店数（人口千人あたり）は全国で何位？",
+      "answer": "2006年の宮崎県は人口千人あたり6.5店で、47都道府県中6位です。最も多い側に入ります。1975年は4.86店でした。"
+    },
+    {
+      "question": "宮崎県の洗濯・理容・美容・浴場業の企業売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の企業売上高は273億円で、47都道府県中42位です。企業純付加価値額は126億円で38位でした。"
+    },
+    {
+      "question": "宮崎県の洗濯・理容・美容・浴場業の事業所数と従業者数は？",
+      "answer": "2021年の事業所数は3,716事業所で47都道府県中33位、従業者数は9,229人で37位でした。"
+    },
+    {
+      "question": "宮崎県の映像・音声・文字情報制作業の規模は全国でどのくらい？",
+      "answer": "2021年の事業所数は91事業所で39位、従業者数は693人で37位です。2020年（2021年調査）の企業売上高は102億円で36位でした。"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山口県では、父子世帯の父の就業割合が2020年に95.9%で47都道府県中6位、母子世帯の母の就業割合も90.9%で7位と、いずれも上位です。世帯数は2020年に母子世帯が8,468世帯で28位、父子世帯が927世帯で26位です。母子世帯は1980年の6,271世帯から増え、父子世帯は1980年の1,310世帯から減っています。2023年度の児童扶養手当受給者数は9,398人で30位です。",
+  "faq": [
+    {
+      "question": "山口県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "2020年の山口県の母子世帯の母の就業割合(労働状態不詳を除く)は90.9%で、47都道府県中7位です。全国の中でも高い水準にあります。"
+    },
+    {
+      "question": "山口県の父子世帯の父の就業割合は全国で何位？",
+      "answer": "2020年の山口県の父子世帯の父の就業割合(労働状態不詳を除く)は95.9%で、47都道府県中6位です。全国の中でも高い水準にあります。"
+    },
+    {
+      "question": "山口県の母子世帯数と父子世帯数は何世帯？",
+      "answer": "2020年の山口県の母子世帯数は8,468世帯で28位、父子世帯数は927世帯で26位です。1980年は母子世帯が6,271世帯、父子世帯が1,310世帯でした。"
+    },
+    {
+      "question": "山口県の児童扶養手当受給者数は何人？",
+      "answer": "2023年度末の山口県の児童扶養手当受給者数は9,398人で、47都道府県中30位です。1975年度は3,538人でした。"
+    }
+  ]
+}

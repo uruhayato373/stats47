@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-government-digital",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "prefectural-dx-online-procedure-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-dx-online-procedure-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-eltax-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-recruitment-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "兵庫県の自治体DXでは、人件費割合が2022年度に17.23%で、47都道府県中46位と最も低い水準に近い位置にあります。1975年度は43.92%でした。環境性能割のオンライン申請件数は2023年度に10.3万件で6位、申請総件数は41.2万件で5位です。環境性能割申告のオンライン利用率は24.99%で15位でした。一方、手続オンライン化率は2023年4月1日調査時点で82.35%、31位です。オンライン化済手続数は14手続で37位でした。",
+  "faq": [
+    {
+      "question": "兵庫県の手続オンライン化率は全国で何位？",
+      "answer": "兵庫県の手続オンライン化率は、2023年4月1日調査時点で82.35%です。47都道府県中31位でした。オンライン化済手続数は14手続で、37位となっています。"
+    },
+    {
+      "question": "兵庫県の環境性能割のオンライン申請件数は全国で何位？",
+      "answer": "兵庫県の環境性能割のオンライン申請件数は、2023年度に10.3万件で47都道府県中6位です。申請総件数は41.2万件で5位、オンライン利用率は24.99%で15位でした。"
+    },
+    {
+      "question": "兵庫県のeLTAXと採用試験申請の利用率は何位？",
+      "answer": "2022年度のeLTAX申請利用率は82.4%で、47都道府県中16位です。採用試験申請利用率は99%で、同じく16位となっています。"
+    },
+    {
+      "question": "兵庫県の人件費割合は全国で何位？",
+      "answer": "兵庫県の人件費割合は2022年度に17.23%で、47都道府県中46位です。1975年度は43.92%でした。順位は最も低い水準に近い位置にあります。"
+    }
+  ]
+}

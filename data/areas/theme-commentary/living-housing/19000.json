@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "山梨県の2023年の空き家率は20.4%で、47都道府県中4位です。大きい順で上位にあたり、1978年の6.1%から上がりました。核家族世帯率は2020年に56.7%で12位、持ち家延べ面積（1住宅当たり）は2023年に132.6m²で17位です。持ち家率は2023年に68.6%で20位となり、1978年の74.3%から下がりました。世帯数は2020年に33.9万世帯で41位です。",
+  "faq": [
+    {
+      "question": "山梨県の空き家率は全国で何位？",
+      "answer": "山梨県の2023年の空き家率は20.4%で、47都道府県中4位です。1978年は6.1%でした。全国でも高い水準に位置しています。"
+    },
+    {
+      "question": "山梨県の持ち家率は全国で何位？",
+      "answer": "山梨県の2023年の持ち家率は68.6%で、47都道府県中20位です。1978年は74.3%でしたので、最新の値は最初の年より低くなっています。"
+    },
+    {
+      "question": "山梨県の持ち家の広さは全国で何位？",
+      "answer": "山梨県の2023年の持ち家延べ面積（1住宅当たり）は132.6m²で、47都道府県中17位です。1978年の118.5m²から広くなりました。"
+    },
+    {
+      "question": "山梨県の核家族世帯率は全国で何位？",
+      "answer": "山梨県の2020年の核家族世帯率は56.7%で、47都道府県中12位です。1980年は58.46%でした。単独世帯割合は2020年に32.6%で33位です。"
+    }
+  ]
+}

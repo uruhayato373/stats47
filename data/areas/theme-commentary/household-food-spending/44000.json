@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "大分県の食卓と家計では、食料費が2025年に98.6万円で47都道府県中46位と、最も低い水準に近い位置にあります。菓子類の支出額は9.9万円で44位、外食の支出額は15.1万円で43位と、こちらも下位に入ります。一方、牛肉の購入量は7,114gで10位と上位です。エンゲル係数は29.4%で31位、2007年の22.7%から上がりました。消費支出総額は335万円で41位で、2000年の357万円より少なくなっています。",
+  "faq": [
+    {
+      "question": "大分県の食料費は全国で何位？",
+      "answer": "大分県の食料費は2025年に98.6万円で、47都道府県中46位です。全国でも最も低い水準に近い位置にあります。2000年は85.2万円でした。"
+    },
+    {
+      "question": "大分県の牛肉の購入量は全国で何位？",
+      "answer": "大分県の牛肉の購入量は2025年に7,114gで、47都道府県中10位です。2007年は10,206gでした。上位に入る項目です。"
+    },
+    {
+      "question": "大分県のエンゲル係数は全国で何位？",
+      "answer": "大分県のエンゲル係数は2025年に29.4%で、47都道府県中31位です。2007年は22.7%で、最新の値のほうが高くなっています。"
+    },
+    {
+      "question": "大分県の外食の支出額は全国で何位？",
+      "answer": "大分県の外食の支出額は2025年に15.1万円で、47都道府県中43位です。2000年は15.4万円でした。全国では下位に位置します。"
+    }
+  ]
+}

@@ -16,7 +16,8 @@ import { Skeleton } from '@stats47/components/atoms/ui/skeleton';
 import { AREA_DATABOOK_TEMPLATE, getMetricConfig } from '@stats47/data-configs';
 import { hrefFor } from '@stats47/data-configs/content/href';
 import { MUNICIPALITY_PREFECTURE_RANKING_KEYS } from '@stats47/data-configs/geo-scope';
-import { municipalityPrefectureAreaLabel } from '@stats47/ranking';
+import { normalizeUnitsInText } from '@stats47/data-configs/unit';
+import { AREA_OVERVIEW_HIGHLIGHTS_PER_GROUP, AREA_OVERVIEW_THEME_KEY, municipalityPrefectureAreaLabel } from '@stats47/ranking';
 
 import Link from '@/components/atoms/SiteLink';
 import { PageShell, PanelGrid } from '@/components/layout';
@@ -42,6 +43,11 @@ import {
 } from '@/features/area-profile';
 import { AreaGeoInsightsSection } from '@/features/geo-analysis/area';
 import { AREA_THEMES } from '@/features/theme-dashboard/listing.server';
+import {
+  AreaThemeCommentarySection,
+  buildFaqStructuredData,
+  readAreaThemeCommentary,
+} from '@/features/theme-dashboard/server';
 
 import {
   AREA_AFTER_DATABOOK,
@@ -91,8 +97,8 @@ interface PageProps {
   params: Promise<{ areaCode: string }>;
 }
 
-/** 「特徴」カードの上位・下位それぞれの件数 (関連ブログ記事・構造化データも同じ選定結果を使う)。 */
-const CARD_HIGHLIGHTS_PER_GROUP = 4;
+/** 「特徴」カードの上位・下位それぞれの件数 (関連ブログ記事・構造化データ・県のトップの解説の事実も同じ選定結果を使う)。 */
+const CARD_HIGHLIGHTS_PER_GROUP = AREA_OVERVIEW_HIGHLIGHTS_PER_GROUP;
 /** title / description に使う上位の件数。 */
 const METADATA_HIGHLIGHTS = 3;
 
@@ -143,7 +149,11 @@ export async function generateMetadata({
 
 export default async function AreaProfilePage({ params }: PageProps) {
   const { areaCode } = await params;
-  const profile = await loadArea(areaCode);
+  // 県のトップの解説 (「特徴」から書いたもの。デプロイ時に databook で監査を通ったものだけ)。無ければ出さない
+  const [profile, commentary] = await Promise.all([
+    loadArea(areaCode),
+    readAreaThemeCommentary(areaCode, AREA_OVERVIEW_THEME_KEY),
+  ]);
 
   if (!profile) {
     notFound();
@@ -154,6 +164,12 @@ export default async function AreaProfilePage({ params }: PageProps) {
   });
   const structuredData = generateAreaProfileStructuredData({ profile, highlights });
   const breadcrumbStructuredData = generateAreaProfileBreadcrumbStructuredData({ profile });
+  // このページの FAQPage は解説の Q&A の 1 つだけ (画面と同じ文にするため、表示と同じく単位の表記をそろえる)
+  const faqStructuredData = commentary
+    ? buildFaqStructuredData(
+        commentary.faq.map((entry) => ({ q: normalizeUnitsInText(entry.question), a: normalizeUnitsInText(entry.answer) })),
+      )
+    : null;
   // 広告の段 (2026-11-12 提案): どれも AdSense 1 つを本文の幅いっぱいに出し、PR を外す。データブックはスマホで約 15,800px
   // 続くので、節の前に 3 段を差し込む (暮らし・気候・消費の前。スマホで広告の間が約 4,500px にそろう位置。どの県も同じ節の前)
   const [databookRow1, databookRow2, databookRow3, areaRow1, areaRow2] = composeAdRows(
@@ -185,6 +201,12 @@ export default async function AreaProfilePage({ params }: PageProps) {
           __html: JSON.stringify(breadcrumbStructuredData),
         }}
       />
+      {faqStructuredData && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }}
+        />
+      )}
 
       {/* 右レールは持たない。目次は h1 の直後に折り返すリンクの並びで全ての節を出す (AREA-TOC-MOBILE-01) */}
       <PageShell>
@@ -215,6 +237,11 @@ export default async function AreaProfilePage({ params }: PageProps) {
 
         <PanelGrid>
           <AreaRelatedRankingsCard areaName={profile.areaName} highlights={highlights} />
+
+          {/* 「特徴」の解説 (要約と Q&A)。書いてよい数は上の「特徴」の値・年・順位だけ (AREA-THEME-COMMENTARY-01) */}
+          {commentary && (
+            <AreaThemeCommentarySection areaName={profile.areaName} themeTitle="特徴" content={commentary} />
+          )}
 
           {/* 関連ブログ記事 (P0-AREAS-01 内部リンク強化) */}
           <Suspense fallback={null}>

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "voter-turnout-governor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "神奈川県の図書館登録者数は2020年度に239万人で、47都道府県中2位と上位です。図書館館外貸出冊数は2020年度に2,559万冊で5位、図書館蔵書数は2021年に1,698万冊で7位でした。一方、まちづくり活動の年間行動者率（10歳以上）は2021年に5.7%で42位、ボランティア年間行動者率（10歳以上）は2021年に17%で38位です。都道府県知事選挙投票率は2019年に40.28%で、比較できる11都道府県中11位でした。",
+  "faq": [
+    {
+      "question": "神奈川県の図書館登録者数は全国で何位？",
+      "answer": "神奈川県の図書館登録者数は2020年度に239万人で、47都道府県中2位です。2007年度は237万人でした。図書館館外貸出冊数は2,559万冊で5位です。"
+    },
+    {
+      "question": "神奈川県のボランティア行動者率は全国で何位？",
+      "answer": "神奈川県のボランティア年間行動者率（10歳以上）は2021年に17%で、47都道府県中38位です。2001年は23.3%でした。まちづくり活動の年間行動者率は5.7%で42位です。"
+    },
+    {
+      "question": "神奈川県の知事選挙の投票率は全国で何位？",
+      "answer": "神奈川県の都道府県知事選挙投票率は2019年に40.28%で、比較できる11都道府県中11位、つまり最も低い順位でした。2007年は47.04%でした。"
+    },
+    {
+      "question": "神奈川県の市区町村長選挙や県議会議員選挙の投票率は何位？",
+      "answer": "2019年の市区町村長選挙投票率は45.98%で40都道府県中33位、都道府県議会議員選挙投票率は41.16%で41都道府県中31位です。2007年はそれぞれ49.48%、47.49%でした。"
+    }
+  ]
+}

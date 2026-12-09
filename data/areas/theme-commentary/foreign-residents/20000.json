@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "foreign-residents",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "foreign-resident-count-per-100k",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "foreign-resident-count-china-per-100k",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "foreign-resident-count-korea-per-100k",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "foreign-worker-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "foreign-employing-establishment-count",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "長野県の外国人人口は、2020年に人口10万人当たり1,537.6人で、47都道府県中20位です。1980年は244.4人でした。中国籍人口は人口10万人当たり389.8人で12位と上位にあり、1980年の15.5人から増えています。韓国・朝鮮籍人口は人口10万人当たり142.6人で21位で、1980年は201人でした。2025年10月末時点の外国人労働者数は3.1万人で18位、外国人を雇用する事業所数は5,348所で17位です。",
+  "faq": [
+    {
+      "question": "長野県の外国人人口は全国で何位？",
+      "answer": "2020年の長野県の外国人人口は人口10万人当たり1,537.6人で、47都道府県中20位です。1980年は244.4人でした。"
+    },
+    {
+      "question": "長野県の中国籍人口は全国で何位？",
+      "answer": "2020年の長野県の中国籍人口は人口10万人当たり389.8人で、47都道府県中12位です。1980年は15.5人でした。"
+    },
+    {
+      "question": "長野県の外国人労働者数は全国で何位？",
+      "answer": "2025年10月末時点の長野県の外国人労働者数（雇用届出）は3.1万人で、47都道府県中18位です。"
+    },
+    {
+      "question": "長野県の外国人を雇用する事業所数は全国で何位？",
+      "answer": "2025年10月末時点で、長野県の外国人を雇用する事業所数は5,348所で、47都道府県中17位です。"
+    }
+  ]
+}

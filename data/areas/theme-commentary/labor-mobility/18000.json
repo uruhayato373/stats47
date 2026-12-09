@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "福井県は、有効求人倍率が2022年度に1.94倍で47都道府県中1位、公共職業安定所の就職率も2021年度に9.5%で1位と、仕事を探す人に有利な状況が目立ちます。離職率は2022年に3%で47位と最も低く、失業率も2020年に2.9%で46位です。男性の月間平均実労働時間は2024年に179時間で2位でした。転職率は2022年に3.6%で39位です。",
+  "faq": [
+    {
+      "question": "福井県の有効求人倍率は全国で何位？",
+      "answer": "福井県の有効求人倍率は2022年度に1.94倍で、47都道府県中1位です。最も高い水準にあります。1975年度は0.53倍でした。"
+    },
+    {
+      "question": "福井県の離職率は全国で何位？",
+      "answer": "福井県の離職率は2022年に3%で、47都道府県中47位です。全国で最も低い水準です。1977年は2.4%でした。"
+    },
+    {
+      "question": "福井県の失業率は全国で何位？",
+      "answer": "福井県の失業率は2020年に2.9%で、47都道府県中46位です。低い方から2番目にあたります。1975年は1.5%でした。"
+    },
+    {
+      "question": "福井県の男性の労働時間は全国で何位？",
+      "answer": "福井県の男性の月間平均実労働時間は2024年に179時間で、47都道府県中2位です。2020年は178時間でした。"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "natural-environment",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "natural-environment-conservation-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nature-park-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "national-quasi-national-park-visits",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "福井県の林野面積割合は2019年に73.9%で、47都道府県中12位と上位です。国立・国定公園の年間延べ利用者数は2024年（暦年）に1,420万人で13位でした。森林面積は2019年に309,847haで30位、自然公園面積は2024年度に61,912haで33位です。自然公園面積は1975年度の44,375haから2024年度には61,912haになりました。自然環境保全地域面積は2024年度に273.12haで33位です。",
+  "faq": [
+    {
+      "question": "福井県の林野面積割合は全国で何位？",
+      "answer": "福井県の林野面積割合は2019年に73.9%で、47都道府県中12位です。1980年は74.2%でした。県の面積に占める林野の割合は全国の上位に入っています。"
+    },
+    {
+      "question": "福井県の森林面積は全国で何位？",
+      "answer": "福井県の森林面積は2019年に309,847haで、47都道府県中30位です。1980年は310,681haでした。"
+    },
+    {
+      "question": "福井県の国立・国定公園の利用者数は全国で何位？",
+      "answer": "福井県の国立・国定公園の年間延べ利用者数は2024年（暦年）に1,420万人で、47都道府県中13位です。"
+    },
+    {
+      "question": "福井県の自然公園面積は全国で何位？",
+      "answer": "福井県の自然公園面積は2024年度に61,912haで、47都道府県中33位です。1975年度は44,375haでした。"
+    }
+  ]
+}

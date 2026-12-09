@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "鳥取県で目立つのは検挙率で、2023年は67.6%と47都道府県中3位でした。高齢者事故は2024年に140人で47位、最も少ない順位です。交通事故発生件数は人口10万人あたり117.1件、負傷者数は人口10万人あたり132.2人で、どちらも45位でした。火災死者は2023年に9人で42位です。刑法犯認知件数は人口千人あたり3.91件で36位、1975年の9.04件から減っています。",
+  "faq": [
+    {
+      "question": "鳥取県の検挙率は全国で何位？",
+      "answer": "2023年の鳥取県の検挙率は67.6%で、47都道府県中3位です。1975年は82.9%でした。"
+    },
+    {
+      "question": "鳥取県の交通事故発生件数は全国で何位？",
+      "answer": "2024年の交通事故発生件数は人口10万人あたり117.1件で、47都道府県中45位です。1975年は551.2件でした。負傷者数も人口10万人あたり132.2人で45位です。"
+    },
+    {
+      "question": "鳥取県の高齢者事故は全国で何位？",
+      "answer": "2024年の高齢者事故は140人で、47都道府県中47位、最も少ない順位です。1986年は316人でした。"
+    },
+    {
+      "question": "鳥取県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の刑法犯認知件数は人口千人あたり3.91件で、47都道府県中36位です。1975年は人口千人あたり9.04件でした。"
+    }
+  ]
+}

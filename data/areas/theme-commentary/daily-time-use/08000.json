@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "茨城県では、2021年の男性有業者の趣味・娯楽時間が55分で、47都道府県中1位(最も長い)です。1981年の26分から延びました。女性有業者の趣味・娯楽時間は31分で14位です。女性の睡眠時間は470分で16位、1986年の464分から延びています。男性の睡眠時間は479分で29位、1986年は487分でした。男性の家事時間は24分で33位ですが、1991年の9分より延びています。",
+  "faq": [
+    {
+      "question": "茨城県の男性有業者の趣味・娯楽時間は全国で何位?",
+      "answer": "2021年の茨城県の男性有業者の趣味・娯楽時間は55分で、47都道府県中1位(最も長い)です。1981年は26分でした。女性有業者は31分で14位です。"
+    },
+    {
+      "question": "茨城県の睡眠時間は全国で何位?",
+      "answer": "2021年の茨城県の女性の睡眠時間は470分で47都道府県中16位、男性は479分で29位です。女性は1986年の464分から延び、男性は1986年の487分から短くなっています。"
+    },
+    {
+      "question": "茨城県の家事時間は全国で何位?",
+      "answer": "2021年の茨城県の女性の家事時間は155分で47都道府県中19位、男性は24分で33位です。1991年は女性が165分、男性が9分でした。"
+    },
+    {
+      "question": "茨城県の有業者の仕事時間は全国で何位?",
+      "answer": "2021年の茨城県の女性有業者の仕事時間は290分で47都道府県中23位、男性有業者は383分で31位です。1981年は女性が358分、男性が432分でした。"
+    }
+  ]
+}

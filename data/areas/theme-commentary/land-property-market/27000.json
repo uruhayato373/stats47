@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "大阪府の住宅地の取引単価中央値（100〜300㎡未満）は2025年中に170,000円/m²で、47都道府県中3位でした。住宅地の公示価格中央値（100〜300㎡未満）も2025年1月1日時点で137,000円/m²と3位です。民営家賃は2024年に3.3㎡あたり月額6,182円で、これも3位です。住宅地の取引価格標本数は2025年中に1,553件で8位でした。住宅地地価変動率は1976年の0.8%に対し、2024年は2%です。",
+  "faq": [
+    {
+      "question": "大阪府の住宅地の取引単価は全国で何位？",
+      "answer": "2025年中の住宅地の取引単価中央値（100〜300㎡未満）は170,000円/m²で、47都道府県中3位です。全国でも高い水準にあります。"
+    },
+    {
+      "question": "大阪府の民営家賃は全国で何位？",
+      "answer": "2024年の民営家賃は3.3㎡あたり月額6,182円で、47都道府県中3位です。1975年は1,370円でした。"
+    },
+    {
+      "question": "大阪府の住宅地の公示価格は全国で何位？",
+      "answer": "2025年1月1日時点の住宅地の公示価格中央値（100〜300㎡未満）は137,000円/m²で、47都道府県中3位です。"
+    },
+    {
+      "question": "大阪府の住民1人あたり固定資産税は全国で何位？",
+      "answer": "2022年度の住民1人あたり固定資産税は8万円で、47都道府県中7位です。2010年度は7.4万円でした。"
+    }
+  ]
+}

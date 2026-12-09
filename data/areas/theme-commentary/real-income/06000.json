@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "山形県の可処分所得は2025年に59.3万円で、47都道府県中7位です。1975年の24.2万円から増えています。勤労者世帯の1世帯当たり月額の実収入は2025年に72.5万円で8位、家賃差引後の参考月額は2024年に56.5万円で9位です。平均貯蓄率は2024年に38.8%で12位と、上位に入っています。一方、消費支出（全費目）は2024年に29.6万円で23位でした。",
+  "faq": [
+    {
+      "question": "山形県の可処分所得は全国で何位？",
+      "answer": "山形県の可処分所得は2025年に59.3万円で、47都道府県中7位です。1975年は24.2万円でした。"
+    },
+    {
+      "question": "山形県の実収入（勤労者世帯）は全国で何位？",
+      "answer": "勤労者世帯の1世帯当たり月額の実収入は、2025年に72.5万円で47都道府県中8位です。1975年は27万円でした。"
+    },
+    {
+      "question": "山形県の平均貯蓄率は全国で何位？",
+      "answer": "山形県の平均貯蓄率は2024年に38.8%で、47都道府県中12位です。1975年は15.3%でした。"
+    },
+    {
+      "question": "山形県の実質可処分所得は全国で何位？",
+      "answer": "山形県の実質可処分所得は2024年に55.9万円で、47都道府県中13位です。2013年は48.7万円でした。"
+    }
+  ]
+}

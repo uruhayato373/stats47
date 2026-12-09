@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "埼玉県は、教員1人当たりの小学校児童数が2024年度に16.08人で、47都道府県中2位です。1975年度は29.56人でした。可住地100km²当たりの学校数も上位で、中学校は17.1校で4位、小学校は30.73校で5位、高等学校は7.34校で7位です。演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は2021年に7.6%で5位です。一方、人口100万人当たりの図書館数は23.7館で39位、公民館数は66.8館で36位です。",
+  "faq": [
+    {
+      "question": "埼玉県の中学校数は全国で何位？",
+      "answer": "埼玉県の可住地100km²当たりの中学校数は2024年度に17.1校で、47都道府県中4位です。1975年度は11.65校でした。"
+    },
+    {
+      "question": "埼玉県の図書館数は全国で何位？",
+      "answer": "埼玉県の人口100万人当たりの図書館数は2021年に23.7館で、47都道府県中39位です。1975年は8.7館でした。"
+    },
+    {
+      "question": "埼玉県の教員1人当たりの小学校児童数は全国で何位？",
+      "answer": "埼玉県の教員1人当たりの小学校児童数は2024年度に16.08人で、47都道府県中2位です。1975年度は29.56人でした。"
+    },
+    {
+      "question": "埼玉県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "埼玉県の演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は2021年に7.6%で、47都道府県中5位です。"
+    }
+  ]
+}

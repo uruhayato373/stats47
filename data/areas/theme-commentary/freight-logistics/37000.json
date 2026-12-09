@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "香川県は、2023年度の面積あたりの主要道路実延長が1.02kmで47都道府県中4位と高く、2025年の港湾の対象港数も47港で3位です。航空貨物輸送量は2023年度に1,610,795kgで16位でした。1985年度の508,195kgと比べて増えています。一方、JR貨物発送量は2023年度に105,883トンで34位です。2005年度の136,497トンより減りました。トラック事業者は2023年度に666者で、47都道府県中30位です。",
+  "faq": [
+    {
+      "question": "香川県の主要道路実延長(面積あたり)は全国で何位？",
+      "answer": "2023年度の香川県の主要道路実延長(面積あたり)は1.02kmで、47都道府県中4位です。高い方から4番目にあたります。1975年度は0.89kmでした。"
+    },
+    {
+      "question": "香川県の港湾の対象港数は全国で何位？",
+      "answer": "2025年の香川県の港湾の対象港数は47港で、47都道府県中3位です。多い方から3番目にあたります。"
+    },
+    {
+      "question": "香川県の航空貨物輸送量は全国で何位？",
+      "answer": "2023年度の香川県の航空貨物輸送量は1,610,795kgで、47都道府県中16位です。1985年度の508,195kgから増えています。"
+    },
+    {
+      "question": "香川県のJR貨物発送量は増えていますか？",
+      "answer": "香川県のJR貨物発送量は、2005年度の136,497トンから2023年度の105,883トンへ減りました。2023年度の順位は47都道府県中34位です。"
+    }
+  ]
+}

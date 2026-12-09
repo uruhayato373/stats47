@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "voter-turnout-governor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "大阪府の市民参加と地域活動では、図書館の規模が目立って大きい一方、地域での活動参加は低い水準です。図書館蔵書数は2021年に2,511万冊で47都道府県中2位、館外貸出冊数も2020年度に3,985万冊で2位でした。一方、ボランティアの年間行動者率（10歳以上）は2021年に14.5%で46位、まちづくり活動の年間行動者率は5.2%で44位と下位です。ボランティア行動者率は2001年の21.7%から下がっています。都道府県議会議員選挙の投票率は2019年に49.81%で、集計された41都道府県中8位でした。",
+  "faq": [
+    {
+      "question": "大阪府のボランティア年間行動者率は全国で何位？",
+      "answer": "2021年の大阪府のボランティア年間行動者率（10歳以上）は14.5%で、47都道府県中46位です。2001年は21.7%でした。"
+    },
+    {
+      "question": "大阪府の図書館蔵書数は全国で何位？",
+      "answer": "2021年の大阪府の図書館蔵書数は2,511万冊で、47都道府県中2位です。2005年は2,016万冊でした。館外貸出冊数も2020年度に3,985万冊で2位です。"
+    },
+    {
+      "question": "大阪府の都道府県議会議員選挙の投票率は全国で何位？",
+      "answer": "2019年の大阪府の都道府県議会議員選挙投票率は49.81%で、集計された41都道府県中8位です。2007年は44.9%でした。"
+    },
+    {
+      "question": "大阪府のまちづくり活動の行動者率は高いの？",
+      "answer": "2021年の大阪府のまちづくり活動の年間行動者率（10歳以上）は5.2%で、47都道府県中44位と下位です。"
+    }
+  ]
+}

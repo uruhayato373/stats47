@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "群馬県の身体障害者手帳交付数は2023年度に人口千人あたり34.7人で、47都道府県中39位です。1975年度の19.8人から数値は上がっています。障害者就職率（ハローワーク）は2024年度に45%で29位、2019年度の48.8%より低くなりました。知的障害者援護施設在所者数は2011年に人口10万人あたり39.9人で25位、1975年の59.8人から下がっています。精神及び行動の障害の受療率は2023年度の外来が人口10万人あたり230人で19位、入院が200人で25位です。",
+  "faq": [
+    {
+      "question": "群馬県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の群馬県の身体障害者手帳交付数は人口千人あたり34.7人で、47都道府県中39位です。1975年度は19.8人でした。"
+    },
+    {
+      "question": "群馬県の障害者就職率は全国で何位？",
+      "answer": "ハローワークの障害者就職率は2024年度に45%で、47都道府県中29位です。2019年度は48.8%でした。"
+    },
+    {
+      "question": "群馬県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の受療率は、外来が人口10万人あたり230人で47都道府県中19位、入院が200人で25位です。"
+    },
+    {
+      "question": "群馬県の知的障害者援護施設の状況は？",
+      "answer": "2011年の施設数は人口100万人あたり9所で29位、定員数は人口10万人あたり37.7人で32位、在所者数は39.9人で25位です。"
+    }
+  ]
+}

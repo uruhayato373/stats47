@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "滋賀県のパソコン所有数量は2014年に二人以上世帯千世帯あたり1,547台で、47都道府県中3位と上位です。インターネット接続料の1世帯の年間支出は2025年に3.8万円で11位でした。一方、携帯電話契約数は2023年度に人口千人あたり1,028契約で41位、公衆電話設置台数は2024年度に人口千人あたり0.71個で38位と下位です。ブロードバンド契約数は2024年度に105万契約で25位で、2012年度の41万契約から並べると増えています。",
+  "faq": [
+    {
+      "question": "滋賀県のパソコン所有数量は全国で何位？",
+      "answer": "2014年の二人以上世帯千世帯あたりのパソコン所有数量は1,547台で、47都道府県中3位です。最初の年の1984年は87台でした。"
+    },
+    {
+      "question": "滋賀県の携帯電話契約数は全国で何位？",
+      "answer": "2023年度の人口千人あたりの携帯電話契約数は1,028契約で、47都道府県中41位です。2000年度は464.4契約でした。"
+    },
+    {
+      "question": "滋賀県のインターネット接続料は全国で何位？",
+      "answer": "2025年の1世帯の年間支出は3.8万円で、47都道府県中11位です。最初の年の2002年は9,630円でした。"
+    },
+    {
+      "question": "滋賀県の公衆電話設置台数は全国で何位？",
+      "answer": "2024年度の人口千人あたりの公衆電話設置台数は0.71個で、47都道府県中38位です。1975年度は5.07個でした。"
+    }
+  ]
+}

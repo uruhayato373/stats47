@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "福島県の教育・文化で順位が低いのは、演芸・演劇・舞踊鑑賞の行動者率（10歳以上）で、2021年は3.5%、47都道府県中44位です。可住地100km²当たりの小学校数は2024年度に8.93校で42位、中学校数は4.87校で41位、高等学校数は2.27校で41位と、学校数はいずれも下位です。県内大学入学割合は2024年度に21%で38位ですが、1980年度の14.1%からは上がっています。一方、人口100万人当たりの図書館数は2021年に39.2館で13位、1975年の17.3館から増えています。",
+  "faq": [
+    {
+      "question": "福島県の小学校数は全国で何位？",
+      "answer": "可住地100km²当たりの小学校数は、2024年度に8.93校で47都道府県中42位です。1975年度は17.15校でした。中学校数は4.87校で41位、高等学校数は2.27校で41位です。"
+    },
+    {
+      "question": "福島県の図書館数は全国で何位？",
+      "answer": "人口100万人当たりの図書館数は、2021年に39.2館で47都道府県中13位です。1975年は17.3館でした。公民館数は人口100万人当たり199.2館で17位です。"
+    },
+    {
+      "question": "福島県の県内大学入学割合は全国で何位？",
+      "answer": "同県出身の大学入学者のうち県内の大学に入学した割合は、2024年度に21%で47都道府県中38位です。1980年度は14.1%でした。"
+    },
+    {
+      "question": "福島県の演芸・演劇・舞踊の鑑賞はどのくらい？",
+      "answer": "10歳以上の演芸・演劇・舞踊鑑賞の行動者率は、2021年に3.5%で47都道府県中44位です。教育・文化の指標の中では順位が低い項目です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "静岡県は、教員1人当たりの小学校児童数が2024年度で15.2人と47都道府県中5位（最も多い側から数えて）で、1975年度の27.79人から減っています。公民館数は人口100万人当たり13.9館で46位と全国で最も少ない側にあり、1975年の54.4館から減りました。高等学校数は可住地100km²当たり4.9校で13位、中学校数は10.34校で15位です。県内大学入学割合は29.2%で24位、1980年度の11%から上がっています。",
+  "faq": [
+    {
+      "question": "静岡県の公民館数は全国で何位？",
+      "answer": "静岡県の公民館数は、2021年で人口100万人当たり13.9館です。47都道府県中46位で、全国で最も少ない側に入ります。1975年は54.4館でした。"
+    },
+    {
+      "question": "静岡県の高等学校数は全国で何位？",
+      "answer": "静岡県の高等学校数は、2024年度で可住地100km²当たり4.9校です。47都道府県中13位で、1975年度の4.61校から見ると、やや増えています。"
+    },
+    {
+      "question": "静岡県の県内大学入学割合は全国で何位？",
+      "answer": "静岡県の県内大学入学割合は、2024年度で同県出身入学者中29.2%です。47都道府県中24位です。1980年度は11%で、最新の値のほうが高くなっています。"
+    },
+    {
+      "question": "静岡県の小学校の教員1人当たり児童数は全国で何位？",
+      "answer": "静岡県の教員1人当たり小学校児童数は、2024年度で15.2人です。47都道府県中5位で、1975年度の27.79人より少なくなっています。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "愛知県は、高齢者事故が2024年に3,923人で47都道府県中3位、火災死者が2023年に72人で3位と、全国で多い部類に入ります。交通事故発生件数は2024年に人口10万人あたり328.5件で5位、検挙率は2023年に33.3%で42位と低い側です。一方、交通事故死者数は2024年に人口10万人あたり1.9人で40位と少なめです。交通事故死者数は1975年の7.8人から減っています。",
+  "faq": [
+    {
+      "question": "愛知県の高齢者事故は全国で何位？",
+      "answer": "愛知県の高齢者事故は2024年に3,923人で、47都道府県中3位です。全国で多い方から数えて3番目にあたります。1986年は2,031人でした。"
+    },
+    {
+      "question": "愛知県の検挙率は全国で何位？",
+      "answer": "愛知県の検挙率は2023年に33.3%で、47都道府県中42位です。低い方から数えて6番目にあたります。1975年は55.2%でした。"
+    },
+    {
+      "question": "愛知県の交通事故死者数は全国で何位？",
+      "answer": "愛知県の交通事故死者数は2024年に人口10万人あたり1.9人で、47都道府県中40位です。少ない方に位置します。1975年は7.8人でした。"
+    },
+    {
+      "question": "愛知県の火災死者は全国で何位？",
+      "answer": "愛知県の火災死者は2023年に72人で、47都道府県中3位です。全国で多い方から3番目です。1975年は82人でした。"
+    }
+  ]
+}

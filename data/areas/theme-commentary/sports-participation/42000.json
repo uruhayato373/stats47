@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "長崎県のスポーツ施設と利用では、2024年10〜11月調査の20〜64歳の男性の歩数が1日7,377歩で、47都道府県中47位と最も少ない結果です。2021年のスポーツ年間行動者率（10歳以上）は57.8%で45位と低く、1996年の71.5%より下がっています。一方、人口100万人当たりの社会体育施設数は629.9施設で14位と上位です。1978年は177.7施設でした。2025年度の小学5年女子の体力合計点は53.26点で40位です。",
+  "faq": [
+    {
+      "question": "長崎県の男性の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の長崎県の男性（20〜64歳・年齢調整）の歩数は1日7,377歩で、47都道府県中47位です。最も少ない順位にあたります。女性は6,789歩で31位です。"
+    },
+    {
+      "question": "長崎県のスポーツ年間行動者率は全国で何位？",
+      "answer": "2021年の長崎県のスポーツ年間行動者率（10歳以上）は57.8%で、47都道府県中45位です。最初の年である1996年は71.5%でした。"
+    },
+    {
+      "question": "長崎県の社会体育施設数は多い？",
+      "answer": "2021年の長崎県の社会体育施設数は人口100万人当たり629.9施設で、47都道府県中14位です。1978年の177.7施設と比べて、最新の値のほうが大きくなっています。"
+    },
+    {
+      "question": "長崎県の小学5年生の体力合計点は全国で何位？",
+      "answer": "2025年度の長崎県の小学5年男子の体力合計点は52.63点で35位、小学5年女子は53.26点で40位です。いずれも47都道府県中の順位です。"
+    }
+  ]
+}

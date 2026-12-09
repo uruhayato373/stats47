@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "新潟県の教育・文化では、県内大学入学割合（同県出身入学者中）が2024年度に41.3%で、47都道府県中12位と上位にあります。一方、可住地100km²当たりの学校数は少なめで、高等学校数は2.2校で42位、小学校数は9.52校、中学校数は5.01校でいずれも40位です。図書館数は人口100万人当たり36.3館（2021年）で19位、公民館数は人口100万人当たり164館で22位でした。",
+  "faq": [
+    {
+      "question": "新潟県の県内大学入学割合は全国で何位？",
+      "answer": "新潟県の県内大学入学割合（同県出身入学者中）は2024年度に41.3%で、47都道府県中12位です。1980年度は16.2%でした。"
+    },
+    {
+      "question": "新潟県の高等学校数は全国で何位？",
+      "answer": "可住地100km²当たりの高等学校数は2024年度に2.2校で、47都道府県中42位です。1975年度は3.26校でした。小学校数と中学校数はいずれも40位です。"
+    },
+    {
+      "question": "新潟県の図書館数は全国で何位？",
+      "answer": "人口100万人当たりの図書館数は2021年に36.3館で、47都道府県中19位です。1975年は7.9館でした。公民館数は人口100万人当たり164館で22位です。"
+    },
+    {
+      "question": "新潟県の教員1人当たり小学校児童数は全国で何位？",
+      "answer": "教員1人当たりの小学校児童数は2024年度に12.07人で、47都道府県中33位です。1975年度は21.53人でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "healthy-life-expectancy-male",
+      "yearCode": "2022年"
+    },
+    {
+      "rankingKey": "sake-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "annual-precipitation",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "kindergarten-count-per-100k-3-5",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "traffic-accident-count",
+      "yearCode": "2024年"
+    }
+  ],
+  "summary": "石川県は、0～5歳人口10万人当たりの認定こども園数が2024年に543園で47都道府県中2位、男性の健康寿命が2022年に73.6年で2位と、上位の指標が目立ちます。清酒への支出は県庁所在市の値で2025年に8,662円となり4位、年間降水量は2024年に2,780mmで5位です。一方、消費者物価地域差指数（住居）は2025年に82（全国=100）で46位と、低い水準です。",
+  "faq": [
+    {
+      "question": "石川県の認定こども園数は全国で何位？",
+      "answer": "石川県の認定こども園数（0～5歳人口10万人当たり）は、2024年に543園で、47都道府県中2位です。全国でも上位に入っています。"
+    },
+    {
+      "question": "石川県の男性の健康寿命は全国で何位？",
+      "answer": "石川県の男性の健康寿命は、2022年に73.6年で、47都道府県中2位です。全国で最も高い水準の一つです。"
+    },
+    {
+      "question": "石川県の年間降水量は全国で何位？",
+      "answer": "石川県の年間降水量は、2024年に2,780mmで、47都道府県中5位です。全国の中でも多い方に入ります。"
+    },
+    {
+      "question": "石川県の住居の物価は全国で何位？",
+      "answer": "石川県の消費者物価地域差指数（住居）は、2025年に82（全国=100）です。47都道府県中46位で、全国で2番目に低い水準です。"
+    }
+  ]
+}

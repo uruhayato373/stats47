@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮城県の一般局のPM2.5環境基準達成率は2024年度に100%で、47都道府県中1位です。達成局数は26局で10位、2022年度は24局でした。BOD汚濁負荷量は2019年度に17,969.3kg/日で9位、2011年度は3,933.8kg/日でした。下水道処理人口普及率は2023年度に83.8%で12位です。公害苦情受付件数は2023年度に人口10万人当たり26.4件で38位、1975年度は47.4件でした。",
+  "faq": [
+    {
+      "question": "宮城県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "宮城県の一般局のPM2.5環境基準達成率は2024年度に100%で、47都道府県中1位です。達成局数は26局で10位、総測定局数も26局で10位です。"
+    },
+    {
+      "question": "宮城県のBOD汚濁負荷量は全国で何位？",
+      "answer": "宮城県のBOD汚濁負荷量は2019年度に17,969.3kg/日で、47都道府県中9位です。2011年度は3,933.8kg/日でした。COD汚濁負荷量は32,001.3kg/日で15位です。"
+    },
+    {
+      "question": "宮城県の下水道処理人口普及率は全国で何位？",
+      "answer": "宮城県の下水道処理人口普及率は2023年度に83.8%で、47都道府県中12位です。"
+    },
+    {
+      "question": "宮城県の公害苦情受付件数は全国で何位？",
+      "answer": "宮城県の公害苦情受付件数は2023年度に人口10万人当たり26.4件で、47都道府県中38位です。1975年度は47.4件でした。"
+    }
+  ]
+}

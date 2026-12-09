@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "鳥取県は、交通・通信支出（二人以上世帯・10〜11月の月平均）が2024年に6.9万円で全国1位、自動車等関係費（県庁所在市・二人以上世帯の年間値）も2025年に56.3万円で1位です。ガソリン消費量は2025年に656.69lで2位、自動車所有数量は二人以上世帯千世帯当たり1,954台で6位と、自動車にかかわる指標が上位に並びます。一方、バス事業者は2013年度に27社で47位、自家用車通勤・通学者数は2020年に19.6万人で46位、鉄道・電車通勤・通学者数は5,144人で44位です。",
+  "faq": [
+    {
+      "question": "鳥取県の自動車等関係費は全国で何位？",
+      "answer": "鳥取県の自動車等関係費（県庁所在市・二人以上世帯の年間値）は、2025年に56.3万円で47都道府県中1位です。2000年は16.4万円でした。"
+    },
+    {
+      "question": "鳥取県のガソリン消費量は全国で何位？",
+      "answer": "鳥取県のガソリン消費量（県庁所在市・二人以上世帯の年間値）は、2025年に656.69lで47都道府県中2位です。2007年は608.38lでした。"
+    },
+    {
+      "question": "鳥取県の自動車所有数量は全国で何位？",
+      "answer": "鳥取県の自動車所有数量は、2014年に二人以上世帯千世帯当たり1,954台で47都道府県中6位です。1979年は789台でした。"
+    },
+    {
+      "question": "鳥取県の鉄道・電車やバスで通勤・通学する人は全国で何位？",
+      "answer": "2020年の鳥取県の鉄道・電車通勤・通学者数は5,144人で47都道府県中44位、乗合バス通勤・通学者数は2,826人で42位です。2010年はそれぞれ5,741人、3,057人でした。"
+    }
+  ]
+}

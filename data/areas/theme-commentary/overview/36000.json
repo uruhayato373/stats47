@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "kindergarten-count-per-100k-3-5",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019年"
+    },
+    {
+      "rankingKey": "total-overnight-guests",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "sewage-treatment-coverage-rate",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019年"
+    },
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025年"
+    }
+  ],
+  "summary": "徳島県は、3〜5歳人口10万人当たりの幼稚園数が2024年度で565園と、47都道府県中1位で最も多い県です。一方、2024年の延べ宿泊者数は170万人泊、2023年度の汚水処理人口普及率は68.5%、2019年の二人以上の世帯の1世帯当たり金融負債残高は347.2万円で、いずれも47位と最も低い・少ない水準です。2019年の森林面積割合は75.4%で8位、2025年の人口は67.5万人で44位です。",
+  "faq": [
+    {
+      "question": "徳島県の幼稚園数は全国で何位？",
+      "answer": "徳島県の幼稚園数は、3〜5歳人口10万人当たり565園（2024年度）で、47都道府県中1位です。全国で最も多い水準です。"
+    },
+    {
+      "question": "徳島県の汚水処理人口普及率は全国で何位？",
+      "answer": "徳島県の汚水処理人口普及率は2023年度で68.5%です。47都道府県中47位で、全国で最も低い水準です。"
+    },
+    {
+      "question": "徳島県の延べ宿泊者数は全国で何位？",
+      "answer": "徳島県の延べ宿泊者数は2024年で170万人泊です。47都道府県中47位で、全国で最も少ない水準です。"
+    },
+    {
+      "question": "徳島県の森林面積割合は全国で何位？",
+      "answer": "徳島県の森林面積割合は2019年で75.4%です。47都道府県中8位で、全国でも高い水準にあります。"
+    }
+  ]
+}

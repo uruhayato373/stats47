@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "高知県は、人口10万人当たりの看護師・准看護師数が2022年に1,631.5人で47都道府県中1位です。一般病院数は2023年に16.1施設、一般病院病床数は2,056.3床で、いずれも1位です。医師数は2022年に335.2人で2位です。一方、1人当たり国民医療費は2022年度に47.9万円で1位で、1999年度は33.7万円でした。一般病院の平均在院日数は2023年に34.7日で1位、1975年は74.4日でした。",
+  "faq": [
+    {
+      "question": "高知県の医師数は全国で何位？",
+      "answer": "高知県の人口10万人当たりの医師数は2022年に335.2人で、47都道府県中2位です。1975年は119.1人でした。"
+    },
+    {
+      "question": "高知県の一般病院の病床数は全国で何位？",
+      "answer": "高知県の人口10万人当たりの一般病院病床数は2023年に2,056.3床で、47都道府県中1位です。1975年は1,837.7床でした。"
+    },
+    {
+      "question": "高知県の1人当たり国民医療費は全国で何位？",
+      "answer": "高知県の1人当たり国民医療費は2022年度に47.9万円で、47都道府県中1位です。最も高い額で、1999年度は33.7万円でした。"
+    },
+    {
+      "question": "高知県の一般病院の平均在院日数は全国で何位？",
+      "answer": "高知県の一般病院の平均在院日数は2023年に34.7日で、47都道府県中1位です。最も長く、1975年は74.4日でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "茨城県で目立つのは、保育士1人当たりの保育所等在所児数が2020年に9.33人で47都道府県中13位、保育所等利用申込者数が2025年4月1日現在で6万人と12位である点です。保育所等利用率（在所児数／定員数）は2020年に93.6%で16位でした。一方、認定こども園数は0～5歳人口10万人当たり219.9園（2024年）で31位、保育所等数は同518.4所（2020年）で33位です。認定こども園数は2015年の123.7園から増えています。",
+  "faq": [
+    {
+      "question": "茨城県の保育所等利用申込者数は全国で何位？",
+      "answer": "茨城県の保育所等利用申込者数は、2025年4月1日現在で6万人です。47都道府県中12位で、全国の中では多い方に入ります。"
+    },
+    {
+      "question": "茨城県の保育士1人当たりの在所児数は全国で何位？",
+      "answer": "2020年の茨城県の保育所等在所児数は、保育士1人当たり9.33人で、47都道府県中13位です。2002年は6.87人でした。"
+    },
+    {
+      "question": "茨城県の認定こども園数は全国で何位？",
+      "answer": "2024年の茨城県の認定こども園数は、0～5歳人口10万人当たり219.9園で、47都道府県中31位です。2015年は123.7園でした。"
+    },
+    {
+      "question": "茨城県の保育士の平均年収はいくら？",
+      "answer": "2023年の茨城県の保育士の平均年収は372万円で、47都道府県中23位です。2020年は366万円でした。"
+    }
+  ]
+}

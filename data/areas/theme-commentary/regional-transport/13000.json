@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "東京都は、鉄道・電車通勤・通学者数が2020年に269万人で47都道府県中1位、バス事業者数も2013年度に408社で1位です。自動車所有数量は二人以上世帯千世帯当たり665台（2014年）で47位、ガソリン消費量は県庁所在市の二人以上世帯の年間値で128.47l（2025年）となり、いずれも最も少ない順位です。乗合バス通勤・通学者数は14万人で2位、自家用車通勤・通学者数は49.4万人で22位です。鉄道とバスに支えられた移動の姿が数字に表れています。",
+  "faq": [
+    {
+      "question": "東京都の自動車所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯当たりの自動車所有数量は、2014年に665台で47都道府県中47位です。最も少ない順位です。1979年は399台でした。"
+    },
+    {
+      "question": "東京都の鉄道・電車通勤・通学者数は全国で何位？",
+      "answer": "2020年の鉄道・電車通勤・通学者数は269万人で、47都道府県中1位です。最も多い順位です。2010年は237万人でした。"
+    },
+    {
+      "question": "東京都のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市の二人以上世帯の年間ガソリン消費量は、2025年に128.47lで47都道府県中47位です。最も少ない順位です。2007年は169.31lでした。"
+    },
+    {
+      "question": "東京都のバス事業者数は全国で何位？",
+      "answer": "2013年度のバス事業者数は408社で、47都道府県中1位です。最も多い順位です。1975年度は67社でした。"
+    }
+  ]
+}

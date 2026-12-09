@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "大阪府の森林面積は2019年に56,961haで、47都道府県中47位、つまり全国で最も少なくなっています。林野面積割合も29.9%で47位、最も低い水準です。1980年は森林面積が58,031ha、林野面積割合が31.1%でした。林道延長は2022年度に393kmで46位です。1980年度は274kmでした。2024年（確報）の素材生産量は17千m³で44位、製材品出荷量は4千m³で46位です。",
+  "faq": [
+    {
+      "question": "大阪府の森林面積は全国で何位？",
+      "answer": "大阪府の森林面積は2019年に56,961haで、47都道府県中47位です。全国で最も少ない値です。1980年は58,031haでした。"
+    },
+    {
+      "question": "大阪府の林野面積割合は全国で何位？",
+      "answer": "大阪府の林野面積割合は2019年に29.9%で、47都道府県中47位、全国で最も低い値です。1980年は31.1%でした。"
+    },
+    {
+      "question": "大阪府の素材生産量は全国で何位？",
+      "answer": "大阪府の2024年（確報）の素材生産量は17千m³で、47都道府県中44位です。すぎは6千m³で44位、ひのきは4千m³で35位です。"
+    },
+    {
+      "question": "大阪府の製材工場数や製材品出荷量は全国で何位？",
+      "answer": "大阪府の2024年（確報）の製材工場数（7.5kW以上）は28工場で、47都道府県中42位です。製材品出荷量は4千m³で46位です。"
+    }
+  ]
+}

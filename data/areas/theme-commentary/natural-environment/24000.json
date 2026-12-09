@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "natural-environment",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "natural-environment-conservation-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nature-park-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "national-quasi-national-park-visits",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "三重県の自然公園面積は2024年度に208,477haで、47都道府県中4位です。1975年度は203,807haでした。国立・国定公園の年間延べ利用者数は2024年（暦年）に1,102万人で20位です。森林面積は2019年に370,850haで24位、林野面積割合は64.2%で25位でした。森林面積は1980年の380,510haから、林野面積割合は1980年の65.9%から、それぞれ2019年の値へと下がっています。",
+  "faq": [
+    {
+      "question": "三重県の自然公園面積は全国で何位？",
+      "answer": "三重県の自然公園面積は2024年度に208,477haで、47都道府県中4位です。1975年度は203,807haでした。"
+    },
+    {
+      "question": "三重県の森林面積は全国で何位？",
+      "answer": "三重県の森林面積は2019年に370,850haで、47都道府県中24位です。1980年は380,510haで、2019年の値はそれより小さくなっています。"
+    },
+    {
+      "question": "三重県の林野面積割合は全国で何位？",
+      "answer": "三重県の林野面積割合は2019年に64.2%で、47都道府県中25位です。1980年は65.9%でした。"
+    },
+    {
+      "question": "三重県の国立・国定公園の年間延べ利用者数は全国で何位？",
+      "answer": "三重県の国立・国定公園の年間延べ利用者数は2024年（暦年）に1,102万人で、47都道府県中20位です。"
+    }
+  ]
+}

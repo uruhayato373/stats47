@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "秋田県は、公民館数が人口100万人当たり333.3館で47都道府県中5位、図書館数が人口100万人当たり51.9館で7位と、社会教育施設が多い県です。一方、可住地100km²当たりの小学校数は5.35校、中学校数は3.19校、高等学校数は1.55校で、いずれも46位でした。小学校数は1975年度の13.05校から2024年度は5.35校になっています。教員1人当たりの小学校児童数は12.1人で32位です。",
+  "faq": [
+    {
+      "question": "秋田県の公民館数は全国で何位？",
+      "answer": "2021年の秋田県の公民館数は人口100万人当たり333.3館で、47都道府県中5位です。1975年は469館でした。"
+    },
+    {
+      "question": "秋田県の図書館数は全国で何位？",
+      "answer": "2021年の秋田県の図書館数は人口100万人当たり51.9館で、47都道府県中7位です。1975年の16.2館と比べて、数値が上がっています。"
+    },
+    {
+      "question": "秋田県の小学校数は全国で何位？",
+      "answer": "2024年度の秋田県の小学校数は可住地100km²当たり5.35校で、47都道府県中46位です。1975年度は13.05校でした。中学校数と高等学校数も46位です。"
+    },
+    {
+      "question": "秋田県の県内大学入学割合は全国で何位？",
+      "answer": "2024年度の秋田県の県内大学入学割合は、同県出身の入学者のうち24.6%で、47都道府県中32位です。1980年度は18.3%でした。"
+    }
+  ]
+}

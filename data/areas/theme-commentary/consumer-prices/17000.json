@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "石川県の2025年の物価を全国=100とした指数で見ると、住居は82で47都道府県中46位と、下位に位置します。2013年は87.9でした。一方、食料は102.4で8位と上位で、2013年の101.8から2025年は102.4になっています。光熱・水道は104.9で14位、家賃除く総合は100.1で14位です。総合は99.4で17位となり、2013年も99.4でした。",
+  "faq": [
+    {
+      "question": "石川県の住居の物価は全国で何位？",
+      "answer": "石川県の2025年の住居の物価指数は82(全国=100)で、47都道府県中46位です。全国でも低い側にあり、2013年の87.9と比べると、2025年は82となっています。"
+    },
+    {
+      "question": "石川県の食料の物価は全国で何位？",
+      "answer": "石川県の2025年の食料の物価指数は102.4(全国=100)で、47都道府県中8位と上位です。2013年は101.8で、2025年は102.4になっています。"
+    },
+    {
+      "question": "石川県の総合の物価水準は全国で何位？",
+      "answer": "石川県の2025年の総合の物価指数は99.4(全国=100)で、47都道府県中17位です。2013年も99.4でした。家賃を除く総合は100.1で14位です。"
+    },
+    {
+      "question": "石川県の光熱・水道の物価は全国で何位？",
+      "answer": "石川県の2025年の光熱・水道の物価指数は104.9(全国=100)で、47都道府県中14位です。2013年は100.8で、2025年は104.9になっています。"
+    }
+  ]
+}

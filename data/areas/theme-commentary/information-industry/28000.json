@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "兵庫県の情報通信業は、県内総生産（名目・2015年基準）が2021年度に5,799億円で47都道府県中7位、従業者数が2021年に2.7万人で8位、事業所数が2021年に1,800事業所で9位と、いずれも上位です。一方、従業者特化係数は2021年6月1日現在で0.35倍、27位でした。事業所数は2011年の1,766事業所から1,800事業所へ、従業者数は2011年の2.9万人から2.7万人へ、県内総生産は2011年度の5,909億円から5,799億円となっています。",
+  "faq": [
+    {
+      "question": "兵庫県の情報通信業の事業所数は全国で何位？",
+      "answer": "兵庫県の情報通信業の事業所数は2021年に1,800事業所で、47都道府県中9位です。2011年は1,766事業所でした。"
+    },
+    {
+      "question": "兵庫県の情報通信業の県内総生産は全国で何位？",
+      "answer": "兵庫県の情報通信業の県内総生産（名目・2015年基準）は2021年度に5,799億円で、47都道府県中7位です。2011年度は5,909億円でした。"
+    },
+    {
+      "question": "兵庫県の情報通信業の平均年収は全国で何位？",
+      "answer": "兵庫県の情報通信業の平均年収は2023年に587万円で、47都道府県中14位です。2020年は558万円でした。"
+    },
+    {
+      "question": "兵庫県のソフトウェア作成者の平均年収は全国で何位？",
+      "answer": "兵庫県のソフトウェア作成者の平均年収は2023年に558万円で、47都道府県中10位です。2020年は519万円でした。"
+    }
+  ]
+}

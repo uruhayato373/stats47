@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "島根県の最終エネルギー消費量は2022年度に72,539TJで、47都道府県中44位と少ない水準です。電力需要量も2023年度に4,842,399MWhで45位です。業務他部門の最終エネルギー消費量は2023年度（暫定値）に10,444.88TJで45位、産業部門は18,331.27TJで44位でした。一方、1人当たり最終エネルギー消費量は2022年度に110.11GJで17位と、中位より上にあります。2007年度は109.31GJでした。",
+  "faq": [
+    {
+      "question": "島根県の最終エネルギー消費量は全国で何位？",
+      "answer": "島根県の最終エネルギー消費量は2022年度に72,539TJで、47都道府県中44位です。2007年度は80,073TJでした。全国では少ない側に位置します。"
+    },
+    {
+      "question": "島根県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "島根県の1人当たり最終エネルギー消費量は2022年度に110.11GJで、47都道府県中17位です。2007年度は109.31GJでした。"
+    },
+    {
+      "question": "島根県の電力需要量は全国で何位？",
+      "answer": "島根県の電力需要量は2023年度に4,842,399MWhで、47都道府県中45位です。2016年度は5,284,929MWhでした。"
+    },
+    {
+      "question": "島根県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "島根県で太陽光発電機のある住宅の割合は2023年に6.5%で、47都道府県中24位です。ちょうど中位にあたります。"
+    }
+  ]
+}

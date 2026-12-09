@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福岡県の医療・健康で順位が際立つのは病床利用率で、2023年は78.5%と47都道府県中3位です。一般病院の平均在院日数は26.2日で6位でした。医師数は人口10万人当たり312.1人で9位、一般病院病床数は人口10万人当たり1,313.9床で10位です。生活習慣病死亡は日本人人口10万人当たり561.8人で、47都道府県中41位と、全国では死亡の少ない側に位置しています。",
+  "faq": [
+    {
+      "question": "福岡県の医師数は全国で何位？",
+      "answer": "福岡県の医師数は2022年に人口10万人当たり312.1人で、47都道府県中9位です。1975年は150人でした。"
+    },
+    {
+      "question": "福岡県の病床利用率は全国で何位？",
+      "answer": "福岡県の病床利用率は2023年に78.5%で、47都道府県中3位です。1975年は85.5%でした。"
+    },
+    {
+      "question": "福岡県の1人当たり国民医療費は全国で何位？",
+      "answer": "福岡県の1人当たり国民医療費は2022年度に41.5万円で、47都道府県中12位です。1999年度は29.2万円でした。"
+    },
+    {
+      "question": "福岡県の生活習慣病死亡は全国で何位？",
+      "answer": "福岡県の生活習慣病死亡は2023年に日本人人口10万人当たり561.8人で、47都道府県中41位です。全国では死亡の少ない側にあたります。1975年は407.8人でした。"
+    }
+  ]
+}

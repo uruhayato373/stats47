@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "total-overnight-guests-foreign",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "life-expectancy-0-female",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "ambulance-hospital-arrival-time",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "transport-communication-expenditure-ratio-multi-person-households",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "food-self-sufficiency-rate-calorie",
+      "yearCode": "2024年度"
+    }
+  ],
+  "summary": "京都府は、2025年の牛肉消費量（県庁所在市の値）が8,679gで47都道府県中最も多く、1位です。2024年の外国人延べ宿泊者数は1,410万人泊で3位、2020年の女性の平均寿命（0歳時点の平均余命）は88.25年で同じく3位です。一方、2023年の合計特殊出生率は1.11で43位、2024年の救急搬送病院収容所要時間は34.3分で45位と、順位の低い指標もあります。",
+  "faq": [
+    {
+      "question": "京都府の牛肉消費量は全国で何位？",
+      "answer": "2025年の京都府の牛肉消費量（県庁所在市の値）は8,679gで、47都道府県中1位です。全国で最も多い結果になっています。"
+    },
+    {
+      "question": "京都府の外国人延べ宿泊者数は全国で何位？",
+      "answer": "2024年の京都府の外国人延べ宿泊者数は1,410万人泊で、47都道府県中3位です。"
+    },
+    {
+      "question": "京都府の女性の平均寿命は全国で何位？",
+      "answer": "2020年の京都府の女性の平均寿命（0歳時点の平均余命）は88.25年で、47都道府県中3位です。"
+    },
+    {
+      "question": "京都府の合計特殊出生率は全国で何位？",
+      "answer": "2023年の京都府の合計特殊出生率は1.11で、47都道府県中43位です。順位は下位にあたります。"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "鹿児島県の2025年の物価水準は、総合が全国を100として96.4で、47都道府県中46位と下位です。家賃を除く総合も96.9で46位でした。光熱・水道は97.1で39位です。食料は99で30位、住居は91.1で27位と中位にあたります。総合は2013年の97.8から2025年は96.4に、食料は100.4から99になりました。住居は87.5から91.1です。",
+  "faq": [
+    {
+      "question": "鹿児島県の物価（総合）は全国で何位？",
+      "answer": "2025年の総合は全国を100として96.4で、47都道府県中46位です。全国の中では物価水準がかなり低い側にあります。2013年は97.8でした。"
+    },
+    {
+      "question": "鹿児島県の家賃を除く物価は全国で何位？",
+      "answer": "2025年の家賃除く総合は全国を100として96.9で、47都道府県中46位です。2013年は98.4でした。"
+    },
+    {
+      "question": "鹿児島県の食料や光熱・水道の物価は全国で何位？",
+      "answer": "2025年の食料は全国を100として99で30位、光熱・水道は97.1で39位です。2013年は食料が100.4、光熱・水道が100.1でした。"
+    },
+    {
+      "question": "鹿児島県の住居の物価は全国で何位？",
+      "answer": "2025年の住居は全国を100として91.1で、47都道府県中27位です。2013年の87.5から数値は上がっています。"
+    }
+  ]
+}

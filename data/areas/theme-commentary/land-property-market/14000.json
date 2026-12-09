@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "神奈川県の不動産取引と地価は、全国の中でも高い水準にあります。2025年中の住宅地の取引単価中央値（100〜300㎡未満）は200,000円/m²で、47都道府県中2位です。住宅地の取引価格標本数も2,385件で2位、2025年1月1日の住宅地の公示価格中央値（100〜300㎡未満）は190,000円/m²で2位でした。2024年の民営家賃（3.3㎡あたり月額）は6,670円で2位、1975年の2,450円から上がっています。2024年の工業地の標準価格変動率は7.4%で6位です。",
+  "faq": [
+    {
+      "question": "神奈川県の住宅地の取引単価は全国で何位？",
+      "answer": "2025年中の住宅地の取引単価中央値（100〜300㎡未満）は200,000円/m²で、47都道府県中2位です。取引価格の標本数も2,385件で2位となっています。"
+    },
+    {
+      "question": "神奈川県の住宅地の公示価格は全国で何位？",
+      "answer": "2025年1月1日の住宅地の公示価格中央値（100〜300㎡未満）は190,000円/m²で、47都道府県中2位です。全国でも高い水準にあります。"
+    },
+    {
+      "question": "神奈川県の民営家賃は全国で何位？",
+      "answer": "2024年の民営家賃（3.3㎡あたり月額）は6,670円で、47都道府県中2位です。1975年は2,450円で、最新の値のほうが高くなっています。"
+    },
+    {
+      "question": "神奈川県の住宅地の地価変動率は全国で何位？",
+      "answer": "2024年の住宅地地価変動率は3.2%で、47都道府県中4位です。1976年は0.5%でした。工業地の標準価格変動率は2024年に7.4%で6位です。"
+    }
+  ]
+}

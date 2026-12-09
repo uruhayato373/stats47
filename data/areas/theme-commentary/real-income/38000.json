@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "愛媛県の実質可処分所得は2024年で42.7万円、47都道府県中46位で、最も低い水準に近い位置です。家賃差引後の参考月額も41.6万円で46位です。2025年の可処分所得は46.9万円で43位、実収入（勤労者世帯・1世帯当たり月額）は56.3万円で43位でした。可処分所得は1975年の21.2万円から増えています。一方、平均貯蓄率は2024年に30.3%で40位です。",
+  "faq": [
+    {
+      "question": "愛媛県の実質可処分所得は全国で何位？",
+      "answer": "2024年の愛媛県の実質可処分所得は42.7万円で、47都道府県中46位です。順位は全国で最も低い水準に近く、2013年の39.1万円からは数値が上がっています。"
+    },
+    {
+      "question": "愛媛県の可処分所得は全国で何位？",
+      "answer": "2025年の愛媛県の可処分所得は46.9万円で、47都道府県中43位です。1975年は21.2万円でした。実収入（勤労者世帯・1世帯当たり月額）は56.3万円で、同じく43位です。"
+    },
+    {
+      "question": "愛媛県の平均貯蓄率は全国で何位？",
+      "answer": "2024年の愛媛県の平均貯蓄率は30.3%で、47都道府県中40位です。1975年は14.4%でした。"
+    },
+    {
+      "question": "愛媛県の所得の格差を示すジニ係数は全国で何位？",
+      "answer": "2019年の愛媛県の等価可処分所得ジニ係数（総世帯）は0.31で、47都道府県中3位です。数値が大きい順の3位にあたります。等価金融資産残高ジニ係数（総世帯）は0.66で15位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "長野県は、公民館数が人口100万人あたり880館で47都道府県中1位、図書館数が人口100万人あたり59館で3位と、社会教育の施設が全国でも上位です。図書館数は1975年の19.8館から増えています。一方、県内大学入学割合は同県出身入学者中18.5%で40位ですが、1980年度の10.4%からは上がりました。小学校数は可住地100km²あたり11.05校で38位、中学校数は5.91校で37位です。",
+  "faq": [
+    {
+      "question": "長野県の公民館数は全国で何位？",
+      "answer": "2021年の長野県の公民館数は人口100万人あたり880館で、47都道府県中1位です。最も多い水準です。1975年は901.1館でした。"
+    },
+    {
+      "question": "長野県の図書館数は全国で何位？",
+      "answer": "2021年の長野県の図書館数は人口100万人あたり59館で、47都道府県中3位です。1975年の19.8館から増えています。"
+    },
+    {
+      "question": "長野県の県内大学入学割合は全国で何位？",
+      "answer": "2024年度の長野県の県内大学入学割合は、同県出身の入学者中18.5%で、47都道府県中40位です。1980年度は10.4%でした。"
+    },
+    {
+      "question": "長野県の小学校数は全国で何位？",
+      "answer": "2024年度の長野県の小学校数は可住地100km²あたり11.05校で、47都道府県中38位です。1975年度は13.96校でした。"
+    }
+  ]
+}

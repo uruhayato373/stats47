@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "岩手県で順位が目立つのは、女性の休養・くつろぎ時間です。2021年は週全体の総平均で118分(分/日)となり、47都道府県中8位と上位にあります。クラシック音楽鑑賞の行動者率は3.8%で16位、男性の休養・くつろぎ時間は121分で17位です。一方、有業男性の趣味・娯楽時間は40分で44位と下位です。絵画・彫刻の制作の行動者率は2.6%で36位、美術鑑賞の行動者率は8.9%で32位でした。",
+  "faq": [
+    {
+      "question": "岩手県のクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の岩手県のクラシック音楽鑑賞の行動者率は3.8%で、47都道府県中16位です。今回の指標のなかでは上位に入る項目です。"
+    },
+    {
+      "question": "岩手県の有業男性の趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の岩手県の有業男性の趣味・娯楽時間は週全体の総平均で毎日40分で、47都道府県中44位です。1981年は17分でした。"
+    },
+    {
+      "question": "岩手県の女性の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の岩手県の女性の休養・くつろぎ時間は週全体の総平均で毎日118分で、47都道府県中8位です。1981年の87分から、2021年は118分になっています。"
+    },
+    {
+      "question": "岩手県の図書館館外貸出冊数は全国で何位？",
+      "answer": "2020年度の岩手県の図書館館外貸出冊数は442万冊で、47都道府県中33位です。2007年度は479万冊でした。"
+    }
+  ]
+}

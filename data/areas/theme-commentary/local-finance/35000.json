@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "山口県の2022年度の経常収支比率は87.9%で、47都道府県中44位です。大きい順で下位にあたり、1975年度の92.7%から低くなっています。実質公債費比率は8.5%で39位、2008年度の11.8%より低い値です。一方、人件費割合は22.64%で15位と上位に入り、1975年度の41.59%から下がりました。財政力指数は0.43で27位、将来負担比率は175.5%で21位です。",
+  "faq": [
+    {
+      "question": "山口県の経常収支比率は全国で何位？",
+      "answer": "山口県の2022年度の経常収支比率は87.9%で、47都道府県中44位です。大きい順で下位にあたります。1975年度は92.7%でした。"
+    },
+    {
+      "question": "山口県の人件費割合は全国で何位？",
+      "answer": "山口県の2022年度の人件費割合は22.64%で、47都道府県中15位です。1975年度の41.59%と比べると、値は低くなっています。"
+    },
+    {
+      "question": "山口県の財政力指数は全国で何位？",
+      "answer": "山口県の2022年度の財政力指数は0.43で、47都道府県中27位です。1975年度は0.54でした。"
+    },
+    {
+      "question": "山口県の将来負担比率はどのくらい？",
+      "answer": "山口県の2022年度の将来負担比率は175.5%で、47都道府県中21位です。2011年度は227.1%でした。実質公債費比率は2022年度に8.5%で39位です。"
+    }
+  ]
+}

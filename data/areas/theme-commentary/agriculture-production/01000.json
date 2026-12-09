@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "北海道の農業産出額は2024年に1.5兆円で、47都道府県中1位で、最も高い水準です。農業就業者1人当たり農業産出額は2018年に1,304万円で1位、耕地面積は2024年度に1,138,000haで1位です。年間生乳生産量は2025年（確報）に4,315,009tで、これも1位です。一方、農家数は2019年に37,594戸で21位です。基幹的農業従事者数（販売農家）は2014年に8.9万人で1位でした。",
+  "faq": [
+    {
+      "question": "北海道の農業産出額は全国で何位？",
+      "answer": "北海道の農業産出額は2024年に1.5兆円で、47都道府県中1位です。1975年は6,744億円でした。"
+    },
+    {
+      "question": "北海道の耕地面積は全国で何位？",
+      "answer": "北海道の耕地面積は2024年度に1,138,000haで、47都道府県中1位です。1975年度は1,076,000haでした。"
+    },
+    {
+      "question": "北海道の生乳生産量や乳用牛の頭数は全国で何位？",
+      "answer": "北海道の年間生乳生産量は2025年（確報）に4,315,009tで1位です。乳用牛飼養頭数は2025年に81.7万頭、飼養戸数は2025年2月1日現在で4,970戸で、いずれも1位です。"
+    },
+    {
+      "question": "北海道の農家数は全国で何位？",
+      "answer": "北海道の農家数は2019年に37,594戸で、47都道府県中21位です。1975年は130,240戸でした。"
+    }
+  ]
+}

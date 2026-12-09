@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大分県は、火災出火件数が人口10万人あたり46.9件（2023年）で47都道府県中3位と、最も高い側に入っています。一方、刑法犯認知件数は人口千人あたり2.73件（2023年）で45位と少ない側で、1975年の8.36件から減っています。検挙率は50.6%で15位です（2023年）。交通事故死者数は人口10万人あたり2.6人（2024年）で25位、1975年の12.1人から減りました。",
+  "faq": [
+    {
+      "question": "大分県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の刑法犯認知件数は人口千人あたり2.73件で、47都道府県中45位です。1975年の8.36件から減っています。"
+    },
+    {
+      "question": "大分県の火災出火件数は全国で何位？",
+      "answer": "2023年の火災出火件数は人口10万人あたり46.9件で、47都道府県中3位です。1975年は47.5件でした。火災死者は15人で34位です。"
+    },
+    {
+      "question": "大分県の検挙率は全国で何位？",
+      "answer": "2023年の検挙率は50.6%で、47都道府県中15位です。1975年は49.4%でした。"
+    },
+    {
+      "question": "大分県の交通事故死者数は全国で何位？",
+      "answer": "2024年の交通事故死者数は人口10万人あたり2.6人で、47都道府県中25位です。1975年は12.1人でした。発生件数は195.9件で23位です。"
+    }
+  ]
+}

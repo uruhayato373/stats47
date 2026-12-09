@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "秋田県の2025年の物価は、光熱・水道が全国を100として106.2で、47都道府県中10位と上位です。一方、住居は87.5で35位にとどまります。住居は2013年の97.1から2025年の87.5へ下がりました。食料は99.5で24位です。総合は98.6で27位、家賃を除く総合は99.1で27位となっています。",
+  "faq": [
+    {
+      "question": "秋田県の物価（総合）は全国で何位？",
+      "answer": "2025年の秋田県の総合は全国を100として98.6で、47都道府県中27位です。2013年は98でした。"
+    },
+    {
+      "question": "秋田県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の秋田県の光熱・水道は全国を100として106.2で、47都道府県中10位です。2013年の104.3から2025年は106.2になりました。"
+    },
+    {
+      "question": "秋田県の住居の物価は高い？低い？",
+      "answer": "2025年の秋田県の住居は全国を100として87.5で、47都道府県中35位です。2013年の97.1と比べて、2025年は87.5になっています。"
+    },
+    {
+      "question": "秋田県の食料の物価は全国で何位？",
+      "answer": "2025年の秋田県の食料は全国を100として99.5で、47都道府県中24位です。2013年は96でした。"
+    }
+  ]
+}

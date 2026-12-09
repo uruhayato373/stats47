@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "佐賀県の小売業は、2021年度の年間商品販売額が8,123億円で47都道府県中43位、2021年の従業者数が4.4万人で42位と、規模は下位に位置します。事業所数は7,189事業所で41位、売場面積は1,116,785m²で40位です。商業の従業者1人あたり年間商品販売額は2022年に3,075万円で44位ですが、1975年の1,375万円から数値は上がっています。人口10万人あたりの百貨店・総合スーパー数は2009年の2.11店から2021年は0.62店になりました。",
+  "faq": [
+    {
+      "question": "佐賀県の小売業年間商品販売額は全国で何位？",
+      "answer": "佐賀県の小売業年間商品販売額は2021年度で8,123億円です。全国47都道府県中43位で、下位に位置しています。"
+    },
+    {
+      "question": "佐賀県のコンビニ店舗数は全国で何位？",
+      "answer": "佐賀県のコンビニ店舗数は2024年度で373店で、47都道府県中41位です。2022年度は359店でした。"
+    },
+    {
+      "question": "佐賀県の百貨店・総合スーパーは人口に対して多い？",
+      "answer": "2021年の人口10万人あたりの百貨店・総合スーパー数は0.62店で、47都道府県中38位です。2009年は2.11店でした。"
+    },
+    {
+      "question": "佐賀県の商業の1事業所あたり年間商品販売額は？",
+      "answer": "2022年は2.2億円で、47都道府県中40位です。1975年は5,230万円でした。従業者1人あたりは3,075万円で44位です。"
+    }
+  ]
+}

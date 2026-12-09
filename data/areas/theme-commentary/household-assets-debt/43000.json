@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "熊本県で順位が高いのは、預貯金が金融資産に占める割合の67％で、47都道府県中10位です。県庁所在市の負債現在高は2025年に701万円で20位、住宅・土地のための負債は646万円で同じく20位です。一方、2019年の金融資産残高は二人以上世帯1世帯当たり1,012万円で42位、2024年の勤労者世帯の平均貯蓄率は31.2%で38位でした。県庁所在市の貯蓄現在高は2025年に1,729万円で33位です。",
+  "faq": [
+    {
+      "question": "熊本県の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は2025年に1,729万円で、47都道府県中33位です。2002年は1,638万円でした。有価証券の現在高は2025年に272万円で32位です。"
+    },
+    {
+      "question": "熊本県の負債現在高は全国で何位？",
+      "answer": "県庁所在市の負債現在高は2025年に701万円で、47都道府県中20位です。2002年は360万円でした。住宅・土地のための負債は2025年に646万円で、同じく20位です。"
+    },
+    {
+      "question": "熊本県の預貯金が金融資産に占める割合は全国で何位？",
+      "answer": "2019年の預貯金が金融資産に占める割合は67％で、47都道府県中10位です。同じ年の金融資産残高は二人以上世帯1世帯当たり1,012万円で、42位でした。"
+    },
+    {
+      "question": "熊本県の平均貯蓄率は全国で何位？",
+      "answer": "勤労者世帯の平均貯蓄率は2024年に31.2%で、47都道府県中38位です。1975年は17.6%でした。"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "福岡県の物価を全国=100とした指数で見ると、2025年の住居は96.4で47都道府県中9位と上位にあります。2013年の88.3から上がりました。総合は98.5で28位、家賃除く総合は99.1で27位、食料は99.2で27位です。食料は2013年の94.9から上がっています。光熱・水道は100.1で33位で、2013年の104.1より低くなりました。",
+  "faq": [
+    {
+      "question": "福岡県の住居の物価は全国で何位？",
+      "answer": "2025年の福岡県の住居は全国=100に対して96.4で、47都道府県中9位です。2013年は88.3でした。今回取り上げた指標のなかで最も順位が高い指標です。"
+    },
+    {
+      "question": "福岡県の総合物価は全国で何位？",
+      "answer": "2025年の福岡県の総合は全国=100に対して98.5で、47都道府県中28位です。2013年は97でした。家賃除く総合は99.1で27位です。"
+    },
+    {
+      "question": "福岡県の食料の物価は全国で何位？",
+      "answer": "2025年の福岡県の食料は全国=100に対して99.2で、47都道府県中27位です。2013年の94.9から上がっています。"
+    },
+    {
+      "question": "福岡県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の福岡県の光熱・水道は全国=100に対して100.1で、47都道府県中33位です。2013年は104.1で、2025年の方が低くなっています。"
+    }
+  ]
+}

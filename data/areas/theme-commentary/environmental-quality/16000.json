@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "富山県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。一方、公害苦情受付件数は2023年度に人口10万人当たり12.6件で、47位、つまり最も少ない水準です。1975年度は32.6件でした。下水道処理人口普及率は2023年度に87.7%で8位です。BOD汚濁負荷量は2019年度に7,998.3kg/日で18位、2011年度は6,870.8kg/日でした。",
+  "faq": [
+    {
+      "question": "富山県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "富山県の一般局でのPM2.5環境基準達成率は2024年度に100%で、47都道府県中1位です。達成局数は12局で、総測定局数も12局です。2022年度も100%でした。"
+    },
+    {
+      "question": "富山県の公害苦情受付件数は全国で何位？",
+      "answer": "富山県の公害苦情受付件数は2023年度に人口10万人当たり12.6件で、47都道府県中47位です。順位では最も少ない水準にあたります。1975年度は32.6件でした。"
+    },
+    {
+      "question": "富山県の下水道処理人口普及率は全国で何位？",
+      "answer": "富山県の下水道処理人口普及率は2023年度に87.7%で、47都道府県中8位です。全国でも上位に入っています。"
+    },
+    {
+      "question": "富山県のBODやCODの汚濁負荷量は全国で何位？",
+      "answer": "2019年度の富山県のBOD汚濁負荷量は7,998.3kg/日で18位、COD汚濁負荷量は9,361.5kg/日で33位です。2011年度はBODが6,870.8kg/日、CODが7,251.5kg/日でした。"
+    }
+  ]
+}

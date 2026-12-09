@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-driver-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "徳島県の職業別年収を2023年で見ると、順位が最も低いのは看護師の446万円で、47都道府県中42位です。2020年は504万円でした。介護職員は341万円で33位、保育士は357万円で34位です。一方、営業用大型貨物自動車運転者は471万円で20位、大学教授は992万円で21位と中位より上にあります。営業用大型貨物自動車運転者は2020年の393万円から増えています。",
+  "faq": [
+    {
+      "question": "徳島県の看護師の年収は全国で何位？",
+      "answer": "2023年の徳島県の看護師の年収は446万円で、47都道府県中42位です。2020年は504万円でした。"
+    },
+    {
+      "question": "徳島県の大学教授の年収は全国で何位？",
+      "answer": "2023年の徳島県の大学教授の年収は992万円で、47都道府県中21位です。2020年は898万円でした。大学准教授は802万円で23位です。"
+    },
+    {
+      "question": "徳島県の営業用大型貨物自動車運転者の年収は全国で何位？",
+      "answer": "2023年の徳島県の営業用大型貨物自動車運転者の年収は471万円で、47都道府県中20位です。2020年の393万円から増えています。"
+    },
+    {
+      "question": "徳島県の介護職員や保育士の年収は全国で何位？",
+      "answer": "2023年の徳島県の介護職員の年収は341万円で33位、保育士は357万円で34位です。2020年は介護職員が334万円、保育士が335万円でした。"
+    }
+  ]
+}

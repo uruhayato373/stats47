@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "沖縄県は、人口10万人あたりの百貨店・総合スーパー数が2021年に1.7店で、47都道府県中1位(最も多い)です。2009年の0.58店から増えています。小売業売場面積は2021年度に1,186,075m²で39位と下位に入ります。小売業の事業所数は1.1万事業所で26位、従業者数は2021年に7.2万人で27位、年間商品販売額は1.3兆円で29位と、いずれも中位です。商業の従業者1人あたり年間商品販売額は2022年に3,313万円で32位で、1975年の1,314万円から増えています。",
+  "faq": [
+    {
+      "question": "沖縄県の百貨店・総合スーパー数は全国で何位?",
+      "answer": "人口10万人あたりの百貨店・総合スーパー数は2021年に1.7店で、47都道府県中1位(最も多い)です。2009年は0.58店でした。"
+    },
+    {
+      "question": "沖縄県の小売業の売場面積は全国で何位?",
+      "answer": "2021年度の小売業売場面積は1,186,075m²で、47都道府県中39位です。事業所数は1.1万事業所で26位、年間商品販売額は1.3兆円で29位です。"
+    },
+    {
+      "question": "沖縄県のコンビニは何店ある?",
+      "answer": "2024年度のコンビニ店舗数は780店で、47都道府県中24位です。2022年度は725店で、これと比べると店舗数は多くなっています。"
+    },
+    {
+      "question": "沖縄県の商業の1事業所あたり年間商品販売額は?",
+      "answer": "2022年の商業の1事業所あたり年間商品販売額は2.6億円で、47都道府県中29位です。1975年は3,660万円でした。従業者1人あたりは3,313万円で32位です。"
+    }
+  ]
+}

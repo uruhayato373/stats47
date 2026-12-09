@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "青森県は、2022年の離職率が4.5%で47都道府県中2位(最も高い側)、2020年の失業率も4.6%で2位です。月間平均実労働時間(男性)も2024年に179時間で2位となっています。一方、2022年のテレワーク率は7.2%で45位(低い側)です。有効求人倍率は2022年度に1.2倍で35位で、1975年度の0.14倍から変わっています。",
+  "faq": [
+    {
+      "question": "青森県の離職率は全国で何位？",
+      "answer": "青森県の2022年の離職率は4.5%で、47都道府県中2位です。最も高い側に位置します。1977年は3.6%でした。"
+    },
+    {
+      "question": "青森県の失業率は全国で何位？",
+      "answer": "青森県の2020年の失業率は4.6%で、47都道府県中2位です。1975年は2.8%でした。"
+    },
+    {
+      "question": "青森県のテレワーク率は全国で何位？",
+      "answer": "青森県の2022年のテレワーク率は7.2%で、47都道府県中45位です。全国で低い側に位置しています。"
+    },
+    {
+      "question": "青森県の有効求人倍率は全国で何位？",
+      "answer": "青森県の2022年度の有効求人倍率は1.2倍で、47都道府県中35位です。1975年度は0.14倍でした。"
+    }
+  ]
+}

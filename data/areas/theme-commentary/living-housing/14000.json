@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "神奈川県の暮らし・住まいでは、世帯数が2020年に422万世帯で47都道府県中2位、DID（人口集中地区）の人口密度がDID面積1km²当たり9,157.8人で2位と、上位に入っています。単独世帯割合も39.21%で6位です。一方、2023年の持ち家延べ面積は1住宅当たり97.9m²で46位、借家延べ面積は42.1m²で45位、持ち家率は58.7%で42位です。世帯数は1975年の191万世帯から2020年の422万世帯になりました。",
+  "faq": [
+    {
+      "question": "神奈川県の世帯数は全国で何位？",
+      "answer": "神奈川県の世帯数は2020年に422万世帯で、47都道府県中2位です。1975年は191万世帯でした。"
+    },
+    {
+      "question": "神奈川県の持ち家率は全国で何位？",
+      "answer": "神奈川県の持ち家率は2023年に58.7%で、47都道府県中42位です。1978年は51%でした。"
+    },
+    {
+      "question": "神奈川県の住宅の広さは全国で何位？",
+      "answer": "2023年の1住宅当たりの延べ面積は、持ち家が97.9m²で47都道府県中46位、借家が42.1m²で45位です。1978年は持ち家が89.2m²、借家が36.7m²でした。"
+    },
+    {
+      "question": "神奈川県の単独世帯割合は全国で何位？",
+      "answer": "神奈川県の単独世帯割合は2020年に39.21%で、47都道府県中6位です。1980年は15.36%でした。"
+    }
+  ]
+}

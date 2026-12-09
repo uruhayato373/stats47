@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "千葉県の不動産取引と地価では、工業地の標準価格変動率が2024年に9.9%で47都道府県中3位と目立ちます。住宅地の地価変動率も2024年は3.2%で4位です。住宅地の取引価格標本数は2025年中に2,050件で5位、取引単価中央値（100〜300㎡未満）は100,000円/m²で7位でした。民営家賃（3.3㎡あたり月額）は2024年に4,928円で10位で、1975年の2,010円から上がっています。",
+  "faq": [
+    {
+      "question": "千葉県の住宅地の地価変動率は全国で何位？",
+      "answer": "千葉県の住宅地地価変動率は2024年に3.2%で、47都道府県中4位です。最も高い側の順位にあたります。1976年は0.6%でした。"
+    },
+    {
+      "question": "千葉県の工業地の標準価格変動率は全国で何位？",
+      "answer": "千葉県の工業地の標準価格変動率は2024年に9.9%で、47都道府県中3位です。1976年は0.2%でした。"
+    },
+    {
+      "question": "千葉県の住宅地の取引単価は全国で何位？",
+      "answer": "千葉県の住宅地の取引単価中央値（100〜300㎡未満）は2025年中に100,000円/m²で、47都道府県中7位です。2025年1月1日の公示価格中央値は97,500円/m²で9位でした。"
+    },
+    {
+      "question": "千葉県の民営家賃は全国で何位？",
+      "answer": "千葉県の民営家賃（3.3㎡あたり月額）は2024年に4,928円で、47都道府県中10位です。1975年は2,010円でした。"
+    }
+  ]
+}

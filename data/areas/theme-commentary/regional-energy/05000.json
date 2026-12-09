@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "秋田県の太陽光発電機のある住宅率は2023年で2.3%で、47都道府県中45位と下位です。業務他部門の最終エネルギー消費量は2023年度（暫定値）で13,380.62TJ、39位でした。電力需要量は2023年度に6,844,420MWhで38位です。一方、1人当たり最終エネルギー消費量は2022年度に106.56GJで21位と中位でした。最終エネルギー消費量は2007年度の136,262TJから2022年度は100,278TJになっています。",
+  "faq": [
+    {
+      "question": "秋田県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "2023年の秋田県の太陽光発電機のある住宅率は2.3%で、47都道府県中45位です。全国でも低い水準にあります。"
+    },
+    {
+      "question": "秋田県の最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の秋田県の最終エネルギー消費量は100,278TJで、47都道府県中35位です。2007年度は136,262TJでした。"
+    },
+    {
+      "question": "秋田県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の秋田県の1人当たり最終エネルギー消費量は106.56GJで、47都道府県中21位です。2007年度は121.54GJでした。"
+    },
+    {
+      "question": "秋田県の家庭部門のエネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）の秋田県の家庭部門の最終エネルギー消費量は20,964.39TJで、47都道府県中24位です。"
+    }
+  ]
+}

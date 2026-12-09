@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "高知県の文化芸術への参加では、鑑賞や制作の行動者率に偏りがあります。2021年の演芸・演劇・舞踊鑑賞の行動者率は3.5%、クラシック音楽鑑賞は2.2%で、どちらも47都道府県中44位でした。絵画・彫刻の制作は2.4%で43位です。一方、美術鑑賞は9.9%で23位でした。時間の面では、女性の休養・くつろぎ時間が週全体の平均で117分となり11位、有業男性の趣味・娯楽時間は51分で12位です。男性の休養・くつろぎ時間は111分で45位でした。",
+  "faq": [
+    {
+      "question": "高知県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の高知県の演芸・演劇・舞踊鑑賞の行動者率は3.5%で、47都道府県中44位です。全国の中では低い側に位置しています。"
+    },
+    {
+      "question": "高知県のクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の高知県のクラシック音楽鑑賞の行動者率は2.2%で、47都道府県中44位でした。絵画・彫刻の制作の行動者率は2.4%で43位です。"
+    },
+    {
+      "question": "高知県の女性の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の高知県の女性の休養・くつろぎ時間は週全体の平均で117分で、47都道府県中11位です。1981年は71分でした。男性は2021年に111分で45位です。"
+    },
+    {
+      "question": "高知県の図書館の貸出冊数は全国で何位？",
+      "answer": "2020年度の高知県の図書館館外貸出冊数は428万冊で、47都道府県中34位です。2007年度は223万冊でした。"
+    }
+  ]
+}

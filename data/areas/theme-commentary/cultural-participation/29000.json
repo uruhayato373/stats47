@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "奈良県は、絵画・彫刻の制作の行動者率が2021年に3.8%で47都道府県中6位と上位にあります。演芸・演劇・舞踊鑑賞の行動者率は6.7%で8位、美術鑑賞の行動者率は12.1%で11位です。一方、クラシック音楽鑑賞の行動者率は3.2%で27位です。休養・くつろぎ時間は、週全体の平均で男性が115分で39位、女性が109分で40位と、下位に位置しています。",
+  "faq": [
+    {
+      "question": "奈良県の絵画・彫刻の制作の行動者率は全国で何位？",
+      "answer": "奈良県の絵画・彫刻の制作の行動者率は2021年に3.8%で、47都道府県中6位です。文化芸術への参加を示す指標のなかで、最も順位が高くなっています。"
+    },
+    {
+      "question": "奈良県の美術鑑賞や演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の奈良県の美術鑑賞の行動者率は12.1%で47都道府県中11位、演芸・演劇・舞踊鑑賞の行動者率は6.7%で8位です。"
+    },
+    {
+      "question": "奈良県の図書館館外貸出冊数は以前と比べてどう変わった？",
+      "answer": "奈良県の図書館館外貸出冊数は、2007年度の706万冊に対し、2020年度は565万冊です。2020年度の順位は47都道府県中26位です。"
+    },
+    {
+      "question": "奈良県の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の奈良県の休養・くつろぎ時間は、週全体の平均で男性が115分で47都道府県中39位、女性が109分で40位です。1981年は男性71分、女性83分でした。"
+    }
+  ]
+}

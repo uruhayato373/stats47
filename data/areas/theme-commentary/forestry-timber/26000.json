@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "京都府は林野面積割合が2019年に74.2%で、47都道府県中11位（大きい順）と上位に入ります。森林面積は342,114haで27位です。素材生産量は2024年（確報）に164千m³で29位、そのうちすぎは126千m³で25位、ひのきは32千m³で26位でした。一方、製材工場数（7.5kW以上）は46工場で37位、林道延長は2022年度に1,566kmで34位と、下位に位置します。林道延長は1980年度の869kmから1,566kmになりました。",
+  "faq": [
+    {
+      "question": "京都府の林野面積割合は全国で何位？",
+      "answer": "京都府の林野面積割合は2019年に74.2%で、47都道府県中11位です。大きい順の上位にあたります。1980年は75%でした。"
+    },
+    {
+      "question": "京都府の素材生産量は全国で何位？",
+      "answer": "京都府の素材生産量は2024年（確報）で164千m³、47都道府県中29位です。内訳ではすぎが126千m³で25位、ひのきが32千m³で26位です。"
+    },
+    {
+      "question": "京都府の製材工場数は全国で何位？",
+      "answer": "京都府の製材工場数（7.5kW以上）は2024年（確報）で46工場、47都道府県中37位です。製材品出荷量は58千m³で32位となっています。"
+    },
+    {
+      "question": "京都府の林道延長はどのくらい？",
+      "answer": "京都府の林道延長は2022年度に1,566kmで、47都道府県中34位です。1980年度は869kmで、最新の値はそれより長くなっています。"
+    }
+  ]
+}

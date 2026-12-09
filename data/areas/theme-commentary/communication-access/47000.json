@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "沖縄県でとくに目立つのは、2025年のインターネット接続料（1世帯の年間支出）が2.4万円で、47都道府県中47位と最も低いことです。2014年のパソコン所有数量（二人以上世帯千世帯当たり）も850台で47位と最も少なく、1984年は11台でした。一方、2023年度の携帯電話契約数は人口千人あたり1,107.8契約で20位、2024年度のブロードバンド契約数は140万契約で17位です。2012年度は31.3万契約でした。携帯電話通信料（1世帯の年間支出）は2025年に10.9万円で26位です。",
+  "faq": [
+    {
+      "question": "沖縄県のインターネット接続料は全国で何位？",
+      "answer": "2025年の沖縄県のインターネット接続料（1世帯の年間支出）は2.4万円で、47都道府県中47位です。全国で最も低い水準です。2002年は5,928円でした。"
+    },
+    {
+      "question": "沖縄県のパソコン所有数量は全国で何位？",
+      "answer": "2014年の沖縄県のパソコン所有数量は二人以上世帯千世帯あたり850台で、47都道府県中47位と最も少ない結果です。1984年は11台でした。"
+    },
+    {
+      "question": "沖縄県のブロードバンド契約数は全国で何位？",
+      "answer": "2024年度の沖縄県のブロードバンド契約数（3.9〜4世代携帯電話アクセスを除く）は140万契約で、47都道府県中17位です。2012年度は31.3万契約でした。"
+    },
+    {
+      "question": "沖縄県の携帯電話契約数は全国で何位？",
+      "answer": "2023年度の沖縄県の携帯電話契約数は人口千人あたり1,107.8契約で、47都道府県中20位です。2000年度は430.1契約でした。"
+    }
+  ]
+}

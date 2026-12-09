@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "life-expectancy-0-female",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "chicken-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "layer-hen-count",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022年度"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "average-age-of-first-marriage-husband",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "cleaning-shop-count-per-100k",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "gas-station-count-per-100km",
+      "yearCode": "2023年度"
+    }
+  ],
+  "summary": "岡山県は、女性の平均寿命（2020年）が88.29年で47都道府県中1位と、最も長い県です。2025年の消費者物価地域差指数（住居）は全国を100として79.1で、47位と最も低い水準です。鶏肉への支出（県庁所在市）は23,943円で3位、採卵鶏の成鶏めす飼養羽数（2024年）は708.9万羽で3位、1人当たり最終エネルギー消費量（2022年度）は273.2GJで3位です。一方、夫の平均初婚年齢（2023年）は30.1歳で44位です。",
+  "faq": [
+    {
+      "question": "岡山県の女性の平均寿命は全国で何位？",
+      "answer": "2020年の岡山県の女性の平均余命（0歳時点・平均寿命）は88.29年で、47都道府県中1位です。全国で最も長い値です。"
+    },
+    {
+      "question": "岡山県の住居の物価は全国で何位？",
+      "answer": "2025年の消費者物価地域差指数（住居）は、全国を100として79.1です。47都道府県中47位で、最も低い水準です。"
+    },
+    {
+      "question": "岡山県の鶏肉への支出や採卵鶏の飼養羽数は全国で何位？",
+      "answer": "県庁所在市の鶏肉への支出（2025年）は23,943円で3位です。採卵鶏の成鶏めす飼養羽数（2024年）は708.9万羽で、こちらも3位です。"
+    },
+    {
+      "question": "岡山県の夫の平均初婚年齢は全国で何位？",
+      "answer": "2023年の岡山県の夫の平均初婚年齢は30.1歳で、47都道府県中44位です。全国では低いほうに位置します。"
+    }
+  ]
+}

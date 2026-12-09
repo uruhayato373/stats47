@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "滋賀県の等価可処分所得ジニ係数（総世帯）は2019年で0.26で、47都道府県中41位と順位が低い側にあります。一方、可処分所得は2025年に55.9万円で14位、実収入（勤労者世帯・1世帯当たり月額）も2025年に69.5万円で14位です。可処分所得は1975年の22.1万円から増えました。消費支出（全費目）は2024年に30.7万円で14位、平均貯蓄率は2024年に34.4%で29位です。",
+  "faq": [
+    {
+      "question": "滋賀県の可処分所得は全国で何位？",
+      "answer": "滋賀県の可処分所得は2025年で55.9万円で、47都道府県中14位です。1975年は22.1万円で、最新の値と並べると増えています。"
+    },
+    {
+      "question": "滋賀県の実質可処分所得と家賃差引後の参考月額は全国で何位？",
+      "answer": "滋賀県の実質可処分所得は2024年で55.4万円で、47都道府県中14位です。家賃差引後の参考月額は2024年で53.8万円で、16位です。"
+    },
+    {
+      "question": "滋賀県の平均貯蓄率は全国で何位？",
+      "answer": "滋賀県の平均貯蓄率は2024年で34.4%で、47都道府県中29位です。1975年は17.5%で、最新の値のほうが高くなっています。"
+    },
+    {
+      "question": "滋賀県の所得のジニ係数は全国で何位？",
+      "answer": "滋賀県の等価可処分所得ジニ係数（総世帯）は2019年で0.26で、47都道府県中41位です。等価金融資産残高ジニ係数（総世帯）は0.65で、28位です。"
+    }
+  ]
+}

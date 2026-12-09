@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "香川県で目立つのは、男性の休養・くつろぎ時間が2021年に一日平均111分で、47都道府県中45位と少ない側にある点です。1981年は84分でした。一方、絵画・彫刻の制作の行動者率は3.3%で15位と上位です。有業男性の趣味・娯楽時間は一日平均49分で19位でした。美術鑑賞の行動者率は9.3%で29位、図書館館外貸出冊数は2020年度に542万冊で29位で、2007年度の582万冊を下回っています。",
+  "faq": [
+    {
+      "question": "香川県の男性の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の香川県の男性の休養・くつろぎ時間は一日平均111分で、47都道府県中45位です。1981年は84分でした。女性は一日平均112分で30位です。"
+    },
+    {
+      "question": "香川県の絵画・彫刻の制作の行動者率は全国で何位？",
+      "answer": "2021年の香川県の絵画・彫刻の制作の行動者率は3.3%で、47都道府県中15位です。今回の指標の中では上位にあたります。"
+    },
+    {
+      "question": "香川県の図書館の貸出冊数は全国で何位？",
+      "answer": "2020年度の香川県の図書館館外貸出冊数は542万冊で、47都道府県中29位です。2007年度は582万冊でした。"
+    },
+    {
+      "question": "香川県の美術鑑賞やクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の香川県の美術鑑賞の行動者率は9.3%で29位、クラシック音楽鑑賞は3.2%で27位です。演芸・演劇・舞踊鑑賞は4.2%で33位でした。"
+    }
+  ]
+}

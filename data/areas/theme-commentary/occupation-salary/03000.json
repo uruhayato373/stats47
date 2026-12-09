@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岩手県の職業別年収で順位が低いのは、看護師の459万円(47都道府県中41位)、介護職員の328万円(40位)、小中学校教員の448万円(44都道府県中40位)です。一方、大学准教授は794万円で28位、大学教授は944万円で30位、保育士は362万円で30位と、中位に近い水準です。小中学校教員は2020年の562万円から2023年は448万円になりました。",
+  "faq": [
+    {
+      "question": "岩手県の看護師の年収は全国で何位？",
+      "answer": "岩手県の看護師の年収は2023年で459万円で、47都道府県中41位です。2020年は467万円でした。"
+    },
+    {
+      "question": "岩手県の介護職員の年収は全国で何位？",
+      "answer": "岩手県の介護職員の年収は2023年で328万円で、47都道府県中40位です。2020年の317万円から、2023年は328万円になりました。"
+    },
+    {
+      "question": "岩手県の小中学校教員の年収は2020年からどう変わった？",
+      "answer": "岩手県の小中学校教員の年収は、2020年の562万円から2023年は448万円になりました。2023年の順位は44都道府県中40位です。"
+    },
+    {
+      "question": "岩手県の大学教授の年収は全国で何位？",
+      "answer": "岩手県の大学教授の年収は2023年で944万円で、47都道府県中30位です。2020年は862万円でした。大学准教授は794万円で28位です。"
+    }
+  ]
+}

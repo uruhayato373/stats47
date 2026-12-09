@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "京都府の携帯電話所有数量は、二人以上世帯千世帯当たり1,143台(2014年)で、47都道府県中44位と下位です。携帯電話通信料の1世帯の年間支出も9.4万円(2025年)で43位です。一方、パソコン所有数量は二人以上世帯千世帯当たり1,420台(2014年)で7位、インターネット接続料の年間支出は4万円(2025年)で8位と上位です。ブロードバンド契約数は2024年度に236万契約で11位で、2012年度の86.5万契約から増えています。",
+  "faq": [
+    {
+      "question": "京都府のパソコン所有数量は全国で何位?",
+      "answer": "京都府のパソコン所有数量は、二人以上世帯千世帯当たり1,420台(2014年)で、47都道府県中7位です。1984年は71台でした。"
+    },
+    {
+      "question": "京都府の携帯電話所有数量は全国で何位?",
+      "answer": "京都府の携帯電話所有数量は、二人以上世帯千世帯当たり1,143台(2014年)で、47都道府県中44位です。1999年は1,091台でした。"
+    },
+    {
+      "question": "京都府のブロードバンド契約数は全国で何位?",
+      "answer": "京都府のブロードバンド契約数(3.9〜4世代携帯電話アクセスを除く)は、2024年度に236万契約で、47都道府県中11位です。2012年度は86.5万契約でした。"
+    },
+    {
+      "question": "京都府のインターネット接続料は全国で何位?",
+      "answer": "京都府の1世帯の年間のインターネット接続料は、2025年に4万円で、47都道府県中8位です。2002年は8,547円でした。"
+    }
+  ]
+}

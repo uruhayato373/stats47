@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "長野県の職業別年収で順位が高いのは保育士で、2023年は390万円と47都道府県中14位です。2020年の345万円から上がりました。ソフトウェア作成者は508万円で22位、医師は1,467万円で23位、看護師は502万円で25位と中位にあります。一方、小中学校教員は520万円で44都道府県中37位、大学教授は904万円で35位と、下位寄りの順位になっています。",
+  "faq": [
+    {
+      "question": "長野県の保育士の年収は全国で何位？",
+      "answer": "長野県の保育士の年収は2023年に390万円で、47都道府県中14位です。2020年は345万円でした。取り上げた職業の中では最も順位が高くなっています。"
+    },
+    {
+      "question": "長野県の医師の年収は全国で何位？",
+      "answer": "長野県の医師の年収は2023年に1,467万円で、47都道府県中23位です。2020年の1,411万円と比べると、最新の値のほうが高くなっています。"
+    },
+    {
+      "question": "長野県の小中学校教員の年収は全国で何位？",
+      "answer": "長野県の小中学校教員の年収は2023年に520万円で、44都道府県中37位です。2020年は527万円でした。取り上げた職業の中では順位が低いほうです。"
+    },
+    {
+      "question": "長野県の介護職員の年収は全国で何位？",
+      "answer": "長野県の介護職員の年収は2023年に340万円で、47都道府県中34位です。2020年は349万円でした。2023年の値は2020年より低くなっています。"
+    }
+  ]
+}

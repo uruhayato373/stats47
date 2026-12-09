@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "佐賀県は、借家の1住宅当たり延べ面積が2023年に53.7m²で、47都道府県中1位（最も広い）です。持ち家の1住宅当たり延べ面積は138.9m²で14位でした。一方、2020年の世帯数は31.3万世帯で43位、単独世帯割合は30.3%で42位と、順位は低い側にあります。単独世帯割合は1980年の10.36%から上がっています。2023年の空き家率は14.5%で33位です。",
+  "faq": [
+    {
+      "question": "佐賀県の借家の広さは全国で何位？",
+      "answer": "2023年の佐賀県の借家延べ面積は1住宅当たり53.7m²で、47都道府県中1位です。1978年は50.6m²でした。持ち家は138.9m²で14位です。"
+    },
+    {
+      "question": "佐賀県の単独世帯割合は全国で何位？",
+      "answer": "2020年の佐賀県の単独世帯割合は30.3%で、47都道府県中42位です。1980年は10.36%で、2020年の値はそれより高くなっています。"
+    },
+    {
+      "question": "佐賀県の空き家率は全国で何位？",
+      "answer": "2023年の佐賀県の空き家率は14.5%で、47都道府県中33位です。1978年は4.2%でした。"
+    },
+    {
+      "question": "佐賀県の持ち家率は全国で何位？",
+      "answer": "2023年の佐賀県の持ち家率は67.9%で、47都道府県中23位です。1978年の75.5%と比べると、2023年の値は低くなっています。"
+    }
+  ]
+}

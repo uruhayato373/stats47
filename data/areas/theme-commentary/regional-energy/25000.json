@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "滋賀県で最も目立つのは、太陽光発電機のある住宅率で、2023年は8.4%と47都道府県中10位です。2022年度の最終エネルギー消費量は142,673TJで29位、1人当たりでは100.9GJで26位でした。2023年度（暫定値）の部門別では、産業部門が44,456.72TJで27位、家庭部門が18,499.04TJで27位です。電力需要量は2023年度に12,497,669MWhで23位となっています。",
+  "faq": [
+    {
+      "question": "滋賀県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "2023年の滋賀県の太陽光発電機のある住宅率は8.4%で、47都道府県中10位（大きい順）です。今回の指標の中では最も順位が高い項目です。"
+    },
+    {
+      "question": "滋賀県の最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の滋賀県の最終エネルギー消費量は142,673TJで、47都道府県中29位（大きい順）です。2007年度は180,485TJでした。1人当たりでは100.9GJで26位です。"
+    },
+    {
+      "question": "滋賀県の電力需要量は全国で何位？",
+      "answer": "2023年度の滋賀県の電力需要量は12,497,669MWhで、47都道府県中23位（大きい順）です。2016年度は13,238,093MWhでした。"
+    },
+    {
+      "question": "滋賀県の部門別のエネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）の滋賀県は、産業部門が44,456.72TJで27位、業務他部門が18,383.98TJで26位、家庭部門が18,499.04TJで27位、家庭乗用車が11,768.7TJで24位です。"
+    }
+  ]
+}

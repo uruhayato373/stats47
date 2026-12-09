@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "宮崎県の勤労者世帯の平均貯蓄率は2024年に23.2%で、47都道府県中47位と最も低い水準です。1975年は10.4%でした。二人以上世帯の金融資産残高は2019年に888万円で44位、住宅・土地のための負債（県庁所在市）は2025年に379万円で43位です。県庁所在市の貯蓄現在高は2025年に1,471万円で40位となり、2002年の1,160万円より増えています。",
+  "faq": [
+    {
+      "question": "宮崎県の平均貯蓄率は全国で何位？",
+      "answer": "宮崎県の勤労者世帯の平均貯蓄率は2024年に23.2%で、47都道府県中47位です。順位は最も低く、1975年の値は10.4%でした。"
+    },
+    {
+      "question": "宮崎県の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は2025年に1,471万円で、47都道府県中40位です。2002年は1,160万円で、最新の値のほうが高くなっています。"
+    },
+    {
+      "question": "宮崎県の金融資産残高は全国で何位？",
+      "answer": "二人以上世帯1世帯当たりの金融資産残高は2019年に888万円で、47都道府県中44位です。同じ年の金融負債残高は389万円で42位でした。"
+    },
+    {
+      "question": "宮崎県の負債現在高はどのくらい？",
+      "answer": "県庁所在市の負債現在高は2025年に464万円で、47都道府県中39位です。2002年の491万円から、最新の値は低くなっています。住宅・土地のための負債は379万円で43位です。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "富山県の物流と貨物輸送では、港湾の対象港数が2025年に2港で、47都道府県中40位と少ない側です。海上出入貨物は2023年に6,654,884トンで、集計のある39都道府県中34位でした。2005年の12,148,756トンと比べると、2023年は少なくなっています。JR貨物発送量は2023年度に287,739トンで23位、2005年度は667,820トンでした。主要道路実延長(面積あたり)は2023年度に0.63kmで20位です。",
+  "faq": [
+    {
+      "question": "富山県の海上出入貨物は全国で何位？",
+      "answer": "富山県の海上出入貨物は2023年に6,654,884トンで、集計のある39都道府県中34位です。2005年は12,148,756トンでした。"
+    },
+    {
+      "question": "富山県のJR貨物発送量は全国で何位？",
+      "answer": "富山県のJR貨物発送量は2023年度に287,739トンで、47都道府県中23位です。2005年度は667,820トンでした。"
+    },
+    {
+      "question": "富山県のトラック事業者数は全国で何位？",
+      "answer": "富山県のトラック事業者は2023年度に632者で、47都道府県中33位です。最初の年である1975年度は333者でした。"
+    },
+    {
+      "question": "富山県の主要道路の実延長は全国で何位？",
+      "answer": "富山県の主要道路実延長(面積あたり)は2023年度に0.63kmで、47都道府県中20位です。1975年度は0.58kmでした。"
+    }
+  ]
+}

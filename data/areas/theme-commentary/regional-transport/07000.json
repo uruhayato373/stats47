@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "福島県の交通・通信支出（二人以上世帯・10〜11月の月平均）は2024年に5.5万円で、47都道府県中6位です。2019年は4.2万円でした。二人以上世帯千世帯当たりの自動車所有数量は2014年に1,889台で12位、1979年の749台から増えています。バス事業者は2013年度に170社で13位です。自家用車で通勤・通学する人は2020年に63.4万人で17位ですが、2010年の64.6万人からは少なくなっています。鉄道・電車の通勤・通学者は2020年に2.1万人で24位です。",
+  "faq": [
+    {
+      "question": "福島県の自動車所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯当たりの自動車所有数量は、2014年に1,889台で47都道府県中12位(多い方から数えた順位)です。1979年は749台でした。"
+    },
+    {
+      "question": "福島県の交通・通信支出は全国で何位？",
+      "answer": "二人以上世帯の10〜11月の月平均で、2024年は5.5万円、47都道府県中6位です。2019年の4.2万円と比べると、金額が上がっています。"
+    },
+    {
+      "question": "福島県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "2020年の自家用車通勤・通学者数は63.4万人で、47都道府県中17位です。2010年は64.6万人でした。"
+    },
+    {
+      "question": "福島県の乗合バスや鉄道で通勤・通学する人は何人？",
+      "answer": "2020年の乗合バス通勤・通学者数は1.1万人で25位、鉄道・電車は2.1万人で24位です。2010年はバスが1.5万人、鉄道・電車が2.6万人でした。"
+    }
+  ]
+}

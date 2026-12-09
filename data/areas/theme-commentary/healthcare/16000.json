@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "富山県の病床利用率は2023年で76.5%、47都道府県中10位で、最も高い側に入ります。一般病院数は人口10万人あたり8.5施設で12位、一般病院病床数は人口10万人あたり1,214.9床で16位です。医師数は人口10万人あたり270.6人で23位、1人当たり国民医療費は2022年度で37.9万円、25位と、中位に位置します。一般病院の平均在院日数は1975年の39.6日から2023年は23.4日になりました。",
+  "faq": [
+    {
+      "question": "富山県の医師数は全国で何位？",
+      "answer": "富山県の医師数は2022年で人口10万人あたり270.6人で、47都道府県中23位です。1975年は103.8人でした。"
+    },
+    {
+      "question": "富山県の病院数や病床数は全国で何位？",
+      "answer": "2023年の富山県の一般病院数は人口10万人あたり8.5施設で12位です。一般病院病床数は人口10万人あたり1,214.9床で16位です。"
+    },
+    {
+      "question": "富山県の1人当たり国民医療費は全国で何位？",
+      "answer": "富山県の1人当たり国民医療費は2022年度で37.9万円、47都道府県中25位です。1999年度は26.7万円でした。"
+    },
+    {
+      "question": "富山県の病床利用率は全国で何位？",
+      "answer": "富山県の病床利用率は2023年で76.5%、47都道府県中10位です。1975年は71.9%でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "愛媛県のスポーツ施設と利用で目立つのは、小学5年男子の体力合計点です。2025年度は52.58点で、47都道府県中37位と下位にあります。中学校体育館設置箇所数は2024年10月1日現在116箇所で31位です。一方、女性の歩数（20〜64歳・年齢調整）は2024年10〜11月調査で1日7,134歩、16位と比較的上位です。小学5年女子の体力合計点は54.51点で19位です。スポーツ年間行動者率（10歳以上）は1996年の73%から2021年は64%で、23位でした。",
+  "faq": [
+    {
+      "question": "愛媛県の小学5年男子の体力合計点は全国で何位？",
+      "answer": "2025年度の愛媛県の小学5年男子の体力合計点は52.58点で、47都道府県中37位です。小学5年女子は54.51点で19位となっています。"
+    },
+    {
+      "question": "愛媛県の女性の歩数は全国で何位？",
+      "answer": "愛媛県の女性（20〜64歳・年齢調整）の歩数は、2024年10〜11月調査で1日7,134歩、47都道府県中16位です。男性は8,289歩で19位です。"
+    },
+    {
+      "question": "愛媛県のスポーツ年間行動者率は以前と比べてどう変わった？",
+      "answer": "愛媛県のスポーツ年間行動者率（10歳以上）は、1996年が73%、2021年が64%です。2021年の順位は47都道府県中23位です。"
+    },
+    {
+      "question": "愛媛県の中学校の体育館設置箇所数は全国で何位？",
+      "answer": "愛媛県の中学校体育館設置箇所数は、2024年10月1日現在で116箇所、47都道府県中31位です。小学校は266箇所で25位です。"
+    }
+  ]
+}

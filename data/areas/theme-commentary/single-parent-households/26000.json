@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "京都府で生活保護を受ける母子世帯数は2023年度で2,380世帯で、47都道府県中10位（最も多い側から数えた順位）です。児童扶養手当の受給者数は2023年度末で1.7万人で14位、母子世帯数は2020年で1.3万世帯で15位です。一方、母子世帯の母の就業割合は2020年で86.1%で42位、父子世帯の父の就業割合は93.3%で39位と、いずれも順位は下位です。",
+  "faq": [
+    {
+      "question": "京都府の母子世帯数は全国で何位？",
+      "answer": "京都府の母子世帯数は2020年で1.3万世帯で、47都道府県中15位です。1980年は8,917世帯でした。"
+    },
+    {
+      "question": "京都府の母子世帯の母の就業割合は全国で何位？",
+      "answer": "京都府の母子世帯の母の就業割合（労働状態不詳を除く）は2020年で86.1%で、47都道府県中42位です。父子世帯の父は93.3%で39位です。"
+    },
+    {
+      "question": "京都府で生活保護を受ける母子世帯は何世帯？",
+      "answer": "2023年度（年度平均）は2,380世帯で、47都道府県中10位です。1975年度は1,746世帯でした。"
+    },
+    {
+      "question": "京都府の児童扶養手当の受給者数は全国で何位？",
+      "answer": "京都府の児童扶養手当受給者数は2023年度末で1.7万人で、47都道府県中14位です。1975年度は4,479人でした。"
+    }
+  ]
+}

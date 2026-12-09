@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "鹿児島県の教育・文化では、教員1人当たりの小学校児童数が2024年度に11.25人で、47都道府県中42位と少ない側に入ります。1975年度は20.82人でした。図書館数は人口100万人当たり40館で11位と上位で、1975年の19.1館から2021年には40館になっています。高等学校数は可住地100km²当たり2.71校で37位、中学校数は6.39校で33位、小学校数は14.48校で28位です。県内大学入学割合は30.8%で23位です。",
+  "faq": [
+    {
+      "question": "鹿児島県の図書館数は全国で何位？",
+      "answer": "2021年の図書館数は人口100万人当たり40館で、47都道府県中11位です。1975年は19.1館でした。"
+    },
+    {
+      "question": "鹿児島県の教員1人当たりの小学校児童数は全国で何位？",
+      "answer": "2024年度は教員1人当たり11.25人で、47都道府県中42位です。1975年度の20.82人と比べると、少ない値になっています。"
+    },
+    {
+      "question": "鹿児島県の高等学校数は全国で何位？",
+      "answer": "2024年度の高等学校数は可住地100km²当たり2.71校で、47都道府県中37位です。1975年度は3.24校でした。"
+    },
+    {
+      "question": "鹿児島県の公民館数は全国で何位？",
+      "answer": "2021年の公民館数は人口100万人当たり144館で、47都道府県中25位です。1975年は146.2館でした。"
+    }
+  ]
+}

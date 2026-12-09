@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "兵庫県の建設業は、元請完成工事高が2023年度で2兆円となり、47都道府県中8位です。許可業者数は同じ2023年度に1.6万業者で7位でした。2020年の建設業就業者総数（常住地別）は14.8万人で9位、2021年の従業者数は11万人で9位です。一方、建築技術者の推計年収は2023年に542万円で、29位にとどまります。許可業者数は2000年度の1.2万業者から、2023年度には1.6万業者になりました。",
+  "faq": [
+    {
+      "question": "兵庫県の建設業の許可業者数は全国で何位？",
+      "answer": "兵庫県の許可業者数は2023年度で1.6万業者となり、47都道府県中7位です。2000年度は1.2万業者でした。"
+    },
+    {
+      "question": "兵庫県の元請完成工事高は全国で何位？",
+      "answer": "兵庫県の元請完成工事高は2023年度で2兆円となり、47都道府県中8位です。1975年度は5,426億円でした。"
+    },
+    {
+      "question": "兵庫県の建設業の就業者は何人で、全国で何位？",
+      "answer": "2020年の建設業就業者総数（常住地別）は14.8万人で、47都道府県中9位です。うち30歳未満は1.5万人、55歳以上は5.3万人、女性は2.6万人で、いずれも9位です。"
+    },
+    {
+      "question": "兵庫県の建築技術者の推計年収は全国で何位？",
+      "answer": "兵庫県の建築技術者の推計年収は2023年に542万円で、47都道府県中29位です。2020年は532万円でした。"
+    }
+  ]
+}

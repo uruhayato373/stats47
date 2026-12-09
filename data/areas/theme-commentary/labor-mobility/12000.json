@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "千葉県のテレワーク率は2022年に23.9%で、47都道府県中3位と全国で最も高い水準の一つです。有効求人倍率は2022年度に0.96倍で46位と低い側にあります。転職率は2022年に4.7%で6位、就業異動率は2022年に8.5%で8位と、人の動きは活発です。就職率（公共職業安定所）は2021年度に3%で43位でした。離職率は2022年に3.7%で26位と中位です。",
+  "faq": [
+    {
+      "question": "千葉県のテレワーク率は全国で何位？",
+      "answer": "千葉県のテレワーク率は2022年に23.9%で、47都道府県中3位です。大きい順に並べると上位に入り、全国でも高い水準にあります。"
+    },
+    {
+      "question": "千葉県の有効求人倍率は全国で何位？",
+      "answer": "千葉県の有効求人倍率は2022年度に0.96倍で、47都道府県中46位です。全国で最も低い側にあります。1975年度は0.79倍でした。"
+    },
+    {
+      "question": "千葉県の転職率は全国で何位？",
+      "answer": "千葉県の転職率は2022年に4.7%で、47都道府県中6位です。1977年は2.7%でした。就業異動率も2022年に8.5%で8位です。"
+    },
+    {
+      "question": "千葉県の離職率は全国で何位？",
+      "answer": "千葉県の離職率は2022年に3.7%で、47都道府県中26位です。順位は中位にあたります。1977年は3.4%でした。"
+    }
+  ]
+}

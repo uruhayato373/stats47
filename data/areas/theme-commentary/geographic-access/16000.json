@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "富山県のバス事業者数は2013年度に53社で、47都道府県中44位と下位にあります。1975年度は17社でした。道の駅数は2026年時点で16か所、40位です。乗合バスで通勤・通学する人は2020年に4,745人で36位にとどまり、2010年の5,146人から少なくなっています。一方、鉄道駅数は2024年に213駅で16位、空港は2007年時点で1か所で21位です。",
+  "faq": [
+    {
+      "question": "富山県のバス事業者数は全国で何位？",
+      "answer": "富山県のバス事業者数は2013年度に53社で、47都道府県中44位です。1975年度は17社でした。"
+    },
+    {
+      "question": "富山県の鉄道駅数は全国で何位？",
+      "answer": "富山県の鉄道駅数は2024年に213駅で、47都道府県中16位です。道の駅は2026年に16か所で40位となっています。"
+    },
+    {
+      "question": "富山県の乗合バス通勤・通学者数は増えていますか？",
+      "answer": "乗合バスで通勤・通学する人は2010年の5,146人から、2020年は4,745人になりました。2020年の順位は47都道府県中36位です。"
+    },
+    {
+      "question": "富山県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "自家用車で通勤・通学する人は2020年に41万人で、47都道府県中26位です。2010年は41.1万人でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "三重県の飲食・生活関連サービスで順位が最も低いのは、映像・音声・文字情報制作業の従業者数で、2021年は485人と47都道府県中45位でした。同じ業種の企業売上高も2020年（2021年調査）で76.5億円、40位にとどまります。一方、洗濯・理容・美容・浴場業は中位で、企業純付加価値額が213億円で22位、従業者数は1.3万人で24位です。飲食店数は2006年に人口千人あたり5店で37位で、1975年は3.85店でした。",
+  "faq": [
+    {
+      "question": "三重県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の三重県の洗濯・理容・美容・浴場業の事業所数は4,717事業所で、47都道府県中25位です。従業者数は1.3万人で24位となっています。"
+    },
+    {
+      "question": "三重県の飲食店数は人口千人あたりで全国何位？",
+      "answer": "2006年の三重県の飲食店数は人口千人あたり5店で、47都道府県中37位です。1975年は人口千人あたり3.85店でした。"
+    },
+    {
+      "question": "三重県の映像・音声・文字情報制作業の従業者数は全国で何位？",
+      "answer": "2021年の三重県の映像・音声・文字情報制作業の従業者数は485人で、47都道府県中45位と下位です。事業所数は101事業所で32位、企業売上高は76.5億円で40位です。"
+    },
+    {
+      "question": "三重県の洗濯・理容・美容・浴場業の企業売上高と付加価値額は全国で何位？",
+      "answer": "2020年（2021年調査）の三重県の洗濯・理容・美容・浴場業の企業売上高は453億円で25位です。企業純付加価値額は213億円で22位となっています。"
+    }
+  ]
+}

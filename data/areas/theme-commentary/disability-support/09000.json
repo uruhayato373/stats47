@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "栃木県の障害福祉では、身体障害者手帳交付数が2023年度に人口千人あたり36.6人で、47都道府県中36位でした。1975年度は21.6人です。精神及び行動の障害の外来受療率は2023年度に人口10万対178人で34位、入院は172人で30位です。一方、知的障害者援護施設数は2011年に人口100万人あたり11.5所で16位、在所者数は人口10万人あたり54.8人で17位でした。障害者就職率（ハローワーク）は2024年度に49.8%で17位ですが、2019年度は53.2%でした。",
+  "faq": [
+    {
+      "question": "栃木県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の栃木県の身体障害者手帳交付数は人口千人あたり36.6人で、47都道府県中36位です。1975年度は21.6人でした。"
+    },
+    {
+      "question": "栃木県の障害者就職率は全国で何位？",
+      "answer": "ハローワークでの障害者就職率は2024年度に49.8%で、47都道府県中17位です。2019年度は53.2%でした。"
+    },
+    {
+      "question": "栃木県の知的障害者援護施設は全国で何位？",
+      "answer": "2011年の施設数は人口100万人あたり11.5所で16位です。定員数は人口10万人あたり49.4人で18位、在所者数は54.8人で17位でした。"
+    },
+    {
+      "question": "栃木県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の受療率は、外来が人口10万対178人で47都道府県中34位、入院が人口10万対172人で30位です。"
+    }
+  ]
+}

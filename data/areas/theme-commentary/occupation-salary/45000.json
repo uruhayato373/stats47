@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮崎県の職業別年収は、看護師が2023年に416万円で47都道府県中47位、大学教授が799万円、大学准教授が676万円でいずれも47位と、最も低い水準です。介護職員は314万円で44位、ソフトウェア作成者は422万円で45位でした。一方、保育士は386万円で16位と上位に入っています。医師は1,315万円で35位で、2020年の1,468万円から下がりました。",
+  "faq": [
+    {
+      "question": "宮崎県の看護師の年収は全国で何位？",
+      "answer": "宮崎県の看護師の年収は2023年に416万円で、47都道府県中47位、最も低い水準です。2020年は455万円でした。"
+    },
+    {
+      "question": "宮崎県の保育士の年収は全国で何位？",
+      "answer": "宮崎県の保育士の年収は2023年に386万円で、47都道府県中16位です。2020年の380万円から変わり、今回の指標では上位に入っています。"
+    },
+    {
+      "question": "宮崎県の大学教授と大学准教授の年収は全国で何位？",
+      "answer": "2023年の宮崎県の大学教授の年収は799万円、大学准教授は676万円で、どちらも47都道府県中47位、最も低い水準です。2020年はそれぞれ887万円、733万円でした。"
+    },
+    {
+      "question": "宮崎県のソフトウェア作成者の年収は全国で何位？",
+      "answer": "宮崎県のソフトウェア作成者の年収は2023年に422万円で、47都道府県中45位です。2020年の356万円から上がりましたが、順位は下位にあります。"
+    }
+  ]
+}

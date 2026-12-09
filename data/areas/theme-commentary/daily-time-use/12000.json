@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "千葉県の女性有業者の仕事時間は2021年に267分で、47都道府県中42位と下位です。男性の睡眠時間は473分で41位、女性の睡眠時間は464分で36位でした。一方、男性有業者の趣味・娯楽時間は51分で12位、女性有業者は31分で14位と上位に入ります。女性の家事時間は157分で16位です。女性の睡眠時間は1986年の457分から464分へ、男性は470分から473分へとなっています。",
+  "faq": [
+    {
+      "question": "千葉県の男性の睡眠時間は全国で何位？",
+      "answer": "2021年の千葉県の男性の睡眠時間は473分で、47都道府県中41位です。大きい順の順位なので、睡眠時間は全国の中で短い側に位置します。1986年は470分でした。"
+    },
+    {
+      "question": "千葉県の女性有業者の仕事時間は全国で何位？",
+      "answer": "2021年の千葉県の女性有業者の仕事時間は267分で、47都道府県中42位です。1981年は341分でした。男性有業者の仕事時間は392分で21位です。"
+    },
+    {
+      "question": "千葉県の有業者の趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の千葉県の男性有業者の趣味・娯楽時間は51分で47都道府県中12位、女性有業者は31分で14位です。1981年は男性が28分、女性が17分でした。"
+    },
+    {
+      "question": "千葉県の女性の家事時間は全国で何位？",
+      "answer": "2021年の千葉県の女性の家事時間は157分で、47都道府県中16位です。1991年は178分でした。男性の家事時間は25分で30位で、1991年の9分から25分になっています。"
+    }
+  ]
+}

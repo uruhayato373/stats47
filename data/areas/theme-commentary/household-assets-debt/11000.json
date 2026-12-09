@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "埼玉県の勤労者世帯の平均貯蓄率は2024年に44.6%で、47都道府県中で最も高い1位です。1975年は15.5%でした。県庁所在市の負債現在高は2025年に1,133万円で1位、住宅・土地のための負債も1,056万円で1位です。貯蓄現在高は2025年に2,595万円で4位、有価証券の現在高は692万円で4位です。貯蓄現在高は2002年の1,623万円から増えています。",
+  "faq": [
+    {
+      "question": "埼玉県の平均貯蓄率は全国で何位？",
+      "answer": "埼玉県の勤労者世帯の平均貯蓄率は2024年に44.6%で、47都道府県中1位(最も高い)です。1975年は15.5%でした。"
+    },
+    {
+      "question": "埼玉県の負債現在高は全国で何位？",
+      "answer": "県庁所在市の負債現在高は2025年に1,133万円で、47都道府県中1位(最も多い)です。2002年は841万円でした。住宅・土地のための負債も1,056万円で1位です。"
+    },
+    {
+      "question": "埼玉県の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は2025年に2,595万円で、47都道府県中4位です。2002年の1,623万円から増えています。有価証券の現在高は692万円で、同じく4位です。"
+    },
+    {
+      "question": "埼玉県の金融資産残高と金融負債残高は全国で何位？",
+      "answer": "2019年の二人以上世帯1世帯当たりの金融資産残高は1,548万円で11位、金融負債残高は747万円で3位です。預貯金が金融資産に占める割合は64.3%で29位です。"
+    }
+  ]
+}

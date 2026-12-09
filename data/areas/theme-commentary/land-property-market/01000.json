@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "北海道は、住宅地の取引価格標本数が2025年中に1,979件で、47都道府県中6位と多い水準です。工業地の標準価格変動率は2024年に6%で8位でした。一方、住民1人あたり固定資産税は2022年度に6万円で41位、住宅地の公示価格中央値（100〜300㎡未満）は2025年1月1日時点で33,400円/m²と40位で、低い側に位置します。住宅地の取引単価中央値（100〜300㎡未満）は2025年中に41,000円/m²で23位です。",
+  "faq": [
+    {
+      "question": "北海道の住宅地の取引件数は全国で何位？",
+      "answer": "北海道の住宅地の取引価格標本数は2025年中に1,979件で、47都道府県中6位です。全国でも取引の標本数が多い側にあります。"
+    },
+    {
+      "question": "北海道の住宅地の公示価格は全国で何位？",
+      "answer": "北海道の住宅地の公示価格中央値（100〜300㎡未満）は、2025年1月1日時点で33,400円/m²です。47都道府県中40位で、低い側に位置します。"
+    },
+    {
+      "question": "北海道の民営家賃は昔と比べてどう変わった？",
+      "answer": "北海道の民営家賃（3.3㎡あたり月額）は、1975年の1,830円から2024年には4,296円になりました。2024年の順位は47都道府県中20位です。"
+    },
+    {
+      "question": "北海道の住民1人あたり固定資産税は全国で何位？",
+      "answer": "北海道の住民1人あたり固定資産税は2022年度に6万円で、47都道府県中41位です。2010年度は5.3万円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "長野県で目立つのは、太陽光発電機のある住宅率が2023年に10%で、47都道府県中2位（最も高い側）にあることです。家庭乗用車の最終エネルギー消費量は2023年度（暫定値）で19,911.13TJと13位、家庭部門は31,018.59TJで15位、業務他部門は28,709.53TJで16位です。一方、1人当たり最終エネルギー消費量は2022年度に87.8GJで37位でした。2007年度の101.99GJと比べると、2022年度は87.8GJです。",
+  "faq": [
+    {
+      "question": "長野県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "長野県の太陽光発電機のある住宅率は2023年に10%で、47都道府県中2位です。全国でも最も高い側に位置しています。"
+    },
+    {
+      "question": "長野県の最終エネルギー消費量は全国で何位？",
+      "answer": "長野県の最終エネルギー消費量は2022年度に179,438TJで、47都道府県中24位です。2007年度は222,533TJでした。"
+    },
+    {
+      "question": "長野県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の長野県の1人当たり最終エネルギー消費量は87.8GJで、47都道府県中37位です。2007年度は101.99GJでした。"
+    },
+    {
+      "question": "長野県の家庭部門のエネルギー消費量は全国で何位？",
+      "answer": "長野県の家庭部門の最終エネルギー消費量は2023年度（暫定値）で31,018.59TJあり、47都道府県中15位です。"
+    }
+  ]
+}

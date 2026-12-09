@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "香川県の教育・文化で最も目立つのは、県内大学入学割合です。同県出身の入学者のうち県内の大学に入る割合は2024年度で17.7%、47都道府県中44位で、1980年度の13.8%からは上がっています。演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は2021年に4.2%で33位です。一方、高等学校数は可住地100km²当たり3.98校で20位、教員1人当たり小学校児童数は13.25人で20位です。図書館数は人口100万人当たり31.8館で23位となっています。",
+  "faq": [
+    {
+      "question": "香川県の県内大学入学割合は全国で何位？",
+      "answer": "香川県の県内大学入学割合（同県出身入学者中）は2024年度で17.7%、47都道府県中44位です。1980年度は13.8%でした。"
+    },
+    {
+      "question": "香川県の高等学校数は全国で何位？",
+      "answer": "香川県の高等学校数は2024年度に可住地100km²当たり3.98校で、47都道府県中20位です。1975年度は4.51校でした。"
+    },
+    {
+      "question": "香川県の図書館数は全国で何位？",
+      "answer": "香川県の図書館数は2021年に人口100万人当たり31.8館で、47都道府県中23位です。1975年は14.6館でした。"
+    },
+    {
+      "question": "香川県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "香川県の演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は2021年に4.2%で、47都道府県中33位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "富山県の飲食・生活関連サービスは、全国の中位から下位にあります。映像・音声・文字情報制作業の企業売上高は186億円で47都道府県中20位と、最も上位です。洗濯・理容・美容・浴場業の企業売上高は432億円で26位、企業純付加価値額は169億円で28位でした。一方、洗濯・理容・美容・浴場業の事業所数は3,528事業所、従業者数は9,809人で、いずれも35位です。人口千人あたりの飲食店数は2006年に5.07店で34位でした。",
+  "faq": [
+    {
+      "question": "富山県の飲食店数（人口千人あたり）は全国で何位？",
+      "answer": "2006年の富山県は人口千人あたり5.07店で、47都道府県中34位です。1975年は人口千人あたり4.48店でしたので、2006年の値のほうが高くなっています。"
+    },
+    {
+      "question": "富山県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の富山県の洗濯・理容・美容・浴場業の事業所数は3,528事業所で、47都道府県中35位です。従業者数は9,809人で、こちらも35位でした。"
+    },
+    {
+      "question": "富山県の洗濯・理容・美容・浴場業の企業売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の富山県の洗濯・理容・美容・浴場業の企業売上高は432億円で、47都道府県中26位です。企業純付加価値額は169億円で28位でした。"
+    },
+    {
+      "question": "富山県の映像・音声・文字情報制作業は全国で何位？",
+      "answer": "2021年の事業所数は123事業所で27位、従業者数は1,056人で26位です。2020年（2021年調査）の企業売上高は186億円で、47都道府県中20位でした。"
+    }
+  ]
+}

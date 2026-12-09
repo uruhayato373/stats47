@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "tourism",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "total-overnight-guests",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "room-utilization-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "total-overnight-guests-foreign",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "actual-overnight-guests",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "inbound-visitors-by-destination",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "domestic-travel-consumption-by-destination",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "inbound-travel-consumption-by-destination",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "北海道の延べ宿泊者数（総数）は2024年に3,662万人泊で、47都道府県中3位です。実宿泊者数も2,620万人で3位、日本人旅行者の県内消費額は2025年（暦年）に1.4兆円で3位でした。外国人延べ宿泊者数は929万人泊で4位、訪日外国人旅行者の県内消費額は4,512億円で5位です。延べ宿泊者数は2009年の2,456万人泊から2024年の3,662万人泊になり、外国人延べ宿泊者数は2009年の181万人泊から929万人泊になっています。",
+  "faq": [
+    {
+      "question": "北海道の延べ宿泊者数は全国で何位？",
+      "answer": "北海道の延べ宿泊者数（総数）は2024年に3,662万人泊で、47都道府県中3位です。2009年は2,456万人泊でした。実宿泊者数も2024年は2,620万人で3位です。"
+    },
+    {
+      "question": "北海道の外国人延べ宿泊者数は全国で何位？",
+      "answer": "北海道の外国人延べ宿泊者数は2024年に929万人泊で、47都道府県中4位です。2009年は181万人泊でした。"
+    },
+    {
+      "question": "北海道の観光消費額は全国で何位？",
+      "answer": "2025年（暦年）の北海道での日本人旅行者の県内消費額は1.4兆円で3位、訪日外国人旅行者の県内消費額は4,512億円で5位です。"
+    },
+    {
+      "question": "北海道の客室稼働率は全国で何位？",
+      "answer": "北海道の客室稼働率は2024年に68.8%で、47都道府県中12位です。2009年は57.3%でした。訪日外国人の訪問者数（推計）は2025年（暦年）に301万人で9位です。"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "public-assistance",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "poverty-support-new-consultation-cases",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "persons-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-assistance-expenses-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "public-assistance-facility-capacity-per-1000",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "東京都の生活困窮者支援の新規相談受付件数は2024年度に4.3万件で、47都道府県中1位、最も多い水準です。生活保護費（都道府県財政）は2022年度に214億円で3位でした。1975年度は55.9億円でした。被保護実人員は2023年度に人口千人あたり19.61人で9位、被保護実世帯数は一般世帯千世帯あたり32.05世帯で11位です。保護施設定員数は被保護実人員千人あたり8.9人で31位と中位にあり、1975年度の18人から2023年度は8.9人になっています。",
+  "faq": [
+    {
+      "question": "東京都の生活困窮者支援の新規相談受付件数は全国で何位？",
+      "answer": "2024年度の東京都の新規相談受付件数は4.3万件で、47都道府県中1位です。全国で最も多い件数となっています。"
+    },
+    {
+      "question": "東京都の生活保護を受けている人の割合は全国で何位？",
+      "answer": "2023年度の被保護実人員（月平均）は人口千人あたり19.61人で、47都道府県中9位です。1975年度は10.45人でした。"
+    },
+    {
+      "question": "東京都の生活保護費は全国で何位？",
+      "answer": "都道府県財政の生活保護費は2022年度に214億円で、47都道府県中3位です。1975年度は55.9億円でした。"
+    },
+    {
+      "question": "東京都の保護施設の定員は全国で何位？",
+      "answer": "2023年度の保護施設定員数は被保護実人員千人あたり8.9人で、47都道府県中31位です。1975年度は18人でした。"
+    }
+  ]
+}

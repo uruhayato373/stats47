@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "石川県の森林面積は2019年に277,598haで、47都道府県中32位です。1980年の280,954haから少し減りました。林野面積割合は2019年に66.3%で24位、1980年の66.9%とほぼ同じ水準です。林道延長は2022年度に2,100kmで24位となり、1980年度の1,394kmより長くなっています。2024年（確報）の素材生産量は102千m³で35位、製材品出荷量は31千m³で35位です。",
+  "faq": [
+    {
+      "question": "石川県の森林面積は全国で何位？",
+      "answer": "石川県の森林面積は2019年に277,598haで、47都道府県中32位です。1980年は280,954haでした。"
+    },
+    {
+      "question": "石川県の林道延長は全国で何位？",
+      "answer": "石川県の林道延長は2022年度に2,100kmで、47都道府県中24位です。1980年度の1,394kmと比べて長くなっています。"
+    },
+    {
+      "question": "石川県の素材生産量は全国で何位？",
+      "answer": "石川県の素材生産量は2024年（確報）で102千m³、47都道府県中35位です。すぎは86千m³で30位、ひのきは4千m³で35位です。"
+    },
+    {
+      "question": "石川県の製材工場数と製材品出荷量は全国で何位？",
+      "answer": "石川県の製材工場数（7.5kW以上）は2024年（確報）で52工場、47都道府県中34位です。製材品出荷量は31千m³で35位です。"
+    }
+  ]
+}

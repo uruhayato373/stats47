@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "茨城県の父子世帯数は2020年に1,845世帯で、47都道府県中11位と上位です。母子世帯数も1.4万世帯で12位、児童扶養手当の受給者数は2023年度末に1.8万人で12位でした。母子世帯数は1980年の7,272世帯から増えています。生活保護を受ける母子世帯数は2023年度平均で610世帯、21位です。",
+  "faq": [
+    {
+      "question": "茨城県の母子世帯数は全国で何位？",
+      "answer": "茨城県の母子世帯数は2020年に1.4万世帯で、47都道府県中12位です。1980年は7,272世帯でした。"
+    },
+    {
+      "question": "茨城県の父子世帯数は全国で何位？",
+      "answer": "茨城県の父子世帯数は2020年に1,845世帯で、47都道府県中11位です。1980年は1,781世帯でした。"
+    },
+    {
+      "question": "茨城県の児童扶養手当の受給者数は全国で何位？",
+      "answer": "茨城県の児童扶養手当受給者数は2023年度末に1.8万人で、47都道府県中12位です。1975年度は4,456人でした。"
+    },
+    {
+      "question": "茨城県のひとり親の就業割合は全国で何位？",
+      "answer": "2020年の母子世帯の母の就業割合は89.4%で24位、父子世帯の父の就業割合は94.3%で22位です。いずれも労働状態不詳を除いた割合です。"
+    }
+  ]
+}

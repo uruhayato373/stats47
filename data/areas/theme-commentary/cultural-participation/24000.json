@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "三重県の文化芸術への参加で目立つのは、休養・くつろぎ時間と鑑賞活動の差です。2021年の男性の休養・くつろぎ時間は一日あたり124分で47都道府県中5位、有業男性の趣味・娯楽時間は53分で8位でした。一方、美術鑑賞の行動者率は8.4%、クラシック音楽鑑賞の行動者率は2.4%で、ともに42位です。演芸・演劇・舞踊鑑賞の行動者率は5.1%で22位でした。図書館館外貸出冊数は2020年度に718万冊で22位で、2007年度の1,029万冊より少なくなっています。",
+  "faq": [
+    {
+      "question": "三重県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の三重県の美術鑑賞の行動者率は8.4%で、47都道府県中42位です。全国では低いほうです。"
+    },
+    {
+      "question": "三重県のクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の三重県のクラシック音楽鑑賞の行動者率は2.4%で、47都道府県中42位です。美術鑑賞の行動者率と同じ順位で、全国では低いほうに入ります。"
+    },
+    {
+      "question": "三重県の男性の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の三重県の男性の休養・くつろぎ時間は一日あたり124分で、47都道府県中5位です。1981年の75分と比べると、最新の値のほうが長くなっています。"
+    },
+    {
+      "question": "三重県の図書館の貸出冊数はどのくらい？",
+      "answer": "2020年度の三重県の図書館館外貸出冊数は718万冊で、47都道府県中22位です。2007年度は1,029万冊でしたので、最新の値のほうが少なくなっています。"
+    }
+  ]
+}

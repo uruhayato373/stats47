@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "静岡県の要支援・要介護認定者数は2024年度末で19.5万人、介護保険給付費用額は2023年度に3,240億円で、いずれも47都道府県中10位です。介護職員の平均年収も2023年に385万円で10位でした。一方、老人ホーム数は65歳以上人口10万人あたり61所で41位、従事者数は同1,437.8人で39位と、施設側の指標は下位にあります。老人ホーム定員数は65歳以上人口千人あたり33.9人で37位です。",
+  "faq": [
+    {
+      "question": "静岡県の要支援・要介護認定者数は全国で何位？",
+      "answer": "静岡県の要支援・要介護認定者数は2024年度末（2025年3月31日）時点で19.5万人で、47都道府県中10位です。全国の中では多い方に入ります。"
+    },
+    {
+      "question": "静岡県の老人ホーム数は全国で何位？",
+      "answer": "2023年の老人ホーム数は65歳以上人口10万人あたり61所で、47都道府県中41位です。1997年は25.1所でした。定員数は65歳以上人口千人あたり33.9人で37位です。"
+    },
+    {
+      "question": "静岡県の介護職員の平均年収は全国で何位？",
+      "answer": "2023年の介護職員の平均年収は385万円で、47都道府県中10位です。2020年は369万円でした。"
+    },
+    {
+      "question": "静岡県の65歳以上の一人暮らしの割合は全国で何位？",
+      "answer": "2020年の65歳以上の一人暮らしの割合は15.3%で、47都道府県中35位です。1980年は4.5%でした。"
+    }
+  ]
+}

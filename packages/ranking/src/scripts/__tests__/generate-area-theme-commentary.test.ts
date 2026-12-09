@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { decideAreaThemeCommentary, themeCommentaryMetrics } from '../generate-area-theme-commentary';
+import { buildOverviewFactsFromDatabook, decideAreaThemeCommentary, themeCommentaryMetrics } from '../generate-area-theme-commentary';
 
 import type { ThemeCatalog } from '@stats47/data-configs/theme-catalog';
 
@@ -75,5 +75,49 @@ describe('themeCommentaryMetrics', () => {
       { rankingKey: 'a', label: 'A' },
       { rankingKey: 'c', label: 'C' },
     ]);
+  });
+});
+
+describe('buildOverviewFactsFromDatabook (県のトップ)', () => {
+  function metric(rank: number, label: string, category: string, rankDirection: 'desc' | 'asc' = 'desc') {
+    return {
+      value: 12.5,
+      rank,
+      year: '2024年',
+      unit: '％',
+      nationalAvg: 10,
+      highlight: {
+        label,
+        category,
+        source: '社会・人口統計体系',
+        isKakei: false,
+        margin: 1,
+        prominence: 0,
+        polarity: null,
+        published: true,
+        rankedCount: 47,
+        rankDirection,
+      },
+    };
+  }
+
+  it('ページの「特徴」と同じ選定関数で上位・下位を取り、値・年・順位・向きを事実にする (中位は入れない)', () => {
+    const databook = {
+      metrics: {
+        'top-metric': metric(1, '上位の指標', 'population'),
+        'middle-metric': metric(24, '中位の指標', 'economy'),
+        'bottom-metric': metric(47, '下位の指標', 'housing', 'asc'),
+      },
+    } as unknown as Parameters<typeof buildOverviewFactsFromDatabook>[1];
+    const facts = buildOverviewFactsFromDatabook('13000', databook);
+    expect(facts.areaName).toBe('東京都');
+    expect(facts.metrics.map((m) => [m.rankingKey, m.yearName, m.value, m.rank, m.rankOrder])).toEqual([
+      ['top-metric', '2024年', '12.5%', 1, '大きい順'],
+      ['bottom-metric', '2024年', '12.5%', 47, '小さい順'],
+    ]);
+  });
+
+  it('databook が無ければ事実は 0 件 (監査で公開しない)', () => {
+    expect(buildOverviewFactsFromDatabook('13000', null).metrics).toEqual([]);
   });
 });

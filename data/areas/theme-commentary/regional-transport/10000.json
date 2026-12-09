@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "群馬県は自動車への依存度が高い県です。交通・通信支出（二人以上世帯・10〜11月の月平均）は2024年に5.8万円で47都道府県中4位、県庁所在市のガソリン消費量は2025年に年間640.03lで4位、自動車等関係費は年間49.1万円で5位です。二人以上世帯千世帯当たりの自動車所有数量は2014年に1,903台で10位でした。一方、乗合バス通勤・通学者数は2020年に3,540人で40位にとどまります。",
+  "faq": [
+    {
+      "question": "群馬県の自動車所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯当たりの自動車所有数量は、2014年に1,903台で47都道府県中10位です。1979年は1,057台でした。"
+    },
+    {
+      "question": "群馬県のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市・二人以上世帯の年間ガソリン消費量は、2025年に640.03lで47都道府県中4位です。2007年は558.34lでした。"
+    },
+    {
+      "question": "群馬県の乗合バス通勤・通学者数は全国で何位？",
+      "answer": "乗合バスで通勤・通学する人は2020年に3,540人で、47都道府県中40位です。2010年は4,036人でした。"
+    },
+    {
+      "question": "群馬県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "自家用車で通勤・通学する人は2020年に70.3万人で、47都道府県中12位です。2010年は68.1万人でした。鉄道・電車は2.8万人で23位です。"
+    }
+  ]
+}

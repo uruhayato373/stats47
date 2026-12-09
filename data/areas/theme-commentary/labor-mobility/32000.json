@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "島根県の有効求人倍率は2022年度に1.91倍で、47都道府県中2位と全国で2番目に高い水準です。失業率は2020年に2.7%で47位、つまり全国で最も低く、1975年の1.4%から上がっています。就職率（公共職業安定所）は2021年度に8.8%で3位ですが、1975年度の11.9%より低くなりました。テレワーク率は2022年に7.1%で46位、離職率は2022年に3.3%で42位でした。",
+  "faq": [
+    {
+      "question": "島根県の有効求人倍率は全国で何位？",
+      "answer": "島根県の有効求人倍率は2022年度に1.91倍で、47都道府県中2位と全国で2番目に高い水準です。1975年度は0.68倍でした。"
+    },
+    {
+      "question": "島根県の失業率は全国で何位？",
+      "answer": "島根県の失業率は2020年に2.7%で、47都道府県中47位、全国で最も低い値です。1975年は1.4%でした。"
+    },
+    {
+      "question": "島根県のテレワーク率は全国で何位？",
+      "answer": "島根県のテレワーク率は2022年に7.1%で、47都道府県中46位です。全国でも低いほうから2番目にあたります。"
+    },
+    {
+      "question": "島根県の離職率と転職率は全国で何位？",
+      "answer": "島根県の離職率は2022年に3.3%で42位、転職率は3.8%で32位です。離職率は1977年の2.8%から上がっています。"
+    }
+  ]
+}

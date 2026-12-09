@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "香川県は、携帯電話所有数量（二人以上世帯千世帯当たり）が2014年に1,352台で全国3位です。携帯電話通信料（1世帯の年間支出）は2025年に12.8万円で5位、インターネット接続料（1世帯の年間支出）は3.8万円で10位と、通信への支出も上位に入ります。携帯電話契約数は2023年度に人口千人あたり1,157.8契約で12位です。一方、ブロードバンド契約数は2024年度に69.8万契約で37位、公衆電話設置台数は人口千人あたり0.74個で35位です。",
+  "faq": [
+    {
+      "question": "香川県の携帯電話通信料は全国で何位？",
+      "answer": "香川県の携帯電話通信料（1世帯の年間支出）は2025年に12.8万円で、47都道府県中5位です。2000年は3.8万円でした。"
+    },
+    {
+      "question": "香川県の携帯電話所有数量は全国で何位？",
+      "answer": "香川県の携帯電話所有数量は、2014年に二人以上世帯千世帯あたり1,352台で、47都道府県中3位です。1999年は1,073台でした。"
+    },
+    {
+      "question": "香川県のブロードバンド契約数は全国で何位？",
+      "answer": "香川県のブロードバンド契約数（3.9〜4世代携帯電話アクセスを除く）は2024年度に69.8万契約で、47都道府県中37位です。2012年度は25.9万契約でした。"
+    },
+    {
+      "question": "香川県の公衆電話設置台数は全国で何位？",
+      "answer": "香川県の公衆電話設置台数は2024年度に人口千人あたり0.74個で、47都道府県中35位です。1975年度は6.24個でした。"
+    }
+  ]
+}

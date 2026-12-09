@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "新潟県は、男性の野菜摂取量（年齢調整）が2024年10〜11月に309g/日で47都道府県中3位と上位です。歯科健診受診延人員は2023年度に人口千人あたり35.9人で4位、特定健診受診率は2024年度に66.2%で5位でした。特定健診受診者のメタボ該当割合は15.9%で42位です。一方、朝食を抜くことが週3回以上の人の割合は16.2%で36位、就寝前2時間以内の夕食が週3回以上の人の割合は24.85%で34位です。",
+  "faq": [
+    {
+      "question": "新潟県の特定健診受診率は全国で何位？",
+      "answer": "新潟県の特定健診受診率（県別推計対象者が分母）は2024年度に66.2%で、47都道府県中5位です。大きい順で上位に入っています。"
+    },
+    {
+      "question": "新潟県の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の年齢調整した野菜摂取量は、男性が309g/日で47都道府県中3位、女性が275g/日で10位です。男女とも上位に位置しています。"
+    },
+    {
+      "question": "新潟県の歯科健診受診延人員は増えている？",
+      "answer": "歯科健診受診延人員は、人口千人あたり2021年度が35.4人、2023年度が35.9人でした。2023年度の順位は47都道府県中4位です。"
+    },
+    {
+      "question": "新潟県のメタボ該当割合は全国で何位？",
+      "answer": "2024年度の特定健診受診者のメタボ該当割合は15.9%で、47都道府県中42位です。割合が低いほうから数えると上位に近い位置です。"
+    }
+  ]
+}

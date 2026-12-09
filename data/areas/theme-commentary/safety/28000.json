@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "兵庫県の安全では、刑法犯認知件数が2023年に人口千人あたり6.94件で、47都道府県中4位(多い方から数えた順位)でした。1975年の10.64件からは下がっています。検挙率は2023年に38.7%で37位と低い方で、1975年は60.7%でした。交通事故は2024年の発生件数が人口10万人あたり291.4件で7位、負傷者数は343.9人で7位です。一方、交通事故死者数は人口10万人あたり2人で38位でした。火災出火件数は人口10万人あたり28.8件で35位です。",
+  "faq": [
+    {
+      "question": "兵庫県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の兵庫県の刑法犯認知件数は人口千人あたり6.94件で、47都道府県中4位です。多い方から数えた順位です。1975年は10.64件でした。"
+    },
+    {
+      "question": "兵庫県の検挙率は全国で何位？",
+      "answer": "2023年の兵庫県の検挙率は38.7%で、47都道府県中37位です。高い方から数えた順位で、低い方に位置します。1975年は60.7%でした。"
+    },
+    {
+      "question": "兵庫県の交通事故の発生件数と死者数は全国で何位？",
+      "answer": "2024年の交通事故発生件数は人口10万人あたり291.4件で7位です。死者数は人口10万人あたり2人で38位です。1975年の死者数は8.6人でした。"
+    },
+    {
+      "question": "兵庫県の火災の出火件数と死者は全国で何位？",
+      "answer": "2023年の火災出火件数は人口10万人あたり28.8件で、47都道府県中35位です。火災死者は49人で10位です。1975年は出火件数が62.5件、死者が58人でした。"
+    }
+  ]
+}

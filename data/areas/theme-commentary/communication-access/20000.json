@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "長野県の携帯電話契約数は、2023年度に人口千人あたり3,179.3契約で、47都道府県中2位（最も多い側）です。2000年度は437.2契約でした。携帯電話所有数量は2014年に二人以上世帯千世帯あたり1,313台で9位です。一方、携帯電話通信料の1世帯の年間支出は2025年に9.9万円で40位でした。ブロードバンド契約数は2024年度に146万契約で16位、2012年度は57.5万契約でした。",
+  "faq": [
+    {
+      "question": "長野県の携帯電話契約数は全国で何位？",
+      "answer": "2023年度の長野県の携帯電話契約数は人口千人あたり3,179.3契約で、47都道府県中2位です。2000年度は437.2契約でした。"
+    },
+    {
+      "question": "長野県の携帯電話通信料は全国で何位？",
+      "answer": "2025年の長野県の携帯電話通信料は1世帯の年間支出で9.9万円です。47都道府県中40位で、2000年は3.3万円でした。"
+    },
+    {
+      "question": "長野県のブロードバンド契約数は全国で何位？",
+      "answer": "2024年度の長野県のブロードバンド契約数は146万契約で、47都道府県中16位です。2012年度は57.5万契約でした。"
+    },
+    {
+      "question": "長野県の公衆電話の設置台数は全国で何位？",
+      "answer": "2024年度の長野県の公衆電話設置台数は人口千人あたり0.76個で、47都道府県中30位です。1975年度は5.45個でした。"
+    }
+  ]
+}

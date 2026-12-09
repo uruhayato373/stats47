@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "長野県の飲食・生活関連サービスは、全国の中位からやや上位に位置します。映像・音声・文字情報制作業は、企業売上高が339億円で47都道府県中11位、従業者数が2,372人で12位、事業所数が259事業所で13位です。洗濯・理容・美容・浴場業は、事業所数が6,379事業所で14位、従業者数が1.8万人で16位、企業売上高が733億円で17位です。飲食店数は2006年に人口千人あたり5.8店で16位でした。1975年は4.49店でした。",
+  "faq": [
+    {
+      "question": "長野県の飲食店数（人口千人あたり）は全国で何位？",
+      "answer": "2006年の長野県の飲食店数は人口千人あたり5.8店で、47都道府県中16位です。1975年は人口千人あたり4.49店でした。"
+    },
+    {
+      "question": "長野県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の長野県の洗濯・理容・美容・浴場業の事業所数は6,379事業所で、47都道府県中14位です。従業者数は1.8万人で16位です。"
+    },
+    {
+      "question": "長野県の洗濯・理容・美容・浴場業の企業売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の長野県の洗濯・理容・美容・浴場業の企業売上高は733億円で、47都道府県中17位です。企業純付加価値額は281億円で16位です。"
+    },
+    {
+      "question": "長野県の映像・音声・文字情報制作業は全国で何位？",
+      "answer": "2021年の長野県の映像・音声・文字情報制作業は、事業所数が259事業所で13位、従業者数が2,372人で12位です。2020年（2021年調査）の企業売上高は339億円で11位です。"
+    }
+  ]
+}

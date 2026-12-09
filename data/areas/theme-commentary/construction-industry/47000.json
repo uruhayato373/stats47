@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "沖縄県の建設業は、30歳未満の建設業就業者が2020年に6,375人で47都道府県中22位、元請完成工事高が2023年度に7,249億円で23位と、中位よりやや上にあります。従業者数は2021年に4.5万人で27位、許可業者数は2023年度に4,212業者で32位です。一方、建築技術者の推計年収は2023年に522万円で36位でした。元請完成工事高は1975年度の1,805億円から2023年度の7,249億円になっています。",
+  "faq": [
+    {
+      "question": "沖縄県の建設業の元請完成工事高は全国で何位？",
+      "answer": "沖縄県の元請完成工事高は2023年度に7,249億円で、47都道府県中23位です。最初の年である1975年度は1,805億円でした。"
+    },
+    {
+      "question": "沖縄県の建設業の許可業者数は全国で何位？",
+      "answer": "沖縄県の建設業の許可業者数は2023年度に4,212業者で、47都道府県中32位です。2000年度は2,769業者でした。"
+    },
+    {
+      "question": "沖縄県の建設業で働く若い人は全国で何位？",
+      "answer": "沖縄県の30歳未満の建設業就業者は2020年に6,375人で、47都道府県中22位です。55歳以上は1.9万人で31位、女性は7,459人で33位でした。"
+    },
+    {
+      "question": "沖縄県の建築技術者の推計年収は全国で何位？",
+      "answer": "沖縄県の建築技術者の推計年収は2023年に522万円で、47都道府県中36位です。2020年は465万円でした。"
+    }
+  ]
+}

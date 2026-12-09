@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "00000",
+  "basedOn": [
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "current-securities-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "全国の二人以上世帯1世帯当たりの金融資産残高(貯蓄現在高)は、2019年度で1,450万円です。金融負債残高は611万円でした。金融資産の内訳は、預貯金が63.7%、生命保険などが20.1%、有価証券が14.7%です。金融負債では住宅・土地負債が86.1%を占めます。勤労者世帯の平均貯蓄率は、1975年度の14.8%に対し、2024年度は36.2%となっています。",
+  "faq": [
+    {
+      "question": "全国の貯蓄現在高はどれくらい？",
+      "answer": "二人以上世帯1世帯当たりの金融資産残高(貯蓄現在高)は、2019年度で1,450万円です。同じ年度の金融負債残高は611万円でした。"
+    },
+    {
+      "question": "全国の貯蓄の中身は何が多い？",
+      "answer": "2019年度の金融資産のうち、預貯金が占める割合は63.7%で最も大きくなっています。次いで生命保険などが20.1%、有価証券が14.7%です。"
+    },
+    {
+      "question": "全国の平均貯蓄率は上がっている？",
+      "answer": "勤労者世帯の平均貯蓄率は、1975年度の14.8%に対して、2024年度は36.2%です。最初の年の値より、最新の値のほうが高くなっています。"
+    },
+    {
+      "question": "全国の金融負債は何の割合が大きい？",
+      "answer": "2019年度の金融負債残高611万円のうち、住宅・土地負債が占める割合は86.1%です。負債の大部分を住宅・土地のための負債が占めています。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "佐賀県の平均貯蓄率は2024年に27.3%で、47都道府県中45位と低い側です。消費支出（全費目）も2024年に26.8万円で41位にとどまります。実質可処分所得は2024年に51万円で30位、家賃差引後の参考月額は49.3万円で同じく30位です。一方、2025年の可処分所得は53.1万円で21位、勤労者世帯の実収入（1世帯当たり月額）は64.6万円で22位です。",
+  "faq": [
+    {
+      "question": "佐賀県の平均貯蓄率は全国で何位？",
+      "answer": "佐賀県の平均貯蓄率は2024年に27.3%で、47都道府県中45位です。順位の低い側に位置します。1975年は15.1%でした。"
+    },
+    {
+      "question": "佐賀県の可処分所得は全国で何位？",
+      "answer": "佐賀県の可処分所得は2025年に53.1万円で、47都道府県中21位です。1975年は23.4万円でした。"
+    },
+    {
+      "question": "佐賀県の実質可処分所得はどのくらい？",
+      "answer": "佐賀県の実質可処分所得は2024年に51万円で、47都道府県中30位です。2013年は45万円でした。家賃差引後の参考月額は49.3万円で、同じく30位です。"
+    },
+    {
+      "question": "佐賀県の消費支出は全国で何位？",
+      "answer": "佐賀県の消費支出（全費目）は2024年に26.8万円で、47都道府県中41位です。2019年も26.8万円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "大阪府は、有業男性の趣味・娯楽時間が2021年に1日あたり55分で、47都道府県中最も長い1位です。演芸・演劇・舞踊鑑賞の行動者率は8.2%で3位、2020年度の図書館館外貸出冊数は3,985万冊で2位と、上位の指標が目立ちます。絵画・彫刻の制作の行動者率は3.5%で9位です。一方、男性の休養・くつろぎ時間は114分で41位と下位にあります。",
+  "faq": [
+    {
+      "question": "大阪府の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "大阪府の演芸・演劇・舞踊鑑賞の行動者率は2021年に8.2%で、47都道府県中3位です。大きい順で上位に入っています。"
+    },
+    {
+      "question": "大阪府の図書館館外貸出冊数は全国で何位？",
+      "answer": "大阪府の図書館館外貸出冊数は2020年度に3,985万冊で、47都道府県中2位です。2007年度は5,099万冊でした。"
+    },
+    {
+      "question": "大阪府の有業男性の趣味・娯楽時間は全国で何位？",
+      "answer": "大阪府の有業男性の趣味・娯楽時間は2021年に1日あたり55分で、47都道府県中1位、最も長い水準です。1981年は33分でした。"
+    },
+    {
+      "question": "大阪府の男性の休養・くつろぎ時間は全国で何位？",
+      "answer": "大阪府の男性の休養・くつろぎ時間は2021年に1日あたり114分で、47都道府県中41位です。1981年は73分でした。女性は111分で34位です。"
+    }
+  ]
+}

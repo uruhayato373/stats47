@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "茨城県の住宅地の取引価格標本数は2025年中に903件で、47都道府県中12位（上位）です。一方、住宅地の公示価格中央値（100〜300㎡未満）は2025年1月1日時点で31,800円/m²と42位、取引単価中央値は2025年中に32,000円/m²で41位にとどまります。住宅地地価変動率は2024年に0.7%で14位でした。住民1人あたり固定資産税は2022年度に7.3万円で16位です。",
+  "faq": [
+    {
+      "question": "茨城県の住宅地の取引単価は全国で何位？",
+      "answer": "茨城県の住宅地の取引単価中央値（100〜300㎡未満）は2025年中に32,000円/m²で、47都道府県中41位です。公示価格中央値は2025年1月1日時点で31,800円/m²、42位でした。"
+    },
+    {
+      "question": "茨城県の住宅地の取引件数は多い？",
+      "answer": "茨城県の住宅地の取引価格標本数は2025年中に903件で、47都道府県中12位です。全国の中では多い方に入ります。"
+    },
+    {
+      "question": "茨城県の住宅地の地価変動率は？",
+      "answer": "茨城県の住宅地地価変動率は2024年に0.7%で、47都道府県中14位でした。最初の年の1976年は0.4%でした。"
+    },
+    {
+      "question": "茨城県の民営家賃や固定資産税は全国で何位？",
+      "answer": "民営家賃（3.3㎡あたり月額）は2024年に3,961円で29位です。1975年は1,510円でした。住民1人あたり固定資産税は2022年度に7.3万円で16位で、2010年度は6.8万円でした。"
+    }
+  ]
+}

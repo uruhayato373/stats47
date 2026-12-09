@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "高知県の人材流動性・雇用環境では、就業異動率が2022年に6.5%で47都道府県中45位と、全国で低い側にあります。転職率は2022年に3.5%で43位、テレワーク率も2022年に7.6%で43位です。失業率は2020年に4.1%で、高い方から数えて9位と、全国でも高い側にあります。有効求人倍率は2022年度に1.16倍で38位です。1975年度の0.11倍と2022年度の1.16倍を比べると、数値は上がっています。",
+  "faq": [
+    {
+      "question": "高知県の転職率は全国で何位？",
+      "answer": "高知県の転職率は2022年に3.5%で、47都道府県中43位です。1977年は2.2%でした。"
+    },
+    {
+      "question": "高知県の失業率は全国で何位？",
+      "answer": "高知県の失業率は2020年に4.1%で、高い方から数えて47都道府県中9位です。全国でも失業率が高い側にあります。1975年は3.9%でした。"
+    },
+    {
+      "question": "高知県の有効求人倍率は全国で何位？",
+      "answer": "高知県の有効求人倍率は2022年度に1.16倍で、47都道府県中38位です。1975年度は0.11倍でした。"
+    },
+    {
+      "question": "高知県のテレワーク率は全国で何位？",
+      "answer": "高知県のテレワーク率は2022年に7.6%で、47都道府県中43位です。就業異動率は2022年に6.5%で45位でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "和歌山県の転職率は2022年で3.3%、47都道府県中46位で、全国で最も低い水準に近い位置です。テレワーク率も2022年に7.7%で42位、有効求人倍率は2022年度に1.08倍で41位、就業異動率は2022年に6.7%で41位と、いずれも下位にあります。一方、男性の月間平均実労働時間は2024年に178時間で6位と上位です。有効求人倍率は1975年度の0.56倍から1.08倍へ、転職率は1977年の2%から3.3%へ上がりました。",
+  "faq": [
+    {
+      "question": "和歌山県の転職率は全国で何位？",
+      "answer": "和歌山県の転職率は2022年で3.3%で、47都道府県中46位です。1977年は2%でした。全国で最も低い側に位置しています。"
+    },
+    {
+      "question": "和歌山県の有効求人倍率は全国で何位？",
+      "answer": "和歌山県の有効求人倍率は2022年度で1.08倍で、47都道府県中41位です。1975年度は0.56倍でした。"
+    },
+    {
+      "question": "和歌山県のテレワーク率は全国で何位？",
+      "answer": "和歌山県のテレワーク率は2022年で7.7%で、47都道府県中42位です。全国の中では低い側にあたります。"
+    },
+    {
+      "question": "和歌山県の男性の労働時間は全国で何位？",
+      "answer": "和歌山県の男性の月間平均実労働時間は2024年で178時間で、47都道府県中6位です。2020年は180時間でした。全国の中では長い側にあたります。"
+    }
+  ]
+}

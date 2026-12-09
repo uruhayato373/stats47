@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "佐賀県はPM2.5環境基準達成率（一般局）が2024年度に100%で、47都道府県中最も高い1位です。水質面では、2019年度のBOD汚濁負荷量が65,654.4kg/日、COD汚濁負荷量が205,599kg/日で、いずれも全国で最も多い1位となっています。SS汚濁負荷量は34,094.2kg/日で11位です。一方、下水道処理人口普及率は2023年度に64.5%で33位でした。",
+  "faq": [
+    {
+      "question": "佐賀県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "佐賀県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位、最も高い水準です。2022年度も100%でした。達成局数は12局で、総測定局数も12局です。"
+    },
+    {
+      "question": "佐賀県のBOD・COD汚濁負荷量は全国で何位？",
+      "answer": "2019年度の佐賀県のBOD汚濁負荷量は65,654.4kg/日、COD汚濁負荷量は205,599kg/日で、どちらも47都道府県中1位、最も多い値です。2011年度はBODが1,235.5kg/日、CODが3,776kg/日でした。"
+    },
+    {
+      "question": "佐賀県の下水道処理人口普及率は全国で何位？",
+      "answer": "佐賀県の下水道処理人口普及率は2023年度に64.5%で、47都道府県中33位です。全国の中では下位に近い位置にあります。"
+    },
+    {
+      "question": "佐賀県の公害苦情受付件数は全国で何位？",
+      "answer": "佐賀県の公害苦情受付件数は2023年度に人口10万人あたり37.9件で、47都道府県中20位です。1975年度は人口10万人あたり48.7件でした。"
+    }
+  ]
+}

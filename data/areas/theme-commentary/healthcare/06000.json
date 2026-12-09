@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山形県の生活習慣病死亡は日本人人口10万人当たり768.8人で、2023年は47都道府県中6位（最も高い側）です。1975年の526.7人から上がっています。一方、医師数は人口10万人当たり239.6人で35位、一般病院数は人口10万人当たり5.1施設で35位と、下位寄りです。看護師・准看護師数は1,060.2人で27位、病床利用率は75.4%で18位でした。",
+  "faq": [
+    {
+      "question": "山形県の生活習慣病死亡は全国で何位？",
+      "answer": "2023年の山形県の生活習慣病死亡は、日本人人口10万人当たり768.8人で、47都道府県中6位です。1975年は526.7人でした。"
+    },
+    {
+      "question": "山形県の医師数は全国で何位？",
+      "answer": "2022年の山形県の医師数は人口10万人当たり239.6人で、47都道府県中35位です。1975年は85.9人でした。"
+    },
+    {
+      "question": "山形県の1人当たり国民医療費は全国で何位？",
+      "answer": "2022年度の山形県の1人当たり国民医療費は38.1万円で、47都道府県中24位です。1999年度は24万円でした。"
+    },
+    {
+      "question": "山形県の一般病院の平均在院日数は何日？",
+      "answer": "2023年の山形県の一般病院の平均在院日数は21.5日で、47都道府県中33位です。1975年は37.6日でした。"
+    }
+  ]
+}

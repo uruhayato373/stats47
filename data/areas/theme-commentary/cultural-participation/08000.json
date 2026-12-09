@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "茨城県は、有業男性の趣味・娯楽時間が2021年に1日あたり55分で、47都道府県中1位(最も長い)です。男性の休養・くつろぎ時間も124分で5位と上位にあります。絵画・彫刻の制作の行動者率は3.4%で13位、図書館館外貸出冊数は2020年度に1,105万冊で13位です。一方、美術鑑賞の行動者率は8.5%で41位、演芸・演劇・舞踊鑑賞の行動者率は3.8%で40位と下位にあります。",
+  "faq": [
+    {
+      "question": "茨城県の有業男性の趣味・娯楽時間は全国で何位?",
+      "answer": "2021年の茨城県の有業男性の趣味・娯楽時間は、週全体の総平均で1日55分です。47都道府県中1位で、最も長くなっています。1981年は26分でした。"
+    },
+    {
+      "question": "茨城県の美術鑑賞の行動者率は全国で何位?",
+      "answer": "2021年の茨城県の美術鑑賞の行動者率は8.5%で、47都道府県中41位です。演芸・演劇・舞踊鑑賞の行動者率は3.8%で40位となっています。"
+    },
+    {
+      "question": "茨城県の図書館の貸出冊数は全国で何位?",
+      "answer": "2020年度の茨城県の図書館館外貸出冊数は1,105万冊で、47都道府県中13位です。2007年度は1,307万冊でした。"
+    },
+    {
+      "question": "茨城県の男女の休養・くつろぎ時間は全国で何位?",
+      "answer": "2021年の休養・くつろぎ時間は、男性が1日124分で47都道府県中5位、女性が112分で30位です。1981年は男性が94分、女性が97分でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "熊本県の開業率（雇用保険適用事業所）は2024年度に3.7%で、47都道府県中11位と上位です。2022年度の3.9%から並べると、わずかに低くなっています。廃業率は2024年度に3.1%で40位、2022年度は2.8%でした。年度内の新規成立事業所数は2024年度に1,322所で16位、消滅事業所数は1,117所で23位です。2021年の会社・個人経営の企業総数は4.7万企業等で22位でした。",
+  "faq": [
+    {
+      "question": "熊本県の開業率は全国で何位？",
+      "answer": "熊本県の2024年度の開業率（雇用保険適用事業所）は3.7%で、47都道府県中11位です。2022年度は3.9%でした。"
+    },
+    {
+      "question": "熊本県の廃業率は全国で何位？",
+      "answer": "熊本県の2024年度の廃業率（雇用保険適用事業所）は3.1%で、47都道府県中40位です。2022年度は2.8%でした。"
+    },
+    {
+      "question": "熊本県の新規成立事業所数と消滅事業所数は？",
+      "answer": "2024年度の年度内の新規成立事業所数は1,322所で16位、消滅事業所数は1,117所で23位です。2022年度は新規成立が1,359所、消滅が966所でした。"
+    },
+    {
+      "question": "熊本県の企業数は全国で何位？",
+      "answer": "2021年の会社・個人経営の企業総数は4.7万企業等で、47都道府県中22位です。常用雇用者0〜4人の企業数は3.6万企業等で23位でした。"
+    }
+  ]
+}

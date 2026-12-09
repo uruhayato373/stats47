@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "宮城県のJR貨物発送量は2023年度に1,275,026トンで、47都道府県中7位と上位にあります。2005年度は1,814,945トンでした。トラック事業者は2023年度に1,263者で14位、航空貨物輸送量は506,349kgで21位です。一方、面積あたりの主要道路実延長は0.49kmで36位と下位にあります。海上出入貨物は2023年に39,442,926トンで、集計のある39都道府県中20位でした。",
+  "faq": [
+    {
+      "question": "宮城県のJR貨物発送量は全国で何位？",
+      "answer": "宮城県のJR貨物発送量は2023年度に1,275,026トンで、47都道府県中7位です。2005年度は1,814,945トンでした。"
+    },
+    {
+      "question": "宮城県のトラック事業者数は全国で何位？",
+      "answer": "宮城県のトラック事業者は2023年度に1,263者で、47都道府県中14位です。1975年度は449者でした。"
+    },
+    {
+      "question": "宮城県の海上出入貨物は全国で何位？",
+      "answer": "宮城県の海上出入貨物は2023年に39,442,926トンで、集計のある39都道府県中20位です。2005年は44,356,956トンでした。"
+    },
+    {
+      "question": "宮城県の航空貨物輸送量は全国で何位？",
+      "answer": "宮城県の航空貨物輸送量は2023年度に506,349kgで、47都道府県中21位です。1985年度は2,218,208kgでした。"
+    }
+  ]
+}

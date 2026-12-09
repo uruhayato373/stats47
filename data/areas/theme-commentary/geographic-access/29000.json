@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "奈良県は、他市区町村への通勤者比率が2020年に55.2%で、47都道府県中5位と上位にあります。1975年は41%でした。一方、バス事業者数は2013年度に47社で46位、自家用車通勤・通学者数は2020年に24.4万人で43位と、下位に位置します。バス事業者数は1975年度の5社から47社になりました。空港数は2007年時点で0か所で、38位です。",
+  "faq": [
+    {
+      "question": "奈良県の他市区町村への通勤者比率は全国で何位？",
+      "answer": "奈良県の他市区町村への通勤者比率は2020年に55.2%で、47都道府県中5位です。最も高い側に入ります。1975年は41%でした。"
+    },
+    {
+      "question": "奈良県のバス事業者数は全国で何位？",
+      "answer": "奈良県のバス事業者数は2013年度に47社で、47都道府県中46位です。最も少ない側に近い順位です。1975年度は5社でした。"
+    },
+    {
+      "question": "奈良県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "奈良県の自家用車通勤・通学者数は2020年に24.4万人で、47都道府県中43位です。2010年は23.3万人でした。"
+    },
+    {
+      "question": "奈良県の鉄道駅数と道の駅数は全国で何位？",
+      "answer": "奈良県の鉄道駅数は2024年に143駅で47都道府県中31位です。道の駅数は2026年に18か所で、47都道府県中32位です。"
+    }
+  ]
+}

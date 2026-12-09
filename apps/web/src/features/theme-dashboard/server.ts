@@ -17,6 +17,9 @@ export { loadThemeData } from "./lib/load-theme-data";
 export { areaThemeDescription, getAreaThemeHighlights } from "./lib/area-theme-highlights";
 // 県のページの解説 (AREA-THEME-COMMENTARY-01)
 export { readAreaThemeCommentary } from "./lib/read-area-theme-commentary";
+// 県のトップ (/areas/<県>) も同じ解説の部品と FAQPage の組み立てを使う
+export { AreaThemeCommentarySection } from "./components/AreaThemeCommentarySection";
+export { buildFaqStructuredData } from "./lib/theme-seo";
 // 指標 → それを使う公開テーマ (ランキング・ブログ・エリアからの回遊)
 export { listRelatedThemesForRankingKeys, type RelatedThemeLink } from "./lib/related-themes-by-metric";
 export {

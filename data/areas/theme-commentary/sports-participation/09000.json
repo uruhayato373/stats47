@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "栃木県の小学5年男子の体力合計点は2025年度に52.55点で、47都道府県中38位と下位です。一方、小学5年女子の体力合計点は54.37点で20位でした。中学校体育館設置箇所数は2024年10月1日現在155箇所で21位、小学校体育館設置箇所数は325箇所で22位です。スポーツ年間行動者率（10歳以上）は2021年に62.6%で30位で、1996年の75.4%から下がっています。",
+  "faq": [
+    {
+      "question": "栃木県のスポーツ年間行動者率は全国で何位？",
+      "answer": "栃木県の10歳以上のスポーツ年間行動者率は2021年に62.6%で、47都道府県中30位です。1996年は75.4%でした。"
+    },
+    {
+      "question": "栃木県の社会体育施設数は全国で何位？",
+      "answer": "栃木県の社会体育施設数は2021年に人口100万人当たり484.6施設で、47都道府県中28位です。1978年は189.9施設でした。"
+    },
+    {
+      "question": "栃木県の20〜64歳の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の年齢調整した歩数は、男性が1日8,219歩で24位、女性が1日6,813歩で29位です。いずれも47都道府県中の順位です。"
+    },
+    {
+      "question": "栃木県の小学5年生の体力合計点は全国で何位？",
+      "answer": "2025年度の小学5年男子の体力合計点は52.55点で、47都道府県中38位です。小学5年女子は54.37点で20位でした。"
+    }
+  ]
+}

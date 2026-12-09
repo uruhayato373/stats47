@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岐阜県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。公害苦情受付件数は2023年度に人口10万人当たり51.3件で、7位にあたり、多い方から数えて上位です。一方、COD汚濁負荷量は2019年度に7,163.9kg/日、SS汚濁負荷量は3,194.4kg/日で、いずれも38位でした。COD汚濁負荷量は2011年度の18,386kg/日から、SS汚濁負荷量は2011年度の7,429.1kg/日から、それぞれ2019年度の値になっています。",
+  "faq": [
+    {
+      "question": "岐阜県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "岐阜県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。2024年度の達成局数は17局、総測定局数は18局です。"
+    },
+    {
+      "question": "岐阜県の公害苦情受付件数は全国で何位？",
+      "answer": "岐阜県の公害苦情受付件数は2023年度に人口10万人当たり51.3件で、47都道府県中7位です。1975年度は77件でした。"
+    },
+    {
+      "question": "岐阜県のCODやSSの汚濁負荷量は全国で何位？",
+      "answer": "2019年度のCOD汚濁負荷量は7,163.9kg/日、SS汚濁負荷量は3,194.4kg/日で、どちらも47都道府県中38位です。BOD汚濁負荷量は3,917kg/日で25位でした。"
+    },
+    {
+      "question": "岐阜県の下水道処理人口普及率は何％で、全国何位？",
+      "answer": "岐阜県の下水道処理人口普及率は2023年度に78.2%で、47都道府県中19位です。"
+    }
+  ]
+}

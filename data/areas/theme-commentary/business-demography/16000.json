@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "富山県の2024年度の開業率（雇用保険適用事業所）は2.8%で、47都道府県中34位でした。廃業率は3.2%で37位です。年度内の消滅事業所数は632所で39位、新規成立事業所数は558所で38位となっています。開業率は2022年度の2.9%から2.8%へ、廃業率は2022年度の2.7%から3.2%へ変わりました。2021年の会社・個人経営の企業総数は3.1万企業等で37位です。",
+  "faq": [
+    {
+      "question": "富山県の開業率は全国で何位？",
+      "answer": "富山県の2024年度の開業率（雇用保険適用事業所）は2.8%で、47都道府県中34位です。2022年度は2.9%でした。"
+    },
+    {
+      "question": "富山県の廃業率は全国で何位？",
+      "answer": "富山県の2024年度の廃業率（雇用保険適用事業所）は3.2%で、47都道府県中37位です。2022年度の2.7%から3.2%になりました。"
+    },
+    {
+      "question": "富山県の新規成立事業所数と消滅事業所数は？",
+      "answer": "2024年度の年度内の新規成立事業所数は558所で38位、消滅事業所数は632所で39位です。2022年度は新規成立が586所、消滅が534所でした。"
+    },
+    {
+      "question": "富山県の企業数と従業者数は全国で何位？",
+      "answer": "2021年の会社・個人経営の企業総数は3.1万企業等で37位、従業者総数は35.8万人で29位です。常用雇用者0〜4人の企業数は2.3万企業等で37位です。"
+    }
+  ]
+}

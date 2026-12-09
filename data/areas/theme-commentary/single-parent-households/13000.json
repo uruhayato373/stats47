@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "東京都の母子世帯数は2020年に5.3万世帯で、47都道府県中1位（最も多い）です。父子世帯数も5,981世帯で1位です。生活保護を受ける母子世帯数は2023年度に7,454世帯で2位、児童扶養手当受給者数は2023年度末に6万人で2位でした。一方、母子世帯の母の就業割合は2020年に86.1%で42位と低い側にあり、父子世帯の父の就業割合は93.8%で34位でした。",
+  "faq": [
+    {
+      "question": "東京都の母子世帯数は全国で何位？",
+      "answer": "東京都の母子世帯数は2020年に5.3万世帯で、47都道府県中1位（最も多い）です。1980年は4.7万世帯でした。"
+    },
+    {
+      "question": "東京都の母子世帯の母の就業割合は全国で何位？",
+      "answer": "東京都の母子世帯の母の就業割合（労働状態不詳を除く）は2020年に86.1%で、47都道府県中42位です。全国の中では低い側に位置します。"
+    },
+    {
+      "question": "東京都の生活保護を受ける母子世帯数は全国で何位？",
+      "answer": "東京都の生活保護を受ける母子世帯数（年度平均）は2023年度に7,454世帯で、47都道府県中2位です。1975年度は6,903世帯でした。"
+    },
+    {
+      "question": "東京都の児童扶養手当受給者数は全国で何位？",
+      "answer": "東京都の児童扶養手当受給者数（年度末）は2023年度に6万人で、47都道府県中2位です。1975年度は2.4万人でした。"
+    }
+  ]
+}

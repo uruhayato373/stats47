@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "熊本県は、2024年（確報）のひのきの素材生産量が261千m³で全国2位と、特に上位です。すぎの素材生産量は636千m³で5位、素材生産量全体は920千m³で6位でした。製材品出荷量は404千m³で5位、製材工場数（7.5kW以上）は122工場で6位です。森林面積は2019年に457,635haで18位、1980年は455,993haでした。",
+  "faq": [
+    {
+      "question": "熊本県の素材生産量は全国で何位？",
+      "answer": "熊本県の2024年（確報）の素材生産量は920千m³で、47都道府県中6位です。すぎは636千m³で5位、ひのきは261千m³で2位です。"
+    },
+    {
+      "question": "熊本県の製材品出荷量は全国で何位？",
+      "answer": "熊本県の2024年（確報）の製材品出荷量は404千m³で、47都道府県中5位です。製材工場数（7.5kW以上）は122工場で6位です。"
+    },
+    {
+      "question": "熊本県の森林面積は全国で何位？",
+      "answer": "熊本県の2019年の森林面積は457,635haで、47都道府県中18位です。1980年は455,993haでした。林野面積割合は2019年に61.8%で31位です。"
+    },
+    {
+      "question": "熊本県の林道延長は全国で何位？",
+      "answer": "熊本県の2022年度の林道延長は3,107kmで、47都道府県中13位です。1980年度は1,733kmでした。"
+    }
+  ]
+}

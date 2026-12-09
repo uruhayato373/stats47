@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "岐阜県の物価を全国を100とした指数で見ると、2025年の住居は83.4で47都道府県中44位と低い水準です。総合は97.2で44位、家賃除く総合は97.7で43位、食料は97.5で40位でした。光熱・水道は99.1で36位です。住居は2013年の82.3から83.4へ、光熱・水道は2013年の93から99.1へ上がりました。総合は2013年の97から97.2への変化です。",
+  "faq": [
+    {
+      "question": "岐阜県の物価（総合）は全国で何位？",
+      "answer": "2025年の岐阜県の総合は、全国を100として97.2で、47都道府県中44位です。2013年は97でした。全国の水準よりやや低い位置にあります。"
+    },
+    {
+      "question": "岐阜県の住居の物価は全国で何位？",
+      "answer": "2025年の岐阜県の住居は、全国を100として83.4で、47都道府県中44位です。2013年の82.3から83.4へ変わりました。"
+    },
+    {
+      "question": "岐阜県の食料の物価は全国で何位？",
+      "answer": "2025年の岐阜県の食料は、全国を100として97.5で、47都道府県中40位です。2013年は97.8でした。"
+    },
+    {
+      "question": "岐阜県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の岐阜県の光熱・水道は、全国を100として99.1で、47都道府県中36位です。2013年の93から99.1へ上がりました。"
+    }
+  ]
+}

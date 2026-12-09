@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "北海道は、道の駅数が128か所（2026年）、空港数が15か所（2007年）でいずれも47都道府県中1位で、最も多い県です。自家用車通勤・通学者数は125万人（2020年）で2位、バス事業者数は338社（2013年度）で3位です。鉄道駅数は459駅（2024年）で4位です。自家用車通勤・通学者数は2010年の128万人から2020年に125万人となりました。",
+  "faq": [
+    {
+      "question": "北海道の道の駅数は全国で何位？",
+      "answer": "北海道の道の駅数は2026年時点で128か所です。47都道府県中1位で、全国で最も多くなっています。"
+    },
+    {
+      "question": "北海道の鉄道駅数は全国で何位？",
+      "answer": "北海道の鉄道駅数は2024年時点で459駅です。47都道府県中4位で、全国でも多い部類に入ります。"
+    },
+    {
+      "question": "北海道のバス事業者数は全国で何位？",
+      "answer": "北海道のバス事業者数は2013年度時点で338社で、47都道府県中3位です。1975年度は97社でした。"
+    },
+    {
+      "question": "北海道の乗合バス通勤・通学者数は何人？",
+      "answer": "北海道の乗合バス通勤・通学者数は2020年に9.3万人で、47都道府県中4位です。2010年は11.7万人でした。"
+    }
+  ]
+}

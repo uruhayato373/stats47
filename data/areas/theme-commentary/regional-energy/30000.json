@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "和歌山県の1人当たり最終エネルギー消費量は2022年度に186.76GJで、47都道府県中4位と、最も高い水準の一つです。2007年度は214.87GJでした。一方、家庭部門の最終エネルギー消費量は2023年度（暫定値）に11,440.26TJで41位、業務他部門は12,532.65TJで40位と少なめです。電力需要量は2023年度に5,720,611MWhで44位でした。産業部門は111,276.62TJで16位です。",
+  "faq": [
+    {
+      "question": "和歌山県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "和歌山県の1人当たり最終エネルギー消費量は2022年度に186.76GJで、47都道府県中4位です。2007年度は214.87GJでした。"
+    },
+    {
+      "question": "和歌山県の電力需要量は全国で何位？",
+      "answer": "和歌山県の電力需要量は2023年度に5,720,611MWhで、47都道府県中44位です。2016年度は6,220,506MWhでした。"
+    },
+    {
+      "question": "和歌山県の最終エネルギー消費量は何位で、以前と比べてどうなった？",
+      "answer": "和歌山県の最終エネルギー消費量は2022年度に172,658TJで、47都道府県中26位です。2007年度は219,388TJでした。"
+    },
+    {
+      "question": "和歌山県の家庭部門のエネルギー消費量は全国で何位？",
+      "answer": "和歌山県の家庭部門の最終エネルギー消費量は2023年度（暫定値）に11,440.26TJで、47都道府県中41位です。家庭乗用車は7,328.17TJで40位でした。"
+    }
+  ]
+}

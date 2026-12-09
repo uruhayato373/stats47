@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "宮崎県の食卓と家計の支出では、米の支出額が2025年に5万円で47都道府県中3位と、最も高い水準の一つです。エンゲル係数も33.3%で3位で、2007年の24.5%から上がっています。一方、消費支出総額は323万円で45位、外食の支出額は15.4万円で42位、菓子類の支出額は10.3万円で42位と低い順位です。食料費は2025年に108万円で29位で、2000年の77.3万円から増えています。",
+  "faq": [
+    {
+      "question": "宮崎県のエンゲル係数は全国で何位？",
+      "answer": "宮崎県のエンゲル係数は2025年に33.3%で、47都道府県中3位です。2007年は24.5%でした。全国でも高い水準にあります。"
+    },
+    {
+      "question": "宮崎県の米の支出額は全国で何位？",
+      "answer": "宮崎県の米の支出額は2025年に5万円で、47都道府県中3位です。2000年の3.1万円から増えています。"
+    },
+    {
+      "question": "宮崎県の外食の支出額は全国で何位？",
+      "answer": "宮崎県の外食の支出額は2025年に15.4万円で、47都道府県中42位です。2000年は14.8万円でした。順位は低い方です。"
+    },
+    {
+      "question": "宮崎県の消費支出総額は全国で何位？",
+      "answer": "宮崎県の消費支出総額は2025年に323万円で、47都道府県中45位です。2000年の346万円と比べると、値は下がっています。"
+    }
+  ]
+}

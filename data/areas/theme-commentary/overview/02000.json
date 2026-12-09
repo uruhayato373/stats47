@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "average-relative-humidity",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "employee-ratio-10-29-employee-establishments-private",
+      "yearCode": "2021年"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "life-expectancy-0-female",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "male-scheduled-earnings",
+      "yearCode": "2022年"
+    },
+    {
+      "rankingKey": "average-temperature",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "museum-count-per-million",
+      "yearCode": "2021年"
+    }
+  ],
+  "summary": "青森県は、認定こども園数が0～5歳人口10万人当たり687.1園（2024年）で47都道府県中1位、年平均相対湿度も77%（2024年）で1位です。10〜29人事業所の従業者割合は29.87%（2021年）で1位でした。一方、女性の平均寿命は86.33年（2020年）、男性の所定内給与額は月額26.7万円（2022年）で、いずれも47位です。完全失業率は4.6%（2020年）で2位となっています。",
+  "faq": [
+    {
+      "question": "青森県の認定こども園数は全国で何位？",
+      "answer": "青森県の認定こども園数は、0～5歳人口10万人当たり687.1園（2024年）で、47都道府県中1位です。全国で最も多い水準にあります。"
+    },
+    {
+      "question": "青森県の女性の平均寿命は全国で何位？",
+      "answer": "青森県の女性の平均寿命（0歳時点の平均余命）は86.33年（2020年）で、47都道府県中47位です。全国で最も短い順位になっています。"
+    },
+    {
+      "question": "青森県の男性の所定内給与額は全国で何位？",
+      "answer": "青森県の男性の所定内給与額は月額26.7万円（2022年）で、47都道府県中47位です。全国で最も低い順位です。"
+    },
+    {
+      "question": "青森県の完全失業率は全国で何位？",
+      "answer": "青森県の完全失業率（総数）は4.6%（2020年）で、47都道府県中2位です。全国で2番目に高い値です。"
+    }
+  ]
+}

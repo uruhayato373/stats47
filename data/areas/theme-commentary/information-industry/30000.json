@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "和歌山県の情報通信業は、従業者数が2021年に2,870人で47都道府県中46位と、全国で最も少ない側にあります。2023年の情報通信業の平均年収も418万円で46位です。従業者特化係数は2021年6月1日現在0.22倍で43位、事業所数は2021年に268事業所で42位でした。一方、ソフトウェア作成者の平均年収は2023年に549万円で12位と上位に入ります。2020年の478万円から2023年には549万円になりました。",
+  "faq": [
+    {
+      "question": "和歌山県の情報通信業の事業所数は全国で何位？",
+      "answer": "2021年の和歌山県の情報通信業の事業所数は268事業所で、47都道府県中42位です。2011年は267事業所でした。"
+    },
+    {
+      "question": "和歌山県の情報通信業の従業者数は全国で何位？",
+      "answer": "2021年の従業者数は2,870人で、47都道府県中46位と全国で最も少ない側です。2011年の3,291人から、2021年には2,870人になりました。"
+    },
+    {
+      "question": "和歌山県の情報通信業の平均年収は全国で何位？",
+      "answer": "2023年の情報通信業の平均年収は418万円で、47都道府県中46位です。2020年は497万円でした。"
+    },
+    {
+      "question": "和歌山県のソフトウェア作成者の平均年収は全国で何位？",
+      "answer": "2023年のソフトウェア作成者の平均年収は549万円で、47都道府県中12位です。2020年は478万円でした。"
+    }
+  ]
+}

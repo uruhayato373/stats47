@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "和歌山県の地滑りの特別警戒区域数は0区域で、順位は47都道府県中2位です。急傾斜地崩壊の特別警戒区域数は1.6万区域で8位、土砂災害警戒区域数は2.2万区域で9位、土砂災害特別警戒区域数は2万区域で9位となっています。土石流の特別警戒区域数は4,774区域で13位です。いずれも2026年6月30日時点の値で、急傾斜地崩壊に関する区域が上位に並んでいます。",
+  "faq": [
+    {
+      "question": "和歌山県の土砂災害警戒区域数は全国で何位？",
+      "answer": "和歌山県の土砂災害警戒区域数は2.2万区域で、47都道府県中9位です。土砂災害特別警戒区域数は2万区域で、こちらも9位です。2026年6月30日時点の値です。"
+    },
+    {
+      "question": "和歌山県の急傾斜地崩壊の警戒区域数は全国で何位？",
+      "answer": "和歌山県の急傾斜地崩壊の警戒区域数は1.6万区域で、47都道府県中9位です。特別警戒区域数も1.6万区域で、8位となっています。2026年6月30日時点の値です。"
+    },
+    {
+      "question": "和歌山県の土石流の警戒区域数は全国で何位？",
+      "answer": "和歌山県の土石流の警戒区域数は5,543区域で、47都道府県中17位です。特別警戒区域数は4,774区域で13位です。2026年6月30日時点の値です。"
+    },
+    {
+      "question": "和歌山県の地滑りの警戒区域数は全国で何位？",
+      "answer": "和歌山県の地滑りの警戒区域数は567区域で、47都道府県中10位です。特別警戒区域数は0区域で、2位です。2026年6月30日時点の値です。"
+    }
+  ]
+}

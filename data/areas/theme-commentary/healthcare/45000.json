@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮崎県の医療・健康では、人口10万人当たりの一般病院数が2023年に10.7施設で47都道府県中5位、看護師・准看護師数が2022年に1,453.6人で7位と、上位に入る指標があります。一般病院の平均在院日数は2023年に25.1日で9位、1975年の57.3日から短くなりました。生活習慣病死亡は日本人人口10万人当たり747.7人で11位です。一方、病床利用率は2023年に72%で35位となっています。",
+  "faq": [
+    {
+      "question": "宮崎県の一般病院数は全国で何位？",
+      "answer": "宮崎県の人口10万人当たりの一般病院数は、2023年に10.7施設で47都道府県中5位です。1975年は12.8施設でした。"
+    },
+    {
+      "question": "宮崎県の看護師・准看護師数は全国で何位？",
+      "answer": "2022年の宮崎県の看護師・准看護師数は人口10万人当たり1,453.6人で、47都道府県中7位です。1975年は441.6人でした。"
+    },
+    {
+      "question": "宮崎県の医師数は全国で何位？",
+      "answer": "2022年の宮崎県の医師数は人口10万人当たり260.8人で、47都道府県中26位です。1975年は86.4人でした。"
+    },
+    {
+      "question": "宮崎県の病床利用率は全国で何位？",
+      "answer": "宮崎県の病床利用率は2023年に72%で、47都道府県中35位です。1975年は78.7%でした。"
+    }
+  ]
+}

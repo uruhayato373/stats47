@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮城県の業務他部門の最終エネルギー消費量は2023年度（暫定値）で32,912.49TJで、47都道府県中14位です。家庭部門は29,277.86TJで16位、産業部門は110,153.74TJで17位となっています。最終エネルギー消費量全体は2022年度に227,351TJで19位で、2007年度の278,676TJから減っています。1人当たりでは2022年度に100.71GJで27位、2007年度は118.41GJでした。",
+  "faq": [
+    {
+      "question": "宮城県の最終エネルギー消費量は全国で何位？",
+      "answer": "宮城県の2022年度の最終エネルギー消費量は227,351TJで、47都道府県中19位です。2007年度は278,676TJでした。"
+    },
+    {
+      "question": "宮城県の部門別のエネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）で、業務他部門は32,912.49TJで14位、家庭部門は29,277.86TJで16位、産業部門は110,153.74TJで17位です。"
+    },
+    {
+      "question": "宮城県の1人当たりエネルギー消費量はどのくらい？",
+      "answer": "宮城県の2022年度の1人当たり最終エネルギー消費量は100.71GJで、47都道府県中27位です。2007年度は118.41GJでした。"
+    },
+    {
+      "question": "宮城県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "宮城県の2023年の太陽光発電機のある住宅率は6.1%で、47都道府県中28位です。"
+    }
+  ]
+}

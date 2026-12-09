@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "大阪府の女性労働力人口比率は2020年に43.9%で、47都道府県中47位と最も低い水準です。都道府県の管理職に占める女性の割合は10.2%で44位、男性労働力人口比率は57.5%で45位でした。一方、女性パートタイム時給は2024年に1,431円で7位、都道府県議会議員に占める女性の割合は16.7%で13位と上位です。男女間賃金比（女性／男性）は2022年に76.1%で27位で、2021年の75.1%から数字が上がっています。",
+  "faq": [
+    {
+      "question": "大阪府の女性労働力人口比率は全国で何位？",
+      "answer": "2020年の大阪府の女性労働力人口比率は43.9%で、47都道府県中47位と最も低くなっています。1975年は39.4%でした。"
+    },
+    {
+      "question": "大阪府の女性パートタイム時給は全国で何位？",
+      "answer": "2024年の大阪府の女性パートタイム時給は1,431円で、47都道府県中7位です。2020年は1,448円でした。"
+    },
+    {
+      "question": "大阪府の男女間賃金比は全国で何位？",
+      "answer": "2022年の大阪府の男女間賃金比（女性／男性）は76.1%で、47都道府県中27位です。2021年は75.1%でした。"
+    },
+    {
+      "question": "大阪府の都道府県議会議員に占める女性の割合は全国で何位？",
+      "answer": "2024年12月31日現在、大阪府の都道府県議会議員に占める女性の割合は16.7%で、47都道府県中13位です。"
+    }
+  ]
+}

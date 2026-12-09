@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "長野県の65歳以上の一人暮らしの割合は2020年に14.9%で、47都道府県中40位（最も低い側）です。1980年は5.3%でした。要支援・要介護認定者数は2024年度末に11.5万人で18位、介護保険給付費用額は2023年度に2,001億円で15位と、中位よりやや上にあります。給付費用額は2000年度の712億円から増えました。一方、老人ホーム定員数は65歳以上人口千人あたり35人で34位、介護職員の平均年収は2023年に340万円で34位です。",
+  "faq": [
+    {
+      "question": "長野県の要支援・要介護認定者数は全国で何位？",
+      "answer": "長野県の要支援・要介護認定者数は、2024年度末（2025年3月31日）時点で11.5万人です。47都道府県中18位で、多い順では中位よりやや上にあたります。"
+    },
+    {
+      "question": "長野県の介護保険給付費用額は全国で何位？",
+      "answer": "長野県の介護保険給付費用額は2023年度に2,001億円で、47都道府県中15位です。2000年度は712億円で、最初の年と比べて大きくなっています。"
+    },
+    {
+      "question": "長野県の老人ホームの定員数は全国で何位？",
+      "answer": "長野県の老人ホーム定員数は、2023年に65歳以上人口千人あたり35人で、47都道府県中34位です。2000年は19人でした。老人ホーム数は65歳以上人口10万人あたり76.3所で29位です。"
+    },
+    {
+      "question": "長野県の介護職員の平均年収は全国で何位？",
+      "answer": "長野県の介護職員の平均年収は2023年に340万円で、47都道府県中34位です。2020年は349万円でした。"
+    }
+  ]
+}

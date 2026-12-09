@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "佐賀県で順位が目立つのは学校体育館の数で、小学校体育館設置箇所数は139箇所で47都道府県中45位、中学校体育館設置箇所数は77箇所で42位と、いずれも少ない側です。一方、社会体育施設数は人口100万人当たり609.2施設で17位と上位に入ります。スポーツ年間行動者率（10歳以上）は2021年に62.8%で29位で、1996年の70.6%より低くなっています。男性の歩数（20〜64歳・年齢調整）は1日8,116歩で30位です。",
+  "faq": [
+    {
+      "question": "佐賀県の小学校体育館設置箇所数は全国で何位？",
+      "answer": "2024年10月1日現在、佐賀県の小学校体育館設置箇所数は139箇所で、47都道府県中45位です。全国で最も少ない側にあたります。中学校体育館は77箇所で42位です。"
+    },
+    {
+      "question": "佐賀県の社会体育施設数は全国で何位？",
+      "answer": "2021年の佐賀県の社会体育施設数は人口100万人当たり609.2施設で、47都道府県中17位です。1978年は178.1施設でした。"
+    },
+    {
+      "question": "佐賀県のスポーツ年間行動者率は全国で何位？",
+      "answer": "2021年の佐賀県のスポーツ年間行動者率（10歳以上）は62.8%で、47都道府県中29位です。最初の年である1996年は70.6%でした。"
+    },
+    {
+      "question": "佐賀県の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査で、20〜64歳の年齢調整後の歩数は、男性が1日8,116歩で47都道府県中30位、女性が1日6,936歩で24位です。"
+    }
+  ]
+}

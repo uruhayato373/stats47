@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "愛知県の空き家率は2023年に11.8%で、47都道府県中43位と低い側に位置します。持ち家率も59.6%で41位です。一方、世帯数は2020年に324万世帯で4位と多く、1975年の162万世帯から増えています。DID人口密度はDID面積1km²当たり6,156.7人で10位です。単独世帯割合は2020年に36.35%で14位となり、1980年の12.76%と比べて高くなっています。",
+  "faq": [
+    {
+      "question": "愛知県の空き家率は全国で何位？",
+      "answer": "愛知県の空き家率は2023年に11.8%で、47都道府県中43位です。1978年は9.1%でした。"
+    },
+    {
+      "question": "愛知県の持ち家率は全国で何位？",
+      "answer": "愛知県の持ち家率は2023年に59.6%で、47都道府県中41位です。1978年は57.3%でした。"
+    },
+    {
+      "question": "愛知県の世帯数は全国で何位？",
+      "answer": "愛知県の世帯数は2020年に324万世帯で、47都道府県中4位です。1975年は162万世帯でした。"
+    },
+    {
+      "question": "愛知県の単独世帯割合は全国で何位？",
+      "answer": "愛知県の単独世帯割合は2020年に36.35%で、47都道府県中14位です。1980年は12.76%でした。"
+    }
+  ]
+}

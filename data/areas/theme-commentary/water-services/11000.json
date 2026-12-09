@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "埼玉県の水道管路の総延長は29,949.07kmで、47都道府県中3位です。年度内に更新した水道管路延長は209.2kmで5位、法定耐用年数を経過した水道管路延長は7,295.32kmで7位です。水道管路の更新率は0.7%で8位、経年化率は24.36%で29位でした。上水道給水人口比率は99.1%で9位です。いずれも2024年度（2025年3月31日末）の値で、給水人口比率のみ2023年度の値です。",
+  "faq": [
+    {
+      "question": "埼玉県の水道管路の経年化率は全国で何位？",
+      "answer": "埼玉県の水道管路の経年化率は24.36%で、47都道府県中29位です。2024年度（2025年3月31日末）の値です。"
+    },
+    {
+      "question": "埼玉県の水道管路の更新率は全国で何位？",
+      "answer": "埼玉県の水道管路の更新率は0.7%で、47都道府県中8位です。年度内に更新した水道管路延長は209.2kmで5位でした。2024年度（2025年3月31日末）の値です。"
+    },
+    {
+      "question": "埼玉県の水道管路の総延長は全国で何位？",
+      "answer": "埼玉県の水道管路の総延長は29,949.07kmで、47都道府県中3位です。そのうち法定耐用年数を経過した水道管路延長は7,295.32kmで、7位です。"
+    },
+    {
+      "question": "埼玉県の上水道給水人口比率はどのくらい？",
+      "answer": "埼玉県の上水道給水人口比率は2023年度で99.1%、47都道府県中9位です。2012年度は98.9%でした。下水道処理人口普及率は83.6%で14位です。"
+    }
+  ]
+}

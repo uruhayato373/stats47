@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "愛媛県の安全では、2024年の交通事故死者数が人口10万人あたり4.1人で、47都道府県中2位（最も多い側）と目立ちます。1975年は11.3人でした。一方、交通事故発生件数は人口10万人あたり162.5件で35位、負傷者数は人口10万人あたり178人で38位と、少ない側にあります。刑法犯認知件数は2023年に人口千人あたり5.27件で16位、検挙率は49.4%で16位です。刑法犯認知件数は1975年の10.67件から減っています。",
+  "faq": [
+    {
+      "question": "愛媛県の交通事故死者数は全国で何位？",
+      "answer": "2024年の愛媛県の交通事故死者数は人口10万人あたり4.1人で、47都道府県中2位です。多い順に並べた順位で、全国でも多い側にあたります。1975年は11.3人でした。"
+    },
+    {
+      "question": "愛媛県の交通事故発生件数や負傷者数は全国で何位？",
+      "answer": "2024年の交通事故発生件数は人口10万人あたり162.5件で35位、負傷者数は人口10万人あたり178人で38位です。いずれも多い順の順位で、全国では少ない側です。"
+    },
+    {
+      "question": "愛媛県の刑法犯認知件数と検挙率は全国で何位？",
+      "answer": "2023年の刑法犯認知件数は人口千人あたり5.27件で、47都道府県中16位です。検挙率は49.4%で、こちらも16位です。1975年の認知件数は10.67件、検挙率は66.3%でした。"
+    },
+    {
+      "question": "愛媛県の火災出火件数や火災死者は全国で何位？",
+      "answer": "2023年の火災出火件数は人口10万人あたり30.6件で33位、火災死者は16人で33位です。1975年は出火件数が45.5件、火災死者が45人でした。"
+    }
+  ]
+}

@@ -8,7 +8,7 @@
   "properties": {
     "schemaVersion": { "const": 1 },
     "themeKey": { "description": "テーマのキー (ディレクトリ名と同じ)", "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
-    "areaCode": { "description": "5 桁の都道府県コード (ファイル名と同じ)", "type": "string", "pattern": "^(0[1-9]|[1-3][0-9]|4[0-7])000$" },
+    "areaCode": { "description": "5 桁の都道府県コード (ファイル名と同じ)。00000 はテーマのトップ (全国)", "type": "string", "pattern": "^((0[1-9]|[1-3][0-9]|4[0-7])000|00000)$" },
     "basedOn": {
       "description": "書いたときの各指標の年。配信値の年が変わったら公開しない",
       "type": "array",

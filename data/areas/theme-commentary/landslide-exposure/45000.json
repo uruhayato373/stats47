@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "宮崎県で目立つのは、地滑りの特別警戒区域数が0区域で、47都道府県中2位（大きい順）という点です。急傾斜地崩壊では、警戒区域数が1.2万区域で17位、特別警戒区域数が1.1万区域で16位と、いずれも上位に入っています。土砂災害特別警戒区域数は1.4万区域で21位、警戒区域数は1.5万区域で22位です。土石流の警戒区域数は3,475区域で29位です。数値はいずれも2026年6月30日時点のものです。",
+  "faq": [
+    {
+      "question": "宮崎県の土砂災害警戒区域数は全国で何位？",
+      "answer": "宮崎県の土砂災害警戒区域数は1.5万区域で、47都道府県中22位です。2026年6月30日時点の値で、特別警戒区域数は1.4万区域、21位となっています。"
+    },
+    {
+      "question": "宮崎県の急傾斜地崩壊の警戒区域数は全国で何位？",
+      "answer": "宮崎県の急傾斜地崩壊の警戒区域数は1.2万区域で、47都道府県中17位です。特別警戒区域数は1.1万区域で16位と、こちらも上位に入っています。"
+    },
+    {
+      "question": "宮崎県の土石流の警戒区域数は全国で何位？",
+      "answer": "宮崎県の土石流の警戒区域数は3,475区域で、47都道府県中29位です。特別警戒区域数は2,454区域で28位となっています。2026年6月30日時点の値です。"
+    },
+    {
+      "question": "宮崎県の地滑りの警戒区域数はどのくらい？",
+      "answer": "宮崎県の地滑りの警戒区域数は244区域で、47都道府県中23位です。特別警戒区域数は0区域で、順位は2位です。2026年6月30日時点の値です。"
+    }
+  ]
+}

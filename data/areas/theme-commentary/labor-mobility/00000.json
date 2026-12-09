@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "00000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "day-time-population-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "全国の人材流動性・雇用環境を見ると、2022年度の離職率は3.8%で、1977年度の3.7%とほぼ同じ水準です。転職率は2022年度に4.5%で、1977年度の2.9%から上がっています。有効求人倍率は2022年度に1.31倍で、1975年度の0.58倍より高くなりました。失業率は2020年度に3.8%で、1975年度は2.3%でした。男性の月間平均実労働時間は2024年度に175時間で、2020年度の178時間より短くなっています。",
+  "faq": [
+    {
+      "question": "全国の有効求人倍率はどれくらい？",
+      "answer": "全国の有効求人倍率は2022年度に1.31倍です。最初の年である1975年度は0.58倍でした。2022年度は1975年度より高い値になっています。"
+    },
+    {
+      "question": "全国の転職率は増えている？",
+      "answer": "全国の転職率は2022年度に4.5%で、1977年度の2.9%から上がっています。同じ年度の離職率は3.8%で、1977年度は3.7%でした。"
+    },
+    {
+      "question": "全国の失業率はどれくらい？",
+      "answer": "全国の失業率は2020年度に3.8%です。最初の年である1975年度は2.3%でした。2020年度は1975年度より高い値です。"
+    },
+    {
+      "question": "男性の労働時間は減っている？",
+      "answer": "全国の男性の月間平均実労働時間は2024年度に175時間です。2020年度の178時間と比べると、短くなっています。"
+    }
+  ]
+}

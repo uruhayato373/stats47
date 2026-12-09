@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "富山県の特定健診受診率（県別推計対象者が分母）は2024年度に67.63%で、47都道府県中3位です。歯科健診受診延人員は2023年度に人口千人あたり38.2人で2位でした。2021年度は36人でした。朝食を抜くことが週3回以上の人の割合は15.17%で、44位と最も低い側に近い水準です。男性の野菜摂取量（年齢調整）は1日309gで3位、特定健診受診者のメタボ該当割合は18.38%で9位でした。",
+  "faq": [
+    {
+      "question": "富山県の特定健診受診率は全国で何位？",
+      "answer": "富山県の特定健診受診率（県別推計対象者が分母）は2024年度に67.63%で、47都道府県中3位です。全国の中でも高い側に入っています。"
+    },
+    {
+      "question": "富山県の歯科健診受診延人員は全国で何位？",
+      "answer": "2023年度の歯科健診受診延人員は人口千人あたり38.2人で、47都道府県中2位です。2021年度は36人でした。"
+    },
+    {
+      "question": "富山県の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の年齢調整した野菜摂取量は、男性が1日309gで3位、女性が1日276gで9位です。男女とも上位に位置しています。"
+    },
+    {
+      "question": "富山県で朝食を抜く人の割合は全国で何位？",
+      "answer": "朝食を抜くことが週3回以上の人の割合は2023年度に15.17%で、47都道府県中44位です。この割合は全国で低い側にあたります。"
+    }
+  ]
+}

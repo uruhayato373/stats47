@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "茨城県は、携帯電話通信料（1世帯の年間支出）が2025年で13万円と、47都道府県中4位で最も上位に近い水準にあります。ブロードバンド契約数は2024年度に201万契約で14位、インターネット接続料（1世帯の年間支出）は2025年に3.7万円で16位です。一方、携帯電話契約数は2023年度に人口千人あたり1,051.2契約で33位、公衆電話設置台数は2024年度に人口千人あたり0.92個で21位です。公衆電話は1975年度の5.12個から減っています。",
+  "faq": [
+    {
+      "question": "茨城県の携帯電話通信料は全国で何位？",
+      "answer": "茨城県の携帯電話通信料（1世帯の年間支出）は2025年で13万円で、47都道府県中4位です。2000年は3.9万円でした。"
+    },
+    {
+      "question": "茨城県のブロードバンド契約数は全国で何位？",
+      "answer": "茨城県のブロードバンド契約数（3.9〜4世代携帯電話アクセスを除く）は2024年度に201万契約で、47都道府県中14位です。2012年度は74.6万契約でした。"
+    },
+    {
+      "question": "茨城県の携帯電話契約数は人口千人あたりいくつ？",
+      "answer": "2023年度の茨城県の携帯電話契約数は人口千人あたり1,051.2契約で、47都道府県中33位です。2000年度は465.2契約でした。"
+    },
+    {
+      "question": "茨城県の公衆電話は人口千人あたり何台ある？",
+      "answer": "茨城県の公衆電話設置台数は2024年度に人口千人あたり0.92個で、47都道府県中21位です。1975年度は5.12個でした。"
+    }
+  ]
+}

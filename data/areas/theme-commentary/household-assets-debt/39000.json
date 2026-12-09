@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "高知県の金融負債残高（二人以上世帯）は2019年に384万円で、47都道府県中43位と少ない側にあります。一方、預貯金が金融資産に占める割合は66.8%で12位と高い水準です。県庁所在市の負債現在高は2025年に756万円で16位、有価証券の現在高は372万円で17位です。貯蓄現在高は1,756万円で30位でした。貯蓄現在高は2002年の1,531万円から2025年には1,756万円になっています。",
+  "faq": [
+    {
+      "question": "高知県の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は2025年に1,756万円で、47都道府県中30位です。2002年は1,531万円でした。"
+    },
+    {
+      "question": "高知県の金融負債残高は全国で何位？",
+      "answer": "二人以上世帯の金融負債残高は2019年に384万円で、47都道府県中43位でした。全国でも少ない側に入ります。"
+    },
+    {
+      "question": "高知県の預貯金の割合は全国で何位？",
+      "answer": "預貯金が金融資産に占める割合は2019年に66.8%で、47都道府県中12位です。全国の中では高い側にあたります。"
+    },
+    {
+      "question": "高知県の負債現在高はどのくらい？",
+      "answer": "県庁所在市の負債現在高は2025年に756万円で、47都道府県中16位です。2002年は479万円でした。住宅・土地のための負債は670万円で17位です。"
+    }
+  ]
+}

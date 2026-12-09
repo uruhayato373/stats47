@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山口県の交通事故死者数は2024年に人口10万人あたり4人で、47都道府県中3位(最も多い側から数えた順位)です。火災出火件数も2023年に人口10万人あたり45.2件で5位でした。検挙率は2023年に55.1%で11位です。一方、刑法犯認知件数は2023年に人口千人あたり3.22件で41位でした。1975年は10.4件でした。交通事故発生件数は2024年に人口10万人あたり168件で33位です。",
+  "faq": [
+    {
+      "question": "山口県の交通事故死者数は全国で何位？",
+      "answer": "2024年の山口県の交通事故死者数は人口10万人あたり4人で、47都道府県中3位です。1975年は14.3人でした。"
+    },
+    {
+      "question": "山口県の火災出火件数は全国で何位？",
+      "answer": "2023年の山口県の火災出火件数は人口10万人あたり45.2件で、47都道府県中5位です。1975年は66.9件でした。火災死者は2023年に30人で22位でした。"
+    },
+    {
+      "question": "山口県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の山口県の刑法犯認知件数は人口千人あたり3.22件で、47都道府県中41位です。1975年は10.4件でした。"
+    },
+    {
+      "question": "山口県の検挙率は全国で何位？",
+      "answer": "2023年の山口県の検挙率は55.1%で、47都道府県中11位です。1975年は73.2%でした。"
+    }
+  ]
+}

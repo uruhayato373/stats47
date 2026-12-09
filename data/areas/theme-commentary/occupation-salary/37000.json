@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "香川県の職業別年収で順位が目立つのは、大学教授の849万円で、47都道府県中43位と下位です。小中学校教員は531万円で44都道府県中35位、大学准教授は774万円で34位でした。一方、医師は1,499万円で17位、ソフトウェア作成者は514万円で21位です。ソフトウェア作成者は2020年の401万円から2023年に514万円となりました。医師は2020年の1,708万円から2023年は1,499万円でした。",
+  "faq": [
+    {
+      "question": "香川県の医師の年収は全国で何位？",
+      "answer": "2023年の香川県の医師の年収は1,499万円で、47都道府県中17位です。2020年は1,708万円でした。"
+    },
+    {
+      "question": "香川県の大学教授の年収は全国で何位？",
+      "answer": "2023年の香川県の大学教授の年収は849万円で、47都道府県中43位です。2020年は906万円でした。大学准教授は774万円で34位です。"
+    },
+    {
+      "question": "香川県の看護師・介護職員・保育士の年収は全国で何位？",
+      "answer": "2023年の香川県は、看護師が475万円で33位、介護職員が349万円で31位、保育士が359万円で32位です。順位はいずれも47都道府県中です。"
+    },
+    {
+      "question": "香川県のソフトウェア作成者の年収は全国で何位？",
+      "answer": "2023年の香川県のソフトウェア作成者の年収は514万円で、47都道府県中21位です。2020年は401万円でした。"
+    }
+  ]
+}

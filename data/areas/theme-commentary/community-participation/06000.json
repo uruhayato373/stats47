@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "山形県はまちづくり活動の年間行動者率（10歳以上）が2021年に13.6%で、47都道府県中3位です。都道府県議会議員選挙投票率は2019年に54.32%で、41都道府県中4位でした。ボランティア年間行動者率（10歳以上）は2021年に23.6%で6位ですが、2001年の36.1%から下がっています。一方、図書館蔵書数は2021年に429万冊で40位、図書館館外貸出冊数は2020年度に365万冊で39位、図書館登録者数は2020年度に23万人で37位と、図書館関連の指標は下位にあります。",
+  "faq": [
+    {
+      "question": "山形県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "山形県のまちづくり活動の年間行動者率（10歳以上）は2021年に13.6%で、47都道府県中3位です。全国で上位に入っています。"
+    },
+    {
+      "question": "山形県のボランティア行動者率は以前と比べてどう変わった？",
+      "answer": "山形県のボランティア年間行動者率（10歳以上）は、2001年の36.1%に対して2021年は23.6%です。2021年の順位は47都道府県中6位でした。"
+    },
+    {
+      "question": "山形県の選挙の投票率は全国で何位？",
+      "answer": "2019年の都道府県議会議員選挙投票率は54.32%で、41都道府県中4位です。市区町村長選挙投票率は65.06%で、40都道府県中11位でした。"
+    },
+    {
+      "question": "山形県の図書館の蔵書数や貸出冊数は全国で何位？",
+      "answer": "図書館蔵書数は2021年に429万冊で47都道府県中40位です。図書館館外貸出冊数は2020年度に365万冊で39位、図書館登録者数は2020年度に23万人で37位でした。"
+    }
+  ]
+}

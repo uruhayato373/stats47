@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "average-relative-humidity",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022年度"
+    },
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021年"
+    },
+    {
+      "rankingKey": "average-age-of-first-marriage-wife",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "total-overnight-guests-foreign",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "traffic-accident-count",
+      "yearCode": "2024年"
+    }
+  ],
+  "summary": "島根県の刑法犯検挙率は2023年に72.7%で、47都道府県中で最も高い水準です。年平均相対湿度も2024年に77%で全国1位です。有効求人倍率は2022年度に1.91倍で2位、図書館数は2021年に人口100万人当たり61.7館で2位でした。一方、平均初婚年齢（妻）は2023年に28.9歳で、47都道府県中で最も低くなっています。",
+  "faq": [
+    {
+      "question": "島根県の刑法犯検挙率は全国で何位？",
+      "answer": "島根県の刑法犯検挙率は2023年に72.7%で、47都道府県中1位です。全国で最も高い水準にあります。"
+    },
+    {
+      "question": "島根県の有効求人倍率は全国で何位？",
+      "answer": "島根県の有効求人倍率は2022年度に1.91倍で、47都道府県中2位です。全国でも高い水準にあります。"
+    },
+    {
+      "question": "島根県の外国人延べ宿泊者数は全国で何位？",
+      "answer": "島根県の外国人延べ宿泊者数は2024年に7万人泊で、47都道府県中47位です。全国で最も少ない値です。"
+    },
+    {
+      "question": "島根県の交通事故発生件数は全国で何位？",
+      "answer": "島根県の交通事故発生件数（総数）は2024年に692件で、47都道府県中46位です。全国でも少ない部類に入ります。"
+    }
+  ]
+}

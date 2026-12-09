@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "神奈川県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。達成局数は49局で、総測定局数も49局あり、どちらも2位です。2022年度は達成局数が48局、測定局数が49局でした。下水道処理人口普及率は2023年度に97.1%で、2位と高い水準です。BOD汚濁負荷量は2019年度に1日あたり37,364.7kgで4位、SS汚濁負荷量は65,165.2kgで6位でした。公害苦情受付件数は2023年度に人口10万人あたり35.9件で、23位です。",
+  "faq": [
+    {
+      "question": "神奈川県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "神奈川県の一般局のPM2.5環境基準達成率は、2024年度に100%で、47都道府県中1位です。達成局数は49局で、総測定局数49局のすべてで達成しました。2022年度も達成率は100%でした。"
+    },
+    {
+      "question": "神奈川県の下水道処理人口普及率は全国で何位？",
+      "answer": "神奈川県の下水道処理人口普及率は、2023年度に97.1%で、47都道府県中2位です。全国の中でも高い水準にあります。"
+    },
+    {
+      "question": "神奈川県の水質汚濁負荷量は全国で何位？",
+      "answer": "2019年度の神奈川県の汚濁負荷量は、BOD が1日あたり37,364.7kgで4位、SS が65,165.2kgで6位、COD が61,414.3kgで9位です。CODは2011年度の75,946.3kgから2019年度は61,414.3kgになりました。"
+    },
+    {
+      "question": "神奈川県の公害苦情受付件数は全国で何位？",
+      "answer": "神奈川県の公害苦情受付件数は、2023年度に人口10万人あたり35.9件で、47都道府県中23位です。1975年度は22.6件でした。"
+    }
+  ]
+}

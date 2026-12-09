@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "山口県の市民参加と地域活動では、図書館登録者数が2020年度に63.6万人で47都道府県中13位と上位です。まちづくり活動の年間行動者率（10歳以上）は2021年に9.8%で18位、ボランティア年間行動者率（10歳以上）は20.1%で19位でした。一方、市区町村長選挙投票率は2019年に48.51%で、投票率のある40都道府県中30位です。ボランティア年間行動者率は2001年の32%から2021年は20.1%になりました。",
+  "faq": [
+    {
+      "question": "山口県のボランティア年間行動者率は全国で何位？",
+      "answer": "山口県のボランティア年間行動者率（10歳以上）は2021年に20.1%で、47都道府県中19位です。2001年は32%でした。"
+    },
+    {
+      "question": "山口県の図書館登録者数は全国で何位？",
+      "answer": "山口県の図書館登録者数は2020年度に63.6万人で、47都道府県中13位です。2007年度は51.1万人でした。"
+    },
+    {
+      "question": "山口県の市区町村長選挙投票率は全国で何位？",
+      "answer": "山口県の市区町村長選挙投票率は2019年に48.51%で、40都道府県中30位です。2007年は55.78%でした。"
+    },
+    {
+      "question": "山口県の都道府県議会議員選挙投票率は何位？",
+      "answer": "山口県の都道府県議会議員選挙投票率は2019年に44.03%で、41都道府県中25位です。2007年は58.13%でした。"
+    }
+  ]
+}

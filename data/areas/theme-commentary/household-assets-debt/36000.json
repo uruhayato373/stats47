@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "徳島県は、2019年の金融負債残高（二人以上世帯）が347万円で、47都道府県中47位と最も少ない県です。2025年の県庁所在市の住宅・土地のための負債は430万円で38位、負債現在高は505万円で37位でした。一方、2024年の勤労者世帯の平均貯蓄率は38.5%で13位、2025年の有価証券の現在高は408万円で14位です。貯蓄現在高は2002年の2,135万円から2025年は1,741万円で、31位でした。",
+  "faq": [
+    {
+      "question": "徳島県の貯蓄現在高は全国で何位？",
+      "answer": "2025年の県庁所在市の貯蓄現在高は1,741万円で、47都道府県中31位です。2002年は2,135万円でした。"
+    },
+    {
+      "question": "徳島県の金融負債残高は全国で何位？",
+      "answer": "2019年の二人以上世帯の金融負債残高は347万円で、47都道府県中47位です。全国で最も少ない水準です。"
+    },
+    {
+      "question": "徳島県の平均貯蓄率は全国で何位？",
+      "answer": "2024年の勤労者世帯の平均貯蓄率は38.5%で、47都道府県中13位です。1975年は19.6%でした。"
+    },
+    {
+      "question": "徳島県の有価証券の現在高は全国で何位？",
+      "answer": "2025年の県庁所在市の有価証券の現在高は408万円で、47都道府県中14位です。2002年は266万円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "奈良県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中最も高い1位です。一方、同年度の達成局数は7局で42位、総測定局数は8局で39位でした。水環境では2019年度のCOD汚濁負荷量が2,857.4kg/日で44位、BOD汚濁負荷量は1,177.1kg/日、SS汚濁負荷量は1,304.8kg/日でいずれも42位です。下水道処理人口普及率は2023年度に83.4%で15位でした。",
+  "faq": [
+    {
+      "question": "奈良県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "奈良県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。"
+    },
+    {
+      "question": "奈良県のBOD・COD・SSの汚濁負荷量は全国で何位？",
+      "answer": "2019年度のBOD汚濁負荷量は1,177.1kg/日で42位、COD汚濁負荷量は2,857.4kg/日で44位、SS汚濁負荷量は1,304.8kg/日で42位です。順位は大きい順で、数値の大きい県ほど上位になります。"
+    },
+    {
+      "question": "奈良県の下水道処理人口普及率は全国で何位？",
+      "answer": "奈良県の下水道処理人口普及率は2023年度に83.4%で、47都道府県中15位です。"
+    },
+    {
+      "question": "奈良県の公害苦情受付件数は全国で何位？",
+      "answer": "2023年度の公害苦情受付件数は人口10万人当たり33件で、47都道府県中30位です。1975年度は46件でした。"
+    }
+  ]
+}

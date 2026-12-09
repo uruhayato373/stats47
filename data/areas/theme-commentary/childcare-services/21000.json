@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岐阜県の保育の需給で最も目立つのは、保育所等利用率（在所児数／定員数）が2020年に79.9%で、47都道府県中45位と低い点です。保育士の平均年収も2023年に325万円で45位にとどまり、2020年の376万円から下がっています。保育所等数は0〜5歳人口10万人当たり497所で36位、認定こども園数は2024年に187.9園で35位です。保育所等在所児数は保育士1人当たり8.53人で25位と中位でした。",
+  "faq": [
+    {
+      "question": "岐阜県の保育所等利用率は全国で何位？",
+      "answer": "2020年の保育所等利用率（在所児数／定員数）は79.9%で、47都道府県中45位です。順位の上では全国で低い側にあります。1975年は91.2%でした。"
+    },
+    {
+      "question": "岐阜県の保育士の平均年収は全国で何位？",
+      "answer": "2023年の保育士の平均年収は325万円で、47都道府県中45位です。2020年は376万円でした。全国で低い側に位置しています。"
+    },
+    {
+      "question": "岐阜県の認定こども園数は全国で何位？",
+      "answer": "2024年の認定こども園数は0〜5歳人口10万人当たり187.9園で、47都道府県中35位です。2015年は29.8園でした。"
+    },
+    {
+      "question": "岐阜県の保育士1人当たりの在所児数は全国で何位？",
+      "answer": "2020年の保育所等在所児数は保育士1人当たり8.53人で、47都道府県中25位です。2002年は8.97人でした。"
+    }
+  ]
+}

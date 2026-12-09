@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮崎県は、老人ホーム数が65歳以上人口10万人当たり183.2所で47都道府県中1位、定員数が65歳以上人口千人当たり60.4人、在所者数が同じく千人当たり53.8人でいずれも1位と、施設の整備が全国で最も手厚い県です。従事者数も65歳以上人口10万人当たり2,838.2人で1位です。一方、介護職員の平均年収は314万円で44位にとどまります。65歳以上の一人暮らしの割合は20.5%で10位です。",
+  "faq": [
+    {
+      "question": "宮崎県の老人ホーム数は全国で何位？",
+      "answer": "2023年の宮崎県の老人ホーム数は、65歳以上人口10万人当たり183.2所で、47都道府県中1位です。1997年は46.9所でした。"
+    },
+    {
+      "question": "宮崎県の介護職員の平均年収は全国で何位？",
+      "answer": "2023年の宮崎県の介護職員の平均年収は314万円で、47都道府県中44位です。2020年は296万円でした。"
+    },
+    {
+      "question": "宮崎県の要支援・要介護認定者数は全国で何位？",
+      "answer": "2024年度末（2025年3月31日）の宮崎県の要支援・要介護認定者数は5.8万人で、47都道府県中40位です。"
+    },
+    {
+      "question": "宮崎県の65歳以上の一人暮らしの割合は全国で何位？",
+      "answer": "2020年の宮崎県の65歳以上の一人暮らしの割合は20.5%で、47都道府県中10位です。1980年は11%でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "東京都の大気と水環境では、PM2.5環境基準達成率（一般局）が2024年度に100%で、47都道府県中1位（最も高い）です。下水道処理人口普及率も2023年度に99.7%で1位です。SS汚濁負荷量は2019年度に2,456.7kg/日で41位（少ない側）、COD汚濁負荷量は8,801.2kg/日で34位です。公害苦情受付件数は2023年度に人口10万人当たり45.7件で12位です。",
+  "faq": [
+    {
+      "question": "東京都のPM2.5環境基準達成率は全国で何位？",
+      "answer": "東京都の一般局のPM2.5環境基準達成率は2024年度に100%で、47都道府県中1位です。達成局数は46局で4位、総測定局数も46局で4位です。2022年度の達成局数は46局でした。"
+    },
+    {
+      "question": "東京都の下水道処理人口普及率は全国で何位？",
+      "answer": "東京都の下水道処理人口普及率は2023年度に99.7%で、47都道府県中1位です。全国で最も高い値です。"
+    },
+    {
+      "question": "東京都の水質汚濁負荷量は全国で何位？",
+      "answer": "2019年度の東京都は、BOD汚濁負荷量が3,829.7kg/日で27位、COD汚濁負荷量が8,801.2kg/日で34位、SS汚濁負荷量が2,456.7kg/日で41位です。2011年度はBODが17,142.1kg/日、CODが57,147.4kg/日、SSが12,850.8kg/日でした。"
+    },
+    {
+      "question": "東京都の公害苦情受付件数は全国で何位？",
+      "answer": "東京都の公害苦情受付件数は2023年度に人口10万人当たり45.7件で、47都道府県中12位です。1975年度は95.8件でした。"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "静岡県の物価を全国平均を100とした指数で見ると、2025年の食料は97.5で、47都道府県中40位と低めの水準です。2013年は99.3でした。総合は98.2で30位、家賃除く総合は98.7で32位です。2013年は総合が97.9、家賃除く総合が98.3でした。住居は92.5で25位、光熱・水道は101.1で27位で、光熱・水道は2013年の96.1から上がっています。",
+  "faq": [
+    {
+      "question": "静岡県の食料の物価は全国で何位？",
+      "answer": "2025年の静岡県の食料は、全国を100とした指数で97.5です。47都道府県中40位で、全国の中では低い側に入ります。2013年は99.3でした。"
+    },
+    {
+      "question": "静岡県の総合物価は全国で何位？",
+      "answer": "2025年の静岡県の総合は、全国を100として98.2で、47都道府県中30位です。2013年は97.9でした。家賃除く総合は98.7で32位です。"
+    },
+    {
+      "question": "静岡県の光熱・水道の物価は全国平均より高い？",
+      "answer": "2025年の静岡県の光熱・水道は、全国を100として101.1で、47都道府県中27位です。2013年の96.1から上がり、全国平均の100を上回っています。"
+    },
+    {
+      "question": "静岡県の住居の物価は全国で何位？",
+      "answer": "2025年の静岡県の住居は、全国を100として92.5で、47都道府県中25位です。2013年は94.2でした。"
+    }
+  ]
+}

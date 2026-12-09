@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "新潟県の百貨店・総合スーパーは、2021年に人口10万人あたり1.19店で、47都道府県中8位と上位です。2009年は2.43店でした。小売業売場面積は2021年度に3,090,416m²で13位、小売業事業所数は1.9万事業所で14位です。小売業年間商品販売額は2.3兆円で15位、小売業従業者数は12.4万人で15位でした。コンビニ店舗数は2024年度に872店で19位です。",
+  "faq": [
+    {
+      "question": "新潟県の小売業事業所数は全国で何位？",
+      "answer": "新潟県の小売業事業所数は2021年度に1.9万事業所で、47都道府県中14位です。大きい順で中位より上に位置しています。"
+    },
+    {
+      "question": "新潟県の小売業年間商品販売額は全国で何位？",
+      "answer": "新潟県の小売業年間商品販売額は2021年度に2.3兆円で、47都道府県中15位です。小売業従業者数は2021年に12.4万人で、同じく15位でした。"
+    },
+    {
+      "question": "新潟県の百貨店・総合スーパーは人口に対して多い？",
+      "answer": "2021年の新潟県は人口10万人あたり1.19店で、47都道府県中8位です。2009年は人口10万人あたり2.43店でした。"
+    },
+    {
+      "question": "新潟県のコンビニは何店で全国何位？",
+      "answer": "新潟県のコンビニ店舗数は2024年度に872店で、47都道府県中19位です。2022年度は881店でした。"
+    }
+  ]
+}

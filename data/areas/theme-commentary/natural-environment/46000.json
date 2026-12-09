@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "natural-environment",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "natural-environment-conservation-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nature-park-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "national-quasi-national-park-visits",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "鹿児島県の森林面積は2019年に584,839haで、全国47都道府県中12位です。1980年は584,197haでした。自然公園面積は2024年度に127,358haで14位、1975年度の67,029haから広がっています。国立・国定公園の年間延べ利用者数は2024年（暦年）に1,154万人で17位です。自然環境保全地域面積は2024年度に1,825haで16位で、1975年度は0haでした。林野面積割合は2019年に63.7%で27位です。",
+  "faq": [
+    {
+      "question": "鹿児島県の森林面積は全国で何位？",
+      "answer": "鹿児島県の森林面積は2019年に584,839haで、47都道府県中12位です。1980年は584,197haでした。"
+    },
+    {
+      "question": "鹿児島県の自然公園面積は全国で何位？",
+      "answer": "鹿児島県の自然公園面積は2024年度に127,358haで、47都道府県中14位です。1975年度は67,029haでした。"
+    },
+    {
+      "question": "鹿児島県の国立・国定公園の利用者数は全国で何位？",
+      "answer": "鹿児島県の国立・国定公園の年間延べ利用者数は2024年（暦年）に1,154万人で、47都道府県中17位です。"
+    },
+    {
+      "question": "鹿児島県の林野面積割合はどのくらい？",
+      "answer": "鹿児島県の林野面積割合は2019年に63.7%で、47都道府県中27位です。1980年は63.8%でした。"
+    }
+  ]
+}

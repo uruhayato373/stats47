@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "青森県の住宅地の取引単価中央値（100〜300㎡未満）は2025年中で24,000円/m²で、47都道府県中46位と全国で2番目に低い水準です。2025年1月1日の公示価格中央値（同規模）も28,600円/m²で44位でした。民営家賃（3.3㎡あたり月額）は2024年に3,670円で42位です。一方、住宅地の取引価格標本数は2025年中に364件で32位と中位に入ります。住宅地地価変動率は2024年に-0.4%で、1976年の1.4%から下がりました。",
+  "faq": [
+    {
+      "question": "青森県の住宅地の取引単価は全国で何位？",
+      "answer": "2025年中の住宅地の取引単価中央値（100〜300㎡未満）は24,000円/m²で、47都道府県中46位です。全国で2番目に低い水準にあたります。"
+    },
+    {
+      "question": "青森県の住宅地の公示価格は全国で何位？",
+      "answer": "2025年1月1日時点の住宅地の公示価格中央値（100〜300㎡未満）は28,600円/m²で、47都道府県中44位です。低い側に位置しています。"
+    },
+    {
+      "question": "青森県の家賃は全国で何位？",
+      "answer": "2024年の民営家賃（3.3㎡あたり月額）は3,670円で、47都道府県中42位です。1975年は1,510円でした。"
+    },
+    {
+      "question": "青森県の住宅地の地価変動率はどう変わった？",
+      "answer": "住宅地地価変動率は1976年が1.4%で、2024年は-0.4%です。2024年の順位は47都道府県中30位でした。"
+    }
+  ]
+}

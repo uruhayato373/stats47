@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "千葉県の水道管路の経年化率は2024年度（2025年3月31日末）で32.86%、全国47都道府県中3位で、最も高い側にあります。法定耐用年数を経過した水道管路延長も9,782.43kmで3位です。水道管路の総延長は29,767.6kmで5位、年度内に更新した水道管路延長は207.26kmで6位、更新率は0.7%で9位でした。上水道給水人口比率は2023年度に95.2%で32位です。2012年度の94%と並べると、わずかに高くなっています。",
+  "faq": [
+    {
+      "question": "千葉県の水道管路の経年化率は全国で何位？",
+      "answer": "2024年度（2025年3月31日末）の千葉県の水道管路の経年化率は32.86%で、47都道府県中3位です。全国で最も高い側に位置しています。"
+    },
+    {
+      "question": "千葉県の水道管路の更新率は全国で何位？",
+      "answer": "2024年度（2025年3月31日末）の千葉県の水道管路の更新率は0.7%で、47都道府県中9位です。年度内に更新した水道管路延長は207.26kmで、6位でした。"
+    },
+    {
+      "question": "千葉県の水道管路の総延長はどれくらい？",
+      "answer": "2024年度（2025年3月31日末）の千葉県の水道管路の総延長は29,767.6kmで、47都道府県中5位です。このうち法定耐用年数を経過した延長は9,782.43kmで、3位です。"
+    },
+    {
+      "question": "千葉県の上水道給水人口比率は全国で何位？",
+      "answer": "2023年度の千葉県の上水道給水人口比率は95.2%で、47都道府県中32位です。2012年度は94%でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "chinese-noodles-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "salt-intake-female-age-adjusted",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "food-self-sufficiency-rate-calorie",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "crude-birth-rate",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "education-expenditure-ratio-multi-person-households",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "minimum-wage-by-region",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "life-expectancy-0-male",
+      "yearCode": "2020年"
+    }
+  ],
+  "summary": "秋田県は、持ち家比率が2023年に77.1%で47都道府県中1位、女性の食塩摂取量（年齢調整値）が2024年に1日9.8gで1位と、最も高い水準にあります。食料自給率（カロリーベース）も2024年度に221%で2位です。一方、粗出生率は2023年に人口千人あたり3.95人で47位、地域別最低賃金は2024年度に951円で47位と、最も低い水準です。",
+  "faq": [
+    {
+      "question": "秋田県の持ち家比率は全国で何位？",
+      "answer": "秋田県の持ち家比率は2023年に77.1%で、47都道府県中1位です。全国で最も高い水準にあります。"
+    },
+    {
+      "question": "秋田県の食料自給率は全国で何位？",
+      "answer": "秋田県の食料自給率（カロリーベース）は2024年度に221%で、47都道府県中2位です。全国でも非常に高い水準にあります。"
+    },
+    {
+      "question": "秋田県の地域別最低賃金は全国で何位？",
+      "answer": "秋田県の地域別最低賃金は2024年度に951円で、47都道府県中47位です。全国で最も低い水準です。"
+    },
+    {
+      "question": "秋田県の男性の平均寿命は全国で何位？",
+      "answer": "秋田県の男性の平均寿命（0歳時点の平均余命）は2020年に80.48年で、47都道府県中46位です。全国で2番目に短い水準です。"
+    }
+  ]
+}

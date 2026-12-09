@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "群馬県の男性の家事時間（15歳以上・1日平均）は2021年に29分で、47都道府県中7位と上位です。男性労働力人口比率は2020年に67.1%で11位、女性労働力人口比率は51.3%で12位でした。都道府県の管理職に占める女性の割合は16.8%で17位です。一方、男女間賃金比（女性／男性）は2022年に75%で38位と下位で、2021年の77.4%から下がっています。",
+  "faq": [
+    {
+      "question": "群馬県の男女間賃金比は全国で何位？",
+      "answer": "群馬県の男女間賃金比（女性／男性）は2022年に75%で、47都道府県中38位です。2021年は77.4%でした。"
+    },
+    {
+      "question": "群馬県の女性労働力人口比率は全国で何位？",
+      "answer": "群馬県の女性労働力人口比率は2020年に51.3%で、47都道府県中12位です。1975年は50.4%でした。男性は67.1%で11位です。"
+    },
+    {
+      "question": "群馬県の男性の家事時間は全国で何位？",
+      "answer": "群馬県の男性の家事時間（15歳以上・1日平均）は2021年に29分で、47都道府県中7位です。1991年の9分から29分になりました。女性は154分で20位です。"
+    },
+    {
+      "question": "群馬県の都道府県議会議員に占める女性の割合は何位？",
+      "answer": "群馬県の都道府県議会議員に占める女性の割合は、2024年12月31日現在で12.5%です。47都道府県中29位となっています。"
+    }
+  ]
+}

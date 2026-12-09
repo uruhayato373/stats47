@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "愛媛県のひのきの素材生産量は2024年（確報）で224千m³あり、47都道府県中3位で、最も目立つ指標です。製材品出荷量は395千m³で6位、素材生産量は520千m³で13位、すぎの素材生産量は292千m³で12位と、生産面は上位に入っています。林野面積割合は2019年に70.5%で17位です。林道延長は2022年度に2,919kmで16位となり、1980年度の1,692kmから延びています。",
+  "faq": [
+    {
+      "question": "愛媛県のひのきの素材生産量は全国で何位？",
+      "answer": "愛媛県のひのきの素材生産量は2024年（確報）で224千m³あり、47都道府県中3位です。同じ年のすぎの素材生産量は292千m³で12位です。"
+    },
+    {
+      "question": "愛媛県の製材品出荷量は全国で何位？",
+      "answer": "愛媛県の製材品出荷量は2024年（確報）で395千m³あり、47都道府県中6位です。製材工場数（7.5kW以上）は78工場で21位です。"
+    },
+    {
+      "question": "愛媛県の森林面積と林野面積割合はどのくらい？",
+      "answer": "愛媛県の森林面積は2019年に399,954haで、47都道府県中23位です。林野面積割合は70.5%で17位です。1980年の森林面積は399,462haでした。"
+    },
+    {
+      "question": "愛媛県の林道延長は以前と比べてどう変わった？",
+      "answer": "愛媛県の林道延長は1980年度に1,692kmでしたが、2022年度には2,919kmとなりました。2022年度の順位は47都道府県中16位です。"
+    }
+  ]
+}

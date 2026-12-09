@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "北海道の特定健診受診率（県別推計対象者が分母）は2024年度に52.03%で、47都道府県中47位と最も低い水準です。特定保健指導実施率も23.93%で44位でした。食生活では、朝食を抜くことが週3回以上の人の割合が24.4%で2位と高く、野菜摂取量は男性が1日223gで45位、女性が209gで46位と、いずれも低い側にあります。特定健診受診者のメタボ該当割合も18.08%で、高い方から数えて12位です。",
+  "faq": [
+    {
+      "question": "北海道の特定健診受診率は全国で何位？",
+      "answer": "2024年度の北海道の特定健診受診率（県別推計対象者が分母）は52.03%で、47都道府県中47位です。全国で最も低い順位にあたります。"
+    },
+    {
+      "question": "北海道の朝食を抜く人の割合は全国で何位？",
+      "answer": "2023年度、朝食を抜くことが週3回以上の人の割合は24.4%で、47都道府県中2位です。全国で非常に高い水準にあります。"
+    },
+    {
+      "question": "北海道の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の年齢調整後の野菜摂取量は、男性が1日223gで47都道府県中45位、女性が1日209gで46位です。男女とも下位にあります。"
+    },
+    {
+      "question": "北海道のメタボ該当割合は全国で何位？",
+      "answer": "2024年度、特定健診受診者のメタボ該当割合は18.08%で、47都道府県中12位です。該当割合が高い方から数えて12番目にあたります。"
+    }
+  ]
+}

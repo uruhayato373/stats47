@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "埼玉県のテレワーク率は2022年に21.7%で、47都道府県中4位の高さです。就業異動率も2022年に8.7%で4位でした。転職率は4.7%で6位、離職率は4.1%で9位と、人の動きが比較的活発です。一方、有効求人倍率は2022年度に1.05倍で43位と低い位置にあります。1975年度の0.74倍から数値は上がっています。",
+  "faq": [
+    {
+      "question": "埼玉県のテレワーク率は全国で何位？",
+      "answer": "埼玉県のテレワーク率は2022年に21.7%で、47都道府県中4位です。全国でも高い水準にあります。"
+    },
+    {
+      "question": "埼玉県の転職率や離職率は全国で何位？",
+      "answer": "2022年の転職率は4.7%で47都道府県中6位、離職率は4.1%で9位です。転職率は1977年の3.1%から、離職率は1977年の3.9%から上がっています。"
+    },
+    {
+      "question": "埼玉県の有効求人倍率は全国で何位？",
+      "answer": "2022年度の有効求人倍率は1.05倍で、47都道府県中43位です。1975年度は0.74倍でした。"
+    },
+    {
+      "question": "埼玉県の失業率は全国で何位？",
+      "answer": "2020年の失業率は4%で、47都道府県中15位です。1975年は2%でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "山形県の食卓と家計の支出では、外食の支出額が2025年に22.3万円で47都道府県中5位、菓子類の支出額が12万円で5位と上位です。消費支出総額も413万円で6位です。一方、エンゲル係数は28.1%で46位、パンの購入量は30,657gで45位と下位にあります。外食の支出額は2000年の17.3万円から2025年の22.3万円になりました。",
+  "faq": [
+    {
+      "question": "山形県の外食の支出額は全国で何位？",
+      "answer": "山形県の外食の支出額は2025年に22.3万円で、47都道府県中5位です。2000年は17.3万円でした。"
+    },
+    {
+      "question": "山形県の菓子類の支出額は全国で何位？",
+      "answer": "山形県の菓子類の支出額は2025年に12万円で、47都道府県中5位です。2000年は9.2万円でした。"
+    },
+    {
+      "question": "山形県のエンゲル係数は全国で何位？",
+      "answer": "山形県のエンゲル係数は2025年に28.1%で、47都道府県中46位です。2007年は23.4%でした。"
+    },
+    {
+      "question": "山形県の米の支出額は全国で何位？",
+      "answer": "山形県の米の支出額は2025年に3.7万円で、47都道府県中38位です。2000年は4.6万円でした。"
+    }
+  ]
+}

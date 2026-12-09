@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大分県の母子世帯の母の就業割合は2020年に89.6%で、47都道府県中23位です。父子世帯の父の就業割合は93.8%で34位でした。母子世帯数は7,297世帯で31位、父子世帯数は772世帯で32位です。母子世帯数は1980年の5,374世帯から2020年の7,297世帯へ増え、父子世帯数は1980年の780世帯から772世帯となっています。2023年度の児童扶養手当受給者数は8,975人で31位です。",
+  "faq": [
+    {
+      "question": "大分県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "2020年の大分県の母子世帯の母の就業割合は89.6%で、労働状態不詳を除いた値です。47都道府県中23位でした。"
+    },
+    {
+      "question": "大分県の母子世帯数と父子世帯数は全国で何位？",
+      "answer": "2020年の大分県の母子世帯数は7,297世帯で47都道府県中31位、父子世帯数は772世帯で32位です。母子世帯数は1980年に5,374世帯でした。"
+    },
+    {
+      "question": "大分県の児童扶養手当受給者数は何人？",
+      "answer": "2023年度末の大分県の児童扶養手当受給者数は8,975人で、47都道府県中31位です。1975年度は3,751人でした。"
+    },
+    {
+      "question": "大分県で生活保護を受ける母子世帯はどのくらい？",
+      "answer": "2023年度の年度平均で、大分県の生活保護を受ける母子世帯数は390世帯、47都道府県中30位です。1975年度は870世帯でした。"
+    }
+  ]
+}

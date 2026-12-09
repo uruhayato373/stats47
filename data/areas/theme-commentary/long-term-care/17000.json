@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "石川県では、老人ホーム在所者数が65歳以上人口千人あたり39.5人（2023年度）で47都道府県中8位と上位です。老人ホーム定員数は65歳以上人口千人あたり44人（2023年）で11位、2000年の22.5人から増えています。介護職員の平均年収は382万円（2023年）で14位です。一方、要支援・要介護認定者数は2024年度末で6.3万人にあたり、大きい順で38位です。介護保険給付費用額は2023年度に1,061億円で、2000年度の437億円と並べると増えており、順位は38位です。",
+  "faq": [
+    {
+      "question": "石川県の老人ホーム在所者数は全国で何位？",
+      "answer": "石川県の老人ホーム在所者数は、65歳以上人口千人あたり39.5人（2023年度）で、47都道府県中8位です。2000年度は21.9人でした。"
+    },
+    {
+      "question": "石川県の介護職員の平均年収は全国で何位？",
+      "answer": "石川県の介護職員の平均年収は2023年に382万円で、47都道府県中14位です。2020年は361万円でした。"
+    },
+    {
+      "question": "石川県の要支援・要介護認定者数は何人で全国何位？",
+      "answer": "石川県の要支援・要介護認定者数は2024年度末（2025年3月31日）で6.3万人です。47都道府県中では大きい順で38位です。"
+    },
+    {
+      "question": "石川県の介護保険給付費用額はどれくらい？",
+      "answer": "石川県の介護保険給付費用額は2023年度に1,061億円で、47都道府県中38位です。2000年度は437億円でした。"
+    }
+  ]
+}

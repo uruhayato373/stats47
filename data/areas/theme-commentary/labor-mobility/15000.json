@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "新潟県の有効求人倍率は2022年度で1.75倍となり、47都道府県中3位で全国でも高い水準です。男性の月間平均実労働時間は2024年に177時間で11位、公共職業安定所の就職率は2021年度に7.7%で12位でした。一方、就業異動率は2022年に6.8%で38位、テレワーク率は2022年に8.8%で34位と、順位は低めです。離職率は2022年に3.5%で36位でした。",
+  "faq": [
+    {
+      "question": "新潟県の有効求人倍率は全国で何位？",
+      "answer": "新潟県の有効求人倍率は2022年度で1.75倍で、47都道府県中3位です。1975年度は0.72倍でした。全国の中でも仕事の求人が多い県の一つです。"
+    },
+    {
+      "question": "新潟県のテレワーク率は全国で何位？",
+      "answer": "新潟県のテレワーク率は2022年で8.8%で、47都道府県中34位です。順位は下位に近い位置にあります。"
+    },
+    {
+      "question": "新潟県の離職率は全国で何位？",
+      "answer": "新潟県の離職率は2022年で3.5%で、47都道府県中36位です。1977年は2.7%でした。離職率が最も高い県から数えて36番目にあたります。"
+    },
+    {
+      "question": "新潟県の男性の月間平均実労働時間は全国で何位？",
+      "answer": "新潟県の男性の月間平均実労働時間は2024年で177時間で、47都道府県中11位です。2020年は178時間でした。労働時間は全国の中で長い方に入ります。"
+    }
+  ]
+}

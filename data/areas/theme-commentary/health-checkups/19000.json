@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "山梨県は、特定健診の受診率が2024年度に65.23%で47都道府県中8位と上位です。男性の野菜摂取量は2024年10〜11月に298g/日で7位、歯科健診の受診延人員は2023年度に人口千人あたり31.4人で8位でした。歯科健診は2021年度の26.8人から31.4人になっています。就寝前2時間以内の夕食が週3回以上の人の割合は24.37%で38位、特定健診受診者のメタボ該当割合は16.56%で34位と、割合は全国で低い側にあります。",
+  "faq": [
+    {
+      "question": "山梨県の特定健診受診率は全国で何位？",
+      "answer": "山梨県の特定健診受診率は2024年度に65.23%で、47都道府県中8位です。県別推計対象者を分母にした値で、全国の中でも上位に入っています。"
+    },
+    {
+      "question": "山梨県の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の年齢調整した野菜摂取量は、男性が298g/日で47都道府県中7位、女性が275g/日で10位です。男女とも上位に入っています。"
+    },
+    {
+      "question": "山梨県の歯科健診の受診者は増えている？",
+      "answer": "歯科健診の受診延人員は人口千人あたり、2021年度が26.8人、2023年度が31.4人です。2023年度の順位は47都道府県中8位でした。"
+    },
+    {
+      "question": "山梨県のメタボ該当割合や夕食の時間帯は全国でどのくらい？",
+      "answer": "特定健診受診者のメタボ該当割合は2024年度に16.56%で、47都道府県中34位です。就寝前2時間以内の夕食が週3回以上の人の割合は2023年度に24.37%で38位です。どちらも割合は全国で低い側にあります。"
+    }
+  ]
+}

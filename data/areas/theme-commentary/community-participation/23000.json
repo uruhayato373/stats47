@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "愛知県の図書館は全国上位に入ります。図書館登録者数は2020年度に184万人で47都道府県中3位、館外貸出冊数は3,245万冊で3位、蔵書数は2021年に2,182万冊で4位です。一方、ボランティア年間行動者率（10歳以上）は2021年に16.6%で39位、まちづくり活動の年間行動者率は6.6%で40位と下位です。都道府県議会議員選挙投票率は2019年に37.01%で、順位の付く41都道府県中39位でした。",
+  "faq": [
+    {
+      "question": "愛知県の図書館登録者数は全国で何位？",
+      "answer": "愛知県の図書館登録者数は2020年度に184万人で、47都道府県中3位です。2007年度は201万人でした。"
+    },
+    {
+      "question": "愛知県のボランティア年間行動者率は全国で何位？",
+      "answer": "愛知県のボランティア年間行動者率（10歳以上）は2021年に16.6%で、47都道府県中39位です。2001年は27.4%でした。"
+    },
+    {
+      "question": "愛知県の都道府県議会議員選挙の投票率は全国で何位？",
+      "answer": "愛知県の都道府県議会議員選挙投票率は2019年に37.01%で、順位の付く41都道府県中39位です。2007年は43.1%でした。"
+    },
+    {
+      "question": "愛知県の市区町村長選挙の投票率は全国で何位？",
+      "answer": "愛知県の市区町村長選挙投票率は2019年に51.49%で、順位の付く40都道府県中24位です。2007年は61.01%でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "佐賀県の建設業は、許可業者数が2023年度で2,483業者と47都道府県中46位で、最も少ない側に入ります。建築技術者の推計年収（2023年）は471万円で45位です。女性の建設業就業者は2020年に5,185人で42位、建設業就業者総数は3.3万人で41位でした。元請完成工事高は2023年度に4,655億円で39位ですが、1975年度の1,375億円から増えています。",
+  "faq": [
+    {
+      "question": "佐賀県の建設業許可業者数は全国で何位？",
+      "answer": "佐賀県の建設業許可業者数は2023年度で2,483業者です。47都道府県中46位で、少ない側に入ります。2000年度は2,705業者でした。"
+    },
+    {
+      "question": "佐賀県の建築技術者の推計年収は全国で何位？",
+      "answer": "佐賀県の建築技術者の推計年収は2023年で471万円で、47都道府県中45位です。2020年は457万円でした。"
+    },
+    {
+      "question": "佐賀県の元請完成工事高は全国で何位？",
+      "answer": "佐賀県の元請完成工事高は2023年度で4,655億円、47都道府県中39位です。最初の年の1975年度は1,375億円でした。"
+    },
+    {
+      "question": "佐賀県の建設業で働く女性や30歳未満は何人で、全国何位？",
+      "answer": "2020年の佐賀県の女性の建設業就業者は5,185人で42位です。30歳未満の建設業就業者は3,915人で37位です。"
+    }
+  ]
+}

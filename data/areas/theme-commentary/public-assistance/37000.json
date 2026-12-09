@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "public-assistance",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "poverty-support-new-consultation-cases",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "persons-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-assistance-expenses-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "public-assistance-facility-capacity-per-1000",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "香川県で順位が高いのは、保護施設定員数（被保護実人員千人当たり）で、2023年度は24.9人と47都道府県中11位です。1975年度は30.9人でした。生活保護被保護実人員（月平均・人口千人当たり）は2023年度に10.85人で27位、1975年度は10.11人でした。被保護実世帯数（月平均・一般世帯千世帯当たり）は2023年度に20.34世帯で29位、1980年度は18.13世帯でした。生活困窮者支援の新規相談受付件数は2024年度に1,832件で38位です。",
+  "faq": [
+    {
+      "question": "香川県の生活保護を受けている人の割合は全国で何位？",
+      "answer": "2023年度の香川県の被保護実人員（月平均）は人口千人あたり10.85人で、47都道府県中27位です。1975年度は10.11人でした。"
+    },
+    {
+      "question": "香川県の生活保護の被保護世帯数は全国で何位？",
+      "answer": "2023年度の香川県の被保護実世帯数（月平均）は一般世帯千世帯あたり20.34世帯で、47都道府県中29位です。1980年度は18.13世帯でした。"
+    },
+    {
+      "question": "香川県の生活困窮者支援の新規相談受付件数は全国で何位？",
+      "answer": "2024年度の香川県の生活困窮者支援の新規相談受付件数は1,832件で、47都道府県中38位です。"
+    },
+    {
+      "question": "香川県の保護施設の定員は全国で何位？",
+      "answer": "2023年度の香川県の保護施設定員数は、被保護実人員千人あたり24.9人で、47都道府県中11位です。1975年度は30.9人でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "tourism",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "total-overnight-guests",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "room-utilization-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "total-overnight-guests-foreign",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "actual-overnight-guests",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "inbound-visitors-by-destination",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "domestic-travel-consumption-by-destination",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "inbound-travel-consumption-by-destination",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "山梨県の観光は、訪日外国人の訪問者数（推計）が2025年（暦年）で334万人、全国47都道府県中8位と上位です。訪日外国人旅行者の県内消費額は797億円で13位、外国人延べ宿泊者数は2024年に153万人泊で14位でした。外国人延べ宿泊者数は2009年の40.9万人泊から増えています。一方、客室稼働率は2024年に63%で30位、2009年は55.3%でした。",
+  "faq": [
+    {
+      "question": "山梨県の訪日外国人の訪問者数は全国で何位？",
+      "answer": "2025年（暦年）の訪日外国人の訪問者数（推計）は334万人で、47都道府県中8位です。"
+    },
+    {
+      "question": "山梨県の外国人延べ宿泊者数は全国で何位？",
+      "answer": "2024年の外国人延べ宿泊者数は153万人泊で、47都道府県中14位です。2009年は40.9万人泊だったので、最新の値のほうが多くなっています。"
+    },
+    {
+      "question": "山梨県の客室稼働率は全国で何位？",
+      "answer": "2024年の客室稼働率は63%で、47都道府県中30位です。2009年は55.3%でした。"
+    },
+    {
+      "question": "山梨県の旅行者の県内消費額は全国で何位？",
+      "answer": "2025年（暦年）の日本人旅行者の県内消費額は3,358億円で19位、訪日外国人旅行者の県内消費額は797億円で13位です。いずれも47都道府県中の順位です。"
+    }
+  ]
+}

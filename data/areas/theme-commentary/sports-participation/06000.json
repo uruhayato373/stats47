@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "山形県のスポーツ年間行動者率（10歳以上）は2021年に58.4%で、47都道府県中44位と下位です。1996年は68.7%でした。一方、社会体育施設数は人口100万人当たり614.2施設で16位、1978年の166.9施設から増えています。小学5年の体力合計点は男子53.8点、女子55.35点でどちらも11位です。歩数（20〜64歳・年齢調整）は男性が8,581歩/日で13位、女性が6,612歩/日で38位です。",
+  "faq": [
+    {
+      "question": "山形県のスポーツ年間行動者率は全国で何位？",
+      "answer": "2021年の山形県のスポーツ年間行動者率（10歳以上）は58.4%で、47都道府県中44位です。1996年の68.7%と比べると、最新の値は低くなっています。"
+    },
+    {
+      "question": "山形県の社会体育施設数は全国で何位？",
+      "answer": "2021年の山形県の社会体育施設数は人口100万人当たり614.2施設で、47都道府県中16位です。1978年は166.9施設でした。"
+    },
+    {
+      "question": "山形県の小学5年の体力は全国で何位？",
+      "answer": "2025年度の山形県の小学5年の体力合計点は、男子が53.8点、女子が55.35点です。順位は男女ともに47都道府県中11位です。"
+    },
+    {
+      "question": "山形県の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の20〜64歳（年齢調整）の歩数は、男性が8,581歩/日で47都道府県中13位、女性が6,612歩/日で38位です。"
+    }
+  ]
+}

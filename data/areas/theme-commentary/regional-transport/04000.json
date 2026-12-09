@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "宮城県の乗合バス通勤・通学者数は2020年に3.2万人で全国14位、鉄道・電車通勤・通学者数は11.6万人で12位です。バス事業者は2013年度に191社あり11位でした。自家用車通勤・通学者数は62.6万人で18位で、2010年の60.2万人から増えています。一方、二人以上世帯千世帯当たりの自動車所有数量は2014年に1,625台で30位で、1979年の703台より増えています。",
+  "faq": [
+    {
+      "question": "宮城県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "2020年の宮城県の自家用車通勤・通学者数は62.6万人で、47都道府県中18位です。2010年は60.2万人でした。"
+    },
+    {
+      "question": "宮城県の鉄道・電車通勤・通学者数は全国で何位？",
+      "answer": "2020年の宮城県の鉄道・電車通勤・通学者数は11.6万人で、47都道府県中12位です。2010年は9万人でした。"
+    },
+    {
+      "question": "宮城県のバス事業者は全国で何位？",
+      "answer": "宮城県のバス事業者は2013年度に191社で、47都道府県中11位です。1975年度は9社でした。"
+    },
+    {
+      "question": "宮城県の自動車所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯当たりの宮城県の自動車所有数量は、2014年に1,625台で47都道府県中30位です。1979年は703台でした。"
+    }
+  ]
+}

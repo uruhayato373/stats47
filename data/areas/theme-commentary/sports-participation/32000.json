@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "島根県で最も目立つのは社会体育施設数で、2021年に人口100万人当たり788施設と、47都道府県中4位（多い方から）です。1978年は140施設でした。一方、小学校体育館は179箇所で39位、中学校体育館は86箇所で40位と、順位は低めです。スポーツ年間行動者率（10歳以上）は2021年に61.4%で35位で、1996年の71.8%より低くなっています。小学5年男子の体力合計点は2025年度に53.82点で10位でした。",
+  "faq": [
+    {
+      "question": "島根県の社会体育施設数は全国で何位？",
+      "answer": "2021年の社会体育施設数は人口100万人当たり788施設で、47都道府県中4位です。全国でも多い方に入ります。1978年は140施設でした。"
+    },
+    {
+      "question": "島根県のスポーツ年間行動者率は全国で何位？",
+      "answer": "2021年の10歳以上のスポーツ年間行動者率は61.4%で、47都道府県中35位です。1996年は71.8%でした。"
+    },
+    {
+      "question": "島根県の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の20〜64歳（年齢調整）では、男性が1日7,886歩で39位、女性が1日6,693歩で34位です。"
+    },
+    {
+      "question": "島根県の小学5年生の体力合計点は全国で何位？",
+      "answer": "2025年度の小学5年男子は53.82点で47都道府県中10位、小学5年女子は54.23点で23位です。"
+    }
+  ]
+}

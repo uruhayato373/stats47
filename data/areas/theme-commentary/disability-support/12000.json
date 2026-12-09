@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "千葉県の精神及び行動の障害の受療率(外来)は人口10万対118人で、47都道府県中47位と最も低い水準です。身体障害者手帳交付数も2023年度に人口千人あたり28.3人で46位と少ない側にあります。入院の受療率は人口10万対132人で41位、障害者就職率(ハローワーク)は2024年度に41.9%で38位でした。就職率は2019年度の45.7%から2024年度は41.9%になっています。",
+  "faq": [
+    {
+      "question": "千葉県の身体障害者手帳交付数は全国で何位？",
+      "answer": "千葉県の身体障害者手帳交付数は2023年度に人口千人あたり28.3人で、47都道府県中46位と、全国で2番目に少ない水準です。1975年度は9.8人でした。"
+    },
+    {
+      "question": "千葉県の障害者就職率は全国で何位？",
+      "answer": "千葉県のハローワークでの障害者就職率は2024年度に41.9%で、47都道府県中38位です。2019年度は45.7%で、最新の値はそれより低くなっています。"
+    },
+    {
+      "question": "千葉県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の千葉県の受療率は、外来が人口10万対118人で47都道府県中47位と最も低く、入院は人口10万対132人で41位です。"
+    },
+    {
+      "question": "千葉県の知的障害者援護施設の状況は？",
+      "answer": "2011年の千葉県は、人口100万人あたりの施設数が8所で35位です。人口10万人あたりの定員数は42.1人で23位、在所者数は43人で21位でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "佐賀県の食卓と家計の支出では、牛肉の購入量が2025年に6,440gで47都道府県中16位と、上位に入っています。一方、食料費は106万円で36位、外食の支出額は16.3万円で37位と、下位に位置します。消費支出総額は357万円で30位、エンゲル係数は29.7%で29位です。エンゲル係数は2007年の22.9%から2025年に29.7%となりました。",
+  "faq": [
+    {
+      "question": "佐賀県の牛肉の購入量は全国で何位？",
+      "answer": "佐賀県の牛肉の購入量は2025年に6,440gで、47都道府県中16位です。2007年は9,229gでした。"
+    },
+    {
+      "question": "佐賀県の外食の支出額は全国で何位？",
+      "answer": "佐賀県の外食の支出額は2025年に16.3万円で、47都道府県中37位です。2000年は17.5万円でした。"
+    },
+    {
+      "question": "佐賀県のエンゲル係数は全国で何位？",
+      "answer": "佐賀県のエンゲル係数は2025年に29.7%で、47都道府県中29位です。2007年は22.9%でした。"
+    },
+    {
+      "question": "佐賀県の食料費は全国で何位？",
+      "answer": "佐賀県の食料費は2025年に106万円で、47都道府県中36位です。2000年は95.1万円でした。"
+    }
+  ]
+}

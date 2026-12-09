@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "鹿児島県で順位が最も高いのは空港数で、2007年の9か所は47都道府県中3位です。他市区町村への通勤者比率は2020年に14.5%で、47都道府県中46位と低い水準です。1975年は7%でした。鉄道駅数は2024年に134駅で35位です。自家用車通勤・通学者数は2020年に48.8万人で23位で、2010年の46.4万人から数字が上がっています。",
+  "faq": [
+    {
+      "question": "鹿児島県の空港数は全国で何位？",
+      "answer": "鹿児島県の空港数は2007年時点で9か所で、47都道府県中3位です。大きい順に並べると上位に入ります。"
+    },
+    {
+      "question": "鹿児島県の鉄道駅数は全国で何位？",
+      "answer": "鹿児島県の鉄道駅数は2024年に134駅で、47都道府県中35位です。大きい順では下位寄りの順位です。"
+    },
+    {
+      "question": "鹿児島県の他市区町村への通勤者比率は全国で何位？",
+      "answer": "2020年の他市区町村への通勤者比率は14.5%で、47都道府県中46位です。最も低い側に近い順位です。1975年は7%でした。"
+    },
+    {
+      "question": "鹿児島県の自家用車通勤・通学者数は何人？",
+      "answer": "2020年の自家用車通勤・通学者数は48.8万人で、47都道府県中23位です。2010年は46.4万人でした。"
+    }
+  ]
+}

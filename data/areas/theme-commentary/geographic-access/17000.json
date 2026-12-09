@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "石川県の鉄道駅数は2024年で81駅にとどまり、47都道府県中42位で、全国でも少ない側にあります。一方、空港数は2007年に2か所で8位、道の駅数は2026年に26か所で17位と、上位に入っています。バス事業者数は2013年度に94社で29位でした。1975年度は15社でした。他市区町村への通勤者比率は2020年に30.1%で26位、1975年は13.5%でした。",
+  "faq": [
+    {
+      "question": "石川県の鉄道駅数は全国で何位？",
+      "answer": "石川県の鉄道駅数は2024年時点で81駅です。47都道府県中42位で、全国の中では少ない側に入ります。"
+    },
+    {
+      "question": "石川県の道の駅や空港の数は全国で何位？",
+      "answer": "道の駅数は2026年で26か所あり、47都道府県中17位です。空港数は2007年で2か所あり、47都道府県中8位です。"
+    },
+    {
+      "question": "石川県のバス事業者数はどのくらい？",
+      "answer": "石川県のバス事業者数は2013年度で94社、47都道府県中29位です。最初の年にあたる1975年度は15社でした。"
+    },
+    {
+      "question": "石川県の自家用車通勤・通学者数はどう変わった？",
+      "answer": "自家用車で通勤・通学する人は、2010年の39.3万人から2020年は40.7万人でした。2020年は47都道府県中27位です。乗合バスの利用者は2010年の2万人に対し、2020年は1.8万人で19位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "museum-count-per-million",
+      "yearCode": "2021年"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "total-area-excluding-northern-territories-and-takeshima",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022年度"
+    },
+    {
+      "rankingKey": "room-utilization-rate",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "annual-precipitation",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "gas-station-count-per-100km",
+      "yearCode": "2023年度"
+    }
+  ],
+  "summary": "長野県は、人口100万人あたりの博物館数が2021年に40.8館で、47都道府県中最も多い1位です。女性の野菜摂取量（年齢調整値）も2024年に1日322gで1位となっています。有効求人倍率は2022年度に1.66倍で5位です。一方、客室稼働率は2024年に57.8%で、47都道府県中最も低い47位でした。総面積は135.6万haで4位です。",
+  "faq": [
+    {
+      "question": "長野県の博物館数は全国で何位？",
+      "answer": "長野県の人口100万人あたりの博物館数は、2021年に40.8館で、47都道府県中1位です。全国で最も多い水準にあります。"
+    },
+    {
+      "question": "長野県の女性の野菜摂取量は全国で何位？",
+      "answer": "長野県の女性の野菜摂取量（年齢調整値）は、2024年に1日322gで、47都道府県中1位です。全国で最も多くなっています。"
+    },
+    {
+      "question": "長野県の客室稼働率は全国で何位？",
+      "answer": "長野県の客室稼働率は2024年に57.8%で、47都道府県中47位です。全国で最も低い値となっています。"
+    },
+    {
+      "question": "長野県の有効求人倍率は全国で何位？",
+      "answer": "長野県の有効求人倍率は2022年度に1.66倍で、47都道府県中5位です。上位に入っています。"
+    }
+  ]
+}

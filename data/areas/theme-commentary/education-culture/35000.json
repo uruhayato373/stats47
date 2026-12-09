@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "山口県の教育・文化では、図書館数が人口100万人当たり41.4館（2021年）で47都道府県中9位と上位です。高等学校数は可住地100km²当たり4.37校（2024年度）で15位、中学校数は9.33校で18位です。一方、演芸・演劇・舞踊鑑賞の行動者率は10歳以上で3.7%（2021年）、47都道府県中42位と下位にあります。教員1人当たり小学校児童数は12.33人で31位です。図書館数は1975年の32.8館から41.4館になりました。",
+  "faq": [
+    {
+      "question": "山口県の図書館数は全国で何位？",
+      "answer": "山口県の図書館数は人口100万人当たり41.4館（2021年）で、47都道府県中9位です。1975年は32.8館でした。"
+    },
+    {
+      "question": "山口県の高等学校数は全国で何位？",
+      "answer": "山口県の高等学校数は可住地100km²当たり4.37校（2024年度）で、47都道府県中15位です。1975年度は5.09校でした。"
+    },
+    {
+      "question": "山口県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "山口県の演芸・演劇・舞踊鑑賞の行動者率は10歳以上で3.7%（2021年）で、47都道府県中42位と下位です。"
+    },
+    {
+      "question": "山口県の県内大学入学割合は全国で何位？",
+      "answer": "山口県の県内大学入学割合は同県出身入学者中26.4%（2024年度）で、47都道府県中30位です。1980年度は17.4%でした。"
+    }
+  ]
+}

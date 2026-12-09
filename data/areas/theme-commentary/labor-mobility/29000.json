@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "奈良県の人材流動性・雇用環境では、男性の月間平均実労働時間が2024年に178時間で47都道府県中6位（多い方から数えた順位）と上位です。離職率は2022年に4.1%で9位、失業率は2020年に4.1%で9位、テレワーク率は2022年に15.8%で9位といずれも高い側にあります。一方、有効求人倍率は2022年度に1.13倍で40位と低い側です。離職率は1977年の3.1%から2022年の4.1%になりました。",
+  "faq": [
+    {
+      "question": "奈良県の離職率は全国で何位？",
+      "answer": "奈良県の離職率は2022年に4.1%で、47都道府県中9位です。高い方から数えた順位です。1977年は3.1%でした。"
+    },
+    {
+      "question": "奈良県の有効求人倍率は全国で何位？",
+      "answer": "奈良県の有効求人倍率は2022年度に1.13倍で、47都道府県中40位です。高い方から数えると下位にあたります。1975年度は0.65倍でした。"
+    },
+    {
+      "question": "奈良県のテレワーク率は全国で何位？",
+      "answer": "奈良県のテレワーク率は2022年に15.8%で、47都道府県中9位です。高い方から数えた順位で、上位に入っています。"
+    },
+    {
+      "question": "奈良県の男性の月間平均実労働時間は全国で何位？",
+      "answer": "奈良県の男性の月間平均実労働時間は2024年に178時間で、47都道府県中6位です。長い方から数えた順位です。2020年は176時間でした。"
+    }
+  ]
+}

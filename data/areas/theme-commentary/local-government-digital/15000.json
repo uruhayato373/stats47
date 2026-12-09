@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-government-digital",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "prefectural-dx-online-procedure-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-dx-online-procedure-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-eltax-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-recruitment-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "新潟県の自治体DXでは、手続オンライン化率（2023年4月1日調査時点）が94.44%で47都道府県中2位、オンライン化済手続数も17手続で2位と上位です。一方、eLTAX申請利用率（2022年度）は67.4%で41位、環境性能割申告のオンライン利用率（2023年度）は6.87%で45位と下位にとどまります。採用試験申請利用率（2022年度）は96%で27位です。手続の整備は進んでいますが、税関連の利用率には差が見られます。",
+  "faq": [
+    {
+      "question": "新潟県の手続オンライン化率は全国で何位？",
+      "answer": "新潟県の手続オンライン化率は94.44%（2023年4月1日調査時点）で、47都道府県中2位です。オンライン化済手続数も17手続で2位です。"
+    },
+    {
+      "question": "新潟県のeLTAX申請利用率は全国で何位？",
+      "answer": "新潟県のeLTAX申請利用率（2022年度）は67.4%で、47都道府県中41位です。大きい順に並べると下位に近い位置です。"
+    },
+    {
+      "question": "新潟県の環境性能割申告のオンライン利用率は全国で何位？",
+      "answer": "2023年度の環境性能割申告のオンライン利用率は6.87%で、47都道府県中45位です。オンライン申請は1万件（28位）、申請総件数は14.7万件（16位）です。"
+    },
+    {
+      "question": "新潟県の採用試験申請利用率は全国で何位？",
+      "answer": "新潟県の採用試験申請利用率（2022年度）は96%で、47都道府県中27位です。中位に位置しています。"
+    }
+  ]
+}

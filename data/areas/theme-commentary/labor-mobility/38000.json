@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "愛媛県の転職率は2022年に3.3%で、47都道府県中46位と全国で最も低い側に入ります。就業異動率も2022年は6.6%で43位と低めです。一方、有効求人倍率は2022年度に1.54倍で14位と上位に入り、1975年度の0.55倍から上がっています。男性の月間平均実労働時間は2024年に177時間で11位、2020年の184時間より短くなりました。離職率は2022年に3.8%で18位です。",
+  "faq": [
+    {
+      "question": "愛媛県の転職率は全国で何位？",
+      "answer": "愛媛県の転職率は2022年に3.3%で、47都道府県中46位です。全国で最も低い側にあたります。1977年は2.9%でした。"
+    },
+    {
+      "question": "愛媛県の有効求人倍率は全国で何位？",
+      "answer": "愛媛県の有効求人倍率は2022年度に1.54倍で、47都道府県中14位です。1975年度は0.55倍でした。"
+    },
+    {
+      "question": "愛媛県の男性の労働時間は全国で何位？",
+      "answer": "愛媛県の男性の月間平均実労働時間は2024年に177時間で、47都道府県中11位です。2020年は184時間でした。"
+    },
+    {
+      "question": "愛媛県の離職率は全国で何位？",
+      "answer": "愛媛県の離職率は2022年に3.8%で、47都道府県中18位です。1977年は4%でした。"
+    }
+  ]
+}

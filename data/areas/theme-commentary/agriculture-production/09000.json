@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "栃木県は、年間生乳生産量が2025年（確報）に351,773tで47都道府県中2位、乳用牛飼養頭数も2025年に5.1万頭で2位と、酪農が全国上位です。乳用牛の飼養戸数は2025年2月1日現在531戸で3位です。農業産出額は2024年に3,448億円で9位で、1975年の2,458億円より増えています。耕地面積は2024年度に120,400haで9位ですが、1975年度の148,500haより減っています。",
+  "faq": [
+    {
+      "question": "栃木県の生乳生産量は全国で何位？",
+      "answer": "栃木県の年間生乳生産量は2025年（確報）で351,773tで、47都道府県中2位です。乳用牛飼養頭数も2025年に5.1万頭で2位です。"
+    },
+    {
+      "question": "栃木県の農業産出額は全国で何位？",
+      "answer": "栃木県の農業産出額は2024年に3,448億円で、47都道府県中9位です。1975年は2,458億円でした。"
+    },
+    {
+      "question": "栃木県の乳用牛の飼養戸数は全国で何位？",
+      "answer": "栃木県の乳用牛の飼養戸数は2025年2月1日現在で531戸あり、47都道府県中3位です。"
+    },
+    {
+      "question": "栃木県の農家数は全国で何位で、昔と比べてどう変わった？",
+      "answer": "栃木県の農家数は2019年に46,202戸で、47都道府県中15位です。1975年の107,590戸から減っています。"
+    }
+  ]
+}

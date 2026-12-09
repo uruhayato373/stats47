@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "福岡県の2022年度の地方財政では、人件費割合が17.43%で47都道府県中44位と低い水準です。1975年度は50.76%でした。将来負担比率は250.7%で5位、経常収支比率は96.2%で7位、扶助費割合は3.07%で6位と、いずれも高い側に位置します。財政力指数は0.62で9位です。1975年度は0.6でした。",
+  "faq": [
+    {
+      "question": "福岡県の将来負担比率は全国で何位ですか？",
+      "answer": "福岡県の2022年度の将来負担比率は250.7%で、47都道府県中5位です。全国で高い側にあたります。2011年度は257.3%でした。"
+    },
+    {
+      "question": "福岡県の経常収支比率は全国で何位ですか？",
+      "answer": "福岡県の2022年度の経常収支比率は96.2%で、47都道府県中7位です。全国で高い側にあたります。1975年度は93.9%でした。"
+    },
+    {
+      "question": "福岡県の人件費割合は全国で何位ですか？",
+      "answer": "福岡県の2022年度の人件費割合は17.43%で、47都道府県中44位です。全国で低い側にあたります。1975年度は50.76%でした。"
+    },
+    {
+      "question": "福岡県の財政力指数は全国で何位ですか？",
+      "answer": "福岡県の2022年度の財政力指数は0.62で、47都道府県中9位です。1975年度は0.6でした。"
+    }
+  ]
+}

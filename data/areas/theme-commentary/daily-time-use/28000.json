@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "兵庫県の男性の睡眠時間は2021年に471分で、47都道府県中45位と下位です。男性の家事時間も22分で44位にとどまります。女性有業者の仕事時間は273分で40位、女性の睡眠時間は464分で36位です。一方、女性有業者の趣味・娯楽時間は32分で10位と上位に入ります。女性の家事時間は1991年の189分から2021年の157分になりました。",
+  "faq": [
+    {
+      "question": "兵庫県の男性の睡眠時間は全国で何位？",
+      "answer": "2021年の兵庫県の男性の睡眠時間は471分で、47都道府県中45位です。1986年は472分でした。女性は464分で36位となっています。"
+    },
+    {
+      "question": "兵庫県の女性有業者の趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の兵庫県の女性有業者の趣味・娯楽時間は32分で、47都道府県中10位です。1981年の19分から、2021年は32分になりました。男性有業者は48分で20位です。"
+    },
+    {
+      "question": "兵庫県の家事時間は男女でどう違う？",
+      "answer": "2021年の兵庫県の家事時間は、女性が157分で47都道府県中16位、男性が22分で44位です。男性は1991年の8分から2021年の22分になり、女性は189分から157分になりました。"
+    },
+    {
+      "question": "兵庫県の有業者の仕事時間は全国で何位？",
+      "answer": "2021年の兵庫県の有業者の仕事時間は、女性が273分で47都道府県中40位、男性が389分で24位です。1981年は女性が345分、男性が435分でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "佐賀県の飲食・生活関連サービスは、全国の中では下位の指標が目立ちます。映像・音声・文字情報制作業の事業所数は2021年に60事業所で、47都道府県中47位と最も少ない水準です。同じ業種の企業売上高は2020年（2021年調査）に65.8億円で43位でした。洗濯・理容・美容・浴場業の事業所数は2021年に2,437事業所で45位、従業者数は7,316人で42位です。一方、飲食店数は2006年に人口千人あたり5.16店で33位となり、1975年の4.11店より多くなっています。",
+  "faq": [
+    {
+      "question": "佐賀県の映像・音声・文字情報制作業の事業所数は全国で何位？",
+      "answer": "2021年の事業所数は60事業所で、47都道府県中47位です。順位は大きい順で、全国で最も少ない水準です。従業者数は704人で36位、企業売上高は65.8億円で43位でした。"
+    },
+    {
+      "question": "佐賀県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の事業所数は2,437事業所で、47都道府県中45位です。従業者数は7,316人で42位となっています。全国の中では少ない側に位置します。"
+    },
+    {
+      "question": "佐賀県の洗濯・理容・美容・浴場業の売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の企業売上高は282億円で、47都道府県中40位です。同じ年の企業純付加価値額は112億円で、42位でした。"
+    },
+    {
+      "question": "佐賀県の人口あたりの飲食店数は全国で何位？",
+      "answer": "2006年の飲食店数は人口千人あたり5.16店で、47都道府県中33位です。1975年は人口千人あたり4.11店だったため、2006年のほうが多くなっています。"
+    }
+  ]
+}

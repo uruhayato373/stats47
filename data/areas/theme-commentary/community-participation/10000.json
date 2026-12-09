@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "群馬県の図書館蔵書数は2021年に752万冊で、47都道府県中19位です。図書館登録者数は2020年度に49.3万人で17位でした。ボランティアの年間行動者率（10歳以上）は2021年に19.2%で26位、まちづくり活動の年間行動者率（10歳以上）は9.4%で22位です。ボランティアの行動者率は2001年の32.7%から2021年の19.2%へ、図書館登録者数は2007年度の67.2万人から2020年度の49.3万人へ、それぞれ低くなっています。",
+  "faq": [
+    {
+      "question": "群馬県の図書館登録者数は全国で何位？",
+      "answer": "群馬県の図書館登録者数は2020年度に49.3万人で、47都道府県中17位です。2007年度は67.2万人でした。"
+    },
+    {
+      "question": "群馬県のボランティア行動者率は全国で何位？",
+      "answer": "群馬県のボランティア年間行動者率（10歳以上）は2021年に19.2%で、47都道府県中26位です。2001年は32.7%でした。"
+    },
+    {
+      "question": "群馬県の選挙投票率は全国で何位？",
+      "answer": "2019年の市区町村長選挙投票率は54.41%で40都道府県中21位、都道府県議会議員選挙投票率は43.49%で41都道府県中26位です。2007年はそれぞれ64.47%と55.51%でした。"
+    },
+    {
+      "question": "群馬県の図書館の蔵書数と館外貸出冊数は全国で何位？",
+      "answer": "図書館蔵書数は2021年に752万冊で47都道府県中19位です。図書館館外貸出冊数は2020年度に709万冊で23位で、2007年度は812万冊でした。"
+    }
+  ]
+}

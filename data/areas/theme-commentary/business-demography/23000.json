@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "愛知県の開業率（雇用保険適用事業所）は2024年度に4.5%で、47都道府県中2位です。廃業率は4.2%で4位に入ります。年度内の新規成立事業所数は5,573所、消滅事業所数は5,292所で、どちらも3位です。開業率は2022年度の4.7%から4.5%になり、廃業率は3.8%から4.2%になりました。2021年の会社・個人経営の企業総数は19.6万企業等で、3位です。",
+  "faq": [
+    {
+      "question": "愛知県の開業率は全国で何位？",
+      "answer": "愛知県の開業率（雇用保険適用事業所）は2024年度に4.5%で、47都道府県中2位です。2022年度は4.7%でした。"
+    },
+    {
+      "question": "愛知県の廃業率は全国で何位？",
+      "answer": "愛知県の廃業率（雇用保険適用事業所）は2024年度に4.2%で、47都道府県中4位に高い水準です。2022年度は3.8%でした。"
+    },
+    {
+      "question": "愛知県の新規成立事業所数と消滅事業所数は全国で何位？",
+      "answer": "2024年度の年度内の新規成立事業所数は5,573所、消滅事業所数は5,292所で、どちらも47都道府県中3位です。2022年度は新規成立が5,777所、消滅が4,694所でした。"
+    },
+    {
+      "question": "愛知県の企業数は全国で何位？",
+      "answer": "2021年の愛知県の会社・個人経営の企業総数は19.6万企業等で、47都道府県中3位です。常用雇用者0〜4人の企業数は14.2万企業等で、こちらも3位です。"
+    }
+  ]
+}

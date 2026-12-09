@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "鹿児島県の農業産出額は2024年で5,689億円で、47都道府県中2位です。1975年は2,714億円でした。農業就業者1人当たりの農業産出額も2018年に840万円で2位で、1989年の295万円から高くなっています。耕地面積は2024年度に110,400haで12位ですが、1975年度の155,300haより少なくなっています。農家数は2019年に48,360戸で12位で、1975年の191,070戸より少ない状況です。",
+  "faq": [
+    {
+      "question": "鹿児島県の農業産出額は全国で何位？",
+      "answer": "鹿児島県の農業産出額は2024年で5,689億円で、47都道府県中2位です。1975年は2,714億円でした。"
+    },
+    {
+      "question": "鹿児島県の農業就業者1人当たり農業産出額は全国で何位？",
+      "answer": "2018年の農業就業者1人当たり農業産出額は840万円で、47都道府県中2位です。1989年は295万円でした。"
+    },
+    {
+      "question": "鹿児島県の耕地面積と農家数は全国で何位？",
+      "answer": "耕地面積は2024年度に110,400haで12位、農家数は2019年に48,360戸で12位です。1975年は耕地面積が155,300ha(年度)、農家数が191,070戸でした。"
+    },
+    {
+      "question": "鹿児島県の生乳生産量は全国で何位？",
+      "answer": "2025年(確報)の年間生乳生産量は66,112tで、47都道府県中19位です。乳用牛の飼養戸数は2025年2月1日現在で124戸、19位です。"
+    }
+  ]
+}

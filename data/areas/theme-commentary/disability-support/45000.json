@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮崎県の入院の精神及び行動の障害の受療率は人口10万対318人で、47都道府県中4位と高い側にあります。身体障害者手帳交付数は2023年度に人口千人あたり53.3人で6位です。1975年度は35.1人でした。知的障害者援護施設定員数は2011年に人口10万人あたり68人で12位です。障害者就職率（ハローワーク）は2024年度に51.4%で11位ですが、2019年度は56.1%でした。",
+  "faq": [
+    {
+      "question": "宮崎県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の宮崎県の身体障害者手帳交付数は人口千人あたり53.3人で、47都道府県中6位です。1975年度は35.1人でした。"
+    },
+    {
+      "question": "宮崎県の障害者就職率は全国で何位？",
+      "answer": "2024年度のハローワークでの障害者就職率は51.4%で、47都道府県中11位です。2019年度は56.1%でした。"
+    },
+    {
+      "question": "宮崎県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の入院の受療率は人口10万対318人で47都道府県中4位です。外来は人口10万対200人で26位です。"
+    },
+    {
+      "question": "宮崎県の知的障害者援護施設の定員数は全国で何位？",
+      "answer": "2011年の知的障害者援護施設定員数は人口10万人あたり68人で、47都道府県中12位です。1975年は33人でした。"
+    }
+  ]
+}

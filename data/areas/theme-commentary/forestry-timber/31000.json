@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "鳥取県は林野面積割合が2019年に73.4%で、47都道府県中13位と上位です。一方、製材工場数（7.5kW以上）は2024年（確報）で35工場と41位、製材品出荷量は18千m³で39位にとどまります。すぎの素材生産量は160千m³で20位、素材生産量全体は208千m³で25位です。森林面積は2019年に257,355haで33位、林道延長は2022年度に1,406kmで36位です。",
+  "faq": [
+    {
+      "question": "鳥取県の林野面積割合は全国で何位？",
+      "answer": "2019年の林野面積割合は73.4%で、47都道府県中13位です。1980年は73.9%でした。県の面積に占める森林の割合は、全国でも高い方に入ります。"
+    },
+    {
+      "question": "鳥取県の素材生産量は全国で何位？",
+      "answer": "2024年（確報）の素材生産量は208千m³で、47都道府県中25位です。内訳では、すぎが160千m³で20位、ひのきが29千m³で27位です。"
+    },
+    {
+      "question": "鳥取県の製材工場数と製材品出荷量は全国で何位？",
+      "answer": "2024年（確報）の製材工場数（7.5kW以上）は35工場で47都道府県中41位です。製材品出荷量は18千m³で39位となっています。"
+    },
+    {
+      "question": "鳥取県の林道延長は以前と比べてどうなっている？",
+      "answer": "林道延長は1980年度に895kmでしたが、2022年度には1,406kmとなっています。2022年度の順位は47都道府県中36位です。"
+    }
+  ]
+}

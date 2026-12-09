@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "静岡県の農家数は2019年に50,736戸で、47都道府県中9位と上位です。基幹的農業従事者数（販売農家）は2014年に5.1万人で13位でした。年間生乳生産量は2025年（確報）に88,422tで11位、乳用牛飼養頭数は2025年に1.2万頭で12位です。農業産出額は2024年に2,396億円で18位となっています。農家数は1975年の137,790戸から2019年の50,736戸になりました。",
+  "faq": [
+    {
+      "question": "静岡県の農業産出額は全国で何位？",
+      "answer": "静岡県の農業産出額は2024年に2,396億円で、47都道府県中18位です。1975年は2,787億円でした。"
+    },
+    {
+      "question": "静岡県の農家数は全国で何位？",
+      "answer": "静岡県の農家数は2019年に50,736戸で、47都道府県中9位です。1975年は137,790戸でした。"
+    },
+    {
+      "question": "静岡県の生乳生産量は全国で何位？",
+      "answer": "静岡県の年間生乳生産量は2025年（確報）に88,422tで、47都道府県中11位です。乳用牛飼養頭数は2025年に1.2万頭で12位です。"
+    },
+    {
+      "question": "静岡県の耕地面積は全国で何位？",
+      "answer": "静岡県の耕地面積は2024年度に58,300haで、47都道府県中22位です。1975年度は107,600haでした。"
+    }
+  ]
+}

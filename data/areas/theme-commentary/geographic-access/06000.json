@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "山形県の交通空白と生活アクセスでは、空港数が2007年で2か所と47都道府県中8位で、最も目立って上位にあります。一方、乗合バス通勤・通学者数は2020年に3,595人で39位、鉄道駅数は2024年に129駅で37位と下位です。乗合バス通勤・通学者数は2010年の4,466人から2020年に3,595人になりました。自家用車通勤・通学者数は2020年に40.1万人で29位で、2010年は40.2万人でした。",
+  "faq": [
+    {
+      "question": "山形県の鉄道駅数は全国で何位？",
+      "answer": "山形県の鉄道駅数は2024年で129駅です。47都道府県中37位で、多い方から数えると下位に入ります。"
+    },
+    {
+      "question": "山形県の乗合バス通勤・通学者数は全国で何位？",
+      "answer": "2020年の乗合バス通勤・通学者数は3,595人で、47都道府県中39位です。2010年は4,466人でした。"
+    },
+    {
+      "question": "山形県の空港数は全国で何位？",
+      "answer": "山形県の空港数は2007年で2か所です。47都道府県中8位で、今回の指標の中では最も上位にあります。"
+    },
+    {
+      "question": "山形県の他市区町村への通勤者比率はどのくらい？",
+      "answer": "2020年の他市区町村への通勤者比率は27.5%で、47都道府県中34位です。1975年は10.7%でした。"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "natural-environment",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "natural-environment-conservation-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nature-park-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "national-quasi-national-park-visits",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "宮崎県は林野面積割合が2019年に75.5%で、47都道府県中7位（最も高い方から数えた順位）と上位にあります。森林面積は584,379haで13位です。1980年は582,484ha、林野面積割合は75.3%でした。自然公園面積は2024年度に91,919haで21位、国立・国定公園の年間延べ利用者数は2024年（暦年）に702万人で27位です。自然環境保全地域面積は2024年度に183.97haで36位です。",
+  "faq": [
+    {
+      "question": "宮崎県の林野面積割合は全国で何位？",
+      "answer": "宮崎県の林野面積割合は2019年に75.5%で、47都道府県中7位です。1980年は75.3%でした。森林が県土の大きな部分を占めています。"
+    },
+    {
+      "question": "宮崎県の森林面積は全国で何位？",
+      "answer": "宮崎県の森林面積は2019年に584,379haで、47都道府県中13位です。1980年は582,484haでした。"
+    },
+    {
+      "question": "宮崎県の自然公園面積は全国で何位？",
+      "answer": "宮崎県の自然公園面積は2024年度に91,919haで、47都道府県中21位です。1975年度は83,304haでした。"
+    },
+    {
+      "question": "宮崎県の国立・国定公園の利用者数は全国で何位？",
+      "answer": "宮崎県の国立・国定公園の年間延べ利用者数は2024年（暦年）に702万人で、47都道府県中27位です。"
+    }
+  ]
+}

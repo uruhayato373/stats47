@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "滋賀県の暮らし・住まいで順位が目立つのは核家族世帯率で、2020年は57.95％と47都道府県中4位、全国で4番目に高い水準です。持ち家率は2023年に70.9％で13位、持ち家の1住宅当たり延べ面積は137.2m²で15位でした。一方、空き家率は2023年に12.3％で41位、単独世帯割合は2020年に31.9％で37位です。単独世帯割合は1980年の8.53％から上がりました。",
+  "faq": [
+    {
+      "question": "滋賀県の核家族世帯率は全国で何位？",
+      "answer": "2020年の滋賀県の核家族世帯率は57.95％で、47都道府県中4位です。全国で4番目に高い水準です。1980年は56.52％でした。"
+    },
+    {
+      "question": "滋賀県の持ち家率は全国で何位？",
+      "answer": "2023年の滋賀県の持ち家率は70.9％で、47都道府県中13位です。1978年は78.5％でした。持ち家の1住宅当たり延べ面積は137.2m²で15位です。"
+    },
+    {
+      "question": "滋賀県の空き家率は全国で何位？",
+      "answer": "2023年の滋賀県の空き家率は12.3％で、47都道府県中41位です。1978年は9.7％でした。"
+    },
+    {
+      "question": "滋賀県の単独世帯割合はどのくらい？",
+      "answer": "2020年の滋賀県の単独世帯割合は31.9％で、47都道府県中37位です。1980年は8.53％でした。世帯数は2020年に57.1万世帯で28位です。"
+    }
+  ]
+}

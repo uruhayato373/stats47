@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "茨城県の男女共同参画で目立つのは、県の管理職に占める女性の割合が17.8%で47都道府県中12位と上位にあることです。女性パートタイム時給も2024年に1,310円で15位で、2020年の1,178円から上がっています。一方、男女間賃金比（女性／男性）は2022年に74.1%で44位と下位です。県議会議員に占める女性の割合は10.2%で34位でした。男性の家事時間は2021年に1日平均24分で、1991年の9分から長くなっています。",
+  "faq": [
+    {
+      "question": "茨城県の男女間賃金比は全国で何位？",
+      "answer": "茨城県の男女間賃金比（女性／男性）は2022年に74.1%で、47都道府県中44位です。2021年も74.1%でした。順位は下位にあたります。"
+    },
+    {
+      "question": "茨城県の女性パートタイム時給は全国で何位？",
+      "answer": "茨城県の女性パートタイム時給は2024年に1,310円で、47都道府県中15位です。2020年は1,178円でした。"
+    },
+    {
+      "question": "茨城県の管理職に占める女性の割合は全国で何位？",
+      "answer": "茨城県の管理職に占める女性の割合は、原則2025年4月1日現在で17.8%です。47都道府県中12位で、上位に入っています。"
+    },
+    {
+      "question": "茨城県の県議会議員に占める女性の割合は全国で何位？",
+      "answer": "茨城県の都道府県議会議員に占める女性の割合は、2024年12月31日現在で10.2%です。47都道府県中34位となっています。"
+    }
+  ]
+}

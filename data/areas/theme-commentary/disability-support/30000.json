@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "和歌山県は、身体障害者手帳の交付数が2023年度で人口千人あたり58.2人と、47都道府県中1位で最も多い県です。1975年度は29人でした。知的障害者援護施設は2011年に人口100万人あたり10.1所で22位、定員数は人口10万人あたり47.3人で20位、在所者数は人口10万人あたり48.3人で19位と、中位に位置します。ハローワークでの障害者就職率は2024年度に44.7%で30位で、2019年度の45.4%から下がっています。",
+  "faq": [
+    {
+      "question": "和歌山県の身体障害者手帳の交付数は全国で何位？",
+      "answer": "2023年度の身体障害者手帳交付数は人口千人あたり58.2人で、47都道府県中1位です。最も多い水準にあります。1975年度は人口千人あたり29人でした。"
+    },
+    {
+      "question": "和歌山県の障害者就職率は全国で何位？",
+      "answer": "ハローワークでの障害者就職率は2024年度に44.7%で、47都道府県中30位です。2019年度は45.4%で、最新の値はそれより低くなっています。"
+    },
+    {
+      "question": "和歌山県の知的障害者援護施設は全国でどのくらい？",
+      "answer": "2011年の施設数は人口100万人あたり10.1所で22位、定員数は人口10万人あたり47.3人で20位、在所者数は人口10万人あたり48.3人で19位です。いずれも中位にあたります。"
+    },
+    {
+      "question": "和歌山県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の受療率は、外来が人口10万人あたり189人で47都道府県中30位、入院が人口10万人あたり171人で31位です。"
+    }
+  ]
+}

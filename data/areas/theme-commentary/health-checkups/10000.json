@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "群馬県の特定保健指導実施率は2024年度で21.81%と、47都道府県中45位で最も低い側にあります。一方、女性の野菜摂取量（年齢調整）は2024年10〜11月で289g/日、47都道府県中4位と上位です。男性の野菜摂取量（年齢調整）も289g/日で11位でした。就寝前2時間以内の夕食が週3回以上の人の割合は2023年度で27.31%、13位です。特定健診受診率は2024年度で59.82%、24位と中位でした。",
+  "faq": [
+    {
+      "question": "群馬県の特定保健指導実施率は全国で何位？",
+      "answer": "群馬県の特定保健指導実施率は2024年度で21.81%です。47都道府県中45位で、実施率が最も低い側に入ります。"
+    },
+    {
+      "question": "群馬県の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の年齢調整した野菜摂取量は、男性が289g/日で47都道府県中11位、女性が289g/日で4位です。女性のほうが順位は高くなっています。"
+    },
+    {
+      "question": "群馬県の特定健診受診率は全国で何位？",
+      "answer": "群馬県の特定健診受診率（県別推計対象者が分母）は2024年度で59.82%です。47都道府県中24位で、ちょうど中位あたりです。"
+    },
+    {
+      "question": "群馬県の歯科健診受診延人員は増えている？",
+      "answer": "歯科健診受診延人員は人口千人あたり、2021年度が23.1人、2023年度が23.3人です。2023年度の順位は47都道府県中20位です。"
+    }
+  ]
+}

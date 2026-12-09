@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "石川県の認定こども園数は、2024年時点で0～5歳人口10万人当たり543園で、47都道府県中2位と上位です。保育士1人当たりの保育所等在所児数は2020年に12.71人で3位、育児をしている人の就業率は2022年に91.6%で4位でした。一方、保育士の平均年収は2023年に347万円で37位、保育所等利用率は2020年に87.8%で38位と下位です。",
+  "faq": [
+    {
+      "question": "石川県の認定こども園数は全国で何位？",
+      "answer": "2024年の石川県の認定こども園数は、0～5歳人口10万人当たり543園で、47都道府県中2位です。2015年は157.8園でした。"
+    },
+    {
+      "question": "石川県の育児をしている人の就業率は全国で何位？",
+      "answer": "2022年の石川県の育児をしている人の就業率は91.6%で、47都道府県中4位です。全国でも高い水準にあります。"
+    },
+    {
+      "question": "石川県の保育士の平均年収は全国で何位？",
+      "answer": "2023年の石川県の保育士の平均年収は347万円で、47都道府県中37位です。2020年は359万円でした。"
+    },
+    {
+      "question": "石川県の保育所等利用率は全国で何位？",
+      "answer": "2020年の石川県の保育所等利用率（在所児数／定員数）は87.8%で、47都道府県中38位です。1975年は95%でした。"
+    }
+  ]
+}

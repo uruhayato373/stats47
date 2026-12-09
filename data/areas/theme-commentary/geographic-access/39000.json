@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "高知県は、自家用車通勤・通学者数が2020年に18.6万人で47都道府県中47位、最も少ない順位です。乗合バス通勤・通学者数も2020年に2,297人で47位と最も少なく、2010年の3,426人から数を減らしています。バス事業者数は2013年度に68社で40位で、1975年度は35社でした。他市区町村への通勤者比率は2020年に23.5%で35位、1975年の10.7%から上がっています。鉄道駅数は2024年に178駅で21位です。",
+  "faq": [
+    {
+      "question": "高知県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "高知県の自家用車通勤・通学者数は2020年に18.6万人で、47都道府県中47位です。最も少ない順位にあたります。2010年は18.2万人でした。"
+    },
+    {
+      "question": "高知県の乗合バス通勤・通学者数は全国で何位？",
+      "answer": "2020年の乗合バス通勤・通学者数は2,297人で、47都道府県中47位と最も少ない順位です。2010年は3,426人でした。"
+    },
+    {
+      "question": "高知県のバス事業者数は何社で、全国で何位？",
+      "answer": "高知県のバス事業者数は2013年度に68社で、47都道府県中40位です。1975年度は35社でした。"
+    },
+    {
+      "question": "高知県の鉄道駅数や道の駅数は全国で何位？",
+      "answer": "鉄道駅数は2024年に178駅で47都道府県中21位です。道の駅数は2026年に26か所で17位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "京都府の建設業は、全国の中では中位に位置する指標が多くなっています。2023年度の許可業者数は6,944業者で47都道府県中17位、元請完成工事高は8,792億円で19位です。2020年の建設業就業者総数（常住地別）は6.2万人で22位、女性の建設業就業者は1.1万人で22位でした。一方、2023年の建築技術者の推計年収は533万円で33位と、他の指標より低い順位です。",
+  "faq": [
+    {
+      "question": "京都府の建設業の許可業者数は全国で何位？",
+      "answer": "京都府の2023年度の建設業許可業者数は6,944業者で、47都道府県中17位です。2000年度は5,432業者でした。"
+    },
+    {
+      "question": "京都府の元請完成工事高は全国で何位？",
+      "answer": "京都府の2023年度の元請完成工事高は8,792億円で、47都道府県中19位です。最初の年である1975年度は2,618億円でした。"
+    },
+    {
+      "question": "京都府の建設業の就業者は何人で、全国で何位？",
+      "answer": "京都府の2020年の建設業就業者総数（常住地別）は6.2万人で、47都道府県中22位です。このうち女性は1.1万人で22位、30歳未満は6,031人で23位です。"
+    },
+    {
+      "question": "京都府の建築技術者の推計年収は全国で何位？",
+      "answer": "京都府の2023年の建築技術者の推計年収（2022年）は533万円で、47都道府県中33位です。2020年は666万円でした。"
+    }
+  ]
+}

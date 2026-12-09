@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "青森県の情報通信業で順位が低めなのは平均年収です。情報通信業の平均年収は2023年に475万円で47都道府県中43位、ソフトウェア作成者の平均年収は432万円で44位でした。事業所数は2021年に390事業所で33位、県内総生産（名目・2015年基準）は2021年度に1,105億円で33位です。従業者数は2021年に6,018人で29位でした。",
+  "faq": [
+    {
+      "question": "青森県の情報通信業の平均年収は全国で何位？",
+      "answer": "青森県の情報通信業の平均年収は2023年に475万円で、47都道府県中43位でした。2020年は485万円でした。"
+    },
+    {
+      "question": "青森県のソフトウェア作成者の平均年収はいくら？",
+      "answer": "青森県のソフトウェア作成者の平均年収は2023年に432万円で、47都道府県中44位です。2020年は427万円でした。"
+    },
+    {
+      "question": "青森県の情報通信業の事業所数は全国で何位？",
+      "answer": "青森県の情報通信業の事業所数は2021年に390事業所で、47都道府県中33位です。2011年は446事業所でした。"
+    },
+    {
+      "question": "青森県の情報通信業の従業者数は何人？",
+      "answer": "青森県の情報通信業の従業者数は2021年に6,018人で、47都道府県中29位です。2011年は6,261人でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "山形県の県庁所在市の住宅・土地のための負債は2025年に749万円で、47都道府県中8位と上位です。負債現在高も813万円で10位、勤労者世帯の平均貯蓄率は2024年に38.8%で12位でした。一方、二人以上世帯の金融資産残高は2019年に1,163万円で36位、預貯金が金融資産に占める割合は63.8%で32位です。貯蓄現在高は2025年に1,904万円で22位、2002年の1,304万円から数字が大きくなっています。",
+  "faq": [
+    {
+      "question": "山形県の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は2025年に1,904万円で、47都道府県中22位です。2002年は1,304万円でした。"
+    },
+    {
+      "question": "山形県の負債現在高は全国で何位？",
+      "answer": "県庁所在市の負債現在高は2025年に813万円で、47都道府県中10位です。住宅・土地のための負債は749万円で8位でした。2002年の負債現在高は590万円です。"
+    },
+    {
+      "question": "山形県の平均貯蓄率は全国で何位？",
+      "answer": "勤労者世帯の平均貯蓄率は2024年に38.8%で、47都道府県中12位です。1975年は15.3%でした。"
+    },
+    {
+      "question": "山形県の金融資産残高は全国で何位？",
+      "answer": "二人以上世帯1世帯当たりの金融資産残高は2019年に1,163万円で、47都道府県中36位です。預貯金が金融資産に占める割合は63.8%で32位でした。"
+    }
+  ]
+}

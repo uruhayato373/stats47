@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "福井県は、持ち家の延べ面積が1住宅当たり163.5m²で47都道府県中2位と広く、借家も51.9m²で5位です。持ち家率は73.5%で7位でした。一方、単独世帯割合は29.68%で43位、世帯数は29.2万世帯で45位、DID人口密度はDID面積1km²当たり3,893.8人で42位と、低い側に入ります。空き家率は15.6%で25位です。",
+  "faq": [
+    {
+      "question": "福井県の持ち家の広さは全国で何位？",
+      "answer": "2023年の福井県の持ち家延べ面積は1住宅当たり163.5m²で、47都道府県中2位です。1978年は143.6m²でした。借家は51.9m²で5位です。"
+    },
+    {
+      "question": "福井県の持ち家率は全国で何位？",
+      "answer": "2023年の福井県の持ち家率は73.5%で、47都道府県中7位です。1978年は81.8%でした。"
+    },
+    {
+      "question": "福井県の空き家率は全国で何位？",
+      "answer": "2023年の福井県の空き家率は15.6%で、47都道府県中25位です。1978年は6.5%でした。"
+    },
+    {
+      "question": "福井県の単独世帯割合は全国で何位？",
+      "answer": "2020年の福井県の単独世帯割合は29.68%で、47都道府県中43位です。1980年は10.05%でした。核家族世帯率は53.49%で34位です。"
+    }
+  ]
+}

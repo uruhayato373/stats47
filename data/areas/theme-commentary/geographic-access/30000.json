@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "和歌山県で全国順位が最も高いのは道の駅数で、2026年に36か所あり、47都道府県中9位です。一方、乗合バス通勤・通学者数は2020年に2,619人で44位、バス事業者数は2013年度に57社で43位、自家用車通勤・通学者数は2020年に25.5万人で42位と、下位に位置します。乗合バス通勤・通学者数は2010年の3,195人から2020年の2,619人になりました。鉄道駅数は2024年に130駅で36位です。",
+  "faq": [
+    {
+      "question": "和歌山県の道の駅数は全国で何位？",
+      "answer": "和歌山県の道の駅数は2026年に36か所で、47都道府県中9位です。大きい順に並べると上位に入り、この分野で順位が最も高い指標です。"
+    },
+    {
+      "question": "和歌山県の乗合バス通勤・通学者数は全国で何位？",
+      "answer": "2020年の乗合バス通勤・通学者数は2,619人で、47都道府県中44位です。2010年は3,195人でした。"
+    },
+    {
+      "question": "和歌山県の鉄道駅数は全国で何位？",
+      "answer": "和歌山県の鉄道駅数は2024年に130駅で、47都道府県中36位です。"
+    },
+    {
+      "question": "和歌山県のバス事業者数は全国で何位？",
+      "answer": "2013年度のバス事業者数は57社で、47都道府県中43位です。1975年度は29社でした。"
+    }
+  ]
+}

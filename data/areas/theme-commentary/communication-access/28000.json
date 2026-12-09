@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "兵庫県の携帯電話通信料（1世帯の年間支出）は2025年で8.4万円と、47都道府県中47位で最も低くなっています。公衆電話設置台数は人口千人あたり0.64個で43位と下位です。一方、ブロードバンド契約数は2024年度に449万契約で7位と上位にあり、2012年度の173万契約から増えました。パソコン所有数量は二人以上世帯千世帯あたり1,410台（2014年）で9位です。インターネット接続料の年間支出は3.8万円で13位です。",
+  "faq": [
+    {
+      "question": "兵庫県の携帯電話通信料は全国で何位？",
+      "answer": "兵庫県の携帯電話通信料（1世帯の年間支出）は2025年で8.4万円です。47都道府県中47位で、最も低い水準です。2000年は2.2万円でした。"
+    },
+    {
+      "question": "兵庫県のブロードバンド契約数は全国で何位？",
+      "answer": "兵庫県のブロードバンド契約数（3.9〜4世代携帯電話アクセスを除く）は2024年度に449万契約で、47都道府県中7位です。2012年度は173万契約でした。"
+    },
+    {
+      "question": "兵庫県の公衆電話設置台数は全国で何位？",
+      "answer": "兵庫県の公衆電話設置台数は2024年度に人口千人あたり0.64個で、47都道府県中43位です。全国でも少ない側に入ります。"
+    },
+    {
+      "question": "兵庫県の携帯電話契約数は全国で何位？",
+      "answer": "兵庫県の携帯電話契約数は2023年度に人口千人あたり1,082.1契約で、47都道府県中27位です。2000年度は445.7契約でした。"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "愛知県の2025年の物価は、全国を100とした指数で、総合が98で47都道府県中32位です。目立つのは食料で97.4と42位、光熱・水道は96.4と41位で、いずれも下位に入ります。家賃除く総合は98.4で37位です。一方、住居は94.6ですが17位で、中位に位置します。総合は2013年の98.8から2025年の98になりました。食料は2013年の99.1から2025年は97.4になっています。",
+  "faq": [
+    {
+      "question": "愛知県の食料の物価は全国で何位？",
+      "answer": "愛知県の2025年の食料は全国を100として97.4で、47都道府県中42位です。大きい順の順位なので、物価水準は低い側にあります。2013年は99.1でした。"
+    },
+    {
+      "question": "愛知県の光熱・水道の物価は全国で何位？",
+      "answer": "愛知県の2025年の光熱・水道は全国を100として96.4で、47都道府県中41位です。2013年は96.2でした。"
+    },
+    {
+      "question": "愛知県の総合物価は全国で何位？",
+      "answer": "愛知県の2025年の総合は全国を100として98で、47都道府県中32位です。2013年は98.8でした。家賃除く総合は98.4で37位です。"
+    },
+    {
+      "question": "愛知県の住居の物価は全国で何位？",
+      "answer": "愛知県の2025年の住居は全国を100として94.6で、47都道府県中17位です。2013年の96.5から2025年は94.6になりました。"
+    }
+  ]
+}

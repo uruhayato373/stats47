@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "北海道の建設業で特に目立つのは、建築技術者の推計年収です。2023年の654万円は47都道府県中2位で、2020年は497万円でした。55歳以上の建設業就業者は2020年に8.8万人で3位です。元請完成工事高は2023年度に2.9兆円で5位となり、1975年度の1.2兆円から並べて見ると大きくなっています。従業者数も2021年に18.3万人で5位ですが、2011年は19万人でした。",
+  "faq": [
+    {
+      "question": "北海道の建設業の元請完成工事高は全国で何位？",
+      "answer": "北海道の元請完成工事高は2023年度に2.9兆円で、47都道府県中5位です。最初の年である1975年度は1.2兆円でした。"
+    },
+    {
+      "question": "北海道の建築技術者の推計年収は全国で何位？",
+      "answer": "北海道の建築技術者の推計年収は2023年に654万円で、47都道府県中2位です。2020年は497万円でした。"
+    },
+    {
+      "question": "北海道の建設業の55歳以上の就業者は全国で何位？",
+      "answer": "北海道の55歳以上の建設業就業者は2020年に8.8万人で、47都道府県中3位です。30歳未満は1.8万人で8位でした。"
+    },
+    {
+      "question": "北海道の建設業の従業者数は全国で何位？",
+      "answer": "北海道の建設業の従業者数は2021年に18.3万人で、47都道府県中5位です。2011年は19万人でした。"
+    }
+  ]
+}

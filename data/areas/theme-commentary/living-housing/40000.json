@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "福岡県は、2020年の単独世帯割合が40.67％で47都道府県中4位と高く、1980年の15.81％から大きく上がっています。世帯数は232万世帯で9位、DID人口密度はDID面積1km²当たり6,322.7人で9位です。一方、2023年の持ち家率は52.7％で45位と低い水準です。核家族世帯率は2020年に52.36％で40位、空き家率は2023年に12.4％で39位でした。",
+  "faq": [
+    {
+      "question": "福岡県の単独世帯割合は全国で何位？",
+      "answer": "2020年の福岡県の単独世帯割合は40.67％で、47都道府県中4位です。1980年は15.81％でした。全国でも高い順位にあります。"
+    },
+    {
+      "question": "福岡県の持ち家率は全国で何位？",
+      "answer": "2023年の福岡県の持ち家率は52.7％で、47都道府県中45位です。最も低い側に近い順位です。1978年は53.6％でした。"
+    },
+    {
+      "question": "福岡県の世帯数は全国で何位？",
+      "answer": "2020年の福岡県の世帯数は232万世帯で、47都道府県中9位です。1975年は126万世帯でした。"
+    },
+    {
+      "question": "福岡県の空き家率は全国で何位？",
+      "answer": "2023年の福岡県の空き家率は12.4％で、47都道府県中39位です。1978年は7.5％でした。順位は低い側ですが、値は1978年より上がっています。"
+    }
+  ]
+}

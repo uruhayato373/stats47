@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "沖縄県の市民参加と地域活動では、市区町村長選挙投票率が2019年に27.59%で、投票率の比較がある40都道府県中40位、つまり最も低い順位でした。2007年は60.39%でした。まちづくり活動の年間行動者率（10歳以上）は2021年に7.1%で47都道府県中37位です。ボランティア年間行動者率（10歳以上）は2021年に17.4%で35位で、2001年の26%より低くなっています。図書館蔵書数は2021年に522万冊で35位ですが、2005年の336万冊より多くなっています。",
+  "faq": [
+    {
+      "question": "沖縄県の市区町村長選挙投票率は全国で何位？",
+      "answer": "沖縄県の市区町村長選挙投票率は2019年に27.59%で、比較のある40都道府県中40位、つまり最も低い順位でした。2007年は60.39%でした。"
+    },
+    {
+      "question": "沖縄県のボランティア年間行動者率は全国で何位？",
+      "answer": "沖縄県のボランティア年間行動者率（10歳以上）は2021年に17.4%で、47都道府県中35位です。2001年は26%でした。"
+    },
+    {
+      "question": "沖縄県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "沖縄県のまちづくり活動の年間行動者率（10歳以上）は2021年に7.1%で、47都道府県中37位でした。"
+    },
+    {
+      "question": "沖縄県の図書館蔵書数は全国で何位？",
+      "answer": "沖縄県の図書館蔵書数は2021年に522万冊で、47都道府県中35位です。2005年は336万冊でした。2020年度の図書館館外貸出冊数は400万冊で37位です。"
+    }
+  ]
+}

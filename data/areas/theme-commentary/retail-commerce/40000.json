@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "福岡県の商業と小売は、1事業所あたりと従業者1人あたりの年間商品販売額が全国5位と高い水準にあります。2022年の1事業所あたり年間商品販売額は5.3億円で、1975年の1.5億円から上がりました。従業者1人あたりは6,047万円で、1975年の3,033万円から上がっています。2021年度の小売業事業所数は3.7万事業所で6位、小売業年間商品販売額は5.5兆円で8位です。一方、人口10万人あたりの百貨店・総合スーパー数は2021年に0.96店で21位、2009年の2.43店より少なくなっています。",
+  "faq": [
+    {
+      "question": "福岡県の小売業事業所数は全国で何位？",
+      "answer": "福岡県の小売業事業所数は2021年度で3.7万事業所で、47都道府県中6位です。売場面積は5,745,845m²で8位、従業者数は2021年に26.5万人で9位です。"
+    },
+    {
+      "question": "福岡県の小売業年間商品販売額は全国で何位？",
+      "answer": "福岡県の小売業年間商品販売額は2021年度で5.5兆円で、47都道府県中8位です。大きい順で上から8番目にあたります。"
+    },
+    {
+      "question": "福岡県のコンビニ店舗数は全国で何位？",
+      "answer": "福岡県のコンビニ店舗数は2024年度で2,279店で、47都道府県中8位です。2022年度は2,265店でした。"
+    },
+    {
+      "question": "福岡県の商業の1事業所あたり年間商品販売額は全国で何位？",
+      "answer": "2022年の福岡県の商業の1事業所あたり年間商品販売額は5.3億円で、47都道府県中5位です。1975年は1.5億円でした。従業者1人あたりも6,047万円で5位です。"
+    }
+  ]
+}

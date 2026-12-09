@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "石川県の医療・健康では、看護師・准看護師数が2022年に人口10万人当たり1,214人で47都道府県中16位、一般病院病床数が2023年に人口10万人当たり1,215.3床で15位と、いずれも上位です。医師数は2022年に人口10万人当たり286.4人で18位で、1975年の144.1人から増えています。一方、病床利用率は2023年に72.9%で31位と下位にあたります。1人当たり国民医療費は2022年度に37.9万円で25位です。",
+  "faq": [
+    {
+      "question": "石川県の医師数は全国で何位？",
+      "answer": "石川県の医師数は2022年に人口10万人当たり286.4人で、47都道府県中18位です。1975年は144.1人でした。"
+    },
+    {
+      "question": "石川県の一般病院の病床数は全国で何位？",
+      "answer": "石川県の一般病院病床数は2023年に人口10万人当たり1,215.3床で、47都道府県中15位です。1975年は1,320.9床でした。"
+    },
+    {
+      "question": "石川県の病床利用率は全国で何位？",
+      "answer": "石川県の病床利用率は2023年に72.9%で、47都道府県中31位です。1975年は74.4%でした。"
+    },
+    {
+      "question": "石川県の1人当たり国民医療費は全国で何位？",
+      "answer": "石川県の1人当たり国民医療費は2022年度に37.9万円で、47都道府県中25位です。1999年度は27.4万円でした。"
+    }
+  ]
+}

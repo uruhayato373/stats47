@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "chicken-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "life-expectancy-0-female",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "layer-hen-count",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022年度"
+    },
+    {
+      "rankingKey": "nature-park-area-ratio",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "average-age-of-first-marriage-wife",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "cultivated-land-area-ratio",
+      "yearCode": "2024年度"
+    }
+  ],
+  "summary": "広島県で最も目立つのは、自然公園面積割合が2024年度に4.5%で、47都道府県中47位と最も低いことです。一方、女性の平均寿命は2020年に88.16年で7位、採卵鶏の成鶏めす飼養羽数は2024年に613.3万羽で7位、1人当たり最終エネルギー消費量は2022年度に174.98GJで7位でした。男性の野菜摂取量(年齢調整値)は2024年に1日234gで43位と低い順位です。",
+  "faq": [
+    {
+      "question": "広島県の自然公園面積割合は全国で何位？",
+      "answer": "広島県の自然公園面積割合は2024年度に4.5%で、47都道府県中47位です。全国で最も低い水準にあります。"
+    },
+    {
+      "question": "広島県の女性の平均寿命は全国で何位？",
+      "answer": "広島県の女性の平均寿命(0歳時点の平均余命)は2020年に88.16年で、47都道府県中7位です。全国でも上位に入っています。"
+    },
+    {
+      "question": "広島県の採卵鶏の飼養羽数は全国で何位？",
+      "answer": "広島県の採卵鶏の成鶏めす飼養羽数(6か月以上、種鶏とひなを除く)は2024年に613.3万羽で、47都道府県中7位です。"
+    },
+    {
+      "question": "広島県の男性の野菜摂取量は全国で何位？",
+      "answer": "広島県の男性の野菜摂取量(年齢調整値)は2024年に1日234gで、47都道府県中43位です。全国では低い順位です。"
+    }
+  ]
+}

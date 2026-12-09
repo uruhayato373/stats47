@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "徳島県の失業率は2020年に4.2%で、47都道府県中6位と高い方です。転職率は2022年に3.4%、就業異動率は6.5%で、いずれも45位と低い位置にあります。男性の月間平均実労働時間は2024年に173時間で43位、テレワーク率は2022年に8.2%で37位でした。有効求人倍率は2022年度に1.3倍で31位です。",
+  "faq": [
+    {
+      "question": "徳島県の失業率は全国で何位？",
+      "answer": "徳島県の失業率は2020年に4.2%で、47都道府県中6位です。高い方から数えた順位です。1975年は3%でした。"
+    },
+    {
+      "question": "徳島県の転職率は全国で何位？",
+      "answer": "徳島県の転職率は2022年に3.4%で、47都道府県中45位と低い方です。1977年は2%でした。就業異動率も2022年に6.5%で45位です。"
+    },
+    {
+      "question": "徳島県の有効求人倍率はどのくらい？",
+      "answer": "徳島県の有効求人倍率は2022年度に1.3倍で、47都道府県中31位です。1975年度は0.38倍でした。"
+    },
+    {
+      "question": "徳島県のテレワーク率は全国で何位？",
+      "answer": "徳島県のテレワーク率は2022年に8.2%で、47都道府県中37位です。男性の月間平均実労働時間は2024年に173時間で、43位でした。"
+    }
+  ]
+}

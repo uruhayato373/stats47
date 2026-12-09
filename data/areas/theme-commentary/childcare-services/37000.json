@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "香川県の保育の需給では、保育所等在所児数が保育士1人当たり9.36人（2020年）で47都道府県中12位と、最も上位に近い指標です。保育所等利用申込者数は2025年4月1日現在で2.2万人、47都道府県中40位でした。認定こども園数は0～5歳人口10万人当たり278.3園（2024年）で19位、2015年の28.6園から増えています。保育所等数は同じく10万人当たり537.1所（2020年）で26位、保育士の平均年収は359万円（2023年）で32位です。",
+  "faq": [
+    {
+      "question": "香川県の保育所等数は全国で何位？",
+      "answer": "香川県の保育所等数は、0～5歳人口10万人当たり537.1所（2020年）で、47都道府県中26位です。1975年は213.9所でした。"
+    },
+    {
+      "question": "香川県の保育士の平均年収は全国で何位？",
+      "answer": "香川県の保育士の平均年収は2023年で359万円、47都道府県中32位です。2020年は356万円でした。"
+    },
+    {
+      "question": "香川県の認定こども園数は全国で何位？",
+      "answer": "香川県の認定こども園数は、0～5歳人口10万人当たり278.3園（2024年）で、47都道府県中19位です。2015年は28.6園でした。"
+    },
+    {
+      "question": "香川県の保育士1人当たりの在所児数は全国で何位？",
+      "answer": "香川県の保育所等在所児数は保育士1人当たり9.36人（2020年）で、47都道府県中12位です。2002年は6.67人でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "神奈川県の消費支出（全費目）は2024年に32.1万円で、47都道府県中7位と上位です。家賃差引後の参考月額は2024年に55.7万円で11位、可処分所得は2025年に56.6万円で12位でした。実収入（勤労者世帯・1世帯当たり月額）は2025年に70万円で13位です。一方、平均貯蓄率は2024年に35.4%で25位と中位にあります。可処分所得は1975年の24.8万円から2025年に56.6万円となりました。",
+  "faq": [
+    {
+      "question": "神奈川県の可処分所得は全国で何位？",
+      "answer": "神奈川県の可処分所得は2025年に56.6万円で、47都道府県中12位（大きい順）です。1975年は24.8万円でした。"
+    },
+    {
+      "question": "神奈川県の消費支出は全国で何位？",
+      "answer": "神奈川県の消費支出（全費目）は2024年に32.1万円で、47都道府県中7位です。2019年は29.4万円でした。"
+    },
+    {
+      "question": "神奈川県の実収入は全国で何位？",
+      "answer": "神奈川県の実収入（勤労者世帯・1世帯当たり月額）は2025年に70万円で、47都道府県中13位です。1975年は26.7万円でした。"
+    },
+    {
+      "question": "神奈川県の平均貯蓄率は全国で何位？",
+      "answer": "神奈川県の平均貯蓄率は2024年に35.4%で、47都道府県中25位です。1975年は19.1%でした。"
+    }
+  ]
+}

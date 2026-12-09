@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "福岡県の教育・文化では、県内大学入学割合（同県出身入学者中）が2024年度に65.9%で、47都道府県中3位と高い水準です。演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は2021年に7.1%で6位でした。可住地100km²当たりの小学校数は25.86校で8位、中学校数は12.84校で9位です。一方、人口100万人当たりの図書館数は2021年に22.2館で42位にとどまります。",
+  "faq": [
+    {
+      "question": "福岡県の県内大学入学割合は全国で何位？",
+      "answer": "福岡県の県内大学入学割合（同県出身入学者中）は2024年度に65.9%で、47都道府県中3位です。1980年度は60.5%でした。"
+    },
+    {
+      "question": "福岡県の図書館数は全国で何位？",
+      "answer": "福岡県の人口100万人当たりの図書館数は2021年に22.2館で、47都道府県中42位です。1975年は4.4館でした。"
+    },
+    {
+      "question": "福岡県の小学校数は全国で何位？",
+      "answer": "福岡県の可住地100km²当たりの小学校数は2024年度に25.86校で、47都道府県中8位です。1975年度は26.27校でした。"
+    },
+    {
+      "question": "福岡県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "福岡県の演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は2021年に7.1%で、47都道府県中6位です。"
+    }
+  ]
+}

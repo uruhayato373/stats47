@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "高知県は、知的障害者援護施設数が2011年に人口100万人あたり30.3所で47都道府県中1位、施設定員数は人口10万人あたり136.8人、在所者数は135.2人でどちらも2位です。身体障害者手帳交付数は2023年度に人口千人あたり54人で4位、1975年度の31.5人から数値が上がっています。ハローワークの障害者就職率は2024年度に52.7%で6位で、2019年度の47.1%と比べても高くなっています。",
+  "faq": [
+    {
+      "question": "高知県の知的障害者援護施設数は全国で何位？",
+      "answer": "2011年の高知県の知的障害者援護施設数は人口100万人あたり30.3所で、47都道府県中1位です。1975年は7.4所でした。"
+    },
+    {
+      "question": "高知県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の高知県の身体障害者手帳交付数は人口千人あたり54人で、47都道府県中4位です。1975年度は31.5人でした。"
+    },
+    {
+      "question": "高知県の障害者就職率は全国で何位？",
+      "answer": "2024年度の高知県のハローワークでの障害者就職率は52.7%で、47都道府県中6位です。2019年度は47.1%でした。"
+    },
+    {
+      "question": "高知県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の高知県の受療率は、外来が人口10万人あたり314人で4位、入院が人口10万人あたり279人で9位です。いずれも47都道府県中の順位です。"
+    }
+  ]
+}

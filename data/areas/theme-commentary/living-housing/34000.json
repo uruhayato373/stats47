@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "広島県の世帯数は2020年に124万世帯で、47都道府県中11位です。単独世帯割合は37.3%で11位となり、1980年の15.15%から上がりました。DID人口密度はDID面積1km²当たり6,068.8人で11位です。一方、持ち家率は2023年に61.9%で38位、借家延べ面積は1住宅当たり46m²で39位と、順位は下位です。空き家率は15.8%で22位で、1978年の7.7%から上がりました。",
+  "faq": [
+    {
+      "question": "広島県の世帯数は全国で何位？",
+      "answer": "広島県の世帯数は2020年に124万世帯で、47都道府県中11位です。1975年は79.3万世帯でした。"
+    },
+    {
+      "question": "広島県の持ち家率は全国で何位？",
+      "answer": "広島県の持ち家率は2023年に61.9%で、47都道府県中38位です。1978年は59%でした。"
+    },
+    {
+      "question": "広島県の空き家率は全国で何位？",
+      "answer": "広島県の空き家率は2023年に15.8%で、47都道府県中22位です。1978年の7.7%から上がっています。"
+    },
+    {
+      "question": "広島県の単独世帯割合は全国で何位？",
+      "answer": "広島県の単独世帯割合は2020年に37.3%で、47都道府県中11位です。1980年は15.15%でした。"
+    }
+  ]
+}

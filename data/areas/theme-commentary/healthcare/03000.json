@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岩手県の医療・健康は、生活習慣病死亡が日本人人口10万人あたり841.6人（2023年）で、47都道府県中3位と最も高い側にあります。病床利用率は69.8%（2023年）で45位と低い側です。医師数は人口10万人あたり218.5人（2022年）で43位でした。一方、一般病院数は人口10万人あたり6.5施設（2023年）で21位、看護師・准看護師数は人口10万人あたり1,070.9人（2022年）で25位と、中ほどに位置しています。",
+  "faq": [
+    {
+      "question": "岩手県の医師数は全国で何位？",
+      "answer": "岩手県の医師数は人口10万人あたり218.5人（2022年）で、47都道府県中43位です。1975年は111.9人でした。"
+    },
+    {
+      "question": "岩手県の生活習慣病による死亡は全国で何位？",
+      "answer": "岩手県の生活習慣病死亡は日本人人口10万人あたり841.6人（2023年）で、47都道府県中3位です。1975年は467.3人でした。"
+    },
+    {
+      "question": "岩手県の病床利用率は全国で何位？",
+      "answer": "岩手県の病床利用率は69.8%（2023年）で、47都道府県中45位です。1975年は79.2%でした。"
+    },
+    {
+      "question": "岩手県の1人当たり国民医療費は全国で何位？",
+      "answer": "岩手県の1人当たり国民医療費は36.1万円（2022年度）で、47都道府県中33位です。1999年度は25.6万円でした。"
+    }
+  ]
+}

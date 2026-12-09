@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "岡山県の暮らし・住まいを見ると、持ち家延べ面積（1住宅当たり）は2023年に131.4m²で47都道府県中19位、空き家率は2023年に16.5%で18位、世帯数は2020年に80.1万世帯で18位です。一方、借家延べ面積（1住宅当たり）は46.9m²で37位にとどまります。空き家率は1978年の7.9%から2023年の16.5%へ上がり、持ち家率は1978年の70.2%から2023年の65.6%へ下がりました。単独世帯割合は1980年の12.71%から2020年に35.63%となっています。",
+  "faq": [
+    {
+      "question": "岡山県の空き家率は全国で何位？",
+      "answer": "岡山県の空き家率は2023年に16.5%で、47都道府県中18位です。1978年は7.9%でした。"
+    },
+    {
+      "question": "岡山県の持ち家率は全国で何位？",
+      "answer": "岡山県の持ち家率は2023年に65.6%で、47都道府県中29位です。1978年は70.2%でした。"
+    },
+    {
+      "question": "岡山県の住宅の広さは全国でどのくらい？",
+      "answer": "2023年の1住宅当たりの延べ面積は、持ち家が131.4m²で47都道府県中19位、借家が46.9m²で37位です。"
+    },
+    {
+      "question": "岡山県の単独世帯割合は全国で何位？",
+      "answer": "岡山県の単独世帯割合は2020年に35.63%で、47都道府県中20位です。1980年は12.71%でした。"
+    }
+  ]
+}

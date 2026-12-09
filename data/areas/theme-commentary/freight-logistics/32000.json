@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "島根県の物流と貨物輸送で目立つのは、港湾の対象港数が2025年に31港あり、47都道府県中8位と多いことです。空港数も2007年に3か所で7位でした。一方、トラック事業者は2023年度に410者で44位、JR貨物発送量は2023年度に11,329トンで44位と少ない方です。JR貨物発送量は2005年度の78,954トンから減っています。",
+  "faq": [
+    {
+      "question": "島根県のJR貨物発送量は全国で何位？",
+      "answer": "島根県のJR貨物発送量は2023年度に11,329トンで、47都道府県中44位です。2005年度は78,954トンで、最新の値はそれより少なくなっています。"
+    },
+    {
+      "question": "島根県のトラック事業者数は全国で何位？",
+      "answer": "島根県のトラック事業者は2023年度に410者で、47都道府県中44位です。1975年度は285者でした。"
+    },
+    {
+      "question": "島根県の港湾の対象港数は全国で何位？",
+      "answer": "島根県の港湾の対象港数は2025年に31港で、47都道府県中8位です。全国の中でも多い方に入ります。"
+    },
+    {
+      "question": "島根県の海上出入貨物は全国で何位？",
+      "answer": "島根県の海上出入貨物は2023年に8,661,684トンで、39都道府県中33位です。2005年は8,357,833トンでした。"
+    }
+  ]
+}

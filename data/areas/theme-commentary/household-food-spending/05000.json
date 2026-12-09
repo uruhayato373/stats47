@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "秋田県のエンゲル係数は2025年に31.7%で、47都道府県中8位と最も高い水準に近い位置にあります。米の支出額は3.3万円で45位、牛肉の購入量は3,379gで41位、パンの購入量は32,459gで40位と、いずれも少ない側です。消費支出総額は340万円で40位ですが、食料費は108万円で30位、外食の支出額は17.3万円で29位と中位にあります。",
+  "faq": [
+    {
+      "question": "秋田県のエンゲル係数は全国で何位？",
+      "answer": "秋田県のエンゲル係数は2025年に31.7%で、47都道府県中8位です。大きい順の8位にあたります。2007年は25.2%でした。"
+    },
+    {
+      "question": "秋田県の米の支出額は全国で何位？",
+      "answer": "秋田県の米の支出額は2025年に3.3万円で、47都道府県中45位です。全国でも少ない側にあたります。2000年は3万円でした。"
+    },
+    {
+      "question": "秋田県の食料費と外食の支出額は全国で何位？",
+      "answer": "2025年の食料費は108万円で47都道府県中30位、外食の支出額は17.3万円で29位です。食料費は2000年の98.4万円、外食は16.5万円から並べて見られます。"
+    },
+    {
+      "question": "秋田県の消費支出総額は全国で何位？",
+      "answer": "秋田県の消費支出総額は2025年に340万円で、47都道府県中40位です。2000年は405万円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "福島県の社会体育施設数は人口100万人当たり699.8施設で、2021年時点で47都道府県中8位と上位です。1978年の156.1施設から増えています。20〜64歳の男性の歩数は1日9,252歩で6位に入りました。一方、スポーツ年間行動者率（10歳以上）は2021年に59.5%で40位にとどまり、1996年の72.5%を下回っています。女性の歩数は1日6,618歩で37位です。",
+  "faq": [
+    {
+      "question": "福島県のスポーツ年間行動者率は全国で何位？",
+      "answer": "2021年の福島県のスポーツ年間行動者率（10歳以上）は59.5%で、47都道府県中40位です。1996年は72.5%でした。"
+    },
+    {
+      "question": "福島県の社会体育施設数は全国で何位？",
+      "answer": "2021年の福島県の社会体育施設数は人口100万人当たり699.8施設で、47都道府県中8位です。1978年は156.1施設でした。"
+    },
+    {
+      "question": "福島県の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査で、20〜64歳の年齢調整後の歩数は、男性が1日9,252歩で6位、女性が1日6,618歩で37位です。"
+    },
+    {
+      "question": "福島県の小学5年生の体力合計点は全国で何位？",
+      "answer": "2025年度の福島県の小学5年男子の体力合計点は52.6点で36位、小学5年女子は54.65点で16位です。いずれも47都道府県中の順位です。"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "natural-environment",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "natural-environment-conservation-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nature-park-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "national-quasi-national-park-visits",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "大阪府の森林面積は2019年に56,961haで、47都道府県中最も少ない47位です。林野面積割合も29.9%で最も低い47位でした。自然公園面積も2024年度は20,039haで47位です。一方、国立・国定公園の年間延べ利用者数は2024年（暦年）に1,241万人で15位でした。森林面積は1980年の58,031haから減り、林野面積割合は1980年の31.1%から2019年の29.9%になっています。",
+  "faq": [
+    {
+      "question": "大阪府の森林面積は全国で何位？",
+      "answer": "大阪府の森林面積は2019年に56,961haで、47都道府県中47位、最も少ない順位です。1980年は58,031haでした。"
+    },
+    {
+      "question": "大阪府の林野面積割合は何%？",
+      "answer": "大阪府の林野面積割合は2019年に29.9%で、47都道府県中47位、最も低い順位です。1980年は31.1%でした。"
+    },
+    {
+      "question": "大阪府の自然公園面積は全国で何位？",
+      "answer": "大阪府の自然公園面積は2024年度に20,039haで、47都道府県中47位、最も少ない順位です。1975年度は11,707haでした。"
+    },
+    {
+      "question": "大阪府の国立・国定公園の利用者数は全国で何位？",
+      "answer": "大阪府の国立・国定公園の年間延べ利用者数は2024年（暦年）に1,241万人で、47都道府県中15位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "salt-intake-male-age-adjusted",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "museum-count-per-million",
+      "yearCode": "2021年"
+    },
+    {
+      "rankingKey": "gas-station-count-per-100km",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "consumption-expenditure-multi-person-households-per-month",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "healthy-life-expectancy-male",
+      "yearCode": "2022年"
+    },
+    {
+      "rankingKey": "sewage-treatment-coverage-rate",
+      "yearCode": "2023年度"
+    }
+  ],
+  "summary": "愛媛県は、2024年の住宅地地価変動率が-1.2%で47都道府県中47位となり、最も低い水準です。同じ2024年の二人以上世帯の1か月の消費支出は25.7万円で46位、2022年の男性の健康寿命は71.82年で43位と、下位に並びます。一方、2024年の男性の食塩摂取量（年齢調整値）は11.4g/日で4位、2021年の博物館数は人口100万人当たり18.9館で8位と上位です。",
+  "faq": [
+    {
+      "question": "愛媛県の住宅地地価変動率は全国で何位？",
+      "answer": "愛媛県の2024年の住宅地地価変動率は-1.2%で、47都道府県中47位です。順位では最も低い水準にあたります。"
+    },
+    {
+      "question": "愛媛県の男性の健康寿命は全国で何位？",
+      "answer": "愛媛県の2022年の男性の健康寿命は71.82年で、47都道府県中43位です。順位では下位に位置しています。"
+    },
+    {
+      "question": "愛媛県の男性の食塩摂取量は全国で何位？",
+      "answer": "愛媛県の2024年の男性の食塩摂取量（年齢調整値）は11.4g/日で、47都道府県中4位です。摂取量は全国でも多い方に入ります。"
+    },
+    {
+      "question": "愛媛県の博物館数は全国で何位？",
+      "answer": "愛媛県の2021年の博物館数は人口100万人当たり18.9館で、47都道府県中8位です。順位では上位に入っています。"
+    }
+  ]
+}

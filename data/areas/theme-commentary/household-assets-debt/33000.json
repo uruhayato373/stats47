@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "岡山県の県庁所在市の負債現在高は2025年に900万円で、47都道府県中3位と上位にあります。2002年は685万円でした。住宅・土地のための負債も743万円で10位です。有価証券の現在高は461万円で9位、貯蓄現在高は2,169万円で12位です。一方、2019年の預貯金が金融資産に占める割合は63.3%で、36位でした。",
+  "faq": [
+    {
+      "question": "岡山県の負債現在高は全国で何位？",
+      "answer": "岡山県の県庁所在市の負債現在高は2025年に900万円で、47都道府県中3位です。大きい順で上位にあたります。2002年は685万円でした。"
+    },
+    {
+      "question": "岡山県の貯蓄現在高は全国で何位？",
+      "answer": "岡山県の県庁所在市の貯蓄現在高は2025年に2,169万円で、47都道府県中12位です。2002年の1,802万円から、最新の値は2,169万円になっています。"
+    },
+    {
+      "question": "岡山県の有価証券の現在高は全国で何位？",
+      "answer": "岡山県の県庁所在市の有価証券の現在高は2025年に461万円で、47都道府県中9位です。2002年は270万円でした。"
+    },
+    {
+      "question": "岡山県の預貯金が金融資産に占める割合は全国で何位？",
+      "answer": "岡山県の預貯金が金融資産に占める割合は2019年に63.3%で、47都道府県中36位です。割合の大きい順では下位にあたります。"
+    }
+  ]
+}

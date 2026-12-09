@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "栃木県の将来負担比率は2022年度に103.7%で、47都道府県中42位と、比率が高い側に位置します。2011年度の146%からは下がっています。財政力指数は0.61で11位と上位で、1975年度は0.58でした。人件費割合は22.14%で18位、1975年度の41.77%から下がりました。実質公債費比率は9.5%で31位、2008年度の12.7%から下がっています。",
+  "faq": [
+    {
+      "question": "栃木県の財政力指数は全国で何位？",
+      "answer": "栃木県の財政力指数は2022年度に0.61で、47都道府県中11位です。数値が高い順に並べた順位です。1975年度は0.58でした。"
+    },
+    {
+      "question": "栃木県の将来負担比率は全国で何位？",
+      "answer": "栃木県の将来負担比率は2022年度に103.7%で、47都道府県中42位と、高い側に位置します。2011年度は146%でした。"
+    },
+    {
+      "question": "栃木県の経常収支比率は全国で何位？",
+      "answer": "栃木県の経常収支比率は2022年度に93.3%で、47都道府県中26位です。1975年度は85.1%でした。"
+    },
+    {
+      "question": "栃木県の人口1人当たり歳出決算総額はいくら？",
+      "answer": "栃木県の人口1人当たりの歳出決算総額は2022年度に100万円で、47都道府県中35位です。1975年度は21.7万円でした。"
+    }
+  ]
+}

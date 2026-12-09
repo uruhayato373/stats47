@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福島県の建設業は、多くの指標で47都道府県中14〜18位に入ります。55歳以上の建設業就業者は2020年に3.7万人で14位です。従業者数は2021年に7.9万人で15位、建設業就業者総数は2020年に8.8万人で15位でした。一方、建築技術者の推計年収は2023年に526万円で、34位にとどまります。元請完成工事高は2023年度に9,098億円で18位で、1975年度の3,194億円から増えています。",
+  "faq": [
+    {
+      "question": "福島県の建設業の元請完成工事高は全国で何位？",
+      "answer": "福島県の元請完成工事高は2023年度に9,098億円で、47都道府県中18位です。最初の年の1975年度は3,194億円でした。"
+    },
+    {
+      "question": "福島県の建設業の許可業者数は何業者で、全国何位？",
+      "answer": "福島県の建設業の許可業者数は2023年度に6,988業者で、47都道府県中16位です。2000年度は5,515業者でした。"
+    },
+    {
+      "question": "福島県の建設業で働く人は何人で、全国で何位？",
+      "answer": "福島県の建設業就業者総数は2020年に8.8万人で、47都道府県中15位です。このうち女性は1.4万人で15位、30歳未満は8,924人で15位でした。"
+    },
+    {
+      "question": "福島県の建築技術者の推計年収は全国で何位？",
+      "answer": "福島県の建築技術者の推計年収は2023年に526万円で、47都道府県中34位です。2020年は547万円でした。"
+    }
+  ]
+}

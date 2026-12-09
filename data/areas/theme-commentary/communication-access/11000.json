@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "埼玉県の公衆電話設置台数は2024年度に人口千人あたり0.47個で、47都道府県中47位と最も少なく、1975年度の5.6個から減っています。一方、ブロードバンド契約数は2024年度に613万契約で5位、2012年度の229万契約から増えました。パソコン所有数量は2014年に二人以上世帯千世帯あたり1,411台で8位です。2025年のインターネット接続料は1世帯の年間支出が4万円で7位となっています。",
+  "faq": [
+    {
+      "question": "埼玉県の公衆電話設置台数は全国で何位？",
+      "answer": "2024年度の埼玉県の公衆電話設置台数は人口千人あたり0.47個で、47都道府県中47位です。全国で最も少ない水準です。1975年度は5.6個でした。"
+    },
+    {
+      "question": "埼玉県のブロードバンド契約数は全国で何位？",
+      "answer": "2024年度の埼玉県のブロードバンド契約数は613万契約で、47都道府県中5位です。2012年度は229万契約でした。3.9〜4世代携帯電話アクセスは除いた数です。"
+    },
+    {
+      "question": "埼玉県の携帯電話契約数は全国で何位？",
+      "answer": "2023年度の埼玉県の携帯電話契約数は人口千人あたり1,115.3契約で、47都道府県中18位です。2000年度は430.5契約でした。"
+    },
+    {
+      "question": "埼玉県のインターネット接続料は全国で何位？",
+      "answer": "2025年の埼玉県のインターネット接続料は1世帯の年間支出が4万円で、47都道府県中7位です。2002年は1.7万円でした。"
+    }
+  ]
+}

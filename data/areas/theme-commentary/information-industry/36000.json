@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "徳島県の情報通信業は、事業所数が2021年に249事業所で47都道府県中45位、従業者数が3,061人で45位と、規模は全国で少ない側にあります。県内総生産（名目・2015年基準）は2021年度に788億円で44位です。事業所数は2011年の264事業所から、従業者数は2011年の3,874人から、いずれも2021年に減っています。一方、情報通信業の平均年収は2023年に595万円で12位と上位にあり、2020年の558万円から上がっています。",
+  "faq": [
+    {
+      "question": "徳島県の情報通信業の事業所数は全国で何位？",
+      "answer": "2021年の徳島県の情報通信業の事業所数は249事業所で、47都道府県中45位です。2011年は264事業所でした。"
+    },
+    {
+      "question": "徳島県の情報通信業の平均年収は全国で何位？",
+      "answer": "2023年の徳島県の情報通信業の平均年収は595万円で、47都道府県中12位です。2020年は558万円でした。"
+    },
+    {
+      "question": "徳島県のソフトウェア作成者の平均年収はいくら？",
+      "answer": "2023年の徳島県のソフトウェア作成者の平均年収は491万円で、47都道府県中29位です。2020年は483万円でした。"
+    },
+    {
+      "question": "徳島県の情報通信業の従業者数は全国で何位？",
+      "answer": "2021年の徳島県の情報通信業の従業者数は3,061人で、47都道府県中45位です。2011年は3,874人でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "北海道で目立つのは、育児をしている人の就業率が2022年に82.2%で、47都道府県中45位と低い側にあることです。一方、保育所等利用申込者数は2025年4月1日現在で8.6万人と9位、認定こども園数は0～5歳人口10万人当たり340.4園で13位でした。保育所等利用率は2020年に93.6%で16位です。保育士の平均年収は2023年に361万円で31位で、2020年の317万円から数字が上がっています。",
+  "faq": [
+    {
+      "question": "北海道の育児をしている人の就業率は全国で何位？",
+      "answer": "北海道の育児をしている人の就業率は2022年で82.2%、47都道府県中45位です。全国では低い側に位置しています。"
+    },
+    {
+      "question": "北海道の保育所等利用申込者数は全国で何位？",
+      "answer": "2025年4月1日現在の北海道の保育所等利用申込者数は8.6万人で、47都道府県中9位です。全国では多い側に位置しています。"
+    },
+    {
+      "question": "北海道の認定こども園数は全国で何位？",
+      "answer": "北海道の認定こども園数は2024年に0～5歳人口10万人当たり340.4園で、47都道府県中13位です。2015年は48.3園でした。"
+    },
+    {
+      "question": "北海道の保育士の平均年収は全国で何位？",
+      "answer": "北海道の保育士の平均年収は2023年で361万円、47都道府県中31位です。2020年は317万円でした。"
+    }
+  ]
+}

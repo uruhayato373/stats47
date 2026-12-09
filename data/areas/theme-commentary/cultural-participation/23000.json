@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "愛知県の図書館館外貸出冊数は2020年度に3,245万冊で、47都道府県中3位と全国でも上位です。ただし2007年度の4,138万冊からは少なくなっています。2021年の行動者率では、演芸・演劇・舞踊鑑賞が6.8%で7位、絵画・彫刻の制作が3.5%で9位、美術鑑賞が12.1%で11位です。一方、休養・くつろぎ時間は男性が116分で36位、女性が111分で34位と、順位は下位寄りです。",
+  "faq": [
+    {
+      "question": "愛知県の図書館館外貸出冊数は全国で何位？",
+      "answer": "愛知県の2020年度の図書館館外貸出冊数は3,245万冊で、47都道府県中3位です。2007年度は4,138万冊でした。"
+    },
+    {
+      "question": "愛知県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "愛知県の2021年の演芸・演劇・舞踊鑑賞の行動者率は6.8%で、47都道府県中7位です。"
+    },
+    {
+      "question": "愛知県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "愛知県の2021年の美術鑑賞の行動者率は12.1%で、47都道府県中11位です。クラシック音楽鑑賞は3.9%で13位です。"
+    },
+    {
+      "question": "愛知県の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の愛知県の休養・くつろぎ時間は、週全体の総平均で男性116分が36位、女性111分が34位です。1981年は男性76分、女性78分でした。"
+    }
+  ]
+}

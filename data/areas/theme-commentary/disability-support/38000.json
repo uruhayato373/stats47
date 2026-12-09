@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "愛媛県の障害者就職率（ハローワーク）は2024年度に53.1%で、47都道府県中4位と最も上位に近い水準です。2019年度は58.1%でした。知的障害者援護施設在所者数は2011年に人口10万人あたり59.3人で13位、施設数は人口100万人あたり11.9所で14位でした。一方、精神及び行動の障害の外来受療率は2023年度に人口10万対154人で41位と下位です。身体障害者手帳交付数は2023年度に人口千人あたり44.3人で21位でした。",
+  "faq": [
+    {
+      "question": "愛媛県の障害者就職率は全国で何位？",
+      "answer": "愛媛県の障害者就職率（ハローワーク）は2024年度に53.1%で、47都道府県中4位です。2019年度は58.1%でした。"
+    },
+    {
+      "question": "愛媛県の知的障害者援護施設の在所者数は全国で何位？",
+      "answer": "2011年の知的障害者援護施設在所者数は人口10万人あたり59.3人で、47都道府県中13位です。1975年は16.7人でした。"
+    },
+    {
+      "question": "愛媛県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の受療率は、外来が人口10万対154人で41位、入院が人口10万対211人で20位です。外来は下位に位置しています。"
+    },
+    {
+      "question": "愛媛県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の身体障害者手帳交付数は人口千人あたり44.3人で、47都道府県中21位です。1975年度は30.6人でした。"
+    }
+  ]
+}

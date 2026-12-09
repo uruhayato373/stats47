@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "富山県の火災出火件数は2023年に人口10万人あたり17.7件で、47都道府県中47位と、最も少ない水準です。1975年は34.5件でした。検挙率は2023年に56.1%で9位と上位ですが、1975年の75.4%より低くなっています。高齢者事故は2024年に402人で39位、刑法犯認知件数は2023年に人口千人あたり4.47件で27位、1975年は7.28件でした。",
+  "faq": [
+    {
+      "question": "富山県の火災出火件数は全国で何位？",
+      "answer": "2023年の富山県の火災出火件数は人口10万人あたり17.7件で、47都道府県中47位です。全国で最も少ない水準にあたります。1975年は34.5件でした。"
+    },
+    {
+      "question": "富山県の検挙率は全国で何位？",
+      "answer": "2023年の富山県の検挙率は56.1%で、47都道府県中9位です。上位に入っています。1975年の検挙率は75.4%でした。"
+    },
+    {
+      "question": "富山県の交通事故死者数は全国で何位？",
+      "answer": "2024年の富山県の交通事故死者数は人口10万人あたり2.2人で、47都道府県中32位です。1975年は8.4人でした。"
+    },
+    {
+      "question": "富山県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の富山県の刑法犯認知件数は人口千人あたり4.47件で、47都道府県中27位です。1975年は7.28件でした。"
+    }
+  ]
+}

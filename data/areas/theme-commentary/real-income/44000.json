@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "大分県の実質可処分所得は2024年で47.9万円で、47都道府県中41位です。家賃差引後の参考月額も45.5万円で42位と下位にあります。平均貯蓄率は2024年に31.8%で37位、消費支出（全費目）は28.1万円で33位です。一方、2025年の可処分所得は52.3万円で26位、実収入（勤労者世帯・1世帯当たり月額）は64.2万円で24位と中位です。",
+  "faq": [
+    {
+      "question": "大分県の実質可処分所得は全国で何位？",
+      "answer": "大分県の実質可処分所得は2024年で47.9万円で、47都道府県中41位です。2013年は46万円でした。家賃差引後の参考月額は45.5万円で42位です。"
+    },
+    {
+      "question": "大分県の可処分所得は全国で何位？",
+      "answer": "大分県の可処分所得は2025年で52.3万円で、47都道府県中26位です。1975年は21.5万円でした。実収入（勤労者世帯・1世帯当たり月額）は64.2万円で24位です。"
+    },
+    {
+      "question": "大分県の平均貯蓄率は全国で何位？",
+      "answer": "大分県の平均貯蓄率は2024年で31.8%で、47都道府県中37位です。1975年は14.4%でした。消費支出（全費目）は28.1万円で33位です。"
+    },
+    {
+      "question": "大分県の所得や資産の格差を示すジニ係数は全国で何位？",
+      "answer": "2019年の等価可処分所得ジニ係数（総世帯）は0.28で、47都道府県中20位です。等価金融資産残高ジニ係数（総世帯）は0.68で、8位です。"
+    }
+  ]
+}

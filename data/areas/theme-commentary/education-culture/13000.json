@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "東京都は、可住地100km²当たりの小学校数が2024年度に92.39校、中学校数が55.93校、高等学校数が30.03校で、いずれも47都道府県中1位です。教員1人当たりの小学校児童数も16.79人で1位、演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は2021年に12.6%で1位でした。一方、人口100万人当たりの公民館数は2021年に5.7館で47位、図書館数は28.6館で32位です。県内大学入学割合は2024年度に68.8%で2位でした。",
+  "faq": [
+    {
+      "question": "東京都の小学校数は全国で何位？",
+      "answer": "東京都の可住地100km²当たりの小学校数は2024年度に92.39校で、47都道府県中1位です。1975年度は97.67校でした。中学校数は55.93校、高等学校数は30.03校で、どちらも1位です。"
+    },
+    {
+      "question": "東京都の公民館数や図書館数は全国で何位？",
+      "answer": "2021年の人口100万人当たりの公民館数は5.7館で、47都道府県中47位です。図書館数は28.6館で32位でした。図書館数は1975年に13館、公民館数は1975年に3.9館でした。"
+    },
+    {
+      "question": "東京都の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "東京都の演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は、2021年に12.6%で、47都道府県中1位です。教育・文化の分野で目立つ指標のひとつです。"
+    },
+    {
+      "question": "東京都の県内大学入学割合は全国で何位？",
+      "answer": "東京都の県内大学入学割合（同県出身入学者中）は2024年度に68.8%で、47都道府県中2位です。1980年度は76.4%でした。"
+    }
+  ]
+}

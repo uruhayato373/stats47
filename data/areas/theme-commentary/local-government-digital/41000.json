@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-government-digital",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "prefectural-dx-online-procedure-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-dx-online-procedure-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-eltax-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-recruitment-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "佐賀県の自治体DXでは、eLTAX申請利用率（2022年度）が64.7%で、47都道府県中46位と下位にあります。環境性能割のオンライン申請件数（2023年度）は1,472件で44位、申請総件数は8,812件で45位です。手続オンライン化率は2023年4月1日調査時点で77.78%、36位でした。一方、採用試験申請利用率（2022年度）は95.5%で28位、環境性能割申告のオンライン利用率（2023年度）は16.7%で24位です。",
+  "faq": [
+    {
+      "question": "佐賀県のeLTAX申請利用率は全国で何位？",
+      "answer": "佐賀県のeLTAX申請利用率（2022年度）は64.7%で、47都道府県中46位です。47都道府県の中では下位に近い順位です。"
+    },
+    {
+      "question": "佐賀県の手続オンライン化率は全国で何位？",
+      "answer": "佐賀県の手続オンライン化率は2023年4月1日調査時点で77.78%で、47都道府県中36位です。オンライン化済の手続数は14手続で、37位でした。"
+    },
+    {
+      "question": "佐賀県の環境性能割のオンライン利用率は全国で何位？",
+      "answer": "佐賀県の環境性能割申告のオンライン利用率（2023年度）は16.7%で、47都道府県中24位です。オンライン申請件数は1,472件で44位、申請総件数は8,812件で45位です。"
+    },
+    {
+      "question": "佐賀県の採用試験申請利用率は全国で何位？",
+      "answer": "佐賀県の採用試験申請利用率（2022年度）は95.5%で、47都道府県中28位です。"
+    }
+  ]
+}

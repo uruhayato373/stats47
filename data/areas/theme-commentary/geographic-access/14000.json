@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "神奈川県で最も目立つのは乗合バス通勤・通学者数で、2020年は14.9万人と47都道府県中1位です。他市区町村への通勤者比率も2020年に58.3%で2位と高く、1975年の51%から上がっています。鉄道駅数は2024年に416駅で6位です。一方、道の駅数は2026年に6か所で46位、空港数は2007年に0か所で38位です。自家用車通勤・通学者数は2020年に77.2万人で10位でした。",
+  "faq": [
+    {
+      "question": "神奈川県の乗合バス通勤・通学者数は全国で何位？",
+      "answer": "2020年の乗合バス通勤・通学者数は14.9万人で、47都道府県中1位です。2010年は15.7万人でした。"
+    },
+    {
+      "question": "神奈川県の鉄道駅数は全国で何位？",
+      "answer": "2024年の鉄道駅数は416駅で、47都道府県中6位です。駅数が多い方から数えた順位です。"
+    },
+    {
+      "question": "神奈川県の道の駅は全国で何位？",
+      "answer": "2026年の道の駅数は6か所で、47都道府県中46位です。全国で2番目に少ない水準にあたります。"
+    },
+    {
+      "question": "神奈川県の他市区町村への通勤者比率はどのくらい？",
+      "answer": "2020年の他市区町村への通勤者比率は58.3%で、47都道府県中2位です。1975年は51%でした。"
+    }
+  ]
+}

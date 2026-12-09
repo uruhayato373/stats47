@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "滋賀県では、他市区町村へ通勤する人の比率が2020年に41.9%で、47都道府県中12位と高い方です。1975年は28.7%でした。一方、バス事業者数は2013年度に62社で42位と少ない方ですが、1975年度の8社と比べると多くなっています。乗合バスで通勤・通学する人は2020年に5,051人で35位、2010年の5,878人より少なくなりました。鉄道駅数は2024年に137駅で34位です。",
+  "faq": [
+    {
+      "question": "滋賀県の他市区町村への通勤者比率は全国で何位？",
+      "answer": "2020年の滋賀県は41.9%で、47都道府県中12位です。大きい方から数えて上位に入ります。1975年は28.7%でした。"
+    },
+    {
+      "question": "滋賀県の鉄道駅数は全国で何位？",
+      "answer": "2024年の滋賀県の鉄道駅数は137駅で、47都道府県中34位です。順位は大きい方から数えたものです。"
+    },
+    {
+      "question": "滋賀県の乗合バスで通勤・通学する人は増えている？",
+      "answer": "2010年は5,878人でしたが、2020年は5,051人でした。2020年の順位は47都道府県中35位です。"
+    },
+    {
+      "question": "滋賀県のバス事業者数は全国で何位？",
+      "answer": "2013年度の滋賀県のバス事業者数は62社で、47都道府県中42位です。1975年度は8社でした。"
+    }
+  ]
+}

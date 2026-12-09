@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "香川県の情報通信業で目立つのは平均年収で、2023年は625万円と47都道府県中6位（最も高い側）です。2020年の584万円から2023年の625万円になりました。従業者特化係数は2021年6月1日現在0.43倍で15位です。従業者数は2021年に6,391人で28位、事業所数は405事業所で31位でした。県内総生産（名目・2015年基準）は2021年度に1,079億円で35位です。",
+  "faq": [
+    {
+      "question": "香川県の情報通信業の平均年収は全国で何位？",
+      "answer": "2023年の香川県の情報通信業の平均年収は625万円で、47都道府県中6位です。2020年は584万円でした。"
+    },
+    {
+      "question": "香川県の情報通信業の事業所数は全国で何位？",
+      "answer": "2021年の香川県の情報通信業の事業所数は405事業所で、47都道府県中31位です。2011年は415事業所でした。"
+    },
+    {
+      "question": "香川県の情報通信業の従業者数は何人で、全国で何位？",
+      "answer": "2021年の香川県の情報通信業の従業者数は6,391人で、47都道府県中28位です。2011年は6,321人でした。"
+    },
+    {
+      "question": "香川県のソフトウェア作成者の平均年収は全国で何位？",
+      "answer": "2023年の香川県のソフトウェア作成者の平均年収は514万円で、47都道府県中21位です。2020年は401万円でした。"
+    }
+  ]
+}

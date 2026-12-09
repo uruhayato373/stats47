@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "愛媛県の交通空白と生活アクセスを見ると、他市区町村への通勤者比率は2020年に15.4%で、47都道府県中45位と下位です。1975年は10.9%でした。道の駅数は2026年に29か所で12位と上位にあります。バス事業者数は2013年度に86社で33位、1975年度は21社でした。自家用車通勤・通学者数は2020年に34.3万人で35位、2010年は34万人でした。",
+  "faq": [
+    {
+      "question": "愛媛県の道の駅数は全国で何位？",
+      "answer": "愛媛県の道の駅数は2026年に29か所で、47都道府県中12位です。大きい順に並べると上位に入り、今回の指標の中では順位が高い部類です。"
+    },
+    {
+      "question": "愛媛県の他市区町村への通勤者比率は全国で何位？",
+      "answer": "2020年の他市区町村への通勤者比率は15.4%で、47都道府県中45位です。最も低い側に近い位置です。1975年は10.9%でした。"
+    },
+    {
+      "question": "愛媛県のバス事業者数は全国で何位？",
+      "answer": "2013年度のバス事業者数は86社で、47都道府県中33位です。最初の年の1975年度は21社でした。"
+    },
+    {
+      "question": "愛媛県の鉄道駅数と空港数はどれくらい？",
+      "answer": "鉄道駅数は2024年に159駅で、47都道府県中26位です。空港数は2007年に1か所で、47都道府県中21位です。"
+    }
+  ]
+}

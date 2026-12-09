@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "岐阜県の水道管路の経年化率は2024年度（2025年3月31日末）で20.36%で、47都道府県中41位です。順位は高い側から数えたもので、経年化率は全国の中で低いほうに近い位置にあります。上水道給水人口比率は2023年度に92.5%で、47都道府県中41位の低い側でした。2012年度は93.6%でした。水道管路の総延長は19,668.02kmで16位、年度内に更新した水道管路延長は102.52kmで15位です。水道管路の更新率は0.52%で24位でした。",
+  "faq": [
+    {
+      "question": "岐阜県の水道管路の経年化率は全国で何位？",
+      "answer": "岐阜県の水道管路の経年化率は2024年度（2025年3月31日末）で20.36%です。47都道府県中41位で、高い順に並べると下位に近く、全国の中では低いほうに近い値です。"
+    },
+    {
+      "question": "岐阜県の水道管路の更新率は全国で何位？",
+      "answer": "岐阜県の水道管路の更新率は2024年度（2025年3月31日末）で0.52%で、47都道府県中24位です。年度内に更新した水道管路延長は102.52kmで15位でした。"
+    },
+    {
+      "question": "岐阜県の上水道給水人口比率は以前より変わった？",
+      "answer": "岐阜県の上水道給水人口比率は2012年度は93.6%で、2023年度は92.5%です。2023年度の順位は47都道府県中41位で、高い順に並べると下位に近い位置です。"
+    },
+    {
+      "question": "岐阜県の水道管路の総延長はどのくらい？",
+      "answer": "岐阜県の水道管路の総延長は2024年度（2025年3月31日末）で19,668.02kmで、47都道府県中16位です。法定耐用年数を経過した延長は4,003.98kmで19位でした。"
+    }
+  ]
+}

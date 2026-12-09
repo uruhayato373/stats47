@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "栃木県の失業率は2020年に4.1%で、47都道府県中9位（最も高い側）です。1975年は1.6%でした。転職率は2022年に4.3%で15位、テレワーク率は2022年に12.9%で17位、就業異動率は2022年に7.7%で18位です。一方、有効求人倍率は2022年度に1.23倍で33位、離職率は2022年に3.6%で31位でした。",
+  "faq": [
+    {
+      "question": "栃木県の失業率は全国で何位？",
+      "answer": "栃木県の失業率は2020年に4.1%で、47都道府県中9位です。順位は高い方から数えたもので、全国でも高い側に入ります。1975年は1.6%でした。"
+    },
+    {
+      "question": "栃木県の転職率は全国で何位？",
+      "answer": "栃木県の転職率は2022年に4.3%で、47都道府県中15位です。1977年は2.7%でした。離職率は2022年に3.6%で31位でした。"
+    },
+    {
+      "question": "栃木県の有効求人倍率は全国で何位？",
+      "answer": "栃木県の有効求人倍率は2022年度に1.23倍で、47都道府県中33位です。1975年度は0.93倍でした。"
+    },
+    {
+      "question": "栃木県のテレワーク率は全国で何位？",
+      "answer": "栃木県のテレワーク率は2022年に12.9%で、47都道府県中17位です。男性の月間平均実労働時間は2024年に175時間で、32位でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "和歌山県で順位が最も低い側にあるのは、20〜64歳女性の歩数（年齢調整）で、2024年10〜11月調査では1日6,337歩、47都道府県中44位でした。一方、同じ調査の男性は1日8,661歩で12位です。スポーツ年間行動者率（10歳以上）は2021年に59.8％で38位で、1996年の69.4％より低くなっています。小学5年の体力合計点は、2025年度に女子が54.97点で13位、男子が53.57点で15位です。",
+  "faq": [
+    {
+      "question": "和歌山県の女性の歩数は全国で何位？",
+      "answer": "20〜64歳の女性の歩数（年齢調整）は、2024年10〜11月調査で1日6,337歩でした。47都道府県中44位で、少ない側に位置します。"
+    },
+    {
+      "question": "和歌山県のスポーツ年間行動者率は全国で何位？",
+      "answer": "10歳以上のスポーツ年間行動者率は、2021年に59.8％で47都道府県中38位でした。1996年は69.4％で、最新の値はそれより低くなっています。"
+    },
+    {
+      "question": "和歌山県の小学5年生の体力合計点は全国で何位？",
+      "answer": "2025年度の小学5年の体力合計点は、女子が54.97点で47都道府県中13位、男子が53.57点で15位です。男女とも上位の側にあります。"
+    },
+    {
+      "question": "和歌山県の社会体育施設数は全国で何位？",
+      "answer": "人口100万人当たりの社会体育施設数は、2021年に483.6施設で47都道府県中29位です。1978年は174.4施設でした。"
+    }
+  ]
+}

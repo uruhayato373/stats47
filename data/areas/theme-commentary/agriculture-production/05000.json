@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "秋田県の耕地面積は2024年度に145,600haで、47都道府県中6位と上位です。農業産出額は2024年に2,572億円で16位、基幹的農業従事者数（販売農家）は2014年に4.5万人で17位でした。農家数は2019年に37,116戸で22位、農業就業者1人当たり農業産出額は2018年に336万円で22位と中位です。一方、2025年の乳用牛飼養頭数は3,330頭で34位、年間生乳生産量は20,229tで35位と、酪農は下位に位置しています。",
+  "faq": [
+    {
+      "question": "秋田県の耕地面積は全国で何位？",
+      "answer": "秋田県の耕地面積は2024年度に145,600haで、47都道府県中6位です。1975年度は162,500haでした。"
+    },
+    {
+      "question": "秋田県の農業産出額は全国で何位？",
+      "answer": "秋田県の農業産出額は2024年に2,572億円で、47都道府県中16位です。1975年は2,515億円でした。"
+    },
+    {
+      "question": "秋田県の生乳生産量は全国で何位？",
+      "answer": "秋田県の年間生乳生産量は2025年（確報）に20,229tで、47都道府県中35位です。乳用牛飼養頭数は2025年に3,330頭で34位です。"
+    },
+    {
+      "question": "秋田県の農家数は全国で何位？",
+      "answer": "秋田県の農家数は2019年に37,116戸で、47都道府県中22位です。1975年は114,150戸でした。"
+    }
+  ]
+}

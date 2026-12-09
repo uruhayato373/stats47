@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福井県の障害者就職率（ハローワーク）は2024年度に53.1%で、47都道府県中4位と上位です。2019年度は56.3%でした。知的障害者援護施設数は2011年に人口100万人あたり16.2所で7位、在所者数は人口10万人あたり80.4人で8位、定員数は81.1人で9位です。身体障害者手帳交付数は2023年度に人口千人あたり46.1人で13位でした。精神及び行動の障害の受療率は、外来が人口10万人あたり230人で19位、入院が185人で28位です。",
+  "faq": [
+    {
+      "question": "福井県の障害者就職率は全国で何位？",
+      "answer": "福井県の障害者就職率（ハローワーク）は2024年度に53.1%で、47都道府県中4位です。2019年度は56.3%でした。"
+    },
+    {
+      "question": "福井県の知的障害者援護施設数は全国で何位？",
+      "answer": "福井県の知的障害者援護施設数は2011年に人口100万人あたり16.2所で、47都道府県中7位です。1975年は3.9所でした。"
+    },
+    {
+      "question": "福井県の身体障害者手帳交付数は全国で何位？",
+      "answer": "福井県の身体障害者手帳交付数は2023年度に人口千人あたり46.1人で、47都道府県中13位です。1975年度は27.4人でした。"
+    },
+    {
+      "question": "福井県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の福井県の受療率は、外来が人口10万人あたり230人で19位、入院が人口10万人あたり185人で28位です。"
+    }
+  ]
+}

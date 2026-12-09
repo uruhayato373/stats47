@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "北海道の2024年度の消滅事業所数は4,144所で、47都道府県中4位と上位に入ります。廃業率（雇用保険適用事業所）は4.1%で7位、2022年度の3.7%から上がりました。年度内の新規成立事業所数は3,487所で8位です。開業率は3.4%で19位にあり、2022年度も3.4%でした。2021年の会社・個人経営の企業総数は13.2万企業等で7位です。",
+  "faq": [
+    {
+      "question": "北海道の廃業率は全国で何位？",
+      "answer": "北海道の2024年度の廃業率（雇用保険適用事業所）は4.1%で、47都道府県中7位です。最も高い側から数えた順位です。2022年度は3.7%でした。"
+    },
+    {
+      "question": "北海道の開業率は全国で何位？",
+      "answer": "北海道の2024年度の開業率（雇用保険適用事業所）は3.4%で、47都道府県中19位です。2022年度も3.4%でした。"
+    },
+    {
+      "question": "北海道の新規成立事業所数と消滅事業所数は？",
+      "answer": "2024年度の年度内の新規成立事業所数は3,487所で8位、消滅事業所数は4,144所で4位です。2022年度は新規成立が3,483所、消滅が3,712所でした。"
+    },
+    {
+      "question": "北海道の企業数と従業者数は全国で何位？",
+      "answer": "2021年の会社・個人経営の企業総数は13.2万企業等で7位、従業者総数は142万人で7位です。常用雇用者0〜4人の企業数は9.9万企業等で7位です。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "沖縄県の鉄道駅数は2024年に19駅で、47都道府県中47位と最も少ない水準です。道の駅数も2026年に10か所で44位と少なめです。一方、空港数は2007年に13か所で2位と多くなっています。バス事業者数は2013年度に67社で41位ですが、1975年度の31社から2013年度の67社へ増えています。自家用車通勤・通学者数は2020年に39.3万人で30位で、2010年の36.2万人から2020年の39.3万人へ増えました。",
+  "faq": [
+    {
+      "question": "沖縄県の鉄道駅数は全国で何位？",
+      "answer": "沖縄県の鉄道駅数は2024年に19駅で、47都道府県中47位です。順位では最も少ない位置にあります。"
+    },
+    {
+      "question": "沖縄県の空港数は全国で何位？",
+      "answer": "沖縄県の空港数は2007年に13か所で、47都道府県中2位です。全国でも多い県の一つです。"
+    },
+    {
+      "question": "沖縄県のバス事業者数は増えていますか？",
+      "answer": "沖縄県のバス事業者数は、1975年度の31社から2013年度の67社へと増えています。2013年度の順位は47都道府県中41位です。"
+    },
+    {
+      "question": "沖縄県の乗合バスで通勤・通学する人は増えていますか？",
+      "answer": "沖縄県の乗合バス通勤・通学者数は、2010年の3.5万人から2020年の2.5万人へと減っています。2020年の順位は47都道府県中16位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "兵庫県で順位が目立つのは、女性パートタイム時給の1,448円で、47都道府県中6位です。都道府県の管理職に占める女性の割合は17.4%で14位、都道府県議会議員に占める女性の割合は15.3%で16位です。一方、男性の家事時間は1日平均22分で44位、女性労働力人口比率は45.9%で41位と下位にあります。男女間賃金比（女性／男性）は2022年に75.1%で36位でした。",
+  "faq": [
+    {
+      "question": "兵庫県の女性パートタイム時給は全国で何位？",
+      "answer": "兵庫県の女性パートタイム時給は2024年に1,448円で、47都道府県中6位です。2020年は1,326円でした。"
+    },
+    {
+      "question": "兵庫県の男性の家事時間は全国で何位？",
+      "answer": "兵庫県の男性の家事時間（15歳以上・1日平均）は2021年に22分で、47都道府県中44位です。1991年は8分でした。女性は157分で16位です。"
+    },
+    {
+      "question": "兵庫県の女性労働力人口比率は全国で何位？",
+      "answer": "兵庫県の女性労働力人口比率は2020年に45.9%で、47都道府県中41位です。1975年は39.8%でした。男性は62.3%で39位です。"
+    },
+    {
+      "question": "兵庫県の男女間賃金比は全国で何位？",
+      "answer": "兵庫県の男女間賃金比（女性／男性）は2022年に75.1%で、47都道府県中36位です。2021年は74.3%でした。"
+    }
+  ]
+}

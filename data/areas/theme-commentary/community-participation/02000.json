@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "青森県のボランティア年間行動者率（10歳以上）は2021年に14%で、47都道府県中47位と最も低い水準です。2001年は26.1%でした。図書館登録者数も2020年度に9.8万人で47位と最も少なく、2007年度の19万人から減っています。まちづくり活動の年間行動者率（10歳以上）は2021年に6.1%で41位です。一方、2019年の市区町村長選挙投票率は62.56%で40都道府県中15位、都道府県議会議員選挙投票率は48.38%で41都道府県中13位でした。",
+  "faq": [
+    {
+      "question": "青森県のボランティア年間行動者率は全国で何位？",
+      "answer": "2021年の青森県のボランティア年間行動者率（10歳以上）は14%で、47都道府県中47位と最も低くなっています。2001年は26.1%でした。"
+    },
+    {
+      "question": "青森県の図書館登録者数は全国で何位？",
+      "answer": "2020年度の青森県の図書館登録者数は9.8万人で、47都道府県中47位と最も少なくなっています。2007年度は19万人でした。"
+    },
+    {
+      "question": "青森県の選挙の投票率は全国で何位？",
+      "answer": "2019年の市区町村長選挙投票率は62.56%で40都道府県中15位、都道府県議会議員選挙投票率は48.38%で41都道府県中13位です。2007年はそれぞれ77.52%、57.08%でした。"
+    },
+    {
+      "question": "青森県の図書館の蔵書数や貸出冊数は全国で何位？",
+      "answer": "2021年の図書館蔵書数は464万冊で47都道府県中36位です。2020年度の図書館館外貸出冊数は319万冊で42位となっています。"
+    }
+  ]
+}

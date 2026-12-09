@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "島根県の映像・音声・文字情報制作業は、2021年の従業者数が454人で47都道府県中47位、最も少ない順位です。事業所数も65事業所で45位にとどまります。洗濯・理容・美容・浴場業は、事業所数が2,380事業所で46位、従業者数が5,864人で44位です。企業売上高は225億円、企業純付加価値額は94.7億円で、ともに44位です。飲食店数は2006年に人口千人あたり4.78店で39位でした。1975年は3.54店です。",
+  "faq": [
+    {
+      "question": "島根県の映像・音声・文字情報制作業の従業者数は全国で何位？",
+      "answer": "島根県の映像・音声・文字情報制作業の従業者数は、2021年に454人で、47都道府県中47位です。全国で最も少ない順位です。事業所数は65事業所で45位です。"
+    },
+    {
+      "question": "島根県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "島根県の洗濯・理容・美容・浴場業の事業所数は、2021年に2,380事業所で、47都道府県中46位です。従業者数は5,864人で44位です。"
+    },
+    {
+      "question": "島根県の洗濯・理容・美容・浴場業の企業売上高は全国で何位？",
+      "answer": "島根県の洗濯・理容・美容・浴場業の企業売上高は、2020年（2021年調査）で225億円、47都道府県中44位です。企業純付加価値額は94.7億円で、こちらも44位です。"
+    },
+    {
+      "question": "島根県の人口千人あたりの飲食店数は全国で何位？",
+      "answer": "島根県の飲食店数は、2006年に人口千人あたり4.78店で、47都道府県中39位です。1975年は人口千人あたり3.54店でした。"
+    }
+  ]
+}

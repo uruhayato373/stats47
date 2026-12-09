@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "山形県の商業と小売で最も目立つのは、百貨店・総合スーパーの少なさです。2021年は人口10万人あたり0.28店で47都道府県中47位、最も少なく、2009年の0.68店から下がっています。商業の1事業所あたり年間商品販売額は2022年に2.2億円で41位、1975年は6,820万円でした。コンビニ店舗数は2024年度に429店で39位、2022年度は443店でした。小売業年間商品販売額は2021年度に1.1兆円で36位です。",
+  "faq": [
+    {
+      "question": "山形県の百貨店・総合スーパーの数は全国で何位？",
+      "answer": "2021年の山形県は人口10万人あたり0.28店で、47都道府県中47位です。全国で最も少ない水準です。2009年は0.68店でした。"
+    },
+    {
+      "question": "山形県のコンビニ店舗数は全国で何位？",
+      "answer": "2024年度の山形県のコンビニ店舗数は429店で、47都道府県中39位です。2022年度は443店でした。"
+    },
+    {
+      "question": "山形県の小売業年間商品販売額は全国で何位？",
+      "answer": "2021年度の山形県の小売業年間商品販売額は1.1兆円で、47都道府県中36位です。同じ年の小売業事業所数は1万事業所で31位です。"
+    },
+    {
+      "question": "山形県の商業の従業者1人あたり年間商品販売額は全国で何位？",
+      "answer": "2022年の山形県の商業の従業者1人あたり年間商品販売額は3,219万円で、47都道府県中39位です。1975年は1,710万円でした。"
+    }
+  ]
+}

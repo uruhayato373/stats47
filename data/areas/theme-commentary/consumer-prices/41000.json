@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "佐賀県の2025年の物価は、全国を100とした指数で、光熱・水道が106.1と47都道府県中11位（最も高い側）で目立ちます。2013年は104.5でした。食料は99.9で21位、家賃を除く総合は99.6で20位です。総合は98.5で28位、住居は90.2で29位でした。住居は2013年の90.5から2025年は90.2、総合は2013年の97.1から2025年は98.5でした。",
+  "faq": [
+    {
+      "question": "佐賀県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の佐賀県の光熱・水道は、全国を100として106.1で、47都道府県中11位です。2013年は104.5でした。県の指標の中では最も順位が高くなっています。"
+    },
+    {
+      "question": "佐賀県の総合物価指数は全国で何位？",
+      "answer": "2025年の佐賀県の総合は、全国を100として98.5で、47都道府県中28位です。2013年は97.1でした。"
+    },
+    {
+      "question": "佐賀県の食料や家賃を除く総合の物価は全国で何位？",
+      "answer": "2025年の佐賀県の食料は、全国を100として99.9で21位です。家賃を除く総合は99.6で20位です。2013年は食料が97.1、家賃を除く総合が97.9でした。"
+    },
+    {
+      "question": "佐賀県の住居の物価は全国でどのくらい？",
+      "answer": "2025年の佐賀県の住居は、全国を100として90.2で、47都道府県中29位です。2013年は90.5でした。"
+    }
+  ]
+}

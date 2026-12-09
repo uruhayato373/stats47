@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "神奈川県のJR貨物発送量は2023年度に4,007,584トンで、47都道府県中1位です。2005年度は6,336,231トンでした。海上出入貨物は2023年に180,264,909トンで、39都道府県中4位です。トラック事業者は2023年度に2,880者で6位、主要道路実延長(面積あたり)は0.91kmで6位となっています。一方、航空貨物輸送量は2023年度に0kgで、47都道府県中35位です。",
+  "faq": [
+    {
+      "question": "神奈川県のJR貨物発送量は全国で何位？",
+      "answer": "神奈川県のJR貨物発送量は2023年度に4,007,584トンで、47都道府県中1位です。最初の年である2005年度は6,336,231トンでした。"
+    },
+    {
+      "question": "神奈川県の海上出入貨物は全国で何位？",
+      "answer": "神奈川県の海上出入貨物は2023年に180,264,909トンで、39都道府県中4位です。2005年は246,470,823トンでした。"
+    },
+    {
+      "question": "神奈川県のトラック事業者は全国で何位？",
+      "answer": "神奈川県のトラック事業者は2023年度に2,880者で、47都道府県中6位です。1975年度は1,559者でした。"
+    },
+    {
+      "question": "神奈川県の空港数は全国で何位？",
+      "answer": "神奈川県の空港数は2007年時点で0か所で、47都道府県中38位です。航空貨物輸送量も2023年度は0kgで、35位となっています。"
+    }
+  ]
+}

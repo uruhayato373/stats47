@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "埼玉県の特定保健指導実施率は2024年度に20.77%で、47都道府県中47位と最も低い水準です。歯科健診受診延人員は2023年度に人口千人あたり16.7人で、43位でした。食習慣では、就寝前2時間以内の夕食が週3回以上の人の割合が29.89%で4位と高い順位にあり、朝食を抜くことが週3回以上の人の割合も20.42%で7位です。野菜摂取量は男性が306g/日、女性が288g/日で、いずれも5位でした。",
+  "faq": [
+    {
+      "question": "埼玉県の特定保健指導実施率は全国で何位？",
+      "answer": "埼玉県の特定保健指導実施率は2024年度に20.77%で、47都道府県中47位です。順位は最も低く、全国で最下位となっています。"
+    },
+    {
+      "question": "埼玉県の就寝前の夕食の習慣は全国で何位？",
+      "answer": "就寝前2時間以内の夕食が週3回以上の人の割合は、2023年度に29.89%で、47都道府県中4位です。この割合が高いほど順位が上になるため、該当する人が多い県の一つです。"
+    },
+    {
+      "question": "埼玉県の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の年齢調整した野菜摂取量は、男性が306g/日、女性が288g/日です。どちらも47都道府県中5位で、多いほうに入っています。"
+    },
+    {
+      "question": "埼玉県の歯科健診受診延人員は増えている？",
+      "answer": "歯科健診受診延人員は人口千人あたり、2021年度の17.6人に対して2023年度は16.7人でした。2023年度の順位は47都道府県中43位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "広島県の文化芸術への参加は、創作活動で全国上位に入っています。絵画・彫刻の制作の行動者率は3.5％（2021年）で47都道府県中9位、有業男性の趣味・娯楽時間は週全体の平均で52分（日あたり）で同じく9位です。図書館館外貸出冊数は2020年度に1,148万冊で12位ですが、2007年度の1,316万冊より少なくなっています。鑑賞では、演芸・演劇・舞踊鑑賞の行動者率が5.5％で15位、美術鑑賞が11.4％で16位です。一方、休養・くつろぎ時間は男性が116分で36位、女性が111分で34位と、下位にあります。",
+  "faq": [
+    {
+      "question": "広島県の絵画・彫刻の制作の行動者率は全国で何位？",
+      "answer": "2021年の広島県の絵画・彫刻の制作の行動者率は3.5％で、47都道府県中9位です。今回取り上げた文化芸術の指標のなかでは、上位に入る項目の一つです。"
+    },
+    {
+      "question": "広島県の美術鑑賞やクラシック音楽鑑賞の行動者率は何位？",
+      "answer": "2021年の広島県の美術鑑賞の行動者率は11.4％で47都道府県中16位、クラシック音楽鑑賞の行動者率は3.8％で16位です。演芸・演劇・舞踊鑑賞は5.5％で15位です。"
+    },
+    {
+      "question": "広島県の図書館の貸出冊数は全国で何位？",
+      "answer": "広島県の図書館館外貸出冊数は2020年度に1,148万冊で、47都道府県中12位です。2007年度は1,316万冊でした。"
+    },
+    {
+      "question": "広島県の休養・くつろぎ時間は全国でどのくらい？",
+      "answer": "2021年の広島県の休養・くつろぎ時間は、日あたりで男性が116分で47都道府県中36位、女性が111分で34位です。1981年は男性78分、女性79分でした。"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "山形県の物価を全国平均を100とする指数で見ると、光熱・水道は2025年に109.7で、47都道府県中4位と上位です。家賃を除く総合は100.9で6位、総合は100.1で9位でした。食料は101.3で14位、住居は93.5で21位です。2013年と2025年を比べると、総合は100.6から100.1へ、光熱・水道は108.9から109.7へ動きました。",
+  "faq": [
+    {
+      "question": "山形県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の山形県の光熱・水道は109.7(全国=100)で、47都道府県中4位です。最も高い側に入ります。2013年は108.9でした。"
+    },
+    {
+      "question": "山形県の物価の総合指数は全国で何位？",
+      "answer": "2025年の山形県の総合は100.1(全国=100)で、47都道府県中9位です。2013年は100.6でした。家賃を除く総合は100.9で6位です。"
+    },
+    {
+      "question": "山形県の食料の物価は全国で何位？",
+      "answer": "2025年の山形県の食料は101.3(全国=100)で、47都道府県中14位です。2013年は100.8でした。"
+    },
+    {
+      "question": "山形県の住居の物価は全国平均より高い？",
+      "answer": "2025年の山形県の住居は93.5(全国=100)で、全国を100とした水準を下回っています。順位は47都道府県中21位です。2013年は92.6でした。"
+    }
+  ]
+}

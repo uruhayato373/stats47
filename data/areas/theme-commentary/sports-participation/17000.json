@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "石川県の小学5年生の体力合計点は、2025年度に男子56.03点、女子57.25点で、どちらも47都道府県中2位と最も高い水準にあります。人口100万人当たりの社会体育施設数は2021年に635.6施設で12位です。一方、20〜64歳の歩数（年齢調整）は2024年10〜11月調査で女性が1日5,902歩の46位、男性が7,910歩の37位と下位です。スポーツ年間行動者率（10歳以上）は2021年に63.4%で26位でした。",
+  "faq": [
+    {
+      "question": "石川県の小学5年生の体力は全国で何位？",
+      "answer": "2025年度の体力合計点は、小学5年男子が56.03点、女子が57.25点です。男女とも47都道府県中2位で、全国でも上位にあります。"
+    },
+    {
+      "question": "石川県の女性の歩数は全国で何位？",
+      "answer": "20〜64歳の女性の歩数（年齢調整）は、2024年10〜11月調査で1日5,902歩です。47都道府県中46位で、下位に位置します。男性は7,910歩で37位です。"
+    },
+    {
+      "question": "石川県の社会体育施設数は全国で何位？",
+      "answer": "2021年の人口100万人当たりの社会体育施設数は635.6施設で、47都道府県中12位です。1978年は182.7施設でした。"
+    },
+    {
+      "question": "石川県のスポーツ年間行動者率は以前と比べてどうなった？",
+      "answer": "10歳以上のスポーツ年間行動者率は、1996年の73.6%に対して2021年は63.4%です。2021年の順位は47都道府県中26位でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "鹿児島県の物流と貨物輸送では、港湾の対象港数が2025年に59港で47都道府県中2位、空港数が2007年に9か所で3位と、港と空港の数が上位に並びます。航空貨物輸送量は2023年度に13,090,705kgで6位、海上出入貨物は2023年に113,933,059トンで39都道府県中9位です。一方、JR貨物発送量は2023年度に142,504トンで32位、主要道路実延長(面積あたり)は0.53kmで33位でした。",
+  "faq": [
+    {
+      "question": "鹿児島県の港湾の対象港数は全国で何位？",
+      "answer": "鹿児島県の港湾の対象港数は2025年に59港で、47都道府県中2位です。全国でも最も多い部類に入ります。"
+    },
+    {
+      "question": "鹿児島県の航空貨物輸送量は全国で何位？",
+      "answer": "鹿児島県の航空貨物輸送量は2023年度に13,090,705kgで、47都道府県中6位でした。1985年度は15,617,827kgでした。"
+    },
+    {
+      "question": "鹿児島県の海上出入貨物は全国で何位？",
+      "answer": "鹿児島県の海上出入貨物は2023年に113,933,059トンで、39都道府県中9位です。2005年は168,054,147トンでした。"
+    },
+    {
+      "question": "鹿児島県のJR貨物発送量は全国で何位？",
+      "answer": "鹿児島県のJR貨物発送量は2023年度に142,504トンで、47都道府県中32位です。2005年度は209,361トンでした。"
+    }
+  ]
+}

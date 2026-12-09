@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "愛知県は、2024年度に年度内に更新した水道管路延長が339.28kmで全国1位です。水道管路の総延長は43,174.18kmで2位、法定耐用年数を経過した水道管路延長は12,530.71kmで同じく2位です。水道管路の更新率は0.79%で4位、経年化率は29.02%で15位です。2023年度の上水道給水人口比率は99.5%で5位となっています。",
+  "faq": [
+    {
+      "question": "愛知県の水道管路の更新率は全国で何位？",
+      "answer": "愛知県の水道管路の更新率は2024年度（2025年3月31日末）で0.79%、47都道府県中4位で、高い方から数えた順位です。年度内に更新した水道管路延長は339.28kmで1位です。"
+    },
+    {
+      "question": "愛知県の水道管路の経年化率は全国で何位？",
+      "answer": "愛知県の水道管路の経年化率は2024年度（2025年3月31日末）で29.02%、47都道府県中15位です。法定耐用年数を経過した水道管路延長は12,530.71kmで2位です。"
+    },
+    {
+      "question": "愛知県の上水道給水人口比率はどのくらい？",
+      "answer": "愛知県の上水道給水人口比率は2023年度で99.5%、47都道府県中5位です。2012年度は99.2%でした。"
+    },
+    {
+      "question": "愛知県の上水道年間給水量は全国で何位？",
+      "answer": "愛知県の上水道年間給水量は2022年度で842,835千m³、47都道府県中4位です。2000年度は917,098千m³でした。"
+    }
+  ]
+}

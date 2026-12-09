@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "大分県で順位が目立つのは民営家賃と工業地の地価です。民営家賃（3.3㎡あたり月額）は2024年に3,587円で、47都道府県中45位と低い水準です。1975年は1,410円でした。標準価格変動率（工業地）は2024年に-0.1%で41位、1976年は0.2%でした。一方、住宅地地価変動率は2024年に0.8%で13位と上位に入ります。1976年は0.4%でした。住宅地の取引価格標本数は2025年中に304件で、40位です。",
+  "faq": [
+    {
+      "question": "大分県の民営家賃は全国で何位？",
+      "answer": "大分県の民営家賃（3.3㎡あたり月額）は2024年に3,587円で、47都道府県中45位です。全国で低い側にあたります。1975年は1,410円でした。"
+    },
+    {
+      "question": "大分県の住宅地地価変動率は全国で何位？",
+      "answer": "大分県の住宅地地価変動率は2024年に0.8%で、47都道府県中13位です。上位に入っています。1976年は0.4%でした。"
+    },
+    {
+      "question": "大分県の住宅地の公示価格中央値は全国で何位？",
+      "answer": "大分県の住宅地の公示価格中央値（100〜300㎡未満）は、2025年1月1日時点で43,400円/m²です。47都道府県中21位です。"
+    },
+    {
+      "question": "大分県の住民1人あたり固定資産税は全国で何位？",
+      "answer": "大分県の住民1人あたり固定資産税は2022年度に6.7万円で、47都道府県中31位です。2010年度は6.1万円でした。"
+    }
+  ]
+}

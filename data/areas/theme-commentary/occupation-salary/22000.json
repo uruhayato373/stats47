@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "静岡県の職業別年収で順位が高いのは看護師で、2023年は545万円、47都道府県中3位です。2020年は514万円でした。保育士は397万円で9位、介護職員は385万円で10位です。大学准教授は854万円で8位となっています。一方、ソフトウェア作成者は514万円で20位、2020年の472万円から上がりました。",
+  "faq": [
+    {
+      "question": "静岡県の看護師の年収は全国で何位？",
+      "answer": "静岡県の看護師の年収は2023年に545万円で、47都道府県中3位です。最も高い順位帯にあります。2020年は514万円でした。"
+    },
+    {
+      "question": "静岡県の保育士と介護職員の年収は全国で何位？",
+      "answer": "2023年の静岡県の保育士の年収は397万円で47都道府県中9位、介護職員は385万円で10位です。2020年は保育士が382万円、介護職員が369万円でした。"
+    },
+    {
+      "question": "静岡県の医師の年収は全国で何位？",
+      "answer": "静岡県の医師の年収は2023年に1,511万円で、47都道府県中16位です。2020年は1,481万円でした。"
+    },
+    {
+      "question": "静岡県の大学教授の年収は2020年と比べてどうなった？",
+      "answer": "静岡県の大学教授の年収は2020年が1,051万円、2023年が985万円です。2023年の順位は47都道府県中23位です。"
+    }
+  ]
+}

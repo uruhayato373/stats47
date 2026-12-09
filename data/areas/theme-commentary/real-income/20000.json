@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "長野県の消費支出（全費目）は2024年に31.2万円で、47都道府県中10位と上位です。平均貯蓄率も2024年は37.5%で18位でした。一方、等価金融資産残高ジニ係数（総世帯）は2019年に0.62で43位、等価可処分所得ジニ係数（総世帯）は0.27で37位です。可処分所得は2025年に51.8万円で28位、1975年の23.1万円から数値が上がっています。",
+  "faq": [
+    {
+      "question": "長野県の可処分所得は全国で何位？",
+      "answer": "長野県の可処分所得は2025年に51.8万円で、47都道府県中28位です。1975年は23.1万円でした。"
+    },
+    {
+      "question": "長野県の消費支出（全費目）は全国で何位？",
+      "answer": "長野県の消費支出（全費目）は2024年に31.2万円で、47都道府県中10位です。2019年は28.1万円でした。"
+    },
+    {
+      "question": "長野県の平均貯蓄率は全国で何位？",
+      "answer": "長野県の平均貯蓄率は2024年に37.5%で、47都道府県中18位です。1975年は18.4%でした。"
+    },
+    {
+      "question": "長野県の実質可処分所得は全国で何位？",
+      "answer": "長野県の実質可処分所得は2024年に51.8万円で、47都道府県中27位です。2013年は42.6万円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "room-utilization-rate",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "education-expenditure-ratio-multi-person-households",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "food-self-sufficiency-rate-calorie",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024年"
+    }
+  ],
+  "summary": "東京都の人口は2025年に1,424万人で、47都道府県中最も多くなっています。消費者物価地域差指数（住居）も2025年に129.8（全国を100とした値）で最も高く、2024年の客室稼働率は80.4%で最も高い水準です。一方、2023年の合計特殊出生率は0.99で最も低く、2023年の持ち家住宅の延べ面積は1住宅当たり90.5m²で最も小さい値となっています。",
+  "faq": [
+    {
+      "question": "東京都の人口は全国で何位？",
+      "answer": "東京都の2025年の人口（総数）は1,424万人で、47都道府県中1位です。全国で最も人口が多い都道府県となっています。"
+    },
+    {
+      "question": "東京都の合計特殊出生率は全国で何位？",
+      "answer": "東京都の2023年の合計特殊出生率は0.99で、47都道府県中47位です。全国で最も低い値となっています。"
+    },
+    {
+      "question": "東京都の住居の物価は全国と比べてどのくらい？",
+      "answer": "東京都の2025年の消費者物価地域差指数（住居）は、全国を100として129.8です。47都道府県中1位で、最も高い値です。"
+    },
+    {
+      "question": "東京都の持ち家の広さは全国で何位？",
+      "answer": "東京都の2023年の持ち家住宅の延べ面積は、1住宅当たり90.5m²です。47都道府県中47位で、最も小さい値となっています。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "鹿児島県で目立つのは、人口10万人あたりの百貨店・総合スーパー数です。2021年は1.27店で、47都道府県中5位と上位にあります。2009年は5.08店でした。一方、商業の1事業所あたり年間商品販売額は2022年に2.5億円で33位と下位です。1975年は5,610万円でした。小売業事業所数は2021年度に1.4万事業所で22位、小売業従業者数は2021年に8.4万人で24位です。いずれも中位に位置しています。",
+  "faq": [
+    {
+      "question": "鹿児島県の百貨店・総合スーパー数は全国で何位？",
+      "answer": "2021年の人口10万人あたりの百貨店・総合スーパー数は1.27店で、47都道府県中5位です。2009年は5.08店でした。"
+    },
+    {
+      "question": "鹿児島県の小売業事業所数は全国で何位？",
+      "answer": "2021年度の小売業事業所数は1.4万事業所で、47都道府県中22位です。小売業従業者数は2021年に8.4万人で24位です。"
+    },
+    {
+      "question": "鹿児島県のコンビニ店舗数は全国で何位？",
+      "answer": "2024年度のコンビニ店舗数は674店で、47都道府県中25位です。2022年度は669店でした。"
+    },
+    {
+      "question": "鹿児島県の商業の1事業所あたり年間商品販売額は全国で何位？",
+      "answer": "2022年の商業の1事業所あたり年間商品販売額は2.5億円で、47都道府県中33位です。1975年は5,610万円でした。従業者1人あたりは3,620万円で26位です。"
+    }
+  ]
+}

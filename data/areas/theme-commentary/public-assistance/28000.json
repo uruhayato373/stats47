@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "public-assistance",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "poverty-support-new-consultation-cases",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "persons-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-assistance-expenses-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "public-assistance-facility-capacity-per-1000",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "兵庫県の生活保護と生活困窮の指標では、生活保護の世帯数と人員、相談件数が全国の上位に入っています。2023年度の被保護実世帯数は一般世帯千世帯あたり32.47世帯で47都道府県中10位、被保護実人員は人口千人あたり18.3人で11位です。2024年度の生活困窮者支援の新規相談受付件数は1.1万件で9位でした。一方、2023年度の保護施設定員数は被保護実人員千人あたり7.3人で36位です。2022年度の生活保護費（都道府県財政）は33.1億円で22位でした。",
+  "faq": [
+    {
+      "question": "兵庫県の生活保護を受けている人の割合は全国で何位？",
+      "answer": "2023年度の被保護実人員（月平均）は人口千人あたり18.3人で、47都道府県中11位です。1975年度は10.07人でした。"
+    },
+    {
+      "question": "兵庫県の生活保護の被保護世帯数は全国で何位？",
+      "answer": "2023年度の被保護実世帯数（月平均）は一般世帯千世帯あたり32.47世帯で、47都道府県中10位です。1980年度は18.82世帯でした。"
+    },
+    {
+      "question": "兵庫県の生活困窮者支援の相談件数は全国で何位？",
+      "answer": "2024年度の生活困窮者支援の新規相談受付件数は1.1万件で、47都道府県中9位です。"
+    },
+    {
+      "question": "兵庫県の保護施設の定員数は全国で何位？",
+      "answer": "2023年度の保護施設定員数は被保護実人員千人あたり7.3人で、47都道府県中36位です。1975年度は10.6人でした。"
+    }
+  ]
+}

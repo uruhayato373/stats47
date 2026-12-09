@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "public-assistance",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "poverty-support-new-consultation-cases",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "persons-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-assistance-expenses-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "public-assistance-facility-capacity-per-1000",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "奈良県の生活保護費（都道府県財政）は2022年度で55.6億円で、47都道府県中9位と上位に入ります。1975年度は18.7億円でした。被保護実世帯数は2023年度に一般世帯千世帯あたり26.03世帯で21位、被保護実人員は人口千人あたり13.89人で22位です。実人員は1975年度の12.28人から13.89人になりました。生活困窮者支援の新規相談受付件数は2024年度に1,619件で、40位でした。",
+  "faq": [
+    {
+      "question": "奈良県の生活保護費は全国で何位？",
+      "answer": "奈良県の生活保護費（都道府県財政）は2022年度で55.6億円で、47都道府県中9位です。大きい順で上位に入ります。1975年度は18.7億円でした。"
+    },
+    {
+      "question": "奈良県の生活保護を受けている人の割合は全国で何位？",
+      "answer": "2023年度の被保護実人員（月平均）は人口千人あたり13.89人で、47都道府県中22位です。1975年度は人口千人あたり12.28人でした。"
+    },
+    {
+      "question": "奈良県の生活保護を受けている世帯は全国で何位？",
+      "answer": "2023年度の被保護実世帯数（月平均）は一般世帯千世帯あたり26.03世帯で、47都道府県中21位です。1980年度は22.7世帯でした。"
+    },
+    {
+      "question": "奈良県の生活困窮者支援の新規相談受付件数は全国で何位？",
+      "answer": "2024年度の新規相談受付件数は1,619件で、47都道府県中40位です。大きい順では下位にあたります。"
+    }
+  ]
+}

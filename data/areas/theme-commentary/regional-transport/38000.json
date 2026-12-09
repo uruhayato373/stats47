@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "愛媛県の交通・通信支出（二人以上世帯・10〜11月の月平均）は2024年に3.9万円で、47都道府県中41位と下位にあります。2019年は3.7万円でした。自動車等関係費（県庁所在市・二人以上世帯の年間値）は2025年に30.5万円で33位、2000年の18.7万円から並べると金額が上がっています。バス事業者は2013年度に86社で33位、1975年度は21社でした。自家用車通勤・通学者数は2020年に34.3万人で35位、2010年は34万人でした。",
+  "faq": [
+    {
+      "question": "愛媛県の交通・通信支出は全国で何位？",
+      "answer": "愛媛県の交通・通信支出（二人以上世帯・10〜11月の月平均）は2024年に3.9万円で、47都道府県中41位です。大きい順で下位に入ります。2019年は3.7万円でした。"
+    },
+    {
+      "question": "愛媛県の自動車等関係費は全国で何位？",
+      "answer": "愛媛県の県庁所在市・二人以上世帯の自動車等関係費（年間値）は2025年に30.5万円で、47都道府県中33位です。2000年は18.7万円でした。"
+    },
+    {
+      "question": "愛媛県の自家用車通勤・通学者数は何人で何位？",
+      "answer": "愛媛県の自家用車通勤・通学者数は2020年に34.3万人で、47都道府県中35位です。2010年は34万人でした。"
+    },
+    {
+      "question": "愛媛県のバス事業者は何社で全国何位？",
+      "answer": "愛媛県のバス事業者は2013年度に86社で、47都道府県中33位です。1975年度は21社でした。"
+    }
+  ]
+}

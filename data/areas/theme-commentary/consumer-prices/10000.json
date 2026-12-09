@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "群馬県の2025年の物価は、総合が全国=100に対して96.2で、47都道府県中47位と最も低い水準です。家賃を除く総合も96.7で47位、食料は95.5で46位といずれも下位にあります。総合は2013年の96.9から96.2へ、食料は2013年の98.1から95.5へと下がりました。一方、光熱・水道は103で20位、住居は89.5で30位でした。光熱・水道は2013年の93.6から103になっています。",
+  "faq": [
+    {
+      "question": "群馬県の物価（総合）は全国で何位？",
+      "answer": "2025年の群馬県の総合は全国=100に対して96.2で、47都道府県中47位です。全国で最も低い水準にあります。2013年は96.9でした。"
+    },
+    {
+      "question": "群馬県の食料の物価は全国で何位？",
+      "answer": "2025年の群馬県の食料は全国=100に対して95.5で、47都道府県中46位です。2013年の98.1から下がっています。"
+    },
+    {
+      "question": "群馬県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の群馬県の光熱・水道は全国=100に対して103で、47都道府県中20位です。2013年は93.6で、2025年にかけて上がりました。"
+    },
+    {
+      "question": "群馬県の住居の物価は全国で何位？",
+      "answer": "2025年の群馬県の住居は全国=100に対して89.5で、47都道府県中30位です。2013年は87.2でした。"
+    }
+  ]
+}

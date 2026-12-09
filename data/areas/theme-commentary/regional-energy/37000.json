@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "香川県の1人当たり最終エネルギー消費量は2022年度に104.62GJで、47都道府県中23位です。太陽光発電機のある住宅率は2023年に7.5%で17位と、中位より上にあります。一方、最終エネルギー消費量は2022年度に100,097TJで36位、電力需要量は2023年度に7,048,361MWhで37位です。家庭乗用車の最終エネルギー消費量は2023年度（暫定値）に7,673.04TJで38位でした。最終エネルギー消費量は2007年度の135,178TJから2022年度の100,097TJへ、電力需要量は2016年度の7,629,040MWhから2023年度の7,048,361MWhへ、それぞれ値が小さくなっています。",
+  "faq": [
+    {
+      "question": "香川県の最終エネルギー消費量は全国で何位？",
+      "answer": "香川県の最終エネルギー消費量は2022年度に100,097TJで、47都道府県中36位です。2007年度は135,178TJでした。"
+    },
+    {
+      "question": "香川県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の香川県の1人当たり最終エネルギー消費量は104.62GJで、47都道府県中23位です。2007年度は134.39GJでした。"
+    },
+    {
+      "question": "香川県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "香川県の太陽光発電機のある住宅率は2023年に7.5%で、47都道府県中17位です。中位より上に位置しています。"
+    },
+    {
+      "question": "香川県の部門別のエネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）の香川県は、産業部門が37,175.39TJで31位、業務他部門が14,030.64TJで36位、家庭部門が13,384.93TJで36位です。家庭乗用車は7,673.04TJで38位です。"
+    }
+  ]
+}

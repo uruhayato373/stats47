@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "三重県で全国順位が最も上位なのは、住民1人あたり固定資産税です。2022年度は8.1万円で、47都道府県中6位（高い方から数えた順位）でした。2010年度は7.4万円でした。民営家賃（3.3㎡あたり月額）は2024年に4,314円で19位、1975年は1,580円でした。住宅地の取引価格標本数は2025年中に703件で18位です。住宅地の地価変動率は2024年に-0.3%で25位、1976年は0.7%でした。",
+  "faq": [
+    {
+      "question": "三重県の住民1人あたり固定資産税は全国で何位？",
+      "answer": "2022年度の三重県の住民1人あたり固定資産税は8.1万円で、47都道府県中6位です。2010年度は7.4万円でした。"
+    },
+    {
+      "question": "三重県の民営家賃は全国で何位？",
+      "answer": "2024年の三重県の民営家賃（3.3㎡あたり月額）は4,314円で、47都道府県中19位です。1975年は1,580円でした。"
+    },
+    {
+      "question": "三重県の住宅地の地価変動率は全国で何位？",
+      "answer": "2024年の三重県の住宅地地価変動率は-0.3%で、47都道府県中25位です。最初の年の1976年は0.7%でした。"
+    },
+    {
+      "question": "三重県の住宅地の取引単価中央値は全国で何位？",
+      "answer": "2025年中の三重県の住宅地の取引単価中央値（100〜300㎡未満）は40,000円/m²で、47都道府県中25位です。同年の取引価格標本数は703件で18位でした。"
+    }
+  ]
+}

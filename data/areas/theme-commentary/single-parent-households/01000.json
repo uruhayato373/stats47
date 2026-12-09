@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "北海道では、生活保護を受ける母子世帯数が2023年度に6,143世帯で、47都道府県中3位と多い水準です。児童扶養手当受給者数は2023年度に4.1万人で4位、母子世帯数は2020年に3.7万世帯で4位でした。一方、母子世帯の母の就業割合は2020年に85.7％で、44位と低い方に入ります。父子世帯数は3,683世帯で7位です。",
+  "faq": [
+    {
+      "question": "北海道の生活保護を受ける母子世帯数は全国で何位？",
+      "answer": "2023年度の年度平均で6,143世帯、47都道府県中3位で、全国でも多い方です。1975年度は6,873世帯でした。"
+    },
+    {
+      "question": "北海道の母子世帯の母の就業割合は全国で何位？",
+      "answer": "労働状態不詳を除く2020年の就業割合は85.7％で、47都道府県中44位です。全国では低い方に入ります。"
+    },
+    {
+      "question": "北海道の母子世帯数は全国で何位？",
+      "answer": "2020年は3.7万世帯で、47都道府県中4位です。1980年は3万世帯でした。父子世帯数は2020年に3,683世帯で7位です。"
+    },
+    {
+      "question": "北海道の児童扶養手当受給者数は何人で、何位？",
+      "answer": "2023年度末で4.1万人、47都道府県中4位です。1975年度は1.8万人でした。"
+    }
+  ]
+}

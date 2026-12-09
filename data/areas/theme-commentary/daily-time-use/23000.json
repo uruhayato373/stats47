@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "愛知県で順位が高いのは、2021年の女性有業者の趣味・娯楽時間で34分、47都道府県中5位です。男性有業者の仕事時間は400分で8位、男性有業者の趣味・娯楽時間は51分で12位となっています。一方、男性の睡眠時間は473分で41位、女性有業者の仕事時間は274分で39位と下位です。女性有業者の仕事時間は1981年の339分から2021年の274分になりました。",
+  "faq": [
+    {
+      "question": "愛知県の男性の睡眠時間は全国で何位？",
+      "answer": "2021年の愛知県の男性の睡眠時間は473分で、47都道府県中41位です。1986年は475分でした。順位は大きい順で、下位にあたります。"
+    },
+    {
+      "question": "愛知県の女性有業者の趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の愛知県の女性有業者の趣味・娯楽時間は34分で、47都道府県中5位です。1981年の21分から2021年には34分になりました。"
+    },
+    {
+      "question": "愛知県の男性の家事時間は全国で何位？",
+      "answer": "2021年の愛知県の男性の家事時間は23分で、47都道府県中40位です。1991年は6分でした。女性の家事時間は158分で14位です。"
+    },
+    {
+      "question": "愛知県の男性有業者の仕事時間は全国で何位？",
+      "answer": "2021年の愛知県の男性有業者の仕事時間は400分で、47都道府県中8位です。1981年は434分でした。女性有業者は274分で39位です。"
+    }
+  ]
+}

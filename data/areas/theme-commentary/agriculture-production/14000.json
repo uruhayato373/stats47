@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "神奈川県の農業は、耕地面積が2024年度で17,800haと47都道府県中45位で、全国でも少ない側です。農業産出額は2024年に744億円で42位、農家数は2019年に21,290戸で39位でした。農業産出額は1975年の1,004億円から744億円へ、耕地面積は1975年度の28,100haから17,800haへ減っています。一方、乳用牛の飼養戸数は2025年2月1日現在で106戸と22位で、中位に位置します。",
+  "faq": [
+    {
+      "question": "神奈川県の農業産出額は全国で何位？",
+      "answer": "神奈川県の農業産出額は2024年に744億円で、47都道府県中42位です。1975年は1,004億円だったので、最初の年より少なくなっています。"
+    },
+    {
+      "question": "神奈川県の耕地面積は全国で何位？",
+      "answer": "神奈川県の耕地面積は2024年度で17,800haと、47都道府県中45位で、全国で少ない側です。1975年度は28,100haでした。"
+    },
+    {
+      "question": "神奈川県の農家数は全国で何位？",
+      "answer": "神奈川県の農家数は2019年に21,290戸で、47都道府県中39位です。1975年は50,730戸だったので、最初の年より少なくなっています。"
+    },
+    {
+      "question": "神奈川県の乳用牛の飼養戸数は全国で何位？",
+      "answer": "神奈川県の乳用牛の飼養戸数は2025年2月1日現在で106戸、47都道府県中22位です。乳用牛飼養頭数は2025年に3,790頭で31位、年間生乳生産量は2025年（確報）に21,554tで33位でした。"
+    }
+  ]
+}

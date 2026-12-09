@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "三重県の自動車関係では、ガソリン消費量（県庁所在市・二人以上世帯の年間値）が2025年に583.51lで47都道府県中9位、自動車等関係費（同）が44.4万円で同じく9位と上位です。自動車所有数量は二人以上世帯千世帯当たり1,790台で20位でした。一方、バス事業者は2013年度に70社で37位、交通・通信支出は2024年に4.1万円で32位です。自家用車通勤・通学者数は2020年に58.4万人で19位でした。",
+  "faq": [
+    {
+      "question": "三重県のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市の二人以上世帯の年間ガソリン消費量は、2025年に583.51lで47都道府県中9位です。2007年は682.58lでした。"
+    },
+    {
+      "question": "三重県の自動車等関係費は全国で何位？",
+      "answer": "県庁所在市の二人以上世帯の年間自動車等関係費は、2025年に44.4万円で47都道府県中9位です。2000年は24.2万円でした。"
+    },
+    {
+      "question": "三重県の自動車所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯当たりの自動車所有数量は、2014年に1,790台で47都道府県中20位です。1979年は866台でした。"
+    },
+    {
+      "question": "三重県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "2020年の自家用車通勤・通学者数は58.4万人で、47都道府県中19位です。2010年は58.1万人でした。"
+    }
+  ]
+}

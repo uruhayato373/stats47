@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "高知県の男女間賃金比（女性／男性）は2022年に80.2%で、47都道府県中3位と上位です。2021年の79.4%から上がりました。都道府県の管理職に占める女性の割合は18.6%で10位、都道府県議会議員に占める女性の割合は16.2%で15位です。一方、男性労働力人口比率は2020年に60%で43位と下位で、1975年の80.8%から下がりました。女性労働力人口比率は47.4%で36位です。",
+  "faq": [
+    {
+      "question": "高知県の男女間賃金比は全国で何位？",
+      "answer": "高知県の男女間賃金比（女性／男性）は2022年に80.2%で、47都道府県中3位です。2021年は79.4%でした。"
+    },
+    {
+      "question": "高知県の都道府県の管理職に占める女性の割合は全国で何位？",
+      "answer": "高知県の都道府県の管理職に占める女性の割合は18.6%で、47都道府県中10位です（原則2025年4月1日現在）。"
+    },
+    {
+      "question": "高知県の男性労働力人口比率は全国で何位？",
+      "answer": "高知県の男性労働力人口比率は2020年に60%で、47都道府県中43位です。1975年は80.8%でした。"
+    },
+    {
+      "question": "高知県の男性と女性の家事時間は全国で何位？",
+      "answer": "2021年の1日平均の家事時間は、男性が27分で47都道府県中17位、女性が147分で36位です。1991年は男性14分、女性171分でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "徳島県は、2024年度のPM2.5環境基準達成率（一般局）が100%で、47都道府県中1位です。一方、2023年度の下水道処理人口普及率は19.5%で、47都道府県中47位と最も低い水準です。水質では、2019年度のBOD汚濁負荷量が22,719.7kg/日で6位、COD汚濁負荷量が52,694.5kg/日で11位でした。2023年度の公害苦情受付件数は人口10万人当たり39.6件で19位で、1975年度の73.8件より少なくなっています。",
+  "faq": [
+    {
+      "question": "徳島県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "2024年度の徳島県のPM2.5環境基準達成率（一般局）は100%で、47都道府県中1位です。測定局は10局で、10局すべてが基準を達成しています。2022年度も100%でした。"
+    },
+    {
+      "question": "徳島県の下水道処理人口普及率は全国で何位？",
+      "answer": "2023年度の徳島県の下水道処理人口普及率は19.5%で、47都道府県中47位です。全国で最も低い水準です。"
+    },
+    {
+      "question": "徳島県のBOD汚濁負荷量は全国で何位？",
+      "answer": "2019年度の徳島県のBOD汚濁負荷量は22,719.7kg/日で、47都道府県中6位です。2011年度は1,019.5kg/日でした。COD汚濁負荷量は52,694.5kg/日で11位です。"
+    },
+    {
+      "question": "徳島県の公害苦情受付件数は全国で何位？",
+      "answer": "2023年度の徳島県の公害苦情受付件数は人口10万人当たり39.6件で、47都道府県中19位です。1975年度は73.8件でした。"
+    }
+  ]
+}

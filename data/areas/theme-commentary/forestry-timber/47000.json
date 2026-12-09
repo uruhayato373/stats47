@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "沖縄県の林業は、全国の中で規模の小さい分野が目立ちます。林道延長は2022年度で300kmにとどまり、47都道府県中47位で最も短い水準です。2024年（確報）の素材生産量は1千m³、製材工場数（7.5kW以上）は3工場で、いずれも47位です。製材品出荷量も0千m³で47位でした。森林面積は2019年に106,409haで43位、林野面積割合は46.7%で37位です。森林面積は1980年の114,409haから、林野面積割合は1980年の50.9%から、それぞれ低い値になっています。",
+  "faq": [
+    {
+      "question": "沖縄県の素材生産量は全国で何位？",
+      "answer": "沖縄県の2024年（確報）の素材生産量は1千m³で、47都道府県中47位です。順位は最も少ない側にあたります。すぎの素材生産量も0千m³で47位です。"
+    },
+    {
+      "question": "沖縄県の森林面積は全国で何位？",
+      "answer": "沖縄県の森林面積は2019年に106,409haで、47都道府県中43位です。1980年は114,409haでした。林野面積割合は2019年に46.7%で37位です。"
+    },
+    {
+      "question": "沖縄県の林道延長は全国で何位？",
+      "answer": "沖縄県の林道延長は2022年度に300kmで、47都道府県中47位です。最も短い水準にあたります。1980年度は146kmでした。"
+    },
+    {
+      "question": "沖縄県の製材工場数や製材品出荷量は全国で何位？",
+      "answer": "沖縄県の2024年（確報）の製材工場数（7.5kW以上）は3工場で、47都道府県中47位です。製材品出荷量も0千m³で47位となっています。"
+    }
+  ]
+}

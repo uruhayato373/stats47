@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "natural-environment",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "natural-environment-conservation-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nature-park-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "national-quasi-national-park-visits",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "兵庫県の自然公園面積は2024年度に166,249haで、47都道府県中9位と上位です。国立・国定公園の年間延べ利用者数も2024年（暦年）に1,995万人で9位でした。森林面積は2019年に562,314haで14位、林野面積割合は66.9%で23位です。自然環境保全地域面積は2024年度に398.3haで29位でした。森林面積は1980年の575,714haから2019年の562,314haになり、自然公園面積は1975年度の160,205haから2024年度の166,249haになっています。",
+  "faq": [
+    {
+      "question": "兵庫県の自然公園面積は全国で何位？",
+      "answer": "兵庫県の自然公園面積は2024年度に166,249haで、47都道府県中9位です。1975年度は160,205haでした。"
+    },
+    {
+      "question": "兵庫県の森林面積は全国で何位？",
+      "answer": "兵庫県の森林面積は2019年に562,314haで、47都道府県中14位です。1980年は575,714haでした。"
+    },
+    {
+      "question": "兵庫県の林野面積割合はどのくらい？",
+      "answer": "兵庫県の林野面積割合は2019年に66.9%で、47都道府県中23位です。1980年は68.8%でした。"
+    },
+    {
+      "question": "兵庫県の国立・国定公園の利用者数は全国で何位？",
+      "answer": "兵庫県の国立・国定公園の年間延べ利用者数は2024年（暦年）に1,995万人で、47都道府県中9位です。"
+    }
+  ]
+}

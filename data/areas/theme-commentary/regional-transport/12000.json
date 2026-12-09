@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "千葉県は、鉄道・電車通勤・通学者数が2020年に80.5万人で47都道府県中5位、バス事業者数が2013年度に315社で4位と、公共交通の規模が上位です。自家用車通勤・通学者数も2020年に99.1万人で6位です。一方、二人以上世帯の自動車所有数量は千世帯当たり1,188台で42位にとどまります。ガソリン消費量は2025年に年間341.29lで39位で、2007年の438.96lより少なくなっています。",
+  "faq": [
+    {
+      "question": "千葉県の鉄道・電車通勤・通学者数は全国で何位？",
+      "answer": "千葉県の鉄道・電車通勤・通学者数は2020年に80.5万人で、47都道府県中5位です。2010年は77.7万人でした。"
+    },
+    {
+      "question": "千葉県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "千葉県の自家用車通勤・通学者数は2020年に99.1万人で、47都道府県中6位です。2010年の96万人から、最新の値は99.1万人になっています。"
+    },
+    {
+      "question": "千葉県のバス事業者数は全国で何位？",
+      "answer": "千葉県のバス事業者は2013年度に315社で、47都道府県中4位です。1975年度は30社でした。"
+    },
+    {
+      "question": "千葉県のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市の二人以上世帯の年間ガソリン消費量は、2025年に341.29lで47都道府県中39位です。2007年は438.96lでした。"
+    }
+  ]
+}

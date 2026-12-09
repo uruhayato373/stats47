@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "青森県の1人当たり最終エネルギー消費量は2022年度に120.04GJで、47都道府県中13位と上位です。家庭部門の最終エネルギー消費量も2023年度（暫定値）で26,618.06TJあり、17位です。一方、太陽光発電機のある住宅率は2023年に2.9%で42位と低い水準にあります。最終エネルギー消費量全体は2022年度に147,110TJで27位、2007年度の184,300TJから減っています。電力需要量は2023年度に7,725,460MWhで34位で、2016年度の8,691,382MWhより少なくなっています。",
+  "faq": [
+    {
+      "question": "青森県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "青森県の1人当たり最終エネルギー消費量は2022年度に120.04GJで、47都道府県中13位です。2007年度は130.77GJでした。"
+    },
+    {
+      "question": "青森県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "青森県の太陽光発電機のある住宅率は2023年に2.9%で、47都道府県中42位です。全国でも低い側に位置しています。"
+    },
+    {
+      "question": "青森県の最終エネルギー消費量は以前より減っている？",
+      "answer": "青森県の最終エネルギー消費量は2007年度に184,300TJでしたが、2022年度は147,110TJでした。2022年度の順位は47都道府県中27位です。"
+    },
+    {
+      "question": "青森県の家庭部門のエネルギー消費量は全国で何位？",
+      "answer": "青森県の家庭部門の最終エネルギー消費量は2023年度（暫定値）で26,618.06TJあり、47都道府県中17位です。"
+    }
+  ]
+}

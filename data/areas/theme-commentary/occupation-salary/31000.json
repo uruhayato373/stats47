@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "鳥取県で目立つのは医師の年収で、2023年は1,674万円と47都道府県中6位です。2020年の1,387万円から並べると高い水準になっています。一方、小中学校教員は2023年に354万円で44都道府県中42位、2020年の661万円と比べて低い値です。介護職員は331万円で39位、看護師は469万円で38位となっています。看護師は2020年に497万円でした。大学教授は990万円で22位です。",
+  "faq": [
+    {
+      "question": "鳥取県の医師の年収は全国で何位？",
+      "answer": "鳥取県の医師の年収は2023年で1,674万円、47都道府県中6位です。2020年は1,387万円でした。"
+    },
+    {
+      "question": "鳥取県の小中学校教員の年収は全国で何位？",
+      "answer": "2023年の鳥取県の小中学校教員の年収は354万円で、44都道府県中42位です。2020年は661万円でした。"
+    },
+    {
+      "question": "鳥取県の看護師の年収は全国で何位？",
+      "answer": "鳥取県の看護師の年収は2023年で469万円、47都道府県中38位です。2020年は497万円でした。"
+    },
+    {
+      "question": "鳥取県の介護職員の年収は全国で何位？",
+      "answer": "鳥取県の介護職員の年収は2023年で331万円、47都道府県中39位です。2020年は333万円でした。"
+    }
+  ]
+}

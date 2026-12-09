@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "神奈川県の2022年度の地方財政は、財政力指数が0.85で47都道府県中3位、経常収支比率が98.5%で3位と、いずれも全国で高い水準にあります。一方、人口1人当たりの歳出決算総額は75.8万円で46位、投資的経費割合は6.7%で46位と低く、将来負担比率も72.7%で45位です。財政力指数は1975年度の1.05から0.85になり、経常収支比率は1975年度の104.3%から98.5%になりました。",
+  "faq": [
+    {
+      "question": "神奈川県の財政力指数は全国で何位？",
+      "answer": "神奈川県の2022年度の財政力指数は0.85で、47都道府県中3位です。大きい順の3位にあたります。1975年度は1.05でした。"
+    },
+    {
+      "question": "神奈川県の経常収支比率は全国で何位？",
+      "answer": "神奈川県の2022年度の経常収支比率は98.5%で、47都道府県中3位です。全国で高い方から3番目にあたります。1975年度は104.3%でした。"
+    },
+    {
+      "question": "神奈川県の将来負担比率は全国で何位？",
+      "answer": "神奈川県の2022年度の将来負担比率は72.7%で、47都道府県中45位です。全国で低い方から3番目にあたります。2011年度は185.1%でした。"
+    },
+    {
+      "question": "神奈川県の人口1人当たりの歳出決算総額は全国で何位？",
+      "answer": "神奈川県の2022年度の人口1人当たりの歳出決算総額は75.8万円で、47都道府県中46位です。全国で2番目に少ない額です。1975年度は18万円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "群馬県の洗濯・理容・美容・浴場業は、2021年の事業所数が5,931事業所、従業者数が1.6万人で、いずれも47都道府県中19位です。2020年の企業売上高は591億円、企業純付加価値額は235億円で、どちらも20位でした。飲食店数は2006年に人口千人あたり5.41店で26位です。1975年は4.88店でした。映像・音声・文字情報制作業は2021年に129事業所で26位、従業者数は888人で29位です。",
+  "faq": [
+    {
+      "question": "群馬県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の群馬県の洗濯・理容・美容・浴場業の事業所数は5,931事業所で、47都道府県中19位です。従業者数は1.6万人で、こちらも19位です。"
+    },
+    {
+      "question": "群馬県の飲食店数は人口に対してどのくらい？",
+      "answer": "2006年の群馬県の飲食店数は人口千人あたり5.41店で、47都道府県中26位です。最初の年の1975年は人口千人あたり4.88店でした。"
+    },
+    {
+      "question": "群馬県の洗濯・理容・美容・浴場業の企業売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の群馬県の洗濯・理容・美容・浴場業の企業売上高は591億円で、47都道府県中20位です。企業純付加価値額は235億円で、同じく20位です。"
+    },
+    {
+      "question": "群馬県の映像・音声・文字情報制作業は全国で何位？",
+      "answer": "2021年の群馬県の映像・音声・文字情報制作業は、事業所数が129事業所で26位、従業者数が888人で29位です。2020年の企業売上高は153億円で27位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "広島県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。達成局数は19局、総測定局数も19局で、いずれも17位でした。2022年度も19局で同じ値です。水質では、COD汚濁負荷量が2019年度に30,971.1kg/日で16位、2011年度の44,543.1kg/日より低い値です。BOD汚濁負荷量は2019年度に5,641.3kg/日で21位でした。下水道処理人口普及率は2023年度に77.5%で21位です。",
+  "faq": [
+    {
+      "question": "広島県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "広島県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。達成局数は19局、総測定局数も19局で、2022年度も19局でした。"
+    },
+    {
+      "question": "広島県のCOD汚濁負荷量は全国で何位？",
+      "answer": "広島県のCOD汚濁負荷量は2019年度に30,971.1kg/日で、47都道府県中16位です。2011年度は44,543.1kg/日でした。"
+    },
+    {
+      "question": "広島県の下水道処理人口普及率は全国で何位？",
+      "answer": "広島県の下水道処理人口普及率は2023年度に77.5%で、47都道府県中21位です。"
+    },
+    {
+      "question": "広島県の公害苦情受付件数は全国で何位？",
+      "answer": "広島県の公害苦情受付件数は2023年度に人口10万人あたり34.4件で、47都道府県中28位です。1975年度は47.7件でした。"
+    }
+  ]
+}

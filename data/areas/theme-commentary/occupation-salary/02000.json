@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-driver-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "青森県の医師の年収は2023年に1,682万円で、47都道府県中5位と上位にあります。2020年の1,489万円から並べると、金額が上がっています。一方、保育士は318万円で46位、介護職員は313万円で45位、営業用大型貨物自動車運転者は376万円で45位と、下位に並びます。看護師は435万円で44位で、2020年の541万円から下がっています。",
+  "faq": [
+    {
+      "question": "青森県の医師の年収は全国で何位？",
+      "answer": "青森県の医師の年収は2023年に1,682万円で、47都道府県中5位です。2020年は1,489万円でした。職業別では上位に入る指標です。"
+    },
+    {
+      "question": "青森県の看護師の年収は全国で何位？",
+      "answer": "青森県の看護師の年収は2023年に435万円で、47都道府県中44位です。2020年の541万円と比べると、金額は下がっています。"
+    },
+    {
+      "question": "青森県の保育士の年収は全国で何位？",
+      "answer": "青森県の保育士の年収は2023年に318万円で、47都道府県中46位です。2020年は382万円でした。介護職員は313万円で45位です。"
+    },
+    {
+      "question": "青森県の大学教授の年収は全国で何位？",
+      "answer": "青森県の大学教授の年収は2023年に868万円で、47都道府県中40位です。2020年は842万円でした。大学准教授は806万円で21位です。"
+    }
+  ]
+}

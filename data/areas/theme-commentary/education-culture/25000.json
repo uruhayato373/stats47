@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "滋賀県の教育・文化で順位が低めなのは、公民館数と県内大学入学割合です。公民館数は人口100万人当たり55.3館で47都道府県中40位、1975年の124.8館から減りました。県内大学入学割合は同県出身入学者中21.4%で37位ですが、1980年度の7.7%からは上がっています。一方、高等学校数は可住地100km²当たり4.31校で16位、教員1人当たり小学校児童数は13.47人で14位です。小学校児童数は1975年度の23.92人から減っています。",
+  "faq": [
+    {
+      "question": "滋賀県の公民館数は全国で何位？",
+      "answer": "滋賀県の公民館数は人口100万人当たり55.3館で、2021年は47都道府県中40位です。1975年は124.8館でしたので、最初の年より少なくなっています。"
+    },
+    {
+      "question": "滋賀県の高等学校数は全国で何位？",
+      "answer": "滋賀県の高等学校数は2024年度で可住地100km²当たり4.31校です。47都道府県中16位で、1975年度の3.6校より多くなっています。"
+    },
+    {
+      "question": "滋賀県の県内大学入学割合は全国で何位？",
+      "answer": "滋賀県の県内大学入学割合は2024年度で、同県出身入学者中21.4%です。47都道府県中37位で、1980年度の7.7%から上がっています。"
+    },
+    {
+      "question": "滋賀県の教員1人当たり小学校児童数は全国で何位？",
+      "answer": "滋賀県の教員1人当たり小学校児童数は2024年度で13.47人です。47都道府県中14位で、1975年度の23.92人から減っています。"
+    }
+  ]
+}

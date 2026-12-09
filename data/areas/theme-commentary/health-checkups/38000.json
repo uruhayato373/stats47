@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "愛媛県の生活習慣と健診で順位が目立つのは、男性の野菜摂取量(年齢調整)で、2024年10〜11月は1日294gと47都道府県中9位です。一方、特定健診受診率は2024年度に56.68%で35位、歯科健診受診延人員は2023年度に人口千人あたり18人で35位と、低い側にあります。歯科健診受診延人員は2021年度の20.8人から18人になりました。朝食を抜くことが週3回以上の人の割合は2023年度に19.28%で、高い方から数えて13位です。",
+  "faq": [
+    {
+      "question": "愛媛県の特定健診受診率は全国で何位?",
+      "answer": "2024年度の愛媛県の特定健診受診率は56.68%で、47都道府県中35位です。高い方から数えた順位で、全国の中では低い側にあたります。"
+    },
+    {
+      "question": "愛媛県の男性の野菜摂取量は全国で何位?",
+      "answer": "2024年10〜11月の愛媛県の男性の野菜摂取量(年齢調整)は1日294gで、47都道府県中9位です。女性は1日258gで19位でした。"
+    },
+    {
+      "question": "愛媛県の歯科健診受診延人員は増えていますか?",
+      "answer": "愛媛県の歯科健診受診延人員は、人口千人あたり2021年度が20.8人、2023年度が18人で、2023年度は47都道府県中35位です。"
+    },
+    {
+      "question": "愛媛県の朝食を抜く人の割合は全国で何位?",
+      "answer": "2023年度の愛媛県で朝食を抜くことが週3回以上の人の割合は19.28%で、47都道府県中13位です。割合が高い方から数えた順位で、全国の中では比較的高い側にあたります。"
+    }
+  ]
+}

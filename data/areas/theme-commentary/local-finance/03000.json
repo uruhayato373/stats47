@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "岩手県の2022年度の人口1人当たり歳出決算総額は138万円で、47都道府県中、多い方から6位です。実質公債費比率は12.8%で、高い方から11位、将来負担比率は204.4%で、高い方から12位です。将来負担比率は2011年度の260.1%から204.4%になりました。財政力指数は0.35で、高い方から36位です。1975年度は0.25でした。経常収支比率は94.2%で、高い方から22位です。1975年度は77%でした。",
+  "faq": [
+    {
+      "question": "岩手県の財政力指数は全国で何位？",
+      "answer": "岩手県の2022年度の財政力指数は0.35で、47都道府県中、高い方から36位です。1975年度は0.25でした。"
+    },
+    {
+      "question": "岩手県の人口1人当たり歳出決算総額は全国で何位？",
+      "answer": "岩手県の2022年度の人口1人当たり歳出決算総額は138万円で、47都道府県中、多い方から6位です。1975年度は28.8万円でした。"
+    },
+    {
+      "question": "岩手県の実質公債費比率と将来負担比率は全国で何位？",
+      "answer": "2022年度の実質公債費比率は12.8%で、47都道府県中、高い方から11位です。将来負担比率は204.4%で、高い方から12位です。2008年度の実質公債費比率は14.8%、2011年度の将来負担比率は260.1%でした。"
+    },
+    {
+      "question": "岩手県の経常収支比率は全国で何位？",
+      "answer": "岩手県の2022年度の経常収支比率は94.2%で、47都道府県中、高い方から22位です。1975年度は77%でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "栃木県の検挙率は2023年に29%で、47都道府県中46位と最も低い側にあります。1975年は42.9%でした。火災出火件数は人口10万人あたり45.9件で4位と上位にあり、1975年の65.3件から2023年は45.9件になりました。刑法犯認知件数は人口千人あたり6.29件で8位、1975年は9.76件でした。交通事故死者数は2024年に人口10万人あたり3.2人で14位、1975年は15.7人でした。",
+  "faq": [
+    {
+      "question": "栃木県の検挙率は全国で何位？",
+      "answer": "栃木県の検挙率は2023年に29%で、47都道府県中46位です。最も低い側に入ります。1975年は42.9%でした。"
+    },
+    {
+      "question": "栃木県の火災出火件数は全国で何位？",
+      "answer": "栃木県の火災出火件数は2023年に人口10万人あたり45.9件で、47都道府県中4位です。1975年は65.3件でした。"
+    },
+    {
+      "question": "栃木県の刑法犯認知件数は全国で何位？",
+      "answer": "栃木県の刑法犯認知件数は2023年に人口千人あたり6.29件で、47都道府県中8位です。1975年は人口千人あたり9.76件でした。"
+    },
+    {
+      "question": "栃木県の交通事故死者数は全国で何位？",
+      "answer": "栃木県の交通事故死者数は2024年に人口10万人あたり3.2人で、47都道府県中14位です。1975年は人口10万人あたり15.7人でした。"
+    }
+  ]
+}

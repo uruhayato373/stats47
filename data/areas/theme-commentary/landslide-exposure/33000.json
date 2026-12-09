@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "岡山県の土砂災害警戒区域数は、2026年6月30日時点で1.3万区域で、47都道府県中25位です。目立つのは地滑りの特別警戒区域数で、0区域ながら47都道府県中2位(大きい順)に位置します。土石流は警戒区域数が6,773区域、特別警戒区域数が5,088区域で、どちらも47都道府県中10位です。一方、急傾斜地崩壊は警戒区域数が5,712区域で33位、特別警戒区域数が5,178区域で35位です。",
+  "faq": [
+    {
+      "question": "岡山県の土砂災害警戒区域数は全国で何位?",
+      "answer": "2026年6月30日時点で1.3万区域で、47都道府県中25位です。特別警戒区域数は1万区域で、47都道府県中26位です。"
+    },
+    {
+      "question": "岡山県の土石流の警戒区域数は全国で何位?",
+      "answer": "2026年6月30日時点で、土石流の警戒区域数は6,773区域、特別警戒区域数は5,088区域です。どちらも47都道府県中10位です。"
+    },
+    {
+      "question": "岡山県の急傾斜地崩壊の警戒区域数は全国で何位?",
+      "answer": "2026年6月30日時点で、急傾斜地崩壊の警戒区域数は5,712区域で47都道府県中33位です。特別警戒区域数は5,178区域で35位です。"
+    },
+    {
+      "question": "岡山県の地滑りの警戒区域数は全国で何位?",
+      "answer": "2026年6月30日時点で、地滑りの警戒区域数は268区域で47都道府県中22位です。特別警戒区域数は0区域で、47都道府県中2位です。"
+    }
+  ]
+}

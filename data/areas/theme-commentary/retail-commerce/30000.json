@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "和歌山県で目立つのは、百貨店・総合スーパーの多さです。2021年は人口10万人あたり1.31店で、47都道府県中4位と最も上位に近い水準です。2009年の2.08店からは減っています。一方、商業の1事業所あたり年間商品販売額は2022年に2.1億円で44位、コンビニ店舗数は2024年度に368店で42位、小売業売場面積は2021年度に1,045,867m²で41位と、下位に位置します。小売業年間商品販売額は2021年度に8,556億円で40位です。",
+  "faq": [
+    {
+      "question": "和歌山県の百貨店・総合スーパー数は全国で何位？",
+      "answer": "2021年の和歌山県は、人口10万人あたり1.31店で47都道府県中4位です。2009年は2.08店で、最新の値はそれより少なくなっています。"
+    },
+    {
+      "question": "和歌山県のコンビニ店舗数は全国で何位？",
+      "answer": "2024年度の和歌山県のコンビニ店舗数は368店で、47都道府県中42位です。2022年度は371店でした。"
+    },
+    {
+      "question": "和歌山県の小売業年間商品販売額は全国で何位？",
+      "answer": "2021年度の和歌山県の小売業年間商品販売額は8,556億円で、47都道府県中40位です。小売業事業所数は8,890事業所で37位でした。"
+    },
+    {
+      "question": "和歌山県の商業の1事業所あたり年間商品販売額はどのくらい？",
+      "answer": "2022年の和歌山県は2.1億円で、47都道府県中44位です。1975年は4,510万円でした。従業者1人あたりは3,255万円で36位です。"
+    }
+  ]
+}

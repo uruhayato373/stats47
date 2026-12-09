@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "香川県の企業数は2021年時点で会社・個人経営の企業総数が2.9万企業等で、47都道府県中40位と少ない側です。常用雇用者0〜4人の企業数は2.2万企業等で41位でした。2024年度の廃業率は3.7%で16位、開業率は3.2%で25位です。年度内の消滅事業所数は711所で36位、新規成立事業所数は623所で34位でした。廃業率は2022年度の3%から2024年度は3.7%になり、開業率は2022年度、2024年度とも3.2%です。",
+  "faq": [
+    {
+      "question": "香川県の開業率は全国で何位？",
+      "answer": "2024年度の香川県の開業率（雇用保険適用事業所）は3.2%で、47都道府県中25位です。2022年度も3.2%でした。"
+    },
+    {
+      "question": "香川県の廃業率は全国で何位？",
+      "answer": "2024年度の香川県の廃業率（雇用保険適用事業所）は3.7%で、47都道府県中16位です。2022年度は3%でした。"
+    },
+    {
+      "question": "香川県の新規成立事業所数と消滅事業所数は？",
+      "answer": "2024年度の年度内の新規成立事業所数は623所で34位、消滅事業所数は711所で36位です。2022年度は新規成立が625所、消滅が571所でした。"
+    },
+    {
+      "question": "香川県の企業数は全国で何位？",
+      "answer": "2021年の会社・個人経営の企業総数は2.9万企業等で、47都道府県中40位です。常用雇用者0〜4人の企業数は2.2万企業等で41位でした。"
+    }
+  ]
+}

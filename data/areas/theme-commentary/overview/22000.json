@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "annual-precipitation",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "healthy-life-expectancy-female",
+      "yearCode": "2022年"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "green-tea-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "employee-ratio-10-29-employee-establishments-private",
+      "yearCode": "2021年"
+    },
+    {
+      "rankingKey": "food-self-sufficiency-rate-calorie",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020年"
+    }
+  ],
+  "summary": "静岡県の年間降水量は2024年に3,753.5mmで、47都道府県中最も多い1位です。健康寿命（女性）も2022年に76.68年で1位となっています。製造品出荷額等（総額）は2024年に19.8兆円で3位です。一方、食料自給率（カロリーベース）は2024年度に15%で39位、単独世帯割合は2020年に31.88%で38位でした。10〜29人事業所の従業者割合は2021年に24.84%で42位です。",
+  "faq": [
+    {
+      "question": "静岡県の年間降水量は全国で何位？",
+      "answer": "静岡県の年間降水量は2024年に3,753.5mmで、47都道府県中1位です。全国で最も多い値になっています。"
+    },
+    {
+      "question": "静岡県の健康寿命（女性）は全国で何位？",
+      "answer": "静岡県の女性の健康寿命は2022年に76.68年で、47都道府県中1位です。全国で最も長い値です。"
+    },
+    {
+      "question": "静岡県の製造品出荷額等は全国で何位？",
+      "answer": "静岡県の製造品出荷額等（総額）は2024年に19.8兆円で、47都道府県中3位です。"
+    },
+    {
+      "question": "静岡県の食料自給率は全国で何位？",
+      "answer": "静岡県の食料自給率（カロリーベース）は2024年度に15%で、47都道府県中39位です。全国の中では低い側に位置しています。"
+    }
+  ]
+}

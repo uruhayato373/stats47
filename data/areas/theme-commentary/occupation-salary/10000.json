@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "群馬県の職業別年収では、医師が2023年に1,766万円で47都道府県中3位と上位に入っています。保育士は415万円で7位、ソフトウェア作成者は543万円で13位、大学教授は1,034万円で14位です。一方、看護師は498万円で27位、小中学校教員は635万円で44都道府県中22位と中位にとどまります。保育士は2020年の325万円から2023年は415万円になっています。",
+  "faq": [
+    {
+      "question": "群馬県の医師の年収は全国で何位？",
+      "answer": "群馬県の医師の年収は2023年で1,766万円で、47都道府県中3位(大きい順)です。2020年は1,819万円でした。"
+    },
+    {
+      "question": "群馬県の保育士の年収は全国で何位？",
+      "answer": "群馬県の保育士の年収は2023年で415万円で、47都道府県中7位です。2020年は325万円でした。"
+    },
+    {
+      "question": "群馬県の看護師の年収は全国で何位？",
+      "answer": "群馬県の看護師の年収は2023年で498万円で、47都道府県中27位です。2020年の446万円から2023年は498万円になっています。"
+    },
+    {
+      "question": "群馬県の大学教授の年収は全国で何位？",
+      "answer": "群馬県の大学教授の年収は2023年で1,034万円で、47都道府県中14位です。2020年は963万円でした。大学准教授は824万円で18位です。"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "広島県の母子世帯数は2020年に1.6万世帯で、47都道府県中11位の多さです。父子世帯数は1,798世帯で12位でした。生活保護を受ける母子世帯数は2023年度に年度平均1,465世帯で11位、児童扶養手当受給者数は2023年度末に1.8万人で13位です。母子世帯の母の就業割合は2020年に88.7%で33位、父子世帯の父は94.2%で25位でした。",
+  "faq": [
+    {
+      "question": "広島県の母子世帯数は全国で何位？",
+      "answer": "広島県の母子世帯数は2020年に1.6万世帯で、47都道府県中11位でした。1980年は9,849世帯でした。"
+    },
+    {
+      "question": "広島県の児童扶養手当受給者数は全国で何位？",
+      "answer": "広島県の児童扶養手当受給者数は2023年度末に1.8万人で、47都道府県中13位です。1975年度は5,117人でした。"
+    },
+    {
+      "question": "広島県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "広島県の母子世帯の母の就業割合は2020年に88.7%で、47都道府県中33位でした。労働状態不詳を除いた割合です。父子世帯の父は94.2%で25位でした。"
+    },
+    {
+      "question": "広島県で生活保護を受ける母子世帯はどれくらい？",
+      "answer": "広島県で生活保護を受ける母子世帯数は2023年度に年度平均1,465世帯で、47都道府県中11位です。1975年度は896世帯でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "沖縄県の実質収入・購買力は、全国の中で低い水準にあります。2025年の勤労者世帯の実収入は1世帯当たり月額46.1万円で47都道府県中47位、2024年の実質可処分所得は42.3万円で同じく47位です。2025年の可処分所得は40.4万円で46位でした。一方、2019年の等価可処分所得ジニ係数は0.33、等価金融資産残高ジニ係数は0.75で、どちらも47都道府県中1位、つまり最も高い値です。2024年の平均貯蓄率は32.2%で36位でした。",
+  "faq": [
+    {
+      "question": "沖縄県の可処分所得は全国で何位？",
+      "answer": "2025年の沖縄県の可処分所得は40.4万円で、47都道府県中46位です。1975年は21.8万円でした。順位は下から2番目にあたります。"
+    },
+    {
+      "question": "沖縄県の実収入（勤労者世帯）は全国で何位？",
+      "answer": "2025年の沖縄県の勤労者世帯の実収入は1世帯当たり月額46.1万円で、47都道府県中47位、最も低い順位です。1975年は23.5万円でした。"
+    },
+    {
+      "question": "沖縄県の実質可処分所得や家賃差引後の月額は全国で何位？",
+      "answer": "2024年の沖縄県の実質可処分所得は42.3万円、家賃差引後の参考月額は40.3万円で、どちらも47都道府県中47位です。2013年の実質可処分所得は37.7万円、2007年の家賃差引後の参考月額は32.3万円でした。"
+    },
+    {
+      "question": "沖縄県の所得や金融資産のジニ係数は全国で何位？",
+      "answer": "2019年の沖縄県の等価可処分所得ジニ係数（総世帯）は0.33、等価金融資産残高ジニ係数（総世帯）は0.75です。どちらも47都道府県中1位で、最も高い値でした。"
+    }
+  ]
+}

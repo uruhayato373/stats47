@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岩手県は、0～5歳人口10万人あたりの保育所等数が2020年に847.3所で、47都道府県中5位と上位です。育児をしている人の就業率は2022年に90%で8位、認定こども園数も2024年に0～5歳人口10万人あたり360.6園で9位でした。保育所等数は1975年の198所から増えています。一方、保育士の平均年収は2023年に362万円で30位、保育所等利用申込者数は2025年4月1日現在で2.6万人、34位です。",
+  "faq": [
+    {
+      "question": "岩手県の保育所等数は全国で何位？",
+      "answer": "岩手県の保育所等数は、0～5歳人口10万人あたり847.3所（2020年）で、47都道府県中5位です。1975年は198所でした。"
+    },
+    {
+      "question": "岩手県の育児をしている人の就業率は全国で何位？",
+      "answer": "岩手県の育児をしている人の就業率は2022年に90%で、47都道府県中8位です。全国の中でも高い水準にあります。"
+    },
+    {
+      "question": "岩手県の保育士の平均年収はいくら？",
+      "answer": "岩手県の保育士の平均年収は2023年に362万円で、47都道府県中30位です。2020年は343万円でした。"
+    },
+    {
+      "question": "岩手県の認定こども園数は全国で何位？",
+      "answer": "岩手県の認定こども園数は、0～5歳人口10万人あたり360.6園（2024年）で、47都道府県中9位です。2015年は72園でした。"
+    }
+  ]
+}

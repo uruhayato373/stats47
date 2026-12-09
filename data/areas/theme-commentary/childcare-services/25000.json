@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "滋賀県の保育の需給では、保育所等利用率（在所児数／定員数）が2020年に95.8%で、47都道府県中10位と上位です。一方、育児をしている人の就業率は2022年に83.8%で37位、保育所等数は0～5歳人口10万人当たり474.2所で39位と下位です。保育所等在所児数は保育士1人当たり9.24人で16位でした。認定こども園数は2024年に0～5歳人口10万人当たり251.4園で、2015年の58園から増えています。",
+  "faq": [
+    {
+      "question": "滋賀県の保育所等利用率は全国で何位？",
+      "answer": "滋賀県の保育所等利用率（在所児数／定員数）は2020年に95.8%で、47都道府県中10位です。1975年の93.8%と比べると、最新の値のほうが高くなっています。"
+    },
+    {
+      "question": "滋賀県の保育所等数は全国で何位？",
+      "answer": "滋賀県の保育所等数は、2020年に0～5歳人口10万人当たり474.2所で、47都道府県中39位です。1975年は186.9所でした。"
+    },
+    {
+      "question": "滋賀県の育児をしている人の就業率は全国で何位？",
+      "answer": "滋賀県の育児をしている人の就業率は2022年に83.8%で、47都道府県中37位です。全国の中では低い側に位置しています。"
+    },
+    {
+      "question": "滋賀県の認定こども園数は全国で何位？",
+      "answer": "滋賀県の認定こども園数は、2024年に0～5歳人口10万人当たり251.4園で、47都道府県中23位です。2015年は58園でした。"
+    }
+  ]
+}

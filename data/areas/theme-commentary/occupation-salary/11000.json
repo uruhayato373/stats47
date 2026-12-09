@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "埼玉県の職業別年収で順位が高いのは、大学教授の1,175万円で47都道府県中3位、大学准教授の923万円で4位、ソフトウェア作成者の569万円で7位です。医師は1,595万円で11位、介護職員は382万円で12位でした。ソフトウェア作成者は2020年の520万円から2023年の569万円へ、大学教授は2020年の1,056万円から1,175万円へと、それぞれ変わっています。",
+  "faq": [
+    {
+      "question": "埼玉県の大学教授の年収は全国で何位？",
+      "answer": "2023年の埼玉県の大学教授の年収は1,175万円で、47都道府県中3位です。2020年は1,056万円でした。大学准教授は923万円で4位です。"
+    },
+    {
+      "question": "埼玉県のソフトウェア作成者の年収は全国で何位？",
+      "answer": "2023年の埼玉県のソフトウェア作成者の年収は569万円で、47都道府県中7位です。2020年の520万円から2023年の569万円になりました。"
+    },
+    {
+      "question": "埼玉県の医師の年収は全国で何位？",
+      "answer": "2023年の埼玉県の医師の年収は1,595万円で、47都道府県中11位です。2020年は1,602万円でした。看護師は517万円で21位です。"
+    },
+    {
+      "question": "埼玉県の介護職員や保育士の年収は全国で何位？",
+      "answer": "2023年の埼玉県の介護職員の年収は382万円で47都道府県中12位、保育士は378万円で21位です。2020年は介護職員が374万円、保育士が364万円でした。"
+    }
+  ]
+}

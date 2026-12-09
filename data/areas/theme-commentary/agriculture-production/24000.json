@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "三重県の農業は、乳用牛の飼養戸数が2025年2月1日現在で26戸と、47都道府県中44位(最も少ない側)です。一方、年間生乳生産量は2025年(確報)で59,073tと21位、乳用牛飼養頭数は2025年で7,040頭と24位です。農業産出額は2024年に1,297億円で30位、耕地面積は2024年度に55,700haで24位でした。耕地面積は1975年度の85,200haから、2024年度は55,700haになっています。",
+  "faq": [
+    {
+      "question": "三重県の農業産出額は全国で何位？",
+      "answer": "三重県の農業産出額は、2024年で1,297億円です。47都道府県中30位でした。1975年は1,386億円でした。"
+    },
+    {
+      "question": "三重県の生乳生産量は全国で何位？",
+      "answer": "三重県の年間生乳生産量は、2025年(確報)で59,073tです。47都道府県中21位に当たります。"
+    },
+    {
+      "question": "三重県の耕地面積は全国で何位？",
+      "answer": "三重県の耕地面積は、2024年度で55,700haです。47都道府県中24位でした。1975年度は85,200haでした。"
+    },
+    {
+      "question": "三重県の農農家数は全国で何位？",
+      "answer": "三重県の農家数は、2019年で33,530戸です。47都道府県中25位でした。1975年は107,200戸でした。"
+    }
+  ]
+}

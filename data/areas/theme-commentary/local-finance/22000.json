@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "静岡県の2022年度の財政力指数は0.68で、47都道府県中7位と上位です。将来負担比率は240%で7位、実質公債費比率は13%で10位、経常収支比率は95.4%で12位でした。一方、人口1人当たりの歳出決算総額は86.5万円で43位と下位です。財政力指数は1975年度の0.86から0.68になりました。",
+  "faq": [
+    {
+      "question": "静岡県の財政力指数は全国で何位？",
+      "answer": "静岡県の2022年度の財政力指数は0.68で、47都道府県中7位です。1975年度は0.86でした。"
+    },
+    {
+      "question": "静岡県の経常収支比率は全国で何位？",
+      "answer": "静岡県の2022年度の経常収支比率は95.4%で、47都道府県中12位です。1975年度は90%でした。"
+    },
+    {
+      "question": "静岡県の人口1人当たりの歳出決算総額は全国で何位？",
+      "answer": "静岡県の2022年度の人口1人当たりの歳出決算総額は86.5万円で、47都道府県中43位です。1975年度は19.7万円でした。"
+    },
+    {
+      "question": "静岡県の将来負担比率は全国で何位？",
+      "answer": "静岡県の2022年度の将来負担比率は240%で、47都道府県中7位です。2011年度は248.2%でした。"
+    }
+  ]
+}

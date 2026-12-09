@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "愛媛県でとくに順位が低いのはインターネット接続料で、2025年の1世帯あたり年間支出は2.9万円、47都道府県中44位と、最も低い側に近い水準です。携帯電話所有数量も二人以上世帯千世帯あたり1,191台（2014年）で39位でした。一方、携帯電話契約数は2023年度に人口千人あたり1,110.6契約で19位と上位寄りです。2000年度の411.1契約から増えています。ブロードバンド契約数は2024年度に89万契約で29位で、2012年度の34.5万契約から増えました。",
+  "faq": [
+    {
+      "question": "愛媛県のインターネット接続料は全国で何位？",
+      "answer": "2025年の1世帯あたり年間支出は2.9万円で、47都道府県中44位です。2002年は1万円でした。順位は低い側にあたります。"
+    },
+    {
+      "question": "愛媛県の携帯電話契約数は全国で何位？",
+      "answer": "2023年度は人口千人あたり1,110.6契約で、47都道府県中19位です。2000年度の411.1契約から増えています。"
+    },
+    {
+      "question": "愛媛県のブロードバンド契約数は全国で何位？",
+      "answer": "2024年度は89万契約で、47都道府県中29位です。最初の年である2012年度は34.5万契約でした。"
+    },
+    {
+      "question": "愛媛県の携帯電話通信料は全国で何位？",
+      "answer": "2025年の1世帯あたり年間支出は10.8万円で、47都道府県中27位です。2000年は2.4万円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "徳島県の水道管路の経年化率は32.1%で、47都道府県中6位と全国でも高い水準です（2024年度末）。一方、下水道処理人口普及率は19.5%で47位、最も低い水準です（2023年度）。水道管路の総延長は6,734.6kmで46位、年度内に更新した延長は26.23kmで46位と、いずれも少ない側にあります。更新率は0.39%で39位です。",
+  "faq": [
+    {
+      "question": "徳島県の水道管路の経年化率は全国で何位？",
+      "answer": "2024年度末の徳島県の水道管路の経年化率は32.1%で、47都道府県中6位です。全国でも高い側に位置しています。"
+    },
+    {
+      "question": "徳島県の下水道処理人口普及率は全国で何位？",
+      "answer": "2023年度の徳島県の下水道処理人口普及率は19.5%で、47都道府県中47位です。全国で最も低い水準です。"
+    },
+    {
+      "question": "徳島県の水道管路の更新率は全国で何位？",
+      "answer": "2024年度末の徳島県の水道管路の更新率は0.39%で、47都道府県中39位です。年度内に更新した延長は26.23kmで、46位でした。"
+    },
+    {
+      "question": "徳島県の上水道年間給水量はどう変わった？",
+      "answer": "徳島県の上水道年間給水量は、2000年度の112,042千m³に対し、2022年度は98,631千m³です。2022年度は47都道府県中42位でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "宮崎県で順位が最も高いのは公衆電話設置台数で、2024年度は人口千人あたり1.19個、47都道府県中6位です。1975年度は5.53個でした。一方、携帯電話所有数量は二人以上世帯千世帯あたり1,131台(2014年)で45位、パソコン所有数量は1,039台(2014年)で44位でした。携帯電話契約数は2023年度に人口千人あたり1,026.8契約で42位、2000年度の394.4契約から増えています。ブロードバンド契約数は2024年度に75.6万契約で34位でした。",
+  "faq": [
+    {
+      "question": "宮崎県の公衆電話設置台数は全国で何位？",
+      "answer": "2024年度の宮崎県の公衆電話設置台数は人口千人あたり1.19個で、47都道府県中6位です。多い方から数えて上位に入ります。1975年度は5.53個でした。"
+    },
+    {
+      "question": "宮崎県の携帯電話契約数は全国で何位？",
+      "answer": "2023年度の宮崎県の携帯電話契約数は人口千人あたり1,026.8契約で、47都道府県中42位です。2000年度は394.4契約でした。"
+    },
+    {
+      "question": "宮崎県のブロードバンド契約数は全国で何位？",
+      "answer": "2024年度の宮崎県のブロードバンド契約数(3.9〜4世代携帯電話アクセスを除く)は75.6万契約で、47都道府県中34位です。2012年度は24.9万契約でした。"
+    },
+    {
+      "question": "宮崎県の世帯のインターネット接続料や携帯電話通信料の支出は全国で何位？",
+      "answer": "2025年の1世帯の年間支出は、インターネット接続料が3.3万円で47都道府県中38位、携帯電話通信料が10.7万円で31位です。2002年のインターネット接続料は8,568円、2000年の携帯電話通信料は2.8万円でした。"
+    }
+  ]
+}

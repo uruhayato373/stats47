@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "新潟県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位、最も高い水準です。2022年度も100%でした。BOD汚濁負荷量は2019年度に21,760.1kg/日で7位と上位にあり、2011年度の92,029.2kg/日から下がっています。SS汚濁負荷量は2019年度に18,078kg/日で15位、2011年度は298,862.2kg/日でした。下水道処理人口普及率は2023年度に78.6%で18位です。",
+  "faq": [
+    {
+      "question": "新潟県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "新潟県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。測定局13局のすべてが達成しており、2022年度も100%でした。"
+    },
+    {
+      "question": "新潟県のBOD汚濁負荷量は全国で何位？",
+      "answer": "新潟県のBOD汚濁負荷量は2019年度に21,760.1kg/日で、多い順に並べると47都道府県中7位です。2011年度は92,029.2kg/日でした。"
+    },
+    {
+      "question": "新潟県の下水道処理人口普及率は全国で何位？",
+      "answer": "新潟県の下水道処理人口普及率は2023年度に78.6%で、高い順に並べると47都道府県中18位です。"
+    },
+    {
+      "question": "新潟県の公害苦情受付件数は全国で何位？",
+      "answer": "新潟県の公害苦情受付件数は2023年度に人口10万人当たり30.9件で、多い順に並べると47都道府県中34位です。1975年度は41.4件でした。"
+    }
+  ]
+}

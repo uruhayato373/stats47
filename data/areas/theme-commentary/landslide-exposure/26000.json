@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "京都府の土石流の警戒区域数は6,865区域で、47都道府県中9位と多い方です。土石流の特別警戒区域数は4,378区域で15位です。一方、地滑りの警戒区域数は60区域で43位と少ない方です。土砂災害警戒区域数は1.7万区域で17位、土砂災害特別警戒区域数は1.5万区域で18位です。いずれも2026年6月30日時点の値です。",
+  "faq": [
+    {
+      "question": "京都府の土砂災害警戒区域数は全国で何位？",
+      "answer": "京都府の土砂災害警戒区域数は1.7万区域で、47都道府県中17位です。土砂災害特別警戒区域数は1.5万区域で18位です。値は2026年6月30日時点です。"
+    },
+    {
+      "question": "京都府の土石流の警戒区域数は全国で何位？",
+      "answer": "京都府の土石流の警戒区域数は6,865区域で、47都道府県中9位です。土石流の特別警戒区域数は4,378区域で15位です。値は2026年6月30日時点です。"
+    },
+    {
+      "question": "京都府の急傾斜地崩壊の警戒区域数は全国で何位？",
+      "answer": "京都府の急傾斜地崩壊の警戒区域数は1万区域で、47都道府県中20位です。急傾斜地崩壊の特別警戒区域数も1万区域で、20位です。値は2026年6月30日時点です。"
+    },
+    {
+      "question": "京都府の地滑りの警戒区域数は全国で何位？",
+      "answer": "京都府の地滑りの警戒区域数は60区域で、47都道府県中43位と少ない方です。値は2026年6月30日時点です。"
+    }
+  ]
+}

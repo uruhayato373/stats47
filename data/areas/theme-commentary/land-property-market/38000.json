@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "愛媛県の住宅地地価変動率は2024年に-1.2%で、47都道府県中47位と最も低い水準です。1976年は0.8%でした。工業地の標準価格変動率も2024年に-0.4%で46位と下位にあり、1976年の0.5%から下がっています。一方、2025年中の住宅地の取引単価中央値（100〜300㎡未満）は56,000円/m²で16位、2025年1月1日の公示価格中央値は44,600円/m²で19位と、中位より上に位置します。民営家賃は3.3㎡あたり月額3,681円で41位です。",
+  "faq": [
+    {
+      "question": "愛媛県の住宅地の地価変動率は全国で何位？",
+      "answer": "2024年の愛媛県の住宅地地価変動率は-1.2%で、47都道府県中47位です。最も低い順位にあたります。1976年は0.8%でした。"
+    },
+    {
+      "question": "愛媛県の住宅地の取引単価は全国で何位？",
+      "answer": "2025年中の愛媛県の住宅地の取引単価中央値（100〜300㎡未満）は56,000円/m²で、47都道府県中16位です。取引価格の標本数は560件で23位でした。"
+    },
+    {
+      "question": "愛媛県の民営家賃は全国で何位？",
+      "answer": "2024年の愛媛県の民営家賃は3.3㎡あたり月額3,681円で、47都道府県中41位です。1975年は1,220円でした。"
+    },
+    {
+      "question": "愛媛県の住民1人あたり固定資産税はいくら？",
+      "answer": "2022年度の愛媛県の住民1人あたり固定資産税は7万円で、47都道府県中23位です。2010年度は6.3万円でした。"
+    }
+  ]
+}

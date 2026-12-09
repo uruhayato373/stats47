@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "北海道の地方財政では、実質公債費比率が2022年度に18.9%で47都道府県中1位(最も高い)、将来負担比率は311%で2位でした。経常収支比率も98.1%で4位と高い水準です。実質公債費比率は2008年度の22.3%から、将来負担比率は2011年度の334.8%から、それぞれ下がっています。一方、人件費割合は17.99%で42位と低い方で、1975年度の39.21%から低下しました。財政力指数は0.44で26位です。",
+  "faq": [
+    {
+      "question": "北海道の実質公債費比率は全国で何位？",
+      "answer": "北海道の実質公債費比率は2022年度に18.9%で、47都道府県中1位(最も高い)です。2008年度は22.3%でした。"
+    },
+    {
+      "question": "北海道の将来負担比率は全国で何位？",
+      "answer": "北海道の将来負担比率は2022年度に311%で、47都道府県中2位です。2011年度は334.8%でした。"
+    },
+    {
+      "question": "北海道の経常収支比率は全国で何位？",
+      "answer": "北海道の経常収支比率は2022年度に98.1%で、47都道府県中4位です。1975年度は85.7%でした。"
+    },
+    {
+      "question": "北海道の財政力指数は全国で何位？",
+      "answer": "北海道の財政力指数は2022年度に0.44で、47都道府県中26位です。1975年度は0.45でした。"
+    }
+  ]
+}

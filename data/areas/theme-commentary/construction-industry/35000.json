@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山口県の建設業で最も目立つのは、建築技術者の推計年収です。2023年は615万円で、47都道府県中11位の高さです。2020年の452万円と並べると、数字は上がっています。許可業者数は2023年度に6,549業者で18位と上位です。一方、元請完成工事高は2023年度に6,651億円で28位、従業者数は2021年に4.4万人で28位と中位です。1975年度の元請完成工事高は2,490億円でした。2011年の従業者数は5万人でした。",
+  "faq": [
+    {
+      "question": "山口県の建築技術者の推計年収は全国で何位？",
+      "answer": "山口県の建築技術者の推計年収は2023年に615万円で、47都道府県中11位です。最も高い側に入ります。2020年は452万円でした。"
+    },
+    {
+      "question": "山口県の建設業の許可業者数は全国で何位？",
+      "answer": "山口県の建設業の許可業者数は2023年度に6,549業者で、47都道府県中18位です。2000年度は4,833業者でした。"
+    },
+    {
+      "question": "山口県の元請完成工事高は全国で何位？",
+      "answer": "山口県の元請完成工事高は2023年度に6,651億円で、47都道府県中28位です。1975年度は2,490億円でした。"
+    },
+    {
+      "question": "山口県の建設業の就業者数は全国で何位？",
+      "answer": "2020年の山口県の建設業就業者総数は常住地別で5.5万人、47都道府県中27位です。女性は1万人で24位、30歳未満は5,996人で24位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "広島県は製材品出荷量が2024年（確報）で1,123千m³となり、47都道府県中1位で最も多い県です。森林面積は2019年に610,059haで10位、ひのきの素材生産量は2024年（確報）に102千m³で12位と上位に入ります。一方、製材工場数（7.5kW以上）は55工場で33位です。林野面積割合は2019年に71.9%で14位、林道延長は2022年度に3,068kmで15位です。",
+  "faq": [
+    {
+      "question": "広島県の製材品出荷量は全国で何位？",
+      "answer": "広島県の製材品出荷量は2024年（確報）で1,123千m³です。47都道府県中1位で、最も多くなっています。"
+    },
+    {
+      "question": "広島県の森林面積は全国で何位？",
+      "answer": "広島県の森林面積は2019年に610,059haで、47都道府県中10位です。1980年は623,276haでした。"
+    },
+    {
+      "question": "広島県の素材生産量は全国で何位？",
+      "answer": "広島県の素材生産量は2024年（確報）で329千m³、47都道府県中19位です。すぎは131千m³で24位、ひのきは102千m³で12位です。"
+    },
+    {
+      "question": "広島県の林道延長はどのくらい？",
+      "answer": "広島県の林道延長は2022年度に3,068kmで、47都道府県中15位です。1980年度は2,064kmでした。"
+    }
+  ]
+}

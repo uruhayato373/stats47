@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "熊本県の太陽光発電機のある住宅率は2023年に9.3%で、47都道府県中5位と、最も高い側に入っています。一方、1人当たり最終エネルギー消費量は2022年度に84.02GJで38位と低めです。2007年度の94.5GJから、2022年度は84.02GJになりました。最終エネルギー消費量は2022年度に146,015TJで28位、2007年度は173,081TJでした。電力需要量は2023年度に11,301,902MWhで24位です。2016年度は10,947,950MWhでした。",
+  "faq": [
+    {
+      "question": "熊本県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "熊本県の太陽光発電機のある住宅率は2023年に9.3%で、47都道府県中5位です。順位は高い方から数えたもので、全国の中でも上位に入っています。"
+    },
+    {
+      "question": "熊本県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の熊本県の1人当たり最終エネルギー消費量は84.02GJで、47都道府県中38位です。2007年度は94.5GJでした。"
+    },
+    {
+      "question": "熊本県の最終エネルギー消費量は全国で何位？",
+      "answer": "熊本県の最終エネルギー消費量は2022年度に146,015TJで、47都道府県中28位です。2007年度は173,081TJでした。"
+    },
+    {
+      "question": "熊本県の電力需要量は全国で何位？",
+      "answer": "熊本県の電力需要量は2023年度に11,301,902MWhで、47都道府県中24位です。最初に値がある2016年度は10,947,950MWhでした。"
+    }
+  ]
+}

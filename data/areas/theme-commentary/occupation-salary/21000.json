@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岐阜県の職業別年収では、ソフトウェア作成者が2023年に580万円で47都道府県中5位と上位です。小中学校教員は707万円で44都道府県中9位、看護師は525万円で15位でした。一方、保育士は325万円で45位、医師は1,188万円で43位と下位です。医師は2020年の1,787万円から、保育士は2020年の376万円から、それぞれ下がりました。ソフトウェア作成者は2020年の485万円から580万円になっています。",
+  "faq": [
+    {
+      "question": "岐阜県のソフトウェア作成者の年収は全国で何位？",
+      "answer": "2023年の岐阜県のソフトウェア作成者の年収は580万円で、47都道府県中5位です。2020年は485万円でした。"
+    },
+    {
+      "question": "岐阜県の医師の年収は全国で何位？",
+      "answer": "2023年の岐阜県の医師の年収は1,188万円で、47都道府県中43位です。2020年は1,787万円でした。"
+    },
+    {
+      "question": "岐阜県の保育士の年収は全国で何位？",
+      "answer": "2023年の岐阜県の保育士の年収は325万円で、47都道府県中45位です。2020年の376万円から下がりました。"
+    },
+    {
+      "question": "岐阜県の看護師の年収は全国で何位？",
+      "answer": "2023年の岐阜県の看護師の年収は525万円で、47都道府県中15位です。2020年は530万円でした。"
+    }
+  ]
+}

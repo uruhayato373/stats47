@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "茨城県の消費支出（全費目）は2024年に33.5万円で、47都道府県中3位です。平均貯蓄率も2024年は44%で4位と高くなっています。実質可処分所得は2024年に59.2万円で6位、家賃差引後の参考月額は57.5万円で同じく6位です。可処分所得は2025年に58.1万円で10位で、1975年の19.7万円から増えました。",
+  "faq": [
+    {
+      "question": "茨城県の消費支出は全国で何位？",
+      "answer": "茨城県の消費支出（全費目）は2024年に33.5万円で、47都道府県中3位です。2019年は29.2万円でした。"
+    },
+    {
+      "question": "茨城県の実質可処分所得は全国で何位？",
+      "answer": "茨城県の実質可処分所得は2024年に59.2万円で、47都道府県中6位です。2013年は48.6万円でした。家賃差引後の参考月額も57.5万円で6位です。"
+    },
+    {
+      "question": "茨城県の平均貯蓄率は全国で何位？",
+      "answer": "茨城県の平均貯蓄率は2024年に44%で、47都道府県中4位です。1975年は13.8%でした。"
+    },
+    {
+      "question": "茨城県の可処分所得は全国で何位？",
+      "answer": "茨城県の可処分所得は2025年に58.1万円で、47都道府県中10位です。1975年は19.7万円でした。実収入（勤労者世帯・1世帯当たり月額）は71.2万円で、こちらも10位です。"
+    }
+  ]
+}

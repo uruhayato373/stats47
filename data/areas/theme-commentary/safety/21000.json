@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岐阜県は、交通事故死者数が2024年に人口10万人あたり3.7人で、47都道府県中6位と上位にあります。1975年は11.4人でした。刑法犯認知件数は2023年に人口千人あたり6.17件で12位です。1975年は7.24件でした。一方、検挙率は2023年に39.7%で36位、交通事故発生件数は2024年に人口10万人あたり148件で39位です。1975年の検挙率は64.6%、発生件数は381.4件でした。",
+  "faq": [
+    {
+      "question": "岐阜県の交通事故死者数は全国で何位？",
+      "answer": "2024年の交通事故死者数は人口10万人あたり3.7人で、47都道府県中6位（大きい順）です。1975年は11.4人でした。"
+    },
+    {
+      "question": "岐阜県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の刑法犯認知件数は人口千人あたり6.17件で、47都道府県中12位（大きい順）です。1975年は7.24件でした。"
+    },
+    {
+      "question": "岐阜県の検挙率は全国で何位？",
+      "answer": "2023年の検挙率は39.7%で、47都道府県中36位（大きい順）です。1975年は64.6%でした。"
+    },
+    {
+      "question": "岐阜県の火災出火件数は全国で何位？",
+      "answer": "2023年の火災出火件数は人口10万人あたり36.8件で、47都道府県中18位（大きい順）です。1975年は68.1件でした。"
+    }
+  ]
+}

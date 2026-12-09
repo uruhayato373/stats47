@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "愛媛県の市民参加と地域活動は、全国の中位から下位にかけての位置です。都道府県議会議員選挙投票率（2019年）は40.39%で、投票率の順位が示された41都道府県中33位、2007年は50.04%でした。図書館蔵書数（2021年）は531万冊で47都道府県中34位、2005年は383万冊でした。図書館登録者数（2020年度）は29.5万人で31位、2007年度は45.3万人でした。ボランティア年間行動者率（10歳以上、2021年）は19.6%で22位、2001年は30%でした。",
+  "faq": [
+    {
+      "question": "愛媛県のボランティア年間行動者率は全国で何位？",
+      "answer": "愛媛県の10歳以上のボランティア年間行動者率は2021年で19.6%、47都道府県中22位です。2001年は30%でした。"
+    },
+    {
+      "question": "愛媛県の都道府県議会議員選挙の投票率は全国で何位？",
+      "answer": "2019年の愛媛県の都道府県議会議員選挙投票率は40.39%で、41都道府県中33位です。2007年は50.04%でした。"
+    },
+    {
+      "question": "愛媛県の図書館蔵書数は全国で何位？",
+      "answer": "愛媛県の図書館蔵書数は2021年で531万冊、47都道府県中34位です。2005年は383万冊でした。"
+    },
+    {
+      "question": "愛媛県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "愛媛県の10歳以上のまちづくり活動の年間行動者率は2021年で9.3%、47都道府県中24位です。"
+    }
+  ]
+}

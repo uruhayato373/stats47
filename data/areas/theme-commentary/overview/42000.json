@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "marine-fishery-catch",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "green-tea-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "average-temperature",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "culture-recreation-expenditure-ratio-multi-person-households",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "self-financing-ratio",
+      "yearCode": "2022年度"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "education-expenditure-ratio-multi-person-households",
+      "yearCode": "2024年"
+    }
+  ],
+  "summary": "長崎県は、2023年の海面漁業漁獲量が29.3万トンで47都道府県中2位、合計特殊出生率が1.49で2位と、全国でも上位にあります。県庁所在市の緑茶への支出は2025年に4,962円で4位、年平均気温は2024年に18.9°Cで5位です。一方、2024年の二人以上の世帯の消費支出に占める教養娯楽費の割合は7.5%で47位、最も低くなっています。2022年度の自主財源の割合は33.5%で45位でした。",
+  "faq": [
+    {
+      "question": "長崎県の海面漁業漁獲量は全国で何位？",
+      "answer": "長崎県の2023年の海面漁業漁獲量は29.3万トンで、47都道府県中2位です。全国でも上位に入る水準です。"
+    },
+    {
+      "question": "長崎県の合計特殊出生率は全国で何位？",
+      "answer": "長崎県の2023年の合計特殊出生率は1.49で、47都道府県中2位です。全国で高い方に位置しています。"
+    },
+    {
+      "question": "長崎県の教養娯楽費の割合は全国で何位？",
+      "answer": "二人以上の世帯の消費支出に占める教養娯楽費の割合は、2024年に長崎県で7.5%でした。47都道府県中47位で、全国で最も低くなっています。"
+    },
+    {
+      "question": "長崎県の自主財源の割合や野菜摂取量は全国で何位？",
+      "answer": "2022年度の自主財源の割合は33.5%で47都道府県中45位です。2024年の男性の野菜摂取量(年齢調整値)は1日223gで、同じく45位でした。"
+    }
+  ]
+}

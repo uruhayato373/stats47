@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大阪府の職業別年収で最も目立つのは看護師で、2023年は568万円と47都道府県中1位、最も高い水準です。2020年の498万円から並べて見ると、2023年のほうが高くなっています。ソフトウェア作成者は585万円で4位、保育士は428万円で5位でした。小中学校教員は739万円で44都道府県中5位、大学准教授は908万円で5位です。一方、医師は1,324万円で34位にとどまり、2020年の1,458万円より低い値になっています。",
+  "faq": [
+    {
+      "question": "大阪府の看護師の年収は全国で何位？",
+      "answer": "2023年の大阪府の看護師の年収は568万円で、47都道府県中1位、最も高い水準です。2020年は498万円でした。"
+    },
+    {
+      "question": "大阪府の医師の年収は全国で何位？",
+      "answer": "2023年の大阪府の医師の年収は1,324万円で、47都道府県中34位です。2020年の1,458万円と比べると、2023年のほうが低くなっています。"
+    },
+    {
+      "question": "大阪府のソフトウェア作成者の年収は全国で何位？",
+      "answer": "2023年の大阪府のソフトウェア作成者の年収は585万円で、47都道府県中4位です。2020年は480万円でした。"
+    },
+    {
+      "question": "大阪府の保育士や介護職員の年収は全国で何位？",
+      "answer": "2023年の大阪府の保育士の年収は428万円で47都道府県中5位、介護職員は375万円で15位です。2020年は保育士が385万円、介護職員が347万円でした。"
+    }
+  ]
+}

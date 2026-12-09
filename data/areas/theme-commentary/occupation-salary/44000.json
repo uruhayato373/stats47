@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大分県の介護職員の年収は2023年に309万円で、47都道府県中47位と最も低い水準です。看護師は433万円で45位、保育士は341万円で39位と、下位に並びます。一方、大学准教授は796万円で27位、医師は1,481万円で20位です。医師は2020年の1,559万円から2023年は1,481万円になりました。看護師は2020年の405万円から433万円になっています。",
+  "faq": [
+    {
+      "question": "大分県の介護職員の年収は全国で何位？",
+      "answer": "大分県の介護職員の2023年の年収は309万円で、47都道府県中47位です。全国で最も低い順位にあたります。2020年は326万円でした。"
+    },
+    {
+      "question": "大分県の看護師の年収は全国で何位？",
+      "answer": "大分県の看護師の2023年の年収は433万円で、47都道府県中45位です。2020年の405万円から433万円になっています。"
+    },
+    {
+      "question": "大分県の医師の年収は全国で何位？",
+      "answer": "大分県の医師の2023年の年収は1,481万円で、47都道府県中20位です。2020年は1,559万円でした。"
+    },
+    {
+      "question": "大分県のソフトウェア作成者の年収は全国で何位？",
+      "answer": "大分県のソフトウェア作成者の2023年の年収は487万円で、47都道府県中32位です。2020年の409万円から487万円になっています。"
+    }
+  ]
+}

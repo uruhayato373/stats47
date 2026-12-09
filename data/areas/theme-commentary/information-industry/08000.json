@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "茨城県の情報通信業は、従業者数が2021年に1.9万人で47都道府県中13位、県内総生産（名目・2015年基準）が2021年度に2,935億円で14位と、上位に位置します。事業所数は2021年に846事業所で15位です。従業者特化係数は2021年6月1日現在で0.46倍、12位でした。一方、情報通信業の平均年収は2023年に489万円で、39位にとどまります。従業者数は2011年の1.8万人から2021年の1.9万人へ、事業所数は2011年・2021年とも846事業所でした。",
+  "faq": [
+    {
+      "question": "茨城県の情報通信業の従業者数は全国で何位？",
+      "answer": "茨城県の情報通信業の従業者数は2021年に1.9万人で、47都道府県中13位です。2011年は1.8万人でした。"
+    },
+    {
+      "question": "茨城県の情報通信業の事業所数は全国で何位？",
+      "answer": "茨城県の情報通信業の事業所数は2021年に846事業所で、47都道府県中15位です。2011年も846事業所でした。"
+    },
+    {
+      "question": "茨城県の情報通信業の平均年収は全国で何位？",
+      "answer": "茨城県の情報通信業の平均年収は2023年に489万円で、47都道府県中39位です。2020年は449万円でした。ソフトウェア作成者の平均年収は2023年に468万円で、同じく39位です。"
+    },
+    {
+      "question": "茨城県の情報通信業の県内総生産は全国で何位？",
+      "answer": "茨城県の情報通信業の県内総生産（名目・2015年基準）は2021年度に2,935億円で、47都道府県中14位です。2011年度は2,971億円でした。"
+    }
+  ]
+}

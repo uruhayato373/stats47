@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "food-expenditure-ratio-multi-person-households",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "sewage-treatment-coverage-rate",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "male-scheduled-earnings",
+      "yearCode": "2022年"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022年度"
+    },
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021年"
+    },
+    {
+      "rankingKey": "average-relative-humidity",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024年"
+    }
+  ],
+  "summary": "兵庫県は、二人以上の世帯の食料費割合が2024年に31.8%で、47都道府県中最も高い1位です。汚水処理人口普及率は2023年度に99%で3位、製造品出荷額等（総額）は2024年に19.5兆円で4位、男性所定内給与額（月額）は2022年に34.4万円で4位と上位に入っています。一方、有効求人倍率は2022年度に1.02倍で44位、人口100万人当たりの図書館数は2021年に19.7館で43位と下位です。",
+  "faq": [
+    {
+      "question": "兵庫県の食料費割合は全国で何位？",
+      "answer": "兵庫県の食料費割合（二人以上の世帯）は2024年に31.8%で、47都道府県中1位です。全国で最も高い水準にあります。"
+    },
+    {
+      "question": "兵庫県の製造品出荷額等は全国で何位？",
+      "answer": "兵庫県の製造品出荷額等（総額）は2024年に19.5兆円で、47都道府県中4位です。上位に位置しています。"
+    },
+    {
+      "question": "兵庫県の有効求人倍率は全国で何位？",
+      "answer": "兵庫県の有効求人倍率は2022年度に1.02倍で、47都道府県中44位です。全国では低い方に位置しています。"
+    },
+    {
+      "question": "兵庫県の図書館数は全国で何位？",
+      "answer": "兵庫県の人口100万人当たりの図書館数は2021年に19.7館で、47都道府県中43位です。全国では少ない方に位置しています。"
+    }
+  ]
+}

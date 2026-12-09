@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "栃木県は、都道府県議会議員に占める女性の割合が18%で全国6位と上位にあります。一方、男女間賃金比（女性／男性）は2022年に73.9%で47都道府県中45位と下位です。この比は2021年の75.2%から2022年の73.9%になりました。女性パートタイム時給は2024年に1,212円で27位、2020年は1,148円でした。男性の家事時間は2021年に1日平均24分で33位で、1991年の8分より長くなっています。",
+  "faq": [
+    {
+      "question": "栃木県の男女間賃金比は全国で何位？",
+      "answer": "栃木県の男女間賃金比（女性／男性）は2022年に73.9%で、47都道府県中45位です。順位は下位にあたります。2021年は75.2%でした。"
+    },
+    {
+      "question": "栃木県の県議会議員に占める女性の割合は全国で何位？",
+      "answer": "栃木県の都道府県議会議員に占める女性の割合は、2024年12月31日現在で18%です。47都道府県中6位で、上位にあたります。"
+    },
+    {
+      "question": "栃木県の女性パートタイム時給は全国で何位？",
+      "answer": "栃木県の女性パートタイム時給は2024年に1,212円で、47都道府県中27位です。2020年は1,148円でした。"
+    },
+    {
+      "question": "栃木県の男性と女性の家事時間はどのくらい？",
+      "answer": "2021年の15歳以上の1日平均の家事時間は、女性が154分で20位、男性が24分で33位です。1991年は女性が164分、男性が8分でした。"
+    }
+  ]
+}

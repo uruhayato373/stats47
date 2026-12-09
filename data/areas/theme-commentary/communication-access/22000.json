@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "静岡県の公衆電話設置台数は、2024年度に人口千人あたり0.59個で、47都道府県中44位と少ない側に位置します。1975年度は5.14個でした。一方、ブロードバンド契約数は2024年度に297万契約で10位、携帯電話契約数は2023年度に人口千人あたり1,147.6契約で13位と上位です。ブロードバンド契約数は2012年度の107万契約から増えました。インターネット接続料の年間支出は2025年に1世帯あたり3.4万円で34位でした。",
+  "faq": [
+    {
+      "question": "静岡県のブロードバンド契約数は全国で何位？",
+      "answer": "2024年度の静岡県のブロードバンド契約数（3.9〜4世代携帯電話アクセスを除く）は297万契約で、47都道府県中10位です。2012年度は107万契約でした。"
+    },
+    {
+      "question": "静岡県の携帯電話契約数は全国で何位？",
+      "answer": "2023年度の静岡県の携帯電話契約数は人口千人あたり1,147.6契約で、47都道府県中13位です。2000年度は人口千人あたり496.3契約でした。"
+    },
+    {
+      "question": "静岡県の公衆電話設置台数は全国で何位？",
+      "answer": "2024年度の静岡県の公衆電話設置台数は人口千人あたり0.59個で、47都道府県中44位です。全国でも少ない側にあたります。1975年度は人口千人あたり5.14個でした。"
+    },
+    {
+      "question": "静岡県の家計のインターネット接続料や携帯電話通信料は全国で何位？",
+      "answer": "2025年の1世帯の年間支出は、インターネット接続料が3.4万円で47都道府県中34位、携帯電話通信料が11.2万円で23位です。携帯電話通信料は2000年に3.5万円でした。"
+    }
+  ]
+}

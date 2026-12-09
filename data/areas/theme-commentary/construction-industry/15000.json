@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "新潟県の建設業は、多くの指標で全国の上位に位置します。2023年度の元請完成工事高は1.5兆円で47都道府県中12位、許可業者数は1.1万業者で11位です。2020年の55歳以上の建設業就業者は4.1万人で11位となっています。2021年の従業者数は9.4万人で12位ですが、2011年は10.6万人でした。一方、2023年の建築技術者の推計年収は543万円で28位と、中ほどの順位です。",
+  "faq": [
+    {
+      "question": "新潟県の建設業の元請完成工事高は全国で何位？",
+      "answer": "2023年度の新潟県の元請完成工事高は1.5兆円で、47都道府県中12位(多い方から数えた順位)です。1975年度は5,137億円でした。"
+    },
+    {
+      "question": "新潟県の建設業の許可業者数は全国で何位？",
+      "answer": "2023年度の新潟県の建設業の許可業者数は1.1万業者で、47都道府県中11位です。2000年度は9,327業者でした。"
+    },
+    {
+      "question": "新潟県の建設業の就業者は全国で何位？",
+      "answer": "2020年の新潟県の建設業就業者総数(常住地別)は10.3万人で12位です。内訳では、55歳以上が4.1万人で11位、30歳未満が1万人で14位、女性が1.7万人で14位です。"
+    },
+    {
+      "question": "新潟県の建築技術者の推計年収は全国で何位？",
+      "answer": "2023年の新潟県の建築技術者の推計年収(2022年)は543万円で、47都道府県中28位です。2020年は468万円でした。"
+    }
+  ]
+}

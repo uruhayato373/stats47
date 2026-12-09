@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岩手県の1人当たり最終エネルギー消費量は2022年度に109.16GJで、47都道府県中19位（最も高い側の上位）です。2007年度の117.5GJから2022年度の109.16GJへ下がりました。最終エネルギー消費量は2022年度に129,861TJで31位、2007年度は160,270TJでした。電力需要量は2023年度に9,159,404MWhで28位で、2016年度の8,554,226MWhから2023年度の9,159,404MWhへ増えています。太陽光発電機のある住宅率は2023年に6.5%で24位です。",
+  "faq": [
+    {
+      "question": "岩手県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の岩手県の1人当たり最終エネルギー消費量は109.16GJで、47都道府県中19位です。2007年度は117.5GJでした。"
+    },
+    {
+      "question": "岩手県の電力需要量は全国で何位？",
+      "answer": "2023年度の岩手県の電力需要量は9,159,404MWhで、47都道府県中28位です。2016年度は8,554,226MWhでした。"
+    },
+    {
+      "question": "岩手県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "2023年の岩手県の太陽光発電機のある住宅率は6.5%で、47都道府県中24位です。"
+    },
+    {
+      "question": "岩手県の家庭部門の最終エネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）の岩手県の家庭部門の最終エネルギー消費量は19,440.36TJで、47都道府県中25位です。産業部門は42,232.15TJで28位です。"
+    }
+  ]
+}

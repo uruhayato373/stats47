@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "愛知県の土砂災害警戒区域数は2026年6月30日時点で2万区域で、47都道府県中12位です。特別警戒区域数は1.8万区域で、こちらも12位です。急傾斜地崩壊では、警戒区域数が1.5万区域、特別警戒区域数が1.4万区域で、ともに11位です。土石流は警戒区域数が4,993区域で21位、特別警戒区域数が3,856区域で17位です。地滑りの警戒区域数は55区域で44位と下位ですが、特別警戒区域数は0区域で2位となっています。",
+  "faq": [
+    {
+      "question": "愛知県の土砂災害警戒区域数は全国で何位？",
+      "answer": "愛知県の土砂災害警戒区域数は2026年6月30日時点で2万区域で、47都道府県中12位です。特別警戒区域数は1.8万区域で、こちらも12位となっています。"
+    },
+    {
+      "question": "愛知県の急傾斜地崩壊の警戒区域数は全国で何位？",
+      "answer": "愛知県の急傾斜地崩壊の警戒区域数は1.5万区域で、47都道府県中11位です。特別警戒区域数は1.4万区域で、こちらも11位です。いずれも2026年6月30日時点の値です。"
+    },
+    {
+      "question": "愛知県の土石流の警戒区域数は全国で何位？",
+      "answer": "愛知県の土石流の警戒区域数は4,993区域で、47都道府県中21位です。特別警戒区域数は3,856区域で、17位となっています。2026年6月30日時点の値です。"
+    },
+    {
+      "question": "愛知県の地滑りの警戒区域数は全国で何位？",
+      "answer": "愛知県の地滑りの警戒区域数は55区域で、47都道府県中44位です。特別警戒区域数は0区域で、2位となっています。2026年6月30日時点の値です。"
+    }
+  ]
+}

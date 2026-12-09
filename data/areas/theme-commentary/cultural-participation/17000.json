@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "石川県で目立つのは鑑賞系の行動者率です。2021年の美術鑑賞は13.4%で47都道府県中4位、クラシック音楽鑑賞は4.2%で6位、演芸・演劇・舞踊鑑賞は5.6%で14位でした。一方、女性の休養・くつろぎ時間は毎日の平均で109分と40位、有業男性の趣味・娯楽時間は毎日の平均で43分と34位にとどまります。図書館館外貸出冊数は2020年度に499万冊で30位で、2007年度の626万冊より少なくなっています。",
+  "faq": [
+    {
+      "question": "石川県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の石川県の美術鑑賞の行動者率は13.4%で、47都道府県中4位です。上位に入っている指標です。"
+    },
+    {
+      "question": "石川県のクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の石川県のクラシック音楽鑑賞の行動者率は4.2%で、47都道府県中6位です。演芸・演劇・舞踊鑑賞は5.6%で14位でした。"
+    },
+    {
+      "question": "石川県の図書館の貸出冊数はどのくらい？",
+      "answer": "石川県の図書館館外貸出冊数は2020年度に499万冊で、47都道府県中30位です。2007年度は626万冊でした。"
+    },
+    {
+      "question": "石川県の女性の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の石川県の女性の休養・くつろぎ時間は、週全体の平均で毎日109分、47都道府県中40位です。1981年は72分でした。男性は2021年に119分で20位です。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "岐阜県のボランティア年間行動者率（10歳以上）は2021年に21.7%で、47都道府県中11位です。2001年の38.5%と比べると低くなっています。まちづくり活動の年間行動者率（10歳以上）は2021年に10.4%で15位でした。図書館蔵書数は2021年に811万冊で18位で、2005年の586万冊より多くなっています。一方、2019年の市区町村長選挙投票率は50.11%で40都道府県中28位、都道府県議会議員選挙投票率は41.55%で41都道府県中30位でした。",
+  "faq": [
+    {
+      "question": "岐阜県のボランティア年間行動者率は全国で何位？",
+      "answer": "2021年の岐阜県のボランティア年間行動者率（10歳以上）は21.7%で、47都道府県中11位です。2001年は38.5%でした。"
+    },
+    {
+      "question": "岐阜県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "2021年の岐阜県のまちづくり活動の年間行動者率（10歳以上）は10.4%で、47都道府県中15位です。"
+    },
+    {
+      "question": "岐阜県の図書館の蔵書数は全国で何位？",
+      "answer": "2021年の岐阜県の図書館蔵書数は811万冊で、47都道府県中18位です。2005年は586万冊でした。2020年度の館外貸出冊数は791万冊で19位です。"
+    },
+    {
+      "question": "岐阜県の選挙の投票率は全国で何位？",
+      "answer": "2019年の市区町村長選挙投票率は50.11%で40都道府県中28位です。都道府県議会議員選挙投票率は41.55%で41都道府県中30位です。"
+    }
+  ]
+}

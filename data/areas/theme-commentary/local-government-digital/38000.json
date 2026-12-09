@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-government-digital",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "prefectural-dx-online-procedure-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-dx-online-procedure-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-eltax-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-recruitment-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "愛媛県の自治体DXでは、採用試験申請利用率（2022年度）が100%で47都道府県中1位と、最も高い水準です。一方、オンライン化済手続数は13手続で45位、手続オンライン化率（2023年4月1日調査時点）は76.47%で41位と、順位は下位にあります。eLTAX申請利用率（2022年度）は70.3%で34位、環境性能割申告のオンライン利用率（2023年度）は16.68%で25位です。指標によって位置に開きがあります。",
+  "faq": [
+    {
+      "question": "愛媛県の手続オンライン化率は全国で何位？",
+      "answer": "2023年4月1日調査時点の愛媛県の手続オンライン化率は76.47%で、47都道府県中41位です。オンライン化済手続数は13手続で45位となっています。"
+    },
+    {
+      "question": "愛媛県の採用試験申請利用率は全国で何位？",
+      "answer": "2022年度の愛媛県の採用試験申請利用率は100%で、47都道府県中1位です。最も高い順位にあたります。"
+    },
+    {
+      "question": "愛媛県のeLTAX申請利用率は全国で何位？",
+      "answer": "2022年度の愛媛県のeLTAX申請利用率は70.3%で、47都道府県中34位です。"
+    },
+    {
+      "question": "愛媛県の環境性能割申告のオンライン利用率は何位？",
+      "answer": "2023年度の愛媛県の環境性能割申告のオンライン利用率は16.68%で、47都道府県中25位です。オンライン申請件数は2,414件で38位、申請総件数は1.4万件で40位です。"
+    }
+  ]
+}

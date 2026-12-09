@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "00000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "全国の医療・健康では、人口10万人当たりの医師数が2022年度に262.1人で、1975年度の112.5人から増えました。看護師・准看護師数も991.4人で、1975年度の314.1人より多くなっています。一般病院病床数は2023年度に995.8床で、1975年度の831.2床から増えた一方、一般病院数は5.7施設で、1975年度の6.5施設より少なくなりました。1人当たり国民医療費は2022年度に37.4万円で、1999年度の24.2万円から増えています。",
+  "faq": [
+    {
+      "question": "全国の医師数は人口10万人当たりどれくらい？",
+      "answer": "2022年度の全国の医師数は、人口10万人当たり262.1人です。1975年度の112.5人から増えています。看護師・准看護師数は991.4人で、1975年度は314.1人でした。"
+    },
+    {
+      "question": "全国の一般病院は増えている？",
+      "answer": "人口10万人当たりの一般病院数は2023年度に5.7施設で、1975年度の6.5施設より少なくなっています。一方、一般病院病床数は995.8床で、1975年度の831.2床から増えています。"
+    },
+    {
+      "question": "1人当たりの国民医療費はどれくらい？",
+      "answer": "2022年度の全国の1人当たり国民医療費は37.4万円です。最初の年である1999年度の24.2万円と比べると、増えています。"
+    },
+    {
+      "question": "一般病院の平均在院日数は変わった？",
+      "answer": "全国の一般病院の平均在院日数は2023年度に22日でした。1975年度の42.3日から短くなっています。病床利用率は2023年度が74.4%で、1975年度は75.2%でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "徳島県は、自家用車通勤・通学者数が2020年に22.3万人で47都道府県中45位、乗合バス通勤・通学者数が2,437人で45位と、いずれも全国で少ない側にあります。鉄道駅数は2024年に81駅で42位です。乗合バス通勤・通学者数は2010年の3,407人から2020年は2,437人になりました。一方、他市区町村への通勤者比率は2020年に33.3%で22位、バス事業者数は2013年度に70社で37位です。",
+  "faq": [
+    {
+      "question": "徳島県の鉄道駅数は全国で何位？",
+      "answer": "徳島県の鉄道駅数は2024年時点で81駅で、47都道府県中42位です。全国で少ない側に位置しています。"
+    },
+    {
+      "question": "徳島県の乗合バス通勤・通学者数は増えている？減っている？",
+      "answer": "徳島県の乗合バス通勤・通学者数は、2010年の3,407人に対して2020年は2,437人でした。2020年の順位は47都道府県中45位で、全国で少ない側です。"
+    },
+    {
+      "question": "徳島県のバス事業者数は全国で何位？",
+      "answer": "徳島県のバス事業者数は2013年度に70社で、47都道府県中37位です。1975年度は19社でした。"
+    },
+    {
+      "question": "徳島県の他市区町村への通勤者比率は？",
+      "answer": "徳島県の他市区町村への通勤者比率は2020年に33.3%で、47都道府県中22位です。1975年は16.4%でした。"
+    }
+  ]
+}

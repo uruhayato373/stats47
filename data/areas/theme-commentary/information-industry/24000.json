@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "三重県の情報通信業は、従業者特化係数が2021年6月1日現在で0.21倍と、47都道府県中45位で下位にあります。従業者数は2021年に5,707人で31位、事業所数は469事業所で27位です。県内総生産（名目・2015年基準）は2021年度に1,630億円で24位でした。2011年と比べると、事業所数は482事業所から469事業所、従業者数は6,173人から5,707人になっています。",
+  "faq": [
+    {
+      "question": "三重県の情報通信業の従業者特化係数は全国で何位？",
+      "answer": "三重県の情報通信業の従業者特化係数は、2021年6月1日現在で0.21倍です。47都道府県中45位で、全国でも低いほうに入ります。"
+    },
+    {
+      "question": "三重県の情報通信業の事業所数と従業者数は全国で何位？",
+      "answer": "2021年の事業所数は469事業所で47都道府県中27位、従業者数は5,707人で31位です。2011年は事業所数が482事業所、従業者数が6,173人でした。"
+    },
+    {
+      "question": "三重県の情報通信業の県内総生産は全国で何位？",
+      "answer": "県内総生産（名目・2015年基準）は2021年度に1,630億円で、47都道府県中24位です。2011年度は1,727億円でした。"
+    },
+    {
+      "question": "三重県の情報通信業の平均年収はいくら？",
+      "answer": "2023年の情報通信業の平均年収は532万円で、47都道府県中27位です。2020年は479万円でした。ソフトウェア作成者の平均年収は2023年に500万円で24位、2020年は530万円でした。"
+    }
+  ]
+}

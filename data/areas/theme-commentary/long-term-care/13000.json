@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "東京都の要支援・要介護認定者数は2024年度末で67.9万人で、47都道府県中1位です。介護保険給付費用額も2023年度に1兆円で1位で、2000年度は2,759億円でした。65歳以上の一人暮らしの割合は2020年に26.1%で1位、1980年は10.5%でした。一方、老人ホーム数は65歳以上人口10万人当たり57.2所で42位です。介護職員の平均年収は2023年に411万円で2位です。",
+  "faq": [
+    {
+      "question": "東京都の要支援・要介護認定者数は全国で何位？",
+      "answer": "東京都の要支援・要介護認定者数は2024年度末（2025年3月31日）時点で67.9万人です。47都道府県中1位で、最も多い水準です。"
+    },
+    {
+      "question": "東京都の65歳以上の一人暮らしの割合は全国で何位？",
+      "answer": "2020年の東京都の65歳以上の一人暮らしの割合は26.1%で、47都道府県中1位です。最も高い水準で、1980年は10.5%でした。"
+    },
+    {
+      "question": "東京都の老人ホーム数は全国で何位？",
+      "answer": "2023年の東京都の老人ホーム数は、65歳以上人口10万人当たり57.2所で、47都道府県中42位です。1997年は20.2所でした。"
+    },
+    {
+      "question": "東京都の介護職員の平均年収は全国で何位？",
+      "answer": "2023年の東京都の介護職員の平均年収は411万円で、47都道府県中2位です。2020年は388万円でした。"
+    }
+  ]
+}

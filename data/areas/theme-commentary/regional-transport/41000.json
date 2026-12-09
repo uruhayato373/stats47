@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "佐賀県の自動車関係費（県庁所在市・二人以上世帯の年間値）は2025年に45.2万円で、47都道府県中7位と上位です。2000年は14.6万円でした。自動車所有数量は二人以上世帯千世帯当たり1,873台（2014年）で14位です。一方、鉄道・電車通勤・通学者数は1.2万人で36位、乗合バス通勤・通学者数は3,977人で38位、自家用車通勤・通学者数は28.3万人で40位と、2020年の人数は下位に並びます。バス事業者は2013年度に49社で45位でした。",
+  "faq": [
+    {
+      "question": "佐賀県の自動車等関係費は全国で何位？",
+      "answer": "県庁所在市・二人以上世帯の年間値で、2025年は45.2万円となり、47都道府県中7位です。2000年は14.6万円でした。"
+    },
+    {
+      "question": "佐賀県の自動車所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯当たりの自動車所有数量は、2014年に1,873台で47都道府県中14位です。1979年は762台でした。"
+    },
+    {
+      "question": "佐賀県の乗合バスや鉄道で通勤・通学する人は多い？",
+      "answer": "2020年の乗合バス通勤・通学者数は3,977人で38位、鉄道・電車通勤・通学者数は1.2万人で36位です。いずれも47都道府県中で下位に位置します。"
+    },
+    {
+      "question": "佐賀県のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市・二人以上世帯の年間値で、2025年は532.01lで47都道府県中18位です。2007年は649.2lでした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "香川県で目立つのは学校の体育館設置箇所数で、小学校は136箇所、中学校は60箇所と、どちらも47都道府県中46位で、最も少ない側です。スポーツ年間行動者率（10歳以上）は2021年に61.8%で33位、1996年は73.4%でした。社会体育施設数は人口100万人当たり503.2施設で25位です。男性の歩数は1日8,213歩で25位、女性は6,937歩で23位でした。",
+  "faq": [
+    {
+      "question": "香川県の小学校体育館設置箇所数は全国で何位？",
+      "answer": "香川県の小学校体育館設置箇所数は2024年10月1日現在で136箇所です。47都道府県中46位で、全国で最も少ない側にあたります。中学校も60箇所で46位です。"
+    },
+    {
+      "question": "香川県のスポーツ年間行動者率は全国で何位？",
+      "answer": "香川県のスポーツ年間行動者率（10歳以上）は2021年に61.8%で、47都道府県中33位です。1996年は73.4%でした。"
+    },
+    {
+      "question": "香川県の社会体育施設数は人口あたりで全国何位？",
+      "answer": "香川県の社会体育施設数は2021年に人口100万人当たり503.2施設で、47都道府県中25位です。1978年は130.8施設でした。"
+    },
+    {
+      "question": "香川県の20〜64歳の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の年齢調整値で、男性は1日8,213歩で47都道府県中25位、女性は1日6,937歩で23位です。"
+    }
+  ]
+}

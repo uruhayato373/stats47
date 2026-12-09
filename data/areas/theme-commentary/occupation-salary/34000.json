@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "広島県の職業別年収で最も目立つのは介護職員で、2023年は411万円と47都道府県中1位(最も高い)です。2020年の352万円から上がりました。保育士も453万円で3位と上位にあり、2020年は360万円でした。大学准教授は897万円で6位、大学教授は1,057万円で10位です。医師は1,577万円で12位ですが、2020年の1,666万円からは下がっています。",
+  "faq": [
+    {
+      "question": "広島県の介護職員の年収は全国で何位？",
+      "answer": "広島県の介護職員の年収は2023年に411万円で、47都道府県中1位(最も高い)です。2020年は352万円でした。"
+    },
+    {
+      "question": "広島県の保育士の年収は全国で何位？",
+      "answer": "広島県の保育士の年収は2023年に453万円で、47都道府県中3位です。2020年の360万円から上がっています。"
+    },
+    {
+      "question": "広島県の医師の年収はいくらで、全国で何位？",
+      "answer": "広島県の医師の年収は2023年に1,577万円で、47都道府県中12位です。2020年は1,666万円で、最新の値はそれより低くなっています。"
+    },
+    {
+      "question": "広島県の大学教授と大学准教授の年収は全国で何位？",
+      "answer": "2023年の広島県の大学教授の年収は1,057万円で47都道府県中10位、大学准教授は897万円で6位です。2020年は教授が955万円、准教授が805万円でした。"
+    }
+  ]
+}

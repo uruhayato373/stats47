@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "宮城県は、核家族世帯率が2020年に51.71％で47都道府県中44位と、最も低い側に近い水準です。持ち家率は2023年に60％で40位、借家の1住宅当たり延べ面積は45.4m²で41位でした。一方、単独世帯割合は2020年に36.94％で12位と高く、1980年の14.56％から上がっています。世帯数は2020年に98.3万世帯で14位で、1975年の52.7万世帯より多くなりました。空き家率は2023年に12.4％で39位です。",
+  "faq": [
+    {
+      "question": "宮城県の核家族世帯率は全国で何位？",
+      "answer": "宮城県の核家族世帯率は2020年に51.71％で、47都道府県中44位です。1980年は54.48％でした。"
+    },
+    {
+      "question": "宮城県の持ち家率は全国で何位？",
+      "answer": "宮城県の持ち家率は2023年に60％で、47都道府県中40位です。1978年は62.3％でした。"
+    },
+    {
+      "question": "宮城県の単独世帯割合は全国で何位？",
+      "answer": "宮城県の単独世帯割合は2020年に36.94％で、47都道府県中12位です。1980年の14.56％から上がっています。"
+    },
+    {
+      "question": "宮城県の空き家率は全国で何位？",
+      "answer": "宮城県の空き家率は2023年に12.4％で、47都道府県中39位です。1978年は5.7％でした。"
+    }
+  ]
+}

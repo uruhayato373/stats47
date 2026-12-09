@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福井県の介護認定者数は2024年度末で4.2万人、47都道府県中46位で、全国で最も少ない側にあります。65歳以上の一人暮らしの割合は2020年に13.5%で46位、1980年の5.5%から上昇しました。介護保険給付費用額は2023年度に757億円で45位、2000年度は327億円でした。老人ホーム数は65歳以上人口10万人あたり54.5所で43位です。一方、介護職員の平均年収は2023年に372万円で17位と、中位より上にあります。",
+  "faq": [
+    {
+      "question": "福井県の要支援・要介護認定者数は全国で何位？",
+      "answer": "福井県の要支援・要介護認定者数は、2024年度末（2025年3月31日）時点で4.2万人です。47都道府県中46位で、全国で最も少ない側に位置しています。"
+    },
+    {
+      "question": "福井県の65歳以上の一人暮らしの割合は全国で何位？",
+      "answer": "2020年の65歳以上の一人暮らしの割合は13.5%で、47都道府県中46位です。1980年は5.5%でしたので、40年の間に上昇しています。"
+    },
+    {
+      "question": "福井県の老人ホームの数や定員は全国で何位？",
+      "answer": "2023年の老人ホーム数は65歳以上人口10万人あたり54.5所で43位です。定員数は65歳以上人口千人あたり30人で43位、在所者数は2023年度に25.7人で44位です。"
+    },
+    {
+      "question": "福井県の介護職員の平均年収は全国で何位？",
+      "answer": "2023年の介護職員の平均年収は372万円で、47都道府県中17位です。2020年は364万円でした。従事者数は65歳以上人口10万人あたり1,507.7人で35位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "鹿児島県の2023年の空き家率は20.5%で、47都道府県中3位と全国でも高い水準です。1978年の6.3%から上がっています。2020年の単独世帯割合は38.94%で8位、DID人口密度はDID面積1km²あたり5,286.5人で16位でした。持ち家の1住宅あたり延べ面積は108.8m²で42位と小さい側ですが、借家は50.7m²で14位です。持ち家率は63.3%で35位で、1978年の72.9%より低くなっています。",
+  "faq": [
+    {
+      "question": "鹿児島県の空き家率は全国で何位？",
+      "answer": "2023年の鹿児島県の空き家率は20.5%で、47都道府県中3位です。大きい順に数えた順位で、全国でも空き家の割合が高い県の一つです。1978年は6.3%でした。"
+    },
+    {
+      "question": "鹿児島県の持ち家率は全国で何位？",
+      "answer": "2023年の持ち家率は63.3%で、47都道府県中35位です。1978年は72.9%で、最新の値はそれより低くなっています。"
+    },
+    {
+      "question": "鹿児島県の単独世帯割合は全国で何位？",
+      "answer": "2020年の単独世帯割合は38.94%で、47都道府県中8位です。1980年は18.86%でした。全国でも高いほうに入ります。"
+    },
+    {
+      "question": "鹿児島県の住宅の広さは全国でどのくらい？",
+      "answer": "2023年の1住宅あたり延べ面積は、持ち家が108.8m²で47都道府県中42位、借家が50.7m²で14位です。1978年は持ち家76.7m²、借家42.9m²でした。"
+    }
+  ]
+}

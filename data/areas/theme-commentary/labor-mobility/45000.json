@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "宮崎県の離職率は2022年に4.4%で、47都道府県中3位と全国で最も高い水準の一つです。1977年は4.2%でした。就職率（公共職業安定所）は2021年度に8.6%で5位、有効求人倍率は2022年度に1.58倍で11位です。一方、テレワーク率は2022年に8.8%で34位と、低い側に位置します。有効求人倍率は1975年度の0.3倍から1.58倍へと上がっています。",
+  "faq": [
+    {
+      "question": "宮崎県の離職率は全国で何位？",
+      "answer": "宮崎県の離職率は2022年に4.4%で、47都道府県中3位です。全国で高い側にあります。1977年は4.2%でした。"
+    },
+    {
+      "question": "宮崎県の有効求人倍率は全国で何位？",
+      "answer": "宮崎県の有効求人倍率は2022年度に1.58倍で、47都道府県中11位です。1975年度は0.3倍でした。"
+    },
+    {
+      "question": "宮崎県のテレワーク率は全国で何位？",
+      "answer": "宮崎県のテレワーク率は2022年に8.8%で、47都道府県中34位です。全国では低い側に位置しています。"
+    },
+    {
+      "question": "宮崎県の就職率（公共職業安定所）は全国で何位？",
+      "answer": "宮崎県の公共職業安定所を通じた就職率は2021年度に8.6%で、47都道府県中5位です。1975年度は5.3%でした。"
+    }
+  ]
+}

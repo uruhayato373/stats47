@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "public-assistance",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "poverty-support-new-consultation-cases",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "persons-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-assistance-expenses-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "public-assistance-facility-capacity-per-1000",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岐阜県の生活保護は、全国の中では低い水準にあります。2023年度の被保護実人員（月平均）は人口千人あたり6.01人で、47都道府県中44位です。被保護実世帯数（月平均）も一般世帯千世帯あたり12.56世帯で44位でした。保護施設定員数は被保護実人員千人あたり6人で40位です。生活保護費（都道府県財政）は2022年度に20.7億円で32位、生活困窮者支援の新規相談受付件数は2024年度に2,871件で28位でした。",
+  "faq": [
+    {
+      "question": "岐阜県の生活保護を受けている人の割合は全国で何位？",
+      "answer": "2023年度の被保護実人員（月平均）は人口千人あたり6.01人で、47都道府県中44位です。1975年度は4.85人でした。"
+    },
+    {
+      "question": "岐阜県の生活保護世帯の割合は全国で何位？",
+      "answer": "2023年度の被保護実世帯数（月平均）は一般世帯千世帯あたり12.56世帯で、47都道府県中44位です。1980年度は8.33世帯でした。"
+    },
+    {
+      "question": "岐阜県の生活保護費は全国で何位？",
+      "answer": "2022年度の生活保護費（都道府県財政）は20.7億円で、47都道府県中32位です。1975年度は18.9億円でした。"
+    },
+    {
+      "question": "岐阜県の生活困窮者支援の新規相談受付件数は何件？",
+      "answer": "2024年度の生活困窮者支援の新規相談受付件数は2,871件で、47都道府県中28位です。"
+    }
+  ]
+}
