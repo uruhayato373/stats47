@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮崎県の製造業は、全国の中で下位寄りに位置します。2024年の付加価値額は6,643億円で47都道府県中42位、出荷額は1.9兆円で41位です。2025年の従業者数は5.3万人で41位、事業所数は1,487事業所で40位でした。一方、2023年の従業者1人当たり出荷額等は3,337万円で35位と、他の指標よりやや上の順位です。出荷額は1975年の4,774億円から2024年の1.9兆円になりました。",
+  "faq": [
+    {
+      "question": "宮崎県の製造業の出荷額は全国で何位？",
+      "answer": "宮崎県の2024年の製造業出荷額は1.9兆円で、47都道府県中41位です。1975年は4,774億円でした。付加価値額は6,643億円で42位です。"
+    },
+    {
+      "question": "宮崎県の製造業の事業所数と従業者数は全国で何位？",
+      "answer": "2025年の宮崎県の製造業の事業所数は1,487事業所で47都道府県中40位、従業者数は5.3万人で41位です。1975年は事業所数が3,549事業所、従業者数が6万人でした。"
+    },
+    {
+      "question": "宮崎県の食料品製造業は全国で何位？",
+      "answer": "宮崎県の食料品製造業は、2024年6月1日現在で事業所数が365事業所の30位、従業者数が1.4万人の31位です。出荷額等は2023年で4,185億円となり、27位です。"
+    },
+    {
+      "question": "宮崎県の製造業の従業者1人当たり出荷額等は全国で何位？",
+      "answer": "宮崎県の2023年の従業者1人当たり出荷額等は3,337万円で、47都道府県中35位です。1975年は794万円でした。"
+    }
+  ]
+}

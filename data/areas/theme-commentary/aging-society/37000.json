@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "香川県の合計特殊出生率は2023年で1.4、47都道府県中10位で、高齢夫婦のみの世帯の割合も2020年に13.98%で10位と上位です。高齢単独世帯は一般世帯に対して13.13%で15位、年少人口指数は15〜64歳100人に対して21.1人で15位です。一方、高齢化率は2025年に32.95%で22位と中位で、2005年の23.3%から上がりました。合計特殊出生率は1980年の1.82から1.4になっています。",
+  "faq": [
+    {
+      "question": "香川県の合計特殊出生率は全国で何位？",
+      "answer": "香川県の合計特殊出生率は2023年で1.4で、47都道府県中10位です。高い方から数えた順位です。1980年は1.82でした。"
+    },
+    {
+      "question": "香川県の高齢化率は全国で何位？",
+      "answer": "香川県の高齢化率は2025年で32.95%、47都道府県中22位で中位です。2005年は23.3%でした。"
+    },
+    {
+      "question": "香川県の高齢夫婦のみの世帯の割合は全国で何位？",
+      "answer": "香川県の高齢夫婦のみの世帯の割合は2020年で13.98%、47都道府県中10位です。1985年は4.96%でした。"
+    },
+    {
+      "question": "香川県の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "香川県の高齢者の一人暮らしの割合は2020年で18%、47都道府県中18位です。1980年は8.3%でした。"
+    }
+  ]
+}

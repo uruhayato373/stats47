@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "宮城県の2023年の合計特殊出生率は1.07で、47都道府県中45位と下位にあります。1980年は1.86でした。25〜34歳の県間転入超過数は2025年に-1,516人で、38位です。総人口は2025年に223万人で14位、1975年の196万人より多くなっています。2024年の人口増減率は人口千人あたり-7.3、自然増減率は人口千人あたり-7.6で、2021年はどちらも-5.1でした。",
+  "faq": [
+    {
+      "question": "宮城県の合計特殊出生率は全国で何位？",
+      "answer": "宮城県の2023年の合計特殊出生率は1.07で、47都道府県中45位です。全国でも低い水準にあります。1980年は1.86でした。"
+    },
+    {
+      "question": "宮城県の総人口は全国で何位？",
+      "answer": "宮城県の2025年の総人口は223万人で、47都道府県中14位です。1975年は196万人でした。"
+    },
+    {
+      "question": "宮城県の25〜34歳の県間転入超過数は？",
+      "answer": "宮城県の2025年の25〜34歳の県間転入超過数は-1,516人で、47都道府県中38位です。2020年は-613人でした。"
+    },
+    {
+      "question": "宮城県の出生数は何人で、何位？",
+      "answer": "宮城県の2023年の出生数は1.2万人で、47都道府県中15位です。1980年は3.1万人でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "京都府の25〜34歳の県間転入超過数は2025年に-3,500人で、47都道府県中47位と、最も少ない水準です。2020年は-3,303人でした。合計特殊出生率は2023年に1.11で43位と低く、1980年の1.67から下がっています。一方、15〜24歳の県間転入超過数は2025年に1,124人で5位と上位です。総人口は2025年に250万人で13位、1975年は242万人でした。",
+  "faq": [
+    {
+      "question": "京都府の合計特殊出生率は全国で何位？",
+      "answer": "京都府の合計特殊出生率は2023年に1.11で、47都道府県中43位です。順位は低い側にあります。1980年は1.67でした。"
+    },
+    {
+      "question": "京都府の25〜34歳の県間転入超過数は全国で何位？",
+      "answer": "2025年の京都府の25〜34歳の県間転入超過数は-3,500人で、47都道府県中47位、最も少ない順位です。2020年は-3,303人でした。"
+    },
+    {
+      "question": "京都府の15〜24歳の県間転入超過数は全国で何位？",
+      "answer": "2025年の京都府の15〜24歳の県間転入超過数は1,124人で、47都道府県中5位です。2020年は617人でした。"
+    },
+    {
+      "question": "京都府の総人口は全国で何位？",
+      "answer": "京都府の総人口は2025年に250万人で、47都道府県中13位です。1975年は242万人でした。"
+    }
+  ]
+}

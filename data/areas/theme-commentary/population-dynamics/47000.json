@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "沖縄県の合計特殊出生率は2023年に1.6で、47都道府県中1位の最も高い水準です。1980年は2.38でした。自然増減率は2024年に-2.3‰で、大きい順で1位、つまり全国で最も高い値ですが、2021年の0.9‰からマイナスに転じており、出生が死亡を下回る自然減になっています。人口増減率は2024年に-1.1‰で、大きい順で6位です。2021年は0.7‰でした。25〜34歳の県間転入超過数は2025年に857人で6位です。",
+  "faq": [
+    {
+      "question": "沖縄県の合計特殊出生率は全国で何位？",
+      "answer": "沖縄県の合計特殊出生率は2023年に1.6で、47都道府県中1位です。全国で最も高い水準にあります。1980年は2.38でした。"
+    },
+    {
+      "question": "沖縄県の人口増減率は全国で何位？",
+      "answer": "沖縄県の人口増減率は2024年に-1.1‰で、47都道府県中6位です。大きい順での順位なので、全国で上から6番目に高い値です。2021年は0.7‰でした。"
+    },
+    {
+      "question": "沖縄県の自然増減率は全国で何位？",
+      "answer": "沖縄県の自然増減率は2024年に-2.3‰で、47都道府県中1位です。全国で最も高い値ですが、数値はマイナスで自然減です。2021年は0.9‰でした。"
+    },
+    {
+      "question": "沖縄県の総人口は全国で何位？",
+      "answer": "沖縄県の総人口は2025年に147万人で、47都道府県中25位です。1975年は104万人でした。"
+    }
+  ]
+}

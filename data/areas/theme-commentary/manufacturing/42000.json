@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "長崎県の製造業は、2025年の従業者数が5.3万人で全国40位、事業所数が1,569事業所で39位と、規模は下位に位置します。2024年の出荷額は2.4兆円で38位、付加価値額は1.1兆円で32位です。2023年の従業者1人当たり出荷額等は3,422万円で32位でした。従業者数は1975年の8.9万人から5.3万人に、事業所数は1975年の5,306事業所から1,569事業所になっています。",
+  "faq": [
+    {
+      "question": "長崎県の製造業の出荷額は全国で何位？",
+      "answer": "2024年の長崎県の製造業出荷額は2.4兆円で、47都道府県中38位(下位)です。1975年は7,633億円でした。"
+    },
+    {
+      "question": "長崎県の製造業の事業所数と従業者数は全国で何位？",
+      "answer": "2025年の事業所数は1,569事業所で47都道府県中39位、従業者数は5.3万人で40位です。1975年は事業所数が5,306事業所、従業者数が8.9万人でした。"
+    },
+    {
+      "question": "長崎県の製造業の付加価値額は全国で何位？",
+      "answer": "2024年の長崎県の製造業の付加価値額は1.1兆円で、47都道府県中32位です。2000年は5,075億円でした。"
+    },
+    {
+      "question": "長崎県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在の事業所数は401事業所で27位、従業者数は1.2万人で32位です。2023年の出荷額等は3,086億円で33位でした。"
+    }
+  ]
+}

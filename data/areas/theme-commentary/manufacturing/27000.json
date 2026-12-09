@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大阪府の製造業は、事業所数が2025年に1.8万事業所で47都道府県中1位です。出荷額は2024年に19.8兆円、付加価値額は6.5兆円で、いずれも2位です。従業者数は2025年に43.8万人で2位となっています。一方、従業者1人当たりの出荷額等は2023年に4,302万円で21位です。事業所数は1975年の7.1万事業所から減り、従業者数も1975年の94.1万人から減っています。出荷額は1975年の12.1兆円から2024年の19.8兆円になっています。",
+  "faq": [
+    {
+      "question": "大阪府の製造業の事業所数は全国で何位？",
+      "answer": "大阪府の製造業の事業所数は2025年に1.8万事業所で、47都道府県中1位です。1975年は7.1万事業所でした。"
+    },
+    {
+      "question": "大阪府の製造業の出荷額は全国で何位？",
+      "answer": "大阪府の製造業の出荷額は2024年に19.8兆円で、47都道府県中2位です。1975年は12.1兆円でした。付加価値額も2024年に6.5兆円で2位です。"
+    },
+    {
+      "question": "大阪府の製造業の従業者数は全国で何位？",
+      "answer": "大阪府の製造業の従業者数は2025年に43.8万人で、47都道府県中2位です。1975年は94.1万人でした。"
+    },
+    {
+      "question": "大阪府の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、大阪府の食料品製造業は事業所数が846事業所、従業者数が5万人で、いずれも47都道府県中7位です。出荷額等は2023年に1.5兆円で9位です。"
+    }
+  ]
+}

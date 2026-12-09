@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岐阜県の製造業は、事業所数が2025年に6,251事業所で47都道府県中8位と上位にあります。従業者数は2025年に20.5万人で13位です。出荷額は2024年に6.9兆円で20位、付加価値額は2024年に2.3兆円で19位です。一方、従業者1人当たりの出荷額等は2023年に3,236万円で40位と下位です。出荷額は1975年の1.9兆円から2024年は6.9兆円になりました。",
+  "faq": [
+    {
+      "question": "岐阜県の製造業の事業所数は全国で何位？",
+      "answer": "岐阜県の製造業の事業所数は2025年に6,251事業所で、47都道府県中8位です。1975年は2.5万事業所でした。"
+    },
+    {
+      "question": "岐阜県の製造業の出荷額は全国で何位？",
+      "answer": "岐阜県の製造業の出荷額は2024年に6.9兆円で、47都道府県中20位です。1975年は1.9兆円でした。付加価値額は2024年に2.3兆円で19位です。"
+    },
+    {
+      "question": "岐阜県の製造業の従業者数は全国で何位？",
+      "answer": "岐阜県の製造業の従業者数は2025年に20.5万人で、47都道府県中13位です。1975年は23.2万人でした。"
+    },
+    {
+      "question": "岐阜県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、岐阜県の食料品製造業の事業所数は490事業所で19位、従業者数は1.8万人で20位です。出荷額等は2023年に4,515億円で23位です。"
+    }
+  ]
+}

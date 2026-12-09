@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "滋賀県の高齢単独世帯は一般世帯に対して9.4%(2020年)で、47都道府県中47位、最も低い水準です。高齢者の一人暮らしの割合は14.7%で42位です。一方、婚姻率は2022年に人口千人あたり4人で7位、合計特殊出生率は2023年に1.38で13位と上位です。高齢化率は2025年に27.53%で42位、2005年の18.1%から上がりました。",
+  "faq": [
+    {
+      "question": "滋賀県の高齢化率は全国で何位？",
+      "answer": "滋賀県の高齢化率は2025年に27.53%で、47都道府県中42位です。2005年は18.1%でした。"
+    },
+    {
+      "question": "滋賀県の合計特殊出生率は全国で何位？",
+      "answer": "滋賀県の合計特殊出生率は2023年に1.38で、47都道府県中13位です。1980年は1.96でした。"
+    },
+    {
+      "question": "滋賀県の婚姻率は全国で何位？",
+      "answer": "滋賀県の婚姻率は2022年に人口千人あたり4人で、47都道府県中7位です。1975年は人口千人あたり8.38人でした。"
+    },
+    {
+      "question": "滋賀県の高齢単独世帯の割合は全国で何位？",
+      "answer": "滋賀県の高齢単独世帯は、2020年に一般世帯に対して9.4%でした。47都道府県中47位で、最も低い値です。1980年は2.19%でした。"
+    }
+  ]
+}

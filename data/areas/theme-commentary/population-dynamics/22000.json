@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "静岡県の2025年の総人口は347万人で、47都道府県中10位と上位です。1975年は331万人でした。25〜34歳の県間転入超過数は2025年に-2,163人で43位、15〜24歳は-4,573人で42位と、若い世代の転出超過が目立ちます。合計特殊出生率は2023年に1.25で29位、1980年は1.8でした。2024年の自然増減率は人口千人あたり-8.5人で22位、人口増減率は人口千人あたり-8人で19位です。",
+  "faq": [
+    {
+      "question": "静岡県の総人口は全国で何位？",
+      "answer": "静岡県の2025年の総人口は347万人で、47都道府県中10位です。1975年は331万人でした。"
+    },
+    {
+      "question": "静岡県の合計特殊出生率は全国で何位？",
+      "answer": "静岡県の2023年の合計特殊出生率は1.25で、47都道府県中29位です。1980年は1.8でした。"
+    },
+    {
+      "question": "静岡県の若い世代の県間転入超過数は全国で何位？",
+      "answer": "2025年の静岡県の県間転入超過数は、25〜34歳が-2,163人で43位、15〜24歳が-4,573人で42位です。どちらも転出が転入を上回っています。"
+    },
+    {
+      "question": "静岡県の人口増減率は全国で何位？",
+      "answer": "静岡県の2024年の人口増減率は人口千人あたり-8人で、47都道府県中19位です。2021年は人口千人あたり-7人でした。"
+    }
+  ]
+}

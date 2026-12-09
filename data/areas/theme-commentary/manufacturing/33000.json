@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岡山県の製造業は、従業者1人当たりの出荷額等が2023年で6,410万円と、47都道府県中6位です。出荷額は2024年で9.9兆円、13位で、1975年の3.3兆円から増えました。事業所数は2025年で3,796事業所の19位、従業者数は14.9万人の21位です。従業者数は1975年の21万人より少なくなっています。付加価値額は2024年で1.9兆円、23位で、2000年は2兆円でした。",
+  "faq": [
+    {
+      "question": "岡山県の製造業の出荷額は全国で何位？",
+      "answer": "岡山県の製造業の出荷額は2024年で9.9兆円で、47都道府県中13位です。1975年は3.3兆円でした。"
+    },
+    {
+      "question": "岡山県の製造業の従業者1人当たり出荷額等は全国で何位？",
+      "answer": "2023年の従業者1人当たりの出荷額等は6,410万円で、47都道府県中6位です。1975年は1,551万円でした。"
+    },
+    {
+      "question": "岡山県の製造業の事業所数と従業者数は？",
+      "answer": "2025年の事業所数は3,796事業所で19位、従業者数は14.9万人で21位です。1975年は事業所数が1.3万事業所、従業者数が21万人でした。"
+    },
+    {
+      "question": "岡山県の食料品製造業の出荷額等は全国で何位？",
+      "answer": "食料品製造業の出荷額等は2023年（2024年調査・再集計参考値）で5,797億円、47都道府県中20位です。事業所数は366事業所で29位、従業者数は1.8万人で21位です。"
+    }
+  ]
+}

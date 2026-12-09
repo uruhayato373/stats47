@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "鳥取県の2023年の合計特殊出生率は1.44で、47都道府県中9位と上位です。1980年の1.93からは低くなっています。65歳以上世帯割合は2020年に50.21%で8位でした。2022年の年少人口指数は15〜64歳100人に対して22.1人で、同じく8位です。一方、2025年の高齢化率は34.77%で12位、2005年の24.1%から上がっています。高齢者の一人暮らしの割合は2020年に15.3%で35位と、順位は下位です。",
+  "faq": [
+    {
+      "question": "鳥取県の高齢化率は全国で何位？",
+      "answer": "2025年の鳥取県の高齢化率は34.77%で、47都道府県中12位です。2005年は24.1%でした。"
+    },
+    {
+      "question": "鳥取県の合計特殊出生率は全国で何位？",
+      "answer": "2023年の鳥取県の合計特殊出生率は1.44で、47都道府県中9位です。1980年は1.93でした。"
+    },
+    {
+      "question": "鳥取県の65歳以上世帯割合は全国で何位？",
+      "answer": "2020年の鳥取県の65歳以上世帯割合は50.21%で、47都道府県中8位です。1980年は33.3%でした。"
+    },
+    {
+      "question": "鳥取県の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "2020年の鳥取県の高齢者の一人暮らしの割合は15.3%で、47都道府県中35位です。1980年は6.6%でした。"
+    }
+  ]
+}

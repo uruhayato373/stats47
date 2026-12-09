@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "長野県の製造業は、事業所数が2025年に5,924事業所で47都道府県中10位と上位にあります。食料品製造業の事業所数も2024年6月1日現在で739事業所、10位です。付加価値額は2024年に2.5兆円で16位、従業者数は2025年に20.2万人で14位でした。出荷額は2024年に7.4兆円で17位です。一方、従業者1人当たりの出荷額等は2023年に3,398万円で33位となっています。",
+  "faq": [
+    {
+      "question": "長野県の製造業の出荷額は全国で何位？",
+      "answer": "長野県の製造業の出荷額は、2024年に7.4兆円で、47都道府県中17位です。1975年は1.8兆円でした。"
+    },
+    {
+      "question": "長野県の製造業の事業所数は全国で何位？",
+      "answer": "長野県の製造業の事業所数は、2025年に5,924事業所で、47都道府県中10位です。1975年は1.5万事業所でした。"
+    },
+    {
+      "question": "長野県の製造業の従業者数は全国で何位？",
+      "answer": "長野県の製造業の従業者数は、2025年に20.2万人で、47都道府県中14位です。1975年は24.7万人でした。"
+    },
+    {
+      "question": "長野県の食料品製造業は全国で何位？",
+      "answer": "長野県の食料品製造業は、2024年6月1日現在で事業所数が739事業所で10位、従業者数が2.2万人で17位です。出荷額等は6,587億円で17位でした。"
+    }
+  ]
+}

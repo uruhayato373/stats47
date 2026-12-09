@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "香川県の合計特殊出生率は2023年に1.4で、47都道府県中10位と上位です。1980年の1.82と比べると低い値です。総人口は2025年に90.7万人で38位、1975年の96.1万人から減りました。出生数は2023年に5,365人で37位、1980年は1.3万人でした。人口増減率は2024年に-9.3‰で27位、自然増減率も-9.3‰で29位です。",
+  "faq": [
+    {
+      "question": "香川県の合計特殊出生率は全国で何位？",
+      "answer": "香川県の合計特殊出生率は2023年に1.4で、47都道府県中10位です。大きい順で上位に入ります。1980年は1.82でした。"
+    },
+    {
+      "question": "香川県の総人口は全国で何位？",
+      "answer": "香川県の総人口は2025年に90.7万人で、47都道府県中38位です。1975年は96.1万人でした。"
+    },
+    {
+      "question": "香川県の出生数は何人で、全国で何位？",
+      "answer": "香川県の出生数は2023年に5,365人で、47都道府県中37位です。1980年は1.3万人でした。"
+    },
+    {
+      "question": "香川県の自然増減率は全国で何位？",
+      "answer": "香川県の自然増減率は2024年に-9.3‰で、47都道府県中29位です。2021年は-6.4‰でした。"
+    }
+  ]
+}

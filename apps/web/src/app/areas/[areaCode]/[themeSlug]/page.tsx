@@ -13,6 +13,7 @@ import {
   areaThemeDescription,
   getAreaThemeHighlights,
   loadThemeData,
+  readAreaThemeCommentary,
 } from '@/features/theme-dashboard/server';
 
 import { generateOGMetadata } from "@/lib/metadata/og-generator";
@@ -84,7 +85,11 @@ export default async function AreaThemePage({ params }: PageProps) {
 
   if (!theme || !pref) notFound();
 
-  const data = await loadAreaThemeData(theme.themeKey);
+  // 解説は読めなくても null になるだけで、ページ本体は出す (AREA-THEME-COMMENTARY-01)
+  const [data, commentary] = await Promise.all([
+    loadAreaThemeData(theme.themeKey),
+    readAreaThemeCommentary(areaCode, theme.themeKey),
+  ]);
   // テーマと県は実在するので、データが 1 件も読めないのは R2 の読み取り失敗。notFound にすると
   // ISR が「見つかりません」を保存するので投げる (CF-CPU-ISR-01)
   if (!data) throw new Error(`area theme data unavailable: ${areaCode}/${themeSlug}`);
@@ -94,6 +99,7 @@ export default async function AreaThemePage({ params }: PageProps) {
       theme={theme}
       data={data}
       areaContext={{ areaCode, areaName: pref.prefName }}
+      commentary={commentary}
     />
   );
 }

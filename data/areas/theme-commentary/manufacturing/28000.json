@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "兵庫県の製造業は、2024年の出荷額が19.5兆円で47都道府県中4位、付加価値額も6.2兆円で4位と、いずれも全国で上位です。2025年の従業者数は36.1万人で5位、事業所数は8,385事業所で7位でした。出荷額は1975年の7.4兆円から2024年の19.5兆円になっています。一方、従業者数は1975年の54.4万人から2025年は36.1万人です。従業者1人当たりの出荷額等は2023年に5,088万円で13位でした。",
+  "faq": [
+    {
+      "question": "兵庫県の製造業の出荷額は全国で何位？",
+      "answer": "2024年の兵庫県の製造業の出荷額は19.5兆円で、47都道府県中4位です。1975年は7.4兆円でした。付加価値額も2024年に6.2兆円で4位です。"
+    },
+    {
+      "question": "兵庫県の製造業の従業者数と事業所数は全国で何位？",
+      "answer": "2025年の従業者数は36.1万人で47都道府県中5位、事業所数は8,385事業所で7位です。1975年は従業者数が54.4万人、事業所数が3.1万事業所でした。"
+    },
+    {
+      "question": "兵庫県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、食料品製造業の事業所数は1,013事業所、従業者数は5.2万人で、どちらも47都道府県中4位です。出荷額等は2023年で1.8兆円、5位です。"
+    },
+    {
+      "question": "兵庫県の製造業の従業者1人当たりの出荷額等は全国で何位？",
+      "answer": "2023年の従業者1人当たりの出荷額等は5,088万円で、47都道府県中13位です。1975年は1,360万円でした。"
+    }
+  ]
+}

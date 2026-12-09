@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "秋田県の高齢化率は2025年に40.11%で、47都道府県中で最も高い1位です。2005年の26.9%から上がりました。65歳以上世帯割合も2020年に57.5%で1位です。婚姻率は2022年に人口千人あたり2.63件で最も低い47位、合計特殊出生率は2023年に1.1で44位です。15〜64歳100人に対する年少人口は2022年に17.8人で、46位となっています。",
+  "faq": [
+    {
+      "question": "秋田県の高齢化率は全国で何位？",
+      "answer": "秋田県の高齢化率は2025年に40.11%で、47都道府県中1位です。全国で最も高い水準にあります。2005年は26.9%でした。"
+    },
+    {
+      "question": "秋田県の婚姻率は全国で何位？",
+      "answer": "秋田県の婚姻率は2022年に人口千人あたり2.63件で、47都道府県中47位です。全国で最も低くなっています。1975年は人口千人あたり7.65件でした。"
+    },
+    {
+      "question": "秋田県の合計特殊出生率は全国で何位？",
+      "answer": "秋田県の合計特殊出生率は2023年に1.1で、47都道府県中44位です。1980年は1.79でした。"
+    },
+    {
+      "question": "秋田県の65歳以上の人がいる世帯の割合は全国で何位？",
+      "answer": "秋田県の65歳以上世帯割合は2020年に57.5%で、47都道府県中1位です。全国で最も高くなっています。1980年は30.01%でした。"
+    }
+  ]
+}

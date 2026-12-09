@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "茨城県の製造業は、付加価値額が2024年に4.7兆円で47都道府県中7位、従業者数が2025年に27万人で7位と上位です。出荷額は2024年に15.2兆円で8位で、1975年の3.2兆円から増えています。従業者1人当たりの出荷額等は2023年に5,406万円で9位、1975年は1,326万円でした。事業所数は2025年に5,502事業所で16位、1975年は1.2万事業所でした。",
+  "faq": [
+    {
+      "question": "茨城県の製造業の出荷額は全国で何位？",
+      "answer": "茨城県の製造業の出荷額は2024年に15.2兆円で、47都道府県中8位です。1975年は3.2兆円でした。"
+    },
+    {
+      "question": "茨城県の製造業の従業者数は全国で何位？",
+      "answer": "茨城県の製造業の従業者数は2025年に27万人で、47都道府県中7位です。1975年は24.4万人でした。"
+    },
+    {
+      "question": "茨城県の製造業の事業所数は全国で何位？",
+      "answer": "茨城県の製造業の事業所数は2025年に5,502事業所で、47都道府県中16位です。1975年は1.2万事業所でした。"
+    },
+    {
+      "question": "茨城県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、食料品製造業の事業所数は660事業所で14位、従業者数は4.4万人で9位です。出荷額等は2023年に1.7兆円で7位です。"
+    }
+  ]
+}

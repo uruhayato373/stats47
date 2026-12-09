@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "栃木県の合計特殊出生率は2023年に1.19で、47都道府県中37位です。1980年の1.86から下がりました。出生数は2023年に9,958人で21位、1980年の2.6万人から減っています。人口増減率は2024年に人口千人あたりマイナス6.6人で15位、自然増減率は人口千人あたりマイナス8.2人で19位です。総人口は2025年に186万人で19位、1975年は170万人でした。",
+  "faq": [
+    {
+      "question": "栃木県の合計特殊出生率は全国で何位？",
+      "answer": "栃木県の合計特殊出生率は2023年に1.19で、47都道府県中37位です。1980年は1.86でしたので、最初の年より低くなっています。"
+    },
+    {
+      "question": "栃木県の総人口は全国で何位？",
+      "answer": "栃木県の総人口は2025年に186万人で、47都道府県中19位です。1975年は170万人でした。"
+    },
+    {
+      "question": "栃木県の人口増減率はどのくらい？",
+      "answer": "栃木県の人口増減率は2024年に人口千人あたりマイナス6.6人で、47都道府県中15位です。2021年はマイナス6.1人でした。"
+    },
+    {
+      "question": "栃木県の若い世代の県間転入超過数は？",
+      "answer": "2025年の県間転入超過数は、15〜24歳がマイナス2,090人で23位、25〜34歳がマイナス716人で25位です。2020年はそれぞれマイナス2,377人、マイナス405人でした。"
+    }
+  ]
+}

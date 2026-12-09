@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大分県の製造業は、従業者1人当たりの出荷額等が2023年に8,547万円で、47都道府県中1位、最も高い水準です。1975年は1,378万円でした。出荷額は2024年に5.7兆円で24位、付加価値額は1.1兆円で30位です。一方、2025年の従業者数は6.6万人で35位、事業所数は1,623事業所で38位です。食料品製造業の従業者数は2024年6月1日現在で6,816人で、41位です。",
+  "faq": [
+    {
+      "question": "大分県の製造業の出荷額は全国で何位？",
+      "answer": "大分県の製造業の出荷額は2024年に5.7兆円で、47都道府県中24位です。1975年は9,319億円でした。付加価値額は2024年に1.1兆円で、30位です。"
+    },
+    {
+      "question": "大分県の製造業の従業者1人当たり出荷額は全国で何位？",
+      "answer": "大分県の従業者1人当たりの出荷額等は2023年に8,547万円で、47都道府県中1位です。最も高い水準にあります。1975年は1,378万円でした。"
+    },
+    {
+      "question": "大分県の製造業の事業所数と従業者数は全国で何位？",
+      "answer": "大分県の製造業の事業所数は2025年に1,623事業所で、47都道府県中38位です。従業者数は6.6万人で35位です。1975年は事業所数が4,170事業所、従業者数が6.8万人でした。"
+    },
+    {
+      "question": "大分県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、大分県の食料品製造業は事業所数が297事業所で36位、従業者数が6,816人で41位です。出荷額等は2023年（2024年調査・再集計参考値）で1,642億円、41位です。"
+    }
+  ]
+}

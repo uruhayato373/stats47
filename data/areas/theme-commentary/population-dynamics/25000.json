@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "滋賀県の自然増減率は2024年に-4.4‰で、47都道府県中3位(大きい順)です。人口増減率は2024年に-3.2‰で9位、合計特殊出生率は2023年に1.38で13位となっています。25〜34歳の県間転入超過数は2025年に420人で8位でした。総人口は2025年に139万人で26位で、1975年の98.6万人から増えています。出生数は2023年に9,249人で、1980年の1.6万人より少なくなっています。",
+  "faq": [
+    {
+      "question": "滋賀県の合計特殊出生率は全国で何位?",
+      "answer": "滋賀県の合計特殊出生率は2023年に1.38で、47都道府県中13位(大きい順)です。1980年は1.96でした。"
+    },
+    {
+      "question": "滋賀県の総人口は全国で何位?",
+      "answer": "滋賀県の総人口は2025年に139万人で、47都道府県中26位(大きい順)です。1975年は98.6万人でした。"
+    },
+    {
+      "question": "滋賀県の人口増減率は全国で何位?",
+      "answer": "滋賀県の人口増減率は2024年に-3.2‰で、47都道府県中9位(大きい順)です。2021年は-2.2‰でした。"
+    },
+    {
+      "question": "滋賀県の25〜34歳の県間転入超過数は全国で何位?",
+      "answer": "滋賀県の25〜34歳の県間転入超過数は2025年に420人で、47都道府県中8位(大きい順)です。2020年は115人でした。"
+    }
+  ]
+}

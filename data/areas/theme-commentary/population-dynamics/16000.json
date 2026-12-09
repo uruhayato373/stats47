@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "富山県の合計特殊出生率は2023年に1.35で、47都道府県中15位です。1980年は1.77でした。15〜24歳の県間転入超過数は2025年に-1,692人で14位です。総人口は2025年に98.2万人で37位となり、1975年の107万人から減りました。2024年の人口増減率は人口千人あたり-10、自然増減率も人口千人あたり-10で、順位はそれぞれ30位と33位です。",
+  "faq": [
+    {
+      "question": "富山県の合計特殊出生率は全国で何位？",
+      "answer": "富山県の合計特殊出生率は2023年に1.35で、47都道府県中15位です。最初に示されている1980年は1.77でした。"
+    },
+    {
+      "question": "富山県の総人口は全国で何位？",
+      "answer": "富山県の総人口は2025年に98.2万人で、47都道府県中37位です。1975年は107万人でした。"
+    },
+    {
+      "question": "富山県の出生数は何人で、全国で何位？",
+      "answer": "富山県の出生数は2023年に5,512人で、47都道府県中35位です。1980年は1.4万人でした。"
+    },
+    {
+      "question": "富山県の若い世代の県間転入超過数はどうなっている？",
+      "answer": "2025年の15〜24歳の県間転入超過数は-1,692人で14位です。25〜34歳は-879人で29位です。2020年はそれぞれ-1,595人、-442人でした。"
+    }
+  ]
+}

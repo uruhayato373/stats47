@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "高知県の製造業は、全国の中では規模が小さい側にあります。2024年の出荷額は6,487億円で47都道府県中46位、付加価値額は2,310億円で46位です。2025年の従業者数は2.3万人で46位、事業所数は1,056事業所で45位でした。事業所数は1975年の3,725事業所から減り、従業者数も1975年の4.3万人から2.3万人になっています。一方、2023年の従業者1人当たり出荷額等は2,717万円で45位ですが、1975年の807万円からは大きく上がっています。",
+  "faq": [
+    {
+      "question": "高知県の製造業の出荷額は全国で何位？",
+      "answer": "2024年の高知県の製造業の出荷額は6,487億円で、47都道府県中46位です。1975年は3,482億円でした。付加価値額は2024年に2,310億円で、同じく46位です。"
+    },
+    {
+      "question": "高知県の製造業の事業所数と従業者数は？",
+      "answer": "2025年の事業所数は1,056事業所で47都道府県中45位、従業者数は2.3万人で46位です。1975年は事業所数が3,725事業所、従業者数が4.3万人でした。"
+    },
+    {
+      "question": "高知県の製造業の従業者1人当たり出荷額等は全国で何位？",
+      "answer": "2023年の従業者1人当たり出荷額等は2,717万円で、47都道府県中45位です。1975年の807万円と比べると、金額は上がっています。"
+    },
+    {
+      "question": "高知県の食料品製造業は全国でどのくらいの規模？",
+      "answer": "2024年6月1日現在の食料品製造業は215事業所で43位、従業者数は4,981人で46位です。2023年の出荷額等は989億円で45位でした（2024年調査・再集計参考値）。"
+    }
+  ]
+}

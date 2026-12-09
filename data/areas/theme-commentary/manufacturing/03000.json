@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岩手県の製造業は、食料品製造業の事業所数と従業者数がともに47都道府県中22位で、中位の中でもやや上位に入ります。食料品製造業の出荷額等は2023年で4,430億円、25位です。製造業全体では、2024年の出荷額が3.4兆円で29位、2025年の従業者数が8.5万人で29位、2025年の事業所数が2,016事業所で33位です。付加価値額は2024年に9,891億円で34位でした。出荷額は1975年の6,251億円から2024年は3.4兆円になっています。",
+  "faq": [
+    {
+      "question": "岩手県の製造業の出荷額は全国で何位？",
+      "answer": "2024年の岩手県の製造業の出荷額は3.4兆円で、47都道府県中29位です。1975年は6,251億円でした。"
+    },
+    {
+      "question": "岩手県の製造業の従業者数と事業所数は全国で何位？",
+      "answer": "2025年の従業者数は8.5万人で47都道府県中29位、事業所数は2,016事業所で33位です。従業者数は1975年に8.8万人、事業所数は4,234事業所でした。"
+    },
+    {
+      "question": "岩手県の食料品製造業は全国でどのくらいの規模？",
+      "answer": "2024年6月1日現在、事業所数は455事業所、従業者数は1.8万人で、どちらも47都道府県中22位です。出荷額等は2023年で4,430億円、25位です。"
+    },
+    {
+      "question": "岩手県の製造業の付加価値額は全国で何位？",
+      "answer": "2024年の付加価値額は9,891億円で、47都道府県中34位です。2000年は8,854億円でした。"
+    }
+  ]
+}

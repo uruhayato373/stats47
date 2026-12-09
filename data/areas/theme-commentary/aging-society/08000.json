@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "茨城県の高齢単独世帯（一般世帯に対して）は2020年に10.63%で、47都道府県中43位と低い側です。高齢者の一人暮らしの割合は2020年に15%で39位でした。年少人口指数は2022年に15〜64歳100人に対して19.4人で34位、合計特殊出生率は2023年に1.22で33位です。高齢化率は2025年に31.13%で32位となり、2005年の19.4%から上がりました。",
+  "faq": [
+    {
+      "question": "茨城県の高齢化率は全国で何位？",
+      "answer": "茨城県の高齢化率は2025年に31.13%で、47都道府県中32位です。2005年は19.4%でした。"
+    },
+    {
+      "question": "茨城県の合計特殊出生率は全国で何位？",
+      "answer": "茨城県の合計特殊出生率は2023年に1.22で、47都道府県中33位です。1980年は1.87でした。"
+    },
+    {
+      "question": "茨城県の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "茨城県の高齢者の一人暮らしの割合は2020年に15%で、47都道府県中39位です。1980年は4.8%でした。高齢単独世帯（一般世帯に対して）は10.63%で43位です。"
+    },
+    {
+      "question": "茨城県の婚姻率は全国で何位？",
+      "answer": "茨城県の婚姻率は2022年に人口千人あたり3.58件で、47都道府県中29位です。1975年は人口千人あたり8.07件でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福岡県の製造業は、従業者数が2025年に22.8万人で全国9位、食料品製造業の事業所数が2024年6月1日現在897事業所で6位と、上位に位置します。事業所数は2025年に5,884事業所で11位、出荷額は2024年に11.5兆円で10位です。付加価値額は2024年に3兆円で13位でした。出荷額は1975年の3.5兆円から2024年の11.5兆円になりました。一方、従業者数は1975年の32.4万人から2025年は22.8万人です。",
+  "faq": [
+    {
+      "question": "福岡県の製造品出荷額は全国で何位？",
+      "answer": "福岡県の2024年の出荷額は11.5兆円で、47都道府県中10位です。1975年は3.5兆円でした。"
+    },
+    {
+      "question": "福岡県の製造業の従業者数は全国で何位？",
+      "answer": "福岡県の2025年の従業者数は22.8万人で、47都道府県中9位です。1975年は32.4万人でした。事業所数は2025年に5,884事業所で11位です。"
+    },
+    {
+      "question": "福岡県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、福岡県の食料品製造業は事業所数が897事業所で6位、従業者数が4.5万人で8位です。出荷額等は1.1兆円で10位です。"
+    },
+    {
+      "question": "福岡県の製造業の付加価値額は全国で何位？",
+      "answer": "福岡県の2024年の付加価値額は3兆円で、47都道府県中13位です。2000年は2.7兆円でした。"
+    }
+  ]
+}

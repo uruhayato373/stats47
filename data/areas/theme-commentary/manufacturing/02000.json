@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "青森県の製造業は、付加価値額が2024年に5,462億円で47都道府県中43位、出荷額が2024年に1.8兆円で42位と、いずれも下位に位置します。従業者1人当たりの出荷額等は2023年に3,094万円で42位です。2025年の事業所数は1,433事業所で41位、従業者数は5.4万人で39位です。一方、食料品製造業は2024年6月1日現在の従業者数が1.5万人で28位、事業所数が363事業所で31位と、全体より中位に近い順位です。",
+  "faq": [
+    {
+      "question": "青森県の製造業の出荷額は全国で何位？",
+      "answer": "青森県の製造業の出荷額は2024年に1.8兆円で、47都道府県中42位です。1975年は4,876億円でした。"
+    },
+    {
+      "question": "青森県の製造業の事業所数と従業者数は全国で何位？",
+      "answer": "2025年の青森県の製造業は、事業所数が1,433事業所で47都道府県中41位、従業者数が5.4万人で39位です。1975年は事業所数が4,314事業所、従業者数が6万人でした。"
+    },
+    {
+      "question": "青森県の食料品製造業は全国で何位？",
+      "answer": "青森県の食料品製造業は、2024年6月1日現在で事業所数が363事業所で31位、従業者数が1.5万人で28位です。2023年の出荷額等は4,131億円で、こちらも28位です。"
+    },
+    {
+      "question": "青森県の製造業の付加価値額は全国で何位？",
+      "answer": "青森県の製造業の付加価値額は2024年に5,462億円で、47都道府県中43位です。2000年は4,509億円でした。"
+    }
+  ]
+}

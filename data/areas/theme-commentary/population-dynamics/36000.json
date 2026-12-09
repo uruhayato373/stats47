@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "徳島県の総人口は2025年に67.5万人で、47都道府県中44位でした。1975年は80.5万人でした。出生数は2023年に3,903人で43位、2024年の人口増減率は人口千人あたり-13.6で42位、自然増減率は人口千人あたり-11.2で40位です。一方、合計特殊出生率は2023年に1.36で14位と、中位より上にあります。1980年は1.76でした。",
+  "faq": [
+    {
+      "question": "徳島県の総人口は全国で何位？",
+      "answer": "徳島県の総人口は2025年に67.5万人で、47都道府県中44位でした。1975年は80.5万人でした。"
+    },
+    {
+      "question": "徳島県の合計特殊出生率は全国で何位？",
+      "answer": "徳島県の合計特殊出生率は2023年に1.36で、47都道府県中14位です。最も高い方から数えて上位に入ります。1980年は1.76でした。"
+    },
+    {
+      "question": "徳島県の人口増減率は全国で何位？",
+      "answer": "徳島県の人口増減率は2024年に人口千人あたり-13.6で、47都道府県中42位です。2021年は人口千人あたり-10.5でした。"
+    },
+    {
+      "question": "徳島県の出生数は全国で何位？",
+      "answer": "徳島県の出生数は2023年に3,903人で、47都道府県中43位でした。1980年は1.1万人でした。"
+    }
+  ]
+}

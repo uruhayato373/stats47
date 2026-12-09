@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "香川県の製造業は、付加価値額が2024年に8,865億円で47都道府県中36位、従業者数が2025年に7.2万人で33位と、全国では中位より下に位置します。出荷額は2024年に3.4兆円で30位、事業所数は2025年に2,284事業所で30位です。一方、従業者1人当たりの出荷額等は2023年に4,301万円で22位と、中位より上です。出荷額は1975年の1.1兆円から増え、事業所数は1975年の7,220事業所から減っています。",
+  "faq": [
+    {
+      "question": "香川県の製造業の出荷額は全国で何位？",
+      "answer": "香川県の製造業の出荷額は2024年に3.4兆円で、47都道府県中30位です。1975年は1.1兆円でした。"
+    },
+    {
+      "question": "香川県の製造業の事業所数や従業者数は全国で何位？",
+      "answer": "2025年の事業所数は2,284事業所で47都道府県中30位、従業者数は7.2万人で33位です。1975年は事業所数が7,220事業所、従業者数が10.1万人でした。"
+    },
+    {
+      "question": "香川県の製造業の従業者1人当たりの出荷額等は全国で何位？",
+      "answer": "2023年の従業者1人当たりの出荷額等は4,301万円で、47都道府県中22位です。1975年は1,062万円でした。"
+    },
+    {
+      "question": "香川県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在の事業所数は452事業所で23位、従業者数は1.5万人で26位です。2023年の出荷額等は4,542億円で22位です。"
+    }
+  ]
+}

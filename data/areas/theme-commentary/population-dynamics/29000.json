@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "奈良県の2025年の総人口は127万人で、47都道府県中27位です。1975年は108万人でした。2023年の合計特殊出生率は1.21で35位と下位に入り、1980年の1.7より低くなっています。2023年の出生数は6,943人で30位で、1980年は1.6万人でした。2024年の人口増減率は-8‰で19位、自然増減率は-8.1‰で17位です。",
+  "faq": [
+    {
+      "question": "奈良県の合計特殊出生率は全国で何位？",
+      "answer": "2023年の奈良県の合計特殊出生率は1.21で、47都道府県中35位です。1980年は1.7でした。"
+    },
+    {
+      "question": "奈良県の総人口は全国で何位？",
+      "answer": "2025年の奈良県の総人口は127万人で、47都道府県中27位です。1975年は108万人でした。"
+    },
+    {
+      "question": "奈良県の出生数は全国で何位？",
+      "answer": "2023年の奈良県の出生数は6,943人で、47都道府県中30位です。1980年の出生数は1.6万人でした。"
+    },
+    {
+      "question": "奈良県の若い世代の県間転入超過数はどうなっている？",
+      "answer": "2025年の15〜24歳の県間転入超過数は-1,997人で20位、25〜34歳は-974人で32位です。2020年はそれぞれ-2,474人、-1,476人でした。"
+    }
+  ]
+}

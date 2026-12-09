@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "山梨県の2025年の総人口は77.9万人で、47都道府県中42位です。1975年は78.3万人でした。2023年の出生数は4,397人で42位、1980年は1万人でした。合計特殊出生率は2023年に1.32で20位、1980年は1.76でした。2024年の人口増減率は人口千人あたりマイナス6.3で13位、自然増減率は人口千人あたりマイナス8.6で25位です。",
+  "faq": [
+    {
+      "question": "山梨県の総人口は全国で何位？",
+      "answer": "山梨県の2025年の総人口は77.9万人で、47都道府県中42位です。最初の年である1975年は78.3万人でした。"
+    },
+    {
+      "question": "山梨県の合計特殊出生率は全国で何位？",
+      "answer": "山梨県の2023年の合計特殊出生率は1.32で、47都道府県中20位です。1980年は1.76でした。"
+    },
+    {
+      "question": "山梨県の出生数は全国で何位？",
+      "answer": "山梨県の2023年の出生数は4,397人で、47都道府県中42位です。1980年は1万人でした。"
+    },
+    {
+      "question": "山梨県の人口増減率は全国で何位？",
+      "answer": "山梨県の2024年の人口増減率は人口千人あたりマイナス6.3で、47都道府県中13位です。2021年は人口千人あたりマイナス5.7でした。"
+    }
+  ]
+}

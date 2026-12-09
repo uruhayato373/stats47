@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "新潟県の15〜24歳の県間転入超過数は2025年に-4,584人で、47都道府県中43位と下位です。人口増減率は2024年に-12.9‰で39位、自然増減率は-10.8‰で38位でした。合計特殊出生率は2023年に1.23で31位、1980年の1.88から下がっています。総人口は2025年に207万人で15位ですが、1975年の239万人より少なくなっています。",
+  "faq": [
+    {
+      "question": "新潟県の15〜24歳の県間転入超過数は全国で何位？",
+      "answer": "新潟県の15〜24歳の県間転入超過数は2025年に-4,584人で、47都道府県中43位でした。大きい順に並べると下位に入ります。2020年は-5,063人でした。"
+    },
+    {
+      "question": "新潟県の人口増減率は全国で何位？",
+      "answer": "新潟県の人口増減率は2024年に-12.9‰で、47都道府県中39位でした。2021年は-11‰でした。自然増減率は2024年に-10.8‰で38位です。"
+    },
+    {
+      "question": "新潟県の合計特殊出生率は全国で何位？",
+      "answer": "新潟県の合計特殊出生率は2023年に1.23で、47都道府県中31位でした。1980年は1.88でした。2023年の出生数は1.1万人で19位、1980年は3.3万人でした。"
+    },
+    {
+      "question": "新潟県の総人口は全国で何位？",
+      "answer": "新潟県の総人口は2025年に207万人で、47都道府県中15位でした。1975年は239万人でした。"
+    }
+  ]
+}

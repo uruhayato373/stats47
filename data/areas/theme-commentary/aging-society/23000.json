@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "愛知県は、婚姻率が2022年に人口千人あたり4.46件で47都道府県中3位と、全国で3番目に高い県です。一方、高齢化率は2025年に26.01%で45位、高齢単独世帯の割合は2020年に一般世帯の10.01%で45位と、いずれも全国で下から3番目です。65歳以上世帯割合は2020年に37.03%で44位でした。合計特殊出生率は2023年に1.29で25位です。高齢化率は2005年の17.2%から上昇しています。",
+  "faq": [
+    {
+      "question": "愛知県の高齢化率は全国で何位？",
+      "answer": "愛知県の高齢化率は2025年に26.01%で、47都道府県中45位です。全国で下から3番目の低さにあたります。2005年は17.2%でした。"
+    },
+    {
+      "question": "愛知県の婚姻率は全国で何位？",
+      "answer": "愛知県の婚姻率は2022年に人口千人あたり4.46件で、47都道府県中3位です。1975年は人口千人あたり8.81件でした。"
+    },
+    {
+      "question": "愛知県の合計特殊出生率は全国で何位？",
+      "answer": "愛知県の合計特殊出生率は2023年に1.29で、47都道府県中25位です。1980年は1.81でした。"
+    },
+    {
+      "question": "愛知県の高齢単独世帯の割合は全国で何位？",
+      "answer": "愛知県の高齢単独世帯は2020年に一般世帯の10.01%で、47都道府県中45位です。1980年は1.54%でした。"
+    }
+  ]
+}

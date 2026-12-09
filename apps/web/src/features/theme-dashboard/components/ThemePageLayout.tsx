@@ -8,7 +8,8 @@ import { hrefFor } from "@stats47/data-configs/content/href";
 import { scopeHrefsForPrefectureTheme } from '@stats47/data-configs/geo-scope';
 import { MUNICIPALITY_THEME_FOR_PREFECTURE_THEME } from '@stats47/data-configs/geo-scope/scope-theme-map';
 import { THEME_CATALOGS } from '@stats47/data-configs/theme-catalog';
-import { getRankingTitle } from '@stats47/ranking';
+import { normalizeUnitsInText } from '@stats47/data-configs/unit';
+import { getRankingTitle, type AreaThemeCommentary } from '@stats47/ranking';
 import { getSurveyTaxonomyEntries, resolveThemeSurveyTaxonomy } from '@stats47/ranking/survey';
 
 import { FaqSection } from '@/components/content/FaqSection';
@@ -51,6 +52,7 @@ import {
   generateThemePageStructuredData,
 } from '../utils';
 
+import { AreaThemeCommentarySection } from './AreaThemeCommentarySection';
 import { resolveMetricValueDisplay } from './metric-kpi';
 import { ThemeAreaHeader } from './ThemeAreaHeader';
 import { ThemeChapterLinks } from './ThemeChapterLinks';
@@ -78,6 +80,8 @@ interface Props {
    * （テーマ固有の補助ナビゲーションなど）。
    */
   toolbar?: ReactNode;
+  /** 県のページの解説 (AREA-THEME-COMMENTARY-01)。デプロイ時に監査を通ったものだけ。無ければ出さない */
+  commentary?: AreaThemeCommentary | null;
 }
 
 /**
@@ -102,6 +106,7 @@ export async function ThemePageLayout({
   areaContext,
   initialPrefecture,
   toolbar,
+  commentary,
 }: Props) {
   const pageCharts = await loadPageComponents('theme', theme.themeKey);
   // 県の値と順位は説明文 (meta description・構造化データ) にだけ使う。本文は下の指標カードの 1 か所で見せる
@@ -151,7 +156,16 @@ export async function ThemePageLayout({
           return fact ? [fact] : [];
         }),
       );
-  const faqData = buildFaqStructuredData(faqItems);
+  // 県のページの解説の Q&A は、順位の Q&A と同じ 1 つの FAQPage にまとめる (同じページに FAQPage を 2 つ置かない)。
+  // 画面と同じ文にするため、表示と同じく単位の表記をそろえる
+  const areaCommentary = areaContext ? commentary ?? null : null;
+  const faqData = buildFaqStructuredData([
+    ...(areaCommentary?.faq ?? []).map((entry) => ({
+      q: normalizeUnitsInText(entry.question),
+      a: normalizeUnitsInText(entry.answer),
+    })),
+    ...faqItems,
+  ]);
   const pageData = generateThemePageStructuredData(theme, structuredArea);
   const catalog = THEME_CATALOGS[theme.themeKey];
   const productLinks = await loadThemeProducts(theme.themeKey);
@@ -386,6 +400,15 @@ export async function ThemePageLayout({
           <Suspense fallback={null}>
             <ThemeCorrelatedMetrics themeKey={theme.themeKey} />
           </Suspense>
+
+          {/* 県のページの解説 (要約と Q&A)。47 県の比較は置かず、その県の値・順位だけを書く */}
+          {areaContext && areaCommentary && (
+            <AreaThemeCommentarySection
+              areaName={areaContext.areaName}
+              themeTitle={theme.title}
+              content={areaCommentary}
+            />
+          )}
 
           {/* 主な指標の順位の Q&A。上の構造化データ (FAQPage) と同じ内容 */}
           {faqItems.length > 0 && (

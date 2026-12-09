@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "青森県の2024年の人口増減率は人口千人あたり-16.6で、47都道府県中46位と下位です。自然増減率も人口千人あたり-13で46位でした。2021年はそれぞれ-13.5と-9.9でした。2025年の総人口は114万人で31位で、1975年の147万人より少なくなっています。2025年の15〜24歳の県間転入超過数は-3,847人で38位でした。2023年の合計特殊出生率は1.23で31位で、1980年は1.85でした。",
+  "faq": [
+    {
+      "question": "青森県の人口増減率は全国で何位？",
+      "answer": "2024年の青森県の人口増減率は人口千人あたり-16.6で、47都道府県中46位です。順位は下から2番目にあたります。2021年は人口千人あたり-13.5でした。"
+    },
+    {
+      "question": "青森県の総人口は全国で何位？",
+      "answer": "2025年の青森県の総人口は114万人で、47都道府県中31位です。1975年は147万人でした。"
+    },
+    {
+      "question": "青森県の合計特殊出生率は全国で何位？",
+      "answer": "2023年の青森県の合計特殊出生率は1.23で、47都道府県中31位です。1980年は1.85でした。出生数は2023年に5,696人で、34位でした。"
+    },
+    {
+      "question": "青森県の若い世代の県間転入超過数はどうなっている？",
+      "answer": "2025年の15〜24歳の県間転入超過数は-3,847人で、47都道府県中38位です。25〜34歳は-394人で14位でした。2020年はそれぞれ-4,130人と-222人でした。"
+    }
+  ]
+}

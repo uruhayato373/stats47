@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "和歌山県の製造業で最も順位が高いのは、従業者1人当たりの出荷額等で、2023年は5,483万円と47都道府県中8位です。1975年は2,078万円でした。一方、2025年の従業者数は5.2万人で42位、1975年の8.7万人から少なくなっています。2025年の事業所数は1,713事業所で36位、1975年は7,605事業所でした。2024年の出荷額は2.5兆円で35位、付加価値額は8,850億円で37位です。",
+  "faq": [
+    {
+      "question": "和歌山県の製造業の出荷額は全国で何位？",
+      "answer": "2024年の和歌山県の製造業の出荷額は2.5兆円で、47都道府県中35位です。1975年は1.8兆円でした。付加価値額は8,850億円で37位です。"
+    },
+    {
+      "question": "和歌山県の製造業の従業者1人当たり出荷額等は全国で何位？",
+      "answer": "2023年の従業者1人当たりの出荷額等は5,483万円で、47都道府県中8位です。1975年の2,078万円と比べると、数字が大きくなっています。"
+    },
+    {
+      "question": "和歌山県の製造業の事業所数と従業者数は？",
+      "answer": "2025年の事業所数は1,713事業所で47都道府県中36位、従業者数は5.2万人で42位です。1975年は事業所数が7,605事業所、従業者数が8.7万人でした。"
+    },
+    {
+      "question": "和歌山県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、食料品製造業の事業所数は311事業所で34位、従業者数は8,023人で39位です。出荷額等は2023年で2,085億円、37位です。"
+    }
+  ]
+}

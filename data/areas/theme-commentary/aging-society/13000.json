@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "東京都の高齢化率は2025年に22.82％で、47都道府県中47位と、最も低い水準です。2005年は18.3％でした。合計特殊出生率は2023年に0.99で47位、最も低くなっています。1980年は1.44でした。一方、高齢者の一人暮らしの割合は2020年に26.1％で1位、最も高い値です。1980年は10.5％でした。婚姻率は2022年に人口千人あたり5.36件で、全国で最も高くなっています。",
+  "faq": [
+    {
+      "question": "東京都の高齢化率は全国で何位？",
+      "answer": "東京都の高齢化率は2025年に22.82％で、47都道府県中47位、全国で最も低い値です。2005年は18.3％でした。"
+    },
+    {
+      "question": "東京都の合計特殊出生率は全国で何位？",
+      "answer": "東京都の合計特殊出生率は2023年に0.99で、47都道府県中47位、全国で最も低い値です。1980年は1.44でした。"
+    },
+    {
+      "question": "東京都の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "東京都の高齢者の一人暮らしの割合は2020年に26.1％で、47都道府県中1位、全国で最も高い値です。1980年は10.5％でした。"
+    },
+    {
+      "question": "東京都の婚姻率は全国で何位？",
+      "answer": "東京都の婚姻率は2022年に人口千人あたり5.36件で、47都道府県中1位、全国で最も高い値です。1975年は人口千人あたり9.52件でした。"
+    }
+  ]
+}

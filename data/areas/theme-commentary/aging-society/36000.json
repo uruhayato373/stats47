@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "徳島県の高齢化率は2025年に36.17%で、47都道府県中5位と高い水準です。2005年の24.4%から上がりました。高齢単独世帯は一般世帯に対して13.78%（2020年）で12位、高齢夫婦のみの世帯の割合は13.74%（2020年）で13位です。一方、婚姻率は2022年に人口千人あたり3.37件で38位でした。1975年の7.68件から下がっています。合計特殊出生率は2023年に1.36で14位です。1980年は1.76でした。",
+  "faq": [
+    {
+      "question": "徳島県の高齢化率は全国で何位？",
+      "answer": "徳島県の高齢化率は2025年に36.17%で、47都道府県中5位です。2005年は24.4%でした。高い順に並べると上位に入っています。"
+    },
+    {
+      "question": "徳島県の合計特殊出生率は全国で何位？",
+      "answer": "徳島県の合計特殊出生率は2023年に1.36で、47都道府県中14位です。1980年は1.76でした。"
+    },
+    {
+      "question": "徳島県の高齢単独世帯の割合は全国で何位？",
+      "answer": "徳島県の高齢単独世帯は、2020年に一般世帯に対して13.78%で、47都道府県中12位です。1980年は3.4%でした。"
+    },
+    {
+      "question": "徳島県の婚姻率は全国で何位？",
+      "answer": "徳島県の婚姻率は2022年に人口千人あたり3.37件で、47都道府県中38位です。1975年は人口千人あたり7.68件でした。"
+    }
+  ]
+}

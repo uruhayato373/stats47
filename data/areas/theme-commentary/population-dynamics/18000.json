@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "福井県の合計特殊出生率は2023年に1.46で、47都道府県中6位と全国でも高い水準です。1980年は1.93でした。一方、総人口は2025年に72.9万人で43位、出生数は2023年に4,563人で41位と少ない側にあります。総人口は1975年の77.4万人から72.9万人になりました。2024年の自然増減率は人口千人あたり-8.1で17位、人口増減率は人口千人あたり-7.7で18位です。",
+  "faq": [
+    {
+      "question": "福井県の合計特殊出生率は全国で何位？",
+      "answer": "福井県の合計特殊出生率は2023年に1.46で、47都道府県中6位です。大きい順で上位に入ります。1980年は1.93でした。"
+    },
+    {
+      "question": "福井県の総人口は全国で何位？",
+      "answer": "福井県の総人口は2025年に72.9万人で、47都道府県中43位です。1975年は77.4万人でした。"
+    },
+    {
+      "question": "福井県の出生数は何人で、全国で何位？",
+      "answer": "福井県の出生数は2023年に4,563人で、47都道府県中41位です。1980年は1.1万人でした。"
+    },
+    {
+      "question": "福井県の人口増減率はどのくらい？",
+      "answer": "福井県の人口増減率は2024年に人口千人あたり-7.7で、47都道府県中18位です。2021年は-8.4でした。自然増減率は2024年に-8.1で17位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "高知県の高齢単独世帯は一般世帯に対して17.8%（2020年）で、47都道府県中1位、最も高い水準です。高齢化率は2025年に37.02%で2位で、2005年の25.9%から上がっています。高齢者の一人暮らしの割合は2020年に23.1%で4位、1980年の13%から上がりました。一方、婚姻率は2022年に人口千人あたり3.24件で41位と低い側にあり、1975年の7.16件より低くなっています。",
+  "faq": [
+    {
+      "question": "高知県の高齢化率は全国で何位？",
+      "answer": "高知県の高齢化率は2025年に37.02%で、47都道府県中2位です。大きい順で上から2番目にあたります。2005年は25.9%でした。"
+    },
+    {
+      "question": "高知県の高齢単独世帯の割合は全国で何位？",
+      "answer": "高知県の高齢単独世帯は一般世帯に対して17.8%（2020年）で、47都道府県中1位、最も高い水準です。1980年は5.43%でした。"
+    },
+    {
+      "question": "高知県の合計特殊出生率は全国で何位？",
+      "answer": "高知県の合計特殊出生率は2023年に1.3で、47都道府県中24位です。1980年は1.64でした。"
+    },
+    {
+      "question": "高知県の婚姻率は全国で何位？",
+      "answer": "高知県の婚姻率は2022年に人口千人あたり3.24件で、47都道府県中41位です。1975年は人口千人あたり7.16件でした。"
+    }
+  ]
+}

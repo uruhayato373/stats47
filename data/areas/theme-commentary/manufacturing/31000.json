@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "鳥取県の製造業は、2025年の事業所数が822事業所で47都道府県中47位と、最も少ない順位です。食料品製造業の事業所数も2024年6月1日現在で159事業所と47位です。出荷額は2024年に9,174億円で45位、付加価値額は2024年に2,737億円で45位、従業者数は2025年に3.1万人で45位でした。出荷額は1975年の3,332億円から2024年の9,174億円になり、従業者数は1975年の5.1万人から2025年の3.1万人になっています。",
+  "faq": [
+    {
+      "question": "鳥取県の製造業の事業所数は全国で何位？",
+      "answer": "鳥取県の2025年の製造業の事業所数は822事業所で、47都道府県中47位です。最も少ない順位にあたります。1975年は2,638事業所でした。"
+    },
+    {
+      "question": "鳥取県の製造業の出荷額は全国で何位？",
+      "answer": "鳥取県の2024年の製造業の出荷額は9,174億円で、47都道府県中45位です。1975年は3,332億円でした。付加価値額は2024年に2,737億円で、同じく45位です。"
+    },
+    {
+      "question": "鳥取県の製造業の従業者数はどのくらい？",
+      "answer": "鳥取県の2025年の製造業の従業者数は3.1万人で、47都道府県中45位です。1975年は5.1万人でした。従業者1人当たりの出荷額等は2023年に2,791万円で44位です。"
+    },
+    {
+      "question": "鳥取県の食料品製造業は全国で何位？",
+      "answer": "鳥取県の食料品製造業は、2024年6月1日現在で事業所数が159事業所の47位、従業者数が6,789人の42位です。出荷額等は2023年に1,682億円で40位でした。"
+    }
+  ]
+}

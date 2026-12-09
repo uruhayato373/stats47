@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "群馬県の2025年の総人口は187万人で、47都道府県中18位です。1975年は176万人でした。人口増減率は2024年に-6.2‰で12位と、中位より上にあります。一方、2023年の合計特殊出生率は1.25で29位、2023年の出生数は9,950人で22位です。出生数は1980年の2.5万人から減っています。2025年の25〜34歳の県間転入超過数は-1,143人で33位で、2020年の-135人より転出が多い状態です。",
+  "faq": [
+    {
+      "question": "群馬県の総人口は全国で何位？",
+      "answer": "群馬県の2025年の総人口は187万人で、47都道府県中18位です。1975年は176万人でした。"
+    },
+    {
+      "question": "群馬県の合計特殊出生率は全国で何位？",
+      "answer": "群馬県の2023年の合計特殊出生率は1.25で、47都道府県中29位です。1980年は1.81でした。"
+    },
+    {
+      "question": "群馬県の人口増減率は全国で何位？",
+      "answer": "群馬県の2024年の人口増減率は-6.2‰で、47都道府県中12位です。2021年は-6.5‰でした。"
+    },
+    {
+      "question": "群馬県の25〜34歳の県間転入超過数は全国で何位？",
+      "answer": "群馬県の2025年の25〜34歳の県間転入超過数は-1,143人で、47都道府県中33位です。2020年は-135人でした。"
+    }
+  ]
+}

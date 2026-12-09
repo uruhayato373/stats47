@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "静岡県の製造業は、出荷額が2024年に19.8兆円で47都道府県中3位、付加価値額も2024年に6.5兆円で3位と、全国の上位に入ります。従業者数は2025年に40万人で3位、事業所数は2025年に1万事業所で5位です。出荷額は1975年の5.2兆円から2024年の19.8兆円になりました。一方、従業者1人当たりの出荷額等は2023年に4,827万円で17位でした。",
+  "faq": [
+    {
+      "question": "静岡県の製造業の出荷額は全国で何位？",
+      "answer": "静岡県の製造業の出荷額は、2024年に19.8兆円で47都道府県中3位です。1975年は5.2兆円でした。付加価値額も2024年に6.5兆円で3位です。"
+    },
+    {
+      "question": "静岡県の製造業の従業者数と事業所数は全国で何位？",
+      "answer": "静岡県の製造業の従業者数は、2025年に40万人で47都道府県中3位です。事業所数は2025年に1万事業所で5位です。1975年は従業者数が44.6万人、事業所数が3万事業所でした。"
+    },
+    {
+      "question": "静岡県の食料品製造業は全国で何位？",
+      "answer": "食料品製造業の事業所数は、2024年6月1日現在で1,107事業所、47都道府県中3位です。従業者数は4.4万人で10位です。出荷額等は2023年に1.5兆円で8位です。"
+    },
+    {
+      "question": "静岡県の製造業の従業者1人当たり出荷額等は全国で何位？",
+      "answer": "静岡県の製造業の従業者1人当たりの出荷額等は、2023年に4,827万円で47都道府県中17位です。1975年は1,157万円でした。"
+    }
+  ]
+}

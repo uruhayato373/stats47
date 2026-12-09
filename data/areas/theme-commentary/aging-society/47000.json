@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "沖縄県の合計特殊出生率は2023年に1.6で、47都道府県中1位、最も高い水準です。年少人口指数も2022年に15〜64歳100人に対して27.1人で1位です。婚姻率は2022年に人口千人あたり4.46人で3位でした。一方、高齢化率は2025年に24.5%で46位と低く、2005年の16.1%からは上がっています。高齢者の一人暮らしの割合は2020年に21.1%で6位です。",
+  "faq": [
+    {
+      "question": "沖縄県の合計特殊出生率は全国で何位？",
+      "answer": "沖縄県の合計特殊出生率は2023年に1.6で、47都道府県中1位です。最も高い水準にあります。1980年は2.38でした。"
+    },
+    {
+      "question": "沖縄県の高齢化率は全国で何位？",
+      "answer": "沖縄県の高齢化率は2025年に24.5%で、47都道府県中46位です。全国でも低いほうから2番目にあたります。2005年は16.1%でした。"
+    },
+    {
+      "question": "沖縄県の婚姻率は全国で何位？",
+      "answer": "沖縄県の婚姻率は2022年に人口千人あたり4.46人で、47都道府県中3位です。1975年は人口千人あたり8.85人でした。"
+    },
+    {
+      "question": "沖縄県の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "沖縄県の高齢者の一人暮らしの割合は2020年に21.1%で、47都道府県中6位です。1980年は13%でした。"
+    }
+  ]
+}

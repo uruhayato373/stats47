@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "千葉県の製造業は、従業者1人当たりの出荷額等が2023年に7,254万円で、47都道府県中3位と最も高い水準に近い位置にあります。食料品製造業の出荷額等は1.9兆円で4位、従業者数は5.1万人で5位です。製造業全体の出荷額は2024年に16兆円で6位となり、1975年の5.6兆円から増えています。一方、従業者数は2025年に20.9万人で12位ですが、1975年の27.5万人より少なくなっています。",
+  "faq": [
+    {
+      "question": "千葉県の製造業の出荷額は全国で何位？",
+      "answer": "千葉県の製造業の出荷額は2024年に16兆円で、47都道府県中6位です。1975年は5.6兆円でした。"
+    },
+    {
+      "question": "千葉県の製造業の従業者1人当たりの出荷額等は全国で何位？",
+      "answer": "2023年の従業者1人当たりの出荷額等は7,254万円で、47都道府県中3位です。1975年は2,019万円でした。"
+    },
+    {
+      "question": "千葉県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、食料品製造業の事業所数は797事業所で9位、従業者数は5.1万人で5位です。出荷額等は1.9兆円で4位です。"
+    },
+    {
+      "question": "千葉県の製造業の事業所数と従業者数は何位？",
+      "answer": "2025年の事業所数は5,743事業所、従業者数は20.9万人で、どちらも47都道府県中12位です。1975年は事業所数が1.2万事業所、従業者数が27.5万人でした。"
+    }
+  ]
+}

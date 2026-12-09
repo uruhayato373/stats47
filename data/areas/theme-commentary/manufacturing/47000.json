@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "沖縄県の製造業は、全国の中で規模の小さい県です。2024年の出荷額は5,166億円で47都道府県中47位、付加価値額も1,598億円で47位です。2025年の従業者数は2.3万人で47位、事業所数は958事業所で46位でした。2023年の従業者1人当たり出荷額等は2,167万円で、これも47位です。一方、食料品製造業の事業所数は295事業所で37位と、全体より順位は高めです。",
+  "faq": [
+    {
+      "question": "沖縄県の製造業の出荷額は全国で何位？",
+      "answer": "2024年の沖縄県の製造業の出荷額は5,166億円で、47都道府県中47位、最も少ない順位です。付加価値額も1,598億円で47位でした。"
+    },
+    {
+      "question": "沖縄県の製造業の事業所数と従業者数は？",
+      "answer": "2025年の沖縄県の製造業は958事業所で、47都道府県中46位です。従業者数は2.3万人で47位でした。1975年は事業所数が2,636事業所、従業者数が2.3万人でした。"
+    },
+    {
+      "question": "沖縄県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、食料品製造業の事業所数は295事業所で37位、従業者数は1.1万人で35位です。2023年の出荷額等は2,033億円で38位でした。"
+    },
+    {
+      "question": "沖縄県の製造業の従業者1人当たり出荷額等はいくら？",
+      "answer": "2023年の従業者1人当たり出荷額等は2,167万円で、47都道府県中47位です。1975年は1,541万円でした。"
+    }
+  ]
+}

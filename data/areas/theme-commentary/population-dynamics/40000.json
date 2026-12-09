@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "福岡県の2025年の総人口は508万人で、47都道府県中8位に多く、1975年の429万人から増えています。2023年の出生数は3.4万人で7位、2024年の自然増減率は人口千人あたりマイナス5.9人で6位、人口増減率は人口千人あたりマイナス2.1人で7位です。一方、2023年の合計特殊出生率は1.26で28位と中位にあり、1980年の1.74を下回っています。2025年の外国人転出者数は9.7万人で7位です。",
+  "faq": [
+    {
+      "question": "福岡県の総人口は全国で何位？",
+      "answer": "福岡県の2025年の総人口は508万人で、47都道府県中8位に多い人口です。1975年は429万人でした。"
+    },
+    {
+      "question": "福岡県の合計特殊出生率は全国で何位？",
+      "answer": "福岡県の2023年の合計特殊出生率は1.26で、47都道府県中28位です。1980年の1.74と比べると、数値は低くなっています。"
+    },
+    {
+      "question": "福岡県の出生数は全国で何位？",
+      "answer": "福岡県の2023年の出生数は3.4万人で、47都道府県中7位に多い数です。1980年は6.4万人でした。"
+    },
+    {
+      "question": "福岡県の人口増減率は全国で何位？",
+      "answer": "福岡県の2024年の人口増減率は人口千人あたりマイナス2.1人で、47都道府県中7位です。自然増減率は人口千人あたりマイナス5.9人で6位です。"
+    }
+  ]
+}

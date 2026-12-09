@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "北海道の2023年の合計特殊出生率は1.06で、47都道府県中46位と全国で2番目に低い水準です。1980年は1.64でした。2025年の25〜34歳の県間転入超過数は-2,908人で46位、15〜24歳は-4,274人で40位と、若い世代の転出が目立ちます。2024年の自然増減率は人口千人あたり-10.5で36位です。一方、2025年の総人口は498万人で9位、2023年の出生数は2.4万人で9位と上位に入ります。総人口は1975年の534万人から減りました。",
+  "faq": [
+    {
+      "question": "北海道の合計特殊出生率は全国で何位？",
+      "answer": "2023年の北海道の合計特殊出生率は1.06で、47都道府県中46位です。全国で2番目に低い水準にあたります。1980年は1.64でした。"
+    },
+    {
+      "question": "北海道の総人口は全国で何位？",
+      "answer": "2025年の北海道の総人口は498万人で、47都道府県中9位です。1975年は534万人でした。"
+    },
+    {
+      "question": "北海道の若い世代の転入超過数は全国でどのくらい？",
+      "answer": "2025年の15〜24歳の県間転入超過数は-4,274人で40位、25〜34歳は-2,908人で46位です。2020年はそれぞれ-2,986人、-356人でした。"
+    },
+    {
+      "question": "北海道の出生数は全国で何位？",
+      "answer": "2023年の北海道の出生数は2.4万人で、47都道府県中9位です。1980年は7.6万人でした。"
+    }
+  ]
+}

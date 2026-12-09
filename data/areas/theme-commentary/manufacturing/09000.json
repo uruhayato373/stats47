@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "栃木県の製造業は、出荷額が2024年に9.8兆円で47都道府県中14位、付加価値額は2024年に3兆円で15位です。従業者1人当たりの出荷額等は2023年に4,913万円で15位となっています。従業者数は2025年に19.2万人で16位、事業所数は4,713事業所で18位です。出荷額は1975年の2.3兆円から2024年の9.8兆円になり、従業者1人当たりの出荷額等も1975年の1,085万円から2023年の4,913万円になりました。一方、従業者数は1975年の21.2万人から2025年の19.2万人になっています。",
+  "faq": [
+    {
+      "question": "栃木県の製造業の出荷額は全国で何位？",
+      "answer": "栃木県の製造業の出荷額は、2024年で9.8兆円です。47都道府県中14位に当たります。1975年は2.3兆円でした。"
+    },
+    {
+      "question": "栃木県の製造業の従業者数は全国で何位？",
+      "answer": "栃木県の製造業の従業者数は、2025年で19.2万人です。47都道府県中16位です。1975年は21.2万人でした。"
+    },
+    {
+      "question": "栃木県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、食料品製造業の事業所数は420事業所で24位、従業者数は2.2万人で18位です。出荷額等は2023年（2024年調査・再集計参考値）で6,834億円、16位です。"
+    },
+    {
+      "question": "栃木県の製造業の付加価値額は全国で何位？",
+      "answer": "栃木県の製造業の付加価値額は、2024年で3兆円です。47都道府県中15位です。2000年は2.8兆円でした。"
+    }
+  ]
+}

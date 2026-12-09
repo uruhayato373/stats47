@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "岐阜県の2025年の総人口は189万人で、47都道府県中17位です。1975年は187万人でした。県間の転入超過数を見ると、2025年の25〜34歳は-1,582人で40位、15〜24歳は-3,746人で37位と、いずれも下位に位置します。2023年の合計特殊出生率は1.31で22位、1980年は1.8でした。2024年の自然増減率は人口千人あたり-8.2件で19位です。",
+  "faq": [
+    {
+      "question": "岐阜県の総人口は全国で何位？",
+      "answer": "岐阜県の2025年の総人口は189万人で、47都道府県中17位です。最初の年である1975年は187万人でした。"
+    },
+    {
+      "question": "岐阜県の合計特殊出生率は全国で何位？",
+      "answer": "岐阜県の2023年の合計特殊出生率は1.31で、47都道府県中22位です。1980年は1.8でした。"
+    },
+    {
+      "question": "岐阜県の若い世代の県間転入超過数は全国で何位？",
+      "answer": "2025年の転入超過数は、25〜34歳が-1,582人で47都道府県中40位、15〜24歳が-3,746人で37位です。2020年は25〜34歳が-1,930人、15〜24歳が-4,225人でした。"
+    },
+    {
+      "question": "岐阜県の人口増減率は全国で何位？",
+      "answer": "岐阜県の2024年の人口増減率は人口千人あたり-8.1件で、47都道府県中21位です。2021年は人口千人あたり-9件でした。"
+    }
+  ]
+}

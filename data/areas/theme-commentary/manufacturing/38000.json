@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "愛媛県の製造業で最も目立つのは、従業者1人当たりの出荷額等です。2023年は6,782万円で、47都道府県中5位と上位に入ります。1975年は1,329万円でした。一方、2024年の出荷額は5.7兆円で25位、付加価値額は1.3兆円で27位です。2025年の事業所数は2,535事業所で27位、従業者数は8.1万人で30位でした。事業所数は1975年の6,967事業所から、従業者数は1975年の12.7万人から、それぞれ2025年の値になっています。",
+  "faq": [
+    {
+      "question": "愛媛県の製造業の出荷額は全国で何位？",
+      "answer": "2024年の愛媛県の製造業の出荷額は5.7兆円で、47都道府県中25位です。1975年は1.7兆円でした。付加価値額は2024年に1.3兆円で、27位です。"
+    },
+    {
+      "question": "愛媛県の製造業の従業者1人当たり出荷額等は全国で何位？",
+      "answer": "2023年の従業者1人当たりの出荷額等は6,782万円で、47都道府県中5位です。1975年は1,329万円でした。愛媛県の製造業の中で、順位が最も高い指標です。"
+    },
+    {
+      "question": "愛媛県の製造業の事業所数と従業者数は全国で何位？",
+      "answer": "2025年の事業所数は2,535事業所で27位、従業者数は8.1万人で30位です。1975年は事業所数が6,967事業所、従業者数が12.7万人でした。"
+    },
+    {
+      "question": "愛媛県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、食料品製造業の事業所数は381事業所で28位、従業者数は1.4万人で29位です。出荷額等は2023年で3,525億円、30位です。"
+    }
+  ]
+}

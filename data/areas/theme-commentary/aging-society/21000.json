@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "岐阜県の少子高齢化を見ると、高齢者の一人暮らしの割合は2020年に14.3%で、47都道府県中43位と少ない側です。婚姻率は2022年に人口千人あたり3.35件で39位、高齢単独世帯は一般世帯に対して10.93%で38位でした。一方、高齢夫婦のみの世帯の割合は13.74%で13位と上位です。高齢化率は2025年に31.88%で27位、2005年は21%でした。合計特殊出生率は2023年に1.31で22位、1980年は1.8でした。",
+  "faq": [
+    {
+      "question": "岐阜県の高齢化率は全国で何位？",
+      "answer": "岐阜県の高齢化率は2025年に31.88%で、47都道府県中27位です。2005年は21%でした。"
+    },
+    {
+      "question": "岐阜県の合計特殊出生率は全国で何位？",
+      "answer": "岐阜県の合計特殊出生率は2023年に1.31で、47都道府県中22位です。1980年は1.8でした。"
+    },
+    {
+      "question": "岐阜県の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "岐阜県の高齢者の一人暮らしの割合は2020年に14.3%で、47都道府県中43位です。1980年は4.8%でした。"
+    },
+    {
+      "question": "岐阜県の婚姻率は全国で何位？",
+      "answer": "岐阜県の婚姻率は2022年に人口千人あたり3.35件で、47都道府県中39位です。1975年は人口千人あたり7.85件でした。"
+    }
+  ]
+}

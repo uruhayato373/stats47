@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "熊本県の製造業は、食料品製造業の事業所数が456事業所で47都道府県中21位と、比較的上位に入っています。食料品製造業の出荷額等は4,485億円で24位、従業者数は1.6万人で25位です。製造業全体の出荷額は2024年に3.7兆円で28位、付加価値額は1.3兆円で26位でした。従業者1人当たりの出荷額等は3,694万円で25位で、1975年の702万円から上がっています。事業所数は2025年に2,154事業所で31位、1975年の5,713事業所を下回っています。",
+  "faq": [
+    {
+      "question": "熊本県の製造業の出荷額は全国で何位？",
+      "answer": "熊本県の製造業の出荷額は2024年に3.7兆円で、47都道府県中28位です。1975年は6,628億円でした。付加価値額は2024年に1.3兆円で26位です。"
+    },
+    {
+      "question": "熊本県の食料品製造業の事業所数は全国で何位？",
+      "answer": "熊本県の食料品製造業の事業所数は2024年6月1日現在で456事業所あり、47都道府県中21位です。従業者数は1.6万人で25位、出荷額等は4,485億円で24位です。"
+    },
+    {
+      "question": "熊本県の製造業の事業所数と従業者数は？",
+      "answer": "2025年の熊本県の製造業は2,154事業所で31位、従業者数は9.3万人で28位です。1975年は事業所数が5,713事業所、従業者数が9.4万人でした。"
+    },
+    {
+      "question": "熊本県の製造業の従業者1人当たりの出荷額等は？",
+      "answer": "2023年の従業者1人当たりの出荷額等は3,694万円で、47都道府県中25位です。1975年は702万円でした。"
+    }
+  ]
+}

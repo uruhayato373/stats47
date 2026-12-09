@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "島根県の65歳以上世帯割合は2020年に51.82%で、47都道府県中3位（最も高い側）です。1980年の35.88%から上がりました。高齢化率は2025年に35.6%で8位、2005年の27.1%から上がっています。一方、合計特殊出生率は2023年に1.46で6位、年少人口指数も2022年に15〜64歳100人に対して22.6人で7位と、高い側に位置します。婚姻率は2022年に人口千人あたり3.29件で40位です。",
+  "faq": [
+    {
+      "question": "島根県の高齢化率は全国で何位？",
+      "answer": "島根県の高齢化率は2025年に35.6%で、47都道府県中8位です。2005年は27.1%でした。"
+    },
+    {
+      "question": "島根県の合計特殊出生率は全国で何位？",
+      "answer": "島根県の合計特殊出生率は2023年に1.46で、47都道府県中6位です。1980年は2.01でした。"
+    },
+    {
+      "question": "島根県の婚姻率は全国で何位？",
+      "answer": "島根県の婚姻率は2022年に人口千人あたり3.29件で、47都道府県中40位です。1975年は人口千人あたり6.48件でした。"
+    },
+    {
+      "question": "島根県の65歳以上の人がいる世帯の割合は全国で何位？",
+      "answer": "島根県の65歳以上世帯割合は2020年に51.82%で、47都道府県中3位です。1980年は35.88%でした。"
+    }
+  ]
+}

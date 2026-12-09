@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "population-dynamics",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "population-growth-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "births",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "movers-out",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age15to24",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "interprefecture-net-migration-age25to34",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "埼玉県の2025年の総人口は729万人で、47都道府県中5位です。1975年の482万人から増えています。2024年の人口増減率は人口千人あたり0.1人で、全国2位の高さです。2021年は人口千人あたりマイナス0.6人でした。一方、2023年の合計特殊出生率は1.14で40位と低い位置にあり、1980年の1.73を下回っています。2025年の25〜34歳の県間転入超過数は6,379人で全国3位です。",
+  "faq": [
+    {
+      "question": "埼玉県の総人口は全国で何位？",
+      "answer": "埼玉県の2025年の総人口は729万人で、47都道府県中5位です。1975年は482万人でした。人口の多さは全国でも上位に入っています。"
+    },
+    {
+      "question": "埼玉県の合計特殊出生率は全国で何位？",
+      "answer": "埼玉県の2023年の合計特殊出生率は1.14で、47都道府県中40位です。大きい順に並べると下位にあたります。1980年は1.73でした。"
+    },
+    {
+      "question": "埼玉県の人口増減率は全国で何位？",
+      "answer": "埼玉県の2024年の人口増減率は人口千人あたり0.1人で、47都道府県中2位です。最初に示す2021年はマイナス0.6人でした。"
+    },
+    {
+      "question": "埼玉県の若い世代の県間転入超過数は全国で何位？",
+      "answer": "2025年の15〜24歳の県間転入超過数は8,900人で4位、25〜34歳は6,379人で3位です。2020年は15〜24歳が8,232人、25〜34歳が6,661人でした。"
+    }
+  ]
+}

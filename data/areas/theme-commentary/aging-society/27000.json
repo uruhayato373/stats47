@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "大阪府は、婚姻率が2022年に人口千人あたり4.6件で47都道府県中2位と、最も高い水準の一つです。高齢者の一人暮らしの割合も2020年に24%で2位で、1980年の11.1%から上がりました。一方、合計特殊出生率は2023年に1.19で37位、年少人口指数は2022年に15〜64歳100人に対して18.7人で41位です。高齢化率は2025年に27.32%で43位、2005年は18.5%でした。",
+  "faq": [
+    {
+      "question": "大阪府の高齢化率は全国で何位？",
+      "answer": "大阪府の高齢化率は2025年に27.32%で、47都道府県中43位です。2005年は18.5%でした。"
+    },
+    {
+      "question": "大阪府の合計特殊出生率は全国で何位？",
+      "answer": "大阪府の合計特殊出生率は2023年に1.19で、47都道府県中37位です。1980年は1.67でした。"
+    },
+    {
+      "question": "大阪府の婚姻率は全国で何位？",
+      "answer": "大阪府の婚姻率は2022年に人口千人あたり4.6件で、47都道府県中2位です。1975年は人口千人あたり9.02件でした。"
+    },
+    {
+      "question": "大阪府の高齢者の一人暮らしの割合は全国で何位？",
+      "answer": "大阪府の高齢者の一人暮らしの割合は2020年に24%で、47都道府県中2位です。1980年は11.1%でした。"
+    }
+  ]
+}

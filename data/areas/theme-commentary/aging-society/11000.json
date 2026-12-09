@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "埼玉県の高齢単独世帯（一般世帯に対して）は2020年に10.54%で、47都道府県中44位と、割合が低い側にあります。1980年は1.08%でした。高齢化率は2025年に27.73%で41位、65歳以上世帯割合は2020年に39.3%で41位と、いずれも低い側です。合計特殊出生率は2023年に1.14で40位でした。一方、婚姻率は2022年に人口千人あたり3.93件で11位と、上位に入っています。1975年は人口千人あたり8.78件でした。",
+  "faq": [
+    {
+      "question": "埼玉県の高齢化率は全国で何位？",
+      "answer": "埼玉県の高齢化率は2025年に27.73%で、47都道府県中41位です。2005年は16.4%でした。高い順に並べると下位に近い位置です。"
+    },
+    {
+      "question": "埼玉県の合計特殊出生率は全国で何位？",
+      "answer": "埼玉県の合計特殊出生率は2023年に1.14で、47都道府県中40位です。1980年は1.73でした。"
+    },
+    {
+      "question": "埼玉県の婚姻率は全国で何位？",
+      "answer": "埼玉県の婚姻率は2022年に人口千人あたり3.93件で、47都道府県中11位です。1975年は人口千人あたり8.78件でした。"
+    },
+    {
+      "question": "埼玉県の高齢単独世帯の割合は全国で何位？",
+      "answer": "埼玉県の高齢単独世帯は、2020年に一般世帯に対して10.54%で、47都道府県中44位です。1980年は1.08%でした。割合は低い側です。"
+    }
+  ]
+}

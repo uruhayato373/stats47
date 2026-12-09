@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "秋田県の製造業は、従業者1人当たりの出荷額等が2023年に2,557万円で、47都道府県中46位と全国で最も低い水準に近い位置にあります。食料品製造業の出荷額等は2023年に1,175億円で44位、従業者数は2024年6月1日現在6,750人で43位です。製造業全体の出荷額は2024年に1.6兆円で43位、付加価値額は6,940億円で41位でした。事業所数は2025年に1,692事業所で37位、従業者数は5.8万人で38位です。",
+  "faq": [
+    {
+      "question": "秋田県の製造業の出荷額は全国で何位？",
+      "answer": "秋田県の製造業の出荷額は2024年に1.6兆円で、47都道府県中43位です。1975年は5,305億円でした。付加価値額は2024年に6,940億円で41位です。"
+    },
+    {
+      "question": "秋田県の製造業の事業所数・従業者数は全国で何位？",
+      "answer": "2025年の事業所数は1,692事業所で47都道府県中37位、従業者数は5.8万人で38位です。1975年は事業所数が4,855事業所、従業者数が7.9万人でした。"
+    },
+    {
+      "question": "秋田県の製造業の従業者1人当たりの出荷額等は全国で何位？",
+      "answer": "2023年の従業者1人当たりの出荷額等は2,557万円で、47都道府県中46位です。1975年は675万円でした。"
+    },
+    {
+      "question": "秋田県の食料品製造業は全国で何位？",
+      "answer": "2024年6月1日現在、事業所数は304事業所で35位、従業者数は6,750人で43位です。出荷額等は2023年に1,175億円で44位でした。"
+    }
+  ]
+}

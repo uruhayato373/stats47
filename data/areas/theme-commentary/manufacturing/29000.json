@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "manufacturing",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-employees",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount-per-employee",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "food-manufacturing-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-employees",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "food-manufacturing-shipment-amount",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "奈良県の製造業で順位が最も低い方に目立つのは、食料品製造業の事業所数で、2024年6月1日現在179事業所と47都道府県中46位です。出荷額は2024年に2.1兆円で40位、付加価値額も2024年に7,301億円で40位でした。事業所数は2025年に1,870事業所で35位、従業者数は2025年に6万人で37位です。事業所数は1975年の7,808事業所から、従業者数は1975年の7万人から、それぞれ2025年の値へ変わっています。",
+  "faq": [
+    {
+      "question": "奈良県の製造業の出荷額は全国で何位？",
+      "answer": "奈良県の製造業の出荷額は2024年に2.1兆円で、47都道府県中40位です。1975年は7,793億円でした。"
+    },
+    {
+      "question": "奈良県の食料品製造業の事業所数は全国で何位？",
+      "answer": "奈良県の食料品製造業の事業所数は2024年6月1日現在179事業所で、47都道府県中46位です。全国で2番目に少ない水準です。"
+    },
+    {
+      "question": "奈良県の製造業の事業所数と従業者数は全国で何位？",
+      "answer": "2025年の奈良県の製造業は、事業所数が1,870事業所で47都道府県中35位、従業者数が6万人で37位です。1975年は事業所数が7,808事業所、従業者数が7万人でした。"
+    },
+    {
+      "question": "奈良県の製造業の従業者1人当たりの出荷額等は全国で何位？",
+      "answer": "奈良県の従業者1人当たりの出荷額等は2023年に3,388万円で、47都道府県中34位です。1975年は1,111万円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "aging-society",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "young-population-index",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "大分県で全国との比較で目立つのは、高齢夫婦のみの世帯の割合です。2020年は14.56%で、47都道府県中6位と上位にあります。高齢単独世帯（一般世帯に対して）も2020年は14.3%で10位です。高齢化率は2025年に34.75%となり13位で、2005年の24.2%から上がりました。年少人口指数は2022年に15〜64歳100人に対して21.8人で10位ですが、1975年の34.8人からは下がっています。合計特殊出生率は2023年に1.39で12位です。",
+  "faq": [
+    {
+      "question": "大分県の高齢化率は全国で何位？",
+      "answer": "大分県の高齢化率は2025年に34.75%で、47都道府県中13位です。大きい順の順位なので、高い方から数えて13番目にあたります。2005年は24.2%でした。"
+    },
+    {
+      "question": "大分県の高齢夫婦のみの世帯の割合は全国で何位？",
+      "answer": "大分県の高齢夫婦のみの世帯の割合は2020年に14.56%で、47都道府県中6位です。高い方から数えて6番目で、この分野の指標では最も上位です。1985年は5.37%でした。"
+    },
+    {
+      "question": "大分県の合計特殊出生率は全国で何位？",
+      "answer": "大分県の合計特殊出生率は2023年に1.39で、47都道府県中12位です。高い方から数えて12番目にあたります。1980年は1.82でした。"
+    },
+    {
+      "question": "大分県の高齢単独世帯の割合は全国で何位？",
+      "answer": "大分県の高齢単独世帯（一般世帯に対して）の割合は2020年に14.3%で、47都道府県中10位です。1980年は3.6%でした。高齢者の一人暮らしの割合は2020年に18.9%で17位です。"
+    }
+  ]
+}
