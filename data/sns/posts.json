@@ -18436,9 +18436,9 @@
     },
     {
       "id": 668,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-07-11T09:42:27.713Z",
-      "updated_at": "2026-10-09T02:41:54.455Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -18474,7 +18474,8 @@
           "height": 1616,
           "source": ".local/r2/sns/ranking/general-hospital-bed-count-per-100k/x/stills/general-hospital-bed-count-per-100k.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 669,
@@ -19700,9 +19701,9 @@
     },
     {
       "id": 705,
-      "status": "draft",
+      "status": "deleted",
       "created_at": "2026-07-17T00:03:43.064Z",
-      "updated_at": "2026-11-07T22:50:37.869Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "single",
       "domain": "buzz-map",
@@ -19735,13 +19736,14 @@
           "width": 1080,
           "height": 1350
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 706,
-      "status": "draft",
+      "status": "deleted",
       "created_at": "2026-07-17T00:03:52.788Z",
-      "updated_at": "2026-11-07T22:50:41.748Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "single",
       "domain": "buzz-map",
@@ -19774,7 +19776,8 @@
           "width": 1080,
           "height": 1350
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 707,
@@ -24363,9 +24366,9 @@
     },
     {
       "id": 845,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.291Z",
-      "updated_at": "2026-10-11T14:31:42.010Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "theme",
@@ -24399,13 +24402,14 @@
       ],
       "material_keys": [
         "x/theme/labor-wages"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 846,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.297Z",
-      "updated_at": "2026-10-11T14:31:42.023Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "theme",
@@ -24439,13 +24443,14 @@
       ],
       "material_keys": [
         "x/theme/living-housing"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 847,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.303Z",
-      "updated_at": "2026-10-11T14:31:42.037Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "theme",
@@ -24479,13 +24484,14 @@
       ],
       "material_keys": [
         "x/theme/local-economy"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 848,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.309Z",
-      "updated_at": "2026-10-11T14:31:42.051Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "theme",
@@ -24519,13 +24525,14 @@
       ],
       "material_keys": [
         "x/theme/local-finance"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 849,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.316Z",
-      "updated_at": "2026-10-11T14:31:42.067Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "theme",
@@ -24559,13 +24566,14 @@
       ],
       "material_keys": [
         "x/theme/manufacturing"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 850,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.322Z",
-      "updated_at": "2026-10-11T14:31:42.080Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "theme",
@@ -24599,13 +24607,14 @@
       ],
       "material_keys": [
         "x/theme/occupation-salary"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 851,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.327Z",
-      "updated_at": "2026-10-11T14:31:42.093Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "theme",
@@ -24639,13 +24648,14 @@
       ],
       "material_keys": [
         "x/theme/population-dynamics"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 852,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.333Z",
-      "updated_at": "2026-10-11T14:31:42.107Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "theme",
@@ -24679,13 +24689,14 @@
       ],
       "material_keys": [
         "x/theme/ports"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 853,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.338Z",
-      "updated_at": "2026-10-11T14:31:42.119Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "theme",
@@ -24719,13 +24730,14 @@
       ],
       "material_keys": [
         "x/theme/railway"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 854,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.345Z",
-      "updated_at": "2026-10-11T14:31:42.133Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "theme",
@@ -24759,13 +24771,14 @@
       ],
       "material_keys": [
         "x/theme/real-income"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 855,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.357Z",
-      "updated_at": "2026-10-11T14:31:42.147Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "theme",
@@ -24799,13 +24812,14 @@
       ],
       "material_keys": [
         "x/theme/roads"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 856,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.363Z",
-      "updated_at": "2026-10-11T14:31:42.159Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "theme",
@@ -24839,13 +24853,14 @@
       ],
       "material_keys": [
         "x/theme/safety"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 857,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.371Z",
-      "updated_at": "2026-10-11T14:31:42.172Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "theme",
@@ -24879,7 +24894,8 @@
       ],
       "material_keys": [
         "x/theme/tourism"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 858,
@@ -25513,9 +25529,9 @@
     },
     {
       "id": 873,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.477Z",
-      "updated_at": "2026-10-11T14:31:39.877Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -25549,13 +25565,14 @@
       ],
       "material_keys": [
         "x/area/16000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 874,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.484Z",
-      "updated_at": "2026-10-11T14:31:39.891Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -25589,13 +25606,14 @@
       ],
       "material_keys": [
         "x/area/17000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 875,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.491Z",
-      "updated_at": "2026-10-11T14:31:39.904Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -25629,13 +25647,14 @@
       ],
       "material_keys": [
         "x/area/18000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 876,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.498Z",
-      "updated_at": "2026-10-11T14:31:39.916Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -25669,13 +25688,14 @@
       ],
       "material_keys": [
         "x/area/19000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 877,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.505Z",
-      "updated_at": "2026-10-11T14:31:39.929Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -25709,13 +25729,14 @@
       ],
       "material_keys": [
         "x/area/20000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 878,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.512Z",
-      "updated_at": "2026-10-11T14:31:39.941Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -25749,13 +25770,14 @@
       ],
       "material_keys": [
         "x/area/21000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 879,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.519Z",
-      "updated_at": "2026-10-11T14:31:39.954Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -25789,13 +25811,14 @@
       ],
       "material_keys": [
         "x/area/22000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 880,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.525Z",
-      "updated_at": "2026-10-11T14:31:39.967Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -25829,13 +25852,14 @@
       ],
       "material_keys": [
         "x/area/23000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 881,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.534Z",
-      "updated_at": "2026-10-11T14:31:39.980Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -25869,13 +25893,14 @@
       ],
       "material_keys": [
         "x/area/24000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 882,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.541Z",
-      "updated_at": "2026-10-11T14:31:39.992Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -25909,13 +25934,14 @@
       ],
       "material_keys": [
         "x/area/25000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 883,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.550Z",
-      "updated_at": "2026-10-11T14:31:40.006Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -25949,13 +25975,14 @@
       ],
       "material_keys": [
         "x/area/26000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 884,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.557Z",
-      "updated_at": "2026-10-11T14:31:40.018Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -25989,13 +26016,14 @@
       ],
       "material_keys": [
         "x/area/27000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 885,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.564Z",
-      "updated_at": "2026-10-11T14:31:40.031Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26029,13 +26057,14 @@
       ],
       "material_keys": [
         "x/area/28000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 886,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.573Z",
-      "updated_at": "2026-10-11T14:31:40.044Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26069,13 +26098,14 @@
       ],
       "material_keys": [
         "x/area/29000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 887,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.584Z",
-      "updated_at": "2026-10-11T14:31:40.057Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26109,13 +26139,14 @@
       ],
       "material_keys": [
         "x/area/30000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 888,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.591Z",
-      "updated_at": "2026-10-11T14:31:40.070Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26149,13 +26180,14 @@
       ],
       "material_keys": [
         "x/area/31000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 889,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.597Z",
-      "updated_at": "2026-10-11T14:31:40.084Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26189,13 +26221,14 @@
       ],
       "material_keys": [
         "x/area/32000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 890,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.604Z",
-      "updated_at": "2026-10-11T14:31:40.096Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26229,13 +26262,14 @@
       ],
       "material_keys": [
         "x/area/33000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 891,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.612Z",
-      "updated_at": "2026-10-11T14:31:40.111Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26269,13 +26303,14 @@
       ],
       "material_keys": [
         "x/area/34000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 892,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.618Z",
-      "updated_at": "2026-10-11T14:31:40.122Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26309,13 +26344,14 @@
       ],
       "material_keys": [
         "x/area/35000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 893,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.623Z",
-      "updated_at": "2026-10-11T14:31:40.133Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26349,13 +26385,14 @@
       ],
       "material_keys": [
         "x/area/36000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 894,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.629Z",
-      "updated_at": "2026-10-11T14:31:40.148Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26389,13 +26426,14 @@
       ],
       "material_keys": [
         "x/area/37000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 895,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.635Z",
-      "updated_at": "2026-10-11T14:31:40.161Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26429,13 +26467,14 @@
       ],
       "material_keys": [
         "x/area/38000"
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 896,
-      "status": "draft",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.641Z",
-      "updated_at": "2026-11-07T22:50:44.193Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26476,13 +26515,14 @@
           "width": 1200,
           "height": 630
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 897,
-      "status": "draft",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.647Z",
-      "updated_at": "2026-11-07T22:50:46.871Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26523,13 +26563,14 @@
           "width": 1200,
           "height": 630
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 898,
-      "status": "draft",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.656Z",
-      "updated_at": "2026-11-07T22:50:49.458Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26570,13 +26611,14 @@
           "width": 1200,
           "height": 630
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 899,
-      "status": "draft",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.664Z",
-      "updated_at": "2026-11-07T22:50:52.060Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26617,13 +26659,14 @@
           "width": 1200,
           "height": 630
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 900,
-      "status": "draft",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.672Z",
-      "updated_at": "2026-11-07T22:50:54.694Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26664,13 +26707,14 @@
           "width": 1200,
           "height": 630
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 901,
-      "status": "draft",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.684Z",
-      "updated_at": "2026-11-07T22:50:57.035Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26711,13 +26755,14 @@
           "width": 1200,
           "height": 630
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 902,
-      "status": "draft",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.692Z",
-      "updated_at": "2026-11-07T22:50:59.268Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26758,13 +26803,14 @@
           "width": 1200,
           "height": 630
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 903,
-      "status": "draft",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.702Z",
-      "updated_at": "2026-11-07T22:51:01.788Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26805,13 +26851,14 @@
           "width": 1200,
           "height": 630
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 904,
-      "status": "draft",
+      "status": "deleted",
       "created_at": "2026-08-30T00:12:20.707Z",
-      "updated_at": "2026-11-07T22:51:04.639Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area",
@@ -26852,7 +26899,8 @@
           "width": 1200,
           "height": 630
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 905,
@@ -28499,9 +28547,9 @@
     },
     {
       "id": 944,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.198Z",
-      "updated_at": "2026-10-09T02:41:54.455Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -28532,13 +28580,14 @@
           "height": 1616,
           "source": ".local/r2/sns/ranking/barber-beauty-salon-count-per-100k/x/stills/barber-beauty-salon-count-per-100k.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 945,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.203Z",
-      "updated_at": "2026-10-09T02:41:54.455Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -28569,13 +28618,14 @@
           "height": 1616,
           "source": ".local/r2/sns/ranking/persimmon-consumption-quantity/x/stills/persimmon-consumption-quantity.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 946,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.208Z",
-      "updated_at": "2026-10-09T02:41:54.455Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -28606,13 +28656,14 @@
           "height": 1616,
           "source": ".local/r2/sns/ranking/study-participation-rate-english/x/stills/study-participation-rate-english.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 947,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.213Z",
-      "updated_at": "2026-10-09T02:41:54.455Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -28643,13 +28694,14 @@
           "height": 1616,
           "source": ".local/r2/sns/ranking/solar-panel-housing-rate/x/stills/solar-panel-housing-rate.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 948,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.218Z",
-      "updated_at": "2026-10-12T01:28:00.677Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -28680,13 +28732,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/nurse-annual-income/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 949,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.223Z",
-      "updated_at": "2026-10-12T01:28:01.372Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -28717,13 +28770,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/drinking-out-consumption-expenditure/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 950,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.228Z",
-      "updated_at": "2026-10-12T01:43:08.766Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -28754,13 +28808,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/urban-park-area-per-person/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 951,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.233Z",
-      "updated_at": "2026-10-12T01:43:23.829Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -28791,13 +28846,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/passport-issuance-count-per-thousand/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 952,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.238Z",
-      "updated_at": "2026-10-12T01:43:38.982Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -28828,13 +28884,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/apple-consumption-quantity/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 953,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.243Z",
-      "updated_at": "2026-10-12T01:43:53.766Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -28865,13 +28922,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/single-person-household-ratio/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 954,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.248Z",
-      "updated_at": "2026-10-12T01:44:07.879Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -28902,13 +28960,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/dental-clinic-count-per-100k/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 955,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.253Z",
-      "updated_at": "2026-10-12T01:44:21.976Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -28939,13 +28998,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/residential-land-price-change-rate/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 956,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.259Z",
-      "updated_at": "2026-10-12T01:45:39.443Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -28976,13 +29036,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/black-tea-consumption-quantity/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 957,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.264Z",
-      "updated_at": "2026-10-12T01:45:52.910Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -29013,13 +29074,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/travel-participation-rate-domestic/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 958,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.269Z",
-      "updated_at": "2026-10-12T01:46:06.138Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -29050,13 +29112,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/post-office-count-per-100km2/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 959,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.274Z",
-      "updated_at": "2026-10-12T01:46:20.060Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -29087,13 +29150,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/public-bath-consumption-expenditure/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 960,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.279Z",
-      "updated_at": "2026-10-12T01:46:33.657Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -29124,13 +29188,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/average-age-of-first-marriage-wife/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 961,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.285Z",
-      "updated_at": "2026-10-12T01:46:47.770Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -29161,13 +29226,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/private-auto-insurance-penetration-rate-vehicle/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 962,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.290Z",
-      "updated_at": "2026-10-12T01:47:01.024Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -29198,13 +29264,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/grilled-eel-consumption-expenditure/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 963,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.295Z",
-      "updated_at": "2026-10-12T01:47:14.370Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -29235,13 +29302,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/certified-childcare-center-count-per-100k-0-5/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 964,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.300Z",
-      "updated_at": "2026-10-12T01:47:27.354Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -29272,13 +29340,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/annual-precipitation/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 965,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.306Z",
-      "updated_at": "2026-10-12T01:47:40.414Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -29309,13 +29378,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/care-worker-annual-income/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 966,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.311Z",
-      "updated_at": "2026-10-12T01:47:53.614Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -29346,13 +29416,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/public-phone-count-per-1000/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 967,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.317Z",
-      "updated_at": "2026-10-12T01:48:07.204Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -29383,13 +29454,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/pet-food-consumption-expenditure/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 968,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.322Z",
-      "updated_at": "2026-10-12T01:48:20.364Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -29420,13 +29492,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/final-energy-consumption-per-capita/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 969,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.327Z",
-      "updated_at": "2026-10-12T01:48:34.492Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -29457,13 +29530,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/voter-turnout-council-proportional/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 970,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.333Z",
-      "updated_at": "2026-10-12T01:48:48.016Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -29494,13 +29568,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/cleaning-shop-count-per-100k/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 971,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.339Z",
-      "updated_at": "2026-10-12T01:49:01.166Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -29531,13 +29606,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/life-expectancy-0-female/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 972,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.344Z",
-      "updated_at": "2026-10-12T01:49:14.763Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -29568,13 +29644,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/mandarin-consumption-quantity/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 973,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.350Z",
-      "updated_at": "2026-10-12T01:49:28.394Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -29605,13 +29682,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/manufacturing-shipment-amount-per-employee/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 974,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-23T07:59:56.356Z",
-      "updated_at": "2026-10-12T01:49:41.733Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -29642,7 +29720,8 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/sports-participation-rate-skiing/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 975,
@@ -33091,9 +33170,9 @@
     },
     {
       "id": 1062,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-30T08:52:20.013Z",
-      "updated_at": "2026-10-12T01:49:54.905Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -33124,13 +33203,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/spouse-income/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1063,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-30T08:52:20.047Z",
-      "updated_at": "2026-10-12T01:50:08.103Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -33161,13 +33241,14 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/roadside-station-count/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1064,
-      "status": "scheduled",
+      "status": "deleted",
       "created_at": "2026-09-30T08:52:20.056Z",
-      "updated_at": "2026-10-12T01:50:22.012Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "ranking",
@@ -33198,7 +33279,8 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/other-mushroom-consumption-quantity/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1065,
@@ -36407,7 +36489,7 @@
     },
     {
       "id": 1109,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -36416,7 +36498,7 @@
         "note": "オーナーの明示指示「この3つの型を1つずつ使って、次回のSNS投稿を画像と本文まで3本作って 感触を掴みたいので予約投稿まで」に基づく3本。既存予約後の空き枠11月1〜3日。"
       },
       "created_at": "2026-10-11T10:51:01.794Z",
-      "updated_at": "2026-10-19T00:51:56.743Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "household-receipt",
@@ -36448,11 +36530,12 @@
             "key": "sns-assets/x/1109/image-1/97c40382f2daefe854ae1a536fb619dd6a0e8ef4d8c81a859f4fdf7e3c1da3e7.png"
           }
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1110,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -36461,7 +36544,7 @@
         "note": "オーナーの明示指示「この3つの型を1つずつ使って、次回のSNS投稿を画像と本文まで3本作って 感触を掴みたいので予約投稿まで」に基づく3本。既存予約後の空き枠11月1〜3日。"
       },
       "created_at": "2026-10-11T10:51:01.858Z",
-      "updated_at": "2026-10-11T11:50:44.267Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "area-atlas",
@@ -36489,11 +36572,12 @@
           "height": 1350,
           "source": ".local/r2/sns/area-atlas/01000/x/stills/01000.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1111,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -36502,7 +36586,7 @@
         "note": "オーナーの明示指示「この3つの型を1つずつ使って、次回のSNS投稿を画像と本文まで3本作って 感触を掴みたいので予約投稿まで」に基づく3本。既存予約後の空き枠11月1〜3日。"
       },
       "created_at": "2026-10-11T10:51:01.871Z",
-      "updated_at": "2026-10-11T11:51:02.494Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "rank-routes",
@@ -36530,16 +36614,17 @@
           "height": 1350,
           "source": ".local/r2/sns/rank-routes/bread-consumption-expenditure-2014-2024-28-27-33-26/x/stills/bread-consumption-expenditure-2014-2024-28-27-33-26.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1112,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:40.377Z",
-      "updated_at": "2026-10-11T14:31:40.377Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "area-atlas",
       "content_key": "13000",
@@ -36572,7 +36657,8 @@
           "height": 1350,
           "source": ".local/r2/sns/area-atlas/13000/x/stills/13000.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1113,
@@ -36643,12 +36729,12 @@
     },
     {
       "id": 1114,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:40.410Z",
-      "updated_at": "2026-10-11T14:31:40.410Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "area-atlas",
       "content_key": "28000",
@@ -36681,7 +36767,8 @@
           "height": 1350,
           "source": ".local/r2/sns/area-atlas/28000/x/stills/28000.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1115,
@@ -38206,12 +38293,12 @@
     },
     {
       "id": 1128,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:40.643Z",
-      "updated_at": "2026-10-16T01:03:18.233Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "buzz-map",
       "content_key": "highway-network-growth",
@@ -38248,7 +38335,8 @@
             "key": "sns-assets/x/1128/image-1/11f38ff2ad37942ba8dad40f8a004029035a64087092ff675252ca06a54d7a80.png"
           }
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1129,
@@ -38299,12 +38387,12 @@
     },
     {
       "id": 1130,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:40.677Z",
-      "updated_at": "2026-10-16T01:03:19.783Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "buzz-map",
       "content_key": "migration-x-highway",
@@ -38341,7 +38429,8 @@
             "key": "sns-assets/x/1130/image-1/f29ac7c88ef968188455fc4b9f187d69809719532dcedc97850ecfa2c57a6ec6.png"
           }
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1131,
@@ -38392,12 +38481,12 @@
     },
     {
       "id": 1132,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:40.711Z",
-      "updated_at": "2026-10-16T01:03:22.641Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "buzz-map",
       "content_key": "tani-vs-sawa-place-names",
@@ -38434,7 +38523,8 @@
             "key": "sns-assets/x/1132/image-1/5f8bc648f6266b9209885f9c1ec0c76efd27706bbce4d53877a0ec58b766bd68.png"
           }
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1133,
@@ -38982,12 +39072,12 @@
     },
     {
       "id": 1139,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:40.872Z",
-      "updated_at": "2026-10-12T01:26:19.693Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "ranking",
       "content_key": "agricultural-output",
@@ -39020,7 +39110,8 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/agricultural-output/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1140,
@@ -39194,7 +39285,7 @@
     },
     {
       "id": 1142,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -39203,7 +39294,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.945Z",
-      "updated_at": "2026-10-12T01:50:35.073Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "ranking",
       "content_key": "avg-propensity-to-consume-worker-households",
@@ -39238,7 +39329,8 @@
         }
       ],
       "survey_ids": "[\"household-survey\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1143,
@@ -39327,7 +39419,7 @@
     },
     {
       "id": 1144,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -39336,7 +39428,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:40.997Z",
-      "updated_at": "2026-10-12T01:50:48.694Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "ranking",
       "content_key": "consumption-expenditure-multi-person-households-per-month",
@@ -39371,7 +39463,8 @@
         }
       ],
       "survey_ids": "[\"household-survey\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1145,
@@ -39460,7 +39553,7 @@
     },
     {
       "id": 1146,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -39469,7 +39562,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.035Z",
-      "updated_at": "2026-10-12T01:51:02.562Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "ranking",
       "content_key": "convenience-store-sales",
@@ -39504,7 +39597,8 @@
         }
       ],
       "survey_ids": "[\"commercial-dynamics-survey\"]",
-      "provenance_urls": "[\"https://www.meti.go.jp/statistics/tyo/syoudou/\"]"
+      "provenance_urls": "[\"https://www.meti.go.jp/statistics/tyo/syoudou/\"]",
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1147,
@@ -39593,7 +39687,7 @@
     },
     {
       "id": 1148,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -39602,7 +39696,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.069Z",
-      "updated_at": "2026-10-12T01:51:16.822Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "ranking",
       "content_key": "current-liabilities-balance-multi-person-households-per-household",
@@ -39637,7 +39731,8 @@
         }
       ],
       "survey_ids": "[\"national-household-survey\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1149,
@@ -39726,7 +39821,7 @@
     },
     {
       "id": 1150,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -39735,7 +39830,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.103Z",
-      "updated_at": "2026-10-12T01:51:31.324Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "ranking",
       "content_key": "day-time-population",
@@ -39770,16 +39865,17 @@
         }
       ],
       "survey_ids": "[\"census\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1151,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:41.149Z",
-      "updated_at": "2026-10-12T01:26:19.882Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "ranking",
       "content_key": "employed-outside-the-prefecture",
@@ -39812,7 +39908,8 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/employed-outside-the-prefecture/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1152,
@@ -39901,12 +39998,12 @@
     },
     {
       "id": 1153,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:41.255Z",
-      "updated_at": "2026-10-12T01:26:19.972Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "ranking",
       "content_key": "future-population-change-rate-2050",
@@ -39939,7 +40036,8 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/future-population-change-rate-2050/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1154,
@@ -40028,7 +40126,7 @@
     },
     {
       "id": 1155,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -40037,7 +40135,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.296Z",
-      "updated_at": "2026-10-12T01:51:45.824Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "ranking",
       "content_key": "general-households",
@@ -40072,16 +40170,17 @@
         }
       ],
       "survey_ids": "[\"census\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1156,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:41.361Z",
-      "updated_at": "2026-10-12T01:26:20.138Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "ranking",
       "content_key": "intellectual-crime-per-100k",
@@ -40114,7 +40213,8 @@
           "height": 1350,
           "source": ".local/r2/sns/_replacements/2026-10-12/intellectual-crime-per-100k/all47.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1157,
@@ -40203,7 +40303,7 @@
     },
     {
       "id": 1158,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -40212,7 +40312,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.408Z",
-      "updated_at": "2026-10-12T01:52:00.061Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "ranking",
       "content_key": "late-elderly-medical-expense-per-insured",
@@ -40247,7 +40347,8 @@
         }
       ],
       "survey_ids": "[\"late-elderly-medical-annual-report\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1159,
@@ -40468,7 +40569,7 @@
     },
     {
       "id": 1162,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -40477,7 +40578,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.498Z",
-      "updated_at": "2026-10-12T01:52:14.290Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "ranking",
       "content_key": "number-of-establishments-manufacturing",
@@ -40512,16 +40613,17 @@
         }
       ],
       "survey_ids": "[\"economic-census-basic\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1163,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:41.609Z",
-      "updated_at": "2026-10-11T14:35:10.949Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "ranking",
       "content_key": "pilot-annual-income",
@@ -40554,7 +40656,8 @@
           "height": 1616,
           "source": ".local/r2/sns/ranking/pilot-annual-income/x/stills/pilot-annual-income.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1164,
@@ -40728,7 +40831,7 @@
     },
     {
       "id": 1166,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -40737,7 +40840,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.685Z",
-      "updated_at": "2026-10-12T01:53:13.288Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "ranking",
       "content_key": "railway-station-count",
@@ -40772,7 +40875,8 @@
         }
       ],
       "survey_ids": "[\"mlit-ksj\"]",
-      "provenance_urls": "[\"https://nlftp.mlit.go.jp/ksj/index.html\"]"
+      "provenance_urls": "[\"https://nlftp.mlit.go.jp/ksj/index.html\"]",
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1167,
@@ -40861,7 +40965,7 @@
     },
     {
       "id": 1168,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -40870,7 +40974,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.734Z",
-      "updated_at": "2026-10-12T01:53:28.115Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "ranking",
       "content_key": "road-total-length",
@@ -40905,7 +41009,8 @@
         }
       ],
       "survey_ids": "[\"road-statistics\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1169,
@@ -41079,7 +41184,7 @@
     },
     {
       "id": 1171,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -41088,7 +41193,7 @@
         "note": "2026-10-12 オーナー指示「この44件も、既存の予約と重ならないように順番を組んで予約投稿まで進めて。予約日時もID台帳に反映して」"
       },
       "created_at": "2026-10-11T14:31:41.853Z",
-      "updated_at": "2026-10-12T01:53:42.522Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "ranking",
       "content_key": "vacant-housing-rate",
@@ -41123,7 +41228,8 @@
         }
       ],
       "survey_ids": "[\"housing-land-survey\"]",
-      "provenance_urls": "[\"https://www.stat.go.jp/data/jyutaku/2023/index.html\"]"
+      "provenance_urls": "[\"https://www.stat.go.jp/data/jyutaku/2023/index.html\"]",
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1172,
@@ -41168,12 +41274,12 @@
     },
     {
       "id": 1173,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:42.190Z",
-      "updated_at": "2026-10-19T00:51:56.743Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "household-receipt",
       "content_key": "13000-2024",
@@ -41210,16 +41316,17 @@
             "key": "sns-assets/x/1173/image-1/87ca5437769c7cc5efe7a0919614cf7f473e9bb06b9c37b10fe79564dc52699c.png"
           }
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1174,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:42.207Z",
-      "updated_at": "2026-10-19T00:51:56.743Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "household-receipt",
       "content_key": "27000-2024",
@@ -41256,16 +41363,17 @@
             "key": "sns-assets/x/1174/image-1/de5975e7150bd5984f097a6fff23cdefb33e8829bd4b9cea031ad7126b7d87f5.png"
           }
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1175,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:42.225Z",
-      "updated_at": "2026-10-19T00:51:56.743Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "household-receipt",
       "content_key": "01000-2024",
@@ -41302,16 +41410,17 @@
             "key": "sns-assets/x/1175/image-1/48487e2e4b40daa5b2be365e381b955fd0e9e2bef502a199a5230fc48aad4e14.png"
           }
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1176,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:42.241Z",
-      "updated_at": "2026-10-11T14:31:42.241Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "area-atlas",
       "content_key": "47000",
@@ -41344,16 +41453,17 @@
           "height": 1350,
           "source": ".local/r2/sns/area-atlas/47000/x/stills/47000.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1177,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:42.255Z",
-      "updated_at": "2026-10-11T14:31:42.255Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "area-atlas",
       "content_key": "40000",
@@ -41386,16 +41496,17 @@
           "height": 1350,
           "source": ".local/r2/sns/area-atlas/40000/x/stills/40000.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1178,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:42.271Z",
-      "updated_at": "2026-10-11T14:31:42.271Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "area-atlas",
       "content_key": "20000",
@@ -41428,16 +41539,17 @@
           "height": 1350,
           "source": ".local/r2/sns/area-atlas/20000/x/stills/20000.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1179,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:42.287Z",
-      "updated_at": "2026-10-11T14:31:42.287Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "rank-routes",
       "content_key": "beer-consumption-expenditure-2014-2024-04-05-02-03",
@@ -41470,16 +41582,17 @@
           "height": 1350,
           "source": ".local/r2/sns/rank-routes/beer-consumption-expenditure-2014-2024-04-05-02-03/x/stills/beer-consumption-expenditure-2014-2024-04-05-02-03.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1180,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:42.301Z",
-      "updated_at": "2026-10-11T14:31:42.301Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "rank-routes",
       "content_key": "coffee-consumption-expenditure-2014-2024-26-28-25-06",
@@ -41512,16 +41625,17 @@
           "height": 1350,
           "source": ".local/r2/sns/rank-routes/coffee-consumption-expenditure-2014-2024-26-28-25-06/x/stills/coffee-consumption-expenditure-2014-2024-26-28-25-06.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1181,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:42.317Z",
-      "updated_at": "2026-10-11T14:31:42.317Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "rank-routes",
       "content_key": "rice-consumption-expenditure-2014-2024-22-45-15-18",
@@ -41554,11 +41668,12 @@
           "height": 1350,
           "source": ".local/r2/sns/rank-routes/rice-consumption-expenditure-2014-2024-22-45-15-18/x/stills/rice-consumption-expenditure-2014-2024-22-45-15-18.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1182,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -41567,7 +41682,7 @@
         "note": "2026-10-12 オーナーがこの6本の予約投稿と予約日時の台帳反映を明示依頼。"
       },
       "created_at": "2026-10-12T00:56:34.918Z",
-      "updated_at": "2026-10-12T03:34:37.653Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "tile-change",
@@ -41603,11 +41718,12 @@
           "height": 1350,
           "source": ".local/r2/sns/tile-change/total-population-1975-2025/x/stills/total-population-1975-2025.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1183,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -41616,7 +41732,7 @@
         "note": "2026-10-12 オーナーがこの6本の予約投稿と予約日時の台帳反映を明示依頼。"
       },
       "created_at": "2026-10-12T00:56:36.420Z",
-      "updated_at": "2026-10-12T03:34:37.785Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "tile-change",
@@ -41652,11 +41768,12 @@
           "height": 1350,
           "source": ".local/r2/sns/tile-change/households-1980-2020/x/stills/households-1980-2020.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1184,
-      "status": "scheduled",
+      "status": "deleted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -41665,7 +41782,7 @@
         "note": "2026-10-12 オーナーがこの6本の予約投稿と予約日時の台帳反映を明示依頼。"
       },
       "created_at": "2026-10-12T00:56:36.679Z",
-      "updated_at": "2026-10-12T03:34:37.907Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "tile-change",
@@ -41701,7 +41818,8 @@
           "height": 1350,
           "source": ".local/r2/sns/tile-change/births-1995-2023/x/stills/births-1995-2023.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1185,
@@ -41964,12 +42082,12 @@
     },
     {
       "id": 1188,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-19T00:52:43.595Z",
-      "updated_at": "2026-10-19T03:03:02.224Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "note",
       "content_key": "a-kakei-aichi",
@@ -42034,7 +42152,8 @@
           "sha256": "acdd9abfc1444320e92261ef39a7ffbdde030365584a1f4f43d30332ce8d5c15",
           "bytes": 19562
         }
-      }
+      },
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1189,
@@ -42158,12 +42277,12 @@
     },
     {
       "id": 1190,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-19T00:52:53.157Z",
-      "updated_at": "2026-10-19T03:03:02.224Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "note",
       "content_key": "a-kakei-aomori",
@@ -42228,7 +42347,8 @@
           "sha256": "681e13bb3c2b1302d40837c2686b3e3284a380f22240541161dad319ef466d9c",
           "bytes": 19534
         }
-      }
+      },
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1191,
@@ -42352,12 +42472,12 @@
     },
     {
       "id": 1192,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-19T00:53:01.781Z",
-      "updated_at": "2026-10-19T03:03:02.224Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "domain": "note",
       "content_key": "a-kakei-hokkaido",
@@ -42422,7 +42542,8 @@
           "sha256": "35ce003854d54b891df783cf9bede28c9aa3e3156c704aea84bd063ad4bb1a21",
           "bytes": 19529
         }
-      }
+      },
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1193,
@@ -42546,12 +42667,12 @@
     },
     {
       "id": 1194,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-23T04:28:03.346Z",
-      "updated_at": "2026-11-07T22:52:16.814Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "blog",
@@ -42573,16 +42694,17 @@
           "state": "missing",
           "reason": "ローカルに無い (.local/r2/sns/blog/municipality-population-change-census-2025/x/stills/municipality-population-change-census-2025.png。.local/r2 は 7 日で消える)"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1195,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-11-05T08:48:29.897Z",
-      "updated_at": "2026-11-07T22:52:17.046Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "blog",
@@ -42595,16 +42717,17 @@
           "state": "missing",
           "reason": "台帳に素材の記録が無い"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     },
     {
       "id": 1196,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-11-05T11:39:10.991Z",
-      "updated_at": "2026-11-07T22:52:17.280Z",
+      "updated_at": "2026-12-09T14:08:58.818Z",
       "platform": "x",
       "post_type": "original",
       "domain": "blog",
@@ -42617,7 +42740,8 @@
           "state": "missing",
           "reason": "台帳に素材の記録が無い"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:08:58.814Z"
     }
   ]
 }
