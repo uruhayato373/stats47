@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "大分県で順位が低めなのは、鉄道・電車通勤・通学者数で、2020年は1.1万人と47都道府県中37位です。自家用車通勤・通学者数は2020年に36万人で32位、二人以上世帯千世帯当たりの自動車所有数量は2014年に1,598台で31位でした。自動車等関係費は2025年に32.7万円で30位です。一方、乗合バス通勤・通学者数は2020年に1.1万人で26位と中位にあります。自動車所有数量は1979年の740台から2014年の1,598台になりました。",
+  "faq": [
+    {
+      "question": "大分県の自動車所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯当たりの自動車所有数量は、2014年で1,598台、47都道府県中31位です。1979年は740台でした。"
+    },
+    {
+      "question": "大分県の鉄道・電車通勤・通学者数は全国で何位？",
+      "answer": "2020年の鉄道・電車通勤・通学者数は1.1万人で、47都道府県中37位です。2010年も1.1万人でした。"
+    },
+    {
+      "question": "大分県の乗合バス通勤・通学者数は全国で何位？",
+      "answer": "2020年の乗合バス通勤・通学者数は1.1万人で、47都道府県中26位です。2010年は1.5万人でした。"
+    },
+    {
+      "question": "大分県のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市の二人以上世帯の年間ガソリン消費量は、2025年で444.7l、47都道府県中27位です。2007年は676.54lでした。"
+    }
+  ]
+}

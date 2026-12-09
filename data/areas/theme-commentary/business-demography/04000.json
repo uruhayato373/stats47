@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "宮城県の廃業率（雇用保険適用事業所）は2024年度に4.2%で、47都道府県中4位と、最も高い側に入ります。2022年度は3.5%でした。年度内の消滅事業所数は2024年度に1,743所で12位、2022年度の1,481所から並べると増えています。一方、開業率は2024年度に3.2%で25位、2022年度は3.3%でした。年度内の新規成立事業所数は2024年度に1,348所で15位、2022年度は1,400所でした。",
+  "faq": [
+    {
+      "question": "宮城県の廃業率は全国で何位ですか？",
+      "answer": "宮城県の廃業率（雇用保険適用事業所）は2024年度に4.2%で、47都道府県中4位です。高い順に並べた順位で、2022年度の3.5%から数値が上がっています。"
+    },
+    {
+      "question": "宮城県の開業率は全国で何位ですか？",
+      "answer": "宮城県の開業率（雇用保険適用事業所）は2024年度に3.2%で、47都道府県中25位です。2022年度は3.3%でした。"
+    },
+    {
+      "question": "宮城県で1年間に消滅した事業所は何所ですか？",
+      "answer": "宮城県の年度内の消滅事業所数は2024年度に1,743所で、47都道府県中12位です。2022年度は1,481所でした。新規成立事業所数は2024年度に1,348所で15位です。"
+    },
+    {
+      "question": "宮城県の企業の数は全国で何位ですか？",
+      "answer": "宮城県の会社・個人経営の企業総数は2021年に5.6万企業等で、47都道府県中18位です。常用雇用者0〜4人の企業数は4.1万企業等で、同じく18位です。"
+    }
+  ]
+}

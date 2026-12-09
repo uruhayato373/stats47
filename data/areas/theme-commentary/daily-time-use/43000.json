@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "熊本県の男性の睡眠時間は2021年に482分で、47都道府県中15位です。女性有業者の仕事時間も297分で15位と上位にあります。一方、男性の家事時間は23分で40位、男性有業者の趣味・娯楽時間は41分で39位と下位です。女性の睡眠時間は467分で25位でした。女性の睡眠時間は1986年の459分から467分へ、男性は474分から482分へと、いずれも長くなっています。",
+  "faq": [
+    {
+      "question": "熊本県の男性の睡眠時間は全国で何位？",
+      "answer": "熊本県の男性の睡眠時間は2021年に482分で、47都道府県中15位です。1986年は474分でした。"
+    },
+    {
+      "question": "熊本県の男性の家事時間は全国で何位？",
+      "answer": "熊本県の男性の家事時間は2021年に23分で、47都道府県中40位です。1991年は25分でした。女性の家事時間は154分で20位です。"
+    },
+    {
+      "question": "熊本県の有業者の趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の熊本県は、女性有業者が26分で47都道府県中30位、男性有業者が41分で39位です。1981年は女性が17分、男性が36分でした。"
+    },
+    {
+      "question": "熊本県の有業者の仕事時間は全国で何位？",
+      "answer": "2021年の熊本県は、女性有業者の仕事時間が297分で47都道府県中15位、男性有業者が392分で21位です。1981年は女性が379分、男性が438分でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "average-relative-humidity",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "rice-harvest-volume",
+      "yearCode": "2019年"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022年度"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "annual-sunshine-duration",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "kindergarten-count-per-100k-3-5",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "room-utilization-rate",
+      "yearCode": "2024年"
+    }
+  ],
+  "summary": "新潟県は、水稲収穫量が2019年に64.6万tで47都道府県中1位、年平均相対湿度も2024年に77%で1位です。有効求人倍率は2022年度に1.75倍で3位、男性の野菜摂取量（年齢調整値）も2024年に309g/日で3位でした。一方、牛肉消費量（県庁所在市の値）は2025年に2,681gで47位、日照時間は2024年に1,629.6時間で46位と、全国の中でも低い位置にあります。",
+  "faq": [
+    {
+      "question": "新潟県の水稲収穫量は全国で何位？",
+      "answer": "新潟県の水稲（子実用）の収穫量は、2019年に64.6万tで、47都道府県中1位です。全国で最も多い水準にあります。"
+    },
+    {
+      "question": "新潟県の日照時間は全国で何位？",
+      "answer": "新潟県の2024年の日照時間は1,629.6時間で、47都道府県中46位です。全国でも日照時間が短い県の一つです。"
+    },
+    {
+      "question": "新潟県の有効求人倍率は全国で何位？",
+      "answer": "新潟県の2022年度の有効求人倍率は1.75倍で、47都道府県中3位です。全国の中でも高い水準にあります。"
+    },
+    {
+      "question": "新潟県の客室稼働率は全国で何位？",
+      "answer": "新潟県の2024年の客室稼働率は58.4%で、47都道府県中44位です。全国の中では低い位置にあります。"
+    }
+  ]
+}

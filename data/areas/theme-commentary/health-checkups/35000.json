@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "山口県の特定健診受診率は2024年度で55.59%、47都道府県中40位で、下位にあります。歯科健診受診延人員は2023年度に人口千人あたり17.2人で42位でした。2021年度は16.9人でした。特定保健指導実施率は2024年度に25.71%で36位です。女性の野菜摂取量は2024年10〜11月に1日241gで34位でした。一方、男性の野菜摂取量は1日276gで19位です。",
+  "faq": [
+    {
+      "question": "山口県の特定健診受診率は全国で何位？",
+      "answer": "山口県の特定健診受診率は2024年度で55.59%です。47都道府県中40位で、全国では下位にあたります。"
+    },
+    {
+      "question": "山口県の特定保健指導実施率は全国で何位？",
+      "answer": "山口県の特定保健指導実施率は2024年度で25.71%です。47都道府県中36位となっています。"
+    },
+    {
+      "question": "山口県の歯科健診受診延人員は増えていますか？",
+      "answer": "山口県の歯科健診受診延人員は、人口千人あたり2021年度が16.9人、2023年度が17.2人です。2023年度の順位は47都道府県中42位です。"
+    },
+    {
+      "question": "山口県の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の年齢調整後の野菜摂取量は、男性が1日276gで47都道府県中19位、女性が1日241gで34位です。"
+    }
+  ]
+}

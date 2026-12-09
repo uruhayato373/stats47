@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福岡県の情報通信業は、事業所数が2021年に3,180事業所で、47都道府県中5位です。従業者数は6.3万人、県内総生産（名目・2015年基準）は9,977億円で、どちらも5位にあたります。従業者特化係数は0.8倍で4位です。事業所数は2011年の2,660事業所から増え、従業者数も2011年の5.8万人から6.3万人になりました。一方、情報通信業の平均年収は2023年に517万円で33位、2020年の551万円より低くなっています。",
+  "faq": [
+    {
+      "question": "福岡県の情報通信業の事業所数は全国で何位？",
+      "answer": "福岡県の情報通信業の事業所数は2021年に3,180事業所で、47都道府県中5位です。2011年は2,660事業所でした。"
+    },
+    {
+      "question": "福岡県の情報通信業の従業者数と県内総生産は全国で何位？",
+      "answer": "2021年の従業者数は6.3万人、2021年度の県内総生産（名目・2015年基準）は9,977億円で、どちらも47都道府県中5位です。"
+    },
+    {
+      "question": "福岡県の情報通信業の平均年収は全国で何位？",
+      "answer": "2023年の情報通信業の平均年収は517万円で、47都道府県中33位です。2020年は551万円でした。ソフトウェア作成者は481万円で35位です。"
+    },
+    {
+      "question": "福岡県の情報通信業の従業者特化係数は全国で何位？",
+      "answer": "2021年6月1日現在の従業者特化係数は0.8倍で、47都道府県中4位です。"
+    }
+  ]
+}

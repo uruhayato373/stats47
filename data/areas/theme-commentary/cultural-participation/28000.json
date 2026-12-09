@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "兵庫県でとくに順位が高いのは、クラシック音楽鑑賞の行動者率で、2021年は4.5%、47都道府県中4位です。図書館館外貸出冊数は2020年度に2,532万冊で6位ですが、2007年度の2,788万冊より少なくなっています。美術鑑賞の行動者率は12.4%で9位、演芸・演劇・舞踊鑑賞の行動者率は6.4%で同じく9位です。一方、女性の休養・くつろぎ時間は一日あたり109分で、47都道府県中40位にとどまります。",
+  "faq": [
+    {
+      "question": "兵庫県のクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "兵庫県のクラシック音楽鑑賞の行動者率は2021年で4.5%、47都道府県中4位です。今回取り上げた文化芸術の鑑賞・制作の指標の中で、最も順位が高い項目です。"
+    },
+    {
+      "question": "兵庫県の図書館館外貸出冊数は全国で何位？",
+      "answer": "2020年度の図書館館外貸出冊数は2,532万冊で、47都道府県中6位です。2007年度は2,788万冊で、最新の値はそれより少なくなっています。"
+    },
+    {
+      "question": "兵庫県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "兵庫県の美術鑑賞の行動者率は2021年で12.4%、47都道府県中9位です。演芸・演劇・舞踊鑑賞の行動者率も6.4%で9位となっています。"
+    },
+    {
+      "question": "兵庫県の女性の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の女性の休養・くつろぎ時間は週全体の平均で一日あたり109分、47都道府県中40位です。1981年は80分でした。男性は124分で5位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-government-digital",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "prefectural-dx-online-procedure-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-dx-online-procedure-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-eltax-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-recruitment-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "茨城県の自治体DXでは、手続オンライン化率が2023年4月1日調査時点で94.12％と、47都道府県中7位です。採用試験申請利用率は2022年度に99.8％で8位、環境性能割のオンライン申請件数は2023年度に5万件で9位でした。一方、eLTAX申請利用率は2022年度に70.7％で33位にとどまります。環境性能割申告のオンライン利用率は2023年度に16.25％で27位です。",
+  "faq": [
+    {
+      "question": "茨城県の手続オンライン化率は全国で何位？",
+      "answer": "茨城県の手続オンライン化率は、2023年4月1日調査時点で94.12％です。47都道府県中7位で、上位に入っています。オンライン化済の手続数は16手続で11位です。"
+    },
+    {
+      "question": "茨城県のeLTAX申請利用率は全国で何位？",
+      "answer": "茨城県のeLTAX申請利用率は、2022年度に70.7％でした。47都道府県中33位で、順位は中位より下です。同じ年度の採用試験申請利用率は99.8％で8位です。"
+    },
+    {
+      "question": "茨城県の環境性能割のオンライン申請は全国で何位？",
+      "answer": "2023年度の環境性能割のオンライン申請件数は5万件で、47都道府県中9位です。申請総件数は30.6万件で6位です。申告のオンライン利用率は16.25％で27位でした。"
+    },
+    {
+      "question": "茨城県の人件費割合は全国で何位？",
+      "answer": "茨城県の人件費割合は、2022年度に23.79％で、47都道府県中6位です。1975年度は41.33％でした。2022年度の値は、1975年度の値より低くなっています。"
+    }
+  ]
+}

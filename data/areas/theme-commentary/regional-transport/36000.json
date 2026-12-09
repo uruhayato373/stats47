@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "徳島県の自家用車通勤・通学者数は2020年に22.3万人で、47都道府県中45位です。乗合バス通勤・通学者数は2,437人、鉄道・電車通勤・通学者数は4,723人で、どちらも45位でした。一方、二人以上世帯千世帯当たりの自動車所有数量は2014年に1,925台で9位です。1979年は840台でした。県庁所在市の自動車等関係費は2025年に年間43.5万円で12位で、2000年の33.4万円から数字が上がっています。",
+  "faq": [
+    {
+      "question": "徳島県の自動車所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯当たりの自動車所有数量は2014年に1,925台で、47都道府県中9位です。最初の年である1979年は840台でした。"
+    },
+    {
+      "question": "徳島県の鉄道・バスで通勤・通学する人の数は全国で何位？",
+      "answer": "2020年の乗合バス通勤・通学者数は2,437人、鉄道・電車通勤・通学者数は4,723人で、どちらも47都道府県中45位です。2010年はバスが3,407人、鉄道・電車が5,513人でした。"
+    },
+    {
+      "question": "徳島県の自動車等関係費は全国で何位？",
+      "answer": "県庁所在市の二人以上世帯の自動車等関係費は、2025年に年間43.5万円で47都道府県中12位です。2000年は33.4万円でした。"
+    },
+    {
+      "question": "徳島県のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市の二人以上世帯のガソリン消費量は、2025年に年間534.23lで47都道府県中16位です。2007年は550.93lでした。"
+    }
+  ]
+}

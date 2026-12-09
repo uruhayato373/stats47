@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "島根県は、女性有業者の仕事時間が2021年に322分で、47都道府県中3位(最も長い側)と上位です。一方、女性の家事時間は145分で41位、女性有業者の趣味・娯楽時間は23分で41位と、下位に入ります。男性の睡眠時間は486分で10位です。女性の仕事時間は1981年の378分から322分になり、女性の家事時間は1991年の189分から145分になりました。",
+  "faq": [
+    {
+      "question": "島根県の女性有業者の仕事時間は全国で何位?",
+      "answer": "2021年の島根県の女性有業者の仕事時間は322分で、47都道府県中3位です。1981年は378分でした。"
+    },
+    {
+      "question": "島根県の男性の睡眠時間は全国で何位?",
+      "answer": "2021年の島根県の男性の睡眠時間は486分で、47都道府県中10位です。1986年は487分でした。女性は468分で20位です。"
+    },
+    {
+      "question": "島根県の女性の家事時間は全国で何位?",
+      "answer": "2021年の島根県の女性の家事時間は145分で、47都道府県中41位です。1991年は189分でした。男性の家事時間は28分で12位です。"
+    },
+    {
+      "question": "島根県の有業者の趣味・娯楽時間は全国で何位?",
+      "answer": "2021年の島根県の趣味・娯楽時間は、女性有業者が23分で41位、男性有業者が46分で31位です。1981年は女性が14分、男性が29分でした。"
+    }
+  ]
+}

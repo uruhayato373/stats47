@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大分県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位（最も高い）です。一方、下水道処理人口普及率は2023年度に55.8%で41位、BOD汚濁負荷量は2019年度に1,130.7kg/日で43位と、順位は低い側（少ない側）です。BOD汚濁負荷量は2011年度の1,453kg/日から下がりました。公害苦情受付件数は2023年度に人口10万人当たり43件で15位です。",
+  "faq": [
+    {
+      "question": "大分県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "大分県の一般局のPM2.5環境基準達成率は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。達成局数は16局で、総測定局数も16局です。"
+    },
+    {
+      "question": "大分県の下水道処理人口普及率は全国で何位？",
+      "answer": "大分県の下水道処理人口普及率は2023年度に55.8%で、47都道府県中41位です。全国の中では低い側に位置しています。"
+    },
+    {
+      "question": "大分県の水質汚濁負荷量は全国でどのくらい？",
+      "answer": "2019年度のBOD汚濁負荷量は1,130.7kg/日で43位、COD汚濁負荷量は10,517.1kg/日で29位、SS汚濁負荷量は9,007.5kg/日で24位です。BODは2011年度の1,453kg/日から下がりました。"
+    },
+    {
+      "question": "大分県の公害苦情受付件数は全国で何位？",
+      "answer": "大分県の公害苦情受付件数は2023年度に人口10万人当たり43件で、47都道府県中15位です。1975年度は54件でした。"
+    }
+  ]
+}

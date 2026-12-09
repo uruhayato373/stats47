@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "秋田県の2024年度の開業率（雇用保険適用事業所）は2.1%で、47都道府県中47位、つまり全国で最も低い水準です。2022年度の2.3%からも下がっています。廃業率は3.9%で11位と高めの位置にあり、2022年度の3.2%から上がりました。年度内の新規成立事業所数は368所で44位、消滅事業所数は679所で37位です。新規成立は2022年度の410所から減り、消滅は581所から増えています。",
+  "faq": [
+    {
+      "question": "秋田県の開業率は全国で何位？",
+      "answer": "秋田県の2024年度の開業率（雇用保険適用事業所）は2.1%で、47都道府県中47位です。全国で最も低い値です。2022年度は2.3%でした。"
+    },
+    {
+      "question": "秋田県の廃業率は全国で何位？",
+      "answer": "秋田県の2024年度の廃業率（雇用保険適用事業所）は3.9%で、47都道府県中11位です。2022年度の3.2%から上がっています。"
+    },
+    {
+      "question": "秋田県の新規成立事業所数と消滅事業所数は？",
+      "answer": "2024年度の年度内の新規成立事業所数は368所で44位、消滅事業所数は679所で37位です。2022年度は新規成立が410所、消滅が581所でした。"
+    },
+    {
+      "question": "秋田県の企業数は全国で何位？",
+      "answer": "2021年の会社・個人経営の企業総数は2.9万企業等で、47都道府県中39位です。常用雇用者0〜4人の企業数は2.2万企業等で40位です。"
+    }
+  ]
+}

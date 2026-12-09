@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "岩手県は、女性有業者の趣味・娯楽時間が2021年に20分で47都道府県中47位と、最も短い水準です。一方、男性の家事時間は31分で1位、女性有業者の仕事時間は324分で2位と上位にあります。女性の睡眠時間は475分で6位、女性の家事時間は143分で46位です。男性有業者の趣味・娯楽時間は40分で44位でした。男性の家事時間は1991年の12分から2021年の31分になっています。",
+  "faq": [
+    {
+      "question": "岩手県の男性の家事時間は全国で何位？",
+      "answer": "2021年の岩手県の男性の家事時間は31分で、47都道府県中1位です。最も長い水準にあります。1991年は12分でした。"
+    },
+    {
+      "question": "岩手県の女性有業者の趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の岩手県の女性有業者の趣味・娯楽時間は20分で、47都道府県中47位です。最も短い水準にあります。1981年は14分でした。"
+    },
+    {
+      "question": "岩手県の女性の睡眠時間は全国で何位？",
+      "answer": "2021年の岩手県の女性の睡眠時間は475分で、47都道府県中6位です。1986年は471分でした。男性の睡眠時間は2021年に482分で15位です。"
+    },
+    {
+      "question": "岩手県の女性有業者の仕事時間は全国で何位？",
+      "answer": "2021年の岩手県の女性有業者の仕事時間は324分で、47都道府県中2位です。1981年は388分でした。男性有業者は396分で18位です。"
+    }
+  ]
+}

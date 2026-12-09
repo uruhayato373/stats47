@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "熊本県の飲食店数は、2006年に人口千人あたり4.5店で、47都道府県中41位(最も少ない側)です。1975年は3.56店でした。映像・音声・文字情報制作業は、2020年の企業売上高が249億円で16位、2021年の事業所数は158事業所、従業者数は1,462人で、いずれも18位です。洗濯・理容・美容・浴場業は、2021年の事業所数が5,016事業所で22位、従業者数が1.4万人で21位、2020年の企業売上高が500億円で22位です。",
+  "faq": [
+    {
+      "question": "熊本県の飲食店数は全国で何位？",
+      "answer": "2006年の熊本県の飲食店数は人口千人あたり4.5店で、47都道府県中41位です。順位は下位にあたります。1975年は人口千人あたり3.56店でした。"
+    },
+    {
+      "question": "熊本県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の熊本県の洗濯・理容・美容・浴場業の事業所数は5,016事業所で、47都道府県中22位です。従業者数は1.4万人で21位となっています。"
+    },
+    {
+      "question": "熊本県の映像・音声・文字情報制作業は全国で何位？",
+      "answer": "熊本県の映像・音声・文字情報制作業は、2021年の事業所数が158事業所、従業者数が1,462人で、ともに47都道府県中18位です。2020年の企業売上高は249億円で16位です。"
+    },
+    {
+      "question": "熊本県の洗濯・理容・美容・浴場業の企業売上高は全国で何位？",
+      "answer": "2020年(2021年調査)の熊本県の洗濯・理容・美容・浴場業の企業売上高は500億円で、47都道府県中22位です。企業純付加価値額は195億円で23位です。"
+    }
+  ]
+}

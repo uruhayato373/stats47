@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "佐賀県の情報通信業は、2021年の事業所数が236事業所で47都道府県中46位、県内総生産（名目・2015年基準）は2021年度で793億円と43位で、いずれも全国の下位です。従業者数は2021年に3,478人で41位でした。事業所数は2011年の231事業所から、従業者数は2011年の3,162人から、それぞれ2021年の値へと増えています。情報通信業の平均年収は2023年に499万円で37位、2020年の469万円から上がりました。",
+  "faq": [
+    {
+      "question": "佐賀県の情報通信業の事業所数は全国で何位？",
+      "answer": "佐賀県の情報通信業の事業所数は2021年に236事業所で、47都道府県中46位です。全国でも少ない側にあたります。2011年は231事業所でした。"
+    },
+    {
+      "question": "佐賀県の情報通信業の従業者数は何人で、全国何位？",
+      "answer": "2021年の佐賀県の情報通信業の従業者数は3,478人で、47都道府県中41位です。2011年の3,162人と比べると、最新の値のほうが大きくなっています。"
+    },
+    {
+      "question": "佐賀県の情報通信業の県内総生産は全国で何位？",
+      "answer": "佐賀県の情報通信業の県内総生産（名目・2015年基準）は2021年度で793億円、47都道府県中43位です。2011年度は719億円でした。"
+    },
+    {
+      "question": "佐賀県の情報通信業の平均年収はいくらで、全国何位？",
+      "answer": "佐賀県の情報通信業の平均年収は2023年に499万円で、47都道府県中37位です。2020年は469万円でした。ソフトウェア作成者の平均年収は2023年に482万円で34位です。"
+    }
+  ]
+}

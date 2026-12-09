@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "熊本県の知的障害者援護施設は、2011年に人口100万人あたり18.8所で全国5位でした。1975年は5.2所でした。施設の定員数は人口10万人あたり83.3人、在所者数は86.1人で、どちらも6位です。精神及び行動の障害の入院受療率は人口10万人あたり314人で5位です。身体障害者手帳の交付数は2023年度に人口千人あたり46.5人で12位でした。ハローワークでの障害者就職率は2024年度に45.5%で、28位です。",
+  "faq": [
+    {
+      "question": "熊本県の知的障害者援護施設数は全国で何位？",
+      "answer": "2011年の熊本県の知的障害者援護施設数は、人口100万人あたり18.8所で、47都道府県中5位です。1975年は5.2所でした。"
+    },
+    {
+      "question": "熊本県の精神及び行動の障害の入院受療率は全国で何位？",
+      "answer": "2023年度の熊本県の入院受療率は人口10万人あたり314人で、47都道府県中5位です。外来は人口10万人あたり230人で19位です。"
+    },
+    {
+      "question": "熊本県の身体障害者手帳の交付数は全国で何位？",
+      "answer": "2023年度の熊本県の身体障害者手帳交付数は人口千人あたり46.5人で、47都道府県中12位です。1975年度は28.6人でした。"
+    },
+    {
+      "question": "熊本県の障害者就職率は全国で何位？",
+      "answer": "2024年度の熊本県の障害者就職率（ハローワーク）は45.5%で、47都道府県中28位です。2019年度は51.8%でした。"
+    }
+  ]
+}

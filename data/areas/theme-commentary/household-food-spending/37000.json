@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "香川県で目立つのはパンの購入量で、2025年は45,248gと47都道府県中4位です。2007年の44,906gからわずかに増えました。一方、米の支出額は2025年に3.4万円で44位と低く、2000年の3.1万円から小幅な増加です。菓子類の支出額は11.7万円で13位、2000年の7.5万円より増えました。食料費は112万円で17位、エンゲル係数は30%で26位です。",
+  "faq": [
+    {
+      "question": "香川県のパンの購入量は全国で何位？",
+      "answer": "2025年の香川県のパンの購入量は45,248gで、47都道府県中4位です。2007年は44,906gでした。"
+    },
+    {
+      "question": "香川県の米の支出額は全国で何位？",
+      "answer": "2025年の香川県の米の支出額は3.4万円で、47都道府県中44位です。2000年は3.1万円でした。全国でも低い水準にあります。"
+    },
+    {
+      "question": "香川県の食料費とエンゲル係数は全国で何位？",
+      "answer": "2025年の香川県の食料費は112万円で47都道府県中17位です。エンゲル係数は30%で26位です。食料費は2000年の88.7万円から増えました。"
+    },
+    {
+      "question": "香川県の菓子類の支出額は全国で何位？",
+      "answer": "2025年の香川県の菓子類の支出額は11.7万円で、47都道府県中13位です。2000年の7.5万円と比べて増えています。"
+    }
+  ]
+}

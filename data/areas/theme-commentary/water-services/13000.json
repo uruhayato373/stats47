@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "東京都の水道管路の更新率は0.98%で、47都道府県中1位(最も高い)です。年度内に更新した水道管路延長も292.04kmで2位でした。一方、水道管路の総延長は29,882.16kmで4位、法定耐用年数を経過した水道管路延長は6,987.87kmで8位です。経年化率は23.38%で33位です。上水道給水人口比率は2023年度に101.6%で1位となり、2012年度の100.7%から2023年度の101.6%へと変わっています。",
+  "faq": [
+    {
+      "question": "東京都の水道管路の更新率は全国で何位？",
+      "answer": "2024年度(2025年3月31日末)の東京都の水道管路の更新率は0.98%で、47都道府県中1位です。順位は最も高い側にあたります。年度内に更新した水道管路延長は292.04kmで2位でした。"
+    },
+    {
+      "question": "東京都の水道管路の経年化率は全国で何位？",
+      "answer": "2024年度(2025年3月31日末)の東京都の水道管路の経年化率は23.38%で、47都道府県中33位です。法定耐用年数を経過した水道管路延長は6,987.87kmで8位です。"
+    },
+    {
+      "question": "東京都の水道管路の総延長はどのくらい？",
+      "answer": "2024年度(2025年3月31日末)の東京都の水道管路の総延長は29,882.16kmで、47都道府県中4位です。長さは全国の中でも上位に入っています。"
+    },
+    {
+      "question": "東京都の上水道の年間給水量は全国で何位？",
+      "answer": "2022年度の東京都の上水道年間給水量は1,550,325千m³で、47都道府県中1位(最も多い)です。2000年度は1,727,263千m³でした。"
+    }
+  ]
+}

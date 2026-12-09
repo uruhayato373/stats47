@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "average-relative-humidity",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "chicken-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "kindergarten-count-per-100k-3-5",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "healthy-life-expectancy-female",
+      "yearCode": "2022年"
+    },
+    {
+      "rankingKey": "salt-intake-female-age-adjusted",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019年"
+    },
+    {
+      "rankingKey": "total-overnight-guests-foreign",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "nature-park-area-ratio",
+      "yearCode": "2024年度"
+    }
+  ],
+  "summary": "山口県は、年平均相対湿度が2024年に77%で、47都道府県中で最も高い1位です。2025年の鶏肉への支出(県庁所在市)は24,708円で2位、2024年度の幼稚園数(3～5歳人口10万人当たり)は516園で2位、2022年の女性の健康寿命は76.43年で2位と、上位の指標が並びます。一方、2024年の外国人延べ宿泊者数は12万人泊で42位、2024年度の自然公園面積割合は7%で42位です。",
+  "faq": [
+    {
+      "question": "山口県の年平均相対湿度は全国で何位？",
+      "answer": "山口県の年平均相対湿度は2024年に77%で、47都道府県中1位です。全国で最も高い値になっています。"
+    },
+    {
+      "question": "山口県の女性の健康寿命は全国で何位？",
+      "answer": "山口県の女性の健康寿命は2022年に76.43年で、47都道府県中2位です。全国でも上位に入っています。"
+    },
+    {
+      "question": "山口県の幼稚園数は全国で何位？",
+      "answer": "山口県の幼稚園数(3～5歳人口10万人当たり)は2024年度に516園で、47都道府県中2位です。"
+    },
+    {
+      "question": "山口県の外国人延べ宿泊者数は全国で何位？",
+      "answer": "山口県の外国人延べ宿泊者数は2024年に12万人泊で、47都道府県中42位です。全国では少ないほうに入ります。"
+    }
+  ]
+}

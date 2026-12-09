@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "crude-birth-rate",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "room-utilization-rate",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "museum-count-per-million",
+      "yearCode": "2021年"
+    },
+    {
+      "rankingKey": "chinese-noodles-consumption-expenditure",
+      "yearCode": "2025年"
+    }
+  ],
+  "summary": "福岡県は、2023年の粗出生率が人口千人あたり6.65人で47都道府県中2位と高い水準です。2020年の完全失業率は4.6%で2位、2024年の客室稼働率は75%で3位、住宅地地価変動率は3.8%で3位でした。一方、2023年の持ち家比率は52.7%で45位、2024年の女性の野菜摂取量（年齢調整値）は1日227gで45位と、低い側に位置する指標もあります。",
+  "faq": [
+    {
+      "question": "福岡県の粗出生率は全国で何位？",
+      "answer": "2023年の福岡県の粗出生率は人口千人あたり6.65人で、47都道府県中2位です。全国で最も高い水準の一つです。"
+    },
+    {
+      "question": "福岡県の完全失業率は全国で何位？",
+      "answer": "2020年の福岡県の完全失業率（総数）は4.6%で、47都道府県中2位です。全国で高い側に位置しています。"
+    },
+    {
+      "question": "福岡県の持ち家比率は全国で何位？",
+      "answer": "2023年の福岡県の持ち家比率は52.7%で、47都道府県中45位です。全国で低い側に位置しています。"
+    },
+    {
+      "question": "福岡県の客室稼働率や地価変動率は全国で何位？",
+      "answer": "2024年の福岡県の客室稼働率は75%で47都道府県中3位、住宅地地価変動率は3.8%で同じく3位です。いずれも全国で高い水準です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "埼玉県の洗濯・理容・美容・浴場業は、2021年の事業所数が1.5万事業所、従業者数が5万人で、いずれも47都道府県中5位です。2020年（2021年調査）の企業純付加価値額は751億円で5位、企業売上高は1,795億円で7位と、上位に位置しています。映像・音声・文字情報制作業は、2021年の事業所数が505事業所で7位、従業者数が2,645人で9位です。一方、2006年の飲食店数は人口千人あたり4.22店で、44位にとどまります。1975年は3.45店でした。",
+  "faq": [
+    {
+      "question": "埼玉県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "埼玉県の洗濯・理容・美容・浴場業の事業所数は、2021年時点で1.5万事業所です。47都道府県中5位で、従業者数も5万人で5位となっています。"
+    },
+    {
+      "question": "埼玉県の洗濯・理容・美容・浴場業の売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の企業売上高は1,795億円で、47都道府県中7位です。同じ年の企業純付加価値額は751億円で、5位となっています。"
+    },
+    {
+      "question": "埼玉県の映像・音声・文字情報制作業は全国で何位？",
+      "answer": "2021年の事業所数は505事業所で7位、従業者数は2,645人で9位です。2020年（2021年調査）の企業売上高は201億円で、18位となっています。"
+    },
+    {
+      "question": "埼玉県の飲食店数は全国で何位？",
+      "answer": "2006年の飲食店数は人口千人あたり4.22店で、47都道府県中44位です。1975年の人口千人あたり3.45店から、2006年は4.22店になっています。"
+    }
+  ]
+}

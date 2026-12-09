@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "北海道は、可住地100km²あたりの学校数が小学校4.12校、中学校2.45校、高等学校1.19校で、いずれも47都道府県中47位、つまり最も少ない水準です。小学校は1975年度の9.09校から減っています。一方、県内大学入学割合は同県出身入学者中65.3%で4位と高く、1980年度の63.6%から上がっています。教員1人当たりの小学校児童数は11.57人で41位、1975年度は22.45人でした。",
+  "faq": [
+    {
+      "question": "北海道の小学校数は全国で何位？",
+      "answer": "北海道の可住地100km²あたりの小学校数は2024年度に4.12校で、47都道府県中47位、最も少ない順位です。1975年度は9.09校でした。"
+    },
+    {
+      "question": "北海道の県内大学入学割合は全国で何位？",
+      "answer": "2024年度の北海道の県内大学入学割合は、同県出身入学者中65.3%で、47都道府県中4位と高い水準です。1980年度は63.6%でした。"
+    },
+    {
+      "question": "北海道の図書館数は全国で何位？",
+      "answer": "2021年の北海道の図書館数は人口100万人あたり31.8館で、47都道府県中23位です。1975年は6.9館でした。"
+    },
+    {
+      "question": "北海道の教員1人当たりの小学校児童数は全国で何位？",
+      "answer": "2024年度の北海道の教員1人当たり小学校児童数は11.57人で、47都道府県中41位です。1975年度は22.45人でした。"
+    }
+  ]
+}

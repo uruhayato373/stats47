@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "青森県は、老人ホームの整備が全国で上位です。65歳以上人口10万人当たりの老人ホーム数は149.2所で3位、従事者数も2,241.2人で3位です。65歳以上人口千人あたりの定員数は52.1人、在所者数は46.6人で、どちらも5位です。一方、介護職員の平均年収は2023年に313万円で、45位と低い水準です。要支援・要介護認定者数は2024年度末で7.7万人、30位でした。",
+  "faq": [
+    {
+      "question": "青森県の老人ホーム数は全国で何位？",
+      "answer": "2023年の青森県の老人ホーム数は、65歳以上人口10万人当たり149.2所で、47都道府県中3位です。1997年は31.3所でした。"
+    },
+    {
+      "question": "青森県の介護職員の平均年収は全国で何位？",
+      "answer": "2023年の青森県の介護職員の平均年収は313万円で、47都道府県中45位です。2020年は285万円でした。"
+    },
+    {
+      "question": "青森県の要支援・要介護認定者数は何人で、全国で何位？",
+      "answer": "2024年度末（2025年3月31日）の青森県の要支援・要介護認定者数は7.7万人で、47都道府県中30位です。"
+    },
+    {
+      "question": "青森県の介護保険給付費用額はどのくらい？",
+      "answer": "2023年度の青森県の介護保険給付費用額は1,416億円で、47都道府県中26位です。2000年度は554億円でした。"
+    }
+  ]
+}

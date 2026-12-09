@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "福岡県の2024年度の開業率（雇用保険適用事業所）は4.2%で、47都道府県中6位です。年度内の新規成立事業所数は4,187所で5位、消滅事業所数は3,441所で7位でした。新規成立事業所数は2022年度の4,427所から2024年度は4,187所になり、消滅事業所数は2022年度の3,306所から3,441所になっています。廃業率は3.4%で30位、2022年度も3.4%でした。2021年の会社・個人経営の従業者総数は170万人で5位です。",
+  "faq": [
+    {
+      "question": "福岡県の開業率は全国で何位？",
+      "answer": "福岡県の2024年度の開業率（雇用保険適用事業所）は4.2%で、47都道府県中6位です。開業率は2022年度の4.5%から、2024年度は4.2%になっています。"
+    },
+    {
+      "question": "福岡県の廃業率は全国で何位？",
+      "answer": "福岡県の2024年度の廃業率（雇用保険適用事業所）は3.4%で、47都道府県中30位です。2022年度も3.4%でした。"
+    },
+    {
+      "question": "福岡県の年度内の新規成立事業所数と消滅事業所数は？",
+      "answer": "2024年度の新規成立事業所数は4,187所で47都道府県中5位、消滅事業所数は3,441所で7位です。2022年度は新規成立が4,427所、消滅が3,306所でした。"
+    },
+    {
+      "question": "福岡県の企業数や従業者数は全国で何位？",
+      "answer": "2021年の会社・個人経営の企業総数は13.1万企業等で8位、従業者総数は170万人で5位です。常用雇用者0〜4人の企業数は9.7万企業等で8位、その従業者数は24.8万人で7位です。"
+    }
+  ]
+}

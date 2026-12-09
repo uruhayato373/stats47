@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "兵庫県の水道管路の総延長は29,014.08kmで、全国47都道府県中6位（最も長い方から数えた順位）です。法定耐用年数を経過した管路の延長は8,505.33kmで同じく6位、年度内に更新した管路の延長は165.42kmで9位です。下水道処理人口普及率は94.2％（2023年度）で5位と上位です。水道管路の経年化率は29.31％で13位、更新率は0.57％で16位でした。いずれも2024年度（2025年3月31日末）の値です。",
+  "faq": [
+    {
+      "question": "兵庫県の水道管路の経年化率は全国で何位？",
+      "answer": "兵庫県の水道管路の経年化率は29.31％で、47都道府県中13位です。値が高い方から数えた順位です。2024年度（2025年3月31日末）の値です。"
+    },
+    {
+      "question": "兵庫県の水道管路の更新率は全国で何位？",
+      "answer": "兵庫県の水道管路の更新率は0.57％で、47都道府県中16位です。2024年度（2025年3月31日末）の値です。年度内に更新した管路の延長は165.42kmで、9位でした。"
+    },
+    {
+      "question": "兵庫県の下水道処理人口普及率は全国で何位？",
+      "answer": "兵庫県の下水道処理人口普及率は2023年度で94.2％です。47都道府県中5位で、値が高い方から数えて上位に入っています。"
+    },
+    {
+      "question": "兵庫県の上水道給水量はどう変わった？",
+      "answer": "兵庫県の上水道年間給水量は、2000年度の738,179千m³に対し、2022年度は640,086千m³でした。2022年度の順位は47都道府県中6位です。"
+    }
+  ]
+}

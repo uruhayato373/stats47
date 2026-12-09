@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "北海道の人材流動性・雇用環境で目立つのは、失業率と離職率です。2020年の失業率は4.2%で47都道府県中6位（最も高い側）、2022年の離職率は4.2%で7位でした。就業異動率は7.9%で13位です。一方、2022年度の有効求人倍率は1.16倍で38位、2021年度の就職率（公共職業安定所）は4.1%で39位と、低い側に位置します。失業率は1975年の2.1%から2020年に4.2%となりました。",
+  "faq": [
+    {
+      "question": "北海道の失業率は全国で何位？",
+      "answer": "北海道の2020年の失業率は4.2%で、47都道府県中6位です。高い順の並びで上位に入ります。1975年は2.1%でした。"
+    },
+    {
+      "question": "北海道の離職率は全国で何位？",
+      "answer": "北海道の2022年の離職率は4.2%で、47都道府県中7位です。最も高い側に近い順位です。1977年は3.8%でした。"
+    },
+    {
+      "question": "北海道の有効求人倍率は全国で何位？",
+      "answer": "北海道の2022年度の有効求人倍率は1.16倍で、47都道府県中38位です。低い側に位置します。1975年度は0.5倍でした。"
+    },
+    {
+      "question": "北海道のテレワーク率は全国で何位？",
+      "answer": "北海道の2022年のテレワーク率は12.3%で、47都道府県中18位です。中位より少し高い位置にあります。"
+    }
+  ]
+}

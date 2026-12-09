@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "神奈川県の有効求人倍率は2022年度で0.88倍となり、47都道府県中47位で最も低い水準です。就職率（公共職業安定所）も2021年度は2.5%で46位と下位にあります。一方、テレワーク率は2022年に30%で2位、転職率は5.1%で4位、就業異動率は9.1%で3位と上位です。転職率は1977年の3.3%から2022年は5.1%になりました。離職率は2022年に3.8%で18位でした。",
+  "faq": [
+    {
+      "question": "神奈川県の有効求人倍率は全国で何位？",
+      "answer": "神奈川県の有効求人倍率は2022年度で0.88倍で、47都道府県中47位です。順位は最も低い位置にあります。1975年度は0.71倍でした。"
+    },
+    {
+      "question": "神奈川県のテレワーク率は全国で何位？",
+      "answer": "神奈川県のテレワーク率は2022年に30%で、47都道府県中2位です。全国でも高い水準にあります。"
+    },
+    {
+      "question": "神奈川県の転職率は全国で何位？",
+      "answer": "神奈川県の転職率は2022年に5.1%で、47都道府県中4位です。1977年は3.3%で、最新の値はそれより高くなっています。"
+    },
+    {
+      "question": "神奈川県の離職率は全国で何位？",
+      "answer": "神奈川県の離職率は2022年に3.8%で、47都道府県中18位です。1977年は4.4%で、最新の値はそれより低くなっています。"
+    }
+  ]
+}

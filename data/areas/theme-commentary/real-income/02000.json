@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "青森県の消費支出（全費目）は2024年に24.6万円で、47都道府県中47位、つまり最も少ない水準です。可処分所得は2025年に44.2万円で44位、実収入（勤労者世帯・1世帯当たり月額）は2025年に53.6万円で44位でした。可処分所得は1975年の23.7万円から増えています。等価金融資産残高ジニ係数（総世帯）は2019年に0.69で4位と、金融資産の格差が全国で大きい側に位置します。平均貯蓄率は2024年に34.7%で28位でした。",
+  "faq": [
+    {
+      "question": "青森県の可処分所得は全国で何位？",
+      "answer": "青森県の可処分所得は2025年に44.2万円で、47都道府県中44位です。1975年は23.7万円でした。"
+    },
+    {
+      "question": "青森県の消費支出は全国で何位？",
+      "answer": "青森県の消費支出（全費目）は2024年に24.6万円で、47都道府県中47位です。全国で最も少ない水準です。2019年は25万円でした。"
+    },
+    {
+      "question": "青森県の平均貯蓄率は全国で何位？",
+      "answer": "青森県の平均貯蓄率は2024年に34.7%で、47都道府県中28位です。1975年は23.9%でした。"
+    },
+    {
+      "question": "青森県の実質可処分所得は全国で何位？",
+      "answer": "青森県の実質可処分所得は2024年に48.4万円で、47都道府県中39位です。2013年は38.9万円でした。家賃差引後の参考月額は2024年に47.3万円で38位です。"
+    }
+  ]
+}

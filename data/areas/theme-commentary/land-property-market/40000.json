@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "福岡県の工業地の標準価格変動率は2024年に11.6％で、47都道府県中1位です。最も高い水準にあたります。住宅地地価変動率も2024年に3.8％で3位で、1976年の1.6％から上がっています。住宅地の取引価格標本数は2025年中に1,244件で10位、公示価格中央値（100〜300㎡未満）は2025年1月1日時点で73,700円/m²の11位です。一方、住民1人あたり固定資産税は2022年度に6.8万円で29位と、中位にとどまります。",
+  "faq": [
+    {
+      "question": "福岡県の工業地の地価変動率は全国で何位？",
+      "answer": "福岡県の標準価格変動率（工業地）は2024年に11.6％で、47都道府県中1位です。最も高い水準にあります。1976年は0.2％でした。"
+    },
+    {
+      "question": "福岡県の住宅地の地価変動率は全国で何位？",
+      "answer": "福岡県の住宅地地価変動率は2024年に3.8％で、47都道府県中3位です。1976年は1.6％でした。"
+    },
+    {
+      "question": "福岡県の住宅地の公示価格は全国で何位？",
+      "answer": "福岡県の住宅地の公示価格中央値（100〜300㎡未満）は、2025年1月1日時点で73,700円/m²です。47都道府県中11位です。"
+    },
+    {
+      "question": "福岡県の民営家賃は全国で何位？",
+      "answer": "福岡県の民営家賃（3.3㎡あたり月額）は2024年に4,839円で、47都道府県中12位です。1975年は1,420円でした。"
+    }
+  ]
+}

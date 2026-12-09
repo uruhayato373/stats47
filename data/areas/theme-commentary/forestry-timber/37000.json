@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "香川県の森林・林業・木材産業は、全国の中で規模が小さい指標が目立ちます。すぎの素材生産量は2024年（確報）で2千m³、47都道府県中46位で、最も少ない側です。森林面積は2019年に87,077haで45位、林道延長は2022年度に465kmで45位、素材生産量は2024年（確報）に14千m³で45位でした。一方、ひのきの素材生産量は4千m³で35位です。森林面積は1980年の89,761haから2019年の87,077haになりました。",
+  "faq": [
+    {
+      "question": "香川県の素材生産量は全国で何位？",
+      "answer": "香川県の素材生産量は2024年（確報）で14千m³で、47都道府県中45位です。最も少ない側に位置しています。すぎは2千m³で46位、ひのきは4千m³で35位です。"
+    },
+    {
+      "question": "香川県の森林面積は全国で何位？",
+      "answer": "香川県の森林面積は2019年に87,077haで、47都道府県中45位です。1980年は89,761haでした。林野面積割合は2019年に46.4%で38位です。"
+    },
+    {
+      "question": "香川県の林道延長はどのくらい？",
+      "answer": "香川県の林道延長は2022年度に465kmで、47都道府県中45位です。1980年度は383kmでした。"
+    },
+    {
+      "question": "香川県の製材工場数と製材品出荷量は全国で何位？",
+      "answer": "香川県の製材工場数（7.5kW以上）は2024年（確報）で24工場、47都道府県中43位です。製材品出荷量は18千m³で39位です。"
+    }
+  ]
+}

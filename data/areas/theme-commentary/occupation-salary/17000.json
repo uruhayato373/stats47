@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "石川県の医師の年収は2023年に935万円で、47都道府県中47位となり、最も低い水準です。2020年は1,781万円でした。大学教授は862万円で41位、大学准教授は767万円で38位と、下位に並びます。一方、ソフトウェア作成者は551万円で11位、介護職員は382万円で14位と、上位に入っています。看護師は493万円で29位です。",
+  "faq": [
+    {
+      "question": "石川県の医師の年収は全国で何位？",
+      "answer": "石川県の医師の年収は2023年に935万円で、47都道府県中47位です。順位では最も低くなっています。2020年は1,781万円でした。"
+    },
+    {
+      "question": "石川県のソフトウェア作成者の年収は全国で何位？",
+      "answer": "石川県のソフトウェア作成者の年収は2023年に551万円で、47都道府県中11位です。2020年は483万円でした。"
+    },
+    {
+      "question": "石川県の介護職員の年収は全国で何位？",
+      "answer": "石川県の介護職員の年収は2023年に382万円で、47都道府県中14位です。2020年の361万円から、2023年は382万円になりました。"
+    },
+    {
+      "question": "石川県の大学教授の年収は全国で何位？",
+      "answer": "石川県の大学教授の年収は2023年に862万円で、47都道府県中41位です。2020年は915万円でした。大学准教授は767万円で38位です。"
+    }
+  ]
+}

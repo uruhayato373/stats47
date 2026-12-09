@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "神奈川県の家庭乗用車の最終エネルギー消費量は2023年度（暫定値）で37,589.95TJあり、47都道府県中2位です。産業部門は448,043.58TJ、業務他部門は119,021.65TJでいずれも3位、家庭部門は112,445.03TJで4位となっています。一方、太陽光発電機のある住宅率は2023年に3.1%で、40位です。1人当たり最終エネルギー消費量は2022年度に88.83GJで36位でした。",
+  "faq": [
+    {
+      "question": "神奈川県の最終エネルギー消費量は全国で何位？",
+      "answer": "神奈川県の最終エネルギー消費量は2022年度に818,321TJで、47都道府県中4位です。2007年度は1,012,129TJでした。"
+    },
+    {
+      "question": "神奈川県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度は88.83GJで、47都道府県中36位です。2007年度は113.57GJでした。人口が多い県ですが、1人当たりでは順位が下がります。"
+    },
+    {
+      "question": "神奈川県の電力需要量は全国で何位？",
+      "answer": "2023年度の電力需要量は46,168,289MWhで、47都道府県中4位です。2016年度は48,480,470MWhでした。"
+    },
+    {
+      "question": "神奈川県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "2023年の太陽光発電機のある住宅率は3.1%で、47都道府県中40位です。順位は下位にあたります。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "青森県の県庁所在市の貯蓄現在高は2025年に1,194万円で、47都道府県中46位です。有価証券の現在高も113万円で46位となっています。二人以上世帯1世帯当たりの金融資産残高は2019年に841万円で、こちらも46位でした。一方、負債現在高は2025年に593万円で28位、勤労者世帯の平均貯蓄率は2024年に34.7%で28位と、中位に位置します。貯蓄現在高は2002年の831万円から2025年の1,194万円になりました。",
+  "faq": [
+    {
+      "question": "青森県の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は2025年に1,194万円で、47都道府県中46位です。2002年は831万円でした。"
+    },
+    {
+      "question": "青森県の負債現在高は全国で何位？",
+      "answer": "県庁所在市の負債現在高は2025年に593万円で、47都道府県中28位です。住宅・土地のための負債は552万円で26位です。2002年の負債現在高は478万円でした。"
+    },
+    {
+      "question": "青森県の平均貯蓄率は全国で何位？",
+      "answer": "勤労者世帯の平均貯蓄率は2024年に34.7%で、47都道府県中28位です。1975年は23.9%でした。"
+    },
+    {
+      "question": "青森県の金融資産残高は全国で何位？",
+      "answer": "二人以上世帯1世帯当たりの金融資産残高は2019年に841万円で、47都道府県中46位です。預貯金が金融資産に占める割合は65.1%で24位でした。"
+    }
+  ]
+}

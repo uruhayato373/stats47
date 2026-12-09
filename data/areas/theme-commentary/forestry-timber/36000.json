@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "徳島県は林野面積割合が2019年に75.4%で、47都道府県中8位と、県土に占める森林の割合が高い県です。すぎの素材生産量は2024年（確報）に211千m³で15位、ひのきは57千m³で19位でした。製材品出荷量は104千m³で21位、素材生産量全体は280千m³で24位です。林道延長は2022年度に1,991kmで27位で、1980年度の1,036kmから延びています。",
+  "faq": [
+    {
+      "question": "徳島県の林野面積割合は全国で何位？",
+      "answer": "徳島県の林野面積割合は2019年に75.4%で、47都道府県中8位です。1980年は75.3%でした。県土に占める森林の割合が高い県の一つです。"
+    },
+    {
+      "question": "徳島県のすぎとひのきの素材生産量は全国で何位？",
+      "answer": "2024年（確報）の素材生産量は、すぎが211千m³で47都道府県中15位、ひのきが57千m³で19位です。素材生産量全体は280千m³で24位でした。"
+    },
+    {
+      "question": "徳島県の製材品出荷量と製材工場数は全国で何位？",
+      "answer": "2024年（確報）の製材品出荷量は104千m³で47都道府県中21位です。製材工場数（7.5kW以上）は70工場で26位となっています。"
+    },
+    {
+      "question": "徳島県の林道延長はどのくらい？",
+      "answer": "徳島県の林道延長は2022年度に1,991kmで、47都道府県中27位です。1980年度は1,036kmでした。"
+    }
+  ]
+}

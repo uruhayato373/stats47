@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "熊本県の暮らし・住まいを見ると、借家の1住宅当たり延べ面積は2023年に50.1m²で、47都道府県中17位です。DID（人口集中地区）の面積1km²当たりの人口は2020年に5,216.9人で17位でした。持ち家の1住宅当たり延べ面積は2023年に125m²で27位です。一方、持ち家率は2023年に62.9%で36位、空き家率は14.9%で30位となっています。持ち家率は1978年の68.9%から下がり、空き家率は1978年の5.7%から上がっています。",
+  "faq": [
+    {
+      "question": "熊本県の空き家率は全国で何位？",
+      "answer": "熊本県の空き家率は2023年に14.9%で、47都道府県中30位です。1978年は5.7%でした。"
+    },
+    {
+      "question": "熊本県の持ち家率は全国で何位？",
+      "answer": "熊本県の持ち家率は2023年に62.9%で、47都道府県中36位です。1978年の68.9%と比べると、最新の値のほうが低くなっています。"
+    },
+    {
+      "question": "熊本県の住宅の広さは全国で何位？",
+      "answer": "1住宅当たりの延べ面積は、2023年に持ち家が125m²で27位、借家が50.1m²で17位です。1978年は持ち家が102.6m²、借家が46.4m²でした。"
+    },
+    {
+      "question": "熊本県の単独世帯割合は全国で何位？",
+      "answer": "熊本県の単独世帯割合は2020年に33.9%で、47都道府県中25位です。1980年は13.39%でした。核家族世帯率は2020年に55.26%で25位です。"
+    }
+  ]
+}

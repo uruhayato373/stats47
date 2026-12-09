@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大阪府のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。下水道処理人口普及率は2023年度に96.9%で3位でした。2024年度のPM2.5の一般局の測定局数は40局で7位、達成局数も40局で7位です。BOD汚濁負荷量は2019年度に1日あたり15,275.9kgで11位で、2011年度の24,167.4kgから下がりました。公害苦情受付件数は2023年度に人口10万人あたり41.3件で18位で、1975年度の73.4件より少なくなっています。",
+  "faq": [
+    {
+      "question": "大阪府のPM2.5環境基準達成率は全国で何位？",
+      "answer": "大阪府の2024年度のPM2.5環境基準達成率（一般局）は100%で、47都道府県中1位です。2022年度も100%でした。2024年度は一般局40局のすべてが基準を達成しています。"
+    },
+    {
+      "question": "大阪府の下水道処理人口普及率は全国で何位？",
+      "answer": "大阪府の2023年度の下水道処理人口普及率は96.9%で、47都道府県中3位です。全国でも最も高い水準の一つに入っています。"
+    },
+    {
+      "question": "大阪府の水質汚濁負荷量（BOD・COD）は全国で何位？",
+      "answer": "2019年度の大阪府のBOD汚濁負荷量は1日あたり15,275.9kgで11位、COD汚濁負荷量は1日あたり36,872.8kgで14位です。2011年度はBODが24,167.4kg、CODが55,935.1kgでした。"
+    },
+    {
+      "question": "大阪府の公害苦情受付件数は全国で何位？",
+      "answer": "大阪府の2023年度の公害苦情受付件数は人口10万人あたり41.3件で、47都道府県中18位です。1975年度は73.4件でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮城県の医療・健康では、一般病院の平均在院日数が2023年に18.6日で、47都道府県中44位と、最も短い側に近い位置にあります。一般病院病床数は人口10万人当たり854.2床で40位、看護師・准看護師数は人口10万人当たり939人で39位です。1人当たり国民医療費は2022年度に34.8万円で37位でした。医師数は人口10万人当たり256.3人で28位と中位です。",
+  "faq": [
+    {
+      "question": "宮城県の医師数は全国で何位？",
+      "answer": "宮城県の医師数は2022年に人口10万人当たり256.3人で、47都道府県中28位です。1975年は132.4人でした。"
+    },
+    {
+      "question": "宮城県の一般病院の平均在院日数は全国で何位？",
+      "answer": "2023年の宮城県の一般病院の平均在院日数は18.6日で、47都道府県中44位です。1975年は50.2日でした。"
+    },
+    {
+      "question": "宮城県の1人当たり国民医療費は全国で何位？",
+      "answer": "宮城県の1人当たり国民医療費は2022年度に34.8万円で、47都道府県中37位です。1999年度は21.8万円でした。"
+    },
+    {
+      "question": "宮城県の病床利用率は全国で何位？",
+      "answer": "宮城県の病床利用率は2023年に72.2%で、47都道府県中33位です。1975年は84%でした。"
+    }
+  ]
+}

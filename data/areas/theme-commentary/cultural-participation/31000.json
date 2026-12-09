@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "鳥取県は、美術鑑賞の行動者率が2021年に12.5%で、47都道府県中7位と上位にあります。絵画・彫刻の制作の行動者率は3.1%で19位です。男性の休養・くつろぎ時間は一日あたり123分で12位です。一方、クラシック音楽鑑賞の行動者率は2.8%で35位、有業男性の趣味・娯楽時間は一日あたり41分で39位と下位です。図書館館外貸出冊数は2020年度に312万冊で44位ですが、2007年度の276万冊より多くなっています。",
+  "faq": [
+    {
+      "question": "鳥取県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "鳥取県の美術鑑賞の行動者率は2021年に12.5%で、47都道府県中7位です。最も高い側に入る位置にあります。"
+    },
+    {
+      "question": "鳥取県の図書館館外貸出冊数は全国で何位？",
+      "answer": "2020年度の図書館館外貸出冊数は312万冊で、47都道府県中44位です。2007年度は276万冊でしたので、最初の年より多くなっています。"
+    },
+    {
+      "question": "鳥取県の男性の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の男性の休養・くつろぎ時間は、週全体の総平均で一日あたり123分で、47都道府県中12位です。1981年は75分でした。"
+    },
+    {
+      "question": "鳥取県のクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "クラシック音楽鑑賞の行動者率は2021年に2.8%で、47都道府県中35位です。演芸・演劇・舞踊鑑賞は4.4%で30位です。"
+    }
+  ]
+}

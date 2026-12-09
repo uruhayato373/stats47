@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "高知県は、等価可処分所得ジニ係数（総世帯）が2019年に0.32で47都道府県中2位と、最も高い側に近い位置にあります。等価金融資産残高ジニ係数（総世帯）も2019年に0.69で5位です。一方、実質可処分所得は2024年に52.2万円で23位、家賃差引後の参考月額は50.7万円で26位でした。2025年の可処分所得は50.6万円で31位で、1975年の19.9万円から増えています。",
+  "faq": [
+    {
+      "question": "高知県の可処分所得は全国で何位？",
+      "answer": "高知県の可処分所得は2025年に50.6万円で、47都道府県中31位です。1975年は19.9万円でした。実収入（勤労者世帯・1世帯当たり月額）は2025年に61万円で32位です。"
+    },
+    {
+      "question": "高知県の所得のジニ係数は全国で何位？",
+      "answer": "高知県の等価可処分所得ジニ係数（総世帯）は2019年に0.32で、47都道府県中2位です。等価金融資産残高ジニ係数（総世帯）は0.69で5位でした。"
+    },
+    {
+      "question": "高知県の実質可処分所得は全国で何位？",
+      "answer": "高知県の実質可処分所得は2024年に52.2万円で、47都道府県中23位です。2013年は45.7万円でした。家賃差引後の参考月額は2024年に50.7万円で26位です。"
+    },
+    {
+      "question": "高知県の平均貯蓄率は全国で何位？",
+      "answer": "高知県の平均貯蓄率は2024年に34.4%で、47都道府県中29位です。1975年は13.7%でした。消費支出（全費目）は2024年に28.5万円で29位です。"
+    }
+  ]
+}

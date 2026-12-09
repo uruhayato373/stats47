@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "三重県の医療体制は、人口10万人当たりで見ると全国の中位から下位にあります。一般病院数は4.7施設で47都道府県中37位、一般病院病床数は909.4床で37位です。医師数は241.2人、看護師・准看護師数は964.2人で、どちらも34位です。1人当たり国民医療費は36.5万円で31位、病床利用率は74.4%で25位でした。医師数は1975年の108.2人から2022年に241.2人になっています。",
+  "faq": [
+    {
+      "question": "三重県の医師数は全国で何位？",
+      "answer": "2022年の三重県の医師数は人口10万人当たり241.2人で、47都道府県中34位です。1975年は108.2人でした。看護師・准看護師数も964.2人で34位です。"
+    },
+    {
+      "question": "三重県の一般病院の数や病床数は全国で何位？",
+      "answer": "2023年の三重県の一般病院数は人口10万人当たり4.7施設で37位、一般病院病床数は909.4床で同じく37位です。1975年は病院数が6.4施設、病床数が870.8床でした。"
+    },
+    {
+      "question": "三重県の1人当たり国民医療費は全国で何位？",
+      "answer": "2022年度の三重県の1人当たり国民医療費は36.5万円で、47都道府県中31位です。1999年度は23.1万円でした。"
+    },
+    {
+      "question": "三重県の病床利用率や平均在院日数は全国でどのくらい？",
+      "answer": "2023年の三重県の病床利用率は74.4%で25位です。一般病院の平均在院日数は21.6日で31位で、1975年の38.7日より短くなっています。"
+    }
+  ]
+}

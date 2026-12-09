@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "東京都は、家賃差引後の参考月額が2024年に62.3万円で47都道府県中1位、消費支出（全費目）も2024年に34.5万円で1位です。可処分所得は2025年に63.2万円で2位、実収入（勤労者世帯・1世帯当たり月額）は2025年に79.5万円で2位です。一方、平均貯蓄率は2024年に33.4%で33位です。可処分所得は1975年の22.9万円から2025年の63.2万円になりました。",
+  "faq": [
+    {
+      "question": "東京都の可処分所得は全国で何位？",
+      "answer": "東京都の可処分所得は2025年に63.2万円で、47都道府県中2位です。1975年は22.9万円でした。"
+    },
+    {
+      "question": "東京都の消費支出は全国で何位？",
+      "answer": "東京都の消費支出（全費目）は2024年に34.5万円で、47都道府県中1位で、最も多い水準です。2019年は30.9万円でした。"
+    },
+    {
+      "question": "東京都の平均貯蓄率は全国で何位？",
+      "answer": "東京都の平均貯蓄率は2024年に33.4%で、47都道府県中33位です。1975年は12.6%でした。"
+    },
+    {
+      "question": "東京都の家賃差引後の参考月額は全国で何位？",
+      "answer": "東京都の家賃差引後の参考月額は2024年に62.3万円で、47都道府県中1位で、最も高い水準です。2007年は44.3万円でした。"
+    }
+  ]
+}

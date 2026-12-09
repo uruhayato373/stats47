@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山梨県の老人ホームは、65歳以上人口千人あたりの定員数が24.4人、在所者数が22.2人で、どちらも47都道府県中47位と最も少ない水準です。老人ホームの従事者数も65歳以上人口10万人あたり1,176.7人で47位と最も少なくなっています。老人ホーム数は65歳以上人口10万人あたり51.4所で45位です。要支援・要介護認定者数は2024年度末で4.3万人、45位です。介護保険給付費用額は2000年度の238億円から2023年度は772億円になりました。",
+  "faq": [
+    {
+      "question": "山梨県の老人ホームの定員数は全国で何位？",
+      "answer": "2023年の山梨県の老人ホーム定員数は、65歳以上人口千人あたり24.4人で、47都道府県中47位です。全国で最も少ない水準です。2000年は21.8人でした。"
+    },
+    {
+      "question": "山梨県の要支援・要介護認定者数は全国で何位？",
+      "answer": "2024年度末（2025年3月31日）の山梨県の要支援・要介護認定者数は4.3万人で、47都道府県中45位です。全国では少ない方に入ります。"
+    },
+    {
+      "question": "山梨県の介護職員の平均年収は全国で何位？",
+      "answer": "2023年の山梨県の介護職員の平均年収は370万円で、47都道府県中20位です。2020年は409万円でした。"
+    },
+    {
+      "question": "山梨県の介護保険給付費用額はどのくらい？",
+      "answer": "2023年度の山梨県の介護保険給付費用額は772億円で、47都道府県中43位です。2000年度は238億円でした。"
+    }
+  ]
+}

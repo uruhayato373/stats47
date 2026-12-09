@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "長崎県の森林・林業・木材産業では、ひのきの素材生産量が2024年（確報）に59千m³で、47都道府県中18位と比較的上位です。素材生産量全体は132千m³で31位、すぎの素材生産量は64千m³で34位です。一方、製材工場数（7.5kW以上）は41工場で39位、製材品出荷量は20千m³で38位と下位にあります。森林面積は2019年に241,657haで、1980年の237,084haより増えています。",
+  "faq": [
+    {
+      "question": "長崎県のひのきの素材生産量は全国で何位？",
+      "answer": "長崎県のひのきの素材生産量は2024年（確報）で59千m³で、47都道府県中18位です。すぎの素材生産量は64千m³で34位となっています。"
+    },
+    {
+      "question": "長崎県の製材工場数は全国で何位？",
+      "answer": "長崎県の製材工場数（7.5kW以上）は2024年（確報）で41工場で、47都道府県中39位です。製材品出荷量は20千m³で38位です。"
+    },
+    {
+      "question": "長崎県の森林面積は全国で何位？",
+      "answer": "長崎県の森林面積は2019年で241,657haで、47都道府県中34位です。1980年は237,084haでした。林野面積割合は58.5%で32位です。"
+    },
+    {
+      "question": "長崎県の素材生産量は全国で何位？",
+      "answer": "長崎県の素材生産量は2024年（確報）で132千m³で、47都道府県中31位です。内訳はすぎが64千m³、ひのきが59千m³です。"
+    }
+  ]
+}

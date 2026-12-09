@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "佐賀県の職業別年収を見ると、大学准教授は2023年に679万円で47都道府県中46位、大学教授は828万円で45位と、いずれも全国で最も低い水準に近い位置にあります。介護職員も324万円で42位です。一方、保育士は380万円で19位と上位に入り、2020年の328万円から増えました。医師は1,450万円で25位ですが、2020年の1,761万円と比べると低くなっています。",
+  "faq": [
+    {
+      "question": "佐賀県の大学教授・准教授の年収は全国で何位？",
+      "answer": "2023年の佐賀県の大学教授の年収は828万円で47都道府県中45位、大学准教授は679万円で46位です。准教授は2020年の739万円から、教授は2020年の855万円から、それぞれ低くなっています。"
+    },
+    {
+      "question": "佐賀県の保育士の年収は全国で何位？",
+      "answer": "2023年の佐賀県の保育士の年収は380万円で、47都道府県中19位です。2020年は328万円でした。今回の職業の中では最も順位が高い職業です。"
+    },
+    {
+      "question": "佐賀県の医師の年収は全国で何位？",
+      "answer": "2023年の佐賀県の医師の年収は1,450万円で、47都道府県中25位です。2020年は1,761万円でした。"
+    },
+    {
+      "question": "佐賀県の介護職員や看護師の年収は全国で何位？",
+      "answer": "2023年の佐賀県の介護職員の年収は324万円で47都道府県中42位、看護師は474万円で34位です。2020年は介護職員が319万円、看護師が451万円でした。"
+    }
+  ]
+}

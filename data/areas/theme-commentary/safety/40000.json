@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福岡県の交通事故は、人口10万人あたりの発生件数が2024年に362.8件で全国3位、負傷者数が463.6人で同じく3位と、多い水準にあります。刑法犯認知件数は2023年に人口千人あたり6.52件で6位です。高齢者事故は2024年に3,444人で6位、火災死者は2023年に59人で7位でした。一方、交通事故死者数は人口10万人あたり1.8人で41位、検挙率は36.5%で40位です。",
+  "faq": [
+    {
+      "question": "福岡県の交通事故発生件数は全国で何位？",
+      "answer": "2024年の福岡県の交通事故発生件数は人口10万人あたり362.8件で、47都道府県中3位です。1975年は632.8件でした。負傷者数も人口10万人あたり463.6人で3位です。"
+    },
+    {
+      "question": "福岡県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の福岡県の刑法犯認知件数は人口千人あたり6.52件で、47都道府県中6位です。1975年は13.48件でした。"
+    },
+    {
+      "question": "福岡県の検挙率は全国で何位？",
+      "answer": "2023年の福岡県の検挙率は36.5%で、47都道府県中40位です。1975年は56.9%でした。"
+    },
+    {
+      "question": "福岡県の火災の状況は全国でどのくらい？",
+      "answer": "2023年の火災出火件数は人口10万人あたり25.1件で41位です。1975年は47.4件でした。火災死者は59人で7位となっています。"
+    }
+  ]
+}

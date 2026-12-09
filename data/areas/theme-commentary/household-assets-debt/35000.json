@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "山口県は、預貯金が金融資産に占める割合が2019年で70%と、47都道府県中2位で全国でも上位にあります。同じ2019年の金融負債残高（二人以上世帯）は375万円で44位と少ない一方、県庁所在市の負債現在高は2025年に794万円で13位です。貯蓄現在高（県庁所在市）は1,925万円で21位、勤労者世帯の平均貯蓄率は2024年に37.2%で19位となっています。",
+  "faq": [
+    {
+      "question": "山口県の預貯金が金融資産に占める割合は全国で何位？",
+      "answer": "2019年の山口県は、預貯金が金融資産に占める割合が70%で、47都道府県中2位です。全国で2番目に高い水準です。"
+    },
+    {
+      "question": "山口県の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は2025年で1,925万円、47都道府県中21位です。2002年は1,870万円でした。"
+    },
+    {
+      "question": "山口県の負債現在高は全国で何位？",
+      "answer": "県庁所在市の負債現在高は2025年で794万円、47都道府県中13位です。2002年は502万円でした。住宅・土地のための負債は635万円で21位です。"
+    },
+    {
+      "question": "山口県の勤労者世帯の平均貯蓄率は全国で何位？",
+      "answer": "2024年の平均貯蓄率（勤労者世帯）は37.2%で、47都道府県中19位です。1975年は19.2%でした。"
+    }
+  ]
+}

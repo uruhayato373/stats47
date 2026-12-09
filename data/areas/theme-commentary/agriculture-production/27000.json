@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "大阪府の農業は、全国の中で規模が小さい側に位置します。2024年の農業産出額は357億円で47都道府県中46位、耕地面積は2024年度に11,900haで46位です。基幹的農業従事者数（販売農家）は2014年に1.1万人で46位でした。農業就業者1人当たり農業産出額は2018年に224万円で45位です。農家数は2019年に20,813戸で40位でした。農業産出額は1975年の602億円から減り、耕地面積も1975年度の23,800haから減っています。",
+  "faq": [
+    {
+      "question": "大阪府の農業産出額は全国で何位？",
+      "answer": "2024年の大阪府の農業産出額は357億円で、47都道府県中46位です。1975年は602億円でした。"
+    },
+    {
+      "question": "大阪府の耕地面積は全国で何位？",
+      "answer": "2024年度の大阪府の耕地面積は11,900haで、47都道府県中46位です。1975年度は23,800haでした。"
+    },
+    {
+      "question": "大阪府の農業就業者1人当たりの農業産出額は全国で何位？",
+      "answer": "2018年の大阪府の農業就業者1人当たり農業産出額は224万円で、47都道府県中45位です。1989年は167万円でした。"
+    },
+    {
+      "question": "大阪府の生乳生産量や乳用牛の飼養頭数は全国で何位？",
+      "answer": "2025年の大阪府の年間生乳生産量は8,126tで44位です。乳用牛飼養頭数は1,080頭で45位、乳用牛の飼養戸数は2025年2月1日現在で21戸、同じく45位です。"
+    }
+  ]
+}

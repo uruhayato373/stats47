@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "沖縄県で最も目立つのは、精神及び行動の障害の外来受療率で、2023年度は人口10万対344人と47都道府県中1位、つまり最も高い水準です。障害者就職率（ハローワーク）は2024年度に52.4%で7位ですが、2019年度は58.1%でした。知的障害者援護施設の定員数と在所者数は2011年に人口10万人あたり68.2人と67.8人で、いずれも11位です。身体障害者手帳交付数は2023年度に人口千人あたり45.7人で16位、1975年度の12.7人から水準が上がっています。",
+  "faq": [
+    {
+      "question": "沖縄県の精神及び行動の障害の外来受療率は全国で何位？",
+      "answer": "2023年度の沖縄県の外来受療率は人口10万対344人で、47都道府県中1位です。全国で最も高い水準にあります。入院の受療率は人口10万対225人で15位です。"
+    },
+    {
+      "question": "沖縄県の障害者就職率は全国で何位？",
+      "answer": "ハローワークを通じた障害者就職率は、2024年度に52.4%で47都道府県中7位です。2019年度は58.1%でした。"
+    },
+    {
+      "question": "沖縄県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の身体障害者手帳交付数は人口千人あたり45.7人で、47都道府県中16位です。1975年度は人口千人あたり12.7人でした。"
+    },
+    {
+      "question": "沖縄県の知的障害者援護施設の定員数は全国で何位？",
+      "answer": "2011年の知的障害者援護施設定員数は人口10万人あたり68.2人で、47都道府県中11位です。1975年は23人でした。在所者数は67.8人で同じく11位です。"
+    }
+  ]
+}

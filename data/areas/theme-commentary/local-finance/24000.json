@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "三重県の2022年度の人件費割合は25.5%で、47都道府県中1位、つまり最も高い水準です。1975年度は42.08%でした。財政力指数は0.57で15位、実質公債費比率は12.1%で14位です。歳出決算総額（人口1人当たり）は97.5万円で39位となっており、1975年度の25万円から増えています。",
+  "faq": [
+    {
+      "question": "三重県の人件費割合は全国で何位？",
+      "answer": "三重県の2022年度の人件費割合は25.5%で、47都道府県中1位です。全国で最も高い水準にあります。1975年度は42.08%でした。"
+    },
+    {
+      "question": "三重県の財政力指数は全国で何位？",
+      "answer": "三重県の2022年度の財政力指数は0.57で、47都道府県中15位です。1975年度は0.55でした。"
+    },
+    {
+      "question": "三重県の実質公債費比率は全国で何位？",
+      "answer": "三重県の2022年度の実質公債費比率は12.1%で、47都道府県中14位です。2008年度は12.6%でした。"
+    },
+    {
+      "question": "三重県の人口1人当たりの歳出決算総額は全国で何位？",
+      "answer": "三重県の2022年度の歳出決算総額（人口1人当たり）は97.5万円で、47都道府県中39位です。1975年度は25万円でした。"
+    }
+  ]
+}

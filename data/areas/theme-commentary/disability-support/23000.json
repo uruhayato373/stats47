@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "愛知県で順位が目立つのは、身体障害者手帳交付数と精神科入院の受療率です。身体障害者手帳交付数は2023年度で人口千人あたり31.1人、47都道府県中44位で、少ない側です。精神及び行動の障害の入院受療率は人口10万対123人で42位でした。障害者就職率（ハローワーク）は2024年度に41.6%で39位、2019年度は45.7%でした。知的障害者援護施設数は2011年に人口100万人あたり9.3所で25位、1975年は2.2所でした。",
+  "faq": [
+    {
+      "question": "愛知県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の身体障害者手帳交付数は人口千人あたり31.1人で、47都道府県中44位です。順位は少ない側にあたります。1975年度は13.1人でした。"
+    },
+    {
+      "question": "愛知県の障害者就職率は全国で何位？",
+      "answer": "ハローワークでの障害者就職率は2024年度に41.6%で、47都道府県中39位です。2019年度は45.7%でした。"
+    },
+    {
+      "question": "愛知県の精神疾患の受療率は全国で何位？",
+      "answer": "2023年度の精神及び行動の障害の受療率は、外来が人口10万対185人で33位、入院が人口10万対123人で42位です。入院は少ない側に位置します。"
+    },
+    {
+      "question": "愛知県の知的障害者援護施設は全国でどのくらい？",
+      "answer": "2011年の知的障害者援護施設数は人口100万人あたり9.3所で25位です。定員数は人口10万人あたり37.9人で29位、在所者数は38.2人で30位でした。"
+    }
+  ]
+}

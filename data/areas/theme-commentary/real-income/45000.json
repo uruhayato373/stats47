@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "宮崎県の平均貯蓄率は2024年に23.2%で、47都道府県中47位と最も低い水準です。消費支出（全費目）は25.7万円で45位、実質可処分所得は2024年に43.9万円で44位でした。2025年の可処分所得は47.2万円で42位で、1975年の20.9万円から増えていますが、順位は下位にあります。一方、2019年の等価金融資産残高ジニ係数は0.69で6位、等価可処分所得ジニ係数は0.29で9位と、格差を表す指標は上位です。",
+  "faq": [
+    {
+      "question": "宮崎県の平均貯蓄率は全国で何位？",
+      "answer": "宮崎県の平均貯蓄率は2024年に23.2%で、47都道府県中47位です。全国で最も低い水準です。1975年は10.4%でした。"
+    },
+    {
+      "question": "宮崎県の可処分所得は全国で何位？",
+      "answer": "宮崎県の可処分所得は2025年に47.2万円で、47都道府県中42位です。1975年は20.9万円でした。実収入（勤労者世帯・1世帯当たり月額）は57.8万円で41位です。"
+    },
+    {
+      "question": "宮崎県の実質可処分所得は全国で何位？",
+      "answer": "宮崎県の実質可処分所得は2024年に43.9万円で、47都道府県中44位です。2013年は38.2万円でした。家賃差引後の参考月額は41.9万円で45位です。"
+    },
+    {
+      "question": "宮崎県の所得や資産の格差は全国でどのくらい？",
+      "answer": "2019年の宮崎県の等価可処分所得ジニ係数（総世帯）は0.29で、47都道府県中9位です。等価金融資産残高ジニ係数（総世帯）は0.69で6位です。"
+    }
+  ]
+}

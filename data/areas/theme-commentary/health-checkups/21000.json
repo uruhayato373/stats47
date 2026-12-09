@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "岐阜県は、朝食を抜くことが週3回以上の人の割合が2023年度で14.34%で、47都道府県中47位と最も低い県です。就寝前2時間以内の夕食が週3回以上の割合も22.83%で46位と低めです。特定健診受診者のメタボ該当割合は2024年度で15.51%、45位と低い水準です。歯科健診受診延人員は2023年度で人口千人あたり32.2人、6位と上位で、2021年度の25.4人から並べると多くなっています。",
+  "faq": [
+    {
+      "question": "岐阜県の朝食を抜く人の割合は全国で何位？",
+      "answer": "朝食を抜くことが週3回以上の人の割合は、2023年度で14.34%です。47都道府県中47位で、全国で最も低い割合になっています。"
+    },
+    {
+      "question": "岐阜県のメタボ該当割合は全国で何位？",
+      "answer": "2024年度の特定健診受診者のメタボ該当割合は15.51%で、47都道府県中45位です。全国の中でも低い側に位置しています。"
+    },
+    {
+      "question": "岐阜県の特定健診受診率と特定保健指導実施率は？",
+      "answer": "2024年度の特定健診受診率は61.45%で47都道府県中17位、特定保健指導実施率は34.06%で11位です。"
+    },
+    {
+      "question": "岐阜県の歯科健診の受診状況は？",
+      "answer": "2023年度の歯科健診受診延人員は人口千人あたり32.2人で、47都道府県中6位です。2021年度は25.4人でした。"
+    }
+  ]
+}

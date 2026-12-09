@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "natural-environment",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "natural-environment-conservation-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nature-park-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "national-quasi-national-park-visits",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "愛知県の林野面積割合は2019年に42.1%で、47都道府県中41位と、最も低い側に近い位置です。森林面積も2019年に217,531haで37位でした。1980年は林野面積割合が44.2%、森林面積が226,844haでした。一方、国立・国定公園の年間延べ利用者数は2024年（暦年）に1,296万人で14位と上位です。自然公園面積は2024年度に88,881haで24位、1975年度は90,998haでした。",
+  "faq": [
+    {
+      "question": "愛知県の森林面積は全国で何位？",
+      "answer": "愛知県の森林面積は2019年に217,531haで、47都道府県中37位です。1980年は226,844haでした。"
+    },
+    {
+      "question": "愛知県の林野面積割合は全国で何位？",
+      "answer": "愛知県の林野面積割合は2019年に42.1%で、47都道府県中41位です。1980年は44.2%でした。"
+    },
+    {
+      "question": "愛知県の自然公園面積は全国で何位？",
+      "answer": "愛知県の自然公園面積は2024年度に88,881haで、47都道府県中24位です。1975年度は90,998haでした。"
+    },
+    {
+      "question": "愛知県の国立・国定公園の年間延べ利用者数は全国で何位？",
+      "answer": "愛知県の国立・国定公園の年間延べ利用者数は2024年（暦年）に1,296万人で、47都道府県中14位です。"
+    }
+  ]
+}

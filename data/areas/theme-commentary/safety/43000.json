@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "熊本県の刑法犯認知件数は2023年に人口千人あたり3.61件で、47都道府県中40位と、件数の少ない側に位置します。1975年は8.03件でした。検挙率は2023年が52.7%で14位と上位で、1975年は54.9%でした。交通事故死者数は2024年に人口10万人あたり3.2人で14位、1975年は10.1人でした。火災出火件数は2023年に人口10万人あたり37.4件で17位となり、1975年の34.6件と並べると、わずかに多くなっています。",
+  "faq": [
+    {
+      "question": "熊本県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の熊本県の刑法犯認知件数は人口千人あたり3.61件で、47都道府県中40位です。件数の多い順に並べた順位で、少ない側に位置します。1975年は8.03件でした。"
+    },
+    {
+      "question": "熊本県の検挙率は全国で何位？",
+      "answer": "2023年の熊本県の検挙率は52.7%で、47都道府県中14位です。高い順に並べた順位で、上位に入っています。1975年は54.9%でした。"
+    },
+    {
+      "question": "熊本県の交通事故死者数は全国で何位？",
+      "answer": "2024年の熊本県の交通事故死者数は人口10万人あたり3.2人で、47都道府県中14位です。多い順に並べた順位です。1975年は10.1人でした。"
+    },
+    {
+      "question": "熊本県の火災出火件数は全国で何位？",
+      "answer": "2023年の熊本県の火災出火件数は人口10万人あたり37.4件で、47都道府県中17位です。多い順に並べた順位です。1975年は34.6件でした。"
+    }
+  ]
+}

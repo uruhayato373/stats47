@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "大阪府は、面積あたりの主要道路実延長が1.29kmで47都道府県中1位、最も長い水準です。トラック事業者は2023年度に4,868者で2位でした。航空貨物輸送量は48,584,095kgで5位、JR貨物発送量は1,404,141トンで6位と、上位に並びます。海上出入貨物は2023年に143,366,767トンで、集計のある39都道府県中7位でした。トラック事業者は1975年度の2,645者から増えています。",
+  "faq": [
+    {
+      "question": "大阪府の主要道路実延長(面積あたり)は全国で何位？",
+      "answer": "2023年度の大阪府の主要道路実延長は、面積あたり1.29kmで47都道府県中1位です。最も長い水準にあたります。1975年度は1.02kmでした。"
+    },
+    {
+      "question": "大阪府のトラック事業者数は全国で何位？",
+      "answer": "2023年度の大阪府のトラック事業者は4,868者で、47都道府県中2位です。1975年度の2,645者から、最新の値は多くなっています。"
+    },
+    {
+      "question": "大阪府の航空貨物輸送量は全国で何位？",
+      "answer": "2023年度の大阪府の航空貨物輸送量は48,584,095kgで、47都道府県中5位です。1985年度は79,748,334kgでした。"
+    },
+    {
+      "question": "大阪府の海上出入貨物は全国で何位？",
+      "answer": "2023年の大阪府の海上出入貨物は143,366,767トンで、集計のある39都道府県中7位です。2005年は174,692,273トンでした。"
+    }
+  ]
+}

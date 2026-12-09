@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "徳島県の住宅地地価変動率は2024年に-1.1%で、47都道府県中44位と下位です。1976年は0.8%でした。民営家賃(3.3㎡あたり月額)は2024年に3,665円で43位、1975年の1,450円から変わっています。住宅地の取引価格標本数は2025年中に286件で42位です。一方、住宅地の取引単価中央値(100〜300㎡未満)は43,500円/m²で22位と中位に位置します。",
+  "faq": [
+    {
+      "question": "徳島県の住宅地地価変動率は全国で何位？",
+      "answer": "2024年の徳島県の住宅地地価変動率は-1.1%で、47都道府県中44位です。1976年は0.8%でした。順位は下位に位置します。"
+    },
+    {
+      "question": "徳島県の民営家賃は全国で何位？",
+      "answer": "2024年の徳島県の民営家賃(3.3㎡あたり月額)は3,665円で、47都道府県中43位です。1975年は1,450円でした。"
+    },
+    {
+      "question": "徳島県の住宅地の取引単価は全国で何位？",
+      "answer": "2025年中の徳島県の住宅地の取引単価中央値(100〜300㎡未満)は43,500円/m²で、47都道府県中22位です。取引価格標本数は286件で42位です。"
+    },
+    {
+      "question": "徳島県の住民1人あたり固定資産税はいくら？",
+      "answer": "2022年度の徳島県の住民1人あたり固定資産税は6.8万円で、47都道府県中28位です。2010年度は6.6万円でした。"
+    }
+  ]
+}

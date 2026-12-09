@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "京都府は、パンの購入量が2025年に47,924gで47都道府県中1位、牛肉の購入量も8,679gで1位と、全国で最も多い水準です。エンゲル係数は33.2%で4位、食料費は120万円で7位と上位にあります。外食の支出額は20.7万円で12位です。一方、消費支出総額は362万円で27位と中位で、2000年の384万円から2025年は362万円になっています。",
+  "faq": [
+    {
+      "question": "京都府のパンの購入量は全国で何位？",
+      "answer": "京都府の2025年のパンの購入量は47,924gで、47都道府県中1位、全国で最も多くなっています。2007年は53,309gでした。"
+    },
+    {
+      "question": "京都府のエンゲル係数は全国で何位？",
+      "answer": "京都府の2025年のエンゲル係数は33.2%で、47都道府県中4位です。2007年は28.3%でした。"
+    },
+    {
+      "question": "京都府の牛肉の購入量は全国で何位？",
+      "answer": "京都府の2025年の牛肉の購入量は8,679gで、47都道府県中1位、全国で最も多くなっています。2007年は9,877gでした。"
+    },
+    {
+      "question": "京都府の外食の支出額は全国で何位？",
+      "answer": "京都府の2025年の外食の支出額は20.7万円で、47都道府県中12位です。2000年は20.9万円でした。"
+    }
+  ]
+}

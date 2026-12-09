@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "岐阜県の勤労者世帯の平均貯蓄率は2024年に40.9%で、47都道府県中8位と上位です。二人以上世帯1世帯当たりの金融資産残高は2019年に1,490万円で13位、金融負債残高は544万円で16位でした。県庁所在市の貯蓄現在高は2025年に1,943万円で20位となり、2002年の1,549万円から増えています。一方、県庁所在市の負債現在高は2025年に498万円で38位と、下位に位置します。",
+  "faq": [
+    {
+      "question": "岐阜県の平均貯蓄率は全国で何位？",
+      "answer": "岐阜県の勤労者世帯の平均貯蓄率は2024年に40.9%で、47都道府県中8位です。1975年は3.6%でした。"
+    },
+    {
+      "question": "岐阜県の貯蓄現在高は全国で何位？",
+      "answer": "岐阜県の県庁所在市の貯蓄現在高は2025年に1,943万円で、47都道府県中20位です。2002年は1,549万円でした。"
+    },
+    {
+      "question": "岐阜県の負債現在高は全国で何位？",
+      "answer": "岐阜県の県庁所在市の負債現在高は2025年に498万円で、47都道府県中38位です。2002年の406万円から増えています。住宅・土地のための負債は472万円で35位です。"
+    },
+    {
+      "question": "岐阜県の金融資産残高は全国で何位？",
+      "answer": "二人以上世帯1世帯当たりの岐阜県の金融資産残高は2019年に1,490万円で、47都道府県中13位です。預貯金が金融資産に占める割合は66.1%で19位でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "石川県の知的障害者援護施設は、2011年に人口10万人当たりの定員数が81.9人で47都道府県中8位、在所者数が80.2人で9位と上位です。人口100万人当たりの施設数は13.7所で12位でした。定員数は1975年の41.1人から2011年に81.9人になっています。一方、身体障害者手帳交付数は2023年度に人口千人当たり35.5人で38位です。障害者就職率は2024年度に47.1%で25位で、2019年度は54.6%でした。",
+  "faq": [
+    {
+      "question": "石川県の知的障害者援護施設の定員数は全国で何位？",
+      "answer": "2011年の人口10万人当たりの定員数は81.9人で、47都道府県中8位です。1975年は41.1人でした。在所者数は80.2人で9位です。"
+    },
+    {
+      "question": "石川県の障害者就職率は全国で何位？",
+      "answer": "2024年度のハローワークでの障害者就職率は47.1%で、47都道府県中25位です。2019年度は54.6%でした。"
+    },
+    {
+      "question": "石川県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の人口千人当たりの交付数は35.5人で、47都道府県中38位です。1975年度は19.4人でした。"
+    },
+    {
+      "question": "石川県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の人口10万人あたりの受療率は、外来が194人で47都道府県中28位、入院が218人で17位です。"
+    }
+  ]
+}

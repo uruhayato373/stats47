@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福岡県は、老人ホーム定員数が65歳以上人口千人あたり50人で全国6位、老人ホーム在所者数も65歳以上人口千人あたり42.3人で6位と、施設の受け入れ体制が上位に入っています。要支援・要介護認定者数は2024年度末で28.7万人、介護保険給付費用額は2023年度で4,348億円で、いずれも9位です。一方、介護職員の平均年収は2023年に338万円で35位にとどまります。2020年の数字では、65歳以上の一人暮らしの割合は20.4%で12位でした。",
+  "faq": [
+    {
+      "question": "福岡県の老人ホーム定員数は全国で何位？",
+      "answer": "2023年の老人ホーム定員数は、65歳以上人口千人あたり50人で、47都道府県中6位です。2000年は23.4人でした。在所者数も2023年度に42.3人で6位です。"
+    },
+    {
+      "question": "福岡県の要支援・要介護認定者数は全国で何位？",
+      "answer": "2024年度末（2025年3月31日）の要支援・要介護認定者数は28.7万人で、47都道府県中9位です。介護保険給付費用額も2023年度の4,348億円で9位です。"
+    },
+    {
+      "question": "福岡県の介護職員の平均年収は全国で何位？",
+      "answer": "2023年の介護職員の平均年収は338万円で、47都道府県中35位です。2020年は340万円でした。"
+    },
+    {
+      "question": "福岡県の65歳以上の一人暮らしの割合は全国で何位？",
+      "answer": "2020年の65歳以上の一人暮らしの割合は20.4%で、47都道府県中12位です。1980年は9.2%でした。"
+    }
+  ]
+}

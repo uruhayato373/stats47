@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "茨城県の2023年度（暫定値）の産業部門の最終エネルギー消費量は409,592.93TJで、47都道府県中5位です。2022年度の1人当たり最終エネルギー消費量は177.83GJで6位、家庭乗用車の最終エネルギー消費量は2023年度（暫定値）に29,749.51TJで7位と、いずれも上位です。最終エネルギー消費量は2022年度に512,112TJで9位でした。2007年度は626,210TJで、最新の値はそれより低くなっています。",
+  "faq": [
+    {
+      "question": "茨城県の最終エネルギー消費量は全国で何位？",
+      "answer": "茨城県の2022年度の最終エネルギー消費量は512,112TJで、47都道府県中9位です。2007年度は626,210TJでした。"
+    },
+    {
+      "question": "茨城県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "茨城県の2022年度の1人当たり最終エネルギー消費量は177.83GJで、47都道府県中6位です。2007年度は210.6GJでした。"
+    },
+    {
+      "question": "茨城県の産業部門のエネルギー消費量は全国で何位？",
+      "answer": "茨城県の2023年度（暫定値）の産業部門の最終エネルギー消費量は409,592.93TJで、47都道府県中5位です。部門別では最も上位に入っています。"
+    },
+    {
+      "question": "茨城県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "茨城県の2023年の太陽光発電機のある住宅率は7.5%で、47都道府県中17位です。"
+    }
+  ]
+}

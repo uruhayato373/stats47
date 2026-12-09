@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "東京都の最終エネルギー消費量は2022年度に970,018TJで、47都道府県中最も多い1位です。2007年度は1,133,636TJでした。電力需要量も2023年度に75,521,853MWhで1位です。2023年度（暫定値）の部門別では、業務他部門が302,001.64TJ、家庭部門が177,443.76TJで、どちらも最も多い1位です。一方、1人当たり最終エネルギー消費量は70.08GJで44位と少なく、太陽光発電機のある住宅率も2023年は1.9%で46位です。",
+  "faq": [
+    {
+      "question": "東京都の最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の東京都の最終エネルギー消費量は970,018TJで、47都道府県中1位、最も多い水準です。2007年度は1,133,636TJでした。"
+    },
+    {
+      "question": "東京都の1人当たりエネルギー消費量は全国で何位？",
+      "answer": "2022年度の1人当たり最終エネルギー消費量は70.08GJで、47都道府県中44位です。2007年度は88.23GJでした。総量は1位ですが、1人あたりでは少ない側に位置します。"
+    },
+    {
+      "question": "東京都の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "2023年の東京都の太陽光発電機のある住宅率は1.9%で、47都道府県中46位です。全国でも最も低い水準に近い位置にあります。"
+    },
+    {
+      "question": "東京都の部門別エネルギー消費量で上位なのはどの部門？",
+      "answer": "2023年度（暫定値）では、業務他部門が302,001.64TJ、家庭部門が177,443.76TJで、いずれも47都道府県中1位です。産業部門は62,130.8TJで21位、家庭乗用車は24,243.12TJで12位です。"
+    }
+  ]
+}

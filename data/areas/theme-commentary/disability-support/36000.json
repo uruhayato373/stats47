@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "徳島県の障害者就職率（ハローワーク）は2024年度で55.6%で、47都道府県中2位と最も高い水準に近い位置です。2019年度は63.7%でした。精神及び行動の障害の入院受療率は人口10万対306人で6位です。一方、知的障害者援護施設数は2011年に人口100万人あたり5.1所で42位、在所者数は人口10万人あたり17.6人で43位でした。身体障害者手帳交付数は2023年度に人口千人あたり44.6人で19位です。",
+  "faq": [
+    {
+      "question": "徳島県の障害者就職率は全国で何位？",
+      "answer": "徳島県の障害者就職率（ハローワーク）は2024年度で55.6%で、47都道府県中2位です。2019年度は63.7%でした。"
+    },
+    {
+      "question": "徳島県の知的障害者援護施設数は全国で何位？",
+      "answer": "2011年の徳島県の知的障害者援護施設数は人口100万人あたり5.1所で、47都道府県中42位です。1975年は8.7所でした。"
+    },
+    {
+      "question": "徳島県の精神疾患の受療率は全国で何位？",
+      "answer": "2023年度の精神及び行動の障害の受療率は、入院が人口10万人あたり306人で6位、外来が人口10万人あたり250人で15位です。"
+    },
+    {
+      "question": "徳島県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の徳島県の身体障害者手帳交付数は人口千人あたり44.6人で、47都道府県中19位です。1975年度は30.8人でした。"
+    }
+  ]
+}

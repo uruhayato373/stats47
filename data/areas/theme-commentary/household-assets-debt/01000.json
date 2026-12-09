@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "北海道は、預貯金が金融資産に占める割合が2019年に70%で、47都道府県中2位と全国で2番目に高い県です。一方、2025年の県庁所在市の貯蓄現在高は1,414万円で43位、有価証券の現在高は164万円で43位、負債現在高は431万円で42位でした。勤労者世帯の平均貯蓄率は2024年に28.9%で42位です。貯蓄現在高は2002年の1,208万円から1,414万円へ、有価証券は78万円から164万円になりました。",
+  "faq": [
+    {
+      "question": "北海道の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は2025年に1,414万円で、47都道府県中43位です。2002年は1,208万円でした。"
+    },
+    {
+      "question": "北海道の預貯金が金融資産に占める割合は全国で何位？",
+      "answer": "2019年の預貯金が金融資産に占める割合は70%で、47都道府県中2位です。全国で2番目に高い水準です。"
+    },
+    {
+      "question": "北海道の負債現在高は全国で何位？",
+      "answer": "県庁所在市の負債現在高は2025年に431万円で、47都道府県中42位です。2002年は629万円でした。住宅・土地のための負債は403万円で41位です。"
+    },
+    {
+      "question": "北海道の平均貯蓄率は全国で何位？",
+      "answer": "勤労者世帯の平均貯蓄率は2024年に28.9%で、47都道府県中42位です。1975年は16.4%でした。"
+    }
+  ]
+}

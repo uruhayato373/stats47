@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "千葉県のバス事業者数は2013年度に315社で、47都道府県中4位です。1975年度は30社でした。自家用車で通勤・通学する人は2020年に99.1万人で6位、他市区町村への通勤者比率は2020年に54.8%で6位と、上位に並びます。鉄道駅数は2024年に386駅で8位です。空港数は2007年に1か所で21位でした。",
+  "faq": [
+    {
+      "question": "千葉県の鉄道駅数は全国で何位？",
+      "answer": "千葉県の鉄道駅数は2024年に386駅で、47都道府県中8位です。大きい順に並べると上位に入ります。"
+    },
+    {
+      "question": "千葉県のバス事業者数は全国で何位？",
+      "answer": "千葉県のバス事業者数は2013年度に315社で、47都道府県中4位です。1975年度は30社でした。"
+    },
+    {
+      "question": "千葉県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "千葉県の自家用車で通勤・通学する人は2020年に99.1万人で、47都道府県中6位です。2010年は96万人でした。"
+    },
+    {
+      "question": "千葉県の道の駅は全国で何位？",
+      "answer": "千葉県の道の駅数は2026年に29か所で、47都道府県中12位です。"
+    }
+  ]
+}

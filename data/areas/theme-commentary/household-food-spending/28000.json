@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "兵庫県の食卓と家計では、パンの購入量が2025年に44,838gで47都道府県中5位と上位です。エンゲル係数は33%で6位、牛肉の購入量は7,230gで8位です。一方、消費支出総額は332万円で42位、外食の支出額は15.9万円で40位、菓子類の支出額は10.5万円で38位と下位です。食料費は109万円で26位、米の支出額は4.1万円で22位でした。",
+  "faq": [
+    {
+      "question": "兵庫県のパンの購入量は全国で何位？",
+      "answer": "兵庫県のパンの購入量は2025年に44,838gで、47都道府県中5位です。最も多い側に入ります。2007年は46,462gでした。"
+    },
+    {
+      "question": "兵庫県のエンゲル係数は全国で何位？",
+      "answer": "兵庫県のエンゲル係数は2025年に33%で、47都道府県中6位です。2007年は29%でした。"
+    },
+    {
+      "question": "兵庫県の外食の支出額は全国で何位？",
+      "answer": "兵庫県の外食の支出額は2025年に15.9万円で、47都道府県中40位です。2000年は19.7万円でした。"
+    },
+    {
+      "question": "兵庫県の消費支出総額は全国で何位？",
+      "answer": "兵庫県の消費支出総額は2025年に332万円で、47都道府県中42位です。2000年は388万円でした。食料費は2025年に109万円で26位、2000年は108万円でした。"
+    }
+  ]
+}

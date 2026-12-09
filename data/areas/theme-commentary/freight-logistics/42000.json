@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "長崎県は、港湾の対象港数が2025年に61港で47都道府県中1位、つまり最も多い県です。空港数も2007年に6か所で5位と上位にあります。航空貨物輸送量は2023年度に3,409,851kgで11位ですが、1985年度は6,820,665kgでした。一方、JR貨物発送量は2023年度に24,926トンで43位、トラック事業者は506者で38位と下位です。",
+  "faq": [
+    {
+      "question": "長崎県の港湾の対象港数は全国で何位？",
+      "answer": "長崎県の港湾の対象港数は2025年に61港で、47都道府県中1位です。全国で最も多い県にあたります。"
+    },
+    {
+      "question": "長崎県の航空貨物輸送量は全国で何位？",
+      "answer": "長崎県の航空貨物輸送量は2023年度に3,409,851kgで、47都道府県中11位です。1985年度は6,820,665kgでした。"
+    },
+    {
+      "question": "長崎県のJR貨物発送量は全国で何位？",
+      "answer": "長崎県のJR貨物発送量は2023年度に24,926トンで、47都道府県中43位です。2005年度は23,073トンでした。"
+    },
+    {
+      "question": "長崎県の海上出入貨物は全国で何位？",
+      "answer": "長崎県の海上出入貨物は2023年に31,146,771トンで、39都道府県中22位です。2005年は38,830,231トンでした。"
+    }
+  ]
+}

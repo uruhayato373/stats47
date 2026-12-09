@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "宮城県の商業・小売では、事業所あたりと従業者あたりの販売額が目立ちます。2022年の商業の1事業所あたり年間商品販売額は5.6億円、従業者1人あたり年間商品販売額は6,263万円で、どちらも47都道府県中4位です。1975年は前者が1.6億円、後者が3,303万円でした。小売業年間商品販売額は2021年度に2.7兆円で13位です。一方、2021年の百貨店・総合スーパー数は人口10万人あたり0.66店で35位にとどまり、2009年の1.7店から下がっています。",
+  "faq": [
+    {
+      "question": "宮城県の商業の1事業所あたり年間商品販売額は全国で何位？",
+      "answer": "2022年の宮城県の商業の1事業所あたり年間商品販売額は5.6億円で、47都道府県中4位です。大きい順で上位にあたります。1975年は1.6億円でした。"
+    },
+    {
+      "question": "宮城県の小売業年間商品販売額は全国で何位？",
+      "answer": "2021年度の宮城県の小売業年間商品販売額は2.7兆円で、47都道府県中13位です。小売業売場面積は3,031,841m²で14位、小売業従業者数は2021年に12.6万人で14位です。"
+    },
+    {
+      "question": "宮城県のコンビニ店舗数は全国で何位？",
+      "answer": "2024年度の宮城県のコンビニ店舗数は1,152店で、47都道府県中13位です。2022年度は1,165店でした。"
+    },
+    {
+      "question": "宮城県の百貨店・総合スーパーは人口に対して多い？",
+      "answer": "2021年の宮城県の百貨店・総合スーパー数は人口10万人あたり0.66店で、47都道府県中35位です。2009年は人口10万人あたり1.7店でした。"
+    }
+  ]
+}

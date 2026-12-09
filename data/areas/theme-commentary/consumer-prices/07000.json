@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "福島県の2025年の物価は、全国を100とすると総合で99、47都道府県中22位です。目立つのは光熱・水道で108.4と全国より高く、47都道府県中6位にあたります。一方、住居は93.3で全国を下回り、22位です。家賃を除く総合は99.6で20位、食料は99.4で25位と、どちらも全国平均の100に近い水準です。2013年は総合が99.1、光熱・水道が107.5でした。",
+  "faq": [
+    {
+      "question": "福島県の物価は全国で何位？",
+      "answer": "2025年の福島県の総合は全国を100として99で、47都道府県中22位です。2013年は99.1でした。全国平均の100にほぼ近い水準です。"
+    },
+    {
+      "question": "福島県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の福島県の光熱・水道は全国を100として108.4で、47都道府県中6位です。最も上位に位置する項目で、2013年は107.5でした。"
+    },
+    {
+      "question": "福島県の住居の物価は全国と比べてどうですか？",
+      "answer": "2025年の福島県の住居は全国を100として93.3で、47都道府県中22位です。全国を下回っています。2013年は91.7でした。"
+    },
+    {
+      "question": "福島県の食料の物価は全国で何位？",
+      "answer": "2025年の福島県の食料は全国を100として99.4で、47都道府県中25位です。2013年は99.1でした。家賃を除く総合は99.6で20位です。"
+    }
+  ]
+}

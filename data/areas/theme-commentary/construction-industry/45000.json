@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮崎県の建設業は、多くの指標が47都道府県中30位台にあります。従業者数は2021年に3.4万人で36位、建設業就業者総数（常住地別）は2020年に4.2万人で36位です。女性の建設業就業者は6,803人で36位、30歳未満の建設業就業者は4,051人で35位でした。元請完成工事高は2023年度に5,327億円で35位で、1975年度は1,415億円でした。一方、建築技術者の推計年収は2023年に556万円で24位と、ほかの指標より上の順位です。2020年は509万円でした。",
+  "faq": [
+    {
+      "question": "宮崎県の建設業の元請完成工事高は全国で何位？",
+      "answer": "宮崎県の元請完成工事高は2023年度に5,327億円で、47都道府県中35位です。最初の年の1975年度は1,415億円でした。"
+    },
+    {
+      "question": "宮崎県の建設業の許可業者数は全国で何位？",
+      "answer": "宮崎県の建設業の許可業者数は2023年度に4,144業者で、47都道府県中34位です。2000年度は5,182業者でした。"
+    },
+    {
+      "question": "宮崎県の建設業で働く女性は何人で、全国で何位？",
+      "answer": "宮崎県の女性の建設業就業者は2020年に6,803人で、47都道府県中36位です。建設業就業者総数（常住地別）は4.2万人で、同じく36位でした。"
+    },
+    {
+      "question": "宮崎県の建築技術者の推計年収は全国で何位？",
+      "answer": "宮崎県の建築技術者の推計年収（2022年）は2023年に556万円で、47都道府県中24位です。2020年は509万円でした。"
+    }
+  ]
+}

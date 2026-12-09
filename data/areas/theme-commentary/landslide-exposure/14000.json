@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "神奈川県の土砂災害警戒区域数は、2026年6月30日時点で1万区域で、47都道府県中30位です。順位で目立つのは土石流で、特別警戒区域数は1,124区域で43位、警戒区域数は1,683区域で41位と、いずれも下位です。地滑りの警戒区域数も55区域で44位です。一方、急傾斜地崩壊の警戒区域数は8,581区域で24位、特別警戒区域数は7,809区域で25位です。地滑りの特別警戒区域数は0区域で、順位は2位です。",
+  "faq": [
+    {
+      "question": "神奈川県の土砂災害警戒区域数は全国で何位？",
+      "answer": "神奈川県の土砂災害警戒区域数は2026年6月30日時点で1万区域で、47都道府県中30位です。特別警戒区域数は8,933区域で、29位となっています。"
+    },
+    {
+      "question": "神奈川県の急傾斜地崩壊の警戒区域数は全国で何位？",
+      "answer": "神奈川県の急傾斜地崩壊の警戒区域数は2026年6月30日時点で8,581区域で、47都道府県中24位です。特別警戒区域数は7,809区域で、25位です。"
+    },
+    {
+      "question": "神奈川県の土石流の警戒区域数は全国で何位？",
+      "answer": "神奈川県の土石流の警戒区域数は2026年6月30日時点で1,683区域で、47都道府県中41位です。特別警戒区域数は1,124区域で、43位です。"
+    },
+    {
+      "question": "神奈川県の地滑りの警戒区域数はどのくらい？",
+      "answer": "神奈川県の地滑りの警戒区域数は2026年6月30日時点で55区域で、47都道府県中44位です。特別警戒区域数は0区域で、順位は2位です。"
+    }
+  ]
+}

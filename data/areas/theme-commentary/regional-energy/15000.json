@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "新潟県の太陽光発電機のある住宅率は2023年で2.4%で、47都道府県中44位と、全国で低い側にあります。一方、家庭部門の最終エネルギー消費量は2023年度（暫定値）で33,039.22TJと13位、電力需要量は2023年度に15,636,181MWhで14位です。最終エネルギー消費量は2022年度に237,915TJで17位、1人当たりでは109.95GJで18位でした。最終エネルギー消費量は2007年度の300,867TJから2022年度の237,915TJになっています。",
+  "faq": [
+    {
+      "question": "新潟県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "新潟県の太陽光発電機のある住宅率は2023年で2.4%で、47都道府県中44位です。全国では低い側に位置しています。"
+    },
+    {
+      "question": "新潟県の家庭部門のエネルギー消費量は全国で何位？",
+      "answer": "新潟県の家庭部門の最終エネルギー消費量は2023年度（暫定値）で33,039.22TJです。47都道府県中13位で、全国では多い側に入ります。"
+    },
+    {
+      "question": "新潟県の最終エネルギー消費量は全国で何位？",
+      "answer": "新潟県の最終エネルギー消費量は2022年度で237,915TJ、47都道府県中17位です。2007年度は300,867TJでした。1人当たりでは109.95GJで18位です。"
+    },
+    {
+      "question": "新潟県の電力需要量は全国で何位？",
+      "answer": "新潟県の電力需要量は2023年度で15,636,181MWhで、47都道府県中14位です。2016年度は16,834,321MWhでした。"
+    }
+  ]
+}

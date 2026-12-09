@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "沖縄県の持ち家率は2023年に42.6%で、47都道府県中47位と最も低く、1978年の63.3%から下がっています。空き家率は2023年に9.4%で46位、持ち家の1住宅当たり延べ面積は106m²で44位といずれも下位です。一方、単独世帯割合は2020年に37.44%で10位、DID面積1km²当たりの人口密度は7,115.6人で8位と上位です。世帯数は2020年に61.5万世帯で25位でした。",
+  "faq": [
+    {
+      "question": "沖縄県の持ち家率は全国で何位？",
+      "answer": "沖縄県の持ち家率は2023年に42.6%で、47都道府県中47位と最も低くなっています。1978年は63.3%でした。"
+    },
+    {
+      "question": "沖縄県の空き家率は全国で何位？",
+      "answer": "沖縄県の空き家率は2023年に9.4%で、47都道府県中46位です。1978年は7.2%でした。"
+    },
+    {
+      "question": "沖縄県の単独世帯割合は全国で何位？",
+      "answer": "沖縄県の単独世帯割合は2020年に37.44%で、47都道府県中10位です。1980年は15.15%でした。"
+    },
+    {
+      "question": "沖縄県の持ち家の広さは全国で何位？",
+      "answer": "沖縄県の持ち家の1住宅当たり延べ面積は2023年に106m²で、47都道府県中44位です。借家は48.8m²で26位でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "神奈川県の洗濯・理容・美容・浴場業は、2021年の事業所数が1.7万事業所で47都道府県中4位、従業者数が6.3万人で3位です。2020年（2021年調査）の企業売上高は3,328億円、企業純付加価値額は1,353億円で、どちらも3位でした。映像・音声・文字情報制作業は、2021年の事業所数が900事業所で3位、従業者数が4,162人で6位です。一方、2006年の飲食店数は人口千人あたり4.39店で42位でした。1975年は4.53店でした。",
+  "faq": [
+    {
+      "question": "神奈川県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の神奈川県の洗濯・理容・美容・浴場業の事業所数は1.7万事業所で、47都道府県中4位です。従業者数は6.3万人で3位でした。"
+    },
+    {
+      "question": "神奈川県の洗濯・理容・美容・浴場業の売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の企業売上高は3,328億円で、47都道府県中3位です。企業純付加価値額も1,353億円で3位でした。"
+    },
+    {
+      "question": "神奈川県の映像・音声・文字情報制作業は全国で何位？",
+      "answer": "2021年の事業所数は900事業所で3位、従業者数は4,162人で6位です。2020年（2021年調査）の企業売上高は431億円で9位でした。"
+    },
+    {
+      "question": "神奈川県の飲食店数（人口千人あたり）は全国で何位？",
+      "answer": "2006年の飲食店数は人口千人あたり4.39店で、47都道府県中42位です。1975年は人口千人あたり4.53店でした。"
+    }
+  ]
+}

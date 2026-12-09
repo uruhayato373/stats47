@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山梨県の職業別年収では、看護師が2023年に545万円で47都道府県中4位と最も上位に入っています。一方、医師は1,217万円で42位、保育士は340万円で42位、大学准教授は737万円で44位と下位です。2020年と比べると、医師は1,863万円から1,217万円へ、大学准教授は774万円から737万円へ下がりました。看護師は502万円から545万円に上がっています。",
+  "faq": [
+    {
+      "question": "山梨県の看護師の年収は全国で何位？",
+      "answer": "山梨県の看護師の年収は2023年に545万円で、47都道府県中4位です。2020年は502万円でした。"
+    },
+    {
+      "question": "山梨県の医師の年収は全国で何位？",
+      "answer": "山梨県の医師の年収は2023年に1,217万円で、47都道府県中42位です。2020年は1,863万円でした。"
+    },
+    {
+      "question": "山梨県の保育士や介護職員の年収は全国で何位？",
+      "answer": "2023年の山梨県の保育士の年収は340万円で47都道府県中42位、介護職員は370万円で20位です。2020年は保育士が333万円、介護職員が409万円でした。"
+    },
+    {
+      "question": "山梨県の大学教授・准教授の年収は全国で何位？",
+      "answer": "2023年の山梨県の大学教授の年収は880万円で47都道府県中38位、大学准教授は737万円で44位です。2020年は教授が875万円、准教授が774万円でした。"
+    }
+  ]
+}

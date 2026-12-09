@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大分県で目立つのは認定こども園数で、2024年は0〜5歳人口10万人当たり399.9園と47都道府県中6位（最も高い側）です。2015年の156.5園から2024年は399.9園になりました。一方、保育士の平均年収は2023年に341万円で39位と低い側にあります。保育所等在所児数は保育士1人当たり9.26人で15位、保育所等数は0〜5歳人口10万人当たり685所で18位でした。",
+  "faq": [
+    {
+      "question": "大分県の認定こども園数は全国で何位？",
+      "answer": "大分県の認定こども園数は、2024年に0〜5歳人口10万人当たり399.9園で、47都道府県中6位です。2015年は156.5園でした。"
+    },
+    {
+      "question": "大分県の保育士の平均年収は全国で何位？",
+      "answer": "大分県の保育士の平均年収は2023年に341万円で、47都道府県中39位です。2020年は342万円でした。"
+    },
+    {
+      "question": "大分県の保育士1人当たりの在所児数は全国で何位？",
+      "answer": "大分県の保育所等在所児数は、2020年に保育士1人当たり9.26人で、47都道府県中15位です。2002年は6.67人でした。"
+    },
+    {
+      "question": "大分県の保育所等利用率は全国で何位？",
+      "answer": "大分県の保育所等利用率（在所児数／定員数）は、2020年に90.3%で、47都道府県中30位です。1975年は96.9%でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "秋田県の建設業は、全国の中では下位に位置する指標が目立ちます。2023年度の元請完成工事高は4,513億円で47都道府県中40位、許可業者数は3,607業者で同じく40位です。2020年の30歳未満の建設業就業者は3,512人で40位、女性の建設業就業者は6,067人で39位でした。一方、55歳以上の建設業就業者は2.1万人で29位と、他の年齢層より順位が高くなっています。元請完成工事高は1975年度の1,754億円から2023年度の4,513億円となりました。",
+  "faq": [
+    {
+      "question": "秋田県の建設業の元請完成工事高は全国で何位？",
+      "answer": "2023年度の秋田県の元請完成工事高は4,513億円で、47都道府県中40位です。1975年度は1,754億円でした。"
+    },
+    {
+      "question": "秋田県の建設業の許可業者数は全国で何位？",
+      "answer": "2023年度の秋田県の建設業許可業者数は3,607業者で、47都道府県中40位です。2000年度は3,450業者でした。"
+    },
+    {
+      "question": "秋田県の建設業で働く若者や女性は全国で何位？",
+      "answer": "2020年の秋田県の30歳未満の建設業就業者は3,512人で47都道府県中40位、女性の建設業就業者は6,067人で39位です。"
+    },
+    {
+      "question": "秋田県の建築技術者の推計年収は全国で何位？",
+      "answer": "2023年の秋田県の建築技術者の推計年収（2022年）は523万円で、47都道府県中35位です。2020年は467万円でした。"
+    }
+  ]
+}

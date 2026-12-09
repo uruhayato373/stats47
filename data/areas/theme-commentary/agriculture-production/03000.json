@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "岩手県は、乳用牛の飼養戸数が2025年2月1日現在650戸で全国2位、年間生乳生産量が2025年（確報）196,015tで4位、乳用牛飼養頭数が2025年3.8万頭で4位と、酪農が目立ちます。耕地面積は2024年度146,000haで5位です。農家数は2019年52,688戸で7位、農業産出額は2024年3,269億円で10位です。農業産出額は1975年の2,494億円から2024年の3,269億円となっています。",
+  "faq": [
+    {
+      "question": "岩手県の農業産出額は全国で何位？",
+      "answer": "岩手県の農業産出額は2024年で3,269億円となり、47都道府県中10位です。1975年は2,494億円でした。"
+    },
+    {
+      "question": "岩手県の生乳生産量は全国で何位？",
+      "answer": "岩手県の年間生乳生産量は2025年（確報）で196,015tあり、47都道府県中4位です。乳用牛飼養頭数も2025年に3.8万頭で4位です。"
+    },
+    {
+      "question": "岩手県の乳用牛の飼養戸数は全国で何位？",
+      "answer": "岩手県の乳用牛の飼養戸数は2025年2月1日現在で650戸あり、47都道府県中2位です。全国でも上位の酪農県といえます。"
+    },
+    {
+      "question": "岩手県の耕地面積は全国で何位？",
+      "answer": "岩手県の耕地面積は2024年度で146,000haあり、47都道府県中5位です。1975年度は168,400haでした。"
+    }
+  ]
+}

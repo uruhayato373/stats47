@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "宮崎県で順位が目立つのは歯科健診と野菜摂取量です。歯科健診受診延人員は2023年度に人口千人当たり29.2人で47都道府県中9位と上位で、2021年度の29.4人からほぼ横ばいです。一方、2024年10〜11月の野菜摂取量は男性が238g/日で41位、女性が234g/日で39位と下位です。特定健診受診率は2024年度に56.12%で38位でした。メタボ該当割合は17.93%で14位です。",
+  "faq": [
+    {
+      "question": "宮崎県の歯科健診受診延人員は全国で何位？",
+      "answer": "2023年度の宮崎県の歯科健診受診延人員は人口千人当たり29.2人で、47都道府県中9位です。2021年度は29.4人でした。"
+    },
+    {
+      "question": "宮崎県の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の年齢調整した野菜摂取量は、男性が238g/日で47都道府県中41位、女性が234g/日で39位です。いずれも下位にあたります。"
+    },
+    {
+      "question": "宮崎県の特定健診受診率は全国で何位？",
+      "answer": "2024年度の宮崎県の特定健診受診率は56.12%で、47都道府県中38位です。特定保健指導実施率は29.88%で24位でした。"
+    },
+    {
+      "question": "宮崎県のメタボ該当割合は全国で何位？",
+      "answer": "2024年度、特定健診受診者のうちメタボに該当する人の割合は宮崎県で17.93%です。47都道府県中14位で、割合が高いほうから数えた順位です。"
+    }
+  ]
+}

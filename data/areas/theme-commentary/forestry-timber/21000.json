@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "岐阜県は製材工場数（7.5kW以上）が2024年（確報）で156工場あり、47都道府県中1位で最も多い県です。林野面積割合は2019年に79%で2位、林道延長は2022年度に6,112kmで3位と、森林の広がりと道の整備でも上位にあります。森林面積は2019年に838,589haで5位です。素材生産量は2024年（確報）で434千m³、16位でした。",
+  "faq": [
+    {
+      "question": "岐阜県の森林面積は全国で何位？",
+      "answer": "岐阜県の森林面積は2019年に838,589haで、47都道府県中5位です。1980年は854,089haでした。"
+    },
+    {
+      "question": "岐阜県の製材工場数は全国で何位？",
+      "answer": "岐阜県の製材工場数（7.5kW以上）は2024年（確報）で156工場あり、47都道府県中1位で最も多くなっています。"
+    },
+    {
+      "question": "岐阜県の林野面積割合や林道延長は全国で何位？",
+      "answer": "林野面積割合は2019年に79%で2位です。林道延長は2022年度に6,112kmで3位です。林道延長は1980年度には3,827kmでした。"
+    },
+    {
+      "question": "岐阜県のひのきの素材生産量は全国で何位？",
+      "answer": "岐阜県のひのきの素材生産量は2024年（確報）で177千m³、47都道府県中5位です。すぎは228千m³で14位でした。"
+    }
+  ]
+}

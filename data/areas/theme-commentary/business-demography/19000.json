@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "山梨県の廃業率（雇用保険適用事業所）は2024年度で2.8%、47都道府県中47位で、最も低い水準です。年度内の消滅事業所数も421所で46位と少ない側にあります。一方、開業率は3.9%で9位と上位に入っています。年度内の新規成立事業所数は592所で35位です。2021年の会社・個人経営の企業総数は2.9万企業等で41位でした。",
+  "faq": [
+    {
+      "question": "山梨県の開業率は全国で何位？",
+      "answer": "山梨県の2024年度の開業率（雇用保険適用事業所）は3.9%で、47都道府県中9位です。2022年度は3.5%でした。"
+    },
+    {
+      "question": "山梨県の廃業率は全国で何位？",
+      "answer": "山梨県の2024年度の廃業率（雇用保険適用事業所）は2.8%で、47都道府県中47位、つまり最も低い水準です。2022年度は2.7%でした。"
+    },
+    {
+      "question": "山梨県の新規成立事業所数と消滅事業所数は？",
+      "answer": "2024年度の年度内の新規成立事業所数は592所で35位、消滅事業所数は421所で46位です。2022年度は新規成立が529所、消滅が401所でした。"
+    },
+    {
+      "question": "山梨県の企業総数は全国で何位？",
+      "answer": "2021年の山梨県の会社・個人経営の企業総数は2.9万企業等で、47都道府県中41位です。常用雇用者0〜4人の企業数は2.3万企業等で39位でした。"
+    }
+  ]
+}

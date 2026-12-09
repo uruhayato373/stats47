@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "広島県で最も目立つのは保育士の平均年収で、2023年は453万円と47都道府県中3位(最も高い方から3番目)です。2020年は360万円でした。保育所等利用申込者数も2025年4月1日現在6.4万人で11位と上位です。一方、育児をしている人の就業率は2022年に84.7%で35位、保育所等利用率(在所児数／定員数)は2020年に88.6%で36位と下位です。1975年の利用率は93.2%でした。",
+  "faq": [
+    {
+      "question": "広島県の保育士の平均年収は全国で何位？",
+      "answer": "広島県の保育士の平均年収は2023年に453万円で、47都道府県中3位です。最も高い方から3番目にあたります。2020年は360万円でした。"
+    },
+    {
+      "question": "広島県の保育所等利用申込者数は全国で何位？",
+      "answer": "広島県の保育所等利用申込者数は、2025年4月1日現在で6.4万人です。47都道府県中11位で、上位に入っています。"
+    },
+    {
+      "question": "広島県の育児をしている人の就業率は全国で何位？",
+      "answer": "広島県の育児をしている人の就業率は2022年に84.7%で、47都道府県中35位です。順位は下位に位置しています。"
+    },
+    {
+      "question": "広島県の保育所等利用率は全国で何位？",
+      "answer": "広島県の保育所等利用率(在所児数／定員数)は2020年に88.6%で、47都道府県中36位です。1975年は93.2%でした。"
+    }
+  ]
+}

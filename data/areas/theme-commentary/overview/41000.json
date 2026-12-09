@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "green-tea-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "cultivated-land-area-ratio",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "crude-birth-rate",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "transport-communication-expenditure-ratio-multi-person-households",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "fresh-udon-soba-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "total-overnight-guests",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020年"
+    }
+  ],
+  "summary": "佐賀県のデータで目立つのは、緑茶への支出です。県庁所在市の2025年の値は5,399円で、47都道府県中2位と上位に入ります。耕地面積比率は2024年度で20.3%、47都道府県中3位です。2023年の粗出生率は人口千人あたり6.47人で、47都道府県中5位でした。一方、生うどん・そばへの支出（県庁所在市）は2025年に2,870円で、47都道府県中46位と低い位置にあります。2024年の延べ宿泊者数は200万人泊で、47都道府県中45位です。",
+  "faq": [
+    {
+      "question": "佐賀県の緑茶への支出は全国で何位？",
+      "answer": "県庁所在市の2025年の緑茶への支出は5,399円で、47都道府県中2位です。全国でも最も高い水準の一つです。"
+    },
+    {
+      "question": "佐賀県の耕地面積比率は全国で何位？",
+      "answer": "2024年度の耕地面積比率は20.3%で、47都道府県中3位です。耕地が県の面積に占める割合が高い県といえます。"
+    },
+    {
+      "question": "佐賀県の出生率は全国で何位？",
+      "answer": "2023年の粗出生率は人口千人あたり6.47人で、47都道府県中5位です。全国の中で上位に入っています。"
+    },
+    {
+      "question": "佐賀県の延べ宿泊者数は全国で何位？",
+      "answer": "2024年の延べ宿泊者数は200万人泊で、47都道府県中45位です。全国の中では少ない側に位置しています。"
+    }
+  ]
+}

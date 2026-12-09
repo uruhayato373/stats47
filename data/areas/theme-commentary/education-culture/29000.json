@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "奈良県の教育・文化では、県内大学入学割合（同県出身入学者中）が2024年度に15.2%で、47都道府県中46位と最も低い水準に近い位置にあります。一方、小学校・中学校・高等学校の数（可住地100km²当たり）はいずれも47都道府県中10位です。2024年度は小学校21.78校、中学校12.41校、高等学校5.74校でした。演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は2021年に6.7%で8位、図書館数（人口100万人当たり）は25.1館で38位です。",
+  "faq": [
+    {
+      "question": "奈良県の県内大学入学割合は全国で何位？",
+      "answer": "奈良県の県内大学入学割合（同県出身入学者中）は2024年度に15.2%で、47都道府県中46位です。1980年度は13.1%でした。"
+    },
+    {
+      "question": "奈良県の小学校数は全国で何位？",
+      "answer": "奈良県の小学校数は可住地100km²当たり21.78校（2024年度）で、47都道府県中10位です。1975年度は32.74校でした。"
+    },
+    {
+      "question": "奈良県の図書館数は全国で何位？",
+      "answer": "奈良県の図書館数は人口100万人当たり25.1館（2021年）で、47都道府県中38位です。1975年は11.1館でした。"
+    },
+    {
+      "question": "奈良県の演芸・演劇・舞踊の鑑賞は全国で何位？",
+      "answer": "奈良県の演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は2021年に6.7%で、47都道府県中8位です。"
+    }
+  ]
+}

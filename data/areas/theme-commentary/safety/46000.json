@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "鹿児島県の安全分野では、火災出火件数が2023年に人口10万人あたり43.8件で、47都道府県中6位（多い方から数えた順位）と目立ちます。交通事故死者数も2024年に人口10万人あたり3.5人で8位です。一方、検挙率は2023年に40.7%で34位と低い側にあります。刑法犯認知件数は人口千人あたり4.34件で30位、交通事故発生件数は人口10万人あたり187.4件で27位です。刑法犯認知件数は1975年の6.63件から減っています。",
+  "faq": [
+    {
+      "question": "鹿児島県の火災出火件数は全国で何位？",
+      "answer": "2023年の火災出火件数は人口10万人あたり43.8件で、47都道府県中6位です。1975年は39.5件でした。火災死者は2023年に26人で、23位です。"
+    },
+    {
+      "question": "鹿児島県の交通事故死者数は全国で何位？",
+      "answer": "2024年の交通事故死者数は人口10万人あたり3.5人で、47都道府県中8位です。1975年は9.4人でした。発生件数は人口10万人あたり187.4件で27位です。"
+    },
+    {
+      "question": "鹿児島県の検挙率は全国で何位？",
+      "answer": "2023年の検挙率は40.7%で、47都道府県中34位です。1975年は61.2%でした。全国では低い側に位置しています。"
+    },
+    {
+      "question": "鹿児島県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の刑法犯認知件数は人口千人あたり4.34件で、47都道府県中30位です。1975年は人口千人あたり6.63件でした。"
+    }
+  ]
+}

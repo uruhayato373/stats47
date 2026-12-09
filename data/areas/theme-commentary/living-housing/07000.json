@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "福島県の暮らし・住まいで目立つのは、核家族世帯率です。2020年は51.9%で、47都道府県中43位と、全国で低いほうから5番目です。1980年は53.16%でした。持ち家延べ面積（1住宅当たり）は2023年に139.2m²で13位と上位にあります。DID人口密度はDID面積1km²当たり4,086.7人で36位、2000年は4,555.4人でした。空き家率は2023年に15.2%で29位、1978年の5.3%から上がっています。",
+  "faq": [
+    {
+      "question": "福島県の核家族世帯率は全国で何位？",
+      "answer": "2020年の福島県の核家族世帯率は51.9%で、47都道府県中43位です。1980年は53.16%でした。"
+    },
+    {
+      "question": "福島県の持ち家の広さは全国で何位？",
+      "answer": "2023年の福島県の持ち家延べ面積（1住宅当たり）は139.2m²で、47都道府県中13位です。1978年は123.3m²でした。"
+    },
+    {
+      "question": "福島県の空き家率は全国で何位？",
+      "answer": "2023年の福島県の空き家率は15.2%で、47都道府県中29位です。1978年は5.3%でした。"
+    },
+    {
+      "question": "福島県の持ち家率は全国で何位？",
+      "answer": "2023年の福島県の持ち家率は68.3%で、47都道府県中21位です。1978年は70.1%でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "福島県の道の駅数は2026年に37か所で、47都道府県中7位と上位です。バス事業者数は2013年度に170社で13位でした。一方、他市区町村への通勤者比率は2020年に22.5%で38位と下位です。この比率は1975年の8.8%から上がっています。自家用車通勤・通学者数は2020年に63.4万人で17位で、2010年の64.6万人から2020年は63.4万人になりました。",
+  "faq": [
+    {
+      "question": "福島県の道の駅数は全国で何位？",
+      "answer": "福島県の道の駅数は2026年に37か所で、47都道府県中7位です。最も多い側に入る上位の順位です。"
+    },
+    {
+      "question": "福島県のバス事業者数は全国で何位？",
+      "answer": "福島県のバス事業者数は2013年度に170社で、47都道府県中13位です。1975年度は8社でした。"
+    },
+    {
+      "question": "福島県の自家用車通勤・通学者数は増えている？",
+      "answer": "福島県の自家用車通勤・通学者数は、2010年の64.6万人から2020年は63.4万人でした。2020年の順位は47都道府県中17位です。"
+    },
+    {
+      "question": "福島県の他市区町村への通勤者比率は全国で何位？",
+      "answer": "福島県の他市区町村への通勤者比率は2020年に22.5%で、47都道府県中38位です。1975年は8.8%でした。"
+    }
+  ]
+}

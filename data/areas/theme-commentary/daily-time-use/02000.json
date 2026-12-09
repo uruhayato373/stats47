@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "青森県の女性の睡眠時間は2021年に482分で、47都道府県中1位(最も長い)です。男性の睡眠時間も491分で2位です。仕事時間も長く、女性有業者は327分で1位、男性有業者は405分で2位です。一方、男性の家事時間は20分で46位、男性有業者の趣味・娯楽時間は39分で45位と、短い側にあります。女性有業者の仕事時間は1981年の399分から327分になりました。",
+  "faq": [
+    {
+      "question": "青森県の女性の睡眠時間は全国で何位？",
+      "answer": "2021年の青森県の女性の睡眠時間は482分で、47都道府県中1位(最も長い)です。1986年は474分でした。"
+    },
+    {
+      "question": "青森県の男性の睡眠時間は全国で何位？",
+      "answer": "2021年の青森県の男性の睡眠時間は491分で、47都道府県中2位です。1986年は492分でした。"
+    },
+    {
+      "question": "青森県の有業者の仕事時間は全国で何位？",
+      "answer": "2021年の青森県の仕事時間は、女性有業者が327分で1位、男性有業者が405分で2位です。1981年は女性有業者が399分、男性有業者が471分でした。"
+    },
+    {
+      "question": "青森県の男性の家事時間は全国で何位？",
+      "answer": "2021年の青森県の男性の家事時間は20分で、47都道府県中46位です。1991年は13分でした。女性の家事時間は147分で36位です。"
+    }
+  ]
+}

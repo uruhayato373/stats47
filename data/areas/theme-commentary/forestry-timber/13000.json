@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "東京都の森林面積は2019年で76,160haで、47都道府県中46位と全国で下位に位置します。製材工場数（7.5kW以上）は2024年（確報）で16工場、45位です。製材品出荷量は5千m³で44位、林道延長は2022年度で498kmで44位でした。林野面積割合は2019年に34.7%で、1980年の36.8%より低くなっています。",
+  "faq": [
+    {
+      "question": "東京都の森林面積は全国で何位？",
+      "answer": "東京都の森林面積は2019年で76,160haで、47都道府県中46位です。全国では少ない側に位置します。1980年は79,426haでした。"
+    },
+    {
+      "question": "東京都の素材生産量は全国で何位？",
+      "answer": "東京都の素材生産量は2024年（確報）で44千m³で、47都道府県中43位です。内訳はすぎが23千m³で42位、ひのきが18千m³で29位です。"
+    },
+    {
+      "question": "東京都の製材工場数は全国で何位？",
+      "answer": "東京都の製材工場数（7.5kW以上）は2024年（確報）で16工場で、47都道府県中45位です。製材品出荷量は5千m³で44位でした。"
+    },
+    {
+      "question": "東京都の林道延長は以前と比べてどう変わった？",
+      "answer": "東京都の林道延長は1980年度の378kmから、2022年度には498kmになりました。2022年度の順位は47都道府県中44位です。"
+    }
+  ]
+}

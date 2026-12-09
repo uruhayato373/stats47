@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大分県は知的障害者援護施設の整備が全国で上位にあります。2011年の定員数は人口10万人あたり91.9人、在所者数は90.3人で、どちらも47都道府県中5位です。施設数は人口100万人あたり15.1所で8位でした。身体障害者手帳交付数は2023年度に人口千人あたり50.3人で8位です。精神及び行動の障害の入院受療率は人口10万対304人で7位、外来は152人で42位でした。障害者就職率は2024年度に48.3%で21位です。",
+  "faq": [
+    {
+      "question": "大分県の知的障害者援護施設の定員数は全国で何位？",
+      "answer": "2011年の大分県の知的障害者援護施設定員数は人口10万人あたり91.9人で、47都道府県中5位です。1975年は56.9人でした。"
+    },
+    {
+      "question": "大分県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の大分県の身体障害者手帳交付数は人口千人あたり50.3人で、47都道府県中8位です。1975年度は38.5人でした。"
+    },
+    {
+      "question": "大分県の障害者就職率は全国で何位？",
+      "answer": "2024年度の大分県の障害者就職率（ハローワーク）は48.3%で、47都道府県中21位です。2019年度は50.4%でした。"
+    },
+    {
+      "question": "大分県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の入院の受療率は人口10万対304人で47都道府県中7位、外来は152人で42位です。入院は高い方、外来は低い方に位置します。"
+    }
+  ]
+}

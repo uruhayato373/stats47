@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "島根県の職業別年収で順位が最も高いのは大学教授で、2023年は1,000万円、47都道府県中18位です。小中学校教員は579万円で44都道府県中27位でした。一方、ソフトウェア作成者は435万円で47都道府県中43位と低く、2020年の442万円から下がっています。保育士は353万円で35位です。医師は2023年に1,434万円で29位となり、2020年の1,243万円から上がっています。",
+  "faq": [
+    {
+      "question": "島根県の医師の年収は全国で何位？",
+      "answer": "島根県の医師の年収は2023年で1,434万円、47都道府県中29位です。2020年は1,243万円でした。"
+    },
+    {
+      "question": "島根県のソフトウェア作成者の年収は全国で何位？",
+      "answer": "2023年のソフトウェア作成者の年収は435万円で、47都道府県中43位です。2020年の442万円から下がっています。"
+    },
+    {
+      "question": "島根県の大学教授の年収は全国で何位？",
+      "answer": "島根県の大学教授の年収は2023年で1,000万円、47都道府県中18位です。2020年は958万円でした。"
+    },
+    {
+      "question": "島根県の保育士や介護職員の年収は全国で何位？",
+      "answer": "2023年の保育士は353万円で47都道府県中35位、介護職員は354万円で47都道府県中29位です。2020年はそれぞれ335万円、341万円でした。"
+    }
+  ]
+}

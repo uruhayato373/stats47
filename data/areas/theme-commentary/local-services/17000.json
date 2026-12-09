@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "石川県で順位が最も高いのは、2006年の飲食店数（人口千人あたり）で6.03店、47都道府県中12位です。1975年は5.22店でした。映像・音声・文字情報制作業の企業売上高は285億円で13位、従業者数は1,311人で20位、事業所数は139事業所で22位です。一方、洗濯・理容・美容・浴場業の事業所数は3,633事業所で34位、従業者数は1万人で31位となっています。",
+  "faq": [
+    {
+      "question": "石川県の飲食店数（人口千人あたり）は全国で何位？",
+      "answer": "2006年の石川県の飲食店数は人口千人あたり6.03店で、47都道府県中12位です。1975年は5.22店でした。"
+    },
+    {
+      "question": "石川県の映像・音声・文字情報制作業の企業売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の石川県の映像・音声・文字情報制作業の企業売上高は285億円で、47都道府県中13位です。"
+    },
+    {
+      "question": "石川県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の石川県の洗濯・理容・美容・浴場業の事業所数は3,633事業所で、47都道府県中34位です。従業者数は1万人で31位です。"
+    },
+    {
+      "question": "石川県の洗濯・理容・美容・浴場業の企業売上高は？",
+      "answer": "2020年（2021年調査）の企業売上高は429億円で27位、企業純付加価値額は168億円で29位です。いずれも47都道府県中の順位です。"
+    }
+  ]
+}

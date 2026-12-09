@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "長野県のボランティア年間行動者率（10歳以上）は2021年で22%、47都道府県中10位です。2001年は37.1%でした。図書館蔵書数は2021年に1,090万冊で11位、2005年の771万冊より多くなっています。市区町村長選挙投票率は2019年に69.23%で、40都道府県中10位です。まちづくり活動の年間行動者率（10歳以上）は2021年に10.4%で15位です。いずれも上位から中位に位置しています。",
+  "faq": [
+    {
+      "question": "長野県のボランティア年間行動者率は全国で何位？",
+      "answer": "2021年の長野県のボランティア年間行動者率（10歳以上）は22%で、47都道府県中10位です。2001年は37.1%でした。"
+    },
+    {
+      "question": "長野県の図書館蔵書数は全国で何位？",
+      "answer": "2021年の長野県の図書館蔵書数は1,090万冊で、47都道府県中11位です。2005年は771万冊でした。"
+    },
+    {
+      "question": "長野県の市区町村長選挙投票率は全国で何位？",
+      "answer": "2019年の長野県の市区町村長選挙投票率は69.23%で、40都道府県中10位です。2007年は71.28%でした。"
+    },
+    {
+      "question": "長野県の都道府県議会議員選挙投票率は全国で何位？",
+      "answer": "2019年の長野県の都道府県議会議員選挙投票率は47.57%で、41都道府県中16位です。2007年は57.26%でした。"
+    }
+  ]
+}

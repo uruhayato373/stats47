@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "新潟県の市民参加と地域活動では、選挙の投票率が目立ちます。2019年の市区町村長選挙投票率は69.58%で40都道府県中8位、都道府県議会議員選挙投票率は49.77%で41都道府県中9位です。ただし、どちらも2007年の75.33%、61.12%より低くなっています。図書館蔵書数は2021年に817万冊で17位、2005年の575万冊より多くなりました。ボランティア年間行動者率は2021年に19.3%で24位で、2001年の28.3%より低い値です。",
+  "faq": [
+    {
+      "question": "新潟県の市区町村長選挙投票率は全国で何位？",
+      "answer": "2019年の新潟県の市区町村長選挙投票率は69.58%で、データのある40都道府県中8位です。2007年は75.33%でした。"
+    },
+    {
+      "question": "新潟県の都道府県議会議員選挙投票率は全国で何位？",
+      "answer": "2019年の新潟県の都道府県議会議員選挙投票率は49.77%で、データのある41都道府県中9位です。2007年の61.12%と比べて低くなっています。"
+    },
+    {
+      "question": "新潟県の図書館蔵書数は全国で何位？",
+      "answer": "2021年の新潟県の図書館蔵書数は817万冊で、47都道府県中17位です。2005年は575万冊でした。"
+    },
+    {
+      "question": "新潟県のボランティア年間行動者率は全国で何位？",
+      "answer": "2021年の新潟県のボランティア年間行動者率（10歳以上）は19.3%で、47都道府県中24位です。2001年は28.3%でした。"
+    }
+  ]
+}

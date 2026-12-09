@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "岐阜県の単独世帯割合は2020年に29.36%で、47都道府県中45位と全国で最も低い側にあります。1980年の9.75%からは上がっています。持ち家率は2023年に73.7%で6位、核家族世帯率は2020年に57.3%で6位と、どちらも上位です。持ち家の1住宅あたり延べ面積は141.9m²で12位です。空き家率は2023年に16.1%で21位、1978年は7.2%でした。",
+  "faq": [
+    {
+      "question": "岐阜県の持ち家率は全国で何位？",
+      "answer": "岐阜県の持ち家率は2023年に73.7%で、47都道府県中6位です。1978年は75.2%でした。全国でも高い側に位置しています。"
+    },
+    {
+      "question": "岐阜県の単独世帯割合は全国で何位？",
+      "answer": "岐阜県の単独世帯割合は2020年に29.36%で、47都道府県中45位です。1980年は9.75%でした。全国で最も低い側にあたります。"
+    },
+    {
+      "question": "岐阜県の空き家率は全国で何位？",
+      "answer": "岐阜県の空き家率は2023年に16.1%で、47都道府県中21位です。1978年は7.2%でした。順位は真ん中あたりです。"
+    },
+    {
+      "question": "岐阜県の持ち家の広さは全国で何位？",
+      "answer": "岐阜県の持ち家の延べ面積は1住宅あたり141.9m²(2023年)で、47都道府県中12位です。1978年は129m²でした。借家は50.8m²で13位です。"
+    }
+  ]
+}

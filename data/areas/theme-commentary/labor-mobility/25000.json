@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "滋賀県の離職率は2022年に3.1%で、47都道府県中46位と、全国で最も低い水準に近い位置です。1977年は4%でした。有効求人倍率は2022年度に1.08倍で41位、失業率は2020年に3.4%で37位です。一方、転職率は2022年に4.4%で10位、テレワーク率は2022年に14.8%で11位と上位です。離職する人の割合は低めで、転職やテレワークの割合は高い位置にあります。",
+  "faq": [
+    {
+      "question": "滋賀県の離職率は全国で何位？",
+      "answer": "滋賀県の離職率は2022年に3.1%で、47都道府県中46位です。全国で最も低い水準に近い位置にあたります。1977年は4%でした。"
+    },
+    {
+      "question": "滋賀県の転職率は全国で何位？",
+      "answer": "滋賀県の転職率は2022年に4.4%で、47都道府県中10位です。1977年は2.6%でした。全国の中でも高いほうに入ります。"
+    },
+    {
+      "question": "滋賀県の有効求人倍率は全国で何位？",
+      "answer": "滋賀県の有効求人倍率は2022年度に1.08倍で、47都道府県中41位です。1975年度は0.69倍でした。"
+    },
+    {
+      "question": "滋賀県のテレワーク率は全国で何位？",
+      "answer": "滋賀県のテレワーク率は2022年に14.8%で、47都道府県中11位です。全国の中でも高いほうに入ります。"
+    }
+  ]
+}

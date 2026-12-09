@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "宮崎県の開業率（雇用保険適用事業所）は2024年度に3.7%で、47都道府県中11位と上位に入っています。2022年度は3.5%でした。廃業率は2024年度に3.5%で25位、2022年度は2.9%でした。年度内の新規成立事業所数は2024年度に842所で26位、2022年度は774所です。一方、2021年の会社・個人経営の企業総数は3.2万企業等で35位、従業者総数は25.8万人で37位と、規模を示す指標は下位に位置しています。",
+  "faq": [
+    {
+      "question": "宮崎県の開業率は全国で何位？",
+      "answer": "宮崎県の開業率（雇用保険適用事業所）は2024年度に3.7%で、47都道府県中11位です。大きい順で上位に入っています。2022年度は3.5%でした。"
+    },
+    {
+      "question": "宮崎県の廃業率は全国で何位？",
+      "answer": "宮崎県の廃業率（雇用保険適用事業所）は2024年度に3.5%で、47都道府県中25位です。2022年度は2.9%でした。"
+    },
+    {
+      "question": "宮崎県の新規成立事業所数と消滅事業所数は？",
+      "answer": "2024年度の年度内の新規成立事業所数は842所で26位、消滅事業所数は786所で34位です。2022年度は新規成立が774所、消滅が650所でした。"
+    },
+    {
+      "question": "宮崎県の企業総数は全国で何位？",
+      "answer": "2021年の会社・個人経営の企業総数は3.2万企業等で、47都道府県中35位です。常用雇用者0〜4人の企業数は2.5万企業等で34位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "兵庫県の小売業は、事業所数が2021年度で3.6万事業所、従業者数が2021年で27.1万人となり、いずれも47都道府県中8位です。年間商品販売額は2021年度で5.2兆円、売場面積は5,385,360m²で、どちらも9位です。コンビニ店舗数は2024年度で1,955店と9位で、2022年度の1,983店から店数は減っています。百貨店・総合スーパーは2021年に人口10万人あたり1.03店で15位、2009年の2.04店から減りました。",
+  "faq": [
+    {
+      "question": "兵庫県の小売業の事業所数は全国で何位？",
+      "answer": "兵庫県の小売業事業所数は2021年度で3.6万事業所で、47都道府県中8位です。小売業従業者数も2021年で27.1万人と、8位になっています。"
+    },
+    {
+      "question": "兵庫県の小売業の年間商品販売額は全国で何位？",
+      "answer": "兵庫県の小売業年間商品販売額は2021年度で5.2兆円で、47都道府県中9位です。売場面積は5,385,360m²で、同じく9位です。"
+    },
+    {
+      "question": "兵庫県のコンビニは何店あり、全国で何位？",
+      "answer": "兵庫県のコンビニ店舗数は2024年度で1,955店で、47都道府県中9位です。2022年度は1,983店で、それより少なくなっています。"
+    },
+    {
+      "question": "兵庫県の商業の1事業所あたり年間商品販売額はどのくらい？",
+      "answer": "兵庫県の商業の1事業所あたり年間商品販売額は2022年で4.1億円で、47都道府県中10位です。1975年は9,160万円でした。従業者1人あたりでは2022年に4,548万円で11位です。"
+    }
+  ]
+}

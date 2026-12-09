@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "新潟県の洗濯・理容・美容・浴場業は、2021年の事業所数が7,951事業所で47都道府県中12位です。従業者数は2.1万人で14位、2020年の企業売上高は879億円で14位、企業純付加価値額は348億円で14位と、いずれも上位に入ります。映像・音声・文字情報制作業は、事業所数が166事業所で16位、従業者数が1,776人で15位です。飲食店数は人口千人あたり5.17店(2006年)で32位となっており、1975年の3.77店と比べて多くなっています。",
+  "faq": [
+    {
+      "question": "新潟県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "新潟県の洗濯・理容・美容・浴場業の事業所数は、2021年時点で7,951事業所です。全国47都道府県中12位で、多い方から数えて上位に位置しています。"
+    },
+    {
+      "question": "新潟県の洗濯・理容・美容・浴場業の売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の企業売上高は879億円で、47都道府県中14位です。企業純付加価値額は348億円で、同じく14位です。"
+    },
+    {
+      "question": "新潟県の映像・音声・文字情報制作業は全国で何位？",
+      "answer": "2021年の事業所数は166事業所で16位、従業者数は1,776人で15位です。2020年（2021年調査）の企業売上高は251億円で、15位となっています。"
+    },
+    {
+      "question": "新潟県の飲食店数は人口に対して多い？",
+      "answer": "2006年の飲食店数は人口千人あたり5.17店で、47都道府県中32位です。1975年は人口千人あたり3.77店でした。"
+    }
+  ]
+}

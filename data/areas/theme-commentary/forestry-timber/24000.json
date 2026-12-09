@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "三重県の製材工場数（7.5kW以上）は2024年（確報）で152工場あり、47都道府県中3位です。ひのきの素材生産量は129千m³で9位に入っています。すぎの素材生産量は164千m³で19位、素材生産量全体は304千m³で20位です。森林面積は2019年に370,850haで24位で、1980年の380,510haから変わっています。林道延長は2022年度に2,179kmで23位でした。",
+  "faq": [
+    {
+      "question": "三重県の製材工場数は全国で何位？",
+      "answer": "三重県の製材工場数（7.5kW以上）は2024年（確報）で152工場で、47都道府県中3位です。この分野の指標の中で最も順位が高くなっています。"
+    },
+    {
+      "question": "三重県のひのきの素材生産量は全国で何位？",
+      "answer": "三重県のひのきの素材生産量は2024年（確報）で129千m³で、47都道府県中9位です。すぎの素材生産量は164千m³で19位となっています。"
+    },
+    {
+      "question": "三重県の森林面積は全国で何位？",
+      "answer": "三重県の森林面積は2019年で370,850haで、47都道府県中24位です。1980年は380,510haでした。林野面積割合は2019年に64.2%で25位です。"
+    },
+    {
+      "question": "三重県の林道延長はどのくらい？",
+      "answer": "三重県の林道延長は2022年度で2,179kmで、47都道府県中23位です。1980年度は1,349kmでした。"
+    }
+  ]
+}

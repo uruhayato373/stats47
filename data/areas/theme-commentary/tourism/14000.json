@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "tourism",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "total-overnight-guests",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "room-utilization-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "total-overnight-guests-foreign",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "actual-overnight-guests",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "inbound-visitors-by-destination",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "domestic-travel-consumption-by-destination",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "inbound-travel-consumption-by-destination",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "神奈川県の客室稼働率は2024年に72.8%で、全国47都道府県中4位です。実宿泊者数は1,649万人で6位、延べ宿泊者数（総数）は2,148万人泊で7位、外国人延べ宿泊者数は384万人泊で8位と、宿泊に関する指標は上位に並びます。延べ宿泊者数は2009年の1,138万人泊から2024年の2,148万人泊になり、外国人延べ宿泊者数は2009年の60.9万人泊から384万人泊になりました。",
+  "faq": [
+    {
+      "question": "神奈川県の客室稼働率は全国で何位？",
+      "answer": "2024年の神奈川県の客室稼働率は72.8%で、全国47都道府県中4位です。2009年は69.4%でした。"
+    },
+    {
+      "question": "神奈川県の延べ宿泊者数は全国で何位？",
+      "answer": "2024年の延べ宿泊者数（総数）は2,148万人泊で、47都道府県中7位です。2009年は1,138万人泊でした。実宿泊者数は1,649万人で6位です。"
+    },
+    {
+      "question": "神奈川県の外国人の宿泊者数は全国で何位？",
+      "answer": "2024年の外国人延べ宿泊者数は384万人泊で、47都道府県中8位です。2009年は60.9万人泊でした。"
+    },
+    {
+      "question": "神奈川県の旅行者の県内消費額は全国で何位？",
+      "answer": "2025年（暦年）の日本人旅行者の県内消費額は7,298億円で7位、訪日外国人旅行者の県内消費額は2,069億円で9位です。訪日外国人の訪問者数（推計）は381万人で6位です。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "岡山県で順位が最も高いのは空港数で、2007年は2か所、47都道府県中8位です。鉄道駅数は2024年に181駅で20位、バス事業者数は2013年度に147社で20位でした。バス事業者数は1975年度の20社から147社になっています。道の駅数は2026年に17か所で37位と、下位に位置します。自家用車で通勤・通学する人は2020年に57万人で20位です。",
+  "faq": [
+    {
+      "question": "岡山県の空港数は全国で何位？",
+      "answer": "岡山県の空港数は2007年で2か所、47都道府県中8位です。今回の指標の中では、順位が最も高い項目です。"
+    },
+    {
+      "question": "岡山県の道の駅数は全国で何位？",
+      "answer": "岡山県の道の駅数は2026年で17か所、47都道府県中37位です。大きい順に並べると下位にあたります。"
+    },
+    {
+      "question": "岡山県の鉄道駅数とバス事業者数は全国で何位？",
+      "answer": "鉄道駅数は2024年で181駅、バス事業者数は2013年度で147社で、どちらも47都道府県中20位です。バス事業者数は1975年度が20社でした。"
+    },
+    {
+      "question": "岡山県の自家用車通勤・通学者数は何人で、全国で何位？",
+      "answer": "2020年の自家用車通勤・通学者数は57万人で、47都道府県中20位です。2010年は56.6万人でした。乗合バスで通勤・通学する人は2020年に1.2万人で、23位です。"
+    }
+  ]
+}

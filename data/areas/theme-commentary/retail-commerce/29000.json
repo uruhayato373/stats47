@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "奈良県の商業と小売では、商業の従業者1人あたり年間商品販売額が2022年に2,540万円で47都道府県中47位、つまり最も低い水準です。商業の1事業所あたり年間商品販売額も2.1億円で45位です。1975年はそれぞれ1事業所あたり4,000万円、従業者1人あたり1,224万円でした。小売業事業所数は2021年度に8,704事業所で39位、年間商品販売額は1.1兆円で37位です。一方、百貨店・総合スーパー数は2021年に人口10万人あたり0.99店で16位ですが、2009年の1.78店から低くなっています。",
+  "faq": [
+    {
+      "question": "奈良県の商業の従業者1人あたり年間商品販売額は全国で何位？",
+      "answer": "奈良県の商業の従業者1人あたり年間商品販売額は2022年に2,540万円で、47都道府県中47位です。全国で最も低い水準にあたります。1975年は1,224万円でした。"
+    },
+    {
+      "question": "奈良県の小売業事業所数は全国で何位？",
+      "answer": "奈良県の小売業事業所数は2021年度に8,704事業所で、47都道府県中39位です。同じ年度の小売業売場面積は1,368,647m²で37位、年間商品販売額は1.1兆円で37位です。"
+    },
+    {
+      "question": "奈良県の百貨店・総合スーパーは人口に対して多い？",
+      "answer": "奈良県の百貨店・総合スーパー数は2021年に人口10万人あたり0.99店で、47都道府県中16位です。2009年は人口10万人あたり1.78店で、最新の値はそれより低くなっています。"
+    },
+    {
+      "question": "奈良県のコンビニは何店で、全国では何位？",
+      "answer": "奈良県のコンビニ店舗数は2024年度に443店で、47都道府県中37位です。2022年度は448店でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "香川県の水道管路の経年化率は2024年度（2025年3月31日末）で33.36%で、47都道府県中2位と全国で2番目に高い水準です。一方、下水道処理人口普及率は2023年度で47.2%、47都道府県中43位と低い側にあります。水道管路の総延長は8,744.74kmで41位、年度内に更新した水道管路延長は39.37kmで39位です。水道管路の更新率は0.45%で33位でした。",
+  "faq": [
+    {
+      "question": "香川県の水道管路の経年化率は全国で何位？",
+      "answer": "香川県の水道管路の経年化率は、2024年度（2025年3月31日末）で33.36%です。47都道府県中2位で、全国で2番目に高い水準です。"
+    },
+    {
+      "question": "香川県の下水道処理人口普及率は全国で何位？",
+      "answer": "香川県の下水道処理人口普及率は、2023年度で47.2%です。47都道府県中43位で、全国の中でも低い側に位置しています。"
+    },
+    {
+      "question": "香川県の水道管路の更新率は全国で何位？",
+      "answer": "香川県の水道管路の更新率は、2024年度（2025年3月31日末）で0.45%です。47都道府県中33位でした。年度内に更新した水道管路延長は39.37kmで、39位です。"
+    },
+    {
+      "question": "香川県の上水道年間給水量はどう変わった？",
+      "answer": "香川県の上水道年間給水量は、2000年度の142,646千m³から、2022年度は121,694千m³になりました。2022年度の順位は47都道府県中38位です。"
+    }
+  ]
+}

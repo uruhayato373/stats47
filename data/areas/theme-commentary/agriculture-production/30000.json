@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "和歌山県の農業は、酪農の規模が全国で最も小さい水準にあります。2025年の年間生乳生産量は4,291t、乳用牛飼養頭数は510頭、2025年2月1日現在の乳用牛の飼養戸数は5戸で、いずれも47都道府県中47位です。一方、2024年の農業産出額は1,286億円で31位、1975年の876億円より多くなっています。2024年度の耕地面積は30,700haで38位、1975年度は46,200haでした。2019年の農家数は25,263戸で33位です。",
+  "faq": [
+    {
+      "question": "和歌山県の農業産出額は全国で何位？",
+      "answer": "2024年の和歌山県の農業産出額は1,286億円で、47都道府県中31位です。最初の年である1975年は876億円でした。"
+    },
+    {
+      "question": "和歌山県の生乳生産量は全国で何位？",
+      "answer": "2025年（確報）の和歌山県の年間生乳生産量は4,291tで、47都道府県中47位です。全国で最も少ない値です。"
+    },
+    {
+      "question": "和歌山県の乳用牛の飼養頭数と戸数は全国で何位？",
+      "answer": "2025年の乳用牛飼養頭数は510頭、2025年2月1日現在の飼養戸数は5戸です。どちらも47都道府県中47位で、全国で最も少なくなっています。"
+    },
+    {
+      "question": "和歌山県の耕地面積は全国で何位？",
+      "answer": "2024年度の和歌山県の耕地面積は30,700haで、47都道府県中38位です。1975年度は46,200haでした。"
+    }
+  ]
+}

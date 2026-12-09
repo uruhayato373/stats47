@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "千葉県は、2025年の外食の支出額が24.7万円で47都道府県中4位、食料費も124万円で4位と、食への支出が全国で上位にあります。消費支出総額は411万円で7位です。米の支出額は4.7万円で11位です。一方、パンの購入量は33,697gで38位と下位です。外食の支出額は2000年の19.6万円から増えましたが、パンの購入量は2007年の42,752gから減っています。",
+  "faq": [
+    {
+      "question": "千葉県の外食の支出額は全国で何位？",
+      "answer": "千葉県の2025年の外食の支出額は24.7万円で、47都道府県中4位です。2000年は19.6万円でした。全国でも上位に入っています。"
+    },
+    {
+      "question": "千葉県の食料費は全国で何位？",
+      "answer": "千葉県の2025年の食料費は124万円で、47都道府県中4位です。2000年の101万円と比べると、最新の値のほうが高くなっています。"
+    },
+    {
+      "question": "千葉県のパンの購入量は全国で何位？",
+      "answer": "千葉県の2025年のパンの購入量は33,697gで、47都道府県中38位です。2007年は42,752gでしたので、最新の値のほうが少なくなっています。"
+    },
+    {
+      "question": "千葉県のエンゲル係数は全国で何位？",
+      "answer": "千葉県の2025年のエンゲル係数は30.2%で、47都道府県中20位です。2007年は26.2%でした。全国では中位に位置しています。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "熊本県の外食の支出額は2025年に22.1万円で、47都道府県中7位と上位です。牛肉の購入量は6,806gで12位、米の支出額は4.3万円で17位でした。一方、パンの購入量は35,616gで34位と下位です。エンゲル係数は30.2%で20位、食料費は112万円で19位と中位に位置します。外食の支出額は2000年の15.9万円から2025年の22.1万円になりました。",
+  "faq": [
+    {
+      "question": "熊本県の外食の支出額は全国で何位？",
+      "answer": "熊本県の外食の支出額は2025年で22.1万円で、47都道府県中7位です。2000年は15.9万円でした。"
+    },
+    {
+      "question": "熊本県のエンゲル係数は全国で何位？",
+      "answer": "熊本県のエンゲル係数は2025年で30.2%で、47都道府県中20位です。2007年は25.5%でした。"
+    },
+    {
+      "question": "熊本県の牛肉の購入量は全国で何位？",
+      "answer": "熊本県の牛肉の購入量は2025年で6,806gで、47都道府県中12位です。2007年は9,583gでした。"
+    },
+    {
+      "question": "熊本県のパンの購入量は多いですか？",
+      "answer": "熊本県のパンの購入量は2025年で35,616gで、47都道府県中34位と下位です。2007年は35,303gでした。"
+    }
+  ]
+}

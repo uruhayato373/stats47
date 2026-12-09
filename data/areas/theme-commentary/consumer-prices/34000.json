@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "広島県の2025年の物価を全国=100とした指数で見ると、食料は101.8で47都道府県中11位と上位です。一方、住居は88.5で34位と下位にあります。光熱・水道は101.1で27位、家賃除く総合は99.4で25位、総合は98.8で24位でした。食料は2013年の99.8から2025年の101.8になり、光熱・水道は2013年の104.2から2025年の101.1になりました。",
+  "faq": [
+    {
+      "question": "広島県の食料の物価は全国で何位？",
+      "answer": "2025年の広島県の食料の物価指数は101.8(全国=100)で、47都道府県中11位です。2013年は99.8でした。"
+    },
+    {
+      "question": "広島県の住居の物価は全国で何位？",
+      "answer": "2025年の広島県の住居の物価指数は88.5(全国=100)で、47都道府県中34位です。2013年は89.5でした。"
+    },
+    {
+      "question": "広島県の総合の物価は全国で何位？",
+      "answer": "2025年の広島県の総合の物価指数は98.8(全国=100)で、47都道府県中24位です。家賃除く総合は99.4で25位でした。"
+    },
+    {
+      "question": "広島県の光熱・水道の物価は以前と比べてどう変わった？",
+      "answer": "広島県の光熱・水道の物価指数は、2013年の104.2(全国=100)から2025年の101.1になりました。2025年の順位は47都道府県中27位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "岐阜県で全国の上位に入るのは、女性の休養・くつろぎ時間です。2021年は一日あたり119分で、47都道府県中5位でした。1981年は77分で、2021年は119分です。図書館館外貸出冊数は2020年度に791万冊で19位ですが、2007年度は981万冊でした。一方、美術鑑賞の行動者率は2021年に8.7%で36位、クラシック音楽鑑賞は2.9%で31位と、順位は中位より下です。演芸・演劇・舞踊鑑賞の行動者率は5.2%で20位でした。",
+  "faq": [
+    {
+      "question": "岐阜県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "岐阜県の美術鑑賞の行動者率は2021年に8.7%で、47都道府県中36位でした。クラシック音楽鑑賞の行動者率は2.9%で31位です。"
+    },
+    {
+      "question": "岐阜県の女性の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の岐阜県の女性の休養・くつろぎ時間は一日あたり119分で、47都道府県中5位でした。1981年は77分でした。男性は2021年に120分で18位です。"
+    },
+    {
+      "question": "岐阜県の図書館館外貸出冊数は全国で何位？",
+      "answer": "2020年度の岐阜県の図書館館外貸出冊数は791万冊で、47都道府県中19位でした。2007年度は981万冊でした。"
+    },
+    {
+      "question": "岐阜県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "岐阜県の演芸・演劇・舞踊鑑賞の行動者率は2021年に5.2%で、47都道府県中20位でした。絵画・彫刻の制作の行動者率は2.9%で30位です。"
+    }
+  ]
+}

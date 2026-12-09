@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "鹿児島県の65歳以上の一人暮らしの割合は2020年に23.5%で、47都道府県中3位と最も高い側にあります。1980年は18.7%でした。老人ホーム数は65歳以上人口10万人当たり117.6所で8位、老人ホーム従事者数は同2,114.3人で8位です。老人ホーム在所者数は65歳以上人口千人当たり39.4人で9位でした。一方、要支援・要介護認定者数は2024年度末で10.1万人、介護保険給付費用額は2023年度に1,670億円で、いずれも23位です。給付費用額は2000年度に811億円でした。",
+  "faq": [
+    {
+      "question": "鹿児島県の65歳以上の一人暮らしの割合は全国で何位？",
+      "answer": "2020年の鹿児島県の65歳以上の一人暮らしの割合は23.5%で、47都道府県中3位です。大きい順で上位にあたります。1980年は18.7%でした。"
+    },
+    {
+      "question": "鹿児島県の老人ホーム数は全国で何位？",
+      "answer": "2023年の鹿児島県の老人ホーム数は、65歳以上人口10万人当たり117.6所で、47都道府県中8位です。1997年は42.9所でした。"
+    },
+    {
+      "question": "鹿児島県の要支援・要介護認定者数は何人で、全国で何位？",
+      "answer": "2024年度末（2025年3月31日）の鹿児島県の要支援・要介護認定者数は10.1万人で、47都道府県中23位です。"
+    },
+    {
+      "question": "鹿児島県の介護職員の平均年収はいくらで、全国で何位？",
+      "answer": "2023年の鹿児島県の介護職員の平均年収は368万円で、47都道府県中21位です。2020年は331万円でした。"
+    }
+  ]
+}

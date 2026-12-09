@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大分県は、老人ホームの定員数が65歳以上人口千人あたり54.9人(2023年)で全国2位、在所者数も65歳以上人口千人あたり48.2人(2023年度)で2位と、施設の受け入れ規模が目立ちます。老人ホーム数は65歳以上人口10万人あたり134.7所で6位、従事者数は同2,064.3人で9位です。一方、介護職員の平均年収は2023年に309万円で47都道府県中47位、最も低い水準です。2020年は326万円でした。要支援・要介護認定者数は2024年度末で7.2万人、33位です。",
+  "faq": [
+    {
+      "question": "大分県の老人ホームの定員数は全国で何位？",
+      "answer": "2023年の大分県の老人ホーム定員数は、65歳以上人口千人あたり54.9人で、47都道府県中2位です。2000年は23人でした。"
+    },
+    {
+      "question": "大分県の介護職員の平均年収は全国で何位？",
+      "answer": "2023年の大分県の介護職員の平均年収は309万円で、47都道府県中47位、最も低い水準です。2020年は326万円でした。"
+    },
+    {
+      "question": "大分県の要支援・要介護認定者数は何人で全国何位？",
+      "answer": "2024年度末(2025年3月31日)の大分県の要支援・要介護認定者数は7.2万人で、47都道府県中33位です。"
+    },
+    {
+      "question": "大分県の介護保険給付費用額は全国で何位？",
+      "answer": "2023年度の大分県の介護保険給付費用額は1,180億円で、47都道府県中32位です。2000年度は487億円でした。"
+    }
+  ]
+}

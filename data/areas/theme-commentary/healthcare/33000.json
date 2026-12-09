@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岡山県は、人口10万人当たりの医師数が2022年に324人で、47都道府県中6位と上位です。1975年の145.5人から増えました。一般病院数は2023年に人口10万人当たり7.7施設で15位、1人当たり国民医療費は2022年度に39.8万円で18位です。一般病院の平均在院日数は2023年に21.4日で、1975年の41.2日から短くなり、順位は36位です。病床利用率は71.6%で38位、生活習慣病死亡は日本人人口10万人当たり623.8人で36位です。",
+  "faq": [
+    {
+      "question": "岡山県の医師数は全国で何位？",
+      "answer": "岡山県の人口10万人当たりの医師数は2022年に324人で、47都道府県中6位です。1975年は145.5人でした。"
+    },
+    {
+      "question": "岡山県の1人当たり国民医療費は全国で何位？",
+      "answer": "岡山県の1人当たり国民医療費は2022年度に39.8万円で、47都道府県中18位です。1999年度は27.2万円でした。"
+    },
+    {
+      "question": "岡山県の病床利用率は全国で何位？",
+      "answer": "岡山県の病床利用率は2023年に71.6%で、47都道府県中38位です。順位が低いほうから数えると10番目にあたります。1975年は82.2%でした。"
+    },
+    {
+      "question": "岡山県の生活習慣病による死亡は全国で何位？",
+      "answer": "岡山県の生活習慣病死亡は2023年に日本人人口10万人当たり623.8人で、47都道府県中36位です。1975年は471.9人でした。"
+    }
+  ]
+}

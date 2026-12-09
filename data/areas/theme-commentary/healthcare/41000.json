@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "佐賀県は病床利用率が2023年に81.5%で、47都道府県中1位(最も高い)です。一般病院の平均在院日数は31.3日で2位、看護師・准看護師数は人口10万人あたり1,535.3人で3位と、いずれも上位に入っています。一般病院病床数は人口10万人あたり1,447.8床で4位です。1人当たり国民医療費は2022年度に44.5万円で5位でした。一方、生活習慣病死亡は日本人人口10万人あたり649.9人で31位です。",
+  "faq": [
+    {
+      "question": "佐賀県の病床利用率は全国で何位？",
+      "answer": "佐賀県の病床利用率は2023年に81.5%で、47都道府県中1位(最も高い)です。1975年は83.6%でした。"
+    },
+    {
+      "question": "佐賀県の看護師・准看護師数は全国で何位？",
+      "answer": "佐賀県の看護師・准看護師数は2022年に人口10万人あたり1,535.3人で、47都道府県中3位です。1975年は417.2人でした。"
+    },
+    {
+      "question": "佐賀県の1人当たり国民医療費は全国で何位？",
+      "answer": "佐賀県の1人当たり国民医療費は2022年度に44.5万円で、47都道府県中5位です。1999年度は29.1万円でした。"
+    },
+    {
+      "question": "佐賀県の一般病院の平均在院日数は全国で何位？",
+      "answer": "佐賀県の一般病院の平均在院日数は2023年に31.3日で、47都道府県中2位です。1975年は70.5日でした。"
+    }
+  ]
+}

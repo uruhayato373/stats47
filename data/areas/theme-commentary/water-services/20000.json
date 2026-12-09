@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "長野県の水道管路の更新率は0.3%で、47都道府県中47位です。大きい順で最も低い水準にあたります。水道管路の経年化率は21.42%で38位です。総延長は23,521.7kmで12位、法定耐用年数を経過した管路は5,037.66kmで16位です。いずれも2024年度（2025年3月31日末）の値です。下水道処理人口普及率は2023年度に85.5%で10位でした。",
+  "faq": [
+    {
+      "question": "長野県の水道管路の更新率は全国で何位？",
+      "answer": "長野県の水道管路の更新率は0.3%で、47都道府県中47位です。大きい順で最も低い値です。2024年度（2025年3月31日末）のデータです。"
+    },
+    {
+      "question": "長野県の水道管路の経年化率は全国で何位？",
+      "answer": "長野県の水道管路の経年化率は21.42%で、47都道府県中38位です。2024年度（2025年3月31日末）の値です。法定耐用年数を経過した管路延長は5,037.66kmで16位です。"
+    },
+    {
+      "question": "長野県の水道管路の総延長はどのくらい？",
+      "answer": "長野県の水道管路の総延長は23,521.7kmで、47都道府県中12位です。2024年度（2025年3月31日末）の値です。年度内に更新した延長は70.66kmで24位です。"
+    },
+    {
+      "question": "長野県の下水道処理人口普及率は全国で何位？",
+      "answer": "長野県の下水道処理人口普及率は2023年度に85.5%で、47都道府県中10位です。上水道給水人口比率は同じ年度に97.2%で20位です。"
+    }
+  ]
+}

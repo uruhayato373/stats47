@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "public-assistance",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "poverty-support-new-consultation-cases",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "persons-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-assistance-expenses-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "public-assistance-facility-capacity-per-1000",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山梨県の保護施設定員数は被保護実人員千人あたり35.9人（2023年度）で、47都道府県中7位と上位に入ります。1975年度は37.8人でした。一方、生活困窮者支援の新規相談受付件数は2024年度に1,204件で44位、生活保護費（都道府県財政）は2022年度に13.1億円で38位と下位です。被保護実人員は人口千人あたり8.75人（2023年度）で38位、1975年度は7.78人でした。",
+  "faq": [
+    {
+      "question": "山梨県の生活困窮者支援の新規相談受付件数は全国で何位？",
+      "answer": "山梨県の生活困窮者支援の新規相談受付件数は2024年度に1,204件で、47都道府県中44位です。件数の多い順に並べると下位に位置します。"
+    },
+    {
+      "question": "山梨県の生活保護を受けている人は人口千人あたり何人？",
+      "answer": "2023年度の山梨県の被保護実人員（月平均）は人口千人あたり8.75人で、47都道府県中38位です。1975年度は7.78人でした。"
+    },
+    {
+      "question": "山梨県の生活保護の被保護世帯数は一般世帯千世帯あたりどのくらい？",
+      "answer": "2023年度の山梨県の被保護実世帯数（月平均）は一般世帯千世帯あたり17.33世帯で、47都道府県中37位です。1980年度は12.62世帯でした。"
+    },
+    {
+      "question": "山梨県の保護施設定員数は全国で何位？",
+      "answer": "山梨県の保護施設定員数は2023年度に被保護実人員千人あたり35.9人で、47都道府県中7位です。1975年度は37.8人でした。"
+    }
+  ]
+}

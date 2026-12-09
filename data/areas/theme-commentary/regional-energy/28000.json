@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "兵庫県の最終エネルギー消費量は2022年度に662,757TJで、47都道府県中6位です。2007年度は817,851TJでした。電力需要量は2023年度に36,942,203MWhで5位にあたり、2016年度の38,749,374MWhから数字が下がっています。1人当たり最終エネルギー消費量は2022年度に121.39GJで12位、2007年度は146.23GJでした。一方、太陽光発電機のある住宅率は2023年に5%で、31位にとどまります。",
+  "faq": [
+    {
+      "question": "兵庫県の最終エネルギー消費量は全国で何位？",
+      "answer": "兵庫県の最終エネルギー消費量は2022年度に662,757TJで、47都道府県中6位です。最初の年である2007年度は817,851TJでした。"
+    },
+    {
+      "question": "兵庫県の電力需要量は全国で何位？",
+      "answer": "兵庫県の電力需要量は2023年度に36,942,203MWhで、47都道府県中5位です。2016年度は38,749,374MWhでした。"
+    },
+    {
+      "question": "兵庫県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "兵庫県の太陽光発電機のある住宅率は2023年に5%で、47都道府県中31位です。順位は中位より下になります。"
+    },
+    {
+      "question": "兵庫県の部門別のエネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）の最終エネルギー消費量は、産業部門が328,832.82TJで8位、業務他部門が73,789.24TJで9位、家庭部門が64,974.92TJで8位です。家庭乗用車は26,708.35TJで10位です。"
+    }
+  ]
+}

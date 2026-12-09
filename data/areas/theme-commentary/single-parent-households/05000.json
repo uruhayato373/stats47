@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "秋田県の母子世帯の母の就業割合（労働状態不詳を除く）は2020年に90.9%で、47都道府県中7位（最も高い側）です。父子世帯の父の就業割合は94.4%で21位でした。母子世帯数は2020年に4,117世帯で42位、父子世帯数は500世帯で41位と、いずれも少ない側です。母子世帯数は1980年の4,546世帯から2020年の4,117世帯へ、父子世帯数は1980年の639世帯から500世帯へ変わっています。2023年度の児童扶養手当受給者数（年度末）は6,146人で38位で、1975年度は2,983人でした。",
+  "faq": [
+    {
+      "question": "秋田県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "2020年の母子世帯の母の就業割合（労働状態不詳を除く）は90.9%で、47都道府県中7位です。全国の中でも高い側にあります。"
+    },
+    {
+      "question": "秋田県の母子世帯数と父子世帯数は全国で何位？",
+      "answer": "2020年の母子世帯数は4,117世帯で47都道府県中42位、父子世帯数は500世帯で41位です。1980年は母子世帯が4,546世帯、父子世帯が639世帯でした。"
+    },
+    {
+      "question": "秋田県の生活保護を受ける母子世帯数は何世帯？",
+      "answer": "2023年度（年度平均）は253世帯で、47都道府県中38位です。最初の年にあたる1975年度は969世帯でした。"
+    },
+    {
+      "question": "秋田県の児童扶養手当受給者数は全国で何位？",
+      "answer": "2023年度末の児童扶養手当受給者数は6,146人で、47都道府県中38位です。1975年度は2,983人でした。"
+    }
+  ]
+}

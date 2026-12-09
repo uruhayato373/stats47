@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "徳島県の家庭部門の最終エネルギー消費量は2023年度（暫定値）で8,978.15TJで、47都道府県中45位と少ない側です。業務他部門は10,566.13TJで44位、家庭乗用車は5,914.88TJで44位です。最終エネルギー消費量全体は2022年度に74,538TJで42位でした。一方、太陽光発電機のある住宅率は2023年に6.8%で20位と中位に位置しています。",
+  "faq": [
+    {
+      "question": "徳島県の最終エネルギー消費量は全国で何位？",
+      "answer": "徳島県の2022年度の最終エネルギー消費量は74,538TJで、47都道府県中42位です。2007年度は92,709TJでした。"
+    },
+    {
+      "question": "徳島県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の1人当たり最終エネルギー消費量は103.69GJで、47都道府県中24位です。2007年度は115.85GJでした。"
+    },
+    {
+      "question": "徳島県の家庭部門のエネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）の家庭部門の最終エネルギー消費量は8,978.15TJで、47都道府県中45位です。全国では少ない側に入ります。"
+    },
+    {
+      "question": "徳島県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "2023年の太陽光発電機のある住宅率は6.8%で、47都道府県中20位です。順位は中位に当たります。"
+    }
+  ]
+}

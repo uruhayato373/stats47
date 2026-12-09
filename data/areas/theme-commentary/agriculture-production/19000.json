@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "山梨県の農業産出額は2024年に1,298億円で、47都道府県中29位です。1975年の1,063億円と比べると、最新の値のほうが大きくなっています。耕地面積は2024年度に23,000haで43位と下位にあり、1975年度の43,100haから23,000haになりました。農家数は2019年に27,986戸で30位で、1975年の67,810戸から少なくなっています。農業就業者1人当たり農業産出額は2018年に344万円で21位でした。1989年の171万円と並べると、最新の値のほうが高くなっています。",
+  "faq": [
+    {
+      "question": "山梨県の農業産出額は全国で何位？",
+      "answer": "山梨県の農業産出額は2024年に1,298億円で、47都道府県中29位です。1975年は1,063億円でした。"
+    },
+    {
+      "question": "山梨県の耕地面積は全国で何位？",
+      "answer": "山梨県の耕地面積は2024年度に23,000haで、47都道府県中43位です。1975年度の43,100haから23,000haになりました。"
+    },
+    {
+      "question": "山梨県の農業就業者1人当たりの農業産出額は全国で何位？",
+      "answer": "山梨県の農業就業者1人当たり農業産出額は2018年に344万円で、47都道府県中21位です。1989年は171万円でした。"
+    },
+    {
+      "question": "山梨県の乳用牛の飼養戸数と頭数は全国で何位？",
+      "answer": "山梨県の乳用牛の飼養戸数は2025年2月1日現在で40戸、47都道府県中37位です。飼養頭数は2025年に2,990頭で、同じく37位です。"
+    }
+  ]
+}

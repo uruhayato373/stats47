@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "群馬県の女性の休養・くつろぎ時間は2021年に一日120分で、47都道府県中3位と上位です。クラシック音楽鑑賞の行動者率は4%で12位、絵画・彫刻の制作の行動者率は3.2%で16位でした。一方、男性の休養・くつろぎ時間は114分で41位、美術鑑賞の行動者率は8.7%で36位、演芸・演劇・舞踊鑑賞の行動者率は4.2%で33位と、下位に位置する指標もあります。",
+  "faq": [
+    {
+      "question": "群馬県の女性の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の群馬県の女性の休養・くつろぎ時間は週全体の総平均で一日120分で、47都道府県中3位です。1981年は82分でした。"
+    },
+    {
+      "question": "群馬県のクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の群馬県のクラシック音楽鑑賞の行動者率は4%で、47都道府県中12位です。同じ年の絵画・彫刻の制作の行動者率は3.2%で16位でした。"
+    },
+    {
+      "question": "群馬県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の群馬県の美術鑑賞の行動者率は8.7%で、47都道府県中36位です。演芸・演劇・舞踊鑑賞の行動者率は4.2%で33位でした。"
+    },
+    {
+      "question": "群馬県の図書館館外貸出冊数はどう変わった？",
+      "answer": "群馬県の図書館館外貸出冊数は、2007年度の812万冊に対し、2020年度は709万冊でした。2020年度の順位は47都道府県中23位です。"
+    }
+  ]
+}

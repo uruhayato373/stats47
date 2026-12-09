@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "新潟県の自家用車通勤・通学者数は2020年に78.8万人で、47都道府県中9位です。二人以上世帯千世帯当たりの自動車所有数量も2014年に1,875台で13位と上位にあります。バス事業者は2013年度に169社で14位です。一方、県庁所在市の自動車等関係費は2025年に27.5万円で37位でした。ガソリン消費量は2025年に524.14lで20位です。",
+  "faq": [
+    {
+      "question": "新潟県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "2020年の新潟県の自家用車通勤・通学者数は78.8万人で、47都道府県中9位です。2010年は79.4万人でした。"
+    },
+    {
+      "question": "新潟県の自動車所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯当たりの自動車所有数量は、2014年に1,875台で47都道府県中13位です。1979年は726台でした。"
+    },
+    {
+      "question": "新潟県の鉄道・電車や乗合バスの通勤・通学者数は全国で何位？",
+      "answer": "2020年の鉄道・電車通勤・通学者数は3.6万人で20位、乗合バス通勤・通学者数は2.7万人で15位です。2010年はそれぞれ3.9万人と3.2万人でした。"
+    },
+    {
+      "question": "新潟県のガソリン消費量や自動車等関係費は全国で何位？",
+      "answer": "県庁所在市の二人以上世帯の年間値で、2025年のガソリン消費量は524.14lで20位です。自動車等関係費は27.5万円で37位です。"
+    }
+  ]
+}

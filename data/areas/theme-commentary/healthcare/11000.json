@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "埼玉県は、医師数と看護師・准看護師数が全国で最も少ない水準にあります。2022年の医師数は人口10万人あたり180.2人、看護師・准看護師数は704.7人で、どちらも47都道府県中47位です。1人当たり国民医療費も2022年度は33.2万円で47位でした。一般病院病床数は2023年に人口10万人あたり716床で46位、一般病院数は4施設で43位です。生活習慣病による死亡は日本人人口10万人あたり561.5人で、42位となっています。",
+  "faq": [
+    {
+      "question": "埼玉県の医師数は全国で何位？",
+      "answer": "2022年の埼玉県の医師数は人口10万人あたり180.2人で、47都道府県中47位、つまり最も少ない水準です。1975年は67.5人でした。"
+    },
+    {
+      "question": "埼玉県の1人当たり国民医療費は全国で何位？",
+      "answer": "2022年度の埼玉県の1人当たり国民医療費は33.2万円で、47都道府県中47位です。最も低い水準にあたります。1999年度は18.7万円でした。"
+    },
+    {
+      "question": "埼玉県の一般病院の病床数は全国で何位？",
+      "answer": "2023年の埼玉県の一般病院病床数は人口10万人あたり716床で、47都道府県中46位です。1975年は450.4床でした。一般病院数は4施設で43位です。"
+    },
+    {
+      "question": "埼玉県の病床利用率や平均在院日数は全国でどのくらい？",
+      "answer": "2023年の病床利用率は74.5%で47都道府県中24位です。一般病院の平均在院日数は21.9日で28位です。1975年は利用率68.1%、在院日数30.8日でした。"
+    }
+  ]
+}

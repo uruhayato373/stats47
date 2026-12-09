@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "鹿児島県の職業別年収を見ると、2023年は医師が1,060万円で47都道府県中46位、大学教授が814万円で46位と、全国の下位に並びます。保育士は327万円で44位、看護師は442万円で43位でした。一方、介護職員は368万円で21位と中位にあります。医師は2020年の1,275万円から2023年の1,060万円へ、大学教授は2020年の845万円から814万円へと、それぞれ低い値になっています。",
+  "faq": [
+    {
+      "question": "鹿児島県の医師の年収は全国で何位？",
+      "answer": "鹿児島県の医師の年収は、2023年で1,060万円です。47都道府県中46位で、全国では低い方にあたります。2020年は1,275万円でした。"
+    },
+    {
+      "question": "鹿児島県の看護師と保育士の年収は全国で何位？",
+      "answer": "2023年の鹿児島県の看護師の年収は442万円で47都道府県中43位、保育士は327万円で44位です。どちらも全国の下位に位置しています。"
+    },
+    {
+      "question": "鹿児島県の介護職員の年収は全国で何位？",
+      "answer": "鹿児島県の介護職員の年収は、2023年で368万円、47都道府県中21位です。2020年の331万円から、2023年は368万円になりました。"
+    },
+    {
+      "question": "鹿児島県の大学教授の年収は全国で何位？",
+      "answer": "鹿児島県の大学教授の年収は、2023年で814万円、47都道府県中46位です。2020年は845万円でした。大学准教授は764万円で40位です。"
+    }
+  ]
+}

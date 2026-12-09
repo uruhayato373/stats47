@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "鹿児島県の住宅地地価変動率は2024年に-1.1%で、47都道府県中44位と下位にあります。1976年は0.5%でした。住宅地の公示価格中央値（100〜300㎡未満）は2025年1月1日時点で34,000円/m²、36位です。一方、民営家賃（3.3㎡あたり月額）は2024年に4,573円で15位と上位にあり、1975年の1,830円から並べると上がっています。住民1人あたり固定資産税は2022年度に6.4万円で34位、2010年度は5.2万円でした。",
+  "faq": [
+    {
+      "question": "鹿児島県の住宅地の地価変動率は全国で何位？",
+      "answer": "鹿児島県の住宅地地価変動率は2024年に-1.1%で、47都道府県中44位です。1976年は0.5%でした。順位は下位にあたります。"
+    },
+    {
+      "question": "鹿児島県の民営家賃は全国で何位？",
+      "answer": "鹿児島県の民営家賃（3.3㎡あたり月額）は2024年に4,573円で、47都道府県中15位です。1975年は1,830円でした。"
+    },
+    {
+      "question": "鹿児島県の住宅地の公示価格は全国で何位？",
+      "answer": "鹿児島県の住宅地の公示価格中央値（100〜300㎡未満）は、2025年1月1日時点で34,000円/m²です。47都道府県中36位となっています。"
+    },
+    {
+      "question": "鹿児島県の住民1人あたり固定資産税は全国で何位？",
+      "answer": "鹿児島県の住民1人あたり固定資産税は2022年度に6.4万円で、47都道府県中34位です。2010年度は5.2万円でした。"
+    }
+  ]
+}

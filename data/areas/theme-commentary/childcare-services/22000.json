@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "静岡県の保育所等在所児数は保育士1人あたり10.06人（2020年）で、47都道府県中8位（最も多い側から数えて）です。保育士の平均年収は2023年に397万円で9位、保育所等利用申込者数は2025年4月1日現在6.8万人で10位でした。一方、0〜5歳人口10万人あたりの保育所等数は2020年に429.1所で43位と、少ない側に位置します。認定こども園数は2024年に243.2園で24位です。",
+  "faq": [
+    {
+      "question": "静岡県の保育士1人あたりの在所児数は全国で何位？",
+      "answer": "2020年の静岡県は保育士1人あたり10.06人で、47都道府県中8位です。2002年の6.59人から2020年の10.06人になりました。"
+    },
+    {
+      "question": "静岡県の保育士の平均年収は全国で何位？",
+      "answer": "2023年の静岡県の保育士の平均年収は397万円で、47都道府県中9位です。2020年は382万円でした。"
+    },
+    {
+      "question": "静岡県の保育所等数は全国で何位？",
+      "answer": "0〜5歳人口10万人あたりの保育所等数は、2020年に429.1所で47都道府県中43位です。1975年は105所でした。"
+    },
+    {
+      "question": "静岡県の保育所等利用申込者数は何人？",
+      "answer": "2025年4月1日現在の静岡県の保育所等利用申込者数は6.8万人で、47都道府県中10位です。"
+    }
+  ]
+}

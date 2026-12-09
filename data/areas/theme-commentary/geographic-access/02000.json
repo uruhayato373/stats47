@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "青森県の交通空白と生活アクセスを見ると、他市区町村への通勤者比率は2020年に20.1%で、47都道府県中40位と低めです。1975年は6.6%でした。一方、空港数は2007年に2か所で8位、道の駅数は2026年に28か所で15位と上位です。バス事業者数は2013年度に99社で26位、1975年度は20社でした。鉄道駅数は2024年に164駅で25位です。",
+  "faq": [
+    {
+      "question": "青森県の鉄道駅数は全国で何位？",
+      "answer": "青森県の鉄道駅数は2024年に164駅で、47都道府県中25位です。"
+    },
+    {
+      "question": "青森県の道の駅は全国で何位？",
+      "answer": "青森県の道の駅数は2026年に28か所で、47都道府県中15位です。空港数も2007年に2か所あり、8位でした。"
+    },
+    {
+      "question": "青森県の自家用車通勤・通学者数はどのくらい？",
+      "answer": "青森県の自家用車通勤・通学者数は2020年に40.6万人で、47都道府県中28位です。2010年は40.2万人でした。"
+    },
+    {
+      "question": "青森県の乗合バス通勤・通学者数は増えている？",
+      "answer": "青森県の乗合バス通勤・通学者数は2010年に1.7万人、2020年に1.5万人でした。2020年の順位は47都道府県中20位です。"
+    }
+  ]
+}

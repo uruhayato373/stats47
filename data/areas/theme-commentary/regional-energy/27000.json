@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大阪府の2023年度（暫定値）の業務他部門の最終エネルギー消費量は142,831.14TJで、47都道府県中2位です。電力需要量は2023年度に53,301,121MWhで3位、家庭部門の最終エネルギー消費量も118,657.93TJで3位と上位に入ります。一方、2022年度の1人当たり最終エネルギー消費量は81.8GJで40位、2023年の太陽光発電機のある住宅率は2.7％で43位と下位です。最終エネルギー消費量は2007年度の858,594TJから2022年度は718,561TJになりました。",
+  "faq": [
+    {
+      "question": "大阪府の最終エネルギー消費量は全国で何位？",
+      "answer": "大阪府の2022年度の最終エネルギー消費量は718,561TJで、47都道府県中5位です。2007年度は858,594TJでした。"
+    },
+    {
+      "question": "大阪府の電力需要量は全国で何位？",
+      "answer": "大阪府の2023年度の電力需要量は53,301,121MWhで、47都道府県中3位です。2016年度は56,239,560MWhでした。"
+    },
+    {
+      "question": "大阪府の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "大阪府の2023年の太陽光発電機のある住宅率は2.7％で、47都道府県中43位です。全国でも低い水準にあります。"
+    },
+    {
+      "question": "大阪府の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "大阪府の2022年度の1人当たり最終エネルギー消費量は81.8GJで、47都道府県中40位です。2007年度は97.14GJでした。"
+    }
+  ]
+}

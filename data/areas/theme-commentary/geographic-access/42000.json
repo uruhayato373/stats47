@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "長崎県の交通空白と生活アクセスでは、空港数と乗合バス通勤・通学者数が目立ちます。空港数は2007年で6か所、47都道府県中5位です。乗合バスで通勤・通学する人は2020年に6万人で、同じく5位ですが、2010年は7.5万人でした。一方、道の駅数は2026年で12か所、47都道府県中42位です。他市区町村への通勤者比率は2020年に17.7%で、41位でした。1975年は9.4%でした。",
+  "faq": [
+    {
+      "question": "長崎県の空港数は全国で何位？",
+      "answer": "長崎県の空港数は2007年時点で6か所で、47都道府県中5位です。全国の中でも上位に入る多さです。"
+    },
+    {
+      "question": "長崎県の乗合バス通勤・通学者数は全国で何位？",
+      "answer": "2020年の乗合バス通勤・通学者数は6万人で、47都道府県中5位です。2010年は7.5万人でしたので、2020年の値はそれより少なくなっています。"
+    },
+    {
+      "question": "長崎県の道の駅は全国で何位？",
+      "answer": "長崎県の道の駅数は2026年で12か所です。47都道府県中42位で、下位に位置しています。"
+    },
+    {
+      "question": "長崎県の他市区町村への通勤者比率は全国で何位？",
+      "answer": "2020年の他市区町村への通勤者比率は17.7%で、47都道府県中41位です。1975年は9.4%でした。"
+    }
+  ]
+}

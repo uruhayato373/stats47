@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "石川県の二人以上世帯の交通・通信支出（10〜11月の月平均）は2024年に6.7万円で、47都道府県中2位です。ガソリン消費量（県庁所在市・二人以上世帯の年間値）は2025年に587.54lで7位と上位にあります。2007年の731.82lからは減っています。自動車所有数量は二人以上世帯千世帯当たり1,860台（2014年）で15位、1979年の853台から増えました。一方、鉄道・電車通勤・通学者数は2020年に1.2万人で35位です。",
+  "faq": [
+    {
+      "question": "石川県の交通・通信支出は全国で何位？",
+      "answer": "二人以上世帯の交通・通信支出（10〜11月の月平均）は、2024年に6.7万円で47都道府県中2位です。2019年は4.6万円でした。"
+    },
+    {
+      "question": "石川県のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市・二人以上世帯の年間ガソリン消費量は、2025年に587.54lで47都道府県中7位です。2007年の731.82lと比べると、値は小さくなっています。"
+    },
+    {
+      "question": "石川県の自動車所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯当たりの自動車所有数量は、2014年に1,860台で47都道府県中15位です。1979年は853台でした。"
+    },
+    {
+      "question": "石川県の鉄道・電車での通勤・通学者数は全国で何位？",
+      "answer": "鉄道・電車通勤・通学者数は、2020年に1.2万人で47都道府県中35位です。2010年は1.1万人でした。乗合バスは2020年に1.8万人で19位です。"
+    }
+  ]
+}

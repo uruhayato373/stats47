@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "福井県の平均貯蓄率は2024年に44.5%で、47都道府県中2位です。1975年の18.5%から上がっています。等価金融資産残高ジニ係数（総世帯）は2019年に0.6で47位、等価可処分所得ジニ係数（総世帯）は0.26で45位でした。実質可処分所得は2024年に58万円で8位、家賃差引後の参考月額は57.3万円で8位です。可処分所得は2025年に58万円で11位で、1975年の22万円から増えています。",
+  "faq": [
+    {
+      "question": "福井県の平均貯蓄率は全国で何位？",
+      "answer": "福井県の平均貯蓄率は2024年に44.5%で、47都道府県中2位です。最も高い水準に近い位置にあります。1975年は18.5%でした。"
+    },
+    {
+      "question": "福井県の実質可処分所得は全国で何位？",
+      "answer": "福井県の実質可処分所得は2024年に58万円で、47都道府県中8位です。2013年は47.8万円でした。"
+    },
+    {
+      "question": "福井県の可処分所得は全国で何位？",
+      "answer": "福井県の可処分所得は2025年に58万円で、47都道府県中11位です。1975年は22万円でした。実収入（勤労者世帯・1世帯当たり月額）は70.6万円で、同じく11位です。"
+    },
+    {
+      "question": "福井県の消費支出（全費目）は全国で何位？",
+      "answer": "福井県の消費支出（全費目）は2024年に30.7万円で、47都道府県中15位です。2019年は25.7万円でした。"
+    }
+  ]
+}

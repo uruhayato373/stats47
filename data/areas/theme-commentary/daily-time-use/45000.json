@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "宮崎県で順位が高いのは、有業者の仕事時間です。2021年は男性が401分、女性が307分で、どちらも47都道府県中6位でした。1981年は男性459分、女性381分でした。睡眠時間も上位で、男性は484分、女性は471分といずれも12位です。一方、女性有業者の趣味・娯楽時間は22分で44位と下位にあります。男性有業者の趣味・娯楽時間は48分で20位でした。",
+  "faq": [
+    {
+      "question": "宮崎県の睡眠時間は全国で何位？",
+      "answer": "2021年の宮崎県の睡眠時間は、男性が484分、女性が471分で、どちらも47都道府県中12位でした。1986年は男性475分、女性459分でした。"
+    },
+    {
+      "question": "宮崎県の有業者の仕事時間は全国で何位？",
+      "answer": "2021年の宮崎県の有業者の仕事時間は、男性が401分、女性が307分で、どちらも47都道府県中6位です。1981年は男性459分、女性381分でした。"
+    },
+    {
+      "question": "宮崎県の女性有業者の趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の宮崎県の女性有業者の趣味・娯楽時間は22分で、47都道府県中44位でした。1981年は26分でした。男性有業者は48分で20位です。"
+    },
+    {
+      "question": "宮崎県の家事時間は全国で何位？",
+      "answer": "2021年の宮崎県の家事時間は、女性が154分で47都道府県中20位、男性が26分で26位でした。1991年は女性161分、男性13分でした。"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "京都府の情報通信業では、ソフトウェア作成者の平均年収が2023年に608万円で、47都道府県中1位(最も高い)です。2020年の533万円から上がっています。情報通信業全体の平均年収は2023年に587万円で15位、2020年は532万円でした。事業所数は2021年に1,223事業所で12位、2011年の1,086事業所より多くなっています。従業者数は2021年に1.9万人で14位、2011年は1.6万人でした。県内総生産(名目・2015年基準)は2021年度に3,267億円で12位です。",
+  "faq": [
+    {
+      "question": "京都府のソフトウェア作成者の平均年収は全国で何位?",
+      "answer": "京都府のソフトウェア作成者の平均年収は2023年に608万円で、47都道府県中1位です。全国で最も高い水準にあります。2020年は533万円でした。"
+    },
+    {
+      "question": "京都府の情報通信業の事業所数は全国で何位?",
+      "answer": "京都府の情報通信業の事業所数は2021年に1,223事業所で、47都道府県中12位です。2011年は1,086事業所でした。"
+    },
+    {
+      "question": "京都府の情報通信業の平均年収はいくらで、全国で何位?",
+      "answer": "京都府の情報通信業の平均年収は2023年に587万円で、47都道府県中15位です。2020年は532万円でした。"
+    },
+    {
+      "question": "京都府の情報通信業の県内総生産は全国で何位?",
+      "answer": "京都府の情報通信業の県内総生産(名目・2015年基準)は2021年度に3,267億円で、47都道府県中12位です。2011年度は3,037億円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "滋賀県の地方財政で順位が目立つのは人件費割合で、2022年度は24.32%と47都道府県中4位、全国で高い側です。1975年度の41.36%から低くなりました。経常収支比率は2022年度に90.3%で40位、1975年度の83.7%より高くなっています。歳出決算総額（人口1人当たり）は96.7万円で40位、1975年度は26.5万円でした。財政力指数は0.53で17位、将来負担比率は185.8%で17位です。",
+  "faq": [
+    {
+      "question": "滋賀県の人件費割合は全国で何位？",
+      "answer": "滋賀県の人件費割合は2022年度で24.32%となり、47都道府県中4位で、全国で高い側です。1975年度は41.36%でした。"
+    },
+    {
+      "question": "滋賀県の経常収支比率は全国で何位？",
+      "answer": "滋賀県の経常収支比率は2022年度で90.3%、47都道府県中40位です。1975年度は83.7%でした。"
+    },
+    {
+      "question": "滋賀県の財政力指数は全国で何位？",
+      "answer": "滋賀県の財政力指数は2022年度で0.53、47都道府県中17位です。1975年度も0.53でした。"
+    },
+    {
+      "question": "滋賀県の将来負担比率は全国で何位？",
+      "answer": "滋賀県の将来負担比率は2022年度で185.8%、47都道府県中17位です。2011年度は229.4%でした。"
+    }
+  ]
+}

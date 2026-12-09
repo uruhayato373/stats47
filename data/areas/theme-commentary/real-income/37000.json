@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "香川県の可処分所得は2025年に58.8万円で、47都道府県中8位です。1975年の22.1万円から増えています。実収入（勤労者世帯・1世帯当たり月額）は2025年に71.4万円で9位、1975年は23.9万円でした。一方、実質可処分所得は2024年に53万円で20位、消費支出（全費目）は28.7万円で27位と中位にあります。平均貯蓄率は2024年に36.1%で23位です。",
+  "faq": [
+    {
+      "question": "香川県の可処分所得は全国で何位？",
+      "answer": "香川県の可処分所得は2025年に58.8万円で、47都道府県中8位です。1975年は22.1万円でした。"
+    },
+    {
+      "question": "香川県の実収入（勤労者世帯）は全国で何位？",
+      "answer": "香川県の勤労者世帯の実収入（1世帯当たり月額）は2025年に71.4万円で、47都道府県中9位です。1975年は23.9万円でした。"
+    },
+    {
+      "question": "香川県の実質可処分所得は全国で何位？",
+      "answer": "香川県の実質可処分所得は2024年に53万円で、47都道府県中20位です。2013年は51.8万円でした。家賃差引後の参考月額は51.6万円で22位です。"
+    },
+    {
+      "question": "香川県の平均貯蓄率は全国で何位？",
+      "answer": "香川県の平均貯蓄率は2024年に36.1%で、47都道府県中23位です。1975年は19.6%でした。"
+    }
+  ]
+}

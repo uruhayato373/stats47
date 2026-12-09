@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "新潟県の65歳以上の一人暮らしの割合は2020年に13.8%で、47都道府県中45位と低い水準です。1980年は3.7%でした。老人ホーム数は65歳以上人口10万人当たり61.9所で40位と少なめです。一方、要支援・要介護認定者数は2024年度末で13.7万人と14位、介護保険給付費用額は2023年度に2,383億円で13位です。2000年度は919億円でした。",
+  "faq": [
+    {
+      "question": "新潟県の要支援・要介護認定者数は全国で何位？",
+      "answer": "2024年度末（2025年3月31日）時点で13.7万人で、47都道府県中14位です。全国の中では多い方に入ります。"
+    },
+    {
+      "question": "新潟県の介護保険給付費用額は全国で何位？",
+      "answer": "2023年度は2,383億円で、47都道府県中13位です。2000年度は919億円でした。"
+    },
+    {
+      "question": "新潟県の老人ホーム数は全国で何位？",
+      "answer": "2023年の老人ホーム数は65歳以上人口10万人当たり61.9所で、47都道府県中40位です。1997年は23.6所でした。"
+    },
+    {
+      "question": "新潟県の介護職員の平均年収は全国で何位？",
+      "answer": "2023年の介護職員の平均年収は346万円で、47都道府県中32位です。2020年は333万円でした。"
+    }
+  ]
+}

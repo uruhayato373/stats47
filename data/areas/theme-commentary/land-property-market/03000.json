@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "岩手県の不動産取引と地価を見ると、工業地の標準価格変動率は2024年に2.1%で47都道府県中18位、住宅地地価変動率は-0.2%で20位です。住宅地の公示価格中央値（100〜300㎡未満）は2025年1月1日時点で35,200円/m²、31位でした。民営家賃（3.3㎡あたり月額）は2024年に4,070円で26位で、1975年の1,150円から上がっています。住民1人あたり固定資産税は2022年度に6.7万円で30位で、2010年度は5.4万円でした。",
+  "faq": [
+    {
+      "question": "岩手県の住宅地の公示価格は全国で何位？",
+      "answer": "岩手県の住宅地の公示価格中央値（100〜300㎡未満）は、2025年1月1日時点で35,200円/m²です。47都道府県中31位でした。"
+    },
+    {
+      "question": "岩手県の住宅地の取引単価は全国で何位？",
+      "answer": "岩手県の住宅地の取引単価中央値（100〜300㎡未満）は、2025年中で33,000円/m²です。47都道府県中37位でした。取引価格の標本数は363件で、34位でした。"
+    },
+    {
+      "question": "岩手県の地価変動率は全国で何位？",
+      "answer": "2024年の岩手県の住宅地地価変動率は-0.2%で、47都道府県中20位です。工業地の標準価格変動率は2.1%で18位でした。"
+    },
+    {
+      "question": "岩手県の家賃と固定資産税は全国で何位？",
+      "answer": "民営家賃（3.3㎡あたり月額）は2024年に4,070円で26位です。住民1人あたり固定資産税は2022年度に6.7万円で、30位でした。"
+    }
+  ]
+}

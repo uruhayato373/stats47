@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "愛知県で最も目立つのは、家庭乗用車の最終エネルギー消費量が2023年度（暫定値）で53,933.2TJと、47都道府県中1位であることです。電力需要量も2023年度に56,119,552MWhで2位、最終エネルギー消費量は2022年度に850,762TJで3位と、上位に並びます。業務他部門の最終エネルギー消費量は109,268.46TJで4位です。一方、1人当たり最終エネルギー消費量は2022年度に113.24GJで14位でした。最終エネルギー消費量は2007年度の1,065,052TJから2022年度は850,762TJへ、1人当たりも144.77GJから113.24GJへと、いずれも低い値になっています。",
+  "faq": [
+    {
+      "question": "愛知県の最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の愛知県の最終エネルギー消費量は850,762TJで、47都道府県中3位です。2007年度は1,065,052TJでした。"
+    },
+    {
+      "question": "愛知県の電力需要量は全国で何位？",
+      "answer": "2023年度の愛知県の電力需要量は56,119,552MWhで、47都道府県中2位です。2016年度は58,881,441MWhでした。"
+    },
+    {
+      "question": "愛知県の家庭乗用車のエネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）の愛知県の家庭乗用車の最終エネルギー消費量は53,933.2TJで、47都道府県中1位、つまり最も多い県です。"
+    },
+    {
+      "question": "愛知県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "2023年の愛知県の太陽光発電機のある住宅率は6.8%で、47都道府県中20位です。"
+    }
+  ]
+}

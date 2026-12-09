@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "青森県の父子世帯の父の就業割合は2020年に95%で、47都道府県中11位と上位です。母子世帯の母の就業割合は89.7%で20位でした。2020年の母子世帯数は8,097世帯で30位、父子世帯数は798世帯で31位です。母子世帯数は1980年の7,673世帯から2020年は8,097世帯に、父子世帯数は1980年の1,234世帯から798世帯になりました。2023年度の児童扶養手当受給者数は1.1万人で25位です。",
+  "faq": [
+    {
+      "question": "青森県の父子世帯の父の就業割合は全国で何位？",
+      "answer": "青森県の父子世帯の父の就業割合（労働状態不詳を除く）は2020年に95%で、47都道府県中11位です。母子世帯の母の就業割合は89.7%で20位でした。"
+    },
+    {
+      "question": "青森県の母子世帯数は全国で何位？",
+      "answer": "青森県の母子世帯数は2020年に8,097世帯で、47都道府県中30位です。1980年は7,673世帯でした。父子世帯数は2020年に798世帯で31位です。"
+    },
+    {
+      "question": "青森県で生活保護を受ける母子世帯はどれくらい？",
+      "answer": "青森県で生活保護を受ける母子世帯数は、2023年度の年度平均で444世帯で、47都道府県中26位です。1975年度は1,971世帯でした。"
+    },
+    {
+      "question": "青森県の児童扶養手当の受給者数は全国で何位？",
+      "answer": "青森県の児童扶養手当受給者数は2023年度末で1.1万人で、47都道府県中25位です。1975年度は5,589人でした。"
+    }
+  ]
+}

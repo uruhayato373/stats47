@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "新潟県の安全に関する指標を見ると、交通事故の負傷者数は人口10万人あたり145.1人で47都道府県中44位、発生件数は人口10万人あたり127.3件で43位と、いずれも少ない側に位置します。火災出火件数は人口10万人あたり28.8件で35位、刑法犯認知件数は人口千人あたり4.08件で33位です。刑法犯認知件数は1975年の7.51件から2023年は4.08件になりました。一方、検挙率は49.1%で19位、火災死者は35人で17位です。",
+  "faq": [
+    {
+      "question": "新潟県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の新潟県の刑法犯認知件数は人口千人あたり4.08件で、47都道府県中33位です。1975年は7.51件でした。"
+    },
+    {
+      "question": "新潟県の交通事故死者数は全国で何位？",
+      "answer": "2024年の新潟県の交通事故死者数は人口10万人あたり2.6人で、47都道府県中25位です。1975年は13.6人でした。"
+    },
+    {
+      "question": "新潟県の交通事故の発生件数と負傷者数は多いですか？",
+      "answer": "2024年の発生件数は人口10万人あたり127.3件で43位、負傷者数は145.1人で44位です。いずれも全国で少ない側にあります。"
+    },
+    {
+      "question": "新潟県の検挙率と火災死者は全国で何位？",
+      "answer": "2023年の検挙率は49.1%で47都道府県中19位です。火災死者は35人で17位です。1975年の火災死者は27人でした。"
+    }
+  ]
+}

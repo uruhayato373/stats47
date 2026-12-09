@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "青森県の飲食店数は2006年に人口千人あたり6.27店で、47都道府県中8位（最も多い側）です。1975年は5.73店でした。洗濯・理容・美容・浴場業は2021年に事業所数が4,779事業所で24位、従業者数が1.2万人で26位です。2020年の企業売上高は379億円で31位、企業純付加価値額は162億円で30位でした。映像・音声・文字情報制作業の企業売上高は169億円で23位です。",
+  "faq": [
+    {
+      "question": "青森県の飲食店数は人口千人あたりで全国何位？",
+      "answer": "青森県の飲食店数は2006年に人口千人あたり6.27店で、47都道府県中8位です。1975年は人口千人あたり5.73店でした。"
+    },
+    {
+      "question": "青森県の洗濯・理容・美容・浴場業の事業所数は全国何位？",
+      "answer": "2021年の青森県の洗濯・理容・美容・浴場業の事業所数は4,779事業所で、47都道府県中24位です。従業者数は1.2万人で26位でした。"
+    },
+    {
+      "question": "青森県の洗濯・理容・美容・浴場業の企業売上高は全国何位？",
+      "answer": "2020年（2021年調査）の企業売上高は379億円で、47都道府県中31位です。企業純付加価値額は162億円で30位となっています。"
+    },
+    {
+      "question": "青森県の映像・音声・文字情報制作業は全国で何位？",
+      "answer": "2021年の事業所数は121事業所で28位、従業者数は919人で27位です。2020年（2021年調査）の企業売上高は169億円で23位でした。"
+    }
+  ]
+}

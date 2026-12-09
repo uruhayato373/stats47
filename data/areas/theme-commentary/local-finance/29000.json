@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "奈良県の扶助費割合は2022年度に3.24%で、47都道府県中4位と、最も高い側に入ります。人件費割合は23.51%で9位です。経常収支比率は89.5%で42位、歳出決算総額（人口1人当たり）は95.3万円で42位でした。財政力指数は0.41で29位です。人件費割合は1975年度の43.73%から下がり、歳出決算総額（人口1人当たり）は1975年度の23.1万円から95.3万円になりました。",
+  "faq": [
+    {
+      "question": "奈良県の扶助費割合は全国で何位？",
+      "answer": "奈良県の2022年度の扶助費割合は3.24%で、47都道府県中4位です。1975年度は3.12%でした。"
+    },
+    {
+      "question": "奈良県の人件費割合は全国で何位？",
+      "answer": "奈良県の2022年度の人件費割合は23.51%で、47都道府県中9位です。1975年度の43.73%から下がっています。"
+    },
+    {
+      "question": "奈良県の財政力指数は全国で何位？",
+      "answer": "奈良県の2022年度の財政力指数は0.41で、47都道府県中29位です。1975年度は0.4でした。"
+    },
+    {
+      "question": "奈良県の将来負担比率は全国で何位？",
+      "answer": "奈良県の2022年度の将来負担比率は112.7%で、47都道府県中39位です。2011年度の208.3%から下がっています。"
+    }
+  ]
+}

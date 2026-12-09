@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "富山県は、保育所等在所児数が保育士1人当たり12.93人（2020年）で全国2位の高さです。育児をしている人の就業率も91.3%（2022年）で5位です。認定こども園数は0～5歳人口10万人当たり377.7園（2024年）で7位で、2015年の73.6園から増えています。一方、保育所等利用率（在所児数／定員数）は89.5%（2020年）で34位、1975年の96.1%より低くなっています。保育士の平均年収は371万円（2023年）で26位です。",
+  "faq": [
+    {
+      "question": "富山県の保育士1人当たりの在所児数は全国で何位？",
+      "answer": "2020年の保育所等在所児数は保育士1人当たり12.93人で、47都道府県中2位です。最も高い水準に近く、2002年の7.74人と比べても高くなっています。"
+    },
+    {
+      "question": "富山県の認定こども園数は全国で何位？",
+      "answer": "2024年の認定こども園数は0～5歳人口10万人当たり377.7園で、47都道府県中7位です。2015年は73.6園でした。"
+    },
+    {
+      "question": "富山県の育児をしている人の就業率は全国で何位？",
+      "answer": "2022年の育児をしている人の就業率は91.3%で、47都道府県中5位です。全国の中でも高い順位に入っています。"
+    },
+    {
+      "question": "富山県の保育士の平均年収はいくら？",
+      "answer": "2023年の保育士の平均年収は371万円で、47都道府県中26位です。2020年は348万円でした。"
+    }
+  ]
+}

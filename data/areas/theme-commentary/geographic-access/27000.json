@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "大阪府の鉄道駅数は2024年時点で601駅あり、全国47都道府県中2位です。他市区町村への通勤者比率も2020年に56%で4位と高く、1975年の48.9%から上がっています。一方、道の駅数は2026年に10か所で44位にとどまります。乗合バス通勤・通学者数は2020年に4.5万人で9位、自家用車通勤・通学者数は69.2万人で13位です。バス事業者数は2013年度に165社で15位で、1975年度の38社と並べると多くなっています。",
+  "faq": [
+    {
+      "question": "大阪府の鉄道駅数は全国で何位？",
+      "answer": "大阪府の鉄道駅数は2024年時点で601駅で、47都道府県中2位です。全国でも最も多い部類に入ります。"
+    },
+    {
+      "question": "大阪府の道の駅の数は全国で何位？",
+      "answer": "大阪府の道の駅数は2026年時点で10か所で、47都道府県中44位です。全国では少ない側に位置しています。"
+    },
+    {
+      "question": "大阪府の他市区町村への通勤者比率は全国で何位？",
+      "answer": "2020年の大阪府の他市区町村への通勤者比率は56%で、47都道府県中4位です。1975年は48.9%でした。"
+    },
+    {
+      "question": "大阪府の乗合バスや自家用車で通勤・通学する人はどのくらい？",
+      "answer": "2020年の乗合バス通勤・通学者数は4.5万人で9位、自家用車通勤・通学者数は69.2万人で13位です。2010年はそれぞれ4.9万人、70.8万人でした。"
+    }
+  ]
+}

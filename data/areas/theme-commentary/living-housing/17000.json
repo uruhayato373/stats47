@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "石川県の持ち家の延べ面積は1住宅当たり151.8m²(2023年)で、47都道府県中6位と上位です。1978年の146.9m²からも広がっています。一方、持ち家率は67.8%で24位、空き家率は15.6%で25位と中位です。持ち家率は1978年の77.1%から下がり、空き家率は1978年の7.4%から上がりました。単独世帯割合は2020年に34.67%で21位となり、1980年の14.01%から高まっています。",
+  "faq": [
+    {
+      "question": "石川県の持ち家の広さは全国で何位？",
+      "answer": "2023年の石川県の持ち家延べ面積は1住宅当たり151.8m²で、47都道府県中6位です。1978年は146.9m²でした。借家は47.7m²で31位です。"
+    },
+    {
+      "question": "石川県の空き家率は全国で何位？",
+      "answer": "石川県の空き家率は2023年に15.6%で、47都道府県中25位です。1978年の7.4%と比べると、数値は上がっています。"
+    },
+    {
+      "question": "石川県の持ち家率は全国で何位？",
+      "answer": "石川県の持ち家率は2023年に67.8%で、47都道府県中24位です。1978年は77.1%でした。"
+    },
+    {
+      "question": "石川県の単独世帯割合は全国で何位？",
+      "answer": "石川県の単独世帯割合は2020年に34.67%で、47都道府県中21位です。1980年は14.01%でした。核家族世帯率は54.42%で30位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "熊本県の農業は、生乳の生産で全国上位です。2025年（確報）の年間生乳生産量は251,596tで47都道府県中3位、乳用牛飼養頭数は2025年に4.2万頭で3位、乳用牛の飼養戸数は2025年2月1日現在438戸で4位です。基幹的農業従事者数（販売農家）は2014年に6.5万人で4位でした。農業産出額は2024年に4,116億円で6位で、1975年の2,961億円から増えています。耕地面積は2024年度に103,300haで14位です。",
+  "faq": [
+    {
+      "question": "熊本県の農業産出額は全国で何位？",
+      "answer": "熊本県の2024年の農業産出額は4,116億円で、47都道府県中6位です。最も古い1975年は2,961億円でした。"
+    },
+    {
+      "question": "熊本県の生乳生産量は全国で何位？",
+      "answer": "熊本県の2025年（確報）の年間生乳生産量は251,596tで、47都道府県中3位です。乳用牛飼養頭数も2025年に4.2万頭で3位です。"
+    },
+    {
+      "question": "熊本県の農家数と耕地面積は全国で何位？",
+      "answer": "熊本県の農家数は2019年に47,879戸で13位です。耕地面積は2024年度に103,300haで14位です。1975年は農家数が132,710戸、耕地面積が150,700haでした。"
+    },
+    {
+      "question": "熊本県の農業就業者1人当たりの農業産出額はいくら？",
+      "answer": "熊本県の2018年の農業就業者1人当たり農業産出額は474万円で、47都道府県中11位です。1989年は255万円でした。"
+    }
+  ]
+}

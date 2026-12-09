@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "栃木県で目立つのは、住民1人あたり固定資産税が2022年度で7.7万円と、47都道府県中8位（大きい順）である点です。2010年度は7.3万円でした。住宅地の取引価格標本数は2025年中に720件で17位、標準価格変動率（工業地）は2024年に2.1%で18位、民営家賃は3.3㎡あたり月額4,345円で18位です。一方、住宅地の取引単価中央値（100〜300㎡未満）は33,000円/m²で37位でした。",
+  "faq": [
+    {
+      "question": "栃木県の住民1人あたり固定資産税は全国で何位？",
+      "answer": "栃木県の住民1人あたり固定資産税は2022年度で7.7万円で、47都道府県中8位です。大きい順の8位にあたります。2010年度は7.3万円でした。"
+    },
+    {
+      "question": "栃木県の住宅地の取引単価は全国で何位？",
+      "answer": "栃木県の住宅地の取引単価中央値（100〜300㎡未満）は2025年中に33,000円/m²で、47都道府県中37位です。公示価格中央値は2025年1月1日時点で34,650円/m²、34位でした。"
+    },
+    {
+      "question": "栃木県の民営家賃は全国で何位？",
+      "answer": "栃木県の民営家賃は2024年に3.3㎡あたり月額4,345円で、47都道府県中18位です。1975年は1,590円でした。"
+    },
+    {
+      "question": "栃木県の住宅地の地価変動率はどうなっている？",
+      "answer": "栃木県の住宅地地価変動率は2024年に-0.4%で、47都道府県中30位です。1976年は0.8%でした。工業地の標準価格変動率は2024年に2.1%で18位です。"
+    }
+  ]
+}

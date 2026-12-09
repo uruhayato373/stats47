@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "岐阜県の道の駅数は2026年で55か所あり、47都道府県中2位で、全国でも最も多い部類に入ります。バス事業者数は2013年度に98社で27位、鉄道駅数は2024年に196駅で18位です。自家用車通勤・通学者数は2020年に68万人で14位となり、2010年の67.4万人から2020年は68万人になりました。一方、空港数は2007年時点で0か所で、38位です。乗合バスの通勤・通学者数は2010年の1.4万人から、2020年は1.2万人でした。",
+  "faq": [
+    {
+      "question": "岐阜県の道の駅数は全国で何位？",
+      "answer": "岐阜県の道の駅数は2026年で55か所です。47都道府県中2位で、全国でも最も多い部類に入ります。"
+    },
+    {
+      "question": "岐阜県の鉄道駅数は全国で何位？",
+      "answer": "岐阜県の鉄道駅数は2024年で196駅です。47都道府県中18位となっています。"
+    },
+    {
+      "question": "岐阜県の自家用車通勤・通学者数は増えている？",
+      "answer": "岐阜県の自家用車通勤・通学者数は、2010年が67.4万人、2020年が68万人です。2020年は47都道府県中14位でした。"
+    },
+    {
+      "question": "岐阜県の乗合バスで通勤・通学する人はどれくらい？",
+      "answer": "岐阜県の乗合バス通勤・通学者数は、2010年が1.4万人、2020年が1.2万人です。2020年は47都道府県中24位でした。"
+    }
+  ]
+}

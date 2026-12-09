@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "愛知県の特定健診受診率は2024年度に65.63%で、47都道府県中7位です。特定保健指導実施率は33.68%で12位でした。2023年度の歯科健診受診延人員は人口千人あたり32.1人で7位です。一方、女性の野菜摂取量（年齢調整）は2024年10〜11月に1日231gで、42位にとどまります。男性は280gで15位でした。",
+  "faq": [
+    {
+      "question": "愛知県の特定健診受診率は全国で何位？",
+      "answer": "愛知県の特定健診受診率は2024年度に65.63%で、47都道府県中7位です。特定保健指導実施率は33.68%で12位となっています。"
+    },
+    {
+      "question": "愛知県の女性の野菜摂取量は全国で何位？",
+      "answer": "愛知県の女性の野菜摂取量（年齢調整）は2024年10〜11月に1日231gで、47都道府県中42位です。男性は1日280gで15位でした。"
+    },
+    {
+      "question": "愛知県のメタボ該当割合は全国で何位？",
+      "answer": "愛知県の特定健診受診者のメタボ該当割合は2024年度に16.37%で、47都道府県中36位です。割合が高い順に並べた順位です。"
+    },
+    {
+      "question": "愛知県の歯科健診受診延人員は増えている？",
+      "answer": "愛知県の歯科健診受診延人員は人口千人あたり、2021年度が32.4人、2023年度が32.1人です。2023年度の順位は47都道府県中7位でした。"
+    }
+  ]
+}

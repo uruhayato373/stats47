@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "富山県の製材品出荷量は2024年（確報）で124千m³となり、47都道府県中19位と比較的上位にあります。一方、ひのきの素材生産量は1千m³で40位、素材生産量は75千m³で39位、すぎの素材生産量は62千m³で36位です。製材工場数（7.5kW以上）は51工場で35位でした。森林面積は2019年に240,531haで35位、1980年の241,110haとほぼ同じ水準です。林道延長は2022年度に1,810kmで、1980年度の1,123kmより長くなっています。",
+  "faq": [
+    {
+      "question": "富山県の製材品出荷量は全国で何位？",
+      "answer": "富山県の製材品出荷量は2024年（確報）で124千m³で、47都道府県中19位です。素材生産量が39位であるのに比べ、順位が高くなっています。"
+    },
+    {
+      "question": "富山県の素材生産量は全国で何位？",
+      "answer": "富山県の素材生産量は2024年（確報）で75千m³、47都道府県中39位です。そのうちすぎは62千m³で36位、ひのきは1千m³で40位でした。"
+    },
+    {
+      "question": "富山県の森林面積は全国で何位？",
+      "answer": "富山県の森林面積は2019年に240,531haで、47都道府県中35位です。1980年は241,110haでした。林野面積割合は2019年に56.6%で33位です。"
+    },
+    {
+      "question": "富山県の林道延長はどのくらい？",
+      "answer": "富山県の林道延長は2022年度に1,810kmで、47都道府県中32位です。1980年度の1,123kmと比べると、最新の値のほうが長くなっています。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山口県は、病床利用率が78.6%（2023年）で47都道府県中2位、一般病院病床数が人口10万人当たり1,436.5床で5位と、病床まわりの指標が上位です。一般病院の平均在院日数は28.2日で4位、生活習慣病死亡は日本人人口10万人当たり800.1人で4位でした。看護師・准看護師数は人口10万人当たり1,428.9人（2022年）で8位、1人当たり国民医療費は44万円（2022年度）で7位です。一方、医師数は人口10万人当たり267.2人で24位でした。",
+  "faq": [
+    {
+      "question": "山口県の病床利用率は全国で何位？",
+      "answer": "山口県の病床利用率は2023年で78.6%で、47都道府県中2位です。1975年は77%でした。"
+    },
+    {
+      "question": "山口県の人口10万人当たりの医師数は全国で何位？",
+      "answer": "山口県の医師数は2022年で人口10万人当たり267.2人、47都道府県中24位です。1975年は123.3人でした。"
+    },
+    {
+      "question": "山口県の1人当たり国民医療費は全国で何位？",
+      "answer": "山口県の1人当たり国民医療費は2022年度で44万円で、47都道府県中7位です。1999年度は29.4万円でした。"
+    },
+    {
+      "question": "山口県の一般病院の平均在院日数は全国で何位？",
+      "answer": "山口県の一般病院の平均在院日数は2023年で28.2日、47都道府県中4位で、日数の長い方から数えた順位です。1975年は46.4日でした。"
+    }
+  ]
+}

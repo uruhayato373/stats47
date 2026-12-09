@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022年度"
+    },
+    {
+      "rankingKey": "transport-communication-expenditure-ratio-multi-person-households",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "kindergarten-count-per-100k-3-5",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "chicken-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "fresh-udon-soba-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "sewage-treatment-coverage-rate",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "annual-income-per-household",
+      "yearCode": "2019年"
+    }
+  ],
+  "summary": "大分県は、1人当たり最終エネルギー消費量が2022年度で308.84GJあり、47都道府県中で最も多い1位です。交通・通信費割合は2024年で19.5%と2位、幼稚園数は3〜5歳人口10万人当たり490.2園で3位でした。一方、上水道給水人口比率は2023年度で90.1%と45位、汚水処理人口普及率は82.8%で43位、1世帯当たりの年間収入は2019年で470.1万円と42位にとどまります。",
+  "faq": [
+    {
+      "question": "大分県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "大分県の1人当たり最終エネルギー消費量は、2022年度で308.84GJです。47都道府県中1位で、全国で最も多くなっています。"
+    },
+    {
+      "question": "大分県の幼稚園数は全国で何位？",
+      "answer": "3〜5歳人口10万人当たりの幼稚園数は、2024年度で490.2園です。47都道府県中3位で、上位に入っています。"
+    },
+    {
+      "question": "大分県の汚水処理人口普及率や上水道給水人口比率は全国で何位？",
+      "answer": "2023年度の汚水処理人口普及率は82.8%で47都道府県中43位、上水道給水人口比率は90.1%で45位です。いずれも下位になっています。"
+    },
+    {
+      "question": "大分県の1世帯当たり年間収入は全国で何位？",
+      "answer": "大分県の1世帯当たり年間収入は、2019年で470.1万円です。47都道府県中42位で、下位に位置しています。"
+    }
+  ]
+}

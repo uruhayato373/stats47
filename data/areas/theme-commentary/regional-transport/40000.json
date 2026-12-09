@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "福岡県の乗合バス通勤・通学者数は2020年で12.2万人、全国47都道府県中3位で、最も上位に近い水準です。自家用車通勤・通学者数も113万人で4位です。2010年は109万人でした。バス事業者は2013年度に221社で7位ですが、1975年度は10社でした。一方、二人以上世帯千世帯当たりの自動車所有数量は2014年に1,352台で39位、交通・通信支出は2024年に月平均3.5万円で45位でした。",
+  "faq": [
+    {
+      "question": "福岡県の乗合バス通勤・通学者数は全国で何位？",
+      "answer": "福岡県の乗合バス通勤・通学者数は2020年に12.2万人で、47都道府県中3位です。2010年は14.1万人でした。"
+    },
+    {
+      "question": "福岡県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "福岡県の自家用車通勤・通学者数は2020年に113万人で、47都道府県中4位です。2010年は109万人でした。"
+    },
+    {
+      "question": "福岡県の自動車所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯当たりの自動車所有数量は、2014年に1,352台で47都道府県中39位です。1979年は711台でした。"
+    },
+    {
+      "question": "福岡県のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市の二人以上世帯の年間ガソリン消費量は、2025年に297.59lで47都道府県中41位です。2007年は413.3lでした。"
+    }
+  ]
+}

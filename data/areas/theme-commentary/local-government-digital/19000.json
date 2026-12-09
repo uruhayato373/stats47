@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-government-digital",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "prefectural-dx-online-procedure-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-dx-online-procedure-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-eltax-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-recruitment-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "山梨県の自治体DXで目立つのは、環境性能割申告のオンライン利用率（2023年度）が36.69%で47都道府県中8位と上位にある点です。一方、eLTAX申請利用率（2022年度）は64.7%で46位、採用試験申請利用率（2022年度）は82.9%で39位と下位です。手続オンライン化率は2023年4月1日調査時点で88.24%、18位でした。オンライン化済手続数は15手続で26位です。分野によって順位の差が大きい状況です。",
+  "faq": [
+    {
+      "question": "山梨県の手続オンライン化率は全国で何位？",
+      "answer": "山梨県の手続オンライン化率は、2023年4月1日調査時点で88.24%です。47都道府県中18位で、高い方から数えて中位より上に位置します。"
+    },
+    {
+      "question": "山梨県のeLTAX申請利用率は全国で何位？",
+      "answer": "山梨県のeLTAX申請利用率（2022年度）は64.7%で、47都道府県中46位です。最下位に次ぐ低さで、今回の指標の中では最も順位が低くなっています。"
+    },
+    {
+      "question": "山梨県の環境性能割のオンライン利用率は全国で何位？",
+      "answer": "山梨県の環境性能割申告のオンライン利用率（2023年度）は36.69%で、47都道府県中8位です。申請総件数は2.7万件、そのうちオンライン申請は1万件でした。"
+    },
+    {
+      "question": "山梨県の採用試験申請利用率は全国で何位？",
+      "answer": "山梨県の採用試験申請利用率（2022年度）は82.9%で、47都道府県中39位です。高い方から数えると下位に近い順位となっています。"
+    }
+  ]
+}

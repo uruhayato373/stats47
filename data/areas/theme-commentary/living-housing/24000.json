@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "三重県の暮らし・住まいでは、持ち家率が2023年に72.3％で47都道府県中9位と高く、核家族世帯率も2020年に57.17％で8位です。一方、DID人口密度はDID面積1km²当たり4,075.3人で37位にとどまります。空き家率は2023年に16.3％で19位、世帯数は2020年に74.3万世帯で22位です。単独世帯割合は1980年の9.95％から2020年は33.01％になりました。",
+  "faq": [
+    {
+      "question": "三重県の持ち家率は全国で何位？",
+      "answer": "三重県の持ち家率は2023年に72.3％で、47都道府県中9位です。1978年は77.2％でした。"
+    },
+    {
+      "question": "三重県の核家族世帯率は全国で何位？",
+      "answer": "三重県の核家族世帯率は2020年に57.17％で、47都道府県中8位です。1980年は57.95％でした。"
+    },
+    {
+      "question": "三重県の空き家率は全国で何位？",
+      "answer": "三重県の空き家率は2023年に16.3％で、47都道府県中19位です。1978年は7.4％でした。"
+    },
+    {
+      "question": "三重県の単独世帯割合は全国で何位？",
+      "answer": "三重県の単独世帯割合は2020年に33.01％で、47都道府県中30位です。1980年は9.95％でした。"
+    }
+  ]
+}

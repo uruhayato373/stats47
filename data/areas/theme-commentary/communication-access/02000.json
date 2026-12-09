@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "青森県の通信環境とデジタル基盤では、パソコン所有数量が二人以上世帯千世帯あたり900台（2014年）で全国47都道府県中46位と、下位にあります。携帯電話契約数も人口千人あたり1,018.3契約（2023年度）で45位です。一方、公衆電話設置台数は人口千人あたり1.24個（2024年度）で4位と上位です。携帯電話通信料は1世帯の年間支出が11.9万円（2025年）で14位、ブロードバンド契約数は74.5万契約（2024年度）で35位です。",
+  "faq": [
+    {
+      "question": "青森県のパソコン所有数量は全国で何位？",
+      "answer": "青森県のパソコン所有数量は、二人以上世帯千世帯あたり900台（2014年）で、47都道府県中46位です。全国でも特に少ない水準です。1984年は28台でした。"
+    },
+    {
+      "question": "青森県の公衆電話設置台数は全国で何位？",
+      "answer": "青森県の公衆電話設置台数は、人口千人あたり1.24個（2024年度）で、47都道府県中4位です。1975年度の4.77個から、2024年度は1.24個になっています。"
+    },
+    {
+      "question": "青森県の携帯電話契約数は全国で何位？",
+      "answer": "青森県の携帯電話契約数は、人口千人あたり1,018.3契約（2023年度）で、47都道府県中45位です。2000年度は347.3契約でした。"
+    },
+    {
+      "question": "青森県の携帯電話通信料は全国で何位？",
+      "answer": "青森県の携帯電話通信料は、1世帯の年間支出が11.9万円（2025年）で、47都道府県中14位です。2000年は1.9万円でした。"
+    }
+  ]
+}

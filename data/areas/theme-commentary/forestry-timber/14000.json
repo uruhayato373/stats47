@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "神奈川県の森林・林業・木材産業は、全国の中で規模が小さい側に位置します。2024年（確報）の素材生産量は7千m³で、47都道府県中46位です。すぎの素材生産量は4千m³で45位、製材工場数（7.5kW以上）は16工場で45位となっています。2019年の森林面積は93,442haで44位です。一方、林道延長は1980年度の510kmから2022年度の683kmになっています。",
+  "faq": [
+    {
+      "question": "神奈川県の素材生産量は全国で何位？",
+      "answer": "2024年（確報）の神奈川県の素材生産量は7千m³で、47都道府県中46位です。内訳ではすぎが4千m³で45位、ひのきが3千m³で39位となっています。"
+    },
+    {
+      "question": "神奈川県の森林面積は全国で何位？",
+      "answer": "2019年の神奈川県の森林面積は93,442haで、47都道府県中44位です。1980年は94,088haでした。林野面積割合は2019年に38.7%で、42位となっています。"
+    },
+    {
+      "question": "神奈川県の製材工場は何工場ある？",
+      "answer": "2024年（確報）の神奈川県の製材工場数（7.5kW以上）は16工場で、47都道府県中45位です。同じ年の製材品出荷量は5千m³で、44位となっています。"
+    },
+    {
+      "question": "神奈川県の林道延長はどのくらい？",
+      "answer": "2022年度の神奈川県の林道延長は683kmで、47都道府県中42位です。1980年度は510kmでしたので、最初の年の値より長くなっています。"
+    }
+  ]
+}

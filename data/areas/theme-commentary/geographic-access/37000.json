@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "香川県の交通空白と生活アクセスを見ると、乗合バス通勤・通学者数は2020年に2,726人で47都道府県中43位と、全国でも少ない側です。自家用車通勤・通学者数は2020年に29万人で39位、鉄道駅数は2024年に108駅で38位です。2010年の自家用車通勤・通学者数は28.6万人でした。一方、バス事業者数は2013年度に75社で35位、他市区町村への通勤者比率は2020年に28.7%で30位です。この比率は1975年の20.5%から2020年の28.7%になりました。",
+  "faq": [
+    {
+      "question": "香川県の鉄道駅数は全国で何位？",
+      "answer": "香川県の鉄道駅数は2024年時点で108駅で、47都道府県中38位です。大きい順に並べると下位に近い位置です。"
+    },
+    {
+      "question": "香川県の乗合バス通勤・通学者数は全国で何位？",
+      "answer": "2020年の乗合バス通勤・通学者数は2,726人で、47都道府県中43位です。2010年は2,809人でした。"
+    },
+    {
+      "question": "香川県のバス事業者数はどのくらい？",
+      "answer": "バス事業者数は2013年度に75社で、47都道府県中35位です。1975年度は19社でした。"
+    },
+    {
+      "question": "香川県の他市区町村への通勤者比率は？",
+      "answer": "2020年の他市区町村への通勤者比率は28.7%で、47都道府県中30位です。1975年は20.5%でした。"
+    }
+  ]
+}

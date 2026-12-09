@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "奈良県の鉄道・電車通勤・通学者数は2020年に13.6万人で、47都道府県中11位と上位です。バス事業者は2013年度に47社で46位、自家用車通勤・通学者数は2020年に24.4万人で43位と、下位にあります。自動車所有数量は二人以上世帯千世帯当たり1,353台で38位でした。一方、県庁所在市の自動車等関係費は2025年に39.7万円で14位です。",
+  "faq": [
+    {
+      "question": "奈良県の鉄道・電車通勤・通学者数は全国で何位？",
+      "answer": "2020年の奈良県の鉄道・電車通勤・通学者数は13.6万人で、47都道府県中11位です。2010年は14.4万人でした。"
+    },
+    {
+      "question": "奈良県のバス事業者数は全国で何位？",
+      "answer": "2013年度の奈良県のバス事業者は47社で、47都道府県中46位です。1975年度は5社でした。"
+    },
+    {
+      "question": "奈良県の自動車所有数量は全国で何位？",
+      "answer": "2014年の奈良県の自動車所有数量は二人以上世帯千世帯当たり1,353台で、47都道府県中38位です。1979年は674台でした。"
+    },
+    {
+      "question": "奈良県の自動車等関係費は全国で何位？",
+      "answer": "県庁所在市の二人以上世帯の年間値で、2025年の自動車等関係費は39.7万円、47都道府県中14位です。2000年は21.8万円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "埼玉県の要支援・要介護認定者数は2024年度末で36.3万人で、47都道府県中4位です。介護保険給付費用額も2023年度で5,386億円と5位で、2000年度の1,042億円から大きく増えました。一方、老人ホーム数は65歳以上人口10万人あたり64.5所で38位、老人ホーム従事者数は同1,526人で32位と、施設や人手の面では下位に位置します。老人ホーム定員数は65歳以上人口千人あたり40.9人で18位です。",
+  "faq": [
+    {
+      "question": "埼玉県の要支援・要介護認定者数は全国で何位？",
+      "answer": "埼玉県の要支援・要介護認定者数は、2024年度末（2025年3月31日）時点で36.3万人です。47都道府県中4位で、全国でも上位に入ります。"
+    },
+    {
+      "question": "埼玉県の介護保険給付費用額は全国で何位？",
+      "answer": "2023年度の介護保険給付費用額は5,386億円で、47都道府県中5位です。2000年度は1,042億円でした。"
+    },
+    {
+      "question": "埼玉県の老人ホーム数は全国で何位？",
+      "answer": "2023年の老人ホーム数は、65歳以上人口10万人あたり64.5所で、47都道府県中38位です。1997年の25.7所から増えましたが、順位は下位にあります。"
+    },
+    {
+      "question": "埼玉県の介護職員の平均年収は全国で何位？",
+      "answer": "2023年の介護職員の平均年収は382万円で、47都道府県中12位です。2020年は374万円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "埼玉県は、自動車等関係費（県庁所在市・二人以上世帯の年間値）が2025年に16.8万円で47都道府県中46位と、全国で最も低い水準に近い県です。ガソリン消費量（同）も2025年は252.92lで42位で、2007年の351.64lから減りました。一方、鉄道・電車通勤・通学者数は2020年に87.4万人で4位、自家用車通勤・通学者数は112万人で5位です。バス事業者数は2013年度に291社で5位で、1975年度の17社から増えています。",
+  "faq": [
+    {
+      "question": "埼玉県の鉄道・電車通勤・通学者数は全国で何位？",
+      "answer": "2020年の埼玉県の鉄道・電車通勤・通学者数は87.4万人で、47都道府県中4位です。2010年の85.3万人と並べると、2020年のほうが多くなっています。"
+    },
+    {
+      "question": "埼玉県の自動車等関係費は全国で何位？",
+      "answer": "2025年の埼玉県（県庁所在市・二人以上世帯の年間値）の自動車等関係費は16.8万円で、47都道府県中46位です。2000年は20.6万円でした。"
+    },
+    {
+      "question": "埼玉県のガソリン消費量は全国で何位？",
+      "answer": "2025年の埼玉県（県庁所在市・二人以上世帯の年間値）のガソリン消費量は252.92lで、47都道府県中42位です。2007年は351.64lでした。"
+    },
+    {
+      "question": "埼玉県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "2020年の埼玉県の自家用車通勤・通学者数は112万人で、47都道府県中5位です。2010年の108万人と並べると、2020年のほうが多くなっています。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "新潟県の森林面積は2019年に798,655haで、47都道府県中7位と上位です。製材工場数（7.5kW以上）は2024年（確報）に120工場で8位、林道延長は2022年度に3,538kmで11位でした。一方、素材生産量は2024年（確報）に91千m³で38位、製材品出荷量は55千m³で33位です。林野面積割合は2019年に63.5%で29位でした。",
+  "faq": [
+    {
+      "question": "新潟県の森林面積は全国で何位？",
+      "answer": "新潟県の森林面積は2019年に798,655haで、47都道府県中7位です。1980年は785,143haでした。林野面積割合は2019年に63.5%で、29位でした。"
+    },
+    {
+      "question": "新潟県の製材工場数は全国で何位？",
+      "answer": "新潟県の製材工場数（7.5kW以上）は2024年（確報）に120工場で、47都道府県中8位です。製材品出荷量は55千m³で、33位でした。"
+    },
+    {
+      "question": "新潟県の素材生産量は全国で何位？",
+      "answer": "新潟県の素材生産量は2024年（確報）に91千m³で、47都道府県中38位です。このうちすぎは89千m³で29位、ひのきは0千m³で41位でした。"
+    },
+    {
+      "question": "新潟県の林道延長はどのくらい？",
+      "answer": "新潟県の林道延長は2022年度に3,538kmで、47都道府県中11位です。1980年度は2,115kmでした。"
+    }
+  ]
+}

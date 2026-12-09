@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "栃木県の市民参加と地域活動では、図書館登録者数が2020年度に20万人で47都道府県中42位、ボランティア年間行動者率（10歳以上）が2021年に16.5%で41位と、順位が低い指標が目立ちます。ボランティア年間行動者率は2001年の30.6%から下がりました。まちづくり活動の年間行動者率（10歳以上）は2021年に7.2%で36位です。一方、図書館蔵書数は2021年に836万冊で16位、図書館館外貸出冊数は2020年度に802万冊で18位と、中位より上にあります。",
+  "faq": [
+    {
+      "question": "栃木県のボランティア年間行動者率は全国で何位？",
+      "answer": "2021年の栃木県のボランティア年間行動者率（10歳以上）は16.5%で、47都道府県中41位です。2001年は30.6%でした。"
+    },
+    {
+      "question": "栃木県の図書館登録者数は全国で何位？",
+      "answer": "2020年度の栃木県の図書館登録者数は20万人で、47都道府県中42位です。2007年度は68.1万人でした。"
+    },
+    {
+      "question": "栃木県の図書館蔵書数と館外貸出冊数は全国で何位？",
+      "answer": "図書館蔵書数は2021年に836万冊で47都道府県中16位です。図書館館外貸出冊数は2020年度に802万冊で18位です。"
+    },
+    {
+      "question": "栃木県の選挙の投票率は全国で何位？",
+      "answer": "2019年の市区町村長選挙投票率は47.23%で40都道府県中31位、都道府県議会議員選挙投票率は40.44%で41都道府県中32位です。2007年はそれぞれ66.36%と50%でした。"
+    }
+  ]
+}

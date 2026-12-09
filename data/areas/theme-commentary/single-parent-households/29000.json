@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "奈良県の母子世帯の母の就業割合は2020年に85.7%で、47都道府県中44位と低い側に位置します。父子世帯の父の就業割合も92.2%で45位です。母子世帯数は2020年に7,118世帯で32位、1980年は3,418世帯でした。父子世帯数は2020年に739世帯で34位、1980年は626世帯でした。生活保護を受ける母子世帯数は2023年度に691世帯で18位でした。",
+  "faq": [
+    {
+      "question": "奈良県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "2020年の奈良県の母子世帯の母の就業割合は85.7%で、47都道府県中44位です。労働状態不詳を除いた割合で、順位は高い方から数えています。"
+    },
+    {
+      "question": "奈良県の父子世帯の父の就業割合は全国で何位？",
+      "answer": "2020年の奈良県の父子世帯の父の就業割合は92.2%で、47都道府県中45位です。労働状態不詳を除いた割合で、順位は高い方から数えています。"
+    },
+    {
+      "question": "奈良県の母子世帯数は以前と比べてどう変わった？",
+      "answer": "奈良県の母子世帯数は1980年に3,418世帯でしたが、2020年は7,118世帯で、47都道府県中32位です。父子世帯数は1980年が626世帯、2020年が739世帯です。"
+    },
+    {
+      "question": "奈良県の児童扶養手当の受給者数は何人？",
+      "answer": "奈良県の児童扶養手当受給者数は、2023年度末に8,948人で、47都道府県中32位です。1975年度は1,983人でした。"
+    }
+  ]
+}

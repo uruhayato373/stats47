@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "大阪府の等価金融資産残高ジニ係数（総世帯）は2019年に0.7で、47都道府県中2位（大きい順）と上位です。等価可処分所得ジニ係数（総世帯）も2019年に0.3で7位でした。一方、2025年の可処分所得は48.9万円で36位、実収入（勤労者世帯・1世帯当たり月額）は58.8万円で39位と下位です。可処分所得は1975年の19.5万円から増えています。2024年の平均貯蓄率は38.2%で16位でした。",
+  "faq": [
+    {
+      "question": "大阪府の可処分所得は全国で何位？",
+      "answer": "大阪府の可処分所得は2025年に48.9万円で、47都道府県中36位です。1975年は19.5万円でした。順位は大きい順で、全国の中では下位に位置します。"
+    },
+    {
+      "question": "大阪府の実収入（勤労者世帯）は全国で何位？",
+      "answer": "大阪府の勤労者世帯の1世帯当たり月額の実収入は、2025年に58.8万円で47都道府県中39位です。1975年は21.1万円でした。"
+    },
+    {
+      "question": "大阪府の平均貯蓄率は全国で何位？",
+      "answer": "大阪府の平均貯蓄率は2024年に38.2%で、47都道府県中16位です。1975年は12.3%でした。"
+    },
+    {
+      "question": "大阪府の実質可処分所得は全国で何位？",
+      "answer": "大阪府の実質可処分所得は2024年に49.8万円で、47都道府県中34位です。2013年は41.8万円でした。家賃差引後の参考月額は48.3万円で、こちらも34位です。"
+    }
+  ]
+}

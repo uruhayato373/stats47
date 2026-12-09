@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "沖縄県の飲食店数は、2006年に人口千人あたり8.7店で、47都道府県中1位(最も多い)です。1975年は7.17店でした。映像・音声・文字情報制作業は、企業売上高が2020年(2021年調査)に283億円で14位、従業者数が2021年に1,722人で16位、事業所数が163事業所で17位と、中位より上にあります。一方、洗濯・理容・美容・浴場業は、2021年の従業者数が1.1万人で28位、事業所数が3,952事業所で32位、2020年(2021年調査)の企業売上高が341億円で35位です。",
+  "faq": [
+    {
+      "question": "沖縄県の飲食店数(人口千人あたり)は全国で何位?",
+      "answer": "沖縄県の飲食店数は、2006年に人口千人あたり8.7店で、47都道府県中1位です。全国で最も多い水準です。1975年は7.17店でした。"
+    },
+    {
+      "question": "沖縄県の洗濯・理容・美容・浴場業の事業所数は全国で何位?",
+      "answer": "沖縄県の洗濯・理容・美容・浴場業の事業所数は、2021年に3,952事業所で、47都道府県中32位です。従業者数は1.1万人で28位です。"
+    },
+    {
+      "question": "沖縄県の洗濯・理容・美容・浴場業の企業売上高は全国で何位?",
+      "answer": "2020年(2021年調査)の企業売上高は341億円で、47都道府県中35位です。企業純付加価値額は148億円で、34位です。"
+    },
+    {
+      "question": "沖縄県の映像・音声・文字情報制作業は全国で何位?",
+      "answer": "2020年(2021年調査)の企業売上高は283億円で14位です。2021年の従業者数は1,722人で16位、事業所数は163事業所で17位です。"
+    }
+  ]
+}

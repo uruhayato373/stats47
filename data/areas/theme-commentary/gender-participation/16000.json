@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "富山県は女性労働力人口比率が2020年に53%で、47都道府県中2位と全国でも高い水準です。男性労働力人口比率も68.7%で3位でした。県の管理職に占める女性の割合は原則2025年4月1日現在で20.9%、4位と上位です。一方、県議会議員に占める女性の割合は2024年12月31日現在で10%にとどまり、36位です。男女間賃金比（女性／男性）は2022年に77.4%で17位でした。",
+  "faq": [
+    {
+      "question": "富山県の女性労働力人口比率は全国で何位？",
+      "answer": "富山県の女性労働力人口比率は2020年に53%で、47都道府県中2位です。1975年は55.3%でした。男性は2020年に68.7%で3位です。"
+    },
+    {
+      "question": "富山県の管理職に占める女性の割合は全国で何位？",
+      "answer": "富山県の都道府県の管理職に占める女性の割合は、原則2025年4月1日現在で20.9%です。47都道府県中4位で、上位に入っています。"
+    },
+    {
+      "question": "富山県の県議会議員に占める女性の割合は全国で何位？",
+      "answer": "富山県の都道府県議会議員に占める女性の割合は、2024年12月31日現在で10%です。47都道府県中36位で、下位に近い順位です。"
+    },
+    {
+      "question": "富山県の男女間賃金比は全国で何位？",
+      "answer": "富山県の男女間賃金比（女性／男性）は2022年に77.4%で、47都道府県中17位です。2021年は78%でした。"
+    }
+  ]
+}

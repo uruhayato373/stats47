@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "石川県は、父子世帯の父の就業割合が2020年に96.2%で47都道府県中4位、母子世帯の母の就業割合が92.1%で5位と、ひとり親の就業割合が全国で最も高い水準の一つです。一方、生活保護を受ける母子世帯数は2023年度に年度平均127世帯で45位と少ない方です。児童扶養手当受給者数は2023年度末に5,562人で41位でした。母子世帯数は1980年の3,901世帯から2020年は4,914世帯になっています。",
+  "faq": [
+    {
+      "question": "石川県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "2020年の石川県の母子世帯の母の就業割合（労働状態不詳を除く）は92.1%で、47都道府県中5位です。全国でも高い方に入ります。"
+    },
+    {
+      "question": "石川県の父子世帯の父の就業割合は全国で何位？",
+      "answer": "2020年の石川県の父子世帯の父の就業割合（労働状態不詳を除く）は96.2%で、47都道府県中4位です。全国で最も高い水準の一つです。"
+    },
+    {
+      "question": "石川県の母子世帯数はどのくらい？",
+      "answer": "2020年の石川県の母子世帯数は4,914世帯で、47都道府県中39位です。1980年は3,901世帯でした。父子世帯数は2020年に632世帯で38位です。"
+    },
+    {
+      "question": "石川県で生活保護を受ける母子世帯は全国で何位？",
+      "answer": "2023年度の石川県の生活保護を受ける母子世帯数は年度平均で127世帯で、47都道府県中45位です。全国で少ない方です。1975年度は286世帯でした。"
+    }
+  ]
+}

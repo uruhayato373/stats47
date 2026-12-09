@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "福井県は、小学5年女子の体力合計点が2025年度に57.62点で47都道府県中1位、小学5年男子も55.78点で3位と、子どもの体力が全国の上位にあります。社会体育施設数は人口100万人当たり634.2施設（2021年）で13位です。一方、20〜64歳の女性の歩数は1日6,358歩で43位、小学校体育館設置箇所数は189箇所で38位と下位にあります。スポーツ年間行動者率（10歳以上）は2021年に61.5%で34位でした。",
+  "faq": [
+    {
+      "question": "福井県の小学5年生の体力は全国で何位？",
+      "answer": "2025年度の小学5年の体力合計点は、女子が57.62点で47都道府県中1位、男子が55.78点で3位です。男女とも全国の上位に入っています。"
+    },
+    {
+      "question": "福井県の社会体育施設数は全国で何位？",
+      "answer": "2021年の社会体育施設数は人口100万人当たり634.2施設で、47都道府県中13位です。1978年は245.2施設でした。"
+    },
+    {
+      "question": "福井県の女性の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の20〜64歳女性の歩数（年齢調整）は1日6,358歩で、47都道府県中43位です。男性は7,981歩で35位でした。"
+    },
+    {
+      "question": "福井県のスポーツ年間行動者率は昔と比べてどう変わった？",
+      "answer": "10歳以上のスポーツ年間行動者率は、1996年の72.6%に対し、2021年は61.5%です。2021年の順位は47都道府県中34位でした。"
+    }
+  ]
+}

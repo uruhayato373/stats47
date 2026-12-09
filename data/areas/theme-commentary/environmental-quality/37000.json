@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "香川県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位（最も高い）です。2022年度も100%でした。公害苦情受付件数は2023年度に人口10万人あたり52.2件で、4位と上位です。一方、下水道処理人口普及率は2023年度に47.2%で、43位と下位にあります。BOD汚濁負荷量は2019年度に1,563.5kg/日で40位、COD汚濁負荷量は5,880.6kg/日で同じく40位でした。",
+  "faq": [
+    {
+      "question": "香川県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "香川県の一般局のPM2.5環境基準達成率は2024年度に100%で、47都道府県中1位です。測定局は11局で、2022年度も同じ100%でした。"
+    },
+    {
+      "question": "香川県の下水道処理人口普及率は全国で何位？",
+      "answer": "香川県の下水道処理人口普及率は2023年度に47.2%で、47都道府県中43位です。全国の中では低い方に位置しています。"
+    },
+    {
+      "question": "香川県の公害苦情受付件数は全国で何位？",
+      "answer": "2023年度の香川県の公害苦情受付件数は、人口10万人あたり52.2件で、47都道府県中4位です。1975年度は66.5件でした。"
+    },
+    {
+      "question": "香川県のBODやCODの汚濁負荷量は全国で何位？",
+      "answer": "2019年度の香川県のBOD汚濁負荷量は1,563.5kg/日、COD汚濁負荷量は5,880.6kg/日で、どちらも47都道府県中40位です。2011年度はBODが1,517.6kg/日、CODが4,872.3kg/日でした。"
+    }
+  ]
+}

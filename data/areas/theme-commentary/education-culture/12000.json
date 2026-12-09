@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "千葉県の教育・文化は、施設の少なさと学校の多さが対照的です。図書館数は人口100万人当たり22.9館で47都道府県中41位、公民館数は人口100万人当たり45.1館で42位と、下位にあります。一方、教員1人当たりの小学校児童数は15.77人で4位です。可住地100km²当たりの小学校数は21.46校で11位、高等学校数は5.12校で12位です。演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は6.3%で11位でした。",
+  "faq": [
+    {
+      "question": "千葉県の図書館数は全国で何位？",
+      "answer": "千葉県の図書館数は2021年に人口100万人当たり22.9館で、47都道府県中41位です。1975年は8.2館でした。順位は下位にあたります。"
+    },
+    {
+      "question": "千葉県の公民館数は全国で何位？",
+      "answer": "千葉県の公民館数は2021年に人口100万人当たり45.1館で、47都道府県中42位です。1975年の61.9館と比べると、数は少なくなっています。"
+    },
+    {
+      "question": "千葉県の小学校数は全国で何位？",
+      "answer": "千葉県の小学校数は2024年度に可住地100km²当たり21.46校で、47都道府県中11位です。1975年度は19.89校でした。"
+    },
+    {
+      "question": "千葉県の県内大学入学割合は全国で何位？",
+      "answer": "千葉県の県内大学入学割合（同県出身入学者中）は2024年度に34.3%で、47都道府県中18位です。1980年度は19.7%でした。"
+    }
+  ]
+}

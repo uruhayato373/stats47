@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "福島県の農家数は2019年に62,673戸で、47都道府県中4位です。基幹的農業従事者数（販売農家）は2014年に6.5万人で6位、耕地面積は2024年度に133,700haで7位と、規模の面では上位に入っています。一方、農業就業者1人当たり農業産出額は2018年に272万円で38位です。農業産出額は2024年に2,874億円で14位で、1975年の3,254億円より少なくなっています。",
+  "faq": [
+    {
+      "question": "福島県の農業産出額は全国で何位？",
+      "answer": "福島県の農業産出額は2024年に2,874億円で、47都道府県中14位です。1975年は3,254億円でした。"
+    },
+    {
+      "question": "福島県の農家数は全国で何位？",
+      "answer": "福島県の農家数は2019年に62,673戸で、47都道府県中4位です。1975年は151,900戸でした。"
+    },
+    {
+      "question": "福島県の耕地面積は全国で何位？",
+      "answer": "福島県の耕地面積は2024年度に133,700haで、47都道府県中7位です。1975年度は197,200haでした。"
+    },
+    {
+      "question": "福島県の乳用牛の飼養戸数は全国で何位？",
+      "answer": "福島県の乳用牛の飼養戸数は2025年2月1日現在で193戸、47都道府県中10位です。2025年の乳用牛飼養頭数は1万頭で19位、年間生乳生産量は58,955tで22位です。"
+    }
+  ]
+}

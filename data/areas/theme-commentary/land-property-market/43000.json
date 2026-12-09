@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "熊本県の工業地の標準価格変動率は2024年に9%で、47都道府県中4位（最も高い側）です。1976年は0.6%でした。住宅地の地価変動率は2024年に1%で12位、1976年は0.7%でした。住宅地の公示価格中央値（100〜300㎡未満）は2025年1月1日時点で57,300円/m²、16位です。一方、住民1人あたり固定資産税は2022年度に6.1万円で40位、民営家賃は2024年に3.3㎡あたり月額3,833円で35位と、順位は低めです。",
+  "faq": [
+    {
+      "question": "熊本県の工業地の地価変動率は全国で何位？",
+      "answer": "熊本県の標準価格変動率（工業地）は2024年に9%で、47都道府県中4位です。最初に記録のある1976年は0.6%でした。"
+    },
+    {
+      "question": "熊本県の住宅地の公示価格は全国で何位？",
+      "answer": "熊本県の住宅地の公示価格中央値（100〜300㎡未満）は2025年1月1日時点で57,300円/m²で、47都道府県中16位です。"
+    },
+    {
+      "question": "熊本県の民営家賃は全国で何位？",
+      "answer": "熊本県の民営家賃は2024年に3.3㎡あたり月額3,833円で、47都道府県中35位です。1975年は1,280円でした。"
+    },
+    {
+      "question": "熊本県の住民1人あたり固定資産税は全国で何位？",
+      "answer": "熊本県の住民1人あたり固定資産税は2022年度に6.1万円で、47都道府県中40位です。2010年度は5.1万円でした。"
+    }
+  ]
+}

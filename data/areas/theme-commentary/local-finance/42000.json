@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "長崎県の2022年度の地方財政では、扶助費割合が3.05%で47都道府県中7位、人件費割合が23.06%で13位、投資的経費割合が19.9%で11位と、上位に位置する指標が目立ちます。一方、財政力指数は0.33で41位と下位です。人件費割合は1975年度の44.4%から23.06%へ下がりました。歳出決算総額は人口1人当たり128万円で16位です。",
+  "faq": [
+    {
+      "question": "長崎県の財政力指数は全国で何位？",
+      "answer": "長崎県の2022年度の財政力指数は0.33で、47都道府県中41位です。1975年度は0.29でした。順位は下位に当たります。"
+    },
+    {
+      "question": "長崎県の経常収支比率は全国で何位？",
+      "answer": "長崎県の2022年度の経常収支比率は94.3%で、47都道府県中20位です。1975年度は87.3%でした。"
+    },
+    {
+      "question": "長崎県の将来負担比率と実質公債費比率は全国で何位？",
+      "answer": "2022年度の長崎県の将来負担比率は178.7%で19位、実質公債費比率は10.3%で28位です。将来負担比率は2011年度の185.9%から178.7%になりました。"
+    },
+    {
+      "question": "長崎県の人口1人当たり歳出決算総額は全国で何位？",
+      "answer": "長崎県の2022年度の歳出決算総額は人口1人当たり128万円で、47都道府県中16位です。1975年度は26.6万円でした。"
+    }
+  ]
+}

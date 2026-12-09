@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "山形県の2022年度の地方財政では、扶助費割合が1.41%で47都道府県中43位と低い順位にあります。将来負担比率は217%で10位、実質公債費比率は12.3%で13位、歳出決算総額（人口1人当たり）は133万円で13位です。将来負担比率は2011年度の242%から217%になり、歳出決算総額は1975年度の27.7万円から133万円になりました。",
+  "faq": [
+    {
+      "question": "山形県の将来負担比率は全国で何位？",
+      "answer": "山形県の2022年度の将来負担比率は217%で、47都道府県中10位です。最初の年である2011年度は242%でした。"
+    },
+    {
+      "question": "山形県の財政力指数は全国で何位？",
+      "answer": "山形県の2022年度の財政力指数は0.36で、47都道府県中34位です。1975年度は0.27でした。"
+    },
+    {
+      "question": "山形県の実質公債費比率は全国で何位？",
+      "answer": "山形県の2022年度の実質公債費比率は12.3%で、47都道府県中13位です。2008年度は14.8%でした。"
+    },
+    {
+      "question": "山形県の扶助費割合は全国で何位？",
+      "answer": "山形県の2022年度の扶助費割合は1.41%で、47都道府県中43位です。1975年度は2.71%でした。"
+    }
+  ]
+}

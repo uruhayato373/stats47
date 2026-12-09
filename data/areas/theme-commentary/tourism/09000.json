@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "tourism",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "total-overnight-guests",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "room-utilization-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "total-overnight-guests-foreign",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "actual-overnight-guests",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "inbound-visitors-by-destination",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "domestic-travel-consumption-by-destination",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "inbound-travel-consumption-by-destination",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "栃木県の観光は、実宿泊者数が2024年に779万人で47都道府県中14位、日本人旅行者の県内消費額が2025年（暦年）に4,883億円で14位と上位に入ります。延べ宿泊者数（総数）は2024年に924万人泊で15位です。2009年の656万人泊から2024年の924万人泊へ増えました。一方、外国人延べ宿泊者数は2024年に35.1万人泊で29位です。2009年は8.6万人泊でした。客室稼働率は2024年に64.7%で24位です。",
+  "faq": [
+    {
+      "question": "栃木県の実宿泊者数は全国で何位？",
+      "answer": "栃木県の実宿泊者数は2024年に779万人で、47都道府県中14位です。2009年は556万人でした。"
+    },
+    {
+      "question": "栃木県の延べ宿泊者数（総数）は全国で何位？",
+      "answer": "栃木県の延べ宿泊者数（総数）は2024年に924万人泊で、47都道府県中15位です。2009年の656万人泊から増えています。"
+    },
+    {
+      "question": "栃木県の日本人旅行者の県内消費額は全国で何位？",
+      "answer": "栃木県の日本人旅行者の県内消費額は2025年（暦年）に4,883億円で、47都道府県中14位です。訪日外国人旅行者の県内消費額は170億円で29位です。"
+    },
+    {
+      "question": "栃木県の外国人延べ宿泊者数は全国で何位？",
+      "answer": "栃木県の外国人延べ宿泊者数は2024年に35.1万人泊で、47都道府県中29位です。2009年の8.6万人泊から増えました。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "山形県の飲食・生活関連サービスは、全国の中位前後に位置する指標が多くなっています。人口千人あたりの飲食店数は2006年に5.65店で、47都道府県中19位でした。1975年は3.95店でした。洗濯・理容・美容・浴場業の企業純付加価値額は2020年に183億円で25位、事業所数は2021年に4,574事業所で26位です。一方、映像・音声・文字情報制作業の従業者数は2021年に640人で39位、事業所数は94事業所で35位と、下位に寄っています。",
+  "faq": [
+    {
+      "question": "山形県の飲食店数（人口千人あたり）は全国で何位？",
+      "answer": "2006年の山形県は人口千人あたり5.65店で、47都道府県中19位でした。最初の年の1975年は人口千人あたり3.95店でした。"
+    },
+    {
+      "question": "山形県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の山形県の洗濯・理容・美容・浴場業の事業所数は4,574事業所で、47都道府県中26位でした。従業者数は1万人で32位です。"
+    },
+    {
+      "question": "山形県の洗濯・理容・美容・浴場業の企業売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の山形県の洗濯・理容・美容・浴場業の企業売上高は411億円で、47都道府県中29位でした。企業純付加価値額は183億円で25位です。"
+    },
+    {
+      "question": "山形県の映像・音声・文字情報制作業は全国で何位？",
+      "answer": "2021年の山形県の映像・音声・文字情報制作業は、事業所数が94事業所で35位、従業者数が640人で39位でした。2020年（2021年調査）の企業売上高は104億円で34位です。"
+    }
+  ]
+}

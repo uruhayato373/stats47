@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "natural-environment",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "natural-environment-conservation-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nature-park-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "national-quasi-national-park-visits",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "奈良県の林野面積割合は2019年に76.9%で、47都道府県中5位と最も高い側にあります。1980年は78%でした。国立・国定公園の年間延べ利用者数は2024年（暦年）に1,107万人で19位です。森林面積は2019年に283,671haで31位、1980年は288,033haでした。自然公園面積は2024年度に63,328haで32位、自然環境保全地域面積は92.1haで41位と、下位に近い順位です。",
+  "faq": [
+    {
+      "question": "奈良県の林野面積割合は全国で何位？",
+      "answer": "奈良県の林野面積割合は2019年に76.9%で、47都道府県中5位です。全国でも高い側に入ります。1980年は78%でした。"
+    },
+    {
+      "question": "奈良県の森林面積は全国で何位？",
+      "answer": "奈良県の森林面積は2019年に283,671haで、47都道府県中31位です。1980年は288,033haでした。"
+    },
+    {
+      "question": "奈良県の国立・国定公園の利用者数は全国で何位？",
+      "answer": "奈良県の国立・国定公園の年間延べ利用者数は2024年（暦年）に1,107万人で、47都道府県中19位です。"
+    },
+    {
+      "question": "奈良県の自然環境保全地域面積は全国で何位？",
+      "answer": "奈良県の自然環境保全地域面積は2024年度に92.1haで、47都道府県中41位です。1975年度は0haでした。自然公園面積は2024年度に63,328haで32位です。"
+    }
+  ]
+}

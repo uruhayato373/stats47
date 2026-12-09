@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "香川県で順位が低めなのは、乗合バス通勤・通学者数で、2020年は2,726人と47都道府県中43位です。自家用車通勤・通学者数は2020年に29万人で39位、2010年は28.6万人でした。バス事業者は2013年度に75社で35位、1975年度は19社でした。一方、自動車等関係費（県庁所在市・二人以上世帯の年間値）は2025年に37.7万円で20位、2000年は15.9万円でした。自動車所有数量は2014年に二人以上世帯千世帯当たり1,765台で21位です。",
+  "faq": [
+    {
+      "question": "香川県の乗合バス通勤・通学者数は全国で何位？",
+      "answer": "香川県の乗合バス通勤・通学者数は、2020年に2,726人で47都道府県中43位でした。2010年は2,809人でした。"
+    },
+    {
+      "question": "香川県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "2020年の香川県の自家用車通勤・通学者数は29万人で、47都道府県中39位です。2010年は28.6万人でした。"
+    },
+    {
+      "question": "香川県の自動車等関係費は全国で何位？",
+      "answer": "県庁所在市・二人以上世帯の年間値で、香川県の自動車等関係費は2025年に37.7万円で47都道府県中20位です。2000年は15.9万円でした。"
+    },
+    {
+      "question": "香川県の自動車所有数量は全国で何位？",
+      "answer": "2014年の香川県の自動車所有数量は二人以上世帯千世帯当たり1,765台で、47都道府県中21位です。1979年は886台でした。"
+    }
+  ]
+}

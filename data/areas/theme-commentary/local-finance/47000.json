@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "沖縄県の地方財政で最も目立つのは扶助費割合で、2022年度は3.81％と47都道府県中2位です。将来負担比率は25.9％で46位、実質公債費比率は7.3％で43位と、いずれも順位は最も低い側に近い位置です。財政力指数は0.36で35位です。将来負担比率は2011年度の91.2％から2022年度の25.9％になりました。",
+  "faq": [
+    {
+      "question": "沖縄県の扶助費割合は全国で何位？",
+      "answer": "沖縄県の扶助費割合は2022年度で3.81％、47都道府県中2位です。1975年度は4.5％でした。"
+    },
+    {
+      "question": "沖縄県の将来負担比率は全国で何位？",
+      "answer": "沖縄県の将来負担比率は2022年度で25.9％、47都道府県中46位です。2011年度は91.2％でした。"
+    },
+    {
+      "question": "沖縄県の財政力指数は全国で何位？",
+      "answer": "沖縄県の財政力指数は2022年度で0.36、47都道府県中35位です。1975年度は0.2でした。"
+    },
+    {
+      "question": "沖縄県の実質公債費比率は全国で何位？",
+      "answer": "沖縄県の実質公債費比率は2022年度で7.3％、47都道府県中43位です。2008年度は11.2％でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福島県の安全に関する指標では、火災死者が2023年に44人で47都道府県中14位、火災出火件数が人口10万人あたり39.8件で15位と、火災関連が比較的上位にあります。高齢者事故は2024年に739人で18位です。刑法犯認知件数は2023年に人口千人あたり4.53件で24位、検挙率は40.8%で33位でした。検挙率は1975年の60.6%から下がっています。",
+  "faq": [
+    {
+      "question": "福島県の火災死者は全国で何位？",
+      "answer": "福島県の火災死者は2023年に44人で、47都道府県中14位でした。1975年は32人でした。火災出火件数は人口10万人あたり39.8件で15位です。"
+    },
+    {
+      "question": "福島県の刑法犯認知件数は全国で何位？",
+      "answer": "福島県の刑法犯認知件数は2023年に人口千人あたり4.53件で、47都道府県中24位です。1975年は人口千人あたり8.79件でした。"
+    },
+    {
+      "question": "福島県の検挙率は全国で何位？",
+      "answer": "福島県の検挙率は2023年に40.8%で、47都道府県中33位でした。1975年は60.6%で、これと比べると低い値になっています。"
+    },
+    {
+      "question": "福島県の交通事故死者数は全国で何位？",
+      "answer": "福島県の交通事故死者数は2024年に人口10万人あたり2.9人で、47都道府県中20位です。1975年は人口10万人あたり12.5人でした。"
+    }
+  ]
+}

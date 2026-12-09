@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "鳥取県の母子世帯の母の就業割合（労働状態不詳を除く）は2020年に91.5%で、47都道府県中6位と上位です。母子世帯数は2020年に3,304世帯、父子世帯数は359世帯で、どちらも47都道府県中47位、全国で最も少ない水準です。母子世帯数は1980年の2,356世帯から2020年は3,304世帯となりました。児童扶養手当受給者数（年度末）は2023年度に4,374人で44位、生活保護を受ける母子世帯数（年度平均）は2023年度に190世帯で40位です。父子世帯の父の就業割合は2020年に94%で30位でした。",
+  "faq": [
+    {
+      "question": "鳥取県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "2020年の鳥取県の母子世帯の母の就業割合（労働状態不詳を除く）は91.5%で、47都道府県中6位です。全国の中でも高い順位にあります。"
+    },
+    {
+      "question": "鳥取県の母子世帯数・父子世帯数は全国で何位？",
+      "answer": "2020年の鳥取県の母子世帯数は3,304世帯、父子世帯数は359世帯です。どちらも47都道府県中47位で、全国で最も少ない数です。"
+    },
+    {
+      "question": "鳥取県の児童扶養手当の受給者数は何人？",
+      "answer": "2023年度末の鳥取県の児童扶養手当受給者数は4,374人で、47都道府県中44位です。1975年度は1,755人でした。"
+    },
+    {
+      "question": "鳥取県の父子世帯の父の就業割合は全国で何位？",
+      "answer": "2020年の鳥取県の父子世帯の父の就業割合（労働状態不詳を除く）は94%で、47都道府県中30位です。"
+    }
+  ]
+}

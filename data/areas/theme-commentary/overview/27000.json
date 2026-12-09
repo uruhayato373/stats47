@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "gas-station-count-per-100km",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "population-density-per-km2-total-area",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "transport-communication-expenditure-ratio-multi-person-households",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "layer-hen-count",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "total-area-excluding-northern-territories-and-takeshima",
+      "yearCode": "2024年"
+    }
+  ],
+  "summary": "大阪府は、製造業事業所数が2025年に17,995事業所で47都道府県中1位、給油所数も道路実延長100km当たり4.4箇所（2023年度）で1位です。製造品出荷額等の総額は2024年に19.8兆円で2位、総面積1km2当たりの人口密度も4,596人で2位となっています。一方、総面積は19.1万haで46位と狭く、交通・通信費割合は10.7%で最も低い47位です。刑法犯検挙率も2023年に26.7%で47位でした。",
+  "faq": [
+    {
+      "question": "大阪府の製造業事業所数は全国で何位？",
+      "answer": "大阪府の製造業事業所数は2025年に17,995事業所で、47都道府県中1位です。製造品出荷額等の総額は2024年に19.8兆円で2位となっています。"
+    },
+    {
+      "question": "大阪府の人口密度は全国で何位？",
+      "answer": "大阪府の総面積1km2当たりの人口密度は2024年に4,596人で、47都道府県中2位です。総面積は19.1万haで46位となっています。"
+    },
+    {
+      "question": "大阪府の刑法犯検挙率は全国で何位？",
+      "answer": "大阪府の刑法犯検挙率は2023年に26.7%で、47都道府県中47位、つまり最も低い順位です。"
+    },
+    {
+      "question": "大阪府の給油所数は全国で何位？",
+      "answer": "大阪府の給油所数は、道路実延長100km当たり4.4箇所（2023年度）で、47都道府県中1位です。最も多い水準にあたります。"
+    }
+  ]
+}

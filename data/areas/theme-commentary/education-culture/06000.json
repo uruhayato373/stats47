@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "山形県の教育・文化で特に目立つのは公民館の多さで、2021年の人口100万人あたり公民館数は401.9館と47都道府県中3位です。一方、学校の数は可住地100km²あたりで見ると少なく、2024年度は小学校が7.73校で43位、中学校が3.31校で45位、高等学校が2.05校で44位でした。小学校は1975年度の15.88校から減っています。図書館数は2021年に人口100万人あたり37.9館で15位で、1975年の15.6館より多くなっています。",
+  "faq": [
+    {
+      "question": "山形県の公民館数は全国で何位？",
+      "answer": "2021年の山形県の公民館数は人口100万人あたり401.9館で、47都道府県中3位です。1975年は476.9館でした。"
+    },
+    {
+      "question": "山形県の小学校数は全国で何位？",
+      "answer": "2024年度の山形県の小学校数は可住地100km²あたり7.73校で、47都道府県中43位です。1975年度は15.88校でした。"
+    },
+    {
+      "question": "山形県の図書館数は全国で何位？",
+      "answer": "2021年の山形県の図書館数は人口100万人あたり37.9館で、47都道府県中15位です。1975年の15.6館から増えています。"
+    },
+    {
+      "question": "山形県の県内大学入学割合は全国で何位？",
+      "answer": "2024年度の県内大学入学割合は、同県出身の入学者のうち22.4%で、47都道府県中35位です。1980年度は17.4%でした。"
+    }
+  ]
+}

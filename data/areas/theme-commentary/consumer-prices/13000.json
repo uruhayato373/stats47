@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "東京都の物価を全国平均を100とした指数で見ると、2025年の総合は104.2で、47都道府県中1位(最も高い)です。なかでも住居は129.8で同じく1位でした。食料は102.9で3位、家賃を除く総合は102.2で3位と、いずれも上位に入っています。一方、光熱・水道は93.7で46位と、全国でも低い水準です。総合は2013年の105.2から2025年の104.2になりました。",
+  "faq": [
+    {
+      "question": "東京都の物価(総合)は全国で何位？",
+      "answer": "2025年の東京都の総合は全国平均を100として104.2で、47都道府県中1位です。2013年は105.2でした。"
+    },
+    {
+      "question": "東京都の住居の物価は全国で何位？",
+      "answer": "2025年の東京都の住居は全国平均を100として129.8で、47都道府県中1位です。2013年の132.8と比べると、数値は低くなっています。"
+    },
+    {
+      "question": "東京都の光熱・水道の物価は高い？低い？",
+      "answer": "2025年の東京都の光熱・水道は全国平均を100として93.7で、47都道府県中46位です。全国でも低い水準にあります。2013年は98.6でした。"
+    },
+    {
+      "question": "東京都の食料や家賃を除く総合は全国で何位？",
+      "answer": "2025年の東京都の食料は全国平均を100として102.9、家賃を除く総合は102.2で、どちらも47都道府県中3位です。"
+    }
+  ]
+}

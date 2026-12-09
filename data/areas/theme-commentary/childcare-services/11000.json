@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "埼玉県の保育は、認定こども園数が2024年に0～5歳人口10万人当たり58.7園で47都道府県中46位と、全国で最も少ない水準に近くなっています。育児をしている人の就業率は2022年に83%で42位、保育所等数も2020年に10万人当たり445.9所で41位です。保育士1人当たりの在所児数は2020年に6.57人で41位でした。一方、2025年4月1日現在の保育所等利用申込者数は14.4万人で5位と上位です。",
+  "faq": [
+    {
+      "question": "埼玉県の認定こども園数は全国で何位？",
+      "answer": "2024年の埼玉県の認定こども園数は、0～5歳人口10万人当たり58.7園で、47都道府県中46位です。全国で最も少ない水準に近い順位です。2015年は11.6園でした。"
+    },
+    {
+      "question": "埼玉県の保育所等利用申込者数は全国で何位？",
+      "answer": "2025年4月1日現在の埼玉県の保育所等利用申込者数は14.4万人で、47都道府県中5位です。全国の中で上位に入っています。"
+    },
+    {
+      "question": "埼玉県の育児をしている人の就業率は全国で何位？",
+      "answer": "2022年の埼玉県の育児をしている人の就業率は83%で、47都道府県中42位です。全国の中では低い側に位置しています。"
+    },
+    {
+      "question": "埼玉県の保育士の平均年収は全国で何位？",
+      "answer": "2023年の埼玉県の保育士の平均年収は378万円で、47都道府県中21位です。2020年は364万円でした。"
+    }
+  ]
+}

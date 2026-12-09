@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "静岡県の女性の歩数（20〜64歳・年齢調整）は2024年10〜11月調査で1日7,701歩となり、47都道府県中4位（大きい順）と上位です。小学校体育館設置箇所数は444箇所、中学校体育館設置箇所数は256箇所で、ともに10位です。スポーツ年間行動者率（10歳以上）は2021年に66.3%で12位でした。一方、小学5年男子の体力合計点は2025年度に52.24点で41位、女子は53.39点で38位と下位です。社会体育施設数は人口100万人当たり351.2施設で37位です。",
+  "faq": [
+    {
+      "question": "静岡県の女性の歩数は全国で何位？",
+      "answer": "静岡県の20〜64歳女性の歩数（年齢調整）は、2024年10〜11月調査で1日7,701歩です。47都道府県中4位で、最も多い側に入ります。男性は1日8,300歩で18位です。"
+    },
+    {
+      "question": "静岡県のスポーツ年間行動者率は全国で何位？",
+      "answer": "静岡県の10歳以上のスポーツ年間行動者率は2021年に66.3%で、47都道府県中12位でした。最初の年の1996年は76.3%で、2021年の値はそれより低くなっています。"
+    },
+    {
+      "question": "静岡県の小学5年生の体力は全国でどのくらい？",
+      "answer": "2025年度の小学5年男子の体力合計点は52.24点で41位、女子は53.39点で38位です。47都道府県のなかでは、男女とも下位に位置しています。"
+    },
+    {
+      "question": "静岡県の社会体育施設数は全国で何位？",
+      "answer": "静岡県の社会体育施設数は、2021年に人口100万人当たり351.2施設で、47都道府県中37位です。最初の年の1978年は164.9施設でした。"
+    }
+  ]
+}

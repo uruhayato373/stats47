@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "transport-communication-expenditure-ratio-multi-person-households",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "annual-sunshine-duration",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "fresh-udon-soba-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "cleaning-shop-count-per-100k",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "chicken-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "average-relative-humidity",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "gas-station-count-per-100km",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "marine-fishery-catch",
+      "yearCode": "2023年"
+    }
+  ],
+  "summary": "群馬県は、交通・通信費割合が2024年に19.9%で47都道府県中1位、鶏肉への支出が県庁所在市の値で14,578円と47都道府県中47位という対照的な特徴があります。日照時間は2024年に2,285.4時間で2位です。生うどん・そばへの支出は県庁所在市の値で5,132円と3位、クリーニング業数は人口10万人当たり89.7所で3位です。",
+  "faq": [
+    {
+      "question": "群馬県の交通・通信費割合は全国で何位？",
+      "answer": "群馬県の交通・通信費割合は2024年に19.9%で、47都道府県中1位です。全国で最も高い水準にあります。"
+    },
+    {
+      "question": "群馬県の日照時間は全国で何位？",
+      "answer": "群馬県の日照時間は2024年に2,285.4時間で、47都道府県中2位です。一方、年平均相対湿度は62%で、47都道府県中46位です。"
+    },
+    {
+      "question": "群馬県の生うどん・そばへの支出は全国で何位？",
+      "answer": "県庁所在市の値で、2025年の生うどん・そばへの支出は5,132円です。47都道府県中3位で、全国でも多い部類に入ります。"
+    },
+    {
+      "question": "群馬県の鶏肉への支出は全国で何位？",
+      "answer": "県庁所在市の値で、2025年の鶏肉への支出は14,578円です。47都道府県中47位で、全国で最も少ない結果です。"
+    }
+  ]
+}

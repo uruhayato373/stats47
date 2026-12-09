@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "静岡県は、女性の家事時間が2021年に1日平均166分で全国3位と長い県です。女性労働力人口比率は2020年に52.1%、男性労働力人口比率は68%で、どちらも47都道府県中6位です。女性パートタイム時給は2024年に1,418円で10位でした。一方、男女間賃金比（女性／男性）は2022年に74.6%で41位にとどまり、2021年の75.4%から下がっています。",
+  "faq": [
+    {
+      "question": "静岡県の男女間賃金比は全国で何位？",
+      "answer": "静岡県の男女間賃金比（女性／男性）は2022年に74.6%で、47都道府県中41位です。2021年は75.4%でした。"
+    },
+    {
+      "question": "静岡県の女性の家事時間は全国で何位？",
+      "answer": "静岡県の女性の家事時間（15歳以上・1日平均）は2021年に166分で、47都道府県中3位です。1991年は173分でした。男性は27分で17位です。"
+    },
+    {
+      "question": "静岡県の女性労働力人口比率は全国で何位？",
+      "answer": "静岡県の女性労働力人口比率は2020年に52.1%で、47都道府県中6位です。1975年は50.3%でした。男性労働力人口比率は68%で、同じく6位です。"
+    },
+    {
+      "question": "静岡県の県議会議員に占める女性の割合は全国で何位？",
+      "answer": "静岡県の都道府県議会議員に占める女性の割合は、2024年12月31日現在で14.7%、47都道府県中20位です。県の管理職に占める女性の割合は14.3%で25位です。"
+    }
+  ]
+}

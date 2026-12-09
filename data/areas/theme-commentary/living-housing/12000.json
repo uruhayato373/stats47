@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "千葉県の暮らし・住まいでは、世帯数が2020年に277万世帯で47都道府県中6位と上位です。DID人口密度はDID面積1km²当たり7,157.3人で7位、核家族世帯率は56.82%で10位でした。一方、住宅の広さは2023年に借家延べ面積（1住宅当たり）が44.3m²で43位、持ち家延べ面積（1住宅当たり）が109m²で41位と下位です。空き家率は12.3%で41位でした。",
+  "faq": [
+    {
+      "question": "千葉県の世帯数は全国で何位？",
+      "answer": "千葉県の世帯数は2020年に277万世帯で、47都道府県中6位です。大きい順で上位にあたります。1975年は115万世帯でした。"
+    },
+    {
+      "question": "千葉県の持ち家延べ面積は全国で何位？",
+      "answer": "千葉県の持ち家延べ面積（1住宅当たり）は2023年に109m²で、47都道府県中41位です。1978年は91.9m²でした。借家延べ面積は44.3m²で43位です。"
+    },
+    {
+      "question": "千葉県の空き家率は全国で何位？",
+      "answer": "千葉県の空き家率は2023年に12.3%で、47都道府県中41位です。1978年は8.7%でした。"
+    },
+    {
+      "question": "千葉県の核家族世帯率や単独世帯割合は全国で何位？",
+      "answer": "千葉県の核家族世帯率は2020年に56.82%で10位です。単独世帯割合は36.26%で15位です。単独世帯割合は1980年の12.29%から上がりました。"
+    }
+  ]
+}

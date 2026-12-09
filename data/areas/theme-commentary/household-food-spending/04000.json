@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "宮城県の食卓と家計の支出では、パンの購入量が2025年に31,518gで47都道府県中42位、牛肉の購入量が3,463gで40位と、順位の低さが目立ちます。米の支出額は3.7万円で35位です。一方、菓子類の支出額は11.1万円で26位、エンゲル係数は30.1%で24位と、中位に位置します。エンゲル係数は2007年の24.6%から2025年には30.1%になりました。",
+  "faq": [
+    {
+      "question": "宮城県のパンの購入量は全国で何位？",
+      "answer": "宮城県のパンの購入量は2025年に31,518gで、47都道府県中42位です。2007年は34,536gでした。"
+    },
+    {
+      "question": "宮城県のエンゲル係数は全国で何位？",
+      "answer": "宮城県のエンゲル係数は2025年に30.1%で、47都道府県中24位です。2007年の24.6%から2025年には30.1%になりました。"
+    },
+    {
+      "question": "宮城県の外食の支出額は全国で何位？",
+      "answer": "宮城県の外食の支出額は2025年に16.9万円で、47都道府県中33位です。2000年は17.5万円でした。"
+    },
+    {
+      "question": "宮城県の消費支出総額は全国で何位？",
+      "answer": "宮城県の消費支出総額は2025年に357万円で、47都道府県中29位です。2000年は391万円でした。"
+    }
+  ]
+}

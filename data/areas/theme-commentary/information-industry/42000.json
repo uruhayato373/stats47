@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "長崎県の情報通信業は、平均年収が目立って低い一方、県内総生産は中位に近い水準です。情報通信業の平均年収は2023年で476万円で、47都道府県中42位です。事業所数は2021年に390事業所で33位、従業者数は5,423人で34位でした。従業者特化係数は2021年6月1日現在で0.3倍、32位です。県内総生産（名目・2015年基準）は2021年度に1,302億円で28位でした。",
+  "faq": [
+    {
+      "question": "長崎県の情報通信業の平均年収は全国で何位？",
+      "answer": "長崎県の情報通信業の平均年収は2023年で476万円で、47都道府県中42位です。2020年は475万円でした。"
+    },
+    {
+      "question": "長崎県の情報通信業の事業所数は全国で何位？",
+      "answer": "長崎県の情報通信業の事業所数は2021年で390事業所で、47都道府県中33位です。2011年は446事業所でした。"
+    },
+    {
+      "question": "長崎県の情報通信業の県内総生産は全国で何位？",
+      "answer": "長崎県の情報通信業の県内総生産（名目・2015年基準）は2021年度で1,302億円で、47都道府県中28位です。2011年度は1,241億円でした。"
+    },
+    {
+      "question": "長崎県のソフトウェア作成者の平均年収は全国で何位？",
+      "answer": "長崎県のソフトウェア作成者の平均年収は2023年で490万円で、47都道府県中30位です。2020年は440万円でした。"
+    }
+  ]
+}

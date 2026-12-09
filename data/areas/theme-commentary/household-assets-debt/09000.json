@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "栃木県の県庁所在市の有価証券の現在高は2025年に564万円で、47都道府県中6位と上位です。貯蓄現在高は2,248万円で9位、勤労者世帯の平均貯蓄率は2024年に38.5%で13位でした。一方、負債現在高は720万円で18位、住宅・土地のための負債は687万円で15位です。有価証券の現在高は2002年の179万円から2025年の564万円になりました。",
+  "faq": [
+    {
+      "question": "栃木県の貯蓄現在高は全国で何位？",
+      "answer": "栃木県の県庁所在市の貯蓄現在高は2025年に2,248万円で、47都道府県中9位です。2002年は1,732万円でした。"
+    },
+    {
+      "question": "栃木県の有価証券の現在高は全国で何位？",
+      "answer": "栃木県の県庁所在市の有価証券の現在高は2025年に564万円で、47都道府県中6位です。2002年の179万円から2025年の564万円になりました。"
+    },
+    {
+      "question": "栃木県の負債現在高は全国で何位？",
+      "answer": "栃木県の県庁所在市の負債現在高は2025年に720万円で、47都道府県中18位です。住宅・土地のための負債は687万円で15位です。2002年の負債現在高は635万円でした。"
+    },
+    {
+      "question": "栃木県の平均貯蓄率は全国で何位？",
+      "answer": "栃木県の勤労者世帯の平均貯蓄率は2024年に38.5%で、47都道府県中13位です。1975年は20.8%でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "大分県で目立つのは、他市区町村への通勤者比率が2020年に16.2%で47都道府県中43位と、最も低い側にあることです。1975年は9.8%でした。鉄道駅数は2024年に91駅で40位です。一方、空港数は2007年に2か所で8位、道の駅数は2026年に26か所で17位と、上位に入っています。自家用車通勤・通学者数は2020年に36万人で32位で、2010年の35.2万人から2020年の36万人になりました。乗合バス通勤・通学者数は2010年の1.5万人から2020年は1.1万人です。",
+  "faq": [
+    {
+      "question": "大分県の鉄道駅数は全国で何位？",
+      "answer": "大分県の鉄道駅数は2024年に91駅で、47都道府県中40位です。順位は下位の側に入っています。"
+    },
+    {
+      "question": "大分県の道の駅や空港の数は全国で何位？",
+      "answer": "道の駅数は2026年に26か所で47都道府県中17位です。空港数は2007年に2か所で、47都道府県中8位です。"
+    },
+    {
+      "question": "大分県の乗合バスで通勤・通学する人は増えている？",
+      "answer": "乗合バス通勤・通学者数は2010年に1.5万人でしたが、2020年は1.1万人です。2020年の順位は47都道府県中26位です。"
+    },
+    {
+      "question": "大分県の他市区町村への通勤者比率は全国で何位？",
+      "answer": "2020年の他市区町村への通勤者比率は16.2%で、47都道府県中43位です。1975年は9.8%でした。"
+    }
+  ]
+}

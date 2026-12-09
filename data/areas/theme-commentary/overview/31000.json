@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021年"
+    },
+    {
+      "rankingKey": "employee-ratio-10-29-employee-establishments-private",
+      "yearCode": "2021年"
+    },
+    {
+      "rankingKey": "marine-fishery-catch",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "manufacturing-establishments",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "traffic-accident-count",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "total-production-in-the-prefecture",
+      "yearCode": "2021年度"
+    }
+  ],
+  "summary": "鳥取県は、人口（総数）が2025年で52.3万人と47都道府県中で最も少なく、製造業事業所数も2025年で822事業所と最も少ない県です。交通事故発生件数（総数）も2024年は622件で最も少なく、県内総生産額（総額）は2021年度で19,263億円と最も低くなっています。一方、刑法犯検挙率は2023年で67.6%と3位、図書館数は2021年で人口100万人当たり54.6館と5位です。海面漁業漁獲量は2023年で10.1万トンと7位に入っています。",
+  "faq": [
+    {
+      "question": "鳥取県の人口は全国で何位？",
+      "answer": "鳥取県の人口（総数）は2025年で52.3万人で、47都道府県中47位です。順位でいえば全国で最も人口が少ない県になります。"
+    },
+    {
+      "question": "鳥取県の刑法犯検挙率は全国で何位？",
+      "answer": "鳥取県の刑法犯検挙率は2023年で67.6%です。47都道府県中3位で、全国でも高い水準にあります。"
+    },
+    {
+      "question": "鳥取県の図書館数は全国で何位？",
+      "answer": "鳥取県の図書館数は2021年で人口100万人当たり54.6館です。47都道府県中5位と、上位に入っています。"
+    },
+    {
+      "question": "鳥取県の海面漁業漁獲量は全国で何位？",
+      "answer": "鳥取県の海面漁業漁獲量は2023年で10.1万トンです。47都道府県中7位で、上位に位置しています。"
+    }
+  ]
+}

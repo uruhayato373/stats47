@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "石川県の有効求人倍率は2022年度に1.56倍で、47都道府県中13位です。1975年度は0.65倍でした。テレワーク率は2022年に13.1%で16位です。離職率は2022年に3.8%で18位、1977年は3.3%でした。失業率は2020年に3.4%で37位にあたり、全国の中でも低めの側です。1975年は1.7%でした。",
+  "faq": [
+    {
+      "question": "石川県の有効求人倍率は全国で何位？",
+      "answer": "石川県の有効求人倍率は2022年度に1.56倍で、47都道府県中13位です。1975年度は0.65倍でした。"
+    },
+    {
+      "question": "石川県のテレワーク率は全国で何位？",
+      "answer": "石川県のテレワーク率は2022年に13.1%で、47都道府県中16位です。"
+    },
+    {
+      "question": "石川県の失業率は全国で何位？",
+      "answer": "石川県の失業率は2020年に3.4%で、47都道府県中37位です。順位は高い順に数えたもので、全国の中では低めの側にあたります。1975年は1.7%でした。"
+    },
+    {
+      "question": "石川県の離職率と転職率は全国で何位？",
+      "answer": "石川県の離職率は2022年に3.8%で18位、転職率も2022年に3.8%で32位です。1977年は離職率が3.3%、転職率が3.4%でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "00000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "全国の安全を見ると、刑法犯認知件数は2023年度に人口千人あたり5.66件で、1975年度の11.03件から下がっています。検挙率は2023年度に38.3%で、1975年度の57.8%より低くなっています。交通事故死者数は2024年度に人口10万人あたり2.2人で、1975年度の9.6人から下がりました。火災出火件数は2023年度に人口10万人あたり31.1件で、1975年度の55.6件より少なくなっています。一方、高齢者事故は2024年度に5.7万人で、1986年度の4.3万人より多くなっています。",
+  "faq": [
+    {
+      "question": "全国の刑法犯認知件数はどれくらい？",
+      "answer": "2023年度の刑法犯認知件数は人口千人あたり5.66件です。最初の年にあたる1975年度は11.03件で、2023年度の値はそれより低くなっています。"
+    },
+    {
+      "question": "全国の交通事故は増えている？",
+      "answer": "2024年度の交通事故発生件数は人口10万人あたり235件で、1975年度の422.5件より少なくなっています。死者数は2.2人（1975年度は9.6人）、負傷者数は278.2人（1975年度は556.1人）です。"
+    },
+    {
+      "question": "全国の検挙率はどれくらい？",
+      "answer": "2023年度の検挙率は38.3%です。1975年度は57.8%で、2023年度の値はそれより低くなっています。"
+    },
+    {
+      "question": "全国の火災の状況はどうなっている？",
+      "answer": "2023年度の火災出火件数は人口10万人あたり31.1件で、1975年度の55.6件より少なくなっています。火災死者は2023年度に1,502人で、1975年度の1,666人と比べて少なくなっています。"
+    }
+  ]
+}

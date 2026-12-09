@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "東京都の情報通信業は、事業所数・従業者数・県内総生産・従業者特化係数のいずれも47都道府県中1位です。2021年の事業所数は2.9万事業所で、2011年の2.2万事業所から増えました。従業者数は2021年に109万人で、2011年は78.7万人でした。県内総生産（名目・2015年基準）は2021年度に13.3兆円で、2011年度は10兆円でした。従業者特化係数は2021年6月1日現在で3.3倍です。情報通信業の平均年収は2023年に626万円で5位でした。",
+  "faq": [
+    {
+      "question": "東京都の情報通信業の事業所数は全国で何位？",
+      "answer": "2021年の東京都の情報通信業の事業所数は2.9万事業所で、47都道府県中1位です。2011年は2.2万事業所でした。"
+    },
+    {
+      "question": "東京都の情報通信業の従業者数はどれくらい？",
+      "answer": "2021年の東京都の情報通信業の従業者数は109万人で、47都道府県中1位です。2011年の78.7万人から増えています。"
+    },
+    {
+      "question": "東京都の情報通信業の平均年収は全国で何位？",
+      "answer": "2023年の東京都の情報通信業の平均年収は626万円で、47都道府県中5位です。2020年は664万円でした。ソフトウェア作成者の平均年収は2023年に572万円で、6位です。"
+    },
+    {
+      "question": "東京都の情報通信業の県内総生産は全国で何位？",
+      "answer": "2021年度の東京都の情報通信業の県内総生産（名目・2015年基準）は13.3兆円で、47都道府県中1位です。2011年度は10兆円でした。"
+    }
+  ]
+}

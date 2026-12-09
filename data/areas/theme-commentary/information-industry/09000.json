@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "栃木県の情報通信業は、平均年収が2023年に650万円で47都道府県中2位と高い水準です。ソフトウェア作成者の平均年収も587万円で3位です。一方、従業者特化係数は2021年6月1日現在0.25倍で40位にとどまります。2021年の事業所数は519事業所で24位、従業者数は7,421人で24位です。事業所数は2011年の580事業所から、従業者数は2011年の8,324人から、それぞれ減っています。",
+  "faq": [
+    {
+      "question": "栃木県の情報通信業の平均年収は全国で何位？",
+      "answer": "栃木県の情報通信業の平均年収は2023年に650万円で、47都道府県中2位です。2020年は538万円でした。"
+    },
+    {
+      "question": "栃木県のソフトウェア作成者の平均年収は全国で何位？",
+      "answer": "栃木県のソフトウェア作成者の平均年収は2023年に587万円で、47都道府県中3位です。2020年は553万円でした。"
+    },
+    {
+      "question": "栃木県の情報通信業の事業所数と従業者数は全国で何位？",
+      "answer": "2021年の栃木県の情報通信業は、事業所数が519事業所、従業者数が7,421人で、いずれも47都道府県中24位です。2011年は580事業所、8,324人でした。"
+    },
+    {
+      "question": "栃木県の情報通信業の県内総生産は全国で何位？",
+      "answer": "栃木県の情報通信業の県内総生産（名目・2015年基準）は2021年度に1,633億円で、47都道府県中23位です。2011年度は1,766億円でした。"
+    }
+  ]
+}

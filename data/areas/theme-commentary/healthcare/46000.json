@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "鹿児島県は、人口10万人当たりの看護師・准看護師数が2022年に1,543.6人で47都道府県中2位、一般病院病床数が2023年に1,553.5床で2位と、いずれも全国で最も多い方から2番目です。一般病院数も2023年は12.3施設で3位でした。1人当たり国民医療費は2022年度に45.7万円で、高い方から2位です。一般病院の平均在院日数は2023年に29日で、長い方から3位でした。医師数は2022年に288.7人で15位です。",
+  "faq": [
+    {
+      "question": "鹿児島県の看護師・准看護師数は全国で何位？",
+      "answer": "2022年の人口10万人当たりの看護師・准看護師数は1,543.6人で、47都道府県中2位です。1975年は344.3人でした。"
+    },
+    {
+      "question": "鹿児島県の1人当たり国民医療費は全国で何位？",
+      "answer": "2022年度の1人当たり国民医療費は45.7万円で、高い方から数えて47都道府県中2位です。1999年度は30.9万円でした。"
+    },
+    {
+      "question": "鹿児島県の医師数は全国で何位？",
+      "answer": "2022年の人口10万人当たりの医師数は288.7人で、47都道府県中15位です。1975年は112.4人でした。"
+    },
+    {
+      "question": "鹿児島県の一般病院の平均在院日数は全国で何位？",
+      "answer": "2023年の一般病院の平均在院日数は29日で、長い方から数えて47都道府県中3位です。1975年は70.9日でした。"
+    }
+  ]
+}

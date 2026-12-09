@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "山口県のDID人口密度（DID面積1km²当たり）は2020年に3,179.4人で、47都道府県中47位と最も低い水準です。2000年は3,497.4人でした。空き家率は2023年に19.4%で8位、1978年の7.1%から上がっています。単独世帯割合は2020年に36.53%で13位で、1980年の14.06%から高くなりました。核家族世帯率は2020年に56.34%で14位ですが、1980年は61.08%でした。",
+  "faq": [
+    {
+      "question": "山口県の空き家率は全国で何位？",
+      "answer": "山口県の空き家率は2023年に19.4%で、47都道府県中8位です。1978年は7.1%でした。"
+    },
+    {
+      "question": "山口県のDID人口密度は全国で何位？",
+      "answer": "山口県のDID人口密度（DID面積1km²当たり）は2020年に3,179.4人で、47都道府県中47位、最も低い値です。2000年は3,497.4人でした。"
+    },
+    {
+      "question": "山口県の持ち家率は全国で何位？",
+      "answer": "山口県の持ち家率は2023年に67%で、47都道府県中26位です。1978年は65.2%でした。持ち家の1住宅当たり延べ面積は124.6m²で28位です。"
+    },
+    {
+      "question": "山口県の単独世帯割合は全国で何位？",
+      "answer": "山口県の単独世帯割合は2020年に36.53%で、47都道府県中13位です。1980年は14.06%でした。世帯数は2020年に59.9万世帯で27位です。"
+    }
+  ]
+}

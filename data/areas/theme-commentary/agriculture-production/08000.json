@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "茨城県の農業は規模の大きさが目立ちます。農家数は2019年に71,761戸で全国2位、基幹的農業従事者数（販売農家）は2014年に7.7万人で全国2位です。農業産出額は2024年に5,494億円で3位、耕地面積は2024年度に158,300haで3位でした。農業就業者1人当たり農業産出額は2018年に503万円で6位です。農家数は1975年の180,270戸から減っていますが、農業産出額は1975年の4,127億円から2024年の5,494億円へ増えています。",
+  "faq": [
+    {
+      "question": "茨城県の農業産出額は全国で何位？",
+      "answer": "茨城県の農業産出額は2024年に5,494億円で、47都道府県中3位です。最も高い順で上から3番目にあたります。1975年は4,127億円でした。"
+    },
+    {
+      "question": "茨城県の農家数は全国で何位？",
+      "answer": "茨城県の農家数は2019年に71,761戸で、47都道府県中2位です。1975年の180,270戸と比べると、戸数は少なくなっています。"
+    },
+    {
+      "question": "茨城県の耕地面積は全国で何位？",
+      "answer": "茨城県の耕地面積は2024年度に158,300haで、47都道府県中3位です。1975年度は219,400haでした。"
+    },
+    {
+      "question": "茨城県の生乳生産量は全国で何位？",
+      "answer": "茨城県の年間生乳生産量は2025年（確報）に180,564tで、47都道府県中7位です。2025年の乳用牛飼養頭数は2.3万頭で7位、2025年2月1日現在の飼養戸数は236戸で8位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "神奈川県の医療体制は、人口あたりの施設や人員で全国の下位に並びます。2023年の一般病院数は人口10万人あたり3.1施設、一般病院病床数は675.2床で、どちらも47都道府県中47位で、最も少ない水準です。一般病院の平均在院日数も18.5日で47位、最も短くなっています。2022年の看護師・准看護師数は人口10万人あたり711.8人で46位、医師数は223人で40位です。一方、2023年の病床利用率は77.3%で6位と上位です。",
+  "faq": [
+    {
+      "question": "神奈川県の医師数は全国で何位？",
+      "answer": "2022年の神奈川県の医師数は人口10万人あたり223人で、47都道府県中40位です。1975年は91.5人でした。"
+    },
+    {
+      "question": "神奈川県の一般病院数や病床数は全国で何位？",
+      "answer": "2023年の神奈川県は、人口10万人あたりの一般病院数が3.1施設、一般病院病床数が675.2床です。どちらも47都道府県中47位で、最も少ない水準です。"
+    },
+    {
+      "question": "神奈川県の病床利用率は全国で何位？",
+      "answer": "2023年の神奈川県の病床利用率は77.3%で、47都道府県中6位です。1975年は64.9%でした。"
+    },
+    {
+      "question": "神奈川県の1人当たり国民医療費は全国で何位？",
+      "answer": "2022年度の神奈川県の1人当たり国民医療費は33.8万円で、47都道府県中45位です。1999年度は20万円でした。"
+    }
+  ]
+}

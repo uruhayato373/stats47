@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "北海道の単独世帯割合は2020年に40.49%で、47都道府県中5位と上位です。持ち家率は2023年に57%で43位と低く、1978年の50.5%からは上がっています。借家延べ面積は1住宅当たり50.9m²で12位、世帯数は2020年に248万世帯で7位でした。空き家率は2023年に15.6%で25位、1978年の6.8%から上がっています。",
+  "faq": [
+    {
+      "question": "北海道の単独世帯割合は全国で何位？",
+      "answer": "2020年の北海道の単独世帯割合は40.49%で、47都道府県中5位です。1980年は16.02%でした。全国でも高い水準にあります。"
+    },
+    {
+      "question": "北海道の持ち家率は全国で何位？",
+      "answer": "2023年の北海道の持ち家率は57%で、47都道府県中43位です。1978年は50.5%でした。順位は低い方に位置しています。"
+    },
+    {
+      "question": "北海道の空き家率は全国で何位？",
+      "answer": "2023年の北海道の空き家率は15.6%で、47都道府県中25位です。1978年は6.8%でした。順位はちょうど中位にあたります。"
+    },
+    {
+      "question": "北海道の世帯数は全国で何位？",
+      "answer": "2020年の北海道の世帯数は248万世帯で、47都道府県中7位です。1975年は162万世帯でした。世帯数の多い都道府県の一つです。"
+    }
+  ]
+}

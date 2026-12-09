@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "高知県の空き家率は2023年に20.3%で、47都道府県中5位と高い水準です。1978年の8.2%から上がっています。単独世帯割合は2020年に39.09%で7位、1980年の18.49%から大きく上がりました。借家の1住宅当たり延べ面積は2023年に51.3m²で8位です。一方、持ち家の1住宅当たり延べ面積は117.3m²で36位、持ち家率は66%で27位でした。",
+  "faq": [
+    {
+      "question": "高知県の空き家率は全国で何位？",
+      "answer": "高知県の空き家率は2023年に20.3%で、47都道府県中5位です。順位は高い方から数えたものです。1978年は8.2%でした。"
+    },
+    {
+      "question": "高知県の単独世帯割合は全国で何位？",
+      "answer": "高知県の単独世帯割合は2020年に39.09%で、47都道府県中7位です。1980年は18.49%で、2020年の値はそれより高くなっています。"
+    },
+    {
+      "question": "高知県の持ち家率は全国で何位？",
+      "answer": "高知県の持ち家率は2023年に66%で、47都道府県中27位です。1978年は68.6%でした。持ち家の1住宅当たり延べ面積は117.3m²で36位です。"
+    },
+    {
+      "question": "高知県の借家の広さは全国で何位？",
+      "answer": "高知県の借家の1住宅当たり延べ面積は2023年に51.3m²で、47都道府県中8位です。1978年は41.6m²でした。"
+    }
+  ]
+}

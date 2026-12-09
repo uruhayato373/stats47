@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "鳥取県の物価・消費を2025年の指数(全国=100)で見ると、食料は102.2で47都道府県中9位と上位に入ります。光熱・水道は105.7で13位です。一方、住居は85.8で40位にとどまり、全国より低い水準です。家賃を除く総合は99.8で18位、総合は99.1で21位となっています。総合は2013年の98.1から2025年の99.1へ、食料は2013年の101.1から102.2へ動きました。",
+  "faq": [
+    {
+      "question": "鳥取県の食料の物価は全国で何位？",
+      "answer": "2025年の鳥取県の食料の指数は102.2(全国=100)で、47都道府県中9位です。全国を100としたとき、最も高い水準から数えて上位に入ります。2013年は101.1でした。"
+    },
+    {
+      "question": "鳥取県の住居の物価は全国と比べて高い？低い？",
+      "answer": "2025年の鳥取県の住居の指数は85.8(全国=100)で、47都道府県中40位です。全国より低い水準にあります。2013年は86.1でした。"
+    },
+    {
+      "question": "鳥取県の総合物価は全国で何位？",
+      "answer": "2025年の鳥取県の総合の指数は99.1(全国=100)で、47都道府県中21位です。2013年の98.1から2025年の99.1へ動きました。家賃を除く総合は99.8で18位です。"
+    },
+    {
+      "question": "鳥取県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の鳥取県の光熱・水道の指数は105.7(全国=100)で、47都道府県中13位です。2013年は103.3でした。全国を上回る水準です。"
+    }
+  ]
+}

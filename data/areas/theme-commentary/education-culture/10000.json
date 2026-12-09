@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "群馬県の教育・文化は、県内大学入学割合（同県出身入学者中）が2024年度で34.2%、47都道府県中20位で、1980年度の14.6%から上がりました。教員1人当たり小学校児童数は2024年度に13.09人で23位、1975年度の25.87人から減っています。可住地100km²当たりの高等学校数は3.39校で28位、中学校数は6.96校で30位です。人口100万人当たりの図書館数は2021年に29.1館で30位でした。",
+  "faq": [
+    {
+      "question": "群馬県の県内大学入学割合は全国で何位？",
+      "answer": "群馬県の県内大学入学割合（同県出身入学者中）は2024年度で34.2%、47都道府県中20位です。1980年度は14.6%でした。"
+    },
+    {
+      "question": "群馬県の図書館数は全国で何位？",
+      "answer": "群馬県の人口100万人当たりの図書館数は2021年で29.1館、47都道府県中30位です。1975年は6.3館でした。"
+    },
+    {
+      "question": "群馬県の教員1人当たりの小学校児童数は何人？",
+      "answer": "群馬県の教員1人当たり小学校児童数は2024年度で13.09人、47都道府県中23位です。1975年度は25.87人でした。"
+    },
+    {
+      "question": "群馬県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "群馬県の演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は2021年で4.2%、47都道府県中33位です。"
+    }
+  ]
+}

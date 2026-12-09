@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "山梨県の通信環境とデジタル基盤では、公衆電話設置台数が2024年度に人口千人あたり1.2個で、47都道府県中5位と上位です。一方、インターネット接続料は2025年に1世帯の年間支出が2.8万円で45位、ブロードバンド契約数は2024年度に53.7万契約で42位と下位に位置します。携帯電話契約数は2023年度に人口千人あたり1,077契約で29位、携帯電話通信料は2025年に1世帯の年間支出10.5万円で33位です。携帯電話契約数は2000年度の452.3契約から1,077契約になりました。",
+  "faq": [
+    {
+      "question": "山梨県の公衆電話設置台数は全国で何位？",
+      "answer": "山梨県の公衆電話設置台数は、2024年度に人口千人あたり1.2個で、47都道府県中5位です。1975年度は人口千人あたり5.11個でした。"
+    },
+    {
+      "question": "山梨県のブロードバンド契約数は全国で何位？",
+      "answer": "山梨県のブロードバンド契約数（3.9〜4世代携帯電話アクセスを除く）は、2024年度に53.7万契約で47都道府県中42位です。2012年度は22.5万契約でした。"
+    },
+    {
+      "question": "山梨県の携帯電話契約数は全国で何位？",
+      "answer": "山梨県の携帯電話契約数は、2023年度に人口千人あたり1,077契約で、47都道府県中29位です。2000年度は人口千人あたり452.3契約でした。"
+    },
+    {
+      "question": "山梨県のインターネット接続料は全国で何位？",
+      "answer": "山梨県のインターネット接続料は、2025年に1世帯の年間支出が2.8万円で、47都道府県中45位です。2002年は7,371円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "山形県は、単独世帯割合が2020年に28.43％で47都道府県中47位となり、全国で最も低い水準です。核家族世帯率も50.99％で46位と低く、持ち家率は2023年に75%で2位と全国で2番目に高くなっています。持ち家の1住宅当たり延べ面積は159.9m²で3位です。空き家率は13.5%で37位、1978年の4.4%から上がりました。",
+  "faq": [
+    {
+      "question": "山形県の持ち家率は全国で何位？",
+      "answer": "山形県の持ち家率は2023年に75%で、47都道府県中2位と全国で2番目に高い水準です。1978年は81.2%でした。"
+    },
+    {
+      "question": "山形県の単独世帯割合は全国で何位？",
+      "answer": "山形県の単独世帯割合は2020年に28.43％で、47都道府県中47位と全国で最も低くなっています。1980年は9.18％でした。"
+    },
+    {
+      "question": "山形県の持ち家の広さは全国で何位？",
+      "answer": "山形県の持ち家の1住宅当たり延べ面積は2023年に159.9m²で、47都道府県中3位です。1978年は134m²でした。借家は50m²で18位です。"
+    },
+    {
+      "question": "山形県の空き家率は全国で何位？",
+      "answer": "山形県の空き家率は2023年に13.5%で、47都道府県中37位です。1978年は4.4%で、最新の値はそれより高くなっています。"
+    }
+  ]
+}

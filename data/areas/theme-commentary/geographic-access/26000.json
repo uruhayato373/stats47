@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "京都府で目立つのは、他市区町村への通勤者比率が2020年に48.2%で47都道府県中7位（最も高い側から数えて）、鉄道駅数が2024年に269駅で10位、乗合バス通勤・通学者数が2020年に4.4万人で10位という点です。通勤者比率は1975年の37.8%から2020年に48.2%になりました。一方、自家用車通勤・通学者数は2020年に32.8万人で37位、2010年は33.8万人でした。バス事業者数は2013年度に75社で35位、1975年度は15社でした。",
+  "faq": [
+    {
+      "question": "京都府の鉄道駅数は全国で何位？",
+      "answer": "京都府の鉄道駅数は2024年に269駅で、47都道府県中10位です。駅数が多い側から数えて上位に入ります。"
+    },
+    {
+      "question": "京都府の他市区町村への通勤者比率は全国で何位？",
+      "answer": "2020年の京都府の他市区町村への通勤者比率は48.2%で、47都道府県中7位です。1975年は37.8%でした。"
+    },
+    {
+      "question": "京都府のバス事業者数は全国で何位？",
+      "answer": "京都府のバス事業者数は2013年度に75社で、47都道府県中35位です。1975年度は15社でした。"
+    },
+    {
+      "question": "京都府の自家用車通勤・通学者数は何人で、何位？",
+      "answer": "京都府の自家用車通勤・通学者数は2020年に32.8万人で、47都道府県中37位です。2010年は33.8万人でした。"
+    }
+  ]
+}

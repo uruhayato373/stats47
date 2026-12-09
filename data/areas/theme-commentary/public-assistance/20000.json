@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "public-assistance",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "poverty-support-new-consultation-cases",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "persons-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-assistance-expenses-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "public-assistance-facility-capacity-per-1000",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "長野県の保護施設定員数は、被保護実人員千人あたり54.3人（2023年度）で、47都道府県中1位、最も多い水準です。一方、生活保護の被保護実人員は人口千人あたり5.42人（2023年度）で46位、被保護実世帯数は一般世帯千世帯あたり10.93世帯（2023年度）で46位と、いずれも少ない側にあります。被保護実人員は1975年度の8.19人から5.42人になりました。生活困窮者支援の新規相談受付件数は2024年度に4,132件で18位です。",
+  "faq": [
+    {
+      "question": "長野県の生活保護の被保護実人員は全国で何位？",
+      "answer": "2023年度の月平均の被保護実人員は人口千人あたり5.42人で、47都道府県中46位です。全国で最も少ない水準に近い位置にあります。1975年度は8.19人でした。"
+    },
+    {
+      "question": "長野県の生活保護の被保護実世帯数は全国で何位？",
+      "answer": "2023年度の月平均の被保護実世帯数は一般世帯千世帯あたり10.93世帯で、47都道府県中46位です。1980年度は12.61世帯でした。"
+    },
+    {
+      "question": "長野県の保護施設定員数は全国で何位？",
+      "answer": "2023年度の保護施設定員数は被保護実人員千人あたり54.3人で、47都道府県中1位、最も多い水準です。1975年度は142人でした。"
+    },
+    {
+      "question": "長野県の生活困窮者支援の新規相談受付件数は何件？",
+      "answer": "2024年度の生活困窮者支援の新規相談受付件数は4,132件で、47都道府県中18位です。"
+    }
+  ]
+}

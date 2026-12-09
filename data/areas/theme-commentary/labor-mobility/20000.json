@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "長野県の有効求人倍率は2022年度で1.66倍と、47都道府県中5位で最も高い側にあります。1975年度は0.78倍でした。失業率は2020年に3.3％で41位と低い側に位置し、1975年の1.3％から数字が上がっています。男性の月間平均実労働時間は2024年に177時間で11位でした。離職率は2022年に3.5％で36位、転職率は4％で27位です。",
+  "faq": [
+    {
+      "question": "長野県の有効求人倍率は全国で何位？",
+      "answer": "長野県の有効求人倍率は2022年度で1.66倍で、47都道府県中5位です。全国でも高い側にあります。1975年度は0.78倍でした。"
+    },
+    {
+      "question": "長野県の失業率は全国で何位？",
+      "answer": "長野県の失業率は2020年に3.3％で、47都道府県中41位です。低い側に位置します。1975年は1.3％でした。"
+    },
+    {
+      "question": "長野県の離職率と転職率は全国で何位？",
+      "answer": "長野県の離職率は2022年に3.5％で36位、転職率は同じ年に4％で27位です。1977年は離職率が3.4％、転職率が3.3％でした。"
+    },
+    {
+      "question": "長野県のテレワーク率は全国で何位？",
+      "answer": "長野県のテレワーク率は2022年に10.5％で、47都道府県中24位です。ちょうど中ほどに位置します。"
+    }
+  ]
+}

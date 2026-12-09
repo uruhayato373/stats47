@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "静岡県の情報通信業は、情報通信業の平均年収が2023年に618万円で、47都道府県中7位（最も高い側）と上位です。2021年の事業所数は1,387事業所で10位、県内総生産（名目・2015年基準）は2021年度に3,712億円で10位でした。従業者数は2021年に2.1万人で12位です。一方、従業者特化係数は2021年6月1日現在で0.35倍にとどまり、28位です。県内総生産は2011年度の3,998億円から、2021年度は3,712億円になりました。",
+  "faq": [
+    {
+      "question": "静岡県の情報通信業の平均年収は全国で何位？",
+      "answer": "静岡県の情報通信業の平均年収は2023年に618万円で、47都道府県中7位です。2020年は507万円でした。"
+    },
+    {
+      "question": "静岡県の情報通信業の事業所数は全国で何位？",
+      "answer": "静岡県の情報通信業の事業所数は2021年に1,387事業所で、47都道府県中10位です。2011年は1,375事業所でした。"
+    },
+    {
+      "question": "静岡県の情報通信業の県内総生産は増えている？",
+      "answer": "静岡県の情報通信業の県内総生産（名目・2015年基準）は、2011年度の3,998億円に対し、2021年度は3,712億円でした。2021年度の順位は47都道府県中10位です。"
+    },
+    {
+      "question": "静岡県のソフトウェア作成者の平均年収は全国で何位？",
+      "answer": "静岡県のソフトウェア作成者の平均年収は2023年に514万円で、47都道府県中20位です。2020年は472万円でした。"
+    }
+  ]
+}

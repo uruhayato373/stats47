@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "高知県のスポーツ施設と利用では、スポーツ年間行動者率（10歳以上）が2021年に59.4%で、47都道府県中41位と下位です。1996年の66.8%から低くなっています。小学校体育館設置箇所数は193箇所で37位、中学校体育館設置箇所数は95箇所で36位です。一方、女性の歩数（20〜64歳・年齢調整）は2024年10〜11月調査で7,176歩/日となり14位と上位です。社会体育施設数は人口100万人当たり557施設で20位です。",
+  "faq": [
+    {
+      "question": "高知県のスポーツ年間行動者率は全国で何位？",
+      "answer": "2021年の高知県のスポーツ年間行動者率（10歳以上）は59.4%で、47都道府県中41位です。1996年は66.8%でした。"
+    },
+    {
+      "question": "高知県の女性と男性の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の20〜64歳（年齢調整）で、女性は7,176歩/日の14位、男性は8,074歩/日の31位です。"
+    },
+    {
+      "question": "高知県の社会体育施設数は全国で何位？",
+      "answer": "2021年の社会体育施設数は人口100万人当たり557施設で、47都道府県中20位です。1978年は139.6施設でした。"
+    },
+    {
+      "question": "高知県の小学校・中学校の体育館設置箇所数は全国で何位？",
+      "answer": "2024年10月1日現在、小学校体育館は193箇所で47都道府県中37位、中学校体育館は95箇所で36位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "沖縄県で順位が目立つのは、男性有業者の趣味・娯楽時間が2021年に38分で47都道府県中46位(最も少ない側)という点です。女性の家事時間も144分で43位と少なく、1991年の173分から短くなっています。一方、男性有業者の仕事時間は400分で8位と長い側にあり、女性の睡眠時間も474分で8位です。1986年の461分と比べると長くなっています。男性の睡眠時間は480分で25位でした。",
+  "faq": [
+    {
+      "question": "沖縄県の女性の睡眠時間は全国で何位？",
+      "answer": "2021年の沖縄県の女性の睡眠時間は474分で、47都道府県中8位です。1986年は461分でした。男性の睡眠時間は480分で25位です。"
+    },
+    {
+      "question": "沖縄県の男性有業者の趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の沖縄県の男性有業者の趣味・娯楽時間は38分で、47都道府県中46位です。1981年は29分でした。女性有業者は25分で36位です。"
+    },
+    {
+      "question": "沖縄県の女性の家事時間は全国で何位？",
+      "answer": "2021年の沖縄県の女性の家事時間は144分で、47都道府県中43位です。1991年の173分から短くなりました。男性の家事時間は28分で12位です。"
+    },
+    {
+      "question": "沖縄県の男性有業者の仕事時間は全国で何位？",
+      "answer": "2021年の沖縄県の男性有業者の仕事時間は400分で、47都道府県中8位です。1981年は441分でした。女性有業者は288分で26位で、1981年は372分でした。"
+    }
+  ]
+}

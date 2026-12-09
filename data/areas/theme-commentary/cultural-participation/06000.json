@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "山形県の文化芸術への参加では、女性の休養・くつろぎ時間が2021年に毎日の平均で119分となり、47都道府県中5位と上位です。クラシック音楽鑑賞の行動者率は4.1%で9位、美術鑑賞は10.9%で20位でした。一方、有業男性の趣味・娯楽時間は毎日の平均で41分で39位、図書館館外貸出冊数は2020年度に365万冊で39位と下位です。絵画・彫刻の制作の行動者率も2.6%で36位にとどまります。",
+  "faq": [
+    {
+      "question": "山形県のクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の山形県のクラシック音楽鑑賞の行動者率は4.1%で、47都道府県中9位です。今回の指標の中では上位に入る項目です。"
+    },
+    {
+      "question": "山形県の女性の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の山形県の女性の休養・くつろぎ時間は週全体の総平均で、毎日の平均が119分となり、47都道府県中5位です。1981年は85分でした。男性は117分で31位です。"
+    },
+    {
+      "question": "山形県の図書館館外貸出冊数は全国で何位？",
+      "answer": "2020年度の山形県の図書館館外貸出冊数は365万冊で、47都道府県中39位です。2007年度は393万冊でした。"
+    },
+    {
+      "question": "山形県の有業男性の趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の山形県の有業男性の趣味・娯楽時間は週全体の総平均で、毎日の平均が41分となり、47都道府県中39位です。1981年は28分でした。"
+    }
+  ]
+}

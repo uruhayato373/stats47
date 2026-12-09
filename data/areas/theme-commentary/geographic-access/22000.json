@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "静岡県の自家用車通勤・通学者数は2020年に117万人で、47都道府県中3位と上位です。2010年は113万人でした。乗合バス通勤・通学者数は2020年に3.4万人で13位、2010年の4.1万人より少なくなっています。鉄道駅数は2024年に238駅で14位、道の駅数は2026年に27か所で16位です。他市区町村への通勤者比率は2020年に36.3%で18位で、1975年は17.2%でした。",
+  "faq": [
+    {
+      "question": "静岡県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "静岡県の自家用車通勤・通学者数は2020年に117万人で、47都道府県中3位です。2010年は113万人でした。"
+    },
+    {
+      "question": "静岡県の鉄道駅数は全国で何位？",
+      "answer": "静岡県の鉄道駅数は2024年に238駅で、47都道府県中14位です。大きい方から数えて上位3分の1に入る位置です。"
+    },
+    {
+      "question": "静岡県の乗合バス通勤・通学者数は増えている？",
+      "answer": "静岡県の乗合バス通勤・通学者数は2010年の4.1万人から、2020年は3.4万人になりました。2020年の順位は47都道府県中13位です。"
+    },
+    {
+      "question": "静岡県の他市区町村への通勤者比率はどのくらい？",
+      "answer": "静岡県の他市区町村への通勤者比率は2020年に36.3%で、47都道府県中18位です。1975年は17.2%でした。"
+    }
+  ]
+}

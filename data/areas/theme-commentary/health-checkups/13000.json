@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "東京都の特定健診受診率は2024年度に77.07%で、47都道府県中1位で、最も高い水準です。特定健診受診者のメタボ該当割合は15.18%で46位、全国で2番目に低い水準です。一方、朝食を抜くことが週3回以上の人の割合は2023年度に23.29%で3位、就寝前2時間以内の夕食が週3回以上の人の割合は29.44%で6位と、いずれも高い方にあります。特定保健指導実施率は2024年度に26.71%で35位です。",
+  "faq": [
+    {
+      "question": "東京都の特定健診受診率は全国で何位？",
+      "answer": "東京都の特定健診受診率は2024年度に77.07%で、47都道府県中1位です。全国で最も高い受診率となっています。"
+    },
+    {
+      "question": "東京都のメタボ該当割合は全国で何位？",
+      "answer": "東京都の特定健診受診者のメタボ該当割合は2024年度に15.18%で、47都道府県中46位です。全国で2番目に低い水準です。"
+    },
+    {
+      "question": "東京都の朝食を抜く人の割合は全国で何位？",
+      "answer": "朝食を抜くことが週3回以上の人の割合は、2023年度に23.29%で47都道府県中3位です。全国でも高い方に位置しています。"
+    },
+    {
+      "question": "東京都の歯科健診受診延人員は増えている？",
+      "answer": "歯科健診受診延人員は人口千人あたり、2021年度の34.3人から2023年度は35.6人になりました。2023年度の順位は47都道府県中5位です。"
+    }
+  ]
+}

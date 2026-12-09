@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "岡山県の物価水準(全国=100)で最も目立つのは住居で、2025年は79.1と47都道府県中47位、つまり最も低い水準です。2013年は95.7でした。総合は2025年に97.7で37位、家賃除く総合は98.3で38位と、いずれも全国より低めです。一方、食料は101.1で16位、光熱・水道は103.7で19位となっています。食料は2013年の99.1から2025年は101.1になり、光熱・水道は105.6から103.7になりました。",
+  "faq": [
+    {
+      "question": "岡山県の住居の物価は全国で何位？",
+      "answer": "岡山県の住居は2025年に79.1(全国=100)で、47都道府県中47位です。最も低い水準にあたります。2013年は95.7でした。"
+    },
+    {
+      "question": "岡山県の総合物価は全国で何位？",
+      "answer": "岡山県の総合は2025年に97.7(全国=100)で、47都道府県中37位です。2013年の98.9から、2025年は97.7になりました。家賃除く総合は98.3で38位です。"
+    },
+    {
+      "question": "岡山県の食料の物価は全国で何位？",
+      "answer": "岡山県の食料は2025年に101.1(全国=100)で、47都道府県中16位です。2013年は99.1で、2025年は全国の水準を上回っています。"
+    },
+    {
+      "question": "岡山県の光熱・水道の物価は全国で何位？",
+      "answer": "岡山県の光熱・水道は2025年に103.7(全国=100)で、47都道府県中19位です。2013年は105.6でした。"
+    }
+  ]
+}

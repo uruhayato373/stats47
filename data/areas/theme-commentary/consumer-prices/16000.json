@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "富山県の2025年の物価を全国平均を100とした指数で見ると、光熱・水道は103.8で47都道府県中18位、食料は101で18位です。住居は93.8で20位、総合は98.7で25位、家賃除く総合は99で29位となっています。総合は2013年の97.5から2025年の98.7に、食料は2013年の97.3から2025年の101になりました。光熱・水道と食料が全国平均を上回る一方、住居は全国平均より低い水準です。",
+  "faq": [
+    {
+      "question": "富山県の物価(総合)は全国で何位？",
+      "answer": "2025年の富山県の総合は98.7(全国=100)で、47都道府県中25位です。2013年は97.5(全国=100)でした。全国平均をやや下回る水準です。"
+    },
+    {
+      "question": "富山県の食料の物価は全国で何位？",
+      "answer": "2025年の富山県の食料は101(全国=100)で、47都道府県中18位です。2013年の97.3(全国=100)から、全国平均を上回る水準になりました。"
+    },
+    {
+      "question": "富山県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の富山県の光熱・水道は103.8(全国=100)で、47都道府県中18位です。2013年は99.6(全国=100)でした。"
+    },
+    {
+      "question": "富山県の住居の物価は全国平均と比べてどうですか？",
+      "answer": "2025年の富山県の住居は93.8(全国=100)で、47都道府県中20位です。2013年の90.8(全国=100)より高くなりましたが、全国平均は下回っています。"
+    }
+  ]
+}

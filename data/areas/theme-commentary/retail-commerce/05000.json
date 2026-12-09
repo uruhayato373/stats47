@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "秋田県の百貨店・総合スーパー数は、2021年に人口10万人あたり1.16店で47都道府県中9位（最も多い側）です。2009年の1.73店から減っています。一方、商業の従業者1人あたり年間商品販売額は2022年に3,214万円で40位、1事業所あたり年間商品販売額は2.2億円で39位です。小売業年間商品販売額は2021年度に1兆円で39位、小売業事業所数は8,858事業所で38位でした。",
+  "faq": [
+    {
+      "question": "秋田県の百貨店・総合スーパーは人口あたりで全国何位？",
+      "answer": "2021年の秋田県の百貨店・総合スーパー数は人口10万人あたり1.16店で、47都道府県中9位です。2009年は1.73店でした。"
+    },
+    {
+      "question": "秋田県の小売業事業所数は全国で何位？",
+      "answer": "2021年度の秋田県の小売業事業所数は8,858事業所で、47都道府県中38位です。小売業売場面積は1,449,751m²で35位でした。"
+    },
+    {
+      "question": "秋田県のコンビニ店舗数は全国で何位？",
+      "answer": "2024年度の秋田県のコンビニ店舗数は435店で、47都道府県中38位です。2022年度は452店でした。"
+    },
+    {
+      "question": "秋田県の商業の1事業所あたり年間商品販売額は何位？",
+      "answer": "2022年の秋田県の商業の1事業所あたり年間商品販売額は2.2億円で、47都道府県中39位です。1975年は7,440万円でした。"
+    }
+  ]
+}

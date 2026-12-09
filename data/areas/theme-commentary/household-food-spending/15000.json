@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "新潟県は、牛肉の購入量が2025年に2,681gで47都道府県中47位となり、最も少ない水準です。2007年の3,940gからも少なくなりました。一方、エンゲル係数は2025年に32.6%で7位と高く、2007年の26%から上がっています。パンの購入量は41,841gで12位、食料費は112万円で18位です。消費支出総額は344万円で38位で、2000年の421万円より低くなっています。",
+  "faq": [
+    {
+      "question": "新潟県の牛肉の購入量は全国で何位？",
+      "answer": "新潟県の牛肉の購入量は2025年に2,681gで、47都道府県中47位です。最も少ない順位にあたります。2007年は3,940gでした。"
+    },
+    {
+      "question": "新潟県のエンゲル係数は全国で何位？",
+      "answer": "新潟県のエンゲル係数は2025年に32.6%で、47都道府県中7位です。全国でも高い方に入ります。2007年は26%でした。"
+    },
+    {
+      "question": "新潟県の食料費と米の支出額は全国で何位？",
+      "answer": "2025年の食料費は112万円で47都道府県中18位、米の支出額は4.3万円で同じく18位です。食料費は2000年の104万円から、米は2000年の4.4万円から推移しています。"
+    },
+    {
+      "question": "新潟県の外食の支出額は全国で何位？",
+      "answer": "新潟県の外食の支出額は2025年に16.3万円で、47都道府県中38位です。2000年は18.2万円でした。"
+    }
+  ]
+}

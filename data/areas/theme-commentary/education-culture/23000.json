@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "愛知県の教育・文化で最も目立つのは、県内大学入学割合（同県出身入学者中）が2024年度に71.4%で、47都道府県中1位（最も高い）であることです。1980年度は64.7%でした。可住地100km²当たりの小学校数は32.21校で4位、中学校数は14.49校、高等学校数は7.38校でいずれも6位です。一方、人口100万人当たりの図書館数は12.9館で46位、公民館数は43.5館で43位と、下位にあります。演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は6.8%で7位です。",
+  "faq": [
+    {
+      "question": "愛知県の県内大学入学割合は全国で何位？",
+      "answer": "愛知県の県内大学入学割合（同県出身入学者中）は2024年度に71.4%で、47都道府県中1位、つまり最も高い水準です。1980年度は64.7%でした。"
+    },
+    {
+      "question": "愛知県の図書館数は全国で何位？",
+      "answer": "愛知県の人口100万人当たりの図書館数は2021年に12.9館で、47都道府県中46位です。1975年は6.1館でした。"
+    },
+    {
+      "question": "愛知県の小学校数は全国で何位？",
+      "answer": "愛知県の可住地100km²当たりの小学校数は2024年度に32.21校で、47都道府県中4位です。1975年度は29.96校でした。"
+    },
+    {
+      "question": "愛知県の公民館数は全国で何位？",
+      "answer": "愛知県の人口100万人当たりの公民館数は2021年に43.5館で、47都道府県中43位です。1975年は63.8館でした。"
+    }
+  ]
+}

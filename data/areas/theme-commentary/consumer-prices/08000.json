@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "茨城県の物価は、2025年の総合が全国を100として97.5で、47都道府県中41位です。2013年は98.4でした。光熱・水道は107で8位と高い水準にあり、2013年の109から下がりました。住居は95.7で11位、2013年は100.4でした。食料は97.2で44位と低い方で、2013年は98.2でした。家賃を除く総合は98で41位です。",
+  "faq": [
+    {
+      "question": "茨城県の物価(総合)は全国で何位？",
+      "answer": "茨城県の2025年の総合は全国を100として97.5で、47都道府県中41位です。大きい順で下位に近く、2013年の98.4から下がりました。"
+    },
+    {
+      "question": "茨城県の光熱・水道は全国で何位？",
+      "answer": "茨城県の2025年の光熱・水道は全国を100として107で、47都道府県中8位です。高い方に位置し、2013年は109でした。"
+    },
+    {
+      "question": "茨城県の食料の物価は全国で何位？",
+      "answer": "茨城県の2025年の食料は全国を100として97.2で、47都道府県中44位です。最も低い方に近く、2013年は98.2でした。"
+    },
+    {
+      "question": "茨城県の住居の物価は全国で何位？",
+      "answer": "茨城県の2025年の住居は全国を100として95.7で、47都道府県中11位です。2013年は100.4でした。"
+    }
+  ]
+}

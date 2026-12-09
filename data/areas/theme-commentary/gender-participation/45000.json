@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "宮崎県の地域の男女共同参画では、県の管理職に占める女性の割合が原則2025年4月1日現在で9.8%にとどまり、47都道府県中45位で下位です。女性パートタイム時給も2024年は1,126円で44位でした。一方、男女間賃金比（女性／男性）は2022年に78.1%で12位と上位で、2021年の74.6%から並べて見ると上がっています。女性労働力人口比率は2020年に50.5%で17位です。県議会議員に占める女性の割合は2024年12月31日現在10.5%で31位です。",
+  "faq": [
+    {
+      "question": "宮崎県の男女間賃金比は全国で何位？",
+      "answer": "宮崎県の男女間賃金比（女性／男性）は2022年に78.1%で、47都道府県中12位です。2021年は74.6%でした。"
+    },
+    {
+      "question": "宮崎県の管理職に占める女性の割合は全国で何位？",
+      "answer": "宮崎県の都道府県の管理職に占める女性の割合は、原則2025年4月1日現在で9.8%です。47都道府県中45位で、下位に当たります。"
+    },
+    {
+      "question": "宮崎県の女性パートタイム時給は全国で何位？",
+      "answer": "宮崎県の女性パートタイム時給は2024年に1,126円で、47都道府県中44位です。2020年は1,036円でした。"
+    },
+    {
+      "question": "宮崎県の男女の家事時間はどれくらい？",
+      "answer": "2021年の15歳以上の1日平均の家事時間は、女性が154分で20位、男性が26分で26位です。1991年は女性161分、男性13分でした。"
+    }
+  ]
+}

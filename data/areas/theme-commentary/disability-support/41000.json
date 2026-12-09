@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "佐賀県で順位が最も目立つのは、精神及び行動の障害の入院受療率で、2023年度は人口10万人あたり339人と47都道府県中3位でした。同じ年の外来受療率は人口10万人あたり281人で9位です。障害者就職率（ハローワーク）は2024年度に51.6%で9位ですが、2019年度は56.1%でした。身体障害者手帳交付数は2023年度に人口千人あたり49.2人で10位です。知的障害者援護施設数は2011年に人口100万人あたり9.4所で24位でした。",
+  "faq": [
+    {
+      "question": "佐賀県の精神及び行動の障害の入院受療率は全国で何位？",
+      "answer": "2023年度の佐賀県は人口10万人あたり339人で、47都道府県中3位です。大きい順の上位にあたり、全国でも高い水準です。外来は人口10万人あたり281人で9位です。"
+    },
+    {
+      "question": "佐賀県の障害者就職率は全国で何位？",
+      "answer": "ハローワークの障害者就職率は、2024年度の佐賀県が51.6%で47都道府県中9位です。2019年度の値は56.1%でした。"
+    },
+    {
+      "question": "佐賀県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の佐賀県の身体障害者手帳交付数は、人口千人あたり49.2人で47都道府県中10位です。1975年度は41.3人でした。"
+    },
+    {
+      "question": "佐賀県の知的障害者援護施設は全国でどのくらいの水準？",
+      "answer": "2011年の佐賀県は、人口100万人あたりの施設数が9.4所で24位です。人口10万人あたりの定員数は37.8人で30位、在所者数は41人で24位でした。"
+    }
+  ]
+}

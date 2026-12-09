@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "秋田県の老人ホーム従事者数は、65歳以上人口10万人当たり2,020.4人（2023年）で、47都道府県中10位と上位です。2002年は1,265.4人でした。一方、介護職員の平均年収は2023年に334万円で37位と下位にあり、2020年は326万円でした。老人ホーム数は65歳以上人口10万人当たり82.1所（2023年）で22位、介護保険給付費用額は2023年度に1,233億円で31位です。2000年度は482億円でした。",
+  "faq": [
+    {
+      "question": "秋田県の老人ホームの従事者数は全国で何位？",
+      "answer": "2023年の老人ホーム従事者数は、65歳以上人口10万人当たり2,020.4人で、47都道府県中10位です。2002年は1,265.4人でした。"
+    },
+    {
+      "question": "秋田県の介護職員の平均年収は全国で何位？",
+      "answer": "2023年の介護職員の平均年収は334万円で、47都道府県中37位です。2020年は326万円でした。"
+    },
+    {
+      "question": "秋田県の介護保険給付費用額は全国で何位？",
+      "answer": "2023年度の介護保険給付費用額は1,233億円で、47都道府県中31位です。2000年度は482億円でした。"
+    },
+    {
+      "question": "秋田県の要支援・要介護認定者数は何人で、全国で何位？",
+      "answer": "2024年度末（2025年3月31日）の要支援・要介護認定者数は7.2万人で、47都道府県中32位です。"
+    }
+  ]
+}

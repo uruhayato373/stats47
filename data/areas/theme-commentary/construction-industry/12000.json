@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "千葉県の建設業就業者総数（常住地別）は2020年に20.7万人で、47都道府県中6位です。30歳未満の就業者は2.3万人で6位、女性の就業者は3.6万人で6位、55歳以上の就業者は7.4万人で7位となっています。従業者数は2021年に14.6万人で8位です。2011年の15.4万人から2021年の14.6万人へと減りました。元請完成工事高は2023年度に1.9兆円で9位です。",
+  "faq": [
+    {
+      "question": "千葉県の建設業就業者数は全国で何位？",
+      "answer": "千葉県の建設業就業者総数（常住地別）は2020年に20.7万人で、47都道府県中6位です。30歳未満は2.3万人で6位、55歳以上は7.4万人で7位となっています。"
+    },
+    {
+      "question": "千葉県の建設業の元請完成工事高は全国で何位？",
+      "answer": "千葉県の元請完成工事高は2023年度に1.9兆円で、47都道府県中9位です。1975年度は3,994億円でした。"
+    },
+    {
+      "question": "千葉県の建設業の許可業者数は何業者で、全国何位？",
+      "answer": "千葉県の建設業の許可業者数は2023年度に1.4万業者で、47都道府県中9位です。2000年度は8,415業者でした。"
+    },
+    {
+      "question": "千葉県の建築技術者の推計年収はいくらで、全国何位？",
+      "answer": "千葉県の建築技術者の推計年収（2022年）は2023年の値で605万円、47都道府県中12位です。2020年は570万円でした。"
+    }
+  ]
+}

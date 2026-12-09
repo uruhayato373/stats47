@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "山口県の社会体育施設数は、人口100万人当たり537.7施設（2021年）で、47都道府県中22位です。1978年は124.1施設でした。スポーツ年間行動者率（10歳以上）は2021年に63.2%で27位で、1996年の72.8%から低くなっています。小学校体育館設置箇所数は265箇所で26位、中学校体育館設置箇所数は146箇所で25位です。小学5年女子の体力合計点は54.34点で21位です。",
+  "faq": [
+    {
+      "question": "山口県のスポーツ年間行動者率は全国で何位？",
+      "answer": "山口県の10歳以上のスポーツ年間行動者率は2021年に63.2%で、47都道府県中27位です。1996年は72.8%でした。"
+    },
+    {
+      "question": "山口県の社会体育施設数は全国で何位？",
+      "answer": "山口県の社会体育施設数は人口100万人当たり537.7施設（2021年）で、47都道府県中22位です。1978年は124.1施設でした。"
+    },
+    {
+      "question": "山口県の20〜64歳の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の年齢調整した歩数は、男性が1日8,182歩で27位、女性が1日6,848歩で28位です。"
+    },
+    {
+      "question": "山口県の小学5年生の体力合計点は全国で何位？",
+      "answer": "2025年度の小学5年の体力合計点は、男子が52.98点で47都道府県中28位、女子が54.34点で21位です。"
+    }
+  ]
+}

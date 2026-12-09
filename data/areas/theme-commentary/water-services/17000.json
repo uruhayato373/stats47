@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "石川県の水道は、下水道処理人口普及率が2023年度に85.8％で47都道府県中9位と上位です。一方、水道管路の更新率は2024年度に0.34％で44位と低い側にあり、年度内に更新した水道管路延長も34.92kmで42位です。水道管路の経年化率は27.17％で19位、総延長は10,135.99kmで36位でした。上水道給水人口比率は2012年度の98.4％から、2023年度は96.5％になっています。",
+  "faq": [
+    {
+      "question": "石川県の水道管路の更新率は全国で何位？",
+      "answer": "石川県の水道管路の更新率は2024年度（2025年3月31日末）で0.34％です。全国47都道府県中44位で、順位の上では低い側にあります。"
+    },
+    {
+      "question": "石川県の水道管路の経年化率は全国で何位？",
+      "answer": "石川県の水道管路の経年化率は2024年度（2025年3月31日末）で27.17％、47都道府県中19位です。法定耐用年数を経過した水道管路延長は2,753.85kmで、33位でした。"
+    },
+    {
+      "question": "石川県の下水道処理人口普及率は全国で何位？",
+      "answer": "石川県の下水道処理人口普及率は2023年度で85.8％です。47都道府県中9位で、全国の中でも上位に入っています。"
+    },
+    {
+      "question": "石川県の上水道年間給水量はどう変わった？",
+      "answer": "石川県の上水道年間給水量は、2000年度の168,368千m³から2022年度は136,180千m³になりました。2022年度の順位は47都道府県中31位です。"
+    }
+  ]
+}

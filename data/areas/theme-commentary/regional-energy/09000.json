@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "栃木県で全国順位が最も高いのは、太陽光発電機のある住宅率で、2023年は9%と47都道府県中8位です。家庭乗用車の最終エネルギー消費量は2023年度（暫定値）で18,993.69TJと15位、電力需要量は2023年度に15,354,766MWhで16位でした。最終エネルギー消費量は2022年度に204,226TJで21位、1人当たりでは105.85GJで22位と、中位に位置します。最終エネルギー消費量は2007年度の244,047TJから2022年度の204,226TJへ、電力需要量は2016年度の16,388,786MWhから2023年度の15,354,766MWhへと推移しています。",
+  "faq": [
+    {
+      "question": "栃木県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "栃木県の太陽光発電機のある住宅率は2023年で9%で、47都道府県中8位です。このページで取り上げた指標の中では、最も順位が高い項目です。"
+    },
+    {
+      "question": "栃木県の電力需要量は全国で何位？",
+      "answer": "栃木県の電力需要量は2023年度で15,354,766MWhで、47都道府県中16位です。2016年度は16,388,786MWhでした。"
+    },
+    {
+      "question": "栃木県の最終エネルギー消費量は全国で何位？",
+      "answer": "栃木県の最終エネルギー消費量は2022年度で204,226TJ、47都道府県中21位です。2007年度は244,047TJでした。1人当たりでは105.85GJで22位です。"
+    },
+    {
+      "question": "栃木県の部門別のエネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）の最終エネルギー消費量は、産業部門が58,196TJで22位、業務他部門が25,274.94TJで19位、家庭部門が23,349.4TJで21位です。家庭乗用車は18,993.69TJで15位です。"
+    }
+  ]
+}

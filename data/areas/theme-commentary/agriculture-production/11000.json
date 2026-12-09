@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "埼玉県の農業は、農家数が2019年に46,463戸で47都道府県中14位、基幹的農業従事者数（販売農家）が2014年に5.1万人で14位と、担い手の規模で上位に入ります。耕地面積も2024年度に72,700haで16位です。農業産出額は2024年に1,929億円で20位ですが、1975年の2,451億円と比べると低くなっています。農業就業者1人当たり農業産出額は2018年に300万円で31位で、1989年の186万円より高くなっています。",
+  "faq": [
+    {
+      "question": "埼玉県の農業産出額は全国で何位？",
+      "answer": "埼玉県の農業産出額は2024年に1,929億円で、47都道府県中20位です。1975年は2,451億円でした。"
+    },
+    {
+      "question": "埼玉県の農家数は全国で何位？",
+      "answer": "埼玉県の農家数は2019年に46,463戸で、47都道府県中14位です。1975年は132,430戸でした。"
+    },
+    {
+      "question": "埼玉県の耕地面積は全国で何位？",
+      "answer": "埼玉県の耕地面積は2024年度に72,700haで、47都道府県中16位です。1975年度は121,100haでした。"
+    },
+    {
+      "question": "埼玉県の生乳生産量は全国で何位？",
+      "answer": "埼玉県の年間生乳生産量は2025年（確報）に36,350tで、47都道府県中27位です。乳用牛の飼養頭数は2025年に5,810頭で25位、飼養戸数は2025年2月1日現在120戸で21位です。"
+    }
+  ]
+}

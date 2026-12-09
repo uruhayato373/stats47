@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "鳥取県のブロードバンド契約数（3.9〜4世代携帯電話アクセスを除く）は2024年度に35.1万契約で、47都道府県中47位と最も少ない水準です。2012年度は14.2万契約でした。携帯電話契約数は2023年度に人口千人あたり1,015.2契約で46位です。一方、携帯電話の所有数量は2014年に二人以上世帯千世帯あたり1,345台で4位、公衆電話設置台数は2024年度に人口千人あたり1.14個で7位でした。2025年の1世帯の年間支出は、インターネット接続料が3.7万円で15位、携帯電話通信料が11.5万円で18位です。",
+  "faq": [
+    {
+      "question": "鳥取県のブロードバンド契約数は全国で何位？",
+      "answer": "鳥取県のブロードバンド契約数（3.9〜4世代携帯電話アクセスを除く）は2024年度に35.1万契約で、47都道府県中47位です。2012年度は14.2万契約でした。"
+    },
+    {
+      "question": "鳥取県の携帯電話契約数は全国で何位？",
+      "answer": "2023年度の携帯電話契約数は人口千人あたり1,015.2契約で、47都道府県中46位です。2000年度は人口千人あたり414.7契約でした。"
+    },
+    {
+      "question": "鳥取県の携帯電話の所有数量は全国で何位？",
+      "answer": "2014年の携帯電話所有数量は二人以上世帯千世帯あたり1,345台で、47都道府県中4位です。1999年は1,044台でした。"
+    },
+    {
+      "question": "鳥取県のインターネット接続料や携帯電話通信料の支出は全国で何位？",
+      "answer": "2025年の1世帯の年間支出は、インターネット接続料が3.7万円で47都道府県中15位、携帯電話通信料が11.5万円で18位です。"
+    }
+  ]
+}

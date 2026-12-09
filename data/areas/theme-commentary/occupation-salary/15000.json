@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "新潟県の職業別年収で順位が高いのは、小中学校教員の706万円（2023年、44都道府県中11位）と大学准教授の839万円（47都道府県中15位）です。大学准教授は2020年の787万円から2023年は839万円でした。医師は1,488万円で19位で、2020年は1,489万円でした。一方、ソフトウェア作成者は457万円で40位、保育士は344万円で38位と、順位が低めの職業もあります。介護職員は346万円で32位です。",
+  "faq": [
+    {
+      "question": "新潟県の小中学校教員の年収は全国で何位？",
+      "answer": "2023年の新潟県の小中学校教員の年収は706万円で、44都道府県中11位です。2020年は354万円で、開きが大きいため、ここでは増減として扱っていません。"
+    },
+    {
+      "question": "新潟県の医師の年収は全国で何位？",
+      "answer": "2023年の新潟県の医師の年収は1,488万円で、47都道府県中19位です。2020年は1,489万円でした。"
+    },
+    {
+      "question": "新潟県のソフトウェア作成者の年収は全国で何位？",
+      "answer": "2023年の新潟県のソフトウェア作成者の年収は457万円で、47都道府県中40位です。2020年は403万円でした。"
+    },
+    {
+      "question": "新潟県の保育士や介護職員の年収は全国で何位？",
+      "answer": "2023年の新潟県の保育士の年収は344万円で47都道府県中38位、介護職員は346万円で32位です。2020年は保育士が323万円、介護職員が333万円でした。"
+    }
+  ]
+}

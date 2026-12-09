@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "高知県の安全では、火災死者が2023年に6人で、47都道府県中47位と最も少ない水準です。1975年は18人でした。高齢者事故は2024年に241人で44位と少なく、1986年の483人から減っています。交通事故発生件数は人口10万人あたり136.9件で41位、負傷者数は人口10万人あたり150人で41位と、いずれも少ない側です。一方、火災出火件数は人口10万人あたり42.9件で7位と上位に入ります。",
+  "faq": [
+    {
+      "question": "高知県の火災死者は全国で何位？",
+      "answer": "高知県の火災死者は2023年に6人で、47都道府県中47位と最も少ない順位です。1975年は18人でした。"
+    },
+    {
+      "question": "高知県の交通事故発生件数は全国で何位？",
+      "answer": "高知県の交通事故発生件数は2024年に人口10万人あたり136.9件で、47都道府県中41位です。1975年は504.3件でした。"
+    },
+    {
+      "question": "高知県の刑法犯認知件数と検挙率は全国で何位？",
+      "answer": "2023年の刑法犯認知件数は人口千人あたり4.77件で20位、検挙率は48.9%で同じく20位です。1975年は認知件数が11.44件、検挙率が72.4%でした。"
+    },
+    {
+      "question": "高知県の火災出火件数は全国で何位？",
+      "answer": "高知県の火災出火件数は2023年に人口10万人あたり42.9件で、47都道府県中7位です。1975年は58.8件でした。"
+    }
+  ]
+}

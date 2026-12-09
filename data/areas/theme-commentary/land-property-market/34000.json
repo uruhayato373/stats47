@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "広島県の住宅地の取引単価中央値（100〜300㎡未満）は2025年中に77,500円/m²で、47都道府県中12位でした。住民1人あたり固定資産税も2022年度で7.4万円と12位で、2010年度の6.9万円から並びを見ると増えています。住宅地の公示価格中央値（100〜300㎡未満）は2025年1月1日時点で65,600円/m²、14位です。民営家賃（3.3㎡あたり月額）は2024年に4,519円で16位となり、1975年の2,020円より高くなりました。住宅地の地価変動率は2024年に0.2%で16位です。",
+  "faq": [
+    {
+      "question": "広島県の住宅地の取引単価は全国で何位？",
+      "answer": "広島県の住宅地の取引単価中央値（100〜300㎡未満）は2025年中に77,500円/m²で、47都道府県中12位です。公示価格中央値は65,600円/m²で14位でした。"
+    },
+    {
+      "question": "広島県の住民1人あたり固定資産税は全国で何位？",
+      "answer": "広島県の住民1人あたり固定資産税は2022年度に7.4万円で、47都道府県中12位です。2010年度は6.9万円でした。"
+    },
+    {
+      "question": "広島県の民営家賃は全国で何位？",
+      "answer": "広島県の民営家賃（3.3㎡あたり月額）は2024年に4,519円で、47都道府県中16位です。1975年は2,020円でした。"
+    },
+    {
+      "question": "広島県の住宅地の地価変動率は全国で何位？",
+      "answer": "広島県の住宅地地価変動率は2024年に0.2%で、47都道府県中16位です。1976年は0.4%でした。工業地の標準価格変動率は2024年に1.7%で24位です。"
+    }
+  ]
+}

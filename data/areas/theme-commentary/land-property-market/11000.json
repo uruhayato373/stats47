@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "埼玉県の住宅地の取引価格標本数は2025年中に2,094件で、47都道府県中4位です。住宅地の取引単価中央値（100〜300㎡未満）は120,000円/m²で5位、2025年1月1日の公示価格中央値（100〜300㎡未満）は126,000円/m²で同じく5位でした。民営家賃（3.3㎡あたり月額）は2024年に5,837円で5位となり、1975年の2,030円から上がっています。一方、住民1人あたり固定資産税は2022年度に6.5万円で33位です。",
+  "faq": [
+    {
+      "question": "埼玉県の住宅地の取引単価は全国で何位？",
+      "answer": "2025年中の住宅地の取引単価中央値（100〜300㎡未満）は120,000円/m²で、47都道府県中5位です。2025年1月1日の公示価格中央値（100〜300㎡未満）は126,000円/m²で、こちらも5位です。"
+    },
+    {
+      "question": "埼玉県の住宅地の取引件数は全国で何位？",
+      "answer": "2025年中の住宅地の取引価格標本数は2,094件で、47都道府県中4位です。取引の件数が全国でも多い県の一つといえます。"
+    },
+    {
+      "question": "埼玉県の住宅地の地価変動率は全国で何位？",
+      "answer": "2024年の住宅地地価変動率は1.6%で、47都道府県中8位です。1976年は0%でした。工業地の標準価格変動率は2024年に2.8%で17位です。"
+    },
+    {
+      "question": "埼玉県の民営家賃や固定資産税は全国でどのくらい？",
+      "answer": "民営家賃（3.3㎡あたり月額）は2024年に5,837円で5位で、1975年は2,030円でした。住民1人あたり固定資産税は2022年度に6.5万円で33位です。2010年度は6.2万円でした。"
+    }
+  ]
+}

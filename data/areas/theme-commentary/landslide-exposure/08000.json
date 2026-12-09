@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "茨城県の土砂災害警戒区域数は2026年6月30日時点で4,084区域で、47都道府県中45位です。特別警戒区域数は3,596区域で43位でした。内訳では急傾斜地崩壊の警戒区域が2,237区域で45位、特別警戒区域が2,161区域で45位です。土石流の警戒区域は1,661区域で42位でした。一方、地滑りの特別警戒区域は0区域で、数の多い順で2位と記録されています。",
+  "faq": [
+    {
+      "question": "茨城県の土砂災害警戒区域数は全国で何位？",
+      "answer": "茨城県の土砂災害警戒区域数は2026年6月30日時点で4,084区域です。数の多い順に並べると47都道府県中45位で、全国では少ない側に位置します。"
+    },
+    {
+      "question": "茨城県の土砂災害特別警戒区域数は何区域？",
+      "answer": "2026年6月30日時点で3,596区域です。数の多い順では47都道府県中43位にあたります。"
+    },
+    {
+      "question": "茨城県の急傾斜地崩壊の警戒区域数は全国で何位？",
+      "answer": "急傾斜地崩壊の警戒区域は2,237区域で、47都道府県中45位です。特別警戒区域は2,161区域で、こちらも45位となっています。"
+    },
+    {
+      "question": "茨城県の土石流の警戒区域数は全国で何位？",
+      "answer": "土石流の警戒区域数は1,661区域で、47都道府県中42位です。特別警戒区域数は1,435区域で、38位となっています。"
+    }
+  ]
+}

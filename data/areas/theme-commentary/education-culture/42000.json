@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "長崎県の教育・文化で順位が目立つのは、演芸・演劇・舞踊鑑賞の行動者率（10歳以上）です。2021年は3.6%で、47都道府県中43位でした。教員1人当たり小学校児童数は2024年度に12.05人で34位です。1975年度の23.51人から減りました。一方、可住地100km²当たりの中学校数は10.85校で14位、高等学校数は4.74校で14位、小学校数は18.82校で15位と、学校数は上位に入っています。県内大学入学割合（同県出身入学者中）は2024年度に35.5%で17位です。",
+  "faq": [
+    {
+      "question": "長崎県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の長崎県の演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は3.6%で、47都道府県中43位でした。下位に位置しています。"
+    },
+    {
+      "question": "長崎県の中学校数や高等学校数は全国で何位？",
+      "answer": "2024年度の可住地100km²当たりの中学校数は10.85校で47都道府県中14位、高等学校数は4.74校で14位です。小学校数は18.82校で15位でした。"
+    },
+    {
+      "question": "長崎県の県内大学入学割合は全国で何位？",
+      "answer": "2024年度の県内大学入学割合（同県出身入学者中）は35.5%で、47都道府県中17位です。1980年度は19.7%でした。"
+    },
+    {
+      "question": "長崎県の教員1人当たり小学校児童数は全国で何位？",
+      "answer": "2024年度は12.05人で、47都道府県中34位です。1975年度の23.51人と比べると、最新の値は小さくなっています。"
+    }
+  ]
+}

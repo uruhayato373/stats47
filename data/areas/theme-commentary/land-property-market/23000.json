@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "愛知県は、住宅地の取引価格標本数が2025年中で3,122件あり、47都道府県中1位で最も多い県です。住民1人あたり固定資産税は2022年度で8.9万円と2位で、2010年度の8.1万円から変わっています。住宅地の取引単価中央値（100〜300㎡未満）は2025年中に110,000円/m²で6位、住宅地地価変動率は2024年に2.3%で6位でした。民営家賃（3.3㎡あたり月額）は2024年に5,229円で8位で、1975年は1,620円でした。",
+  "faq": [
+    {
+      "question": "愛知県の住宅地の取引件数は全国で何位？",
+      "answer": "愛知県の住宅地の取引価格標本数は2025年中で3,122件です。47都道府県中1位で、全国で最も多くなっています。"
+    },
+    {
+      "question": "愛知県の住民1人あたり固定資産税は全国で何位？",
+      "answer": "愛知県の住民1人あたり固定資産税は2022年度で8.9万円で、47都道府県中2位です。2010年度は8.1万円でした。"
+    },
+    {
+      "question": "愛知県の住宅地の地価変動率は全国で何位？",
+      "answer": "愛知県の住宅地地価変動率は2024年に2.3%で、47都道府県中6位です。1976年は1%でした。"
+    },
+    {
+      "question": "愛知県の民営家賃は全国で何位？",
+      "answer": "愛知県の民営家賃（3.3㎡あたり月額）は2024年に5,229円で、47都道府県中8位です。1975年は1,620円でした。"
+    }
+  ]
+}

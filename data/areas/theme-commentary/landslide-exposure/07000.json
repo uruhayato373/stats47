@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "07000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "福島県の土砂災害警戒区域のうち、地滑りの特別警戒区域数は0区域です。順位は47都道府県中2位ですが、区域数が多いという意味ではありません。土石流の特別警戒区域数は2,963区域で23位、警戒区域数は3,929区域で26位です。急傾斜地崩壊は警戒区域数が3,770区域で38位、特別警戒区域数が3,733区域で37位です。土砂災害警戒区域数全体は7,969区域で38位、特別警戒区域数は6,696区域で36位です(いずれも2026年6月30日時点)。",
+  "faq": [
+    {
+      "question": "福島県の土砂災害警戒区域数は全国で何位？",
+      "answer": "2026年6月30日時点で福島県の土砂災害警戒区域数は7,969区域で、47都道府県中38位です。全国では少ない側に位置します。"
+    },
+    {
+      "question": "福島県の土砂災害特別警戒区域数は全国で何位？",
+      "answer": "2026年6月30日時点で福島県の土砂災害特別警戒区域数は6,696区域で、47都道府県中36位です。全国では少ない側にあたります。"
+    },
+    {
+      "question": "福島県の土石流の特別警戒区域数は全国で何位？",
+      "answer": "2026年6月30日時点で福島県の土石流の特別警戒区域数は2,963区域で、47都道府県中23位です。土石流の警戒区域数は3,929区域で26位です。"
+    },
+    {
+      "question": "福島県の急傾斜地崩壊や地滑りの区域数は何位？",
+      "answer": "急傾斜地崩壊の警戒区域数は3,770区域で38位、特別警戒区域数は3,733区域で37位です。地滑りの警戒区域数は270区域で21位、特別警戒区域数は0区域で2位です。"
+    }
+  ]
+}

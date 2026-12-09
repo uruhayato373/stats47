@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "鹿児島県でとくに目立つのはテレワーク率で、2022年は7.6%と47都道府県中43位にあたり、全国で低い側です。一方、離職率は2022年に4.3%で6位、就業異動率は8.1%で9位、転職率は4.4%で10位と、人の動きを示す指標は上位に並びます。離職率は1977年の3.6%から2022年の4.3%になりました。有効求人倍率は2022年度に1.43倍で24位です。",
+  "faq": [
+    {
+      "question": "鹿児島県の離職率は全国で何位？",
+      "answer": "鹿児島県の2022年の離職率は4.3%で、47都道府県中6位(最も高い方から数えた順位)です。1977年は3.6%でした。"
+    },
+    {
+      "question": "鹿児島県のテレワーク率は全国で何位？",
+      "answer": "鹿児島県の2022年のテレワーク率は7.6%で、47都道府県中43位です。全国の中では低い側に入ります。"
+    },
+    {
+      "question": "鹿児島県の有効求人倍率は全国で何位？",
+      "answer": "鹿児島県の2022年度の有効求人倍率は1.43倍で、47都道府県中24位です。1975年度は0.23倍でした。"
+    },
+    {
+      "question": "鹿児島県の転職率は全国で何位？",
+      "answer": "鹿児島県の2022年の転職率は4.4%で、47都道府県中10位です。1977年は2.8%でした。"
+    }
+  ]
+}

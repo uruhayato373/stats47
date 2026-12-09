@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "広島県の市民参加と地域活動では、選挙の投票率が目立って低い位置にあります。市区町村長選挙投票率は2019年に39.99%で40都道府県中38位、都道府県議会議員選挙投票率は2019年に39.75%で41都道府県中36位です。一方、図書館の利用は上位で、図書館登録者数は2020年度に84.3万人で47都道府県中10位、図書館館外貸出冊数は2020年度に1,148万冊で12位です。ボランティア年間行動者率（10歳以上）は2021年に18.6%で30位でした。",
+  "faq": [
+    {
+      "question": "広島県の市区町村長選挙の投票率は全国で何位？",
+      "answer": "広島県の市区町村長選挙投票率は2019年に39.99%で、40都道府県中38位です。2007年は69.78%でした。"
+    },
+    {
+      "question": "広島県の図書館登録者数は全国で何位？",
+      "answer": "広島県の図書館登録者数は2020年度に84.3万人で、47都道府県中10位です。2007年度は129万人でした。"
+    },
+    {
+      "question": "広島県のボランティア年間行動者率は全国で何位？",
+      "answer": "広島県のボランティア年間行動者率（10歳以上）は2021年に18.6%で、47都道府県中30位です。2001年は31.9%でした。"
+    },
+    {
+      "question": "広島県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "広島県のまちづくり活動の年間行動者率（10歳以上）は2021年に9.3%で、47都道府県中24位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "徳島県は、趣味・娯楽の時間が全国の上位に入っています。2021年の男性有業者は54分で47都道府県中3位、女性有業者は34分で5位です。女性有業者の仕事時間は302分で9位と上位ですが、男性有業者の仕事時間は382分で34位です。睡眠時間は男性が477分で34位、女性が464分で36位で、いずれも中位より下です。男性の家事時間は1991年の13分から2021年の26分になりました。",
+  "faq": [
+    {
+      "question": "徳島県の男性有業者の趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の徳島県の男性有業者の趣味・娯楽時間は54分で、47都道府県中3位です。1981年は31分でした。女性有業者は34分で5位です。"
+    },
+    {
+      "question": "徳島県の睡眠時間は全国で何位？",
+      "answer": "2021年の徳島県の睡眠時間は、男性が477分で47都道府県中34位、女性が464分で36位です。1986年は男性が484分、女性が467分でした。"
+    },
+    {
+      "question": "徳島県の女性有業者の仕事時間は全国で何位？",
+      "answer": "2021年の徳島県の女性有業者の仕事時間は302分で、47都道府県中9位です。1981年は369分でした。男性有業者は382分で34位です。"
+    },
+    {
+      "question": "徳島県の家事時間は全国で何位？",
+      "answer": "2021年の徳島県の家事時間は、女性が151分で47都道府県中29位、男性が26分で26位です。男性は1991年の13分から26分になり、女性は1991年の160分から151分になりました。"
+    }
+  ]
+}

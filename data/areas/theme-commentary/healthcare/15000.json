@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "新潟県の医師数は人口10万人あたり212.8人（2022年）で、47都道府県中44位と下位です。1人当たり国民医療費は34.3万円（2022年度）で42位、一般病院数は人口10万人あたり4.7施設（2023年）で37位でした。一方、生活習慣病による死亡は日本人人口10万人あたり736.5人（2023年）で14位と、上位に入っています。医師数は1975年の106.5人から増えています。",
+  "faq": [
+    {
+      "question": "新潟県の医師数は全国で何位？",
+      "answer": "新潟県の医師数は人口10万人あたり212.8人（2022年）で、47都道府県中44位です。1975年は106.5人でした。"
+    },
+    {
+      "question": "新潟県の1人当たり国民医療費は全国で何位？",
+      "answer": "新潟県の1人当たり国民医療費は34.3万円（2022年度）で、47都道府県中42位です。1999年度は23.9万円でした。"
+    },
+    {
+      "question": "新潟県の生活習慣病による死亡は全国で何位？",
+      "answer": "新潟県の生活習慣病死亡は日本人人口10万人あたり736.5人（2023年）で、47都道府県中14位です。1975年は488.7人でした。"
+    },
+    {
+      "question": "新潟県の一般病院の病床数は全国で何位？",
+      "answer": "新潟県の一般病院病床数は人口10万人あたり979.4床（2023年）で、47都道府県中35位です。1975年は764.2床でした。"
+    }
+  ]
+}

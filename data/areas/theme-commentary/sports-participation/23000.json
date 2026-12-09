@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "愛知県は、小学5年男子の体力合計点が2025年度で51.7点と47都道府県中47位で最も低く、小学5年女子も52.56点で46位です。一方、小学校体育館設置箇所数は931箇所で3位、中学校体育館設置箇所数は406箇所で5位と上位です。スポーツ年間行動者率（10歳以上）は2021年に68.8%で4位ですが、1996年は77.4%でした。社会体育施設数は人口100万人当たり230.8施設で43位です。",
+  "faq": [
+    {
+      "question": "愛知県のスポーツ年間行動者率は全国で何位？",
+      "answer": "愛知県のスポーツ年間行動者率（10歳以上）は2021年に68.8%で、47都道府県中4位です。1996年は77.4%でした。"
+    },
+    {
+      "question": "愛知県の小学5年生の体力合計点は全国で何位？",
+      "answer": "2025年度の小学5年男子の体力合計点は51.7点で47都道府県中47位、最も低い順位です。小学5年女子は52.56点で46位です。"
+    },
+    {
+      "question": "愛知県の社会体育施設数は全国で何位？",
+      "answer": "愛知県の社会体育施設数は2021年に人口100万人当たり230.8施設で、47都道府県中43位です。1978年は102施設でした。"
+    },
+    {
+      "question": "愛知県の学校の体育館設置箇所数は全国で何位？",
+      "answer": "2024年10月1日現在、小学校の体育館設置箇所数は931箇所で47都道府県中3位、中学校は406箇所で5位です。"
+    }
+  ]
+}

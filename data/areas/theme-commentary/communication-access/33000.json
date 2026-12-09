@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "岡山県の通信環境で順位が低いのは、2025年の1世帯の年間支出です。携帯電話通信料は9.5万円で47都道府県中42位、インターネット接続料は3.2万円で39位と、いずれも低い方に入ります。一方、2014年の二人以上世帯千世帯あたりの携帯電話所有数量は1,291台で11位、パソコン所有数量は1,356台で13位でした。ブロードバンド契約数は2024年度に140万契約で18位で、2012年度の50.7万契約から増えています。",
+  "faq": [
+    {
+      "question": "岡山県の携帯電話通信料は全国で何位？",
+      "answer": "2025年の1世帯の年間支出は9.5万円で、47都道府県中42位です。大きい順で並べると下位に近い位置です。2000年は3.7万円でした。"
+    },
+    {
+      "question": "岡山県のインターネット接続料は全国で何位？",
+      "answer": "2025年の1世帯の年間支出は3.2万円で、47都道府県中39位です。2002年は9,035円でした。"
+    },
+    {
+      "question": "岡山県のブロードバンド契約数は全国で何位？",
+      "answer": "2024年度は140万契約で、47都道府県中18位です。2012年度は50.7万契約でした。3.9〜4世代携帯電話アクセスは含みません。"
+    },
+    {
+      "question": "岡山県の携帯電話所有数量は全国で何位？",
+      "answer": "2014年の二人以上世帯千世帯あたりの所有数量は1,291台で、47都道府県中11位です。1999年は1,140台でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "京都府の市民参加と地域活動では、まちづくり活動の年間行動者率（10歳以上）が2021年に5.5%で、47都道府県中43位と下位にあります。ボランティア年間行動者率（10歳以上）も2021年は16.6%で39位で、2001年の27.7%より低くなっています。一方、図書館館外貸出冊数は2020年度に1,171万冊で11位と上位です。選挙では、2019年の市区町村長選挙投票率が45.76%で40都道府県中34位、都道府県議会議員選挙投票率が40.03%で41都道府県中34位でした。",
+  "faq": [
+    {
+      "question": "京都府のボランティア年間行動者率は全国で何位？",
+      "answer": "2021年の京都府のボランティア年間行動者率（10歳以上）は16.6%で、47都道府県中39位です。2001年は27.7%でした。"
+    },
+    {
+      "question": "京都府のまちづくり活動の行動者率は全国で何位？",
+      "answer": "2021年の京都府のまちづくり活動の年間行動者率（10歳以上）は5.5%で、47都道府県中43位です。順位は下位にあたります。"
+    },
+    {
+      "question": "京都府の図書館の貸出冊数は全国で何位？",
+      "answer": "2020年度の京都府の図書館館外貸出冊数は1,171万冊で、47都道府県中11位です。2007年度は1,217万冊でした。"
+    },
+    {
+      "question": "京都府の選挙の投票率は全国で何位？",
+      "answer": "2019年の京都府の市区町村長選挙投票率は45.76%で、40都道府県中34位です。都道府県議会議員選挙投票率は40.03%で、41都道府県中34位です。"
+    }
+  ]
+}

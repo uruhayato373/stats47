@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "神奈川県の保育の需給では、保育所等利用申込者数（2025年4月1日現在）が18.3万人で47都道府県中3位、保育所等利用率が2020年に96.7%で6位と、上位が目立ちます。保育士の平均年収も2023年に417万円で6位です。一方、認定こども園数は0〜5歳人口10万人当たり69.5園（2024年）で45位、保育所等在所児数は保育士1人当たり6.42人（2020年）で42位です。",
+  "faq": [
+    {
+      "question": "神奈川県の保育所等利用申込者数は全国で何位？",
+      "answer": "神奈川県の保育所等利用申込者数は、2025年4月1日現在で18.3万人です。47都道府県中3位で、最も多い方から数えて上位に入ります。"
+    },
+    {
+      "question": "神奈川県の保育士の平均年収は全国で何位？",
+      "answer": "神奈川県の保育士の平均年収は2023年に417万円で、47都道府県中6位です。2020年は403万円でした。"
+    },
+    {
+      "question": "神奈川県の認定こども園数は全国で何位？",
+      "answer": "神奈川県の認定こども園数は、2024年に0〜5歳人口10万人当たり69.5園で、47都道府県中45位です。2015年は12.7園でした。"
+    },
+    {
+      "question": "神奈川県の保育士1人当たりの在所児数は何人？",
+      "answer": "神奈川県の保育所等在所児数は、2020年に保育士1人当たり6.42人で、47都道府県中42位です。2002年は5.09人でした。"
+    }
+  ]
+}

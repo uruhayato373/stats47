@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "静岡県は、一般病院数が人口10万人あたり3.9施設で47都道府県中44位と、最も少ない側にあります。看護師・准看護師数は人口10万人あたり870.8人で41位、一般病院病床数は人口10万人あたり845.9床で41位です。医師数も人口10万人あたり230.1人で39位と下位にあります。一方、病床利用率は74.2%で27位と中位です。医師数は1975年の90人から2022年の230.1人になりました。",
+  "faq": [
+    {
+      "question": "静岡県の医師数は全国で何位？",
+      "answer": "2022年の静岡県の医師数は人口10万人あたり230.1人で、47都道府県中39位です。1975年は人口10万人あたり90人でした。"
+    },
+    {
+      "question": "静岡県の一般病院数は全国で何位？",
+      "answer": "2023年の静岡県の一般病院数は人口10万人あたり3.9施設で、47都道府県中44位です。1975年は人口10万人あたり3.4施設でした。"
+    },
+    {
+      "question": "静岡県の1人当たり国民医療費は全国で何位？",
+      "answer": "2022年度の静岡県の1人当たり国民医療費は35.2万円で、47都道府県中36位です。1999年度は21.8万円でした。"
+    },
+    {
+      "question": "静岡県の病床利用率は全国で何位？",
+      "answer": "2023年の静岡県の病床利用率は74.2%で、47都道府県中27位です。1975年は70.5%でした。"
+    }
+  ]
+}

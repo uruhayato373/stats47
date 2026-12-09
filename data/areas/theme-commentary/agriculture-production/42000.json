@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "長崎県の農業で順位が最も高いのは、農業就業者1人当たり農業産出額の435万円(2018年)で、47都道府県中14位です。1989年の196万円から並べると、水準は上がっています。農業産出額は2024年に1,745億円で23位、乳用牛の飼養戸数は2025年2月1日現在で104戸の23位です。生乳生産量は2025年(確報)に38,447tで26位、耕地面積は2024年度に44,900haで30位です。耕地面積は1975年度の73,900haから減っています。",
+  "faq": [
+    {
+      "question": "長崎県の農業産出額は全国で何位？",
+      "answer": "長崎県の農業産出額は2024年に1,745億円で、47都道府県中23位です。最初の年である1975年は1,342億円でした。"
+    },
+    {
+      "question": "長崎県の農業就業者1人当たり農業産出額は全国で何位？",
+      "answer": "2018年の農業就業者1人当たり農業産出額は435万円で、47都道府県中14位です。1989年は196万円でした。"
+    },
+    {
+      "question": "長崎県の耕地面積は全国で何位で、どう変わった？",
+      "answer": "2024年度の耕地面積は44,900haで、47都道府県中30位です。1975年度の73,900haと比べると、面積は少なくなっています。"
+    },
+    {
+      "question": "長崎県の生乳生産量は全国で何位？",
+      "answer": "2025年(確報)の年間生乳生産量は38,447tで、47都道府県中26位です。乳用牛の飼養頭数は2025年に5,360頭で、同じく26位です。"
+    }
+  ]
+}

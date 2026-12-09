@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "埼玉県は菓子類の支出額が2025年に12.6万円で、47都道府県中1位と最も高い水準です。外食の支出額は28.3万円、食料費は130万円、消費支出総額は430万円で、いずれも2位です。パンの購入量も46,456gで2位でした。一方、牛肉の購入量は4,089gで35位にとどまります。エンゲル係数は30.3%で18位です。2007年は23.2%でした。",
+  "faq": [
+    {
+      "question": "埼玉県の菓子類の支出額は全国で何位？",
+      "answer": "埼玉県の菓子類の支出額は2025年に12.6万円で、47都道府県中1位です。最も高い水準にあります。2000年は8.9万円でした。"
+    },
+    {
+      "question": "埼玉県の外食の支出額は全国で何位？",
+      "answer": "埼玉県の外食の支出額は2025年に28.3万円で、47都道府県中2位です。2000年の24.1万円と比べて、最新の値のほうが高くなっています。"
+    },
+    {
+      "question": "埼玉県のエンゲル係数は全国で何位？",
+      "answer": "埼玉県のエンゲル係数は2025年に30.3%で、47都道府県中18位です。2007年は23.2%でした。順位は中ほどに位置しています。"
+    },
+    {
+      "question": "埼玉県の牛肉の購入量は全国で何位？",
+      "answer": "埼玉県の牛肉の購入量は2025年に4,089gで、47都道府県中35位です。2007年は6,951gで、最新の値のほうが少なくなっています。"
+    }
+  ]
+}

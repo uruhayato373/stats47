@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "山梨県の男性の家事時間は2021年に30分で、47都道府県中3位と最も上位に近い水準です。1991年の11分から30分へ伸びました。女性の睡眠時間は474分で8位に入り、1986年の465分から長くなっています。一方、男性有業者の趣味・娯楽時間は43分で34位と下位寄りです。1981年の22分からは増えています。女性の家事時間は149分で30位、1991年の170分より短くなりました。",
+  "faq": [
+    {
+      "question": "山梨県の男性の家事時間は全国で何位？",
+      "answer": "山梨県の男性の家事時間は2021年に30分で、47都道府県中3位です。1991年は11分でした。"
+    },
+    {
+      "question": "山梨県の女性の睡眠時間は全国で何位？",
+      "answer": "山梨県の女性の睡眠時間は2021年に474分で、47都道府県中8位です。1986年は465分でした。男性は480分で25位です。"
+    },
+    {
+      "question": "山梨県の有業者の趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の趣味・娯楽時間は、男性有業者が43分で34位、女性有業者が26分で30位です。1981年は男性22分、女性14分でした。"
+    },
+    {
+      "question": "山梨県の有業者の仕事時間は全国で何位？",
+      "answer": "2021年の仕事時間は、男性有業者が389分で47都道府県中24位、女性有業者が292分で20位です。1981年は男性443分、女性354分でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "広島県の地方財政は、実質公債費比率が2022年度に13.7%で47都道府県中7位（最も高い側から数えた順位）、将来負担比率が200.4%で13位、財政力指数が0.58で14位です。一方、人件費割合は19.48%で37位、歳出決算総額（人口1人当たり）は101万円で34位でした。実質公債費比率は2008年度の15.5%から2022年度は13.7%に、将来負担比率は2011年度の260.4%から200.4%になりました。",
+  "faq": [
+    {
+      "question": "広島県の財政力指数は全国で何位？",
+      "answer": "広島県の財政力指数は2022年度で0.58、47都道府県中14位です。1975年度は0.75でした。"
+    },
+    {
+      "question": "広島県の実質公債費比率は全国で何位？",
+      "answer": "広島県の実質公債費比率は2022年度で13.7%、47都道府県中7位です。最初の年の2008年度は15.5%でした。"
+    },
+    {
+      "question": "広島県の将来負担比率は全国で何位？",
+      "answer": "広島県の将来負担比率は2022年度で200.4%、47都道府県中13位です。2011年度は260.4%でした。"
+    },
+    {
+      "question": "広島県の人口1人当たりの歳出決算総額は全国で何位？",
+      "answer": "広島県の人口1人当たりの歳出決算総額は2022年度で101万円、47都道府県中34位です。1975年度は23.1万円でした。"
+    }
+  ]
+}

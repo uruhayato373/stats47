@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "奈良県の保育所等数は、0～5歳人口10万人あたり404.8所(2020年)で、47都道府県中47位、つまり最も少ない水準です。1975年は148.4所でした。育児をしている人の就業率も82.2%(2022年)で45位と低い側にあります。一方、保育所等在所児数は保育士1人あたり9.29人(2020年)で14位、保育士の平均年収は384万円(2023年)で17位です。保育士の平均年収は2020年の361万円から384万円になりました。",
+  "faq": [
+    {
+      "question": "奈良県の保育所等数は全国で何位？",
+      "answer": "奈良県の保育所等数は、0～5歳人口10万人あたり404.8所(2020年)で、47都道府県中47位です。最も少ない順位にあたります。1975年は148.4所でした。"
+    },
+    {
+      "question": "奈良県の保育士の平均年収は全国で何位？",
+      "answer": "奈良県の保育士の平均年収は384万円(2023年)で、47都道府県中17位です。2020年は361万円でした。"
+    },
+    {
+      "question": "奈良県の育児をしている人の就業率は全国で何位？",
+      "answer": "奈良県の育児をしている人の就業率は82.2%(2022年)で、47都道府県中45位です。順位は低い側にあたります。"
+    },
+    {
+      "question": "奈良県の保育所等利用申込者数はどのくらい？",
+      "answer": "奈良県の保育所等利用申込者数は、2025年4月1日現在で2.7万人です。47都道府県中30位となっています。"
+    }
+  ]
+}

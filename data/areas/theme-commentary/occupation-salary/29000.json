@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "奈良県の職業別年収では、介護職員が2023年に396万円で47都道府県中7位と上位です。大学准教授も849万円で10位に入っています。一方、ソフトウェア作成者は408万円で46位と、下位に位置します。2020年は486万円で、2023年は408万円でした。医師は1,292万円で39位、看護師は520万円で19位です。",
+  "faq": [
+    {
+      "question": "奈良県の介護職員の年収は全国で何位？",
+      "answer": "奈良県の介護職員の年収は2023年で396万円、47都道府県中7位です。2020年は380万円でした。"
+    },
+    {
+      "question": "奈良県のソフトウェア作成者の年収は全国で何位？",
+      "answer": "奈良県のソフトウェア作成者の年収は2023年で408万円、47都道府県中46位です。2020年は486万円でした。"
+    },
+    {
+      "question": "奈良県の看護師の年収は全国で何位？",
+      "answer": "奈良県の看護師の年収は2023年で520万円、47都道府県中19位です。2020年は504万円でした。"
+    },
+    {
+      "question": "奈良県の大学准教授の年収は全国で何位？",
+      "answer": "奈良県の大学准教授の年収は2023年で849万円、47都道府県中10位です。2020年は877万円でした。"
+    }
+  ]
+}

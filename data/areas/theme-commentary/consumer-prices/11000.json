@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "埼玉県の物価を全国を100とした指数で見ると、2025年の住居は104.5で47都道府県中4位と上位です。総合は100.2で7位、家賃除く総合は100で15位でした。一方、光熱・水道は98.2で38位、食料は98.1で35位と、全国平均を下回り順位も下位です。食料は2013年の101.5から2025年は98.1へ下がり、住居は2013年の103.4から104.5へ上がっています。",
+  "faq": [
+    {
+      "question": "埼玉県の物価（総合）は全国で何位？",
+      "answer": "2025年の埼玉県の総合は100.2（全国=100）で、47都道府県中7位です。順位は最も高い県から数えたもので、2013年は101.4でした。"
+    },
+    {
+      "question": "埼玉県の住居の物価は全国で何位？",
+      "answer": "2025年の埼玉県の住居は104.5（全国=100）で、47都道府県中4位です。2013年の103.4から2025年は104.5になりました。"
+    },
+    {
+      "question": "埼玉県の食料の物価は全国で何位？",
+      "answer": "2025年の埼玉県の食料は98.1（全国=100）で、47都道府県中35位です。2013年は101.5で、2025年は全国平均を下回っています。"
+    },
+    {
+      "question": "埼玉県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の埼玉県の光熱・水道は98.2（全国=100）で、47都道府県中38位です。2013年の96.2から2025年は98.2になりました。"
+    }
+  ]
+}

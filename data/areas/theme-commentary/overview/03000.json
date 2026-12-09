@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "average-relative-humidity",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "cleaning-shop-count-per-100k",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "chinese-noodles-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "gas-station-count-per-100km",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "healthy-life-expectancy-female",
+      "yearCode": "2022年"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "population-density-per-km2-total-area",
+      "yearCode": "2024年"
+    }
+  ],
+  "summary": "岩手県は、2024年の年平均相対湿度が77%で47都道府県中最も高い県です。2023年度の人口10万人当たりクリーニング業数は102所で2位、2025年の県庁所在市の中華麺への支出は6,340円で3位でした。一方、2022年の女性の健康寿命は74.28年で最も短く47位、2023年度の道路実延長100km当たり給油所数は1.4箇所で最も少ない47位です。2024年の総面積1km2当たり人口密度は75人で、46位でした。",
+  "faq": [
+    {
+      "question": "岩手県の年平均相対湿度は全国で何位？",
+      "answer": "岩手県の2024年の年平均相対湿度は77%で、47都道府県中1位です。全国で最も高い値になっています。"
+    },
+    {
+      "question": "岩手県の女性の健康寿命は全国で何位？",
+      "answer": "岩手県の2022年の女性の健康寿命は74.28年で、47都道府県中47位です。全国で最も短い値になっています。"
+    },
+    {
+      "question": "岩手県の乳用牛の飼養頭数は全国で何位？",
+      "answer": "岩手県の2025年の乳用牛飼養頭数(乳用牛・めすの飼養頭数合計)は37,600頭で、47都道府県中4位です。"
+    },
+    {
+      "question": "岩手県の人口密度は全国で何位？",
+      "answer": "岩手県の2024年の総面積1km2当たり人口密度は75人で、47都道府県中46位です。全国で2番目に少ない水準です。"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大阪府は、生活保護を受ける母子世帯数が2023年度に9,445世帯で全国1位、児童扶養手当受給者数も2023年度に6.8万人で全国1位です。母子世帯数は2020年に4.9万世帯で全国2位、父子世帯数は4,504世帯で全国3位でした。一方、母子世帯の母の就業割合（労働状態不詳を除く）は2020年に84.5%で、47都道府県中47位、つまり最も低い水準です。母子世帯数は1980年の3.6万世帯から増えています。",
+  "faq": [
+    {
+      "question": "大阪府の生活保護を受ける母子世帯数は全国で何位？",
+      "answer": "2023年度（年度平均）は9,445世帯で、47都道府県中1位、全国で最も多い数です。1975年度は5,431世帯でした。"
+    },
+    {
+      "question": "大阪府の母子世帯の母の就業割合は全国で何位？",
+      "answer": "2020年の就業割合（労働状態不詳を除く）は84.5%で、47都道府県中47位です。全国で最も低い値となっています。"
+    },
+    {
+      "question": "大阪府の母子世帯数と父子世帯数は全国で何位？",
+      "answer": "2020年の母子世帯数は4.9万世帯で全国2位、父子世帯数は4,504世帯で全国3位です。1980年は母子世帯が3.6万世帯、父子世帯が7,776世帯でした。"
+    },
+    {
+      "question": "大阪府の児童扶養手当の受給者数は全国で何位？",
+      "answer": "2023年度末の受給者数は6.8万人で、47都道府県中1位、全国で最も多い数です。1975年度は1.7万人でした。"
+    }
+  ]
+}

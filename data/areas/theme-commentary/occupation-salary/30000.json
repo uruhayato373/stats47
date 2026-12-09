@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "和歌山県の職業別年収で順位が最も高いのは保育士で、2023年は450万円、47都道府県中4位です。2020年の321万円から上がりました。看護師は531万円で12位、ソフトウェア作成者は549万円で同じく12位です。一方、医師は1,186万円で44位、大学准教授は755万円で43位と下位にあります。医師は2020年の1,573万円、大学准教授は2020年の1,028万円からそれぞれ下がりました。",
+  "faq": [
+    {
+      "question": "和歌山県の保育士の年収は全国で何位？",
+      "answer": "和歌山県の保育士の年収は2023年に450万円で、47都道府県中4位です。2020年は321万円でした。調べた職業の中で最も順位が高くなっています。"
+    },
+    {
+      "question": "和歌山県の医師の年収は全国で何位？",
+      "answer": "和歌山県の医師の年収は2023年に1,186万円で、47都道府県中44位です。2020年の1,573万円と比べると、金額は下がっています。"
+    },
+    {
+      "question": "和歌山県の看護師の年収はいくら？",
+      "answer": "和歌山県の看護師の年収は2023年に531万円で、47都道府県中12位です。2020年は496万円でした。ソフトウェア作成者も同じ12位です。"
+    },
+    {
+      "question": "和歌山県の大学准教授の年収は全国で何位？",
+      "answer": "和歌山県の大学准教授の年収は2023年に755万円で、47都道府県中43位です。2020年は1,028万円でした。大学教授は910万円で33位です。"
+    }
+  ]
+}

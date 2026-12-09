@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "茨城県はバス事業者が2013年度に352社で、47都道府県中2位です。ガソリン消費量（県庁所在市・二人以上世帯の年間値）は2025年に647.49lで3位、自動車等関係費は51.2万円で4位と上位です。二人以上世帯千世帯当たりの自動車所有数量は2014年に1,948台で7位で、1979年の904台から増えました。自家用車通勤・通学者数も2020年に93.2万人で7位です。一方、鉄道・電車の通勤・通学者数は8万人で14位です。",
+  "faq": [
+    {
+      "question": "茨城県の自動車所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯当たりの自動車所有数量は、2014年に1,948台で47都道府県中7位です。1979年は904台でした。"
+    },
+    {
+      "question": "茨城県のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市・二人以上世帯の年間ガソリン消費量は、2025年に647.49lで47都道府県中3位です。2007年は749.97lでした。"
+    },
+    {
+      "question": "茨城県の自家用車で通勤・通学する人は何人で何位？",
+      "answer": "2020年の自家用車通勤・通学者数は93.2万人で、47都道府県中7位です。2010年は90.6万人でした。"
+    },
+    {
+      "question": "茨城県の鉄道や乗合バスの通勤・通学者数は全国で何位？",
+      "answer": "2020年の鉄道・電車の通勤・通学者数は8万人で14位、乗合バスは1.4万人で21位です。2010年は鉄道・電車が8.3万人、乗合バスが1.7万人でした。"
+    }
+  ]
+}

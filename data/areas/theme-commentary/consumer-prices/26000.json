@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "京都府の物価を全国平均を100とした指数で見ると、2025年の総合は101.1で47都道府県中4位です。家賃を除く総合は101で5位、住居は102.2で同じく5位と、上位に並びます。住居は2013年の96.8から2025年の102.2になりました。一方、光熱・水道は96.1で42位と下位です。食料は101.1で16位です。",
+  "faq": [
+    {
+      "question": "京都府の物価（総合）は全国で何位？",
+      "answer": "2025年の京都府の総合は全国平均を100として101.1で、47都道府県中4位です。2013年は100.7でした。"
+    },
+    {
+      "question": "京都府の住居の物価は全国で何位？",
+      "answer": "2025年の京都府の住居は全国平均を100として102.2で、47都道府県中5位です。2013年の96.8から2025年の102.2になりました。"
+    },
+    {
+      "question": "京都府の光熱・水道の物価は高い？低い？",
+      "answer": "2025年の京都府の光熱・水道は全国平均を100として96.1で、47都道府県中42位と下位です。2013年は98.7でした。"
+    },
+    {
+      "question": "京都府の食料の物価は全国で何位？",
+      "answer": "2025年の京都府の食料は全国平均を100として101.1で、47都道府県中16位です。2013年は100.5でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "広島県の人材流動性・雇用環境では、2022年度の有効求人倍率が1.61倍で47都道府県中8位と高い水準です。2022年の就業異動率は8.1%で9位、2022年のテレワーク率は14.7%で12位です。月間平均実労働時間（男性）は2024年に177時間で11位と、労働時間が長い側に入ります。2020年の失業率は3.4%で37位、2020年は男性の労働時間が180時間でした。有効求人倍率は1975年度の0.67倍から2022年度の1.61倍になりました。",
+  "faq": [
+    {
+      "question": "広島県の有効求人倍率は全国で何位？",
+      "answer": "広島県の2022年度の有効求人倍率は1.61倍で、47都道府県中8位です。全国の中で高い側にあたります。1975年度は0.67倍でした。"
+    },
+    {
+      "question": "広島県のテレワーク率は全国で何位？",
+      "answer": "広島県の2022年のテレワーク率は14.7%で、47都道府県中12位です。全国の中で高い側にあたります。"
+    },
+    {
+      "question": "広島県の失業率は全国で何位？",
+      "answer": "広島県の2020年の失業率は3.4%で、47都道府県中37位です。順位は失業率が高い県から数えたもので、全国の中では低い側にあたります。1975年は2%でした。"
+    },
+    {
+      "question": "広島県の離職率と転職率は全国で何位？",
+      "answer": "広島県の2022年の離職率は3.8%で47都道府県中18位、転職率は4.1%で19位です。1977年は離職率が3.9%、転職率が2.9%でした。"
+    }
+  ]
+}

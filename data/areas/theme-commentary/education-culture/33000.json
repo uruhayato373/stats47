@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "岡山県の教育・文化で順位が高いのは、県内大学入学割合です。同県出身の入学者のうち県内の大学に入学した人は2024年度に41.2%で、47都道府県中13位でした。1980年度は25.3%でした。人口100万人当たりの図書館数は2021年に37.3館、公民館数は210館で、どちらも16位です。図書館数は1975年の12.1館から増えましたが、公民館数は217.7館から210館になりました。一方、演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は2021年に4.3%で、32位でした。",
+  "faq": [
+    {
+      "question": "岡山県の図書館数は全国で何位？",
+      "answer": "人口100万人当たりの図書館数は2021年に37.3館で、47都道府県中16位です。1975年は12.1館でした。公民館数は人口100万人当たり210館で、同じく16位です。"
+    },
+    {
+      "question": "岡山県の県内大学入学割合は全国で何位？",
+      "answer": "同県出身の大学入学者のうち県内の大学に入学した割合は、2024年度に41.2%で、47都道府県中13位でした。1980年度の25.3%と比べると、最新の値のほうが高くなっています。"
+    },
+    {
+      "question": "岡山県の小学校・中学校・高等学校の数は全国で何位？",
+      "answer": "可住地100km²当たりの学校数は2024年度に、小学校が16.65校で23位、中学校が7.22校で26位、高等学校が3.9校で21位です。1975年度は小学校22.78校、中学校8.8校、高等学校4.95校でした。"
+    },
+    {
+      "question": "岡山県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "10歳以上の演芸・演劇・舞踊鑑賞の行動者率は2021年に4.3%で、47都道府県中32位でした。"
+    }
+  ]
+}

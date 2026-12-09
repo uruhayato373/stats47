@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019年"
+    },
+    {
+      "rankingKey": "annual-income-per-household",
+      "yearCode": "2019年"
+    },
+    {
+      "rankingKey": "total-population",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "minimum-wage-by-region",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "cleaning-shop-count-per-100k",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022年度"
+    },
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021年"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023年"
+    }
+  ],
+  "summary": "神奈川県は、2019年の金融負債残高（二人以上の世帯・1世帯当たり）が930.4万円で47都道府県中1位、年間収入（1世帯当たり）も622.0万円で1位です。人口（総数）は2025年に919.4万人で2位、2024年度の地域別最低賃金は1,162円で2位でした。一方、2022年度の有効求人倍率は0.88倍で最も低い47位、2021年の図書館数は人口100万人当たり9.2館で最も少ない47位です。持ち家住宅の延べ面積は1住宅当たり97.9m²で46位でした。",
+  "faq": [
+    {
+      "question": "神奈川県の年間収入は全国で何位？",
+      "answer": "神奈川県の1世帯当たりの年間収入は2019年に622.0万円で、47都道府県中1位です。同じ年の金融負債残高（二人以上の世帯・1世帯当たり）も930.4万円で1位でした。"
+    },
+    {
+      "question": "神奈川県の地域別最低賃金は全国で何位？",
+      "answer": "神奈川県の地域別最低賃金は2024年度に1,162円で、47都道府県中2位です。全国で2番目に高い水準にあたります。"
+    },
+    {
+      "question": "神奈川県の有効求人倍率は全国で何位？",
+      "answer": "神奈川県の有効求人倍率は2022年度に0.88倍で、47都道府県中47位です。全国で最も低い値でした。"
+    },
+    {
+      "question": "神奈川県の図書館数は全国で何位？",
+      "answer": "神奈川県の図書館数は2021年に人口100万人当たり9.2館で、47都道府県中47位です。全国で最も少ない値でした。"
+    }
+  ]
+}

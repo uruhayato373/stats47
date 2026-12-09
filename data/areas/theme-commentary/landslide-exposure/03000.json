@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "岩手県の土砂災害関連では、地滑りの特別警戒区域数が0区域で、47都道府県中2位（大きい順）です。土石流の特別警戒区域数は6,316区域で4位、土石流の警戒区域数は7,237区域で6位と、土石流に関する区域が上位に並びます。土砂災害特別警戒区域数は1.6万区域で15位、土砂災害警戒区域数は1.7万区域で18位です。いずれも2026年6月30日時点の値です。",
+  "faq": [
+    {
+      "question": "岩手県の土石流の特別警戒区域数は全国で何位？",
+      "answer": "岩手県の土石流の特別警戒区域数は6,316区域で、47都道府県中4位です。順位は大きい順で、全国で上位に入ります。値は2026年6月30日時点です。"
+    },
+    {
+      "question": "岩手県の土砂災害警戒区域数は全国で何位？",
+      "answer": "岩手県の土砂災害警戒区域数は1.7万区域で、47都道府県中18位です。土砂災害特別警戒区域数は1.6万区域で15位です。値は2026年6月30日時点です。"
+    },
+    {
+      "question": "岩手県の土石流の警戒区域数はどのくらい？",
+      "answer": "岩手県の土石流の警戒区域数は7,237区域で、47都道府県中6位です。2026年6月30日時点の値で、順位は大きい順です。"
+    },
+    {
+      "question": "岩手県の急傾斜地崩壊の警戒区域数は全国で何位？",
+      "answer": "岩手県の急傾斜地崩壊の警戒区域数は9,754区域で、47都道府県中22位です。特別警戒区域数は9,640区域で、こちらも22位です。値は2026年6月30日時点です。"
+    }
+  ]
+}

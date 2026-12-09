@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-government-digital",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "prefectural-dx-online-procedure-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-dx-online-procedure-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-eltax-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-recruitment-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "青森県の自治体DXでは、オンライン化済手続数が17手続で47都道府県中2位、eLTAX申請利用率（2022年度）が88.5%で2位と、上位に入る指標があります。手続オンライン化率（2023年4月1日調査時点）は89.47%で10位です。一方、採用試験申請利用率（2022年度）は80.3%で43位にとどまります。環境性能割申告のオンライン利用率（2023年度）は27.34%で12位です。",
+  "faq": [
+    {
+      "question": "青森県の手続オンライン化率は全国で何位？",
+      "answer": "青森県の手続オンライン化率は、2023年4月1日調査時点で89.47%です。47都道府県中10位で、上位に入っています。"
+    },
+    {
+      "question": "青森県のeLTAX申請利用率は全国で何位？",
+      "answer": "青森県のeLTAX申請利用率（2022年度）は88.5%で、47都道府県中2位です。全国で最も高い水準の県の一つです。"
+    },
+    {
+      "question": "青森県の採用試験申請利用率は全国で何位？",
+      "answer": "青森県の採用試験申請利用率（2022年度）は80.3%で、47都道府県中43位です。順位としては低い側にあたります。"
+    },
+    {
+      "question": "青森県の環境性能割申告のオンライン利用率は全国で何位？",
+      "answer": "青森県の環境性能割申告のオンライン利用率（2023年度）は27.34%で、47都道府県中12位です。オンライン申請件数は9,367件で30位です。"
+    }
+  ]
+}

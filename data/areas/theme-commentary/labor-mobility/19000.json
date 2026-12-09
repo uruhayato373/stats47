@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "山梨県の離職率は2022年に3.3%で、47都道府県中42位と低い側にあります。1977年は2.4%でした。転職率も2022年は3.6%で39位です。1977年の2.1%と並べると、いずれも最新値のほうが高くなっています。男性の月間平均実労働時間は2024年に177時間で11位と上位です。有効求人倍率は2022年度に1.39倍で27位、1975年度は0.89倍でした。",
+  "faq": [
+    {
+      "question": "山梨県の離職率は全国で何位？",
+      "answer": "山梨県の離職率は2022年に3.3%で、47都道府県中42位です。全国の中では低い側に位置します。1977年は2.4%でした。"
+    },
+    {
+      "question": "山梨県の転職率は全国で何位？",
+      "answer": "山梨県の転職率は2022年に3.6%で、47都道府県中39位です。1977年は2.1%で、最新の値のほうが高くなっています。"
+    },
+    {
+      "question": "山梨県の男性の労働時間は全国で何位？",
+      "answer": "山梨県の男性の月間平均実労働時間は2024年に177時間で、47都道府県中11位です。2020年は179時間でした。"
+    },
+    {
+      "question": "山梨県の有効求人倍率は全国で何位？",
+      "answer": "山梨県の有効求人倍率は2022年度に1.39倍で、47都道府県中27位です。1975年度は0.89倍でした。"
+    }
+  ]
+}

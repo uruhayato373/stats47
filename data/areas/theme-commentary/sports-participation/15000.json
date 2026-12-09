@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "新潟県のスポーツ施設と利用では、施設の充実と行動の面で差が出ています。人口100万人当たりの社会体育施設数は2021年に647.7施設で、47都道府県中9位です。小学5年の体力合計点は男子が54.95点で6位、女子が56.29点で7位と上位です。一方、スポーツ年間行動者率（10歳以上）は2021年に59%で43位でした。1996年は69.2%でした。男性の歩数（20〜64歳・年齢調整）も7,677歩/日で43位です。",
+  "faq": [
+    {
+      "question": "新潟県のスポーツ年間行動者率は全国で何位？",
+      "answer": "2021年の新潟県のスポーツ年間行動者率（10歳以上）は59%で、47都道府県中43位です。1996年は69.2%でした。"
+    },
+    {
+      "question": "新潟県の社会体育施設数は全国で何位？",
+      "answer": "人口100万人当たりの社会体育施設数は2021年に647.7施設で、47都道府県中9位です。1978年は202.2施設でした。"
+    },
+    {
+      "question": "新潟県の小学5年生の体力は全国でどのくらい？",
+      "answer": "2025年度の小学5年の体力合計点は、男子が54.95点で47都道府県中6位、女子が56.29点で7位です。"
+    },
+    {
+      "question": "新潟県の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の20〜64歳（年齢調整）の歩数は、男性が7,677歩/日で47都道府県中43位、女性が7,047歩/日で19位です。"
+    }
+  ]
+}

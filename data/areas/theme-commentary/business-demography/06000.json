@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "山形県の廃業率（雇用保険適用事業所）は2024年度に4%で、47都道府県中10位と高い側にあります。2022年度は3.1%でした。開業率は2024年度に2.6%で42位と低い側にあり、2022年度は2.5%でした。年度内の消滅事業所数は2024年度に797所で33位、2022年度は616所でした。年度内の新規成立事業所数は2024年度に517所で39位、2022年度は492所でした。",
+  "faq": [
+    {
+      "question": "山形県の廃業率は全国で何位？",
+      "answer": "山形県の廃業率（雇用保険適用事業所）は2024年度に4%で、47都道府県中10位です。大きい順の10位にあたり、全国の中でも高い側です。2022年度は3.1%でした。"
+    },
+    {
+      "question": "山形県の開業率は全国で何位？",
+      "answer": "山形県の開業率（雇用保険適用事業所）は2024年度に2.6%で、47都道府県中42位です。全国の中では低い側です。2022年度は2.5%でした。"
+    },
+    {
+      "question": "山形県の新規成立事業所数と消滅事業所数はどのくらい？",
+      "answer": "2024年度の年度内の新規成立事業所数は517所で39位、消滅事業所数は797所で33位です。2022年度は新規成立が492所、消滅が616所でした。"
+    },
+    {
+      "question": "山形県の企業数や従業者数は全国で何位？",
+      "answer": "2021年の山形県の会社・個人経営の企業総数は3.5万企業等で30位、従業者総数は30.4万人で33位です。常用雇用者0〜4人の企業数は2.7万企業等で30位、その従業者数は6.4万人で29位です。"
+    }
+  ]
+}

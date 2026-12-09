@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "千葉県のスポーツ施設と利用では、体育館の数と運動の実施状況が上位に並びます。小学校体育館設置箇所数は732箇所で47都道府県中6位、中学校体育館設置箇所数は366箇所で7位です。スポーツ年間行動者率（10歳以上）は2021年に67.4%で5位でしたが、1996年は78.1%でした。一方、社会体育施設数は人口100万人当たり240.6施設で41位にとどまり、1978年は75.6施設でした。小学5年の体力合計点は男子52.92点で31位、女子54.16点で24位です。",
+  "faq": [
+    {
+      "question": "千葉県のスポーツ年間行動者率は全国で何位？",
+      "answer": "千葉県のスポーツ年間行動者率（10歳以上）は2021年に67.4%で、47都道府県中5位です。最初の年の1996年は78.1%でした。"
+    },
+    {
+      "question": "千葉県の社会体育施設数は全国で何位？",
+      "answer": "千葉県の社会体育施設数は、2021年に人口100万人当たり240.6施設で、47都道府県中41位です。1978年は75.6施設でした。"
+    },
+    {
+      "question": "千葉県の20〜64歳の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の年齢調整した歩数は、男性が1日8,843歩で11位、女性が1日7,452歩で9位です。いずれも47都道府県中の順位です。"
+    },
+    {
+      "question": "千葉県の小学校と中学校の体育館設置箇所数は全国で何位？",
+      "answer": "2024年10月1日現在、小学校体育館設置箇所数は732箇所で47都道府県中6位、中学校体育館設置箇所数は366箇所で7位です。"
+    }
+  ]
+}

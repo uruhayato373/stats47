@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "長崎県のまちづくり活動の年間行動者率（10歳以上）は2021年に11%で、47都道府県中11位です。ボランティア年間行動者率（10歳以上）も2021年に21%で14位と、上位に入っています。ただしボランティアは2001年の30.4%から下がりました。都道府県議会議員選挙投票率は2019年に48.02%で、41都道府県中15位です。一方、図書館登録者数は2020年度に28.8万人で32位、図書館蔵書数は2021年に567万冊で29位です。",
+  "faq": [
+    {
+      "question": "長崎県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "長崎県のまちづくり活動の年間行動者率（10歳以上）は2021年に11%で、47都道府県中11位です。大きい順で上位に入っています。"
+    },
+    {
+      "question": "長崎県のボランティア行動者率は全国で何位？",
+      "answer": "長崎県のボランティア年間行動者率（10歳以上）は2021年に21%で、47都道府県中14位です。2001年は30.4%でした。"
+    },
+    {
+      "question": "長崎県の選挙の投票率は全国で何位？",
+      "answer": "2019年の都道府県議会議員選挙投票率は48.02%で、41都道府県中15位です。市区町村長選挙投票率は48.82%で、40都道府県中29位です。"
+    },
+    {
+      "question": "長崎県の図書館の利用状況は全国でどのくらい？",
+      "answer": "図書館館外貸出冊数は2020年度に634万冊で24位です。図書館蔵書数は2021年に567万冊で29位、図書館登録者数は2020年度に28.8万人で32位です。"
+    }
+  ]
+}

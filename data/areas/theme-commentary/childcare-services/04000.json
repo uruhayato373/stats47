@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮城県は、保育所等在所児数が保育士1人当たり6.26人で47都道府県中45位と、最も多い側に近い位置にあります。一方、保育所等利用率（在所児数／定員数）は96.3%で7位と高めです。保育士の平均年収は2023年に392万円で12位で、2020年の343万円から続けて示されています。保育所等数は0～5歳人口10万人当たり506.2所で35位、育児をしている人の就業率は2022年に84%で36位です。",
+  "faq": [
+    {
+      "question": "宮城県の保育士1人当たりの在所児数は全国で何位？",
+      "answer": "2020年の宮城県は保育士1人当たり6.26人で、47都道府県中45位です。2002年は5.76人でした。順位は、人数が多い順に並べたものです。"
+    },
+    {
+      "question": "宮城県の保育所等利用率は全国で何位？",
+      "answer": "2020年の宮城県の保育所等利用率（在所児数／定員数）は96.3%で、47都道府県中7位です。1975年は94.8%でした。"
+    },
+    {
+      "question": "宮城県の保育士の平均年収は全国で何位？",
+      "answer": "2023年の宮城県の保育士の平均年収は392万円で、47都道府県中12位です。2020年は343万円でした。"
+    },
+    {
+      "question": "宮城県の保育所等数は全国で何位？",
+      "answer": "2020年の宮城県の保育所等数は、0～5歳人口10万人当たり506.2所で、47都道府県中35位です。1975年は99.4所でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "広島県の土砂災害警戒区域数は2026年6月30日時点で4.8万区域で、47都道府県中1位です。土砂災害特別警戒区域数も4.5万区域で1位となっています。種類別では、土石流の警戒区域数が1.7万区域、特別警戒区域数が1.5万区域でいずれも1位です。急傾斜地崩壊は警戒区域数が3.1万区域、特別警戒区域数が3万区域で、どちらも2位です。",
+  "faq": [
+    {
+      "question": "広島県の土砂災害警戒区域数は全国で何位？",
+      "answer": "広島県の土砂災害警戒区域数は2026年6月30日時点で4.8万区域で、47都道府県中1位です。全国で最も多い県となっています。"
+    },
+    {
+      "question": "広島県の土砂災害特別警戒区域数は全国で何位？",
+      "answer": "広島県の土砂災害特別警戒区域数は2026年6月30日時点で4.5万区域で、47都道府県中1位です。全国で最も多くなっています。"
+    },
+    {
+      "question": "広島県の土石流の警戒区域数は全国で何位？",
+      "answer": "広島県の土石流の警戒区域数は2026年6月30日時点で1.7万区域で、47都道府県中1位です。特別警戒区域数も1.5万区域で1位です。"
+    },
+    {
+      "question": "広島県の急傾斜地崩壊の警戒区域数は全国で何位？",
+      "answer": "広島県の急傾斜地崩壊の警戒区域数は2026年6月30日時点で3.1万区域で、47都道府県中2位です。特別警戒区域数は3万区域で、こちらも2位です。"
+    }
+  ]
+}

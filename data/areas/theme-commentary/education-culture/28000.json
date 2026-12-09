@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "兵庫県の教育・文化では、高等学校数が可住地100km²当たり7.4校で47都道府県中5位と上位にあります。小学校数は26.4校、中学校数は13.51校で、いずれも7位です。教員1人当たりの小学校児童数は14.26人で9位、演芸・演劇・舞踊鑑賞の行動者率は10歳以上で6.4%、9位でした。一方、人口100万人当たりの図書館数は19.7館で43位、公民館数は51.5館で41位と、下位に位置します。",
+  "faq": [
+    {
+      "question": "兵庫県の高等学校数は全国で何位？",
+      "answer": "兵庫県の高等学校数は、2024年度で可住地100km²当たり7.4校です。47都道府県中5位で、1975年度の7.92校から数値は下がっています。"
+    },
+    {
+      "question": "兵庫県の図書館数は全国で何位？",
+      "answer": "兵庫県の図書館数は、2021年で人口100万人当たり19.7館です。47都道府県中43位でした。1975年は5.4館で、最新の値のほうが大きくなっています。"
+    },
+    {
+      "question": "兵庫県の公民館数は全国で何位？",
+      "answer": "兵庫県の公民館数は、2021年で人口100万人当たり51.5館です。47都道府県中41位でした。1975年の65.5館と比べると、最新の値は小さくなっています。"
+    },
+    {
+      "question": "兵庫県の県内大学入学割合は全国で何位？",
+      "answer": "兵庫県の県内大学入学割合は、2024年度で同県出身入学者のうち45%です。47都道府県中11位でした。1980年度は33.6%でした。"
+    }
+  ]
+}

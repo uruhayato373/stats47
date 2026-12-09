@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "兵庫県の民営家賃（3.3㎡あたり月額）は2024年に5,554円で、47都道府県中6位と上位です。1975年は2,210円でした。住宅地の公示価格中央値（100〜300㎡未満）は2025年1月1日時点で98,000円/m²、取引単価中央値は2025年中に88,000円/m²で、どちらも8位です。住宅地の取引価格標本数は2025年中に1,525件で9位でした。住宅地地価変動率は2024年に1.2%で10位、1976年は1%でした。",
+  "faq": [
+    {
+      "question": "兵庫県の民営家賃は全国で何位？",
+      "answer": "兵庫県の民営家賃（3.3㎡あたり月額）は2024年に5,554円で、47都道府県中6位です。最も高い側に入ります。1975年は2,210円でした。"
+    },
+    {
+      "question": "兵庫県の住宅地の公示価格は全国で何位？",
+      "answer": "兵庫県の住宅地の公示価格中央値（100〜300㎡未満）は2025年1月1日時点で98,000円/m²で、47都道府県中8位です。2025年中の取引単価中央値は88,000円/m²で、こちらも8位です。"
+    },
+    {
+      "question": "兵庫県の住宅地地価変動率は全国で何位？",
+      "answer": "兵庫県の住宅地地価変動率は2024年に1.2%で、47都道府県中10位です。1976年は1%でした。工業地の標準価格変動率は2024年に4.6%で、11位です。"
+    },
+    {
+      "question": "兵庫県の住民1人あたり固定資産税はいくら？",
+      "answer": "兵庫県の住民1人あたり固定資産税は2022年度に7.4万円で、47都道府県中12位です。2010年度は7万円でした。"
+    }
+  ]
+}

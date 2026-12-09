@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "愛媛県の暮らし・住まいで目立つのは単独世帯割合と空き家率です。2020年の単独世帯割合は37.47%で47都道府県中9位、1980年の15.03%から上がりました。2023年の空き家率は19.8%で7位、1978年は7.4%でした。借家の1住宅当たり延べ面積は50.6m²で15位です。一方、持ち家率は2023年に65%で31位、1978年の69.2%から下がっています。",
+  "faq": [
+    {
+      "question": "愛媛県の空き家率は全国で何位？",
+      "answer": "2023年の愛媛県の空き家率は19.8%で、47都道府県中7位です。大きい順の順位なので、全国の中でも高い側にあります。1978年は7.4%でした。"
+    },
+    {
+      "question": "愛媛県の単独世帯割合は全国で何位？",
+      "answer": "2020年の愛媛県の単独世帯割合は37.47%で、47都道府県中9位です。1980年は15.03%でした。最初の年の値と比べて、割合は上がっています。"
+    },
+    {
+      "question": "愛媛県の持ち家率は全国で何位？",
+      "answer": "2023年の愛媛県の持ち家率は65%で、47都道府県中31位です。1978年は69.2%でした。持ち家の1住宅当たり延べ面積は123.7m²で30位です。"
+    },
+    {
+      "question": "愛媛県の世帯数や核家族世帯率はどのくらい？",
+      "answer": "2020年の世帯数は60.1万世帯で26位、1975年は43.4万世帯でした。核家族世帯率は55.33%で22位、1980年の61.05%から下がっています。"
+    }
+  ]
+}

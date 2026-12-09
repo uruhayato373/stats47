@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "島根県の世帯数は2020年に27万世帯で、47都道府県中46位と最も少ない側にあります。核家族世帯率も52.15％で42位と低い側です。一方、住まいの広さは上位で、持ち家の1住宅当たり延べ面積は2023年に151.1m²で7位、借家は51.4m²で6位でした。空き家率は2023年に17%で13位、1978年の5.9%から上がっています。持ち家率は2023年に69.6%で15位で、1978年の78.4%より低くなりました。",
+  "faq": [
+    {
+      "question": "島根県の世帯数は全国で何位？",
+      "answer": "島根県の世帯数は2020年に27万世帯で、47都道府県中46位でした。全国で少ない側に入ります。1975年は21.2万世帯でした。"
+    },
+    {
+      "question": "島根県の持ち家の広さは全国で何位？",
+      "answer": "島根県の持ち家の1住宅当たり延べ面積は2023年に151.1m²で、47都道府県中7位です。1978年の121.5m²より広くなっています。借家は51.4m²で6位です。"
+    },
+    {
+      "question": "島根県の空き家率は全国で何位？",
+      "answer": "島根県の空き家率は2023年に17%で、47都道府県中13位でした。1978年は5.9%で、最新の値はそれを上回っています。"
+    },
+    {
+      "question": "島根県の核家族世帯率は全国で何位？",
+      "answer": "島根県の核家族世帯率は2020年に52.15％で、47都道府県中42位でした。1980年は51.01％でした。単独世帯割合は2020年に33.17％で27位です。"
+    }
+  ]
+}

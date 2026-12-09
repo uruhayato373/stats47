@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "愛知県の情報通信業は、ソフトウェア作成者の平均年収が2023年に597万円で、47都道府県中2位と全国でも上位です。情報通信業の平均年収は635万円で4位でした。2021年の事業所数は3,873事業所、従業者数は9万人、県内総生産（名目・2015年基準）は1.3兆円で、いずれも4位です。従業者特化係数は0.68倍で6位でした。事業所数は2011年の3,605事業所から増え、従業者数も2011年の7.6万人から9万人になっています。",
+  "faq": [
+    {
+      "question": "愛知県の情報通信業の事業所数は全国で何位？",
+      "answer": "愛知県の情報通信業の事業所数は2021年に3,873事業所で、47都道府県中4位です。2011年は3,605事業所でした。"
+    },
+    {
+      "question": "愛知県のソフトウェア作成者の平均年収は全国で何位？",
+      "answer": "2023年のソフトウェア作成者の平均年収は597万円で、47都道府県中2位です。2020年は500万円でした。"
+    },
+    {
+      "question": "愛知県の情報通信業の平均年収はいくらですか？",
+      "answer": "愛知県の情報通信業の平均年収は2023年に635万円で、47都道府県中4位です。2020年は598万円でした。"
+    },
+    {
+      "question": "愛知県の情報通信業の従業者数と県内総生産は？",
+      "answer": "2021年の従業者数は9万人、県内総生産（名目・2015年基準）は2021年度に1.3兆円で、どちらも47都道府県中4位です。2011年の従業者数は7.6万人、2011年度の県内総生産は1.2兆円でした。"
+    }
+  ]
+}

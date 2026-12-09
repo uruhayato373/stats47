@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "富山県の市民参加と地域活動では、まちづくり活動の年間行動者率（10歳以上）が2021年に9.5%で、47都道府県中20位です。都道府県議会議員選挙投票率は2019年に47.08%で、41都道府県中17位でした。ボランティア年間行動者率（10歳以上）は2021年に19.5%で23位、図書館登録者数は2020年度に35.4万人で27位です。ボランティア年間行動者率は2001年の33.2%から2021年の19.5%へ下がりました。県議会議員選挙の投票率も2007年の57.47%から2019年は47.08%になっています。",
+  "faq": [
+    {
+      "question": "富山県のボランティア年間行動者率は全国で何位？",
+      "answer": "富山県のボランティア年間行動者率（10歳以上）は2021年に19.5%で、47都道府県中23位です。2001年は33.2%でした。"
+    },
+    {
+      "question": "富山県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "富山県のまちづくり活動の年間行動者率（10歳以上）は2021年に9.5%で、47都道府県中20位です。"
+    },
+    {
+      "question": "富山県の県議会議員選挙の投票率は全国で何位？",
+      "answer": "富山県の都道府県議会議員選挙投票率は2019年に47.08%で、41都道府県中17位でした。2007年は57.47%でした。"
+    },
+    {
+      "question": "富山県の図書館の蔵書数や貸出冊数は全国で何位？",
+      "answer": "富山県の図書館蔵書数は2021年に561万冊で47都道府県中30位です。図書館館外貸出冊数は2020年度に443万冊で32位、2007年度は531万冊でした。"
+    }
+  ]
+}

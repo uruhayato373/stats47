@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "香川県で順位が高いのは、男性の月間平均実労働時間と、離職率・有効求人倍率です。2024年の男性の月間平均実労働時間は177時間で、47都道府県中11位です。2022年の離職率は3.9%、有効求人倍率は2022年度で1.51倍で、どちらも15位です。一方、2020年の失業率は3.5%で34位と、順位は低めです。離職率は1977年の3%から2022年は3.9%になりました。",
+  "faq": [
+    {
+      "question": "香川県の離職率は全国で何位？",
+      "answer": "香川県の2022年の離職率は3.9%で、47都道府県中15位です。1977年は3%でした。"
+    },
+    {
+      "question": "香川県の有効求人倍率は全国で何位？",
+      "answer": "香川県の2022年度の有効求人倍率は1.51倍で、47都道府県中15位です。1975年度は0.88倍でした。"
+    },
+    {
+      "question": "香川県の失業率は全国で何位？",
+      "answer": "香川県の2020年の失業率は3.5%で、47都道府県中34位です。1975年は2%でした。"
+    },
+    {
+      "question": "香川県のテレワーク率は全国で何位？",
+      "answer": "香川県の2022年のテレワーク率は11.3%で、47都道府県中22位です。"
+    }
+  ]
+}

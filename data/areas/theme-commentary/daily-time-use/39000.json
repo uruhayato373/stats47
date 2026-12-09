@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "高知県の男性の睡眠時間は2021年に493分で、47都道府県中1位と最も長くなっています。女性の睡眠時間も474分で8位です。一方、男性有業者の仕事時間は378分で42位と短い側にあります。女性有業者の趣味・娯楽時間は33分で7位です。女性の家事時間は147分で36位で、1991年の171分から短くなりました。",
+  "faq": [
+    {
+      "question": "高知県の男性の睡眠時間は全国で何位？",
+      "answer": "高知県の男性の睡眠時間は2021年に493分で、47都道府県中1位です。最も長い結果でした。1986年は485分でした。"
+    },
+    {
+      "question": "高知県の女性の睡眠時間は全国で何位？",
+      "answer": "高知県の女性の睡眠時間は2021年に474分で、47都道府県中8位です。1986年の463分から、2021年は474分になっています。"
+    },
+    {
+      "question": "高知県の男性有業者の仕事時間は全国で何位？",
+      "answer": "高知県の男性有業者の仕事時間は2021年に378分で、47都道府県中42位です。1981年の455分から、2021年は378分になっています。"
+    },
+    {
+      "question": "高知県の女性の家事時間は全国で何位？",
+      "answer": "高知県の女性の家事時間は2021年に147分で、47都道府県中36位です。1991年は171分でした。男性の家事時間は2021年に27分で17位です。"
+    }
+  ]
+}

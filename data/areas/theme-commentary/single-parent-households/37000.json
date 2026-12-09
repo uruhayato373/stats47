@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "香川県の母子世帯の母の就業割合（労働状態不詳を除く）は2020年に90.4%で、47都道府県中14位と上位にあります。父子世帯の父の就業割合は94.1%で28位です。母子世帯数は2020年に5,519世帯で36位、1980年は3,743世帯でした。父子世帯数は731世帯で35位、1980年は711世帯でした。児童扶養手当受給者数（年度末）は2023年度に6,944人で36位、1975年度は2,502人でした。",
+  "faq": [
+    {
+      "question": "香川県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "2020年の香川県の母子世帯の母の就業割合（労働状態不詳を除く）は90.4%で、47都道府県中14位です。高いほうの順位に入っています。"
+    },
+    {
+      "question": "香川県の母子世帯数は全国で何位？",
+      "answer": "2020年の香川県の母子世帯数は5,519世帯で、47都道府県中36位です。1980年は3,743世帯でした。"
+    },
+    {
+      "question": "香川県の父子世帯数と父の就業割合は？",
+      "answer": "2020年の香川県の父子世帯数は731世帯で35位、1980年は711世帯でした。父子世帯の父の就業割合（労働状態不詳を除く）は94.1%で、28位です。"
+    },
+    {
+      "question": "香川県の児童扶養手当受給者数は何人？",
+      "answer": "2023年度末の香川県の児童扶養手当受給者数は6,944人で、47都道府県中36位です。1975年度は2,502人でした。"
+    }
+  ]
+}

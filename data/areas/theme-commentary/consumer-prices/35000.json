@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "山口県の2025年の物価は、全国を100とした指数で総合が99.6、47都道府県中15位です。最も順位が高いのは食料で102.6、5位でした。光熱・水道は108.1で7位です。家賃を除く総合は100.2で13位、住居は95.3で13位となっています。総合は2013年の98.4から2025年の99.6になりました。",
+  "faq": [
+    {
+      "question": "山口県の食料の物価は全国で何位？",
+      "answer": "2025年の山口県の食料は、全国を100とした指数で102.6、47都道府県中5位です。2013年は99.7でした。"
+    },
+    {
+      "question": "山口県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の山口県の光熱・水道は、全国を100とした指数で108.1、47都道府県中7位です。2013年は107.6でした。"
+    },
+    {
+      "question": "山口県の総合の物価水準は全国でどのくらい？",
+      "answer": "2025年の山口県の総合は、全国を100とした指数で99.6、47都道府県中15位です。2013年は98.4でした。家賃を除く総合は100.2で13位です。"
+    },
+    {
+      "question": "山口県の住居の物価は全国で何位？",
+      "answer": "2025年の山口県の住居は、全国を100とした指数で95.3、47都道府県中13位です。2013年は91.5でした。"
+    }
+  ]
+}

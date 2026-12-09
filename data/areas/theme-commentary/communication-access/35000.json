@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "山口県で順位が目立つのは公衆電話設置台数で、2024年度は人口千人あたり1.31個、47都道府県中3位です。1975年度の5.79個からは少なくなっています。携帯電話通信料は2025年に1世帯の年間支出が12.2万円で7位、2000年の3.6万円から並べると大きくなっています。携帯電話契約数は2023年度に人口千人あたり1,118.5契約で16位です。一方、パソコン所有数量は2014年に二人以上世帯千世帯あたり1,131台で38位でした。",
+  "faq": [
+    {
+      "question": "山口県の公衆電話設置台数は全国で何位？",
+      "answer": "2024年度の公衆電話設置台数は人口千人あたり1.31個で、47都道府県中3位です。1975年度は人口千人あたり5.79個でした。"
+    },
+    {
+      "question": "山口県の携帯電話通信料は全国で何位？",
+      "answer": "2025年の携帯電話通信料は1世帯の年間支出が12.2万円で、47都道府県中7位です。2000年は3.6万円でした。"
+    },
+    {
+      "question": "山口県の携帯電話契約数は全国で何位？",
+      "answer": "2023年度の携帯電話契約数は人口千人あたり1,118.5契約で、47都道府県中16位です。2000年度は389.2契約でした。"
+    },
+    {
+      "question": "山口県のパソコン所有数量は全国で何位？",
+      "answer": "2014年のパソコン所有数量は二人以上世帯千世帯あたり1,131台で、47都道府県中38位です。1984年は69台でした。"
+    }
+  ]
+}

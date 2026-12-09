@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "宮崎県の文化芸術への参加を見ると、図書館館外貸出冊数は2020年度に290万冊で、47都道府県中46位と、最も少ない水準に近い位置です。2007年度の324万冊より少なくなっています。一方、男性の休養・くつろぎ時間は2021年に日平均124分で5位と上位です。クラシック音楽鑑賞の行動者率は3.9%で13位でした。演芸・演劇・舞踊鑑賞の行動者率は4.2%で33位です。",
+  "faq": [
+    {
+      "question": "宮崎県の図書館館外貸出冊数は全国で何位？",
+      "answer": "宮崎県の図書館館外貸出冊数は2020年度に290万冊で、47都道府県中46位です。2007年度は324万冊で、最新の値のほうが少なくなっています。"
+    },
+    {
+      "question": "宮崎県の男性の休養・くつろぎ時間は全国で何位？",
+      "answer": "宮崎県の男性の休養・くつろぎ時間は、2021年に週全体の総平均で日あたり124分で、47都道府県中5位です。1981年は75分でした。女性は2021年に112分で30位です。"
+    },
+    {
+      "question": "宮崎県のクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "宮崎県のクラシック音楽鑑賞の行動者率は2021年に3.9%で、47都道府県中13位です。美術鑑賞の行動者率は9.7%で26位でした。"
+    },
+    {
+      "question": "宮崎県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "宮崎県の演芸・演劇・舞踊鑑賞の行動者率は2021年に4.2%で、47都道府県中33位です。絵画・彫刻の制作の行動者率は3%で23位でした。"
+    }
+  ]
+}

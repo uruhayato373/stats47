@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "佐賀県の女性労働力人口比率は2020年に53%で、47都道府県中2位と上位です。男性労働力人口比率も68.4%で4位です。一方、女性の家事時間は2021年に1日平均144分で43位、都道府県議会議員に占める女性の割合は2024年12月31日現在8.1%で40位と下位です。男女間賃金比（女性／男性）は2022年に79.8%で7位で、2021年の76.5%から上がっています。",
+  "faq": [
+    {
+      "question": "佐賀県の女性労働力人口比率は全国で何位？",
+      "answer": "佐賀県の女性労働力人口比率は2020年に53%で、47都道府県中2位です。1975年は51.1%でした。男性労働力人口比率は2020年に68.4%で4位、1975年は79.5%でした。"
+    },
+    {
+      "question": "佐賀県の男女間賃金比は全国で何位？",
+      "answer": "佐賀県の男女間賃金比（女性／男性）は2022年に79.8%で、47都道府県中7位です。2021年は76.5%でした。"
+    },
+    {
+      "question": "佐賀県の男性と女性の家事時間は全国で何位？",
+      "answer": "2021年の15歳以上の1日平均家事時間は、女性が144分で43位、男性が24分で33位です。1991年は女性が174分、男性が20分でした。"
+    },
+    {
+      "question": "佐賀県の議会議員や管理職に占める女性の割合は全国で何位？",
+      "answer": "都道府県議会議員に占める女性の割合は2024年12月31日現在8.1%で40位です。都道府県の管理職に占める女性の割合は原則2025年4月1日現在15.6%で21位です。"
+    }
+  ]
+}

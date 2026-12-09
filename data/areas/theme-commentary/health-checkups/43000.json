@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "熊本県の特定保健指導実施率は2024年度で40.95%で、47都道府県中1位、最も高い水準です。特定健診受診者のメタボ該当割合は18.56%で8位、朝食を抜くことが週3回以上の人の割合は2023年度で19.91%で10位です。一方、特定健診受診率は57.62%で33位でした。野菜摂取量は2024年10〜11月で、男性が1日281g（14位）、女性が269g（13位）です。",
+  "faq": [
+    {
+      "question": "熊本県の特定保健指導実施率は全国で何位？",
+      "answer": "熊本県の特定保健指導実施率は2024年度で40.95%です。47都道府県中1位で、全国で最も高い値となっています。"
+    },
+    {
+      "question": "熊本県の特定健診受診率は全国で何位？",
+      "answer": "熊本県の特定健診受診率（県別推計対象者が分母）は2024年度で57.62%です。47都道府県中33位となっています。"
+    },
+    {
+      "question": "熊本県のメタボ該当割合は全国で何位？",
+      "answer": "熊本県の特定健診受診者のメタボ該当割合は2024年度で18.56%です。47都道府県中8位で、高いほうから数えた順位です。"
+    },
+    {
+      "question": "熊本県の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の年齢調整した野菜摂取量は、男性が1日281gで47都道府県中14位、女性が1日269gで13位です。"
+    }
+  ]
+}

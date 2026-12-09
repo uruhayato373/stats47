@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "大阪府の単独世帯割合は2020年に41.85%で、47都道府県中2位と全国で上位にあります。世帯数は414万世帯で3位、DID人口密度はDID面積1km²当たり9,146人で3位です。一方、持ち家率は2023年に54.5%で44位、持ち家の1住宅当たり延べ面積は99.9m²で45位と低い側にあります。空き家率は14.2%で34位です。",
+  "faq": [
+    {
+      "question": "大阪府の単独世帯割合は全国で何位？",
+      "answer": "大阪府の単独世帯割合は2020年に41.85%で、47都道府県中2位です。1980年は16.51%でした。"
+    },
+    {
+      "question": "大阪府の持ち家率は全国で何位？",
+      "answer": "大阪府の持ち家率は2023年に54.5%で、47都道府県中44位です。1978年は44.1%でした。"
+    },
+    {
+      "question": "大阪府の世帯数は全国で何位？",
+      "answer": "大阪府の世帯数は2020年に414万世帯で、47都道府県中3位です。1975年は253万世帯でした。"
+    },
+    {
+      "question": "大阪府の持ち家の広さは全国で何位？",
+      "answer": "大阪府の持ち家の1住宅当たり延べ面積は2023年に99.9m²で、47都道府県中45位です。1978年は90.1m²でした。"
+    }
+  ]
+}

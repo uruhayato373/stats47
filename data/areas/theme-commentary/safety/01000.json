@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "北海道で目立つのは火災死者で、2023年は67人と47都道府県中5位、多い側です。1975年は133人でした。高齢者事故は2024年に1,399人で11位となり、1986年の1,448人と並べて見られます。検挙率は2023年に49.3%で18位、1975年は59.5%でした。刑法犯認知件数は2023年に人口千人あたり4.37件で29位、1975年の14.71件から下がっています。",
+  "faq": [
+    {
+      "question": "北海道の火災死者は全国で何位？",
+      "answer": "2023年の北海道の火災死者は67人で、47都道府県中5位です。全国でも多い側に入ります。1975年は133人でした。"
+    },
+    {
+      "question": "北海道の検挙率は全国で何位？",
+      "answer": "2023年の北海道の検挙率は49.3%で、47都道府県中18位です。1975年は59.5%でした。"
+    },
+    {
+      "question": "北海道の交通事故死者数は全国で何位？",
+      "answer": "2024年の北海道の交通事故死者数は人口10万人あたり2.1人で、47都道府県中33位です。1975年は9.1人でした。"
+    },
+    {
+      "question": "北海道の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の北海道の刑法犯認知件数は人口千人あたり4.37件で、47都道府県中29位です。1975年は14.71件でした。"
+    }
+  ]
+}

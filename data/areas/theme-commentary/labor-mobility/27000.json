@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "大阪府は、失業率が2020年に4.5%で全国4位、就業異動率が2022年に8.7%で4位と、いずれも47都道府県中で上位です。転職率は2022年に4.9%で5位、テレワーク率は2022年に19.7%で5位でした。一方、公共職業安定所を通じた就職率は2021年度に2.8%で45位と下位です。離職率は1977年の4.5%から2022年の4.2%となり、7位でした。",
+  "faq": [
+    {
+      "question": "大阪府の失業率は全国で何位？",
+      "answer": "大阪府の失業率は2020年に4.5%で、47都道府県中4位でした。全国の中でも高い水準です。1975年は3.1%でした。"
+    },
+    {
+      "question": "大阪府の転職率やテレワーク率は全国で何位？",
+      "answer": "大阪府の転職率は2022年に4.9%で47都道府県中5位です。同じ2022年のテレワーク率は19.7%で、こちらも5位でした。"
+    },
+    {
+      "question": "大阪府の有効求人倍率は全国で何位？",
+      "answer": "大阪府の有効求人倍率は2022年度に1.22倍で、47都道府県中34位でした。1975年度は0.61倍でした。"
+    },
+    {
+      "question": "大阪府の男性の月間平均実労働時間は何時間？",
+      "answer": "大阪府の男性の月間平均実労働時間は2024年に175時間で、47都道府県中32位です。2020年は178時間でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "兵庫県の交通空白と生活アクセスを見ると、鉄道駅数は2024年に423駅で全国47都道府県中5位です。空港数は2007年に4か所で6位、道の駅数は2026年に37か所で7位、乗合バス通勤・通学者数は2020年に5.4万人で7位となっています。自家用車通勤・通学者数は2020年に87.7万人で8位です。乗合バスの通勤・通学者数は2010年の6万人から2020年は5.4万人になり、自家用車は2010年の87.2万人から87.7万人になりました。",
+  "faq": [
+    {
+      "question": "兵庫県の鉄道駅数は全国で何位？",
+      "answer": "兵庫県の鉄道駅数は2024年時点で423駅あり、全国47都道府県中5位です。多い順に数えて上位に入っています。"
+    },
+    {
+      "question": "兵庫県の道の駅は全国で何か所、何位？",
+      "answer": "兵庫県の道の駅数は2026年時点で37か所で、全国47都道府県中7位です。多い順で上位に位置しています。"
+    },
+    {
+      "question": "兵庫県の乗合バスで通勤・通学する人は増えている？",
+      "answer": "兵庫県の乗合バス通勤・通学者数は、2010年の6万人に対し2020年は5.4万人でした。2020年の順位は全国47都道府県中7位です。"
+    },
+    {
+      "question": "兵庫県で自家用車通勤・通学をする人は何人？",
+      "answer": "兵庫県の自家用車通勤・通学者数は2020年に87.7万人で、全国47都道府県中8位です。2010年は87.2万人でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "愛知県の消費支出総額は2025年に441万円で、47都道府県中1位(最も高い)です。米の支出額は5万円で2位、外食の支出額は27.6万円で3位、食料費は121万円で5位と、食に関する支出も上位に並びます。一方、エンゲル係数は2025年に27.5%で47位(最も低い)で、2007年の26.3%と並べて見られます。外食の支出額は2000年の20.3万円から増えています。",
+  "faq": [
+    {
+      "question": "愛知県の外食の支出額は全国で何位？",
+      "answer": "愛知県の外食の支出額は2025年に27.6万円で、47都道府県中3位です。2000年は20.3万円でした。全国でも上位に入っています。"
+    },
+    {
+      "question": "愛知県の消費支出総額は全国で何位？",
+      "answer": "愛知県の消費支出総額は2025年に441万円で、47都道府県中1位(最も高い)です。2000年は379万円でした。"
+    },
+    {
+      "question": "愛知県のエンゲル係数は全国で何位？",
+      "answer": "愛知県のエンゲル係数は2025年に27.5%で、47都道府県中47位(最も低い)です。2007年は26.3%でした。"
+    },
+    {
+      "question": "愛知県の米の支出額は全国で何位？",
+      "answer": "愛知県の米の支出額は2025年に5万円で、47都道府県中2位です。2000年は4.3万円でした。食料費は121万円で5位です。"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "熊本県の情報通信業で順位が最も低いのは、情報通信業の平均年収です。2023年は473万円で、47都道府県中44位でした。2020年は466万円でした。従業者特化係数は2021年6月1日現在0.33倍で30位です。一方、ソフトウェア作成者の平均年収は2023年に520万円で19位、2020年の464万円から上がりました。県内総生産（名目・2015年基準）は2021年度に1,845億円で18位で、2011年度は1,633億円でした。事業所数は2021年に572事業所で21位、2011年は600事業所でした。",
+  "faq": [
+    {
+      "question": "熊本県の情報通信業の事業所数は全国で何位？",
+      "answer": "熊本県の情報通信業の事業所数は2021年に572事業所で、47都道府県中21位でした。2011年は600事業所でした。"
+    },
+    {
+      "question": "熊本県の情報通信業の平均年収は全国で何位？",
+      "answer": "熊本県の情報通信業の平均年収は2023年に473万円で、47都道府県中44位でした。2020年は466万円でした。順位は下位にあたります。"
+    },
+    {
+      "question": "熊本県のソフトウェア作成者の平均年収は全国で何位？",
+      "answer": "熊本県のソフトウェア作成者の平均年収は2023年に520万円で、47都道府県中19位でした。2020年は464万円でした。"
+    },
+    {
+      "question": "熊本県の情報通信業の県内総生産は全国で何位？",
+      "answer": "熊本県の情報通信業の県内総生産（名目・2015年基準）は2021年度に1,845億円で、47都道府県中18位でした。2011年度は1,633億円でした。"
+    }
+  ]
+}

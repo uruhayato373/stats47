@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "兵庫県の暮らし・住まいでは、DID人口密度が2020年に DID面積1km²当たり7,164.8人で、47都道府県中6位と高い水準です。核家族世帯率は2020年に57.18％で7位、世帯数は240万世帯で8位です。一方、持ち家延べ面積は1住宅当たり114.2m²で39位と下位です。空き家率は2023年に13.8％で36位、持ち家率は64.4％で34位でした。",
+  "faq": [
+    {
+      "question": "兵庫県の核家族世帯率は全国で何位？",
+      "answer": "兵庫県の核家族世帯率は2020年に57.18％で、47都道府県中7位です。1980年は64.44％でした。全国でも高い順位にあります。"
+    },
+    {
+      "question": "兵庫県の空き家率は全国で何位？",
+      "answer": "兵庫県の空き家率は2023年に13.8％で、47都道府県中36位です。1978年の8.6％と並べると、2023年の値のほうが高くなっています。"
+    },
+    {
+      "question": "兵庫県の持ち家率は全国で何位？",
+      "answer": "兵庫県の持ち家率は2023年に64.4％で、47都道府県中34位です。1978年は55.7％でした。"
+    },
+    {
+      "question": "兵庫県の持ち家の広さは全国で何位？",
+      "answer": "兵庫県の持ち家延べ面積は2023年に1住宅当たり114.2m²で、47都道府県中39位です。1978年は106.7m²でした。借家は47.6m²で32位です。"
+    }
+  ]
+}

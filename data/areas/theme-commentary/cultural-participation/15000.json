@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "新潟県の文化芸術への参加では、美術鑑賞の行動者率が2021年に12.5%で47都道府県中7位と上位です。男性の休養・くつろぎ時間は週全体の総平均で、日あたり124分で5位、図書館館外貸出冊数は2020年度に932万冊で17位でした。絵画・彫刻の制作の行動者率は3.1%で19位です。一方、女性の休養・くつろぎ時間は110分で38位、クラシック音楽鑑賞の行動者率は2.9%で31位と、下位寄りの指標もあります。",
+  "faq": [
+    {
+      "question": "新潟県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "新潟県の美術鑑賞の行動者率は2021年に12.5%で、47都道府県中7位です。大きい順の上位にあたり、今回の指標の中で順位が高い項目の一つです。"
+    },
+    {
+      "question": "新潟県の図書館館外貸出冊数は全国で何位？",
+      "answer": "新潟県の図書館館外貸出冊数は2020年度に932万冊で、47都道府県中17位です。2007年度は888万冊でした。"
+    },
+    {
+      "question": "新潟県の休養・くつろぎ時間は男女で順位に差がある？",
+      "answer": "2021年の週全体総平均で、男性は日あたり124分で47都道府県中5位、女性は110分で38位です。1981年はどちらも84分でした。"
+    },
+    {
+      "question": "新潟県のクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "新潟県のクラシック音楽鑑賞の行動者率は2021年に2.9%で、47都道府県中31位です。演芸・演劇・舞踊鑑賞は4.5%で27位でした。"
+    }
+  ]
+}

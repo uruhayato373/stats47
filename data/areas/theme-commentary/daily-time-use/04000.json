@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "宮城県の女性の睡眠時間は2021年に480分で、47都道府県中2位と全国でも上位です。男性有業者の趣味・娯楽時間は54分で3位、女性有業者の趣味・娯楽時間は33分で7位に入っています。男性有業者の仕事時間は400分で8位です。一方、男性の睡眠時間は482分で15位、女性の家事時間は149分で30位、男性の家事時間は24分で33位と中位にあります。",
+  "faq": [
+    {
+      "question": "宮城県の女性の睡眠時間は全国で何位？",
+      "answer": "2021年の宮城県の女性の睡眠時間は480分で、47都道府県中2位です。1986年は473分でした。男性の睡眠時間は2021年に482分で、15位です。"
+    },
+    {
+      "question": "宮城県の趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の宮城県の男性有業者の趣味・娯楽時間は54分で3位、女性有業者は33分で7位です。1981年は男性が27分、女性が16分でした。"
+    },
+    {
+      "question": "宮城県の家事時間は全国で何位？",
+      "answer": "2021年の宮城県の女性の家事時間は149分で30位、男性の家事時間は24分で33位です。1991年は女性が161分、男性が9分でした。"
+    },
+    {
+      "question": "宮城県の有業者の仕事時間は全国で何位？",
+      "answer": "2021年の宮城県の男性有業者の仕事時間は400分で8位、女性有業者の仕事時間は291分で22位です。1981年は男性が430分、女性が349分でした。"
+    }
+  ]
+}

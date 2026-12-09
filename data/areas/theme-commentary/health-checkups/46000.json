@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "鹿児島県の歯科健診受診延人員は2023年度に人口千人あたり39.3人で、47都道府県中1位（最も多い）です。2021年度は41.3人でした。一方、2024年度の特定健診受診率は54.09%で43位と低い位置にあります。特定健診受診者のメタボ該当割合は19.2%で6位、就寝前2時間以内の夕食が週3回以上の人の割合は2023年度に27.05%で14位です。特定保健指導実施率は27.46%で31位でした。",
+  "faq": [
+    {
+      "question": "鹿児島県の特定健診受診率は全国で何位？",
+      "answer": "2024年度の鹿児島県の特定健診受診率は54.09%で、47都道府県中43位です。順位は低い側に位置しています。"
+    },
+    {
+      "question": "鹿児島県の歯科健診の受診は全国で何位？",
+      "answer": "2023年度の歯科健診受診延人員は人口千人あたり39.3人で、47都道府県中1位です。最も多い水準で、2021年度は41.3人でした。"
+    },
+    {
+      "question": "鹿児島県のメタボ該当割合は全国で何位？",
+      "answer": "2024年度の特定健診受診者のメタボ該当割合は19.2%で、47都道府県中6位です。割合が高い側に位置しています。"
+    },
+    {
+      "question": "鹿児島県の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の年齢調整した野菜摂取量は、男性が1日260gで33位、女性が1日268gで14位です。いずれも47都道府県中の順位です。"
+    }
+  ]
+}

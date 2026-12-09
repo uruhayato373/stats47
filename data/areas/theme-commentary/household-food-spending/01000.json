@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "北海道は米の支出額が2025年に5.1万円で、47都道府県中1位(最も高い)です。2000年の4.2万円から増えています。一方、パンの購入量は2025年に30,549gで46位と少なく、2007年の39,440gから減りました。牛肉の購入量も3,306gで42位です。菓子類の支出額は11.5万円で17位です。エンゲル係数は29.8%で27位、2007年の24.1%から上がっています。",
+  "faq": [
+    {
+      "question": "北海道の米の支出額は全国で何位?",
+      "answer": "北海道の米の支出額は2025年に5.1万円で、47都道府県中1位です。最も高い水準にあります。2000年は4.2万円でした。"
+    },
+    {
+      "question": "北海道のパンの購入量は全国で何位?",
+      "answer": "北海道のパンの購入量は2025年に30,549gで、47都道府県中46位です。2007年の39,440gから減っています。"
+    },
+    {
+      "question": "北海道のエンゲル係数は全国で何位?",
+      "answer": "北海道のエンゲル係数は2025年に29.8%で、47都道府県中27位です。2007年は24.1%でした。"
+    },
+    {
+      "question": "北海道の食料費と消費支出総額は全国で何位?",
+      "answer": "2025年の北海道の食料費は107万円で33位、消費支出総額は360万円で28位です。食料費は2000年の96万円から増え、消費支出総額は386万円から減りました。"
+    }
+  ]
+}

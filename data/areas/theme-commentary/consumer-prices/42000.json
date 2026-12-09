@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "長崎県の2025年の物価は、光熱・水道が全国=100に対して106.3で47都道府県中9位と、取り上げた指標の中で最も上位です。食料は101.5で12位、住居は95.1で14位でした。総合は99.6で15位、家賃除く総合は100で15位です。光熱・水道は2013年の110.1から106.3へ下がり、食料は2013年の99.1から101.5へ上がりました。",
+  "faq": [
+    {
+      "question": "長崎県の光熱・水道の物価は全国で何位？",
+      "answer": "長崎県の2025年の光熱・水道は全国=100に対して106.3で、47都道府県中9位です。2013年の110.1と比べると、数値は下がっています。"
+    },
+    {
+      "question": "長崎県の食料の物価は全国で何位？",
+      "answer": "長崎県の2025年の食料は全国=100に対して101.5で、47都道府県中12位です。2013年は99.1でした。"
+    },
+    {
+      "question": "長崎県の総合物価は全国と比べて高い？",
+      "answer": "長崎県の2025年の総合は全国=100に対して99.6で、47都道府県中15位です。2013年の98.9から上がっています。家賃除く総合は100でした。"
+    },
+    {
+      "question": "長崎県の住居の物価は全国で何位？",
+      "answer": "長崎県の2025年の住居は全国=100に対して95.1で、47都道府県中14位です。2013年の89.5から数値は上がっています。"
+    }
+  ]
+}

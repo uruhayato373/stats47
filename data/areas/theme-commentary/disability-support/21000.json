@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岐阜県の障害福祉と社会参加を見ると、順位が最も高いのは障害者就職率（ハローワーク）で、2024年度は49.7%、47都道府県中18位です。2019年度は57.1%でした。知的障害者援護施設定員数（人口10万人当たり）は2011年に42.3人で22位、在所者数（人口10万人当たり）は42.1人で23位です。一方、精神及び行動の障害の受療率は2023年度に外来が人口10万対174人、入院が151人で、いずれも35位です。身体障害者手帳交付数（人口千人当たり）は2023年度に41人で29位でした。",
+  "faq": [
+    {
+      "question": "岐阜県の障害者就職率は全国で何位？",
+      "answer": "岐阜県の障害者就職率（ハローワーク）は2024年度で49.7%、47都道府県中18位です。最初の年の2019年度は57.1%でした。"
+    },
+    {
+      "question": "岐阜県の知的障害者援護施設の定員数は全国で何位？",
+      "answer": "2011年の知的障害者援護施設定員数は人口10万人当たり42.3人で、47都道府県中22位です。1975年は25.7人でした。"
+    },
+    {
+      "question": "岐阜県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の身体障害者手帳交付数は人口千人当たり41人で、47都道府県中29位です。1975年度は18.9人でした。"
+    },
+    {
+      "question": "岐阜県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の受療率は、外来が人口10万対174人、入院が人口10万対151人です。どちらも47都道府県中35位です。"
+    }
+  ]
+}

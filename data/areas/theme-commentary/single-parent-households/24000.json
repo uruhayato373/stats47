@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "三重県の父子世帯の父の就業割合は2020年に96.5%で、47都道府県中3位です。母子世帯の母の就業割合は89.8%で19位でした。2020年の母子世帯数は8,510世帯で27位、父子世帯数は1,138世帯で20位です。母子世帯数は1980年の5,267世帯から2020年の8,510世帯に、父子世帯数は1980年の907世帯から2020年の1,138世帯になっています。2023年度の児童扶養手当受給者数は1.1万人で26位です。",
+  "faq": [
+    {
+      "question": "三重県の父子世帯の父の就業割合は全国で何位？",
+      "answer": "2020年の三重県の父子世帯の父の就業割合(労働状態不詳を除く)は96.5%で、47都道府県中3位です。"
+    },
+    {
+      "question": "三重県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "2020年の三重県の母子世帯の母の就業割合(労働状態不詳を除く)は89.8%で、47都道府県中19位です。"
+    },
+    {
+      "question": "三重県の母子世帯数と父子世帯数は全国で何位？",
+      "answer": "2020年の三重県の母子世帯数は8,510世帯で47都道府県中27位、父子世帯数は1,138世帯で20位です。1980年は母子世帯が5,267世帯、父子世帯が907世帯でした。"
+    },
+    {
+      "question": "三重県の児童扶養手当の受給者数や生活保護を受ける母子世帯数は？",
+      "answer": "2023年度の児童扶養手当受給者数(年度末)は1.1万人で26位です。生活保護を受ける母子世帯数(年度平均)は490世帯で22位で、1975年度は900世帯でした。"
+    }
+  ]
+}

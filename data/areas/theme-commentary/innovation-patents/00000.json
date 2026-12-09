@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "innovation-patents",
+  "areaCode": "00000",
+  "basedOn": [
+    {
+      "rankingKey": "patent-application-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "patent-registration-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "patent-inventor-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "design-application-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "design-registration-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "trademark-application-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "trademark-registration-count",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "全国の特許出願件数（筆頭出願人住所）は2024年に23.7万件で、2013年の27.2万件から減りました。特許登録件数は2024年に14.7万件で、2013年の22.6万件より少なくなっています。出願に記載された延べ発明者数は2024年に57.1万人で、2013年は60.6万人でした。一方、商標出願件数は2024年に11.6万件で、2013年の9.2万件から増えました。商標登録件数も2024年は9.4万件で、2013年の8.3万件より多くなっています。",
+  "faq": [
+    {
+      "question": "全国の特許出願件数はどれくらい？",
+      "answer": "筆頭出願人の住所で数えた全国の特許出願件数は、2024年に23.7万件です。特許登録件数は同じ2024年に14.7万件となっています。"
+    },
+    {
+      "question": "特許の出願や登録は増えている？",
+      "answer": "増えてはいません。特許出願件数は2013年の27.2万件から2024年の23.7万件へ、特許登録件数は2013年の22.6万件から2024年の14.7万件へと、いずれも少なくなっています。"
+    },
+    {
+      "question": "商標の出願や登録は増えている？",
+      "answer": "増えています。商標出願件数は2013年の9.2万件から2024年は11.6万件に、商標登録件数は2013年の8.3万件から2024年は9.4万件になりました。"
+    },
+    {
+      "question": "全国の意匠出願件数はどれくらい？",
+      "answer": "意匠出願件数は2024年に2.1万件で、2013年の2.6万件より少なくなっています。意匠登録件数は2024年に1.9万件で、2013年は2.4万件でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "神奈川県で順位が目立つのは、女性パートタイム時給の1,471円(2024年)で、47都道府県中3位です。都道府県議会議員に占める女性の割合は18%(2024年12月31日現在)で6位、都道府県の管理職に占める女性の割合は17.4%(原則2025年4月1日現在)で14位です。一方、女性労働力人口比率は2020年に46.8%で40位、男女間賃金比(女性／男性)は2022年に75.4%で32位です。",
+  "faq": [
+    {
+      "question": "神奈川県の女性パートタイム時給は全国で何位？",
+      "answer": "神奈川県の女性パートタイム時給は2024年に1,471円で、47都道府県中3位です。2020年は1,419円でした。"
+    },
+    {
+      "question": "神奈川県の都道府県議会議員に占める女性の割合は全国で何位？",
+      "answer": "神奈川県の都道府県議会議員に占める女性の割合は、2024年12月31日現在で18%です。47都道府県中6位で、全国でも上位にあります。"
+    },
+    {
+      "question": "神奈川県の男女間賃金比は全国で何位？",
+      "answer": "神奈川県の男女間賃金比(女性／男性)は2022年に75.4%で、47都道府県中32位です。2021年は75.6%でした。"
+    },
+    {
+      "question": "神奈川県の女性労働力人口比率は全国で何位？",
+      "answer": "神奈川県の女性労働力人口比率は2020年に46.8%で、47都道府県中40位です。1975年は37.3%でした。"
+    }
+  ]
+}

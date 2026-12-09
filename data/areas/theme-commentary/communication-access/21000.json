@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "岐阜県は、携帯電話通信料（1世帯の年間支出）が2025年に13.7万円で、47都道府県中2位です。2000年は3.6万円でした。ブロードバンド契約数は2024年度に155万契約で15位、2012年度の52.8万契約から増えています。携帯電話契約数は人口千人あたり1,115.4契約で17位です。一方、インターネット接続料（1世帯の年間支出）は3.5万円で29位でした。",
+  "faq": [
+    {
+      "question": "岐阜県の携帯電話通信料は全国で何位？",
+      "answer": "岐阜県の携帯電話通信料（1世帯の年間支出）は2025年に13.7万円で、47都道府県中2位です。2000年は3.6万円でした。"
+    },
+    {
+      "question": "岐阜県のブロードバンド契約数は全国で何位？",
+      "answer": "岐阜県のブロードバンド契約数（3.9〜4世代携帯電話アクセスを除く）は2024年度に155万契約で、47都道府県中15位です。2012年度は52.8万契約でした。"
+    },
+    {
+      "question": "岐阜県の携帯電話契約数は人口に対してどのくらい？",
+      "answer": "2023年度の岐阜県の携帯電話契約数は人口千人あたり1,115.4契約で、47都道府県中17位です。2000年度は人口千人あたり507.2契約でした。"
+    },
+    {
+      "question": "岐阜県の公衆電話の設置台数は全国で何位？",
+      "answer": "岐阜県の公衆電話設置台数は2024年度に人口千人あたり0.81個で、47都道府県中27位です。1975年度は人口千人あたり4.82個でした。"
+    }
+  ]
+}

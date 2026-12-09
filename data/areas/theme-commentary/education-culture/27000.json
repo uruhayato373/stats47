@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "大阪府は、可住地100km²当たりの小学校数が73.53校、中学校数が38.45校、高等学校数が18.66校で、いずれも2024年度に全国47都道府県中2位です。演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は8.2%で3位、県内大学入学割合は60.1%で5位となっています。一方、人口100万人当たりの図書館数は17.6館、公民館数は22.4館で、2021年はどちらも44位でした。",
+  "faq": [
+    {
+      "question": "大阪府の小学校数は全国で何位？",
+      "answer": "大阪府の可住地100km²当たりの小学校数は、2024年度で73.53校です。全国47都道府県中2位で、1975年度の70.43校から最新の値は73.53校となっています。"
+    },
+    {
+      "question": "大阪府の図書館数は全国で何位？",
+      "answer": "大阪府の人口100万人当たりの図書館数は、2021年で17.6館です。全国47都道府県中44位でした。1975年は3.3館で、2021年は17.6館です。"
+    },
+    {
+      "question": "大阪府の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "大阪府の演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は、2021年で8.2%です。全国47都道府県中3位でした。"
+    },
+    {
+      "question": "大阪府の県内大学入学割合は全国で何位？",
+      "answer": "大阪府の県内大学入学割合（同県出身入学者中）は、2024年度で60.1%です。全国47都道府県中5位で、1980年度の53.2%から最新の値は60.1%となっています。"
+    }
+  ]
+}

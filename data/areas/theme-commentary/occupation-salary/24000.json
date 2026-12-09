@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "三重県の職業別年収で順位が高いのは、介護職員の370万円（47都道府県中19位）と看護師の519万円（20位）です。ソフトウェア作成者は500万円で24位、小中学校教員は612万円で44都道府県中24位でした。一方、保育士は340万円で41位、大学准教授は756万円で41位と下位に位置します。看護師は2020年の474万円から2023年の519万円になりました。保育士は2020年の355万円から340万円になっています。",
+  "faq": [
+    {
+      "question": "三重県の看護師の年収は全国で何位？",
+      "answer": "三重県の看護師の年収は2023年で519万円、47都道府県中20位です。2020年は474万円でした。"
+    },
+    {
+      "question": "三重県の保育士の年収は全国で何位？",
+      "answer": "三重県の保育士の年収は2023年で340万円、47都道府県中41位です。2020年の355万円から下がっています。"
+    },
+    {
+      "question": "三重県の医師の年収はいくら？",
+      "answer": "三重県の医師の年収は2023年で1,443万円、47都道府県中27位です。2020年は1,382万円でした。"
+    },
+    {
+      "question": "三重県の大学教授の年収は全国で何位？",
+      "answer": "三重県の大学教授の年収は2023年で894万円、47都道府県中37位です。2020年は997万円でした。大学准教授は756万円で41位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "鹿児島県の水道は、下水道処理人口普及率が2023年度で43.7%にとどまり、47都道府県中44位と順位の低い項目です。一方、水道管路の総延長は20,742.97kmで14位、法定耐用年数を経過した水道管路延長は5,277.63kmで同じく14位です。水道管路の経年化率は25.44%で25位、更新率は0.49%で27位と、いずれも中位に位置します。上水道給水人口比率は2023年度に97%で22位でした。",
+  "faq": [
+    {
+      "question": "鹿児島県の水道管路の経年化率は全国で何位？",
+      "answer": "2024年度（2025年3月31日末）の鹿児島県の水道管路の経年化率は25.44%で、47都道府県中25位です。値が大きい順に並べた順位で、全国の中位にあたります。"
+    },
+    {
+      "question": "鹿児島県の下水道処理人口普及率は全国で何位？",
+      "answer": "2023年度の鹿児島県の下水道処理人口普及率は43.7%で、47都道府県中44位です。大きい順に並べた順位で、全国でも低い水準にあります。"
+    },
+    {
+      "question": "鹿児島県の水道管路の更新率はどのくらい？",
+      "answer": "2024年度（2025年3月31日末）の水道管路の更新率は0.49%で、47都道府県中27位です。年度内に更新した水道管路延長は102.04kmで、16位でした。"
+    },
+    {
+      "question": "鹿児島県の上水道年間給水量は以前と比べてどう変わった？",
+      "answer": "上水道年間給水量は、2000年度の174,041千m³に対し、2022年度は189,201千m³です。2022年度の順位は47都道府県中23位でした。"
+    }
+  ]
+}

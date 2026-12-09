@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "熊本県の物価・消費は、食料が2025年に103.3(全国=100)で47都道府県中2位と、最も高い水準に近い位置にあります。家賃除く総合は100.8(全国=100)で7位です。総合は99.8(全国=100)で13位、住居は95.1(全国=100)で14位でした。一方、光熱・水道は99(全国=100)で37位と、順位は下位に入ります。食料は2013年の99.3(全国=100)から2025年の103.3(全国=100)になりました。",
+  "faq": [
+    {
+      "question": "熊本県の食料の物価は全国で何位？",
+      "answer": "熊本県の食料は2025年に103.3(全国=100)で、47都道府県中2位です。全国の水準を上回っており、最も高い順位に近い位置です。2013年は99.3(全国=100)でした。"
+    },
+    {
+      "question": "熊本県の物価の総合は全国で何位？",
+      "answer": "熊本県の総合は2025年に99.8(全国=100)で、47都道府県中13位です。2013年は98.1(全国=100)でした。家賃除く総合は100.8(全国=100)で7位です。"
+    },
+    {
+      "question": "熊本県の光熱・水道の物価は全国で何位？",
+      "answer": "熊本県の光熱・水道は2025年に99(全国=100)で、47都道府県中37位です。2013年は100.1(全国=100)でした。今回の指標の中では順位が低い項目です。"
+    },
+    {
+      "question": "熊本県の住居の物価は全国で何位？",
+      "answer": "熊本県の住居は2025年に95.1(全国=100)で、47都道府県中14位です。2013年の91.5(全国=100)と比べると、値は95.1(全国=100)になっています。"
+    }
+  ]
+}

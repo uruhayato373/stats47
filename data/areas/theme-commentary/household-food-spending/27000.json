@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "大阪府のエンゲル係数は2025年に33.6%で、47都道府県中1位（最も高い）です。2007年は26.8%でした。牛肉の購入量は2025年に8,021gで3位、パンの購入量は44,607gで6位と上位です。食料費は117万円で10位、外食の支出額は20.7万円で11位です。一方、消費支出総額は349万円で36位にとどまります。",
+  "faq": [
+    {
+      "question": "大阪府のエンゲル係数は全国で何位？",
+      "answer": "大阪府のエンゲル係数は2025年に33.6%で、47都道府県中1位です。全国で最も高い水準にあります。2007年は26.8%でした。"
+    },
+    {
+      "question": "大阪府の牛肉やパンの購入量は全国で何位？",
+      "answer": "2025年の牛肉の購入量は8,021gで47都道府県中3位です。パンの購入量は44,607gで6位です。2007年は牛肉が9,458g、パンが47,762gでした。"
+    },
+    {
+      "question": "大阪府の外食の支出額は全国で何位？",
+      "answer": "大阪府の外食の支出額は2025年に20.7万円で、47都道府県中11位です。2000年は18.1万円でした。"
+    },
+    {
+      "question": "大阪府の食料費と消費支出総額は全国で何位？",
+      "answer": "2025年の食料費は117万円で10位と上位です。消費支出総額は349万円で36位です。2000年は食料費が102万円、消費支出総額が362万円でした。"
+    }
+  ]
+}

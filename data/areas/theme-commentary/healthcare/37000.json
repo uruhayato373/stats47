@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "香川県の医療・健康では、病床利用率が2023年に70.1%で、47都道府県中44位と低い方から数えて4番目です。一方、1人当たり国民医療費は2022年度に42.3万円で10位、医師数は2022年に人口10万人当たり290.5人で14位でした。看護師・准看護師数は人口10万人当たり1,282.8人で14位、一般病院数は2023年に人口10万人当たり8.1施設で14位です。一般病院の平均在院日数は1975年の50.2日から2023年の21.6日になりました。",
+  "faq": [
+    {
+      "question": "香川県の医師数は全国で何位？",
+      "answer": "香川県の医師数は2022年に人口10万人当たり290.5人で、47都道府県中14位（多い方から数えた順位）です。1975年は114.1人でした。"
+    },
+    {
+      "question": "香川県の1人当たり国民医療費は全国で何位？",
+      "answer": "香川県の1人当たり国民医療費は2022年度に42.3万円で、47都道府県中10位（高い方から数えた順位）です。1999年度は28.2万円でした。"
+    },
+    {
+      "question": "香川県の病床利用率は全国で何位？",
+      "answer": "香川県の病床利用率は2023年に70.1%で、47都道府県中44位と低い方に位置します。1975年は80.9%でした。"
+    },
+    {
+      "question": "香川県の一般病院の平均在院日数は何日？",
+      "answer": "香川県の一般病院の平均在院日数は2023年に21.6日で、47都道府県中31位です。1975年は50.2日でした。"
+    }
+  ]
+}

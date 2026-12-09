@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "佐賀県の交通空白と生活アクセスを見ると、バス事業者数は2013年度で49社にとどまり、47都道府県中45位で下位です。1975年度は6社でした。道の駅数は2026年で11か所の43位、鉄道駅数は2024年で88駅の41位、自家用車通勤・通学者数は2020年で28.3万人の40位と、いずれも少ない側にあります。一方、他市区町村への通勤者比率は2020年で32.3%、24位で中位です。1975年は18.9%でした。",
+  "faq": [
+    {
+      "question": "佐賀県の鉄道駅数は全国で何位？",
+      "answer": "佐賀県の鉄道駅数は2024年で88駅で、47都道府県中41位です。順位は少ない側に位置しています。"
+    },
+    {
+      "question": "佐賀県のバス事業者数は全国で何位？",
+      "answer": "佐賀県のバス事業者数は2013年度で49社で、47都道府県中45位です。1975年度は6社でした。全国では少ない側です。"
+    },
+    {
+      "question": "佐賀県の道の駅は何か所で、全国で何位？",
+      "answer": "佐賀県の道の駅数は2026年で11か所で、47都道府県中43位です。全国の中では少ない側に入ります。"
+    },
+    {
+      "question": "佐賀県の他市区町村への通勤者比率は全国で何位？",
+      "answer": "佐賀県の他市区町村への通勤者比率は2020年で32.3%で、47都道府県中24位です。1975年は18.9%でした。全国では中位にあたります。"
+    }
+  ]
+}

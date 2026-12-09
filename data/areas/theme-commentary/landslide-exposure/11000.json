@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "埼玉県の土砂災害警戒区域数は2026年6月30日時点で5,236区域で、47都道府県中42位と少ない側にあります。特別警戒区域数は4,708区域で41位です。種類別では土石流の警戒区域が1,497区域で43位、特別警戒区域が1,212区域で42位です。急傾斜地崩壊は警戒区域が3,618区域、特別警戒区域が3,496区域で、いずれも39位です。一方、地滑りの特別警戒区域は0区域で、2位です。",
+  "faq": [
+    {
+      "question": "埼玉県の土砂災害警戒区域数は全国で何位？",
+      "answer": "埼玉県の土砂災害警戒区域数は2026年6月30日時点で5,236区域で、47都道府県中42位です。特別警戒区域数は4,708区域で41位です。"
+    },
+    {
+      "question": "埼玉県の土石流の警戒区域数は全国で何位？",
+      "answer": "埼玉県の土石流の警戒区域数は2026年6月30日時点で1,497区域で、47都道府県中43位です。特別警戒区域は1,212区域で42位です。"
+    },
+    {
+      "question": "埼玉県の急傾斜地崩壊の警戒区域数は何区域？",
+      "answer": "埼玉県の急傾斜地崩壊の警戒区域数は2026年6月30日時点で3,618区域で、47都道府県中39位です。特別警戒区域は3,496区域で、こちらも39位です。"
+    },
+    {
+      "question": "埼玉県の地滑りの特別警戒区域はいくつ？",
+      "answer": "埼玉県の地滑りの特別警戒区域数は2026年6月30日時点で0区域で、47都道府県中2位です。地滑りの警戒区域数は121区域で33位です。"
+    }
+  ]
+}

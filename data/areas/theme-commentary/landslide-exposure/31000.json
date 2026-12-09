@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "鳥取県の土砂災害警戒区域数は、2026年6月30日時点で6,307区域で、47都道府県中40位です。全国では少ない側にあたります。土砂災害特別警戒区域数は5,273区域で39位です。急傾斜地崩壊では、警戒区域数が3,567区域、特別警戒区域数が3,476区域で、どちらも40位です。土石流の警戒区域数は2,619区域で34位、特別警戒区域数は1,797区域で34位です。いずれも2026年6月30日時点の値です。",
+  "faq": [
+    {
+      "question": "鳥取県の土砂災害警戒区域数は全国で何位？",
+      "answer": "鳥取県の土砂災害警戒区域数は、2026年6月30日時点で6,307区域です。47都道府県中40位で、全国の中では少ない側に位置しています。"
+    },
+    {
+      "question": "鳥取県の土砂災害特別警戒区域数はいくつ？",
+      "answer": "鳥取県の土砂災害特別警戒区域数は、2026年6月30日時点で5,273区域です。47都道府県中39位で、警戒区域数の6,307区域とあわせて確認できます。"
+    },
+    {
+      "question": "鳥取県の急傾斜地崩壊の警戒区域数は全国で何位？",
+      "answer": "鳥取県の急傾斜地崩壊の警戒区域数は3,567区域で、47都道府県中40位です。特別警戒区域数は3,476区域で、こちらも40位です。いずれも2026年6月30日時点の値です。"
+    },
+    {
+      "question": "鳥取県の土石流と地滑りの警戒区域数はどのくらい？",
+      "answer": "2026年6月30日時点で、土石流の警戒区域数は2,619区域で34位、特別警戒区域数は1,797区域で34位です。地滑りの警戒区域数は121区域で33位、特別警戒区域数は0区域です。"
+    }
+  ]
+}

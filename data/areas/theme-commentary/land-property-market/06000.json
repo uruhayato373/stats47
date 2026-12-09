@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "山形県の住宅地は、2025年1月1日の公示価格中央値（100〜300㎡未満）が28,600円/m²で、47都道府県中44位と低い水準です。2025年中の取引単価中央値（同規模）は31,000円/m²で43位でした。住民1人あたり固定資産税は2022年度で6万円、42位で、2010年度の5.3万円から2022年度の6万円になっています。一方、2024年の住宅地地価変動率は-0.2%で20位と中位でした。取引価格の標本数は327件で37位です。",
+  "faq": [
+    {
+      "question": "山形県の住宅地の取引単価中央値は全国で何位？",
+      "answer": "2025年中の住宅地の取引単価中央値（100〜300㎡未満）は31,000円/m²で、47都道府県中43位です。全国の中では低い側に位置しています。"
+    },
+    {
+      "question": "山形県の住宅地の公示価格は全国で何位？",
+      "answer": "2025年1月1日時点の住宅地の公示価格中央値（100〜300㎡未満）は28,600円/m²で、47都道府県中44位です。取引単価中央値の31,000円/m²より低い値になっています。"
+    },
+    {
+      "question": "山形県の住宅地の地価変動率は全国で何位？",
+      "answer": "2024年の住宅地地価変動率は-0.2%で、47都道府県中20位です。マイナスのため前年より下落しています。最初に記録された1976年は2.2%で、プラスでした。順位は中位にあたります。"
+    },
+    {
+      "question": "山形県の民営家賃は全国で何位？",
+      "answer": "2024年の民営家賃は3.3㎡あたり月額3,875円で、47都道府県中31位です。1975年は1,010円でした。"
+    }
+  ]
+}

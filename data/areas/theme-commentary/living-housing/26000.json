@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "京都府の単独世帯割合は2020年に41.2％で、47都道府県中3位と最も高い水準に近い位置にあります。1980年は18.41％でした。DID（人口集中地区）の人口密度はDID面積1km²当たり8,132.8人で5位です。一方、借家の1住宅当たり延べ面積は2023年に41.5m²で46位と、最も少ない側にあります。核家族世帯率は2020年に52.32％で41位、持ち家の1住宅当たり延べ面積は110.5m²で40位です。世帯数は119万世帯で12位です。",
+  "faq": [
+    {
+      "question": "京都府の単独世帯割合は全国で何位？",
+      "answer": "京都府の単独世帯割合は2020年に41.2％で、47都道府県中3位です。1980年は18.41％でした。単独世帯の割合は、この期間に18.41％から41.2％へ上がっています。"
+    },
+    {
+      "question": "京都府の借家の広さは全国で何位？",
+      "answer": "京都府の借家の1住宅当たり延べ面積は2023年に41.5m²で、47都道府県中46位と、最も少ない側です。1978年は42.9m²でした。持ち家は110.5m²で40位です。"
+    },
+    {
+      "question": "京都府の空き家率は全国で何位？",
+      "answer": "京都府の空き家率は2023年に13.1％で、47都道府県中38位です。1978年は8％でした。持ち家率は2023年に60.7％で39位、1978年は60.9％でした。"
+    },
+    {
+      "question": "京都府のDID人口密度は全国で何位？",
+      "answer": "京都府のDID人口密度は2020年にDID面積1km²当たり8,132.8人で、47都道府県中5位です。2000年は8,454.2人でした。世帯数は2020年に119万世帯で12位です。"
+    }
+  ]
+}

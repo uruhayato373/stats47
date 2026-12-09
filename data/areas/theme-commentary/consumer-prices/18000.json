@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "福井県の2025年の消費者物価地域差指数は、総合が全国を100として99.3で、47都道府県中19位です。目立つのは食料で102.2と全国より高く、9位に入っています。一方、住居は87.3で37位、光熱・水道は99.8で34位と、順位は下位です。住居は2013年の98.4から87.3へ下がり、光熱・水道は2013年の90.7から99.8へ上がりました。家賃を除く総合は99.6で20位です。",
+  "faq": [
+    {
+      "question": "福井県の物価（総合）は全国で何位？",
+      "answer": "2025年の福井県の総合は全国を100として99.3で、47都道府県中19位です。2013年は99.6でした。"
+    },
+    {
+      "question": "福井県の食料の物価は全国で何位？",
+      "answer": "2025年の福井県の食料は全国を100として102.2で、47都道府県中9位です。全国の水準より高く、2013年の101.8から上がっています。"
+    },
+    {
+      "question": "福井県の住居の物価は全国と比べてどうですか？",
+      "answer": "2025年の福井県の住居は全国を100として87.3で、47都道府県中37位です。2013年の98.4から下がっています。"
+    },
+    {
+      "question": "福井県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の福井県の光熱・水道は全国を100として99.8で、47都道府県中34位です。2013年は90.7で、そこから上がっています。"
+    }
+  ]
+}

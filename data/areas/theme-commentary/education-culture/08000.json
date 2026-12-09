@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "茨城県の教育・文化は、順位が低めの指標が目立ちます。県内大学入学割合（同県出身入学者中）は18.1%で47都道府県中42位、図書館数は人口100万人当たり23.5館で40位、演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は3.8%で40位です。一方、教員1人当たり小学校児童数は13.39人で18位でした。1975年度の23.86人と比べて、2024年度は13.39人になっています。",
+  "faq": [
+    {
+      "question": "茨城県の図書館数は全国で何位？",
+      "answer": "茨城県の図書館数は、2021年に人口100万人当たり23.5館で、47都道府県中40位です。1975年は4.3館でした。"
+    },
+    {
+      "question": "茨城県の県内大学入学割合は全国で何位？",
+      "answer": "茨城県の県内大学入学割合（同県出身入学者中）は2024年度に18.1%で、47都道府県中42位です。1980年度も18.1%でした。"
+    },
+    {
+      "question": "茨城県の教員1人当たり小学校児童数は全国で何位？",
+      "answer": "茨城県の教員1人当たり小学校児童数は2024年度に13.39人で、47都道府県中18位です。1975年度は23.86人でした。"
+    },
+    {
+      "question": "茨城県の高等学校数は全国で何位？",
+      "answer": "茨城県の高等学校数は、2024年度に可住地100km²当たり3.03校で、47都道府県中32位です。1975年度は2.64校でした。"
+    }
+  ]
+}

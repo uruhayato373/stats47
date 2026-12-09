@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "福岡県の転職率は2022年に5.4%で、47都道府県中1位、最も高い水準です。失業率も2020年に4.6%で2位と高く、就業異動率は2022年に8.6%で7位でした。一方、有効求人倍率は2022年度に1.17倍で36位、就職率（公共職業安定所）は2021年度に4.4%で38位と下位です。転職率は1977年の3.3%から2022年の5.4%になりました。",
+  "faq": [
+    {
+      "question": "福岡県の転職率は全国で何位？",
+      "answer": "福岡県の転職率は2022年に5.4%で、47都道府県中1位、最も高い水準です。1977年は3.3%でした。"
+    },
+    {
+      "question": "福岡県の失業率は全国で何位？",
+      "answer": "福岡県の失業率は2020年に4.6%で、47都道府県中2位でした。1975年は3.8%でした。"
+    },
+    {
+      "question": "福岡県の有効求人倍率は全国で何位？",
+      "answer": "福岡県の有効求人倍率は2022年度に1.17倍で、47都道府県中36位でした。1975年度は0.3倍でした。"
+    },
+    {
+      "question": "福岡県のテレワーク率は全国で何位？",
+      "answer": "福岡県のテレワーク率は2022年に15.5%で、47都道府県中10位でした。"
+    }
+  ]
+}

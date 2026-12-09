@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "三重県の2025年の物価は、総合が全国を100として98.1で、47都道府県中31位です。順位が最も低いのは住居の88.9で33位、家賃を除く総合の98.6も33位でした。食料は98.7で32位、光熱・水道は100.4で31位です。2013年と比べると、総合は98.2から98.1、食料は99.8から98.7、住居は90.7から88.9となっています。光熱・水道は96.4から100.4です。",
+  "faq": [
+    {
+      "question": "三重県の物価（総合）は全国で何位？",
+      "answer": "2025年の三重県の総合は全国を100として98.1で、47都道府県中31位です。2013年は98.2でした。"
+    },
+    {
+      "question": "三重県の住居の物価は全国と比べてどのくらい？",
+      "answer": "2025年の三重県の住居は全国を100として88.9で、47都道府県中33位です。2013年は90.7でした。"
+    },
+    {
+      "question": "三重県の食料の物価は全国で何位？",
+      "answer": "2025年の三重県の食料は全国を100として98.7で、47都道府県中32位です。2013年は99.8でした。"
+    },
+    {
+      "question": "三重県の光熱・水道の物価は全国と比べて高い？",
+      "answer": "2025年の三重県の光熱・水道は全国を100として100.4で、47都道府県中31位です。2013年は96.4でした。"
+    }
+  ]
+}

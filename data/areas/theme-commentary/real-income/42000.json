@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "長崎県の等価金融資産残高ジニ係数（総世帯）は2019年で0.68、47都道府県中9位と、順位が高めです。一方、実収入（勤労者世帯・1世帯当たり月額）は2025年に57.2万円で42位、可処分所得は2025年に47.7万円で41位にとどまります。消費支出（全費目）は2024年に27.3万円で37位、平均貯蓄率は2024年に33%で34位です。可処分所得は1975年の22万円から2025年の47.7万円になりました。",
+  "faq": [
+    {
+      "question": "長崎県の可処分所得は全国で何位？",
+      "answer": "長崎県の可処分所得は2025年に47.7万円で、47都道府県中41位です。1975年は22万円でした。"
+    },
+    {
+      "question": "長崎県の実収入（勤労者世帯）は全国で何位？",
+      "answer": "長崎県の勤労者世帯の実収入（1世帯当たり月額）は2025年に57.2万円で、47都道府県中42位です。1975年は24.3万円でした。"
+    },
+    {
+      "question": "長崎県の平均貯蓄率は全国で何位？",
+      "answer": "長崎県の平均貯蓄率は2024年に33%で、47都道府県中34位です。1975年は20.2%でした。"
+    },
+    {
+      "question": "長崎県の金融資産残高のジニ係数は全国で何位？",
+      "answer": "長崎県の等価金融資産残高ジニ係数（総世帯）は2019年に0.68で、47都道府県中9位です。等価可処分所得ジニ係数（総世帯）は0.28で20位でした。"
+    }
+  ]
+}

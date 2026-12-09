@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "大分県は、2025年度の小学5年男子の体力合計点が56.14点で47都道府県中1位、小学5年女子も56.84点で4位と、子どもの体力が全国の上位にあります。一方、2021年のスポーツ年間行動者率（10歳以上）は63.1%で28位です。1996年は74.5%でした。2024年10〜11月調査の歩数は、20〜64歳の男性が1日8,048歩で32位、女性が6,801歩で30位です。",
+  "faq": [
+    {
+      "question": "大分県の小学5年生の体力は全国で何位？",
+      "answer": "2025年度の体力合計点は、小学5年男子が56.14点で47都道府県中1位、小学5年女子が56.84点で4位です。男女とも全国の上位に入っています。"
+    },
+    {
+      "question": "大分県のスポーツ年間行動者率は全国で何位？",
+      "answer": "2021年の10歳以上のスポーツ年間行動者率は63.1%で、47都道府県中28位です。1996年は74.5%でした。"
+    },
+    {
+      "question": "大分県の人は1日にどれくらい歩いている？",
+      "answer": "2024年10〜11月調査（20〜64歳・年齢調整）では、男性が1日8,048歩で47都道府県中32位、女性が6,801歩で30位です。"
+    },
+    {
+      "question": "大分県の体育館や社会体育施設は全国でどのくらい？",
+      "answer": "社会体育施設数は2021年に人口100万人当たり510.8施設で24位です。2024年10月1日現在の体育館設置箇所数は、小学校が236箇所で31位、中学校が120箇所で30位です。"
+    }
+  ]
+}

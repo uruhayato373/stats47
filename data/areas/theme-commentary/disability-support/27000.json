@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大阪府で順位が低めなのは知的障害者援護施設に関する指標です。2011年の人口10万人当たり定員数は19.4人で47都道府県中42位、在所者数は20.1人で同じく42位、人口100万人当たり施設数は5.3所で41位でした。精神及び行動の障害の入院受療率は2023年度に人口10万人あたり138人で39位です。障害者就職率は2024年度に44.3%で31位と中位より下で、2019年度の42.5%から数字が上がっています。",
+  "faq": [
+    {
+      "question": "大阪府の知的障害者援護施設数は全国で何位？",
+      "answer": "2011年の大阪府の知的障害者援護施設数は、人口100万人当たり5.3所で、47都道府県中41位です。1975年は1.9所でした。定員数は人口10万人当たり19.4人で42位です。"
+    },
+    {
+      "question": "大阪府の障害者就職率は全国で何位？",
+      "answer": "2024年度のハローワークでの障害者就職率は44.3%で、47都道府県中31位です。2019年度は42.5%でした。"
+    },
+    {
+      "question": "大阪府の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の身体障害者手帳交付数は人口千人当たり42.6人で、47都道府県中22位です。1975年度は14.1人でした。"
+    },
+    {
+      "question": "大阪府の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の受療率は、外来が人口10万人あたり216人で23位、入院が人口10万人あたり138人で39位です。入院は順位が低い側にあたります。"
+    }
+  ]
+}

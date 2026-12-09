@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "石川県の太陽光発電機のある住宅率は2023年に3.4%で、47都道府県中39位と最も低い側です。産業部門の最終エネルギー消費量は2023年度（暫定値）に24,377.77TJで38位でした。家庭乗用車は8,762.79TJで35位、2022年度の最終エネルギー消費量は105,695TJで34位です。この最終エネルギー消費量は2007年度の126,702TJから減っています。",
+  "faq": [
+    {
+      "question": "石川県の最終エネルギー消費量は全国で何位？",
+      "answer": "石川県の2022年度の最終エネルギー消費量は105,695TJで、47都道府県中34位です。2007年度は126,702TJで、最新の値はそれより小さくなっています。"
+    },
+    {
+      "question": "石川県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "石川県の2023年の太陽光発電機のある住宅率は3.4%で、47都道府県中39位です。順位は全国で最も低い側にあたります。"
+    },
+    {
+      "question": "石川県の1人当たり最終エネルギー消費量はどれくらい？",
+      "answer": "石川県の2022年度の1人当たり最終エネルギー消費量は94.6GJで、47都道府県中32位です。2007年度は108.03GJでした。"
+    },
+    {
+      "question": "石川県の電力需要量は全国で何位？",
+      "answer": "石川県の2023年度の電力需要量は8,819,780MWhで、47都道府県中29位です。2016年度は9,327,067MWhでした。"
+    }
+  ]
+}

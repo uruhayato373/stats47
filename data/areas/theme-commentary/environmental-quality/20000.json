@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "長野県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。公害苦情受付件数は人口10万人当たり52件で5位と多い水準です。1975年度は65.6件でした。下水道処理人口普及率は2023年度に85.5%で10位です。BOD汚濁負荷量は2019年度に9,663.5kg/日で16位、2011年度は3,978.2kg/日でした。",
+  "faq": [
+    {
+      "question": "長野県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "長野県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。2024年度の達成局数は12局で、総測定局数も12局です。"
+    },
+    {
+      "question": "長野県の公害苦情受付件数は全国で何位？",
+      "answer": "長野県の公害苦情受付件数は2023年度に人口10万人当たり52件で、47都道府県中5位です。大きい順の5位にあたります。1975年度は65.6件でした。"
+    },
+    {
+      "question": "長野県の下水道処理人口普及率は全国で何位？",
+      "answer": "長野県の下水道処理人口普及率は2023年度に85.5%で、47都道府県中10位です。全国でも高いほうに入ります。"
+    },
+    {
+      "question": "長野県のBODやCODの汚濁負荷量は全国で何位？",
+      "answer": "2019年度のBOD汚濁負荷量は9,663.5kg/日で16位、COD汚濁負荷量は26,841.7kg/日で18位です。2011年度はBODが3,978.2kg/日、CODが7,181.9kg/日でした。"
+    }
+  ]
+}

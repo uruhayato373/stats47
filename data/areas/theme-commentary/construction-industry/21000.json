@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岐阜県の建設業は、許可業者数が2023年度に8,181業者で47都道府県中14位と、比較的上位に位置します。元請完成工事高は2023年度に1.1兆円で16位で、1975年度の4,445億円と比べて大きな水準です。2020年の建設業就業者総数（常住地別）は7.6万人で16位、女性の建設業就業者は1.4万人で16位でした。建築技術者の推計年収は2023年に553万円で25位と、中位にあります。",
+  "faq": [
+    {
+      "question": "岐阜県の建設業の許可業者数は全国で何位？",
+      "answer": "岐阜県の建設業の許可業者数は、2023年度に8,181業者で、47都道府県中14位です。2000年度は5,751業者でした。"
+    },
+    {
+      "question": "岐阜県の元請完成工事高は全国で何位？",
+      "answer": "岐阜県の元請完成工事高は、2023年度に1.1兆円で、47都道府県中16位です。最初の年である1975年度は4,445億円でした。"
+    },
+    {
+      "question": "岐阜県の建設業の就業者は全国で何位？",
+      "answer": "2020年の岐阜県の建設業就業者総数（常住地別）は7.6万人で、47都道府県中16位です。30歳未満は7,925人で17位、55歳以上は2.9万人で17位、女性は1.4万人で16位でした。"
+    },
+    {
+      "question": "岐阜県の建築技術者の推計年収は全国で何位？",
+      "answer": "岐阜県の建築技術者の推計年収は、2023年に553万円で、47都道府県中25位です。2020年は518万円でした。"
+    }
+  ]
+}

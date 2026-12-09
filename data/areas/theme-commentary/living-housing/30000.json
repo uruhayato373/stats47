@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "和歌山県の空き家率は2023年に21.2%で、47都道府県中2位と高い順位です。1978年は9.1%でした。核家族世帯率も2020年に59.29%で2位です。1980年は61.16%でした。持ち家率は2023年に73.8%で5位、借家の1住宅当たり延べ面積は52.1m²で4位です。一方、2020年の世帯数は39.4万世帯で39位、DID（人口集中地区）の1km²当たり人口密度は3,977.1人で40位でした。",
+  "faq": [
+    {
+      "question": "和歌山県の空き家率は全国で何位？",
+      "answer": "和歌山県の空き家率は2023年に21.2%で、47都道府県中2位です。全国で最も高い部類に入ります。1978年は9.1%でした。"
+    },
+    {
+      "question": "和歌山県の持ち家率は全国で何位？",
+      "answer": "和歌山県の持ち家率は2023年に73.8%で、47都道府県中5位です。1978年の67.6%から、最新の値は73.8%となっています。"
+    },
+    {
+      "question": "和歌山県の核家族世帯率は全国で何位？",
+      "answer": "和歌山県の核家族世帯率は2020年に59.29%で、47都道府県中2位です。1980年は61.16%でした。"
+    },
+    {
+      "question": "和歌山県の借家の広さは全国で何位？",
+      "answer": "和歌山県の借家の1住宅当たり延べ面積は2023年に52.1m²で、47都道府県中4位です。1978年は40.9m²でした。持ち家は123.8m²で29位です。"
+    }
+  ]
+}

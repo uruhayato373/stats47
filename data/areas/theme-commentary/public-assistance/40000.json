@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "public-assistance",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "poverty-support-new-consultation-cases",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "persons-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-assistance-expenses-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "public-assistance-facility-capacity-per-1000",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福岡県の生活保護費（都道府県財政）は2022年度に342億円で、47都道府県中1位、最も多い水準です。生活保護被保護実人員は2023年度に人口千人あたり23.28人で5位、被保護実世帯数は一般世帯千世帯あたり40.56世帯で6位です。生活困窮者支援の新規相談受付件数も2024年度に1.4万件で6位でした。一方、保護施設定員数は被保護実人員千人あたり4人で、42位と少ない側です。被保護実人員は1975年度の37.94人から2023年度の23.28人になっています。",
+  "faq": [
+    {
+      "question": "福岡県の生活保護費は全国で何位？",
+      "answer": "福岡県の生活保護費（都道府県財政）は2022年度に342億円で、47都道府県中1位です。1975年度は288億円でした。"
+    },
+    {
+      "question": "福岡県の生活保護を受けている人の割合は全国で何位？",
+      "answer": "2023年度の被保護実人員（月平均）は人口千人あたり23.28人で、47都道府県中5位です。1975年度は37.94人でした。"
+    },
+    {
+      "question": "福岡県の生活困窮者支援の相談件数は全国で何位？",
+      "answer": "2024年度の生活困窮者支援の新規相談受付件数は1.4万件で、47都道府県中6位です。"
+    },
+    {
+      "question": "福岡県の保護施設の定員は全国で何位？",
+      "answer": "2023年度の保護施設定員数は被保護実人員千人あたり4人で、47都道府県中42位と少ない側です。1975年度は2.5人でした。"
+    }
+  ]
+}

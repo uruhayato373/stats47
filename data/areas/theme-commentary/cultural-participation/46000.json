@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "鹿児島県で目立つのは、女性の休養・くつろぎ時間が2021年に毎日の平均で106分で、47都道府県中47位（最も短い）という点です。有業男性の趣味・娯楽時間も38分で46位と下位にあります。一方、男性の休養・くつろぎ時間は119分で20位でした。鑑賞や制作の行動者率は、クラシック音楽鑑賞が2.6％で39位、美術鑑賞が8.7％、演芸・演劇・舞踊鑑賞が4％、絵画・彫刻の制作が2.6％で、いずれも36位です。",
+  "faq": [
+    {
+      "question": "鹿児島県の女性の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の鹿児島県の女性の休養・くつろぎ時間は週全体の総平均で毎日106分で、47都道府県中47位、最も短い結果でした。1981年は83分でした。"
+    },
+    {
+      "question": "鹿児島県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の鹿児島県の美術鑑賞の行動者率は8.7％で、47都道府県中36位です。演芸・演劇・舞踊鑑賞は4％で、同じく36位でした。"
+    },
+    {
+      "question": "鹿児島県のクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の鹿児島県のクラシック音楽鑑賞の行動者率は2.6％で、47都道府県中39位でした。絵画・彫刻の制作の行動者率も2.6％で、こちらは36位です。"
+    },
+    {
+      "question": "鹿児島県の図書館の貸出冊数はどう変わった？",
+      "answer": "鹿児島県の図書館館外貸出冊数は、2007年度の534万冊に対し、2020年度は553万冊でした。2020年度の順位は47都道府県中28位です。"
+    }
+  ]
+}

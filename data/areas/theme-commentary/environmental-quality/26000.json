@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "京都府はPM2.5環境基準達成率（一般局）が2024年度に100%で、47都道府県中1位です。2022年度も100%でした。下水道処理人口普及率は2023年度に95.6%で、4位です。水質の汚濁負荷量では、2019年度のBOD汚濁負荷量が714.7kg/日で46位、SS汚濁負荷量が1,192.8kg/日で43位、COD汚濁負荷量が7,978.1kg/日で36位でした。BODは2011年度の1,772.2kg/日から2019年度に714.7kg/日となっています。",
+  "faq": [
+    {
+      "question": "京都府のPM2.5環境基準達成率は全国で何位？",
+      "answer": "京都府の一般局のPM2.5環境基準達成率は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。達成局数は22局で、11位です。"
+    },
+    {
+      "question": "京都府の下水道処理人口普及率は全国で何位？",
+      "answer": "京都府の下水道処理人口普及率は2023年度に95.6%で、47都道府県中4位です。全国の中でも高い水準にあります。"
+    },
+    {
+      "question": "京都府のBOD汚濁負荷量は全国で何位？",
+      "answer": "京都府のBOD汚濁負荷量は2019年度に714.7kg/日で、大きい順に47都道府県中46位です。全国で2番目に少ない水準です。2011年度は1,772.2kg/日でした。"
+    },
+    {
+      "question": "京都府の公害苦情受付件数は全国で何位？",
+      "answer": "京都府の公害苦情受付件数は2023年度に人口10万人当たり34.8件で、大きい順に47都道府県中25位です。1975年度は37.5件でした。"
+    }
+  ]
+}

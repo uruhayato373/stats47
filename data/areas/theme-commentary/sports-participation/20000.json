@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "長野県は、人口100万人当たりの社会体育施設数が2021年に899.2施設で、47都道府県中3位と全国でも上位です。1978年は208.5施設でした。小学校体育館は383箇所で15位、中学校体育館は202箇所で14位と、いずれも上位にあります。一方、女性の歩数（20〜64歳・年齢調整）は1日6,744歩で33位、小学5年女子の体力合計点は53.65点で33位です。スポーツ年間行動者率（10歳以上）は2021年に64%で23位で、1996年の78.6%より低くなっています。",
+  "faq": [
+    {
+      "question": "長野県の社会体育施設数は全国で何位？",
+      "answer": "人口100万人当たりの社会体育施設数は2021年に899.2施設で、47都道府県中3位です。大きい順で上から3番目にあたります。1978年は208.5施設でした。"
+    },
+    {
+      "question": "長野県のスポーツ年間行動者率は全国で何位？",
+      "answer": "10歳以上のスポーツ年間行動者率は2021年に64%で、47都道府県中23位です。1996年は78.6%でした。"
+    },
+    {
+      "question": "長野県の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の20〜64歳（年齢調整）では、男性が1日8,410歩で17位、女性が1日6,744歩で33位です。"
+    },
+    {
+      "question": "長野県の小学5年生の体力合計点は全国で何位？",
+      "answer": "2025年度の小学5年の体力合計点は、男子が53.44点で47都道府県中17位、女子が53.65点で33位です。"
+    }
+  ]
+}

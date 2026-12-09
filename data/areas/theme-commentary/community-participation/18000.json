@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "voter-turnout-governor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "福井県の市民参加と地域活動では、投票率の高さが目立ちます。2019年の都道府県議会議員選挙投票率は59.4%で、41都道府県中2位です。都道府県知事選挙投票率も58.35%で、11都道府県中2位でした。まちづくり活動の年間行動者率（10歳以上）は2021年に12.1%で47都道府県中7位、ボランティア年間行動者率（10歳以上）は21.7%で11位です。一方、図書館登録者数は2020年度に13.3万人で、47都道府県中45位となっています。",
+  "faq": [
+    {
+      "question": "福井県の都道府県議会議員選挙投票率は全国で何位？",
+      "answer": "2019年の福井県の都道府県議会議員選挙投票率は59.4%で、41都道府県中2位です。2007年は64.42%でした。"
+    },
+    {
+      "question": "福井県のボランティア年間行動者率は全国で何位？",
+      "answer": "2021年の福井県のボランティア年間行動者率（10歳以上）は21.7%で、47都道府県中11位です。2001年は36.7%でした。"
+    },
+    {
+      "question": "福井県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "2021年の福井県のまちづくり活動の年間行動者率（10歳以上）は12.1%で、47都道府県中7位です。"
+    },
+    {
+      "question": "福井県の図書館登録者数は全国で何位？",
+      "answer": "2020年度の福井県の図書館登録者数は13.3万人で、47都道府県中45位です。2007年度は9.7万人でした。"
+    }
+  ]
+}

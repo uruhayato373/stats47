@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "長崎県で目立つのは乗合バス通勤・通学者数で、2020年は6万人と47都道府県中5位です。2010年の7.5万人から減っています。バス事業者は2013年度に127社で21位でした。一方、自家用車通勤・通学者数は2020年に36万人で33位、鉄道・電車通勤・通学者数は1.9万人で26位です。二人以上世帯千世帯当たりの自動車所有数量は2014年に1,448台で37位で、1979年の582台から増えています。",
+  "faq": [
+    {
+      "question": "長崎県の乗合バス通勤・通学者数は全国で何位？",
+      "answer": "2020年の長崎県の乗合バス通勤・通学者数は6万人で、47都道府県中5位です。2010年は7.5万人でした。"
+    },
+    {
+      "question": "長崎県の自動車所有数量は全国で何位？",
+      "answer": "2014年の二人以上世帯千世帯当たりの自動車所有数量は1,448台で、47都道府県中37位です。1979年は582台でした。"
+    },
+    {
+      "question": "長崎県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "2020年の自家用車通勤・通学者数は36万人で、47都道府県中33位です。2010年は34.5万人でした。"
+    },
+    {
+      "question": "長崎県の自動車等関係費は全国で何位？",
+      "answer": "2025年の県庁所在市・二人以上世帯の年間の自動車等関係費は28.3万円で、47都道府県中35位です。2000年は13.8万円でした。"
+    }
+  ]
+}

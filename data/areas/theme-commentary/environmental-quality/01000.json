@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "北海道はPM2.5環境基準達成率（一般局）が2024年度に100%で、47都道府県中1位です。水環境では2019年度のSS汚濁負荷量が85,488.9kg/日で4位、BOD汚濁負荷量が34,309.1kg/日、COD汚濁負荷量が88,819.2kg/日でいずれも5位と、負荷量は多い側にあります。下水道処理人口普及率は2023年度に92%で7位です。公害苦情受付件数は2023年度に人口10万人当たり18.8件で、44位でした。",
+  "faq": [
+    {
+      "question": "北海道のPM2.5環境基準達成率は全国で何位？",
+      "answer": "北海道のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。"
+    },
+    {
+      "question": "北海道の水質汚濁負荷量は全国で何位？",
+      "answer": "2019年度の北海道は、SS汚濁負荷量が85,488.9kg/日で4位、BOD汚濁負荷量が34,309.1kg/日で5位、COD汚濁負荷量が88,819.2kg/日で5位です。いずれも多い側の順位です。"
+    },
+    {
+      "question": "北海道の下水道処理人口普及率は全国で何位？",
+      "answer": "北海道の下水道処理人口普及率は2023年度に92%で、47都道府県中7位です。"
+    },
+    {
+      "question": "北海道の公害苦情受付件数は全国で何位？",
+      "answer": "北海道の公害苦情受付件数は2023年度に人口10万人当たり18.8件で、47都道府県中44位です。件数が多い順で並べると下位に近く、1975年度は28.6件でした。"
+    }
+  ]
+}

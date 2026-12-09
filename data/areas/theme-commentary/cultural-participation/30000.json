@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "和歌山県で目立つのは、女性の休養・くつろぎ時間が2021年に毎日平均118分で、47都道府県中8位（上位）と長いことです。一方、美術鑑賞の行動者率は2021年に8.1%で44位、演芸・演劇・舞踊鑑賞の行動者率は3.8%で40位と、鑑賞の分野は下位にあります。図書館館外貸出冊数は2020年度に375万冊で38位ですが、2007年度の313万冊より多くなっています。絵画・彫刻の制作の行動者率は3%で23位でした。",
+  "faq": [
+    {
+      "question": "和歌山県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "和歌山県の美術鑑賞の行動者率は2021年に8.1%で、47都道府県中44位です。全国では下位に近い水準です。演芸・演劇・舞踊鑑賞の行動者率も3.8%で40位でした。"
+    },
+    {
+      "question": "和歌山県の女性の休養・くつろぎ時間は全国で何位？",
+      "answer": "和歌山県の女性の休養・くつろぎ時間は2021年に毎日平均118分で、47都道府県中8位です。1981年の84分より長くなっています。男性は2021年に120分で18位でした。"
+    },
+    {
+      "question": "和歌山県の図書館の貸出冊数は全国で何位？",
+      "answer": "和歌山県の図書館館外貸出冊数は2020年度に375万冊で、47都道府県中38位です。2007年度は313万冊で、最新の値のほうが多くなっています。"
+    },
+    {
+      "question": "和歌山県の絵画・彫刻の制作をする人の割合は全国で何位？",
+      "answer": "和歌山県の絵画・彫刻の制作の行動者率は2021年に3%で、47都道府県中23位です。鑑賞の指標に比べると、順位は中位にあります。"
+    }
+  ]
+}

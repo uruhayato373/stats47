@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "熊本県は看護師・准看護師数が人口10万人あたり1,510.7人（2022年）で、47都道府県中5位と上位です。一般病院の平均在院日数も27.4日（2023年）で5位、一般病院数は人口10万人あたり9.5施設で7位です。1人当たり国民医療費は2022年度に43.3万円で8位、1999年度の29.8万円から上がっています。一方、生活習慣病による死亡は日本人人口10万人あたり655.8人（2023年）で28位です。",
+  "faq": [
+    {
+      "question": "熊本県の看護師・准看護師数は全国で何位？",
+      "answer": "2022年の看護師・准看護師数は人口10万人あたり1,510.7人で、47都道府県中5位です。1975年の458.2人から増えています。"
+    },
+    {
+      "question": "熊本県の医師数は全国で何位？",
+      "answer": "2022年の医師数は人口10万人あたり302.2人で、47都道府県中11位です。1975年は137.9人でした。"
+    },
+    {
+      "question": "熊本県の1人当たり国民医療費は全国で何位？",
+      "answer": "2022年度の1人当たり国民医療費は43.3万円で、47都道府県中8位です。1999年度は29.8万円でした。"
+    },
+    {
+      "question": "熊本県の一般病院の平均在院日数は何日で全国何位？",
+      "answer": "2023年の一般病院の平均在院日数は27.4日で、47都道府県中5位です。1975年の56.5日より短くなっています。"
+    }
+  ]
+}

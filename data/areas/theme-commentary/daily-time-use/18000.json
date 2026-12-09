@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "福井県の女性有業者の仕事時間は2021年に308分で、47都道府県中5位（最も長い側）です。女性有業者の趣味・娯楽時間は22分で44位と短い側にあります。男性の睡眠時間は487分で8位、男性の家事時間は29分で7位でした。女性の睡眠時間は471分で12位です。男性の家事時間は1991年の13分から29分になりました。",
+  "faq": [
+    {
+      "question": "福井県の男性の睡眠時間は全国で何位？",
+      "answer": "福井県の男性の睡眠時間は2021年に487分で、47都道府県中8位です。1986年は486分でした。女性の睡眠時間は2021年に471分で12位です。"
+    },
+    {
+      "question": "福井県の男性の家事時間は全国で何位？",
+      "answer": "福井県の男性の家事時間は2021年に29分で、47都道府県中7位です。1991年は13分でした。女性の家事時間は154分で20位で、1991年は165分でした。"
+    },
+    {
+      "question": "福井県の女性有業者の趣味・娯楽時間は全国で何位？",
+      "answer": "福井県の女性有業者の趣味・娯楽時間は2021年に22分で、47都道府県中44位です。1981年は16分でした。男性有業者は47分で25位です。"
+    },
+    {
+      "question": "福井県の女性有業者の仕事時間は全国で何位？",
+      "answer": "福井県の女性有業者の仕事時間は2021年に308分で、47都道府県中5位です。1981年は390分でした。男性有業者は387分で28位で、1981年は460分でした。"
+    }
+  ]
+}

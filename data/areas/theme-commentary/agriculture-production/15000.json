@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "新潟県の耕地面積は2024年度に166,500haで、47都道府県中2位です。農家数は2019年に62,556戸で5位、基幹的農業従事者数（販売農家）は2014年に6.2万人で7位でした。農業産出額は2024年に3,103億円で12位です。一方、農業就業者1人当たり農業産出額は2018年に310万円で28位でした。耕地面積は1975年度の219,400haから2024年度の166,500haになり、農家数は1975年の176,220戸から2019年の62,556戸になりました。",
+  "faq": [
+    {
+      "question": "新潟県の農業産出額は全国で何位？",
+      "answer": "新潟県の農業産出額は2024年に3,103億円で、47都道府県中12位です。1975年は3,366億円でした。"
+    },
+    {
+      "question": "新潟県の耕地面積は全国で何位？",
+      "answer": "新潟県の耕地面積は2024年度に166,500haで、47都道府県中2位です。1975年度は219,400haでした。"
+    },
+    {
+      "question": "新潟県の農家数は全国で何位？",
+      "answer": "新潟県の農家数は2019年に62,556戸で、47都道府県中5位です。1975年は176,220戸でした。"
+    },
+    {
+      "question": "新潟県の年間生乳生産量は全国で何位？",
+      "answer": "新潟県の年間生乳生産量は2025年（確報）に32,950tで、47都道府県中28位です。乳用牛の飼養戸数は2025年2月1日現在で122戸、20位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "青森県の教育・文化で最も目立つのは、演芸・演劇・舞踊鑑賞の行動者率（10歳以上）が3.2%で、47都道府県中47位と最も低いことです。学校の数も少なめで、可住地100km²当たりの高等学校数は1.94校で45位、小学校数は7.66校で44位、中学校数は4.7校で42位です。一方、県内大学入学割合（同県出身入学者中）は2024年度に38.8%で16位、公民館数は人口100万人当たり198.2館で18位でした。大学入学割合は1980年度の23%から2024年度の38.8%になっています。",
+  "faq": [
+    {
+      "question": "青森県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の青森県の演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は3.2%で、47都道府県中47位です。全国で最も低い順位にあたります。"
+    },
+    {
+      "question": "青森県の小学校数は全国で何位？",
+      "answer": "2024年度の青森県の小学校数は可住地100km²当たり7.66校で、47都道府県中44位です。1975年度は18.62校でした。"
+    },
+    {
+      "question": "青森県の県内大学入学割合は全国で何位？",
+      "answer": "2024年度の青森県の県内大学入学割合（同県出身入学者中）は38.8%で、47都道府県中16位です。1980年度の23%から、2024年度は38.8%になっています。"
+    },
+    {
+      "question": "青森県の公民館数は全国で何位？",
+      "answer": "2021年の青森県の公民館数は人口100万人当たり198.2館で、47都道府県中18位です。1975年は264.9館でした。図書館数は28.7館で31位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "00000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "全国の文化芸術への参加を見ると、2021年の行動者率は美術鑑賞が11.4%、演芸・演劇・舞踊鑑賞が6.7%、クラシック音楽鑑賞が3.9%、絵画・彫刻の制作が3.4%です。図書館の館外貸出冊数は、2007年度の6.3億冊から2020年度は5.3億冊になりました。1日の休養・くつろぎ時間は、男性が1981年度の77分から2021年度は119分、女性が80分から114分になっています。",
+  "faq": [
+    {
+      "question": "全国の美術鑑賞の行動者率はどれくらい？",
+      "answer": "2021年の全国の美術鑑賞の行動者率は11.4%です。同じ年の演芸・演劇・舞踊鑑賞は6.7%、クラシック音楽鑑賞は3.9%、絵画・彫刻の制作は3.4%となっています。"
+    },
+    {
+      "question": "図書館の館外貸出冊数は増えている？",
+      "answer": "全国の図書館館外貸出冊数は、2007年度の6.3億冊に対して、2020年度は5.3億冊でした。最初の年と比べると、最新の値は少なくなっています。"
+    },
+    {
+      "question": "休養・くつろぎ時間は増えている？",
+      "answer": "週全体の総平均で、男性は1981年度の77分から2021年度は119分、女性は1981年度の80分から2021年度は114分になりました。男女とも最新の値のほうが長くなっています。"
+    },
+    {
+      "question": "有業男性の趣味・娯楽時間はどれくらい？",
+      "answer": "全国の有業男性の趣味・娯楽時間は、週全体の総平均で1日あたり、1981年度の30分から2021年度は50分になりました。最初の年より長くなっています。"
+    }
+  ]
+}

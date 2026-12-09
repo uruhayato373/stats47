@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "静岡県の太陽光発電機のある住宅率は2023年で9.1%で、47都道府県中6位と上位です。家庭乗用車の最終エネルギー消費量は2023年度（暫定値）27,635.42TJで9位、電力需要量は2023年度27,406,226MWhで10位でした。最終エネルギー消費量は2022年度360,107TJで14位ですが、1人当たりでは99.1GJで29位となります。2007年度の最終エネルギー消費量は476,815TJでした。",
+  "faq": [
+    {
+      "question": "静岡県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "静岡県の太陽光発電機のある住宅率は2023年で9.1%で、47都道府県中6位です。事実にある指標の中では、順位が高い部類に入ります。"
+    },
+    {
+      "question": "静岡県の電力需要量は全国で何位？",
+      "answer": "静岡県の電力需要量は2023年度で27,406,226MWhで、47都道府県中10位です。2016年度は29,585,001MWhでした。"
+    },
+    {
+      "question": "静岡県の最終エネルギー消費量は全国で何位？",
+      "answer": "静岡県の最終エネルギー消費量は2022年度で360,107TJで、47都道府県中14位です。2007年度は476,815TJでした。"
+    },
+    {
+      "question": "静岡県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "静岡県の1人当たり最終エネルギー消費量は2022年度で99.1GJで、47都道府県中29位です。2007年度は125.61GJでした。"
+    }
+  ]
+}

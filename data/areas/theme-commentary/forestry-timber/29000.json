@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "奈良県は、林野面積割合が2019年に76.9%で、47都道府県中5位と最も高い水準に近く、県土の多くを森林が占めます。製材工場数（7.5kW以上）は2024年（確報）に126工場で4位です。一方、素材生産量は2024年（確報）に93千m³で37位、林道延長は2022年度に1,094kmで40位と、下位に位置します。森林面積は2019年に283,671haで31位で、1980年の288,033haと並べると、わずかに少なくなっています。",
+  "faq": [
+    {
+      "question": "奈良県の林野面積割合は全国で何位？",
+      "answer": "奈良県の林野面積割合は2019年に76.9%で、47都道府県中5位です。1980年は78%でした。県土に占める森林の割合が全国でも高い県です。"
+    },
+    {
+      "question": "奈良県の製材工場数は全国で何位？",
+      "answer": "奈良県の製材工場数（7.5kW以上）は2024年（確報）に126工場で、47都道府県中4位です。製材品出荷量は66千m³で27位でした。"
+    },
+    {
+      "question": "奈良県の素材生産量は全国で何位？",
+      "answer": "奈良県の素材生産量は2024年（確報）に93千m³で、47都道府県中37位です。内訳はすぎが51千m³で37位、ひのきが39千m³で25位です。"
+    },
+    {
+      "question": "奈良県の林道延長は全国で何位？",
+      "answer": "奈良県の林道延長は2022年度に1,094kmで、47都道府県中40位です。1980年度は708kmでした。"
+    }
+  ]
+}

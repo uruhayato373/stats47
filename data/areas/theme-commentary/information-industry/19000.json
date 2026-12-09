@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山梨県の情報通信業は、2021年の事業所数が336事業所で47都道府県中38位、従業者数が4,621人で37位、県内総生産（名目・2015年基準）が910億円で39位と、規模の面では下位に位置します。一方、ソフトウェア作成者の平均年収は2023年に525万円で17位と上位に入ります。情報通信業の平均年収は536万円で23位です。事業所数は2011年の316事業所から336事業所へ、従業者数は2011年の3,947人から4,621人へ増えました。",
+  "faq": [
+    {
+      "question": "山梨県の情報通信業の事業所数は全国で何位？",
+      "answer": "2021年の山梨県の情報通信業の事業所数は336事業所で、47都道府県中38位です。2011年は316事業所でした。"
+    },
+    {
+      "question": "山梨県の情報通信業の従業者数は全国で何位？",
+      "answer": "2021年の山梨県の情報通信業の従業者数は4,621人で、47都道府県中37位です。2011年の3,947人から増えています。"
+    },
+    {
+      "question": "山梨県のソフトウェア作成者の平均年収は全国で何位？",
+      "answer": "2023年の山梨県のソフトウェア作成者の平均年収は525万円で、47都道府県中17位です。2020年も525万円でした。情報通信業全体の平均年収は536万円で23位です。"
+    },
+    {
+      "question": "山梨県の情報通信業の県内総生産は全国で何位？",
+      "answer": "2021年度の山梨県の情報通信業の県内総生産（名目・2015年基準）は910億円で、47都道府県中39位です。2011年度は889億円でした。"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮崎県の情報通信業は、ソフトウェア作成者の平均年収が2023年に422万円で、47都道府県中45位と下位にあります。情報通信業の平均年収も487万円で40位です。2021年の従業者数は5,534人で32位、県内総生産（名目・2015年基準）は1,100億円で34位、事業所数は347事業所で36位でした。従業者数は2011年の6,581人から2021年は5,534人に、県内総生産は2011年度の1,193億円から2021年度は1,100億円になっています。",
+  "faq": [
+    {
+      "question": "宮崎県の情報通信業の事業所数は全国で何位？",
+      "answer": "2021年の宮崎県の情報通信業の事業所数は347事業所で、47都道府県中36位です。2011年は344事業所でした。"
+    },
+    {
+      "question": "宮崎県の情報通信業の平均年収は全国で何位？",
+      "answer": "2023年の宮崎県の情報通信業の平均年収は487万円で、47都道府県中40位です。2020年は407万円でした。ソフトウェア作成者の平均年収は422万円で45位です。"
+    },
+    {
+      "question": "宮崎県の情報通信業の従業者数は何人で、全国で何位？",
+      "answer": "2021年の従業者数は5,534人で、47都道府県中32位です。2011年は6,581人でした。"
+    },
+    {
+      "question": "宮崎県の情報通信業の県内総生産は全国で何位？",
+      "answer": "2021年度の宮崎県の情報通信業の県内総生産（名目・2015年基準）は1,100億円で、47都道府県中34位です。2011年度は1,193億円でした。"
+    }
+  ]
+}

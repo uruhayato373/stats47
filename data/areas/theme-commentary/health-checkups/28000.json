@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "兵庫県の生活習慣と健診では、特定健診受診者のメタボ該当割合が2024年度で15.78%、47都道府県中43位で、最も低い側に近い順位です。女性の野菜摂取量（年齢調整）は2024年10〜11月で1日231g、42位、男性は243gで39位と、いずれも下位にあります。特定保健指導実施率は2024年度で25.13%、40位です。一方、就寝前2時間以内の夕食が週3回以上の人の割合は2023年度で26.74%、17位でした。",
+  "faq": [
+    {
+      "question": "兵庫県の特定保健指導実施率は全国で何位？",
+      "answer": "兵庫県の特定保健指導実施率は2024年度で25.13%で、47都道府県中40位です。特定健診受診率は58.26%で29位でした。"
+    },
+    {
+      "question": "兵庫県の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の年齢調整した野菜摂取量は、男性が1日243gで47都道府県中39位、女性が1日231gで42位です。"
+    },
+    {
+      "question": "兵庫県のメタボ該当割合は全国で何位？",
+      "answer": "2024年度の特定健診受診者のメタボ該当割合は15.78%で、47都道府県中43位です。順位は大きい順で、最も高い側から数えて43番目にあたります。"
+    },
+    {
+      "question": "兵庫県の歯科健診受診延人員はどう変わった？",
+      "answer": "人口千人あたりの歯科健診受診延人員は、2021年度の19.8人から2023年度は20.2人になりました。2023年度の順位は47都道府県中30位です。"
+    }
+  ]
+}

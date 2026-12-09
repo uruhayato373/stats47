@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "鳥取県は、人口10万人あたりの医師数が2022年に319.9人で全国8位、一般病院病床数が2023年に1,363.5床で9位と、医療体制の面で上位に位置しています。看護師・准看護師数も2022年に1,369.5人で10位です。一般病院の平均在院日数は2023年に23.8日で11位となり、1975年の48.8日から短くなりました。一方、1人当たり国民医療費は2022年度に38.3万円で23位と中位です。",
+  "faq": [
+    {
+      "question": "鳥取県の医師数は全国で何位？",
+      "answer": "鳥取県の人口10万人あたりの医師数は2022年に319.9人で、47都道府県中8位です。1975年は147.8人でした。"
+    },
+    {
+      "question": "鳥取県の一般病院の病床数は全国で何位？",
+      "answer": "鳥取県の人口10万人あたりの一般病院病床数は2023年に1,363.5床で、47都道府県中9位です。1975年は1,102.5床でした。"
+    },
+    {
+      "question": "鳥取県の1人当たり国民医療費は全国で何位？",
+      "answer": "鳥取県の1人当たり国民医療費は2022年度に38.3万円で、47都道府県中23位です。1999年度は26.1万円でした。"
+    },
+    {
+      "question": "鳥取県の一般病院の平均在院日数は全国で何位？",
+      "answer": "鳥取県の一般病院の平均在院日数は2023年に23.8日で、47都道府県中11位です。1975年は48.8日でした。"
+    }
+  ]
+}

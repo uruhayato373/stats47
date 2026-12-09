@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "秋田県の検挙率は2023年に67.9%で、47都道府県中2位と全国でも高い水準です。刑法犯認知件数は人口千人あたり2.63件で46位、つまり少ない側にあり、1975年の7.47件から下がっています。交通事故発生件数は2024年に人口10万人あたり109.4件で46位、負傷者数も127.2人で46位と少ない側です。一方、交通事故死者数は人口10万人あたり3.5人で8位と、全国の中では多い側に入ります。",
+  "faq": [
+    {
+      "question": "秋田県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の秋田県の刑法犯認知件数は人口千人あたり2.63件で、47都道府県中46位です。多い順に並べると下位にあたり、1975年の7.47件から下がっています。"
+    },
+    {
+      "question": "秋田県の検挙率は全国で何位？",
+      "answer": "2023年の秋田県の検挙率は67.9%で、47都道府県中2位です。全国でも特に高い水準です。1975年は78.9%でした。"
+    },
+    {
+      "question": "秋田県の交通事故死者数は全国で何位？",
+      "answer": "2024年の秋田県の交通事故死者数は人口10万人あたり3.5人で、47都道府県中8位です。多い順で上位に入ります。1975年は8.8人でした。"
+    },
+    {
+      "question": "秋田県の交通事故発生件数は全国で何位？",
+      "answer": "2024年の秋田県の交通事故発生件数は人口10万人あたり109.4件で、47都道府県中46位です。少ない側にあたります。1975年は290.6件でした。"
+    }
+  ]
+}

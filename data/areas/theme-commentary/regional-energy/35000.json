@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山口県の1人当たり最終エネルギー消費量は2022年度に276.87GJで、47都道府県中2位と最も高い水準に近い位置にあります。2007年度は310.39GJでした。産業部門の最終エネルギー消費量は2023年度（暫定値）に416,743.68TJで4位です。最終エネルギー消費量は2022年度に367,192TJで13位で、2007年度の458,073TJから減っています。太陽光発電機のある住宅率は2023年に8.2%で12位です。",
+  "faq": [
+    {
+      "question": "山口県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の山口県の1人当たり最終エネルギー消費量は276.87GJで、47都道府県中2位です。2007年度は310.39GJでした。"
+    },
+    {
+      "question": "山口県の産業部門のエネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）の山口県の産業部門の最終エネルギー消費量は416,743.68TJで、47都道府県中4位です。"
+    },
+    {
+      "question": "山口県の電力需要量は全国で何位？",
+      "answer": "2023年度の山口県の電力需要量は10,583,580MWhで、47都道府県中25位です。2016年度は12,177,376MWhでした。"
+    },
+    {
+      "question": "山口県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "2023年の山口県の太陽光発電機のある住宅率は8.2%で、47都道府県中12位です。"
+    }
+  ]
+}

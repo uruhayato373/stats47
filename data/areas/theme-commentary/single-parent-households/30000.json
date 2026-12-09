@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "和歌山県の父子世帯の父の就業割合は2020年に95.6%で、47都道府県中8位と上位です。母子世帯の母の就業割合は89.2%で27位でした。母子世帯数は2020年に6,485世帯で33位、父子世帯数は658世帯で37位です。母子世帯数は1980年の4,447世帯から2020年は6,485世帯になり、父子世帯数は1980年の924世帯から658世帯になりました。",
+  "faq": [
+    {
+      "question": "和歌山県の父子世帯の父の就業割合は全国で何位？",
+      "answer": "2020年の和歌山県の父子世帯の父の就業割合（労働状態不詳を除く）は95.6%で、47都道府県中8位です。大きい順で上位に入ります。"
+    },
+    {
+      "question": "和歌山県の母子世帯数は全国で何位？",
+      "answer": "2020年の和歌山県の母子世帯数は6,485世帯で、47都道府県中33位です。1980年は4,447世帯でした。"
+    },
+    {
+      "question": "和歌山県の生活保護を受ける母子世帯数は何世帯？",
+      "answer": "2023年度の年度平均で309世帯、47都道府県中35位です。1975年度は648世帯でした。"
+    },
+    {
+      "question": "和歌山県の児童扶養手当受給者数は全国で何位？",
+      "answer": "2023年度末の児童扶養手当受給者数は8,135人で、47都道府県中34位です。1975年度は2,841人でした。"
+    }
+  ]
+}

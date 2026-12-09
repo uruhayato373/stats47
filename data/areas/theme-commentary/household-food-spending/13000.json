@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "東京都は、外食の支出額が2025年に30.7万円、食料費が135万円で、どちらも47都道府県中で最も高い1位です。消費支出総額は429万円で3位、菓子類の支出額は11.8万円で9位、エンゲル係数は31.5%で9位でした。一方、米の支出額は3.8万円で33位と中位より下にあります。外食の支出額は2000年の23.9万円から、食料費は2000年の108万円から、それぞれ2025年には高くなっています。",
+  "faq": [
+    {
+      "question": "東京都の外食の支出額は全国で何位？",
+      "answer": "東京都の外食の支出額は2025年に30.7万円で、47都道府県中1位、つまり最も高い水準です。2000年は23.9万円でした。"
+    },
+    {
+      "question": "東京都の食料費は全国で何位？",
+      "answer": "東京都の食料費は2025年に135万円で、47都道府県中1位、最も高くなっています。2000年は108万円でした。"
+    },
+    {
+      "question": "東京都のエンゲル係数は全国で何位？",
+      "answer": "東京都のエンゲル係数は2025年に31.5%で、47都道府県中9位です。2007年は25.8%でした。"
+    },
+    {
+      "question": "東京都の米の支出額は全国で何位？",
+      "answer": "東京都の米の支出額は2025年に3.8万円で、47都道府県中33位です。2000年は4.1万円でした。"
+    }
+  ]
+}

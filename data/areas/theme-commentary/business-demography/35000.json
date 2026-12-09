@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "山口県の2024年度の廃業率（雇用保険適用事業所）は3.9%で、47都道府県中11位と高い方です。2022年度も3.9%でした。開業率は2024年度に3%で31位、2022年度の3.3%から下がっています。年度内の消滅事業所数は941所で28位、新規成立事業所数は721所で31位です。新規成立は2022年度の810所から減りました。",
+  "faq": [
+    {
+      "question": "山口県の廃業率は全国で何位？",
+      "answer": "山口県の2024年度の廃業率（雇用保険適用事業所）は3.9%で、47都道府県中11位です。大きい順で上位に入り、2022年度の3.9%と同じ値でした。"
+    },
+    {
+      "question": "山口県の開業率は全国で何位？",
+      "answer": "山口県の2024年度の開業率（雇用保険適用事業所）は3%で、47都道府県中31位です。2022年度は3.3%でしたので、最新の値の方が低くなっています。"
+    },
+    {
+      "question": "山口県の新規成立事業所数と消滅事業所数は？",
+      "answer": "2024年度の年度内の新規成立事業所数は721所で31位、消滅事業所数は941所で28位です。2022年度は新規成立が810所、消滅が961所でした。"
+    },
+    {
+      "question": "山口県の会社・個人経営の企業数は全国で何位？",
+      "answer": "2021年の山口県の会社・個人経営の企業総数は3.4万企業等で、47都道府県中31位です。従業者総数は37.1万人で28位となっています。"
+    }
+  ]
+}

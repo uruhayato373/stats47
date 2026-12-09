@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "cultivated-land-area-ratio",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "sex-ratio-total",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "per-capita-prefectural-income-h27",
+      "yearCode": "2021年度"
+    },
+    {
+      "rankingKey": "salt-intake-male-age-adjusted",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "chicken-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "life-expectancy-0-female",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019年"
+    }
+  ],
+  "summary": "茨城県は耕地面積比率が2024年度に26%で、47都道府県中最も高い1位です。人口性比（総人口）も2024年に100.1(女=100)で1位となっています。1人当たり県民所得は2021年度に343.8万円で3位、男性の食塩摂取量（年齢調整値）は2024年に1日11.5gで3位です。一方、刑法犯検挙率は2023年に30.1%で45位、森林面積割合は2019年に32.4%で44位と、順位の低い指標もあります。",
+  "faq": [
+    {
+      "question": "茨城県の耕地面積比率は全国で何位？",
+      "answer": "茨城県の耕地面積比率は2024年度に26%で、47都道府県中1位です。全国で最も高い水準にあります。"
+    },
+    {
+      "question": "茨城県の1人当たり県民所得は全国で何位？",
+      "answer": "茨城県の1人当たり県民所得（H27年基準）は2021年度に343.8万円で、47都道府県中3位です。"
+    },
+    {
+      "question": "茨城県の男性の食塩摂取量は全国で何位？",
+      "answer": "茨城県の男性の食塩摂取量（年齢調整値）は2024年に1日11.5gで、47都道府県中3位です。多い方から数えた順位です。"
+    },
+    {
+      "question": "茨城県の刑法犯検挙率は全国で何位？",
+      "answer": "茨城県の刑法犯検挙率は2023年に30.1%で、47都道府県中45位です。全国の中では低い方に当たります。"
+    }
+  ]
+}

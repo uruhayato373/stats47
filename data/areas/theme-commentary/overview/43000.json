@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "crude-birth-rate",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "average-temperature",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "life-expectancy-0-female",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "chinese-noodles-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "minimum-wage-by-region",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "taxpayer-ratio-per-pref-resident",
+      "yearCode": "2024年度"
+    }
+  ],
+  "summary": "熊本県は、乳用牛・めすの飼養頭数合計が2025年に41,900頭で、47都道府県中3位です。粗出生率は2023年に人口千人あたり6.55人で4位、女性の平均寿命は2020年に88.22年で5位と、いずれも上位に入っています。一方、上水道給水人口比率は2023年度に88.3%で、47都道府県中47位と最も低くなっています。地域別最低賃金は2024年度に952円で42位です。",
+  "faq": [
+    {
+      "question": "熊本県の乳用牛の飼養頭数は全国で何位？",
+      "answer": "熊本県の乳用牛・めすの飼養頭数合計は、2025年に41,900頭でした。47都道府県中3位で、全国でも上位に入っています。"
+    },
+    {
+      "question": "熊本県の女性の平均寿命は全国で何位？",
+      "answer": "熊本県の女性の平均寿命（0歳時点の平均余命）は、2020年に88.22年でした。47都道府県中5位です。"
+    },
+    {
+      "question": "熊本県の上水道給水人口比率は全国で何位？",
+      "answer": "熊本県の上水道給水人口比率は、2023年度に88.3%でした。47都道府県中47位で、最も低い順位です。"
+    },
+    {
+      "question": "熊本県の地域別最低賃金は全国で何位？",
+      "answer": "熊本県の地域別最低賃金は、2024年度に952円でした。47都道府県中42位で、全国では低いほうに位置します。"
+    }
+  ]
+}

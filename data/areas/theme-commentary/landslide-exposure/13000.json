@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "東京都の土砂災害警戒区域数は2026年6月30日時点で1.6万区域で、47都道府県中21位です。目立つのは地滑りで、警戒区域は31区域と46位ですが、特別警戒区域は0区域で2位です。急傾斜地崩壊は警戒区域が1.4万区域、特別警戒区域が1.2万区域で、いずれも14位です。土石流は警戒区域が2,046区域で39位、特別警戒区域が1,731区域で36位です。",
+  "faq": [
+    {
+      "question": "東京都の土砂災害警戒区域数は全国で何位？",
+      "answer": "2026年6月30日時点で東京都の土砂災害警戒区域数は1.6万区域で、47都道府県中21位です。特別警戒区域数は1.4万区域で20位です。"
+    },
+    {
+      "question": "東京都の急傾斜地崩壊の警戒区域は全国で何位？",
+      "answer": "2026年6月30日時点で東京都の急傾斜地崩壊の警戒区域数は1.4万区域で、47都道府県中14位です。特別警戒区域数は1.2万区域で、同じく14位です。"
+    },
+    {
+      "question": "東京都の土石流の警戒区域数は全国で何位？",
+      "answer": "2026年6月30日時点で東京都の土石流の警戒区域数は2,046区域で、47都道府県中39位です。特別警戒区域数は1,731区域で、36位です。"
+    },
+    {
+      "question": "東京都の地滑りの警戒区域数は全国で何位？",
+      "answer": "2026年6月30日時点で東京都の地滑りの警戒区域数は31区域で、47都道府県中46位です。特別警戒区域数は0区域で、2位です。"
+    }
+  ]
+}

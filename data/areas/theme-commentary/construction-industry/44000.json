@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大分県の建設業で順位が最も高いのは、建築技術者の推計年収です。2023年は545万円で、47都道府県中26位でした。許可業者数は2023年度に4,311業者で30位、2000年度の3,778業者から数が増えています。従業者数は2021年に3.8万人で33位、2011年の4.2万人より少なくなりました。元請完成工事高は2023年度に5,136億円で37位ですが、1975年度の1,894億円と比べると大きな金額になっています。",
+  "faq": [
+    {
+      "question": "大分県の建設業の元請完成工事高は全国で何位？",
+      "answer": "大分県の元請完成工事高は2023年度に5,136億円で、47都道府県中37位です。最初の年である1975年度は1,894億円でした。"
+    },
+    {
+      "question": "大分県の建設業の許可業者数は何業者で、全国何位？",
+      "answer": "大分県の建設業の許可業者数は2023年度に4,311業者で、47都道府県中30位です。2000年度は3,778業者でした。"
+    },
+    {
+      "question": "大分県の建設業の従業者数は増えている？減っている？",
+      "answer": "大分県の建設業の従業者数は2011年に4.2万人、2021年に3.8万人でした。2021年の順位は47都道府県中33位です。"
+    },
+    {
+      "question": "大分県の建築技術者の推計年収は全国で何位？",
+      "answer": "大分県の建築技術者の推計年収は2023年に545万円で、47都道府県中26位です。2020年は544万円でした。"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福井県は、2020年の母子世帯の母の就業割合が93.6%、父子世帯の父の就業割合が98.1%で、どちらも47都道府県中1位です。一方、2023年度の児童扶養手当受給者数は4,094人で47位、生活保護を受ける母子世帯数（年度平均）は93世帯で46位と、いずれも最も少ない側にあります。2020年の母子世帯数は3,392世帯で45位、父子世帯数は453世帯で44位です。母子世帯数は1980年の2,685世帯から増え、父子世帯数は1980年の497世帯から減っています。",
+  "faq": [
+    {
+      "question": "福井県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "2020年の福井県の母子世帯の母の就業割合（労働状態不詳を除く）は93.6%で、47都道府県中1位です。全国で最も高い水準にあります。"
+    },
+    {
+      "question": "福井県の父子世帯の父の就業割合は全国で何位？",
+      "answer": "2020年の福井県の父子世帯の父の就業割合（労働状態不詳を除く）は98.1%で、47都道府県中1位です。母子世帯の母と同じく全国で最も高くなっています。"
+    },
+    {
+      "question": "福井県の母子世帯数と父子世帯数はどのくらい？",
+      "answer": "2020年の福井県の母子世帯数は3,392世帯で45位、父子世帯数は453世帯で44位です。1980年は母子世帯が2,685世帯、父子世帯が497世帯でした。"
+    },
+    {
+      "question": "福井県の児童扶養手当受給者数は全国で何位？",
+      "answer": "2023年度末の福井県の児童扶養手当受給者数は4,094人で、47都道府県中47位です。全国で最も少なく、1975年度は1,601人でした。"
+    }
+  ]
+}

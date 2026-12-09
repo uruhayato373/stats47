@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-driver-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福井県の職業別年収で順位が高いのは看護師で、2023年は537万円と47都道府県中7位です。2020年は505万円でした。営業用大型貨物自動車運転者は500万円で15位、介護職員は372万円で17位、保育士は381万円で18位です。一方、大学教授は879万円で39位にとどまり、2020年の992万円から低くなりました。",
+  "faq": [
+    {
+      "question": "福井県の看護師の年収は全国で何位？",
+      "answer": "福井県の看護師の年収は2023年に537万円で、47都道府県中7位です。2020年は505万円でした。今回取り上げた職業の中で最も順位が高くなっています。"
+    },
+    {
+      "question": "福井県の大学教授の年収は全国で何位？",
+      "answer": "福井県の大学教授の年収は2023年に879万円で、47都道府県中39位です。2020年は992万円でした。大学准教授は794万円で29位です。"
+    },
+    {
+      "question": "福井県の介護職員や保育士の年収は全国で何位？",
+      "answer": "2023年の福井県の介護職員の年収は372万円で17位、保育士は381万円で18位です。2020年は介護職員が364万円、保育士が367万円でした。"
+    },
+    {
+      "question": "福井県の医師の年収は全国で何位？",
+      "answer": "福井県の医師の年収は2023年に1,297万円で、47都道府県中37位です。2020年は1,284万円でした。ソフトウェア作成者も476万円で37位です。"
+    }
+  ]
+}

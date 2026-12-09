@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "島根県の林野面積割合は2019年に78%で、47都道府県中3位と、最も高い水準の一つです。森林面積は523,260haで15位です。2024年（確報）の素材生産量は354千m³で18位、すぎは193千m³で17位、ひのきは67千m³で16位でした。一方、製材品出荷量は43千m³で34位、製材工場数（7.5kW以上）は67工場で29位です。",
+  "faq": [
+    {
+      "question": "島根県の林野面積割合は全国で何位？",
+      "answer": "島根県の林野面積割合は2019年に78%で、47都道府県中3位です。1980年は78.6%でした。県の面積に占める森林の割合が全国でも高い県です。"
+    },
+    {
+      "question": "島根県の素材生産量は全国で何位？",
+      "answer": "2024年（確報）の島根県の素材生産量は354千m³で、47都道府県中18位です。内訳は、すぎが193千m³で17位、ひのきが67千m³で16位です。"
+    },
+    {
+      "question": "島根県の森林面積はどのくらい？",
+      "answer": "島根県の森林面積は2019年に523,260haで、47都道府県中15位です。1980年は521,218haでした。"
+    },
+    {
+      "question": "島根県の製材品出荷量と製材工場数は全国で何位？",
+      "answer": "2024年（確報）の島根県の製材品出荷量は43千m³で34位です。製材工場数（7.5kW以上）は67工場で、47都道府県中29位です。"
+    }
+  ]
+}

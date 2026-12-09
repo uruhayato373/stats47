@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山梨県の安全分野で最も目立つのは火災出火件数です。2023年は人口10万人あたり47.1件で、47都道府県中2位でした。一方、同じ年の火災死者は14人で38位です。交通事故では、2024年の人口10万人あたり死者数が3.5人で8位、負傷者数が308.3人で10位、発生件数が254.5件で12位でした。高齢者事故は414人で38位です。2023年の刑法犯認知件数は人口千人あたり4.23件で32位でした。",
+  "faq": [
+    {
+      "question": "山梨県の火災出火件数は全国で何位？",
+      "answer": "2023年の山梨県の火災出火件数は人口10万人あたり47.1件で、47都道府県中2位です。1975年は58.4件でした。"
+    },
+    {
+      "question": "山梨県の火災死者は全国で何位？",
+      "answer": "2023年の山梨県の火災死者は14人で、47都道府県中38位です。1975年は15人でした。出火件数は2位ですが、死者は順位が低い側にあります。"
+    },
+    {
+      "question": "山梨県の交通事故死者数は全国で何位？",
+      "answer": "2024年の山梨県の交通事故死者数は人口10万人あたり3.5人で、47都道府県中8位です。"
+    },
+    {
+      "question": "山梨県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の山梨県の刑法犯認知件数は人口千人あたり4.23件で、47都道府県中32位です。1975年は7.28件でした。"
+    }
+  ]
+}

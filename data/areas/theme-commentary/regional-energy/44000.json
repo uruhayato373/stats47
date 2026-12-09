@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大分県の1人当たり最終エネルギー消費量は2022年度に308.84GJで、47都道府県中1位（最も多い）です。2007年度は313.05GJでした。産業部門の最終エネルギー消費量は2023年度（暫定値）が394,730.98TJで6位と上位です。一方、家庭部門は13,196.5TJで38位と下位にあります。最終エネルギー消費量全体は2022年度に346,995TJで15位で、2007年度の377,479TJから値は小さくなっています。太陽光発電機のある住宅率は2023年に7.7%で14位です。",
+  "faq": [
+    {
+      "question": "大分県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の大分県の1人当たり最終エネルギー消費量は308.84GJで、47都道府県中1位です。全国で最も多い水準にあります。2007年度は313.05GJでした。"
+    },
+    {
+      "question": "大分県の産業部門のエネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）の大分県の産業部門の最終エネルギー消費量は394,730.98TJで、47都道府県中6位です。上位に入っています。"
+    },
+    {
+      "question": "大分県の家庭部門のエネルギー消費量は多い？",
+      "answer": "2023年度（暫定値）の大分県の家庭部門の最終エネルギー消費量は13,196.5TJで、47都道府県中38位です。全国の中では下位にあたります。"
+    },
+    {
+      "question": "大分県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "2023年の大分県の太陽光発電機のある住宅率は7.7%で、47都道府県中14位です。全国の中では上位に入る位置です。"
+    }
+  ]
+}

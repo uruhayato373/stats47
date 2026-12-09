@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "香川県の介護認定者数（2024年度末）は6.2万人で、47都道府県中39位です。介護保険給付費用額は2023年度に966億円で40位となり、2000年度の347億円から増えました。一方、65歳以上の一人暮らしの割合は2020年に18%で18位、老人ホーム数は65歳以上人口10万人当たり92.4所で19位と、中位より上にあります。老人ホーム従事者数は65歳以上人口10万人当たり1,766.1人で19位です。介護職員の平均年収は2023年に349万円で31位でした。",
+  "faq": [
+    {
+      "question": "香川県の要支援・要介護認定者数は全国で何位？",
+      "answer": "香川県の要支援・要介護認定者数は、2024年度末（2025年3月31日）時点で6.2万人です。47都道府県中39位で、多い順に並べると下位にあたります。"
+    },
+    {
+      "question": "香川県の介護保険給付費用額は全国で何位？",
+      "answer": "香川県の介護保険給付費用額は2023年度に966億円で、47都道府県中40位です。2000年度は347億円でした。"
+    },
+    {
+      "question": "香川県の老人ホームの数は全国で何位？",
+      "answer": "香川県の老人ホーム数は、2023年に65歳以上人口10万人当たり92.4所で、47都道府県中19位です。1997年は36.1所でした。"
+    },
+    {
+      "question": "香川県の介護職員の平均年収は全国で何位？",
+      "answer": "香川県の介護職員の平均年収は2023年に349万円で、47都道府県中31位です。2020年は342万円でした。"
+    }
+  ]
+}

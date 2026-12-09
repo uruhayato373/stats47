@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "青森県の農業産出額は2024年に4,119億円で、47都道府県中5位です。1975年は2,908億円でした。耕地面積は2024年度に147,300haで4位で、1975年度の169,300haから変わっています。農業就業者1人当たり農業産出額は2018年に498万円で7位、1989年の245万円と比べて並べて見ることができます。基幹的農業従事者数（販売農家）は2014年に5.8万人で9位です。産出額や耕地面積が上位にある県です。",
+  "faq": [
+    {
+      "question": "青森県の農業産出額は全国で何位？",
+      "answer": "青森県の農業産出額は2024年に4,119億円で、47都道府県中5位です。1975年は2,908億円でした。"
+    },
+    {
+      "question": "青森県の耕地面積は全国で何位？",
+      "answer": "青森県の耕地面積は2024年度に147,300haで、47都道府県中4位です。1975年度は169,300haでした。"
+    },
+    {
+      "question": "青森県の農業就業者1人当たり農業産出額は全国で何位？",
+      "answer": "青森県の農業就業者1人当たり農業産出額は2018年に498万円で、47都道府県中7位です。1989年は245万円でした。"
+    },
+    {
+      "question": "青森県の生乳生産量は全国で何位？",
+      "answer": "青森県の年間生乳生産量は2025年（確報）で68,581tあり、47都道府県中16位です。乳用牛の飼養戸数は2025年2月1日現在で126戸、18位です。"
+    }
+  ]
+}

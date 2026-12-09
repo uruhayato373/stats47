@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "water-services",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "public-water-pipe-aging-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-renewal-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-aged-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-water-renewed-pipe-length",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "water-supply-population-ratio-2012on",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "water-supply-annual-volume",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "北海道の水道管路の総延長は57,355.64kmで、47都道府県中1位(最も長い)です。法定耐用年数を経過した水道管路延長も15,316.02kmで1位(最も長い)です。年度内に更新した水道管路延長は241.64kmで4位ですが、更新率は0.42%で37位にとどまります。経年化率は26.7%で21位です。下水道処理人口普及率は92%で7位です。(2024年度、下水道は2023年度)",
+  "faq": [
+    {
+      "question": "北海道の水道管路の総延長は全国で何位？",
+      "answer": "北海道の水道管路の総延長は57,355.64kmで、47都道府県中1位です。全国で最も長い値です。2024年度（2025年3月31日末）の数値です。"
+    },
+    {
+      "question": "北海道の水道管路の更新率は全国で何位？",
+      "answer": "北海道の水道管路の更新率は0.42%で、47都道府県中37位です。年度内に更新した水道管路延長は241.64kmで4位です。いずれも2024年度の数値です。"
+    },
+    {
+      "question": "北海道の水道管路の経年化率は全国で何位？",
+      "answer": "北海道の水道管路の経年化率は26.7%で、47都道府県中21位です。法定耐用年数を経過した水道管路延長は15,316.02kmで、1位です。2024年度の数値です。"
+    },
+    {
+      "question": "北海道の上水道給水量は以前より減っていますか？",
+      "answer": "北海道の上水道年間給水量は、2000年度の598,389千m³に対し、2022年度は528,064千m³です。2022年度の順位は47都道府県中8位です。"
+    }
+  ]
+}

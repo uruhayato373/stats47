@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "北海道は、空港数が2007年に15か所で47都道府県中1位、JR貨物発送量が2023年度に2,121,103トンで2位と、全国上位に入っています。航空貨物輸送量は2023年度に69,083,042kgで3位、海上出入貨物は2023年に185,239,197トンで39都道府県中3位です。一方、面積あたりの主要道路実延長は2023年度に0.24kmで47位、つまり最も短い水準です。トラック事業者は2023年度に3,674者で4位でした。",
+  "faq": [
+    {
+      "question": "北海道のJR貨物発送量は全国で何位？",
+      "answer": "北海道の2023年度のJR貨物発送量は2,121,103トンで、47都道府県中2位です。2005年度は4,040,439トンでした。"
+    },
+    {
+      "question": "北海道の空港数は全国で何位？",
+      "answer": "北海道の空港数は2007年に15か所で、47都道府県中1位です。全国で最も多い数となっています。"
+    },
+    {
+      "question": "北海道の海上出入貨物は全国で何位？",
+      "answer": "北海道の2023年の海上出入貨物は185,239,197トンで、39都道府県中3位です。2005年は228,539,619トンでした。"
+    },
+    {
+      "question": "北海道の面積あたりの主要道路実延長は全国で何位？",
+      "answer": "北海道の2023年度の面積あたりの主要道路実延長は0.24kmで、47都道府県中47位です。全国で最も短い水準です。1975年度は0.2kmでした。"
+    }
+  ]
+}

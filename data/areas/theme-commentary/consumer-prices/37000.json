@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "香川県の物価を全国=100とした指数で見ると、2025年の住居は85.1で47都道府県中42位と低い位置にあります。2013年は84.7でした。食料は2025年に100.9で19位、2013年は97.9でした。光熱・水道は2025年に102.8で22位、2013年は102.5でした。総合は98.7で25位、2013年は97.9でした。家賃を除く総合は99.4で同じく25位で、2013年は98.8でした。",
+  "faq": [
+    {
+      "question": "香川県の住居の物価は全国で何位？",
+      "answer": "香川県の住居は2025年に85.1(全国=100)で、47都道府県中42位です。2013年は84.7でした。"
+    },
+    {
+      "question": "香川県の食料の物価は全国で何位？",
+      "answer": "香川県の食料は2025年に100.9(全国=100)で、47都道府県中19位です。2013年は97.9でした。"
+    },
+    {
+      "question": "香川県の総合の物価は全国で何位？",
+      "answer": "香川県の総合は2025年に98.7(全国=100)で、47都道府県中25位です。2013年は97.9でした。家賃を除く総合は2025年に99.4で、同じく25位です。"
+    },
+    {
+      "question": "香川県の光熱・水道の物価は全国で何位？",
+      "answer": "香川県の光熱・水道は2025年に102.8(全国=100)で、47都道府県中22位です。2013年は102.5でした。"
+    }
+  ]
+}

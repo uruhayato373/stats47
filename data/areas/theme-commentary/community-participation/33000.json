@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "岡山県の市民参加と地域活動では、ボランティア年間行動者率（10歳以上）が2021年に23.2%で、47都道府県中7位でした。2001年は34.6%でした。まちづくり活動の年間行動者率（10歳以上）は2021年に11.7%で8位です。図書館の館外貸出冊数は2020年度に1,068万冊で14位、蔵書数は2021年に842万冊で15位でした。一方、都道府県議会議員選挙投票率は2019年に42.3%で、41都道府県中29位です。2007年は50.71%でした。",
+  "faq": [
+    {
+      "question": "岡山県のボランティア年間行動者率は全国で何位？",
+      "answer": "2021年の岡山県のボランティア年間行動者率（10歳以上）は23.2%で、47都道府県中7位です。2001年は34.6%でした。"
+    },
+    {
+      "question": "岡山県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "2021年の岡山県のまちづくり活動の年間行動者率（10歳以上）は11.7%で、47都道府県中8位です。全国の上位に入っています。"
+    },
+    {
+      "question": "岡山県の図書館の蔵書数や貸出冊数は全国で何位？",
+      "answer": "岡山県の図書館蔵書数は2021年に842万冊で15位、館外貸出冊数は2020年度に1,068万冊で14位です。蔵書数は2005年の596万冊から842万冊になりました。"
+    },
+    {
+      "question": "岡山県の県議会議員選挙の投票率は全国で何位？",
+      "answer": "2019年の岡山県の都道府県議会議員選挙投票率は42.3%で、41都道府県中29位です。2007年は50.71%でした。"
+    }
+  ]
+}

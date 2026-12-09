@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "宮城県の耕地面積は2024年度に123,900haで、47都道府県中8位です。1975年度の163,000haから減りました。乳用牛の飼養戸数は2025年2月1日現在349戸で5位、年間生乳生産量は2025年（確報）に92,703tで10位、乳用牛飼養頭数は2025年に1.5万頭で10位です。農業産出額は2024年に2,494億円で17位で、1975年の2,606億円と並べると少し下回っています。",
+  "faq": [
+    {
+      "question": "宮城県の農業産出額は全国で何位？",
+      "answer": "宮城県の農業産出額は2024年に2,494億円で、47都道府県中17位です。1975年は2,606億円でした。"
+    },
+    {
+      "question": "宮城県の耕地面積は全国で何位？",
+      "answer": "宮城県の耕地面積は2024年度に123,900haで、47都道府県中8位です。1975年度は163,000haでした。"
+    },
+    {
+      "question": "宮城県の生乳生産量は全国で何位？",
+      "answer": "宮城県の年間生乳生産量は2025年（確報）に92,703tで、47都道府県中10位です。乳用牛飼養頭数も2025年に1.5万頭で10位です。"
+    },
+    {
+      "question": "宮城県の農家数は全国で何位？",
+      "answer": "宮城県の農家数は2019年に41,509戸で、47都道府県中18位です。1975年の116,930戸と比べると、少なくなっています。"
+    }
+  ]
+}

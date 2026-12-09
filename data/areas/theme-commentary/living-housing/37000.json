@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "香川県の空き家率は2023年に18.6%で、47都道府県中10位です。1978年の8.5%から上がりました。核家族世帯率は2020年に56.77%で11位、1980年の57.89%から少し下がっています。持ち家率は2023年に69.4%で17位、1978年の72.5%より低くなりました。持ち家の1住宅当たり延べ面積は132.1m²で18位です。世帯数は2020年に40.7万世帯で36位、1975年は27万世帯でした。",
+  "faq": [
+    {
+      "question": "香川県の空き家率は全国で何位？",
+      "answer": "香川県の空き家率は2023年に18.6%で、47都道府県中10位です。1978年は8.5%でした。"
+    },
+    {
+      "question": "香川県の持ち家率は全国で何位？",
+      "answer": "香川県の持ち家率は2023年に69.4%で、47都道府県中17位です。1978年の72.5%と比べると低くなっています。"
+    },
+    {
+      "question": "香川県の核家族世帯率は全国で何位？",
+      "answer": "香川県の核家族世帯率は2020年に56.77%で、47都道府県中11位です。1980年は57.89%でした。"
+    },
+    {
+      "question": "香川県の世帯数は全国で何位？",
+      "answer": "香川県の世帯数は2020年に40.7万世帯で、47都道府県中36位です。1975年は27万世帯でした。"
+    }
+  ]
+}

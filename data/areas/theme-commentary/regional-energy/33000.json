@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岡山県の産業部門の最終エネルギー消費量は2023年度（暫定値）で510,504.47TJあり、47都道府県中2位で最も多い水準にあります。1人当たり最終エネルギー消費量は2022年度に273.2GJで3位です。最終エネルギー消費量は2022年度に509,657TJで10位で、2007年度の610,511TJから2022年度の509,657TJになりました。太陽光発電機のある住宅率は2023年に8.4%で10位です。一方、家庭部門は2023年度（暫定値）に21,014.88TJで23位と、中位にあります。",
+  "faq": [
+    {
+      "question": "岡山県の産業部門のエネルギー消費量は全国で何位？",
+      "answer": "岡山県の産業部門の最終エネルギー消費量は、2023年度（暫定値）で510,504.47TJです。47都道府県中2位で、全国でも最も多い部類に入ります。"
+    },
+    {
+      "question": "岡山県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "岡山県の1人当たり最終エネルギー消費量は、2022年度で273.2GJです。47都道府県中3位で、全国でも高い水準です。2007年度は312.12GJでした。"
+    },
+    {
+      "question": "岡山県の最終エネルギー消費量は増えている？減っている？",
+      "answer": "岡山県の最終エネルギー消費量は、2007年度が610,511TJ、2022年度が509,657TJです。2022年度は47都道府県中10位で、2007年度より小さい値になっています。"
+    },
+    {
+      "question": "岡山県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "岡山県の太陽光発電機のある住宅率は、2023年で8.4%です。47都道府県中10位で、全国の中でも上位にあたります。"
+    }
+  ]
+}

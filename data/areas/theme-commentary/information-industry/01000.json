@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "北海道の情報通信業は、2021年の事業所数が2,544事業所、従業者数が4.4万人で、どちらも47都道府県中6位です。県内総生産（名目・2015年基準）も2021年度に6,839億円で6位となっています。事業所数は2011年の2,469事業所から、従業者数は2011年の4.1万人から、それぞれ2021年の値へ推移しました。従業者特化係数は0.6倍で8位です。情報通信業の平均年収は2023年に547万円で21位です。",
+  "faq": [
+    {
+      "question": "北海道の情報通信業の事業所数は全国で何位？",
+      "answer": "北海道の情報通信業の事業所数は、2021年に2,544事業所で、47都道府県中6位です。2011年は2,469事業所でした。"
+    },
+    {
+      "question": "北海道の情報通信業の従業者数は全国で何位？",
+      "answer": "北海道の情報通信業の従業者数は、2021年に4.4万人で、47都道府県中6位です。2011年は4.1万人でした。"
+    },
+    {
+      "question": "北海道の情報通信業の平均年収は全国で何位？",
+      "answer": "北海道の情報通信業の平均年収は、2023年に547万円で、47都道府県中21位です。2020年は541万円でした。ソフトウェア作成者の平均年収は2023年に490万円で31位です。"
+    },
+    {
+      "question": "北海道の情報通信業の県内総生産は全国で何位？",
+      "answer": "北海道の情報通信業の県内総生産（名目・2015年基準）は、2021年度に6,839億円で、47都道府県中6位です。2011年度は6,444億円でした。"
+    }
+  ]
+}

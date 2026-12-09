@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "埼玉県の林野面積割合は2019年で31.4%で、47都道府県中45位と全国で下から数えた方が早い水準です。1980年は33.8%でした。森林面積は2019年に119,259haで41位、1980年は128,391haでした。林道延長は2022年度に903kmで41位ですが、1980年度の577kmより長くなっています。2024年（確報）の素材生産量は67千m³で40位、製材工場数は39工場で40位です。",
+  "faq": [
+    {
+      "question": "埼玉県の森林面積は全国で何位？",
+      "answer": "埼玉県の森林面積は2019年で119,259haで、47都道府県中41位です。1980年は128,391haでした。"
+    },
+    {
+      "question": "埼玉県の素材生産量は全国で何位？",
+      "answer": "埼玉県の2024年（確報）の素材生産量は67千m³で、47都道府県中40位です。内訳ではすぎが31千m³で40位、ひのきが11千m³で32位です。"
+    },
+    {
+      "question": "埼玉県の製材工場数と製材品出荷量は全国で何位？",
+      "answer": "埼玉県の2024年（確報）の製材工場数（7.5kW以上）は39工場で40位です。製材品出荷量は25千m³で、47都道府県中37位です。"
+    },
+    {
+      "question": "埼玉県の林道延長はどのくらい？",
+      "answer": "埼玉県の林道延長は2022年度で903kmで、47都道府県中41位です。1980年度は577kmでした。"
+    }
+  ]
+}

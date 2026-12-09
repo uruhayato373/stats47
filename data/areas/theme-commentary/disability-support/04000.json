@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮城県の知的障害者援護施設は、2011年に人口100万人当たり14.6所で47都道府県中10位、定員数は人口10万人当たり70.7人、在所者数は人口10万人当たり69.7人で、いずれも10位です。1975年は施設数が2.6所、定員数が24人、在所者数が23.7人でした。一方、身体障害者手帳交付数は2023年度に人口千人あたり33.5人で41位、精神及び行動の障害の外来受療率は人口10万人あたり162人で39位です。障害者就職率(ハローワーク)は2024年度に44.3%で31位でした。",
+  "faq": [
+    {
+      "question": "宮城県の知的障害者援護施設数は全国で何位？",
+      "answer": "2011年の宮城県の知的障害者援護施設数は人口100万人当たり14.6所で、47都道府県中10位です。1975年は2.6所でした。定員数と在所者数もそれぞれ10位です。"
+    },
+    {
+      "question": "宮城県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の宮城県の身体障害者手帳交付数は人口千人あたり33.5人で、47都道府県中41位です。1975年度は人口千人あたり19.1人でした。"
+    },
+    {
+      "question": "宮城県の障害者就職率は全国で何位？",
+      "answer": "2024年度の宮城県のハローワークでの障害者就職率は44.3%で、47都道府県中31位です。2019年度は44.4%でした。"
+    },
+    {
+      "question": "宮城県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の宮城県の受療率は、外来が人口10万人あたり162人で39位、入院が人口10万人あたり145人で36位です。順位は47都道府県中のものです。"
+    }
+  ]
+}

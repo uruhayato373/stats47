@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "徳島県の2025年の物価は、全国を100として総合が98.9で、47都道府県中23位です。目立つのは食料で101.2、15位と全国平均を上回り、光熱・水道も104.6で16位です。家賃を除く総合は99.6で20位、住居は90.7で28位でした。住居は2013年の85.4から90.7になり、食料は2013年の100から101.2になっています。",
+  "faq": [
+    {
+      "question": "徳島県の物価（総合）は全国で何位？",
+      "answer": "2025年の徳島県の総合は、全国を100として98.9で、47都道府県中23位です。2013年は98.4でした。"
+    },
+    {
+      "question": "徳島県の食料の物価は全国と比べて高い？",
+      "answer": "2025年の徳島県の食料は、全国を100として101.2で、47都道府県中15位です。2013年は100でした。"
+    },
+    {
+      "question": "徳島県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の徳島県の光熱・水道は、全国を100として104.6で、47都道府県中16位です。2013年は101.1でした。"
+    },
+    {
+      "question": "徳島県の住居の物価は全国と比べてどのくらい？",
+      "answer": "2025年の徳島県の住居は、全国を100として90.7で、47都道府県中28位です。2013年は85.4でした。"
+    }
+  ]
+}

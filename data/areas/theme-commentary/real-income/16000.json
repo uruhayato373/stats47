@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "富山県の2025年の可処分所得は61.6万円で、47都道府県中3位です。1975年は24.6万円でした。同じ2025年の勤労者世帯の実収入（1世帯当たり月額）は76.4万円で、こちらも3位です。2024年の実質可処分所得は58.8万円で7位、消費支出（全費目）は32.6万円で6位です。2024年の平均貯蓄率は38.4％で15位となっています。",
+  "faq": [
+    {
+      "question": "富山県の可処分所得は全国で何位？",
+      "answer": "2025年の富山県の可処分所得は61.6万円で、47都道府県中3位です。1975年は24.6万円でした。全国でも上位に入っています。"
+    },
+    {
+      "question": "富山県の勤労者世帯の実収入は全国で何位？",
+      "answer": "2025年の富山県の実収入（勤労者世帯・1世帯当たり月額）は76.4万円で、47都道府県中3位です。1975年は27.1万円でした。"
+    },
+    {
+      "question": "富山県の実質可処分所得は全国で何位？",
+      "answer": "2024年の富山県の実質可処分所得は58.8万円で、47都道府県中7位です。最初の年である2013年は53.6万円でした。"
+    },
+    {
+      "question": "富山県の平均貯蓄率は全国で何位？",
+      "answer": "2024年の富山県の平均貯蓄率は38.4%で、47都道府県中15位です。1975年は21.9%でした。"
+    }
+  ]
+}

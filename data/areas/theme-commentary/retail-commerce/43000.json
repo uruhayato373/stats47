@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "熊本県の百貨店・総合スーパー数は、2021年に人口10万人あたり0.52店で47都道府県中42位と下位です。2009年の2.03店から減っています。一方、2021年度の小売業年間商品販売額は1.8兆円で22位です。小売業事業所数は1.4万事業所、売場面積は2,203,312m²、従業者数（2021年）は9.1万人で、いずれも23位です。2024年度のコンビニ店舗数は782店で23位です。",
+  "faq": [
+    {
+      "question": "熊本県の小売業年間商品販売額は全国で何位？",
+      "answer": "熊本県の小売業年間商品販売額は2021年度で1.8兆円で、47都道府県中22位です。大きい順で中位に位置しています。"
+    },
+    {
+      "question": "熊本県の百貨店・総合スーパーは人口に対して多い？少ない？",
+      "answer": "2021年の熊本県は人口10万人あたり0.52店で、47都道府県中42位です。少ない側に位置します。2009年は2.03店でした。"
+    },
+    {
+      "question": "熊本県のコンビニ店舗数は全国で何位？",
+      "answer": "熊本県のコンビニ店舗数は2024年度で782店で、47都道府県中23位です。2022年度は774店でした。"
+    },
+    {
+      "question": "熊本県の商業の従業者1人あたり年間商品販売額は？",
+      "answer": "2022年の熊本県の商業の従業者1人あたり年間商品販売額は3,748万円で、47都道府県中25位です。1975年は1,506万円でした。"
+    }
+  ]
+}

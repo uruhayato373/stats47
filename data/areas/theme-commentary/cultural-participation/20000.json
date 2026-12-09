@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "長野県でとくに順位が高いのは、クラシック音楽鑑賞の行動者率で、2021年は4.1%と47都道府県中9位です。演芸・演劇・舞踊鑑賞の行動者率は5.9%で12位、美術鑑賞の行動者率は11.7%で14位でした。図書館館外貸出冊数は2020年度に1,019万冊で15位ですが、2007年度の1,063万冊から減っています。一方、男性の休養・くつろぎ時間は2021年に一日あたり116分で36位と、順位は低めです。",
+  "faq": [
+    {
+      "question": "長野県のクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の長野県のクラシック音楽鑑賞の行動者率は4.1%で、47都道府県中9位です。今回の指標の中では最も順位が高い項目です。"
+    },
+    {
+      "question": "長野県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の長野県の美術鑑賞の行動者率は11.7%で、47都道府県中14位です。演芸・演劇・舞踊鑑賞は5.9%で12位でした。"
+    },
+    {
+      "question": "長野県の図書館館外貸出冊数は全国で何位？",
+      "answer": "2020年度の長野県の図書館館外貸出冊数は1,019万冊で、47都道府県中15位です。2007年度は1,063万冊でした。"
+    },
+    {
+      "question": "長野県の男性の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の長野県の男性の休養・くつろぎ時間は一日あたり116分で、47都道府県中36位です。1981年は83分でした。女性は112分で30位です。"
+    }
+  ]
+}

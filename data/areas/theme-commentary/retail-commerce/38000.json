@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "愛媛県の商業と小売では、人口10万人あたりの百貨店・総合スーパー数が2021年に1.06店で47都道府県中13位、商業の従業者1人あたり年間商品販売額が2022年に4,396万円で13位と、上位に入っています。1975年は従業者1人あたり1,515万円でした。商業の1事業所あたり年間商品販売額は2022年に3.2億円で19位です。一方、小売業従業者数は2021年に6.9万人で30位、小売業事業所数は1.1万事業所で28位です。",
+  "faq": [
+    {
+      "question": "愛媛県の小売業事業所数は全国で何位？",
+      "answer": "愛媛県の小売業事業所数は2021年度に1.1万事業所で、47都道府県中28位です。小売業従業者数は2021年に6.9万人で30位となっています。"
+    },
+    {
+      "question": "愛媛県の小売業年間商品販売額は全国で何位？",
+      "answer": "愛媛県の小売業年間商品販売額は2021年度に1.4兆円で、47都道府県中26位です。小売業売場面積は1,800,829m²で、こちらも26位です。"
+    },
+    {
+      "question": "愛媛県のコンビニ店舗数は全国で何位？",
+      "answer": "愛媛県のコンビニ店舗数は2024年度に566店で、47都道府県中27位です。2022年度は583店でした。"
+    },
+    {
+      "question": "愛媛県の従業者1人あたり年間商品販売額は全国で何位？",
+      "answer": "愛媛県の商業の従業者1人あたり年間商品販売額は2022年に4,396万円で、47都道府県中13位です。1975年は1,515万円でした。"
+    }
+  ]
+}

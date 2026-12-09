@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "retail-commerce",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "retail-establishments-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-area-by-class",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-establishment",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "annual-sales-amount-per-employee",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "香川県の商業と小売では、1事業所あたりの年間商品販売額が2022年に3.7億円で47都道府県中13位、従業者1人あたりの年間商品販売額は4,645万円で8位と上位です。1975年は1事業所あたり1.1億円、従業者1人あたり2,640万円でした。一方、2021年の小売業従業者数は5.4万人で39位、2021年度の小売業事業所数は8,026事業所で40位です。2024年度のコンビニ店舗数は405店で40位となっています。",
+  "faq": [
+    {
+      "question": "香川県の小売業事業所数は全国で何位？",
+      "answer": "2021年度の香川県の小売業事業所数は8,026事業所で、47都道府県中40位です。小売業従業者数は2021年に5.4万人で39位となっています。"
+    },
+    {
+      "question": "香川県の従業者1人あたり年間商品販売額は全国で何位？",
+      "answer": "2022年の香川県の商業の従業者1人あたり年間商品販売額は4,645万円で、47都道府県中8位です。1975年は2,640万円でした。"
+    },
+    {
+      "question": "香川県のコンビニ店舗数は全国で何位？",
+      "answer": "2024年度の香川県のコンビニ店舗数は405店で、47都道府県中40位です。2022年度は409店でした。"
+    },
+    {
+      "question": "香川県の百貨店・総合スーパーは人口に対してどのくらいある？",
+      "answer": "2021年の香川県の百貨店・総合スーパー数は人口10万人あたり0.64店で、47都道府県中36位です。2009年は人口10万人あたり1.7店でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岡山県の保育の需給で順位が高いのは、保育所等利用率（在所児数／定員数）の94.8%で、47都道府県中14位です。保育所等利用申込者数（2025年4月1日現在）は4.6万人で18位でした。一方、保育士の平均年収は2023年に351万円で36位と低めで、2020年の325万円から数字は上がっています。保育所等数は0〜5歳人口10万人当たり530.1所で30位で、1975年の188.2所と比べて増えています。",
+  "faq": [
+    {
+      "question": "岡山県の保育所等利用率は全国で何位？",
+      "answer": "岡山県の保育所等利用率（在所児数／定員数）は2020年に94.8%で、47都道府県中14位です。1975年は94.4%でした。"
+    },
+    {
+      "question": "岡山県の保育士の平均年収は全国で何位？",
+      "answer": "岡山県の保育士の平均年収は2023年に351万円で、47都道府県中36位です。2020年は325万円でした。"
+    },
+    {
+      "question": "岡山県の認定こども園数は全国で何位？",
+      "answer": "岡山県の認定こども園数は2024年に0〜5歳人口10万人当たり237.2園で、47都道府県中26位です。2015年は34.2園でした。"
+    },
+    {
+      "question": "岡山県の保育所等利用申込者数は全国で何位？",
+      "answer": "岡山県の保育所等利用申込者数は2025年4月1日現在で4.6万人で、47都道府県中18位です。"
+    }
+  ]
+}

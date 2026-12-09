@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "愛知県は、育児をしている人の就業率が2022年に82%で、47都道府県中47位と最も低い水準です。保育所等数は0～5歳人口10万人当たり420所で44位、認定こども園数は2024年に同91.2園で44位と、いずれも下位です。一方、保育所等利用申込者数は2025年4月1日現在で16.2万人と4位に入ります。保育士の平均年収は2023年に395万円で10位でした。",
+  "faq": [
+    {
+      "question": "愛知県の育児をしている人の就業率は全国で何位？",
+      "answer": "愛知県の育児をしている人の就業率は2022年に82%で、47都道府県中47位です。全国で最も低い順位になっています。"
+    },
+    {
+      "question": "愛知県の保育所等数は全国で何位？",
+      "answer": "2020年の愛知県の保育所等数は0～5歳人口10万人当たり420所で、47都道府県中44位です。1975年は145.8所でした。"
+    },
+    {
+      "question": "愛知県の保育所等利用申込者数は全国で何位？",
+      "answer": "2025年4月1日現在の愛知県の保育所等利用申込者数は16.2万人で、47都道府県中4位です。全国でも上位に入っています。"
+    },
+    {
+      "question": "愛知県の保育士の平均年収は全国で何位？",
+      "answer": "愛知県の保育士の平均年収は2023年に395万円で、47都道府県中10位です。2020年は404万円でした。"
+    }
+  ]
+}

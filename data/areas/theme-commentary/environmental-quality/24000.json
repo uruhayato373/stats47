@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "三重県の大気と水環境では、PM2.5環境基準達成率（一般局）が2024年度に100%で、47都道府県中1位（最も高い）でした。2022年度も100%です。水環境では、SS汚濁負荷量が2019年度に116,970.3kg/日で3位（多い方）、公害苦情受付件数は2023年度に人口10万人当たり54件で3位でした。一方、下水道処理人口普及率は2023年度に61%で37位と低い方です。BOD汚濁負荷量は2019年度に2,264.9kg/日で36位でした。",
+  "faq": [
+    {
+      "question": "三重県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "三重県の一般局のPM2.5環境基準達成率は、2024年度に100%で、47都道府県中1位（最も高い）です。2022年度も100%でした。達成局数は20局で14位です。"
+    },
+    {
+      "question": "三重県の下水道処理人口普及率は全国で何位？",
+      "answer": "三重県の下水道処理人口普及率は、2023年度に61%で、47都道府県中37位です。全国の中では低い方に位置しています。"
+    },
+    {
+      "question": "三重県のSS汚濁負荷量は全国で何位？",
+      "answer": "三重県のSS汚濁負荷量は、2019年度に116,970.3kg/日で、47都道府県中3位（多い方）です。2011年度は77,776.2kg/日でした。"
+    },
+    {
+      "question": "三重県の公害苦情受付件数は全国で何位？",
+      "answer": "三重県の公害苦情受付件数は、2023年度に人口10万人当たり54件で、47都道府県中3位（多い方）です。1975年度は102.1件でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "熊本県の物流と貨物輸送では、空港数が2007年に2か所で47都道府県中8位、港湾の対象港数が2025年に18港で11位と、上位に入っています。航空貨物輸送量は2023年度に4,887,788kgで9位です。一方、海上出入貨物は2023年に14,942,377トンで39都道府県中29位、JR貨物発送量は2023年度に201,699トンで30位でした。JR貨物発送量は2005年度の332,632トンから、2023年度は201,699トンになっています。",
+  "faq": [
+    {
+      "question": "熊本県の航空貨物輸送量は全国で何位？",
+      "answer": "熊本県の航空貨物輸送量は2023年度に4,887,788kgで、47都道府県中9位です。1985年度は8,812,786kgでした。"
+    },
+    {
+      "question": "熊本県の海上出入貨物は全国で何位？",
+      "answer": "熊本県の海上出入貨物は2023年に14,942,377トンで、39都道府県中29位です。2005年は20,651,590トンでした。"
+    },
+    {
+      "question": "熊本県のJR貨物発送量はどのくらい？",
+      "answer": "熊本県のJR貨物発送量は2023年度に201,699トンで、47都道府県中30位です。2005年度は332,632トンでした。"
+    },
+    {
+      "question": "熊本県のトラック事業者数は全国で何位？",
+      "answer": "熊本県のトラック事業者は2023年度に790者で、47都道府県中24位です。1975年度は401者でした。"
+    }
+  ]
+}

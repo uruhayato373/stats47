@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "千葉県で順位が最も目立つのは火災死者で、2023年は69人と47都道府県中4位です。高齢者事故も2024年に2,467人で9位と上位にあります。一方、検挙率は2023年に31.5%で44位と低い側にあり、1975年の56.8%から下がりました。刑法犯認知件数は2023年に人口千人あたり6件で13位で、1975年の9.81件より少なくなっています。",
+  "faq": [
+    {
+      "question": "千葉県の火災死者は全国で何位？",
+      "answer": "千葉県の火災死者は2023年に69人で、47都道府県中4位です。順位では多い側にあたります。1975年は59人でした。"
+    },
+    {
+      "question": "千葉県の検挙率は全国で何位？",
+      "answer": "千葉県の検挙率は2023年に31.5%で、47都道府県中44位です。全国では低い側にあります。1975年は56.8%でした。"
+    },
+    {
+      "question": "千葉県の高齢者事故は全国で何位？",
+      "answer": "千葉県の高齢者事故は2024年に2,467人で、47都道府県中9位です。最初の年の1986年は1,394人でした。"
+    },
+    {
+      "question": "千葉県の刑法犯認知件数は全国で何位？",
+      "answer": "千葉県の刑法犯認知件数は2023年に人口千人あたり6件で、47都道府県中13位です。1975年は人口千人あたり9.81件でした。"
+    }
+  ]
+}

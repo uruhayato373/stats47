@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "香川県の地滑りの特別警戒区域数は0区域で、特別警戒区域に指定されている地滑りの区域はありません。土砂災害特別警戒区域数は6,612区域で47都道府県中37位、土砂災害警戒区域数は8,038区域で36位です。急傾斜地崩壊の警戒区域数は4,648区域、特別警戒区域数は4,288区域で、どちらも36位です。土石流の特別警戒区域数は2,324区域で29位です。地滑りの警戒区域数は123区域で32位です。数はいずれも2026年6月30日時点です。",
+  "faq": [
+    {
+      "question": "香川県の土砂災害警戒区域数は全国で何位？",
+      "answer": "香川県の土砂災害警戒区域数は8,038区域で、2026年6月30日時点で47都道府県中36位です。特別警戒区域数は6,612区域で37位です。"
+    },
+    {
+      "question": "香川県の土石流の警戒区域数は全国で何位？",
+      "answer": "香川県の土石流の警戒区域数は3,267区域で、47都道府県中31位です。特別警戒区域数は2,324区域で29位です。いずれも2026年6月30日時点の値です。"
+    },
+    {
+      "question": "香川県の急傾斜地崩壊の警戒区域数は全国で何位？",
+      "answer": "香川県の急傾斜地崩壊の警戒区域数は4,648区域で、47都道府県中36位です。特別警戒区域数は4,288区域で、こちらも36位です。2026年6月30日時点の値です。"
+    },
+    {
+      "question": "香川県の地滑りの警戒区域数はいくつ？",
+      "answer": "香川県の地滑りの警戒区域数は123区域で、47都道府県中32位です。特別警戒区域数は0区域で、指定されている区域はありません。2026年6月30日時点の値です。"
+    }
+  ]
+}

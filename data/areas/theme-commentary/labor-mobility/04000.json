@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "宮城県の2022年の離職率は4.6%で、47都道府県中1位、つまり全国で最も高い水準です。就業異動率も8.7%で4位、失業率は2020年に4.3%で5位でした。離職率は1977年の2.9%から2022年の4.6%へ、失業率は1975年の1.8%から2020年の4.3%へ上がっています。一方、2022年度の有効求人倍率は1.47倍で22位と中位です。",
+  "faq": [
+    {
+      "question": "宮城県の離職率は全国で何位？",
+      "answer": "宮城県の2022年の離職率は4.6%で、47都道府県中1位です。全国で最も高い水準にあります。1977年は2.9%でした。"
+    },
+    {
+      "question": "宮城県の失業率は全国で何位？",
+      "answer": "宮城県の2020年の失業率は4.3%で、47都道府県中5位です。1975年の1.8%と比べると、最新の値のほうが高くなっています。"
+    },
+    {
+      "question": "宮城県の有効求人倍率は全国で何位？",
+      "answer": "宮城県の2022年度の有効求人倍率は1.47倍で、47都道府県中22位です。1975年度は0.54倍でした。"
+    },
+    {
+      "question": "宮城県のテレワーク率は全国で何位？",
+      "answer": "宮城県の2022年のテレワーク率は13.9%で、47都道府県中14位です。男性の月間平均実労働時間は2024年に177時間で11位でした。"
+    }
+  ]
+}

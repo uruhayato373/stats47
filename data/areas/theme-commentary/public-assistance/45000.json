@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "public-assistance",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "poverty-support-new-consultation-cases",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "persons-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-assistance-expenses-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "public-assistance-facility-capacity-per-1000",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮崎県の生活保護は、被保護実世帯数が2023年度に一般世帯千世帯あたり29.62世帯で47都道府県中15位(最も高い側から数えて)、被保護実人員が人口千人あたり16.11人で16位と、全国の中でも高めの水準です。被保護実人員は1975年度の20.43人から2023年度の16.11人になりました。生活保護費(都道府県財政)は2022年度に31.3億円で25位です。生活困窮者支援の新規相談受付件数は2024年度に2,131件で33位でした。",
+  "faq": [
+    {
+      "question": "宮崎県の生活保護を受ける人の割合は全国で何位?",
+      "answer": "2023年度の被保護実人員(月平均)は人口千人あたり16.11人で、47都道府県中16位です。1975年度は20.43人で、2023年度の値と並べると低くなっています。"
+    },
+    {
+      "question": "宮崎県の生活保護の被保護世帯数は全国で何位?",
+      "answer": "2023年度の被保護実世帯数(月平均)は一般世帯千世帯あたり29.62世帯で、47都道府県中15位です。1980年度は31.49世帯でした。"
+    },
+    {
+      "question": "宮崎県の生活保護費は全国で何位?",
+      "answer": "都道府県財政の生活保護費は2022年度に31.3億円で、47都道府県中25位です。1975年度は41.3億円でした。"
+    },
+    {
+      "question": "宮崎県の生活困窮者支援の相談件数は全国で何位?",
+      "answer": "2024年度の生活困窮者支援の新規相談受付件数は2,131件で、47都道府県中33位です。"
+    }
+  ]
+}

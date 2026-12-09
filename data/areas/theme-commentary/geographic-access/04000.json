@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "宮城県で順位が高いのは、バス事業者数の191社(2013年度)で47都道府県中11位、他市区町村への通勤者比率の43.2%(2020年)で11位です。他市区町村への通勤者比率は1975年の17.5%から2020年に43.2%になりました。乗合バス通勤・通学者数は3.2万人(2020年)で14位ですが、2010年の4.4万人から減っています。自家用車通勤・通学者数は62.6万人(2020年)で18位で、2010年は60.2万人でした。鉄道駅数は169駅(2024年)で23位です。",
+  "faq": [
+    {
+      "question": "宮城県のバス事業者数は全国で何位？",
+      "answer": "宮城県のバス事業者数は2013年度で191社となり、47都道府県中11位です。1975年度は9社でした。"
+    },
+    {
+      "question": "宮城県の他市区町村への通勤者比率は全国で何位？",
+      "answer": "2020年の宮城県の他市区町村への通勤者比率は43.2%で、47都道府県中11位です。1975年は17.5%でした。"
+    },
+    {
+      "question": "宮城県の乗合バスで通勤・通学する人はどのくらい？",
+      "answer": "2020年の乗合バス通勤・通学者数は3.2万人で、47都道府県中14位です。2010年は4.4万人でした。"
+    },
+    {
+      "question": "宮城県の鉄道駅数は全国で何位？",
+      "answer": "宮城県の鉄道駅数は2024年で169駅となり、47都道府県中23位です。道の駅は2026年で19か所、29位です。"
+    }
+  ]
+}

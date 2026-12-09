@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "熊本県の土砂災害関連の区域数は、全国でも上位に入ります。2026年6月30日時点で、土砂災害特別警戒区域数は2.4万区域で47都道府県中3位、土砂災害警戒区域数は2.6万区域で5位です。種類別では、地滑りの特別警戒区域数が0区域で2位、急傾斜地崩壊の特別警戒区域数が2万区域で3位、警戒区域数が2万区域で4位です。一方、土石流の警戒区域数は5,987区域で13位です。",
+  "faq": [
+    {
+      "question": "熊本県の土砂災害警戒区域数は全国で何位？",
+      "answer": "2026年6月30日時点で、熊本県の土砂災害警戒区域数は2.6万区域で、47都道府県中5位です。大きい順で上位に入っています。"
+    },
+    {
+      "question": "熊本県の土砂災害特別警戒区域数は全国で何位？",
+      "answer": "2026年6月30日時点で、熊本県の土砂災害特別警戒区域数は2.4万区域で、47都道府県中3位です。警戒区域数の5位より高い順位です。"
+    },
+    {
+      "question": "熊本県の急傾斜地崩壊の警戒区域数は全国で何位？",
+      "answer": "2026年6月30日時点で、熊本県の急傾斜地崩壊の警戒区域数は2万区域で47都道府県中4位、特別警戒区域数も2万区域で3位です。"
+    },
+    {
+      "question": "熊本県の土石流の警戒区域数は全国で何位？",
+      "answer": "2026年6月30日時点で、熊本県の土石流の警戒区域数は5,987区域で47都道府県中13位です。特別警戒区域数は4,523区域で14位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "20000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "長野県の空き家率は2023年に20.1％で、47都道府県中6位と高い水準にあります。1978年は7.9％でした。持ち家率は2023年に71.7％で10位、持ち家の1住宅当たり延べ面積は144.1m²で11位です。持ち家率は1978年の76.1％から2023年は71.7％になりました。一方、2020年の単独世帯割合は31.03％で39位と低い側にあります。1980年は10.92％でした。DID人口密度はDID面積1km²当たり4,139人で35位です。",
+  "faq": [
+    {
+      "question": "長野県の空き家率は全国で何位？",
+      "answer": "長野県の空き家率は2023年に20.1％で、47都道府県中6位です。1978年は7.9％でした。全国の中でも空き家率が高い県の一つです。"
+    },
+    {
+      "question": "長野県の持ち家率は全国で何位？",
+      "answer": "長野県の持ち家率は2023年に71.7％で、47都道府県中10位です。1978年は76.1％でした。持ち家の1住宅当たり延べ面積は144.1m²で11位です。"
+    },
+    {
+      "question": "長野県の単独世帯割合は全国で何位？",
+      "answer": "長野県の単独世帯割合は2020年に31.03％で、47都道府県中39位です。1980年は10.92％でした。全国の中では低い側に位置します。"
+    },
+    {
+      "question": "長野県の世帯数は全国で何位？",
+      "answer": "長野県の世帯数は2020年に83.2万世帯で、47都道府県中16位です。1975年は54.2万世帯でした。核家族世帯率は56.12％で、こちらも16位です。"
+    }
+  ]
+}

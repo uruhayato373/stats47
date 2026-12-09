@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "兵庫県の障害者就職率（ハローワーク）は2024年度に40.5%で、47都道府県中41位です。2019年度は45.9%でした。知的障害者援護施設は、人口100万人当たり5.9所（2011年）、人口10万人当たりの定員数25.3人、在所者数25.2人といずれも39位です。1975年は施設数3.8所、定員数20.2人、在所者数18人でした。身体障害者手帳交付数は2023年度に人口千人当たり41.3人で27位、1975年度は17.3人でした。",
+  "faq": [
+    {
+      "question": "兵庫県の障害者就職率は全国で何位？",
+      "answer": "ハローワークを通じた兵庫県の障害者就職率は、2024年度に40.5%で、47都道府県中41位です。2019年度は45.9%でした。"
+    },
+    {
+      "question": "兵庫県の知的障害者援護施設は全国で何位？",
+      "answer": "2011年の兵庫県は、人口100万人当たりの施設数が5.9所、人口10万人当たりの定員数が25.3人、在所者数が25.2人で、いずれも47都道府県中39位です。"
+    },
+    {
+      "question": "兵庫県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の兵庫県は、人口千人当たり41.3人で47都道府県中27位です。1975年度は人口千人当たり17.3人でした。"
+    },
+    {
+      "question": "兵庫県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の兵庫県は、人口10万人あたりの外来が207人で47都道府県中24位、入院が145人で36位です。"
+    }
+  ]
+}

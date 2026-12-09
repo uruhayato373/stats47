@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "新潟県の可処分所得は2025年に55.4万円で、47都道府県中15位です。1975年は22.6万円でした。勤労者世帯の1世帯当たり月額の実収入は2025年に67.5万円で、同じく15位です。2024年の実質可処分所得は54.8万円で16位、消費支出（全費目）は28.7万円で28位でした。2019年の等価可処分所得ジニ係数は0.26で、47都道府県中40位です。",
+  "faq": [
+    {
+      "question": "新潟県の可処分所得は全国で何位？",
+      "answer": "新潟県の可処分所得は2025年に55.4万円で、47都道府県中15位です。1975年は22.6万円でした。実収入も2025年に67.5万円で15位です。"
+    },
+    {
+      "question": "新潟県の実質可処分所得と家賃差引後の参考月額は全国で何位？",
+      "answer": "2024年の実質可処分所得は54.8万円で、47都道府県中16位です。家賃差引後の参考月額は53.4万円で、47都道府県中18位です。"
+    },
+    {
+      "question": "新潟県の平均貯蓄率は全国で何位？",
+      "answer": "新潟県の平均貯蓄率は2024年に36.2%で、47都道府県中22位です。1975年は9.5%でした。"
+    },
+    {
+      "question": "新潟県の所得格差を表すジニ係数は全国で何位？",
+      "answer": "2019年の等価可処分所得ジニ係数（総世帯）は0.26で、47都道府県中40位です。等価金融資産残高ジニ係数（総世帯）は0.63で、同じく40位です。"
+    }
+  ]
+}

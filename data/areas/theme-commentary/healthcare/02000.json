@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "青森県は、生活習慣病による死亡が日本人人口10万人あたり842.6人で、47都道府県中2位（最も高い側）です。一方、医師数は人口10万人あたり220.2人で41位、病床利用率は70.2%で42位と、低い側にあります。看護師・准看護師数は人口10万人あたり1,121.2人で22位、一般病院の平均在院日数は23.5日で14位です。医師数は1975年の107.4人から2022年に220.2人になりました。",
+  "faq": [
+    {
+      "question": "青森県の医師数は全国で何位？",
+      "answer": "青森県の医師数は、2022年で人口10万人あたり220.2人です。47都道府県中41位で、少ない側にあたります。1975年は107.4人でした。"
+    },
+    {
+      "question": "青森県の生活習慣病による死亡は全国で何位？",
+      "answer": "2023年の青森県の生活習慣病死亡は、日本人人口10万人あたり842.6人です。47都道府県中2位で、最も高い側にあります。1975年は395.6人でした。"
+    },
+    {
+      "question": "青森県の病床利用率は全国で何位？",
+      "answer": "青森県の病床利用率は、2023年で70.2%です。47都道府県中42位で、低い側にあたります。1975年は81.1%でした。"
+    },
+    {
+      "question": "青森県の1人当たり国民医療費は全国で何位？",
+      "answer": "青森県の1人当たり国民医療費は、2022年度で36.9万円です。47都道府県中29位でした。1999年度は26.4万円でした。"
+    }
+  ]
+}

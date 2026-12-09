@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "徳島県の空き家率は2023年時点で21.3%で、47都道府県中1位、つまり全国で最も高い水準です。1978年は7.2%でした。世帯数は2020年に30.8万世帯で44位と少ない側にあり、1975年は22.3万世帯でした。持ち家延べ面積は1住宅当たり133.8m²で16位、1978年の103.1m²から2023年に広がっています。単独世帯割合は2020年に35.65%で19位、1980年の13.81%から上がりました。",
+  "faq": [
+    {
+      "question": "徳島県の空き家率は全国で何位？",
+      "answer": "徳島県の空き家率は2023年に21.3%で、47都道府県中1位、全国で最も高い値です。1978年は7.2%でした。"
+    },
+    {
+      "question": "徳島県の世帯数は全国で何位？",
+      "answer": "徳島県の世帯数は2020年に30.8万世帯で、47都道府県中44位です。1975年は22.3万世帯でした。"
+    },
+    {
+      "question": "徳島県の持ち家率は全国で何位？",
+      "answer": "徳島県の持ち家率は2023年に68.1%で、47都道府県中22位です。1978年は73.4%でした。"
+    },
+    {
+      "question": "徳島県の単独世帯割合は全国で何位？",
+      "answer": "徳島県の単独世帯割合は2020年に35.65%で、47都道府県中19位です。1980年は13.81%でした。"
+    }
+  ]
+}

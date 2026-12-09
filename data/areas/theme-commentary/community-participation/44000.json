@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "voter-turnout-governor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "大分県の市民参加と地域活動では、図書館登録者数が2020年度に10.1万人で、47都道府県中46位と最も少ない側にあります。2007年度は31.1万人でした。市区町村長選挙投票率も2019年に27.72%で、40都道府県中39位です。一方、都道府県議会議員選挙投票率は2019年に48.84%で41都道府県中12位、都道府県知事選挙投票率は47.41%で11都道府県中8位でした。ボランティア年間行動者率（10歳以上）は2021年に20.3%で、47都道府県中18位です。",
+  "faq": [
+    {
+      "question": "大分県の図書館登録者数は全国で何位？",
+      "answer": "大分県の図書館登録者数は2020年度に10.1万人で、47都道府県中46位です。2007年度は31.1万人でした。"
+    },
+    {
+      "question": "大分県の市区町村長選挙投票率は全国で何位？",
+      "answer": "大分県の市区町村長選挙投票率は2019年に27.72%で、40都道府県中39位です。2007年は32.99%でした。"
+    },
+    {
+      "question": "大分県のボランティア年間行動者率は全国で何位？",
+      "answer": "大分県のボランティア年間行動者率（10歳以上）は2021年に20.3%で、47都道府県中18位です。2001年は34.2%でした。"
+    },
+    {
+      "question": "大分県の都道府県議会議員選挙投票率は全国で何位？",
+      "answer": "大分県の都道府県議会議員選挙投票率は2019年に48.84%で、41都道府県中12位です。2007年は66.08%でした。"
+    }
+  ]
+}

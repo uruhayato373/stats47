@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "東京都は航空貨物輸送量が2023年度に227,236,915kgで、47都道府県中1位（最も多い）です。トラック事業者も2023年度に5,263者で1位（最も多い）となっています。主要道路実延長（面積あたり）は1.22kmで2位、JR貨物発送量は2,007,076トンで3位です。JR貨物発送量は2005年度の2,248,421トンから、2023年度は2,007,076トンになりました。",
+  "faq": [
+    {
+      "question": "東京都の航空貨物輸送量は全国で何位？",
+      "answer": "東京都の航空貨物輸送量は2023年度に227,236,915kgで、47都道府県中1位（最も多い）です。1985年度は154,867,414kgでした。"
+    },
+    {
+      "question": "東京都のトラック事業者数は全国で何位？",
+      "answer": "東京都のトラック事業者は2023年度に5,263者で、47都道府県中1位（最も多い）です。1975年度は4,921者でした。"
+    },
+    {
+      "question": "東京都のJR貨物発送量は全国で何位？",
+      "answer": "東京都のJR貨物発送量は2023年度に2,007,076トンで、47都道府県中3位です。2005年度は2,248,421トンでした。"
+    },
+    {
+      "question": "東京都の海上出入貨物は全国で何位？",
+      "answer": "東京都の海上出入貨物は2023年に82,630,481トンで、39都道府県中14位です。2005年は92,998,668トンでした。"
+    }
+  ]
+}

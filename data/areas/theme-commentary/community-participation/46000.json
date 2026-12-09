@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "鹿児島県の市民参加と地域活動では、市区町村長選挙投票率が2019年に84.41%で、40都道府県中3位と上位です。2007年の90.64%からは下がっています。ボランティア年間行動者率（10歳以上）は2021年に22.3%で47都道府県中8位で、2001年の40.1%より低くなっています。まちづくり活動の年間行動者率（10歳以上）は2021年に11.2%で10位です。都道府県議会議員選挙投票率は2019年に44.38%で、41都道府県中24位です。",
+  "faq": [
+    {
+      "question": "鹿児島県のボランティア年間行動者率は全国で何位？",
+      "answer": "鹿児島県のボランティア年間行動者率（10歳以上）は、2021年に22.3%で、47都道府県中8位です。2001年は40.1%でした。"
+    },
+    {
+      "question": "鹿児島県の市区町村長選挙投票率は全国で何位？",
+      "answer": "2019年の鹿児島県の市区町村長選挙投票率は84.41%で、40都道府県中3位です。2007年は90.64%でした。"
+    },
+    {
+      "question": "鹿児島県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "鹿児島県のまちづくり活動の年間行動者率（10歳以上）は、2021年に11.2%で、47都道府県中10位です。"
+    },
+    {
+      "question": "鹿児島県の図書館蔵書数は全国で何位？",
+      "answer": "鹿児島県の図書館蔵書数は、2021年に591万冊で、47都道府県中26位です。2005年は445万冊でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "山口県の男女間賃金比（女性／男性）は2022年に79.4%で、47都道府県中8位です。2021年の76.7%から変わりました。県議会議員に占める女性の割合は17%で11位、女性の家事時間は1日平均160分で9位と、上位の指標が目立ちます。一方、県の管理職に占める女性の割合は12%で38位、女性労働力人口比率は47%で39位です。女性パートタイム時給は1,191円で33位となっています。",
+  "faq": [
+    {
+      "question": "山口県の男女間賃金比は全国で何位？",
+      "answer": "山口県の男女間賃金比（女性／男性）は2022年で79.4%、47都道府県中8位で、全国でも高いほうです。2021年は76.7%でした。"
+    },
+    {
+      "question": "山口県の女性労働力人口比率は全国で何位？",
+      "answer": "山口県の女性労働力人口比率は2020年で47%、47都道府県中39位です。1975年は48.6%でした。男性は2020年に64%で34位です。"
+    },
+    {
+      "question": "山口県の県議会議員に占める女性の割合は全国で何位？",
+      "answer": "山口県の都道府県議会議員に占める女性の割合は、2024年12月31日現在で17%、47都道府県中11位です。県の管理職に占める女性の割合は12%で38位です。"
+    },
+    {
+      "question": "山口県の女性の家事時間は1日どのくらい？",
+      "answer": "山口県の15歳以上の女性の家事時間は、2021年に1日平均160分で、47都道府県中9位です。1991年は193分でした。男性は2021年に27分で17位です。"
+    }
+  ]
+}

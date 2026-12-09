@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "栃木県の医療・健康では、1人当たり国民医療費が2022年度で34.7万円、47都道府県中40位（最も低い側）です。一般病院数は人口10万人当たり4.7施設、一般病院病床数は909.4床で、いずれも37位です。看護師・准看護師数は人口10万人当たり953人で36位、医師数は248.4人で32位でした。医師数は1975年の98.9人から2022年の248.4人へ増えています。一般病院の平均在院日数は1975年の42.2日から2023年は22.4日になりました。",
+  "faq": [
+    {
+      "question": "栃木県の医師数は全国で何位？",
+      "answer": "栃木県の医師数は、2022年で人口10万人当たり248.4人です。47都道府県中32位でした。1975年は98.9人で、2022年の値はそれより多くなっています。"
+    },
+    {
+      "question": "栃木県の一般病院数・病床数は全国で何位？",
+      "answer": "2023年の栃木県の一般病院数は人口10万人当たり4.7施設、一般病院病床数は909.4床です。どちらも47都道府県中37位でした。1975年は6.4施設、825床でした。"
+    },
+    {
+      "question": "栃木県の1人当たり国民医療費は全国で何位？",
+      "answer": "栃木県の1人当たり国民医療費は、2022年度で34.7万円です。47都道府県中40位で、最も低い側にあたります。1999年度は21.8万円でした。"
+    },
+    {
+      "question": "栃木県の病床利用率や平均在院日数は全国で何位？",
+      "answer": "2023年の栃木県の病床利用率は75%で23位です。一般病院の平均在院日数は22.4日で24位でした。平均在院日数は1975年の42.2日から短くなっています。"
+    }
+  ]
+}

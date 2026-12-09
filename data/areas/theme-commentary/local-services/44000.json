@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "大分県の飲食・生活関連サービスは、全国の中位から下位に位置します。洗濯・理容・美容・浴場業の従業者数は2021年に9,014人で47都道府県中38位、事業所数は3,524事業所で36位、企業純付加価値額は2020年に138億円で36位です。映像・音声・文字情報制作業の事業所数は2021年に95事業所で34位でした。飲食店数は2006年に人口千人あたり5.4店で27位です。1975年は4.66店でした。",
+  "faq": [
+    {
+      "question": "大分県の飲食店数（人口千人あたり）は全国で何位？",
+      "answer": "大分県の飲食店数は2006年に人口千人あたり5.4店で、47都道府県中27位です。1975年は人口千人あたり4.66店でした。"
+    },
+    {
+      "question": "大分県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の大分県の洗濯・理容・美容・浴場業の事業所数は3,524事業所で、47都道府県中36位です。従業者数は9,014人で38位となっています。"
+    },
+    {
+      "question": "大分県の洗濯・理容・美容・浴場業の企業売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の大分県の洗濯・理容・美容・浴場業の企業売上高は369億円で、47都道府県中32位です。企業純付加価値額は138億円で36位です。"
+    },
+    {
+      "question": "大分県の映像・音声・文字情報制作業は全国でどのくらい？",
+      "answer": "2021年の大分県の映像・音声・文字情報制作業は、事業所数が95事業所、従業者数が778人で、いずれも47都道府県中34位です。企業売上高は134億円で30位です。"
+    }
+  ]
+}

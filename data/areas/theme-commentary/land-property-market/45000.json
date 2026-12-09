@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "宮崎県の不動産まわりの指標では、住宅地の公示価格中央値（100〜300㎡未満）が2025年1月1日時点で33,300円/m²、47都道府県中41位で、全国でも低い水準です。住宅地の取引価格標本数は2025年中に254件で43位と少なめです。民営家賃は3.3㎡あたり月額3,690円で40位、住民1人あたり固定資産税は2022年度に6.3万円で38位でした。一方、住宅地の取引単価中央値（100〜300㎡未満）は2025年中に40,000円/m²で25位と中位です。",
+  "faq": [
+    {
+      "question": "宮崎県の住宅地の公示価格は全国で何位？",
+      "answer": "宮崎県の住宅地の公示価格中央値（100〜300㎡未満）は、2025年1月1日時点で33,300円/m²です。47都道府県中41位で、低い方に位置します。"
+    },
+    {
+      "question": "宮崎県の民営家賃は全国で何位？",
+      "answer": "2024年の民営家賃は3.3㎡あたり月額3,690円で、47都道府県中40位です。1975年は1,360円でした。"
+    },
+    {
+      "question": "宮崎県の住宅地の取引単価は全国で何位？",
+      "answer": "2025年中の住宅地の取引単価中央値（100〜300㎡未満）は40,000円/m²で、47都道府県中25位です。取引価格の標本数は254件で43位でした。"
+    },
+    {
+      "question": "宮崎県の住民1人あたり固定資産税はいくら？",
+      "answer": "2022年度の住民1人あたり固定資産税は6.3万円で、47都道府県中38位です。2010年度は5.2万円でした。"
+    }
+  ]
+}

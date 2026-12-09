@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "salt-intake-female-age-adjusted",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "marine-fishery-catch",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "ambulance-hospital-arrival-time",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "annual-precipitation",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021年"
+    },
+    {
+      "rankingKey": "cleaning-shop-count-per-100k",
+      "yearCode": "2023年度"
+    }
+  ],
+  "summary": "宮城県は、女性の食塩摂取量（年齢調整値）が2024年に1日9.8gで、47都道府県中最も多い1位です。年間降水量は2024年に1,027.5mmで、最も少ない47位でした。合計特殊出生率は2023年に1.07で45位、図書館数は2021年に人口100万人あたり15.3館で45位と、低い側にあります。一方、海面漁業漁獲量は2023年に18.0万トンで4位です。",
+  "faq": [
+    {
+      "question": "宮城県の女性の食塩摂取量は全国で何位？",
+      "answer": "宮城県の女性の食塩摂取量（年齢調整値）は2024年に1日9.8gで、47都道府県中1位です。全国で最も多い値となっています。"
+    },
+    {
+      "question": "宮城県の年間降水量は全国で何位？",
+      "answer": "宮城県の年間降水量は2024年に1,027.5mmで、47都道府県中47位です。全国で最も少ない値でした。"
+    },
+    {
+      "question": "宮城県の合計特殊出生率は全国で何位？",
+      "answer": "宮城県の合計特殊出生率は2023年に1.07で、47都道府県中45位です。全国の中では低い側に位置しています。"
+    },
+    {
+      "question": "宮城県の海面漁業漁獲量は全国で何位？",
+      "answer": "宮城県の海面漁業漁獲量は2023年に18.0万トンで、47都道府県中4位です。全国で多い側に位置しています。"
+    }
+  ]
+}

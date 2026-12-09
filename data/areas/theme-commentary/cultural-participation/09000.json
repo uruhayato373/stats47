@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "栃木県の文化芸術への参加では、美術鑑賞の行動者率が2021年に7.1%で、47都道府県中46位と下位です。演芸・演劇・舞踊鑑賞の行動者率は3.9%で38位、クラシック音楽鑑賞は2.7%で37位でした。一方、女性の休養・くつろぎ時間は週全体の平均で一日あたり117分で11位、有業男性の趣味・娯楽時間は一日あたり50分で15位と上位です。図書館館外貸出冊数は2020年度に802万冊で18位でした。",
+  "faq": [
+    {
+      "question": "栃木県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の栃木県の美術鑑賞の行動者率は7.1%で、47都道府県中46位です。事実にある鑑賞系の指標の中で、最も順位が低くなっています。"
+    },
+    {
+      "question": "栃木県の演劇やクラシック音楽の鑑賞は全国で何位？",
+      "answer": "2021年の演芸・演劇・舞踊鑑賞の行動者率は3.9%で47都道府県中38位、クラシック音楽鑑賞の行動者率は2.7%で37位でした。どちらも下位に位置しています。"
+    },
+    {
+      "question": "栃木県の図書館の貸出冊数は全国で何位？",
+      "answer": "2020年度の栃木県の図書館館外貸出冊数は802万冊で、47都道府県中18位です。2007年度の894万冊と比べると、最新の値は少なくなっています。"
+    },
+    {
+      "question": "栃木県の休養・くつろぎ時間や趣味の時間は全国で何位？",
+      "answer": "2021年の休養・くつろぎ時間は、週全体の平均で女性が一日あたり117分で11位、男性が118分で25位です。有業男性の趣味・娯楽時間は一日あたり50分で15位で、1981年の29分より長くなっています。"
+    }
+  ]
+}

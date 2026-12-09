@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "千葉県の洗濯・理容・美容・浴場業は、2021年の従業者数が4.4万人で全国6位、事業所数が1.3万事業所で8位と上位です。2020年（2021年調査）の企業純付加価値額は624億円で9位、企業売上高は1,457億円で10位でした。映像・音声・文字情報制作業は、2021年の事業所数が416事業所で8位、従業者数が2,037人で14位です。一方、2006年の人口千人あたりの飲食店数は4.2店で、45位と下位にあります。1975年は3.67店でした。",
+  "faq": [
+    {
+      "question": "千葉県の洗濯・理容・美容・浴場業の従業者数は全国で何位？",
+      "answer": "千葉県の洗濯・理容・美容・浴場業の従業者数は、2021年時点で4.4万人です。全国47都道府県中6位で、上位に入っています。"
+    },
+    {
+      "question": "千葉県の洗濯・理容・美容・浴場業の売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の企業売上高は1,457億円で、47都道府県中10位です。企業純付加価値額は624億円で9位でした。"
+    },
+    {
+      "question": "千葉県の映像・音声・文字情報制作業の事業所数は全国で何位？",
+      "answer": "2021年の事業所数は416事業所で、47都道府県中8位です。従業者数は2,037人で14位、2020年（2021年調査）の企業売上高は156億円で25位でした。"
+    },
+    {
+      "question": "千葉県の人口あたりの飲食店数は全国で何位？",
+      "answer": "2006年の人口千人あたりの飲食店数は4.2店で、47都道府県中45位と下位です。1975年は人口千人あたり3.67店でした。"
+    }
+  ]
+}

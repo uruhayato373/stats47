@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "山形県の農業産出額は2024年に3,025億円で、47都道府県中13位です。1975年は2,747億円でした。耕地面積は2024年度に113,200haで11位と、上位に入っています。1975年度は149,200haでした。農業就業者1人当たり農業産出額は2018年に462万円で13位で、1989年の266万円から数値が上がっています。農家数は2019年に39,628戸で20位です。1975年は104,840戸でした。",
+  "faq": [
+    {
+      "question": "山形県の農業産出額は全国で何位？",
+      "answer": "山形県の農業産出額は2024年に3,025億円で、47都道府県中13位です。1975年は2,747億円でした。"
+    },
+    {
+      "question": "山形県の耕地面積は全国で何位？",
+      "answer": "山形県の耕地面積は2024年度に113,200haで、47都道府県中11位です。1975年度の149,200haと比べると、値は小さくなっています。"
+    },
+    {
+      "question": "山形県の生乳生産量は全国で何位？",
+      "answer": "山形県の年間生乳生産量は2025年（確報）に68,126tで、47都道府県中17位です。乳用牛の飼養頭数は2025年に9,950頭で20位です。"
+    },
+    {
+      "question": "山形県の農家数は全国で何位？",
+      "answer": "山形県の農家数は2019年に39,628戸で、47都道府県中20位です。1975年は104,840戸でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "大分県の空き家率は2023年に19.1%で、47都道府県中9位と上位に入ります。1978年の7%から上がりました。単独世帯割合は2020年に35.95%で16位、1980年の14.65%から高くなっています。持ち家率は2023年に62.3%で37位と下位寄りで、1978年は65.3%でした。持ち家の1住宅当たり延べ面積は2023年に123.5m²で32位、1978年は107.2m²でした。世帯数は2020年に48.9万世帯で33位です。",
+  "faq": [
+    {
+      "question": "大分県の空き家率は全国で何位？",
+      "answer": "大分県の空き家率は2023年に19.1%で、47都道府県中9位です。順位は高い方に入ります。1978年は7%でした。"
+    },
+    {
+      "question": "大分県の持ち家率は全国で何位？",
+      "answer": "大分県の持ち家率は2023年に62.3%で、47都道府県中37位です。1978年は65.3%でした。"
+    },
+    {
+      "question": "大分県の単独世帯割合は全国で何位？",
+      "answer": "大分県の単独世帯割合は2020年に35.95%で、47都道府県中16位です。1980年の14.65%から高くなっています。"
+    },
+    {
+      "question": "大分県の持ち家の広さは全国で何位？",
+      "answer": "大分県の持ち家の1住宅当たり延べ面積は2023年に123.5m²で、47都道府県中32位です。1978年は107.2m²でした。"
+    }
+  ]
+}

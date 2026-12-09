@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "群馬県の農業は、農業就業者1人当たり農業産出額が2018年に558万円で全国5位と上位です。2025年の年間生乳生産量は195,201tで5位、乳用牛飼養頭数は3.1万頭で5位、乳用牛の飼養戸数は342戸で6位と、酪農も上位に並びます。農業産出額は2024年に2,868億円で15位でした。耕地面積は2024年度に63,200haで19位で、1975年度の106,500haから減っています。",
+  "faq": [
+    {
+      "question": "群馬県の農業産出額は全国で何位？",
+      "answer": "群馬県の農業産出額は2024年に2,868億円で、47都道府県中15位です。1975年は2,536億円でした。"
+    },
+    {
+      "question": "群馬県の生乳生産量は全国で何位？",
+      "answer": "群馬県の年間生乳生産量は2025年（確報）に195,201tで、47都道府県中5位です。乳用牛飼養頭数も2025年に3.1万頭で5位です。"
+    },
+    {
+      "question": "群馬県の農業就業者1人当たりの農業産出額は全国で何位？",
+      "answer": "群馬県の農業就業者1人当たり農業産出額は2018年に558万円で、47都道府県中5位です。1989年は249万円でした。"
+    },
+    {
+      "question": "群馬県の農家数はどのくらい減った？",
+      "answer": "群馬県の農家数は1975年の107,820戸から、2019年には42,275戸になりました。2019年の順位は47都道府県中17位です。"
+    }
+  ]
+}

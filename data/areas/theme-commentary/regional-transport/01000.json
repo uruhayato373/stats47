@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "北海道の自転車ではなく自動車に関わる指標のうち、目立つのは通勤・通学の手段です。自家用車通勤・通学者数は2020年に125万人で全国2位、乗合バス通勤・通学者数は9.3万人で4位でした。バス事業者は2013年度に338社で3位です。鉄道・電車通勤・通学者数は22.2万人で9位でした。一方、二人以上世帯千世帯当たりの自動車所有数量は2014年に1,325台で40位でした。",
+  "faq": [
+    {
+      "question": "北海道の自家用車通勤・通学者数は全国で何位？",
+      "answer": "北海道の自家用車通勤・通学者数は2020年に125万人で、47都道府県中2位でした。2010年は128万人でした。"
+    },
+    {
+      "question": "北海道の乗合バスを使う通勤・通学者数は全国で何位？",
+      "answer": "北海道の乗合バス通勤・通学者数は2020年に9.3万人で、47都道府県中4位でした。2010年は11.7万人でした。"
+    },
+    {
+      "question": "北海道のバス事業者数は全国で何位？",
+      "answer": "北海道のバス事業者は2013年度に338社で、47都道府県中3位でした。1975年度は97社でした。"
+    },
+    {
+      "question": "北海道のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市の二人以上世帯の年間ガソリン消費量は、2025年に359.85lで47都道府県中37位でした。2007年は588.44lでした。"
+    }
+  ]
+}

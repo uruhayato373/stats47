@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福井県の安全分野では、高齢者事故が2024年に236人で47都道府県中45位と、少ない側に位置しています。交通事故発生件数は人口10万人あたり130.4件で42位、交通事故負傷者数は人口10万人あたり148.8人で同じく42位です。火災出火件数も2023年に人口10万人あたり23.4件で43位と少なめです。一方、検挙率は2023年に57.4%で8位と高い水準にあります。刑法犯認知件数は人口千人あたり3.82件で、1975年の6.79件から減っています。",
+  "faq": [
+    {
+      "question": "福井県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の福井県の刑法犯認知件数は人口千人あたり3.82件で、47都道府県中39位です。1975年は人口千人あたり6.79件でした。"
+    },
+    {
+      "question": "福井県の検挙率は全国で何位？",
+      "answer": "2023年の福井県の検挙率は57.4%で、47都道府県中8位と高い順位です。1975年は67%でした。"
+    },
+    {
+      "question": "福井県の交通事故死者数は全国で何位？",
+      "answer": "2024年の福井県の交通事故死者数は人口10万人あたり3.1人で、47都道府県中17位です。1975年は人口10万人あたり13.4人でした。"
+    },
+    {
+      "question": "福井県の火災出火件数は全国で何位？",
+      "answer": "2023年の福井県の火災出火件数は人口10万人あたり23.4件で、47都道府県中43位です。1975年は人口10万人あたり44.1件でした。"
+    }
+  ]
+}

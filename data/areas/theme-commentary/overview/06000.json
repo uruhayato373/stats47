@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "chinese-noodles-consumption-expenditure",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "food-self-sufficiency-rate-calorie",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "annual-sunshine-duration",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "female-scheduled-earnings",
+      "yearCode": "2022年"
+    },
+    {
+      "rankingKey": "marine-fishery-catch",
+      "yearCode": "2023年"
+    }
+  ],
+  "summary": "山形県は、持ち家比率が2023年に75%で47都道府県中2位、県庁所在市の中華麺への支出が2025年に6,568円で2位と、上位に入る指標があります。食料自給率（カロリーベース）は2024年度に147%で3位です。一方、日照時間は2024年に1,625.6時間で最も少なく47位、女性所定内給与額（月額）も2022年に21.1万円で最も低い47位です。",
+  "faq": [
+    {
+      "question": "山形県の持ち家比率は全国で何位？",
+      "answer": "山形県の持ち家比率は2023年に75%で、47都道府県中2位です。全国でも持ち家に住む世帯の割合が高い県の一つです。"
+    },
+    {
+      "question": "山形県の食料自給率は全国で何位？",
+      "answer": "山形県の食料自給率（カロリーベース）は2024年度に147%で、47都道府県中3位です。全国でも上位に入っています。"
+    },
+    {
+      "question": "山形県の日照時間は全国で何位？",
+      "answer": "山形県の2024年の日照時間は1,625.6時間で、47都道府県中47位です。全国で最も短い値となっています。"
+    },
+    {
+      "question": "山形県の女性の所定内給与額は全国で何位？",
+      "answer": "山形県の女性所定内給与額（月額）は2022年に21.1万円で、47都道府県中47位です。全国で最も低い値となっています。"
+    }
+  ]
+}

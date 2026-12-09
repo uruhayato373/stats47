@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "東京都の鉄道駅数は2024年に892駅で、47都道府県中1位です。バス事業者数も2013年度に408社で1位で、1975年度の67社から数が変わっています。他市区町村への通勤者比率は2020年に58.9%で1位、1975年は48.9%でした。一方、道の駅数は2026年に1か所で47位、最も少ない水準です。乗合バス通勤・通学者数は2020年に14万人で2位、自家用車通勤・通学者数は49.4万人で22位でした。",
+  "faq": [
+    {
+      "question": "東京都の鉄道駅数は全国で何位ですか？",
+      "answer": "東京都の鉄道駅数は2024年に892駅で、47都道府県中1位です。全国で最も多い値です。"
+    },
+    {
+      "question": "東京都のバス事業者数は全国で何位ですか？",
+      "answer": "東京都のバス事業者数は2013年度に408社で、47都道府県中1位です。1975年度は67社でした。"
+    },
+    {
+      "question": "東京都の道の駅は何か所で、全国では何位ですか？",
+      "answer": "東京都の道の駅数は2026年に1か所で、47都道府県中47位です。全国で最も少ない順位にあたります。"
+    },
+    {
+      "question": "東京都の自家用車通勤・通学者数は全国で何位ですか？",
+      "answer": "東京都の自家用車通勤・通学者数は2020年に49.4万人で、47都道府県中22位です。2010年は50.1万人でした。"
+    }
+  ]
+}

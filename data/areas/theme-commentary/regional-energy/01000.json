@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "北海道は家庭部門の最終エネルギー消費量が2023年度（暫定値）で122,165.08TJあり、47都道府県中2位で、全国で2番目に多い水準です。家庭乗用車の最終エネルギー消費量は33,501.3TJで4位、業務他部門は78,885.52TJで6位と、いずれも上位に入ります。一方、太陽光発電機のある住宅率は2023年に1.9%で、47都道府県中46位と、2番目に低い水準です。最終エネルギー消費量は2007年度の751,635TJから、2022年度は573,609TJになりました。",
+  "faq": [
+    {
+      "question": "北海道の家庭部門のエネルギー消費量は全国で何位？",
+      "answer": "北海道の家庭部門の最終エネルギー消費量は2023年度（暫定値）で122,165.08TJです。47都道府県中2位で、全国で2番目に多くなっています。"
+    },
+    {
+      "question": "北海道の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "北海道の太陽光発電機のある住宅率は2023年に1.9%でした。47都道府県中46位で、全国で2番目に低い水準です。"
+    },
+    {
+      "question": "北海道の最終エネルギー消費量は全国で何位？",
+      "answer": "北海道の最終エネルギー消費量は2022年度に573,609TJで、47都道府県中7位です。2007年度は751,635TJでした。1人当たりでは111.6GJで15位です。"
+    },
+    {
+      "question": "北海道の電力需要量は全国で何位？",
+      "answer": "北海道の電力需要量は2023年度に27,945,138MWhで、47都道府県中9位です。2016年度は29,836,620MWhでした。"
+    }
+  ]
+}

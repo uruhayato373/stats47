@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "45000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "宮崎県で順位が低いのは、鉄道駅数の79駅（2024年）と、他市区町村への通勤者比率の15.6%（2020年）で、どちらも47都道府県中44位です。通勤者比率は1975年の7.9%から15.6%になりました。バス事業者数は2013年度に70社で37位、自家用車通勤・通学者数は2020年に35.4万人で34位です。2010年は35万人でした。道の駅は2026年に19か所で29位です。",
+  "faq": [
+    {
+      "question": "宮崎県の鉄道駅数は全国で何位？",
+      "answer": "宮崎県の鉄道駅数は2024年に79駅で、47都道府県中44位です。大きい順に並べると下位に近く、全国でも少ない側にあたります。"
+    },
+    {
+      "question": "宮崎県のバス事業者数は何社で、全国では何位？",
+      "answer": "宮崎県のバス事業者数は2013年度に70社で、47都道府県中37位です。1975年度は3社でした。"
+    },
+    {
+      "question": "宮崎県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "宮崎県の自家用車通勤・通学者数は2020年に35.4万人で、47都道府県中34位です。2010年は35万人でした。"
+    },
+    {
+      "question": "宮崎県の道の駅は何か所で、全国では何位？",
+      "answer": "宮崎県の道の駅は2026年に19か所で、47都道府県中29位です。空港は2007年に1か所で、21位でした。"
+    }
+  ]
+}

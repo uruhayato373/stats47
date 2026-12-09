@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "大阪府で特に目立つのは特定保健指導実施率で、2024年度は21.73%と47都道府県中46位でした。就寝前2時間以内の夕食が週3回以上の人の割合は2023年度に29.66%で5位、朝食を抜くことが週3回以上の人の割合は20.36%で8位と、いずれも高い側に位置します。特定健診受診率は2024年度に56.45%で36位です。歯科健診受診延人員は2023年度に人口千人あたり25.6人で13位となり、2021年度の24.2人から2023年度の25.6人になりました。",
+  "faq": [
+    {
+      "question": "大阪府の特定保健指導実施率は全国で何位？",
+      "answer": "2024年度の大阪府の特定保健指導実施率は21.73%で、47都道府県中46位です。順位は下から2番目にあたり、全国でも低い水準にあります。"
+    },
+    {
+      "question": "大阪府の特定健診受診率は全国で何位？",
+      "answer": "2024年度の大阪府の特定健診受診率は56.45%で、47都道府県中36位です。県別推計対象者を分母とした値です。メタボ該当割合は16.02%で39位です。"
+    },
+    {
+      "question": "大阪府の夕食や朝食の習慣は全国でどのくらい？",
+      "answer": "2023年度、就寝前2時間以内の夕食が週3回以上の人は29.66%で47都道府県中5位、朝食を抜くことが週3回以上の人は20.36%で8位です。いずれも高い側の順位です。"
+    },
+    {
+      "question": "大阪府の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の年齢調整した野菜摂取量は、男性が1日280gで47都道府県中15位、女性が1日242gで32位です。"
+    }
+  ]
+}

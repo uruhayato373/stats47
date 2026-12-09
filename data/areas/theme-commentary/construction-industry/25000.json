@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "滋賀県の建設業で順位が最も高いのは、2023年の建築技術者の推計年収574万円で、47都道府県中16位です。2020年の523万円から2023年には574万円になりました。許可業者数は2023年度に4,585業者で29位、元請完成工事高は2023年度に5,739億円で32位です。元請完成工事高は1975年度の1,587億円から5,739億円になりました。一方、2021年の従業者数は3.1万人で39位、2011年は3.3万人でした。",
+  "faq": [
+    {
+      "question": "滋賀県の建築技術者の推計年収は全国で何位？",
+      "answer": "滋賀県の建築技術者の推計年収は2023年に574万円で、47都道府県中16位です。2020年は523万円でした。"
+    },
+    {
+      "question": "滋賀県の建設業の許可業者数は全国で何位？",
+      "answer": "滋賀県の建設業の許可業者数は2023年度に4,585業者で、47都道府県中29位です。2000年度は3,642業者でした。"
+    },
+    {
+      "question": "滋賀県の元請完成工事高は全国で何位？",
+      "answer": "滋賀県の元請完成工事高は2023年度に5,739億円で、47都道府県中32位です。1975年度は1,587億円でした。"
+    },
+    {
+      "question": "滋賀県の建設業の従業者数は全国で何位？",
+      "answer": "滋賀県の建設業の従業者数は2021年に3.1万人で、47都道府県中39位です。2011年は3.3万人でした。"
+    }
+  ]
+}

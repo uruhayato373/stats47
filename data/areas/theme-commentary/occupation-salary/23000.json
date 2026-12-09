@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "愛知県の職業別年収で最も目立つのは、小中学校教員の886万円で、44都道府県中1位(最も高い)です。ソフトウェア作成者は597万円で47都道府県中2位、大学准教授は939万円で3位、大学教授は1,145万円で4位と、上位の職業が並びます。介護職員は398万円で6位です。ソフトウェア作成者は2020年の500万円から2023年に597万円となりました。介護職員は2020年の458万円から398万円になっています。",
+  "faq": [
+    {
+      "question": "愛知県の小中学校教員の年収は全国で何位?",
+      "answer": "2023年の愛知県の小中学校教員の年収は886万円で、44都道府県中1位(最も高い)です。2020年は809万円でした。"
+    },
+    {
+      "question": "愛知県のソフトウェア作成者の年収は全国で何位?",
+      "answer": "2023年の愛知県のソフトウェア作成者の年収は597万円で、47都道府県中2位です。2020年の500万円から、2023年は597万円になっています。"
+    },
+    {
+      "question": "愛知県の介護職員の年収は全国で何位?",
+      "answer": "2023年の愛知県の介護職員の年収は398万円で、47都道府県中6位です。2020年は458万円でした。"
+    },
+    {
+      "question": "愛知県の医師の年収は全国で何位?",
+      "answer": "2023年の愛知県の医師の年収は1,597万円で、47都道府県中9位です。2020年は1,599万円でした。"
+    }
+  ]
+}

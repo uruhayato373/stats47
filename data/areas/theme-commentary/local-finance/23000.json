@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "愛知県の財政力指数は2022年度に0.87で、47都道府県中2位と高い水準です。1975年度は1.1でした。一方、人口1人当たりの歳出決算総額は86.2万円で44位と少ない側に入り、1975年度の20.6万円から増えています。投資的経費割合は11.3%で40位と低く、1975年度の29.3%から下がりました。経常収支比率は95.7%で10位、実質公債費比率は13.2%で8位です。",
+  "faq": [
+    {
+      "question": "愛知県の財政力指数は全国で何位？",
+      "answer": "愛知県の財政力指数は2022年度に0.87で、47都道府県中2位です。最も高い側に位置しています。1975年度は1.1でした。"
+    },
+    {
+      "question": "愛知県の人口1人当たりの歳出決算総額は全国で何位？",
+      "answer": "2022年度の愛知県の人口1人当たり歳出決算総額は86.2万円で、47都道府県中44位です。1975年度は20.6万円でした。"
+    },
+    {
+      "question": "愛知県の経常収支比率は全国で何位？",
+      "answer": "愛知県の経常収支比率は2022年度に95.7%で、47都道府県中10位です。1975年度は94.8%でした。"
+    },
+    {
+      "question": "愛知県の将来負担比率は全国で何位？",
+      "answer": "愛知県の将来負担比率は2022年度に167.1%で、47都道府県中26位です。2011年度は256.7%でした。"
+    }
+  ]
+}

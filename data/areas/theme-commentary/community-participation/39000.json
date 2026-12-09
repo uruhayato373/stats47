@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "高知県の市民参加と地域活動では、図書館蔵書数が2021年に312万冊で47都道府県中47位となり、最も少ない水準です。一方、市区町村長選挙投票率は2019年に78.85%で40都道府県中5位と上位です。都道府県議会議員選挙投票率は2019年に46.58%で41都道府県中20位でした。ボランティア年間行動者率（10歳以上）は2021年に18.9%で28位、2001年は29.2%でした。",
+  "faq": [
+    {
+      "question": "高知県の市区町村長選挙投票率は全国で何位？",
+      "answer": "高知県の市区町村長選挙投票率は2019年に78.85%で、40都道府県中5位です。2007年は86.78%でした。"
+    },
+    {
+      "question": "高知県の図書館蔵書数は全国で何位？",
+      "answer": "高知県の図書館蔵書数は2021年に312万冊で、47都道府県中47位です。最も少ない順位です。2005年は206万冊でした。"
+    },
+    {
+      "question": "高知県のボランティア年間行動者率は全国で何位？",
+      "answer": "高知県のボランティア年間行動者率（10歳以上）は2021年に18.9%で、47都道府県中28位です。2001年は29.2%でした。"
+    },
+    {
+      "question": "高知県の図書館登録者数と館外貸出冊数は全国で何位？",
+      "answer": "2020年度の図書館登録者数は21.1万人で47都道府県中40位、図書館館外貸出冊数は428万冊で34位です。2007年度は登録者数9.4万人、貸出223万冊でした。"
+    }
+  ]
+}

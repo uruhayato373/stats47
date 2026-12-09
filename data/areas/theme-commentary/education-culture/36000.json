@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "徳島県の教育・文化で最も目立つのは公民館の多さで、2021年は人口100万人あたり446.6館と47都道府県中2位(最も多い側)です。図書館も人口100万人あたり40.7館で10位、1975年の11.2館から増えています。一方、教員1人あたりの小学校児童数は2024年度に11人で44位と少ない側にあり、1975年度は20.18人でした。演芸・演劇・舞踊鑑賞の行動者率(10歳以上)は2021年に4%で36位です。",
+  "faq": [
+    {
+      "question": "徳島県の公民館数は全国で何位?",
+      "answer": "2021年の徳島県の公民館数は人口100万人あたり446.6館で、47都道府県中2位です。1975年は345.3館でした。"
+    },
+    {
+      "question": "徳島県の図書館数は全国で何位?",
+      "answer": "2021年の徳島県の図書館数は人口100万人あたり40.7館で、47都道府県中10位です。1975年の11.2館から増えています。"
+    },
+    {
+      "question": "徳島県の教員1人あたりの小学校児童数は全国で何位?",
+      "answer": "2024年度の徳島県は教員1人あたり11人で、47都道府県中44位です。数の少ない側にあたります。1975年度は20.18人でした。"
+    },
+    {
+      "question": "徳島県の小学校数・中学校数は全国で何位?",
+      "answer": "2024年度の可住地100km²あたりで、小学校は17.91校で17位、中学校は8.76校で19位です。1975年度は小学校30.37校、中学校10.19校でした。"
+    }
+  ]
+}

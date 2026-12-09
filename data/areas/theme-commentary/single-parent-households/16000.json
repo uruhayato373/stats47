@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "富山県では、2020年の母子世帯の母の就業割合（労働状態不詳を除く）が93.4%、父子世帯の父の就業割合が96.6%で、どちらも47都道府県中2位です。一方、2023年度の生活保護を受ける母子世帯数（年度平均）は77世帯で、47都道府県中47位と最も少なくなっています。2023年度の児童扶養手当受給者数（年度末）は4,346人で45位、2020年の母子世帯数は3,856世帯で44位です。母子世帯数は1980年の3,449世帯から2020年は3,856世帯になっています。",
+  "faq": [
+    {
+      "question": "富山県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "2020年の富山県の母子世帯の母の就業割合（労働状態不詳を除く）は93.4%で、47都道府県中2位です。全国で最も高い水準の一つです。"
+    },
+    {
+      "question": "富山県の父子世帯の父の就業割合は全国で何位？",
+      "answer": "2020年の富山県の父子世帯の父の就業割合（労働状態不詳を除く）は96.6%で、47都道府県中2位です。母子世帯の母の就業割合と同じ順位になっています。"
+    },
+    {
+      "question": "富山県の生活保護を受ける母子世帯数は全国で何位？",
+      "answer": "2023年度の富山県の生活保護を受ける母子世帯数（年度平均）は77世帯で、47都道府県中47位です。最も少ない順位で、1975年度は213世帯でした。"
+    },
+    {
+      "question": "富山県の母子世帯数と父子世帯数は全国で何位？",
+      "answer": "2020年の富山県の母子世帯数は3,856世帯で47都道府県中44位、父子世帯数は511世帯で40位です。1980年は母子世帯が3,449世帯、父子世帯が522世帯でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山梨県の医療・健康では、病床利用率が2023年に70.8%で、47都道府県中40位と下位です。一般病院の平均在院日数は23.7日で12位と上位に入ります。医師数は人口10万人あたり257.9人で27位、一般病院病床数は人口10万人あたり1,085.3床で25位です。1人当たり国民医療費は2022年度に37.1万円で28位でした。医師数は1975年の94.6人から増えています。",
+  "faq": [
+    {
+      "question": "山梨県の病床利用率は全国で何位？",
+      "answer": "山梨県の病床利用率は2023年に70.8%で、47都道府県中40位です。1975年は66.3%でした。"
+    },
+    {
+      "question": "山梨県の一般病院の平均在院日数は全国で何位？",
+      "answer": "山梨県の一般病院の平均在院日数は2023年に23.7日で、47都道府県中12位です。1975年は39.8日でした。"
+    },
+    {
+      "question": "山梨県の医師数は全国で何位？",
+      "answer": "山梨県の医師数は2022年に人口10万人あたり257.9人で、47都道府県中27位です。1975年は94.6人でした。"
+    },
+    {
+      "question": "山梨県の1人当たり国民医療費はいくら？",
+      "answer": "山梨県の1人当たり国民医療費は2022年度に37.1万円で、47都道府県中28位です。1999年度は22.9万円でした。"
+    }
+  ]
+}

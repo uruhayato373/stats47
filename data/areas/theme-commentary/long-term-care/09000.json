@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "栃木県は、老人ホームの整備状況が全国の中でも低い水準にあります。65歳以上人口千人あたりの老人ホーム定員数は24.8人で47都道府県中46位、在所者数は22.8人で46位です。従事者数は65歳以上人口10万人あたり1,236.5人で45位、老人ホーム数は52.5所で44位でした。一方、介護職員の平均年収は392万円で8位と上位に入ります。要支援・要介護認定者数は2024年度末で9.7万人、24位です。",
+  "faq": [
+    {
+      "question": "栃木県の老人ホームの定員数は全国で何位？",
+      "answer": "2023年の65歳以上人口千人あたりの老人ホーム定員数は24.8人で、47都道府県中46位です。2000年は17人でした。全国の中ではかなり少ない水準です。"
+    },
+    {
+      "question": "栃木県の介護職員の平均年収は全国で何位？",
+      "answer": "2023年の介護職員の平均年収は392万円で、47都道府県中8位です。2020年は349万円でした。全国でも高い順位に入っています。"
+    },
+    {
+      "question": "栃木県の要支援・要介護認定者数は何人で、全国で何位？",
+      "answer": "2024年度末（2025年3月31日）の要支援・要介護認定者数は9.7万人で、47都道府県中24位です。全国の中ほどに位置しています。"
+    },
+    {
+      "question": "栃木県の老人ホーム従事者数は全国で何位？",
+      "answer": "2023年の65歳以上人口10万人あたりの老人ホーム従事者数は1,236.5人で、47都道府県中45位です。2002年は818.1人でした。"
+    }
+  ]
+}

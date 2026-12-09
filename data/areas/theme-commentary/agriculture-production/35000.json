@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "山口県の農業産出額は2024年に797億円で、47都道府県中40位です。1975年は1,154億円でした。農業就業者1人当たりの農業産出額は2018年に231万円で44位と低い位置にあり、1989年は144万円でした。乳用牛の飼養頭数は2025年に2,350頭で40位、年間生乳生産量は2025年（確報）で16,694tの39位です。耕地面積は2024年度に42,900haで32位で、1975年度は74,200haでした。",
+  "faq": [
+    {
+      "question": "山口県の農業産出額は全国で何位？",
+      "answer": "山口県の農業産出額は2024年に797億円で、47都道府県中40位です。1975年は1,154億円でした。"
+    },
+    {
+      "question": "山口県の農業就業者1人当たりの農業産出額は全国で何位？",
+      "answer": "2018年の山口県は231万円で、47都道府県中44位です。最初の年の1989年は144万円でした。"
+    },
+    {
+      "question": "山口県の生乳生産量は全国で何位？",
+      "answer": "山口県の年間生乳生産量は2025年（確報）で16,694tで、47都道府県中39位です。乳用牛の飼養頭数は2,350頭で40位です。"
+    },
+    {
+      "question": "山口県の耕地面積や農家数は全国で何位？",
+      "answer": "耕地面積は2024年度に42,900haで32位です。農家数は2019年に27,338戸で31位で、1975年は94,340戸でした。"
+    }
+  ]
+}

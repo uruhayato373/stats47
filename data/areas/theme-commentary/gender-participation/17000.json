@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "石川県で目立つのは、男性の家事時間が2021年に1日平均18分で47都道府県中47位、つまり最も少ない点です。女性の家事時間は144分で43位でした。一方、女性労働力人口比率は2020年に52.7%で5位と上位にあります。女性パートタイム時給は2024年に1,335円で11位です。都道府県議会議員に占める女性の割合は2024年12月31日現在9.8%で37位でした。",
+  "faq": [
+    {
+      "question": "石川県の男性の家事時間は全国で何位？",
+      "answer": "石川県の男性の家事時間（15歳以上・1日平均）は2021年に18分で、47都道府県中47位です。最も少ない順位にあたります。1991年は15分でした。"
+    },
+    {
+      "question": "石川県の女性労働力人口比率は全国で何位？",
+      "answer": "石川県の女性労働力人口比率は2020年に52.7%で、47都道府県中5位です。最も高い側に近い順位です。1975年は54%でした。"
+    },
+    {
+      "question": "石川県の男女間賃金比は全国で何位？",
+      "answer": "石川県の男女間賃金比（女性／男性）は2022年に76.8%で、47都道府県中19位です。2021年は74.8%でした。"
+    },
+    {
+      "question": "石川県の県議会議員に占める女性の割合は全国で何位？",
+      "answer": "石川県の都道府県議会議員に占める女性の割合は、2024年12月31日現在で9.8%です。47都道府県中37位でした。"
+    }
+  ]
+}

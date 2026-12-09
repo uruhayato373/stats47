@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "愛媛県の医療・健康では、一般病院数が人口10万人あたり9.4施設（2023年）で47都道府県中8位と上位にあります。生活習慣病による死亡は日本人人口10万人あたり768.7人（2023年）で7位、1975年は481.9人でした。一方、病床利用率は70.7%で41位と低い側です（1975年は77.8%）。看護師・准看護師数は人口10万人あたり1,283人（2022年）で13位、医師数は286.3人で19位です。",
+  "faq": [
+    {
+      "question": "愛媛県の医師数は全国で何位？",
+      "answer": "2022年の愛媛県の医師数は人口10万人あたり286.3人で、47都道府県中19位です。1975年は102.6人でした。"
+    },
+    {
+      "question": "愛媛県の病床利用率は全国で何位？",
+      "answer": "2023年の愛媛県の病床利用率は70.7%で、47都道府県中41位です。1975年は77.8%でした。順位は低い側に位置しています。"
+    },
+    {
+      "question": "愛媛県の一般病院数は全国で何位？",
+      "answer": "2023年の愛媛県の一般病院数は人口10万人あたり9.4施設で、47都道府県中8位です。1975年は8.4施設でした。"
+    },
+    {
+      "question": "愛媛県の1人当たり国民医療費は全国で何位？",
+      "answer": "2022年度の愛媛県の1人当たり国民医療費は41.1万円で、47都道府県中14位です。1999年度は28.2万円でした。"
+    }
+  ]
+}

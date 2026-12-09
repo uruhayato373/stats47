@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "41000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "佐賀県は、まちづくり活動の年間行動者率（10歳以上）が2021年に14%で、47都道府県中1位、最も高い水準です。ボランティア年間行動者率（10歳以上）も2021年に24.8%で2位ですが、2001年の36.6%からは低くなっています。一方、図書館蔵書数は2021年に397万冊で43位、図書館登録者数は2020年度に20.4万人で41位と、下位です。都道府県議会議員選挙投票率は2019年に46.12%で、41都道府県中22位でした。",
+  "faq": [
+    {
+      "question": "佐賀県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "佐賀県のまちづくり活動の年間行動者率（10歳以上）は2021年に14%で、47都道府県中1位です。全国で最も高い値になっています。"
+    },
+    {
+      "question": "佐賀県のボランティア活動の行動者率は全国で何位？",
+      "answer": "佐賀県のボランティア年間行動者率（10歳以上）は2021年に24.8%で、47都道府県中2位です。2001年は36.6%でした。"
+    },
+    {
+      "question": "佐賀県の図書館の蔵書数や登録者数は全国で何位？",
+      "answer": "図書館蔵書数は2021年に397万冊で47都道府県中43位です。図書館登録者数は2020年度に20.4万人で41位です。2007年度は26.1万人でした。"
+    },
+    {
+      "question": "佐賀県の県議会議員選挙の投票率は全国で何位？",
+      "answer": "2019年の都道府県議会議員選挙投票率は46.12%で、41都道府県中22位です。2007年は66.55%でした。"
+    }
+  ]
+}

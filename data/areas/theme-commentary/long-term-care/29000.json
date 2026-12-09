@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "奈良県の介護職員の平均年収は2023年に396万円で、47都道府県中7位と上位に入ります。2020年は380万円でした。一方、老人ホーム従事者数は65歳以上人口10万人あたり1,479.7人で37位と下位です。2002年は1,069.7人でした。老人ホーム数は65歳以上人口10万人あたり71.9所で30位、1997年は35.9所でした。要支援・要介護認定者数は2024年度末で8.7万人、28位です。",
+  "faq": [
+    {
+      "question": "奈良県の介護職員の平均年収は全国で何位？",
+      "answer": "奈良県の介護職員の平均年収は2023年で396万円で、47都道府県中7位です。最も高い側に近い順位です。2020年は380万円でした。"
+    },
+    {
+      "question": "奈良県の老人ホーム従事者数は全国で何位？",
+      "answer": "2023年の老人ホーム従事者数は、65歳以上人口10万人あたり1,479.7人で、47都道府県中37位です。2002年は1,069.7人でした。"
+    },
+    {
+      "question": "奈良県の要支援・要介護認定者数は何人で何位？",
+      "answer": "2024年度末（2025年3月31日）の要支援・要介護認定者数は8.7万人で、47都道府県中28位です。"
+    },
+    {
+      "question": "奈良県の介護保険給付費用額はどれくらい？",
+      "answer": "2023年度の介護保険給付費用額は1,249億円で、47都道府県中30位です。2000年度は351億円でした。"
+    }
+  ]
+}

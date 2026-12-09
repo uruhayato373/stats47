@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "茨城県の物流と貨物輸送では、トラック事業者が2023年度に2,424者で47都道府県中10位、面積あたりの主要道路実延長が0.75kmで同じく10位と、道路まわりが上位です。海上出入貨物は2023年に94,838,487トンで39都道府県中11位でした。JR貨物発送量は2023年度に265,598トンで26位で、2005年度の457,930トンから減っています。航空貨物輸送量は2023年度が0kgで35位です。",
+  "faq": [
+    {
+      "question": "茨城県のトラック事業者数は全国で何位？",
+      "answer": "茨城県のトラック事業者は2023年度に2,424者で、47都道府県中10位です。1975年度は897者でした。"
+    },
+    {
+      "question": "茨城県の海上出入貨物は全国で何位？",
+      "answer": "茨城県の海上出入貨物は2023年に94,838,487トンで、39都道府県中11位です。2005年は83,074,724トンでした。"
+    },
+    {
+      "question": "茨城県のJR貨物発送量は全国で何位？",
+      "answer": "茨城県のJR貨物発送量は2023年度に265,598トンで、47都道府県中26位です。2005年度は457,930トンでした。"
+    },
+    {
+      "question": "茨城県の航空貨物輸送量は全国で何位？",
+      "answer": "茨城県の航空貨物輸送量は2023年度に0kgで、47都道府県中35位です。1985年度も0kgでした。"
+    }
+  ]
+}

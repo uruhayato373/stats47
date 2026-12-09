@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "埼玉県は他市区町村への通勤者比率が2020年に57.4%で、47都道府県中3位(最も高い側)です。1975年は46.1%でした。バス事業者数は2013年度に291社で5位、1975年度の17社から並べると多い状態です。自家用車で通勤・通学する人は2020年に112万人で5位で、2010年の108万人から2020年の112万人になりました。鉄道駅数は2024年に260駅で12位です。一方、空港数は2007年に0か所で38位です。",
+  "faq": [
+    {
+      "question": "埼玉県の他市区町村への通勤者比率は全国で何位?",
+      "answer": "2020年の埼玉県の他市区町村への通勤者比率は57.4%で、47都道府県中3位です。最も高い側に入ります。1975年は46.1%でした。"
+    },
+    {
+      "question": "埼玉県のバス事業者数は全国で何位?",
+      "answer": "2013年度の埼玉県のバス事業者数は291社で、47都道府県中5位です。1975年度は17社でした。"
+    },
+    {
+      "question": "埼玉県の鉄道駅数は全国で何位?",
+      "answer": "2024年の埼玉県の鉄道駅数は260駅で、47都道府県中12位です。"
+    },
+    {
+      "question": "埼玉県の自家用車通勤・通学者数はどのくらい?",
+      "answer": "2020年の埼玉県の自家用車通勤・通学者数は112万人で、47都道府県中5位です。2010年は108万人でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "静岡県の市民参加と地域活動では、図書館の貸出と蔵書が目立ちます。図書館館外貸出冊数は2020年度に1,772万冊で全国47都道府県中9位、図書館蔵書数は2021年に1,451万冊で10位です。一方、ボランティア年間行動者率（10歳以上）は2021年に18.9%で28位、まちづくり活動の年間行動者率（10歳以上）は2021年に8.8%で28位でした。市区町村長選挙投票率は2019年に51.29%で、投票率を調べた40都道府県中26位です。",
+  "faq": [
+    {
+      "question": "静岡県の図書館館外貸出冊数は全国で何位？",
+      "answer": "静岡県の図書館館外貸出冊数は2020年度に1,772万冊で、全国47都道府県中9位です。2007年度は1,998万冊でした。"
+    },
+    {
+      "question": "静岡県のボランティア年間行動者率は全国で何位？",
+      "answer": "静岡県のボランティア年間行動者率（10歳以上）は2021年に18.9%で、全国47都道府県中28位です。2001年は31.3%でした。"
+    },
+    {
+      "question": "静岡県の市区町村長選挙の投票率は全国で何位？",
+      "answer": "静岡県の市区町村長選挙投票率は2019年に51.29%で、40都道府県中26位です。2007年は59.62%でした。"
+    },
+    {
+      "question": "静岡県の都道府県議会議員選挙の投票率は何位？",
+      "answer": "静岡県の都道府県議会議員選挙投票率は2019年に46.85%で、41都道府県中19位です。2007年は55.97%でした。"
+    }
+  ]
+}

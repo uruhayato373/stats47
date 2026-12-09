@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "鳥取県の教育・文化で目立つのは、県内大学入学割合です。同県出身入学者のうち県内の大学に入学する割合は2024年度で15.1%と、47都道府県中47位で最も低くなっています。一方、人口100万人当たりの図書館数は2021年に54.6館で5位、公民館数は315.1館で7位と上位です。教員1人当たりの小学校児童数は2024年度に11.67人で40位でした。1975年度の20.12人と比べると、少なくなっています。",
+  "faq": [
+    {
+      "question": "鳥取県の図書館数は全国で何位？",
+      "answer": "2021年の鳥取県の図書館数は人口100万人当たり54.6館で、47都道府県中5位です。1975年は12館でした。"
+    },
+    {
+      "question": "鳥取県の公民館数は全国で何位？",
+      "answer": "2021年の鳥取県の公民館数は人口100万人当たり315.1館で、47都道府県中7位です。1975年は297.6館でした。"
+    },
+    {
+      "question": "鳥取県の県内大学入学割合は全国で何位？",
+      "answer": "2024年度の鳥取県の県内大学入学割合は、同県出身入学者のうち15.1%で、47都道府県中47位と最も低くなっています。1980年度は14.7%でした。"
+    },
+    {
+      "question": "鳥取県の教員1人当たり小学校児童数は全国で何位？",
+      "answer": "2024年度の鳥取県の教員1人当たり小学校児童数は11.67人で、47都道府県中40位です。1975年度は20.12人でした。"
+    }
+  ]
+}

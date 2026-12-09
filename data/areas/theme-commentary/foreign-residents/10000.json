@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "foreign-residents",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "foreign-resident-count-per-100k",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "foreign-resident-count-china-per-100k",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "foreign-resident-count-korea-per-100k",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "foreign-worker-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "foreign-employing-establishment-count",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "群馬県は、人口10万人当たりの外国人人口が2020年に2,755.5人で、47都道府県中3位と最も上位に近い水準です。1980年は181.3人でした。外国人労働者数は2025年10月末時点で6.1万人、47都道府県中11位です。外国人を雇用する事業所数は6,744所で13位です。中国籍人口は人口10万人当たり311.3人で22位、1980年の14.3人から2020年に311.3人となりました。",
+  "faq": [
+    {
+      "question": "群馬県の外国人人口は全国で何位？",
+      "answer": "2020年の人口10万人当たりの外国人人口は2,755.5人で、47都道府県中3位です。1980年は181.3人でした。"
+    },
+    {
+      "question": "群馬県の外国人労働者数は全国で何位？",
+      "answer": "2025年10月末時点の外国人労働者数は雇用届出ベースで6.1万人で、47都道府県中11位です。"
+    },
+    {
+      "question": "群馬県の外国人を雇用する事業所数は全国で何位？",
+      "answer": "2025年10月末時点で外国人を雇用する事業所数は6,744所で、47都道府県中13位です。"
+    },
+    {
+      "question": "群馬県の中国籍・韓国・朝鮮籍の人口は全国で何位？",
+      "answer": "2020年の人口10万人当たりで、中国籍人口は311.3人で22位、韓国・朝鮮籍人口は105.9人で29位です。韓国・朝鮮籍は1980年に134.9人でした。"
+    }
+  ]
+}

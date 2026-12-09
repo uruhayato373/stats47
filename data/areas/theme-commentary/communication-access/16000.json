@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "富山県の携帯電話契約数は2023年度に人口千人あたり1,241.9契約で、47都道府県中8位です。2000年度は417.4契約でした。二人以上世帯千世帯あたりの携帯電話所有数量は2014年に1,332台で5位、パソコン所有数量も2014年に1,454台で5位と、上位に入っています。携帯電話通信料は1世帯の年間支出が2025年に12.1万円で8位です。一方、公衆電話設置台数は2024年度に人口千人あたり0.71個で38位、1975年度は5.6個でした。",
+  "faq": [
+    {
+      "question": "富山県の携帯電話契約数は全国で何位？",
+      "answer": "2023年度の富山県の携帯電話契約数は人口千人あたり1,241.9契約で、47都道府県中8位です。2000年度は417.4契約でした。"
+    },
+    {
+      "question": "富山県のパソコン所有数量は全国で何位？",
+      "answer": "2014年の富山県のパソコン所有数量は二人以上世帯千世帯あたり1,454台で、47都道府県中5位です。1984年は72台でした。"
+    },
+    {
+      "question": "富山県の携帯電話通信料は全国で何位？",
+      "answer": "2025年の富山県の携帯電話通信料は1世帯の年間支出で12.1万円、47都道府県中8位です。2000年は3.3万円でした。"
+    },
+    {
+      "question": "富山県の公衆電話設置台数は全国で何位？",
+      "answer": "2024年度の富山県の公衆電話設置台数は人口千人あたり0.71個で、47都道府県中38位です。1975年度は5.6個でした。"
+    }
+  ]
+}

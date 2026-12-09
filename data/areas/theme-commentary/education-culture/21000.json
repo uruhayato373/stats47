@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "岐阜県の教育・文化で順位が高めなのは、図書館数と中学校数、演芸・演劇・舞踊鑑賞の行動者率です。図書館数は人口100万人当たり36.7館（2021年）で47都道府県中17位、1975年の7.5館から並べると増えています。中学校数は可住地100km²当たり8.14校（2024年度）で20位、1975年度は10.01校でした。演芸・演劇・舞踊鑑賞の行動者率は10歳以上で5.2%（2021年）、20位です。一方、県内大学入学割合は同県出身入学者中22.2%（2024年度）で36位と低めですが、1980年度の11%よりは高くなっています。",
+  "faq": [
+    {
+      "question": "岐阜県の図書館数は全国で何位？",
+      "answer": "岐阜県の図書館数は人口100万人当たり36.7館（2021年）で、47都道府県中17位です。1975年は7.5館でした。"
+    },
+    {
+      "question": "岐阜県の県内大学入学割合は全国で何位？",
+      "answer": "岐阜県の県内大学入学割合は同県出身入学者中22.2%（2024年度）で、47都道府県中36位です。1980年度は11%でした。"
+    },
+    {
+      "question": "岐阜県の小学校数・中学校数は全国で何位？",
+      "answer": "可住地100km²当たりの小学校数は15.38校で26位、中学校数は8.14校で20位です（いずれも2024年度）。1975年度は小学校22.75校、中学校10.01校でした。"
+    },
+    {
+      "question": "岐阜県の教員1人当たり小学校児童数は全国で何位？",
+      "answer": "岐阜県の教員1人当たり小学校児童数は13.24人（2024年度）で、47都道府県中21位です。1975年度は25.07人でした。"
+    }
+  ]
+}

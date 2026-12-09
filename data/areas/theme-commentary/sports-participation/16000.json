@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "富山県の社会体育施設数は人口100万人当たり637.1施設(2021年)で、47都道府県中11位と上位です。小学5年の体力合計点は女子が55.64点で8位、男子が53.91点で9位と高い水準です。一方、中学校体育館設置箇所数は74箇所で44位、小学校体育館設置箇所数は175箇所で40位です。スポーツ年間行動者率(10歳以上)は2021年に59.7%で39位で、1996年の73.8%より低くなっています。",
+  "faq": [
+    {
+      "question": "富山県のスポーツ施設数は全国で何位？",
+      "answer": "富山県の社会体育施設数は人口100万人当たり637.1施設(2021年)で、47都道府県中11位です。1978年の157.6施設と比べると、最新の値は637.1施設です。"
+    },
+    {
+      "question": "富山県の小学生の体力は全国で何位？",
+      "answer": "2025年度の小学5年の体力合計点は、女子が55.64点で47都道府県中8位、男子が53.91点で9位です。男女とも上位に入っています。"
+    },
+    {
+      "question": "富山県のスポーツ年間行動者率は全国で何位？",
+      "answer": "10歳以上のスポーツ年間行動者率は2021年に59.7%で、47都道府県中39位です。1996年は73.8%でした。"
+    },
+    {
+      "question": "富山県の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の20〜64歳(年齢調整)の歩数は、男性が1日7,853歩で40位、女性が1日6,903歩で26位です。"
+    }
+  ]
+}

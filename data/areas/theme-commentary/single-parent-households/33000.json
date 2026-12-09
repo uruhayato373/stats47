@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岡山県の母子世帯数は2020年に9,742世帯で、47都道府県中19位です。1980年は6,066世帯でした。生活保護を受ける母子世帯数は2023年度の年度平均で863世帯で16位、1975年度は843世帯でした。児童扶養手当の受給者数は2023年度末で1.3万人、19位で、1975年度は3,895人でした。母子世帯の母の就業割合は2020年に88.1%で36位です。",
+  "faq": [
+    {
+      "question": "岡山県の母子世帯数は全国で何位？",
+      "answer": "岡山県の母子世帯数は2020年に9,742世帯で、47都道府県中19位です。1980年は6,066世帯でした。"
+    },
+    {
+      "question": "岡山県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "岡山県の母子世帯の母の就業割合（労働状態不詳を除く）は2020年に88.1%で、47都道府県中36位です。父子世帯の父は94.5%で20位です。"
+    },
+    {
+      "question": "岡山県で生活保護を受ける母子世帯は何世帯？",
+      "answer": "2023年度の年度平均で863世帯で、47都道府県中16位です。1975年度は843世帯でした。"
+    },
+    {
+      "question": "岡山県の児童扶養手当の受給者数は何人？",
+      "answer": "2023年度末で1.3万人で、47都道府県中19位です。1975年度は3,895人でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "山梨県の2025年の可処分所得は43万円で、47都道府県中45位と下位です。実収入（勤労者世帯・1世帯当たり月額）も52.6万円で45位です。1975年は可処分所得が23.7万円、実収入が26.2万円でした。一方、2024年の消費支出（全費目）は31.1万円で11位と上位です。実質可処分所得は49.6万円で35位、平均貯蓄率は35.3%で26位です。",
+  "faq": [
+    {
+      "question": "山梨県の可処分所得は全国で何位？",
+      "answer": "山梨県の2025年の可処分所得は43万円で、47都道府県中45位です。1975年は23.7万円でした。"
+    },
+    {
+      "question": "山梨県の消費支出は全国で何位？",
+      "answer": "山梨県の2024年の消費支出（全費目）は31.1万円で、47都道府県中11位です。2019年は27.6万円でした。"
+    },
+    {
+      "question": "山梨県の実質可処分所得は全国で何位？",
+      "answer": "山梨県の2024年の実質可処分所得は49.6万円で、47都道府県中35位です。2013年は39.5万円でした。"
+    },
+    {
+      "question": "山梨県の平均貯蓄率は全国で何位？",
+      "answer": "山梨県の2024年の平均貯蓄率は35.3%で、47都道府県中26位です。1975年は17.3%でした。"
+    }
+  ]
+}

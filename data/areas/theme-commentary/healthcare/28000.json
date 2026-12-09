@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "兵庫県の生活習慣病による死亡は2023年に日本人人口10万人当たり601.5人で、47都道府県中39位です。値が大きい順に並べた順位なので、全国では少ない側にあたります。看護師・准看護師数は2022年に人口10万人当たり990.7人で32位、一般病院病床数は2023年に人口10万人当たり1,000床で34位と、いずれも全国で少ない側です。1人当たり国民医療費は2022年度に40.1万円で16位、病床利用率は2023年に75.6%で16位と、いずれも全国で高い側です。医師数は2022年に人口10万人当たり276.5人で20位で、1975年の120.9人から増えています。",
+  "faq": [
+    {
+      "question": "兵庫県の医師数は全国で何位？",
+      "answer": "2022年の兵庫県の医師数は人口10万人当たり276.5人で、47都道府県中20位です。1975年は120.9人でした。"
+    },
+    {
+      "question": "兵庫県の1人当たり国民医療費は全国で何位？",
+      "answer": "2022年度の兵庫県の1人当たり国民医療費は40.1万円で、47都道府県中16位です。値が大きい順の順位で、全国では高い側です。1999年度は23.9万円でした。"
+    },
+    {
+      "question": "兵庫県の一般病院病床数は全国で何位？",
+      "answer": "2023年の兵庫県の一般病院病床数は人口10万人当たり1,000床で、47都道府県中34位です。値が大きい順の順位で、全国では少ない側です。1975年は748.6床でした。"
+    },
+    {
+      "question": "兵庫県の生活習慣病による死亡は全国で何位？",
+      "answer": "2023年の兵庫県の生活習慣病による死亡は、日本人人口10万人当たり601.5人です。値が大きい順に並べると47都道府県中39位で、全国では少ない側です。1975年は367.6人でした。"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "natural-environment",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "natural-environment-conservation-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nature-park-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "national-quasi-national-park-visits",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "新潟県の自然公園面積は2024年度で317,406haあり、47都道府県中2位です。森林面積は2019年に798,655haで7位と上位に入ります。自然環境保全地域面積は2024年度に2,008.42haで14位です。国立・国定公園の年間延べ利用者数は2024年（暦年）で766万人、23位でした。林野面積割合は2019年に63.5％で29位です。",
+  "faq": [
+    {
+      "question": "新潟県の自然公園面積は全国で何位？",
+      "answer": "新潟県の自然公園面積は2024年度で317,406haあり、47都道府県中2位です。1975年度は332,525haでした。"
+    },
+    {
+      "question": "新潟県の森林面積は全国で何位？",
+      "answer": "新潟県の森林面積は2019年で798,655haあり、47都道府県中7位です。1980年は785,143haでした。"
+    },
+    {
+      "question": "新潟県の林野面積割合は全国で何位？",
+      "answer": "新潟県の林野面積割合は2019年で63.5％、47都道府県中29位です。1980年は62.4％でした。"
+    },
+    {
+      "question": "新潟県の自然環境保全地域面積は何ha？",
+      "answer": "新潟県の自然環境保全地域面積は2024年度で2,008.42haあり、47都道府県中14位です。1975年度は677.41haでした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "滋賀県の廃業率（雇用保険適用事業所）は2024年度に3.7%で、47都道府県中16位でした。2022年度の3%から数字が上がっています。開業率は2024年度に3.4%で19位、2022年度は3.6%でした。年度内の消滅事業所数は2024年度に800所で32位、2022年度の649所から増えています。新規成立事業所数は2024年度に735所で30位で、2022年度は763所でした。",
+  "faq": [
+    {
+      "question": "滋賀県の開業率は全国で何位？",
+      "answer": "滋賀県の開業率（雇用保険適用事業所）は2024年度に3.4%で、47都道府県中19位です。2022年度は3.6%でした。"
+    },
+    {
+      "question": "滋賀県の廃業率は全国で何位？",
+      "answer": "滋賀県の廃業率（雇用保険適用事業所）は2024年度に3.7%で、47都道府県中16位です。2022年度は3%でした。"
+    },
+    {
+      "question": "滋賀県の新規成立事業所数と消滅事業所数は？",
+      "answer": "2024年度の年度内の新規成立事業所数は735所で30位、消滅事業所数は800所で32位です。2022年度は新規成立が763所、消滅が649所でした。"
+    },
+    {
+      "question": "滋賀県の企業数と従業者数は全国で何位？",
+      "answer": "2021年の会社・個人経営の企業総数は3.2万企業等で33位、従業者総数は33.8万人で30位です。常用雇用者0〜4人の企業数は2.4万企業等で35位です。"
+    }
+  ]
+}

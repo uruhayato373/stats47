@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "千葉県の農業産出額は2024年に4,533億円で、全国4位です。農業就業者1人当たり農業産出額も2018年に580万円で4位と上位にあります。2025年の年間生乳生産量は188,488tで6位、乳用牛飼養頭数は2.5万頭で6位です。2019年の農家数は50,826戸で8位、2024年度の耕地面積は119,500haで10位です。農業産出額は1975年の3,627億円から2024年の4,533億円になり、耕地面積は1975年度の165,900haから119,500haになりました。",
+  "faq": [
+    {
+      "question": "千葉県の農業産出額は全国で何位？",
+      "answer": "千葉県の2024年の農業産出額は4,533億円で、47都道府県中4位です。1975年は3,627億円でした。"
+    },
+    {
+      "question": "千葉県の農家数は全国で何位？",
+      "answer": "千葉県の2019年の農家数は50,826戸で、47都道府県中8位です。1975年は144,640戸でした。"
+    },
+    {
+      "question": "千葉県の生乳生産量は全国で何位？",
+      "answer": "千葉県の2025年（確報）の年間生乳生産量は188,488tで、47都道府県中6位です。乳用牛飼養頭数は2.5万頭、飼養戸数は342戸で、どちらも6位です。"
+    },
+    {
+      "question": "千葉県の耕地面積は全国で何位？",
+      "answer": "千葉県の2024年度の耕地面積は119,500haで、47都道府県中10位です。1975年度は165,900haでした。"
+    }
+  ]
+}

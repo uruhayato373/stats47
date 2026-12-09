@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "三重県の1人当たり最終エネルギー消費量は2022年度に183.57GJで、47都道府県中5位です。2007年度の190.32GJと比べると、数値は下がっています。産業部門の最終エネルギー消費量は2023年度（暫定値）で308,431.41TJと9位です。電力需要量は2023年度に19,291,974MWhで12位、太陽光発電機のある住宅率は2023年に7.8%で13位でした。最終エネルギー消費量の総量は2022年度に325,356TJで16位で、2007年度の356,488TJより少なくなっています。",
+  "faq": [
+    {
+      "question": "三重県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の三重県の1人当たり最終エネルギー消費量は183.57GJで、47都道府県中5位です。2007年度は190.32GJでした。"
+    },
+    {
+      "question": "三重県の産業部門のエネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）の三重県の産業部門の最終エネルギー消費量は308,431.41TJで、47都道府県中9位です。"
+    },
+    {
+      "question": "三重県の電力需要量は全国で何位？",
+      "answer": "2023年度の三重県の電力需要量は19,291,974MWhで、47都道府県中12位です。2016年度は18,335,457MWhでした。"
+    },
+    {
+      "question": "三重県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "2023年の三重県の太陽光発電機のある住宅率は7.8%で、47都道府県中13位です。"
+    }
+  ]
+}

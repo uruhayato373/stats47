@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "滋賀県の飲食・生活関連サービスでは、飲食店数が人口千人あたり3.69店（2006年）で47都道府県中46位と、全国で少ない側にあります。1975年は人口千人あたり2.68店でした。映像・音声・文字情報制作業の企業売上高も54.1億円（2020年、2021年調査）で46位、従業者数は609人（2021年）で41位です。一方、洗濯・理容・美容・浴場業の企業売上高は389億円（2020年、2021年調査）で30位、事業所数は3,127事業所（2021年）で37位です。",
+  "faq": [
+    {
+      "question": "滋賀県の飲食店数は全国で何位？",
+      "answer": "2006年の飲食店数は人口千人あたり3.69店で、47都道府県中46位です。全国で少ない側にあたります。1975年は人口千人あたり2.68店でした。"
+    },
+    {
+      "question": "滋賀県の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "2021年の洗濯・理容・美容・浴場業の事業所数は3,127事業所で、47都道府県中37位です。従業者数は9,873人で34位となっています。"
+    },
+    {
+      "question": "滋賀県の洗濯・理容・美容・浴場業の企業売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の企業売上高は389億円で、47都道府県中30位です。企業純付加価値額は151億円で33位です。"
+    },
+    {
+      "question": "滋賀県の映像・音声・文字情報制作業は全国で何位？",
+      "answer": "2021年の事業所数は109事業所で31位、従業者数は609人で41位です。2020年（2021年調査）の企業売上高は54.1億円で46位です。"
+    }
+  ]
+}

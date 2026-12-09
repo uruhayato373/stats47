@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "public-assistance",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "poverty-support-new-consultation-cases",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "persons-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-assistance-expenses-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "public-assistance-facility-capacity-per-1000",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "沖縄県の生活保護は、全国の中で高い水準にあります。2023年度の生活保護被保護実世帯数は、一般世帯千世帯あたり52.48世帯で47都道府県中2位です。被保護実人員は人口千人あたり27.07人で3位でした。1975年度は26.5人、1980年度の世帯数は41.77世帯でした。生活保護費は2022年度に98.8億円で5位です。一方、保護施設定員数は被保護実人員千人あたり3.8人で43位、1975年度の9.4人より少なくなっています。",
+  "faq": [
+    {
+      "question": "沖縄県の生活保護を受ける人の割合は全国で何位？",
+      "answer": "2023年度の沖縄県の生活保護被保護実人員は月平均で人口千人あたり27.07人です。47都道府県中3位で、全国の中でも高い水準にあります。1975年度は26.5人でした。"
+    },
+    {
+      "question": "沖縄県の生活保護を受ける世帯の割合は全国で何位？",
+      "answer": "2023年度の沖縄県の生活保護被保護実世帯数は、月平均で一般世帯千世帯あたり52.48世帯です。47都道府県中2位でした。1980年度は41.77世帯でした。"
+    },
+    {
+      "question": "沖縄県の生活保護費は全国で何位？",
+      "answer": "2022年度の沖縄県の生活保護費（都道府県財政）は98.8億円で、47都道府県中5位です。1975年度は23.9億円でした。"
+    },
+    {
+      "question": "沖縄県の生活困窮者支援の相談件数は全国で何位？",
+      "answer": "2024年度の沖縄県の生活困窮者支援の新規相談受付件数は5,489件です。47都道府県中14位でした。"
+    }
+  ]
+}

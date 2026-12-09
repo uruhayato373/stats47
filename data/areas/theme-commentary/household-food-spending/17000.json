@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "石川県の食卓と家計では、菓子類の支出額が2025年に11.7万円で47都道府県中12位と上位に入ります。2000年の10万円から増えています。パンの購入量も41,433gで14位です。一方、食料費は106万円で35位、外食の支出額は16.8万円で34位、消費支出総額は352万円で34位と、順位は下位寄りです。エンゲル係数は30.2%で20位、2007年の25.3%から上がっています。",
+  "faq": [
+    {
+      "question": "石川県の菓子類の支出額は全国で何位？",
+      "answer": "石川県の菓子類の支出額は2025年に11.7万円で、47都道府県中12位(最も高い側)です。2000年は10万円でした。"
+    },
+    {
+      "question": "石川県の外食の支出額は全国で何位？",
+      "answer": "石川県の外食の支出額は2025年に16.8万円で、47都道府県中34位です。2000年の18.2万円より低くなっています。"
+    },
+    {
+      "question": "石川県のエンゲル係数は全国で何位？",
+      "answer": "石川県のエンゲル係数は2025年に30.2%で、47都道府県中20位です。2007年は25.3%でした。"
+    },
+    {
+      "question": "石川県のパンの購入量は全国で何位？",
+      "answer": "石川県のパンの購入量は2025年に41,433gで、47都道府県中14位です。2007年は44,635gでした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "大阪府は、病床利用率が76.7％で47都道府県中9位と上位にあり、1人当たり国民医療費も41.1万円で14位、人口10万人当たりの医師数も288.5人で16位です。一方、看護師・准看護師数は人口10万人当たり943.6人で38位、生活習慣病死亡は日本人人口10万人当たり604.6人で38位となっています。一般病院の平均在院日数は21日で39位です。医師数は1975年の134.1人から2022年の288.5人になりました。",
+  "faq": [
+    {
+      "question": "大阪府の医師数は全国で何位？",
+      "answer": "2022年の大阪府の医師数は人口10万人当たり288.5人で、47都道府県中16位です。1975年は134.1人でした。"
+    },
+    {
+      "question": "大阪府の1人当たり国民医療費は全国で何位？",
+      "answer": "2022年度の大阪府の1人当たり国民医療費は41.1万円で、47都道府県中14位です。1999年度は25.5万円でした。"
+    },
+    {
+      "question": "大阪府の病床利用率は全国で何位？",
+      "answer": "2023年の大阪府の病床利用率は76.7%で、47都道府県中9位です。1975年は74.2%でした。"
+    },
+    {
+      "question": "大阪府の看護師・准看護師数は全国で何位？",
+      "answer": "2022年の大阪府の看護師・准看護師数は人口10万人当たり943.6人で、47都道府県中38位です。1975年は265.2人でした。"
+    }
+  ]
+}

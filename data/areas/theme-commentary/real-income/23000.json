@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "愛知県の平均貯蓄率は2024年に39.4%で、47都道府県中10位と上位です。1975年は10.5%でした。実収入（勤労者世帯・1世帯当たり月額）は2025年に70.3万円で12位、可処分所得は2025年に56.3万円で13位で、1975年の21万円から上がっています。実質可処分所得は2024年に55.1万円で15位です。消費支出（全費目）は2024年に30.2万円で18位でした。",
+  "faq": [
+    {
+      "question": "愛知県の可処分所得は全国で何位？",
+      "answer": "愛知県の可処分所得は2025年に56.3万円で、47都道府県中13位です。1975年は21万円でした。"
+    },
+    {
+      "question": "愛知県の平均貯蓄率は全国で何位？",
+      "answer": "愛知県の平均貯蓄率は2024年に39.4%で、47都道府県中10位です。1975年は10.5%でした。"
+    },
+    {
+      "question": "愛知県の勤労者世帯の実収入はいくら？",
+      "answer": "愛知県の実収入（勤労者世帯・1世帯当たり月額）は2025年に70.3万円で、47都道府県中12位です。1975年は23.3万円でした。"
+    },
+    {
+      "question": "愛知県の実質可処分所得は全国で何位？",
+      "answer": "愛知県の実質可処分所得は2024年に55.1万円で、47都道府県中15位です。2013年は48.2万円でした。"
+    }
+  ]
+}

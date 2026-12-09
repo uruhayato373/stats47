@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "岐阜県の地方財政では、実質公債費比率が2022年度に7.2%で、47都道府県中44位と低い水準です。2008年度の17.6%から下がりました。人件費割合は23.74%で7位、投資的経費割合は19.9%で11位と上位です。将来負担比率は222.9%で9位、経常収支比率は92.4%で31位です。財政力指数は0.53で18位でした。",
+  "faq": [
+    {
+      "question": "岐阜県の実質公債費比率は全国で何位？",
+      "answer": "岐阜県の実質公債費比率は2022年度に7.2%で、47都道府県中44位です。大きい順の順位なので、全国では低い側にあたります。2008年度は17.6%でした。"
+    },
+    {
+      "question": "岐阜県の人件費割合は全国で何位？",
+      "answer": "岐阜県の人件費割合は2022年度に23.74%で、47都道府県中7位です。全国で高い側にあります。1975年度は39.72%でした。"
+    },
+    {
+      "question": "岐阜県の財政力指数は全国で何位？",
+      "answer": "岐阜県の財政力指数は2022年度に0.53で、47都道府県中18位です。1975年度は0.55でした。"
+    },
+    {
+      "question": "岐阜県の将来負担比率は全国で何位？",
+      "answer": "岐阜県の将来負担比率は2022年度に222.9%で、47都道府県中9位です。全国で高い側にあります。2011年度は218.5%でした。"
+    }
+  ]
+}

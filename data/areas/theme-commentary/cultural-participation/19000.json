@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "山梨県の文化芸術への参加は、自分で制作する活動と鑑賞で全国上位が目立ちます。2021年の絵画・彫刻の制作の行動者率は3.9%で47都道府県中4位、クラシック音楽鑑賞は4.1%で9位、美術鑑賞は12.1%で11位です。一方、2020年度の図書館館外貸出冊数は319万冊で43位にとどまり、2007年度の493万冊から減りました。有業男性の趣味・娯楽時間は一日あたり43分で34位です。",
+  "faq": [
+    {
+      "question": "山梨県の絵画・彫刻の制作の行動者率は全国で何位？",
+      "answer": "2021年の山梨県の絵画・彫刻の制作の行動者率は3.9%で、47都道府県中4位です。全国でも上位に入っており、文化芸術の中でも制作活動が目立つ分野です。"
+    },
+    {
+      "question": "山梨県の美術鑑賞やクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の山梨県の美術鑑賞の行動者率は12.1%で47都道府県中11位、クラシック音楽鑑賞は4.1%で9位です。演芸・演劇・舞踊鑑賞は5.4%で16位です。"
+    },
+    {
+      "question": "山梨県の図書館の貸出冊数は全国で何位？",
+      "answer": "2020年度の山梨県の図書館館外貸出冊数は319万冊で、47都道府県中43位です。2007年度は493万冊で、2020年度はそれより少なくなっています。"
+    },
+    {
+      "question": "山梨県の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の一日あたりの休養・くつろぎ時間は、男性が123分で47都道府県中12位、女性が117分で11位です。1981年はどちらも81分でした。"
+    }
+  ]
+}

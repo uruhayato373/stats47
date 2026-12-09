@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "cleaning-shop-count-per-100k",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022年度"
+    },
+    {
+      "rankingKey": "average-relative-humidity",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "total-overnight-guests-foreign",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "culture-recreation-expenditure-ratio-multi-person-households",
+      "yearCode": "2024年"
+    }
+  ],
+  "summary": "福井県は、クリーニング業数（人口10万人当たり）が2023年度に115.6所で、47都道府県中最も多い1位です。有効求人倍率も2022年度に1.94倍で1位、年平均相対湿度は2024年に77%で1位でした。持ち家住宅の延べ面積（1住宅当たり）は2023年に163.5m²で2位です。一方、完全失業率（総数）は2020年に2.9%で46位、外国人延べ宿泊者数は2024年に7万人泊で46位となっています。",
+  "faq": [
+    {
+      "question": "福井県のクリーニング業数は全国で何位？",
+      "answer": "福井県のクリーニング業数（人口10万人当たり）は2023年度に115.6所で、47都道府県中1位です。全国で最も多い水準にあります。"
+    },
+    {
+      "question": "福井県の有効求人倍率は全国で何位？",
+      "answer": "福井県の有効求人倍率は2022年度に1.94倍で、47都道府県中1位です。全国で最も高い値となっています。"
+    },
+    {
+      "question": "福井県の持ち家の広さは全国で何位？",
+      "answer": "福井県の持ち家住宅の延べ面積（1住宅当たり）は2023年に163.5m²で、47都道府県中2位です。全国でも広い方に入ります。"
+    },
+    {
+      "question": "福井県の外国人延べ宿泊者数は全国で何位？",
+      "answer": "福井県の外国人延べ宿泊者数は2024年に7万人泊で、47都道府県中46位です。全国でも少ない方に位置しています。"
+    }
+  ]
+}

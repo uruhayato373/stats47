@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "新潟県で順位が最も高いのは、2024年度の障害者就職率（ハローワーク）で51%、47都道府県中13位です。2019年度の50.1%から51%になりました。一方、2011年の知的障害者援護施設数は人口100万人あたり8.5所で31位、身体障害者手帳交付数は2023年度に人口千人あたり39.5人で31位です。精神及び行動の障害の外来受療率は人口10万対188人で31位、入院は185人で28位でした。",
+  "faq": [
+    {
+      "question": "新潟県の障害者就職率は全国で何位？",
+      "answer": "2024年度のハローワークでの障害者就職率は51%で、47都道府県中13位です。2019年度は50.1%でした。"
+    },
+    {
+      "question": "新潟県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の身体障害者手帳交付数は人口千人あたり39.5人で、47都道府県中31位です。1975年度は19.8人でした。"
+    },
+    {
+      "question": "新潟県の知的障害者援護施設の定員数は全国で何位？",
+      "answer": "2011年の知的障害者援護施設定員数は人口10万人あたり37.4人で、47都道府県中33位です。1975年は22.6人でした。"
+    },
+    {
+      "question": "新潟県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の受療率は、外来が人口10万対188人で47都道府県中31位、入院が人口10万対185人で28位です。"
+    }
+  ]
+}

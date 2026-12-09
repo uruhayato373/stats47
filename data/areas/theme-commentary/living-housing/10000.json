@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "群馬県の核家族世帯率は2020年に57.6%で、47都道府県中5位と上位にあります。一方、DID人口密度はDID面積1km²当たり3,772.9人で44位と下位です。持ち家率は2023年に71.1%で12位、空き家率は16.7%で15位です。空き家率は1978年の6.8%から上がりました。世帯数は2020年に80.5万世帯で17位で、1975年の46万世帯から増えています。",
+  "faq": [
+    {
+      "question": "群馬県の核家族世帯率は全国で何位？",
+      "answer": "群馬県の核家族世帯率は2020年に57.6%で、47都道府県中5位です。1980年は60.56%でした。"
+    },
+    {
+      "question": "群馬県の持ち家率は全国で何位？",
+      "answer": "群馬県の持ち家率は2023年に71.1%で、47都道府県中12位です。1978年は72.5%でした。"
+    },
+    {
+      "question": "群馬県の空き家率は全国で何位？",
+      "answer": "群馬県の空き家率は2023年に16.7%で、47都道府県中15位です。1978年は6.8%でした。"
+    },
+    {
+      "question": "群馬県の持ち家の延べ面積は1住宅当たりどれくらい？",
+      "answer": "群馬県の持ち家の延べ面積は2023年に1住宅当たり128.7m²で、47都道府県中21位です。1978年は110.1m²でした。"
+    }
+  ]
+}

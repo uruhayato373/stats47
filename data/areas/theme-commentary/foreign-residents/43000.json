@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "foreign-residents",
+  "areaCode": "43000",
+  "basedOn": [
+    {
+      "rankingKey": "foreign-resident-count-per-100k",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "foreign-resident-count-china-per-100k",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "foreign-resident-count-korea-per-100k",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "foreign-worker-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "foreign-employing-establishment-count",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "熊本県の外国人の状況を見ると、韓国・朝鮮籍人口は2020年に人口10万人当たり42.7人で、47都道府県中45位と下位です。1980年は69.5人でした。外国人人口は2020年に人口10万人当たり839.4人で31位、中国籍人口は165.7人で36位です。一方、2025年10月末時点の外国人を雇用する事業所数は4,404所で19位、外国人労働者数は2.4万人で21位と、中位より上に位置します。外国人人口は1980年の116.2人から839.4人になりました。",
+  "faq": [
+    {
+      "question": "熊本県の外国人人口は全国で何位？",
+      "answer": "2020年の熊本県の外国人人口は人口10万人当たり839.4人で、47都道府県中31位です。1980年は116.2人でした。"
+    },
+    {
+      "question": "熊本県の韓国・朝鮮籍人口は全国で何位？",
+      "answer": "2020年の韓国・朝鮮籍人口は人口10万人当たり42.7人で、47都道府県中45位と下位です。1980年は69.5人でした。"
+    },
+    {
+      "question": "熊本県の外国人労働者数は全国で何位？",
+      "answer": "2025年10月末時点の外国人労働者数（雇用届出）は2.4万人で、47都道府県中21位です。"
+    },
+    {
+      "question": "熊本県で外国人を雇用する事業所数は全国で何位？",
+      "answer": "2025年10月末時点で外国人を雇用する事業所は4,404所あり、47都道府県中19位です。"
+    }
+  ]
+}

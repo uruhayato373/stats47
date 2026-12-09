@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "natural-environment",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "natural-environment-conservation-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nature-park-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "national-quasi-national-park-visits",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "大分県の自然公園面積は2024年度で174,730haあり、47都道府県中7位と上位です。林野面積割合は2019年で70.8%で16位、森林面積は448,629haで19位です。国立・国定公園の年間延べ利用者数は2024年（暦年）に755万人で24位でした。一方、自然環境保全地域面積は2024年度で16.16haにとどまり、45位と下位です。",
+  "faq": [
+    {
+      "question": "大分県の自然公園面積は全国で何位？",
+      "answer": "大分県の自然公園面積は2024年度で174,730haで、47都道府県中7位です。1975年度の172,483haと比べると、最新の値のほうが大きくなっています。"
+    },
+    {
+      "question": "大分県の森林面積は全国で何位？",
+      "answer": "大分県の森林面積は2019年で448,629haで、47都道府県中19位です。1980年は448,746haでした。林野面積割合は2019年で70.8%、16位です。"
+    },
+    {
+      "question": "大分県の自然環境保全地域面積は全国で何位？",
+      "answer": "大分県の自然環境保全地域面積は2024年度で16.16haで、47都道府県中45位と下位にあたります。1975年度は0haでした。"
+    },
+    {
+      "question": "大分県の国立・国定公園の利用者数は全国で何位？",
+      "answer": "大分県の国立・国定公園の年間延べ利用者数は2024年（暦年）で755万人で、47都道府県中24位です。"
+    }
+  ]
+}

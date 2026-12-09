@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "神奈川県の要支援・要介護認定者数は2024年度末で47.8万人、介護保険給付費用額は2023年度で7,306億円で、どちらも47都道府県中3位です。介護職員の平均年収も2023年に406万円で3位となり、2020年の398万円から上がっています。老人ホーム定員数は65歳以上人口千人あたり44.3人で9位です。一方、老人ホーム数は65歳以上人口10万人あたり70.1所で32位にとどまります。",
+  "faq": [
+    {
+      "question": "神奈川県の要支援・要介護認定者数は全国で何位？",
+      "answer": "神奈川県の要支援・要介護認定者数は、2024年度末（2025年3月31日）時点で47.8万人です。47都道府県中3位で、全国でも上位に入ります。"
+    },
+    {
+      "question": "神奈川県の介護保険給付費用額は全国で何位？",
+      "answer": "2023年度の神奈川県の介護保険給付費用額は7,306億円で、47都道府県中3位です。2000年度は1,532億円でした。"
+    },
+    {
+      "question": "神奈川県の介護職員の平均年収は全国で何位？",
+      "answer": "2023年の神奈川県の介護職員の平均年収は406万円で、47都道府県中3位です。2020年は398万円でした。"
+    },
+    {
+      "question": "神奈川県の老人ホームの定員数や施設数は全国で何位？",
+      "answer": "2023年の老人ホーム定員数は65歳以上人口千人あたり44.3人で9位です。老人ホーム数は65歳以上人口10万人あたり70.1所で32位です。"
+    }
+  ]
+}

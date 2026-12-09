@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "childcare-services",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "nursery-count-per-100k-0-5",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-children-per-nursery-teacher",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "childcare-applicants",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "兵庫県の保育の需給では、保育所等利用率（在所児数／定員数）が2020年に99.8%で、47都道府県中2位と最も高い水準に近い位置にあります。保育士1人当たりの在所児数も11.99人で5位です。一方、0～5歳人口10万人当たりの保育所等数は443所で42位、育児をしている人の就業率は2022年に83%で42位と低めです。保育所等数は1975年の117.9所から2020年に443所となりました。",
+  "faq": [
+    {
+      "question": "兵庫県の保育所等利用率は全国で何位？",
+      "answer": "兵庫県の保育所等利用率（在所児数／定員数）は2020年に99.8%で、47都道府県中2位です。1975年は94.6%でした。"
+    },
+    {
+      "question": "兵庫県の保育所等数は全国で何位？",
+      "answer": "兵庫県の保育所等数は、0～5歳人口10万人当たり443所（2020年）で、47都道府県中42位です。1975年は117.9所でした。"
+    },
+    {
+      "question": "兵庫県の保育士の平均年収は全国で何位？",
+      "answer": "兵庫県の保育士の平均年収は2023年に411万円で、47都道府県中8位です。2020年は393万円でした。"
+    },
+    {
+      "question": "兵庫県の保育所等利用申込者数はどれくらい？",
+      "answer": "兵庫県の保育所等利用申込者数は、2025年4月1日現在で11.8万人です。47都道府県中8位で、多い方に入ります。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "石川県の火災出火件数は、2023年に人口10万人あたり24.2件で、47都道府県中42位と少ない側にあります。1975年は41.4件でした。高齢者事故は2024年に361人で41位、1986年は462人でした。検挙率は2023年に55.2%で10位と高い側にあり、1975年は63.2%でした。刑法犯認知件数は人口千人あたり4.31件で31位、1975年の8.45件から低くなっています。交通事故死者数は2024年に人口10万人あたり2.7人で23位、1975年は12.7人でした。",
+  "faq": [
+    {
+      "question": "石川県の検挙率は全国で何位？",
+      "answer": "石川県の検挙率は2023年に55.2%で、47都道府県中10位と高い側です。1975年は63.2%でした。"
+    },
+    {
+      "question": "石川県の火災出火件数は全国で何位？",
+      "answer": "2023年の火災出火件数は人口10万人あたり24.2件で、47都道府県中42位と少ない側です。1975年は41.4件でした。火災死者は2023年に20人で30位です。"
+    },
+    {
+      "question": "石川県の交通事故死者数は全国で何位？",
+      "answer": "2024年の交通事故死者数は人口10万人あたり2.7人で、47都道府県中23位です。1975年は12.7人でした。"
+    },
+    {
+      "question": "石川県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の刑法犯認知件数は人口千人あたり4.31件で、47都道府県中31位です。1975年は8.45件でした。"
+    }
+  ]
+}

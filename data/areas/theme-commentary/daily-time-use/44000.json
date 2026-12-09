@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "大分県の2021年の統計で最も目立つのは、男性有業者の仕事時間405分が47都道府県中2位(最も長い側)であることです。男性の家事時間は28分で12位と上位に入ります。女性有業者の趣味・娯楽時間は30分で16位、女性有業者の仕事時間は294分で18位です。一方、男性有業者の趣味・娯楽時間は46分で31位、男性の睡眠時間は479分で29位と中位より下になっています。",
+  "faq": [
+    {
+      "question": "大分県の男性有業者の仕事時間は全国で何位?",
+      "answer": "2021年の大分県の男性有業者の仕事時間は405分で、47都道府県中2位です。1981年は447分でした。"
+    },
+    {
+      "question": "大分県の男性の家事時間は全国で何位?",
+      "answer": "2021年の大分県の男性の家事時間は28分で、47都道府県中12位です。1991年の23分と比べて、最新の値は28分となっています。"
+    },
+    {
+      "question": "大分県の睡眠時間は全国で何位?",
+      "answer": "2021年の大分県の睡眠時間は、女性が468分で47都道府県中20位、男性が479分で29位です。1986年は女性463分、男性480分でした。"
+    },
+    {
+      "question": "大分県の有業者の趣味・娯楽時間は全国で何位?",
+      "answer": "2021年の大分県の有業者の趣味・娯楽時間は、女性が30分で47都道府県中16位、男性が46分で31位です。1981年は女性14分、男性21分でした。"
+    }
+  ]
+}

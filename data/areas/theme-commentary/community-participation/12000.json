@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "千葉県のボランティア年間行動者率（10歳以上）は2021年に14.9%で、47都道府県中45位と下位です。2001年は25.7%でした。まちづくり活動の年間行動者率（10歳以上）も2021年に4.6%で、46位にとどまります。投票率では、2019年の都道府県議会議員選挙が36.26%で41都道府県中40位、市区町村長選挙が45.27%で40都道府県中35位です。一方、図書館蔵書数は2021年に2,061万冊で5位と上位に入ります。",
+  "faq": [
+    {
+      "question": "千葉県のボランティア年間行動者率は全国で何位？",
+      "answer": "2021年の千葉県のボランティア年間行動者率（10歳以上）は14.9%で、47都道府県中45位です。2001年は25.7%でした。"
+    },
+    {
+      "question": "千葉県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "2021年の千葉県のまちづくり活動の年間行動者率（10歳以上）は4.6%で、47都道府県中46位です。順位は下位に位置します。"
+    },
+    {
+      "question": "千葉県の都道府県議会議員選挙の投票率は全国で何位？",
+      "answer": "2019年の千葉県の都道府県議会議員選挙投票率は36.26%で、41都道府県中40位です。2007年は44.43%でした。"
+    },
+    {
+      "question": "千葉県の図書館蔵書数は全国で何位？",
+      "answer": "2021年の千葉県の図書館蔵書数は2,061万冊で、47都道府県中5位です。2005年は1,597万冊でした。"
+    }
+  ]
+}

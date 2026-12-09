@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "福井県の物流と貨物輸送では、JR貨物発送量が2023年度に56,006トンで47都道府県中40位、トラック事業者が485者で39位と、いずれも少ない側に位置します。JR貨物発送量は2005年度の100,251トンから減っています。一方、トラック事業者は1975年度の174者から485者になりました。海上出入貨物は2023年に18,193,441トンで39都道府県中27位、主要道路実延長(面積あたり)は0.57kmで29位です。",
+  "faq": [
+    {
+      "question": "福井県のJR貨物発送量は全国で何位？",
+      "answer": "福井県のJR貨物発送量は2023年度に56,006トンで、47都道府県中40位です。2005年度は100,251トンでした。"
+    },
+    {
+      "question": "福井県のトラック事業者は何者で、全国で何位？",
+      "answer": "福井県のトラック事業者は2023年度に485者で、47都道府県中39位です。1975年度は174者でした。"
+    },
+    {
+      "question": "福井県の海上出入貨物量は全国で何位？",
+      "answer": "福井県の海上出入貨物は2023年に18,193,441トンで、39都道府県中27位です。2005年は18,740,525トンでした。"
+    },
+    {
+      "question": "福井県の主要道路実延長(面積あたり)は全国で何位？",
+      "answer": "福井県の主要道路実延長(面積あたり)は2023年度に0.57kmで、47都道府県中29位です。1975年度は0.51kmでした。"
+    }
+  ]
+}

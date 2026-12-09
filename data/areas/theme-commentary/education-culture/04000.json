@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "宮城県の教育・文化では、県内大学入学割合が同県出身入学者中55.1%（2024年度）で47都道府県中6位と上位です。演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は6.4%（2021年）で9位、教員1人当たり小学校児童数は13.4人で17位です。一方、人口100万人当たりの図書館数は15.3館（2021年）で45位と下位にあります。可住地100km²当たりの小学校数は11.27校で37位です。",
+  "faq": [
+    {
+      "question": "宮城県の図書館数は全国で何位？",
+      "answer": "宮城県の人口100万人当たりの図書館数は2021年で15.3館、47都道府県中45位です。1975年は7.2館でした。"
+    },
+    {
+      "question": "宮城県の県内大学入学割合は全国で何位？",
+      "answer": "宮城県の県内大学入学割合（同県出身入学者中）は2024年度で55.1%、47都道府県中6位です。1980年度は60.5%でした。"
+    },
+    {
+      "question": "宮城県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "宮城県の演芸・演劇・舞踊鑑賞の行動者率（10歳以上）は2021年で6.4%、47都道府県中9位で、上位に入っています。"
+    },
+    {
+      "question": "宮城県の小学校数は全国で何位？",
+      "answer": "宮城県の可住地100km²当たりの小学校数は2024年度で11.27校、47都道府県中37位です。1975年度は15.03校でした。"
+    }
+  ]
+}

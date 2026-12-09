@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "茨城県の医療体制は、人口あたりの医療人材で全国の下位にあります。2022年の医師数は人口10万人あたり202人で47都道府県中46位、看護師・准看護師数は810.2人で43位です。2022年度の1人当たり国民医療費は34万円で43位、2023年の病床利用率は70.2%で42位でした。医師数は1975年の73.7人から2022年の202人になっています。一方、一般病院病床数は2023年に人口10万人あたり918.1床で36位です。",
+  "faq": [
+    {
+      "question": "茨城県の医師数は全国で何位？",
+      "answer": "2022年の茨城県の医師数は人口10万人あたり202人で、47都道府県中46位です。人数の少ない側から数えると上位に入ります。1975年は73.7人でした。"
+    },
+    {
+      "question": "茨城県の看護師・准看護師数は全国で何位？",
+      "answer": "2022年の茨城県の看護師・准看護師数は人口10万人あたり810.2人で、47都道府県中43位です。1975年は219.8人でした。"
+    },
+    {
+      "question": "茨城県の1人当たり国民医療費は全国で何位？",
+      "answer": "2022年度の茨城県の1人当たり国民医療費は34万円で、47都道府県中43位です。1999年度は20.9万円でした。"
+    },
+    {
+      "question": "茨城県の病床利用率は全国で何位？",
+      "answer": "2023年の茨城県の病床利用率は70.2%で、47都道府県中42位です。1975年は68.5%でした。"
+    }
+  ]
+}

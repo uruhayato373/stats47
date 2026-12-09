@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "愛媛県の文化芸術への参加では、順位が低い指標が目立ちます。2021年のクラシック音楽鑑賞の行動者率は2.2%、絵画・彫刻の制作の行動者率は2.3%で、いずれも47都道府県中44位です。演芸・演劇・舞踊鑑賞の行動者率は3.9%で38位、美術鑑賞の行動者率は8.8%で34位です。一方、有業男性の趣味・娯楽時間は一日平均50分で15位と上位に入ります。2020年度の図書館館外貸出冊数は566万冊で25位です。",
+  "faq": [
+    {
+      "question": "愛媛県のクラシック音楽鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の愛媛県のクラシック音楽鑑賞の行動者率は2.2%で、47都道府県中44位です。順位は低い側にあります。絵画・彫刻の制作の行動者率も2.3%で44位です。"
+    },
+    {
+      "question": "愛媛県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の愛媛県の美術鑑賞の行動者率は8.8%で、47都道府県中34位です。演芸・演劇・舞踊鑑賞の行動者率は3.9%で38位です。"
+    },
+    {
+      "question": "愛媛県の図書館の貸出冊数は全国で何位？",
+      "answer": "2020年度の愛媛県の図書館館外貸出冊数は566万冊で、47都道府県中25位です。最初の年である2007年度は563万冊でした。"
+    },
+    {
+      "question": "愛媛県の有業男性の趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の愛媛県の有業男性の趣味・娯楽時間は、週全体の平均で一日50分で、47都道府県中15位です。1981年は31分でした。"
+    }
+  ]
+}

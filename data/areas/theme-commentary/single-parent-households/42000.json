@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "長崎県の生活保護を受ける母子世帯数は2023年度の年度平均で788世帯で、47都道府県中17位（大きい順）と比較的多い位置にあります。1975年度は1,672世帯でした。父子世帯の父の就業割合は2020年に93.3%で39位、母子世帯の母の就業割合は89.3%で26位です。母子世帯数は2020年に8,678世帯で26位、1980年の7,424世帯から増えました。父子世帯数は2020年に831世帯で、1980年の1,235世帯から減っています。",
+  "faq": [
+    {
+      "question": "長崎県の生活保護を受ける母子世帯数は全国で何位？",
+      "answer": "2023年度の年度平均は788世帯で、47都道府県中17位（大きい順）です。1975年度は1,672世帯でした。"
+    },
+    {
+      "question": "長崎県の母子世帯数は全国で何位？",
+      "answer": "2020年の母子世帯数は8,678世帯で、47都道府県中26位（大きい順）です。1980年は7,424世帯でした。"
+    },
+    {
+      "question": "長崎県の父子世帯の父の就業割合は全国で何位？",
+      "answer": "2020年の父子世帯の父の就業割合は93.3%で、47都道府県中39位（大きい順）です。労働状態不詳を除いた割合です。"
+    },
+    {
+      "question": "長崎県の児童扶養手当受給者数は全国で何位？",
+      "answer": "2023年度末の児童扶養手当受給者数は1.1万人で、47都道府県中27位（大きい順）です。1975年度は5,697人でした。"
+    }
+  ]
+}

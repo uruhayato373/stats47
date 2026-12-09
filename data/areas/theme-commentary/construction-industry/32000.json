@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "島根県の建設業は、多くの指標で全国の下位に位置しています。2020年の建設業就業者総数（常住地別）は2.9万人で47都道府県中44位、女性の建設業就業者は4,545人で44位です。2023年度の元請完成工事高は3,571億円で44位ですが、1975年度の1,160億円からは増えています。許可業者数は2023年度に2,792業者で43位、2000年度の2,632業者と比べて増えています。従業者数は2021年に2.6万人で41位で、2011年の3万人から減りました。",
+  "faq": [
+    {
+      "question": "島根県の建設業の元請完成工事高は全国で何位？",
+      "answer": "2023年度の島根県の元請完成工事高は3,571億円で、47都道府県中44位です。1975年度は1,160億円でした。"
+    },
+    {
+      "question": "島根県の建設業の許可業者数は全国で何位？",
+      "answer": "2023年度の島根県の建設業許可業者数は2,792業者で、47都道府県中43位です。2000年度は2,632業者でした。"
+    },
+    {
+      "question": "島根県の建設業で働く女性は何人で、全国で何位？",
+      "answer": "2020年の島根県の女性の建設業就業者は4,545人で、47都道府県中44位です。建設業就業者総数は2.9万人で、同じく44位でした。"
+    },
+    {
+      "question": "島根県の建築技術者の推計年収は全国で何位？",
+      "answer": "2023年の島根県の建築技術者の推計年収（2022年）は510万円で、47都道府県中39位です。2020年は524万円でした。"
+    }
+  ]
+}

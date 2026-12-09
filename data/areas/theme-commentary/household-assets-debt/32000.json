@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "島根県の県庁所在市の負債は、住宅・土地のための負債が2025年に442万円で47都道府県中37位、金融負債残高（二人以上世帯）は2019年に416万円で37位と、いずれも少ない側に位置します。負債現在高は2025年に521万円で35位でした。一方、勤労者世帯の平均貯蓄率は2024年に37.7%で17位、貯蓄現在高は2025年に2,071万円で17位です。預貯金が金融資産に占める割合は2019年に66.5%で15位でした。",
+  "faq": [
+    {
+      "question": "島根県の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は2025年に2,071万円で、47都道府県中17位です。2002年は1,556万円でした。"
+    },
+    {
+      "question": "島根県の負債現在高は全国で何位？",
+      "answer": "県庁所在市の負債現在高は2025年に521万円で、47都道府県中35位です。2002年は395万円でした。住宅・土地のための負債は442万円で37位です。"
+    },
+    {
+      "question": "島根県の平均貯蓄率は全国で何位？",
+      "answer": "勤労者世帯の平均貯蓄率は2024年に37.7%で、47都道府県中17位です。1975年は15.4%でした。"
+    },
+    {
+      "question": "島根県で預貯金は金融資産のどれくらいを占める？",
+      "answer": "預貯金が金融資産に占める割合は2019年に66.5%で、47都道府県中15位です。同じ年の金融資産残高は二人以上世帯1世帯当たり1,431万円で21位でした。"
+    }
+  ]
+}

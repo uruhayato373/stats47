@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "石川県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位で、最も高い水準です。2022年度も100%でした。下水道処理人口普及率は2023年度に85.8%で9位です。公害苦情受付件数は2023年度に人口10万人当たり21.7件で、41位にあたり、全国の中では少ない側です。1975年度は72.3件でした。BOD汚濁負荷量は2019年度に2,600.5kg/日で34位で、2011年度は7,356.8kg/日でした。",
+  "faq": [
+    {
+      "question": "石川県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "石川県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。達成局数は14局、総測定局数も14局です。"
+    },
+    {
+      "question": "石川県の下水道処理人口普及率は全国で何位？",
+      "answer": "石川県の下水道処理人口普及率は2023年度に85.8%で、47都道府県中9位です。全国の中でも上位に入っています。"
+    },
+    {
+      "question": "石川県の公害苦情受付件数は全国で何位？",
+      "answer": "石川県の公害苦情受付件数は2023年度に人口10万人当たり21.7件で、47都道府県中41位です。件数は全国の中で少ない側にあたります。1975年度は72.3件でした。"
+    },
+    {
+      "question": "石川県のBODやCODの汚濁負荷量は全国で何位？",
+      "answer": "2019年度のBOD汚濁負荷量は2,600.5kg/日で34位、COD汚濁負荷量は13,865.3kg/日で27位です。2011年度はBODが7,356.8kg/日、CODが15,400.6kg/日でした。"
+    }
+  ]
+}

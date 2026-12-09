@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "大分県の都道府県議会議員に占める女性の割合は4.7%（2024年12月31日現在）で、47都道府県中47位と最も低い水準です。都道府県の管理職に占める女性の割合も10.4%（原則2025年4月1日現在）で43位、女性パートタイム時給は1,145円（2024年）で41位です。一方、男性の家事時間は1日平均28分（2021年）で12位、男女間賃金比（女性／男性）は77.7%（2022年）で16位と、中位より上にあります。男女間賃金比は2021年の74.2%から2022年の77.7%になりました。",
+  "faq": [
+    {
+      "question": "大分県の県議会議員に占める女性の割合は全国で何位？",
+      "answer": "大分県の都道府県議会議員に占める女性の割合は4.7%（2024年12月31日現在）で、47都道府県中47位です。全国で最も低い水準にあります。"
+    },
+    {
+      "question": "大分県の男女間賃金比は全国で何位？",
+      "answer": "大分県の男女間賃金比（女性／男性）は2022年に77.7%で、47都道府県中16位です。2021年は74.2%でした。"
+    },
+    {
+      "question": "大分県の男性の家事時間は全国で何位？",
+      "answer": "大分県の男性の家事時間（15歳以上・1日平均）は2021年に28分で、47都道府県中12位です。1991年の23分から2021年は28分になりました。女性は154分で20位です。"
+    },
+    {
+      "question": "大分県の女性パートタイム時給は全国で何位？",
+      "answer": "大分県の女性パートタイム時給は2024年に1,145円で、47都道府県中41位です。2020年は1,109円でした。"
+    }
+  ]
+}

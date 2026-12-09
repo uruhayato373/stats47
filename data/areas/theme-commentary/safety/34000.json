@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "広島県で全国の中で多い側に位置するのは、2023年の火災死者40人（47都道府県中15位）と、2024年の高齢者事故882人（16位）です。一方、2024年の交通事故発生件数は人口10万人あたり162.2件で36位、交通事故負傷者数は人口10万人あたり192.9人で35位と、少ない側です。2023年の検挙率は41.6%で31位でした。交通事故発生件数は1975年の580.9件から2024年は162.2件になりました。",
+  "faq": [
+    {
+      "question": "広島県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の広島県の刑法犯認知件数は人口千人あたり5.18件で、47都道府県中17位でした。1975年は人口千人あたり10.94件でした。"
+    },
+    {
+      "question": "広島県の検挙率は全国で何位？",
+      "answer": "2023年の広島県の検挙率は41.6%で、47都道府県中31位でした。高い方から数えて31番目にあたります。1975年は62.5%でした。"
+    },
+    {
+      "question": "広島県の交通事故発生件数は全国で何位？",
+      "answer": "2024年の広島県の交通事故発生件数は人口10万人あたり162.2件で、多い方から数えて47都道府県中36位でした。1975年は人口10万人あたり580.9件でした。"
+    },
+    {
+      "question": "広島県の火災死者は全国で何位？",
+      "answer": "2023年の広島県の火災死者は40人で、多い方から数えて47都道府県中15位でした。1975年は43人でした。火災出火件数は人口10万人あたり30.9件で31位です。"
+    }
+  ]
+}

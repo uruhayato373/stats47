@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "山梨県の地滑りの特別警戒区域数は0区域で、47都道府県中2位です。地滑りの警戒区域数は447区域で12位と上位にあります。一方、土砂災害警戒区域数は8,726区域で34位、土砂災害特別警戒区域数は7,425区域で35位です。急傾斜地崩壊の警戒区域数は5,588区域で35位、土石流の警戒区域数は2,691区域で33位です。数はいずれも2026年6月30日時点です。",
+  "faq": [
+    {
+      "question": "山梨県の土砂災害警戒区域数は全国で何位？",
+      "answer": "山梨県の土砂災害警戒区域数は8,726区域で、47都道府県中34位です。2026年6月30日時点の値です。特別警戒区域数は7,425区域で35位です。"
+    },
+    {
+      "question": "山梨県の地滑りの警戒区域数は全国で何位？",
+      "answer": "山梨県の地滑りの警戒区域数は447区域で、47都道府県中12位です。土砂災害の種類別では、順位が上位にある指標です。特別警戒区域数は0区域で2位です。"
+    },
+    {
+      "question": "山梨県の土石流の警戒区域数は何区域？",
+      "answer": "山梨県の土石流の警戒区域数は2,691区域で、47都道府県中33位です。特別警戒区域数は1,967区域で、こちらも33位です。いずれも2026年6月30日時点です。"
+    },
+    {
+      "question": "山梨県の急傾斜地崩壊の警戒区域数は全国で何位？",
+      "answer": "山梨県の急傾斜地崩壊の警戒区域数は5,588区域で、47都道府県中35位です。特別警戒区域数は5,458区域で34位です。2026年6月30日時点の値です。"
+    }
+  ]
+}

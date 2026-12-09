@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "滋賀県のボランティア年間行動者率（10歳以上）は2021年に24.2%で、47都道府県中4位です。2001年の39.3%から数字は下がっています。まちづくり活動の年間行動者率（10歳以上）は2021年に13%で5位と、参加の面では上位です。図書館蔵書数は2021年に999万冊で13位で、2005年の776万冊より増えました。一方、都道府県議会議員選挙投票率は2019年に43.13%で、41都道府県中28位でした。",
+  "faq": [
+    {
+      "question": "滋賀県のボランティア年間行動者率は全国で何位？",
+      "answer": "2021年の滋賀県のボランティア年間行動者率（10歳以上）は24.2%で、47都道府県中4位です。最初の年の2001年は39.3%でした。"
+    },
+    {
+      "question": "滋賀県のまちづくり活動の年間行動者率は全国で何位？",
+      "answer": "2021年の滋賀県のまちづくり活動の年間行動者率（10歳以上）は13%で、47都道府県中5位です。全国でも上位に入っています。"
+    },
+    {
+      "question": "滋賀県の図書館蔵書数は全国で何位？",
+      "answer": "2021年の滋賀県の図書館蔵書数は999万冊で、47都道府県中13位です。2005年は776万冊でした。"
+    },
+    {
+      "question": "滋賀県の選挙投票率は全国で何位？",
+      "answer": "2019年の滋賀県の市区町村長選挙投票率は57.95%で、40都道府県中19位です。都道府県議会議員選挙投票率は43.13%で、41都道府県中28位です。"
+    }
+  ]
+}

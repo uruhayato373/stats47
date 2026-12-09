@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "communication-access",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "mobile-phone-contract-count-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "public-phone-count-per-1000",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "internet-fee-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "pc-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    }
+  ],
+  "summary": "栃木県で全国順位が最も目立つのは、インターネット接続料（1世帯の年間支出）で、2025年は4.1万円と47都道府県中5位です。2002年の6,900円から並べると、支出額は大きくなっています。携帯電話通信料（1世帯の年間支出）は2025年に11.4万円で19位、ブロードバンド契約数は2024年度に139万契約で19位でした。ブロードバンド契約数は2012年度の51.3万契約から2024年度の139万契約へと増えています。携帯電話契約数は2023年度に人口千人あたり1,105.2契約で21位です。",
+  "faq": [
+    {
+      "question": "栃木県のインターネット接続料は全国で何位？",
+      "answer": "栃木県の1世帯あたり年間のインターネット接続料は、2025年に4.1万円で、47都道府県中5位です。2002年は6,900円でした。"
+    },
+    {
+      "question": "栃木県のブロードバンド契約数は全国で何位？",
+      "answer": "栃木県のブロードバンド契約数（3.9〜4世代携帯電話アクセスを除く）は、2024年度に139万契約で、47都道府県中19位です。2012年度は51.3万契約でした。"
+    },
+    {
+      "question": "栃木県の携帯電話契約数は人口千人あたりで全国何位？",
+      "answer": "栃木県の携帯電話契約数は、2023年度に人口千人あたり1,105.2契約で、47都道府県中21位です。2000年度は430.2契約でした。"
+    },
+    {
+      "question": "栃木県の公衆電話設置台数は全国で何位？",
+      "answer": "栃木県の公衆電話設置台数は、2024年度に人口千人あたり0.91個で、47都道府県中23位です。1975年度は5.3個でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "栃木県の外食の支出額は2025年で21.2万円で、47都道府県中9位と上位です。菓子類の支出額も11.7万円で10位に入っています。食料費は114万円で15位、消費支出総額は380万円で同じく15位です。一方、牛肉の購入量は3,624gで39位と下位にあります。外食の支出額は2000年の19.4万円から増えています。",
+  "faq": [
+    {
+      "question": "栃木県の外食の支出額は全国で何位？",
+      "answer": "栃木県の外食の支出額は2025年で21.2万円で、47都道府県中9位です。2000年は19.4万円でした。"
+    },
+    {
+      "question": "栃木県の食料費は全国で何位？",
+      "answer": "栃木県の食料費は2025年で114万円で、47都道府県中15位です。2000年は99.6万円でした。"
+    },
+    {
+      "question": "栃木県の牛肉の購入量は多い？少ない？",
+      "answer": "栃木県の牛肉の購入量は2025年で3,624gで、47都道府県中39位と下位です。2007年は4,706gでした。"
+    },
+    {
+      "question": "栃木県のエンゲル係数は全国で何位？",
+      "answer": "栃木県のエンゲル係数は2025年で30.1%で、47都道府県中24位です。2007年は24.8%でした。"
+    }
+  ]
+}

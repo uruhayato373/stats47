@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "富山県の1人当たり最終エネルギー消費量は2022年度に128.97GJで、47都道府県中11位と上位です。2007年度は154.86GJでした。最終エネルギー消費量は2022年度に132,640TJで30位、2007年度は171,391TJでした。電力需要量は2023年度に10,251,110MWhで26位です。一方、太陽光発電機のある住宅率は2023年に4%で37位、業務他部門の最終エネルギー消費量は2023年度（暫定値）に13,830.34TJで37位と、下位に位置します。",
+  "faq": [
+    {
+      "question": "富山県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の富山県の1人当たり最終エネルギー消費量は128.97GJで、47都道府県中11位です。2007年度の154.86GJと比べると、値は小さくなっています。"
+    },
+    {
+      "question": "富山県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "2023年の富山県の太陽光発電機のある住宅率は4%で、47都道府県中37位です。順位としては下位に入ります。"
+    },
+    {
+      "question": "富山県の最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の富山県の最終エネルギー消費量は132,640TJで、47都道府県中30位です。2007年度は171,391TJでした。"
+    },
+    {
+      "question": "富山県の部門別のエネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）の順位は、産業部門が47,302.86TJで25位、家庭部門が16,283.51TJで32位、業務他部門が13,830.34TJで37位です。"
+    }
+  ]
+}

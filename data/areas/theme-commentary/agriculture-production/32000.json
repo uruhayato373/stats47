@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "島根県の農業で順位が高いのは酪農分野です。年間生乳生産量は2025年（確報）で75,649tと全国13位、乳用牛飼養頭数は2025年に1.1万頭で18位でした。一方、2018年の農業就業者1人当たり農業産出額は247万円で43位、2024年の農業産出額は770億円で41位にとどまります。農業産出額は1975年の879億円から770億円になり、耕地面積は1975年度の59,600haから2024年度は35,600haになりました。",
+  "faq": [
+    {
+      "question": "島根県の農業産出額は全国で何位？",
+      "answer": "島根県の2024年の農業産出額は770億円で、47都道府県中41位です。1975年は879億円でした。"
+    },
+    {
+      "question": "島根県の生乳生産量は全国で何位？",
+      "answer": "島根県の年間生乳生産量は2025年（確報）で75,649tあり、47都道府県中13位です。乳用牛飼養頭数は2025年に1.1万頭で18位です。"
+    },
+    {
+      "question": "島根県の農家数はどのくらい？",
+      "answer": "島根県の農家数は2019年で27,186戸、47都道府県中32位です。1975年は77,520戸でした。"
+    },
+    {
+      "question": "島根県の耕地面積は全国で何位？",
+      "answer": "島根県の耕地面積は2024年度で35,600haあり、47都道府県中36位です。1975年度は59,600haでした。"
+    }
+  ]
+}

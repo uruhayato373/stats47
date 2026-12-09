@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "島根県の検挙率は2023年に72.7%で、47都道府県中1位、最も高い水準です。1975年は76.9%でした。交通事故では、2024年の人口10万人あたり発生件数が107.8件、負傷者数が121.7人で、いずれも47都道府県中47位、最も少ない順位です。交通事故死者数は人口10万人あたり1.4人で45位でした。刑法犯認知件数は2023年に人口千人あたり3.01件で42位、1975年の8.7件から減っています。",
+  "faq": [
+    {
+      "question": "島根県の検挙率は全国で何位？",
+      "answer": "島根県の検挙率は2023年に72.7%で、47都道府県中1位、最も高い順位です。1975年の検挙率は76.9%でした。"
+    },
+    {
+      "question": "島根県の交通事故発生件数は全国で何位？",
+      "answer": "島根県の交通事故発生件数は2024年に人口10万人あたり107.8件で、47都道府県中47位、最も少ない順位です。1975年は331.1件でした。"
+    },
+    {
+      "question": "島根県の刑法犯認知件数は全国で何位？",
+      "answer": "島根県の刑法犯認知件数は2023年に人口千人あたり3.01件で、47都道府県中42位です。1975年の8.7件から減っています。"
+    },
+    {
+      "question": "島根県の火災出火件数は全国で何位？",
+      "answer": "島根県の火災出火件数は2023年に人口10万人あたり40.9件で、47都道府県中10位です。1975年は53.6件でした。火災死者は2023年に9人で42位でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "千葉県で目立つのは、都道府県の管理職に占める女性の割合が9.8%で47都道府県中45位と下位にあることです。男性労働力人口比率は62.6%で38位、女性労働力人口比率は47.5%で35位といずれも下位に近い位置です。一方、女性パートタイム時給は2024年に1,428円で9位と上位です。都道府県議会議員に占める女性の割合は14.4%で22位、男女間賃金比（女性／男性）は2022年に76.7%で22位でした。",
+  "faq": [
+    {
+      "question": "千葉県の都道府県の管理職に占める女性の割合は全国で何位？",
+      "answer": "千葉県の都道府県の管理職に占める女性の割合は9.8%（原則2025年4月1日現在）で、47都道府県中45位です。順位では最も低い側に近い位置にあります。"
+    },
+    {
+      "question": "千葉県の女性パートタイム時給は全国で何位？",
+      "answer": "千葉県の女性パートタイム時給は2024年に1,428円で、47都道府県中9位です。2020年は1,325円でした。"
+    },
+    {
+      "question": "千葉県の男女間賃金比は全国で何位？",
+      "answer": "千葉県の男女間賃金比（女性／男性）は2022年に76.7%で、47都道府県中22位です。2021年は79%でした。"
+    },
+    {
+      "question": "千葉県の男性の家事時間は全国で何位？",
+      "answer": "千葉県の15歳以上の男性の家事時間は2021年に1日平均25分で、47都道府県中30位です。1991年は9分でした。女性は2021年に157分で16位です。"
+    }
+  ]
+}

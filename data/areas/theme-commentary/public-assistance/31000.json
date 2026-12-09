@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "public-assistance",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "poverty-support-new-consultation-cases",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "persons-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-assistance-expenses-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "public-assistance-facility-capacity-per-1000",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "鳥取県の生活困窮者支援の新規相談受付件数は2024年度に1,276件で、47都道府県中43位と少ない側です。生活保護費（都道府県財政）も2022年度は4.9億円で44位ですが、1975年度は18.4億円でした。一方、保護施設定員数は被保護実人員千人あたり23.3人で13位と上位です。被保護実人員は人口千人あたり12人で26位、被保護実世帯数は一般世帯千世帯あたり23.98世帯で25位と、中位に位置します。",
+  "faq": [
+    {
+      "question": "鳥取県の生活困窮者支援の新規相談受付件数は全国で何位？",
+      "answer": "2024年度の鳥取県の生活困窮者支援の新規相談受付件数は1,276件で、47都道府県中43位です。件数が少ない側に位置しています。"
+    },
+    {
+      "question": "鳥取県の生活保護を受けている人の割合は全国で何位？",
+      "answer": "2023年度の被保護実人員（月平均）は人口千人あたり12人で、47都道府県中26位です。1975年度は13.96人でした。"
+    },
+    {
+      "question": "鳥取県の生活保護費は全国で何位？",
+      "answer": "2022年度の鳥取県の生活保護費（都道府県財政）は4.9億円で、47都道府県中44位です。1975年度は18.4億円でした。"
+    },
+    {
+      "question": "鳥取県の保護施設の定員は全国で何位？",
+      "answer": "2023年度の保護施設定員数は被保護実人員千人あたり23.3人で、47都道府県中13位です。1975年度は26.7人でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福井県の一般病院数は2023年に人口10万人あたり7.7施設で、47都道府県中15位です。1975年の9.8施設からは減りました。看護師・准看護師数は2022年に人口10万人あたり1,164.8人で21位、一般病院病床数は2023年に1,143.4床で21位です。医師数は2022年に人口10万人あたり271.2人で22位で、1975年の97.5人より多くなっています。全体として、医療の供給体制は全国の中位から、やや上位に位置しています。",
+  "faq": [
+    {
+      "question": "福井県の一般病院数は全国で何位？",
+      "answer": "福井県の一般病院数は2023年に人口10万人あたり7.7施設で、47都道府県中15位です。1975年は9.8施設でした。"
+    },
+    {
+      "question": "福井県の医師数は全国で何位？",
+      "answer": "福井県の医師数は2022年に人口10万人あたり271.2人で、47都道府県中22位です。1975年の97.5人と比べると、数値は上がっています。"
+    },
+    {
+      "question": "福井県の1人当たり国民医療費は全国で何位？",
+      "answer": "福井県の1人当たり国民医療費は2022年度に37.2万円で、47都道府県中27位です。1999年度は25.8万円でした。"
+    },
+    {
+      "question": "福井県の一般病院の平均在院日数は何日？",
+      "answer": "福井県の一般病院の平均在院日数は2023年に22日で、47都道府県中26位です。1975年は39.8日でした。病床利用率は2023年に75.1%で、22位です。"
+    }
+  ]
+}

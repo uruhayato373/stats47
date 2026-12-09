@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "京都府の平均貯蓄率（勤労者世帯）は2024年に43.8%で、47都道府県中5位と高い水準です。1975年は12.4%でした。県庁所在市の貯蓄現在高は2025年に2,289万円で7位、有価証券の現在高は548万円で同じく7位です。有価証券は2002年の166万円から増えました。一方、預貯金が金融資産に占める割合は2019年に63.1%で、38位でした。県庁所在市の負債現在高は2025年に551万円で32位で、2002年の668万円より低くなっています。",
+  "faq": [
+    {
+      "question": "京都府の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は2025年に2,289万円で、47都道府県中7位です。2002年は1,952万円でした。"
+    },
+    {
+      "question": "京都府の平均貯蓄率は全国で何位？",
+      "answer": "勤労者世帯の平均貯蓄率は2024年に43.8%で、47都道府県中5位です。1975年は12.4%でした。"
+    },
+    {
+      "question": "京都府の負債現在高は全国で何位？",
+      "answer": "県庁所在市の負債現在高は2025年に551万円で、47都道府県中32位です。2002年の668万円から低くなりました。住宅・土地のための負債は526万円で29位です。"
+    },
+    {
+      "question": "京都府の預貯金は金融資産のどのくらいを占めますか？",
+      "answer": "預貯金が金融資産に占める割合は2019年に63.1%で、47都道府県中38位です。同じ年の金融資産残高は二人以上世帯1世帯当たり1,588万円で9位でした。"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "富山県の情報通信業は、従業者特化係数が2021年6月1日現在で0.44倍で、47都道府県中13位と比較的上位にあります。情報通信業の平均年収は2023年に559万円で20位です。一方、ソフトウェア作成者の平均年収は2023年に450万円で41位にとどまります。従業者数は2021年に7,665人で23位、事業所数は442事業所で28位です。事業所数は2011年の414事業所から増えています。",
+  "faq": [
+    {
+      "question": "富山県の情報通信業の事業所数は全国で何位？",
+      "answer": "2021年の富山県の情報通信業の事業所数は442事業所で、47都道府県中28位です。2011年は414事業所でした。"
+    },
+    {
+      "question": "富山県の情報通信業の従業者数は全国で何位？",
+      "answer": "2021年の富山県の情報通信業の従業者数は7,665人で、47都道府県中23位です。2011年は7,092人でした。"
+    },
+    {
+      "question": "富山県の情報通信業の平均年収は全国で何位？",
+      "answer": "2023年の富山県の情報通信業の平均年収は559万円で、47都道府県中20位です。2020年は515万円でした。"
+    },
+    {
+      "question": "富山県のソフトウェア作成者の平均年収は全国で何位？",
+      "answer": "2023年の富山県のソフトウェア作成者の平均年収は450万円で、47都道府県中41位です。2020年は437万円でした。"
+    }
+  ]
+}

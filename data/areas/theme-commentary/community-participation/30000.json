@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "和歌山県で目立つのは選挙の投票率です。2019年の市区町村長選挙投票率は84.13%で、投票率を集計した40都道府県中4位と上位ですが、2007年は87.8%でした。一方、図書館蔵書数は2021年に375万冊で47都道府県中45位、図書館登録者数は2020年度に16.1万人で43位と下位です。ボランティア年間行動者率（10歳以上）は2021年に18.2%で32位で、2001年は27.8%でした。",
+  "faq": [
+    {
+      "question": "和歌山県の市区町村長選挙投票率は全国で何位？",
+      "answer": "和歌山県の2019年の市区町村長選挙投票率は84.13%で、集計された40都道府県中4位です。2007年は87.8%でした。"
+    },
+    {
+      "question": "和歌山県のボランティア年間行動者率は全国で何位？",
+      "answer": "和歌山県の10歳以上のボランティア年間行動者率は2021年に18.2%で、47都道府県中32位です。2001年は27.8%でした。"
+    },
+    {
+      "question": "和歌山県の図書館登録者数は全国で何位？",
+      "answer": "和歌山県の図書館登録者数は2020年度に16.1万人で、47都道府県中43位です。2007年度は27.6万人でした。"
+    },
+    {
+      "question": "和歌山県の図書館蔵書数は全国で何位？",
+      "answer": "和歌山県の図書館蔵書数は2021年に375万冊で、47都道府県中45位と少ない側です。2005年は218万冊でした。"
+    }
+  ]
+}

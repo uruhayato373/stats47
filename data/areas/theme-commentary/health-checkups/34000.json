@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "広島県で目立つのは、男性の野菜摂取量が2024年10〜11月に年齢調整で234g/日となり、47都道府県中43位と低い点です。就寝前2時間以内の夕食が週3回以上の人の割合は2023年度に28.18%で9位と高めです。特定健診の受診率は2024年度に57.52%で34位、メタボ該当割合は16.48%で35位でした。一方、女性の野菜摂取量は258g/日で19位です。",
+  "faq": [
+    {
+      "question": "広島県の男性の野菜摂取量は全国で何位？",
+      "answer": "広島県の男性の野菜摂取量は、年齢調整で234g/日です。2024年10〜11月の調査で、47都道府県中43位でした。女性は258g/日で19位です。"
+    },
+    {
+      "question": "広島県の特定健診受診率は全国で何位？",
+      "answer": "広島県の特定健診受診率は2024年度に57.52%で、47都道府県中34位でした。特定保健指導実施率は29.45%で26位です。"
+    },
+    {
+      "question": "広島県のメタボ該当割合は全国で何位？",
+      "answer": "2024年度の広島県では、特定健診を受けた人のうちメタボに該当する人の割合は16.48%でした。順位は47都道府県中35位です。"
+    },
+    {
+      "question": "広島県で就寝前に夕食をとる人は多い？",
+      "answer": "就寝前2時間以内の夕食が週3回以上と答えた人の割合は、2023年度に28.18%で47都道府県中9位です。朝食を抜くことが週3回以上の人は17.58%で27位でした。"
+    }
+  ]
+}

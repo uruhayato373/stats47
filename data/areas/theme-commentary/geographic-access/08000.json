@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "茨城県のバス事業者数は2013年度に352社で、47都道府県中2位と全国でも上位です。1975年度は32社でした。自家用車通勤・通学者数は2020年に93.2万人で7位、他市区町村への通勤者比率は2020年に41.1%で14位です。一方、道の駅数は2026年に16か所で40位、鉄道駅数は2024年に142駅で32位と、順位は下位寄りです。乗合バス通勤・通学者数は2010年の1.7万人から2020年は1.4万人でした。",
+  "faq": [
+    {
+      "question": "茨城県のバス事業者数は全国で何位？",
+      "answer": "茨城県のバス事業者数は2013年度に352社で、47都道府県中2位です。最も多い側の上位に入ります。1975年度は32社でした。"
+    },
+    {
+      "question": "茨城県の鉄道駅数は全国で何位？",
+      "answer": "茨城県の鉄道駅数は2024年に142駅で、47都道府県中32位です。全国では下位寄りの順位になっています。"
+    },
+    {
+      "question": "茨城県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "茨城県の自家用車通勤・通学者数は2020年に93.2万人で、47都道府県中7位です。2010年は90.6万人でした。"
+    },
+    {
+      "question": "茨城県の道の駅は全国で何位？",
+      "answer": "茨城県の道の駅数は2026年に16か所で、47都道府県中40位です。全国では少ない側に入ります。"
+    }
+  ]
+}

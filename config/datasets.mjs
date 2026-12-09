@@ -1111,10 +1111,10 @@ export const DATASETS = [
       { field: "areaCode", to: "areas.prefectures", key: "[].prefCode" },
     ],
   }),
-  d("areas.theme-commentary", "data/areas/theme-commentary/{name}/{name}.json", "ledger", "data", "data", "都道府県×テーマのページ (/areas/<県>/<テーマ>) の解説の本文 (1 テーマ 1 ディレクトリ・1 県 1 ファイル、ファイル名は areaCode。デプロイ時に配信値で監査して通ったものだけ R2 へ。generate-area-theme-commentary.ts)", {
+  d("areas.theme-commentary", "data/areas/theme-commentary/{name}/{name}.json", "ledger", "data", "data", "都道府県×テーマのページ (/areas/<県>/<テーマ>) の解説の本文 (1 テーマ 1 ディレクトリ・1 県 1 ファイル、ファイル名は areaCode。00000 はテーマのトップ (全国)、ディレクトリ overview は県のトップ。デプロイ時に配信値で監査して通ったものだけ R2 へ。generate-area-theme-commentary.ts)", {
     schema: "config/schema/areas.theme-commentary.schema.json",
     refs: [
-      { field: "areaCode", to: "areas.prefectures", key: "[].prefCode" },
+      { field: "areaCode", unless: { areaCode: "00000" }, to: "areas.prefectures", key: "[].prefCode" },
     ],
   }),
   d("note.draft-index", "data/note/note-draft-index.json", "state", "channel", "data", "note 下書きの索引", { schema: "config/schema/note.draft-index.schema.json" }),

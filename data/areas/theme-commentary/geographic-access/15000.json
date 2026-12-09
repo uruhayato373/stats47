@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "新潟県は、道の駅数が2026年で42か所あり、47都道府県中4位と上位です。自家用車通勤・通学者数は2020年に78.8万人で9位でした。空港数は2007年に2か所で8位、バス事業者数は2013年度に169社で14位です。乗合バス通勤・通学者数は2020年に2.7万人で15位で、2010年の3.2万人から2020年の2.7万人になっています。",
+  "faq": [
+    {
+      "question": "新潟県の道の駅数は全国で何位？",
+      "answer": "新潟県の道の駅数は2026年時点で42か所です。47都道府県中4位で、数の多い方から数えて上位に入ります。"
+    },
+    {
+      "question": "新潟県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "2020年の新潟県の自家用車通勤・通学者数は78.8万人で、47都道府県中9位です。2010年は79.4万人でした。"
+    },
+    {
+      "question": "新潟県の乗合バス通勤・通学者数はどう変わった？",
+      "answer": "新潟県の乗合バス通勤・通学者数は、2010年の3.2万人に対し、2020年は2.7万人です。2020年の順位は47都道府県中15位です。"
+    },
+    {
+      "question": "新潟県の他市区町村への通勤者比率は全国で何位？",
+      "answer": "2020年の新潟県の他市区町村への通勤者比率は28.4%で、47都道府県中31位です。1975年は14%でした。"
+    }
+  ]
+}

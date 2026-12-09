@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-government-digital",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "prefectural-dx-online-procedure-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-dx-online-procedure-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-eltax-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-recruitment-online-application-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-online-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "prefectural-auto-environment-tax-application-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "富山県の自治体DXでは、環境性能割申告のオンライン利用率（2023年度）が35.39％で47都道府県中9位、採用試験申請利用率（2022年度）が98.8％で18位と、上位に入る指標があります。一方、eLTAX申請利用率（2022年度）は67.4％で41位、オンライン化済手続数は14手続（2023年4月1日調査時点）で37位です。手続オンライン化率は77.78％で36位でした。",
+  "faq": [
+    {
+      "question": "富山県の環境性能割申告のオンライン利用率は全国で何位？",
+      "answer": "富山県の環境性能割申告のオンライン利用率（2023年度）は35.39％で、47都道府県中9位です。このテーマの指標の中では上位にあたります。"
+    },
+    {
+      "question": "富山県の手続オンライン化率は全国で何位？",
+      "answer": "2023年4月1日調査時点の富山県の手続オンライン化率は77.78％で、47都道府県中36位です。オンライン化済の手続数は14手続で、37位でした。"
+    },
+    {
+      "question": "富山県のeLTAX申請利用率は全国で何位？",
+      "answer": "富山県のeLTAX申請利用率（2022年度）は67.4％で、47都道府県中41位です。同じ年度の採用試験申請利用率は98.8％で、18位でした。"
+    },
+    {
+      "question": "富山県の環境性能割のオンライン申請件数は全国で何位？",
+      "answer": "富山県の環境性能割のオンライン申請件数（2023年度）は5,620件で、47都道府県中33位です。申請総件数は1.6万件で、38位でした。"
+    }
+  ]
+}

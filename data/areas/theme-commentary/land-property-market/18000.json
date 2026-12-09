@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "福井県で全国順位が最も上位なのは、住民1人あたり固定資産税です。2022年度は8.7万円で、47都道府県中3位でした。2010年度の7.9万円から2022年度の8.7万円へと推移しています。一方、2024年の住宅地地価変動率は-0.7%で38位と下位でした。1976年は0.9%でした。2025年中の住宅地の取引単価中央値（100〜300㎡未満）は40,000円/m²で25位、民営家賃（3.3㎡あたり月額）は2024年に3,927円で30位です。",
+  "faq": [
+    {
+      "question": "福井県の住民1人あたり固定資産税は全国で何位？",
+      "answer": "2022年度の福井県の住民1人あたり固定資産税は8.7万円で、47都道府県中3位でした。2010年度は7.9万円でした。"
+    },
+    {
+      "question": "福井県の住宅地の地価変動率は全国で何位？",
+      "answer": "2024年の福井県の住宅地地価変動率は-0.7%で、47都道府県中38位でした。最初の年の1976年は0.9%でした。"
+    },
+    {
+      "question": "福井県の住宅地の取引単価中央値は全国で何位？",
+      "answer": "2025年中の福井県の住宅地の取引単価中央値（100〜300㎡未満）は40,000円/m²で、47都道府県中25位でした。取引価格の標本数は364件で32位です。"
+    },
+    {
+      "question": "福井県の民営家賃は全国で何位？",
+      "answer": "2024年の福井県の民営家賃（3.3㎡あたり月額）は3,927円で、47都道府県中30位でした。1975年は1,470円でした。"
+    }
+  ]
+}

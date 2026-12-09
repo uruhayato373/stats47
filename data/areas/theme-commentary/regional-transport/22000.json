@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "静岡県の自家用車通勤・通学者数は2020年に117万人で、47都道府県中3位と上位にあります。2010年は113万人でした。二人以上世帯千世帯あたりの自動車所有数量は2014年に1,762台で22位、1979年は875台でした。交通・通信支出は二人以上世帯の月平均で2024年に5.1万円、11位です。一方、県庁所在市のガソリン消費量は2025年に年間387.95lで34位、2007年は423.7lでした。",
+  "faq": [
+    {
+      "question": "静岡県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "2020年の自家用車通勤・通学者数は117万人で、47都道府県中3位です。2010年は113万人でした。"
+    },
+    {
+      "question": "静岡県の乗合バスや鉄道を使う通勤・通学者は何人？",
+      "answer": "2020年の乗合バス通勤・通学者数は3.4万人で13位、鉄道・電車通勤・通学者数は7.1万人で16位です。2010年はバスが4.1万人、鉄道・電車が6.7万人でした。"
+    },
+    {
+      "question": "静岡県の自動車所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯あたりの自動車所有数量は、2014年に1,762台で47都道府県中22位です。1979年は875台でした。"
+    },
+    {
+      "question": "静岡県のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市の二人以上世帯の年間ガソリン消費量は、2025年に387.95lで47都道府県中34位です。2007年は423.7lでした。"
+    }
+  ]
+}

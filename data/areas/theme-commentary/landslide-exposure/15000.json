@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "新潟県の地滑りの警戒区域数は1,449区域で、47都道府県中2位と全国で最も上位に近い水準です。地滑りの特別警戒区域数は0区域ですが、順位は47都道府県中2位です。土石流の警戒区域数は5,356区域で19位です。土砂災害警戒区域数は全体で1.4万区域、23位で、特別警戒区域数は8,936区域、28位です。数値はいずれも2026年6月30日時点です。",
+  "faq": [
+    {
+      "question": "新潟県の地滑りの警戒区域数は全国で何位？",
+      "answer": "新潟県の地滑りの警戒区域数は1,449区域で、47都道府県中2位です。2026年6月30日時点の値で、土砂災害の種類別に見ると最も順位が高い指標です。"
+    },
+    {
+      "question": "新潟県の土砂災害警戒区域数は全国で何位？",
+      "answer": "新潟県の土砂災害警戒区域数は1.4万区域で、47都道府県中23位です。特別警戒区域数は8,936区域で、47都道府県中28位です。いずれも2026年6月30日時点です。"
+    },
+    {
+      "question": "新潟県の土石流の警戒区域数は全国で何位？",
+      "answer": "新潟県の土石流の警戒区域数は5,356区域で、47都道府県中19位です。特別警戒区域数は2,608区域で、47都道府県中27位です。2026年6月30日時点の値です。"
+    },
+    {
+      "question": "新潟県の急傾斜地崩壊の警戒区域数は全国で何位？",
+      "answer": "新潟県の急傾斜地崩壊の警戒区域数は7,311区域で、47都道府県中26位です。特別警戒区域数は6,328区域で、47都道府県中29位です。2026年6月30日時点です。"
+    }
+  ]
+}

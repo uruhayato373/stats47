@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "埼玉県の1人当たり最終エネルギー消費量は2022年度に63.32GJで、47都道府県中47位と最も少ない水準です。2007年度は77.95GJでした。家庭部門の最終エネルギー消費量は2023年度（暫定値）に87,812.26TJで5位、家庭乗用車は32,817.74TJで同じく5位です。電力需要量は2023年度に36,485,394MWhで6位でした。最終エネルギー消費量全体は2022年度に467,358TJで12位で、2007年度の553,912TJより少なくなっています。",
+  "faq": [
+    {
+      "question": "埼玉県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の1人当たり最終エネルギー消費量は63.32GJで、47都道府県中47位です。全国で最も少ない水準です。2007年度は77.95GJでした。"
+    },
+    {
+      "question": "埼玉県の電力需要量は全国で何位？",
+      "answer": "2023年度の電力需要量は36,485,394MWhで、47都道府県中6位です。2016年度は37,835,401MWhでした。"
+    },
+    {
+      "question": "埼玉県の家庭部門のエネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）の家庭部門の最終エネルギー消費量は87,812.26TJで、47都道府県中5位です。家庭乗用車の最終エネルギー消費量も32,817.74TJで5位です。"
+    },
+    {
+      "question": "埼玉県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "2023年の太陽光発電機のある住宅率は4.9%で、47都道府県中33位です。"
+    }
+  ]
+}

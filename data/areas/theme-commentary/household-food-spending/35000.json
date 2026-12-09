@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "山口県の食卓と家計の支出で目立つのは、牛肉の購入量です。2025年は7,887gで、47都道府県中5位と上位にあります。パンの購入量は42,192gで11位、菓子類の支出額は11.7万円で同じく11位です。一方、外食の支出額は15万円で44位、米の支出額は3.4万円で43位と、下位に位置します。エンゲル係数は29.4%で31位です。",
+  "faq": [
+    {
+      "question": "山口県の牛肉の購入量は全国で何位？",
+      "answer": "山口県の牛肉の購入量は、2025年に7,887gで47都道府県中5位です。2007年は9,314gでした。"
+    },
+    {
+      "question": "山口県の外食の支出額は全国で何位？",
+      "answer": "山口県の外食の支出額は、2025年に15万円で47都道府県中44位です。2000年は16万円でした。順位は下位にあたります。"
+    },
+    {
+      "question": "山口県のエンゲル係数は全国で何位？",
+      "answer": "山口県のエンゲル係数は、2025年に29.4%で47都道府県中31位です。2007年は22.6%でした。"
+    },
+    {
+      "question": "山口県の菓子類の支出額は全国で何位？",
+      "answer": "山口県の菓子類の支出額は、2025年に11.7万円で47都道府県中11位です。2000年は7.9万円でした。"
+    }
+  ]
+}

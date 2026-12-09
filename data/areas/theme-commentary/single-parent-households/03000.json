@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "岩手県の母子世帯の母の就業割合（労働状態不詳を除く）は2020年に90.5%で、47都道府県中12位です。父子世帯の父の就業割合は94.7%で16位でした。母子世帯数は2020年に6,461世帯で34位、父子世帯数は758世帯で33位です。母子世帯数は1980年の5,402世帯から2020年の6,461世帯になり、父子世帯数は1980年の822世帯から758世帯になっています。就業割合は全国の中で上位にあり、世帯数は中位から下位にあります。",
+  "faq": [
+    {
+      "question": "岩手県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "2020年の岩手県の母子世帯の母の就業割合（労働状態不詳を除く）は90.5%で、47都道府県中12位です。大きい順で上位に位置しています。"
+    },
+    {
+      "question": "岩手県の母子世帯数と父子世帯数は何世帯？",
+      "answer": "2020年の岩手県の母子世帯数は6,461世帯で47都道府県中34位、父子世帯数は758世帯で33位です。1980年は母子世帯が5,402世帯、父子世帯が822世帯でした。"
+    },
+    {
+      "question": "岩手県で生活保護を受ける母子世帯はどのくらい？",
+      "answer": "2023年度の年度平均で319世帯で、47都道府県中33位です。1975年度は1,202世帯でしたので、最初の年より少なくなっています。"
+    },
+    {
+      "question": "岩手県の児童扶養手当の受給者数は？",
+      "answer": "2023年度末の児童扶養手当受給者数は8,147人で、47都道府県中33位です。1975年度は4,006人でした。"
+    }
+  ]
+}

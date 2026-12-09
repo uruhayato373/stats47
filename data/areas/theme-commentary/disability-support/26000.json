@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "京都府で目立つのは精神及び行動の障害の外来受療率で、2023年度は人口10万人あたり329人と47都道府県中2位です。身体障害者手帳交付数は2023年度に人口千人あたり53.6人で5位、1975年度の19.3人から増えています。一方、入院の受療率は人口10万人あたり118人で43位と低い側です。障害者就職率（ハローワーク）は2024年度に42%で37位となり、2019年度の46.1%より低くなっています。",
+  "faq": [
+    {
+      "question": "京都府の精神及び行動の障害の外来受療率は全国で何位？",
+      "answer": "2023年度の京都府の外来受療率は人口10万人あたり329人で、47都道府県中2位です。全国で上位に入る指標の一つです。"
+    },
+    {
+      "question": "京都府の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の京都府の身体障害者手帳交付数は人口千人あたり53.6人で、47都道府県中5位です。1975年度は19.3人でした。"
+    },
+    {
+      "question": "京都府の障害者就職率は全国で何位？",
+      "answer": "2024年度の京都府の障害者就職率（ハローワーク）は42%で、47都道府県中37位です。2019年度は46.1%でした。"
+    },
+    {
+      "question": "京都府の知的障害者援護施設は全国でどのくらいの水準？",
+      "answer": "2011年の京都府は、人口100万人あたりの施設数が8.4所で33位、人口10万人あたりの定員数が37.4人で33位、在所者数が36.2人で32位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "大阪府の廃業率（雇用保険適用事業所）は2024年度に5.5%で、47都道府県中1位、最も高い水準です。2022年度は3.1%でした。開業率は2024年度に4.4%で3位、2022年度は4.2%でした。年度内の新規成立事業所数は8,374所で2位、消滅事業所数は1.1万所で同じく2位です。2021年の会社・個人経営の企業総数は26.3万企業等で2位、従業者総数は422万人で2位でした。",
+  "faq": [
+    {
+      "question": "大阪府の廃業率は全国で何位？",
+      "answer": "大阪府の2024年度の廃業率（雇用保険適用事業所）は5.5%で、47都道府県中1位、つまり最も高い水準です。2022年度は3.1%でした。"
+    },
+    {
+      "question": "大阪府の開業率は全国で何位？",
+      "answer": "大阪府の2024年度の開業率（雇用保険適用事業所）は4.4%で、47都道府県中3位です。2022年度は4.2%でした。"
+    },
+    {
+      "question": "大阪府の新規成立事業所数と消滅事業所数は全国で何位？",
+      "answer": "2024年度の年度内の新規成立事業所数は8,374所で2位、消滅事業所数は1.1万所で2位です。2022年度は新規成立が8,259所、消滅が6,170所でした。"
+    },
+    {
+      "question": "大阪府の企業数と従業者数は全国で何位？",
+      "answer": "2021年の会社・個人経営の企業総数は26.3万企業等で2位、従業者総数は422万人で2位です。常用雇用者0〜4人の企業数も19.3万企業等で2位でした。"
+    }
+  ]
+}

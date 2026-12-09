@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "public-assistance",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "poverty-support-new-consultation-cases",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "persons-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-assistance-expenses-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "public-assistance-facility-capacity-per-1000",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "愛媛県の生活保護の被保護実人員は、2023年度の月平均で人口千人あたり15.15人で、47都道府県中17位です。被保護実世帯数も一般世帯千世帯あたり27.69世帯で17位となっています。保護施設定員数は被保護実人員千人あたり20.2人で16位です。生活困窮者支援の新規相談受付件数は2024年度に2,361件で31位でした。生活保護費（都道府県財政）は2022年度に32.9億円で23位です。",
+  "faq": [
+    {
+      "question": "愛媛県の生活保護を受けている人の割合は全国で何位？",
+      "answer": "2023年度の月平均で、人口千人あたりの被保護実人員は15.15人です。47都道府県中17位で、1975年度の13.2人から数値は上がっています。"
+    },
+    {
+      "question": "愛媛県の生活保護の被保護世帯数は全国で何位？",
+      "answer": "2023年度の月平均で、一般世帯千世帯あたり27.69世帯です。47都道府県中17位です。1980年度は25.2世帯でした。"
+    },
+    {
+      "question": "愛媛県の生活困窮者支援の新規相談受付件数は全国で何位？",
+      "answer": "2024年度の新規相談受付件数は2,361件で、47都道府県中31位です。順位は中位よりやや下に位置しています。"
+    },
+    {
+      "question": "愛媛県の生活保護費は全国で何位？",
+      "answer": "2022年度の都道府県財政における生活保護費は32.9億円で、47都道府県中23位です。1975年度は39.4億円でした。"
+    }
+  ]
+}

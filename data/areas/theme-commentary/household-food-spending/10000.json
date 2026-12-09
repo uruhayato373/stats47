@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "群馬県の食卓と家計の支出では、米の支出額が2025年に4.8万円で47都道府県中6位と上位です。一方、牛肉の購入量は2,976gで44位、食料費は104万円で42位、菓子類の支出額は10.4万円で40位と下位に並びます。エンゲル係数は28.8%で39位です。米の支出額は2000年の4.2万円から増えています。牛肉の購入量は2007年の3,554gから減っています。",
+  "faq": [
+    {
+      "question": "群馬県の米の支出額は全国で何位？",
+      "answer": "群馬県の米の支出額は2025年に4.8万円で、47都道府県中6位です。上位に入っています。2000年は4.2万円でした。"
+    },
+    {
+      "question": "群馬県のエンゲル係数は全国で何位？",
+      "answer": "群馬県のエンゲル係数は2025年に28.8%で、47都道府県中39位です。2007年は26.5%でした。"
+    },
+    {
+      "question": "群馬県の牛肉の購入量は全国で何位？",
+      "answer": "群馬県の牛肉の購入量は2025年に2,976gで、47都道府県中44位です。2007年の3,554gから減っています。"
+    },
+    {
+      "question": "群馬県の食料費と消費支出総額は全国で何位？",
+      "answer": "群馬県の2025年の食料費は104万円で42位、消費支出総額は362万円で26位です。2000年の消費支出総額は367万円でした。"
+    }
+  ]
+}

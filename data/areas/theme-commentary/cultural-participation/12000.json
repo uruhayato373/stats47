@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "千葉県は、図書館館外貸出冊数が2020年度で2,191万冊と47都道府県中7位で、多い側にあります。2007年度は3,028万冊でした。演芸・演劇・舞踊鑑賞の行動者率は2021年に6.3%で11位、絵画・彫刻の制作の行動者率は3.4%で13位です。一方、美術鑑賞の行動者率は8.7%で36位、男性の休養・くつろぎ時間は一日あたり115分で39位と、低い側にあります。",
+  "faq": [
+    {
+      "question": "千葉県の図書館館外貸出冊数は全国で何位？",
+      "answer": "千葉県の図書館館外貸出冊数は2020年度で2,191万冊で、47都道府県中7位です。2007年度は3,028万冊でした。"
+    },
+    {
+      "question": "千葉県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "千葉県の美術鑑賞の行動者率は2021年で8.7%、47都道府県中36位です。演芸・演劇・舞踊鑑賞は6.3%で11位、クラシック音楽鑑賞は3.3%で25位です。"
+    },
+    {
+      "question": "千葉県の絵画・彫刻の制作の行動者率は全国で何位？",
+      "answer": "千葉県の絵画・彫刻の制作の行動者率は2021年で3.4%、47都道府県中13位で、上位の側にあります。"
+    },
+    {
+      "question": "千葉県の男性の休養・くつろぎ時間は全国で何位？",
+      "answer": "千葉県の男性の休養・くつろぎ時間は2021年で一日あたり115分、47都道府県中39位です。1981年は74分でした。女性は116分で17位です。"
+    }
+  ]
+}

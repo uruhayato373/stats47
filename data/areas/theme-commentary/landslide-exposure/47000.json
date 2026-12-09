@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "沖縄県の土砂災害警戒区域数は2026年6月30日時点で1,555区域で、47都道府県中47位、最も少ない水準です。特別警戒区域数も1,346区域で47位です。種類別では、土石流の警戒区域が282区域、急傾斜地崩壊の警戒区域が1,185区域で、いずれも47位です。一方、地滑りの警戒区域は88区域で39位、地滑りの特別警戒区域は0区域で2位でした。",
+  "faq": [
+    {
+      "question": "沖縄県の土砂災害警戒区域数は全国で何位？",
+      "answer": "沖縄県の土砂災害警戒区域数は2026年6月30日時点で1,555区域です。47都道府県中47位で、最も少ない順位にあたります。"
+    },
+    {
+      "question": "沖縄県の土砂災害特別警戒区域数は全国で何位？",
+      "answer": "沖縄県の土砂災害特別警戒区域数は2026年6月30日時点で1,346区域で、47都道府県中47位です。最も少ない順位です。"
+    },
+    {
+      "question": "沖縄県の土石流と急傾斜地崩壊の警戒区域数は何区域？",
+      "answer": "2026年6月30日時点で、土石流の警戒区域は282区域、急傾斜地崩壊の警戒区域は1,185区域です。どちらも47都道府県中47位です。"
+    },
+    {
+      "question": "沖縄県の地滑りの警戒区域数は全国で何位？",
+      "answer": "沖縄県の地滑りの警戒区域は88区域で、47都道府県中39位です。特別警戒区域は0区域で、47都道府県中2位でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "青森県の暮らし・住まいでは、借家延べ面積（1住宅当たり）が2023年に52.5m²で47都道府県中3位と、全国でも広い水準です。持ち家延べ面積（1住宅当たり）は145.2m²で10位、持ち家率は71.4%で11位です。一方、DID人口密度はDID面積1km²当たり3,587.1人で、2020年は47都道府県中46位でした。空き家率は2023年に16.7%で15位で、1978年の5.2%から上がりました。",
+  "faq": [
+    {
+      "question": "青森県の空き家率は全国で何位？",
+      "answer": "青森県の空き家率は2023年に16.7%で、47都道府県中15位です。1978年は5.2%でした。"
+    },
+    {
+      "question": "青森県の持ち家率は全国で何位？",
+      "answer": "青森県の持ち家率は2023年に71.4%で、47都道府県中11位です。1978年は70.6%でした。持ち家延べ面積（1住宅当たり）は145.2m²で10位です。"
+    },
+    {
+      "question": "青森県の借家の広さは全国で何位？",
+      "answer": "青森県の借家延べ面積（1住宅当たり）は2023年に52.5m²で、47都道府県中3位です。1978年は46.5m²でした。"
+    },
+    {
+      "question": "青森県の核家族世帯率や単独世帯割合は全国で何位？",
+      "answer": "2020年の青森県の核家族世帯率は52.73%で39位、単独世帯割合は33.14%で29位です。単独世帯割合は1980年の12.59%から上がりました。"
+    }
+  ]
+}

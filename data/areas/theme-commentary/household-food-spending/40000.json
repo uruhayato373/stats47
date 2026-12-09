@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "福岡県の食卓と家計では、牛肉の購入量が2025年に6,992gで47都道府県中11位、米の支出額が4.6万円で12位と、上位に入る項目があります。外食の支出額は19.4万円で18位、エンゲル係数は30.4％で16位です。一方、パンの購入量は36,035gで33位、菓子類の支出額は10.7万円で33位と、中位より下に位置します。食料費は2000年の91.2万円から2025年の111万円になり、順位は20位です。",
+  "faq": [
+    {
+      "question": "福岡県の牛肉の購入量は全国で何位？",
+      "answer": "2025年の福岡県の牛肉の購入量は6,992gで、47都道府県中11位です。2007年は8,822gでした。"
+    },
+    {
+      "question": "福岡県のエンゲル係数は全国で何位？",
+      "answer": "2025年の福岡県のエンゲル係数は30.4％で、47都道府県中16位です。2007年は24.1％でした。"
+    },
+    {
+      "question": "福岡県の外食の支出額は全国で何位？",
+      "answer": "2025年の福岡県の外食の支出額は19.4万円で、47都道府県中18位です。2000年は17.8万円でした。"
+    },
+    {
+      "question": "福岡県のパンの購入量は全国で何位？",
+      "answer": "2025年の福岡県のパンの購入量は36,035gで、47都道府県中33位です。2007年は40,693gでした。"
+    }
+  ]
+}

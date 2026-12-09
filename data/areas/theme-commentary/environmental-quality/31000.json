@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "environmental-quality",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "pm25-general-station-compliance-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-compliant-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "pm25-general-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "pollution-complaints-received-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "ss-pollution-load",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "sewerage-coverage-rate",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "鳥取県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。一方、PM2.5の測定局数（一般局）は4局で46位、達成局数も4局で46位と、少ない側に位置します。水環境では、COD汚濁負荷量が2019年度に7,918.1kg/日で37位、SS汚濁負荷量が3,496.4kg/日で37位です。COD汚濁負荷量は2011年度の9,434.3kg/日から減っています。",
+  "faq": [
+    {
+      "question": "鳥取県のPM2.5環境基準達成率は全国で何位？",
+      "answer": "鳥取県のPM2.5環境基準達成率（一般局）は2024年度に100%で、47都道府県中1位です。2022年度も100%でした。"
+    },
+    {
+      "question": "鳥取県のPM2.5測定局数は全国で何位？",
+      "answer": "鳥取県のPM2.5測定局数（一般局）は2024年度に4局で、47都道府県中46位です。達成局数も4局で46位で、2022年度も同じ4局でした。"
+    },
+    {
+      "question": "鳥取県のCOD汚濁負荷量は全国で何位？",
+      "answer": "鳥取県のCOD汚濁負荷量は2019年度に7,918.1kg/日で、47都道府県中37位です。2011年度は9,434.3kg/日でした。"
+    },
+    {
+      "question": "鳥取県の下水道処理人口普及率は全国で何位？",
+      "answer": "鳥取県の下水道処理人口普及率は2023年度に74.6%で、47都道府県中22位です。"
+    }
+  ]
+}

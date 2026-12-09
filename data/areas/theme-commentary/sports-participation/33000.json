@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "岡山県のスポーツ施設と利用では、男性の歩数（20〜64歳・年齢調整）が2024年10〜11月調査で1日8,531歩で、47都道府県中15位です。スポーツ年間行動者率（10歳以上）は2021年に64.8％で18位、小学校体育館設置箇所数は2024年10月1日現在343箇所で18位でした。一方、社会体育施設数は2021年に人口100万人当たり422.2施設で30位、中学校体育館設置箇所数は145箇所で27位です。行動者率は1996年の72.3％から2021年は64.8％になりました。",
+  "faq": [
+    {
+      "question": "岡山県のスポーツ年間行動者率は全国で何位？",
+      "answer": "岡山県の10歳以上のスポーツ年間行動者率は2021年に64.8％で、47都道府県中18位です。1996年は72.3％でした。"
+    },
+    {
+      "question": "岡山県の社会体育施設数は全国で何位？",
+      "answer": "岡山県の社会体育施設数は2021年に人口100万人当たり422.2施設で、47都道府県中30位です。1978年は116.2施設でした。"
+    },
+    {
+      "question": "岡山県の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の20〜64歳（年齢調整）では、男性が1日8,531歩で15位、女性が1日6,938歩で22位です。"
+    },
+    {
+      "question": "岡山県の小学5年生の体力合計点は全国で何位？",
+      "answer": "2025年度の小学5年男子の体力合計点は53.39点で18位、小学5年女子は54.3点で22位です（いずれも47都道府県中）。"
+    }
+  ]
+}

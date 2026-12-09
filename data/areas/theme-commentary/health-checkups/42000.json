@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "長崎県の生活習慣と健診では、特定健診受診率が2024年度に53.42%で47都道府県中44位と低い水準です。就寝前2時間以内の夕食が週3回以上の人の割合は2023年度に22.87%で45位と、全国でも低い側に入ります。男性の野菜摂取量（年齢調整）は2024年10〜11月に1日223gで45位と少なくなっています。一方、特定健診受診者のメタボ該当割合は2024年度に18.21%で11位と高い方に入ります。特定保健指導実施率は31.76%で15位です。",
+  "faq": [
+    {
+      "question": "長崎県の特定健診受診率は全国で何位？",
+      "answer": "長崎県の特定健診受診率（県別推計対象者が分母）は2024年度に53.42%で、47都道府県中44位です。全国の中では低い順位にあたります。"
+    },
+    {
+      "question": "長崎県のメタボ該当割合は全国で何位？",
+      "answer": "長崎県の特定健診受診者のメタボ該当割合は2024年度に18.21%で、47都道府県中11位です。割合が高い方から数えた順位で、全国の中では高い方にあたります。"
+    },
+    {
+      "question": "長崎県の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の年齢調整した野菜摂取量は、男性が1日223gで45位、女性が1日240gで35位です。いずれも多い方から数えた47都道府県中の順位です。"
+    },
+    {
+      "question": "長崎県の歯科健診受診延人員は増えている？",
+      "answer": "人口千人あたりの歯科健診受診延人員は、2021年度の17.6人から2023年度は17.3人となりました。2023年度の順位は多い方から数えて47都道府県中41位です。"
+    }
+  ]
+}

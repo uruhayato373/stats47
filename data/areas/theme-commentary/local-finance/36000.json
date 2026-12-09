@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "徳島県の2022年度の地方財政では、財政力指数が0.31で47都道府県中43位と低い側に位置します。一方、人口1人当たりの歳出決算総額は134万円で9位と高く、扶助費割合は2.53%で11位です。経常収支比率は90.9%で37位、将来負担比率は154.2%で31位でした。将来負担比率は2011年度の228.5%から154.2%になり、財政力指数は1975年度の0.29から0.31となっています。",
+  "faq": [
+    {
+      "question": "徳島県の財政力指数は全国で何位？",
+      "answer": "徳島県の2022年度の財政力指数は0.31で、47都道府県中43位です。1975年度は0.29でした。"
+    },
+    {
+      "question": "徳島県の人口1人当たり歳出決算総額は全国で何位？",
+      "answer": "2022年度の徳島県の人口1人当たり歳出決算総額は134万円で、47都道府県中9位と高い側です。1975年度は32.2万円でした。"
+    },
+    {
+      "question": "徳島県の将来負担比率はどのくらい？",
+      "answer": "2022年度の徳島県の将来負担比率は154.2%で、47都道府県中31位です。2011年度は228.5%でした。"
+    },
+    {
+      "question": "徳島県の経常収支比率は全国で何位？",
+      "answer": "徳島県の2022年度の経常収支比率は90.9%で、47都道府県中37位です。1975年度は82.1%でした。"
+    }
+  ]
+}

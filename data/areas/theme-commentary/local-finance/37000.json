@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "香川県の2022年度の地方財政で最も目立つのは人件費割合で、24.14％と47都道府県中5位です。1975年度の40.46％から下がっています。扶助費割合は2.42％で14位、1975年度は4.84％でした。一方、投資的経費割合は11.8％で36位にあたり、1975年度の31.2％から下がりました。財政力指数は0.45で24位、1975年度は0.5でした。",
+  "faq": [
+    {
+      "question": "香川県の人件費割合は全国で何位？",
+      "answer": "香川県の2022年度の人件費割合は24.14％で、47都道府県中5位です。順位は高い方から数えたもので、上位にあたります。1975年度は40.46％でした。"
+    },
+    {
+      "question": "香川県の財政力指数は全国で何位？",
+      "answer": "香川県の2022年度の財政力指数は0.45で、47都道府県中24位です。1975年度は0.5でした。"
+    },
+    {
+      "question": "香川県の投資的経費割合は全国で何位？",
+      "answer": "香川県の2022年度の投資的経費割合は11.8％で、47都道府県中36位です。1975年度は31.2％で、最新の値はそれより低くなっています。"
+    },
+    {
+      "question": "香川県の実質公債費比率と将来負担比率は全国で何位？",
+      "answer": "香川県の2022年度の実質公債費比率は9.9％で29位、将来負担比率は170.9％で22位です。2008年度の実質公債費比率は14.8％、2011年度の将来負担比率は206.9％でした。"
+    }
+  ]
+}

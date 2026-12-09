@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "大分県の2022年度の投資的経費割合は22.3%で、47都道府県中6位と上位にあります。1975年度は33.7%でした。実質公債費比率は9.1%で36位、経常収支比率は92.1%で34位、財政力指数は0.37で33位です。歳出決算総額（人口1人当たり）は121万円で20位でした。1975年度は28.6万円でした。",
+  "faq": [
+    {
+      "question": "大分県の投資的経費割合は全国で何位？",
+      "answer": "2022年度の大分県の投資的経費割合は22.3%で、47都道府県中6位です。大きい順で上位にあたります。1975年度は33.7%でした。"
+    },
+    {
+      "question": "大分県の財政力指数は全国で何位？",
+      "answer": "2022年度の大分県の財政力指数は0.37で、47都道府県中33位です。1975年度は0.33でした。"
+    },
+    {
+      "question": "大分県の経常収支比率は全国で何位？",
+      "answer": "2022年度の大分県の経常収支比率は92.1%で、47都道府県中34位です。1975年度は83.3%でした。"
+    },
+    {
+      "question": "大分県の人口1人当たりの歳出決算総額は全国で何位？",
+      "answer": "2022年度の大分県の人口1人当たりの歳出決算総額は121万円で、47都道府県中20位です。1975年度は28.6万円でした。"
+    }
+  ]
+}

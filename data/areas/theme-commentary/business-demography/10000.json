@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "群馬県の2024年度の開業率（雇用保険適用事業所）は3.5%で、47都道府県中15位です。2022年度も3.5%でした。年度内の新規成立事業所数は1,205所で17位、2022年度の1,195所から並べると増えています。廃業率は3.5%で25位、2022年度の2.8%から上がりました。年度内の消滅事業所数は1,186所で21位で、2022年度は931所でした。2021年の会社・個人経営の企業総数は5.9万企業等で17位です。",
+  "faq": [
+    {
+      "question": "群馬県の開業率は全国で何位？",
+      "answer": "群馬県の2024年度の開業率（雇用保険適用事業所）は3.5%で、47都道府県中15位です。大きい順に並べた順位で、2022年度の3.5%と同じ値でした。"
+    },
+    {
+      "question": "群馬県の廃業率は全国で何位？",
+      "answer": "群馬県の2024年度の廃業率（雇用保険適用事業所）は3.5%で、47都道府県中25位です。2022年度は2.8%でしたので、最新の値のほうが高くなっています。"
+    },
+    {
+      "question": "群馬県の新規成立事業所数と消滅事業所数は？",
+      "answer": "2024年度の年度内の新規成立事業所数は1,205所で17位、消滅事業所数は1,186所で21位です。2022年度は新規成立が1,195所、消滅が931所でした。"
+    },
+    {
+      "question": "群馬県の企業数と従業者数は全国で何位？",
+      "answer": "2021年の会社・個人経営の企業総数は5.9万企業等で17位、従業者総数は60.1万人で18位です。常用雇用者0〜4人の企業数は4.5万企業等で17位、その従業者数は11.1万人で17位です。"
+    }
+  ]
+}

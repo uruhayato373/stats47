@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "沖縄県の女性の歩数（20〜64歳・年齢調整）は2024年10〜11月調査で1日6,236歩で、47都道府県中45位と最も少ない側です。男性の歩数も7,624歩/日で44位でした。社会体育施設数は人口100万人当たり295.6施設で38位です。一方、スポーツ年間行動者率（10歳以上）は2021年に65.8％で14位、小学5年男子の体力合計点は2025年度に53.75点で12位と上位です。",
+  "faq": [
+    {
+      "question": "沖縄県の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査で、20〜64歳の年齢調整後の歩数は男性が1日7,624歩で47都道府県中44位、女性が6,236歩で45位です。いずれも少ない側に位置します。"
+    },
+    {
+      "question": "沖縄県のスポーツ年間行動者率は全国で何位？",
+      "answer": "10歳以上のスポーツ年間行動者率は2021年で65.8％、47都道府県中14位です。最初の年の1996年は75.1％でした。"
+    },
+    {
+      "question": "沖縄県の社会体育施設数は全国で何位？",
+      "answer": "2021年の社会体育施設数は人口100万人当たり295.6施設で、47都道府県中38位です。1978年は25.9施設でした。"
+    },
+    {
+      "question": "沖縄県の小学5年生の体力合計点は全国で何位？",
+      "answer": "2025年度の小学5年男子の体力合計点は53.75点で47都道府県中12位、女子は53.68点で32位です。男子のほうが順位は上です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "landslide-exposure",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslide-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "debris-flow-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "steep-slope-special-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-warning-zone-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "landslip-special-warning-zone-count",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "北海道の地滑りの特別警戒区域数は0区域で、47都道府県中2位（大きい順）にあたります。地滑りの警戒区域数は510区域で11位です。土石流の警戒区域数は4,734区域で22位、土砂災害警戒区域数全体は1.2万区域で27位です。一方、土砂災害特別警戒区域数は8,035区域で33位でした。数値はいずれも2026年6月30日時点です。",
+  "faq": [
+    {
+      "question": "北海道の土砂災害警戒区域数は全国で何位？",
+      "answer": "2026年6月30日時点で北海道の土砂災害警戒区域数は1.2万区域で、47都道府県中27位です。特別警戒区域数は8,035区域で33位です。"
+    },
+    {
+      "question": "北海道の地滑りの警戒区域数は全国で何位？",
+      "answer": "2026年6月30日時点で北海道の地滑りの警戒区域数は510区域で、47都道府県中11位です。特別警戒区域数は0区域で2位です。"
+    },
+    {
+      "question": "北海道の土石流の警戒区域数は全国で何位？",
+      "answer": "2026年6月30日時点で北海道の土石流の警戒区域数は4,734区域で、47都道府県中22位です。特別警戒区域数は1,795区域で35位です。"
+    },
+    {
+      "question": "北海道の急傾斜地崩壊の警戒区域数は全国で何位？",
+      "answer": "2026年6月30日時点で北海道の急傾斜地崩壊の警戒区域数は6,527区域で、47都道府県中30位です。特別警戒区域数は6,240区域で、同じく30位です。"
+    }
+  ]
+}

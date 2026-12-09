@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "奈良県の食卓と家計の支出では、パンの購入量が2025年に45,835gで47都道府県中3位、菓子類の支出額が12.2万円で3位と、最も高い水準に近い項目が目立ちます。牛肉の購入量は7,957gで4位、食料費は118万円で9位です。一方、米の支出額は4.1万円で26位と中位で、2000年の4.1万円と同じ値でした。エンゲル係数は30.9%で13位です。",
+  "faq": [
+    {
+      "question": "奈良県のパンの購入量は全国で何位？",
+      "answer": "奈良県のパンの購入量は2025年に45,835gで、47都道府県中3位です。2007年は49,144gでした。"
+    },
+    {
+      "question": "奈良県の菓子類の支出額は全国で何位？",
+      "answer": "奈良県の菓子類の支出額は2025年に12.2万円で、47都道府県中3位です。2000年は8.4万円でした。"
+    },
+    {
+      "question": "奈良県のエンゲル係数は全国で何位？",
+      "answer": "奈良県のエンゲル係数は2025年に30.9%で、47都道府県中13位です。2007年は24.8%でした。"
+    },
+    {
+      "question": "奈良県の食料費は全国で何位？",
+      "answer": "奈良県の食料費は2025年に118万円で、47都道府県中9位です。2000年は96.4万円でした。"
+    }
+  ]
+}

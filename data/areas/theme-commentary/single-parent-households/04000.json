@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "宮城県で生活保護を受ける母子世帯数は2023年度の年度平均で1,134世帯で、47都道府県中12位です。1975年度は1,089世帯でした。母子世帯数は2020年に1.2万世帯で16位、1980年は6,836世帯でした。児童扶養手当受給者数は2023年度末に1.5万人で17位です。母子世帯の母の就業割合は2020年に87.1%で39位となっています。",
+  "faq": [
+    {
+      "question": "宮城県の母子世帯数は全国で何位？",
+      "answer": "宮城県の母子世帯数は2020年に1.2万世帯で、47都道府県中16位です。1980年は6,836世帯でした。"
+    },
+    {
+      "question": "宮城県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "宮城県の母子世帯の母の就業割合（労働状態不詳を除く）は2020年に87.1%で、47都道府県中39位です。父子世帯の父の就業割合は94.6%で17位です。"
+    },
+    {
+      "question": "宮城県の児童扶養手当受給者数は全国で何位？",
+      "answer": "宮城県の児童扶養手当受給者数は2023年度末に1.5万人で、47都道府県中17位です。1975年度は3,549人でした。"
+    },
+    {
+      "question": "宮城県の生活保護を受ける母子世帯は何世帯？",
+      "answer": "宮城県で生活保護を受ける母子世帯数は2023年度の年度平均で1,134世帯で、47都道府県中12位です。1975年度は1,089世帯でした。"
+    }
+  ]
+}

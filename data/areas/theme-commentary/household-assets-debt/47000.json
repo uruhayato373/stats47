@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "沖縄県の県庁所在市では、2025年の貯蓄現在高が777万円で47都道府県中47位、有価証券の現在高が111万円、負債現在高が257万円、住宅・土地のための負債が200万円で、いずれも最も低い順位です。一方、2019年の預貯金が金融資産に占める割合は69.8%で4位と高くなっています。負債現在高は2002年の505万円から2025年の257万円へ、貯蓄現在高は2002年の740万円から2025年の777万円へ変わりました。",
+  "faq": [
+    {
+      "question": "沖縄県の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の2025年の貯蓄現在高は777万円で、47都道府県中47位です。全国で最も少ない水準です。2002年は740万円でした。"
+    },
+    {
+      "question": "沖縄県の負債現在高は全国で何位？",
+      "answer": "県庁所在市の2025年の負債現在高は257万円で、47都道府県中47位です。2002年の505万円から変わりました。住宅・土地のための負債も200万円で47位です。"
+    },
+    {
+      "question": "沖縄県の預貯金が金融資産に占める割合は全国で何位？",
+      "answer": "2019年の預貯金が金融資産に占める割合は69.8%で、47都道府県中4位です。全国でも高い順位にあります。"
+    },
+    {
+      "question": "沖縄県の平均貯蓄率は全国で何位？",
+      "answer": "2024年の勤労者世帯の平均貯蓄率は32.2%で、47都道府県中36位です。1975年は16%でした。"
+    }
+  ]
+}

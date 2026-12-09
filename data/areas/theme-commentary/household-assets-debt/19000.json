@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "19000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "山梨県で順位が最も高いのは、預貯金が金融資産に占める割合の67.7%（2019年）で、47都道府県中8位です。有価証券の現在高（県庁所在市）は2025年に367万円で20位となり、2002年の294万円から増えました。一方、貯蓄現在高（県庁所在市）は2025年に1,718万円で34位、金融負債残高（二人以上世帯）は2019年に401万円で39位です。平均貯蓄率（勤労者世帯）は2024年に35.3%で26位、1975年は17.3%でした。",
+  "faq": [
+    {
+      "question": "山梨県の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は2025年に1,718万円で、47都道府県中34位です。2002年は1,970万円でした。"
+    },
+    {
+      "question": "山梨県の負債現在高は全国で何位？",
+      "answer": "県庁所在市の負債現在高は2025年に576万円で、47都道府県中29位です。2002年は564万円でした。住宅・土地のための負債は501万円で32位です。"
+    },
+    {
+      "question": "山梨県の平均貯蓄率は全国で何位？",
+      "answer": "勤労者世帯の平均貯蓄率は2024年に35.3%で、47都道府県中26位です。1975年は17.3%でした。"
+    },
+    {
+      "question": "山梨県は預貯金の割合が高い県ですか？",
+      "answer": "預貯金が金融資産に占める割合は2019年に67.7%で、47都道府県中8位です。上位に入っています。"
+    }
+  ]
+}

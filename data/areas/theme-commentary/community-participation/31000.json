@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "voter-turnout-governor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "鳥取県のボランティア年間行動者率（10歳以上）は2021年に24.1%で、47都道府県中5位です。2001年の36.5%から下がっています。まちづくり活動の年間行動者率（10歳以上）も2021年に13%で、47都道府県中5位です。一方、図書館蔵書数は2021年に384万冊で44位、図書館館外貸出冊数は2020年度に312万冊で44位でした。都道府県知事選挙投票率は2019年に53.09%で、11都道府県中4位です。",
+  "faq": [
+    {
+      "question": "鳥取県のボランティア年間行動者率は全国で何位？",
+      "answer": "鳥取県のボランティア年間行動者率（10歳以上）は2021年に24.1%で、47都道府県中5位です。2001年は36.5%でした。"
+    },
+    {
+      "question": "鳥取県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "鳥取県のまちづくり活動の年間行動者率（10歳以上）は2021年に13%で、47都道府県中5位です。"
+    },
+    {
+      "question": "鳥取県の図書館蔵書数は全国で何位？",
+      "answer": "鳥取県の図書館蔵書数は2021年に384万冊で、47都道府県中44位です。2005年は234万冊でした。館外貸出冊数は2020年度に312万冊で、44位です。"
+    },
+    {
+      "question": "鳥取県の知事選挙の投票率は何位？",
+      "answer": "鳥取県の都道府県知事選挙投票率は2019年に53.09%で、対象の11都道府県中4位です。2007年は61.46%でした。"
+    }
+  ]
+}

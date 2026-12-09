@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "31000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "鳥取県の要支援・要介護認定者数は2024年度末で3.5万人、介護保険給付費用額は2023年度で598億円で、どちらも47都道府県中47位と最も少ない水準です。給付費用額は2000年度の254億円から598億円になりました。介護職員の平均年収は2023年に331万円で39位、2020年の333万円から小さくなっています。一方、老人ホーム従事者数は65歳以上人口10万人あたり1,799.4人で16位、老人ホーム数は同10万人あたり82.1所で22位です。",
+  "faq": [
+    {
+      "question": "鳥取県の要支援・要介護認定者数は全国で何位？",
+      "answer": "鳥取県の要支援・要介護認定者数は、2024年度末（2025年3月31日）時点で3.5万人です。47都道府県中47位で、全国で最も少なくなっています。"
+    },
+    {
+      "question": "鳥取県の介護保険給付費用額は全国で何位？",
+      "answer": "2023年度の介護保険給付費用額は598億円で、47都道府県中47位と最も少ない額です。2000年度は254億円でした。"
+    },
+    {
+      "question": "鳥取県の介護職員の平均年収は全国で何位？",
+      "answer": "2023年の介護職員の平均年収は331万円で、47都道府県中39位です。2020年は333万円でした。"
+    },
+    {
+      "question": "鳥取県の老人ホームは全国と比べてどのくらいある？",
+      "answer": "2023年の老人ホーム数は65歳以上人口10万人あたり82.1所で22位です。65歳以上人口千人あたりの定員数は36.2人で30位、在所者数は33.4人で27位です。"
+    }
+  ]
+}

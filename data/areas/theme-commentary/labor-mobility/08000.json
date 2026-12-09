@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "茨城県の離職率は2022年に3.3%で、47都道府県中42位と低い側にあります。1977年は2.7%でした。月間平均実労働時間（男性）は2024年に177時間で11位と長い側で、2020年の179時間から数字は下がっています。テレワーク率は2022年に13.4%で15位です。有効求人倍率は2022年度に1.48倍で20位、1975年度は0.81倍でした。",
+  "faq": [
+    {
+      "question": "茨城県の離職率は全国で何位？",
+      "answer": "茨城県の離職率は2022年に3.3%で、47都道府県中42位です。高い順に並べた順位なので、低い側に位置します。1977年は2.7%でした。"
+    },
+    {
+      "question": "茨城県のテレワーク率は全国で何位？",
+      "answer": "茨城県のテレワーク率は2022年に13.4%で、47都道府県中15位です。高い順に並べた順位で、上位3分の1に入る水準です。"
+    },
+    {
+      "question": "茨城県の有効求人倍率は全国で何位？",
+      "answer": "茨城県の有効求人倍率は2022年度に1.48倍で、47都道府県中20位です。1975年度は0.81倍でした。"
+    },
+    {
+      "question": "茨城県の男性の月間平均実労働時間は全国で何位？",
+      "answer": "茨城県の男性の月間平均実労働時間は2024年に177時間で、47都道府県中11位と長い側です。2020年は179時間でした。"
+    }
+  ]
+}

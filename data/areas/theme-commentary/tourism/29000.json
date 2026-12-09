@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "tourism",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "total-overnight-guests",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "room-utilization-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "total-overnight-guests-foreign",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "actual-overnight-guests",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "inbound-visitors-by-destination",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "domestic-travel-consumption-by-destination",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "inbound-travel-consumption-by-destination",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "奈良県の訪日外国人の訪問者数（推計）は2025年（暦年）に371万人で、47都道府県中7位と上位です。訪日外国人旅行者の県内消費額も367億円で19位でした。一方、2024年の延べ宿泊者数（総数）は229万人泊で43位、実宿泊者数は186万人で43位、客室稼働率は60.3%で40位と、宿泊に関する指標は下位にあります。延べ宿泊者数は2009年の111万人泊から229万人泊になりました。",
+  "faq": [
+    {
+      "question": "奈良県の訪日外国人の訪問者数は全国で何位？",
+      "answer": "奈良県の訪日外国人の訪問者数（推計）は2025年（暦年）に371万人で、47都道府県中7位です。最も多い側の上位に入ります。"
+    },
+    {
+      "question": "奈良県の延べ宿泊者数は全国で何位？",
+      "answer": "奈良県の延べ宿泊者数（総数）は2024年に229万人泊で、47都道府県中43位です。2009年は111万人泊でした。"
+    },
+    {
+      "question": "奈良県の客室稼働率は全国で何位？",
+      "answer": "奈良県の客室稼働率は2024年に60.3%で、47都道府県中40位です。2009年は52%でした。"
+    },
+    {
+      "question": "奈良県の旅行者の県内消費額は全国で何位？",
+      "answer": "2025年（暦年）の奈良県内での消費額は、日本人旅行者が1,645億円で35位、訪日外国人旅行者が367億円で19位です。"
+    }
+  ]
+}

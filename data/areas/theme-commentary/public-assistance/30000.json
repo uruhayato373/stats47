@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "public-assistance",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "poverty-support-new-consultation-cases",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "persons-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-assistance-expenses-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "public-assistance-facility-capacity-per-1000",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "和歌山県の生活困窮者支援の新規相談受付件数は2024年度に1,118件で、47都道府県中45位と下位です。一方、生活保護の被保護実人員は2023年度に人口千人あたり16.19人で15位、被保護実世帯数は一般世帯千世帯あたり31.16世帯で14位と、上位寄りです。被保護実人員は1975年度の14.11人から16.19人に、被保護実世帯数は1980年度の24.67世帯から31.16世帯になりました。生活保護費は2022年度に35.5億円で19位です。",
+  "faq": [
+    {
+      "question": "和歌山県の生活保護を受けている人の割合は全国で何位？",
+      "answer": "2023年度の被保護実人員は月平均で人口千人あたり16.19人で、47都道府県中15位です。1975年度は14.11人でした。"
+    },
+    {
+      "question": "和歌山県の生活保護の被保護世帯数は全国で何位？",
+      "answer": "2023年度の被保護実世帯数は月平均で一般世帯千世帯あたり31.16世帯で、47都道府県中14位です。1980年度は24.67世帯でした。"
+    },
+    {
+      "question": "和歌山県の生活困窮者支援の相談件数は全国で何位？",
+      "answer": "2024年度の生活困窮者支援の新規相談受付件数は1,118件で、47都道府県中45位です。全国では少ない側に位置します。"
+    },
+    {
+      "question": "和歌山県の生活保護費はいくらで、全国で何位？",
+      "answer": "県財政の生活保護費は2022年度に35.5億円で、47都道府県中19位です。1975年度は28.9億円でした。"
+    }
+  ]
+}

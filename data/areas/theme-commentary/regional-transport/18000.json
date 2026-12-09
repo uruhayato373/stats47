@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-transport",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "car-ownership-multi-person-households-per-1000",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commute-by-train",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "household-survey-transport-communication-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gasoline-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "automobile-related-group-consumption-expenditure",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "福井県は、二人以上世帯千世帯当たりの自動車所有数量が2014年に2,101台で、47都道府県中2位と全国でも最も多い水準にあります。1979年は880台でした。自動車等関係費(県庁所在市・二人以上世帯の年間値)も2025年に46.7万円で6位です。一方、2020年の乗合バス通勤・通学者数は3,123人で41位、鉄道・電車通勤・通学者数は8,519人で39位と下位です。乗合バスは2010年の3,873人から減っています。",
+  "faq": [
+    {
+      "question": "福井県の自動車所有数量は全国で何位？",
+      "answer": "二人以上世帯千世帯当たりの自動車所有数量は、2014年に2,101台で47都道府県中2位です。1979年は880台でした。"
+    },
+    {
+      "question": "福井県の自動車等関係費は全国で何位？",
+      "answer": "県庁所在市・二人以上世帯の年間の自動車等関係費は、2025年に46.7万円で47都道府県中6位です。2000年は22.8万円でした。"
+    },
+    {
+      "question": "福井県のバスや鉄道で通勤・通学する人は全国で何位？",
+      "answer": "2020年の乗合バス通勤・通学者数は3,123人で47都道府県中41位、鉄道・電車通勤・通学者数は8,519人で39位です。2010年は乗合バスが3,873人、鉄道・電車が8,853人でした。"
+    },
+    {
+      "question": "福井県のガソリン消費量は全国で何位？",
+      "answer": "県庁所在市・二人以上世帯の年間のガソリン消費量は、2025年に532.19lで47都道府県中17位です。2007年は668.95lでした。"
+    }
+  ]
+}

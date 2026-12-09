@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "静岡県の食卓と家計では、米の支出額が2025年に4.7万円で47都道府県中8位と上位です。外食の支出額は19.9万円で14位、消費支出総額は373万円で19位でした。一方、牛肉の購入量は3,700gで38位と下位です。エンゲル係数は29.4%で31位で、2007年の25.1%から2025年には29.4%になりました。",
+  "faq": [
+    {
+      "question": "静岡県の米の支出額は全国で何位？",
+      "answer": "静岡県の米の支出額は2025年に4.7万円で、47都道府県中8位です。2000年は5.1万円でした。"
+    },
+    {
+      "question": "静岡県の外食の支出額は全国で何位？",
+      "answer": "静岡県の外食の支出額は2025年に19.9万円で、47都道府県中14位です。2000年の17.8万円から、2025年には19.9万円になっています。"
+    },
+    {
+      "question": "静岡県のエンゲル係数は全国で何位？",
+      "answer": "静岡県のエンゲル係数は2025年に29.4%で、47都道府県中31位です。2007年は25.1%でした。"
+    },
+    {
+      "question": "静岡県の牛肉の購入量は全国で何位？",
+      "answer": "静岡県の牛肉の購入量は2025年に3,700gで、47都道府県中38位と下位です。2007年は4,916gでした。"
+    }
+  ]
+}

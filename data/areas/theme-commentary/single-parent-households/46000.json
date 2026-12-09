@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "鹿児島県の母子世帯数は2020年に1.3万世帯で、47都道府県中14位でした。父子世帯数も1,473世帯で14位です。生活保護を受ける母子世帯数は2023年度の年度平均で960世帯で15位、児童扶養手当受給者数は2023年度末で1.5万人で16位でした。母子世帯の母の就業割合は89.1%で28位です。母子世帯数は1980年の8,621世帯から2020年の1.3万世帯へ、父子世帯数は1980年の1,539世帯から2020年の1,473世帯へと推移しています。",
+  "faq": [
+    {
+      "question": "鹿児島県の母子世帯数は全国で何位？",
+      "answer": "鹿児島県の母子世帯数は2020年に1.3万世帯で、47都道府県中14位でした。1980年は8,621世帯でした。父子世帯数も1,473世帯で14位です。"
+    },
+    {
+      "question": "鹿児島県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "鹿児島県の母子世帯の母の就業割合は2020年に89.1%で、47都道府県中28位です。労働状態不詳を除いた割合です。父子世帯の父は94%で30位でした。"
+    },
+    {
+      "question": "鹿児島県で生活保護を受ける母子世帯は何世帯？",
+      "answer": "鹿児島県で生活保護を受ける母子世帯数は、2023年度の年度平均で960世帯でした。47都道府県中15位です。1975年度は1,752世帯でした。"
+    },
+    {
+      "question": "鹿児島県の児童扶養手当受給者数は全国で何位？",
+      "answer": "鹿児島県の児童扶養手当受給者数は、2023年度末で1.5万人で、47都道府県中16位でした。1975年度は6,527人でした。"
+    }
+  ]
+}

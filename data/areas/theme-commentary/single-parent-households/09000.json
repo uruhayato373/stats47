@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "09000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "栃木県の父子世帯の父の就業割合は2020年で94.6%で、47都道府県中17位です。父子世帯数は1,305世帯で16位、1980年の1,233世帯から並べると増えています。母子世帯数は9,177世帯で22位で、1980年は6,191世帯でした。児童扶養手当の受給者数は2023年度末に1.1万人で23位、1975年度の3,510人と比べて多くなっています。母子世帯の母の就業割合は88.8%で31位です。",
+  "faq": [
+    {
+      "question": "栃木県の父子世帯数は全国で何位？",
+      "answer": "栃木県の父子世帯数は2020年で1,305世帯で、47都道府県中16位です。1980年は1,233世帯でした。"
+    },
+    {
+      "question": "栃木県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "栃木県の母子世帯の母の就業割合は2020年で88.8%で、47都道府県中31位です。労働状態不詳を除いた割合です。"
+    },
+    {
+      "question": "栃木県の母子世帯数はどのくらい？",
+      "answer": "栃木県の母子世帯数は2020年で9,177世帯で、47都道府県中22位です。1980年の6,191世帯と比べて多くなっています。"
+    },
+    {
+      "question": "栃木県の児童扶養手当の受給者数は全国で何位？",
+      "answer": "栃木県の児童扶養手当の受給者数は2023年度末で1.1万人で、47都道府県中23位です。1975年度は3,510人でした。"
+    }
+  ]
+}

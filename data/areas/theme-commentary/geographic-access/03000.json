@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "岩手県の道の駅数は2026年で39か所あり、47都道府県中5位で、最も目立つ上位の指標です。一方、他市区町村への通勤者比率は2020年で22.9%、47都道府県中37位です。1975年は10.1%でした。鉄道駅数は2024年で184駅の19位、自家用車通勤・通学者数は2020年で42.2万人の25位です。自家用車の利用者は2010年の41.1万人から2020年に42.2万人となりました。",
+  "faq": [
+    {
+      "question": "岩手県の道の駅数は全国で何位？",
+      "answer": "岩手県の道の駅数は2026年で39か所で、47都道府県中5位です。最も多い側に近く、今回の指標の中では最も順位が高いものです。"
+    },
+    {
+      "question": "岩手県の鉄道駅数は全国で何位？",
+      "answer": "岩手県の鉄道駅数は2024年で184駅で、47都道府県中19位です。"
+    },
+    {
+      "question": "岩手県の自家用車通勤・通学者数はどう変わった？",
+      "answer": "岩手県の自家用車通勤・通学者数は、2010年は41.1万人で、2020年は42.2万人です。2020年の順位は47都道府県中25位です。"
+    },
+    {
+      "question": "岩手県の乗合バス通勤・通学者数は何人？",
+      "answer": "岩手県の乗合バス通勤・通学者数は2020年で1.3万人で、47都道府県中22位です。2010年は1.5万人でした。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "land-property-market",
+  "areaCode": "04000",
+  "basedOn": [
+    {
+      "rankingKey": "residential-land-transaction-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-transaction-sample-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-official-land-median-price",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "residential-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "private-rental-housing-rent-per-3-3m2",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "宮城県の民営家賃（3.3㎡あたり月額）は2024年に5,267円で、全国47都道府県中7位（最も高い方から数えて）です。1975年は1,720円でした。住宅地の取引単価中央値（100〜300㎡未満）は2025年中に80,000円/m²で10位、住宅地地価変動率は2024年に1.4%で9位です。1976年は0.4%でした。工業地の標準価格変動率は2024年に3.5%で14位です。一方、住民1人あたりの固定資産税は2022年度に6.8万円で27位となっています。",
+  "faq": [
+    {
+      "question": "宮城県の住宅地の取引単価は全国で何位？",
+      "answer": "宮城県の住宅地の取引単価中央値（100〜300㎡未満）は2025年中に80,000円/m²で、47都道府県中10位です。順位は大きい方から数えたものです。"
+    },
+    {
+      "question": "宮城県の住宅地の地価変動率は全国で何位？",
+      "answer": "宮城県の住宅地地価変動率は2024年に1.4%で、47都道府県中9位です。最初の年の1976年は0.4%でした。"
+    },
+    {
+      "question": "宮城県の民営家賃は全国で何位？",
+      "answer": "宮城県の民営家賃（3.3㎡あたり月額）は2024年に5,267円で、47都道府県中7位です。1975年は1,720円でした。"
+    },
+    {
+      "question": "宮城県の住民1人あたり固定資産税はいくら？",
+      "answer": "宮城県の住民1人あたり固定資産税は2022年度に6.8万円で、47都道府県中27位です。2010年度は6万円でした。"
+    }
+  ]
+}

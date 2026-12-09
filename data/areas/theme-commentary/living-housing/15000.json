@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "新潟県の持ち家率は2023年に74%で、47都道府県中4位と最も高い側に入ります。1978年は80.5%でした。持ち家の1住宅当たり延べ面積も155.7m²で4位です(1978年は139.4m²)。一方、2020年の単独世帯割合は30.85%で40位と低い側にあり、1980年の10.04%から数値が上がっています。空き家率は2023年に15.3%で28位です。2020年の世帯数は86.5万世帯で15位でした。",
+  "faq": [
+    {
+      "question": "新潟県の持ち家率は全国で何位?",
+      "answer": "2023年の新潟県の持ち家率は74%で、47都道府県中4位です。順位は最も高い側に入ります。1978年は80.5%でした。"
+    },
+    {
+      "question": "新潟県の持ち家の広さは全国で何位?",
+      "answer": "2023年の新潟県の持ち家は1住宅当たり延べ面積が155.7m²で、47都道府県中4位です。1978年は139.4m²でした。借家は48.3m²で29位です。"
+    },
+    {
+      "question": "新潟県の空き家率は全国で何位?",
+      "answer": "2023年の新潟県の空き家率は15.3%で、47都道府県中28位です。1978年は5.1%でした。"
+    },
+    {
+      "question": "新潟県の単独世帯割合は全国で何位?",
+      "answer": "2020年の新潟県の単独世帯割合は30.85%で、47都道府県中40位です。1980年は10.04%でした。核家族世帯率は53.29%で35位です。"
+    }
+  ]
+}

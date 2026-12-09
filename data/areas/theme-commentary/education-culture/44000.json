@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "education-culture",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "library-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "elementary-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "high-school-count-per-100km2-habitable",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-students-per-teacher",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "大分県の教育・文化では、公民館数が人口100万人当たり217.2館(2021年)で47都道府県中15位、演芸・演劇・舞踊鑑賞の行動者率(10歳以上)が5.4%で16位と、上位に位置します。一方、高等学校数は可住地100km²当たり3.01校(2024年度)で33位です。図書館数は人口100万人当たり29.6館(2021年)で28位、1975年は7.6館でした。県内大学入学割合は同県出身入学者中26.9%(2024年度)で28位で、1980年度の16.6%から数字が上がっています。",
+  "faq": [
+    {
+      "question": "大分県の公民館数は全国で何位？",
+      "answer": "大分県の公民館数は人口100万人当たり217.2館(2021年)で、47都道府県中15位です。1975年は209.2館でした。"
+    },
+    {
+      "question": "大分県の高等学校数は全国で何位？",
+      "answer": "大分県の高等学校数は可住地100km²当たり3.01校(2024年度)で、47都道府県中33位です。1975年度は4.02校でした。"
+    },
+    {
+      "question": "大分県の図書館数は全国で何位？",
+      "answer": "大分県の図書館数は人口100万人当たり29.6館(2021年)で、47都道府県中28位です。1975年は7.6館でした。"
+    },
+    {
+      "question": "大分県の県内大学入学割合は全国で何位？",
+      "answer": "大分県の県内大学入学割合は、同県出身の入学者中26.9%(2024年度)で、47都道府県中28位です。1980年度は16.6%でした。"
+    }
+  ]
+}

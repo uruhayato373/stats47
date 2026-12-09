@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "16000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "富山県で最も目立つのは、女性有業者の仕事時間が2021年に307分で47都道府県中6位（上位）であることです。男性有業者の仕事時間は397分で16位、男性の睡眠時間は482分で15位でした。一方、男性有業者の趣味・娯楽時間は42分で37位、女性の家事時間は148分で34位と、順位は下位寄りです。女性の仕事時間は1981年の359分から307分に、女性の家事時間は1991年の168分から148分になっています。",
+  "faq": [
+    {
+      "question": "富山県の女性有業者の仕事時間は全国で何位？",
+      "answer": "2021年の富山県の女性有業者の仕事時間は307分で、47都道府県中6位です。1981年は359分でした。男性有業者は397分で16位です。"
+    },
+    {
+      "question": "富山県の睡眠時間は全国で何位？",
+      "answer": "2021年の富山県の男性の睡眠時間は482分で47都道府県中15位、女性は465分で31位です。1986年は男性が483分、女性が461分でした。"
+    },
+    {
+      "question": "富山県の家事時間は全国で何位？",
+      "answer": "2021年の富山県の女性の家事時間は148分で47都道府県中34位、男性は24分で33位です。1991年は女性が168分、男性が10分でした。"
+    },
+    {
+      "question": "富山県の有業者の趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の富山県の趣味・娯楽時間は、男性有業者が42分で47都道府県中37位、女性有業者が27分で28位です。1981年は男性29分、女性15分でした。"
+    }
+  ]
+}

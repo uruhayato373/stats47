@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "愛媛県の職業別年収で目立つのは、ソフトウェア作成者の563万円(2023年)で、47都道府県中9位です。大学准教授も851万円で9位でした。一方、小中学校教員は316万円で44都道府県中44位と最も低く、看護師と介護職員はそれぞれ471万円、334万円で、いずれも36位です。医師は2020年の1,801万円から2023年は1,479万円となり、順位は21位でした。",
+  "faq": [
+    {
+      "question": "愛媛県のソフトウェア作成者の年収は全国で何位？",
+      "answer": "愛媛県のソフトウェア作成者の年収は2023年で563万円で、47都道府県中9位です。2020年は501万円でした。"
+    },
+    {
+      "question": "愛媛県の小中学校教員の年収は全国で何位？",
+      "answer": "愛媛県の小中学校教員の年収は2023年で316万円です。順位は44都道府県中44位で、最も低い結果でした。"
+    },
+    {
+      "question": "愛媛県の看護師の年収は全国で何位？",
+      "answer": "愛媛県の看護師の年収は2023年で471万円で、47都道府県中36位です。2020年は444万円でした。"
+    },
+    {
+      "question": "愛媛県の医師の年収は何万円で、全国で何位？",
+      "answer": "愛媛県の医師の年収は2023年で1,479万円で、47都道府県中21位です。2020年は1,801万円でした。"
+    }
+  ]
+}

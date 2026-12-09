@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "real-income",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "actual-income-worker-households-per-month",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "household-survey-consumption-expenditure",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "広島県の可処分所得は2025年に61.1万円で、47都道府県中4位と上位です。勤労者世帯の1世帯当たり月額の実収入も2025年は75.7万円で4位でした。一方、2019年の等価可処分所得ジニ係数（総世帯）は0.25で、47都道府県中47位と最も低い水準です。実質可処分所得は2024年に53万円で21位、平均貯蓄率は2024年に35.8%で24位と中位でした。可処分所得は1975年の21.5万円から2025年の61.1万円になっています。",
+  "faq": [
+    {
+      "question": "広島県の可処分所得は全国で何位？",
+      "answer": "広島県の可処分所得は2025年に61.1万円で、47都道府県中4位です。1975年は21.5万円でした。実収入（勤労者世帯・1世帯当たり月額）も2025年は75.7万円で4位です。"
+    },
+    {
+      "question": "広島県の実質可処分所得は全国で何位？",
+      "answer": "広島県の実質可処分所得は2024年に53万円で、47都道府県中21位です。2013年は43.1万円でした。家賃差引後の参考月額は2024年に51.1万円で25位です。"
+    },
+    {
+      "question": "広島県の所得格差（ジニ係数）は全国で何位？",
+      "answer": "広島県の等価可処分所得ジニ係数（総世帯）は2019年に0.25で、47都道府県中47位と最も低い水準です。等価金融資産残高ジニ係数（総世帯）は0.62で42位でした。"
+    },
+    {
+      "question": "広島県の平均貯蓄率と消費支出は全国で何位？",
+      "answer": "広島県の平均貯蓄率は2024年に35.8%で、47都道府県中24位です。1975年は19.1%でした。消費支出（全費目）は2024年に29.9万円で20位です。"
+    }
+  ]
+}

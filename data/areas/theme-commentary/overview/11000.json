@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "11000",
+  "basedOn": [
+    {
+      "rankingKey": "consumption-expenditure-multi-person-households-per-month",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "education-expenditure-ratio-multi-person-households",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "annual-sunshine-duration",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "average-age-of-first-marriage-wife",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "museum-count-per-million",
+      "yearCode": "2021年"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022年度"
+    },
+    {
+      "rankingKey": "cleaning-shop-count-per-100k",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "transport-communication-expenditure-ratio-multi-person-households",
+      "yearCode": "2024年"
+    }
+  ],
+  "summary": "埼玉県は、2024年の二人以上世帯の1か月の消費支出が1世帯当たり35.8万円で、47都道府県中1位、最も高い水準です。複数人世帯の教育費割合も6%で1位でした。一方、2021年の人口100万人当たりの博物館数は3.5館、2022年度の1人当たり最終エネルギー消費量は63.32GJで、どちらも47都道府県中47位、最も少ない水準です。2023年度の人口10万人当たりクリーニング業数は41.7所で、47都道府県中45位と少ない側に位置します。日照時間は2024年に2,278.1時間で3位でした。",
+  "faq": [
+    {
+      "question": "埼玉県の二人以上世帯の消費支出は全国で何位？",
+      "answer": "2024年の埼玉県の二人以上世帯の1か月の消費支出は1世帯当たり35.8万円で、47都道府県中1位です。最も高い水準にあります。"
+    },
+    {
+      "question": "埼玉県の博物館数は全国で何位？",
+      "answer": "2021年の埼玉県の博物館数は人口100万人当たり3.5館で、47都道府県中47位です。全国で最も少ない水準です。"
+    },
+    {
+      "question": "埼玉県の日照時間は全国で何位？",
+      "answer": "2024年の埼玉県の日照時間は2,278.1時間で、47都道府県中3位です。全国でも上位に入っています。"
+    },
+    {
+      "question": "埼玉県のクリーニング業数は全国で何位？",
+      "answer": "2023年度の埼玉県のクリーニング業数は人口10万人当たり41.7所で、47都道府県中45位です。全国で少ない側に位置します。"
+    }
+  ]
+}

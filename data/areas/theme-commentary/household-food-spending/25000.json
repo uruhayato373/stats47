@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "滋賀県は、牛肉の購入量が2025年に7,542gで47都道府県中7位、菓子類の支出額が11.9万円で8位と上位にあります。パンの購入量は42,210gで10位、消費支出総額は398万円で10位です。一方、エンゲル係数は29%で38位と低い側にあります。菓子類の支出額は2000年の8.6万円から2025年の11.9万円になり、牛肉の購入量は2007年の10,002gから7,542gになりました。",
+  "faq": [
+    {
+      "question": "滋賀県の牛肉の購入量は全国で何位？",
+      "answer": "滋賀県の牛肉の購入量は2025年に7,542gで、47都道府県中7位です。2007年は10,002gで、2025年の値はそれより少なくなっています。"
+    },
+    {
+      "question": "滋賀県の菓子類の支出額は全国で何位？",
+      "answer": "滋賀県の菓子類の支出額は2025年に11.9万円で、47都道府県中8位です。2000年は8.6万円でした。"
+    },
+    {
+      "question": "滋賀県のエンゲル係数は全国で何位？",
+      "answer": "滋賀県のエンゲル係数は2025年に29%で、47都道府県中38位です。順位は低い側にあたります。2007年は25.9%でした。"
+    },
+    {
+      "question": "滋賀県の食料費は全国で何位？",
+      "answer": "滋賀県の食料費は2025年に115万円で、47都道府県中14位です。2000年は104万円でした。"
+    }
+  ]
+}

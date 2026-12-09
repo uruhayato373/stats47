@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "06000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "山形県では、看護師の年収が2023年に539万円で47都道府県中5位と高く、医師も1,644万円で7位です。小中学校教員は719万円で44都道府県中7位でした。一方、保育士は310万円で47位と最も低く、ソフトウェア作成者も439万円で42位にとどまります。介護職員は355万円で27位、大学教授は997万円で19位です。2020年と比べると、看護師は460万円から539万円、医師は1,388万円から1,644万円になりました。",
+  "faq": [
+    {
+      "question": "山形県の看護師の年収は全国で何位？",
+      "answer": "山形県の看護師の年収は2023年に539万円で、47都道府県中5位です。2020年は460万円でした。"
+    },
+    {
+      "question": "山形県の保育士の年収は全国で何位？",
+      "answer": "山形県の保育士の年収は2023年に310万円で、47都道府県中47位と最も低くなっています。2020年は316万円でした。"
+    },
+    {
+      "question": "山形県の医師の年収は全国で何位？",
+      "answer": "山形県の医師の年収は2023年に1,644万円で、47都道府県中7位です。2020年は1,388万円でした。"
+    },
+    {
+      "question": "山形県の小中学校教員の年収は全国で何位？",
+      "answer": "山形県の小中学校教員の年収は2023年に719万円で、44都道府県中7位です。2020年は732万円でした。"
+    }
+  ]
+}

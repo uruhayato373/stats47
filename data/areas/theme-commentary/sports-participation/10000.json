@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "sports-participation",
+  "areaCode": "10000",
+  "basedOn": [
+    {
+      "rankingKey": "sports-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "community-sports-facility-count-per-million",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-gymnasium-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-male",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "elementary5-fitness-score-female",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "群馬県のスポーツ年間行動者率（10歳以上）は2021年で67%、47都道府県中7位で、上位にあります。1996年は77%でした。男性の歩数（20〜64歳・年齢調整）も2024年10〜11月調査で1日9,151歩、7位です。社会体育施設数は人口100万人当たり609.2施設で17位、1978年の164.5施設から2021年にかけて増えています。一方、女性の歩数は1日7,038歩で20位、小学5年男子の体力合計点は53.13点で22位と、中位です。",
+  "faq": [
+    {
+      "question": "群馬県のスポーツ年間行動者率は全国で何位？",
+      "answer": "2021年の群馬県のスポーツ年間行動者率（10歳以上）は67%で、47都道府県中7位です。最も高い側の上位にあたります。1996年は77%でした。"
+    },
+    {
+      "question": "群馬県の社会体育施設数は全国で何位？",
+      "answer": "2021年の群馬県の社会体育施設数は人口100万人当たり609.2施設で、47都道府県中17位です。1978年は164.5施設でした。"
+    },
+    {
+      "question": "群馬県の歩数は全国で何位？",
+      "answer": "2024年10〜11月調査の20〜64歳（年齢調整）で、男性は1日9,151歩で7位、女性は1日7,038歩で20位です。いずれも47都道府県中の順位です。"
+    },
+    {
+      "question": "群馬県の小学5年生の体力は全国で何位？",
+      "answer": "2025年度の体力合計点は、小学5年男子が53.13点で47都道府県中22位、小学5年女子が54.75点で15位です。"
+    }
+  ]
+}

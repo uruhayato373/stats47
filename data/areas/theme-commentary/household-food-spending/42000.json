@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "42000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "長崎県のエンゲル係数は2025年に33.6%で、47都道府県中1位、つまり最も高い水準です。2007年の25.8%からも上がっています。米の支出額は4.9万円で4位と上位ですが、外食の支出額は14.3万円で46位、消費支出総額は322万円で46位と下位です。外食の支出額は2000年の14.9万円から、消費支出総額は2000年の333万円から、それぞれ下がっています。食料費は108万円で28位です。",
+  "faq": [
+    {
+      "question": "長崎県のエンゲル係数は全国で何位？",
+      "answer": "長崎県のエンゲル係数は2025年に33.6%で、47都道府県中1位、最も高い水準です。2007年は25.8%でした。"
+    },
+    {
+      "question": "長崎県の外食の支出額は全国で何位？",
+      "answer": "長崎県の外食の支出額は2025年に14.3万円で、47都道府県中46位、全国でも最も少ない部類です。2000年は14.9万円でした。"
+    },
+    {
+      "question": "長崎県の米の支出額は全国で何位？",
+      "answer": "長崎県の米の支出額は2025年に4.9万円で、47都道府県中4位と上位です。2000年は4.6万円でした。"
+    },
+    {
+      "question": "長崎県の消費支出総額は全国で何位？",
+      "answer": "長崎県の消費支出総額は2025年に322万円で、47都道府県中46位、全国でも最も少ない部類です。2000年は333万円でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "香川県の農業産出額は2024年で994億円で、47都道府県中34位です。1975年の1,166億円と比べると、最新の値は低くなっています。農業就業者1人当たりの農業産出額は2018年に269万円で40位、耕地面積は2024年度に28,100haで40位と、いずれも下位です。一方、2025年の年間生乳生産量は39,488tで25位、乳用牛飼養頭数は4,980頭で27位と、中位に位置します。",
+  "faq": [
+    {
+      "question": "香川県の農業産出額は全国で何位？",
+      "answer": "香川県の農業産出額は2024年で994億円で、47都道府県中34位です。1975年は1,166億円で、最新の値はそれより低くなっています。"
+    },
+    {
+      "question": "香川県の耕地面積は全国で何位？",
+      "answer": "香川県の耕地面積は2024年度に28,100haで、47都道府県中40位です。1975年度は47,300haで、最新の値はそれより小さくなっています。"
+    },
+    {
+      "question": "香川県の年間生乳生産量は全国で何位？",
+      "answer": "香川県の2025年（確報）の年間生乳生産量は39,488tで、47都道府県中25位です。乳用牛飼養頭数は4,980頭で27位となっています。"
+    },
+    {
+      "question": "香川県の農家数は全国で何位？",
+      "answer": "香川県の農家数は2019年で29,222戸で、47都道府県中28位です。1975年は74,210戸で、最新の値はそれより少なくなっています。"
+    }
+  ]
+}

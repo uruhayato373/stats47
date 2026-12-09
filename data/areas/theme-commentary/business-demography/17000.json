@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "17000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "石川県の2024年度の廃業率（雇用保険適用事業所）は3.6%で、47都道府県中22位です。開業率は3.1%で29位でした。2022年度は開業率が3.2%、廃業率が3%で、開業率は少し下がり、廃業率は上がっています。年度内の消滅事業所数は2024年度に813所で30位、新規成立事業所数は688所で33位です。2022年度は新規成立が714所、消滅が687所でした。2021年の会社・個人経営の企業総数は3.7万企業等で28位です。",
+  "faq": [
+    {
+      "question": "石川県の開業率は全国で何位？",
+      "answer": "石川県の2024年度の開業率（雇用保険適用事業所）は3.1%で、47都道府県中29位です。2022年度は3.2%でした。"
+    },
+    {
+      "question": "石川県の廃業率は全国で何位？",
+      "answer": "石川県の2024年度の廃業率（雇用保険適用事業所）は3.6%で、47都道府県中22位です。2022年度は3%で、最新の値のほうが高くなっています。"
+    },
+    {
+      "question": "石川県の新規成立事業所数と消滅事業所数は何所？",
+      "answer": "2024年度の年度内の新規成立事業所数は688所で33位、消滅事業所数は813所で30位です。2022年度は新規成立が714所、消滅が687所でした。"
+    },
+    {
+      "question": "石川県の企業総数は全国で何位？",
+      "answer": "2021年の石川県の会社・個人経営の企業総数は3.7万企業等で、47都道府県中28位です。従業者総数は38.7万人で26位です。"
+    }
+  ]
+}

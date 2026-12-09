@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "14000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "神奈川県の父子世帯数は2020年に5,159世帯で、47都道府県中2位の多さです。母子世帯数は3.8万世帯で3位、生活保護を受ける母子世帯数は2023年度に5,328世帯で4位、児童扶養手当受給者数は2023年度末に4.1万人で5位と、いずれも上位です。一方、母子世帯の母の就業割合は2020年に86.7%で41位と低い順位にあります。父子世帯の父の就業割合は94.3%で22位です。",
+  "faq": [
+    {
+      "question": "神奈川県の母子世帯数は全国で何位？",
+      "answer": "神奈川県の母子世帯数は2020年に3.8万世帯で、47都道府県中3位の多さです。1980年は2.3万世帯でした。"
+    },
+    {
+      "question": "神奈川県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "神奈川県の母子世帯の母の就業割合（労働状態不詳を除く）は2020年に86.7%で、47都道府県中41位です。父子世帯の父の就業割合は94.3%で22位でした。"
+    },
+    {
+      "question": "神奈川県の児童扶養手当の受給者数は全国で何位？",
+      "answer": "神奈川県の児童扶養手当受給者数は2023年度末に4.1万人で、47都道府県中5位の多さです。1975年度は8,690人でした。"
+    },
+    {
+      "question": "神奈川県の生活保護を受ける母子世帯数は全国で何位？",
+      "answer": "神奈川県で生活保護を受ける母子世帯数は2023年度（年度平均）に5,328世帯で、47都道府県中4位の多さです。1975年度は3,237世帯でした。"
+    }
+  ]
+}

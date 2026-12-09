@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "香川県の金融資産残高（二人以上世帯1世帯当たり）は2019年に1,525万円で、47都道府県中12位と上位です。一方、金融負債残高（二人以上世帯）は394万円で40位と少ない側にあります。有価証券の現在高（県庁所在市）は2025年に243万円で37位、2002年の419万円から減っています。貯蓄現在高（県庁所在市）は2025年に1,844万円で25位で、2002年は2,390万円でした。",
+  "faq": [
+    {
+      "question": "香川県の金融資産残高は全国で何位？",
+      "answer": "二人以上世帯1世帯当たりの金融資産残高（貯蓄現在高）は、2019年に1,525万円で、47都道府県中12位です。全国の中で上位に入っています。"
+    },
+    {
+      "question": "香川県の金融負債残高は全国で何位？",
+      "answer": "二人以上世帯の金融負債残高は、2019年に394万円で、47都道府県中40位です。負債の額は全国の中で少ない側に位置しています。"
+    },
+    {
+      "question": "香川県の貯蓄現在高は以前と比べてどう変わった？",
+      "answer": "県庁所在市の貯蓄現在高は、2002年の2,390万円に対し、2025年は1,844万円で、47都道府県中25位です。"
+    },
+    {
+      "question": "香川県の平均貯蓄率は全国で何位？",
+      "answer": "勤労者世帯の平均貯蓄率は、2024年に36.1%で、47都道府県中23位です。1975年は19.6%でした。"
+    }
+  ]
+}

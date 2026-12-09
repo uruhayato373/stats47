@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "33000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "岡山県で最も目立つのは米の支出額で、2025年は3.2万円と47都道府県中46位、全国で最も低い水準に近い順位です。2000年は3.1万円でした。一方、パンの購入量は2025年に41,560gで13位、牛肉の購入量は6,305gで17位と中位より上にあります。エンゲル係数は2025年に30.4%で16位、食料費は111万円で21位です。2007年のエンゲル係数は23.7%でした。",
+  "faq": [
+    {
+      "question": "岡山県の米の支出額は全国で何位？",
+      "answer": "岡山県の米の支出額は2025年に3.2万円で、47都道府県中46位です。全国で最も少ない部類に入ります。2000年は3.1万円でした。"
+    },
+    {
+      "question": "岡山県のエンゲル係数は全国で何位？",
+      "answer": "岡山県のエンゲル係数は2025年に30.4%で、47都道府県中16位です。2007年は23.7%でした。"
+    },
+    {
+      "question": "岡山県のパンの購入量は全国で何位？",
+      "answer": "岡山県のパンの購入量は2025年に41,560gで、47都道府県中13位です。2007年は41,303gでした。"
+    },
+    {
+      "question": "岡山県の食料費は全国で何位？",
+      "answer": "岡山県の食料費は2025年に111万円で、47都道府県中21位です。2000年は91.2万円でした。外食の支出額は2025年に18.6万円で24位です。"
+    }
+  ]
+}

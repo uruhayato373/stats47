@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "32000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "voter-turnout-governor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "島根県はボランティア年間行動者率（10歳以上）が2021年に25.6%で、47都道府県中1位、最も高い水準です。2001年は36.8%でした。都道府県知事選挙投票率は2019年に62.04%で11都道府県中1位、都道府県議会議員選挙投票率も2019年に61.09%で41都道府県中1位です。まちづくり活動の年間行動者率（10歳以上）は2021年に13.3%で4位です。一方、図書館蔵書数は2021年に366万冊で46位、図書館登録者数は2020年度に16万人で44位と、図書館関連は下位にあります。",
+  "faq": [
+    {
+      "question": "島根県のボランティア年間行動者率は全国で何位？",
+      "answer": "島根県のボランティア年間行動者率（10歳以上）は2021年に25.6%で、47都道府県中1位です。最初の年である2001年は36.8%でした。"
+    },
+    {
+      "question": "島根県の選挙の投票率は全国で何位？",
+      "answer": "2019年の都道府県知事選挙投票率は62.04%で11都道府県中1位です。都道府県議会議員選挙投票率は61.09%で41都道府県中1位です。2007年は知事選挙が65.86%、県議会議員選挙が68.66%でした。"
+    },
+    {
+      "question": "島根県のまちづくり活動の行動者率は全国で何位？",
+      "answer": "島根県のまちづくり活動の年間行動者率（10歳以上）は2021年に13.3%で、47都道府県中4位です。"
+    },
+    {
+      "question": "島根県の図書館の蔵書数や貸出冊数は全国で何位？",
+      "answer": "図書館蔵書数は2021年に366万冊で47都道府県中46位です。図書館館外貸出冊数は2020年度に297万冊で45位、図書館登録者数は2020年度に16万人で44位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "大分県は、預貯金が金融資産に占める割合が67.8%（2019年）で47都道府県中7位と高く、県庁所在市の負債現在高も829万円（2025年）で8位です。住宅・土地のための負債は743万円で10位です。一方、貯蓄現在高は1,471万円で40位、勤労者世帯の平均貯蓄率は31.8%（2024年）で37位と、貯蓄面は下位にあります。貯蓄現在高は2002年の1,376万円から2025年の1,471万円になりました。",
+  "faq": [
+    {
+      "question": "大分県の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は2025年に1,471万円で、47都道府県中40位です。2002年は1,376万円でした。"
+    },
+    {
+      "question": "大分県の負債現在高は全国で何位？",
+      "answer": "県庁所在市の負債現在高は2025年に829万円で、47都道府県中8位と高い水準です。2002年は565万円でした。住宅・土地のための負債は743万円で10位です。"
+    },
+    {
+      "question": "大分県の預貯金が金融資産に占める割合は全国で何位？",
+      "answer": "2019年の預貯金が金融資産に占める割合は67.8%で、47都道府県中7位です。全国でも預貯金の割合が高い県の一つです。"
+    },
+    {
+      "question": "大分県の平均貯蓄率は全国で何位？",
+      "answer": "勤労者世帯の平均貯蓄率は2024年に31.8%で、47都道府県中37位です。1975年は14.4%でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "regional-energy",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "final-energy-consumption",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "solar-panel-housing-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "沖縄県の産業部門の最終エネルギー消費量は2023年度（暫定値）で9,988.72TJで、47都道府県中47位と最も少ない水準です。1人当たり最終エネルギー消費量も2022年度は65.8GJで45位と低く、2007年度の68.1GJから下がっています。太陽光発電機のある住宅率は2023年に3.1%で40位です。一方、業務他部門の最終エネルギー消費量は2023年度（暫定値）で25,588.22TJと、18位に入っています。",
+  "faq": [
+    {
+      "question": "沖縄県の産業部門のエネルギー消費量は全国で何位？",
+      "answer": "沖縄県の産業部門の最終エネルギー消費量は2023年度（暫定値）で9,988.72TJです。47都道府県中47位で、全国で最も少なくなっています。"
+    },
+    {
+      "question": "沖縄県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "沖縄県の1人当たり最終エネルギー消費量は2022年度で65.8GJ、47都道府県中45位です。2007年度は68.1GJでした。"
+    },
+    {
+      "question": "沖縄県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "沖縄県の太陽光発電機のある住宅率は2023年で3.1%です。47都道府県中40位となっています。"
+    },
+    {
+      "question": "沖縄県の電力需要量は全国で何位？",
+      "answer": "沖縄県の電力需要量は2023年度で7,719,834MWhで、47都道府県中35位です。2016年度は7,898,447MWhでした。"
+    }
+  ]
+}

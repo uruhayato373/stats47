@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "秋田県は、知的障害者援護施設の整備状況が全国で下位にあります。2011年の施設数は人口100万人あたり3.7所で、47都道府県中46位です。定員数は人口10万人あたり14.9人、在所者数は14.4人で、どちらも46位です。1975年は施設数が8.1所、定員数が68.2人、在所者数が68人でした。一方、身体障害者手帳交付数は2023年度に人口千人あたり49.7人で9位と上位で、1975年度は22.3人でした。障害者就職率（ハローワーク）は2024年度に50.6%で14位で、2019年度は56.4%でした。",
+  "faq": [
+    {
+      "question": "秋田県の知的障害者援護施設数は全国で何位？",
+      "answer": "2011年の秋田県の知的障害者援護施設数は人口100万人あたり3.7所で、47都道府県中46位です。1975年は8.1所でした。定員数と在所者数も同じく46位です。"
+    },
+    {
+      "question": "秋田県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の秋田県の身体障害者手帳交付数は人口千人あたり49.7人で、47都道府県中9位です。1975年度は22.3人でした。"
+    },
+    {
+      "question": "秋田県の障害者就職率は全国で何位？",
+      "answer": "2024年度の秋田県の障害者就職率（ハローワーク）は50.6%で、47都道府県中14位です。2019年度は56.4%でした。"
+    },
+    {
+      "question": "秋田県の精神及び行動の障害の受療率は全国で何位？",
+      "answer": "2023年度の秋田県の受療率は、人口10万人あたり外来が238人で17位、入院が256人で11位です。いずれも47都道府県中の順位です。"
+    }
+  ]
+}

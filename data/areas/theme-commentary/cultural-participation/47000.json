@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "47000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "沖縄県の文化芸術への参加は、鑑賞の行動者率で全国下位にあります。2021年の美術鑑賞の行動者率は6.4%で、47都道府県中47位と最も低くなっています。演芸・演劇・舞踊鑑賞は3.5%で44位、クラシック音楽鑑賞は2.3%で43位です。有業男性の趣味・娯楽時間は週全体の総平均で一日38分、46位で、1981年は29分でした。絵画・彫刻の制作の行動者率は2.7%で33位でした。",
+  "faq": [
+    {
+      "question": "沖縄県の美術鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の沖縄県の美術鑑賞の行動者率は6.4%で、47都道府県中47位です。全国で最も低い値です。"
+    },
+    {
+      "question": "沖縄県の演劇やクラシック音楽の鑑賞は全国で何位？",
+      "answer": "2021年の沖縄県の演芸・演劇・舞踊鑑賞の行動者率は3.5%で47都道府県中44位、クラシック音楽鑑賞の行動者率は2.3%で43位です。"
+    },
+    {
+      "question": "沖縄県の図書館館外貸出冊数は全国で何位？",
+      "answer": "2020年度の沖縄県の図書館館外貸出冊数は400万冊で、47都道府県中37位です。2007年度は447万冊でした。"
+    },
+    {
+      "question": "沖縄県の男性の休養・くつろぎ時間はどのくらい？",
+      "answer": "2021年の沖縄県の男性の休養・くつろぎ時間は、週全体の総平均で一日114分、47都道府県中41位です。1981年は73分でした。"
+    }
+  ]
+}

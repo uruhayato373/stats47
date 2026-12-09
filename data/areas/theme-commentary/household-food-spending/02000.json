@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "青森県の外食の支出額は2025年に11.7万円で、47都道府県中47位と最も少ない水準です。2000年は12.2万円でした。消費支出総額は329万円で44位、食料費は104万円で43位です。一方、エンゲル係数は31.5%で9位と高い順位にあり、2007年の27.8%から上がっています。米の支出額は4.2万円で20位です。",
+  "faq": [
+    {
+      "question": "青森県の外食の支出額は全国で何位？",
+      "answer": "青森県の外食の支出額は2025年に11.7万円で、47都道府県中47位です。全国で最も少ない水準です。2000年は12.2万円でした。"
+    },
+    {
+      "question": "青森県のエンゲル係数は全国で何位？",
+      "answer": "青森県のエンゲル係数は2025年に31.5%で、47都道府県中9位です。高い方から数えた順位です。2007年は27.8%でした。"
+    },
+    {
+      "question": "青森県の食料費と消費支出総額は全国で何位？",
+      "answer": "2025年の青森県の食料費は104万円で43位、消費支出総額は329万円で44位です。食料費は2000年の95.2万円より、消費支出総額は2000年の343万円より、それぞれ値が変わっています。"
+    },
+    {
+      "question": "青森県の米の支出額は全国で何位？",
+      "answer": "青森県の米の支出額は2025年に4.2万円で、47都道府県中20位です。2000年の3.9万円と並べると、4.2万円に上がっています。"
+    }
+  ]
+}

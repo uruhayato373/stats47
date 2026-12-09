@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "27000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "大阪府で最も目立つのは趣味・娯楽時間です。2021年の男性有業者は55分で47都道府県中1位、女性有業者は35分で4位でした。一方、男性有業者の仕事時間は375分で45位、女性の家事時間は145分で41位、男性の睡眠時間は473分で41位と、順位は低めです。女性の睡眠時間は464分で36位でした。男性有業者の仕事時間は1981年の441分から375分になっています。",
+  "faq": [
+    {
+      "question": "大阪府の男性有業者の趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の大阪府の男性有業者の趣味・娯楽時間は55分で、47都道府県中1位(最も長い)です。1981年は33分でした。女性有業者は35分で4位です。"
+    },
+    {
+      "question": "大阪府の睡眠時間は全国で何位？",
+      "answer": "2021年の大阪府の睡眠時間は、男性が473分で47都道府県中41位、女性が464分で36位です。1986年は男性469分、女性454分でした。"
+    },
+    {
+      "question": "大阪府の有業者の仕事時間は全国で何位？",
+      "answer": "2021年の大阪府の有業者の仕事時間は、男性が375分で47都道府県中45位、女性が278分で35位です。1981年は男性441分、女性346分でした。"
+    },
+    {
+      "question": "大阪府の家事時間は全国で何位？",
+      "answer": "2021年の大阪府の家事時間は、女性が145分で47都道府県中41位、男性が26分で26位です。1991年は女性171分、男性8分でした。"
+    }
+  ]
+}

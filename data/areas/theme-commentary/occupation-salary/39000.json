@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "高知県の職業別年収で目立つのは医師で、2023年は1,596万円と47都道府県中10位です。2020年の1,260万円から上がりました。大学教授は1,019万円で15位、大学准教授は826万円で17位と上位に入ります。一方、介護職員は333万円で38位、ソフトウェア作成者は472万円で38位、看護師は473万円で35位と下位に位置します。",
+  "faq": [
+    {
+      "question": "高知県の医師の年収は全国で何位？",
+      "answer": "2023年の高知県の医師の年収は1,596万円で、47都道府県中10位です。2020年は1,260万円でした。"
+    },
+    {
+      "question": "高知県の看護師の年収は全国で何位？",
+      "answer": "2023年の高知県の看護師の年収は473万円で、47都道府県中35位です。2020年は441万円でした。"
+    },
+    {
+      "question": "高知県の介護職員の年収は全国で何位？",
+      "answer": "2023年の高知県の介護職員の年収は333万円で、47都道府県中38位です。2020年は332万円でした。"
+    },
+    {
+      "question": "高知県の大学教授の年収は全国で何位？",
+      "answer": "2023年の高知県の大学教授の年収は1,019万円で、47都道府県中15位です。2020年は1,014万円でした。"
+    }
+  ]
+}

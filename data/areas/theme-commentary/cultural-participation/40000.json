@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "福岡県は、演芸・演劇・舞踊鑑賞の行動者率が2021年に7.1%で、47都道府県中6位と上位にあります。図書館館外貸出冊数は2020年度に1,791万冊で8位ですが、2007年度の2,441万冊より少なくなっています。女性の休養・くつろぎ時間は2021年に一日あたり118分で8位、1981年の78分から長くなりました。絵画・彫刻の制作の行動者率は3.2%で16位、美術鑑賞は11.1%で18位です。",
+  "faq": [
+    {
+      "question": "福岡県の演芸・演劇・舞踊鑑賞の行動者率は全国で何位？",
+      "answer": "2021年の福岡県の演芸・演劇・舞踊鑑賞の行動者率は7.1%で、47都道府県中6位です。文化芸術への参加の指標の中では特に順位が高い項目です。"
+    },
+    {
+      "question": "福岡県の図書館館外貸出冊数は全国で何位？",
+      "answer": "2020年度の福岡県の図書館館外貸出冊数は1,791万冊で、47都道府県中8位です。2007年度は2,441万冊だったので、最初の年より少なくなっています。"
+    },
+    {
+      "question": "福岡県の女性の休養・くつろぎ時間は全国で何位？",
+      "answer": "2021年の福岡県の女性の休養・くつろぎ時間は一日あたり118分で、47都道府県中8位です。1981年は78分で、最新の値のほうが長くなっています。"
+    },
+    {
+      "question": "福岡県の美術鑑賞やクラシック音楽鑑賞の行動者率は何位？",
+      "answer": "2021年の福岡県の美術鑑賞の行動者率は11.1%で18位、クラシック音楽鑑賞の行動者率は3.5%で24位です。いずれも47都道府県中の順位です。"
+    }
+  ]
+}

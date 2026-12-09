@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-assets-debt",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "household-savings-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-securities-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "household-housing-debt-balance",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "financial-assets-balance-multi-person-households",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "financial-debt-balance",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "奈良県は、二人以上世帯1世帯当たりの金融資産残高が2019年に1,700万円で47都道府県中4位と高い水準です。県庁所在市の有価証券の現在高は2025年に578万円で5位、貯蓄現在高は2,359万円で6位でした。有価証券は2002年の237万円から増えています。勤労者世帯の平均貯蓄率は2024年に41.7%で7位です。一方、県庁所在市の負債現在高は2025年に512万円で36位にあたります。",
+  "faq": [
+    {
+      "question": "奈良県の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は2025年に2,359万円で、47都道府県中6位でした。2002年は1,807万円で、最新の値はそれより高くなっています。"
+    },
+    {
+      "question": "奈良県の有価証券の現在高は全国で何位？",
+      "answer": "県庁所在市の有価証券の現在高は2025年に578万円で、47都道府県中5位です。2002年は237万円でした。"
+    },
+    {
+      "question": "奈良県の負債現在高は全国で何位？",
+      "answer": "県庁所在市の負債現在高は2025年に512万円で、47都道府県中36位でした。2002年は513万円です。住宅・土地のための負債は2025年に477万円で34位です。"
+    },
+    {
+      "question": "奈良県の平均貯蓄率は全国で何位？",
+      "answer": "勤労者世帯の平均貯蓄率は2024年に41.7%で、47都道府県中7位です。1975年は15.7%でした。"
+    }
+  ]
+}

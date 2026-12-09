@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "business-demography",
+  "areaCode": "38000",
+  "basedOn": [
+    {
+      "rankingKey": "business-opening-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-opening-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "business-closure-establishments",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-count",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "nonprimary-enterprises-under5-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "愛媛県の廃業率（雇用保険適用事業所）は2024年度に3.8%で、47都道府県中15位（高い方から数えた順位）です。2022年度の3%から数値が上がりました。同じ年度の開業率は2.9%で33位、2022年度は3.2%でした。年度内の消滅事業所数は1,010所で24位、2022年度の814所より多くなっています。年度内の新規成立事業所数は784所で27位、2022年度は861所でした。",
+  "faq": [
+    {
+      "question": "愛媛県の開業率は全国で何位？",
+      "answer": "愛媛県の2024年度の開業率（雇用保険適用事業所）は2.9%で、47都道府県中33位です。2022年度は3.2%でした。"
+    },
+    {
+      "question": "愛媛県の廃業率は全国で何位？",
+      "answer": "愛媛県の2024年度の廃業率（雇用保険適用事業所）は3.8%で、47都道府県中15位です。2022年度は3%でした。"
+    },
+    {
+      "question": "愛媛県の新規成立事業所数と消滅事業所数は？",
+      "answer": "2024年度の年度内の新規成立事業所数は784所で27位、消滅事業所数は1,010所で24位です。2022年度は新規成立が861所、消滅が814所でした。"
+    },
+    {
+      "question": "愛媛県の企業数と従業者数は全国で何位？",
+      "answer": "2021年の会社・個人経営の企業総数は4万企業等で26位、従業者総数は38.1万人で27位です。常用雇用者0〜4人の企業数は3万企業等で26位、その従業者数は7.5万人で26位です。"
+    }
+  ]
+}

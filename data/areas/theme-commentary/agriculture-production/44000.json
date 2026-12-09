@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "44000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "大分県の農業は、乳用牛飼養頭数が2025年に1.2万頭で47都道府県中14位、年間生乳生産量が2025年（確報）に66,652tで18位と、酪農が比較的上位にあります。農業就業者1人当たり農業産出額は2018年に358万円で19位で、1989年の193万円から上がっています。農業産出額は2024年に1,498億円で25位、1975年の1,297億円より多くなっています。一方、耕地面積は2024年度に53,800haで26位、1975年度の85,100haより少なくなっています。",
+  "faq": [
+    {
+      "question": "大分県の農業産出額は全国で何位？",
+      "answer": "大分県の農業産出額は2024年に1,498億円で、47都道府県中25位です。最初の年である1975年は1,297億円でした。"
+    },
+    {
+      "question": "大分県の生乳生産量は全国で何位？",
+      "answer": "大分県の年間生乳生産量は2025年（確報）に66,652tで、47都道府県中18位です。乳用牛飼養頭数は2025年に1.2万頭で14位です。"
+    },
+    {
+      "question": "大分県の農業就業者1人当たり農業産出額は全国で何位？",
+      "answer": "2018年の大分県の農業就業者1人当たり農業産出額は358万円で、47都道府県中19位です。1989年は193万円でした。"
+    },
+    {
+      "question": "大分県の農家数や耕地面積は全国で何位？",
+      "answer": "農家数は2019年に31,954戸で26位で、1975年の100,360戸より少なくなっています。耕地面積は2024年度に53,800haで26位です。"
+    }
+  ]
+}

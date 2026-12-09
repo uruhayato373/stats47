@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "兵庫県の離職率は2022年に4.4%で、47都道府県中3位と高い水準です。男性の月間平均実労働時間は2024年に179時間で2位と長くなっています。一方、有効求人倍率は2022年度に1.02倍で44位と低い側にあります。テレワーク率は2022年に17.7%で7位です。離職率は1977年の4.3%から2022年の4.4%へ、有効求人倍率は1975年度の0.47倍から2022年度の1.02倍へ変わりました。",
+  "faq": [
+    {
+      "question": "兵庫県の離職率は全国で何位？",
+      "answer": "兵庫県の離職率は2022年に4.4%で、47都道府県中3位です。最も高い側に入ります。1977年は4.3%でした。"
+    },
+    {
+      "question": "兵庫県の有効求人倍率は全国で何位？",
+      "answer": "兵庫県の有効求人倍率は2022年度に1.02倍で、47都道府県中44位です。低い側にあたります。1975年度は0.47倍でした。"
+    },
+    {
+      "question": "兵庫県のテレワーク率は全国で何位？",
+      "answer": "兵庫県のテレワーク率は2022年に17.7%で、47都道府県中7位です。高い側に入ります。"
+    },
+    {
+      "question": "兵庫県の男性の労働時間は全国で何位？",
+      "answer": "兵庫県の男性の月間平均実労働時間は2024年に179時間で、47都道府県中2位です。全国で2番目に長い水準です。"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "public-assistance",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "poverty-support-new-consultation-cases",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "persons-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households-on-public-assistance-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-assistance-expenses-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "public-assistance-facility-capacity-per-1000",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "茨城県の生活保護と生活困窮では、生活保護費（都道府県財政）が2022年度に55.3億円で47都道府県中11位と上位です。生活困窮者支援の新規相談受付件数も2024年度に5,365件で15位でした。一方、被保護実人員は2023年度に人口千人あたり10.28人で32位、被保護実世帯数は一般世帯千世帯あたり20.33世帯で30位と、中位から下位寄りです。被保護実人員は1975年度の6.98人から10.28人になりました。",
+  "faq": [
+    {
+      "question": "茨城県の生活保護費は全国で何位？",
+      "answer": "茨城県の生活保護費（都道府県財政）は2022年度に55.3億円で、47都道府県中11位です。1975年度は38.4億円でした。"
+    },
+    {
+      "question": "茨城県の生活困窮者支援の新規相談受付件数は全国で何位？",
+      "answer": "茨城県の生活困窮者支援の新規相談受付件数は2024年度に5,365件で、47都道府県中15位です。"
+    },
+    {
+      "question": "茨城県の生活保護を受けている人の割合は全国で何位？",
+      "answer": "茨城県の被保護実人員（月平均）は2023年度に人口千人あたり10.28人で、47都道府県中32位です。1975年度は6.98人でした。"
+    },
+    {
+      "question": "茨城県の生活保護を受けている世帯の割合は全国で何位？",
+      "answer": "茨城県の被保護実世帯数（月平均）は2023年度に一般世帯千世帯あたり20.33世帯で、47都道府県中30位です。1980年度は11.34世帯でした。"
+    }
+  ]
+}

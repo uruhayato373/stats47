@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "三重県の失業率は2020年に3.1%で、47都道府県中44位と、最も低い側です。一方、離職率は2022年に4.1%で9位と上位に入り、1977年の3.4%から上がりました。有効求人倍率は2022年度に1.51倍で15位で、1975年度の0.6倍より高くなっています。テレワーク率は2022年に11.4%で19位、転職率は2022年に3.8%で32位です。",
+  "faq": [
+    {
+      "question": "三重県の離職率は全国で何位？",
+      "answer": "三重県の離職率は2022年に4.1%で、47都道府県中9位です。1977年は3.4%でした。上位に位置しています。"
+    },
+    {
+      "question": "三重県の有効求人倍率は全国で何位？",
+      "answer": "三重県の有効求人倍率は2022年度に1.51倍で、47都道府県中15位です。1975年度は0.6倍でした。"
+    },
+    {
+      "question": "三重県の失業率は全国で何位？",
+      "answer": "三重県の失業率は2020年に3.1%で、47都道府県中44位です。1975年は1.9%でした。順位は低い側にあります。"
+    },
+    {
+      "question": "三重県のテレワーク率は全国で何位？",
+      "answer": "三重県のテレワーク率は2022年に11.4%で、47都道府県中19位です。転職率は同じ年に3.8%で32位となっています。"
+    }
+  ]
+}

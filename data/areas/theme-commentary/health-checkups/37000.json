@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "37000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "香川県は、2024年度の特定保健指導実施率が37.96%で、47都道府県中3位と最も上位に近い水準です。一方、女性の野菜摂取量（年齢調整）は2024年10〜11月で232g/日にとどまり、47都道府県中40位です。特定健診受診率は2024年度で59.47%、25位で中位でした。特定健診受診者のメタボ該当割合は17.44%で20位、就寝前2時間以内の夕食が週3回以上の人は2023年度で25.11%、30位です。",
+  "faq": [
+    {
+      "question": "香川県の特定保健指導実施率は全国で何位？",
+      "answer": "香川県の特定保健指導実施率は2024年度で37.96%で、47都道府県中3位です。実施率の高い順に並べると上位に入っています。"
+    },
+    {
+      "question": "香川県の特定健診受診率は全国で何位？",
+      "answer": "香川県の特定健診受診率（県別推計対象者が分母）は2024年度で59.47%です。47都道府県中25位で、ちょうど中位あたりに位置します。"
+    },
+    {
+      "question": "香川県の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の年齢調整した野菜摂取量は、男性が271g/日で47都道府県中23位、女性が232g/日で40位です。女性の順位は男性より低くなっています。"
+    },
+    {
+      "question": "香川県の歯科健診受診延人員は増えている？",
+      "answer": "歯科健診受診延人員は人口千人あたりで、2021年度が25.1人、2023年度が24.1人です。2023年度の順位は47都道府県中18位でした。"
+    }
+  ]
+}

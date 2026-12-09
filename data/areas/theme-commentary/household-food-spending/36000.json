@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "36000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "徳島県の食卓と家計では、米の支出額が2025年に3.6万円で47都道府県中39位と下位です。一方、パンの購入量は41,420gで15位、エンゲル係数は30.5%で15位と上位に入ります。外食の支出額は19万円で20位、牛肉の購入量は5,864gで22位です。エンゲル係数は2007年の23.3%から2025年の30.5%になりました。消費支出総額は2000年の397万円から2025年は356万円です。",
+  "faq": [
+    {
+      "question": "徳島県のエンゲル係数は全国で何位？",
+      "answer": "徳島県のエンゲル係数は2025年に30.5%で、47都道府県中15位です。2007年は23.3%でした。"
+    },
+    {
+      "question": "徳島県の米の支出額は全国で何位？",
+      "answer": "徳島県の米の支出額は2025年に3.6万円で、47都道府県中39位です。2000年も3.6万円でした。"
+    },
+    {
+      "question": "徳島県のパンの購入量は全国で何位？",
+      "answer": "徳島県のパンの購入量は2025年に41,420gで、47都道府県中15位です。2007年は44,917gでした。"
+    },
+    {
+      "question": "徳島県の消費支出総額は全国で何位？",
+      "answer": "徳島県の消費支出総額は2025年に356万円で、47都道府県中31位です。2000年は397万円でした。"
+    }
+  ]
+}

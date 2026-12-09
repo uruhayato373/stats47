@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "disability-support",
+  "areaCode": "02000",
+  "basedOn": [
+    {
+      "rankingKey": "intellectual-disability-support-facility-count-per-1m",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "intellectual-disability-support-facility-residents-per-100k",
+      "yearCode": "2011"
+    },
+    {
+      "rankingKey": "physical-disability-certificates-issued-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "disabled-employment-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-outpatient",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "青森県の知的障害者援護施設は、2011年に人口100万人当たり24.9所で47都道府県中3位でした。1975年は5.4所です。定員数は人口10万人当たり98.8人で4位、在所者数は人口10万人当たり103.4人で3位でした。身体障害者手帳交付数は2023年度に人口千人当たり44.8人で18位です。ハローワークの障害者就職率は2024年度に46.3%で26位となり、2019年度の53.2%より低くなっています。",
+  "faq": [
+    {
+      "question": "青森県の知的障害者援護施設数は全国で何位？",
+      "answer": "2011年の青森県の知的障害者援護施設数は人口100万人当たり24.9所で、47都道府県中3位です。1975年は5.4所でした。"
+    },
+    {
+      "question": "青森県の知的障害者援護施設の在所者数は全国で何位？",
+      "answer": "2011年の青森県の在所者数は人口10万人当たり103.4人で、47都道府県中3位です。1975年は29.6人でした。定員数は98.8人で4位です。"
+    },
+    {
+      "question": "青森県の障害者就職率は全国で何位？",
+      "answer": "2024年度の青森県の障害者就職率（ハローワーク）は46.3%で、47都道府県中26位です。2019年度は53.2%でした。"
+    },
+    {
+      "question": "青森県の身体障害者手帳交付数は全国で何位？",
+      "answer": "2023年度の青森県の身体障害者手帳交付数は人口千人当たり44.8人で、47都道府県中18位です。1975年度は20.2人でした。"
+    }
+  ]
+}

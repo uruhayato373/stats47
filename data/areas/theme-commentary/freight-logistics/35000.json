@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "freight-logistics",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "jr-freight-shipment",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "air-cargo-transport",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "maritime-import-export-cargo",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "port-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    }
+  ],
+  "summary": "山口県の物流と貨物輸送で目立つのは、海上出入貨物と港湾です。2023年の海上出入貨物は97,130,289トンで、39都道府県中10位でした。2005年は141,025,324トンでした。港湾の対象港数は2025年で19港あり、47都道府県中10位です。航空貨物輸送量は2023年度に1,409,603kgで17位、主要道路実延長は面積あたり0.64kmで17位でした。一方、トラック事業者は2023年度に658者で31位となっています。",
+  "faq": [
+    {
+      "question": "山口県の海上出入貨物は全国で何位？",
+      "answer": "2023年の海上出入貨物は97,130,289トンで、39都道府県中10位です。2005年は141,025,324トンでした。"
+    },
+    {
+      "question": "山口県の港湾の対象港数は全国で何位？",
+      "answer": "2025年の港湾の対象港数は19港で、47都道府県中10位です。港の数が多い方から数えて上位に入っています。"
+    },
+    {
+      "question": "山口県の航空貨物輸送量は全国で何位？",
+      "answer": "2023年度の航空貨物輸送量は1,409,603kgで、47都道府県中17位です。1985年度は448,082kgでした。"
+    },
+    {
+      "question": "山口県のトラック事業者は全国で何位？",
+      "answer": "2023年度のトラック事業者は658者で、47都道府県中31位です。1975年度は455者でした。"
+    }
+  ]
+}

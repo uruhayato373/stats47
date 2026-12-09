@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "東京都は図書館の規模が全国で突出しています。図書館登録者数は2020年度に340万人、図書館蔵書数は2021年に4,941万冊、図書館館外貸出冊数は2020年度に8,511万冊で、いずれも47都道府県中1位です。一方、まちづくり活動の年間行動者率（10歳以上）は2021年に3.4%で47位と最も低く、ボランティア年間行動者率（10歳以上）も15.5%で44位です。市区町村長選挙投票率は2019年に44.79%で、40都道府県中36位でした。",
+  "faq": [
+    {
+      "question": "東京都のボランティア行動者率は全国で何位？",
+      "answer": "東京都のボランティア年間行動者率（10歳以上）は2021年に15.5%で、47都道府県中44位です。2001年は22.7%でした。"
+    },
+    {
+      "question": "東京都のまちづくり活動の行動者率は全国で何位？",
+      "answer": "東京都のまちづくり活動の年間行動者率（10歳以上）は2021年に3.4%で、47都道府県中47位です。全国で最も低い値となっています。"
+    },
+    {
+      "question": "東京都の図書館の蔵書数は全国で何位？",
+      "answer": "東京都の図書館蔵書数は2021年に4,941万冊で、47都道府県中1位です。2005年は4,235万冊でした。図書館登録者数も2020年度に340万人で1位です。"
+    },
+    {
+      "question": "東京都の市区町村長選挙の投票率は何位？",
+      "answer": "東京都の市区町村長選挙投票率は2019年に44.79%で、40都道府県中36位です。2007年は46.05%でした。"
+    }
+  ]
+}

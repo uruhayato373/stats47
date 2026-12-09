@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-finance",
+  "areaCode": "08000",
+  "basedOn": [
+    {
+      "rankingKey": "fiscal-strength-index-prefecture",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "current-balance-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "per-capita-total-expenditure-pref-municipal",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "personnel-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "assistance-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "茨城県の地方財政で最も目立つのは、人件費割合が2022年度に23.79%で、47都道府県中6位（高い側）であることです。1975年度は41.33%でした。財政力指数は2022年度に0.62で8位、1975年度の0.56から並べると数値が上がっています。一方、投資的経費割合は12.7%で35位、1975年度は34%でした。歳出決算総額（人口1人当たり）は95.8万円で41位、1975年度は22.4万円でした。",
+  "faq": [
+    {
+      "question": "茨城県の財政力指数は全国で何位？",
+      "answer": "茨城県の財政力指数は2022年度で0.62で、47都道府県中8位です。最初の年の1975年度は0.56でした。"
+    },
+    {
+      "question": "茨城県の人件費割合は全国で何位？",
+      "answer": "茨城県の人件費割合は2022年度で23.79%で、47都道府県中6位です。1975年度は41.33%でした。"
+    },
+    {
+      "question": "茨城県の将来負担比率と実質公債費比率は全国で何位？",
+      "answer": "2022年度の将来負担比率は170%で23位、実質公債費比率は9.3%で35位です。将来負担比率は2011年度に276.2%、実質公債費比率は2008年度に14.4%でした。"
+    },
+    {
+      "question": "茨城県の人口1人当たりの歳出決算総額は全国で何位？",
+      "answer": "茨城県の人口1人当たりの歳出決算総額は2022年度で95.8万円で、47都道府県中41位です。1975年度は22.4万円でした。"
+    }
+  ]
+}

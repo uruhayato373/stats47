@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "construction-industry",
+  "areaCode": "13000",
+  "basedOn": [
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "construction-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-under30",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "construction-employed-female",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "architect-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "東京都の建設業は、取り上げた指標のすべてで47都道府県中1位です。2023年度の元請完成工事高は32.4兆円で、1975年度の10.6兆円から増えています。許可業者数は2023年度に3万業者で、2000年度の1.1万業者より多くなりました。従業者数は2021年に48.5万人で、2011年の46.8万人から増えています。建築技術者の推計年収は2023年に713万円で、2020年の682万円より高く、こちらも最も高い水準です。",
+  "faq": [
+    {
+      "question": "東京都の建設業の元請完成工事高は全国で何位？",
+      "answer": "2023年度の東京都の元請完成工事高は32.4兆円で、47都道府県中1位、つまり最も多い水準です。1975年度は10.6兆円でした。"
+    },
+    {
+      "question": "東京都の建設業の許可業者数は全国で何位？",
+      "answer": "2023年度の東京都の建設業許可業者数は3万業者で、47都道府県中1位です。2000年度は1.1万業者でした。"
+    },
+    {
+      "question": "東京都の建設業の従業者数は何人で、全国で何位？",
+      "answer": "2021年の東京都の建設業の従業者数は48.5万人で、47都道府県中1位です。2011年は46.8万人でした。"
+    },
+    {
+      "question": "東京都の建築技術者の推計年収は全国で何位？",
+      "answer": "2023年の東京都の建築技術者の推計年収は713万円で、47都道府県中1位、つまり最も高い水準です。2020年は682万円でした。"
+    }
+  ]
+}

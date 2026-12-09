@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "geographic-access",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "railway-station-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "bus-operators",
+      "yearCode": "2013"
+    },
+    {
+      "rankingKey": "commute-by-car",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "roadside-station-count",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "airport-count",
+      "yearCode": "2007"
+    },
+    {
+      "rankingKey": "commute-by-bus",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "commuter-ratio-to-other-municipalities",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "愛知県の自家用車通勤・通学者数は2020年に190万人で、47都道府県中1位、最も多い水準です。2010年は183万人でした。鉄道駅数は2024年に544駅で3位、乗合バス通勤・通学者数は2020年に4.7万人で8位です。他市区町村への通勤者比率は2020年に48%で8位となり、1975年の36.2%から上がっています。一方、道の駅数は2026年に19か所で29位です。",
+  "faq": [
+    {
+      "question": "愛知県の自家用車通勤・通学者数は全国で何位？",
+      "answer": "愛知県の自家用車通勤・通学者数は2020年に190万人で、47都道府県中1位です。2010年は183万人でした。"
+    },
+    {
+      "question": "愛知県の鉄道駅数は全国で何位？",
+      "answer": "愛知県の鉄道駅数は2024年に544駅で、47都道府県中3位です。全国で最も多いグループに入っています。"
+    },
+    {
+      "question": "愛知県の他市区町村への通勤者比率は全国で何位？",
+      "answer": "愛知県の他市区町村への通勤者比率は2020年に48%で、47都道府県中8位です。1975年は36.2%でした。"
+    },
+    {
+      "question": "愛知県の道の駅数は全国で何位？",
+      "answer": "愛知県の道の駅数は2026年に19か所で、47都道府県中29位です。鉄道駅数の3位と比べると、順位は中位にとどまります。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "agriculture-production",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "agricultural-output",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "yearCode": "2018"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "core-agricultural-workers",
+      "yearCode": "2014"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "raw-milk-production",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-count",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "dairy-cattle-holdings",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "岐阜県の農家数は2019年に48,936戸で、47都道府県中11位と上位に入ります。1975年は120,200戸でした。一方、農業就業者1人当たり農業産出額は2018年に285万円で35位と下位です。1989年は172万円でした。農業産出額は2024年に1,373億円で26位、1975年は1,424億円でした。耕地面積は2024年度に53,900haで25位、1975年度は79,400haでした。",
+  "faq": [
+    {
+      "question": "岐阜県の農業産出額は全国で何位？",
+      "answer": "岐阜県の農業産出額は2024年に1,373億円で、47都道府県中26位です。1975年は1,424億円でした。"
+    },
+    {
+      "question": "岐阜県の農家数は全国で何位？",
+      "answer": "岐阜県の農家数は2019年に48,936戸で、47都道府県中11位です。1975年は120,200戸でした。"
+    },
+    {
+      "question": "岐阜県の農業就業者1人当たりの農業産出額は全国で何位？",
+      "answer": "岐阜県の農業就業者1人当たり農業産出額は2018年に285万円で、47都道府県中35位です。1989年は172万円でした。"
+    },
+    {
+      "question": "岐阜県の生乳生産量は全国で何位？",
+      "answer": "岐阜県の年間生乳生産量は2025年（確報）に29,797tで、47都道府県中29位です。乳用牛の飼養頭数は2025年に4,860頭で28位です。"
+    }
+  ]
+}

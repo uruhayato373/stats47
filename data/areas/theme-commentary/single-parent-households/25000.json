@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "single-parent-households",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-father-households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-mother-public-assistance-households",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "滋賀県の母子世帯数は2020年に6,099世帯で、47都道府県中35位です。1980年は2,683世帯でした。児童扶養手当受給者数は2023年度に8,011人で35位、1975年度は1,571人でした。父子世帯数は2020年に818世帯で30位、1980年は554世帯でした。母子世帯の母の就業割合は2020年に89.4%で24位、生活保護を受ける母子世帯数は2023年度の年度平均で466世帯、24位です。",
+  "faq": [
+    {
+      "question": "滋賀県の母子世帯数は全国で何位？",
+      "answer": "滋賀県の母子世帯数は2020年に6,099世帯で、47都道府県中35位です。1980年は2,683世帯でした。"
+    },
+    {
+      "question": "滋賀県の母子世帯の母の就業割合は全国で何位？",
+      "answer": "滋賀県の母子世帯の母の就業割合は、労働状態不詳を除いて2020年に89.4%でした。47都道府県中24位です。父子世帯の父の就業割合は93.9%で32位です。"
+    },
+    {
+      "question": "滋賀県の児童扶養手当の受給者数は何人？",
+      "answer": "滋賀県の児童扶養手当受給者数は、2023年度末に8,011人で、47都道府県中35位です。1975年度は1,571人でした。"
+    },
+    {
+      "question": "滋賀県で生活保護を受ける母子世帯は何世帯？",
+      "answer": "滋賀県で生活保護を受ける母子世帯数は、2023年度の年度平均で466世帯で、47都道府県中24位です。1975年度は256世帯でした。"
+    }
+  ]
+}

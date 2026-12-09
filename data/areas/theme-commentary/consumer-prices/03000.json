@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "03000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "岩手県の2025年の物価を全国=100とした指数で見ると、光熱・水道は112.2で47都道府県中2位と、最も高い水準に近い順位です。住居は97.5で8位、家賃除く総合は100.4で9位、総合は100で10位といずれも上位に入っています。一方、食料は99.3で26位でした。2013年と比べると、光熱・水道は109.2から112.2へ、住居は87.8から97.5へ、総合は98.4から100へと数値が上がっています。",
+  "faq": [
+    {
+      "question": "岩手県の光熱・水道の物価は全国で何位？",
+      "answer": "岩手県の2025年の光熱・水道は全国=100に対して112.2で、47都道府県中2位です。2013年は109.2でした。"
+    },
+    {
+      "question": "岩手県の総合物価は全国で何位？",
+      "answer": "岩手県の2025年の総合は全国=100に対して100で、47都道府県中10位です。2013年は98.4でした。家賃除く総合は100.4で9位です。"
+    },
+    {
+      "question": "岩手県の住居の物価は全国と比べてどうですか？",
+      "answer": "岩手県の2025年の住居は全国=100に対して97.5で、47都道府県中8位です。2013年の87.8から数値が上がっています。"
+    },
+    {
+      "question": "岩手県の食料の物価は全国で何位？",
+      "answer": "岩手県の2025年の食料は全国=100に対して99.3で、47都道府県中26位です。2013年は98.2でした。"
+    }
+  ]
+}

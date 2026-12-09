@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "千葉県の医療・健康では、人口10万人当たりの医師数が2022年に209人で47都道府県中45位、看護師・准看護師数が745.3人で同じく45位と、医療人材の少なさが目立ちます。1人当たり国民医療費は2022年度に33.4万円で46位でした。一般病院数は2023年に人口10万人当たり4.1施設で42位、病床数は816.6床で42位です。一方、病床利用率は74.3%で26位でした。",
+  "faq": [
+    {
+      "question": "千葉県の医師数は全国で何位？",
+      "answer": "千葉県の人口10万人当たりの医師数は2022年に209人で、47都道府県中45位です。1975年は79.8人でした。看護師・准看護師数も745.3人で45位となっています。"
+    },
+    {
+      "question": "千葉県の1人当たり国民医療費は全国で何位？",
+      "answer": "千葉県の1人当たり国民医療費は2022年度に33.4万円で、47都道府県中46位です。順位は大きい順で、全国でも低い水準にあります。1999年度は18.8万円でした。"
+    },
+    {
+      "question": "千葉県の病院数や病床数は全国で何位？",
+      "answer": "2023年の一般病院数は人口10万人当たり4.1施設で47都道府県中42位です。一般病院の病床数は人口10万人当たり816.6床で、同じく42位です。1975年は5.8施設、578.1床でした。"
+    },
+    {
+      "question": "千葉県の病床利用率や平均在院日数は全国で何位？",
+      "answer": "2023年の病床利用率は74.3%で47都道府県中26位です。一般病院の平均在院日数は21.5日で33位でした。1975年は病床利用率が66.3%、平均在院日数が35.2日でした。"
+    }
+  ]
+}

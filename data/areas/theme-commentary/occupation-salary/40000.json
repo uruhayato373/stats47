@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "40000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "福岡県の職業別年収を2023年で見ると、大学教授が1,069万円で47都道府県中8位と上位に入っています。大学准教授は841万円で14位、保育士は391万円で13位です。小中学校教員は677万円で44都道府県中15位でした。一方、医師は1,266万円で41位、看護師は466万円で39位と、順位は下位にあります。保育士は2020年の356万円から391万円へ、小中学校教員は543万円から677万円へ変わりました。",
+  "faq": [
+    {
+      "question": "福岡県の大学教授の年収は全国で何位？",
+      "answer": "2023年の福岡県の大学教授の年収は1,069万円で、47都道府県中8位です。2020年は1,042万円でした。大学准教授は841万円で14位です。"
+    },
+    {
+      "question": "福岡県の保育士の年収は全国で何位？",
+      "answer": "2023年の福岡県の保育士の年収は391万円で、47都道府県中13位です。2020年の356万円から391万円になりました。"
+    },
+    {
+      "question": "福岡県の医師の年収は全国で何位？",
+      "answer": "2023年の福岡県の医師の年収は1,266万円で、47都道府県中41位です。2020年は1,303万円でした。看護師は466万円で39位です。"
+    },
+    {
+      "question": "福岡県の小中学校教員の年収は全国で何位？",
+      "answer": "2023年の福岡県の小中学校教員の年収は677万円で、44都道府県中15位です。2020年は543万円でした。"
+    }
+  ]
+}

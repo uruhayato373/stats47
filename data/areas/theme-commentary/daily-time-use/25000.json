@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "daily-time-use",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "sleep-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "sleep-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "滋賀県は、女性の家事時間が2021年に169分で、47都道府県中2位と最も高い水準にあります。男性有業者の趣味・娯楽時間も54分で3位です。一方、女性有業者の仕事時間は259分で45位と少ない側にあり、1981年の371分から2021年に259分となりました。男性有業者の仕事時間は398分で14位です。睡眠時間は女性が469分で18位、男性が481分で21位と、中位に位置しています。",
+  "faq": [
+    {
+      "question": "滋賀県の女性の家事時間は全国で何位？",
+      "answer": "滋賀県の女性の家事時間は2021年に169分で、47都道府県中2位です。1991年は179分でした。全国でも上位に入る長さです。"
+    },
+    {
+      "question": "滋賀県の睡眠時間は全国で何位？",
+      "answer": "2021年の滋賀県の睡眠時間は、女性が469分で47都道府県中18位、男性が481分で21位です。1986年は女性462分、男性480分でした。"
+    },
+    {
+      "question": "滋賀県の男性有業者の趣味・娯楽時間は全国で何位？",
+      "answer": "滋賀県の男性有業者の趣味・娯楽時間は2021年に54分で、47都道府県中3位です。1981年は23分でした。女性有業者は30分で16位です。"
+    },
+    {
+      "question": "滋賀県の女性有業者の仕事時間は全国で何位？",
+      "answer": "滋賀県の女性有業者の仕事時間は2021年に259分で、47都道府県中45位と少ない側です。1981年は371分でした。男性有業者は398分で14位です。"
+    }
+  ]
+}

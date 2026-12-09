@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "community-participation",
+  "areaCode": "05000",
+  "basedOn": [
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-registered-users",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-books",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "voter-turnout-mayor",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "voter-turnout-pref-assembly",
+      "yearCode": "2019"
+    }
+  ],
+  "summary": "秋田県の市民参加と地域活動では、都道府県議会議員選挙投票率が2019年に52.87%で、投票率を比べた41都道府県中5位と上位です。まちづくり活動の年間行動者率（10歳以上）は2021年に10.5%で47都道府県中14位、ボランティア年間行動者率（10歳以上）は20.9%で15位でした。ボランティア年間行動者率は2001年の32%から下がっています。一方、図書館館外貸出冊数は2020年度に246万冊で47都道府県中47位と最も少なく、2007年度の293万冊を下回りました。",
+  "faq": [
+    {
+      "question": "秋田県の都道府県議会議員選挙投票率は全国で何位？",
+      "answer": "秋田県の都道府県議会議員選挙投票率は2019年に52.87%で、41都道府県中5位です。2007年は67.87%でした。"
+    },
+    {
+      "question": "秋田県のボランティア年間行動者率は全国で何位？",
+      "answer": "秋田県のボランティア年間行動者率（10歳以上）は2021年に20.9%で、47都道府県中15位です。2001年は32%でした。"
+    },
+    {
+      "question": "秋田県の図書館館外貸出冊数は全国で何位？",
+      "answer": "秋田県の図書館館外貸出冊数は2020年度に246万冊で、47都道府県中47位と最も少ない結果です。2007年度は293万冊でした。"
+    },
+    {
+      "question": "秋田県のまちづくり活動の年間行動者率は全国で何位？",
+      "answer": "秋田県のまちづくり活動の年間行動者率（10歳以上）は2021年に10.5%で、47都道府県中14位です。"
+    }
+  ]
+}

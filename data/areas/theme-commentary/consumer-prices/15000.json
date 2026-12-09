@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "consumer-prices",
+  "areaCode": "15000",
+  "basedOn": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall-excl-rent",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "新潟県の2025年の物価を全国=100とした指数で見ると、住居は83.8で47都道府県中43位と、最も低い側にあります。家賃除く総合は98で41位、総合は97.8で35位、食料は98.1で35位といずれも下位です。一方、光熱・水道は102.9で21位と中位に位置します。住居は2013年の92.2から83.8へ下がり、光熱・水道は2013年の94.5から102.9へ上がりました。",
+  "faq": [
+    {
+      "question": "新潟県の住居の物価は全国で何位？",
+      "answer": "2025年の新潟県の住居の物価は全国=100として83.8で、47都道府県中43位です。2013年は92.2でした。"
+    },
+    {
+      "question": "新潟県の物価（総合）は全国で何位？",
+      "answer": "2025年の新潟県の総合の物価は全国=100として97.8で、47都道府県中35位です。2013年は97.9でした。家賃除く総合は98で41位です。"
+    },
+    {
+      "question": "新潟県の光熱・水道の物価は全国で何位？",
+      "answer": "2025年の新潟県の光熱・水道の物価は全国=100として102.9で、47都道府県中21位です。2013年の94.5から上がりました。"
+    },
+    {
+      "question": "新潟県の食料の物価は全国と比べてどうですか？",
+      "answer": "2025年の新潟県の食料の物価は全国=100として98.1で、47都道府県中35位です。2013年は98.2でした。"
+    }
+  ]
+}

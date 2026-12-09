@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-revenue",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-net-value-added",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-revenue",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "北海道の映像・音声・文字情報制作業は、2021年の従業者数が6,737人で全国4位、2020年の企業売上高が866億円で全国4位、事業所数が649事業所で全国5位と上位にあります。洗濯・理容・美容・浴場業も事業所数1.4万事業所で6位、従業者数4.2万人で7位です。飲食店数は2006年に人口千人あたり6.11店で9位でした。1975年は6.09店でした。",
+  "faq": [
+    {
+      "question": "北海道の映像・音声・文字情報制作業の従業者数は全国で何位？",
+      "answer": "北海道の映像・音声・文字情報制作業の従業者数は、2021年に6,737人で、47都道府県中4位です。事業所数は649事業所で5位、企業売上高は866億円で4位です。"
+    },
+    {
+      "question": "北海道の洗濯・理容・美容・浴場業の事業所数は全国で何位？",
+      "answer": "北海道の洗濯・理容・美容・浴場業の事業所数は、2021年に1.4万事業所で、47都道府県中6位です。従業者数は4.2万人で7位となっています。"
+    },
+    {
+      "question": "北海道の洗濯・理容・美容・浴場業の企業売上高は全国で何位？",
+      "answer": "2020年（2021年調査）の北海道の洗濯・理容・美容・浴場業の企業売上高は1,709億円で、47都道府県中8位です。企業純付加価値額は705億円で7位です。"
+    },
+    {
+      "question": "北海道の飲食店数（人口千人あたり）は全国で何位？",
+      "answer": "北海道の飲食店数は、2006年に人口千人あたり6.11店で、47都道府県中9位でした。1975年は人口千人あたり6.09店でした。"
+    }
+  ]
+}

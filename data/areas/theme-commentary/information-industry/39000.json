@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "information-industry",
+  "areaCode": "39000",
+  "basedOn": [
+    {
+      "rankingKey": "information-private-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-private-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "gross-prefectural-product-information-communication-h27",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "employment-location-quotient-information-communication",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "高知県の情報通信業は、県内総生産（名目・2015年基準）が2021年度に744億円で、47都道府県中46位と下位にあります。事業所数は2021年に252事業所で43位、従業者数は3,594人で40位です。事業所数は2011年の256事業所から、従業者数は2011年の4,017人から、いずれも少なくなりました。一方、情報通信業の平均年収は2023年に534万円で24位と中位で、2020年の504万円より高くなっています。",
+  "faq": [
+    {
+      "question": "高知県の情報通信業の事業所数は全国で何位？",
+      "answer": "高知県の情報通信業の事業所数は2021年に252事業所で、47都道府県中43位です。2011年は256事業所でした。"
+    },
+    {
+      "question": "高知県の情報通信業の従業者数は全国で何位？",
+      "answer": "高知県の情報通信業の従業者数は2021年に3,594人で、47都道府県中40位です。2011年の4,017人から、最新の値は少なくなっています。"
+    },
+    {
+      "question": "高知県の情報通信業の県内総生産は全国で何位？",
+      "answer": "高知県の情報通信業の県内総生産（名目・2015年基準）は2021年度に744億円で、47都道府県中46位です。2011年度は707億円でした。"
+    },
+    {
+      "question": "高知県の情報通信業の平均年収は全国で何位？",
+      "answer": "高知県の情報通信業の平均年収は2023年に534万円で、47都道府県中24位です。2020年は504万円でした。ソフトウェア作成者の平均年収は472万円で38位です。"
+    }
+  ]
+}

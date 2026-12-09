@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "living-housing",
+  "areaCode": "29000",
+  "basedOn": [
+    {
+      "rankingKey": "vacant-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "floor-area-per-dwelling-rented",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "households",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "densely-inhabited-district-population-density",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "yearCode": "2020"
+    }
+  ],
+  "summary": "奈良県は核家族世帯率が2020年に62.59%で、47都道府県中1位(最も高い)です。借家の1住宅当たり延べ面積は2023年に53.6m²で2位、持ち家率は73.2%で8位といずれも上位です。一方、単独世帯割合は2020年に29.27%で46位と、全国でも低い水準です。空き家率は2023年に14.6%で32位で、1978年の7.7%から上がっています。",
+  "faq": [
+    {
+      "question": "奈良県の核家族世帯率は全国で何位？",
+      "answer": "奈良県の核家族世帯率は2020年に62.59%で、47都道府県中1位です。全国で最も高い値です。1980年は62.91%でした。"
+    },
+    {
+      "question": "奈良県の持ち家率は全国で何位？",
+      "answer": "奈良県の持ち家率は2023年に73.2%で、47都道府県中8位です。1978年は66.8%でした。"
+    },
+    {
+      "question": "奈良県の空き家率は全国で何位？",
+      "answer": "奈良県の空き家率は2023年に14.6%で、47都道府県中32位です。1978年の7.7%から上がっています。"
+    },
+    {
+      "question": "奈良県の単独世帯割合は全国で何位？",
+      "answer": "奈良県の単独世帯割合は2020年に29.27%で、47都道府県中46位です。1980年は9.03%でした。"
+    }
+  ]
+}

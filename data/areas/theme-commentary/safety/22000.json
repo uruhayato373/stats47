@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "safety",
+  "areaCode": "22000",
+  "basedOn": [
+    {
+      "rankingKey": "penal-code-offenses-recognized-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "traffic-accident-deaths-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-count-per-population",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-injuries-per-100k",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "traffic-accident-casualties-elderly-65plus",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "building-fire-count-per-100-thousand-people",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "fire-deaths-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "静岡県は、2024年の交通事故発生件数が人口10万人あたり494.5件、交通事故負傷者数が人口10万人あたり620.4人で、いずれも47都道府県中1位(最も多い)です。高齢者事故は3,489人で5位でした。一方、2023年の火災出火件数は人口10万人あたり27.3件で38位、刑法犯認知件数は人口千人あたり4.39件で28位です。交通事故死者数は2024年に人口10万人あたり2.5人で28位となっています。",
+  "faq": [
+    {
+      "question": "静岡県の交通事故発生件数は全国で何位？",
+      "answer": "2024年の静岡県の交通事故発生件数は人口10万人あたり494.5件で、47都道府県中1位(最も多い)です。1975年は507.6件でした。"
+    },
+    {
+      "question": "静岡県の刑法犯認知件数は全国で何位？",
+      "answer": "2023年の刑法犯認知件数は人口千人あたり4.39件で、47都道府県中28位です。1975年は9.18件でした。検挙率は47.7%で22位です。"
+    },
+    {
+      "question": "静岡県の高齢者事故は全国で何位？",
+      "answer": "2024年の高齢者事故は3,489人で、47都道府県中5位です。1986年は2,026人でした。"
+    },
+    {
+      "question": "静岡県の火災出火件数は全国で何位？",
+      "answer": "2023年の火災出火件数は人口10万人あたり27.3件で、47都道府県中38位です。1975年は59.2件でした。火災死者は45人で12位です。"
+    }
+  ]
+}

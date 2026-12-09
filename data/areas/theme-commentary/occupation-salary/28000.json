@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "occupation-salary",
+  "areaCode": "28000",
+  "basedOn": [
+    {
+      "rankingKey": "doctor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursery-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "school-teacher-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "university-professor-annual-income",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "associate-professor-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "兵庫県の職業別年収を2023年で見ると、小中学校教員が720万円で44都道府県中6位、大学教授が1,078万円で47都道府県中7位と上位です。保育士は411万円で8位、介護職員は386万円で9位、ソフトウェア作成者は558万円で10位でした。小中学校教員は2020年の760万円から720万円に、大学教授は2020年の1,215万円から1,078万円になっています。一方、保育士は2020年の393万円から411万円になりました。",
+  "faq": [
+    {
+      "question": "兵庫県の小中学校教員の年収は全国で何位？",
+      "answer": "2023年の兵庫県の小中学校教員の年収は720万円で、44都道府県中6位です。2020年は760万円でした。"
+    },
+    {
+      "question": "兵庫県の保育士の年収は全国で何位？",
+      "answer": "2023年の兵庫県の保育士の年収は411万円で、47都道府県中8位です。2020年の393万円から、411万円になりました。"
+    },
+    {
+      "question": "兵庫県の医師と看護師の年収は全国で何位？",
+      "answer": "2023年の兵庫県の医師の年収は1,515万円で47都道府県中15位、看護師は530万円で13位です。2020年は医師が1,457万円、看護師が501万円でした。"
+    },
+    {
+      "question": "兵庫県の大学教授の年収は全国で何位？",
+      "answer": "2023年の兵庫県の大学教授の年収は1,078万円で、47都道府県中7位です。2020年は1,215万円でした。大学准教授は845万円で11位です。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "23000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "愛知県は、都道府県議会議員に占める女性の割合が7.1%で47都道府県中43位と低い水準です。男女間賃金比（女性／男性）は2022年に74.2%で42位と低位にあり、2021年の71.6%からは上がっています。男性の家事時間は1日平均23分で40位と少ない一方、女性パートタイム時給は2024年に1,431円で7位と上位です。女性労働力人口比率は2020年に50.7%で16位で、1975年の48%から上がっています。",
+  "faq": [
+    {
+      "question": "愛知県の都道府県議会議員に占める女性の割合は全国で何位？",
+      "answer": "2024年12月31日現在で7.1%で、47都道府県中43位です。全国の中では低い側に位置します。"
+    },
+    {
+      "question": "愛知県の男女間賃金比は全国で何位？",
+      "answer": "2022年の男女間賃金比（女性／男性）は74.2%で、47都道府県中42位です。2021年の71.6%から上がっていますが、順位は低い側です。"
+    },
+    {
+      "question": "愛知県の男性の家事時間は全国で何位？",
+      "answer": "2021年の男性の家事時間（15歳以上・1日平均）は23分で、47都道府県中40位です。1991年の6分より長くなっています。女性は158分で14位です。"
+    },
+    {
+      "question": "愛知県の女性パートタイム時給は全国で何位？",
+      "answer": "2024年の女性パートタイム時給は1,431円で、47都道府県中7位です。2020年は1,324円でした。"
+    }
+  ]
+}

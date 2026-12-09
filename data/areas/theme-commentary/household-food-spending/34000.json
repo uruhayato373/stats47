@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "34000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "広島県の消費支出総額は2025年に424万円で、47都道府県中4位と最も高い水準に近い位置です。食料費は120万円で8位、外食の支出額は21.1万円で10位でした。一方、エンゲル係数は28.3%で43位と低い側にあり、米の支出額は3.7万円で37位でした。外食の支出額は2000年の16.4万円から2025年は21.1万円になりました。",
+  "faq": [
+    {
+      "question": "広島県の消費支出総額は全国で何位？",
+      "answer": "広島県の2025年の消費支出総額は424万円で、47都道府県中4位です。2000年は410万円でした。"
+    },
+    {
+      "question": "広島県の外食の支出額は全国で何位？",
+      "answer": "広島県の2025年の外食の支出額は21.1万円で、47都道府県中10位です。2000年は16.4万円でした。"
+    },
+    {
+      "question": "広島県のエンゲル係数は全国で何位？",
+      "answer": "広島県の2025年のエンゲル係数は28.3%で、47都道府県中43位です。最も低い側に近い順位です。2007年は23.2%でした。"
+    },
+    {
+      "question": "広島県のパンや牛肉の購入量は全国で何位？",
+      "answer": "広島県の2025年の購入量は、パンが42,950gで47都道府県中8位、牛肉が7,218gで9位です。2007年はパンが51,625g、牛肉が10,145gでした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "21000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "岐阜県の食卓と家計の支出を見ると、菓子類の支出額は2025年に10.1万円で47都道府県中43位と低い側にあり、2000年の7.5万円から増えています。食料費は2025年に104万円で41位、消費支出総額は349万円で35位でした。一方、米の支出額は4.5万円で13位と上位に入り、2000年の3.8万円から増えています。エンゲル係数は2025年に29.8%で27位で、2007年は25.6%でした。",
+  "faq": [
+    {
+      "question": "岐阜県の米の支出額は全国で何位？",
+      "answer": "岐阜県の米の支出額は2025年に4.5万円で、47都道府県中13位です。2000年は3.8万円でした。今回の指標の中では順位が高い項目です。"
+    },
+    {
+      "question": "岐阜県の菓子類の支出額は全国で何位？",
+      "answer": "岐阜県の菓子類の支出額は2025年に10.1万円で、47都道府県中43位です。順位は低い側ですが、2000年の7.5万円と比べると金額は増えています。"
+    },
+    {
+      "question": "岐阜県のエンゲル係数は全国で何位？",
+      "answer": "岐阜県のエンゲル係数は2025年に29.8%で、47都道府県中27位です。2007年は25.6%でした。順位は中位にあたります。"
+    },
+    {
+      "question": "岐阜県の食料費と消費支出総額は全国でどのくらい？",
+      "answer": "岐阜県の食料費は2025年に104万円で47都道府県中41位です。消費支出総額は349万円で35位でした。2000年は食料費が97.3万円、消費支出総額が381万円です。"
+    }
+  ]
+}

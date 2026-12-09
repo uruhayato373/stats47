@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "overview",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "nature-park-area-ratio",
+      "yearCode": "2024年度"
+    },
+    {
+      "rankingKey": "life-expectancy-0-male",
+      "yearCode": "2020年"
+    },
+    {
+      "rankingKey": "sewage-treatment-coverage-rate",
+      "yearCode": "2023年度"
+    },
+    {
+      "rankingKey": "crude-birth-rate",
+      "yearCode": "2023年"
+    },
+    {
+      "rankingKey": "pig-count",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "yearCode": "2025年"
+    },
+    {
+      "rankingKey": "ambulance-hospital-arrival-time",
+      "yearCode": "2024年"
+    },
+    {
+      "rankingKey": "employee-ratio-10-29-employee-establishments-private",
+      "yearCode": "2021年"
+    }
+  ],
+  "summary": "滋賀県は、自然や暮らしの環境に関する指標で全国の上位に並びます。自然公園面積割合は2024年度で37.3%、47都道府県中1位で、最も高い水準です。男性の平均寿命（0歳時点の平均余命）も2020年に82.73年で1位です。汚水処理人口普及率は2023年度に99.2%で2位、粗出生率は2023年に人口千人あたり6.57人で3位です。一方、豚の飼養頭数は2024年に1,480頭で46位と少ない側にあります。",
+  "faq": [
+    {
+      "question": "滋賀県の自然公園面積割合は全国で何位？",
+      "answer": "滋賀県の自然公園面積割合は2024年度で37.3%で、47都道府県中1位です。全国で最も高い水準にあります。"
+    },
+    {
+      "question": "滋賀県の男性の平均寿命は全国で何位？",
+      "answer": "滋賀県の男性の平均寿命（0歳時点の平均余命）は2020年に82.73年で、47都道府県中1位です。全国で最も長い水準です。"
+    },
+    {
+      "question": "滋賀県の汚水処理人口普及率は全国で何位？",
+      "answer": "滋賀県の汚水処理人口普及率は2023年度に99.2%で、47都道府県中2位です。全国でもきわめて高い水準にあります。"
+    },
+    {
+      "question": "滋賀県の粗出生率は全国で何位？",
+      "answer": "滋賀県の粗出生率は2023年に人口千人あたり6.57人で、47都道府県中3位です。全国の中で高い側に位置します。"
+    }
+  ]
+}

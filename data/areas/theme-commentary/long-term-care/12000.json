@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "long-term-care",
+  "areaCode": "12000",
+  "basedOn": [
+    {
+      "rankingKey": "long-term-care-certified-persons",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "nursing-care-insurance-benefit",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-count-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "nursing-home-residents-per-1000-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "nursing-home-staff-per-100k-65plus",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "千葉県の介護職員の平均年収は2023年に404万円で、47都道府県中4位です。2020年の375万円から上がりました。介護保険給付費用額は2023年度に4,850億円で6位、2000年度は1,040億円でした。要支援・要介護認定者数は2024年度末に32.8万人で8位です。老人ホームの定員数は65歳以上人口千人あたり41.4人で17位です。",
+  "faq": [
+    {
+      "question": "千葉県の介護職員の平均年収は全国で何位？",
+      "answer": "千葉県の介護職員の平均年収は2023年に404万円で、47都道府県中4位です。2020年は375万円でした。"
+    },
+    {
+      "question": "千葉県の要支援・要介護認定者数は全国で何位？",
+      "answer": "2024年度末（2025年3月31日）の千葉県の要支援・要介護認定者数は32.8万人で、47都道府県中8位です。"
+    },
+    {
+      "question": "千葉県の介護保険給付費用額は全国で何位？",
+      "answer": "千葉県の介護保険給付費用額は2023年度に4,850億円で、47都道府県中6位です。2000年度は1,040億円でした。"
+    },
+    {
+      "question": "千葉県の老人ホームの定員数は全国で何位？",
+      "answer": "千葉県の老人ホーム定員数は2023年に65歳以上人口千人あたり41.4人で、47都道府県中17位です。2000年は22.4人でした。"
+    }
+  ]
+}

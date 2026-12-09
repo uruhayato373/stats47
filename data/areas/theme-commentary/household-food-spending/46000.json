@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "household-food-spending",
+  "areaCode": "46000",
+  "basedOn": [
+    {
+      "rankingKey": "dining-out-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "food-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "rice-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "bread-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "confectionery-consumption-expenditure",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "beef-consumption-quantity",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "consumption-expenditure-total",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "engel-coefficient",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "鹿児島県の食卓と家計の支出では、エンゲル係数が2025年に28.6%で47都道府県中40位と、最も低い側に近い順位です。食料費は106万円で39位でした。一方、パンの購入量は40,234gで18位、牛肉の購入量は6,142gで18位、菓子類の支出額は11.3万円で21位と中位より上にあります。消費支出総額は369万円で22位でした。エンゲル係数は2007年の23.4%から2025年の28.6%になっています。",
+  "faq": [
+    {
+      "question": "鹿児島県のエンゲル係数は全国で何位？",
+      "answer": "鹿児島県のエンゲル係数は2025年に28.6%で、47都道府県中40位です。2007年は23.4%でした。"
+    },
+    {
+      "question": "鹿児島県の食料費は全国で何位？",
+      "answer": "鹿児島県の食料費は2025年に106万円で、47都道府県中39位です。2000年は86.2万円でした。"
+    },
+    {
+      "question": "鹿児島県のパンや牛肉の購入量は全国で何位？",
+      "answer": "2025年の鹿児島県のパンの購入量は40,234gで18位、牛肉の購入量は6,142gで同じく18位です。2007年はパンが37,445g、牛肉が5,809gでした。"
+    },
+    {
+      "question": "鹿児島県の外食の支出額は全国で何位？",
+      "answer": "鹿児島県の外食の支出額は2025年に17.3万円で、47都道府県中30位です。2000年は15.8万円でした。"
+    }
+  ]
+}

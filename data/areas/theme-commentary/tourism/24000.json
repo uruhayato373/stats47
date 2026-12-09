@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "tourism",
+  "areaCode": "24000",
+  "basedOn": [
+    {
+      "rankingKey": "total-overnight-guests",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "room-utilization-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "total-overnight-guests-foreign",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "actual-overnight-guests",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "inbound-visitors-by-destination",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "domestic-travel-consumption-by-destination",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "inbound-travel-consumption-by-destination",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "三重県の日本人旅行者の県内消費額は2025年（暦年）に5,213億円で、47都道府県中13位です。延べ宿泊者数（総数）は2024年に689万人泊で19位、実宿泊者数も572万人で19位でした。延べ宿泊者数は2009年の530万人泊から増えています。一方、客室稼働率は2024年に61.5%で34位、外国人延べ宿泊者数は21.5万人泊で38位です。外国人延べ宿泊者数は2009年の8.7万人泊から増えました。",
+  "faq": [
+    {
+      "question": "三重県の延べ宿泊者数は全国で何位？",
+      "answer": "三重県の延べ宿泊者数（総数）は2024年に689万人泊で、47都道府県中19位です。2009年は530万人泊でした。実宿泊者数も2024年に572万人で19位です。"
+    },
+    {
+      "question": "三重県の日本人旅行者の県内消費額は全国で何位？",
+      "answer": "三重県の日本人旅行者の県内消費額は2025年（暦年）に5,213億円で、47都道府県中13位です。訪日外国人旅行者の県内消費額は143億円で33位でした。"
+    },
+    {
+      "question": "三重県の外国人延べ宿泊者数は全国で何位？",
+      "answer": "三重県の外国人延べ宿泊者数は2024年に21.5万人泊で、47都道府県中38位です。2009年の8.7万人泊から増えています。訪日外国人の訪問者数（推計）は2025年（暦年）に28.2万人で29位です。"
+    },
+    {
+      "question": "三重県の客室稼働率は全国で何位？",
+      "answer": "三重県の客室稼働率は2024年に61.5%で、47都道府県中34位です。2009年は50.6%でした。"
+    }
+  ]
+}

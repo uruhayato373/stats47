@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "local-services",
+  "areaCode": "00000",
+  "basedOn": [
+    {
+      "rankingKey": "restaurant-count-per-1000",
+      "yearCode": "2006"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "laundry-beauty-bath-industry-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "media-production-employees",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "amusement-industry-establishments",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "amusement-industry-employees",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "全国の飲食・生活関連サービスを見ると、飲食店数は2006年度に人口千人あたり5.66店で、1975年度の5.11店から増えています。2021年の洗濯・理容・美容・浴場業は32.5万事業所、従業者数は101万人です。娯楽業は5.3万事業所で従業者数は77.2万人、映像・音声・文字情報制作業は2万事業所で従業者数は24.6万人となっています。",
+  "faq": [
+    {
+      "question": "全国の飲食店数は人口千人あたりどれくらい？",
+      "answer": "2006年度の全国の飲食店数は、人口千人あたり5.66店です。"
+    },
+    {
+      "question": "飲食店数は増えている？",
+      "answer": "人口千人あたりの飲食店数は、1975年度の5.11店に対し、2006年度は5.66店です。最初の年より高い値になっています。"
+    },
+    {
+      "question": "全国の洗濯・理容・美容・浴場業はどれくらい？",
+      "answer": "2021年の全国の洗濯・理容・美容・浴場業は32.5万事業所で、従業者数は101万人です。"
+    },
+    {
+      "question": "全国の娯楽業の規模はどれくらい？",
+      "answer": "2021年の全国の娯楽業は5.3万事業所で、従業者数は77.2万人です。"
+    }
+  ]
+}

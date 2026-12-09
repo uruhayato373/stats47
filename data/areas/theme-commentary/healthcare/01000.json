@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "healthcare",
+  "areaCode": "01000",
+  "basedOn": [
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "nurses-in-medical-facilities-per-100k",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-per-100k",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "national-medical-expense-per-person",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "general-hospital-avg-length-of-stay",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "deaths-lifestyle-diseases-per-100k",
+      "yearCode": "2023"
+    }
+  ],
+  "summary": "北海道は、一般病院の病床数が人口10万人あたり1,495.3床(2023年)で、47都道府県中3位と全国でも上位です。1人当たり国民医療費は2022年度に43.3万円で8位、一般病院数は人口10万人あたり9.1施設で10位でした。一方、病床利用率は72%で35位にとどまります。医師数は人口10万人あたり254人で29位です。",
+  "faq": [
+    {
+      "question": "北海道の一般病院の病床数は全国で何位？",
+      "answer": "北海道の一般病院病床数は、2023年に人口10万人あたり1,495.3床で、47都道府県中3位です。1975年は1,153.2床でした。"
+    },
+    {
+      "question": "北海道の1人当たり国民医療費は全国で何位？",
+      "answer": "北海道の1人当たり国民医療費は2022年度に43.3万円で、47都道府県中8位でした。1999年度は30.3万円でした。"
+    },
+    {
+      "question": "北海道の医師数は全国で何位？",
+      "answer": "北海道の医師数は、2022年に人口10万人あたり254人で、47都道府県中29位です。1975年は99.9人でした。"
+    },
+    {
+      "question": "北海道の病床利用率は全国で何位？",
+      "answer": "北海道の病床利用率は2023年に72%で、47都道府県中35位です。1975年は82.2%でした。"
+    }
+  ]
+}

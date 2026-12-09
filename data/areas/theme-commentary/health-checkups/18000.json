@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "health-checkups",
+  "areaCode": "18000",
+  "basedOn": [
+    {
+      "rankingKey": "specific-health-checkup-participation-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "specific-health-guidance-completion-rate",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "dental-checkup-persons-per-1000",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-late-dinner-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "health-checkup-breakfast-skipping-rate",
+      "yearCode": "2023"
+    },
+    {
+      "rankingKey": "vegetable-intake-male-age-adjusted",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "vegetable-intake-female-age-adjusted",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "福井県の特定健診受診率は2024年度で62.38%、47都道府県中14位と上位です。特定健診受診者のメタボ該当割合は17.83%で17位でした。一方、女性の野菜摂取量（年齢調整）は2024年10〜11月で1日232gにとどまり、40位と下位です。男性の野菜摂取量は259gで34位でした。特定保健指導実施率は26.91%で34位となっています。",
+  "faq": [
+    {
+      "question": "福井県の特定健診受診率は全国で何位？",
+      "answer": "福井県の特定健診受診率は2024年度で62.38%です。県別推計対象者を分母とした値で、47都道府県中14位と上位に入っています。"
+    },
+    {
+      "question": "福井県の野菜摂取量は全国で何位？",
+      "answer": "2024年10〜11月の年齢調整値で、男性は1日259gで47都道府県中34位、女性は1日232gで40位です。男女とも下位に位置しています。"
+    },
+    {
+      "question": "福井県の特定保健指導実施率は全国で何位？",
+      "answer": "福井県の特定保健指導実施率は2024年度で26.91%、47都道府県中34位です。特定健診受診率の14位と比べると、順位は下位になっています。"
+    },
+    {
+      "question": "福井県の歯科健診受診延人員はどのくらい？",
+      "answer": "2023年度の歯科健診受診延人員は人口千人あたり18.5人で、47都道府県中33位です。2021年度は人口千人あたり18.4人でした。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "cultural-participation",
+  "areaCode": "26000",
+  "basedOn": [
+    {
+      "rankingKey": "hobby-participation-rate-art-appreciation",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-theater",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-classical-music",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-painting",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "library-lending-books",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "hobby-leisure-avg-time-employed-male",
+      "yearCode": "2021"
+    }
+  ],
+  "summary": "京都府は、美術鑑賞の行動者率が2021年に15.4%で47都道府県中2位、演芸・演劇・舞踊鑑賞の行動者率も8.8%で2位と、鑑賞活動が盛んです。絵画・彫刻の制作の行動者率も4.4%で2位、クラシック音楽鑑賞の行動者率は4.4%で5位でした。図書館館外貸出冊数は2020年度に1,171万冊で11位で、2007年度の1,217万冊から減っています。一方、有業男性の趣味・娯楽時間は2021年に日平均41分で39位にとどまります。",
+  "faq": [
+    {
+      "question": "京都府の美術鑑賞の行動者率は全国で何位？",
+      "answer": "京都府の美術鑑賞の行動者率は2021年に15.4%で、47都道府県中2位です。演芸・演劇・舞踊鑑賞の行動者率も8.8%で2位でした。"
+    },
+    {
+      "question": "京都府のクラシック音楽鑑賞や絵画・彫刻の制作は全国で何位？",
+      "answer": "2021年の京都府のクラシック音楽鑑賞の行動者率は4.4%で47都道府県中5位です。絵画・彫刻の制作の行動者率も4.4%で、2位でした。"
+    },
+    {
+      "question": "京都府の図書館館外貸出冊数は全国で何位？",
+      "answer": "京都府の図書館館外貸出冊数は2020年度に1,171万冊で、47都道府県中11位です。2007年度は1,217万冊でした。"
+    },
+    {
+      "question": "京都府の休養・くつろぎ時間や趣味・娯楽時間は全国で何位？",
+      "answer": "2021年の休養・くつろぎ時間は、日平均で男性が117分で31位、女性が116分で17位です。有業男性の趣味・娯楽時間は日平均41分で39位でした。"
+    }
+  ]
+}

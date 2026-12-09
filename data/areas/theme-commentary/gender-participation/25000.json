@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "gender-participation",
+  "areaCode": "25000",
+  "basedOn": [
+    {
+      "rankingKey": "gender-wage-gap",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "housework-avg-time-female",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "prefectural-manager-female-share",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "prefectural-assembly-female-share",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "滋賀県で目立つのは家事時間と女性のパートタイム時給です。女性の家事時間（15歳以上・1日平均）は2021年に169分で、47都道府県中2位でした。1991年は179分でした。女性パートタイム時給は2024年に1,470円で4位で、2020年の1,245円から上がっています。男性の家事時間は2021年に24分で33位、1991年は13分でした。男女間賃金比（女性／男性）は2022年に75.2%で34位、2021年は74.5%でした。",
+  "faq": [
+    {
+      "question": "滋賀県の女性の家事時間は全国で何位？",
+      "answer": "2021年の女性の家事時間（15歳以上・1日平均）は169分で、47都道府県中2位です。1991年は179分でした。男性は2021年に24分で、33位でした。"
+    },
+    {
+      "question": "滋賀県の女性パートタイム時給は全国で何位？",
+      "answer": "2024年の女性パートタイム時給は1,470円で、47都道府県中4位です。2020年は1,245円でした。"
+    },
+    {
+      "question": "滋賀県の男女間賃金比は全国で何位？",
+      "answer": "2022年の男女間賃金比（女性／男性）は75.2%で、47都道府県中34位です。2021年は74.5%でした。"
+    },
+    {
+      "question": "滋賀県の女性労働力人口比率は全国で何位？",
+      "answer": "2020年の女性労働力人口比率は50.3%で、47都道府県中19位です。1975年は49.8%でした。男性は2020年に66%で17位、1975年は84.1%でした。"
+    }
+  ]
+}

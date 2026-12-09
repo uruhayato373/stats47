@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "forestry-timber",
+  "areaCode": "30000",
+  "basedOn": [
+    {
+      "rankingKey": "woodland-area",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "yearCode": "2019"
+    },
+    {
+      "rankingKey": "forest-road-length",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "roundwood-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawmill-count",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "sawnwood-shipment-volume",
+      "yearCode": "2024"
+    }
+  ],
+  "summary": "和歌山県は林野面積割合が2019年に76.2%で、47都道府県中6位と全国でも高い水準にあります。1980年は76.8%でした。製材工場数（7.5kW以上）は2024年（確報）に89工場で15位です。森林面積は2019年に360,113haで25位、1980年は362,949haでした。素材生産量は2024年（確報）に128千m³で32位、そのうちすぎは78千m³で33位、ひのきは48千m³で23位です。",
+  "faq": [
+    {
+      "question": "和歌山県の林野面積割合は全国で何位？",
+      "answer": "和歌山県の林野面積割合は2019年に76.2%で、47都道府県中6位です。大きい順の順位で、全国でも高い方です。1980年は76.8%でした。"
+    },
+    {
+      "question": "和歌山県の製材工場数は全国で何位？",
+      "answer": "和歌山県の製材工場数（7.5kW以上）は2024年（確報）に89工場で、47都道府県中15位です。製材品出荷量は85千m³で23位です。"
+    },
+    {
+      "question": "和歌山県の素材生産量は全国で何位？",
+      "answer": "和歌山県の素材生産量は2024年（確報）に128千m³で、47都道府県中32位です。内訳は、すぎが78千m³で33位、ひのきが48千m³で23位です。"
+    },
+    {
+      "question": "和歌山県の林道延長はどのくらい？",
+      "answer": "和歌山県の林道延長は2022年度に2,003kmで、47都道府県中26位です。1980年度は1,182kmでした。"
+    }
+  ]
+}

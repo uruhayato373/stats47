@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "themeKey": "labor-mobility",
+  "areaCode": "35000",
+  "basedOn": [
+    {
+      "rankingKey": "turnover-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "job-change-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "unemployment-rate",
+      "yearCode": "2020"
+    },
+    {
+      "rankingKey": "employment-rate",
+      "yearCode": "2021"
+    },
+    {
+      "rankingKey": "telework-rate",
+      "yearCode": "2022"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "employment-mobility-rate",
+      "yearCode": "2022"
+    }
+  ],
+  "summary": "山口県の有効求人倍率は2022年度に1.6倍で、47都道府県中10位(最も高い方から数えて)です。就職率(公共職業安定所)も2021年度に7.8%で10位でした。一方、失業率は2020年に3.5%で34位、テレワーク率は2022年に9.2%で32位です。離職率は2022年に3.9%で15位、1977年は4.1%でした。",
+  "faq": [
+    {
+      "question": "山口県の有効求人倍率は全国で何位?",
+      "answer": "山口県の有効求人倍率は2022年度に1.6倍で、47都道府県中10位です。1975年度は0.67倍でした。"
+    },
+    {
+      "question": "山口県の失業率は全国で何位?",
+      "answer": "山口県の失業率は2020年に3.5%で、47都道府県中34位です。1975年は2.1%でした。"
+    },
+    {
+      "question": "山口県のテレワーク率は全国で何位?",
+      "answer": "山口県のテレワーク率は2022年に9.2%で、47都道府県中32位です。"
+    },
+    {
+      "question": "山口県の離職率と転職率は全国で何位?",
+      "answer": "2022年の山口県の離職率は3.9%で15位、転職率は4.1%で19位です。1977年は離職率が4.1%、転職率が2.6%でした。"
+    }
+  ]
+}
