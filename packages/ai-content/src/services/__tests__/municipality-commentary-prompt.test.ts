@@ -58,6 +58,14 @@ describe("市区町村の解説の prompt", () => {
     expect(prompt).toContain("修正文は作らず");
     expect(prompt).toContain('"大阪府 大阪市"');
   });
+
+  it("書き手に書かせる除外の理由と指標の説明を、審査にも事実として渡す (根拠無しの誤検知を防ぐ)", () => {
+    const content = { summary: "s", prefectureDistribution: "d", population: "p", faq: [] };
+    const critic = buildMunicipalityCriticPrompt(facts, content, metric);
+    expect(critic).toContain("政令指定都市の行政区");
+    expect(critic).toContain("1年間に出生した子の数です。");
+    expect(buildMunicipalityCommentaryPrompt(facts, metric)).toContain("政令指定都市の行政区");
+  });
 });
 
 describe("出力の読み取り", () => {

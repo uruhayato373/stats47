@@ -29,6 +29,8 @@ export const MUNICIPALITY_COMMENTARY_LENGTHS = {
 } as const;
 
 const RATE_UNIT = /[％%‰]/;
+/** 対象から外す行の理由 (entity policy の決まり。書き手にも審査にも同じ事実として渡す) */
+const EXCLUDED_ROWS_REASON = "政令指定都市の行政区と、東京都の特別区をまとめた合計行は、ほかの行と重なるため外す";
 
 function factsBlock(facts: MunicipalityAiFacts): string {
   return JSON.stringify(
@@ -39,6 +41,7 @@ function factsBlock(facts: MunicipalityAiFacts): string {
       値のある自治体の数: facts.valueCount,
       比べる対象の自治体の数: facts.entityCount,
       対象から外した行の数: facts.excludedEntityCount,
+      外した行の理由: EXCLUDED_ROWS_REASON,
       中央値: facts.median,
       値が正の自治体の数: facts.positiveCount,
       値が負の自治体の数: facts.negativeCount,
@@ -123,6 +126,7 @@ export const MUNICIPALITY_CRITIC_SYSTEM_PROMPT =
 export function buildMunicipalityCriticPrompt(
   facts: MunicipalityAiFacts,
   content: Pick<MunicipalityAiContent, "summary" | "prefectureDistribution" | "population" | "faq">,
+  metric?: MunicipalityCommentaryMetricText,
 ): string {
   return [
     `市区町村ランキング「${facts.title}」の解説を審査してください。修正文は作らず、判定と指摘だけを返します。`,
@@ -134,6 +138,10 @@ export function buildMunicipalityCriticPrompt(
     "- 率・割合の指標を件数のように読ませている",
     "## MINOR とする点",
     "- 同じ内容の繰り返し、読みにくい文、不要に長い文",
+    "",
+    "## 指標の定義 (この文にある定義・説明は根拠として扱う)",
+    `- 単位: ${metric?.unit ?? facts.unit}`,
+    `- 説明: ${metric?.description || "(なし)"}`,
     "",
     "## 事実",
     "```json",

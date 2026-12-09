@@ -116,6 +116,9 @@ async function processKey(key: string, opts: Options): Promise<KeyResult> {
   const item = parseMunicipalityRankingItemSnapshot(await fetchJson(key, "item"));
   const values = parseMunicipalityRankingValuesSnapshot(await fetchJson(key, "values"));
   const facts = buildMunicipalityAiFacts(item, values);
+  // 全自治体が同じ値なら「1 位」が無く、解説が読者価値を持たない (都道府県側の no-variance と同じ判断)。CLI を呼ばない
+  if (facts.top.length === 0 || facts.top[0].value === facts.bottom[facts.bottom.length - 1]?.value)
+    return { ...result, status: "skipped", reason: "no-variance (全自治体が同じ値)" };
   // デプロイ時の生成器 (generate-municipality-ranking.ts) と同じ定義文を監査に渡す
   const metricText = [item.title, item.subtitle ?? "", item.description ?? "", values.unit];
   const metric = { title: facts.title, description: item.description ?? "", unit: values.unit };
@@ -157,7 +160,7 @@ async function processKey(key: string, opts: Options): Promise<KeyResult> {
     if (opts.critic !== "none") {
       const critic = await callClaudeCli({
         model: opts.critic,
-        prompt: buildMunicipalityCriticPrompt(facts, content),
+        prompt: buildMunicipalityCriticPrompt(facts, content, metric),
         systemPrompt: MUNICIPALITY_CRITIC_SYSTEM_PROMPT,
         effort: EFFORT,
         maxThinking: MAX_THINKING,
