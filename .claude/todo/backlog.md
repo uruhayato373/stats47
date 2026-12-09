@@ -69,6 +69,14 @@ updated: 2026-11-01
 
 - **進捗 (2026-12-09)**: ①〜④ を develop に入れた。② よくある質問 4 問 (`buildCityFaq`・テスト 5 件)、③ 人口が近い県内の 5 自治体の表 (databook の `neighbors`・生成時に決定的に選ぶ・テスト 3 件・`nav_surface=city_neighbors`)、④ `AdministrativeArea` の JSON-LD (県を `containedInPlace`)。① の要約は見出しの説明文が人口と増減を既に出すので足さない。localhost (R2 上書き) で高崎市の表・JSON-LD・375px を確認。**残り**: ⑤ 本番反映 (main・オーナー指示。databook はデプロイ (`deploy-workers.yml`) が作り直すので neighbors もそこで R2 に出る) → 反映日から 28 日の判定を improvements.md へ別 ID で引き渡してこのカードを消す。気づき: 東京 23 区の比較先は人口で選ぶので多摩の市が並ぶ (千代田区 → 武蔵村山市など)。区は区同士にするかを判定のときに見る。
 
+### [MUNI-MOVERS-IN-DEF-01] 転入者数 (movers-in) の説明「外国人移動者」が値と合わない
+タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-09] [領域:サイト]
+
+- **証拠**: `data/metrics/movers-in.ts` は subtitle「外国人移動者」・description「転入した外国人移動者の年間人数」(社会・人口統計体系 `A5103`)。市区町村の値は 2024 年の大阪市 203,003 人・横浜市 194,028 人で、外国人だけの転入と読むと大きすぎる。2026-12-09 の市区町村解説の審査が MAJOR で止めた (解説は未作成)。
+- **[仮説]** `A5103` の項目名は「転入者数（外国人移動者を含む）」で、subtitle の「を含む」が落ちた。**検証**: e-Stat の `getMetaInfo` (statsDataId `0000010101`) で `A5103` の名前を引く。
+- **次**: 仮説どおりなら subtitle・description を直す (`metric-config-standards.md`。都道府県のランキングにも効く)。そのあと `generate-municipality-commentary.ts --keys movers-in` で解説を作る。
+- **完了条件**: 定義が e-Stat の項目名と一致し、movers-in の解説が `aiContent: written` になる。
+
 ### [MUNI-AI-FACTS-TIES-01] 市区町村の解説の事実で、同じ順位が境目をまたぐときの「下位 100 自治体の県ごとの数」を作らない
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-09] [領域:サイト]
 

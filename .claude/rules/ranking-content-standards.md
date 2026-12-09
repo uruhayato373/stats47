@@ -71,6 +71,8 @@ author / critic の分離、outbox → develop push → CI 再検証の公開機
   (headless `claude -p`・Sonnet・effort low)。書く → `auditMunicipalityAiContent` → 別リクエストの審査 (MAJOR があれば指摘付きで書き直し、既定 2 回まで)
   を通ったものだけを git に書く。prompt は `packages/ai-content/src/services/prompts/municipality-commentary-prompt.ts`。
   効果の対照群 (改善ログ MUNI-AI-CONTENT-OBS-01 の 8 指標) には 2027-01-08 の判定まで解説を付けない。
+  実測 (2026-12-09・707 指標): Sonnet × Sonnet で不合格 1・1 指標 約 $0.044 (API 換算)・入力 約 7K トークン。書き手 Haiku は 6 指標中 1 件の通過で不採用 (定義の言い換え・順位の向きの取り違え・根拠の無い断定)。
+  審査には、書き手に渡す事実 (外した行の理由・指標の説明) を同じく渡す。渡さないと「根拠が無い」の誤検知で書き直しが増える。
 
 ## 層別処方の原則 (全ページ一律にしない)
 
