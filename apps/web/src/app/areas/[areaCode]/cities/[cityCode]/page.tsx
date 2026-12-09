@@ -2,13 +2,13 @@ import { Suspense } from "react";
 
 import { notFound } from "next/navigation";
 
+import { buildCityFaq } from "@stats47/area-profile";
 import { getMetricConfig } from "@stats47/data-configs";
 import { hrefFor } from "@stats47/data-configs/content/href";
-import { buildCityFaq } from "@stats47/area-profile";
 import { buildCityPageMeta } from "@stats47/ranking";
 
-import { PageHeader, PageShell, PanelGrid } from "@/components/layout";
 import { FaqSection } from "@/components/content";
+import { PageHeader, PageShell, PanelGrid } from "@/components/layout";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 
 import { AdRow, composeAdRows, InFeedAdSlot } from "@/features/ads";
@@ -22,9 +22,9 @@ import { RelatedArticles } from "@/features/content-navigation/RelatedArticles";
 import { readContentRecommendations } from "@/features/content-navigation/server";
 import { MunicipalityWardBreakdownSection } from "@/features/municipalities/server";
 
+import { getRequiredBaseUrl } from "@/lib/env";
 import { CITY_INARTICLE_1, CITY_INARTICLE_2, CITY_INARTICLE_3, CITY_INFEED } from "@/lib/google-adsense";
 import { ogpImageKeys, ogpImageUrl } from "@/lib/metadata/ogp-image";
-import { getRequiredBaseUrl } from "@/lib/env";
 import { UrlPolicy } from "@/lib/url-policy";
 
 import type { MetricPresentation } from "@stats47/types";

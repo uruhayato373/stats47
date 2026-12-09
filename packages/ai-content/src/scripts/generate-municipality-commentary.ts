@@ -10,7 +10,7 @@ import "dotenv/config";
  * もう一度監査してから行う。このスクリプトは R2 に書かない。
  *
  * Claude Code の Bash からは起動しない (大きい stdin が詰まる)。端末で実行する:
- *   NODE_OPTIONS='--conditions react-server' R2_PUBLIC_FETCH_URL=https://storage.stats47.jp \
+ *   NODE_OPTIONS='--conditions react-server' R2_PUBLIC_FETCH_URL=<公開 R2 の URL> \
  *   CLAUDE_CLI_BIN=$HOME/.local/bin/claude npx tsx packages/ai-content/src/scripts/generate-municipality-commentary.ts \
  *     --keys births,deaths | --keys-file <改行区切り>  [--model claude-sonnet] [--critic claude-sonnet|none]
  *     [--retries 2] [--concurrency 3] [--force] [--dry-run] [--report <file>]

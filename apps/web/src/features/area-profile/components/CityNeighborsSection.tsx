@@ -9,7 +9,7 @@ import { ValueTable } from "@/components/surface";
 
 import { navSurfaceProps } from "@/lib/analytics/events";
 
-import { stripPrefectureName } from "../utils/strip-prefecture-name";
+import { stripPrefectureName } from "../utils";
 
 interface Props {
   databook: CityDatabookSnapshot;
