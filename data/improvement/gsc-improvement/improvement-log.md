@@ -13,6 +13,27 @@ GSC（Google Search Console）の継続的追跡と改善施策の記録。
 - **想定効果は必ず根拠を併記**（過去事例 / Google 公式ガイド / 計算式）
 - **実測値は取得コマンドへのリンク併記**
 
+## [MUNI-AI-CONTENT-OBS-01] 市区町村ランキング 10 指標の解説 (データの考察・FAQ) の効果観測 (2026-12-08 本番表示)
+
+- **変えたこと**: 表示の多い市区町村ランキング 10 指標に解説を付けた (079e2e955、`data/municipalities/ai-content/<key>.json`)。backlog `MUNI-AI-CONTENT-EXPAND-01` の ①。
+- **本番反映**: R2 `app/municipalities/ranking/<key>/ai-content.json` の Last-Modified が 2026-12-08 11:43〜11:44Z。2026-12-09 に Googlebot UA の curl で 10 件すべての HTML に「データの考察」があることを確かめた。
+- **処置群**: annual-sales-amount・day-time-population-ratio・elementary-school-count・garbage-total-output・habitable-area・junior-high-school-count・manufacturing-establishments・manufacturing-shipment-amount・total-area-excluding-northern-territories-and-takeshima・total-population。10-22 からの試験の census-population-change-rate-5y は、処置の時期が違うため含めない。
+- **対照群**: 解説の無い市区町村ランキング (1 段の URL) のうち、baseline の表示が処置群の最小 (361) 以上の 8 件。public-assistance-purpose-expense-municipal・restaurant-count・retail-store-count・municipal-resident-tax・high-school-count・population-density-per-km2-inhabitable-area・future-burden-ratio-city・woodland-area。
+- **baseline (2026-11-09〜12-06 の 28 日)**:
+  - 取得コマンド: `node .claude/scripts/metrics/gsc-query.mjs --start 2026-11-09 --end 2026-12-06 --dims page --filter "page*=stats47.jp/municipalities/ranking/" --limit 25000`。1 段の URL `/municipalities/ranking/<key>` だけを集計する。
+
+  | 群 | URL | clicks | imp | CTR | position (imp 加重) |
+  |---|---|---|---|---|---|
+  | 処置群 | 10 | 579 | 11,325 | 5.11% | 7.4 |
+  | 対照群 | 8 | 102 | 3,864 | 2.64% | 7.0 |
+  | 解説の無い 1 段の URL 全体 (参考) | 615 | 789 | 22,687 | 3.48% | 7.8 |
+
+  処置群の clicks の 71% (411) は manufacturing-shipment-amount の 1 件。判定は合計と、この 1 件を除いた 9 件の両方で出す。
+- **想定効果**: 置かない。市区町村ランキングに解説を足した前例は試験の 1 指標だけで、前後の比較は記録していない。閾値エンジンは群の差の差を集計しないので `[target:]` は付けず、手動で判定する。
+- **判定期日と手順**: 2027-01-08 (after 窓 2026-12-09〜2027-01-05 の 28 日 + 取得遅延 3 日)。上と同じコマンドを after 窓で実行し、2 群の CTR と position の変化を差の差で並べる。年末年始で検索の量が動くので、clicks の絶対数ではなく対照群との差で読む。
+- **判定の基準**: 処置群の CTR か position が対照群より良い方向に動いていれば、解説を残し、表示の多い順に次の 10 指標へ広げる。処置群の CTR・position が対照群より悪い方向に動いていれば、広げるのを止めて原因を確かめる (`MUNI-AI-CONTENT-EXPAND-01` の停止条件)。差が対照群の週ごとの揺れより小さければ、もう 28 日観測を延ばす。
+- **交絡**: 同じ窓で、県別解説の生成をやめる変更 (都道府県ランキングの生成側だけ・表示は変わらない) が develop にある。市区町村ランキングの描画は変えていない。
+
 ## [RANKING-VIEW-CONSOLIDATE-01] 同じ指標の見方違いの 118 ページを親のページの計算方法へ統合 (2026-11-25 develop に commit・本番反映日は未定)
 
 - **変えたこと**: 同じ groupKey・同じ題の指標の、親以外のランキングページ 118 件 (親 106 件) を、親のページの計算方法 (`?norm=`) へ 301 で転送した。指標とデータは有効のまま (テーマ・県ページ・商品が使う)。KNOWN・サイトマップ・インデックス対象・一覧から外した。内訳は人口で割った見方 62 件 (dev の値で「親 ÷ 総人口」と全県で比例、比の変動係数 3% 未満) と、分母が人口・面積でない見方 56 件 (親の計算方法に series として公表値を出す)。オーナー決定 (2026-11-25): 見方は 1 ページの計算方法だけに持つ。
