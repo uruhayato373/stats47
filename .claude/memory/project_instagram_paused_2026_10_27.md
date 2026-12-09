@@ -1,6 +1,6 @@
 ---
 name: project_instagram_paused_2026_10_27
-description: 2026-10-27 オーナー判断で Instagram の自動投稿を一旦停止。投稿 workflow 5 本を GitHub 側で disabled_manually、Business Suite 予約の未コミット作業は破棄。コードは残置
+description: 2026-10-27 に Instagram の自動投稿を停止し、2026-12-09 に X・Threads も含めて SNS の投稿を止めた (戦略を練り直すまで再開しない)。workflow は disabled_manually、コードは残置
 metadata:
   node_type: memory
   type: project
@@ -17,3 +17,5 @@ metadata:
 **Why:** 2026-10-11 の継続判断 ([[feedback_portfolio_keep_decision_2026_10]]) を Instagram についてはオーナーが上書きした。
 
 **How to apply:** Instagram の投稿・予約を新しく作らない、無効化した workflow を勝手に enable しない。migration-flow の 3 本は削除済みで、再開するときは git の履歴から戻す (`sns-content-standards.md` §2-4)。関連: [[project_sns_reorg_2026_07]] [[project_instagram_graph_api_setup]]
+
+**2026-12-09 追記**: オーナーが「SNS は一旦撤退して戦略を練り直す段階」と述べ、X と Instagram (Threads も) の投稿を止めると決めた。記録は `sns-content-standards.md` §0・事業戦略 §6・`data/business/domain-stances.json` の channel。`sns-verify-threads-posted.yml` と `sns-weekly-report.yml` を `gh workflow disable` で止め、トークン延長・メトリクス取得・R2 の動画掃除は残した。X の量産 (`/post-x-batch`・`publish-x`) と IG の予約も、オーナーが再開を決めるまで動かさない。
