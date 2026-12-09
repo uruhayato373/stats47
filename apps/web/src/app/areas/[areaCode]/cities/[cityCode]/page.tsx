@@ -4,9 +4,11 @@ import { notFound } from "next/navigation";
 
 import { getMetricConfig } from "@stats47/data-configs";
 import { hrefFor } from "@stats47/data-configs/content/href";
+import { buildCityFaq } from "@stats47/area-profile";
 import { buildCityPageMeta } from "@stats47/ranking";
 
 import { PageHeader, PageShell, PanelGrid } from "@/components/layout";
+import { FaqSection } from "@/components/content";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 
 import { AdRow, composeAdRows, InFeedAdSlot } from "@/features/ads";
@@ -101,6 +103,8 @@ export default async function CityPage({ params }: PageProps) {
 
   const databook = await readDatabook(areaCode, cityCode);
   const meta = databook ? buildCityPageMeta(databook, context.pref.areaName) : null;
+  // 「◯◯市 人口」の問いに本文の文で答える (値はデータブックだけ。MUNI-CITY-PAGE-SNIPPET-01)
+  const faq = databook ? buildCityFaq(databook, context.pref.areaName) : [];
   const relatedMetricKeys = databook
     ? [...new Set([...databook.headlineKeys, ...databook.sections.flatMap((section) => section.metricKeys)])].slice(
         0,
@@ -142,6 +146,7 @@ export default async function CityPage({ params }: PageProps) {
             databook={databook}
             cityShortName={context.cityShortName}
             prefName={context.pref.areaName}
+            afterHighlights={<FaqSection title={`${context.cityShortName}のよくある質問`} items={faq} />}
             adBeforeSections={rowSections.length > 0 && <AdRow cells={rowSections} position="city-row-1" trackingCategory={tracking} wide />}
             adBeforeChapter={{
               "chapter-finance": rowFinance.length > 0 && <AdRow cells={rowFinance} position="city-row-2" trackingCategory={tracking} wide />,

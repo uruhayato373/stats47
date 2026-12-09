@@ -26,6 +26,8 @@ interface Props {
   databook: CityDatabookSnapshot;
   cityShortName: string;
   prefName: string;
+  /** 「特徴」の後に置く節 (ページが組み立てる。よくある質問。MUNI-CITY-PAGE-SNIPPET-01) */
+  afterHighlights?: ReactNode;
   /** 「分野別のデータ」の前に置く広告 (ページが組み立てる。広告の枠の台帳の city) */
   adBeforeSections?: ReactNode;
   /** 章 (CITY_DATABOOK_LAYOUT.chapters の key) の前に置く広告。章が無い市区町村では出ない */
@@ -72,7 +74,7 @@ function nationalRankText(metric: CityDatabookMetric): string {
  * 市区町村ページの本文 (見出しの指標・特徴・分野別の全指標)。値と順位はデータブックの焼き込みだけを使う。
  * 分野は市区町村テーマ、並びと見出しの指標は CITY_DATABOOK_LAYOUT (生成時に決まる)。
  */
-export function CityDatabookView({ databook, cityShortName, prefName, adBeforeSections, adBeforeChapter }: Props) {
+export function CityDatabookView({ databook, cityShortName, prefName, afterHighlights, adBeforeSections, adBeforeChapter }: Props) {
   const metrics = databook.metrics;
   const headline = databook.headlineKeys.flatMap((key) => (metrics[key] ? [metrics[key]] : []));
   const highlights = selectCityHighlights(Object.values(metrics), { limit: CITY_HIGHLIGHTS_LIMIT });
@@ -141,6 +143,8 @@ export function CityDatabookView({ databook, cityShortName, prefName, adBeforeSe
           </SectionCard>
         </PanelGrid>
       )}
+
+      {afterHighlights}
 
       {adBeforeSections}
 
