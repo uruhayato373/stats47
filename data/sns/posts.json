@@ -19542,9 +19542,9 @@
     },
     {
       "id": 701,
-      "status": "draft",
+      "status": "deleted",
       "created_at": "2026-07-16T06:07:32.583Z",
-      "updated_at": "2026-11-07T22:50:22.670Z",
+      "updated_at": "2026-12-09T14:06:58.091Z",
       "platform": "instagram",
       "post_type": "image",
       "media_format": "image",
@@ -19577,13 +19577,14 @@
           "width": 1080,
           "height": 1350
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:06:58.088Z"
     },
     {
       "id": 702,
-      "status": "draft",
+      "status": "deleted",
       "created_at": "2026-07-16T06:07:32.595Z",
-      "updated_at": "2026-11-07T22:50:25.952Z",
+      "updated_at": "2026-12-09T14:06:58.091Z",
       "platform": "instagram",
       "post_type": "image",
       "media_format": "image",
@@ -19616,13 +19617,14 @@
           "width": 1080,
           "height": 1350
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:06:58.088Z"
     },
     {
       "id": 703,
-      "status": "draft",
+      "status": "deleted",
       "created_at": "2026-07-16T06:07:32.606Z",
-      "updated_at": "2026-11-07T22:50:29.619Z",
+      "updated_at": "2026-12-09T14:06:58.091Z",
       "platform": "instagram",
       "post_type": "image",
       "media_format": "image",
@@ -19655,13 +19657,14 @@
           "width": 1080,
           "height": 1350
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:06:58.088Z"
     },
     {
       "id": 704,
-      "status": "draft",
+      "status": "deleted",
       "created_at": "2026-07-16T10:58:49.316Z",
-      "updated_at": "2026-11-07T22:50:33.267Z",
+      "updated_at": "2026-12-09T14:06:58.091Z",
       "platform": "instagram",
       "post_type": "image",
       "domain": "buzz-map",
@@ -19692,7 +19695,8 @@
           "width": 1080,
           "height": 1350
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:06:58.088Z"
     },
     {
       "id": 705,
@@ -36572,12 +36576,12 @@
     },
     {
       "id": 1113,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:40.395Z",
-      "updated_at": "2026-10-11T14:31:40.395Z",
+      "updated_at": "2026-12-09T14:06:58.091Z",
       "platform": "instagram",
       "domain": "area-atlas",
       "content_key": "28000",
@@ -36634,7 +36638,8 @@
           "height": 1350,
           "source": ".local/r2/sns/area-atlas/28000/instagram/stills/slide-3-source-1080x1350.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:06:58.088Z"
     },
     {
       "id": 1114,
@@ -38247,12 +38252,12 @@
     },
     {
       "id": 1129,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:40.660Z",
-      "updated_at": "2026-10-16T01:03:19.215Z",
+      "updated_at": "2026-12-09T14:06:58.091Z",
       "platform": "instagram",
       "domain": "buzz-map",
       "content_key": "migration-inflow-top-decile-muni",
@@ -38289,7 +38294,8 @@
             "key": "sns-assets/instagram/1129/image-1/d210c062259d5d3ce3d7d1cee55cd9ad62b140798f5886a71637d5c55cf93a4b.png"
           }
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:06:58.088Z"
     },
     {
       "id": 1130,
@@ -38339,12 +38345,12 @@
     },
     {
       "id": 1131,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:40.695Z",
-      "updated_at": "2026-10-16T01:03:19.158Z",
+      "updated_at": "2026-12-09T14:06:58.091Z",
       "platform": "instagram",
       "domain": "buzz-map",
       "content_key": "tani-vs-sawa-place-names",
@@ -38381,7 +38387,8 @@
             "key": "sns-assets/instagram/1131/image-1/5f8bc648f6266b9209885f9c1ec0c76efd27706bbce4d53877a0ec58b766bd68.png"
           }
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:06:58.088Z"
     },
     {
       "id": 1132,
@@ -38667,12 +38674,12 @@
     },
     {
       "id": 1135,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:40.789Z",
-      "updated_at": "2026-10-19T00:51:56.743Z",
+      "updated_at": "2026-12-09T14:06:58.091Z",
       "platform": "instagram",
       "domain": "household-receipt",
       "content_key": "28000-2024",
@@ -38733,16 +38740,17 @@
           "height": 1350,
           "source": ".local/r2/sns/household-receipt/28000-2024/instagram/stills/slide-3-source-1080x1350.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:06:58.088Z"
     },
     {
       "id": 1136,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:40.809Z",
-      "updated_at": "2026-10-11T14:31:40.809Z",
+      "updated_at": "2026-12-09T14:06:58.091Z",
       "platform": "instagram",
       "domain": "rank-routes",
       "content_key": "bread-consumption-expenditure-2014-2024-28-27-33-26",
@@ -38799,7 +38807,8 @@
           "height": 1350,
           "source": ".local/r2/sns/rank-routes/bread-consumption-expenditure-2014-2024-28-27-33-26/instagram/stills/slide-3-source-1080x1350.png"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:06:58.088Z"
     },
     {
       "id": 1137,
@@ -40327,12 +40336,12 @@
     },
     {
       "id": 1160,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:41.453Z",
-      "updated_at": "2026-10-16T01:04:07.645Z",
+      "updated_at": "2026-12-09T14:06:58.091Z",
       "platform": "instagram",
       "domain": "ranking",
       "content_key": "natto-consumption-expenditure",
@@ -40369,7 +40378,8 @@
             "key": "sns-assets/instagram/1160/image-1/571e3d0d04ad8e68b489778dca98a577544f5dc2f506a21d2dcbbd2173a6adc9.png"
           }
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:06:58.088Z"
     },
     {
       "id": 1161,
@@ -41117,12 +41127,12 @@
     },
     {
       "id": 1172,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-11T14:31:41.898Z",
-      "updated_at": "2026-10-11T14:35:10.949Z",
+      "updated_at": "2026-12-09T14:06:58.091Z",
       "platform": "instagram",
       "domain": "ranking-quiz-reel",
       "content_key": "shochu-consumption-expenditure",
@@ -41153,7 +41163,8 @@
           "mime": "video/mp4",
           "source": ".local/r2/sns/ranking-quiz-reel/shochu-consumption-expenditure/instagram/reel.mp4"
         }
-      ]
+      ],
+      "deleted_at": "2026-12-09T14:06:58.088Z"
     },
     {
       "id": 1173,
@@ -42027,12 +42038,12 @@
     },
     {
       "id": 1189,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-19T00:52:47.032Z",
-      "updated_at": "2026-10-19T03:03:02.224Z",
+      "updated_at": "2026-12-09T14:06:58.091Z",
       "platform": "instagram",
       "domain": "note",
       "content_key": "a-kakei-aichi",
@@ -42142,7 +42153,8 @@
           "sha256": "acdd9abfc1444320e92261ef39a7ffbdde030365584a1f4f43d30332ce8d5c15",
           "bytes": 19562
         }
-      }
+      },
+      "deleted_at": "2026-12-09T14:06:58.088Z"
     },
     {
       "id": 1190,
@@ -42220,12 +42232,12 @@
     },
     {
       "id": 1191,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-19T00:52:56.249Z",
-      "updated_at": "2026-10-19T03:03:02.224Z",
+      "updated_at": "2026-12-09T14:06:58.091Z",
       "platform": "instagram",
       "domain": "note",
       "content_key": "a-kakei-aomori",
@@ -42335,7 +42347,8 @@
           "sha256": "681e13bb3c2b1302d40837c2686b3e3284a380f22240541161dad319ef466d9c",
           "bytes": 19534
         }
-      }
+      },
+      "deleted_at": "2026-12-09T14:06:58.088Z"
     },
     {
       "id": 1192,
@@ -42413,12 +42426,12 @@
     },
     {
       "id": 1193,
-      "status": "draft",
+      "status": "deleted",
       "approval": {
         "state": "pending"
       },
       "created_at": "2026-10-19T00:54:04.121Z",
-      "updated_at": "2026-10-19T03:03:02.224Z",
+      "updated_at": "2026-12-09T14:06:58.091Z",
       "platform": "instagram",
       "domain": "note",
       "content_key": "a-kakei-hokkaido",
@@ -42528,7 +42541,8 @@
           "sha256": "35ce003854d54b891df783cf9bede28c9aa3e3156c704aea84bd063ad4bb1a21",
           "bytes": 19529
         }
-      }
+      },
+      "deleted_at": "2026-12-09T14:06:58.088Z"
     },
     {
       "id": 1194,
