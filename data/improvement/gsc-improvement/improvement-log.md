@@ -13,6 +13,22 @@ GSC（Google Search Console）の継続的追跡と改善施策の記録。
 - **想定効果は必ず根拠を併記**（過去事例 / Google 公式ガイド / 計算式）
 - **実測値は取得コマンドへのリンク併記**
 
+## [AREA-THEME-COMMENTARY-OBS-01] 都道府県×テーマのページ 3 テーマ × 47 県に解説とよくある質問を付ける (2026-12-09 生成・本番は次の main 反映)
+
+- **何をしたか**: `/areas/<県>/<テーマ>` は本文がほぼ図だけで、文章は説明文の 1 文だった。製造業・少子高齢化・人口動態の 3 テーマ × 47 県 = 141 ページに、
+  その県の値・年・全国順位だけで書いた解説 (200〜380 字) とよくある質問 (3〜4 問) を付ける。本文は `data/areas/theme-commentary/<テーマ>/<県>.json`、
+  デプロイ時に配信値で監査して通ったものだけ R2 `app/areas/<県>/themes/<テーマ>/commentary.json` へ出す。書き手と審査は headless `claude -p`
+  (Sonnet・effort low)。141 件すべて 1〜3 回目で監査と審査を通過、API 換算 $4.26 (1 件 約 $0.03)。
+- **試験の組み方**: 表示回数の順に交互に割り付けた。付ける群 = manufacturing・aging-society・population-dynamics、付けない対照群 =
+  fishery-marine・labor-wages・climate。対照群には判定まで解説を付けない。
+- **基準 (2026-11-08〜12-05、GSC の page 次元、`/areas/<県>/<テーマ>`)**:
+  付ける群 manufacturing 47 URL / 46 click / 2,588 imp / 順位 8.1、aging-society 37 URL / 29 click / 2,006 imp / 7.7、population-dynamics 46 URL / 25 click / 1,852 imp / 14.5。
+  対照群 fishery-marine 47 URL / 60 click / 2,163 imp / 8.4、labor-wages 46 URL / 16 click / 1,949 imp / 18.1、climate 46 URL / 18 click / 1,721 imp / 13.1。
+- **想定効果**: 置かない [根拠が無い: このサイトで解説の効果判定はまだ 1 件も確定していない (最初は MUNI-AI-CONTENT-OBS-01 の 2027-01-08)]。
+- **判定**: 本番反映の 28 日後。付ける群と対照群の、反映前後 28 日の表示・クリック・順位の変化を比べる。日付は反映日が決まったら追記する。
+- **検証コマンド**: `node .claude/scripts/metrics/gsc-query.mjs --start <開始> --end <終了> --dims page --filter "page*=stats47.jp/areas/" --limit 25000` を
+  `/areas/<県>/<テーマ>` の第 2 区分 (テーマ) で集計する。
+
 ## [MUNI-RELEASE-2026-12-09] 市区町村ページの比較表・よくある質問・JSON-LD と、市区町村ランキング 718 指標の解説を本番に出した
 
 - **反映**: 2026-12-09 (PR #1334 → main `4f6fb9fb2`、deploy-workers run 48238243336 success)。
