@@ -13,6 +13,17 @@ GSC（Google Search Console）の継続的追跡と改善施策の記録。
 - **想定効果は必ず根拠を併記**（過去事例 / Google 公式ガイド / 計算式）
 - **実測値は取得コマンドへのリンク併記**
 
+## [MUNI-AI-CONTENT-OBS-02] 市区町村ランキングの解説を、表示の多い 97 指標へ広げる (2026-12-09 生成・本番は次の main 反映)
+
+- **対象**: 解説の無い市区町村ランキングのうち、GSC 2026-11-09〜12-06 の表示が 50 以上の 99 指標 (OBS-01 の対照群 8 指標は除く) のうち、公開中の 97 指標 (manufacturing-shipment・per-taxpayer-income は市区町村ランキングとして公開されていない旧 URL で、解説が出ないので外した)。
+  生成は `packages/ai-content/src/scripts/generate-municipality-commentary.ts` (決定的な監査と別リクエストの審査を通ったものだけ)。
+- **基準 (2026-11-09〜12-06・28 日)**: 97 URL / クリック 465 / 表示 12,340 / CTR 3.77% / 表示加重の平均順位 8.1。
+  取得: `node .claude/scripts/metrics/gsc-query.mjs --start 2026-11-09 --end 2026-12-06 --dims page --filter "page*=stats47.jp/municipalities/ranking/" --limit 25000`
+- **想定効果**: 置かない ([target] 無し)。OBS-01 の 10 指標の差の差が出るまで、量の根拠になる過去事例が無い。
+- **判定**: 本番反映日から 28 日後に、同じ期間の対照群 8 指標と CTR・平均順位の差の差で見る。期日は本番反映日が決まったら
+  improvements.md の OBS-01 の行と同じ判定に入れる。OBS-01 が悪化 (対照群より CTR か順位が悪い) を示したら、この 97 指標の解説も
+  R2 から外す (`data/municipalities/ai-content/` から消して再生成する)。生成: 98 回の生成で監査・審査の不合格 0、計 $4.40 (API 換算)。
+
 ## [MUNI-AI-CONTENT-OBS-01] 市区町村ランキング 10 指標の解説 (データの考察・FAQ) の効果観測 (2026-12-08 本番表示)
 
 - **変えたこと**: 表示の多い市区町村ランキング 10 指標に解説を付けた (079e2e955、`data/municipalities/ai-content/<key>.json`)。backlog `MUNI-AI-CONTENT-EXPAND-01` の ①。
