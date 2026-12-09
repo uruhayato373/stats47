@@ -148,6 +148,17 @@ export const CityDatabookSnapshotSchema = z
     ),
     metrics: z.record(z.string(), CityDatabookMetricSchema),
     wardBreakdown: CityDatabookWardBreakdownSchema.optional(),
+    neighbors: z
+      .array(
+        z
+          .object({
+            areaCode: z.string().regex(/^\d{5}$/),
+            areaName: z.string().min(1),
+            values: z.record(z.string(), z.number().finite()),
+          })
+          .strict()
+      )
+      .optional(),
   })
   .strict();
 

@@ -210,10 +210,10 @@ export function auditRow(row, options = {}) {
     }
   }
 
-  // prefectureCommentary: 件数 + 各字数
-  if (!prefectureCommentary) {
-    add("blocker", "missing-pref-commentary", "prefectureCommentary (県別解説) が空");
-  } else {
+  // prefectureCommentary: 件数 + 各字数。
+  // 県別解説はサイトに表示していないので 2026-12-08 から生成しない (オーナー決定)。空は正常で、
+  // それ以前に公開した解説が残っているときだけ、Kindle の原稿が読むので従来どおり検査する
+  if (prefectureCommentary) {
     let pc = null;
     try { pc = typeof prefectureCommentary === "string" ? JSON.parse(prefectureCommentary) : prefectureCommentary; }
     catch { add("blocker", "pref-parse", "prefectureCommentary の JSON parse 失敗"); }

@@ -48,6 +48,18 @@ export function failedRunsLast24h(runs, now) {
     .map((r) => ({ workflow: r.workflowName, branch: r.headBranch, event: r.event, createdAt: r.createdAt, url: r.url }));
 }
 
+/** 失敗した run をワークフロー名ごとにまとめる (件数の多い順。同じ原因の繰り返しを 1 行にするため) */
+export function groupByWorkflow(runs) {
+  const groups = new Map();
+  for (const r of runs) {
+    const g = groups.get(r.workflow) ?? { workflow: r.workflow, count: 0, latestUrl: r.url, latestAt: r.createdAt };
+    g.count += 1;
+    if (Date.parse(r.createdAt) > Date.parse(g.latestAt)) Object.assign(g, { latestUrl: r.url, latestAt: r.createdAt });
+    groups.set(r.workflow, g);
+  }
+  return [...groups.values()].sort((a, b) => b.count - a.count || a.workflow.localeCompare(b.workflow));
+}
+
 /** 機械が立てたアラートの Issue (ラベルが auto-generated か、-alert で終わる) */
 export function alertIssues(issues) {
   const isAlert = (name) => name === 'auto-generated' || name.endsWith('-alert');
@@ -91,7 +103,7 @@ export function morningSummary({ root, now = new Date(), exec = execFileSync }) 
   }
   return {
     generatedAt: now.toISOString(),
-    failedRuns: runs ? listed(failedRunsLast24h(runs, now)) : null,
+    failedRuns: runs ? (() => { const failed = failedRunsLast24h(runs, now); return { ...listed(failed), workflows: groupByWorkflow(failed) }; })() : null,
     alertIssues: issues ? listed(alertIssues(issues)) : null,
     dueCards: todo ? listed(todo.dueCards) : null,
     waitingApproval: todo ? todo.waitingApproval : null,
@@ -99,11 +111,20 @@ export function morningSummary({ root, now = new Date(), exec = execFileSync }) 
   };
 }
 
+const WORKFLOW_LIMIT = 3;
+/** 通知用の内訳「・名前 ×件数」(古い要約で workflows が無ければ空) */
+function workflowBreakdown(workflows) {
+  if (!workflows?.length) return '';
+  const shown = workflows.slice(0, WORKFLOW_LIMIT).map((w) => `${w.workflow} ×${w.count}`);
+  const rest = workflows.length - shown.length;
+  return `・${shown.join('、')}${rest > 0 ? `、ほか ${rest} 種` : ''}`;
+}
+
 /** 通知・表示に出す「見るべきもの」の行 (0 件のものは出さない) */
 export function summaryAttention(summary) {
   if (!summary) return [];
   return [
-    summary.failedRuns?.count ? `CI の失敗 ${summary.failedRuns.count} 件 (24 時間)` : null,
+    summary.failedRuns?.count ? `CI の失敗 ${summary.failedRuns.count} 件 (24 時間${workflowBreakdown(summary.failedRuns.workflows)})` : null,
     summary.alertIssues?.count ? `アラート Issue ${summary.alertIssues.count} 件` : null,
     summary.dueCards?.count ? `期日が来たカード ${summary.dueCards.count} 枚` : null,
     ...(summary.errors ?? []).map((e) => `要約を読めなかった (${e})`),
@@ -114,10 +135,14 @@ export function formatSummary(summary) {
   const section = (title, part, line) => [
     `${title}: ${part ? `${part.count} 件` : '読めなかった'}`,
     ...(part?.items ?? []).map((item) => `  - ${line(item)}`),
-    ...(part && part.count > part.items.length ? [`  … ほか ${part.count - part.items.length} 件`] : []),
+    ...(part && (part.hidden ?? part.count - part.items.length) > 0 ? [`  … ほか ${part.hidden ?? part.count - part.items.length} 件`] : []),
   ];
+  const failedRuns = summary.failedRuns?.workflows
+    ? { count: summary.failedRuns.count, items: summary.failedRuns.workflows, hidden: 0 }
+    : summary.failedRuns;
+  const runLine = (r) => (r.latestUrl ? `${r.workflow} ×${r.count} (最新 ${r.latestUrl})` : `${r.workflow} (${r.branch}・${r.event}) ${r.url}`);
   return [
-    ...section('直近 24 時間に失敗した GitHub Actions', summary.failedRuns, (r) => `${r.workflow} (${r.branch}・${r.event}) ${r.url}`),
+    ...section('直近 24 時間に失敗した GitHub Actions', failedRuns, runLine),
     ...section('開いているアラート Issue', summary.alertIssues, (i) => `#${i.number} ${i.title} [${i.labels.join(', ')}]`),
     ...section('期日が今日以前のカード', summary.dueCards, (c) => `${c.due} ${c.id ? `[${c.id}] ` : ''}${c.title} (${c.source})`),
     `承認待ち ([待ち:承認]): ${summary.waitingApproval ?? '読めなかった'} 枚`,

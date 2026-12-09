@@ -13,6 +13,8 @@ ranking の ai-content (考察/構造解釈/時系列/相関/FAQ/県別解説) �
 critic (`ranking-content-critic`) / 人間はこれに従う。2026-07-12 に旧ランキング品質改修計画の
 運用スペック（コンテンツ仕様・パイプライン・分業）を本 rule へ抽出し、運用 SSOT を `.claude/` に一本化した。旧版が必要な場合は Git 履歴を参照する。
 
+**県別解説 (`prefectureCommentary`) は 2026-12-08 から生成しない** (オーナー決定)。表示部品は 2026-06-02 (c67e941f8) に「低価値・定型文」として削除済みで、本番の HTML に入らないので SEO に効かない。出力の約 8 割を占めていた。読むのは Kindle の原稿 (`ai-content-composer.ts`。無ければ「県別に見る」の節を飛ばす) だけ。それ以前に公開した解説は R2 に残り、監査はあるときだけ検査する。表示に戻すなら、先に GSC で 6 月の前後を比べてから生成を戻す。
+
 > **役割分担**: 戦略・KPI 目標は `docs/00_プロジェクト管理/02_事業戦略.md`
 > （T1〜T4・成長レバー）。
 > Wave 進捗・生成の状態は **ai-content 是正キュー** (`data/ai-content/remediation/` + `build-ai-content-queue.mjs`、
@@ -65,6 +67,12 @@ author / critic の分離、outbox → develop push → CI 再検証の公開機
   `basedOn` の年か件数が配信値と違えば書き直すまで出ない。
 - **書く手順**: 事実を見て本文を書く → `npx tsx packages/ranking/src/scripts/generate-municipality-ranking.ts --key <key> --source-base https://storage.stats47.jp --output-root <一時dir>` で
   `"aiContent": "written"` を確認 → critic (ranking-content-critic に別契約である旨を渡す) が PASS → develop へ。
+- **量産 (2026-12-09〜)**: `packages/ai-content/src/scripts/generate-municipality-commentary.ts --keys-file <一覧>` を端末で回す
+  (headless `claude -p`・Sonnet・effort low)。書く → `auditMunicipalityAiContent` → 別リクエストの審査 (MAJOR があれば指摘付きで書き直し、既定 2 回まで)
+  を通ったものだけを git に書く。prompt は `packages/ai-content/src/services/prompts/municipality-commentary-prompt.ts`。
+  効果の対照群 (改善ログ MUNI-AI-CONTENT-OBS-01 の 8 指標) には 2027-01-08 の判定まで解説を付けない。
+  実測 (2026-12-09・707 指標): Sonnet × Sonnet で不合格 1・1 指標 約 $0.044 (API 換算)・入力 約 7K トークン。書き手 Haiku は 6 指標中 1 件の通過で不採用 (定義の言い換え・順位の向きの取り違え・根拠の無い断定)。
+  審査には、書き手に渡す事実 (外した行の理由・指標の説明) を同じく渡す。渡さないと「根拠が無い」の誤検知で書き直しが増える。
 
 ## 層別処方の原則 (全ページ一律にしない)
 
@@ -278,12 +286,11 @@ quarantine は持たない。
 
 1. `build-ai-content-queue.mjs --scope all` で R2 から対象を再導出する。
 2. 極小の structured generateContent で preflight する。ListModels は失敗時の候補提示にしか使わない。
-3. author は response schema で FAQ 5 件を固定する。県別解説の件数・順位は schema に持たせず (47 件の制約付き配列は 2026-11-22 まで HTTP 400 だった)、`audit-ai-content.mjs` の blocker が観測地域全件を検査する。既存の決定的監査に落ちた候補は公開しない。
+3. author は response schema で FAQ 5 件と faq / regionalAnalysis / insights の 3 節を固定する (県別解説は出力させない)。既存の決定的監査に落ちた候補は公開しない。
 3a. 監査の前に、プロンプトの呼び名に反して書かれた「全国平均」を呼び名 (「N都道府県の単純平均」) へ置き換える。置き換えるのは文が崩れない箇所だけで、崩れる箇所は残して監査に落とさせる (`packages/ai-content/src/services/national-average-fix.ts`。2026-12-03)。
-3c. 県別解説の地域コード・順位・値は LLM に書かせない。生成の直後に観測値 (build-input の `allPrefectures`) から県名で引いて上書きする。以前はコードを LLM に推定させていて、中国地方などで 1 つずれたコードを付けて pref-data-mismatch で落ち続けた。観測値に無い県名は残して監査に落とさせる (`packages/ai-content/src/services/prefecture-facts-fill.ts`。2026-12-03)。
-3d. 県別解説を AI に書かせるのは上位 5 県と下位 5 県だけで、残りの県は観測値から定型文で作る (順位帯・地方内の位置・比較基準値との距離・前後の県との間隔。数字を書かず 60〜120 字。20 県未満の指標は全県を AI が書く)。審査には定型文の本文を渡さず、照合表の平均と県数は全県で数える (`packages/ai-content/src/services/prefecture-commentary-template.ts`。2026-12-08 オーナー決定。同じ指標・同じ差し戻し 1 回で出力 16,272 → 9,748 トークン、$0.306 → $0.225)。
+3c. 意味レビューの照合表 (平均・平均の上下の県数・上位 5 県の合計・地方内の番手) は、生成に渡した観測値 (build-input の `allPrefectures`) から作る。以前は県別解説の項目の順位と値から作っていたので、県別解説をやめても FAQ の数の照合は残す (`gemini-content-critic.ts` の `observed`)。
 3b. 対象の並びは、解説の無いページ (`missing`) が先、年が古いだけのページ (`stale-year`) が後。それぞれの中は表示回数の順 (`packages/ops/src/ai-content/lib/generation-order.mjs`。2026-12-03)。
-4. 生成と別の Gemini リクエストが意味品質を `PASS | REVISE` で審査する。`REVISE` は指摘付きで最大 1 回だけ再生成する。指摘が一部の節だけなら、その節だけを書き直させて前回の候補に重ね、監査と審査を最初から通す (出力の約 8 割を占める県別解説を、指摘が無ければ書き直さない。`overall` を含む指摘と 4 節すべての指摘は全体を作り直す。`packages/ai-content/src/services/critic-revision.ts`。2026-12-08)。
+4. 生成と別の Gemini リクエストが意味品質を `PASS | REVISE` で審査する。`REVISE` は指摘付きで最大 1 回だけ再生成する。指摘が一部の節だけなら、その節だけを書き直させて前回の候補に重ね、監査と審査を最初から通す (`overall` を含む指摘と全節への指摘は全体を作り直す。`packages/ai-content/src/services/critic-revision.ts`。2026-12-08)。
 5. PASS 分だけ outbox へ書き、develop へコミットする。CI からの push は後続 workflow を発火しないため、`publish-ai-content.yml` を明示 dispatch し、run 成功まで待つ。
 6. 件数・通過率・author/critic リクエスト数・トークン数を `data/ai-content/` へ記録する。生成本文と prompt は記録しない。
 

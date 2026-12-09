@@ -77,21 +77,20 @@ describe("出力テンプレートが禁止パターンを実演しない", () =
 
   it("プレースホルダは <…> 形式で書かれている", () => {
     const template = extractJsonTemplate(buildRankingContentPrompt(input));
-    expect(template).toContain('"<都道府県名>"');
+    expect(template).toContain('"<Markdown形式。後述のルール参照>"');
   });
 
   it("テンプレート自体が壊れていない (必須キーが残っている)", () => {
     const template = extractJsonTemplate(buildRankingContentPrompt(input));
-    for (const key of ["faq", "regionalAnalysis", "insights", "prefectureCommentary", "areaName", "commentary"]) {
+    for (const key of ["faq", "regionalAnalysis", "insights"]) {
       expect(template).toContain(`"${key}"`);
     }
   });
 
-  it("県別解説に地域コード・順位・値を書かせない (観測値から足すので出力トークンの無駄)", () => {
-    const template = extractJsonTemplate(buildRankingContentPrompt(input));
-    for (const key of ["areaCode", "rank", "value"]) {
-      expect(template).not.toContain(`"${key}"`);
-    }
+  it("県別解説を書かせない (サイトに表示していないので生成しない・2026-12-08)", () => {
+    const prompt = buildRankingContentPrompt(input);
+    expect(prompt).not.toContain("prefectureCommentary");
+    expect(prompt).not.toContain('"commentary"');
   });
 });
 
@@ -136,21 +135,5 @@ describe("集合の数え方を機械で渡す", () => {
     expect(prompt).toContain("平均を上回る数: 2府県");
     expect(prompt).toContain("平均を下回る数: 1県");
     expect(prompt).not.toMatch(/上位5県の値|上回る県: \d/);
-  });
-});
-
-describe("県別解説を注目県だけに絞る (2026-12-08)", () => {
-  it("対象を渡すと、その県名と件数だけを書かせ、全県を書かせる指示を出さない", () => {
-    const targets = [input.allPrefectures[0].areaName];
-    const prompt = buildRankingContentPrompt(input, { commentaryTargets: targets });
-    expect(prompt).toContain(`次の 1 県だけ`);
-    expect(prompt).toContain(targets[0]);
-    expect(prompt).toContain("必ず 1 件すべて含める");
-    expect(prompt).not.toContain(`全 ${input.totalCount} 都道府県について`);
-  });
-
-  it("対象を渡さなければ従来どおり全県を書かせる", () => {
-    const prompt = buildRankingContentPrompt(input);
-    expect(prompt).toContain(`全 ${input.totalCount} 都道府県`);
   });
 });

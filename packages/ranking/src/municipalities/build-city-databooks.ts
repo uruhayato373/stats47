@@ -6,6 +6,7 @@ import type { CityDatabookTheme } from '@stats47/data-configs/geo-scope';
 import type {
   CityDatabookMetric,
   CityDatabookMetricBasis,
+  CityDatabookNeighbor,
   CityDatabookPopulationChange,
   CityDatabookSection,
   CityDatabookSnapshot,
@@ -148,6 +149,35 @@ function previousPopulationOf(
   return result;
 }
 
+/** 「人口が近い県内の市区町村」に載せる数 (MUNI-CITY-PAGE-SNIPPET-01 ③)。 */
+export const CITY_DATABOOK_NEIGHBOR_LIMIT = 5;
+
+/**
+ * 同じ県のデータブックを持つ市区町村から、人口が自分に近い順に最大 limit 件を選ぶ。
+ * 差が同じなら市区町村コード順 (決定的)。値は自分の見出しの指標のうち、相手に値のあるものだけを写す。
+ */
+function selectNeighbors(
+  self: CityDatabookSnapshot,
+  candidates: readonly CityDatabookSnapshot[],
+  populationMetricKey: string,
+  limit: number
+): CityDatabookNeighbor[] {
+  const population = self.metrics[populationMetricKey]?.value;
+  if (population === undefined) return [];
+  return candidates
+    .filter((other) => other.areaCode !== self.areaCode && other.metrics[populationMetricKey] !== undefined)
+    .map((other) => ({ other, gap: Math.abs(other.metrics[populationMetricKey]!.value - population) }))
+    .sort((a, b) => a.gap - b.gap || a.other.areaCode.localeCompare(b.other.areaCode))
+    .slice(0, limit)
+    .map(({ other }) => ({
+      areaCode: other.areaCode,
+      areaName: other.areaName,
+      values: Object.fromEntries(
+        self.headlineKeys.flatMap((key) => (other.metrics[key] ? [[key, other.metrics[key]!.value] as const] : []))
+      ),
+    }));
+}
+
 /**
  * 市区町村ランキングの配信値を市区町村ごとに束ねて、市区町村ページのデータブックを作る (純粋関数)。
  *
@@ -155,6 +185,7 @@ function previousPopulationOf(
  * - 県内順位は全国順位の順に県ごとに数える
  * - 節は市区町村テーマの順。先に出た節で載せた指標は重ねず、指標が 0 件の節は出さない
  * - 見出しは値のある指標だけ。人口が無い市区町村は作らない (title が人口を使うため)
+ * - neighbors は同じ県でデータブックを作った市区町村から、人口が近い順に最大 5 件 (自分は除く)
  */
 export function buildCityDatabooks(input: BuildCityDatabooksInput): Map<string, CityDatabookSnapshot> {
   const metricsByCity = new Map<string, Record<string, CityDatabookMetric>>();
@@ -213,6 +244,20 @@ export function buildCityDatabooks(input: BuildCityDatabooksInput): Map<string, 
       ),
       ...(input.wardBreakdowns?.get(entity.code) ? { wardBreakdown: input.wardBreakdowns.get(entity.code)! } : {}),
     });
+  }
+
+  const byPrefecture = new Map<string, CityDatabookSnapshot[]>();
+  for (const book of result.values()) {
+    byPrefecture.set(book.prefectureCode, [...(byPrefecture.get(book.prefectureCode) ?? []), book]);
+  }
+  for (const [code, book] of result) {
+    const neighbors = selectNeighbors(
+      book,
+      byPrefecture.get(book.prefectureCode) ?? [],
+      input.populationMetricKey,
+      CITY_DATABOOK_NEIGHBOR_LIMIT
+    );
+    result.set(code, { ...book, neighbors });
   }
   return result;
 }

@@ -9,7 +9,7 @@ import {
   SLOTS, buildSteps, coveredBySlot, lastOccurrence, notificationText, planRun, planSlot, readRecords, runDailyTask, runSteps,
 } from '../daily-task.mjs';
 import { RECORD_FILE } from '../record.mjs';
-import { alertIssues, failedRunsLast24h, ghQueries, localDate, morningSummary, summaryAttention, todoSummary } from '../morning-summary.mjs';
+import { alertIssues, failedRunsLast24h, formatSummary, ghQueries, groupByWorkflow, localDate, morningSummary, summaryAttention, todoSummary } from '../morning-summary.mjs';
 
 /**
  * 日次タスク (Claude のスケジュール済みタスク stats47-daily が毎朝起こす) の枠の選び方と、段の失敗の切り離し。
@@ -256,6 +256,18 @@ test('通知は失敗・要約の要確認・段の通知を並べ、何も無�
   // 承認待ちの枚数だけでは異常にしない
   assert.equal(notificationText({ steps: [okStep], summary: { ...summary, failedRuns: { count: 0, items: [] }, dueCards: { count: 0, items: [] } } }), '異常なし (承認待ち 12 枚)');
   assert.deepEqual(summaryAttention({ failedRuns: null, alertIssues: null, dueCards: null, waitingApproval: null, errors: ['gh run list: no auth'] }), ['要約を読めなかった (gh run list: no auth)']);
+});
+
+test('同じワークフローの失敗の繰り返しは 1 行にまとめ、通知に内訳を出す (29 件が 1 つの原因だった 2026-12-08 の再発防止)', () => {
+  const run = (workflow, hour) => ({ workflow, branch: 'develop', event: 'push', createdAt: `2026-12-07T${String(hour).padStart(2, '0')}:00:00Z`, url: `${workflow}-${hour}` });
+  const failed = [run('Gate', 14), run('Gate', 23), run('Other', 15), run('Gate', 16), run('Third', 1), run('Fourth', 2)];
+  const workflows = groupByWorkflow(failed);
+  assert.deepEqual(workflows.map((w) => [w.workflow, w.count, w.latestUrl]), [['Gate', 3, 'Gate-23'], ['Fourth', 1, 'Fourth-2'], ['Other', 1, 'Other-15'], ['Third', 1, 'Third-1']]);
+  const summary = { failedRuns: { count: 6, items: failed, workflows }, alertIssues: { count: 0, items: [] }, dueCards: { count: 0, items: [] }, waitingApproval: 0, errors: [] };
+  assert.deepEqual(summaryAttention(summary), ['CI の失敗 6 件 (24 時間・Gate ×3、Fourth ×1、Other ×1、ほか 1 種)']);
+  const text = formatSummary(summary);
+  assert.match(text, /失敗した GitHub Actions: 6 件\n  - Gate ×3 \(最新 Gate-23\)/);
+  assert.doesNotMatch(text, /ほか \d+ 件/);
 });
 
 // ---- 朝の要約 (読むだけ) ----

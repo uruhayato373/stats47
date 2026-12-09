@@ -9,7 +9,7 @@ import {
 } from "../critic-revision";
 
 /**
- * 守る意図 (2026-12-08): 指摘が一部の節だけなら、出力の約 8 割を占める 47 県の県別解説を書き直さない。
+ * 守る意図 (2026-12-08): 指摘が一部の節だけなら、指摘の無い節を書き直さない (出力は費用の約 6 割)。
  * ただし、どこを直すか決められない指摘では従来どおり全体を作り直し、書き直しが欠けた候補は公開へ進めない。
  */
 const issue = (section: string, severity = "MAJOR") => ({ section, severity, message: `${section} の指摘` });
@@ -23,20 +23,20 @@ describe("planCriticRevision", () => {
     expect(planCriticRevision([issue("faq", "MINOR"), issue("regionalAnalysis")])).toEqual(["regionalAnalysis"]);
   });
 
-  it("overall を含む・4 節すべて・MINOR だけのときは全体を作り直す (null)", () => {
+  it("overall を含む・全節・MINOR だけ・書き直せない節のときは全体を作り直す (null)", () => {
     expect(planCriticRevision([issue("overall"), issue("faq")])).toBeNull();
-    expect(
-      planCriticRevision([issue("faq"), issue("regionalAnalysis"), issue("insights"), issue("prefectureCommentary")]),
-    ).toBeNull();
+    expect(planCriticRevision([issue("faq"), issue("regionalAnalysis"), issue("insights")])).toBeNull();
+    // 県別解説は生成しない (2026-12-08)。古い審査が県別解説を指しても、節を決められないので全体を作り直す
+    expect(planCriticRevision([issue("prefectureCommentary")])).toBeNull();
     expect(planCriticRevision([issue("faq", "MINOR")])).toBeNull();
   });
 });
 
 describe("mergeRevisedSections", () => {
-  const previous = { faq: "旧FAQ", regionalAnalysis: "旧地域", insights: "旧考察", prefectureCommentary: { items: [1] } };
+  const previous = { faq: "旧FAQ", regionalAnalysis: "旧地域", insights: "旧考察" };
 
-  it("書き直した節だけを差し替え、県別解説は前回のものを残す", () => {
-    const merged = mergeRevisedSections(previous, { insights: "新考察", prefectureCommentary: "勝手に返した" }, ["insights"]);
+  it("書き直した節だけを差し替え、指摘の無い節は前回のものを残す", () => {
+    const merged = mergeRevisedSections(previous, { insights: "新考察", faq: "勝手に返した" }, ["insights"]);
     expect(merged).toEqual({ ...previous, insights: "新考察" });
   });
 
@@ -46,12 +46,11 @@ describe("mergeRevisedSections", () => {
 });
 
 describe("buildSectionRevisionPrompt", () => {
-  it("書き直す節を名指しし、残す短い節は参考に渡すが、長い県別解説は渡さない", () => {
-    const previous = { faq: { items: [] }, regionalAnalysis: "残す地域分析", insights: "旧考察", prefectureCommentary: { items: ["長い解説"] } };
+  it("書き直す節を名指しし、残す節は参考に渡すが、書き直す節の旧文は渡さない", () => {
+    const previous = { faq: { items: [] }, regionalAnalysis: "残す地域分析", insights: "旧考察" };
     const text = buildSectionRevisionPrompt("元の指示", [issue("insights")], ["insights"], previous);
     expect(text).toContain("insights だけを書き直し");
     expect(text).toContain("残す地域分析");
-    expect(text).not.toContain("長い解説");
     expect(text).not.toContain("旧考察");
   });
 });

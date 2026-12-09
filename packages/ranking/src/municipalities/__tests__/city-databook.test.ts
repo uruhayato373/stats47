@@ -157,6 +157,60 @@ describe('buildCityDatabooks', () => {
   });
 });
 
+describe('人口が近い県内の市区町村 (neighbors)', () => {
+  it('同じ県の市区町村だけを選び、自分は除き、値は自分の見出しの指標だけを写す', () => {
+    const books = build();
+    expect(books.get('13101')!.neighbors).toEqual([
+      { areaCode: '13102', areaName: '東京都 中央区', values: { 'total-population': 169_179, 'elderly-population-ratio': 17 } },
+    ]);
+    // 見出しに無い指標 (retail-stores) は写さない
+    expect(Object.keys(books.get('13102')!.neighbors![0]!.values)).toEqual(['total-population', 'elderly-population-ratio']);
+    // 県内にほかの市区町村が無ければ空
+    expect(books.get('14100')!.neighbors).toEqual([]);
+  });
+
+  it('人口の差が小さい順に最大 5 件。差が同じなら市区町村コード順', () => {
+    const populations: Array<[string, number]> = [
+      ['37201', 1000],
+      ['37202', 1100],
+      ['37203', 900],
+      ['37204', 1300],
+      ['37205', 700],
+      ['37206', 2000],
+      ['37207', 1200],
+    ];
+    const books = buildCityDatabooks({
+      entities: populations.map(([code]) => ({ code, name: `香川県 市${code}`, prefectureCode: '37000' })),
+      themes: [{ slug: 'population', title: '人口', metricKeys: ['total-population'] }],
+      headlineMetricKeys: ['total-population'],
+      populationMetricKey: 'total-population',
+      rankings: new Map([
+        [
+          'total-population',
+          ranking(
+            'total-population',
+            '総人口',
+            '人',
+            [...populations]
+              .sort((a, b) => b[1] - a[1])
+              .map(([code, value], index) => [code, `香川県 市${code}`, '37000', value, index + 1])
+          ),
+        ],
+      ]),
+      basisOf: () => 'total',
+      populationHistory: [],
+    });
+    // 37201 (1000) からの差: 37202=100, 37203=100, 37207=200, 37204=300, 37205=300, 37206=1000
+    expect(books.get('37201')!.neighbors!.map((n) => n.areaCode)).toEqual(['37202', '37203', '37207', '37204', '37205']);
+  });
+
+  it('neighbors の無い古いデータブックも schema を通る', () => {
+    const book = JSON.parse(JSON.stringify(build().get('13101')!));
+    delete book.neighbors;
+    expect(() => parseCityDatabookSnapshot(book)).not.toThrow();
+  });
+});
+
 describe('市区町村の表示名', () => {
   it('配信値の名前から末尾の名前と県名付きの名前を作る', () => {
     expect(municipalityLeafName('愛知県 豊田市')).toBe('豊田市');

@@ -532,7 +532,9 @@ export type NavSurface =
   // 運営者のプロフィールのカード (運営者について。体験記のリンクは 2026-12-02 に外した) / カードの見出し行の操作 (「すべて見る」など。
   // 外側に導線名が無いときだけ共通のクリック監視が当てる)
   | 'operator_profile'
-  | 'card_action';
+  | 'card_action'
+  // 市区町村ページの「人口が近い県内の市区町村」の表 (2026-12-09 値追加・MUNI-CITY-PAGE-SNIPPET-01 ③。登録済み dimension の値追加)
+  | 'city_neighbors';
 
 /**
  * 共通のクリック監視 (NavClickTracker) に導線名を渡す属性。リンクかその外側の要素に展開する。

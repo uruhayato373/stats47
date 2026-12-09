@@ -2,10 +2,12 @@ import { Suspense } from "react";
 
 import { notFound } from "next/navigation";
 
+import { buildCityFaq } from "@stats47/area-profile";
 import { getMetricConfig } from "@stats47/data-configs";
 import { hrefFor } from "@stats47/data-configs/content/href";
 import { buildCityPageMeta } from "@stats47/ranking";
 
+import { FaqSection } from "@/components/content";
 import { PageHeader, PageShell, PanelGrid } from "@/components/layout";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 
@@ -20,6 +22,7 @@ import { RelatedArticles } from "@/features/content-navigation/RelatedArticles";
 import { readContentRecommendations } from "@/features/content-navigation/server";
 import { MunicipalityWardBreakdownSection } from "@/features/municipalities/server";
 
+import { getRequiredBaseUrl } from "@/lib/env";
 import { CITY_INARTICLE_1, CITY_INARTICLE_2, CITY_INARTICLE_3, CITY_INFEED } from "@/lib/google-adsense";
 import { ogpImageKeys, ogpImageUrl } from "@/lib/metadata/ogp-image";
 import { UrlPolicy } from "@/lib/url-policy";
@@ -101,6 +104,8 @@ export default async function CityPage({ params }: PageProps) {
 
   const databook = await readDatabook(areaCode, cityCode);
   const meta = databook ? buildCityPageMeta(databook, context.pref.areaName) : null;
+  // 「◯◯市 人口」の問いに本文の文で答える (値はデータブックだけ。MUNI-CITY-PAGE-SNIPPET-01)
+  const faq = databook ? buildCityFaq(databook, context.pref.areaName) : [];
   const relatedMetricKeys = databook
     ? [...new Set([...databook.headlineKeys, ...databook.sections.flatMap((section) => section.metricKeys)])].slice(
         0,
@@ -119,9 +124,31 @@ export default async function CityPage({ params }: PageProps) {
     [],
   );
   const tracking = `city-${cityCode}`;
+  // 市区町村を AdministrativeArea として書き、県に含まれることを示す (MUNI-CITY-PAGE-SNIPPET-01 ④)。
+  // Dataset は GSC-DATASET-NESTED-SCHEMA-01 の結果が出るまで付けない
+  const baseUrl = getRequiredBaseUrl();
+  const placeStructuredData = databook
+    ? {
+        "@context": "https://schema.org",
+        "@type": "AdministrativeArea",
+        name: context.cityShortName,
+        url: `${baseUrl}${hrefFor("city", { areaCode, cityCode })}`,
+        containedInPlace: {
+          "@type": "AdministrativeArea",
+          name: context.pref.areaName,
+          url: `${baseUrl}${hrefFor("area", { areaCode })}`,
+        },
+      }
+    : null;
 
   return (
     <PageShell>
+      {placeStructuredData && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(placeStructuredData) }}
+        />
+      )}
       <Breadcrumbs
         items={[
           { label: "ホーム", href: "/" },
@@ -142,6 +169,7 @@ export default async function CityPage({ params }: PageProps) {
             databook={databook}
             cityShortName={context.cityShortName}
             prefName={context.pref.areaName}
+            afterHighlights={<FaqSection title={`${context.cityShortName}のよくある質問`} items={faq} />}
             adBeforeSections={rowSections.length > 0 && <AdRow cells={rowSections} position="city-row-1" trackingCategory={tracking} wide />}
             adBeforeChapter={{
               "chapter-finance": rowFinance.length > 0 && <AdRow cells={rowFinance} position="city-row-2" trackingCategory={tracking} wide />,

@@ -31,17 +31,19 @@ describe("Gemini content critic", () => {
     expect(prompt).toContain("sample-key");
   });
 
-  it("候補JSONの算術照合とサイト固有の地方区分を外部事実と混同しない", () => {
-    const prompt = buildGeminiCriticPrompt("sample-key", {
-      prefectureCommentary: {
-        items: [
-          { areaName: "北海道", rank: 1, value: 20, commentary: "北海道の説明です。" },
-          { areaName: "青森県", rank: 2, value: 10, commentary: "青森県の説明です。" },
-        ],
-      },
-    });
+  it("照合表は観測値から作り、サイト固有の地方区分を外部事実と混同しない", () => {
+    // 県別解説は生成しない (2026-12-08)。FAQ の平均・県数の照合は、生成に渡した観測値から作る表で続ける
+    const prompt = buildGeminiCriticPrompt("sample-key", { insights: "sample" }, [
+      { areaName: "北海道", rank: 1, value: 20 },
+      { areaName: "青森県", rank: 2, value: 10 },
+    ]);
     expect(prompt).toContain("北海道・東北: 北海道、青森県");
-    expect(prompt).toContain("候補JSON内の値から算出した都道府県の単純平均=15");
+    expect(prompt).toContain("観測値から算出した都道府県の単純平均=15");
+    expect(prompt).toContain("- 青森県: rank=2, value=10");
     expect(prompt).toContain("外部ソースに対する正確性を保証しない");
+  });
+
+  it("観測値が無ければ照合表なしと明示する", () => {
+    expect(buildGeminiCriticPrompt("sample-key", { insights: "sample" })).toContain("照合表なし");
   });
 });
