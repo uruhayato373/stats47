@@ -18,6 +18,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { isPrefectureAreaCode } from "@stats47/area/area-code";
 import { THEME_CATALOGS } from "@stats47/data-configs/theme-catalog";
 import { rankingR2Key } from "@stats47/r2-storage/keys";
 import {
@@ -40,13 +41,13 @@ import {
   type AreaThemeCommentaryRevision,
 } from "../services/prompts/area-theme-commentary-prompt";
 import { parseMunicipalityCriticVerdict } from "../services/prompts/municipality-commentary-prompt";
+import { datasetDir } from "../../../../config/datasets.mjs";
 
 const PROJECT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../../..");
-const OUT_DIR = path.join(PROJECT_ROOT, "data/areas/theme-commentary");
+const OUT_DIR = path.join(PROJECT_ROOT, datasetDir("areas.theme-commentary"));
 /** 市区町村の解説と同じ設定 (都道府県の解説の実測で費用が半分以下になった) */
 const EFFORT = "low";
 const MAX_THINKING = 1024;
-const PREFECTURE_CODE = /^(?!00000)\d{2}000$/;
 
 interface Options {
   themes: string[];
@@ -205,7 +206,7 @@ async function main(): Promise<void> {
   for (const theme of opts.themes) {
     const inputs = await loadTheme(theme);
     const first = inputs.metrics[0]?.values.partitions[0]?.values ?? [];
-    const areas = opts.areas ?? first.map((v) => v.areaCode).filter((code) => PREFECTURE_CODE.test(code)).sort();
+    const areas = opts.areas ?? first.map((v) => v.areaCode).filter((code) => isPrefectureAreaCode(code)).sort();
     for (const area of areas) pairs.push({ theme, area, inputs });
   }
   process.stdout.write(
