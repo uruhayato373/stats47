@@ -61,6 +61,14 @@ updated: 2026-11-01
 - **次**: 仮説どおりなら subtitle・description を直す (`metric-config-standards.md`。都道府県のランキングにも効く)。そのあと `generate-municipality-commentary.ts --keys movers-in` で解説を作る。
 - **完了条件**: 定義が e-Stat の項目名と一致し、movers-in の解説が `aiContent: written` になる。
 
+### [AREA-THEME-COMMENTARY-01] 都道府県×テーマの解説の試験 (3 テーマ × 47 県) を本番に出し、28 日後の判定を improvements に入れる
+タグ: [SEO] [種類:改善] [実行:対話] [起票:2026-12-09] [領域:サイト]
+
+- **証拠**: 2026-12-09 に 141 件を生成し develop に入れた (改善ログ AREA-THEME-COMMENTARY-OBS-01。試験の組み方と基準はそこ)。localhost で愛知県の製造業のページに解説とよくある質問が出ることを確認した。R2 への公開はデプロイ時の `packages/ranking/src/scripts/generate-area-theme-commentary.ts` が行うので、本番は次の main 反映から。
+- **次**: オーナーの指示で main に出したら、改善ログに反映日と判定日 (28 日後) を追記し、improvement-triage で improvements.md に効果判定の行を入れてこのカードを消す。対照群 (fishery-marine・labor-wages・climate) には判定まで解説を付けない。
+- **停止条件**: 判定前に残りのテーマへ広げない (対照群が消えて判定できなくなる)。
+- **完了条件**: 本番の `/areas/23000/manufacturing` に「愛知県の製造業の解説」が出て、improvements.md に判定の行がある。
+
 ### [MUNI-AI-FACTS-TIES-01] 市区町村の解説の事実で、同じ順位が境目をまたぐときの「下位 100 自治体の県ごとの数」を作らない
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-09] [領域:サイト]
 
