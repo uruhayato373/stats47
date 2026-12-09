@@ -27,7 +27,10 @@
  * ちょうど 1 行に当たらなければならず、行は 1 件以上のファイルに当たらなければならない。
  * 新しい設定・記録を足すときは、先にここへ 1 行足す。区分の判断は .claude/rules/data-storage.md。
  */
+import { createRequire } from "node:module";
 import * as P from "./paths.mjs";
+
+const { NATIONAL_AREA_CODE } = createRequire(import.meta.url)("../packages/area/mirror/prefectures.cjs");
 
 /**
  * 種類。master と ledger が DB にあたる (RDB のテーブル)。置き場との対応は check-datasets が止める:
@@ -1114,7 +1117,7 @@ export const DATASETS = [
   d("areas.theme-commentary", "data/areas/theme-commentary/{name}/{name}.json", "ledger", "data", "data", "都道府県×テーマのページ (/areas/<県>/<テーマ>) の解説の本文 (1 テーマ 1 ディレクトリ・1 県 1 ファイル、ファイル名は areaCode。00000 はテーマのトップ (全国)、ディレクトリ overview は県のトップ。デプロイ時に配信値で監査して通ったものだけ R2 へ。generate-area-theme-commentary.ts)", {
     schema: "config/schema/areas.theme-commentary.schema.json",
     refs: [
-      { field: "areaCode", unless: { areaCode: "00000" }, to: "areas.prefectures", key: "[].prefCode" },
+      { field: "areaCode", unless: { areaCode: NATIONAL_AREA_CODE }, to: "areas.prefectures", key: "[].prefCode" },
     ],
   }),
   d("note.draft-index", "data/note/note-draft-index.json", "state", "channel", "data", "note 下書きの索引", { schema: "config/schema/note.draft-index.schema.json" }),
