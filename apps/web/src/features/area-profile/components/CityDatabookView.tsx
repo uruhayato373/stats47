@@ -21,6 +21,7 @@ import { RankedValueGrid } from "@/features/area-databook";
 import { navSurfaceProps } from "@/lib/analytics/events";
 
 import { AreaHighlightList } from "./AreaHighlightList";
+import { CityNeighborsSection } from "./CityNeighborsSection";
 
 interface Props {
   databook: CityDatabookSnapshot;
@@ -145,6 +146,8 @@ export function CityDatabookView({ databook, cityShortName, prefName, afterHighl
       )}
 
       {afterHighlights}
+
+      <CityNeighborsSection databook={databook} cityShortName={cityShortName} prefName={prefName} />
 
       {adBeforeSections}
 

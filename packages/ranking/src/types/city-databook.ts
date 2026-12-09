@@ -70,6 +70,17 @@ export interface CityDatabookWardBreakdown {
   metrics: Record<string, CityDatabookWardMetric>;
 }
 
+/**
+ * 同じ県で人口が近い市区町村 (MUNI-CITY-PAGE-SNIPPET-01 ③)。値は自分の見出しの指標 (headlineKeys) のうち
+ * 相手に値のあるものだけ。年・単位は自分の metrics の同じ指標と同じ (同じ市区町村ランキングの配信値)。
+ */
+export interface CityDatabookNeighbor {
+  areaCode: string;
+  /** 「香川県 丸亀市」の形 (areaName と同じ)。 */
+  areaName: string;
+  values: Record<string, number>;
+}
+
 export interface CityDatabookSnapshot {
   schemaVersion: 1;
   areaCode: string;
@@ -84,6 +95,8 @@ export interface CityDatabookSnapshot {
   metrics: Record<string, CityDatabookMetric>;
   /** 政令指定都市だけが持つ行政区の内訳 */
   wardBreakdown?: CityDatabookWardBreakdown;
+  /** 人口が近い県内の市区町村 (近い順・最大 5 件)。この欄より前に作ったデータブックには無い */
+  neighbors?: CityDatabookNeighbor[];
 }
 
 export function cityDatabookKeyPath(prefectureCode: string, cityCode: string): string {

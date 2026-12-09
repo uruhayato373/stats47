@@ -126,7 +126,7 @@ SNS 地域カルーセルは、**同じ選定関数 `selectAreaHighlights` / `se
   カタログの `valuePolicy` と同じ判定で、全区が 0 の指標は載せない。全国順位は持たない (行政区は基礎自治体ではない)。
   政令指定都市のどれかで内訳を作れなければ生成器が止まる。表示は `MunicipalityWardBreakdownSection` (地図は WardMode `split`)。
 - **生成**: `generate-city-databooks.ts`。deploy は市区町村ランキング生成の直後、sync-snapshots は `city-databook` task。
-  生成時刻を持たない。検査は `npm run validate:municipalities` (配置) と schema (`parseCityDatabookSnapshot`)。
+  生成時刻を持たない。検査は `npm run validate:municipalities -w @stats47/data-configs` (配置) と schema (`parseCityDatabookSnapshot`)。
 
 ---
 

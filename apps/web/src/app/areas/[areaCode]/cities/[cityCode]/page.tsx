@@ -24,6 +24,7 @@ import { MunicipalityWardBreakdownSection } from "@/features/municipalities/serv
 
 import { CITY_INARTICLE_1, CITY_INARTICLE_2, CITY_INARTICLE_3, CITY_INFEED } from "@/lib/google-adsense";
 import { ogpImageKeys, ogpImageUrl } from "@/lib/metadata/ogp-image";
+import { getRequiredBaseUrl } from "@/lib/env";
 import { UrlPolicy } from "@/lib/url-policy";
 
 import type { MetricPresentation } from "@stats47/types";
@@ -123,9 +124,31 @@ export default async function CityPage({ params }: PageProps) {
     [],
   );
   const tracking = `city-${cityCode}`;
+  // 市区町村を AdministrativeArea として書き、県に含まれることを示す (MUNI-CITY-PAGE-SNIPPET-01 ④)。
+  // Dataset は GSC-DATASET-NESTED-SCHEMA-01 の結果が出るまで付けない
+  const baseUrl = getRequiredBaseUrl();
+  const placeStructuredData = databook
+    ? {
+        "@context": "https://schema.org",
+        "@type": "AdministrativeArea",
+        name: context.cityShortName,
+        url: `${baseUrl}${hrefFor("city", { areaCode, cityCode })}`,
+        containedInPlace: {
+          "@type": "AdministrativeArea",
+          name: context.pref.areaName,
+          url: `${baseUrl}${hrefFor("area", { areaCode })}`,
+        },
+      }
+    : null;
 
   return (
     <PageShell>
+      {placeStructuredData && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(placeStructuredData) }}
+        />
+      )}
       <Breadcrumbs
         items={[
           { label: "ホーム", href: "/" },

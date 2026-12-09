@@ -67,7 +67,7 @@ updated: 2026-11-01
 - **完了条件**: 1,741 件に要約・Q&A・比較・`Place` が出て、28 日の判定がこのカードと `PV-100K-LEVERS-01` のレバー 2 に記録されている。
 - **観測 (2026-12-09)**: GSC 2026-11-08〜12-05 の検索語×ページ (`node .claude/scripts/metrics/gsc-query.mjs --start 2026-11-08 --end 2026-12-05 --dims query,page --filter "page*=stats47.jp/areas/" --limit 25000`) で、「市区町村名 + 人口」の検索語は地域ページに 33,287 imp・57 clicks (CTR 0.17%)。多くは 7〜10 位。W41 の baseline (1,840 imp・CTR 0.11%) から表示は約 18 倍、CTR はほぼ横ばい。title に人口の数字が既に入っている (例: 高崎市「36.3万人（2025年）・県内1位」)。**[仮説]** 検索結果だけで答えが分かりクリックされない。着手条件の MUNI-PAGE-SEO-01 は 2026-11-22 に effect/none で判定済み (`data/improvement/gsc-improvement/improvement-log.md`)。同じ期間に、市区町村ランキング (全国 727 本) へ着地した市区町村向けの検索語で 11 位以下のものは 578 imp しかない
 
-- **進捗 (2026-12-09)**: ② よくある質問 4 問 (人口・県内順位・高齢化率・県内で上位の指標) を `buildCityFaq` (`packages/area-profile/src/city-faq/`) で組み、「特徴」の後に出す。値の欠け・0・同じ順位の文は作らない (テスト 5 件)。localhost で高崎市・千代田区 (375px) を確認。① の要約は、見出しの説明文 (`buildCityPageMeta`) が人口と増減を既に出しているので足さない。残り: ③ 近い自治体との比較 ④ `Place` の JSON-LD、本番反映後 28 日の判定。
+- **進捗 (2026-12-09)**: ①〜④ を develop に入れた。② よくある質問 4 問 (`buildCityFaq`・テスト 5 件)、③ 人口が近い県内の 5 自治体の表 (databook の `neighbors`・生成時に決定的に選ぶ・テスト 3 件・`nav_surface=city_neighbors`)、④ `AdministrativeArea` の JSON-LD (県を `containedInPlace`)。① の要約は見出しの説明文が人口と増減を既に出すので足さない。localhost (R2 上書き) で高崎市の表・JSON-LD・375px を確認。**残り**: ⑤ 本番反映 (main・オーナー指示。databook はデプロイ (`deploy-workers.yml`) が作り直すので neighbors もそこで R2 に出る) → 反映日から 28 日の判定を improvements.md へ別 ID で引き渡してこのカードを消す。気づき: 東京 23 区の比較先は人口で選ぶので多摩の市が並ぶ (千代田区 → 武蔵村山市など)。区は区同士にするかを判定のときに見る。
 
 ### [BLOG-CTR-TITLE-BATCH-04] 上位表示なのに押されないブログ 5 本の題名・説明文を、検索語に合わせて直す
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [待ち:承認] [起票:2026-12-09] [期日:2026-12-12] [領域:サイト]
