@@ -67,6 +67,10 @@ author / critic の分離、outbox → develop push → CI 再検証の公開機
   `basedOn` の年か件数が配信値と違えば書き直すまで出ない。
 - **書く手順**: 事実を見て本文を書く → `npx tsx packages/ranking/src/scripts/generate-municipality-ranking.ts --key <key> --source-base https://storage.stats47.jp --output-root <一時dir>` で
   `"aiContent": "written"` を確認 → critic (ranking-content-critic に別契約である旨を渡す) が PASS → develop へ。
+- **量産 (2026-12-09〜)**: `packages/ai-content/src/scripts/generate-municipality-commentary.ts --keys-file <一覧>` を端末で回す
+  (headless `claude -p`・Sonnet・effort low)。書く → `auditMunicipalityAiContent` → 別リクエストの審査 (MAJOR があれば指摘付きで書き直し、既定 2 回まで)
+  を通ったものだけを git に書く。prompt は `packages/ai-content/src/services/prompts/municipality-commentary-prompt.ts`。
+  効果の対照群 (改善ログ MUNI-AI-CONTENT-OBS-01 の 8 指標) には 2027-01-08 の判定まで解説を付けない。
 
 ## 層別処方の原則 (全ページ一律にしない)
 
