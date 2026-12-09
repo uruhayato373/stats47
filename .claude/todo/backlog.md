@@ -594,15 +594,6 @@ updated: 2026-11-01
 - **追記 (2026-12-02)**: この Mac で日次タスクを登録した (`daily-task.sh install`。初回は全段 ok、Threads の補充は `paused` で止めている)。`.claude/scripts/model-usage/collect-local-usage.mjs` がこの Mac の会話記録 1 件だけで `.claude/state/metrics/model-usage/local-mac.json` を書き直し、MacBook で積んだ 58 件・W29〜W49 の集計が消える差分になった (コミットせず戻した)。同じ `local-mac.json` を 2 台の Mac が書く限り毎回起きるので、MacBook を止めたあとも、この Mac の書き込みが過去の週を消さないこと (既存の週を残して足す) を確かめてから差分をコミットする。
 - **観測 (2026-12-05)**: 土曜 07:34 に MacBook 側の旧予定タスク (`stats47-weekly-review`) とこの Mac の `stats47-weekly-review-2` の取得が 1 分違いで並走した (develop の 0ab8b43a4 が MacBook の実行)。Mac mini 側の収益明細の commit は rebase 衝突で push できず、取得用 clone のブランチ `unpushed/2026-12-05-measurement` に残る (取り直しの ea8221c67 で記録は入った)。(3) の MacBook の予定タスクの停止は済み (2026-12-05 オーナー報告。MacBook 側の報告の表は無く、止めた件数と未 push の有無は未確認)。確かめ方: 12-12 (土) の朝の週次の取得が Mac mini の `stats47-weekly-review-2` の 1 回だけで、`~/Library/Logs/stats47/weekly-saturday.log` に rebase の衝突が無く、origin/develop に MacBook の実行のコミットが無いこと。並走していたら MacBook を再点検する。
 
-### [X-SCHEDULED-UNVERIFIED-01] X の予約投稿 62 件が、予約時刻から 24 時間たっても公開を確認できない
-タグ: [SNS・マーケ] [種類:不具合] [実行:対話] [起票:2026-12-02] [領域:チャネル]
-
-- **実測 (2026-12-02 17:33・Mac mini の日次タスク)**: `x-verify-posted.sh` が rc=3。`~/Library/Logs/stats47/x-verify-posted.log` に「未確認 (24h 超) 62 件」。古いものは 2026-10-12 予約の分 (例: `28000-2024`・`01000`・`annual-precipitation`)。同じ実行で記録への追記 26 件 (一致した分) もあった。
-- **[仮説]** ① 予約が X 側で実際には公開されていない ② 公開はされているが照合 (`verify-x-posted.cjs`) が見つけられない ③ 台帳の予約が X に入っていない。どれも未確認。
-- **次**: 未確認の 1〜2 件について、X のアカウントの投稿一覧に実在するかを確かめ、①〜③ のどれかを決める。
-- **完了条件**: 原因が 1 つに絞られ、未確認の件数が直すべきもの (未公開) だけになっている。
-- **2026-12-09**: X の投稿を止めた (sns-content-standards §0)。同日オーナー指示「X の下書きと予約も全部削除して」で、予約 88 件 (予約時刻 2026-10-09〜11-12) と下書き 36 件を台帳で `deleted` にした (deleted_at 2026-12-09・scheduled_at は残る)。X 側の投稿は消していないので、88 件のうち X の予約機能で公開されたものは X に残っている。SNS を再開するときに、この 88 件が X にあるかを照合し、あれば `posted` に戻して URL を記録する。再開まで着手しない (Instagram の予約・下書きも同日に `deleted`)。
-
 ### [LOCAL-DEBT-METRIC-NOTE-01] 地方債残高の指標に、満期一括償還の積立分を含まない注意が無く、選べる単位も誤っている
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-01] [領域:データ]
 
