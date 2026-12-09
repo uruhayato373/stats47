@@ -13,6 +13,14 @@ GSC（Google Search Console）の継続的追跡と改善施策の記録。
 - **想定効果は必ず根拠を併記**（過去事例 / Google 公式ガイド / 計算式）
 - **実測値は取得コマンドへのリンク併記**
 
+## [AREA-THEME-RELEASE-2026-12-09] 都道府県×テーマの解説 141 ページを本番に出した
+
+- **反映**: 2026-12-09 (PR #1335 → main `bad8528a7`、deploy-workers run 48254815268 success。公開の段は 141 件を監査して 141 件公開・0 件止め)。
+- **本番の確認 (2026-12-09)**: R2 `app/areas/<県>/themes/<テーマ>/commentary.json` は git の 141 件すべて HTTP 200。`curl -s https://stats47.jp/areas/23000/manufacturing` に
+  「愛知県の製造業の解説」、`/areas/13000/aging-society`・`/areas/01000/population-dynamics` にも解説がある。対照群の `/areas/13000/climate` には無い。
+- **判定日**: 28 日後の **2027-01-06**。AREA-THEME-COMMENTARY-OBS-01 の付ける群 3 テーマと対照群 3 テーマを、after 窓 2026-12-10〜2027-01-06 と
+  反映前の 2026-11-09〜12-06 で比べる。
+
 ## [AREA-THEME-COMMENTARY-OBS-01] 都道府県×テーマのページ 3 テーマ × 47 県に解説とよくある質問を付ける (2026-12-09 生成・本番は次の main 反映)
 
 - **何をしたか**: `/areas/<県>/<テーマ>` は本文がほぼ図だけで、文章は説明文の 1 文だった。製造業・少子高齢化・人口動態の 3 テーマ × 47 県 = 141 ページに、
