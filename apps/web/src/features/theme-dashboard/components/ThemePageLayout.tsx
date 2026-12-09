@@ -9,7 +9,7 @@ import { scopeHrefsForPrefectureTheme } from '@stats47/data-configs/geo-scope';
 import { MUNICIPALITY_THEME_FOR_PREFECTURE_THEME } from '@stats47/data-configs/geo-scope/scope-theme-map';
 import { THEME_CATALOGS } from '@stats47/data-configs/theme-catalog';
 import { normalizeUnitsInText } from '@stats47/data-configs/unit';
-import { getRankingTitle, type AreaThemeCommentary } from '@stats47/ranking';
+import { NATIONAL_AREA_NAME, getRankingTitle, type AreaThemeCommentary } from '@stats47/ranking';
 import { getSurveyTaxonomyEntries, resolveThemeSurveyTaxonomy } from '@stats47/ranking/survey';
 
 import { FaqSection } from '@/components/content/FaqSection';
@@ -80,7 +80,7 @@ interface Props {
    * （テーマ固有の補助ナビゲーションなど）。
    */
   toolbar?: ReactNode;
-  /** 県のページの解説 (AREA-THEME-COMMENTARY-01)。デプロイ時に監査を通ったものだけ。無ければ出さない */
+  /** 県のページ・全国のページの解説 (AREA-THEME-COMMENTARY-01)。デプロイ時に監査を通ったものだけ。無ければ出さない */
   commentary?: AreaThemeCommentary | null;
 }
 
@@ -156,11 +156,11 @@ export async function ThemePageLayout({
           return fact ? [fact] : [];
         }),
       );
-  // 県のページの解説の Q&A は、順位の Q&A と同じ 1 つの FAQPage にまとめる (同じページに FAQPage を 2 つ置かない)。
-  // 画面と同じ文にするため、表示と同じく単位の表記をそろえる
-  const areaCommentary = areaContext ? commentary ?? null : null;
+  // 解説 (県のページ = その県、全国のページ = 公式の全国の値) の Q&A は、順位の Q&A と同じ 1 つの FAQPage にまとめる
+  // (同じページに FAQPage を 2 つ置かない)。画面と同じ文にするため、表示と同じく単位の表記をそろえる
+  const pageCommentary = commentary ?? null;
   const faqData = buildFaqStructuredData([
-    ...(areaCommentary?.faq ?? []).map((entry) => ({
+    ...(pageCommentary?.faq ?? []).map((entry) => ({
       q: normalizeUnitsInText(entry.question),
       a: normalizeUnitsInText(entry.answer),
     })),
@@ -401,12 +401,12 @@ export async function ThemePageLayout({
             <ThemeCorrelatedMetrics themeKey={theme.themeKey} />
           </Suspense>
 
-          {/* 県のページの解説 (要約と Q&A)。47 県の比較は置かず、その県の値・順位だけを書く */}
-          {areaContext && areaCommentary && (
+          {/* 解説 (要約と Q&A)。47 県の比較は置かず、県のページはその県の値・順位、全国のページは全国の値だけを書く */}
+          {pageCommentary && (
             <AreaThemeCommentarySection
-              areaName={areaContext.areaName}
+              areaName={areaContext?.areaName ?? NATIONAL_AREA_NAME}
               themeTitle={theme.title}
-              content={areaCommentary}
+              content={pageCommentary}
             />
           )}
 

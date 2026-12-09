@@ -5,30 +5,44 @@ import "dotenv/config";
  * 独立審査を通ったものだけを git の `data/areas/theme-commentary/<テーマ>/<県>.json` に書く (AREA-THEME-COMMENTARY-01)。
  *
  * 事実はテーマの主な指標 (カタログの role が context 以外、先頭から 8 件) の配信値から `buildAreaThemeFacts` が作る。
+ * 全国 (`--national` か `--areas 00000`) はテーマのトップ `/themes/<テーマ>` の解説で、事実は公式の全国の系列
+ * (`app/japan/<key>/series.json`) から作る (順位は無い)。置き場は `<テーマ>/00000.json`。
+ * 県のトップ (`--themes overview`) は `/areas/<県>` の解説で、事実は県のデータブックの「特徴」(`selectAreaHighlights`) から作る。
+ * 置き場は `overview/<県>.json`。
  * 公開 (R2) はデプロイ時の `packages/ranking/src/scripts/generate-area-theme-commentary.ts` がその回の配信値で
  * もう一度監査してから行う。このスクリプトは R2 に書かない。
  *
  * Claude Code の Bash からは起動しない (大きい stdin が詰まる)。端末で実行する:
  *   NODE_OPTIONS='--conditions react-server' R2_PUBLIC_FETCH_URL=<公開 R2 の URL> \
  *   CLAUDE_CLI_BIN=$HOME/.local/bin/claude npx tsx packages/ai-content/src/scripts/generate-area-theme-commentary.ts \
- *     --themes manufacturing,aging-society [--areas 13000,23000] [--model claude-sonnet] [--critic claude-sonnet|none]
+ *     --themes manufacturing,aging-society|overview [--areas 13000,23000 | --national] [--model claude-sonnet] [--critic claude-sonnet|none]
  *     [--retries 2] [--concurrency 4] [--force] [--dry-run] [--report <file>]
  */
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-import { isPrefectureAreaCode } from "@stats47/area/area-code";
+import { PREFECTURE_AREA_CODES, lookupArea } from "@stats47/area";
+import { NATIONAL_AREA_CODE, PREFECTURE_COUNT, isPrefectureAreaCode } from "@stats47/area/area-code";
+import { areaDatabookKeyPath, selectAreaHighlights, type AreaDatabookSnapshot } from "@stats47/area-profile";
+import { getMetricConfig } from "@stats47/data-configs";
 import { THEME_CATALOGS } from "@stats47/data-configs/theme-catalog";
 import { rankingR2Key } from "@stats47/r2-storage/keys";
 import {
+  AREA_OVERVIEW_HIGHLIGHTS_PER_GROUP,
+  AREA_OVERVIEW_THEME_KEY,
   auditAreaThemeCommentary,
+  buildAreaOverviewFacts,
   buildAreaThemeFacts,
+  nationalSeriesToValuesInput,
   parseAreaThemeCommentary,
   type AreaThemeCommentary,
+  type AreaThemeFacts,
   type AreaThemeMetricInput,
   type AreaThemeValuesInput,
+  type NationalSeriesRow,
 } from "@stats47/ranking";
+import { japanR2Key } from "@stats47/stats-r2/types";
 
 import { isClaudeCliAlias, type ClaudeCliAlias } from "../services/claude-cli-output";
 import { callClaudeCli } from "../services/claude-cli-runner";
@@ -69,14 +83,17 @@ function parseArgs(argv: string[]): Options {
   const list = (flag: string) => get(flag)?.split(",").map((s) => s.trim()).filter(Boolean);
   const themes = list("--themes") ?? [];
   if (themes.length === 0) throw new Error("--themes で対象のテーマを渡す");
-  for (const theme of themes) if (!THEME_CATALOGS[theme]) throw new Error(`カタログに無いテーマ: ${theme}`);
+  for (const theme of themes)
+    if (theme !== AREA_OVERVIEW_THEME_KEY && !THEME_CATALOGS[theme]) throw new Error(`カタログに無いテーマ: ${theme}`);
+  const national = argv.includes("--national");
+  if (national && list("--areas")) throw new Error("--national と --areas は同時に渡さない");
   const model = get("--model") ?? "claude-sonnet";
   const critic = get("--critic") ?? "claude-sonnet";
   if (!isClaudeCliAlias(model)) throw new Error(`--model が不正: ${model}`);
   if (critic !== "none" && !isClaudeCliAlias(critic)) throw new Error(`--critic が不正: ${critic}`);
   return {
     themes,
-    areas: list("--areas") ?? null,
+    areas: national ? [NATIONAL_AREA_CODE] : list("--areas") ?? null,
     model,
     critic,
     retries: Number(get("--retries") ?? 2),
@@ -88,19 +105,32 @@ function parseArgs(argv: string[]): Options {
 }
 
 const jsonCache = new Map<string, Promise<unknown>>();
-function fetchJson(key: string, file: "item" | "values"): Promise<unknown> {
+/** 公開 R2 の JSON を取る。404 は null (配信されていない)。それ以外の失敗は例外 */
+function fetchR2Json(r2Key: string): Promise<unknown> {
   const base = process.env.R2_PUBLIC_FETCH_URL?.replace(/\/$/, "");
   if (!base) throw new Error("R2_PUBLIC_FETCH_URL が要る");
-  const url = `${base}/${rankingR2Key(key, file)}`;
+  const url = `${base}/${r2Key}`;
   if (!jsonCache.has(url))
     jsonCache.set(
       url,
       fetch(url).then((res) => {
-        if (!res.ok) throw new Error(`${key}/${file}.json: HTTP ${res.status}`);
+        if (res.status === 404) return null;
+        if (!res.ok) throw new Error(`${r2Key}: HTTP ${res.status}`);
         return res.json();
       }),
     );
   return jsonCache.get(url) as Promise<unknown>;
+}
+async function fetchJson(key: string, file: "item" | "values"): Promise<unknown> {
+  const json = await fetchR2Json(rankingR2Key(key, file));
+  if (json == null) throw new Error(`${key}/${file}.json: HTTP 404`);
+  return json;
+}
+
+/** item.json の題・副題・説明 (定義に出てくる年や年齢の数を監査で許すため) */
+async function metricTextOf(rankingKey: string): Promise<string[]> {
+  const item = ((await fetchR2Json(rankingR2Key(rankingKey, "item"))) as { item?: Record<string, unknown> } | null)?.item ?? {};
+  return ["title", "subtitle", "description"].flatMap((field) => (typeof item[field] === "string" ? [item[field] as string] : []));
 }
 
 interface ThemeInputs {
@@ -109,14 +139,22 @@ interface ThemeInputs {
   metricText: string[];
 }
 
-async function loadTheme(themeKey: string): Promise<ThemeInputs> {
+async function loadTheme(themeKey: string, national: boolean): Promise<ThemeInputs> {
   const catalog = THEME_CATALOGS[themeKey];
   const main = catalog.metrics.filter((m) => m.role !== "context");
   const metrics: AreaThemeMetricInput[] = [];
   const metricText: string[] = [];
   for (const m of main) {
     try {
-      const values = (await fetchJson(m.rankingKey, "values")) as AreaThemeValuesInput;
+      let values: AreaThemeValuesInput;
+      if (national) {
+        // 全国は公式の全国の系列だけを使う (47 県の平均を全国と呼ばない)。無い指標は飛ばす
+        const series = (await fetchR2Json(japanR2Key(m.rankingKey))) as { rows?: NationalSeriesRow[] } | null;
+        if (!series?.rows?.length) throw new Error("公式の全国の系列が無い");
+        values = nationalSeriesToValuesInput(m.rankingKey, series.rows);
+      } else {
+        values = (await fetchJson(m.rankingKey, "values")) as AreaThemeValuesInput;
+      }
       const item = ((await fetchJson(m.rankingKey, "item")) as { item?: Record<string, unknown> }).item ?? {};
       metrics.push({ label: m.shortLabel ?? String(item.title ?? m.rankingKey), values });
       for (const field of ["title", "subtitle", "description"]) if (typeof item[field] === "string") metricText.push(item[field] as string);
@@ -138,11 +176,44 @@ interface PairResult {
   costUsd: number;
 }
 
-async function processPair(theme: string, area: string, inputs: ThemeInputs, opts: Options): Promise<PairResult> {
+/** 県のトップの解説の事実。県のデータブックから、ページの「特徴」と同じ選定関数で上位・下位を取る */
+async function loadOverview(area: string): Promise<{ facts: AreaThemeFacts; metricText: string[] }> {
+  const databook = (await fetchR2Json(areaDatabookKeyPath(area))) as AreaDatabookSnapshot | null;
+  if (!databook) throw new Error(`${area}: databook.json が無い`);
+  const { top, bottom } = selectAreaHighlights(databook, { perGroup: AREA_OVERVIEW_HIGHLIGHTS_PER_GROUP });
+  const highlights = [...top, ...bottom];
+  const facts = buildAreaOverviewFacts({
+    areaCode: area,
+    areaName: lookupArea(area)?.areaName ?? "",
+    areaCount: PREFECTURE_COUNT,
+    highlights: highlights.map((h) => ({ ...h, valueDisplay: getMetricConfig(h.rankingKey)?.display })),
+  });
+  const metricText = (await Promise.all(highlights.map((h) => metricTextOf(h.rankingKey)))).flat();
+  return { facts, metricText };
+}
+
+function printFacts(label: string, facts: AreaThemeFacts): void {
+  process.stdout.write(`  [facts] ${label} ${facts.areaName} / ${facts.themeTitle}\n`);
+  for (const m of facts.metrics) {
+    const rank = m.rank === null ? "順位なし" : `${m.areaCount}中${m.rank}位 (${m.rankOrder ?? "向き不明"})`;
+    const earliest = m.earliest ? ` / 最初 ${m.earliest.yearName} ${m.earliest.value}` : "";
+    process.stdout.write(`    - ${m.label} | ${m.yearName} | ${m.value} | ${rank}${earliest}\n`);
+  }
+}
+
+async function processPair(theme: string, area: string, inputs: ThemeInputs | null, opts: Options): Promise<PairResult> {
   const result: PairResult = { theme, area, status: "failed", reason: "", calls: 0, inputTokens: 0, outputTokens: 0, costUsd: 0 };
   const outFile = path.join(OUT_DIR, theme, `${area}.json`);
-  if (!opts.force && fs.existsSync(outFile)) return { ...result, status: "skipped", reason: "既にある (--force で書き直す)" };
-  const facts = buildAreaThemeFacts({ themeKey: theme, themeTitle: inputs.title, areaCode: area, metrics: inputs.metrics });
+  if (!opts.force && !opts.dryRun && fs.existsSync(outFile)) return { ...result, status: "skipped", reason: "既にある (--force で書き直す)" };
+  let facts: AreaThemeFacts;
+  let metricText: string[];
+  if (inputs) {
+    facts = buildAreaThemeFacts({ themeKey: theme, themeTitle: inputs.title, areaCode: area, metrics: inputs.metrics });
+    metricText = inputs.metricText;
+  } else {
+    ({ facts, metricText } = await loadOverview(area));
+  }
+  if (opts.dryRun) printFacts(`${theme}/${area}`, facts);
   if (facts.metrics.length < 3) return { ...result, status: "skipped", reason: `指標が ${facts.metrics.length} 件しかない` };
   const basedOn = facts.metrics.map((m) => ({ rankingKey: m.rankingKey, yearCode: m.yearCode }));
 
@@ -168,7 +239,7 @@ async function processPair(theme: string, area: string, inputs: ThemeInputs, opt
       continue;
     }
     const previous = JSON.stringify({ summary: content.summary, faq: content.faq });
-    const audit = auditAreaThemeCommentary(content, facts, inputs.metricText);
+    const audit = auditAreaThemeCommentary(content, facts, metricText);
     if (audit.blockers.length > 0) {
       process.stdout.write(`  [audit] ${theme}/${area} attempt ${attempt + 1}: ${audit.blockers.join(" / ")}\n`);
       revision = { previous, problems: audit.blockers };
@@ -202,9 +273,18 @@ async function processPair(theme: string, area: string, inputs: ThemeInputs, opt
 
 async function main(): Promise<void> {
   const opts = parseArgs(process.argv.slice(2));
-  const pairs: Array<{ theme: string; area: string; inputs: ThemeInputs }> = [];
+  const pairs: Array<{ theme: string; area: string; inputs: ThemeInputs | null }> = [];
+  const isNational = opts.areas?.length === 1 && opts.areas[0] === NATIONAL_AREA_CODE;
   for (const theme of opts.themes) {
-    const inputs = await loadTheme(theme);
+    if (theme === AREA_OVERVIEW_THEME_KEY) {
+      // 県のトップ: 事実は県ごとにデータブックから作る (テーマの指標は読まない)
+      if (opts.areas?.some((area) => !isPrefectureAreaCode(area))) throw new Error("overview は都道府県の 5 桁コードだけ");
+      const areas = opts.areas ?? [...PREFECTURE_AREA_CODES];
+      for (const area of areas) pairs.push({ theme, area, inputs: null });
+      continue;
+    }
+    if (opts.areas?.includes(NATIONAL_AREA_CODE) && !isNational) throw new Error("全国 (00000) は県と混ぜずに --national で渡す");
+    const inputs = await loadTheme(theme, isNational);
     const first = inputs.metrics[0]?.values.partitions[0]?.values ?? [];
     const areas = opts.areas ?? first.map((v) => v.areaCode).filter((code) => isPrefectureAreaCode(code)).sort();
     for (const area of areas) pairs.push({ theme, area, inputs });

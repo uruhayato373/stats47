@@ -3,24 +3,42 @@ import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { lookupArea } from '@stats47/area';
+import { NATIONAL_AREA_CODE, PREFECTURE_COUNT } from '@stats47/area/area-code';
+import { getMetricConfig } from '@stats47/data-configs';
 import { THEME_CATALOGS, type ThemeCatalog } from '@stats47/data-configs/theme-catalog';
 import { R2_PUBLIC_ORIGIN, rankingR2Key } from '@stats47/r2-storage/keys';
+import { japanR2Key } from '@stats47/stats-r2/types';
 
+// area-profile は ranking に依存するので、package としては import できない (循環)。選定関数と databook の型・キーは
+// 外の実行時 import を持たない純粋なファイルとして置かれている (select-area-highlights.ts の冒頭) ので相対パスで読む。
+// SNS の .claude/scripts/sns/build-ig-area-props.ts と同じ読み方
+import { selectAreaHighlights } from '../../../area-profile/src/highlights/select-area-highlights';
+import { areaDatabookKeyPath, type AreaDatabookSnapshot } from '../../../area-profile/src/types/databook-snapshot';
 import {
+  AREA_OVERVIEW_HIGHLIGHTS_PER_GROUP,
+  AREA_OVERVIEW_THEME_KEY,
   auditAreaThemeCommentary,
   areaThemeCommentaryKeyPath,
+  buildAreaOverviewFacts,
   buildAreaThemeFacts,
+  nationalSeriesToValuesInput,
   parseAreaThemeCommentary,
   type AreaThemeCommentary,
   type AreaThemeCommentaryAudit,
+  type AreaThemeFacts,
   type AreaThemeMetricInput,
   type AreaThemeValuesInput,
+  type NationalSeriesRow,
 } from '../area-theme/area-theme-commentary';
 
 /**
  * 都道府県×テーマのページの解説 (AREA-THEME-COMMENTARY-01) を git の
  * data/areas/theme-commentary/<テーマ>/<県5桁>.json から読み、その回のランキングの配信値 (values.json) で
  * 監査して通ったものだけを <output-root>/app/areas/<県>/themes/<テーマ>/commentary.json へ書く。
+ * 全国 (`<テーマ>/00000.json`) はテーマのトップの解説で、公式の全国の系列 (app/japan/<key>/series.json) で監査して
+ * app/themes/<テーマ>/commentary.json へ書く。県のトップ (`overview/<県>.json`) は県のデータブックの「特徴」
+ * (selectAreaHighlights) で監査して app/areas/<県>/commentary.json へ書く。キーは areaThemeCommentaryKeyPath が決める。
  * 監査に落ちたものは理由をログに残して出さない (デプロイは止めない)。市区町村ランキングの解説
  * (generate-municipality-ranking.ts の writeAuditedAiContent) と同じ扱い。年の一致は basedOn で監査済みなので、
  * 出力は本文そのまま (valuesGeneratedAt の印は持たない)。
@@ -57,6 +75,33 @@ export type AreaThemeCommentaryDecision =
   | { status: 'written'; content: AreaThemeCommentary; audit: AreaThemeCommentaryAudit }
   | { status: 'blocked'; audit: AreaThemeCommentaryAudit };
 
+/** 1 件の解説を、その回の配信値から作り直した事実で監査して公開するかを決める (I/O なし) */
+export function decideCommentaryWithFacts(input: {
+  raw: unknown;
+  facts: AreaThemeFacts;
+  metricText: readonly string[];
+}): AreaThemeCommentaryDecision {
+  let content: AreaThemeCommentary;
+  try {
+    content = parseAreaThemeCommentary(input.raw);
+  } catch (error) {
+    return { status: 'blocked', audit: { blockers: [error instanceof Error ? error.message : String(error)], warnings: [] } };
+  }
+  const audit = auditAreaThemeCommentary(content, input.facts, input.metricText);
+  return audit.blockers.length > 0 ? { status: 'blocked', audit } : { status: 'written', content, audit };
+}
+
+/** 県のトップの事実を databook から作る (I/O なし)。ページの「特徴」と同じ選定関数・件数 */
+export function buildOverviewFactsFromDatabook(areaCode: string, databook: AreaDatabookSnapshot | null): AreaThemeFacts {
+  const { top, bottom } = selectAreaHighlights(databook, { perGroup: AREA_OVERVIEW_HIGHLIGHTS_PER_GROUP });
+  return buildAreaOverviewFacts({
+    areaCode,
+    areaName: lookupArea(areaCode)?.areaName ?? '',
+    areaCount: PREFECTURE_COUNT,
+    highlights: [...top, ...bottom].map((h) => ({ ...h, valueDisplay: getMetricConfig(h.rankingKey)?.display })),
+  });
+}
+
 /** 1 件の解説を、置き場 (テーマ・県) とその回の配信値で監査して公開するかを決める (I/O なし) */
 export function decideAreaThemeCommentary(input: {
   raw: unknown;
@@ -66,20 +111,13 @@ export function decideAreaThemeCommentary(input: {
   metrics: readonly AreaThemeMetricInput[];
   metricText: readonly string[];
 }): AreaThemeCommentaryDecision {
-  let content: AreaThemeCommentary;
-  try {
-    content = parseAreaThemeCommentary(input.raw);
-  } catch (error) {
-    return { status: 'blocked', audit: { blockers: [error instanceof Error ? error.message : String(error)], warnings: [] } };
-  }
   const facts = buildAreaThemeFacts({
     themeKey: input.themeKey,
     themeTitle: input.themeTitle,
     areaCode: input.areaCode,
     metrics: input.metrics,
   });
-  const audit = auditAreaThemeCommentary(content, facts, input.metricText);
-  return audit.blockers.length > 0 ? { status: 'blocked', audit } : { status: 'written', content, audit };
+  return decideCommentaryWithFacts({ raw: input.raw, facts, metricText: input.metricText });
 }
 
 /** 配信値を取る。404 は指標が配信されていない (null)。それ以外の失敗は例外 (配信値を読めずに判断しない) */
@@ -123,15 +161,18 @@ async function main(): Promise<void> {
   // 同じ指標を県ごとに取り直さない (1 テーマの解説は最大 47 件)
   const valuesCache = new Map<string, Promise<AreaThemeValuesInput | null>>();
   const itemCache = new Map<string, Promise<RankingItemFile | null>>();
+  const japanCache = new Map<string, Promise<{ rows?: NationalSeriesRow[] } | null>>();
   const cached = <T>(cache: Map<string, Promise<T | null>>, url: string) => {
     if (!cache.has(url)) cache.set(url, fetchJson<T>(url));
     return cache.get(url)!;
   };
 
   const counts = { written: 0, blocked: 0 };
+  const itemText = (rankingKey: string) =>
+    cached<RankingItemFile>(itemCache, `${sourceBase}/${rankingR2Key(rankingKey, 'item')}`).then(metricTextOf);
+
   for (const { themeKey, areaCode, file } of files) {
     const label = `area-theme-commentary ${themeKey}/${areaCode}`;
-    const catalog = THEME_CATALOGS[themeKey];
     let keyPath: string;
     try {
       keyPath = areaThemeCommentaryKeyPath(areaCode, themeKey);
@@ -140,30 +181,45 @@ async function main(): Promise<void> {
       counts.blocked++;
       continue;
     }
-    if (!catalog) {
-      console.warn(`⛔ ${label} は公開しない: テーマ ${themeKey} がカタログに無い`);
-      counts.blocked++;
-      continue;
+    const raw = JSON.parse(await readFile(file, 'utf8')) as unknown;
+    let decision: AreaThemeCommentaryDecision;
+    if (themeKey === AREA_OVERVIEW_THEME_KEY) {
+      // 県のトップ: カタログのテーマではなく、県のデータブックの「特徴」から事実を作る
+      const databook = await fetchJson<AreaDatabookSnapshot>(`${sourceBase}/${areaDatabookKeyPath(areaCode)}`);
+      const facts = buildOverviewFactsFromDatabook(areaCode, databook);
+      const metricText = (await Promise.all(facts.metrics.map((m) => itemText(m.rankingKey)))).flat();
+      decision = decideCommentaryWithFacts({ raw, facts, metricText });
+    } else {
+      const catalog = THEME_CATALOGS[themeKey];
+      if (!catalog) {
+        console.warn(`⛔ ${label} は公開しない: テーマ ${themeKey} がカタログに無い`);
+        counts.blocked++;
+        continue;
+      }
+      // 全国 (テーマのトップ) は公式の全国の系列だけを読む (47 県の平均を全国と呼ばない)
+      const isNational = areaCode === NATIONAL_AREA_CODE;
+      const leads = themeCommentaryMetrics(catalog);
+      const fetched = await Promise.all(
+        leads.map(async ({ rankingKey, label: metricLabel }) => {
+          let values: AreaThemeValuesInput | null;
+          if (isNational) {
+            const series = await cached(japanCache, `${sourceBase}/${japanR2Key(rankingKey)}`);
+            values = series?.rows?.length ? nationalSeriesToValuesInput(rankingKey, series.rows) : null;
+          } else {
+            values = await cached<AreaThemeValuesInput>(valuesCache, `${sourceBase}/${rankingR2Key(rankingKey, 'values')}`);
+          }
+          return { metric: values ? { label: metricLabel, values } : null, text: await itemText(rankingKey) };
+        }),
+      );
+      decision = decideAreaThemeCommentary({
+        raw,
+        themeKey,
+        areaCode,
+        themeTitle: catalog.title,
+        metrics: fetched.flatMap(({ metric }) => (metric ? [metric] : [])),
+        metricText: fetched.flatMap(({ text }) => text),
+      });
     }
-    const leads = themeCommentaryMetrics(catalog);
-    const fetched = await Promise.all(
-      leads.map(async ({ rankingKey, label: metricLabel }) => {
-        const url = (kind: 'values' | 'item') => `${sourceBase}/${rankingR2Key(rankingKey, kind)}`;
-        const [values, item] = await Promise.all([
-          cached<AreaThemeValuesInput>(valuesCache, url('values')),
-          cached<RankingItemFile>(itemCache, url('item')),
-        ]);
-        return { metric: values ? { label: metricLabel, values } : null, text: metricTextOf(item) };
-      }),
-    );
-    const decision = decideAreaThemeCommentary({
-      raw: JSON.parse(await readFile(file, 'utf8')) as unknown,
-      themeKey,
-      areaCode,
-      themeTitle: catalog.title,
-      metrics: fetched.flatMap(({ metric }) => (metric ? [metric] : [])),
-      metricText: fetched.flatMap(({ text }) => text),
-    });
     for (const warning of decision.audit.warnings) console.warn(`⚠️ ${label}: ${warning}`);
     if (decision.status === 'blocked') {
       console.warn(`⛔ ${label} は公開しない:\n  ${decision.audit.blockers.join('\n  ')}`);

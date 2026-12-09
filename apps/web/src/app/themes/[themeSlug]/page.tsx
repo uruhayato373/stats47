@@ -1,6 +1,7 @@
 import { cookies } from "next/headers";
 import { notFound, redirect } from "next/navigation";
 
+import { NATIONAL_AREA_CODE } from "@stats47/area/area-code";
 import { hrefFor } from "@stats47/data-configs/content/href";
 
 import { ALL_THEMES } from "@/features/theme-dashboard/config/all-themes";
@@ -14,6 +15,7 @@ import {
   THEME_PREFECTURE_COOKIE_NAME,
   ThemePageLayout,
   loadThemeData,
+  readAreaThemeCommentary,
   resolveInitialThemePrefecture,
   resolveThemePrefectureCode,
 } from "@/features/theme-dashboard/server";
@@ -99,7 +101,11 @@ export default async function ThemeDynamicPage({ params, searchParams }: PagePro
   if (isAreaTheme(theme.themeKey) && rememberedPrefecture) {
     redirect(hrefFor('area-theme', { areaCode: rememberedPrefecture.areaCode, themeSlug: theme.themeKey }));
   }
-  const data = await loadThemeData(theme);
+  // 全国の値の解説 (Cookie の無い Googlebot が見る全国のページだけ。上で県を覚えていれば県のページへ移っている)
+  const [data, commentary] = await Promise.all([
+    loadThemeData(theme),
+    readAreaThemeCommentary(NATIONAL_AREA_CODE, theme.themeKey),
+  ]);
   if (!data) {
     throw new Error(`theme data unavailable: ${theme.themeKey}`);
   }
@@ -116,6 +122,7 @@ export default async function ThemeDynamicPage({ params, searchParams }: PagePro
       theme={theme}
       data={data}
       initialPrefecture={initialPrefecture}
+      commentary={commentary}
     />
   );
 }
