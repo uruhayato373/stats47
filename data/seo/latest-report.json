@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "period": {
-    "periodStart": "2026-11-30",
-    "periodEnd": "2026-12-06",
+    "periodStart": "2026-12-01",
+    "periodEnd": "2026-12-07",
     "windowDays": 7
   },
-  "inputHash": "947d07f20f1f30f1f08832533ead21b5c61a0029c8704de75db47719ac23a35d",
+  "inputHash": "45b94e9918617ee3181a2740f9825eda355cf6ee9bda58a00bde5ce28331b1fb",
   "movements": [
     {
       "keyword": "助産師 年収",
@@ -27,15 +27,6 @@
       "change": 68
     },
     {
-      "keyword": "中京工業地帯",
-      "targetPath": "/blog/manufacturing-aichi-dominance",
-      "before": 70,
-      "after": 3,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": 67
-    },
-    {
       "keyword": "和歌山県 平均年収",
       "targetPath": "/areas/30000/labor-wages",
       "before": 73.5,
@@ -45,15 +36,6 @@
       "change": 62.5
     },
     {
-      "keyword": "群馬県 ゼネコン ランキング",
-      "targetPath": "/areas/10000/construction-industry",
-      "before": 67,
-      "after": 8,
-      "beforeImpressions": 1,
-      "impressions": 5,
-      "change": 59
-    },
-    {
       "keyword": "警察官 年収ランキング",
       "targetPath": "/ranking/avg-salary-police-prefecture",
       "before": 3,
@@ -61,15 +43,6 @@
       "beforeImpressions": 1,
       "impressions": 1,
       "change": -59
-    },
-    {
-      "keyword": "マグロの漁獲量",
-      "targetPath": "/ranking/fishery-species-catch-tuna",
-      "before": 1,
-      "after": 59,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": -58
     },
     {
       "keyword": "エンゲル係数 平均",
@@ -97,14 +70,41 @@
       "beforeImpressions": 1,
       "impressions": 1,
       "change": -56
+    },
+    {
+      "keyword": "財政力指数",
+      "targetPath": "/themes/local-finance",
+      "before": 21,
+      "after": 76,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": -55
+    },
+    {
+      "keyword": "都 道府県 別 インバウンド",
+      "targetPath": "/survey/inbound-consumption-survey",
+      "before": 63,
+      "after": 12.5,
+      "beforeImpressions": 1,
+      "impressions": 2,
+      "change": 50.5
+    },
+    {
+      "keyword": "水洗化率 全国",
+      "targetPath": "/blog/sewage-treatment-coverage-rate-vs-flush-toilet-population",
+      "before": 1,
+      "after": 50,
+      "beforeImpressions": 1,
+      "impressions": 3,
+      "change": -49
     }
   ],
   "verdicts": [],
   "selected": {
     "keyword": "2023年現在 銭湯の数が人口比で最も多い都道府県はどこ",
     "targetPath": "/ranking/public-bath-count",
-    "rank": 6.518987341772152,
-    "impressions": 158,
+    "rank": 6.44,
+    "impressions": 125,
     "clicks": 0,
     "group": 5,
     "previousMethod": null,
