@@ -1332,6 +1332,7 @@ export const DATASETS = [
   d("site.page-heroes", "assets/page-heroes/{name}", "asset", "site", "assets", "カテゴリ・ホーム・テーマのヒーロー画像の原本 (webp にして apps/web/public へ)"),
   d("design.proposals", "assets/design-proposals/{name}", "asset", "site", "assets", "デザイン提案の画像"),
   d("design.reference", "assets/design-reference/{**}", "asset", "site", "assets", "参考サイト (shadcndashboard・Flowly など) の撮影と部品ごとの実測値。どれを参考にするかは台帳 design.references"),
+  d("x.bookmarks", "data/x-bookmarks/bookmarks.json", "ledger", "channel", "data", "X でブックマークした投稿を stats47 の材料として記録する台帳 (URL・Drive の原本の置き場・自分の言葉の要約・判定・展開先)。他人の本文・画像は持たない。収集は collect-x-bookmarks.mjs、判定は skill x-bookmarks", { schema: "config/schema/x-bookmarks.schema.json" }),
   d("design.references", "data/design-references/references.json", "ledger", "site", "data", "参考サイトの台帳 (URL・採否と理由・撮影と実測の置き場・反映先)。管理画面「サイト > 参考サイト」が読む", { schema: "config/schema/design.references.schema.json" }),
   d("ads.placements", P.ADS_PLACEMENTS, "master", "site", "data", "広告の枠の台帳 (大きさの語彙・枠の種類と箱の寸法・ページごとの置き方・共通のルール)。ページの置き方は apps/web の ad-placements テストがコードと照合する", { schema: "config/schema/ads.placements.schema.json", refs: [
       { field: "sizes[].adIds[]", to: "affiliate.ads", key: "ads[].id" },

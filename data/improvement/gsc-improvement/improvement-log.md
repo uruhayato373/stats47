@@ -13,6 +13,13 @@ GSC（Google Search Console）の継続的追跡と改善施策の記録。
 - **想定効果は必ず根拠を併記**（過去事例 / Google 公式ガイド / 計算式）
 - **実測値は取得コマンドへのリンク併記**
 
+## [AREA-THEME-RELEASE-2026-12-09-2] 都道府県×テーマ 45 テーマ・県のトップ・テーマのトップの解説を本番に出した (OBS-02 の反映)
+
+- **反映**: 2026-12-09 (PR #1336 → main `0581d2315`、deploy-workers run 48313634849 success)。公開の段 (`generate-area-theme-commentary.ts`) は 2,332 件を監査して 2,332 件公開・0 件止め (run のログ `{"files":2332,"written":2332,"blocked":0}`)。
+- **本番の確認 (2026-12-09・curl)**: `/areas/47000`・`/themes/aging-society`・`/areas/23000/agriculture-production`・`/areas/23000/tourism` が HTTP 200 で FAQPage 1 つ。R2 `app/areas/47000/commentary.json`・`app/themes/aging-society/commentary.json`・`app/areas/23000/themes/{agriculture-production,tourism}/commentary.json` が 200、対照の `app/areas/01000/themes/fishery-marine/commentary.json` は 404 (付けていない)。
+- **判定日**: 28 日後の **2027-01-06**。after 窓 2026-12-10〜2027-01-06 を OBS-02 の基準 (2026-11-09〜12-06) と比べる。再現: `node .claude/scripts/metrics/gsc-query.mjs --start 2026-12-10 --end 2027-01-06 --dims page --filter "page*=stats47.jp/" --limit 25000` を OBS-02 の群で集計する。
+- **交絡**: 同日の PR #1335 (先行 3 テーマ・OBS-01) と同じ判定窓。OBS-01 の 3 テーマは OBS-02 の「今回の 45 テーマ」に含めず別群で読む。
+
 ## [AREA-THEME-COMMENTARY-OBS-02] 解説を都道府県×テーマの 45 テーマ・県のトップ・テーマのトップへ広げる (5 テーマは付けずに残す)
 
 - **状態**: 生成済み・本番未反映 (2026-12-09)。反映日と判定日 (反映の 28 日後) は反映時に追記する。

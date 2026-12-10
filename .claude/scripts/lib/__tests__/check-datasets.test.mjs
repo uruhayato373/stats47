@@ -598,6 +598,16 @@ test("where の値の配列はどれかに一致する行、unless は合う行�
   assert.match(runRefs([badWhere]).errors[0], /where は \{ 項目/);
 });
 
+// 2026-12-09 に SNS の下書き・予約をすべて取り消したので、下書きが台帳に無いときは投稿済みの行を写した見本を足す
+function findOrAddDraft(doc, predicate, base) {
+  const found = doc.posts.find((p) => p.status === "draft" && predicate(p));
+  if (found) return found;
+  const maxId = Math.max(...doc.posts.map((p) => p.id));
+  const sample = { ...structuredClone(base), id: maxId + 1, status: "draft", post_url: null, posted_at: null };
+  doc.posts.push(sample);
+  return sample;
+}
+
 test("[mutation] 投稿台帳: 指標を指す投稿の参照切れは error、warn は投稿済みの ranking の content_key だけ", () => {
   const catalogPath = datasetPath("sns.x-catalog");
   const files = ["data/sns/posts.json", catalogPath];
@@ -606,6 +616,7 @@ test("[mutation] 投稿台帳: 指標を指す投稿の参照切れは error、w
   const rows = DATASETS.filter((d) => d.id === "sns.posts" || d.id === "sns.x-catalog").map((d) => (d.id === "sns.x-catalog" ? { ...d, refs: [] } : d));
   const run = () =>
     checkRefs({ datasets: rows, files, readJson: (p) => (p === catalogPath ? catalog : doc), readText: (p) => readFileSync(resolve(ROOT, p), "utf8"), registries: REGISTRIES });
+  findOrAddDraft(doc, (p) => p.domain === "ranking", doc.posts.find((p) => p.domain === "ranking" && p.platform === "x" && p.status === "posted"));
   const clean = run();
   assert.deepEqual(clean.errors, []);
   for (const w of clean.warnings) assert.match(w, /posts\[\]\.content_key=.* が registry:ranking-content-keys に無い$/);
@@ -616,7 +627,7 @@ test("[mutation] 投稿台帳: 指標を指す投稿の参照切れは error、w
     assert.equal(post.domain, "ranking");
     assert.ok(["posted", "deleted"].includes(post.status), `warn は外に出た記録だけ: id=${post.id}`);
   }
-  const draft = doc.posts.find((p) => p.domain === "ranking" && p.status === "draft");
+  const draft = findOrAddDraft(doc, (p) => p.domain === "ranking", doc.posts.find((p) => p.domain === "ranking" && p.platform === "x" && p.status === "posted"));
   const geo = doc.posts.find((p) => p.domain === "geo");
   const quiz = doc.posts.find((p) => p.domain === "ranking-quiz");
   const saved = [draft.content_key, geo.metric_keys, quiz.content_key];
@@ -651,7 +662,7 @@ test("[mutation] 投稿台帳: X・Threads の投稿の template は sns.x-catal
   const templateErrors = () => run().errors.filter((e) => e.includes("posts[].template="));
   assert.deepEqual(templateErrors(), [], "現状の台帳は X・Threads の template がすべてカタログにある");
   const x = doc.posts.find((p) => p.platform === "x" && p.template && p.status !== "draft");
-  const draft = doc.posts.find((p) => p.platform === "x" && p.status === "draft" && p.template);
+  const draft = findOrAddDraft(doc, (p) => p.platform === "x" && p.template, x);
   const ig = doc.posts.find((p) => p.platform === "instagram" && p.template && !catalog.templates.some((t) => t.id === p.template));
   assert.ok(x && ig, "fixture: X の投稿と、カタログに無い template を持つ Instagram の投稿が実台帳にある");
   const saved = x.template;

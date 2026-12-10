@@ -17,6 +17,8 @@
 #   6. SEO 文案 (Claude を使わない): NotebookLM に検索候補の上位 10 ページの seoTitle / seoDescription の案を出させ、
 #      決定的な検査 (新しい数値・県名を書かない・字数・NG ワード) を通った案を .local/notebooklm-seo/<日付>/ へ書く。
 #      追跡ファイルは変えない。当てるのは作業ブランチで `--apply` (.claude/scripts/notebooklm/seo-proposals.mjs)
+#   7. X のブックマーク: 新しくブックマークした投稿とリンク先を集め、原本を Drive の stats47/Xブックマーク/<日付>/ へ移し、
+#      台帳 data/x-bookmarks/bookmarks.json に未判定の行を足す (作業フォルダ。読み取り専用。判定は週次レビューで行う)
 # API で取れる計測 (GSC・GA4・AdSense・PSI・Cloudflare・Instagram Graph) は CI のまま (Mac が眠っていても欠けないように)。
 # 1 つが落ちても次へ進み、どれかが落ちたら最後に exit 1 (週次レビューの Phase 0b で拾う)。合計で 1〜2 時間かかるので、
 # レビューではバックグラウンドで起動し、終わるまでに Phase 0 を進める。
@@ -114,6 +116,7 @@ step scout-asp bash "$SCRIPTS/scout-asp-weekly.sh"
 step weekly-audits weekly_audits
 step ad-layout ad_layout_capture
 step notebooklm-seo node .claude/scripts/notebooklm/seo-proposals.mjs
+step x-bookmarks node .claude/scripts/sns/collect-x-bookmarks.mjs
 
 if [ "${#failed[@]}" -gt 0 ]; then
   echo "=== $(date -Iseconds) [weekly-saturday] FAILED: ${failed[*]} ===" >> "$LOG_DIR/weekly-saturday.log"

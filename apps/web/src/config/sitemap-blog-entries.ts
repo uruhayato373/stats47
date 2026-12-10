@@ -6,8 +6,8 @@
  * ビルド時は R2 に到達できないため、sitemap.ts はこの git 定数を読む。
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
- * 最終生成日: 2026-12-07
- * 件数: blog 972 / tag 73 / survey 149
+ * 最終生成日: 2026-12-10
+ * 件数: blog 974 / tag 73 / survey 149
  */
 
 export interface SitemapBlogEntry {
@@ -176,6 +176,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "communication-group-consumption-expenditure-prefecture-gap", lastModified: "2026-11-04" },
   { slug: "commute-by-bicycle-prefecture-gap", lastModified: "2026-09-02" },
   { slug: "commute-by-car-prefecture-gap", lastModified: "2026-08-30" },
+  { slug: "commute-car-train-share-prefecture-gap", lastModified: "2026-12-10" },
   { slug: "commuter-ratio-from-other-municipalities-prefecture-gap", lastModified: "2026-12-06" },
   { slug: "company-housing-rent-consumption-expenditure-prefecture-gap", lastModified: "2026-11-04" },
   { slug: "complainant-count-prefecture-gap", lastModified: "2026-10-28" },
@@ -429,6 +430,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "household-survey-consumption-expenditure-prefecture-gap", lastModified: "2026-12-06" },
   { slug: "household-utensils-group-consumption-expenditure-prefecture", lastModified: "2026-11-04" },
   { slug: "households-on-public-assistance-per-1000-prefecture-gap", lastModified: "2026-08-30" },
+  { slug: "housing-budget-share-kakei-prefecture-gap", lastModified: "2026-12-10" },
   { slug: "housing-cost-livability-trend", lastModified: "2026-03-06" },
   { slug: "housing-repairs-group-consumption-expenditure-prefecture-gap", lastModified: "2026-11-04" },
   { slug: "hyogo-food-culture", lastModified: "2026-07-10" },

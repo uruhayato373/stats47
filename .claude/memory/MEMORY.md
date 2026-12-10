@@ -77,7 +77,7 @@
 - [sns scheduling limits](project_sns_scheduling_limits.md)・[sns title unicode hydration](feedback_sns_title_unicode_hydration.md) — X 予約の文字数と Threads の予約上限 / 絵文字の分断で hydration 不一致
 - [remotion resolved slide props](feedback_remotion_resolved_slide_props.md)・[react to news](project_react_to_news_pipeline.md) — カルーセルは slide ごとに解決 / 時事ネタを即 SNS へ
 - [x post url integrity](feedback_x_post_url_integrity.md)・[x scheduled bulk delete](feedback_x_scheduled_bulk_delete.md) — posted 判定は status URL と本文一致で / X 予約の一括削除は残 0 まで繰り返す
-- [publish x ui](project_publish_x_ui_2026_04.md)・[instagram paused](project_instagram_paused_2026_10_27.md) — publish-x の UI 対応 / IG 自動投稿は停止中。勝手に enable しない。[IG 10K 戦略](project_sns_10k_roadmap.md) も停止中は実行しない
+- [publish x ui](project_publish_x_ui_2026_04.md)・[instagram paused](project_instagram_paused_2026_10_27.md) — publish-x の UI 対応 / X・IG・Threads の投稿は 2026-12-09 から停止中 (戦略の練り直し待ち)。勝手に enable・投稿しない。[IG 10K 戦略](project_sns_10k_roadmap.md) も停止中は実行しない
 - [instagram graph api](project_instagram_graph_api_setup.md)・[note article ledger](project_note_article_ledger.md) — IG Graph API の設定 / note 記事は台帳 + R2
 - [note image assets](project_note_image_assets_contract.md)・[note product card ssot](feedback_note_product_card_ssot.md) — note 画像の契約 / 商品カードは実商品の正本から
 - [note publish automation](feedback_note_publish_automation.md)・[note publish flow](project_note_publish_flow_2026_06.md) — 本文は 1 回の paste で入れる / エディタの公開手順

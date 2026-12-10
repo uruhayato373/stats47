@@ -209,6 +209,24 @@ Drive への保全だけでは stats47 への採用を意味しない。OCR、in
 - 指標単位の判断 (テーマ・県・全国に載せる指標の planned / rejected / blocked) は従来どおり`placement-decisions.json`に置く。
   企画単位の展開記録と混ぜない。
 
+## 5b. X ブックマーク (2026-12-10 オーナー指示)
+
+オーナーが X (stats47jp373) でブックマークした投稿は、stats47 に取り入れる材料の入口として扱う。対象はブックマークだけで、いいねは含めない。
+
+- **原本は private の Google Drive、git には要約と判定だけ。** リポジトリは公開なので、他人の投稿の本文・画像・引用先・リンク先の記事を git に入れない。
+  収集 `.claude/scripts/sns/collect-x-bookmarks.mjs` が原本を `stats47/Xブックマーク/<日付>/<投稿ID>/` へ SHA を照合して移し、
+  台帳 `x.bookmarks` (`data/x-bookmarks/bookmarks.json`) には URL・リンク先 URL・Drive の相対パス・自分の言葉の要約・判定・展開先だけを書く。Drive の ID は書かない。
+- **画像・地図・文章を流用しない。** 公開に使うのは発想と一次資料の手掛かりだけで、数値は一次資料で取り直し、図は stats47 の型で作り直す (§5 と同じ)。
+- **新しい分類を作らず、既存の台帳へ渡す。** 判定 `adopt` の行は、種類に応じて次の台帳へ 1 件足し、その ID を `destination` に書く。
+
+| kind | 渡す先 |
+|---|---|
+| data-source (新しい公的データ) | `open-data.datasets` に既にあればその id。無ければ受け皿カードへ (open-data-curator が台帳へ足すか判断する) |
+| visualization / analysis-angle / tool-technique (見せ方・切り口・道具) | `.claude/todo/backlog.md` の受け皿カード `X-BOOKMARKS-FOLLOWUP-01` に 1 行 (ブログの企画キュー `topic-queue.json` は生成物で手で足した行が消えるため、渡さない) |
+
+- 収集は毎週土曜の `npm run weekly:collect` (段 x-bookmarks)、判定は週次レビューで `.claude/skills/sns/x-bookmarks/SKILL.md` に従う。
+  収集は読み取り専用で、ブックマークの解除・いいね・投稿はしない。
+
 ## 6. 関連
 
 - 保存先の分類: `.claude/rules/data-storage.md`

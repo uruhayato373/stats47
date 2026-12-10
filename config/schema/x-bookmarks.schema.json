@@ -1,0 +1,46 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "X ブックマークの台帳",
+  "description": "data/x-bookmarks/bookmarks.json の形状契約 (2026-12-10 作成)。1 件ごとに投稿の URL・リンク先・Drive の原本の置き場・自分の言葉の要約・判定・展開先を持つ。他人の本文・画像は持たない。",
+  "type": "object",
+  "required": ["bookmarks"],
+  "additionalProperties": false,
+  "properties": {
+    "_doc": { "type": "string" },
+    "bookmarks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "url", "author", "bookmarkedWeek", "linkedUrls", "driveFolder", "verdict"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^\\d+$" },
+          "url": { "type": "string", "pattern": "^https://x\\.com/[A-Za-z0-9_]+/status/\\d+$" },
+          "author": { "type": "string", "pattern": "^[A-Za-z0-9_]+$" },
+          "postedAt": { "type": ["string", "null"] },
+          "bookmarkedWeek": { "type": "string", "pattern": "^\\d{4}-W\\d{2}$", "description": "台帳に取り込んだ週 (ISO 週)。X はブックマークした日時を出さないため、取り込んだ週で代える" },
+          "linkedUrls": { "type": "array", "items": { "type": "string", "pattern": "^https?://" } },
+          "driveFolder": { "type": "string", "pattern": "^Xブックマーク/", "description": "Drive の stats47/ からの相対パス。Drive の ID は書かない" },
+          "summary": { "type": "string", "minLength": 10, "description": "自分の言葉で 1〜2 文。原文を写さない" },
+          "kind": { "enum": ["data-source", "visualization", "analysis-angle", "tool-technique", "other"] },
+          "verdict": { "enum": ["untriaged", "adopt", "reference", "not-applicable"], "description": "untriaged は収集直後。adopt は展開先へ渡した、reference は参考に留める、not-applicable は stats47 と関係しない" },
+          "reason": { "type": "string", "minLength": 5 },
+          "destination": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ledger", "id"],
+            "properties": {
+              "ledger": { "enum": ["open-data.datasets", "backlog"], "description": "backlog のときの id は受け皿カードの ID (X-BOOKMARKS-FOLLOWUP-01)" },
+              "id": { "type": "string", "minLength": 1 }
+            }
+          },
+          "triagedAt": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+        },
+        "allOf": [
+          { "if": { "properties": { "verdict": { "not": { "const": "untriaged" } } } }, "then": { "required": ["summary", "kind", "reason", "triagedAt"] } },
+          { "if": { "properties": { "verdict": { "const": "adopt" } } }, "then": { "required": ["destination"] } }
+        ]
+      }
+    }
+  }
+}
