@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "housing-budget-share-kakei",
+  "year": "2025",
+  "unit": "％",
+  "label": "消費支出に占める住居の割合",
+  "readerLabel": "消費支出に占める住居の割合",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/housing-budget-share-kakei/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug housing-budget-share-kakei-prefecture-gap --keys housing-budget-share-kakei --data-name housing-budget-share-kakei-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-10T02:08:14.013Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}
