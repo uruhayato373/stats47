@@ -1822,6 +1822,7 @@ updated: 2026-11-01
 - **見送り**: `GeoLayerExplorer` で県を切り替えたときの `fetchGeoLayerAction` の POST は、利用者の操作時だけなので変えない。
 - **根拠の扱い**: Google「大規模サイトのクロール予算管理」(developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget) は着手時に読み直してアクセス日を書く。
 - **停止条件・禁止**: 画像のクロールを止めない。Dataset 構造化データの検証を壊さない。R2・本番への反映は別途指示で行う。
+- **未登録の総数が増えた内訳 (2026-12-10・記録 `data/gsc/coverage-totals-history.csv` と W47 の書き出し)**: 未登録は 23,283 (10-01) から 33,180 (11-16) に増えた。10-31 から 11-21 の増減は、代替ページ +3,462・クロール済み未登録 +2,212・noindex +2,189・リダイレクト +2,121・robots ブロック -1,241・404 -919。クロール済み未登録は例 1,000 件中 957 件がランキングのダウンロード URL (クロール日は全て 11 月) で、10-16 に robots.txt の対象外にして `X-Robots-Tag: noindex` を返す形にした結果である (本番で 50 件を取得し全件 200・noindex)。送信済みの未登録は 1,448 (11-21) から 1,249 (12-02) に減っている。11-25 にランキングの転送を 118 件足したので、次の記録ではリダイレクトがもう一度増える。**[仮説]** 代替ページの増加は `?norm=` 付きのランキング URL (robots.txt で Allow・canonical は元の URL。1 件だけ確認) による。**検証**: 12-12 の取得の後、GSC「代替ページ」の例の URL を書き出して型ごとに数える。**期日**: 2026-12-19。`?norm=` が過半なら仮説を支持し、robots.txt の `Allow: /ranking/*?norm=*` を外すかをこのカードで決める。過半でなければ例の型から原因を調べ直す。
 - **完了条件**: 止めると決めたものが robots / 実装に入り、11-18 期限の 3 点の確認を記録し、効果観測が `improvements.md` の別 ID へ引き渡されている。
 
 ### [R2-VALUES-REUPLOAD-01] ランキングの values.json が生成のたびに全件送り直されるのを止める
@@ -2009,6 +2010,7 @@ updated: 2026-11-01
 - **追補 (2026-11-25)**: `products:analysis:check` と `products:landing:check` は `.local` の生成物 (data-packs・product-portfolio) が無い環境で必ず落ちる。「生成物なし」と分かる出力にするか、生成してから走らせる。
 - **移動の道具の穴は 2026-11-30 に直した (cd7805d14)**: テストのファイルでは、import・require・mock・ROOT の式にある相対パスだけを書き換え、ほかの文字列は書き換えずに「書き換えなかった相対パスの文字列」として一覧に出す (move-script のテスト 12 件通過。直す前は fixture が書き換わって落ちた)。テスト以外のファイルの同じ形の文字列は今までどおり書き換える。残り: themes の型エラー 76 件、geo.analyses の contentId 3 件の判断、Worker 全体のサイズの計測
 - **① の是正 (2026-12-06)**: `fetch-metrics-weekly.yml` の URL Inspection の「Commit results」で、rebase が `backlog.md` だけで衝突したら `resolve-backlog-conflict.mjs` でカード単位に解いて続け、解けなければ rebase を戻して落とすようにした。CI での実地は次の run (2026-12-12) で確かめる。
+- **① の観測 (2026-12-10)**: 11-27・12-04 の 2 週は同じ衝突で落ち、URL 検査の記録が 11-21 で止まっていた。手動で起動した run 48515789366 (only=url-inspection) は success で、12-10 の CSV と是正キューの更新が develop に入った。この run では rebase が衝突しなかったので、衝突を解く経路の実地は 12-12 の定期の run で確かめる。
 - **観測 (2026-12-05・W48 週次レビュー)**: ① の衝突が 2 週続いた。run 47443889786 の「GSC URL Inspection」の step「💾 Commit results」が `.claude/todo/backlog.md` の rebase 衝突で落ち、url-inspection-freshness が FAIL (最新 11-21・14 日)。この job が backlog.md を書かないようにするのが先 ② の credentials-missing が Mac mini の本体のチェックアウトで再発 (`refresh-measurement-cycle.sh` の google-admin audit-api が非 0、`dims=unreadable`) ④ `weekly:collect` (`scripts/scheduled/weekly-saturday.sh`) がアフィリエイト停止 (2026-11-12) 後も ASP の巡回の段 scout-asp を回し、offer profile 不在 8 件で毎週失敗する。段を外すか止める ⑤ DG077 が W50 計画の `RELATED-ARTICLES-EFFECT-01` (サイト回遊の施策) を Metric が ga4 なので領域「管理」に数える。`strategy-lanes.cjs` の領域の対応を確かめる。
 
 ### [AGENT-DORMANT-CONSOLIDATE-01] 起動の記録が無い agent 40 本を、統合するか休眠にするかを決める
