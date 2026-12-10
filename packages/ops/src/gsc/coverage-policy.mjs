@@ -16,6 +16,9 @@ export function isIntentionallyNonIndexableResource(rawUrl) {
   if (pathname === "/robots.txt" || pathname === "/favicon.ico") return true;
   if (pathname.startsWith("/_next/static/")) return true;
   if (/\/(?:opengraph-image|twitter-image)$/.test(pathname)) return true;
+  // ランキングのダウンロード (CSV・JSON・KML・GeoJSON)。robots.txt で取得を許し、X-Robots-Tag: noindex を返す
+  // (2026-10-16)。拡張子が無いので下の判定に掛からず、是正キューに「sitemap に無い未登録」として 917 件溜まった。
+  if (/^\/api\/ranking\/[^/]+\/download$/.test(pathname)) return true;
   return /\.(?:avif|gif|ico|jpe?g|json|m3u8|m4a|mp3|mp4|png|svg|webm|webp|woff2?)$/i.test(
     pathname,
   );

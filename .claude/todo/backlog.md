@@ -443,6 +443,7 @@ updated: 2026-11-01
 - **記録**: 直した URL は `node .claude/scripts/gsc/build-coverage-queue.mjs --mark-in-progress <url> --note "<何を変えたか>"`、対応不要と判断した URL は `--mark-by-design <url> --note "<理由>"`。まとめて付けるときは `@data/gsc/coverage-remediation/backlog-batches/GSC-COV-SITEMAP-20261205.txt` を渡す。本番反映後は日次の URL Inspection が登録を確かめて done にする。
 - **停止条件**: Indexing API を使わない。本番 deploy・R2 push をしない。判断できない URL は pending のまま残し、このカードを消さない。
 - **完了条件**: 検証コマンドが exit 0 (全 URL が pending でなく、done 以外は理由 note 付き)。
+- **済み (2026-12-10)**: 10 件を含む sitemap-gap の pending 917 件は、全件がランキングのダウンロード URL (意図した noindex) だった。50 件を Googlebot UA で取得して全件 200・`X-Robots-Tag: noindex` を確かめ、917 件を `--mark-by-design` で記録した。検証コマンドは exit 0。次の取り込みから同じ URL が溜まらないよう、`packages/ops/src/gsc/coverage-policy.mjs` の是正対象外にダウンロード URL を足した。カードは消してよい。
 
 ### [CRITIC-PATTERN-YEAR] critic の指摘「年の食い違い」が 3 本の記事で繰り返した。writer の規約か gate に入れる
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-05] [領域:サイト]
