@@ -28,13 +28,14 @@ import {
   mergeCollected,
 } from "../../../packages/ops/src/sns/x-bookmarks-core.mjs";
 import { archiveToDrive } from "../lib/drive-archive.mjs";
+import { datasetPath } from "../../../config/datasets.mjs";
 import { resolveVaultRoot } from "../../../packages/ops/src/source-vault/source-vault.mjs";
 
 const PROJECT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../..");
 const { chromium } = createRequire(path.join(PROJECT_ROOT, "package.json"))("playwright");
 const PROFILE_DIR = path.join(PROJECT_ROOT, ".local/playwright-x-profile");
 const ACCOUNT = "stats47jp373";
-const LEDGER = path.join(PROJECT_ROOT, "data/x-bookmarks/bookmarks.json");
+const LEDGER = path.join(PROJECT_ROOT, datasetPath("x.bookmarks"));
 const DRIVE_BASE = "Xブックマーク";
 const PAGE_TEXT_MAX = 30000;
 
