@@ -2523,6 +2523,21 @@
       "tagIds": []
     },
     {
+      "id": "blog:commute-car-train-share-prefecture-gap",
+      "kind": "blog",
+      "key": "commute-car-train-share-prefecture-gap",
+      "title": "自家用車通勤の割合、山形県と東京都で9.29倍",
+      "href": "/blog/commute-car-train-share-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "commute-by-bus",
+        "commute-by-car",
+        "commute-by-train",
+        "commuters-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:commuter-ratio-from-other-municipalities-prefecture-gap",
       "kind": "blog",
       "key": "commuter-ratio-from-other-municipalities-prefecture-gap",
@@ -6680,6 +6695,19 @@
       "published": true,
       "rankingKeys": [
         "households-on-public-assistance-per-1000"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:housing-budget-share-kakei-prefecture-gap",
+      "kind": "blog",
+      "key": "housing-budget-share-kakei-prefecture-gap",
+      "title": "住居費の割合は那覇市が最大で3.61倍の差",
+      "href": "/blog/housing-budget-share-kakei-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "housing-budget-share-kakei",
+        "transport-communication-budget-share-kakei"
       ],
       "tagIds": []
     },
