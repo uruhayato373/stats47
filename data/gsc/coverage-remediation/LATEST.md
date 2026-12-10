@@ -24,16 +24,16 @@
 
 ## 是正キュー (本番 HTTP 実測ベース)
 
-- 追跡 URL: **2914** / 要対応 pending: **682**
-- URL Inspection で登録を確認して done にした URL: **0** (`--sync-inspection` が日次で更新。再び未登録と観測されたら pending に戻る)
+- 追跡 URL: **2914** / 要対応 pending: **634**
+- URL Inspection で登録を確認して done にした URL: **48** (`--sync-inspection` が日次で更新。再び未登録と観測されたら pending に戻る)
 
 | action | 分類総数 | pending | 意味 |
 |---|---:|---:|---|
-| observe-after-fix | 682 | 682 | 404/5xx→現在200=生きてる→sitemap/内部リンク整備後 URL Inspection で観測 |
+| observe-after-fix | 682 | 634 | 404/5xx→現在200=生きてる→sitemap/内部リンク整備後 URL Inspection で観測 |
 | sitemap-gap | 927 | 0 | 現在200で未登録なのに sitemap に無い→sitemap へ載せるか noindex にするかを決める |
 | none | 1305 | 0 | 意図的/解消済=放置 |
 
-- observe-after-fix CSV: `<週>/coverage-live-observe-urls.csv` (**682 URL**) → 修正後に url-inspection-daily.cjs で観測
+- observe-after-fix CSV: `<週>/coverage-live-observe-urls.csv` (**634 URL**) → 修正後に url-inspection-daily.cjs で観測
 
 ## 次サイクル
 
