@@ -1835,6 +1835,15 @@ updated: 2026-11-01
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 (作り直せる生成物)。理由: 変更は main に入っている
 - **原因を特定 (2026-11-30・sync-snapshots を連続 2 回: run 46369355018・46375768802)**: values.json は送り直していない。2 回とも `[values] 時刻を引き継いだ=2757`、公開 R2 の values.json の Last-Modified は 11-15 のまま (キャッシュを避けた HEAD で確認)。2 回とも約 2,700 件を送っていたのは相関の `app/correlation/by-ranking-key-v2/<key>.json` (約 2,548 件) だった。fingerprint `56fd15b9775a` と出力の hash は 2 回で同じなのに、run.sh の correlation task が `--skip-if-unchanged` を付けずに呼ぶため、毎回作り直して `generatedAt` だけが変わる。08:14 に書き直されたことを HEAD で確認した。**修正 (develop・未反映)**: run.sh の correlation に `--skip-if-unchanged` を付けた (correlation-refresh.yml と同じ判定)。**残り**: main へ反映した後に sync-snapshots を 1 回流し、ログに `⏭️ correlation: 変更なし` が出て、`送信する:` が数十件以下になることを確かめる。確かめたら SKILL.md の push 時間の実測を書き換えて閉じる
 
+### [DEPS-CSS-WHAT-01] cheerio が使う css-what 6.2.2 の advisory 3 件で Security Scan が赤
+タグ: [インフラ・計測] [種類:不具合] [実行:対話] [検証:npm audit --omit=dev --audit-level=low] [起票:2026-12-10] [領域:管理]
+
+- **観測 (2026-12-10)**: PR #1337 の Security Scan の `npm audit --omit=dev --audit-level=low` が css-what (moderate) で失敗した。12-09 の PR では出ていないので、advisory の公開はその後。必須チェックではないのでマージは止めない。
+- **再現**: `npm audit --omit=dev --audit-level=low` / `npm ls css-what --omit=dev` (packages/ops → cheerio 1.2.0 → cheerio-select 2.1.0 → css-what 6.2.2)
+- **中身**: GHSA-4x64-245j-54h (区切り文字の再出力)・GHSA-2xp8-p559-r942 と GHSA-9j36-46c5-8qff (深い入れ子でスタック溢れ)。cheerio に渡すのは自分たちが取得したページだけ。
+- **次**: 修正版の css-what が出ているかを確かめ、出ていれば package.json の overrides で上げて packages/ops の cheerio を使うテストを回す。無ければ上流を待つ (runtime 依存なので例外には載せられない)。
+- **完了条件**: Security Scan が develop→main の PR で緑。
+
 ### [DEPS-UNZIPPER-ZIPSLIP-01] exceljs が固定する unzipper 0.10.14 の Zip Slip (GHSA-2756-j7rr-9464) で Security Scan が赤
 タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-08] [領域:管理]
 
