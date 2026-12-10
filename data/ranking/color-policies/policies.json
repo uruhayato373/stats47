@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "summary": {
-    "rows": 3979,
-    "continuous": 1711,
-    "stepped": 2268,
+    "rows": 4010,
+    "continuous": 1713,
+    "stepped": 2297,
     "diverging": 108,
     "skipped": 12
   },
@@ -4427,6 +4427,17 @@
     },
     {
       "metricKey": "commercial-district-area",
+      "grain": "prefecture",
+      "year": "2023",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "commercial-district-area",
       "grain": "municipality-merged",
       "year": "2023",
       "areaCount": 1741,
@@ -4952,6 +4963,17 @@
       "grain": "municipality-split",
       "year": "2020",
       "areaCount": 1890,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "commuters-to-other-prefecture",
+      "grain": "prefecture",
+      "year": "2020",
+      "areaCount": 47,
       "colorSchemeType": "sequential",
       "classification": {
         "method": "quantile",
@@ -7578,6 +7600,17 @@
     },
     {
       "metricKey": "disability-support-facility-count",
+      "grain": "prefecture",
+      "year": "2023",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "disability-support-facility-count",
       "grain": "municipality-merged",
       "year": "2023",
       "areaCount": 1741,
@@ -8690,6 +8723,17 @@
       "grain": "municipality-split",
       "year": "2020",
       "areaCount": 1890,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "education-attainment-university",
+      "grain": "prefecture",
+      "year": "2020",
+      "areaCount": 47,
       "colorSchemeType": "sequential",
       "classification": {
         "method": "quantile",
@@ -10979,6 +11023,17 @@
     },
     {
       "metricKey": "finance-insurance-private-sales",
+      "grain": "prefecture",
+      "year": "2020",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "finance-insurance-private-sales",
       "grain": "municipality-merged",
       "year": "2020",
       "areaCount": 1251,
@@ -11647,6 +11702,17 @@
       "metricKey": "five-year-residence-same-address",
       "grain": "prefecture",
       "year": "2020",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "fixed-asset-tax-municipal",
+      "grain": "prefecture",
+      "year": "2022",
       "areaCount": 47,
       "colorSchemeType": "sequential",
       "classification": {
@@ -13550,6 +13616,17 @@
     },
     {
       "metricKey": "general-merchandise-store-count",
+      "grain": "prefecture",
+      "year": "2021",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "general-merchandise-store-count",
       "grain": "municipality-merged",
       "year": "2021",
       "areaCount": 1741,
@@ -14703,6 +14780,16 @@
       }
     },
     {
+      "metricKey": "heatstroke-deaths-per-100k",
+      "grain": "prefecture",
+      "year": "2024",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "continuous"
+      }
+    },
+    {
       "metricKey": "heatstroke-emergency-transports",
       "grain": "prefecture",
       "year": "2025",
@@ -14886,6 +14973,17 @@
       "metricKey": "high-school-new-graduates-job-opening-ratio",
       "grain": "prefecture",
       "year": "2023",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "high-school-students",
+      "grain": "prefecture",
+      "year": "2024",
       "areaCount": 47,
       "colorSchemeType": "sequential",
       "classification": {
@@ -16510,6 +16608,17 @@
         ]
       },
       "colorScheme": "interpolateRdBu"
+    },
+    {
+      "metricKey": "information-communication-private-sales",
+      "grain": "prefecture",
+      "year": "2020",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
     },
     {
       "metricKey": "information-communication-private-sales",
@@ -18192,6 +18301,17 @@
     },
     {
       "metricKey": "labor-force-population-city",
+      "grain": "prefecture",
+      "year": "2020",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "labor-force-population-city",
       "grain": "municipality-merged",
       "year": "2020",
       "areaCount": 1741,
@@ -18613,6 +18733,17 @@
     },
     {
       "metricKey": "library-count-city",
+      "grain": "prefecture",
+      "year": "2021",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "library-count-city",
       "grain": "municipality-merged",
       "year": "2021",
       "areaCount": 1741,
@@ -18870,6 +19001,17 @@
     },
     {
       "metricKey": "local-allocation-tax-municipal",
+      "grain": "prefecture",
+      "year": "2022",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "local-allocation-tax-municipal",
       "grain": "municipality-merged",
       "year": "2022",
       "areaCount": 1741,
@@ -18902,6 +19044,17 @@
     },
     {
       "metricKey": "local-assigned-tax-prefecture",
+      "grain": "prefecture",
+      "year": "2022",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "local-bond-balance-municipal",
       "grain": "prefecture",
       "year": "2022",
       "areaCount": 47,
@@ -19005,6 +19158,17 @@
       "colorSchemeType": "sequential",
       "classification": {
         "method": "continuous"
+      }
+    },
+    {
+      "metricKey": "local-tax-revenue-municipal",
+      "grain": "prefecture",
+      "year": "2022",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
       }
     },
     {
@@ -26420,6 +26584,17 @@
     },
     {
       "metricKey": "own-source-revenue-municipal",
+      "grain": "prefecture",
+      "year": "2022",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "own-source-revenue-municipal",
       "grain": "municipality-merged",
       "year": "2022",
       "areaCount": 1741,
@@ -31626,6 +31801,17 @@
     },
     {
       "metricKey": "public-assistance-purpose-expense-municipal",
+      "grain": "prefecture",
+      "year": "2022",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "public-assistance-purpose-expense-municipal",
       "grain": "municipality-merged",
       "year": "2022",
       "areaCount": 1741,
@@ -33311,6 +33497,17 @@
     },
     {
       "metricKey": "resident-registry-population-japanese",
+      "grain": "prefecture",
+      "year": "2024",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "resident-registry-population-japanese",
       "grain": "municipality-merged",
       "year": "2024",
       "areaCount": 1741,
@@ -33544,6 +33741,17 @@
     },
     {
       "metricKey": "restaurant-count",
+      "grain": "prefecture",
+      "year": "2021",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "restaurant-count",
       "grain": "municipality-merged",
       "year": "2021",
       "areaCount": 1741,
@@ -33590,6 +33798,17 @@
       "grain": "municipality-split",
       "year": "2006",
       "areaCount": 1862,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "retail-annual-sales",
+      "grain": "prefecture",
+      "year": "2020",
+      "areaCount": 47,
       "colorSchemeType": "sequential",
       "classification": {
         "method": "quantile",
@@ -35911,6 +36130,17 @@
     },
     {
       "metricKey": "single-mother-households-1-child",
+      "grain": "prefecture",
+      "year": "2020",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "single-mother-households-1-child",
       "grain": "municipality-merged",
       "year": "2020",
       "areaCount": 1741,
@@ -36624,6 +36854,17 @@
       "grain": "municipality-split",
       "year": "2023",
       "areaCount": 1890,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "special-nursing-home-count",
+      "grain": "prefecture",
+      "year": "2023",
+      "areaCount": 47,
       "colorSchemeType": "sequential",
       "classification": {
         "method": "quantile",
@@ -38027,6 +38268,17 @@
     },
     {
       "metricKey": "taxable-income-total",
+      "grain": "prefecture",
+      "year": "2024",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "taxable-income-total",
       "grain": "municipality-merged",
       "year": "2024",
       "areaCount": 1741,
@@ -38307,6 +38559,17 @@
       "colorSchemeType": "sequential",
       "classification": {
         "method": "continuous"
+      }
+    },
+    {
+      "metricKey": "tertiary-industry-workers",
+      "grain": "prefecture",
+      "year": "2020",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
       }
     },
     {
@@ -38693,6 +38956,17 @@
       "grain": "municipality-split",
       "year": "2023",
       "areaCount": 1208,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "total-expenditure-municipal",
+      "grain": "prefecture",
+      "year": "2022",
+      "areaCount": 47,
       "colorSchemeType": "sequential",
       "classification": {
         "method": "quantile",
@@ -40469,6 +40743,17 @@
     },
     {
       "metricKey": "vacant-houses-city",
+      "grain": "prefecture",
+      "year": "2023",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "vacant-houses-city",
       "grain": "municipality-merged",
       "year": "2023",
       "areaCount": 1059,
@@ -41019,6 +41304,16 @@
       "classification": {
         "method": "quantile",
         "classes": 5
+      }
+    },
+    {
+      "metricKey": "waste-per-capita-per-day",
+      "grain": "prefecture",
+      "year": "2023",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "continuous"
       }
     },
     {
@@ -41586,6 +41881,17 @@
     },
     {
       "metricKey": "wholesale-retail-private-sales",
+      "grain": "prefecture",
+      "year": "2020",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "wholesale-retail-private-sales",
       "grain": "municipality-merged",
       "year": "2020",
       "areaCount": 1735,
@@ -41882,6 +42188,17 @@
     },
     {
       "metricKey": "wooden-dwellings",
+      "grain": "prefecture",
+      "year": "2023",
+      "areaCount": 47,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "wooden-dwellings",
       "grain": "municipality-merged",
       "year": "2023",
       "areaCount": 1059,
@@ -42026,6 +42343,17 @@
       "grain": "municipality-split",
       "year": "2014",
       "areaCount": 1889,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "workers-by-place-of-work",
+      "grain": "prefecture",
+      "year": "2020",
+      "areaCount": 47,
       "colorSchemeType": "sequential",
       "classification": {
         "method": "quantile",
@@ -42190,6 +42518,17 @@
       "grain": "municipality-split",
       "year": "2020",
       "areaCount": 1890,
+      "colorSchemeType": "sequential",
+      "classification": {
+        "method": "quantile",
+        "classes": 5
+      }
+    },
+    {
+      "metricKey": "workers-in-own-municipality",
+      "grain": "prefecture",
+      "year": "2020",
+      "areaCount": 47,
       "colorSchemeType": "sequential",
       "classification": {
         "method": "quantile",
