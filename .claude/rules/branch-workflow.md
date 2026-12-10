@@ -67,7 +67,7 @@ develop→main の PR を開く / 既に開いていると、その commit を h
 | commit-back の出所 | いつ HEAD になるか |
 |---|---|
 | `workflow-dispatch-proxy.yml` の request 消費 | proxy で sync-snapshots 等を代理起動した直後 (PR #733) |
-| `blog-auto-publish.yml` の contents/blog outbox 掃除 | 記事を公開した直後 (PR #734) |
+| `blog-auto-publish.yml` の contents/blog outbox 掃除 | 記事を公開した直後 (PR #734)。記事を公開してすぐリリースの PR を開くと必ずこの形になる (PR #1337・2026-12-10。6 件は pass で必須の Code Quality Check だけが付かず BLOCKED。後続の実コミットの push で解消) |
 | 週次のキーワード観測の記録 (`chore(seo): record seven-day keyword observations`) | PR を開いた後に自動で積まれ、開いている PR の先頭を奪う (PR #1147・2026-10-18。auto-merge が BLOCKED のまま止まった)。`seo-keyword-cycle-daily.yml` 自体を変えて develop へ push しても、その push で動いて先頭を奪う (PR #1215・2026-11-04)。この workflow を変えるときは、後続の実コミットを続けて push する |
 | AI 解説の日次出力 (`chore(ai-content): Gemini daily outputs and metrics`) | 日次の生成が develop へ書き戻し、開いている PR の先頭を奪う (PR #1282・2026-11-17。checks は全件 pass なのに先頭の SHA に必須の Code Quality Check が無く BLOCKED。手の dispatch は success でも解けず、後続の実コミットの push で解消。2026-11-19 の PR #1288 では、同じ生成の後に続く outbox の掃除 (`chore(ai-content): remove published staging from outbox`) が先頭を奪い、同じく BLOCKED になった) |
 | Cloudflare の日次利用量の記録 (`chore(metrics): cloudflare daily usage`) | 日次の定期実行が develop へ書き戻し、開いている PR の先頭を奪う (PR #1332・2026-12-08。CI の 6 件は通ったが必須の Code Quality Check が付かず BLOCKED。後続の実コミットの push で解消) |
