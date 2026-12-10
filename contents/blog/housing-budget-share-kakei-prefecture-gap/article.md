@@ -3,8 +3,8 @@ title: 住居費の割合は那覇市が最大で3.61倍の差
 seoTitle: "消費支出に占める住居の割合を都道府県庁所在市で比較【家計調査2025年】"
 description: 家計の中で住居に回る割合は、市によって3.61倍も違います。家計調査2025年の消費支出に占める住居の割合を、交通・通信の割合と並べて、家計の配分の違いを読み解きます。
 slug: housing-budget-share-kakei-prefecture-gap
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-10
+published: true
 tags: []
 ---
 

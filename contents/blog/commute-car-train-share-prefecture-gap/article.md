@@ -3,8 +3,8 @@ title: 自家用車通勤の割合、山形県と東京都で9.29倍
 seoTitle: "自家用車だけで通う人の割合・鉄道・電車だけで通う人の割合の都道府県比較（国勢調査2020）"
 description: 同じ日本でも、通勤・通学の足は県によって極端に違います。国勢調査2020から、自家用車だけで通う人と鉄道・電車だけで通う人の割合を比べ、暮らしにどう響くかを読み解きます。
 slug: commute-car-train-share-prefecture-gap
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-10
+published: true
 tags: []
 ---
 
