@@ -1843,6 +1843,7 @@ updated: 2026-11-01
 - **中身**: GHSA-4x64-245j-54h (区切り文字の再出力)・GHSA-2xp8-p559-r942 と GHSA-9j36-46c5-8qff (深い入れ子でスタック溢れ)。cheerio に渡すのは自分たちが取得したページだけ。
 - **次**: 修正版の css-what が出ているかを確かめ、出ていれば package.json の overrides で上げて packages/ops の cheerio を使うテストを回す。無ければ上流を待つ (runtime 依存なので例外には載せられない)。
 - **完了条件**: Security Scan が develop→main の PR で緑。
+- **済み (2026-12-10)**: package.json の overrides で css-what を 8.1.0 に上げた。`npm audit --omit=dev --audit-level=low` は 0 件、cheerio を使う note と page-quality のテスト (計 142 件) と契約の検査 28 段が通る。次のリリースの PR で Security Scan が緑なら消してよい。
 
 ### [DEPS-UNZIPPER-ZIPSLIP-01] exceljs が固定する unzipper 0.10.14 の Zip Slip (GHSA-2756-j7rr-9464) で Security Scan が赤
 タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-08] [領域:管理]
@@ -1852,6 +1853,7 @@ updated: 2026-11-01
 - **中身**: unzipper <= 0.12.3 が対象で 0.12.4 で修正。直接の依存 (packages/gis・packages/ops) は 0.12.5 で対象外。exceljs 4.4.0 (最新) が unzipper 0.10.14 を固定していて、これだけが残る。exceljs は product-factory の xlsx 生成と ops の KDP レポート・家計分類の読み込みで使う (読み込みは自分たちが取得したファイルだけ)。
 - **選択肢**: (a) package.json の overrides で exceljs の unzipper を 0.12.5 に上げ、xlsx の読み書きのテスト (product-factory・ops の measurement) を回す (b) exceljs の上流の修正を待ち、その間は runtime 依存なので例外に載せられない (Security Scan は赤のまま)。
 - **完了条件**: Security Scan が develop→main の PR で緑。
+- **済み (2026-12-10 確認)**: overrides の `exceljs.unzipper: 0.12.5` が入っていて `npm ls unzipper` は全て 0.12.5、`check-dependency-audit.mjs` は high 0 件。12-09 の PR の Security Scan は緑だった。消してよい。
 
 ### [DEPS-PICOMATCH-REDOS-01] picomatch の ReDoS (GHSA-fc5q-39xc-vjpf) で Security Scan が全 PR で赤になっている
 タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-11-18] [領域:管理]
