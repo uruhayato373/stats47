@@ -1,0 +1,1787 @@
+{
+  "_doc": "X (stats47jp373) でブックマークした投稿を、stats47 に取り入れる材料として 1 件ずつ記録する台帳。リポジトリは公開なので、他人の本文・画像・リンク先の記事はここに書かず、原本は private の Google Drive (stats47/ からの相対パスが driveFolder) に置く。summary は自分の言葉で書く。収集は .claude/scripts/sns/collect-x-bookmarks.mjs (毎週土曜)、判定と展開は .claude/skills/sns/x-bookmarks/SKILL.md。規約は .claude/rules/reference-source-standards.md「X ブックマーク」。",
+  "bookmarks": [
+    {
+      "id": "2127357070139871626",
+      "url": "https://x.com/ShinagawaJP/status/2127357070139871626",
+      "author": "ShinagawaJP",
+      "postedAt": "2026-11-30T11:00:24.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2127357070139871626",
+      "verdict": "reference",
+      "summary": "23区の路線価を地図化し、街の賑わいが見える例。",
+      "kind": "visualization",
+      "reason": "市区町村地図の見せ方の参考。地価データ自体は未取得。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2128026233552453842",
+      "url": "https://x.com/shimojizemi/status/2128026233552453842",
+      "author": "shimojizemi",
+      "postedAt": "2026-12-02T07:19:25.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://michinorishimoji.github.io/mshimoji.com/textmap/index.html"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2128026233552453842",
+      "verdict": "reference",
+      "summary": "地名入り文から国交省データの白地図を作る無料ツール。",
+      "kind": "tool-technique",
+      "reason": "記事用の注釈付き白地図の発想として使える。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2126627832680075610",
+      "url": "https://x.com/Smille_feuille/status/2126627832680075610",
+      "author": "Smille_feuille",
+      "postedAt": "2026-11-28T10:42:40.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://kashiwa.co-place.com/similarcity/"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2126627832680075610",
+      "verdict": "adopt",
+      "summary": "49指標で全市区町村を比べ、似た自治体を似た色で塗る地図。",
+      "kind": "analysis-angle",
+      "reason": "市区町村ページに「似た自治体」の切り口を足せる。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "2125462386664763522",
+      "url": "https://x.com/GIS_MLIT/status/2125462386664763522",
+      "author": "GIS_MLIT",
+      "postedAt": "2026-11-25T05:31:36.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://www.reinfolib.mlit.go.jp/"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2125462386664763522",
+      "verdict": "adopt",
+      "summary": "不動産情報ライブラリの内水浸水想定区域の追加とAPI更新の告知。",
+      "kind": "data-source",
+      "reason": "防災・地価テーマの指標を一次資料から増やせる。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "2125531274848960745",
+      "url": "https://x.com/ra0kley/status/2125531274848960745",
+      "author": "ra0kley",
+      "postedAt": "2026-11-25T10:05:21.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://peatix.com/event/5239553"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2125531274848960745",
+      "verdict": "not-applicable",
+      "summary": "Web地図ハンズオン開始の実況ポスト。",
+      "kind": "other",
+      "reason": "内容がなく、取り入れる材料がない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2125499455478939881",
+      "url": "https://x.com/hotchpotch/status/2125499455478939881",
+      "author": "hotchpotch",
+      "postedAt": "2026-11-25T07:58:54.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://hotchpotch.github.io/japan-weather-dataset/"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2125499455478939881",
+      "verdict": "adopt",
+      "summary": "気象庁の約1,700地点・150年分をParquetとDuckDBで公開。",
+      "kind": "data-source",
+      "reason": "気候テーマの県別推移を再計算でき、作業も楽になる。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "2122588885054325244",
+      "url": "https://x.com/milbon_/status/2122588885054325244",
+      "author": "milbon_",
+      "postedAt": "2026-11-17T07:13:20.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2122588885054325244",
+      "verdict": "reference",
+      "summary": "公開情報を整理して売る入札情報サービスの決算解説。",
+      "kind": "other",
+      "reason": "収益化の発想の参考にとどまる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2122220951622586529",
+      "url": "https://x.com/GISNEXT/status/2122220951622586529",
+      "author": "GISNEXT",
+      "postedAt": "2026-11-16T06:51:18.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://peatix.com/event/5257115"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2122220951622586529",
+      "verdict": "not-applicable",
+      "summary": "地図とAIをテーマにしたシンポジウムの開催案内。",
+      "kind": "other",
+      "reason": "終了済みイベントの告知で使い先がない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2122214710586306575",
+      "url": "https://x.com/GIS_MLIT/status/2122214710586306575",
+      "author": "GIS_MLIT",
+      "postedAt": "2026-11-16T06:26:30.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2122214710586306575",
+      "verdict": "reference",
+      "summary": "国交省データチャレンジが「都市のにぎわい予測」で募集開始。",
+      "kind": "analysis-angle",
+      "reason": "国土数値情報の活用テーマとして発想の参考になる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2121883638619140230",
+      "url": "https://x.com/osgeojapan/status/2121883638619140230",
+      "author": "osgeojapan",
+      "postedAt": "2026-11-15T08:30:56.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://x.com/YouthGEOJapan/status/2121810784280027352",
+        "https://peatix.com/event/5239553"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2121883638619140230",
+      "verdict": "not-applicable",
+      "summary": "MapConductorハンズオンの後援告知。",
+      "kind": "other",
+      "reason": "終了済みイベントで統計とは関係が薄い。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2120052611605029000",
+      "url": "https://x.com/manga_rw/status/2120052611605029000",
+      "author": "manga_rw",
+      "postedAt": "2026-11-10T07:15:05.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://mangaraw.org.uk/"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2120052611605029000",
+      "verdict": "not-applicable",
+      "summary": "海賊版の可能性がある漫画サイトの宣伝。",
+      "kind": "other",
+      "reason": "統計・地図・開発のいずれとも無関係。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2120290520912330965",
+      "url": "https://x.com/mapple_info/status/2120290520912330965",
+      "author": "mapple_info",
+      "postedAt": "2026-11-10T23:00:27.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://mapple.com/column/20261110/?utm_content=478303951&utm_medium=social&utm_source=twitter&hss_channel=tw-1450720232205471749"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2120290520912330965",
+      "verdict": "reference",
+      "summary": "kintoneと公開データで自社用ハザードマップを作る事例。",
+      "kind": "visualization",
+      "reason": "防災データの地図表現の参考。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2099364392911643127",
+      "url": "https://x.com/asapublishing/status/2099364392911643127",
+      "author": "asapublishing",
+      "postedAt": "2026-09-14T05:07:30.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://www.amazon.co.jp/dp/4866678917?SubscriptionId=AKIAIBX3OSRN6HXD25SQ&linkCode=sl2&tag=1nendake1-22&linkId=e32be505ab5a2556bc6b5792f3a0824f&ref_=as_li_ss_tl&ascsubtag=srctok-1afb0df5836f2ac6&btn_type=ss&btn_ref=srctok-1afb0df5836f2ac6"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2099364392911643127",
+      "verdict": "not-applicable",
+      "summary": "自己啓発書の宣伝で、統計とは関係しない。",
+      "kind": "other",
+      "reason": "統計・データ・Web制作と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2120094369483305161",
+      "url": "https://x.com/lehua555/status/2120094369483305161",
+      "author": "lehua555",
+      "postedAt": "2026-11-10T10:01:01.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2120094369483305161",
+      "verdict": "reference",
+      "summary": "大量オルソ画像をCOGとGeoParquetでQGIS上に描画するプラグイン。",
+      "kind": "tool-technique",
+      "reason": "高精細画像の扱いの参考で、使い先は未定。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2119793167914652095",
+      "url": "https://x.com/uz_tw/status/2119793167914652095",
+      "author": "uz_tw",
+      "postedAt": "2026-11-09T14:04:09.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://japan-opendata.github.io/awesome-japan-opendata/"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2119793167914652095",
+      "verdict": "reference",
+      "summary": "日本のオープンデータを分野別にまとめた一覧集。",
+      "kind": "data-source",
+      "reason": "オープンデータの一覧で、探索の入口として参考に留める。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2119761983813947748",
+      "url": "https://x.com/miya_dilx/status/2119761983813947748",
+      "author": "miya_dilx",
+      "postedAt": "2026-11-09T12:00:14.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://x.com/masudak/status/2119753804656853383"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2119761983813947748",
+      "verdict": "reference",
+      "summary": "コンテンツマーケの専門家が設計したサイト構成を評価する投稿。",
+      "kind": "other",
+      "reason": "本文が乏しく、使い先はまだ言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2119793412472000837",
+      "url": "https://x.com/uz_tw/status/2119793412472000837",
+      "author": "uz_tw",
+      "postedAt": "2026-11-09T14:05:08.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2119793412472000837",
+      "verdict": "reference",
+      "summary": "無料で使える公共データ100選をまとめたQiita記事。",
+      "kind": "data-source",
+      "reason": "公共データの一覧で、探索の入口として参考に留める。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2119172790817628659",
+      "url": "https://x.com/yoshikiotoku/status/2119172790817628659",
+      "author": "yoshikiotoku",
+      "postedAt": "2026-11-07T20:59:00.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2119172790817628659",
+      "verdict": "not-applicable",
+      "summary": "動画配信の作品紹介と乗り換え案内。",
+      "kind": "other",
+      "reason": "統計や開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2118681955567075632",
+      "url": "https://x.com/lehua555/status/2118681955567075632",
+      "author": "lehua555",
+      "postedAt": "2026-11-06T12:28:36.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://qiita.com/lehukuku0120/items/aed4d4ca5d72174a0054"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2118681955567075632",
+      "verdict": "reference",
+      "summary": "GeoAIを4つの役割に分けてLLMとの関係を整理した記事。",
+      "kind": "tool-technique",
+      "reason": "GIS分析へのAI活用を考える材料になる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2117971704911929370",
+      "url": "https://x.com/zigoku_noter/status/2117971704911929370",
+      "author": "zigoku_noter",
+      "postedAt": "2026-11-04T13:26:19.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2117971704911929370",
+      "verdict": "not-applicable",
+      "summary": "本文が空で内容を判断できない投稿。",
+      "kind": "other",
+      "reason": "材料がなく使い先を言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2117536624036970518",
+      "url": "https://x.com/lehua555/status/2117536624036970518",
+      "author": "lehua555",
+      "postedAt": "2026-11-03T08:37:27.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://github.com/Yuji-Kobayashi-orbitalnet/QGIS-GeoParquet-Raster-Catalog"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2117536624036970518",
+      "verdict": "reference",
+      "summary": "図郭別の大量オルソをGeoParquet索引でQGIS表示するプラグイン公開。",
+      "kind": "tool-technique",
+      "reason": "画像データ処理の参考。当面の使い先はない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2117852802265546977",
+      "url": "https://x.com/rencontre_1/status/2117852802265546977",
+      "author": "rencontre_1",
+      "postedAt": "2026-11-04T05:33:50.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://x.com/KaoruHosoda/status/2117404818226724958"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2117852802265546977",
+      "verdict": "reference",
+      "summary": "54体のAI部下で広報業務を自動化した成果の紹介。",
+      "kind": "tool-technique",
+      "reason": "エージェント運用の設計の参考になる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2117754948557677041",
+      "url": "https://x.com/dayjournal_nori/status/2117754948557677041",
+      "author": "dayjournal_nori",
+      "postedAt": "2026-11-03T23:05:00.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://plugins.qgis.org/plugins/mapsuke/"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2117754948557677041",
+      "verdict": "reference",
+      "summary": "自然言語でQGISを操作するAIプラグインMapsukeの紹介。",
+      "kind": "tool-technique",
+      "reason": "地図作成を速める手法で、導入は未定。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2116862720079434228",
+      "url": "https://x.com/lehua555/status/2116862720079434228",
+      "author": "lehua555",
+      "postedAt": "2026-11-01T11:59:36.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://speakerdeck.com/lehupa/ai-ga-gis-o-daitai-suru-hi-subete-o-ai-ga-tsukuru-jidai-ni-watashitachi-ga-foss4g-ni-kakawaru-imi"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2116862720079434228",
+      "verdict": "reference",
+      "summary": "AI時代のFOSS4Gを論じたGIS学会での発表資料。",
+      "kind": "tool-technique",
+      "reason": "GIS作業のAI化の考え方の参考。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2116793890292523455",
+      "url": "https://x.com/yamatomo_1117/status/2116793890292523455",
+      "author": "yamatomo_1117",
+      "postedAt": "2026-11-01T07:26:06.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2116793890292523455",
+      "verdict": "not-applicable",
+      "summary": "本文が空で内容を判断できない投稿。",
+      "kind": "other",
+      "reason": "材料がなく使い先を言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2116337353904288234",
+      "url": "https://x.com/okapi_fukugyo/status/2116337353904288234",
+      "author": "okapi_fukugyo",
+      "postedAt": "2026-10-31T01:11:59.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2116337353904288234",
+      "verdict": "adopt",
+      "summary": "Anthropic公式のFrontend Designスキルで画一的なAIデザインを避ける。",
+      "kind": "tool-technique",
+      "reason": "stats47のUI実装をAIで作る際の品質を上げられる。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "2116406769224445981",
+      "url": "https://x.com/InsHatanCountry/status/2116406769224445981",
+      "author": "InsHatanCountry",
+      "postedAt": "2026-10-31T05:47:49.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2116406769224445981",
+      "verdict": "adopt",
+      "summary": "サンキー図で選んだ項目の流れだけ色付けし他を灰色にする案。",
+      "kind": "visualization",
+      "reason": "人口移動など流れのグラフを読みやすくできる。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "2116319481853309068",
+      "url": "https://x.com/yutmomaizly/status/2116319481853309068",
+      "author": "yutmomaizly",
+      "postedAt": "2026-10-31T00:00:58.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2116319481853309068",
+      "verdict": "adopt",
+      "summary": "1977年の鉄道交通量を線の太さで可視化した地図。",
+      "kind": "visualization",
+      "reason": "交通テーマで時系列の線幅地図を作る型になる。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "2116375990175973836",
+      "url": "https://x.com/pantredeveloper/status/2116375990175973836",
+      "author": "pantredeveloper",
+      "postedAt": "2026-10-31T03:45:31.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2116375990175973836",
+      "verdict": "reference",
+      "summary": "MapLibre入門や日本地図の色塗りを扱う個人サイトの人気記事一覧。",
+      "kind": "tool-technique",
+      "reason": "地図実装の学習先として参考になる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2116078252167246294",
+      "url": "https://x.com/kumoy_io/status/2116078252167246294",
+      "author": "kumoy_io",
+      "postedAt": "2026-10-30T08:02:24.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://qgis.mierune.co.jp/posts/howto_plugin_ksj-browser"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2116078252167246294",
+      "verdict": "adopt",
+      "summary": "国土数値情報をQGISから直接追加できるKSJ Browserの公開。",
+      "kind": "data-source",
+      "reason": "国土数値情報の探索と取得の作業が速くなる。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "2115771985666134100",
+      "url": "https://x.com/ushijimanvoice/status/2115771985666134100",
+      "author": "ushijimanvoice",
+      "postedAt": "2026-10-29T11:45:25.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2115771985666134100",
+      "verdict": "not-applicable",
+      "summary": "過去のバラエティ企画が再燃しているという話題。",
+      "kind": "other",
+      "reason": "統計や開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2115632212653834652",
+      "url": "https://x.com/MIERUNE_inc/status/2115632212653834652",
+      "author": "MIERUNE_inc",
+      "postedAt": "2026-10-29T02:30:00.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://www.mierune.co.jp/news/mebd1ei2ukx8"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2115632212653834652",
+      "verdict": "reference",
+      "summary": "QGISとAIを使う研修サービスの開始告知。",
+      "kind": "tool-technique",
+      "reason": "Mapsukeの周辺情報で、使い先は未定。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "1283578572905435137",
+      "url": "https://x.com/mizuki_kawabata/status/1283578572905435137",
+      "author": "mizuki_kawabata",
+      "postedAt": "2020-07-16T01:45:54.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://nlftp.mlit.go.jp/ksj/"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/1283578572905435137",
+      "verdict": "adopt",
+      "summary": "国土数値情報の鉄道時系列は昭和25年以降の路線と駅を取り出せる。",
+      "kind": "data-source",
+      "reason": "交通の長期推移テーマの一次資料として使える。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "2115050894433927470",
+      "url": "https://x.com/n0tisma/status/2115050894433927470",
+      "author": "n0tisma",
+      "postedAt": "2026-10-27T12:00:03.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2115050894433927470",
+      "verdict": "reference",
+      "summary": "AIエージェントが運営する事業の作り方を扱うワークショップの宣伝。",
+      "kind": "tool-technique",
+      "reason": "自動運用の発想の参考にとどまる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2040699757740609695",
+      "url": "https://x.com/edogawa_aki/status/2040699757740609695",
+      "author": "edogawa_aki",
+      "postedAt": "2026-04-05T07:55:11.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2040699757740609695",
+      "verdict": "adopt",
+      "summary": "日本人は減少でも外国人増で人口が増える区を地図化。",
+      "kind": "analysis-angle",
+      "reason": "市区町村の人口増減を日本人と外国人に分ける切り口になる。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "1283386187240009728",
+      "url": "https://x.com/tamu_data/status/1283386187240009728",
+      "author": "tamu_data",
+      "postedAt": "2020-07-15T13:01:25.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/1283386187240009728",
+      "verdict": "adopt",
+      "summary": "1950年から2018年の鉄道網の変遷を可視化。",
+      "kind": "visualization",
+      "reason": "鉄道時系列データで年次切替の地図を作れる。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "2112655343776063516",
+      "url": "https://x.com/Nihonchizu_data/status/2112655343776063516",
+      "author": "Nihonchizu_data",
+      "postedAt": "2026-10-20T21:20:59.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2112655343776063516",
+      "verdict": "adopt",
+      "summary": "国勢調査2025で人口増は東京だけ、減少率を地図で比較した投稿。",
+      "kind": "analysis-angle",
+      "reason": "人口減少の県別ランキング記事の切り口になる。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "2055869120495919180",
+      "url": "https://x.com/fujikururi/status/2055869120495919180",
+      "author": "fujikururi",
+      "postedAt": "2026-05-17T04:32:49.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2055869120495919180",
+      "verdict": "not-applicable",
+      "summary": "本文が空で内容を判断できない投稿。",
+      "kind": "other",
+      "reason": "材料がなく使い先を言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "1208349153006252035",
+      "url": "https://x.com/ShinagawaJP/status/1208349153006252035",
+      "author": "ShinagawaJP",
+      "postedAt": "2019-12-21T11:31:02.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/1208349153006252035",
+      "verdict": "adopt",
+      "summary": "通勤で使う交通手段1位で塗り分けクルマ社会と電車社会の境を見る。",
+      "kind": "analysis-angle",
+      "reason": "市区町村の通勤手段の記事・地図の切り口になる。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "2113751921517629937",
+      "url": "https://x.com/mame_money1/status/2113751921517629937",
+      "author": "mame_money1",
+      "postedAt": "2026-10-23T21:58:24.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2113751921517629937",
+      "verdict": "reference",
+      "summary": "都道府県別の平均残業時間ランキング。",
+      "kind": "analysis-angle",
+      "reason": "既存ランキングと同型で、新しい切り口はない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2079543651592753605",
+      "url": "https://x.com/machi_measure/status/2079543651592753605",
+      "author": "machi_measure",
+      "postedAt": "2026-07-21T12:26:57.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2079543651592753605",
+      "verdict": "adopt",
+      "summary": "家計構造調査で県別の月間消費支出を比べ、住居費などの比重差に触れる。",
+      "kind": "analysis-angle",
+      "reason": "消費支出を費目別に分解する記事の切り口になる。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "2114486422107500594",
+      "url": "https://x.com/nshima_finance/status/2114486422107500594",
+      "author": "nshima_finance",
+      "postedAt": "2026-10-25T22:37:02.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2114486422107500594",
+      "verdict": "reference",
+      "summary": "47都道府県の物価ランキング。",
+      "kind": "analysis-angle",
+      "reason": "既存ランキングと同型で、新しい切り口はない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2114115357111996717",
+      "url": "https://x.com/yuna_money/status/2114115357111996717",
+      "author": "yuna_money",
+      "postedAt": "2026-10-24T22:02:34.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2114115357111996717",
+      "verdict": "reference",
+      "summary": "飛行機利用が多い県を都道府県別に比べた投稿。",
+      "kind": "analysis-angle",
+      "reason": "交通のランキング案の発想として参考になる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2113012451771809811",
+      "url": "https://x.com/hina910518/status/2113012451771809811",
+      "author": "hina910518",
+      "postedAt": "2026-10-21T21:00:01.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2113012451771809811",
+      "verdict": "reference",
+      "summary": "副業率で都道府県を並べたランキング投稿。",
+      "kind": "analysis-angle",
+      "reason": "就業構造のテーマの発想として参考になる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "1845762927762276446",
+      "url": "https://x.com/g9xOvRhkLbyeiwt/status/1845762927762276446",
+      "author": "g9xOvRhkLbyeiwt",
+      "postedAt": "2024-10-14T09:45:49.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://x.com/g9xOvRhkLbyeiwt/status/1845744995263033406",
+        "https://news.yahoo.co.jp/articles/53550397fc53bf2e41ff9113e707ed0b5f90efe6?source=sns&dv=sp&mid=other&date=20241014&ctg=dom&bt=tw_up"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/1845762927762276446",
+      "verdict": "reference",
+      "summary": "2024年の都道府県魅力度ランキングの紹介。",
+      "kind": "analysis-angle",
+      "reason": "民間調査で一次統計ではなく、使い先は限られる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2113186041859580076",
+      "url": "https://x.com/htora_money/status/2113186041859580076",
+      "author": "htora_money",
+      "postedAt": "2026-10-22T08:29:48.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2113186041859580076",
+      "verdict": "not-applicable",
+      "summary": "本文が空で内容を判断できない投稿。",
+      "kind": "other",
+      "reason": "材料がなく使い先を言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2114021927333560363",
+      "url": "https://x.com/Smille_feuille/status/2114021927333560363",
+      "author": "Smille_feuille",
+      "postedAt": "2026-10-24T15:51:18.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://kashiwa.co-place.com/"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2114021927333560363",
+      "verdict": "reference",
+      "summary": "地域オープンデータ地図サイトのトップをポップなデザインに刷新。",
+      "kind": "visualization",
+      "reason": "統計サイトのトップ画面の見せ方の参考。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2113870214802891111",
+      "url": "https://x.com/hideakishigaki/status/2113870214802891111",
+      "author": "hideakishigaki",
+      "postedAt": "2026-10-24T05:48:27.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2113870214802891111",
+      "verdict": "not-applicable",
+      "summary": "証券口座のセキュリティ設定の注意喚起。",
+      "kind": "other",
+      "reason": "統計・開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2112735477023605138",
+      "url": "https://x.com/sven_ai/status/2112735477023605138",
+      "author": "sven_ai",
+      "postedAt": "2026-10-21T02:39:25.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://x.com/sven_ai/status/2112517894378783130",
+        "https://github.com/StJudeWasHere/seonaut",
+        "https://github.com/getopenscreen/openscreen",
+        "https://sopilot.net/",
+        "https://github.com/JNX03/Flowtake",
+        "https://github.com/reframe-oss/reframe",
+        "https://github.com/alyssaxuu/screenity",
+        "https://github.com/riponcm/nextgenUp"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2112735477023605138",
+      "verdict": "adopt",
+      "summary": "無料のSEO監査ツールSEOnautなどGitHub製ツールの紹介。",
+      "kind": "tool-technique",
+      "reason": "サイトのSEO点検を無料の道具で補える。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "2112848326362309098",
+      "url": "https://x.com/lucky_note_lab/status/2112848326362309098",
+      "author": "lucky_note_lab",
+      "postedAt": "2026-10-21T10:07:50.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2112848326362309098",
+      "verdict": "not-applicable",
+      "summary": "本文が空で内容を判断できない投稿。",
+      "kind": "other",
+      "reason": "材料がなく使い先を言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2113114569052987675",
+      "url": "https://x.com/yamatomo_1117/status/2113114569052987675",
+      "author": "yamatomo_1117",
+      "postedAt": "2026-10-22T03:45:47.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2113114569052987675",
+      "verdict": "reference",
+      "summary": "大和ハウスの空き家見守りサービスと、その先の大きな市場の話。",
+      "kind": "other",
+      "reason": "空き家の統計記事の問題設定の参考。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2112461667980411381",
+      "url": "https://x.com/kensuu/status/2112461667980411381",
+      "author": "kensuu",
+      "postedAt": "2026-10-20T08:31:23.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2112461667980411381",
+      "verdict": "not-applicable",
+      "summary": "ハンバーガー企業の事業アイデアを出す公開対談。",
+      "kind": "other",
+      "reason": "統計や開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2112539062347174312",
+      "url": "https://x.com/benyuls/status/2112539062347174312",
+      "author": "benyuls",
+      "postedAt": "2026-10-20T13:38:56.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2112539062347174312",
+      "verdict": "not-applicable",
+      "summary": "Googleマップから営業先を集めてコールドメールを作るツール。",
+      "kind": "tool-technique",
+      "reason": "営業用途で、stats47の事業と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2111782150727221705",
+      "url": "https://x.com/haru_rewrite/status/2111782150727221705",
+      "author": "haru_rewrite",
+      "postedAt": "2026-10-18T11:31:14.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2111782150727221705",
+      "verdict": "not-applicable",
+      "summary": "21世紀の映画ベスト100の紹介。",
+      "kind": "other",
+      "reason": "統計や開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2110539045239693531",
+      "url": "https://x.com/SfumatoAMR/status/2110539045239693531",
+      "author": "SfumatoAMR",
+      "postedAt": "2026-10-15T01:11:34.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2110539045239693531",
+      "verdict": "not-applicable",
+      "summary": "ChatGPTに住みたい場所を聞いた雑談。",
+      "kind": "other",
+      "reason": "統計データに基づかず使い先がない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2110904348935147961",
+      "url": "https://x.com/NNN12nu/status/2110904348935147961",
+      "author": "NNN12nu",
+      "postedAt": "2026-10-16T01:23:10.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2110904348935147961",
+      "verdict": "not-applicable",
+      "summary": "大学の偏差値に関する煽り投稿。",
+      "kind": "other",
+      "reason": "統計や開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2110342213703987325",
+      "url": "https://x.com/ra0kley/status/2110342213703987325",
+      "author": "ra0kley",
+      "postedAt": "2026-10-14T12:09:26.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://qgis.mierune.co.jp/posts/howto_plugin_mapsuke_advanced"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2110342213703987325",
+      "verdict": "reference",
+      "summary": "Mapsukeで衛星画像から時系列のNDVIを見る使い方の紹介記事。",
+      "kind": "tool-technique",
+      "reason": "衛星データ活用の発想の参考になる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2109873244744679838",
+      "url": "https://x.com/jg2tkh/status/2109873244744679838",
+      "author": "jg2tkh",
+      "postedAt": "2026-10-13T05:05:55.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://x.com/jg2tkh/status/2109873244744679838",
+        "https://app.kumoy.io/styled-map/7948079c-8b60-444e-a5c5-b5efdbf282df#13/35.73082/140.22984"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2109873244744679838",
+      "verdict": "reference",
+      "summary": "Mapsukeでデータ取得から地図の装飾までを数分で終えた例。",
+      "kind": "tool-technique",
+      "reason": "地図作成を速める手法で、導入は未定。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2108890444616880584",
+      "url": "https://x.com/NicoGarcia_IA/status/2108890444616880584",
+      "author": "NicoGarcia_IA",
+      "postedAt": "2026-10-10T12:00:37.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2108890444616880584",
+      "verdict": "not-applicable",
+      "summary": "映画を紹介する投稿で、統計とは関係しない。",
+      "kind": "other",
+      "reason": "統計や開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2084588648482398301",
+      "url": "https://x.com/fujikururi/status/2084588648482398301",
+      "author": "fujikururi",
+      "postedAt": "2026-08-04T10:33:58.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2084588648482398301",
+      "verdict": "not-applicable",
+      "summary": "本文が空で内容を判断できない投稿。",
+      "kind": "other",
+      "reason": "材料がなく使い先を言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2108611232609825021",
+      "url": "https://x.com/noimos_ai/status/2108611232609825021",
+      "author": "noimos_ai",
+      "postedAt": "2026-10-09T17:31:08.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2108611232609825021",
+      "verdict": "not-applicable",
+      "summary": "本文が空で内容を判断できない投稿。",
+      "kind": "other",
+      "reason": "材料がなく使い先を言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2107030947149328893",
+      "url": "https://x.com/MakeAI_CEO/status/2107030947149328893",
+      "author": "MakeAI_CEO",
+      "postedAt": "2026-10-05T08:51:39.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2107030947149328893",
+      "verdict": "not-applicable",
+      "summary": "本文が空で内容を判断できない投稿。",
+      "kind": "other",
+      "reason": "材料がなく使い先を言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2107048151924293951",
+      "url": "https://x.com/L_go_mrk/status/2107048151924293951",
+      "author": "L_go_mrk",
+      "postedAt": "2026-10-05T10:00:01.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://x.com/L_go_mrk/status/2097988777235124242"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2107048151924293951",
+      "verdict": "reference",
+      "summary": "Search Consoleの検索語をClaudeに渡し既存記事の不足を探す手順。",
+      "kind": "tool-technique",
+      "reason": "検索語から不足を探す手順は search-growth で既に回している。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2105797276090446081",
+      "url": "https://x.com/shi__works/status/2105797276090446081",
+      "author": "shi__works",
+      "postedAt": "2026-10-01T23:09:29.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://github.com/shiwaku/npa-traffic-accident-converter/releases/tag/data-v2",
+        "https://shiwaku.github.io/npa-traffic-accident-converter/#9/35.6895/139.6917"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2105797276090446081",
+      "verdict": "adopt",
+      "summary": "警察庁の交通事故統計2019〜2025年をCSVやPMTilesに変換して配布。",
+      "kind": "data-source",
+      "reason": "県別・市区町村別の交通事故テーマを作れる。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "open-data.datasets",
+        "id": "npa-traffic-accident-opendata"
+      }
+    },
+    {
+      "id": "2106003634639249743",
+      "url": "https://x.com/tetumemo/status/2106003634639249743",
+      "author": "tetumemo",
+      "postedAt": "2026-10-02T12:49:28.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://x.com/tetumemo/status/2106003634639249743"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2106003634639249743",
+      "verdict": "reference",
+      "summary": "全国337万件の施設を検索できる無料のOpenPOI API。",
+      "kind": "data-source",
+      "reason": "施設数の指標に使えるが出典整理が要り、未定。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2104857743689753037",
+      "url": "https://x.com/antoshia2n/status/2104857743689753037",
+      "author": "antoshia2n",
+      "postedAt": "2026-09-29T08:56:07.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2104857743689753037",
+      "verdict": "not-applicable",
+      "summary": "本文が空で内容を判断できない投稿。",
+      "kind": "other",
+      "reason": "材料がなく使い先を言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2103815109391069226",
+      "url": "https://x.com/fuji_ai_/status/2103815109391069226",
+      "author": "fuji_ai_",
+      "postedAt": "2026-09-26T11:53:03.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2103815109391069226",
+      "verdict": "not-applicable",
+      "summary": "本文が空で内容を判断できない投稿。",
+      "kind": "other",
+      "reason": "材料がなく使い先を言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2104115161158291465",
+      "url": "https://x.com/studio_veco/status/2104115161158291465",
+      "author": "studio_veco",
+      "postedAt": "2026-09-27T07:45:21.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2104115161158291465",
+      "verdict": "reference",
+      "summary": "不動産や防災などの調査を高精度にするサービスの動画告知。",
+      "kind": "other",
+      "reason": "競合に近いサービスの動向として参考になる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2052229909553315882",
+      "url": "https://x.com/AInokuhaku/status/2052229909553315882",
+      "author": "AInokuhaku",
+      "postedAt": "2026-05-07T03:31:53.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2052229909553315882",
+      "verdict": "not-applicable",
+      "summary": "本文が空で内容を判断できない投稿。",
+      "kind": "other",
+      "reason": "材料がなく使い先を言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2099004598774267926",
+      "url": "https://x.com/shingo_copilot/status/2099004598774267926",
+      "author": "shingo_copilot",
+      "postedAt": "2026-09-13T05:17:48.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://x.com/ai_jitan/status/2098890761815380158"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2099004598774267926",
+      "verdict": "reference",
+      "summary": "NotebookLMだけで業務を任せる方法の紹介。",
+      "kind": "tool-technique",
+      "reason": "調査作業の効率化の発想として参考になる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2099015814305468779",
+      "url": "https://x.com/FinalventNet/status/2099015814305468779",
+      "author": "FinalventNet",
+      "postedAt": "2026-09-13T06:02:22.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://x.com/FinalventNet/status/2099015814305468779"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2099015814305468779",
+      "verdict": "reference",
+      "summary": "Mapillaryのコミュニティが島嶼部の画像まで揃えている点への感想。",
+      "kind": "data-source",
+      "reason": "街路画像の補助資料として参考になる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2099094267142787421",
+      "url": "https://x.com/forestgeoinfo/status/2099094267142787421",
+      "author": "forestgeoinfo",
+      "postedAt": "2026-09-13T11:14:07.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://forestgeo.info/2026/09/13/%e5%9c%b0%e5%bd%a2%e3%83%bb%e5%9c%b0%e8%b3%aa%e3%83%bb%e9%98%b2%e7%81%bd%e9%96%a2%e9%80%a3%e3%82%be%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0%e3%83%9e%e3%83%83%e3%83%97%ef%bd%9c%e5%a4%a9%e6%b0%97%e4%ba%88/"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2099094267142787421",
+      "verdict": "reference",
+      "summary": "地形・地質・防災のゾーニング図を天気予報や法指定とまとめて見る記事。",
+      "kind": "data-source",
+      "reason": "防災データの一次資料の探索に参考になる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2097894789043671404",
+      "url": "https://x.com/DxvidRonaldo07/status/2097894789043671404",
+      "author": "DxvidRonaldo07",
+      "postedAt": "2026-09-10T03:47:49.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2097894789043671404",
+      "verdict": "not-applicable",
+      "summary": "自己啓発の14のテクニック。",
+      "kind": "other",
+      "reason": "統計や開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2097619575886254393",
+      "url": "https://x.com/antoshia2n/status/2097619575886254393",
+      "author": "antoshia2n",
+      "postedAt": "2026-09-09T09:34:13.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2097619575886254393",
+      "verdict": "not-applicable",
+      "summary": "本文が空で内容を判断できない投稿。",
+      "kind": "other",
+      "reason": "材料がなく使い先を言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2093852038497243268",
+      "url": "https://x.com/machi_measure/status/2093852038497243268",
+      "author": "machi_measure",
+      "postedAt": "2026-08-30T00:03:22.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2093852038497243268",
+      "verdict": "adopt",
+      "summary": "パーソントリップ調査で東京の主要駅の来訪目的を構成比で可視化。",
+      "kind": "analysis-angle",
+      "reason": "駅や都市の人流テーマを記事化する切り口になる。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "2082682097421185450",
+      "url": "https://x.com/Satoru_Affi/status/2082682097421185450",
+      "author": "Satoru_Affi",
+      "postedAt": "2026-07-30T04:18:01.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2082682097421185450",
+      "verdict": "not-applicable",
+      "summary": "アフィリエイト案件10個の紹介。",
+      "kind": "other",
+      "reason": "統計や開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2082212378066993432",
+      "url": "https://x.com/ruka_affi/status/2082212378066993432",
+      "author": "ruka_affi",
+      "postedAt": "2026-07-28T21:11:31.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2082212378066993432",
+      "verdict": "reference",
+      "summary": "案件紹介記事をAIで一気に作る手順の紹介。",
+      "kind": "tool-technique",
+      "reason": "品質面の懸念があり、記事生成の参考にとどまる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2082212375479173531",
+      "url": "https://x.com/ruka_affi/status/2082212375479173531",
+      "author": "ruka_affi",
+      "postedAt": "2026-07-28T21:11:30.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2082212375479173531",
+      "verdict": "reference",
+      "summary": "ClaudeとChromeでASPの売れ筋を表にまとめる方法の紹介。",
+      "kind": "tool-technique",
+      "reason": "収益調査の自動化の発想の参考。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2082001365757579379",
+      "url": "https://x.com/detarame_kunn/status/2082001365757579379",
+      "author": "detarame_kunn",
+      "postedAt": "2026-07-28T07:13:01.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2082001365757579379",
+      "verdict": "not-applicable",
+      "summary": "アフィリエイトの媒体選びでXを推す話。",
+      "kind": "other",
+      "reason": "統計や開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2079495360989512002",
+      "url": "https://x.com/ProjectPlateau/status/2079495360989512002",
+      "author": "ProjectPlateau",
+      "postedAt": "2026-07-21T09:15:03.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://www.mlit.go.jp/report/press/toshi03_hh_000223.html"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2079495360989512002",
+      "verdict": "reference",
+      "summary": "国交省がPLATEAUビジョン2026を公表し都市デジタルツインの方針を示した。",
+      "kind": "data-source",
+      "reason": "3D都市モデルの動向として参考になる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2079390271880429585",
+      "url": "https://x.com/MeryLuz21226/status/2079390271880429585",
+      "author": "MeryLuz21226",
+      "postedAt": "2026-07-21T02:17:28.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2079390271880429585",
+      "verdict": "not-applicable",
+      "summary": "睡眠とコルチゾールに関する健康系の投稿。",
+      "kind": "other",
+      "reason": "統計や開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2078666138729472381",
+      "url": "https://x.com/shi__works/status/2078666138729472381",
+      "author": "shi__works",
+      "postedAt": "2026-07-19T02:20:01.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2078666138729472381",
+      "verdict": "reference",
+      "summary": "警察庁の交通事故オープンデータの変換ツールを2019〜2024年対応に刷新。",
+      "kind": "data-source",
+      "reason": "同じ変換ツールの前の版で、2105797276090446081 に集約する。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2078715415724007769",
+      "url": "https://x.com/emmyeil/status/2078715415724007769",
+      "author": "emmyeil",
+      "postedAt": "2026-07-19T05:35:50.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://zenn.dev/syu_tan/books/chatgpt-satellite-image-intro"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2078715415724007769",
+      "verdict": "reference",
+      "summary": "ChatGPTで衛星画像処理を学ぶ無料の入門書。",
+      "kind": "tool-technique",
+      "reason": "衛星データ活用の学習先として参考になる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2078444197636645342",
+      "url": "https://x.com/Xxx_note_xx/status/2078444197636645342",
+      "author": "Xxx_note_xx",
+      "postedAt": "2026-07-18T11:38:06.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2078444197636645342",
+      "verdict": "reference",
+      "summary": "Xでフォロワーが増えないのは投稿内容ではなくプロフと固定投稿だという話。",
+      "kind": "other",
+      "reason": "X運用の改善の発想として参考になる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2078692765215731761",
+      "url": "https://x.com/ethann_AI/status/2078692765215731761",
+      "author": "ethann_AI",
+      "postedAt": "2026-07-19T04:05:50.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2078692765215731761",
+      "verdict": "not-applicable",
+      "summary": "コンプレックス系商材が売れやすいという話。",
+      "kind": "other",
+      "reason": "統計や開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2078692763680575825",
+      "url": "https://x.com/ethann_AI/status/2078692763680575825",
+      "author": "ethann_AI",
+      "postedAt": "2026-07-19T04:05:49.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2078692763680575825",
+      "verdict": "not-applicable",
+      "summary": "アフィリエイトで稼げるジャンル一覧。",
+      "kind": "other",
+      "reason": "統計や開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2078753138727882807",
+      "url": "https://x.com/shi__works/status/2078753138727882807",
+      "author": "shi__works",
+      "postedAt": "2026-07-19T08:05:44.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2078753138727882807",
+      "verdict": "adopt",
+      "summary": "国交省の都市計画決定GISデータを全26テーマのPMTilesに変換して配信。",
+      "kind": "data-source",
+      "reason": "都市計画の地図レイヤーを軽量に取り込める。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "open-data.datasets",
+        "id": "mlit-city-planning-gis-data"
+      }
+    },
+    {
+      "id": "2078667001808277528",
+      "url": "https://x.com/machi_measure/status/2078667001808277528",
+      "author": "machi_measure",
+      "postedAt": "2026-07-19T02:23:27.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2078667001808277528",
+      "verdict": "reference",
+      "summary": "shi__worksさんの取り組みへの称賛コメントで、図が3枚付く。",
+      "kind": "other",
+      "reason": "本文が乏しく、使い先はまだ言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2078064085028258196",
+      "url": "https://x.com/bunkazaimap/status/2078064085028258196",
+      "author": "bunkazaimap",
+      "postedAt": "2026-07-17T10:27:41.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2078064085028258196",
+      "verdict": "reference",
+      "summary": "重要文化財とAランク保存灯台を集めた主題図の公開。",
+      "kind": "visualization",
+      "reason": "文化財など主題を絞った地図の発想の参考。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2075203988379652103",
+      "url": "https://x.com/golden_lucky/status/2075203988379652103",
+      "author": "golden_lucky",
+      "postedAt": "2026-07-09T13:02:40.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2075203988379652103",
+      "verdict": "not-applicable",
+      "summary": "本文が空で内容を判断できない投稿。",
+      "kind": "other",
+      "reason": "材料がなく使い先を言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2077697402275045407",
+      "url": "https://x.com/machi_measure/status/2077697402275045407",
+      "author": "machi_measure",
+      "postedAt": "2026-07-16T10:10:37.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://www.jstage.jst.go.jp/article/thagis/27/1/27_25/_article/-char/ja/"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2077697402275045407",
+      "verdict": "reference",
+      "summary": "可視化の着想元を論文で明示する姿勢と、建物名称の地名の滲出研究。",
+      "kind": "analysis-angle",
+      "reason": "出典の明示の流儀として参考になる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2077679233506460113",
+      "url": "https://x.com/machi_measure/status/2077679233506460113",
+      "author": "machi_measure",
+      "postedAt": "2026-07-16T08:58:25.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2077679233506460113",
+      "verdict": "not-applicable",
+      "summary": "他のアカウントとの関係に関する個人的な心配。",
+      "kind": "other",
+      "reason": "統計や開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2077014659430060174",
+      "url": "https://x.com/kita_gis_kou/status/2077014659430060174",
+      "author": "kita_gis_kou",
+      "postedAt": "2026-07-14T12:57:38.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2077014659430060174",
+      "verdict": "reference",
+      "summary": "CC-BY-NDは改変禁止でオープンデータではないという指摘。",
+      "kind": "other",
+      "reason": "データのライセンス判断の注意点として参考になる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2076999435809423733",
+      "url": "https://x.com/kenzkenz/status/2076999435809423733",
+      "author": "kenzkenz",
+      "postedAt": "2026-07-14T11:57:08.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://prtimes.jp/main/html/rd/p/000000005.000122452.html",
+        "https://oh3lab.jp/oh3/?s=OK2NhUk"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2076999435809423733",
+      "verdict": "reference",
+      "summary": "町字単位の空き家率推定データ（CC BY-ND）が地図サイトに取り込まれた。",
+      "kind": "data-source",
+      "reason": "改変禁止の条件があり、利用可否の確認が先。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2076861742135775368",
+      "url": "https://x.com/machi_measure/status/2076861742135775368",
+      "author": "machi_measure",
+      "postedAt": "2026-07-14T02:50:00.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2076861742135775368",
+      "verdict": "adopt",
+      "summary": "鉄道・高速・空港の150年超の整備史を動画で可視化。",
+      "kind": "visualization",
+      "reason": "交通テーマで年次アニメーションの型を作れる。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "2076182007328248154",
+      "url": "https://x.com/machi_measure/status/2076182007328248154",
+      "author": "machi_measure",
+      "postedAt": "2026-07-12T05:48:58.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2076182007328248154",
+      "verdict": "adopt",
+      "summary": "令和2年国勢調査で女性が男性より多い市区町村を地図化。",
+      "kind": "analysis-angle",
+      "reason": "市区町村の男女比の記事と地図の切り口になる。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "2076627355506991339",
+      "url": "https://x.com/yuruto23/status/2076627355506991339",
+      "author": "yuruto23",
+      "postedAt": "2026-07-13T11:18:38.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2076627355506991339",
+      "verdict": "reference",
+      "summary": "Claude Codeでアフィリエイト作業を自動化する一覧の紹介。",
+      "kind": "tool-technique",
+      "reason": "作業の自動化の発想の参考にとどまる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2066838438046027898",
+      "url": "https://x.com/Paon3_3/status/2066838438046027898",
+      "author": "Paon3_3",
+      "postedAt": "2026-06-16T11:00:58.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2066838438046027898",
+      "verdict": "not-applicable",
+      "summary": "本文が空で内容を判断できない投稿。",
+      "kind": "other",
+      "reason": "材料がなく使い先を言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2076515412754526598",
+      "url": "https://x.com/MakeAI_CEO/status/2076515412754526598",
+      "author": "MakeAI_CEO",
+      "postedAt": "2026-07-13T03:53:48.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://x.com/ai_ai_ailover/status/2076515159581794584"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2076515412754526598",
+      "verdict": "not-applicable",
+      "summary": "Obsidianに保存する前提の即ブクマ紹介で、内容は不明。",
+      "kind": "other",
+      "reason": "中身が分からず使い先を言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2076295875031388168",
+      "url": "https://x.com/fuji_ai_/status/2076295875031388168",
+      "author": "fuji_ai_",
+      "postedAt": "2026-07-12T13:21:26.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://x.com/ginji_aihack/status/2076294340578820182"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2076295875031388168",
+      "verdict": "not-applicable",
+      "summary": "GPT-5.6の使い方を1本にまとめた記事の紹介。",
+      "kind": "tool-technique",
+      "reason": "別モデルの一般的な使い方で、開発に直結しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2067748508992680213",
+      "url": "https://x.com/shi__works/status/2067748508992680213",
+      "author": "shi__works",
+      "postedAt": "2026-06-18T23:17:16.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://www.road-refpoint.go.jp/menu6.html"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2067748508992680213",
+      "verdict": "reference",
+      "summary": "国総研が道路基準点をベクトルタイルで配信、直轄国道のみの可能性。",
+      "kind": "data-source",
+      "reason": "道路データの一次資料候補。リンクは404だった。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2074524112416870848",
+      "url": "https://x.com/SofiaSici/status/2074524112416870848",
+      "author": "SofiaSici",
+      "postedAt": "2026-07-07T16:01:05.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2074524112416870848",
+      "verdict": "not-applicable",
+      "summary": "Claudeで家計を立て直す10のプロンプトの宣伝。",
+      "kind": "other",
+      "reason": "統計や開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2074598586097221940",
+      "url": "https://x.com/ruka_affi/status/2074598586097221940",
+      "author": "ruka_affi",
+      "postedAt": "2026-07-07T20:57:01.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2074598586097221940",
+      "verdict": "not-applicable",
+      "summary": "アフィリエイトの初心者向け案件10個の紹介。",
+      "kind": "other",
+      "reason": "統計や開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2062731170752905506",
+      "url": "https://x.com/ceo_tommy1/status/2062731170752905506",
+      "author": "ceo_tommy1",
+      "postedAt": "2026-06-05T03:00:09.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2062731170752905506",
+      "verdict": "not-applicable",
+      "summary": "文章で稼ぐための差を語るコンテンツ販売の投稿。",
+      "kind": "other",
+      "reason": "統計や開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2062368880270700824",
+      "url": "https://x.com/yuruto23/status/2062368880270700824",
+      "author": "yuruto23",
+      "postedAt": "2026-06-04T03:00:32.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2062368880270700824",
+      "verdict": "not-applicable",
+      "summary": "数字が動いた案件だけ残すというアフィリエイトの心得。",
+      "kind": "other",
+      "reason": "統計や開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2058055844462563820",
+      "url": "https://x.com/AI_Levela/status/2058055844462563820",
+      "author": "AI_Levela",
+      "postedAt": "2026-05-23T05:22:04.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2058055844462563820",
+      "verdict": "not-applicable",
+      "summary": "本文が空で内容を判断できない投稿。",
+      "kind": "other",
+      "reason": "材料がなく使い先を言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2062390119458652547",
+      "url": "https://x.com/kkk_cun/status/2062390119458652547",
+      "author": "kkk_cun",
+      "postedAt": "2026-06-04T04:24:56.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2062390119458652547",
+      "verdict": "not-applicable",
+      "summary": "本文が空で内容を判断できない投稿。",
+      "kind": "other",
+      "reason": "材料がなく使い先を言えない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2061768856751010242",
+      "url": "https://x.com/shi__works/status/2061768856751010242",
+      "author": "shi__works",
+      "postedAt": "2026-06-02T11:16:15.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://x.com/shi__works/status/2061765755176366521",
+        "https://gsi-cyberjapan.github.io/gsi-3d-2025-manual/",
+        "https://github.com/gsi-cyberjapan/gsi-3d-2025-manual"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2061768856751010242",
+      "verdict": "reference",
+      "summary": "国土地理院の3次元地図可視化サイトのマニュアル公開。",
+      "kind": "visualization",
+      "reason": "3D表示の実装の参考。当面の使い先はない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2059875379318489322",
+      "url": "https://x.com/kkk_cun/status/2059875379318489322",
+      "author": "kkk_cun",
+      "postedAt": "2026-05-28T05:52:15.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2059875379318489322",
+      "verdict": "not-applicable",
+      "summary": "副業・恋愛・占い系の情報商材ジャンルの列挙。",
+      "kind": "other",
+      "reason": "統計や開発と関係しない。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2059608183174496385",
+      "url": "https://x.com/Xxx_note_xx/status/2059608183174496385",
+      "author": "Xxx_note_xx",
+      "postedAt": "2026-05-27T12:10:31.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2059608183174496385",
+      "verdict": "reference",
+      "summary": "noteで月100万円を稼ぐための20項目の心得。",
+      "kind": "other",
+      "reason": "note運用の発想の参考にとどまる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2059771642172350485",
+      "url": "https://x.com/masahirochaen/status/2059771642172350485",
+      "author": "masahirochaen",
+      "postedAt": "2026-05-27T23:00:02.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2059771642172350485",
+      "verdict": "adopt",
+      "summary": "Claude Codeの無料セキュリティプラグインが編集時やコミット時に脆弱性を検出。",
+      "kind": "tool-technique",
+      "reason": "AI開発の変更を公開前に点検でき、安全性が上がる。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "2059816987086533030",
+      "url": "https://x.com/ClaudeCode_UT/status/2059816987086533030",
+      "author": "ClaudeCode_UT",
+      "postedAt": "2026-05-28T02:00:13.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://x.com/ClaudeCode_UT/status/2049770357419299237"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10-2/2059816987086533030",
+      "verdict": "adopt",
+      "summary": "Claude Codeの設定キーを監査して月額費用を下げる手順。",
+      "kind": "tool-technique",
+      "reason": "stats47のAI開発のトークン費用を下げる見直しに使える。",
+      "triagedAt": "2026-12-10",
+      "destination": {
+        "ledger": "backlog",
+        "id": "X-BOOKMARKS-FOLLOWUP-01"
+      }
+    },
+    {
+      "id": "2129457626631307407",
+      "url": "https://x.com/wata909/status/2129457626631307407",
+      "author": "wata909",
+      "postedAt": "2026-12-06T06:07:16.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://x.com/kita_gis_kou/status/2129388426713804841",
+        "https://www.youtube.com/watch?v=lSNKIIzSaoQ",
+        "https://activity.dobox-data-challenge.jp/archives/category/workshop"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10/2129457626631307407",
+      "verdict": "reference",
+      "summary": "広島で開かれたQGIS超初心者講座の動画の紹介。",
+      "kind": "tool-technique",
+      "reason": "QGISでの公開データ活用の学習先として参考になる。",
+      "triagedAt": "2026-12-10"
+    },
+    {
+      "id": "2129376525414027534",
+      "url": "https://x.com/ddakbbam1/status/2129376525414027534",
+      "author": "ddakbbam1",
+      "postedAt": "2026-12-06T00:45:00.000Z",
+      "bookmarkedWeek": "2026-W50",
+      "linkedUrls": [
+        "https://x.com/thedankoe/status/2010751592346030461"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-10/2129376525414027534",
+      "verdict": "reference",
+      "summary": "長文記事のリンクをAIに渡し自分向けの行動を3つに絞る使い方。",
+      "kind": "tool-technique",
+      "reason": "資料の読み込みへのAI活用の発想の参考。",
+      "triagedAt": "2026-12-10"
+    }
+  ]
+}
