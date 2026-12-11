@@ -2,6 +2,7 @@ import { Suspense, type ReactNode } from 'react';
 
 
 
+import { fetchPrefectures } from '@stats47/area';
 import { isNationalAreaCode } from '@stats47/area/area-code';
 import { METRICS_REGISTRY } from '@stats47/data-configs';
 import { hrefFor } from "@stats47/data-configs/content/href";
@@ -19,6 +20,7 @@ import {
   LinkRowFrame,
   linkRowItemClass,
 } from '@/components/navigation/StatisticsScopeNav';
+import { RailLinksCard } from '@/components/rail';
 import { loadPageComponents } from '@/components/stat-charts/server';
 import { RailCard, RailNavRow } from '@/components/surface';
 
@@ -28,7 +30,7 @@ import { loadThemeProducts, ThemeProductLinks } from '@/features/products/server
 import { THEME_END, THEME_ROW_2, THEMES_CONTENT } from '@/lib/google-adsense';
 import { AD_FREE_THEME_KEYS } from '@/lib/google-adsense/ad-free-paths';
 
-import { isAreaTheme } from '../config/area-theme-slugs';
+import { AREA_THEMES, isAreaTheme } from '../config/area-theme-slugs';
 import {
   NATIONAL_ONLY_SECTIONS,
   PREFECTURE_ONLY_SECTIONS,
@@ -418,6 +420,35 @@ export async function ThemePageLayout({
                 subtitle={areaContext ? undefined : '都道府県の並びは、各指標のランキングのページで見られます。'}
                 items={faqItems.map(({ q, a }) => ({ question: q, answer: a }))}
               />
+            </div>
+          )}
+
+          {/* 県×テーマのページどうしをつなぐリンク (2026-12-11)。それまで県×テーマのページへのリンクは県のトップの 1 本だけで、
+          同じテーマのほかの県・同じ県のほかのテーマ・全国のテーマのページのどこからもリンクされず、クロールされないページが残った */}
+          {isAreaTheme(theme.themeKey) && (
+            <div className="mt-8 flex flex-col gap-4">
+              <RailLinksCard
+                title={`${theme.title}を都道府県別に見る`}
+                items={fetchPrefectures()
+                  .filter((pref) => pref.prefCode !== areaContext?.areaCode)
+                  .map((pref) => ({
+                    id: pref.prefCode,
+                    label: pref.prefName,
+                    href: hrefFor('area-theme', { areaCode: pref.prefCode, themeSlug: theme.themeKey }),
+                  }))}
+                trackingSurface="theme_region"
+              />
+              {areaContext && (
+                <RailLinksCard
+                  title={`${areaContext.areaName}のほかのテーマ`}
+                  items={AREA_THEMES.filter((t) => t.themeKey !== theme.themeKey).map((t) => ({
+                    id: t.themeKey,
+                    label: t.title,
+                    href: hrefFor('area-theme', { areaCode: areaContext.areaCode, themeSlug: t.themeKey }),
+                  }))}
+                  trackingSurface="theme_region"
+                />
+              )}
             </div>
           )}
 
