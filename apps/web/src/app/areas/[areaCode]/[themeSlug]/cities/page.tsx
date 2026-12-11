@@ -153,8 +153,11 @@ export default async function AreaThemeCitiesPage({ params }: { params: Promise<
                       key: row.areaCode,
                       cells: [
                         `${row.prefectureRank}位`,
-                        // 値の名前は「兵庫県 南あわじ市」の形。県のページなので県名を外す
-                        row.areaName.replace(`${prefecture.prefName} `, ''),
+                        // 値の名前は「兵庫県 南あわじ市」の形。県のページなので県名を外す。名前は市区町村のページへつなぐ
+                        // (県内ランキングの表と同じ。2026-12-11 までリンクが無く、このページから市区町村のページへ進めなかった)
+                        <Link key="area" href={hrefFor('city', { areaCode: row.prefectureCode, cityCode: row.areaCode })}>
+                          {row.areaName.replace(`${prefecture.prefName} `, '')}
+                        </Link>,
                         `${row.value.toLocaleString('ja-JP', { maximumFractionDigits: 2 })} ${unit}`,
                       ],
                     }))}
