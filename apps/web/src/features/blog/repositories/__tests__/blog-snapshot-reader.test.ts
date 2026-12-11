@@ -157,6 +157,15 @@ describe('readBlogIndexPageFromR2', () => {
     expect(articles.map((a) => a.slug)).toEqual(['a5', 'a4', 'a3', 'a2', 'a1']);
   });
 
+  it('総ページ数は公開記事の件数から出し、記事が無くても 1 を返す', async () => {
+    const { readBlogIndexPageFromR2 } = await importReader();
+
+    // fixture の公開記事は 5 件。
+    expect((await readBlogIndexPageFromR2(2, 0)).totalPages).toBe(3);
+    expect((await readBlogIndexPageFromR2(5, 0)).totalPages).toBe(1);
+    expect((await readBlogIndexPageFromR2(10, 40)).totalPages).toBe(1);
+  });
+
   it('個別 reader と同じ記事列を返す', async () => {
     const { readBlogIndexPageFromR2, readLatestArticlesFromR2 } =
       await importReader();

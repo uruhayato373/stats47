@@ -1,4 +1,6 @@
 
+import { notFound } from 'next/navigation';
+
 import { fetchPrefectures } from '@stats47/area';
 import {
   Pagination,
@@ -52,6 +54,10 @@ function blogPageNumber(page?: string): number {
   return Math.max(1, parseInt(page ?? '1', 10) || 1);
 }
 
+function blogPageHref(page: number): string {
+  return page === 1 ? '/blog' : `/blog?page=${page}`;
+}
+
 export async function generateMetadata({ searchParams }: PageProps): Promise<Metadata> {
   const { page } = await searchParams;
   const currentPage = blogPageNumber(page);
@@ -81,6 +87,9 @@ export default async function BlogIndexPage({ searchParams }: PageProps) {
   const indexPage = await readBlogIndexPageFromR2(PAGE_SIZE, offset).catch(
     () => null
   );
+  // 最後のページより先には記事が無い。空の一覧を 200 で返さず 404 にする。
+  if (indexPage && currentPage > indexPage.totalPages) notFound();
+  const totalPages = indexPage?.totalPages ?? currentPage;
   const articles = indexPage?.articles ?? [];
   const popularArticles = (indexPage?.popularArticles ?? []).map((article) => ({
     slug: article.slug,
@@ -149,25 +158,32 @@ export default async function BlogIndexPage({ searchParams }: PageProps) {
 
       {(hasPrevPage || hasNextPage) && (
         <Pagination className="mt-8" aria-label="ページネーション">
-          <PaginationContent>
+          {/* 全ページ番号へリンクする。前後 1 ページだけだと、古い記事は /blog から最大 40 回たどらないと届かなかった (2026-12-11) */}
+          <PaginationContent className="flex-wrap justify-center">
             {hasPrevPage && (
               <PaginationItem>
                 <PaginationPrevious
-                  href={currentPage === 2 ? '/blog' : `/blog?page=${currentPage - 1}`}
+                  href={blogPageHref(currentPage - 1)}
                   aria-label="前のページ"
                   text="前のページ"
                 />
               </PaginationItem>
             )}
-            <PaginationItem>
-              <PaginationLink href={currentPage === 1 ? '/blog' : `/blog?page=${currentPage}`} isActive>
-                {currentPage}
-              </PaginationLink>
-            </PaginationItem>
+            {Array.from({ length: totalPages }, (_, i) => i + 1).map((pageNumber) => (
+              <PaginationItem key={pageNumber}>
+                <PaginationLink
+                  href={blogPageHref(pageNumber)}
+                  isActive={pageNumber === currentPage}
+                  aria-label={`${pageNumber}ページ目`}
+                >
+                  {pageNumber}
+                </PaginationLink>
+              </PaginationItem>
+            ))}
             {hasNextPage && (
               <PaginationItem>
                 <PaginationNext
-                  href={`/blog?page=${currentPage + 1}`}
+                  href={blogPageHref(currentPage + 1)}
                   aria-label="次のページ"
                   text="次のページ"
                 />
