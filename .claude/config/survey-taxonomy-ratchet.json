@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "maxStateAgeDays": 10,
   "ranking": {
-    "minActiveResolved": 2525,
+    "minActiveResolved": 2556,
     "minActiveCoveragePct": 100
   },
   "rankingBaselineAdjustment": {
@@ -48,8 +48,8 @@
     "maxMissingLineageCharts": 0
   },
   "blog": {
-    "minCharts": 2297,
-    "minResolvedCharts": 2142,
+    "minCharts": 2525,
+    "minResolvedCharts": 2353,
     "minCoveragePct": 100,
     "maxUnresolvedCharts": 0,
     "maxMissingLineageCharts": 0,

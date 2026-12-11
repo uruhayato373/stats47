@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T23:17:56.694Z",
-  "published": 863,
-  "withRankingRefs": 819,
+  "generatedAt": "2026-12-11T23:18:13.116Z",
+  "published": 974,
+  "withRankingRefs": 930,
   "stale": [
     {
       "slug": "agriculture-output-employment-productivity-gap",
@@ -2160,7 +2160,7 @@
     }
   ],
   "releaseDue": {
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-11",
     "calendarSurveys": [
       "kakei-chousa",
       "household-survey",
@@ -2175,7 +2175,11 @@
       "prefectural-accounts"
     ],
     "ingestMetricKeys": [
+      "accidental-deaths-per-100k",
       "annual-new-inpatients-general-hospital-per-100k",
+      "architect-annual-income",
+      "associate-professor-annual-income",
+      "auto-mechanic-annual-income",
       "average-age-of-first-marriage-wife",
       "average-height-middle-school-second-grade-male",
       "average-height-primary-school-fifth-grade-female",
@@ -2195,15 +2199,19 @@
       "cpi-change-rate-housing",
       "cpi-change-rate-total",
       "cpi-change-rate-utilities",
+      "crude-birth-rate",
       "culture-recreation-expenditure-ratio-multi-person-households",
+      "deaths-cerebral-infarction-per-100k",
       "deaths-cerebrovascular-disease",
       "deaths-hypertensive-diseases",
       "deaths-lifestyle-diseases",
       "delivery-hospital-count",
+      "dementia-death-rate",
       "dental-clinic-count",
       "dental-hygienist-annual-income",
       "dentist-annual-income",
       "dependent-population-index",
+      "designer-annual-income",
       "disposable-income-after-rent",
       "divorces",
       "divorces-per-total-population",
@@ -2227,20 +2235,25 @@
       "high-school-teacher-annual-income",
       "household-head-income-worker-households-per-month",
       "in-pref-university-entrance-ratio-by-highschool-origin",
+      "infant-deaths",
       "junior-high-school-students-count",
       "junior-high-school-students-per-teacher",
       "junior-high-school-teachers",
       "low-birthweight-rate-per-1000-births",
       "manager-annual-income",
+      "marriages",
       "marriages-per-total-population",
+      "midwife-annual-income",
       "miscellaneous-school-students",
       "mobile-phone-contract-count-per-1000",
       "monthly-average-actual-working-hours-male",
+      "mothers-age-at-first-birth",
       "necktie-consumption-expenditure",
       "new-graduate-scheduled-salary-university-male",
       "new-graduate-starting-salary-college-male",
       "nuclear-family-households-ratio",
       "nurse-annual-income",
+      "nursery-teacher-annual-income",
       "old-population-index",
       "per-capita-prefectural-income-h27",
       "pharmacist-annual-income",
@@ -2256,10 +2269,13 @@
       "real-disposable-income",
       "regular-cash-salary-male",
       "school-teacher-annual-income",
+      "security-guard-annual-income",
       "single-person-household-old-population-ratio",
       "single-person-household-ratio",
       "social-increase-rate",
       "software-engineer-annual-income",
+      "specialized-school-count",
+      "specialized-school-students",
       "starting-salary-university",
       "suicides-per-100k",
       "system-consultant-annual-income",
@@ -2645,6 +2661,22 @@
         ]
       },
       {
+        "slug": "accidental-deaths-per-100k-prefecture-gap",
+        "title": "不慮の事故で亡くなる人は県で3倍違う",
+        "due": [
+          {
+            "rankingKey": "accidental-deaths-per-100k",
+            "surveyIds": [
+              "vital-statistics"
+            ],
+            "articleYear": "2023",
+            "siteLatestYear": "2023",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
         "slug": "advancement-plus-employment-rate-prefecture",
         "title": "進学率だけでは分からない、堅実な県はどこ",
         "due": [
@@ -2699,6 +2731,54 @@
             "articleYear": "2021",
             "siteLatestYear": "2021",
             "releasedYear": "2023",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
+        "slug": "architect-annual-income-prefecture-gap",
+        "title": "建築技術者の年収は東京都が青森県の1.58倍",
+        "due": [
+          {
+            "rankingKey": "architect-annual-income",
+            "surveyIds": [
+              "wage-structure-survey"
+            ],
+            "articleYear": "2023",
+            "siteLatestYear": "2023",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
+        "slug": "associate-professor-annual-income-prefecture-gap",
+        "title": "大学准教授の年収、1位は最下位の1.44倍？",
+        "due": [
+          {
+            "rankingKey": "associate-professor-annual-income",
+            "surveyIds": [
+              "wage-structure-survey"
+            ],
+            "articleYear": "2023",
+            "siteLatestYear": "2023",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
+        "slug": "auto-mechanic-annual-income-prefecture-gap",
+        "title": "整備士の年収、東京と沖縄で1.70倍の差",
+        "due": [
+          {
+            "rankingKey": "auto-mechanic-annual-income",
+            "surveyIds": [
+              "wage-structure-survey"
+            ],
+            "articleYear": "2023",
+            "siteLatestYear": "2023",
+            "releasedYear": "2025",
             "action": "ingest-metric"
           }
         ]
@@ -2962,6 +3042,22 @@
         ]
       },
       {
+        "slug": "crude-birth-rate-prefecture-gap",
+        "title": "出生率の1位と最下位で2.16倍の開き",
+        "due": [
+          {
+            "rankingKey": "crude-birth-rate",
+            "surveyIds": [
+              "vital-statistics"
+            ],
+            "articleYear": "2023",
+            "siteLatestYear": "2023",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
         "slug": "deaths-cerebrovascular-disease-prefecture-gap",
         "title": "脳血管疾患の死亡者数、東京都は鳥取県の何倍?",
         "due": [
@@ -3063,6 +3159,22 @@
         "due": [
           {
             "rankingKey": "dentist-annual-income",
+            "surveyIds": [
+              "wage-structure-survey"
+            ],
+            "articleYear": "2023",
+            "siteLatestYear": "2023",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
+        "slug": "designer-annual-income-prefecture-gap",
+        "title": "デザイナーの平均年収は東京都が熊本県の1.91倍",
+        "due": [
+          {
+            "rankingKey": "designer-annual-income",
             "surveyIds": [
               "wage-structure-survey"
             ],
@@ -3305,6 +3417,22 @@
         ]
       },
       {
+        "slug": "infant-deaths-prefecture-gap",
+        "title": "乳児死亡数は東京と高知で33.75倍の差",
+        "due": [
+          {
+            "rankingKey": "infant-deaths",
+            "surveyIds": [
+              "vital-statistics"
+            ],
+            "articleYear": "2023",
+            "siteLatestYear": "2023",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
         "slug": "it-industry-concentration",
         "title": "IT産業が東京に偏るのは人口が多いから?",
         "due": [
@@ -3370,6 +3498,22 @@
         ]
       },
       {
+        "slug": "marriages-prefecture-gap",
+        "title": "婚姻件数が多い県はどこ、最大と最小で39.65倍",
+        "due": [
+          {
+            "rankingKey": "marriages",
+            "surveyIds": [
+              "vital-statistics"
+            ],
+            "articleYear": "2023",
+            "siteLatestYear": "2023",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
         "slug": "middle-school-height-east-west-puzzle",
         "title": "中2男子の身長、秋田と高知で3.9cm差",
         "due": [
@@ -3377,6 +3521,22 @@
             "rankingKey": "average-height-middle-school-second-grade-male",
             "surveyIds": [
               "school-health-survey"
+            ],
+            "articleYear": "2023",
+            "siteLatestYear": "2023",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
+        "slug": "midwife-annual-income-prefecture-gap",
+        "title": "助産師の平均年収は最大2.19倍の差があるのか",
+        "due": [
+          {
+            "rankingKey": "midwife-annual-income",
+            "surveyIds": [
+              "wage-structure-survey"
             ],
             "articleYear": "2023",
             "siteLatestYear": "2023",
@@ -3417,6 +3577,22 @@
         "due": [
           {
             "rankingKey": "nurse-annual-income",
+            "surveyIds": [
+              "wage-structure-survey"
+            ],
+            "articleYear": "2023",
+            "siteLatestYear": "2023",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
+        "slug": "nursery-teacher-annual-income-prefecture-gap",
+        "title": "保育士の平均年収、最高と最低で1.46倍の差",
+        "due": [
+          {
+            "rankingKey": "nursery-teacher-annual-income",
             "surveyIds": [
               "wage-structure-survey"
             ],
@@ -3966,6 +4142,22 @@
         ]
       },
       {
+        "slug": "security-guard-annual-income-prefecture-gap",
+        "title": "警備員の平均年収、三重県は宮崎県の2.39倍？",
+        "due": [
+          {
+            "rankingKey": "security-guard-annual-income",
+            "surveyIds": [
+              "wage-structure-survey"
+            ],
+            "articleYear": "2023",
+            "siteLatestYear": "2023",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
         "slug": "software-engineer-salary-prefecture-gap",
         "title": "SEの年収1位は京都? 毎年入れ替わる首位と東京",
         "due": [
@@ -4163,6 +4355,22 @@
             "rankingKey": "university-new-graduates-unemployment-rate",
             "surveyIds": [
               "school-basic-survey"
+            ],
+            "articleYear": "2023",
+            "siteLatestYear": "2023",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
+        "slug": "university-professor-annual-income-prefecture-gap",
+        "title": "大学教授の年収、東京都と宮崎県で1.53倍の差",
+        "due": [
+          {
+            "rankingKey": "university-professor-annual-income",
+            "surveyIds": [
+              "wage-structure-survey"
             ],
             "articleYear": "2023",
             "siteLatestYear": "2023",
@@ -4381,6 +4589,22 @@
             "siteLatestYear": "2025",
             "releasedYear": "2025",
             "action": "refresh-article"
+          }
+        ]
+      },
+      {
+        "slug": "avg-savings-rate-worker-households-prefecture-gap",
+        "title": "平均貯蓄率は最高と最低で1.92倍の開き",
+        "due": [
+          {
+            "rankingKey": "avg-savings-rate-worker-households",
+            "surveyIds": [
+              "household-survey"
+            ],
+            "articleYear": "2024",
+            "siteLatestYear": "2024",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
           }
         ]
       },
@@ -4907,6 +5131,22 @@
         ]
       },
       {
+        "slug": "deaths-cerebral-infarction-per-100k-prefecture-gap",
+        "title": "脳梗塞の死亡者数は秋田県と東京都で2.85倍",
+        "due": [
+          {
+            "rankingKey": "deaths-cerebral-infarction-per-100k",
+            "surveyIds": [
+              "vital-statistics"
+            ],
+            "articleYear": "2024",
+            "siteLatestYear": "2024",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
         "slug": "delivery-fee-consumption-expenditure-prefecture-gap",
         "title": "運送料の支出額、山形と大阪でなぜ違うのか",
         "due": [
@@ -4919,6 +5159,22 @@
             "siteLatestYear": "2025",
             "releasedYear": "2025",
             "action": "refresh-article"
+          }
+        ]
+      },
+      {
+        "slug": "dementia-death-rate-prefecture-gap",
+        "title": "認知症で亡くなる人が多い県はどこですか",
+        "due": [
+          {
+            "rankingKey": "dementia-death-rate",
+            "surveyIds": [
+              "vital-statistics"
+            ],
+            "articleYear": "2024",
+            "siteLatestYear": "2024",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
           }
         ]
       },
@@ -6234,6 +6490,22 @@
         ]
       },
       {
+        "slug": "mothers-age-at-first-birth-prefecture-gap",
+        "title": "第1子を産む母の年齢が高い県はどこ？",
+        "due": [
+          {
+            "rankingKey": "mothers-age-at-first-birth",
+            "surveyIds": [
+              "vital-statistics"
+            ],
+            "articleYear": "2024",
+            "siteLatestYear": "2024",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
         "slug": "necktie-stockings-market-shrink",
         "title": "ネクタイ支出、なぜ8割消えた",
         "due": [
@@ -6738,6 +7010,38 @@
             "siteLatestYear": "2025",
             "releasedYear": "2025",
             "action": "refresh-article"
+          }
+        ]
+      },
+      {
+        "slug": "specialized-school-count-prefecture-gap",
+        "title": "専修学校数は東京と徳島で27.57倍の差",
+        "due": [
+          {
+            "rankingKey": "specialized-school-count",
+            "surveyIds": [
+              "school-basic-survey"
+            ],
+            "articleYear": "2024",
+            "siteLatestYear": "2024",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
+          }
+        ]
+      },
+      {
+        "slug": "specialized-school-students-prefecture-gap",
+        "title": "専修学校の生徒が多い都道府県はどこ",
+        "due": [
+          {
+            "rankingKey": "specialized-school-students",
+            "surveyIds": [
+              "school-basic-survey"
+            ],
+            "articleYear": "2024",
+            "siteLatestYear": "2024",
+            "releasedYear": "2025",
+            "action": "ingest-metric"
           }
         ]
       },

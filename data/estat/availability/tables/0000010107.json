@@ -6,6 +6,13 @@
   "queries": [
     {
       "query": {
+        "cdCat01": "G1401"
+      },
+      "fetchedAt": "2026-12-11T22:59:51.819Z",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    {
+      "query": {
         "cdCat01": "G1402"
       },
       "fetchedAt": "2026-10-07T01:42:04.778Z",

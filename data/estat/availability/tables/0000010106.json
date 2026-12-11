@@ -6,6 +6,34 @@
   "queries": [
     {
       "query": {
+        "cdCat01": "F1101"
+      },
+      "fetchedAt": "2026-12-11T22:59:48.337Z",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    {
+      "query": {
+        "cdCat01": "F2221"
+      },
+      "fetchedAt": "2026-12-11T22:59:48.337Z",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    {
+      "query": {
+        "cdCat01": "F2701"
+      },
+      "fetchedAt": "2026-12-11T22:59:48.540Z",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    {
+      "query": {
+        "cdCat01": "F2801"
+      },
+      "fetchedAt": "2026-12-11T22:59:48.337Z",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    {
+      "query": {
         "cdCat01": "F620217"
       },
       "fetchedAt": "2026-10-07T01:41:59.991Z",

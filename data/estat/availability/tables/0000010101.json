@@ -102,6 +102,13 @@
     },
     {
       "query": {
+        "cdCat01": "A2101"
+      },
+      "fetchedAt": "2026-12-11T22:59:31.040Z",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    {
+      "query": {
         "cdCat01": "A2201"
       },
       "fetchedAt": "2026-10-07T01:40:04.663Z",
@@ -387,6 +394,13 @@
       "fetchedAt": "2026-10-07T01:40:15.162Z",
       "years": { "1980": 47, "1985": 47, "1990": 47, "1995": 47, "2000": 47, "2005": 47, "2010": 47, "2015": 47, "2020": 47 },
       "rawRows": 432
+    },
+    {
+      "query": {
+        "cdCat01": "A840101"
+      },
+      "fetchedAt": "2026-12-11T22:59:31.064Z",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
     },
     {
       "query": {

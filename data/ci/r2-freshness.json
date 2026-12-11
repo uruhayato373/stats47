@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-04T22:40:19.309Z",
+  "generatedAt": "2026-12-11T22:39:58.646Z",
   "results": [
     {
       "key": "app/blog/all.json",
       "maxAgeDays": 14,
       "why": "blog-auto-publish.yml (公開のたび)。止まると新規記事が一覧に出ない",
-      "generatedAt": "2026-11-30T21:54:37.334Z",
+      "generatedAt": "2026-12-10T02:42:45.284Z",
       "error": null,
-      "ageDays": 4.031735810185185,
+      "ageDays": 1.8314046527777779,
       "status": "fresh"
     },
     {
       "key": "state/page-quality/screenshots/latest/index.json",
       "maxAgeDays": 10,
       "why": "quality-suite-weekly.yml の page-quality job (週次)。止まると翌週のスクショ比較元と UI 確認が古いまま",
-      "generatedAt": "2026-11-28T00:05:26.962Z",
+      "generatedAt": "2026-12-06T03:53:21.732Z",
       "error": null,
-      "ageDays": 6.94088363425926,
+      "ageDays": 5.7823716898148145,
       "status": "fresh"
     }
   ]

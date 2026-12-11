@@ -54,6 +54,19 @@ updated: 2026-11-01
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [CRITIC-PATTERN-STYLE] critic の指摘「文体・表記」が 8 本の記事で繰り返した。writer の規約か gate に入れる
+タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-12] [領域:サイト]
+
+- **事象**: 直近の窓で、blog-critic が型「文体・表記」(`style`) の BLOCK/MAJOR を 8 本の記事で 8 件出した。critic の目視でしか見つかっていない。例:
+  - 2026-11-13 squid-consumption-quantity: 文体が混在している。
+  - 2026-11-13 womens-clothing-expenditure-ranking: まとめ (L56) の「**1位は愛知県（37,303円）**、**最下位は沖縄県（15,106円）**」が gate の paren-number blocker (都道府県名の直後に値を括弧併記、2 件)。
+  - 2026-12-07 voter-turnout-mayor-prefecture-gap: 冒頭の「差は60.26％」と上位の解説の「差は0.92％」は、投票率同士の引き算なので「60.26ポイント」「0.92ポイント」に直してください。
+  - 2026-12-07 hobby-participation-rate-knitting-prefecture-gap: 冒頭の「その差は4％」と上位の節の「両者の差は0.2％」は、割合どうしの差なので「4.0ポイント」「0.2ポイント」に直してください。
+  - 2026-12-07 nursery-waiting-children-count-prefecture-gap: 上位の節の「埼玉県を100人以上という大づかみな見方をするまでもなく、はっきり上回っています」は文が壊れており、何を比べているのか伝わりません。
+- **次**: 機械で判定できるなら quality-gate に検査を足す (公開済み記事で誤検知 0 件を確かめてから blocker にする)。できなければ `.claude/rules/blog-quality-standards.md` と article-writer の指示に書く。
+- **完了条件**: 検査か規約が入り、`.claude/config/critic-finding-types.json` の `style` に `promotedAt: "<入れた日>"` を書いた。
+- 起票元: `critic-findings-digest.mjs` (台帳 `data/blog/critic-findings/`)
+
 ### [MUNI-MOVERS-IN-DEF-01] 転入者数 (movers-in) の説明「外国人移動者」が値と合わない
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-09] [領域:サイト]
 

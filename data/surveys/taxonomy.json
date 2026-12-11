@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T11:08:27.171Z",
+  "generatedAt": "2026-12-11T23:09:01.953Z",
   "masterSurveyCount": 153,
   "ranking": {
     "metrics": 2799,
@@ -784,11 +784,11 @@
     }
   },
   "blog": {
-    "articles": 972,
-    "charts": 2519,
-    "applicableCharts": 2347,
+    "articles": 974,
+    "charts": 2525,
+    "applicableCharts": 2353,
     "byStatus": {
-      "resolved": 2347,
+      "resolved": 2353,
       "unresolved": 0,
       "not-applicable": 172,
       "missing-lineage": 0
@@ -890,6 +890,7 @@
         "communication-cost-burden",
         "commute-by-bicycle-prefecture-gap",
         "commute-by-car-prefecture-gap",
+        "commute-car-train-share-prefecture-gap",
         "commuter-ratio-from-other-municipalities-prefecture-gap",
         "construction-employed-residents-prefecture-gap",
         "convenience-store-count-commercial-vs-ratio-of-general",
@@ -1432,6 +1433,7 @@
         "household-spending-before-after-inflation",
         "household-spending-seasons-and-tax-hike-swings",
         "household-utensils-group-consumption-expenditure-prefecture",
+        "housing-budget-share-kakei-prefecture-gap",
         "housing-repairs-group-consumption-expenditure-prefecture-gap",
         "hyogo-food-culture",
         "ibaraki-food-culture",
@@ -2583,6 +2585,7 @@
         "communication-cost-burden",
         "commute-by-bicycle-prefecture-gap",
         "commute-by-car-prefecture-gap",
+        "commute-car-train-share-prefecture-gap",
         "commuter-ratio-from-other-municipalities-prefecture-gap",
         "construction-employed-residents-prefecture-gap",
         "convenience-store-count-commercial-vs-ratio-of-general",
@@ -3481,6 +3484,7 @@
         "household-spending-before-after-inflation",
         "household-spending-seasons-and-tax-hike-swings",
         "household-utensils-group-consumption-expenditure-prefecture",
+        "housing-budget-share-kakei-prefecture-gap",
         "housing-repairs-group-consumption-expenditure-prefecture-gap",
         "hyogo-food-culture",
         "ibaraki-food-culture",

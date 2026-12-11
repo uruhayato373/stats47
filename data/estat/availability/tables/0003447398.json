@@ -2,7 +2,7 @@
   "statsDataId": "0003447398",
   "statName": "国勢調査",
   "title": "移動人口の男女・年齢 男女，年齢（5歳階級），5年前の常住地・現住地別人口－全国，都道府県，市区町村",
-  "updatedDate": "2026-09-29",
+  "updatedDate": "2026-12-10",
   "queries": [
     {
       "query": {
@@ -11,9 +11,8 @@
         "cdCat03": "001",
         "cdTab": "2020_01"
       },
-      "fetchedAt": "2026-10-07T01:54:17.916Z",
-      "years": { "2020": 47 },
-      "rawRows": 1965
+      "fetchedAt": "2026-12-11T23:04:22.831Z",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
     },
     {
       "query": {
@@ -22,9 +21,8 @@
         "cdCat03": "00213",
         "cdTab": "2020_01"
       },
-      "fetchedAt": "2026-10-07T01:54:17.916Z",
-      "years": { "2020": 47 },
-      "rawRows": 1965
+      "fetchedAt": "2026-12-11T23:04:22.830Z",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
     }
   ]
 }

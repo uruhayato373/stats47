@@ -1,9 +1,9 @@
 # ブログチャート出典 (source.json) 再取得可能性 (LATEST)
 
-検査対象: 2298 件 (source.json を持つチャート)
+検査対象: 2526 件 (source.json を持つチャート)
 
 ## 判定
-- `restorable`: **2242**
+- `restorable`: **2470**
 - `out-of-scope`: **56**
 
 **欠陥計: 0 件**

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T00:05:07.845Z",
+  "generatedAt": "2026-12-11T23:21:13.991Z",
   "gscWeek": "2026-W48",
-  "auditGeneratedAt": "2026-12-05T00:05:07.808Z",
+  "auditGeneratedAt": "2026-12-11T23:21:13.949Z",
   "scoring": "combined = 0.6*norm(GSC expectedLift) + 0.4*norm(blockers*3+warnings); lane: must-fix > data-refresh > opportunity",
   "reviewTier": "GSC impressions 上位 30 件 = opus critic (tier2), 他 = sonnet (tier1)",
   "summary": {

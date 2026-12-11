@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-08T08:50:21.813Z",
+  "generatedAt": "2026-12-11T23:08:04.515Z",
   "source": "estat-catalog (index/tables/00200502.json の集計地域区分 2 + meta/<statsDataId>.json)",
   "ssdsTablesProbed": 26,
   "ssdsTablesFound": 26,
   "totalSsdsIndicators": 5356,
   "existingPairs": 2875,
-  "newCandidates": 4066,
+  "newCandidates": 4036,
   "levelLinks": 878,
   "topUnits": [
     [
       "人",
-      1702
+      1694
     ],
     [
       "％",
@@ -22,11 +22,11 @@
     ],
     [
       "世帯",
-      190
+      189
     ],
     [
       "千円",
-      190
+      182
     ],
     [
       "円",
@@ -34,7 +34,7 @@
     ],
     [
       "百万円",
-      167
+      163
     ],
     [
       "施設",
@@ -46,7 +46,7 @@
     ],
     [
       "所",
-      112
+      110
     ],
     [
       "千人",
@@ -58,7 +58,7 @@
     ],
     [
       "戸",
-      91
+      89
     ],
     [
       "ｍ2",
@@ -66,7 +66,7 @@
     ],
     [
       "事業所",
-      57
+      55
     ],
     [
       "住宅",
@@ -78,7 +78,7 @@
     ],
     [
       "ｈａ",
-      28
+      27
     ],
     [
       "校",
@@ -94,7 +94,7 @@
       "statsDataId": "0000010101",
       "title": "Ａ　人口・世帯",
       "indicators": 594,
-      "newCandidates": 506
+      "newCandidates": 504
     },
     {
       "statsDataId": "0000010102",
@@ -106,37 +106,37 @@
       "statsDataId": "0000010103",
       "title": "Ｃ　経済基盤",
       "indicators": 548,
-      "newCandidates": 411
+      "newCandidates": 406
     },
     {
       "statsDataId": "0000010104",
       "title": "Ｄ　行政基盤",
       "indicators": 196,
-      "newCandidates": 85
+      "newCandidates": 78
     },
     {
       "statsDataId": "0000010105",
       "title": "Ｅ　教育",
       "indicators": 494,
-      "newCandidates": 476
+      "newCandidates": 474
     },
     {
       "statsDataId": "0000010106",
       "title": "Ｆ　労働",
       "indicators": 532,
-      "newCandidates": 530
+      "newCandidates": 526
     },
     {
       "statsDataId": "0000010107",
       "title": "Ｇ　文化・スポーツ",
       "indicators": 248,
-      "newCandidates": 221
+      "newCandidates": 220
     },
     {
       "statsDataId": "0000010108",
       "title": "Ｈ　居住",
       "indicators": 507,
-      "newCandidates": 445
+      "newCandidates": 438
     },
     {
       "statsDataId": "0000010109",
@@ -148,7 +148,7 @@
       "statsDataId": "0000010110",
       "title": "Ｊ　福祉・社会保障",
       "indicators": 366,
-      "newCandidates": 341
+      "newCandidates": 339
     },
     {
       "statsDataId": "0000010111",
