@@ -96,7 +96,9 @@ async function build() {
   const skipped = [...skips].sort((a, b) => a.metricKey.localeCompare(b.metricKey));
   const ledger: Ledger = { schemaVersion: 1, summary: summaryOf(policies, skipped), skipped, policies };
   fs.mkdirSync(path.dirname(LEDGER), { recursive: true });
-  fs.writeFileSync(LEDGER, `${JSON.stringify(ledger, null, 2)}\n`);
+  // 1 行 1 件で書く。字下げ付きだと 4,010 行で 1 MiB を超え、repo hygiene の LARGE_FILE が develop と PR の検査を止めた (2026-12-10)。
+  const lines = (items: readonly unknown[]) => `[\n${items.map((item) => `    ${JSON.stringify(item)}`).join(',\n')}\n  ]`;
+  fs.writeFileSync(LEDGER, `{\n  "schemaVersion": ${ledger.schemaVersion},\n  "summary": ${JSON.stringify(ledger.summary)},\n  "skipped": ${lines(skipped)},\n  "policies": ${lines(policies)}\n}\n`);
   console.log(`配色の台帳: ${policies.length} 行・取得失敗 ${failures}`, ledger.summary);
 }
 
