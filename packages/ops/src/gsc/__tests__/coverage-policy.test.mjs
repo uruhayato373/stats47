@@ -16,6 +16,8 @@ test("sitemap と OGP/静的素材はページ是正対象にしない", () => {
     "https://stats47.jp/areas/04000/opengraph-image",
     "https://stats47.jp/movie/example.webm",
     "https://stats47.jp/_next/static/media/font.woff2",
+    "https://stats47.jp/api/ranking/airport-count/download?format=geojson&basis=original",
+    "https://stats47.jp/api/ranking/airport-count/download",
   ];
   for (const url of resources) {
     assert.equal(isIntentionallyNonIndexableResource(url), true, url);
@@ -45,6 +47,11 @@ test("通常の HTML route は対象のままにする", () => {
   );
   assert.equal(
     isIntentionallyNonIndexableResource("https://stats47.jp/blog/example"),
+    false,
+  );
+  // ダウンロード以外の API とランキングのページ本体は対象のまま
+  assert.equal(
+    isIntentionallyNonIndexableResource("https://stats47.jp/ranking/download"),
     false,
   );
 });

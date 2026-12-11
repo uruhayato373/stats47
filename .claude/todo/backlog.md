@@ -443,6 +443,7 @@ updated: 2026-11-01
 - **記録**: 直した URL は `node .claude/scripts/gsc/build-coverage-queue.mjs --mark-in-progress <url> --note "<何を変えたか>"`、対応不要と判断した URL は `--mark-by-design <url> --note "<理由>"`。まとめて付けるときは `@data/gsc/coverage-remediation/backlog-batches/GSC-COV-SITEMAP-20261205.txt` を渡す。本番反映後は日次の URL Inspection が登録を確かめて done にする。
 - **停止条件**: Indexing API を使わない。本番 deploy・R2 push をしない。判断できない URL は pending のまま残し、このカードを消さない。
 - **完了条件**: 検証コマンドが exit 0 (全 URL が pending でなく、done 以外は理由 note 付き)。
+- **済み (2026-12-10)**: 10 件を含む sitemap-gap の pending 917 件は、全件がランキングのダウンロード URL (意図した noindex) だった。50 件を Googlebot UA で取得して全件 200・`X-Robots-Tag: noindex` を確かめ、917 件を `--mark-by-design` で記録した。検証コマンドは exit 0。次の取り込みから同じ URL が溜まらないよう、`packages/ops/src/gsc/coverage-policy.mjs` の是正対象外にダウンロード URL を足した。カードは消してよい。
 
 ### [CRITIC-PATTERN-YEAR] critic の指摘「年の食い違い」が 3 本の記事で繰り返した。writer の規約か gate に入れる
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-05] [領域:サイト]
@@ -1821,6 +1822,7 @@ updated: 2026-11-01
 - **見送り**: `GeoLayerExplorer` で県を切り替えたときの `fetchGeoLayerAction` の POST は、利用者の操作時だけなので変えない。
 - **根拠の扱い**: Google「大規模サイトのクロール予算管理」(developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget) は着手時に読み直してアクセス日を書く。
 - **停止条件・禁止**: 画像のクロールを止めない。Dataset 構造化データの検証を壊さない。R2・本番への反映は別途指示で行う。
+- **未登録の総数が増えた内訳 (2026-12-10・記録 `data/gsc/coverage-totals-history.csv` と W47 の書き出し)**: 未登録は 23,283 (10-01) から 33,180 (11-16) に増えた。10-31 から 11-21 の増減は、代替ページ +3,462・クロール済み未登録 +2,212・noindex +2,189・リダイレクト +2,121・robots ブロック -1,241・404 -919。クロール済み未登録は例 1,000 件中 957 件がランキングのダウンロード URL (クロール日は全て 11 月) で、10-16 に robots.txt の対象外にして `X-Robots-Tag: noindex` を返す形にした結果である (本番で 50 件を取得し全件 200・noindex)。送信済みの未登録は 1,448 (11-21) から 1,249 (12-02) に減っている。11-25 にランキングの転送を 118 件足したので、次の記録ではリダイレクトがもう一度増える。**[仮説]** 代替ページの増加は `?norm=` 付きのランキング URL (robots.txt で Allow・canonical は元の URL。1 件だけ確認) による。**検証**: 12-12 の取得の後、GSC「代替ページ」の例の URL を書き出して型ごとに数える。**期日**: 2026-12-19。`?norm=` が過半なら仮説を支持し、robots.txt の `Allow: /ranking/*?norm=*` を外すかをこのカードで決める。過半でなければ例の型から原因を調べ直す。
 - **完了条件**: 止めると決めたものが robots / 実装に入り、11-18 期限の 3 点の確認を記録し、効果観測が `improvements.md` の別 ID へ引き渡されている。
 
 ### [R2-VALUES-REUPLOAD-01] ランキングの values.json が生成のたびに全件送り直されるのを止める
@@ -1835,6 +1837,16 @@ updated: 2026-11-01
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 (作り直せる生成物)。理由: 変更は main に入っている
 - **原因を特定 (2026-11-30・sync-snapshots を連続 2 回: run 46369355018・46375768802)**: values.json は送り直していない。2 回とも `[values] 時刻を引き継いだ=2757`、公開 R2 の values.json の Last-Modified は 11-15 のまま (キャッシュを避けた HEAD で確認)。2 回とも約 2,700 件を送っていたのは相関の `app/correlation/by-ranking-key-v2/<key>.json` (約 2,548 件) だった。fingerprint `56fd15b9775a` と出力の hash は 2 回で同じなのに、run.sh の correlation task が `--skip-if-unchanged` を付けずに呼ぶため、毎回作り直して `generatedAt` だけが変わる。08:14 に書き直されたことを HEAD で確認した。**修正 (develop・未反映)**: run.sh の correlation に `--skip-if-unchanged` を付けた (correlation-refresh.yml と同じ判定)。**残り**: main へ反映した後に sync-snapshots を 1 回流し、ログに `⏭️ correlation: 変更なし` が出て、`送信する:` が数十件以下になることを確かめる。確かめたら SKILL.md の push 時間の実測を書き換えて閉じる
 
+### [DEPS-CSS-WHAT-01] cheerio が使う css-what 6.2.2 の advisory 3 件で Security Scan が赤
+タグ: [インフラ・計測] [種類:不具合] [実行:対話] [検証:npm audit --omit=dev --audit-level=low] [起票:2026-12-10] [領域:管理]
+
+- **観測 (2026-12-10)**: PR #1337 の Security Scan の `npm audit --omit=dev --audit-level=low` が css-what (moderate) で失敗した。12-09 の PR では出ていないので、advisory の公開はその後。必須チェックではないのでマージは止めない。
+- **再現**: `npm audit --omit=dev --audit-level=low` / `npm ls css-what --omit=dev` (packages/ops → cheerio 1.2.0 → cheerio-select 2.1.0 → css-what 6.2.2)
+- **中身**: GHSA-4x64-245j-54h (区切り文字の再出力)・GHSA-2xp8-p559-r942 と GHSA-9j36-46c5-8qff (深い入れ子でスタック溢れ)。cheerio に渡すのは自分たちが取得したページだけ。
+- **次**: 修正版の css-what が出ているかを確かめ、出ていれば package.json の overrides で上げて packages/ops の cheerio を使うテストを回す。無ければ上流を待つ (runtime 依存なので例外には載せられない)。
+- **完了条件**: Security Scan が develop→main の PR で緑。
+- **済み (2026-12-10)**: package.json の overrides で css-what を 8.1.0 に上げた。`npm audit --omit=dev --audit-level=low` は 0 件、cheerio を使う note と page-quality のテスト (計 142 件) と契約の検査 28 段が通る。次のリリースの PR で Security Scan が緑なら消してよい。
+
 ### [DEPS-UNZIPPER-ZIPSLIP-01] exceljs が固定する unzipper 0.10.14 の Zip Slip (GHSA-2756-j7rr-9464) で Security Scan が赤
 タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-08] [領域:管理]
 
@@ -1843,6 +1855,7 @@ updated: 2026-11-01
 - **中身**: unzipper <= 0.12.3 が対象で 0.12.4 で修正。直接の依存 (packages/gis・packages/ops) は 0.12.5 で対象外。exceljs 4.4.0 (最新) が unzipper 0.10.14 を固定していて、これだけが残る。exceljs は product-factory の xlsx 生成と ops の KDP レポート・家計分類の読み込みで使う (読み込みは自分たちが取得したファイルだけ)。
 - **選択肢**: (a) package.json の overrides で exceljs の unzipper を 0.12.5 に上げ、xlsx の読み書きのテスト (product-factory・ops の measurement) を回す (b) exceljs の上流の修正を待ち、その間は runtime 依存なので例外に載せられない (Security Scan は赤のまま)。
 - **完了条件**: Security Scan が develop→main の PR で緑。
+- **済み (2026-12-10 確認)**: overrides の `exceljs.unzipper: 0.12.5` が入っていて `npm ls unzipper` は全て 0.12.5、`check-dependency-audit.mjs` は high 0 件。12-09 の PR の Security Scan は緑だった。消してよい。
 
 ### [DEPS-PICOMATCH-REDOS-01] picomatch の ReDoS (GHSA-fc5q-39xc-vjpf) で Security Scan が全 PR で赤になっている
 タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-11-18] [領域:管理]
@@ -1997,6 +2010,7 @@ updated: 2026-11-01
 - **追補 (2026-11-25)**: `products:analysis:check` と `products:landing:check` は `.local` の生成物 (data-packs・product-portfolio) が無い環境で必ず落ちる。「生成物なし」と分かる出力にするか、生成してから走らせる。
 - **移動の道具の穴は 2026-11-30 に直した (cd7805d14)**: テストのファイルでは、import・require・mock・ROOT の式にある相対パスだけを書き換え、ほかの文字列は書き換えずに「書き換えなかった相対パスの文字列」として一覧に出す (move-script のテスト 12 件通過。直す前は fixture が書き換わって落ちた)。テスト以外のファイルの同じ形の文字列は今までどおり書き換える。残り: themes の型エラー 76 件、geo.analyses の contentId 3 件の判断、Worker 全体のサイズの計測
 - **① の是正 (2026-12-06)**: `fetch-metrics-weekly.yml` の URL Inspection の「Commit results」で、rebase が `backlog.md` だけで衝突したら `resolve-backlog-conflict.mjs` でカード単位に解いて続け、解けなければ rebase を戻して落とすようにした。CI での実地は次の run (2026-12-12) で確かめる。
+- **① の観測 (2026-12-10)**: 11-27・12-04 の 2 週は同じ衝突で落ち、URL 検査の記録が 11-21 で止まっていた。手動で起動した run 48515789366 (only=url-inspection) は success で、12-10 の CSV と是正キューの更新が develop に入った。この run では rebase が衝突しなかったので、衝突を解く経路の実地は 12-12 の定期の run で確かめる。
 - **観測 (2026-12-05・W48 週次レビュー)**: ① の衝突が 2 週続いた。run 47443889786 の「GSC URL Inspection」の step「💾 Commit results」が `.claude/todo/backlog.md` の rebase 衝突で落ち、url-inspection-freshness が FAIL (最新 11-21・14 日)。この job が backlog.md を書かないようにするのが先 ② の credentials-missing が Mac mini の本体のチェックアウトで再発 (`refresh-measurement-cycle.sh` の google-admin audit-api が非 0、`dims=unreadable`) ④ `weekly:collect` (`scripts/scheduled/weekly-saturday.sh`) がアフィリエイト停止 (2026-11-12) 後も ASP の巡回の段 scout-asp を回し、offer profile 不在 8 件で毎週失敗する。段を外すか止める ⑤ DG077 が W50 計画の `RELATED-ARTICLES-EFFECT-01` (サイト回遊の施策) を Metric が ga4 なので領域「管理」に数える。`strategy-lanes.cjs` の領域の対応を確かめる。
 
 ### [AGENT-DORMANT-CONSOLIDATE-01] 起動の記録が無い agent 40 本を、統合するか休眠にするかを決める
@@ -2170,6 +2184,8 @@ updated: 2026-11-01
 
 ### [KNOWHOW-PRODUCT-PILOT-01] e-Stat × Claude Code キット (¥1,980) を note で発売し、4 週の実売を確かめる
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-10-07] [領域:商品]
+
+- **2026-12-10 オーナー方針 (手を広げない)**: stats47 の有料の試しはこのキット 1 本に絞る。4 週の判定が出るまで、新しい有料記事・マガジン・面は足さない (`KNOWHOW-SUBSIDY-EVIDENCE-01`・`KNOWHOW-FREE-COURSE-ENTRY-01` もキットの判定のあと)。統計の記事・ランキングは今の自動更新のまま。次の一手は ④'' の Windows での通し → 発売。
 
 - **前提 (実測)**: 支払いの実績は note の通算売上 ¥900 だけで、3 件とも Claude Code を使う実務記事 (¥300×3)。有料マガジンは 公務員×Claude Code (¥1,980) / e-Stat×Claude Code (¥1,480) / D3.js 配色 (¥500)。stats47 の Claude Code 連載は 28 日 25 PV で、集客は note の検索・推薦と外部チャネルに置く。回収経路 3 つの位置づけは事業戦略 §4.6。
 - **読者の課題 / HARM**: AI と公的統計を仕事や個人開発に使いたい (A: 技能・仕事の達成)。支払う理由は、調べて試す時間を短くできること。

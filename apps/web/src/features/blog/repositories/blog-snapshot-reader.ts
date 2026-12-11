@@ -373,6 +373,8 @@ export interface BlogIndexPageResult {
   meta: { tagMeta: SnapshotTagMeta[]; generatedAt: string };
   /** 次ページが存在するか (総件数は数えない) */
   hasNextPage: boolean;
+  /** 一覧の総ページ数 (最小 1)。一覧が全ページ番号へリンクし、どの記事にも /blog から 2 回で届くようにする */
+  totalPages: number;
 }
 
 /**
@@ -416,5 +418,6 @@ export async function readBlogIndexPageFromR2(
     popularArticles: popularRows.slice(0, 3).map(toArticle),
     meta: { tagMeta: snapshot.tagMeta, generatedAt: snapshot.generatedAt },
     hasNextPage: window.length > pageSize,
+    totalPages: Math.max(1, Math.ceil(published.length / pageSize)),
   };
 }
