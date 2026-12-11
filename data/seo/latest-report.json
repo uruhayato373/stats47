@@ -1,13 +1,31 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "period": {
-    "periodStart": "2026-12-01",
-    "periodEnd": "2026-12-07",
+    "periodStart": "2026-12-02",
+    "periodEnd": "2026-12-08",
     "windowDays": 7
   },
-  "inputHash": "45b94e9918617ee3181a2740f9825eda355cf6ee9bda58a00bde5ce28331b1fb",
+  "inputHash": "81d6da9dbc753905632258898a362817b085112d47b31d675a08a3a80f05a19c",
   "movements": [
+    {
+      "keyword": "ゴミが多い県ランキング",
+      "targetPath": "/ranking/garbage-total-output",
+      "before": 6.5,
+      "after": 91,
+      "beforeImpressions": 2,
+      "impressions": 1,
+      "change": -84.5
+    },
+    {
+      "keyword": "インバウンド 伸び 率 都 道府県",
+      "targetPath": "/survey/inbound-consumption-survey",
+      "before": 20,
+      "after": 98,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": -78
+    },
     {
       "keyword": "助産師 年収",
       "targetPath": "/ranking/midwife-annual-income",
@@ -18,13 +36,13 @@
       "change": -78
     },
     {
-      "keyword": "インバウンド 都 道府県",
-      "targetPath": "/survey/inbound-consumption-survey",
-      "before": 78,
-      "after": 10,
-      "beforeImpressions": 1,
-      "impressions": 3,
-      "change": 68
+      "keyword": "健康診断 受診率",
+      "targetPath": "/areas/13000/health-checkups",
+      "before": 71,
+      "after": 7,
+      "beforeImpressions": 2,
+      "impressions": 4,
+      "change": 64
     },
     {
       "keyword": "和歌山県 平均年収",
@@ -63,15 +81,6 @@
       "change": -56
     },
     {
-      "keyword": "高崎 人流",
-      "targetPath": "/areas/10000/cities/10202",
-      "before": 14,
-      "after": 70,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": -56
-    },
-    {
       "keyword": "財政力指数",
       "targetPath": "/themes/local-finance",
       "before": 21,
@@ -81,34 +90,25 @@
       "change": -55
     },
     {
-      "keyword": "都 道府県 別 インバウンド",
-      "targetPath": "/survey/inbound-consumption-survey",
-      "before": 63,
-      "after": 12.5,
-      "beforeImpressions": 1,
-      "impressions": 2,
-      "change": 50.5
-    },
-    {
-      "keyword": "水洗化率 全国",
-      "targetPath": "/blog/sewage-treatment-coverage-rate-vs-flush-toilet-population",
-      "before": 1,
-      "after": 50,
-      "beforeImpressions": 1,
-      "impressions": 3,
-      "change": -49
+      "keyword": "岐阜 中小企業 離職防止",
+      "targetPath": "/areas/21000/labor-mobility",
+      "before": 8.5,
+      "after": 57,
+      "beforeImpressions": 2,
+      "impressions": 1,
+      "change": -48.5
     }
   ],
   "verdicts": [],
   "selected": {
-    "keyword": "2023年現在 銭湯の数が人口比で最も多い都道府県はどこ",
-    "targetPath": "/ranking/public-bath-count",
-    "rank": 6.44,
-    "impressions": 125,
-    "clicks": 0,
+    "keyword": "地方交付税交付金 ランキング",
+    "targetPath": "/ranking/local-allocation-tax-prefecture",
+    "rank": 6.488372093023256,
+    "impressions": 129,
+    "clicks": 7,
     "group": 5,
     "previousMethod": null,
-    "editableFile": "data/metrics/public-bath-count.ts"
+    "editableFile": "data/metrics/local-allocation-tax-prefecture.ts"
   },
   "observing": [],
   "pendingPublication": [
