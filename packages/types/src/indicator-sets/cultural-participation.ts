@@ -123,7 +123,7 @@ export const CULTURAL_PARTICIPATION_SET: IndicatorSet = {
     {
       "rankingKey": "registered-museum-visitors",
       "shortLabel": "登録博物館の入館者数",
-      "role": "secondary"
+      "role": "context"
     }
   ],
   "keywords": [

@@ -439,127 +439,42 @@
   "metricGroups": [
     {
       "key": "medical-care-1",
-      "title": "医師",
+      "title": "医師・歯科医師・看護師・介護職員",
       "rankingKeys": [
-        "doctor-annual-income"
-      ],
-      "defaultCheckedKeys": [
-        "doctor-annual-income"
-      ],
-      "view": "tiles"
-    },
-    {
-      "key": "medical-care-2",
-      "title": "看護師",
-      "rankingKeys": [
-        "nurse-annual-income"
-      ],
-      "defaultCheckedKeys": [
-        "nurse-annual-income"
-      ],
-      "view": "tiles"
-    },
-    {
-      "key": "medical-care-3",
-      "title": "介護職員",
-      "rankingKeys": [
+        "doctor-annual-income",
+        "dentist-annual-income",
+        "nurse-annual-income",
         "care-worker-annual-income"
       ],
       "defaultCheckedKeys": [
-        "care-worker-annual-income"
-      ],
-      "view": "tiles"
-    },
-    {
-      "key": "medical-care-4",
-      "title": "歯科医師",
-      "rankingKeys": [
-        "dentist-annual-income"
-      ],
-      "defaultCheckedKeys": [
-        "dentist-annual-income"
-      ]
-    },
-    {
-      "key": "service-1",
-      "title": "調理従事者・理容美容師・警備員",
-      "rankingKeys": [
-        "cook-annual-income",
-        "barber-beautician-annual-income",
-        "security-guard-annual-income"
-      ],
-      "defaultCheckedKeys": [
-        "cook-annual-income",
-        "barber-beautician-annual-income",
-        "security-guard-annual-income"
+        "doctor-annual-income"
       ],
       "view": "tiles"
     },
     {
       "key": "education-1",
-      "title": "小中学校教員",
+      "title": "小中学校教員・保育士・大学教授・准教授",
       "rankingKeys": [
-        "school-teacher-annual-income"
-      ],
-      "defaultCheckedKeys": [
-        "school-teacher-annual-income"
-      ],
-      "view": "tiles"
-    },
-    {
-      "key": "education-2",
-      "title": "保育士",
-      "rankingKeys": [
-        "nursery-teacher-annual-income"
-      ],
-      "defaultCheckedKeys": [
-        "nursery-teacher-annual-income"
-      ],
-      "view": "tiles"
-    },
-    {
-      "key": "education-3",
-      "title": "大学教授と准教授の年収の推移",
-      "rankingKeys": [
+        "school-teacher-annual-income",
+        "nursery-teacher-annual-income",
         "university-professor-annual-income",
         "associate-professor-annual-income"
       ],
       "defaultCheckedKeys": [
-        "university-professor-annual-income",
-        "associate-professor-annual-income"
+        "school-teacher-annual-income"
       ],
       "view": "tiles"
     },
     {
       "key": "transport-construction-1",
-      "title": "営業用大型貨物自動車運転者",
+      "title": "大型トラック運転者・タクシー運転手・大工",
       "rankingKeys": [
-        "truck-driver-annual-income"
-      ],
-      "defaultCheckedKeys": [
-        "truck-driver-annual-income"
-      ],
-      "view": "tiles"
-    },
-    {
-      "key": "transport-construction-2",
-      "title": "タクシー運転手",
-      "rankingKeys": [
-        "taxi-driver-annual-income"
-      ],
-      "defaultCheckedKeys": [
-        "taxi-driver-annual-income"
-      ],
-      "view": "tiles"
-    },
-    {
-      "key": "transport-construction-3",
-      "title": "大工",
-      "rankingKeys": [
+        "truck-driver-annual-income",
+        "taxi-driver-annual-income",
         "carpenter-annual-income"
       ],
       "defaultCheckedKeys": [
-        "carpenter-annual-income"
+        "truck-driver-annual-income"
       ],
       "view": "tiles"
     },
@@ -573,6 +488,21 @@
       "defaultCheckedKeys": [
         "system-consultant-annual-income",
         "software-engineer-annual-income"
+      ],
+      "view": "tiles"
+    },
+    {
+      "key": "service-1",
+      "title": "調理従事者・理容美容師・警備員",
+      "rankingKeys": [
+        "cook-annual-income",
+        "barber-beautician-annual-income",
+        "security-guard-annual-income"
+      ],
+      "defaultCheckedKeys": [
+        "cook-annual-income",
+        "barber-beautician-annual-income",
+        "security-guard-annual-income"
       ],
       "view": "tiles"
     }
@@ -635,11 +565,7 @@
       "title": "医師・看護師・介護職員の年収は県でどれくらい違うか",
       "concern": "自分の県で医療・介護の仕事に就いたとき、年収がほかの県と比べてどの位置にあるかを知りたい。",
       "metricGroupKeys": [
-        "medical-care-1",
-        "medical-care-2",
-        "medical-care-3",
-        "medical-care-4",
-        "service-1"
+        "medical-care-1"
       ]
     },
     {
@@ -647,9 +573,7 @@
       "title": "教員・保育士・大学教員の年収は県でどれくらい違うか",
       "concern": "教員や保育士、大学教員の年収が県によってどれくらい違うかを知りたい。",
       "metricGroupKeys": [
-        "education-1",
-        "education-2",
-        "education-3"
+        "education-1"
       ]
     },
     {
@@ -657,9 +581,7 @@
       "title": "運転手・大工の年収は県でどれくらい違うか",
       "concern": "運輸や建設の現場職の年収が、県によってどれくらい違うかを知りたい。",
       "metricGroupKeys": [
-        "transport-construction-1",
-        "transport-construction-2",
-        "transport-construction-3"
+        "transport-construction-1"
       ]
     },
     {
@@ -668,6 +590,14 @@
       "concern": "ソフトウェア作成者など専門職の年収が、県によってどれくらい違うかを知りたい。",
       "metricGroupKeys": [
         "it-professional-1"
+      ]
+    },
+    {
+      "key": "service",
+      "title": "調理・理容美容・警備の仕事の年収は県でどれくらい違うか",
+      "concern": "調理や理容・美容、警備の仕事の年収が、県によってどれくらい違うかを知りたい。",
+      "metricGroupKeys": [
+        "service-1"
       ]
     }
   ]

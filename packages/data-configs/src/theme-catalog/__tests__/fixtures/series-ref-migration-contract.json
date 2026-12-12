@@ -31,37 +31,6 @@
     ]
   },
   {
-    "themeKey": "labor-mobility",
-    "componentKey": "labor-mobility-turnover-vs-jobchange",
-    "componentType": "line-chart",
-    "rawRequestKeys": [
-      "0000010206?cdCat01=#F04102",
-      "0000010206?cdCat01=#F04101"
-    ],
-    "metricKeys": [
-      "turnover-rate",
-      "job-change-rate"
-    ],
-    "units": [
-      "％",
-      "％"
-    ]
-  },
-  {
-    "themeKey": "labor-mobility",
-    "componentKey": "theme-lm-employment-mobility-trend",
-    "componentType": "line-chart",
-    "rawRequestKeys": [
-      "0000010206?cdCat01=#F04104"
-    ],
-    "metricKeys": [
-      "employment-mobility-rate"
-    ],
-    "units": [
-      "％"
-    ]
-  },
-  {
     "themeKey": "real-income",
     "componentKey": "real-income-cpi-breakdown",
     "componentType": "line-chart",

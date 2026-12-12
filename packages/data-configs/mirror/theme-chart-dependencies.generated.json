@@ -1,7 +1,7 @@
 {
   "generatedFrom": "collectThemeDataDependenciesWithProvenance(THEME_CATALOGS)",
-  "totalMetricRefs": 182,
-  "distinctMetricRefs": 168,
+  "totalMetricRefs": 177,
+  "distinctMetricRefs": 163,
   "minTrendYears": 5,
   "trendCharts": [
     {
@@ -21,15 +21,6 @@
         "consumer-price-difference-index-clothing-footwear",
         "consumer-price-difference-index-furniture-household",
         "consumer-price-difference-index-miscellaneous"
-      ]
-    },
-    {
-      "themeKey": "climate",
-      "componentKey": "theme-climate-temperature-extremes",
-      "title": "最高・最低気温の推移",
-      "metricKeys": [
-        "maximum-temperature",
-        "lowest-temperature"
       ]
     },
     {
@@ -55,14 +46,6 @@
       "metricKeys": [
         "foreign-resident-count-china-per-100k",
         "foreign-resident-count-korea-per-100k"
-      ]
-    },
-    {
-      "themeKey": "labor-mobility",
-      "componentKey": "theme-lm-employment-mobility-trend",
-      "title": "就業異動率の推移",
-      "metricKeys": [
-        "employment-mobility-rate"
       ]
     },
     {
@@ -390,14 +373,6 @@
       "expectedConfigHash": "20e3d5b4a934b18f"
     },
     {
-      "metricKey": "employment-mobility-rate",
-      "themeKey": "labor-mobility",
-      "componentKey": "theme-lm-employment-mobility-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "df9c6ab40bd32317"
-    },
-    {
       "metricKey": "fire-deaths-per-100k",
       "themeKey": "safety",
       "componentKey": "safety-fire-casualties-donut",
@@ -590,14 +565,6 @@
       "expectedConfigHash": "cddb160890ee11a3"
     },
     {
-      "metricKey": "job-change-rate",
-      "themeKey": "labor-mobility",
-      "componentKey": "labor-mobility-turnover-vs-jobchange",
-      "componentType": "line-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "09c62e2143299426"
-    },
-    {
       "metricKey": "katsuobushi-consumption-quantity",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-dashi-seaweed",
@@ -630,14 +597,6 @@
       "expectedConfigHash": "c70ba9d36e19c3e6"
     },
     {
-      "metricKey": "lowest-temperature",
-      "themeKey": "climate",
-      "componentKey": "theme-climate-temperature-extremes",
-      "componentType": "line-chart",
-      "expectedUnit": "℃",
-      "expectedConfigHash": "1b623cbdde770f3e"
-    },
-    {
       "metricKey": "mackerel-consumption-quantity",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-fish-everyday",
@@ -660,14 +619,6 @@
       "componentType": "line-chart",
       "expectedUnit": "百万円",
       "expectedConfigHash": "ad6585da6dd634e5"
-    },
-    {
-      "metricKey": "maximum-temperature",
-      "themeKey": "climate",
-      "componentKey": "theme-climate-temperature-extremes",
-      "componentType": "line-chart",
-      "expectedUnit": "℃",
-      "expectedConfigHash": "7192e85c2d860d07"
     },
     {
       "metricKey": "mineral-water-consumption-expenditure",
@@ -1404,14 +1355,6 @@
       "componentType": "line-chart",
       "expectedUnit": "人",
       "expectedConfigHash": "16905be2fda40655"
-    },
-    {
-      "metricKey": "turnover-rate",
-      "themeKey": "labor-mobility",
-      "componentKey": "labor-mobility-turnover-vs-jobchange",
-      "componentType": "line-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "fa3d6b6af8b4d5a1"
     },
     {
       "metricKey": "vacant-housing-excluding-rental-sale-secondary",

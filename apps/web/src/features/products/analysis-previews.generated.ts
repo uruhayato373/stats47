@@ -413,10 +413,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "labor-mobility",
-            "sectionKey": "regional-commute-and-daytime-population",
+            "sectionKey": "work-style",
             "title": "人材流動性・雇用環境",
-            "sectionTitle": "職住近接や他市区町村への通勤など就業者の移動実態はどうなっているか",
-            "href": "/themes/labor-mobility#theme-section-regional-commute-and-daytime-population"
+            "sectionTitle": "住んでいる市区町村の外へどれだけ通勤しているか",
+            "href": "/themes/labor-mobility#theme-section-work-style"
           }
         ],
         "figures": [
@@ -435,10 +435,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "labor-mobility",
-            "sectionKey": "regional-commute-and-daytime-population",
+            "sectionKey": "work-style",
             "title": "人材流動性・雇用環境",
-            "sectionTitle": "職住近接や他市区町村への通勤など就業者の移動実態はどうなっているか",
-            "href": "/themes/labor-mobility#theme-section-regional-commute-and-daytime-population"
+            "sectionTitle": "住んでいる市区町村の外へどれだけ通勤しているか",
+            "href": "/themes/labor-mobility#theme-section-work-style"
           }
         ],
         "figures": [
@@ -1805,10 +1805,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "labor-mobility",
-            "sectionKey": "regional-commute-and-daytime-population",
+            "sectionKey": "work-style",
             "title": "人材流動性・雇用環境",
-            "sectionTitle": "職住近接や他市区町村への通勤など就業者の移動実態はどうなっているか",
-            "href": "/themes/labor-mobility#theme-section-regional-commute-and-daytime-population"
+            "sectionTitle": "住んでいる市区町村の外へどれだけ通勤しているか",
+            "href": "/themes/labor-mobility#theme-section-work-style"
           }
         ],
         "figures": [
