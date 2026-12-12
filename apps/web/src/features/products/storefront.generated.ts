@@ -221,10 +221,10 @@ export const STOREFRONT_PRODUCTS = [
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "birth-aging",
+            "sectionKey": "aging",
             "title": "少子高齢化",
-            "sectionTitle": "出生と高齢化の現在地",
-            "href": "/themes/aging-society#theme-section-birth-aging"
+            "sectionTitle": "高齢化はどこまで進んでいるか",
+            "href": "/themes/aging-society#theme-section-aging"
           }
         ],
         "figures": [

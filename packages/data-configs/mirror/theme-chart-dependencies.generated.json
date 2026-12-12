@@ -1,17 +1,9 @@
 {
   "generatedFrom": "collectThemeDataDependenciesWithProvenance(THEME_CATALOGS)",
-  "totalMetricRefs": 251,
-  "distinctMetricRefs": 235,
+  "totalMetricRefs": 247,
+  "distinctMetricRefs": 231,
   "minTrendYears": 5,
   "trendCharts": [
-    {
-      "themeKey": "aging-society",
-      "componentKey": "theme-late-elderly-medical-expense-trend",
-      "title": "後期高齢者医療費（被保険者1人当たり）の推移",
-      "metricKeys": [
-        "late-elderly-medical-expense-per-insured"
-      ]
-    },
     {
       "themeKey": "consumer-prices",
       "componentKey": "theme-cpi-heatmap",
@@ -1000,14 +992,6 @@
       "expectedConfigHash": "c70ba9d36e19c3e6"
     },
     {
-      "metricKey": "late-elderly-medical-expense-per-insured",
-      "themeKey": "aging-society",
-      "componentKey": "theme-late-elderly-medical-expense-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "円",
-      "expectedConfigHash": "d1e3c98f535171a4"
-    },
-    {
       "metricKey": "lowest-temperature",
       "themeKey": "climate",
       "componentKey": "theme-climate-temperature-extremes",
@@ -1710,30 +1694,6 @@
       "componentType": "donut-chart",
       "expectedUnit": "件",
       "expectedConfigHash": "89fd89dea0cace2d"
-    },
-    {
-      "metricKey": "theme-age-composition-elderly-population",
-      "themeKey": "aging-society",
-      "componentKey": "theme-age-composition",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "baa3543adfba7c85"
-    },
-    {
-      "metricKey": "theme-age-composition-production-age-population",
-      "themeKey": "aging-society",
-      "componentKey": "theme-age-composition",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "ad8849c3c5210e98"
-    },
-    {
-      "metricKey": "theme-age-composition-young-population",
-      "themeKey": "aging-society",
-      "componentKey": "theme-age-composition",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "3b9e6ca0f5ce1d8b"
     },
     {
       "metricKey": "theme-fire-injured-count",

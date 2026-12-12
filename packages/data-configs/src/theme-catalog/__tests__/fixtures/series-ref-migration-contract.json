@@ -1,19 +1,5 @@
 [
   {
-    "themeKey": "aging-society",
-    "componentKey": "theme-late-elderly-medical-expense-trend",
-    "componentType": "line-chart",
-    "rawRequestKeys": [
-      "0000010210?cdCat01=#J05208"
-    ],
-    "metricKeys": [
-      "late-elderly-medical-expense-per-insured"
-    ],
-    "units": [
-      "円"
-    ]
-  },
-  {
     "themeKey": "education-culture",
     "componentKey": "theme-edu-higher-education-trend",
     "componentType": "line-chart",

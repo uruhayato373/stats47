@@ -56,6 +56,7 @@ import {
 } from '../src/theme-catalog/registered-series-ref';
 import { collectColorFieldViolations } from '../src/theme-catalog/chart-color-role';
 import { metricYearCount } from '../src/theme-catalog/selection-viewpoints';
+import { checkThemePageContract, formatPageContractFinding } from '../src/theme-catalog/page-contract';
 import { MIN_TREND_YEARS } from '../src/display-semantics';
 import { isGenericChartDescription } from '../src/theme-catalog/transform';
 
@@ -810,6 +811,8 @@ export function runCatalogValidation(): CatalogValidationResult {
 
     // metricGroups (指標カードの編成)。省略時は UI が「非 context を 1 グループ」に倒すので検査不要。
     validateMetricGroups(c, metricKeys, errors, warns);
+    // ページの契約 (章・カード・図・タイルの数の上限)。今の超過は warning baseline で止め、減る方向だけを許す (2026-12-12)
+    warns.push(...checkThemePageContract(c).map(formatPageContractFinding));
     validateEvidenceTopics(c, themeKeys, errors, warns);
     validateHarmRelevance(c, errors);
     validateAdoptionCriteria(c, errors, warns);

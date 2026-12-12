@@ -254,10 +254,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "elderly-households",
+            "sectionKey": "living-alone",
             "title": "少子高齢化",
-            "sectionTitle": "高齢者はどの世帯で暮らすか",
-            "href": "/themes/aging-society#theme-section-elderly-households"
+            "sectionTitle": "高齢者の一人暮らしはどれくらいいるか",
+            "href": "/themes/aging-society#theme-section-living-alone"
           }
         ],
         "figures": [
@@ -276,10 +276,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "elderly-households",
+            "sectionKey": "living-alone",
             "title": "少子高齢化",
-            "sectionTitle": "高齢者はどの世帯で暮らすか",
-            "href": "/themes/aging-society#theme-section-elderly-households"
+            "sectionTitle": "高齢者の一人暮らしはどれくらいいるか",
+            "href": "/themes/aging-society#theme-section-living-alone"
           }
         ],
         "figures": [
@@ -298,10 +298,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "elderly-households",
+            "sectionKey": "living-alone",
             "title": "少子高齢化",
-            "sectionTitle": "高齢者はどの世帯で暮らすか",
-            "href": "/themes/aging-society#theme-section-elderly-households"
+            "sectionTitle": "高齢者の一人暮らしはどれくらいいるか",
+            "href": "/themes/aging-society#theme-section-living-alone"
           }
         ],
         "figures": [
@@ -948,10 +948,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "birth-aging",
+            "sectionKey": "aging",
             "title": "少子高齢化",
-            "sectionTitle": "出生と高齢化の現在地",
-            "href": "/themes/aging-society#theme-section-birth-aging"
+            "sectionTitle": "高齢化はどこまで進んでいるか",
+            "href": "/themes/aging-society#theme-section-aging"
           }
         ],
         "figures": [
@@ -970,10 +970,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "birth-aging",
+            "sectionKey": "aging",
             "title": "少子高齢化",
-            "sectionTitle": "出生と高齢化の現在地",
-            "href": "/themes/aging-society#theme-section-birth-aging"
+            "sectionTitle": "高齢化はどこまで進んでいるか",
+            "href": "/themes/aging-society#theme-section-aging"
           }
         ],
         "figures": [
@@ -1698,10 +1698,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "elderly-households",
+            "sectionKey": "living-alone",
             "title": "少子高齢化",
-            "sectionTitle": "高齢者はどの世帯で暮らすか",
-            "href": "/themes/aging-society#theme-section-elderly-households"
+            "sectionTitle": "高齢者の一人暮らしはどれくらいいるか",
+            "href": "/themes/aging-society#theme-section-living-alone"
           }
         ],
         "figures": [
@@ -1720,10 +1720,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "elderly-households",
+            "sectionKey": "living-alone",
             "title": "少子高齢化",
-            "sectionTitle": "高齢者はどの世帯で暮らすか",
-            "href": "/themes/aging-society#theme-section-elderly-households"
+            "sectionTitle": "高齢者の一人暮らしはどれくらいいるか",
+            "href": "/themes/aging-society#theme-section-living-alone"
           }
         ],
         "figures": [

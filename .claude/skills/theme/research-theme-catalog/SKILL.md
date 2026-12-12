@@ -145,6 +145,20 @@ npx tsx .claude/scripts/themes/dashboard-design/apply-design.ts --write <theme> 
 npm run generate:catalog --workspace=@stats47/data-configs && npm run validate:catalog --workspace=@stats47/data-configs
 ```
 
+### 上限と第 2 の案 (2026-12-12)
+
+- **上限はページの契約** `data/themes/viewpoints/page-contract.json` (章・1 章のカード・図・数値タイルの数、ページの高さ)。
+  `ask-notebooklm.mjs` はこの上限と、公式ダッシュボード研究 (`data/themes/research/public-dashboards.json`) のうち
+  そのテーマに紐づく問いと見せ方を指示文に入れる。上限を超えた案は `validate:catalog` の `[page-*]` 警告で分かる
+  (今の超過件数は warning baseline で止めてあり、増やすと落ちる)。
+- **Codex に独立した案を出させる。** NotebookLM の案は白書 1 冊の論点に寄るので、同じ材料 (指標の一覧・契約・
+  ダッシュボードの問い) を `mcp__codex__codex` (`sandbox: read-only` / `approval-policy: never`。`.claude/rules/codex-mcp.md`)
+  に渡し、NotebookLM の案を見せずに同じ行形式 (`CHAPTER|…` / `BLOCK|…` / `DROP|…`) で章立てを出させる。
+  2 つの案で問いが一致した章は採り、片方にしかない章は検索の需要 (Stage 1c) で採否を決める。どちらの案も
+  そのまま書かず、`apply-design.ts` の機械の検査を通す。
+- **描画を採点する。** カタログを書いたら localhost で `theme-critic` に採点させる (入力の作り方は `.claude/agents/theme-critic.md`)。
+  BLOCK が残る間は公開しない。
+
 ## 完了後の引き継ぎ (このスキルの外)
 
 ```
@@ -169,6 +183,8 @@ npm run generate:catalog --workspace=@stats47/data-configs && npm run validate:c
 | Stage 2 実在検証 | theme-researcher が inline tool で確認 |
 | 統合・提案文書化 (theme-researcher 本体) | sonnet |
 | 提案採否・カタログ設計 | メインセッション (上位モデル) |
+| 第 2 の章立ての案 | Codex MCP (Claude の外・read-only) |
+| 描画の採点 | `theme-critic` (opus / high・read-only) |
 
 ## 関連
 
