@@ -9,6 +9,8 @@ interface AreaThemeCommentarySectionProps {
   areaName: string;
   themeTitle: string;
   content: AreaThemeCommentary;
+  /** false のとき FAQ を出さない (テーマのページは順位の Q&A とまとめた 1 つの FAQ を自分で出す。2026-12-12) */
+  showFaq?: boolean;
 }
 
 /**
@@ -17,7 +19,7 @@ interface AreaThemeCommentarySectionProps {
  * ページの順位の Q&A とまとめて ThemePageLayout が 1 つだけ出す (同じページに FAQPage を 2 つ置かない)。
  * 数字の直後の全角の単位は表と同じ半角へ表示時にそろえる (配信した文は書き換えない)。
  */
-export function AreaThemeCommentarySection({ areaName, themeTitle, content }: AreaThemeCommentarySectionProps) {
+export function AreaThemeCommentarySection({ areaName, themeTitle, content, showFaq = true }: AreaThemeCommentarySectionProps) {
   return (
     <div className="mt-8 space-y-4">
       <ContentDisclosure
@@ -28,7 +30,7 @@ export function AreaThemeCommentarySection({ areaName, themeTitle, content }: Ar
       >
         <p>{normalizeUnitsInText(content.summary)}</p>
       </ContentDisclosure>
-      <FaqSection title="よくある質問" items={content.faq} />
+      {showFaq && <FaqSection title="よくある質問" items={content.faq} />}
     </div>
   );
 }

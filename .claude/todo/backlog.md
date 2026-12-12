@@ -2006,6 +2006,7 @@ updated: 2026-11-01
 - **2026-11-30 の棚卸し**: 次の 1 段: 移動の道具の fixture の書き換えの修正
 
 - **packages/ops の themes の型 (2026-11-21・SCRIPTS-TO-PACKAGES-02 から)**: `packages/ops/tsconfig.checkjs.json` に `src/themes/**/*.mjs` を足すと型エラー 76 件。JSDoc で直して範囲に入れる。`ingest-bridge-inspection-age.mjs:33`・`ingest-shelter-applicability.mjs:38` の ROOT を `process.cwd()` からファイルの位置へ直す。
+- **Node 26 で Cookie の同意の帯のテストが落ちる (2026-12-12 観測)**: この Mac の Node は v26.14.0 (リポジトリの指定は `.nvmrc` 22)。`cd apps/web && npx vitest run src/components/layout/__tests__/cookie-consent-banner.test.tsx` が「同意すると帯が消え…」で `TypeError: Cannot read properties of undefined (reading 'setItem')` を出して落ちる。[仮説] Node 26 の組み込みの `localStorage` が jsdom のものを覆う。検証: Node 22 で同じコマンドが通るかを見る。通れば vitest の環境で `localStorage` を jsdom のものに固定するか、手元の Node を 22 にそろえる。
 - **移動の道具の穴 (2026-11-21)**: `npm run claude:scripts:move` は、テストの中の fixture の文字列 (`'../../../../packages/x'` のように、移した先で実在するパスに偶然当たるもの) を相対 import と取り違えて書き換え、一覧にも出さない。テストの中の文字列リテラルを対象から外すか、書き換えた行を一覧に出す。
 - **済み (2026-11-14・fe3988b31)**: 項目 1〜7 は修正し、直す前に落ちて直した後に通るテストで固定した。 (参照: 64f91ead9)
 - **済み (2026-12-03)**: geo.analyses の contentId の台帳 ref (business-plan.content-opportunities) は台帳ごと廃止した。contentId の整合は packages/data-configs/src/geo/validate.ts の validateGeoContentIds が見る。
@@ -2872,6 +2873,15 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **見せ方 (chart-component-builder / sns-renderer)**: サンキー図で選んだ流れだけ色を付ける (2116406769224445981)・交通量を線の太さで描く鉄道地図 (2116319481853309068)・鉄道網の年次の変遷 (1283386187240009728)・鉄道・高速・空港の整備史の年次アニメ (2076861742135775368)。
 - **道具・手法 (開発)**: Anthropic の Frontend Design スキル (2116337353904288234)・無料の SEO 監査ツール SEOnaut (2112735477023605138)・Claude Code のセキュリティプラグイン (2059771642172350485)・Claude Code の設定を見直して費用を下げる手順 (2059816987086533030)。
 - **完了条件**: 各行が担当の台帳 (企画・データ源・部品) に入るか、採らないと決めて台帳の行を `reference` に直す。毎週の新しい adopt はこのカードに 1 行足す。
+
+### [THEME-REDESIGN-FOLLOWUP-01] テーマのページの作り直し (少子高齢化の見本) で残したことと、見本の承認後の段 2〜4
+タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-12-12]
+
+- **前提**: 計画は「先に 1 テーマを作り切り、基準をそこから取り出す」。少子高齢化 (`data/themes/catalogs/aging-society.json`) を 7 章から 4 章にし、共通部品 (タイルの期間・順位の並べ方・ピラミッドの目盛り・固定の章の帯・FAQ の 1 本化) を直した。東京都のページは 1280px で高さ 7,910→5,674px、h2 14→9。develop にあり本番には出していない。
+- **次 (オーナーの承認の後)**: ① 見本の数値から「ページの契約」(章の数・1 章の図とタイルの数・高さの目安) を `data/themes/viewpoints/` に書く ② `validate-theme-catalog.ts` に章とグループの数の警告 (減る方向だけ許す) と `measure-theme-weight.mjs` に高さの判定を足す ③ 読者の目で描画を採点する `theme-critic` (read-only) を作り、テーマ担当 5 体の frontmatter に effort を明記する (theme-designer の opus 化は `npm run model-usage:canary` で比べてから) ④ GSC の表示回数の多い順に週 3〜5 テーマずつ広げる (家計と食の支出 17 章・医療 13 章は先に分割を決める)。
+- **関連の深い指標の自明な組**: 本番の少子高齢化の 8 行のうち「15〜64歳人口割合 × 老年人口指数 (-0.95)」「15歳未満人口割合 × 年少人口指数 (+0.90)」は定義で決まる関係で、読者に新しいことを言わない。相関の生成 (`app/correlation/by-theme/<theme>.json` を作る workflow) で、分母・分子を共有する組を外す。完了条件: 少子高齢化の一覧からこの 2 行が消え、外した組の数を生成の出力に出す。
+- **NotebookLM が使えない**: この Mac に `notebooklm` の CLI (`~/bin/notebooklm`・`~/.notebooklm-venv`) が無く、週次の notebooklm-seo は 2026-12-05・12-12 とも 10/10 が失敗。見本の調査は白書の公式ページの取得と Codex で代えた。CLI を入れ直し、ログインはオーナーが行う。完了条件: `ask-notebooklm.mjs` がテーマのノートに 1 問を聞いて答えを返す。
+- **撮影の道具の誤り**: `capture-theme-page.mjs` は (a) `view: "tiles"` のグループの題をカードの見出しとして探して見つからず落ちる (tiles は題を描かない) (b) dev サーバーでは数値の取得の前に見出しを読み、切り替えのカードの題を取りこぼす。(a) は tiles を期待から外し、(b) は章の中のカードの描画を待つ。完了条件: 少子高齢化の作り直し後の dev で 5 幅とも exit 0。
 
 ## 🟢 低 — 再開条件を満たしたら着手する
 

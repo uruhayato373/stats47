@@ -28,7 +28,7 @@ export const AGING_SOCIETY_SET: IndicatorSet = {
     {
       "rankingKey": "crude-birth-rate",
       "shortLabel": "粗出生率",
-      "role": "context"
+      "role": "secondary"
     },
     {
       "rankingKey": "crude-death-rate",
@@ -38,7 +38,7 @@ export const AGING_SOCIETY_SET: IndicatorSet = {
     {
       "rankingKey": "average-age-of-first-marriage-wife",
       "shortLabel": "初婚年齢(妻)",
-      "role": "context"
+      "role": "secondary"
     },
     {
       "rankingKey": "population-growth-rate",
@@ -93,12 +93,12 @@ export const AGING_SOCIETY_SET: IndicatorSet = {
     {
       "rankingKey": "total-population",
       "shortLabel": "総人口",
-      "role": "context"
+      "role": "secondary"
     },
     {
       "rankingKey": "single-person-household-old-population-ratio",
       "shortLabel": "高齢単独世帯（一般世帯に対して）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "elderly-living-alone-rate",
@@ -113,27 +113,22 @@ export const AGING_SOCIETY_SET: IndicatorSet = {
     {
       "rankingKey": "young-population-index",
       "shortLabel": "年少人口指数（15～64歳人口100人当たり）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "old-population-index",
       "shortLabel": "老年人口指数（15～64歳人口100人当たり）",
-      "role": "secondary"
-    },
-    {
-      "rankingKey": "nursing-home-capacity-per-1000-65plus",
-      "shortLabel": "老人ホーム定員（65歳以上千人当たり）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "elderly-workers-ratio",
       "shortLabel": "高齢就業者割合",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "mothers-age-at-first-birth",
       "shortLabel": "第1子出生時の母の平均年齢",
-      "role": "context"
+      "role": "secondary"
     }
   ],
   "keywords": [
