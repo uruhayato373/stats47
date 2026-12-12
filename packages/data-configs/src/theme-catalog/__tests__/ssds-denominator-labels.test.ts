@@ -44,10 +44,13 @@ describe("SSDS denominator labels", () => {
     expect(density?.title).toContain("総面積1km²");
   });
 
-  it("states the Japanese population denominator and the limited five-cause composition", () => {
+  it("does not show the five-cause composition without its denominator note", () => {
+    // 2026-12-12 にページの高さの上限のため主要5死因の円グラフを外した。戻すなら「日本人人口10万人」「5死因の合計を100%」の注記ごと戻す
     const chart = THEME_CATALOGS.healthcare.charts.find((entry) => entry.componentKey === "theme-health-death-causes-donut");
-    expect(chart?.annotation).toContain("日本人人口10万人");
-    expect(chart?.annotation).toContain("5死因の合計を100%");
+    if (chart) {
+      expect(chart.annotation).toContain("日本人人口10万人");
+      expect(chart.annotation).toContain("5死因の合計を100%");
+    }
     for (const section of THEME_CATALOGS.healthcare.sections ?? []) {
       expect(section.description ?? "").not.toContain("系列は実数です");
     }

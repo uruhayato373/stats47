@@ -43,7 +43,7 @@
     {
       "rankingKey": "general-hospital-count-per-100k",
       "shortLabel": "一般病院数（人口10万人当たり）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和4年医療施設調査・病院報告の概況（千葉県健康福祉部健康福祉指導課、令和4年）",
         "sourceUrl": "https://www.pref.chiba.lg.jp/kenshidou/toukeidata/kakushukousei/r04-shisetsu.html",
@@ -88,7 +88,7 @@
     {
       "rankingKey": "national-medical-expense-per-person",
       "shortLabel": "1人当たり国民医療費",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "医療費の地域差分析（厚生労働省保険局）",
         "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/database/iryomap/index.html",
@@ -105,7 +105,7 @@
     {
       "rankingKey": "general-hospital-avg-length-of-stay",
       "shortLabel": "一般病院の平均在院日数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和4年医療施設調査・病院報告の概況（千葉県健康福祉部健康福祉指導課、令和4年）",
         "sourceUrl": "https://www.pref.chiba.lg.jp/kenshidou/toukeidata/kakushukousei/r04-shisetsu.html",
@@ -123,7 +123,7 @@
     {
       "rankingKey": "general-hospital-bed-occupancy-rate",
       "shortLabel": "病床利用率",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "社会・人口統計体系 都道府県データ「社会生活統計指標」I 健康・医療（総務省統計局）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010209",
@@ -139,7 +139,7 @@
     {
       "rankingKey": "deaths-lifestyle-diseases-per-100k",
       "shortLabel": "生活習慣病死亡（日本人人口10万人当たり）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "社会・人口統計体系 都道府県データ「社会生活統計指標」I 健康・医療（総務省統計局）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010209",
@@ -221,7 +221,7 @@
     {
       "rankingKey": "treatment-rate-mood-disorder-outpatient",
       "shortLabel": "気分障害の外来受療率（人口10万人当たり）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和5年患者調査 全国編Z5-2 第5-2表「受療率（人口10万対）の年次推移，入院－外来×傷病分類別」（厚生労働省）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004025892",
@@ -328,7 +328,7 @@
     {
       "rankingKey": "medical-physicians-under-40",
       "shortLabel": "40歳未満の医療施設従事医師数（2024年末）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和6(2024)年医師・歯科医師・薬剤師統計の概況 全体概況「1 医師」年齢階級別医師数（厚生労働省）",
         "sourceUrl": "https://www.mhlw.go.jp/toukei/saikin/hw/ishi/24/dl/R06_1gaikyo.pdf",
@@ -346,7 +346,7 @@
     {
       "rankingKey": "medical-physicians-age-40-59",
       "shortLabel": "40〜59歳の医療施設従事医師数（2024年末）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和6(2024)年医師・歯科医師・薬剤師統計の概況 全体概況「1 医師」年齢階級別医師数（厚生労働省）",
         "sourceUrl": "https://www.mhlw.go.jp/toukei/saikin/hw/ishi/24/dl/R06_1gaikyo.pdf",
@@ -364,7 +364,7 @@
     {
       "rankingKey": "medical-physicians-age-60-plus",
       "shortLabel": "60歳以上の医療施設従事医師数（2024年末）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・既存テーマ拡充",
         "surveyedAt": "2026-09-09",
@@ -410,7 +410,7 @@
     {
       "rankingKey": "medical-physicians-emergency-medicine",
       "shortLabel": "救急科の医師数（2024年末）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・既存テーマ拡充",
         "surveyedAt": "2026-09-09",
@@ -561,7 +561,7 @@
     {
       "rankingKey": "general-perinatal-center-count",
       "shortLabel": "総合周産期母子医療センター（2026年）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "東京都保健医療局「周産期医療とは」（周産期医療体制の解説ページ）",
         "sourceUrl": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/kyuukyuu/syusankiiryo/syusankiiryotoha",
@@ -578,7 +578,7 @@
     {
       "rankingKey": "regional-perinatal-center-count",
       "shortLabel": "地域周産期母子医療センター（2026年）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "東京都保健医療局「周産期医療とは」（周産期医療体制の解説ページ）",
         "sourceUrl": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/kyuukyuu/syusankiiryo/syusankiiryotoha",
@@ -677,7 +677,7 @@
     {
       "rankingKey": "new-cancer-incidence-count",
       "shortLabel": "がんの新規罹患数（2023年）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "「2023年全国がん登録罹患数・率報告」の結果について（厚生労働省）",
         "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_68548.html",
@@ -695,7 +695,7 @@
     {
       "rankingKey": "k6-score10plus-rate-12plus",
       "shortLabel": "K6が10点以上の割合（12歳以上・不詳除外）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "国民生活基礎調査 健康02「世帯人員（12歳以上），悩みやストレスの有－悩みやストレスの原因（複数回答）－無・こころの状態（点数階級）・性別」（厚生労働省）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0002040959",
@@ -713,7 +713,7 @@
     {
       "rankingKey": "municipal-mental-health-consultation-extended-persons",
       "shortLabel": "市区町村の精神保健福祉相談延人員",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "地域保健・健康増進事業報告 統計表「市区町村が実施した精神保健福祉相談等の被支援実人員－延人員，都道府県－指定都市・特別区－中核市－その他政令市、相談等の種類別」（厚生労働省）",
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040423490",
@@ -788,256 +788,7 @@
       "role": "context"
     }
   ],
-  "charts": [
-    {
-      "componentKey": "theme-health-supply-trend",
-      "componentType": "line-chart",
-      "title": "医療施設の医師数の推移（人口10万人当たり）",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "physicians-in-medical-facilities-per-100k",
-            "label": "医師数（人口10万人当たり）",
-            "colorRole": "series-1"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "physicians-in-medical-facilities-per-100k"
-      ],
-      "sourceName": "社会・人口統計体系",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "dataSource": "ranking",
-      "sortOrder": 10,
-      "annotation": "医師・看護師・准看護師・一般病院を人口10万人当たりで比較します。医療人材は医療施設の従事者が対象です。",
-      "section": "supply"
-    },
-    {
-      "componentKey": "theme-health-supply-trend-hospitals",
-      "componentType": "line-chart",
-      "title": "一般病院数の推移（人口10万人当たり）",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "general-hospital-count-per-100k",
-            "label": "一般病院数（人口10万人当たり）",
-            "colorRole": "series-1"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "general-hospital-count-per-100k"
-      ],
-      "sourceName": "社会・人口統計体系",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "dataSource": "ranking",
-      "sortOrder": 20,
-      "annotation": "総人口10万人当たりの一般病院数です。施設の規模や診療機能の違いは含まれません。",
-      "section": "supply"
-    },
-    {
-      "componentKey": "theme-health-expense-trend",
-      "componentType": "line-chart",
-      "title": "1人当たり医療費の比較",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "national-medical-expense-per-person",
-            "label": "1人当たり国民医療費"
-          }
-        ],
-        "labels": [
-          "1人当たり国民医療費"
-        ],
-        "seriesColors": [
-          "danger"
-        ]
-      },
-      "relatedRankingKeys": [
-        "national-medical-expense-per-person"
-      ],
-      "sourceName": "社会・人口統計体系",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "medical-expense",
-      "sortOrder": 30
-    },
-    {
-      "componentKey": "theme-health-death-causes-donut",
-      "componentType": "donut-chart",
-      "title": "主要5死因内の構成",
-      "componentProps": {
-        "topN": 5,
-        "seriesRefs": [
-          {
-            "metricKey": "deaths-malignant-neoplasms-per-100k",
-            "label": "悪性新生物死亡（日本人人口10万人当たり）",
-            "colorRole": "danger"
-          },
-          {
-            "metricKey": "deaths-heart-disease-excl-hypertensive-per-100k",
-            "label": "心疾患（高血圧性を除く）死亡（日本人人口10万人当たり）",
-            "colorRole": "population"
-          },
-          {
-            "metricKey": "deaths-cerebrovascular-disease-per-100k",
-            "label": "脳血管疾患死亡（日本人人口10万人当たり）",
-            "colorRole": "count"
-          },
-          {
-            "metricKey": "deaths-diabetes-per-100k",
-            "label": "糖尿病死亡（日本人人口10万人当たり）",
-            "colorRole": "improve"
-          },
-          {
-            "metricKey": "deaths-hypertensive-diseases-per-100k",
-            "label": "高血圧性疾患死亡（日本人人口10万人当たり）",
-            "colorRole": "special"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "deaths-malignant-neoplasms-per-100k",
-        "deaths-heart-disease-excl-hypertensive-per-100k",
-        "deaths-cerebrovascular-disease-per-100k",
-        "deaths-diabetes-per-100k",
-        "deaths-hypertensive-diseases-per-100k"
-      ],
-      "sourceName": "総務省統計局 社会・人口統計体系",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "causes-of-death",
-      "sortOrder": 60,
-      "annotation": "日本人人口10万人当たりの死亡率を使い、同じ地域・年の5死因の合計を100%として示します。各数値は死亡者の実人数ではありません。全死因の構成比や年齢調整死亡率ではありません。"
-    },
-    {
-      "componentKey": "healthcare-medical-system-and-resources-composition-1",
-      "componentType": "composition-chart",
-      "title": "年齢階層別の医療施設従事医師数内訳（構成比）",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "medical-physicians-under-40",
-            "label": "40歳未満の医療施設従事医師数（2024年末）",
-            "colorRole": "series-1"
-          },
-          {
-            "metricKey": "medical-physicians-age-40-59",
-            "label": "40〜59歳の医療施設従事医師数（2024年末）",
-            "colorRole": "series-2"
-          },
-          {
-            "metricKey": "medical-physicians-age-60-plus",
-            "label": "60歳以上の医療施設従事医師数（2024年末）",
-            "colorRole": "series-3"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "medical-physicians-under-40",
-        "medical-physicians-age-40-59",
-        "medical-physicians-age-60-plus"
-      ],
-      "sourceName": "厚生労働省「令和6年医師・歯科医師・薬剤師統計」",
-      "sourceLink": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040383757&fileKind=1",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "medical-system-and-resources",
-      "sortOrder": 100
-    },
-    {
-      "componentKey": "healthcare-emergency-medical-care-composition-3",
-      "componentType": "composition-chart",
-      "title": "傷病程度別の救急搬送人員内訳（構成比）",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "ambulance-transported-deaths",
-            "label": "救急搬送人員（初診時死亡）",
-            "colorRole": "series-1"
-          },
-          {
-            "metricKey": "ambulance-transported-severe",
-            "label": "救急搬送人員（重症）",
-            "colorRole": "series-2"
-          },
-          {
-            "metricKey": "ambulance-transported-moderate",
-            "label": "救急搬送人員（中等症）",
-            "colorRole": "series-3"
-          },
-          {
-            "metricKey": "ambulance-transported-mild",
-            "label": "救急搬送人員（軽症）",
-            "colorRole": "series-4"
-          },
-          {
-            "metricKey": "ambulance-transported-other",
-            "label": "救急搬送人員（その他）",
-            "colorRole": "series-5"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "ambulance-transported-deaths",
-        "ambulance-transported-severe",
-        "ambulance-transported-moderate",
-        "ambulance-transported-mild",
-        "ambulance-transported-other"
-      ],
-      "sourceName": "消防庁「救急・救助の現況」",
-      "sourceLink": "https://www.fdma.go.jp/publication/rescue/items/kkkg_r07_01_kyukyu.pdf",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "emergency-medical-care",
-      "sortOrder": 101
-    },
-    {
-      "componentKey": "md-healthcare-discussion",
-      "componentType": "markdown-section",
-      "title": "数値を比較するときの注意",
-      "componentProps": {
-        "markdown": "医師・看護師・准看護師・一般病院を人口10万人当たりで比較します。医療人材は医療施設の従事者が対象です。\n\n人口10万人当たり病床数、病床利用率、在院日数は別の側面です。値の大小だけで医療の質は判断できません。\n\n1人当たりの医療費は年齢構成や受療状況の影響を受けます。"
-      },
-      "sourceName": "厚生労働白書 (令和7年版) / 地方財政白書 (令和8年版) / 経済財政白書 (令和7年版) / 地域医療構想・病床機能報告 (厚生労働省) / 医師の働き方改革 (厚生労働省)",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "reading",
-      "sortOrder": 40
-    },
-    {
-      "componentKey": "md-healthcare-faq",
-      "componentType": "markdown-section",
-      "title": "よくある質問",
-      "componentProps": {
-        "displayMode": "faq",
-        "markdown": "### Q1: 医療人材と施設を見るときの注意は？\n\n医師・看護師・准看護師・一般病院を人口10万人当たりで比較します。医療人材は医療施設の従事者が対象です。\n\n### Q2: このテーマの数値を比較するときの注意は？\n\n供給・利用・費用・健康結果を分けて読み、単一指標から医療の良し悪しを決めないようにします。"
-      },
-      "sourceName": "厚生労働白書 (令和7年版) / 地域医療構想 (厚生労働省) / 医師の働き方改革 (厚生労働省) / 健康日本21(第三次) (厚生労働省)",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "reading",
-      "sortOrder": 50
-    }
-  ],
+  "charts": [],
   "evidenceTopics": [
     {
       "key": "physician-distribution",
@@ -1052,9 +803,6 @@
         "physicians-in-medical-facilities-per-100k",
         "nurses-in-medical-facilities-per-100k",
         "general-hospital-count-per-100k"
-      ],
-      "relatedChartKeys": [
-        "theme-health-supply-trend"
       ]
     },
     {
@@ -1088,61 +836,7 @@
       "title": "医療人材と施設",
       "description": "医師・看護師・准看護師・一般病院を人口10万人当たりで比較します。医療人材は医療施設の従事者が対象です。",
       "metricGroupKeys": [
-        "supply-1",
-        "supply-2"
-      ],
-      "chartKeys": [
-        "theme-health-supply-trend",
-        "theme-health-supply-trend-hospitals"
-      ]
-    },
-    {
-      "key": "hospital-use",
-      "title": "入院の供給と利用",
-      "description": "人口10万人当たり病床数、病床利用率、平均在院日数は別の側面です。値の大小だけで医療の質は判断できません。",
-      "metricGroupKeys": [
-        "hospital-use-1",
-        "hospital-use-2",
-        "hospital-use-3"
-      ]
-    },
-    {
-      "key": "medical-expense",
-      "title": "医療費",
-      "description": "1人当たりの医療費は年齢構成や受療状況の影響を受けます。",
-      "metricGroupKeys": [
-        "medical-expense"
-      ],
-      "chartKeys": [
-        "theme-health-expense-trend"
-      ]
-    },
-    {
-      "key": "causes-of-death",
-      "title": "主要死因による死亡",
-      "description": "日本人人口10万人当たりの死亡率を使い、同じ地域・年の5死因の合計を100%として示します。各数値は死亡者の実人数ではありません。全死因の構成比や年齢調整死亡率ではありません。",
-      "metricGroupKeys": [],
-      "chartKeys": [
-        "theme-health-death-causes-donut"
-      ]
-    },
-    {
-      "key": "healthy-years",
-      "title": "健康に生活できる期間",
-      "description": "日常生活に制限のない期間の平均を男女別に確認します。推計値のため小さな県差を過度に読み取らないでください。",
-      "metricGroupKeys": [
-        "healthy-years"
-      ]
-    },
-    {
-      "key": "access",
-      "title": "地域の医療アクセス",
-      "description": "救急搬送時間は119番通報から医師への引継ぎまでの時間です。現場到着時間や地図の推定移動時間とは異なります。",
-      "metricGroupKeys": [
-        "access"
-      ],
-      "embeddedSectionKeys": [
-        "depopulation-medical"
+        "supply-1"
       ]
     },
     {
@@ -1151,22 +845,7 @@
       "concern": "長生きするだけでなく健康で元気に過ごせる期間が十分にあるかや重大な病気のリスクが心配です。",
       "metricGroupKeys": [
         "life-expectancy-and-health-1",
-        "life-expectancy-and-health-2",
-        "life-expectancy-and-health-3"
-      ]
-    },
-    {
-      "key": "medical-system-and-resources",
-      "title": "地域の病院数や医師・看護師などの医療提供体制は維持されているか",
-      "concern": "いざというときに近くで必要な医療を受けられる体制や病床が確保されているか不安です。",
-      "metricGroupKeys": [
-        "medical-system-and-resources-1"
-      ],
-      "chartKeys": [
-        "healthcare-medical-system-and-resources-composition-1"
-      ],
-      "embeddedSectionKeys": [
-        "medical-workforce"
+        "healthy-years"
       ]
     },
     {
@@ -1175,11 +854,7 @@
       "concern": "救急車の要請から病院収容までの時間や救急医療の受け入れ態勢が気になります。",
       "metricGroupKeys": [
         "emergency-medical-care-1",
-        "emergency-medical-care-2",
         "emergency-medical-care-3"
-      ],
-      "chartKeys": [
-        "healthcare-emergency-medical-care-composition-3"
       ]
     },
     {
@@ -1187,13 +862,9 @@
       "title": "妊娠・出産や子どもへの専門医療体制は地域で確保されているか",
       "concern": "身近な地域に分娩を扱う施設や小児科・産婦人科の医師が十分いるか心配です。",
       "metricGroupKeys": [
-        "perinatal-and-pediatric-care-1",
-        "perinatal-and-pediatric-care-2",
-        "perinatal-and-pediatric-care-3",
-        "perinatal-and-pediatric-care-4",
-        "perinatal-and-pediatric-care-5",
-        "perinatal-and-pediatric-care-6"
-      ]
+        "perinatal-and-pediatric-care-1"
+      ],
+      "description": "医師数は2024年末、分娩を扱う施設は2023年の値です。"
     },
     {
       "key": "home-care-and-nursing",
@@ -1201,115 +872,22 @@
       "concern": "住み慣れた自宅で医療や介護を受け続けられる基盤や介護人材が足りているか不安です。",
       "metricGroupKeys": [
         "home-care-and-nursing-1",
-        "home-care-and-nursing-2",
-        "home-care-and-nursing-3",
-        "home-care-and-nursing-4"
-      ]
-    },
-    {
-      "key": "mental-health-support",
-      "title": "心の健康やメンタルヘルスの相談・支援体制は機能しているか",
-      "concern": "ストレスや精神的な不調を感じた際に応じる相談窓口や医療環境があるか気になります。",
-      "metricGroupKeys": [
-        "mental-health-support-1",
-        "mental-health-support-2",
-        "mental-health-support-3"
-      ]
-    },
-    {
-      "key": "reading",
-      "title": "読み方",
-      "description": "供給・利用・費用・健康結果を分けて読み、単一指標から医療の良し悪しを決めないようにします。",
-      "metricGroupKeys": [],
-      "chartKeys": [
-        "md-healthcare-discussion",
-        "md-healthcare-faq"
+        "home-care-and-nursing-3"
       ]
     }
   ],
   "metricGroups": [
     {
       "key": "supply-1",
-      "title": "医師・看護師等（人口10万人当たり）",
+      "title": "医師・看護師と一般病院の病床（人口10万人当たり）",
       "rankingKeys": [
         "physicians-in-medical-facilities-per-100k",
-        "nurses-in-medical-facilities-per-100k"
-      ],
-      "defaultCheckedKeys": [
-        "physicians-in-medical-facilities-per-100k",
-        "nurses-in-medical-facilities-per-100k"
-      ]
-    },
-    {
-      "key": "supply-2",
-      "title": "一般病院数（人口10万人当たり）",
-      "rankingKeys": [
-        "general-hospital-count-per-100k"
-      ],
-      "defaultCheckedKeys": [
-        "general-hospital-count-per-100k"
-      ]
-    },
-    {
-      "key": "hospital-use-1",
-      "title": "一般病院病床数（人口10万人当たり）",
-      "rankingKeys": [
+        "nurses-in-medical-facilities-per-100k",
         "general-hospital-bed-count-per-100k"
       ],
       "defaultCheckedKeys": [
+        "physicians-in-medical-facilities-per-100k",
         "general-hospital-bed-count-per-100k"
-      ]
-    },
-    {
-      "key": "hospital-use-2",
-      "title": "病床利用率",
-      "rankingKeys": [
-        "general-hospital-bed-occupancy-rate"
-      ],
-      "defaultCheckedKeys": [
-        "general-hospital-bed-occupancy-rate"
-      ]
-    },
-    {
-      "key": "hospital-use-3",
-      "title": "一般病院の平均在院日数",
-      "rankingKeys": [
-        "general-hospital-avg-length-of-stay"
-      ],
-      "defaultCheckedKeys": [
-        "general-hospital-avg-length-of-stay"
-      ]
-    },
-    {
-      "key": "medical-expense",
-      "title": "1人当たり国民医療費",
-      "rankingKeys": [
-        "national-medical-expense-per-person"
-      ],
-      "defaultCheckedKeys": [
-        "national-medical-expense-per-person"
-      ]
-    },
-    {
-      "key": "healthy-years",
-      "title": "健康に生活できる期間",
-      "rankingKeys": [
-        "healthy-life-expectancy-male",
-        "healthy-life-expectancy-female"
-      ],
-      "defaultCheckedKeys": [
-        "healthy-life-expectancy-male",
-        "healthy-life-expectancy-female"
-      ]
-    },
-    {
-      "key": "access",
-      "title": "地域の医療アクセス",
-      "rankingKeys": [
-        "ambulance-hospital-arrival-time"
-      ],
-      "defaultCheckedKeys": [
-        "ambulance-hospital-arrival-time"
       ]
     },
     {
@@ -1326,56 +904,28 @@
       "view": "sex"
     },
     {
-      "key": "life-expectancy-and-health-2",
-      "title": "生活習慣病死亡（日本人人口10万人当たり）",
+      "key": "healthy-years",
+      "title": "健康に生活できる期間",
       "rankingKeys": [
-        "deaths-lifestyle-diseases-per-100k"
+        "healthy-life-expectancy-male",
+        "healthy-life-expectancy-female"
       ],
       "defaultCheckedKeys": [
-        "deaths-lifestyle-diseases-per-100k"
-      ]
-    },
-    {
-      "key": "life-expectancy-and-health-3",
-      "title": "がんの新規罹患数（2023年）",
-      "rankingKeys": [
-        "new-cancer-incidence-count"
-      ],
-      "defaultCheckedKeys": [
-        "new-cancer-incidence-count"
-      ]
-    },
-    {
-      "key": "medical-system-and-resources-1",
-      "title": "年齢階層別の医療施設従事医師数内訳",
-      "rankingKeys": [
-        "medical-physicians-under-40",
-        "medical-physicians-age-40-59",
-        "medical-physicians-age-60-plus"
-      ],
-      "defaultCheckedKeys": [
-        "medical-physicians-under-40"
+        "healthy-life-expectancy-male",
+        "healthy-life-expectancy-female"
       ],
       "view": "tiles"
     },
     {
       "key": "emergency-medical-care-1",
-      "title": "救急出動件数（人口千人当たり）",
+      "title": "救急出動の件数と病院収容までの時間",
       "rankingKeys": [
-        "annual-emergency-dispatches-per-1000"
+        "annual-emergency-dispatches-per-1000",
+        "ambulance-hospital-arrival-time"
       ],
       "defaultCheckedKeys": [
-        "annual-emergency-dispatches-per-1000"
-      ]
-    },
-    {
-      "key": "emergency-medical-care-2",
-      "title": "救急科の医師数（2024年末）",
-      "rankingKeys": [
-        "medical-physicians-emergency-medicine"
-      ],
-      "defaultCheckedKeys": [
-        "medical-physicians-emergency-medicine"
+        "annual-emergency-dispatches-per-1000",
+        "ambulance-hospital-arrival-time"
       ]
     },
     {
@@ -1395,132 +945,40 @@
     },
     {
       "key": "perinatal-and-pediatric-care-1",
-      "title": "小児科の医師数（2024年末）",
+      "title": "小児科・産婦人科の医師と分娩を扱う施設",
       "rankingKeys": [
-        "medical-physicians-pediatrics"
-      ],
-      "defaultCheckedKeys": [
-        "medical-physicians-pediatrics"
-      ]
-    },
-    {
-      "key": "perinatal-and-pediatric-care-2",
-      "title": "産婦人科系の医師数（2024年末）",
-      "rankingKeys": [
-        "medical-physicians-obstetrics-gynecology"
-      ],
-      "defaultCheckedKeys": [
-        "medical-physicians-obstetrics-gynecology"
-      ]
-    },
-    {
-      "key": "perinatal-and-pediatric-care-3",
-      "title": "分娩取扱病院数（2023年）",
-      "rankingKeys": [
-        "delivery-hospital-count"
-      ],
-      "defaultCheckedKeys": [
-        "delivery-hospital-count"
-      ]
-    },
-    {
-      "key": "perinatal-and-pediatric-care-4",
-      "title": "分娩取扱診療所数（2023年）",
-      "rankingKeys": [
+        "medical-physicians-pediatrics",
+        "medical-physicians-obstetrics-gynecology",
+        "delivery-hospital-count",
         "delivery-clinic-count"
       ],
       "defaultCheckedKeys": [
-        "delivery-clinic-count"
-      ]
-    },
-    {
-      "key": "perinatal-and-pediatric-care-5",
-      "title": "総合周産期母子医療センター（2026年）",
-      "rankingKeys": [
-        "general-perinatal-center-count"
+        "medical-physicians-pediatrics"
       ],
-      "defaultCheckedKeys": [
-        "general-perinatal-center-count"
-      ]
-    },
-    {
-      "key": "perinatal-and-pediatric-care-6",
-      "title": "地域周産期母子医療センター（2026年）",
-      "rankingKeys": [
-        "regional-perinatal-center-count"
-      ],
-      "defaultCheckedKeys": [
-        "regional-perinatal-center-count"
-      ]
+      "view": "tiles"
     },
     {
       "key": "home-care-and-nursing-1",
-      "title": "訪問診療実施件数（2023年9月）",
+      "title": "訪問診療と訪問看護の件数（2023年9月）",
       "rankingKeys": [
-        "home-medical-visit-cases"
-      ],
-      "defaultCheckedKeys": [
-        "home-medical-visit-cases"
-      ]
-    },
-    {
-      "key": "home-care-and-nursing-2",
-      "title": "訪問看護・指導実施件数（2023年9月）",
-      "rankingKeys": [
+        "home-medical-visit-cases",
         "home-nursing-visit-cases"
       ],
       "defaultCheckedKeys": [
-        "home-nursing-visit-cases"
-      ]
+        "home-medical-visit-cases"
+      ],
+      "view": "tiles"
     },
     {
       "key": "home-care-and-nursing-3",
-      "title": "訪問介護利用者数（1事業所当たり）",
+      "title": "訪問介護の利用者数と従事者の年収",
       "rankingKeys": [
-        "home-helper-users-per-office"
-      ],
-      "defaultCheckedKeys": [
-        "home-helper-users-per-office"
-      ]
-    },
-    {
-      "key": "home-care-and-nursing-4",
-      "title": "訪問介護従事者平均年収",
-      "rankingKeys": [
+        "home-helper-users-per-office",
         "home-care-worker-annual-income"
       ],
       "defaultCheckedKeys": [
+        "home-helper-users-per-office",
         "home-care-worker-annual-income"
-      ]
-    },
-    {
-      "key": "mental-health-support-1",
-      "title": "K6が10点以上の割合（12歳以上・不詳除外）",
-      "rankingKeys": [
-        "k6-score10plus-rate-12plus"
-      ],
-      "defaultCheckedKeys": [
-        "k6-score10plus-rate-12plus"
-      ]
-    },
-    {
-      "key": "mental-health-support-2",
-      "title": "気分障害の外来受療率（人口10万人当たり）",
-      "rankingKeys": [
-        "treatment-rate-mood-disorder-outpatient"
-      ],
-      "defaultCheckedKeys": [
-        "treatment-rate-mood-disorder-outpatient"
-      ]
-    },
-    {
-      "key": "mental-health-support-3",
-      "title": "市区町村の精神保健福祉相談延人員",
-      "rankingKeys": [
-        "municipal-mental-health-consultation-extended-persons"
-      ],
-      "defaultCheckedKeys": [
-        "municipal-mental-health-consultation-extended-persons"
       ]
     }
   ]

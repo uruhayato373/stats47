@@ -1,31 +1,5 @@
 [
   {
-    "themeKey": "healthcare",
-    "componentKey": "theme-health-death-causes-donut",
-    "componentType": "donut-chart",
-    "rawRequestKeys": [
-      "0000010209?cdCat01=#I06102",
-      "0000010209?cdCat01=#I06105",
-      "0000010209?cdCat01=#I06106",
-      "0000010209?cdCat01=#I06103",
-      "0000010209?cdCat01=#I06104"
-    ],
-    "metricKeys": [
-      "deaths-malignant-neoplasms-per-100k",
-      "deaths-heart-disease-excl-hypertensive-per-100k",
-      "deaths-cerebrovascular-disease-per-100k",
-      "deaths-diabetes-per-100k",
-      "deaths-hypertensive-diseases-per-100k"
-    ],
-    "units": [
-      "人",
-      "人",
-      "人",
-      "人",
-      "人"
-    ]
-  },
-  {
     "themeKey": "tourism",
     "componentKey": "theme-tourism-hotel-supply-trend",
     "componentType": "line-chart",

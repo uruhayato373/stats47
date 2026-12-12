@@ -680,10 +680,10 @@ export const STOREFRONT_PRODUCTS = [
         "themeRefs": [
           {
             "themeKey": "healthcare",
-            "sectionKey": "hospital-use",
+            "sectionKey": "supply",
             "title": "医療・健康",
-            "sectionTitle": "入院の供給と利用",
-            "href": "/themes/healthcare#theme-section-hospital-use"
+            "sectionTitle": "医療人材と施設",
+            "href": "/themes/healthcare#theme-section-supply"
           }
         ],
         "figures": [

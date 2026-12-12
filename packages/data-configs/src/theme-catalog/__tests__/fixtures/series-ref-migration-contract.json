@@ -31,34 +31,6 @@
     ]
   },
   {
-    "themeKey": "healthcare",
-    "componentKey": "theme-health-supply-trend",
-    "componentType": "line-chart",
-    "rawRequestKeys": [
-      "0000010209?cdCat01=#I0920101"
-    ],
-    "metricKeys": [
-      "physicians-in-medical-facilities-per-100k"
-    ],
-    "units": [
-      "人"
-    ]
-  },
-  {
-    "themeKey": "healthcare",
-    "componentKey": "theme-health-expense-trend",
-    "componentType": "line-chart",
-    "rawRequestKeys": [
-      "0000010209?cdCat01=#I15106"
-    ],
-    "metricKeys": [
-      "national-medical-expense-per-person"
-    ],
-    "units": [
-      "千円"
-    ]
-  },
-  {
     "themeKey": "labor-mobility",
     "componentKey": "labor-mobility-turnover-vs-jobchange",
     "componentType": "line-chart",

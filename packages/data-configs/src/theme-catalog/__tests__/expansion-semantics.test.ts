@@ -10,7 +10,8 @@ describe('拡充テーマの地域・母集団・分母', () => {
       expect(catalog.metrics.find(metric => metric.rankingKey === key)?.role).toBe('context');
       expect(catalog.metricGroups?.some(group => group.rankingKeys.includes(key))).toBe(false);
     }
-    expect(catalog.metricGroups?.some(group => group.rankingKeys.includes('k6-score10plus-rate-12plus'))).toBe(true);
+    // 2026-12-12 に心の健康の章を全指標へ回した (ページの契約の 5 章に収めるため)。割合は指標として残す
+    expect(catalog.metrics.some(metric => metric.rankingKey === 'k6-score10plus-rate-12plus')).toBe(true);
   });
   it('県別テーマに市区町村専用の指標を混入しない', () => {
     for (const catalog of Object.values(THEME_CATALOGS)) {

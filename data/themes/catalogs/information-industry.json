@@ -84,6 +84,18 @@
   "charts": [],
   "metricGroups": [
     {
+      "key": "industry-locations-2",
+      "title": "事業所数と従業者数",
+      "rankingKeys": [
+        "information-private-establishments",
+        "information-private-employees"
+      ],
+      "defaultCheckedKeys": [
+        "information-private-establishments",
+        "information-private-employees"
+      ]
+    },
+    {
       "key": "industry-locations-1",
       "title": "従業者特化係数",
       "rankingKeys": [
@@ -91,26 +103,6 @@
       ],
       "defaultCheckedKeys": [
         "employment-location-quotient-information-communication"
-      ]
-    },
-    {
-      "key": "industry-locations-2",
-      "title": "事業所数",
-      "rankingKeys": [
-        "information-private-establishments"
-      ],
-      "defaultCheckedKeys": [
-        "information-private-establishments"
-      ]
-    },
-    {
-      "key": "industry-locations-3",
-      "title": "従業者数",
-      "rankingKeys": [
-        "information-private-employees"
-      ],
-      "defaultCheckedKeys": [
-        "information-private-employees"
       ]
     },
     {
@@ -125,21 +117,13 @@
     },
     {
       "key": "industry-value-added-2",
-      "title": "情報通信業の平均年収",
+      "title": "情報通信業とソフトウェア作成者の平均年収",
       "rankingKeys": [
-        "information-communication-industry-annual-income"
-      ],
-      "defaultCheckedKeys": [
-        "information-communication-industry-annual-income"
-      ]
-    },
-    {
-      "key": "industry-value-added-3",
-      "title": "ソフトウェア作成者の平均年収",
-      "rankingKeys": [
+        "information-communication-industry-annual-income",
         "software-engineer-annual-income"
       ],
       "defaultCheckedKeys": [
+        "information-communication-industry-annual-income",
         "software-engineer-annual-income"
       ]
     }
@@ -150,9 +134,8 @@
       "title": "情報通信業はどこに集まっているか",
       "concern": "自分の県で情報通信業がどれくらい盛んか、東京への集中の中で県の強みはどこにあるかを知りたい。",
       "metricGroupKeys": [
-        "industry-locations-1",
         "industry-locations-2",
-        "industry-locations-3"
+        "industry-locations-1"
       ]
     },
     {
@@ -161,8 +144,7 @@
       "concern": "情報通信業の付加価値の大きさと、そこで働く人・ソフトウェアの仕事の年収が県でどう違うかを知りたい。",
       "metricGroupKeys": [
         "industry-value-added-1",
-        "industry-value-added-2",
-        "industry-value-added-3"
+        "industry-value-added-2"
       ]
     }
   ],

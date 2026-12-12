@@ -205,21 +205,13 @@
     },
     {
       "key": "agricultural-workforce-1",
-      "title": "基幹的農業従事者数（販売農家）",
+      "title": "基幹的農業従事者と農家の数",
       "rankingKeys": [
-        "core-agricultural-workers"
-      ],
-      "defaultCheckedKeys": [
-        "core-agricultural-workers"
-      ]
-    },
-    {
-      "key": "agricultural-workforce-2",
-      "title": "農家数",
-      "rankingKeys": [
+        "core-agricultural-workers",
         "agricultural-farm-count"
       ],
       "defaultCheckedKeys": [
+        "core-agricultural-workers",
         "agricultural-farm-count"
       ]
     },
@@ -235,23 +227,15 @@
     },
     {
       "key": "dairy-farming-production-1",
-      "title": "年間生乳生産量（t）",
+      "title": "生乳の生産量と乳用牛の頭数 (2025年)",
       "rankingKeys": [
-        "raw-milk-production"
-      ],
-      "defaultCheckedKeys": [
-        "raw-milk-production"
-      ]
-    },
-    {
-      "key": "dairy-farming-production-2",
-      "title": "乳用牛飼養頭数",
-      "rankingKeys": [
+        "raw-milk-production",
         "dairy-cattle-count"
       ],
       "defaultCheckedKeys": [
-        "dairy-cattle-count"
-      ]
+        "raw-milk-production"
+      ],
+      "view": "tiles"
     },
     {
       "key": "dairy-farming-production-3",
@@ -265,33 +249,16 @@
     },
     {
       "key": "livestock-production-1",
-      "title": "肉用牛飼養頭数",
+      "title": "肉用牛・豚・採卵鶏の頭羽数",
       "rankingKeys": [
-        "beef-cattle-count"
-      ],
-      "defaultCheckedKeys": [
-        "beef-cattle-count"
-      ]
-    },
-    {
-      "key": "livestock-production-2",
-      "title": "豚飼養頭数",
-      "rankingKeys": [
-        "pig-count"
-      ],
-      "defaultCheckedKeys": [
-        "pig-count"
-      ]
-    },
-    {
-      "key": "livestock-production-3",
-      "title": "採卵鶏の成鶏めす（千羽）",
-      "rankingKeys": [
+        "beef-cattle-count",
+        "pig-count",
         "layer-hen-count"
       ],
       "defaultCheckedKeys": [
-        "layer-hen-count"
-      ]
+        "beef-cattle-count"
+      ],
+      "view": "tiles"
     }
   ],
   "sections": [
@@ -309,7 +276,6 @@
       "concern": "農業従事者の高齢化や後継者不足により地域の農業生産体制が維持できるか不安です。",
       "metricGroupKeys": [
         "agricultural-workforce-1",
-        "agricultural-workforce-2",
         "agricultural-workforce-3"
       ]
     },
@@ -319,7 +285,6 @@
       "concern": "飼料価格の高騰や経営体減少のなかで十分な生乳生産が維持されているか気になります。",
       "metricGroupKeys": [
         "dairy-farming-production-1",
-        "dairy-farming-production-2",
         "dairy-farming-production-3"
       ]
     },
@@ -328,10 +293,9 @@
       "title": "肉用牛や豚、採卵鶏など畜産生産の基盤はどうなっているか",
       "concern": "地域の畜産物の生産規模や供給能力がどのように分布しているか気になります。",
       "metricGroupKeys": [
-        "livestock-production-1",
-        "livestock-production-2",
-        "livestock-production-3"
-      ]
+        "livestock-production-1"
+      ],
+      "description": "肉用牛は2025年、豚と採卵鶏は2024年の値です。"
     }
   ],
   "keywords": [

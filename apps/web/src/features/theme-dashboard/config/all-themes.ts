@@ -13,7 +13,7 @@ const THEME_SETS = THEME_INDICATOR_SETS;
  * 共有型 IndicatorSet (compare / Remotion も参照) には含めず、ここで付与する。
  * キーは THEME_SECTION_REGISTRY (config/theme-section-registry.tsx) と対応。
  * 1 つの section を複数テーマから再利用できる
- * (depopulation-medical は healthcare で使用。少子高齢化からは 2026-12-12 に外した: 県の値が無く、章の問いに答えないため。暮らし・住まいの single-households-demographics も同日に外した: 世帯の章のカードと問いが重なり、県のページが高さの上限を超えたため)。
+ * (depopulation-medical はどのテーマでも使っていない。少子高齢化からは 2026-12-12 に外した: 県の値が無く、章の問いに答えないため。医療・健康からも同日に外した: 県のページが高さの上限を超えたため。暮らし・住まいの single-households-demographics も同日に外した: 世帯の章のカードと問いが重なり、県のページが高さの上限を超えたため)。
  */
 const EMBEDDED_SECTIONS: Record<string, string[]> = {
   safety: ['shelter-applicability'],
@@ -22,7 +22,6 @@ const EMBEDDED_SECTIONS: Record<string, string[]> = {
   'labor-mobility': ['commute-flow'],
   roads: ['highway', 'bridge-inspection-age'],
   railway: ['station-passengers'],
-  healthcare: ['depopulation-medical', 'medical-workforce'],
   // 家計調査の分類軸別の全国の値 (2026-11-12 に日本全体のテーマのページから移した)
   'household-food-spending': ['kakei-axis-household-food-spending'],
   'household-assets-debt': ['kakei-axis-household-assets-debt'],

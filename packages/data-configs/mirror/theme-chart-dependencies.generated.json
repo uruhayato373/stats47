@@ -1,7 +1,7 @@
 {
   "generatedFrom": "collectThemeDataDependenciesWithProvenance(THEME_CATALOGS)",
-  "totalMetricRefs": 206,
-  "distinctMetricRefs": 190,
+  "totalMetricRefs": 187,
+  "distinctMetricRefs": 171,
   "minTrendYears": 5,
   "trendCharts": [
     {
@@ -55,22 +55,6 @@
       "metricKeys": [
         "foreign-resident-count-china-per-100k",
         "foreign-resident-count-korea-per-100k"
-      ]
-    },
-    {
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-supply-trend",
-      "title": "医療施設の医師数の推移（人口10万人当たり）",
-      "metricKeys": [
-        "physicians-in-medical-facilities-per-100k"
-      ]
-    },
-    {
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-supply-trend-hospitals",
-      "title": "一般病院数の推移（人口10万人当たり）",
-      "metricKeys": [
-        "general-hospital-count-per-100k"
       ]
     },
     {
@@ -172,46 +156,6 @@
       "componentType": "line-chart",
       "expectedUnit": "円",
       "expectedConfigHash": "aa621ff7fb15cf9c"
-    },
-    {
-      "metricKey": "ambulance-transported-deaths",
-      "themeKey": "healthcare",
-      "componentKey": "healthcare-emergency-medical-care-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "b85f5e1f22c9a056"
-    },
-    {
-      "metricKey": "ambulance-transported-mild",
-      "themeKey": "healthcare",
-      "componentKey": "healthcare-emergency-medical-care-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "b85f5e1f22c9a056"
-    },
-    {
-      "metricKey": "ambulance-transported-moderate",
-      "themeKey": "healthcare",
-      "componentKey": "healthcare-emergency-medical-care-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "b85f5e1f22c9a056"
-    },
-    {
-      "metricKey": "ambulance-transported-other",
-      "themeKey": "healthcare",
-      "componentKey": "healthcare-emergency-medical-care-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "b85f5e1f22c9a056"
-    },
-    {
-      "metricKey": "ambulance-transported-severe",
-      "themeKey": "healthcare",
-      "componentKey": "healthcare-emergency-medical-care-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "b85f5e1f22c9a056"
     },
     {
       "metricKey": "amusement-park-consumption-expenditure",
@@ -438,57 +382,9 @@
       "expectedConfigHash": "2776129edabe2039"
     },
     {
-      "metricKey": "deaths-cerebrovascular-disease-per-100k",
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-death-causes-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "9d7710341b224247"
-    },
-    {
-      "metricKey": "deaths-diabetes-per-100k",
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-death-causes-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "3f559c5961ca65ea"
-    },
-    {
-      "metricKey": "deaths-heart-disease-excl-hypertensive-per-100k",
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-death-causes-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "55710113042f0130"
-    },
-    {
-      "metricKey": "deaths-hypertensive-diseases-per-100k",
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-death-causes-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "9cda157accb8b039"
-    },
-    {
-      "metricKey": "deaths-malignant-neoplasms-per-100k",
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-death-causes-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "101bf6282998c893"
-    },
-    {
       "metricKey": "debris-flow-special-warning-zone-count",
       "themeKey": "landslide-exposure",
       "componentKey": "landslide-exposure-special-hazard-breakdown-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "区域",
-      "expectedConfigHash": "c70ba9d36e19c3e6"
-    },
-    {
-      "metricKey": "debris-flow-warning-zone-count",
-      "themeKey": "landslide-exposure",
-      "componentKey": "landslide-exposure-disaster-type-breakdown-composition-1",
       "componentType": "composition-chart",
       "expectedUnit": "区域",
       "expectedConfigHash": "c70ba9d36e19c3e6"
@@ -580,14 +476,6 @@
       "componentType": "line-chart",
       "expectedUnit": "円",
       "expectedConfigHash": "d0dcfd377be5e20c"
-    },
-    {
-      "metricKey": "general-hospital-count-per-100k",
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-supply-trend-hospitals",
-      "componentType": "line-chart",
-      "expectedUnit": "施設",
-      "expectedConfigHash": "d7f892596eeb8a82"
     },
     {
       "metricKey": "golf-equipment-consumption-expenditure",
@@ -766,14 +654,6 @@
       "expectedConfigHash": "c70ba9d36e19c3e6"
     },
     {
-      "metricKey": "landslip-warning-zone-count",
-      "themeKey": "landslide-exposure",
-      "componentKey": "landslide-exposure-disaster-type-breakdown-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "区域",
-      "expectedConfigHash": "c70ba9d36e19c3e6"
-    },
-    {
       "metricKey": "lowest-temperature",
       "themeKey": "climate",
       "componentKey": "theme-climate-temperature-extremes",
@@ -814,30 +694,6 @@
       "expectedConfigHash": "7192e85c2d860d07"
     },
     {
-      "metricKey": "medical-physicians-age-40-59",
-      "themeKey": "healthcare",
-      "componentKey": "healthcare-medical-system-and-resources-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "79071138a38a3ff3"
-    },
-    {
-      "metricKey": "medical-physicians-age-60-plus",
-      "themeKey": "healthcare",
-      "componentKey": "healthcare-medical-system-and-resources-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "79071138a38a3ff3"
-    },
-    {
-      "metricKey": "medical-physicians-under-40",
-      "themeKey": "healthcare",
-      "componentKey": "healthcare-medical-system-and-resources-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "79071138a38a3ff3"
-    },
-    {
       "metricKey": "mineral-water-consumption-expenditure",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-soft-drinks",
@@ -852,14 +708,6 @@
       "componentType": "line-chart",
       "expectedUnit": "g",
       "expectedConfigHash": "1a75940808ceef9b"
-    },
-    {
-      "metricKey": "national-medical-expense-per-person",
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-expense-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "千円",
-      "expectedConfigHash": "87c34ae4c4af8dbf"
     },
     {
       "metricKey": "natto-consumption-expenditure",
@@ -980,14 +828,6 @@
       "componentType": "mixed-chart",
       "expectedUnit": "件",
       "expectedConfigHash": "ed9ae5b81200b973"
-    },
-    {
-      "metricKey": "physicians-in-medical-facilities-per-100k",
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-supply-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "7d739ec8527b8d03"
     },
     {
       "metricKey": "pork-consumption-expenditure",
@@ -1257,14 +1097,6 @@
       "metricKey": "steep-slope-special-warning-zone-count",
       "themeKey": "landslide-exposure",
       "componentKey": "landslide-exposure-special-hazard-breakdown-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "区域",
-      "expectedConfigHash": "c70ba9d36e19c3e6"
-    },
-    {
-      "metricKey": "steep-slope-warning-zone-count",
-      "themeKey": "landslide-exposure",
-      "componentKey": "landslide-exposure-disaster-type-breakdown-composition-1",
       "componentType": "composition-chart",
       "expectedUnit": "区域",
       "expectedConfigHash": "c70ba9d36e19c3e6"

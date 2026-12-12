@@ -48,7 +48,7 @@ export const LOCAL_GOVERNMENT_DIGITAL_SET: IndicatorSet = {
     {
       "rankingKey": "prefectural-auto-environment-tax-application-count",
       "shortLabel": "環境性能割の申請総件数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "personnel-expenditure-ratio-pref-finance",
