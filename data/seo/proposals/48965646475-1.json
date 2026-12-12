@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "48965646475-1",
+  "status": "implementation-needed",
+  "keyword": "地方交付税交付金 ランキング",
+  "targetPath": "/ranking/local-allocation-tax-prefecture",
+  "needs": "都道府県ごとの地方交付税の金額を比べたい人が検索している。「交付金」は予算上の呼び名で、国から各県にいくら配られているか、なぜ県で差が出るかを知りたい。",
+  "gap": "公開ページには47県の順位表(1位北海道6,562億円、最下位東京都0億円)があるが、地方交付税とは何かの定義がない。普通交付税94%・特別交付税6%の区分もなく、東京都が0億円なのは不交付団体だからという説明もない。題は「地方交付税」だけで、検索語の「交付金」との対応も示していない。target-page.txtには題と説明文しかなく、本文はWebFetchで確認した。",
+  "done": "既存文字列の置換では直せない。許可propertyのtitleは正準名で変えられず、定義文のdescriptionとseoNoteはファイルにまだ無い。data/metrics/local-allocation-tax-prefecture.tsへdescriptionを新規追加する。内容は、地方交付税が国から自治体への財源調整の交付であること、普通交付税94%・特別交付税6%(総務省)、予算上は「地方交付税交付金」と呼ぶこと、金額は都道府県財政の決算額であること、東京都は不交付団体で0億円になること。東京都の不交付は東京都財務局の公表で裏取りする。完了条件はvalidate:configの通過と、ランキングページの「統計の定義」カードへの反映。",
+  "method": "content",
+  "competitors": [
+    {
+      "url": "https://www.seikatsu-guide.com/rank_data/t1_c05_08/?pager%5Bp%5D=2",
+      "findings": "地方交付税依存度(歳入に占める交付税の割合)を792市区で比べるランキング。用語解説で指標の意味と読み方を説明している。1〜11位は無料会員には伏せ字で、並べ替えと地域絞り込みも会員限定。都道府県の交付額を比べる検索意図とは範囲が違う。対象ページは無料で全順位と値を読める点が強み。"
+    },
+    {
+      "url": "https://www.soumu.go.jp/main_sosiki/c-zaisei/kouhu.html",
+      "findings": "総務省の制度説明ページ。普通交付税が総額の94%、特別交付税が6%で、普通交付税は基準財政需要額と基準財政収入額の差で決まると説明している。年度別の算定結果Excelへのリンクはあるが、都道府県別の金額を並べた順位表は本文にない。対象ページに欠けているのはこの制度の定義の部分。"
+    },
+    {
+      "url": "https://stats47.jp/ranking/local-allocation-tax-prefecture",
+      "findings": "2022年度の47県の順位表と偏差値、上位下位、推移、FAQ、相関を載せる。1位北海道6,562億円、2位兵庫県3,504億円、3位大阪府3,121億円、最下位東京都0億円。金額の答えは足りているが、交付税・交付金の説明がなく、東京都が0億円の理由も書かれていない。AI解説に地域ブロックの最高が北海道・東北と九州・沖縄で食い違う記述が見つかった。これは今回の対象外。"
+    }
+  ],
+  "patches": [],
+  "research": {
+    "targetPage": {
+      "url": "https://stats47.jp/ranking/local-allocation-tax-prefecture",
+      "status": 200,
+      "fetchedAt": "2026-12-12T10:56:51.404Z",
+      "inputHash": "ce4da1f805f561d78f609f6a9241973e4f4182d6b514487db6f18d5b33b74aec",
+      "htmlFile": ".local/seo-rank-watch/target-page.html",
+      "htmlSha256": "ea455223bb58e5684a97e80fd5d55f49711ef289b68b8627845c52a20f7e1650",
+      "textFile": ".local/seo-rank-watch/target-page.txt",
+      "textSha256": "5001534692cddc9cbcbbe548f665f433840f2d989f893499833fad9ece9f707b"
+    },
+    "toolCalls": [
+      {
+        "name": "WebSearch",
+        "target": "地方交付税交付金 ランキング"
+      },
+      {
+        "name": "WebFetch",
+        "target": "https://stats47.jp/ranking/local-allocation-tax-prefecture"
+      },
+      {
+        "name": "WebFetch",
+        "target": "https://www.seikatsu-guide.com/rank_data/t1_c05_08/?pager%5Bp%5D=2"
+      },
+      {
+        "name": "WebFetch",
+        "target": "https://www.soumu.go.jp/main_sosiki/c-zaisei/kouhu.html"
+      },
+      {
+        "name": "WebSearch",
+        "target": "令和4年度 普通交付税 不交付団体 東京都 都道府県 総務省"
+      }
+    ]
+  },
+  "selectedAt": "2026-12-12",
+  "inputHash": "ce4da1f805f561d78f609f6a9241973e4f4182d6b514487db6f18d5b33b74aec",
+  "methods": [],
+  "files": []
+}
