@@ -54,6 +54,50 @@ updated: 2026-11-01
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [UI-FIX-SURVEY-INDEX-20261212] UI 是正: survey--index の週次 UI 検査の指摘 1 件を直す
+
+タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-SURVEY-INDEX-20261212.txt] [起票:2026-12-12] [領域:サイト]
+
+- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-SURVEY-INDEX-20261212.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
+- **スクショ (最新の週次)**: [mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/survey--index-mobile-390.png) / [desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/survey--index-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
+- **対象**:
+  - `agent|survey--index` (Claude の確認)
+    - [mobile-390/high] スマホ 3 枚目の下部、「健康保険事業年報」と「国民医療費」の間: 「詳細を見る」とラベルされたリンクチップ群（集客ツールを試す・世論調査を見る・診断テストを試す等）が一覧の行の間に割り込み、区切り線もなく、リストの一部のように見える。広告なのか調査なのか分からず、一覧の流れも途切れる。 → リストの外に余白と区切りを付けて置き、広告ならPR表記を付けるか、一覧の途中への差し込みをやめる。
+    - [desktop-1440/medium] デスクトップ 2〜3 枚目、「生命表」「平均余命」ほかの調査カード内: 「平均余命・平均余命・平均余命」「事業所数×3」「消費者物価指数変化率×3」「政府管掌健康保険受診金額×2」など、同じ名前の指標が並び、何が違うのか分からない。スマホ・タブレットでも同じ。 → 指標名に性別・年齢・区分などの違いを付けるか、重複を 1 件にまとめて件数表示にする。
+- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
+- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-SURVEY-INDEX-20261212.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
+- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
+- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
+
+### [UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-TOKYO-20261212] UI 是正: other--municipalities-pref-ranking-tokyo の週次 UI 検査の指摘 1 件を直す
+
+タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-TOKYO-20261212.txt] [起票:2026-12-12] [領域:サイト]
+
+- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-TOKYO-20261212.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
+- **スクショ (最新の週次)**: [mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/other--municipalities-pref-ranking-tokyo-mobile-390.png) / [desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/other--municipalities-pref-ranking-tokyo-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
+- **対象**:
+  - `agent|other--municipalities-pref-ranking-tokyo` (Claude の確認)
+    - [desktop-1440/medium] デスクトップ 1〜2 枚目、冒頭の要約文と「東京都の順位」の表・「全国分布」のラベル: 要約文は「1位は港区（1,781万円）」「中央値は…318万円」と万円表記だが、表は「17,808.0 千円」、分布の目盛りも「3,181.0千円」「2639千円 未満」と千円表記で、同じ値の単位がページ内で違う。 → 万円か千円のどちらかに統一する。
+    - [mobile-390/low] スマホ 3 枚目、「全国分布」のヒストグラム: 棒が濃い灰色と薄い灰色に分かれているが、凡例も説明もなく、何を区別しているか分からない。 → 濃淡の意味（例：東京都の市区町村が入る階級）を凡例で示す。
+- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
+- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-TOKYO-20261212.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
+- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
+- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
+
+### [UI-FIX-OTHER-JAPAN-20261212] UI 是正: other--japan の週次 UI 検査の指摘 1 件を直す
+
+タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-OTHER-JAPAN-20261212.txt] [起票:2026-12-12] [領域:サイト]
+
+- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-OTHER-JAPAN-20261212.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
+- **スクショ (最新の週次)**: [mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/other--japan-mobile-390.png) / [desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/other--japan-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
+- **対象**:
+  - `agent|other--japan` (Claude の確認)
+    - [mobile-390/low] スマホ 2〜4 枚目、各テーマカードの説明文: 説明文が「事業所統計は2021年6月1日、県内総…」のように文の途中で省略され、重要な注記が読めない。カードにはリンクだとわかる矢印などもない。 → 説明文は完結する短さに整え、カードに遷移できることが分かる表示を足す。
+- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
+- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-OTHER-JAPAN-20261212.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
+- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
+- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
+
 ### [CRITIC-PATTERN-STYLE] critic の指摘「文体・表記」が 8 本の記事で繰り返した。writer の規約か gate に入れる
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-12] [領域:サイト]
 
