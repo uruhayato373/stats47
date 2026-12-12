@@ -1,55 +1,55 @@
 {
-  "generatedAt": "2026-12-07T10:41:34.933Z",
-  "gscWeek": "2026-W48",
+  "generatedAt": "2026-12-12T05:11:55.842Z",
+  "gscWeek": "2026-W49",
   "scoring": "combined = 0.35*queryGap + 0.25*seasonality + 0.20*surprise + 0.20*competitionGap; lane: must-write (imp>=300) > opportunity; source=correlation は must-write にせず最後に並べる",
   "summary": {
-    "total": 242,
-    "pending": 51,
+    "total": 285,
+    "pending": 94,
     "inProgress": 1,
     "done": 190,
     "mustWritePending": 1,
     "byArchetype": {
-      "A": 2,
-      "G": 14,
+      "A": 40,
+      "G": 15,
       "F": 15,
-      "D2": 1,
+      "D2": 5,
       "B": 19
     }
   },
   "correlationExclusions": {
-    "size-pair": 39,
-    "scale-pair": 59,
-    "same-category": 112,
-    "year-mismatch": 14,
-    "count-pair": 59,
-    "low-n": 13,
-    "countPairOnly": 25,
-    "sizePairOnly": 10
+    "same-category": 121,
+    "size-pair": 54,
+    "scale-pair": 70,
+    "year-mismatch": 18,
+    "count-pair": 64,
+    "low-n": 7,
+    "countPairOnly": 26,
+    "sizePairOnly": 12
   },
   "queue": [
     {
-      "topicKey": "gap-abortion-rate",
+      "topicKey": "gap-public-assistance-purpose-expense-municipal",
       "archetype": "A",
       "metricKeys": [
-        "abortion-rate"
+        "public-assistance-purpose-expense-municipal"
       ],
-      "label": "人工妊娠中絶実施率",
+      "label": "生活保護費",
       "source": "gsc-gap",
       "scores": {
-        "queryGap": 0.6461129237798698,
+        "queryGap": 0.7277278501184309,
         "seasonality": 0,
         "surprise": 0,
         "competitionGap": 0.5
       },
       "evidence": {
-        "gscImp": 325,
-        "gscClicks": 10,
-        "gscPosition": 5.4,
+        "gscImp": 615,
+        "gscClicks": 28,
+        "gscPosition": 6.12,
         "seasonLabel": null,
-        "rankingUrl": "/ranking/abortion-rate"
+        "rankingUrl": "/ranking/public-assistance-purpose-expense-municipal"
       },
-      "suggestedTitle": "人工妊娠中絶実施が多い県はどこ",
-      "combinedScore": 0.326,
+      "suggestedTitle": "生活保護費が多い県はどこ",
+      "combinedScore": 0.355,
       "lane": "must-write",
       "status": "pending",
       "priority": 1
@@ -69,7 +69,7 @@
         "competitionGap": 1
       },
       "evidence": {
-        "areaImp": 179,
+        "areaImp": 274,
         "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
         "areaUrl": "/areas/13000"
       },
@@ -77,34 +77,10 @@
       "combinedScore": 0.695,
       "lane": "opportunity",
       "status": "done",
-      "priority": 2,
+      "priority": null,
       "done_at": "2026-12-07",
-      "published_slug": "tokyo-migration-flow"
-    },
-    {
-      "topicKey": "migration-04000",
-      "archetype": "G",
-      "metricKeys": [
-        "population-migration-inter-prefecture"
-      ],
-      "label": "宮城県 の人口移動フロー (転出先/転入元)",
-      "source": "migration-flow",
-      "scores": {
-        "queryGap": 0.5070021100857318,
-        "seasonality": 1,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 42,
-        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
-        "areaUrl": "/areas/04000"
-      },
-      "suggestedTitle": "宮城県の人はどこへ移住する",
-      "combinedScore": 0.627,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 3
+      "published_slug": "tokyo-migration-flow",
+      "measured": null
     },
     {
       "topicKey": "migration-14000",
@@ -115,18 +91,18 @@
       "label": "神奈川県 の人口移動フロー (転出先/転入元)",
       "source": "migration-flow",
       "scores": {
-        "queryGap": 0.4903392007526434,
+        "queryGap": 0.44309151997960383,
         "seasonality": 1,
         "surprise": 0,
         "competitionGap": 1
       },
       "evidence": {
-        "areaImp": 37,
+        "areaImp": 34,
         "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
         "areaUrl": "/areas/14000"
       },
       "suggestedTitle": "神奈川県の人はどこへ移住する",
-      "combinedScore": 0.622,
+      "combinedScore": 0.605,
       "lane": "opportunity",
       "status": "done",
       "priority": null,
@@ -135,32 +111,29 @@
       "measured": null
     },
     {
-      "topicKey": "migration-08000",
+      "topicKey": "migration-04000",
       "archetype": "G",
       "metricKeys": [
         "population-migration-inter-prefecture"
       ],
-      "label": "茨城県 の人口移動フロー (転出先/転入元)",
+      "label": "宮城県 の人口移動フロー (転出先/転入元)",
       "source": "migration-flow",
       "scores": {
-        "queryGap": 0.45390461516861264,
+        "queryGap": 0.4319234467232732,
         "seasonality": 1,
         "surprise": 0,
         "competitionGap": 1
       },
       "evidence": {
-        "areaImp": 28,
+        "areaImp": 31,
         "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
-        "areaUrl": "/areas/08000"
+        "areaUrl": "/areas/04000"
       },
-      "suggestedTitle": "茨城県の人はどこへ移住する",
-      "combinedScore": 0.609,
+      "suggestedTitle": "宮城県の人はどこへ移住する",
+      "combinedScore": 0.601,
       "lane": "opportunity",
-      "status": "done",
-      "priority": null,
-      "done_at": "2026-09-01",
-      "published_slug": "ibaraki-migration-flow",
-      "measured": null
+      "status": "pending",
+      "priority": 2
     },
     {
       "topicKey": "migration-23000",
@@ -171,46 +144,21 @@
       "label": "愛知県 の人口移動フロー (転出先/転入元)",
       "source": "migration-flow",
       "scores": {
-        "queryGap": 0.4491743767758792,
+        "queryGap": 0.4279667092252045,
         "seasonality": 1,
         "surprise": 0,
         "competitionGap": 1
       },
       "evidence": {
-        "areaImp": 27,
+        "areaImp": 30,
         "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
         "areaUrl": "/areas/23000"
       },
       "suggestedTitle": "愛知県の人はどこへ移住する",
-      "combinedScore": 0.607,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 4
-    },
-    {
-      "topicKey": "migration-22000",
-      "archetype": "G",
-      "metricKeys": [
-        "population-migration-inter-prefecture"
-      ],
-      "label": "静岡県 の人口移動フロー (転出先/転入元)",
-      "source": "migration-flow",
-      "scores": {
-        "queryGap": 0.42839517930178833,
-        "seasonality": 1,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 23,
-        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
-        "areaUrl": "/areas/22000"
-      },
-      "suggestedTitle": "静岡県の人はどこへ移住する",
       "combinedScore": 0.6,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 5
+      "priority": 3
     },
     {
       "topicKey": "migration-27000",
@@ -221,24 +169,49 @@
       "label": "大阪府 の人口移動フロー (転出先/転入元)",
       "source": "migration-flow",
       "scores": {
-        "queryGap": 0.4103954197195106,
+        "queryGap": 0.4152818615114426,
         "seasonality": 1,
         "surprise": 0,
         "competitionGap": 1
       },
       "evidence": {
-        "areaImp": 20,
+        "areaImp": 27,
         "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
         "areaUrl": "/areas/27000"
       },
       "suggestedTitle": "大阪府の人はどこへ移住する",
-      "combinedScore": 0.594,
+      "combinedScore": 0.595,
       "lane": "opportunity",
       "status": "done",
       "priority": null,
       "done_at": "2026-09-02",
       "published_slug": "osaka-migration-flow",
       "measured": null
+    },
+    {
+      "topicKey": "migration-22000",
+      "archetype": "G",
+      "metricKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "label": "静岡県 の人口移動フロー (転出先/転入元)",
+      "source": "migration-flow",
+      "scores": {
+        "queryGap": 0.4011580743149412,
+        "seasonality": 1,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 24,
+        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
+        "areaUrl": "/areas/22000"
+      },
+      "suggestedTitle": "静岡県の人はどこへ移住する",
+      "combinedScore": 0.59,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 4
     },
     {
       "topicKey": "migration-10000",
@@ -249,361 +222,49 @@
       "label": "群馬県 の人口移動フロー (転出先/転入元)",
       "source": "migration-flow",
       "scores": {
-        "queryGap": 0.396904373481012,
+        "queryGap": 0.3907664943052834,
         "seasonality": 1,
         "surprise": 0,
         "competitionGap": 1
       },
       "evidence": {
-        "areaImp": 18,
+        "areaImp": 22,
         "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
         "areaUrl": "/areas/10000"
       },
       "suggestedTitle": "群馬県の人はどこへ移住する",
-      "combinedScore": 0.589,
+      "combinedScore": 0.587,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 6
+      "priority": 5
     },
     {
-      "topicKey": "migration-28000",
+      "topicKey": "migration-08000",
       "archetype": "G",
       "metricKeys": [
         "population-migration-inter-prefecture"
       ],
-      "label": "兵庫県 の人口移動フロー (転出先/転入元)",
+      "label": "茨城県 の人口移動フロー (転出先/転入元)",
       "source": "migration-flow",
       "scores": {
-        "queryGap": 0.396904373481012,
+        "queryGap": 0.3852266150297134,
         "seasonality": 1,
         "surprise": 0,
         "competitionGap": 1
       },
       "evidence": {
-        "areaImp": 18,
+        "areaImp": 21,
         "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
-        "areaUrl": "/areas/28000"
+        "areaUrl": "/areas/08000"
       },
-      "suggestedTitle": "兵庫県の人はどこへ移住する",
-      "combinedScore": 0.589,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 7
-    },
-    {
-      "topicKey": "migration-44000",
-      "archetype": "G",
-      "metricKeys": [
-        "population-migration-inter-prefecture"
-      ],
-      "label": "大分県 の人口移動フロー (転出先/転入元)",
-      "source": "migration-flow",
-      "scores": {
-        "queryGap": 0.3737393090865256,
-        "seasonality": 1,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 15,
-        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
-        "areaUrl": "/areas/44000"
-      },
-      "suggestedTitle": "大分県の人はどこへ移住する",
-      "combinedScore": 0.581,
-      "lane": "opportunity",
-      "status": "done",
-      "priority": null,
-      "done_at": "2026-09-02",
-      "published_slug": "oita-migration-flow",
-      "measured": null
-    },
-    {
-      "topicKey": "migration-30000",
-      "archetype": "G",
-      "metricKeys": [
-        "population-migration-inter-prefecture"
-      ],
-      "label": "和歌山県 の人口移動フロー (転出先/転入元)",
-      "source": "migration-flow",
-      "scores": {
-        "queryGap": 0.36503964796984306,
-        "seasonality": 1,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 14,
-        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
-        "areaUrl": "/areas/30000"
-      },
-      "suggestedTitle": "和歌山県の人はどこへ移住する",
-      "combinedScore": 0.578,
+      "suggestedTitle": "茨城県の人はどこへ移住する",
+      "combinedScore": 0.585,
       "lane": "opportunity",
       "status": "done",
       "priority": null,
       "done_at": "2026-09-01",
-      "published_slug": "wakayama-migration-flow",
+      "published_slug": "ibaraki-migration-flow",
       "measured": null
-    },
-    {
-      "topicKey": "migration-34000",
-      "archetype": "G",
-      "metricKeys": [
-        "population-migration-inter-prefecture"
-      ],
-      "label": "広島県 の人口移動フロー (転出先/転入元)",
-      "source": "migration-flow",
-      "scores": {
-        "queryGap": 0.36503964796984306,
-        "seasonality": 1,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 14,
-        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
-        "areaUrl": "/areas/34000"
-      },
-      "suggestedTitle": "広島県の人はどこへ移住する",
-      "combinedScore": 0.578,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 8
-    },
-    {
-      "topicKey": "migration-15000",
-      "archetype": "G",
-      "metricKeys": [
-        "population-migration-inter-prefecture"
-      ],
-      "label": "新潟県 の人口移動フロー (転出先/転入元)",
-      "source": "migration-flow",
-      "scores": {
-        "queryGap": 0.3557395495042479,
-        "seasonality": 1,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 13,
-        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
-        "areaUrl": "/areas/15000"
-      },
-      "suggestedTitle": "新潟県の人はどこへ移住する",
-      "combinedScore": 0.575,
-      "lane": "opportunity",
-      "status": "done",
-      "priority": null,
-      "done_at": "2026-09-01",
-      "published_slug": "niigata-migration-flow",
-      "measured": null
-    },
-    {
-      "topicKey": "migration-38000",
-      "archetype": "G",
-      "metricKeys": [
-        "population-migration-inter-prefecture"
-      ],
-      "label": "愛媛県 の人口移動フロー (転出先/転入元)",
-      "source": "migration-flow",
-      "scores": {
-        "queryGap": 0.3557395495042479,
-        "seasonality": 1,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 13,
-        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
-        "areaUrl": "/areas/38000"
-      },
-      "suggestedTitle": "愛媛県の人はどこへ移住する",
-      "combinedScore": 0.575,
-      "lane": "opportunity",
-      "status": "done",
-      "priority": null,
-      "done_at": "2026-09-02",
-      "published_slug": "ehime-migration-flow",
-      "measured": null
-    },
-    {
-      "topicKey": "migration-42000",
-      "archetype": "G",
-      "metricKeys": [
-        "population-migration-inter-prefecture"
-      ],
-      "label": "長崎県 の人口移動フロー (転出先/転入元)",
-      "source": "migration-flow",
-      "scores": {
-        "queryGap": 0.3557395495042479,
-        "seasonality": 1,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 13,
-        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
-        "areaUrl": "/areas/42000"
-      },
-      "suggestedTitle": "長崎県の人はどこへ移住する",
-      "combinedScore": 0.575,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 9
-    },
-    {
-      "topicKey": "migration-46000",
-      "archetype": "G",
-      "metricKeys": [
-        "population-migration-inter-prefecture"
-      ],
-      "label": "鹿児島県 の人口移動フロー (転出先/転入元)",
-      "source": "migration-flow",
-      "scores": {
-        "queryGap": 0.3557395495042479,
-        "seasonality": 1,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 13,
-        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
-        "areaUrl": "/areas/46000"
-      },
-      "suggestedTitle": "鹿児島県の人はどこへ移住する",
-      "combinedScore": 0.575,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 10
-    },
-    {
-      "topicKey": "migration-47000",
-      "archetype": "G",
-      "metricKeys": [
-        "population-migration-inter-prefecture"
-      ],
-      "label": "沖縄県 の人口移動フロー (転出先/転入元)",
-      "source": "migration-flow",
-      "scores": {
-        "queryGap": 0.3557395495042479,
-        "seasonality": 1,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 13,
-        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
-        "areaUrl": "/areas/47000"
-      },
-      "suggestedTitle": "沖縄県の人はどこへ移住する",
-      "combinedScore": 0.575,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 11
-    },
-    {
-      "topicKey": "migration-05000",
-      "archetype": "G",
-      "metricKeys": [
-        "population-migration-inter-prefecture"
-      ],
-      "label": "秋田県 の人口移動フロー (転出先/転入元)",
-      "source": "migration-flow",
-      "scores": {
-        "queryGap": 0.34574994589359725,
-        "seasonality": 1,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 12,
-        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
-        "areaUrl": "/areas/05000"
-      },
-      "suggestedTitle": "秋田県の人はどこへ移住する",
-      "combinedScore": 0.571,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 12
-    },
-    {
-      "topicKey": "migration-12000",
-      "archetype": "G",
-      "metricKeys": [
-        "population-migration-inter-prefecture"
-      ],
-      "label": "千葉県 の人口移動フロー (転出先/転入元)",
-      "source": "migration-flow",
-      "scores": {
-        "queryGap": 0.34574994589359725,
-        "seasonality": 1,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 12,
-        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
-        "areaUrl": "/areas/12000"
-      },
-      "suggestedTitle": "千葉県の人はどこへ移住する",
-      "combinedScore": 0.571,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 13
-    },
-    {
-      "topicKey": "migration-20000",
-      "archetype": "G",
-      "metricKeys": [
-        "population-migration-inter-prefecture"
-      ],
-      "label": "長野県 の人口移動フロー (転出先/転入元)",
-      "source": "migration-flow",
-      "scores": {
-        "queryGap": 0.34574994589359725,
-        "seasonality": 1,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 12,
-        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
-        "areaUrl": "/areas/20000"
-      },
-      "suggestedTitle": "長野県の人はどこへ移住する",
-      "combinedScore": 0.571,
-      "lane": "opportunity",
-      "status": "done",
-      "priority": null,
-      "done_at": "2026-09-01",
-      "published_slug": "nagano-migration-flow",
-      "measured": null
-    },
-    {
-      "topicKey": "migration-37000",
-      "archetype": "G",
-      "metricKeys": [
-        "population-migration-inter-prefecture"
-      ],
-      "label": "香川県 の人口移動フロー (転出先/転入元)",
-      "source": "migration-flow",
-      "scores": {
-        "queryGap": 0.34574994589359725,
-        "seasonality": 1,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 12,
-        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
-        "areaUrl": "/areas/37000"
-      },
-      "suggestedTitle": "香川県の人はどこへ移住する",
-      "combinedScore": 0.571,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 14
     },
     {
       "topicKey": "migration-01000",
@@ -614,7 +275,188 @@
       "label": "北海道 の人口移動フロー (転出先/転入元)",
       "source": "migration-flow",
       "scores": {
-        "queryGap": 0.33496035203015695,
+        "queryGap": 0.33749553040519464,
+        "seasonality": 1,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 14,
+        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
+        "areaUrl": "/areas/01000"
+      },
+      "suggestedTitle": "北海道の人はどこへ移住する",
+      "combinedScore": 0.568,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 6
+    },
+    {
+      "topicKey": "migration-46000",
+      "archetype": "G",
+      "metricKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "label": "鹿児島県 の人口移動フロー (転出先/転入元)",
+      "source": "migration-flow",
+      "scores": {
+        "queryGap": 0.32889717216678793,
+        "seasonality": 1,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 13,
+        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
+        "areaUrl": "/areas/46000"
+      },
+      "suggestedTitle": "鹿児島県の人はどこへ移住する",
+      "combinedScore": 0.565,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 7
+    },
+    {
+      "topicKey": "migration-12000",
+      "archetype": "G",
+      "metricKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "label": "千葉県 の人口移動フロー (転出先/転入元)",
+      "source": "migration-flow",
+      "scores": {
+        "queryGap": 0.3196613354902397,
+        "seasonality": 1,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 12,
+        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
+        "areaUrl": "/areas/12000"
+      },
+      "suggestedTitle": "千葉県の人はどこへ移住する",
+      "combinedScore": 0.562,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 8
+    },
+    {
+      "topicKey": "migration-26000",
+      "archetype": "G",
+      "metricKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "label": "京都府 の人口移動フロー (転出先/転入元)",
+      "source": "migration-flow",
+      "scores": {
+        "queryGap": 0.3196613354902397,
+        "seasonality": 1,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 12,
+        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
+        "areaUrl": "/areas/26000"
+      },
+      "suggestedTitle": "京都府の人はどこへ移住する",
+      "combinedScore": 0.562,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 9
+    },
+    {
+      "topicKey": "migration-30000",
+      "archetype": "G",
+      "metricKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "label": "和歌山県 の人口移動フロー (転出先/転入元)",
+      "source": "migration-flow",
+      "scores": {
+        "queryGap": 0.3196613354902397,
+        "seasonality": 1,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 12,
+        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
+        "areaUrl": "/areas/30000"
+      },
+      "suggestedTitle": "和歌山県の人はどこへ移住する",
+      "combinedScore": 0.562,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": null,
+      "done_at": "2026-09-01",
+      "published_slug": "wakayama-migration-flow",
+      "measured": null
+    },
+    {
+      "topicKey": "migration-44000",
+      "archetype": "G",
+      "metricKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "label": "大分県 の人口移動フロー (転出先/転入元)",
+      "source": "migration-flow",
+      "scores": {
+        "queryGap": 0.3196613354902397,
+        "seasonality": 1,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 12,
+        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
+        "areaUrl": "/areas/44000"
+      },
+      "suggestedTitle": "大分県の人はどこへ移住する",
+      "combinedScore": 0.562,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": null,
+      "done_at": "2026-09-02",
+      "published_slug": "oita-migration-flow",
+      "measured": null
+    },
+    {
+      "topicKey": "migration-47000",
+      "archetype": "G",
+      "metricKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "label": "沖縄県 の人口移動フロー (転出先/転入元)",
+      "source": "migration-flow",
+      "scores": {
+        "queryGap": 0.3196613354902397,
+        "seasonality": 1,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 12,
+        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
+        "areaUrl": "/areas/47000"
+      },
+      "suggestedTitle": "沖縄県の人はどこへ移住する",
+      "combinedScore": 0.562,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 10
+    },
+    {
+      "topicKey": "migration-28000",
+      "archetype": "G",
+      "metricKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "label": "兵庫県 の人口移動フロー (転出先/転入元)",
+      "source": "migration-flow",
+      "scores": {
+        "queryGap": 0.30968587193703334,
         "seasonality": 1,
         "surprise": 0,
         "competitionGap": 1
@@ -622,13 +464,38 @@
       "evidence": {
         "areaImp": 11,
         "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
-        "areaUrl": "/areas/01000"
+        "areaUrl": "/areas/28000"
       },
-      "suggestedTitle": "北海道の人はどこへ移住する",
-      "combinedScore": 0.567,
+      "suggestedTitle": "兵庫県の人はどこへ移住する",
+      "combinedScore": 0.558,
       "lane": "opportunity",
       "status": "pending",
-      "priority": 15
+      "priority": 11
+    },
+    {
+      "topicKey": "migration-34000",
+      "archetype": "G",
+      "metricKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "label": "広島県 の人口移動フロー (転出先/転入元)",
+      "source": "migration-flow",
+      "scores": {
+        "queryGap": 0.30968587193703334,
+        "seasonality": 1,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 11,
+        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
+        "areaUrl": "/areas/34000"
+      },
+      "suggestedTitle": "広島県の人はどこへ移住する",
+      "combinedScore": 0.558,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 12
     },
     {
       "topicKey": "migration-07000",
@@ -639,7 +506,7 @@
       "label": "福島県 の人口移動フロー (転出先/転入元)",
       "source": "migration-flow",
       "scores": {
-        "queryGap": 0.32323139574539606,
+        "queryGap": 0.29884192568505874,
         "seasonality": 1,
         "surprise": 0,
         "competitionGap": 1
@@ -650,10 +517,2626 @@
         "areaUrl": "/areas/07000"
       },
       "suggestedTitle": "福島県の人はどこへ移住する",
-      "combinedScore": 0.563,
+      "combinedScore": 0.555,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 13
+    },
+    {
+      "topicKey": "migration-42000",
+      "archetype": "G",
+      "metricKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "label": "長崎県 の人口移動フロー (転出先/転入元)",
+      "source": "migration-flow",
+      "scores": {
+        "queryGap": 0.29884192568505874,
+        "seasonality": 1,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 10,
+        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
+        "areaUrl": "/areas/42000"
+      },
+      "suggestedTitle": "長崎県の人はどこへ移住する",
+      "combinedScore": 0.555,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 14
+    },
+    {
+      "topicKey": "migration-20000",
+      "archetype": "G",
+      "metricKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "label": "長野県 の人口移動フロー (転出先/転入元)",
+      "source": "migration-flow",
+      "scores": {
+        "queryGap": 0.28696372650212526,
+        "seasonality": 1,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 9,
+        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
+        "areaUrl": "/areas/20000"
+      },
+      "suggestedTitle": "長野県の人はどこへ移住する",
+      "combinedScore": 0.55,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": null,
+      "done_at": "2026-09-01",
+      "published_slug": "nagano-migration-flow",
+      "measured": null
+    },
+    {
+      "topicKey": "migration-09000",
+      "archetype": "G",
+      "metricKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "label": "栃木県 の人口移動フロー (転出先/転入元)",
+      "source": "migration-flow",
+      "scores": {
+        "queryGap": 0.2738329864954481,
+        "seasonality": 1,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 8,
+        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
+        "areaUrl": "/areas/09000"
+      },
+      "suggestedTitle": "栃木県の人はどこへ移住する",
+      "combinedScore": 0.546,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 15
+    },
+    {
+      "topicKey": "migration-15000",
+      "archetype": "G",
+      "metricKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "label": "新潟県 の人口移動フロー (転出先/転入元)",
+      "source": "migration-flow",
+      "scores": {
+        "queryGap": 0.2738329864954481,
+        "seasonality": 1,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 8,
+        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
+        "areaUrl": "/areas/15000"
+      },
+      "suggestedTitle": "新潟県の人はどこへ移住する",
+      "combinedScore": 0.546,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": null,
+      "done_at": "2026-09-01",
+      "published_slug": "niigata-migration-flow",
+      "measured": null
+    },
+    {
+      "topicKey": "migration-16000",
+      "archetype": "G",
+      "metricKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "label": "富山県 の人口移動フロー (転出先/転入元)",
+      "source": "migration-flow",
+      "scores": {
+        "queryGap": 0.2738329864954481,
+        "seasonality": 1,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 8,
+        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
+        "areaUrl": "/areas/16000"
+      },
+      "suggestedTitle": "富山県の人はどこへ移住する",
+      "combinedScore": 0.546,
       "lane": "opportunity",
       "status": "pending",
       "priority": 16
+    },
+    {
+      "topicKey": "migration-38000",
+      "archetype": "G",
+      "metricKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "label": "愛媛県 の人口移動フロー (転出先/転入元)",
+      "source": "migration-flow",
+      "scores": {
+        "queryGap": 0.2591540680339639,
+        "seasonality": 1,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 7,
+        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
+        "areaUrl": "/areas/38000"
+      },
+      "suggestedTitle": "愛媛県の人はどこへ移住する",
+      "combinedScore": 0.541,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": null,
+      "done_at": "2026-09-02",
+      "published_slug": "ehime-migration-flow",
+      "measured": null
+    },
+    {
+      "topicKey": "gap-cram-school-establishment-count",
+      "archetype": "A",
+      "metricKeys": [
+        "cram-school-establishment-count"
+      ],
+      "label": "学習塾事業所数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4829443551327942,
+        "seasonality": 1,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 70,
+        "gscClicks": 2,
+        "gscPosition": 4.53,
+        "seasonLabel": "進学・受験",
+        "rankingUrl": "/ranking/cram-school-establishment-count"
+      },
+      "suggestedTitle": "学習塾事業所が多い県はどこ",
+      "combinedScore": 0.519,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 17
+    },
+    {
+      "topicKey": "gap-practical-nurse-annual-income",
+      "archetype": "A",
+      "metricKeys": [
+        "practical-nurse-annual-income"
+      ],
+      "label": "准看護師の平均年収",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.46758760020126755,
+        "seasonality": 1,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 61,
+        "gscClicks": 0,
+        "gscPosition": 14.67,
+        "seasonLabel": "ボーナス・貯蓄",
+        "rankingUrl": "/ranking/practical-nurse-annual-income"
+      },
+      "suggestedTitle": "准看護師の平均年収が多い県はどこ",
+      "combinedScore": 0.514,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 18
+    },
+    {
+      "topicKey": "migration-17000",
+      "archetype": "G",
+      "metricKeys": [
+        "population-migration-inter-prefecture"
+      ],
+      "label": "石川県 の人口移動フロー (転出先/転入元)",
+      "source": "migration-flow",
+      "scores": {
+        "queryGap": 0.08638468934465464,
+        "seasonality": 1,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 1,
+        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
+        "areaUrl": "/areas/17000"
+      },
+      "suggestedTitle": "石川県の人はどこへ移住する",
+      "combinedScore": 0.48,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": null,
+      "done_at": "2026-09-01",
+      "published_slug": "ishikawa-migration-flow",
+      "measured": null
+    },
+    {
+      "topicKey": "finance-gap-13000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "東京都 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.7,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 274,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/13000"
+      },
+      "suggestedTitle": "東京都 財政が厳しい市町村",
+      "combinedScore": 0.445,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 19
+    },
+    {
+      "topicKey": "finance-gap-14000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "神奈川県 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.44309151997960383,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 34,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/14000"
+      },
+      "suggestedTitle": "神奈川県 財政が厳しい市町村",
+      "combinedScore": 0.355,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": null,
+      "done_at": "2026-09-02",
+      "published_slug": "kanagawa-municipal-finance",
+      "measured": null
+    },
+    {
+      "topicKey": "finance-gap-04000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "宮城県 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.4319234467232732,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 31,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/04000"
+      },
+      "suggestedTitle": "宮城県 財政が厳しい市町村",
+      "combinedScore": 0.351,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 20
+    },
+    {
+      "topicKey": "finance-gap-23000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "愛知県 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.4279667092252045,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 30,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/23000"
+      },
+      "suggestedTitle": "愛知県 財政が厳しい市町村",
+      "combinedScore": 0.35,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 21
+    },
+    {
+      "topicKey": "gap-commuters-to-other-prefecture",
+      "archetype": "A",
+      "metricKeys": [
+        "commuters-to-other-prefecture"
+      ],
+      "label": "他県への通勤・通学者数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.49065453672499704,
+        "seasonality": 0.3,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 75,
+        "gscClicks": 2,
+        "gscPosition": 6.56,
+        "seasonLabel": "新生活・家電",
+        "rankingUrl": "/ranking/commuters-to-other-prefecture"
+      },
+      "suggestedTitle": "他県への通勤が多い県はどこ",
+      "combinedScore": 0.347,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 22
+    },
+    {
+      "topicKey": "finance-gap-27000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "大阪府 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.4152818615114426,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 27,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/27000"
+      },
+      "suggestedTitle": "大阪府 財政が厳しい市町村",
+      "combinedScore": 0.345,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 23
+    },
+    {
+      "topicKey": "finance-gap-22000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "静岡県 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.4011580743149412,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 24,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/22000"
+      },
+      "suggestedTitle": "静岡県 財政が厳しい市町村",
+      "combinedScore": 0.34,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 24
+    },
+    {
+      "topicKey": "finance-gap-10000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "群馬県 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.3907664943052834,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 22,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/10000"
+      },
+      "suggestedTitle": "群馬県 財政が厳しい市町村",
+      "combinedScore": 0.337,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 25
+    },
+    {
+      "topicKey": "finance-gap-08000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "茨城県 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.3852266150297134,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 21,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/08000"
+      },
+      "suggestedTitle": "茨城県 財政が厳しい市町村",
+      "combinedScore": 0.335,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 26
+    },
+    {
+      "topicKey": "gap-road-peak-travel-speed",
+      "archetype": "A",
+      "metricKeys": [
+        "road-peak-travel-speed"
+      ],
+      "label": "一般道路の混雑時旅行速度",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.45193572671943705,
+        "seasonality": 0.3,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 53,
+        "gscClicks": 2,
+        "gscPosition": 5.06,
+        "seasonLabel": "観光・宿泊",
+        "rankingUrl": "/ranking/road-peak-travel-speed"
+      },
+      "suggestedTitle": "一般道路の混雑時旅行速度が多い県はどこ",
+      "combinedScore": 0.333,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 27
+    },
+    {
+      "topicKey": "finance-gap-39000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "高知県 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.36021767584010267,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 17,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/39000"
+      },
+      "suggestedTitle": "高知県 財政が厳しい市町村",
+      "combinedScore": 0.326,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": null,
+      "done_at": "2026-09-01",
+      "published_slug": "kochi-municipal-finance",
+      "measured": null
+    },
+    {
+      "topicKey": "gap-disability-support-facility-count",
+      "archetype": "A",
+      "metricKeys": [
+        "disability-support-facility-count"
+      ],
+      "label": "障害者支援施設等数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.6363574028397084,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 274,
+        "gscClicks": 9,
+        "gscPosition": 7.06,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/disability-support-facility-count"
+      },
+      "suggestedTitle": "障害者支援施設等が多い県はどこ",
+      "combinedScore": 0.323,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 28
+    },
+    {
+      "topicKey": "gap-abortion-rate",
+      "archetype": "A",
+      "metricKeys": [
+        "abortion-rate"
+      ],
+      "label": "人工妊娠中絶実施率",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.634278519790319,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 269,
+        "gscClicks": 12,
+        "gscPosition": 5.88,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/abortion-rate"
+      },
+      "suggestedTitle": "人工妊娠中絶実施が多い県はどこ",
+      "combinedScore": 0.322,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 29
+    },
+    {
+      "topicKey": "finance-gap-01000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "北海道 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.33749553040519464,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 14,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/01000"
+      },
+      "suggestedTitle": "北海道 財政が厳しい市町村",
+      "combinedScore": 0.318,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 30
+    },
+    {
+      "topicKey": "finance-gap-46000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "鹿児島県 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.32889717216678793,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 13,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/46000"
+      },
+      "suggestedTitle": "鹿児島県 財政が厳しい市町村",
+      "combinedScore": 0.315,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 31
+    },
+    {
+      "topicKey": "finance-gap-12000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "千葉県 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.3196613354902397,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 12,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/12000"
+      },
+      "suggestedTitle": "千葉県 財政が厳しい市町村",
+      "combinedScore": 0.312,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 32
+    },
+    {
+      "topicKey": "finance-gap-26000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "京都府 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.3196613354902397,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 12,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/26000"
+      },
+      "suggestedTitle": "京都府 財政が厳しい市町村",
+      "combinedScore": 0.312,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 33
+    },
+    {
+      "topicKey": "finance-gap-30000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "和歌山県 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.3196613354902397,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 12,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/30000"
+      },
+      "suggestedTitle": "和歌山県 財政が厳しい市町村",
+      "combinedScore": 0.312,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 34
+    },
+    {
+      "topicKey": "finance-gap-44000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "大分県 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.3196613354902397,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 12,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/44000"
+      },
+      "suggestedTitle": "大分県 財政が厳しい市町村",
+      "combinedScore": 0.312,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 35
+    },
+    {
+      "topicKey": "finance-gap-47000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "沖縄県 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.3196613354902397,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 12,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/47000"
+      },
+      "suggestedTitle": "沖縄県 財政が厳しい市町村",
+      "combinedScore": 0.312,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": null,
+      "done_at": "2026-09-01",
+      "published_slug": "okinawa-municipal-finance",
+      "measured": null
+    },
+    {
+      "topicKey": "finance-gap-28000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "兵庫県 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.30968587193703334,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 11,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/28000"
+      },
+      "suggestedTitle": "兵庫県 財政が厳しい市町村",
+      "combinedScore": 0.308,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 36
+    },
+    {
+      "topicKey": "finance-gap-34000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "広島県 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.30968587193703334,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 11,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/34000"
+      },
+      "suggestedTitle": "広島県 財政が厳しい市町村",
+      "combinedScore": 0.308,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 37
+    },
+    {
+      "topicKey": "gap-high-school-students",
+      "archetype": "A",
+      "metricKeys": [
+        "high-school-students"
+      ],
+      "label": "高等学校生徒数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5914451589679489,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 184,
+        "gscClicks": 4,
+        "gscPosition": 8.67,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/high-school-students"
+      },
+      "suggestedTitle": "高等学校生徒が多い県はどこ",
+      "combinedScore": 0.307,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 38
+    },
+    {
+      "topicKey": "finance-gap-20000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "長野県 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.28696372650212526,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 9,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/20000"
+      },
+      "suggestedTitle": "長野県 財政が厳しい市町村",
+      "combinedScore": 0.3,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": null,
+      "done_at": "2026-09-02",
+      "published_slug": "nagano-municipal-finance",
+      "measured": null
+    },
+    {
+      "topicKey": "gap-labor-force-population-city",
+      "archetype": "A",
+      "metricKeys": [
+        "labor-force-population-city"
+      ],
+      "label": "労働力人口",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5622701841848611,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 142,
+        "gscClicks": 5,
+        "gscPosition": 6.87,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/labor-force-population-city"
+      },
+      "suggestedTitle": "労働力人口が多い県はどこ",
+      "combinedScore": 0.297,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 39
+    },
+    {
+      "topicKey": "gap-single-mother-households-1-child",
+      "archetype": "A",
+      "metricKeys": [
+        "single-mother-households-1-child"
+      ],
+      "label": "子供が1人の母子世帯数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5606744402360753,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 140,
+        "gscClicks": 5,
+        "gscPosition": 6.93,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/single-mother-households-1-child"
+      },
+      "suggestedTitle": "子供が1人の母子世帯が多い県はどこ",
+      "combinedScore": 0.296,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 40
+    },
+    {
+      "topicKey": "gap-workers-by-place-of-work",
+      "archetype": "A",
+      "metricKeys": [
+        "workers-by-place-of-work"
+      ],
+      "label": "従業地による就業者数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5590558991752049,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 138,
+        "gscClicks": 2,
+        "gscPosition": 5.91,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/workers-by-place-of-work"
+      },
+      "suggestedTitle": "従業地による就業者が多い県はどこ",
+      "combinedScore": 0.296,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 41
+    },
+    {
+      "topicKey": "finance-gap-15000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "新潟県 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.2738329864954481,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 8,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/15000"
+      },
+      "suggestedTitle": "新潟県 財政が厳しい市町村",
+      "combinedScore": 0.296,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": null,
+      "done_at": "2026-09-02",
+      "published_slug": "niigata-municipal-finance",
+      "measured": null
+    },
+    {
+      "topicKey": "finance-gap-16000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "富山県 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.2738329864954481,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 8,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/16000"
+      },
+      "suggestedTitle": "富山県 財政が厳しい市町村",
+      "combinedScore": 0.296,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": null,
+      "done_at": "2026-09-01",
+      "published_slug": "toyama-municipal-finance",
+      "measured": null
+    },
+    {
+      "topicKey": "gap-general-merchandise-store-count",
+      "archetype": "A",
+      "metricKeys": [
+        "general-merchandise-store-count"
+      ],
+      "label": "各種商品小売店数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5565838895292613,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 135,
+        "gscClicks": 1,
+        "gscPosition": 6.76,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/general-merchandise-store-count"
+      },
+      "suggestedTitle": "各種商品小売店が多い県はどこ",
+      "combinedScore": 0.295,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 42
+    },
+    {
+      "topicKey": "gap-eggs-group-consumption-expenditure",
+      "archetype": "D2",
+      "metricKeys": [
+        "eggs-group-consumption-expenditure"
+      ],
+      "label": "卵消費支出額",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4978732802802409,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.6
+      },
+      "evidence": {
+        "gscImp": 80,
+        "gscClicks": 2,
+        "gscPosition": 4.59,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/eggs-group-consumption-expenditure"
+      },
+      "suggestedTitle": "卵消費支消費量 日本一はどこ",
+      "combinedScore": 0.294,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 43
+    },
+    {
+      "topicKey": "gap-workers-in-own-municipality",
+      "archetype": "A",
+      "metricKeys": [
+        "workers-in-own-municipality"
+      ],
+      "label": "自市区町村で従業している就業者数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.550597050538978,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 128,
+        "gscClicks": 3,
+        "gscPosition": 6.06,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/workers-in-own-municipality"
+      },
+      "suggestedTitle": "自市区町村で従業している就業者が多い県はどこ",
+      "combinedScore": 0.293,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 44
+    },
+    {
+      "topicKey": "gap-high-school-club-per100-rugby-male",
+      "archetype": "A",
+      "metricKeys": [
+        "high-school-club-per100-rugby-male"
+      ],
+      "label": "高校男子 100人あたり ラグビー部員数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5424034126687113,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 119,
+        "gscClicks": 3,
+        "gscPosition": 7.16,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/high-school-club-per100-rugby-male"
+      },
+      "suggestedTitle": "高校男子 100人あたり ラグビー部員が多い県はどこ",
+      "combinedScore": 0.29,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": null,
+      "done_at": "2026-12-07",
+      "published_slug": "high-school-club-per100-rugby-male-prefecture-gap",
+      "measured": null
+    },
+    {
+      "topicKey": "gap-total-expenditure-municipal",
+      "archetype": "A",
+      "metricKeys": [
+        "total-expenditure-municipal"
+      ],
+      "label": "歳出決算総額",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5385625042532811,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 115,
+        "gscClicks": 3,
+        "gscPosition": 5.6,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/total-expenditure-municipal"
+      },
+      "suggestedTitle": "歳出決算総が多い県はどこ",
+      "combinedScore": 0.288,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 45
+    },
+    {
+      "topicKey": "gap-per-capita-public-assistance-expenditure-protected-pref-municipal",
+      "archetype": "A",
+      "metricKeys": [
+        "per-capita-public-assistance-expenditure-protected-pref-municipal"
+      ],
+      "label": "生活保護費",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5272748470336595,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 104,
+        "gscClicks": 3,
+        "gscPosition": 5.64,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/per-capita-public-assistance-expenditure-protected-pref-municipal"
+      },
+      "suggestedTitle": "生活保護費が多い県はどこ",
+      "combinedScore": 0.285,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 46
+    },
+    {
+      "topicKey": "gap-umbrella-consumption-quantity",
+      "archetype": "D2",
+      "metricKeys": [
+        "umbrella-consumption-quantity"
+      ],
+      "label": "傘購入数量",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4694003740328378,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.6
+      },
+      "evidence": {
+        "gscImp": 62,
+        "gscClicks": 11,
+        "gscPosition": 4.66,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/umbrella-consumption-quantity"
+      },
+      "suggestedTitle": "傘購入数消費量 日本一はどこ",
+      "combinedScore": 0.284,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 47
+    },
+    {
+      "topicKey": "gap-waste-per-capita-per-day",
+      "archetype": "A",
+      "metricKeys": [
+        "waste-per-capita-per-day"
+      ],
+      "label": "1人1日当たりのごみ排出量",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.525096011664245,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 102,
+        "gscClicks": 3,
+        "gscPosition": 5.59,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/waste-per-capita-per-day"
+      },
+      "suggestedTitle": "1人1日当たりのごみ排出量が多い県はどこ",
+      "combinedScore": 0.284,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 48
+    },
+    {
+      "topicKey": "gap-konbu-tsukudani-consumption-expenditure",
+      "archetype": "D2",
+      "metricKeys": [
+        "konbu-tsukudani-consumption-expenditure"
+      ],
+      "label": "こんぶつくだ煮消費支出額",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4638726461594549,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.6
+      },
+      "evidence": {
+        "gscImp": 59,
+        "gscClicks": 2,
+        "gscPosition": 5.51,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/konbu-tsukudani-consumption-expenditure"
+      },
+      "suggestedTitle": "こんぶつくだ煮消費量 日本一はどこ",
+      "combinedScore": 0.282,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 49
+    },
+    {
+      "topicKey": "gap-sports-participation-rate-badminton",
+      "archetype": "A",
+      "metricKeys": [
+        "sports-participation-rate-badminton"
+      ],
+      "label": "バドミントンの行動者率",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5135251537620714,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 92,
+        "gscClicks": 2,
+        "gscPosition": 6.4,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/sports-participation-rate-badminton"
+      },
+      "suggestedTitle": "バドミントンの行動者が多い県はどこ",
+      "combinedScore": 0.28,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 50
+    },
+    {
+      "topicKey": "gap-business-tax",
+      "archetype": "A",
+      "metricKeys": [
+        "business-tax"
+      ],
+      "label": "事業税",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5098101997202588,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 89,
+        "gscClicks": 12,
+        "gscPosition": 6.98,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/business-tax"
+      },
+      "suggestedTitle": "事業税が多い県はどこ",
+      "combinedScore": 0.278,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 51
+    },
+    {
+      "topicKey": "gap-onigiri-consumption-expenditure",
+      "archetype": "D2",
+      "metricKeys": [
+        "onigiri-consumption-expenditure"
+      ],
+      "label": "おにぎり・その他消費支出額",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4454599100715523,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.6
+      },
+      "evidence": {
+        "gscImp": 50,
+        "gscClicks": 11,
+        "gscPosition": 3.3,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/onigiri-consumption-expenditure"
+      },
+      "suggestedTitle": "おにぎり消費量 日本一はどこ",
+      "combinedScore": 0.276,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 52
+    },
+    {
+      "topicKey": "gap-special-nursing-home-count",
+      "archetype": "A",
+      "metricKeys": [
+        "special-nursing-home-count"
+      ],
+      "label": "介護老人福祉施設数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5019935869812903,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 83,
+        "gscClicks": 7,
+        "gscPosition": 6.52,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/special-nursing-home-count"
+      },
+      "suggestedTitle": "介護老人福祉施設が多い県はどこ",
+      "combinedScore": 0.276,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 53
+    },
+    {
+      "topicKey": "gap-commercial-district-area",
+      "archetype": "A",
+      "metricKeys": [
+        "commercial-district-area"
+      ],
+      "label": "商業地域面積",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.5033343830723741,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 84,
+        "gscClicks": 3,
+        "gscPosition": 6.74,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/commercial-district-area"
+      },
+      "suggestedTitle": "商業地域面積が多い県はどこ",
+      "combinedScore": 0.276,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 54
+    },
+    {
+      "topicKey": "gap-powdered-milk-consumption-expenditure",
+      "archetype": "D2",
+      "metricKeys": [
+        "powdered-milk-consumption-expenditure"
+      ],
+      "label": "粉ミルク消費支出額",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4454599100715523,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.6
+      },
+      "evidence": {
+        "gscImp": 50,
+        "gscClicks": 1,
+        "gscPosition": 3.04,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/powdered-milk-consumption-expenditure"
+      },
+      "suggestedTitle": "粉ミルク消費量 日本一はどこ",
+      "combinedScore": 0.276,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 55
+    },
+    {
+      "topicKey": "gap-library-staff",
+      "archetype": "A",
+      "metricKeys": [
+        "library-staff"
+      ],
+      "label": "図書館職員数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4992634320451176,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 81,
+        "gscClicks": 13,
+        "gscPosition": 4.81,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/library-staff"
+      },
+      "suggestedTitle": "図書館職員が多い県はどこ",
+      "combinedScore": 0.275,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 56
+    },
+    {
+      "topicKey": "gap-retail-sales-area-by-class",
+      "archetype": "A",
+      "metricKeys": [
+        "retail-sales-area-by-class"
+      ],
+      "label": "小売業売場面積（経済センサス活動調査・小売計）",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4978732802802409,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 80,
+        "gscClicks": 6,
+        "gscPosition": 5.71,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/retail-sales-area-by-class"
+      },
+      "suggestedTitle": "小売業売場面積が多い県はどこ",
+      "combinedScore": 0.274,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 57
+    },
+    {
+      "topicKey": "gap-regional-household-co2-emissions-estimate",
+      "archetype": "A",
+      "metricKeys": [
+        "regional-household-co2-emissions-estimate"
+      ],
+      "label": "家庭部門のCO₂排出量推計",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4978732802802409,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 80,
+        "gscClicks": 3,
+        "gscPosition": 4.92,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/regional-household-co2-emissions-estimate"
+      },
+      "suggestedTitle": "家庭部門のCO₂排出量推計が多い県はどこ",
+      "combinedScore": 0.274,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 58
+    },
+    {
+      "topicKey": "gap-ordinary-tax-local",
+      "archetype": "A",
+      "metricKeys": [
+        "ordinary-tax-local"
+      ],
+      "label": "普通税（地方税）",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.49065453672499704,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 75,
+        "gscClicks": 0,
+        "gscPosition": 11.33,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/ordinary-tax-local"
+      },
+      "suggestedTitle": "普通税が多い県はどこ",
+      "combinedScore": 0.272,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 59
+    },
+    {
+      "topicKey": "gap-sanitation-expense-municipal",
+      "archetype": "A",
+      "metricKeys": [
+        "sanitation-expense-municipal"
+      ],
+      "label": "衛生費",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4876331324063232,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 73,
+        "gscClicks": 2,
+        "gscPosition": 5.13,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/sanitation-expense-municipal"
+      },
+      "suggestedTitle": "衛生費が多い県はどこ",
+      "combinedScore": 0.271,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 60
+    },
+    {
+      "topicKey": "gap-athletics-stadium-count-public",
+      "archetype": "A",
+      "metricKeys": [
+        "athletics-stadium-count-public"
+      ],
+      "label": "陸上競技場数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4860916671666675,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 72,
+        "gscClicks": 6,
+        "gscPosition": 5.03,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/athletics-stadium-count-public"
+      },
+      "suggestedTitle": "陸上競技場が多い県はどこ",
+      "combinedScore": 0.27,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 61
+    },
+    {
+      "topicKey": "gap-per-capita-national-tax-collected",
+      "archetype": "A",
+      "metricKeys": [
+        "per-capita-national-tax-collected"
+      ],
+      "label": "国税徴収決定済額",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4829443551327942,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 70,
+        "gscClicks": 1,
+        "gscPosition": 6.17,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/per-capita-national-tax-collected"
+      },
+      "suggestedTitle": "国税徴収決定済が多い県はどこ",
+      "combinedScore": 0.269,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 62
+    },
+    {
+      "topicKey": "gap-resident-registry-population-japanese",
+      "archetype": "A",
+      "metricKeys": [
+        "resident-registry-population-japanese"
+      ],
+      "label": "住民基本台帳の日本人人口",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4797071078313286,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 68,
+        "gscClicks": 1,
+        "gscPosition": 34.6,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/resident-registry-population-japanese"
+      },
+      "suggestedTitle": "住民基本台帳の日本人人口が多い県はどこ",
+      "combinedScore": 0.268,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 63
+    },
+    {
+      "topicKey": "gap-sole-proprietor-sales-per-worker",
+      "archetype": "A",
+      "metricKeys": [
+        "sole-proprietor-sales-per-worker"
+      ],
+      "label": "個人企業の従業者1人当たり売上高",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4780531230200049,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 67,
+        "gscClicks": 5,
+        "gscPosition": 8.33,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/sole-proprietor-sales-per-worker"
+      },
+      "suggestedTitle": "個人企業の従業者1人当たり売上高が多い県はどこ",
+      "combinedScore": 0.267,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 64
+    },
+    {
+      "topicKey": "gap-national-health-insurance-enrollees-per-1000",
+      "archetype": "A",
+      "metricKeys": [
+        "national-health-insurance-enrollees-per-1000"
+      ],
+      "label": "国民健康保険被保険者数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4763746338401634,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 66,
+        "gscClicks": 4,
+        "gscPosition": 5.64,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/national-health-insurance-enrollees-per-1000"
+      },
+      "suggestedTitle": "国民健康保険被保険者が多い県はどこ",
+      "combinedScore": 0.267,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 65
+    },
+    {
+      "topicKey": "gap-gender-wage-gap",
+      "archetype": "A",
+      "metricKeys": [
+        "gender-wage-gap"
+      ],
+      "label": "男女間賃金格差（女性/男性）",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4780531230200049,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 67,
+        "gscClicks": 2,
+        "gscPosition": 7.07,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/gender-wage-gap"
+      },
+      "suggestedTitle": "男女間賃金格差が多い県はどこ",
+      "combinedScore": 0.267,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 66
+    },
+    {
+      "topicKey": "gap-public-assistance-expense-municipal",
+      "archetype": "A",
+      "metricKeys": [
+        "public-assistance-expense-municipal"
+      ],
+      "label": "扶助費",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.474670903277261,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 65,
+        "gscClicks": 6,
+        "gscPosition": 7.75,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/public-assistance-expense-municipal"
+      },
+      "suggestedTitle": "扶助費が多い県はどこ",
+      "combinedScore": 0.266,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 67
+    },
+    {
+      "topicKey": "gap-japan-health-insurance-society-enrollees-per-1000",
+      "archetype": "A",
+      "metricKeys": [
+        "japan-health-insurance-society-enrollees-per-1000"
+      ],
+      "label": "全国保険協会管掌健康保険加入者数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4729411605577985,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 64,
+        "gscClicks": 1,
+        "gscPosition": 8.56,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/japan-health-insurance-society-enrollees-per-1000"
+      },
+      "suggestedTitle": "全国保険協会管掌健康保険加入者が多い県はどこ",
+      "combinedScore": 0.266,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 68
+    },
+    {
+      "topicKey": "gap-traffic-accident-casualties-elderly-65plus",
+      "archetype": "A",
+      "metricKeys": [
+        "traffic-accident-casualties-elderly-65plus"
+      ],
+      "label": "交通事故死傷者数（高齢者）",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4711845990555383,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 63,
+        "gscClicks": 8,
+        "gscPosition": 7.62,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/traffic-accident-casualties-elderly-65plus"
+      },
+      "suggestedTitle": "交通事故死傷者が多い県はどこ",
+      "combinedScore": 0.265,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 69
+    },
+    {
+      "topicKey": "gap-factory-establishment-count",
+      "archetype": "A",
+      "metricKeys": [
+        "factory-establishment-count"
+      ],
+      "label": "工場立地件数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4694003740328378,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 62,
+        "gscClicks": 4,
+        "gscPosition": 6.03,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/factory-establishment-count"
+      },
+      "suggestedTitle": "工場立地件が多い県はどこ",
+      "combinedScore": 0.264,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 70
+    },
+    {
+      "topicKey": "gap-voter-turnout-pref-assembly",
+      "archetype": "A",
+      "metricKeys": [
+        "voter-turnout-pref-assembly"
+      ],
+      "label": "都道府県議会議員選挙投票率",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4694003740328378,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 62,
+        "gscClicks": 3,
+        "gscPosition": 7.77,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/voter-turnout-pref-assembly"
+      },
+      "suggestedTitle": "都道府県議会議員選挙投票が多い県はどこ",
+      "combinedScore": 0.264,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 71
+    },
+    {
+      "topicKey": "gap-baseball-field-public",
+      "archetype": "A",
+      "metricKeys": [
+        "baseball-field-public"
+      ],
+      "label": "野球場・ソフトボール場数（公共）",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.46758760020126755,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 61,
+        "gscClicks": 1,
+        "gscPosition": 4.25,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/baseball-field-public"
+      },
+      "suggestedTitle": "野球場が多い県はどこ",
+      "combinedScore": 0.264,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 72
+    },
+    {
+      "topicKey": "gap-health-checkup-fast-walking-rate",
+      "archetype": "A",
+      "metricKeys": [
+        "health-checkup-fast-walking-rate"
+      ],
+      "label": "同年代の同性より歩く速度が速い人の割合",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4657453490838799,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 60,
+        "gscClicks": 2,
+        "gscPosition": 7.5,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/health-checkup-fast-walking-rate"
+      },
+      "suggestedTitle": "同年代の同性より歩く速度が速い人のが多い県はどこ",
+      "combinedScore": 0.263,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 73
+    },
+    {
+      "topicKey": "gap-cleaning-shop-count-per-100k",
+      "archetype": "A",
+      "metricKeys": [
+        "cleaning-shop-count-per-100k"
+      ],
+      "label": "クリーニング業数",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4657453490838799,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 60,
+        "gscClicks": 1,
+        "gscPosition": 5.82,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/cleaning-shop-count-per-100k"
+      },
+      "suggestedTitle": "クリーニング業が多い県はどこ",
+      "combinedScore": 0.263,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 74
+    },
+    {
+      "topicKey": "gap-enterprise-net-value-added-all-industries",
+      "archetype": "A",
+      "metricKeys": [
+        "enterprise-net-value-added-all-industries"
+      ],
+      "label": "全産業の企業純付加価値額",
+      "source": "gsc-gap",
+      "scores": {
+        "queryGap": 0.4638726461594549,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0.5
+      },
+      "evidence": {
+        "gscImp": 59,
+        "gscClicks": 6,
+        "gscPosition": 5.31,
+        "seasonLabel": null,
+        "rankingUrl": "/ranking/enterprise-net-value-added-all-industries"
+      },
+      "suggestedTitle": "全産業の企業純付加価値が多い県はどこ",
+      "combinedScore": 0.262,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 75
+    },
+    {
+      "topicKey": "finance-gap-17000",
+      "archetype": "F",
+      "metricKeys": [],
+      "label": "石川県 市区町村の財政格差 (決算カード)",
+      "source": "finance-cards",
+      "scores": {
+        "queryGap": 0.08638468934465464,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 1
+      },
+      "evidence": {
+        "areaImp": 1,
+        "dataPath": "apps/web/public/finance-cards/cities/",
+        "areaUrl": "/areas/17000"
+      },
+      "suggestedTitle": "石川県 財政が厳しい市町村",
+      "combinedScore": 0.23,
+      "lane": "opportunity",
+      "status": "done",
+      "priority": null,
+      "done_at": "2026-09-02",
+      "published_slug": "ishikawa-municipal-finance",
+      "measured": null
+    },
+    {
+      "topicKey": "corr-employed-people-ratio-primary--residential-telephone-subscription-count-per-1000",
+      "archetype": "B",
+      "metricKeys": [
+        "employed-people-ratio-primary",
+        "residential-telephone-subscription-count-per-1000"
+      ],
+      "label": "第1次産業就業者比率 × 住宅用電話加入数 (r=0.77)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.7449294465883302,
+        "seasonality": 1,
+        "surprise": 0.765,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": 0.765,
+        "partialRPopulation": 0.676,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "laborwage",
+          "construction"
+        ],
+        "gscImp": 716,
+        "rankingUrls": [
+          "/ranking/employed-people-ratio-primary",
+          "/ranking/residential-telephone-subscription-count-per-1000"
+        ]
+      },
+      "suggestedTitle": "第1次産業就業者が多い県は住宅用電話加入も多い?",
+      "combinedScore": 0.824,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 76
+    },
+    {
+      "topicKey": "corr-annual-sunshine-duration--manufacturing-industry-annual-income",
+      "archetype": "B",
+      "metricKeys": [
+        "annual-sunshine-duration",
+        "manufacturing-industry-annual-income"
+      ],
+      "label": "年間日照時間 × 製造業で働く人の平均年収 (r=0.71)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.7115433966227246,
+        "seasonality": 1,
+        "surprise": 0.71,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": 0.71,
+        "partialRPopulation": 0.644,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "landweather",
+          "laborwage"
+        ],
+        "gscImp": 533,
+        "rankingUrls": [
+          "/ranking/annual-sunshine-duration",
+          "/ranking/manufacturing-industry-annual-income"
+        ]
+      },
+      "suggestedTitle": "年間日照時間が多い県は製造業で働く人の平均年収も多い?",
+      "combinedScore": 0.801,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 77
+    },
+    {
+      "topicKey": "corr-annual-sunshine-duration--electrician-annual-income",
+      "archetype": "B",
+      "metricKeys": [
+        "annual-sunshine-duration",
+        "electrician-annual-income"
+      ],
+      "label": "年間日照時間 × 電気工事従事者の平均年収 (r=0.66)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.7115433966227246,
+        "seasonality": 1,
+        "surprise": 0.663,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": 0.663,
+        "partialRPopulation": 0.619,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "landweather",
+          "construction"
+        ],
+        "gscImp": 533,
+        "rankingUrls": [
+          "/ranking/annual-sunshine-duration",
+          "/ranking/electrician-annual-income"
+        ]
+      },
+      "suggestedTitle": "年間日照時間が多い県は電気工事従事者の平均年収も多い?",
+      "combinedScore": 0.792,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 78
+    },
+    {
+      "topicKey": "corr-total-area-excluding-northern-territories-and-takeshima--total-assessed-land-area",
+      "archetype": "B",
+      "metricKeys": [
+        "total-area-excluding-northern-territories-and-takeshima",
+        "total-assessed-land-area"
+      ],
+      "label": "総面積 × 評価総地積 (r=0.99)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.8777223945468882,
+        "seasonality": 0,
+        "surprise": 0.987,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": 0.987,
+        "partialRPopulation": 0.987,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "landweather",
+          "administrativefinancial"
+        ],
+        "gscImp": 2314,
+        "rankingUrls": [
+          "/ranking/total-area-excluding-northern-territories-and-takeshima",
+          "/ranking/total-assessed-land-area"
+        ]
+      },
+      "suggestedTitle": "総面積が多い県は評価総地積も多い?",
+      "combinedScore": 0.665,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 79
+    },
+    {
+      "topicKey": "corr-food-self-sufficiency-rate-calorie--road-peak-travel-speed",
+      "archetype": "B",
+      "metricKeys": [
+        "food-self-sufficiency-rate-calorie",
+        "road-peak-travel-speed"
+      ],
+      "label": "食料自給率（カロリーベース） × 一般道路の混雑時旅行速度 (r=0.75)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.7569137602760169,
+        "seasonality": 0.3,
+        "surprise": 0.75,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": 0.75,
+        "partialRPopulation": 0.756,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "agriculture",
+          "infrastructure"
+        ],
+        "gscImp": 796,
+        "rankingUrls": [
+          "/ranking/food-self-sufficiency-rate-calorie",
+          "/ranking/road-peak-travel-speed"
+        ]
+      },
+      "suggestedTitle": "食料自給が多い県は一般道路の混雑時旅行速度も多い?",
+      "combinedScore": 0.65,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 80
+    },
+    {
+      "topicKey": "corr-garbage-total-output--study-participation-rate-business",
+      "archetype": "B",
+      "metricKeys": [
+        "garbage-total-output",
+        "study-participation-rate-business"
+      ],
+      "label": "ごみ総排出量 × 商業実務・ビジネス関係の行動者率 (r=0.80)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.8629498313807461,
+        "seasonality": 0,
+        "surprise": 0.798,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": 0.798,
+        "partialRPopulation": -0.471,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "safetyenvironment",
+          "educationsports"
+        ],
+        "gscImp": 2031,
+        "rankingUrls": [
+          "/ranking/garbage-total-output",
+          "/ranking/study-participation-rate-business"
+        ]
+      },
+      "suggestedTitle": "ごみ総排出量が多い県は商業実務も多い?",
+      "combinedScore": 0.622,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 81
+    },
+    {
+      "topicKey": "corr-dual-income-household-ratio--elderly-workers-ratio",
+      "archetype": "B",
+      "metricKeys": [
+        "dual-income-household-ratio",
+        "elderly-workers-ratio"
+      ],
+      "label": "共働き世帯割合 × 高齢就業者割合 (r=0.77)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.8198479215460664,
+        "seasonality": 0,
+        "surprise": 0.772,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": 0.772,
+        "partialRPopulation": 0.744,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "population",
+          "laborwage"
+        ],
+        "gscImp": 1388,
+        "rankingUrls": [
+          "/ranking/dual-income-household-ratio",
+          "/ranking/elderly-workers-ratio"
+        ]
+      },
+      "suggestedTitle": "共働き世帯が多い県は高齢就業者も多い?",
+      "combinedScore": 0.601,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 82
+    },
+    {
+      "topicKey": "corr-high-school-count--total-assessed-land-area-ratio-residential",
+      "archetype": "B",
+      "metricKeys": [
+        "high-school-count",
+        "total-assessed-land-area-ratio-residential"
+      ],
+      "label": "高等学校数 × 評価総地積割合 (r=0.76)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.8148450802160143,
+        "seasonality": 0,
+        "surprise": 0.758,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": 0.758,
+        "partialRPopulation": -0.682,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "educationsports",
+          "landweather"
+        ],
+        "gscImp": 1328,
+        "rankingUrls": [
+          "/ranking/high-school-count",
+          "/ranking/total-assessed-land-area-ratio-residential"
+        ]
+      },
+      "suggestedTitle": "高等学校が多い県は評価総地積も多い?",
+      "combinedScore": 0.597,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 83
+    },
+    {
+      "topicKey": "corr-habitable-area--total-assessed-land-area",
+      "archetype": "B",
+      "metricKeys": [
+        "habitable-area",
+        "total-assessed-land-area"
+      ],
+      "label": "可住地面積 × 評価総地積 (r=0.97)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.6934048944505159,
+        "seasonality": 0,
+        "surprise": 0.974,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": 0.974,
+        "partialRPopulation": 0.979,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "landweather",
+          "administrativefinancial"
+        ],
+        "gscImp": 454,
+        "rankingUrls": [
+          "/ranking/habitable-area",
+          "/ranking/total-assessed-land-area"
+        ]
+      },
+      "suggestedTitle": "可住地面積が多い県は評価総地積も多い?",
+      "combinedScore": 0.597,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 84
+    },
+    {
+      "topicKey": "corr-municipal-resident-tax--per-capita-inhabitant-tax-pref-municipal",
+      "archetype": "B",
+      "metricKeys": [
+        "municipal-resident-tax",
+        "per-capita-inhabitant-tax-pref-municipal"
+      ],
+      "label": "市町村民税 × 住民税 (r=0.88)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.7171317267694968,
+        "seasonality": 0,
+        "surprise": 0.881,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": 0.881,
+        "partialRPopulation": 0.63,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "administrativefinancial",
+          "economy"
+        ],
+        "gscImp": 560,
+        "rankingUrls": [
+          "/ranking/municipal-resident-tax",
+          "/ranking/per-capita-inhabitant-tax-pref-municipal"
+        ]
+      },
+      "suggestedTitle": "市町村民税が多い県は住民税も多い?",
+      "combinedScore": 0.587,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 85
+    },
+    {
+      "topicKey": "corr-dual-income-household-ratio--public-assistance-nursing-beneficiaries-per-1000",
+      "archetype": "B",
+      "metricKeys": [
+        "dual-income-household-ratio",
+        "public-assistance-nursing-beneficiaries-per-1000"
+      ],
+      "label": "共働き世帯割合 × 生活保護介護扶助人員 (r=-0.70)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.8198479215460664,
+        "seasonality": 0,
+        "surprise": 0.696,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": -0.696,
+        "partialRPopulation": -0.716,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "population",
+          "socialsecurity"
+        ],
+        "gscImp": 1388,
+        "rankingUrls": [
+          "/ranking/dual-income-household-ratio",
+          "/ranking/public-assistance-nursing-beneficiaries-per-1000"
+        ]
+      },
+      "suggestedTitle": "共働き世帯が多い県は生活保護介護扶助人員が少ない?",
+      "combinedScore": 0.586,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 86
+    },
+    {
+      "topicKey": "corr-day-time-population-ratio--elderly-general-worker-old-population-ratio",
+      "archetype": "B",
+      "metricKeys": [
+        "day-time-population-ratio",
+        "elderly-general-worker-old-population-ratio"
+      ],
+      "label": "昼夜間人口比率 × 高齢一般労働者割合 (r=0.71)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.8068090433657212,
+        "seasonality": 0,
+        "surprise": 0.713,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": 0.713,
+        "partialRPopulation": 0.706,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "population",
+          "laborwage"
+        ],
+        "gscImp": 1237,
+        "rankingUrls": [
+          "/ranking/day-time-population-ratio",
+          "/ranking/elderly-general-worker-old-population-ratio"
+        ]
+      },
+      "suggestedTitle": "昼夜間人口が多い県は高齢一般労働者も多い?",
+      "combinedScore": 0.585,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 87
+    },
+    {
+      "topicKey": "corr-port-ships-tonnage--regional-co2-emissions-estimate",
+      "archetype": "B",
+      "metricKeys": [
+        "regional-co2-emissions-estimate",
+        "port-ships-tonnage"
+      ],
+      "label": "地域のCO₂排出量推計 × 入港船舶総トン数（港湾統計） (r=0.81)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.7442956214532795,
+        "seasonality": 0,
+        "surprise": 0.813,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": 0.813,
+        "partialRPopulation": 0.529,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "safetyenvironment",
+          "infrastructure"
+        ],
+        "gscImp": 712,
+        "rankingUrls": [
+          "/ranking/regional-co2-emissions-estimate",
+          "/ranking/port-ships-tonnage"
+        ]
+      },
+      "suggestedTitle": "地域のCO₂排出量推計が多い県は入港船舶総トンも多い?",
+      "combinedScore": 0.583,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 88
+    },
+    {
+      "topicKey": "corr-day-time-population-ratio--japan-health-insurance-society-enrollees-per-1000",
+      "archetype": "B",
+      "metricKeys": [
+        "day-time-population-ratio",
+        "japan-health-insurance-society-enrollees-per-1000"
+      ],
+      "label": "昼夜間人口比率 × 全国保険協会管掌健康保険加入者数 (r=0.70)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.8068090433657212,
+        "seasonality": 0,
+        "surprise": 0.699,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": 0.699,
+        "partialRPopulation": 0.802,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "population",
+          "socialsecurity"
+        ],
+        "gscImp": 1237,
+        "rankingUrls": [
+          "/ranking/day-time-population-ratio",
+          "/ranking/japan-health-insurance-society-enrollees-per-1000"
+        ]
+      },
+      "suggestedTitle": "昼夜間人口が多い県は全国保険協会管掌健康保険加入者も多い?",
+      "combinedScore": 0.582,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 89
+    },
+    {
+      "topicKey": "corr-elementary-school-count--total-assessed-land-area-ratio-residential",
+      "archetype": "B",
+      "metricKeys": [
+        "elementary-school-count",
+        "total-assessed-land-area-ratio-residential"
+      ],
+      "label": "小学校数 × 評価総地積割合 (r=0.76)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.7708095738023883,
+        "seasonality": 0,
+        "surprise": 0.761,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": 0.761,
+        "partialRPopulation": -0.589,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "educationsports",
+          "landweather"
+        ],
+        "gscImp": 900,
+        "rankingUrls": [
+          "/ranking/elementary-school-count",
+          "/ranking/total-assessed-land-area-ratio-residential"
+        ]
+      },
+      "suggestedTitle": "小学校が多い県は評価総地積も多い?",
+      "combinedScore": 0.582,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 90
+    },
+    {
+      "topicKey": "corr-fire-department-emergency-car-count-per-100k--middle-school-students-1-per",
+      "archetype": "B",
+      "metricKeys": [
+        "middle-school-students-1-per",
+        "fire-department-emergency-car-count-per-100k"
+      ],
+      "label": "中学校生徒数 × 救急自動車数 (r=-0.86)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.7036358196497245,
+        "seasonality": 0,
+        "surprise": 0.864,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": -0.864,
+        "partialRPopulation": -0.733,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "educationsports",
+          "safetyenvironment"
+        ],
+        "gscImp": 497,
+        "rankingUrls": [
+          "/ranking/middle-school-students-1-per",
+          "/ranking/fire-department-emergency-car-count-per-100k"
+        ]
+      },
+      "suggestedTitle": "中学校生徒が多い県は救急自動車が少ない?",
+      "combinedScore": 0.579,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 91
+    },
+    {
+      "topicKey": "corr-road-expressway-length--total-assessed-land-area",
+      "archetype": "B",
+      "metricKeys": [
+        "road-expressway-length",
+        "total-assessed-land-area"
+      ],
+      "label": "道路実延長（高速道路） × 評価総地積 (r=0.80)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.7102632028050302,
+        "seasonality": 0,
+        "surprise": 0.802,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": 0.802,
+        "partialRPopulation": 0.802,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "infrastructure",
+          "administrativefinancial"
+        ],
+        "gscImp": 527,
+        "rankingUrls": [
+          "/ranking/road-expressway-length",
+          "/ranking/total-assessed-land-area"
+        ]
+      },
+      "suggestedTitle": "道路実延長が多い県は評価総地積も多い?",
+      "combinedScore": 0.569,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 92
+    },
+    {
+      "topicKey": "corr-employed-people-ratio-primary--per-capita-inhabitant-tax-pref-municipal",
+      "archetype": "B",
+      "metricKeys": [
+        "employed-people-ratio-primary",
+        "per-capita-inhabitant-tax-pref-municipal"
+      ],
+      "label": "第1次産業就業者比率 × 住民税 (r=-0.73)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.7449294465883302,
+        "seasonality": 0,
+        "surprise": 0.728,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": -0.728,
+        "partialRPopulation": -0.503,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "laborwage",
+          "economy"
+        ],
+        "gscImp": 716,
+        "rankingUrls": [
+          "/ranking/employed-people-ratio-primary",
+          "/ranking/per-capita-inhabitant-tax-pref-municipal"
+        ]
+      },
+      "suggestedTitle": "第1次産業就業者が多い県は住民税が少ない?",
+      "combinedScore": 0.566,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 93
+    },
+    {
+      "topicKey": "corr-middle-school-students-1-per--telephone-subscription-count-per-1000",
+      "archetype": "B",
+      "metricKeys": [
+        "middle-school-students-1-per",
+        "telephone-subscription-count-per-1000"
+      ],
+      "label": "中学校生徒数 × 電話加入数 (r=-0.74)",
+      "source": "correlation",
+      "scores": {
+        "queryGap": 0.7036358196497245,
+        "seasonality": 0,
+        "surprise": 0.738,
+        "competitionGap": 0.8
+      },
+      "evidence": {
+        "pearsonR": -0.738,
+        "partialRPopulation": -0.673,
+        "populationConfounded": false,
+        "crossCategory": true,
+        "categories": [
+          "educationsports",
+          "ict"
+        ],
+        "gscImp": 497,
+        "rankingUrls": [
+          "/ranking/middle-school-students-1-per",
+          "/ranking/telephone-subscription-count-per-1000"
+        ]
+      },
+      "suggestedTitle": "中学校生徒が多い県は電話加入が少ない?",
+      "combinedScore": 0.554,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": 94
     },
     {
       "topicKey": "gap-gini-coefficient-disposable-income",
@@ -683,460 +3166,6 @@
       "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "gini-coefficient-disposable-income-prefecture-gap",
-      "measured": null
-    },
-    {
-      "topicKey": "migration-17000",
-      "archetype": "G",
-      "metricKeys": [
-        "population-migration-inter-prefecture"
-      ],
-      "label": "石川県 の人口移動フロー (転出先/転入元)",
-      "source": "migration-flow",
-      "scores": {
-        "queryGap": 0.21694895048294882,
-        "seasonality": 1,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 4,
-        "dataKey": "app/stats/population-migration-inter-prefecture/migration-flow-<year>.json",
-        "areaUrl": "/areas/17000"
-      },
-      "suggestedTitle": "石川県の人はどこへ移住する",
-      "combinedScore": 0.526,
-      "lane": "opportunity",
-      "status": "done",
-      "priority": null,
-      "done_at": "2026-09-01",
-      "published_slug": "ishikawa-migration-flow",
-      "measured": null
-    },
-    {
-      "topicKey": "finance-gap-13000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "東京都 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.7,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 179,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/13000"
-      },
-      "suggestedTitle": "東京都 財政が厳しい市町村",
-      "combinedScore": 0.445,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 17
-    },
-    {
-      "topicKey": "finance-gap-04000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "宮城県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.5070021100857318,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 42,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/04000"
-      },
-      "suggestedTitle": "宮城県 財政が厳しい市町村",
-      "combinedScore": 0.377,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 18
-    },
-    {
-      "topicKey": "finance-gap-14000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "神奈川県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.4903392007526434,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 37,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/14000"
-      },
-      "suggestedTitle": "神奈川県 財政が厳しい市町村",
-      "combinedScore": 0.372,
-      "lane": "opportunity",
-      "status": "done",
-      "priority": null,
-      "done_at": "2026-09-02",
-      "published_slug": "kanagawa-municipal-finance",
-      "measured": null
-    },
-    {
-      "topicKey": "finance-gap-08000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "茨城県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.45390461516861264,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 28,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/08000"
-      },
-      "suggestedTitle": "茨城県 財政が厳しい市町村",
-      "combinedScore": 0.359,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 19
-    },
-    {
-      "topicKey": "finance-gap-39000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "高知県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.45390461516861264,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 28,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/39000"
-      },
-      "suggestedTitle": "高知県 財政が厳しい市町村",
-      "combinedScore": 0.359,
-      "lane": "opportunity",
-      "status": "done",
-      "priority": null,
-      "done_at": "2026-09-01",
-      "published_slug": "kochi-municipal-finance",
-      "measured": null
-    },
-    {
-      "topicKey": "finance-gap-23000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "愛知県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.4491743767758792,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 27,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/23000"
-      },
-      "suggestedTitle": "愛知県 財政が厳しい市町村",
-      "combinedScore": 0.357,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 20
-    },
-    {
-      "topicKey": "finance-gap-22000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "静岡県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.42839517930178833,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 23,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/22000"
-      },
-      "suggestedTitle": "静岡県 財政が厳しい市町村",
-      "combinedScore": 0.35,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 21
-    },
-    {
-      "topicKey": "finance-gap-27000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "大阪府 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.4103954197195106,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 20,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/27000"
-      },
-      "suggestedTitle": "大阪府 財政が厳しい市町村",
-      "combinedScore": 0.344,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 22
-    },
-    {
-      "topicKey": "finance-gap-10000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "群馬県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.396904373481012,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 18,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/10000"
-      },
-      "suggestedTitle": "群馬県 財政が厳しい市町村",
-      "combinedScore": 0.339,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 23
-    },
-    {
-      "topicKey": "finance-gap-28000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "兵庫県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.396904373481012,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 18,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/28000"
-      },
-      "suggestedTitle": "兵庫県 財政が厳しい市町村",
-      "combinedScore": 0.339,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 24
-    },
-    {
-      "topicKey": "finance-gap-44000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "大分県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.3737393090865256,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 15,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/44000"
-      },
-      "suggestedTitle": "大分県 財政が厳しい市町村",
-      "combinedScore": 0.331,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 25
-    },
-    {
-      "topicKey": "finance-gap-30000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "和歌山県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.36503964796984306,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 14,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/30000"
-      },
-      "suggestedTitle": "和歌山県 財政が厳しい市町村",
-      "combinedScore": 0.328,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 26
-    },
-    {
-      "topicKey": "finance-gap-34000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "広島県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.36503964796984306,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 14,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/34000"
-      },
-      "suggestedTitle": "広島県 財政が厳しい市町村",
-      "combinedScore": 0.328,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 27
-    },
-    {
-      "topicKey": "finance-gap-15000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "新潟県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.3557395495042479,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 13,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/15000"
-      },
-      "suggestedTitle": "新潟県 財政が厳しい市町村",
-      "combinedScore": 0.325,
-      "lane": "opportunity",
-      "status": "done",
-      "priority": null,
-      "done_at": "2026-09-02",
-      "published_slug": "niigata-municipal-finance",
-      "measured": null
-    },
-    {
-      "topicKey": "finance-gap-38000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "愛媛県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.3557395495042479,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 13,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/38000"
-      },
-      "suggestedTitle": "愛媛県 財政が厳しい市町村",
-      "combinedScore": 0.325,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 28
-    },
-    {
-      "topicKey": "finance-gap-42000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "長崎県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.3557395495042479,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 13,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/42000"
-      },
-      "suggestedTitle": "長崎県 財政が厳しい市町村",
-      "combinedScore": 0.325,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 29
-    },
-    {
-      "topicKey": "finance-gap-46000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "鹿児島県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.3557395495042479,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 13,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/46000"
-      },
-      "suggestedTitle": "鹿児島県 財政が厳しい市町村",
-      "combinedScore": 0.325,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 30
-    },
-    {
-      "topicKey": "finance-gap-47000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "沖縄県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.3557395495042479,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 13,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/47000"
-      },
-      "suggestedTitle": "沖縄県 財政が厳しい市町村",
-      "combinedScore": 0.325,
-      "lane": "opportunity",
-      "status": "done",
-      "priority": null,
-      "done_at": "2026-09-01",
-      "published_slug": "okinawa-municipal-finance",
       "measured": null
     },
     {
@@ -1197,55 +3226,6 @@
       "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "population-density-per-km2-inhabitable-area-prefecture-gap",
-      "measured": null
-    },
-    {
-      "topicKey": "finance-gap-05000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "秋田県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.34574994589359725,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 12,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/05000"
-      },
-      "suggestedTitle": "秋田県 財政が厳しい市町村",
-      "combinedScore": 0.321,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 31
-    },
-    {
-      "topicKey": "finance-gap-20000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "長野県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.34574994589359725,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 12,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/20000"
-      },
-      "suggestedTitle": "長野県 財政が厳しい市町村",
-      "combinedScore": 0.321,
-      "lane": "opportunity",
-      "status": "done",
-      "priority": null,
-      "done_at": "2026-09-02",
-      "published_slug": "nagano-municipal-finance",
       "measured": null
     },
     {
@@ -1396,32 +3376,6 @@
       "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "hobby-participation-rate-video-games-prefecture-gap",
-      "measured": null
-    },
-    {
-      "topicKey": "finance-gap-16000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "富山県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.31038377775458026,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 9,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/16000"
-      },
-      "suggestedTitle": "富山県 財政が厳しい市町村",
-      "combinedScore": 0.309,
-      "lane": "opportunity",
-      "status": "done",
-      "priority": null,
-      "done_at": "2026-09-01",
-      "published_slug": "toyama-municipal-finance",
       "measured": null
     },
     {
@@ -1809,7 +3763,7 @@
       "combinedScore": 0.3,
       "lane": "opportunity",
       "status": "done",
-      "priority": 32,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "restaurant-count-per-1000-prefecture-gap"
     },
@@ -1928,7 +3882,7 @@
       "combinedScore": 0.297,
       "lane": "opportunity",
       "status": "done",
-      "priority": 33,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "dementia-death-rate-prefecture-gap"
     },
@@ -2023,36 +3977,6 @@
       "measured": null
     },
     {
-      "topicKey": "gap-high-school-club-per100-rugby-male",
-      "archetype": "A",
-      "metricKeys": [
-        "high-school-club-per100-rugby-male"
-      ],
-      "label": "高校男子 100人あたり ラグビー部員数",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.548502868214805,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 135,
-        "gscClicks": 4,
-        "gscPosition": 7.01,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/high-school-club-per100-rugby-male"
-      },
-      "suggestedTitle": "高校男子 100人あたり ラグビー部員が多い県はどこ",
-      "combinedScore": 0.292,
-      "lane": "opportunity",
-      "status": "done",
-      "priority": null,
-      "done_at": "2026-12-07",
-      "published_slug": "high-school-club-per100-rugby-male-prefecture-gap",
-      "measured": null
-    },
-    {
       "topicKey": "gap-serious-crime-per-100k",
       "archetype": "A",
       "metricKeys": [
@@ -2137,7 +4061,7 @@
       "combinedScore": 0.289,
       "lane": "opportunity",
       "status": "done",
-      "priority": 34,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "disabled-employment-rate-prefecture-gap"
     },
@@ -2166,7 +4090,7 @@
       "combinedScore": 0.289,
       "lane": "opportunity",
       "status": "done",
-      "priority": 35,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "patent-application-count-prefecture-gap"
     },
@@ -2195,7 +4119,7 @@
       "combinedScore": 0.289,
       "lane": "opportunity",
       "status": "done",
-      "priority": 36,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "specialized-school-count-prefecture-gap"
     },
@@ -2224,7 +4148,7 @@
       "combinedScore": 0.289,
       "lane": "opportunity",
       "status": "done",
-      "priority": 37,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "marriages-prefecture-gap"
     },
@@ -2253,7 +4177,7 @@
       "combinedScore": 0.288,
       "lane": "opportunity",
       "status": "done",
-      "priority": 38,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "pm25-compliant-general-station-count-prefecture-gap"
     },
@@ -2282,7 +4206,7 @@
       "combinedScore": 0.288,
       "lane": "opportunity",
       "status": "done",
-      "priority": 39,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "specialized-school-students-prefecture-gap"
     },
@@ -2311,7 +4235,7 @@
       "combinedScore": 0.288,
       "lane": "opportunity",
       "status": "done",
-      "priority": 40,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "bonus-admin-prefecture-prefecture-gap"
     },
@@ -2340,7 +4264,7 @@
       "combinedScore": 0.287,
       "lane": "opportunity",
       "status": "done",
-      "priority": 41,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "business-opening-rate-prefecture-gap"
     },
@@ -2369,7 +4293,7 @@
       "combinedScore": 0.287,
       "lane": "opportunity",
       "status": "done",
-      "priority": 42,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "health-checkup-breakfast-skipping-rate-prefecture-gap"
     },
@@ -2398,7 +4322,7 @@
       "combinedScore": 0.287,
       "lane": "opportunity",
       "status": "done",
-      "priority": 43,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "new-owner-occupied-starts-prefecture-gap"
     },
@@ -2427,7 +4351,7 @@
       "combinedScore": 0.287,
       "lane": "opportunity",
       "status": "done",
-      "priority": 44,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "tertiary-industry-establishment-ratio-census-prefecture-gap"
     },
@@ -2456,7 +4380,7 @@
       "combinedScore": 0.287,
       "lane": "opportunity",
       "status": "done",
-      "priority": 45,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "census-population-change-rate-5y-prefecture-gap"
     },
@@ -2485,7 +4409,7 @@
       "combinedScore": 0.287,
       "lane": "opportunity",
       "status": "done",
-      "priority": 46,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "secondary-industry-employees-per-prefecture-gap"
     },
@@ -2514,7 +4438,7 @@
       "combinedScore": 0.285,
       "lane": "opportunity",
       "status": "done",
-      "priority": 47,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "amusement-industry-establishments-prefecture-gap"
     },
@@ -2543,36 +4467,9 @@
       "combinedScore": 0.285,
       "lane": "opportunity",
       "status": "done",
-      "priority": 48,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "treatment-rate-asthma-outpatient-prefecture-gap"
-    },
-    {
-      "topicKey": "gap-umbrella-consumption-quantity",
-      "archetype": "D2",
-      "metricKeys": [
-        "umbrella-consumption-quantity"
-      ],
-      "label": "傘購入数量",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.4677791736406379,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.6
-      },
-      "evidence": {
-        "gscImp": 65,
-        "gscClicks": 9,
-        "gscPosition": 5.72,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/umbrella-consumption-quantity"
-      },
-      "suggestedTitle": "傘購入数消費量 日本一はどこ",
-      "combinedScore": 0.284,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 49
     },
     {
       "topicKey": "gap-manufacturing-employees",
@@ -2599,36 +4496,9 @@
       "combinedScore": 0.284,
       "lane": "opportunity",
       "status": "done",
-      "priority": 50,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "manufacturing-employees-prefecture-gap"
-    },
-    {
-      "topicKey": "gap-census-population-change-5y",
-      "archetype": "A",
-      "metricKeys": [
-        "census-population-change-5y"
-      ],
-      "label": "5年間の人口増減数",
-      "source": "gsc-gap",
-      "scores": {
-        "queryGap": 0.5258237925209007,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 0.5
-      },
-      "evidence": {
-        "gscImp": 110,
-        "gscClicks": 4,
-        "gscPosition": 16.29,
-        "seasonLabel": null,
-        "rankingUrl": "/ranking/census-population-change-5y"
-      },
-      "suggestedTitle": "5年間の人口増減が多い県はどこ",
-      "combinedScore": 0.284,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 51
     },
     {
       "topicKey": "gap-specific-health-guidance-completion-rate",
@@ -2655,7 +4525,7 @@
       "combinedScore": 0.283,
       "lane": "opportunity",
       "status": "done",
-      "priority": 52,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "specific-health-guidance-completion-rate-prefecture-gap"
     },
@@ -2684,7 +4554,7 @@
       "combinedScore": 0.283,
       "lane": "opportunity",
       "status": "done",
-      "priority": 53,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "business-closure-rate-prefecture-gap"
     },
@@ -2713,7 +4583,7 @@
       "combinedScore": 0.283,
       "lane": "opportunity",
       "status": "done",
-      "priority": 54,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "sales-amount-private-prefecture-gap"
     },
@@ -2742,7 +4612,7 @@
       "combinedScore": 0.281,
       "lane": "opportunity",
       "status": "done",
-      "priority": 55,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "sports-participation-rate-bowling-prefecture-gap"
     },
@@ -2771,7 +4641,7 @@
       "combinedScore": 0.281,
       "lane": "opportunity",
       "status": "done",
-      "priority": 56,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "garbage-collection-population-prefecture-gap"
     },
@@ -2800,7 +4670,7 @@
       "combinedScore": 0.28,
       "lane": "opportunity",
       "status": "done",
-      "priority": 57,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "microwave-ownership-multi-person-households-prefecture-gap"
     },
@@ -2829,7 +4699,7 @@
       "combinedScore": 0.28,
       "lane": "opportunity",
       "status": "done",
-      "priority": 58,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "nursery-waiting-children-count-prefecture-gap"
     },
@@ -2858,7 +4728,7 @@
       "combinedScore": 0.28,
       "lane": "opportunity",
       "status": "done",
-      "priority": 59,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "foreign-employing-establishment-count-prefecture-gap"
     },
@@ -2887,7 +4757,7 @@
       "combinedScore": 0.279,
       "lane": "opportunity",
       "status": "done",
-      "priority": 60,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "sports-participation-rate-jogging-prefecture-gap"
     },
@@ -2916,7 +4786,7 @@
       "combinedScore": 0.278,
       "lane": "opportunity",
       "status": "done",
-      "priority": 61,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "moped-count-prefecture-gap"
     },
@@ -2945,7 +4815,7 @@
       "combinedScore": 0.278,
       "lane": "opportunity",
       "status": "done",
-      "priority": 62,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "pension-benefit-total-prefecture-gap"
     },
@@ -2974,7 +4844,7 @@
       "combinedScore": 0.278,
       "lane": "opportunity",
       "status": "done",
-      "priority": 63,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "large-scale-park-count-prefecture-gap"
     },
@@ -3003,7 +4873,7 @@
       "combinedScore": 0.276,
       "lane": "opportunity",
       "status": "done",
-      "priority": 64,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "subsidy-expenses-prefecture-prefecture-gap"
     },
@@ -3032,35 +4902,9 @@
       "combinedScore": 0.276,
       "lane": "opportunity",
       "status": "done",
-      "priority": 65,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "accidental-deaths-per-100k-prefecture-gap"
-    },
-    {
-      "topicKey": "finance-gap-17000",
-      "archetype": "F",
-      "metricKeys": [],
-      "label": "石川県 市区町村の財政格差 (決算カード)",
-      "source": "finance-cards",
-      "scores": {
-        "queryGap": 0.21694895048294882,
-        "seasonality": 0,
-        "surprise": 0,
-        "competitionGap": 1
-      },
-      "evidence": {
-        "areaImp": 4,
-        "dataPath": "apps/web/public/finance-cards/cities/",
-        "areaUrl": "/areas/17000"
-      },
-      "suggestedTitle": "石川県 財政が厳しい市町村",
-      "combinedScore": 0.276,
-      "lane": "opportunity",
-      "status": "done",
-      "priority": null,
-      "done_at": "2026-09-02",
-      "published_slug": "ishikawa-municipal-finance",
-      "measured": null
     },
     {
       "topicKey": "gap-information-private-establishments",
@@ -3087,7 +4931,7 @@
       "combinedScore": 0.275,
       "lane": "opportunity",
       "status": "done",
-      "priority": 66,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "information-private-establishments-prefecture-gap"
     },
@@ -3116,7 +4960,7 @@
       "combinedScore": 0.275,
       "lane": "opportunity",
       "status": "done",
-      "priority": 67,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "hobby-participation-rate-knitting-prefecture-gap"
     },
@@ -3145,7 +4989,7 @@
       "combinedScore": 0.274,
       "lane": "opportunity",
       "status": "done",
-      "priority": 68,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "sawmill-count-prefecture-gap"
     },
@@ -3174,7 +5018,7 @@
       "combinedScore": 0.274,
       "lane": "opportunity",
       "status": "done",
-      "priority": 69,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "volunteer-activity-annual-participation-rate-prefecture-gap"
     },
@@ -3203,7 +5047,7 @@
       "combinedScore": 0.274,
       "lane": "opportunity",
       "status": "done",
-      "priority": 70,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "study-participation-rate-arts-culture-prefecture-gap"
     },
@@ -3232,693 +5076,9 @@
       "combinedScore": 0.273,
       "lane": "opportunity",
       "status": "done",
-      "priority": 71,
+      "priority": null,
       "done_at": "2026-12-07",
       "published_slug": "prefecture-designated-cultural-property-count-prefecture-gap"
-    },
-    {
-      "topicKey": "corr-employed-people-ratio-primary--residential-telephone-subscription-count-per-1000",
-      "archetype": "B",
-      "metricKeys": [
-        "employed-people-ratio-primary",
-        "residential-telephone-subscription-count-per-1000"
-      ],
-      "label": "第1次産業就業者比率 × 住宅用電話加入数 (r=0.77)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.7641115778912309,
-        "seasonality": 1,
-        "surprise": 0.765,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": 0.765,
-        "partialRPopulation": 0.676,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "laborwage",
-          "construction"
-        ],
-        "gscImp": 937,
-        "rankingUrls": [
-          "/ranking/employed-people-ratio-primary",
-          "/ranking/residential-telephone-subscription-count-per-1000"
-        ]
-      },
-      "suggestedTitle": "第1次産業就業者が多い県は住宅用電話加入も多い?",
-      "combinedScore": 0.83,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 72
-    },
-    {
-      "topicKey": "corr-annual-sunshine-duration--manufacturing-industry-annual-income",
-      "archetype": "B",
-      "metricKeys": [
-        "annual-sunshine-duration",
-        "manufacturing-industry-annual-income"
-      ],
-      "label": "年間日照時間 × 製造業で働く人の平均年収 (r=0.71)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.7652955869471062,
-        "seasonality": 1,
-        "surprise": 0.71,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": 0.71,
-        "partialRPopulation": 0.644,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "landweather",
-          "laborwage"
-        ],
-        "gscImp": 947,
-        "rankingUrls": [
-          "/ranking/annual-sunshine-duration",
-          "/ranking/manufacturing-industry-annual-income"
-        ]
-      },
-      "suggestedTitle": "年間日照時間が多い県は製造業で働く人の平均年収も多い?",
-      "combinedScore": 0.82,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 73
-    },
-    {
-      "topicKey": "corr-annual-sunshine-duration--electrician-annual-income",
-      "archetype": "B",
-      "metricKeys": [
-        "annual-sunshine-duration",
-        "electrician-annual-income"
-      ],
-      "label": "年間日照時間 × 電気工事従事者の平均年収 (r=0.66)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.7652955869471062,
-        "seasonality": 1,
-        "surprise": 0.663,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": 0.663,
-        "partialRPopulation": 0.619,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "landweather",
-          "construction"
-        ],
-        "gscImp": 947,
-        "rankingUrls": [
-          "/ranking/annual-sunshine-duration",
-          "/ranking/electrician-annual-income"
-        ]
-      },
-      "suggestedTitle": "年間日照時間が多い県は電気工事従事者の平均年収も多い?",
-      "combinedScore": 0.81,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 74
-    },
-    {
-      "topicKey": "corr-total-area-excluding-northern-territories-and-takeshima--total-assessed-land-area",
-      "archetype": "B",
-      "metricKeys": [
-        "total-area-excluding-northern-territories-and-takeshima",
-        "total-assessed-land-area"
-      ],
-      "label": "総面積 × 評価総地積 (r=0.99)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.8753788448562186,
-        "seasonality": 0,
-        "surprise": 0.987,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": 0.987,
-        "partialRPopulation": 0.987,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "landweather",
-          "administrativefinancial"
-        ],
-        "gscImp": 2540,
-        "rankingUrls": [
-          "/ranking/total-area-excluding-northern-territories-and-takeshima",
-          "/ranking/total-assessed-land-area"
-        ]
-      },
-      "suggestedTitle": "総面積が多い県は評価総地積も多い?",
-      "combinedScore": 0.664,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 75
-    },
-    {
-      "topicKey": "corr-food-self-sufficiency-rate-calorie--road-peak-travel-speed",
-      "archetype": "B",
-      "metricKeys": [
-        "food-self-sufficiency-rate-calorie",
-        "road-peak-travel-speed"
-      ],
-      "label": "食料自給率（カロリーベース） × 一般道路の混雑時旅行速度 (r=0.75)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.7801603270018388,
-        "seasonality": 0.3,
-        "surprise": 0.75,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": 0.75,
-        "partialRPopulation": 0.756,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "agriculture",
-          "infrastructure"
-        ],
-        "gscImp": 1082,
-        "rankingUrls": [
-          "/ranking/food-self-sufficiency-rate-calorie",
-          "/ranking/road-peak-travel-speed"
-        ]
-      },
-      "suggestedTitle": "食料自給が多い県は一般道路の混雑時旅行速度も多い?",
-      "combinedScore": 0.658,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 76
-    },
-    {
-      "topicKey": "corr-average-persons-per-general-household--general-hospital-count",
-      "archetype": "B",
-      "metricKeys": [
-        "general-hospital-count",
-        "average-persons-per-general-household"
-      ],
-      "label": "一般病院数 × 一般世帯の平均人員 (r=-0.71)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.7084966938484936,
-        "seasonality": 0.3,
-        "surprise": 0.712,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": -0.712,
-        "partialRPopulation": -0.575,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "socialsecurity",
-          "population"
-        ],
-        "gscImp": 569,
-        "rankingUrls": [
-          "/ranking/general-hospital-count",
-          "/ranking/average-persons-per-general-household"
-        ]
-      },
-      "suggestedTitle": "一般病院が多い県は一般世帯の平均人員が少ない?",
-      "combinedScore": 0.625,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 77
-    },
-    {
-      "topicKey": "corr-garbage-total-output--study-participation-rate-business",
-      "archetype": "B",
-      "metricKeys": [
-        "garbage-total-output",
-        "study-participation-rate-business"
-      ],
-      "label": "ごみ総排出量 × 商業実務・ビジネス関係の行動者率 (r=0.80)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.862145832722652,
-        "seasonality": 0,
-        "surprise": 0.798,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": 0.798,
-        "partialRPopulation": -0.471,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "safetyenvironment",
-          "educationsports"
-        ],
-        "gscImp": 2256,
-        "rankingUrls": [
-          "/ranking/garbage-total-output",
-          "/ranking/study-participation-rate-business"
-        ]
-      },
-      "suggestedTitle": "ごみ総排出量が多い県は商業実務も多い?",
-      "combinedScore": 0.621,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 78
-    },
-    {
-      "topicKey": "corr-dual-income-household-ratio--employed-people-ratio-tertiary",
-      "archetype": "B",
-      "metricKeys": [
-        "dual-income-household-ratio",
-        "employed-people-ratio-tertiary"
-      ],
-      "label": "共働き世帯割合 × 第3次産業就業者比率 (r=-0.81)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.8156316253002425,
-        "seasonality": 0,
-        "surprise": 0.81,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": -0.81,
-        "partialRPopulation": -0.711,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "population",
-          "laborwage"
-        ],
-        "gscImp": 1487,
-        "rankingUrls": [
-          "/ranking/dual-income-household-ratio",
-          "/ranking/employed-people-ratio-tertiary"
-        ]
-      },
-      "suggestedTitle": "共働き世帯が多い県は第3次産業就業者が少ない?",
-      "combinedScore": 0.607,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 79
-    },
-    {
-      "topicKey": "corr-habitable-area--total-assessed-land-area",
-      "archetype": "B",
-      "metricKeys": [
-        "habitable-area",
-        "total-assessed-land-area"
-      ],
-      "label": "可住地面積 × 評価総地積 (r=0.97)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.7129133886706188,
-        "seasonality": 0,
-        "surprise": 0.974,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": 0.974,
-        "partialRPopulation": 0.979,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "landweather",
-          "administrativefinancial"
-        ],
-        "gscImp": 592,
-        "rankingUrls": [
-          "/ranking/habitable-area",
-          "/ranking/total-assessed-land-area"
-        ]
-      },
-      "suggestedTitle": "可住地面積が多い県は評価総地積も多い?",
-      "combinedScore": 0.604,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 80
-    },
-    {
-      "topicKey": "corr-high-school-count--total-assessed-land-area-ratio-residential",
-      "archetype": "B",
-      "metricKeys": [
-        "high-school-count",
-        "total-assessed-land-area-ratio-residential"
-      ],
-      "label": "高等学校数 × 評価総地積割合 (r=0.76)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.8089050239927562,
-        "seasonality": 0,
-        "surprise": 0.758,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": 0.758,
-        "partialRPopulation": -0.682,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "educationsports",
-          "landweather"
-        ],
-        "gscImp": 1400,
-        "rankingUrls": [
-          "/ranking/high-school-count",
-          "/ranking/total-assessed-land-area-ratio-residential"
-        ]
-      },
-      "suggestedTitle": "高等学校が多い県は評価総地積も多い?",
-      "combinedScore": 0.595,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 81
-    },
-    {
-      "topicKey": "corr-fire-department-emergency-car-count-per-100k--middle-school-students-1-per",
-      "archetype": "B",
-      "metricKeys": [
-        "middle-school-students-1-per",
-        "fire-department-emergency-car-count-per-100k"
-      ],
-      "label": "中学校生徒数 × 救急自動車数 (r=-0.86)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.7446561822329403,
-        "seasonality": 0,
-        "surprise": 0.864,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": -0.864,
-        "partialRPopulation": -0.733,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "educationsports",
-          "safetyenvironment"
-        ],
-        "gscImp": 787,
-        "rankingUrls": [
-          "/ranking/middle-school-students-1-per",
-          "/ranking/fire-department-emergency-car-count-per-100k"
-        ]
-      },
-      "suggestedTitle": "中学校生徒が多い県は救急自動車が少ない?",
-      "combinedScore": 0.593,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 82
-    },
-    {
-      "topicKey": "corr-day-time-population-ratio--elderly-general-worker-old-population-ratio",
-      "archetype": "B",
-      "metricKeys": [
-        "day-time-population-ratio",
-        "elderly-general-worker-old-population-ratio"
-      ],
-      "label": "昼夜間人口比率 × 高齢一般労働者割合 (r=0.71)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.827642571995729,
-        "seasonality": 0,
-        "surprise": 0.713,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": 0.713,
-        "partialRPopulation": 0.706,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "population",
-          "laborwage"
-        ],
-        "gscImp": 1656,
-        "rankingUrls": [
-          "/ranking/day-time-population-ratio",
-          "/ranking/elderly-general-worker-old-population-ratio"
-        ]
-      },
-      "suggestedTitle": "昼夜間人口が多い県は高齢一般労働者も多い?",
-      "combinedScore": 0.592,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 83
-    },
-    {
-      "topicKey": "corr-day-time-population-ratio--japan-health-insurance-society-enrollees-per-1000",
-      "archetype": "B",
-      "metricKeys": [
-        "day-time-population-ratio",
-        "japan-health-insurance-society-enrollees-per-1000"
-      ],
-      "label": "昼夜間人口比率 × 全国保険協会管掌健康保険加入者数 (r=0.70)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.827642571995729,
-        "seasonality": 0,
-        "surprise": 0.699,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": 0.699,
-        "partialRPopulation": 0.802,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "population",
-          "socialsecurity"
-        ],
-        "gscImp": 1656,
-        "rankingUrls": [
-          "/ranking/day-time-population-ratio",
-          "/ranking/japan-health-insurance-society-enrollees-per-1000"
-        ]
-      },
-      "suggestedTitle": "昼夜間人口が多い県は全国保険協会管掌健康保険加入者も多い?",
-      "combinedScore": 0.589,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 84
-    },
-    {
-      "topicKey": "corr-dual-income-household-ratio--public-assistance-nursing-beneficiaries-per-1000",
-      "archetype": "B",
-      "metricKeys": [
-        "dual-income-household-ratio",
-        "public-assistance-nursing-beneficiaries-per-1000"
-      ],
-      "label": "共働き世帯割合 × 生活保護介護扶助人員 (r=-0.70)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.8156316253002425,
-        "seasonality": 0,
-        "surprise": 0.696,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": -0.696,
-        "partialRPopulation": -0.716,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "population",
-          "socialsecurity"
-        ],
-        "gscImp": 1487,
-        "rankingUrls": [
-          "/ranking/dual-income-household-ratio",
-          "/ranking/public-assistance-nursing-beneficiaries-per-1000"
-        ]
-      },
-      "suggestedTitle": "共働き世帯が多い県は生活保護介護扶助人員が少ない?",
-      "combinedScore": 0.585,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 85
-    },
-    {
-      "topicKey": "corr-municipal-resident-tax--per-capita-inhabitant-tax-pref-municipal",
-      "archetype": "B",
-      "metricKeys": [
-        "municipal-resident-tax",
-        "per-capita-inhabitant-tax-pref-municipal"
-      ],
-      "label": "市町村民税 × 住民税 (r=0.88)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.7088877660789508,
-        "seasonality": 0,
-        "surprise": 0.881,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": 0.881,
-        "partialRPopulation": 0.63,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "administrativefinancial",
-          "economy"
-        ],
-        "gscImp": 571,
-        "rankingUrls": [
-          "/ranking/municipal-resident-tax",
-          "/ranking/per-capita-inhabitant-tax-pref-municipal"
-        ]
-      },
-      "suggestedTitle": "市町村民税が多い県は住民税も多い?",
-      "combinedScore": 0.584,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 86
-    },
-    {
-      "topicKey": "corr-elementary-school-count--total-assessed-land-area-ratio-residential",
-      "archetype": "B",
-      "metricKeys": [
-        "elementary-school-count",
-        "total-assessed-land-area-ratio-residential"
-      ],
-      "label": "小学校数 × 評価総地積割合 (r=0.76)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.7664671717542983,
-        "seasonality": 0,
-        "surprise": 0.761,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": 0.761,
-        "partialRPopulation": -0.589,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "educationsports",
-          "landweather"
-        ],
-        "gscImp": 957,
-        "rankingUrls": [
-          "/ranking/elementary-school-count",
-          "/ranking/total-assessed-land-area-ratio-residential"
-        ]
-      },
-      "suggestedTitle": "小学校が多い県は評価総地積も多い?",
-      "combinedScore": 0.58,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 87
-    },
-    {
-      "topicKey": "corr-port-ships-tonnage--regional-co2-emissions-estimate",
-      "archetype": "B",
-      "metricKeys": [
-        "regional-co2-emissions-estimate",
-        "port-ships-tonnage"
-      ],
-      "label": "地域のCO₂排出量推計 × 入港船舶総トン数（港湾統計） (r=0.81)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.7295041075085337,
-        "seasonality": 0,
-        "surprise": 0.813,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": 0.813,
-        "partialRPopulation": 0.529,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "safetyenvironment",
-          "infrastructure"
-        ],
-        "gscImp": 687,
-        "rankingUrls": [
-          "/ranking/regional-co2-emissions-estimate",
-          "/ranking/port-ships-tonnage"
-        ]
-      },
-      "suggestedTitle": "地域のCO₂排出量推計が多い県は入港船舶総トンも多い?",
-      "combinedScore": 0.578,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 88
-    },
-    {
-      "topicKey": "corr-employed-people-ratio-primary--per-capita-inhabitant-tax-pref-municipal",
-      "archetype": "B",
-      "metricKeys": [
-        "employed-people-ratio-primary",
-        "per-capita-inhabitant-tax-pref-municipal"
-      ],
-      "label": "第1次産業就業者比率 × 住民税 (r=-0.73)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.7641115778912309,
-        "seasonality": 0,
-        "surprise": 0.728,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": -0.728,
-        "partialRPopulation": -0.503,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "laborwage",
-          "economy"
-        ],
-        "gscImp": 937,
-        "rankingUrls": [
-          "/ranking/employed-people-ratio-primary",
-          "/ranking/per-capita-inhabitant-tax-pref-municipal"
-        ]
-      },
-      "suggestedTitle": "第1次産業就業者が多い県は住民税が少ない?",
-      "combinedScore": 0.573,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 89
-    },
-    {
-      "topicKey": "corr-middle-school-students-1-per--telephone-subscription-count-per-1000",
-      "archetype": "B",
-      "metricKeys": [
-        "middle-school-students-1-per",
-        "telephone-subscription-count-per-1000"
-      ],
-      "label": "中学校生徒数 × 電話加入数 (r=-0.74)",
-      "source": "correlation",
-      "scores": {
-        "queryGap": 0.7446561822329403,
-        "seasonality": 0,
-        "surprise": 0.738,
-        "competitionGap": 0.8
-      },
-      "evidence": {
-        "pearsonR": -0.738,
-        "partialRPopulation": -0.673,
-        "populationConfounded": false,
-        "crossCategory": true,
-        "categories": [
-          "educationsports",
-          "ict"
-        ],
-        "gscImp": 787,
-        "rankingUrls": [
-          "/ranking/middle-school-students-1-per",
-          "/ranking/telephone-subscription-count-per-1000"
-        ]
-      },
-      "suggestedTitle": "中学校生徒が多い県は電話加入が少ない?",
-      "combinedScore": 0.568,
-      "lane": "opportunity",
-      "status": "pending",
-      "priority": 90
     },
     {
       "topicKey": "gap-physical-disability-certificates-issued",

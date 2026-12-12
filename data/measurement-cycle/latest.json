@@ -1,34 +1,35 @@
 {
   "schemaVersion": 1,
-  "week": "2026-W48",
-  "asOf": "2026-11-29",
-  "generatedAt": "2026-12-05T00:06:18.098Z",
+  "week": "2026-W49",
+  "asOf": "2026-12-06",
+  "generatedAt": "2026-12-12T05:11:45.787Z",
   "sources": {
     "ga4": {
       "status": "ok",
-      "periodStart": "2026-11-01",
-      "periodEnd": "2026-11-28",
+      "periodStart": "2026-11-08",
+      "periodEnd": "2026-12-05",
       "detail": "transitions=ok landing=ok events=ok pages-clean=ok"
     },
     "customDimensions": {
-      "status": "unreadable",
-      "detail": "customDimensions を読めない"
+      "status": "ok",
+      "detail": "登録済み 36 件"
     },
     "ga4Settings": {
-      "status": "missing",
-      "detail": "audit に settings が無い"
+      "status": "ok",
+      "detail": "keyEvents=affiliate_click|contact_click|cta_click|file_download|product_click|purchase bigQueryLinks=1 warnings=none",
+      "warnings": []
     },
     "improvements": {
       "status": "ok",
-      "detail": "active 10 件"
+      "detail": "active 15 件"
     },
     "effectVerdicts": {
       "status": "ok",
-      "detail": "verdicts-2026-W48.json"
+      "detail": "verdicts-2026-W49.json"
     }
   },
   "kpiTree": {
-    "compareWeek": "2026-W44",
+    "compareWeek": "2026-W45",
     "nodes": [
       {
         "id": "weekly-revenue",
@@ -39,11 +40,11 @@
         "unit": "円/月換算",
         "source": "data/",
         "focus": false,
-        "status": "ok",
-        "value": "1032",
+        "status": "partial",
+        "value": null,
         "previous": null,
-        "note": "AdSense・note・A8・楽天 の週の合計。Kindle は合計に入れず別に並べる",
-        "compareWeek": "2026-W44",
+        "note": "判定できた分 ¥1,197。note 判定不能 (2026-10 の締め額が読めない) / A8 判定不能 (認証切れ。再ログインが必要)",
+        "compareWeek": "2026-W45",
         "improvements": []
       },
       {
@@ -55,11 +56,11 @@
         "unit": "件/累計",
         "source": "note / product ledger",
         "focus": true,
-        "status": "ok",
-        "value": "0 件・¥0",
+        "status": "unmeasurable",
+        "value": null,
         "previous": null,
-        "note": "KDP 見積り ¥0・0 件（日別の明細 7 日分・ロイヤリティ見積り・合計に含めない） / note ¥0・0 件（日別の明細 7 日分）",
-        "compareWeek": "2026-W44",
+        "note": "KDP 見積り ¥0・0 件（日別の明細 7 日分・ロイヤリティ見積り・合計に含めない） / note 判定不能（2026-10 の締め額が読めない）",
+        "compareWeek": "2026-W45",
         "improvements": [
           "MUNI-PRODUCT-CARD-EFFECT-01",
           "PRODUCT-REFERRAL-OBS-01"
@@ -80,14 +81,19 @@
         },
         "focus": true,
         "status": "ok",
-        "value": "17634",
-        "previous": "16701",
-        "compareWeek": "2026-W44",
+        "value": "15344",
+        "previous": "18592",
+        "compareWeek": "2026-W45",
         "improvements": [
-          "MUNI-PREF-RANKING-OBS-01",
           "OPENDATA-RANKING-EFFECT-01",
           "OPENDATA-NDB-EFFECT-01",
-          "KAKEI-REFLECT-EFFECT-01"
+          "KAKEI-REFLECT-EFFECT-01",
+          "MUNI-AI-CONTENT-OBS-01",
+          "MUNI-AI-CONTENT-OBS-02",
+          "MUNI-AI-CONTENT-OBS-03",
+          "AREA-THEME-COMMENTARY-OBS-01",
+          "AREA-THEME-COMMENTARY-OBS-02",
+          "MUNI-CITY-PAGE-SNIPPET-OBS-01"
         ]
       },
       {
@@ -105,9 +111,9 @@
         },
         "focus": true,
         "status": "ok",
-        "value": "56307",
-        "previous": "52955",
-        "compareWeek": "2026-W44",
+        "value": "51947",
+        "previous": "56533",
+        "compareWeek": "2026-W45",
         "improvements": []
       },
       {
@@ -120,10 +126,10 @@
         "source": "data/adsense/history.csv + data/ga4/history-finalized7d.csv",
         "focus": false,
         "status": "ok",
-        "value": "55.7",
-        "previous": null,
-        "note": "28 日の AdSense 収益 ¥3,135",
-        "compareWeek": "2026-W44",
+        "value": "74.5",
+        "previous": "20",
+        "note": "28 日の AdSense 収益 ¥3,871",
+        "compareWeek": "2026-W45",
         "improvements": [
           "ADSENSE-PLACEMENT-01",
           "ADSENSE-DESKTOP-AUTOADS-01"
@@ -139,9 +145,9 @@
         "source": "GA4 internal-transitions.csv (referrer 集計)",
         "focus": true,
         "status": "ok",
-        "value": "7.2%",
-        "previous": "7.8%",
-        "compareWeek": "2026-W47",
+        "value": "7.3%",
+        "previous": "7.2%",
+        "compareWeek": "2026-W48",
         "improvements": [
           "RELATED-ARTICLES-EFFECT-01"
         ]
@@ -155,11 +161,11 @@
         "unit": "円/1,000 viewable imp",
         "source": "GA4 ga4-affiliate-history.csv + ASP 確定成果",
         "focus": false,
-        "status": "partial",
+        "status": "stale",
         "value": "GA4 7日 imp 48・click 0",
         "previous": null,
         "note": "最終観測 2026-11-28。収益効率 (確定収益/1,000 imp) は ASP 成果と合わせて NSM 節で判定する",
-        "compareWeek": "2026-W44",
+        "compareWeek": "2026-W45",
         "improvements": []
       },
       {
@@ -172,9 +178,9 @@
         "source": "GA4 landing-context.csv",
         "focus": true,
         "status": "ok",
-        "value": "4842",
-        "previous": "4800",
-        "compareWeek": "2026-W44",
+        "value": "4052",
+        "previous": "4717",
+        "compareWeek": "2026-W45",
         "improvements": []
       },
       {
@@ -187,10 +193,10 @@
         "source": "data/ranking/integrity-audit.json",
         "focus": false,
         "status": "ok",
-        "value": "87.4% (2292/2624)",
-        "previous": "100.0%",
-        "note": "監査 2026-12-04・不合格 normalized.stale 359",
-        "compareWeek": "2026-W47",
+        "value": "100.0% (2655/2655)",
+        "previous": "87.4%",
+        "note": "監査 2026-12-11",
+        "compareWeek": "2026-W48",
         "improvements": []
       },
       {
@@ -203,9 +209,9 @@
         "source": "data/{psi,cloudflare}/history.csv",
         "focus": false,
         "status": "ok",
-        "value": "PSI モバイル中央値 66・Workers error 0.0%",
+        "value": "PSI モバイル中央値 61・Workers error 0.0%",
         "previous": null,
-        "compareWeek": "2026-W44",
+        "compareWeek": "2026-W45",
         "improvements": []
       },
       {
@@ -218,9 +224,9 @@
         "source": "data/cloudflare/ + claude-usage/history.csv",
         "focus": false,
         "status": "ok",
-        "value": "閾値違反 18 件・R2 保存 100.745 GB",
+        "value": "閾値違反 15 件・R2 保存 86.312 GB",
         "previous": null,
-        "compareWeek": "2026-W44",
+        "compareWeek": "2026-W45",
         "improvements": [
           "CF-CPU-URL-01"
         ]
@@ -234,11 +240,11 @@
         "unit": "%",
         "source": "GSC 送信済みページの週次記録 (gsc.coverage-submitted)",
         "focus": false,
-        "status": "stale",
-        "value": "84.6%",
-        "previous": null,
-        "note": "2026-W47・登録済み 7,967・未登録 1,448・最終取得 2026-11-21",
-        "compareWeek": "2026-W44",
+        "status": "ok",
+        "value": "86.8%",
+        "previous": "84.6%",
+        "note": "2026-W49・登録済み 8,189・未登録 1,249",
+        "compareWeek": "2026-W45",
         "improvements": []
       },
       {
@@ -251,10 +257,10 @@
         "source": "data/measurement-cycle/latest.json",
         "focus": false,
         "status": "degraded",
-        "value": "10/11",
+        "value": "7/11",
         "previous": null,
-        "note": "欠測・古い・認証切れ: gsc(auth_required)",
-        "compareWeek": "2026-W44",
+        "note": "欠測・古い・認証切れ: affiliate, sns, a8(auth_required), gsc(auth_required)",
+        "compareWeek": "2026-W45",
         "improvements": []
       }
     ],
@@ -265,11 +271,16 @@
       "noTarget": [
         "ADSENSE-PLACEMENT-01",
         "ADSENSE-DESKTOP-AUTOADS-01",
-        "MUNI-PREF-RANKING-OBS-01",
         "RELATED-ARTICLES-EFFECT-01",
         "OPENDATA-RANKING-EFFECT-01",
         "OPENDATA-NDB-EFFECT-01",
         "KAKEI-REFLECT-EFFECT-01",
+        "MUNI-AI-CONTENT-OBS-01",
+        "MUNI-AI-CONTENT-OBS-02",
+        "MUNI-AI-CONTENT-OBS-03",
+        "AREA-THEME-COMMENTARY-OBS-01",
+        "AREA-THEME-COMMENTARY-OBS-02",
+        "MUNI-CITY-PAGE-SNIPPET-OBS-01",
         "MUNI-PRODUCT-CARD-EFFECT-01",
         "PRODUCT-REFERRAL-OBS-01"
       ]
@@ -280,14 +291,8 @@
     ]
   },
   "engine": {
-    "verdictsWeek": "2026-W48",
+    "verdictsWeek": "2026-W49",
     "byDomain": {
-      "gsc-blog-wave": {
-        "subjects": 1,
-        "byLabel": {
-          "effect/pending": 1
-        }
-      },
       "adsense": {
         "subjects": 1,
         "byLabel": {
@@ -300,55 +305,60 @@
       "judgeable": 0,
       "missing": [],
       "outOfScope": [
-        "MUNI-PREF-RANKING-OBS-01",
         "OPENDATA-RANKING-EFFECT-01",
         "OPENDATA-NDB-EFFECT-01",
-        "KAKEI-REFLECT-EFFECT-01"
+        "KAKEI-REFLECT-EFFECT-01",
+        "MUNI-AI-CONTENT-OBS-01",
+        "MUNI-AI-CONTENT-OBS-02",
+        "MUNI-AI-CONTENT-OBS-03",
+        "AREA-THEME-COMMENTARY-OBS-01",
+        "AREA-THEME-COMMENTARY-OBS-02",
+        "MUNI-CITY-PAGE-SNIPPET-OBS-01"
       ]
     }
   },
   "operations": {
     "psi": {
       "status": "ok",
-      "latestDate": "2026-11-28",
+      "latestDate": "2026-12-04",
       "daysInWindow": 1,
-      "mobileMedianScore": 66,
+      "mobileMedianScore": 61,
       "urlsWithErrors": 25,
       "urlsMeasured": 38,
       "measurementFailures": 0,
       "worstMobile": [
         {
-          "url": "https://stats47.jp/areas",
-          "score": 35,
-          "lcpMs": 5240
-        },
-        {
-          "url": "https://stats47.jp/ranking/annual-sunshine-duration",
-          "score": 36,
-          "lcpMs": 6110
-        },
-        {
           "url": "https://stats47.jp/ranking/total-population",
-          "score": 37,
-          "lcpMs": 11135
+          "score": 17,
+          "lcpMs": 11936
+        },
+        {
+          "url": "https://stats47.jp/ranking/future-population-change-rate-2050",
+          "score": 38,
+          "lcpMs": 4051
+        },
+        {
+          "url": "https://stats47.jp/",
+          "score": 47,
+          "lcpMs": 5551
         }
       ]
     },
     "cloudflare": {
       "status": "ok",
-      "latestDate": "2026-11-28",
-      "daysInWindow": 6,
-      "workersRequests": 543027,
+      "latestDate": "2026-12-05",
+      "daysInWindow": 5,
+      "workersRequests": 382360,
       "workersErrorRate": 0.0003,
-      "r2ClassAOps": 89810,
-      "r2ClassBOps": 3735619,
-      "r2EgressMb": 733177,
-      "r2StorageGb": 100.745,
-      "workersCpuMsPerDay": 23414285,
-      "workersCpuMonthlyUsd": 18.45,
+      "r2ClassAOps": 70894,
+      "r2ClassBOps": 3049211,
+      "r2EgressMb": 516166,
+      "r2StorageGb": 86.312,
+      "workersCpuMsPerDay": 19487196,
+      "workersCpuMonthlyUsd": 16.09,
       "topRoutes": null,
       "violationsBySeverity": {
-        "info": 18
+        "info": 15
       },
       "violationTitles": [
         "R2 account storage > 18GB",
@@ -357,37 +367,10 @@
       ]
     },
     "sns": {
-      "status": "ok",
-      "latestDate": "2026-11-27",
-      "platforms": {
-        "instagram": {
-          "posts": 245,
-          "impressions": 0,
-          "reach": 23325,
-          "views": 27524,
-          "engagements": 106
-        }
-      },
-      "topPosts": [
-        {
-          "platform": "instagram",
-          "contentKey": "18127929700542935",
-          "engagements": 6,
-          "impressions": 0
-        },
-        {
-          "platform": "instagram",
-          "contentKey": "18345342865217202",
-          "engagements": 5,
-          "impressions": 0
-        },
-        {
-          "platform": "instagram",
-          "contentKey": "18021002309835733",
-          "engagements": 4,
-          "impressions": 0
-        }
-      ]
+      "status": "missing",
+      "latestDate": null,
+      "platforms": {},
+      "topPosts": []
     },
     "improvements": {
       "psi": [],
@@ -399,197 +382,188 @@
   },
   "journey": {
     "blogToRanking": {
-      "pageViews": 741,
-      "fromPageViews": 10341,
-      "rate": 0.0717
+      "pageViews": 674,
+      "fromPageViews": 9195,
+      "rate": 0.0733
     },
     "themesToRanking": {
-      "pageViews": 179,
-      "fromPageViews": 1320,
-      "rate": 0.1356
+      "pageViews": 198,
+      "fromPageViews": 1290,
+      "rate": 0.1535
     },
     "themesToBlog": {
       "pageViews": 43,
-      "fromPageViews": 1320,
-      "rate": 0.0326
+      "fromPageViews": 1290,
+      "rate": 0.0333
     },
     "topCrossSection": [
       {
         "from": "search",
         "to": "ranking",
-        "pageViews": 844
+        "pageViews": 917
       },
       {
         "from": "ranking",
         "to": "search",
-        "pageViews": 761
+        "pageViews": 839
       },
       {
         "from": "blog",
         "to": "ranking",
-        "pageViews": 741
+        "pageViews": 674
       },
       {
         "from": "ranking",
         "to": "category",
-        "pageViews": 720
+        "pageViews": 628
       },
       {
         "from": "ranking",
         "to": "areas",
-        "pageViews": 606
+        "pageViews": 560
       },
       {
         "from": "category",
         "to": "ranking",
-        "pageViews": 568
+        "pageViews": 488
       },
       {
-        "from": "areas",
-        "to": "ranking",
-        "pageViews": 507
+        "from": "municipalities",
+        "to": "areas",
+        "pageViews": 465
       },
       {
         "from": "ranking",
         "to": "blog",
-        "pageViews": 507
+        "pageViews": 456
       }
     ]
   },
   "navCoverage": {
-    "internalTransitions": 21988,
-    "navClicks": 17957,
-    "labeledClicks": 11246,
-    "coverage": 0.5115,
-    "unlabeledShare": 0.3737,
+    "internalTransitions": 20118,
+    "navClicks": 16286,
+    "labeledClicks": 11398,
+    "coverage": 0.5666,
+    "unlabeledShare": 0.3001,
     "topUnlabeled": [
       {
         "label": "ranking",
-        "clicks": 1852
+        "clicks": 1800
       },
       {
         "label": "municipalities",
-        "clicks": 1671
+        "clicks": 761
       },
       {
         "label": "geo",
-        "clicks": 1062
+        "clicks": 582
       },
       {
         "label": "areas",
-        "clicks": 540
+        "clicks": 490
       },
       {
         "label": "themes",
-        "clicks": 446
+        "clicks": 427
       },
       {
         "label": "home",
-        "clicks": 344
-      },
-      {
-        "label": "api",
-        "clicks": 290
+        "clicks": 261
       },
       {
         "label": "blog",
-        "clicks": 250
+        "clicks": 219
+      },
+      {
+        "label": "api",
+        "clicks": 151
       }
     ]
   },
   "workContext": {
     "baseline": {
-      "sessions": 17922,
-      "desktopShare": 0.533,
-      "workdayHoursShare": 0.494
+      "sessions": 16076,
+      "desktopShare": 0.547,
+      "workdayHoursShare": 0.5
     },
-    "qualifyingSessions": 4842,
+    "qualifyingSessions": 4052,
     "top": [
       {
         "landingPage": "/",
-        "sessions": 523,
-        "desktopShare": 0.83,
-        "workdayHoursShare": 0.527,
-        "avgEngagementSec": 109.2
+        "sessions": 497,
+        "desktopShare": 0.857,
+        "workdayHoursShare": 0.55,
+        "avgEngagementSec": 110.5
       },
       {
         "landingPage": "/ranking/habitable-area-ratio",
-        "sessions": 252,
-        "desktopShare": 0.837,
-        "workdayHoursShare": 0.976,
-        "avgEngagementSec": 41.6
-      },
-      {
-        "landingPage": "/blog/automotive-industry-transformation-map",
-        "sessions": 318,
-        "desktopShare": 0.824,
-        "workdayHoursShare": 0.727,
-        "avgEngagementSec": 52.6
+        "sessions": 239,
+        "desktopShare": 0.833,
+        "workdayHoursShare": 0.983,
+        "avgEngagementSec": 43.4
       },
       {
         "landingPage": "/ranking/inbound-visitors-by-destination",
-        "sessions": 354,
-        "desktopShare": 0.672,
-        "workdayHoursShare": 0.598,
-        "avgEngagementSec": 62.8
+        "sessions": 310,
+        "desktopShare": 0.735,
+        "workdayHoursShare": 0.626,
+        "avgEngagementSec": 71.1
+      },
+      {
+        "landingPage": "/blog/automotive-industry-transformation-map",
+        "sessions": 227,
+        "desktopShare": 0.855,
+        "workdayHoursShare": 0.704,
+        "avgEngagementSec": 49.6
       },
       {
         "landingPage": "/geo/datasets/A52",
-        "sessions": 153,
-        "desktopShare": 0.987,
-        "workdayHoursShare": 0.824,
-        "avgEngagementSec": 72.5
+        "sessions": 139,
+        "desktopShare": 0.986,
+        "workdayHoursShare": 0.815,
+        "avgEngagementSec": 68.9
       },
       {
-        "landingPage": "/ranking/specific-health-checkup-participation-rate",
-        "sessions": 145,
-        "desktopShare": 0.717,
-        "workdayHoursShare": 0.662,
-        "avgEngagementSec": 37.3
-      },
-      {
-        "landingPage": "/blog/rice-harvest-volume-prefecture-gap",
-        "sessions": 117,
-        "desktopShare": 0.829,
-        "workdayHoursShare": 0.706,
-        "avgEngagementSec": 89
+        "landingPage": "/ranking",
+        "sessions": 112,
+        "desktopShare": 0.929,
+        "workdayHoursShare": 0.633,
+        "avgEngagementSec": 127.4
       },
       {
         "landingPage": "/ranking/agricultural-output",
-        "sessions": 111,
-        "desktopShare": 0.937,
-        "workdayHoursShare": 0.647,
-        "avgEngagementSec": 81.7
+        "sessions": 107,
+        "desktopShare": 0.944,
+        "workdayHoursShare": 0.615,
+        "avgEngagementSec": 80.4
+      },
+      {
+        "landingPage": "/ranking/specific-health-checkup-participation-rate",
+        "sessions": 138,
+        "desktopShare": 0.71,
+        "workdayHoursShare": 0.621,
+        "avgEngagementSec": 39.6
       }
     ]
   },
-  "dimensionGaps": null,
+  "dimensionGaps": {
+    "absentParams": 0,
+    "groups": []
+  },
   "adminAudit": {
-    "previousWeek": "2026-W47",
+    "previousWeek": "2026-W48",
     "customDimensions": null,
     "keyEvents": null,
-    "problems": [
-      "property-assert:credentials-missing",
-      "stream-host:missing",
-      "gsc-property:present=null",
-      "custom-dimensions-unreadable:missing"
-    ]
+    "problems": []
   },
   "improvements": {
-    "active": 10,
+    "active": 15,
     "overdue": [
       {
-        "id": "MUNI-PREF-RANKING-OBS-01",
-        "status": "effect/pending",
-        "due": "2026-11-26",
-        "metric": "gsc",
-        "owner": "claude"
-      },
-      {
-        "id": "CF-CPU-URL-01",
+        "id": "ADSENSE-PLACEMENT-01",
         "status": "pending",
-        "due": "2026-11-27",
-        "metric": "cloudflare",
+        "due": "2026-12-05",
+        "metric": "adsense",
         "owner": "claude"
       }
     ]
