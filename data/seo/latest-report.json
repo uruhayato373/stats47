@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "period": {
-    "periodStart": "2026-12-02",
-    "periodEnd": "2026-12-08",
+    "periodStart": "2026-12-03",
+    "periodEnd": "2026-12-09",
     "windowDays": 7
   },
-  "inputHash": "ea433d6b0fe4b060797933d195b58b470447cd01ea6b8cc9edcfa23a03f5f1d6",
+  "inputHash": "a66f9dfd86208a66709fc8bd147b530918c58ea8fca14a521d69ff314154c9d7",
   "movements": [
     {
       "keyword": "ゴミが多い県ランキング",
@@ -27,22 +27,13 @@
       "change": -78
     },
     {
-      "keyword": "助産師 年収",
-      "targetPath": "/ranking/midwife-annual-income",
-      "before": 3,
-      "after": 81,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": -78
-    },
-    {
-      "keyword": "健康診断 受診率",
-      "targetPath": "/areas/13000/health-checkups",
-      "before": 71,
-      "after": 7,
+      "keyword": "警察 給料",
+      "targetPath": "/ranking/avg-salary-police-prefecture",
+      "before": 34,
+      "after": 100,
       "beforeImpressions": 2,
-      "impressions": 4,
-      "change": 64
+      "impressions": 1,
+      "change": -66
     },
     {
       "keyword": "和歌山県 平均年収",
@@ -52,6 +43,24 @@
       "beforeImpressions": 2,
       "impressions": 1,
       "change": 62.5
+    },
+    {
+      "keyword": "47 都 道府県 ランキング いろいろ",
+      "targetPath": "/ranking",
+      "before": 10.25,
+      "after": 71,
+      "beforeImpressions": 4,
+      "impressions": 1,
+      "change": -60.75
+    },
+    {
+      "keyword": "小平市 人口",
+      "targetPath": "/areas/13000/cities/13211",
+      "before": 7,
+      "after": 67.5,
+      "beforeImpressions": 2,
+      "impressions": 2,
+      "change": -60.5
     },
     {
       "keyword": "警察官 年収ランキング",
@@ -72,40 +81,31 @@
       "change": 57
     },
     {
-      "keyword": "平均身長 都道府県",
-      "targetPath": "/ranking/average-height-primary-school-fifth-grade-male",
-      "before": 7,
-      "after": 63,
+      "keyword": "日本 水害 ランキング",
+      "targetPath": "/blog/flood-damage-total-prefecture-gap",
+      "before": 8.785714285714285,
+      "after": 65,
+      "beforeImpressions": 14,
+      "impressions": 1,
+      "change": -56.214285714285715
+    },
+    {
+      "keyword": "サンマ 漁獲量",
+      "targetPath": "/ranking/fishery-species-catch-pacific-saury",
+      "before": 9,
+      "after": 65,
       "beforeImpressions": 1,
       "impressions": 1,
       "change": -56
-    },
-    {
-      "keyword": "財政力指数",
-      "targetPath": "/themes/local-finance",
-      "before": 21,
-      "after": 76,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": -55
-    },
-    {
-      "keyword": "岐阜 中小企業 離職防止",
-      "targetPath": "/areas/21000/labor-mobility",
-      "before": 8.5,
-      "after": 57,
-      "beforeImpressions": 2,
-      "impressions": 1,
-      "change": -48.5
     }
   ],
   "verdicts": [],
   "selected": {
     "keyword": "地方交付税交付金 ランキング",
     "targetPath": "/ranking/local-allocation-tax-prefecture",
-    "rank": 6.488372093023256,
-    "impressions": 129,
-    "clicks": 7,
+    "rank": 7.462962962962963,
+    "impressions": 108,
+    "clicks": 1,
     "group": 5,
     "previousMethod": null,
     "editableFile": "data/metrics/local-allocation-tax-prefecture.ts"
