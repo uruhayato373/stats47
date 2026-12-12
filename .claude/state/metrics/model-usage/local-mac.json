@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T01:26:07.485Z",
+  "generatedAt": "2026-12-12T05:22:18.057Z",
   "platform": "mac",
   "pricing": {
     "source": "https://platform.claude.com/docs/en/about-claude/pricing",
     "observedAt": "2026-11-22"
   },
   "scan": {
-    "dirs": 2,
-    "transcripts": 73,
+    "dirs": 1,
+    "transcripts": 46,
     "skipped": 0,
     "weeks": [
       "2026-W49",
@@ -924,15 +924,15 @@
       "model": "claude-fable-5-2",
       "effort": "medium",
       "runs": 0,
-      "calls": 118,
+      "calls": 70,
       "tokens": {
-        "input": 236,
-        "output": 127063,
+        "input": 140,
+        "output": 72594,
         "cacheWrite5m": 0,
-        "cacheWrite1h": 2036287,
-        "cacheRead": 33704279
+        "cacheWrite1h": 1075170,
+        "cacheRead": 18619937
       },
-      "costUsd": 44.4059
+      "costUsd": 23.8316
     },
     {
       "week": "2026-W49",
@@ -941,15 +941,15 @@
       "model": "claude-opus-5-5",
       "effort": "high",
       "runs": 0,
-      "calls": 704,
+      "calls": 630,
       "tokens": {
-        "input": 1408,
-        "output": 416561,
+        "input": 1260,
+        "output": 344851,
         "cacheWrite5m": 0,
-        "cacheWrite1h": 2413564,
-        "cacheRead": 200513069
+        "cacheWrite1h": 2259743,
+        "cacheRead": 158563826
       },
-      "costUsd": 67.748
+      "costUsd": 56.6928
     },
     {
       "week": "2026-W49",
@@ -957,50 +957,16 @@
       "agentType": "(main)",
       "model": "claude-opus-5-5",
       "effort": "medium",
-      "runs": 7,
-      "calls": 1581,
+      "runs": 5,
+      "calls": 862,
       "tokens": {
-        "input": 3162,
-        "output": 997798,
+        "input": 1724,
+        "output": 506227,
         "cacheWrite5m": 0,
-        "cacheWrite1h": 5669776,
-        "cacheRead": 547116048
+        "cacheWrite1h": 2946080,
+        "cacheRead": 210891391
       },
-      "costUsd": 174.75
-    },
-    {
-      "week": "2026-W49",
-      "scope": "main",
-      "agentType": "(main)",
-      "model": "claude-sonnet-5-5",
-      "effort": "medium",
-      "runs": 2,
-      "calls": 19,
-      "tokens": {
-        "input": 38,
-        "output": 5149,
-        "cacheWrite5m": 0,
-        "cacheWrite1h": 159092,
-        "cacheRead": 1459818
-      },
-      "costUsd": 0.8339
-    },
-    {
-      "week": "2026-W49",
-      "scope": "sub",
-      "agentType": "backlog-processor",
-      "model": "claude-sonnet-5-5",
-      "effort": "medium",
-      "runs": 1,
-      "calls": 19,
-      "tokens": {
-        "input": 38,
-        "output": 15423,
-        "cacheWrite5m": 110395,
-        "cacheWrite1h": 0,
-        "cacheRead": 2075387
-      },
-      "costUsd": 0.6378
+      "costUsd": 75.8784
     },
     {
       "week": "2026-W49",
@@ -1022,104 +988,19 @@
     {
       "week": "2026-W49",
       "scope": "sub",
-      "agentType": "Explore",
-      "model": "claude-opus-5-5",
-      "effort": "high",
-      "runs": 3,
-      "calls": 118,
-      "tokens": {
-        "input": 242,
-        "output": 78144,
-        "cacheWrite5m": 454913,
-        "cacheWrite1h": 0,
-        "cacheRead": 13006730
-      },
-      "costUsd": 6.4398
-    },
-    {
-      "week": "2026-W49",
-      "scope": "sub",
-      "agentType": "Explore",
-      "model": "claude-opus-5-5",
-      "effort": "medium",
-      "runs": 8,
-      "calls": 203,
-      "tokens": {
-        "input": 412,
-        "output": 149312,
-        "cacheWrite5m": 1153694,
-        "cacheWrite1h": 0,
-        "cacheRead": 21810165
-      },
-      "costUsd": 13.1184
-    },
-    {
-      "week": "2026-W49",
-      "scope": "sub",
       "agentType": "general-purpose",
-      "model": "claude-opus-5-5",
-      "effort": "high",
+      "model": "claude-sonnet-5-5",
+      "effort": "medium",
       "runs": 1,
-      "calls": 20,
+      "calls": 11,
       "tokens": {
-        "input": 40,
-        "output": 68061,
-        "cacheWrite5m": 232180,
+        "input": 22,
+        "output": 14886,
+        "cacheWrite5m": 140253,
         "cacheWrite1h": 0,
-        "cacheRead": 3402569
+        "cacheRead": 1015967
       },
-      "costUsd": 3.2028
-    },
-    {
-      "week": "2026-W49",
-      "scope": "sub",
-      "agentType": "general-purpose",
-      "model": "claude-sonnet-5-5",
-      "effort": "high",
-      "runs": 8,
-      "calls": 379,
-      "tokens": {
-        "input": 780,
-        "output": 262043,
-        "cacheWrite5m": 1872816,
-        "cacheWrite1h": 0,
-        "cacheRead": 69532192
-      },
-      "costUsd": 14.2572
-    },
-    {
-      "week": "2026-W49",
-      "scope": "sub",
-      "agentType": "general-purpose",
-      "model": "claude-sonnet-5-5",
-      "effort": "low",
-      "runs": 2,
-      "calls": 32,
-      "tokens": {
-        "input": 66,
-        "output": 25957,
-        "cacheWrite5m": 241463,
-        "cacheWrite1h": 0,
-        "cacheRead": 3085489
-      },
-      "costUsd": 1.1719
-    },
-    {
-      "week": "2026-W49",
-      "scope": "sub",
-      "agentType": "general-purpose",
-      "model": "claude-sonnet-5-5",
-      "effort": "medium",
-      "runs": 6,
-      "calls": 94,
-      "tokens": {
-        "input": 196,
-        "output": 63987,
-        "cacheWrite5m": 764696,
-        "cacheWrite1h": 0,
-        "cacheRead": 10650857
-      },
-      "costUsd": 3.6171
+      "costUsd": 0.6011
     },
     {
       "week": "2026-W49",
@@ -1127,33 +1008,16 @@
       "agentType": "improvement-triage",
       "model": "claude-sonnet-5-5",
       "effort": "medium",
-      "runs": 3,
-      "calls": 23,
-      "tokens": {
-        "input": 46,
-        "output": 8493,
-        "cacheWrite5m": 231616,
-        "cacheWrite1h": 0,
-        "cacheRead": 1663929
-      },
-      "costUsd": 0.8305
-    },
-    {
-      "week": "2026-W49",
-      "scope": "sub",
-      "agentType": "knowledge-curator",
-      "model": "claude-sonnet-5-5",
-      "effort": "medium",
       "runs": 1,
-      "calls": 11,
+      "calls": 14,
       "tokens": {
-        "input": 22,
-        "output": 10123,
-        "cacheWrite5m": 80572,
+        "input": 28,
+        "output": 5410,
+        "cacheWrite5m": 63610,
         "cacheWrite1h": 0,
-        "cacheRead": 973609
+        "cacheRead": 1128610
       },
-      "costUsd": 0.4001
+      "costUsd": 0.326
     },
     {
       "week": "2026-W49",
@@ -1173,38 +1037,21 @@
       "costUsd": 3.3163
     },
     {
-      "week": "2026-W49",
-      "scope": "sub",
-      "agentType": "web-fetch",
-      "model": "claude-haiku-5-5",
-      "effort": "medium",
-      "runs": 1,
-      "calls": 5,
-      "tokens": {
-        "input": 10,
-        "output": 2741,
-        "cacheWrite5m": 34502,
-        "cacheWrite1h": 0,
-        "cacheRead": 45352
-      },
-      "costUsd": 0.0061
-    },
-    {
       "week": "2026-W50",
       "scope": "main",
       "agentType": "(main)",
       "model": "claude-fable-5-2",
       "effort": "medium",
       "runs": 2,
-      "calls": 287,
+      "calls": 391,
       "tokens": {
-        "input": 574,
-        "output": 239008,
+        "input": 782,
+        "output": 312803,
         "cacheWrite5m": 0,
-        "cacheWrite1h": 1777223,
-        "cacheRead": 69912378
+        "cacheWrite1h": 2803464,
+        "cacheRead": 91668189
       },
-      "costUsd": 51.983
+      "costUsd": 75.7074
     },
     {
       "week": "2026-W50",
@@ -1229,16 +1076,16 @@
       "agentType": "(main)",
       "model": "claude-opus-5-5",
       "effort": "medium",
-      "runs": 2,
-      "calls": 1954,
+      "runs": 3,
+      "calls": 3033,
       "tokens": {
-        "input": 3908,
-        "output": 1078467,
+        "input": 6066,
+        "output": 1689477,
         "cacheWrite5m": 0,
-        "cacheWrite1h": 6373196,
-        "cacheRead": 479994357
+        "cacheWrite1h": 10868066,
+        "cacheRead": 770085494
       },
-      "costUsd": 168.5694
+      "costUsd": 274.7754
     },
     {
       "week": "2026-W50",
@@ -1246,16 +1093,16 @@
       "agentType": "(main)",
       "model": "claude-sonnet-5-5",
       "effort": "medium",
-      "runs": 1,
-      "calls": 3,
+      "runs": 3,
+      "calls": 10,
       "tokens": {
-        "input": 6,
-        "output": 1003,
+        "input": 20,
+        "output": 3269,
         "cacheWrite5m": 0,
-        "cacheWrite1h": 63383,
-        "cacheRead": 246378
+        "cacheWrite1h": 186695,
+        "cacheRead": 801342
       },
-      "costUsd": 0.2882
+      "costUsd": 0.8596
     },
     {
       "week": "2026-W50",
@@ -1263,16 +1110,16 @@
       "agentType": "Explore",
       "model": "claude-opus-5-5",
       "effort": "medium",
-      "runs": 5,
-      "calls": 80,
+      "runs": 6,
+      "calls": 98,
       "tokens": {
-        "input": 166,
-        "output": 43918,
-        "cacheWrite5m": 371076,
+        "input": 202,
+        "output": 51475,
+        "cacheWrite5m": 442299,
         "cacheWrite1h": 0,
-        "cacheRead": 4957938
+        "cacheRead": 5909635
       },
-      "costUsd": 3.726
+      "costUsd": 4.4237
     },
     {
       "week": "2026-W50",
@@ -1331,16 +1178,16 @@
       "agentType": "general-purpose",
       "model": "claude-sonnet-5-5",
       "effort": "medium",
-      "runs": 2,
-      "calls": 24,
+      "runs": 3,
+      "calls": 31,
       "tokens": {
-        "input": 50,
-        "output": 11262,
-        "cacheWrite5m": 183384,
+        "input": 66,
+        "output": 20901,
+        "cacheWrite5m": 314697,
         "cacheWrite1h": 0,
-        "cacheRead": 1799842
+        "cacheRead": 2380135
       },
-      "costUsd": 0.7512
+      "costUsd": 1.2339
     },
     {
       "week": "2026-W50",
@@ -1348,16 +1195,16 @@
       "agentType": "improvement-triage",
       "model": "claude-sonnet-5-5",
       "effort": "medium",
-      "runs": 4,
-      "calls": 20,
+      "runs": 5,
+      "calls": 27,
       "tokens": {
-        "input": 40,
-        "output": 10009,
-        "cacheWrite5m": 310067,
+        "input": 54,
+        "output": 15482,
+        "cacheWrite5m": 381399,
         "cacheWrite1h": 0,
-        "cacheRead": 1254082
+        "cacheRead": 1814671
       },
-      "costUsd": 1.0007
+      "costUsd": 1.2899
     },
     {
       "week": "2026-W50",
@@ -1375,6 +1222,57 @@
         "cacheRead": 585034
       },
       "costUsd": 0.3458
+    },
+    {
+      "week": "2026-W50",
+      "scope": "sub",
+      "agentType": "strategy-advisor",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "runs": 1,
+      "calls": 27,
+      "tokens": {
+        "input": 56,
+        "output": 47126,
+        "cacheWrite5m": 247991,
+        "cacheWrite1h": 0,
+        "cacheRead": 4667882
+      },
+      "costUsd": 3.1163
+    },
+    {
+      "week": "2026-W50",
+      "scope": "sub",
+      "agentType": "survey-curator",
+      "model": "claude-sonnet-5-5",
+      "effort": "medium",
+      "runs": 1,
+      "calls": 20,
+      "tokens": {
+        "input": 40,
+        "output": 12727,
+        "cacheWrite5m": 112795,
+        "cacheWrite1h": 0,
+        "cacheRead": 1902541
+      },
+      "costUsd": 0.5996
+    },
+    {
+      "week": "2026-W50",
+      "scope": "sub",
+      "agentType": "web-fetch",
+      "model": "claude-haiku-5-5",
+      "effort": "medium",
+      "runs": 1,
+      "calls": 6,
+      "tokens": {
+        "input": 12,
+        "output": 8450,
+        "cacheWrite5m": 74757,
+        "cacheWrite1h": 0,
+        "cacheRead": 154917
+      },
+      "costUsd": 0.0151
     }
   ]
 }

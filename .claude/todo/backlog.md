@@ -704,6 +704,7 @@ updated: 2026-11-01
 - **停止条件**: ③ は R2 の削除なので、対象の一覧を出してオーナーの承認を取ってから CI で行う。
 - **完了条件**: ①〜④ がそれぞれ直ったか、見送りの理由が書かれている。
 - **① の大半 (2026-11-30・eaaf7419d)**: `normalizationBasis`・`demographicAttr` を型 `RankingItem` と読み手 37 ファイル (web・remotion・ranking・types・sns の手順書) から消した。2 項目をつなぐだけの `RankingDisplayContext.attributes` と、書き手 `resolve-ranking-presentation.ts` の 2 か所も消した (全 workspace の型検査、web の vitest 全件 416 ファイル・3,242 件が通過)。実データの表示は変わらない。Remotion Studio の見本の副題だけ補足の文字が消える。① の残り: `satisfies Record<keyof RankingItem, …>` の検査を書く。②〜④ は未着手
+- **観測 (2026-12-12・W49 週次監査 ranking-integrity)**: 所属漏れ (all.json で有効なのに category の items.json に無い) が 30 件で、W48 から 2 週続く。`generate-ranking-items` の作り直しで消えるか、category の付け忘れかを確かめる。
 
 ### [KAKEI-PRODUCTION-REMAINS-01] 家計調査の展開の制作の残り (貯蓄・負債のテーマ・県ページの品目・note のカード・楽天の枠)
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-11-22] [領域:サイト]
@@ -1485,6 +1486,7 @@ updated: 2026-11-01
 - **止まる場面**: 型の見本の確認と main へのデプロイ。
 - **完了条件**: ① 図の種類ごとに型が 1 つあり、管理画面で見本を確かめられる ② 各媒体の生成処理がその型を使い、旧い描画処理が残っていない ③ 新しく作る図が型から外れると検査で止まる。
 - **2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: Instagram 系は後回し、型外を止める検査を先に / なし
+- **観測 (2026-12-12・#1295 の SNS 画像の週次確認)**: Instagram の型で、地域の範囲の注記 (東京都＝都区部) と「順位は高低で良し悪しではない」が画像に出ず本文にしか無い。カードの注記が 1 文字だけ次の行に残る折り返し、項目 3 件のスライドで下半分が空く余白も出る。SNS 再開時に Instagram の型を直すとき、注記の欄と折り返しの規則を型に持たせる。
 
 ### [BRAND-PROBLEM-FRAMING-FOLLOWUP-01] 「元県庁職員」を外した訴求の差し替えで残った後片付けと、本番への反映
 タグ: [コンテンツ品質] [種類:改善] [実行:ユーザー] [起票:2026-12-02] [領域:商品] [待ち:判断]
@@ -1820,6 +1822,7 @@ updated: 2026-11-01
 - **期日の引き直し (2026-11-24)**: ① は済み。② の Cloudflare トークンの権限はオーナー作業で未着手 (2026-11-24 確認)。週次レビューの承認待ちの一覧に載せる
 - **期日の引き直し (2026-12-06)**: ② の Cloudflare トークンの権限はオーナー作業で未着手。12-12 の週次レビューの承認待ちの一覧に載せる
 - **① の再発 (2026-12-12)**: 12-12 朝の Mac の取得で gsc が再び `auth_required` (`data/authenticated/latest.json`、a8 も同じ)。`measurement:status --preflight` は gsc を usable と出すが、Google 側でセッションが切れている。オーナーが `node packages/ops/src/measurement/refresh-session.mjs gsc --wait-human` で入り直し、`node .claude/scripts/measurement/collect-local.mjs --main-root <作業フォルダ> gsc` で取り直す。入り直すまで GSC の除外理由の内訳と是正キュー (`build-coverage-queue.mjs` は入力が 1 週より古いと止まる。12-12 時点で W47 のまま 3 週古い) が更新されない
+- **② の再観測 (2026-12-12・W49 週次レビュー)**: `data/cloudflare/snapshots/2026-12-10.json` の googlebot が `unavailable` のまま。トークンに zone analytics の読み取り権限が無い状態が続いている。
 
 ### [GSC-CRAWL-WASTE-01] Google のクロールがページ本体以外に使われている分を確かめて止める
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-11] [領域:サイト] [待ち:ログイン]
@@ -1947,6 +1950,7 @@ updated: 2026-11-01
 - **追加 (2026-11-25・線の 2 重の全ページ計測から)**: `/geo/layers` の本文は、検索欄 (データ名・分野の選択) と件数とカードの格子を 1 つの段に直に持ち、入力欄の左の線が外枠の線と、選択の右の線が右レールの線と 1px で並ぶ (dev・1440px で実測)。検索欄と件数をカードと別のセル (余白 16px) に分ける。ブログ詳細のタグの丸いピルの下端が区切り線に 1px で接する箇所も同じ計測で 1 件出た (`/blog/sme-business-sentiment-regional-gap`・y=1954)。
 - **追加 (2026-11-26・本番デプロイ 45817142016 の後のスモークテスト run 45820304500)**: `/themes/education-culture` の selection-controls が 1 回落ちて再実行で通った (不安定)。続けて落ちるなら原因を調べる。`/geo` のレールと `/areas` の失敗は、どちらも 11-20 の意図した変更にテストが追従していなかったので、2026-11-27 にテストを直した。
 - **追補 (2026-12-03・管理画面)**: `npm run test:e2e -w apps/admin` の全体の実行で、1 回に 1 件ほど React のハイドレーションの不一致が WebServer のログに出る (テストは通る。2 回の実行の両方で出て、変更前から出ていた)。差分は上部バー `SiteHeader` のパンくずで、サーバーは 1 項目、ブラウザは `/domains/plan` へのリンクを先頭にした 2 項目を描いている (`navTrail` がサーバーとブラウザで違う現在地を返している)。`/plan/no-such-page` と変えた 6 画面では再現しなかった。どのテストの画面かを `PWDEBUG` か `DEBUG=pw:browser` でログに URL を出して特定し、`navTrail` に渡す pathname / searchParams の食い違いを直す。完了条件: e2e の全体の実行で Hydration の行が 0。
+- **観測 (2026-12-12・W49 週次監査 internal-links)**: 記事本文の壊れリンクは 0 だが、ページ側の生成リンクが 4/6665 件壊れている (`.local/weekly-audits/2026-12-12/internal-links.log`)。参照元の route から生成元 (タグ・県ページ・テーマの台帳) を直す。
 
 ### [BLOG-FIGURE-FOLLOWUP-01] ブログの図の型に残る不具合 (第 3 波の実行で見つけた分)
 タグ: [コンテンツ品質] [種類:不具合] [実行:sweep] [起票:2026-11-14]
@@ -2029,6 +2033,7 @@ updated: 2026-11-01
 - **① の是正 (2026-12-06)**: `fetch-metrics-weekly.yml` の URL Inspection の「Commit results」で、rebase が `backlog.md` だけで衝突したら `resolve-backlog-conflict.mjs` でカード単位に解いて続け、解けなければ rebase を戻して落とすようにした。CI での実地は次の run (2026-12-12) で確かめる。
 - **① の観測 (2026-12-10)**: 11-27・12-04 の 2 週は同じ衝突で落ち、URL 検査の記録が 11-21 で止まっていた。手動で起動した run 48515789366 (only=url-inspection) は success で、12-10 の CSV と是正キューの更新が develop に入った。この run では rebase が衝突しなかったので、衝突を解く経路の実地は 12-12 の定期の run で確かめる。
 - **観測 (2026-12-05・W48 週次レビュー)**: ① の衝突が 2 週続いた。run 47443889786 の「GSC URL Inspection」の step「💾 Commit results」が `.claude/todo/backlog.md` の rebase 衝突で落ち、url-inspection-freshness が FAIL (最新 11-21・14 日)。この job が backlog.md を書かないようにするのが先 ② の credentials-missing が Mac mini の本体のチェックアウトで再発 (`refresh-measurement-cycle.sh` の google-admin audit-api が非 0、`dims=unreadable`) ④ `weekly:collect` (`scripts/scheduled/weekly-saturday.sh`) がアフィリエイト停止 (2026-11-12) 後も ASP の巡回の段 scout-asp を回し、offer profile 不在 8 件で毎週失敗する。段を外すか止める ⑤ DG077 が W50 計画の `RELATED-ARTICLES-EFFECT-01` (サイト回遊の施策) を Metric が ga4 なので領域「管理」に数える。`strategy-lanes.cjs` の領域の対応を確かめる。
+- **観測 (2026-12-12・W49 週次レビュー)**: GA4 の設定監査 (`data/google-admin/audits/<週>.json`) が W48・W49 と 2 週続けて前週と比べられていない。上の ② の `property-assert:credentials-missing` と同じ原因かを確かめる。
 
 ### [AGENT-EFFORT-PIN-01] SEO の作業で使う 5 体の agent の effort を明記し、呼び元からの継承をやめる
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [起票:2026-12-12] [領域:管理]
@@ -3038,6 +3043,7 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **管理画面で確かめて残ったもの (2026-12-04)**: (e) 判断ゲート「計測」の判定元と KPI の「アフィリエイト収益効率」が、12-03 に消した週次の計測を前提にしている。AdSense に替えるか外すかを決める。(f) `KDP_PUBLICATION_PLAN`・`kindle-publishing-standards.md` §1 末尾・`kdp:weekly` は 11-14 の方針のまま ((d) と一緒に扱う)。(g) Kindle の売上 ¥413 が「取り下げ・未出品」の群に出る理由は未確認。
 - **完了条件**: ①〜⑥ と (a)〜(d) のそれぞれに、やる・やらないの決定が記録され、やるものは実行して `npm run docs:check`・`npm run check-datasets`・`node .claude/scripts/lib/check-agent-skill-consistency.cjs` が error 0。
 - **禁止**: 事業戦略の方針の段落を承認なしに変えない。配線の残るスクリプト・skill を、参照を確かめずに消さない。
+- **観測 (2026-12-12・W49 週次レビュー)**: 広告の停止後も `weekly:collect` の段 scout-asp が走り、W48・W49 と 2 週続けて append-dry-run (A8 の offer profile 不在) で失敗して段の失敗に数えられている。(a) の撤退か停止を決めるとき、土曜の取得からこの段を外すかを一緒に決める。
 
 ### [BLOG-GEMINI-AUTHOR-01] Gemini 無料枠でブログ下書き3本を小試験し、型別の通過率を比べる
 タグ: [コンテンツ品質] [種類:制作] [実行:ユーザー] [起票:2026-10-28] [領域:サイト] [待ち:ログイン]
