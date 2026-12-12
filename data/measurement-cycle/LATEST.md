@@ -84,7 +84,6 @@ GSC 施策 0 件中、機械判定できるのは 0 件。目印の欠けた施�
 | Cloudflare | ok（最新 2026-12-05） | Workers 382360 req・error 0.0%・CPU 1 日平均 1,949 万 ms (月換算 約 $16.09)・R2 A 70894 / B 3049211・保存 86.312 GB | info 15（R2 account storage > 18GB、stats47 bucket storage > 12.5GB、R2 egress > 5GB/日） | `CF-CPU-URL-01` |
 | SNS | missing（最新 —） | — | —（閾値なし） | なし |
 
-**期日超過の判定待ち**: active 15 件中 1 件
+**期日超過の判定待ち**: active 15 件中 0 件
 
-- `ADSENSE-PLACEMENT-01` pending（期日 2026-12-05・adsense）
 

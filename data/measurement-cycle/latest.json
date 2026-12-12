@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "week": "2026-W49",
   "asOf": "2026-12-06",
-  "generatedAt": "2026-12-12T05:13:49.133Z",
+  "generatedAt": "2026-12-12T09:09:32.832Z",
   "sources": {
     "ga4": {
       "status": "ok",
@@ -558,14 +558,6 @@
   },
   "improvements": {
     "active": 15,
-    "overdue": [
-      {
-        "id": "ADSENSE-PLACEMENT-01",
-        "status": "pending",
-        "due": "2026-12-05",
-        "metric": "adsense",
-        "owner": "claude"
-      }
-    ]
+    "overdue": []
   }
 }
