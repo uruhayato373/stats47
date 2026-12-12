@@ -96,23 +96,15 @@
   "metricGroups": [
     {
       "key": "railway-access-1",
-      "title": "鉄道駅数",
+      "title": "鉄道駅と道の駅の数",
       "rankingKeys": [
-        "railway-station-count"
-      ],
-      "defaultCheckedKeys": [
-        "railway-station-count"
-      ]
-    },
-    {
-      "key": "railway-access-2",
-      "title": "道の駅数",
-      "rankingKeys": [
+        "railway-station-count",
         "roadside-station-count"
       ],
       "defaultCheckedKeys": [
-        "roadside-station-count"
-      ]
+        "railway-station-count"
+      ],
+      "view": "tiles"
     },
     {
       "key": "bus-transportation-1",
@@ -163,12 +155,10 @@
       "title": "駅・道の駅・道路は身近にどれだけあるか",
       "concern": "駅や道の駅が近くにあるか、駅が遠い地域で車の移動に使える道路がどれだけあるかを知りたい。",
       "metricGroupKeys": [
-        "railway-access-1",
-        "railway-access-2"
+        "railway-access-1"
       ],
       "embeddedSectionKeys": [
-        "geo-station-access",
-        "geo-public-facility-access"
+        "geo-station-access"
       ]
     },
     {
