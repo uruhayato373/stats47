@@ -6,7 +6,7 @@ function fixture() {
     version: 'v1', title: '元の分析', description: '説明', useCases: [], notes: [], sources: [], research: { method: '', references: [] },
     recipes: [{ id: 'trend', heading: '世帯の推移', lead: '同じ対象で比べる', sourceId: 'census', metricIds: ['general-households'],
       method: 'series', template: 'line', references: [], limitation: '一般世帯',
-      themeRefs: [{ themeKey: 'living-housing', sectionKey: 'household-structure-and-elderly' }] }],
+      themeRefs: [{ themeKey: 'living-housing', sectionKey: 'households' }] }],
   } };
   const bundle: ReusableAnalysisProduct = { productId: 'bundle', analysisPlan: { reuseProducts: ['source'] }, analysisReuse: {
     version: 'v1', title: '素材集', description: '', useCases: [], notes: [], format: 'figures',
@@ -21,7 +21,7 @@ describe('分析商品の再利用契約', () => {
     const [resolved] = resolveAnalysisReuse(bundle, [source, bundle]);
     expect(resolved.metadata.id).toBe('source-trend');
     expect(resolved.metadata.note).toBe('一般世帯');
-    expect(resolved.metadata.themeRefs?.[0].href).toContain('/themes/living-housing#theme-section-household-structure-and-elderly');
+    expect(resolved.metadata.themeRefs?.[0].href).toContain('/themes/living-housing#theme-section-households');
     source.analysisRevision!.recipes[0].heading = '元商品で更新した見出し';
     expect(resolveAnalysisReuse(bundle, [source, bundle])[0].metadata.heading).toBe('元商品で更新した見出し');
   });

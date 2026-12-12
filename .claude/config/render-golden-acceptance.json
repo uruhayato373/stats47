@@ -52,10 +52,10 @@
     },
     {
       "path": "packages/visualization/src/shared/__tests__/__golden__/pyramidchart-landscape.png",
-      "beforeSha256": "6ddeac8e63c3914d18a29c78383d8bd1883144a4f6f5a1ae2e86b2201d4b05a3",
-      "afterSha256": "37ae93a70d4e84a4d9cc5cd912fbf9503fa7337533b2343fc96f74a9175ff63e",
-      "cause": "replace OS-dependent Sharp/librsvg rasterization with resvg and pinned Noto Sans JP TTF after Linux CI dropped Japanese glyphs",
-      "causeRefs": ["PR-850/run-33220861485", "@resvg/resvg-js@2.6.2"]
+      "beforeSha256": "37ae93a70d4e84a4d9cc5cd912fbf9503fa7337533b2343fc96f74a9175ff63e",
+      "afterSha256": "4eb0bc6a4072ea46b1f0e2b157c271fdad4d279d2325a7da71ea479cc25b7d52",
+      "cause": "人口ピラミッドに年齢の区分のラベル・単位・横軸の目盛り・男女の見出しを出した (テーマの共通部品を読みやすくする段 1 の意図した変化)",
+      "causeRefs": ["83bd0d48e", "PR-1343/run-48930348837"]
     },
     {
       "path": "packages/visualization/src/shared/__tests__/__golden__/scatterplot-landscape.png",
