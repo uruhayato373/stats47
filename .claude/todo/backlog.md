@@ -435,6 +435,18 @@ updated: 2026-11-01
 - **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-BLOG-20261206.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
 - **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
 - **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
+### [ADSENSE-AUTO-TOP-CLS-01] スマホで自動広告が見出しの真上に入り、ページ全体が 395px 下へずれる (CLS 0.39〜0.47) のを止める
+タグ: [収益化] [種類:不具合] [実行:ユーザー] [起票:2026-12-05] [期日:2026-12-12] [領域:広告]
+
+- **実測 (2026-12-05 06:01 JST・PageSpeed Insights・`/ranking/total-population`・スマホ)**: Lighthouse の性能 50・LCP 11.1 秒・CLS 0.423・ユーザー補助 99・SEO 100。実ユーザーの 28 日 (CrUX) は LCP 4.2 秒・INP 134ms・CLS 0.22・TTFB 2.5 秒で、ウェブに関する主な指標は「不合格」。PSI のずれの原因の欄は `div[data-slot=panel-grid]` (AdSense が祖先に付ける `style="height: auto !important"` 付き) の 1 件だけ。
+- **発生源 (2026-12-05・本番を 375×812 で開き `PerformanceObserver` の layout-shift を読んだ)**: 読み込みから約 10.2 秒後に、自動広告の `div.google-auto-placed` (高さ 375px・`ins` は filled) が ArticleShell の header の `div.min-w-0` の先頭、つまり h1 の真上に差し込まれた。この 1 回で h1 104→499px・操作 161→556px・地図と表の格子 261→656px と動き、CLS 0.390。ほかの自動広告 (出典の見出しの上・body 末尾・アンカー) は画面の外か固定なので、ずれに数えられていない。
+- **履歴**: `data/psi/history.csv` のスマホの CLS は 10-21〜11-06 が 0、11-13 が 0.23、11-20 が 0、11-28 は全 19 URL で 0.37〜0.47 (自動広告は 11-04 から管理画面でオン)。差し込む位置が回によって違うと考えられるが、11-28 の位置は記録が無く未確認。
+- **採らなかった案と理由**: パネルの直後に高さを固定した手動の枠を置く案は、本文の下に手動の広告の段がすでにあるのに自動広告が上に入っているので、見出しの上への差し込みを止める根拠が無いとして見送った (2026-12-05 オーナー決定)。広告インテントは 2026-12-04 の調査で LCP の要素「統計データを調べる」の出元と疑ったが、ランキングページでは `google-anno-skip` で止まっている (`apps/web/src/lib/google-adsense/ad-intent-scope.ts`) ので誤り。この文言の出元は未確認。CSS で `.google-auto-placed` を隠すのは AdSense の広告コードの改変に当たりうるのでしない。
+- **方針 (2026-12-05 オーナー決定)**: 自動広告は残し、AdSense の「除外エリア」(support.google.com/adsense/answer/12626543・2026-12-05 参照) でランキングの見出しの周りだけ in-page の自動広告を止める。
+- **次**: ① オーナーが AdSense の「広告」→「サイト別」→ stats47.jp の編集 → プレビューをスマホにし、ランキングページの見出しの周りを除外エリアにして保存する ② 翌日、本番の `/ranking/total-population`・`/ranking/annual-sunshine-duration`・`/areas/13000`・`/` を 375×812 で開き、上と同じ方法で h1 より上に `.google-auto-placed` が無いことと CLS を測る (1 ページで設定した除外が同じ型のページ全体に効くかは未確認なので、型ごとに見る) ③ 2 週間、ランキングのスマホの 1,000 PV あたり収益を設定前の 2 週と比べ、`data/improvement/adsense-improvement/improvement-log.md` に記録する。
+- **停止条件**: 除外の後に 1,000 PV あたり収益が 20% 以上下がり、かつ CLS が 0.1 以下に下がっていないなら、除外を戻してほかの案 (広告の量の調整) を比べる。
+- **完了条件**: 型ごとの代表ページのスマホの lab CLS が 0.1 以下で、28 日後の CrUX の CLS (p75) が 0.1 以下に向かっているか、向かっていない理由が記録されている。
+- **関連**: `ADSENSE-OVERLAY-AB-01` (アンカーと全画面の A/B。CLS 0.224 の基準値はこのカード)、`GSC-CRAWL-WASTE-01` の 6 (TTFB)、`GSC-IMPRESSION-DROP-1113-01`。
 
 ### [GSC-COV-SITEMAP-20261205] GSC 是正: sitemap に無い未登録ページ 10 件を sitemap へ載せるか noindex にする
 
@@ -1835,7 +1847,7 @@ updated: 2026-11-01
   3. (期限 2026-11-18) storage の robots.txt の反映後も OGP 画像・ブログの図が 200 のままで、市区町村ランキングの Dataset (contentUrl の values.json) がリッチリザルトテストで読めるかを確かめる。Allow が効かなければ robots.txt を直し `publish-storage-robots.yml` を流し直す。
   4. 反映から 4 週後に、GSC のクロール統計「その他のファイル形式」の例に反映日以後の県×テーマ・テーマの URL が出なくなったかを読み、効果観測 (送信済み「検出 - 未登録」1,134 件・HTML 比率) を `improvements.md` の別 ID へ引き渡す。
   5. ダウンロード API を Disallow に戻すかを、`GSC-ROBOTS-INDEXED-01` の 23 件が 0 になった後に決める。
-  6. キャッシュに無いときの応答 (TTFB 2.4〜3.1 秒) と HTML の大きさ (0.5〜1.0MB) を減らす案を、テンプレート別の実測から 1 つ選ぶ。Tiered Cache が Workers の cache で効くかは公式文書で確かめる (設定の変更はオーナーの承認後)。共通のサイドバーとヘッダー (約 116.5KB) と HTML 900KB 超のページは、やるなら `ui-consistency-reviewer` に案を出させる。
+  6. キャッシュに無いときの応答 (TTFB 2.4〜3.1 秒) と HTML の大きさ (0.5〜1.0MB) を減らす案を、テンプレート別の実測から 1 つ選ぶ。Tiered Cache が Workers の cache で効くかは公式文書で確かめる (設定の変更はオーナーの承認後)。共通のサイドバーとヘッダー (約 116.5KB) と HTML 900KB 超のページは、やるなら `ui-consistency-reviewer` に案を出させる。 **追補 (2026-12-05)**: PSI の実ユーザーの 28 日 (`/ranking/total-population`・スマホ) も TTFB 2.5 秒・FCP 3 秒で、lab の TTFB 10ms (キャッシュに当たった回) との差が大きい。
 - **見送り**: `GeoLayerExplorer` で県を切り替えたときの `fetchGeoLayerAction` の POST は、利用者の操作時だけなので変えない。
 - **根拠の扱い**: Google「大規模サイトのクロール予算管理」(developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget) は着手時に読み直してアクセス日を書く。
 - **停止条件・禁止**: 画像のクロールを止めない。Dataset 構造化データの検証を壊さない。R2・本番への反映は別途指示で行う。
