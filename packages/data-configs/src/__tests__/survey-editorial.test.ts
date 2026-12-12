@@ -54,4 +54,25 @@ describe('調査ハブの本文の台帳 (surveys.editorial)', () => {
     const text = readFileSync(FILE, 'utf8').replace(/\r\n/g, '\n');
     expect(text).toBe(JSON.stringify(JSON.parse(text), null, 2) + '\n');
   });
+
+  it('読者の問いは転送済みのランキングキーを指さない (転送先 + norm で繋ぐ)', () => {
+    const redirects = JSON.parse(
+      readFileSync(
+        resolve(import.meta.dirname, '../../../../data/site/url-history/ranking-redirects.json'),
+        'utf8'
+      )
+    ) as { redirects: { from: string; to: string; norm?: string }[] };
+    const from = new Set(redirects.redirects.map((r) => r.from));
+    const questions = editorial.entries.flatMap((e) =>
+      (e.readerQuestions as { rankingKey: string; norm?: string }[]).map((q) => ({ surveyId: e.surveyId, ...q }))
+    );
+    expect(questions.filter((q) => from.has(q.rankingKey))).toEqual([]);
+    expect(questions.filter((q) => q.norm).length).toBeGreaterThan(0);
+    const seen = new Set<string>();
+    for (const q of questions) {
+      const id = `${q.surveyId}:${q.rankingKey}:${q.norm ?? ''}`;
+      expect(seen.has(id), id).toBe(false);
+      seen.add(id);
+    }
+  });
 });

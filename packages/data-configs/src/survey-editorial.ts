@@ -10,6 +10,8 @@ import editorial from '../../../data/surveys/editorial/editorial.json';
 export interface SurveyReaderQuestion {
   question: string;
   rankingKey: string;
+  /** ランキングの見せ方 (?norm=)。転送済みの旧キーの問いを、転送先の見せ方へ繋ぐ。省略時は既定の見せ方 */
+  norm?: string;
 }
 
 /**

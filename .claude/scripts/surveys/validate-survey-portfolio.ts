@@ -188,9 +188,11 @@ function validateEditorial() {
       }
       if (!surveyKeys.has(rankingKey))
         v("S8", `${surveyId}: readerQuestion の ${rankingKey} は当該調査の active ranking に所属しない`);
-      if (surveyRankingKeys.has(rankingKey))
-        v("S8", `${surveyId}: readerQuestions の rankingKey 重複 (${rankingKey})`);
-      surveyRankingKeys.add(rankingKey);
+      // 同じランキングでも見せ方 (norm) が違えば別の問い (転送済みの旧キーの問いを転送先 + norm へ繋いだもの)
+      const rankingKeyView = `${rankingKey}?norm=${readerQuestion.norm ?? ""}`;
+      if (surveyRankingKeys.has(rankingKeyView))
+        v("S8", `${surveyId}: readerQuestions の rankingKey 重複 (${rankingKeyView})`);
+      surveyRankingKeys.add(rankingKeyView);
       const normalizedQuestion = normalizeText(question);
       if (surveyQuestions.has(normalizedQuestion))
         v("S8", `${surveyId}: readerQuestion 重複: 「${question}」`);

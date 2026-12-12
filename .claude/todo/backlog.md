@@ -1819,6 +1819,7 @@ updated: 2026-11-01
 - **完了条件**: ① は 11-14 の取得で `coverage-submitted-history.csv` に `captured` の行が入る。② は翌日の snapshot で `googlebot` の件数が入る。
 - **期日の引き直し (2026-11-24)**: ① は済み。② の Cloudflare トークンの権限はオーナー作業で未着手 (2026-11-24 確認)。週次レビューの承認待ちの一覧に載せる
 - **期日の引き直し (2026-12-06)**: ② の Cloudflare トークンの権限はオーナー作業で未着手。12-12 の週次レビューの承認待ちの一覧に載せる
+- **① の再発 (2026-12-12)**: 12-12 朝の Mac の取得で gsc が再び `auth_required` (`data/authenticated/latest.json`、a8 も同じ)。`measurement:status --preflight` は gsc を usable と出すが、Google 側でセッションが切れている。オーナーが `node packages/ops/src/measurement/refresh-session.mjs gsc --wait-human` で入り直し、`node .claude/scripts/measurement/collect-local.mjs --main-root <作業フォルダ> gsc` で取り直す。入り直すまで GSC の除外理由の内訳と是正キュー (`build-coverage-queue.mjs` は入力が 1 週より古いと止まる。12-12 時点で W47 のまま 3 週古い) が更新されない
 
 ### [GSC-CRAWL-WASTE-01] Google のクロールがページ本体以外に使われている分を確かめて止める
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-11] [領域:サイト] [待ち:ログイン]
@@ -1837,6 +1838,7 @@ updated: 2026-11-01
 - **停止条件・禁止**: 画像のクロールを止めない。Dataset 構造化データの検証を壊さない。R2・本番への反映は別途指示で行う。
 - **未登録の総数が増えた内訳 (2026-12-10・記録 `data/gsc/coverage-totals-history.csv` と W47 の書き出し)**: 未登録は 23,283 (10-01) から 33,180 (11-16) に増えた。10-31 から 11-21 の増減は、代替ページ +3,462・クロール済み未登録 +2,212・noindex +2,189・リダイレクト +2,121・robots ブロック -1,241・404 -919。クロール済み未登録は例 1,000 件中 957 件がランキングのダウンロード URL (クロール日は全て 11 月) で、10-16 に robots.txt の対象外にして `X-Robots-Tag: noindex` を返す形にした結果である (本番で 50 件を取得し全件 200・noindex)。送信済みの未登録は 1,448 (11-21) から 1,249 (12-02) に減っている。11-25 にランキングの転送を 118 件足したので、次の記録ではリダイレクトがもう一度増える。**[仮説]** 代替ページの増加は `?norm=` 付きのランキング URL (robots.txt で Allow・canonical は元の URL。1 件だけ確認) による。**検証**: 12-12 の取得の後、GSC「代替ページ」の例の URL を書き出して型ごとに数える。**期日**: 2026-12-19。`?norm=` が過半なら仮説を支持し、robots.txt の `Allow: /ranking/*?norm=*` を外すかをこのカードで決める。過半でなければ例の型から原因を調べ直す。
 - **未登録の診断 (2026-12-12)**: 本番のサイトマップ 13,782 件を実測し (市区町村・Geo・タグは全件、他は 60 件ずつ)、どの型も 200・index・自分への canonical で、サイトマップとページの食い違いは無かった。12-10 の URL 検査 500 件では、未登録の大半がランキングの「検出 - 未登録」144 件と「Google が知らない」48 件で、48 件はすべてサイトマップとカテゴリのページのリンクに載っている。GSC API の sitemaps.list は 12-11 に読み込み済みで送信 9,552 件 (実物 13,782 件)。同日、地図の描画データ `/api/geo/history/`・`/api/mf-topo/` を robots.txt で許可した (インフラの変遷と人口移動の地図を Google の描画に出すため)。**[仮説]** ランキングの表がサーバーの HTML に 10 行しか出さない (`RankingDataTable` の `maxRows={10}`、本番の非スクリプト部分に県名 24/47) ことが、ランキングのページの巡回の優先度を下げている。ランキングのページは変えない決定 (2026-12) なので、変えるかはオーナーが決める。**検証**: 次の週次の URL 検査で、ランキングの「検出 - 未登録」の割合 (12-10: 144/203) を読む。**期日** 2026-12-26。割合が下がらなければ、表の全行を HTML に出す案をオーナーに出す。
+- **12-12 の対応 (同日)**: オーナーの決定で、ランキングの表を 47 県とも HTML に描く変更を入れた (`5afa71c01`。見た目は同じ高さの枠の中でスクロール。localhost でスクリプトを除いた表の HTML に県名 47/47)。ブログのサイトマップの更新日を書き直した日に変えた (`7aca101c1`。974 本中 363 本で公開日より新しい)。本番のランキング 7,934 件 (市区町村を含む) を実測し、表の行が 0 のページは 0 件 (行が 10 未満は昆布・ほたての漁獲量の 2 件で、獲れる県が少ないだけ)。**残り**: (a) この 2 件と地図の robots.txt の本番反映 (develop の push と main へのリリースにオーナーの許可が要る)。(b) 反映から 4 週後 (**期日 2027-01-09**) の URL 検査で、ランキングの「検出 - 未登録」の割合 (12-10: 144/203) を読み、効果の観測は improvement-triage に渡す。下がらなければ仮説を棄却し、ランキングへの内部リンクの案へ移る。(c) 週次計測 `fetch-metrics-weekly.yml` の 12-12 (土 01:00 JST) の定期実行が起動していない (GitHub の run 一覧に 12-11 15:00 UTC 以降の実行が無い)。手動起動にはオーナーの許可が要る。(d) ランキングの lastmod は観測値の更新日だけで、解説 (AI コンテンツ) の更新を反映しない。反映するかは未判断
 - **完了条件**: 止めると決めたものが robots / 実装に入り、11-18 期限の 3 点の確認を記録し、効果観測が `improvements.md` の別 ID へ引き渡されている。
 
 ### [R2-VALUES-REUPLOAD-01] ランキングの values.json が生成のたびに全件送り直されるのを止める
@@ -2027,6 +2029,13 @@ updated: 2026-11-01
 - **① の是正 (2026-12-06)**: `fetch-metrics-weekly.yml` の URL Inspection の「Commit results」で、rebase が `backlog.md` だけで衝突したら `resolve-backlog-conflict.mjs` でカード単位に解いて続け、解けなければ rebase を戻して落とすようにした。CI での実地は次の run (2026-12-12) で確かめる。
 - **① の観測 (2026-12-10)**: 11-27・12-04 の 2 週は同じ衝突で落ち、URL 検査の記録が 11-21 で止まっていた。手動で起動した run 48515789366 (only=url-inspection) は success で、12-10 の CSV と是正キューの更新が develop に入った。この run では rebase が衝突しなかったので、衝突を解く経路の実地は 12-12 の定期の run で確かめる。
 - **観測 (2026-12-05・W48 週次レビュー)**: ① の衝突が 2 週続いた。run 47443889786 の「GSC URL Inspection」の step「💾 Commit results」が `.claude/todo/backlog.md` の rebase 衝突で落ち、url-inspection-freshness が FAIL (最新 11-21・14 日)。この job が backlog.md を書かないようにするのが先 ② の credentials-missing が Mac mini の本体のチェックアウトで再発 (`refresh-measurement-cycle.sh` の google-admin audit-api が非 0、`dims=unreadable`) ④ `weekly:collect` (`scripts/scheduled/weekly-saturday.sh`) がアフィリエイト停止 (2026-11-12) 後も ASP の巡回の段 scout-asp を回し、offer profile 不在 8 件で毎週失敗する。段を外すか止める ⑤ DG077 が W50 計画の `RELATED-ARTICLES-EFFECT-01` (サイト回遊の施策) を Metric が ga4 なので領域「管理」に数える。`strategy-lanes.cjs` の領域の対応を確かめる。
+
+### [AGENT-EFFORT-PIN-01] SEO の作業で使う 5 体の agent の effort を明記し、呼び元からの継承をやめる
+タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [起票:2026-12-12] [領域:管理]
+
+- **事実**: `gsc-analyst`・`devops-runner`・`improvement-triage`・`survey-curator`・`ranking-ui-manager` は frontmatter に `effort` が無く、呼び元のセッションの effort を継承する (`.claude/rules/model-prompting.md`「effort を継承させない」)。2026-12-12 の GSC の作業計画で、割り当てを gsc-analyst = high、ほか 4 体 = medium と決めた。
+- **次**: `npm run model-usage:canary` で、答えが分かっている課題 (12-12 の GSC の未登録の診断) を使って現状と比べ、品質が落ちなければ frontmatter に `effort` を書く。モデルと effort を同時に変えない。
+- **完了条件**: 5 体の frontmatter に `effort` があり、canary の比較結果が `.claude/state/metrics/prompt-evals/` に残っている。
 
 ### [AGENT-DORMANT-CONSOLIDATE-01] 起動の記録が無い agent 40 本を、統合するか休眠にするかを決める
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:管理]
@@ -2405,6 +2414,7 @@ updated: 2026-11-01
 - **進捗 (2026-11-24・51dd391b1)**: 調査のページで年が読めない指標に固定の 2024 年を当てないようにした (年の列は「—」、代表カードから外す)。残り: ① 公共施設状況調の 5 指標の対応表の追記は、packages/data-configs の生成物の作り直しと `survey-master-consistency.test` の上限 (55→54) の更新を同じ差分で行う ② `apps/web/src/app/category/[categoryKey]/page.tsx` の parseLatestYear にも固定の 2024 の戻り値が残っている ③ 17 指標の扱いは判断待ち。
 - **2026-11-30 オーナー判断 (判断表)**: 未分類にして基準を直す。理由: 12 指標が国勢調査のページに並んだまま
 - **残り (追補・2026-12-12)**: 調査の編集情報 (`data/surveys/editorial/editorial.json`) の読者の問い 27 件が、転送済みのランキングのキー (`data/site/url-history/ranking-redirects.json` の `from`) を指していて、調査のページの「ほかのランキング」と代表カードから落ちている (`apps/web/src/app/survey/[surveyKey]/page.tsx` が実在キーだけに絞るため)。転送先のほとんどは `norm` 付きの親のページで、問いの文 (「人口10万人当たり〜」) が親の既定の見せ方と食い違う。次: survey-curator が 27 件ごとに、転送先のキーへ差し替えるか (`?norm=` を問いのリンクに持たせる型の追加が要るか) を決める。再現: 編集情報の各 `readerQuestions[].rankingKey` を転送の `from` と突き合わせる。完了条件: 突き合わせが 0 件。
+- **27 件の対応 (2026-12-12)**: 24 件を転送先と見せ方 (`?norm=`) に繋ぎ直し、3 件 (転送先が同じ調査のランキングに無い) を外した。municipal-settlement-survey は 3 件を割ったので「住民1人当たりの固定資産税が多い都道府県は？」を足した (文面は agent が書いたので、オーナーか survey-curator の確認が要る)。見せ方付きの問いは注目欄に出さない (注目欄の値は実数で読むため)。**残り**: (a) 注目欄を見せ方の値で出す案 (`readRankingValuesFromR2` に norm を渡す) は未実装。(b) ranking-redirects の転送先が問いの文面と合わない例 (traffic-accident-deaths-per-100k → traffic-accident-deaths-per-100-accidents の series など) を人が確かめる
 
 ### [GA4-FULL-MEASUREMENT-01] GA4 を全ページで使い切る (計測の是正 → 文脈・操作・成果 → API 登録 → 週次集計・BigQuery)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-09-26] [領域:管理]

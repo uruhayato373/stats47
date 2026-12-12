@@ -383,16 +383,12 @@
           "rankingKey": "per-capita-inhabitant-tax-pref-municipal"
         },
         {
-          "question": "住民1人当たりの歳出決算総額が多い都道府県は？",
-          "rankingKey": "per-capita-total-expenditure-pref-municipal"
-        },
-        {
-          "question": "住民1人当たりの教育費が多い都道府県は？",
-          "rankingKey": "per-capita-education-expenditure-pref-municipal"
-        },
-        {
           "question": "公立小学校の児童1人当たり支出が多い都道府県は？",
           "rankingKey": "per-child-public-elementary-school-expenditure-pref-municipal"
+        },
+        {
+          "question": "住民1人当たりの固定資産税が多い都道府県は？",
+          "rankingKey": "per-capita-fixed-asset-tax-pref-municipal"
         }
       ],
       "caveats": [
@@ -642,7 +638,8 @@
         },
         {
           "question": "人口当たりの書籍・雑誌小売業販売額が大きい都道府県は？",
-          "rankingKey": "book-magazine-retail-annual-sales-per-capita"
+          "rankingKey": "book-magazine-retail-annual-sales",
+          "norm": "book-magazine-retail-annual-sales-per-capita"
         },
         {
           "question": "卸売業・小売業の商品手持額が大きい都道府県は？",
@@ -860,11 +857,13 @@
       "readerQuestions": [
         {
           "question": "人口10万人当たりの一般病院数が多い都道府県は？",
-          "rankingKey": "general-hospital-count-per-100k"
+          "rankingKey": "general-hospital-count",
+          "norm": "per_population"
         },
         {
           "question": "人口10万人当たりの一般病院病床数が多い都道府県は？",
-          "rankingKey": "general-hospital-bed-count-per-100k"
+          "rankingKey": "general-hospital-bed-count",
+          "norm": "per_population"
         },
         {
           "question": "一般病院の平均在院日数が長い都道府県は？",
@@ -893,7 +892,8 @@
       "readerQuestions": [
         {
           "question": "人口10万人当たりの医療施設従事医師が多い都道府県は？",
-          "rankingKey": "physicians-in-medical-facilities-per-100k"
+          "rankingKey": "physicians-in-medical-facilities",
+          "norm": "per_population"
         },
         {
           "question": "医療施設で働く医師の実数が多い都道府県は？",
@@ -901,7 +901,8 @@
         },
         {
           "question": "人口10万人当たりの歯科医師が多い都道府県は？",
-          "rankingKey": "dentists-in-medical-facilities-per-100k"
+          "rankingKey": "dentists-in-medical-facilities",
+          "norm": "per_population"
         },
         {
           "question": "薬剤師数が多い都道府県は？",
@@ -926,7 +927,8 @@
       "readerQuestions": [
         {
           "question": "人口千人当たりの刑法犯認知件数が多い都道府県は？",
-          "rankingKey": "penal-code-offenses-recognized-per-1000"
+          "rankingKey": "criminal-recognition-count",
+          "norm": "per_population"
         },
         {
           "question": "刑法犯の検挙率が高い都道府県は？",
@@ -934,7 +936,8 @@
         },
         {
           "question": "人口千人当たりの窃盗犯認知件数が多い都道府県は？",
-          "rankingKey": "theft-offenses-recognized-per-1000"
+          "rankingKey": "theft-offenses-recognized",
+          "norm": "per_population"
         },
         {
           "question": "人口10万人当たりの凶悪犯認知件数が多い都道府県は？",
@@ -1033,7 +1036,8 @@
         },
         {
           "question": "人口10万人当たりの理美容所が多い都道府県は？",
-          "rankingKey": "barber-beauty-salon-count-per-100k"
+          "rankingKey": "barber-beauty-salon-count",
+          "norm": "per_population"
         },
         {
           "question": "人工妊娠中絶実施率が高い都道府県は？",
@@ -1175,11 +1179,13 @@
       "readerQuestions": [
         {
           "question": "人口千人当たりの生活保護受給者が多い都道府県は？",
-          "rankingKey": "persons-on-public-assistance-per-1000"
+          "rankingKey": "persons-on-public-assistance",
+          "norm": "per_population"
         },
         {
           "question": "千世帯当たりの被保護世帯が多い都道府県は？",
-          "rankingKey": "households-on-public-assistance-per-1000"
+          "rankingKey": "households-on-public-assistance",
+          "norm": "households-on-public-assistance-per-1000"
         },
         {
           "question": "医療扶助の受給者が多い都道府県は？",
@@ -1311,11 +1317,13 @@
         },
         {
           "question": "人口当たりの知的障害者更生相談所受付件数が多い都道府県は？",
-          "rankingKey": "intellectual-disability-rehabilitation-center-cases-per-100k"
+          "rankingKey": "intellectual-disability-rehabilitation-center-cases",
+          "norm": "per_population"
         },
         {
           "question": "人口当たりの身体障害者手帳交付件数が多い都道府県は？",
-          "rankingKey": "physical-disability-certificates-issued-per-1000"
+          "rankingKey": "physical-disability-certificates-issued",
+          "norm": "per_population"
         },
         {
           "question": "人口10万人当たりの民生委員数が多い都道府県は？",
@@ -1345,10 +1353,6 @@
         {
           "question": "人口当たりの飲食店数が多かった都道府県は？",
           "rankingKey": "restaurant-count-per-1000"
-        },
-        {
-          "question": "人口当たりの小売店数が多かった都道府県は？",
-          "rankingKey": "retail-store-count-per-1000"
         },
         {
           "question": "第3次産業の事業所割合が高かった都道府県は？",
@@ -1744,7 +1748,8 @@
         },
         {
           "question": "人口当たりの警察官数が多い都道府県は？",
-          "rankingKey": "police-officer-count-per-population"
+          "rankingKey": "police-officer-count",
+          "norm": "per_population"
         }
       ],
       "caveats": [
@@ -1887,7 +1892,8 @@
       "readerQuestions": [
         {
           "question": "住民1人当たりの都市公園面積が広い都道府県は？",
-          "rankingKey": "urban-park-area-per-person"
+          "rankingKey": "urban-parks-area",
+          "norm": "per_population"
         },
         {
           "question": "都市公園の箇所数が多い都道府県は？",
@@ -1895,7 +1901,8 @@
         },
         {
           "question": "面積当たりの街区公園数が多い都道府県は？",
-          "rankingKey": "block-park-count-per-100km2"
+          "rankingKey": "block-park-count",
+          "norm": "block-park-count-per-100km2"
         }
       ],
       "caveats": [
@@ -2091,7 +2098,8 @@
         },
         {
           "question": "1人当たり預貯金残高が高かった都道府県は？",
-          "rankingKey": "deposit-balance-per-person"
+          "rankingKey": "deposit-balance",
+          "norm": "per_population"
         }
       ],
       "caveats": [
@@ -2111,11 +2119,13 @@
       "readerQuestions": [
         {
           "question": "有訴者率が高い都道府県は？",
-          "rankingKey": "complainant-rate-per-1000"
+          "rankingKey": "complainant-count",
+          "norm": "complainant-rate-per-1000"
         },
         {
           "question": "通院者率が高い都道府県は？",
-          "rankingKey": "outpatient-rate-per-1000"
+          "rankingKey": "outpatient-count",
+          "norm": "outpatient-rate-per-1000"
         },
         {
           "question": "社会・人口統計体系で通院者率を長期比較すると？",
@@ -2359,11 +2369,13 @@
         },
         {
           "question": "人口10万人当たりの交通事故死者数が多い都道府県は？",
-          "rankingKey": "traffic-accident-deaths-per-100k"
+          "rankingKey": "traffic-accident-deaths-per-100-accidents",
+          "norm": "traffic-accident-deaths-per-100k"
         },
         {
           "question": "人口当たりの交通事故負傷者数が多い都道府県は？",
-          "rankingKey": "traffic-accident-injuries-per-100k"
+          "rankingKey": "traffic-accident-injuries",
+          "norm": "per_population"
         },
         {
           "question": "高齢者の交通事故死傷者数が多い都道府県は？",
@@ -2419,7 +2431,8 @@
       "readerQuestions": [
         {
           "question": "国民医療費の総額が大きい都道府県は？",
-          "rankingKey": "national-medical-expense-total"
+          "rankingKey": "national-medical-expense-inpatient",
+          "norm": "national-medical-expense-total"
         },
         {
           "question": "1人当たりの国民医療費が高い都道府県は？",
@@ -2671,7 +2684,8 @@
         },
         {
           "question": "人口当たりの公衆電話が多い都道府県は？",
-          "rankingKey": "public-phone-count-per-1000"
+          "rankingKey": "public-phone-count",
+          "norm": "per_population"
         },
         {
           "question": "電話加入数が多い都道府県は？",
@@ -2679,7 +2693,8 @@
         },
         {
           "question": "人口当たりの電話加入数が多い都道府県は？",
-          "rankingKey": "telephone-subscription-count-per-1000"
+          "rankingKey": "telephone-subscription-count",
+          "norm": "per_population"
         },
         {
           "question": "人口当たりの住宅用電話加入数が多い都道府県は？",
@@ -2769,7 +2784,8 @@
         },
         {
           "question": "従業者1人あたりの出荷額が多い都道府県は？",
-          "rankingKey": "manufacturing-shipment-amount-per-employee"
+          "rankingKey": "manufacturing-shipment-amount",
+          "norm": "manufacturing-shipment-amount-per-employee"
         },
         {
           "question": "商業の年間商品販売額が多い都道府県は？",

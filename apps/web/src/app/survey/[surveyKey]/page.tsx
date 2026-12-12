@@ -249,13 +249,16 @@ export default async function SurveyPage({ params }: PageProps) {
 
   // 編集設定の「読者の問い」が指すランキングを最優先にし、残りはサイト共通の代表集合と
   // カテゴリ分散で選ぶ。最大12候補まで値を確認し、欠測があっても 3 列の格子を埋める枚数 (最大 9 件) を残す。
+  // 見せ方 (norm) 付きの問いは、注目欄に出さない。注目欄の値は既定の見せ方 (実数など) で、
+  // 「人口10万人当たり」の問いの横に実数が並ぶ食い違いになるため。「ほかのランキング」の一覧だけで出す
+  const defaultViewQuestions = editorial?.readerQuestions.filter((item) => !item.norm) ?? [];
   const questionByKey = new Map(
-    editorial?.readerQuestions.map((item) => [item.rankingKey, item.question]) ?? []
+    defaultViewQuestions.map((item) => [item.rankingKey, item.question])
   );
   const featuredRaw = selectSurveyRepresentativeRankings(
     rankingItems,
     12,
-    editorial?.readerQuestions.map((item) => item.rankingKey) ?? []
+    defaultViewQuestions.map((item) => item.rankingKey)
   );
   // home/category と同じカードモデルを、1 回の全47件 read から導出する。
   // (旧: 独自の縦型カード + baseThumbnailUrl の画像サムネイル)。
@@ -268,9 +271,9 @@ export default async function SurveyPage({ params }: PageProps) {
   );
   // 読者の問いは地図付きのカードで答える。カードの格子は 3 列なので、問いの数を 3 の倍数に切り上げる (最大 3 段)
   const readerQuestionCount = new Set(
-    editorial?.readerQuestions
+    defaultViewQuestions
       .map((item) => item.rankingKey)
-      .filter((key) => rankingItems.some((item) => item.rankingKey === key)) ?? []
+      .filter((key) => rankingItems.some((item) => item.rankingKey === key))
   ).size;
   const featuredLimit = Math.min(9, Math.max(3, Math.ceil(readerQuestionCount / 3) * 3));
   const featuredItems = featuredRaw
@@ -302,12 +305,15 @@ export default async function SurveyPage({ params }: PageProps) {
 
   const areaLabel = editorial?.areaLabel ?? '47都道府県';
   const rankingKeys = new Set(rankingItems.map((item) => item.rankingKey));
-  const readerQuestions = excludeFeaturedQuestions(
-    editorial?.readerQuestions.filter((item) =>
-      rankingKeys.has(item.rankingKey)
-    ) ?? [],
-    featuredItems.map((item) => item.rankingKey)
-  );
+  const listedQuestions =
+    editorial?.readerQuestions.filter((item) => rankingKeys.has(item.rankingKey)) ?? [];
+  const readerQuestions = [
+    ...excludeFeaturedQuestions(
+      listedQuestions.filter((item) => !item.norm),
+      featuredItems.map((item) => item.rankingKey)
+    ),
+    ...listedQuestions.filter((item) => item.norm),
+  ].sort((a, b) => listedQuestions.indexOf(a) - listedQuestions.indexOf(b));
   return (
     <ArticleShell
       breadcrumb={
@@ -402,8 +408,11 @@ export default async function SurveyPage({ params }: PageProps) {
             <div className="grid gap-3 sm:grid-cols-2">
               {readerQuestions.map((item) => (
                 <SurfaceLinkCard
-                  key={item.rankingKey}
-                  href={hrefFor("ranking", { rankingKey: item.rankingKey })}
+                  key={`${item.rankingKey}:${item.norm ?? ''}`}
+                  href={
+                    hrefFor("ranking", { rankingKey: item.rankingKey }) +
+                    (item.norm ? `?norm=${encodeURIComponent(item.norm)}` : '')
+                  }
                   className="text-sm font-medium leading-6 text-foreground hover:bg-accent/50"
                 >
                   <span className="flex items-center justify-between gap-2">
