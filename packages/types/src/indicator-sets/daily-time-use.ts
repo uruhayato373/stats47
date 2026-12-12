@@ -103,7 +103,7 @@ export const DAILY_TIME_USE_SET: IndicatorSet = {
     {
       "rankingKey": "employees-weekly-hours-60plus-rate",
       "shortLabel": "週60時間以上働く雇用者割合",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "relaxation-avg-time-female",

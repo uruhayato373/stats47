@@ -33,7 +33,7 @@ export const CONSTRUCTION_INDUSTRY_SET: IndicatorSet = {
     {
       "rankingKey": "construction-employed-residents",
       "shortLabel": "建設業就業者総数（常住地別）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "construction-employed-under30",

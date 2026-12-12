@@ -128,63 +128,29 @@
   "metricGroups": [
     {
       "key": "water-sewerage-coverage-1",
-      "title": "下水道処理人口普及率",
+      "title": "下水道と汚水処理の普及率",
       "rankingKeys": [
-        "sewerage-coverage-rate"
-      ],
-      "defaultCheckedKeys": [
-        "sewerage-coverage-rate"
-      ]
-    },
-    {
-      "key": "water-sewerage-coverage-2",
-      "title": "汚水処理人口普及率",
-      "rankingKeys": [
-        "sewage-treatment-coverage-rate"
-      ],
-      "defaultCheckedKeys": [
-        "sewage-treatment-coverage-rate"
-      ]
-    },
-    {
-      "key": "water-sewerage-coverage-3",
-      "title": "下水道普及率 (2012年以降の系列)",
-      "rankingKeys": [
+        "sewerage-coverage-rate",
+        "sewage-treatment-coverage-rate",
         "sewerage-penetration-rate-2012on"
       ],
       "defaultCheckedKeys": [
-        "sewerage-penetration-rate-2012on"
-      ]
+        "sewerage-coverage-rate"
+      ],
+      "view": "tiles"
     },
     {
       "key": "pipe-aging-rate-1",
-      "title": "水道管路の経年化率",
+      "title": "水道管路の経年化率と延長（2024年）",
       "rankingKeys": [
-        "public-water-pipe-aging-rate"
-      ],
-      "defaultCheckedKeys": [
-        "public-water-pipe-aging-rate"
-      ]
-    },
-    {
-      "key": "pipe-aging-rate-2",
-      "title": "法定耐用年数を経過した水道管路延長",
-      "rankingKeys": [
-        "public-water-aged-pipe-length"
-      ],
-      "defaultCheckedKeys": [
-        "public-water-aged-pipe-length"
-      ]
-    },
-    {
-      "key": "pipe-aging-rate-3",
-      "title": "水道管路の総延長",
-      "rankingKeys": [
+        "public-water-pipe-aging-rate",
+        "public-water-aged-pipe-length",
         "public-water-pipe-length"
       ],
       "defaultCheckedKeys": [
-        "public-water-pipe-length"
-      ]
+        "public-water-pipe-aging-rate"
+      ],
+      "view": "tiles"
     },
     {
       "key": "pipe-renewal-pace-1",
@@ -235,9 +201,7 @@
       "title": "下水道はどれくらい普及しているか",
       "concern": "住んでいる県や移住先で、下水道などの汚水処理が整っているかを確かめたい。",
       "metricGroupKeys": [
-        "water-sewerage-coverage-1",
-        "water-sewerage-coverage-2",
-        "water-sewerage-coverage-3"
+        "water-sewerage-coverage-1"
       ]
     },
     {
@@ -245,9 +209,7 @@
       "title": "水道管の老朽化はどこまで進んでいるか",
       "concern": "古くなった水道管の破裂や濁水事故が身近な地域で起きないか不安だ。",
       "metricGroupKeys": [
-        "pipe-aging-rate-1",
-        "pipe-aging-rate-2",
-        "pipe-aging-rate-3"
+        "pipe-aging-rate-1"
       ]
     },
     {

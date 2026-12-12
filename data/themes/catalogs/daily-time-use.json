@@ -156,7 +156,7 @@
     {
       "rankingKey": "employees-weekly-hours-60plus-rate",
       "shortLabel": "週60時間以上働く雇用者割合",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "GSC の検索語 (2026-W45) と THEME-PAGE-REVIEW-01 の調査",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004008493",
@@ -232,16 +232,6 @@
       "view": "sex"
     },
     {
-      "key": "work-time-and-balance-2",
-      "title": "週60時間以上働く雇用者割合",
-      "rankingKeys": [
-        "employees-weekly-hours-60plus-rate"
-      ],
-      "defaultCheckedKeys": [
-        "employees-weekly-hours-60plus-rate"
-      ]
-    },
-    {
       "key": "work-time-and-balance-3",
       "title": "有業者の一日の仕事時間(男女)",
       "rankingKeys": [
@@ -310,7 +300,6 @@
       "concern": "長時間労働によって家族と過ごす時間や休養が削られていないか心配です。",
       "metricGroupKeys": [
         "work-time-and-balance-1",
-        "work-time-and-balance-2",
         "work-time-and-balance-3"
       ]
     },

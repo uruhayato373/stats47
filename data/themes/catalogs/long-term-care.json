@@ -102,42 +102,15 @@
   "metricGroups": [
     {
       "key": "nursing-home-capacity-1",
-      "title": "老人ホーム定員数（65歳以上人口千人当たり）",
+      "title": "老人ホームの数・定員・在所者（65歳以上人口当たり）",
       "rankingKeys": [
-        "nursing-home-capacity-per-1000-65plus"
-      ],
-      "defaultCheckedKeys": [
-        "nursing-home-capacity-per-1000-65plus"
-      ]
-    },
-    {
-      "key": "nursing-home-capacity-2",
-      "title": "老人ホーム在所者数（65歳以上人口千人当たり）",
-      "rankingKeys": [
-        "nursing-home-residents-per-1000-65plus"
-      ],
-      "defaultCheckedKeys": [
-        "nursing-home-residents-per-1000-65plus"
-      ]
-    },
-    {
-      "key": "nursing-home-capacity-3",
-      "title": "老人ホーム数（65歳以上人口10万人当たり）",
-      "rankingKeys": [
+        "nursing-home-capacity-per-1000-65plus",
+        "nursing-home-residents-per-1000-65plus",
         "nursing-home-count-per-100k-65plus"
       ],
       "defaultCheckedKeys": [
-        "nursing-home-count-per-100k-65plus"
-      ]
-    },
-    {
-      "key": "care-needs-and-fiscal-scale-1",
-      "title": "65歳以上の一人暮らしの割合",
-      "rankingKeys": [
-        "elderly-living-alone-rate"
-      ],
-      "defaultCheckedKeys": [
-        "elderly-living-alone-rate"
+        "nursing-home-capacity-per-1000-65plus",
+        "nursing-home-residents-per-1000-65plus"
       ]
     },
     {
@@ -152,12 +125,14 @@
     },
     {
       "key": "care-needs-and-fiscal-scale-3",
-      "title": "介護保険給付費用額",
+      "title": "介護保険給付費用額と65歳以上の一人暮らしの割合",
       "rankingKeys": [
-        "nursing-care-insurance-benefit"
+        "nursing-care-insurance-benefit",
+        "elderly-living-alone-rate"
       ],
       "defaultCheckedKeys": [
-        "nursing-care-insurance-benefit"
+        "nursing-care-insurance-benefit",
+        "elderly-living-alone-rate"
       ]
     },
     {
@@ -187,9 +162,7 @@
       "title": "老人ホームの受け入れ枠は足りているか",
       "concern": "介護が必要になったとき、希望する老人ホームや施設に入れるか不安です。",
       "metricGroupKeys": [
-        "nursing-home-capacity-1",
-        "nursing-home-capacity-2",
-        "nursing-home-capacity-3"
+        "nursing-home-capacity-1"
       ]
     },
     {
@@ -197,7 +170,6 @@
       "title": "介護が必要な人と介護の費用は、地域でどれくらいか",
       "concern": "高齢化が進む中で、要介護者の増加や介護給付費の膨らみが地域の負担にどう響くかが心配です。",
       "metricGroupKeys": [
-        "care-needs-and-fiscal-scale-1",
         "care-needs-and-fiscal-scale-2",
         "care-needs-and-fiscal-scale-3"
       ]

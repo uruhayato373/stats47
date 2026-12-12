@@ -58,7 +58,7 @@
     {
       "rankingKey": "female-part-time-hourly-wage",
       "shortLabel": "女性パートタイム時給",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・全体展開",
         "surveyedAt": "2026-09-09",
@@ -109,21 +109,13 @@
   "metricGroups": [
     {
       "key": "work-and-wage-gap-1",
-      "title": "共働き世帯割合",
+      "title": "共働き世帯の割合と男女間の賃金比",
       "rankingKeys": [
-        "dual-income-household-ratio"
-      ],
-      "defaultCheckedKeys": [
-        "dual-income-household-ratio"
-      ]
-    },
-    {
-      "key": "work-and-wage-gap-2",
-      "title": "男女間賃金比（女性／男性）",
-      "rankingKeys": [
+        "dual-income-household-ratio",
         "gender-wage-gap"
       ],
       "defaultCheckedKeys": [
+        "dual-income-household-ratio",
         "gender-wage-gap"
       ]
     },
@@ -139,16 +131,6 @@
         "labor-force-population-ratio-woman"
       ],
       "view": "sex"
-    },
-    {
-      "key": "work-and-wage-gap-4",
-      "title": "女性パートタイム時給",
-      "rankingKeys": [
-        "female-part-time-hourly-wage"
-      ],
-      "defaultCheckedKeys": [
-        "female-part-time-hourly-wage"
-      ]
     },
     {
       "key": "housework-and-family-1",
@@ -191,9 +173,7 @@
       "concern": "働く女性や共働きが増えても、男女間の賃金差やパートタイムの時給水準が低いままではないかと心配です。",
       "metricGroupKeys": [
         "work-and-wage-gap-1",
-        "work-and-wage-gap-2",
-        "work-and-wage-gap-3",
-        "work-and-wage-gap-4"
+        "work-and-wage-gap-3"
       ]
     },
     {
