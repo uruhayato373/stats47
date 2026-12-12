@@ -105,26 +105,6 @@
   "charts": [],
   "metricGroups": [
     {
-      "key": "retail-store-convenience-1",
-      "title": "百貨店・総合スーパー数(人口10万人あたり)",
-      "rankingKeys": [
-        "department-supermarket-count-per-100k"
-      ],
-      "defaultCheckedKeys": [
-        "department-supermarket-count-per-100k"
-      ]
-    },
-    {
-      "key": "retail-store-convenience-2",
-      "title": "コンビニ店舗数",
-      "rankingKeys": [
-        "convenience-store-count-commercial"
-      ],
-      "defaultCheckedKeys": [
-        "convenience-store-count-commercial"
-      ]
-    },
-    {
       "key": "retail-store-convenience-3",
       "title": "小売業事業所数",
       "rankingKeys": [
@@ -135,6 +115,30 @@
       ]
     },
     {
+      "key": "retail-store-convenience-1",
+      "title": "百貨店・総合スーパーとコンビニの数",
+      "rankingKeys": [
+        "department-supermarket-count-per-100k",
+        "convenience-store-count-commercial"
+      ],
+      "defaultCheckedKeys": [
+        "department-supermarket-count-per-100k",
+        "convenience-store-count-commercial"
+      ]
+    },
+    {
+      "key": "retail-market-scale-2",
+      "title": "小売業の年間商品販売額と売場面積（2021年）",
+      "rankingKeys": [
+        "retail-sales-amount-by-prefecture",
+        "retail-sales-area-by-class"
+      ],
+      "defaultCheckedKeys": [
+        "retail-sales-amount-by-prefecture"
+      ],
+      "view": "tiles"
+    },
+    {
       "key": "retail-market-scale-1",
       "title": "商業の1事業所あたり年間商品販売額",
       "rankingKeys": [
@@ -142,26 +146,6 @@
       ],
       "defaultCheckedKeys": [
         "annual-sales-amount-per-establishment"
-      ]
-    },
-    {
-      "key": "retail-market-scale-2",
-      "title": "小売業年間商品販売額",
-      "rankingKeys": [
-        "retail-sales-amount-by-prefecture"
-      ],
-      "defaultCheckedKeys": [
-        "retail-sales-amount-by-prefecture"
-      ]
-    },
-    {
-      "key": "retail-market-scale-3",
-      "title": "小売業売場面積",
-      "rankingKeys": [
-        "retail-sales-area-by-class"
-      ],
-      "defaultCheckedKeys": [
-        "retail-sales-area-by-class"
       ]
     },
     {
@@ -191,9 +175,8 @@
       "title": "買い物ができる店は、人口に対して身近にあるか",
       "concern": "百貨店やコンビニなど、日常の買い物ができる店が自分の県に十分あるか知りたい。",
       "metricGroupKeys": [
-        "retail-store-convenience-1",
-        "retail-store-convenience-2",
-        "retail-store-convenience-3"
+        "retail-store-convenience-3",
+        "retail-store-convenience-1"
       ]
     },
     {
@@ -201,9 +184,8 @@
       "title": "小売・商業の売り上げと売場は、どれくらいの規模か",
       "concern": "居住地域や出店を考える県で、1 事業所あたりの販売の大きさと、小売業全体の売り上げ・売場の広さを知りたい。",
       "metricGroupKeys": [
-        "retail-market-scale-1",
         "retail-market-scale-2",
-        "retail-market-scale-3"
+        "retail-market-scale-1"
       ]
     },
     {

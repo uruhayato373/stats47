@@ -43,53 +43,5 @@
     "units": [
       "（全国=100）"
     ]
-  },
-  {
-    "themeKey": "safety",
-    "componentKey": "crime-count-arrest-rate-trend",
-    "componentType": "mixed-chart",
-    "rawRequestKeys": [
-      "0000010211?cdCat01=#K06101",
-      "0000010211?cdCat01=#K06201"
-    ],
-    "metricKeys": [
-      "penal-code-offenses-recognized-per-1000",
-      "criminal-arrest-rate"
-    ],
-    "units": [
-      "件",
-      "％"
-    ]
-  },
-  {
-    "themeKey": "safety",
-    "componentKey": "traffic-accident-deaths-trend",
-    "componentType": "line-chart",
-    "rawRequestKeys": [
-      "0000010111?cdCat01=K3101",
-      "0000010111?cdCat01=K3104"
-    ],
-    "metricKeys": [
-      "traffic-accident-count",
-      "traffic-accident-injuries"
-    ],
-    "units": [
-      "件",
-      "人"
-    ]
-  },
-  {
-    "themeKey": "safety",
-    "componentKey": "fire-emergency-trend",
-    "componentType": "line-chart",
-    "rawRequestKeys": [
-      "0000010209?cdCat01=#I11201"
-    ],
-    "metricKeys": [
-      "annual-emergency-dispatches-per-1000"
-    ],
-    "units": [
-      "件"
-    ]
   }
 ]

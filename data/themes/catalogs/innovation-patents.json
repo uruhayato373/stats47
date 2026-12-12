@@ -80,21 +80,13 @@
   "metricGroups": [
     {
       "key": "patent-creation-and-inventors-1",
-      "title": "特許出願件数（筆頭出願人住所）",
+      "title": "特許の出願件数と登録件数",
       "rankingKeys": [
-        "patent-application-count"
-      ],
-      "defaultCheckedKeys": [
-        "patent-application-count"
-      ]
-    },
-    {
-      "key": "patent-creation-and-inventors-2",
-      "title": "特許登録件数（筆頭出願人住所）",
-      "rankingKeys": [
+        "patent-application-count",
         "patent-registration-count"
       ],
       "defaultCheckedKeys": [
+        "patent-application-count",
         "patent-registration-count"
       ]
     },
@@ -140,7 +132,6 @@
       "concern": "地元企業の技術開発力やイノベーション創出の停滞、研究開発人材の不足が懸念されます。",
       "metricGroupKeys": [
         "patent-creation-and-inventors-1",
-        "patent-creation-and-inventors-2",
         "patent-creation-and-inventors-3"
       ]
     },

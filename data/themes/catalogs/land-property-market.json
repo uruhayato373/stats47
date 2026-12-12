@@ -18,7 +18,7 @@
     {
       "rankingKey": "residential-land-transaction-sample-count",
       "shortLabel": "住宅地の取引価格標本数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・全体展開",
         "surveyedAt": "2026-09-09",
@@ -97,53 +97,27 @@
   "charts": [],
   "metricGroups": [
     {
-      "key": "residential-land-prices-1",
-      "title": "民営家賃(3.3㎡あたり月額)",
-      "rankingKeys": [
-        "private-rental-housing-rent-per-3-3m2"
-      ],
-      "defaultCheckedKeys": [
-        "private-rental-housing-rent-per-3-3m2"
-      ]
-    },
-    {
       "key": "residential-land-prices-2",
-      "title": "住宅地の取引単価中央値（100〜300㎡未満）",
+      "title": "住宅地の取引単価と公示価格（中央値・2025年）",
       "rankingKeys": [
-        "residential-land-transaction-median-price"
-      ],
-      "defaultCheckedKeys": [
-        "residential-land-transaction-median-price"
-      ]
-    },
-    {
-      "key": "residential-land-prices-3",
-      "title": "住宅地の公示価格中央値（100〜300㎡未満）",
-      "rankingKeys": [
+        "residential-land-transaction-median-price",
         "residential-official-land-median-price"
       ],
       "defaultCheckedKeys": [
-        "residential-official-land-median-price"
-      ]
+        "residential-land-transaction-median-price"
+      ],
+      "view": "tiles"
     },
     {
-      "key": "residential-land-prices-4",
-      "title": "住民1人あたり固定資産税",
+      "key": "residential-land-prices-1",
+      "title": "民営家賃と住民1人あたり固定資産税",
       "rankingKeys": [
+        "private-rental-housing-rent-per-3-3m2",
         "per-capita-fixed-asset-tax-pref-municipal"
       ],
       "defaultCheckedKeys": [
+        "private-rental-housing-rent-per-3-3m2",
         "per-capita-fixed-asset-tax-pref-municipal"
-      ]
-    },
-    {
-      "key": "residential-land-prices-5",
-      "title": "住宅地の取引価格標本数",
-      "rankingKeys": [
-        "residential-land-transaction-sample-count"
-      ],
-      "defaultCheckedKeys": [
-        "residential-land-transaction-sample-count"
       ]
     },
     {
@@ -165,11 +139,8 @@
       "title": "自分の県の住まいの費用(家賃・土地の価格・固定資産税)はどれくらいか",
       "concern": "家を借りるか土地を買うかを考えるとき、自分の県の家賃・取引価格・公示価格・固定資産税の水準がどれくらいか分かりません。",
       "metricGroupKeys": [
-        "residential-land-prices-1",
         "residential-land-prices-2",
-        "residential-land-prices-3",
-        "residential-land-prices-4",
-        "residential-land-prices-5"
+        "residential-land-prices-1"
       ],
       "embeddedSectionKeys": [
         "property-prices"

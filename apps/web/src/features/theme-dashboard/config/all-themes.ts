@@ -16,7 +16,6 @@ const THEME_SETS = THEME_INDICATOR_SETS;
  * (depopulation-medical はどのテーマでも使っていない。少子高齢化からは 2026-12-12 に外した: 県の値が無く、章の問いに答えないため。医療・健康からも同日に外した: 県のページが高さの上限を超えたため。暮らし・住まいの single-households-demographics も同日に外した: 世帯の章のカードと問いが重なり、県のページが高さの上限を超えたため)。
  */
 const EMBEDDED_SECTIONS: Record<string, string[]> = {
-  safety: ['shelter-applicability'],
   // 居住地の移動は人口動態、通勤は就業地との関係なので雇用・人材移動へ分離する。
   'population-dynamics': ['migration-flow'],
   'labor-mobility': ['commute-flow'],

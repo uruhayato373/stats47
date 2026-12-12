@@ -96,7 +96,7 @@
     {
       "rankingKey": "sewerage-coverage-rate",
       "shortLabel": "下水道処理人口普及率",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "GSC の検索語 (2026-W45) と THEME-PAGE-REVIEW-01 の調査",
         "sourceUrl": "https://www.stat.go.jp/data/ssds/index.htm",
@@ -122,42 +122,14 @@
     },
     {
       "key": "air-quality-and-pm25-2",
-      "title": "PM2.5環境基準達成局数（一般局）",
+      "title": "PM2.5の環境基準達成局数と総測定局数（一般局）",
       "rankingKeys": [
-        "pm25-compliant-general-station-count"
-      ],
-      "defaultCheckedKeys": [
-        "pm25-compliant-general-station-count"
-      ]
-    },
-    {
-      "key": "air-quality-and-pm25-3",
-      "title": "PM2.5総測定局数（一般局）",
-      "rankingKeys": [
+        "pm25-compliant-general-station-count",
         "pm25-general-station-count"
       ],
       "defaultCheckedKeys": [
+        "pm25-compliant-general-station-count",
         "pm25-general-station-count"
-      ]
-    },
-    {
-      "key": "river-water-quality-1",
-      "title": "公害苦情受付件数(人口10万人当たり)",
-      "rankingKeys": [
-        "pollution-complaints-received-per-100k"
-      ],
-      "defaultCheckedKeys": [
-        "pollution-complaints-received-per-100k"
-      ]
-    },
-    {
-      "key": "river-water-quality-2",
-      "title": "下水道処理人口普及率",
-      "rankingKeys": [
-        "sewerage-coverage-rate"
-      ],
-      "defaultCheckedKeys": [
-        "sewerage-coverage-rate"
       ]
     },
     {
@@ -173,6 +145,16 @@
         "cod-pollution-load",
         "ss-pollution-load"
       ]
+    },
+    {
+      "key": "river-water-quality-1",
+      "title": "公害苦情受付件数(人口10万人当たり)",
+      "rankingKeys": [
+        "pollution-complaints-received-per-100k"
+      ],
+      "defaultCheckedKeys": [
+        "pollution-complaints-received-per-100k"
+      ]
     }
   ],
   "sections": [
@@ -182,8 +164,7 @@
       "concern": "大気汚染やPM2.5による健康影響が気になり、地域の環境基準の達成状況を知りたい。",
       "metricGroupKeys": [
         "air-quality-and-pm25-1",
-        "air-quality-and-pm25-2",
-        "air-quality-and-pm25-3"
+        "air-quality-and-pm25-2"
       ],
       "embeddedSectionKeys": [
         "water-quality"
@@ -194,9 +175,8 @@
       "title": "川や海の水は汚れていないか。身近な公害苦情はどれくらいか",
       "concern": "水質汚濁や生活排水による負荷と、身近な公害の苦情が自分の地域でどの程度か知りたい。",
       "metricGroupKeys": [
-        "river-water-quality-1",
-        "river-water-quality-2",
-        "river-water-quality-3"
+        "river-water-quality-3",
+        "river-water-quality-1"
       ]
     }
   ],

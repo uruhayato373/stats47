@@ -28,7 +28,7 @@ describe("safety evidence topics", () => {
 
     for (const topic of SAFETY_CATALOG.evidenceTopics ?? []) {
       expect(topic.relatedRankingKeys?.length).toBeGreaterThan(0);
-      expect(topic.relatedChartKeys?.length).toBeGreaterThan(0);
+      // 2026-12-12 にカードと同じ指標を描く推移の図を外した。図の参照は任意で、あれば実在すること
       for (const rankingKey of topic.relatedRankingKeys ?? []) {
         expect(rankingKeys.has(rankingKey)).toBe(true);
       }

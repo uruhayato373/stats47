@@ -1,7 +1,7 @@
 {
   "generatedFrom": "collectThemeDataDependenciesWithProvenance(THEME_CATALOGS)",
-  "totalMetricRefs": 177,
-  "distinctMetricRefs": 163,
+  "totalMetricRefs": 158,
+  "distinctMetricRefs": 144,
   "minTrendYears": 5,
   "trendCharts": [
     {
@@ -66,32 +66,6 @@
       ]
     },
     {
-      "themeKey": "safety",
-      "componentKey": "crime-count-arrest-rate-trend",
-      "title": "刑法犯認知件数（人口千人当たり）と検挙率の推移",
-      "metricKeys": [
-        "penal-code-offenses-recognized-per-1000",
-        "criminal-arrest-rate"
-      ]
-    },
-    {
-      "themeKey": "safety",
-      "componentKey": "traffic-accident-deaths-trend",
-      "title": "交通事故 発生件数と負傷者数の推移",
-      "metricKeys": [
-        "traffic-accident-count",
-        "traffic-accident-injuries"
-      ]
-    },
-    {
-      "themeKey": "safety",
-      "componentKey": "fire-emergency-trend",
-      "title": "救急出動件数（人口千人当たり）の推移",
-      "metricKeys": [
-        "annual-emergency-dispatches-per-1000"
-      ]
-    },
-    {
       "themeKey": "tourism",
       "componentKey": "theme-tourism-hotel-supply-trend",
       "title": "宿泊施設数と客室数の推移",
@@ -141,14 +115,6 @@
       "expectedConfigHash": "2f86e03a29e67fed"
     },
     {
-      "metricKey": "annual-emergency-dispatches-per-1000",
-      "themeKey": "safety",
-      "componentKey": "fire-emergency-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "件",
-      "expectedConfigHash": "65631d0c40520e37"
-    },
-    {
       "metricKey": "apple-consumption-quantity",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-fruit",
@@ -171,14 +137,6 @@
       "componentType": "line-chart",
       "expectedUnit": "円",
       "expectedConfigHash": "7512c7d579e52f66"
-    },
-    {
-      "metricKey": "building-fire-count-per-100-thousand-people",
-      "themeKey": "safety",
-      "componentKey": "fire-emergency-trend-fire",
-      "componentType": "line-chart",
-      "expectedUnit": "件",
-      "expectedConfigHash": "629e4dc4be80a657"
     },
     {
       "metricKey": "carbonated-drink-consumption-expenditure",
@@ -333,14 +291,6 @@
       "expectedConfigHash": "b8d7011778907468"
     },
     {
-      "metricKey": "criminal-arrest-rate",
-      "themeKey": "safety",
-      "componentKey": "crime-count-arrest-rate-trend",
-      "componentType": "mixed-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "3620097ff1719348"
-    },
-    {
       "metricKey": "cultural-facility-admission-consumption-expenditure",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-leisure",
@@ -371,14 +321,6 @@
       "componentType": "line-chart",
       "expectedUnit": "円",
       "expectedConfigHash": "20e3d5b4a934b18f"
-    },
-    {
-      "metricKey": "fire-deaths-per-100k",
-      "themeKey": "safety",
-      "componentKey": "safety-fire-casualties-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "fbd70cea74a41f25"
     },
     {
       "metricKey": "flounder-consumption-quantity",
@@ -549,14 +491,6 @@
       "expectedConfigHash": "0632e01d098405fe"
     },
     {
-      "metricKey": "intellectual-crime-per-100k",
-      "themeKey": "safety",
-      "componentKey": "safety-crime-types-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "件",
-      "expectedConfigHash": "434c56d9679fd2fa"
-    },
-    {
       "metricKey": "internet-fee-consumption-expenditure",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-communication",
@@ -645,54 +579,6 @@
       "expectedConfigHash": "65972a6078255363"
     },
     {
-      "metricKey": "natural-disaster-deaths",
-      "themeKey": "safety",
-      "componentKey": "safety-natural-disaster-impact-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "99154ada25889751"
-    },
-    {
-      "metricKey": "natural-disaster-destroyed-houses",
-      "themeKey": "safety",
-      "componentKey": "safety-natural-disaster-impact-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "棟",
-      "expectedConfigHash": "99154ada25889751"
-    },
-    {
-      "metricKey": "natural-disaster-half-destroyed-houses",
-      "themeKey": "safety",
-      "componentKey": "safety-natural-disaster-impact-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "棟",
-      "expectedConfigHash": "99154ada25889751"
-    },
-    {
-      "metricKey": "natural-disaster-injured-persons",
-      "themeKey": "safety",
-      "componentKey": "safety-natural-disaster-impact-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "99154ada25889751"
-    },
-    {
-      "metricKey": "natural-disaster-missing-persons",
-      "themeKey": "safety",
-      "componentKey": "safety-natural-disaster-impact-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "99154ada25889751"
-    },
-    {
-      "metricKey": "natural-disaster-partially-damaged-houses",
-      "themeKey": "safety",
-      "componentKey": "safety-natural-disaster-impact-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "棟",
-      "expectedConfigHash": "99154ada25889751"
-    },
-    {
       "metricKey": "number-of-hotel-facilities",
       "themeKey": "tourism",
       "componentKey": "theme-tourism-hotel-supply-trend",
@@ -747,14 +633,6 @@
       "componentType": "line-chart",
       "expectedUnit": "円",
       "expectedConfigHash": "5a19dc9fe656d2c4"
-    },
-    {
-      "metricKey": "penal-code-offenses-recognized-per-1000",
-      "themeKey": "safety",
-      "componentKey": "crime-count-arrest-rate-trend",
-      "componentType": "mixed-chart",
-      "expectedUnit": "件",
-      "expectedConfigHash": "ed9ae5b81200b973"
     },
     {
       "metricKey": "pork-consumption-expenditure",
@@ -925,14 +803,6 @@
       "expectedConfigHash": "47bbd2c7eab85c14"
     },
     {
-      "metricKey": "serious-crime-per-100k",
-      "themeKey": "safety",
-      "componentKey": "safety-crime-types-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "件",
-      "expectedConfigHash": "92902c64386c13f7"
-    },
-    {
       "metricKey": "shellfish-consumption-quantity",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-seafood-total",
@@ -1043,22 +913,6 @@
       "componentType": "line-chart",
       "expectedUnit": "g",
       "expectedConfigHash": "19231c5608511535"
-    },
-    {
-      "metricKey": "theft-offenses-recognized",
-      "themeKey": "safety",
-      "componentKey": "safety-crime-types-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "件",
-      "expectedConfigHash": "89fd89dea0cace2d"
-    },
-    {
-      "metricKey": "theme-fire-injured-count",
-      "themeKey": "safety",
-      "componentKey": "safety-fire-casualties-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "268e951b9b0606dc"
     },
     {
       "metricKey": "theme-population-pyramid-0-4-female",
@@ -1333,30 +1187,6 @@
       "expectedConfigHash": "9c2592e0cfc92f8b"
     },
     {
-      "metricKey": "theme-prostitution-crime-recognition-count",
-      "themeKey": "safety",
-      "componentKey": "safety-crime-types-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "件",
-      "expectedConfigHash": "c3df864847c5623b"
-    },
-    {
-      "metricKey": "traffic-accident-count",
-      "themeKey": "safety",
-      "componentKey": "traffic-accident-deaths-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "件",
-      "expectedConfigHash": "a23412ffe6b434b8"
-    },
-    {
-      "metricKey": "traffic-accident-injuries",
-      "themeKey": "safety",
-      "componentKey": "traffic-accident-deaths-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "16905be2fda40655"
-    },
-    {
       "metricKey": "vacant-housing-excluding-rental-sale-secondary",
       "themeKey": "living-housing",
       "componentKey": "living-housing-vacant-housing-and-safety-composition-1",
@@ -1387,14 +1217,6 @@
       "componentType": "composition-chart",
       "expectedUnit": "戸",
       "expectedConfigHash": "1f22656f1c328908"
-    },
-    {
-      "metricKey": "violent-crime-per-100k",
-      "themeKey": "safety",
-      "componentKey": "safety-crime-types-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "件",
-      "expectedConfigHash": "cc2edd2f61d737f4"
     },
     {
       "metricKey": "watermelon-consumption-quantity",

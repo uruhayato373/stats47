@@ -108,7 +108,7 @@ export const SAFETY_SET: IndicatorSet = {
     {
       "rankingKey": "annual-emergency-dispatches-per-1000",
       "shortLabel": "救急出動件数（人口千人当たり）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "disaster-damage-amount-per-person",
@@ -158,7 +158,7 @@ export const SAFETY_SET: IndicatorSet = {
     {
       "rankingKey": "natural-disaster-missing-persons",
       "shortLabel": "自然災害による行方不明者数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "natural-disaster-injured-persons",
@@ -173,12 +173,12 @@ export const SAFETY_SET: IndicatorSet = {
     {
       "rankingKey": "natural-disaster-half-destroyed-houses",
       "shortLabel": "自然災害による半壊住家棟数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "natural-disaster-partially-damaged-houses",
       "shortLabel": "自然災害による一部破損住家棟数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "disaster-recovery-expenses-prefecture",
@@ -188,22 +188,22 @@ export const SAFETY_SET: IndicatorSet = {
     {
       "rankingKey": "fire-department-water-count-per-100-thousand-people",
       "shortLabel": "消防水利数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "fire-department-member-count-per-100-thousand-people",
       "shortLabel": "消防吏員数（人口10万人当たり）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "fire-department-pump-car-count-per-100-thousand-people",
       "shortLabel": "消防ポンプ自動車等現有数（人口10万人当たり）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "fire-department-emergency-car-count-per-100k",
       "shortLabel": "救急自動車数（人口10万人当たり）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "individual-evacuation-plan-coverage-rate",
@@ -233,12 +233,12 @@ export const SAFETY_SET: IndicatorSet = {
     {
       "rankingKey": "disaster-relief-expenses-prefecture",
       "shortLabel": "災害救助費",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "consumer-consultation-accepted-cases",
       "shortLabel": "消費生活相談受付件数（年度）",
-      "role": "secondary"
+      "role": "context"
     }
   ],
   "keywords": [
