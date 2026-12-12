@@ -26,20 +26,6 @@
     ]
   },
   {
-    "themeKey": "living-housing",
-    "componentKey": "lh-household-structure-trend",
-    "componentType": "line-chart",
-    "rawRequestKeys": [
-      "0000010201?cdCat01=#A06202"
-    ],
-    "metricKeys": [
-      "nuclear-family-households-ratio"
-    ],
-    "units": [
-      "％"
-    ]
-  },
-  {
     "themeKey": "population-dynamics",
     "componentKey": "birth-death-count-trend",
     "componentType": "line-chart",

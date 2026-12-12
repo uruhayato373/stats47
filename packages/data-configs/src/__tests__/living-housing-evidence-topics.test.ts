@@ -28,7 +28,7 @@ describe("living-housing evidence topics", () => {
 
     for (const topic of LIVING_HOUSING_CATALOG.evidenceTopics ?? []) {
       expect(topic.relatedRankingKeys?.length).toBeGreaterThan(0);
-      expect(topic.relatedChartKeys?.length).toBeGreaterThan(0);
+      // 2026-12-12 の作り直しで推移の図をカードの推移へ寄せたので、図の参照は任意 (あれば実在すること)
       for (const rankingKey of topic.relatedRankingKeys ?? []) {
         expect(rankingKeys.has(rankingKey)).toBe(true);
       }

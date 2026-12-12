@@ -210,10 +210,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "living-housing",
-            "sectionKey": "household-structure-and-elderly",
+            "sectionKey": "households",
             "title": "暮らし・住まい",
-            "sectionTitle": "世帯の少人数化や高齢者の単身化は進んでいるか",
-            "href": "/themes/living-housing#theme-section-household-structure-and-elderly"
+            "sectionTitle": "どんな世帯が暮らしているか",
+            "href": "/themes/living-housing#theme-section-households"
           }
         ],
         "figures": [
@@ -234,7 +234,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "living-housing",
             "sectionKey": "households",
             "title": "暮らし・住まい",
-            "sectionTitle": "住む世帯はどう変わるか",
+            "sectionTitle": "どんな世帯が暮らしているか",
             "href": "/themes/living-housing#theme-section-households"
           }
         ],
@@ -322,7 +322,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "living-housing",
             "sectionKey": "households",
             "title": "暮らし・住まい",
-            "sectionTitle": "住む世帯はどう変わるか",
+            "sectionTitle": "どんな世帯が暮らしているか",
             "href": "/themes/living-housing#theme-section-households"
           }
         ],
@@ -1185,7 +1185,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "living-housing",
             "sectionKey": "housing-stock",
             "title": "暮らし・住まい",
-            "sectionTitle": "住宅ストックは余っているか",
+            "sectionTitle": "空き家はどれくらいあり、持ち家はどれくらいか",
             "href": "/themes/living-housing#theme-section-housing-stock"
           }
         ],
@@ -1207,7 +1207,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "living-housing",
             "sectionKey": "housing-stock",
             "title": "暮らし・住まい",
-            "sectionTitle": "住宅ストックは余っているか",
+            "sectionTitle": "空き家はどれくらいあり、持ち家はどれくらいか",
             "href": "/themes/living-housing#theme-section-housing-stock"
           }
         ],
@@ -1917,7 +1917,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "living-housing",
             "sectionKey": "housing-stock",
             "title": "暮らし・住まい",
-            "sectionTitle": "住宅ストックは余っているか",
+            "sectionTitle": "空き家はどれくらいあり、持ち家はどれくらいか",
             "href": "/themes/living-housing#theme-section-housing-stock"
           }
         ],

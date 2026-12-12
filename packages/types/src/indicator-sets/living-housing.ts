@@ -33,7 +33,7 @@ export const LIVING_HOUSING_SET: IndicatorSet = {
     {
       "rankingKey": "households",
       "shortLabel": "世帯数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "nuclear-family-households-ratio",
@@ -63,7 +63,7 @@ export const LIVING_HOUSING_SET: IndicatorSet = {
     {
       "rankingKey": "densely-inhabited-district-population-density",
       "shortLabel": "DID人口密度（DID面積1km²当たり）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "ratio-never-married-15-plus",
@@ -113,12 +113,12 @@ export const LIVING_HOUSING_SET: IndicatorSet = {
     {
       "rankingKey": "renovation-rate",
       "shortLabel": "リフォーム工事実施率",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "earthquake-renovation-rate",
       "shortLabel": "耐震改修工事実施率",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "vacant-housing-rate",
@@ -128,32 +128,32 @@ export const LIVING_HOUSING_SET: IndicatorSet = {
     {
       "rankingKey": "vacant-housing-excluding-rental-sale-secondary",
       "shortLabel": "賃貸・売却用及び二次的住宅を除く空き家",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "vacant-housing-for-rent",
       "shortLabel": "賃貸用の空き家",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "vacant-housing-for-sale",
       "shortLabel": "売却用の空き家",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "vacant-housing-secondary-residences",
       "shortLabel": "二次的住宅",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "single-households-age65plus-male",
       "shortLabel": "65歳以上の男性単独世帯数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "single-households-age65plus-female",
       "shortLabel": "65歳以上の女性単独世帯数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "average-persons-per-general-household",
@@ -178,22 +178,22 @@ export const LIVING_HOUSING_SET: IndicatorSet = {
     {
       "rankingKey": "urban-planning-area",
       "shortLabel": "都市計画区域の指定面積",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "urbanization-control-area-ratio",
       "shortLabel": "都市計画区域に占める市街化調整区域の割合",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "urban-parks",
       "shortLabel": "都市公園数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "urban-parks-area",
       "shortLabel": "都市公園面積",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "three-generation-household-members",

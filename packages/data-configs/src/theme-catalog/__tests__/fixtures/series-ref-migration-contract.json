@@ -104,40 +104,6 @@
     ]
   },
   {
-    "themeKey": "living-housing",
-    "componentKey": "vacancy-ownership-rate-trend",
-    "componentType": "line-chart",
-    "rawRequestKeys": [
-      "0000010208?cdCat01=#H01405",
-      "0000010208?cdCat01=#H01301"
-    ],
-    "metricKeys": [
-      "vacant-housing-ratio",
-      "owner-occupied-housing-ratio"
-    ],
-    "units": [
-      "％",
-      "％"
-    ]
-  },
-  {
-    "themeKey": "living-housing",
-    "componentKey": "lh-dwelling-floor-area-trend",
-    "componentType": "line-chart",
-    "rawRequestKeys": [
-      "0000010208?cdCat01=#H0210301",
-      "0000010208?cdCat01=#H0210302"
-    ],
-    "metricKeys": [
-      "floor-area-per-dwelling-owner",
-      "floor-area-per-dwelling-rented"
-    ],
-    "units": [
-      "ｍ2",
-      "ｍ2"
-    ]
-  },
-  {
     "themeKey": "manufacturing",
     "componentKey": "manufacturing-establishments-employees-trend",
     "componentType": "line-chart",

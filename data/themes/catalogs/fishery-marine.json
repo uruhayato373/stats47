@@ -276,7 +276,7 @@
     {
       "rankingKey": "fishery-species-catch-sardine",
       "shortLabel": "イワシ類",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "海面漁業生産統計調査（農林水産省）の累年統計と年次表「大海区都道府県振興局別統計 魚種別漁獲量」",
         "sourceUrl": "https://www.maff.go.jp/j/tokei/kouhyou/kaimen_gyosei/",
@@ -442,15 +442,17 @@
   "sections": [
     {
       "key": "catch",
-      "title": "漁獲量と養殖収獲量",
-      "description": "漁獲と養殖の対象範囲を確認します。海のない県など対象外の値を0に置き換えて比較しません。",
+      "title": "魚や貝はどれくらいとれるか",
+      "concern": "自分の県の漁業や養殖の規模が、全国の中でどれくらいかを知りたい。",
+      "description": "海のない県など漁業・養殖の対象外の県は、0ではなく対象外として扱います。",
       "metricGroupKeys": [
         "catch"
       ]
     },
     {
       "key": "aquaculture",
-      "title": "海と川・湖の内訳",
+      "title": "海と川・湖のどちらでとれるか",
+      "concern": "海の漁業と、川や湖の漁業・養殖のどちらが盛んかを知りたい。",
       "description": "海面は海、内水面は川と湖の漁業・養殖です。海のない県は海面の対象外で、0ではありません。",
       "metricGroupKeys": [
         "marine",
@@ -459,7 +461,8 @@
     },
     {
       "key": "species",
-      "title": "主な魚種と産地",
+      "title": "どの魚がよくとれるか",
+      "concern": "カツオやサバなど、身近な魚がどこでとれているかを知りたい。",
       "description": "魚種別の漁獲量は2018年までと2023年の値です。2019〜2022年は都道府県の値がそろって公表されていないため、推移は2018年の次が2023年になります。海のない8県は対象外で、0ではありません。",
       "metricGroupKeys": [
         "species"
@@ -467,21 +470,14 @@
     },
     {
       "key": "output-workers",
-      "title": "漁業・養殖業の産出額",
+      "title": "漁業の稼ぎと担い手はどう変わったか",
+      "concern": "漁業の稼ぎが減り、漁師が減っていないか心配だ。",
       "description": "海面漁業・養殖業産出額は2017年から、海面漁業だけの産出額は1975年からの系列で、対象が違います。どちらも名目の金額で、魚の価格の変動を含みます。",
       "metricGroupKeys": [
-        "output-workers-1"
+        "output-workers"
       ],
       "chartKeys": [
         "theme-fishery-output-trend-marine"
-      ]
-    },
-    {
-      "key": "workers",
-      "title": "漁業の担い手",
-      "description": "漁業就業者数は2003年まで毎年、2008年からは5年ごとの漁業センサスの値です。間の年は補っていません。",
-      "metricGroupKeys": [
-        "output-workers-2"
       ]
     }
   ],
@@ -525,36 +521,26 @@
     {
       "key": "species",
       "title": "主な魚種の漁獲量",
+      "view": "tiles",
       "rankingKeys": [
-        "fishery-species-catch-pacific-saury",
-        "fishery-species-catch-sardine",
-        "fishery-species-catch-mackerel",
         "fishery-species-catch-bonito",
-        "fishery-species-catch-tuna"
+        "fishery-species-catch-mackerel",
+        "fishery-species-catch-tuna",
+        "fishery-species-catch-pacific-saury"
       ],
       "defaultCheckedKeys": [
-        "fishery-species-catch-pacific-saury",
-        "fishery-species-catch-sardine",
-        "fishery-species-catch-mackerel"
+        "fishery-species-catch-bonito"
       ]
     },
     {
-      "key": "output-workers-1",
-      "title": "海面漁業・養殖業産出額",
+      "key": "output-workers",
+      "title": "産出額と漁業就業者",
       "rankingKeys": [
-        "marine-fishery-aquaculture-output-value"
-      ],
-      "defaultCheckedKeys": [
-        "marine-fishery-aquaculture-output-value"
-      ]
-    },
-    {
-      "key": "output-workers-2",
-      "title": "漁業就業者",
-      "rankingKeys": [
+        "marine-fishery-aquaculture-output-value",
         "fishery-workers"
       ],
       "defaultCheckedKeys": [
+        "marine-fishery-aquaculture-output-value",
         "fishery-workers"
       ]
     }

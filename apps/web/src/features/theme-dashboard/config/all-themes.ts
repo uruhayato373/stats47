@@ -13,13 +13,12 @@ const THEME_SETS = THEME_INDICATOR_SETS;
  * 共有型 IndicatorSet (compare / Remotion も参照) には含めず、ここで付与する。
  * キーは THEME_SECTION_REGISTRY (config/theme-section-registry.tsx) と対応。
  * 1 つの section を複数テーマから再利用できる
- * (depopulation-medical は healthcare で使用。少子高齢化からは 2026-12-12 に外した: 県の値が無く、章の問いに答えないため)。
+ * (depopulation-medical は healthcare で使用。少子高齢化からは 2026-12-12 に外した: 県の値が無く、章の問いに答えないため。暮らし・住まいの single-households-demographics も同日に外した: 世帯の章のカードと問いが重なり、県のページが高さの上限を超えたため)。
  */
 const EMBEDDED_SECTIONS: Record<string, string[]> = {
   safety: ['shelter-applicability'],
   // 居住地の移動は人口動態、通勤は就業地との関係なので雇用・人材移動へ分離する。
   'population-dynamics': ['migration-flow', 'young-migration-link', 'migration-demographics', 'five-year-residence'],
-  'living-housing': ['single-households-demographics'],
   'labor-mobility': ['commute-flow'],
   roads: ['highway', 'bridge-inspection-age'],
   railway: ['station-passengers'],

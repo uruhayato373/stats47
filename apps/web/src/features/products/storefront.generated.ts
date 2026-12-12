@@ -242,10 +242,10 @@ export const STOREFRONT_PRODUCTS = [
         "themeRefs": [
           {
             "themeKey": "living-housing",
-            "sectionKey": "household-structure-and-elderly",
+            "sectionKey": "households",
             "title": "暮らし・住まい",
-            "sectionTitle": "世帯の少人数化や高齢者の単身化は進んでいるか",
-            "href": "/themes/living-housing#theme-section-household-structure-and-elderly"
+            "sectionTitle": "どんな世帯が暮らしているか",
+            "href": "/themes/living-housing#theme-section-households"
           }
         ],
         "figures": [
@@ -1362,10 +1362,10 @@ export const STOREFRONT_PRODUCTS = [
         "themeRefs": [
           {
             "themeKey": "living-housing",
-            "sectionKey": "household-structure-and-elderly",
+            "sectionKey": "households",
             "title": "暮らし・住まい",
-            "sectionTitle": "世帯の少人数化や高齢者の単身化は進んでいるか",
-            "href": "/themes/living-housing#theme-section-household-structure-and-elderly"
+            "sectionTitle": "どんな世帯が暮らしているか",
+            "href": "/themes/living-housing#theme-section-households"
           }
         ],
         "figures": [

@@ -1,7 +1,7 @@
 {
   "generatedFrom": "collectThemeDataDependenciesWithProvenance(THEME_CATALOGS)",
-  "totalMetricRefs": 247,
-  "distinctMetricRefs": 231,
+  "totalMetricRefs": 238,
+  "distinctMetricRefs": 222,
   "minTrendYears": 5,
   "trendCharts": [
     {
@@ -87,23 +87,6 @@
       "title": "就業異動率の推移",
       "metricKeys": [
         "employment-mobility-rate"
-      ]
-    },
-    {
-      "themeKey": "living-housing",
-      "componentKey": "vacancy-ownership-rate-trend",
-      "title": "空き家率と持ち家率の推移",
-      "metricKeys": [
-        "vacant-housing-ratio",
-        "owner-occupied-housing-ratio"
-      ]
-    },
-    {
-      "themeKey": "living-housing",
-      "componentKey": "lh-household-structure-trend",
-      "title": "核家族世帯割合の推移",
-      "metricKeys": [
-        "nuclear-family-households-ratio"
       ]
     },
     {
@@ -712,22 +695,6 @@
       "expectedConfigHash": "40c0277a5c1741d5"
     },
     {
-      "metricKey": "floor-area-per-dwelling-owner",
-      "themeKey": "living-housing",
-      "componentKey": "lh-dwelling-floor-area-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "ｍ2",
-      "expectedConfigHash": "9dbea6949a6615f7"
-    },
-    {
-      "metricKey": "floor-area-per-dwelling-rented",
-      "themeKey": "living-housing",
-      "componentKey": "lh-dwelling-floor-area-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "ｍ2",
-      "expectedConfigHash": "29857bfbff177858"
-    },
-    {
       "metricKey": "flounder-consumption-quantity",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-fish-white",
@@ -1208,38 +1175,6 @@
       "expectedConfigHash": "99154ada25889751"
     },
     {
-      "metricKey": "new-condo-starts",
-      "themeKey": "living-housing",
-      "componentKey": "living-housing-housing-construction-trends-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "戸",
-      "expectedConfigHash": "90ab8c8f8ab8c6d4"
-    },
-    {
-      "metricKey": "new-owner-occupied-starts",
-      "themeKey": "living-housing",
-      "componentKey": "living-housing-housing-construction-trends-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "戸",
-      "expectedConfigHash": "13efd401d3f2880a"
-    },
-    {
-      "metricKey": "new-rental-starts",
-      "themeKey": "living-housing",
-      "componentKey": "living-housing-housing-construction-trends-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "戸",
-      "expectedConfigHash": "db1fa55a7d20f549"
-    },
-    {
-      "metricKey": "nuclear-family-households-ratio",
-      "themeKey": "living-housing",
-      "componentKey": "lh-household-structure-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "3160916f2a09ea34"
-    },
-    {
       "metricKey": "number-of-hotel-facilities",
       "themeKey": "tourism",
       "componentKey": "theme-tourism-hotel-supply-trend",
@@ -1294,14 +1229,6 @@
       "componentType": "line-chart",
       "expectedUnit": "円",
       "expectedConfigHash": "5a19dc9fe656d2c4"
-    },
-    {
-      "metricKey": "owner-occupied-housing-ratio",
-      "themeKey": "living-housing",
-      "componentKey": "vacancy-ownership-rate-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "a6ed608c5ee3d667"
     },
     {
       "metricKey": "penal-code-offenses-recognized-per-1000",
@@ -1622,14 +1549,6 @@
       "componentType": "composition-chart",
       "expectedUnit": "世帯",
       "expectedConfigHash": "5cc577ae8f12da39"
-    },
-    {
-      "metricKey": "single-person-household-ratio",
-      "themeKey": "living-housing",
-      "componentKey": "lh-household-structure-trend-single",
-      "componentType": "line-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "77e44f7cb409af9f"
     },
     {
       "metricKey": "soba-udon-dining-consumption-expenditure",
@@ -2030,14 +1949,6 @@
       "componentType": "composition-chart",
       "expectedUnit": "戸",
       "expectedConfigHash": "966e261c248d8a8f"
-    },
-    {
-      "metricKey": "vacant-housing-ratio",
-      "themeKey": "living-housing",
-      "componentKey": "vacancy-ownership-rate-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "bf75e5eb28c6223c"
     },
     {
       "metricKey": "vacant-housing-secondary-residences",
