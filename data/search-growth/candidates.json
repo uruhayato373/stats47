@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:23:57.129Z",
+  "generatedAt": "2026-12-12T06:40:37.792Z",
   "week": "2026-W50",
   "sourceHealth": {
     "gsc": {
@@ -24,7 +24,7 @@
     },
     "psi": {
       "status": "success",
-      "observedAt": "2026-12-04T23:25:16.080Z",
+      "observedAt": "2026-12-12T06:38:22.458Z",
       "count": 228,
       "freshness": "fresh",
       "snapshotFile": "data/psi/live/latest.json",
@@ -34848,7 +34848,7 @@
         "start": "2026-11-06",
         "end": "2026-12-03"
       },
-      "observedAt": "2026-12-12T05:10:38.036Z",
+      "observedAt": "2026-12-12T06:38:22.458Z",
       "freshness": "fresh",
       "limitations": [
         "missing を 0 と扱わない — 判定前にデータ取得が必要"
@@ -62001,7 +62001,7 @@
         "start": "2026-11-06",
         "end": "2026-12-03"
       },
-      "observedAt": "2026-12-12T05:10:38.036Z",
+      "observedAt": "2026-12-12T06:38:22.458Z",
       "freshness": "fresh",
       "limitations": [
         "需要はあるが順位改善は content 質に依存"
@@ -101887,7 +101887,7 @@
         "start": "2026-11-06",
         "end": "2026-12-03"
       },
-      "observedAt": "2026-12-12T05:10:38.036Z",
+      "observedAt": "2026-12-12T06:38:22.458Z",
       "freshness": "fresh",
       "limitations": [
         "需要はあるが順位改善は content 質に依存"
@@ -102932,7 +102932,7 @@
         "start": "2026-11-06",
         "end": "2026-12-03"
       },
-      "observedAt": "2026-12-12T05:10:38.036Z",
+      "observedAt": "2026-12-12T06:38:22.458Z",
       "freshness": "fresh",
       "limitations": [
         "missing を 0 と扱わない — 判定前にデータ取得が必要"
@@ -102984,7 +102984,7 @@
         "start": "2026-11-06",
         "end": "2026-12-03"
       },
-      "observedAt": "2026-12-12T05:10:38.036Z",
+      "observedAt": "2026-12-12T06:38:22.458Z",
       "freshness": "fresh",
       "limitations": [
         "missing を 0 と扱わない — 判定前にデータ取得が必要"
@@ -114112,7 +114112,7 @@
         "start": "2026-11-06",
         "end": "2026-12-03"
       },
-      "observedAt": "2026-12-12T05:10:38.036Z",
+      "observedAt": "2026-12-12T06:38:22.458Z",
       "freshness": "fresh",
       "limitations": [
         "missing を 0 と扱わない — 判定前にデータ取得が必要"
@@ -120563,7 +120563,7 @@
         "start": "2026-11-06",
         "end": "2026-12-03"
       },
-      "observedAt": "2026-12-12T05:10:38.036Z",
+      "observedAt": "2026-12-12T06:38:22.458Z",
       "freshness": "fresh",
       "limitations": [
         "missing を 0 と扱わない — 判定前にデータ取得が必要"
@@ -154327,7 +154327,7 @@
         "start": "2026-11-06",
         "end": "2026-12-03"
       },
-      "observedAt": "2026-12-12T05:10:38.036Z",
+      "observedAt": "2026-12-12T06:38:22.458Z",
       "freshness": "fresh",
       "limitations": [
         "missing を 0 と扱わない — 判定前にデータ取得が必要"
@@ -167218,7 +167218,7 @@
         "start": "2026-11-06",
         "end": "2026-12-03"
       },
-      "observedAt": "2026-12-12T05:10:38.036Z",
+      "observedAt": "2026-12-12T06:38:22.458Z",
       "freshness": "fresh",
       "limitations": [
         "単一 source (GSC) のみ",
@@ -198321,7 +198321,7 @@
         "start": "2026-11-06",
         "end": "2026-12-03"
       },
-      "observedAt": "2026-12-12T05:10:38.036Z",
+      "observedAt": "2026-12-12T06:38:22.458Z",
       "freshness": "fresh",
       "limitations": [
         "需要はあるが順位改善は content 質に依存"
@@ -205272,7 +205272,7 @@
         "start": "2026-11-06",
         "end": "2026-12-03"
       },
-      "observedAt": "2026-12-12T05:10:38.036Z",
+      "observedAt": "2026-12-12T06:38:22.458Z",
       "freshness": "fresh",
       "limitations": [
         "需要はあるが順位改善は content 質に依存"
@@ -213442,7 +213442,7 @@
         "start": "2026-11-06",
         "end": "2026-12-03"
       },
-      "observedAt": "2026-12-12T05:10:38.036Z",
+      "observedAt": "2026-12-12T06:38:22.458Z",
       "freshness": "fresh",
       "limitations": [
         "需要はあるが順位改善は content 質に依存"
@@ -227021,7 +227021,7 @@
         "start": "2026-11-06",
         "end": "2026-12-03"
       },
-      "observedAt": "2026-12-12T05:10:38.036Z",
+      "observedAt": "2026-12-12T06:38:22.458Z",
       "freshness": "fresh",
       "limitations": [
         "需要はあるが順位改善は content 質に依存"
@@ -312653,6 +312653,7 @@
       "limitations": [
         "単一 source (GSC) のみ",
         "過去 title rewrite に effect/none 実績あり — CTR のみを根拠に大量 rewrite しない",
+        "今週の観測では再検出されず (evidence 更新なし) — WIP 追跡のため carry forward",
         "今週の観測では再検出されず (evidence 更新なし) — WIP 追跡のため carry forward",
         "今週の観測では再検出されず (evidence 更新なし) — WIP 追跡のため carry forward"
       ],
