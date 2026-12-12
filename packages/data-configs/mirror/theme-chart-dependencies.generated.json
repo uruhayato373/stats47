@@ -1,7 +1,7 @@
 {
   "generatedFrom": "collectThemeDataDependenciesWithProvenance(THEME_CATALOGS)",
-  "totalMetricRefs": 238,
-  "distinctMetricRefs": 222,
+  "totalMetricRefs": 232,
+  "distinctMetricRefs": 216,
   "minTrendYears": 5,
   "trendCharts": [
     {
@@ -87,47 +87,6 @@
       "title": "就業異動率の推移",
       "metricKeys": [
         "employment-mobility-rate"
-      ]
-    },
-    {
-      "themeKey": "manufacturing",
-      "componentKey": "manufacturing-establishments-employees-trend",
-      "title": "製造業の事業所数の推移",
-      "metricKeys": [
-        "manufacturing-establishments"
-      ]
-    },
-    {
-      "themeKey": "manufacturing",
-      "componentKey": "manufacturing-establishments-employees-trend-employees",
-      "title": "製造業の従業者数の推移",
-      "metricKeys": [
-        "manufacturing-employees"
-      ]
-    },
-    {
-      "themeKey": "manufacturing",
-      "componentKey": "manufacturing-shipment-value-trend",
-      "title": "製造品出荷額と付加価値額の推移",
-      "metricKeys": [
-        "manufacturing-shipment-amount",
-        "manufacturing-industry-added-value"
-      ]
-    },
-    {
-      "themeKey": "manufacturing",
-      "componentKey": "theme-manufacturing-labor-productivity",
-      "title": "従業者1人当たり出荷額の推移",
-      "metricKeys": [
-        "manufacturing-shipment-amount-per-employee"
-      ]
-    },
-    {
-      "themeKey": "manufacturing",
-      "componentKey": "theme-manufacturing-labor-productivity-establishment",
-      "title": "事業所当たり出荷額の推移",
-      "metricKeys": [
-        "manufacturing-shipment-amount-per-establishment"
       ]
     },
     {
@@ -981,54 +940,6 @@
       "componentType": "line-chart",
       "expectedUnit": "g",
       "expectedConfigHash": "7cdf7e85bd428b5a"
-    },
-    {
-      "metricKey": "manufacturing-employees",
-      "themeKey": "manufacturing",
-      "componentKey": "manufacturing-establishments-employees-trend-employees",
-      "componentType": "line-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "ddd03e98dfef2353"
-    },
-    {
-      "metricKey": "manufacturing-establishments",
-      "themeKey": "manufacturing",
-      "componentKey": "manufacturing-establishments-employees-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "事業所",
-      "expectedConfigHash": "f921d6b35c801470"
-    },
-    {
-      "metricKey": "manufacturing-industry-added-value",
-      "themeKey": "manufacturing",
-      "componentKey": "manufacturing-shipment-value-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "百万円",
-      "expectedConfigHash": "673878a62cab0381"
-    },
-    {
-      "metricKey": "manufacturing-shipment-amount",
-      "themeKey": "manufacturing",
-      "componentKey": "manufacturing-shipment-value-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "百万円",
-      "expectedConfigHash": "d55da211ff9771fe"
-    },
-    {
-      "metricKey": "manufacturing-shipment-amount-per-employee",
-      "themeKey": "manufacturing",
-      "componentKey": "theme-manufacturing-labor-productivity",
-      "componentType": "line-chart",
-      "expectedUnit": "万円",
-      "expectedConfigHash": "fc1132d0ac2887b3"
-    },
-    {
-      "metricKey": "manufacturing-shipment-amount-per-establishment",
-      "themeKey": "manufacturing",
-      "componentKey": "theme-manufacturing-labor-productivity-establishment",
-      "componentType": "line-chart",
-      "expectedUnit": "百万円",
-      "expectedConfigHash": "8d6d6e1903f8b88e"
     },
     {
       "metricKey": "marine-fishery-output-value",

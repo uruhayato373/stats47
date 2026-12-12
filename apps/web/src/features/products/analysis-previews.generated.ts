@@ -45,7 +45,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "manufacturing",
             "sectionKey": "production",
             "title": "製造業",
-            "sectionTitle": "生産規模",
+            "sectionTitle": "どれだけ作り、1人当たりどれだけ出荷しているか",
             "href": "/themes/manufacturing#theme-section-production"
           }
         ],
@@ -67,7 +67,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "manufacturing",
             "sectionKey": "production",
             "title": "製造業",
-            "sectionTitle": "生産規模",
+            "sectionTitle": "どれだけ作り、1人当たりどれだけ出荷しているか",
             "href": "/themes/manufacturing#theme-section-production"
           }
         ],
@@ -1397,7 +1397,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "manufacturing",
             "sectionKey": "production",
             "title": "製造業",
-            "sectionTitle": "生産規模",
+            "sectionTitle": "どれだけ作り、1人当たりどれだけ出荷しているか",
             "href": "/themes/manufacturing#theme-section-production"
           }
         ],
@@ -1419,7 +1419,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "manufacturing",
             "sectionKey": "production",
             "title": "製造業",
-            "sectionTitle": "生産規模",
+            "sectionTitle": "どれだけ作り、1人当たりどれだけ出荷しているか",
             "href": "/themes/manufacturing#theme-section-production"
           }
         ],
@@ -1961,7 +1961,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "manufacturing",
             "sectionKey": "production",
             "title": "製造業",
-            "sectionTitle": "生産規模",
+            "sectionTitle": "どれだけ作り、1人当たりどれだけ出荷しているか",
             "href": "/themes/manufacturing#theme-section-production"
           }
         ],

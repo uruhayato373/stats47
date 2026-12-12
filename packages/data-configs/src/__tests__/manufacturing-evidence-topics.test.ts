@@ -28,7 +28,7 @@ describe("manufacturing evidence topics", () => {
 
     for (const topic of MANUFACTURING_CATALOG.evidenceTopics ?? []) {
       expect(topic.relatedRankingKeys?.length).toBeGreaterThan(0);
-      expect(topic.relatedChartKeys?.length).toBeGreaterThan(0);
+      // 2026-12-12 の作り直しでカードと同じ指標を描く推移の図を外したので、図の参照は任意 (あれば実在すること)
       for (const rankingKey of topic.relatedRankingKeys ?? []) {
         expect(rankingKeys.has(rankingKey)).toBe(true);
       }

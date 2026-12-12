@@ -105,6 +105,28 @@
   "charts": [],
   "metricGroups": [
     {
+      "key": "rail-freight-transport-2",
+      "title": "海上と鉄道の貨物量",
+      "rankingKeys": [
+        "maritime-import-export-cargo",
+        "jr-freight-shipment"
+      ],
+      "defaultCheckedKeys": [
+        "maritime-import-export-cargo",
+        "jr-freight-shipment"
+      ]
+    },
+    {
+      "key": "rail-freight-transport-1",
+      "title": "港湾の対象港数",
+      "rankingKeys": [
+        "port-count"
+      ],
+      "defaultCheckedKeys": [
+        "port-count"
+      ]
+    },
+    {
       "key": "road-freight-and-operators-1",
       "title": "主要道路実延長(面積あたり)",
       "rankingKeys": [
@@ -122,36 +144,6 @@
       ],
       "defaultCheckedKeys": [
         "truck-operators"
-      ]
-    },
-    {
-      "key": "rail-freight-transport-1",
-      "title": "港湾の対象港数",
-      "rankingKeys": [
-        "port-count"
-      ],
-      "defaultCheckedKeys": [
-        "port-count"
-      ]
-    },
-    {
-      "key": "rail-freight-transport-2",
-      "title": "海上出入貨物",
-      "rankingKeys": [
-        "maritime-import-export-cargo"
-      ],
-      "defaultCheckedKeys": [
-        "maritime-import-export-cargo"
-      ]
-    },
-    {
-      "key": "rail-freight-transport-3",
-      "title": "JR貨物発送量",
-      "rankingKeys": [
-        "jr-freight-shipment"
-      ],
-      "defaultCheckedKeys": [
-        "jr-freight-shipment"
       ]
     },
     {
@@ -177,6 +169,15 @@
   ],
   "sections": [
     {
+      "key": "rail-freight-transport",
+      "title": "港と鉄道でどれだけの貨物が動いているか",
+      "concern": "海運と鉄道貨物の拠点が自分の県にあるのか、貨物の量はどう動いてきたかが気になります。",
+      "metricGroupKeys": [
+        "rail-freight-transport-2",
+        "rail-freight-transport-1"
+      ]
+    },
+    {
       "key": "road-freight-and-operators",
       "title": "トラックが走る道路の密度と事業者数は県でどれだけ違うか",
       "concern": "道路貨物の基盤となる道路網の厚みとトラック事業者の数が、住む県でどれだけ違うか気になります。",
@@ -186,16 +187,6 @@
       ],
       "embeddedSectionKeys": [
         "freight-od"
-      ]
-    },
-    {
-      "key": "rail-freight-transport",
-      "title": "港と鉄道の貨物拠点はどこにあるか",
-      "concern": "海運と鉄道貨物の拠点が自分の県にあるのか、貨物の量はどう動いてきたかが気になります。",
-      "metricGroupKeys": [
-        "rail-freight-transport-1",
-        "rail-freight-transport-2",
-        "rail-freight-transport-3"
       ]
     },
     {

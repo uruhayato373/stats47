@@ -145,135 +145,7 @@
       }
     }
   ],
-  "charts": [
-    {
-      "componentKey": "manufacturing-establishments-employees-trend",
-      "componentType": "line-chart",
-      "title": "製造業の事業所数の推移",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "manufacturing-establishments",
-            "label": "事業所数",
-            "colorRole": "series-1"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "manufacturing-establishments"
-      ],
-      "sourceName": "工業統計調査 / 経済センサス",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "dataSource": "ranking",
-      "sortOrder": 10,
-      "section": "sites-employment"
-    },
-    {
-      "componentKey": "manufacturing-establishments-employees-trend-employees",
-      "componentType": "line-chart",
-      "title": "製造業の従業者数の推移",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "manufacturing-employees",
-            "label": "従業者数",
-            "colorRole": "series-1"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "manufacturing-employees"
-      ],
-      "sourceName": "工業統計調査 / 経済センサス",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "dataSource": "ranking",
-      "sortOrder": 20,
-      "section": "sites-employment"
-    },
-    {
-      "componentKey": "manufacturing-shipment-value-trend",
-      "componentType": "line-chart",
-      "title": "製造品出荷額と付加価値額の推移",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "manufacturing-shipment-amount"
-          },
-          {
-            "metricKey": "manufacturing-industry-added-value"
-          }
-        ],
-        "labels": [
-          "出荷額等",
-          "付加価値額"
-        ],
-        "seriesColors": [
-          "population",
-          "improve"
-        ]
-      },
-      "relatedRankingKeys": [
-        "manufacturing-shipment-amount",
-        "manufacturing-industry-added-value"
-      ],
-      "sourceName": "工業統計調査 / 経済センサス",
-      "gridColumnSpan": 12,
-      "dataSource": "ranking",
-      "section": "production",
-      "sortOrder": 30,
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm"
-    },
-    {
-      "componentKey": "theme-manufacturing-labor-productivity",
-      "componentType": "line-chart",
-      "title": "従業者1人当たり出荷額の推移",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "manufacturing-shipment-amount-per-employee",
-            "label": "出荷額等（従業者1人当たり）",
-            "colorRole": "series-1"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "manufacturing-shipment-amount-per-employee"
-      ],
-      "sourceName": "総務省 社会・人口統計体系",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "dataSource": "ranking",
-      "sortOrder": 40,
-      "annotation": "出荷額ベースの指標です。付加価値を用いる労働生産性とは異なります。",
-      "section": "shipment-per-worker"
-    },
-    {
-      "componentKey": "theme-manufacturing-labor-productivity-establishment",
-      "componentType": "line-chart",
-      "title": "事業所当たり出荷額の推移",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "manufacturing-shipment-amount-per-establishment",
-            "label": "出荷額等（1事業所当たり）",
-            "colorRole": "series-1"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "manufacturing-shipment-amount-per-establishment"
-      ],
-      "sourceName": "総務省 社会・人口統計体系",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "dataSource": "ranking",
-      "sortOrder": 50,
-      "annotation": "事業所の出荷規模を示し、従業者1人当たりの指標とは分母が異なります。",
-      "section": "location"
-    }
-  ],
+  "charts": [],
   "evidenceTopics": [
     {
       "key": "production-base-capacity",
@@ -290,9 +162,6 @@
       ],
       "relatedThemeKeys": [
         "labor-wages"
-      ],
-      "relatedChartKeys": [
-        "manufacturing-establishments-employees-trend"
       ]
     },
     {
@@ -309,9 +178,6 @@
       ],
       "relatedThemeKeys": [
         "local-economy"
-      ],
-      "relatedChartKeys": [
-        "theme-manufacturing-labor-productivity"
       ]
     }
   ],
@@ -327,46 +193,19 @@
   "sections": [
     {
       "key": "production",
-      "title": "生産規模",
-      "description": "出荷額と付加価値額は別の概念です。金額は物価変動を含む名目値として読みます。",
+      "title": "どれだけ作り、1人当たりどれだけ出荷しているか",
+      "description": "出荷額と付加価値額は別の概念で、どちらも物価の変動を含む名目の金額です。従業者1人当たり出荷額は、付加価値を使う労働生産性とは異なります。",
       "metricGroupKeys": [
-        "production"
-      ],
-      "chartKeys": [
-        "manufacturing-shipment-value-trend"
+        "production",
+        "shipment-per-worker"
       ]
     },
     {
       "key": "sites-employment",
-      "title": "拠点と雇用",
-      "description": "事業所数と従業者数を別の尺度で確認します。",
+      "title": "工場と働く人はどれくらいいるか",
+      "description": "事業所数と従業者数は単位が違うため、左右の軸に分けて描きます。",
       "metricGroupKeys": [
-        "sites-employment-1",
-        "sites-employment-2"
-      ],
-      "chartKeys": [
-        "manufacturing-establishments-employees-trend",
-        "manufacturing-establishments-employees-trend-employees"
-      ]
-    },
-    {
-      "key": "shipment-per-worker",
-      "title": "人員当たりの出荷規模",
-      "description": "従業者1人当たり出荷額は、付加価値を使う労働生産性とは異なります。",
-      "metricGroupKeys": [
-        "shipment-per-worker"
-      ],
-      "chartKeys": [
-        "theme-manufacturing-labor-productivity"
-      ]
-    },
-    {
-      "key": "location",
-      "title": "立地条件",
-      "description": "事業所当たり出荷額、敷地、地価、水利用は立地条件の補足です。水利用の対象年にも注意してください。",
-      "metricGroupKeys": [],
-      "chartKeys": [
-        "theme-manufacturing-labor-productivity-establishment"
+        "sites-employment-1"
       ]
     },
     {
@@ -375,7 +214,6 @@
       "concern": "地域の農林水産物を活かす食料品製造業が地元の雇用や出荷にどれほど貢献しているか気になります。",
       "metricGroupKeys": [
         "food-manufacturing-industry-1",
-        "food-manufacturing-industry-2",
         "food-manufacturing-industry-3"
       ]
     },
@@ -405,26 +243,6 @@
       ]
     },
     {
-      "key": "sites-employment-1",
-      "title": "事業所数",
-      "rankingKeys": [
-        "manufacturing-establishments"
-      ],
-      "defaultCheckedKeys": [
-        "manufacturing-establishments"
-      ]
-    },
-    {
-      "key": "sites-employment-2",
-      "title": "従業者数",
-      "rankingKeys": [
-        "manufacturing-employees"
-      ],
-      "defaultCheckedKeys": [
-        "manufacturing-employees"
-      ]
-    },
-    {
       "key": "shipment-per-worker",
       "title": "出荷額等（従業者1人当たり）",
       "rankingKeys": [
@@ -435,24 +253,28 @@
       ]
     },
     {
-      "key": "food-manufacturing-industry-1",
-      "title": "食料品製造業の事業所数",
+      "key": "sites-employment-1",
+      "title": "事業所数と従業者数",
       "rankingKeys": [
-        "food-manufacturing-establishments"
+        "manufacturing-establishments",
+        "manufacturing-employees"
       ],
       "defaultCheckedKeys": [
-        "food-manufacturing-establishments"
+        "manufacturing-establishments",
+        "manufacturing-employees"
       ]
     },
     {
-      "key": "food-manufacturing-industry-2",
-      "title": "食料品製造業の従業者数",
+      "key": "food-manufacturing-industry-1",
+      "title": "食料品製造業の事業所と従業者",
       "rankingKeys": [
+        "food-manufacturing-establishments",
         "food-manufacturing-employees"
       ],
       "defaultCheckedKeys": [
-        "food-manufacturing-employees"
-      ]
+        "food-manufacturing-establishments"
+      ],
+      "view": "tiles"
     },
     {
       "key": "food-manufacturing-industry-3",
@@ -462,7 +284,8 @@
       ],
       "defaultCheckedKeys": [
         "food-manufacturing-shipment-amount"
-      ]
+      ],
+      "view": "tiles"
     },
     {
       "key": "factory-location-area-1",

@@ -104,51 +104,6 @@
     ]
   },
   {
-    "themeKey": "manufacturing",
-    "componentKey": "manufacturing-establishments-employees-trend",
-    "componentType": "line-chart",
-    "rawRequestKeys": [
-      "0000010103?cdCat01=C3403"
-    ],
-    "metricKeys": [
-      "manufacturing-establishments"
-    ],
-    "units": [
-      "事業所"
-    ]
-  },
-  {
-    "themeKey": "manufacturing",
-    "componentKey": "manufacturing-shipment-value-trend",
-    "componentType": "line-chart",
-    "rawRequestKeys": [
-      "0000010103?cdCat01=C3401",
-      "0000010103?cdCat01=C3402"
-    ],
-    "metricKeys": [
-      "manufacturing-shipment-amount",
-      "manufacturing-industry-added-value"
-    ],
-    "units": [
-      "百万円",
-      "百万円"
-    ]
-  },
-  {
-    "themeKey": "manufacturing",
-    "componentKey": "theme-manufacturing-labor-productivity",
-    "componentType": "line-chart",
-    "rawRequestKeys": [
-      "0000010203?cdCat01=#C04401"
-    ],
-    "metricKeys": [
-      "manufacturing-shipment-amount-per-employee"
-    ],
-    "units": [
-      "万円"
-    ]
-  },
-  {
     "themeKey": "railway",
     "componentKey": "railway-freight-trend",
     "componentType": "line-chart",
