@@ -20,6 +20,21 @@ import type {NumericDomainPolicy} from "@stats47/types";
  * 「47県平均」や「全国」を value に紛れ込ませる経路はこの型を経由できない
  * (`docs/02_実装計画/43_地理スコープ分離・日本統計基盤実装仕様.md`)。
  */
+export type RankOrder = '大きい順' | '小さい順';
+
+/** 1 位と最下位の県の値を比べて、順位の並べ方を返す (県の解説の rankOrder と同じ規則)。決められなければ null */
+export function resolveRankOrder(rows: readonly { rank?: number | null; value?: number | null }[]): RankOrder | null {
+  let first: number | undefined;
+  let last: { rank: number; value: number } | undefined;
+  for (const row of rows) {
+    if (typeof row.rank !== 'number' || typeof row.value !== 'number') continue;
+    if (row.rank === 1) first = row.value;
+    if (!last || row.rank > last.rank) last = { rank: row.rank, value: row.value };
+  }
+  if (first === undefined || !last || first === last.value) return null;
+  return first > last.value ? '大きい順' : '小さい順';
+}
+
 export interface MetricKpi {
   metricKey: string;
   trendDomain: NumericDomainPolicy;
@@ -34,6 +49,8 @@ export interface MetricKpi {
   value: number | null;
   /** 県のページだけ、その県の全国順位。全国のページは null。 */
   rank: number | null;
+  /** 順位の並べ方 (1 位の県の値が最下位の県より大きいか)。読者が「47位」を高いのか低いのか読めるよう順位に添える */
+  rankOrder?: RankOrder | null;
   total: number;
   /** 47 都道府県の値から決めた小数桁 (resolveValuePrecision)。値の表示をこの桁で揃える */
   precision?: number;

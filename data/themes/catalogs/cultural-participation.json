@@ -235,7 +235,7 @@
     {
       "rankingKey": "registered-museum-visitors",
       "shortLabel": "登録博物館の入館者数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "GSC の検索語 (2026-W45) と THEME-PAGE-REVIEW-01 の調査",
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040439522&fileKind=0",
@@ -261,7 +261,7 @@
     },
     {
       "key": "cultural-facilities-2",
-      "title": "図書館の貸出冊数・蔵書数・登録者数の推移",
+      "title": "図書館の貸出冊数・蔵書数・登録者数",
       "rankingKeys": [
         "library-lending-books",
         "library-books",
@@ -271,57 +271,21 @@
         "library-lending-books",
         "library-books",
         "library-registered-users"
-      ]
-    },
-    {
-      "key": "cultural-facilities-3",
-      "title": "登録博物館の入館者数",
-      "rankingKeys": [
-        "registered-museum-visitors"
-      ],
-      "defaultCheckedKeys": [
-        "registered-museum-visitors"
       ]
     },
     {
       "key": "cultural-participation-1",
-      "title": "美術鑑賞の行動者率",
+      "title": "鑑賞と制作の行動者率（2021年）",
       "rankingKeys": [
-        "hobby-participation-rate-art-appreciation"
-      ],
-      "defaultCheckedKeys": [
-        "hobby-participation-rate-art-appreciation"
-      ]
-    },
-    {
-      "key": "cultural-participation-2",
-      "title": "演芸・演劇・舞踊鑑賞の行動者率",
-      "rankingKeys": [
-        "hobby-participation-rate-theater"
-      ],
-      "defaultCheckedKeys": [
-        "hobby-participation-rate-theater"
-      ]
-    },
-    {
-      "key": "cultural-participation-3",
-      "title": "クラシック音楽鑑賞の行動者率",
-      "rankingKeys": [
-        "hobby-participation-rate-classical-music"
-      ],
-      "defaultCheckedKeys": [
-        "hobby-participation-rate-classical-music"
-      ]
-    },
-    {
-      "key": "cultural-participation-4",
-      "title": "絵画・彫刻の制作の行動者率",
-      "rankingKeys": [
+        "hobby-participation-rate-art-appreciation",
+        "hobby-participation-rate-theater",
+        "hobby-participation-rate-classical-music",
         "hobby-participation-rate-painting"
       ],
       "defaultCheckedKeys": [
-        "hobby-participation-rate-painting"
-      ]
+        "hobby-participation-rate-art-appreciation"
+      ],
+      "view": "tiles"
     },
     {
       "key": "leisure-and-relaxation-time-1",
@@ -357,8 +321,7 @@
       "concern": "身近な地域に図書館や博物館があり、実際に利用されているのかを知りたい。",
       "metricGroupKeys": [
         "cultural-facilities-1",
-        "cultural-facilities-2",
-        "cultural-facilities-3"
+        "cultural-facilities-2"
       ]
     },
     {
@@ -366,10 +329,7 @@
       "title": "文化芸術を鑑賞したり制作したりする人はどれだけいるか",
       "concern": "日々の生活で美術鑑賞や舞台芸術、創作活動に親しむ人がどれくらいいるのか気になる。",
       "metricGroupKeys": [
-        "cultural-participation-1",
-        "cultural-participation-2",
-        "cultural-participation-3",
-        "cultural-participation-4"
+        "cultural-participation-1"
       ]
     },
     {

@@ -17,6 +17,7 @@ import {
   normalizeForQuote,
   quoteMatch,
 } from "../selection-backfill-core.mjs";
+import { THEME_CATALOGS } from "../../../../data-configs/src/theme-catalog/index.ts";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -272,7 +273,13 @@ describe("buildPrompt / listTargets", () => {
         assert.ok(!m.currentSelection?.adoptionCriteria?.length);
       }
     }
-    // aging-society は 2026-09-16 に全件記入済み
-    assert.equal(targets.find((t) => t.themeKey === "aging-society"), undefined);
+    // 補完の要らない指標だけのテーマ (全件記入済み) は対象に出さない。特定のテーマ名で固定すると、
+    // テーマの作り直しで指標の役割が変わるたびに落ちる (2026-12-12 に aging-society で起きた)
+    const needsBackfill = (m) => m.role !== "context" && !m.selection?.adoptionCriteria?.length;
+    const fullyFilled = Object.values(THEME_CATALOGS).filter((c) => !c.metrics.some(needsBackfill));
+    assert.ok(fullyFilled.length > 0);
+    for (const c of fullyFilled) {
+      assert.equal(targets.find((t) => t.themeKey === c.key), undefined, c.key);
+    }
   });
 });

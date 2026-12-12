@@ -247,7 +247,8 @@ async function getBlogPages(): Promise<MetadataRoute.Sitemap> {
     .filter((row) => row.publishedAt && isSitemapBlogSlug(row.slug))
     .map((row) => ({
       slug: row.slug,
-      lastModified: row.publishedAt as string,
+      // 書き直した記事は書き直した日 (ページの JSON-LD dateModified と同じ値) を出す (2026-12-12)
+      lastModified: (row.updatedAt ?? row.publishedAt) as string,
     }));
   return blogSitemapEntries(live.length > 0 ? live : SITEMAP_BLOG_ENTRIES);
 }

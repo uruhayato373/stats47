@@ -53,7 +53,7 @@ export const ENVIRONMENTAL_QUALITY_SET: IndicatorSet = {
     {
       "rankingKey": "sewerage-coverage-rate",
       "shortLabel": "下水道処理人口普及率",
-      "role": "secondary"
+      "role": "context"
     }
   ],
   "keywords": [

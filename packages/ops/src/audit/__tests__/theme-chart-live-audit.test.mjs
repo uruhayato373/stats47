@@ -325,7 +325,9 @@ test("推移の図の一覧が無い・最低点数が不正な依存ミラー�
 test("コミット済みの依存ミラーは推移の図を持ち、最低点数は 5 以上 (現物)", () => {
   const mirror = JSON.parse(readFileSync(new URL("../../../../data-configs/mirror/theme-chart-dependencies.generated.json", import.meta.url), "utf8"));
   const { trendCharts, minTrendYears } = parseTrendChartMirror(mirror);
-  assert.ok(trendCharts.length >= 20, `推移の図が ${trendCharts.length} 件しかない`);
+  // 空の一覧で検査が黙って通るのを止める。件数そのものはテーマの設計で変わる
+  // (2026-12-12 のページの契約への作り直しで 9 件。県の値と同じ指標だけの図はカードの推移へ寄せた)
+  assert.ok(trendCharts.length > 0, "推移の図が 1 件も無い");
   assert.ok(minTrendYears >= 5);
   assert.ok(trendCharts.every((c) => /推移/.test(c.title) && c.metricKeys.length > 0));
 });

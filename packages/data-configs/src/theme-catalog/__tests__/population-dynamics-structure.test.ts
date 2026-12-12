@@ -25,44 +25,19 @@ describe('人口動態テーマの可視化構成', () => {
     expect(roles.get('total-population')).toBe('secondary');
   });
 
-  it('人口変化の実数を同じ章へまとめ、年齢構造の重複図を外す', () => {
+  it('章ごとの図を外し、増減はカードの推移で見せる', () => {
+    // 2026-12-12: 県のページの高さを契約 (1280px で 6,500px) に収めるため、出生と死亡の図と母の年齢の構成比を外した。
+    // 出生数はカード、死亡数と母の年齢別の出生数は全指標で見られる
     const visualCharts = POPULATION_DYNAMICS_CATALOG.charts.filter(
       (chart) => chart.componentType !== 'markdown-section'
     );
-
-    // 母の年齢・出生順位の構成比 (2026-10-31) は出生数の内訳で、年齢構造の図の重複ではない
-    expect(visualCharts.map((chart) => chart.componentKey)).toEqual([
-      'birth-death-count-trend',
-      'theme-pop-migration-trend',
-      'population-dynamics-birth-rate-and-maternity-composition-2',
-      'population-dynamics-birth-rate-and-maternity-composition-3',
+    expect(visualCharts).toEqual([]);
+    expect(POPULATION_DYNAMICS_CATALOG.sections?.map((section) => section.key)).toEqual([
+      'population-change', 'birth-rate-and-maternity', 'migration', 'population-trend-and-future',
     ]);
-    expect(visualCharts.map((chart) => chart.sortOrder)).toEqual([
-      10, 20, 100, 101,
-    ]);
-    expect(
-      visualCharts.find(
-        (chart) => chart.componentKey === 'theme-pop-migration-trend'
-      )?.annotation
-    ).toBeUndefined();
-    expect(
-      visualCharts.every((chart) => chart.sourceLink?.startsWith('https://'))
-    ).toBe(true);
-    expect(POPULATION_DYNAMICS_CATALOG.sections?.find(
-      (section) => section.key === 'natural-social-change'
-    )?.chartKeys).toEqual(['birth-death-count-trend', 'theme-pop-migration-trend']);
   });
 
-  it('出生数・死亡数を率として誤表示しない', () => {
-    const birthDeath = POPULATION_DYNAMICS_CATALOG.charts.find(
-      (chart) => chart.componentKey === 'birth-death-count-trend'
-    );
-    const refs = birthDeath?.componentProps.seriesRefs as
-      | Array<{ metricKey?: string }>
-      | undefined;
-
-    expect(birthDeath?.title).toContain('出生数と死亡数');
-    expect(refs?.map((ref) => ref.metricKey)).toEqual(['births', 'death-count']);
+  it('出生数・死亡数を率の図として戻さない', () => {
     expect(
       POPULATION_DYNAMICS_CATALOG.charts.map((chart) => chart.componentKey)
     ).not.toContain('birth-death-rate-trend');

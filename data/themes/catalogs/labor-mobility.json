@@ -155,7 +155,7 @@
     {
       "rankingKey": "day-time-population-ratio",
       "shortLabel": "昼夜間人口比率",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "政府統計の総合窓口(e-Stat)「指標計算式」A 人口・世帯 A6108「昼夜間人口比率」",
         "sourceUrl": "https://www.e-stat.go.jp/koumoku/sihyo_keisansiki/A",
@@ -296,7 +296,7 @@
     {
       "rankingKey": "commuter-ratio-to-other-municipalities",
       "shortLabel": "他市区町村への通勤者比率",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和2年国勢調査 従業地・通学地による人口・就業状態等集計結果 結果の概要（総務省統計局）",
         "sourceUrl": "https://www.stat.go.jp/data/kokusei/2020/kekka/pdf/outline_04.pdf",
@@ -311,105 +311,7 @@
       }
     }
   ],
-  "charts": [
-    {
-      "componentKey": "labor-mobility-turnover-vs-jobchange",
-      "componentType": "line-chart",
-      "title": "離職率と転職率の比較",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "turnover-rate"
-          },
-          {
-            "metricKey": "job-change-rate"
-          }
-        ],
-        "labels": [
-          "離職率",
-          "転職率"
-        ],
-        "seriesColors": [
-          "danger",
-          "improve"
-        ]
-      },
-      "relatedRankingKeys": [
-        "turnover-rate",
-        "job-change-rate"
-      ],
-      "sourceName": "社会・人口統計体系",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "turnover",
-      "sortOrder": 10
-    },
-    {
-      "componentKey": "theme-lm-employment-mobility-trend",
-      "componentType": "line-chart",
-      "title": "就業異動率の推移",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "employment-mobility-rate"
-          }
-        ],
-        "labels": [
-          "就業異動率"
-        ],
-        "seriesColors": [
-          "danger"
-        ]
-      },
-      "relatedRankingKeys": [
-        "employment-mobility-rate"
-      ],
-      "sourceName": "総務省 社会・人口統計体系（労働）",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "employment-mobility",
-      "sortOrder": 40
-    },
-    {
-      "componentKey": "md-labor-mobility-discussion",
-      "componentType": "markdown-section",
-      "title": "数値を比較するときの注意",
-      "componentProps": {
-        "markdown": "求人倍率、失業率、公共職業安定所の就職率は対象と年が異なります。別年の数値を同時点の需給や収支として計算しません。\n\n離職率と転職率は母集団・期間が異なります。同じ人の流入と流出を示す組合せではありません。\n\n働き方と昼夜間人口を確認します。昼夜間人口比率には通勤だけでなく通学も含まれます。"
-      },
-      "sourceName": "労働経済白書 (令和7年版) / 厚生労働白書 (令和7年版) / 男女共同参画白書 (令和7年版) / 経済財政白書 (令和7年版) / 賃金構造基本統計調査 (厚生労働省)",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "reading",
-      "sortOrder": 20
-    },
-    {
-      "componentKey": "md-labor-mobility-faq",
-      "componentType": "markdown-section",
-      "title": "よくある質問",
-      "componentProps": {
-        "displayMode": "faq",
-        "markdown": "### Q1: 求人と失業の需給を見るときの注意は？\n\n求人倍率、失業率、公共職業安定所の就職率は対象と年が異なります。別年の数値を同時点の需給や収支として計算しません。\n\n### Q2: このテーマの数値を比較するときの注意は？\n\n人の移動、就業状態、職業紹介の結果を分けて読みます。"
-      },
-      "sourceName": "労働経済白書 (令和7年版) / 厚生労働白書 (令和7年版) / 三位一体の労働市場改革 (内閣官房)",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "reading",
-      "sortOrder": 30
-    }
-  ],
+  "charts": [],
   "evidenceTopics": [
     {
       "key": "job-separation-and-change",
@@ -428,10 +330,6 @@
       "relatedThemeKeys": [
         "labor-wages",
         "local-economy"
-      ],
-      "relatedChartKeys": [
-        "labor-mobility-turnover-vs-jobchange",
-        "theme-lm-employment-mobility-trend"
       ]
     },
     {
@@ -467,9 +365,7 @@
       "title": "求人・求職と職業紹介",
       "description": "求人倍率、失業率、公共職業安定所の就職率は対象と年が異なります。別年の数値を同時点の需給や収支として計算しません。",
       "metricGroupKeys": [
-        "job-market-1",
-        "job-market-2",
-        "job-market-3"
+        "job-market-1"
       ]
     },
     {
@@ -478,40 +374,24 @@
       "description": "離職率と転職率は母集団・期間が異なります。同じ人の流入と流出を示す組合せではありません。",
       "metricGroupKeys": [
         "turnover"
-      ],
-      "chartKeys": [
-        "labor-mobility-turnover-vs-jobchange"
       ]
     },
     {
       "key": "work-style",
-      "title": "就業の状態と働き方",
+      "title": "住んでいる市区町村の外へどれだけ通勤しているか",
       "description": "働き方と昼夜間人口を確認します。昼夜間人口比率には通勤だけでなく通学も含まれます。",
       "metricGroupKeys": [],
       "embeddedSectionKeys": [
         "commute-flow"
-      ]
-    },
-    {
-      "key": "employment-mobility",
-      "title": "就業異動率を詳しく見る",
-      "description": "就業異動率は15歳以上人口に対する就業状態の変化を示し、離職率・転職率とは分母が異なります。",
-      "metricGroupKeys": [
-        "employment-mobility"
       ],
-      "chartKeys": [
-        "theme-lm-employment-mobility-trend"
-      ]
+      "concern": "地元に就職先が少なく長時間の広域通勤を余儀なくされていないか気になります。"
     },
     {
       "key": "non-regular-employment-conditions",
       "title": "非正規雇用の割合や働き手ごとの就業希望はどうなっているか",
       "concern": "非正規雇用が多く雇用が不安定でキャリア変更の希望が叶うか心配です。",
       "metricGroupKeys": [
-        "non-regular-employment-conditions-1",
-        "non-regular-employment-conditions-2",
-        "non-regular-employment-conditions-3",
-        "non-regular-employment-conditions-4"
+        "non-regular-employment-conditions-1"
       ]
     },
     {
@@ -519,175 +399,65 @@
       "title": "長時間労働の是正やテレワークなど柔軟な働き方は進んでいるか",
       "concern": "過度な長時間労働で健康を害さないかや柔軟な働き方が選べるか不安です。",
       "metricGroupKeys": [
-        "working-hours-and-flexible-work-1",
-        "working-hours-and-flexible-work-2",
-        "working-hours-and-flexible-work-3",
-        "working-hours-and-flexible-work-4"
-      ]
-    },
-    {
-      "key": "regional-commute-and-daytime-population",
-      "title": "職住近接や他市区町村への通勤など就業者の移動実態はどうなっているか",
-      "concern": "地元に就職先が少なく長時間の広域通勤を余儀なくされていないか気になります。",
-      "metricGroupKeys": [
-        "regional-commute-and-daytime-population-1"
-      ]
-    },
-    {
-      "key": "reading",
-      "title": "読み方",
-      "description": "人の移動、就業状態、職業紹介の結果を分けて読みます。",
-      "metricGroupKeys": [],
-      "chartKeys": [
-        "md-labor-mobility-discussion",
-        "md-labor-mobility-faq"
-      ]
+        "working-hours-and-flexible-work-1"
+      ],
+      "description": "月間平均実労働時間は2024年まで、週60時間以上の雇用者割合とテレワーク率は2022年の値です。"
     }
   ],
   "metricGroups": [
     {
       "key": "job-market-1",
-      "title": "有効求人倍率",
+      "title": "有効求人倍率・失業率・就職率",
       "rankingKeys": [
-        "active-job-opening-ratio"
-      ],
-      "defaultCheckedKeys": [
-        "active-job-opening-ratio"
-      ]
-    },
-    {
-      "key": "job-market-2",
-      "title": "失業率",
-      "rankingKeys": [
-        "unemployment-rate"
-      ],
-      "defaultCheckedKeys": [
-        "unemployment-rate"
-      ]
-    },
-    {
-      "key": "job-market-3",
-      "title": "就職率（公共職業安定所）",
-      "rankingKeys": [
+        "active-job-opening-ratio",
+        "unemployment-rate",
         "employment-rate"
       ],
       "defaultCheckedKeys": [
-        "employment-rate"
+        "active-job-opening-ratio",
+        "unemployment-rate"
       ]
     },
     {
       "key": "turnover",
-      "title": "離職と転職",
+      "title": "離職率・転職率・就業異動率",
       "rankingKeys": [
         "turnover-rate",
-        "job-change-rate"
-      ],
-      "defaultCheckedKeys": [
-        "turnover-rate",
-        "job-change-rate"
-      ]
-    },
-    {
-      "key": "employment-mobility",
-      "title": "就業異動率を詳しく見る",
-      "rankingKeys": [
+        "job-change-rate",
         "employment-mobility-rate"
       ],
       "defaultCheckedKeys": [
-        "employment-mobility-rate"
+        "turnover-rate",
+        "job-change-rate"
       ]
     },
     {
       "key": "non-regular-employment-conditions-1",
-      "title": "非正規雇用率",
+      "title": "非正規雇用の割合と、続けたい・転職したい人の割合（2022年）",
       "rankingKeys": [
-        "non-regular-employment-rate"
-      ],
-      "defaultCheckedKeys": [
-        "non-regular-employment-rate"
-      ]
-    },
-    {
-      "key": "non-regular-employment-conditions-2",
-      "title": "非正規の継続就業希望割合",
-      "rankingKeys": [
-        "nonregular-continuation-wish-rate"
-      ],
-      "defaultCheckedKeys": [
-        "nonregular-continuation-wish-rate"
-      ]
-    },
-    {
-      "key": "non-regular-employment-conditions-3",
-      "title": "非正規の転職希望割合",
-      "rankingKeys": [
+        "non-regular-employment-rate",
+        "nonregular-employees-count",
+        "nonregular-continuation-wish-rate",
         "nonregular-job-change-wish-rate"
       ],
       "defaultCheckedKeys": [
-        "nonregular-job-change-wish-rate"
-      ]
-    },
-    {
-      "key": "non-regular-employment-conditions-4",
-      "title": "非正規の職員・従業員数（15歳以上）",
-      "rankingKeys": [
-        "nonregular-employees-count"
+        "non-regular-employment-rate"
       ],
-      "defaultCheckedKeys": [
-        "nonregular-employees-count"
-      ]
+      "view": "tiles"
     },
     {
       "key": "working-hours-and-flexible-work-1",
-      "title": "月間平均実労働時間（男性）",
+      "title": "労働時間・長時間労働・テレワーク",
       "rankingKeys": [
-        "monthly-average-actual-working-hours-male"
-      ],
-      "defaultCheckedKeys": [
-        "monthly-average-actual-working-hours-male"
-      ]
-    },
-    {
-      "key": "working-hours-and-flexible-work-2",
-      "title": "女性月間平均実労働時間",
-      "rankingKeys": [
-        "monthly-average-actual-working-hours-female"
-      ],
-      "defaultCheckedKeys": [
-        "monthly-average-actual-working-hours-female"
-      ]
-    },
-    {
-      "key": "working-hours-and-flexible-work-3",
-      "title": "週60時間以上の雇用者割合（年間200日以上）",
-      "rankingKeys": [
-        "employees-weekly-hours-60plus-rate"
-      ],
-      "defaultCheckedKeys": [
-        "employees-weekly-hours-60plus-rate"
-      ]
-    },
-    {
-      "key": "working-hours-and-flexible-work-4",
-      "title": "テレワーク率",
-      "rankingKeys": [
+        "monthly-average-actual-working-hours-male",
+        "monthly-average-actual-working-hours-female",
+        "employees-weekly-hours-60plus-rate",
         "telework-rate"
       ],
       "defaultCheckedKeys": [
-        "telework-rate"
-      ]
-    },
-    {
-      "key": "regional-commute-and-daytime-population-1",
-      "title": "昼夜間人口比率と他市区町村通勤者比率の推移",
-      "rankingKeys": [
-        "day-time-population-ratio",
-        "commuter-ratio-to-other-municipalities"
+        "monthly-average-actual-working-hours-male"
       ],
-      "defaultCheckedKeys": [
-        "day-time-population-ratio",
-        "commuter-ratio-to-other-municipalities"
-      ]
+      "view": "tiles"
     }
   ]
 }

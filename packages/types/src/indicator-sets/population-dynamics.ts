@@ -88,7 +88,7 @@ export const POPULATION_DYNAMICS_SET: IndicatorSet = {
     {
       "rankingKey": "movers-out",
       "shortLabel": "外国人転出者数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "sex-ratio-total",
@@ -118,52 +118,52 @@ export const POPULATION_DYNAMICS_SET: IndicatorSet = {
     {
       "rankingKey": "births-mother-under25",
       "shortLabel": "母が25歳未満の出生数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "births-mother-age25to29",
       "shortLabel": "母が25〜29歳の出生数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "births-mother-age30to34",
       "shortLabel": "母が30〜34歳の出生数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "births-mother-age35to39",
       "shortLabel": "母が35〜39歳の出生数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "births-mother-age40plus",
       "shortLabel": "母が40歳以上の出生数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "births-first-child",
       "shortLabel": "第1子の出生数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "births-second-child",
       "shortLabel": "第2子の出生数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "births-third-child-plus",
       "shortLabel": "第3子以降の出生数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "five-year-residence-same-address",
       "shortLabel": "5年前と同じ住所に住む5歳以上人口",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "five-year-residence-other-prefecture",
       "shortLabel": "5年前は他県に住んでいた5歳以上人口",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "future-population",

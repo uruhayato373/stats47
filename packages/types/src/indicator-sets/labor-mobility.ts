@@ -58,7 +58,7 @@ export const LABOR_MOBILITY_SET: IndicatorSet = {
     {
       "rankingKey": "day-time-population-ratio",
       "shortLabel": "昼夜間人口比率",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "day-time-population",
@@ -103,7 +103,7 @@ export const LABOR_MOBILITY_SET: IndicatorSet = {
     {
       "rankingKey": "commuter-ratio-to-other-municipalities",
       "shortLabel": "他市区町村への通勤者比率",
-      "role": "secondary"
+      "role": "context"
     }
   ],
   "keywords": [

@@ -8,7 +8,7 @@
     {
       "rankingKey": "car-ownership-multi-person-households-per-1000",
       "shortLabel": "自動車所有数量（二人以上世帯千世帯当たり）",
-      "role": "primary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・全体展開",
         "surveyedAt": "2026-09-09",
@@ -18,7 +18,7 @@
     {
       "rankingKey": "commute-by-car",
       "shortLabel": "自家用車通勤・通学者数",
-      "role": "secondary",
+      "role": "primary",
       "selection": {
         "proposedBy": "128テーマ実現性調査・全体展開",
         "surveyedAt": "2026-09-09",
@@ -48,7 +48,7 @@
     {
       "rankingKey": "bus-operators",
       "shortLabel": "バス事業者",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・全体展開",
         "surveyedAt": "2026-09-09",
@@ -58,7 +58,7 @@
     {
       "rankingKey": "household-survey-transport-communication-expenditure",
       "shortLabel": "交通・通信支出（二人以上世帯・10〜11月の月平均）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・既存テーマ拡充",
         "surveyedAt": "2026-09-09",
@@ -72,8 +72,8 @@
     },
     {
       "rankingKey": "gasoline-consumption-quantity",
-      "shortLabel": "ガソリン消費量（県庁所在市・二人以上世帯の年間値）",
-      "role": "secondary",
+      "shortLabel": "ガソリン消費量",
+      "role": "primary",
       "selection": {
         "proposedBy": "GSC の検索語 (2026-W45) と THEME-PAGE-REVIEW-01 の調査",
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00200561",
@@ -86,7 +86,7 @@
     },
     {
       "rankingKey": "automobile-related-group-consumption-expenditure",
-      "shortLabel": "自動車等関係費（県庁所在市・二人以上世帯の年間値）",
+      "shortLabel": "自動車等関係費",
       "role": "secondary",
       "selection": {
         "proposedBy": "GSC の検索語 (2026-W45) と THEME-PAGE-REVIEW-01 の調査",
@@ -100,7 +100,7 @@
     },
     {
       "rankingKey": "bus-fare-consumption-expenditure",
-      "shortLabel": "バス代（県庁所在市・二人以上世帯の年間値）",
+      "shortLabel": "バス代",
       "role": "secondary",
       "selection": {
         "proposedBy": "GSC の検索語 (2026-W45) と THEME-PAGE-REVIEW-01 の調査",
@@ -144,120 +144,72 @@
   "charts": [],
   "metricGroups": [
     {
-      "key": "car-dependency-1",
-      "title": "ガソリン消費量（県庁所在市・二人以上世帯の年間値）",
+      "key": "car-use",
+      "title": "ガソリンと車の費用（県庁所在市・二人以上世帯の年間値）",
       "rankingKeys": [
-        "gasoline-consumption-quantity"
-      ],
-      "defaultCheckedKeys": [
-        "gasoline-consumption-quantity"
-      ]
-    },
-    {
-      "key": "car-dependency-2",
-      "title": "自動車等関係費（県庁所在市・二人以上世帯の年間値）",
-      "rankingKeys": [
+        "gasoline-consumption-quantity",
         "automobile-related-group-consumption-expenditure"
       ],
       "defaultCheckedKeys": [
-        "automobile-related-group-consumption-expenditure"
+        "gasoline-consumption-quantity"
       ]
     },
     {
-      "key": "car-dependency-3",
-      "title": "手段別の自宅外通勤・通学者数 (2010年・2020年)",
+      "key": "commute-mode",
+      "title": "通勤・通学の手段 (2010年・2020年)",
+      "view": "tiles",
       "rankingKeys": [
         "commute-by-car",
-        "commute-by-bus",
         "commute-by-train"
       ],
       "defaultCheckedKeys": [
-        "commute-by-car",
-        "commute-by-bus",
-        "commute-by-train"
+        "commute-by-car"
       ]
     },
     {
-      "key": "public-transport-cost-1",
-      "title": "バス代（県庁所在市・二人以上世帯の年間値）",
+      "key": "bus-use",
+      "title": "バスの利用",
+      "view": "tiles",
       "rankingKeys": [
-        "bus-fare-consumption-expenditure"
+        "bus-fare-consumption-expenditure",
+        "commute-by-bus"
       ],
       "defaultCheckedKeys": [
         "bus-fare-consumption-expenditure"
       ]
     },
     {
-      "key": "public-transport-cost-2",
-      "title": "交通・通信支出（二人以上世帯・10〜11月の月平均）",
-      "rankingKeys": [
-        "household-survey-transport-communication-expenditure"
-      ],
-      "defaultCheckedKeys": [
-        "household-survey-transport-communication-expenditure"
-      ]
-    },
-    {
-      "key": "public-transport-cost-3",
+      "key": "drivers",
       "title": "バス・タクシー運転者の平均年収",
       "rankingKeys": [
-        "taxi-driver-annual-income",
-        "bus-driver-annual-income"
+        "bus-driver-annual-income",
+        "taxi-driver-annual-income"
       ],
       "defaultCheckedKeys": [
-        "taxi-driver-annual-income",
-        "bus-driver-annual-income"
-      ]
-    },
-    {
-      "key": "long-run-background-1",
-      "title": "自動車所有数量（二人以上世帯千世帯当たり）",
-      "rankingKeys": [
-        "car-ownership-multi-person-households-per-1000"
-      ],
-      "defaultCheckedKeys": [
-        "car-ownership-multi-person-households-per-1000"
-      ]
-    },
-    {
-      "key": "long-run-background-2",
-      "title": "バス事業者",
-      "rankingKeys": [
-        "bus-operators"
-      ],
-      "defaultCheckedKeys": [
-        "bus-operators"
+        "bus-driver-annual-income",
+        "taxi-driver-annual-income"
       ]
     }
   ],
   "sections": [
     {
       "key": "car-dependency",
-      "title": "ガソリンや車の費用、通勤の手段から見て、車にどれくらい頼る暮らしか",
-      "concern": "ガソリンの使い方や通勤・通学の手段から、車に頼る暮らしの度合いを知りたい。",
+      "title": "車にどれくらい頼って暮らしているか",
+      "concern": "ガソリンや車の費用、通勤の手段から、車に頼る暮らしの度合いを知りたい。",
+      "description": "ガソリン消費量と自動車等関係費は県庁所在市の二人以上世帯の年間の値で、県全体の値ではありません。通勤・通学の手段は2010年と2020年の人数です。",
       "metricGroupKeys": [
-        "car-dependency-1",
-        "car-dependency-2",
-        "car-dependency-3"
+        "car-use",
+        "commute-mode"
       ]
     },
     {
       "key": "public-transport-cost",
-      "title": "バスやタクシーを支える費用と担い手はどうなっているか",
-      "concern": "移動にかかる家計の費用と、バス・タクシーの運転者の年収が心配だ。",
+      "title": "バスとタクシーは使われ、担い手は確保されているか",
+      "concern": "バスの使われ方と、バス・タクシーの運転者の収入が心配だ。",
+      "description": "バス代は県庁所在市の二人以上世帯の年間の支出です。運転者の平均年収は2020年から2023年の4年分です。",
       "metricGroupKeys": [
-        "public-transport-cost-1",
-        "public-transport-cost-2",
-        "public-transport-cost-3"
-      ]
-    },
-    {
-      "key": "long-run-background",
-      "title": "自動車の所有とバス事業者は長い期間でどう変わったか (2014年まで)",
-      "concern": "車社会の広がりと、バス事業者の数の移り変わりを長い期間で知りたい。",
-      "metricGroupKeys": [
-        "long-run-background-1",
-        "long-run-background-2"
+        "bus-use",
+        "drivers"
       ]
     }
   ],

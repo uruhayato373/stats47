@@ -458,6 +458,8 @@ export type NavSurface =
   | 'blog_survey'
   | 'survey_ranking'
   | 'survey_theme'
+  // タグのページの「ほかのタグ」(2026-12-12 値追加。登録済み dimension の値追加なので GA4 側の作業は不要)
+  | 'tag_related'
   | 'survey_blog'
   | 'survey_category'
   // 市区町村ランキングの県内地図 (自治体クリック→市区町村ページ) / テーマ一覧カード

@@ -59,6 +59,18 @@
   "charts": [],
   "metricGroups": [
     {
+      "key": "tsunami-evacuation-building-2",
+      "title": "津波避難ビルとタワー",
+      "rankingKeys": [
+        "tsunami-evacuation-building-count",
+        "tsunami-evacuation-tower-count"
+      ],
+      "defaultCheckedKeys": [
+        "tsunami-evacuation-building-count",
+        "tsunami-evacuation-tower-count"
+      ]
+    },
+    {
       "key": "tsunami-evacuation-building-1",
       "title": "個別避難計画の作成率",
       "rankingKeys": [
@@ -66,26 +78,6 @@
       ],
       "defaultCheckedKeys": [
         "individual-evacuation-plan-coverage-rate"
-      ]
-    },
-    {
-      "key": "tsunami-evacuation-building-2",
-      "title": "津波避難ビル整備数",
-      "rankingKeys": [
-        "tsunami-evacuation-building-count"
-      ],
-      "defaultCheckedKeys": [
-        "tsunami-evacuation-building-count"
-      ]
-    },
-    {
-      "key": "tsunami-evacuation-building-3",
-      "title": "津波避難タワー等整備数",
-      "rankingKeys": [
-        "tsunami-evacuation-tower-count"
-      ],
-      "defaultCheckedKeys": [
-        "tsunami-evacuation-tower-count"
       ]
     }
   ],
@@ -95,9 +87,8 @@
       "title": "津波に備える避難の体制は県ごとにどれだけ違うか",
       "concern": "自分の県の津波避難の備えが、他の県と比べてどこまで進んでいるか知りたい。",
       "metricGroupKeys": [
-        "tsunami-evacuation-building-1",
         "tsunami-evacuation-building-2",
-        "tsunami-evacuation-building-3"
+        "tsunami-evacuation-building-1"
       ],
       "embeddedSectionKeys": [
         "tsunami-scenario-exposure"

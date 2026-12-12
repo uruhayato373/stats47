@@ -98,7 +98,7 @@
     {
       "rankingKey": "elementary-school-gymnasium-count",
       "shortLabel": "小学校体育館設置箇所数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "体育・スポーツ施設現況調査（令和6年度）調査の概要（スポーツ庁）",
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00402101&tstat=000001088795",
@@ -116,7 +116,7 @@
     {
       "rankingKey": "junior-high-school-gymnasium-count",
       "shortLabel": "中学校体育館設置箇所数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "体育・スポーツ施設現況調査（令和6年度）調査の概要（スポーツ庁）",
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00402101&tstat=000001088795",
@@ -365,41 +365,25 @@
     },
     {
       "key": "resident-exercise-habits-2",
-      "title": "男性の歩数（20〜64歳・年齢調整）",
+      "title": "1日の歩数 (2024年)",
       "rankingKeys": [
-        "daily-steps-male-20to64-age-adjusted"
-      ],
-      "defaultCheckedKeys": [
-        "daily-steps-male-20to64-age-adjusted"
-      ]
-    },
-    {
-      "key": "resident-exercise-habits-3",
-      "title": "女性の歩数（20〜64歳・年齢調整）",
-      "rankingKeys": [
+        "daily-steps-male-20to64-age-adjusted",
         "daily-steps-female-20to64-age-adjusted"
       ],
       "defaultCheckedKeys": [
-        "daily-steps-female-20to64-age-adjusted"
-      ]
+        "daily-steps-male-20to64-age-adjusted"
+      ],
+      "view": "tiles"
     },
     {
       "key": "sports-facilities-environment-1",
-      "title": "社会体育施設数（人口100万人当たり）",
+      "title": "社会体育施設と運動公園の数",
       "rankingKeys": [
-        "community-sports-facility-count-per-million"
-      ],
-      "defaultCheckedKeys": [
-        "community-sports-facility-count-per-million"
-      ]
-    },
-    {
-      "key": "sports-facilities-environment-2",
-      "title": "運動公園数（可住地面積100km²当たり）",
-      "rankingKeys": [
+        "community-sports-facility-count-per-million",
         "sports-park-count-per-100km2"
       ],
       "defaultCheckedKeys": [
+        "community-sports-facility-count-per-million",
         "sports-park-count-per-100km2"
       ]
     },
@@ -416,64 +400,18 @@
       ]
     },
     {
-      "key": "sports-facilities-environment-4",
-      "title": "小学校体育館設置箇所数",
-      "rankingKeys": [
-        "elementary-school-gymnasium-count"
-      ],
-      "defaultCheckedKeys": [
-        "elementary-school-gymnasium-count"
-      ]
-    },
-    {
-      "key": "sports-facilities-environment-5",
-      "title": "中学校体育館設置箇所数",
-      "rankingKeys": [
-        "junior-high-school-gymnasium-count"
-      ],
-      "defaultCheckedKeys": [
-        "junior-high-school-gymnasium-count"
-      ]
-    },
-    {
       "key": "children-fitness-and-exercise-1",
-      "title": "小学5年男子の週420分以上運動割合",
+      "title": "小学5年生の運動時間と体力 (2025年)",
       "rankingKeys": [
-        "elementary5-weekly-exercise-420min-rate-male"
-      ],
-      "defaultCheckedKeys": [
-        "elementary5-weekly-exercise-420min-rate-male"
-      ]
-    },
-    {
-      "key": "children-fitness-and-exercise-2",
-      "title": "小学5年女子の週420分以上運動割合",
-      "rankingKeys": [
-        "elementary5-weekly-exercise-420min-rate-female"
-      ],
-      "defaultCheckedKeys": [
-        "elementary5-weekly-exercise-420min-rate-female"
-      ]
-    },
-    {
-      "key": "children-fitness-and-exercise-3",
-      "title": "小学5年男子の体力合計点",
-      "rankingKeys": [
-        "elementary5-fitness-score-male"
-      ],
-      "defaultCheckedKeys": [
-        "elementary5-fitness-score-male"
-      ]
-    },
-    {
-      "key": "children-fitness-and-exercise-4",
-      "title": "小学5年女子の体力合計点",
-      "rankingKeys": [
+        "elementary5-weekly-exercise-420min-rate-male",
+        "elementary5-weekly-exercise-420min-rate-female",
+        "elementary5-fitness-score-male",
         "elementary5-fitness-score-female"
       ],
       "defaultCheckedKeys": [
-        "elementary5-fitness-score-female"
-      ]
+        "elementary5-weekly-exercise-420min-rate-male"
+      ],
+      "view": "tiles"
     }
   ],
   "sections": [
@@ -483,8 +421,7 @@
       "concern": "自分の県でスポーツや運動がどれだけ行われているか、日頃の歩数も含めて知りたい。",
       "metricGroupKeys": [
         "resident-exercise-habits-1",
-        "resident-exercise-habits-2",
-        "resident-exercise-habits-3"
+        "resident-exercise-habits-2"
       ],
       "embeddedSectionKeys": [
         "physical-activity"
@@ -496,10 +433,7 @@
       "concern": "運動やスポーツをするための公共・民間の施設、ゴルフ場、運動公園が身近にあるか確かめたい。",
       "metricGroupKeys": [
         "sports-facilities-environment-1",
-        "sports-facilities-environment-2",
-        "sports-facilities-environment-3",
-        "sports-facilities-environment-4",
-        "sports-facilities-environment-5"
+        "sports-facilities-environment-3"
       ]
     },
     {
@@ -507,10 +441,7 @@
       "title": "子どもの運動時間と体力水準は保たれているか",
       "concern": "小学生の運動習慣の定着や体力低下がないか気になる。",
       "metricGroupKeys": [
-        "children-fitness-and-exercise-1",
-        "children-fitness-and-exercise-2",
-        "children-fitness-and-exercise-3",
-        "children-fitness-and-exercise-4"
+        "children-fitness-and-exercise-1"
       ]
     }
   ],

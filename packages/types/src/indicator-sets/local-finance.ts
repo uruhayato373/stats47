@@ -58,22 +58,22 @@ export const LOCAL_FINANCE_SET: IndicatorSet = {
     {
       "rankingKey": "per-capita-total-expenditure-pref-municipal",
       "shortLabel": "歳出決算総額（人口1人当たり）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "personnel-expenditure-ratio-pref-finance",
       "shortLabel": "人件費割合",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "assistance-expenditure-ratio-pref-finance",
       "shortLabel": "扶助費割合",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "investment-expenditure-ratio-pref-finance",
       "shortLabel": "投資的経費割合",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "welfare-expenditure-ratio-pref-finance",
@@ -123,62 +123,62 @@ export const LOCAL_FINANCE_SET: IndicatorSet = {
     {
       "rankingKey": "child-welfare-expenses-prefecture",
       "shortLabel": "児童福祉費（都道府県財政）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "child-welfare-expenditure-ratio-pref-finance",
       "shortLabel": "児童福祉費割合",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "child-rearing-allowance-recipients",
       "shortLabel": "児童扶養手当受給者数（ひとり親等）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "maintenance-repair-expenses-prefecture",
       "shortLabel": "維持補修費（都道府県財政）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "ordinary-construction-expenses-prefecture",
       "shortLabel": "普通建設事業費（都道府県財政）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "prefectural-public-building-floor-area",
       "shortLabel": "都道府県有建物の延面積（年度末）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "prefectural-general-administration-staff",
       "shortLabel": "一般行政部門職員数（都道府県）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "avg-salary-admin-prefecture",
       "shortLabel": "一般行政職の平均給与月額（都道府県）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "avg-age-admin-prefecture",
       "shortLabel": "一般行政職の平均年齢（都道府県）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "avg-salary-education-prefecture",
       "shortLabel": "教育公務員の平均給与月額（都道府県）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "avg-salary-police-prefecture",
       "shortLabel": "警察職の平均給与月額（都道府県）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "police-department-staff",
       "shortLabel": "警察部門職員数（都道府県）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "furusato-donation-amount-prefecture",
@@ -198,17 +198,17 @@ export const LOCAL_FINANCE_SET: IndicatorSet = {
     {
       "rankingKey": "furusato-return-gift-procurement-cost-prefecture",
       "shortLabel": "返礼品調達費（募集費の内数）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "furusato-return-gift-shipping-cost-prefecture",
       "shortLabel": "返礼品送付費（募集費の内数）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "furusato-tax-deduction-municipal-prefecture",
       "shortLabel": "市町村民税控除額（県内課税分・推計値含む）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "furusato-tax-deduction-prefectural-prefecture",

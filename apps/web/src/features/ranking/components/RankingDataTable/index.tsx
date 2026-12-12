@@ -184,10 +184,13 @@ export function RankingDataTable({
         columns={columns}
         data={processedData}
         showIndex={false}
-        maxRows={10}
+        // 47 県を全部サーバーの HTML に描き、見た目は今までの 10 行 + ページ送りの高さ (約 430px) の枠の中でスクロールさせる。
+        // 10 行ずつのページ送りでは、検索エンジンが読む HTML に 11 位以下の県が無かった (2026-12-12)
+        maxRows={processedData.length}
+        showPagination={false}
         enableSorting={true}
         showRowCount={false}
-        className="h-full flex flex-col"
+        className="h-full flex flex-col [&_[data-slot=table-container]]:max-h-[430px] [&_[data-slot=table-container]]:overflow-y-auto"
         getRowId={(row) => row.areaCode}
         onRowClick={
           onSelectArea

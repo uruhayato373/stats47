@@ -62,7 +62,8 @@ describe("metricGroups の到達性", () => {
     }
     expect(missing).toEqual([]);
     expect(ALL_THEMES.find((theme) => theme.themeKey === 'local-finance')?.tabIndicators)
-      .toEqual(expect.arrayContaining([expect.objectContaining({ rankingKey: 'per-capita-total-expenditure-pref-municipal' })]));
+      // 2026-12-12 に歳出の章を全指標へ回した (歳出の構成は財政の流れの埋め込みが受け持つ)。ふるさと納税の章はカードに残る
+      .toEqual(expect.arrayContaining([expect.objectContaining({ rankingKey: 'furusato-donation-amount-prefecture' })]));
   });
 
   // 2026-11-12 オーナー決定: テーマは 1 つのページの種類。地方財政の専用ページという特例をやめ、全テーマを

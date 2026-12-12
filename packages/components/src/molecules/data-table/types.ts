@@ -27,6 +27,8 @@ export interface DataTableProps<TData> {
   rowClassName?: (row: TData) => string | undefined;
   /** ページネーションの総件数ラベルを非表示にする */
   showRowCount?: boolean;
+  /** ページ送りを出すか (既定 true)。全行を 1 ページに描いて枠の中でスクロールさせる表は false にする */
+  showPagination?: boolean;
   /** テーブルのアクセシブル名 (aria-label) — スクリーンリーダー向け */
   ariaLabel?: string;
   /** テーブルの caption (sr-only で SEO + a11y、視覚的には非表示) */

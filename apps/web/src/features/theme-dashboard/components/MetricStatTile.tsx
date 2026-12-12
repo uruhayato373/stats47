@@ -87,7 +87,10 @@ export function MetricStatTile({
       unit={metricDisplayUnit(metric) || undefined}
       badge={
         selectedPrefectureCode && metric.rank !== null ? (
-          <RankBadge rank={metric.rank} tone={rankToneByPosition(metric.rank, metric.total)} />
+          <span className="inline-flex items-center gap-1">
+            <RankBadge rank={metric.rank} tone={rankToneByPosition(metric.rank, metric.total)} />
+            {metric.rankOrder && <span className="text-xs text-muted-foreground">{metric.rankOrder}</span>}
+          </span>
         ) : undefined
       }
       meta={meta || undefined}

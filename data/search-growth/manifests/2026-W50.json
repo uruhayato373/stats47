@@ -1,0 +1,96 @@
+{
+  "generatedAt": "2026-12-12T05:14:11.077Z",
+  "week": "2026-W50",
+  "live": false,
+  "sources": [
+    {
+      "source": "gsc",
+      "status": "success",
+      "mode": "snapshot",
+      "observedAt": "2026-12-12T05:10:15.777Z",
+      "count": 36060,
+      "snapshotFile": "data/gsc/snapshots/2026-W49/pages.csv",
+      "secretName": "GOOGLE_SERVICE_ACCOUNT_KEY_JSON",
+      "secretPresent": false
+    },
+    {
+      "source": "ga4",
+      "status": "success",
+      "mode": "snapshot",
+      "observedAt": "2026-12-12T05:10:38.036Z",
+      "count": 32552,
+      "snapshotFile": "data/ga4/snapshots/2026-W49/pages.csv",
+      "secretName": "GA4_PROPERTY_ID",
+      "secretPresent": false
+    },
+    {
+      "source": "psi",
+      "status": "success",
+      "mode": "snapshot",
+      "observedAt": "2026-12-04T23:25:16.080Z",
+      "count": 228,
+      "snapshotFile": "data/psi/live/latest.json",
+      "secretName": "PSI_API_KEY",
+      "secretPresent": false
+    },
+    {
+      "source": "coverage",
+      "status": "partial",
+      "mode": "snapshot",
+      "observedAt": "2026-11-21",
+      "count": 3507,
+      "snapshotFile": "data/gsc/coverage-remediation/coverage-remediation-queue.json",
+      "secretPresent": false
+    },
+    {
+      "source": "inspection",
+      "status": "success",
+      "mode": "snapshot",
+      "observedAt": "2026-12-10T00:00:00Z",
+      "count": 2340,
+      "snapshotFile": "data/gsc/url-inspection/2026-12-10.csv",
+      "secretName": "GOOGLE_SERVICE_ACCOUNT_KEY_JSON",
+      "secretPresent": false
+    },
+    {
+      "source": "cloudflare",
+      "status": "success",
+      "mode": "snapshot",
+      "observedAt": "2026-12-11T08:39:42.176Z",
+      "count": 2,
+      "snapshotFile": "data/cloudflare/snapshots/2026-12-10.json",
+      "secretName": "CLOUDFLARE_API_TOKEN",
+      "secretPresent": false
+    },
+    {
+      "source": "sitemap",
+      "status": "skipped",
+      "mode": "live-only",
+      "note": "live 未検証: --live 指定で実行可 (creds 不要)",
+      "secretName": "GOOGLE_SERVICE_ACCOUNT_KEY_JSON",
+      "secretPresent": false
+    },
+    {
+      "source": "crux",
+      "status": "skipped",
+      "mode": "live-only",
+      "note": "live 未検証: creds 無し (CRUX_API_KEY)",
+      "secretName": "CRUX_API_KEY",
+      "secretPresent": false
+    },
+    {
+      "source": "http",
+      "status": "skipped",
+      "mode": "live-only",
+      "note": "live 未検証: --live 指定で実行可 (creds 不要)",
+      "secretPresent": false
+    },
+    {
+      "source": "lighthouse",
+      "status": "skipped",
+      "mode": "live-only",
+      "note": "live 未検証: creds 無し (N/A)",
+      "secretPresent": false
+    }
+  ]
+}

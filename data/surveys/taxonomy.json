@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T11:08:27.171Z",
+  "generatedAt": "2026-12-11T23:09:01.953Z",
   "masterSurveyCount": 153,
   "ranking": {
     "metrics": 2799,
@@ -272,22 +272,22 @@
   "theme": {
     "themes": 56,
     "metricGroups": {
-      "total": 547,
+      "total": 327,
       "byStatus": {
-        "resolved": 479,
+        "resolved": 297,
         "unresolved": 0,
-        "not-applicable": 68,
+        "not-applicable": 30,
         "missing-lineage": 0
       },
       "coveragePct": 100,
       "unresolved": []
     },
-    "charts": 97,
-    "applicableCharts": 73,
+    "charts": 37,
+    "applicableCharts": 34,
     "byStatus": {
-      "resolved": 73,
+      "resolved": 34,
       "unresolved": 0,
-      "not-applicable": 24,
+      "not-applicable": 3,
       "missing-lineage": 0
     },
     "coveragePct": 100,
@@ -320,7 +320,6 @@
         "education-culture"
       ],
       "care-service-facility-survey": [
-        "aging-society",
         "healthcare",
         "long-term-care"
       ],
@@ -699,7 +698,6 @@
         "tourism"
       ],
       "social-welfare-facility-survey": [
-        "aging-society",
         "childcare-services",
         "disability-support",
         "long-term-care",
@@ -784,11 +782,11 @@
     }
   },
   "blog": {
-    "articles": 972,
-    "charts": 2519,
-    "applicableCharts": 2347,
+    "articles": 974,
+    "charts": 2525,
+    "applicableCharts": 2353,
     "byStatus": {
-      "resolved": 2347,
+      "resolved": 2353,
       "unresolved": 0,
       "not-applicable": 172,
       "missing-lineage": 0
@@ -890,6 +888,7 @@
         "communication-cost-burden",
         "commute-by-bicycle-prefecture-gap",
         "commute-by-car-prefecture-gap",
+        "commute-car-train-share-prefecture-gap",
         "commuter-ratio-from-other-municipalities-prefecture-gap",
         "construction-employed-residents-prefecture-gap",
         "convenience-store-count-commercial-vs-ratio-of-general",
@@ -1432,6 +1431,7 @@
         "household-spending-before-after-inflation",
         "household-spending-seasons-and-tax-hike-swings",
         "household-utensils-group-consumption-expenditure-prefecture",
+        "housing-budget-share-kakei-prefecture-gap",
         "housing-repairs-group-consumption-expenditure-prefecture-gap",
         "hyogo-food-culture",
         "ibaraki-food-culture",
@@ -2527,7 +2527,6 @@
       "surveyId": "care-service-facility-survey",
       "rankingCount": 8,
       "themeKeys": [
-        "aging-society",
         "healthcare",
         "long-term-care"
       ],
@@ -2583,6 +2582,7 @@
         "communication-cost-burden",
         "commute-by-bicycle-prefecture-gap",
         "commute-by-car-prefecture-gap",
+        "commute-car-train-share-prefecture-gap",
         "commuter-ratio-from-other-municipalities-prefecture-gap",
         "construction-employed-residents-prefecture-gap",
         "convenience-store-count-commercial-vs-ratio-of-general",
@@ -3481,6 +3481,7 @@
         "household-spending-before-after-inflation",
         "household-spending-seasons-and-tax-hike-swings",
         "household-utensils-group-consumption-expenditure-prefecture",
+        "housing-budget-share-kakei-prefecture-gap",
         "housing-repairs-group-consumption-expenditure-prefecture-gap",
         "hyogo-food-culture",
         "ibaraki-food-culture",
@@ -4774,7 +4775,6 @@
       "surveyId": "social-welfare-facility-survey",
       "rankingCount": 35,
       "themeKeys": [
-        "aging-society",
         "childcare-services",
         "disability-support",
         "long-term-care",

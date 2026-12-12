@@ -161,13 +161,14 @@ export async function ThemePageLayout({
   // 解説 (県のページ = その県、全国のページ = 公式の全国の値) の Q&A は、順位の Q&A と同じ 1 つの FAQPage にまとめる
   // (同じページに FAQPage を 2 つ置かない)。画面と同じ文にするため、表示と同じく単位の表記をそろえる
   const pageCommentary = commentary ?? null;
-  const faqData = buildFaqStructuredData([
+  const pageFaq = [
     ...(pageCommentary?.faq ?? []).map((entry) => ({
       q: normalizeUnitsInText(entry.question),
       a: normalizeUnitsInText(entry.answer),
     })),
     ...faqItems,
-  ]);
+  ];
+  const faqData = buildFaqStructuredData(pageFaq);
   const pageData = generateThemePageStructuredData(theme, structuredArea);
   const catalog = THEME_CATALOGS[theme.themeKey];
   const productLinks = await loadThemeProducts(theme.themeKey);
@@ -289,7 +290,8 @@ export async function ThemePageLayout({
           areaContext がある場合は都道府県文脈を維持したまま切り替える。
           県ごとのページを持つテーマでは、県を選ぶとその県のページ (/areas/県/テーマ) へ移り、地域単位の切り替えは
           テーマのページと県のページの両方に置く (県×テーマの交点を 1 つの URL・同じ部品にする。2026-10-30) */}
-          <div className="mb-4 flex flex-col gap-3">
+          {/* 章の帯はヘッダー (h-14) の下に固定し、いま読んでいる章を示す (2026-12-12。章の中身はタブで隠さず全部描く) */}
+          <div className="sticky top-14 z-20 flex flex-col gap-3 border-b border-border bg-background py-1!">
             {/* 項目が 1 つの目次は役に立たず主要データを押し下げるだけなので出さない (2026-10-04 週次 UI 検査)。
             狭い幅でも 1 行に保ち、はみ出す分は横スクロールにする (右端のフェードで続きを示すリンク列) */}
             {pageLinks.length > 1 && (
@@ -409,16 +411,18 @@ export async function ThemePageLayout({
               areaName={areaContext?.areaName ?? NATIONAL_AREA_NAME}
               themeTitle={theme.title}
               content={pageCommentary}
+              showFaq={false}
             />
           )}
 
-          {/* 主な指標の順位の Q&A。上の構造化データ (FAQPage) と同じ内容 */}
-          {faqItems.length > 0 && (
+          {/* 解説の Q&A と主な指標の順位の Q&A を 1 つにまとめる (2026-12-12。旧: 「よくある質問」が 2 つ並んでいた)。
+          上の構造化データ (FAQPage) と同じ内容 */}
+          {pageFaq.length > 0 && (
             <div className="mt-8">
               <FaqSection
-                title={`${theme.title}の順位についてのよくある質問`}
+                title="よくある質問"
                 subtitle={areaContext ? undefined : '都道府県の並びは、各指標のランキングのページで見られます。'}
-                items={faqItems.map(({ q, a }) => ({ question: q, answer: a }))}
+                items={pageFaq.map(({ q, a }) => ({ question: q, answer: a }))}
               />
             </div>
           )}

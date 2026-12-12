@@ -261,25 +261,7 @@
       "role": "context"
     }
   ],
-  "charts": [
-    {
-      "componentKey": "md-local-economy-faq",
-      "componentType": "markdown-section",
-      "title": "よくある質問",
-      "componentProps": {
-        "displayMode": "faq",
-        "markdown": "### Q1: 所得形成の水準を見るときの注意は？\n\n県民1人当たりの所得と納税者1人当たりの所得は分母が異なり、家計の手取り額ではありません。\n\n### Q2: このテーマの数値を比較するときの注意は？\n\n賃金・雇用環境・家計・財政は関連テーマで詳しく確認できます。"
-      },
-      "sourceName": "経済財政白書 (令和7年版) / 中小企業白書 (2024年版) / 地方財政白書 (令和8年版) / 情報通信白書 (令和7年版) / 男女共同参画白書 (令和7年版) / 国土交通白書 2025 / 環境白書 (令和7年版)",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "reading",
-      "sortOrder": 30
-    }
-  ],
+  "charts": [],
   "evidenceTopics": [
     {
       "key": "employment-industry-composition",
@@ -339,9 +321,7 @@
       "title": "経済の規模と所得の水準",
       "description": "県内総生産額は県内で生まれた付加価値の合計で、人口の多い県ほど大きくなります。1人当たり県民所得は企業の所得なども含み、個人の給与ではありません。県民1人当たりの所得と納税者1人当たりの所得は分母が異なり、家計の手取り額ではありません。",
       "metricGroupKeys": [
-        "gdp",
-        "income-1",
-        "income-2"
+        "income-1"
       ]
     },
     {
@@ -358,9 +338,7 @@
       "title": "地域ごとに強みを持つ特化産業や雇用の集中はどこにあるか",
       "concern": "他地域と比較して自県の産業がどの分野に特化・集積しているか知りたいです。",
       "metricGroupKeys": [
-        "industrial-specialization-1",
-        "industrial-specialization-2",
-        "industrial-specialization-3"
+        "industrial-specialization-1"
       ],
       "embeddedSectionKeys": [
         "industry-specialization"
@@ -371,48 +349,21 @@
       "title": "地域内で創出される企業や事業所の付加価値額はどれくらいか",
       "concern": "地元企業や事業所がどれだけの経済的付加価値を生み出しているか気になります。",
       "metricGroupKeys": [
-        "value-added-by-enterprises-1",
-        "value-added-by-enterprises-2"
-      ]
-    },
-    {
-      "key": "reading",
-      "title": "読み方と関連する仕事・財政",
-      "description": "賃金・雇用環境・家計・財政は関連テーマで詳しく確認できます。",
-      "metricGroupKeys": [],
-      "chartKeys": [
-        "md-local-economy-faq"
+        "value-added-by-enterprises-1"
       ]
     }
   ],
   "metricGroups": [
     {
-      "key": "gdp",
-      "title": "県内総生産額",
-      "rankingKeys": [
-        "total-production-in-the-prefecture"
-      ],
-      "defaultCheckedKeys": [
-        "total-production-in-the-prefecture"
-      ]
-    },
-    {
       "key": "income-1",
-      "title": "1人当たり県民所得",
+      "title": "経済の規模と1人当たりの所得",
       "rankingKeys": [
-        "per-capita-prefectural-income-h27"
-      ],
-      "defaultCheckedKeys": [
-        "per-capita-prefectural-income-h27"
-      ]
-    },
-    {
-      "key": "income-2",
-      "title": "課税対象所得（納税義務者1人当たり）",
-      "rankingKeys": [
+        "total-production-in-the-prefecture",
+        "per-capita-prefectural-income-h27",
         "per-taxpayer-taxable-income"
       ],
       "defaultCheckedKeys": [
+        "per-capita-prefectural-income-h27",
         "per-taxpayer-taxable-income"
       ]
     },
@@ -441,53 +392,28 @@
     },
     {
       "key": "industrial-specialization-1",
-      "title": "製造業の従業者特化係数",
+      "title": "従業者の特化係数 (2021年)",
       "rankingKeys": [
-        "employment-location-quotient-manufacturing"
-      ],
-      "defaultCheckedKeys": [
-        "employment-location-quotient-manufacturing"
-      ]
-    },
-    {
-      "key": "industrial-specialization-2",
-      "title": "情報通信業の従業者特化係数",
-      "rankingKeys": [
-        "employment-location-quotient-information-communication"
-      ],
-      "defaultCheckedKeys": [
-        "employment-location-quotient-information-communication"
-      ]
-    },
-    {
-      "key": "industrial-specialization-3",
-      "title": "医療・福祉の従業者特化係数",
-      "rankingKeys": [
+        "employment-location-quotient-manufacturing",
+        "employment-location-quotient-information-communication",
         "employment-location-quotient-health-welfare"
       ],
       "defaultCheckedKeys": [
-        "employment-location-quotient-health-welfare"
-      ]
+        "employment-location-quotient-manufacturing"
+      ],
+      "view": "tiles"
     },
     {
       "key": "value-added-by-enterprises-1",
-      "title": "全産業の企業純付加価値（本所県）",
+      "title": "企業と事業所の純付加価値 (2020年)",
       "rankingKeys": [
-        "enterprise-net-value-added-all-industries"
-      ],
-      "defaultCheckedKeys": [
-        "enterprise-net-value-added-all-industries"
-      ]
-    },
-    {
-      "key": "value-added-by-enterprises-2",
-      "title": "民営事業所の純付加価値（所在地へ按分）",
-      "rankingKeys": [
+        "enterprise-net-value-added-all-industries",
         "private-establishment-net-value-added"
       ],
       "defaultCheckedKeys": [
-        "private-establishment-net-value-added"
-      ]
+        "enterprise-net-value-added-all-industries"
+      ],
+      "view": "tiles"
     }
   ],
   "rejectedCandidates": [

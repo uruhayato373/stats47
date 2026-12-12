@@ -46,6 +46,11 @@
                 "description": "指標キー (metric config のキー)",
                 "type": "string",
                 "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "norm": {
+                "description": "ランキングの見せ方 (per_population などの計算方法キー、または親ランキングの series キー)。転送済みの旧キーの問いを、転送先の見せ方へ繋ぐ。省略時は既定の見せ方",
+                "type": "string",
+                "pattern": "^[a-z0-9_]+([-_][a-z0-9]+)*$"
               }
             }
           }

@@ -148,15 +148,25 @@ export function SingleMetricCard({
       >
         {trend.kind === 'chart' ? (
           // 推移も数値タイルと同じ表示単位で書く (旧: タイルは「1,130億円」、推移のツールチップは「113,039,852千円」)
-          <MiniLineChart
-            points={scaleMetricPoints(trend.points, metric.displayScale)}
-            seriesName={trend.seriesName}
-            unit={metricDisplayUnit(metric)}
-          />
+          <>
+            {/* 線には年の目盛りを描かない (2026-11-24) ので、期間を 1 行で添える (2026-12-12) */}
+            <p className="px-4 pb-1 text-xs text-muted-foreground">{trendPeriodLabel(trend.points)}</p>
+            <MiniLineChart
+              points={scaleMetricPoints(trend.points, metric.displayScale)}
+              seriesName={trend.seriesName}
+              unit={metricDisplayUnit(metric)}
+            />
+          </>
         ) : null}
       </MetricStatTile>
     </div>
   );
+}
+
+/** 推移の期間 (例: 「2005〜2025年の推移」) */
+function trendPeriodLabel(points: readonly { year: number }[]): string {
+  const years = points.map((p) => p.year);
+  return `${Math.min(...years)}〜${Math.max(...years)}年の推移`;
 }
 
 /** 全国の系列が MIN_TREND_YEARS 年以上あれば、その推移を描く (全国のページ用) */

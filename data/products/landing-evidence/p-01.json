@@ -85,8 +85,8 @@
   "analysisRevision": {
     "productId": "P-01",
     "version": "analysis-20261112",
-    "planSha256": "9482f867f91a407581fd89e26858a9a40ecd022c0085b0c77322c9a6cca0c515",
-    "resolvedPlanSha256": "8c070664f6b4c5e682a6a53fd46fe388504ccf44d53e51ac15e2b8247e3412f2",
+    "planSha256": "0a42679f897489d96a7c50509f1517e73b28a85a5143e011d0481f5f422074ba",
+    "resolvedPlanSha256": "ed2e1798e73cd68d68dd6f10c1a0449fa8470f714055208ccf483d40433bdf91",
     "sources": [
       {
         "id": "prefecture-census",
@@ -585,8 +585,8 @@
       },
       {
         "file": "preview-product.json",
-        "sha256": "e5846fe93a2fe01c2557be4481330eabd8c03e6043e9eea7bb184d5c9183b7af",
-        "bytes": 13488
+        "sha256": "14daf91cb8d7ed493b65f0baeca81de12477d79bdaa2d9aa70eca0fccb98ab7c",
+        "bytes": 13657
       },
       {
         "file": "analysis-pack.zip",
@@ -647,7 +647,7 @@
               "themeKey": "population-dynamics",
               "sectionKey": "population-change",
               "title": "人口動態",
-              "sectionTitle": "人口は増えているか",
+              "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
               "href": "/themes/population-dynamics#theme-section-population-change"
             }
           ],
@@ -671,7 +671,7 @@
               "themeKey": "population-dynamics",
               "sectionKey": "population-change",
               "title": "人口動態",
-              "sectionTitle": "人口は増えているか",
+              "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
               "href": "/themes/population-dynamics#theme-section-population-change"
             }
           ],
@@ -695,7 +695,7 @@
               "themeKey": "population-dynamics",
               "sectionKey": "population-change",
               "title": "人口動態",
-              "sectionTitle": "人口は増えているか",
+              "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
               "href": "/themes/population-dynamics#theme-section-population-change"
             }
           ],
@@ -717,10 +717,10 @@
           "themeRefs": [
             {
               "themeKey": "living-housing",
-              "sectionKey": "household-structure-and-elderly",
+              "sectionKey": "households",
               "title": "暮らし・住まい",
-              "sectionTitle": "世帯の少人数化や高齢者の単身化は進んでいるか",
-              "href": "/themes/living-housing#theme-section-household-structure-and-elderly"
+              "sectionTitle": "どんな世帯が暮らしているか",
+              "href": "/themes/living-housing#theme-section-households"
             }
           ],
           "figures": [
@@ -743,7 +743,7 @@
               "themeKey": "living-housing",
               "sectionKey": "households",
               "title": "暮らし・住まい",
-              "sectionTitle": "住む世帯はどう変わるか",
+              "sectionTitle": "どんな世帯が暮らしているか",
               "href": "/themes/living-housing#theme-section-households"
             }
           ],
@@ -765,10 +765,10 @@
           "themeRefs": [
             {
               "themeKey": "aging-society",
-              "sectionKey": "elderly-households",
+              "sectionKey": "living-alone",
               "title": "少子高齢化",
-              "sectionTitle": "高齢者はどの世帯で暮らすか",
-              "href": "/themes/aging-society#theme-section-elderly-households"
+              "sectionTitle": "高齢者の一人暮らしはどれくらいいるか",
+              "href": "/themes/aging-society#theme-section-living-alone"
             }
           ],
           "figures": [
@@ -789,10 +789,10 @@
           "themeRefs": [
             {
               "themeKey": "aging-society",
-              "sectionKey": "elderly-households",
+              "sectionKey": "living-alone",
               "title": "少子高齢化",
-              "sectionTitle": "高齢者はどの世帯で暮らすか",
-              "href": "/themes/aging-society#theme-section-elderly-households"
+              "sectionTitle": "高齢者の一人暮らしはどれくらいいるか",
+              "href": "/themes/aging-society#theme-section-living-alone"
             }
           ],
           "figures": [
@@ -813,10 +813,10 @@
           "themeRefs": [
             {
               "themeKey": "aging-society",
-              "sectionKey": "elderly-households",
+              "sectionKey": "living-alone",
               "title": "少子高齢化",
-              "sectionTitle": "高齢者はどの世帯で暮らすか",
-              "href": "/themes/aging-society#theme-section-elderly-households"
+              "sectionTitle": "高齢者の一人暮らしはどれくらいいるか",
+              "href": "/themes/aging-society#theme-section-living-alone"
             }
           ],
           "figures": [
@@ -839,7 +839,7 @@
               "themeKey": "living-housing",
               "sectionKey": "households",
               "title": "暮らし・住まい",
-              "sectionTitle": "住む世帯はどう変わるか",
+              "sectionTitle": "どんな世帯が暮らしているか",
               "href": "/themes/living-housing#theme-section-households"
             }
           ],
@@ -861,10 +861,10 @@
           "themeRefs": [
             {
               "themeKey": "population-dynamics",
-              "sectionKey": "natural-social-change",
+              "sectionKey": "population-change",
               "title": "人口動態",
-              "sectionTitle": "出生と死亡・転入と転出の内訳",
-              "href": "/themes/population-dynamics#theme-section-natural-social-change"
+              "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
+              "href": "/themes/population-dynamics#theme-section-population-change"
             }
           ],
           "figures": [

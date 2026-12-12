@@ -140,51 +140,26 @@
     },
     {
       "key": "financial-assets-and-portfolio-2",
-      "title": "預貯金が金融資産に占める割合",
+      "title": "金融資産に占める預貯金・生命保険・有価証券の割合（2019年）",
       "rankingKeys": [
-        "current-deposit-balance-ratio-multi-person-households"
-      ],
-      "defaultCheckedKeys": [
-        "current-deposit-balance-ratio-multi-person-households"
-      ]
-    },
-    {
-      "key": "financial-assets-and-portfolio-3",
-      "title": "生命保険などが金融資産に占める割合",
-      "rankingKeys": [
-        "current-life-insurance-balance-ratio-multi-person-households"
-      ],
-      "defaultCheckedKeys": [
-        "current-life-insurance-balance-ratio-multi-person-households"
-      ]
-    },
-    {
-      "key": "financial-assets-and-portfolio-4",
-      "title": "有価証券が金融資産に占める割合",
-      "rankingKeys": [
+        "current-deposit-balance-ratio-multi-person-households",
+        "current-life-insurance-balance-ratio-multi-person-households",
         "current-securities-balance-ratio-multi-person-households"
       ],
       "defaultCheckedKeys": [
-        "current-securities-balance-ratio-multi-person-households"
-      ]
+        "current-deposit-balance-ratio-multi-person-households"
+      ],
+      "view": "tiles"
     },
     {
       "key": "capital-city-savings-debt-1",
-      "title": "貯蓄現在高（県庁所在市）",
+      "title": "貯蓄現在高と負債現在高（県庁所在市）",
       "rankingKeys": [
-        "household-savings-balance"
-      ],
-      "defaultCheckedKeys": [
-        "household-savings-balance"
-      ]
-    },
-    {
-      "key": "capital-city-savings-debt-2",
-      "title": "負債現在高（県庁所在市）",
-      "rankingKeys": [
+        "household-savings-balance",
         "household-debt-balance"
       ],
       "defaultCheckedKeys": [
+        "household-savings-balance",
         "household-debt-balance"
       ]
     },
@@ -238,9 +213,7 @@
       "concern": "自分の県の金融資産の平均額と、預貯金・生命保険・有価証券のどれで持っているかが気になります。",
       "metricGroupKeys": [
         "financial-assets-and-portfolio-1",
-        "financial-assets-and-portfolio-2",
-        "financial-assets-and-portfolio-3",
-        "financial-assets-and-portfolio-4"
+        "financial-assets-and-portfolio-2"
       ]
     },
     {
@@ -249,7 +222,6 @@
       "concern": "自分の地域の世帯がどれくらい貯蓄し、どれくらい借金を抱えているかが気になります。",
       "metricGroupKeys": [
         "capital-city-savings-debt-1",
-        "capital-city-savings-debt-2",
         "capital-city-savings-debt-3"
       ],
       "embeddedSectionKeys": [

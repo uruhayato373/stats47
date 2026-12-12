@@ -1,6 +1,6 @@
 # データ出典・再現性 (provenance) 棚卸し (LATEST)
 
-棚卸し日時: 2026-12-04T22:50:23.488Z
+棚卸し日時: 2026-12-11T22:53:08.042Z
 正典: `.claude/rules/data-provenance-standards.md`
 
 ## metric 再現性クラス分布

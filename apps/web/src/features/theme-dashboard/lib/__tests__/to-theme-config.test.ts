@@ -78,9 +78,10 @@ describe("population-dynamics の指標カード", () => {
     )!;
     return section.metricGroupKeys.flatMap((key) => catalog.metricGroups!.find((group) => group.key === key)!.rankingKeys);
   };
-  it("出生年齢・順位の追加指標は出生数と同じ章に置く", () => {
+  // 2026-12-12: 母の年齢の内訳はカードではなく同じ章の構成比の図で見せる (ページの契約: 1 章 2 カード)
+  it("出生数と合計特殊出生率は同じ章のカードに置く", () => {
     const keys = chapterKeysOf("births");
-    expect(keys).toEqual(expect.arrayContaining(["births", "total-fertility-rate", "births-mother-under25", "births-third-child-plus"]));
+    expect(keys).toEqual(expect.arrayContaining(["births", "total-fertility-rate"]));
     const config = toThemeConfig(POPULATION_DYNAMICS_SET);
     for (const key of keys) expect(config.tabIndicators.some((tab) => tab.rankingKey === key)).toBe(true);
   });

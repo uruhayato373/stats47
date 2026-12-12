@@ -1,15 +1,15 @@
 # ブログSVGデータ系譜 復元キュー (LATEST)
 
-棚卸し対象: 862 記事 / SVG 2299 枚
+棚卸し対象: 973 記事 / SVG 2527 枚
 
 ## 系譜の整備状況
-- ✅ both (json+source・系譜完全): **2245** (98%)
+- ✅ both (json+source・系譜完全): **2473** (98%)
 - 🟡 jsonOnly (再生成可・出典無): **0** (0%)
 - 🔴 neither (元データ消失・再生成不可): **54** (2%)
 - 🤖 現行ranking自動復元器で確証可能: **0**
 
 ## 復元手法別 (restoreMethod)
-- `done`: 2245
+- `done`: 2473
 - `manual`: 22
 - `ssot-restore-new`: 18
 - `ssot-restore`: 14

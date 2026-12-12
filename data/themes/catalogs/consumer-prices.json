@@ -386,23 +386,6 @@
       "dataSource": "ranking",
       "section": "historical-change",
       "sortOrder": 20
-    },
-    {
-      "componentKey": "md-cpi-faq",
-      "componentType": "markdown-section",
-      "title": "よくある質問",
-      "componentProps": {
-        "displayMode": "faq",
-        "markdown": "### Q1: 総合水準と家賃の影響を見るときの注意は？\n\n全国を100とした同じ年の地域間の価格差です。前年比の物価上昇率とは異なります。\n\n### Q2: このテーマの数値を比較するときの注意は？\n\n物価の水準差と家計が実際に支払う額は区別します。"
-      },
-      "sourceName": "小売物価統計調査（構造編）",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "reading",
-      "sortOrder": 40
     }
   ],
   "evidenceTopics": [
@@ -481,28 +464,13 @@
     },
     {
       "key": "food-prices-and-expenditure",
-      "title": "食料品の値上がりや毎月の食費負担はどれくらい大きいか",
+      "title": "食費と光熱費に毎月いくら払っているか",
       "concern": "相次ぐ食品価格の値上がりが日々の食費や家計繰りを圧迫していないか心配です。",
       "metricGroupKeys": [
-        "food-prices-and-expenditure-1"
-      ]
-    },
-    {
-      "key": "utilities-prices-and-expenditure",
-      "title": "電気・ガス・水道料金の価格水準や光熱費負担は高いか",
-      "concern": "気候や地域による光熱・水道費の違いやエネルギー高騰の影響が気になります。",
-      "metricGroupKeys": [
+        "food-prices-and-expenditure-1",
         "utilities-prices-and-expenditure-1"
-      ]
-    },
-    {
-      "key": "reading",
-      "title": "読み方と実質収入",
-      "description": "物価の水準差と家計が実際に支払う額は区別します。",
-      "metricGroupKeys": [],
-      "chartKeys": [
-        "md-cpi-faq"
-      ]
+      ],
+      "description": "家計調査の二人以上の世帯の10〜11月の月平均です。物価地域差指数とは別の、支払った金額です。"
     }
   ],
   "metricGroups": [

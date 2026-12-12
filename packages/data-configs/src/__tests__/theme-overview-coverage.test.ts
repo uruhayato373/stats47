@@ -64,11 +64,12 @@ describe('テーマ比較と既存章の統合', () => {
         (chart) => chart.componentKey === 'real-income-cpi-breakdown'
       )?.relatedRankingKeys
     ).toEqual(['consumer-price-difference-index-overall']);
+    // 2026-12-12 に図をやめ、住宅面積はカードの推移 (view 無し) で見せる
     expect(
-      catalog('living-housing').charts.find(
-        (chart) => chart.componentKey === 'lh-dwelling-floor-area-trend'
-      )?.relatedRankingKeys
-    ).toContain('floor-area-per-dwelling-owner');
+      catalog('living-housing').metricGroups?.find(
+        (group) => !group.view && group.rankingKeys.includes('floor-area-per-dwelling-owner')
+      )
+    ).toBeDefined();
   });
 
   it('全カタログの既存指標・章・生成先を保持し、別のoverview定義を必須にしない', () => {

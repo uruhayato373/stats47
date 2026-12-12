@@ -1,17 +1,61 @@
 {
-  "generatedAt": "2026-12-04T22:50:21.609Z",
+  "generatedAt": "2026-12-11T22:53:06.065Z",
   "origin": "https://stats47.jp",
   "mode": "per-route:10",
   "pagesCrawled": 132,
-  "pagesKnown": 10282,
-  "uniqueTargets": 4963,
+  "pagesKnown": 14624,
+  "uniqueTargets": 6665,
   "statusCount": {
-    "200": 4898,
-    "301": 65
+    "200": 6597,
+    "301": 64,
+    "410": 4
   },
-  "brokenCount": 0,
-  "brokenByRoute": {},
-  "broken": [],
+  "brokenCount": 4,
+  "brokenByRoute": {
+    "/ranking/[k]": 4
+  },
+  "broken": [
+    {
+      "target": "/ranking/local-bond-balance-municipal",
+      "status": 410,
+      "kind": "gone",
+      "title": "",
+      "refCount": 1,
+      "from": [
+        "/areas/19000/environmental-quality"
+      ]
+    },
+    {
+      "target": "/ranking/single-mother-households-1-child",
+      "status": 410,
+      "kind": "gone",
+      "title": "",
+      "refCount": 1,
+      "from": [
+        "/areas/43000/local-finance"
+      ]
+    },
+    {
+      "target": "/ranking/total-expenditure-municipal",
+      "status": 410,
+      "kind": "gone",
+      "title": "",
+      "refCount": 1,
+      "from": [
+        "/areas/24000/business-demography"
+      ]
+    },
+    {
+      "target": "/ranking/waste-per-capita-per-day",
+      "status": 410,
+      "kind": "gone",
+      "title": "",
+      "refCount": 1,
+      "from": [
+        "/themes/waste-recycling"
+      ]
+    }
+  ],
   "redirectToBroken": [],
   "unreachablePages": []
 }

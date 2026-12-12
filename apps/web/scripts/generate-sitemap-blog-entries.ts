@@ -43,6 +43,7 @@ interface Article {
   slug: string;
   published?: boolean;
   publishedAt?: string | null;
+  updatedAt?: string | null;
   tags?: { tagKey: string }[];
 }
 interface TagMeta {
@@ -83,7 +84,7 @@ function buildContent(
 
 export interface SitemapBlogEntry {
   readonly slug: string;
-  /** ISO date (publishedAt)。無い記事は null。 */
+  /** ISO date (updatedAt、無ければ publishedAt)。どちらも無い記事は null。 */
   readonly lastModified: string | null;
 }
 
@@ -164,7 +165,7 @@ async function run() {
   }
 
   const blog = published
-    .map((a) => ({ slug: a.slug, lastModified: a.publishedAt ?? null }))
+    .map((a) => ({ slug: a.slug, lastModified: a.updatedAt ?? a.publishedAt ?? null }))
     .sort((x, y) => byCodeUnit(x.slug, y.slug));
 
   // タグ別の最新 publishedAt (sitemap の lastmod に使う)

@@ -13,12 +13,12 @@ export const REGIONAL_TRANSPORT_SET: IndicatorSet = {
     {
       "rankingKey": "car-ownership-multi-person-households-per-1000",
       "shortLabel": "自動車所有数量（二人以上世帯千世帯当たり）",
-      "role": "primary"
+      "role": "context"
     },
     {
       "rankingKey": "commute-by-car",
       "shortLabel": "自家用車通勤・通学者数",
-      "role": "secondary"
+      "role": "primary"
     },
     {
       "rankingKey": "commute-by-bus",
@@ -33,12 +33,12 @@ export const REGIONAL_TRANSPORT_SET: IndicatorSet = {
     {
       "rankingKey": "bus-operators",
       "shortLabel": "バス事業者",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "household-survey-transport-communication-expenditure",
       "shortLabel": "交通・通信支出（二人以上世帯・10〜11月の月平均）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "commuters-total",
@@ -47,17 +47,17 @@ export const REGIONAL_TRANSPORT_SET: IndicatorSet = {
     },
     {
       "rankingKey": "gasoline-consumption-quantity",
-      "shortLabel": "ガソリン消費量（県庁所在市・二人以上世帯の年間値）",
-      "role": "secondary"
+      "shortLabel": "ガソリン消費量",
+      "role": "primary"
     },
     {
       "rankingKey": "automobile-related-group-consumption-expenditure",
-      "shortLabel": "自動車等関係費（県庁所在市・二人以上世帯の年間値）",
+      "shortLabel": "自動車等関係費",
       "role": "secondary"
     },
     {
       "rankingKey": "bus-fare-consumption-expenditure",
-      "shortLabel": "バス代（県庁所在市・二人以上世帯の年間値）",
+      "shortLabel": "バス代",
       "role": "secondary"
     },
     {

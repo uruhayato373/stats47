@@ -82,9 +82,9 @@ export const THEME_ROUTE_MATRIX: readonly ThemeRouteContract[] = [
     canonicalPath: "/areas/28000/aging-society",
     heading: "少子高齢化",
     dataSelector: '[data-theme-chart="true"]',
-    // 2026-10-07 (#1085): 「高齢世帯の推移」を外し、図は推移・構成・ピラミッドの 3 枚
-    expectedChartCount: 3,
-    representativeTypes: ["line-chart", "composition-chart", "pyramid-chart", "markdown-section"],
+    // 2026-12-12: ページの契約の範囲に作り直し (83bd0d48e)、図は人口ピラミッドの 1 枚と指標カードだけになった
+    expectedChartCount: 1,
+    representativeTypes: ["kpi-card", "pyramid-chart"],
   },
   {
     id: "theme-consumer-prices",
@@ -100,19 +100,8 @@ export const THEME_ROUTE_MATRIX: readonly ThemeRouteContract[] = [
     representativeTypes: ["cpi-profile", "cpi-heatmap"],
   },
   {
-    id: "theme-education",
-    // 2026-11-01 から /themes/* は公式の全国の値だけを見せ、県の系列を読む図 (折れ線・構成比・ドーナツ) を出さない。
-    // 図は県のページで検証する (theme-catalog-standards.md §3.0「地域ごとに出す指標を変える」)
-    path: "/areas/28000/education-culture",
-    canonicalPath: "/areas/28000/education-culture",
-    heading: "教育・文化",
-    dataSelector: '[data-theme-chart="true"]',
-    expectedChartCount: 2,
-    representativeTypes: ["line-chart", "composition-chart"],
-  },
-  {
     id: "theme-fishery",
-    // 2026-11-01 から県のページで検証する (theme-education と同じ理由)
+    // 2026-11-01 から /themes/* は全国の値だけを見せ、県の系列を読む図を出さないので、県のページで検証する
     path: "/areas/28000/fishery-marine",
     canonicalPath: "/areas/28000/fishery-marine",
     heading: "漁業（水産業）",
@@ -122,16 +111,7 @@ export const THEME_ROUTE_MATRIX: readonly ThemeRouteContract[] = [
     representativeTypes: ["line-chart"],
   },
   // theme-local-economy は 2026-10-07 (#1085) で図を外し、指標カードと比較カードだけになったため対象外
-  {
-    id: "theme-healthcare",
-    // 2026-11-01 から県のページで検証する (theme-education と同じ理由)
-    path: "/areas/28000/healthcare",
-    canonicalPath: "/areas/28000/healthcare",
-    heading: "医療・健康",
-    dataSelector: '[data-theme-chart="true"]',
-    expectedChartCount: 4,
-    representativeTypes: ["donut-chart", "composition-chart"],
-  },
+  // theme-education・theme-healthcare は 2026-12-12 のページの契約の範囲への作り直しで図が 0 枚になったため対象外
   {
     id: "theme-local-finance",
     // 決算カードは選択した県の会計を描く。全国ページでは県を代入しない。

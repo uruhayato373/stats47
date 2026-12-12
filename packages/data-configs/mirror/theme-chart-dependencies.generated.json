@@ -1,17 +1,9 @@
 {
   "generatedFrom": "collectThemeDataDependenciesWithProvenance(THEME_CATALOGS)",
-  "totalMetricRefs": 251,
-  "distinctMetricRefs": 235,
+  "totalMetricRefs": 158,
+  "distinctMetricRefs": 144,
   "minTrendYears": 5,
   "trendCharts": [
-    {
-      "themeKey": "aging-society",
-      "componentKey": "theme-late-elderly-medical-expense-trend",
-      "title": "後期高齢者医療費（被保険者1人当たり）の推移",
-      "metricKeys": [
-        "late-elderly-medical-expense-per-insured"
-      ]
-    },
     {
       "themeKey": "consumer-prices",
       "componentKey": "theme-cpi-heatmap",
@@ -29,23 +21,6 @@
         "consumer-price-difference-index-clothing-footwear",
         "consumer-price-difference-index-furniture-household",
         "consumer-price-difference-index-miscellaneous"
-      ]
-    },
-    {
-      "themeKey": "climate",
-      "componentKey": "theme-climate-temperature-extremes",
-      "title": "最高・最低気温の推移",
-      "metricKeys": [
-        "maximum-temperature",
-        "lowest-temperature"
-      ]
-    },
-    {
-      "themeKey": "education-culture",
-      "componentKey": "theme-edu-higher-education-trend",
-      "title": "大学入学者の県内入学割合の推移",
-      "metricKeys": [
-        "in-pref-university-entrance-ratio-by-highschool-origin"
       ]
     },
     {
@@ -74,88 +49,6 @@
       ]
     },
     {
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-supply-trend",
-      "title": "医療施設の医師数の推移（人口10万人当たり）",
-      "metricKeys": [
-        "physicians-in-medical-facilities-per-100k"
-      ]
-    },
-    {
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-supply-trend-hospitals",
-      "title": "一般病院数の推移（人口10万人当たり）",
-      "metricKeys": [
-        "general-hospital-count-per-100k"
-      ]
-    },
-    {
-      "themeKey": "labor-mobility",
-      "componentKey": "theme-lm-employment-mobility-trend",
-      "title": "就業異動率の推移",
-      "metricKeys": [
-        "employment-mobility-rate"
-      ]
-    },
-    {
-      "themeKey": "living-housing",
-      "componentKey": "vacancy-ownership-rate-trend",
-      "title": "空き家率と持ち家率の推移",
-      "metricKeys": [
-        "vacant-housing-ratio",
-        "owner-occupied-housing-ratio"
-      ]
-    },
-    {
-      "themeKey": "living-housing",
-      "componentKey": "lh-household-structure-trend",
-      "title": "核家族世帯割合の推移",
-      "metricKeys": [
-        "nuclear-family-households-ratio"
-      ]
-    },
-    {
-      "themeKey": "manufacturing",
-      "componentKey": "manufacturing-establishments-employees-trend",
-      "title": "製造業の事業所数の推移",
-      "metricKeys": [
-        "manufacturing-establishments"
-      ]
-    },
-    {
-      "themeKey": "manufacturing",
-      "componentKey": "manufacturing-establishments-employees-trend-employees",
-      "title": "製造業の従業者数の推移",
-      "metricKeys": [
-        "manufacturing-employees"
-      ]
-    },
-    {
-      "themeKey": "manufacturing",
-      "componentKey": "manufacturing-shipment-value-trend",
-      "title": "製造品出荷額と付加価値額の推移",
-      "metricKeys": [
-        "manufacturing-shipment-amount",
-        "manufacturing-industry-added-value"
-      ]
-    },
-    {
-      "themeKey": "manufacturing",
-      "componentKey": "theme-manufacturing-labor-productivity",
-      "title": "従業者1人当たり出荷額の推移",
-      "metricKeys": [
-        "manufacturing-shipment-amount-per-employee"
-      ]
-    },
-    {
-      "themeKey": "manufacturing",
-      "componentKey": "theme-manufacturing-labor-productivity-establishment",
-      "title": "事業所当たり出荷額の推移",
-      "metricKeys": [
-        "manufacturing-shipment-amount-per-establishment"
-      ]
-    },
-    {
       "themeKey": "ports",
       "componentKey": "ports-cargo-trend",
       "title": "輸出入 海上貨物量の推移",
@@ -165,53 +58,11 @@
       ]
     },
     {
-      "themeKey": "railway",
-      "componentKey": "railway-passenger-trend",
-      "title": "民鉄輸送人員の推移",
-      "metricKeys": [
-        "private-railway-passenger-transport"
-      ]
-    },
-    {
-      "themeKey": "railway",
-      "componentKey": "railway-freight-trend",
-      "title": "JR貨物発送量の推移",
-      "metricKeys": [
-        "jr-freight-shipment"
-      ]
-    },
-    {
       "themeKey": "real-income",
       "componentKey": "real-income-cpi-breakdown",
       "title": "消費者物価地域差指数（総合）の推移",
       "metricKeys": [
         "consumer-price-difference-index-overall"
-      ]
-    },
-    {
-      "themeKey": "safety",
-      "componentKey": "crime-count-arrest-rate-trend",
-      "title": "刑法犯認知件数（人口千人当たり）と検挙率の推移",
-      "metricKeys": [
-        "penal-code-offenses-recognized-per-1000",
-        "criminal-arrest-rate"
-      ]
-    },
-    {
-      "themeKey": "safety",
-      "componentKey": "traffic-accident-deaths-trend",
-      "title": "交通事故 発生件数と負傷者数の推移",
-      "metricKeys": [
-        "traffic-accident-count",
-        "traffic-accident-injuries"
-      ]
-    },
-    {
-      "themeKey": "safety",
-      "componentKey": "fire-emergency-trend",
-      "title": "救急出動件数（人口千人当たり）の推移",
-      "metricKeys": [
-        "annual-emergency-dispatches-per-1000"
       ]
     },
     {
@@ -256,68 +107,12 @@
       "expectedConfigHash": "fbd88803d10997ec"
     },
     {
-      "metricKey": "actual-income-worker-households-per-month",
-      "themeKey": "real-income",
-      "componentKey": "theme-real-income-actual-vs-disposable",
-      "componentType": "line-chart",
-      "expectedUnit": "円",
-      "expectedConfigHash": "aa621ff7fb15cf9c"
-    },
-    {
-      "metricKey": "ambulance-transported-deaths",
-      "themeKey": "healthcare",
-      "componentKey": "healthcare-emergency-medical-care-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "b85f5e1f22c9a056"
-    },
-    {
-      "metricKey": "ambulance-transported-mild",
-      "themeKey": "healthcare",
-      "componentKey": "healthcare-emergency-medical-care-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "b85f5e1f22c9a056"
-    },
-    {
-      "metricKey": "ambulance-transported-moderate",
-      "themeKey": "healthcare",
-      "componentKey": "healthcare-emergency-medical-care-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "b85f5e1f22c9a056"
-    },
-    {
-      "metricKey": "ambulance-transported-other",
-      "themeKey": "healthcare",
-      "componentKey": "healthcare-emergency-medical-care-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "b85f5e1f22c9a056"
-    },
-    {
-      "metricKey": "ambulance-transported-severe",
-      "themeKey": "healthcare",
-      "componentKey": "healthcare-emergency-medical-care-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "b85f5e1f22c9a056"
-    },
-    {
       "metricKey": "amusement-park-consumption-expenditure",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-leisure",
       "componentType": "line-chart",
       "expectedUnit": "円",
       "expectedConfigHash": "2f86e03a29e67fed"
-    },
-    {
-      "metricKey": "annual-emergency-dispatches-per-1000",
-      "themeKey": "safety",
-      "componentKey": "fire-emergency-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "件",
-      "expectedConfigHash": "65631d0c40520e37"
     },
     {
       "metricKey": "apple-consumption-quantity",
@@ -336,92 +131,12 @@
       "expectedConfigHash": "70dd3b26b3d987bd"
     },
     {
-      "metricKey": "births",
-      "themeKey": "population-dynamics",
-      "componentKey": "birth-death-count-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "131aed39051698ea"
-    },
-    {
-      "metricKey": "births-first-child",
-      "themeKey": "population-dynamics",
-      "componentKey": "population-dynamics-birth-rate-and-maternity-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "9a994963862a408c"
-    },
-    {
-      "metricKey": "births-mother-age25to29",
-      "themeKey": "population-dynamics",
-      "componentKey": "population-dynamics-birth-rate-and-maternity-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "f4ac85fb248f4ea8"
-    },
-    {
-      "metricKey": "births-mother-age30to34",
-      "themeKey": "population-dynamics",
-      "componentKey": "population-dynamics-birth-rate-and-maternity-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "d986898413613e9f"
-    },
-    {
-      "metricKey": "births-mother-age35to39",
-      "themeKey": "population-dynamics",
-      "componentKey": "population-dynamics-birth-rate-and-maternity-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "5ddf4c9d426a47ea"
-    },
-    {
-      "metricKey": "births-mother-age40plus",
-      "themeKey": "population-dynamics",
-      "componentKey": "population-dynamics-birth-rate-and-maternity-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "75f5204fb42606ec"
-    },
-    {
-      "metricKey": "births-mother-under25",
-      "themeKey": "population-dynamics",
-      "componentKey": "population-dynamics-birth-rate-and-maternity-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "7ffd315b1c16b518"
-    },
-    {
-      "metricKey": "births-second-child",
-      "themeKey": "population-dynamics",
-      "componentKey": "population-dynamics-birth-rate-and-maternity-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "c7f348ea145e47e1"
-    },
-    {
-      "metricKey": "births-third-child-plus",
-      "themeKey": "population-dynamics",
-      "componentKey": "population-dynamics-birth-rate-and-maternity-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "8b1003e58d4e53be"
-    },
-    {
       "metricKey": "black-tea-consumption-expenditure",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-tea-coffee",
       "componentType": "line-chart",
       "expectedUnit": "円",
       "expectedConfigHash": "7512c7d579e52f66"
-    },
-    {
-      "metricKey": "building-fire-count-per-100-thousand-people",
-      "themeKey": "safety",
-      "componentKey": "fire-emergency-trend-fire",
-      "componentType": "line-chart",
-      "expectedUnit": "件",
-      "expectedConfigHash": "629e4dc4be80a657"
     },
     {
       "metricKey": "carbonated-drink-consumption-expenditure",
@@ -576,14 +291,6 @@
       "expectedConfigHash": "b8d7011778907468"
     },
     {
-      "metricKey": "criminal-arrest-rate",
-      "themeKey": "safety",
-      "componentKey": "crime-count-arrest-rate-trend",
-      "componentType": "mixed-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "3620097ff1719348"
-    },
-    {
       "metricKey": "cultural-facility-admission-consumption-expenditure",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-leisure",
@@ -600,54 +307,6 @@
       "expectedConfigHash": "2776129edabe2039"
     },
     {
-      "metricKey": "death-count",
-      "themeKey": "population-dynamics",
-      "componentKey": "birth-death-count-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "d8fb20bbf1b59cc0"
-    },
-    {
-      "metricKey": "deaths-cerebrovascular-disease-per-100k",
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-death-causes-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "9d7710341b224247"
-    },
-    {
-      "metricKey": "deaths-diabetes-per-100k",
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-death-causes-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "3f559c5961ca65ea"
-    },
-    {
-      "metricKey": "deaths-heart-disease-excl-hypertensive-per-100k",
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-death-causes-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "55710113042f0130"
-    },
-    {
-      "metricKey": "deaths-hypertensive-diseases-per-100k",
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-death-causes-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "9cda157accb8b039"
-    },
-    {
-      "metricKey": "deaths-malignant-neoplasms-per-100k",
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-death-causes-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "101bf6282998c893"
-    },
-    {
       "metricKey": "debris-flow-special-warning-zone-count",
       "themeKey": "landslide-exposure",
       "componentKey": "landslide-exposure-special-hazard-breakdown-composition-1",
@@ -656,84 +315,12 @@
       "expectedConfigHash": "c70ba9d36e19c3e6"
     },
     {
-      "metricKey": "debris-flow-warning-zone-count",
-      "themeKey": "landslide-exposure",
-      "componentKey": "landslide-exposure-disaster-type-breakdown-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "区域",
-      "expectedConfigHash": "c70ba9d36e19c3e6"
-    },
-    {
-      "metricKey": "designated-museum-visitors",
-      "themeKey": "education-culture",
-      "componentKey": "education-culture-cultural-facilities-and-arts-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "3b4c4683883b0612"
-    },
-    {
       "metricKey": "domestic-package-tour-consumption-expenditure",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-travel",
       "componentType": "line-chart",
       "expectedUnit": "円",
       "expectedConfigHash": "20e3d5b4a934b18f"
-    },
-    {
-      "metricKey": "employment-mobility-rate",
-      "themeKey": "labor-mobility",
-      "componentKey": "theme-lm-employment-mobility-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "df9c6ab40bd32317"
-    },
-    {
-      "metricKey": "final-education-university-graduate-school-ratio",
-      "themeKey": "education-culture",
-      "componentKey": "theme-edu-higher-education-trend-attainment",
-      "componentType": "line-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "fc83c0f732281c98"
-    },
-    {
-      "metricKey": "fire-deaths-per-100k",
-      "themeKey": "safety",
-      "componentKey": "safety-fire-casualties-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "fbd70cea74a41f25"
-    },
-    {
-      "metricKey": "fit-fip-new-approved-installed-capacity",
-      "themeKey": "regional-energy",
-      "componentKey": "regional-energy-renewable-energy-adoption-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "kW",
-      "expectedConfigHash": "40c0277a5c1741d5"
-    },
-    {
-      "metricKey": "fit-transition-installed-capacity",
-      "themeKey": "regional-energy",
-      "componentKey": "regional-energy-renewable-energy-adoption-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "kW",
-      "expectedConfigHash": "40c0277a5c1741d5"
-    },
-    {
-      "metricKey": "floor-area-per-dwelling-owner",
-      "themeKey": "living-housing",
-      "componentKey": "lh-dwelling-floor-area-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "ｍ2",
-      "expectedConfigHash": "9dbea6949a6615f7"
-    },
-    {
-      "metricKey": "floor-area-per-dwelling-rented",
-      "themeKey": "living-housing",
-      "componentKey": "lh-dwelling-floor-area-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "ｍ2",
-      "expectedConfigHash": "29857bfbff177858"
     },
     {
       "metricKey": "flounder-consumption-quantity",
@@ -782,14 +369,6 @@
       "componentType": "line-chart",
       "expectedUnit": "円",
       "expectedConfigHash": "d0dcfd377be5e20c"
-    },
-    {
-      "metricKey": "general-hospital-count-per-100k",
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-supply-trend-hospitals",
-      "componentType": "line-chart",
-      "expectedUnit": "施設",
-      "expectedConfigHash": "d7f892596eeb8a82"
     },
     {
       "metricKey": "golf-equipment-consumption-expenditure",
@@ -912,52 +491,12 @@
       "expectedConfigHash": "0632e01d098405fe"
     },
     {
-      "metricKey": "in-pref-university-entrance-ratio-by-highschool-origin",
-      "themeKey": "education-culture",
-      "componentKey": "theme-edu-higher-education-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "ac7bdadbb9ae9a84"
-    },
-    {
-      "metricKey": "intellectual-crime-per-100k",
-      "themeKey": "safety",
-      "componentKey": "safety-crime-types-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "件",
-      "expectedConfigHash": "434c56d9679fd2fa"
-    },
-    {
       "metricKey": "internet-fee-consumption-expenditure",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-communication",
       "componentType": "line-chart",
       "expectedUnit": "円",
       "expectedConfigHash": "cddb160890ee11a3"
-    },
-    {
-      "metricKey": "job-change-rate",
-      "themeKey": "labor-mobility",
-      "componentKey": "labor-mobility-turnover-vs-jobchange",
-      "componentType": "line-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "09c62e2143299426"
-    },
-    {
-      "metricKey": "jr-freight-shipment",
-      "themeKey": "railway",
-      "componentKey": "railway-freight-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "トン",
-      "expectedConfigHash": "54702f8900e3b116"
-    },
-    {
-      "metricKey": "jr-passenger-transport",
-      "themeKey": "railway",
-      "componentKey": "railway-passenger-trend-jr",
-      "componentType": "line-chart",
-      "expectedUnit": "千人",
-      "expectedConfigHash": "f5db56c7cae2e704"
     },
     {
       "metricKey": "katsuobushi-consumption-quantity",
@@ -992,30 +531,6 @@
       "expectedConfigHash": "c70ba9d36e19c3e6"
     },
     {
-      "metricKey": "landslip-warning-zone-count",
-      "themeKey": "landslide-exposure",
-      "componentKey": "landslide-exposure-disaster-type-breakdown-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "区域",
-      "expectedConfigHash": "c70ba9d36e19c3e6"
-    },
-    {
-      "metricKey": "late-elderly-medical-expense-per-insured",
-      "themeKey": "aging-society",
-      "componentKey": "theme-late-elderly-medical-expense-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "円",
-      "expectedConfigHash": "d1e3c98f535171a4"
-    },
-    {
-      "metricKey": "lowest-temperature",
-      "themeKey": "climate",
-      "componentKey": "theme-climate-temperature-extremes",
-      "componentType": "line-chart",
-      "expectedUnit": "℃",
-      "expectedConfigHash": "1b623cbdde770f3e"
-    },
-    {
       "metricKey": "mackerel-consumption-quantity",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-fish-everyday",
@@ -1032,92 +547,12 @@
       "expectedConfigHash": "7cdf7e85bd428b5a"
     },
     {
-      "metricKey": "manufacturing-employees",
-      "themeKey": "manufacturing",
-      "componentKey": "manufacturing-establishments-employees-trend-employees",
-      "componentType": "line-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "ddd03e98dfef2353"
-    },
-    {
-      "metricKey": "manufacturing-establishments",
-      "themeKey": "manufacturing",
-      "componentKey": "manufacturing-establishments-employees-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "事業所",
-      "expectedConfigHash": "f921d6b35c801470"
-    },
-    {
-      "metricKey": "manufacturing-industry-added-value",
-      "themeKey": "manufacturing",
-      "componentKey": "manufacturing-shipment-value-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "百万円",
-      "expectedConfigHash": "673878a62cab0381"
-    },
-    {
-      "metricKey": "manufacturing-shipment-amount",
-      "themeKey": "manufacturing",
-      "componentKey": "manufacturing-shipment-value-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "百万円",
-      "expectedConfigHash": "d55da211ff9771fe"
-    },
-    {
-      "metricKey": "manufacturing-shipment-amount-per-employee",
-      "themeKey": "manufacturing",
-      "componentKey": "theme-manufacturing-labor-productivity",
-      "componentType": "line-chart",
-      "expectedUnit": "万円",
-      "expectedConfigHash": "fc1132d0ac2887b3"
-    },
-    {
-      "metricKey": "manufacturing-shipment-amount-per-establishment",
-      "themeKey": "manufacturing",
-      "componentKey": "theme-manufacturing-labor-productivity-establishment",
-      "componentType": "line-chart",
-      "expectedUnit": "百万円",
-      "expectedConfigHash": "8d6d6e1903f8b88e"
-    },
-    {
       "metricKey": "marine-fishery-output-value",
       "themeKey": "fishery-marine",
       "componentKey": "theme-fishery-output-trend-marine",
       "componentType": "line-chart",
       "expectedUnit": "百万円",
       "expectedConfigHash": "ad6585da6dd634e5"
-    },
-    {
-      "metricKey": "maximum-temperature",
-      "themeKey": "climate",
-      "componentKey": "theme-climate-temperature-extremes",
-      "componentType": "line-chart",
-      "expectedUnit": "℃",
-      "expectedConfigHash": "7192e85c2d860d07"
-    },
-    {
-      "metricKey": "medical-physicians-age-40-59",
-      "themeKey": "healthcare",
-      "componentKey": "healthcare-medical-system-and-resources-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "79071138a38a3ff3"
-    },
-    {
-      "metricKey": "medical-physicians-age-60-plus",
-      "themeKey": "healthcare",
-      "componentKey": "healthcare-medical-system-and-resources-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "79071138a38a3ff3"
-    },
-    {
-      "metricKey": "medical-physicians-under-40",
-      "themeKey": "healthcare",
-      "componentKey": "healthcare-medical-system-and-resources-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "79071138a38a3ff3"
     },
     {
       "metricKey": "mineral-water-consumption-expenditure",
@@ -1136,124 +571,12 @@
       "expectedConfigHash": "1a75940808ceef9b"
     },
     {
-      "metricKey": "movers-in",
-      "themeKey": "population-dynamics",
-      "componentKey": "theme-pop-migration-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "1f31d4c42c85f67f"
-    },
-    {
-      "metricKey": "movers-out",
-      "themeKey": "population-dynamics",
-      "componentKey": "theme-pop-migration-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "eb9ce6c3641db260"
-    },
-    {
-      "metricKey": "museum-like-facility-visitors",
-      "themeKey": "education-culture",
-      "componentKey": "education-culture-cultural-facilities-and-arts-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "b0ce21c6a8a06c71"
-    },
-    {
-      "metricKey": "national-medical-expense-per-person",
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-expense-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "千円",
-      "expectedConfigHash": "87c34ae4c4af8dbf"
-    },
-    {
       "metricKey": "natto-consumption-expenditure",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-sweets-processed",
       "componentType": "line-chart",
       "expectedUnit": "円",
       "expectedConfigHash": "65972a6078255363"
-    },
-    {
-      "metricKey": "natural-disaster-deaths",
-      "themeKey": "safety",
-      "componentKey": "safety-natural-disaster-impact-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "99154ada25889751"
-    },
-    {
-      "metricKey": "natural-disaster-destroyed-houses",
-      "themeKey": "safety",
-      "componentKey": "safety-natural-disaster-impact-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "棟",
-      "expectedConfigHash": "99154ada25889751"
-    },
-    {
-      "metricKey": "natural-disaster-half-destroyed-houses",
-      "themeKey": "safety",
-      "componentKey": "safety-natural-disaster-impact-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "棟",
-      "expectedConfigHash": "99154ada25889751"
-    },
-    {
-      "metricKey": "natural-disaster-injured-persons",
-      "themeKey": "safety",
-      "componentKey": "safety-natural-disaster-impact-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "99154ada25889751"
-    },
-    {
-      "metricKey": "natural-disaster-missing-persons",
-      "themeKey": "safety",
-      "componentKey": "safety-natural-disaster-impact-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "99154ada25889751"
-    },
-    {
-      "metricKey": "natural-disaster-partially-damaged-houses",
-      "themeKey": "safety",
-      "componentKey": "safety-natural-disaster-impact-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "棟",
-      "expectedConfigHash": "99154ada25889751"
-    },
-    {
-      "metricKey": "new-condo-starts",
-      "themeKey": "living-housing",
-      "componentKey": "living-housing-housing-construction-trends-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "戸",
-      "expectedConfigHash": "90ab8c8f8ab8c6d4"
-    },
-    {
-      "metricKey": "new-owner-occupied-starts",
-      "themeKey": "living-housing",
-      "componentKey": "living-housing-housing-construction-trends-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "戸",
-      "expectedConfigHash": "13efd401d3f2880a"
-    },
-    {
-      "metricKey": "new-rental-starts",
-      "themeKey": "living-housing",
-      "componentKey": "living-housing-housing-construction-trends-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "戸",
-      "expectedConfigHash": "db1fa55a7d20f549"
-    },
-    {
-      "metricKey": "nuclear-family-households-ratio",
-      "themeKey": "living-housing",
-      "componentKey": "lh-household-structure-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "3160916f2a09ea34"
     },
     {
       "metricKey": "number-of-hotel-facilities",
@@ -1312,30 +635,6 @@
       "expectedConfigHash": "5a19dc9fe656d2c4"
     },
     {
-      "metricKey": "owner-occupied-housing-ratio",
-      "themeKey": "living-housing",
-      "componentKey": "vacancy-ownership-rate-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "a6ed608c5ee3d667"
-    },
-    {
-      "metricKey": "penal-code-offenses-recognized-per-1000",
-      "themeKey": "safety",
-      "componentKey": "crime-count-arrest-rate-trend",
-      "componentType": "mixed-chart",
-      "expectedUnit": "件",
-      "expectedConfigHash": "ed9ae5b81200b973"
-    },
-    {
-      "metricKey": "physicians-in-medical-facilities-per-100k",
-      "themeKey": "healthcare",
-      "componentKey": "theme-health-supply-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "7d739ec8527b8d03"
-    },
-    {
       "metricKey": "pork-consumption-expenditure",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-meat",
@@ -1366,14 +665,6 @@
       "componentType": "line-chart",
       "expectedUnit": "g",
       "expectedConfigHash": "3adbe02c80958a27"
-    },
-    {
-      "metricKey": "private-railway-passenger-transport",
-      "themeKey": "railway",
-      "componentKey": "railway-passenger-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "千人",
-      "expectedConfigHash": "17c063fa3045cce5"
     },
     {
       "metricKey": "ramen-dining-consumption-expenditure",
@@ -1456,68 +747,12 @@
       "expectedConfigHash": "abadda9630686945"
     },
     {
-      "metricKey": "registered-museum-visitors",
-      "themeKey": "education-culture",
-      "componentKey": "education-culture-cultural-facilities-and-arts-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "3b4c4683883b0612"
-    },
-    {
       "metricKey": "rice-consumption-expenditure",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-staple-trend",
       "componentType": "line-chart",
       "expectedUnit": "円",
       "expectedConfigHash": "ac80b8165fbb9ed1"
-    },
-    {
-      "metricKey": "road-bridge-condition-iii-count",
-      "themeKey": "roads",
-      "componentKey": "roads-road-bridge-maintenance-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "橋",
-      "expectedConfigHash": "695c945d74c9f96e"
-    },
-    {
-      "metricKey": "road-bridge-condition-iv-count",
-      "themeKey": "roads",
-      "componentKey": "roads-road-bridge-maintenance-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "橋",
-      "expectedConfigHash": "695c945d74c9f96e"
-    },
-    {
-      "metricKey": "road-expressway-length",
-      "themeKey": "roads",
-      "componentKey": "roads-length-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "km",
-      "expectedConfigHash": "f5688f1b3a990074"
-    },
-    {
-      "metricKey": "road-total-length-with-expressway",
-      "themeKey": "roads",
-      "componentKey": "roads-length-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "km",
-      "expectedConfigHash": "27f624a5d853d6ae"
-    },
-    {
-      "metricKey": "road-tunnel-condition-iii-count",
-      "themeKey": "roads",
-      "componentKey": "roads-road-tunnel-maintenance-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "本",
-      "expectedConfigHash": "7adfe276daccfb1d"
-    },
-    {
-      "metricKey": "road-tunnel-condition-iv-count",
-      "themeKey": "roads",
-      "componentKey": "roads-road-tunnel-maintenance-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "本",
-      "expectedConfigHash": "7adfe276daccfb1d"
     },
     {
       "metricKey": "sake-consumption-expenditure",
@@ -1566,14 +801,6 @@
       "componentType": "line-chart",
       "expectedUnit": "g",
       "expectedConfigHash": "47bbd2c7eab85c14"
-    },
-    {
-      "metricKey": "serious-crime-per-100k",
-      "themeKey": "safety",
-      "componentKey": "safety-crime-types-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "件",
-      "expectedConfigHash": "92902c64386c13f7"
     },
     {
       "metricKey": "shellfish-consumption-quantity",
@@ -1640,14 +867,6 @@
       "expectedConfigHash": "5cc577ae8f12da39"
     },
     {
-      "metricKey": "single-person-household-ratio",
-      "themeKey": "living-housing",
-      "componentKey": "lh-household-structure-trend-single",
-      "componentType": "line-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "77e44f7cb409af9f"
-    },
-    {
       "metricKey": "soba-udon-dining-consumption-expenditure",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-dining-cuisines",
@@ -1680,14 +899,6 @@
       "expectedConfigHash": "c70ba9d36e19c3e6"
     },
     {
-      "metricKey": "steep-slope-warning-zone-count",
-      "themeKey": "landslide-exposure",
-      "componentKey": "landslide-exposure-disaster-type-breakdown-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "区域",
-      "expectedConfigHash": "c70ba9d36e19c3e6"
-    },
-    {
       "metricKey": "sugar-consumption-quantity",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-seasonings",
@@ -1702,46 +913,6 @@
       "componentType": "line-chart",
       "expectedUnit": "g",
       "expectedConfigHash": "19231c5608511535"
-    },
-    {
-      "metricKey": "theft-offenses-recognized",
-      "themeKey": "safety",
-      "componentKey": "safety-crime-types-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "件",
-      "expectedConfigHash": "89fd89dea0cace2d"
-    },
-    {
-      "metricKey": "theme-age-composition-elderly-population",
-      "themeKey": "aging-society",
-      "componentKey": "theme-age-composition",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "baa3543adfba7c85"
-    },
-    {
-      "metricKey": "theme-age-composition-production-age-population",
-      "themeKey": "aging-society",
-      "componentKey": "theme-age-composition",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "ad8849c3c5210e98"
-    },
-    {
-      "metricKey": "theme-age-composition-young-population",
-      "themeKey": "aging-society",
-      "componentKey": "theme-age-composition",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "3b9e6ca0f5ce1d8b"
-    },
-    {
-      "metricKey": "theme-fire-injured-count",
-      "themeKey": "safety",
-      "componentKey": "safety-fire-casualties-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "268e951b9b0606dc"
     },
     {
       "metricKey": "theme-population-pyramid-0-4-female",
@@ -2016,38 +1187,6 @@
       "expectedConfigHash": "9c2592e0cfc92f8b"
     },
     {
-      "metricKey": "theme-prostitution-crime-recognition-count",
-      "themeKey": "safety",
-      "componentKey": "safety-crime-types-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "件",
-      "expectedConfigHash": "c3df864847c5623b"
-    },
-    {
-      "metricKey": "traffic-accident-count",
-      "themeKey": "safety",
-      "componentKey": "traffic-accident-deaths-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "件",
-      "expectedConfigHash": "a23412ffe6b434b8"
-    },
-    {
-      "metricKey": "traffic-accident-injuries",
-      "themeKey": "safety",
-      "componentKey": "traffic-accident-deaths-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "16905be2fda40655"
-    },
-    {
-      "metricKey": "turnover-rate",
-      "themeKey": "labor-mobility",
-      "componentKey": "labor-mobility-turnover-vs-jobchange",
-      "componentType": "line-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "fa3d6b6af8b4d5a1"
-    },
-    {
       "metricKey": "vacant-housing-excluding-rental-sale-secondary",
       "themeKey": "living-housing",
       "componentKey": "living-housing-vacant-housing-and-safety-composition-1",
@@ -2072,28 +1211,12 @@
       "expectedConfigHash": "966e261c248d8a8f"
     },
     {
-      "metricKey": "vacant-housing-ratio",
-      "themeKey": "living-housing",
-      "componentKey": "vacancy-ownership-rate-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "bf75e5eb28c6223c"
-    },
-    {
       "metricKey": "vacant-housing-secondary-residences",
       "themeKey": "living-housing",
       "componentKey": "living-housing-vacant-housing-and-safety-composition-1",
       "componentType": "composition-chart",
       "expectedUnit": "戸",
       "expectedConfigHash": "1f22656f1c328908"
-    },
-    {
-      "metricKey": "violent-crime-per-100k",
-      "themeKey": "safety",
-      "componentKey": "safety-crime-types-donut",
-      "componentType": "donut-chart",
-      "expectedUnit": "件",
-      "expectedConfigHash": "cc2edd2f61d737f4"
     },
     {
       "metricKey": "watermelon-consumption-quantity",

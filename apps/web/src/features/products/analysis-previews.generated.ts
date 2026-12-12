@@ -45,7 +45,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "manufacturing",
             "sectionKey": "production",
             "title": "製造業",
-            "sectionTitle": "生産規模",
+            "sectionTitle": "どれだけ作り、1人当たりどれだけ出荷しているか",
             "href": "/themes/manufacturing#theme-section-production"
           }
         ],
@@ -67,7 +67,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "manufacturing",
             "sectionKey": "production",
             "title": "製造業",
-            "sectionTitle": "生産規模",
+            "sectionTitle": "どれだけ作り、1人当たりどれだけ出荷しているか",
             "href": "/themes/manufacturing#theme-section-production"
           }
         ],
@@ -146,7 +146,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "population-dynamics",
             "sectionKey": "population-change",
             "title": "人口動態",
-            "sectionTitle": "人口は増えているか",
+            "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
             "href": "/themes/population-dynamics#theme-section-population-change"
           }
         ],
@@ -168,7 +168,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "population-dynamics",
             "sectionKey": "population-change",
             "title": "人口動態",
-            "sectionTitle": "人口は増えているか",
+            "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
             "href": "/themes/population-dynamics#theme-section-population-change"
           }
         ],
@@ -190,7 +190,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "population-dynamics",
             "sectionKey": "population-change",
             "title": "人口動態",
-            "sectionTitle": "人口は増えているか",
+            "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
             "href": "/themes/population-dynamics#theme-section-population-change"
           }
         ],
@@ -210,10 +210,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "living-housing",
-            "sectionKey": "household-structure-and-elderly",
+            "sectionKey": "households",
             "title": "暮らし・住まい",
-            "sectionTitle": "世帯の少人数化や高齢者の単身化は進んでいるか",
-            "href": "/themes/living-housing#theme-section-household-structure-and-elderly"
+            "sectionTitle": "どんな世帯が暮らしているか",
+            "href": "/themes/living-housing#theme-section-households"
           }
         ],
         "figures": [
@@ -234,7 +234,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "living-housing",
             "sectionKey": "households",
             "title": "暮らし・住まい",
-            "sectionTitle": "住む世帯はどう変わるか",
+            "sectionTitle": "どんな世帯が暮らしているか",
             "href": "/themes/living-housing#theme-section-households"
           }
         ],
@@ -254,10 +254,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "elderly-households",
+            "sectionKey": "living-alone",
             "title": "少子高齢化",
-            "sectionTitle": "高齢者はどの世帯で暮らすか",
-            "href": "/themes/aging-society#theme-section-elderly-households"
+            "sectionTitle": "高齢者の一人暮らしはどれくらいいるか",
+            "href": "/themes/aging-society#theme-section-living-alone"
           }
         ],
         "figures": [
@@ -276,10 +276,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "elderly-households",
+            "sectionKey": "living-alone",
             "title": "少子高齢化",
-            "sectionTitle": "高齢者はどの世帯で暮らすか",
-            "href": "/themes/aging-society#theme-section-elderly-households"
+            "sectionTitle": "高齢者の一人暮らしはどれくらいいるか",
+            "href": "/themes/aging-society#theme-section-living-alone"
           }
         ],
         "figures": [
@@ -298,10 +298,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "elderly-households",
+            "sectionKey": "living-alone",
             "title": "少子高齢化",
-            "sectionTitle": "高齢者はどの世帯で暮らすか",
-            "href": "/themes/aging-society#theme-section-elderly-households"
+            "sectionTitle": "高齢者の一人暮らしはどれくらいいるか",
+            "href": "/themes/aging-society#theme-section-living-alone"
           }
         ],
         "figures": [
@@ -322,7 +322,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "living-housing",
             "sectionKey": "households",
             "title": "暮らし・住まい",
-            "sectionTitle": "住む世帯はどう変わるか",
+            "sectionTitle": "どんな世帯が暮らしているか",
             "href": "/themes/living-housing#theme-section-households"
           }
         ],
@@ -342,10 +342,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "population-dynamics",
-            "sectionKey": "natural-social-change",
+            "sectionKey": "population-change",
             "title": "人口動態",
-            "sectionTitle": "出生と死亡・転入と転出の内訳",
-            "href": "/themes/population-dynamics#theme-section-natural-social-change"
+            "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
+            "href": "/themes/population-dynamics#theme-section-population-change"
           }
         ],
         "figures": [
@@ -413,10 +413,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "labor-mobility",
-            "sectionKey": "regional-commute-and-daytime-population",
+            "sectionKey": "work-style",
             "title": "人材流動性・雇用環境",
-            "sectionTitle": "職住近接や他市区町村への通勤など就業者の移動実態はどうなっているか",
-            "href": "/themes/labor-mobility#theme-section-regional-commute-and-daytime-population"
+            "sectionTitle": "住んでいる市区町村の外へどれだけ通勤しているか",
+            "href": "/themes/labor-mobility#theme-section-work-style"
           }
         ],
         "figures": [
@@ -435,10 +435,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "labor-mobility",
-            "sectionKey": "regional-commute-and-daytime-population",
+            "sectionKey": "work-style",
             "title": "人材流動性・雇用環境",
-            "sectionTitle": "職住近接や他市区町村への通勤など就業者の移動実態はどうなっているか",
-            "href": "/themes/labor-mobility#theme-section-regional-commute-and-daytime-population"
+            "sectionTitle": "住んでいる市区町村の外へどれだけ通勤しているか",
+            "href": "/themes/labor-mobility#theme-section-work-style"
           }
         ],
         "figures": [
@@ -655,10 +655,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "local-finance",
-            "sectionKey": "candidate-122",
+            "sectionKey": "finance-flow",
             "title": "地方財政",
-            "sectionTitle": "目的別と性質別の歳出を分けて見る",
-            "href": "/themes/local-finance#theme-section-candidate-122"
+            "sectionTitle": "どこから調達し何に使うか",
+            "href": "/themes/local-finance#theme-section-finance-flow"
           }
         ],
         "figures": [
@@ -677,10 +677,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "local-finance",
-            "sectionKey": "candidate-122",
+            "sectionKey": "finance-flow",
             "title": "地方財政",
-            "sectionTitle": "目的別と性質別の歳出を分けて見る",
-            "href": "/themes/local-finance#theme-section-candidate-122"
+            "sectionTitle": "どこから調達し何に使うか",
+            "href": "/themes/local-finance#theme-section-finance-flow"
           }
         ],
         "figures": [
@@ -743,10 +743,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "local-finance",
-            "sectionKey": "candidate-122",
+            "sectionKey": "finance-flow",
             "title": "地方財政",
-            "sectionTitle": "目的別と性質別の歳出を分けて見る",
-            "href": "/themes/local-finance#theme-section-candidate-122"
+            "sectionTitle": "どこから調達し何に使うか",
+            "href": "/themes/local-finance#theme-section-finance-flow"
           }
         ],
         "figures": [
@@ -765,10 +765,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "local-finance",
-            "sectionKey": "candidate-122",
+            "sectionKey": "finance-flow",
             "title": "地方財政",
-            "sectionTitle": "目的別と性質別の歳出を分けて見る",
-            "href": "/themes/local-finance#theme-section-candidate-122"
+            "sectionTitle": "どこから調達し何に使うか",
+            "href": "/themes/local-finance#theme-section-finance-flow"
           }
         ],
         "figures": [
@@ -948,10 +948,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "birth-aging",
+            "sectionKey": "aging",
             "title": "少子高齢化",
-            "sectionTitle": "出生と高齢化の現在地",
-            "href": "/themes/aging-society#theme-section-birth-aging"
+            "sectionTitle": "高齢化はどこまで進んでいるか",
+            "href": "/themes/aging-society#theme-section-aging"
           }
         ],
         "figures": [
@@ -970,10 +970,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "birth-aging",
+            "sectionKey": "aging",
             "title": "少子高齢化",
-            "sectionTitle": "出生と高齢化の現在地",
-            "href": "/themes/aging-society#theme-section-birth-aging"
+            "sectionTitle": "高齢化はどこまで進んでいるか",
+            "href": "/themes/aging-society#theme-section-aging"
           }
         ],
         "figures": [
@@ -1185,7 +1185,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "living-housing",
             "sectionKey": "housing-stock",
             "title": "暮らし・住まい",
-            "sectionTitle": "住宅ストックは余っているか",
+            "sectionTitle": "空き家はどれくらいあり、持ち家はどれくらいか",
             "href": "/themes/living-housing#theme-section-housing-stock"
           }
         ],
@@ -1207,7 +1207,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "living-housing",
             "sectionKey": "housing-stock",
             "title": "暮らし・住まい",
-            "sectionTitle": "住宅ストックは余っているか",
+            "sectionTitle": "空き家はどれくらいあり、持ち家はどれくらいか",
             "href": "/themes/living-housing#theme-section-housing-stock"
           }
         ],
@@ -1397,7 +1397,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "manufacturing",
             "sectionKey": "production",
             "title": "製造業",
-            "sectionTitle": "生産規模",
+            "sectionTitle": "どれだけ作り、1人当たりどれだけ出荷しているか",
             "href": "/themes/manufacturing#theme-section-production"
           }
         ],
@@ -1419,7 +1419,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "manufacturing",
             "sectionKey": "production",
             "title": "製造業",
-            "sectionTitle": "生産規模",
+            "sectionTitle": "どれだけ作り、1人当たりどれだけ出荷しているか",
             "href": "/themes/manufacturing#theme-section-production"
           }
         ],
@@ -1678,7 +1678,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "population-dynamics",
             "sectionKey": "population-change",
             "title": "人口動態",
-            "sectionTitle": "人口は増えているか",
+            "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
             "href": "/themes/population-dynamics#theme-section-population-change"
           }
         ],
@@ -1698,10 +1698,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "elderly-households",
+            "sectionKey": "living-alone",
             "title": "少子高齢化",
-            "sectionTitle": "高齢者はどの世帯で暮らすか",
-            "href": "/themes/aging-society#theme-section-elderly-households"
+            "sectionTitle": "高齢者の一人暮らしはどれくらいいるか",
+            "href": "/themes/aging-society#theme-section-living-alone"
           }
         ],
         "figures": [
@@ -1720,10 +1720,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "elderly-households",
+            "sectionKey": "living-alone",
             "title": "少子高齢化",
-            "sectionTitle": "高齢者はどの世帯で暮らすか",
-            "href": "/themes/aging-society#theme-section-elderly-households"
+            "sectionTitle": "高齢者の一人暮らしはどれくらいいるか",
+            "href": "/themes/aging-society#theme-section-living-alone"
           }
         ],
         "figures": [
@@ -1785,7 +1785,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "population-dynamics",
             "sectionKey": "population-change",
             "title": "人口動態",
-            "sectionTitle": "人口は増えているか",
+            "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
             "href": "/themes/population-dynamics#theme-section-population-change"
           }
         ],
@@ -1805,10 +1805,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "labor-mobility",
-            "sectionKey": "regional-commute-and-daytime-population",
+            "sectionKey": "work-style",
             "title": "人材流動性・雇用環境",
-            "sectionTitle": "職住近接や他市区町村への通勤など就業者の移動実態はどうなっているか",
-            "href": "/themes/labor-mobility#theme-section-regional-commute-and-daytime-population"
+            "sectionTitle": "住んでいる市区町村の外へどれだけ通勤しているか",
+            "href": "/themes/labor-mobility#theme-section-work-style"
           }
         ],
         "figures": [
@@ -1917,7 +1917,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "living-housing",
             "sectionKey": "housing-stock",
             "title": "暮らし・住まい",
-            "sectionTitle": "住宅ストックは余っているか",
+            "sectionTitle": "空き家はどれくらいあり、持ち家はどれくらいか",
             "href": "/themes/living-housing#theme-section-housing-stock"
           }
         ],
@@ -1961,7 +1961,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "manufacturing",
             "sectionKey": "production",
             "title": "製造業",
-            "sectionTitle": "生産規模",
+            "sectionTitle": "どれだけ作り、1人当たりどれだけ出荷しているか",
             "href": "/themes/manufacturing#theme-section-production"
           }
         ],

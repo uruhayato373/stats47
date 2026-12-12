@@ -429,87 +429,18 @@
       "sortOrder": 10,
       "annotation": "全国を100とする同年の地域差です。前年比の物価上昇率ではありません。",
       "section": "household-income"
-    },
-    {
-      "componentKey": "real-income-cpi-breakdown-expenses",
-      "componentType": "line-chart",
-      "title": "住居・食料の物価地域差指数の比較",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "consumer-price-difference-index-housing",
-            "label": "CPI(住居)",
-            "colorRole": "series-1"
-          },
-          {
-            "metricKey": "consumer-price-difference-index-food",
-            "label": "消費者物価地域差指数",
-            "colorRole": "series-2"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "consumer-price-difference-index-housing",
-        "consumer-price-difference-index-food"
-      ],
-      "sourceName": "社会・人口統計体系",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "dataSource": "ranking",
-      "sortOrder": 20,
-      "annotation": "現在配信している2024年の費目別比較です。",
-      "section": "household-income"
-    },
-    {
-      "componentKey": "theme-real-income-actual-vs-disposable",
-      "componentType": "line-chart",
-      "title": "実収入の比較（勤労者世帯・1世帯当たり月額）",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "actual-income-worker-households-per-month",
-            "label": "実収入（勤労者世帯・1世帯当たり月額）"
-          }
-        ],
-        "labels": [
-          "実収入（勤労者世帯・1世帯当たり月額）"
-        ],
-        "seriesColors": [
-          "population"
-        ]
-      },
-      "relatedRankingKeys": [
-        "actual-income-worker-households-per-month"
-      ],
-      "sourceName": "総務省 家計調査",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "household-income",
-      "sortOrder": 30,
-      "annotation": "県庁所在市等の二人以上の勤労者世帯の平均です。県全体・単身世帯の平均とは異なります。"
     }
   ],
   "metricGroups": [
     {
       "key": "household-income-1",
-      "title": "可処分所得",
+      "title": "可処分所得と実収入（勤労者世帯・月額）",
       "rankingKeys": [
-        "disposable-income-worker-households"
-      ],
-      "defaultCheckedKeys": [
-        "disposable-income-worker-households"
-      ]
-    },
-    {
-      "key": "household-income-2",
-      "title": "実収入（勤労者世帯・1世帯当たり月額）",
-      "rankingKeys": [
+        "disposable-income-worker-households",
         "actual-income-worker-households-per-month"
       ],
       "defaultCheckedKeys": [
+        "disposable-income-worker-households",
         "actual-income-worker-households-per-month"
       ]
     },
@@ -601,9 +532,6 @@
       "relatedThemeKeys": [
         "local-economy",
         "labor-wages"
-      ],
-      "relatedChartKeys": [
-        "theme-real-income-actual-vs-disposable"
       ]
     },
     {
@@ -669,14 +597,7 @@
       "concern": "可処分所得の県別の水準と、手取りのうち消費・貯蓄に回る割合を知りたい。",
       "metricGroupKeys": [
         "household-income-1",
-        "household-income-2",
         "household-income-3"
-      ],
-      "chartKeys": [
-        "real-income-household-composition",
-        "real-income-cpi-breakdown",
-        "real-income-cpi-breakdown-expenses",
-        "theme-real-income-actual-vs-disposable"
       ]
     },
     {
@@ -694,6 +615,9 @@
       "concern": "自分の県の物価が全国と比べて高いか、直近でどれだけ上がったかを知りたい。",
       "metricGroupKeys": [
         "prices-1"
+      ],
+      "chartKeys": [
+        "real-income-cpi-breakdown"
       ]
     },
     {
@@ -702,6 +626,9 @@
       "concern": "生活費のうち食費の占める割合と、毎月の消費支出の水準を知りたい。",
       "metricGroupKeys": [
         "household-consumption-expenditure-1"
+      ],
+      "chartKeys": [
+        "real-income-household-composition"
       ]
     },
     {

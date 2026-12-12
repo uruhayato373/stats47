@@ -18,7 +18,7 @@ export const LAND_PROPERTY_MARKET_SET: IndicatorSet = {
     {
       "rankingKey": "residential-land-transaction-sample-count",
       "shortLabel": "住宅地の取引価格標本数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "residential-official-land-median-price",

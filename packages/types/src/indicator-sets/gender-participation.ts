@@ -38,7 +38,7 @@ export const GENDER_PARTICIPATION_SET: IndicatorSet = {
     {
       "rankingKey": "female-part-time-hourly-wage",
       "shortLabel": "女性パートタイム時給",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "prefectural-manager-female-share",

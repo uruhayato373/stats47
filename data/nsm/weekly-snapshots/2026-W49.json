@@ -1,0 +1,391 @@
+{
+  "week_id": "2026-W49",
+  "year": 2026,
+  "week": 49,
+  "generated_at": "2026-12-12T05:11:05.145Z",
+  "schemaVersion": 2,
+  "weekId": "2026-W49",
+  "anchor": "2026-12-06",
+  "ranges": {
+    "weekId": "2026-W49",
+    "anchor": "2026-12-06",
+    "delayDays": {
+      "gsc": 3,
+      "ga4": 1,
+      "adsense": 1
+    },
+    "ga4": {
+      "this": {
+        "start": "2026-11-29",
+        "end": "2026-12-05"
+      },
+      "prev": {
+        "start": "2026-11-22",
+        "end": "2026-11-28"
+      },
+      "finalized7d": {
+        "periodStart": "2026-11-29",
+        "periodEnd": "2026-12-05",
+        "windowDays": 7
+      },
+      "previous7d": {
+        "periodStart": "2026-11-22",
+        "periodEnd": "2026-11-28",
+        "windowDays": 7
+      }
+    },
+    "gsc": {
+      "this": {
+        "start": "2026-11-27",
+        "end": "2026-12-03"
+      },
+      "prev": {
+        "start": "2026-11-20",
+        "end": "2026-11-26"
+      },
+      "finalized7d": {
+        "periodStart": "2026-11-27",
+        "periodEnd": "2026-12-03",
+        "windowDays": 7
+      },
+      "previous7d": {
+        "periodStart": "2026-11-20",
+        "periodEnd": "2026-11-26",
+        "windowDays": 7
+      }
+    },
+    "adsense": {
+      "this": {
+        "start": "2026-11-29",
+        "end": "2026-12-05"
+      },
+      "prev": {
+        "start": "2026-11-22",
+        "end": "2026-11-28"
+      },
+      "finalized7d": {
+        "periodStart": "2026-11-29",
+        "periodEnd": "2026-12-05",
+        "windowDays": 7
+      },
+      "previous7d": {
+        "periodStart": "2026-11-22",
+        "periodEnd": "2026-11-28",
+        "windowDays": 7
+      }
+    }
+  },
+  "finalized7d": {
+    "gsc": {
+      "periodStart": "2026-11-27",
+      "periodEnd": "2026-12-03",
+      "windowDays": 7,
+      "isFinalized": true,
+      "generatedAt": "2026-12-12T05:11:05.145Z",
+      "source": "gsc",
+      "limitations": [
+        "取得遅延 3 日 (anchor=2026-12-06)"
+      ],
+      "kpis": {
+        "clicks": 3222,
+        "impressions": 102481,
+        "ctr": 0.031439974239127255,
+        "position": 7.6214225075867725
+      },
+      "coverage": {
+        "status": "complete",
+        "missingDates": [],
+        "presentCount": 7,
+        "expectedCount": 7
+      },
+      "status": "complete",
+      "insufficientReason": null
+    },
+    "ga4": {
+      "periodStart": "2026-11-29",
+      "periodEnd": "2026-12-05",
+      "windowDays": 7,
+      "isFinalized": true,
+      "generatedAt": "2026-12-12T05:11:05.145Z",
+      "source": "ga4",
+      "limitations": [
+        "取得遅延 1 日 (anchor=2026-12-06)",
+        "KPI は country=Japan clean slice。raw は pollution 監視専用"
+      ],
+      "kpis": {
+        "activeUsers": 5023,
+        "sessions": 6048,
+        "engagedSessions": 4242
+      },
+      "pollution": {
+        "rawSessions": 8420,
+        "jpSessions": 6048,
+        "pollutedSessions": 2372,
+        "pollutedPct": 28.2
+      }
+    }
+  },
+  "previous7d": {
+    "gsc": {
+      "periodStart": "2026-11-20",
+      "periodEnd": "2026-11-26",
+      "windowDays": 7,
+      "isFinalized": true,
+      "generatedAt": "2026-12-12T05:11:05.145Z",
+      "source": "gsc",
+      "limitations": [
+        "取得遅延 3 日 (anchor=2026-12-06)"
+      ],
+      "kpis": {
+        "clicks": 3480,
+        "impressions": 106795,
+        "ctr": 0.032585795215131795,
+        "position": 7.264300763144342
+      },
+      "coverage": {
+        "status": "complete",
+        "missingDates": [],
+        "presentCount": 7,
+        "expectedCount": 7
+      },
+      "status": "complete"
+    },
+    "ga4": {
+      "periodStart": "2026-11-22",
+      "periodEnd": "2026-11-28",
+      "windowDays": 7,
+      "isFinalized": true,
+      "generatedAt": "2026-12-12T05:11:05.145Z",
+      "source": "ga4",
+      "limitations": [
+        "取得遅延 1 日 (anchor=2026-12-06)",
+        "KPI は country=Japan clean slice。raw は pollution 監視専用"
+      ],
+      "kpis": {
+        "activeUsers": 5474,
+        "sessions": 6431,
+        "engagedSessions": 4564
+      }
+    }
+  },
+  "ga4": {
+    "channels": [
+      {
+        "channel": "Organic Search",
+        "thisUsers": 4516,
+        "prevUsers": 4994,
+        "userDelta": -478,
+        "userDeltaPct": -9.571485782939527,
+        "thisSessions": 5320,
+        "prevSessions": 5763,
+        "thisEngagedSessions": 3796,
+        "prevEngagedSessions": 4178,
+        "thisEngagementRate": 0.7135338345864661
+      },
+      {
+        "channel": "Direct",
+        "thisUsers": 296,
+        "prevUsers": 283,
+        "userDelta": 13,
+        "userDeltaPct": 4.593639575971731,
+        "thisSessions": 403,
+        "prevSessions": 373,
+        "thisEngagedSessions": 232,
+        "prevEngagedSessions": 205,
+        "thisEngagementRate": 0.575682382133995
+      },
+      {
+        "channel": "Referral",
+        "thisUsers": 145,
+        "prevUsers": 133,
+        "userDelta": 12,
+        "userDeltaPct": 9.022556390977442,
+        "thisSessions": 200,
+        "prevSessions": 151,
+        "thisEngagedSessions": 131,
+        "prevEngagedSessions": 117,
+        "thisEngagementRate": 0.655
+      },
+      {
+        "channel": "AI Assistant",
+        "thisUsers": 63,
+        "prevUsers": 54,
+        "userDelta": 9,
+        "userDeltaPct": 16.666666666666664,
+        "thisSessions": 69,
+        "prevSessions": 64,
+        "thisEngagedSessions": 49,
+        "prevEngagedSessions": 46,
+        "thisEngagementRate": 0.7101449275362319
+      },
+      {
+        "channel": "Unassigned",
+        "thisUsers": 13,
+        "prevUsers": 9,
+        "userDelta": 4,
+        "userDeltaPct": 44.44444444444444,
+        "thisSessions": 14,
+        "prevSessions": 9,
+        "thisEngagedSessions": 2,
+        "prevEngagedSessions": 2,
+        "thisEngagementRate": 0.14285714285714285
+      },
+      {
+        "channel": "Organic Social",
+        "thisUsers": 7,
+        "prevUsers": 13,
+        "userDelta": -6,
+        "userDeltaPct": -46.15384615384615,
+        "thisSessions": 7,
+        "prevSessions": 14,
+        "thisEngagedSessions": 6,
+        "prevEngagedSessions": 10,
+        "thisEngagementRate": 0.8571428571428571
+      }
+    ],
+    "total": {
+      "thisUsers": 5023,
+      "prevUsers": 5474,
+      "thisSessions": 6048,
+      "prevSessions": 6431,
+      "thisEngagedSessions": 4242,
+      "prevEngagedSessions": 4564,
+      "userDelta": -451,
+      "userDeltaPct": -8.23894775301425,
+      "engagedSessionDelta": -322,
+      "engagedSessionDeltaPct": -7.05521472392638
+    },
+    "organic": {
+      "channel": "Organic Search",
+      "thisUsers": 4516,
+      "prevUsers": 4994,
+      "userDelta": -478,
+      "userDeltaPct": -9.571485782939527,
+      "thisSessions": 5320,
+      "prevSessions": 5763,
+      "thisEngagedSessions": 3796,
+      "prevEngagedSessions": 4178,
+      "thisEngagementRate": 0.7135338345864661
+    },
+    "pollution": {
+      "rawSessions": 8420,
+      "jpSessions": 6048,
+      "pollutedSessions": 2372,
+      "pollutedPct": 28.2
+    },
+    "slice": "country=Japan (clean)"
+  },
+  "gsc": {
+    "coverage": {
+      "finalized7d": {
+        "status": "complete",
+        "missingDates": [],
+        "presentCount": 7,
+        "expectedCount": 7
+      },
+      "previous7d": {
+        "status": "complete",
+        "missingDates": [],
+        "presentCount": 7,
+        "expectedCount": 7
+      }
+    },
+    "kpiComplete": true,
+    "insufficientReason": null,
+    "total": {
+      "thisClicks": 3222,
+      "prevClicks": 3480,
+      "clickDelta": -258,
+      "clickDeltaPct": -7.413793103448276,
+      "thisImpressions": 102481,
+      "prevImpressions": 106795,
+      "impressionDelta": -4314,
+      "thisCtr": 0.031439974239127255,
+      "prevCtr": 0.032585795215131795,
+      "thisPosition": 7.6214225075867725,
+      "prevPosition": 7.264300763144342
+    },
+    "topQueries": [
+      {
+        "query": "子育てしやすい県ランキング",
+        "clicks": 20,
+        "impressions": 57,
+        "ctr": 0.3508771929824561,
+        "position": 1.1228070175438596
+      },
+      {
+        "query": "製造品出荷額 ランキング 市町村",
+        "clicks": 16,
+        "impressions": 34,
+        "ctr": 0.47058823529411764,
+        "position": 1.4117647058823528
+      },
+      {
+        "query": "うどん消費量ランキング",
+        "clicks": 14,
+        "impressions": 63,
+        "ctr": 0.2222222222222222,
+        "position": 1.5714285714285714
+      },
+      {
+        "query": "地方交付税交付金 ランキング",
+        "clicks": 14,
+        "impressions": 135,
+        "ctr": 0.1037037037037037,
+        "position": 4.170370370370371
+      },
+      {
+        "query": "うどん 消費量 ランキング",
+        "clicks": 11,
+        "impressions": 27,
+        "ctr": 0.4074074074074074,
+        "position": 1.4444444444444444
+      },
+      {
+        "query": "製造品出荷額 市町村 別 ランキング",
+        "clicks": 11,
+        "impressions": 12,
+        "ctr": 0.9166666666666666,
+        "position": 1.9166666666666665
+      },
+      {
+        "query": "stats47",
+        "clicks": 8,
+        "impressions": 16,
+        "ctr": 0.5,
+        "position": 1
+      },
+      {
+        "query": "マグロ消費量 県別",
+        "clicks": 7,
+        "impressions": 24,
+        "ctr": 0.2916666666666667,
+        "position": 1.5416666666666665
+      },
+      {
+        "query": "京都府 小学校 児童数ランキング",
+        "clicks": 5,
+        "impressions": 14,
+        "ctr": 0.35714285714285715,
+        "position": 1.3571428571428572
+      },
+      {
+        "query": "住みやすい県ランキング",
+        "clicks": 5,
+        "impressions": 207,
+        "ctr": 0.024154589371980676,
+        "position": 5.541062801932367
+      }
+    ]
+  },
+  "psi": {
+    "skipped": true,
+    "reason": "PSI_API_KEY 未設定"
+  },
+  "notes": [
+    "週次期間契約: KPI/WoW は finalized7d (GSC 2026-11-27〜2026-12-03 / GA4 2026-11-29〜2026-12-05) と直前の重複しない previous7d のみ",
+    "GA4 は country=Japan clean slice (raw は pollution 監視専用)",
+    "NSM = 週次収益。GA4 engagedSessions は Japan-only 期間集計の補助KPI (チャネル行の合算ではない)",
+    "NSM 定義: docs/00_プロジェクト管理/02_事業戦略.md"
+  ]
+}

@@ -13,22 +13,18 @@ const THEME_SETS = THEME_INDICATOR_SETS;
  * 共有型 IndicatorSet (compare / Remotion も参照) には含めず、ここで付与する。
  * キーは THEME_SECTION_REGISTRY (config/theme-section-registry.tsx) と対応。
  * 1 つの section を複数テーマから再利用できる
- * (depopulation-medical を healthcare / aging-society の両方で使用)。
+ * (depopulation-medical はどのテーマでも使っていない。少子高齢化からは 2026-12-12 に外した: 県の値が無く、章の問いに答えないため。医療・健康からも同日に外した: 県のページが高さの上限を超えたため。暮らし・住まいの single-households-demographics も同日に外した: 世帯の章のカードと問いが重なり、県のページが高さの上限を超えたため)。
  */
 const EMBEDDED_SECTIONS: Record<string, string[]> = {
-  safety: ['shelter-applicability'],
   // 居住地の移動は人口動態、通勤は就業地との関係なので雇用・人材移動へ分離する。
-  'population-dynamics': ['migration-flow', 'young-migration-link', 'migration-demographics', 'five-year-residence'],
-  'living-housing': ['single-households-demographics'],
+  'population-dynamics': ['migration-flow'],
   'labor-mobility': ['commute-flow'],
   roads: ['highway', 'bridge-inspection-age'],
   railway: ['station-passengers'],
-  healthcare: ['depopulation-medical', 'medical-workforce'],
-  'aging-society': ['depopulation-medical', 'depopulated-settlements'],
   // 家計調査の分類軸別の全国の値 (2026-11-12 に日本全体のテーマのページから移した)
   'household-food-spending': ['kakei-axis-household-food-spending'],
   'household-assets-debt': ['kakei-axis-household-assets-debt'],
-  climate: ['sunshine-map', 'snow-designation-population'],
+  climate: ['sunshine-map'],
   tourism: ['tourism-seasonality', 'airport-traffic'],
   'freight-logistics': ['freight-od'],
   'health-checkups': ['nutrition'],
@@ -36,12 +32,12 @@ const EMBEDDED_SECTIONS: Record<string, string[]> = {
   'land-property-market': ['property-prices'],
   manufacturing: ['factory-investment'],
   'environmental-quality': ['water-quality'],
-  'education-culture': ['graduation-paths', 'cultural-heritage-locations'],
+  'education-culture': ['graduation-paths'],
   'earthquake-exposure': ['earthquake-population'],
   'landslide-exposure': ['landslide-population-facilities'],
   'tsunami-exposure': ['tsunami-scenario-exposure'],
   'local-economy': ['industry-specialization'],
-  'geographic-access': ['geo-station-access', 'geo-public-facility-access'],
+  'geographic-access': ['geo-station-access'],
   // 地方財政は 2026-11-12 オーナー決定で専用ページをやめ、決算カードの 2 章と財政の流れを共通の埋め込みの章で描く
   'local-finance': ['finance-overview', 'finance-sustainability', 'finance-flow'],
 };

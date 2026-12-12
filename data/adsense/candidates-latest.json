@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "week": "2026-W48",
-  "generatedAt": "2026-12-05T00:05:13.394Z",
+  "week": "2026-W49",
+  "generatedAt": "2026-12-12T05:11:46.208Z",
   "period": {
-    "periodStart": "2026-11-22",
-    "periodEnd": "2026-11-28",
+    "periodStart": "2026-11-29",
+    "periodEnd": "2026-12-05",
     "windowDays": 7
   },
-  "previousWeek": "2026-W47",
+  "previousWeek": "2026-W48",
   "limits": {
     "maxCandidates": 3,
     "activeWipLimit": 2,
@@ -16,47 +16,134 @@
   "note": "候補提示まで (自動でバックログ追加・配置変更・deploy しない)。採用は人間承認で最大1件/週",
   "candidates": [
     {
-      "id": "format-low-yield::ON_PAGE@HighEndMobile",
+      "id": "format-low-yield::ON_PAGE@Tablet",
       "rule": "format-low-yield",
-      "key": "ON_PAGE@HighEndMobile",
-      "score": 6.25,
+      "key": "ON_PAGE@Tablet",
+      "score": 2.8333,
       "evidence": [
         {
           "metric": "imp_rpm",
-          "current": 28,
-          "deviceMedian": 175
+          "current": 24,
+          "deviceMedian": 68
         },
         {
           "metric": "viewability",
-          "previous": 0.4042,
-          "current": 0.3798
+          "previous": 0.529,
+          "current": 0.4495
         },
         {
           "metric": "ctr",
-          "previous": 0.0041,
-          "current": 0.0065
+          "previous": 0.0042,
+          "current": 0.0068
         },
         {
           "metric": "impressions",
-          "current": 8629
+          "current": 584
         }
       ],
       "sample": {
-        "impressions": 8629
+        "impressions": 584
       },
       "confidence": 0.6,
       "expectedLever": "低収益 format の整理提案 (Auto ads 変更は allowlist 外・提案のみ)",
       "guardrail": "収益 guardrail。UX (INTERSTITIAL 頻度) を悪化させない",
       "rollback": "AdSense 管理画面設定を元に戻す (人間操作)",
-      "earliestDecisionDate": "2026-12-12",
+      "earliestDecisionDate": "2026-12-19",
       "judgment": {
-        "day14": "2026-12-12",
-        "day28": "2026-12-26",
-        "day56": "2027-01-23"
+        "day14": "2026-12-19",
+        "day28": "2027-01-02",
+        "day56": "2027-01-30"
       },
       "pastEffect": null,
       "confounders": [
         "format 間の在庫シフト"
+      ],
+      "notes": [],
+      "externalActionFlag": false
+    },
+    {
+      "id": "format-low-yield::ON_PAGE@HighEndMobile",
+      "rule": "format-low-yield",
+      "key": "ON_PAGE@HighEndMobile",
+      "score": 2.8125,
+      "evidence": [
+        {
+          "metric": "imp_rpm",
+          "current": 48,
+          "deviceMedian": 135
+        },
+        {
+          "metric": "viewability",
+          "previous": 0.3798,
+          "current": 0.3769
+        },
+        {
+          "metric": "ctr",
+          "previous": 0.0065,
+          "current": 0.0087
+        },
+        {
+          "metric": "impressions",
+          "current": 7691
+        }
+      ],
+      "sample": {
+        "impressions": 7691
+      },
+      "confidence": 0.6,
+      "expectedLever": "低収益 format の整理提案 (Auto ads 変更は allowlist 外・提案のみ)",
+      "guardrail": "収益 guardrail。UX (INTERSTITIAL 頻度) を悪化させない",
+      "rollback": "AdSense 管理画面設定を元に戻す (人間操作)",
+      "earliestDecisionDate": "2026-12-19",
+      "judgment": {
+        "day14": "2026-12-19",
+        "day28": "2027-01-02",
+        "day56": "2027-01-30"
+      },
+      "pastEffect": null,
+      "confounders": [
+        "format 間の在庫シフト"
+      ],
+      "notes": [],
+      "externalActionFlag": false
+    },
+    {
+      "id": "placement-low-viewability::AUTO_ADS@HighEndMobile",
+      "rule": "placement-low-viewability",
+      "key": "AUTO_ADS@HighEndMobile",
+      "score": 0.7932,
+      "evidence": [
+        {
+          "metric": "viewability",
+          "current": 0.4975,
+          "threshold": 0.5
+        },
+        {
+          "metric": "impressions",
+          "current": 7682
+        },
+        {
+          "metric": "weeks_below",
+          "current": 2
+        }
+      ],
+      "sample": {
+        "impressions": 7682,
+        "weeks": 2
+      },
+      "confidence": 0.75,
+      "expectedLever": "低 viewability 1 枠のみ移設または非表示",
+      "guardrail": "収益・他枠の viewability を悪化させない。同時に複数枠を変えない",
+      "rollback": "枠設定の revert",
+      "earliestDecisionDate": "2026-12-19",
+      "judgment": {
+        "day14": "2026-12-19",
+        "day28": "2027-01-02",
+        "day56": "2027-01-30"
+      },
+      "pastEffect": null,
+      "confounders": [
+        "lazy-load 距離との交絡"
       ],
       "notes": [],
       "externalActionFlag": false

@@ -48,9 +48,9 @@ describe('商品とテーマの双方向参照', () => {
   it('高齢世帯の分析例は公開状態に応じて販売版またはローカルの改訂案として案内する', async () => {
     vi.stubEnv('NODE_ENV', 'production');
     const published = Boolean((await resolveProductDetail('data-p-01'))?.product.analysisVersion);
-    expect((await loadThemeProducts('aging-society'))['elderly-households']?.some(entry => entry.product.id === 'P-01') ?? false).toBe(published);
+    expect((await loadThemeProducts('aging-society'))['living-alone']?.some(entry => entry.product.id === 'P-01') ?? false).toBe(published);
     vi.stubEnv('NODE_ENV', 'development');
-    const population = (await loadThemeProducts('aging-society'))['elderly-households'].find(entry => entry.product.id === 'P-01');
+    const population = (await loadThemeProducts('aging-society'))['living-alone'].find(entry => entry.product.id === 'P-01');
     expect(population?.preview).toBe(!published);
     expect(population?.examples).toHaveLength(3);
     expect(population?.examples.every(example => example.href.startsWith('/products/data-p-01#example-'))).toBe(true);

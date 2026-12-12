@@ -13,12 +13,12 @@ export const ROADS_SET: IndicatorSet = {
     {
       "rankingKey": "road-total-length-with-expressway",
       "shortLabel": "道路実延長(高速含む)",
-      "role": "primary"
+      "role": "context"
     },
     {
       "rankingKey": "road-expressway-length",
       "shortLabel": "高速道路延長",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "road-total-length",

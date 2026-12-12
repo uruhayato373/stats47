@@ -145,7 +145,8 @@ describe.each(ALL_THEMES.map((theme) => [theme.themeKey, theme] as const))(
 describe('ThemeMetricsDashboard — 観測不足での降格 (実カタログ)', () => {
   const degradableEntry = Object.entries(THEME_CATALOGS).find(([, catalog]) =>
     (catalog.metricGroups ?? []).some(
-      (g) => g.rankingKeys.length === 2
+      // 切り替えのパネルになるグループ (view 無し) だけが降格の対象。tiles / table は件数によらず形が決まる
+      (g) => g.rankingKeys.length === 2 && !g.view
     )
   );
 
@@ -153,7 +154,8 @@ describe('ThemeMetricsDashboard — 観測不足での降格 (実カタログ)',
     expect(degradableEntry).toBeDefined();
     const [themeKey, catalog] = degradableEntry!;
     const group = catalog.metricGroups!.find(
-      (g) => g.rankingKeys.length === 2
+      // 切り替えのパネルになるグループ (view 無し) だけが降格の対象。tiles / table は件数によらず形が決まる
+      (g) => g.rankingKeys.length === 2 && !g.view
     )!;
     const themeConfig = ALL_THEMES.find((t) => t.themeKey === themeKey);
     expect(themeConfig).toBeDefined();

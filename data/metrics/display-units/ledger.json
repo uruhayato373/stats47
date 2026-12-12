@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T23:02:54.284Z",
+  "generatedAt": "2026-12-11T23:08:24.031Z",
   "source": {
     "values": "R2 app/ranking/<key>/values.json (最新年・40 県以上)",
     "rule": "packages/data-configs/src/unit/chart-display-scale.ts"
   },
   "summary": {
-    "metrics": 2506,
+    "metrics": 2507,
     "byReason": {
       "small": 1275,
       "not-quantity": 612,
       "no-values": 35,
-      "unparsed": 25,
+      "unparsed": 26,
       "rescaled": 559
     },
     "rescaled": 559,
@@ -933,6 +933,7 @@
     {"key":"heater-consumption-quantity","title":"ストーブ・温風ヒーター購入数量","unit":"台","year":"2025","count":47,"max":0.155,"min":0.013,"minNonZeroAbs":0.013,"chartUnit":"台","factor":1,"decimals":null,"reason":"small"},
     {"key":"heating-cooling-appliances-group-consumption-expenditure","title":"冷暖房用器具消費支出額","unit":"円","year":"2025","count":47,"max":36018,"min":5069,"minNonZeroAbs":5069,"chartUnit":"円","factor":1,"decimals":null,"reason":"small"},
     {"key":"heatstroke-deaths","title":"熱中症による死亡数","unit":"人","year":"2024","count":47,"max":424,"min":5,"minNonZeroAbs":5,"chartUnit":"人","factor":1,"decimals":null,"reason":"small"},
+    {"key":"heatstroke-deaths-per-100k","title":"熱中症による死亡数","unit":"人","year":"2024","count":47,"max":4.24,"min":0.32,"minNonZeroAbs":0.32,"chartUnit":"人","factor":1,"decimals":null,"reason":"small"},
     {"key":"heatstroke-emergency-transports","title":"熱中症救急搬送人員","unit":"人","year":"2025","count":47,"max":9315,"min":602,"minNonZeroAbs":602,"chartUnit":"人","factor":1,"decimals":null,"reason":"small"},
     {"key":"heatstroke-emergency-transports-per-100k","title":"熱中症救急搬送人員","unit":"人","year":"2025","count":47,"max":128.3965390536376,"min":54.07920580574862,"minNonZeroAbs":54.07920580574862,"chartUnit":"人","factor":1,"decimals":null,"reason":"small"},
     {"key":"high-school-advancement-rate","title":"高等学校卒業者の進学率","unit":"％","year":"2023","count":47,"max":74.1,"min":46.7,"minNonZeroAbs":46.7,"chartUnit":"%","factor":1,"decimals":null,"reason":"not-quantity"},
@@ -2299,7 +2300,7 @@
     {"key":"total-assessed-land-area-ratio-residential","title":"評価総地積割合","unit":"％","year":"2023","count":47,"max":59.7,"min":3.3,"minNonZeroAbs":3.3,"chartUnit":"%","factor":1,"decimals":null,"reason":"not-quantity"},
     {"key":"total-expenditure-prefecture","title":"歳出決算総額","unit":"千円","year":"2022","count":47,"max":9188314158,"min":383422974,"minNonZeroAbs":383422974,"chartUnit":"億円","factor":0.00001,"decimals":0,"reason":"rescaled"},
     {"key":"total-farm-household-income","title":"農家総所得","unit":"千円","year":"2003","count":47,"max":12836,"min":4457,"minNonZeroAbs":4457,"chartUnit":"万円","factor":0.1,"decimals":0,"reason":"rescaled"},
-    {"key":"total-fertility-rate","title":"合計特殊出生率","unit":"人","year":"2023","count":47,"max":1.6,"min":0.99,"minNonZeroAbs":0.99,"chartUnit":"人","factor":1,"decimals":null,"reason":"small"},
+    {"key":"total-fertility-rate","title":"合計特殊出生率","unit":"","year":"2023","count":47,"max":1.6,"min":0.99,"minNonZeroAbs":0.99,"chartUnit":"","factor":1,"decimals":null,"reason":"unparsed"},
     {"key":"total-general-project-investment","title":"一般事業総投資額","unit":"千円","year":"2022","count":47,"max":1938965474,"min":139429640,"minNonZeroAbs":139429640,"chartUnit":"億円","factor":0.00001,"decimals":0,"reason":"rescaled"},
     {"key":"total-inpatients","title":"在院患者延数","unit":"人","year":"2023","count":47,"max":33741062,"min":2244011,"minNonZeroAbs":2244011,"chartUnit":"万人","factor":0.0001,"decimals":0,"reason":"rescaled"},
     {"key":"total-museum-count","title":"博物館総数","unit":"館","year":"2015","count":47,"max":95,"min":5,"minNonZeroAbs":5,"chartUnit":"館","factor":1,"decimals":null,"reason":"small"},

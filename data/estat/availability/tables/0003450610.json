@@ -2,7 +2,7 @@
   "statsDataId": "0003450610",
   "statName": "国勢調査",
   "title": "労働力状態・産業・職業・従業上の地位 男女，年齢（5歳階級），労働力状態，産業（大分類）別就業者数（15歳以上）－全国，都道府県，21大都市，特別区，人口50万以上の市",
-  "updatedDate": "2026-09-29",
+  "updatedDate": "2026-12-10",
   "queries": [
     {
       "query": {
@@ -12,9 +12,8 @@
         "cdCat04": "0",
         "cdTab": "2020_05"
       },
-      "fetchedAt": "2026-10-07T01:54:30.011Z",
-      "years": { "2020": 47 },
-      "rawRows": 99
+      "fetchedAt": "2026-12-11T23:04:29.833Z",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
     },
     {
       "query": {
@@ -31,9 +30,8 @@
           ]
         }
       },
-      "fetchedAt": "2026-10-07T01:54:31.412Z",
-      "years": { "2020": 47 },
-      "rawRows": 297
+      "fetchedAt": "2026-12-11T23:04:29.833Z",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
     },
     {
       "query": {
@@ -52,9 +50,8 @@
           ]
         }
       },
-      "fetchedAt": "2026-10-07T01:54:28.940Z",
-      "years": { "2020": 47 },
-      "rawRows": 495
+      "fetchedAt": "2026-12-11T23:04:29.630Z",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
     },
     {
       "query": {
@@ -78,9 +75,8 @@
           ]
         }
       },
-      "fetchedAt": "2026-10-07T01:54:28.941Z",
-      "years": { "2020": 47 },
-      "rawRows": 990
+      "fetchedAt": "2026-12-11T23:04:29.631Z",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
     },
     {
       "query": {
@@ -90,9 +86,8 @@
         "cdCat04": "0",
         "cdTab": "2020_05"
       },
-      "fetchedAt": "2026-10-07T01:54:28.942Z",
-      "years": { "2020": 47 },
-      "rawRows": 99
+      "fetchedAt": "2026-12-11T23:04:29.631Z",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
     }
   ]
 }

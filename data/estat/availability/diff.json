@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-04T23:02:26.915Z",
+  "generatedAt": "2026-12-11T23:07:35.762Z",
   "summary": {
-    "metrics": 2372,
-    "queries": 2369,
+    "metrics": 2402,
+    "queries": 2399,
     "tables": 148,
     "missingInside": 0,
     "newer": 0,
     "notInEstat": 0,
     "older": 0,
-    "clean": 2300,
+    "clean": 2284,
     "yearsAll": 52,
     "noLedger": 0,
-    "fetchError": 20,
+    "fetchError": 66,
     "truncated": 0,
     "duplicateRows": 0,
     "inheritedExclusions": 0,
@@ -90,6 +90,86 @@
       "configYears": "2015–2024",
       "error": "R2 authentication unavailable (S3 or wrangler login required)"
     },
+    "census-household-change-rate-5y": {
+      "statsDataId": "0004065882",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2025",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "census-population-change-5y": {
+      "statsDataId": "0004065882",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2025",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "census-population-change-rate-5y": {
+      "statsDataId": "0004065882",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2025",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "commercial-district-area": {
+      "statsDataId": "0000010108",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2005–2023",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "commuters-to-other-prefecture": {
+      "statsDataId": "0000010108",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2000–2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "construction-employed-age30to54": {
+      "statsDataId": "0003450610",
+      "themes": [
+        "construction-industry"
+      ],
+      "status": "fetch-error",
+      "configYears": "2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "construction-employed-age55plus": {
+      "statsDataId": "0003450610",
+      "themes": [
+        "construction-industry"
+      ],
+      "status": "fetch-error",
+      "configYears": "2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "construction-employed-female": {
+      "statsDataId": "0003450610",
+      "themes": [
+        "construction-industry"
+      ],
+      "status": "fetch-error",
+      "configYears": "2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "construction-employed-residents": {
+      "statsDataId": "0003450610",
+      "themes": [
+        "construction-industry"
+      ],
+      "status": "fetch-error",
+      "configYears": "2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "construction-employed-under30": {
+      "statsDataId": "0003450610",
+      "themes": [
+        "construction-industry"
+      ],
+      "status": "fetch-error",
+      "configYears": "2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
     "deaths-cerebral-infarction-per-100k": {
       "statsDataId": "0003411663",
       "themes": [
@@ -106,6 +186,73 @@
       "configYears": "2015–2024",
       "error": "R2 authentication unavailable (S3 or wrangler login required)"
     },
+    "disability-support-facility-count": {
+      "statsDataId": "0000010110",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2018–2023",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "education-attainment-university": {
+      "statsDataId": "0000010105",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2000–2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "finance-insurance-private-sales": {
+      "statsDataId": "0000010103",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2011–2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "five-year-residence-other-prefecture": {
+      "statsDataId": "0003447398",
+      "themes": [
+        "population-dynamics"
+      ],
+      "status": "fetch-error",
+      "configYears": "2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "five-year-residence-same-address": {
+      "statsDataId": "0003447398",
+      "themes": [
+        "population-dynamics"
+      ],
+      "status": "fetch-error",
+      "configYears": "2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "fixed-asset-tax-municipal": {
+      "statsDataId": "0000010104",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2000–2022",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "general-merchandise-store-count": {
+      "statsDataId": "0000010108",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2009–2021",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "high-school-students": {
+      "statsDataId": "0000010105",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "1980–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "information-communication-private-sales": {
+      "statsDataId": "0000010103",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2011–2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
     "kidney-failure-death-count": {
       "statsDataId": "0003412078",
       "themes": [],
@@ -118,6 +265,20 @@
       "themes": [],
       "status": "fetch-error",
       "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "labor-force-population-city": {
+      "statsDataId": "0000010106",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "1980–2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "library-count-city": {
+      "statsDataId": "0000010107",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "1995–2021",
       "error": "R2 authentication unavailable (S3 or wrangler login required)"
     },
     "liver-disease-death-count": {
@@ -134,6 +295,27 @@
       "configYears": "2015–2024",
       "error": "R2 authentication unavailable (S3 or wrangler login required)"
     },
+    "local-allocation-tax-municipal": {
+      "statsDataId": "0000010104",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2000–2022",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "local-bond-balance-municipal": {
+      "statsDataId": "0000010104",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2010–2022",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "local-tax-revenue-municipal": {
+      "statsDataId": "0000010104",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "1980–2022",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
     "mothers-age-at-first-birth": {
       "statsDataId": "0003411610",
       "themes": [
@@ -141,6 +323,13 @@
       ],
       "status": "fetch-error",
       "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "own-source-revenue-municipal": {
+      "statsDataId": "0000010104",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2000–2022",
       "error": "R2 authentication unavailable (S3 or wrangler login required)"
     },
     "patent-inventor-count": {
@@ -163,6 +352,13 @@
         2015
       ]
     },
+    "pharmacy-count-by-prefecture": {
+      "statsDataId": "0004026870",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
     "pneumonia-death-count": {
       "statsDataId": "0003412078",
       "themes": [],
@@ -175,6 +371,34 @@
       "themes": [],
       "status": "fetch-error",
       "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "public-assistance-purpose-expense-municipal": {
+      "statsDataId": "0000010104",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2000–2022",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "resident-registry-population-japanese": {
+      "statsDataId": "0000010101",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2000–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "restaurant-count": {
+      "statsDataId": "0000010108",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2009–2021",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "retail-annual-sales": {
+      "statsDataId": "0000010103",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2001–2020",
       "error": "R2 authentication unavailable (S3 or wrangler login required)"
     },
     "retail-employees": {
@@ -223,11 +447,133 @@
       "configYears": "2015–2024",
       "error": "R2 authentication unavailable (S3 or wrangler login required)"
     },
+    "single-father-employment-rate": {
+      "statsDataId": "0003450643",
+      "themes": [
+        "single-parent-households"
+      ],
+      "status": "fetch-error",
+      "configYears": "2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "single-households-age65plus-female": {
+      "statsDataId": "0003445081",
+      "themes": [
+        "living-housing"
+      ],
+      "status": "fetch-error",
+      "configYears": "2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "single-households-age65plus-male": {
+      "statsDataId": "0003445081",
+      "themes": [
+        "living-housing"
+      ],
+      "status": "fetch-error",
+      "configYears": "2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "single-mother-employment-rate": {
+      "statsDataId": "0003450603",
+      "themes": [
+        "single-parent-households"
+      ],
+      "status": "fetch-error",
+      "configYears": "2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "single-mother-households-1-child": {
+      "statsDataId": "0000010101",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2000–2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "special-nursing-home-count": {
+      "statsDataId": "0000010110",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2018–2023",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "taxable-income-total": {
+      "statsDataId": "0000010103",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "1985–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "tertiary-industry-workers": {
+      "statsDataId": "0000010106",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "1980–2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "three-generation-household-members": {
+      "statsDataId": "0003445285",
+      "themes": [
+        "living-housing"
+      ],
+      "status": "fetch-error",
+      "configYears": "2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "total-expenditure-municipal": {
+      "statsDataId": "0000010104",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "1980–2022",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
     "traffic-accident-death-by-age": {
       "statsDataId": "0003411708",
       "themes": [],
       "status": "fetch-error",
       "configYears": "2015–2024",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "vacant-houses-city": {
+      "statsDataId": "0000010108",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2003–2023",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "waste-per-capita-per-day": {
+      "statsDataId": "0000010108",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2005–2023",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "wholesale-retail-private-sales": {
+      "statsDataId": "0000010103",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2011–2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "wooden-dwellings": {
+      "statsDataId": "0000010108",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "2003–2023",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "workers-by-place-of-work": {
+      "statsDataId": "0000010106",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "1980–2020",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "workers-in-own-municipality": {
+      "statsDataId": "0000010106",
+      "themes": [],
+      "status": "fetch-error",
+      "configYears": "1980–2020",
       "error": "R2 authentication unavailable (S3 or wrangler login required)"
     }
   },
@@ -236,9 +582,9 @@
     "tables": 35,
     "noValueYears": 483,
     "extraYears": 8,
-    "clean": 232,
+    "clean": 229,
     "yearsAll": 17,
-    "failures": 0
+    "failures": 3
   },
   "cities": {
     "accommodation-food-services-private-employees": {
@@ -605,6 +951,24 @@
         1993,
         1994
       ]
+    },
+    "census-household-change-rate-5y": {
+      "statsDataId": "0004065882",
+      "configYears": "2025",
+      "status": "fetch-error",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "census-population-change-5y": {
+      "statsDataId": "0004065882",
+      "configYears": "2025",
+      "status": "fetch-error",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
+    },
+    "census-population-change-rate-5y": {
+      "statsDataId": "0004065882",
+      "configYears": "2025",
+      "status": "fetch-error",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
     },
     "commercial-and-neighborhood-commercial-area": {
       "statsDataId": "0000020208",

@@ -10,7 +10,8 @@ describe('拡充テーマの地域・母集団・分母', () => {
       expect(catalog.metrics.find(metric => metric.rankingKey === key)?.role).toBe('context');
       expect(catalog.metricGroups?.some(group => group.rankingKeys.includes(key))).toBe(false);
     }
-    expect(catalog.metricGroups?.some(group => group.rankingKeys.includes('k6-score10plus-rate-12plus'))).toBe(true);
+    // 2026-12-12 に心の健康の章を全指標へ回した (ページの契約の 5 章に収めるため)。割合は指標として残す
+    expect(catalog.metrics.some(metric => metric.rankingKey === 'k6-score10plus-rate-12plus')).toBe(true);
   });
   it('県別テーマに市区町村専用の指標を混入しない', () => {
     for (const catalog of Object.values(THEME_CATALOGS)) {
@@ -23,7 +24,7 @@ describe('拡充テーマの地域・母集団・分母', () => {
     // 章は読者の問いで組み直す (2026-10-31) ので章の key には依存せず、その問いに答える指標そのものがカードに出ていることを見る
     const shown = (theme: string) => new Set(THEME_CATALOGS[theme].metricGroups!.flatMap((group) => group.rankingKeys));
     const expected: Record<string, string[]> = {
-      'aging-society': ['elderly-workers-ratio'],
+      // aging-society は 2026-12-12 の作り直し (オーナー承認の見本) で就業の章を外し、高齢者の就業率は context (全指標とランキング) へ回した
       'education-culture': ['high-school-advancement-rate'],
       'labor-mobility': [
         'non-regular-employment-rate', 'nonregular-employees-count',

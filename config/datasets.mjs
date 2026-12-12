@@ -459,6 +459,7 @@ export const DATASETS = [
   d("themes.composition-sets-schema", "data/themes/schema/composition-sets.schema.json", "schema", "data", "data", "上の台帳の JSON Schema"),
   d("themes.catalog-schema", "data/themes/schema/theme-catalog.schema.json", "schema", "data", "data", "上の定義の JSON Schema"),
   d("themes.selection-viewpoints", P.THEME_SELECTION_VIEWPOINTS, "master", "data", "data", "テーマの指標を選ぶ視点 (採用基準の定義・判断規則と機械検査の対応。人が判断して変える値)", { schema: "config/schema/themes.selection-viewpoints.schema.json" }),
+  d("themes.page-contract", "data/themes/viewpoints/page-contract.json", "master", "data", "data", "テーマのページの契約 (章・指標カード・図・数値タイルの数とページの高さの上限。見本のテーマから人が決める値)。読み込みは packages/data-configs/src/theme-catalog/page-contract.ts と measure-theme-weight.mjs", { schema: "config/schema/themes.page-contract.schema.json" }),
   d("themes.evidence-lenses", "data/themes/viewpoints/evidence-lenses.json", "master", "data", "data", "論点レンズ (lenses) と白書・報告書の出典 (sources)。テーマの evidenceTopics が lensKey・sourceKeys で指す。読み込みは packages/data-configs/src/theme-catalog/evidence-lenses.ts", { schema: "config/schema/themes.evidence-lenses.schema.json" }),
   d("themes.japan-catalogs", "data/themes/japan/catalogs.json", "master", "data", "data", "全国 (/japan/<slug>) の手書きのテーマ (slug をキーにした題・説明・キーワード・指標と短いラベル。家計の分は themes.japan-kakei-catalogs。notes と batches は採否の判断の記録)。読み込みは packages/data-configs/src/geo-scope/japan-catalog.ts", {
     schema: "config/schema/themes.japan-catalogs.schema.json",

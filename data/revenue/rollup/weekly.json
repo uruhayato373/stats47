@@ -2530,27 +2530,27 @@
       "channel": "adsense",
       "start": "2026-11-16",
       "end": "2026-11-22",
-      "status": "partial",
+      "status": "ok",
       "expectedDays": 7,
-      "coveredDays": 6,
-      "revenueYen": null,
+      "coveredDays": 7,
+      "revenueYen": 774,
       "orders": null,
       "provisional": true,
       "kinds": {
         "clicks": {
-          "quantity": 110,
+          "quantity": 120,
           "amountYen": 0
         },
         "earnings": {
           "quantity": 0,
-          "amountYen": 668
+          "amountYen": 774
         },
         "impressions": {
-          "quantity": 21264,
+          "quantity": 23710,
           "amountYen": 0
         },
         "page-views": {
-          "quantity": 9339,
+          "quantity": 10797,
           "amountYen": 0
         }
       },
@@ -2612,6 +2612,37 @@
       "kinds": {
         "clicks": {
           "quantity": 1,
+          "amountYen": 0
+        }
+      },
+      "products": {}
+    },
+    {
+      "period": "2026-W48",
+      "channel": "adsense",
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "status": "partial",
+      "expectedDays": 7,
+      "coveredDays": 6,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": true,
+      "kinds": {
+        "clicks": {
+          "quantity": 133,
+          "amountYen": 0
+        },
+        "earnings": {
+          "quantity": 0,
+          "amountYen": 925
+        },
+        "impressions": {
+          "quantity": 22195,
+          "amountYen": 0
+        },
+        "page-views": {
+          "quantity": 8010,
           "amountYen": 0
         }
       },
@@ -2697,11 +2728,11 @@
       "channel": "kdp",
       "start": "2026-11-30",
       "end": "2026-12-06",
-      "status": "partial",
+      "status": "ok",
       "expectedDays": 7,
-      "coveredDays": 5,
-      "revenueYen": null,
-      "orders": null,
+      "coveredDays": 7,
+      "revenueYen": 0,
+      "orders": 0,
       "provisional": false,
       "kinds": {},
       "products": {}
@@ -2725,6 +2756,39 @@
       "channel": "rakuten",
       "start": "2026-11-30",
       "end": "2026-12-06",
+      "status": "ok",
+      "expectedDays": 7,
+      "coveredDays": 7,
+      "revenueYen": 0,
+      "orders": null,
+      "provisional": false,
+      "kinds": {
+        "clicks": {
+          "quantity": 2,
+          "amountYen": 0
+        }
+      },
+      "products": {}
+    },
+    {
+      "period": "2026-W50",
+      "channel": "kdp",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "status": "partial",
+      "expectedDays": 7,
+      "coveredDays": 5,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-W50",
+      "channel": "rakuten",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
       "status": "partial",
       "expectedDays": 7,
       "coveredDays": 5,

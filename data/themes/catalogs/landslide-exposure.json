@@ -88,43 +88,6 @@
   ],
   "charts": [
     {
-      "componentKey": "landslide-exposure-disaster-type-breakdown-composition-1",
-      "componentType": "composition-chart",
-      "title": "警戒区域の現象別内訳（構成比）",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "debris-flow-warning-zone-count",
-            "label": "土石流の警戒区域数",
-            "colorRole": "series-1"
-          },
-          {
-            "metricKey": "steep-slope-warning-zone-count",
-            "label": "急傾斜地崩壊の警戒区域数",
-            "colorRole": "series-2"
-          },
-          {
-            "metricKey": "landslip-warning-zone-count",
-            "label": "地滑りの警戒区域数",
-            "colorRole": "series-3"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "debris-flow-warning-zone-count",
-        "steep-slope-warning-zone-count",
-        "landslip-warning-zone-count"
-      ],
-      "sourceName": "国土交通省「土砂災害警戒区域等の指定状況」",
-      "sourceLink": "https://www.mlit.go.jp/mizukokudo/sabo/content/001982570.pdf",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "disaster-type-breakdown",
-      "sortOrder": 100
-    },
-    {
       "componentKey": "landslide-exposure-special-hazard-breakdown-composition-1",
       "componentType": "composition-chart",
       "title": "特別警戒区域の現象別内訳（構成比）",
@@ -226,9 +189,6 @@
       "concern": "土石流やがけ崩れ、地滑りなど地域で懸念される具体的な災害のタイプがわかりません。",
       "metricGroupKeys": [
         "disaster-type-breakdown-1"
-      ],
-      "chartKeys": [
-        "landslide-exposure-disaster-type-breakdown-composition-1"
       ],
       "embeddedSectionKeys": [
         "landslide-population-facilities"

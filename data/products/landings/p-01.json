@@ -44,7 +44,7 @@
       "themeRefs": [
         {
           "themeKey": "aging-society",
-          "sectionKey": "birth-aging"
+          "sectionKey": "aging"
         }
       ]
     },
@@ -59,7 +59,7 @@
       "themeRefs": [
         {
           "themeKey": "living-housing",
-          "sectionKey": "household-structure-and-elderly"
+          "sectionKey": "households"
         }
       ]
     }
@@ -345,7 +345,7 @@
         "themeRefs": [
           {
             "themeKey": "living-housing",
-            "sectionKey": "household-structure-and-elderly"
+            "sectionKey": "households"
           }
         ]
       },
@@ -394,7 +394,7 @@
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "elderly-households"
+            "sectionKey": "living-alone"
           }
         ],
         "chartTitle": "一般世帯に占める高齢世帯の割合"
@@ -426,7 +426,7 @@
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "elderly-households"
+            "sectionKey": "living-alone"
           }
         ]
       },
@@ -457,7 +457,7 @@
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "elderly-households"
+            "sectionKey": "living-alone"
           }
         ]
       },
@@ -528,7 +528,7 @@
         "themeRefs": [
           {
             "themeKey": "population-dynamics",
-            "sectionKey": "natural-social-change"
+            "sectionKey": "population-change"
           }
         ]
       }

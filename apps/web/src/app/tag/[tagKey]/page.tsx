@@ -5,11 +5,13 @@ import { normalizeUnitsInText } from "@stats47/data-configs/unit";
 
 import Link from '@/components/atoms/SiteLink';
 import { PageShell, PageHeader, Breadcrumbs, PanelGrid } from '@/components/layout';
+import { RailLinksCard } from '@/components/rail';
 import { SurfaceCard } from '@/components/surface';
 
 import { AdRow, composeAdRows } from '@/features/ads';
 import { formatCardDate } from '@/features/blog/listing';
 import {
+  listAllTagsWithCount,
   listAllUniqueTags,
   listArticleSummariesByTagKey,
 } from '@/features/blog/server';
@@ -92,6 +94,12 @@ export default async function TagArticlesPage({ params }: PageProps) {
     notFound();
   }
 
+  // 索引の対象のタグ (サイトマップと同じ基準) どうしを結ぶ。タグのページからほかのタグへのリンクが無く、
+  // 一覧 (/blog/tags) の 900 件のリンクの中にしか入口が無かった (2026-12-12)
+  const otherTags = (await listAllTagsWithCount().catch(() => [])).filter(
+    (t) => t.count >= MIN_INDEXABLE_TAG_ARTICLES && t.tagKey !== tag
+  );
+
   // 広告の段: AdSense 1 つを本文の幅いっぱい (上限 580px) に出す (2026-11-12 オーナー決定でアフィリエイトを止め、PR を外した)
   const [rowCells] = composeAdRows([['adsense']], [HUB_INCONTENT], []);
   return (
@@ -141,6 +149,20 @@ export default async function TagArticlesPage({ params }: PageProps) {
           );
         })}
       </PanelGrid>
+
+      {otherTags.length > 0 && (
+        <div className="mt-8">
+          <RailLinksCard
+            title="ほかのタグ"
+            items={otherTags.map((t) => ({
+              id: t.tagKey,
+              label: t.tag,
+              href: hrefFor('tag', { tagKey: t.tagKey }),
+            }))}
+            trackingSurface="tag_related"
+          />
+        </div>
+      )}
 
       {/* 記事内広告（一覧グリッド後。slotId 未発行の間は非表示） */}
       {/*

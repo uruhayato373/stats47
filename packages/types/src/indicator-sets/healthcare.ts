@@ -23,7 +23,7 @@ export const HEALTHCARE_SET: IndicatorSet = {
     {
       "rankingKey": "general-hospital-count-per-100k",
       "shortLabel": "一般病院数（人口10万人当たり）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "general-hospital-bed-count-per-100k",
@@ -38,22 +38,22 @@ export const HEALTHCARE_SET: IndicatorSet = {
     {
       "rankingKey": "national-medical-expense-per-person",
       "shortLabel": "1人当たり国民医療費",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "general-hospital-avg-length-of-stay",
       "shortLabel": "一般病院の平均在院日数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "general-hospital-bed-occupancy-rate",
       "shortLabel": "病床利用率",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "deaths-lifestyle-diseases-per-100k",
       "shortLabel": "生活習慣病死亡（日本人人口10万人当たり）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "deaths-diabetes-per-100k",
@@ -88,7 +88,7 @@ export const HEALTHCARE_SET: IndicatorSet = {
     {
       "rankingKey": "treatment-rate-mood-disorder-outpatient",
       "shortLabel": "気分障害の外来受療率（人口10万人当たり）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "healthy-life-expectancy-male",
@@ -128,17 +128,17 @@ export const HEALTHCARE_SET: IndicatorSet = {
     {
       "rankingKey": "medical-physicians-under-40",
       "shortLabel": "40歳未満の医療施設従事医師数（2024年末）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "medical-physicians-age-40-59",
       "shortLabel": "40〜59歳の医療施設従事医師数（2024年末）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "medical-physicians-age-60-plus",
       "shortLabel": "60歳以上の医療施設従事医師数（2024年末）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "medical-physicians-pediatrics",
@@ -153,7 +153,7 @@ export const HEALTHCARE_SET: IndicatorSet = {
     {
       "rankingKey": "medical-physicians-emergency-medicine",
       "shortLabel": "救急科の医師数（2024年末）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "ambulance-transported-persons",
@@ -203,12 +203,12 @@ export const HEALTHCARE_SET: IndicatorSet = {
     {
       "rankingKey": "general-perinatal-center-count",
       "shortLabel": "総合周産期母子医療センター（2026年）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "regional-perinatal-center-count",
       "shortLabel": "地域周産期母子医療センター（2026年）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "home-medical-visit-cases",
@@ -243,17 +243,17 @@ export const HEALTHCARE_SET: IndicatorSet = {
     {
       "rankingKey": "new-cancer-incidence-count",
       "shortLabel": "がんの新規罹患数（2023年）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "k6-score10plus-rate-12plus",
       "shortLabel": "K6が10点以上の割合（12歳以上・不詳除外）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "municipal-mental-health-consultation-extended-persons",
       "shortLabel": "市区町村の精神保健福祉相談延人員",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "k6-score10plus-estimated-persons-12plus",

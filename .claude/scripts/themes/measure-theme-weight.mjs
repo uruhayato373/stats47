@@ -12,6 +12,7 @@
  *   overflow-x             … 横にはみ出している
  *   narrow-first-column    … 表の 1 列目が 1 行 4 文字未満で折り返している
  *   not-200                … ページが 200 を返さない (県別に出さないテーマは測らない)
+ *   too-tall               … 本文 (main) の高さがページの契約の上限を超える (data/themes/viewpoints/page-contract.json の pageHeight。2026-12-12)
  *
  * 測るのは 2 つのルート:
  *   - 県別 /areas/<県>/<テーマ> … 検索から入るのは主にこちら (検索の表示の 94%。2026-11-14)
@@ -30,7 +31,7 @@ import { fileURLToPath } from "node:url";
 
 import { chromium } from "playwright";
 
-import { datasetDir } from "../../../config/datasets.mjs";
+import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import siteConfig from "../../../packages/types/mirror/site-config.cjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../..");
@@ -172,6 +173,12 @@ function measureInPage() {
   };
 }
 
+/** ページの高さの上限 (px)。正本はページの契約で、ここに数値を書かない */
+function pageHeightLimit(width) {
+  const { pageHeight } = JSON.parse(readFileSync(path.join(ROOT, datasetPath("themes.page-contract")), "utf8")).limits;
+  return width < pageHeight.narrowBelowWidth ? pageHeight.maxPxNarrow : pageHeight.maxPxWide;
+}
+
 async function measureOne(browser, url, width, timeout) {
   const context = await browser.newContext({ viewport: { width, height: width < 700 ? 844 : 900 }, locale: "ja-JP" });
   const page = await context.newPage();
@@ -181,7 +188,14 @@ async function measureOne(browser, url, width, timeout) {
     if (status !== 200) return { status, violations: ["not-200"] };
     // 図は後から描かれるので、通信が落ち着くまで待つ (落ち着かなくても測る)
     await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
-    return { status, ...(await page.evaluate(measureInPage)) };
+    const measured = await page.evaluate(measureInPage);
+    const limit = pageHeightLimit(width);
+    return {
+      status,
+      ...measured,
+      heightLimit: limit,
+      violations: [...measured.violations, ...(measured.height > limit ? ["too-tall"] : [])],
+    };
   } catch (error) {
     return { status: null, error: String(error.message).slice(0, 120), violations: ["not-200"] };
   } finally {

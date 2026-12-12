@@ -65,10 +65,11 @@ describe('getSurveyEditorialContent', () => {
   it('国民医療費の総額・1人当たり・入院分へ案内する', () => {
     const content = getSurveyEditorialContent('national-medical-expenditure');
 
-    expect(content?.readerQuestions.map((item) => item.rankingKey)).toEqual([
-      'national-medical-expense-total',
-      'national-medical-expense-per-person',
-      'national-medical-expense-inpatient',
+    // 総額は旧キー national-medical-expense-total が入院分のランキングへ転送済みなので、転送先 + 見せ方 (norm) で案内する
+    expect(content?.readerQuestions.map((item) => [item.rankingKey, item.norm])).toEqual([
+      ['national-medical-expense-inpatient', 'national-medical-expense-total'],
+      ['national-medical-expense-per-person', undefined],
+      ['national-medical-expense-inpatient', undefined],
     ]);
     expect(content?.caveats).toContainEqual(
       expect.stringContaining('正常な妊娠・分娩')

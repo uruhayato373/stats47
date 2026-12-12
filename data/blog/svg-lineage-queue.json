@@ -1,13 +1,13 @@
 {
-  "total": 2299,
+  "total": 2527,
   "staged": false,
   "byStatus": {
-    "both": 2245,
+    "both": 2473,
     "jsonOnly": 0,
     "neither": 54
   },
   "byMethod": {
-    "done": 2245,
+    "done": 2473,
     "manual": 22,
     "ssot-restore": 14,
     "ssot-restore-new": 18
@@ -182,6 +182,28 @@
     {
       "slug": "academic-achievement-test-prefecture-ranking",
       "base": "academic-achievement-test-prefecture-ranking-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "accidental-deaths-per-100k-prefecture-gap",
+      "base": "accidental-deaths-per-100k-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "accidental-deaths-per-100k-prefecture-gap",
+      "base": "accidental-deaths-per-100k-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -730,6 +752,50 @@
       "residualCard": null
     },
     {
+      "slug": "amusement-industry-establishments-prefecture-gap",
+      "base": "amusement-industry-establishments-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "amusement-industry-establishments-prefecture-gap",
+      "base": "amusement-industry-establishments-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "annual-minimum-relative-humidity-prefecture-gap",
+      "base": "annual-minimum-relative-humidity-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "annual-minimum-relative-humidity-prefecture-gap",
+      "base": "annual-minimum-relative-humidity-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "annual-precipitation-rainy-season-gap",
       "base": "chart-precipitation-top5-bottom5",
       "chartType": "ranking",
@@ -884,9 +950,75 @@
       "residualCard": null
     },
     {
+      "slug": "architect-annual-income-prefecture-gap",
+      "base": "architect-annual-income-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "architect-annual-income-prefecture-gap",
+      "base": "architect-annual-income-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "area-ratio-prefecture-gap",
       "base": "area-ratio-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "associate-professor-annual-income-prefecture-gap",
+      "base": "associate-professor-annual-income-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "associate-professor-annual-income-prefecture-gap",
+      "base": "associate-professor-annual-income-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "auto-mechanic-annual-income-prefecture-gap",
+      "base": "auto-mechanic-annual-income-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "auto-mechanic-annual-income-prefecture-gap",
+      "base": "auto-mechanic-annual-income-prefecture-gap-map",
+      "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
       "status": "both",
@@ -1214,6 +1346,28 @@
       "residualCard": null
     },
     {
+      "slug": "avg-savings-rate-worker-households-prefecture-gap",
+      "base": "avg-savings-rate-worker-households-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "avg-savings-rate-worker-households-prefecture-gap",
+      "base": "avg-savings-rate-worker-households-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "bacon-consumption-expenditure-prefecture-gap",
       "base": "bacon-consumption-expenditure-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -1359,6 +1513,28 @@
     {
       "slug": "bed-consumption-expenditure-prefecture-gap",
       "base": "bed-consumption-expenditure-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "beef-cattle-count-prefecture-gap",
+      "base": "beef-cattle-count-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "beef-cattle-count-prefecture-gap",
+      "base": "beef-cattle-count-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -1907,6 +2083,28 @@
       "residualCard": null
     },
     {
+      "slug": "bonus-admin-prefecture-prefecture-gap",
+      "base": "bonus-admin-prefecture-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "bonus-admin-prefecture-prefecture-gap",
+      "base": "bonus-admin-prefecture-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "books-consumption-expenditure-prefecture-gap",
       "base": "books-consumption-expenditure-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -2129,6 +2327,72 @@
     {
       "slug": "burdock-consumption-quantity-prefecture-gap",
       "base": "burdock-consumption-quantity-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "bus-fare-consumption-expenditure-prefecture-gap",
+      "base": "bus-fare-consumption-expenditure-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "bus-fare-consumption-expenditure-prefecture-gap",
+      "base": "bus-fare-consumption-expenditure-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "business-closure-rate-prefecture-gap",
+      "base": "business-closure-rate-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "business-closure-rate-prefecture-gap",
+      "base": "business-closure-rate-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "business-opening-rate-prefecture-gap",
+      "base": "business-opening-rate-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "business-opening-rate-prefecture-gap",
+      "base": "business-opening-rate-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -2820,6 +3084,28 @@
       "residualCard": null
     },
     {
+      "slug": "census-population-change-rate-5y-prefecture-gap",
+      "base": "census-population-change-rate-5y-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "census-population-change-rate-5y-prefecture-gap",
+      "base": "census-population-change-rate-5y-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "cereals-group-consumption-expenditure-prefecture-gap",
       "base": "cereals-group-consumption-expenditure-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -2922,6 +3208,50 @@
       "slug": "chicken-consumption-quantity",
       "base": "chicken-consumption-quantity-prefecture-rankings",
       "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "child-abuse-consultation-cases-prefecture-gap",
+      "base": "child-abuse-consultation-cases-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "child-abuse-consultation-cases-prefecture-gap",
+      "base": "child-abuse-consultation-cases-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "child-consultation-center-cases-prefecture-gap",
+      "base": "child-consultation-center-cases-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "child-consultation-center-cases-prefecture-gap",
+      "base": "child-consultation-center-cases-prefecture-gap-map",
+      "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
       "status": "both",
@@ -3469,6 +3799,61 @@
       "residualCard": null
     },
     {
+      "slug": "commute-car-train-share-prefecture-gap",
+      "base": "car-commute-share-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "commute-car-train-share-prefecture-gap",
+      "base": "car-commute-share-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "commute-car-train-share-prefecture-gap",
+      "base": "train-commute-share-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "commuter-ratio-from-other-municipalities-prefecture-gap",
+      "base": "commuter-ratio-from-other-municipalities-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "commuter-ratio-from-other-municipalities-prefecture-gap",
+      "base": "commuter-ratio-from-other-municipalities-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "company-housing-rent-consumption-expenditure-prefecture-gap",
       "base": "company-housing-rent-consumption-expenditure-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -3659,6 +4044,28 @@
       "slug": "consumption-expenditure-multi-person-households-per-month",
       "base": "consumption-expenditure-multi-person-households-per-month--per-capita-social-welfare-expenditure-pref-municipal-scatter",
       "chartType": "scatter",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "consumption-expenditure-total-prefecture-gap",
+      "base": "consumption-expenditure-total-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "consumption-expenditure-total-prefecture-gap",
+      "base": "consumption-expenditure-total-prefecture-gap-map",
+      "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
       "status": "both",
@@ -4030,6 +4437,28 @@
       "residualCard": null
     },
     {
+      "slug": "crude-birth-rate-prefecture-gap",
+      "base": "crude-birth-rate-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "crude-birth-rate-prefecture-gap",
+      "base": "crude-birth-rate-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "culture-recreation-expenditure-total-prefecture-gap",
       "base": "culture-recreation-expenditure-total-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -4349,6 +4778,28 @@
       "residualCard": null
     },
     {
+      "slug": "deaths-cerebral-infarction-per-100k-prefecture-gap",
+      "base": "deaths-cerebral-infarction-per-100k-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "deaths-cerebral-infarction-per-100k-prefecture-gap",
+      "base": "deaths-cerebral-infarction-per-100k-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "deaths-cerebrovascular-disease-prefecture-gap",
       "base": "deaths-cerebrovascular-disease-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -4450,6 +4901,28 @@
     {
       "slug": "delivery-hospital-count-prefecture-gap",
       "base": "delivery-hospital-count-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "dementia-death-rate-prefecture-gap",
+      "base": "dementia-death-rate-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "dementia-death-rate-prefecture-gap",
+      "base": "dementia-death-rate-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -4679,6 +5152,28 @@
       "residualCard": null
     },
     {
+      "slug": "designer-annual-income-prefecture-gap",
+      "base": "designer-annual-income-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "designer-annual-income-prefecture-gap",
+      "base": "designer-annual-income-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "development-history-place-name-map",
       "base": "development-history-place-name-map-ranking",
       "chartType": "tilemap",
@@ -4737,6 +5232,28 @@
       "slug": "dining-out-expenditure-ranking",
       "base": "consumption-expenditure-total-ranking",
       "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "disabled-employment-rate-prefecture-gap",
+      "base": "disabled-employment-rate-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "disabled-employment-rate-prefecture-gap",
+      "base": "disabled-employment-rate-prefecture-gap-map",
+      "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
       "status": "both",
@@ -4866,6 +5383,28 @@
       "residualCard": null
     },
     {
+      "slug": "domestic-travel-consumption-by-destination-prefecture-gap",
+      "base": "domestic-travel-consumption-by-destination-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "domestic-travel-consumption-by-destination-prefecture-gap",
+      "base": "domestic-travel-consumption-by-destination-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "dress-shirt-consumption-expenditure-prefecture-gap",
       "base": "dress-shirt-consumption-expenditure-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -4945,6 +5484,28 @@
     {
       "slug": "drinking-out-consumption-expenditure-prefecture-gap",
       "base": "drinking-out-consumption-expenditure-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "drug-enforcement-arrest-count-prefecture-gap",
+      "base": "drug-enforcement-arrest-count-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "drug-enforcement-arrest-count-prefecture-gap",
+      "base": "drug-enforcement-arrest-count-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -5055,6 +5616,39 @@
     {
       "slug": "dual-income-household-ratio-vs-floor-area-per-dwelling-owner",
       "base": "dual-income-household-ratio--floor-area-per-dwelling-owner-scatter",
+      "chartType": "scatter",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "dual-income-household-ratio-vs-persons-on-public-assistance",
+      "base": "dual-income-household-ratio-vs-persons-on-public-assistance-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "dual-income-household-ratio-vs-persons-on-public-assistance",
+      "base": "persons-on-public-assistance-per-1000-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "dual-income-household-ratio-vs-persons-on-public-assistance",
+      "base": "dual-income-household-ratio--persons-on-public-assistance-per-1000-scatter",
       "chartType": "scatter",
       "hasJson": true,
       "hasSource": true,
@@ -5559,6 +6153,28 @@
       "residualCard": null
     },
     {
+      "slug": "eggs-group-consumption-quantity-prefecture-gap",
+      "base": "eggs-group-consumption-quantity-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "eggs-group-consumption-quantity-prefecture-gap",
+      "base": "eggs-group-consumption-quantity-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "ehime-food-culture",
       "base": "citrus-ranking",
       "chartType": "ranking",
@@ -5902,6 +6518,61 @@
     {
       "slug": "employed-people-ratio-primary-prefecture-gap",
       "base": "employed-people-ratio-primary-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "employed-people-ratio-primary-vs-per-taxpayer-taxable-income",
+      "base": "employed-people-ratio-primary-vs-per-taxpayer-taxable-income-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "employed-people-ratio-primary-vs-per-taxpayer-taxable-income",
+      "base": "per-taxpayer-taxable-income-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "employed-people-ratio-primary-vs-per-taxpayer-taxable-income",
+      "base": "employed-people-ratio-primary--per-taxpayer-taxable-income-scatter",
+      "chartType": "scatter",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "employed-people-ratio-tertiary-prefecture-gap",
+      "base": "employed-people-ratio-tertiary-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "employed-people-ratio-tertiary-prefecture-gap",
+      "base": "employed-people-ratio-tertiary-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -7374,6 +8045,28 @@
       "residualCard": null
     },
     {
+      "slug": "food-manufacturing-shipment-amount-prefecture-gap",
+      "base": "food-manufacturing-shipment-amount-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "food-manufacturing-shipment-amount-prefecture-gap",
+      "base": "food-manufacturing-shipment-amount-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "food-price-regional-2026",
       "base": "food-pressure-ranking",
       "chartType": "ranking",
@@ -7574,6 +8267,28 @@
     {
       "slug": "footwear-group-consumption-expenditure-prefecture-gap",
       "base": "footwear-group-consumption-expenditure-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "foreign-employing-establishment-count-prefecture-gap",
+      "base": "foreign-employing-establishment-count-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "foreign-employing-establishment-count-prefecture-gap",
+      "base": "foreign-employing-establishment-count-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -8507,6 +9222,28 @@
       "residualCard": null
     },
     {
+      "slug": "garbage-collection-population-prefecture-gap",
+      "base": "garbage-collection-population-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "garbage-collection-population-prefecture-gap",
+      "base": "garbage-collection-population-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "garbage-final-disposal-prefecture-gap",
       "base": "garbage-final-disposal-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -8892,6 +9629,28 @@
       "residualCard": null
     },
     {
+      "slug": "gini-coefficient-disposable-income-prefecture-gap",
+      "base": "gini-coefficient-disposable-income-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "gini-coefficient-disposable-income-prefecture-gap",
+      "base": "gini-coefficient-disposable-income-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "gloves-consumption-expenditure-prefecture-gap",
       "base": "gloves-consumption-expenditure-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -9112,6 +9871,28 @@
       "residualCard": "CHART-LINEAGE-RESIDUAL-01"
     },
     {
+      "slug": "hair-coloring-consumption-expenditure-prefecture-gap",
+      "base": "hair-coloring-consumption-expenditure-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "hair-coloring-consumption-expenditure-prefecture-gap",
+      "base": "hair-coloring-consumption-expenditure-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "half-population-elderly-municipalities",
       "base": "half-population-elderly-municipalities-ranking",
       "chartType": "ranking",
@@ -9189,6 +9970,28 @@
       "residualCard": null
     },
     {
+      "slug": "hamburg-steak-consumption-expenditure-prefecture-gap",
+      "base": "hamburg-steak-consumption-expenditure-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "hamburg-steak-consumption-expenditure-prefecture-gap",
+      "base": "hamburg-steak-consumption-expenditure-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "hamburger-consumption-expenditure-prefecture-gap",
       "base": "hamburger-consumption-expenditure-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -9202,6 +10005,28 @@
     {
       "slug": "hamburger-consumption-expenditure-prefecture-gap",
       "base": "hamburger-consumption-expenditure-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "health-checkup-breakfast-skipping-rate-prefecture-gap",
+      "base": "health-checkup-breakfast-skipping-rate-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "health-checkup-breakfast-skipping-rate-prefecture-gap",
+      "base": "health-checkup-breakfast-skipping-rate-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -9376,6 +10201,28 @@
       "residualCard": null
     },
     {
+      "slug": "high-school-club-per100-rugby-male-prefecture-gap",
+      "base": "high-school-club-per100-rugby-male-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "high-school-club-per100-rugby-male-prefecture-gap",
+      "base": "high-school-club-per100-rugby-male-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "high-school-teacher-annual-income-vs-new-graduate-starting",
       "base": "high-school-teacher-annual-income-vs-new-graduate-starting-prefecture-rankings",
       "chartType": "ranking",
@@ -9519,6 +10366,28 @@
       "residualCard": null
     },
     {
+      "slug": "hobby-participation-rate-calligraphy-prefecture-gap",
+      "base": "hobby-participation-rate-calligraphy-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "hobby-participation-rate-calligraphy-prefecture-gap",
+      "base": "hobby-participation-rate-calligraphy-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "hobby-participation-rate-instrument-prefecture-gap",
       "base": "hobby-participation-rate-instrument-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -9541,6 +10410,50 @@
       "residualCard": null
     },
     {
+      "slug": "hobby-participation-rate-knitting-prefecture-gap",
+      "base": "hobby-participation-rate-knitting-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "hobby-participation-rate-knitting-prefecture-gap",
+      "base": "hobby-participation-rate-knitting-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "hobby-participation-rate-reading-prefecture-gap",
+      "base": "hobby-participation-rate-reading-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "hobby-participation-rate-reading-prefecture-gap",
+      "base": "hobby-participation-rate-reading-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "hobby-participation-rate-tea-ceremony-prefecture-gap",
       "base": "hobby-participation-rate-tea-ceremony-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -9554,6 +10467,28 @@
     {
       "slug": "hobby-participation-rate-tea-ceremony-prefecture-gap",
       "base": "hobby-participation-rate-tea-ceremony-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "hobby-participation-rate-video-games-prefecture-gap",
+      "base": "hobby-participation-rate-video-games-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "hobby-participation-rate-video-games-prefecture-gap",
+      "base": "hobby-participation-rate-video-games-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -10344,6 +11279,28 @@
       "residualCard": null
     },
     {
+      "slug": "household-survey-consumption-expenditure-prefecture-gap",
+      "base": "household-survey-consumption-expenditure-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "household-survey-consumption-expenditure-prefecture-gap",
+      "base": "household-survey-consumption-expenditure-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "household-utensils-group-consumption-expenditure-prefecture",
       "base": "household-utensils-group-consumption-expenditure-prefecture-prefecture-rankings",
       "chartType": "ranking",
@@ -10380,6 +11337,39 @@
       "slug": "households-on-public-assistance-per-1000-prefecture-gap",
       "base": "households-on-public-assistance-per-1000-prefecture-gap-map",
       "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "housing-budget-share-kakei-prefecture-gap",
+      "base": "housing-budget-share-kakei-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "housing-budget-share-kakei-prefecture-gap",
+      "base": "housing-budget-share-kakei-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "housing-budget-share-kakei-prefecture-gap",
+      "base": "transport-communication-budget-share-kakei-prefecture-rankings",
+      "chartType": "ranking",
       "hasJson": true,
       "hasSource": true,
       "status": "both",
@@ -10842,6 +11832,28 @@
       "slug": "inbound-overnight-stay-concentration",
       "base": "national-timeseries",
       "chartType": "line",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "inbound-travel-consumption-by-destination-prefecture-gap",
+      "base": "inbound-travel-consumption-by-destination-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "inbound-travel-consumption-by-destination-prefecture-gap",
+      "base": "inbound-travel-consumption-by-destination-prefecture-gap-map",
+      "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
       "status": "both",
@@ -11796,6 +12808,28 @@
       "residualCard": null
     },
     {
+      "slug": "infant-deaths-prefecture-gap",
+      "base": "infant-deaths-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "infant-deaths-prefecture-gap",
+      "base": "infant-deaths-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "inflation-rate-prefecture-gap",
       "base": "cpi-total",
       "chartType": "unknown",
@@ -11887,6 +12921,28 @@
       "slug": "information-communication-coefficient-ranking",
       "base": "info-comm-coefficient-national-trend",
       "chartType": "line",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "information-private-establishments-prefecture-gap",
+      "base": "information-private-establishments-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "information-private-establishments-prefecture-gap",
+      "base": "information-private-establishments-prefecture-gap-map",
+      "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
       "status": "both",
@@ -12282,6 +13338,72 @@
     {
       "slug": "japanese-clothing-group-consumption-expenditure-prefecture",
       "base": "japanese-clothing-group-consumption-expenditure-prefecture-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "japanese-movers-in-prefecture-gap",
+      "base": "japanese-movers-in-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "japanese-movers-in-prefecture-gap",
+      "base": "japanese-movers-in-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "japanese-movers-out-prefecture-gap",
+      "base": "japanese-movers-out-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "japanese-movers-out-prefecture-gap",
+      "base": "japanese-movers-out-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "japanese-population-prefecture-gap",
+      "base": "japanese-population-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "japanese-population-prefecture-gap",
+      "base": "japanese-population-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -13195,6 +14317,50 @@
     {
       "slug": "landslide-warning-zone-count-prefecture-gap",
       "base": "landslide-warning-zone-count-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "large-scale-park-count-prefecture-gap",
+      "base": "large-scale-park-count-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "large-scale-park-count-prefecture-gap",
+      "base": "large-scale-park-count-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "laspeyres-index-prefecture-prefecture-gap",
+      "base": "laspeyres-index-prefecture-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "laspeyres-index-prefecture-prefecture-gap",
+      "base": "laspeyres-index-prefecture-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -14161,6 +15327,28 @@
       "residualCard": null
     },
     {
+      "slug": "manufacturing-employees-prefecture-gap",
+      "base": "manufacturing-employees-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "manufacturing-employees-prefecture-gap",
+      "base": "manufacturing-employees-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "manufacturing-establishments-prefecture-gap",
       "base": "manufacturing-establishments-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -14425,6 +15613,50 @@
       "residualCard": null
     },
     {
+      "slug": "marine-fishery-aquaculture-output-value-prefecture-gap",
+      "base": "marine-fishery-aquaculture-output-value-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "marine-fishery-aquaculture-output-value-prefecture-gap",
+      "base": "marine-fishery-aquaculture-output-value-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "marine-fishery-catch-prefecture-gap",
+      "base": "marine-fishery-catch-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "marine-fishery-catch-prefecture-gap",
+      "base": "marine-fishery-catch-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "marriage-divorce-okinawa",
       "base": "marriage-rate",
       "chartType": "unknown",
@@ -14480,9 +15712,53 @@
       "residualCard": "CHART-LINEAGE-RESIDUAL-01"
     },
     {
+      "slug": "marriages-prefecture-gap",
+      "base": "marriages-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "marriages-prefecture-gap",
+      "base": "marriages-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "mayonnaise-consumption-expenditure",
       "base": "mayonnaise-consumption-expenditure-prefecture-rankings",
       "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "meal-avg-time-male-prefecture-gap",
+      "base": "meal-avg-time-male-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "meal-avg-time-male-prefecture-gap",
+      "base": "meal-avg-time-male-prefecture-gap-map",
+      "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
       "status": "both",
@@ -14667,9 +15943,53 @@
       "residualCard": null
     },
     {
+      "slug": "microwave-ownership-multi-person-households-prefecture-gap",
+      "base": "microwave-ownership-multi-person-households-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "microwave-ownership-multi-person-households-prefecture-gap",
+      "base": "microwave-ownership-multi-person-households-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "middle-school-height-east-west-puzzle",
       "base": "height-ranking",
       "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "midwife-annual-income-prefecture-gap",
+      "base": "midwife-annual-income-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "midwife-annual-income-prefecture-gap",
+      "base": "midwife-annual-income-prefecture-gap-map",
+      "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
       "status": "both",
@@ -15063,6 +16383,50 @@
       "residualCard": null
     },
     {
+      "slug": "moped-count-prefecture-gap",
+      "base": "moped-count-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "moped-count-prefecture-gap",
+      "base": "moped-count-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "mothers-age-at-first-birth-prefecture-gap",
+      "base": "mothers-age-at-first-birth-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "mothers-age-at-first-birth-prefecture-gap",
+      "base": "mothers-age-at-first-birth-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "movie-theater-expenditure-ranking",
       "base": "movie-theater-ranking",
       "chartType": "ranking",
@@ -15076,6 +16440,50 @@
     {
       "slug": "movie-theater-expenditure-ranking",
       "base": "movie-theater-expenditure-ranking-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "municipal-general-administration-staff-prefecture-gap",
+      "base": "municipal-general-administration-staff-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "municipal-general-administration-staff-prefecture-gap",
+      "base": "municipal-general-administration-staff-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "municipal-resident-tax-prefecture-gap",
+      "base": "municipal-resident-tax-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "municipal-resident-tax-prefecture-gap",
+      "base": "municipal-resident-tax-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -15767,6 +17175,28 @@
       "residualCard": null
     },
     {
+      "slug": "new-owner-occupied-starts-prefecture-gap",
+      "base": "new-owner-occupied-starts-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "new-owner-occupied-starts-prefecture-gap",
+      "base": "new-owner-occupied-starts-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "new-rental-starts-prefecture-gap",
       "base": "new-rental-starts-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -16066,6 +17496,50 @@
     {
       "slug": "nursery-shortage-urban-prefecture",
       "base": "nursery-shortage-urban-prefecture-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "nursery-teacher-annual-income-prefecture-gap",
+      "base": "nursery-teacher-annual-income-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "nursery-teacher-annual-income-prefecture-gap",
+      "base": "nursery-teacher-annual-income-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "nursery-waiting-children-count-prefecture-gap",
+      "base": "nursery-waiting-children-count-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "nursery-waiting-children-count-prefecture-gap",
+      "base": "nursery-waiting-children-count-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -16396,6 +17870,50 @@
     {
       "slug": "onion-consumption-quantity-prefecture-gap",
       "base": "onion-consumption-quantity-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "orange-consumption-quantity-prefecture-gap",
+      "base": "orange-consumption-quantity-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "orange-consumption-quantity-prefecture-gap",
+      "base": "orange-consumption-quantity-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "ordinary-construction-expenses-prefecture-prefecture-gap",
+      "base": "ordinary-construction-expenses-prefecture-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "ordinary-construction-expenses-prefecture-prefecture-gap",
+      "base": "ordinary-construction-expenses-prefecture-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -16748,6 +18266,28 @@
     {
       "slug": "other-processed-meat-consumption-expenditure-prefecture-gap",
       "base": "other-processed-meat-consumption-expenditure-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "other-soy-products-consumption-expenditure-prefecture-gap",
+      "base": "other-soy-products-consumption-expenditure-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "other-soy-products-consumption-expenditure-prefecture-gap",
+      "base": "other-soy-products-consumption-expenditure-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -17208,6 +18748,28 @@
       "residualCard": null
     },
     {
+      "slug": "patent-application-count-prefecture-gap",
+      "base": "patent-application-count-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "patent-application-count-prefecture-gap",
+      "base": "patent-application-count-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "paved-road-total-length",
       "base": "paved-road-ranking",
       "chartType": "ranking",
@@ -17351,6 +18913,28 @@
       "residualCard": null
     },
     {
+      "slug": "pension-benefit-total-prefecture-gap",
+      "base": "pension-benefit-total-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "pension-benefit-total-prefecture-gap",
+      "base": "pension-benefit-total-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "per-capita-fixed-asset-tax-pref-municipal-prefecture-gap",
       "base": "per-capita-fixed-asset-tax-pref-municipal-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -17452,6 +19036,28 @@
     {
       "slug": "per-capita-prefectural-income-h27-prefecture-gap",
       "base": "per-capita-prefectural-income-h27-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "per-taxpayer-taxable-income-prefecture-gap",
+      "base": "per-taxpayer-taxable-income-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "per-taxpayer-taxable-income-prefecture-gap",
+      "base": "per-taxpayer-taxable-income-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -17648,6 +19254,28 @@
       "residualCard": null
     },
     {
+      "slug": "pharmaceutical-sales-count-prefecture-gap",
+      "base": "pharmaceutical-sales-count-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "pharmaceutical-sales-count-prefecture-gap",
+      "base": "pharmaceutical-sales-count-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "pharmacist-income-prefecture-gap",
       "base": "pharmacist-annual-income-prefecture-rankings",
       "chartType": "ranking",
@@ -17679,6 +19307,28 @@
       "restoreMethod": "ssot-restore-new",
       "autoRecoverable": false,
       "residualCard": "CHART-LINEAGE-RESIDUAL-01"
+    },
+    {
+      "slug": "physical-disability-certificates-issued-prefecture-gap",
+      "base": "physical-disability-certificates-issued-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "physical-disability-certificates-issued-prefecture-gap",
+      "base": "physical-disability-certificates-issued-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
     },
     {
       "slug": "physical-therapist-annual-income-prefecture-gap",
@@ -17793,6 +19443,50 @@
     {
       "slug": "pickled-plum-consumption-quantity-prefecture-gap",
       "base": "pickled-plum-consumption-quantity-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "pig-count-prefecture-gap",
+      "base": "pig-count-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "pig-count-prefecture-gap",
+      "base": "pig-count-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "pm25-compliant-general-station-count-prefecture-gap",
+      "base": "pm25-compliant-general-station-count-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "pm25-compliant-general-station-count-prefecture-gap",
+      "base": "pm25-compliant-general-station-count-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -17959,6 +19653,28 @@
       "slug": "population-decline-land-price-divergence",
       "base": "land-price-spatial-lineage",
       "chartType": "unknown",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "population-density-per-km2-inhabitable-area-prefecture-gap",
+      "base": "population-density-per-km2-inhabitable-area-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "population-density-per-km2-inhabitable-area-prefecture-gap",
+      "base": "population-density-per-km2-inhabitable-area-prefecture-gap-map",
+      "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
       "status": "both",
@@ -18223,6 +19939,28 @@
       "slug": "prefectural-income-gdp-ranking",
       "base": "gdp-per-capita-vs-income-scatter",
       "chartType": "scatter",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "prefecture-designated-cultural-property-count-prefecture-gap",
+      "base": "prefecture-designated-cultural-property-count-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "prefecture-designated-cultural-property-count-prefecture-gap",
+      "base": "prefecture-designated-cultural-property-count-prefecture-gap-map",
+      "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
       "status": "both",
@@ -18836,6 +20574,28 @@
       "residualCard": null
     },
     {
+      "slug": "railway-passengers-prefecture-gap",
+      "base": "railway-passengers-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "railway-passengers-prefecture-gap",
+      "base": "railway-passengers-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "railway-station-count-prefecture-gap",
       "base": "railway-station-count-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -18883,6 +20643,28 @@
       "slug": "railway-theme-overview",
       "base": "jr-passenger-transport-prefecture-rankings",
       "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "ramen-dining-consumption-expenditure-prefecture-gap",
+      "base": "ramen-dining-consumption-expenditure-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "ramen-dining-consumption-expenditure-prefecture-gap",
+      "base": "ramen-dining-consumption-expenditure-prefecture-gap-map",
+      "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
       "status": "both",
@@ -19320,6 +21102,28 @@
       "residualCard": null
     },
     {
+      "slug": "restaurant-count-per-1000-prefecture-gap",
+      "base": "restaurant-count-per-1000-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "restaurant-count-per-1000-prefecture-gap",
+      "base": "restaurant-count-per-1000-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "retail-establishments-by-prefecture",
       "base": "retail-establishments-prefecture-rankings",
       "chartType": "ranking",
@@ -19661,6 +21465,28 @@
       "residualCard": null
     },
     {
+      "slug": "road-tunnel-diagnosed-count-prefecture-gap",
+      "base": "road-tunnel-diagnosed-count-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "road-tunnel-diagnosed-count-prefecture-gap",
+      "base": "road-tunnel-diagnosed-count-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "roadside-station-count-prefecture-gap",
       "base": "roadside-station-count-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -19730,6 +21556,50 @@
       "slug": "roadside-station-prefecture-gap",
       "base": "roadside-station-density-ranking",
       "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "room-utilization-rate-prefecture-gap",
+      "base": "room-utilization-rate-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "room-utilization-rate-prefecture-gap",
+      "base": "room-utilization-rate-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "roundwood-sugi-production-volume-prefecture-gap",
+      "base": "roundwood-sugi-production-volume-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "roundwood-sugi-production-volume-prefecture-gap",
+      "base": "roundwood-sugi-production-volume-prefecture-gap-map",
+      "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
       "status": "both",
@@ -19892,6 +21762,28 @@
       "residualCard": null
     },
     {
+      "slug": "sales-amount-private-prefecture-gap",
+      "base": "sales-amount-private-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "sales-amount-private-prefecture-gap",
+      "base": "sales-amount-private-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "sashimi-platter-consumption-quantity-prefecture-gap",
       "base": "sashimi-platter-consumption-quantity-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -20026,6 +21918,28 @@
     {
       "slug": "savory-bread-consumption-expenditure-prefecture-gap",
       "base": "savory-bread-consumption-expenditure-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "sawmill-count-prefecture-gap",
+      "base": "sawmill-count-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "sawmill-count-prefecture-gap",
+      "base": "sawmill-count-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -20178,6 +22092,50 @@
       "residualCard": null
     },
     {
+      "slug": "secondary-industry-employees-per-prefecture-gap",
+      "base": "secondary-industry-employees-per-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "secondary-industry-employees-per-prefecture-gap",
+      "base": "secondary-industry-employees-per-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "security-guard-annual-income-prefecture-gap",
+      "base": "security-guard-annual-income-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "security-guard-annual-income-prefecture-gap",
+      "base": "security-guard-annual-income-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "self-financing-ratio-prefecture-gap",
       "base": "self-financing-ratio-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -20203,6 +22161,50 @@
       "slug": "semiconductor-electronics-regional-map",
       "base": "semiconductor-dependency-scatter",
       "chartType": "scatter",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "serious-crime-per-100k-prefecture-gap",
+      "base": "serious-crime-per-100k-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "serious-crime-per-100k-prefecture-gap",
+      "base": "serious-crime-per-100k-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "sewage-flush-toilet-population-prefecture-gap",
+      "base": "sewage-flush-toilet-population-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "sewage-flush-toilet-population-prefecture-gap",
+      "base": "sewage-flush-toilet-population-prefecture-gap-map",
+      "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
       "status": "both",
@@ -21190,6 +23192,28 @@
       "residualCard": null
     },
     {
+      "slug": "soy-products-group-consumption-expenditure-prefecture-gap",
+      "base": "soy-products-group-consumption-expenditure-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "soy-products-group-consumption-expenditure-prefecture-gap",
+      "base": "soy-products-group-consumption-expenditure-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "soy-sauce-consumption-expenditure-prefecture-gap",
       "base": "soy-sauce-consumption-expenditure-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -21203,6 +23227,50 @@
     {
       "slug": "soy-sauce-consumption-expenditure-prefecture-gap",
       "base": "soy-sauce-consumption-expenditure-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "specialized-school-count-prefecture-gap",
+      "base": "specialized-school-count-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "specialized-school-count-prefecture-gap",
+      "base": "specialized-school-count-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "specialized-school-students-prefecture-gap",
+      "base": "specialized-school-students-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "specialized-school-students-prefecture-gap",
+      "base": "specialized-school-students-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -21226,6 +23294,39 @@
       "slug": "specific-health-checkup-participation-rate-prefecture-gap",
       "base": "specific-health-checkup-participation-rate-prefecture-gap-map",
       "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "specific-health-checkup-participation-rate-vs-private-life",
+      "base": "specific-health-checkup-participation-rate-vs-private-life-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "specific-health-checkup-participation-rate-vs-private-life",
+      "base": "private-life-insurance-contract-amount-per-household-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "specific-health-checkup-participation-rate-vs-private-life",
+      "base": "specific-health-checkup-participation-rate--private-life-insurance-contract-amount-per-household-scatter",
+      "chartType": "scatter",
       "hasJson": true,
       "hasSource": true,
       "status": "both",
@@ -21259,6 +23360,28 @@
       "slug": "specific-health-checkup-participation-rate-vs-taxpayer",
       "base": "specific-health-checkup-participation-rate--taxpayer-ratio-per-pref-resident-scatter",
       "chartType": "scatter",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "specific-health-guidance-completion-rate-prefecture-gap",
+      "base": "specific-health-guidance-completion-rate-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "specific-health-guidance-completion-rate-prefecture-gap",
+      "base": "specific-health-guidance-completion-rate-prefecture-gap-map",
+      "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
       "status": "both",
@@ -21421,6 +23544,28 @@
       "residualCard": null
     },
     {
+      "slug": "sports-participation-rate-bowling-prefecture-gap",
+      "base": "sports-participation-rate-bowling-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "sports-participation-rate-bowling-prefecture-gap",
+      "base": "sports-participation-rate-bowling-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "sports-participation-rate-hiking-prefecture-gap",
       "base": "sports-participation-rate-hiking-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -21434,6 +23579,28 @@
     {
       "slug": "sports-participation-rate-hiking-prefecture-gap",
       "base": "sports-participation-rate-hiking-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "sports-participation-rate-jogging-prefecture-gap",
+      "base": "sports-participation-rate-jogging-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "sports-participation-rate-jogging-prefecture-gap",
+      "base": "sports-participation-rate-jogging-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -21500,6 +23667,28 @@
     {
       "slug": "sports-participation-rate-swimming-prefecture-gap",
       "base": "sports-participation-rate-swimming-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "sports-participation-rate-tennis-prefecture-gap",
+      "base": "sports-participation-rate-tennis-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "sports-participation-rate-tennis-prefecture-gap",
+      "base": "sports-participation-rate-tennis-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -21666,6 +23855,50 @@
       "slug": "students-per-teacher-class-size-gap",
       "base": "junior-high-students-per-teacher-prefecture-rankings",
       "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "study-participation-rate-arts-culture-prefecture-gap",
+      "base": "study-participation-rate-arts-culture-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "study-participation-rate-arts-culture-prefecture-gap",
+      "base": "study-participation-rate-arts-culture-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "subsidy-expenses-prefecture-prefecture-gap",
+      "base": "subsidy-expenses-prefecture-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "subsidy-expenses-prefecture-prefecture-gap",
+      "base": "subsidy-expenses-prefecture-prefecture-gap-map",
+      "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
       "status": "both",
@@ -22290,6 +24523,28 @@
       "residualCard": null
     },
     {
+      "slug": "tertiary-industry-establishment-ratio-census-prefecture-gap",
+      "base": "tertiary-industry-establishment-ratio-census-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "tertiary-industry-establishment-ratio-census-prefecture-gap",
+      "base": "tertiary-industry-establishment-ratio-census-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "textbook-expenditure-ranking",
       "base": "textbook-ranking",
       "chartType": "ranking",
@@ -22303,6 +24558,28 @@
     {
       "slug": "textbook-expenditure-ranking",
       "base": "textbook-expenditure-ranking-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "theft-offenses-recognized-prefecture-gap",
+      "base": "theft-offenses-recognized-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "theft-offenses-recognized-prefecture-gap",
+      "base": "theft-offenses-recognized-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -22576,6 +24853,39 @@
       "residualCard": null
     },
     {
+      "slug": "tokyo-migration-flow",
+      "base": "tokyo-migration-flow-migration-ranking",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "tokyo-migration-flow",
+      "base": "tokyo-migration-flow-migration-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "tokyo-migration-flow",
+      "base": "tokyo-migration-flow-migration-timeseries",
+      "chartType": "line",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "toothbrush-consumption-expenditure-prefecture-gap",
       "base": "toothbrush-consumption-expenditure-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -22611,6 +24921,28 @@
     {
       "slug": "toothpaste-consumption-expenditure-prefecture-gap",
       "base": "toothpaste-consumption-expenditure-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "total-population-prefecture-gap",
+      "base": "total-population-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "total-population-prefecture-gap",
+      "base": "total-population-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -23005,6 +25337,28 @@
       "residualCard": null
     },
     {
+      "slug": "treatment-rate-asthma-outpatient-prefecture-gap",
+      "base": "treatment-rate-asthma-outpatient-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "treatment-rate-asthma-outpatient-prefecture-gap",
+      "base": "treatment-rate-asthma-outpatient-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "treatment-rate-cerebrovascular-outpatient-prefecture-gap",
       "base": "treatment-rate-cerebrovascular-outpatient-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -23390,6 +25744,28 @@
       "residualCard": null
     },
     {
+      "slug": "turnover-rate-prefecture-gap",
+      "base": "turnover-rate-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "turnover-rate-prefecture-gap",
+      "base": "turnover-rate-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "tutoring-cost-university-advancement-gap",
       "base": "hs-tutoring-ranking",
       "chartType": "ranking",
@@ -23711,6 +26087,28 @@
     {
       "slug": "university-new-graduates-unemployment-rate-prefecture-gap",
       "base": "university-new-graduates-unemployment-rate-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "university-professor-annual-income-prefecture-gap",
+      "base": "university-professor-annual-income-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "university-professor-annual-income-prefecture-gap",
+      "base": "university-professor-annual-income-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -24237,6 +26635,28 @@
       "residualCard": null
     },
     {
+      "slug": "volunteer-activity-annual-participation-rate-prefecture-gap",
+      "base": "volunteer-activity-annual-participation-rate-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "volunteer-activity-annual-participation-rate-prefecture-gap",
+      "base": "volunteer-activity-annual-participation-rate-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "voter-turnout-house-single-prefecture-gap",
       "base": "voter-turnout-house-single-prefecture-gap-prefecture-rankings",
       "chartType": "ranking",
@@ -24250,6 +26670,28 @@
     {
       "slug": "voter-turnout-house-single-prefecture-gap",
       "base": "voter-turnout-house-single-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "voter-turnout-mayor-prefecture-gap",
+      "base": "voter-turnout-mayor-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "voter-turnout-mayor-prefecture-gap",
+      "base": "voter-turnout-mayor-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
@@ -24460,6 +26902,28 @@
       "slug": "waste-management-recycling-gap",
       "base": "waste-summary-findings",
       "chartType": "findings",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "waste-recycling-rate-prefecture-gap",
+      "base": "waste-recycling-rate-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "waste-recycling-rate-prefecture-gap",
+      "base": "waste-recycling-rate-prefecture-gap-map",
+      "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,
       "status": "both",
@@ -25106,6 +27570,28 @@
       "residualCard": null
     },
     {
+      "slug": "yakitori-consumption-expenditure-prefecture-gap",
+      "base": "yakitori-consumption-expenditure-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "yakitori-consumption-expenditure-prefecture-gap",
+      "base": "yakitori-consumption-expenditure-prefecture-gap-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
       "slug": "yamagata-food-culture",
       "base": "konnyaku-ranking",
       "chartType": "ranking",
@@ -25295,6 +27781,28 @@
     {
       "slug": "yokan-expenditure-ranking",
       "base": "yokan-expenditure-ranking-map",
+      "chartType": "tilemap",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "young-population-ratio-prefecture-gap",
+      "base": "young-population-ratio-prefecture-gap-prefecture-rankings",
+      "chartType": "ranking",
+      "hasJson": true,
+      "hasSource": true,
+      "status": "both",
+      "restoreMethod": "done",
+      "autoRecoverable": false,
+      "residualCard": null
+    },
+    {
+      "slug": "young-population-ratio-prefecture-gap",
+      "base": "young-population-ratio-prefecture-gap-map",
       "chartType": "tilemap",
       "hasJson": true,
       "hasSource": true,

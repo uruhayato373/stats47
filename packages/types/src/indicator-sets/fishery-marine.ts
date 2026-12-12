@@ -103,7 +103,7 @@ export const FISHERY_MARINE_SET: IndicatorSet = {
     {
       "rankingKey": "fishery-species-catch-sardine",
       "shortLabel": "イワシ類",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "fishery-species-catch-pollock",

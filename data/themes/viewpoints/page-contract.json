@@ -1,0 +1,33 @@
+{
+  "$comment": "テーマのページの契約 (読者がページで読む量の上限)。値は 2026-12-12 に作り直した少子高齢化 (見本・オーナー承認) から決めた。章と指標カードの数は validate-theme-catalog.ts が packages/data-configs/src/theme-catalog/page-contract.ts の checkThemePageContract で数え、高さは .claude/scripts/themes/measure-theme-weight.mjs が描画を測って判定する。今の超過は quality-warning-baseline.json の件数で止め、減る方向だけを許す。",
+  "version": 1,
+  "decidedAt": "2026-12-12",
+  "sample": {
+    "themeKey": "aging-society",
+    "note": "東京都の県のページ (main の高さ): 390px 幅 6,733px・1280px 幅 5,550px。作り直す前は 9,097px・7,786px。章 4・各章のカード 1 枚・図 1 枚まで・数値タイル 2〜3 個"
+  },
+  "limits": {
+    "sections": {
+      "max": 5,
+      "reason": "1 章 = 読者の問い 1 つ。問いが 6 つ以上あるテーマは章の帯が 1 画面に収まらず、読者が全体を見渡せない。分けるか、問いを絞る"
+    },
+    "groupsPerSection": {
+      "max": 2,
+      "reason": "1 つの問いに答える指標カードは 2 枚まで。3 枚以上は問いが 2 つ混ざっているので章を分ける"
+    },
+    "chartsPerSection": {
+      "max": 1,
+      "reason": "主役の図 (埋め込みの章を含む) は 1 章に 1 枚。2 枚目は同じ答えの繰り返しか、別の問いの図"
+    },
+    "tilesPerSection": {
+      "max": 4,
+      "reason": "数値タイル (表 view: table の行は数えない) は 1 章に 4 個まで。5 個以上は表にするか、ランキングのページへ回す"
+    },
+    "pageHeight": {
+      "maxPxNarrow": 8000,
+      "maxPxWide": 6500,
+      "narrowBelowWidth": 700,
+      "reason": "県のページの本文 (main) の高さ。見本は 390px 幅で 6,733〜7,203px・1280px 幅で 5,550〜5,960px (同じページでも図の描画で約 500px 揺れる) なので、見本の最大に約 1 割の余裕を足した。作り直す前の少子高齢化 (9,097px・7,786px) はどちらも超える。超える分は章か指標を絞る"
+    }
+  }
+}

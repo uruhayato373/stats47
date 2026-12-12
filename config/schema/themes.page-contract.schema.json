@@ -1,0 +1,55 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "テーマのページの契約 (章・指標カード・図・数値タイルの数とページの高さの上限)",
+  "description": "data/themes/viewpoints/page-contract.json の形状契約。数値を読むのは packages/data-configs/src/theme-catalog/page-contract.ts と .claude/scripts/themes/measure-theme-weight.mjs。",
+  "type": "object",
+  "required": ["version", "decidedAt", "sample", "limits"],
+  "additionalProperties": false,
+  "definitions": {
+    "countLimit": {
+      "type": "object",
+      "required": ["max", "reason"],
+      "additionalProperties": false,
+      "properties": {
+        "max": { "type": "integer", "minimum": 1 },
+        "reason": { "type": "string", "minLength": 1 }
+      }
+    }
+  },
+  "properties": {
+    "$comment": { "type": "string" },
+    "version": { "const": 1 },
+    "decidedAt": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "sample": {
+      "type": "object",
+      "required": ["themeKey", "note"],
+      "additionalProperties": false,
+      "properties": {
+        "themeKey": { "type": "string", "minLength": 1 },
+        "note": { "type": "string", "minLength": 1 }
+      }
+    },
+    "limits": {
+      "type": "object",
+      "required": ["sections", "groupsPerSection", "chartsPerSection", "tilesPerSection", "pageHeight"],
+      "additionalProperties": false,
+      "properties": {
+        "sections": { "$ref": "#/definitions/countLimit" },
+        "groupsPerSection": { "$ref": "#/definitions/countLimit" },
+        "chartsPerSection": { "$ref": "#/definitions/countLimit" },
+        "tilesPerSection": { "$ref": "#/definitions/countLimit" },
+        "pageHeight": {
+          "type": "object",
+          "required": ["maxPxNarrow", "maxPxWide", "narrowBelowWidth", "reason"],
+          "additionalProperties": false,
+          "properties": {
+            "maxPxNarrow": { "type": "integer", "minimum": 1 },
+            "maxPxWide": { "type": "integer", "minimum": 1 },
+            "narrowBelowWidth": { "type": "integer", "minimum": 1 },
+            "reason": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    }
+  }
+}

@@ -69,7 +69,7 @@
     {
       "rankingKey": "laundry-beauty-bath-industry-establishments",
       "shortLabel": "洗濯・理容・美容・浴場業の事業所数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "日本標準産業分類（平成25年[2013年]10月改定）中分類78「洗濯・理容・美容・浴場業」解説（総務省・政府統計の総合窓口e-Stat）",
         "sourceUrl": "https://www.e-stat.go.jp/classifications/terms/10/03/78",
@@ -86,7 +86,7 @@
     {
       "rankingKey": "laundry-beauty-bath-industry-employees",
       "shortLabel": "洗濯・理容・美容・浴場業の従業者数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "日本標準産業分類（平成25年[2013年]10月改定）中分類78「洗濯・理容・美容・浴場業」解説（総務省・政府統計の総合窓口e-Stat）",
         "sourceUrl": "https://www.e-stat.go.jp/classifications/terms/10/03/78",
@@ -120,7 +120,7 @@
     {
       "rankingKey": "laundry-beauty-bath-industry-net-value-added",
       "shortLabel": "洗濯・理容・美容・浴場業の企業純付加価値額",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "日本標準産業分類（平成25年10月改定）生活関連サービス業，娯楽業 中分類78「洗濯・理容・美容・浴場業」（総務省統計局・政府統計の総合窓口 e-Stat 分類基準）",
         "sourceUrl": "https://www.e-stat.go.jp/classifications/terms/10/03/78",
@@ -154,7 +154,7 @@
     {
       "rankingKey": "media-production-employees",
       "shortLabel": "映像・音声・文字情報制作業の従業者数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "日本標準産業分類（平成25年10月改定）情報通信業 中分類41「映像・音声・文字情報制作業」（総務省統計局・政府統計の総合窓口 e-Stat 分類基準）",
         "sourceUrl": "https://www.e-stat.go.jp/classifications/terms/10/03/41",
@@ -188,7 +188,7 @@
     {
       "rankingKey": "media-production-net-value-added",
       "shortLabel": "映像・音声・文字情報制作業の企業純付加価値額",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和3年経済センサス‐活動調査 用語の解説（大阪府 統計課、総務省・経済産業省公表資料に基づく解説）",
         "sourceUrl": "https://www.pref.osaka.lg.jp/o040090/toukei/e-census/r3_census_yougo_.html",
@@ -222,7 +222,7 @@
     {
       "rankingKey": "amusement-industry-employees",
       "shortLabel": "娯楽業の従業者数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "大阪府 令和3年経済センサス‐活動調査 用語の解説（大阪府統計課）",
         "sourceUrl": "https://www.pref.osaka.lg.jp/o040090/toukei/e-census/r3_census_yougo_.html",
@@ -254,7 +254,7 @@
     {
       "rankingKey": "amusement-industry-net-value-added",
       "shortLabel": "娯楽業の企業純付加価値額",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "大阪府 令和3年経済センサス‐活動調査 用語の解説（大阪府統計課）",
         "sourceUrl": "https://www.pref.osaka.lg.jp/o040090/toukei/e-census/r3_census_yougo_.html",
@@ -338,52 +338,15 @@
   "metricGroups": [
     {
       "key": "living-related-services-1",
-      "title": "一般公衆浴場数（人口10万人当たり）",
+      "title": "銭湯・理容美容室・クリーニング店の数（人口10万人当たり）",
       "rankingKeys": [
-        "public-bath-count-per-100k"
-      ],
-      "defaultCheckedKeys": [
-        "public-bath-count-per-100k"
-      ]
-    },
-    {
-      "key": "living-related-services-2",
-      "title": "理容・美容所数（人口10万人当たり）",
-      "rankingKeys": [
-        "barber-beauty-salon-count-per-100k"
-      ],
-      "defaultCheckedKeys": [
-        "barber-beauty-salon-count-per-100k"
-      ]
-    },
-    {
-      "key": "living-related-services-3",
-      "title": "クリーニング業数（人口10万人当たり）",
-      "rankingKeys": [
+        "public-bath-count-per-100k",
+        "barber-beauty-salon-count-per-100k",
         "cleaning-shop-count-per-100k"
       ],
       "defaultCheckedKeys": [
-        "cleaning-shop-count-per-100k"
-      ]
-    },
-    {
-      "key": "living-related-services-4",
-      "title": "洗濯・理容・美容・浴場業の事業所数",
-      "rankingKeys": [
-        "laundry-beauty-bath-industry-establishments"
-      ],
-      "defaultCheckedKeys": [
-        "laundry-beauty-bath-industry-establishments"
-      ]
-    },
-    {
-      "key": "living-related-services-5",
-      "title": "洗濯・理容・美容・浴場業の従業者数",
-      "rankingKeys": [
-        "laundry-beauty-bath-industry-employees"
-      ],
-      "defaultCheckedKeys": [
-        "laundry-beauty-bath-industry-employees"
+        "public-bath-count-per-100k",
+        "barber-beauty-salon-count-per-100k"
       ]
     },
     {
@@ -394,16 +357,6 @@
       ],
       "defaultCheckedKeys": [
         "laundry-beauty-bath-industry-revenue"
-      ]
-    },
-    {
-      "key": "living-related-services-7",
-      "title": "洗濯・理容・美容・浴場業の企業純付加価値額",
-      "rankingKeys": [
-        "laundry-beauty-bath-industry-net-value-added"
-      ],
-      "defaultCheckedKeys": [
-        "laundry-beauty-bath-industry-net-value-added"
       ]
     },
     {
@@ -420,83 +373,27 @@
     },
     {
       "key": "amusement-and-recreation-1",
-      "title": "娯楽業の事業所数",
+      "title": "娯楽業の事業所数と企業売上高",
       "rankingKeys": [
-        "amusement-industry-establishments"
-      ],
-      "defaultCheckedKeys": [
-        "amusement-industry-establishments"
-      ]
-    },
-    {
-      "key": "amusement-and-recreation-2",
-      "title": "娯楽業の従業者数",
-      "rankingKeys": [
-        "amusement-industry-employees"
-      ],
-      "defaultCheckedKeys": [
-        "amusement-industry-employees"
-      ]
-    },
-    {
-      "key": "amusement-and-recreation-3",
-      "title": "娯楽業の企業売上高",
-      "rankingKeys": [
+        "amusement-industry-establishments",
         "amusement-industry-revenue"
       ],
       "defaultCheckedKeys": [
-        "amusement-industry-revenue"
-      ]
-    },
-    {
-      "key": "amusement-and-recreation-4",
-      "title": "娯楽業の企業純付加価値額",
-      "rankingKeys": [
-        "amusement-industry-net-value-added"
+        "amusement-industry-establishments"
       ],
-      "defaultCheckedKeys": [
-        "amusement-industry-net-value-added"
-      ]
+      "view": "tiles"
     },
     {
       "key": "amusement-and-recreation-5",
-      "title": "映像・音声・文字情報制作業の事業所数",
+      "title": "映像・音声・文字情報制作業の事業所数と企業売上高",
       "rankingKeys": [
-        "media-production-establishments"
-      ],
-      "defaultCheckedKeys": [
-        "media-production-establishments"
-      ]
-    },
-    {
-      "key": "amusement-and-recreation-6",
-      "title": "映像・音声・文字情報制作業の従業者数",
-      "rankingKeys": [
-        "media-production-employees"
-      ],
-      "defaultCheckedKeys": [
-        "media-production-employees"
-      ]
-    },
-    {
-      "key": "amusement-and-recreation-7",
-      "title": "映像・音声・文字情報制作業の企業売上高",
-      "rankingKeys": [
+        "media-production-establishments",
         "media-production-revenue"
       ],
       "defaultCheckedKeys": [
-        "media-production-revenue"
-      ]
-    },
-    {
-      "key": "amusement-and-recreation-8",
-      "title": "映像・音声・文字情報制作業の企業純付加価値額",
-      "rankingKeys": [
-        "media-production-net-value-added"
+        "media-production-establishments"
       ],
-      "defaultCheckedKeys": [
-        "media-production-net-value-added"
-      ]
+      "view": "tiles"
     }
   ],
   "sections": [
@@ -506,12 +403,7 @@
       "concern": "身近な生活サービスの店が自分の県に十分あるのか、人口あたりで全国と比べたい。",
       "metricGroupKeys": [
         "living-related-services-1",
-        "living-related-services-2",
-        "living-related-services-3",
-        "living-related-services-4",
-        "living-related-services-5",
-        "living-related-services-6",
-        "living-related-services-7"
+        "living-related-services-6"
       ]
     },
     {
@@ -528,13 +420,7 @@
       "concern": "身近な娯楽を楽しむ人の割合と、娯楽業・映像制作業の事業所・雇用・売上の規模が気になる。",
       "metricGroupKeys": [
         "amusement-and-recreation-1",
-        "amusement-and-recreation-2",
-        "amusement-and-recreation-3",
-        "amusement-and-recreation-4",
-        "amusement-and-recreation-5",
-        "amusement-and-recreation-6",
-        "amusement-and-recreation-7",
-        "amusement-and-recreation-8"
+        "amusement-and-recreation-5"
       ]
     }
   ],

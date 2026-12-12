@@ -257,7 +257,7 @@
     {
       "rankingKey": "annual-emergency-dispatches-per-1000",
       "shortLabel": "救急出動件数（人口千人当たり）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和6年版 消防白書 第2章第5節1「救急業務の実施状況」（総務省消防庁）",
         "sourceUrl": "https://www.fdma.go.jp/publication/hakusho/r6/chapter2/section5/68130.html",
@@ -400,7 +400,7 @@
     {
       "rankingKey": "natural-disaster-missing-persons",
       "shortLabel": "自然災害による行方不明者数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和7年版 消防白書 附属資料1-5-2「令和6年1月1日から12月31日までの間に発生した自然災害等による都道府県別被害状況」（総務省消防庁）",
         "sourceUrl": "https://www.fdma.go.jp/publication/hakusho/r7/document/69468.html",
@@ -451,7 +451,7 @@
     {
       "rankingKey": "natural-disaster-half-destroyed-houses",
       "shortLabel": "自然災害による半壊住家棟数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和7年版 消防白書 附属資料「資料1-5-2 令和6年1月1日から12月31日までの間に発生した自然災害等による都道府県別被害状況」（総務省消防庁）",
         "sourceUrl": "https://www.fdma.go.jp/publication/hakusho/r7/document/69468.html",
@@ -468,7 +468,7 @@
     {
       "rankingKey": "natural-disaster-partially-damaged-houses",
       "shortLabel": "自然災害による一部破損住家棟数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和7年版 消防白書 附属資料「資料1-5-2 令和6年1月1日から12月31日までの間に発生した自然災害等による都道府県別被害状況」（総務省消防庁）",
         "sourceUrl": "https://www.fdma.go.jp/publication/hakusho/r7/document/69468.html",
@@ -502,7 +502,7 @@
     {
       "rankingKey": "fire-department-water-count-per-100-thousand-people",
       "shortLabel": "消防水利数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "消防水利の基準（昭和39年12月10日消防庁告示第7号）（総務省消防庁）",
         "sourceUrl": "https://www.fdma.go.jp/laws/kokuji/post27/",
@@ -519,7 +519,7 @@
     {
       "rankingKey": "fire-department-member-count-per-100-thousand-people",
       "shortLabel": "消防吏員数（人口10万人当たり）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和5年版 消防白書 第2章第1節「消防組織」（総務省消防庁）",
         "sourceUrl": "https://www.fdma.go.jp/publication/hakusho/r5/chapter2/section1/66820.html",
@@ -537,7 +537,7 @@
     {
       "rankingKey": "fire-department-pump-car-count-per-100-thousand-people",
       "shortLabel": "消防ポンプ自動車等現有数（人口10万人当たり）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "平成30年版 消防白書 第2章第1節2「消防防災施設等」（総務省消防庁）",
         "sourceUrl": "https://www.fdma.go.jp/publication/hakusho/h30/chapter2/section1/38289.html",
@@ -554,7 +554,7 @@
     {
       "rankingKey": "fire-department-emergency-car-count-per-100k",
       "shortLabel": "救急自動車数（人口10万人当たり）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和6年版 消防白書 第2章第5節2「救急業務の実施体制」（総務省消防庁）",
         "sourceUrl": "https://www.fdma.go.jp/publication/hakusho/r6/chapter2/section5/68132.html",
@@ -656,7 +656,7 @@
     {
       "rankingKey": "disaster-relief-expenses-prefecture",
       "shortLabel": "災害救助費",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・既存テーマ拡充",
         "surveyedAt": "2026-09-09",
@@ -666,7 +666,7 @@
     {
       "rankingKey": "consumer-consultation-accepted-cases",
       "shortLabel": "消費生活相談受付件数（年度）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "千葉県「令和6年度の消費生活相談の概要について」（千葉県環境生活部くらし安全推進課）",
         "sourceUrl": "https://www.pref.chiba.lg.jp/seikouan/press/2025/r6-soudangaiyou.html",
@@ -682,285 +682,7 @@
       }
     }
   ],
-  "charts": [
-    {
-      "componentKey": "crime-count-arrest-rate-trend",
-      "componentType": "mixed-chart",
-      "title": "刑法犯認知件数（人口千人当たり）と検挙率の推移",
-      "componentProps": {
-        "columnSeriesRefs": [
-          {
-            "metricKey": "penal-code-offenses-recognized-per-1000"
-          }
-        ],
-        "lineSeriesRefs": [
-          {
-            "metricKey": "criminal-arrest-rate"
-          }
-        ],
-        "columnLabels": [
-          "認知件数（人口千人当たり）"
-        ],
-        "lineLabels": [
-          "検挙率"
-        ],
-        "leftUnit": "件/千人",
-        "rightUnit": "%",
-        "columnColors": [
-          "count"
-        ],
-        "lineColors": [
-          "improve"
-        ]
-      },
-      "relatedRankingKeys": [
-        "penal-code-offenses-recognized-per-1000",
-        "criminal-arrest-rate"
-      ],
-      "sourceName": "犯罪統計",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "crime",
-      "sortOrder": 10,
-      "annotation": "刑法犯認知件数は人口千人当たり、検挙率は認知件数に対する検挙件数の割合です。"
-    },
-    {
-      "componentKey": "traffic-accident-deaths-trend",
-      "componentType": "line-chart",
-      "title": "交通事故 発生件数と負傷者数の推移",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "traffic-accident-count"
-          },
-          {
-            "metricKey": "traffic-accident-injuries"
-          }
-        ],
-        "labels": [
-          "事故発生件数",
-          "負傷者数"
-        ],
-        "seriesColors": [
-          "count",
-          "danger"
-        ]
-      },
-      "relatedRankingKeys": [
-        "traffic-accident-count",
-        "traffic-accident-injuries"
-      ],
-      "sourceName": "交通事故統計",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "crime",
-      "sortOrder": 20
-    },
-    {
-      "componentKey": "fire-emergency-trend",
-      "componentType": "line-chart",
-      "title": "救急出動件数（人口千人当たり）の推移",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "annual-emergency-dispatches-per-1000",
-            "label": "救急出動件数（人口千人当たり）",
-            "colorRole": "series-1"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "annual-emergency-dispatches-per-1000"
-      ],
-      "sourceName": "消防統計",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "dataSource": "ranking",
-      "sortOrder": 30,
-      "section": "fire-emergency"
-    },
-    {
-      "componentKey": "fire-emergency-trend-fire",
-      "componentType": "line-chart",
-      "title": "火災出火件数（人口10万人当たり）の比較",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "building-fire-count-per-100-thousand-people",
-            "label": "火災出火件数（人口10万人当たり）",
-            "colorRole": "series-1"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "building-fire-count-per-100-thousand-people"
-      ],
-      "sourceName": "消防統計",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "dataSource": "ranking",
-      "sortOrder": 40,
-      "annotation": "現在配信している2023年の人口10万人当たりの火災出火件数です。建物以外の火災も含みます。",
-      "section": "fire-emergency"
-    },
-    {
-      "componentKey": "safety-crime-types-donut",
-      "componentType": "donut-chart",
-      "title": "罪種別 刑法犯認知件数の内訳（2023年）",
-      "componentProps": {
-        "topN": 5,
-        "seriesRefs": [
-          {
-            "metricKey": "theft-offenses-recognized",
-            "label": "窃盗犯",
-            "colorRole": "population"
-          },
-          {
-            "metricKey": "violent-crime-per-100k",
-            "label": "粗暴犯",
-            "colorRole": "count"
-          },
-          {
-            "metricKey": "intellectual-crime-per-100k",
-            "label": "知能犯",
-            "colorRole": "special"
-          },
-          {
-            "metricKey": "theme-prostitution-crime-recognition-count",
-            "label": "風俗犯",
-            "colorRole": "series-6"
-          },
-          {
-            "metricKey": "serious-crime-per-100k",
-            "label": "凶悪犯",
-            "colorRole": "danger"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "criminal-recognition-count"
-      ],
-      "sourceName": "総務省統計局 社会・人口統計体系（警察庁 犯罪統計）",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "crime",
-      "sortOrder": 50
-    },
-    {
-      "componentKey": "safety-fire-casualties-donut",
-      "componentType": "donut-chart",
-      "title": "火災による死傷者の内訳（2023年）",
-      "componentProps": {
-        "topN": 2,
-        "seriesRefs": [
-          {
-            "metricKey": "theme-fire-injured-count",
-            "label": "火災負傷者",
-            "colorRole": "count"
-          },
-          {
-            "metricKey": "fire-deaths-per-100k",
-            "label": "火災死亡者",
-            "colorRole": "danger"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "fire-deaths-per-100k"
-      ],
-      "sourceName": "総務省統計局 社会・人口統計体系（消防庁 火災年報）",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "fire-emergency",
-      "sortOrder": 60
-    },
-    {
-      "componentKey": "safety-natural-disaster-impact-composition-1",
-      "componentType": "composition-chart",
-      "title": "自然災害による人的被害の内訳（構成比）",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "natural-disaster-deaths",
-            "label": "自然災害による死者数",
-            "colorRole": "series-1"
-          },
-          {
-            "metricKey": "natural-disaster-missing-persons",
-            "label": "自然災害による行方不明者数",
-            "colorRole": "series-2"
-          },
-          {
-            "metricKey": "natural-disaster-injured-persons",
-            "label": "自然災害による負傷者数",
-            "colorRole": "series-3"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "natural-disaster-deaths",
-        "natural-disaster-missing-persons",
-        "natural-disaster-injured-persons"
-      ],
-      "sourceName": "消防庁「消防白書」自然災害等の被害状況",
-      "sourceLink": "https://www.fdma.go.jp/publication/hakusho/r7/files/excel/siryo1-5-2.xlsx",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "natural-disaster-impact",
-      "sortOrder": 100
-    },
-    {
-      "componentKey": "safety-natural-disaster-impact-composition-2",
-      "componentType": "composition-chart",
-      "title": "自然災害による住家被害の内訳（構成比）",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "natural-disaster-destroyed-houses",
-            "label": "自然災害による全壊住家棟数",
-            "colorRole": "series-1"
-          },
-          {
-            "metricKey": "natural-disaster-half-destroyed-houses",
-            "label": "自然災害による半壊住家棟数",
-            "colorRole": "series-2"
-          },
-          {
-            "metricKey": "natural-disaster-partially-damaged-houses",
-            "label": "自然災害による一部破損住家棟数",
-            "colorRole": "series-3"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "natural-disaster-destroyed-houses",
-        "natural-disaster-half-destroyed-houses",
-        "natural-disaster-partially-damaged-houses"
-      ],
-      "sourceName": "消防庁「消防白書」自然災害等の被害状況",
-      "sourceLink": "https://www.fdma.go.jp/publication/hakusho/r7/files/excel/siryo1-5-2.xlsx",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "natural-disaster-impact",
-      "sortOrder": 101
-    }
-  ],
+  "charts": [],
   "evidenceTopics": [
     {
       "key": "recognized-crime-and-clearance",
@@ -974,9 +696,6 @@
       "relatedRankingKeys": [
         "penal-code-offenses-recognized-per-1000",
         "criminal-arrest-rate"
-      ],
-      "relatedChartKeys": [
-        "crime-count-arrest-rate-trend"
       ]
     },
     {
@@ -991,9 +710,6 @@
       "relatedRankingKeys": [
         "traffic-accident-count",
         "traffic-accident-injuries"
-      ],
-      "relatedChartKeys": [
-        "traffic-accident-deaths-trend"
       ]
     }
   ],
@@ -1018,14 +734,7 @@
       "concern": "自分の住む県で犯罪が多発していないか、警察官の数や検挙の体制が十分か不安だ。",
       "metricGroupKeys": [
         "crime-1",
-        "crime-2",
-        "crime-3",
-        "crime-4"
-      ],
-      "chartKeys": [
-        "crime-count-arrest-rate-trend",
-        "traffic-accident-deaths-trend",
-        "safety-crime-types-donut"
+        "crime-3"
       ]
     },
     {
@@ -1033,16 +742,7 @@
       "title": "火災で亡くなる人は多いか、救急や消防の態勢は十分か",
       "concern": "火事や急病のとき、被害が大きくならないか、救急車や消防車が速やかに来てくれるか不安だ。",
       "metricGroupKeys": [
-        "fire-emergency-1",
-        "fire-emergency-2",
-        "fire-emergency-4",
-        "fire-emergency-5",
-        "fire-emergency-6"
-      ],
-      "chartKeys": [
-        "fire-emergency-trend",
-        "fire-emergency-trend-fire",
-        "safety-fire-casualties-donut"
+        "fire-emergency-1"
       ]
     },
     {
@@ -1051,7 +751,6 @@
       "concern": "毎日の通勤・通学や高齢の家族が交通事故に遭わないか心配だ。",
       "metricGroupKeys": [
         "traffic-1",
-        "traffic-2",
         "traffic-3"
       ]
     },
@@ -1061,11 +760,7 @@
       "concern": "大地震や津波が起きたとき、高齢者など支援が要る人の避難計画や津波の避難先があるか知りたい。",
       "metricGroupKeys": [
         "evacuation-and-disaster-prevention-1",
-        "evacuation-and-disaster-prevention-2",
         "evacuation-and-disaster-prevention-3"
-      ],
-      "embeddedSectionKeys": [
-        "shelter-applicability"
       ]
     },
     {
@@ -1074,38 +769,20 @@
       "concern": "大規模な地震や風水害が起きたとき、人命や住まいへの被害と復旧の費用がどれくらいになるか心配だ。",
       "metricGroupKeys": [
         "natural-disaster-impact-1",
-        "natural-disaster-impact-2",
-        "natural-disaster-impact-9",
-        "natural-disaster-impact-10",
-        "natural-disaster-impact-5",
-        "natural-disaster-impact-6",
-        "natural-disaster-impact-7",
-        "natural-disaster-impact-8"
-      ],
-      "chartKeys": [
-        "safety-natural-disaster-impact-composition-1",
-        "safety-natural-disaster-impact-composition-2"
+        "natural-disaster-impact-2"
       ]
     }
   ],
   "metricGroups": [
     {
       "key": "crime-1",
-      "title": "刑法犯認知件数（人口千人当たり）",
+      "title": "刑法犯認知件数（人口千人当たり）と検挙率",
       "rankingKeys": [
-        "penal-code-offenses-recognized-per-1000"
-      ],
-      "defaultCheckedKeys": [
-        "penal-code-offenses-recognized-per-1000"
-      ]
-    },
-    {
-      "key": "crime-2",
-      "title": "検挙率",
-      "rankingKeys": [
+        "penal-code-offenses-recognized-per-1000",
         "criminal-arrest-rate"
       ],
       "defaultCheckedKeys": [
+        "penal-code-offenses-recognized-per-1000",
         "criminal-arrest-rate"
       ]
     },
@@ -1120,89 +797,28 @@
       ]
     },
     {
-      "key": "crime-4",
-      "title": "消費生活相談受付件数（年度）",
-      "rankingKeys": [
-        "consumer-consultation-accepted-cases"
-      ],
-      "defaultCheckedKeys": [
-        "consumer-consultation-accepted-cases"
-      ]
-    },
-    {
       "key": "fire-emergency-1",
-      "title": "火災出火件数（人口10万人当たり）",
+      "title": "火災の出火件数と死者（人口10万人当たり）",
       "rankingKeys": [
-        "building-fire-count-per-100-thousand-people"
-      ],
-      "defaultCheckedKeys": [
-        "building-fire-count-per-100-thousand-people"
-      ]
-    },
-    {
-      "key": "fire-emergency-2",
-      "title": "火災死者",
-      "rankingKeys": [
+        "building-fire-count-per-100-thousand-people",
         "fire-deaths-per-100k"
       ],
       "defaultCheckedKeys": [
+        "building-fire-count-per-100-thousand-people",
         "fire-deaths-per-100k"
-      ]
-    },
-    {
-      "key": "fire-emergency-4",
-      "title": "救急の出動件数と救急自動車数",
-      "rankingKeys": [
-        "annual-emergency-dispatches-per-1000",
-        "fire-department-emergency-car-count-per-100k"
-      ],
-      "defaultCheckedKeys": [
-        "annual-emergency-dispatches-per-1000",
-        "fire-department-emergency-car-count-per-100k"
-      ]
-    },
-    {
-      "key": "fire-emergency-5",
-      "title": "消防吏員数とポンプ自動車等の現有数",
-      "rankingKeys": [
-        "fire-department-member-count-per-100-thousand-people",
-        "fire-department-pump-car-count-per-100-thousand-people"
-      ],
-      "defaultCheckedKeys": [
-        "fire-department-member-count-per-100-thousand-people",
-        "fire-department-pump-car-count-per-100-thousand-people"
-      ]
-    },
-    {
-      "key": "fire-emergency-6",
-      "title": "消防水利数",
-      "rankingKeys": [
-        "fire-department-water-count-per-100-thousand-people"
-      ],
-      "defaultCheckedKeys": [
-        "fire-department-water-count-per-100-thousand-people"
       ]
     },
     {
       "key": "traffic-1",
-      "title": "交通事故死者数（人口10万人当たり）",
+      "title": "交通事故の死者・負傷者・発生件数（人口10万人当たり）",
       "rankingKeys": [
-        "traffic-accident-deaths-per-100k"
-      ],
-      "defaultCheckedKeys": [
-        "traffic-accident-deaths-per-100k"
-      ]
-    },
-    {
-      "key": "traffic-2",
-      "title": "人口10万人当たりの交通事故の負傷者数と発生件数",
-      "rankingKeys": [
+        "traffic-accident-deaths-per-100k",
         "traffic-accident-injuries-per-100k",
         "traffic-accident-count-per-population"
       ],
       "defaultCheckedKeys": [
-        "traffic-accident-injuries-per-100k",
-        "traffic-accident-count-per-population"
+        "traffic-accident-deaths-per-100k",
+        "traffic-accident-injuries-per-100k"
       ]
     },
     {
@@ -1217,23 +833,15 @@
     },
     {
       "key": "evacuation-and-disaster-prevention-1",
-      "title": "個別避難計画の作成率",
+      "title": "個別避難計画の作成率と作成された人数",
       "rankingKeys": [
-        "individual-evacuation-plan-coverage-rate"
-      ],
-      "defaultCheckedKeys": [
-        "individual-evacuation-plan-coverage-rate"
-      ]
-    },
-    {
-      "key": "evacuation-and-disaster-prevention-2",
-      "title": "個別避難計画が作成された人数",
-      "rankingKeys": [
+        "individual-evacuation-plan-coverage-rate",
         "individual-evacuation-plan-covered-persons"
       ],
       "defaultCheckedKeys": [
-        "individual-evacuation-plan-covered-persons"
-      ]
+        "individual-evacuation-plan-coverage-rate"
+      ],
+      "view": "tiles"
     },
     {
       "key": "evacuation-and-disaster-prevention-3",
@@ -1259,73 +867,16 @@
     },
     {
       "key": "natural-disaster-impact-2",
-      "title": "自然災害による死者数",
+      "title": "自然災害による死者・負傷者・全壊住家（2024年）",
       "rankingKeys": [
-        "natural-disaster-deaths"
-      ],
-      "defaultCheckedKeys": [
-        "natural-disaster-deaths"
-      ]
-    },
-    {
-      "key": "natural-disaster-impact-9",
-      "title": "自然災害による行方不明者数",
-      "rankingKeys": [
-        "natural-disaster-missing-persons"
-      ],
-      "defaultCheckedKeys": [
-        "natural-disaster-missing-persons"
-      ]
-    },
-    {
-      "key": "natural-disaster-impact-10",
-      "title": "自然災害による負傷者数",
-      "rankingKeys": [
-        "natural-disaster-injured-persons"
-      ],
-      "defaultCheckedKeys": [
-        "natural-disaster-injured-persons"
-      ]
-    },
-    {
-      "key": "natural-disaster-impact-5",
-      "title": "自然災害による全壊住家棟数",
-      "rankingKeys": [
+        "natural-disaster-deaths",
+        "natural-disaster-injured-persons",
         "natural-disaster-destroyed-houses"
       ],
       "defaultCheckedKeys": [
-        "natural-disaster-destroyed-houses"
-      ]
-    },
-    {
-      "key": "natural-disaster-impact-6",
-      "title": "自然災害による半壊住家棟数",
-      "rankingKeys": [
-        "natural-disaster-half-destroyed-houses"
+        "natural-disaster-deaths"
       ],
-      "defaultCheckedKeys": [
-        "natural-disaster-half-destroyed-houses"
-      ]
-    },
-    {
-      "key": "natural-disaster-impact-7",
-      "title": "自然災害による一部破損住家棟数",
-      "rankingKeys": [
-        "natural-disaster-partially-damaged-houses"
-      ],
-      "defaultCheckedKeys": [
-        "natural-disaster-partially-damaged-houses"
-      ]
-    },
-    {
-      "key": "natural-disaster-impact-8",
-      "title": "災害救助費",
-      "rankingKeys": [
-        "disaster-relief-expenses-prefecture"
-      ],
-      "defaultCheckedKeys": [
-        "disaster-relief-expenses-prefecture"
-      ]
+      "view": "tiles"
     }
   ]
 }

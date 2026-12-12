@@ -2,7 +2,7 @@
   "statsDataId": "0003445081",
   "statName": "国勢調査",
   "title": "世帯の種類・世帯人員・世帯の家族類型 世帯主の男女，世帯主の年齢（5歳階級），世帯主の配偶関係，世帯の家族類型別一般世帯数－全国，都道府県，21大都市，特別区，人口50万以上の市",
-  "updatedDate": "2026-09-29",
+  "updatedDate": "2026-12-10",
   "queries": [
     {
       "query": {
@@ -12,9 +12,8 @@
         "cdCat04": "3",
         "cdTab": "2020_16"
       },
-      "fetchedAt": "2026-10-07T01:53:35.435Z",
-      "years": { "2020": 47 },
-      "rawRows": 99
+      "fetchedAt": "2026-12-11T23:04:11.856Z",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
     },
     {
       "query": {
@@ -24,9 +23,8 @@
         "cdCat04": "3",
         "cdTab": "2020_16"
       },
-      "fetchedAt": "2026-10-07T01:53:35.434Z",
-      "years": { "2020": 47 },
-      "rawRows": 99
+      "fetchedAt": "2026-12-11T23:04:11.855Z",
+      "error": "R2 authentication unavailable (S3 or wrangler login required)"
     }
   ]
 }

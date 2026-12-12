@@ -86,7 +86,7 @@
     {
       "rankingKey": "regional-business-final-energy-consumption",
       "shortLabel": "業務他部門の最終エネルギー消費量",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・全体展開",
         "surveyedAt": "2026-09-09",
@@ -111,7 +111,7 @@
     {
       "rankingKey": "regional-household-car-final-energy-consumption",
       "shortLabel": "家庭乗用車の最終エネルギー消費量",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "都道府県別エネルギー消費統計 統計表ファイル一覧ページ（資源エネルギー庁・e-Stat）",
         "sourceUrl": "https://www.e-stat.go.jp/stat-search/files?toukei=00551006",
@@ -157,7 +157,7 @@
     {
       "rankingKey": "fit-transition-installed-capacity",
       "shortLabel": "旧制度から移行した設備の導入容量",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "再生可能エネルギー電子申請 事業計画認定情報 情報公表ページ（資源エネルギー庁）",
         "sourceUrl": "https://www.fit-portal.go.jp/publicinfosummary",
@@ -205,7 +205,7 @@
     {
       "rankingKey": "regional-business-co2-emissions-estimate",
       "shortLabel": "業務その他部門のCO₂推計",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "都道府県別・部門別CO2排出量の現況推計（2023年度版）（環境省 脱炭素地域づくり支援サイト）",
         "sourceUrl": "https://policies.env.go.jp/policy/roadmap/local_keikaku/kuiki/suikei.html",
@@ -372,37 +372,6 @@
       "sortOrder": 100
     },
     {
-      "componentKey": "regional-energy-renewable-energy-adoption-composition-3",
-      "componentType": "composition-chart",
-      "title": "新規認定設備と移行設備の導入容量内訳（構成比）",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "fit-fip-new-approved-installed-capacity",
-            "label": "制度開始後の新規認定分の導入容量",
-            "colorRole": "series-1"
-          },
-          {
-            "metricKey": "fit-transition-installed-capacity",
-            "label": "旧制度から移行した設備の導入容量",
-            "colorRole": "series-2"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "fit-fip-new-approved-installed-capacity",
-        "fit-transition-installed-capacity"
-      ],
-      "sourceName": "資源エネルギー庁 再エネ特措法情報公表（A表）",
-      "sourceLink": "https://www.fit-portal.go.jp/servlet/servlet.FileDownload?file=015hA000000lPEH",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "renewable-energy-adoption",
-      "sortOrder": 101
-    },
-    {
       "componentKey": "regional-energy-regional-co2-emissions-composition-2",
       "componentType": "composition-chart",
       "title": "部門別CO₂排出量の内訳（構成比）",
@@ -454,23 +423,15 @@
   ],
   "metricGroups": [
     {
-      "key": "energy-consumption-scale-1",
-      "title": "1人当たり最終エネルギー消費量",
-      "rankingKeys": [
-        "final-energy-consumption-per-capita"
-      ],
-      "defaultCheckedKeys": [
-        "final-energy-consumption-per-capita"
-      ]
-    },
-    {
       "key": "energy-consumption-scale-2",
-      "title": "最終エネルギー消費量",
+      "title": "最終エネルギー消費量（総量と1人当たり）",
       "rankingKeys": [
-        "final-energy-consumption"
+        "final-energy-consumption",
+        "final-energy-consumption-per-capita"
       ],
       "defaultCheckedKeys": [
-        "final-energy-consumption"
+        "final-energy-consumption",
+        "final-energy-consumption-per-capita"
       ]
     },
     {
@@ -487,143 +448,52 @@
     },
     {
       "key": "sector-energy-breakdown-1",
-      "title": "電気使用量(世帯あたり・県庁所在市)",
+      "title": "家庭の電気・ガソリンの使用量（県庁所在市・世帯あたり）",
       "rankingKeys": [
-        "electricity-consumption-quantity"
-      ],
-      "defaultCheckedKeys": [
-        "electricity-consumption-quantity"
-      ]
-    },
-    {
-      "key": "sector-energy-breakdown-2",
-      "title": "ガソリン消費量(世帯あたり・県庁所在市)",
-      "rankingKeys": [
+        "electricity-consumption-quantity",
         "gasoline-consumption-quantity"
       ],
       "defaultCheckedKeys": [
+        "electricity-consumption-quantity",
         "gasoline-consumption-quantity"
       ]
     },
     {
       "key": "sector-energy-breakdown-3",
-      "title": "産業部門の最終エネルギー消費量",
+      "title": "産業と家庭の最終エネルギー消費量（2023年）",
       "rankingKeys": [
-        "regional-industry-final-energy-consumption"
-      ],
-      "defaultCheckedKeys": [
-        "regional-industry-final-energy-consumption"
-      ]
-    },
-    {
-      "key": "sector-energy-breakdown-4",
-      "title": "業務他部門の最終エネルギー消費量",
-      "rankingKeys": [
-        "regional-business-final-energy-consumption"
-      ],
-      "defaultCheckedKeys": [
-        "regional-business-final-energy-consumption"
-      ]
-    },
-    {
-      "key": "sector-energy-breakdown-5",
-      "title": "家庭部門の最終エネルギー消費量",
-      "rankingKeys": [
+        "regional-industry-final-energy-consumption",
         "regional-household-final-energy-consumption"
       ],
       "defaultCheckedKeys": [
-        "regional-household-final-energy-consumption"
-      ]
-    },
-    {
-      "key": "sector-energy-breakdown-6",
-      "title": "家庭乗用車の最終エネルギー消費量",
-      "rankingKeys": [
-        "regional-household-car-final-energy-consumption"
+        "regional-industry-final-energy-consumption"
       ],
-      "defaultCheckedKeys": [
-        "regional-household-car-final-energy-consumption"
-      ]
+      "view": "tiles"
     },
     {
       "key": "sector-energy-breakdown-7",
-      "title": "地域のCO₂排出量推計・合計",
+      "title": "CO₂排出量の推計（2023年）",
       "rankingKeys": [
-        "regional-co2-emissions-estimate"
-      ],
-      "defaultCheckedKeys": [
-        "regional-co2-emissions-estimate"
-      ]
-    },
-    {
-      "key": "sector-energy-breakdown-8",
-      "title": "産業部門のCO₂推計",
-      "rankingKeys": [
-        "regional-industry-co2-emissions-estimate"
-      ],
-      "defaultCheckedKeys": [
-        "regional-industry-co2-emissions-estimate"
-      ]
-    },
-    {
-      "key": "sector-energy-breakdown-9",
-      "title": "業務その他部門のCO₂推計",
-      "rankingKeys": [
-        "regional-business-co2-emissions-estimate"
-      ],
-      "defaultCheckedKeys": [
-        "regional-business-co2-emissions-estimate"
-      ]
-    },
-    {
-      "key": "sector-energy-breakdown-10",
-      "title": "家庭部門のCO₂推計",
-      "rankingKeys": [
-        "regional-household-co2-emissions-estimate"
-      ],
-      "defaultCheckedKeys": [
-        "regional-household-co2-emissions-estimate"
-      ]
-    },
-    {
-      "key": "sector-energy-breakdown-11",
-      "title": "運輸部門のCO₂推計（航空を除く）",
-      "rankingKeys": [
+        "regional-co2-emissions-estimate",
+        "regional-industry-co2-emissions-estimate",
+        "regional-household-co2-emissions-estimate",
         "regional-transport-co2-emissions-estimate"
       ],
       "defaultCheckedKeys": [
-        "regional-transport-co2-emissions-estimate"
-      ]
-    },
-    {
-      "key": "renewable-energy-adoption-1",
-      "title": "太陽光発電機のある住宅率",
-      "rankingKeys": [
-        "solar-panel-housing-rate"
+        "regional-co2-emissions-estimate"
       ],
-      "defaultCheckedKeys": [
-        "solar-panel-housing-rate"
-      ]
+      "view": "tiles"
     },
     {
       "key": "renewable-energy-adoption-2",
-      "title": "FIT・FIP導入設備容量の合計",
+      "title": "再生可能エネルギーの導入容量と太陽光発電のある住宅",
       "rankingKeys": [
-        "fit-fip-installed-capacity"
-      ],
-      "defaultCheckedKeys": [
-        "fit-fip-installed-capacity"
-      ]
-    },
-    {
-      "key": "renewable-energy-adoption-3",
-      "title": "新規認定分と旧制度移行分の導入容量の内訳",
-      "rankingKeys": [
+        "fit-fip-installed-capacity",
         "fit-fip-new-approved-installed-capacity",
-        "fit-transition-installed-capacity"
+        "solar-panel-housing-rate"
       ],
       "defaultCheckedKeys": [
-        "fit-fip-new-approved-installed-capacity"
+        "fit-fip-installed-capacity"
       ],
       "view": "tiles"
     },
@@ -644,30 +514,30 @@
       "title": "自分の県はエネルギーや電気をどれくらい使っているか",
       "concern": "自分の県のエネルギーや電気の消費量が、人口を考えても多いのか少ないのかを知りたい。",
       "metricGroupKeys": [
-        "energy-consumption-scale-1",
         "energy-consumption-scale-2",
         "energy-consumption-scale-3"
       ]
     },
     {
       "key": "sector-energy-breakdown",
-      "title": "家庭や産業はエネルギーとCO₂をどれだけ使い、出しているか",
+      "title": "家庭や産業はエネルギーをどれだけ使っているか",
       "concern": "家庭の電気・ガソリンの使い方と、産業・業務・家庭・運輸のエネルギー消費やCO₂排出が、自分の県でどれくらいかを知りたい。",
       "metricGroupKeys": [
         "sector-energy-breakdown-1",
-        "sector-energy-breakdown-2",
-        "sector-energy-breakdown-3",
-        "sector-energy-breakdown-4",
-        "sector-energy-breakdown-5",
-        "sector-energy-breakdown-6",
-        "sector-energy-breakdown-7",
-        "sector-energy-breakdown-8",
-        "sector-energy-breakdown-9",
-        "sector-energy-breakdown-10",
-        "sector-energy-breakdown-11"
+        "sector-energy-breakdown-3"
       ],
       "chartKeys": [
-        "regional-energy-sector-energy-breakdown-composition-1",
+        "regional-energy-sector-energy-breakdown-composition-1"
+      ]
+    },
+    {
+      "key": "co2-emissions",
+      "title": "CO₂はどの部門からどれだけ出ているか",
+      "concern": "産業・業務・家庭・運輸のどこからCO₂が多く出ているかを知りたい。",
+      "metricGroupKeys": [
+        "sector-energy-breakdown-7"
+      ],
+      "chartKeys": [
         "regional-energy-regional-co2-emissions-composition-2"
       ]
     },
@@ -676,14 +546,10 @@
       "title": "再生可能エネルギーや太陽光発電は、どれだけ導入されているか",
       "concern": "住宅の太陽光や再エネの設備が自分の県でどれくらい導入されているかを知りたい。",
       "metricGroupKeys": [
-        "renewable-energy-adoption-1",
         "renewable-energy-adoption-2",
-        "renewable-energy-adoption-3",
         "renewable-energy-adoption-4"
       ],
-      "chartKeys": [
-        "regional-energy-renewable-energy-adoption-composition-3"
-      ]
+      "description": "FIT・FIPの導入容量は2026年、太陽光発電機のある住宅率は2023年の値です。"
     }
   ],
   "keywords": [

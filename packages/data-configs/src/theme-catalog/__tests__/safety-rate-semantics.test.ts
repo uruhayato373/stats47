@@ -77,14 +77,13 @@ describe('安全テーマの人口当たり指標', () => {
   });
 
   it('犯罪・救急・火災の図は分母を明示し、総数の図とは区別する', () => {
+    // 2026-12-12 にカードと同じ指標を描く推移の図を外し、分母はカードの題で示す。図を戻すなら分母を題に書く
+    const groupTitle = (key: string) => SAFETY_CATALOG.metricGroups?.find((group) => group.key === key)?.title;
+    expect(groupTitle('crime-1')).toContain('人口千人当たり');
+    expect(groupTitle('fire-emergency-1')).toContain('人口10万人当たり');
+    expect(groupTitle('traffic-1')).toContain('人口10万人当たり');
     const crime = SAFETY_CATALOG.charts.find(({ componentKey }) => componentKey === 'crime-count-arrest-rate-trend');
-    expect(crime?.componentProps).toMatchObject({ leftUnit: '件/千人', columnLabels: ['認知件数（人口千人当たり）'] });
-    expect(crime?.title).toContain('人口千人当たり');
-    expect(SAFETY_CATALOG.charts.find(({ componentKey }) => componentKey === 'fire-emergency-trend')?.title).toContain('人口千人当たり');
-    expect(SAFETY_CATALOG.charts.find(({ componentKey }) => componentKey === 'fire-emergency-trend-fire')?.title).toContain('人口10万人当たり');
-
-    const trafficTotals = SAFETY_CATALOG.charts.find(({ componentKey }) => componentKey === 'traffic-accident-deaths-trend');
-    expect(trafficTotals?.componentProps).toMatchObject({ seriesRefs: [{ metricKey: 'traffic-accident-count' }, { metricKey: 'traffic-accident-injuries' }] });
+    if (crime) expect(crime.title).toContain('人口千人当たり');
     const rateKeys = rates.map(([key]) => key);
     for (const chart of SAFETY_CATALOG.charts.filter(({ componentType }) => componentType === 'donut-chart')) {
       for (const key of rateKeys) expect(JSON.stringify(chart.componentProps)).not.toContain(key);

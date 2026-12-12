@@ -37,27 +37,30 @@ describe("SSDS denominator labels", () => {
 
   it("keeps absolute road length and area-normalized road length in separate comparison groups", () => {
     const catalog = THEME_CATALOGS.roads;
-    const absolute = catalog.metricGroups?.find((group) => group.rankingKeys.includes("road-total-length-with-expressway"));
+    // 2026-12-12 から実延長 (km) はカードに出さず全指標に置く。面積当たりのカードに実延長を混ぜないことを固定する
     const density = catalog.metricGroups?.find((group) => group.rankingKeys.includes("road-length-per-km2"));
-    expect(absolute).toBeDefined();
     expect(density).toBeDefined();
-    expect(absolute?.key).not.toBe(density?.key);
+    expect(density?.rankingKeys).not.toContain("road-total-length-with-expressway");
     expect(density?.title).toContain("総面積1km²");
   });
 
-  it("states the Japanese population denominator and the limited five-cause composition", () => {
+  it("does not show the five-cause composition without its denominator note", () => {
+    // 2026-12-12 にページの高さの上限のため主要5死因の円グラフを外した。戻すなら「日本人人口10万人」「5死因の合計を100%」の注記ごと戻す
     const chart = THEME_CATALOGS.healthcare.charts.find((entry) => entry.componentKey === "theme-health-death-causes-donut");
-    expect(chart?.annotation).toContain("日本人人口10万人");
-    expect(chart?.annotation).toContain("5死因の合計を100%");
+    if (chart) {
+      expect(chart.annotation).toContain("日本人人口10万人");
+      expect(chart.annotation).toContain("5死因の合計を100%");
+    }
     for (const section of THEME_CATALOGS.healthcare.sections ?? []) {
       expect(section.description ?? "").not.toContain("系列は実数です");
     }
   });
 
   it("distinguishes university entrants from all high-school graduates", () => {
-    const chart = THEME_CATALOGS["education-culture"].charts.find((entry) => entry.componentKey === "theme-edu-higher-education-trend");
-    expect(chart?.annotation).toContain("大学入学者が分母");
-    expect(chart?.annotation).toContain("高校卒業者全体の大学進学率ではありません");
+    // 2026-12-12 に推移の図を外し、注記は章の説明へ移した
+    const section = THEME_CATALOGS["education-culture"].sections?.find((entry) => entry.key === "higher-education");
+    expect(section?.description).toContain("大学入学者が分母");
+    expect(section?.description).toContain("高校卒業者全体の大学進学率ではありません");
   });
 
   it("identifies overnight totals as including foreign guests", () => {

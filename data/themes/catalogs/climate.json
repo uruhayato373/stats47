@@ -114,38 +114,7 @@
       }
     }
   ],
-  "charts": [
-    {
-      "componentKey": "theme-climate-temperature-extremes",
-      "componentType": "line-chart",
-      "title": "最高・最低気温の推移",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "maximum-temperature",
-            "label": "最高気温",
-            "colorRole": "series-1"
-          },
-          {
-            "metricKey": "lowest-temperature",
-            "label": "最低気温",
-            "colorRole": "series-2"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "maximum-temperature",
-        "lowest-temperature"
-      ],
-      "sourceName": "社会・人口統計体系",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "dataSource": "ranking",
-      "sortOrder": 10,
-      "annotation": "代表観測地点の値です。年平均気温とは統計の意味が異なります。",
-      "section": "temperature"
-    }
-  ],
+  "charts": [],
   "keywords": [
     "気候",
     "日照時間",
@@ -157,22 +126,23 @@
   ],
   "sections": [
     {
+      "key": "temperature",
+      "title": "気温",
+      "description": "年平均気温と最高・最低気温は別の尺度です。年平均の単年値と、最高・最低の収録期間を確認します。",
+      "metricGroupKeys": [
+        "temperature",
+        "climate-warming-and-heatstroke-2"
+      ]
+    },
+    {
       "key": "sunshine",
       "title": "日照",
       "description": "代表観測地点の日照時間と快晴日数です。県内全域の平均ではありません。",
       "metricGroupKeys": [
         "sunshine"
-      ]
-    },
-    {
-      "key": "temperature",
-      "title": "気温",
-      "description": "年平均気温と最高・最低気温は別の尺度です。年平均の単年値と、最高・最低の収録期間を確認します。",
-      "metricGroupKeys": [
-        "temperature"
       ],
-      "chartKeys": [
-        "theme-climate-temperature-extremes"
+      "embeddedSectionKeys": [
+        "sunshine-map"
       ]
     },
     {
@@ -183,91 +153,18 @@
         "rain-snow-1",
         "rain-snow-2"
       ]
-    },
-    {
-      "key": "snow-designation-population",
-      "title": "豪雪指定区域と人口",
-      "description": "2016年度の指定区域と2020年基準人口の250mメッシュを重ね、区域内人口・面積と境界格子の感度を確認します。",
-      "metricGroupKeys": [],
-      "embeddedSectionKeys": [
-        "snow-designation-population"
-      ]
-    },
-    {
-      "key": "sunshine-map",
-      "title": "県内の日照分布",
-      "description": "地図は県内の日照分布を示します。代表観測地点の統計とは解像度・対象期間が異なります。",
-      "metricGroupKeys": [],
-      "embeddedSectionKeys": [
-        "sunshine-map"
-      ]
-    },
-    {
-      "key": "climate-warming-and-heatstroke",
-      "title": "地球温暖化や猛暑による健康被害のリスクは高まっているか",
-      "concern": "近年夏の暑さが厳しく熱中症リスクや平均気温の上昇が気になります。",
-      "metricGroupKeys": [
-        "climate-warming-and-heatstroke-1",
-        "climate-warming-and-heatstroke-2"
-      ]
-    },
-    {
-      "key": "snowfall-and-accumulation",
-      "title": "降雪や積雪による冬の生活・災害リスクは地域によってどう違うか",
-      "concern": "豪雪地帯での除雪負担やドカ雪による交通遮断・雪害事故が懸念されます。",
-      "metricGroupKeys": [
-        "snowfall-and-accumulation-1"
-      ]
     }
   ],
   "metricGroups": [
     {
-      "key": "sunshine",
-      "title": "日照",
-      "rankingKeys": [
-        "annual-sunshine-duration"
-      ],
-      "defaultCheckedKeys": [
-        "annual-sunshine-duration"
-      ]
-    },
-    {
       "key": "temperature",
-      "title": "気温",
+      "title": "年平均気温と最高気温",
       "rankingKeys": [
-        "average-temperature"
-      ],
-      "defaultCheckedKeys": [
-        "average-temperature"
-      ]
-    },
-    {
-      "key": "rain-snow-1",
-      "title": "年間降水量",
-      "rankingKeys": [
-        "annual-precipitation"
-      ],
-      "defaultCheckedKeys": [
-        "annual-precipitation"
-      ]
-    },
-    {
-      "key": "rain-snow-2",
-      "title": "年間雪日数",
-      "rankingKeys": [
-        "annual-snow-days"
-      ],
-      "defaultCheckedKeys": [
-        "annual-snow-days"
-      ]
-    },
-    {
-      "key": "climate-warming-and-heatstroke-1",
-      "title": "最高気温",
-      "rankingKeys": [
+        "average-temperature",
         "maximum-temperature"
       ],
       "defaultCheckedKeys": [
+        "average-temperature",
         "maximum-temperature"
       ]
     },
@@ -282,12 +179,34 @@
       ]
     },
     {
-      "key": "snowfall-and-accumulation-1",
-      "title": "最深積雪",
+      "key": "sunshine",
+      "title": "日照",
       "rankingKeys": [
+        "annual-sunshine-duration"
+      ],
+      "defaultCheckedKeys": [
+        "annual-sunshine-duration"
+      ]
+    },
+    {
+      "key": "rain-snow-1",
+      "title": "年間降水量",
+      "rankingKeys": [
+        "annual-precipitation"
+      ],
+      "defaultCheckedKeys": [
+        "annual-precipitation"
+      ]
+    },
+    {
+      "key": "rain-snow-2",
+      "title": "雪の日数と最深積雪",
+      "rankingKeys": [
+        "annual-snow-days",
         "maximum-snow-depth"
       ],
       "defaultCheckedKeys": [
+        "annual-snow-days",
         "maximum-snow-depth"
       ]
     }

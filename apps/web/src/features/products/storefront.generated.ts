@@ -53,7 +53,7 @@ export const STOREFRONT_PRODUCTS = [
             "themeKey": "manufacturing",
             "sectionKey": "production",
             "title": "製造業",
-            "sectionTitle": "生産規模",
+            "sectionTitle": "どれだけ作り、1人当たりどれだけ出荷しているか",
             "href": "/themes/manufacturing#theme-section-production"
           }
         ],
@@ -82,7 +82,7 @@ export const STOREFRONT_PRODUCTS = [
             "themeKey": "manufacturing",
             "sectionKey": "production",
             "title": "製造業",
-            "sectionTitle": "生産規模",
+            "sectionTitle": "どれだけ作り、1人当たりどれだけ出荷しているか",
             "href": "/themes/manufacturing#theme-section-production"
           }
         ],
@@ -115,7 +115,7 @@ export const STOREFRONT_PRODUCTS = [
             "themeKey": "manufacturing",
             "sectionKey": "production",
             "title": "製造業",
-            "sectionTitle": "生産規模",
+            "sectionTitle": "どれだけ作り、1人当たりどれだけ出荷しているか",
             "href": "/themes/manufacturing#theme-section-production"
           }
         ],
@@ -202,7 +202,7 @@ export const STOREFRONT_PRODUCTS = [
             "themeKey": "population-dynamics",
             "sectionKey": "population-change",
             "title": "人口動態",
-            "sectionTitle": "人口は増えているか",
+            "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
             "href": "/themes/population-dynamics#theme-section-population-change"
           }
         ],
@@ -221,10 +221,10 @@ export const STOREFRONT_PRODUCTS = [
         "themeRefs": [
           {
             "themeKey": "aging-society",
-            "sectionKey": "birth-aging",
+            "sectionKey": "aging",
             "title": "少子高齢化",
-            "sectionTitle": "出生と高齢化の現在地",
-            "href": "/themes/aging-society#theme-section-birth-aging"
+            "sectionTitle": "高齢化はどこまで進んでいるか",
+            "href": "/themes/aging-society#theme-section-aging"
           }
         ],
         "figures": [
@@ -242,10 +242,10 @@ export const STOREFRONT_PRODUCTS = [
         "themeRefs": [
           {
             "themeKey": "living-housing",
-            "sectionKey": "household-structure-and-elderly",
+            "sectionKey": "households",
             "title": "暮らし・住まい",
-            "sectionTitle": "世帯の少人数化や高齢者の単身化は進んでいるか",
-            "href": "/themes/living-housing#theme-section-household-structure-and-elderly"
+            "sectionTitle": "どんな世帯が暮らしているか",
+            "href": "/themes/living-housing#theme-section-households"
           }
         ],
         "figures": [
@@ -680,10 +680,10 @@ export const STOREFRONT_PRODUCTS = [
         "themeRefs": [
           {
             "themeKey": "healthcare",
-            "sectionKey": "hospital-use",
+            "sectionKey": "supply",
             "title": "医療・健康",
-            "sectionTitle": "入院の供給と利用",
-            "href": "/themes/healthcare#theme-section-hospital-use"
+            "sectionTitle": "医療人材と施設",
+            "href": "/themes/healthcare#theme-section-supply"
           }
         ],
         "figures": [
@@ -822,10 +822,10 @@ export const STOREFRONT_PRODUCTS = [
         "themeRefs": [
           {
             "themeKey": "education-culture",
-            "sectionKey": "higher-education-and-advancement",
+            "sectionKey": "higher-education",
             "title": "教育・文化",
-            "sectionTitle": "地元での進学機会や大学の選択肢は十分にあるか",
-            "href": "/themes/education-culture#theme-section-higher-education-and-advancement"
+            "sectionTitle": "地元の大学へ進むか、県外へ出るか",
+            "href": "/themes/education-culture#theme-section-higher-education"
           }
         ],
         "figures": [
@@ -1144,7 +1144,7 @@ export const STOREFRONT_PRODUCTS = [
             "themeKey": "manufacturing",
             "sectionKey": "production",
             "title": "製造業",
-            "sectionTitle": "生産規模",
+            "sectionTitle": "どれだけ作り、1人当たりどれだけ出荷しているか",
             "href": "/themes/manufacturing#theme-section-production"
           }
         ],
@@ -1165,7 +1165,7 @@ export const STOREFRONT_PRODUCTS = [
             "themeKey": "manufacturing",
             "sectionKey": "sites-employment",
             "title": "製造業",
-            "sectionTitle": "拠点と雇用",
+            "sectionTitle": "工場と働く人はどれくらいいるか",
             "href": "/themes/manufacturing#theme-section-sites-employment"
           }
         ],
@@ -1343,7 +1343,7 @@ export const STOREFRONT_PRODUCTS = [
             "themeKey": "population-dynamics",
             "sectionKey": "population-change",
             "title": "人口動態",
-            "sectionTitle": "人口は増えているか",
+            "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
             "href": "/themes/population-dynamics#theme-section-population-change"
           }
         ],
@@ -1362,10 +1362,10 @@ export const STOREFRONT_PRODUCTS = [
         "themeRefs": [
           {
             "themeKey": "living-housing",
-            "sectionKey": "household-structure-and-elderly",
+            "sectionKey": "households",
             "title": "暮らし・住まい",
-            "sectionTitle": "世帯の少人数化や高齢者の単身化は進んでいるか",
-            "href": "/themes/living-housing#theme-section-household-structure-and-elderly"
+            "sectionTitle": "どんな世帯が暮らしているか",
+            "href": "/themes/living-housing#theme-section-households"
           }
         ],
         "figures": [
@@ -1444,7 +1444,7 @@ export const STOREFRONT_PRODUCTS = [
             "themeKey": "population-dynamics",
             "sectionKey": "population-change",
             "title": "人口動態",
-            "sectionTitle": "人口は増えているか",
+            "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
             "href": "/themes/population-dynamics#theme-section-population-change"
           }
         ],
@@ -1486,7 +1486,7 @@ export const STOREFRONT_PRODUCTS = [
             "themeKey": "manufacturing",
             "sectionKey": "production",
             "title": "製造業",
-            "sectionTitle": "生産規模",
+            "sectionTitle": "どれだけ作り、1人当たりどれだけ出荷しているか",
             "href": "/themes/manufacturing#theme-section-production"
           }
         ],

@@ -78,12 +78,12 @@ export const EDUCATION_CULTURE_SET: IndicatorSet = {
     {
       "rankingKey": "hobby-participation-rate-theater",
       "shortLabel": "演芸・演劇・舞踊鑑賞の行動者率（10歳以上）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "public-school-closures-cumulative",
       "shortLabel": "公立学校廃校発生数（2004〜2023年度累計）",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "high-school-advancement-rate",
@@ -98,12 +98,12 @@ export const EDUCATION_CULTURE_SET: IndicatorSet = {
     {
       "rankingKey": "elementary-school-education-cost-per-student",
       "shortLabel": "小学校教育費",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "study-participation-rate-business",
       "shortLabel": "商業実務・ビジネス関係の学習行動者率",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "library-books",
@@ -148,7 +148,7 @@ export const EDUCATION_CULTURE_SET: IndicatorSet = {
     {
       "rankingKey": "prefectural-cultural-property-protection-expenditure",
       "shortLabel": "県政府の文化財保護経費",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "buried-cultural-property-specialist-count",

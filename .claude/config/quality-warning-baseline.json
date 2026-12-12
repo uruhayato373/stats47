@@ -72,6 +72,38 @@
       "owner": "data-ingester",
       "reason": "inactive municipality migration source awaits official identifier",
       "expiresAt": "2026-12-31"
+    },
+    {
+      "source": "theme-catalog",
+      "code": "page-sections",
+      "count": 1,
+      "owner": "theme-designer",
+      "reason": "章が 6 個以上のテーマ。ページの契約 (data/themes/viewpoints/page-contract.json・2026-12-12 の少子高齢化の見本から決定) を超える分。GSC の表示回数の多い順にテーマを作り直して減らす (THEME-REDESIGN-FOLLOWUP-01)",
+      "expiresAt": "2027-03-31"
+    },
+    {
+      "source": "theme-catalog",
+      "code": "page-section-charts",
+      "count": 5,
+      "owner": "theme-designer",
+      "reason": "1 章に図 (埋め込みを含む) が 2 枚以上。ページの契約 (data/themes/viewpoints/page-contract.json・2026-12-12 の少子高齢化の見本から決定) を超える分。GSC の表示回数の多い順にテーマを作り直して減らす (THEME-REDESIGN-FOLLOWUP-01)",
+      "expiresAt": "2027-03-31"
+    },
+    {
+      "source": "theme-catalog",
+      "code": "page-section-groups",
+      "count": 5,
+      "owner": "theme-designer",
+      "reason": "1 章に指標カードが 3 枚以上。ページの契約 (data/themes/viewpoints/page-contract.json・2026-12-12 の少子高齢化の見本から決定) を超える分。GSC の表示回数の多い順にテーマを作り直して減らす (THEME-REDESIGN-FOLLOWUP-01)",
+      "expiresAt": "2027-03-31"
+    },
+    {
+      "source": "theme-catalog",
+      "code": "page-section-tiles",
+      "count": 4,
+      "owner": "theme-designer",
+      "reason": "1 章に数値タイルが 5 個以上。ページの契約 (data/themes/viewpoints/page-contract.json・2026-12-12 の少子高齢化の見本から決定) を超える分。GSC の表示回数の多い順にテーマを作り直して減らす (THEME-REDESIGN-FOLLOWUP-01)",
+      "expiresAt": "2027-03-31"
     }
   ]
 }

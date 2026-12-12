@@ -36,6 +36,7 @@ import {
   type MetricKpi,
   type MultiMetricGroup,
   resolveMetricValueDisplay,
+  resolveRankOrder,
   type SingleMetricGroup,
 } from './metric-kpi';
 import { MetricSwitcherPanel } from './MetricSwitcherPanel';
@@ -228,6 +229,7 @@ export function ThemeMetricsDashboard({
           ? typeof target?.value === 'number' ? target.value : null
           : nationalValue ?? null,
         rank: selectedPrefectureCode ? (target?.rank ?? null) : null,
+        rankOrder: selectedPrefectureCode ? resolveRankOrder(d.rankingValues) : null,
         total,
         precision: resolveValuePrecision(prefectureValues),
         ...source,
@@ -615,7 +617,7 @@ export function ThemeMetricsDashboard({
       key={chapter.key}
       id={`theme-section-${chapter.key}`}
       aria-label={chapter.title}
-      className="scroll-mt-24"
+      className="scroll-mt-32"
     >
       {/* 章の説明は見出しの下に文章で置かず、右端のアイコンから開く Sheet に入れる (2026-11-01 オーナー決定) */}
       {/* 問いの見出しと答えの文を 1 つのセルにまとめる (答えは本文の色。2026-11-03) */}

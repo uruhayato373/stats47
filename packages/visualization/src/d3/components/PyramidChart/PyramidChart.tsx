@@ -13,6 +13,8 @@ import { formatValueWithPrecision, resolveValuePrecision } from "@stats47/utils"
 
 import type { D3PyramidChartProps } from "../../types/d3";
 import { useD3Tooltip } from "../../hooks/useD3Tooltip";
+import { useReadableFontSize } from "../../hooks/useReadableFontSize";
+import { compactAxisFormat } from "../../constants";
 import {
   select,
   rollup,
@@ -22,11 +24,15 @@ import {
   scaleLinear,
   scaleBand,
   scaleOrdinal,
+  axisBottom,
 } from "d3";
 import {
   computeChartLayout,
   computeFontSize,
   computeMarginsByRatio,
+  leftMarginForTickLabels,
+  bottomMarginForTickLabels,
+  xTickLabelDy,
 } from "../../../shared/layout";
 import { fitSvgViewBox } from "../../utils/fit-svg-viewbox";
 
@@ -50,6 +56,7 @@ export function PyramidChart({
   const maleColor = "hsl(221, 83%, 53%)";
   const femaleColor = "hsl(340, 82%, 52%)";
   const svgRef = useRef<SVGSVGElement>(null);
+  const containerRef = useRef<HTMLDivElement>(null);
   const [isClient, setIsClient] = useState(false);
   const { showTooltip, updateTooltipPosition, hideTooltip } = useD3Tooltip();
   const maleTotal = chartData.reduce((total, item) => total + Math.abs(item.male), 0);
@@ -85,7 +92,8 @@ export function PyramidChart({
   });
 
   const { innerWidth, innerHeight, marginTop, marginLeft, marginRight, marginBottom } = layout;
-  const baseFontSize = computeFontSize(width, height, 0.033); // 10 / 300 = 0.033
+  // 縮小表示でも画面上で読める文字サイズ (viewBox 単位)
+  const baseFontSize = useReadableFontSize(containerRef, width, computeFontSize(width, height, 0.033));
 
   useEffect(() => {
     if (!isClient || !svgRef.current || !chartData || chartData.length === 0) {
@@ -192,14 +200,19 @@ export function PyramidChart({
     });
     const domain = resolveSymmetricDomain(allValues);
     if (!domain) return;
+    // 年齢の区分を左に、人数の目盛りを下に、男女と単位を上に出す (2026-12-12。旧: 軸もラベルも無く、どの段が何歳か読めなかった)
+    const ageNames = bias.map(([name]) => name);
+    const plotLeft = leftMarginForTickLabels(ageNames, baseFontSize, marginLeft);
+    const plotTop = Math.max(marginTop, Math.ceil(baseFontSize * 1.8));
+    const plotBottom = height - bottomMarginForTickLabels(baseFontSize, marginBottom);
     const x = scaleLinear()
       .domain(domain)
-      .rangeRound([marginLeft, width - marginRight]);
+      .rangeRound([plotLeft, width - marginRight]);
 
     // y軸のdomainは上から下の順序なので、年齢の高い方が上になるようにそのまま使用
     const y = scaleBand()
-      .domain(bias.map(([name]) => name))
-      .rangeRound([marginTop, height - marginBottom])
+      .domain(ageNames)
+      .rangeRound([plotTop, plotBottom])
       .padding(0.1);
 
     const color = scaleOrdinal()
@@ -248,7 +261,55 @@ export function PyramidChart({
         hideTooltip();
       });
 
-    // 軸・ラベルなし（男性=青、女性=ピンクの色で判別）
+    const textColor = "hsl(var(--muted-foreground))";
+    // 年齢の区分。段が文字より狭いときは、いちばん下 (若い区分) から等間隔に間引く
+    const labelStep = Math.max(1, Math.ceil((baseFontSize * 1.2) / y.step()));
+    svg
+      .append("g")
+      .attr("class", "age-labels")
+      .selectAll("text")
+      .data(ageNames.filter((_, i) => (ageNames.length - 1 - i) % labelStep === 0))
+      .join("text")
+      .attr("x", plotLeft - 6)
+      .attr("y", (name) => (y(name) ?? 0) + y.bandwidth() / 2)
+      .attr("text-anchor", "end")
+      .attr("dominant-baseline", "middle")
+      .attr("font-size", baseFontSize)
+      .attr("fill", textColor)
+      .text((name) => name);
+
+    // 人数の目盛り (左右とも絶対値)
+    svg
+      .append("g")
+      .attr("transform", `translate(0,${plotBottom})`)
+      .call(axisBottom(x).ticks(5).tickFormat((v) => compactAxisFormat(Math.abs(Number(v)))).tickSizeOuter(0))
+      .call((g) => g.select(".domain").attr("stroke", "hsl(var(--border))"))
+      .call((g) => g.selectAll(".tick line").attr("stroke", "hsl(var(--border))"))
+      .call((g) =>
+        g.selectAll(".tick text").attr("font-size", baseFontSize).attr("fill", textColor).attr("dy", xTickLabelDy(baseFontSize))
+      );
+
+    // 男女の見出しと単位
+    const headY = plotTop - baseFontSize * 0.6;
+    svg.append("text").attr("x", plotLeft).attr("y", headY).attr("font-size", baseFontSize).attr("fill", maleColor).text("男性");
+    svg
+      .append("text")
+      .attr("x", width - marginRight)
+      .attr("y", headY)
+      .attr("text-anchor", "end")
+      .attr("font-size", baseFontSize)
+      .attr("fill", femaleColor)
+      .text("女性");
+    svg
+      .append("text")
+      .attr("class", "axis-unit")
+      .attr("x", x(0))
+      .attr("y", headY)
+      .attr("text-anchor", "middle")
+      .attr("font-size", baseFontSize)
+      .attr("fill", textColor)
+      .text(`単位: ${unit}`);
+
     fitSvgViewBox(svgRef.current, width, height);
 
     // クリーンアップ関数
@@ -264,7 +325,7 @@ export function PyramidChart({
   }
 
   return (
-    <div className="w-full">
+    <div ref={containerRef} className="w-full">
       <svg
         ref={svgRef}
         className="w-full"

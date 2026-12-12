@@ -33,12 +33,12 @@ export const LOCAL_SERVICES_SET: IndicatorSet = {
     {
       "rankingKey": "laundry-beauty-bath-industry-establishments",
       "shortLabel": "洗濯・理容・美容・浴場業の事業所数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "laundry-beauty-bath-industry-employees",
       "shortLabel": "洗濯・理容・美容・浴場業の従業者数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "laundry-beauty-bath-industry-revenue",
@@ -48,7 +48,7 @@ export const LOCAL_SERVICES_SET: IndicatorSet = {
     {
       "rankingKey": "laundry-beauty-bath-industry-net-value-added",
       "shortLabel": "洗濯・理容・美容・浴場業の企業純付加価値額",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "media-production-establishments",
@@ -58,7 +58,7 @@ export const LOCAL_SERVICES_SET: IndicatorSet = {
     {
       "rankingKey": "media-production-employees",
       "shortLabel": "映像・音声・文字情報制作業の従業者数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "media-production-revenue",
@@ -68,7 +68,7 @@ export const LOCAL_SERVICES_SET: IndicatorSet = {
     {
       "rankingKey": "media-production-net-value-added",
       "shortLabel": "映像・音声・文字情報制作業の企業純付加価値額",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "amusement-industry-establishments",
@@ -78,7 +78,7 @@ export const LOCAL_SERVICES_SET: IndicatorSet = {
     {
       "rankingKey": "amusement-industry-employees",
       "shortLabel": "娯楽業の従業者数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "amusement-industry-revenue",
@@ -88,7 +88,7 @@ export const LOCAL_SERVICES_SET: IndicatorSet = {
     {
       "rankingKey": "amusement-industry-net-value-added",
       "shortLabel": "娯楽業の企業純付加価値額",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "beauty-salon-count",
