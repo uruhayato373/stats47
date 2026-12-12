@@ -84,7 +84,7 @@
     {
       "rankingKey": "roundwood-sugi-production-volume",
       "shortLabel": "すぎの素材生産量",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和6年度 森林・林業白書 第I部第2章第1節「林業の動向」（林野庁）",
         "sourceUrl": "https://www.rinya.maff.go.jp/j/kikaku/hakusyo/r6hakusyo_h/all/chap2_1_1.html",
@@ -99,7 +99,7 @@
     {
       "rankingKey": "roundwood-hinoki-production-volume",
       "shortLabel": "ひのきの素材生産量",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "政府統計の総合窓口 e-Stat「木材統計調査 確報 平成30年木材需給報告書」都道府県別、月別統計 表1-2-2「素材需給の動向 素材生産量 主要部門別、樹種別素材生産量」（農林水産省）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003415785",
@@ -245,81 +245,27 @@
   "metricGroups": [
     {
       "key": "timber-production-and-output-1",
-      "title": "林業産出額（2024年確報）",
+      "title": "林業の産出額と素材生産量（2024年）",
       "rankingKeys": [
-        "forestry-output-value"
-      ],
-      "defaultCheckedKeys": [
-        "forestry-output-value"
-      ]
-    },
-    {
-      "key": "timber-production-and-output-2",
-      "title": "素材生産量（2024年確報）",
-      "rankingKeys": [
+        "forestry-output-value",
+        "forestry-timber-output-value",
+        "forestry-mushroom-output-value",
         "roundwood-production-volume"
       ],
       "defaultCheckedKeys": [
-        "roundwood-production-volume"
-      ]
-    },
-    {
-      "key": "timber-production-and-output-3",
-      "title": "木材生産産出額（2024年確報）",
-      "rankingKeys": [
-        "forestry-timber-output-value"
+        "forestry-output-value"
       ],
-      "defaultCheckedKeys": [
-        "forestry-timber-output-value"
-      ]
-    },
-    {
-      "key": "timber-production-and-output-4",
-      "title": "栽培きのこ類産出額（2024年確報）",
-      "rankingKeys": [
-        "forestry-mushroom-output-value"
-      ],
-      "defaultCheckedKeys": [
-        "forestry-mushroom-output-value"
-      ]
-    },
-    {
-      "key": "timber-production-and-output-5",
-      "title": "すぎの素材生産量",
-      "rankingKeys": [
-        "roundwood-sugi-production-volume"
-      ],
-      "defaultCheckedKeys": [
-        "roundwood-sugi-production-volume"
-      ]
-    },
-    {
-      "key": "timber-production-and-output-6",
-      "title": "ひのきの素材生産量",
-      "rankingKeys": [
-        "roundwood-hinoki-production-volume"
-      ],
-      "defaultCheckedKeys": [
-        "roundwood-hinoki-production-volume"
-      ]
+      "view": "tiles"
     },
     {
       "key": "forest-resources-and-roads-1",
-      "title": "森林面積",
+      "title": "森林面積と林野面積割合",
       "rankingKeys": [
-        "woodland-area"
-      ],
-      "defaultCheckedKeys": [
-        "woodland-area"
-      ]
-    },
-    {
-      "key": "forest-resources-and-roads-2",
-      "title": "林野面積割合",
-      "rankingKeys": [
+        "woodland-area",
         "forest-area-ratio"
       ],
       "defaultCheckedKeys": [
+        "woodland-area",
         "forest-area-ratio"
       ]
     },
@@ -380,12 +326,7 @@
       "title": "林業が盛んな県はどこか(産出額・素材生産量)",
       "concern": "自分の県が林業でどのくらいの規模なのか、産出額や素材生産量の全国での位置を知りたい。",
       "metricGroupKeys": [
-        "timber-production-and-output-1",
-        "timber-production-and-output-2",
-        "timber-production-and-output-3",
-        "timber-production-and-output-4",
-        "timber-production-and-output-5",
-        "timber-production-and-output-6"
+        "timber-production-and-output-1"
       ]
     },
     {
@@ -394,7 +335,6 @@
       "concern": "県の森林面積や林野面積割合、林業を支える林道の整備状況を全国と比べたい。",
       "metricGroupKeys": [
         "forest-resources-and-roads-1",
-        "forest-resources-and-roads-2",
         "forest-resources-and-roads-3"
       ]
     },

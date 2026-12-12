@@ -1,7 +1,7 @@
 {
   "generatedFrom": "collectThemeDataDependenciesWithProvenance(THEME_CATALOGS)",
-  "totalMetricRefs": 187,
-  "distinctMetricRefs": 171,
+  "totalMetricRefs": 182,
+  "distinctMetricRefs": 168,
   "minTrendYears": 5,
   "trendCharts": [
     {
@@ -148,14 +148,6 @@
       "componentType": "line-chart",
       "expectedUnit": "円",
       "expectedConfigHash": "fbd88803d10997ec"
-    },
-    {
-      "metricKey": "actual-income-worker-households-per-month",
-      "themeKey": "real-income",
-      "componentKey": "theme-real-income-actual-vs-disposable",
-      "componentType": "line-chart",
-      "expectedUnit": "円",
-      "expectedConfigHash": "aa621ff7fb15cf9c"
     },
     {
       "metricKey": "amusement-park-consumption-expenditure",
@@ -412,22 +404,6 @@
       "componentType": "donut-chart",
       "expectedUnit": "人",
       "expectedConfigHash": "fbd70cea74a41f25"
-    },
-    {
-      "metricKey": "fit-fip-new-approved-installed-capacity",
-      "themeKey": "regional-energy",
-      "componentKey": "regional-energy-renewable-energy-adoption-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "kW",
-      "expectedConfigHash": "40c0277a5c1741d5"
-    },
-    {
-      "metricKey": "fit-transition-installed-capacity",
-      "themeKey": "regional-energy",
-      "componentKey": "regional-energy-renewable-energy-adoption-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "kW",
-      "expectedConfigHash": "40c0277a5c1741d5"
     },
     {
       "metricKey": "flounder-consumption-quantity",

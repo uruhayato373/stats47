@@ -98,23 +98,15 @@
     },
     {
       "key": "disability-prevalence-and-certificates-2",
-      "title": "精神及び行動の障害の受療率（外来・人口10万対）",
+      "title": "精神及び行動の障害の受療率（外来・入院、2023年）",
       "rankingKeys": [
-        "treatment-rate-mental-disorder-outpatient"
-      ],
-      "defaultCheckedKeys": [
-        "treatment-rate-mental-disorder-outpatient"
-      ]
-    },
-    {
-      "key": "disability-prevalence-and-certificates-3",
-      "title": "精神及び行動の障害の受療率（入院・人口10万対）",
-      "rankingKeys": [
+        "treatment-rate-mental-disorder-outpatient",
         "treatment-rate-mental-disorder-inpatient"
       ],
       "defaultCheckedKeys": [
-        "treatment-rate-mental-disorder-inpatient"
-      ]
+        "treatment-rate-mental-disorder-outpatient"
+      ],
+      "view": "tiles"
     },
     {
       "key": "disability-employment-and-work-1",
@@ -148,8 +140,7 @@
       "concern": "障害のある家族や自身の暮らす地域で、手帳の交付や精神科の受診がどれくらいの割合なのか知りたい。",
       "metricGroupKeys": [
         "disability-prevalence-and-certificates-1",
-        "disability-prevalence-and-certificates-2",
-        "disability-prevalence-and-certificates-3"
+        "disability-prevalence-and-certificates-2"
       ]
     },
     {

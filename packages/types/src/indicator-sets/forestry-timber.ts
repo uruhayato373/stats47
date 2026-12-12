@@ -38,12 +38,12 @@ export const FORESTRY_TIMBER_SET: IndicatorSet = {
     {
       "rankingKey": "roundwood-sugi-production-volume",
       "shortLabel": "すぎの素材生産量",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "roundwood-hinoki-production-volume",
       "shortLabel": "ひのきの素材生産量",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "sawmill-count",

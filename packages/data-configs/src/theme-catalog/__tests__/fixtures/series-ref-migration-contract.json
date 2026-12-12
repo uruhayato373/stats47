@@ -76,20 +76,6 @@
     ]
   },
   {
-    "themeKey": "real-income",
-    "componentKey": "theme-real-income-actual-vs-disposable",
-    "componentType": "line-chart",
-    "rawRequestKeys": [
-      "0000010112?cdCat01=L3110"
-    ],
-    "metricKeys": [
-      "actual-income-worker-households-per-month"
-    ],
-    "units": [
-      "円"
-    ]
-  },
-  {
     "themeKey": "safety",
     "componentKey": "crime-count-arrest-rate-trend",
     "componentType": "mixed-chart",

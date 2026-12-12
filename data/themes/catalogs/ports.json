@@ -192,9 +192,8 @@
       "title": "コンテナと貨物は、どの県の港でどれだけ扱われているか",
       "concern": "コンテナ取扱量や港湾の貨物量が多い県を知りたい読者が、規模を複数の尺度で確かめられるようにする。",
       "metricGroupKeys": [
-        "cargo-1",
         "cargo-2",
-        "cargo-4"
+        "cargo-1"
       ]
     },
     {
@@ -211,16 +210,6 @@
   ],
   "metricGroups": [
     {
-      "key": "cargo-1",
-      "title": "コンテナ個数",
-      "rankingKeys": [
-        "port-container-count"
-      ],
-      "defaultCheckedKeys": [
-        "port-container-count"
-      ]
-    },
-    {
       "key": "cargo-2",
       "title": "海上出入貨物量",
       "rankingKeys": [
@@ -231,12 +220,14 @@
       ]
     },
     {
-      "key": "cargo-4",
-      "title": "入港船舶隻数",
+      "key": "cargo-1",
+      "title": "コンテナ個数と入港船舶隻数",
       "rankingKeys": [
+        "port-container-count",
         "port-inbound-ships"
       ],
       "defaultCheckedKeys": [
+        "port-container-count",
         "port-inbound-ships"
       ]
     },

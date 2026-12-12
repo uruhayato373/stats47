@@ -38,7 +38,7 @@ export const REGIONAL_ENERGY_SET: IndicatorSet = {
     {
       "rankingKey": "regional-business-final-energy-consumption",
       "shortLabel": "業務他部門の最終エネルギー消費量",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "regional-household-final-energy-consumption",
@@ -48,7 +48,7 @@ export const REGIONAL_ENERGY_SET: IndicatorSet = {
     {
       "rankingKey": "regional-household-car-final-energy-consumption",
       "shortLabel": "家庭乗用車の最終エネルギー消費量",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "fit-fip-installed-capacity",
@@ -63,7 +63,7 @@ export const REGIONAL_ENERGY_SET: IndicatorSet = {
     {
       "rankingKey": "fit-transition-installed-capacity",
       "shortLabel": "旧制度から移行した設備の導入容量",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "regional-co2-emissions-estimate",
@@ -78,7 +78,7 @@ export const REGIONAL_ENERGY_SET: IndicatorSet = {
     {
       "rankingKey": "regional-business-co2-emissions-estimate",
       "shortLabel": "業務その他部門のCO₂推計",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "regional-household-co2-emissions-estimate",
