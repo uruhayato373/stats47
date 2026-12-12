@@ -37,11 +37,10 @@ describe("SSDS denominator labels", () => {
 
   it("keeps absolute road length and area-normalized road length in separate comparison groups", () => {
     const catalog = THEME_CATALOGS.roads;
-    const absolute = catalog.metricGroups?.find((group) => group.rankingKeys.includes("road-total-length-with-expressway"));
+    // 2026-12-12 から実延長 (km) はカードに出さず全指標に置く。面積当たりのカードに実延長を混ぜないことを固定する
     const density = catalog.metricGroups?.find((group) => group.rankingKeys.includes("road-length-per-km2"));
-    expect(absolute).toBeDefined();
     expect(density).toBeDefined();
-    expect(absolute?.key).not.toBe(density?.key);
+    expect(density?.rankingKeys).not.toContain("road-total-length-with-expressway");
     expect(density?.title).toContain("総面積1km²");
   });
 

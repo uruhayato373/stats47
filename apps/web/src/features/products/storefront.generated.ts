@@ -202,7 +202,7 @@ export const STOREFRONT_PRODUCTS = [
             "themeKey": "population-dynamics",
             "sectionKey": "population-change",
             "title": "人口動態",
-            "sectionTitle": "人口は増えているか",
+            "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
             "href": "/themes/population-dynamics#theme-section-population-change"
           }
         ],
@@ -1343,7 +1343,7 @@ export const STOREFRONT_PRODUCTS = [
             "themeKey": "population-dynamics",
             "sectionKey": "population-change",
             "title": "人口動態",
-            "sectionTitle": "人口は増えているか",
+            "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
             "href": "/themes/population-dynamics#theme-section-population-change"
           }
         ],
@@ -1444,7 +1444,7 @@ export const STOREFRONT_PRODUCTS = [
             "themeKey": "population-dynamics",
             "sectionKey": "population-change",
             "title": "人口動態",
-            "sectionTitle": "人口は増えているか",
+            "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
             "href": "/themes/population-dynamics#theme-section-population-change"
           }
         ],

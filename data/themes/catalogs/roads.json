@@ -8,7 +8,7 @@
     {
       "rankingKey": "road-total-length-with-expressway",
       "shortLabel": "道路実延長(高速含む)",
-      "role": "primary",
+      "role": "context",
       "selection": {
         "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「H711001_道路実延長（高速道路を含む）」（総務省統計局）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010108",
@@ -26,7 +26,7 @@
     {
       "rankingKey": "road-expressway-length",
       "shortLabel": "高速道路延長",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "社会・人口統計体系 都道府県データ 基礎データ「H7113_道路実延長（高速道路）」（総務省統計局）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010108",
@@ -259,101 +259,7 @@
       }
     }
   ],
-  "charts": [
-    {
-      "componentKey": "roads-length-trend",
-      "componentType": "line-chart",
-      "title": "道路実延長・高速道路延長の比較",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "road-total-length-with-expressway",
-            "label": "道路実延長(高速含む)",
-            "colorRole": "population"
-          },
-          {
-            "metricKey": "road-expressway-length",
-            "label": "高速道路延長",
-            "colorRole": "danger"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "road-total-length-with-expressway",
-        "road-expressway-length"
-      ],
-      "sourceName": "社会・人口統計体系",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "road-stock",
-      "sortOrder": 10
-    },
-    {
-      "componentKey": "roads-road-bridge-maintenance-composition-2",
-      "componentType": "composition-chart",
-      "title": "措置が必要な道路橋の内訳（構成比）",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "road-bridge-condition-iii-count",
-            "label": "道路橋の早期措置段階（Ⅲ）",
-            "colorRole": "series-1"
-          },
-          {
-            "metricKey": "road-bridge-condition-iv-count",
-            "label": "道路橋の緊急措置段階（Ⅳ）",
-            "colorRole": "series-2"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "road-bridge-condition-iii-count",
-        "road-bridge-condition-iv-count"
-      ],
-      "sourceName": "国土交通省「道路メンテナンス年報（令和7年度）」",
-      "sourceLink": "https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r07.html",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "road-bridge-maintenance",
-      "sortOrder": 100
-    },
-    {
-      "componentKey": "roads-road-tunnel-maintenance-composition-2",
-      "componentType": "composition-chart",
-      "title": "措置が必要なトンネルの内訳（構成比）",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "road-tunnel-condition-iii-count",
-            "label": "トンネルの早期措置段階（Ⅲ）",
-            "colorRole": "series-1"
-          },
-          {
-            "metricKey": "road-tunnel-condition-iv-count",
-            "label": "トンネルの緊急措置段階（Ⅳ）",
-            "colorRole": "series-2"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "road-tunnel-condition-iii-count",
-        "road-tunnel-condition-iv-count"
-      ],
-      "sourceName": "国土交通省「道路メンテナンス年報（令和7年度）」",
-      "sourceLink": "https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r07.html",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "road-tunnel-maintenance",
-      "sortOrder": 101
-    }
-  ],
+  "charts": [],
   "evidenceTopics": [
     {
       "key": "trunk-road-network-access",
@@ -371,9 +277,6 @@
       ],
       "relatedThemeKeys": [
         "local-economy"
-      ],
-      "relatedChartKeys": [
-        "roads-length-trend"
       ]
     },
     {
@@ -391,9 +294,6 @@
       ],
       "relatedThemeKeys": [
         "local-finance"
-      ],
-      "relatedChartKeys": [
-        "roads-length-trend"
       ]
     }
   ],
@@ -420,13 +320,7 @@
       "concern": "自分の県の道路は他県と比べて多いのか、整っているのかを知りたい。",
       "metricGroupKeys": [
         "road-stock-1",
-        "road-stock-2",
-        "road-stock-3",
-        "road-stock-4",
-        "road-stock-5"
-      ],
-      "chartKeys": [
-        "roads-length-trend"
+        "road-stock-3"
       ],
       "embeddedSectionKeys": [
         "highway"
@@ -437,29 +331,21 @@
       "title": "老朽化した道路橋の点検や修繕対策は追いついているか",
       "concern": "身近にある道路橋が老朽化し崩落や通行止めの危険がないか不安だ。",
       "metricGroupKeys": [
-        "road-bridge-maintenance-1",
-        "road-bridge-maintenance-2",
-        "road-bridge-maintenance-3"
-      ],
-      "chartKeys": [
-        "roads-road-bridge-maintenance-composition-2"
+        "road-bridge-maintenance-1"
       ],
       "embeddedSectionKeys": [
         "bridge-inspection-age"
-      ]
+      ],
+      "description": "早期措置段階（Ⅲ）は早めに直す必要がある橋、緊急措置段階（Ⅳ）はすぐに直す必要がある橋です。"
     },
     {
       "key": "road-tunnel-maintenance",
       "title": "トンネルの点検状況や危険な状態の施設はどのくらいあるか",
       "concern": "山間部などのトンネルの老朽化が進み安全に通行できるか心配だ。",
       "metricGroupKeys": [
-        "road-tunnel-maintenance-1",
-        "road-tunnel-maintenance-2",
-        "road-tunnel-maintenance-3"
+        "road-tunnel-maintenance-1"
       ],
-      "chartKeys": [
-        "roads-road-tunnel-maintenance-composition-2"
-      ]
+      "description": "早期措置段階（Ⅲ）は早めに直す必要があるトンネル、緊急措置段階（Ⅳ）はすぐに直す必要があるトンネルです。"
     },
     {
       "key": "condition-use",
@@ -474,115 +360,53 @@
   "metricGroups": [
     {
       "key": "road-stock-1",
-      "title": "道路実延長（総面積1km²当たり）",
+      "title": "道路の密度 (総面積1km²当たり)",
       "rankingKeys": [
-        "road-length-per-km2"
-      ],
-      "defaultCheckedKeys": [
-        "road-length-per-km2"
-      ]
-    },
-    {
-      "key": "road-stock-2",
-      "title": "主要道路実延長（総面積1km²当たり）",
-      "rankingKeys": [
+        "road-length-per-km2",
         "main-road-length-per-km2"
       ],
       "defaultCheckedKeys": [
+        "road-length-per-km2",
         "main-road-length-per-km2"
       ]
     },
     {
       "key": "road-stock-3",
-      "title": "主要道路舗装率",
+      "title": "舗装率",
       "rankingKeys": [
-        "main-road-paving-rate"
-      ],
-      "defaultCheckedKeys": [
-        "main-road-paving-rate"
-      ]
-    },
-    {
-      "key": "road-stock-4",
-      "title": "市町村道舗装率",
-      "rankingKeys": [
+        "main-road-paving-rate",
         "municipal-road-paving-rate"
       ],
       "defaultCheckedKeys": [
+        "main-road-paving-rate",
         "municipal-road-paving-rate"
-      ]
-    },
-    {
-      "key": "road-stock-5",
-      "title": "道路総延長と高速道路延長の推移",
-      "rankingKeys": [
-        "road-total-length-with-expressway",
-        "road-expressway-length"
-      ],
-      "defaultCheckedKeys": [
-        "road-total-length-with-expressway",
-        "road-expressway-length"
       ]
     },
     {
       "key": "road-bridge-maintenance-1",
-      "title": "道路橋の診断済総数",
+      "title": "道路橋の点検と措置が必要な橋 (2025年)",
       "rankingKeys": [
-        "road-bridge-diagnosed-count"
-      ],
-      "defaultCheckedKeys": [
-        "road-bridge-diagnosed-count"
-      ]
-    },
-    {
-      "key": "road-bridge-maintenance-2",
-      "title": "道路橋の早期措置段階（Ⅲ）",
-      "rankingKeys": [
-        "road-bridge-condition-iii-count"
-      ],
-      "defaultCheckedKeys": [
-        "road-bridge-condition-iii-count"
-      ]
-    },
-    {
-      "key": "road-bridge-maintenance-3",
-      "title": "道路橋の緊急措置段階（Ⅳ）",
-      "rankingKeys": [
+        "road-bridge-diagnosed-count",
+        "road-bridge-condition-iii-count",
         "road-bridge-condition-iv-count"
       ],
       "defaultCheckedKeys": [
-        "road-bridge-condition-iv-count"
-      ]
+        "road-bridge-diagnosed-count"
+      ],
+      "view": "tiles"
     },
     {
       "key": "road-tunnel-maintenance-1",
-      "title": "トンネルの診断済総数",
+      "title": "トンネルの点検と措置が必要なトンネル (2025年)",
       "rankingKeys": [
-        "road-tunnel-diagnosed-count"
-      ],
-      "defaultCheckedKeys": [
-        "road-tunnel-diagnosed-count"
-      ]
-    },
-    {
-      "key": "road-tunnel-maintenance-2",
-      "title": "トンネルの早期措置段階（Ⅲ）",
-      "rankingKeys": [
-        "road-tunnel-condition-iii-count"
-      ],
-      "defaultCheckedKeys": [
-        "road-tunnel-condition-iii-count"
-      ]
-    },
-    {
-      "key": "road-tunnel-maintenance-3",
-      "title": "トンネルの緊急措置段階（Ⅳ）",
-      "rankingKeys": [
+        "road-tunnel-diagnosed-count",
+        "road-tunnel-condition-iii-count",
         "road-tunnel-condition-iv-count"
       ],
       "defaultCheckedKeys": [
-        "road-tunnel-condition-iv-count"
-      ]
+        "road-tunnel-diagnosed-count"
+      ],
+      "view": "tiles"
     },
     {
       "key": "condition-use-1",

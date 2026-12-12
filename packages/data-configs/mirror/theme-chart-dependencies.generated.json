@@ -1,7 +1,7 @@
 {
   "generatedFrom": "collectThemeDataDependenciesWithProvenance(THEME_CATALOGS)",
-  "totalMetricRefs": 232,
-  "distinctMetricRefs": 216,
+  "totalMetricRefs": 214,
+  "distinctMetricRefs": 198,
   "minTrendYears": 5,
   "trendCharts": [
     {
@@ -270,78 +270,6 @@
       "expectedConfigHash": "70dd3b26b3d987bd"
     },
     {
-      "metricKey": "births",
-      "themeKey": "population-dynamics",
-      "componentKey": "birth-death-count-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "131aed39051698ea"
-    },
-    {
-      "metricKey": "births-first-child",
-      "themeKey": "population-dynamics",
-      "componentKey": "population-dynamics-birth-rate-and-maternity-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "9a994963862a408c"
-    },
-    {
-      "metricKey": "births-mother-age25to29",
-      "themeKey": "population-dynamics",
-      "componentKey": "population-dynamics-birth-rate-and-maternity-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "f4ac85fb248f4ea8"
-    },
-    {
-      "metricKey": "births-mother-age30to34",
-      "themeKey": "population-dynamics",
-      "componentKey": "population-dynamics-birth-rate-and-maternity-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "d986898413613e9f"
-    },
-    {
-      "metricKey": "births-mother-age35to39",
-      "themeKey": "population-dynamics",
-      "componentKey": "population-dynamics-birth-rate-and-maternity-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "5ddf4c9d426a47ea"
-    },
-    {
-      "metricKey": "births-mother-age40plus",
-      "themeKey": "population-dynamics",
-      "componentKey": "population-dynamics-birth-rate-and-maternity-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "75f5204fb42606ec"
-    },
-    {
-      "metricKey": "births-mother-under25",
-      "themeKey": "population-dynamics",
-      "componentKey": "population-dynamics-birth-rate-and-maternity-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "7ffd315b1c16b518"
-    },
-    {
-      "metricKey": "births-second-child",
-      "themeKey": "population-dynamics",
-      "componentKey": "population-dynamics-birth-rate-and-maternity-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "c7f348ea145e47e1"
-    },
-    {
-      "metricKey": "births-third-child-plus",
-      "themeKey": "population-dynamics",
-      "componentKey": "population-dynamics-birth-rate-and-maternity-composition-3",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "8b1003e58d4e53be"
-    },
-    {
       "metricKey": "black-tea-consumption-expenditure",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-tea-coffee",
@@ -532,14 +460,6 @@
       "componentType": "line-chart",
       "expectedUnit": "g",
       "expectedConfigHash": "2776129edabe2039"
-    },
-    {
-      "metricKey": "death-count",
-      "themeKey": "population-dynamics",
-      "componentKey": "birth-death-count-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "d8fb20bbf1b59cc0"
     },
     {
       "metricKey": "deaths-cerebrovascular-disease-per-100k",
@@ -998,22 +918,6 @@
       "expectedConfigHash": "1a75940808ceef9b"
     },
     {
-      "metricKey": "movers-in",
-      "themeKey": "population-dynamics",
-      "componentKey": "theme-pop-migration-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "1f31d4c42c85f67f"
-    },
-    {
-      "metricKey": "movers-out",
-      "themeKey": "population-dynamics",
-      "componentKey": "theme-pop-migration-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "eb9ce6c3641db260"
-    },
-    {
       "metricKey": "museum-like-facility-visitors",
       "themeKey": "education-culture",
       "componentKey": "education-culture-cultural-facilities-and-arts-composition-1",
@@ -1292,54 +1196,6 @@
       "componentType": "line-chart",
       "expectedUnit": "円",
       "expectedConfigHash": "ac80b8165fbb9ed1"
-    },
-    {
-      "metricKey": "road-bridge-condition-iii-count",
-      "themeKey": "roads",
-      "componentKey": "roads-road-bridge-maintenance-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "橋",
-      "expectedConfigHash": "695c945d74c9f96e"
-    },
-    {
-      "metricKey": "road-bridge-condition-iv-count",
-      "themeKey": "roads",
-      "componentKey": "roads-road-bridge-maintenance-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "橋",
-      "expectedConfigHash": "695c945d74c9f96e"
-    },
-    {
-      "metricKey": "road-expressway-length",
-      "themeKey": "roads",
-      "componentKey": "roads-length-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "km",
-      "expectedConfigHash": "f5688f1b3a990074"
-    },
-    {
-      "metricKey": "road-total-length-with-expressway",
-      "themeKey": "roads",
-      "componentKey": "roads-length-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "km",
-      "expectedConfigHash": "27f624a5d853d6ae"
-    },
-    {
-      "metricKey": "road-tunnel-condition-iii-count",
-      "themeKey": "roads",
-      "componentKey": "roads-road-tunnel-maintenance-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "本",
-      "expectedConfigHash": "7adfe276daccfb1d"
-    },
-    {
-      "metricKey": "road-tunnel-condition-iv-count",
-      "themeKey": "roads",
-      "componentKey": "roads-road-tunnel-maintenance-composition-2",
-      "componentType": "composition-chart",
-      "expectedUnit": "本",
-      "expectedConfigHash": "7adfe276daccfb1d"
     },
     {
       "metricKey": "sake-consumption-expenditure",

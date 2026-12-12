@@ -18,7 +18,7 @@ const THEME_SETS = THEME_INDICATOR_SETS;
 const EMBEDDED_SECTIONS: Record<string, string[]> = {
   safety: ['shelter-applicability'],
   // 居住地の移動は人口動態、通勤は就業地との関係なので雇用・人材移動へ分離する。
-  'population-dynamics': ['migration-flow', 'young-migration-link', 'migration-demographics', 'five-year-residence'],
+  'population-dynamics': ['migration-flow'],
   'labor-mobility': ['commute-flow'],
   roads: ['highway', 'bridge-inspection-age'],
   railway: ['station-passengers'],

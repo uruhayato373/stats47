@@ -93,12 +93,14 @@
   "metricGroups": [
     {
       "key": "facility-capacity-and-utilization-1",
-      "title": "保育所等数（0～5歳人口10万人当たり）",
+      "title": "保育所等と認定こども園の数 (0〜5歳人口10万人当たり)",
       "rankingKeys": [
-        "nursery-count-per-100k-0-5"
+        "nursery-count-per-100k-0-5",
+        "certified-childcare-center-count-per-100k-0-5"
       ],
       "defaultCheckedKeys": [
-        "nursery-count-per-100k-0-5"
+        "nursery-count-per-100k-0-5",
+        "certified-childcare-center-count-per-100k-0-5"
       ]
     },
     {
@@ -109,16 +111,6 @@
       ],
       "defaultCheckedKeys": [
         "nursery-utilization-rate"
-      ]
-    },
-    {
-      "key": "facility-capacity-and-utilization-3",
-      "title": "認定こども園数（0～5歳人口10万人当たり）",
-      "rankingKeys": [
-        "certified-childcare-center-count-per-100k-0-5"
-      ],
-      "defaultCheckedKeys": [
-        "certified-childcare-center-count-per-100k-0-5"
       ]
     },
     {
@@ -169,8 +161,7 @@
       "concern": "地域に保育所や認定こども園が十分にあり、定員に余裕があるか心配です。",
       "metricGroupKeys": [
         "facility-capacity-and-utilization-1",
-        "facility-capacity-and-utilization-2",
-        "facility-capacity-and-utilization-3"
+        "facility-capacity-and-utilization-2"
       ]
     },
     {

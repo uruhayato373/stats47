@@ -14,7 +14,10 @@ describe("roads evidence topics", () => {
 
     for (const topic of ROADS_CATALOG.evidenceTopics ?? []) {
       expect(topic.relatedRankingKeys?.length).toBeGreaterThan(0);
-      expect(topic.relatedChartKeys).toEqual(["roads-length-trend"]);
+      // 2026-12-12 に道路延長の推移の図を外した (カードと同じ事実の重複)。図の参照は任意で、あれば実在すること
+      for (const chartKey of topic.relatedChartKeys ?? []) {
+        expect(ROADS_CATALOG.charts.map((chart) => chart.componentKey)).toContain(chartKey);
+      }
       for (const sourceKey of topic.sourceKeys) {
         const source = EVIDENCE_SOURCE_CATALOG[sourceKey];
         expect(source.publisher).toBe("国土交通省");

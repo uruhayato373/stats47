@@ -60,27 +60,27 @@
       "waste-recycling",
       "water-services"
     ],
-    "charts": 78,
+    "charts": 68,
     "chartsByType": {
-      "line-chart": 45,
+      "line-chart": 42,
       "mixed-chart": 1,
-      "composition-chart": 18,
+      "composition-chart": 14,
       "donut-chart": 3,
       "cpi-profile": 1,
       "cpi-heatmap": 1,
       "kpi-card": 0,
-      "markdown-section": 8,
+      "markdown-section": 5,
       "pyramid-chart": 1
     },
-    "chartsWithRelatedRankingKeys": 70,
+    "chartsWithRelatedRankingKeys": 63,
     "chartsWithRawEstatParams": 0,
     "rawEstatRequests": 0,
     "rawColorPlaces": 0,
     "distinctColors": 0,
-    "totalMetricRefs": 232,
-    "distinctMetricKeys": 216,
-    "indicatorHubKeys": 178,
-    "authoredNoteKeys": 143,
+    "totalMetricRefs": 214,
+    "distinctMetricKeys": 198,
+    "indicatorHubKeys": 160,
+    "authoredNoteKeys": 130,
     "migrationContractRows": 13
   }
 }

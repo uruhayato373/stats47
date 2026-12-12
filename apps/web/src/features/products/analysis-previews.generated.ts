@@ -146,7 +146,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "population-dynamics",
             "sectionKey": "population-change",
             "title": "人口動態",
-            "sectionTitle": "人口は増えているか",
+            "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
             "href": "/themes/population-dynamics#theme-section-population-change"
           }
         ],
@@ -168,7 +168,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "population-dynamics",
             "sectionKey": "population-change",
             "title": "人口動態",
-            "sectionTitle": "人口は増えているか",
+            "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
             "href": "/themes/population-dynamics#theme-section-population-change"
           }
         ],
@@ -190,7 +190,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "population-dynamics",
             "sectionKey": "population-change",
             "title": "人口動態",
-            "sectionTitle": "人口は増えているか",
+            "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
             "href": "/themes/population-dynamics#theme-section-population-change"
           }
         ],
@@ -342,10 +342,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "population-dynamics",
-            "sectionKey": "natural-social-change",
+            "sectionKey": "population-change",
             "title": "人口動態",
-            "sectionTitle": "出生と死亡・転入と転出の内訳",
-            "href": "/themes/population-dynamics#theme-section-natural-social-change"
+            "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
+            "href": "/themes/population-dynamics#theme-section-population-change"
           }
         ],
         "figures": [
@@ -1678,7 +1678,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "population-dynamics",
             "sectionKey": "population-change",
             "title": "人口動態",
-            "sectionTitle": "人口は増えているか",
+            "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
             "href": "/themes/population-dynamics#theme-section-population-change"
           }
         ],
@@ -1785,7 +1785,7 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
             "themeKey": "population-dynamics",
             "sectionKey": "population-change",
             "title": "人口動態",
-            "sectionTitle": "人口は増えているか",
+            "sectionTitle": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
             "href": "/themes/population-dynamics#theme-section-population-change"
           }
         ],

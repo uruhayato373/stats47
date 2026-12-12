@@ -198,7 +198,7 @@
     {
       "rankingKey": "movers-out",
       "shortLabel": "外国人転出者数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "住民基本台帳人口移動報告 年報（実数）表11「年齢（５歳階級），男女別他市区町村からの転入者数，他市区町村への転出者数，転入超過数－全国，都道府県，市区町村（移動者，日本人移動者，外国人移動者）」（総務省統計局）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003419945",
@@ -294,7 +294,7 @@
     {
       "rankingKey": "births-mother-under25",
       "shortLabel": "母が25歳未満の出生数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "人口動態調査 人口動態統計 確定数 出生上巻「出生数，都道府県（特別区－指定都市再掲）・性・母の年齢（５歳階級）別」（厚生労働省）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003411631",
@@ -311,7 +311,7 @@
     {
       "rankingKey": "births-mother-age25to29",
       "shortLabel": "母が25〜29歳の出生数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・既存テーマ拡充",
         "surveyedAt": "2026-09-09",
@@ -321,7 +321,7 @@
     {
       "rankingKey": "births-mother-age30to34",
       "shortLabel": "母が30〜34歳の出生数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・既存テーマ拡充",
         "surveyedAt": "2026-09-09",
@@ -331,7 +331,7 @@
     {
       "rankingKey": "births-mother-age35to39",
       "shortLabel": "母が35〜39歳の出生数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・既存テーマ拡充",
         "surveyedAt": "2026-09-09",
@@ -341,7 +341,7 @@
     {
       "rankingKey": "births-mother-age40plus",
       "shortLabel": "母が40歳以上の出生数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・既存テーマ拡充",
         "surveyedAt": "2026-09-09",
@@ -351,7 +351,7 @@
     {
       "rankingKey": "births-first-child",
       "shortLabel": "第1子の出生数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "政府統計の総合窓口(e-Stat) 人口動態調査 人口動態統計 確定数 保管統計表「出生数，都道府県（特別区－指定都市再掲）・出生順位・性別」統計表(厚生労働省)",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003411918",
@@ -366,7 +366,7 @@
     {
       "rankingKey": "births-second-child",
       "shortLabel": "第2子の出生数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "政府統計の総合窓口(e-Stat) 人口動態調査 人口動態統計 確定数 保管統計表「出生数，都道府県（特別区－指定都市再掲）・出生順位・性別」統計表(厚生労働省)",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003411918",
@@ -381,7 +381,7 @@
     {
       "rankingKey": "births-third-child-plus",
       "shortLabel": "第3子以降の出生数",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "人口動態調査 人口動態統計 確定数 保管統計表（報告書非掲載表）「出生10 出生数，都道府県（特別区－指定都市再掲）・出生順位・性別」（厚生労働省）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003411918",
@@ -396,7 +396,7 @@
     {
       "rankingKey": "five-year-residence-same-address",
       "shortLabel": "5年前と同じ住所に住む5歳以上人口",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和2年国勢調査 移動人口の男女・年齢等集計「男女，年齢（5歳階級），5年前の常住地・現住地別人口－全国，都道府県，市区町村」（総務省統計局）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003447398",
@@ -411,7 +411,7 @@
     {
       "rankingKey": "five-year-residence-other-prefecture",
       "shortLabel": "5年前は他県に住んでいた5歳以上人口",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和2年国勢調査 移動人口の男女・年齢等集計「男女，年齢（5歳階級），5年前の常住地・現住地別人口－全国，都道府県，市区町村」（総務省統計局）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003447398",
@@ -462,52 +462,15 @@
   "metricGroups": [
     {
       "key": "population-change-1",
-      "title": "人口増減率",
+      "title": "人口の増減と総人口",
       "rankingKeys": [
-        "population-growth-rate"
-      ],
-      "defaultCheckedKeys": [
-        "population-growth-rate"
-      ]
-    },
-    {
-      "key": "population-change-2",
-      "title": "総人口",
-      "rankingKeys": [
+        "population-growth-rate",
+        "natural-increase-rate",
         "total-population"
       ],
       "defaultCheckedKeys": [
-        "total-population"
-      ]
-    },
-    {
-      "key": "natural-social-change",
-      "title": "出生と死亡・転入と転出の内訳",
-      "rankingKeys": [
+        "population-growth-rate",
         "natural-increase-rate"
-      ],
-      "defaultCheckedKeys": [
-        "natural-increase-rate"
-      ]
-    },
-    {
-      "key": "population-trend-and-future-1",
-      "title": "2020～2050年の人口増減率（推計）",
-      "rankingKeys": [
-        "future-population-change-rate-2050"
-      ],
-      "defaultCheckedKeys": [
-        "future-population-change-rate-2050"
-      ]
-    },
-    {
-      "key": "population-trend-and-future-2",
-      "title": "将来推計人口",
-      "rankingKeys": [
-        "future-population"
-      ],
-      "defaultCheckedKeys": [
-        "future-population"
       ]
     },
     {
@@ -523,29 +486,15 @@
       ]
     },
     {
-      "key": "birth-rate-and-maternity-2",
-      "title": "母の年齢階級別出生数の内訳",
+      "key": "youth-migration-and-education-2",
+      "title": "若い世代の県間転入超過数",
       "rankingKeys": [
-        "births-mother-under25",
-        "births-mother-age25to29",
-        "births-mother-age30to34",
-        "births-mother-age35to39",
-        "births-mother-age40plus"
+        "interprefecture-net-migration-age15to24",
+        "interprefecture-net-migration-age25to34"
       ],
       "defaultCheckedKeys": [
-        "births-mother-under25"
-      ]
-    },
-    {
-      "key": "birth-rate-and-maternity-3",
-      "title": "出生順位別の出生数内訳",
-      "rankingKeys": [
-        "births-first-child",
-        "births-second-child",
-        "births-third-child-plus"
-      ],
-      "defaultCheckedKeys": [
-        "births-first-child"
+        "interprefecture-net-migration-age15to24",
+        "interprefecture-net-migration-age25to34"
       ]
     },
     {
@@ -561,245 +510,19 @@
       ]
     },
     {
-      "key": "youth-migration-and-education-2",
-      "title": "15〜24歳の県間転入超過数",
+      "key": "population-trend-and-future-1",
+      "title": "2050年の推計人口",
       "rankingKeys": [
-        "interprefecture-net-migration-age15to24"
+        "future-population-change-rate-2050",
+        "future-population"
       ],
       "defaultCheckedKeys": [
-        "interprefecture-net-migration-age15to24"
-      ]
-    },
-    {
-      "key": "youth-migration-and-education-3",
-      "title": "25〜34歳の県間転入超過数",
-      "rankingKeys": [
-        "interprefecture-net-migration-age25to34"
+        "future-population-change-rate-2050"
       ],
-      "defaultCheckedKeys": [
-        "interprefecture-net-migration-age25to34"
-      ]
-    },
-    {
-      "key": "residence-and-foreign-population-1",
-      "title": "外国人転入者数と転出者数の推移",
-      "rankingKeys": [
-        "movers-in",
-        "movers-out"
-      ],
-      "defaultCheckedKeys": [
-        "movers-in",
-        "movers-out"
-      ]
-    },
-    {
-      "key": "residence-and-foreign-population-2",
-      "title": "5年前と同じ住所に住む5歳以上人口",
-      "rankingKeys": [
-        "five-year-residence-same-address"
-      ],
-      "defaultCheckedKeys": [
-        "five-year-residence-same-address"
-      ]
-    },
-    {
-      "key": "residence-and-foreign-population-3",
-      "title": "5年前は他県に住んでいた5歳以上人口",
-      "rankingKeys": [
-        "five-year-residence-other-prefecture"
-      ],
-      "defaultCheckedKeys": [
-        "five-year-residence-other-prefecture"
-      ]
+      "view": "tiles"
     }
   ],
-  "charts": [
-    {
-      "componentKey": "birth-death-count-trend",
-      "componentType": "line-chart",
-      "title": "自然増減：出生数と死亡数",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "births",
-            "label": "出生数",
-            "colorRole": "improve"
-          },
-          {
-            "metricKey": "death-count",
-            "label": "死亡数",
-            "colorRole": "neutral"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "births",
-        "death-count"
-      ],
-      "sourceName": "総務省 社会・人口統計体系（人口動態統計）",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "natural-social-change",
-      "sortOrder": 10,
-      "comparisonBasis": "同一都道府県内での出生数と死亡数の時系列推移（自然増減の内訳比較）",
-      "visualizationRationale": "出生・死亡は交差（デッドクロス）の有無が地域差の核心のため折れ線で推移を見せる。棒グラフでは交差点が読み取りにくい。"
-    },
-    {
-      "componentKey": "theme-pop-migration-trend",
-      "componentType": "line-chart",
-      "title": "外国人の人口移動：転入者数と転出者数",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "movers-in",
-            "label": "外国人転入者数",
-            "colorRole": "population"
-          },
-          {
-            "metricKey": "movers-out",
-            "label": "外国人転出者数",
-            "colorRole": "count"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "movers-in",
-        "movers-out"
-      ],
-      "sourceName": "総務省 社会・人口統計体系",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "natural-social-change",
-      "sortOrder": 20,
-      "comparisonBasis": "外国人転入者数と転出者数の時系列推移",
-      "visualizationRationale": "こちらも交差の有無が焦点のため、自然増減チャートと同じ折れ線形式に揃えテーマ内の視覚的一貫性を保つ。"
-    },
-    {
-      "componentKey": "population-dynamics-birth-rate-and-maternity-composition-2",
-      "componentType": "composition-chart",
-      "title": "母の年齢階級別出生数の内訳（構成比）",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "births-mother-under25",
-            "label": "母が25歳未満の出生数",
-            "colorRole": "series-1"
-          },
-          {
-            "metricKey": "births-mother-age25to29",
-            "label": "母が25〜29歳の出生数",
-            "colorRole": "series-2"
-          },
-          {
-            "metricKey": "births-mother-age30to34",
-            "label": "母が30〜34歳の出生数",
-            "colorRole": "series-3"
-          },
-          {
-            "metricKey": "births-mother-age35to39",
-            "label": "母が35〜39歳の出生数",
-            "colorRole": "series-4"
-          },
-          {
-            "metricKey": "births-mother-age40plus",
-            "label": "母が40歳以上の出生数",
-            "colorRole": "series-5"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "births-mother-under25",
-        "births-mother-age25to29",
-        "births-mother-age30to34",
-        "births-mother-age35to39",
-        "births-mother-age40plus"
-      ],
-      "sourceName": "人口動態統計",
-      "sourceLink": "https://www.e-stat.go.jp/dbview?sid=0003411631",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "birth-rate-and-maternity",
-      "sortOrder": 100
-    },
-    {
-      "componentKey": "population-dynamics-birth-rate-and-maternity-composition-3",
-      "componentType": "composition-chart",
-      "title": "出生順位別の出生数内訳（構成比）",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "births-first-child",
-            "label": "第1子の出生数",
-            "colorRole": "series-1"
-          },
-          {
-            "metricKey": "births-second-child",
-            "label": "第2子の出生数",
-            "colorRole": "series-2"
-          },
-          {
-            "metricKey": "births-third-child-plus",
-            "label": "第3子以降の出生数",
-            "colorRole": "series-3"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "births-first-child",
-        "births-second-child",
-        "births-third-child-plus"
-      ],
-      "sourceName": "人口動態統計",
-      "sourceLink": "https://www.e-stat.go.jp/dbview?sid=0003411918",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "birth-rate-and-maternity",
-      "sortOrder": 101
-    },
-    {
-      "componentKey": "md-population-dynamics-discussion",
-      "componentType": "markdown-section",
-      "title": "数値を比較するときの注意",
-      "componentProps": {
-        "markdown": "人口の規模と増減を分けて確かめます。各指標の対象年は同じとは限りません。\n\n出生・死亡と転入・転出を別々に確認します。出典・対象期間の違う数値を足し合わせて人口増減を再計算しないでください。転入・転出の系列は外国人移動者を対象とします。\n\n地域間の移動方向を確認します。移動の集計対象と基準年は図ごとに確認できます。"
-      },
-      "sourceName": "厚生労働白書 (令和7年版) / 男女共同参画白書 (令和7年版) / 国土交通白書 2025 / 少子化社会対策白書 (令和6年版) / 日本の将来推計人口 (令和5年推計) — 国立社会保障・人口問題研究所",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "reading",
-      "sortOrder": 30
-    },
-    {
-      "componentKey": "md-population-dynamics-faq",
-      "componentType": "markdown-section",
-      "title": "よくある質問",
-      "componentProps": {
-        "displayMode": "faq",
-        "markdown": "### Q1: 人口は増えているかを見るときの注意は？\n\n人口の規模と増減を分けて確かめます。各指標の対象年は同じとは限りません。\n\n### Q2: このテーマの数値を比較するときの注意は？\n\n年齢別の人口構造は少子高齢化テーマで詳しく確認できます。"
-      },
-      "sourceName": "厚生労働白書 (令和7年版) / 男女共同参画白書 (令和7年版) / 国土交通白書 2025 / 少子化社会対策白書 (令和6年版)",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "reading",
-      "sortOrder": 40
-    }
-  ],
+  "charts": [],
   "evidenceTopics": [
     {
       "key": "natural-population-change",
@@ -817,9 +540,6 @@
       ],
       "relatedThemeKeys": [
         "aging-society"
-      ],
-      "relatedChartKeys": [
-        "birth-death-count-trend"
       ]
     },
     {
@@ -855,93 +575,41 @@
   "sections": [
     {
       "key": "population-change",
-      "title": "人口は増えているか",
-      "description": "人口の規模と増減を分けて確かめます。各指標の対象年は同じとは限りません。",
+      "title": "人口は増えているか、生まれる人と亡くなる人はどちらが多いか",
+      "description": "人口の増減率と、出生と死亡の差による自然増減率を並べます。増減率は千人当たりの値（‰）です。",
       "metricGroupKeys": [
-        "population-change-1",
-        "population-change-2"
-      ]
-    },
-    {
-      "key": "natural-social-change",
-      "title": "出生と死亡・転入と転出の内訳",
-      "description": "出生・死亡と転入・転出を別々に確認します。出典・対象期間の違う数値を足し合わせて人口増減を再計算しないでください。転入・転出の系列は外国人移動者を対象とします。",
-      "metricGroupKeys": [
-        "natural-social-change"
-      ],
-      "chartKeys": [
-        "birth-death-count-trend",
-        "theme-pop-migration-trend"
-      ]
-    },
-    {
-      "key": "migration",
-      "title": "どこからどこへ移動するか",
-      "description": "地域間の移動方向を確認します。移動の集計対象と基準年は図ごとに確認できます。",
-      "metricGroupKeys": [],
-      "embeddedSectionKeys": [
-        "migration-flow"
-      ]
-    },
-    {
-      "key": "population-trend-and-future",
-      "title": "人口減少や将来の人口規模はどのように推移しているか",
-      "concern": "自分の住む地域で人口減少や自然減が進み将来の地域存続が危ぶまれないか心配だ。",
-      "metricGroupKeys": [
-        "population-trend-and-future-1",
-        "population-trend-and-future-2"
+        "population-change-1"
       ]
     },
     {
       "key": "birth-rate-and-maternity",
-      "title": "少子化の進行や出産年齢・出生数の状況はどうなっているか",
+      "title": "子どもは何人生まれ、出生率はどう変わったか",
       "concern": "地域で子どもが生まれる環境や少子化の現状がどう変化しているか知りたい。",
       "metricGroupKeys": [
-        "birth-rate-and-maternity-1",
-        "birth-rate-and-maternity-2",
-        "birth-rate-and-maternity-3"
-      ],
-      "chartKeys": [
-        "population-dynamics-birth-rate-and-maternity-composition-2",
-        "population-dynamics-birth-rate-and-maternity-composition-3"
+        "birth-rate-and-maternity-1"
       ]
     },
     {
-      "key": "youth-migration-and-education",
-      "title": "若者の進学や就職に伴う地域外への流出はどれくらいあるか",
-      "concern": "地域で育った若い世代が進学や就職のタイミングで県外へ流出していないか気になる。",
+      "key": "migration",
+      "title": "人はどこへ移り、若い世代は県外へ出ているか",
+      "description": "転入超過数は県へ入った人から出た人を引いた数で、マイナスは転出が多いことを表します。高校卒業者の進学率と県外就職率は卒業者の進路の割合です。",
       "metricGroupKeys": [
-        "youth-migration-and-education-1",
         "youth-migration-and-education-2",
-        "youth-migration-and-education-3"
+        "youth-migration-and-education-1"
       ],
       "embeddedSectionKeys": [
-        "young-migration-link"
-      ]
+        "migration-flow"
+      ],
+      "concern": "地域で育った若い世代が進学や就職のタイミングで県外へ流出していないか気になる。"
     },
     {
-      "key": "residence-and-foreign-population",
-      "title": "地域への定住状況や外国人住民の流出入はどのような傾向か",
-      "concern": "地域に長く住み続ける人が多いのか、外国人の流出入がどう影響しているか知りたい。",
+      "key": "population-trend-and-future",
+      "title": "2050年に人口はどれくらいになる見込みか",
+      "concern": "自分の住む地域で人口減少や自然減が進み将来の地域存続が危ぶまれないか心配だ。",
       "metricGroupKeys": [
-        "residence-and-foreign-population-1",
-        "residence-and-foreign-population-2",
-        "residence-and-foreign-population-3"
+        "population-trend-and-future-1"
       ],
-      "embeddedSectionKeys": [
-        "migration-demographics",
-        "five-year-residence"
-      ]
-    },
-    {
-      "key": "reading",
-      "title": "読み方と関連する人口構造",
-      "description": "年齢別の人口構造は少子高齢化テーマで詳しく確認できます。",
-      "metricGroupKeys": [],
-      "chartKeys": [
-        "md-population-dynamics-discussion",
-        "md-population-dynamics-faq"
-      ]
+      "description": "国立社会保障・人口問題研究所の推計で、2020年を基準にした2050年の値です。実績ではありません。"
     }
   ],
   "harmRelevance": [
