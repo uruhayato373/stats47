@@ -20087,6 +20087,52 @@
               "constraints": [
                 "ga4.engagementRatePvWeighted: missing-or-low-sample"
               ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 81,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-08",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 173,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-06",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-08",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample"
+              ]
             }
           ],
           "d56": [
@@ -20138,6 +20184,50 @@
                 "gsc.impressions: window-includes-pre-publication",
                 "ga4.engagementRatePvWeighted: window-includes-pre-publication"
               ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 153,
+                  "status": "measured",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 1021,
+                  "status": "measured",
+                  "scope": "search-console",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-09",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": 0.8407,
+                  "status": "measured",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "eligible",
+              "reasons": [],
+              "constraints": []
             }
           ]
         },
@@ -20559,6 +20649,54 @@
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 15,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-08",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 15,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-06",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-08",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
             }
           ],
           "d56": [
@@ -20613,6 +20751,57 @@
                 "gsc.impressions: window-includes-pre-publication",
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: window-includes-pre-publication",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 33,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 160,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-09",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
             }
@@ -21040,6 +21229,54 @@
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 48,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-08",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 30,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-06",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-08",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
             }
           ],
           "d56": [
@@ -21094,6 +21331,57 @@
                 "gsc.impressions: window-includes-pre-publication",
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: window-includes-pre-publication",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 89,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 119,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-09",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
             }
@@ -21528,6 +21816,55 @@
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 45,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-08",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 9,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-06",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-08",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "gsc.impressions: baseline-missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
             }
           ],
           "d56": [
@@ -21583,6 +21920,58 @@
                 "gsc.impressions: baseline-missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: window-includes-pre-publication",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 87,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 34,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-09",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "gsc.impressions: baseline-missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
             }
@@ -22018,6 +22407,55 @@
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 7,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-08",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 7,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-06",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-08",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "gsc.impressions: baseline-missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
             }
           ],
           "d56": [
@@ -22073,6 +22511,58 @@
                 "gsc.impressions: baseline-missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: window-includes-pre-publication",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 36,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 16,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-09",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "gsc.impressions: baseline-missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
             }
@@ -22508,6 +22998,55 @@
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 45,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-08",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 66,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-06",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-08",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "gsc.impressions: baseline-missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
             }
           ],
           "d56": [
@@ -22563,6 +23102,58 @@
                 "gsc.impressions: baseline-missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: window-includes-pre-publication",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 70,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 130,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-09",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "gsc.impressions: baseline-missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
             }
@@ -22998,6 +23589,55 @@
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 43,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-08",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 41,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-06",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-08",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "gsc.impressions: baseline-missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
             }
           ],
           "d56": [
@@ -23053,6 +23693,58 @@
                 "gsc.impressions: baseline-missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: window-includes-pre-publication",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 98,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 152,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-09",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "gsc.impressions: baseline-missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
             }
@@ -23380,6 +24072,52 @@
                 "gsc.impressions: missing-or-low-sample",
                 "gsc.impressions: window-includes-pre-publication",
                 "ga4.engagementRatePvWeighted: window-includes-pre-publication"
+              ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 274,
+                  "status": "measured",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 48,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-09",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": 0.9599,
+                  "status": "measured",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "eligible",
+              "reasons": [],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample"
               ]
             }
           ]
@@ -23809,6 +24547,55 @@
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 27,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-08",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 80,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-06",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-08",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "gsc.impressions: baseline-missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
             }
           ],
           "d56": [
@@ -23864,6 +24651,58 @@
                 "gsc.impressions: baseline-missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: window-includes-pre-publication",
+                "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
+              ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 65,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 163,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-09",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample",
+                "baseline-missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "gsc.impressions: baseline-missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: baseline-missing-or-low-sample"
               ]
             }
@@ -24280,6 +25119,52 @@
                 "gsc.impressions: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: missing-or-low-sample"
               ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 53,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-08",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 7,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-06",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": null,
+                  "status": "measured-low",
+                  "scope": "Japan",
+                  "windowDays": 28,
+                  "periodStart": "2026-11-08",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "insufficient-data",
+              "reasons": [
+                "missing-or-low-sample"
+              ],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample",
+                "ga4.engagementRatePvWeighted: missing-or-low-sample"
+              ]
             }
           ],
           "d56": [
@@ -24333,6 +25218,52 @@
                 "gsc.impressions: window-includes-pre-publication",
                 "ga4.engagementRatePvWeighted: missing-or-low-sample",
                 "ga4.engagementRatePvWeighted: window-includes-pre-publication"
+              ]
+            },
+            {
+              "observedAt": "2026-12-12",
+              "values": {
+                "ga4.pageViews": {
+                  "value": 104,
+                  "status": "measured",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "gsc.impressions": {
+                  "value": 92,
+                  "status": "measured-low",
+                  "scope": "search-console",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-09",
+                  "periodEnd": "2026-12-03",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                },
+                "ga4.engagementRatePvWeighted": {
+                  "value": 0.9299,
+                  "status": "measured",
+                  "scope": "Japan",
+                  "windowDays": 56,
+                  "periodStart": "2026-10-11",
+                  "periodEnd": "2026-12-05",
+                  "weeks": [
+                    "2026-W45",
+                    "2026-W49"
+                  ]
+                }
+              },
+              "status": "eligible",
+              "reasons": [],
+              "constraints": [
+                "gsc.impressions: missing-or-low-sample"
               ]
             }
           ]
@@ -24454,6 +25385,52 @@
             "missingKeyList": [],
             "latestYearPrefCoverageMin": 42
           }
+        },
+        "d28": {
+          "observedAt": "2026-12-12",
+          "values": {
+            "gsc.clicks": {
+              "value": 48,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 2660,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.avgPosition": {
+              "value": 8.15,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "window-includes-pre-publication"
+          ],
+          "constraints": [
+            "gsc.impressions: window-includes-pre-publication",
+            "gsc.avgPosition: window-includes-pre-publication"
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -24520,6 +25497,52 @@
             "missingKeyList": [],
             "latestYearPrefCoverageMin": 47
           }
+        },
+        "d28": {
+          "observedAt": "2026-12-12",
+          "values": {
+            "gsc.clicks": {
+              "value": 29,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 2076,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.avgPosition": {
+              "value": 14.97,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "window-includes-pre-publication"
+          ],
+          "constraints": [
+            "gsc.impressions: window-includes-pre-publication",
+            "gsc.avgPosition: window-includes-pre-publication"
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -24587,6 +25610,52 @@
             "missingKeyList": [],
             "latestYearPrefCoverageMin": 47
           }
+        },
+        "d28": {
+          "observedAt": "2026-12-12",
+          "values": {
+            "gsc.clicks": {
+              "value": 34,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 2246,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.avgPosition": {
+              "value": 7.75,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "window-includes-pre-publication"
+          ],
+          "constraints": [
+            "gsc.impressions: window-includes-pre-publication",
+            "gsc.avgPosition: window-includes-pre-publication"
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -24651,6 +25720,52 @@
             "missingKeyList": [],
             "latestYearPrefCoverageMin": 47
           }
+        },
+        "d28": {
+          "observedAt": "2026-12-12",
+          "values": {
+            "gsc.clicks": {
+              "value": 20,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 1247,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.avgPosition": {
+              "value": 9.64,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "window-includes-pre-publication"
+          ],
+          "constraints": [
+            "gsc.impressions: window-includes-pre-publication",
+            "gsc.avgPosition: window-includes-pre-publication"
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -24711,6 +25826,52 @@
             "missingKeyList": [],
             "latestYearPrefCoverageMin": 47
           }
+        },
+        "d28": {
+          "observedAt": "2026-12-12",
+          "values": {
+            "gsc.clicks": {
+              "value": 17,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 1516,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.avgPosition": {
+              "value": 9.39,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "window-includes-pre-publication"
+          ],
+          "constraints": [
+            "gsc.impressions: window-includes-pre-publication",
+            "gsc.avgPosition: window-includes-pre-publication"
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -24780,6 +25941,52 @@
             "missingKeyList": [],
             "latestYearPrefCoverageMin": 47
           }
+        },
+        "d28": {
+          "observedAt": "2026-12-12",
+          "values": {
+            "gsc.clicks": {
+              "value": 1,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 778,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.avgPosition": {
+              "value": 13.34,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "window-includes-pre-publication"
+          ],
+          "constraints": [
+            "gsc.impressions: window-includes-pre-publication",
+            "gsc.avgPosition: window-includes-pre-publication"
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -24854,6 +26061,52 @@
             "missingKeyList": [],
             "latestYearPrefCoverageMin": 47
           }
+        },
+        "d28": {
+          "observedAt": "2026-12-12",
+          "values": {
+            "gsc.clicks": {
+              "value": 14,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 1424,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.avgPosition": {
+              "value": 8.85,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "window-includes-pre-publication"
+          ],
+          "constraints": [
+            "gsc.impressions: window-includes-pre-publication",
+            "gsc.avgPosition: window-includes-pre-publication"
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -24918,6 +26171,52 @@
             "missingKeyList": [],
             "latestYearPrefCoverageMin": 11
           }
+        },
+        "d28": {
+          "observedAt": "2026-12-12",
+          "values": {
+            "gsc.clicks": {
+              "value": 20,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 1708,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.avgPosition": {
+              "value": 13.1,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "window-includes-pre-publication"
+          ],
+          "constraints": [
+            "gsc.impressions: window-includes-pre-publication",
+            "gsc.avgPosition: window-includes-pre-publication"
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -24982,6 +26281,52 @@
             "missingKeyList": [],
             "latestYearPrefCoverageMin": 47
           }
+        },
+        "d28": {
+          "observedAt": "2026-12-12",
+          "values": {
+            "gsc.clicks": {
+              "value": 17,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 1203,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.avgPosition": {
+              "value": 7.15,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "window-includes-pre-publication"
+          ],
+          "constraints": [
+            "gsc.impressions: window-includes-pre-publication",
+            "gsc.avgPosition: window-includes-pre-publication"
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -25050,6 +26395,52 @@
             "missingKeyList": [],
             "latestYearPrefCoverageMin": 47
           }
+        },
+        "d28": {
+          "observedAt": "2026-12-12",
+          "values": {
+            "gsc.clicks": {
+              "value": 31,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 1193,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.avgPosition": {
+              "value": 9.48,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "window-includes-pre-publication"
+          ],
+          "constraints": [
+            "gsc.impressions: window-includes-pre-publication",
+            "gsc.avgPosition: window-includes-pre-publication"
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -25110,6 +26501,52 @@
             "missingKeyList": [],
             "latestYearPrefCoverageMin": 47
           }
+        },
+        "d28": {
+          "observedAt": "2026-12-12",
+          "values": {
+            "gsc.clicks": {
+              "value": 12,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 776,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.avgPosition": {
+              "value": 9.78,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "window-includes-pre-publication"
+          ],
+          "constraints": [
+            "gsc.impressions: window-includes-pre-publication",
+            "gsc.avgPosition: window-includes-pre-publication"
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -25175,6 +26612,52 @@
             "missingKeyList": [],
             "latestYearPrefCoverageMin": 47
           }
+        },
+        "d28": {
+          "observedAt": "2026-12-12",
+          "values": {
+            "gsc.clicks": {
+              "value": 20,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 1898,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.avgPosition": {
+              "value": 18.71,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "window-includes-pre-publication"
+          ],
+          "constraints": [
+            "gsc.impressions: window-includes-pre-publication",
+            "gsc.avgPosition: window-includes-pre-publication"
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
@@ -25235,6 +26718,52 @@
             "missingKeyList": [],
             "latestYearPrefCoverageMin": 47
           }
+        },
+        "d28": {
+          "observedAt": "2026-12-12",
+          "values": {
+            "gsc.clicks": {
+              "value": 16,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.impressions": {
+              "value": 914,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            },
+            "gsc.avgPosition": {
+              "value": 10.68,
+              "status": "measured",
+              "scope": "search-console",
+              "windowDays": 28,
+              "periodStart": "2026-11-06",
+              "periodEnd": "2026-12-03",
+              "weeks": [
+                "2026-W49"
+              ]
+            }
+          },
+          "status": "insufficient-data",
+          "reasons": [
+            "window-includes-pre-publication"
+          ],
+          "constraints": [
+            "gsc.impressions: window-includes-pre-publication",
+            "gsc.avgPosition: window-includes-pre-publication"
+          ]
         }
       },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W41+W45)。公開日は本番デプロイ (deploy-workers の e3ac001a7・2026-11-12 21:54 JST)。同時変更: THEME-PAGE-REVIEW-01 の共通の UI の変更 (値の単位・値の無いタイル・表・県間移動の表) が d28 までの間に本番へ出る見込みで、題の効果と切り分けられない。d28・d56 の判定ではこれを制約として併記し、因果の効果と断定しない。",
