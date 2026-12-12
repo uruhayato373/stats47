@@ -8505,15 +8505,9 @@
         {
           "pageId": "ranking:theft-offenses-recognized",
           "kind": "ranking"
-        },
-        {
-          "pageId": "theme:safety",
-          "kind": "theme"
         }
       ],
-      "themes": [
-        "safety"
-      ]
+      "themes": []
     },
     {
       "metricKey": "theft-offenses-recognized-per-1000",
@@ -8773,15 +8767,9 @@
         {
           "pageId": "ranking:theme-age-composition-elderly-population",
           "kind": "ranking"
-        },
-        {
-          "pageId": "theme:aging-society",
-          "kind": "theme"
         }
       ],
-      "themes": [
-        "aging-society"
-      ]
+      "themes": []
     },
     {
       "metricKey": "theme-age-composition-production-age-population",
@@ -8811,15 +8799,9 @@
         {
           "pageId": "ranking:theme-age-composition-production-age-population",
           "kind": "ranking"
-        },
-        {
-          "pageId": "theme:aging-society",
-          "kind": "theme"
         }
       ],
-      "themes": [
-        "aging-society"
-      ]
+      "themes": []
     },
     {
       "metricKey": "theme-age-composition-young-population",
@@ -8849,15 +8831,9 @@
         {
           "pageId": "ranking:theme-age-composition-young-population",
           "kind": "ranking"
-        },
-        {
-          "pageId": "theme:aging-society",
-          "kind": "theme"
         }
       ],
-      "themes": [
-        "aging-society"
-      ]
+      "themes": []
     },
     {
       "metricKey": "theme-fire-injured-count",
@@ -8887,15 +8863,9 @@
         {
           "pageId": "ranking:theme-fire-injured-count",
           "kind": "ranking"
-        },
-        {
-          "pageId": "theme:safety",
-          "kind": "theme"
         }
       ],
-      "themes": [
-        "safety"
-      ]
+      "themes": []
     },
     {
       "metricKey": "theme-population-pyramid-0-4-female",

@@ -4045,11 +4045,6 @@
     },
     {
       "from": "ranking:nursing-home-capacity-per-1000-65plus",
-      "to": "theme:aging-society",
-      "relation": "contains"
-    },
-    {
-      "from": "ranking:nursing-home-capacity-per-1000-65plus",
       "to": "theme:long-term-care",
       "relation": "contains"
     },
@@ -5459,31 +5454,6 @@
       "relation": "contains"
     },
     {
-      "from": "ranking:theft-offenses-recognized",
-      "to": "theme:safety",
-      "relation": "contains"
-    },
-    {
-      "from": "ranking:theme-age-composition-elderly-population",
-      "to": "theme:aging-society",
-      "relation": "contains"
-    },
-    {
-      "from": "ranking:theme-age-composition-production-age-population",
-      "to": "theme:aging-society",
-      "relation": "contains"
-    },
-    {
-      "from": "ranking:theme-age-composition-young-population",
-      "to": "theme:aging-society",
-      "relation": "contains"
-    },
-    {
-      "from": "ranking:theme-fire-injured-count",
-      "to": "theme:safety",
-      "relation": "contains"
-    },
-    {
       "from": "ranking:theme-population-pyramid-0-4-female",
       "to": "theme:aging-society",
       "relation": "contains"
@@ -5651,11 +5621,6 @@
     {
       "from": "ranking:theme-population-pyramid-80-plus-male",
       "to": "theme:aging-society",
-      "relation": "contains"
-    },
-    {
-      "from": "ranking:theme-prostitution-crime-recognition-count",
-      "to": "theme:safety",
       "relation": "contains"
     },
     {

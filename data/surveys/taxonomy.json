@@ -272,22 +272,22 @@
   "theme": {
     "themes": 56,
     "metricGroups": {
-      "total": 547,
+      "total": 327,
       "byStatus": {
-        "resolved": 479,
+        "resolved": 297,
         "unresolved": 0,
-        "not-applicable": 68,
+        "not-applicable": 30,
         "missing-lineage": 0
       },
       "coveragePct": 100,
       "unresolved": []
     },
-    "charts": 97,
-    "applicableCharts": 73,
+    "charts": 37,
+    "applicableCharts": 34,
     "byStatus": {
-      "resolved": 73,
+      "resolved": 34,
       "unresolved": 0,
-      "not-applicable": 24,
+      "not-applicable": 3,
       "missing-lineage": 0
     },
     "coveragePct": 100,
@@ -320,7 +320,6 @@
         "education-culture"
       ],
       "care-service-facility-survey": [
-        "aging-society",
         "healthcare",
         "long-term-care"
       ],
@@ -699,7 +698,6 @@
         "tourism"
       ],
       "social-welfare-facility-survey": [
-        "aging-society",
         "childcare-services",
         "disability-support",
         "long-term-care",
@@ -2529,7 +2527,6 @@
       "surveyId": "care-service-facility-survey",
       "rankingCount": 8,
       "themeKeys": [
-        "aging-society",
         "healthcare",
         "long-term-care"
       ],
@@ -4778,7 +4775,6 @@
       "surveyId": "social-welfare-facility-survey",
       "rankingCount": 35,
       "themeKeys": [
-        "aging-society",
         "childcare-services",
         "disability-support",
         "long-term-care",
