@@ -43,12 +43,12 @@ export const SPORTS_PARTICIPATION_SET: IndicatorSet = {
     {
       "rankingKey": "elementary-school-gymnasium-count",
       "shortLabel": "小学校体育館設置箇所数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "junior-high-school-gymnasium-count",
       "shortLabel": "中学校体育館設置箇所数",
-      "role": "secondary"
+      "role": "context"
     },
     {
       "rankingKey": "elementary5-fitness-score-male",

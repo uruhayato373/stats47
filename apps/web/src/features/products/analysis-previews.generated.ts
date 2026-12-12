@@ -655,10 +655,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "local-finance",
-            "sectionKey": "candidate-122",
+            "sectionKey": "finance-flow",
             "title": "地方財政",
-            "sectionTitle": "目的別と性質別の歳出を分けて見る",
-            "href": "/themes/local-finance#theme-section-candidate-122"
+            "sectionTitle": "どこから調達し何に使うか",
+            "href": "/themes/local-finance#theme-section-finance-flow"
           }
         ],
         "figures": [
@@ -677,10 +677,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "local-finance",
-            "sectionKey": "candidate-122",
+            "sectionKey": "finance-flow",
             "title": "地方財政",
-            "sectionTitle": "目的別と性質別の歳出を分けて見る",
-            "href": "/themes/local-finance#theme-section-candidate-122"
+            "sectionTitle": "どこから調達し何に使うか",
+            "href": "/themes/local-finance#theme-section-finance-flow"
           }
         ],
         "figures": [
@@ -743,10 +743,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "local-finance",
-            "sectionKey": "candidate-122",
+            "sectionKey": "finance-flow",
             "title": "地方財政",
-            "sectionTitle": "目的別と性質別の歳出を分けて見る",
-            "href": "/themes/local-finance#theme-section-candidate-122"
+            "sectionTitle": "どこから調達し何に使うか",
+            "href": "/themes/local-finance#theme-section-finance-flow"
           }
         ],
         "figures": [
@@ -765,10 +765,10 @@ export const ANALYSIS_PREVIEWS: readonly StorefrontProduct[] = [
         "themeRefs": [
           {
             "themeKey": "local-finance",
-            "sectionKey": "candidate-122",
+            "sectionKey": "finance-flow",
             "title": "地方財政",
-            "sectionTitle": "目的別と性質別の歳出を分けて見る",
-            "href": "/themes/local-finance#theme-section-candidate-122"
+            "sectionTitle": "どこから調達し何に使うか",
+            "href": "/themes/local-finance#theme-section-finance-flow"
           }
         ],
         "figures": [

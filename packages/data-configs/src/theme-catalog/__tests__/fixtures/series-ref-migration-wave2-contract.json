@@ -26,20 +26,6 @@
     ]
   },
   {
-    "themeKey": "railway",
-    "componentKey": "railway-passenger-trend",
-    "componentType": "line-chart",
-    "rawRequestKeys": [
-      "0000010103?cdCat01=C3705"
-    ],
-    "metricKeys": [
-      "private-railway-passenger-transport"
-    ],
-    "units": [
-      "千人"
-    ]
-  },
-  {
     "themeKey": "tourism",
     "componentKey": "theme-tourism-hotel-supply-trend",
     "componentType": "line-chart",

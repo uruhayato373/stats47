@@ -822,10 +822,10 @@ export const STOREFRONT_PRODUCTS = [
         "themeRefs": [
           {
             "themeKey": "education-culture",
-            "sectionKey": "higher-education-and-advancement",
+            "sectionKey": "higher-education",
             "title": "教育・文化",
-            "sectionTitle": "地元での進学機会や大学の選択肢は十分にあるか",
-            "href": "/themes/education-culture#theme-section-higher-education-and-advancement"
+            "sectionTitle": "地元の大学へ進むか、県外へ出るか",
+            "href": "/themes/education-culture#theme-section-higher-education"
           }
         ],
         "figures": [

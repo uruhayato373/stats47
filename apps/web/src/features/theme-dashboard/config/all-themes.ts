@@ -34,7 +34,7 @@ const EMBEDDED_SECTIONS: Record<string, string[]> = {
   'land-property-market': ['property-prices'],
   manufacturing: ['factory-investment'],
   'environmental-quality': ['water-quality'],
-  'education-culture': ['graduation-paths', 'cultural-heritage-locations'],
+  'education-culture': ['graduation-paths'],
   'earthquake-exposure': ['earthquake-population'],
   'landslide-exposure': ['landslide-population-facilities'],
   'tsunami-exposure': ['tsunami-scenario-exposure'],

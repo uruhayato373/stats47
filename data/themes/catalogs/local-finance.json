@@ -132,7 +132,7 @@
     {
       "rankingKey": "per-capita-total-expenditure-pref-municipal",
       "shortLabel": "歳出決算総額（人口1人当たり）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "全テーマ構成監査（既存統計・公開データの照合）",
         "sourceUrl": "https://www.e-stat.go.jp/koumoku/sihyo_keisansiki/D",
@@ -143,7 +143,7 @@
     {
       "rankingKey": "personnel-expenditure-ratio-pref-finance",
       "shortLabel": "人件費割合",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "財政用語の解説「人件費」（富山市公式ウェブサイト）",
         "sourceUrl": "https://www.city.toyama.lg.jp/shisei/yosan/1010829/1003118.html",
@@ -160,7 +160,7 @@
     {
       "rankingKey": "assistance-expenditure-ratio-pref-finance",
       "shortLabel": "扶助費割合",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "地方財政の状況（総務省、令和7年3月）第1部 4 地方経費の内容「性質別歳出」",
         "sourceUrl": "https://www.soumu.go.jp/main_content/000998475.pdf",
@@ -177,7 +177,7 @@
     {
       "rankingKey": "investment-expenditure-ratio-pref-finance",
       "shortLabel": "投資的経費割合",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和5年版 地方財政白書ビジュアル版（令和3年度決算）「歳出 4.性質別歳出」（総務省）",
         "sourceUrl": "https://www.soumu.go.jp/iken/zaisei/r05data/2023data/r05020304.html",
@@ -294,7 +294,7 @@
     {
       "rankingKey": "child-welfare-expenses-prefecture",
       "shortLabel": "児童福祉費（都道府県財政）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "地方財政の状況（総務省、令和7年3月）第1部 4 地方経費の内容「目的別歳出」民生費",
         "sourceUrl": "https://www.soumu.go.jp/main_content/000998475.pdf",
@@ -311,7 +311,7 @@
     {
       "rankingKey": "child-welfare-expenditure-ratio-pref-finance",
       "shortLabel": "児童福祉費割合",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・既存テーマ拡充",
         "surveyedAt": "2026-09-09",
@@ -321,7 +321,7 @@
     {
       "rankingKey": "child-rearing-allowance-recipients",
       "shortLabel": "児童扶養手当受給者数（ひとり親等）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "用語の定義 J1401 児童扶養手当受給者数（福祉行政報告例－社会福祉行政業務報告－、厚生労働省政策統括官付参事官付行政報告統計室）",
         "sourceUrl": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/J",
@@ -339,7 +339,7 @@
     {
       "rankingKey": "maintenance-repair-expenses-prefecture",
       "shortLabel": "維持補修費（都道府県財政）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "地方財政の状況（総務省、令和7年3月）第1部 4 地方経費の内容「性質別歳出」",
         "sourceUrl": "https://www.soumu.go.jp/main_content/000998475.pdf",
@@ -357,7 +357,7 @@
     {
       "rankingKey": "ordinary-construction-expenses-prefecture",
       "shortLabel": "普通建設事業費（都道府県財政）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "政府統計の総合窓口 e-Stat「項目の定義」D 行政基盤 D310406 普通建設事業費（都道府県財政）（総務省・社会・人口統計体系）",
         "sourceUrl": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/D",
@@ -374,7 +374,7 @@
     {
       "rankingKey": "prefectural-public-building-floor-area",
       "shortLabel": "都道府県有建物の延面積（年度末）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "総務省「公共施設状況調査」統計表情報（政府統計の総合窓口 e-Stat）",
         "sourceUrl": "https://www.e-stat.go.jp/statistics/00200252",
@@ -391,7 +391,7 @@
     {
       "rankingKey": "prefectural-general-administration-staff",
       "shortLabel": "一般行政部門職員数（都道府県）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "政府統計の総合窓口 e-Stat「項目の定義」D 行政基盤 D1201 一般行政部門職員数（都道府県）（総務省・社会・人口統計体系）",
         "sourceUrl": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/D",
@@ -408,7 +408,7 @@
     {
       "rankingKey": "avg-salary-admin-prefecture",
       "shortLabel": "一般行政職の平均給与月額（都道府県）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "総務省「地方公務員給与実態調査」地方公共団体別給与等の比較(1)ラスパイレス指数及び平均年齢・平均給与月額等 都道府県（政府統計の総合窓口 e-Stat）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003132176",
@@ -425,7 +425,7 @@
     {
       "rankingKey": "avg-age-admin-prefecture",
       "shortLabel": "一般行政職の平均年齢（都道府県）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "総務省「地方公務員給与実態調査」調査目的（政府統計の総合窓口 e-Stat 統計表情報）",
         "sourceUrl": "https://www.e-stat.go.jp/statistics/00200211",
@@ -442,7 +442,7 @@
     {
       "rankingKey": "avg-salary-education-prefecture",
       "shortLabel": "教育公務員の平均給与月額（都道府県）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "総務省「地方公務員給与実態調査」調査目的（政府統計の総合窓口 e-Stat 統計表情報）",
         "sourceUrl": "https://www.e-stat.go.jp/statistics/00200211",
@@ -459,7 +459,7 @@
     {
       "rankingKey": "avg-salary-police-prefecture",
       "shortLabel": "警察職の平均給与月額（都道府県）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・既存テーマ拡充",
         "surveyedAt": "2026-09-09",
@@ -469,7 +469,7 @@
     {
       "rankingKey": "police-department-staff",
       "shortLabel": "警察部門職員数（都道府県）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "総務省統計局「社会・人口統計体系」用語の定義 D 行政基盤 D1205「警察部門職員数」",
         "sourceUrl": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/D",
@@ -516,7 +516,7 @@
     {
       "rankingKey": "furusato-return-gift-procurement-cost-prefecture",
       "shortLabel": "返礼品調達費（募集費の内数）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・既存テーマ拡充",
         "surveyedAt": "2026-09-09",
@@ -526,7 +526,7 @@
     {
       "rankingKey": "furusato-return-gift-shipping-cost-prefecture",
       "shortLabel": "返礼品送付費（募集費の内数）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・既存テーマ拡充",
         "surveyedAt": "2026-09-09",
@@ -536,7 +536,7 @@
     {
       "rankingKey": "furusato-tax-deduction-municipal-prefecture",
       "shortLabel": "市町村民税控除額（県内課税分・推計値含む）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・既存テーマ拡充",
         "surveyedAt": "2026-09-09",
@@ -633,294 +633,28 @@
       ]
     },
     {
-      "key": "candidate-50",
-      "title": "児童福祉への支出と公的給付",
-      "description": "都道府県の会計における児童福祉費と歳出に占める割合です。財政値は市町村支出や各家庭の費用を含みません。児童扶養手当受給者数はひとり親等を対象とする2023年度末の実績で、すべての児童を対象とする児童手当とは別の制度です。支出額・割合・受給者数を別々に読みます。",
-      "metricGroupKeys": [
-        "candidate-50-1",
-        "candidate-50-2",
-        "candidate-50-3"
-      ]
-    },
-    {
-      "key": "candidate-92",
-      "title": "公共施設の量と維持・建設への支出",
-      "description": "都道府県が報告する行政財産・普通財産の建物延面積と、都道府県財政の維持補修費・普通建設事業費を掲載します。建物面積は2024年度末の所有資産で、市町村分や道路等を含みません。支出は建物以外や新規建設を含むため、面積当たりの建物更新費には換算しません。",
-      "metricGroupKeys": [
-        "candidate-92-1",
-        "candidate-92-2",
-        "candidate-92-3"
-      ]
-    },
-    {
-      "key": "candidate-122",
-      "title": "目的別と性質別の歳出を分けて見る",
-      "description": "各指標に表示した年度の都道府県普通会計の歳出に対する人件費・扶助費・投資的経費の割合を比較します。性質別の分類で、目的別歳出のフローとは別です。ほかの性質の支出もあるため、3項目を合計100%に直しません。都道府県・市町村合算の1人当たり歳出とも会計範囲が異なります。",
-      "metricGroupKeys": [
-        "candidate-122-1",
-        "candidate-122-2",
-        "candidate-122-3",
-        "candidate-122-4"
-      ]
-    },
-    {
-      "key": "candidate-123",
-      "title": "行政部門の職員数と職種別給与",
-      "description": "都道府県職員の一般行政部門・警察部門の人数と、一般行政職・教育公務員・警察職の平均給与月額を分けて比較します。部門人数は4月1日時点で、県内市町村職員を含みません。平均年齢は年齢階級別の構成割合ではなく、職種の平均給与の差だけで同じ仕事の待遇差とは判断できません。",
-      "metricGroupKeys": [
-        "candidate-123-1",
-        "candidate-123-2",
-        "candidate-123-3",
-        "candidate-123-4",
-        "candidate-123-5",
-        "candidate-123-6"
-      ]
-    },
-    {
       "key": "candidate-125",
-      "title": "ふるさと納税の受入・募集費・税控除",
+      "title": "ふるさと納税でいくら集め、いくら費用をかけ、税がいくら控除されたか",
       "description": "都道府県自身の2025年度決算見込で、県内市町村分は含みません。東京都は当年度の指定申出がなく特例控除対象外ですが、原表の受入実績に含めています。募集費は返礼品調達費・送付費を含むため合算しません。税控除は県内市区町村の課税分で、2026年度課税（2025暦年寄附分）の推計値を含みます。受入額と対象・期間が異なるため差額を損益とは扱いません。",
       "metricGroupKeys": [
-        "candidate-125-1",
-        "candidate-125-2",
-        "candidate-125-3",
-        "candidate-125-4",
-        "candidate-125-5",
-        "candidate-125-6",
-        "candidate-125-7"
+        "candidate-125-1"
       ]
     }
   ],
   "metricGroups": [
     {
-      "key": "candidate-50-1",
-      "title": "児童福祉費（都道府県財政）",
-      "rankingKeys": [
-        "child-welfare-expenses-prefecture"
-      ],
-      "defaultCheckedKeys": [
-        "child-welfare-expenses-prefecture"
-      ]
-    },
-    {
-      "key": "candidate-50-2",
-      "title": "児童福祉費割合",
-      "rankingKeys": [
-        "child-welfare-expenditure-ratio-pref-finance"
-      ],
-      "defaultCheckedKeys": [
-        "child-welfare-expenditure-ratio-pref-finance"
-      ]
-    },
-    {
-      "key": "candidate-50-3",
-      "title": "児童扶養手当受給者数（ひとり親等）",
-      "rankingKeys": [
-        "child-rearing-allowance-recipients"
-      ],
-      "defaultCheckedKeys": [
-        "child-rearing-allowance-recipients"
-      ]
-    },
-    {
-      "key": "candidate-92-1",
-      "title": "維持補修費（都道府県財政）",
-      "rankingKeys": [
-        "maintenance-repair-expenses-prefecture"
-      ],
-      "defaultCheckedKeys": [
-        "maintenance-repair-expenses-prefecture"
-      ]
-    },
-    {
-      "key": "candidate-92-2",
-      "title": "普通建設事業費（都道府県財政）",
-      "rankingKeys": [
-        "ordinary-construction-expenses-prefecture"
-      ],
-      "defaultCheckedKeys": [
-        "ordinary-construction-expenses-prefecture"
-      ]
-    },
-    {
-      "key": "candidate-92-3",
-      "title": "都道府県有建物の延面積（年度末）",
-      "rankingKeys": [
-        "prefectural-public-building-floor-area"
-      ],
-      "defaultCheckedKeys": [
-        "prefectural-public-building-floor-area"
-      ]
-    },
-    {
-      "key": "candidate-122-1",
-      "title": "1人当たり歳出（都道府県・市町村合計）",
-      "rankingKeys": [
-        "per-capita-total-expenditure-pref-municipal"
-      ],
-      "defaultCheckedKeys": [
-        "per-capita-total-expenditure-pref-municipal"
-      ]
-    },
-    {
-      "key": "candidate-122-2",
-      "title": "人件費割合（都道府県普通会計）",
-      "rankingKeys": [
-        "personnel-expenditure-ratio-pref-finance"
-      ],
-      "defaultCheckedKeys": [
-        "personnel-expenditure-ratio-pref-finance"
-      ]
-    },
-    {
-      "key": "candidate-122-3",
-      "title": "扶助費割合（都道府県普通会計）",
-      "rankingKeys": [
-        "assistance-expenditure-ratio-pref-finance"
-      ],
-      "defaultCheckedKeys": [
-        "assistance-expenditure-ratio-pref-finance"
-      ]
-    },
-    {
-      "key": "candidate-122-4",
-      "title": "投資的経費割合（都道府県普通会計）",
-      "rankingKeys": [
-        "investment-expenditure-ratio-pref-finance"
-      ],
-      "defaultCheckedKeys": [
-        "investment-expenditure-ratio-pref-finance"
-      ]
-    },
-    {
-      "key": "candidate-123-1",
-      "title": "一般行政部門職員数（都道府県）",
-      "rankingKeys": [
-        "prefectural-general-administration-staff"
-      ],
-      "defaultCheckedKeys": [
-        "prefectural-general-administration-staff"
-      ]
-    },
-    {
-      "key": "candidate-123-2",
-      "title": "一般行政職の平均給与月額（都道府県）",
-      "rankingKeys": [
-        "avg-salary-admin-prefecture"
-      ],
-      "defaultCheckedKeys": [
-        "avg-salary-admin-prefecture"
-      ]
-    },
-    {
-      "key": "candidate-123-3",
-      "title": "一般行政職の平均年齢（都道府県）",
-      "rankingKeys": [
-        "avg-age-admin-prefecture"
-      ],
-      "defaultCheckedKeys": [
-        "avg-age-admin-prefecture"
-      ]
-    },
-    {
-      "key": "candidate-123-4",
-      "title": "教育公務員の平均給与月額（都道府県）",
-      "rankingKeys": [
-        "avg-salary-education-prefecture"
-      ],
-      "defaultCheckedKeys": [
-        "avg-salary-education-prefecture"
-      ]
-    },
-    {
-      "key": "candidate-123-5",
-      "title": "警察職の平均給与月額（都道府県）",
-      "rankingKeys": [
-        "avg-salary-police-prefecture"
-      ],
-      "defaultCheckedKeys": [
-        "avg-salary-police-prefecture"
-      ]
-    },
-    {
-      "key": "candidate-123-6",
-      "title": "警察部門職員数（都道府県）",
-      "rankingKeys": [
-        "police-department-staff"
-      ],
-      "defaultCheckedKeys": [
-        "police-department-staff"
-      ]
-    },
-    {
       "key": "candidate-125-1",
-      "title": "受入額（県自身）",
+      "title": "ふるさと納税の受入と経費・税の控除",
       "rankingKeys": [
-        "furusato-donation-amount-prefecture"
-      ],
-      "defaultCheckedKeys": [
-        "furusato-donation-amount-prefecture"
-      ]
-    },
-    {
-      "key": "candidate-125-2",
-      "title": "受入件数（県自身）",
-      "rankingKeys": [
-        "furusato-donation-count-prefecture"
-      ],
-      "defaultCheckedKeys": [
-        "furusato-donation-count-prefecture"
-      ]
-    },
-    {
-      "key": "candidate-125-3",
-      "title": "募集経費（県自身）",
-      "rankingKeys": [
-        "furusato-fundraising-cost-prefecture"
-      ],
-      "defaultCheckedKeys": [
-        "furusato-fundraising-cost-prefecture"
-      ]
-    },
-    {
-      "key": "candidate-125-4",
-      "title": "返礼品調達費（募集費の内数）",
-      "rankingKeys": [
-        "furusato-return-gift-procurement-cost-prefecture"
-      ],
-      "defaultCheckedKeys": [
-        "furusato-return-gift-procurement-cost-prefecture"
-      ]
-    },
-    {
-      "key": "candidate-125-5",
-      "title": "返礼品送付費（募集費の内数）",
-      "rankingKeys": [
-        "furusato-return-gift-shipping-cost-prefecture"
-      ],
-      "defaultCheckedKeys": [
-        "furusato-return-gift-shipping-cost-prefecture"
-      ]
-    },
-    {
-      "key": "candidate-125-6",
-      "title": "市町村民税控除額（県内課税分・推計値含む）",
-      "rankingKeys": [
-        "furusato-tax-deduction-municipal-prefecture"
-      ],
-      "defaultCheckedKeys": [
-        "furusato-tax-deduction-municipal-prefecture"
-      ]
-    },
-    {
-      "key": "candidate-125-7",
-      "title": "道府県民税控除額（県内課税分・推計値含む）",
-      "rankingKeys": [
+        "furusato-donation-amount-prefecture",
+        "furusato-donation-count-prefecture",
+        "furusato-fundraising-cost-prefecture",
         "furusato-tax-deduction-prefectural-prefecture"
       ],
       "defaultCheckedKeys": [
-        "furusato-tax-deduction-prefectural-prefecture"
-      ]
+        "furusato-donation-amount-prefecture"
+      ],
+      "view": "tiles"
     }
   ]
 }

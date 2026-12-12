@@ -103,84 +103,7 @@
       }
     }
   ],
-  "charts": [
-    {
-      "componentKey": "railway-passenger-trend",
-      "componentType": "line-chart",
-      "title": "民鉄輸送人員の推移",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "private-railway-passenger-transport",
-            "label": "民鉄輸送人員",
-            "colorRole": "series-1"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "private-railway-passenger-transport"
-      ],
-      "sourceName": "社会・人口統計体系",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "dataSource": "ranking",
-      "sortOrder": 10,
-      "section": "passengers"
-    },
-    {
-      "componentKey": "railway-passenger-trend-jr",
-      "componentType": "line-chart",
-      "title": "JR輸送人員の比較",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "jr-passenger-transport",
-            "label": "JR輸送人員",
-            "colorRole": "series-1"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "jr-passenger-transport"
-      ],
-      "sourceName": "社会・人口統計体系",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "dataSource": "ranking",
-      "sortOrder": 20,
-      "annotation": "現在配信している2023年の値です。民鉄の長期系列と収録期間が異なります。",
-      "section": "passengers"
-    },
-    {
-      "componentKey": "railway-freight-trend",
-      "componentType": "line-chart",
-      "title": "JR貨物発送量の推移",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "jr-freight-shipment"
-          }
-        ],
-        "labels": [
-          "JR貨物発送量"
-        ],
-        "seriesColors": [
-          "special"
-        ]
-      },
-      "relatedRankingKeys": [
-        "jr-freight-shipment"
-      ],
-      "sourceName": "社会・人口統計体系",
-      "sourceLink": "https://www.stat.go.jp/data/ssds/index.htm",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "stations",
-      "sortOrder": 30
-    }
-  ],
+  "charts": [],
   "evidenceTopics": [
     {
       "key": "passenger-demand-by-operator",
@@ -194,9 +117,6 @@
       "relatedRankingKeys": [
         "jr-passenger-transport",
         "private-railway-passenger-transport"
-      ],
-      "relatedChartKeys": [
-        "railway-passenger-trend"
       ]
     },
     {
@@ -210,9 +130,6 @@
       ],
       "relatedRankingKeys": [
         "jr-freight-shipment"
-      ],
-      "relatedChartKeys": [
-        "railway-freight-trend"
       ]
     }
   ],
@@ -240,9 +157,6 @@
         "stations-1",
         "stations-2"
       ],
-      "chartKeys": [
-        "railway-freight-trend"
-      ],
       "embeddedSectionKeys": [
         "station-passengers"
       ]
@@ -253,10 +167,6 @@
       "concern": "JR と民鉄のどちらが主に使われ、利用が増えているか減っているかを知りたい。",
       "metricGroupKeys": [
         "passengers-1"
-      ],
-      "chartKeys": [
-        "railway-passenger-trend",
-        "railway-passenger-trend-jr"
       ]
     },
     {

@@ -22,8 +22,8 @@ function metricRequestKey(metricKey: string): string {
 }
 
 describe("CROSS-PAGE-DATA-SSOT-01 exact migration wave 2", () => {
-  it("3 chart の旧 request・unit は参照先MetricConfigと完全一致する (2026-12-12 に living-housing・roads・population-dynamics の図を外した)", () => {
-    expect(migrationContract).toHaveLength(3);
+  it("2 chart の旧 request・unit は参照先MetricConfigと完全一致する (2026-12-12 にテーマの作り直しで図を外した)", () => {
+    expect(migrationContract).toHaveLength(2);
     for (const row of migrationContract) {
       expect(row.rawRequestKeys, row.componentKey).toEqual(row.metricKeys.map(metricRequestKey));
       expect(row.units, row.componentKey).toEqual(
@@ -32,7 +32,7 @@ describe("CROSS-PAGE-DATA-SSOT-01 exact migration wave 2", () => {
     }
   });
 
-  it("3 chart は表示情報を内包したtyped refsだけを持つ", () => {
+  it("2 chart は表示情報を内包したtyped refsだけを持つ", () => {
     for (const row of migrationContract) {
       const chart = THEME_CATALOGS[row.themeKey]?.charts.find(
         (candidate) => candidate.componentKey === row.componentKey,

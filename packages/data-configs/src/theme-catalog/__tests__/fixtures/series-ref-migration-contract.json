@@ -1,19 +1,5 @@
 [
   {
-    "themeKey": "education-culture",
-    "componentKey": "theme-edu-higher-education-trend",
-    "componentType": "line-chart",
-    "rawRequestKeys": [
-      "0000010205?cdCat01=#E0940302"
-    ],
-    "metricKeys": [
-      "in-pref-university-entrance-ratio-by-highschool-origin"
-    ],
-    "units": [
-      "％"
-    ]
-  },
-  {
     "themeKey": "foreign-residents",
     "componentKey": "theme-foreign-total-trend",
     "componentType": "line-chart",
@@ -101,20 +87,6 @@
     ],
     "units": [
       "％"
-    ]
-  },
-  {
-    "themeKey": "railway",
-    "componentKey": "railway-freight-trend",
-    "componentType": "line-chart",
-    "rawRequestKeys": [
-      "0000010103?cdCat01=C3702"
-    ],
-    "metricKeys": [
-      "jr-freight-shipment"
-    ],
-    "units": [
-      "トン"
     ]
   },
   {

@@ -54,9 +54,10 @@ describe("SSDS denominator labels", () => {
   });
 
   it("distinguishes university entrants from all high-school graduates", () => {
-    const chart = THEME_CATALOGS["education-culture"].charts.find((entry) => entry.componentKey === "theme-edu-higher-education-trend");
-    expect(chart?.annotation).toContain("大学入学者が分母");
-    expect(chart?.annotation).toContain("高校卒業者全体の大学進学率ではありません");
+    // 2026-12-12 に推移の図を外し、注記は章の説明へ移した
+    const section = THEME_CATALOGS["education-culture"].sections?.find((entry) => entry.key === "higher-education");
+    expect(section?.description).toContain("大学入学者が分母");
+    expect(section?.description).toContain("高校卒業者全体の大学進学率ではありません");
   });
 
   it("identifies overnight totals as including foreign guests", () => {

@@ -128,21 +128,13 @@
   "metricGroups": [
     {
       "key": "business-metabolism-1",
-      "title": "開業率（雇用保険適用事業所）",
+      "title": "開業率と廃業率",
       "rankingKeys": [
-        "business-opening-rate"
-      ],
-      "defaultCheckedKeys": [
-        "business-opening-rate"
-      ]
-    },
-    {
-      "key": "business-metabolism-2",
-      "title": "廃業率（雇用保険適用事業所）",
-      "rankingKeys": [
+        "business-opening-rate",
         "business-closure-rate"
       ],
       "defaultCheckedKeys": [
+        "business-opening-rate",
         "business-closure-rate"
       ]
     },
@@ -170,23 +162,15 @@
     },
     {
       "key": "enterprise-structure-2",
-      "title": "会社・個人経営の企業総数",
+      "title": "企業の数 (2021年)",
       "rankingKeys": [
-        "nonprimary-enterprises-count"
-      ],
-      "defaultCheckedKeys": [
-        "nonprimary-enterprises-count"
-      ]
-    },
-    {
-      "key": "enterprise-structure-3",
-      "title": "常用雇用者0〜4人の企業数",
-      "rankingKeys": [
+        "nonprimary-enterprises-count",
         "nonprimary-enterprises-under5-count"
       ],
       "defaultCheckedKeys": [
-        "nonprimary-enterprises-under5-count"
-      ]
+        "nonprimary-enterprises-count"
+      ],
+      "view": "tiles"
     },
     {
       "key": "employment-and-small-business-1",
@@ -200,23 +184,15 @@
     },
     {
       "key": "employment-and-small-business-2",
-      "title": "会社・個人経営の従業者総数",
+      "title": "企業で働く人の数 (2021年)",
       "rankingKeys": [
-        "nonprimary-enterprises-employees"
-      ],
-      "defaultCheckedKeys": [
-        "nonprimary-enterprises-employees"
-      ]
-    },
-    {
-      "key": "employment-and-small-business-3",
-      "title": "常用雇用者0〜4人企業の従業者数",
-      "rankingKeys": [
+        "nonprimary-enterprises-employees",
         "nonprimary-enterprises-under5-employees"
       ],
       "defaultCheckedKeys": [
-        "nonprimary-enterprises-under5-employees"
-      ]
+        "nonprimary-enterprises-employees"
+      ],
+      "view": "tiles"
     }
   ],
   "sections": [
@@ -226,7 +202,6 @@
       "concern": "雇用保険適用事業所の開業率と廃業率が、自分の県でどの水準にあるか知りたい。",
       "metricGroupKeys": [
         "business-metabolism-1",
-        "business-metabolism-2",
         "business-metabolism-3"
       ]
     },
@@ -236,8 +211,7 @@
       "concern": "地域の事業を支える事業所のうち、従業者1〜4人の小さな事業所がどの程度を占めるか気になる。",
       "metricGroupKeys": [
         "enterprise-structure-1",
-        "enterprise-structure-2",
-        "enterprise-structure-3"
+        "enterprise-structure-2"
       ]
     },
     {
@@ -246,8 +220,7 @@
       "concern": "地域の雇用が小規模事業所にどの程度依存しているか、雇用の受け皿の大きさを知りたい。",
       "metricGroupKeys": [
         "employment-and-small-business-1",
-        "employment-and-small-business-2",
-        "employment-and-small-business-3"
+        "employment-and-small-business-2"
       ]
     }
   ],

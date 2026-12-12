@@ -211,7 +211,7 @@
     {
       "rankingKey": "hobby-participation-rate-theater",
       "shortLabel": "演芸・演劇・舞踊鑑賞の行動者率（10歳以上）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和3年社会生活基本調査結果報告-調査の概要・用語と分類-（総務省統計局調査、茨城県掲載）",
         "sourceUrl": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/syakai/syakaichor3/furoku.html",
@@ -228,7 +228,7 @@
     {
       "rankingKey": "public-school-closures-cumulative",
       "shortLabel": "公立学校廃校発生数（2004〜2023年度累計）",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "廃校施設活用状況実態調査について（文部科学省大臣官房文教施設企画・防災部施設助成課）",
         "sourceUrl": "https://www.mext.go.jp/a_menu/shotou/zyosei/yoyuu_00002.htm",
@@ -281,7 +281,7 @@
     {
       "rankingKey": "elementary-school-education-cost-per-student",
       "shortLabel": "小学校教育費",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "社会・人口統計体系 都道府県データ 社会生活統計指標－都道府県の指標－ E 教育（総務省統計局）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0000010205",
@@ -299,7 +299,7 @@
     {
       "rankingKey": "study-participation-rate-business",
       "shortLabel": "商業実務・ビジネス関係の学習行動者率",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "令和3年社会生活基本調査 表75-2-2「男女,学習・自己啓発・訓練の種類別行動者率(10歳以上)－全国，都道府県」（総務省統計局）",
         "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0003456245",
@@ -448,7 +448,7 @@
     {
       "rankingKey": "prefectural-cultural-property-protection-expenditure",
       "shortLabel": "県政府の文化財保護経費",
-      "role": "secondary",
+      "role": "context",
       "selection": {
         "proposedBy": "128テーマ実現性調査・既存テーマ拡充",
         "surveyedAt": "2026-09-09",
@@ -519,272 +519,73 @@
   "metricGroups": [
     {
       "key": "schools-1",
-      "title": "学校数（可住地100km²当たり）",
+      "title": "学校の密度と教員1人当たりの児童数",
       "rankingKeys": [
         "elementary-school-count-per-100km2-habitable",
         "junior-high-school-count-per-100km2-habitable",
-        "high-school-count-per-100km2-habitable"
-      ],
-      "defaultCheckedKeys": [
-        "elementary-school-count-per-100km2-habitable",
-        "junior-high-school-count-per-100km2-habitable"
-      ]
-    },
-    {
-      "key": "schools-2",
-      "title": "教員1人当たり小学校児童数",
-      "rankingKeys": [
+        "high-school-count-per-100km2-habitable",
         "elementary-school-students-per-teacher"
       ],
       "defaultCheckedKeys": [
+        "elementary-school-count-per-100km2-habitable",
         "elementary-school-students-per-teacher"
       ]
     },
     {
       "key": "higher-education",
-      "title": "県内大学入学割合（同県出身入学者中）",
+      "title": "県内の大学への入学・進学率・大学の数",
       "rankingKeys": [
-        "in-pref-university-entrance-ratio-by-highschool-origin"
+        "in-pref-university-entrance-ratio-by-highschool-origin",
+        "high-school-advancement-rate",
+        "university-count-per-100k"
       ],
       "defaultCheckedKeys": [
-        "in-pref-university-entrance-ratio-by-highschool-origin"
+        "in-pref-university-entrance-ratio-by-highschool-origin",
+        "high-school-advancement-rate"
       ]
     },
     {
       "key": "culture-1",
-      "title": "図書館・公民館数（人口100万人当たり）",
+      "title": "図書館・公民館の数と図書館の蔵書・貸出",
       "rankingKeys": [
         "library-count-per-million",
-        "public-hall-count-per-million"
-      ],
-      "defaultCheckedKeys": [
-        "library-count-per-million",
-        "public-hall-count-per-million"
-      ]
-    },
-    {
-      "key": "culture-2",
-      "title": "演芸・演劇・舞踊鑑賞の行動者率（10歳以上）",
-      "rankingKeys": [
-        "hobby-participation-rate-theater"
-      ],
-      "defaultCheckedKeys": [
-        "hobby-participation-rate-theater"
-      ]
-    },
-    {
-      "key": "school-environment-and-closures-1",
-      "title": "公立学校廃校発生数（2004〜2023年度累計）",
-      "rankingKeys": [
-        "public-school-closures-cumulative"
-      ],
-      "defaultCheckedKeys": [
-        "public-school-closures-cumulative"
-      ]
-    },
-    {
-      "key": "school-environment-and-closures-2",
-      "title": "小学校教育費",
-      "rankingKeys": [
-        "elementary-school-education-cost-per-student"
-      ],
-      "defaultCheckedKeys": [
-        "elementary-school-education-cost-per-student"
-      ]
-    },
-    {
-      "key": "higher-education-and-advancement-1",
-      "title": "高等学校卒業者の進学率",
-      "rankingKeys": [
-        "high-school-advancement-rate"
-      ],
-      "defaultCheckedKeys": [
-        "high-school-advancement-rate"
-      ]
-    },
-    {
-      "key": "higher-education-and-advancement-2",
-      "title": "大学数（人口10万人当たり）",
-      "rankingKeys": [
-        "university-count-per-100k"
-      ],
-      "defaultCheckedKeys": [
-        "university-count-per-100k"
-      ]
-    },
-    {
-      "key": "lifelong-learning-and-libraries-1",
-      "title": "図書館の蔵書冊数と貸出冊数の推移",
-      "rankingKeys": [
+        "public-hall-count-per-million",
         "library-books",
         "library-lending-books"
       ],
       "defaultCheckedKeys": [
-        "library-books",
+        "library-count-per-million",
         "library-lending-books"
-      ]
-    },
-    {
-      "key": "lifelong-learning-and-libraries-2",
-      "title": "商業実務・ビジネス関係の学習行動者率",
-      "rankingKeys": [
-        "study-participation-rate-business"
-      ],
-      "defaultCheckedKeys": [
-        "study-participation-rate-business"
       ]
     },
     {
       "key": "cultural-facilities-and-arts-1",
-      "title": "施設種別ごとの博物館等入館者数内訳",
+      "title": "博物館の数と入館者数",
       "rankingKeys": [
+        "total-museum-count",
         "registered-museum-visitors",
         "designated-museum-visitors",
         "museum-like-facility-visitors"
       ],
       "defaultCheckedKeys": [
-        "registered-museum-visitors"
+        "total-museum-count"
       ],
       "view": "tiles"
     },
     {
-      "key": "cultural-facilities-and-arts-2",
-      "title": "博物館総数",
-      "rankingKeys": [
-        "total-museum-count"
-      ],
-      "defaultCheckedKeys": [
-        "total-museum-count"
-      ]
-    },
-    {
-      "key": "cultural-facilities-and-arts-3",
-      "title": "美術博物館数",
-      "rankingKeys": [
-        "art-museum-count"
-      ],
-      "defaultCheckedKeys": [
-        "art-museum-count"
-      ]
-    },
-    {
       "key": "cultural-property-preservation-1",
-      "title": "県指定等文化財件数",
+      "title": "県指定の文化財と埋蔵文化財の専門職員",
       "rankingKeys": [
-        "prefecture-designated-cultural-property-count"
-      ],
-      "defaultCheckedKeys": [
-        "prefecture-designated-cultural-property-count"
-      ]
-    },
-    {
-      "key": "cultural-property-preservation-2",
-      "title": "県政府の文化財保護経費",
-      "rankingKeys": [
-        "prefectural-cultural-property-protection-expenditure"
-      ],
-      "defaultCheckedKeys": [
-        "prefectural-cultural-property-protection-expenditure"
-      ]
-    },
-    {
-      "key": "cultural-property-preservation-3",
-      "title": "埋蔵文化財専門職員数",
-      "rankingKeys": [
+        "prefecture-designated-cultural-property-count",
         "buried-cultural-property-specialist-count"
       ],
       "defaultCheckedKeys": [
-        "buried-cultural-property-specialist-count"
-      ]
+        "prefecture-designated-cultural-property-count"
+      ],
+      "view": "tiles"
     }
   ],
-  "charts": [
-    {
-      "componentKey": "theme-edu-higher-education-trend",
-      "componentType": "line-chart",
-      "title": "大学入学者の県内入学割合の推移",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "in-pref-university-entrance-ratio-by-highschool-origin",
-            "label": "県内大学入学割合（同県出身入学者中）",
-            "colorRole": "series-1"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "in-pref-university-entrance-ratio-by-highschool-origin"
-      ],
-      "sourceName": "総務省 社会・人口統計体系（学校基本調査）",
-      "sourceLink": "https://www.mext.go.jp/b_menu/toukei/chousa01/kihon/kekka/k_detail/2024.htm",
-      "gridColumnSpan": 12,
-      "dataSource": "ranking",
-      "sortOrder": 10,
-      "annotation": "当該県の高校出身の大学入学者が分母です。そのうち同じ県の大学へ入学した割合を示し、高校卒業者全体の大学進学率ではありません。",
-      "section": "higher-education"
-    },
-    {
-      "componentKey": "theme-edu-higher-education-trend-attainment",
-      "componentType": "line-chart",
-      "title": "卒業者総数に占める大学・大学院卒割合",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "final-education-university-graduate-school-ratio",
-            "label": "大学・大学院卒割合（卒業者総数中）",
-            "colorRole": "series-1"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "final-education-university-graduate-school-ratio"
-      ],
-      "sourceName": "総務省 社会・人口統計体系（国勢調査）",
-      "sourceLink": "https://www.e-stat.go.jp/koumoku/sihyo_keisansiki/E",
-      "gridColumnSpan": 12,
-      "dataSource": "ranking",
-      "sortOrder": 20,
-      "annotation": "国勢調査の最終学歴における卒業者総数が分母です。住民全員や当年の高校卒業者・大学入学者に対する割合ではありません。",
-      "section": "higher-education"
-    },
-    {
-      "componentKey": "education-culture-cultural-facilities-and-arts-composition-1",
-      "componentType": "composition-chart",
-      "title": "施設種別ごとの博物館等入館者数内訳（構成比）",
-      "componentProps": {
-        "seriesRefs": [
-          {
-            "metricKey": "registered-museum-visitors",
-            "label": "登録博物館の入館者数",
-            "colorRole": "series-1"
-          },
-          {
-            "metricKey": "designated-museum-visitors",
-            "label": "指定施設の入館者数",
-            "colorRole": "series-2"
-          },
-          {
-            "metricKey": "museum-like-facility-visitors",
-            "label": "博物館類似施設の入館者数",
-            "colorRole": "series-3"
-          }
-        ]
-      },
-      "relatedRankingKeys": [
-        "registered-museum-visitors",
-        "designated-museum-visitors",
-        "museum-like-facility-visitors"
-      ],
-      "sourceName": "社会教育調査",
-      "sourceLink": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040439522&fileKind=0",
-      "gridColumnSpan": 12,
-      "gridColumnSpanTablet": null,
-      "gridColumnSpanSm": null,
-      "dataSource": "ranking",
-      "section": "cultural-facilities-and-arts",
-      "sortOrder": 100
-    }
-  ],
+  "charts": [],
   "evidenceTopics": [
     {
       "key": "facility-access",
@@ -825,9 +626,6 @@
       "relatedThemeKeys": [
         "labor-mobility",
         "population-dynamics"
-      ],
-      "relatedChartKeys": [
-        "theme-edu-higher-education-trend"
       ]
     },
     {
@@ -870,85 +668,45 @@
       "title": "学校の配置と規模",
       "description": "可住地100km²当たりの学校数と教員1人当たり小学校児童数を分けて確認します。教員1人当たり児童数は1学級の児童数ではありません。",
       "metricGroupKeys": [
-        "schools-1",
-        "schools-2"
+        "schools-1"
       ]
     },
     {
       "key": "higher-education",
-      "title": "高等教育へどう進むか",
-      "description": "当該県の高校出身大学入学者に占める県内大学入学者の割合と、卒業者総数に占める大学・大学院卒の割合は、対象・分母が異なります。",
+      "title": "地元の大学へ進むか、県外へ出るか",
+      "description": "県内大学入学割合は、その県の高校出身の大学入学者が分母で、そのうち同じ県の大学へ入学した割合です。高校卒業者全体の大学進学率ではありません。高等学校卒業者の進学率は高校卒業者が分母です。",
       "metricGroupKeys": [
         "higher-education"
       ],
-      "chartKeys": [
-        "theme-edu-higher-education-trend",
-        "theme-edu-higher-education-trend-attainment"
-      ]
+      "embeddedSectionKeys": [
+        "graduation-paths"
+      ],
+      "concern": "地元に大学が少なく進学時に県外へ流出してしまわないかや選択肢の少なさが心配です。"
     },
     {
       "key": "culture",
-      "title": "文化・社会教育の施設",
-      "description": "人口100万人当たりの図書館・公民館数と住民の鑑賞行動を分けて確認します。鑑賞行動者率は10歳以上の演芸・演劇・舞踊等が対象で、2021年の感染症流行下の調査です。",
+      "title": "図書館や公民館は身近にあり、使われているか",
+      "description": "人口100万人当たりの図書館・公民館の数と、図書館の蔵書冊数・貸出冊数を確かめます。",
       "metricGroupKeys": [
-        "culture-1",
-        "culture-2"
-      ]
-    },
-    {
-      "key": "school-environment-and-closures",
-      "title": "身近な学校環境や小中学校の統廃合リスクはどう推移しているか",
-      "concern": "少子化に伴う学校の統廃合や通学距離の遠大化、教員の負担感が気になります。",
-      "metricGroupKeys": [
-        "school-environment-and-closures-1",
-        "school-environment-and-closures-2"
-      ]
-    },
-    {
-      "key": "higher-education-and-advancement",
-      "title": "地元での進学機会や大学の選択肢は十分にあるか",
-      "concern": "地元に大学が少なく進学時に県外へ流出してしまわないかや選択肢の少なさが心配です。",
-      "metricGroupKeys": [
-        "higher-education-and-advancement-1",
-        "higher-education-and-advancement-2"
+        "culture-1"
       ],
-      "embeddedSectionKeys": [
-        "graduation-paths"
-      ]
-    },
-    {
-      "key": "lifelong-learning-and-libraries",
-      "title": "図書館や公民館など身近な生涯学習の環境は整っているか",
-      "concern": "身近に図書館や公民館があり、読書や学び直しができる環境があるか気になります。",
-      "metricGroupKeys": [
-        "lifelong-learning-and-libraries-1",
-        "lifelong-learning-and-libraries-2"
-      ]
+      "concern": "身近に図書館や公民館があり、読書や学び直しができる環境があるか気になります。"
     },
     {
       "key": "cultural-facilities-and-arts",
       "title": "博物館や美術鑑賞など文化・芸術に触れる機会はあるか",
       "concern": "地域で美術鑑賞や演劇などの文化芸術活動に親しむ施設や機会があるか不安です。",
       "metricGroupKeys": [
-        "cultural-facilities-and-arts-1",
-        "cultural-facilities-and-arts-2",
-        "cultural-facilities-and-arts-3"
+        "cultural-facilities-and-arts-1"
       ],
-      "chartKeys": [
-        "education-culture-cultural-facilities-and-arts-composition-1"
-      ]
+      "description": "博物館の数は2015年、入館者数は2023年の値で、対象年が違います。"
     },
     {
       "key": "cultural-property-preservation",
       "title": "地域の歴史的文化財の保護や専門体制は維持されているか",
       "concern": "地域の歴史的な文化財や遺跡が適切に保護され後世に継承されているか気になります。",
       "metricGroupKeys": [
-        "cultural-property-preservation-1",
-        "cultural-property-preservation-2",
-        "cultural-property-preservation-3"
-      ],
-      "embeddedSectionKeys": [
-        "cultural-heritage-locations"
+        "cultural-property-preservation-1"
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "generatedFrom": "collectThemeDataDependenciesWithProvenance(THEME_CATALOGS)",
-  "totalMetricRefs": 214,
-  "distinctMetricRefs": 198,
+  "totalMetricRefs": 206,
+  "distinctMetricRefs": 190,
   "minTrendYears": 5,
   "trendCharts": [
     {
@@ -30,14 +30,6 @@
       "metricKeys": [
         "maximum-temperature",
         "lowest-temperature"
-      ]
-    },
-    {
-      "themeKey": "education-culture",
-      "componentKey": "theme-edu-higher-education-trend",
-      "title": "大学入学者の県内入学割合の推移",
-      "metricKeys": [
-        "in-pref-university-entrance-ratio-by-highschool-origin"
       ]
     },
     {
@@ -96,22 +88,6 @@
       "metricKeys": [
         "port-cargo-export",
         "port-cargo-import"
-      ]
-    },
-    {
-      "themeKey": "railway",
-      "componentKey": "railway-passenger-trend",
-      "title": "民鉄輸送人員の推移",
-      "metricKeys": [
-        "private-railway-passenger-transport"
-      ]
-    },
-    {
-      "themeKey": "railway",
-      "componentKey": "railway-freight-trend",
-      "title": "JR貨物発送量の推移",
-      "metricKeys": [
-        "jr-freight-shipment"
       ]
     },
     {
@@ -518,14 +494,6 @@
       "expectedConfigHash": "c70ba9d36e19c3e6"
     },
     {
-      "metricKey": "designated-museum-visitors",
-      "themeKey": "education-culture",
-      "componentKey": "education-culture-cultural-facilities-and-arts-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "3b4c4683883b0612"
-    },
-    {
       "metricKey": "domestic-package-tour-consumption-expenditure",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-travel",
@@ -540,14 +508,6 @@
       "componentType": "line-chart",
       "expectedUnit": "％",
       "expectedConfigHash": "df9c6ab40bd32317"
-    },
-    {
-      "metricKey": "final-education-university-graduate-school-ratio",
-      "themeKey": "education-culture",
-      "componentKey": "theme-edu-higher-education-trend-attainment",
-      "componentType": "line-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "fc83c0f732281c98"
     },
     {
       "metricKey": "fire-deaths-per-100k",
@@ -750,14 +710,6 @@
       "expectedConfigHash": "0632e01d098405fe"
     },
     {
-      "metricKey": "in-pref-university-entrance-ratio-by-highschool-origin",
-      "themeKey": "education-culture",
-      "componentKey": "theme-edu-higher-education-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "％",
-      "expectedConfigHash": "ac7bdadbb9ae9a84"
-    },
-    {
       "metricKey": "intellectual-crime-per-100k",
       "themeKey": "safety",
       "componentKey": "safety-crime-types-donut",
@@ -780,22 +732,6 @@
       "componentType": "line-chart",
       "expectedUnit": "％",
       "expectedConfigHash": "09c62e2143299426"
-    },
-    {
-      "metricKey": "jr-freight-shipment",
-      "themeKey": "railway",
-      "componentKey": "railway-freight-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "トン",
-      "expectedConfigHash": "54702f8900e3b116"
-    },
-    {
-      "metricKey": "jr-passenger-transport",
-      "themeKey": "railway",
-      "componentKey": "railway-passenger-trend-jr",
-      "componentType": "line-chart",
-      "expectedUnit": "千人",
-      "expectedConfigHash": "f5db56c7cae2e704"
     },
     {
       "metricKey": "katsuobushi-consumption-quantity",
@@ -916,14 +852,6 @@
       "componentType": "line-chart",
       "expectedUnit": "g",
       "expectedConfigHash": "1a75940808ceef9b"
-    },
-    {
-      "metricKey": "museum-like-facility-visitors",
-      "themeKey": "education-culture",
-      "componentKey": "education-culture-cultural-facilities-and-arts-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "b0ce21c6a8a06c71"
     },
     {
       "metricKey": "national-medical-expense-per-person",
@@ -1094,14 +1022,6 @@
       "expectedConfigHash": "3adbe02c80958a27"
     },
     {
-      "metricKey": "private-railway-passenger-transport",
-      "themeKey": "railway",
-      "componentKey": "railway-passenger-trend",
-      "componentType": "line-chart",
-      "expectedUnit": "千人",
-      "expectedConfigHash": "17c063fa3045cce5"
-    },
-    {
       "metricKey": "ramen-dining-consumption-expenditure",
       "themeKey": "household-food-spending",
       "componentKey": "household-food-spending-trend-dining-cuisines",
@@ -1180,14 +1100,6 @@
       "componentType": "composition-chart",
       "expectedUnit": "千t-CO₂",
       "expectedConfigHash": "abadda9630686945"
-    },
-    {
-      "metricKey": "registered-museum-visitors",
-      "themeKey": "education-culture",
-      "componentKey": "education-culture-cultural-facilities-and-arts-composition-1",
-      "componentType": "composition-chart",
-      "expectedUnit": "人",
-      "expectedConfigHash": "3b4c4683883b0612"
     },
     {
       "metricKey": "rice-consumption-expenditure",

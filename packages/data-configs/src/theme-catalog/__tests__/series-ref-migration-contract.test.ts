@@ -64,7 +64,7 @@ describe("CROSS-PAGE-DATA-SSOT-01 exact migration contract", () => {
       "real-public-debt-service-ratio", "future-burden-ratio",
     ]));
     const extensions = catalog.sections?.filter((section) => !section.embeddedSectionKeys?.length) ?? [];
-    expect(extensions.map(({ key }) => key)).toEqual(["candidate-50", "candidate-92", "candidate-122", "candidate-123", "candidate-125"]);
+    expect(extensions.map(({ key }) => key)).toEqual(["candidate-125"]); // 2026-12-12 に 4 章を全指標へ回した (歳出の構成は財政の流れの埋め込みが受け持つ)
     for (const section of extensions) {
       expect(section.metricGroupKeys.length).toBeGreaterThan(0);
       for (const key of section.metricGroupKeys) {
