@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T09:06:00.521Z",
+  "generatedAt": "2026-12-13T09:14:02.194Z",
   "auditAt": "2026-12-12T08:14:54.844Z",
   "findings": [
     {
@@ -78,14 +78,14 @@
       "metric_key": null,
       "severity": "medium",
       "detail": "[mobile-390/medium] モバイル 2〜3 枚目、「全40件のランキング」の表（category の人口・世帯ページも同じ）: 「単位」列が右端で切れ、「分類」列は画面外にあって見えない。タブレット以上では全列が見えているので、モバイルだけ情報が欠ける。 → モバイルでは単位を値のセルに含めるか、分類列を隠して列数を減らす。\n[desktop-1440/low] デスクトップ 2 枚目、「全40件のランキング」の「年」列: 「最深積雪」「年間曇天日数」は 2007 年、「湖沼数」は 2005 年と、他の行（2024 年）より大きく古いが、表では同じ見た目で並び、古さが分からない。 → 古い年の行は年を薄く表示するか、注記を付ける。",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
-      "fixed_at": null,
+      "fixed_at": "2026-12-13T09:11:16.075Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "カテゴリの一覧の表 (CategoryRankingListClient) から単位だけの列を外し (1 位のセルが「北海道 226.9万ha」と単位を持つ)、1 位と分類の列を折り返せる幅にした。localhost の 375px で表の幅 343 / 中身 343 (旧 520) で、分類の列まで見える。一覧の最新年より 5 年を超えて古い年 (2007・2005) は薄く書き、ツールチップで古さを示す"
     },
     {
       "key": "agent|geo-analysis",
@@ -231,14 +231,14 @@
       "metric_key": null,
       "severity": "low",
       "detail": "[mobile-390/low] スマホ 2〜4 枚目、各テーマカードの説明文: 説明文が「事業所統計は2021年6月1日、県内総…」のように文の途中で省略され、重要な注記が読めない。カードにはリンクだとわかる矢印などもない。 → 説明文は完結する短さに整え、カードに遷移できることが分かる表示を足す。",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-13T09:12:06.121Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "日本のページ (app/japan/page.tsx) のテーマカードの説明の 2 行切り (line-clamp-2) を外し、カードの下に「テーマを見る ›」を足した。localhost の 375px で説明が切れるカード 29/44 → 0/44"
     },
     {
       "key": "agent|other--municipalities-pref-ranking",
@@ -282,14 +282,14 @@
       "metric_key": null,
       "severity": "low",
       "detail": "[desktop-1440/low] デスクトップ 1 枚目、各カードの分布グラフ（「65歳以上人口割合」など）: カードの幅が広いのにグラフは中央の約 240px だけで、両端の目盛り「20% 未満」「52% 以上」がグラフから大きく離れて浮いている。目盛りがどの端に対応するのか分かりにくい。 → グラフをカード幅いっぱいに広げるか、目盛りをグラフの端に寄せる。",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-10-31",
       "last_seen": "2026-12-06",
-      "fixed_at": null,
+      "fixed_at": "2026-12-13T09:12:38.994Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": "修正の本番反映後も 2026-12-06 の週次で再検出 (前回: 市区町村テーマの指標カードの分布の棒 (MiniDistributionBars) の下に横軸の最小・最大を単位つきで添えた (裾を畳んだビンは「未満」「以上」)。端の値の書式はランキングのヒストグラムと共通の distribution-edge-labels)"
+      "note": "MiniDistributionBars の SVG に preserveAspectRatio=none を付け、棒をカードの幅いっぱいに伸ばした (旧: 比率を保って中央 240px)。localhost の市区町村テーマで棒の左右端 289–606px と端の値 288–607px がそろう"
     },
     {
       "key": "agent|other--search",
@@ -299,14 +299,14 @@
       "metric_key": null,
       "severity": "medium",
       "detail": "[mobile-390/medium] モバイル 2 枚目の中ほど、検索結果の間に挟まる「詳細を見る」の枠（タブレット 2 枚目、デスクトップ 2 枚目も同様）: 検索結果の行と同じ幅の枠が結果の途中に入り、「地図を見る」「製造業」「旅行を計画する」が検索結果の一部に見える。検索語の「人口」とも関係が薄い。 → 広告枠と分かる表示にして、結果リストの外（末尾や右サイド）に出す。\n[mobile-390/low] モバイル 1〜3 枚目、「人口集中地区人口密度」「総人口」「外国人人口」の結果行: 同じ題名の結果が複数あり、区別は「ランキング」「市区町村ランキング」のタグと小さな副題だけである。「外国人人口」は 3 件が並び、副題の違いが目立たず、どれを開くか迷う。 → 題名に対象（都道府県／市区町村、国籍など）を含めるか、副題を目立つ位置に出す。",
-      "status": "pending",
+      "status": "owner",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
-      "card": null,
-      "note": ""
+      "resolved_at": "2026-12-13",
+      "resolved_by": "owner",
+      "card": "ADSENSE-FORMAT-EXPERIMENT-01",
+      "note": "同じ題名の結果の見分け (低) は直した: 副題を題名の下に濃い文字で出す (SearchResults.tsx)。localhost の「人口」で同題名 5 組の結果はどれもバッジと副題の組が互いに違う。残る『詳細を見る』の枠は検索の広告の段 (SEARCH_AD_ROW_AFTER・2026-11-12 オーナー決定) で、置き場所・PR 表記は広告の判断"
     },
     {
       "key": "agent|prefecture-detail",
@@ -401,14 +401,14 @@
       "metric_key": null,
       "severity": "medium",
       "detail": "[mobile-390/medium] スマホ 3 枚目、「総人口の推移」のグラフと見出し右の「2025年」: 推移グラフに縦軸・横軸の目盛りや年がなく、いつからいつまでの推移か読み取れない。見出し右は「2025年」のみで、「合計：12,297万人 平均：262万人」も推移グラフで何を合計・平均した値か分かりにくい。タブレットでも同様。 → 横軸に開始年と終了年を表示し、合計・平均が何の値かをラベルで補う。\n[mobile-390/medium] スマホ 4 枚目、「データの考察 AI生成」の直下〜「総人口についてよくある質問」までの約 300px: アコーディオンの下に何も表示されない大きな白い空白が続く。タブレット 1〜2 枚目、デスクトップ 2 枚目の同じ位置にもある。読み込み前のプレースホルダーが残っているように見える。 → 高さを固定している要素を内容に合わせるか、空のときは領域ごと畳む。",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-09-24",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-13T09:09:40.528Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": "修正の本番反映後も 2026-12-06 の週次で再検出 (前回: ChartPanel の見出しを、操作があり説明が無いときは折り返す横並び (flex-wrap) にし、入りきらない年の選択を次の行の右へ回す。題名を語の途中で折らない。ChartPanel.test に回帰テスト。見た目は手元で未確認 (dev サーバー不使用))"
+      "note": "推移の図に最初と最後の年を出し (NumericTrendChart の showYearRange。localhost の総人口で 1975・2025)、合計・平均の名前を「47都道府県の合計」「1県あたりの平均」にした。2 つ目の『データの考察の下の約 300px の空白』は、localhost で測ると本文の AdSense の枠 (@container の div・高さ 312px) が高さを先に取っている分で、読み込み前の仮表示ではない。枠の置き場所と高さは広告の判断なので ADSENSE-FORMAT-EXPERIMENT-01 の範囲"
     },
     {
       "key": "agent|ranking--index",
@@ -503,14 +503,14 @@
       "metric_key": null,
       "severity": "high",
       "detail": "[mobile-390/high] スマホ 3 枚目の下部、「健康保険事業年報」と「国民医療費」の間: 「詳細を見る」とラベルされたリンクチップ群（集客ツールを試す・世論調査を見る・診断テストを試す等）が一覧の行の間に割り込み、区切り線もなく、リストの一部のように見える。広告なのか調査なのか分からず、一覧の流れも途切れる。 → リストの外に余白と区切りを付けて置き、広告ならPR表記を付けるか、一覧の途中への差し込みをやめる。\n[desktop-1440/medium] デスクトップ 2〜3 枚目、「生命表」「平均余命」ほかの調査カード内: 「平均余命・平均余命・平均余命」「事業所数×3」「消費者物価指数変化率×3」「政府管掌健康保険受診金額×2」など、同じ名前の指標が並び、何が違うのか分からない。スマホ・タブレットでも同じ。 → 指標名に性別・年齢・区分などの違いを付けるか、重複を 1 件にまとめて件数表示にする。",
-      "status": "pending",
+      "status": "owner",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
-      "card": null,
-      "note": ""
+      "resolved_at": "2026-12-13",
+      "resolved_by": "owner",
+      "card": "ADSENSE-FORMAT-EXPERIMENT-01",
+      "note": "同じ名前の指標が並ぶ件 (中) は直した: 同じカードで短い名前が重なるときだけ補足 (性別・分母) を付ける (app/survey/page.tsx)。localhost の /survey で 151 カード中、名前が重なるカード 0。残る『詳細を見る』の枠は一覧のインフィード広告 (SURVEY_INDEX_INFEED・2026-11-13 オーナー決定) で、置き場所・PR 表記は広告の判断"
     },
     {
       "key": "agent|survey--police",
@@ -10601,14 +10601,14 @@
       "metric_key": "mobile_page_height",
       "severity": "warning",
       "detail": "mobile_page_height = 101597 (閾値 <= 8800)",
-      "status": "pending",
+      "status": "owner",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
-      "card": null,
-      "note": ""
+      "resolved_at": "2026-12-13",
+      "resolved_by": "owner",
+      "card": "PAGE-HEIGHT-BUDGET-01",
+      "note": "「人口」は 314 件を 1 ページに並べる設計 (SearchResults.tsx 冒頭・2026-11-12 オーナー決定) で、localhost の実測は 58,251px (指摘時 101,597px)。8,800px に収めるには件数を切るかページ送りを入れる必要があり、閾値か設計の判断になるので PAGE-HEIGHT-BUDGET-01 に寄せる"
     },
     {
       "key": "machine|https://stats47.jp/search?q=%E4%BA%BA%E5%8F%A3|overlapping_tap_targets",
@@ -11111,14 +11111,14 @@
       "metric_key": "unit_symbol_mixing",
       "severity": "warning",
       "detail": "unit_symbol_mixing: 1 URL (最大 1、閾値 <= 0)。例: https://stats47.jp/ranking/main-road-paving-rate",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-10-04",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-13T09:09:40.787Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": "再発 (2026-12-06 の週次で再検出)"
+      "note": "全角の％は『このランキングを読み解く』に出るブログの題 (主要道路舗装率100％…) だった。ContentNavigation と RelatedArticles で題を normalizeUnitsInText (§2.7) に通し、localhost の main-road-paving-rate で全角％ 0 件"
     },
     {
       "key": "machine|survey|internal_jargon_terms",

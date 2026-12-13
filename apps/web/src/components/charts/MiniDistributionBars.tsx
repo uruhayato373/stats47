@@ -43,6 +43,9 @@ export function MiniDistributionBars({ bins, unit, className }: Props) {
         viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
         width="100%"
         height={HEIGHT}
+        // 棒だけの図なので横に伸ばしてカードの幅いっぱいに描く。比率を保つと広いカードで中央の 240px だけになり、
+        // 下の端の値 (カードの両端) と棒の端が離れていた (UI-FIX-OTHER-MUNICIPALITIES-THEME-20261206)
+        preserveAspectRatio="none"
         aria-hidden
       >
         {bins.map((bin, index) => {

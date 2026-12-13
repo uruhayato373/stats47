@@ -1,12 +1,14 @@
 import { useId, type ReactNode } from 'react';
 
 import { PanelGrid } from '@stats47/components';
+import { normalizeUnitsInText } from '@stats47/data-configs/unit';
 import { Newspaper } from 'lucide-react';
 
 import { ArticleTeaserCard, CardGrid } from '@/components/surface';
 
 import { NavImpressionTracker } from '@/lib/analytics/components/NavImpressionTracker';
 import { blogThumbnailUrl } from '@/lib/metadata/ogp-image';
+
 
 import type { ContentRecommendation } from '@stats47/data-configs/content/navigation';
 
@@ -35,7 +37,7 @@ export function RelatedArticles({ items, surface, children, insertAfter }: Relat
             key={item.id}
             contentId={item.id}
             href={item.href}
-            title={item.title}
+            title={normalizeUnitsInText(item.title)}
             thumbnail={{ lightSrc: blogThumbnailUrl(item.key, 'light'), darkSrc: blogThumbnailUrl(item.key, 'dark') }}
             navSurface={surface}
           />

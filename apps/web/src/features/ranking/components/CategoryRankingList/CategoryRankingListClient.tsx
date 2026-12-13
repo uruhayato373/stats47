@@ -3,7 +3,6 @@
 
 import { DataTable } from "@stats47/components";
 import { hrefFor } from "@stats47/data-configs/content/href";
-import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 
 import Link from "@/components/atoms/SiteLink";
 
@@ -25,8 +24,17 @@ export interface CategoryRankingListItem {
 }
 
 /** モバイルではタイトル+年のみ、md以上で属性・基準・単位を表示 */
+/** 一覧の最新年からこの年数より古い年は薄く書き、古さが分かるようにする (UI-FIX-CATEGORY-LANDWEATHER-20261206) */
+const STALE_YEAR_GAP = 5;
+
+function leadingYear(value: string | null | undefined): number | null {
+  const year = Number.parseInt(value ?? "", 10);
+  return Number.isFinite(year) ? year : null;
+}
+
 function columnsForSurface(
   surface: Extract<NavSurface, "category_ranking_list" | "survey_ranking">,
+  newestYear: number | null,
 ): ColumnDef<CategoryRankingListItem>[] {
   return [
     {
@@ -54,19 +62,22 @@ function columnsForSurface(
       accessorKey: "top1",
       header: "1位",
       cell: ({ getValue }) => getValue<string | null>() ?? "—",
-      meta: { width: "160px" },
+      // 1 位のセルは「北海道 226.9万ha」と単位まで持つので、単位だけの列は置かない。
+      // 県名と値の間で折り返せるようにして、375px でも分類の列まで画面に収める (UI-FIX-CATEGORY-LANDWEATHER-20261206)
+      meta: { width: "100px", wrap: true },
     },
     {
       accessorKey: "latestYear",
       header: "年",
-      cell: ({ getValue }) => getValue<string>(),
-      meta: { width: "60px" },
-    },
-    {
-      accessorKey: "unit",
-      header: "単位",
-      cell: ({ getValue }) => formatUnitForDisplay(getValue<string>()),
-      meta: { width: "80px" },
+      cell: ({ getValue }) => {
+        const label = getValue<string>();
+        const year = leadingYear(label);
+        const isStale = newestYear !== null && year !== null && newestYear - year > STALE_YEAR_GAP;
+        return isStale
+          ? <span className="text-muted-foreground" title={`一覧の最新 (${newestYear}年) より${newestYear - year}年古い`}>{label}</span>
+          : label;
+      },
+      meta: { width: "52px" },
     },
   ];
 }
@@ -80,7 +91,8 @@ interface CategoryRankingTableProps {
 
 export function CategoryRankingTable({ items, topicOptions, trackingSurface = "category_ranking_list" }: CategoryRankingTableProps) {
   const searchable = topicOptions !== undefined;
-  const columns = columnsForSurface(trackingSurface);
+  const years = items.map((item) => leadingYear(item.latestYear)).filter((year): year is number => year !== null);
+  const columns = columnsForSurface(trackingSurface, years.length > 0 ? Math.max(...years) : null);
   const tableColumns: ColumnDef<CategoryRankingListItem>[] = searchable
     ? [
         ...columns,
@@ -89,7 +101,8 @@ export function CategoryRankingTable({ items, topicOptions, trackingSurface = "c
           header: "分類",
           cell: ({ getValue }) => getValue<string>() || "その他",
           meta: {
-            width: "120px",
+            width: "84px",
+            wrap: true,
             filterable: true,
             filterType: "select",
             filterOptions: topicOptions,
@@ -107,7 +120,7 @@ export function CategoryRankingTable({ items, topicOptions, trackingSurface = "c
       showIndex={false}
       getRowId={(row) => `${row.rankingKey}-${row.areaType}`}
       ariaLabel="すべてのランキング"
-      caption="ランキングのタイトル・1位・年・単位の一覧"
+      caption="ランキングのタイトル・1位と値・年の一覧"
     />
   );
 }

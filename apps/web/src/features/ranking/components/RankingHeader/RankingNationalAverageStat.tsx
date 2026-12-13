@@ -79,8 +79,8 @@ export function RankingNationalAverageStat({
     domainPolicy: { mode: "zero" } as const,
   } : undefined;
   const summaryValues = hasTotal ? [
-    { label: "合計", value: selectedPoint?.total ?? null, description: "47都道府県の合計" },
-    { label: "平均", value: selectedPoint?.mean ?? null, description: simpleMeanLabel(selectedPoint?.count ?? 0) },
+    { label: `${selectedPoint?.count ?? PREFECTURE_COUNT}都道府県の合計`, value: selectedPoint?.total ?? null, description: "47都道府県の合計" },
+    { label: "1県あたりの平均", value: selectedPoint?.mean ?? null, description: simpleMeanLabel(selectedPoint?.count ?? 0) },
   ] : [{
     label: figure.kind === "simple-mean" ? "平均" : figure.kind === "national-total" ? "合計" : "全国値",
     value: figure.value,
@@ -116,6 +116,7 @@ export function RankingNationalAverageStat({
           formatValue={(value) => formatRankingValue(value, precision, factor)}
           fillHeight
           showAxes={false}
+          showYearRange
           areaSeries={areaSeries}
           lineColor={lineColor}
           formatYear={(year) => series.find((point) => point.year === year)?.yearName ?? `${year}年`}

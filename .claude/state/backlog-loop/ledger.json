@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T09:06:20.830Z",
+  "updatedAt": "2026-12-13T09:14:46.925Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -18590,6 +18590,251 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-12-13T09:06:01.116Z"
+    },
+    "UI-FIX-RANKING-20261206": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:14:46.781Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "apps/web vitest (charts/ranking/search/content-navigation)",
+              "tsc apps/web",
+              "localhost 375px 実測"
+            ],
+            "pass": true
+          },
+          "evidence": "ui-findings --assert-handled data/page-quality/backlog-batches/UI-FIX-RANKING-20261206.txt が全件処理済み",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:14:46.781Z"
+    },
+    "UI-FIX-CATEGORY-LANDWEATHER-20261206": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:14:46.805Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "apps/web vitest (charts/ranking/search/content-navigation)",
+              "tsc apps/web",
+              "localhost 375px 実測"
+            ],
+            "pass": true
+          },
+          "evidence": "ui-findings --assert-handled data/page-quality/backlog-batches/UI-FIX-CATEGORY-LANDWEATHER-20261206.txt が全件処理済み",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:14:46.805Z"
+    },
+    "UI-FIX-OTHER-JAPAN-20261212": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:14:46.829Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "apps/web vitest (charts/ranking/search/content-navigation)",
+              "tsc apps/web",
+              "localhost 375px 実測"
+            ],
+            "pass": true
+          },
+          "evidence": "ui-findings --assert-handled data/page-quality/backlog-batches/UI-FIX-OTHER-JAPAN-20261212.txt が全件処理済み",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:14:46.829Z"
+    },
+    "UI-FIX-OTHER-MUNICIPALITIES-THEME-20261206": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:14:46.854Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "apps/web vitest (charts/ranking/search/content-navigation)",
+              "tsc apps/web",
+              "localhost 375px 実測"
+            ],
+            "pass": true
+          },
+          "evidence": "ui-findings --assert-handled data/page-quality/backlog-batches/UI-FIX-OTHER-MUNICIPALITIES-THEME-20261206.txt が全件処理済み",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:14:46.854Z"
+    },
+    "UI-FIX-OTHER-SEARCH-20261206": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:14:46.878Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "apps/web vitest (charts/ranking/search/content-navigation)",
+              "tsc apps/web",
+              "localhost 375px 実測"
+            ],
+            "pass": true
+          },
+          "evidence": "ui-findings --assert-handled data/page-quality/backlog-batches/UI-FIX-OTHER-SEARCH-20261206.txt が全件処理済み",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:14:46.878Z"
+    },
+    "UI-FIX-SURVEY-INDEX-20261212": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:14:46.901Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "apps/web vitest (charts/ranking/search/content-navigation)",
+              "tsc apps/web",
+              "localhost 375px 実測"
+            ],
+            "pass": true
+          },
+          "evidence": "ui-findings --assert-handled data/page-quality/backlog-batches/UI-FIX-SURVEY-INDEX-20261212.txt が全件処理済み",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:14:46.901Z"
+    },
+    "UI-FIX-OTHER-20261206": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:14:46.925Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "apps/web vitest (charts/ranking/search/content-navigation)",
+              "tsc apps/web",
+              "localhost 375px 実測"
+            ],
+            "pass": true
+          },
+          "evidence": "ui-findings --assert-handled data/page-quality/backlog-batches/UI-FIX-OTHER-20261206.txt が全件処理済み",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:14:46.925Z"
     }
   }
 }

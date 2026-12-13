@@ -133,8 +133,10 @@ function RankingResultCard({ result }: { result: SearchResult }) {
                                 <h3 className="text-base font-semibold group-hover:text-primary transition-colors leading-snug">
                                     {result.title}
                                 </h3>
+                                {/* 同じ題名の結果 (総人口・外国人人口など) は副題 (人口10万人当たり・国籍など) でしか見分けられないので、
+                                    題名に続く濃い文字で出す (UI-FIX-OTHER-SEARCH-20261206) */}
                                 {result.subtitle && (
-                                    <p className="text-sm text-muted-foreground mt-0.5">
+                                    <p className="text-sm font-medium text-foreground mt-0.5">
                                         {result.subtitle}
                                     </p>
                                 )}

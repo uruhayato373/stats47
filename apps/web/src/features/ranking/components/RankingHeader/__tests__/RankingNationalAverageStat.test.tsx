@@ -17,10 +17,12 @@ describe('RankingNationalAverageStat', () => {
     const { container } = render(<RankingNationalAverageStat metricTitle="総人口" figure={figure} unit="人"
       series={[point(2020, 10, 470), point(2024, 20, 940)]} yearName="2024年" precision={0} presentation={presentation} />);
     expect(screen.getByRole('heading', { name: '総人口の推移' })).toBeTruthy();
-    expect([...container.querySelectorAll('dt')].map((node) => node.textContent)).toEqual(['合計：', '平均：']);
+    expect([...container.querySelectorAll('dt')].map((node) => node.textContent)).toEqual(['47都道府県の合計：', '1県あたりの平均：']);
     expect([...container.querySelectorAll('dd')].map((node) => node.textContent)).toEqual(['940人', '20人']);
     expect(container.querySelector('[data-selected-year]')).toBeNull();
-    expect(container.querySelectorAll('circle, svg text')).toHaveLength(0);
+    expect(container.querySelectorAll('circle')).toHaveLength(0);
+    // 軸の目盛りは出さないが、いつからいつまでの推移かを最初と最後の年で示す (UI-FIX-RANKING-20261206)
+    expect([...container.querySelectorAll('svg text')].map((node) => node.textContent)).toEqual(['2020', '2024']);
     expect(screen.queryByText('単純平均')).toBeNull();
     fireEvent.focus(screen.getByRole('slider'));
     const tooltip = document.getElementById('prefecture-map-tooltip')!;

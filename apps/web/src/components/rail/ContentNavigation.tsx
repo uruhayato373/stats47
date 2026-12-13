@@ -1,9 +1,12 @@
 import type { ReactNode } from 'react';
 
+import { normalizeUnitsInText } from '@stats47/data-configs/unit';
+
 import { RailLinksCard } from '@/components/rail';
 
 import type { NavSurface } from '@/lib/analytics/events';
 import { blogThumbnailUrl } from '@/lib/metadata/ogp-image';
+
 
 import type { ContentRecommendation } from '@stats47/data-configs/content/navigation';
 
@@ -55,7 +58,8 @@ export function ContentNavigation({
         contentId: item.id,
         trackingLabel: item.id,
         href: item.href,
-        label: item.title,
+        // 記事・生成文の題の「％」「ｈａ」を本文と同じ半角にそろえる (unit-semantics-standards §2.7。UI-FIX-RANKING-20261206)
+        label: normalizeUnitsInText(item.title),
         description: showReason ? item.reason : undefined,
         icon: itemIcon?.(item),
         ...(item.kind === 'blog'
