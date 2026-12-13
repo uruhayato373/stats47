@@ -748,6 +748,18 @@
       "status": "verified",
       "lastVerifiedAt": "2026-12-12",
       "notes": "毎年12月末現在の宗教法人数・教師数・信者数等を年版の PDF で公開 (平成7年版〜令和7年版)。都道府県別の表は PDF の第2部にあり、Excel・CSV は無い。bunka.go.jp は文部科学省ウェブサイト利用規約 (PDL1.0 準拠・商用利用可) の対象。"
+    },
+    {
+      "id": "meti-traditional-crafts",
+      "name": "伝統的工芸品",
+      "publisher": "経済産業省",
+      "kind": "government-portal",
+      "homepageUrl": "https://www.meti.go.jp/policy/mono_info_service/mono/nichiyo-densan/",
+      "termsUrl": "https://www.meti.go.jp/main/rules.html",
+      "isOfficial": true,
+      "status": "partially-verified",
+      "lastVerifiedAt": "2026-12-13",
+      "notes": "一覧ページは Mac の curl で 200、利用規約のページ (main/rules.html) は 403 で本文を確かめていない。CI からの取得の可否は未確認。"
     }
   ]
 }

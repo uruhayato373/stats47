@@ -2762,6 +2762,16 @@
         ]
       },
       "version": "latest-published-at"
+    },
+    {
+      "datasetId": "meti-traditional-crafts-list",
+      "fetch": {
+        "type": "http-file",
+        "urls": [
+          "https://www.meti.go.jp/policy/mono_info_service/mono/nichiyo-densan/xlsx/list_20251027.xlsx"
+        ]
+      },
+      "version": "initial"
     }
   ]
 }

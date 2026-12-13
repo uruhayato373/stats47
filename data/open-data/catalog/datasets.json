@@ -6793,6 +6793,53 @@
         ],
         "notes": "2026-12-12 に令和7年版 PDF (222 ページ、3,532,674 bytes、SHA-256 先頭 16 桁 6018d32aba61cd18、Last-Modified 2026-03-27) と概要 PDF を取得して開いた。県別の表は PDF の 50〜51 ページ (冊子の 36〜37 ページ)。文字層は 1 文字ずつ二重になっており pdftotext -layout では読めず、-raw で県ごとの行が取れる。宗教団体と宗教法人の神社・寺院・教会 (9 列) の 47 県合計は総数行 (80,570 / 76,390 / 27,965 / 17,441 / 7,641 / 210,007 / 80,486 / 75,165 / 20,549) と全列で一致する。宗教団体 (宗教法人でないものを含む) と宗教法人は別の列なので、採用時はどちらかを選んで注記する。信者数は教団ごとに数え方が違い (氏子・檀徒・会員など)、複数教団の重複も含むため県間比較に向かない (概要 PDF の注記)。令和7年版より古い年版の県別表は未確認。 2026-12-12 追記: 令和7年版の 50 ページ (文字層は 2 回並ぶ。1 回目だけ読み 2 回目との一致も確認) から宗教法人の神社・寺院・教会を取り込み、47 県の和が総数 (80,486 / 75,165 / 20,549) と一致。令和6年12月31日現在の 1 年だけ (古い年版は未確認のまま)。"
       }
+    },
+    {
+      "id": "meti-traditional-crafts-list",
+      "sourceId": "meti-traditional-crafts",
+      "name": "伝統的工芸品の指定品目一覧",
+      "description": "経済産業大臣が指定した伝統的工芸品の品目と産地の都道府県の一覧 (xlsx)。都道府県別の指定品目数のランキングの入力にする候補。",
+      "landingPageUrl": "https://www.meti.go.jp/policy/mono_info_service/mono/nichiyo-densan/",
+      "downloadUrl": "https://www.meti.go.jp/policy/mono_info_service/mono/nichiyo-densan/xlsx/list_20251027.xlsx",
+      "accessMethods": [
+        "file-download"
+      ],
+      "formats": [
+        "xlsx"
+      ],
+      "geographicLevels": [
+        "prefecture"
+      ],
+      "hasGeometry": false,
+      "geometryTypes": [],
+      "coverage": "all-japan",
+      "updateFrequency": "irregular",
+      "license": {
+        "name": "経済産業省ウェブサイト利用規約 (本文未確認)",
+        "commercialUse": "unknown",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.meti.go.jp/main/rules.html"
+      },
+      "stats47Uses": [
+        "research-only"
+      ],
+      "suggestedCategories": [
+        "commercial"
+      ],
+      "existingMetricKeys": [],
+      "existingGisDataIds": [],
+      "candidateMetricConcepts": [
+        "都道府県別の伝統的工芸品の指定品目数"
+      ],
+      "verification": {
+        "status": "partially-verified",
+        "verifiedAt": "2026-12-13",
+        "verifiedFromUrls": [
+          "https://www.meti.go.jp/policy/mono_info_service/mono/nichiyo-densan/"
+        ],
+        "notes": "一覧 xlsx は HEAD で 200 (44,119 bytes・Last-Modified 2026-06-25)。旧 URL densan-hinmoku.html は 403。利用規約の本文を確かめるまで research-only。CULTURE-RANKINGS-01"
+      }
     }
   ]
 }
