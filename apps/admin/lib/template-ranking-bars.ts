@@ -130,16 +130,33 @@ function barColors(chart: { presentation: MetricPresentation }, theme: ChartThem
   };
 }
 
+/**
+ * When a tie straddles the edge of the upper or lower group, the cards show only some of the tied areas.
+ * Name the rank and how many share it, so a reader does not take the missing areas for lower or higher ones.
+ */
+export function boundaryTieNote(rows: ReadonlyArray<{ rank: number }>, each: number, counter = '地域'): string {
+  if (rows.length <= each * 2) return '';
+  const notes: string[] = [];
+  const edges = [rows[each - 1].rank, rows[rows.length - each].rank];
+  for (const rank of new Set(edges)) {
+    const total = rows.filter((row) => row.rank === rank).length;
+    const shown = [...rows.slice(0, each), ...rows.slice(-each)].filter((row) => row.rank === rank).length;
+    if (shown < total) notes.push(`${rank}位は${total}${counter}が同点（図は${shown}${counter}）`);
+  }
+  return notes.join('、');
+}
+
 function drawBars(chart: RankingChart, allRows: RankingChart['rows'], theme: ChartTheme, labels: { title: string; upper: string; lower: string; attributes?: string }) {
   // Five each, or half each when there are fewer than ten rows.
   const each = Math.min(5, Math.floor(allRows.length / 2));
   const rows = { top: allRows.slice(0, each), bottom: allRows.slice(-each) };
+  const note = [chart.note, boundaryTieNote(allRows, each, /[県市]$/.exec(labels.upper)?.[0])].filter(Boolean).join(' / ') || undefined;
   const axis = rankingBarAxis(allRows.map((row) => row.value), chart.presentation);
   const dark = theme.name === 'dark';
   const { color, card, lower, rowWash, track, valueInk, barOn } = barColors(chart, theme);
   const left = SAMPLE_FRAME.left, width = SAMPLE_FRAME.right - left;
   const plotWidth = RANKING_BAR_PLOT.right - RANKING_BAR_PLOT.left;
-  const top = sampleBodyTop(Boolean(chart.note)) + 8;
+  const top = sampleBodyTop(Boolean(note)) + 8;
   const groupHeight = CARD.band + CARD.bandGap + CARD.rowHeight * 5;
   const groupGap = SAMPLE_FRAME.bodyBottom - top - groupHeight * 2;
   const signed = axis.min < 0 && axis.max > 0;
@@ -158,7 +175,7 @@ function drawBars(chart: RankingChart, allRows: RankingChart['rows'], theme: Cha
   return sampleFrame({
     title: labels.title, titleSize: fitTitleSize(labels.title),
     meta: metaLine(chart, axis),
-    note: chart.note,
+    note,
     source: chart.source,
     attributes: `data-image-template="bar" data-domain-min="${axis.min}" data-domain-max="${axis.max}"${labels.attributes ? ` ${labels.attributes}` : ''}`,
     body: group(rows.top, labels.upper, top, color) + group(rows.bottom, labels.lower, top + groupHeight + groupGap, lower),
