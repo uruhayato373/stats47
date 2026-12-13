@@ -9051,7 +9051,10 @@
         "configHash": "05ad88ea3af275f1"
       },
       "dependencies": [],
-      "normalizationDependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
       "consumers": [
         {
           "pageId": "blog:national-treasure-important-cultural-property-prefecture",

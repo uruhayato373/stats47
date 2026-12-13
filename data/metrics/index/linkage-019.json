@@ -2843,7 +2843,10 @@
         "configHash": "e21141d76c5c61aa"
       },
       "dependencies": [],
-      "normalizationDependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
       "consumers": [
         {
           "pageId": "blog:onsen-source-count-prefecture",
@@ -2899,7 +2902,10 @@
         "configHash": "e21141d76c5c61aa"
       },
       "dependencies": [],
-      "normalizationDependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
       "consumers": [
         {
           "pageId": "blog:onsen-source-count-prefecture",
@@ -2927,7 +2933,10 @@
         "configHash": "e21141d76c5c61aa"
       },
       "dependencies": [],
-      "normalizationDependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
       "consumers": [
         {
           "pageId": "blog:onsen-source-count-prefecture",

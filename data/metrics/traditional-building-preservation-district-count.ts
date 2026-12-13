@@ -42,7 +42,13 @@ export const traditionalBuildingPreservationDistrictCount: MetricConfig = {
   "years": { "from": 2026, "to": 2026 },
   "yearFormat": "calendar",
   "display": { "conversionFactor": 1, "decimalPlaces": 0 },
-  "calculation": { "isCalculated": false },
+  "calculation": {
+    "isCalculated": false,
+    "normalizationOptions": [
+      { "denominator": { "kind": "population", "per": 100000 }, "unit": "か所/10万人", "decimalPlaces": 2 },
+      { "denominator": { "kind": "area", "per": 100 }, "unit": "か所/100km²", "decimalPlaces": 2 }
+    ]
+  },
   "surveyScope": "not-applicable",
   "surveyScopeReason": "文化庁の文化財指定・登録の行政台帳を都道府県別に集計した値で、統計調査を原典としないため",
   "isActive": true

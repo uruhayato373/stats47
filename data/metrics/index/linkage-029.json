@@ -8476,7 +8476,10 @@
         "configHash": "2c23d7755821fd5c"
       },
       "dependencies": [],
-      "normalizationDependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
       "consumers": [
         {
           "pageId": "blog:shrine-temple-count-prefecture",

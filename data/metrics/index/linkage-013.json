@@ -1202,7 +1202,10 @@
         "configHash": "a6c416fe592f3b95"
       },
       "dependencies": [],
-      "normalizationDependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
       "consumers": [
         {
           "pageId": "blog:national-treasure-important-cultural-property-prefecture",
