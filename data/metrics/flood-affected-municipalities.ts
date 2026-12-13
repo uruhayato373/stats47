@@ -7,12 +7,36 @@ export const floodAffectedMunicipalities: MetricConfig = {
   "unit": "延数",
   "category": "safetyenvironment",
   "source": {
-    "kind": "estat",
-    "statsDataId": "0003155647",
-    "cdCat01": "1100",
+    "kind": "external",
+    "fetcherKey": "manual",
+    "config": {
+      "source": {
+        "name": "国土交通省「水害統計調査」",
+        "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/suigaitoukei/index.html"
+      },
+      "description": "水害統計調査 都道府県別水害被害（表-2）の列L「市区町村数（延べ数）」の「一般資産等」。2014年以前は e-Stat データベース（statsDataId 0003155647）の値、2015年以降は同じ表-2 の年ごとの公表 Excel の値。",
+      "estat": {
+        "statsDataId": "0003155647",
+        "cdCat01": "1100",
+        "years": "2006〜2014（この年までは公開中の値をそのまま残す）"
+      },
+      "provenance": {
+        "publicationIndexUrl": "https://www.e-stat.go.jp/stat-search/files?toukei=00600590",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0",
+        "table": "都道府県別水害被害（表-2）。e-Stat 統計コード 00600590 の各年（平成27年〜令和5年）の Excel、シート hyo2",
+        "valueColumn": "列L「市区町村数（延べ数）」の「一般資産等」",
+        "dataYear": "2015〜2023年（暦年）。2014年以前は e-Stat データベース 0003155647 の値を変えずに維持",
+        "accessedAt": "2026-12-14",
+        "extraction": "年ごとの表-2 の Excel 9 本（statInfId と SHA-256 は取り込みスクリプトに固定）から、見出し・単位を検査したうえで 47 都道府県の行の該当列を読み、整数にする（被害額は百万円未満を四捨五入）。空欄・「-」・数値でないセルがあれば 0 で埋めず止まる。公開中の 2014 年以前の行（値なしを含む）は変えずに残し、2015〜2023年の行を足す（packages/ops/src/data/ingest-flood-statistics.mjs）。",
+        "verification": "各年で 47 県の合計が表-2 の全国の行と一致することを取り込みが毎回検査する。2014年の連続性: 公開中の e-Stat データベースの値を平成26年表-2（Excel）の四捨五入値と 47 県で突き合わせ、47 県全て一致。2015〜2023年の表-2 に空欄・「-」は無く、該当のない県は 0 と公表されている（2014年以前は値なしの県がある）。",
+        "restore": "node --import tsx packages/ops/src/data/ingest-flood-statistics.mjs --stage-dir /tmp/flood-stage --out /tmp/flood-report.json（公開中の 2014 年以前の値と原典の SHA-256 を照合し、2015〜2023年を足す。R2 への反映は external-metric-ingest.yml の ingest: flood-statistics）"
+      }
+    },
     "displayName": "水害統計調査",
     "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/suigaitoukei/index.html",
   },
+  "surveyId": "flood-statistics",
+  "note": "2014年以前は e-Stat データベース、2015年以降は国土交通省の公表 Excel（表-2）の値。2014年以前は該当する値のない県が値なし（空欄）、2015年以降は 0 と公表されている。年は暦年。",
   "entities": [
     "prefecture",
   ],
@@ -23,6 +47,15 @@ export const floodAffectedMunicipalities: MetricConfig = {
       2011,
       2012,
       2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
     ],
   },
   "yearFormat": "fiscal",

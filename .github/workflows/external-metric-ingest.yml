@@ -24,6 +24,7 @@ on:
           - ndb-questionnaire
           - open-data-rankings
           - food-self-sufficiency
+          - flood-statistics
           - national-assessment
           - culture-tourism
       dry_run:
@@ -73,6 +74,7 @@ jobs:
           case "$INGEST" in
             open-data-rankings) script=packages/ops/src/open-data/ingest-metric.mjs; report=.local/verification/themes/open-data-rankings-source.json ;;
             food-self-sufficiency) script=packages/ops/src/open-data/ingest-food-self-sufficiency.mjs; report=.local/verification/themes/food-self-sufficiency-source.json ;;
+            flood-statistics) script=packages/ops/src/data/ingest-flood-statistics.mjs; report=.local/verification/themes/flood-statistics-source.json ;;
             national-assessment) script=packages/ops/src/open-data/ingest-national-assessment.mjs; report=.local/verification/themes/national-assessment-source.json ;;
             culture-tourism) script=packages/ops/src/open-data/ingest-culture-tourism.mjs; report=.local/verification/themes/culture-tourism-source.json ;;
             ndb-questionnaire)

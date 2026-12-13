@@ -977,6 +977,7 @@ updated: 2026-11-01
 - **進捗 (2026-11-24・e936389a9)**: データカード・X のタイル地図・Geo の画像・IG のランキングカルーセルから発行元を外した (remotion の vitest 88 件)。残り: 発行元が残る経路 7 本、変更前後の画像の目視、予約中の素材の扱い (判断)。DataCard の表紙の「スワイプして」は画像内の文言の契約 (`chart-image-copy.md`) に反している。
 - **進捗 (2026-11-25・7513777c6)**: RankingTable の空き枠のドメイン表示と ThumbHookMap のバッジを外した (DataCard の 4 か所と 3 型の検査は e936389a9 で済み)。残り: `CTASlide`・`ReelLastPage`・`SiteIntro` (CTA・導入の画面) に発行元を残すかの判断、`BarChartRaceScene`、変更前後の画像の目視、予約済みの IG・X の素材の差し替え。
 
+- **進捗 (2026-12-14)**: `BarChartRaceScene` は発行元を描かない (コードに stats47・SITE の文字列が無く、`BarChartRace-InstagramReel` のフレーム 200 の静止画にも題名・期間・棒・値・年度・単位以外の文字が無い)。変更なし。**予約中の素材は 0 件**: `data/sns/posts.json` の instagram は posted 225・deleted 59 で scheduled・draft は 0 (最終 2026-12-05)、IG の週次予定表の最新は w44 (10-26)、`ig-posted-log.jsonl` の最終行は 10-26。X の予約 88 件は X 上で削除済み (35ddde6cb)、IG の下書き 14 件は取り消し済み (1589b3654)。したがって判断 (1) の再レンダーと R2 の差し替え、判断 (2) の X 12 件の差し替えは対象が無く、行わない (SNS の投稿は停止中)。R2 の SNS 素材の置き場は読んでいない。**残り (オーナーの判断)**: `CTASlide`・`ReelLastPage`・`SiteIntro` (CTA・導入の画面) に発行元を残すか、判断 (3) の地図カルーセルの統合。どちらも SNS の投稿を再開するときに決めればよい。補足: 手元の Remotion の静止画は同梱の headless shell が起動タイムアウトし、`--browser-executable` に Chrome を渡すと描けた。
 ### [REMOTION-RSPACK-WIN-01] Windows で Remotion の描画が rspack のネイティブ部品欠落で起動しない
 タグ: [インフラ・計測] [種類:不具合] [実行:windows] [起票:2026-11-02] [領域:チャネル]
 
@@ -2400,6 +2401,9 @@ updated: 2026-11-01
 - **調べたこと (2026-11-25)**: ① 令和5年 (tstat=000001222080) の都道府県別の表は、表-2 都道府県別水害被害・表-11-1〜3 主要異常気象別・表-15〜18 河川等種類別被害額・表-21〜24 水害原因別・表-31/32 過去10年の被害額 (名目と平成27年価格)。いずれも Excel。令和5年確報の 47 県別被害額 (当年価格) は https://www.mlit.go.jp/report/press/content/001902643.pdf 。③「-」は国交省の PDF 2 本と調査概要の利用上の注意に出てこず、意味は未確認。**取り込み設計の注意**: 価格基準が 2 通りある (令和5年の秋田は平成27年価格 149,236 百万円、当年価格 158,593 百万円)。次: 表-2 の Excel を 1 本開いて「-」の有無と凡例を確かめる (e-Stat のダウンロード)。
 - **2026-11-30 (`wave2/data` の 9459a7f2e・未取り込み)**: 2015〜2023 年の表-2 に「-」も空欄も無いことを確認した。取り込むか (推奨は取り込み) と、2014 年以前を e-Stat のまま残すかの判断が要る
 
+- **進捗 (2026-12-14)**: 取り込みを R2 の手前まで作った。9 指標の取得元を `kind:"external"`・`fetcherKey:"manual"` (食料自給率と同じ型) に切り替え、provenance 9 点セットと `surveyId:"flood-statistics"` を付け、`years` に 2015〜2023 を足した。取り込みは `packages/ops/src/data/ingest-flood-statistics.mjs` (原典 Excel を SHA-256 で固定・公開中の 2014 年以前の行をそのまま残して足す)、`external-metric-ingest.yml` の選択肢 `flood-statistics`。手元で作った値と R2 の公開値の比較で、9 指標とも追加 423 行・変更 0・削除 0。2023 年の秋田の被害額合計 158,593 百万円 (当年価格) は原表と一致。2014 年は被害額 2 指標で 7 県が公開値より 1〜2 百万円小さい (原表の改訂差。2014 年以前は変えない)。
+- **次 (実行順)**: ① オーナーの指示でリリース (workflow は main を checkout する) ② `gh workflow run external-metric-ingest.yml -f ingest=flood-statistics` (dry run・書かない) で差分と、GitHub Actions から e-Stat の file-download が取れるかを確かめる (取れなければ原典の写しを非公開 R2 に置く経路へ切り替える) ③ `gh workflow run external-metric-ingest.yml -f ingest=flood-statistics -f dry_run=false` で R2 へ (R2 の上書きは 12-13 に承認済み) ④ `sync-snapshots` の ranking-items → ranking-values と、AI 解説の作り直し (年が古くなる分) ⑤ 本番の `/ranking/flood-damage-total` に 2023 年が出ることを確かめて閉じる。
+- **見つけた不具合**: 水害統計は暦年なのに 9 指標の `yearFormat` が `fiscal` で「2023年度」と表示される。2014 年以前の公開値の年名も変わるので、③の後に別に直すかを決める。
 ### [DATA-ROAD-LENGTH-SOURCE-01] 道路統計年報の 10 指標を最新の年報まで取り、年の表記を時点に合わせる
 
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-10-21] [領域:データ]

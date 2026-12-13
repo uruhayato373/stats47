@@ -17,11 +17,11 @@ export const FLOOD_COLUMNS = {
   'flood-casualties-total': { column: 'E', header: [[3, 'B', '死傷者数'], [5, 'E', '計']] },
   'flood-affected-rivers': { column: 'I', header: [[3, 'I', '河川・海岸数'], [5, 'I', '一般']] },
   'flood-affected-municipalities': { column: 'L', header: [[3, 'L', '市区町村数'], [5, 'L', '一般']] },
-  'flood-damage-general-assets': { column: 'R', header: [[5, 'R', '計']] },
+  'flood-damage-general-assets': { column: 'R', header: [[3, 'O', '一般資産等被害額'], [5, 'R', '計']] },
   'flood-damage-public-infrastructure': { column: 'AB', header: [[3, 'S', '公共土木施設被害額'], [5, 'AB', '計']] },
-  'flood-damage-road': { column: 'X', header: [[5, 'X', '道路']] },
-  'flood-damage-bridge': { column: 'Y', header: [[5, 'Y', '橋梁']] },
-  'flood-damage-total': { column: 'AF', header: [[5, 'AF', '合計']] },
+  'flood-damage-road': { column: 'X', header: [[3, 'S', '公共土木施設被害額'], [5, 'X', '道路']] },
+  'flood-damage-bridge': { column: 'Y', header: [[3, 'S', '公共土木施設被害額'], [5, 'Y', '橋梁']] },
+  'flood-damage-total': { column: 'AF', header: [[4, 'AF', '被害額'], [5, 'AF', '合計']] },
 };
 
 const compact = (value) => String(value ?? '').replace(/\s/g, '');
