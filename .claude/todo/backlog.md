@@ -71,6 +71,7 @@ updated: 2026-11-01
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-12-12] [領域:サイト]
 
 - **2026-12-13 オーナー決定 (推奨案で一括承認)**: 世界遺産・日本遺産は件数が少ないので見送る。伝統的工芸品は Mac から一覧の取得を試す。
+- **取得の確認 (2026-12-13・Mac から)**: 経産省の伝統的工芸品のページ `https://www.meti.go.jp/policy/mono_info_service/mono/nichiyo-densan/` は 200 で、一覧 `xlsx/list_20251027.xlsx` (44,119 bytes・Last-Modified 2026-06-25) も HEAD で 200。旧 URL `densan-hinmoku.html` は 403。次: `data/open-data/fetch/recipes.json` にこの xlsx の http-file の recipe を足し、CI の `open-data-source-archive.yml` で非公開 R2 に保存してから県別の件数を取り込む (CI から 403 なら Mac で取得する扱いを決める)。
 
 - **決定 (2026-12-12 オーナー)**: 「展開できるものは全部展開し、需要を考えてブログと画像まで作る」。
 - **採るもの**: 文化庁の指定件数 Excel (国宝・重要文化財・登録有形文化財・重伝建・史跡名勝天然記念物。2026-12-01 現在)、環境省「温泉利用状況」(温泉地数・源泉数・湧出量・宿泊利用人員。平成10〜令和6年度)、文化庁「宗教年鑑」(神社・寺院・教会の宗教法人数。令和6年末)。台帳は `data/open-data/catalog/datasets.json` の `bunka-cultural-property-counts-by-prefecture`・`env-onsen-usage-by-prefecture`・`bunka-shukyo-nenkan-by-prefecture`。
