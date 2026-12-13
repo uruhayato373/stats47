@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "period": {
-    "periodStart": "2026-12-03",
-    "periodEnd": "2026-12-09",
+    "periodStart": "2026-12-04",
+    "periodEnd": "2026-12-10",
     "windowDays": 7
   },
-  "inputHash": "ce4da1f805f561d78f609f6a9241973e4f4182d6b514487db6f18d5b33b74aec",
+  "inputHash": "f76e89d34f0e47dcb51fc2b7e0d9ed57e509e065c015965e6cdc5ba1096bd6b6",
   "movements": [
     {
       "keyword": "ゴミが多い県ランキング",
       "targetPath": "/ranking/garbage-total-output",
-      "before": 6.5,
+      "before": 11,
       "after": 91,
-      "beforeImpressions": 2,
+      "beforeImpressions": 1,
       "impressions": 1,
-      "change": -84.5
+      "change": -80
     },
     {
       "keyword": "インバウンド 伸び 率 都 道府県",
@@ -25,6 +25,15 @@
       "beforeImpressions": 1,
       "impressions": 1,
       "change": -78
+    },
+    {
+      "keyword": "最低 賃金 神奈川",
+      "targetPath": "/areas/14000/labor-wages",
+      "before": 4.5,
+      "after": 74,
+      "beforeImpressions": 2,
+      "impressions": 1,
+      "change": -69.5
     },
     {
       "keyword": "警察 給料",
@@ -45,15 +54,6 @@
       "change": 62.5
     },
     {
-      "keyword": "47 都 道府県 ランキング いろいろ",
-      "targetPath": "/ranking",
-      "before": 10.25,
-      "after": 71,
-      "beforeImpressions": 4,
-      "impressions": 1,
-      "change": -60.75
-    },
-    {
       "keyword": "小平市 人口",
       "targetPath": "/areas/13000/cities/13211",
       "before": 7,
@@ -61,6 +61,15 @@
       "beforeImpressions": 2,
       "impressions": 2,
       "change": -60.5
+    },
+    {
+      "keyword": "47 都 道府県 ランキング いろいろ",
+      "targetPath": "/ranking",
+      "before": 11,
+      "after": 71,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": -60
     },
     {
       "keyword": "警察官 年収ランキング",
@@ -72,28 +81,19 @@
       "change": -59
     },
     {
-      "keyword": "エンゲル係数 平均",
-      "targetPath": "/blog/engel-coefficient-prefecture-ranking",
-      "before": 70,
-      "after": 13,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": 57
-    },
-    {
       "keyword": "日本 水害 ランキング",
       "targetPath": "/blog/flood-damage-total-prefecture-gap",
-      "before": 8.785714285714285,
+      "before": 8.714285714285715,
       "after": 65,
-      "beforeImpressions": 14,
+      "beforeImpressions": 7,
       "impressions": 1,
-      "change": -56.214285714285715
+      "change": -56.285714285714285
     },
     {
-      "keyword": "サンマ 漁獲量",
-      "targetPath": "/ranking/fishery-species-catch-pacific-saury",
-      "before": 9,
-      "after": 65,
+      "keyword": "平均身長 都道府県",
+      "targetPath": "/ranking/average-height-primary-school-fifth-grade-male",
+      "before": 7,
+      "after": 63,
       "beforeImpressions": 1,
       "impressions": 1,
       "change": -56
@@ -101,14 +101,14 @@
   ],
   "verdicts": [],
   "selected": {
-    "keyword": "地方交付税交付金 ランキング",
-    "targetPath": "/ranking/local-allocation-tax-prefecture",
-    "rank": 7.462962962962963,
-    "impressions": 108,
-    "clicks": 1,
+    "keyword": "2023年現在、銭湯の数が人口比で最も多い都道府県はどこ？",
+    "targetPath": "/ranking/public-bath-count",
+    "rank": 5.7407407407407405,
+    "impressions": 81,
+    "clicks": 0,
     "group": 5,
     "previousMethod": null,
-    "editableFile": "data/metrics/local-allocation-tax-prefecture.ts"
+    "editableFile": "data/metrics/public-bath-count.ts"
   },
   "observing": [],
   "pendingPublication": [
@@ -186,6 +186,11 @@
       "keyword": "村より大きいのは",
       "targetPath": "/blog/towns-villages-larger-than-cities",
       "proposalId": "47469712876-1"
+    },
+    {
+      "keyword": "地方交付税交付金 ランキング",
+      "targetPath": "/ranking/local-allocation-tax-prefecture",
+      "proposalId": "48965646475-1"
     }
   ]
 }
