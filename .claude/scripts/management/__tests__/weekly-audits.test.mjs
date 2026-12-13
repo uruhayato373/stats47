@@ -106,7 +106,7 @@ test("土曜ランナー: GSC の入り直しと認証付き計測の後に週�
   // AD-LAYOUT-WEEKLY-CAPTURE-01・2026-11-24 オーナー決定 (a))
   // notebooklm-seo は SEO の文案を .local/notebooklm-seo に書くだけで、git に入れる記録は無い (2026-11-29)
   // x-bookmarks は作業コピーの台帳 data/x-bookmarks/ に未判定の行を足すだけで、判定と commit は週次レビューが行う (2026-12-10)
-  assert.deepEqual(steps, ["gsc-login", "measurement", "note-metrics", "scout-asp", "weekly-audits", "ad-layout", "notebooklm-seo", "x-bookmarks"]);
+  assert.deepEqual(steps, ["gsc-login", "measurement", "note-metrics", "weekly-audits", "ad-layout", "notebooklm-seo", "x-bookmarks"]);
   const records = runnerSh.match(/AUDIT_RECORDS=\(([\s\S]*?)\n\)/)[1].split(/\s+/).filter(Boolean);
   // 各台本の「出力:」に書いたパスが、どれかの記録パスの下にある (無いと監査の結果がコミットされず消える)
   for (const id of readdirSync(join(ROOT, DIR)).filter((f) => f.endsWith(".sh"))) {

@@ -3,7 +3,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 
 export const populationDensityPerKm2InhabitableArea: MetricConfig = {
   "key": "population-density-per-km2-inhabitable-area",
-  "title": "可住地面積１km2当たり人口密度",
+  "title": "可住地面積1km²当たり人口密度",
   "unit": "人",
   "category": "population",
   "source": {
@@ -35,6 +35,5 @@ export const populationDensityPerKm2InhabitableArea: MetricConfig = {
     "isCalculated": false
   },
   "isActive": true,
-  "subtitle": "可住地面積1km²当たり",
   "denominator": { "kind": "area", "per": 1, "scope": "可住地" },
 };

@@ -889,10 +889,9 @@
     {
       "datasetId": "jflec-financial-literacy-survey-prefecture",
       "fetch": {
-        "type": "http-file",
-        "urls": [
-          "https://j-flec.go.jp/wpimages/uploads/25lite_toukei.xlsx"
-        ]
+        "type": "skip",
+        "reason": "no-machine-access",
+        "note": "CI から https://j-flec.go.jp/wpimages/uploads/25lite_toukei.xlsx が 403。2026-12-13 オーナー決定で Mac からも取らず、取得対象から外す"
       },
       "version": "latest-published-at"
     },

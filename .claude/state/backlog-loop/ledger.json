@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T09:14:46.925Z",
+  "updatedAt": "2026-12-13T09:24:36.937Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -18835,6 +18835,39 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-12-13T09:14:46.925Z"
+    },
+    "GSC-COV-SITEMAP-20261205": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:24:36.937Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "node .claude/scripts/gsc/build-coverage-queue.mjs --assert-handled data/gsc/coverage-remediation/backlog-batches/GSC-COV-SITEMAP-20261205.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-12-10 に 917 件を by-design 記録済み。2026-12-13 に検証コマンドが 10 件すべて処理済み",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:24:36.937Z"
     }
   }
 }

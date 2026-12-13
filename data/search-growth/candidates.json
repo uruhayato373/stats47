@@ -164,7 +164,7 @@
       "id": "ctr-opportunity::/blog/municipality-count-prefecture-gap",
       "url": "/blog/municipality-count-prefecture-gap",
       "type": "ctr-opportunity",
-      "status": "pending",
+      "status": "approved",
       "score": 0.0731,
       "scoreBreakdown": {
         "impact": 0.6526,
@@ -253,13 +253,15 @@
       "expectedMetric": "CTR 0.08% → 期待 1.9% 帯",
       "suggestedVerification": "seoTitle/description の curiosity gap 改修後、4/8 週で GSC CTR を再計測 (1 件ずつ query 確認・一括 rewrite 禁止)",
       "externalActionFlag": false,
-      "pageType": "blog-detail"
+      "pageType": "blog-detail",
+      "approvedAt": "2026-12-13T09:38:14.386Z",
+      "approvedWeek": "2026-W50"
     },
     {
       "id": "ctr-opportunity::/blog/public-bath-count-per-100k-prefecture-gap",
       "url": "/blog/public-bath-count-per-100k-prefecture-gap",
       "type": "ctr-opportunity",
-      "status": "pending",
+      "status": "approved",
       "score": 0.0696,
       "scoreBreakdown": {
         "impact": 0.6219,
@@ -348,7 +350,9 @@
       "expectedMetric": "CTR 0.25% → 期待 2.2% 帯",
       "suggestedVerification": "seoTitle/description の curiosity gap 改修後、4/8 週で GSC CTR を再計測 (1 件ずつ query 確認・一括 rewrite 禁止)",
       "externalActionFlag": false,
-      "pageType": "blog-detail"
+      "pageType": "blog-detail",
+      "approvedAt": "2026-12-13T09:38:14.253Z",
+      "approvedWeek": "2026-W50"
     },
     {
       "id": "ctr-opportunity::/blog/towns-villages-larger-than-cities",
