@@ -2987,6 +2987,13 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 
 ## 🟢 低 — 再開条件を満たしたら着手する
 
+### [LOCAL-SQLITE-BINDINGS-01] この Mac で SQLite のネイティブモジュールが読めず、GIS の使い捨て DB のテスト 2 件が手元だけ落ちる
+タグ: [開発環境] [種類:不具合] [実行:対話] [起票:2026-12-13] [領域:開発]
+
+- **観測 (2026-12-13)**: `npm run test:packages` で `packages/gis/src/mlit-ksj/__tests__/disposable-catalog-db.test.ts` の 2 件が `Error: Could not locate the bindings file` で落ちる。同じ時期の CI (run 49044699384) では通っている。
+- **[仮説]** Node の版 (手元 v26) に合うネイティブモジュールが build されていない。**検証**: `npm rebuild better-sqlite3` のあとにテストを再実行する。**期日**: 次に packages のテストを手元で回すとき。
+- **完了条件**: 手元の `npm run test:packages` でこの 2 件が通る。
+
 ### [KAKEI-MARKET-SIZE-PILOT-01] 品目 × 地域の「1 世帯あたり支出と推計市場規模」のページを 10 品目ほど試し、検索と記事への送客を 8 週測る
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-11-11] [領域:サイト]
 

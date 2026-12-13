@@ -194,6 +194,14 @@
       "published": true
     },
     {
+      "id": "survey:cultural-property-designation-counts",
+      "kind": "survey",
+      "key": "cultural-property-designation-counts",
+      "title": "国宝・重要文化財等都道府県別指定件数一覧",
+      "href": "/survey/cultural-property-designation-counts",
+      "published": true
+    },
+    {
       "id": "survey:economic-census-activity",
       "kind": "survey",
       "key": "economic-census-activity",
@@ -778,6 +786,14 @@
       "published": true
     },
     {
+      "id": "survey:onsen-usage-status",
+      "kind": "survey",
+      "key": "onsen-usage-status",
+      "title": "温泉利用状況",
+      "href": "/survey/onsen-usage-status",
+      "published": true
+    },
+    {
       "id": "survey:passenger-regional-flow-survey",
       "kind": "survey",
       "key": "passenger-regional-flow-survey",
@@ -935,6 +951,14 @@
       "key": "regional-health-promotion-report",
       "title": "地域保健・健康増進事業報告",
       "href": "/survey/regional-health-promotion-report",
+      "published": true
+    },
+    {
+      "id": "survey:religious-yearbook",
+      "kind": "survey",
+      "key": "religious-yearbook",
+      "title": "宗教年鑑",
+      "href": "/survey/religious-yearbook",
       "published": true
     },
     {

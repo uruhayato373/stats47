@@ -473,6 +473,29 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "cultural-property-designation-counts": {
+    "categoryKey": "educationsports",
+    "representatives": [
+      {
+        "rankingKey": "historic-site-scenic-natural-monument-count",
+        "title": "史跡・名勝・天然記念物の件数",
+        "readerLabel": "史跡・名勝・天然記念物の件数",
+        "subtitle": "国指定・特別を含む"
+      },
+      {
+        "rankingKey": "important-cultural-property-count",
+        "title": "重要文化財の件数",
+        "readerLabel": "重要文化財の件数",
+        "subtitle": "国宝を含む・美術工芸品と建造物"
+      },
+      {
+        "rankingKey": "national-treasure-count",
+        "title": "国宝の件数",
+        "readerLabel": "国宝の件数",
+        "subtitle": "美術工芸品と建造物"
+      }
+    ]
+  },
   "economic-census-activity": {
     "categoryKey": "commercial",
     "representatives": [
@@ -1767,6 +1790,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "onsen-usage-status": {
+    "categoryKey": "tourism",
+    "representatives": [
+      {
+        "rankingKey": "onsen-annual-overnight-guest-count",
+        "title": "温泉地の年度延宿泊利用人員",
+        "readerLabel": "温泉地の年度延宿泊利用人員"
+      },
+      {
+        "rankingKey": "onsen-flow-rate",
+        "title": "温泉の湧出量",
+        "readerLabel": "温泉の湧出量"
+      },
+      {
+        "rankingKey": "onsen-source-count",
+        "title": "温泉の源泉総数",
+        "readerLabel": "温泉の源泉総数"
+      }
+    ]
+  },
   "passenger-regional-flow-survey": {
     "categoryKey": "tourism",
     "representatives": [
@@ -2146,6 +2189,29 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "vaccination-recipients-disease",
         "title": "ＨＰＶワクチン定期予防接種者数（都道府県別）",
         "readerLabel": "ＨＰＶワクチン定期予防接種者数"
+      }
+    ]
+  },
+  "religious-yearbook": {
+    "categoryKey": "educationsports",
+    "representatives": [
+      {
+        "rankingKey": "church-count",
+        "title": "教会数",
+        "readerLabel": "教会数",
+        "subtitle": "宗教法人"
+      },
+      {
+        "rankingKey": "shrine-count",
+        "title": "神社数",
+        "readerLabel": "神社数",
+        "subtitle": "宗教法人"
+      },
+      {
+        "rankingKey": "temple-count",
+        "title": "寺院数",
+        "readerLabel": "寺院数",
+        "subtitle": "宗教法人"
       }
     ]
   },

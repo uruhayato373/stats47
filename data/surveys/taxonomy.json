@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-11T23:09:01.953Z",
-  "masterSurveyCount": 153,
+  "masterSurveyCount": 156,
   "ranking": {
     "metrics": 2811,
     "activeMetrics": 2667,
@@ -2804,6 +2804,12 @@
       ]
     },
     {
+      "surveyId": "cultural-property-designation-counts",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "economic-census-activity",
       "rankingCount": 69,
       "themeKeys": [
@@ -4193,6 +4199,12 @@
       ]
     },
     {
+      "surveyId": "onsen-usage-status",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "passenger-regional-flow-survey",
       "rankingCount": 4,
       "themeKeys": [
@@ -4549,6 +4561,12 @@
         "dental-checkup-persons-per-1000-prefecture-gap",
         "vaccination-recipients-disease-prefecture-gap"
       ]
+    },
+    {
+      "surveyId": "religious-yearbook",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "resident-registry-migration-report",
