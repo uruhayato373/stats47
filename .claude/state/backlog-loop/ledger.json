@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T09:24:36.937Z",
+  "updatedAt": "2026-12-13T22:33:40.690Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -18868,6 +18868,42 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-12-13T09:24:36.937Z"
+    },
+    "MUNI-AI-FACTS-TIES-01": {
+      "class": "impl-large",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T22:33:40.690Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": 15.33,
+          "gate": {
+            "commands": [
+              "npx vitest run packages/ranking/src/municipalities packages/ai-content/src/services/__tests__/municipality-commentary-prompt.test.ts",
+              "npx tsc --noEmit -p packages/ranking/tsconfig.json",
+              "npx tsc --noEmit -p packages/ai-content/tsconfig.json",
+              "npm run check-datasets"
+            ],
+            "pass": true
+          },
+          "evidence": "同点が境目をまたぐ側の県別の数を作らない実装とテスト。344 件を Sonnet×Sonnet で書き直し (339 件の run で 338 通過・1 件は再試行で通過、計 $15.33 API 換算)。本番の配信値で 718 件を監査し直して 718/718 通過 (変更前も 718/718)",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T22:33:40.690Z"
     }
   }
 }

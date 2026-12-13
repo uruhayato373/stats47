@@ -48,13 +48,22 @@ function factsBlock(facts: MunicipalityAiFacts): string {
       値が0の自治体の数: facts.zeroCount,
       上位10: facts.top,
       下位10: facts.bottom,
-      [`上位${facts.topSpan}自治体の県ごとの数`]: facts.prefectureInTop.slice(0, 8),
-      [`下位${facts.topSpan}自治体の県ごとの数`]: facts.prefectureInBottom.slice(0, 8),
+      [`上位${facts.topSpan}自治体の県ごとの数`]: facts.topBoundaryTie
+        ? TIE_NOTE
+        : facts.prefectureInTop.slice(0, 8),
+      [`下位${facts.topSpan}自治体の県ごとの数`]: facts.bottomBoundaryTie
+        ? TIE_NOTE
+        : facts.prefectureInBottom.slice(0, 8),
+      ...(facts.topBoundaryTie ? { [`上位${facts.topSpan}の境目で同じ順位の自治体`]: facts.topBoundaryTie } : {}),
+      ...(facts.bottomBoundaryTie ? { [`下位${facts.topSpan}の境目で同じ順位の自治体`]: facts.bottomBoundaryTie } : {}),
     },
     null,
     1,
   );
 }
+
+/** 同じ順位の自治体が境目をまたぐ側は、県ごとの数を数えない (並び順で切っただけの数になるため。MUNI-AI-FACTS-TIES-01) */
+const TIE_NOTE = "同じ順位の自治体が境目をまたぐため数えない";
 
 export function buildMunicipalityCommentaryPrompt(
   facts: MunicipalityAiFacts,
@@ -93,6 +102,11 @@ export function buildMunicipalityCommentaryPrompt(
     "## 書く欄",
     `- summary (${sMin}〜${sMax}字): 最も大きい・小さい自治体とその値、続く 2〜4 自治体、中央値。`,
     `- prefectureDistribution (${dMin}〜${dMax}字): 上位${facts.topSpan}・下位${facts.topSpan}に入った自治体を県ごとに数えた結果の読み方。`,
+    ...(facts.topBoundaryTie || facts.bottomBoundaryTie
+      ? [
+          `  - 「${TIE_NOTE}」とある側は県ごとの数を書かない。代わりに、境目の順位を同じ値で分け合う自治体の数 (事実の「境目で同じ順位の自治体」) を書き、そのため県ごとには数えられないことを説明する。`,
+        ]
+      : []),
     `- population (${pMin}〜${pMax}字): 比べる対象 (市・町・村と東京都の特別区) の数、値のある数、外した行の数とその理由 (政令指定都市の行政区と特別区の合計行は重なるため外す)、定義の要点。`,
     "- faq (3〜5 問): 検索する人が聞きそうな問い (最も多い・少ない自治体、指標の意味など) と、事実だけで答える答え。",
     "",
