@@ -151,7 +151,7 @@ function RankingResultCard({ result }: { result: SearchResult }) {
                             <span className="font-medium text-foreground">{result.latestYear}</span>
                         )}
                         {result.category && (
-                            <span className="text-muted-foreground/70">
+                            <span className="text-muted-foreground">
                                 {result.category}
                             </span>
                         )}

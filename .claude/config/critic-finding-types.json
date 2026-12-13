@@ -15,7 +15,7 @@
     "chart-text": { "label": "図と本文", "description": "図の種類・内容と本文の説明が合わない、要る図が無い", "promotedAt": "2026-11-23" },
     "code": { "label": "コード・手順", "description": "手順解説のコードが実行できない、Step がつながらない、例が実物と違う" },
     "structure": { "label": "構成・冗長", "description": "同じ事実の繰り返し、callout の重複、節の役割の重なり", "promotedAt": "2026-11-23" },
-    "style": { "label": "文体・表記", "description": "ですます調・表記の揺れ・読み違えやすい書き方" },
+    "style": { "label": "文体・表記", "description": "ですます調・表記の揺れ・読み違えやすい書き方", "promotedAt": "2026-12-13" },
     "reader-value": { "label": "読者価値", "description": "読者の問いに答えていない、分析が浅い", "promotedAt": "2026-11-23" },
     "other": { "label": "その他", "description": "上のどれにも当たらない" }
   }

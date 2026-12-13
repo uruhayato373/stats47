@@ -1,9 +1,9 @@
 import { expect, test } from './fixtures';
 
 // /areas の地方の切り替えは 2026-11-20 に外した (一覧が地方ごとに分かれ、地図が地方を色で示す)
+// /themes/education-culture の文化財の絞り込みは 2026-12-12 の作り直し (#1343) で節ごと外した
 for (const target of [
   { path: '/themes/freight-logistics', label: '輸送機関' },
-  { path: '/themes/education-culture', label: '文化財の種類で絞り込み' },
 ]) {
   test(`単一選択の折り返しと操作 ${target.path}`, async ({ page }) => {
     test.setTimeout(180_000);

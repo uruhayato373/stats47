@@ -11,8 +11,12 @@ const MAX_FINDINGS_PER_PAGE = 10;
  * 画面側に代替表示がある画像。欠けても読者に壊れた画像は見えないので broken_images (error) ではなく
  * degraded_images (warning) に数える。代替の実装が変わったらこの一覧も直す。
  * - 特産品画像: SpecialtyImage.tsx が onError で頭文字のタイルに切り替える (未生成の県がある)
+ * - 記事の図のスマホ版・暗い版: ResponsiveArticleImage.tsx が onError で元の図に戻す (型で作り直していない記事には無い)
  */
-const FALLBACK_IMAGE_PATTERNS: RegExp[] = [/\/app\/areas\/\d{5}\/specialty\/[^/]+$/];
+const FALLBACK_IMAGE_PATTERNS: RegExp[] = [
+  /\/app\/areas\/\d{5}\/specialty\/[^/]+$/,
+  /\/app\/blog\/[^/]+\/data\/[^/]+-(?:mobile|dark)\.svg$/,
+];
 
 export function hasDisplayFallback(url: string): boolean {
   return FALLBACK_IMAGE_PATTERNS.some((pattern) => pattern.test(new URL(url).pathname));

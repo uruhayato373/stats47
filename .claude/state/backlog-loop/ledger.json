@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T03:39:09.605Z",
+  "updatedAt": "2026-12-13T08:52:10.615Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -17903,6 +17903,273 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-12-06T03:39:09.605Z"
+    },
+    "DEPS-CSS-WHAT-01": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T08:48:34.708Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm audit --omit=dev --audit-level=low"
+            ],
+            "pass": true
+          },
+          "evidence": "npm audit 0 件・css-what 8.1.0 (overrides)。PR #1349 (develop→main) の Security Scan が SUCCESS",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T08:48:34.708Z"
+    },
+    "DEPS-UNZIPPER-ZIPSLIP-01": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T08:48:34.737Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "node .claude/scripts/lib/check-dependency-audit.mjs"
+            ],
+            "pass": true
+          },
+          "evidence": "ゲート通過 (high/critical 0 件)・npm ls unzipper は全て 0.12.5。PR #1349 の Security Scan が SUCCESS",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T08:48:34.737Z"
+    },
+    "DEPS-PICOMATCH-REDOS-01": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T08:48:34.761Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "node .claude/scripts/lib/check-dependency-audit.mjs"
+            ],
+            "pass": true
+          },
+          "evidence": "ゲート通過 (例外で通過 0 件)・picomatch 4.0.7/2.3.2。PR #1349 の Security Scan が SUCCESS",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T08:48:34.761Z"
+    },
+    "CI-PR-TARGET-BLOCKED-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T08:48:34.786Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "gh run list --workflow deploy-workers.yml -L 4",
+              "gh run list --workflow post-deploy-smoke.yml -L 5"
+            ],
+            "pass": true
+          },
+          "evidence": "12-13 の main への push 3 回で deploy-workers が手を触れずに success、続けて post-deploy-smoke が workflow_run で起動 (run 49070702328 ほか)。Smoke の失敗は別原因 (#1343 で外した文化財の節を探す古い対象) で、同じコミットで spec から外した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T08:48:34.786Z"
+    },
+    "BLOG-DATA-EXEC-CODE-RULE-01": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T08:48:34.810Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "grep -n 'data/. に置くのは JSON' .claude/rules/blog-data-schema.md"
+            ],
+            "pass": true
+          },
+          "evidence": "11-30 のオーナー決定 (JSON だけ) を blog-data-schema.md §1 に 1 段落で書いた。送り箱に data/*.mjs は 0 件",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T08:48:34.810Z"
+    },
+    "LOCAL-SQLITE-BINDINGS-01": {
+      "class": "test-fix",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T08:48:34.834Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx vitest run packages/gis/src/mlit-ksj/__tests__/disposable-catalog-db.test.ts"
+            ],
+            "pass": true
+          },
+          "evidence": "修正前は bindings が無く 2 件 red (カードの観測)。npm rebuild better-sqlite3 のあと 2 件 passed",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T08:48:34.834Z"
+    },
+    "UI-FIX-BLOG-ARTICLE-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T08:51:27.553Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-BLOG-ARTICLE-20261206.txt",
+              "node --import tsx --test packages/ops/src/page-quality/__tests__/ui-checks.test.mjs"
+            ],
+            "pass": true
+          },
+          "evidence": "10 件すべて処理済み (by-design)。欠けは図の -dark.svg / -mobile.svg だけで画面は元の図に戻す。検査の代替表示の一覧に足し、テスト 10 件 pass",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T08:51:27.553Z"
+    },
+    "CRITIC-PATTERN-STYLE": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T08:52:10.615Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx vitest run packages/ai-content",
+              "grep -n promotedAt .claude/config/critic-finding-types.json"
+            ],
+            "pass": true
+          },
+          "evidence": "割合の差はポイントで書く規約を blog-quality-standards.md と書き手の指示 (blog-article-prompt.ts) に入れ、style に promotedAt 2026-12-13 を書いた。ai-content のテスト 138 件 pass",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T08:52:10.615Z"
     }
   }
 }

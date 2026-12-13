@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:52:48.170Z",
+  "generatedAt": "2026-12-13T08:51:05.878Z",
   "auditAt": "2026-12-12T08:14:54.844Z",
   "findings": [
     {
@@ -3121,14 +3121,14 @@
       "metric_key": "broken_images",
       "severity": "error",
       "detail": "broken_images = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": ""
+      "note": "欠けていたのは図の暗い版 (-dark.svg) とスマホ版 (-mobile.svg) だけで、ResponsiveArticleImage が読み込み失敗で元の図へ戻すので読者に壊れた画像は出ない (10 記事とも元の図は 200)。検査 check-images.ts の代替表示の一覧にこの 2 種類を足し、以後は degraded_images に数える"
     },
     {
       "key": "machine|https://stats47.jp/blog/designated-difficult-disease-prefecture-gap|blog_svg_text_issues",
@@ -4702,14 +4702,14 @@
       "metric_key": "broken_images",
       "severity": "error",
       "detail": "broken_images = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": ""
+      "note": "欠けていたのは図の暗い版 (-dark.svg) とスマホ版 (-mobile.svg) だけで、ResponsiveArticleImage が読み込み失敗で元の図へ戻すので読者に壊れた画像は出ない (10 記事とも元の図は 200)。検査 check-images.ts の代替表示の一覧にこの 2 種類を足し、以後は degraded_images に数える"
     },
     {
       "key": "machine|https://stats47.jp/blog/household-spending-prefecture-gap|blog_svg_text_issues",
@@ -5331,14 +5331,14 @@
       "metric_key": "broken_images",
       "severity": "error",
       "detail": "broken_images = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": ""
+      "note": "欠けていたのは図の暗い版 (-dark.svg) とスマホ版 (-mobile.svg) だけで、ResponsiveArticleImage が読み込み失敗で元の図へ戻すので読者に壊れた画像は出ない (10 記事とも元の図は 200)。検査 check-images.ts の代替表示の一覧にこの 2 種類を足し、以後は degraded_images に数える"
     },
     {
       "key": "machine|https://stats47.jp/blog/ishikawa-migration-flow|blog_svg_text_issues",
@@ -6997,14 +6997,14 @@
       "metric_key": "broken_images",
       "severity": "error",
       "detail": "broken_images = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": ""
+      "note": "欠けていたのは図の暗い版 (-dark.svg) とスマホ版 (-mobile.svg) だけで、ResponsiveArticleImage が読み込み失敗で元の図へ戻すので読者に壊れた画像は出ない (10 記事とも元の図は 200)。検査 check-images.ts の代替表示の一覧にこの 2 種類を足し、以後は degraded_images に数える"
     },
     {
       "key": "machine|https://stats47.jp/blog/pet-food-consumption-expenditure-prefecture-gap|blog_svg_text_issues",
@@ -7235,14 +7235,14 @@
       "metric_key": "broken_images",
       "severity": "error",
       "detail": "broken_images = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": ""
+      "note": "欠けていたのは図の暗い版 (-dark.svg) とスマホ版 (-mobile.svg) だけで、ResponsiveArticleImage が読み込み失敗で元の図へ戻すので読者に壊れた画像は出ない (10 記事とも元の図は 200)。検査 check-images.ts の代替表示の一覧にこの 2 種類を足し、以後は degraded_images に数える"
     },
     {
       "key": "machine|https://stats47.jp/blog/post-office-last-window|blog_svg_text_issues",
@@ -7286,14 +7286,14 @@
       "metric_key": "broken_images",
       "severity": "error",
       "detail": "broken_images = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": ""
+      "note": "欠けていたのは図の暗い版 (-dark.svg) とスマホ版 (-mobile.svg) だけで、ResponsiveArticleImage が読み込み失敗で元の図へ戻すので読者に壊れた画像は出ない (10 記事とも元の図は 200)。検査 check-images.ts の代替表示の一覧にこの 2 種類を足し、以後は degraded_images に数える"
     },
     {
       "key": "machine|https://stats47.jp/blog/prefecture-population-city-concentration|broken_images",
@@ -7320,14 +7320,14 @@
       "metric_key": "broken_images",
       "severity": "error",
       "detail": "broken_images = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": ""
+      "note": "欠けていたのは図の暗い版 (-dark.svg) とスマホ版 (-mobile.svg) だけで、ResponsiveArticleImage が読み込み失敗で元の図へ戻すので読者に壊れた画像は出ない (10 記事とも元の図は 200)。検査 check-images.ts の代替表示の一覧にこの 2 種類を足し、以後は degraded_images に数える"
     },
     {
       "key": "machine|https://stats47.jp/blog/prefecture-salary-remote-gap|broken_images",
@@ -7337,14 +7337,14 @@
       "metric_key": "broken_images",
       "severity": "error",
       "detail": "broken_images = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": ""
+      "note": "欠けていたのは図の暗い版 (-dark.svg) とスマホ版 (-mobile.svg) だけで、ResponsiveArticleImage が読み込み失敗で元の図へ戻すので読者に壊れた画像は出ない (10 記事とも元の図は 200)。検査 check-images.ts の代替表示の一覧にこの 2 種類を足し、以後は degraded_images に数える"
     },
     {
       "key": "machine|https://stats47.jp/blog/price-index-high-low-prefecture|blog_svg_text_issues",
@@ -7507,14 +7507,14 @@
       "metric_key": "broken_images",
       "severity": "error",
       "detail": "broken_images = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": ""
+      "note": "欠けていたのは図の暗い版 (-dark.svg) とスマホ版 (-mobile.svg) だけで、ResponsiveArticleImage が読み込み失敗で元の図へ戻すので読者に壊れた画像は出ない (10 記事とも元の図は 200)。検査 check-images.ts の代替表示の一覧にこの 2 種類を足し、以後は degraded_images に数える"
     },
     {
       "key": "machine|https://stats47.jp/blog/purchasing-power-adjusted|broken_images",
@@ -7524,14 +7524,14 @@
       "metric_key": "broken_images",
       "severity": "error",
       "detail": "broken_images = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": ""
+      "note": "欠けていたのは図の暗い版 (-dark.svg) とスマホ版 (-mobile.svg) だけで、ResponsiveArticleImage が読み込み失敗で元の図へ戻すので読者に壊れた画像は出ない (10 記事とも元の図は 200)。検査 check-images.ts の代替表示の一覧にこの 2 種類を足し、以後は degraded_images に数える"
     },
     {
       "key": "machine|https://stats47.jp/blog/railway-theme-overview|blog_svg_text_issues",

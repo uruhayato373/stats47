@@ -317,7 +317,10 @@ export async function probeUi(page: Page): Promise<UiProbeResult> {
     const counted = result.violations.filter((v) => IMPACTS_COUNTED.has(v.impact ?? ""));
     a11y = counted.length;
     findings.push(
-      ...counted.slice(0, MAX_UI_FINDINGS).map((v) => `a11y: ${v.id} (${v.impact}, ${v.nodes.length} 箇所)`)
+      // 最初の要素のセレクタを添える。件数だけでは、自分たちの部品か広告の枠かを次の人が切り分けられない
+      ...counted
+        .slice(0, MAX_UI_FINDINGS)
+        .map((v) => `a11y: ${v.id} (${v.impact}, ${v.nodes.length} 箇所) 例: ${String(v.nodes[0]?.target?.[0] ?? "?").slice(0, 120)}`)
     );
   } catch (e) {
     a11y = { value: null, reason: `axe failed: ${(e as Error).message}` };

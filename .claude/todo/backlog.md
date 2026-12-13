@@ -51,6 +51,7 @@ updated: 2026-11-01
 - **次**: 一括生成の終了後に、送り箱 `data/ai-content-staging/` を 35 件ずつの commit で順に push して公開する (push はオーナーの承認後)。落ちた key は理由を見て作り直す。
 - **完了条件**: `build-ai-content-queue.mjs` の `missing` が 0 件。
 - **観測 (2026-12-07)**: 是正キューの 2,624 件のうち 118 件はページ台帳で未公開の指標で、是正待ち 1,166 件にも未公開の指標が 4 件ある。未公開の指標をキューに入れるのが意図どおりかを確かめ、意図でなければ対象から外す。
+- **観測 (2026-12-13)**: `build-ai-content-queue.mjs` の missing は 30 件 (起票時 454 件)。
 
 ## 🟡 中 — 2〜3ヶ月以内
 
@@ -119,19 +120,6 @@ updated: 2026-11-01
 - **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-OTHER-JAPAN-20261212.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
 - **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
 - **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
-
-### [CRITIC-PATTERN-STYLE] critic の指摘「文体・表記」が 8 本の記事で繰り返した。writer の規約か gate に入れる
-タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-12] [領域:サイト]
-
-- **事象**: 直近の窓で、blog-critic が型「文体・表記」(`style`) の BLOCK/MAJOR を 8 本の記事で 8 件出した。critic の目視でしか見つかっていない。例:
-  - 2026-11-13 squid-consumption-quantity: 文体が混在している。
-  - 2026-11-13 womens-clothing-expenditure-ranking: まとめ (L56) の「**1位は愛知県（37,303円）**、**最下位は沖縄県（15,106円）**」が gate の paren-number blocker (都道府県名の直後に値を括弧併記、2 件)。
-  - 2026-12-07 voter-turnout-mayor-prefecture-gap: 冒頭の「差は60.26％」と上位の解説の「差は0.92％」は、投票率同士の引き算なので「60.26ポイント」「0.92ポイント」に直してください。
-  - 2026-12-07 hobby-participation-rate-knitting-prefecture-gap: 冒頭の「その差は4％」と上位の節の「両者の差は0.2％」は、割合どうしの差なので「4.0ポイント」「0.2ポイント」に直してください。
-  - 2026-12-07 nursery-waiting-children-count-prefecture-gap: 上位の節の「埼玉県を100人以上という大づかみな見方をするまでもなく、はっきり上回っています」は文が壊れており、何を比べているのか伝わりません。
-- **次**: 機械で判定できるなら quality-gate に検査を足す (公開済み記事で誤検知 0 件を確かめてから blocker にする)。できなければ `.claude/rules/blog-quality-standards.md` と article-writer の指示に書く。
-- **完了条件**: 検査か規約が入り、`.claude/config/critic-finding-types.json` の `style` に `promotedAt: "<入れた日>"` を書いた。
-- 起票元: `critic-findings-digest.mjs` (台帳 `data/blog/critic-findings/`)
 
 ### [MUNI-MOVERS-IN-DEF-01] 転入者数 (movers-in) の説明「外国人移動者」が値と合わない
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-09] [領域:サイト]
@@ -377,6 +365,7 @@ updated: 2026-11-01
 - **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-OTHER-20261206.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
 - **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
 - **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
+- **2026-12-13**: /search の a11y のうち、検索語を消すボタンと年・月・カテゴリの選択に名前を付け、カテゴリ名の薄い文字色を直した (`SearchInput`・`SearchFilters`・`SearchResults`。develop)。本番の再計測は次のリリース後の週次。残りの a11y と高さ・重なりは未対応。
 
 ### [UI-FIX-MUNICIPALITY-20261206] UI 是正: municipality の週次 UI 検査の指摘 3 件を直す
 
@@ -414,6 +403,7 @@ updated: 2026-11-01
 - **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-HOME-20261206.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
 - **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
 - **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
+- **2026-12-13 (a11y の指摘すべてに共通)**: 本番を axe で測り直すと /geo と /search 以外の 20 URL は違反 0 件だった (広告は読み込まれない条件)。週次の記録に残る link-name・image-alt・frame-title は要素が記録されておらず、自分たちの部品か広告の枠かを切り分けられない。`ui-probe.ts` が違反の最初の要素のセレクタを指摘に添えるようにしたので、次の週次の記録で切り分ける。
 
 ### [UI-FIX-GEO-ANALYSIS-20261206] UI 是正: geo-analysis の週次 UI 検査の指摘 5 件を直す
 
@@ -434,6 +424,7 @@ updated: 2026-11-01
 - **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-GEO-ANALYSIS-20261206.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
 - **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
 - **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
+- **2026-12-13**: /geo の a11y 1 件 (aria-valid-attr) の原因は、カードの地図の path の d 属性 (約 14 万文字) の途中に Next の script が入って属性が壊れること。`GeoCardPreviewSvg.tsx` で塗りの path を 1,800 文字以下に分けた (develop。本番の再計測は次のリリース後の週次)。境界線の path (約 3.2 万文字×6・evenodd で分けられない) は未対応。
 
 ### [UI-FIX-CATEGORY-LANDWEATHER-20261206] UI 是正: category--landweather の週次 UI 検査の指摘 1 件を直す
 
@@ -463,28 +454,6 @@ updated: 2026-11-01
     - 経緯: 再発 (2026-11-21 の週次で再検出)
 - **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
 - **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-CATEGORY-20261206.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
-- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
-- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
-
-### [UI-FIX-BLOG-ARTICLE-20261206] UI 是正: blog-article の週次 UI 検査の指摘 10 件を直す
-
-タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-BLOG-ARTICLE-20261206.txt] [起票:2026-12-06] [領域:サイト]
-
-- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-BLOG-ARTICLE-20261206.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
-- **スクショ (最新の週次)**: [mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/blog-article-mobile-390.png) / [desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/blog-article-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
-- **対象**:
-  - `machine|https://stats47.jp/blog/depopulation-area-medical-facilities|broken_images` — broken_images = 1 (閾値 <= 0)
-  - `machine|https://stats47.jp/blog/household-spending-before-after-inflation|broken_images` — broken_images = 1 (閾値 <= 0)
-  - `machine|https://stats47.jp/blog/international-cooperation-volunteer-map|broken_images` — broken_images = 1 (閾値 <= 0)
-  - `machine|https://stats47.jp/blog/per-capita-income-gap|broken_images` — broken_images = 1 (閾値 <= 0)
-  - `machine|https://stats47.jp/blog/population-migration-tokyo-concentration|broken_images` — broken_images = 1 (閾値 <= 0)
-  - `machine|https://stats47.jp/blog/precipitation-snow-regional-gap|broken_images` — broken_images = 1 (閾値 <= 0)
-  - `machine|https://stats47.jp/blog/prefecture-salary-gap-career|broken_images` — broken_images = 1 (閾値 <= 0)
-  - `machine|https://stats47.jp/blog/prefecture-salary-remote-gap|broken_images` — broken_images = 1 (閾値 <= 0)
-  - `machine|https://stats47.jp/blog/public-phone-count-gap|broken_images` — broken_images = 1 (閾値 <= 0)
-  - `machine|https://stats47.jp/blog/purchasing-power-adjusted|broken_images` — broken_images = 2 (閾値 <= 0)
-- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
-- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-BLOG-ARTICLE-20261206.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
 - **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
 - **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
 
@@ -1934,37 +1903,6 @@ updated: 2026-11-01
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 (作り直せる生成物)。理由: 変更は main に入っている
 - **原因を特定 (2026-11-30・sync-snapshots を連続 2 回: run 46369355018・46375768802)**: values.json は送り直していない。2 回とも `[values] 時刻を引き継いだ=2757`、公開 R2 の values.json の Last-Modified は 11-15 のまま (キャッシュを避けた HEAD で確認)。2 回とも約 2,700 件を送っていたのは相関の `app/correlation/by-ranking-key-v2/<key>.json` (約 2,548 件) だった。fingerprint `56fd15b9775a` と出力の hash は 2 回で同じなのに、run.sh の correlation task が `--skip-if-unchanged` を付けずに呼ぶため、毎回作り直して `generatedAt` だけが変わる。08:14 に書き直されたことを HEAD で確認した。**修正 (develop・未反映)**: run.sh の correlation に `--skip-if-unchanged` を付けた (correlation-refresh.yml と同じ判定)。**残り**: main へ反映した後に sync-snapshots を 1 回流し、ログに `⏭️ correlation: 変更なし` が出て、`送信する:` が数十件以下になることを確かめる。確かめたら SKILL.md の push 時間の実測を書き換えて閉じる
 
-### [DEPS-CSS-WHAT-01] cheerio が使う css-what 6.2.2 の advisory 3 件で Security Scan が赤
-タグ: [インフラ・計測] [種類:不具合] [実行:対話] [検証:npm audit --omit=dev --audit-level=low] [起票:2026-12-10] [領域:管理]
-
-- **観測 (2026-12-10)**: PR #1337 の Security Scan の `npm audit --omit=dev --audit-level=low` が css-what (moderate) で失敗した。12-09 の PR では出ていないので、advisory の公開はその後。必須チェックではないのでマージは止めない。
-- **再現**: `npm audit --omit=dev --audit-level=low` / `npm ls css-what --omit=dev` (packages/ops → cheerio 1.2.0 → cheerio-select 2.1.0 → css-what 6.2.2)
-- **中身**: GHSA-4x64-245j-54h (区切り文字の再出力)・GHSA-2xp8-p559-r942 と GHSA-9j36-46c5-8qff (深い入れ子でスタック溢れ)。cheerio に渡すのは自分たちが取得したページだけ。
-- **次**: 修正版の css-what が出ているかを確かめ、出ていれば package.json の overrides で上げて packages/ops の cheerio を使うテストを回す。無ければ上流を待つ (runtime 依存なので例外には載せられない)。
-- **完了条件**: Security Scan が develop→main の PR で緑。
-- **済み (2026-12-10)**: package.json の overrides で css-what を 8.1.0 に上げた。`npm audit --omit=dev --audit-level=low` は 0 件、cheerio を使う note と page-quality のテスト (計 142 件) と契約の検査 28 段が通る。次のリリースの PR で Security Scan が緑なら消してよい。
-
-### [DEPS-UNZIPPER-ZIPSLIP-01] exceljs が固定する unzipper 0.10.14 の Zip Slip (GHSA-2756-j7rr-9464) で Security Scan が赤
-タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-08] [領域:管理]
-
-- **観測 (2026-12-08)**: PR #1332 の Security Scan が `check-dependency-audit.mjs` の high 2 件 (exceljs・unzipper) で失敗した (run 47996179120)。advisory の公開は 2026-12-07T22:12Z で、それ以前の PR では出ていない。必須チェックではないのでマージは止めない。
-- **再現**: `node .claude/scripts/lib/check-dependency-audit.mjs` / `npm ls exceljs unzipper`
-- **中身**: unzipper <= 0.12.3 が対象で 0.12.4 で修正。直接の依存 (packages/gis・packages/ops) は 0.12.5 で対象外。exceljs 4.4.0 (最新) が unzipper 0.10.14 を固定していて、これだけが残る。exceljs は product-factory の xlsx 生成と ops の KDP レポート・家計分類の読み込みで使う (読み込みは自分たちが取得したファイルだけ)。
-- **選択肢**: (a) package.json の overrides で exceljs の unzipper を 0.12.5 に上げ、xlsx の読み書きのテスト (product-factory・ops の measurement) を回す (b) exceljs の上流の修正を待ち、その間は runtime 依存なので例外に載せられない (Security Scan は赤のまま)。
-- **完了条件**: Security Scan が develop→main の PR で緑。
-- **済み (2026-12-10 確認)**: overrides の `exceljs.unzipper: 0.12.5` が入っていて `npm ls unzipper` は全て 0.12.5、`check-dependency-audit.mjs` は high 0 件。12-09 の PR の Security Scan は緑だった。消してよい。
-
-### [DEPS-PICOMATCH-REDOS-01] picomatch の ReDoS (GHSA-fc5q-39xc-vjpf) で Security Scan が全 PR で赤になっている
-タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-11-18] [領域:管理]
-
-- **観測 (2026-11-18)**: PR #1284 の Security Scan が `check-dependency-audit.mjs` の high で失敗した (run 44205673797)。
-- **再現**: `node .claude/scripts/lib/check-dependency-audit.mjs` / `npm audit --json`
-- **選択肢**: (a) `.claude/config/dependency-audit-exceptions.json` に dev 依存の例外として理由と期限 (例 2026-12-18) 付きで載せる (2026-10-10 のオーナー判断の仕組み。Claude が足そうとしたら自動の安全判定が止めたので、オーナーの判断で入れる) (b) picomatch の修正版を待つ (その間 Security Scan は赤)。
-- **済み (2026-11-18・オーナー判断)**: picomatch (GHSA-fc5q-39xc-vjpf) を `dependency-audit-exceptions.json` に dev 依存の例外として期限 2026-12-18 で載せた。
-- **残り (例外では通らない・修正版あり)**: 同じ依存の行に混ざる 2 件で、ゲートは「元の advisory がすべて例外のときだけ通す」ので picomatch の例外だけでは緑にならない。① @vitest/mocker の GHSA-qxg6-89mg-rqv8・GHSA-xp26-3454-mjgp は vitest 4.1.12 で修正 (全ワークスペースの指定は `^4.1.11` で範囲内)。`npm update vitest ... --workspaces` は package.json の overrides の `$vite` を解決できず失敗し、ルートの `npm update` では lock が 4.1.11 のまま動かなかった (2026-11-18)。各ワークスペースで `npm install -D vitest@4.1.12` 等を当てて lock を更新し、vitest 全件を回す。② minimatch の GHSA-g3hv-75wg-m249 は 11.0.1 で修正だが、@ts-morph/common・@typescript-eslint/typescript-estree・shadcn が 9・10 系を指定していてメジャー版を上げないと直らない。上流の対応を確かめ、無ければ例外に足すかをオーナーに判断してもらう。
-- **完了条件**: Security Scan が develop→main の PR で緑。例外は期限の日に上流の修正版を確かめる。
-- **2026-11-30 オーナー判断 (判断表)**: vitest を各 workspace で更新。理由: vitest 4.1.12 で修正・^4.1.11 の範囲内。picomatch 例外は期限 12-18
-
 ### [DEPS-RENOVATE-01] Renovate GitHub App をインストールし、最初の月曜の翌日に PR が出ることを確かめる
 タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [検証:gh pr list --state all --search "author:app/renovate"] [起票:2026-10-13] [待ち:承認]
 
@@ -2112,6 +2050,7 @@ updated: 2026-11-01
 - **① の観測 (2026-12-10)**: 11-27・12-04 の 2 週は同じ衝突で落ち、URL 検査の記録が 11-21 で止まっていた。手動で起動した run 48515789366 (only=url-inspection) は success で、12-10 の CSV と是正キューの更新が develop に入った。この run では rebase が衝突しなかったので、衝突を解く経路の実地は 12-12 の定期の run で確かめる。
 - **観測 (2026-12-05・W48 週次レビュー)**: ① の衝突が 2 週続いた。run 47443889786 の「GSC URL Inspection」の step「💾 Commit results」が `.claude/todo/backlog.md` の rebase 衝突で落ち、url-inspection-freshness が FAIL (最新 11-21・14 日)。この job が backlog.md を書かないようにするのが先 ② の credentials-missing が Mac mini の本体のチェックアウトで再発 (`refresh-measurement-cycle.sh` の google-admin audit-api が非 0、`dims=unreadable`) ④ `weekly:collect` (`scripts/scheduled/weekly-saturday.sh`) がアフィリエイト停止 (2026-11-12) 後も ASP の巡回の段 scout-asp を回し、offer profile 不在 8 件で毎週失敗する。段を外すか止める ⑤ DG077 が W50 計画の `RELATED-ARTICLES-EFFECT-01` (サイト回遊の施策) を Metric が ga4 なので領域「管理」に数える。`strategy-lanes.cjs` の領域の対応を確かめる。
 - **観測 (2026-12-12・W49 週次レビュー)**: GA4 の設定監査 (`data/google-admin/audits/<週>.json`) が W48・W49 と 2 週続けて前週と比べられていない。上の ② の `property-assert:credentials-missing` と同じ原因かを確かめる。
+- **観測 (2026-12-13)**: `dependency-audit-exceptions.json` の picomatch の例外 (期限 2026-12-18) は、ゲートが「例外で通過 0 件」になったので要らない可能性がある。例外ファイルはオーナー判断で入れたものなので、期限の日に外すかを決める。
 
 ### [AGENT-EFFORT-PIN-01] SEO の作業で使う 5 体の agent の effort を明記し、呼び元からの継承をやめる
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [起票:2026-12-12] [領域:管理]
@@ -2159,16 +2098,6 @@ updated: 2026-11-01
 - **追補 (2026-11-30・毎日のタスクの統合)**: ① memory `project_page_quality_ui_review.md` が旧ジョブ `com.stats47.sns-image-review` (日曜 07:30) のまま ② `local-environment.md` の「上限 15 分で終了」は Mac の実装に見当たらない ③ 朝の入り直しは「期限切れ」だけが条件で、A8 は期限を持たず事前確認が常に「確認できない」なので入り直されない (変えるなら `RELOGIN_STATES` に unknown を足すが、毎朝ブラウザが開く)
 - **追補 (2026-12-03・CI ワークフローの画面で定期実行の異常として出た 2 本)**: ① 解決 (2026-12-03): `affiliate-ga4-weekly.yml` をオーナー決定 (アフィリエイト広告は 2026-11-12 から全ページで停止) で削除した。 ② 解決 (2026-12-04): rail-layout の失敗は 11-25 の右レールを線で区切る変更 (`c645f115`、#1304) と 11-20 の /geo のレールの変更に検査が追いついていなかったためで、本番の不具合ではない。`399d5ef8`・`524d1d88` で検査を直し、#1307 (`0aee9038`) の main 反映後の run 46127534096 から成功が続く。カードの「最後の成功 11-14」は定期実行だけの日付で、rail-layout が最初に落ちたのは run 45581320978 (11-25)。どちらも `/ops/workflows` の「cron の異常」で見える。
 - **済み (2026-12-03)**: affiliate-ga4-weekly を消した影響を直した。アフィリエイトの観測だけを見ていた収益計測ガード (`check-revenue-guards.mjs`・閾値・週次 workflow の段) を消し、判断ゲートの既存の state は 8 日より古ければ「判定元なし」と出す。
-
-### [CI-PR-TARGET-BLOCKED-01] GitHub が pull_request_target を既定で止め、見張りの workflow が動かない
-タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-03] [領域:サイト]
-
-- **事象**: `pr-skip-ci-head-guard.yml` の pull_request_target の run が 2026-12-03 08:49 UTC から 3 回続けて startup_failure (run 47070026797・47072091113・47074434093。最後の成功は 2026-12-02 05:45 UTC)。注記は「GitHub restricts `pull_request_target` on public repositories by default」。GitHub 公式 (https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target#default-policy-for-pull_request_target、2026-12-03 確認) は、公開リポジトリで pull_request_target を止める既定の方針を 2026-12-02 から強制すると書いている。
-- **影響**: PR #1323 のマージ (squash `abf396f45`、本文に skip 指定) で本番デプロイが自動起動せず、手で `gh workflow run deploy-workers.yml --ref main` を起動した (run 47089197462)。先頭が skip 指定のコミットのとき品質チェックを起動し直す job も動かない。workflow_run の job (承認待ちの起動し直し) は影響を受けない。
-- **済み (2026-12-03)**: オーナー指示で ① を採り、squash の設定を `squash_merge_commit_title=PR_TITLE`・`squash_merge_commit_message=PR_BODY` に変えた (`gh api repos/uruhayato373/stats47 --jq .squash_merge_commit_message` で PR_BODY を確認)。`branch-workflow.md` に節を足した。
-- **済み (2026-12-03)**: オーナー指示で、動かなくなった `pull_request_target` の 2 job と `deploy-workers.yml` の job `post-deploy-smoke`、その契約テストを外した。
-- **残り**: 次の develop→main のマージで、手を触れずに `deploy-workers.yml` の push の run ができ、続けて Post-Deploy Smoke が workflow_run で走ることを確かめる。
-- **完了条件**: 上の 2 つの run が確認できる。
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
@@ -2827,15 +2756,6 @@ updated: 2026-11-01
 - **2026-11-30 オーナー判断 (判断表)**: 単位を出さない。理由: e-Stat の単位は「‐」
 - **2026-11-30 (b922bd2c8)**: コードは直した (dry-run で 40 行・単位は空)。順に: ① main へ反映 (いまの本番コードは空の単位で図が落ちる) ② `data-refresh.yml -f metric=total-fertility-rate` ③ `generate-japan-series.ts --metric total-fertility-rate --source-mode official` と `app/japan/total-fertility-rate/` の push ④ `r2-maintenance.yml` の `retired-japan-day-time-population-ratio` を dry-run → 承認後に削除
 
-### [BLOG-DATA-EXEC-CODE-RULE-01] ブログの data/ に再現用の実行コードを置いてよいかを決めて規約に書く
-
-タグ: [コンテンツ品質] [種類:意思決定] [実行:対話] [起票:2026-10-09] [領域:サイト] [待ち:判断]
-
-- **観測 (2026-10-09)**: `household-structure-daytime-population-gap/data/sensitivity-calc.mjs` が、本文の追加計算 (除外ごとの相関・偏相関・乱数の種) を再現するために置かれた。
-- **判断すること**: data/ に置くのは JSON の中間結果だけにするか、実行コードも許すか。許すなら置き方 (名前・R2 へ上げるか) を決める。
-- **完了条件**: `blog-data-schema.md` に置き方が書かれている。
-- **2026-11-30 オーナー判断 (判断表)**: JSON だけ。理由: 例は 1 件だけ
-
 ### [DATA-DV-CONSULTATIONS-01] 配偶者暴力相談支援センターの相談件数を都道府県の指標にする (人口 10 万人当たり)
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-11-23] [領域:データ]
 - **2026-11-30 の棚卸し**: 次の 1 段: 県の行の設置主体の確認
@@ -2943,6 +2863,7 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
   ② 上限 60 日を過ぎた 241 件の内訳: `.local/authenticated-measurement` 123 件 (ログイン計測の生の記録。記録は週次で `data/` に残る)・`.local/image-staging` 72 件 (商品画像の下書き)・`.local/kindle-listing-revisions` 24 件・`.local/selection-backfill` 10 件・`.local/blog-imagegen` 6 件・`.local/authenticated-ci-public` 5 件・`.local/geo-content-pipeline` 1 件。採用した画像があれば Google Drive (`drive-archive.mjs`) へ移してから消す。
 - **完了条件**: `npm run check-local-data` の申告外と上限超えが 0 件。
 - **2026-11-30 オーナー判断 (判断表)**: 退避後に削除。理由: 記録は data/ に残る
+- **観測 (2026-12-13)**: `npm run check-local-data` は申告外 0 件・上限超え 1 件 (`.local/authenticated-measurement/vault-key` が 83 日で上限 60 日)。鍵なので消さず、台帳の上限か種類の見直しが要る。
 
 ### [BLOG-MUNI-SERIES-01] 市区町村データの解説記事を連載にする (国勢調査 2025 の人口増減から)
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-10-21] [領域:データ]
@@ -2990,13 +2911,6 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **撮影の道具の誤り**: `capture-theme-page.mjs` は (a) `view: "tiles"` のグループの題をカードの見出しとして探して見つからず落ちる (tiles は題を描かない) (b) dev サーバーでは数値の取得の前に見出しを読み、切り替えのカードの題を取りこぼす。(a) は tiles を期待から外し、(b) は章の中のカードの描画を待つ。完了条件: 少子高齢化の作り直し後の dev で 5 幅とも exit 0。
 
 ## 🟢 低 — 再開条件を満たしたら着手する
-
-### [LOCAL-SQLITE-BINDINGS-01] この Mac で SQLite のネイティブモジュールが読めず、GIS の使い捨て DB のテスト 2 件が手元だけ落ちる
-タグ: [開発環境] [種類:不具合] [実行:対話] [起票:2026-12-13] [領域:管理]
-
-- **観測 (2026-12-13)**: `npm run test:packages` で `packages/gis/src/mlit-ksj/__tests__/disposable-catalog-db.test.ts` の 2 件が `Error: Could not locate the bindings file` で落ちる。同じ時期の CI (run 49044699384) では通っている。
-- **[仮説]** Node の版 (手元 v26) に合うネイティブモジュールが build されていない。**検証**: `npm rebuild better-sqlite3` のあとにテストを再実行する。**期日**: 次に packages のテストを手元で回すとき。
-- **完了条件**: 手元の `npm run test:packages` でこの 2 件が通る。
 
 ### [KAKEI-MARKET-SIZE-PILOT-01] 品目 × 地域の「1 世帯あたり支出と推計市場規模」のページを 10 品目ほど試し、検索と記事への送客を 8 週測る
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-11-11] [領域:サイト]
