@@ -83,6 +83,7 @@ skill、agent、prompt、READMEへ複製しない。
 |---|---|---|
 | 機能改修・実装タスク (PR で close される) | `enhancement` | 人間が `gh issue create` |
 | バグ修正 | `bug` | 人間が `gh issue create` |
+| Muse の週次提案 (収益 10 倍へ向けた打ち手。週次レビューが backlog へ取り込んで閉じる受け口) | `muse-weekly` | Muse の週次の予定タスク。取り込みは `/weekly-review`「Muse の週次提案の取り込み」 |
 | Cloudflare 日次 usage 閾値違反 | `cloudflare-alert,auto-generated` | `.github/workflows/cloudflare-usage-daily.yml` |
 | PSI 週次計測の閾値違反 | `psi-alert,auto-generated` | `.github/workflows/fetch-metrics-weekly.yml` の psi job |
 | OGP/カード/note 画像の生成漏れ (自動修復後も残存) | `ogp-alert,auto-generated` | `.github/workflows/quality-suite-weekly.yml` の ogp-images job |

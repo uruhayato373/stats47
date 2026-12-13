@@ -245,6 +245,20 @@ node .claude/scripts/management/check-review-cadence.mjs
 node .claude/scripts/management/check-alert-triage.mjs
 ```
 
+### Muse の週次提案の取り込み
+
+Muse (Meta の AI エージェント。GSC・GA4・AdSense に読み取り専用で接続) が毎週月曜に、AdSense を中心に収益 10 倍へ向けた打ち手を決め、
+label `muse-weekly` の Issue を起票する (2026-12-14 オーナー決定)。Issue は受け口で、正典は backlog のカードにする。無人でも行う。
+
+```bash
+gh issue list --label muse-weekly --state open --json number,title,body
+```
+
+1. 打ち手ごとに、先に backlog を ID・領域で検索し、同じ原因・同じ領域のカードがあれば 1 行追記する。無ければ `todo-standards.md` の
+   書式でカードを起票する (迷えば 🟡。本文に `#<Issue>`・次・完了条件)。KPI と目標値を持つ施策なら `improvement-triage` で improvements へ渡す。
+2. Muse の数字は証拠として扱わない。`data/adsense/LATEST.md` などの記録と照らし、食い違えばカード本文にその差を書く。
+3. `gh issue comment <番号> --body "→ 振り分け: <カード ID / 見送り (理由)>"` を付けて閉じる (採ったものは `--reason completed`、見送りは `"not planned"`)。
+
 ## Phase 4: 次週計画
 
 レビュー保存後、ユーザーの依頼範囲に週次計画が含まれる場合だけ`/weekly-plan`を実行する。
