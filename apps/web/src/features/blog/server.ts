@@ -34,6 +34,8 @@ export {
   resolveArticleSurveyTaxonomy,
   resolveArticleSurveyIds,
   resolveArticleDataSources,
+  resolveArticleSourcesWithFigures,
+  type ArticleFigureSources,
 } from "./services/article-survey-taxonomy";
 
 // サービス

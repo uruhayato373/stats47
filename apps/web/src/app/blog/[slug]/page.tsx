@@ -123,6 +123,16 @@ export default async function BlogPostPage({ params }: PageProps) {
     // snapshot に sources が焼かれていれば追加 R2 read なし。旧 snapshot だけ source.json から解決する
     const dataSources =
         article.sources ?? (await resolveArticleDataSources({ slug, content: article.content }));
+    // 図ごとの出典 (図の直下)。snapshot に焼いた位置を末尾の行に引き当てる。旧 snapshot (figureSources 未指定) は
+    // 追加の R2 read をせず、本文の <data-source> タグを従来どおり描く。出典を 1 件も導出できない記事もタグを残す (CHART-SOURCE-DERIVE-01)
+    const figureSources = article.sources && article.figureSources && dataSources.length > 0
+        ? Object.fromEntries(
+              Object.entries(article.figureSources).map(([base, indexes]) => [
+                  base,
+                  indexes.flatMap((index) => (dataSources[index] ? [dataSources[index]] : [])),
+              ]),
+          )
+        : undefined;
     // 手書きの旧「データ出典」節は DataSourceList と重複するので、描画時にも一括移行と同じ変換
     // (引用だけなら除去 / 説明を含めば「データについて」へ改名) をかける。Kindle 書籍の章に使う記事は
     // 本文を変えられないので、この変換が恒久的に表示をそろえる。出典を解決できない記事は手書き節を残す。
@@ -387,6 +397,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                                 relatedArticleTitles={relatedArticleTitles}
                                 affiliateVertical={bannerVertical}
                                 adRows={adRows}
+                                figureSources={figureSources}
                             />
 
                             {/* データ出典 (chart source.json から派生。本文に手書きしない) */}

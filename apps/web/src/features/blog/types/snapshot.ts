@@ -22,6 +22,8 @@ export interface SnapshotArticle extends Omit<ArticleRow, 'tags'> {
   surveyIds?: string[];
   /** 記事末尾「データ出典」の行 (chart source.json / geo item から派生)。 */
   sources?: DataSourceEntry[];
+  /** 図ごとの出典: 図の名前 (`data/<base>.svg` の base) → `sources` の位置。図の直下に出す (CHART-SOURCE-DERIVE-01)。未指定は旧 snapshot。 */
+  figureSources?: Record<string, number[]>;
   /** 散布図 source.json が示す 2 指標ペア (各ペア昇順・重複なし)。ペアの無い記事は省略。 */
   metricPairs?: Array<[string, string]>;
   /** 記事が使う指標 (図の source.json と本文の /ranking/ リンク)。指標 → 記事の回遊と、図の年の鮮度判定に使う。 */
@@ -96,6 +98,13 @@ function parseSnapshotArticle(value: unknown, index: number): SnapshotArticle {
     !value.sources.every(isDataSourceEntry))) {
     throw new Error(`${path('sources')} must contain data source entries`);
   }
+  const sourceCount = Array.isArray(value.sources) ? value.sources.length : 0;
+  const isSourceIndexes = (indexes: unknown) => Array.isArray(indexes) &&
+    indexes.every((index) => Number.isInteger(index) && index >= 0 && index < sourceCount);
+  if (value.figureSources !== undefined && (!isRecord(value.figureSources) ||
+    !Object.values(value.figureSources).every(isSourceIndexes))) {
+    throw new Error(`${path('figureSources')} must map figure names to indexes of sources`);
+  }
   if (value.metricPairs !== undefined && (!Array.isArray(value.metricPairs) ||
     !value.metricPairs.every((pair) => Array.isArray(pair) && pair.length === 2 &&
       pair.every((key) => typeof key === 'string')))) {
@@ -123,6 +132,9 @@ function parseSnapshotArticle(value: unknown, index: number): SnapshotArticle {
     tags: value.tags as SnapshotArticleTag[],
     ...(value.surveyIds === undefined ? {} : { surveyIds: value.surveyIds as string[] }),
     ...(value.sources === undefined ? {} : { sources: value.sources as DataSourceEntry[] }),
+    ...(value.figureSources === undefined
+      ? {}
+      : { figureSources: value.figureSources as Record<string, number[]> }),
     ...(value.metricPairs === undefined
       ? {}
       : { metricPairs: value.metricPairs as Array<[string, string]> }),

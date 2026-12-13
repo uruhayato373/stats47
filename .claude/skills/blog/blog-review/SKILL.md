@@ -181,7 +181,7 @@ $ARGUMENTS — [--mode <expert|proofread>] <記事パスまたは slug>
   `## データについて` 節に残す (`quality-gate.mjs` が手書きの出典節を blocker で止める)
 - 各図の `source.json` から出典を導出できるか (`rankingKey` / `statsDataId` / `sourceName`、GIS 派生は
   `displaySources`)。導出できない図は出典が表示されないので `source.json` を補う
-- 図の直下の `<data-source>` タグは新規に足さない (既存タグは残してよい。表示は `ChartFooter` と同じ)
+- 図の直下の `<data-source>` タグは新規に足さない (図の直下の出典は source.json から自動で出し、タグは描かない)
 
 #### 4. サイト内リンク
 

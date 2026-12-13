@@ -24,6 +24,8 @@ export interface ArticleRow {
   surveyIds?: string[];
   /** 記事末尾「データ出典」の行。chart source lineage から exporter が派生する。独立 SSOT ではない。 */
   sources?: DataSourceEntry[];
+  /** 図ごとの出典 (図の名前 → `sources` の位置)。exporter が派生する。未指定は旧 snapshot。 */
+  figureSources?: Record<string, number[]>;
 }
 
 export interface Article extends ArticleRow {
