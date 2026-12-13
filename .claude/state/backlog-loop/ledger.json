@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T22:33:40.690Z",
+  "updatedAt": "2026-12-13T23:07:39.307Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -18904,6 +18904,39 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-12-13T22:33:40.690Z"
+    },
+    "CHART-SOURCE-DERIVE-01": {
+      "class": "impl-large",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T23:07:39.307Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx vitest run src/features/blog src/__tests__/data-source-contract.test.ts (apps/web); npx tsc --noEmit -p apps/web/tsconfig.json; npm run design-system:check -w apps/web"
+            ],
+            "pass": true
+          },
+          "evidence": "0ba2a83ae: figureSources を snapshot に焼き図の直下に source.json 由来の出典を出し data-source タグを描かない (食い違い 63 件を表示から除去、24 記事で導出を確認、localhost 3 記事で確認)。③ 機能別の固定出典 12 件を data-source-contract.test.ts の表で監査 (調査マスタの正式名を含むことを検査)。④ 定期の到達性監査は足さない: ブログのタグは描かれなくなり、残る固定 URL は 2 件で表に載る。本番の確認は BLOG-CTR-TITLE",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T23:07:39.307Z"
     }
   }
 }

@@ -121,6 +121,7 @@ updated: 2026-11-01
   - 市町村数: seoTitle を「市町村数が最も多い県・少ない県はどこ｜北海道179と富山15、約12倍の差の読み方」、description の頭を「市町村の数が最も多い県・少ない県はどこでしょうか。北海道が179で最多、」にする
 - **済み (2026-12-14)**: オーナーが (a) を許可し、`ALLOW_LOCAL_R2_WRITE=1 npx tsx .claude/scripts/blog/push-article-md-r2.ts --apply` で 2 本の `article.md` を R2 へ書いた (frontmatter の seoTitle・description だけ。push 後の GET で一致・旧版は archive に退避)。ブログは build 時に prerender されるので本番に出るのは次のリリース。
 - **次**: 次のリリースのデプロイ後に `curl -s https://stats47.jp/blog/public-bath-count-per-100k-prefecture-gap | grep -o '<title>[^<]*</title>'` (市町村数も同様) で新しい題名を確かめ、そのデプロイ日を search-growth の測定の起点としてこのカードに書く (`npm run search-growth:measure -- --candidate ctr-opportunity::/blog/<slug>` の 14/28/56 日はその日から数える)。
+  同じリリースのあとに、図の直下の出典 (CHART-SOURCE-DERIVE-01・0ba2a83ae) も確かめる: 新しいコードで `app/blog/all.json` を作り直した後 (`curl -s https://storage.stats47.jp/app/blog/all.json | grep -c figureSources` が 1 以上)、`curl -s https://stats47.jp/blog/energy-consumption-structure-shift | grep -c 'data-testid="figure-source"'` が 1 以上で、本文に「社会生活統計指標」が出ないこと。
 
 - **根拠**: GSC 2026-11-08〜12-05 の検索語×ページで、ブログに着地して 10 位以内・表示 100 以上・CTR 1% 未満の検索語は 101 語・26,377 表示。下の 5 本は search-growth の `ctr-opportunity` が未承認 (`data/search-growth/candidates.json`、12-05 生成)。案の言い回しは本番の本文と照らして裏付けを確かめた (2026-12-09)。
 - **外したもの**: 中2男子身長 (承認済みで測定中)・高校2年男子身長と道の駅 (10〜11 月に題名を変え、12-07 の観測で主因は検索の意図のずれとされた)・暑さの 2 本 (候補の表示は 10 月下旬の 1 週間だけの跳ねで、11 月以降は週 100 前後)。
@@ -2476,26 +2477,6 @@ updated: 2026-11-01
 - **停止条件**: 寄せると出力 (表示文言・ファイル名・URL・画像ハッシュ) が変わるものは、変えてよいとオーナーが決めるまで寄せない。
 - **完了条件**: 候補ごとに「正本へ寄せた」か「寄せない理由を正本の近くに書いた」かが決まっている。
 - **2026-11-30 オーナー判断 (判断表)**: 候補 1 から順に。理由: 候補 1 は出力不変
-
-### [CHART-SOURCE-DERIVE-01] 図ごとの出典 (ブログの `<data-source>` タグ・機能別 ChartFooter の固定値) をデータから導出する
-
-タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-09-25] [領域:データ]
-
-- **2026-12-13 オーナー決定 (推奨案で一括承認)**: 図の直下の出典は source.json から自動で出し、ブログの <data-source> タグはやめる。食い違う 63 件を直す。
-- **2026-11-30 の棚卸し**: 次の 1 段: 食い違い 63 件の是正と配線
-
-- **背景**: 2026-09-25 にページ末尾の出典は `DataSourceList` でデータ由来に統一したが、図ごとの出典は手書き・固定値が残る。
-- **次**: ① `<data-source>` タグの label/url を、同じ図の source.json から導出した出典と突き合わせ、食い違い・リンク切れを一覧化する。
-  ② 図の直下の出典を source.json から自動表示する (タグを使わない) か、タグを残すなら監査に載せるかを決めて実装する。
-  ③ 機能別の固定値を metric config / attribution 由来に置き換える。④ 系譜 URL の到達性を定期監査に入れるか検討する。
-- **trigger**: 出典リンク切れ・誤表記の指摘、または図の出典の書式を変えるとき。
-- **完了条件**: 図ごとの出典がデータから導出され、手書きの出典 URL が監査対象になっている。
-- **進捗 (2026-11-25・722e81e15)**: ① の突き合わせスクリプトを足した。公開記事の data-source タグ 246 件のうち 63 件が食い違う (名前 28・URL 36・リンク切れ 1。リンク切れは通信失敗で本物か未確認)。照らす先は記事全体の導出出典で、図 1 枚ごとではない。スクリプトはまだどの skill・workflow からも呼ばれていない。テストは配線済みの detection テストに同居させた (`packages/ops/src/blog/lint/__tests__/` に新しいファイルを足すと `check-workspace-contract` が package.json か workflow への配線を求めるため)。②で入口を決めるときに独立ファイルへ分けて配線する。残り: 63 件の是正、②〜④。
-- **進捗 (2026-12-14)**: ② と 63 件の是正を実装した。exporter が図ごとの出典の位置 (`figureSources`: 図の名前 → 末尾の出典の行) を snapshot に焼き、
-  図の直下に source.json から導出した出典を出す。`figureSources` がある記事は `<data-source>` タグを描かないので、食い違う 63 件は表示から消える
-  (食い違いのある 24 記事を R2 から導出し、空になる図が無いことを確かめた。名前は 4 件まで、残りは「ほか N 件」)。localhost で 3 記事を確認済み。
-  **本番に出る条件**: 新しいコードの exporter が all.json を作り直す (次のブログ公開の CI か `blog-data-source-migration.yml`) ことと、次のデプロイ (記事は prerender)。順序はどちらが先でもよい。
-  残り: ③ 機能別の ChartFooter の固定値、④ 系譜 URL の到達性の定期監査。反映後に本番の 1 記事で図の直下の出典を curl で確かめる。
 
 ### [BLOG-MUNI-SOURCE-LINK-01] ブログの図の直下カードから市区町村ランキングへ張れない
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-10-23] [領域:サイト]

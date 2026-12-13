@@ -106,3 +106,48 @@ describe("data source contract", () => {
     expect(missing).toEqual([]);
   });
 });
+
+/**
+ * 機能ごとの図に手で書いた出典の名前と URL (CHART-SOURCE-DERIVE-01 ③)。
+ * 調査マスタにある調査は、書いた名前が調査の正式名を含むことを確かめる (調査名の書き違いを止める)。
+ * マスタに無い出典は理由を書く。新しく書いた固定の出典は、この表に足すまでテストが落ちる。
+ */
+const FIXED_FOOTER_SOURCES: Array<{ file: string; text: string; surveyId: string | null; reason?: string }> = [
+  { file: "src/features/property-price-distribution/components/ThemePropertyPriceDistributionClient.tsx", text: "不動産情報ライブラリ・国土数値情報（地価公示）", surveyId: null, reason: "国交省の API とGIS。調査マスタに無い" },
+  { file: "src/features/property-price-distribution/components/ThemePropertyPriceDistributionClient.tsx", text: "https://www.reinfolib.mlit.go.jp/", surveyId: null, reason: "上の出典の公式ページ" },
+  { file: "src/features/bridge-inspection-age/components/ThemeBridgeInspectionAgeClient.tsx", text: "国土交通省「道路メンテナンス年報」施設名一覧をstats47が集計", surveyId: null, reason: "独自集計。原表の URL は sourceLinks がデータから出す" },
+  { file: "src/features/migration-flow/components/MigrationFlowSectionClient.tsx", text: "住民基本台帳人口移動報告", surveyId: "resident-registry-migration-report" },
+  { file: "src/features/population-demographics/components/ThemeMigrationDemographicsClient.tsx", text: "住民基本台帳人口移動報告 2025年", surveyId: "resident-registry-migration-report" },
+  { file: "src/features/local-finance-dashboard/components/FinanceCardsSectionClient.tsx", text: "地方財政状況調査（決算カード）", surveyId: "local-finance" },
+  { file: "src/features/commute-flow/components/CommuteFlowSectionClient.tsx", text: "国勢調査 従業地・通学地集計", surveyId: "census" },
+  { file: "src/features/finance-flow/components/FinanceSankey.tsx", text: "地方財政状況調査", surveyId: "local-finance" },
+  { file: "src/features/medical-workforce/components/ThemeMedicalWorkforceClient.tsx", text: "令和6年医師・歯科医師・薬剤師統計 医師第5表", surveyId: "physician-survey" },
+  { file: "src/features/medical-workforce/components/ThemeMedicalWorkforceClient.tsx", text: "令和6年医師・歯科医師・薬剤師統計 医師第21表", surveyId: "physician-survey" },
+  { file: "src/features/region-comparison/components/MunicipalityChoroplethSection.tsx", text: "日本の地域別将来推計人口（令和5年推計）", surveyId: null, reason: "市区町村別の推計。マスタの「日本の将来推計人口」(全国) とは別の公表" },
+  { file: "src/features/region-comparison/components/MunicipalityChoroplethSection.tsx", text: "https://www.ipss.go.jp/pp-shicyoson/j/shicyoson23/t-page.asp", surveyId: null, reason: "上の出典の公式ページ" },
+];
+
+describe("機能ごとの図に手で書いた出典", () => {
+  const found = FILES.filter((f) => f.file.startsWith("src/features/") && f.file.endsWith(".tsx")).flatMap((f) =>
+    [...f.source.matchAll(/\b(?:source|sourceLink)="([^"]+)"/g)].map((m) => ({ file: f.file, text: m[1] })),
+  );
+
+  it("固定の出典はすべて表に載っている (新しく書いたら表に足して監査に載せる)", () => {
+    const key = (e: { file: string; text: string }) => `${e.file}::${e.text}`;
+    expect(found.map(key).sort()).toEqual(FIXED_FOOTER_SOURCES.map(key).sort());
+  });
+
+  it("調査マスタの調査は、書いた名前が正式名を含み、マスタに無いものは理由がある", async () => {
+    type Survey = { id: string; name: string };
+    const mod = (await import("../../../../data/surveys/master/surveys.json")) as unknown as { default?: unknown; surveys?: Survey[] };
+    const data = (mod.default ?? mod) as Survey[] | { surveys: Survey[] };
+    const nameById = new Map((Array.isArray(data) ? data : data.surveys).map((s) => [s.id, s.name]));
+    for (const entry of FIXED_FOOTER_SOURCES) {
+      if (entry.surveyId === null) {
+        expect(entry.reason, entry.text).toBeTruthy();
+        continue;
+      }
+      expect(entry.text, entry.surveyId).toContain(nameById.get(entry.surveyId));
+    }
+  });
+});
