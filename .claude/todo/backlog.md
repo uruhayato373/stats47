@@ -55,6 +55,14 @@ updated: 2026-11-01
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [PAGE-HEIGHT-BUDGET-01] スマホのページの高さの閾値が 2026-09-27 の実測のままで、拡充したページを毎週「長すぎる」と指摘する
+タグ: [サイト品質] [種類:意思決定] [実行:対話] [起票:2026-12-13] [領域:サイト] [待ち:判断]
+
+- **事象 (2026-12-13)**: `.claude/skills/analytics/performance-improvement/page-quality-budgets.json` の `mobile_page_height` は全種類が「2026-09-27 実測の最大の 1.15 倍」。その後に表やデータブックを足したページが毎週指摘される。市区町村は閾値 1,700px (当時の最大 1,465px) に対し 3 ページとも約 21,000px、ランキングは 7,000px に対し 9,100〜10,300px、地域は 20,200px に対し約 23,900px。
+- **判断すること**: (a) 今のページを基準に閾値を測り直す (b) 閾値は据え置き、ページを短くする作業を種類ごとに起こす (c) 種類ごとに (a)(b) を分ける。閾値を上げるのは品質の基準を緩めることなので、エージェントは決めない。
+- **別扱い**: `/search?q=人口` の 101,597px (閾値 8,800px) は基準の古さではなく、検索結果が全件並ぶことによる。検索ページの直しとして UI-FIX-OTHER-20261206 に残す。
+- **完了条件**: 判断が出て、(a) なら budgets を測り直し、(b) ならページを短くするカードがある。指摘キューの高さの指摘はこのカードを担当にしてある (`ui-findings.ts --list` の owner)。
+
 ### [CULTURE-RANKINGS-01] 文化・観光の都道府県ランキング (文化財・温泉・寺社) を出し、需要の高いものを記事と画像にする
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-12-12] [領域:サイト]
 
@@ -89,21 +97,6 @@ updated: 2026-11-01
     - [desktop-1440/medium] デスクトップ 2〜3 枚目、「生命表」「平均余命」ほかの調査カード内: 「平均余命・平均余命・平均余命」「事業所数×3」「消費者物価指数変化率×3」「政府管掌健康保険受診金額×2」など、同じ名前の指標が並び、何が違うのか分からない。スマホ・タブレットでも同じ。 → 指標名に性別・年齢・区分などの違いを付けるか、重複を 1 件にまとめて件数表示にする。
 - **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
 - **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-SURVEY-INDEX-20261212.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
-- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
-- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
-
-### [UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-TOKYO-20261212] UI 是正: other--municipalities-pref-ranking-tokyo の週次 UI 検査の指摘 1 件を直す
-
-タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-TOKYO-20261212.txt] [起票:2026-12-12] [領域:サイト]
-
-- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-TOKYO-20261212.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
-- **スクショ (最新の週次)**: [mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/other--municipalities-pref-ranking-tokyo-mobile-390.png) / [desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/other--municipalities-pref-ranking-tokyo-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
-- **対象**:
-  - `agent|other--municipalities-pref-ranking-tokyo` (Claude の確認)
-    - [desktop-1440/medium] デスクトップ 1〜2 枚目、冒頭の要約文と「東京都の順位」の表・「全国分布」のラベル: 要約文は「1位は港区（1,781万円）」「中央値は…318万円」と万円表記だが、表は「17,808.0 千円」、分布の目盛りも「3,181.0千円」「2639千円 未満」と千円表記で、同じ値の単位がページ内で違う。 → 万円か千円のどちらかに統一する。
-    - [mobile-390/low] スマホ 3 枚目、「全国分布」のヒストグラム: 棒が濃い灰色と薄い灰色に分かれているが、凡例も説明もなく、何を区別しているか分からない。 → 濃淡の意味（例：東京都の市区町村が入る階級）を凡例で示す。
-- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
-- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-TOKYO-20261212.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
 - **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
 - **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
 
@@ -187,53 +180,6 @@ updated: 2026-11-01
 - **完了条件**: 設定を変えた後、同じ手順で `/about`・`/ranking/total-population`・`/blog/telework-gap-tokyo-6x` のスマホの CLS が 0.1 未満になり、次の週次の PSI で 0.1 超が 19 ページ中 0 になる。AdSense の週次の記録でスマホの 1,000 PV あたりの収益の変化を `improvements.md` の施策として観測する (improvement-triage へ引き渡す)。
 - **停止条件**: 管理画面の設定はオーナーが変える。コードで自動広告の要素を隠さない (AdSense の規約に触れるおそれがある)。
 
-### [UI-FIX-THEME-20261206] UI 是正: theme の週次 UI 検査の指摘 3 件を直す
-
-タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-THEME-20261206.txt] [起票:2026-12-06] [領域:サイト]
-
-- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-THEME-20261206.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
-- **スクショ (最新の週次)**: [mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/theme-mobile-390.png) / [desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/theme-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
-- **対象**:
-  - `machine|https://stats47.jp/themes/population-dynamics|a11y_violations` — a11y_violations = 4 (閾値 <= 0)
-  - `machine|https://stats47.jp/themes|a11y_violations` — a11y_violations = 3 (閾値 <= 0)
-  - `machine|https://stats47.jp/themes|mobile_page_height` — mobile_page_height = 21438 (閾値 <= 19900)
-- **表示の意味 (定義単位で直す)**: 箇所は週次 `latest.json` の `ui_findings`、全 URL は `violations`。直し方は `.claude/rules/page-quality-standards.md`「表示の意味の検査」の「直し方」。
-- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
-- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-THEME-20261206.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
-- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
-- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
-
-### [UI-FIX-SURVEY-20261206] UI 是正: survey の週次 UI 検査の指摘 3 件を直す
-
-タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-SURVEY-20261206.txt] [起票:2026-12-06] [領域:サイト]
-
-- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-SURVEY-20261206.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
-- **スクショ (最新の週次)**: [mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/survey-mobile-390.png) / [desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/survey-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
-- **対象**:
-  - `machine|https://stats47.jp/survey/census|a11y_violations` — a11y_violations = 3 (閾値 <= 0)
-    - 経緯: 再発 (2026-12-06 の週次で再検出)
-  - `machine|https://stats47.jp/survey|a11y_violations` — a11y_violations = 3 (閾値 <= 0)
-  - `machine|https://stats47.jp/survey|mobile_page_height` — mobile_page_height = 19063 (閾値 <= 18000)
-- **表示の意味 (定義単位で直す)**: 箇所は週次 `latest.json` の `ui_findings`、全 URL は `violations`。直し方は `.claude/rules/page-quality-standards.md`「表示の意味の検査」の「直し方」。
-- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
-- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-SURVEY-20261206.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
-- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
-- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
-
-### [UI-FIX-RANKING-KAKEI-CITY-20261206] UI 是正: ranking--kakei-city の週次 UI 検査の指摘 1 件を直す
-
-タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-RANKING-KAKEI-CITY-20261206.txt] [起票:2026-12-06] [領域:サイト]
-
-- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-RANKING-KAKEI-CITY-20261206.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
-- **スクショ (最新の週次)**: [mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/ranking--kakei-city-mobile-390.png) / [desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/ranking--kakei-city-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
-- **対象**:
-  - `agent|ranking--kakei-city` (Claude の確認)
-    - [desktop-1440/medium] デスクトップ 1〜2 枚目、右レールと本文中の「詳細を見る」の青い見出しの枠: 納豆の支出ランキングの中に、「経済学の本を探す」「地図を見る」「統計ソフトを試す」「朝食セット探す」「和食店を探す」「税理士を探す」が並ぶ。内容と関係が薄く、「詳細を見る」という見出しのせいで、ページ内の詳細ナビに見える。ranking の総人口ページでも「stats」「統計」「データ管理を比較」という意味の分からない項目が出ている。 → 広告枠なら「広告」「PR」と明示し、見出しを「詳細を見る」以外にする。意味の分からない短い項目は出さない。
-- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
-- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-RANKING-KAKEI-CITY-20261206.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
-- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
-- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
-
 ### [UI-FIX-RANKING-20261206] UI 是正: ranking の週次 UI 検査の指摘 6 件を直す
 
 タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-RANKING-20261206.txt] [起票:2026-12-06] [領域:サイト]
@@ -257,41 +203,6 @@ updated: 2026-11-01
 - **表示の意味 (定義単位で直す)**: 箇所は週次 `latest.json` の `ui_findings`、全 URL は `violations`。直し方は `.claude/rules/page-quality-standards.md`「表示の意味の検査」の「直し方」。
 - **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
 - **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-RANKING-20261206.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
-- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
-- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
-
-### [UI-FIX-PREFECTURE-LIST-20261206] UI 是正: prefecture-list の週次 UI 検査の指摘 2 件を直す
-
-タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-PREFECTURE-LIST-20261206.txt] [起票:2026-12-06] [領域:サイト]
-
-- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-PREFECTURE-LIST-20261206.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
-- **スクショ (最新の週次)**: [mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/prefecture-list-mobile-390.png) / [desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/prefecture-list-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
-- **対象**:
-  - `machine|https://stats47.jp/areas|a11y_violations` — a11y_violations = 4 (閾値 <= 0)
-    - 経緯: 再発 (2026-12-06 の週次で再検出)
-  - `machine|https://stats47.jp/areas|mobile_page_height` — mobile_page_height = 3048 (閾値 <= 2600)
-    - 経緯: 修正の本番反映後も 2026-12-06 の週次で再検出 (前回: 地図の下の都道府県一覧 (AreaDirectoryList の comfortable) を一覧の幅 320px 以上で 2 列から 3 列にした (26 行 → 19 行、1 行 50px で約 350px 縮む見込み = 2906 → 約 2556)。描いた高さの実測は未確認で、週次の監査が確かめる)
-- **表示の意味 (定義単位で直す)**: 箇所は週次 `latest.json` の `ui_findings`、全 URL は `violations`。直し方は `.claude/rules/page-quality-standards.md`「表示の意味の検査」の「直し方」。
-- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
-- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-PREFECTURE-LIST-20261206.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
-- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
-- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
-
-### [UI-FIX-PREFECTURE-DETAIL-20261206] UI 是正: prefecture-detail の週次 UI 検査の指摘 3 件を直す
-
-タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-PREFECTURE-DETAIL-20261206.txt] [起票:2026-12-06] [領域:サイト]
-
-- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-PREFECTURE-DETAIL-20261206.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
-- **スクショ (最新の週次)**: [mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/prefecture-detail-mobile-390.png) / [desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/prefecture-detail-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
-- **対象**:
-  - `machine|https://stats47.jp/areas/13000/population-dynamics|a11y_violations` — a11y_violations = 3 (閾値 <= 0)
-    - 経緯: 再発 (2026-12-06 の週次で再検出)
-  - `machine|https://stats47.jp/areas/13000|a11y_violations` — a11y_violations = 3 (閾値 <= 0)
-    - 経緯: 再発 (2026-12-06 の週次で再検出)
-  - `machine|https://stats47.jp/areas/47000|a11y_violations` — a11y_violations = 3 (閾値 <= 0)
-    - 経緯: 再発 (2026-12-06 の週次で再検出)
-- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
-- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-PREFECTURE-DETAIL-20261206.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
 - **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
 - **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
 
@@ -325,20 +236,6 @@ updated: 2026-11-01
 - **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
 - **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
 
-### [UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-20261206] UI 是正: other--municipalities-pref-ranking の週次 UI 検査の指摘 1 件を直す
-
-タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-20261206.txt] [起票:2026-12-06] [領域:サイト]
-
-- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-20261206.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
-- **スクショ (最新の週次)**: [mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/other--municipalities-pref-ranking-mobile-390.png) / [desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/other--municipalities-pref-ranking-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
-- **対象**:
-  - `agent|other--municipalities-pref-ranking` (Claude の確認)
-    - [mobile-390/medium] モバイル 1〜3 枚目の本文と「愛知県の順位」の表、「全国分布」のグラフ（タブレット、デスクトップにも同じ表記）: 本文は「20.5兆円」「3,132億円」と書いているのに、表は「20,527,151 百万円」、グラフは「中央値 50,970百万円」「167万百万円 以上」と書いている。同じ値が別の単位で出ているため、大きさがつかみにくく、「万百万円」は読めない。 → 表・グラフも兆円・億円など本文と同じ単位にそろえるか、本文に百万円の換算を併記する。
-- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
-- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-20261206.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
-- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
-- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
-
 ### [UI-FIX-OTHER-20261206] UI 是正: other の週次 UI 検査の指摘 10 件を直す
 
 タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-OTHER-20261206.txt] [起票:2026-12-06] [領域:サイト]
@@ -367,65 +264,6 @@ updated: 2026-11-01
 - **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
 - **2026-12-13**: /search の a11y のうち、検索語を消すボタンと年・月・カテゴリの選択に名前を付け、カテゴリ名の薄い文字色を直した (`SearchInput`・`SearchFilters`・`SearchResults`。develop)。本番の再計測は次のリリース後の週次。残りの a11y と高さ・重なりは未対応。
 
-### [UI-FIX-MUNICIPALITY-20261206] UI 是正: municipality の週次 UI 検査の指摘 3 件を直す
-
-タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-MUNICIPALITY-20261206.txt] [起票:2026-12-06] [領域:サイト]
-
-- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-MUNICIPALITY-20261206.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
-- **スクショ (最新の週次)**: [mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/municipality-mobile-390.png) / [desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/municipality-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
-- **対象**:
-  - `agent|municipality` (Claude の確認)
-    - [mobile-390/medium] モバイル 3〜4 枚目、「人口と世帯」「年齢構成」「世帯構成」の各表の右端: 表が画面幅に収まらず、「全国」列が「全」「/1,」で切れて順位が読めない。横にスクロールできることを示す手がかりがない。 → モバイルでは「全国」列を折り返すか、列を減らすか、スクロールできることが分かる表示（影や矢印）を付ける。
-    - [desktop-1440/low] デスクトップ 2 枚目の上部、「千代田区が都内で上位」の表の下から「分野別のデータ」の見出しまで（タブレット 1 枚目の下側にも余白）: 表の下に、約 300px の何も表示されない空白があり、ページが途切れたように見える。 → 遅延表示の部分に最小の高さを持たせるか、空白を詰める。
-    - 経緯: 修正の本番反映後も 2026-12-06 の週次で再検出 (前回: 65歳以上人口割合の年は e21739f37c (SSDS-YEARFORMAT-SOURCE-01) で elderly-population-ratio を yearFormat calendar にした後の再取り込みで直っている。2026-11-24 に公開 R2 の app/stats/elderly-population-ratio/cities.json と app/areas/13000/cities/13101/databook.json が「2020年」であることを確認。指摘の観測 (10-31) は直す前)
-  - `machine|https://stats47.jp/areas/01000/cities/01100|a11y_violations` — a11y_violations = 3 (閾値 <= 0)
-    - 経緯: 再発 (2026-12-06 の週次で再検出)
-  - `machine|https://stats47.jp/areas/01000/cities/01100|mobile_page_height` — mobile_page_height = 22139 (閾値 <= 1700)
-    - 経緯: 再発 (2026-12-06 の週次で再検出)
-- **表示の意味 (定義単位で直す)**: 箇所は週次 `latest.json` の `ui_findings`、全 URL は `violations`。直し方は `.claude/rules/page-quality-standards.md`「表示の意味の検査」の「直し方」。
-- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
-- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-MUNICIPALITY-20261206.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
-- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
-- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
-
-### [UI-FIX-HOME-20261206] UI 是正: home の週次 UI 検査の指摘 2 件を直す
-
-タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-HOME-20261206.txt] [起票:2026-12-06] [領域:サイト]
-
-- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-HOME-20261206.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
-- **スクショ (最新の週次)**: [mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/home-mobile-390.png) / [desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/home-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
-- **対象**:
-  - `machine|https://stats47.jp/|a11y_violations` — a11y_violations = 3 (閾値 <= 0)
-    - 経緯: 再発 (2026-12-06 の週次で再検出)
-  - `machine|https://stats47.jp/|mobile_page_height` — mobile_page_height = 4483 (閾値 <= 4300)
-- **表示の意味 (定義単位で直す)**: 箇所は週次 `latest.json` の `ui_findings`、全 URL は `violations`。直し方は `.claude/rules/page-quality-standards.md`「表示の意味の検査」の「直し方」。
-- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
-- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-HOME-20261206.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
-- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
-- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
-- **2026-12-13 (a11y の指摘すべてに共通)**: 本番を axe で測り直すと /geo と /search 以外の 20 URL は違反 0 件だった (広告は読み込まれない条件)。週次の記録に残る link-name・image-alt・frame-title は要素が記録されておらず、自分たちの部品か広告の枠かを切り分けられない。`ui-probe.ts` が違反の最初の要素のセレクタを指摘に添えるようにしたので、次の週次の記録で切り分ける。
-
-### [UI-FIX-GEO-ANALYSIS-20261206] UI 是正: geo-analysis の週次 UI 検査の指摘 5 件を直す
-
-タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-GEO-ANALYSIS-20261206.txt] [起票:2026-12-06] [領域:サイト]
-
-- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-GEO-ANALYSIS-20261206.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
-- **スクショ (最新の週次)**: [mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/geo-analysis-mobile-390.png) / [desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/geo-analysis-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
-- **対象**:
-  - `machine|https://stats47.jp/geo/compare|a11y_violations` — a11y_violations = 4 (閾値 <= 0)
-  - `machine|https://stats47.jp/geo/population-flood-risk/15/overlap|a11y_violations` — a11y_violations = 2 (閾値 <= 0)
-    - 経緯: 再発 (2026-12-06 の週次で再検出)
-  - `machine|https://stats47.jp/geo/population-land-price|a11y_violations` — a11y_violations = 2 (閾値 <= 0)
-  - `machine|https://stats47.jp/geo/population-land-price|mobile_page_height` — mobile_page_height = 9177 (閾値 <= 8900)
-  - `machine|https://stats47.jp/geo|a11y_violations` — a11y_violations = 1 (閾値 <= 0)
-    - 経緯: 修正の本番反映後も 2026-11-14 の週次で再検出 (前回: 本文の補足文字 (muted-foreground) の地 #f5f5f5 への比が 4.34 だったのをトークンで 4.5 以上へ。手元の代表 7 ページ・2 幅で axe の重大違反 0)
-- **表示の意味 (定義単位で直す)**: 箇所は週次 `latest.json` の `ui_findings`、全 URL は `violations`。直し方は `.claude/rules/page-quality-standards.md`「表示の意味の検査」の「直し方」。
-- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
-- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-GEO-ANALYSIS-20261206.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
-- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
-- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
-- **2026-12-13**: /geo の a11y 1 件 (aria-valid-attr) の原因は、カードの地図の path の d 属性 (約 14 万文字) の途中に Next の script が入って属性が壊れること。`GeoCardPreviewSvg.tsx` で塗りの path を 1,800 文字以下に分けた (develop。本番の再計測は次のリリース後の週次)。境界線の path (約 3.2 万文字×6・evenodd で分けられない) は未対応。
-
 ### [UI-FIX-CATEGORY-LANDWEATHER-20261206] UI 是正: category--landweather の週次 UI 検査の指摘 1 件を直す
 
 タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-CATEGORY-LANDWEATHER-20261206.txt] [起票:2026-12-06] [領域:サイト]
@@ -441,35 +279,6 @@ updated: 2026-11-01
 - **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
 - **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
 
-### [UI-FIX-CATEGORY-20261206] UI 是正: category の週次 UI 検査の指摘 2 件を直す
-
-タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-CATEGORY-20261206.txt] [起票:2026-12-06] [領域:サイト]
-
-- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-CATEGORY-20261206.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
-- **スクショ (最新の週次)**: [mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/category-mobile-390.png) / [desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/category-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
-- **対象**:
-  - `machine|https://stats47.jp/category/landweather|a11y_violations` — a11y_violations = 3 (閾値 <= 0)
-    - 経緯: 再発 (2026-11-21 の週次で再検出)
-  - `machine|https://stats47.jp/category/population|a11y_violations` — a11y_violations = 4 (閾値 <= 0)
-    - 経緯: 再発 (2026-11-21 の週次で再検出)
-- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
-- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-CATEGORY-20261206.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
-- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
-- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
-
-### [UI-FIX-BLOG-20261206] UI 是正: blog の週次 UI 検査の指摘 1 件を直す
-
-タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-BLOG-20261206.txt] [起票:2026-12-06] [領域:サイト]
-
-- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-BLOG-20261206.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
-- **スクショ (最新の週次)**: [mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/blog-mobile-390.png) / [desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/blog-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
-- **対象**:
-  - `machine|https://stats47.jp/blog|a11y_violations` — a11y_violations = 3 (閾値 <= 0)
-    - 経緯: 再発 (2026-11-21 の週次で再検出)
-- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
-- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-BLOG-20261206.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
-- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
-- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
 ### [ADSENSE-AUTO-TOP-CLS-01] スマホで自動広告が見出しの真上に入り、ページ全体が 395px 下へずれる (CLS 0.39〜0.47) のを止める
 タグ: [収益化] [種類:不具合] [実行:ユーザー] [起票:2026-12-05] [期日:2026-12-12] [領域:広告]
 

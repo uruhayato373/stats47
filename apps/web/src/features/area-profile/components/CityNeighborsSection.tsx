@@ -65,6 +65,7 @@ export function CityNeighborsSection({ databook, cityShortName, prefName }: Prop
       />
       <div className="overflow-x-auto border border-border" {...navSurfaceProps("city_neighbors")}>
         <ValueTable
+          scrollRegion
           ariaLabel={`人口が近い${inside}の市区町村`}
           columns={[
             { key: "name", header: "市区町村", rowHeader: true, align: "left", className: "min-w-28" },

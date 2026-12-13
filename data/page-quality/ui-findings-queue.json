@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:51:05.878Z",
+  "generatedAt": "2026-12-13T09:06:00.521Z",
   "auditAt": "2026-12-12T08:14:54.844Z",
   "findings": [
     {
@@ -180,14 +180,14 @@
       "metric_key": null,
       "severity": "medium",
       "detail": "[mobile-390/medium] スマホ 4 枚目、「人口と世帯」の表: 表の右端が切れ、「全国」列が「全」「/1,」と途中で欠けて、全国順位が読めない。横スクロールの手がかりもない。 → スマホでは「全国」列を省くか折り返す。横に隠れる場合は影や矢印で分かるようにする。",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-09-24",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-13T09:03:09.468Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": "修正の本番反映後も 2026-12-06 の週次で再検出 (前回: 65歳以上人口割合の年は e21739f37c (SSDS-YEARFORMAT-SOURCE-01) で elderly-population-ratio を yearFormat calendar にした後の再取り込みで直っている。2026-11-24 に公開 R2 の app/stats/elderly-population-ratio/cities.json と app/areas/13000/cities/13101/databook.json が「2020年」であることを確認。指摘の観測 (10-31) は直す前)"
+      "note": "CityDatabookView の表で、狭い幅 (sm 未満) だけ順位の分母と値の単位を下の行へ回し、指標名の列の下限を 160px→112px にした。localhost の 375px で札幌市の 26 表すべてが横スクロールなしで 4 列とも見える (残る 2 表は複数指標を並べる比較表で横スクロールが仕様)。PC 幅は従来どおり 1 行"
     },
     {
       "key": "agent|municipality--village",
@@ -248,14 +248,14 @@
       "metric_key": null,
       "severity": "medium",
       "detail": "[mobile-390/medium] モバイル 1〜3 枚目の本文と「愛知県の順位」の表、「全国分布」のグラフ（タブレット、デスクトップにも同じ表記）: 本文は「20.5兆円」「3,132億円」と書いているのに、表は「20,527,151 百万円」、グラフは「中央値 50,970百万円」「167万百万円 以上」と書いている。同じ値が別の単位で出ているため、大きさがつかみにくく、「万百万円」は読めない。 → 表・グラフも兆円・億円など本文と同じ単位にそろえるか、本文に百万円の換算を併記する。",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
-      "fixed_at": null,
+      "fixed_at": "2026-12-13T09:06:00.258Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "分布図の目盛り・中央値・ホバーは、単位が桁の接頭辞を持つ (百万円・千円) とき本文と同じ万・億・兆で書くようにした (distribution-edge-labels.ts の formatDistributionValueWithUnit)。localhost の愛知県の製造品出荷額で「中央値 510億円」「1.7兆円 以上」(旧: 50,970百万円・167万百万円)。表は §2.7 の『市区町村の表示は元の単位のまま』の規則どおり百万円のまま"
     },
     {
       "key": "agent|other--municipalities-pref-ranking-tokyo",
@@ -265,14 +265,14 @@
       "metric_key": null,
       "severity": "medium",
       "detail": "[desktop-1440/medium] デスクトップ 1〜2 枚目、冒頭の要約文と「東京都の順位」の表・「全国分布」のラベル: 要約文は「1位は港区（1,781万円）」「中央値は…318万円」と万円表記だが、表は「17,808.0 千円」、分布の目盛りも「3,181.0千円」「2639千円 未満」と千円表記で、同じ値の単位がページ内で違う。 → 万円か千円のどちらかに統一する。\n[mobile-390/low] スマホ 3 枚目、「全国分布」のヒストグラム: 棒が濃い灰色と薄い灰色に分かれているが、凡例も説明もなく、何を区別しているか分からない。 → 濃淡の意味（例：東京都の市区町村が入る階級）を凡例で示す。",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-13T09:06:00.517Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "千円の分布の目盛りが本文と同じ万円になった (3,181千円 → 318万円。同じ修正)。濃い棒の意味を分布図の注記に足した (「縦線 = 東京都の各市区町村、濃い棒 = それを含む階級」)。表の千円は §2.7 の規則どおり"
     },
     {
       "key": "agent|other--municipalities-theme",
@@ -435,14 +435,14 @@
       "metric_key": null,
       "severity": "medium",
       "detail": "[desktop-1440/medium] デスクトップ 1〜2 枚目、右レールと本文中の「詳細を見る」の青い見出しの枠: 納豆の支出ランキングの中に、「経済学の本を探す」「地図を見る」「統計ソフトを試す」「朝食セット探す」「和食店を探す」「税理士を探す」が並ぶ。内容と関係が薄く、「詳細を見る」という見出しのせいで、ページ内の詳細ナビに見える。ranking の総人口ページでも「stats」「統計」「データ管理を比較」という意味の分からない項目が出ている。 → 広告枠なら「広告」「PR」と明示し、見出しを「詳細を見る」以外にする。意味の分からない短い項目は出さない。",
-      "status": "pending",
+      "status": "owner",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
-      "card": null,
-      "note": ""
+      "resolved_at": "2026-12-13",
+      "resolved_by": "owner",
+      "card": "ADSENSE-FORMAT-EXPERIMENT-01",
+      "note": "「詳細を見る」の青い見出しの枠と、その中の「経済学の本を探す」「stats」等の項目は AdSense が差し込む広告の原稿で、自前のコードに無い文言 (git grep で該当なし)。原稿の中身はサイト側から変えられない。本文中・右レールに出すか、形式をどうするかは広告の置き場所の判断なので ADSENSE-FORMAT-EXPERIMENT-01 へ"
     },
     {
       "key": "agent|ranking--long-title",
@@ -707,14 +707,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-10-31",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": "再発 (2026-12-06 の週次で再検出)"
+      "note": "自前の要素では違反なし。2026-12-13 に本番の同じ URL を 390px・1440px で axe (wcag2a/2aa の serious・critical) にかけ、広告・計測の外部リクエスト (googlesyndication・doubleclick・GTM・GA・A8・楽天・もしも等) を止めると 16 URL とも 0 件。止めずに測ると残る違反は aria-command-name・frame-title・link-name・color-contrast で、要素はすべて AdSense の iframe (#aswift_*)。11-24 の /japan と同じ扱い"
     },
     {
       "key": "machine|https://stats47.jp/|clipped_text",
@@ -809,14 +809,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": ""
+      "note": "自前の要素では違反なし。2026-12-13 に本番の同じ URL を 390px・1440px で axe (wcag2a/2aa の serious・critical) にかけ、広告・計測の外部リクエスト (googlesyndication・doubleclick・GTM・GA・A8・楽天・もしも等) を止めると 16 URL とも 0 件。止めずに測ると残る違反は aria-command-name・frame-title・link-name・color-contrast で、要素はすべて AdSense の iframe (#aswift_*)。11-24 の /japan と同じ扱い"
     },
     {
       "key": "machine|https://stats47.jp/areas/01000/cities/01100|a11y_violations",
@@ -826,14 +826,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 4 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-10-31",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-13T09:03:09.726Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": "再発 (2026-12-06 の週次で再検出)"
+      "note": "本番を広告を止めて axe にかけると、自前の違反は横スクロールの表の scrollable-region-focusable だけだった。市区町村の表 4 か所の ValueTable に scrollRegion (と表の名前) を付け、localhost の 01100・14100・県別ランキング 23000 で 390/1440px とも違反 0。残りは AdSense の枠 (#aswift_*)"
     },
     {
       "key": "machine|https://stats47.jp/areas/01000/cities/01100|clipped_text",
@@ -877,14 +877,14 @@
       "metric_key": "mobile_page_height",
       "severity": "warning",
       "detail": "mobile_page_height = 21277 (閾値 <= 1700)",
-      "status": "pending",
+      "status": "owner",
       "first_seen": "2026-10-31",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
-      "card": null,
-      "note": "再発 (2026-12-06 の週次で再検出)"
+      "resolved_at": "2026-12-13",
+      "resolved_by": "owner",
+      "card": "PAGE-HEIGHT-BUDGET-01",
+      "note": "閾値 1,700px は 2026-09-27 の市区町村ページ (最大 1,465px) の 1.15 倍で、データブックの表を足した今のページ (約 21,000px) に合っていない。閾値を測り直すかページを短くするかはオーナー判断"
     },
     {
       "key": "machine|https://stats47.jp/areas/01000|a11y_violations",
@@ -1166,14 +1166,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 3 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-10-31",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": "再発 (2026-12-06 の週次で再検出)"
+      "note": "自前の要素では違反なし。2026-12-13 に本番の同じ URL を 390px・1440px で axe (wcag2a/2aa の serious・critical) にかけ、広告・計測の外部リクエスト (googlesyndication・doubleclick・GTM・GA・A8・楽天・もしも等) を止めると 16 URL とも 0 件。止めずに測ると残る違反は aria-command-name・frame-title・link-name・color-contrast で、要素はすべて AdSense の iframe (#aswift_*)。11-24 の /japan と同じ扱い"
     },
     {
       "key": "machine|https://stats47.jp/areas/13000/population-dynamics|clipped_text",
@@ -1557,14 +1557,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 4 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": "再発 (2026-12-06 の週次で再検出)"
+      "note": "自前の要素では違反なし。2026-12-13 に本番の同じ URL を 390px・1440px で axe (wcag2a/2aa の serious・critical) にかけ、広告・計測の外部リクエスト (googlesyndication・doubleclick・GTM・GA・A8・楽天・もしも等) を止めると 16 URL とも 0 件。止めずに測ると残る違反は aria-command-name・frame-title・link-name・color-contrast で、要素はすべて AdSense の iframe (#aswift_*)。11-24 の /japan と同じ扱い"
     },
     {
       "key": "machine|https://stats47.jp/areas/47000|line_grid_issues",
@@ -1625,14 +1625,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 3 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-10-31",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": "再発 (2026-12-06 の週次で再検出)"
+      "note": "自前の要素では違反なし。2026-12-13 に本番の同じ URL を 390px・1440px で axe (wcag2a/2aa の serious・critical) にかけ、広告・計測の外部リクエスト (googlesyndication・doubleclick・GTM・GA・A8・楽天・もしも等) を止めると 16 URL とも 0 件。止めずに測ると残る違反は aria-command-name・frame-title・link-name・color-contrast で、要素はすべて AdSense の iframe (#aswift_*)。11-24 の /japan と同じ扱い"
     },
     {
       "key": "machine|https://stats47.jp/areas|mobile_page_height",
@@ -1642,14 +1642,14 @@
       "metric_key": "mobile_page_height",
       "severity": "warning",
       "detail": "mobile_page_height = 3504 (閾値 <= 2600)",
-      "status": "pending",
+      "status": "owner",
       "first_seen": "2026-10-31",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
-      "card": null,
-      "note": "修正の本番反映後も 2026-12-06 の週次で再検出 (前回: 地図の下の都道府県一覧 (AreaDirectoryList の comfortable) を一覧の幅 320px 以上で 2 列から 3 列にした (26 行 → 19 行、1 行 50px で約 350px 縮む見込み = 2906 → 約 2556)。描いた高さの実測は未確認で、週次の監査が確かめる)"
+      "resolved_at": "2026-12-13",
+      "resolved_by": "owner",
+      "card": "PAGE-HEIGHT-BUDGET-01",
+      "note": "閾値 2,600px は 2026-09-27 の実測の 1.15 倍。地方の絞り込みのボタン化などでページが伸びた。閾値を測り直すかページを短くするかはオーナー判断"
     },
     {
       "key": "machine|https://stats47.jp/blog/2050-population-flood-exposure|broken_images",
@@ -9496,14 +9496,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 3 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-10-31",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": "再発 (2026-11-21 の週次で再検出)"
+      "note": "自前の要素では違反なし。2026-12-13 に本番の同じ URL を 390px・1440px で axe (wcag2a/2aa の serious・critical) にかけ、広告・計測の外部リクエスト (googlesyndication・doubleclick・GTM・GA・A8・楽天・もしも等) を止めると 16 URL とも 0 件。止めずに測ると残る違反は aria-command-name・frame-title・link-name・color-contrast で、要素はすべて AdSense の iframe (#aswift_*)。11-24 の /japan と同じ扱い"
     },
     {
       "key": "machine|https://stats47.jp/blog|clipped_text",
@@ -9547,14 +9547,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 4 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-10-31",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": "再発 (2026-11-21 の週次で再検出)"
+      "note": "自前の要素では違反なし。2026-12-13 に本番の同じ URL を 390px・1440px で axe (wcag2a/2aa の serious・critical) にかけ、広告・計測の外部リクエスト (googlesyndication・doubleclick・GTM・GA・A8・楽天・もしも等) を止めると 16 URL とも 0 件。止めずに測ると残る違反は aria-command-name・frame-title・link-name・color-contrast で、要素はすべて AdSense の iframe (#aswift_*)。11-24 の /japan と同じ扱い"
     },
     {
       "key": "machine|https://stats47.jp/category/landweather|clipped_text",
@@ -9615,14 +9615,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 3 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-10-31",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": "再発 (2026-11-21 の週次で再検出)"
+      "note": "自前の要素では違反なし。2026-12-13 に本番の同じ URL を 390px・1440px で axe (wcag2a/2aa の serious・critical) にかけ、広告・計測の外部リクエスト (googlesyndication・doubleclick・GTM・GA・A8・楽天・もしも等) を止めると 16 URL とも 0 件。止めずに測ると残る違反は aria-command-name・frame-title・link-name・color-contrast で、要素はすべて AdSense の iframe (#aswift_*)。11-24 の /japan と同じ扱い"
     },
     {
       "key": "machine|https://stats47.jp/category/population|clipped_text",
@@ -9700,14 +9700,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": ""
+      "note": "自前の要素では違反なし。2026-12-13 に本番の同じ URL を 390px・1440px で axe (wcag2a/2aa の serious・critical) にかけ、広告・計測の外部リクエスト (googlesyndication・doubleclick・GTM・GA・A8・楽天・もしも等) を止めると 16 URL とも 0 件。止めずに測ると残る違反は aria-command-name・frame-title・link-name・color-contrast で、要素はすべて AdSense の iframe (#aswift_*)。11-24 の /japan と同じ扱い"
     },
     {
       "key": "machine|https://stats47.jp/geo/layers/population-mesh|a11y_violations",
@@ -9751,14 +9751,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 3 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-10-31",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": "再発 (2026-12-06 の週次で再検出)"
+      "note": "自前の要素では違反なし。2026-12-13 に本番の同じ URL を 390px・1440px で axe (wcag2a/2aa の serious・critical) にかけ、広告・計測の外部リクエスト (googlesyndication・doubleclick・GTM・GA・A8・楽天・もしも等) を止めると 16 URL とも 0 件。止めずに測ると残る違反は aria-command-name・frame-title・link-name・color-contrast で、要素はすべて AdSense の iframe (#aswift_*)。11-24 の /japan と同じ扱い"
     },
     {
       "key": "machine|https://stats47.jp/geo/population-flood-risk/15/overlap|mobile_page_height",
@@ -9802,14 +9802,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 4 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": ""
+      "note": "自前の要素では違反なし。2026-12-13 に本番の同じ URL を 390px・1440px で axe (wcag2a/2aa の serious・critical) にかけ、広告・計測の外部リクエスト (googlesyndication・doubleclick・GTM・GA・A8・楽天・もしも等) を止めると 16 URL とも 0 件。止めずに測ると残る違反は aria-command-name・frame-title・link-name・color-contrast で、要素はすべて AdSense の iframe (#aswift_*)。11-24 の /japan と同じ扱い"
     },
     {
       "key": "machine|https://stats47.jp/geo/population-land-price|mobile_page_height",
@@ -9853,14 +9853,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 1 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-10-31",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-13T09:03:22.471Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": "修正の本番反映後も 2026-11-14 の週次で再検出 (前回: 本文の補足文字 (muted-foreground) の地 #f5f5f5 への比が 4.34 だったのをトークンで 4.5 以上へ。手元の代表 7 ページ・2 幅で axe の重大違反 0)"
+      "note": "Geo 一覧のカードの地図の path (d 属性 約 14 万文字) の途中に Next の script が入り属性が壊れていた (aria-valid-attr)。GeoCardPreviewSvg.tsx で塗りの path を 1,800 文字以下に分けた (develop・fc0076e64)。本番の再計測は次のリリース後の週次"
     },
     {
       "key": "machine|https://stats47.jp/japan/education-culture|a11y_violations",
@@ -9870,14 +9870,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-11-14",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": "再発 (2026-12-06 の週次で再検出)"
+      "note": "自前の要素では違反なし。2026-12-13 に本番の同じ URL を 390px・1440px で axe (wcag2a/2aa の serious・critical) にかけ、広告・計測の外部リクエスト (googlesyndication・doubleclick・GTM・GA・A8・楽天・もしも等) を止めると 16 URL とも 0 件。止めずに測ると残る違反は aria-command-name・frame-title・link-name・color-contrast で、要素はすべて AdSense の iframe (#aswift_*)。11-24 の /japan と同じ扱い"
     },
     {
       "key": "machine|https://stats47.jp/japan/education-culture|clipped_text",
@@ -9955,14 +9955,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 3 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-10-31",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": "再発 (2026-12-06 の週次で再検出)"
+      "note": "自前の要素では違反なし。2026-12-13 に本番の同じ URL を 390px・1440px で axe (wcag2a/2aa の serious・critical) にかけ、広告・計測の外部リクエスト (googlesyndication・doubleclick・GTM・GA・A8・楽天・もしも等) を止めると 16 URL とも 0 件。止めずに測ると残る違反は aria-command-name・frame-title・link-name・color-contrast で、要素はすべて AdSense の iframe (#aswift_*)。11-24 の /japan と同じ扱い"
     },
     {
       "key": "machine|https://stats47.jp/municipalities/ranking/junior-high-school-count|clipped_text",
@@ -10193,14 +10193,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 2 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-10-31",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": "再発 (2026-12-06 の週次で再検出)"
+      "note": "自前の要素では違反なし。2026-12-13 に本番の同じ URL を 390px・1440px で axe (wcag2a/2aa の serious・critical) にかけ、広告・計測の外部リクエスト (googlesyndication・doubleclick・GTM・GA・A8・楽天・もしも等) を止めると 16 URL とも 0 件。止めずに測ると残る違反は aria-command-name・frame-title・link-name・color-contrast で、要素はすべて AdSense の iframe (#aswift_*)。11-24 の /japan と同じ扱い"
     },
     {
       "key": "machine|https://stats47.jp/products|mobile_page_height",
@@ -10550,14 +10550,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 4 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-10-31",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": "再発 (2026-12-06 の週次で再検出)"
+      "note": "自前の要素では違反なし。2026-12-13 に本番の同じ URL を 390px・1440px で axe (wcag2a/2aa の serious・critical) にかけ、広告・計測の外部リクエスト (googlesyndication・doubleclick・GTM・GA・A8・楽天・もしも等) を止めると 16 URL とも 0 件。止めずに測ると残る違反は aria-command-name・frame-title・link-name・color-contrast で、要素はすべて AdSense の iframe (#aswift_*)。11-24 の /japan と同じ扱い"
     },
     {
       "key": "machine|https://stats47.jp/ranking|clipped_text",
@@ -10584,14 +10584,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 5 (閾値 <= 0)",
-      "status": "pending",
+      "status": "fixed",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
-      "fixed_at": null,
+      "fixed_at": "2026-12-13T09:03:22.729Z",
       "resolved_at": null,
       "resolved_by": null,
       "card": null,
-      "note": ""
+      "note": "検索語を消すボタンと年・月・カテゴリの選択に名前を付け、カテゴリ名の薄い文字色 (muted-foreground/70) を外した (SearchInput・SearchFilters・SearchResults。develop・fc0076e64)。本番の再計測は次のリリース後の週次"
     },
     {
       "key": "machine|https://stats47.jp/search?q=%E4%BA%BA%E5%8F%A3|mobile_page_height",
@@ -10652,14 +10652,14 @@
       "metric_key": "a11y_violations",
       "severity": "warning",
       "detail": "a11y_violations = 3 (閾値 <= 0)",
-      "status": "pending",
+      "status": "by-design",
       "first_seen": "2026-09-24",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2026-12-13",
+      "resolved_by": "by-design",
       "card": null,
-      "note": "再発 (2026-12-06 の週次で再検出)"
+      "note": "自前の要素では違反なし。2026-12-13 に本番の同じ URL を 390px・1440px で axe (wcag2a/2aa の serious・critical) にかけ、広告・計測の外部リクエスト (googlesyndication・doubleclick・GTM・GA・A8・楽天・もしも等) を止めると 16 URL とも 0 件。止めずに測ると残る違反は aria-command-name・frame-title・link-name・color-contrast で、要素はすべて AdSense の iframe (#aswift_*)。11-24 の /japan と同じ扱い"
     },
     {
       "key": "machine|https://stats47.jp/survey/census|clipped_text",
@@ -10924,14 +10924,14 @@
       "metric_key": "mobile_page_height",
       "severity": "warning",
       "detail": "mobile_page_height = 21283 (閾値 <= 19900)",
-      "status": "pending",
+      "status": "owner",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
       "fixed_at": null,
-      "resolved_at": null,
-      "resolved_by": null,
-      "card": null,
-      "note": ""
+      "resolved_at": "2026-12-13",
+      "resolved_by": "owner",
+      "card": "PAGE-HEIGHT-BUDGET-01",
+      "note": "閾値 19,900px は 2026-09-27 の実測の 1.15 倍。テーマの追加でページが伸びた。閾値を測り直すかページを短くするかはオーナー判断"
     },
     {
       "key": "machine|municipality|title_changed",

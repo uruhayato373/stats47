@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T08:52:10.615Z",
+  "updatedAt": "2026-12-13T09:06:20.830Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -18170,6 +18170,426 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-12-13T08:52:10.615Z"
+    },
+    "UI-FIX-BLOG-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:03:45.913Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-BLOG-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "束の指摘すべて処理済み。a11y は本番を広告を止めて axe で測り自前 0 件 (残りは AdSense の iframe #aswift_*)・/geo と市区町村の表は修正 (develop)・スマホの高さは閾値の古さとして PAGE-HEIGHT-BUDGET-01 へ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:03:45.913Z"
+    },
+    "UI-FIX-CATEGORY-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:03:45.937Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-CATEGORY-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "束の指摘すべて処理済み。a11y は本番を広告を止めて axe で測り自前 0 件 (残りは AdSense の iframe #aswift_*)・/geo と市区町村の表は修正 (develop)・スマホの高さは閾値の古さとして PAGE-HEIGHT-BUDGET-01 へ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:03:45.937Z"
+    },
+    "UI-FIX-GEO-ANALYSIS-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:03:45.961Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-GEO-ANALYSIS-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "束の指摘すべて処理済み。a11y は本番を広告を止めて axe で測り自前 0 件 (残りは AdSense の iframe #aswift_*)・/geo と市区町村の表は修正 (develop)・スマホの高さは閾値の古さとして PAGE-HEIGHT-BUDGET-01 へ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:03:45.961Z"
+    },
+    "UI-FIX-HOME-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:03:45.987Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-HOME-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "束の指摘すべて処理済み。a11y は本番を広告を止めて axe で測り自前 0 件 (残りは AdSense の iframe #aswift_*)・/geo と市区町村の表は修正 (develop)・スマホの高さは閾値の古さとして PAGE-HEIGHT-BUDGET-01 へ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:03:45.987Z"
+    },
+    "UI-FIX-MUNICIPALITY-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:03:46.011Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-MUNICIPALITY-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "束の指摘すべて処理済み。a11y は本番を広告を止めて axe で測り自前 0 件 (残りは AdSense の iframe #aswift_*)・/geo と市区町村の表は修正 (develop)・スマホの高さは閾値の古さとして PAGE-HEIGHT-BUDGET-01 へ",
+          "failReason": null,
+          "followUps": []
+        },
+        {
+          "at": "2026-12-13T09:06:20.830Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-MUNICIPALITY-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "市区町村の表を狭い幅で収め (375px で 26 表とも横スクロールなし)・表に scrollRegion を付け axe 違反 0 (localhost)。スマホの高さの閾値の古さはオーナー判断として PAGE-HEIGHT-BUDGET-01 へ切り出した",
+          "failReason": null,
+          "followUps": [
+            "PAGE-HEIGHT-BUDGET-01"
+          ]
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:06:20.830Z"
+    },
+    "UI-FIX-PREFECTURE-DETAIL-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:03:46.036Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-PREFECTURE-DETAIL-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "束の指摘すべて処理済み。a11y は本番を広告を止めて axe で測り自前 0 件 (残りは AdSense の iframe #aswift_*)・/geo と市区町村の表は修正 (develop)・スマホの高さは閾値の古さとして PAGE-HEIGHT-BUDGET-01 へ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:03:46.036Z"
+    },
+    "UI-FIX-PREFECTURE-LIST-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:03:46.063Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-PREFECTURE-LIST-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "束の指摘すべて処理済み。a11y は本番を広告を止めて axe で測り自前 0 件 (残りは AdSense の iframe #aswift_*)・/geo と市区町村の表は修正 (develop)・スマホの高さは閾値の古さとして PAGE-HEIGHT-BUDGET-01 へ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:03:46.063Z"
+    },
+    "UI-FIX-SURVEY-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:03:46.089Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-SURVEY-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "束の指摘すべて処理済み。a11y は本番を広告を止めて axe で測り自前 0 件 (残りは AdSense の iframe #aswift_*)・/geo と市区町村の表は修正 (develop)・スマホの高さは閾値の古さとして PAGE-HEIGHT-BUDGET-01 へ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:03:46.089Z"
+    },
+    "UI-FIX-THEME-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:03:46.114Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-THEME-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "束の指摘すべて処理済み。a11y は本番を広告を止めて axe で測り自前 0 件 (残りは AdSense の iframe #aswift_*)・/geo と市区町村の表は修正 (develop)・スマホの高さは閾値の古さとして PAGE-HEIGHT-BUDGET-01 へ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:03:46.114Z"
+    },
+    "UI-FIX-RANKING-KAKEI-CITY-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:04:19.856Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-RANKING-KAKEI-CITY-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "指摘 1 件は AdSense の広告の原稿 (自前のコードに「詳細を見る」は無い)。置き場所と形式の判断として ADSENSE-FORMAT-EXPERIMENT-01 を担当にした (owner)",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:04:19.856Z"
+    },
+    "UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-20261206": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:06:00.827Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx vitest run apps/web/src/components/charts",
+              "npx tsc -p apps/web/tsconfig.json --noEmit",
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "分布図の目盛りを本文と同じ万・億・兆に (167万百万円→1.7兆円、localhost で確認)・濃い棒の注記を追加・テスト 3 件追加",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:06:00.827Z"
+    },
+    "UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-TOKYO-20261212": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:06:01.116Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx vitest run apps/web/src/components/charts",
+              "npx tsc -p apps/web/tsconfig.json --noEmit",
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-TOKYO-20261212.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "分布図の目盛りを本文と同じ万・億・兆に (167万百万円→1.7兆円、localhost で確認)・濃い棒の注記を追加・テスト 3 件追加",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:06:01.116Z"
     }
   }
 }

@@ -195,9 +195,10 @@ export function CityDatabookView({ databook, cityShortName, prefName, afterHighl
                     />
                     <div className="overflow-x-auto border border-border">
                       <ValueTable
+                        scrollRegion
                         ariaLabel={section.title}
                         columns={[
-                          { key: 'metric', header: '指標', rowHeader: true, className: 'min-w-40' },
+                          { key: 'metric', header: '指標', rowHeader: true, className: 'min-w-28 sm:min-w-40' },
                           { key: 'value', header: '値' },
                           { key: 'inside', header: inside },
                           { key: 'national', header: '全国' },
@@ -215,15 +216,16 @@ export function CityDatabookView({ databook, cityShortName, prefName, afterHighl
                               </>,
                               <>
                                 {formatValue(metric.value)}
-                                <small className="ml-0.5">{formatUnitForDisplay(metric.unit)}</small>
+                                <small className="block sm:ml-0.5 sm:inline">{formatUnitForDisplay(metric.unit)}</small>
                               </>,
                               <>
                                 {`${metric.prefectureRank}位`}
-                                <small>{`/${metric.prefectureCount}`}</small>
+                                {/* 分母は狭い幅だけ下の行へ回す。1 行のままだと 375px で「全国」列が画面の外に出る (UI-FIX-MUNICIPALITY-20261206) */}
+                                <small className="block sm:inline">{`/${metric.prefectureCount}`}</small>
                               </>,
                               <>
                                 {`${metric.nationalRank.toLocaleString("ja-JP")}位`}
-                                <small>{`/${metric.nationalCount.toLocaleString("ja-JP")}`}</small>
+                                <small className="block sm:inline">{`/${metric.nationalCount.toLocaleString("ja-JP")}`}</small>
                               </>,
                             ],
                           };

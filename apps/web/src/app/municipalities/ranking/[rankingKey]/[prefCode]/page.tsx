@@ -203,6 +203,8 @@ export default async function MunicipalityPrefectureRankingPage({
         <SectionHeader title={`${prefecture.prefName}の順位`} hideRule className="mb-2" />
         <div className="overflow-x-auto border border-border">
           <ValueTable
+            scrollRegion
+            ariaLabel={`${prefecture.prefName}の順位`}
             // 上位 10 件だけ見せ、残りは「全件を見る」で開く (畳んだ行も HTML に残る)
             fold={{ head: 10, tail: 0 }}
             columns={[
@@ -230,7 +232,7 @@ export default async function MunicipalityPrefectureRankingPage({
         <section aria-label="全国分布" className="mt-5">
           <SectionHeader
             title="全国分布"
-            action={`縦線 = ${prefecture.prefName}の各${areaLabel}`}
+            action={`縦線 = ${prefecture.prefName}の各${areaLabel}、濃い棒 = それを含む階級`}
             hideRule
             className="mb-0"
           />
