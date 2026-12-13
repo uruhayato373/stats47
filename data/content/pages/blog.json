@@ -9929,6 +9929,28 @@
       "tagIds": []
     },
     {
+      "id": "blog:national-treasure-important-cultural-property-prefecture",
+      "kind": "blog",
+      "key": "national-treasure-important-cultural-property-prefecture",
+      "title": "国宝が最多なのは京都でなく東京だった",
+      "href": "/blog/national-treasure-important-cultural-property-prefecture",
+      "published": true,
+      "rankingKeys": [
+        "historic-site-scenic-natural-monument-count",
+        "important-cultural-property-count",
+        "national-treasure-count",
+        "prefecture-designated-cultural-property-count",
+        "registered-tangible-cultural-property-building-count",
+        "traditional-building-preservation-district-count"
+      ],
+      "tagIds": [
+        "tag:t-c43d763cd49d",
+        "tag:cultural-capital",
+        "tag:t-3dfcbdc38d3e",
+        "tag:t-0a0d805c8717"
+      ]
+    },
+    {
       "id": "blog:national-treasury-disbursement-prefecture-prefecture-gap",
       "kind": "blog",
       "key": "national-treasury-disbursement-prefecture-prefecture-gap",
@@ -10499,6 +10521,27 @@
         "onion-consumption-quantity"
       ],
       "tagIds": []
+    },
+    {
+      "id": "blog:onsen-source-count-prefecture",
+      "kind": "blog",
+      "key": "onsen-source-count-prefecture",
+      "title": "温泉の源泉数、大分は沖縄の約232倍",
+      "href": "/blog/onsen-source-count-prefecture",
+      "published": true,
+      "rankingKeys": [
+        "onsen-annual-overnight-guest-count",
+        "onsen-flow-rate",
+        "onsen-source-count",
+        "onsen-spring-area-count"
+      ],
+      "tagIds": [
+        "tag:t-3dfcbdc38d3e",
+        "tag:t-0a0d805c8717",
+        "tag:tourism",
+        "tag:accommodation",
+        "tag:t-6f414497615e"
+      ]
     },
     {
       "id": "blog:orange-consumption-quantity-prefecture-gap",
@@ -13351,6 +13394,26 @@
         "shrimp-consumption-quantity"
       ],
       "tagIds": []
+    },
+    {
+      "id": "blog:shrine-temple-count-prefecture",
+      "kind": "blog",
+      "key": "shrine-temple-count-prefecture",
+      "title": "神社と寺、1位は京都ではなかった",
+      "href": "/blog/shrine-temple-count-prefecture",
+      "published": true,
+      "rankingKeys": [
+        "church-count",
+        "shrine-count",
+        "temple-count",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:t-3dfcbdc38d3e",
+        "tag:t-0a0d805c8717",
+        "tag:t-9bdb41d2ecb1",
+        "tag:t-6f414497615e"
+      ]
     },
     {
       "id": "blog:shumai-consumption-expenditure-vs-main-household-ratio-main",

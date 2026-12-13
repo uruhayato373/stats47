@@ -7,7 +7,7 @@
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
  * 最終生成日: 2026-12-13
- * 件数: blog 974 / tag 73 / survey 152
+ * 件数: blog 977 / tag 74 / survey 152
  */
 
 export interface SitemapBlogEntry {
@@ -608,6 +608,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "national-park-area-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "national-pension-full-exemption-rate-prefecture-gap", lastModified: "2026-09-01" },
   { slug: "national-pension-payment-rate-prefecture-gap", lastModified: "2026-08-30" },
+  { slug: "national-treasure-important-cultural-property-prefecture", lastModified: "2026-12-12" },
   { slug: "national-treasury-disbursement-prefecture-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "natto-child-weight-correlation", lastModified: "2026-07-12" },
   { slug: "natto-consumption-east-west-divide", lastModified: "2026-11-14" },
@@ -640,6 +641,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "okinawa-food-culture", lastModified: "2026-11-09" },
   { slug: "okinawa-municipal-finance", lastModified: "2026-08-30" },
   { slug: "onion-consumption-quantity-prefecture-gap", lastModified: "2026-10-28" },
+  { slug: "onsen-source-count-prefecture", lastModified: "2026-12-12" },
   { slug: "orange-consumption-quantity-prefecture-gap", lastModified: "2026-12-06" },
   { slug: "ordinary-construction-expenses-prefecture-prefecture-gap", lastModified: "2026-12-07" },
   { slug: "osaka-food-culture", lastModified: "2026-11-09" },
@@ -821,6 +823,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "shochu-consumption-prefecture-gap", lastModified: "2026-11-09" },
   { slug: "shochu-expenditure-vs-sake-ranking", lastModified: "2026-11-09" },
   { slug: "shrimp-consumption-quantity-prefecture-gap", lastModified: "2026-11-09" },
+  { slug: "shrine-temple-count-prefecture", lastModified: "2026-12-12" },
   { slug: "shumai-consumption-expenditure-vs-main-household-ratio-main", lastModified: "2026-08-29" },
   { slug: "single-household-spending-differences", lastModified: "2026-11-09" },
   { slug: "sixth-industry-direct-sales", lastModified: "2026-10-07" },
@@ -1022,7 +1025,7 @@ export const SITEMAP_TAG_ENTRIES: readonly SitemapTagEntry[] = [
   { tagKey: "医療費", lastModified: "2026-09-05" },
   { tagKey: "国勢調査", lastModified: "2026-10-23" },
   { tagKey: "地名", lastModified: "2026-07-17" },
-  { tagKey: "地域差", lastModified: "2026-11-25" },
+  { tagKey: "地域差", lastModified: "2026-12-13" },
   { tagKey: "地域格差", lastModified: "2026-11-23" },
   { tagKey: "地方財政", lastModified: "2026-08-28" },
   { tagKey: "子育て", lastModified: "2026-11-23" },
@@ -1057,7 +1060,7 @@ export const SITEMAP_TAG_ENTRIES: readonly SitemapTagEntry[] = [
   { tagKey: "空き家率", lastModified: "2026-11-23" },
   { tagKey: "経済", lastModified: "2026-11-25" },
   { tagKey: "製造業", lastModified: "2026-11-25" },
-  { tagKey: "観光", lastModified: "2026-08-30" },
+  { tagKey: "観光", lastModified: "2026-12-13" },
   { tagKey: "財政", lastModified: "2026-08-28" },
   { tagKey: "賃金", lastModified: "2026-06-15" },
   { tagKey: "賃金構造基本統計調査", lastModified: "2026-06-13" },
@@ -1066,9 +1069,10 @@ export const SITEMAP_TAG_ENTRIES: readonly SitemapTagEntry[] = [
   { tagKey: "通勤", lastModified: "2026-10-09" },
   { tagKey: "進学率", lastModified: "2026-11-09" },
   { tagKey: "都道府県", lastModified: "2026-09-05" },
-  { tagKey: "都道府県ランキング", lastModified: "2026-11-09" },
+  { tagKey: "都道府県ランキング", lastModified: "2026-12-13" },
   { tagKey: "都道府県別", lastModified: "2026-08-30" },
   { tagKey: "都道府県格差", lastModified: "2026-11-23" },
+  { tagKey: "都道府県比較", lastModified: "2026-12-13" },
   { tagKey: "食文化", lastModified: "2026-09-05" },
   { tagKey: "食生活", lastModified: "2026-11-09" },
   { tagKey: "食費", lastModified: "2026-11-09" },

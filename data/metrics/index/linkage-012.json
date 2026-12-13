@@ -697,6 +697,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:national-treasure-important-cultural-property-prefecture",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:historic-site-scenic-natural-monument-count",
           "kind": "ranking"
         }
