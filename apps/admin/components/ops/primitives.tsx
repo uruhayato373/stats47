@@ -6,7 +6,7 @@ import { Alert, AlertDescription } from "@stats47/components";
 /**
  * 管理ページ共通の表示部品 (見出し・エラー表示・未計測・鮮度)。
  * 表・数値タイル・状態バッジ・区画は shadcn ベースの components/admin-ui と layout-primitives へ移した
- * (旧 Section / Stat / Badge / Table / Td / Tr はここに無い。契約: .claude/rules/admin-ui.md)。
+ * (旧 Section / Stat / Badge / Table / Td / Tr はここに無い。契約: .claude/rules/ui-components.md)。
  * 色は console-* トークンのみ使う (Tailwind の *-400 系はライト地で読めない)。
  */
 

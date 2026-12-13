@@ -1,7 +1,7 @@
 @import "tailwindcss";
 /* 公開サイト (apps/web/src/app/globals.css) と同じ 3 つを同じ順で読む (2026-10-28 オーナー決定「可能な限り集約」)。
    base.css = tw-animate と shadcn の追加 variant / tokens-hsl.css = テンプレートの色 (HSL 3 値) /
-   theme.css = 色・角丸の Tailwind テーマと stats47 の値 (状態色 positive / warning / negative / info)。契約: .claude/rules/admin-ui.md */
+   theme.css = 色・角丸の Tailwind テーマと stats47 の値 (状態色 positive / warning / negative / info)。契約: .claude/rules/ui-components.md */
 @import "@stats47/ui-theme/base.css";
 @import "@stats47/ui-theme/tokens-hsl.css";
 @import "@stats47/ui-theme/theme.css";

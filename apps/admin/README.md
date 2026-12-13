@@ -47,7 +47,7 @@ tests/          unit + integration (Vitest) / e2e (Playwright)
 ```
 
 - **UI**: Tailwind v4 (CSS-first・`app/globals.css`)。部品は公開サイトと同じ `@stats47/components`、色・角丸は `@stats47/ui-theme` (2026-10-28)。
-  規約・検査は `.claude/rules/admin-ui.md` (`npm run admin-ui:check`)。
+  規約・検査は `.claude/rules/ui-components.md`「管理画面 (apps/admin) の UI 規約」 (`npm run admin-ui:check`)。
 - fs / child_process を使う route は `runtime="nodejs"` + `dynamic="force-dynamic"` + `Cache-Control: no-store`。
 - project root は `lib/server/project-root.ts` が一元解決 (`STATS47_PROJECT_ROOT` env で上書き可、
   `package.json name === "stats47-monorepo"` を検証)。

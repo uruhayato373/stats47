@@ -2,8 +2,8 @@
  * 事業戦略 §5「意思決定ゲートと実行順」のゲート表を、既存の判定につないで 通過・未達・判定元なし に並べる。
  * ファイルは読まない (読むのは lib/server/strategy-gates.ts)。
  *
- * ★ここで判定を作らない。既存の判定 (アフィリエイト運用の measurementGate・pilot readiness・売上の計測範囲) と、
- *   画面の外の判定関数 (@stats47/ops/metrics/strategy-gate-judges.mjs: トラフィック拡大・商品横展開) の結果を写すだけにする。
+ * ★ここで判定を作らない。既存の判定 (アフィリエイト pilot readiness・売上の計測範囲) と、
+ *   画面の外の判定関数 (@stats47/ops/metrics/strategy-gate-judges.mjs: 計測・トラフィック拡大・商品横展開) の結果を写すだけにする。
  *   判定する関数や state が無い行は「判定元なし」と出し、推測で通過・未達にしない。
  *   表の行が増減したら issues に出し、tests/unit/strategy-gates.test.ts が現物の表で止める。
  *   B2B基盤 の行には、行政向け商品の聞き取りの件数 (lib/admin-stat-pilot.ts) を並べる。聞き取り台帳は
@@ -34,8 +34,8 @@ export interface GateStatus {
 }
 
 export interface GateInputs {
-  /** data/affiliate/affiliate-operations-latest.json の measurementGate。読めなければ null */
-  measurementGate: GateStatus | null;
+  /** judgeAdsenseMeasurementGate の結果 (AdSense の page type・device・placement 別の週次記録)。読めなければ null */
+  adsenseMeasurement: ExternalJudgment | null;
   /** data/affiliate/affiliate-pilot-readiness-latest.json の readiness。読めなければ null */
   pilotReadiness: GateStatus | null;
   /** 売上の計測範囲 (lib/server/revenue.ts の coverage) の AdSense の行。読めなければ null */
@@ -120,7 +120,11 @@ function fromGate(gate: GateStatus | null, source: string, href: string, asOf: s
 const noSource = (note: string): Judgment => ({ state: "no-source", source: "なし", href: null, note });
 
 const SOURCES: Record<GateName, (inp: GateInputs) => Judgment> = {
-  計測: (inp) => fromGate(inp.measurementGate, "アフィリエイト運用の measurementGate", "/ads/results", inp.asOf),
+  計測: ({ adsenseMeasurement }) => {
+    const source = "AdSense の内訳の週次記録 (judgeAdsenseMeasurementGate)";
+    if (!adsenseMeasurement) return { state: "no-source", source, href: "/ads/results", note: "判定元の記録を読めない" };
+    return { state: adsenseMeasurement.state, source, href: "/ads/results", note: adsenseMeasurement.note };
+  },
   AdSense: (inp) => {
     const source = "売上の計測範囲 (AdSense)";
     const c = inp.adsenseCoverage;

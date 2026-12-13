@@ -251,8 +251,7 @@ Claude Code は `CLAUDE.md` と、`.claude/rules/*.md` のうち frontmatter `pa
 | `sns-content-standards.md` | SNS 投稿 (X/IG/Threads/note) の企画・生成・投稿・計測。管理コンソールは `npm run admin` (skill `/admin-console`) | scripts/sns・skills/sns・apps/remotion・admin |
 | `buzz-map-standards.md` | 日本地図×統計のバズカード (型A〜E・spec・カタログ) | remotion buzz-map・skills/sns/buzz-map |
 | `analytics-event-standards.md` | GA4 計装イベント追加・変更 (custom dimension 登録台帳) | apps/web/src/lib/analytics |
-| `admin-ui.md` | 管理画面 apps/admin の UI 規約 (Tailwind v4・shadcn 公式部品・組み立て部品・parity/debt 検査) | apps/admin・scripts/admin-ui |
-| `ui-components.md` | UI 実装 (shadcn / melta-ui / ブレイクポイント / page_components) | apps/web の tsx・skills/ui |
+| `ui-components.md` | UI 実装 (shadcn / melta-ui / ブレイクポイント / page_components) と管理画面 apps/admin の UI 規約 | apps/web の tsx・skills/ui・apps/admin・scripts/admin-ui |
 | `chart-component-standards.md` | D3 / shadcn チャートコンポーネントのカタログ・監査 | packages/visualization・components/charts |
 | `nextjs-ssg-preservation.md` | layout / page / route 変更 (cookies() 禁止・generateStaticParams と R2 の関係) | apps/web/src/app・middleware |
 | `note-image-assets.md` | note 原稿の画像・データ資産の置き場 (派生 PNG を git に置かない・ランキング記事の chart-data.json 契約・PNG 予算) | docs/31・scripts/note・skills/note |
@@ -278,7 +277,7 @@ Claude Code は `CLAUDE.md` と、`.claude/rules/*.md` のうち frontmatter `pa
 | `data-pack-standards.md` | データパック (P-01〜P-14) の生成と note 販売 | product-factory の catalog・build・note チャネル・skills/product/build-data-pack |
 | `kindle-publishing-standards.md` | Kindle 書籍の生成・検証と KDP 出品 | product-factory の kindle チャネル・scripts/kdp・skills の kindle/kdp |
 | `branch-workflow.md` | PR・デプロイ・DB データ反映 (develop→main・skip-ci トークン・main 同期) | .github・.husky・skills/dev/deploy |
-| `local-environment.md` | 環境セットアップ・モノレポ構成・頻用コマンド・Windows の罠 | package.json・turbo.json・dev-server |
+| `local-environment.md` | 環境セットアップ・モノレポ構成・頻用コマンド・Windows の罠・browser-use の後片付け (daemon 停止 + タブクローズ) | package.json・turbo.json・dev-server・scripts/note・kdp |
 | `docs-vs-issues.md` | 文書作成・配置・整理・削除と docs / skill / state / Issues の使い分け (文書変更時必読) | docs・.claude/todo・skills/management |
 | `todo-standards.md` | `.claude/todo` のカード構文・タグ語彙 (doboku-note と共通) | .claude/todo・backlog-lib |
 | `backlog-loop.md` | バックログ自動処理ループ (class・completion gate・quarantine) | scripts/backlog-loop・skills/management/process-backlog |
@@ -286,7 +285,6 @@ Claude Code は `CLAUDE.md` と、`.claude/rules/*.md` のうち frontmatter `pa
 | `model-prompting.md` | Claude モデル別の task capsule・effort・委譲設計 | .claude/agents・skills の SKILL.md |
 | `critic-review-protocol.md` | critic 系 agent のレビュー共通プロトコル | agents/*-critic・review.md |
 | `codex-mcp.md` | Claude Code から codex MCP を呼ぶとき (セカンドオピニオン・画像生成) | skills/blog/generate-blog-images・.mcp.json |
-| `browser-use-cleanup.md` | browser-use を使うスキル (daemon 停止 + タブクローズ) | scripts/note・kdp |
 
 ## PR と docs/ の連携
 

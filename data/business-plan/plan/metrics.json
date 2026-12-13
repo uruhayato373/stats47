@@ -148,17 +148,6 @@
       "note": "目標値は未設定: 同じ定義の週次履歴が 2 週 (W38-W39) しかなく根拠にならない。8 週そろう 2026-W45 に置く。流入を広告・商品のある面へ運ぶ率。週次の代表値は分母=ブログPV、分子=blog→ranking の page_view (referrer 集計)。ranking 末尾 CTA 等の他の導線施策もこの KPI にぶら下げる。"
     },
     {
-      "id": "affiliate-yield",
-      "label": "アフィリエイト収益効率",
-      "role": "input",
-      "kpiTier": "driver",
-      "cadence": "weekly",
-      "source": "GA4 ga4-affiliate-history.csv + ASP 確定成果",
-      "measurementStatus": "partially-measured",
-      "unit": "円/1,000 viewable imp",
-      "note": "確定収益 ÷ 1,000 viewable impression (事業戦略 §4)。ASP 成果が認証切れの間は GA4 の表示・クリックだけを出し、収益効率は判定不能とする。"
-    },
-    {
       "id": "work-context-sessions",
       "label": "業務文脈セッション",
       "role": "input",

@@ -28,7 +28,7 @@ X 上で stats47 の題材圏 (都道府県統計・ランキング・日本地�
 - 非表示・取得不能のmetricは`0`でなく`null`相当として扱い、0件とlogin/selector/rate-limit失敗を区別する。
 - 同一投稿の再観測は取得日付きで追記し、過去metricsを上書きしない。
 - 第三者の本文・画像・動画は内部調査だけに使い、git、公開R2、自社投稿素材、画像生成入力へ流用しない。
-- browser-use終了時は`.claude/rules/browser-use-cleanup.md`のdaemon停止・タブ閉鎖・一時profile削除を必ず行う。
+- browser-use終了時は`.claude/rules/local-environment.md`「browser-use の後片付け」のdaemon停止・タブ閉鎖・一時profile削除を必ず行う。
 
 ## 引数
 
@@ -69,7 +69,7 @@ export PATH="$HOME/.browser-use-env/bin:$HOME/.browser-use/bin:$HOME/.local/bin:
 BU="browser-use --headed --profile 'Profile 5'"
 ```
 
-`.claude/rules/browser-use-cleanup.md` の 3 段 trap (daemon kill / temp user-data-dir 掃除 /
+`.claude/rules/local-environment.md`「browser-use の後片付け」 の 3 段 trap (daemon kill / temp user-data-dir 掃除 /
 Chrome タブクローズ) を必ず仕込む。
 
 ### Phase 1: 軸別に検索 → 上位投稿を収集
@@ -172,5 +172,5 @@ tags: [competitor, sns]
 - 投稿基盤・検索文法の先行実装: `.claude/skills/sns/find-quote-rt/SKILL.md`
 - アカウント単位の競合観測: `.claude/skills/sns/competitor-scan/SKILL.md`
 - 型の正典: `.claude/rules/sns-content-standards.md` §2 / `.claude/rules/buzz-map-standards.md` §1・§4
-- cleanup 規約: `.claude/rules/browser-use-cleanup.md`
+- cleanup 規約: `.claude/rules/local-environment.md`「browser-use の後片付け」
 - 競合 memory: `project_competitor_riskmap_jp` / `feedback_sns_competitor_search`

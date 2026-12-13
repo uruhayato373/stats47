@@ -32,7 +32,7 @@ function Pair({ label, value }: { label: string; value: string }) {
 /**
  * テーマの名前を押すと右から開く詳細。表には運用段階と全ルート合計の検索実績だけを置き、
  * ルート別の内訳・指標とチャートの数・仮説・次の見直し日・カタログ監査の件数・関連画面へのリンクはここに出す
- * (.claude/rules/admin-ui.md「表示する文」)。
+ * (.claude/rules/ui-components.md「表示する文」)。
  */
 export function ThemeDetail({
   themeKey,

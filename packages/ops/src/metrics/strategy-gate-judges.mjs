@@ -1,11 +1,39 @@
 /**
- * 事業戦略 §5 のゲート表のうち、「トラフィック拡大」と「商品横展開」の判定 (純関数・ファイルは読まない)。
+ * 事業戦略 §5 のゲート表のうち、「計測」「トラフィック拡大」「商品横展開」の判定 (純関数・ファイルは読まない)。
  * 管理画面はこの結果を表示するだけにする (apps/admin/lib/strategy-gates.ts)。
  *
  * 状態は pass (通過) / fail (未達) / no-source (判定できない・判定を保留)。記録が欠けていれば未達にせず保留する。
  */
 
+import { isoWeekOf, weekDiff } from "../effect-verdict/iso-week.mjs";
+
 const PHASES = ["T1", "T2", "T3", "T4"];
+
+/**
+ * 「計測」の通過条件 (page type / device / placement 別に表示・クリック・収益を追える) を、AdSense の週次の内訳 3 本で判定する
+ * (2026-12-13 オーナー決定。それまでは週次の取得を止めたアフィリエイト運用の measurementGate を写していた)。
+ * 3 本とも最新の週の行があり、その週が判定日の前週までなら通過。1 本でも欠けるか古ければ未達。
+ * @param {{ breakdowns: Array<{ label: string, weeks: string[] | null }>, asOf: string, maxLagWeeks?: number }} input
+ *   weeks = その内訳の CSV の week 列 (読めなければ null)
+ */
+export function judgeAdsenseMeasurementGate({ breakdowns, asOf, maxLagWeeks = 2 }) {
+  const currentWeek = isoWeekOf(asOf);
+  const problems = [];
+  const latest = [];
+  for (const { label, weeks } of breakdowns) {
+    if (!weeks) { problems.push(`${label}: 記録を読めない`); continue; }
+    const last = [...weeks].filter(Boolean).sort().at(-1);
+    if (!last) { problems.push(`${label}: 行が無い`); continue; }
+    latest.push(`${label} ${last}`);
+    const lag = weekDiff(last, currentWeek);
+    if (lag > maxLagWeeks) problems.push(`${label}: 最新が ${last} で ${lag} 週前`);
+  }
+  if (breakdowns.length === 0) return { state: /** @type {const} */ ("no-source"), note: "AdSense の内訳の記録が指定されていない" };
+  return {
+    state: /** @type {"pass" | "fail"} */ (problems.length ? "fail" : "pass"),
+    note: problems.length ? problems.join(" / ") : `AdSense の内訳 ${breakdowns.length} 本がそろっている (${latest.join("・")})`,
+  };
+}
 
 /**
  * 「トラフィック拡大」の行を通過とする段階 (T1〜T4)。オーナー未決 (2026-11-30 の判断は「閾値と 28 日 PV を比べて
