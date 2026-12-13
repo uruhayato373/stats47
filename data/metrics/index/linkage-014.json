@@ -2,6 +2,510 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "jr-freight-shipment",
+      "pageId": "ranking:jr-freight-shipment",
+      "title": "ＪＲ貨物発送量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C3702"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C3702"
+        },
+        "derived": false,
+        "configHash": "54702f8900e3b116"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:freight-logistics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:jr-freight-shipment",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:freight-logistics",
+          "kind": "theme"
+        },
+        {
+          "pageId": "theme:railway",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "freight-logistics",
+        "railway"
+      ]
+    },
+    {
+      "metricKey": "jr-passenger-transport",
+      "pageId": "ranking:jr-passenger-transport",
+      "title": "ＪＲ輸送人員",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C3704"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C3704"
+        },
+        "derived": false,
+        "configHash": "f5db56c7cae2e704"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:tourism",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:railway-theme-overview",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:jr-passenger-transport",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:railway",
+          "kind": "theme"
+        },
+        {
+          "pageId": "theme:tourism",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "railway",
+        "tourism"
+      ]
+    },
+    {
+      "metricKey": "judo-therapist-count",
+      "pageId": "ranking:judo-therapist-count",
+      "title": "柔道整復師数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I6903"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I6903"
+        },
+        "derived": false,
+        "configHash": "429156895288411e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:judo-therapist-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "judo-therapist-rate",
       "pageId": "ranking:judo-therapist-rate",
       "title": "人口10万対柔道整復師数",
@@ -11932,129 +12436,6 @@
       "themes": [
         "agriculture-production"
       ]
-    },
-    {
-      "metricKey": "leafy-vegetables-group-consumption-expenditure",
-      "pageId": "ranking:leafy-vegetables-group-consumption-expenditure",
-      "title": "葉茎菜消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010511000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010511000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "aff1d644b11579f7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:leafy-vegetables-group-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "leafy-vegetables-group-consumption-quantity",
-      "pageId": "ranking:leafy-vegetables-group-consumption-quantity",
-      "title": "葉茎菜消費量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "010511000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "010511000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "c4f71e053ffebae2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:leafy-vegetables-group-consumption-quantity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "leek-consumption-expenditure",
-      "pageId": "ranking:leek-consumption-expenditure",
-      "title": "ねぎ消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010511040",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010511040",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "f06e39f884f588a3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:ehime-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:gunma-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:iwate-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:leek-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

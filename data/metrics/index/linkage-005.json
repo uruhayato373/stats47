@@ -2,6 +2,38 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "criminal-recognition-count-of-theft-crime-rate",
+      "pageId": "ranking:criminal-recognition-count-of-theft-crime-rate",
+      "title": "刑法犯認知件数に占める窃盗犯の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010211",
+          "filters": {
+            "cdCat01": "#K06403"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010211",
+          "cdCat01": "#K06403"
+        },
+        "derived": false,
+        "configHash": "425108e397755d14"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:criminal-recognition-count-of-theft-crime-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "criminal-recognition-count-of-violent-crime-rate",
       "pageId": "ranking:criminal-recognition-count-of-violent-crime-rate",
       "title": "刑法犯認知件数に占める粗暴犯の割合",
@@ -13542,232 +13574,6 @@
         },
         {
           "pageId": "ranking:design-application-count",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:innovation-patents",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "innovation-patents"
-      ]
-    },
-    {
-      "metricKey": "design-registration-count",
-      "pageId": "ranking:design-registration-count",
-      "title": "意匠登録件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003398337",
-          "filters": {
-            "cdCat01": "270"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003398337",
-          "cdCat01": "270"
-        },
-        "derived": false,
-        "configHash": "f60ff0ce31c4e05d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:innovation-patents",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:design-registration-count",
           "kind": "ranking"
         },
         {

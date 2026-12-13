@@ -2,6 +2,54 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "commuters-to-other-municipalities",
+      "pageId": null,
+      "title": "他市区町村への通勤者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F2705"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000020206",
+          "cdCat01": "F2705"
+        },
+        "derived": false,
+        "configHash": "fc3eac8bb28edec8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:commuters-to-other-municipalities",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:labor-mobility",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "municipality-theme:regional-transport",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "product:data-p-02",
+          "kind": "product-analysis"
+        },
+        {
+          "pageId": "ranking:commuters-to-other-municipalities",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "commuters-to-other-municipalities-female",
       "pageId": null,
       "title": "他市区町村への通勤者数",
@@ -12546,38 +12594,6 @@
       "consumers": [
         {
           "pageId": "ranking:criminal-recognition-count-of-serious-crime-rate",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "criminal-recognition-count-of-theft-crime-rate",
-      "pageId": "ranking:criminal-recognition-count-of-theft-crime-rate",
-      "title": "刑法犯認知件数に占める窃盗犯の割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010211",
-          "filters": {
-            "cdCat01": "#K06403"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010211",
-          "cdCat01": "#K06403"
-        },
-        "derived": false,
-        "configHash": "425108e397755d14"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:criminal-recognition-count-of-theft-crime-rate",
           "kind": "ranking"
         }
       ],

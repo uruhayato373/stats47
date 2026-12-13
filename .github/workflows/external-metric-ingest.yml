@@ -25,6 +25,7 @@ on:
           - open-data-rankings
           - food-self-sufficiency
           - national-assessment
+          - culture-tourism
       dry_run:
         description: 'false のときだけ R2 へ上げる (それ以外は取得・検査・差分の表示のみ)'
         required: false
@@ -73,6 +74,7 @@ jobs:
             open-data-rankings) script=packages/ops/src/open-data/ingest-metric.mjs; report=.local/verification/themes/open-data-rankings-source.json ;;
             food-self-sufficiency) script=packages/ops/src/open-data/ingest-food-self-sufficiency.mjs; report=.local/verification/themes/food-self-sufficiency-source.json ;;
             national-assessment) script=packages/ops/src/open-data/ingest-national-assessment.mjs; report=.local/verification/themes/national-assessment-source.json ;;
+            culture-tourism) script=packages/ops/src/open-data/ingest-culture-tourism.mjs; report=.local/verification/themes/culture-tourism-source.json ;;
             ndb-questionnaire)
               script=.claude/scripts/themes/ingest-ndb-questionnaire.mjs
               report=.local/verification/themes/ndb-questionnaire-source.json
@@ -89,6 +91,10 @@ jobs:
 
       - name: 🧾 PDF の読み取り (pdftotext) を入れる
         if: inputs.ingest == 'national-assessment'
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: 🧾 PDF の読み取り (pdftotext・pdfinfo) を入れる (文化・観光)
+        if: inputs.ingest == 'culture-tourism'
         run: sudo apt-get update && sudo apt-get install -y poppler-utils
 
       - name: 📥 原典を取得して値を作る (形が違えば何も書かない)

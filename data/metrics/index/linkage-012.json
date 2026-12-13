@@ -2,6 +2,38 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "high-school-new-graduates-employment-rate",
+      "pageId": "ranking:high-school-new-graduates-employment-rate",
+      "title": "高等学校新規卒業者の就職率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010206",
+          "filters": {
+            "cdCat01": "#F03301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010206",
+          "cdCat01": "#F03301"
+        },
+        "derived": false,
+        "configHash": "ab2c15c640ce6fd1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:high-school-new-graduates-employment-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "high-school-new-graduates-job-opening-ratio",
       "pageId": "ranking:high-school-new-graduates-job-opening-ratio",
       "title": "高等学校新規卒業者の求人倍率",
@@ -642,6 +674,30 @@
       "consumers": [
         {
           "pageId": "ranking:hire-taxi-operators",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "historic-site-scenic-natural-monument-count",
+      "pageId": null,
+      "title": "史跡・名勝・天然記念物の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/excel/94472101_04.xlsx"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ad739165f201c790"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:historic-site-scenic-natural-monument-count",
           "kind": "ranking"
         }
       ],
@@ -15510,79 +15566,6 @@
       "themes": [
         "household-food-spending"
       ]
-    },
-    {
-      "metricKey": "housing-charges-consumption-expenditure",
-      "pageId": "ranking:housing-charges-consumption-expenditure",
-      "title": "住宅関係負担費消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "100370020",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "100370020",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "e739e87512f9738a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:housing-charges-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "housing-cost-all-households",
-      "pageId": "ranking:housing-cost-all-households",
-      "title": "住居費（全世帯）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L320102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L320102"
-        },
-        "derived": false,
-        "configHash": "2f6abb8847c7bde3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:housing-cost-all-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:housing-cost-all-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

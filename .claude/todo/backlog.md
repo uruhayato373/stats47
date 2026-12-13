@@ -54,6 +54,24 @@ updated: 2026-11-01
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [CULTURE-RANKINGS-01] 文化・観光の都道府県ランキング (文化財・温泉・寺社) を出し、需要の高いものを記事と画像にする
+タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-12-12] [領域:サイト]
+
+- **決定 (2026-12-12 オーナー)**: 「展開できるものは全部展開し、需要を考えてブログと画像まで作る」。
+- **採るもの**: 文化庁の指定件数 Excel (国宝・重要文化財・登録有形文化財・重伝建・史跡名勝天然記念物。2026-12-01 現在)、環境省「温泉利用状況」(温泉地数・源泉数・湧出量・宿泊利用人員。平成10〜令和6年度)、文化庁「宗教年鑑」(神社・寺院・教会の宗教法人数。令和6年末)。台帳は `data/open-data/catalog/datasets.json` の `bunka-cultural-property-counts-by-prefecture`・`env-onsen-usage-by-prefecture`・`bunka-shukyo-nenkan-by-prefecture`。
+- **需要の根拠**: Google の検索候補に「国宝 都道府県 ランキング」「世界遺産 都道府県 ランキング」「神社の数 都道府県 ランキング」「寺の数 都道府県 ランキング」「温泉 源泉数 ランキング」「伝統工芸品 都道府県ランキング」が出る (2026-12-12。量は未計測)。
+- **保留と理由**: 伝統的工芸品 (経産省の一覧 xlsx が curl に 403。取得手段を決める)、清酒の製造場数 (国税庁のサイトが 12-09 から停止中。復旧後に一次資料を探す)、世界遺産・日本遺産 (県別の表が無く件数が少ない。複数県の数え方を決める)、重要無形文化財の保持者など (需要が不明)。
+- **次**: 指標の取り込み → localhost で確認 → 需要の高い 2〜3 本を記事と図にする → 本番の反映はオーナーの承認。
+- **完了条件**: 採った指標が本番の `/ranking/<key>` で 200 を返し、記事が公開され、28 日後の検索の表示を読む行が improvements.md にある。
+- **2026-12-12 の取り込み結果**: 12 指標 (`national-treasure-count`・`important-cultural-property-count`・`registered-tangible-cultural-property-building-count`・`traditional-building-preservation-district-count`・`historic-site-scenic-natural-monument-count`・`onsen-{spring-area-count,source-count,flow-rate,annual-overnight-guest-count}`・`shrine-count`・`temple-count`・`church-count`) を作り、R2 の app/stats と app/ranking に新しいキーで置いた (既存キーは無変更)。localhost で 12 件とも 200・47 県。既知キーを手で作り直した (2,507 → 2,549。ほかに有効で item.json のあった 30 件が入った)。未 commit。
+- **残り**: (a) 本番の反映 (commit → リリース → sync-snapshots の ranking-items と sync-ranking-keys で all.json・サイトマップ) (b) 非公開 R2 の原本保存 (`open-data-source-archive`) をしないと CI の `external-metric-ingest` の culture-tourism は動かない (c) 人口・面積あたりの見方 (`normalizationOptions`) は未設定 (d) 宗教年鑑の過去の年版 (平成7年版〜) で神社・寺の時系列を作れるか (e) 温泉の 1998・1999・2002 年度は表の食い違いで外した (f) 寺院・教会の単位が「か所」で神社は「社」。そろえるか決める。
+- **記事 (2026-12-12)**: `contents/blog/national-treasure-important-cultural-property-prefecture/` を下書き (`published: false`、未 commit)。残り: (g) 東京が国宝 1 位の理由 (建造物か美術工芸品か) を元の xlsx の内訳で確かめる (h) 図の生成で、同点の県を丸めて下位 5 に 3 県しか出ない・`--with-map` が `--data-name` に追従しない (`generate-article-charts.ts`) (i) `article-factual-check.mjs` が記事内の別指標の値を主指標と照合して誤警告を出す (j) タグの台帳 `data/content/tags.json` に国宝・重要文化財・文化財が無い (k) 神社・寺と温泉の記事。
+- **(l) レビューの記録 (2026-12-12)**: 国宝の記事の review.md (REVISE) を台帳 `data/blog/critic-findings/2026-12-12.jsonl` に入れる `record-critic-findings.mjs` は、レビュー役の実行が権限の確認で止まり未記録。オーナーが `node .claude/scripts/blog/record-critic-findings.mjs contents/blog/national-treasure-important-cultural-property-prefecture` を実行する。レビューの指摘のうち基準日・図の同点・仮説の記法・因果の文は本文で直した。ほかの指摘 (美術工芸品と建造物で基準日が違う指標は、記事に渡す定義に基準日の違いを出す。同点が下位 5 の境界をまたぐ図は同点の県を全部入れるか注記を出す) は (h) と同じ図の生成側の課題。
+- **(m) 神社と寺の記事 (2026-12-12)**: `contents/blog/shrine-temple-count-prefecture/` を下書き (`published: false`)。人口10万人あたりの値は R2 に指標が無く本文の計算だけで、図にできない (`fetch-ranking-data-r2.mjs` に派生値の図の手順が無い)。人口あたりの見方は (c) の `normalizationOptions` を足せば R2 にでき、図も作れる。タグの台帳に神社・寺・宗教が無い点は (j) と同じ。
+- **(n) 神社と寺の記事のレビュー (2026-12-12)**: REVISE (BLOCK 2・MAJOR 2) を本文で直した (内部記法・沖縄を除いた倍率の逆転・相関の言い過ぎ・教会の顔ぶれ)。残りの MINOR (宗教法人だけを数える注意が 3 回重なる・人口あたりの節に図が無い) は未対応。この review.md も台帳に未記録で、オーナーが `node .claude/scripts/blog/record-critic-findings.mjs contents/blog/shrine-temple-count-prefecture` を実行する。
+- **(o) 温泉の記事 (2026-12-12)**: `contents/blog/onsen-source-count-prefecture/` を下書き。図の生成の課題: `generate-article-charts.ts` が手で置いた折れ線の `.source.json` を、data json に rankingKey が無いと `incomplete: true` で上書きする。`article-factual-check.mjs` は副指標の順位を主指標と照合するので、副指標の `-values.json` を data に足す手順が rules に無い ((i) と同じ原因)。SVG の見た目は未確認 (手元で描画できなかった)。
+  レビューは PASS (MINOR 6)。本文の 4 件 (参考数値の断り・源泉数の段差・宿泊の推移・比率の表現) は直した。推移図の副題が「年」で「年度」でなく欠測の注記も無い点は、図の作り直しで直す (未対応)。review.md の台帳への記録は 3 本とも未実行。
+
 ### [CRITIC-PATTERN-STYLE] critic の指摘「文体・表記」が 8 本の記事で繰り返した。writer の規約か gate に入れる
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-12] [領域:サイト]
 

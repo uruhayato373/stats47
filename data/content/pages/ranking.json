@@ -2738,6 +2738,14 @@
       "published": true
     },
     {
+      "id": "ranking:church-count",
+      "kind": "ranking",
+      "key": "church-count",
+      "title": "教会数",
+      "href": "/ranking/church-count",
+      "published": false
+    },
+    {
       "id": "ranking:city-gas-consumption-expenditure",
       "kind": "ranking",
       "key": "city-gas-consumption-expenditure",
@@ -9650,6 +9658,14 @@
       "published": true
     },
     {
+      "id": "ranking:historic-site-scenic-natural-monument-count",
+      "kind": "ranking",
+      "key": "historic-site-scenic-natural-monument-count",
+      "title": "史跡・名勝・天然記念物の件数",
+      "href": "/ranking/historic-site-scenic-natural-monument-count",
+      "published": false
+    },
+    {
       "id": "ranking:history-museum-count",
       "kind": "ranking",
       "key": "history-museum-count",
@@ -10512,6 +10528,14 @@
       "title": "アイスクリーム・シャーベット消費支出額",
       "href": "/ranking/icecream-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:important-cultural-property-count",
+      "kind": "ranking",
+      "key": "important-cultural-property-count",
+      "title": "重要文化財の件数",
+      "href": "/ranking/important-cultural-property-count",
+      "published": false
     },
     {
       "id": "ranking:in-pref-university-entrance-ratio-by-highschool-origin",
@@ -14130,6 +14154,14 @@
       "published": true
     },
     {
+      "id": "ranking:national-treasure-count",
+      "kind": "ranking",
+      "key": "national-treasure-count",
+      "title": "国宝の件数",
+      "href": "/ranking/national-treasure-count",
+      "published": false
+    },
+    {
       "id": "ranking:national-treasury-disbursement-prefecture",
       "kind": "ranking",
       "key": "national-treasury-disbursement-prefecture",
@@ -15456,6 +15488,38 @@
       "title": "たまねぎ消費量",
       "href": "/ranking/onion-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:onsen-annual-overnight-guest-count",
+      "kind": "ranking",
+      "key": "onsen-annual-overnight-guest-count",
+      "title": "温泉地の年度延宿泊利用人員",
+      "href": "/ranking/onsen-annual-overnight-guest-count",
+      "published": false
+    },
+    {
+      "id": "ranking:onsen-flow-rate",
+      "kind": "ranking",
+      "key": "onsen-flow-rate",
+      "title": "温泉の湧出量",
+      "href": "/ranking/onsen-flow-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:onsen-source-count",
+      "kind": "ranking",
+      "key": "onsen-source-count",
+      "title": "温泉の源泉総数",
+      "href": "/ranking/onsen-source-count",
+      "published": false
+    },
+    {
+      "id": "ranking:onsen-spring-area-count",
+      "kind": "ranking",
+      "key": "onsen-spring-area-count",
+      "title": "温泉地数",
+      "href": "/ranking/onsen-spring-area-count",
+      "published": false
     },
     {
       "id": "ranking:opendata-adoption-rate-municipalities",
@@ -20426,6 +20490,14 @@
       "published": true
     },
     {
+      "id": "ranking:registered-tangible-cultural-property-building-count",
+      "kind": "ranking",
+      "key": "registered-tangible-cultural-property-building-count",
+      "title": "登録有形文化財（建造物）の件数",
+      "href": "/ranking/registered-tangible-cultural-property-building-count",
+      "published": false
+    },
+    {
       "id": "ranking:regular-cash-salary-female",
       "kind": "ranking",
       "key": "regular-cash-salary-female",
@@ -22114,6 +22186,14 @@
       "published": true
     },
     {
+      "id": "ranking:shrine-count",
+      "kind": "ranking",
+      "key": "shrine-count",
+      "title": "神社数",
+      "href": "/ranking/shrine-count",
+      "published": false
+    },
+    {
       "id": "ranking:shumai-consumption-expenditure",
       "kind": "ranking",
       "key": "shumai-consumption-expenditure",
@@ -23778,6 +23858,14 @@
       "published": true
     },
     {
+      "id": "ranking:temple-count",
+      "kind": "ranking",
+      "key": "temple-count",
+      "title": "寺院数",
+      "href": "/ranking/temple-count",
+      "published": false
+    },
+    {
       "id": "ranking:temporary-occupant-dwellings",
       "kind": "ranking",
       "key": "temporary-occupant-dwellings",
@@ -24632,6 +24720,14 @@
       "title": "商標登録件数",
       "href": "/ranking/trademark-registration-count",
       "published": true
+    },
+    {
+      "id": "ranking:traditional-building-preservation-district-count",
+      "kind": "ranking",
+      "key": "traditional-building-preservation-district-count",
+      "title": "重要伝統的建造物群保存地区の数",
+      "href": "/ranking/traditional-building-preservation-district-count",
+      "published": false
     },
     {
       "id": "ranking:traffic-accident-casualties-elderly-65plus",

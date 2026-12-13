@@ -712,6 +712,42 @@
       "status": "verified",
       "lastVerifiedAt": "2026-11-24",
       "notes": "都道府県別食料自給率 (カロリーベース・生産額ベース) を毎年公表。最新年度は概算値で、翌年に確定値へ置き換わる。農水省サイトのコンテンツは公共データ利用規約 第1.0版 (PDL1.0) に準拠 (出典の記載・加工の記載が必要)"
+    },
+    {
+      "id": "bunka-cultural-property-counts",
+      "name": "文化財指定等の件数 (国宝・重要文化財等都道府県別指定件数一覧)",
+      "publisher": "文化庁",
+      "kind": "government-portal",
+      "homepageUrl": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/shitei.html",
+      "termsUrl": "https://www.mext.go.jp/b_menu/1351168.htm",
+      "isOfficial": true,
+      "status": "verified",
+      "lastVerifiedAt": "2026-12-12",
+      "notes": "国・都道府県別の指定・選定・登録件数を PDF と Excel で公開。bunka.go.jp は文部科学省ウェブサイト利用規約の対象で、公共データ利用規約 第1.0版 (PDL1.0) に準拠・商用利用可・出典と加工の記載が必要。都道府県指定分 (todofuken.html) は既存指標 prefecture-designated-cultural-property-count が採用済みで本 source の範囲外。"
+    },
+    {
+      "id": "env-onsen-usage",
+      "name": "温泉利用状況 (温泉に関するデータ)",
+      "publisher": "環境省 自然環境局 自然環境整備課 温泉地保護利用推進室",
+      "kind": "government-portal",
+      "homepageUrl": "https://www.env.go.jp/nature/onsen/data/index.html",
+      "termsUrl": "https://www.env.go.jp/mail.html",
+      "isOfficial": true,
+      "status": "verified",
+      "lastVerifiedAt": "2026-12-12",
+      "notes": "都道府県別の温泉地数・源泉数・湧出量・宿泊施設数・延宿泊利用人員を PDF で毎年公開 (年度末現在)。環境省サイトのコンテンツは公共データ利用規約 第1.0版 (PDL1.0) が適用され、出典と加工の記載が必要。Excel・CSV は無い。"
+    },
+    {
+      "id": "bunka-shukyo-nenkan",
+      "name": "宗教年鑑 (宗教統計調査)",
+      "publisher": "文化庁 宗務課",
+      "kind": "government-portal",
+      "homepageUrl": "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/",
+      "termsUrl": "https://www.mext.go.jp/b_menu/1351168.htm",
+      "isOfficial": true,
+      "status": "verified",
+      "lastVerifiedAt": "2026-12-12",
+      "notes": "毎年12月末現在の宗教法人数・教師数・信者数等を年版の PDF で公開 (平成7年版〜令和7年版)。都道府県別の表は PDF の第2部にあり、Excel・CSV は無い。bunka.go.jp は文部科学省ウェブサイト利用規約 (PDL1.0 準拠・商用利用可) の対象。"
     }
   ]
 }
