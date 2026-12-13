@@ -9054,6 +9054,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:national-treasure-important-cultural-property-prefecture",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:registered-tangible-cultural-property-building-count",
           "kind": "ranking"
         }

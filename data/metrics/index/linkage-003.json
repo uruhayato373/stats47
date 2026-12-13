@@ -4073,6 +4073,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:shrine-temple-count-prefecture",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:church-count",
           "kind": "ranking"
         }

@@ -6994,6 +6994,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:national-treasure-important-cultural-property-prefecture",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:national-treasure-count",
           "kind": "ranking"
         }

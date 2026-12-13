@@ -6613,6 +6613,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:shrine-temple-count-prefecture",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:total-population-prefecture-gap",
           "kind": "blog"
         },
@@ -7938,6 +7942,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:national-treasure-important-cultural-property-prefecture",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:traditional-building-preservation-district-count",
           "kind": "ranking"

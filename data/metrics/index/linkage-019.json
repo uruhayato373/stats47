@@ -2846,6 +2846,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:onsen-source-count-prefecture",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:onsen-annual-overnight-guest-count",
           "kind": "ranking"
         }
@@ -2869,6 +2873,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:onsen-source-count-prefecture",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:onsen-flow-rate",
           "kind": "ranking"
@@ -2894,6 +2902,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:onsen-source-count-prefecture",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:onsen-source-count",
           "kind": "ranking"
         }
@@ -2917,6 +2929,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:onsen-source-count-prefecture",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:onsen-spring-area-count",
           "kind": "ranking"

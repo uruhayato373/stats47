@@ -70,6 +70,7 @@ updated: 2026-11-01
 - **(m) 神社と寺の記事 (2026-12-12)**: `contents/blog/shrine-temple-count-prefecture/` を下書き (`published: false`)。人口10万人あたりの値は R2 に指標が無く本文の計算だけで、図にできない (`fetch-ranking-data-r2.mjs` に派生値の図の手順が無い)。人口あたりの見方は (c) の `normalizationOptions` を足せば R2 にでき、図も作れる。タグの台帳に神社・寺・宗教が無い点は (j) と同じ。
 - **(n) 神社と寺の記事のレビュー (2026-12-12)**: REVISE (BLOCK 2・MAJOR 2) を本文で直した (内部記法・沖縄を除いた倍率の逆転・相関の言い過ぎ・教会の顔ぶれ)。残りの MINOR (宗教法人だけを数える注意が 3 回重なる・人口あたりの節に図が無い) は未対応。この review.md も台帳に未記録で、オーナーが `node .claude/scripts/blog/record-critic-findings.mjs contents/blog/shrine-temple-count-prefecture` を実行する。
 - **(o) 温泉の記事 (2026-12-12)**: `contents/blog/onsen-source-count-prefecture/` を下書き。図の生成の課題: `generate-article-charts.ts` が手で置いた折れ線の `.source.json` を、data json に rankingKey が無いと `incomplete: true` で上書きする。`article-factual-check.mjs` は副指標の順位を主指標と照合するので、副指標の `-values.json` を data に足す手順が rules に無い ((i) と同じ原因)。SVG の見た目は未確認 (手元で描画できなかった)。
+- **公開 (2026-12-13)**: 12 ランキングを PR #1347 で本番に出し、`/ranking/<key>` が 12 件とも 200・47 行。記事 3 本は R2 に公開し、本番の公開済み記事の一覧へ入れるリリースが PR #1348。(a) は完了。(l)(n) の台帳の記録はオーナー作業のまま。完了条件の 28 日後の観測は 2027-01-10 に GSC の週次 snapshot で 3 本と 12 ランキングの表示回数を読み、improvement-triage 経由で improvements.md に行を足す。
   レビューは PASS (MINOR 6)。本文の 4 件 (参考数値の断り・源泉数の段差・宿泊の推移・比率の表現) は直した。推移図の副題が「年」で「年度」でなく欠測の注記も無い点は、図の作り直しで直す (未対応)。review.md の台帳への記録は 3 本とも未実行。
 
 ### [UI-FIX-SURVEY-INDEX-20261212] UI 是正: survey--index の週次 UI 検査の指摘 1 件を直す
