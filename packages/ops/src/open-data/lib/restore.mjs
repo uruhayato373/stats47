@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { ROOT, assertSha, validateDocument } from './contracts.mjs';
+import { ROOT, assertSha, sha256, validateDocument } from './contracts.mjs';
 import { entryManifest, localKey, serializeManifest, verifyEntry, verifyFile } from './archive.mjs';
 
 export class RestoreMismatchError extends Error {}
@@ -16,7 +16,7 @@ export async function restoreEntry({ entry, root = ROOT, download, manifestBody 
   let install;
   try {
     try { assertSha(manifestBody, entry.manifestSha256); }
-    catch (error) { throw new RestoreMismatchError(`Manifest ${error.message}`); }
+    catch (error) { throw new RestoreMismatchError(`Manifest ${error.message}: ${entry.manifestKey} expected ${entry.manifestSha256} got ${sha256(manifestBody)} (${manifestBody.length} bytes)`); }
     for (const file of entry.files) {
       const destination = localKey(staging, file.key);
       fs.mkdirSync(path.dirname(destination), { recursive: true });
