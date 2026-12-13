@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-11T23:09:01.953Z",
-  "masterSurveyCount": 153,
+  "masterSurveyCount": 156,
   "ranking": {
-    "metrics": 2799,
-    "activeMetrics": 2655,
+    "metrics": 2811,
+    "activeMetrics": 2667,
     "applicableMetrics": 2699,
     "activeApplicableMetrics": 2556,
-    "notApplicable": 100,
-    "activeNotApplicable": 99,
+    "notApplicable": 112,
+    "activeNotApplicable": 111,
     "resolved": 2699,
     "unresolved": 0,
     "coveragePct": 100,
@@ -28,6 +28,7 @@
       "business-opening-base-establishments",
       "business-opening-establishments",
       "business-opening-rate",
+      "church-count",
       "debris-flow-special-warning-zone-count",
       "debris-flow-warning-zone-count",
       "fishing-port-count-ksj",
@@ -60,6 +61,8 @@
       "healthy-life-expectancy-male",
       "heatstroke-emergency-transports",
       "heatstroke-emergency-transports-per-100k",
+      "historic-site-scenic-natural-monument-count",
+      "important-cultural-property-count",
       "individual-evacuation-plan-coverage-rate",
       "individual-evacuation-plan-covered-persons",
       "individual-evacuation-plan-listed-persons",
@@ -70,12 +73,17 @@
       "low-elevation-population-ratio-5m",
       "metabolic-syndrome-prevalence-among-checkup-recipients",
       "municipality-count",
+      "national-treasure-count",
       "natural-disaster-deaths",
       "natural-disaster-destroyed-houses",
       "natural-disaster-half-destroyed-houses",
       "natural-disaster-injured-persons",
       "natural-disaster-missing-persons",
       "natural-disaster-partially-damaged-houses",
+      "onsen-annual-overnight-guest-count",
+      "onsen-flow-rate",
+      "onsen-source-count",
+      "onsen-spring-area-count",
       "opendata-adoption-rate-municipalities",
       "pachinko-shop-density-per-10k",
       "pm25-compliant-general-station-count",
@@ -98,6 +106,7 @@
       "regional-perinatal-center-count",
       "regional-transport-co2-emissions-estimate",
       "regional-waste-co2-emissions-estimate",
+      "registered-tangible-cultural-property-building-count",
       "residential-land-transaction-median-price",
       "residential-land-transaction-sample-count",
       "residential-official-land-median-price",
@@ -109,10 +118,13 @@
       "road-tunnel-condition-iv-count",
       "road-tunnel-diagnosed-count",
       "roadside-station-count",
+      "shrine-count",
       "specific-health-checkup-participation-rate",
       "specific-health-guidance-completion-rate",
       "steep-slope-special-warning-zone-count",
       "steep-slope-warning-zone-count",
+      "temple-count",
+      "traditional-building-preservation-district-count",
       "tsunami-evacuation-building-count",
       "tsunami-evacuation-tower-count"
     ],
@@ -2792,6 +2804,12 @@
       ]
     },
     {
+      "surveyId": "cultural-property-designation-counts",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "economic-census-activity",
       "rankingCount": 69,
       "themeKeys": [
@@ -4181,6 +4199,12 @@
       ]
     },
     {
+      "surveyId": "onsen-usage-status",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "passenger-regional-flow-survey",
       "rankingCount": 4,
       "themeKeys": [
@@ -4537,6 +4561,12 @@
         "dental-checkup-persons-per-1000-prefecture-gap",
         "vaccination-recipients-disease-prefecture-gap"
       ]
+    },
+    {
+      "surveyId": "religious-yearbook",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "resident-registry-migration-report",

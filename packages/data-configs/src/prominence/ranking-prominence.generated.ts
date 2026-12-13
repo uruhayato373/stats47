@@ -43,7 +43,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "landweather",
     "categoryName": "国土・気象",
-    "count": 40,
+    "count": 41,
     "representatives": [
       {
         "rankingKey": "total-area-excluding-northern-territories-and-takeshima",
@@ -87,7 +87,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "population",
     "categoryName": "人口・世帯",
-    "count": 144,
+    "count": 146,
     "representatives": [
       {
         "rankingKey": "births",
@@ -134,7 +134,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "laborwage",
     "categoryName": "労働・賃金",
-    "count": 121,
+    "count": 125,
     "representatives": [
       {
         "rankingKey": "turnover-rate",
@@ -149,28 +149,30 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "第1次産業就業者比率が最も高い県は？"
       },
       {
+        "rankingKey": "labor-force-population-city",
+        "title": "労働力人口",
+        "readerLabel": "労働力人口",
+        "subtitle": "総数",
+        "hook": "労働力人口が最も多い県は？"
+      },
+      {
+        "rankingKey": "workers-by-place-of-work",
+        "title": "従業地による就業者数",
+        "readerLabel": "従業地による就業者数",
+        "hook": "従業地による就業者数が最も多い県は？"
+      },
+      {
+        "rankingKey": "workers-in-own-municipality",
+        "title": "自市区町村で従業している就業者数",
+        "readerLabel": "自市区町村で従業している就業者数",
+        "subtitle": "総数",
+        "hook": "自市区町村で従業している就業者数が最も多い県は？"
+      },
+      {
         "rankingKey": "active-job-opening-ratio",
         "title": "有効求人倍率",
         "readerLabel": "有効求人倍率",
         "hook": "有効求人倍率が最も高い県は？"
-      },
-      {
-        "rankingKey": "minimum-wage-by-region",
-        "title": "地域別最低賃金",
-        "readerLabel": "地域別最低賃金",
-        "hook": "地域別最低賃金が最も高い県は？"
-      },
-      {
-        "rankingKey": "disabled-employment-rate",
-        "title": "障害者就職率",
-        "readerLabel": "障害者就職率",
-        "hook": "障害者就職率が最も高い県は？"
-      },
-      {
-        "rankingKey": "new-hire-count",
-        "title": "入職者数",
-        "readerLabel": "入職者数",
-        "hook": "入職者数が最も多い県は？"
       }
     ]
   },
@@ -267,7 +269,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "commercial",
     "categoryName": "商業・サービス業",
-    "count": 69,
+    "count": 72,
     "representatives": [
       {
         "rankingKey": "annual-sales-amount",
@@ -303,18 +305,18 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "製造業事業所敷地面積が最も広い県は？"
       },
       {
-        "rankingKey": "cleaning-shop-count-per-100k",
-        "title": "クリーニング業数",
-        "readerLabel": "クリーニング業数",
-        "subtitle": "人口10万人当たり",
-        "hook": "クリーニング業数が最も多い県は？"
+        "rankingKey": "restaurant-count",
+        "title": "飲食店数",
+        "readerLabel": "飲食店数",
+        "subtitle": "総数",
+        "hook": "飲食店数が最も多い県は？"
       }
     ]
   },
   {
     "categoryKey": "economy",
     "categoryName": "企業・家計・経済",
-    "count": 1016,
+    "count": 1020,
     "representatives": [
       {
         "rankingKey": "natto-consumption-expenditure",
@@ -359,7 +361,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "construction",
     "categoryName": "住宅・土地・建設",
-    "count": 82,
+    "count": 84,
     "representatives": [
       {
         "rankingKey": "new-condo-starts",
@@ -448,7 +450,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "tourism",
     "categoryName": "運輸・観光",
-    "count": 45,
+    "count": 49,
     "representatives": [
       {
         "rankingKey": "room-utilization-rate",
@@ -491,7 +493,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "educationsports",
     "categoryName": "教育・文化・スポーツ",
-    "count": 268,
+    "count": 279,
     "representatives": [
       {
         "rankingKey": "avg-height-high-school-2nd-male",
@@ -540,7 +542,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "administrativefinancial",
     "categoryName": "行財政",
-    "count": 139,
+    "count": 146,
     "representatives": [
       {
         "rankingKey": "local-allocation-tax-prefecture",
@@ -564,6 +566,13 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "国庫支出金が最も多い県は？"
       },
       {
+        "rankingKey": "public-assistance-purpose-expense-municipal",
+        "title": "生活保護費",
+        "readerLabel": "生活保護費",
+        "subtitle": "市町村財政",
+        "hook": "生活保護費が最も多い県は？"
+      },
+      {
         "rankingKey": "avg-salary-police-prefecture",
         "title": "警察職 平均給与月額",
         "readerLabel": "警察職平均給与月額",
@@ -575,20 +584,13 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "readerLabel": "一般行政部門職員数",
         "subtitle": "市町村",
         "hook": "一般行政部門職員数が最も多い県は？"
-      },
-      {
-        "rankingKey": "independent-revenue-prefecture",
-        "title": "自主財源額",
-        "readerLabel": "自主財源額",
-        "subtitle": "都道府県財政",
-        "hook": "自主財源額が最も多い県は？"
       }
     ]
   },
   {
     "categoryKey": "safetyenvironment",
     "categoryName": "司法・安全・環境",
-    "count": 131,
+    "count": 132,
     "representatives": [
       {
         "rankingKey": "garbage-total-output",
@@ -633,7 +635,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 265,
+    "count": 267,
     "representatives": [
       {
         "rankingKey": "general-hospital-count",
@@ -694,7 +696,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "infrastructure",
     "categoryName": "社会基盤施設",
-    "count": 56,
+    "count": 57,
     "representatives": [
       {
         "rankingKey": "road-expressway-length",
@@ -878,10 +880,10 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "average-age-of-first-marriage-wife",
   "turnover-rate",
   "employed-people-ratio-primary",
+  "labor-force-population-city",
+  "workers-by-place-of-work",
+  "workers-in-own-municipality",
   "active-job-opening-ratio",
-  "minimum-wage-by-region",
-  "disabled-employment-rate",
-  "new-hire-count",
   "fishery-species-catch-bonito",
   "fishery-species-catch-mackerel",
   "fishery-species-catch-pacific-saury",
@@ -899,7 +901,7 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "public-bath-count",
   "barber-beauty-salon-count",
   "manufacturing-establishment-site-area",
-  "cleaning-shop-count-per-100k",
+  "restaurant-count",
   "natto-consumption-expenditure",
   "bread-consumption-quantity",
   "pork-consumption-quantity",
@@ -933,9 +935,9 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "local-allocation-tax-prefecture",
   "local-bonds-prefecture",
   "national-treasury-disbursement-prefecture",
+  "public-assistance-purpose-expense-municipal",
   "avg-salary-police-prefecture",
   "municipal-general-administration-staff",
-  "independent-revenue-prefecture",
   "garbage-total-output",
   "police-officer-count",
   "drug-enforcement-arrest-count",
@@ -1021,7 +1023,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "households": 0.6725,
   "kindergarten-count-per-100k-3-5": 0.775,
   "layer-hen-count": 0.575,
-  "library-count-per-million": 0.7375,
+  "library-count-per-million": 0.6675,
   "life-expectancy-0-female": 0.6162,
   "life-expectancy-0-male": 0.5462,
   "male-scheduled-earnings": 0.4338,

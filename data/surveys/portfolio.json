@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12",
+  "generatedAt": "2026-12-13",
   "linkage": {
-    "auditedAt": "2026-12-12",
-    "metrics": 2799,
+    "auditedAt": "2026-12-13",
+    "metrics": 2811,
     "resolved": 2699,
     "unresolved": 0,
     "coveragePct": 100,
     "unresolvedByReason": {},
     "uncoveredStatsDataIds": 0,
-    "orphanSurveys": 2,
+    "orphanSurveys": 5,
     "badOverrides": 0
   },
   "surveys": [
@@ -1306,6 +1306,40 @@
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
       "liveItemCount": 6
+    },
+    {
+      "surveyId": "cultural-property-designation-counts",
+      "name": "国宝・重要文化財等都道府県別指定件数一覧",
+      "organization": "文化庁",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "orphan",
+      "editorialStatus": "fallback",
+      "itemCount": 0,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": true,
+      "editorialContentExists": false,
+      "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
     },
     {
       "surveyId": "economic-census-activity",
@@ -5226,6 +5260,40 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "onsen-usage-status",
+      "name": "温泉利用状況",
+      "organization": "環境省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "orphan",
+      "editorialStatus": "fallback",
+      "itemCount": 0,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": true,
+      "editorialContentExists": false,
+      "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "passenger-regional-flow-survey",
       "name": "旅客地域流動調査",
       "organization": "国土交通省",
@@ -6304,6 +6372,40 @@
             "2026-W48"
           ],
           "rankingOutboundClicks": 0
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "religious-yearbook",
+      "name": "宗教年鑑",
+      "organization": "文化庁",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "orphan",
+      "editorialStatus": "fallback",
+      "itemCount": 0,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": true,
+      "editorialContentExists": false,
+      "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
         }
       },
       "currentHypothesis": null,

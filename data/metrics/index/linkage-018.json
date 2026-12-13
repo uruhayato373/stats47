@@ -2,6 +2,146 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "new-graduate-scheduled-salary-college-male",
+      "pageId": "ranking:new-graduate-scheduled-salary-college-male",
+      "title": "新規学卒者所定内給与額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010206",
+          "filters": {
+            "cdCat01": "#F0620309"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010206",
+          "cdCat01": "#F0620309"
+        },
+        "derived": false,
+        "configHash": "993f7a5b0c71ba08"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:new-graduate-scheduled-salary-college-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "new-graduate-scheduled-salary-highschool-female",
+      "pageId": "ranking:new-graduate-scheduled-salary-highschool-female",
+      "title": "新規学卒者所定内給与額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010206",
+          "filters": {
+            "cdCat01": "#F0620308"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010206",
+          "cdCat01": "#F0620308"
+        },
+        "derived": false,
+        "configHash": "2c21d9a23745e5a9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:new-graduate-scheduled-salary-highschool-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "new-graduate-scheduled-salary-highschool-male",
+      "pageId": "ranking:new-graduate-scheduled-salary-highschool-male",
+      "title": "新規学卒者所定内給与額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010206",
+          "filters": {
+            "cdCat01": "#F0620307"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010206",
+          "cdCat01": "#F0620307"
+        },
+        "derived": false,
+        "configHash": "b782d0f5e85f3d26"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:new-graduate-scheduled-salary-highschool-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "new-graduate-scheduled-salary-university-female",
+      "pageId": "ranking:new-graduate-scheduled-salary-university-female",
+      "title": "新規学卒者所定内給与額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010206",
+          "filters": {
+            "cdCat01": "#F0620312"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010206",
+          "cdCat01": "#F0620312"
+        },
+        "derived": false,
+        "configHash": "855e58af47426af4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:new-graduate-scheduled-salary-university-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "new-graduate-scheduled-salary-university-male",
       "pageId": "ranking:new-graduate-scheduled-salary-university-male",
       "title": "新規学卒者所定内給与額",
@@ -10164,922 +10304,6 @@
         },
         {
           "pageId": "ranking:nursing-care-insurance-benefit",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:long-term-care",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "long-term-care"
-      ]
-    },
-    {
-      "metricKey": "nursing-home-capacity-per-1000-65plus",
-      "pageId": "ranking:nursing-home-capacity-per-1000-65plus",
-      "title": "老人ホーム定員数（65歳以上人口千人当たり）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010210",
-          "filters": {
-            "cdCat01": "#J042011"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010210",
-          "cdCat01": "#J042011"
-        },
-        "derived": false,
-        "configHash": "96fd6960b4114b93"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:elderly-population-care-capacity-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:nursing-care-shortage-2040",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:nursing-home-capacity-per-1000-65plus",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:long-term-care",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "long-term-care"
-      ]
-    },
-    {
-      "metricKey": "nursing-home-count-per-100k-65plus",
-      "pageId": "ranking:nursing-home-count-per-100k-65plus",
-      "title": "老人ホーム数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010210",
-          "filters": {
-            "cdCat01": "#J022011"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010210",
-          "cdCat01": "#J022011"
-        },
-        "derived": false,
-        "configHash": "8fa642ead1145ce5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:nursing-home-count-per-100k-65plus",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:long-term-care",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "long-term-care"
-      ]
-    },
-    {
-      "metricKey": "nursing-home-residents-per-1000-65plus",
-      "pageId": "ranking:nursing-home-residents-per-1000-65plus",
-      "title": "老人ホーム在所者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010210",
-          "filters": {
-            "cdCat01": "#J042021"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010210",
-          "cdCat01": "#J042021"
-        },
-        "derived": false,
-        "configHash": "884f79b926115274"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:nursing-home-residents-per-1000-65plus",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:long-term-care",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "long-term-care"
-      ]
-    },
-    {
-      "metricKey": "nursing-home-staff-per-100k-65plus",
-      "pageId": "ranking:nursing-home-staff-per-100k-65plus",
-      "title": "老人ホーム従事者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010210",
-          "filters": {
-            "cdCat01": "#J032011"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010210",
-          "cdCat01": "#J032011"
-        },
-        "derived": false,
-        "configHash": "45cacc1f4390df5a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:nursing-care-shortage-2040",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:nursing-home-staff-per-100k-65plus",
           "kind": "ranking"
         },
         {

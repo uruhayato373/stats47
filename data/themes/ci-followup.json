@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-06",
+  "observedAt": "2026-12-12",
   "status": "pass",
   "themeCount": 56,
   "runtime": {
@@ -5307,21 +5307,21 @@
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 28,
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-11-08",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         },
         "gsc.impressions": {
-          "value": 295,
-          "status": "measured",
+          "value": 173,
+          "status": "measured-low",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-10-30",
-          "periodEnd": "2026-11-26",
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         },
         "ga4.engagementRatePvWeighted": {
@@ -5329,10 +5329,10 @@
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 28,
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-11-08",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         }
       },
@@ -5343,45 +5343,43 @@
       "themeKey": "aging-society",
       "checkpoint": "d56",
       "due": "2026-12-02",
-      "status": "insufficient-data",
-      "reasons": [
-        "window-includes-pre-publication"
-      ],
+      "status": "eligible",
+      "reasons": [],
       "values": {
         "ga4.pageViews": {
-          "value": 141,
+          "value": 153,
           "status": "measured",
           "scope": "Japan",
           "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         },
         "gsc.impressions": {
-          "value": 1222,
+          "value": 1021,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 56,
-          "periodStart": "2026-10-02",
-          "periodEnd": "2026-11-26",
+          "periodStart": "2026-10-09",
+          "periodEnd": "2026-12-03",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         },
         "ga4.engagementRatePvWeighted": {
-          "value": 0.8366,
+          "value": 0.8407,
           "status": "measured",
           "scope": "Japan",
           "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         }
       },
@@ -5409,25 +5407,25 @@
       ],
       "values": {
         "ga4.pageViews": {
-          "value": 16,
+          "value": 15,
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 28,
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-11-08",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         },
         "gsc.impressions": {
-          "value": 62,
+          "value": 15,
           "status": "measured-low",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-10-30",
-          "periodEnd": "2026-11-26",
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         },
         "ga4.engagementRatePvWeighted": {
@@ -5435,10 +5433,10 @@
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 28,
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-11-08",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         }
       },
@@ -5452,90 +5450,89 @@
       "status": "insufficient-data",
       "reasons": [
         "missing-or-low-sample",
-        "window-includes-pre-publication",
         "baseline-missing-or-low-sample"
       ],
       "values": {
         "ga4.pageViews": {
+          "value": 33,
+          "status": "measured-low",
+          "scope": "Japan",
+          "windowDays": 56,
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
+          "weeks": [
+            "2026-W45",
+            "2026-W49"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 160,
+          "status": "measured-low",
+          "scope": "search-console",
+          "windowDays": 56,
+          "periodStart": "2026-10-09",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W45",
+            "2026-W49"
+          ]
+        },
+        "ga4.engagementRatePvWeighted": {
+          "value": null,
+          "status": "measured-low",
+          "scope": "Japan",
+          "windowDays": 56,
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
+          "weeks": [
+            "2026-W45",
+            "2026-W49"
+          ]
+        }
+      },
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-STRUCTURE-20261007-local-economy",
+      "themeKey": "local-economy",
+      "checkpoint": "d7",
+      "due": "2026-10-14",
+      "status": "quality-only",
+      "reasons": [],
+      "values": {},
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-STRUCTURE-20261007-local-economy",
+      "themeKey": "local-economy",
+      "checkpoint": "d28",
+      "due": "2026-11-04",
+      "status": "insufficient-data",
+      "reasons": [
+        "missing-or-low-sample",
+        "baseline-missing-or-low-sample"
+      ],
+      "values": {
+        "ga4.pageViews": {
+          "value": 48,
+          "status": "measured-low",
+          "scope": "Japan",
+          "windowDays": 28,
+          "periodStart": "2026-11-08",
+          "periodEnd": "2026-12-05",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.impressions": {
           "value": 30,
           "status": "measured-low",
-          "scope": "Japan",
-          "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
-          "weeks": [
-            "2026-W44",
-            "2026-W48"
-          ]
-        },
-        "gsc.impressions": {
-          "value": 184,
-          "status": "measured-low",
-          "scope": "search-console",
-          "windowDays": 56,
-          "periodStart": "2026-10-02",
-          "periodEnd": "2026-11-26",
-          "weeks": [
-            "2026-W44",
-            "2026-W48"
-          ]
-        },
-        "ga4.engagementRatePvWeighted": {
-          "value": null,
-          "status": "measured-low",
-          "scope": "Japan",
-          "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
-          "weeks": [
-            "2026-W44",
-            "2026-W48"
-          ]
-        }
-      },
-      "verdict": "pending"
-    },
-    {
-      "experimentId": "THEME-STRUCTURE-20261007-local-economy",
-      "themeKey": "local-economy",
-      "checkpoint": "d7",
-      "due": "2026-10-14",
-      "status": "quality-only",
-      "reasons": [],
-      "values": {},
-      "verdict": "pending"
-    },
-    {
-      "experimentId": "THEME-STRUCTURE-20261007-local-economy",
-      "themeKey": "local-economy",
-      "checkpoint": "d28",
-      "due": "2026-11-04",
-      "status": "insufficient-data",
-      "reasons": [
-        "missing-or-low-sample",
-        "baseline-missing-or-low-sample"
-      ],
-      "values": {
-        "ga4.pageViews": {
-          "value": 65,
-          "status": "measured-low",
-          "scope": "Japan",
-          "windowDays": 28,
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-28",
-          "weeks": [
-            "2026-W48"
-          ]
-        },
-        "gsc.impressions": {
-          "value": 65,
-          "status": "measured-low",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-10-30",
-          "periodEnd": "2026-11-26",
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         },
         "ga4.engagementRatePvWeighted": {
@@ -5543,10 +5540,10 @@
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 28,
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-11-08",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         }
       },
@@ -5560,32 +5557,31 @@
       "status": "insufficient-data",
       "reasons": [
         "missing-or-low-sample",
-        "window-includes-pre-publication",
         "baseline-missing-or-low-sample"
       ],
       "values": {
         "ga4.pageViews": {
-          "value": 86,
+          "value": 89,
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         },
         "gsc.impressions": {
-          "value": 127,
+          "value": 119,
           "status": "measured-low",
           "scope": "search-console",
           "windowDays": 56,
-          "periodStart": "2026-10-02",
-          "periodEnd": "2026-11-26",
+          "periodStart": "2026-10-09",
+          "periodEnd": "2026-12-03",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         },
         "ga4.engagementRatePvWeighted": {
@@ -5593,11 +5589,11 @@
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         }
       },
@@ -5625,25 +5621,25 @@
       ],
       "values": {
         "ga4.pageViews": {
-          "value": 46,
+          "value": 45,
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 28,
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-11-08",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         },
         "gsc.impressions": {
-          "value": 8,
+          "value": 9,
           "status": "measured-low",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-10-30",
-          "periodEnd": "2026-11-26",
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         },
         "ga4.engagementRatePvWeighted": {
@@ -5651,10 +5647,10 @@
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 28,
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-11-08",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         }
       },
@@ -5668,140 +5664,31 @@
       "status": "insufficient-data",
       "reasons": [
         "missing-or-low-sample",
-        "window-includes-pre-publication",
         "baseline-missing-or-low-sample"
       ],
       "values": {
         "ga4.pageViews": {
-          "value": 86,
+          "value": 87,
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         },
         "gsc.impressions": {
-          "value": 42,
-          "status": "measured-low",
-          "scope": "search-console",
-          "windowDays": 56,
-          "periodStart": "2026-10-02",
-          "periodEnd": "2026-11-26",
-          "weeks": [
-            "2026-W44",
-            "2026-W48"
-          ]
-        },
-        "ga4.engagementRatePvWeighted": {
-          "value": null,
-          "status": "measured-low",
-          "scope": "Japan",
-          "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
-          "weeks": [
-            "2026-W44",
-            "2026-W48"
-          ]
-        }
-      },
-      "verdict": "pending"
-    },
-    {
-      "experimentId": "THEME-STRUCTURE-20261007-labor-mobility",
-      "themeKey": "labor-mobility",
-      "checkpoint": "d7",
-      "due": "2026-10-14",
-      "status": "quality-only",
-      "reasons": [],
-      "values": {},
-      "verdict": "pending"
-    },
-    {
-      "experimentId": "THEME-STRUCTURE-20261007-labor-mobility",
-      "themeKey": "labor-mobility",
-      "checkpoint": "d28",
-      "due": "2026-11-04",
-      "status": "insufficient-data",
-      "reasons": [
-        "missing-or-low-sample",
-        "baseline-missing-or-low-sample"
-      ],
-      "values": {
-        "ga4.pageViews": {
-          "value": 5,
-          "status": "measured-low",
-          "scope": "Japan",
-          "windowDays": 28,
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-28",
-          "weeks": [
-            "2026-W48"
-          ]
-        },
-        "gsc.impressions": {
-          "value": 8,
-          "status": "measured-low",
-          "scope": "search-console",
-          "windowDays": 28,
-          "periodStart": "2026-10-30",
-          "periodEnd": "2026-11-26",
-          "weeks": [
-            "2026-W48"
-          ]
-        },
-        "ga4.engagementRatePvWeighted": {
-          "value": null,
-          "status": "measured-low",
-          "scope": "Japan",
-          "windowDays": 28,
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-28",
-          "weeks": [
-            "2026-W48"
-          ]
-        }
-      },
-      "verdict": "pending"
-    },
-    {
-      "experimentId": "THEME-STRUCTURE-20261007-labor-mobility",
-      "themeKey": "labor-mobility",
-      "checkpoint": "d56",
-      "due": "2026-12-02",
-      "status": "insufficient-data",
-      "reasons": [
-        "missing-or-low-sample",
-        "window-includes-pre-publication",
-        "baseline-missing-or-low-sample"
-      ],
-      "values": {
-        "ga4.pageViews": {
           "value": 34,
           "status": "measured-low",
-          "scope": "Japan",
-          "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
-          "weeks": [
-            "2026-W44",
-            "2026-W48"
-          ]
-        },
-        "gsc.impressions": {
-          "value": 21,
-          "status": "measured-low",
           "scope": "search-console",
           "windowDays": 56,
-          "periodStart": "2026-10-02",
-          "periodEnd": "2026-11-26",
+          "periodStart": "2026-10-09",
+          "periodEnd": "2026-12-03",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         },
         "ga4.engagementRatePvWeighted": {
@@ -5809,11 +5696,118 @@
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
+          ]
+        }
+      },
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-STRUCTURE-20261007-labor-mobility",
+      "themeKey": "labor-mobility",
+      "checkpoint": "d7",
+      "due": "2026-10-14",
+      "status": "quality-only",
+      "reasons": [],
+      "values": {},
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-STRUCTURE-20261007-labor-mobility",
+      "themeKey": "labor-mobility",
+      "checkpoint": "d28",
+      "due": "2026-11-04",
+      "status": "insufficient-data",
+      "reasons": [
+        "missing-or-low-sample",
+        "baseline-missing-or-low-sample"
+      ],
+      "values": {
+        "ga4.pageViews": {
+          "value": 7,
+          "status": "measured-low",
+          "scope": "Japan",
+          "windowDays": 28,
+          "periodStart": "2026-11-08",
+          "periodEnd": "2026-12-05",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 7,
+          "status": "measured-low",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "ga4.engagementRatePvWeighted": {
+          "value": null,
+          "status": "measured-low",
+          "scope": "Japan",
+          "windowDays": 28,
+          "periodStart": "2026-11-08",
+          "periodEnd": "2026-12-05",
+          "weeks": [
+            "2026-W49"
+          ]
+        }
+      },
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-STRUCTURE-20261007-labor-mobility",
+      "themeKey": "labor-mobility",
+      "checkpoint": "d56",
+      "due": "2026-12-02",
+      "status": "insufficient-data",
+      "reasons": [
+        "missing-or-low-sample",
+        "baseline-missing-or-low-sample"
+      ],
+      "values": {
+        "ga4.pageViews": {
+          "value": 36,
+          "status": "measured-low",
+          "scope": "Japan",
+          "windowDays": 56,
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
+          "weeks": [
+            "2026-W45",
+            "2026-W49"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 16,
+          "status": "measured-low",
+          "scope": "search-console",
+          "windowDays": 56,
+          "periodStart": "2026-10-09",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W45",
+            "2026-W49"
+          ]
+        },
+        "ga4.engagementRatePvWeighted": {
+          "value": null,
+          "status": "measured-low",
+          "scope": "Japan",
+          "windowDays": 56,
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
+          "weeks": [
+            "2026-W45",
+            "2026-W49"
           ]
         }
       },
@@ -5841,25 +5835,25 @@
       ],
       "values": {
         "ga4.pageViews": {
-          "value": 40,
+          "value": 45,
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 28,
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-11-08",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         },
         "gsc.impressions": {
-          "value": 50,
+          "value": 66,
           "status": "measured-low",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-10-30",
-          "periodEnd": "2026-11-26",
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         },
         "ga4.engagementRatePvWeighted": {
@@ -5867,10 +5861,10 @@
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 28,
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-11-08",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         }
       },
@@ -5884,32 +5878,31 @@
       "status": "insufficient-data",
       "reasons": [
         "missing-or-low-sample",
-        "window-includes-pre-publication",
         "baseline-missing-or-low-sample"
       ],
       "values": {
         "ga4.pageViews": {
-          "value": 60,
+          "value": 70,
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         },
         "gsc.impressions": {
-          "value": 117,
+          "value": 130,
           "status": "measured-low",
           "scope": "search-console",
           "windowDays": 56,
-          "periodStart": "2026-10-02",
-          "periodEnd": "2026-11-26",
+          "periodStart": "2026-10-09",
+          "periodEnd": "2026-12-03",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         },
         "ga4.engagementRatePvWeighted": {
@@ -5917,11 +5910,11 @@
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         }
       },
@@ -5949,25 +5942,25 @@
       ],
       "values": {
         "ga4.pageViews": {
-          "value": 54,
+          "value": 43,
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 28,
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-11-08",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         },
         "gsc.impressions": {
-          "value": 42,
+          "value": 41,
           "status": "measured-low",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-10-30",
-          "periodEnd": "2026-11-26",
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         },
         "ga4.engagementRatePvWeighted": {
@@ -5975,10 +5968,10 @@
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 28,
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-11-08",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         }
       },
@@ -5992,32 +5985,31 @@
       "status": "insufficient-data",
       "reasons": [
         "missing-or-low-sample",
-        "window-includes-pre-publication",
         "baseline-missing-or-low-sample"
       ],
       "values": {
         "ga4.pageViews": {
-          "value": 97,
+          "value": 98,
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         },
         "gsc.impressions": {
-          "value": 156,
+          "value": 152,
           "status": "measured-low",
           "scope": "search-console",
           "windowDays": 56,
-          "periodStart": "2026-10-02",
-          "periodEnd": "2026-11-26",
+          "periodStart": "2026-10-09",
+          "periodEnd": "2026-12-03",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         },
         "ga4.engagementRatePvWeighted": {
@@ -6025,11 +6017,11 @@
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         }
       },
@@ -6094,45 +6086,43 @@
       "themeKey": "population-dynamics",
       "checkpoint": "d56",
       "due": "2026-12-02",
-      "status": "insufficient-data",
-      "reasons": [
-        "window-includes-pre-publication"
-      ],
+      "status": "eligible",
+      "reasons": [],
       "values": {
         "ga4.pageViews": {
-          "value": 270,
+          "value": 274,
           "status": "measured",
           "scope": "Japan",
           "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         },
         "gsc.impressions": {
-          "value": 114,
+          "value": 48,
           "status": "measured-low",
           "scope": "search-console",
           "windowDays": 56,
-          "periodStart": "2026-10-02",
-          "periodEnd": "2026-11-26",
+          "periodStart": "2026-10-09",
+          "periodEnd": "2026-12-03",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         },
         "ga4.engagementRatePvWeighted": {
-          "value": 0.9559,
+          "value": 0.9599,
           "status": "measured",
           "scope": "Japan",
           "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         }
       },
@@ -6160,25 +6150,25 @@
       ],
       "values": {
         "ga4.pageViews": {
-          "value": 33,
+          "value": 27,
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 28,
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-11-08",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         },
         "gsc.impressions": {
-          "value": 113,
+          "value": 80,
           "status": "measured-low",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-10-30",
-          "periodEnd": "2026-11-26",
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         },
         "ga4.engagementRatePvWeighted": {
@@ -6186,10 +6176,10 @@
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 28,
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-11-08",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         }
       },
@@ -6203,32 +6193,31 @@
       "status": "insufficient-data",
       "reasons": [
         "missing-or-low-sample",
-        "window-includes-pre-publication",
         "baseline-missing-or-low-sample"
       ],
       "values": {
         "ga4.pageViews": {
-          "value": 75,
+          "value": 65,
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         },
         "gsc.impressions": {
-          "value": 182,
+          "value": 163,
           "status": "measured-low",
           "scope": "search-console",
           "windowDays": 56,
-          "periodStart": "2026-10-02",
-          "periodEnd": "2026-11-26",
+          "periodStart": "2026-10-09",
+          "periodEnd": "2026-12-03",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         },
         "ga4.engagementRatePvWeighted": {
@@ -6236,11 +6225,11 @@
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         }
       },
@@ -6267,25 +6256,25 @@
       ],
       "values": {
         "ga4.pageViews": {
-          "value": 62,
+          "value": 53,
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 28,
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-11-08",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         },
         "gsc.impressions": {
-          "value": 26,
+          "value": 7,
           "status": "measured-low",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-10-30",
-          "periodEnd": "2026-11-26",
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         },
         "ga4.engagementRatePvWeighted": {
@@ -6293,10 +6282,10 @@
           "status": "measured-low",
           "scope": "Japan",
           "windowDays": 28,
-          "periodStart": "2026-11-01",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-11-08",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W48"
+            "2026-W49"
           ]
         }
       },
@@ -6307,46 +6296,43 @@
       "themeKey": "consumer-prices",
       "checkpoint": "d56",
       "due": "2026-12-03",
-      "status": "insufficient-data",
-      "reasons": [
-        "missing-or-low-sample",
-        "window-includes-pre-publication"
-      ],
+      "status": "eligible",
+      "reasons": [],
       "values": {
         "ga4.pageViews": {
-          "value": 96,
-          "status": "measured-low",
+          "value": 104,
+          "status": "measured",
           "scope": "Japan",
           "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         },
         "gsc.impressions": {
-          "value": 114,
+          "value": 92,
           "status": "measured-low",
           "scope": "search-console",
           "windowDays": 56,
-          "periodStart": "2026-10-02",
-          "periodEnd": "2026-11-26",
+          "periodStart": "2026-10-09",
+          "periodEnd": "2026-12-03",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         },
         "ga4.engagementRatePvWeighted": {
-          "value": null,
-          "status": "measured-low",
+          "value": 0.9299,
+          "status": "measured",
           "scope": "Japan",
           "windowDays": 56,
-          "periodStart": "2026-10-04",
-          "periodEnd": "2026-11-28",
+          "periodStart": "2026-10-11",
+          "periodEnd": "2026-12-05",
           "weeks": [
-            "2026-W44",
-            "2026-W48"
+            "2026-W45",
+            "2026-W49"
           ]
         }
       },
@@ -6363,6 +6349,52 @@
       "verdict": "pending"
     },
     {
+      "experimentId": "THEME-COPY-20261112-manufacturing",
+      "themeKey": "manufacturing",
+      "checkpoint": "d28",
+      "due": "2026-12-10",
+      "status": "insufficient-data",
+      "reasons": [
+        "window-includes-pre-publication"
+      ],
+      "values": {
+        "gsc.clicks": {
+          "value": 48,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 2660,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.avgPosition": {
+          "value": 8.15,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        }
+      },
+      "verdict": "pending"
+    },
+    {
       "experimentId": "THEME-COPY-20261112-population-dynamics",
       "themeKey": "population-dynamics",
       "checkpoint": "d7",
@@ -6370,6 +6402,52 @@
       "status": "quality-only",
       "reasons": [],
       "values": {},
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-COPY-20261112-population-dynamics",
+      "themeKey": "population-dynamics",
+      "checkpoint": "d28",
+      "due": "2026-12-10",
+      "status": "insufficient-data",
+      "reasons": [
+        "window-includes-pre-publication"
+      ],
+      "values": {
+        "gsc.clicks": {
+          "value": 29,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 2076,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.avgPosition": {
+          "value": 14.97,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        }
+      },
       "verdict": "pending"
     },
     {
@@ -6383,6 +6461,52 @@
       "verdict": "pending"
     },
     {
+      "experimentId": "THEME-COPY-20261112-aging-society",
+      "themeKey": "aging-society",
+      "checkpoint": "d28",
+      "due": "2026-12-10",
+      "status": "insufficient-data",
+      "reasons": [
+        "window-includes-pre-publication"
+      ],
+      "values": {
+        "gsc.clicks": {
+          "value": 34,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 2246,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.avgPosition": {
+          "value": 7.75,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        }
+      },
+      "verdict": "pending"
+    },
+    {
       "experimentId": "THEME-COPY-20261112-agriculture-production",
       "themeKey": "agriculture-production",
       "checkpoint": "d7",
@@ -6390,6 +6514,52 @@
       "status": "quality-only",
       "reasons": [],
       "values": {},
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-COPY-20261112-agriculture-production",
+      "themeKey": "agriculture-production",
+      "checkpoint": "d28",
+      "due": "2026-12-10",
+      "status": "insufficient-data",
+      "reasons": [
+        "window-includes-pre-publication"
+      ],
+      "values": {
+        "gsc.clicks": {
+          "value": 20,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 1247,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.avgPosition": {
+          "value": 9.64,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        }
+      },
       "verdict": "pending"
     },
     {
@@ -6403,6 +6573,52 @@
       "verdict": "pending"
     },
     {
+      "experimentId": "THEME-COPY-20261112-consumer-prices",
+      "themeKey": "consumer-prices",
+      "checkpoint": "d28",
+      "due": "2026-12-10",
+      "status": "insufficient-data",
+      "reasons": [
+        "window-includes-pre-publication"
+      ],
+      "values": {
+        "gsc.clicks": {
+          "value": 17,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 1516,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.avgPosition": {
+          "value": 9.39,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        }
+      },
+      "verdict": "pending"
+    },
+    {
       "experimentId": "THEME-COPY-20261112-foreign-residents",
       "themeKey": "foreign-residents",
       "checkpoint": "d7",
@@ -6410,6 +6626,52 @@
       "status": "quality-only",
       "reasons": [],
       "values": {},
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-COPY-20261112-foreign-residents",
+      "themeKey": "foreign-residents",
+      "checkpoint": "d28",
+      "due": "2026-12-10",
+      "status": "insufficient-data",
+      "reasons": [
+        "window-includes-pre-publication"
+      ],
+      "values": {
+        "gsc.clicks": {
+          "value": 1,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 778,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.avgPosition": {
+          "value": 13.34,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        }
+      },
       "verdict": "pending"
     },
     {
@@ -6423,6 +6685,52 @@
       "verdict": "pending"
     },
     {
+      "experimentId": "THEME-COPY-20261112-local-economy",
+      "themeKey": "local-economy",
+      "checkpoint": "d28",
+      "due": "2026-12-10",
+      "status": "insufficient-data",
+      "reasons": [
+        "window-includes-pre-publication"
+      ],
+      "values": {
+        "gsc.clicks": {
+          "value": 14,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 1424,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.avgPosition": {
+          "value": 8.85,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        }
+      },
+      "verdict": "pending"
+    },
+    {
       "experimentId": "THEME-COPY-20261112-climate",
       "themeKey": "climate",
       "checkpoint": "d7",
@@ -6430,6 +6738,52 @@
       "status": "quality-only",
       "reasons": [],
       "values": {},
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-COPY-20261112-climate",
+      "themeKey": "climate",
+      "checkpoint": "d28",
+      "due": "2026-12-10",
+      "status": "insufficient-data",
+      "reasons": [
+        "window-includes-pre-publication"
+      ],
+      "values": {
+        "gsc.clicks": {
+          "value": 20,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 1708,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.avgPosition": {
+          "value": 13.1,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        }
+      },
       "verdict": "pending"
     },
     {
@@ -6443,6 +6797,52 @@
       "verdict": "pending"
     },
     {
+      "experimentId": "THEME-COPY-20261112-natural-environment",
+      "themeKey": "natural-environment",
+      "checkpoint": "d28",
+      "due": "2026-12-10",
+      "status": "insufficient-data",
+      "reasons": [
+        "window-includes-pre-publication"
+      ],
+      "values": {
+        "gsc.clicks": {
+          "value": 17,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 1203,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.avgPosition": {
+          "value": 7.15,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        }
+      },
+      "verdict": "pending"
+    },
+    {
       "experimentId": "THEME-COPY-20261112-tourism",
       "themeKey": "tourism",
       "checkpoint": "d7",
@@ -6450,6 +6850,52 @@
       "status": "quality-only",
       "reasons": [],
       "values": {},
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-COPY-20261112-tourism",
+      "themeKey": "tourism",
+      "checkpoint": "d28",
+      "due": "2026-12-10",
+      "status": "insufficient-data",
+      "reasons": [
+        "window-includes-pre-publication"
+      ],
+      "values": {
+        "gsc.clicks": {
+          "value": 31,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 1193,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.avgPosition": {
+          "value": 9.48,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        }
+      },
       "verdict": "pending"
     },
     {
@@ -6463,6 +6909,52 @@
       "verdict": "pending"
     },
     {
+      "experimentId": "THEME-COPY-20261112-local-finance",
+      "themeKey": "local-finance",
+      "checkpoint": "d28",
+      "due": "2026-12-10",
+      "status": "insufficient-data",
+      "reasons": [
+        "window-includes-pre-publication"
+      ],
+      "values": {
+        "gsc.clicks": {
+          "value": 12,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 776,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.avgPosition": {
+          "value": 9.78,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        }
+      },
+      "verdict": "pending"
+    },
+    {
       "experimentId": "THEME-COPY-20261112-labor-wages",
       "themeKey": "labor-wages",
       "checkpoint": "d7",
@@ -6470,6 +6962,52 @@
       "status": "quality-only",
       "reasons": [],
       "values": {},
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-COPY-20261112-labor-wages",
+      "themeKey": "labor-wages",
+      "checkpoint": "d28",
+      "due": "2026-12-10",
+      "status": "insufficient-data",
+      "reasons": [
+        "window-includes-pre-publication"
+      ],
+      "values": {
+        "gsc.clicks": {
+          "value": 20,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 1898,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.avgPosition": {
+          "value": 18.71,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        }
+      },
       "verdict": "pending"
     },
     {
@@ -6481,10 +7019,56 @@
       "reasons": [],
       "values": {},
       "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-COPY-20261112-landslide-exposure",
+      "themeKey": "landslide-exposure",
+      "checkpoint": "d28",
+      "due": "2026-12-10",
+      "status": "insufficient-data",
+      "reasons": [
+        "window-includes-pre-publication"
+      ],
+      "values": {
+        "gsc.clicks": {
+          "value": 16,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 914,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        },
+        "gsc.avgPosition": {
+          "value": 10.68,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-06",
+          "periodEnd": "2026-12-03",
+          "weeks": [
+            "2026-W49"
+          ]
+        }
+      },
+      "verdict": "pending"
     }
   ],
   "alertBody": "# テーマ継続確認\n\n結果: `data/themes/ci-followup.json`。HTML・応答・cf-ray・スクリーンショットは実行runのtheme-followup-evidence artifactを参照。\n再現: `node --import tsx .claude/scripts/themes/audit-theme-runtime.ts` と `npm run theme:portfolio:audit`。\n",
-  "reviewInputSha256": "b49c34c35d7d877654145ee4454c4c7ddfd4aa25dfaad48b8ae2c705554b1765",
+  "reviewInputSha256": "3c715354116cecffc89b5121e9a7b5a2feb32844ea83c7286108e1321abb69fa",
   "reviewRequired": true,
-  "runUrl": "https://github.com/uruhayato373/stats47/actions/runs/47619855883"
+  "runUrl": "https://github.com/uruhayato373/stats47/actions/runs/48950044659"
 }

@@ -2728,6 +2728,41 @@
           }
         ]
       }
+    },
+    {
+      "datasetId": "bunka-cultural-property-counts-by-prefecture",
+      "fetch": {
+        "type": "http-file",
+        "urls": [
+          "https://www.bunka.go.jp/seisaku/bunkazai/shokai/excel/94472101_01.xlsx",
+          "https://www.bunka.go.jp/seisaku/bunkazai/shokai/excel/94472101_02.xlsx",
+          "https://www.bunka.go.jp/seisaku/bunkazai/shokai/excel/94472101_03.xlsx",
+          "https://www.bunka.go.jp/seisaku/bunkazai/shokai/excel/94472101_04.xlsx",
+          "https://www.bunka.go.jp/seisaku/bunkazai/shokai/excel/94472101_05.xlsx"
+        ]
+      },
+      "version": "latest-published-at"
+    },
+    {
+      "datasetId": "env-onsen-usage-by-prefecture",
+      "fetch": {
+        "type": "http-file",
+        "urls": [
+          "https://www.env.go.jp/nature/onsen/pdf/6-7_p_1.pdf",
+          "https://www.env.go.jp/nature/onsen/pdf/6-7_p_2.pdf"
+        ]
+      },
+      "version": "latest-published-at"
+    },
+    {
+      "datasetId": "bunka-shukyo-nenkan-by-prefecture",
+      "fetch": {
+        "type": "http-file",
+        "urls": [
+          "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r07nenkan.pdf"
+        ]
+      },
+      "version": "latest-published-at"
     }
   ]
 }

@@ -347,6 +347,7 @@ import { chocolateConsumptionExpenditure } from "../../../data/metrics/chocolate
 import { chocolateSnackConsumptionExpenditure } from "../../../data/metrics/chocolate-snack-consumption-expenditure";
 import { chuhaiConsumptionExpenditure } from "../../../data/metrics/chuhai-consumption-expenditure";
 import { chuhaiConsumptionQuantity } from "../../../data/metrics/chuhai-consumption-quantity";
+import { churchCount } from "../../../data/metrics/church-count";
 import { cityGasConsumptionExpenditure } from "../../../data/metrics/city-gas-consumption-expenditure";
 import { cityGasMeterCount } from "../../../data/metrics/city-gas-meter-count";
 import { cityGasSalesVolume } from "../../../data/metrics/city-gas-sales-volume";
@@ -1211,6 +1212,7 @@ import { highSchoolStudents } from "../../../data/metrics/high-school-students";
 import { highSchoolTeacherAnnualIncome } from "../../../data/metrics/high-school-teacher-annual-income";
 import { highSchoolTutoringConsumptionExpenditure } from "../../../data/metrics/high-school-tutoring-consumption-expenditure";
 import { hireTaxiOperators } from "../../../data/metrics/hire-taxi-operators";
+import { historicSiteScenicNaturalMonumentCount } from "../../../data/metrics/historic-site-scenic-natural-monument-count";
 import { historyMuseumCount } from "../../../data/metrics/history-museum-count";
 import { hobbyActivityByCouple } from "../../../data/metrics/hobby-activity-by-couple";
 import { hobbyActivitySingleperson } from "../../../data/metrics/hobby-activity-singleperson";
@@ -1319,6 +1321,7 @@ import { housingSiteValuePer33m2 } from "../../../data/metrics/housing-site-valu
 import { husbandChildcareRate } from "../../../data/metrics/husband-childcare-rate";
 import { hydroelectricPowerPlantCount } from "../../../data/metrics/hydroelectric-power-plant-count";
 import { icecreamConsumptionExpenditure } from "../../../data/metrics/icecream-consumption-expenditure";
+import { importantCulturalPropertyCount } from "../../../data/metrics/important-cultural-property-count";
 import { inPrefUniversityEntranceRatioByHighschoolOrigin } from "../../../data/metrics/in-pref-university-entrance-ratio-by-highschool-origin";
 import { inPrefectureEmployedPeopleRatio } from "../../../data/metrics/in-prefecture-employed-people-ratio";
 import { inboundTravelConsumptionByDestination } from "../../../data/metrics/inbound-travel-consumption-by-destination";
@@ -1771,6 +1774,7 @@ import { nationalPensionPartialExemptionRate } from "../../../data/metrics/natio
 import { nationalPensionPaymentRate } from "../../../data/metrics/national-pension-payment-rate";
 import { nationalQuasiNationalParkVisits } from "../../../data/metrics/national-quasi-national-park-visits";
 import { nationalTaxCollected } from "../../../data/metrics/national-tax-collected";
+import { nationalTreasureCount } from "../../../data/metrics/national-treasure-count";
 import { nationalTreasuryDisbursementPrefecture } from "../../../data/metrics/national-treasury-disbursement-prefecture";
 import { nationalTreasuryDisbursementRatioPrefFinance } from "../../../data/metrics/national-treasury-disbursement-ratio-pref-finance";
 import { nationalTreasuryDisbursementsMunicipal } from "../../../data/metrics/national-treasury-disbursements-municipal";
@@ -1937,6 +1941,10 @@ import { oldPopulationIndex } from "../../../data/metrics/old-population-index";
 import { onigiriConsumptionExpenditure } from "../../../data/metrics/onigiri-consumption-expenditure";
 import { onionConsumptionExpenditure } from "../../../data/metrics/onion-consumption-expenditure";
 import { onionConsumptionQuantity } from "../../../data/metrics/onion-consumption-quantity";
+import { onsenAnnualOvernightGuestCount } from "../../../data/metrics/onsen-annual-overnight-guest-count";
+import { onsenFlowRate } from "../../../data/metrics/onsen-flow-rate";
+import { onsenSourceCount } from "../../../data/metrics/onsen-source-count";
+import { onsenSpringAreaCount } from "../../../data/metrics/onsen-spring-area-count";
 import { opendataAdoptionRateMunicipalities } from "../../../data/metrics/opendata-adoption-rate-municipalities";
 import { orangeConsumptionExpenditure } from "../../../data/metrics/orange-consumption-expenditure";
 import { orangeConsumptionQuantity } from "../../../data/metrics/orange-consumption-quantity";
@@ -2558,6 +2566,7 @@ import { regionalTransportCo2EmissionsEstimate } from "../../../data/metrics/reg
 import { regionalWasteCo2EmissionsEstimate } from "../../../data/metrics/regional-waste-co2-emissions-estimate";
 import { registeredForeignerPopulation } from "../../../data/metrics/registered-foreigner-population";
 import { registeredMuseumVisitors } from "../../../data/metrics/registered-museum-visitors";
+import { registeredTangibleCulturalPropertyBuildingCount } from "../../../data/metrics/registered-tangible-cultural-property-building-count";
 import { regularCashSalaryFemalePre2019 } from "../../../data/metrics/regular-cash-salary-female-pre2019";
 import { regularCashSalaryFemale } from "../../../data/metrics/regular-cash-salary-female";
 import { regularCashSalaryMalePre2019 } from "../../../data/metrics/regular-cash-salary-male-pre2019";
@@ -2769,6 +2778,7 @@ import { shochuConsumptionQuantity } from "../../../data/metrics/shochu-consumpt
 import { shopCombinedDwellings } from "../../../data/metrics/shop-combined-dwellings";
 import { shrimpConsumptionExpenditure } from "../../../data/metrics/shrimp-consumption-expenditure";
 import { shrimpConsumptionQuantity } from "../../../data/metrics/shrimp-consumption-quantity";
+import { shrineCount } from "../../../data/metrics/shrine-count";
 import { shumaiConsumptionExpenditure } from "../../../data/metrics/shumai-consumption-expenditure";
 import { sideJobRate } from "../../../data/metrics/side-job-rate";
 import { simpleLifeInsuranceContractAmountPerContract } from "../../../data/metrics/simple-life-insurance-contract-amount-per-contract";
@@ -2977,6 +2987,7 @@ import { telephoneSubscriptionCount } from "../../../data/metrics/telephone-subs
 import { televisionConsumptionExpenditure } from "../../../data/metrics/television-consumption-expenditure";
 import { televisionConsumptionQuantity } from "../../../data/metrics/television-consumption-quantity";
 import { teleworkRate } from "../../../data/metrics/telework-rate";
+import { templeCount } from "../../../data/metrics/temple-count";
 import { temporaryOccupantDwellings } from "../../../data/metrics/temporary-occupant-dwellings";
 import { tempuraFryConsumptionExpenditure } from "../../../data/metrics/tempura-fry-consumption-expenditure";
 import { tennisCourtPublic } from "../../../data/metrics/tennis-court-public";
@@ -3084,6 +3095,7 @@ import { towelConsumptionExpenditure } from "../../../data/metrics/towel-consump
 import { toysGroupConsumptionExpenditure } from "../../../data/metrics/toys-group-consumption-expenditure";
 import { trademarkApplicationCount } from "../../../data/metrics/trademark-application-count";
 import { trademarkRegistrationCount } from "../../../data/metrics/trademark-registration-count";
+import { traditionalBuildingPreservationDistrictCount } from "../../../data/metrics/traditional-building-preservation-district-count";
 import { trafficAccidentCasualtiesElderly65plus } from "../../../data/metrics/traffic-accident-casualties-elderly-65plus";
 import { trafficAccidentCasualtiesPer100Accidents } from "../../../data/metrics/traffic-accident-casualties-per-100-accidents";
 import { trafficAccidentCasualtiesPerPopulation } from "../../../data/metrics/traffic-accident-casualties-per-population";
@@ -3705,6 +3717,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "chocolate-snack-consumption-expenditure": chocolateSnackConsumptionExpenditure,
   "chuhai-consumption-expenditure": chuhaiConsumptionExpenditure,
   "chuhai-consumption-quantity": chuhaiConsumptionQuantity,
+  "church-count": churchCount,
   "city-gas-consumption-expenditure": cityGasConsumptionExpenditure,
   "city-gas-meter-count": cityGasMeterCount,
   "city-gas-sales-volume": cityGasSalesVolume,
@@ -4569,6 +4582,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "high-school-teacher-annual-income": highSchoolTeacherAnnualIncome,
   "high-school-tutoring-consumption-expenditure": highSchoolTutoringConsumptionExpenditure,
   "hire-taxi-operators": hireTaxiOperators,
+  "historic-site-scenic-natural-monument-count": historicSiteScenicNaturalMonumentCount,
   "history-museum-count": historyMuseumCount,
   "hobby-activity-by-couple": hobbyActivityByCouple,
   "hobby-activity-singleperson": hobbyActivitySingleperson,
@@ -4677,6 +4691,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "husband-childcare-rate": husbandChildcareRate,
   "hydroelectric-power-plant-count": hydroelectricPowerPlantCount,
   "icecream-consumption-expenditure": icecreamConsumptionExpenditure,
+  "important-cultural-property-count": importantCulturalPropertyCount,
   "in-pref-university-entrance-ratio-by-highschool-origin": inPrefUniversityEntranceRatioByHighschoolOrigin,
   "in-prefecture-employed-people-ratio": inPrefectureEmployedPeopleRatio,
   "inbound-travel-consumption-by-destination": inboundTravelConsumptionByDestination,
@@ -5129,6 +5144,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "national-pension-payment-rate": nationalPensionPaymentRate,
   "national-quasi-national-park-visits": nationalQuasiNationalParkVisits,
   "national-tax-collected": nationalTaxCollected,
+  "national-treasure-count": nationalTreasureCount,
   "national-treasury-disbursement-prefecture": nationalTreasuryDisbursementPrefecture,
   "national-treasury-disbursement-ratio-pref-finance": nationalTreasuryDisbursementRatioPrefFinance,
   "national-treasury-disbursements-municipal": nationalTreasuryDisbursementsMunicipal,
@@ -5295,6 +5311,10 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "onigiri-consumption-expenditure": onigiriConsumptionExpenditure,
   "onion-consumption-expenditure": onionConsumptionExpenditure,
   "onion-consumption-quantity": onionConsumptionQuantity,
+  "onsen-annual-overnight-guest-count": onsenAnnualOvernightGuestCount,
+  "onsen-flow-rate": onsenFlowRate,
+  "onsen-source-count": onsenSourceCount,
+  "onsen-spring-area-count": onsenSpringAreaCount,
   "opendata-adoption-rate-municipalities": opendataAdoptionRateMunicipalities,
   "orange-consumption-expenditure": orangeConsumptionExpenditure,
   "orange-consumption-quantity": orangeConsumptionQuantity,
@@ -5916,6 +5936,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "regional-waste-co2-emissions-estimate": regionalWasteCo2EmissionsEstimate,
   "registered-foreigner-population": registeredForeignerPopulation,
   "registered-museum-visitors": registeredMuseumVisitors,
+  "registered-tangible-cultural-property-building-count": registeredTangibleCulturalPropertyBuildingCount,
   "regular-cash-salary-female-pre2019": regularCashSalaryFemalePre2019,
   "regular-cash-salary-female": regularCashSalaryFemale,
   "regular-cash-salary-male-pre2019": regularCashSalaryMalePre2019,
@@ -6127,6 +6148,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "shop-combined-dwellings": shopCombinedDwellings,
   "shrimp-consumption-expenditure": shrimpConsumptionExpenditure,
   "shrimp-consumption-quantity": shrimpConsumptionQuantity,
+  "shrine-count": shrineCount,
   "shumai-consumption-expenditure": shumaiConsumptionExpenditure,
   "side-job-rate": sideJobRate,
   "simple-life-insurance-contract-amount-per-contract": simpleLifeInsuranceContractAmountPerContract,
@@ -6335,6 +6357,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "television-consumption-expenditure": televisionConsumptionExpenditure,
   "television-consumption-quantity": televisionConsumptionQuantity,
   "telework-rate": teleworkRate,
+  "temple-count": templeCount,
   "temporary-occupant-dwellings": temporaryOccupantDwellings,
   "tempura-fry-consumption-expenditure": tempuraFryConsumptionExpenditure,
   "tennis-court-public": tennisCourtPublic,
@@ -6442,6 +6465,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "toys-group-consumption-expenditure": toysGroupConsumptionExpenditure,
   "trademark-application-count": trademarkApplicationCount,
   "trademark-registration-count": trademarkRegistrationCount,
+  "traditional-building-preservation-district-count": traditionalBuildingPreservationDistrictCount,
   "traffic-accident-casualties-elderly-65plus": trafficAccidentCasualtiesElderly65plus,
   "traffic-accident-casualties-per-100-accidents": trafficAccidentCasualtiesPer100Accidents,
   "traffic-accident-casualties-per-population": trafficAccidentCasualtiesPerPopulation,

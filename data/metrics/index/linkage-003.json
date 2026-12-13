@@ -4056,6 +4056,30 @@
       "themes": []
     },
     {
+      "metricKey": "church-count",
+      "pageId": "ranking:church-count",
+      "title": "教会数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r07nenkan.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "2c23d7755821fd5c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:church-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "city-gas-consumption-expenditure",
       "pageId": "ranking:city-gas-consumption-expenditure",
       "title": "都市ガス消費支出額",
@@ -7603,7 +7627,7 @@
     },
     {
       "metricKey": "commercial-district-area",
-      "pageId": null,
+      "pageId": "ranking:commercial-district-area",
       "title": "商業地域面積",
       "sources": [
         {
@@ -10201,54 +10225,6 @@
         },
         {
           "pageId": "ranking:commuters-from-other-municipalities",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "commuters-to-other-municipalities",
-      "pageId": null,
-      "title": "他市区町村への通勤者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020206",
-          "filters": {
-            "cdCat01": "F2705"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020206",
-          "cdCat01": "F2705"
-        },
-        "derived": false,
-        "configHash": "fc3eac8bb28edec8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:commuters-to-other-municipalities",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:regional-transport",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "product:data-p-02",
-          "kind": "product-analysis"
-        },
-        {
-          "pageId": "ranking:commuters-to-other-municipalities",
           "kind": "ranking"
         }
       ],

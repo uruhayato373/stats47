@@ -2,6 +2,1451 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "residential-district-area",
+      "pageId": null,
+      "title": "住居地域面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H810402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000020208",
+          "cdCat01": "H810402"
+        },
+        "derived": false,
+        "configHash": "51c21d0864d4f0cb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:residential-district-area",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:residential-district-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "residential-floor-area-starts",
+      "pageId": null,
+      "title": "着工居住用建築物床面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H2500"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000020208",
+          "cdCat01": "H2500"
+        },
+        "derived": false,
+        "configHash": "69416fe4d6bee05f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:residential-floor-area-starts",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:residential-floor-area-starts",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "residential-land-price-change-rate",
+      "pageId": "ranking:residential-land-price-change-rate",
+      "title": "住宅地地価変動率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C5501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C5501"
+        },
+        "derived": false,
+        "configHash": "b5eeba8e8ceb3e89"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area:01000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:02000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:03000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:04000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:05000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:06000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:07000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:08000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:09000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:10000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:11000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:12000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:13000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:14000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:15000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:16000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:17000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:18000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:19000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:20000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:21000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:22000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:23000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:24000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:25000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:26000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:27000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:28000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:29000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:30000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:31000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:32000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:33000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:34000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:35000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:36000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:37000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:38000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:39000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:40000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:41000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:42000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:43000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:44000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:45000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:46000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:47000",
+          "kind": "area"
+        },
+        {
+          "pageId": "ranking:residential-land-price-change-rate",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:land-property-market",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "land-property-market"
+      ]
+    },
+    {
+      "metricKey": "residential-land-transaction-median-price",
+      "pageId": "ranking:residential-land-transaction-median-price",
+      "title": "住宅地の取引単価中央値（100〜300㎡未満）",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.reinfolib.mlit.go.jp/realEstatePrices/"
+        },
+        "fetcherKey": "manual",
+        "configHash": "95afe0d9cd3063d0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:residential-land-transaction-median-price",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:land-property-market",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "land-property-market"
+      ]
+    },
+    {
+      "metricKey": "residential-land-transaction-sample-count",
+      "pageId": "ranking:residential-land-transaction-sample-count",
+      "title": "住宅地の取引価格標本数（100〜300㎡未満）",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.reinfolib.mlit.go.jp/realEstatePrices/"
+        },
+        "fetcherKey": "manual",
+        "configHash": "95afe0d9cd3063d0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:residential-land-transaction-sample-count",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:land-property-market",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "land-property-market"
+      ]
+    },
+    {
+      "metricKey": "residential-official-land-median-price",
+      "pageId": "ranking:residential-official-land-median-price",
+      "title": "住宅地の公示価格中央値（100〜300㎡未満）",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://nlftp.mlit.go.jp/ksj/old/data/L01/L01-2025P/L01-2025P-48-01.0a.zip"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4fef83475ebb7746"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:residential-official-land-median-price",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:land-property-market",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "land-property-market"
+      ]
+    },
+    {
+      "metricKey": "residential-official-land-point-count",
+      "pageId": "ranking:residential-official-land-point-count",
+      "title": "住宅地の公示標準地数（100〜300㎡未満）",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://nlftp.mlit.go.jp/ksj/old/data/L01/L01-2025P/L01-2025P-48-01.0a.zip"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4fef83475ebb7746"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:land-property-market",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:residential-official-land-point-count",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:land-property-market",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "land-property-market"
+      ]
+    },
+    {
+      "metricKey": "residential-telephone-subscription-count-per-1000",
+      "pageId": "ranking:residential-telephone-subscription-count-per-1000",
+      "title": "住宅用電話加入数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010208",
+          "filters": {
+            "cdCat01": "#H06306"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010208",
+          "cdCat01": "#H06306"
+        },
+        "derived": false,
+        "configHash": "dd5ac75ea0a1ccad"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:residential-telephone-subscription-count-per-1000",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "restaurant-count",
+      "pageId": "ranking:restaurant-count",
+      "title": "飲食店数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H6131"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H6131"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H6131"
+        },
+        "derived": false,
+        "configHash": "452d8970ac13fdfb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:restaurant-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:retail-commerce",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:restaurant-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "restaurant-count-per-1000",
       "pageId": "ranking:restaurant-count-per-1000",
       "title": "飲食店数",
@@ -313,7 +1758,7 @@
     },
     {
       "metricKey": "retail-annual-sales",
-      "pageId": null,
+      "pageId": "ranking:retail-annual-sales",
       "title": "年間商品販売額",
       "sources": [
         {
@@ -8766,1190 +10211,6 @@
         }
       ],
       "themes": []
-    },
-    {
-      "metricKey": "sausage-consumption-quantity",
-      "pageId": "ranking:sausage-consumption-quantity",
-      "title": "ソーセージ消費量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "010320020",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "010320020",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "237613e5d4da2112"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:sausage-consumption-quantity-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:sausage-consumption-quantity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "savings-deposit-balance",
-      "pageId": "ranking:savings-deposit-balance",
-      "title": "預貯金（通貨性＋定期性）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L430102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L430102"
-        },
-        "derived": false,
-        "configHash": "92769fdc3fb51617"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:savings-deposit-balance",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "savory-bread-consumption-expenditure",
-      "pageId": "ranking:savory-bread-consumption-expenditure",
-      "title": "調理パン消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010910040",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010910040",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "fc8da9ed9ea7837a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:savory-bread-consumption-expenditure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:savory-bread-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "sawmill-count",
-      "pageId": "ranking:sawmill-count",
-      "title": "製材工場数",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040431170"
-        },
-        "fetcherKey": "manual",
-        "configHash": "f63bd0e4696af9e7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:sawmill-count-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:sawmill-count",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:forestry-timber",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "forestry-timber"
-      ]
-    },
-    {
-      "metricKey": "sawnwood-shipment-volume",
-      "pageId": "ranking:sawnwood-shipment-volume",
-      "title": "製材品出荷量",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040431178"
-        },
-        "fetcherKey": "manual",
-        "configHash": "0123412c5e83d31f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:sawnwood-shipment-volume",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:forestry-timber",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "forestry-timber"
-      ]
-    },
-    {
-      "metricKey": "scallop-consumption-expenditure",
-      "pageId": "ranking:scallop-consumption-expenditure",
-      "title": "ほたて貝消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010212040",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010212040",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "465ae5fc63fd247f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:aomori-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:fresh-seafood-east-west-boundary",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:hokkaido-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:iwate-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:miyagi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:miyazaki-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:nara-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:okayama-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:scallop-expenditure-ranking",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:tochigi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:yamagata-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:yamanashi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:scallop-consumption-expenditure",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:household-food-spending",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "household-food-spending"
-      ]
-    },
-    {
-      "metricKey": "scallop-consumption-quantity",
-      "pageId": "ranking:scallop-consumption-quantity",
-      "title": "ほたて貝消費量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023606",
-          "filters": {
-            "cdCat01": "010212040",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023606",
-          "cdCat01": "010212040",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "8c6284dd9383d3ca"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:aomori-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:hokkaido-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:iwate-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:miyagi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:nara-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:okayama-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:tochigi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:yamagata-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:yamanashi-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:scallop-consumption-quantity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "scarf-consumption-expenditure",
-      "pageId": "ranking:scarf-consumption-expenditure",
-      "title": "マフラー・スカーフ消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "050600030",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "050600030",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "dec4deb6cc069311"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:scarf-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "scheduled-salary-male",
-      "pageId": "ranking:scheduled-salary-male",
-      "title": "所定内給与額（男）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F620217"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F620217"
-        },
-        "derived": false,
-        "configHash": "0aab5aa583fa4686"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:labor-wages",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:truck-driver-2024-crisis",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:wage-vs-living-cost",
-          "kind": "blog"
-        },
-        {
-          "pageId": "product:data-p-02",
-          "kind": "product"
-        },
-        {
-          "pageId": "ranking:scheduled-salary-male",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:labor-wages",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "labor-wages"
-      ]
     }
   ]
 }

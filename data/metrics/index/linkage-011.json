@@ -2,6 +2,51 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "green-pepper-consumption-expenditure",
+      "pageId": "ranking:green-pepper-consumption-expenditure",
+      "title": "ピーマン消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010513060",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010513060",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "a86c48086f83a813"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:saitama-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shiga-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:green-pepper-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "green-pepper-consumption-quantity",
       "pageId": "ranking:green-pepper-consumption-quantity",
       "title": "ピーマン消費量",
@@ -9392,38 +9437,6 @@
       "themes": [
         "population-dynamics"
       ]
-    },
-    {
-      "metricKey": "high-school-new-graduates-employment-rate",
-      "pageId": "ranking:high-school-new-graduates-employment-rate",
-      "title": "高等学校新規卒業者の就職率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010206",
-          "filters": {
-            "cdCat01": "#F03301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010206",
-          "cdCat01": "#F03301"
-        },
-        "derived": false,
-        "configHash": "ab2c15c640ce6fd1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:high-school-new-graduates-employment-rate",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

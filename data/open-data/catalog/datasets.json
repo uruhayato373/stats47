@@ -6599,6 +6599,200 @@
         ],
         "notes": "2026-11-24 に xlsx (SHA-256 354cc84ed26267de1067c06318e4e24f91786408c70f2bfe05bd6a03646b4890、38,202 bytes) を取得して開いた。カロリーベースの 2008〜2021 年度の 47 県 658 値は、公開中の指標 food-self-sufficiency-rate-calorie (社会・人口統計体系 I3301) の R2 の値とすべて一致 (差 0 件)。2022〜2024 年度は 47 県すべてに値がある。生産額ベースのシートにだけ「令和2・3・4年度の数値は算出に不備があったため修正 (令和7年10月)」の注記があり、カロリーベースのシートには注記が無い。同じページの PDF は令和6年度 (概算値)・令和5年度 (確定値) の公表資料。"
       }
+    },
+    {
+      "id": "bunka-cultural-property-counts-by-prefecture",
+      "sourceId": "bunka-cultural-property-counts",
+      "name": "国宝・重要文化財等都道府県別指定件数一覧 (国指定・選定・登録)",
+      "description": "文化庁が公開する都道府県別の件数表 5 本の Excel。1) 国宝・重要文化財 (美術工芸品の種別・建造物の件数と棟数) 2) 重要文化的景観・重要伝統的建造物群保存地区 3) 重要無形文化財の保持者・重要有形/無形民俗文化財・選定保存技術 4) 特別史跡名勝天然記念物・史跡名勝天然記念物 5) 登録有形文化財 (建造物・美術工芸品)・登録無形文化財・登録民俗文化財・登録記念物。いずれも北海道から沖縄まで 47 都道府県の行がある。",
+      "landingPageUrl": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/shitei.html",
+      "downloadUrl": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/excel/94472101_01.xlsx",
+      "accessMethods": [
+        "file-download"
+      ],
+      "formats": [
+        "xlsx"
+      ],
+      "geographicLevels": [
+        "prefecture"
+      ],
+      "hasGeometry": false,
+      "coverage": "all-japan",
+      "timeCoverage": "2026-12-01 現在の 1 時点のみ (過去版の公開 URL は見つからない。時系列は未確認)",
+      "updateFrequency": "irregular",
+      "latestPublishedAt": "2026-12-01",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) 準拠 (文部科学省ウェブサイト利用規約。bunka.go.jp を含む)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.mext.go.jp/b_menu/1351168.htm"
+      },
+      "stats47Uses": [
+        "ranking",
+        "theme",
+        "area"
+      ],
+      "suggestedCategories": [
+        "educationsports"
+      ],
+      "existingMetricKeys": [
+        "national-treasure-count",
+        "important-cultural-property-count",
+        "registered-tangible-cultural-property-building-count",
+        "traditional-building-preservation-district-count",
+        "historic-site-scenic-natural-monument-count"
+      ],
+      "existingGisDataIds": [],
+      "candidateMetricConcepts": [
+        "国宝の件数 (美術工芸品＋建造物)",
+        "重要文化財の件数 (美術工芸品＋建造物)",
+        "史跡名勝天然記念物の件数 (県別計)",
+        "重要伝統的建造物群保存地区の数",
+        "重要文化的景観の件数",
+        "登録有形文化財 (建造物) の件数",
+        "登録記念物の件数"
+      ],
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-12",
+        "verifiedFromUrls": [
+          "https://www.bunka.go.jp/seisaku/bunkazai/shokai/shitei.html",
+          "https://www.bunka.go.jp/seisaku/bunkazai/shokai/excel/94472101_01.xlsx",
+          "https://www.bunka.go.jp/seisaku/bunkazai/shokai/excel/94472101_02.xlsx",
+          "https://www.bunka.go.jp/seisaku/bunkazai/shokai/excel/94472101_03.xlsx",
+          "https://www.bunka.go.jp/seisaku/bunkazai/shokai/excel/94472101_04.xlsx",
+          "https://www.bunka.go.jp/seisaku/bunkazai/shokai/excel/94472101_05.xlsx",
+          "https://www.mext.go.jp/b_menu/1351168.htm"
+        ],
+        "notes": "2026-12-12 に 5 本すべて取得して開いた (SHA-256 先頭 16 桁 01=d9b38313f124461f 02=59d4681c39d8e2dc 03=08ee214d701881cb 04=a0c181c63630a701 05=895de2c3a3605ed5。01 は 22,360 bytes、Last-Modified 2026-12-01)。どの表も 47 都道府県の行がそろう。表の日付は 2026-12-01 現在 (ページ見出しは令和8年12月1日現在)。国宝の県計の合計は 1,151 で公表合計 1,150 より 1 多く、重要文化財の県計 13,550＋補遺 16 は公表合計 13,564 より 2 多い。表の注にある、複数県にまたがる建造物 (琵琶湖疏水・旧筑後川橋梁) を両県に計上する扱いと一致する。美術工芸品の県別件数は平成29年9月時点の把握件数が基準 (注⑤)。国宝・重要文化財は県別の 1 時点のみで、過去版の URL は見つけていない。史跡名勝天然記念物は県計の合計 3,141 と表の延べ件数 3,398 が一致しないため、列の定義 (複数種別の重複計上) を取り込み前に確認する。都道府県指定分は別ページ (todofuken.html) で、既存指標 prefecture-designated-cultural-property-count が採用済み。 2026-12-12 追記: 史跡名勝天然記念物の列の定義を確認した。県の行の計 (U 列) は 9 列 (史跡・史名・史天・名勝・名史・名天・天然・天史・天名。特別を含む) の和で 1 件を 1 回だけ数え、県計の和 3,141＋二都府県以上 46＋定めず 96＝小計 3,283。延べ件数 3,398 は 2 種以上に指定されたものを種別ごとに重ねた値 (3,283＋115) で、指標には使わない。登録有形文化財 (建造物) は県計 14,875 が合計 14,873 より 2 多く、注③④ (笠松トンネル・唐沢堰堤) の 2 県計上と一致。重要伝統的建造物群保存地区の地区数は県計 130＝合計 130。"
+      }
+    },
+    {
+      "id": "env-onsen-usage-by-prefecture",
+      "sourceId": "env-onsen-usage",
+      "name": "温泉利用状況 (都道府県別・年度末現在)",
+      "description": "環境省が毎年公開する都道府県別の温泉利用状況。温泉地数・源泉総数 (利用と未利用、自噴と動力、温度別)・湧出量 (L/分)・宿泊施設数・収容定員・年度延宿泊利用人員・温泉利用の公衆浴場数・国民保養温泉地の年度延宿泊利用人員を、保健所数・市町村数とともに 47 都道府県と全国計で収める。令和6年度は令和7年3月末現在。",
+      "landingPageUrl": "https://www.env.go.jp/nature/onsen/data/index.html",
+      "downloadUrl": "https://www.env.go.jp/nature/onsen/pdf/6-7_p_1.pdf",
+      "accessMethods": [
+        "file-download"
+      ],
+      "formats": [
+        "other"
+      ],
+      "geographicLevels": [
+        "prefecture"
+      ],
+      "hasGeometry": false,
+      "coverage": "all-japan",
+      "timeCoverage": "平成10年度〜令和6年度 (27 年度分。令和6年度が 6-7_p_1.pdf、平成10〜令和5年度が 6-7_p_2.pdf の 26 ページ)",
+      "updateFrequency": "annual",
+      "latestPublishedAt": "2025-03-31",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) (PDL1.0。環境省ウェブサイトの利用ルール)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.env.go.jp/mail.html"
+      },
+      "stats47Uses": [
+        "ranking",
+        "theme",
+        "area"
+      ],
+      "suggestedCategories": [
+        "tourism"
+      ],
+      "existingMetricKeys": [
+        "onsen-spring-area-count",
+        "onsen-source-count",
+        "onsen-flow-rate",
+        "onsen-annual-overnight-guest-count"
+      ],
+      "existingGisDataIds": [],
+      "candidateMetricConcepts": [
+        "温泉地数",
+        "源泉総数・利用源泉数",
+        "湧出量 (L/分)",
+        "温泉地の宿泊施設数",
+        "温泉地の年度延宿泊利用人員",
+        "国民保養温泉地の年度延宿泊利用人員",
+        "人口10万人当たり源泉数 (派生)"
+      ],
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-12",
+        "verifiedFromUrls": [
+          "https://www.env.go.jp/nature/onsen/data/index.html",
+          "https://www.env.go.jp/nature/onsen/pdf/6-7_p_1.pdf",
+          "https://www.env.go.jp/nature/onsen/pdf/6-7_p_2.pdf",
+          "https://www.env.go.jp/mail.html"
+        ],
+        "notes": "2026-12-12 に令和6年度 PDF (94,569 bytes、SHA-256 先頭 16 桁 54f4099f2ac828bd、Last-Modified 2026-03-19) と平成10〜令和5年度 PDF (910,638 bytes、08f19c851a2a5153) を取得して開いた。令和6年度の表は 47 都道府県の行がそろい、20 列の 47 県合計が表末の令和6年度計と全列で一致する (温泉地数 2,839、源泉総数 27,899、宿泊施設数 13,425、年度延宿泊利用人員 125,414,300 など)。PDF は文字層があり pdftotext -layout で行を取れる。注記: 温泉地数は宿泊施設のある場所を計上し、宿泊利用人員は参考数値 (ページ脚注)。過年度 PDF の 47 県の行の有無は平成10年度のページだけ確認した。令和7年度分は 2026-12-12 時点でページに無い。既存指標との重複は無い (public-bath-consumption-expenditure は家計の入浴料支出、number-of-hotel-facilities は旅館業の施設数で別の量)。 2026-12-12 追記: 平成10〜令和5年度の 26 ページも開いた。令和6〜平成12年度は表の形が同じ (20 列または 19 列) で県の和が年度計と一致するが、平成11・10年度は空のセルが多く列を確定できず外した。平成14年度は宿泊の列が平成15年度のページと同じ値で、平成15年度のページの前年度欄とも合わないため外した。平成25年度の温泉地数と平成24年度の源泉総数は翌年度のページの前年度欄と値が違い (後の改訂)、その項目だけ外した。"
+      }
+    },
+    {
+      "id": "bunka-shukyo-nenkan-by-prefecture",
+      "sourceId": "bunka-shukyo-nenkan",
+      "name": "宗教年鑑 都道府県別 宗教団体・宗教法人・教師・信者",
+      "description": "宗教年鑑の第2部「宗教統計」にある都道府県別の表。宗教団体 (宗教法人を含む) の神社・寺院・教会・布教所・その他・計と、宗教法人の神社・寺院・教会・布教所・その他・計、教師数 (うち外国人)、信者数を 47 都道府県と総数で収める。令和7年版は令和6年12月31日現在。",
+      "landingPageUrl": "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/",
+      "downloadUrl": "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r07nenkan.pdf",
+      "accessMethods": [
+        "file-download"
+      ],
+      "formats": [
+        "other"
+      ],
+      "geographicLevels": [
+        "prefecture"
+      ],
+      "hasGeometry": false,
+      "coverage": "all-japan",
+      "timeCoverage": "年版は平成7年版〜令和7年版 (各年 12 月 31 日現在の 1 時点を年版ごとの PDF で公開)。各年版に同じ形の県別表があるかは令和7年版だけ確認",
+      "updateFrequency": "annual",
+      "latestPublishedAt": "2024-12-31",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) 準拠 (文部科学省ウェブサイト利用規約。bunka.go.jp を含む)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.mext.go.jp/b_menu/1351168.htm"
+      },
+      "stats47Uses": [
+        "ranking",
+        "theme",
+        "area"
+      ],
+      "suggestedCategories": [
+        "educationsports"
+      ],
+      "existingMetricKeys": [
+        "shrine-count",
+        "temple-count",
+        "church-count"
+      ],
+      "existingGisDataIds": [],
+      "candidateMetricConcepts": [
+        "神社数 (宗教団体)",
+        "寺院数 (宗教団体)",
+        "教会数 (宗教団体)",
+        "宗教法人数 (単位宗教法人)",
+        "人口10万人当たり神社数・寺院数 (派生)",
+        "信者数 (注: 数え方が教団ごとに異なり県間比較に不向き)"
+      ],
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-12",
+        "verifiedFromUrls": [
+          "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/",
+          "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r07nenkan.pdf",
+          "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r07nenkan_gaiyo.pdf",
+          "https://www.mext.go.jp/b_menu/1351168.htm"
+        ],
+        "notes": "2026-12-12 に令和7年版 PDF (222 ページ、3,532,674 bytes、SHA-256 先頭 16 桁 6018d32aba61cd18、Last-Modified 2026-03-27) と概要 PDF を取得して開いた。県別の表は PDF の 50〜51 ページ (冊子の 36〜37 ページ)。文字層は 1 文字ずつ二重になっており pdftotext -layout では読めず、-raw で県ごとの行が取れる。宗教団体と宗教法人の神社・寺院・教会 (9 列) の 47 県合計は総数行 (80,570 / 76,390 / 27,965 / 17,441 / 7,641 / 210,007 / 80,486 / 75,165 / 20,549) と全列で一致する。宗教団体 (宗教法人でないものを含む) と宗教法人は別の列なので、採用時はどちらかを選んで注記する。信者数は教団ごとに数え方が違い (氏子・檀徒・会員など)、複数教団の重複も含むため県間比較に向かない (概要 PDF の注記)。令和7年版より古い年版の県別表は未確認。 2026-12-12 追記: 令和7年版の 50 ページ (文字層は 2 回並ぶ。1 回目だけ読み 2 回目との一致も確認) から宗教法人の神社・寺院・教会を取り込み、47 県の和が総数 (80,486 / 75,165 / 20,549) と一致。令和6年12月31日現在の 1 年だけ (古い年版は未確認のまま)。"
+      }
     }
   ]
 }
