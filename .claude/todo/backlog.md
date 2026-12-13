@@ -131,7 +131,8 @@ updated: 2026-11-01
 - **途中 (2026-12-13)**: search-growth で 2 件を承認した (`ctr-opportunity::/blog/public-bath-count-per-100k-prefecture-gap`・`::/blog/municipality-count-prefecture-gap`、week 2026-W50)。R2 への反映は未了: `push-article-md-r2.ts --apply` はローカルからの R2 書き込みの止め (CI 専用の書き手) で止まった。止めを外す `ALLOW_LOCAL_R2_WRITE=1` は使っていない。書き換える中身 (本文は変えない):
   - 銭湯: seoTitle を「銭湯が多い県はどこ｜人口10万人当たりで見る一般公衆浴場ランキング2023年度」、description の頭に「銭湯が多い県はどこでしょうか。」を足す
   - 市町村数: seoTitle を「市町村数が最も多い県・少ない県はどこ｜北海道179と富山15、約12倍の差の読み方」、description の頭を「市町村の数が最も多い県・少ない県はどこでしょうか。北海道が179で最多、」にする
-- **次**: 反映の経路をオーナーが選ぶ。(a) `ALLOW_LOCAL_R2_WRITE=1 npx tsx .claude/scripts/blog/push-article-md-r2.ts --apply --src <dir>` をオーナーが許可する (b) 送り箱 `contents/blog/<slug>/` に置いて `blog-auto-publish.yml` を通す (公開済み記事にも review.md PASS と今の検査が要る)。反映の日を search-growth の測定の起点にする (承認日の 12-13 ではない)。
+- **済み (2026-12-14)**: オーナーが (a) を許可し、`ALLOW_LOCAL_R2_WRITE=1 npx tsx .claude/scripts/blog/push-article-md-r2.ts --apply` で 2 本の `article.md` を R2 へ書いた (frontmatter の seoTitle・description だけ。push 後の GET で一致・旧版は archive に退避)。ブログは build 時に prerender されるので本番に出るのは次のリリース。
+- **次**: 次のリリースのデプロイ後に `curl -s https://stats47.jp/blog/public-bath-count-per-100k-prefecture-gap | grep -o '<title>[^<]*</title>'` (市町村数も同様) で新しい題名を確かめ、そのデプロイ日を search-growth の測定の起点としてこのカードに書く (`npm run search-growth:measure -- --candidate ctr-opportunity::/blog/<slug>` の 14/28/56 日はその日から数える)。
 
 - **根拠**: GSC 2026-11-08〜12-05 の検索語×ページで、ブログに着地して 10 位以内・表示 100 以上・CTR 1% 未満の検索語は 101 語・26,377 表示。下の 5 本は search-growth の `ctr-opportunity` が未承認 (`data/search-growth/candidates.json`、12-05 生成)。案の言い回しは本番の本文と照らして裏付けを確かめた (2026-12-09)。
 - **外したもの**: 中2男子身長 (承認済みで測定中)・高校2年男子身長と道の駅 (10〜11 月に題名を変え、12-07 の観測で主因は検索の意図のずれとされた)・暑さの 2 本 (候補の表示は 10 月下旬の 1 週間だけの跳ねで、11 月以降は週 100 前後)。
