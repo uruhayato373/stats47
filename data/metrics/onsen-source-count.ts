@@ -42,7 +42,13 @@ export const onsenSourceCount: MetricConfig = {
   "years": { "from": 2000, "to": 2024 },
   "yearFormat": "fiscal",
   "display": { "conversionFactor": 1, "decimalPlaces": 0 },
-  "calculation": { "isCalculated": false },
+  "calculation": {
+    "isCalculated": false,
+    "normalizationOptions": [
+      { "denominator": { "kind": "population", "per": 100000 }, "unit": "か所/10万人", "decimalPlaces": 1 },
+      { "denominator": { "kind": "area", "per": 100 }, "unit": "か所/100km²", "decimalPlaces": 2 }
+    ]
+  },
   "surveyScope": "not-applicable",
   "surveyScopeReason": "環境省が温泉法に基づく届出等を都道府県別に集計した行政統計で、標本調査を原典としないため",
   "isActive": true

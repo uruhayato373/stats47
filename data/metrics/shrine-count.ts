@@ -44,7 +44,13 @@ export const shrineCount: MetricConfig = {
   "years": { "from": 2024, "to": 2024 },
   "yearFormat": "calendar",
   "display": { "conversionFactor": 1, "decimalPlaces": 0 },
-  "calculation": { "isCalculated": false },
+  "calculation": {
+    "isCalculated": false,
+    "normalizationOptions": [
+      { "denominator": { "kind": "population", "per": 100000 }, "unit": "社/10万人", "decimalPlaces": 1 },
+      { "denominator": { "kind": "area", "per": 100 }, "unit": "社/100km²", "decimalPlaces": 2 }
+    ]
+  },
   "surveyScope": "not-applicable",
   "surveyScopeReason": "文化庁の宗教年鑑（宗教法人の所轄庁への報告の集計）で、標本調査を原典としないため",
   "isActive": true
