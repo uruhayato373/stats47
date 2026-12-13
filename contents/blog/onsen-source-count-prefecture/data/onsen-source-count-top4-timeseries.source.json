@@ -1,0 +1,12 @@
+{
+  "kind": "ranking",
+  "rankingKey": "onsen-source-count",
+  "source": "r2:app/ranking/onsen-source-count/values.json",
+  "upstream": "metric config (data/metrics/onsen-source-count.ts) → 環境省「温泉利用状況」 → R2 app/ranking",
+  "transform": "values.json の partitions（yearCode 2000〜2024）から、大分県・鹿児島県・北海道・静岡県の value を年度順に並べる。2002・2012年度は出典の表を使えないため欠測",
+  "chartType": "line",
+  "dataFile": "onsen-source-count-top4-timeseries.json",
+  "year": "2000-2024",
+  "unit": "か所",
+  "label": "源泉総数が多い4道県の推移"
+}

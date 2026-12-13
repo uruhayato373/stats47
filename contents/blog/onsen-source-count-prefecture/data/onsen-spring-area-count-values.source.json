@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "onsen-spring-area-count",
+  "year": "2024",
+  "unit": "か所",
+  "label": "温泉地数",
+  "readerLabel": "温泉地数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/onsen-spring-area-count/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug onsen-source-count-prefecture --keys onsen-spring-area-count --data-name onsen-spring-area-count-values",
+  "fetchedAt": "2026-12-12T08:26:05.888Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}
