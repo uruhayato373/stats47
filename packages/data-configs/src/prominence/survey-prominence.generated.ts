@@ -2176,6 +2176,12 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "population",
     "representatives": [
       {
+        "rankingKey": "resident-registry-population-japanese",
+        "title": "住民基本台帳の日本人人口",
+        "readerLabel": "住民基本台帳の日本人人口",
+        "subtitle": "総数"
+      },
+      {
         "rankingKey": "foreign-resident-population",
         "title": "住民基本台帳人口（外国人）",
         "readerLabel": "住民基本台帳人口（外国人）"

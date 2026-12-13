@@ -26,7 +26,7 @@ export const importantCulturalPropertyCount: MetricConfig = {
         "valueColumn": "重要文化財の計（美術工芸品の計＋建造物の件数。Y列。国宝を含む）",
         "dataYear": "2026年12月1日現在",
         "accessedAt": "2026-12-12",
-        "extraction": "非公開R2の原本manifestと原本をSHA-256照合して復元し（fetch recipe: data/open-data/fetch/recipes.json）、xlsxの県の行（A列の県名47行）を読んで重要文化財の計（美術工芸品の計＋建造物の件数。Y列。国宝を含む）を取り出す（packages/ops/src/open-data/lib/parse-culture-tourism.mjs の parseBunkaCounts）。stats47による加工。",
+        "extraction": "非公開R2の原本manifestと原本をSHA-256照合して復元し（台帳 open-data.fetch-recipes の取得定義）、xlsxの県の行（A列の県名47行）を読んで重要文化財の計（美術工芸品の計＋建造物の件数。Y列。国宝を含む）を取り出す（packages/ops/src/open-data/lib/parse-culture-tourism.mjs の parseBunkaCounts）。stats47による加工。",
         "verification": "47県の行ごとに重要文化財の計（Y列）が部品（美術工芸品7種＋建造物の件数）の和と一致。47県の和13,550＋補遺16−全国の公表合計13,564＝2は注④⑥の二重計上2件（琵琶湖疏水・旧筑後川橋梁）と一致。原本のSHA-256先頭16桁はd9b38313f124461f（94472101_01.xlsx）。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-culture-tourism.mjs --metric important-cultural-property-count --write-local --out /tmp/important-cultural-property-count.json（非公開R2の原本から復元。手元の原本を使う場合は --local-source を追加）"
       }

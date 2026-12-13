@@ -6337,7 +6337,7 @@
     },
     {
       "metricKey": "taxable-income-total",
-      "pageId": null,
+      "pageId": "ranking:taxable-income-total",
       "title": "課税対象所得",
       "sources": [
         {
@@ -8463,7 +8463,7 @@
     },
     {
       "metricKey": "temple-count",
-      "pageId": null,
+      "pageId": "ranking:temple-count",
       "title": "寺院数",
       "sources": [],
       "recipe": {
@@ -8874,7 +8874,7 @@
     },
     {
       "metricKey": "tertiary-industry-workers",
-      "pageId": null,
+      "pageId": "ranking:tertiary-industry-workers",
       "title": "第3次産業就業者数",
       "sources": [
         {

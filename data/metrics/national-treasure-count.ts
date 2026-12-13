@@ -26,7 +26,7 @@ export const nationalTreasureCount: MetricConfig = {
         "valueColumn": "国宝の計（美術工芸品の計＋建造物の件数。L列）",
         "dataYear": "2026年12月1日現在",
         "accessedAt": "2026-12-12",
-        "extraction": "非公開R2の原本manifestと原本をSHA-256照合して復元し（fetch recipe: data/open-data/fetch/recipes.json）、xlsxの県の行（A列の県名47行）を読んで国宝の計（美術工芸品の計＋建造物の件数。L列）を取り出す（packages/ops/src/open-data/lib/parse-culture-tourism.mjs の parseBunkaCounts）。stats47による加工。",
+        "extraction": "非公開R2の原本manifestと原本をSHA-256照合して復元し（台帳 open-data.fetch-recipes の取得定義）、xlsxの県の行（A列の県名47行）を読んで国宝の計（美術工芸品の計＋建造物の件数。L列）を取り出す（packages/ops/src/open-data/lib/parse-culture-tourism.mjs の parseBunkaCounts）。stats47による加工。",
         "verification": "47県の行ごとに国宝の計（L列）が部品（美術工芸品7種＋建造物の件数）の和と一致。47県の和1,151−全国の公表合計1,150＝1は注⑥の琵琶湖疏水の二重計上1件と一致（補遺に国宝なし）。原本のSHA-256先頭16桁はd9b38313f124461f（94472101_01.xlsx）。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-culture-tourism.mjs --metric national-treasure-count --write-local --out /tmp/national-treasure-count.json（非公開R2の原本から復元。手元の原本を使う場合は --local-source を追加）"
       }

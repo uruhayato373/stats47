@@ -4057,7 +4057,7 @@
     },
     {
       "metricKey": "church-count",
-      "pageId": null,
+      "pageId": "ranking:church-count",
       "title": "教会数",
       "sources": [],
       "recipe": {
@@ -7627,7 +7627,7 @@
     },
     {
       "metricKey": "commercial-district-area",
-      "pageId": null,
+      "pageId": "ranking:commercial-district-area",
       "title": "商業地域面積",
       "sources": [
         {

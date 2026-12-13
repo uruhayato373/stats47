@@ -1123,7 +1123,7 @@
     },
     {
       "metricKey": "library-count-city",
-      "pageId": null,
+      "pageId": "ranking:library-count-city",
       "title": "図書館数",
       "sources": [
         {
@@ -3986,7 +3986,7 @@
     },
     {
       "metricKey": "local-allocation-tax-municipal",
-      "pageId": null,
+      "pageId": "ranking:local-allocation-tax-municipal",
       "title": "地方交付税",
       "sources": [
         {
@@ -4369,7 +4369,7 @@
     },
     {
       "metricKey": "local-bond-balance-municipal",
-      "pageId": null,
+      "pageId": "ranking:local-bond-balance-municipal",
       "title": "地方債現在高",
       "sources": [
         {
@@ -5002,7 +5002,7 @@
     },
     {
       "metricKey": "local-tax-revenue-municipal",
-      "pageId": null,
+      "pageId": "ranking:local-tax-revenue-municipal",
       "title": "地方税",
       "sources": [
         {

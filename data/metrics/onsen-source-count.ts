@@ -25,7 +25,7 @@ export const onsenSourceCount: MetricConfig = {
         "valueColumn": "源泉総数（表の4番目の数値列。利用源泉数Ａ＋未利用源泉数Ｂ）",
         "dataYear": "2000〜2024年度（2002・2012年度を除く）",
         "accessedAt": "2026-12-12",
-        "extraction": "非公開R2の原本manifestと原本（PDF2本）をSHA-256照合して復元し（fetch recipe: data/open-data/fetch/recipes.json）、pdftotext -layout の各ページから県の行を読む。数字の右端の位置を年度計の行の列にそろえて置く（packages/ops/src/open-data/lib/parse-culture-tourism.mjs の parseOnsenPage）。stats47による加工。",
+        "extraction": "非公開R2の原本manifestと原本（PDF2本）をSHA-256照合して復元し（台帳 open-data.fetch-recipes の取得定義）、pdftotext -layout の各ページから県の行を読む。数字の右端の位置を年度計の行の列にそろえて置く（packages/ops/src/open-data/lib/parse-culture-tourism.mjs の parseOnsenPage）。stats47による加工。",
         "verification": "年度ごとに47県の和＝その年度の年度計（全項目）を検算し、さらに翌年度のページの前年度の年度計と一致する年度・項目だけを使う。2002・2012年度は翌年度の前年度欄と不一致のため外した。原本のSHA-256先頭16桁は54f4099f2ac828bd（6-7_p_1.pdf）と08f19c851a2a5153（6-7_p_2.pdf）。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-culture-tourism.mjs --metric onsen-source-count --write-local --out /tmp/onsen-source-count.json（非公開R2の原本から復元。手元の原本を使う場合は --local-source を追加）"
       }

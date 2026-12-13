@@ -3424,7 +3424,7 @@
     },
     {
       "metricKey": "total-expenditure-municipal",
-      "pageId": null,
+      "pageId": "ranking:total-expenditure-municipal",
       "title": "歳出決算総額",
       "sources": [
         {
@@ -7923,7 +7923,7 @@
     },
     {
       "metricKey": "traditional-building-preservation-district-count",
-      "pageId": null,
+      "pageId": "ranking:traditional-building-preservation-district-count",
       "title": "重要伝統的建造物群保存地区の数",
       "sources": [],
       "recipe": {

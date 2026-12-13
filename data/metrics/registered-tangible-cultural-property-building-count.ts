@@ -25,7 +25,7 @@ export const registeredTangibleCulturalPropertyBuildingCount: MetricConfig = {
         "valueColumn": "登録有形文化財 建造物（B列）",
         "dataYear": "2026年12月1日現在",
         "accessedAt": "2026-12-12",
-        "extraction": "非公開R2の原本manifestと原本をSHA-256照合して復元し（fetch recipe: data/open-data/fetch/recipes.json）、xlsxの県の行（A列の県名47行）を読んで登録有形文化財 建造物（B列）を取り出す（packages/ops/src/open-data/lib/parse-culture-tourism.mjs の parseBunkaCounts）。stats47による加工。",
+        "extraction": "非公開R2の原本manifestと原本をSHA-256照合して復元し（台帳 open-data.fetch-recipes の取得定義）、xlsxの県の行（A列の県名47行）を読んで登録有形文化財 建造物（B列）を取り出す（packages/ops/src/open-data/lib/parse-culture-tourism.mjs の parseBunkaCounts）。stats47による加工。",
         "verification": "47県の和14,875−全国の公表合計14,873（合計行の式はSUM−2）＝2は注③④の二重計上2件と一致。原本のSHA-256先頭16桁は895de2c3a3605ed5（94472101_05.xlsx）。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-culture-tourism.mjs --metric registered-tangible-cultural-property-building-count --write-local --out /tmp/registered-tangible-cultural-property-building-count.json（非公開R2の原本から復元。手元の原本を使う場合は --local-source を追加）"
       }

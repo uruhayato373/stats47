@@ -27,7 +27,7 @@ export const shrineCount: MetricConfig = {
         "valueColumn": "宗教法人 神社",
         "dataYear": "令和6年12月31日現在（2024年）",
         "accessedAt": "2026-12-12",
-        "extraction": "非公開R2の原本manifestと原本をSHA-256照合して復元し（fetch recipe: data/open-data/fetch/recipes.json）、pdftotext -raw の50ページの県の行（番号・県名・宗教団体6列・宗教法人3列）を読む。文字層が二重のため1回目だけを読み2回目と一致も確かめる（parseShukyoNenkan）。stats47による加工。",
+        "extraction": "非公開R2の原本manifestと原本をSHA-256照合して復元し（台帳 open-data.fetch-recipes の取得定義）、pdftotext -raw の50ページの県の行（番号・県名・宗教団体6列・宗教法人3列）を読む。文字層が二重のため1回目だけを読み2回目と一致も確かめる（parseShukyoNenkan）。stats47による加工。",
         "verification": "47県の和が総数の行（宗教団体と宗教法人の神社・寺院・教会など9列）と全列で一致（全国 80,486）。原本のSHA-256先頭16桁は6018d32aba61cd18（r07nenkan.pdf）。信者数は教団ごとに数え方が違うため採らない。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-culture-tourism.mjs --metric shrine-count --write-local --out /tmp/shrine-count.json（非公開R2の原本から復元。手元の原本を使う場合は --local-source を追加）"
       }

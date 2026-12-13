@@ -67,7 +67,7 @@
     },
     {
       "metricKey": "high-school-students",
-      "pageId": null,
+      "pageId": "ranking:high-school-students",
       "title": "高等学校生徒数",
       "sources": [
         {
@@ -681,7 +681,7 @@
     },
     {
       "metricKey": "historic-site-scenic-natural-monument-count",
-      "pageId": null,
+      "pageId": "ranking:historic-site-scenic-natural-monument-count",
       "title": "史跡・名勝・天然記念物の件数",
       "sources": [],
       "recipe": {

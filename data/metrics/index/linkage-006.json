@@ -1429,7 +1429,7 @@
     },
     {
       "metricKey": "disability-support-facility-count",
-      "pageId": null,
+      "pageId": "ranking:disability-support-facility-count",
       "title": "障害者支援施設等数",
       "sources": [
         {
@@ -8330,7 +8330,7 @@
     },
     {
       "metricKey": "education-attainment-university",
-      "pageId": null,
+      "pageId": "ranking:education-attainment-university",
       "title": "最終学歴人口",
       "sources": [
         {

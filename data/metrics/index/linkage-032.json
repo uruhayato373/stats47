@@ -867,7 +867,7 @@
     },
     {
       "metricKey": "vacant-houses-city",
-      "pageId": null,
+      "pageId": "ranking:vacant-houses-city",
       "title": "空き家数",
       "sources": [
         {
@@ -6224,7 +6224,7 @@
     },
     {
       "metricKey": "waste-per-capita-per-day",
-      "pageId": null,
+      "pageId": "ranking:waste-per-capita-per-day",
       "title": "1人1日当たりのごみ排出量",
       "sources": [
         {

@@ -25,7 +25,7 @@ export const traditionalBuildingPreservationDistrictCount: MetricConfig = {
         "valueColumn": "重要伝統的建造物群保存地区 地区（E列）",
         "dataYear": "2026年12月1日現在",
         "accessedAt": "2026-12-12",
-        "extraction": "非公開R2の原本manifestと原本をSHA-256照合して復元し（fetch recipe: data/open-data/fetch/recipes.json）、xlsxの県の行（A列の県名47行）を読んで重要伝統的建造物群保存地区 地区（E列）を取り出す（packages/ops/src/open-data/lib/parse-culture-tourism.mjs の parseBunkaCounts）。stats47による加工。",
+        "extraction": "非公開R2の原本manifestと原本をSHA-256照合して復元し（台帳 open-data.fetch-recipes の取得定義）、xlsxの県の行（A列の県名47行）を読んで重要伝統的建造物群保存地区 地区（E列）を取り出す（packages/ops/src/open-data/lib/parse-culture-tourism.mjs の parseBunkaCounts）。stats47による加工。",
         "verification": "47県の和130＝全国の公表合計130（市町村は107）。原本のSHA-256先頭16桁は59d4681c39d8e2dc（94472101_02.xlsx）。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-culture-tourism.mjs --metric traditional-building-preservation-district-count --write-local --out /tmp/traditional-building-preservation-district-count.json（非公開R2の原本から復元。手元の原本を使う場合は --local-source を追加）"
       }

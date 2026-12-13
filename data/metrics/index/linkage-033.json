@@ -171,7 +171,7 @@
     },
     {
       "metricKey": "wholesale-retail-private-sales",
-      "pageId": null,
+      "pageId": "ranking:wholesale-retail-private-sales",
       "title": "売上金額",
       "sources": [
         {
@@ -2705,7 +2705,7 @@
     },
     {
       "metricKey": "wooden-dwellings",
-      "pageId": null,
+      "pageId": "ranking:wooden-dwellings",
       "title": "木造住宅数",
       "sources": [
         {
@@ -3810,7 +3810,7 @@
     },
     {
       "metricKey": "workers-by-place-of-work",
-      "pageId": null,
+      "pageId": "ranking:workers-by-place-of-work",
       "title": "従業地による就業者数",
       "sources": [
         {
@@ -4161,7 +4161,7 @@
     },
     {
       "metricKey": "workers-in-own-municipality",
-      "pageId": null,
+      "pageId": "ranking:workers-in-own-municipality",
       "title": "自市区町村で従業している就業者数",
       "sources": [
         {

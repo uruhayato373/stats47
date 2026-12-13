@@ -7954,7 +7954,7 @@
     },
     {
       "metricKey": "shrine-count",
-      "pageId": null,
+      "pageId": "ranking:shrine-count",
       "title": "神社数",
       "sources": [],
       "recipe": {
@@ -10134,7 +10134,7 @@
     },
     {
       "metricKey": "single-mother-households-1-child",
-      "pageId": null,
+      "pageId": "ranking:single-mother-households-1-child",
       "title": "子供が1人の母子世帯数",
       "sources": [
         {

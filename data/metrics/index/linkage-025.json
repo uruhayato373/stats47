@@ -9038,7 +9038,7 @@
     },
     {
       "metricKey": "registered-tangible-cultural-property-building-count",
-      "pageId": null,
+      "pageId": "ranking:registered-tangible-cultural-property-building-count",
       "title": "登録有形文化財（建造物）の件数",
       "sources": [],
       "recipe": {
@@ -12143,7 +12143,7 @@
     },
     {
       "metricKey": "resident-registry-population-japanese",
-      "pageId": null,
+      "pageId": "ranking:resident-registry-population-japanese",
       "title": "住民基本台帳の日本人人口",
       "sources": [
         {

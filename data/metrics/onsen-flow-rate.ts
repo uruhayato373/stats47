@@ -25,7 +25,7 @@ export const onsenFlowRate: MetricConfig = {
         "valueColumn": "湧出量 計（20列の表）または 自噴＋動力（19列の表）",
         "dataYear": "2000〜2024年度（2002年度を除く）",
         "accessedAt": "2026-12-12",
-        "extraction": "非公開R2の原本manifestと原本（PDF2本）をSHA-256照合して復元し（fetch recipe: data/open-data/fetch/recipes.json）、pdftotext -layout の各ページから県の行を読む。数字の右端の位置を年度計の行の列にそろえて置く（packages/ops/src/open-data/lib/parse-culture-tourism.mjs の parseOnsenPage）。stats47による加工。",
+        "extraction": "非公開R2の原本manifestと原本（PDF2本）をSHA-256照合して復元し（台帳 open-data.fetch-recipes の取得定義）、pdftotext -layout の各ページから県の行を読む。数字の右端の位置を年度計の行の列にそろえて置く（packages/ops/src/open-data/lib/parse-culture-tourism.mjs の parseOnsenPage）。stats47による加工。",
         "verification": "年度ごとに47県の和＝その年度の年度計（全項目）を検算し、さらに翌年度のページの前年度の年度計と一致する年度・項目だけを使う。湧出量は丸めの差を全国の和で5 L/分以内として許す（実測の差は最大でも数 L/分）。2002年度は翌年度の前年度欄と不一致のため外した。原本のSHA-256先頭16桁は54f4099f2ac828bd（6-7_p_1.pdf）と08f19c851a2a5153（6-7_p_2.pdf）。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-culture-tourism.mjs --metric onsen-flow-rate --write-local --out /tmp/onsen-flow-rate.json（非公開R2の原本から復元。手元の原本を使う場合は --local-source を追加）"
       }

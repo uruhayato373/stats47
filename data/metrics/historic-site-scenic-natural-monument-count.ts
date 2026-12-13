@@ -26,7 +26,7 @@ export const historicSiteScenicNaturalMonumentCount: MetricConfig = {
         "valueColumn": "史跡名勝天然記念物の計（史跡・史名・史天・名勝・名史・名天・天然・天史・天名の9列の和。L〜T列。U列の計と一致）",
         "dataYear": "2026年12月1日現在",
         "accessedAt": "2026-12-12",
-        "extraction": "非公開R2の原本manifestと原本をSHA-256照合して復元し（fetch recipe: data/open-data/fetch/recipes.json）、xlsxの県の行（A列の県名47行）を読んで史跡名勝天然記念物の計（史跡・史名・史天・名勝・名史・名天・天然・天史・天名の9列の和。L〜T列。U列の計と一致）を取り出す（packages/ops/src/open-data/lib/parse-culture-tourism.mjs の parseBunkaCounts）。stats47による加工。",
+        "extraction": "非公開R2の原本manifestと原本をSHA-256照合して復元し（台帳 open-data.fetch-recipes の取得定義）、xlsxの県の行（A列の県名47行）を読んで史跡名勝天然記念物の計（史跡・史名・史天・名勝・名史・名天・天然・天史・天名の9列の和。L〜T列。U列の計と一致）を取り出す（packages/ops/src/open-data/lib/parse-culture-tourism.mjs の parseBunkaCounts）。stats47による加工。",
         "verification": "47県の行ごとにU列の計が9列の和と一致。47県の和3,141＋二都府県以上46＋定めず96＝全国の小計3,283と一致。延べ件数3,398は種別の重複計上を含む別の定義（3,283＋2種以上の指定115）のため使わない。原本のSHA-256先頭16桁はa0c181c63630a701（94472101_04.xlsx）。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-culture-tourism.mjs --metric historic-site-scenic-natural-monument-count --write-local --out /tmp/historic-site-scenic-natural-monument-count.json（非公開R2の原本から復元。手元の原本を使う場合は --local-source を追加）"
       }

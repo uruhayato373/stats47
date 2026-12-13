@@ -1189,7 +1189,7 @@
     },
     {
       "metricKey": "important-cultural-property-count",
-      "pageId": null,
+      "pageId": "ranking:important-cultural-property-count",
       "title": "重要文化財の件数",
       "sources": [],
       "recipe": {
@@ -5134,7 +5134,7 @@
     },
     {
       "metricKey": "information-communication-private-sales",
-      "pageId": null,
+      "pageId": "ranking:information-communication-private-sales",
       "title": "売上金額",
       "sources": [
         {
