@@ -1,42 +1,4 @@
 {
   "datasetId": "env-onsen-usage-by-prefecture",
-  "versions": [
-    {
-      "schemaVersion": 1,
-      "datasetId": "env-onsen-usage-by-prefecture",
-      "version": "2025-03-31",
-      "sha256": "8fe1ffd62f82895b2b4d1c3ed9545185145a2e8acbd96a2645a34f0ddf252451",
-      "recipeSha256": "bbc33c8027c44e533b1944f280f5b1e86fd85419a24ef82874889358a5297cdd",
-      "retrievedAt": "2026-12-12T07:46:48.977Z",
-      "license": {
-        "name": "公共データ利用規約 (第1.0版) (PDL1.0。環境省ウェブサイトの利用ルール)",
-        "commercialUse": "allowed",
-        "attributionRequired": true,
-        "modificationNoticeRequired": true,
-        "termsUrl": "https://www.env.go.jp/mail.html"
-      },
-      "files": [
-        {
-          "key": "open-data/raw/env-onsen-usage-by-prefecture/2025-03-31/0001.pdf",
-          "url": "https://www.env.go.jp/nature/onsen/pdf/6-7_p_1.pdf",
-          "sha256": "54f4099f2ac828bdaf73fb0f2ef54958b8b8a48f1e6d7aed879abb2c2c85c794",
-          "bytes": 94569,
-          "contentType": "application/pdf",
-          "retrievedAt": "2026-12-12T07:46:47.829Z"
-        },
-        {
-          "key": "open-data/raw/env-onsen-usage-by-prefecture/2025-03-31/0002.pdf",
-          "url": "https://www.env.go.jp/nature/onsen/pdf/6-7_p_2.pdf",
-          "sha256": "08f19c851a2a5153b72bfd6b49abf2f0b0f1eaf4adef6c6032df15e7c165d8d6",
-          "bytes": 910638,
-          "contentType": "application/pdf",
-          "retrievedAt": "2026-12-12T07:46:48.977Z"
-        }
-      ],
-      "manifestKey": "open-data/raw/env-onsen-usage-by-prefecture/2025-03-31/manifest.json",
-      "manifestSha256": "cb650350c4d2c0e94994ccc74cd3b454551c901da8736ef2f532960d01a54b96",
-      "bytes": 1005207,
-      "status": "staged"
-    }
-  ]
+  "versions": []
 }
