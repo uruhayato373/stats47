@@ -2988,7 +2988,7 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 ## 🟢 低 — 再開条件を満たしたら着手する
 
 ### [LOCAL-SQLITE-BINDINGS-01] この Mac で SQLite のネイティブモジュールが読めず、GIS の使い捨て DB のテスト 2 件が手元だけ落ちる
-タグ: [開発環境] [種類:不具合] [実行:対話] [起票:2026-12-13] [領域:開発]
+タグ: [開発環境] [種類:不具合] [実行:対話] [起票:2026-12-13] [領域:管理]
 
 - **観測 (2026-12-13)**: `npm run test:packages` で `packages/gis/src/mlit-ksj/__tests__/disposable-catalog-db.test.ts` の 2 件が `Error: Could not locate the bindings file` で落ちる。同じ時期の CI (run 49044699384) では通っている。
 - **[仮説]** Node の版 (手元 v26) に合うネイティブモジュールが build されていない。**検証**: `npm rebuild better-sqlite3` のあとにテストを再実行する。**期日**: 次に packages のテストを手元で回すとき。
