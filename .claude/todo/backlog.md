@@ -2406,7 +2406,7 @@ updated: 2026-11-01
 
 - **2026-12-13 オーナー決定 (推奨案で一括承認)**: 水害統計 9 指標に 2015〜2023 年を取り込み、2014 年以前は e-Stat のまま残す (R2 の上書きを承認)。
 - **2026-12-14 の本番反映 (完了条件を満たした)**: 取り込みの本番実行 run 49279151361 が 9 キーを R2 に上げ、`sync-snapshots.yml` の ranking-values (run 49282083502) と ranking-items (run 49282498874) が通った。本番の `/ranking/flood-damage-total` と `/ranking/flood-deaths` の題が「2023年度」になった。順番は ranking-values を先にする (ranking-items を先に回すと、最新年の順位表が無いので OGP の段が落ちる。run 49281095969)。
-- **残り**: 9 指標の `yearFormat` は fiscal で「2023年度」と出る。水害統計の集計期間が年度か暦年かを原典の利用上の注意で確かめ、暦年なら定義を直して ranking-items を回す。
+- **残り**: 水害統計は暦年のとりまとめ (e-Stat の調査の説明「暦年単位でとりまとめております」。https://www.e-stat.go.jp/stat-search/files?toukei=00600590 を 2026-12-15 に確認。表題も「令和５年水害統計調査」)。develop で 9 指標の `yearFormat` を calendar に、取り込みの 2015 年以降の年名を「YYYY年」に直した。本番の題はまだ「2023年度」。次のリリースで main に入れたあと、`sync-snapshots.yml` を ranking-values、ranking-items (`ranking_image_keys` に 9 指標) の順に回し、`/ranking/flood-damage-total` の題が「2023年」になることを確かめる。R2 の `app/stats/flood-*/values.json` の年名は「年度」のまま残る (ランキングの表示は定義の yearFormat から作るので題には出ない。直すなら取り込みを回し直す)。
 - **2026-12-14 の試し実行**: リリース #1377 の後に `gh workflow run external-metric-ingest.yml --ref main -f ingest=flood-statistics -f dry_run=true` (run 49231429863)。GitHub Actions から e-Stat の原典 9 本の取得は通ったが、報告ファイルの置き場 `.local/verification/themes/` が無く ENOENT で止まった (R2 は無変更)。修正 (置き場を作ってから書く) は develop にあり、次の main のリリース後に同じコマンドで試し実行からやり直す。指標の定義には 2014 年以前の出典を `supplementalSources` (e-Stat 0003155647) で足した (データパックの出典表記の検査のため)。
 - **2026-11-30 の棚卸し**: 次の 1 段: 表-2 の Excel 1 本を開いて「-」の凡例を確かめる
 
