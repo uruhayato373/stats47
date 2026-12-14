@@ -1540,13 +1540,15 @@
         }
       ],
       "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003155647",
-          "cdCat01": "1100"
-        },
+        "kind": "external",
         "derived": false,
-        "configHash": "108e8ffc4853cc97"
+        "refetch": {
+          "statsDataId": "0003155647",
+          "cdCat01": "1100",
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "33b5bd6d4fc3cc74"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -1769,13 +1771,15 @@
         }
       ],
       "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003155647",
-          "cdCat01": "800"
-        },
+        "kind": "external",
         "derived": false,
-        "configHash": "49bc979e27c603c5"
+        "refetch": {
+          "statsDataId": "0003155647",
+          "cdCat01": "800",
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8d8779dd887bf37a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -1808,13 +1812,15 @@
         }
       ],
       "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003155647",
-          "cdCat01": "100"
-        },
+        "kind": "external",
         "derived": false,
-        "configHash": "5e4e7a43ad5332cc"
+        "refetch": {
+          "statsDataId": "0003155647",
+          "cdCat01": "100",
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8be821841406ccf7"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -1843,13 +1849,15 @@
         }
       ],
       "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003155647",
-          "cdCat01": "2600"
-        },
+        "kind": "external",
         "derived": false,
-        "configHash": "40106c16a8c57661"
+        "refetch": {
+          "statsDataId": "0003155647",
+          "cdCat01": "2600",
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1a79458f80b33dd2"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -1878,13 +1886,15 @@
         }
       ],
       "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003155647",
-          "cdCat01": "1500"
-        },
+        "kind": "external",
         "derived": false,
-        "configHash": "ae2796d0f41936f3"
+        "refetch": {
+          "statsDataId": "0003155647",
+          "cdCat01": "1500",
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "342fbe092eeecb30"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2107,13 +2117,15 @@
         }
       ],
       "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003155647",
-          "cdCat01": "1900"
-        },
+        "kind": "external",
         "derived": false,
-        "configHash": "7546b364d4015d4f"
+        "refetch": {
+          "statsDataId": "0003155647",
+          "cdCat01": "1900",
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4377fa75aef2e7cc"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2146,13 +2158,15 @@
         }
       ],
       "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003155647",
-          "cdCat01": "2500"
-        },
+        "kind": "external",
         "derived": false,
-        "configHash": "9693492140f8a818"
+        "refetch": {
+          "statsDataId": "0003155647",
+          "cdCat01": "2500",
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b3f19be0f8136e3b"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2181,13 +2195,15 @@
         }
       ],
       "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003155647",
-          "cdCat01": "1400"
-        },
+        "kind": "external",
         "derived": false,
-        "configHash": "f52b5c7d831b5b8c"
+        "refetch": {
+          "statsDataId": "0003155647",
+          "cdCat01": "1400",
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a19166b813473a0b"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2220,13 +2236,15 @@
         }
       ],
       "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003155647",
-          "cdCat01": "200"
-        },
+        "kind": "external",
         "derived": false,
-        "configHash": "d52ef62443297af7"
+        "refetch": {
+          "statsDataId": "0003155647",
+          "cdCat01": "200",
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "45116ea39c83c72c"
       },
       "dependencies": [],
       "normalizationDependencies": [

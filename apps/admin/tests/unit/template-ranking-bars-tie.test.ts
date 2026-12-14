@@ -15,7 +15,7 @@ describe('boundaryTieNote', () => {
   });
 
   it('stays silent when every tied area is shown or the groups cover all rows', () => {
-    expect(boundaryTieNote(ranks(Array.from({ length: 47 }, (_, i) => i + 1)), 5, '県')).toBe('');
+    expect(boundaryTieNote(ranks([...Array.from({ length: 46 }, (_, i) => i + 1), 47]), 5, '県')).toBe('');
     expect(boundaryTieNote(ranks([1, 1, 3, 3]), 2, '県')).toBe('');
   });
 });
