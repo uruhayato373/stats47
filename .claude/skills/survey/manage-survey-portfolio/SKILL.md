@@ -37,6 +37,7 @@ npx tsx .claude/scripts/surveys/build-survey-portfolio.ts        # 機械項目�
 npx tsx .claude/scripts/surveys/build-survey-portfolio.ts --set <surveyId> --lifecycle <status> --add-evidence <ref>
 npx tsx .claude/scripts/surveys/aggregate-survey-metrics.ts      # 56d 実測 (非重複 2 窓合算)
 npx tsx .claude/scripts/surveys/build-survey-portfolio.ts --add-experiment <file.json>
+npx tsx packages/ranking/src/scripts/build-survey-spec-report.ts [--json] [--out <path>]   # 調査ごとの仕様 (取り込む年・年の型・単位) と欠け (編集情報・周期・公表暦・テーマ・ブログ) の一覧。git の台帳だけを読み、何も書き換えない
 node .claude/scripts/surveys/evaluate-survey-experiments.mjs --schedule <id> <デプロイ日>  # startedAt + d7/28/56 期日を機械算出
 node .claude/scripts/surveys/evaluate-survey-experiments.mjs --check          # 実験期日到達分に実測を記録
 node .claude/scripts/surveys/evaluate-survey-experiments.mjs --verdict <id> <verdict> --evidence <ref>
