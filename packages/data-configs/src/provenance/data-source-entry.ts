@@ -43,7 +43,8 @@ export function getReferenceDataSource(id: keyof typeof referenceSources): DataS
   return { label: name, ...metadata, tables: [] };
 }
 
-function entryKey(entry: DataSourceEntry): string {
+/** `mergeDataSourceEntries` が同じ行とみなす鍵 (調査があれば調査、無ければ名前と URL)。 */
+export function dataSourceEntryKey(entry: DataSourceEntry): string {
   return entry.surveyId
     ? `survey:${entry.surveyId}`
     : `label:${entry.label}::${entry.url ?? ''}`;
@@ -55,7 +56,7 @@ export function mergeDataSourceEntries(
 ): DataSourceEntry[] {
   const merged = new Map<string, DataSourceEntry>();
   for (const entry of entries) {
-    const key = entryKey(entry);
+    const key = dataSourceEntryKey(entry);
     const current = merged.get(key);
     if (!current) {
       merged.set(key, { ...entry, tables: [...entry.tables] });

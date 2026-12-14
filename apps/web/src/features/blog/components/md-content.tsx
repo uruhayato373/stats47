@@ -23,6 +23,7 @@ import { SurfaceLinkCard, SurfaceSection } from "@/components/surface";
 import { AdRow, type AdRowCell } from "@/features/ads";
 import type { AffiliateCategory } from "@/features/ads/constants/affiliate-category";
 
+
 import { R2_PUBLIC_BASE_URL } from "@/config/site";
 
 import { injectAdRows } from "../lib/ad-row-positions";
@@ -31,9 +32,12 @@ import { blogR2Key } from "../r2-key";
 
 import { Callout } from "./Callout";
 import { toCalloutType } from "./callout-config";
+import { figureBaseOf, FigureSourceLine } from "./FigureSourceLine";
 import { preprocessCallouts } from "./md-preprocessor";
 import { RankingLinkCard } from "./RankingLinkCard";
 import { ResponsiveArticleImage } from "./ResponsiveArticleImage";
+
+import type { DataSourceEntry } from "@stats47/data-configs/data-source";
 
 /** 見出しの children から純粋なテキストを抽出 (TOC anchor 用) */
 function extractTextFromChildren(children: ReactNode): string {
@@ -58,6 +62,11 @@ interface MDContentProps {
      * 2・4・6 番目の直前に置く (`<ad-row index="N">`)。見出しが足りなければ本文の段は減らす
      */
     adRows?: AdRowCell[][];
+    /**
+     * 図ごとの出典 (図の名前 → 出典の行。snapshot の figureSources から作る)。渡されたときは図の直下に出典を出し、
+     * 本文に手書きした `<data-source>` タグは描かない。旧 snapshot (未指定) のときだけタグを従来どおり描く (CHART-SOURCE-DERIVE-01)
+     */
+    figureSources?: Record<string, readonly DataSourceEntry[]>;
 }
 
 interface ComponentProps {
@@ -69,6 +78,7 @@ function makeMdComponents(
     slug?: string,
     affiliateVertical?: AffiliateCategory | null,
     adRows?: AdRowCell[][],
+    figureSources?: Record<string, readonly DataSourceEntry[]>,
 ): Record<string, React.ComponentType<ComponentProps>> {
     return {
         // 見出し・リンクの見た目は globals.css の .blog-news-article が持つ (Soft Editorial)。
@@ -114,12 +124,17 @@ function makeMdComponents(
                     ? `${process.env.NEXT_PUBLIC_R2_PUBLIC_URL || R2_PUBLIC_BASE_URL}/${blogR2Key(slug, src)}`
                     : src;
             const isSvg = resolvedSrc.endsWith(".svg");
+            const base = figureBaseOf(src);
+            const sources = base ? figureSources?.[base] : undefined;
             return (
-                <span
-                    className={`block mt-2 overflow-x-hidden not-prose ${isSvg ? "-mx-4 md:mx-auto md:max-w-2xl" : "-mx-4"}`}
-                >
-                    <ResponsiveArticleImage src={resolvedSrc} alt={altText} />
-                </span>
+                <>
+                    <span
+                        className={`block mt-2 overflow-x-hidden not-prose ${isSvg ? "-mx-4 md:mx-auto md:max-w-2xl" : "-mx-4"}`}
+                    >
+                        <ResponsiveArticleImage src={resolvedSrc} alt={altText} />
+                    </span>
+                    {sources && <FigureSourceLine sources={sources} />}
+                </>
             );
         },
 
@@ -240,7 +255,8 @@ function makeMdComponents(
         // 本文の段が入らず、手置きの枠もスマホでは出ないので、スマホの本文に広告が無かった。今は全記事に本文の段を入れる
         "ad-slot": () => null,
 
-        "data-source": ({ url, label, year, note }: ComponentProps & { url?: string; label?: string; year?: string; note?: string }) => (
+        // 図ごとの出典をデータから出すときは、手書きのタグを描かない (名前・URL が導出した出典と食い違う 63 件があった)
+        "data-source": ({ url, label, year, note }: ComponentProps & { url?: string; label?: string; year?: string; note?: string }) => figureSources ? null : (
             <span className="google-anno-skip -mt-1 mb-6 flex justify-end not-prose">
                 <span className="inline-flex items-start gap-1.5 text-xs text-muted-foreground">
                     <BookOpenText className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden />
@@ -321,6 +337,7 @@ export function MDContent({
     relatedArticleTitles,
     affiliateVertical,
     adRows,
+    figureSources,
 }: MDContentProps) {
     const mdComponents = useMemo(
         () =>
@@ -328,8 +345,9 @@ export function MDContent({
                 slug,
                 affiliateVertical,
                 adRows,
+                figureSources,
             ),
-        [slug, affiliateVertical, adRows],
+        [slug, affiliateVertical, adRows, figureSources],
     );
     const endRow = adRows?.[adRows.length - 1];
     const processed = useMemo(

@@ -520,14 +520,6 @@ export function summarizeKpiTree({ nodes, week, asOf, gscHistory, ga4Finalized =
         return workContext
           ? { status: "ok", value: `${workContext.qualifyingSessions}`, previous: num(cyclePrev?.workContextSessions) == null ? null : `${num(cyclePrev.workContextSessions)}` }
           : { status: "missing", value: null, previous: null, note: "GA4 landing-context が無い" };
-      case "affiliate-yield":
-        if (!aff) return { status: "missing", value: null, previous: null, note: "ga4-affiliate-history.csv に全体行が無い" };
-        return {
-          status: affStale ? "stale" : "partial",
-          value: `GA4 ${aff.days}日 imp ${num(aff.impressions)}・click ${num(aff.clicks)}`,
-          previous: null,
-          note: `最終観測 ${aff.date}。収益効率 (確定収益/1,000 imp) は ASP 成果と合わせて NSM 節で判定する`,
-        };
       case "data-quality-pass-rate": {
         if (!dataQuality) return { status: "missing", value: null, previous: null, note: "ranking/integrity-audit.json が無い" };
         const stale = dataQuality.generatedAt && dataQuality.generatedAt.slice(0, 10) < addDaysIso(asOf, -OPS_WINDOW_DAYS);

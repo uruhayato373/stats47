@@ -141,7 +141,7 @@ const DISPLAY_TEXT_RULES = [
 
 /**
  * 管理画面に出す台帳の文 (狙い・条件・補足) が人に読める短文かを見る。ID・日付・節番号・出典は
- * 別の欄 (refs・basis) に置き、画面はリンクと詳細のパネルで出す (.claude/rules/admin-ui.md「表示する文」)。
+ * 別の欄 (refs・basis) に置き、画面はリンクと詳細のパネルで出す (.claude/rules/ui-components.md「表示する文」)。
  */
 function displayTextProblems(text, maxChars) {
   const value = String(text ?? '');

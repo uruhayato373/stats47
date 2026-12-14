@@ -9,11 +9,11 @@
 
 import { useCallback, useRef } from 'react';
 
-import { formatUnitForDisplay } from "@stats47/data-configs/unit";
+import { formatUnitForDisplay, parseUnit } from "@stats47/data-configs/unit";
 import { formatValueWithPrecision } from '@stats47/utils';
 import { estimateTextWidth, useD3Tooltip, useReadableFontSize } from '@stats47/visualization';
 
-import { distributionEdgeLabels, formatDistributionValue } from './distribution-edge-labels';
+import { distributionEdgeLabels, formatDistributionValue, formatDistributionValueWithUnit } from './distribution-edge-labels';
 
 export interface DistributionHistogramBin {
   x0: number;
@@ -90,8 +90,11 @@ function valueToX(value: number, bins: DistributionHistogramBin[]): number {
 }
 
 function binRangeLabel(bin: DistributionHistogramBin, unit: string): string {
-  if (bin.isOverflow) return `${formatDistributionValue(bin.x0)}${unit} 以上`;
-  if (bin.isUnderflow) return `${formatDistributionValue(bin.x1)}${unit} 未満`;
+  if (bin.isOverflow) return `${formatDistributionValueWithUnit(bin.x0, unit)} 以上`;
+  if (bin.isUnderflow) return `${formatDistributionValueWithUnit(bin.x1, unit)} 未満`;
+  if (parseUnit(unit).scaleExponent > 0) {
+    return `${formatDistributionValueWithUnit(bin.x0, unit)}〜${formatDistributionValueWithUnit(bin.x1, unit)}`;
+  }
   return `${formatDistributionValue(bin.x0)}〜${formatDistributionValue(bin.x1)}${unit}`;
 }
 
@@ -144,7 +147,9 @@ export function DistributionHistogram({
   const edges = distributionEdgeLabels(bins, unit);
   if (!edges) return null;
 
-  const medianLabel = `中央値 ${formatValueWithPrecision(median, precision)}${unit}`;
+  const medianLabel = parseUnit(unit).scaleExponent > 0
+    ? `中央値 ${formatDistributionValueWithUnit(median, unit)}`
+    : `中央値 ${formatValueWithPrecision(median, precision)}${unit}`;
   // 中央値が右寄りのときはラベルを線の左へ回す (右端で切らない)
   const medianLabelOnLeft =
     medianX + LABEL_GAP + estimateTextWidth(medianLabel, fontSize) > WIDTH - PAD_X;

@@ -12,7 +12,7 @@ const PAGE = readFileSync(
 describe('survey page featured ranking cards', () => {
   it('home/categoryと同じmodel resolverと共通componentだけを使う', () => {
     expect(PAGE).toContain('buildFeaturedRankingCardModel({');
-    expect(PAGE).toContain('values: valuesResult.data');
+    expect(PAGE).toContain('values: read.values.data');
     expect(PAGE).toContain('<FeaturedRankingCard');
     expect(PAGE).toContain('model={item.model}');
     expect(PAGE).not.toContain('topAreaName=');

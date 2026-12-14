@@ -102,6 +102,8 @@ export async function MunicipalityWardBreakdownSection({
       )}
       <div className="overflow-x-auto border border-border">
         <ValueTable
+          scrollRegion
+          ariaLabel={`${cityShortName}の行政区の内訳`}
           columns={[
             { key: 'ward', header: '行政区', rowHeader: true },
             ...metricKeys.map((key) => ({

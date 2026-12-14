@@ -8,7 +8,7 @@ import { strategyGateBoard } from "@/lib/server/strategy-gates";
 
 /**
  * 事業戦略 §5 のゲート表 (/strategy/status の「今週の判断」) を守る。
- * 画面は判定を作らず、既存の判定 (measurementGate・pilot readiness・売上の計測範囲) を読むだけにする。
+ * 画面は判定を作らず、既存の判定 (AdSense の内訳の週次記録・pilot readiness・売上の計測範囲) を読むだけにする。
  * 表の行が増減したら、判定元の対応を決め直すまでここで止める。
  */
 const REPO = path.resolve(__dirname, "../../../..");
@@ -17,7 +17,7 @@ const HEADER = ["Gate", "通過条件", "未達時"];
 const TABLE_ROWS = GATE_NAMES.map((name) => [name, `${name} の通過条件`, `${name} の未達時`]);
 const NO_PILOT = adminStatPilotProgress(null);
 const NO_INPUTS: GateInputs = {
-  measurementGate: null,
+  adsenseMeasurement: null,
   pilotReadiness: null,
   adsenseCoverage: null,
   adminStatPilot: NO_PILOT,
@@ -95,19 +95,18 @@ describe("事業戦略 §5 のゲート表", () => {
     expect(row.passCondition).toBe("02_事業戦略.md の §6 の T1〜T4 ゲートに従う");
   });
 
-  it("計測とアフィ横展開は既存のゲートの status をそのまま写し、ready だけを通過にする", () => {
+  it("計測は AdSense の内訳の判定を写し、アフィ横展開は既存のゲートの status を写して ready だけを通過にする", () => {
     const rows = gateRowsFromTable({ header: HEADER, rows: TABLE_ROWS });
     const board = buildGateBoard(rows, {
       ...NO_INPUTS,
-      measurementGate: { status: "ready", reasons: [], generatedAt: "2026-11-09T22:56:13.652Z" },
+      adsenseMeasurement: { state: "pass", note: "AdSense の内訳 3 本がそろっている (page type 2026-W49)" },
       pilotReadiness: { status: "blocked", reasons: ["a8-results-month-missing"], generatedAt: "2026-11-09T22:56:14.472Z" },
       adsenseCoverage: { state: "measured", note: "週次 CSV" },
       adminStatPilot: NO_PILOT,
     });
     const by = Object.fromEntries(board.rows.map((r) => [r.name, r]));
     expect(by["計測"]).toMatchObject({ state: "pass", href: "/ads/results" });
-    expect(by["計測"].note).toContain("status=ready");
-    expect(by["計測"].note).toContain("2026-11-09");
+    expect(by["計測"].note).toContain("2026-W49");
     expect(by["アフィ横展開"].state).toBe("fail");
     expect(by["アフィ横展開"].note).toContain("a8-results-month-missing");
     expect(by["AdSense"]).toMatchObject({ state: "pass", href: "/strategy/revenue" });
@@ -119,13 +118,11 @@ describe("事業戦略 §5 のゲート表", () => {
     const board = buildGateBoard(rows, {
       ...NO_INPUTS,
       asOf: "2026-12-10T00:00:00Z",
-      measurementGate: { status: "ready", reasons: [], generatedAt: "2026-12-01T00:00:00Z" },
-      pilotReadiness: { status: "ready", reasons: [], generatedAt: "2026-12-03T00:00:00Z" },
+      pilotReadiness: { status: "ready", reasons: [], generatedAt: "2026-12-01T00:00:00Z" },
     });
     const by = Object.fromEntries(board.rows.map((r) => [r.name, r]));
-    expect(by["計測"].state).toBe("no-source");
-    expect(by["計測"].note).toContain("9 日前 (2026-12-01)");
-    expect(by["アフィ横展開"].state).toBe("pass");
+    expect(by["アフィ横展開"].state).toBe("no-source");
+    expect(by["アフィ横展開"].note).toContain("9 日前 (2026-12-01)");
   });
 
   it("売上の計測範囲が unmeasured なら AdSense は未達にする", () => {
@@ -138,7 +135,7 @@ describe("事業戦略 §5 のゲート表", () => {
     const rows = gateRowsFromTable({ header: HEADER, rows: TABLE_ROWS });
     const board = buildGateBoard(rows, {
       ...NO_INPUTS,
-      measurementGate: { status: "unknown", reasons: [], generatedAt: null },
+      adsenseMeasurement: null,
       pilotReadiness: null,
       adsenseCoverage: null,
       adminStatPilot: NO_PILOT,

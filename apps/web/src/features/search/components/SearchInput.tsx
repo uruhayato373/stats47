@@ -49,10 +49,11 @@ export function SearchInput({
                 {value && (
                     <button
                         type="button"
+                        aria-label="検索語を消す"
                         onClick={handleClear}
                         className="absolute right-20 top-1/2 -translate-y-1/2 p-1 text-muted-foreground hover:text-foreground"
                     >
-                        <X className="h-4 w-4" />
+                        <X className="h-4 w-4" aria-hidden="true" />
                     </button>
                 )}
                 <Button type="submit" className="absolute right-1 top-1 bottom-1">

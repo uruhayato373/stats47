@@ -34,7 +34,7 @@ function Block({ title, children }: { title: string; children: React.ReactNode }
 
 /**
  * 領域の名前を押すと右から開く詳細。表には狙いの 1 文だけを置き、条件・補足・KPI の目標・関連カード・出典はここに出す
- * (表の 1 マスに詰めない。.claude/rules/admin-ui.md「表示する文」)。
+ * (表の 1 マスに詰めない。.claude/rules/ui-components.md「表示する文」)。
  */
 export function LaneDetail({ lane }: { lane: LaneDetailData }) {
   const [open, setOpen] = useState(false);

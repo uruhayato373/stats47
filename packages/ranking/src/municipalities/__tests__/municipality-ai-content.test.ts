@@ -103,6 +103,30 @@ describe('市区町村ランキングの解説の監査', () => {
     expect(facts.median).toBe(-0.4);
   });
 
+  it('同じ順位が上位・下位 100 件の境目をまたぐ側は県ごとの数を作らず、境目の順位と同順位の数を残す', () => {
+    // 1〜99 位は値が別々、100〜105 位の 6 自治体が同じ値 (同順位 100 位) → 上位の境目をまたぐ
+    const many = Array.from({ length: 300 }, (_, i) => {
+      const value = i < 99 ? 1000 - i : i < 105 ? 500 : 400 - i;
+      return { areaCode: String(10000 + i), areaName: `${i % 2 ? '北海道' : '青森県'} 町${i}`, prefectureCode: '01000', value, rank: 0 };
+    });
+    many.forEach((row, i) => { row.rank = i > 0 && many[i - 1].value === row.value ? many[i - 1].rank : i + 1; });
+    const tied = buildMunicipalityAiFacts(
+      { ...item, entityCount: 300 } as MunicipalityRankingItemSnapshot,
+      { ...values, count: 300, values: many }
+    );
+    expect(tied.topBoundaryTie).toEqual({ rank: 100, value: 500, count: 6 });
+    expect(tied.prefectureInTop).toEqual([]);
+    // 下位 100 件の境目 (201 位と 200 位) は値が違うので数える
+    expect(tied.bottomBoundaryTie).toBeNull();
+    expect(tied.prefectureInBottom.reduce((sum, entry) => sum + entry.count, 0)).toBe(100);
+  });
+
+  it('同じ順位が境目をまたがないときは県ごとの数をそのまま作る', () => {
+    const facts = buildMunicipalityAiFacts(item, values);
+    expect(facts.topBoundaryTie).toBeNull();
+    expect(facts.bottomBoundaryTie).toBeNull();
+  });
+
   it('形の違う JSON を受け付けない', () => {
     expect(() => parseMunicipalityAiContent({ ...content, faq: [{ question: 'Q' }] })).toThrow();
     expect(parseMunicipalityAiContent(JSON.parse(JSON.stringify(content))).rankingKey).toBe(content.rankingKey);

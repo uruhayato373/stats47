@@ -104,3 +104,17 @@ test('取得レシピの無い値は通さない (R2 の値が指標定義より
 
   assert.throws(() => verifyIngestReport(report, read), /recipe is missing/);
 });
+
+test('値の無い県 (null) は、報告が件数を宣言した公開中の行だけ通し、宣言と食い違えば通さない', () => {
+  const full = payload();
+  const rows = [{ ...full.rows[0], value: null, rank: null }, ...full.rows.slice(1)];
+  const withNull = (declared) => staged({ ...full, rows }, { files: [{ key: KEY, sha256: sha(JSON.stringify({ ...full, rows })), ...(declared === undefined ? {} : { preservedNullRows: declared }) }] });
+
+  assert.deepEqual(verifyIngestReport(withNull(1).report, withNull(1).read), [KEY]);
+  assert.throws(() => verifyIngestReport(withNull(undefined).report, withNull(undefined).read), /report declares 0/);
+  assert.throws(() => verifyIngestReport(withNull(2).report, withNull(2).read), /report declares 2/);
+
+  const ranked = [{ ...full.rows[0], value: null, rank: 3 }, ...full.rows.slice(1)];
+  const rankedStaged = staged({ ...full, rows: ranked }, { files: [{ key: KEY, sha256: sha(JSON.stringify({ ...full, rows: ranked })), preservedNullRows: 1 }] });
+  assert.throws(() => verifyIngestReport(rankedStaged.report, rankedStaged.read), /null value must have null rank/);
+});

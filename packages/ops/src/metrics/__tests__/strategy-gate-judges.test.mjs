@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { judgeProductExpansionGate, judgeTrafficGate, parseTrafficGates, TRAFFIC_PASS_PHASE } from "../strategy-gate-judges.mjs";
+import { judgeAdsenseMeasurementGate, judgeProductExpansionGate, judgeTrafficGate, parseTrafficGates, TRAFFIC_PASS_PHASE } from "../strategy-gate-judges.mjs";
 
 const TABLE = {
   header: ["Phase", "到達ゲート", "中心課題"],
@@ -55,4 +55,17 @@ test("商品横展開は pilot の全行に指標・判定日・停止条件が�
   assert.equal(fail.state, "fail");
   assert.deepEqual(fail.lacking, ["B: 判定日・停止条件なし"]);
   assert.equal(judgeProductExpansionGate([]).state, "no-source");
+});
+
+test("計測: AdSense の内訳 3 本に判定日の 2 週前までの行があれば通過、1 本でも古いか読めなければ未達", () => {
+  const fresh = { label: "page type", weeks: ["2026-W48", "2026-W49"] };
+  const asOf = "2026-12-13T00:00:00Z"; // 2026-W50
+  const pass = judgeAdsenseMeasurementGate({ breakdowns: [fresh, { ...fresh, label: "device" }, { ...fresh, label: "placement" }], asOf });
+  assert.equal(pass.state, "pass");
+  assert.match(pass.note, /page type 2026-W49/);
+  const stale = judgeAdsenseMeasurementGate({ breakdowns: [fresh, { label: "device", weeks: ["2026-W45"] }, { label: "placement", weeks: null }], asOf });
+  assert.equal(stale.state, "fail");
+  assert.match(stale.note, /device: 最新が 2026-W45 で 5 週前/);
+  assert.match(stale.note, /placement: 記録を読めない/);
+  assert.equal(judgeAdsenseMeasurementGate({ breakdowns: [], asOf }).state, "no-source");
 });

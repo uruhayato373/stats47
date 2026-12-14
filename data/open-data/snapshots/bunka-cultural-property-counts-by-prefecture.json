@@ -7,7 +7,7 @@
       "version": "2026-12-01",
       "sha256": "7b302c5f60b9f94b04b56a7fb453dd9e484c9e7c3e2fbc51c30db4c977d02f6b",
       "recipeSha256": "bb002dc941e992d03753ee6cc3fb8eb8460e8852a3bf4a6f9cf0dd7ea53d2b61",
-      "retrievedAt": "2026-12-12T07:46:43.141Z",
+      "retrievedAt": "2026-12-13T06:04:29.250Z",
       "license": {
         "name": "公共データ利用規約 (第1.0版) 準拠 (文部科学省ウェブサイト利用規約。bunka.go.jp を含む)",
         "commercialUse": "allowed",
@@ -22,7 +22,7 @@
           "sha256": "d9b38313f124461f8f7e9a6db8895e572d6b213e500129051d71f631edb47ba7",
           "bytes": 22360,
           "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-          "retrievedAt": "2026-12-12T07:46:39.211Z"
+          "retrievedAt": "2026-12-13T06:04:25.819Z"
         },
         {
           "key": "open-data/raw/bunka-cultural-property-counts-by-prefecture/2026-12-01/0002.xlsx",
@@ -30,7 +30,7 @@
           "sha256": "59d4681c39d8e2dce580a617cb09a70664d516fc0ff9154e3dc0aa5e72330b06",
           "bytes": 16126,
           "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-          "retrievedAt": "2026-12-12T07:46:40.149Z"
+          "retrievedAt": "2026-12-13T06:04:26.246Z"
         },
         {
           "key": "open-data/raw/bunka-cultural-property-counts-by-prefecture/2026-12-01/0003.xlsx",
@@ -38,7 +38,7 @@
           "sha256": "08ee214d701881cb2d99a827e03a9359ae8f024d855590ea4715fa2df6d62d5c",
           "bytes": 21655,
           "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-          "retrievedAt": "2026-12-12T07:46:41.145Z"
+          "retrievedAt": "2026-12-13T06:04:27.247Z"
         },
         {
           "key": "open-data/raw/bunka-cultural-property-counts-by-prefecture/2026-12-01/0004.xlsx",
@@ -46,7 +46,7 @@
           "sha256": "a0c181c63630a70111fb402cc9f04efaa5fac7eebadd720e0d523c3369e1d0f1",
           "bytes": 19997,
           "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-          "retrievedAt": "2026-12-12T07:46:42.142Z"
+          "retrievedAt": "2026-12-13T06:04:28.250Z"
         },
         {
           "key": "open-data/raw/bunka-cultural-property-counts-by-prefecture/2026-12-01/0005.xlsx",
@@ -54,13 +54,13 @@
           "sha256": "895de2c3a3605ed58abc4be25e638bce36625e3b7a9b71b6fadc1e502617b3a8",
           "bytes": 19668,
           "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-          "retrievedAt": "2026-12-12T07:46:43.141Z"
+          "retrievedAt": "2026-12-13T06:04:29.250Z"
         }
       ],
       "manifestKey": "open-data/raw/bunka-cultural-property-counts-by-prefecture/2026-12-01/manifest.json",
-      "manifestSha256": "333028a12f97bd8342e836a9c5bb7f49fbd2fae0161a6a5f8ab5d31ad44709a4",
+      "manifestSha256": "06e58b098966a580e0c17c62101420ebf32e83143aa6a93e824062c261d51884",
       "bytes": 99806,
-      "status": "staged"
+      "status": "archived"
     }
   ]
 }

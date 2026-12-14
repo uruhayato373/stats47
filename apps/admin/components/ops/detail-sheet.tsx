@@ -6,7 +6,7 @@ import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from "
 
 /**
  * 表の行の名前を押すと右から開く詳細のパネル。表には判断に要る列だけを置き、条件・補足・履歴・出典はここへ出す
- * (表の 1 マスに詰めない。.claude/rules/admin-ui.md「表示する文」。見本は components/strategy/lane-detail.tsx)。
+ * (表の 1 マスに詰めない。.claude/rules/ui-components.md「表示する文」。見本は components/strategy/lane-detail.tsx)。
  * 中身 (children) はサーバーで組み立てて渡す。
  */
 export function DetailSheet({

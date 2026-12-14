@@ -27,6 +27,8 @@ const facts: MunicipalityAiFacts = {
   prefectureInTop: [{ prefecture: "東京都", count: 20 }],
   prefectureInBottom: [{ prefecture: "北海道", count: 30 }],
   topSpan: 100,
+  topBoundaryTie: null,
+  bottomBoundaryTie: null,
 };
 const metric = { title: "出生数", description: "1年間に出生した子の数です。", unit: "人" };
 
@@ -65,6 +67,27 @@ describe("市区町村の解説の prompt", () => {
     expect(critic).toContain("政令指定都市の行政区");
     expect(critic).toContain("1年間に出生した子の数です。");
     expect(buildMunicipalityCommentaryPrompt(facts, metric)).toContain("政令指定都市の行政区");
+  });
+});
+
+describe("同じ順位が境目をまたぐとき (MUNI-AI-FACTS-TIES-01)", () => {
+  const metric = { title: "出生数", description: "", unit: "人" };
+
+  it("またぐ側は県ごとの数の代わりに数えない旨と境目の同順位の数を渡し、書き方を指示する", () => {
+    const prompt = buildMunicipalityCommentaryPrompt(
+      { ...facts, prefectureInBottom: [], bottomBoundaryTie: { rank: 1266, value: 0, count: 476 } },
+      metric,
+    );
+    expect(prompt).toContain('"下位100自治体の県ごとの数": "同じ順位の自治体が境目をまたぐため数えない"');
+    expect(prompt).toContain('"下位100の境目で同じ順位の自治体"');
+    expect(prompt).toContain('"count": 476');
+    expect(prompt).toContain("県ごとの数を書かない");
+  });
+
+  it("またがないときは県ごとの数を渡し、同順位の指示を出さない", () => {
+    const prompt = buildMunicipalityCommentaryPrompt(facts, metric);
+    expect(prompt).not.toContain("境目をまたぐ");
+    expect(prompt).toContain('"prefecture": "北海道"');
   });
 });
 

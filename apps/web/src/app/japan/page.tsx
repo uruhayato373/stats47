@@ -1,6 +1,7 @@
 import { hrefFor } from '@stats47/data-configs/content/href';
 import { japanThemeDestination, listJapanCatalogThemes } from '@stats47/data-configs/geo-scope';
 import { THEME_CATALOGS } from '@stats47/data-configs/theme-catalog';
+import { ChevronRight } from 'lucide-react';
 
 import { PageShell, PageHeader, Breadcrumbs } from '@/components/layout';
 import { StatisticsScopeNav } from '@/components/navigation';
@@ -67,11 +68,16 @@ export default function JapanHubPage() {
               <h3 className="text-base font-semibold text-foreground">
                 {theme.title}
               </h3>
-              <p className="mt-1 text-sm text-muted-foreground line-clamp-2">
+              {/* 説明は注記を含むので途中で切らない (2 行で切ると 44 枚中 29 枚が文の途中で終わっていた。UI-FIX-OTHER-JAPAN-20261212) */}
+              <p className="mt-1 text-sm text-muted-foreground">
                 {theme.description}
               </p>
-              <p className="mt-2 text-xs text-muted-foreground">
-                {theme.metricCount} 指標
+              <p className="mt-2 flex items-center justify-between text-xs text-muted-foreground">
+                <span>{theme.metricCount} 指標</span>
+                <span className="flex items-center text-primary" aria-hidden="true">
+                  テーマを見る
+                  <ChevronRight className="size-3.5" />
+                </span>
               </p>
             </SurfaceLinkCard>
           ))}

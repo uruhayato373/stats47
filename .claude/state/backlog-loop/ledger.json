@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T03:39:09.605Z",
+  "updatedAt": "2026-12-13T23:07:39.307Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -17903,6 +17903,1040 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-12-06T03:39:09.605Z"
+    },
+    "DEPS-CSS-WHAT-01": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T08:48:34.708Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm audit --omit=dev --audit-level=low"
+            ],
+            "pass": true
+          },
+          "evidence": "npm audit 0 件・css-what 8.1.0 (overrides)。PR #1349 (develop→main) の Security Scan が SUCCESS",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T08:48:34.708Z"
+    },
+    "DEPS-UNZIPPER-ZIPSLIP-01": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T08:48:34.737Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "node .claude/scripts/lib/check-dependency-audit.mjs"
+            ],
+            "pass": true
+          },
+          "evidence": "ゲート通過 (high/critical 0 件)・npm ls unzipper は全て 0.12.5。PR #1349 の Security Scan が SUCCESS",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T08:48:34.737Z"
+    },
+    "DEPS-PICOMATCH-REDOS-01": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T08:48:34.761Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "node .claude/scripts/lib/check-dependency-audit.mjs"
+            ],
+            "pass": true
+          },
+          "evidence": "ゲート通過 (例外で通過 0 件)・picomatch 4.0.7/2.3.2。PR #1349 の Security Scan が SUCCESS",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T08:48:34.761Z"
+    },
+    "CI-PR-TARGET-BLOCKED-01": {
+      "class": "misconception-close",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T08:48:34.786Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "gh run list --workflow deploy-workers.yml -L 4",
+              "gh run list --workflow post-deploy-smoke.yml -L 5"
+            ],
+            "pass": true
+          },
+          "evidence": "12-13 の main への push 3 回で deploy-workers が手を触れずに success、続けて post-deploy-smoke が workflow_run で起動 (run 49070702328 ほか)。Smoke の失敗は別原因 (#1343 で外した文化財の節を探す古い対象) で、同じコミットで spec から外した",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T08:48:34.786Z"
+    },
+    "BLOG-DATA-EXEC-CODE-RULE-01": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T08:48:34.810Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "grep -n 'data/. に置くのは JSON' .claude/rules/blog-data-schema.md"
+            ],
+            "pass": true
+          },
+          "evidence": "11-30 のオーナー決定 (JSON だけ) を blog-data-schema.md §1 に 1 段落で書いた。送り箱に data/*.mjs は 0 件",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T08:48:34.810Z"
+    },
+    "LOCAL-SQLITE-BINDINGS-01": {
+      "class": "test-fix",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T08:48:34.834Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx vitest run packages/gis/src/mlit-ksj/__tests__/disposable-catalog-db.test.ts"
+            ],
+            "pass": true
+          },
+          "evidence": "修正前は bindings が無く 2 件 red (カードの観測)。npm rebuild better-sqlite3 のあと 2 件 passed",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T08:48:34.834Z"
+    },
+    "UI-FIX-BLOG-ARTICLE-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T08:51:27.553Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-BLOG-ARTICLE-20261206.txt",
+              "node --import tsx --test packages/ops/src/page-quality/__tests__/ui-checks.test.mjs"
+            ],
+            "pass": true
+          },
+          "evidence": "10 件すべて処理済み (by-design)。欠けは図の -dark.svg / -mobile.svg だけで画面は元の図に戻す。検査の代替表示の一覧に足し、テスト 10 件 pass",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T08:51:27.553Z"
+    },
+    "CRITIC-PATTERN-STYLE": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T08:52:10.615Z",
+          "runId": null,
+          "model": "fable",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx vitest run packages/ai-content",
+              "grep -n promotedAt .claude/config/critic-finding-types.json"
+            ],
+            "pass": true
+          },
+          "evidence": "割合の差はポイントで書く規約を blog-quality-standards.md と書き手の指示 (blog-article-prompt.ts) に入れ、style に promotedAt 2026-12-13 を書いた。ai-content のテスト 138 件 pass",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T08:52:10.615Z"
+    },
+    "UI-FIX-BLOG-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:03:45.913Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-BLOG-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "束の指摘すべて処理済み。a11y は本番を広告を止めて axe で測り自前 0 件 (残りは AdSense の iframe #aswift_*)・/geo と市区町村の表は修正 (develop)・スマホの高さは閾値の古さとして PAGE-HEIGHT-BUDGET-01 へ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:03:45.913Z"
+    },
+    "UI-FIX-CATEGORY-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:03:45.937Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-CATEGORY-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "束の指摘すべて処理済み。a11y は本番を広告を止めて axe で測り自前 0 件 (残りは AdSense の iframe #aswift_*)・/geo と市区町村の表は修正 (develop)・スマホの高さは閾値の古さとして PAGE-HEIGHT-BUDGET-01 へ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:03:45.937Z"
+    },
+    "UI-FIX-GEO-ANALYSIS-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:03:45.961Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-GEO-ANALYSIS-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "束の指摘すべて処理済み。a11y は本番を広告を止めて axe で測り自前 0 件 (残りは AdSense の iframe #aswift_*)・/geo と市区町村の表は修正 (develop)・スマホの高さは閾値の古さとして PAGE-HEIGHT-BUDGET-01 へ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:03:45.961Z"
+    },
+    "UI-FIX-HOME-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:03:45.987Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-HOME-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "束の指摘すべて処理済み。a11y は本番を広告を止めて axe で測り自前 0 件 (残りは AdSense の iframe #aswift_*)・/geo と市区町村の表は修正 (develop)・スマホの高さは閾値の古さとして PAGE-HEIGHT-BUDGET-01 へ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:03:45.987Z"
+    },
+    "UI-FIX-MUNICIPALITY-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:03:46.011Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-MUNICIPALITY-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "束の指摘すべて処理済み。a11y は本番を広告を止めて axe で測り自前 0 件 (残りは AdSense の iframe #aswift_*)・/geo と市区町村の表は修正 (develop)・スマホの高さは閾値の古さとして PAGE-HEIGHT-BUDGET-01 へ",
+          "failReason": null,
+          "followUps": []
+        },
+        {
+          "at": "2026-12-13T09:06:20.830Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-MUNICIPALITY-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "市区町村の表を狭い幅で収め (375px で 26 表とも横スクロールなし)・表に scrollRegion を付け axe 違反 0 (localhost)。スマホの高さの閾値の古さはオーナー判断として PAGE-HEIGHT-BUDGET-01 へ切り出した",
+          "failReason": null,
+          "followUps": [
+            "PAGE-HEIGHT-BUDGET-01"
+          ]
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:06:20.830Z"
+    },
+    "UI-FIX-PREFECTURE-DETAIL-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:03:46.036Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-PREFECTURE-DETAIL-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "束の指摘すべて処理済み。a11y は本番を広告を止めて axe で測り自前 0 件 (残りは AdSense の iframe #aswift_*)・/geo と市区町村の表は修正 (develop)・スマホの高さは閾値の古さとして PAGE-HEIGHT-BUDGET-01 へ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:03:46.036Z"
+    },
+    "UI-FIX-PREFECTURE-LIST-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:03:46.063Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-PREFECTURE-LIST-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "束の指摘すべて処理済み。a11y は本番を広告を止めて axe で測り自前 0 件 (残りは AdSense の iframe #aswift_*)・/geo と市区町村の表は修正 (develop)・スマホの高さは閾値の古さとして PAGE-HEIGHT-BUDGET-01 へ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:03:46.063Z"
+    },
+    "UI-FIX-SURVEY-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:03:46.089Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-SURVEY-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "束の指摘すべて処理済み。a11y は本番を広告を止めて axe で測り自前 0 件 (残りは AdSense の iframe #aswift_*)・/geo と市区町村の表は修正 (develop)・スマホの高さは閾値の古さとして PAGE-HEIGHT-BUDGET-01 へ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:03:46.089Z"
+    },
+    "UI-FIX-THEME-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:03:46.114Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-THEME-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "束の指摘すべて処理済み。a11y は本番を広告を止めて axe で測り自前 0 件 (残りは AdSense の iframe #aswift_*)・/geo と市区町村の表は修正 (develop)・スマホの高さは閾値の古さとして PAGE-HEIGHT-BUDGET-01 へ",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:03:46.114Z"
+    },
+    "UI-FIX-RANKING-KAKEI-CITY-20261206": {
+      "class": "mechanical-gate",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:04:19.856Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-RANKING-KAKEI-CITY-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "指摘 1 件は AdSense の広告の原稿 (自前のコードに「詳細を見る」は無い)。置き場所と形式の判断として ADSENSE-FORMAT-EXPERIMENT-01 を担当にした (owner)",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:04:19.856Z"
+    },
+    "UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-20261206": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:06:00.827Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx vitest run apps/web/src/components/charts",
+              "npx tsc -p apps/web/tsconfig.json --noEmit",
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-20261206.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "分布図の目盛りを本文と同じ万・億・兆に (167万百万円→1.7兆円、localhost で確認)・濃い棒の注記を追加・テスト 3 件追加",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:06:00.827Z"
+    },
+    "UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-TOKYO-20261212": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:06:01.116Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx vitest run apps/web/src/components/charts",
+              "npx tsc -p apps/web/tsconfig.json --noEmit",
+              "npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-OTHER-MUNICIPALITIES-PREF-RANKING-TOKYO-20261212.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "分布図の目盛りを本文と同じ万・億・兆に (167万百万円→1.7兆円、localhost で確認)・濃い棒の注記を追加・テスト 3 件追加",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:06:01.116Z"
+    },
+    "UI-FIX-RANKING-20261206": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:14:46.781Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "apps/web vitest (charts/ranking/search/content-navigation)",
+              "tsc apps/web",
+              "localhost 375px 実測"
+            ],
+            "pass": true
+          },
+          "evidence": "ui-findings --assert-handled data/page-quality/backlog-batches/UI-FIX-RANKING-20261206.txt が全件処理済み",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:14:46.781Z"
+    },
+    "UI-FIX-CATEGORY-LANDWEATHER-20261206": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:14:46.805Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "apps/web vitest (charts/ranking/search/content-navigation)",
+              "tsc apps/web",
+              "localhost 375px 実測"
+            ],
+            "pass": true
+          },
+          "evidence": "ui-findings --assert-handled data/page-quality/backlog-batches/UI-FIX-CATEGORY-LANDWEATHER-20261206.txt が全件処理済み",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:14:46.805Z"
+    },
+    "UI-FIX-OTHER-JAPAN-20261212": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:14:46.829Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "apps/web vitest (charts/ranking/search/content-navigation)",
+              "tsc apps/web",
+              "localhost 375px 実測"
+            ],
+            "pass": true
+          },
+          "evidence": "ui-findings --assert-handled data/page-quality/backlog-batches/UI-FIX-OTHER-JAPAN-20261212.txt が全件処理済み",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:14:46.829Z"
+    },
+    "UI-FIX-OTHER-MUNICIPALITIES-THEME-20261206": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:14:46.854Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "apps/web vitest (charts/ranking/search/content-navigation)",
+              "tsc apps/web",
+              "localhost 375px 実測"
+            ],
+            "pass": true
+          },
+          "evidence": "ui-findings --assert-handled data/page-quality/backlog-batches/UI-FIX-OTHER-MUNICIPALITIES-THEME-20261206.txt が全件処理済み",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:14:46.854Z"
+    },
+    "UI-FIX-OTHER-SEARCH-20261206": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:14:46.878Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "apps/web vitest (charts/ranking/search/content-navigation)",
+              "tsc apps/web",
+              "localhost 375px 実測"
+            ],
+            "pass": true
+          },
+          "evidence": "ui-findings --assert-handled data/page-quality/backlog-batches/UI-FIX-OTHER-SEARCH-20261206.txt が全件処理済み",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:14:46.878Z"
+    },
+    "UI-FIX-SURVEY-INDEX-20261212": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:14:46.901Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "apps/web vitest (charts/ranking/search/content-navigation)",
+              "tsc apps/web",
+              "localhost 375px 実測"
+            ],
+            "pass": true
+          },
+          "evidence": "ui-findings --assert-handled data/page-quality/backlog-batches/UI-FIX-SURVEY-INDEX-20261212.txt が全件処理済み",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:14:46.901Z"
+    },
+    "UI-FIX-OTHER-20261206": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:14:46.925Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "apps/web vitest (charts/ranking/search/content-navigation)",
+              "tsc apps/web",
+              "localhost 375px 実測"
+            ],
+            "pass": true
+          },
+          "evidence": "ui-findings --assert-handled data/page-quality/backlog-batches/UI-FIX-OTHER-20261206.txt が全件処理済み",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:14:46.925Z"
+    },
+    "GSC-COV-SITEMAP-20261205": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T09:24:36.937Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "node .claude/scripts/gsc/build-coverage-queue.mjs --assert-handled data/gsc/coverage-remediation/backlog-batches/GSC-COV-SITEMAP-20261205.txt"
+            ],
+            "pass": true
+          },
+          "evidence": "2026-12-10 に 917 件を by-design 記録済み。2026-12-13 に検証コマンドが 10 件すべて処理済み",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T09:24:36.937Z"
+    },
+    "MUNI-AI-FACTS-TIES-01": {
+      "class": "impl-large",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T22:33:40.690Z",
+          "runId": null,
+          "model": "sonnet",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": 15.33,
+          "gate": {
+            "commands": [
+              "npx vitest run packages/ranking/src/municipalities packages/ai-content/src/services/__tests__/municipality-commentary-prompt.test.ts",
+              "npx tsc --noEmit -p packages/ranking/tsconfig.json",
+              "npx tsc --noEmit -p packages/ai-content/tsconfig.json",
+              "npm run check-datasets"
+            ],
+            "pass": true
+          },
+          "evidence": "同点が境目をまたぐ側の県別の数を作らない実装とテスト。344 件を Sonnet×Sonnet で書き直し (339 件の run で 338 通過・1 件は再試行で通過、計 $15.33 API 換算)。本番の配信値で 718 件を監査し直して 718/718 通過 (変更前も 718/718)",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T22:33:40.690Z"
+    },
+    "CHART-SOURCE-DERIVE-01": {
+      "class": "impl-large",
+      "status": "completed",
+      "sourceFile": null,
+      "title": null,
+      "attempts": [
+        {
+          "at": "2026-12-13T23:07:39.307Z",
+          "runId": null,
+          "model": "opus",
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npx vitest run src/features/blog src/__tests__/data-source-contract.test.ts (apps/web); npx tsc --noEmit -p apps/web/tsconfig.json; npm run design-system:check -w apps/web"
+            ],
+            "pass": true
+          },
+          "evidence": "0ba2a83ae: figureSources を snapshot に焼き図の直下に source.json 由来の出典を出し data-source タグを描かない (食い違い 63 件を表示から除去、24 記事で導出を確認、localhost 3 記事で確認)。③ 機能別の固定出典 12 件を data-source-contract.test.ts の表で監査 (調査マスタの正式名を含むことを検査)。④ 定期の到達性監査は足さない: ブログのタグは描かれなくなり、残る固定 URL は 2 件で表に載る。本番の確認は BLOG-CTR-TITLE",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-13T23:07:39.307Z"
     }
   }
 }

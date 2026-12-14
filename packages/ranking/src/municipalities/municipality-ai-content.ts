@@ -53,6 +53,18 @@ export interface MunicipalityAiFacts {
   prefectureInTop: Array<{ prefecture: string; count: number }>;
   prefectureInBottom: Array<{ prefecture: string; count: number }>;
   topSpan: number;
+  /**
+   * 境目の順位が範囲の外にも続く (同じ順位の自治体が上位・下位 TOP_SPAN 件の境目をまたぐ) ときの、その順位・値・
+   * 同じ順位の自治体の数。このとき該当する側の県ごとの数は並び順で切っただけになるので空にする (MUNI-AI-FACTS-TIES-01)。
+   */
+  topBoundaryTie: MunicipalityAiBoundaryTie | null;
+  bottomBoundaryTie: MunicipalityAiBoundaryTie | null;
+}
+
+export interface MunicipalityAiBoundaryTie {
+  rank: number;
+  value: number;
+  count: number;
 }
 
 export const MUNICIPALITY_AI_TOP_SPAN = 100;
@@ -75,6 +87,18 @@ function countByPrefecture(values: readonly MunicipalityRankingValue[]) {
     .sort((a, b) => b.count - a.count || a.prefecture.localeCompare(b.prefecture, 'ja'));
 }
 
+/** 境目の行 (`inside`) と範囲の外の隣 (`outside`) が同じ順位なら、その順位を分け合う自治体の数を返す */
+function boundaryTie(
+  ranked: readonly MunicipalityRankingValue[],
+  inside: number,
+  outside: number
+): MunicipalityAiBoundaryTie | null {
+  const edge = ranked[inside];
+  const next = ranked[outside];
+  if (!edge || !next || edge.rank !== next.rank) return null;
+  return { rank: edge.rank, value: edge.value, count: ranked.filter((value) => value.rank === edge.rank).length };
+}
+
 function median(sorted: readonly number[]): number {
   const middle = Math.floor(sorted.length / 2);
   return sorted.length % 2 === 1 ? sorted[middle] : (sorted[middle - 1] + sorted[middle]) / 2;
@@ -88,6 +112,9 @@ export function buildMunicipalityAiFacts(
   const ranked = [...values.values].sort((a, b) => a.rank - b.rank || a.areaCode.localeCompare(b.areaCode));
   const toEntry = (value: MunicipalityRankingValue) => ({ rank: value.rank, areaName: value.areaName, value: value.value });
   const numbers = ranked.map((value) => value.value).sort((a, b) => a - b);
+  const span = MUNICIPALITY_AI_TOP_SPAN;
+  const topBoundaryTie = boundaryTie(ranked, span - 1, span);
+  const bottomBoundaryTie = boundaryTie(ranked, ranked.length - span, ranked.length - span - 1);
   return {
     rankingKey: values.rankingKey,
     title: item.subtitle ? `${item.title}（${item.subtitle}）` : item.title,
@@ -103,9 +130,11 @@ export function buildMunicipalityAiFacts(
     positiveCount: numbers.filter((value) => value > 0).length,
     negativeCount: numbers.filter((value) => value < 0).length,
     zeroCount: numbers.filter((value) => value === 0).length,
-    prefectureInTop: countByPrefecture(ranked.slice(0, MUNICIPALITY_AI_TOP_SPAN)),
-    prefectureInBottom: countByPrefecture(ranked.slice(-MUNICIPALITY_AI_TOP_SPAN)),
-    topSpan: MUNICIPALITY_AI_TOP_SPAN,
+    prefectureInTop: topBoundaryTie ? [] : countByPrefecture(ranked.slice(0, span)),
+    prefectureInBottom: bottomBoundaryTie ? [] : countByPrefecture(ranked.slice(-span)),
+    topSpan: span,
+    topBoundaryTie,
+    bottomBoundaryTie,
   };
 }
 

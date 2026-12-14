@@ -140,7 +140,7 @@ W50 は 12-13 まで続く。12-12 時点の記録から拾った (正式な判�
 
 ### Must（絶対達成、3件）
 
-- [ ] **県名×市区町村ランキングの wave-1 の解説を 5 指標書き、critic を通して develop に入れる** [M] — `MUNI-PREF-RANKING-WAVES-01`（🔴 1 番目・サイト領域・KPI `search-clicks`）。重点1。
+- [x] **県名×市区町村ランキングの wave-1 の解説を 5 指標書き、critic を通して develop に入れる** [M] — 済み (2026-12-14 確認): 対象 10 指標とも 12-08 の a89d3de5b (#1333) で解説が入り、critic MAJOR 0 で本番に出ている。`npm run muni:pref-waves` は wave-1 を released・判定待ち (2027-01-04) と出し、解説の遅れは出ない。計画の前提「解説が無い」が古かった — `MUNI-PREF-RANKING-WAVES-01`（🔴 1 番目・サイト領域・KPI `search-clicks`）。重点1。
   wave-1 (90 指標・4,230 ページ) は 12-08 に本番へ出たが、解説 10 指標が無い。カードの約束は「決定から 21 日 (12-29) を過ぎても解説が揃わなければ監査が ⚠ を出す」で、週 5 指標が目安。
   ① `npm run muni:pref-waves` で wave-1 の解説の対象 10 指標を確かめ、表示の多い順に 5 指標を選ぶ
   ② `.claude/rules/ranking-content-standards.md`「市区町村の解説」の手順で `data/municipalities/ai-content/<key>.json` を書く。別の指標を案内するときは `KNOWN_MUNICIPALITY_RANKING_KEYS` で市区町村で公開中かを確かめる
@@ -150,7 +150,8 @@ W50 は 12-13 まで続く。12-12 時点の記録から拾った (正式な判�
   W50 の Must 2 が 12-12 時点で一部。① の判定日 12-08 を過ぎて effect/pending のまま、③ の記録が確かめられないので、残りの 2 つに切った。
   ① 施策の対象 (ranking→blog の遷移) を `[target:]` の窓で比べる。閾値エンジンで判定できなければ、手動で実証チェックリストの 3 点 (想定値・実測値・経過日数と取得コマンド) を満たして improvement-triage に記録を渡す。判定できない理由があれば、ガードの名前と次の期日を書く
   ② `NAV-CLICK-COVERAGE-01` の 12-06 の切り分け表を使い、`site-pageviews`・`work-context-sessions` に根拠のある `[target:]` を置ける施策があるかを `PV-100K-LEVERS-01` に書く (起票は improvement-triage)。置けないなら置けない理由を書く。
-  完了条件: ① の判定か pending の理由が improvement-log に記録され、② の結論が `PV-100K-LEVERS-01` に書かれている。導線の変更の本番反映はオーナーの承認なしに行わない。
+  完了条件: ① の判定か pending の理由が improvement-log に記録され、② の結論が `PV-100K-LEVERS-01` に書かれている。
+  進捗 (2026-12-14): ② 済み (annual の `PV-100K-LEVERS-01` に「導線の施策に `[target:]` は置けない」と理由を記録)。① は右レールへ戻した変更の本番反映が 11-25 だったので窓を W49〜W51 に直し、W49 2.19%・W50 3.06% を中間観測として記録、判定期日 12-21 (pending)。導線の変更の本番反映はオーナーの承認なしに行わない。
 - [ ] **EXP-007 (製造品出荷額の商品) を判定日 12-16 に判定し、類似団体のデータ一式を作るかを決める** [S] — `MUNI-DATA-PRODUCT-PILOT-01`（商品領域・KPI `paid-purchases`）。重点2 の構成タスク (W51)。
   判定日が今週に来る。note の売上は 2026-10 の締め額が読めず判定不能なので、売れたかを 0 と読まない。
   ① `data/products/sales-ledger.json` と `data/authenticated/latest.json` で 12-16 時点の販売の記録と最終観測日を読む

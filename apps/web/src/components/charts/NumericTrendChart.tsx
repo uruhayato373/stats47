@@ -51,6 +51,7 @@ export function NumericTrendChart({
   formatValue,
   fillHeight = false,
   showAxes = true,
+  showYearRange = false,
   areaSeries,
   lineColor = 'hsl(var(--primary))',
   formatYear = (year) => `${year}年`,
@@ -66,6 +67,8 @@ export function NumericTrendChart({
   fillHeight?: boolean;
   /** カード内では軸の文字を省き、年と完全値をツールチップで読む。 */
   showAxes?: boolean;
+  /** 軸を出さない図でも、横軸の最初と最後の年だけは書く (いつからいつまでの推移かを示す) */
+  showYearRange?: boolean;
   /** domainPolicy がある面は独立した縦軸を使う。欠測は NaN にして線をつながない。 */
   areaSeries?: { label: string; points: ChartPoint[]; color: string; domainPolicy?: NumericDomainPolicy };
   lineColor?: string;
@@ -96,7 +99,7 @@ export function NumericTrendChart({
   const height = fillHeight ? measured.height : DEFAULT_HEIGHT,
     right = 16,
     top = 12,
-    bottom = showAxes ? 28 : 12;
+    bottom = showAxes || showYearRange ? 28 : 12;
   // 目盛りは切りのよい値にする。固定範囲 (fixed) は範囲そのものを意味として持つので広げない。
   const y = scaleLinear()
     .domain(domain)
@@ -299,7 +302,7 @@ export function NumericTrendChart({
         onBlur={dismiss} onKeyDown={handleKey}
       />}
       {/* 最初の年は描画域の始点から右へ書く (中央揃えだと最下段の目盛りの文字の下へはみ出していた) */}
-      {showAxes && <text
+      {(showAxes || showYearRange) && <text
         x={plotLeft}
         y={height - 4}
         textAnchor="start"
@@ -308,7 +311,7 @@ export function NumericTrendChart({
       >
         {data[0].year}
       </text>}
-      {showAxes && <text
+      {(showAxes || showYearRange) && <text
         x={width - right}
         y={height - 4}
         textAnchor="end"

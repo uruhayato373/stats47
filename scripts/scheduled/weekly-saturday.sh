@@ -8,7 +8,8 @@
 #   0. GSC のログイン: Google の認証 cookie が切れていれば、専用プロファイルの Chrome を開いて人のログインを最大 10 分待つ
 #   1. 認証付き計測: measurement-session-refresh.sh (ログインを保ち、専用 clone で取得・記録して develop へ push)
 #   2. note の計測: fetch-note-metrics.sh (表紙監査 + note のダッシュボード。作業フォルダに書く。従来どおり)
-#   3. ASP の巡回: scout-asp-weekly.sh (A8 の審査確認・精選・コード取得。作業フォルダに書く。従来どおり)
+#   3. (外した) ASP の巡回 scout-asp-weekly.sh。広告の停止後に A8 の offer profile が無く毎週失敗していたので、
+#      2026-12-13 のオーナー決定で土曜の取得から外した。スクリプトと agent・skill は退役を決めるまで残す (DOCS-CONSOLIDATION-2026-12)
 #   4. 週次監査 11 本: 専用 clone で `npm run weekly:audits` を回し、監査が書いた記録を develop へ push する。
 #      要約とログは作業フォルダの .local/weekly-audits/<日付>/ にも写す (レビューはそこを読む)
 #   5. 広告の配置の撮影: 本番 (https://stats47.jp) を全ページの種類 × 3 幅で撮り、作業フォルダの .local/ad-layout/<日付>/ へ書く
@@ -112,7 +113,6 @@ ad_layout_capture() {
 step gsc-login node .claude/scripts/google-admin/cli.mjs login --if-expired --wait
 step measurement bash "$SCRIPTS/measurement-session-refresh.sh"
 step note-metrics bash "$SCRIPTS/fetch-note-metrics.sh"
-step scout-asp bash "$SCRIPTS/scout-asp-weekly.sh"
 step weekly-audits weekly_audits
 step ad-layout ad_layout_capture
 step notebooklm-seo node .claude/scripts/notebooklm/seo-proposals.mjs

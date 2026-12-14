@@ -79,6 +79,25 @@ test("代替表示のある特産品画像の欠落は degraded_images に分け
   ]);
 });
 
+test("元の図に戻す仕組みのある記事のスマホ版・暗い版は degraded_images に分け、元の図の欠落は壊れた画像に数える", async () => {
+  const data = `${R2_PUBLIC_ORIGIN}/app/blog/per-capita-income-gap/data`;
+  const results = [
+    {
+      url: "a",
+      path: "/blog/per-capita-income-gap",
+      metrics: {},
+      image_urls: [
+        `${data}/income-growth-ranking.svg`,
+        `${data}/income-growth-ranking-dark.svg`,
+        `${data}/income-growth-ranking-mobile.svg`,
+      ],
+    },
+  ];
+  await checkImages(results, { probe: async () => ({ ok: false, status: 404 }) });
+  assert.equal(results[0].metrics.broken_images, 1);
+  assert.equal(results[0].metrics.degraded_images, 2);
+});
+
 test("画像切れはページごとに数え、通信失敗は壊れた画像に数えない", async () => {
   const results = [
     { url: "a", path: "/a", metrics: {}, image_urls: ["https://x/ok.svg", "https://x/404.svg", "https://x/net.svg"] },

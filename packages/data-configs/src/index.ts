@@ -104,6 +104,7 @@ export {
 export {
   buildEstatTableUrl,
   mergeDataSourceEntries,
+  dataSourceEntryKey,
   readSourceConfigRef,
   type DataSourceEntry,
   type DataSourceLink,

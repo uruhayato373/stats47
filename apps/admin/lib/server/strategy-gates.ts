@@ -1,8 +1,8 @@
 import "server-only";
 
-import { judgeProductExpansionGate, judgeTrafficGate, parseTrafficGates } from "@stats47/ops/metrics/strategy-gate-judges.mjs";
+import { judgeAdsenseMeasurementGate, judgeProductExpansionGate, judgeTrafficGate, parseTrafficGates } from "@stats47/ops/metrics/strategy-gate-judges.mjs";
 
-import { datasetPath } from "../../../../config/datasets.mjs";
+import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
 import { adminStatPilotProgress } from "../admin-stat-pilot";
 import { buildGateBoard, type GateBoard, type GateInputs, gateRowsFromTable } from "../strategy-gates";
 import { adsSummary } from "./ads";
@@ -63,15 +63,30 @@ export interface StrategyGateBoard extends GateBoard {
   error: string | null;
 }
 
+/** 計測ゲートが見る AdSense の内訳 (事業戦略 §5「計測」の page type / device / placement) */
+const ADSENSE_BREAKDOWNS = [
+  { label: "page type", file: "history-page-types.csv" },
+  { label: "device", file: "history-devices.csv" },
+  { label: "placement", file: "history-placements.csv" },
+] as const;
+
+function readAdsenseMeasurement(asOf: string): GateInputs["adsenseMeasurement"] {
+  const dir = datasetDir("adsense.history");
+  const breakdowns = ADSENSE_BREAKDOWNS.map(({ label, file }) => {
+    const rows = wrap(() => readCsv(`${dir}/${file}`));
+    return { label, weeks: hasError(rows) ? null : rows.map((r) => String(r.week)) };
+  });
+  return judgeAdsenseMeasurementGate({ breakdowns, asOf });
+}
+
 function readInputs(): GateInputs {
   const interviews = wrap(() => readJson(ADMIN_STAT_INTERVIEWS_PATH));
   const ads = adsSummary();
   const revenue = revenueSummary();
   const adsense = revenue.coverage.find((c) => c.channel === "AdSense");
+  const asOf = new Date().toISOString();
   return {
-    measurementGate: hasError(ads.operations)
-      ? null
-      : { ...ads.operations.measurementGate, generatedAt: ads.operations.generatedAt ?? null },
+    adsenseMeasurement: readAdsenseMeasurement(asOf),
     pilotReadiness:
       hasError(ads.pilot) || !ads.pilot.readiness
         ? null
@@ -80,7 +95,7 @@ function readInputs(): GateInputs {
     adminStatPilot: adminStatPilotProgress(hasError(interviews) ? null : interviews),
     traffic: readTraffic(),
     productExpansion: readProductExpansion(),
-    asOf: new Date().toISOString(),
+    asOf,
   };
 }
 

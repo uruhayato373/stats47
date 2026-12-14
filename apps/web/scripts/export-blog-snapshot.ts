@@ -37,7 +37,7 @@ import { GONE_BLOG_SLUGS } from '../src/config/gone-blog-slugs';
 import { resolveArticleMetricPairs } from '../src/features/blog/services/article-metric-pairs';
 import { resolveArticleRankingRefs } from '../src/features/blog/services/article-ranking-refs';
 import {
-  resolveArticleDataSources,
+  resolveArticleSourcesWithFigures,
   resolveArticleSurveyIds,
 } from '../src/features/blog/services/article-survey-taxonomy';
 import {
@@ -211,9 +211,9 @@ async function main() {
     const metricPairs = published
       ? await resolveArticleMetricPairs({ slug, content }, fetchSource)
       : [];
-    const sources = published
-      ? await resolveArticleDataSources({ slug, content }, fetchSource)
-      : [];
+    const { sources, figureSources } = published
+      ? await resolveArticleSourcesWithFigures({ slug, content }, fetchSource)
+      : { sources: [], figureSources: {} };
     const rankingRefs = published
       ? await resolveArticleRankingRefs({ slug, content }, fetchSource)
       : [];
@@ -236,6 +236,7 @@ async function main() {
       tags,
       surveyIds,
       sources,
+      figureSources,
       ...(metricPairs.length > 0 ? { metricPairs } : {}),
       ...(rankingRefs.length > 0 ? { rankingRefs } : {}),
     });

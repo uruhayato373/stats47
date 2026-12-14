@@ -174,7 +174,7 @@ export function SearchFilters({
                                     ...blogYears.map((y) => ({ value: y, label: `${y}年` })),
                                 ]}
                             >
-                                <SelectTrigger>
+                                <SelectTrigger aria-label="年">
                                     <SelectValue placeholder="年を選択" />
                                 </SelectTrigger>
                                 <SelectContent>
@@ -199,7 +199,7 @@ export function SearchFilters({
                                         ...months.map((m) => ({ value: m, label: `${m}月` })),
                                     ]}
                                 >
-                                    <SelectTrigger>
+                                    <SelectTrigger aria-label="月">
                                         <SelectValue placeholder="月を選択" />
                                     </SelectTrigger>
                                     <SelectContent>
@@ -234,7 +234,7 @@ export function SearchFilters({
                                 })),
                             ]}
                         >
-                            <SelectTrigger>
+                            <SelectTrigger aria-label="カテゴリ">
                                 <SelectValue placeholder="カテゴリを選択" />
                             </SelectTrigger>
                             <SelectContent>

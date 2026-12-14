@@ -10,6 +10,6 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   process.exitCode = main({
     baselinePath: ".claude/config/admin-ui-debt-baseline.json",
     scriptPath: ".claude/scripts/admin-ui/check-admin-ui-debt.mjs",
-    rulePath: ".claude/rules/admin-ui.md",
+    rulePath: ".claude/rules/ui-components.md",
   });
 }

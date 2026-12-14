@@ -23,7 +23,7 @@ Playwright を使う運用スクリプトのログイン状態、アカウント
   - **同時に 2 台でログインしない**: 下の state 共用の理由と同じく、自動ログインは 1 台 (現状は Mac で、週次レビューの最初にオーナーが手で回す `npm run weekly:collect` の `refresh-session.mjs` と、上の朝の入り直し。週次の取得の launchd の自動起動は 2026-11-08 にやめた) だけにする。Windows で `refresh-session.mjs` を使うのは、Mac で回せない週に手動で 1 回だけ回すときに限る。
 - A8 / もしもの state (`playwright-{a8,moshimo}-state.json`) は stats47 と doboku-note で共用する (2026-09-26)。実体は `~/.local/share/asp-sessions/{a8,moshimo}-state.json` (mode 600) で、両リポジトリの `.local/` にはそこへの symlink を置く。ログインするのは stats47 の Mac の `refresh-session.mjs` (`npm run weekly:collect` の 1 段目) だけで、doboku-note は読むだけにする (同じ口座へ別々にログインすると互いのセッションを切る恐れがある)。新しいマシンでは symlink を張り直す。state を rename で置き換える書き方は symlink を壊すので使わない。
 - 2FA、CAPTCHA、税務・銀行情報、規約同意は人の操作として残す。
-- 実行後は `.claude/rules/browser-use-cleanup.md` に従い browser / daemon / tab を閉じる。
+- 実行後は `.claude/rules/local-environment.md`「browser-use の後片付け」 に従い browser / daemon / tab を閉じる。
 
 ## Playwright を使う前の判断（API 代替の可否）
 

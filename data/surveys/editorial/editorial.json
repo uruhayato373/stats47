@@ -926,7 +926,7 @@
       ],
       "readerQuestions": [
         {
-          "question": "人口千人当たりの刑法犯認知件数が多い都道府県は？",
+          "question": "人口10万人当たりの刑法犯認知件数が多い都道府県は？",
           "rankingKey": "criminal-recognition-count",
           "norm": "per_population"
         },
@@ -935,7 +935,7 @@
           "rankingKey": "criminal-arrest-rate"
         },
         {
-          "question": "人口千人当たりの窃盗犯認知件数が多い都道府県は？",
+          "question": "人口10万人当たりの窃盗犯認知件数が多い都道府県は？",
           "rankingKey": "theft-offenses-recognized",
           "norm": "per_population"
         },
@@ -1178,7 +1178,7 @@
       ],
       "readerQuestions": [
         {
-          "question": "人口千人当たりの生活保護受給者が多い都道府県は？",
+          "question": "人口10万人当たりの生活保護受給者が多い都道府県は？",
           "rankingKey": "persons-on-public-assistance",
           "norm": "per_population"
         },

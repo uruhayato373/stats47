@@ -21,6 +21,7 @@ import {
 } from '@stats47/data-configs/topics';
 import { metricDisplayName } from '@stats47/ranking';
 import {
+  readRankingItemFromR2,
   readRankingItemsBySurveyFromR2,
   readRankingValuesFromR2,
   readSurveyByIdFromR2,
@@ -47,11 +48,12 @@ import { listArticleSummariesBySurveyId } from '@/features/blog/server';
 import {
   FeaturedRankingCard,
   CategoryRankingTable,
+  findNormalizationOption,
+  resolveRankingPresentation,
   type CategoryRankingListItem,
 } from '@/features/ranking';
-import { buildFeaturedRankingCardModel, rankingTop1Label } from '@/features/ranking/server';
+import { buildFeaturedRankingCardModel, fetchRankingValuesAction, rankingTop1Label } from '@/features/ranking/server';
 import {
-  excludeFeaturedQuestions,
   getSurveyEditorialContent,
   selectSurveyRepresentativeRankings,
   surveyLatestYear,
@@ -249,29 +251,42 @@ export default async function SurveyPage({ params }: PageProps) {
 
   // 編集設定の「読者の問い」が指すランキングを最優先にし、残りはサイト共通の代表集合と
   // カテゴリ分散で選ぶ。最大12候補まで値を確認し、欠測があっても 3 列の格子を埋める枚数 (最大 9 件) を残す。
-  // 見せ方 (norm) 付きの問いは、注目欄に出さない。注目欄の値は既定の見せ方 (実数など) で、
-  // 「人口10万人当たり」の問いの横に実数が並ぶ食い違いになるため。「ほかのランキング」の一覧だけで出す
-  const defaultViewQuestions = editorial?.readerQuestions.filter((item) => !item.norm) ?? [];
-  const questionByKey = new Map(
-    defaultViewQuestions.map((item) => [item.rankingKey, item.question])
-  );
+  // 見せ方 (norm) 付きの問いも注目欄に出す。値・単位・桁はその見せ方のもので (ランキングのページの ?norm= と同じ読み方)、
+  // カードのリンクも同じ見せ方を開く (2026-12-13 オーナー決定。それまでは「人口10万人当たり」の問いの横に実数が並ぶのを避けて外していた)
+  const editorialQuestions = editorial?.readerQuestions ?? [];
+  const questionByKey = new Map<string, { question: string; norm?: string }>();
+  for (const item of editorialQuestions) {
+    if (!questionByKey.has(item.rankingKey)) questionByKey.set(item.rankingKey, { question: item.question, norm: item.norm });
+  }
   const featuredRaw = selectSurveyRepresentativeRankings(
     rankingItems,
     12,
-    defaultViewQuestions.map((item) => item.rankingKey)
+    editorialQuestions.map((item) => item.rankingKey)
   );
   // home/category と同じカードモデルを、1 回の全47件 read から導出する。
   // (旧: 独自の縦型カード + baseThumbnailUrl の画像サムネイル)。
   // 年が読めない指標は観測値を読みにいかない (決まった年で読むと、その年の値の無い指標が空のカードになる)
   const featuredValues = await Promise.all(
-    featuredRaw.map((item) => {
+    featuredRaw.map(async (item) => {
       const yearCode = yearCodeOf(item.latestYear);
-      return yearCode ? readRankingValuesFromR2(item.rankingKey, 'prefecture', yearCode) : null;
+      if (!yearCode) return null;
+      const norm = questionByKey.get(item.rankingKey)?.norm;
+      if (!norm) return { values: await readRankingValuesFromR2(item.rankingKey, 'prefecture', yearCode) };
+      const full = await readRankingItemFromR2(item.rankingKey, 'prefecture');
+      if (!isOk(full) || !full.data) return null;
+      const option = findNormalizationOption(full.data, norm);
+      if (!option) return null;
+      return {
+        values: await fetchRankingValuesAction(item.rankingKey, 'prefecture', yearCode, norm),
+        norm,
+        label: option.label,
+        presentation: resolveRankingPresentation(full.data, norm),
+      };
     })
   );
   // 読者の問いは地図付きのカードで答える。カードの格子は 3 列なので、問いの数を 3 の倍数に切り上げる (最大 3 段)
   const readerQuestionCount = new Set(
-    defaultViewQuestions
+    editorialQuestions
       .map((item) => item.rankingKey)
       .filter((key) => rankingItems.some((item) => item.rankingKey === key))
   ).size;
@@ -279,22 +294,25 @@ export default async function SurveyPage({ params }: PageProps) {
   const featuredItems = featuredRaw
     .flatMap((item, idx) => {
       const latestYear = yearCodeOf(item.latestYear);
-      const valuesResult = featuredValues[idx];
-      if (!latestYear || !valuesResult || !isOk(valuesResult) || valuesResult.data.length === 0) return [];
+      const read = featuredValues[idx];
+      if (!latestYear || !read || !isOk(read.values) || read.values.data.length === 0) return [];
 
-      const title = metricDisplayName(item);
+      const baseTitle = metricDisplayName(item);
+      const title = read.label ? `${baseTitle}（${read.label}）` : baseTitle;
       const model = buildFeaturedRankingCardModel({
         rankingKey: item.rankingKey,
         title,
-        unit: item.unit,
-        values: valuesResult.data,
-        hook: questionByKey.get(item.rankingKey),
+        unit: read.presentation?.unit ?? item.unit,
+        values: read.values.data,
+        hook: questionByKey.get(item.rankingKey)?.question,
+        valueDisplay: read.presentation?.valueDisplay,
       });
       if (!model) return [];
 
       return [
         {
           rankingKey: item.rankingKey,
+          norm: read.norm,
           title,
           latestYear,
           model,
@@ -305,15 +323,10 @@ export default async function SurveyPage({ params }: PageProps) {
 
   const areaLabel = editorial?.areaLabel ?? '47都道府県';
   const rankingKeys = new Set(rankingItems.map((item) => item.rankingKey));
-  const listedQuestions =
-    editorial?.readerQuestions.filter((item) => rankingKeys.has(item.rankingKey)) ?? [];
-  const readerQuestions = [
-    ...excludeFeaturedQuestions(
-      listedQuestions.filter((item) => !item.norm),
-      featuredItems.map((item) => item.rankingKey)
-    ),
-    ...listedQuestions.filter((item) => item.norm),
-  ].sort((a, b) => listedQuestions.indexOf(a) - listedQuestions.indexOf(b));
+  const listedQuestions = editorialQuestions.filter((item) => rankingKeys.has(item.rankingKey));
+  // 注目欄に出した問い (同じキーと見せ方) は「ほかのランキング」に重ねない
+  const featuredViews = new Set(featuredItems.map((item) => `${item.rankingKey}:${item.norm ?? ''}`));
+  const readerQuestions = listedQuestions.filter((item) => !featuredViews.has(`${item.rankingKey}:${item.norm ?? ''}`));
   return (
     <ArticleShell
       breadcrumb={
@@ -392,6 +405,7 @@ export default async function SurveyPage({ params }: PageProps) {
                 <FeaturedRankingCard
                   key={item.rankingKey}
                   rankingKey={item.rankingKey}
+                  norm={item.norm}
                   year={item.latestYear}
                   model={item.model}
                 />

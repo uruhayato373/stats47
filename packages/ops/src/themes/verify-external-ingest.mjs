@@ -51,11 +51,17 @@ export function verifyIngestReport(report, read) {
     assert.ok(Array.isArray(payload.rows) && payload.rows.length > 0, `no rows: ${file.key}`);
     assert.ok(payload.meta?.recipe?.configHash, `recipe is missing: ${file.key}`);
 
+    // 値の無い県 (null) は、公開中の e-Stat の値を残した行だけを報告が件数で宣言したときに限って認める。0 で埋めた値とは区別する
+    const declaredNulls = file.preservedNullRows ?? 0;
+    assert.ok(Number.isInteger(declaredNulls) && declaredNulls >= 0, `preservedNullRows must be a non-negative integer: ${file.key}`);
+    const nullRows = payload.rows.filter((row) => row.value === null);
+    assert.equal(nullRows.length, declaredNulls, `non-finite value: ${file.key} has ${nullRows.length} null rows, report declares ${declaredNulls}`);
+    for (const row of nullRows) assert.equal(row.rank, null, `null value must have null rank: ${file.key} ${row.areaCode}`);
     const byYear = new Map();
     for (const row of payload.rows) {
       assert.ok(isPrefectureAreaCode(String(row.areaCode)), `invalid prefecture code: ${file.key} ${row.areaCode}`);
       assert.match(String(row.yearCode), /^\d{4}$/, `yearCode must be 4 digits: ${file.key} ${row.yearCode}`);
-      assert.ok(typeof row.value === 'number' && Number.isFinite(row.value), `non-finite value: ${file.key} ${row.areaCode}`);
+      assert.ok(row.value === null ? declaredNulls > 0 : typeof row.value === 'number' && Number.isFinite(row.value), `non-finite value: ${file.key} ${row.areaCode}`);
       assert.ok(typeof row.unit === 'string' && row.unit.length > 0, `unit is missing: ${file.key}`);
       const areas = byYear.get(row.yearCode) ?? new Set();
       assert.ok(!areas.has(row.areaCode), `duplicate prefecture in a year: ${file.key} ${row.yearCode} ${row.areaCode}`);

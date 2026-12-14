@@ -42,6 +42,8 @@ interface BuildFeaturedRankingCardModelInput {
   values: readonly HomeFeaturedValueRow[];
   /** 表示面の編集で書いた問い (調査ハブの「読者の問い」)。あれば導出した問いより優先する */
   hook?: string;
+  /** 見せ方 (?norm=) の値を出すときの桁と換算 (resolveRankingPresentation の valueDisplay)。無ければ指標の定義の display */
+  valueDisplay?: Parameters<typeof buildFeaturedTopRows>[0]["valueDisplay"];
 }
 
 /**
@@ -54,6 +56,7 @@ export function buildFeaturedRankingCardModel({
   unit,
   values,
   hook,
+  valueDisplay,
 }: BuildFeaturedRankingCardModelInput): FeaturedRankingCardModel | null {
   if (values.length === 0) return null;
 
@@ -104,7 +107,7 @@ export function buildFeaturedRankingCardModel({
         : (getFeaturedRankingCardDefinition(rankingKey) ?? representativeDefinition),
       // 上位の行はランキングのページの表と同じ単位・桁で書く (正本の関数 buildFeaturedTopRows)
       featuredTopRows: buildFeaturedTopRows(
-        { unit, valueDisplay: metricConfig?.display },
+        { unit, valueDisplay: valueDisplay ?? metricConfig?.display },
         values,
         { capitalCities },
       ),

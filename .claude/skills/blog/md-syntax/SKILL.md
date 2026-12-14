@@ -193,8 +193,9 @@ MDX 不要。HTML カスタムタグとして `react-markdown` の `components` 
   GIS 派生などは `displaySources: [{ label, url?, license? }]` を明示する (`.claude/rules/blog-data-schema.md` §1.5)
 - 計算方法・定義・対象の限定など読者に要る説明は `## データについて` 節に書く
 
-以下の `<data-source>` タグは既存記事の図の直下に残っているもの。**新規記事では使わない**
-(表示は `ChartFooter` と同じ出典アイコンにそろえてある)。
+以下の `<data-source>` タグは既存記事の図の直下に残っているもの。**新規記事では使わない**。
+図の直下の出典は、snapshot の `figureSources` (図の `source.json` から導出) があればそれを表示し、タグは描かない
+(CHART-SOURCE-DERIVE-01・2026-12-14)。旧 snapshot と、出典を 1 件も導出できない記事だけタグを描く。
 
 ```html
 <data-source url="https://www.e-stat.go.jp/..." label="e-Stat 社会生活統計指標"></data-source>

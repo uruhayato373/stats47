@@ -4,7 +4,7 @@ import { Fragment } from "react";
 import { listCategories } from "@stats47/data-configs";
 import { canonicalSurveyHubKey, hrefFor } from "@stats47/data-configs/content/href";
 import { SURVEY_PROMINENCE } from "@stats47/data-configs/prominence/survey";
-import { metricShortName } from "@stats47/ranking";
+import { metricDisplayName, metricShortName } from "@stats47/ranking";
 import {
   readRankingItemsBySurveyFromR2,
   readSurveysFromR2,
@@ -136,6 +136,16 @@ export default async function SurveyIndexPage() {
                 const prominence = SURVEY_PROMINENCE[survey.id];
                 const Icon = getIcon(CATEGORY_ICON_NAME.get(prominence?.categoryKey ?? "") ?? "");
                 const representatives = prominence?.representatives ?? [];
+                // 同じカードに同じ名前が並ぶとき (平均余命×3 など) だけ補足 (性別・分母) を付けて見分けられるようにする (UI-FIX-SURVEY-INDEX-20261212)
+                const shortNameCounts = new Map<string, number>();
+                for (const representative of representatives) {
+                  const name = metricShortName(representative);
+                  shortNameCounts.set(name, (shortNameCounts.get(name) ?? 0) + 1);
+                }
+                const representativeName = (representative: (typeof representatives)[number]) =>
+                  (shortNameCounts.get(metricShortName(representative)) ?? 0) > 1
+                    ? metricDisplayName(representative)
+                    : metricShortName(representative);
                 return (
                   <Fragment key={survey.id}>
                     <article className="flex min-w-0 flex-col gap-3">
@@ -165,8 +175,8 @@ export default async function SurveyIndexPage() {
                                 href={hrefFor("ranking", { rankingKey: representative.rankingKey })}
                                 className="text-foreground hover:text-primary hover:underline"
                               >
-                                {/* 値を出さないリンクなので分母の補足 (括弧) は付けない。分母はランキングのページの題の下に出る (2026-11-26 オーナー判断) */}
-                                {metricShortName(representative)}
+                                {/* 値を出さないリンクなので分母の補足 (括弧) は付けない。分母はランキングのページの題の下に出る (2026-11-26 オーナー判断)。同名が並ぶときだけ例外 */}
+                                {representativeName(representative)}
                               </Link>
                             </li>
                           ))}

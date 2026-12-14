@@ -67,15 +67,6 @@
       "source": "GA4 internal-transitions.csv (referrer 集計)"
     },
     {
-      "id": "affiliate-yield",
-      "label": "アフィリエイト収益効率",
-      "tier": "driver",
-      "cadence": "weekly",
-      "measurementStatus": "partially-measured",
-      "unit": "円/1,000 viewable imp",
-      "source": "GA4 ga4-affiliate-history.csv + ASP 確定成果"
-    },
-    {
       "id": "work-context-sessions",
       "label": "業務文脈セッション",
       "tier": "driver",

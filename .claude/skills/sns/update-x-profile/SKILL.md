@@ -146,7 +146,7 @@ fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2));
 - `.claude/skills/sns/publish-x/SKILL.md` — 通常の予約投稿スキル (Playwright 永続プロファイル共用)
 - `.claude/skills/sns/generate-utm-url/SKILL.md` — UTM 付与の共通ロジック
 - `.claude/skills/analytics/fetch-x-data/SKILL.md` — review モードで使用
-- `.claude/rules/browser-use-cleanup.md` — Playwright 終了時の cleanup 規約
+- `.claude/rules/local-environment.md`「browser-use の後片付け」 — Playwright 終了時の cleanup 規約
 - `docs/10_SNS戦略/05_SNSプロフィール.md` — 文案カタログと運用ルール
 
 ## 履歴

@@ -37,6 +37,27 @@ function previewViewBox(bounds: readonly [number, number, number, number]): stri
     .join(' ');
 }
 
+/**
+ * 1 つの d 属性の長さの上限。React の HTML ストリームは長い属性値を 1 塊で流すため、
+ * 巨大な d の途中に Next の <script> が差し込まれて属性が壊れる (axe の aria-valid-attr)。
+ * メッシュの塗りは同色で重ならないので、部分パスの境目 (Z) で小さく分けても見た目は同じ。
+ */
+const MAX_PATH_DATA_LENGTH = 1800;
+
+export function splitPathData(d: string, limit = MAX_PATH_DATA_LENGTH): string[] {
+  const parts: string[] = [];
+  let current = '';
+  for (const piece of d.split(/(?<=Z)/)) {
+    if (current && current.length + piece.length > limit) {
+      parts.push(current);
+      current = '';
+    }
+    current += piece;
+  }
+  if (current) parts.push(current);
+  return parts;
+}
+
 function labelOffset(below?: boolean): number {
   return below ? LANDMARK_FONT_SIZE + 4 : -7;
 }
@@ -96,15 +117,17 @@ export function GeoCardPreviewSvg({
       className="absolute inset-0 block h-full w-full overflow-hidden bg-muted"
     >
       <path d={preview.boundary} fill={GEO_MAP_COLORS.cardPreview.prefectureFill} fillRule="evenodd" />
-      {preview.paths.map((path) => (
+      {preview.paths.flatMap((path) =>
+        splitPathData(path.d).map((d, index) => (
         <path
-          key={path.color}
-          d={path.d}
+          key={`${path.color}-${index}`}
+          d={d}
           fill={path.color}
           stroke={GEO_MAP_COLORS.cardPreview.halo}
           strokeWidth="0.7"
         />
-      ))}
+        ))
+      )}
       {preview.points.map((point, index) => (
         <circle
           key={index}

@@ -55,6 +55,8 @@ metric 選定 (GSC ギャップ/トレンド/カテゴリ/ユーザー指示)
 
 **必須 field**: `areaName` / `rank` / `value` / `label` / `unit`
 
+**`data/` に置くのは JSON と、そこから作った SVG だけ (2026-11-30 オーナー決定)**。本文の追加計算を再現するための実行コード (`.mjs` など) は記事の `data/` に置かない。計算の結果は JSON の中間結果として置き、計算の手順は `source.json` の `formula` か、リポジトリの `.claude/scripts/` のスクリプトに残す (§1.5「散布図の軸」と同じ扱い)。
+
 **任意 field `chartType` (非canonical basename の復旧記事用・2026-06-24)**: `generate-article-charts.ts` の
 `detectChartType` は **filename suffix を最優先**で型判定する (`*-ranking.json`→bar 等、§4)。だが復旧記事は
 article.md が埋め込む basename (`data/library-per-capita.svg` 等) を変えられず canonical suffix にできない。
