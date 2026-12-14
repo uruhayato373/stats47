@@ -1,13 +1,22 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "period": {
-    "periodStart": "2026-12-04",
-    "periodEnd": "2026-12-10",
+    "periodStart": "2026-12-05",
+    "periodEnd": "2026-12-11",
     "windowDays": 7
   },
-  "inputHash": "c470fc076353a9ca2a2a2365919ff5f84777444b3388eb7769837ede1f9f6939",
+  "inputHash": "37ffb8fc31773f4bd9795bc9d723bd6967d56fadeda01b012cc38b9f0ddf8b10",
   "movements": [
+    {
+      "keyword": "千葉県市町村人口",
+      "targetPath": "/areas/12000/cities/12100",
+      "before": 21,
+      "after": 112,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": -91
+    },
     {
       "keyword": "ゴミが多い県ランキング",
       "targetPath": "/ranking/garbage-total-output",
@@ -36,6 +45,15 @@
       "change": -69.5
     },
     {
+      "keyword": "空き家率ランキング",
+      "targetPath": "/municipalities/ranking/vacant-housing-ratio",
+      "before": 74.5,
+      "after": 6,
+      "beforeImpressions": 2,
+      "impressions": 1,
+      "change": 68.5
+    },
+    {
       "keyword": "警察 給料",
       "targetPath": "/ranking/avg-salary-police-prefecture",
       "before": 34,
@@ -43,15 +61,6 @@
       "beforeImpressions": 2,
       "impressions": 1,
       "change": -66
-    },
-    {
-      "keyword": "和歌山県 平均年収",
-      "targetPath": "/areas/30000/labor-wages",
-      "before": 73.5,
-      "after": 11,
-      "beforeImpressions": 2,
-      "impressions": 1,
-      "change": 62.5
     },
     {
       "keyword": "小平市 人口",
@@ -63,15 +72,6 @@
       "change": -60.5
     },
     {
-      "keyword": "47 都 道府県 ランキング いろいろ",
-      "targetPath": "/ranking",
-      "before": 11,
-      "after": 71,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": -60
-    },
-    {
       "keyword": "警察官 年収ランキング",
       "targetPath": "/ranking/avg-salary-police-prefecture",
       "before": 3,
@@ -81,15 +81,6 @@
       "change": -59
     },
     {
-      "keyword": "日本 水害 ランキング",
-      "targetPath": "/blog/flood-damage-total-prefecture-gap",
-      "before": 8.714285714285715,
-      "after": 65,
-      "beforeImpressions": 7,
-      "impressions": 1,
-      "change": -56.285714285714285
-    },
-    {
       "keyword": "平均身長 都道府県",
       "targetPath": "/ranking/average-height-primary-school-fifth-grade-male",
       "before": 7,
@@ -97,14 +88,23 @@
       "beforeImpressions": 1,
       "impressions": 1,
       "change": -56
+    },
+    {
+      "keyword": "日本 水害 ランキング",
+      "targetPath": "/blog/flood-damage-total-prefecture-gap",
+      "before": 9,
+      "after": 65,
+      "beforeImpressions": 4,
+      "impressions": 1,
+      "change": -56
     }
   ],
   "verdicts": [],
   "selected": {
-    "keyword": "2023年現在、銭湯の数が人口比で最も多い都道府県はどこ？",
+    "keyword": "2023年現在 銭湯の数が人口比で最も多い都道府県はどこ",
     "targetPath": "/ranking/public-bath-count",
-    "rank": 5.7407407407407405,
-    "impressions": 81,
+    "rank": 5.63063063063063,
+    "impressions": 111,
     "clicks": 0,
     "group": 5,
     "previousMethod": null,

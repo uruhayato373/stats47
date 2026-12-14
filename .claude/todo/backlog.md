@@ -120,8 +120,8 @@ updated: 2026-11-01
   - 銭湯: seoTitle を「銭湯が多い県はどこ｜人口10万人当たりで見る一般公衆浴場ランキング2023年度」、description の頭に「銭湯が多い県はどこでしょうか。」を足す
   - 市町村数: seoTitle を「市町村数が最も多い県・少ない県はどこ｜北海道179と富山15、約12倍の差の読み方」、description の頭を「市町村の数が最も多い県・少ない県はどこでしょうか。北海道が179で最多、」にする
 - **済み (2026-12-14)**: オーナーが (a) を許可し、`ALLOW_LOCAL_R2_WRITE=1 npx tsx .claude/scripts/blog/push-article-md-r2.ts --apply` で 2 本の `article.md` を R2 へ書いた (frontmatter の seoTitle・description だけ。push 後の GET で一致・旧版は archive に退避)。ブログは build 時に prerender されるので本番に出るのは次のリリース。
-- **次**: 次のリリースのデプロイ後に `curl -s https://stats47.jp/blog/public-bath-count-per-100k-prefecture-gap | grep -o '<title>[^<]*</title>'` (市町村数も同様) で新しい題名を確かめ、そのデプロイ日を search-growth の測定の起点としてこのカードに書く (`npm run search-growth:measure -- --candidate ctr-opportunity::/blog/<slug>` の 14/28/56 日はその日から数える)。
-  同じリリースのあとに、図の直下の出典 (CHART-SOURCE-DERIVE-01・0ba2a83ae) も確かめる: 新しいコードで `app/blog/all.json` を作り直した後 (`curl -s https://storage.stats47.jp/app/blog/all.json | grep -c figureSources` が 1 以上)、`curl -s https://stats47.jp/blog/energy-consumption-structure-shift | grep -c 'data-testid="figure-source"'` が 1 以上で、本文に「社会生活統計指標」が出ないこと。
+- **本番反映 (2026-12-14)**: リリース #1377 → `app/blog/all.json` の作り直し (blog-data-source-migration rebuild-blog-index, run 49234187431) → main の再デプロイで、2 本の新しい題名が本番に出た (`curl -s https://stats47.jp/blog/public-bath-count-per-100k-prefecture-gap | grep -o '<title>[^<]*</title>'`)。**測定の起点は 2026-12-14** (search-growth の台帳には反映日の項目が無いのでここに書く)。図の直下の出典も同じデプロイで出た (energy-consumption-structure-shift で `data-testid="figure-source"` 5 か所、画面に描かれる部分の「社会生活統計指標」0 件。残る 4 件は埋め込みの記事原文で画面には出ない)。
+- **次**: 14/28/56 日後 (2026-12-28・2027-01-11・2027-02-08) に `npm run search-growth:measure -- --candidate ctr-opportunity::/blog/<slug>` を 2 本で実行する。採らなかった 3 本 (rice・manufacturing・bonito) は 12-13 の決定が「今週は変えない」なので pending のまま残し、次の週次レビューで採るか見送るかを決める。
 
 - **根拠**: GSC 2026-11-08〜12-05 の検索語×ページで、ブログに着地して 10 位以内・表示 100 以上・CTR 1% 未満の検索語は 101 語・26,377 表示。下の 5 本は search-growth の `ctr-opportunity` が未承認 (`data/search-growth/candidates.json`、12-05 生成)。案の言い回しは本番の本文と照らして裏付けを確かめた (2026-12-09)。
 - **外したもの**: 中2男子身長 (承認済みで測定中)・高校2年男子身長と道の駅 (10〜11 月に題名を変え、12-07 の観測で主因は検索の意図のずれとされた)・暑さの 2 本 (候補の表示は 10 月下旬の 1 週間だけの跳ねで、11 月以降は週 100 前後)。
@@ -2391,6 +2391,7 @@ updated: 2026-11-01
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-10-21] [領域:データ]
 
 - **2026-12-13 オーナー決定 (推奨案で一括承認)**: 水害統計 9 指標に 2015〜2023 年を取り込み、2014 年以前は e-Stat のまま残す (R2 の上書きを承認)。
+- **2026-12-14 の試し実行**: リリース #1377 の後に `gh workflow run external-metric-ingest.yml --ref main -f ingest=flood-statistics -f dry_run=true` (run 49231429863)。GitHub Actions から e-Stat の原典 9 本の取得は通ったが、報告ファイルの置き場 `.local/verification/themes/` が無く ENOENT で止まった (R2 は無変更)。修正 (置き場を作ってから書く) は develop にあり、次の main のリリース後に同じコマンドで試し実行からやり直す。指標の定義には 2014 年以前の出典を `supplementalSources` (e-Stat 0003155647) で足した (データパックの出典表記の検査のため)。
 - **2026-11-30 の棚卸し**: 次の 1 段: 表-2 の Excel 1 本を開いて「-」の凡例を確かめる
 
 - 年カバレッジ監査が要拡張候補とする 4 年 (2007・2009・2010・2013) は 44〜46 県しか値の無い年で、値の無い県を 0 として扱ってよいかは確かめていない。

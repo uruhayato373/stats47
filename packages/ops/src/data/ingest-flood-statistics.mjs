@@ -161,7 +161,11 @@ export async function ingestFloodStatistics({ configs, root = ROOT, localSource,
     years: [String(FILES[0].year), String(FILES.at(-1).year)], files, diff: diffs,
     sources: FILES.map(({ year, statInfId, sha256: hash }) => ({ year, statInfId, sha256: hash })),
   };
-  if (out) fs.writeFileSync(path.resolve(root, out), `${JSON.stringify(report, null, 2)}\n`);
+  if (out) {
+    const outPath = path.resolve(root, out);
+    fs.mkdirSync(path.dirname(outPath), { recursive: true });
+    fs.writeFileSync(outPath, `${JSON.stringify(report, null, 2)}\n`);
+  }
   return report;
 }
 
