@@ -22,7 +22,7 @@ import { SurfaceLinkCard, SurfaceSection } from "@/components/surface";
 
 import { AdRow, type AdRowCell } from "@/features/ads";
 import type { AffiliateCategory } from "@/features/ads/constants/affiliate-category";
-import type { DataSourceEntry } from "@stats47/data-configs/data-source";
+
 
 import { R2_PUBLIC_BASE_URL } from "@/config/site";
 
@@ -31,11 +31,13 @@ import { buildHeadingSlug } from "../lib/heading-slug";
 import { blogR2Key } from "../r2-key";
 
 import { Callout } from "./Callout";
-import { figureBaseOf, FigureSourceLine } from "./FigureSourceLine";
 import { toCalloutType } from "./callout-config";
+import { figureBaseOf, FigureSourceLine } from "./FigureSourceLine";
 import { preprocessCallouts } from "./md-preprocessor";
 import { RankingLinkCard } from "./RankingLinkCard";
 import { ResponsiveArticleImage } from "./ResponsiveArticleImage";
+
+import type { DataSourceEntry } from "@stats47/data-configs/data-source";
 
 /** 見出しの children から純粋なテキストを抽出 (TOC anchor 用) */
 function extractTextFromChildren(children: ReactNode): string {

@@ -1,4 +1,5 @@
 import { describe, expect, test } from "vitest";
+
 import { distributionEdgeLabels, formatDistributionValueWithUnit } from "../distribution-edge-labels";
 
 describe("formatDistributionValueWithUnit", () => {

@@ -1,10 +1,12 @@
 import type { AdRowCell } from "@/features/ads";
 import type { AffiliateCategory } from "@/features/ads/constants/affiliate-category";
-import type { DataSourceEntry } from "@stats47/data-configs/data-source";
+
 
 import { type Article } from "../types";
 
 import { MDContent } from "./md-content";
+
+import type { DataSourceEntry } from "@stats47/data-configs/data-source";
 
 interface ArticleRendererProps {
     article: Article;
