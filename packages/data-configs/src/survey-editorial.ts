@@ -23,6 +23,19 @@ export interface SurveyCycle {
   anchorYear: number;
 }
 
+/**
+ * 調査そのものの仕様。公式ページで確かめたものだけを持つ (指標の定義から推測して埋めない)。
+ * period は、その調査の指標の yearFormat (年度か暦年か) を確かめる根拠になる。
+ */
+export interface SurveySpec {
+  method: 'census' | 'sample' | 'administrative' | 'derived';
+  frequency: 'monthly' | 'quarterly' | 'annual' | 'periodic' | 'irregular';
+  period: 'calendar-year' | 'fiscal-year' | 'point-in-time' | 'other';
+  referenceDate?: string;
+  target: string;
+  sources: ReadonlyArray<{ title: string; url: string; observedAt: string }>;
+}
+
 export interface SurveyEditorialContent {
   summary: string;
   whatYouCanLearn: readonly string[];
@@ -34,6 +47,8 @@ export interface SurveyEditorialContent {
   surveyCycle?: SurveyCycle;
   /** 「この調査を使う記事」の先頭に置く記事 (公開済みのものだけ出る)。残りは公開日の新しい順 */
   relatedArticleSlugs?: readonly string[];
+  /** 調査の仕様 (公式ページで確かめた調査だけ) */
+  spec?: SurveySpec;
 }
 
 export function requiredSurveyReaderQuestionCount(

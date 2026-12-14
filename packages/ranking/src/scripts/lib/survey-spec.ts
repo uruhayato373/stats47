@@ -30,7 +30,7 @@ export interface SpecEditorialInput {
   readerQuestions?: readonly unknown[];
   caveats?: readonly unknown[];
   surveyCycle?: { intervalYears: number; anchorYear?: number };
-  relatedArticleSlugs?: readonly string[];
+  spec?: { method: string; frequency: string; period: string };
 }
 
 export interface SpecCalendarInput {
@@ -59,16 +59,18 @@ export interface SurveySpecInputs {
   calendar: readonly SpecCalendarInput[];
   taxonomy: readonly SpecTaxonomyInput[];
   portfolio: readonly SpecPortfolioInput[];
+  /** 同じ調査の別 ID → 表示するハブの ID (SURVEY_HUB_ALIASES)。編集情報はハブの ID に 1 件だけ書く */
+  hubAliases?: Readonly<Record<string, string>>;
 }
 
 /** 欠けの種類。並びは埋める手間の小さい順ではなく、読者に見える影響の大きい順 */
 export const GAP_KINDS = [
   "editorial", // 編集情報 (要約・読者の問い・注意点) が無い
-  "cycle", // 実施周期が書かれていない
+  "spec", // 調査の仕様 (方法・頻度・期間・対象) が書かれていない
+  "year-format-conflict", // 仕様の期間と、指標の年の型が食い違う (暦年・時点の調査なのに年度の指標がある、またはその逆)
   "release-calendar", // 公表暦が無い
   "theme", // テーマに使われていない
   "blog", // ブログに使われていない
-  "related-articles", // ブログはあるのに、調査ページの関連記事が空
   "year-format-mixed", // 同じ調査の指標に年度と暦年が混ざる (どちらかが誤りの可能性。原典で確かめる)
   "year-format-undeclared", // 年の型を宣言していない指標がある
 ] as const;
@@ -96,7 +98,7 @@ export interface SurveySpec {
     readerQuestionCount: number;
     caveatCount: number;
     surveyCycle: { intervalYears: number; anchorYear?: number } | null;
-    relatedArticleCount: number;
+    spec: { method: string; frequency: string; period: string } | null;
   };
   releaseCalendar: { month: number; lagYears: number } | null;
   themeCount: number;
@@ -144,7 +146,7 @@ export function buildSurveySpecs(inputs: SurveySpecInputs): SurveySpec[] {
     // 調査ページに並ぶのと同じ結び方 (主出典だけでなく surveyIds に入る全調査) で数える
     const linked = inputs.metrics.filter((m) => m.surveyIds.includes(survey.id));
     const active = linked.filter((m) => m.isActive);
-    const ed = editorial.get(survey.id);
+    const ed = editorial.get(inputs.hubAliases?.[survey.id] ?? survey.id);
     const cal = calendar.get(survey.id);
     const tax = taxonomy.get(survey.id);
     const pf = portfolio.get(survey.id);
@@ -154,17 +156,20 @@ export function buildSurveySpecs(inputs: SurveySpecInputs): SurveySpec[] {
 
     const themeCount = tax?.themeKeys.length ?? 0;
     const blogCount = tax?.blogSlugs.length ?? 0;
-    const relatedArticleCount = ed?.relatedArticleSlugs?.length ?? 0;
+    const period = ed?.spec?.period;
+    // 年度の調査は年度の指標、暦年・時点の調査は暦年の指標になる。other は判定しない
+    const conflict =
+      period === "fiscal-year" ? yearFormats.calendar > 0 : period === "calendar-year" || period === "point-in-time" ? yearFormats.fiscal > 0 : false;
 
     const gaps: GapKind[] = [];
     // 公開中の指標が無い調査は読者に見えないので、欠けを数えない
     if (active.length > 0) {
       if (!ed) gaps.push("editorial");
-      if (!ed?.surveyCycle) gaps.push("cycle");
+      if (!ed?.spec) gaps.push("spec");
+      if (conflict) gaps.push("year-format-conflict");
       if (!cal) gaps.push("release-calendar");
       if (themeCount === 0) gaps.push("theme");
       if (blogCount === 0) gaps.push("blog");
-      if (blogCount > 0 && relatedArticleCount === 0) gaps.push("related-articles");
       if (yearFormats.fiscal > 0 && yearFormats.calendar > 0) gaps.push("year-format-mixed");
       if (yearFormats.undeclared > 0) gaps.push("year-format-undeclared");
     }
@@ -189,7 +194,7 @@ export function buildSurveySpecs(inputs: SurveySpecInputs): SurveySpec[] {
         readerQuestionCount: ed?.readerQuestions?.length ?? 0,
         caveatCount: ed?.caveats?.length ?? 0,
         surveyCycle: ed?.surveyCycle ?? null,
-        relatedArticleCount,
+        spec: ed?.spec ? { method: ed.spec.method, frequency: ed.spec.frequency, period: ed.spec.period } : null,
       },
       releaseCalendar: cal ? { month: cal.month, lagYears: cal.lagYears } : null,
       themeCount,
@@ -225,11 +230,11 @@ export function summarizeGaps(specs: readonly SurveySpec[]) {
 
 const GAP_LABELS: Record<GapKind, string> = {
   editorial: "編集情報なし",
-  cycle: "実施周期なし",
+  spec: "仕様なし",
+  "year-format-conflict": "仕様の期間と年の型が食い違う",
   "release-calendar": "公表暦なし",
   theme: "テーマなし",
   blog: "ブログなし",
-  "related-articles": "関連記事が空",
   "year-format-mixed": "年度と暦年が混在",
   "year-format-undeclared": "年の型が未宣言",
 };
@@ -251,14 +256,14 @@ export function renderMarkdown(specs: readonly SurveySpec[], generatedAt: string
     "",
     "## 調査ごとの一覧 (調査ページの表示回数の多い順)",
     "",
-    "| 調査 | 指標 | 年の型 (年度/暦年/未宣言) | 取り込む年 | 年の間隔 | 主な単位 | 周期 | 公表暦 | テーマ | ブログ | 表示 | 順位 | 欠け |",
+    "| 調査 | 指標 | 年の型 (年度/暦年/未宣言) | 取り込む年 | 年の間隔 | 主な単位 | 仕様 (方法/頻度/期間) | 公表暦 | テーマ | ブログ | 表示 | 順位 | 欠け |",
     "|---|---:|---|---|---:|---|---|---|---:|---:|---:|---:|---|",
   ];
   for (const s of sorted) {
     const yf = `${s.yearFormats.fiscal}/${s.yearFormats.calendar}/${s.yearFormats.undeclared}`;
     const range = s.yearRange ? `${s.yearRange.from}〜${s.yearRange.to}` : "—";
     const units = s.units.slice(0, 3).map((u) => u.unit || "(なし)").join("・");
-    const cycle = s.editorial.surveyCycle ? `${s.editorial.surveyCycle.intervalYears}年` : "—";
+    const cycle = s.editorial.spec ? `${s.editorial.spec.method}/${s.editorial.spec.frequency}/${s.editorial.spec.period}` : "—";
     const cal = s.releaseCalendar ? `${s.releaseCalendar.month}月` : "—";
     const pos = s.gsc.averagePosition === null ? "—" : s.gsc.averagePosition.toFixed(1);
     lines.push(

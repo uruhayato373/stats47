@@ -55,6 +55,12 @@ describe('調査ハブの本文の台帳 (surveys.editorial)', () => {
     expect(text).toBe(JSON.stringify(JSON.parse(text), null, 2) + '\n');
   });
 
+  it('仕様の頻度が periodic の調査は実施周期を持ち、実施周期を持つ調査の仕様は periodic', () => {
+    type E = { surveyId: string; surveyCycle?: unknown; spec?: { frequency: string } };
+    const withSpec = (editorial.entries as E[]).filter((e) => e.spec);
+    expect(withSpec.filter((e) => (e.spec?.frequency === 'periodic') !== Boolean(e.surveyCycle)).map((e) => e.surveyId)).toEqual([]);
+  });
+
   it('読者の問いは転送済みのランキングキーを指さない (転送先 + norm で繋ぐ)', () => {
     const redirects = JSON.parse(
       readFileSync(

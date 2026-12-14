@@ -32,16 +32,34 @@ const inputs = (over: Partial<SurveySpecInputs>): SurveySpecInputs => ({
 });
 
 describe("buildSurveySpecs", () => {
-  it("台帳に何も無い公開中の調査は、編集情報・周期・公表暦・テーマ・ブログが欠けになる", () => {
+  it("台帳に何も無い公開中の調査は、編集情報・仕様・公表暦・テーマ・ブログが欠けになる", () => {
     const [spec] = buildSurveySpecs(inputs({}));
-    expect(spec.gaps).toEqual(["editorial", "cycle", "release-calendar", "theme", "blog"]);
+    expect(spec.gaps).toEqual(["editorial", "spec", "release-calendar", "theme", "blog"]);
   });
 
-  it("年の間隔が 5 年と読めても、編集情報に周期が書かれていなければ周期は欠けのまま", () => {
+  it("年の間隔が 5 年と読めても、編集情報に仕様が書かれていなければ仕様は欠けのまま", () => {
     const [spec] = buildSurveySpecs(inputs({ editorial: [{ surveyId: "s1" }] }));
     expect(spec.observedIntervalYears).toBe(5);
-    expect(spec.editorial.surveyCycle).toBeNull();
-    expect(spec.gaps).toContain("cycle");
+    expect(spec.editorial.spec).toBeNull();
+    expect(spec.gaps).toContain("spec");
+    expect(spec.gaps).not.toContain("editorial");
+  });
+
+  it("仕様の期間と指標の年の型が食い違うと欠けに出す (水害統計は暦年の調査で 9 指標とも年度だった)", () => {
+    const withSpec = (period: string, yearFormat: "fiscal" | "calendar") =>
+      buildSurveySpecs(
+        inputs({ metrics: [metric({ yearFormat })], editorial: [{ surveyId: "s1", spec: { method: "administrative", frequency: "annual", period } }] }),
+      )[0].gaps.includes("year-format-conflict");
+    expect(withSpec("calendar-year", "fiscal")).toBe(true);
+    expect(withSpec("point-in-time", "fiscal")).toBe(true);
+    expect(withSpec("fiscal-year", "calendar")).toBe(true);
+    expect(withSpec("fiscal-year", "fiscal")).toBe(false);
+    expect(withSpec("calendar-year", "calendar")).toBe(false);
+    expect(withSpec("other", "fiscal")).toBe(false);
+  });
+
+  it("別 ID の調査は、ハブの ID に書いた編集情報を使う (家計調査の household-survey)", () => {
+    const [spec] = buildSurveySpecs(inputs({ editorial: [{ surveyId: "hub" }], hubAliases: { s1: "hub" } }));
     expect(spec.gaps).not.toContain("editorial");
   });
 
@@ -61,13 +79,6 @@ describe("buildSurveySpecs", () => {
     );
     expect(spec.yearFormats).toEqual({ fiscal: 1, calendar: 1, plain: 0, undeclared: 1 });
     expect(spec.gaps).toEqual(expect.arrayContaining(["year-format-mixed", "year-format-undeclared"]));
-  });
-
-  it("ブログがあるのに調査ページの関連記事が空なら欠けにし、ブログが無ければ関連記事の欠けは出さない", () => {
-    const withBlog = buildSurveySpecs(inputs({ taxonomy: [{ surveyId: "s1", themeKeys: ["t"], blogSlugs: ["b"] }] }))[0];
-    expect(withBlog.gaps).toContain("related-articles");
-    expect(withBlog.gaps).not.toContain("blog");
-    expect(buildSurveySpecs(inputs({}))[0].gaps).not.toContain("related-articles");
   });
 
   it("主出典でなくても、結ばれている調査の指標として数える", () => {

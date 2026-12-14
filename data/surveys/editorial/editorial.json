@@ -186,7 +186,26 @@
         "物価や家賃など生活費を控除した可処分所得のランキングではありません。地域の生活コストと合わせて読む必要があります。",
         "「理学療法士等」「公認会計士・税理士」「管理的職業従事者」のように複数の職種をまとめた区分があります。職種の正確な範囲は、各ランキングページの定義・出典で確認してください。最新データは2023年調査です。",
         "2020年に調査の推計方法と職種区分が変わりました。2019年以前の旧系列と現行の数値は接続しない場合があるため、時系列で比較するときは注意してください。"
-      ]
+      ],
+      "spec": {
+        "method": "sample",
+        "frequency": "annual",
+        "period": "other",
+        "referenceDate": "6月分の賃金（賞与などは前年1月〜12月の1年間）",
+        "target": "主要産業の事業所を無作為に抽出し、雇われて働く人の賃金を調べます。",
+        "sources": [
+          {
+            "title": "令和6年賃金構造基本統計調査 調査の概要",
+            "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2024/gaiyo.html",
+            "observedAt": "2026-12-15"
+          },
+          {
+            "title": "賃金構造基本統計調査 結果の概要",
+            "url": "https://www.mhlw.go.jp/toukei/list/chinginkouzou_a.html",
+            "observedAt": "2026-12-15"
+          }
+        ]
+      }
     },
     {
       "surveyId": "kakei-chousa",
@@ -395,7 +414,25 @@
         "このハブの指標には、市町村だけでなく都道府県分を合算したものがあります。各ランキングのsubtitleで集計範囲を確認してください。",
         "人口1人当たり、対象児童1人当たり、歳出割合では分母が異なります。金額の総額やサービス量と同じ意味ではありません。",
         "東京都と特別区・市町村の事務分担は他道府県と異なるため、消防費など一部指標には東京向けの調整があります。"
-      ]
+      ],
+      "spec": {
+        "method": "administrative",
+        "frequency": "annual",
+        "period": "fiscal-year",
+        "target": "地方財政状況調査で集めた各市町村の決算を、市町村ごとに整理します。",
+        "sources": [
+          {
+            "title": "地方財政状況調査（e-Stat 調査の説明）",
+            "url": "https://www.e-stat.go.jp/statistics/00200251",
+            "observedAt": "2026-12-15"
+          },
+          {
+            "title": "市町村別決算状況調",
+            "url": "https://www.soumu.go.jp/iken/kessan_jokyo_2.html",
+            "observedAt": "2026-12-15"
+          }
+        ]
+      }
     },
     {
       "surveyId": "economic-census-activity",
@@ -489,7 +526,21 @@
         "海岸線は満潮時の水涯線を用い、河川と湖沼は陸域に含めます。埋立て、侵食、測定精度の向上でも公表面積が変わることがあります。",
         "2014年以降は電子国土基本図に基づく測定方法へ移行しており、2013年以前との変化には方法変更の影響が含まれます。",
         "面積調が直接測るのは行政区域の面積です。可住地面積を使う指標は、別の統計を組み合わせています。面積で割った施設や道路の密度は、分子の統計の調査ページに並びます。"
-      ]
+      ],
+      "spec": {
+        "method": "derived",
+        "frequency": "annual",
+        "period": "point-in-time",
+        "referenceDate": "令和7年版までは10月1日時点、令和8年版は7月1日時点",
+        "target": "全国の都道府県と市区町村の面積を、電子国土基本図の海岸線と境界から測ります。",
+        "sources": [
+          {
+            "title": "全国都道府県市区町村別面積調",
+            "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm",
+            "observedAt": "2026-12-15"
+          }
+        ]
+      }
     },
     {
       "surveyId": "care-service-facility-survey",
@@ -522,7 +573,21 @@
         "基本票は施設・事業所の全数を行政情報から把握しますが、詳細票はサービス種別によって層化無作為抽出を含みます。項目ごとに全数と推計値を区別してください。",
         "介護保険制度の改正により対象サービスが追加・廃止されます。介護療養型医療施設は2024年から調査対象外です。",
         "施設数、定員、在所者、利用者、従事者は提供体制の異なる側面です。人口当たりの値だけでサービスの質や利用しやすさは判断できません。"
-      ]
+      ],
+      "spec": {
+        "method": "census",
+        "frequency": "annual",
+        "period": "point-in-time",
+        "referenceDate": "毎年10月1日現在",
+        "target": "全国の介護サービスの施設と事業所を、提供の体制と内容について調べます。",
+        "sources": [
+          {
+            "title": "介護サービス施設・事業所調査：調査の概要",
+            "url": "https://www.mhlw.go.jp/toukei/list/24-22-2a.html",
+            "observedAt": "2026-12-15"
+          }
+        ]
+      }
     },
     {
       "surveyId": "vital-statistics",
@@ -621,7 +686,21 @@
         "住民基本台帳上の住所異動を集計したフロー統計であり、各地域に住む人口の総数を示す人口推計とは異なります。",
         "日本人移動者と外国人移動者では対象となる移動者の範囲が異なります。対象区分が同じ指標同士で比較してください。",
         "実数は人口規模の影響を強く受けます。転入率・転出率・転入超過率を見る際も、分母、集計期間、国内移動と国外移動の扱いを各ランキングの注記で確認してください。"
-      ]
+      ],
+      "spec": {
+        "method": "administrative",
+        "frequency": "monthly",
+        "period": "calendar-year",
+        "referenceDate": "年報は1月1日〜12月31日の移動数",
+        "target": "住民基本台帳に届け出のあった市区町村をまたぐ転入を、月ごとと年間で集計します。",
+        "sources": [
+          {
+            "title": "住民基本台帳人口移動報告 統計の概要",
+            "url": "https://www.stat.go.jp/data/idou/1.html",
+            "observedAt": "2026-12-15"
+          }
+        ]
+      }
     },
     {
       "surveyId": "commercial-statistics",
@@ -683,7 +762,25 @@
         "県民経済計算は各都道府県が推計する加工統計です。基礎資料の制約や推計方法の違いがあるため、順位の小さな差を過度に解釈しないでください。",
         "基準年や国民経済計算の体系が改定されると過去値も遡及改定されます。H17・H23・H27など基準の異なる系列を直接つながないでください。",
         "1人当たり県民所得は企業所得なども人口で割った地域経済指標で、県民個人の平均給与や手取りではありません。"
-      ]
+      ],
+      "spec": {
+        "method": "derived",
+        "frequency": "annual",
+        "period": "fiscal-year",
+        "target": "都道府県の経済の規模と構造を、生産・分配・支出の面から推計します。",
+        "sources": [
+          {
+            "title": "県民経済計算 統計の目的",
+            "url": "https://www.esri.cao.go.jp/jp/sna/sonota/kenmin/contents/mokuteki.html",
+            "observedAt": "2026-12-15"
+          },
+          {
+            "title": "県民経済計算（平成23年度 - 令和5年度）",
+            "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kenmin/files/contents/main_2023.html",
+            "observedAt": "2026-12-15"
+          }
+        ]
+      }
     },
     {
       "surveyId": "local-finance",
@@ -948,7 +1045,26 @@
         "認知件数は警察が犯罪の発生を認知した件数で、被害実態の全てではありません。届出行動や警察活動、統計基準の影響を受けます。",
         "検挙率は、その年の検挙件数を認知件数で割るなどの方法で算出され、検挙した事件と認知した年が一致しない場合があります。",
         "最新期間には暫定値、年計には確定値があります。実数、人口当たり、認知件数に占める割合を区別して比較してください。"
-      ]
+      ],
+      "spec": {
+        "method": "administrative",
+        "frequency": "annual",
+        "period": "calendar-year",
+        "referenceDate": "1月〜12月",
+        "target": "全国の都道府県警察から報告された、刑法犯の認知と検挙などの件数を集計します。",
+        "sources": [
+          {
+            "title": "犯罪統計（e-Stat 調査の説明）",
+            "url": "https://www.e-stat.go.jp/statistics/00130001",
+            "observedAt": "2026-12-15"
+          },
+          {
+            "title": "犯罪統計",
+            "url": "https://www.npa.go.jp/publications/statistics/sousa/statistics.html",
+            "observedAt": "2026-12-15"
+          }
+        ]
+      }
     },
     {
       "surveyId": "social-life-basic-survey",
@@ -1076,7 +1192,25 @@
         "抽出した医療施設の特定1日の患者記録から全国・地域の患者数を推計する標本調査です。小さな差には標本誤差が含まれます。",
         "受療率は人口10万人当たりの推計患者数で、住民が一定期間に医療を利用した割合や有病率とは異なります。",
         "3年ごとの調査であり、入院と外来、総数と年齢別では対象・分母が異なります。同じ定義の指標同士で比較してください。"
-      ]
+      ],
+      "surveyCycle": {
+        "intervalYears": 3,
+        "anchorYear": 2020
+      },
+      "spec": {
+        "method": "sample",
+        "frequency": "periodic",
+        "period": "point-in-time",
+        "referenceDate": "10月の3日間のうち医療施設ごとに定める1日（退院患者は9月の1か月）",
+        "target": "全国の病院と診療所を利用した患者を、層化無作為に抽出した医療施設で調べます。",
+        "sources": [
+          {
+            "title": "患者調査 調査の概要",
+            "url": "https://www.mhlw.go.jp/toukei/list/10-20-tyousa_gaiyou.html",
+            "observedAt": "2026-12-15"
+          }
+        ]
+      }
     },
     {
       "surveyId": "sole-proprietor-survey",
@@ -1165,7 +1299,26 @@
         "作付面積、収穫量、10アール当たり収量は異なる指標です。収穫量は面積と単収の両方に左右されます。",
         "予想収穫量と確定した収穫量が公表されるため、同じ作物年・公表段階の数値を比較してください。",
         "天候、品種、作付け方法の影響が大きく、調査・推計方法も見直されることがあります。単年順位だけで恒常的な生産性を判断しないでください。"
-      ]
+      ],
+      "spec": {
+        "method": "sample",
+        "frequency": "annual",
+        "period": "other",
+        "referenceDate": "耕地面積は7月15日現在、収穫量は収穫した年",
+        "target": "耕地と作付けの面積、水稲などの収穫量を、標本の耕地の実測などで調べます。",
+        "sources": [
+          {
+            "title": "作物統計調査 面積調査の概要",
+            "url": "https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/menseki/gaiyou/index.html",
+            "observedAt": "2026-12-15"
+          },
+          {
+            "title": "作物統計調査 作況調査（水陸稲）の概要",
+            "url": "https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/sakkyou_kome/gaiyou/index.html",
+            "observedAt": "2026-12-15"
+          }
+        ]
+      }
     },
     {
       "surveyId": "public-assistance-survey",
@@ -1756,7 +1909,21 @@
         "職員数は4月1日時点の定員・在職状況を調査上の区分で集計したもので、年間の労働時間や業務量、行政サービスの質を示しません。",
         "都道府県と市町村では担う事務が異なり、消防の広域組合化など組織形態にも地域差があります。実数を単純に効率性の差とみなさないでください。",
         "任期付、短時間勤務、会計年度任用職員などの扱いや部門分類は制度改正で変わる場合があります。同じ職員区分・年度を比較してください。"
-      ]
+      ],
+      "spec": {
+        "method": "administrative",
+        "frequency": "annual",
+        "period": "point-in-time",
+        "referenceDate": "毎年4月1日現在",
+        "target": "全国の地方公共団体の職員数と部門ごとの配置を調べます。",
+        "sources": [
+          {
+            "title": "地方公共団体定員管理調査（e-Stat 調査の説明）",
+            "url": "https://www.e-stat.go.jp/statistics/00200216",
+            "observedAt": "2026-12-15"
+          }
+        ]
+      }
     },
     {
       "surveyId": "insurance-rate-org-statistics",
@@ -2800,7 +2967,21 @@
         "出荷額は生産の規模を表し、もうけの大きさではありません。利益に近い姿を見るには付加価値額をあわせて確認してください。",
         "卸売業の販売額は同じ商品が複数回計上されることがあり、最終消費の規模とは一致しません。",
         "事業所単位の集計のため、本社が別の県にある場合でも工場のある県に計上されます。企業の所在地とは異なります。"
-      ]
+      ],
+      "spec": {
+        "method": "sample",
+        "frequency": "annual",
+        "period": "calendar-year",
+        "referenceDate": "6月1日現在（売上高などは前年1月〜12月の1年間）。経済センサス-活動調査の年は実施しない",
+        "target": "すべての産業の一定規模以上の法人企業と、製造業の一定規模以上の法人事業所を選んで調べます。",
+        "sources": [
+          {
+            "title": "経済構造実態調査 調査の概要",
+            "url": "https://www.stat.go.jp/data/kkj/gaiyo.html",
+            "observedAt": "2026-12-15"
+          }
+        ]
+      }
     },
     {
       "surveyId": "agricultural-income-statistics",
@@ -2827,7 +3008,21 @@
       "caveats": [
         "産出額は販売額に近い概念で、経費を引いた農業所得とは別の指標です。もうけの大きさと混同しないでください。",
         "規模が大きい県が効率も高いとは限りません。産出額と生産性は別の軸として読んでください。"
-      ]
+      ],
+      "spec": {
+        "method": "derived",
+        "frequency": "annual",
+        "period": "calendar-year",
+        "referenceDate": "当年1月〜12月の1年間",
+        "target": "品目ごとの生産量に農家の庭先での販売価格を掛けて、農業産出額と生産農業所得を推計します。",
+        "sources": [
+          {
+            "title": "生産農業所得統計 統計の概要",
+            "url": "https://www.maff.go.jp/j/tokei/kouhyou/nougyou_sansyutu/gaiyou/index.html",
+            "observedAt": "2026-12-15"
+          }
+        ]
+      }
     }
   ]
 }

@@ -13,6 +13,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 import { listAllMetrics, type MetricRegistry } from "@stats47/data-configs";
+import { SURVEY_HUB_ALIASES } from "@stats47/data-configs/content/href";
 
 import { datasetPath } from "../../../../config/datasets.mjs";
 import { resolveSurveyLinkage } from "../builders/build-ranking-item-from-metric";
@@ -48,6 +49,7 @@ function main() {
     calendar: read("surveys.release-calendar").entries,
     taxonomy: read("surveys.taxonomy").surveys,
     portfolio: read("surveys.portfolio").surveys,
+    hubAliases: SURVEY_HUB_ALIASES,
   });
 
   const generatedAt = new Date().toISOString().slice(0, 10);

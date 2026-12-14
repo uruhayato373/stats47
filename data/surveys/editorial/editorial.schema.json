@@ -2,7 +2,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://stats47.jp/schema/surveys.editorial.schema.json",
   "title": "調査ハブの編集コンテンツ",
-  "description": "/survey/<id> の本文。調査ごとの検索意図を受ける編集ハブの、要約・分かること・読者の問い・数字を読む注意・関連記事。調査の名前・機関・URL は持たず、調査マスタ (surveys.master) の id で結ぶ。ranking への導線は rankingKey (指標キー)、記事は slug で指し、本文に ID を書かない。1 調査 1 件。編集の規約: .claude/rules/survey-content-standards.md。読み込みは packages/data-configs/src/survey-editorial.ts。",
+  "description": "/survey/<id> の本文。調査ごとの検索意図を受ける編集ハブの、要約・分かること・読者の問い・数字を読む注意・関連記事・調査の仕様。調査の名前・機関・URL は持たず、調査マスタ (surveys.master) の id で結ぶ。ranking への導線は rankingKey (指標キー)、記事は slug で指し、本文に ID を書かない。1 調査 1 件。編集の規約: .claude/rules/survey-content-standards.md。読み込みは packages/data-configs/src/survey-editorial.ts。",
   "type": "object",
   "additionalProperties": false,
   "required": ["schemaVersion", "entries"],
@@ -73,6 +73,43 @@
           "properties": {
             "intervalYears": { "description": "何年ごとに実施するか", "type": "integer", "minimum": 2 },
             "anchorYear": { "description": "実施した年の 1 つ (西暦)", "type": "integer", "minimum": 1900 }
+          }
+        },
+        "spec": {
+          "description": "調査そのものの仕様 (方法・頻度・年次の値の期間・対象)。実施機関か e-Stat の公式ページで確かめたものだけを書き、確かめられない項目は spec ごと書かない。指標の定義から推測して埋めない。年次の値の期間は、その調査の指標の yearFormat (年度か暦年か) を確かめる根拠になる",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["method", "frequency", "period", "target", "sources"],
+          "properties": {
+            "method": {
+              "description": "census = 全数調査 / sample = 標本調査 / administrative = 業務統計 (行政記録・報告の集計) / derived = 加工統計 (他の統計から推計・計算)",
+              "enum": ["census", "sample", "administrative", "derived"]
+            },
+            "frequency": {
+              "description": "都道府県別の値が出る頻度。periodic (2 年以上の決まった間隔) のときは surveyCycle も書く",
+              "enum": ["monthly", "quarterly", "annual", "periodic", "irregular"]
+            },
+            "period": {
+              "description": "年次の値が指す期間。calendar-year = 暦年の集計 / fiscal-year = 年度の集計・年度末現在 / point-in-time = 特定の日現在 / other = それ以外 (referenceDate に書く)",
+              "enum": ["calendar-year", "fiscal-year", "point-in-time", "other"]
+            },
+            "referenceDate": { "description": "調査期日・基準日の表記 (例: 10月1日現在)", "$ref": "#/definitions/text" },
+            "target": { "description": "調査の対象 (何を・誰を数えるか) を 1 文で", "type": "string", "minLength": 1, "maxLength": 100 },
+            "sources": {
+              "description": "仕様を確かめた公式ページ",
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["title", "url", "observedAt"],
+                "properties": {
+                  "title": { "$ref": "#/definitions/text" },
+                  "url": { "type": "string", "pattern": "^https://[^\\s]+$" },
+                  "observedAt": { "description": "ページを見た日 (YYYY-MM-DD)", "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+                }
+              }
+            }
           }
         },
         "relatedArticleSlugs": {
