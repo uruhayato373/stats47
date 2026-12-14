@@ -12,11 +12,23 @@ import { applyColorPolicy } from '../../../packages/types/src/color-policy';
 import type { MetricPresentation } from '../../../packages/types/src/metric-presentation';
 import { chartValueLabels, type ItemBarChart, type RankingChart, type RankingChartRow } from './template-ranking-data';
 import type { ScatterChart } from './template-relationship-scatter';
+import { SAMPLE_FRAME, textWidth } from './template-sample-frame';
+import { TEMPLATE_MIN_FONT_SIZE } from '../../remotion/src/features/data-cards/chart-theme';
 import type { RadarChart } from './template-radar';
 import type { LineChart, LineSeries } from './template-trend-line';
 import type { StackedChart } from './template-composition-stacked';
 import type { GroupedBarChart } from './template-grouped-bars';
 import type { AreaChartInput, AreaScope } from './template-area-scope';
+
+/**
+ * Two metric names can run past the frame even at the smallest size. Then the article's own title is used
+ * when it is written in words (not a file name) and fits (3 published scatter charts, 2026-12-14).
+ */
+const scatterTitle = (joined: string, written: string) =>
+  fitsAtTextFloor(joined) || !written || /^[\x00-\x7f]*$/.test(written) || !fitsAtTextFloor(written) ? joined : written;
+
+/** Whether a title fits the frame at the type's smallest text size (fitTitleSize shrinks no further). */
+const fitsAtTextFloor = (title: string) => SAMPLE_FRAME.left + textWidth(title, TEMPLATE_MIN_FONT_SIZE) <= SAMPLE_FRAME.right;
 
 export interface ArticleMetric {
   key?: string;
@@ -94,7 +106,11 @@ export function rankingChartFromArticleData(
   }));
   // 「…ランキング（2024年）」: the bar type adds 「ランキング」 itself and the line under the title carries the year.
   const written = text(data.title) || text(data.label) || opts.metric?.title || '';
-  const title = written.replace(TITLE_YEAR, '').replace(/ランキング$/, '').trim();
+  const named = written.replace(TITLE_YEAR, '').replace(/ランキング$/, '').trim();
+  // A trailing condition in parentheses moves to the note line when the title cannot fit even at the
+  // smallest size (「趣味・娯楽の行動者数（単身世帯主・男女計・総数・全年齢）」 ran past the frame, 2026-12-14).
+  const trailing = fitsAtTextFloor(`${named}ランキング`) ? null : splitTitle(named);
+  const title = trailing ? trailing.title : named;
   // The subtitle carries the label as shown (「2022年度」); otherwise the year is a calendar year.
   const subtitleYear = /^\d{4}年度?$/.exec(text(data.subtitle))?.[0];
   // Without a year the subtitle is the only condition the data states, and it takes the year's place.
@@ -108,7 +124,7 @@ export function rankingChartFromArticleData(
     title,
     yearLabel: yearLabelOf(yearLabel, opts.metric),
     source: text(data.source) || metricSourceName(opts.metric),
-    note: [subtitle, scope].filter(Boolean).join('・') || undefined,
+    note: [trailing && !subtitle.includes(trailing.condition) ? trailing.condition : '', subtitle, scope].filter(Boolean).join('・') || undefined,
     presentation: presentationOf(data, opts.metric),
     rows,
     baseAreaCode: baseCode ? `${baseCode}000` : undefined,
@@ -549,7 +565,7 @@ export function scatterChartFromArticleData(
   const presentation = presentationOf(data, colorMetric);
   const subject = presentation.colorScheme === DEFAULT_SEQUENTIAL_SCHEME ? SCATTER_CATEGORY_SCHEME[text(colorMetric?.category)] : undefined;
   return {
-    title: sameMetric && text(data.title) ? text(data.title).replace(/\s*[×x]\s*/, 'と') : `${xName}と${yName}`,
+    title: sameMetric && text(data.title) ? text(data.title).replace(/\s*[×x]\s*/, 'と') : scatterTitle(`${xName}と${yName}`, text(data.title)),
     meta: opts.x.year === opts.y.year ? opts.x.year : `横軸 ${opts.x.year}・縦軸 ${opts.y.year}`,
     source: sources.join('・'),
     presentation: subject ? ({ ...presentation, colorScheme: subject } as MetricPresentation) : presentation,

@@ -17,8 +17,9 @@ const NOTE_Y = 230;
 
 /** Rough drawn width of a label: full width for Japanese, about 0.58 for Latin and digits. */
 export const textWidth = (text: string, size: number) => [...text].reduce((sum, c) => sum + (c.charCodeAt(0) < 0x2e80 ? size * 0.58 : size), 0);
-const TITLE_MIN_SIZE = 36;
-/** The largest title size that fits the frame, down to the smallest size still read as a title. */
+// The floor is the template text floor (chart-image-copy.md). At 36, 36 published titles ran past the frame (2026-12-14).
+const TITLE_MIN_SIZE = TEMPLATE_MIN_FONT_SIZE;
+/** The largest title size that fits the frame, down to the template text floor. */
 export function fitTitleSize(title: string, largest = 72) {
   const width = SAMPLE_FRAME.right - SAMPLE_FRAME.left;
   return Math.max(TITLE_MIN_SIZE, Math.min(largest, Math.floor(largest * width / textWidth(title, largest))));

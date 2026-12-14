@@ -50,10 +50,19 @@ describe('ブログの図の描き直しの型', () => {
   });
 
   it('長い題は字を小さくして枠の右端までに収める', () => {
-    for (const title of ['外国人延べ宿泊者数 都道府県ランキング', 'コンビニエンスストア数ランキング', '従業者1人当たり製造品出荷額等']) {
+    // 下の 2 つは 2026-12-14 に公開中の図で右端を越えていた題 (題の下限 36 では収まらなかった)
+    for (const title of ['外国人延べ宿泊者数 都道府県ランキング', 'コンビニエンスストア数ランキング', '従業者1人当たり製造品出荷額等',
+      'ケアマネジャーの平均年収（都道府県・2023年）', '趣味・娯楽の行動者数（単身世帯主・男女計・総数・全年齢）']) {
       const chart = ranking(article({ title, source: '家計調査' }));
       for (const render of RENDERERS) expect(findImageTypeCopyDefects(render(chart)), `${render.name} ${title}`).toEqual([]);
     }
+  });
+
+  it('下限の大きさでも収まらない題は、末尾の括弧の条件を条件の行へ回す', () => {
+    const chart = ranking(article({ title: '趣味・娯楽の行動者数（単身世帯主・男女計・総数・全年齢）' }));
+    expect(chart).toMatchObject({ title: '趣味・娯楽の行動者数', note: '単身世帯主・男女計・総数・全年齢' });
+    // 収まる題の括弧は動かさない
+    expect(ranking(article({ title: '財政力指数（市町村平均）' }))).toMatchObject({ title: '財政力指数（市町村平均）' });
   });
 
   it('題の末尾の年を副題の行へ回し、棒の題に「ランキング」を重ねない', () => {
