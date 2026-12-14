@@ -35,6 +35,19 @@ export const floodAffectedMunicipalities: MetricConfig = {
     "displayName": "水害統計調査",
     "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/suigaitoukei/index.html",
   },
+  "supplementalSources": [
+    {
+      "years": [2006, 2008, 2011, 2012, 2014],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003155647",
+        "cdCat01": "1100",
+        "displayName": "水害統計調査",
+        "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/suigaitoukei/index.html",
+      },
+      "reason": "2014年以前は e-Stat データベース（statsDataId 0003155647）の値をそのまま公開している。2015年以降は国土交通省の公表 Excel（表-2）から取り込む (2026-12-14)",
+    },
+  ],
   "surveyId": "flood-statistics",
   "note": "2014年以前は e-Stat データベース、2015年以降は国土交通省の公表 Excel（表-2）の値。2014年以前は該当する値のない県が値なし（空欄）、2015年以降は 0 と公表されている。年は暦年。",
   "entities": [

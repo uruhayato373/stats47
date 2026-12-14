@@ -1532,6 +1532,20 @@
       "title": "水害被災市区町村数（一般資産等）",
       "sources": [
         {
+          "role": "supplemental",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "1100"
+          },
+          "years": [
+            2006,
+            2008,
+            2011,
+            2012,
+            2014
+          ]
+        },
+        {
           "role": "primary",
           "statsDataId": "0003155647",
           "filters": {
@@ -1541,14 +1555,31 @@
       ],
       "recipe": {
         "kind": "external",
-        "derived": false,
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2006,
+                2008,
+                2011,
+                2012,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003155647",
+                "cdCat01": "1100"
+              }
+            }
+          ]
+        },
+        "derived": true,
         "refetch": {
           "statsDataId": "0003155647",
           "cdCat01": "1100",
           "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
         },
         "fetcherKey": "manual",
-        "configHash": "33b5bd6d4fc3cc74"
+        "configHash": "5a032fa0d95dde93"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -1763,6 +1794,20 @@
       "title": "水害被災河川・海岸数（一般資産等）",
       "sources": [
         {
+          "role": "supplemental",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "800"
+          },
+          "years": [
+            2006,
+            2008,
+            2011,
+            2012,
+            2014
+          ]
+        },
+        {
           "role": "primary",
           "statsDataId": "0003155647",
           "filters": {
@@ -1772,14 +1817,31 @@
       ],
       "recipe": {
         "kind": "external",
-        "derived": false,
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2006,
+                2008,
+                2011,
+                2012,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003155647",
+                "cdCat01": "800"
+              }
+            }
+          ]
+        },
+        "derived": true,
         "refetch": {
           "statsDataId": "0003155647",
           "cdCat01": "800",
           "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
         },
         "fetcherKey": "manual",
-        "configHash": "8d8779dd887bf37a"
+        "configHash": "34d9b7061c5d9fed"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -1804,6 +1866,17 @@
       "title": "水害死傷者数（計）",
       "sources": [
         {
+          "role": "supplemental",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "100"
+          },
+          "years": [
+            2009,
+            2014
+          ]
+        },
+        {
           "role": "primary",
           "statsDataId": "0003155647",
           "filters": {
@@ -1813,14 +1886,28 @@
       ],
       "recipe": {
         "kind": "external",
-        "derived": false,
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2009,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003155647",
+                "cdCat01": "100"
+              }
+            }
+          ]
+        },
+        "derived": true,
         "refetch": {
           "statsDataId": "0003155647",
           "cdCat01": "100",
           "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
         },
         "fetcherKey": "manual",
-        "configHash": "8be821841406ccf7"
+        "configHash": "cc9fc9c44131fd5f"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -1841,6 +1928,17 @@
       "title": "水害橋梁被害額",
       "sources": [
         {
+          "role": "supplemental",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "2600"
+          },
+          "years": [
+            2011,
+            2014
+          ]
+        },
+        {
           "role": "primary",
           "statsDataId": "0003155647",
           "filters": {
@@ -1850,14 +1948,28 @@
       ],
       "recipe": {
         "kind": "external",
-        "derived": false,
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2011,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003155647",
+                "cdCat01": "2600"
+              }
+            }
+          ]
+        },
+        "derived": true,
         "refetch": {
           "statsDataId": "0003155647",
           "cdCat01": "2600",
           "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
         },
         "fetcherKey": "manual",
-        "configHash": "1a79458f80b33dd2"
+        "configHash": "275dc9a5bd01b966"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -1878,6 +1990,19 @@
       "title": "水害一般資産等被害額",
       "sources": [
         {
+          "role": "supplemental",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "1500"
+          },
+          "years": [
+            2006,
+            2011,
+            2012,
+            2014
+          ]
+        },
+        {
           "role": "primary",
           "statsDataId": "0003155647",
           "filters": {
@@ -1887,14 +2012,30 @@
       ],
       "recipe": {
         "kind": "external",
-        "derived": false,
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2006,
+                2011,
+                2012,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003155647",
+                "cdCat01": "1500"
+              }
+            }
+          ]
+        },
+        "derived": true,
         "refetch": {
           "statsDataId": "0003155647",
           "cdCat01": "1500",
           "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
         },
         "fetcherKey": "manual",
-        "configHash": "342fbe092eeecb30"
+        "configHash": "f171f4667b2cba35"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2109,6 +2250,20 @@
       "title": "水害公共土木施設被害額",
       "sources": [
         {
+          "role": "supplemental",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "1900"
+          },
+          "years": [
+            2007,
+            2011,
+            2012,
+            2013,
+            2014
+          ]
+        },
+        {
           "role": "primary",
           "statsDataId": "0003155647",
           "filters": {
@@ -2118,14 +2273,31 @@
       ],
       "recipe": {
         "kind": "external",
-        "derived": false,
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2007,
+                2011,
+                2012,
+                2013,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003155647",
+                "cdCat01": "1900"
+              }
+            }
+          ]
+        },
+        "derived": true,
         "refetch": {
           "statsDataId": "0003155647",
           "cdCat01": "1900",
           "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
         },
         "fetcherKey": "manual",
-        "configHash": "4377fa75aef2e7cc"
+        "configHash": "3f65e7dd8cc571f4"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2150,6 +2322,19 @@
       "title": "水害道路被害額",
       "sources": [
         {
+          "role": "supplemental",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "2500"
+          },
+          "years": [
+            2007,
+            2012,
+            2013,
+            2014
+          ]
+        },
+        {
           "role": "primary",
           "statsDataId": "0003155647",
           "filters": {
@@ -2159,14 +2344,30 @@
       ],
       "recipe": {
         "kind": "external",
-        "derived": false,
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2007,
+                2012,
+                2013,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003155647",
+                "cdCat01": "2500"
+              }
+            }
+          ]
+        },
+        "derived": true,
         "refetch": {
           "statsDataId": "0003155647",
           "cdCat01": "2500",
           "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
         },
         "fetcherKey": "manual",
-        "configHash": "b3f19be0f8136e3b"
+        "configHash": "5fd38c8922643fea"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2187,6 +2388,23 @@
       "title": "水害被害額合計",
       "sources": [
         {
+          "role": "supplemental",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "1400"
+          },
+          "years": [
+            2006,
+            2007,
+            2008,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014
+          ]
+        },
+        {
           "role": "primary",
           "statsDataId": "0003155647",
           "filters": {
@@ -2196,14 +2414,34 @@
       ],
       "recipe": {
         "kind": "external",
-        "derived": false,
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2006,
+                2007,
+                2008,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003155647",
+                "cdCat01": "1400"
+              }
+            }
+          ]
+        },
+        "derived": true,
         "refetch": {
           "statsDataId": "0003155647",
           "cdCat01": "1400",
           "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
         },
         "fetcherKey": "manual",
-        "configHash": "a19166b813473a0b"
+        "configHash": "03629be235b53589"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2228,6 +2466,17 @@
       "title": "水害死者数",
       "sources": [
         {
+          "role": "supplemental",
+          "statsDataId": "0003155647",
+          "filters": {
+            "cdCat01": "200"
+          },
+          "years": [
+            2006,
+            2014
+          ]
+        },
+        {
           "role": "primary",
           "statsDataId": "0003155647",
           "filters": {
@@ -2237,14 +2486,28 @@
       ],
       "recipe": {
         "kind": "external",
-        "derived": false,
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2006,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003155647",
+                "cdCat01": "200"
+              }
+            }
+          ]
+        },
+        "derived": true,
         "refetch": {
           "statsDataId": "0003155647",
           "cdCat01": "200",
           "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040302337&fileKind=0"
         },
         "fetcherKey": "manual",
-        "configHash": "45116ea39c83c72c"
+        "configHash": "a89b34a98bf721e2"
       },
       "dependencies": [],
       "normalizationDependencies": [
