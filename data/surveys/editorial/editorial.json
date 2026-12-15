@@ -3123,7 +3123,8 @@
       "summary": "公共施設状況調査は、総務省が地方公共団体の公有財産や公共施設の状況を調べる調査です。このハブでは、都道府県が保有する建物の延面積を都道府県別に比べられます。",
       "whatYouCanLearn": [
         "都道府県が保有する公有建物の延面積の地域差",
-        "行政財産と普通財産を合わせた建物ストックの規模"
+        "行政財産と普通財産を合わせた建物ストックの規模",
+        "保有する建物の延面積が大きい県と小さい県の差"
       ],
       "readerQuestions": [
         {
@@ -3163,7 +3164,7 @@
     },
     {
       "surveyId": "health-insurance-society-annual-report",
-      "summary": "健康保険組合事業年報は、厚生労働省が公表する医療保険の事業年報で、このハブでは全国健康保険協会が管掌する健康保険の医療費と受診率を都道府県別に比べられます。",
+      "summary": "健康保険組合事業年報は、厚生労働省が公表する医療保険の事業年報です。このハブでは、全国健康保険協会が管掌する健康保険の医療費と受診率を都道府県別に比べられます。",
       "whatYouCanLearn": [
         "被保険者と被扶養者それぞれの1人当たり医療費の地域差",
         "被保険者千人当たり、被扶養者千人当たりの受診率の違い",
@@ -3323,24 +3324,12 @@
           "rankingKey": "salt-intake-male-age-adjusted"
         },
         {
-          "question": "女性の食塩摂取量が多い都道府県は？",
-          "rankingKey": "salt-intake-female-age-adjusted"
-        },
-        {
-          "question": "男性の野菜摂取量が多い都道府県は？",
-          "rankingKey": "vegetable-intake-male-age-adjusted"
-        },
-        {
           "question": "女性の野菜摂取量が多い都道府県は？",
           "rankingKey": "vegetable-intake-female-age-adjusted"
         },
         {
           "question": "男性の1日の歩数が多い都道府県は？",
           "rankingKey": "daily-steps-male-20to64-age-adjusted"
-        },
-        {
-          "question": "女性の1日の歩数が多い都道府県は？",
-          "rankingKey": "daily-steps-female-20to64-age-adjusted"
         },
         {
           "question": "男性のBMIが高い都道府県は？",
@@ -3405,10 +3394,6 @@
         {
           "question": "業務他部門のエネルギー消費量が多い都道府県は？",
           "rankingKey": "regional-business-final-energy-consumption"
-        },
-        {
-          "question": "家庭乗用車のエネルギー消費量が多い都道府県は？",
-          "rankingKey": "regional-household-car-final-energy-consumption"
         }
       ],
       "caveats": [
@@ -3692,10 +3677,6 @@
         {
           "question": "出産数100当たりの妊産婦保健指導が多い都道府県は？",
           "rankingKey": "maternal-health-guidance-per-100-births"
-        },
-        {
-          "question": "妊産婦・乳幼児の保健指導の延人員が多い都道府県は？",
-          "rankingKey": "maternal-child-health-guidance"
         },
         {
           "question": "市区町村の精神保健福祉相談の延人員が多い都道府県は？",
