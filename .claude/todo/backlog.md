@@ -125,15 +125,6 @@ updated: 2026-12-15
 - **停止条件** 差率から純計と推測しない。不明な項目は個別に保留。市町村の合計で県の原値を上書きしない。財政の一括除外だけを外さない。
 - **完了条件** 対象の全IDが根拠付きで採用可・要注記・保留に分かれ、判定テストと `npm run estat:expansion-audit` で未解決が通過しない。県版への適用は RANKING-PREF-LEVEL-GAP-01 に集約。
 
-### [SSDS-TITLE-COLLISION-01] 義務教育学校数などで総数と人口当たりが同名のため候補から落ちる条件を直す
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [検証:node --test packages/ops/src/estat/__tests__/expansion-tracking.test.mjs] [起票:2026-12-15] [領域:データ]
-
-- **担当工程** [S] `ranking-expander` が E3901 の除外箇所を特定し、総数と率、同一定義の重複の2例で失敗するテストを先に置く。
-- **再現** 12-15 の `data/estat/ssds-candidates.json` に 0000010105|E3901 義務教育学校数があり、`data/estat/expansion-queue.json` にない。既存 `compulsory-education-school-count-per-100k-6-14` は 0000010205 の #E0110107、6～14歳人口10万人当たり。名称だけで代替とみなせない。
-- **次** `.claude/scripts/estat/build-expansion-queue.mjs` の exactTitles・正規化・同一表項目の判定順を追い、同名で落ちる全件を分類。分母、地域、対象年、定義が違うものだけ区別できる候補として残す。生成器側でも同じ例を検証し、元の率の表示・URLを維持。
-- **停止条件** 単位だけで別指標と判定しない。判断不能なら根拠付きで保留。候補JSONの直編集、同一指標の再登録、未計測分の公開はしない。
-- **完了条件** 回帰テストと `node .claude/scripts/estat/build-expansion-queue.mjs` の再実行で総数を追跡でき、既存率・公開追跡中の組を維持、同一定義の重複0。2回目のID集合も一致し、`npm run estat:expansion-audit` で増減理由を説明できる。
-
 ### [THEME-PAGE-REVIEW-01] テーマページを、全ルート込みの実績で採点し、共通の UI と指標を見直す
 タグ: [UI・UX] [種類:改善] [実行:対話] [検証:npm run theme:portfolio:audit] [起票:2026-11-14] [領域:サイト] [期日:2026-12-10]
 

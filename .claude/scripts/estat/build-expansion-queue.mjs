@@ -36,6 +36,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import { keepTrackedCandidates, nextBatch } from "../../../packages/ops/src/estat/expansion-tracking.mjs";
+import { judgeTitle, splitQualifier } from "../../../packages/ops/src/estat/title-collision.mjs";
+import { isOfficialRate } from "../../../packages/data-configs/src/estat/ssds-rate-name.mjs";
 import { findLevelGaps, parseMetricSource, prefPairToCityMetric } from "../../../packages/ops/src/estat/ssds-level-coverage.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -57,11 +59,10 @@ const DEMAND = /所得|収入|貯蓄|負債|消費|支出|生産|産出|出荷|�
 const FINE = /（男）|（女）|・男|・女|構成比|再掲|自然度|ボランティア|行動者率|詳細票|（\d+～?\d*歳|（子供が|（母親の年齢|（\d+人）|（\d+区分|（\d+\.?\d*ha/;
 
 const clean = (n) => n.replace(/（(平成|昭和)\d+年基準）/g, "").replace(/^[A-Z]\d+(_|＿)/, "").trim();
-const norm = (t) => t.replace(/[（(][^）)]*[）)]/g, "").replace(/\s/g, "").trim();
-const hasParen = (t) => /（[^）]+）\s*$/.test(t);
 
 function loadExisting() {
-  const pairs = new Set(), exactTitles = new Set(), normTitles = new Set();
+  const pairs = new Set(), titles = [];
+  const rateNames = new Map();
   const pairToKey = new Map();
   const sources = [];
   for (const f of fs.readdirSync(METRICS_DIR)) {
@@ -74,9 +75,9 @@ function loadExisting() {
     const ti = t.match(/"title":\s*"([^"]+)"/);
     const key = t.match(/"key":\s*"([^"]+)"/);
     if (sid && cat) { pairs.add(`${sid[1]}|${cat[1]}`); if (key) pairToKey.set(`${sid[1]}|${cat[1]}`, key[1]); }
-    if (ti) { exactTitles.add(ti[1]); normTitles.add(norm(ti[1])); }
+    if (ti && key) titles.push({ key: key[1], title: ti[1], isRate: Boolean(sid && cat) && isOfficialRate(ROOT, { statsDataId: sid[1], cdCat01: cat[1] }, rateNames) });
   }
-  return { pairs, exactTitles, normTitles, pairToKey, sources };
+  return { pairs, titles, pairToKey, sources };
 }
 
 function loadKnown() {
@@ -118,24 +119,25 @@ function buildQueue() {
   // 都道府県の項目 → その項目を市区町村だけで公開している指標の key
   const levelGapOf = prefPairToCityMetric(findLevelGaps(ex.sources, JSON.parse(fs.readFileSync(LEVEL_LINKS_FILE, "utf8")).links));
 
-  const seenNorm = new Set();
+  const seenTitles = new Set();
   const entries = [];
+  // 題名の重複で候補から外したもの。黙って落とさず、相手と理由を残す (SSDS-TITLE-COLLISION-01)
+  const excluded = [];
   for (const c of keepTrackedCandidates(cands, prev.queue, ex.pairToKey)) {
     const id = `${c.statsDataId}|${c.cdCat01}`;
     const title = clean(c.name);
     if (!title || title.length < 2) continue;
-    const nt = norm(title);
     // 生成済み ((statsDataId,cdCat01) に config 有り) は dedup に関わらず必ず追跡する
     const generated = ex.pairs.has(id);
     const cityMetricKey = levelGapOf.get(id) ?? null;
+    let subtitleHint = splitQualifier(title).qualifier;
     // 取りこぼしは題名の重複判定を通さない (同じ題名の市区町村の指標そのものが相手なので、必ず重複に見える)
     if (!generated && !cityMetricKey) {
-      // 未生成のみ追加可否判定: 完全一致 title は真の重複 / 正規化一致は subtitle 可(括弧あり)なら追加可
-      if (ex.exactTitles.has(title)) continue;
-      const isVariant = ex.normTitles.has(nt) || seenNorm.has(nt);
-      if (isVariant && !hasParen(c.name)) continue; // 区別不能な重複
+      const verdict = judgeTitle(title, ex.titles, seenTitles);
+      if (!verdict.keep) { excluded.push({ id, title, reason: verdict.reason, against: verdict.against }); continue; }
+      subtitleHint = verdict.subtitle;
     }
-    seenNorm.add(nt);
+    seenTitles.add(title);
 
     // 状態判定
     const genKey = generated ? ex.pairToKey.get(id) : null;
@@ -152,7 +154,7 @@ function buildQueue() {
 
     entries.push({
       id, statsDataId: c.statsDataId, cdCat01: c.cdCat01,
-      title, subtitleHint: hasParen(c.name) ? (c.name.match(/（([^）]+)）\s*$/)?.[1] ?? null) : null,
+      title, subtitleHint,
       category: CAT[c.cdCat01[0]] || "population", unit: c.unit || null,
       key: genKey, status, ...(published ? { trackedSince } : {}),
       score: score(title, c.unit || ""),
@@ -191,9 +193,11 @@ function buildQueue() {
       totalCandidates: entries.length, byStatus,
       addablePending: entries.filter((e) => e.status === "candidate" && !e.fine).length,
       levelGapPending: entries.filter((e) => e.status === "candidate" && e.levelGap).length,
+      excludedByTitle: excluded.length,
       categoryTraffic: catTraffic,
     },
     queue: entries,
+    excluded,
   };
   fs.writeFileSync(QUEUE_FILE, JSON.stringify(out, null, 1));
   return out;

@@ -44,7 +44,7 @@ node .claude/scripts/estat/measure-expansion-impact.mjs [--week YYYY-Www]
 
 ## ループ手順 (ranking-expander エージェントが実行)
 
-1. **キュー最新化** — `build-expansion-queue.mjs`。
+1. **キュー最新化** — `build-expansion-queue.mjs`。題名の重複で外した候補は、キューの `excluded` に相手の指標と理由が残る。同名の相手が公式の「…当たり」の率だけなら、総数として残る (`subtitleHint: 総数`。判定は `packages/ops/src/estat/title-collision.mjs`)。
 2. **状態確認** — 未公開の generated があるなら **まず公開を優先** (下記 3-4)。
    **公開・計測が済むまで新規生成しない** (初回は特に)。
 3. **投入** — `data-ingester` に委譲 (page-data-batch → R2)。

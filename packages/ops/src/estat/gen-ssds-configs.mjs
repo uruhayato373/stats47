@@ -23,6 +23,7 @@ import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { isOfficialRate } from "../../../data-configs/src/estat/ssds-rate-name.mjs";
+import { judgeTitle, splitQualifier } from "./title-collision.mjs";
 import { buildRules, decideYearFormat, indexDefinitions } from "./ssds-year-format.mjs";
 
 const PROJECT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..", "..", "..");
@@ -33,12 +34,15 @@ const definitionIndex = indexDefinitions(readDataset("estat.ssds-definitions"));
 const yearFormatRules = buildRules(readDataset("estat.ssds-year-format-decisions"));
 
 // 既存 key / title (衝突回避)
-const existKeys = new Set(), existTitles = new Set();
+const rateNameCache = new Map();
+const existKeys = new Set(), existMetrics = [];
 for (const f of fs.readdirSync(DIR)) {
   if (!f.endsWith(".ts")) continue;
   const t = fs.readFileSync(path.join(DIR, f), "utf8");
   const k = t.match(/"key":\s*"([^"]+)"/); if (k) existKeys.add(k[1]);
-  const ti = t.match(/"title":\s*"([^"]+)"/); if (ti) existTitles.add(ti[1]);
+  const ti = t.match(/"title":\s*"([^"]+)"/); if (!k || !ti) continue;
+  const statsDataId = t.match(/"statsDataId":\s*"([^"]+)"/)?.[1], cdCat01 = t.match(/"cdCat01":\s*"([^"]+)"/)?.[1];
+  existMetrics.push({ key: k[1], title: ti[1], isRate: isOfficialRate(PROJECT_ROOT, { statsDataId, cdCat01 }, rateNameCache) });
 }
 
 // GONE キー (410対象)。isActive:true で被ると ranking-key-consistency test が fail するので除外。
@@ -72,18 +76,11 @@ function normOptions(norm, unit) {
   return [];
 }
 
-// lint と同じ正規化 (括弧内全除去 + 空白除去)
-const normalizeTitle = (t) => t.replace(/[（(][^）)]*[）)]/g, "").replace(/\s/g, "").trim();
-const normExist = new Set([...existTitles].map(normalizeTitle));
-
 /** 末尾の括弧を subtitle に分離。title=基底 / subtitle=区別子 (redundant 回避) */
 function splitTitle(full) {
-  const m = full.match(/^(.*?)（([^）]+)）\s*$/);
-  if (m && m[1].trim().length >= 2) return { title: m[1].trim(), subtitle: m[2].trim() };
-  return { title: full, subtitle: null };
+  const { base, qualifier } = splitQualifier(full);
+  return { title: base, subtitle: qualifier };
 }
-
-const rateNameCache = new Map();
 
 function emit(s, title, subtitle, yearFormat) {
   const ident = camel(s.key);
@@ -116,9 +113,11 @@ for (const s of BATCH) {
   if (existKeys.has(s.key) || goneKeys.has(s.key)) {
     skipped.push(goneKeys.has(s.key) ? `${s.key}(GONE)` : `${s.key}(key)`); continue;
   }
-  if (existTitles.has(s.title)) { skipped.push(`${s.key}(exact-title)`); continue; }
-  // subtitle が無く、正規化 title が既存と衝突 = 区別不能な重複 → skip
-  if (!sp.subtitle && normExist.has(normalizeTitle(s.title))) { skipped.push(`${s.key}(norm-dup)`); continue; }
+  // 同名の相手が公式の率だけなら総数として残す。それ以外の同名は重複として止める (キューと同じ判定)
+  const verdict = judgeTitle(s.title, existMetrics);
+  const sameTotal = existMetrics.some((m) => m.title === s.title && !m.isRate);
+  if (!verdict.keep && (!sp.subtitle || sameTotal)) { skipped.push(`${s.key}(dup-title: ${verdict.against.join("/")})`); continue; }
+  sp.subtitle ??= verdict.subtitle;
   const decision = decideYearFormat({ statsDataId: s.statsDataId, cdCat01: s.cdCat01 }, definitionIndex, yearFormatRules);
   if (!decision.yearFormat) { undecided.push(`${s.key} (${s.cdCat01}): ${decision.reason}`); continue; }
   emit(s, sp.title, sp.subtitle, decision.yearFormat); written++;
