@@ -11,6 +11,7 @@
   "harness": {
     ".claude/scripts/backlog-loop/__tests__/backlog-loop-routine.test.cjs": "バックログ自動処理 (backlog-loop) の基盤のテスト (CI の routine のプロンプトと振り分けの設定 .claude/config・書き込み先 .claude/memory を確かめる)",
     ".claude/scripts/backlog-loop/__tests__/backlog-store.test.mjs": "バックログ自動処理 (backlog-loop) の基盤のテスト (起票・統合・見送りの書き込みと実行台帳の整合)",
+    ".claude/scripts/backlog-loop/__tests__/notify-slack.test.mjs": "バックログの Slack 通知の送信口のテスト (未設定・再送・宛先の検査。実際には送らない)",
     ".claude/scripts/backlog-loop/__tests__/backlog-waits-core.test.cjs": "バックログ自動処理 (backlog-loop) の基盤のテスト (待ちのタグの判定を todo-standards と文書の検査に揃える)",
     ".claude/scripts/backlog-loop/__tests__/ledger-core.test.cjs": "バックログ自動処理 (backlog-loop) の基盤のテスト (completion gate の証拠を書く実行台帳 .claude/state/backlog-loop/ledger.json の形)",
     ".claude/scripts/backlog-loop/__tests__/local-runtime-core.test.cjs": "バックログ自動処理 (backlog-loop) の基盤のテスト (手元で回すときの実行条件を規約 backlog-loop.md に揃える)",
