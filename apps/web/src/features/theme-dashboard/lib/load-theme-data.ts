@@ -1,5 +1,6 @@
 import "server-only";
 
+import { JAPAN_CATALOGS } from "@stats47/data-configs/geo-scope";
 import { METRICS_REGISTRY } from "@stats47/data-configs/registry";
 import { THEME_CATALOGS, type CatalogMetricGroup } from "@stats47/data-configs/theme-catalog";
 import { readRankingValuesFromR2 } from "@stats47/ranking/server";
@@ -57,6 +58,14 @@ function buildNationalSeries(
  */
 const R2_FETCH_CONCURRENCY = 24;
 
+/**
+ * 公式の全国の系列を持つ指標。全国のテーマの台帳 (themes.japan-catalogs と themes.japan-kakei-catalogs) を正本にし、
+ * 載っていない指標は R2 へ取りに行かない。家計の食料支出では 189 指標のうち 131 指標が毎回 404 だった (THEME-R2-FETCH-FANOUT-01)。
+ */
+const JAPAN_SERIES_KEYS = new Set(
+  Object.values(JAPAN_CATALOGS).flatMap((catalog) => catalog.metrics.map((metric) => metric.metricKey)),
+);
+
 /** 同時に走らせる数を max までに絞る実行器。空きが出たら、待っている順に次を始める。 */
 function createLimiter(max: number) {
   let active = 0;
@@ -78,7 +87,7 @@ function createLimiter(max: number) {
 /**
  * テーマダッシュボード用のデータを一括取得
  *
- * 全指標の RankingItem 定義 + R2 ranking values + TopoJSON を並列取得し、
+ * 全指標の RankingItem 定義 + R2 ranking values + 公式の全国の系列を並列取得し、
  * indicatorDataMap として返す。tabIndicators がある場合はそのキーもマージして取得する。
  * R2 への取得は同時に R2_FETCH_CONCURRENCY 本までに絞り、失敗した定義と値は 1 回だけ取り直す。
  * 定義と都道府県の値は theme-ranking-readers.ts の読み取りを通し、題を作る段 (readThemeLeadFact) が同じリクエストで
@@ -177,7 +186,7 @@ export async function loadThemeData(
   // 公式の全国の系列 (app/japan/<key>/series.json)。全国のページの値と推移に使う。47 県の平均は全国と呼ばない
   // (2026-10-31。無い指標は null で、全国のページは値を出さない)。取り直しは読み取りの側が 3 回まで行う
   const japanPromise = Promise.all(
-    validItems.map(({ key }) =>
+    validItems.filter(({ key }) => JAPAN_SERIES_KEYS.has(key)).map(({ key }) =>
       limit(() => readJapanSeries(key))
         .then((artifact) => [key, artifact] as const)
         .catch(() => [key, null] as const)
