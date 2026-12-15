@@ -28,7 +28,6 @@ X (Twitter) アカウント「統計で見る都道府県 | stats47」の投稿�
 |---|---|
 | `/post-x-batch` | **X 定型投稿の量産 (主力)**。候補選定→画像→執筆→lint→draft 登録の 5 フェーズ。1 日 3 本 (§1) |
 | `/operate-geo-content` | **Geo専用投稿**。空間分析契約→Geo専用画像→出典SHA→draft同期。一般ランキング量産へ混ぜない |
-| `/operate-site-x-drafts` | **サイト集客投稿**。theme/areaの実在着地→専用OGP→SHA/URL/lint→draft登録。Geo・rankingとは分離 |
 | `/post-x` | X 投稿を 1 本生成 (post-x-batch の N=1 ラッパー) |
 | `/publish-x` | Playwright で X 予約/即時投稿。`--from-queue` で draft キューを消化 (ローカル専用) |
 | `/fetch-x-data` | X API v2 からメトリクス取得（インプレッション・いいね・RT） |
@@ -184,7 +183,7 @@ category → template の割付は §2-8 相性表。post-x-batch の select-can
 |---|---|
 | **量産 (主力)** | `/post-x-batch --count 21`（候補選定→画像→執筆→lint→draft）→ x-strategist（draft 確認）→ ローカル `/publish-x --from-queue`（予約）→ `promote-scheduled-x`（posted 昇格） |
 | **Geo地域分析** | `/operate-geo-content`（3/9/2/1契約→Geo専用render→SHA監査→draft同期）→ ユーザー明示時のみ `/publish-x` |
-| **テーマ・エリア集客** | `/operate-site-x-drafts`（catalog→landing/画像監査→caption lint→draft）→ ユーザー明示時のみ `/publish-x` |
+| **テーマ・エリア集客** | 実在する着地・OGP・出典の確認まで。専用の下書き経路は未整備。Geo・ranking の登録処理は使わない |
 | トレンド連動投稿 | x-strategist（トレンド検知 + データマッチング）→ `/react-to-news`（quick-still）→ `/publish-x`（即時投稿） |
 | 引用 RT | `/find-quote-rt`（候補検索 + 照合）→ x-strategist（候補選定）→ `/publish-x --quote-url`（引用 RT 投稿、opt-in 動画添付）→ sns-metrics-sync（記録は publish-x が INSERT、後日 metrics） |
 | 週次運用 | `/sns-weekly-plan`（strategy-advisor 起点）→ `/post-x-batch`（量産）→ ローカル `/publish-x --from-queue` |

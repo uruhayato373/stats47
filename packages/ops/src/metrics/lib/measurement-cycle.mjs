@@ -5,6 +5,7 @@
  * 週次メトリクス Issue / weekly-review / レビュー中の improvement-triage が同じ事実を読むための 1 つの state にする。
  * 欠けた入力は 0 に丸めず status で区別する (evidence-based-judgment)。
  */
+import { observedPosts } from "../../sns/lib/observed-posts.mjs";
 import { describeChannel, weeklyProductRevenue } from "../product-revenue.mjs";
 import { reconcileDimensions } from "../../google/dimension-ledger.mjs";
 import { isoWeekOf, isoWeekRange } from "../periods.mjs";
@@ -273,25 +274,18 @@ export function summarizeCloudflare(rows, evaluated, asOf) {
 
 /** SNS metrics (sns-metrics-store.readByRange の行)。集計の定義は sns-weekly-report.mjs と同じ。 */
 export function summarizeSns(rows) {
-  const eng = (r) => ["likes", "comments", "shares", "saves"].reduce((s, k) => s + (Number(r[k]) || 0), 0);
-  const byPlatform = {};
-  // Instagram は impressions を廃止して reach / views に値が入る。3 つとも持ち、表示側で 0 でないものだけ出す
-  for (const r of rows) {
-    const p = (byPlatform[r.platform || "unknown"] ??= { posts: new Set(), impressions: 0, reach: 0, views: 0, engagements: 0 });
-    p.posts.add(r.content_key || r.sns_post_id);
-    for (const k of ["impressions", "reach", "views"]) p[k] += Number(r[k]) || 0;
-    p.engagements += eng(r);
-  }
-  const platforms = Object.fromEntries(Object.entries(byPlatform).map(([k, { posts, ...rest }]) => [k, { posts: posts.size, ...rest }]));
-  const fetched = rows.map((r) => String(r.fetched_at).slice(0, 10)).sort();
+  const { posts, totals, ranked } = observedPosts(rows);
+  const platforms = Object.fromEntries(Object.entries(totals).map(([name, t]) => [
+    name, { posts: t.posts, impressions: t.impressions, reach: t.reach, views: t.views, engagements: t.eng },
+  ]));
+  const fetched = posts.map((r) => String(r.fetched_at).slice(0, 10)).sort();
   return {
-    status: rows.length ? "ok" : "missing",
-    latestDate: fetched[fetched.length - 1] ?? null,
+    status: posts.length ? "ok" : "missing",
+    latestDate: fetched.at(-1) ?? null,
     platforms,
-    topPosts: rows
-      .map((r) => ({ platform: r.platform, contentKey: r.content_key, engagements: eng(r), impressions: Number(r.impressions) || 0 }))
-      .sort((a, b) => b.engagements - a.engagements || b.impressions - a.impressions)
-      .slice(0, 3),
+    topPosts: ranked.slice(0, 3).map((r) => ({
+      platform: r.platform, contentKey: r.content_key, engagements: r.eng, impressions: r.impressions === "" || r.impressions == null ? null : Number(r.impressions),
+    })),
   };
 }
 
@@ -697,8 +691,8 @@ export function renderCycleMarkdown(state) {
       lines.push(`| Cloudflare | ${cloudflare.status}（最新 ${cloudflare.latestDate ?? "—"}） | Workers ${cloudflare.workersRequests} req・error ${pct(cloudflare.workersErrorRate)}・${cpu}${routes}・R2 A ${cloudflare.r2ClassAOps} / B ${cloudflare.r2ClassBOps}・保存 ${cloudflare.r2StorageGb ?? "—"} GB | ${sev}${cloudflare.violationTitles.length ? `（${cloudflare.violationTitles.join("、")}）` : ""} | ${ids(improvements.cloudflare)} |`);
     }
     if (sns) {
-      const reachText = (v) => ["impressions", "reach", "views"].filter((k) => v[k] > 0).map((k) => `${k} ${v[k]}`).join("・") || "表示指標 0";
-      const per = Object.entries(sns.platforms).map(([p, v]) => `${p} ${v.posts} 投稿・${reachText(v)}・eng ${v.engagements}`).join(" / ") || "—";
+      const reachText = (v) => ["impressions", "reach", "views"].filter((k) => v[k] != null).map((k) => `${k} ${v[k]}`).join("・") || "表示未計測";
+      const per = Object.entries(sns.platforms).map(([p, v]) => `${p} 観測 ${v.posts} 投稿・${reachText(v)}・eng ${v.engagements ?? "—"}`).join(" / ") || "—";
       lines.push(`| SNS | ${sns.status}（最新 ${sns.latestDate ?? "—"}） | ${per} | —（閾値なし） | ${ids(improvements.sns)} |`);
     }
     lines.push("");

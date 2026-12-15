@@ -72,7 +72,7 @@
 
 | agent | 領域 | role | 派生元 |
 |---|---|---|---|
-| `x-strategist` | sns | X 投稿・キャプション・引用RT・分析。ランキング=`/post-x-batch`、theme/area=`/operate-site-x-drafts`、Geo=`/operate-geo-content`で分離 | 既存拡張 |
+| `x-strategist` | sns | X 投稿・キャプション・引用RT・分析。ランキング=`/post-x-batch`、theme/area=着地確認まで、Geo=`/operate-geo-content`で分離 | 既存拡張 |
 | `instagram-strategist` | sns | IG 投稿・カルーセル・リール (主力。`/generate-instagram-schedule` `/post-ig-6angles` `/post-instagram`) | 既存 |
 | `sns-renderer` | sns | Remotion入口。一般静止画/BCR/バズ地図に加え、Geo=`/operate-geo-content`の専用composition+SHA監査 | 既存縮退 |
 | `sns-metrics-sync` | sns | メトリクス同期・posted 印付け・週次レポート (caption 生成は各 strategist に返上) | sns-renderer + 各 strategist 分離 |
@@ -149,7 +149,7 @@
 | トレンド → IG リール | trend-scout → sns-renderer (/bar-chart-race --step render) → instagram-strategist |
 | バズ地図 → SNS | gis-curator (KSJ geometryType) / data-ingester (e-Stat 観測値) → sns-renderer (/buzz-map 型A〜E 生成+R2) → x/instagram-strategist (配信。draft 止まりが既定) |
 | Geo地域分析 → サイト/ブログ/X/note | gis-curator (原典メタ) → gis-pipeline-runner (取得・変換) → geo-analysis-curator (`/build-geo-analysis`: 途中artifact+lineage+保存則+サイト) → `/publish-geo-portfolio` (カタログ順にblog/X/noteを統合) → 各ownerが明示時だけ配信 |
-| テーマ・エリア → X | theme/area git TS catalog → `/operate-site-x-drafts` (landing+OGP+SHA+caption lint+draft) → 明示時だけx-strategistが配信 |
+| テーマ・エリア → X | x-strategist が実在する着地・OGP・出典を確認。専用の下書き経路は未整備。ランキングや Geo の経路へ流用しない |
 | SNS 競合調査 | trend-scout (`/competitor-scan`) → skill reference、未完了策は改善バックログ |
 | コード変更 → デプロイ | code-reviewer → scopeにUI/testを含む時だけ対応reviewerを1体追加 → devops-runner |
 | テーマダッシュボード設計 | theme-designer → data-ingester → theme-component-builder → ui-reviewer |

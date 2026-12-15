@@ -11,95 +11,16 @@ primary_agent: sns-metrics-sync
 
 `data/sns/metric-snapshots/YYYY-MM-DD/metrics.csv`（`/update-sns-metrics` が蓄積）を集計し、週次レポートを Markdown で生成する。
 
-**記録先の統一原則（.claude/rules/data-storage.md）**: SNS メトリクスの時系列履歴は `.claude/` 配下のファイル。旧 D1 `sns_metrics` テーブルは 2026-04-17 に廃止済み。
-
-## 引数
-
-```
-/sns-weekly-report [YYYY-Www]
-```
-
-- 週番号（任意）: ISO 8601 週番号（例: `2026-W10`）。省略時は前週。
-
-## 前提
-
-- `data/sns/metric-snapshots/` に `/update-sns-metrics` でデータが蓄積済み
-- ヘルパ: `packages/ops/src/sns/sns-metrics-store.cjs`（`readByRange(start, end)` / `readByDate(date)` / `countAll()` / `maxFetchedAt()`）
-
-## 手順
-
-### 1. 対象期間の算出
-
-指定された週番号から月曜〜日曜の日付範囲を算出する（YYYY-MM-DD）。
-
-### 2. スナップショット読み込み + 集計
+## 集計
 
 ```bash
-cat > /tmp/sns-weekly-agg.js << 'JSEOF'
-const store = require(process.cwd() + "/packages/ops/src/sns/sns-metrics-store.cjs");
-const [start, end] = process.argv.slice(2);       // 例: 2026-04-07 2026-04-13
-const rows = store.readByRange(start, end);
-
-// プラットフォーム別サマリー
-const byPlatform = {};
-for (const r of rows) {
-  const p = r.platform || "unknown";
-  if (!byPlatform[p]) byPlatform[p] = { posts: new Set(), impressions: 0, reach: 0, views: 0, likes: 0, comments: 0, shares: 0, saves: 0 };
-  const b = byPlatform[p];
-  b.posts.add(r.content_key || r.sns_post_id);
-  for (const k of ["impressions", "reach", "views", "likes", "comments", "shares", "saves"]) {
-    b[k] += Number(r[k]) || 0;
-  }
-}
-for (const p of Object.keys(byPlatform)) byPlatform[p].post_count = byPlatform[p].posts.size;
-console.log("platform summary:", JSON.stringify(byPlatform, (k, v) => v instanceof Set ? undefined : v, 2));
-
-// エンゲージメント上位 10 投稿
-const withEng = rows.map(r => ({
-  ...r,
-  eng: ["likes", "comments", "shares", "saves"].reduce((s, k) => s + (Number(r[k]) || 0), 0),
-}));
-withEng.sort((a, b) => b.eng - a.eng);
-console.log("\ntop 10 posts:");
-for (const r of withEng.slice(0, 10)) {
-  console.log(` - ${r.platform} ${r.content_key} eng=${r.eng} likes=${r.likes} comments=${r.comments}`);
-}
-JSEOF
-node /tmp/sns-weekly-agg.js <monday> <sunday>
+node .claude/scripts/sns/sns-weekly-report.mjs 2026-W48 --dry-run
 ```
 
-前週比を出す場合は、同じスクリプトを `前週 monday/sunday` で再実行して差分を算出する。
+週を省略すると前週。対象の ISO 週に差し替える。停止中は保存済みの記録を読み、dry-run のみ。週報の再開後に保存する場合は `--dry-run` を外す。集計は `packages/ops/src/sns/lib/observed-posts.mjs` を週報と横断集計で共有する。
 
-### 3. レポート生成
-
-`data/sns/weekly-reports/{YYYY-Www}.md` (台帳 `sns.weekly-reports`) に書き出す。frontmatter:
-
-```yaml
----
-type: sns-weekly-report
-week: 2026-Www
-date: 2026-MM-DD
-status: active
----
-```
-
-同週の Weekly Review（`data/reviews/weekly/{YYYY-Www}.md`）がある場合、対象週を相互に明記する。
-
-過去のレポートは `ls -t data/sns/weekly-reports/*.md | head -5`
-で参照する。未完了の改善だけを `.claude/todo/improvements.md` へ具体化する。
-
-### 4. 分析コメント
-
-データに基づいて以下の分析を記載:
-
-- 前週比での増減トレンド
-- エンゲージメント率の高い/低い投稿の特徴
-- プラットフォーム別の傾向差
-- 次週のアクション提案（投稿頻度・テーマ・プラットフォーム注力先）
-
-## 参照
-
-- `packages/ops/src/sns/sns-metrics-store.cjs` — CSV スナップショット I/O ヘルパ
-- `.claude/skills/analytics/sns-metrics-improvement/` — スナップショット + improvement-log
-- `data/sns/posts.json`（`packages/ops/src/sns/sns-posts-store.cjs` 経由）— 投稿台帳 SSOT。投稿実績・メトリクスキャッシュはここから集計（完全DBレス。旧 D1 sns_posts は廃止）
-- `data/sns/posts.schema.json` — 投稿台帳のレコードの形（カラム名の参照用）
+- 取得週ごとに投稿別の最新累積を採る。同じ取得対象の再観測を足さない。IDがない外部キーは未結合として扱い、個別施策の効果判定に使わない。
+- 当週・前週の観測対象は異なり得る。未計測をゼロにせず、累積値の差を週内の伸びと解釈しない。公開本数は投稿台帳の公開日から別に数える。
+- 取得元の個別メトリクス、GA4の流入元別セッション、AdSenseの流入元区分は別々に報告する。管理画面は `/channel#referrals` を参照。
+- 保存先は `data/sns/weekly-reports/YYYY-Www.md`。自動生成される集計表を手で変更せず、`## 分析・next action` に対象・仮説・欠測・判断を追記する。判断の基準は [SNSコンテンツ設計](../../../../docs/10_SNS戦略/01_SNSコンテンツ設計.md)。
+- 同週の週次レビューがあれば相互参照する。採択した未完了施策だけを improvement-triage に渡し、同じ原因の新規カードを増やさない。

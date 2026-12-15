@@ -30,6 +30,18 @@ async function fixture(page: Page) {
 }
 
 test.describe('/channel 投稿ID台帳', () => {
+  test('送客の期間とSNS計測状況を表示し、投稿単位の成果と混同しない', async ({ page }) => {
+    await fixture(page);
+    await page.goto('/channel');
+    const panel = page.locator('#referrals');
+    await expect(panel.getByRole('heading', { name: 'SNSからサイトへの訪問' })).toBeVisible();
+    await expect(panel).toContainText(/国内の訪問\s+\d{4}-\d{2}-\d{2}/);
+    await expect(panel).toContainText('SNS指標の最終保存日');
+    await expect(panel).toContainText('第三者の共有');
+    await expect(panel.getByRole('row')).toHaveCount(5);
+    expect(await panel.evaluate((el) => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+  });
+
   test('画像と型・ページ送り・ID検索・台帳切替・再読込後の条件維持', async ({
     page,
   }) => {

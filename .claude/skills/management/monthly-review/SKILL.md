@@ -47,6 +47,7 @@ node .claude/scripts/management/check-review-cadence.mjs
 | NSM 改善実験 | `data/business/experiments.json` の `status` と `next_check_date`。対象月までに期日が来た running / proposed |
 | 事業計画 | 戦略の文書 (`docs/00_プロジェクト管理/02_事業戦略.md`) §5 のゲートと `data/business/domain-stances.json` |
 | 月次の自動処理 | `data/ci/monthly-jobs` の各ジョブ (`ksj-catalog`・`estat-catalog`・`ctr-improvement`・`cloudflare-snapshot`) の対象月の記録。`status` (ok / skipped / failed)・`runUrl`・`summary` (CTR は改善候補の本文) を読む。Cloudflare の費用の中身は `data/cloudflare/monthly-snapshots` (請求サイクル開始月の名前) |
+| SNS の国内送客 | 管理画面 `/channel#referrals` の連続する28日間（暦月とは区別）。投稿数・訪問・PV・媒体別の最終取得日とID欠損を確認し、[SNSコンテンツ設計](../../../../docs/10_SNS戦略/01_SNSコンテンツ設計.md) §4 に沿って判断する。停止中の訪問を新規投稿の効果に含めない |
 | 月次の定点観測 | `/competitor-scan` の `data/sns/competitor-scans` (対象月の日付のレポート)、X の勝ちパターンの月次レポート |
 | 開いているアラート | `gh issue list --label auto-generated --state open` (横断監視 #763 を含む) |
 | GSC の月次接続 | `node .claude/scripts/gsc/audit-operations-cycle.mjs --stage monthly` |
