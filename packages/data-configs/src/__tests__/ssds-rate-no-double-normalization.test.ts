@@ -68,34 +68,9 @@ function declaredRatesWithNormalization(): string[] {
     .sort();
 }
 
-/** まだ外していない指標。縮小専用 (外したら行を消す。足さない)。RANKING-VIEW-CONSOLIDATE-FOLLOWUP-01 */
-const REMAINING: readonly string[] = [
-  "dental-hygienist-rate",
-  "dental-technician-rate",
-  "final-energy-consumption-per-capita",
-  "kidney-failure-death-rate",
-  "liver-disease-death-rate",
-  "per-capita-education-expenditure-pref-municipal",
-  "per-capita-firefighting-expenditure-tokyo-municipal",
-  "per-capita-fixed-asset-tax-pref-municipal",
-  "per-capita-kenmin-shotoku-h17",
-  "per-capita-kenmin-shotoku-h23",
-  "per-capita-police-expenditure-pref-municipal",
-  "per-capita-public-works-expenditure-pref-municipal",
-  "per-capita-sanitation-expenditure-pref-municipal",
-  "per-capita-welfare-expenditure-pref-municipal",
-  "per-child-kindergarten-expenditure-pref-municipal",
-  "pneumonia-death-rate",
-  "population-density-habitable",
-  "population-density-per-km2-total-area",
-  "senility-death-rate",
-  "sole-proprietor-sales-per-worker",
-  "welfare-commissioner-consultations-per-person",
-];
-
 describe("分母を宣言した指標は人口・面積の換算を重ねない", () => {
-  it("残りの一覧と一致する (増えたら選択肢を外し、減ったら一覧から消す)", () => {
-    expect(declaredRatesWithNormalization()).toEqual(REMAINING);
+  it("人口・面積で割る選択肢を持つ指標が無い", () => {
+    expect(declaredRatesWithNormalization()).toEqual([]);
   });
 
   it("受療率 (患者調査) は換算の選択肢を持たない", () => {

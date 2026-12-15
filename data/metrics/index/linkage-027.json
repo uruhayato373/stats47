@@ -4018,10 +4018,7 @@
         "configHash": "a41cdb81d9e502e6"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:senility-death-rate",

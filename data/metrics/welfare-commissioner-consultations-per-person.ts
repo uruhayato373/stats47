@@ -33,18 +33,6 @@ export const welfareCommissionerConsultationsPerPerson: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
-    "normalizationOptions": [
-      {
-        "denominator": { "kind": "population", "per": 100000 },
-        "unit": "件/10万人",
-        "decimalPlaces": 1,
-      },
-      {
-        "denominator": { "kind": "area", "per": 100 },
-        "unit": "件/100km²",
-        "decimalPlaces": 2,
-      },
-    ],
   },
   "isActive": true,
 };
