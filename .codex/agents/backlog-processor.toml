@@ -40,8 +40,8 @@ developer_instructions = '''
 1. `node .claude/scripts/backlog-loop/build-backlog-queue.mjs --json` でキューを得る
 2. 各エントリを読み class を決める (`route._pendingClassification` なら自分で分類、既知 class なら踏襲)
 3. class の gate (rules の表) を**実際に実行**する
-4. `record-backlog-outcome.mjs` で結果を記録する。`completed` は `--gate-commands` と `--gate-pass` が必須
-5. gate を通ったものだけ行削除する
+4. gate を通ったものは `npm run backlog -- done` で閉じる (行の削除と証拠の記録を 1 回で行う)
+5. 終わらなかったものは `record-backlog-outcome.mjs` で `failed` / `deferred` / `skipped` を記録し、行は残す
 6. `verify-backlog-run.mjs --base <開始時の HEAD> --queued <ID,...>` を通す
 
 ## 禁止事項

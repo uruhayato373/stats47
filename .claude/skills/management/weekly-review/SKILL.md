@@ -115,11 +115,10 @@ FAIL項目はレビュー本文の`Blockers`へ転記する。レビュー作成
 5. 週次要約を出す: `node .claude/scripts/metrics/generate-weekly-metrics-issue.mjs --week <YYYY-Www>`。
    以下の Phase で「週次メトリクス Issue」と呼ぶのはこの出力である (CI は 2026-10-26 から作らない)。
 6. 完了したバックログカードを消す (2026-10-26 オーナー決定)。本文に完了の証拠 (検証コマンドの結果・PR / commit・読み戻しの確認) があり、
-   その後ろに残作業 (「残り」「未完了」) が無いカードだけ。境界は `packages/ops/src/management/backlog-lib.cjs` の `parseBacklog` の開始行・終了行で取り、
-   残したカードの本文が変わっていないことを照合する。消した ID はレビュー本文の「計測→記録→改善サイクル」節に書く。
-   消す前に、1 枚ずつ `node .claude/scripts/backlog-loop/record-backlog-outcome.mjs --id <ID> --class <割当表の class> --outcome completed --gate-commands "<本文にある検証コマンド>" --gate-pass --evidence "<完了の証拠の要約>" --title "<題>" --source-file .claude/todo/backlog.md` で実行台帳に記録する
-   (統合・前提の消えたカードは class `stale`)。記録が無いまま消すと、どのカードをどの証拠で閉じたかが git の差分にしか残らない
-   (2026-10-26〜11-13 に消えた 134 枚のうち 105 枚に記録が無かった)。
+   その後ろに残作業 (「残り」「未完了」) が無いカードだけ。1 枚ずつ
+   `npm run backlog -- done --id <ID> --class <割当表の class> --gate-commands "<本文にある検証コマンド>" --gate-pass --evidence "<完了の証拠の要約>"`
+   で閉じる (行の削除と実行台帳への記録を 1 回で行う)。同じ成果のカードは `merge`、やらないと決めたカードは `drop --reopen-when <日付か条件>`。
+   閉じた ID はレビュー本文の「計測→記録→改善サイクル」節に書く。
 7. **承認待ちをまとめて聞く (2026-11-14 オーナー決定)。** `npm run backlog:waits -- approvals` の表を、レビュー本文の
    「オーナーへの確認」節にそのまま載せ、会話でも見せる。表は `[待ち:承認]` のカード (公開・本番反映・正本の上書きなど、
    オーナーの可否を待つもの) で、1 枚ずつではなく一覧で可否をもらう。可と返ったカードは、その場で担当 agent が実行し、
@@ -127,11 +126,12 @@ FAIL項目はレビュー本文の`Blockers`へ転記する。レビュー作成
    workflow の起動は承認が要らないので、この表を待たずに実行する (線引きは `todo-standards.md` §7)。
 8. **引継ぎと流入・流出を確認する。** `npm run backlog:waits -- handoff` と期日表をIDで突合する。今週確認する対話作業の進捗・検証結果・次の1工程か保留理由を原票へ戻す。
    同じIDの再起票や、初回確認だけでの完了扱いを避ける。
-   `npm run backlog:waits -- flow` の今週の起票数・検証済みの実装等・整理・その他・総枚数を「計測→記録→改善サイクル」節に書く。
+   `npm run backlog:waits -- status` の KPI の表を「計測→記録→改善サイクル」節にそのまま貼る (`CYCLE-HEALTH-01` が 4 週分を比べる)。未測定は未測定のまま書く。
+   `npm run backlog:waits -- flow` の今週の起票数・実装完了・整理・統合・見送り・総枚数も同じ節に書く。
    総枚数が目安を超えている週は、次週計画の Must に削減 (完了カードの削除・統合・期日超過の整理) を 1 つ入れる。
    週次監査 consistency の backlog-board と backlog-checks を確認。未分類を原票に戻し、`npm run backlog:waits -- board --aged --ready --limit 5` から未着手の先頭を1工程に絞る。候補を計画に追加しなかった理由も引き継ぐ。
    読取検査の失敗は対象IDに集約。PASSだけでカードを閉じない。実行記録は削除前に付ける。過去に起票日が残っていない分は不明。
-   期日を過ぎたカード (`npm run backlog:waits -- due --week <YYYY-Www>`) は、今週やる・期日を引き直す・消すのどれかに決める。
+   期日を過ぎたカード (`npm run backlog:waits -- due --week <YYYY-Www>`) は、今週やる・`update --due --reason` で引き直す (実測と次に見る日の理由が要る)・閉じるのどれかに決める。
 
 ## Phase 1: 実績収集
 

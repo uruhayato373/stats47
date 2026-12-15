@@ -303,7 +303,7 @@ function main() {
     `作業中に見つけた課題 ${candidates.length} 件 (subagent の起票候補・返答に書いた残作業・未完了のタスク) が、まだどこにも記録されていません。`,
     listed + more,
     "",
-    "未完了の行動は .claude/todo/backlog.md へカードで、恒久の教訓は .claude/memory/ へ記録してください",
+    "未完了の行動は `npm run backlog -- search` で探して `observe` か `file` で、恒久の教訓は .claude/memory/ へ記録してください",
     "(書き方: .claude/rules/todo-standards.md / .claude/skills/management/knowledge/SKILL.md)。",
     "返答で残作業に触れるときは、同じ段落にカード ID か PR を書くと記録済みとみなします。",
     "記録しないと決めたものは、返答に「起票しない: <理由>」と書けば次から差し戻しません。",

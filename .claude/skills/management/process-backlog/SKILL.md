@@ -51,24 +51,24 @@ class ごとの gate は正典の表に従う。**gate は実際に実行する*
 案件だけを並列にする (同じファイルを触る可能性があれば直列)。バックログのエントリは
 scope が重なることがあるため、既定は 1 体で、明らかに独立している場合のみ 2 体。
 
-### 4. 結果を記録する
+### 4. 終わったものを閉じる
+
+```bash
+npm run backlog -- done --id <ID> --class <class> --model sonnet \
+  --gate-commands "npm run type-check,npm test" --gate-pass --evidence "何を根拠に完了としたか (≤280字)"
+```
+
+行の削除と証拠の記録を 1 回で行う。`--gate-commands` と `--gate-pass` が無ければ閉じない。
+閉じた結果として小さい残件が出たら `--follow-ups <新ID>` で名指しする。
+
+### 5. 終わらなかったものを記録する (行は残す)
 
 ```bash
 node .claude/scripts/backlog-loop/record-backlog-outcome.mjs \
-  --id <ID> --class <class> --outcome completed \
-  --model sonnet --gate-commands "npm run type-check,npm test" --gate-pass \
-  --evidence "何を根拠に完了としたか (≤280字)"
+  --id <ID> --class <class> --outcome failed --fail-reason "..." --model sonnet --evidence "..."
 ```
 
-`completed` は `--gate-commands` と `--gate-pass` の両方が必須で、CLI が無ければ exit 1 で弾く。
-未達なら `--outcome failed --fail-reason "..."`、再現できなかったら `--outcome deferred`。
-
-閉じた結果として小さい残件が出たら `--follow-ups <新ID>` で名指しする。verify はエントリの
-新規追加を既定で落とすが、名指しした ID だけは通す (正典 `.claude/rules/backlog-loop.md`)。
-
-### 5. gate を通ったものだけ行削除する
-
-行番号ベースで消す (文字列一致で消すと同じ語を含む別エントリを壊す)。
+再現できなかったら `--outcome deferred`。文章に引用符やバッククォートが入るときは `--input <json>` で渡す。
 
 ### 6. verify を通す
 
