@@ -32,6 +32,7 @@ updated: 2026-12-15
 - **観測** 12/04・11 は取得０件。12/15 [再計測](https://github.com/uruhayato373/stats47/actions/runs/49529522555) で session invalidated、[更新](https://github.com/uruhayato373/stats47/actions/runs/49529897123) も code=190。再現は `gh run view 49529522555 --log-failed`。秘密値は記録しない。
 - **停止条件** sns-metrics-weekly の再計測と２リンクの実機照合が未確認、対象IDの不一致・重複、予定超過なら配信しない。X の再予約・通常配信・自動繰り越しは禁止。
 - **完了条件** 再認証先・媒体ID・取得行を確認し、既存の1198・1200だけを使用。各公開URLと外部ID・指標を元の行に照合する。投稿が０件なら欠測を明記し、初回配信前に権限確認、公開後に指標取得を検証する。
+- **観測 (2026-12-15)** 次のリリース PR の前に、SNS のコミット由来で落ちる静的検査 2 件を直す (2026-12-15 の develop 429321ee0 で確認)。① apps/admin/components/sns/{sns-experiments,sns-pilot}.tsx の生の <details> を @stats47/components の Collapsible へ替える (`node .claude/scripts/admin-ui/check-admin-ui-debt.mjs`)。② packages/ops/src/sns/__tests__/instagram-counters.test.cjs が .claude を読んでいるので、対象の処理を packages/ops へ移す (`node .claude/scripts/lib/check-claude-boundary.mjs`)。
 
 ### [MUNI-PREF-RANKING-WAVES-01] 県名×市区町村ランキングを約 100 指標ずつ段階で出し、4 週ごとの判定で 561 指標まで進める
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run muni:pref-waves] [起票:2026-12-08] [期日:2027-01-09] [領域:サイト]
