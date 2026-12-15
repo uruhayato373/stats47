@@ -146,8 +146,9 @@
 | 週次 PDCA | strategy-advisorがsnapshot/scriptを同一セッションで並列収集 → improvement-triage |
 | トレンド → ブログ記事 | trend-scout → article-writer (metric→R2直執筆) → chart-author → blog-critic → blog-editor (publish) |
 | SNS 週次運用 | strategy-advisor (/sns-weekly-plan) → sns-metrics-sync (先週計測) → trend-scout (題材) → x/instagram-strategist (生成・予約) |
+| SNS内部比較 | strategy-advisor → sns-renderer (`/render-sns-stills` の内部比較) → 制作者以外の審査。公開処理には進まない |
 | トレンド → IG リール | trend-scout → sns-renderer (/bar-chart-race --step render) → instagram-strategist |
-| バズ地図 → SNS | gis-curator (KSJ geometryType) / data-ingester (e-Stat 観測値) → sns-renderer (/buzz-map 型A〜E 生成+R2) → x/instagram-strategist (配信。draft 止まりが既定) |
+| バズ地図 → SNS | gis-curator (KSJ geometryType) / data-ingester (e-Stat 観測値) → sns-renderer (/buzz-map 型A〜E 静止画) → 再開後に媒体担当が登録し個別承認後に配信 |
 | Geo地域分析 → サイト/ブログ/X/note | gis-curator (原典メタ) → gis-pipeline-runner (取得・変換) → geo-analysis-curator (`/build-geo-analysis`: 途中artifact+lineage+保存則+サイト) → `/publish-geo-portfolio` (カタログ順にblog/X/noteを統合) → 各ownerが明示時だけ配信 |
 | テーマ・エリア → X | x-strategist が実在する着地・OGP・出典を確認。専用の下書き経路は未整備。ランキングや Geo の経路へ流用しない |
 | SNS 競合調査 | trend-scout (`/competitor-scan`) → skill reference、未完了策は改善バックログ |

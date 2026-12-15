@@ -1,0 +1,77 @@
+{
+  "trials": [
+    {
+      "series": "map",
+      "ideaId": "population-growth-municipalities",
+      "question": "5年で人口が増えた街は？",
+      "year": 2025,
+      "metricKeys": [
+        "census-population-change-rate-5y"
+      ],
+      "inputHash": "a9c287a8cf7530e628c7cbd7ee4f2e5cd653bac9433cce2a9ce41115a9018eed",
+      "note": "全国の分布からつくば市・流山市へ拡大。東京23区は1地域、政令市は市単位。未定地・欠測は母数外。動画で街の位置を確認できる。旧企画の単年指標とは別の入力。",
+      "review": "pending",
+      "variants": [
+        {
+          "format": "still",
+          "minutes": null,
+          "postIds": []
+        },
+        {
+          "format": "video",
+          "minutes": null,
+          "postIds": []
+        }
+      ]
+    },
+    {
+      "series": "life",
+      "ideaId": "rice-bread-three-cities",
+      "question": "米とパン、支出が多いのは？",
+      "year": 2025,
+      "metricKeys": [
+        "rice-consumption-expenditure",
+        "bread-consumption-expenditure"
+      ],
+      "inputHash": "e35104397dc55bee8ea17968bcfec06c58afb849d89bb3d830c5ca563867623b",
+      "note": "二人以上世帯の年間支出。着地先の表は県名表示で、注記には県庁所在市とある。市と県を誤認しない表示になるまで保留。静止画なら3都市を同時に比較できる。関連課題 RANKING-SCOPE-FAQ-01。",
+      "review": "hold",
+      "variants": [
+        {
+          "format": "still",
+          "minutes": null,
+          "postIds": []
+        },
+        {
+          "format": "video",
+          "minutes": null,
+          "postIds": []
+        }
+      ]
+    },
+    {
+      "series": "quiz",
+      "ideaId": "road-paving-quiz",
+      "question": "何の割合を示す地図？",
+      "year": 2023,
+      "metricKeys": [
+        "municipal-road-paving-rate"
+      ],
+      "inputHash": "dd36d0e7822818605442d6c1f4e3040db4371ae3d3d4dfdcd18f04cb47dfb03d",
+      "note": "市町村道と道路全体を区別する。映像はヒントから答えまで間を取り、最後に佐賀県の位置を示す。",
+      "review": "pending",
+      "variants": [
+        {
+          "format": "still",
+          "minutes": null,
+          "postIds": []
+        },
+        {
+          "format": "video",
+          "minutes": null,
+          "postIds": []
+        }
+      ]
+    }
+  ]
+}

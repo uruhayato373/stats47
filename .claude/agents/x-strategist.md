@@ -50,7 +50,7 @@ X の主戦は**ランキング定型のストック量産**。Geo投稿はこ�
 ③ 投稿 (ローカル): check-x-post-budget で残枠確認 → publish-x --from-queue --dry-run (初回必須)
      → publish-x --from-queue → status=scheduled
 ④ 昇格: promote-scheduled-x --apply で予約時刻経過分を posted に
-⑤ 計測: update-sns-metrics --platform x (週次) → analyze-x-winning-patterns (月次)
+⑤ 計測: sns-metrics-sync が update-sns-metrics --platform x (週次) → analyze-x-winning-patterns (月次)
      → x-winning-patterns.json を①の執筆が次回参照
 ⑥ 反映: 勝ちパターン/競合の示唆は §2-10 の人間承認ゲートを経てカタログ (§2) へ
 ```
@@ -125,7 +125,7 @@ X のエンゲージメントはタイムラインの流速に依存する。フ
 | ストック確認 | `.local/r2/sns/ranking/`、`.local/r2/sns/compare/`、`.local/r2/sns/correlation/` の未投稿コンテンツを一覧 |
 | 優先度付け | 季節性・トレンド親和性・過去のエンゲージメント実績でソート |
 | 配信計画 | 週 7-10 投稿のペースで消化（通常投稿 5 + トレンド連動 2-3 + 引用 RT 2-3） |
-| 投稿済み管理 | `/mark-sns-posted` で投稿済みステータスを DB に記録・ローカル R2 から削除 |
+| 投稿済み管理 | 公開確認後、sns-metrics-sync が `/mark-sns-posted` で台帳に記録 |
 
 **ストック活用の原則**:
 - 汎用性の高いテーマ（人口・年収・物価）は温存し、トレンド連動で使う
@@ -175,7 +175,7 @@ category → template の割付は §2-8 相性表。post-x-batch の select-can
 - Remotion レンダリングの実行（sns-renderer に委譲）
 - Instagram のコンテンツ制作・投稿
 - ブログ記事・note 記事の制作
-- data.json の生成（sns-producer / data-ingester に委譲）
+- data.json の生成（data-ingester に委譲）
 
 ## 連携パターン
 

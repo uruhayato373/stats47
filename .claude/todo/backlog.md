@@ -76,6 +76,7 @@ updated: 2026-12-15
 - **証拠 (12-15)** `curl -sSL https://stats47.jp/ranking/rice-consumption-quantity | grep -o '"@type":"FAQPage"' | wc -l` は2。題は福島市、Dataset・FAQは福島県。census-population-change-rate-5y の定型FAQは「約-0.2倍」。avg-height-high-school-2nd-male は題に新潟のみ、本文FAQは福井も同率。
 - **次** generate-structured-data.ts の固定文と配信中の解説を別々に検査。測定地域・世帯・対象数・同順位を表と共有し、FAQは画面と同じ一組だけにする。正負をまたぐ率はポイント差にする。原表で測定単位が確認できない場合は一括置換を止める。
 - **完了条件** `npm run test:run -w apps/web -- generate-structured-data` に市・同率・負値・欠測を足し、上記3件で題名・表・地図の説明・FAQ・Datasetを照合して矛盾0件。
+- **観測 (2026-12-15)** SNS内部比較 rice-bread-three-cities の着地2件も対象。/ranking/rice-consumption-expenditure と /ranking/bread-consumption-expenditure は2025年の数値が一致するが表は北海道・埼玉県・京都府、家計調査は札幌市・さいたま市・京都市。対象世帯と都市名が表で分かるまでLIFEは保留。
 
 ### [RANKING-DOWNLOAD-PARITY-01] 画面で選んだ系列と参考値の扱いを配布ファイルに引き継ぐ
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-15] [期日:2026-12-19] [領域:サイト]
@@ -2668,6 +2669,7 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **完了条件**: 残り 1・2・4・5 が済み、残り 3 と残り 6 の判断が入っていて、`npm run docs:check` と `npm run check-datasets` が通る。
 - **進捗 (2026-11-25・f2e1f7303)**: 残り 2 は済み。`.claude/design-system/` の 4 文書を `04_デザインシステム.md` へ統合して消し、参照 (agents・skills・rules・README・検査の文言) を直した。残り 1・3・4・5・6 は未着手。
 - **変更 (2026-12-15)** 2026-12-15 の棚卸しで 🟡 → 🟢。この作業で検索・収益・表示の誤りがどれだけ良くなるかの実測が本文に無く、実行待ちの上限 (30 枚) に入れる根拠が無い。戻す条件: 実測の根拠が付いたとき、ほかのカードの前提になったとき、月次計画で重点に選んだとき
+- **観測 (2026-12-15)** npm run docs:check:all は79テスト通過後に --fail-on-warn で停止。errors 0 / warnings 11。DG030、DG042（実装計画42〜47）、DG077、DG080、DG086、DG093。SNS文書のリンク・コード参照は通過。残り5の週報手動起動はSNS停止中のため再開判断後に限定。
 
 ### [STRATEGY-LEDGER-JSON-01] 戦略文書の表・値・決定を `data/` の JSON 台帳へ移し、管理画面が台帳を描く形にする (8 段)
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [検証:npm run check-datasets] [起票:2026-11-13] [領域:戦略]

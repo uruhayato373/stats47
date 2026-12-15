@@ -15,13 +15,14 @@
  *   node .claude/scripts/sns/sns-weekly-report.mjs --dry-run
  */
 
+import { experimentResults } from "../../../packages/ops/src/sns/lib/experiments.mjs";
 import { counters, observedPosts } from "../../../packages/ops/src/sns/lib/observed-posts.mjs";
 import { addDays, isoWeekOf, isoWeekRange, jstDateOf } from "../../../packages/ops/src/metrics/periods.mjs";
 import { writeFileSync, existsSync, mkdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
-import { datasetDir } from "../../../config/datasets.mjs";
+import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -84,6 +85,22 @@ function buildTopPostsSection(rows) {
   return lines.join("\n");
 }
 
+function experimentReport(rows) {
+  const read = key => JSON.parse(readFileSync(path.join(PROJECT_ROOT, datasetPath(key)), "utf8"));
+  const trials = read("sns.experiments").trials;
+  const results = experimentResults(trials, read("sns.posts").posts, rows).filter(r => r.age != null);
+  if (!results.length) return "## 表現比較\n\n当週に企画と投稿IDを照合できる観測なし。判定保留。\n";
+  const lines = ["## 表現比較", "", "取得週の最新累積。比較候補は同じ入力版・媒体・経過満日数で双方に値のある項目のみ。", "",
+    "| 企画 / 版 | 型 | 媒体 | 投稿 | 経過日 | 再生 | 表示 | 保存 | 共有 | 比較候補 |", "|---|---|---|---|---|---|---|---|---|---|"];
+  for (const r of results) {
+    const [ideaId, hash] = r.edition.split("/");
+    const cells = [ideaId + "/" + hash.slice(0, 12), r.format, r.platform, "#" + r.id, r.age,
+      r.views, r.impressions, r.saves, r.shares, r.paired ? "あり" : "なし"];
+    lines.push("| " + cells.map(value => value ?? "—").join(" | ") + " |");
+  }
+  return lines.join("\n") + "\n";
+}
+
 function main() {
   const weekId = WEEK_ARG || getPreviousWeekId();
   const range = isoWeekToDates(weekId);
@@ -96,7 +113,7 @@ function main() {
   const previous = observedPosts(prevRows);
 
   const reportData = buildReport(weekId, range, prevRange, current, previous);
-  const reportTop = buildTopPostsSection(current.ranked);
+  const reportTop = buildTopPostsSection(current.ranked) + "\n" + experimentReport(currentRows);
 
   const aiPlaceholder = [
     `## 分析・next action`,

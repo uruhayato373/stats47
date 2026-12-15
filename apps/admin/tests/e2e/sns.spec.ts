@@ -202,3 +202,26 @@ test('展開候補は予約前だけを表示し、出どころと準備状況�
   }).toPass();
   await expect(page.getByTestId('sns-count')).toHaveText('1 件');
 });
+
+test('内部比較で同じ問いの画像・動画・着地先を確認できる', async ({ page, request }) => {
+  await page.goto('/channel/image-templates/review#experiments');
+  const panel = page.locator('#experiments');
+  await expect(panel).toContainText('型の採用と投稿の承認は別');
+  await expect(panel.getByRole('heading', { level: 3 })).toHaveCount(3);
+  await expect(panel.getByRole('link', { name: /着地先/ })).toHaveCount(4);
+  await expect(panel.getByRole('button')).toHaveCount(0);
+  expect(await panel.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+  for (const media of await panel.locator('img, video').all()) {
+    const src = await media.getAttribute('src');
+    const response = await request.get(src!, { headers: { Range: 'bytes=0-63' } });
+    if (src!.endsWith('.png')) {
+      expect(response.headers()['content-type']).toBe('image/png');
+      await media.scrollIntoViewIfNeeded();
+      await expect.poll(() => media.evaluate(el => (el as HTMLImageElement).naturalWidth)).toBe(1080);
+    } else {
+      expect(response.status()).toBe(206);
+      expect(response.headers()['content-type']).toBe('video/mp4');
+      expect((await response.body()).length).toBe(64);
+    }
+  }
+});

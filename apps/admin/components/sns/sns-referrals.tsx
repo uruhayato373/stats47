@@ -82,7 +82,7 @@ export function SnsReferrals() {
       <div className="flex flex-wrap gap-4 text-sm">
         <Link className="underline" href="/strategy/lanes">運用方針</Link>
         <Link className="underline" href="/channel/buzz-map">地図の企画と根拠</Link>
-        <Link className="underline" href="/channel/image-templates/review">画像・動画の見本</Link>
+        <Link className="underline" href="/channel/image-templates/review#experiments">静止画と動画の比較</Link>
         <Link className="underline" href="/channel/quality">品質の確認</Link>
       </div>
     </Section>

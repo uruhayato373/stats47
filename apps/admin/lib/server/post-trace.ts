@@ -8,7 +8,7 @@ import { projectRoot } from "./project-root";
 
 /**
  * 投稿 1 件 (posts.json の id) から、台本・状態・承認・外部 ID・素材・観測値・関連投稿をまとめて返す。
- * 確認画面 /sns/<id> の read model。契約の正典は .claude/rules/sns-content-standards.md §3。
+ * 確認画面 /channel/<id> の read model。契約の正典は .claude/rules/sns-content-standards.md §3。
  * 書き込みはしない (管理画面は読み取り専用)。
  */
 
@@ -77,6 +77,10 @@ function metricsStore(): MetricsStore {
   return cachedMetrics;
 }
 
+export function recordedSnsMetrics() {
+  return metricsStore().readByRange("0000-00-00", "9999-12-31");
+}
+
 const SCRIPT_PATH = /^data\/sns\/scripts\/[0-9]+\.json$/;
 
 function readScript(post: Post): PostScript {
@@ -97,8 +101,7 @@ export function buildPostTrace(id: number): PostTrace | null {
   const post = getById(id);
   if (!post) return null;
   const all = loadAll();
-  const metrics = metricsStore()
-    .readByRange("0000-00-00", "9999-12-31")
+  const metrics = recordedSnsMetrics()
     .filter((m) => m.sns_post_id === String(id))
     .map((m) => ({
       fetchedAt: m.fetched_at,

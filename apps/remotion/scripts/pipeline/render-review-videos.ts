@@ -6,7 +6,7 @@ import { rankingR2Key, statsR2Key } from '@stats47/r2-storage/keys';
  * 残している 2 種類 (ランキングのショート・バーチャートレース) を、公開 R2 の実データで半分の大きさに描く。
  * R2 へは書かない。出力は .local/video-review/ (git に置かない)。
  *
- *   npm run review-videos --workspace remotion
+ *   npm run review-videos --workspace stats47-remotion
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -59,7 +59,6 @@ const raceDuration = (props: Awaited<ReturnType<typeof raceProps>>) =>
   getBarChartRaceTimeline({ frameCount: (props.frames as unknown[]).length, enableSpoilerHook: props.enableSpoilerHook as boolean }).totalDuration;
 
 async function main() {
-  fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(OUT, { recursive: true });
   const [ranking, race] = [await rankingProps('instagram'), await raceProps('instagram')];
   const jobs = [

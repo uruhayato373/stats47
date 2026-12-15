@@ -14,6 +14,9 @@ const stream = (file: string, start: number, end: number) => Readable.toWeb(fs.c
 export async function GET(req: Request, { params }: { params: Promise<{ name: string }> }) {
   const { name } = await params;
   const file = path.join(projectRoot(), '.local/video-review', name);
+  if (/^trial-(map|life|quiz)-[a-f0-9]{12}\.png$/.test(name) && fs.existsSync(file)) {
+    return new Response(fs.readFileSync(file), { headers: { 'content-type': 'image/png', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff' } });
+  }
   if (!/^[a-z0-9-]+\.mp4$/.test(name) || !fs.existsSync(file)) return new Response('見本が見つかりません。', { status: 404 });
   const { size } = fs.statSync(file);
   const range = RANGE.exec(req.headers.get('range') ?? '');

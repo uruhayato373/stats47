@@ -6,6 +6,8 @@ disable-model-invocation: true
 primary_agent: instagram-strategist
 ---
 
+実行前に [配信の停止・再開条件と個別承認（§0・§3）](../../../rules/sns-content-standards.md) を確認する。
+
 # /post-ig-6angles — Instagram 6切り口投稿生成スキル
 
 ## 概要

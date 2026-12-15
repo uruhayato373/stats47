@@ -1,11 +1,19 @@
 ---
 name: render-sns-stills
 domain: channel
-description: Remotion で SNS 用静止画・動画をレンダリングしローカルに保存する。Use when user says "SNSレンダリング", "画像生成", "動画レンダリング". Chrome 必須. キャプション生成後に実行.
+description: Remotion で SNS 用静止画・動画をレンダリングしローカルに保存する。Use when user says "SNSレンダリング", "画像生成", "動画レンダリング". Chrome 必須。内部比較はキャプション不要。
 disable-model-invocation: true
-primary_agent: instagram-strategist
-co_agents: [sns-renderer]
+primary_agent: sns-renderer
+co_agents: [instagram-strategist, x-strategist]
 ---
+
+## 内部比較
+
+実行前に [配信の停止・再開条件と個別承認（§0・§3）](../../../rules/sns-content-standards.md) を確認する。
+
+リポジトリ直下から `npm run review-sns --workspace stats47-remotion`。公開済みR2を読み、入力版・地域・単位・画像内の文言を検査して、比較対象の企画を `.local/video-review/` に描く。キャプション・投稿ID・外部書き込みは不要。旧型の比較は `npm run review-videos --workspace stats47-remotion`。終了後に管理画面 `/channel/image-templates/review#experiments` と [比較の手順](../../../../docs/10_SNS戦略/01_SNSコンテンツ設計.md) で確認する。入力不一致は差の理由を確認し、以前の版をそのまま新しい数値で置き換えない。
+
+## 再開後の配信用素材
 
 Remotion で SNS 用静止画・動画を生成してローカルに保存する。
 キャプション生成は各 SNS スキル（`/post-x` 等）で事前に実行すること。

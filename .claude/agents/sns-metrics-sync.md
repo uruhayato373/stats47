@@ -23,7 +23,7 @@ X / Instagram / note の SNS プラットフォーム横断でメトリクスを
 |---|---|
 | `/update-sns-metrics` | 全プラットフォームの最新 metrics 取得 → posts.json 同期 |
 | `/mark-sns-posted` | 投稿後の posted_at 印付け (posts.json への write 口) |
-| `/sns-weekly-report` | SNS 横断の週次パフォーマンスレポート生成 |
+| `/sns-weekly-report` | 企画・入力版・型・投稿IDを照合し週報に反映。媒体の判断は strategy-advisor に渡す |
 | `/fetch-note-metrics` | note.com のダッシュボードから記事別 metrics 取得 (定期実行かオーナーの依頼時だけ。読むための実行は hook が止める) |
 
 ## 担当外
@@ -41,6 +41,8 @@ X / Instagram / note の SNS プラットフォーム横断でメトリクスを
 - `.claude/rules/data-storage.md` — sns_posts は `data/sns/posts.json` (完全DBレス)、 時系列は `data/sns/metric-snapshots/`
 
 ## 触る state / files
+
+表現比較の照合は `data/sns/experiments.json` の各型の `postIds` のみ。投稿IDを媒体別担当と確認してから登録し、`npm run sns:trace:check` で二重割当を検査する。型の採否を変更しない。
 
 - 投稿台帳 `data/sns/posts.json` (`sns-posts-store.cjs` 経由、 metrics 同期は本 agent が排他)
 - `data/sns/` — sns metrics history (CRUD)

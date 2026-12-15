@@ -23,11 +23,11 @@ Instagram アカウント「統計で見る都道府県 | @stats47jp」の投稿
 |---|---|
 | `/post-instagram` | Graph API 経由で stats47jp に画像 / カルーセル / リールを自動投稿（即時投稿のみ） |
 | `/fetch-instagram-data` | Graph API から投稿一覧・アカウントインサイト・投稿別メトリクスを取得 |
-| `/update-sns-metrics --platform instagram` | Graph API で最新メトリクスを取得し posts.json + snapshots CSV に記録 |
+| `/update-sns-metrics --platform instagram` | 保存・投稿IDとの照合は sns-metrics-sync に渡す |
 | `/generate-instagram-schedule` | 週次配信スケジュール生成（カルーセル 1 / 日の曜日ローテーション + リール 1 / 週・規約 §2-3c・重複防止内蔵）→ GHA cron が自動投稿 |
 | `/post-ig-6angles` | 6 角度フレームで IG カルーセル/画像を量産（角度別キャプション + スライドコピー） |
 | `/react-to-news` | **じじネタ→即SNS の瞬発力パイプライン**。トレンド語→指標発見→ IG縦長 1080×1350 PNG(`<key>-ig.png`)+caption を記事不要で数秒生成（quick-still）。投稿前に `/push-r2` で本番R2へ push（公開URL要求） |
-| `/mark-sns-posted` | 投稿済みステータスを DB に記録、ローカル R2 から削除 |
+| `/mark-sns-posted` | 公開確認後の記録は sns-metrics-sync に渡す |
 | `/push-r2` | 投稿前に画像・動画をローカル R2 → 本番 R2（`storage.stats47.jp`）に push（API は公開 URL を要求） |
 
 ## 環境変数
@@ -55,7 +55,7 @@ Instagram は**視覚重視**のプラットフォーム。コンテンツドメ
 | compare（2県比較） | **画像 1 枚**（1080×1350 縦長）| 瞬間的に優劣が伝わる、シェアされやすい |
 | correlation（相関散布図） | **カルーセル**（散布図 + 4 象限ごとの解説）| 分析系コンテンツは段階的に見せる |
 | bar-chart-race | **リール**（9:16、15〜30 秒）| 動きのあるコンテンツはリールでリーチ拡大 |
-| buzz-map（日本地図×統計） | 型A/C/E=**画像 1 枚**（1080×1350 縦長）/ 型D=**リール**（9:16）| まちの計量舎系の日本地図カード。1 枚で意外な分布が伝わり保存率が高い。型・仕様の SSOT は `.claude/rules/buzz-map-standards.md`、生成は sns-renderer `/buzz-map` |
+| buzz-map（日本地図×統計） | 画像1枚（1080×1350） | 型A〜Eの静止画。sns-renderer の `/buzz-map` を使う |
 | blog（ブログ紹介） | **画像 1 枚** + 「リンクはプロフィールから」| Instagram はリンク不可、誘導は bio |
 
 ### 2. 投稿タイミング最適化
@@ -107,7 +107,7 @@ Instagram では 5〜15 個が最適（X より多めが許容される）。
 | ストック確認 | `find .local/r2/sns -path "*/instagram/caption.txt" -not -path "*/archive/*"` |
 | 優先度付け | 季節性・ブログ公開時期・過去のエンゲージメント実績でソート |
 | 配信計画 | 週 10-14 投稿（カルーセル 5 + 画像 3 + リール 2） |
-| 投稿済み管理 | `/mark-sns-posted --platform instagram` で DB 記録・R2 から削除 |
+| 投稿済み管理 | sns-metrics-sync が台帳と外部IDを照合 |
 
 ## コンテンツ最適化
 
@@ -189,11 +189,11 @@ Slide 6: 出典・更新日 + 「保存してね」+ 「プロフィールから
 
 | シナリオ | 連携 |
 |---|---|
-| トレンド→Instagram 投稿 | `blog-editor`（discover-trends）→ `instagram-strategist`（/post-instagram） |
+| トレンド→Instagram 投稿 | `trend-scout`（discover-trends）→ `instagram-strategist`（/post-instagram） |
 | ランキング追加 → Instagram | `data-ingester`（TS-config 追加 + /page-data-batch）→ `sns-renderer`（/render-sns-stills）→ `instagram-strategist`（/push-r2 + /post-instagram） |
 | bar-chart-race → リール投稿 | `sns-renderer`（/bar-chart-race --step render）→ `instagram-strategist`（/post-instagram --type reels） |
-| buzz-map（日本地図カード）→ Instagram | `sns-renderer`（/buzz-map IG レンダ: `BuzzMap-Still-45`/`Reel-916`）→ `diff-push-r2 --prefix sns/buzz-map` → posts.json draft 登録 → `instagram-strategist`（draft 在庫を schedule 追記 or /post-instagram で配信）。**draft 在庫は投稿タイミング未定の状態**（例: id 696-703・`template=buzzmap-*`）で、量産 schedule/配信計画の対象として消化する |
-| 週次パフォーマンス振り返り | `instagram-strategist`（/fetch-instagram-data）→ `strategy-advisor`（/weekly-review） |
+| buzz-map（日本地図カード）→ Instagram | `sns-renderer`（`BuzzMap-Still-45`）→ `instagram-strategist`（再開・対象を確認して登録、承認後に配信） |
+| 週次パフォーマンス振り返り | `instagram-strategist`（保存値の解釈）→ `sns-metrics-sync`（週報）→ `strategy-advisor`（/weekly-review） |
 
 ## 制約事項・注意点
 

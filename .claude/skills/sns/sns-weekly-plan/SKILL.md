@@ -15,7 +15,7 @@ primary_agent: strategy-advisor
 
 - `npm run sns:trace:check` と `node .claude/scripts/sns/sns-weekly-report.mjs YYYY-Www --dry-run` で台帳・計測状況を確認する。週は引数または前週。記録が欠けたら最終取得日と不足項目を報告する。
 - 管理画面 `/channel#referrals` で直前の28日間と比較する。対象週の記録と期間が異なる場合は両方の日付を明示する。過去の投稿や第三者による共有も含む。
-- [SNSコンテンツ設計](../../../../docs/10_SNS戦略/01_SNSコンテンツ設計.md) と既存の競合調査・見本に沿い、次に検証したい問いを一つ提示する。
+- [SNSコンテンツ設計](../../../../docs/10_SNS戦略/01_SNSコンテンツ設計.md) と `/channel/image-templates/review#experiments` の入力版・審査結果・既存の競合調査を確認し、次に検証したい問いを一つ提示する。
 
 **停止中または --dry-run はここまで。** 外部送信、台帳への下書き登録、予約、公開、停止中のジョブの再開はしない。
 

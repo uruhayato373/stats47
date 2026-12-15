@@ -1,0 +1,136 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SNSの表現比較。採用判断は投稿承認とは独立。minutes は実測した人の作業分のみ。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "trials"
+  ],
+  "properties": {
+    "trials": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "series",
+          "ideaId",
+          "question",
+          "year",
+          "metricKeys",
+          "inputHash",
+          "note",
+          "review",
+          "variants"
+        ],
+        "properties": {
+          "series": {
+            "enum": [
+              "map",
+              "life",
+              "quiz"
+            ]
+          },
+          "ideaId": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]+$"
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "year": {
+            "type": "integer",
+            "minimum": 1900
+          },
+          "metricKeys": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9-]+$"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "inputHash": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "review": {
+            "enum": [
+              "pending",
+              "hold",
+              "still",
+              "video",
+              "both",
+              "retired"
+            ]
+          },
+          "variants": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "format",
+                "minutes",
+                "postIds"
+              ],
+              "properties": {
+                "format": {
+                  "enum": [
+                    "still",
+                    "video"
+                  ]
+                },
+                "minutes": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "exclusiveMinimum": 0
+                },
+                "postIds": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "uniqueItems": true
+                }
+              }
+            },
+            "uniqueItems": true,
+            "minItems": 2,
+            "maxItems": 2,
+            "allOf": [
+              {
+                "contains": {
+                  "properties": {
+                    "format": {
+                      "const": "still"
+                    }
+                  }
+                }
+              },
+              {
+                "contains": {
+                  "properties": {
+                    "format": {
+                      "const": "video"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "uniqueItems": true
+    }
+  }
+}

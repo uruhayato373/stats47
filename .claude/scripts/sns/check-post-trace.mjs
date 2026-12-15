@@ -9,6 +9,7 @@
  *
  * 契約の正典: .claude/rules/sns-content-standards.md §3
  */
+import { experimentResults } from "../../../packages/ops/src/sns/lib/experiments.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { createRequire } from "node:module";
@@ -39,6 +40,13 @@ const { errors, warnings, summary } = checkPostTrace({
   metricRows,
   externalIdOf: store.externalIdOf,
 });
+
+try {
+  const { trials } = readScript(datasetPath("sns.experiments"));
+  experimentResults(trials, ledger.posts, metricRows);
+} catch (error) {
+  errors.push("SNS 表現比較: " + error.message);
+}
 
 if (args.has("--verify-drive")) {
   const drive = await verifyArchivedAssets(ledger.posts);

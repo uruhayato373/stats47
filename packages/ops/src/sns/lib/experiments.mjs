@@ -1,0 +1,74 @@
+import { observedPosts } from './observed-posts.mjs';
+
+// 企画 + データ版を固定。別の指標・媒体の結果を推測で割り当てない。
+export function experimentResults(trials, posts, rows) {
+  const index = new Map(posts.map((p) => [p.id, p]));
+  const used = new Set();
+  const editions = new Set();
+  const results = [];
+  for (const trial of trials) {
+    const edition = trial.ideaId + '/' + trial.inputHash;
+    if (editions.has(edition)) throw Error('企画と入力版が重複 ' + edition);
+    editions.add(edition);
+    for (const variant of trial.variants) {
+      for (const id of variant.postIds) {
+        if (used.has(id)) throw Error('投稿IDの二重割当 #' + id);
+        used.add(id);
+        const p = index.get(id);
+        if (!p) throw Error('投稿IDが台帳にありません #' + id);
+        const start = Date.parse(p.posted_at);
+        const eligible =
+          p.status === 'posted' && !p.deleted_at && Number.isFinite(start);
+        const candidates = eligible
+          ? rows.filter(
+              (r) =>
+                Number(r.sns_post_id) === id &&
+                r.platform === p.platform &&
+                Date.parse(r.fetched_at) >= start
+            )
+          : [];
+        const latest = observedPosts(candidates).posts[0];
+        const age = latest
+          ? Math.floor((Date.parse(latest.fetched_at) - start) / 86400000)
+          : null;
+        const count = (key) => {
+          const value = latest?.[key];
+          return value != null &&
+            String(value).trim() &&
+            Number.isSafeInteger(Number(value)) &&
+            Number(value) >= 0
+            ? Number(value)
+            : null;
+        };
+        results.push({
+          edition,
+          format: variant.format,
+          id,
+          platform: p.platform,
+          age,
+          status: p.deleted_at ? 'deleted' : p.status,
+          fetched: latest?.fetched_at ?? null,
+          views: count('views'),
+          impressions: count('impressions'),
+          saves: count('saves'),
+          shares: count('shares'),
+        });
+      }
+    }
+  }
+  return results.map((r) => ({
+    ...r,
+    paired:
+      r.age != null &&
+      results.some(
+        (other) =>
+          other.edition === r.edition &&
+          other.format !== r.format &&
+          r.platform === other.platform &&
+          r.age === other.age &&
+          ['views', 'impressions', 'saves', 'shares'].some(
+            (k) => r[k] != null && other[k] != null
+          )
+      ),
+  }));
+}

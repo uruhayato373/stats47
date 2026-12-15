@@ -21,6 +21,7 @@ SNS 投稿を企画・生成・投稿・計測する agent / skill / 人間は�
 ## 0. チャネル別の位置づけ (2026-12-09 更新)
 
 > **2026-12-09 オーナー判断: X・Instagram・Threads の投稿を止め、SNS の戦略を練り直すまで再開しない。**
+> 内部比較に限り、公開済みの統計を使った見本をローカルで確認できる。見本は配信に転用しない。
 > 新しい投稿・下書き・予約を作らない。再開は練り直した戦略をオーナーが決めてから行い、下表の目標と頻度は再開の時点で決め直す
 > (下表と §1 以降は停止前の規約の記録)。投稿記録の台帳・トークンの延長・メトリクスの週次取得・R2 の動画掃除は動かしたままにし、
 > 投稿したかの確認 (`sns-verify-threads-posted.yml`) と週次レポート (`sns-weekly-report.yml`) は `gh workflow disable` で止めた (再開は `gh workflow enable`)。
@@ -201,6 +202,8 @@ X 投稿の「型」は台帳 `sns.x-catalog` (`data/sns/x-catalog.json`) の `t
 作る動画は**ランキングのリール** (`RankingInstagram-Reel`) と**バーチャートレース** (`BarChartRace-InstagramReel`) だけにする。
 X にバーチャートレースを出すときは同じ縦型の構成を使い、最後の画面だけ X 向けの文言にする (`render-bar-chart-race.ts --platform x`。`variant: "x"`)。
 実績 (`data/sns/metric-snapshots/` の投稿ごとの最新値): バーチャートレース 2 本の再生数の中央値 1,440。YouTube は 2026-12-03 に撤退し、YouTube 用の構成 (`RankingYouTube-Short`・`BarChartRace-YouTubeShort`) は削除した。
+内部比較（`/render-sns-stills`）は配信用の構成に登録せず、`.local/video-review/` で完結する。型の採用だけで配信可能にはならない。
+
 予想クイズのリール、バズ地図の動画、人の移動と駅の動画は撤去した。予想クイズのカルーセル (§2-3b) とバズ地図の静止画は残す。動画を増やすときは、実績を示してから決める。
 人の移動の動画の投稿 workflow (`migration-flow-{weekly,monthly,annual}.yml`) も 2026-11-14 のオーナー決定「一旦やめる」で削除した。再開するときは git の履歴 (削除したコミットの 1 つ前) から戻す。
 
@@ -344,6 +347,8 @@ Instagramは同じ入力から表紙・データ本体・出典/案内の3枚を
 ---
 
 ## 3. 投稿台帳 (posts.json への記録は必須)
+
+内部比較の企画・入力版と各媒体の投稿IDの関係は [表現比較台帳](../../data/sns/experiments.json) に置く。停止中に比較用の投稿行や仮IDを作らない。
 
 全チャネルの投稿は `data/sns/posts.json` に記録する。**これが投稿履歴の SSOT** (完全DBレス。
 永続 D1 は使わない)。
