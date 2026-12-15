@@ -12,6 +12,7 @@ const test = require('node:test');
 
 const { parseAnnual, parseBacklog } = require('../../../../packages/ops/src/management/backlog-lib.cjs');
 const core = require('../backlog-waits-core.cjs');
+const { buildFlow } = require('../../../../packages/ops/src/management/backlog-kpi.cjs');
 
 const BACKLOG = [
   '## 🔴 高',
@@ -134,7 +135,7 @@ test('流入は残っているカードの起票週、流出は台帳の complet
     'OPEN-01': { status: 'open', class: 'impl-small', attempts: [{ at: '2026-11-10T00:00:00.000Z' }] },
     'QUAR-01': { status: 'quarantined', class: 'impl-small', completedAt: '2026-11-10T00:00:00.000Z' },
   };
-  const flow = core.buildFlow({
+  const flow = buildFlow({
     backlogCards: parseBacklog(BACKLOG),
     annualCards: parseAnnual(ANNUAL),
     ledgerItems,
@@ -150,7 +151,7 @@ test('流入は残っているカードの起票週、流出は台帳の complet
 });
 
 test('総枚数は backlog だけで目安と比べ、待ちの理由ごとと DG093 の古いカードを数える', () => {
-  const flow = core.buildFlow({
+  const flow = buildFlow({
     backlogCards: parseBacklog(BACKLOG),
     annualCards: parseAnnual(ANNUAL),
     ledgerItems: {},
@@ -161,10 +162,73 @@ test('総枚数は backlog だけで目安と比べ、待ちの理由ごとと D
   assert.equal(flow.total, 7);
   assert.equal(flow.annualTotal, 2);
   assert.equal(flow.overTarget, true);
-  assert.equal(core.buildFlow({ backlogCards: parseBacklog(BACKLOG), annualCards: [], ledgerItems: {}, today: '2026-11-17', weeks: 1 }).target, 200);
+  assert.equal(buildFlow({ backlogCards: parseBacklog(BACKLOG), annualCards: [], ledgerItems: {}, today: '2026-11-17', weeks: 1 }).target, 200);
   assert.deepEqual(flow.byWait, { 承認: 4, 時期: 0, 観測: 0, ログイン: 1, 判断: 1, なし: 2 });
   // 起票 30 日超で、待ち・実行の宣言・外部作業のどれも無いのは OLD-OWNERLESS-01 だけ (sweep と承認待ちは持ち主がいる)
   assert.equal(flow.untriagedStale, 1);
   assert.match(core.formatFlow(flow), /7 \/ 目安 6 \(1 枚超過\)/);
-  assert.throws(() => core.buildFlow({ backlogCards: [], annualCards: [], ledgerItems: {}, today: '2026-11-17', weeks: 0 }), /weeks/);
+  assert.throws(() => buildFlow({ backlogCards: [], annualCards: [], ledgerItems: {}, today: '2026-11-17', weeks: 0 }), /weeks/);
+});
+
+test('削除済みの起票も1回だけ数え、再起票の整理を以前の実装と混同しない', () => {
+  const at = '2026-11-10T01:00:00Z';
+  const filed = '2026-11-09';
+  const flow = buildFlow({
+    backlogCards: [{id:'A-01', waits:[], filed}], annualCards: [], today: '2026-11-13', weeks: 1,
+    ledgerItems: {
+      'A-01': { status: 'completed', class:'stale', attempts: [
+        { at, filed, class:'impl-small', outcome:'completed', gate:{pass:true,commands:['test']} },
+        { at, filed, class:'stale', outcome:'completed' },
+      ] },
+      'B-01': { status:'completed', class:'test-fix', attempts:[
+        { at, filed, outcome:'failed' }, { at, filed, outcome:'completed' },
+      ] },
+    },
+  });
+  assert.equal(flow.weeks[0].filed, 2);
+  assert.equal(flow.weeks[0].closed, 3);
+  assert.deepEqual(flow.outcomes[0], { week:'2026-W46', delivered:1, cleanup:1, merged:0, dropped:0, other:1 });
+});
+
+test('自動検査は固定リストとの完全一致だけ。待ち・任意コマンド・重複を除外', () => {
+  const cards = ['npm run docs:check','npm run docs:check','npm run issues:check','npm run docs:check && echo bad']
+    .map((verify,i) => ({id: 'X-'+i,verify}));
+  const rows = cards.map(c => ({id:c.id,blocked: c.id === 'X-2' ? ['承認'] : []}));
+  assert.deepEqual(core.planChecks(cards,rows), [{script:'docs:check',ids:['X-0','X-1']}]);
+});
+
+test('検索評価は新しい確定根拠の同一URLの最大1件。未計測・見送り・期限外を候補にしない', () => {
+  const candidate = {url:'/blog/a',id:'A',status:'pending',type:'striking-distance',score:0.05,
+    scoreBreakdown:{effort:2},freshness:'fresh',
+    evidence:[{source:'gsc',metric:'impressions',value:150,freshness:'fresh',isFinalized:true}]};
+  const growth = {week:'2026-W50',sourceHealth:{gsc:{freshness:'fresh'}},candidates:[
+    candidate, {...candidate,score:0.06,id:'B'}, {...candidate,score:0.4,status:'dismissed'},
+    {...candidate,url:'/blog/b',evidence:[]}, {...candidate,url:'/blog/c',type:'measurement-gap'},
+  ]};
+  const found = core.searchEvidence(growth,'2026-12-15');
+  assert.equal(found.size,1);
+  assert.equal(found.get('/blog/a').id,'B');
+  assert.equal(core.searchEvidence(growth,'2026-12-21').size,0);
+  assert.equal(core.searchEvidence(null,'2026-12-15').size,0);
+});
+
+test('週次候補は不具合、長期、検索を拾い、同じ着地・停止中・重点外を重ねない', () => {
+  const rows = [
+    {id:'B-01',url:'/x',kind:'不具合'}, {id:'B-02',aged:true,url:'/x'},
+    {id:'B-03',aged:true}, {id:'B-04',blocked:['判断'],opportunity:0.8},
+    {id:'B-05',focus:false,opportunity:0.7},{id:'B-06',opportunity:0.6},
+  ].map(r=>({focus:true,blocked:[],...r}));
+  assert.deepEqual(core.weeklyCandidates(rows).map(r=>r.id),['B-01','B-03','B-06']);
+});
+
+test('対話候補は凍結領域の通常作業を保留し、待ちなしの不具合を先にする', () => {
+  const cards = ['改善','不具合','改善'].map((kind,i)=>({
+    kind,tier:'mid',id:'C-'+i,lane:i ? 'サイト' : '凍結中',body:'',waits:[],filed:'2026-09-10',
+  }));
+  const rows = cards.map(c=>({id:c.id,blocked:[],tier:'mid'}));
+  const ordered = core.prioritize(cards,rows,{today:'2026-12-15',focus:['サイト'],
+    lanes:[{name:'サイト',order:2},{name:'凍結中',order:1,stance:'凍結'}]});
+  assert.deepEqual(ordered.map(r=>r.id),['C-1','C-2','C-0']);
+  assert.deepEqual(ordered[2].blocked,['領域凍結']);
+  assert.ok(ordered[0].aged);
 });

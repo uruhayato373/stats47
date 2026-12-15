@@ -181,6 +181,7 @@ updated: 2026-MM-DD
 
 ## TODOの作成契約 (カード構文の正典は `.claude/rules/todo-standards.md`)
 
+- 起票・変更・統合・見送り・完了は `npm run backlog -- …` で書く（`todo-standards.md` §7）。
 - IDは英大文字・数字・ハイフンで一意にする（`### [ID] タイトル`）。
 - improvements (改善バックログ) は6列（ID、タイトル、Status、Due、Owner、Metric）を維持する。
 - backlog のカードは tier セクション（🔴🟡🟢🟣）の中に置き、`タグ:` 行（カテゴリ/種類/実行/検証/起票/期日）を付ける。タグ無しは分類待ちとして検査が集計する。

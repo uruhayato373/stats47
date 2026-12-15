@@ -1,3 +1,5 @@
+import { SharedAssets } from '@/components/sns/shared-assets';
+import { SnsExperiments } from '@/components/sns/sns-experiments';
 import fs from 'node:fs';
 import path from 'node:path';
 import type { ReactNode } from 'react';
@@ -30,7 +32,7 @@ function readVideos() {
 function VideoSamples({ manifest }: { manifest: ReturnType<typeof readVideos> }) {
   return (
     <PanelCard id="video-samples" title="動画の見本" description={manifest ? `公開中のデータで描いた実物 (大きさは半分)。作成 ${manifest.generatedAt.slice(0, 16).replace('T', ' ')} UTC` : '見本がまだありません。'}>
-      {!manifest && <p className="text-sm">npm run review-videos --workspace remotion で作ります。</p>}
+      {!manifest && <p className="text-sm">npm run review-videos --workspace stats47-remotion で作ります。</p>}
       {manifest && (
         <Grid min="lg" lines={false}>
           {manifest.videos.map((video) => (
@@ -133,6 +135,8 @@ export default function Page() {
   return (
     <Stack gap="lg">
       <PageHeading title="型の最終確認" source={SOURCE} />
+      <SnsExperiments />
+      <SharedAssets />
       <VideoSamples manifest={readVideos()} />
       <MapStatus rows={mapRows()} />
       <VideoStatus rows={videoRows()} />

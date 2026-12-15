@@ -15,9 +15,9 @@ const FILE = resolve(
 );
 
 describe('調査ハブの本文の台帳 (surveys.editorial)', () => {
-  it('92 調査の記録を、調査 id 一意で読む', () => {
-    expect(editorial.entries).toHaveLength(92);
-    expect(new Set(editorial.entries.map((e) => e.surveyId)).size).toBe(92);
+  it('104 調査の記録を、調査 id 一意で読む', () => {
+    expect(editorial.entries).toHaveLength(104);
+    expect(new Set(editorial.entries.map((e) => e.surveyId)).size).toBe(104);
     for (const { surveyId } of editorial.entries)
       expect(getSurveyEditorialContent(surveyId), surveyId).not.toBeNull();
   });
@@ -53,6 +53,12 @@ describe('調査ハブの本文の台帳 (surveys.editorial)', () => {
   it('台帳の本文は整形した JSON のまま (検索改善の自動置換が差分を最小に保つ)', () => {
     const text = readFileSync(FILE, 'utf8').replace(/\r\n/g, '\n');
     expect(text).toBe(JSON.stringify(JSON.parse(text), null, 2) + '\n');
+  });
+
+  it('仕様の頻度が periodic の調査は実施周期を持ち、実施周期を持つ調査の仕様は periodic', () => {
+    type E = { surveyId: string; surveyCycle?: unknown; spec?: { frequency: string } };
+    const withSpec = (editorial.entries as E[]).filter((e) => e.spec);
+    expect(withSpec.filter((e) => (e.spec?.frequency === 'periodic') !== Boolean(e.surveyCycle)).map((e) => e.surveyId)).toEqual([]);
   });
 
   it('読者の問いは転送済みのランキングキーを指さない (転送先 + norm で繋ぐ)', () => {

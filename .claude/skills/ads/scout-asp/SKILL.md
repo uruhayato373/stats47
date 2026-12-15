@@ -3,7 +3,7 @@ name: scout-asp
 domain: ads
 description: A8.net の高単価アフィリエイト案件を Playwright で自動 scout → 提携申請 → 広告コード取得 → SSOT 登録 → R2 公開まで回す。週次 cron (ローカル Mac 限定) の full モード + 手動サブモード (scout/apply/harvest/register/status)。Use when user says "A8 案件を探す", "アフィリエイト自動申請", "高単価案件 scout", "scout-asp".
 disable-model-invocation: true
-primary_agent: asp-scout
+primary_agent: affiliate-operator
 co_agents: [affiliate-manager]
 ---
 
@@ -139,5 +139,5 @@ node packages/ops/src/ads/check-a8-apply-budget.cjs                # 今週の�
 - コア: `.claude/scripts/ads/lib/{a8-scout-core,a8-code-core,a8-append-core}.mjs` + `__tests__/`
 - ブラウザ: `.claude/skills/ads/scout-asp/scripts/{a8-browser.ts,login.mjs}`
 - カタログ: `data/affiliate/a8-catalog.json` (状態機械) / curated: `config/a8-curated.json`
-- 手動登録: `/register-affiliate-banner` / agent: `asp-scout` (ブラウザ) + `affiliate-manager` (SSOT 排他 writer)
+- 手動登録: `/register-affiliate-banner` / agent: `affiliate-operator` (ブラウザ) + `affiliate-manager` (SSOT 排他 writer)
 - 認証方式: `docs/01_技術設計/07_Playwright認証プロファイル.md`

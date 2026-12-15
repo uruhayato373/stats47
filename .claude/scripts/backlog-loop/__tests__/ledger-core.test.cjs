@@ -161,3 +161,22 @@ test('class×model の成功率を集計する (学習の入力)', () => {
   const large = rows.find((r) => r.class === 'impl-large' && r.model === 'fable');
   assert.equal(large.successRate, 1);
 });
+
+test('空の値を省いて書き出しても、読み直すと同じ台帳に戻る', () => {
+  const { emptyLedger: empty, normalizeLedger: normalize, recordAttempt: attempt, recordResolution: resolve, serializeLedger } = require('../ledger-core.cjs');
+  const base = attempt(empty(), { id: 'A-01', class: 'stale', outcome: 'completed', at: '2026-12-15T00:00:00Z', gate: { commands: ['x'], pass: true } }, 3).ledger;
+  const ledger = resolve(base, { id: 'B-01', state: 'merged', into: 'A-01', reason: '同じ原因', at: '2026-12-15T00:00:00Z' });
+  const text = serializeLedger(ledger);
+  const restored = normalize(JSON.parse(text)).ledger;
+  assert.deepEqual(restored.items['B-01'], normalize(ledger).ledger.items['B-01']);
+  assert.equal(restored.items['A-01'].completedAt, ledger.items['A-01'].completedAt);
+  assert.equal(serializeLedger(restored), text, '書き直しで差分が出ない');
+});
+
+test('再び着手すると統合・見送りの状態を外す', () => {
+  const { emptyLedger: empty, recordAttempt: attempt, recordResolution: resolve } = require('../ledger-core.cjs');
+  const dropped = resolve(empty(), { id: 'A-01', state: 'dropped', reason: 'x', reopenWhen: 'y', at: '2026-12-15T00:00:00Z' });
+  const { item } = attempt(dropped, { id: 'A-01', class: 'stale', outcome: 'completed', at: '2026-12-16T00:00:00Z', gate: { commands: ['x'], pass: true } }, 3);
+  assert.equal(item.status, 'completed');
+  assert.equal(item.resolution, undefined);
+});

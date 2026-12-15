@@ -174,6 +174,10 @@ function checkAgentPromptContracts(findings, scope) {
     const text = readSafe(af);
     const fm = extractFrontmatter(text);
     checkFrontmatterSyntax(findings, af, text);
+    const declared = frontmatterValue(fm, "name");
+    if (declared && declared !== path.basename(af, ".md")) {
+      findings.push({ level: "error", code: "E4", file: rel(af), msg: "agent 名がファイル名と不一致: " + declared });
+    }
     for (const field of ["name", "description", "model"]) {
       if (!frontmatterValue(fm, field)) {
         findings.push({
@@ -366,31 +370,30 @@ function checkCrosscutCopies(findings, scope) {
   }
 }
 
-function checkSkillAgentLinks(findings, scope) {
-  let skillFiles = walk(path.join(ROOT, ".claude/skills"), ["SKILL.md"]);
-  if (scope) skillFiles = skillFiles.filter((f) => scope.has(rel(f)));
+function checkSkillAgentLinks(findings) {
+  const skillFiles = walk(path.join(ROOT, ".claude/skills"), ["SKILL.md"]);
+  // 改名・削除では未変更の手順の参照も切れるため、名前と参照だけは全件照合する。
+  const names = new Map();
+  const owners = new Map(walk(path.join(ROOT, ".claude/agents"), [".md"])
+    .filter(f => path.basename(f) !== "README.md").map(f => [path.basename(f, ".md"), []]));
   for (const sf of skillFiles) {
     const text = readSafe(sf);
     if (isDeadSkill(text)) continue;
     const fm = extractFrontmatter(text);
+    const name = frontmatterValue(fm, "name");
+    if (name && names.has(name)) findings.push({ level: "error", code: "E1", file: rel(sf), msg: "skill 名重複 " + names.get(name) });
+    if (name) names.set(name, rel(sf));
     const agents = new Set();
-    const pa = fm.match(/^primary_agent:\s*(.+)$/m);
-    if (pa) pa[1].split(/[,\s]+/).forEach((a) => a && agents.add(a.trim()));
-    const metadataPa = fm.match(/^\s+primary_agent:\s*(.+)$/m);
-    if (metadataPa) {
-      metadataPa[1]
-        .split(/[,\s]+/)
-        .forEach((a) => a && agents.add(a.trim()));
+    const fields = (field) => [...fm.matchAll(new RegExp("^[ \\t]*" + field + ":[ \\t]*(.*)$", "gm"))]
+      .flatMap(m => m[1].replace(/[\[\]'"]/g, "").split(/[,\s]+/).filter(Boolean));
+    const primary = fields("primary_agent");
+    const co = fields("co_agents");
+    if (primary.length > 1 || (name !== "task-router" && primary.length === 0) ||
+        new Set([...primary, ...co]).size !== primary.length + co.length) {
+      findings.push({ level: "error", code: "E1", file: rel(sf), msg: "主担当は1名、兼務・重複指定は不可" });
     }
-    const co = fm.match(/^co_agents:\s*\[([^\]]*)\]/m);
-    if (co) co[1].split(",").forEach((a) => a.trim() && agents.add(a.trim()));
-    const metadataCo = fm.match(/^\s+co_agents:\s*(.+)$/m);
-    if (metadataCo) {
-      metadataCo[1]
-        .replace(/[\[\]'"]/g, "")
-        .split(",")
-        .forEach((a) => a.trim() && agents.add(a.trim()));
-    }
+    owners.get(primary[0])?.push(name + (co.length ? " (" + co.join(", ") + ")" : ""));
+    for (const agent of [...primary, ...co]) agents.add(agent);
     for (const a of agents) {
       const name = a.replace(/['"]/g, "");
       if (!name || name === "[]") continue;
@@ -405,6 +408,10 @@ function checkSkillAgentLinks(findings, scope) {
         });
       }
     }
+  }
+  if (has("--owners")) {
+    console.log(owners.size + " agents / " + names.size + " skills（括弧内は協力担当、task-router は振り分け専用）");
+    for (const [agent, skills] of [...owners].sort()) console.log(agent + " → " + (skills.sort().join("、") || "主担当スキルなし"));
   }
 }
 
@@ -816,8 +823,13 @@ function checkOrphanScripts(findings) {
     return false;
   }
 
+  // 週次監査は runner が登録した ID に .sh を付けて起動する。未登録ファイルは除外しない。
+  const runner = readSafe(path.join(ROOT, ".claude/scripts/management/run-weekly-audits.mjs"));
+  const audits = new Set([...runner.matchAll(/\{ id: "([a-z0-9-]+)", label:/g)].map(m => m[1] + ".sh"));
   for (const s of scripts) {
     const base = path.basename(s);
+    if (rel(path.dirname(s)) === ".claude/scripts/management/weekly-audits" &&
+        runner.includes("${audit.id}.sh") && audits.has(base)) continue;
     const dirRel = rel(path.dirname(s));
     const wired = referencedElsewhere(base, s) || runAsDirectory(dirRel, s) || referencedAsModule(s, s);
     if (!wired) {
@@ -927,7 +939,7 @@ function runChecks({ orphan, scope }) {
   checkSkillPromptContracts(findings, scope);
   checkBannedPromptPatterns(findings, scope);
   checkCrosscutCopies(findings, scope);
-  checkSkillAgentLinks(findings, scope);
+  checkSkillAgentLinks(findings);
   checkSkillScriptRefs(findings, scope);
   checkSkillExternalScriptRefs(findings, scope);
   // hook 検査は settings.json が scope に含まれるか、scope 無し(全検査)のときだけ

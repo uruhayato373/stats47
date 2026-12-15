@@ -25,6 +25,7 @@ test("2014 年以前の公開値 (値なしを含む) は 1 行も変えず、20
   assert.equal(preservedNullRows, 23);
   assert.deepEqual(payload.meta.yearRange, ["2014", "2015"]);
   assert.equal(payload.rows.filter((r) => r.yearCode === "2015" && r.value === 0).length, 1); // 0 は 0 のまま (null にしない)
+  assert.ok(payload.rows.filter((r) => r.yearCode === "2015").every((r) => r.yearName === "2015年")); // 水害統計は暦年のとりまとめ (e-Stat の調査の説明)
 });
 
 test("取り直し (すでに 2015 年以降が入っている公開値) でも、2014 年以前は変わらず 2015 年以降は作り直す", () => {

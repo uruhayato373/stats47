@@ -544,6 +544,7 @@
       "kind": "state",
       "why": "保存済みセッションの日次の事前確認の最新結果 (session-preflight.sh が上書き。管理画面 /ops/auth が読む)"
     },
+    { "pattern": "slack-notify", "kind": "state", "why": "Slack へ送った通知のキー (notify-slack.mjs)。消えても同じ通知が 1 回重なるだけ" },
     {
       "pattern": "daily-task",
       "kind": "state",

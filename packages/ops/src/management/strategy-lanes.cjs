@@ -261,6 +261,7 @@ function parseImprovementRows(text) {
       id: cells[0],
       title: cells[1],
       status: cells[2],
+      due: cells[3],
       metric: cells[5],
       kpis: parseKpiMarker(cells[1]),
       hasTarget: TARGET_MARKER.test(cells[1]),

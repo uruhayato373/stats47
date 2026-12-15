@@ -12,9 +12,65 @@ const {
   parseTagLine,
   splitHeadingId,
   parseBacklog,
+  openBacklogIds,
+  reviewHandoffs,
   findOrphanHeadings,
   pickTasks,
 } = require('../backlog-lib.cjs');
+
+const handoffLine = '- **引継ぎ** [S] `theme-designer` 先頭の指標を照合する';
+
+test('統合先が開いている間だけ明示した子の再起票を止め、例示や本文の参照は対象にしない', () => {
+  const cards = parseBacklog([
+    '## 🟡 中', '### [PARENT-01] 複数の型の再発を止める',
+    '- **統合対象** CHILD-A CHILD-B', '関連 CHILD-C',
+    '~~~', '- **統合対象** CHILD-D', '~~~', '### [OTHER-01] 他の型',
+  ].join('\n'));
+  assert.deepStrictEqual([...openBacklogIds(cards)], ['PARENT-01', 'CHILD-A', 'CHILD-B', 'OTHER-01']);
+  assert.deepStrictEqual([...openBacklogIds(cards.slice(1))], ['OTHER-01']);
+  assert.throws(() => openBacklogIds([{ id: 'PARENT-01', body: '- **統合対象** ?' }]), /統合対象/);
+});
+function handoffCard(id, tags = '[実行:対話]', note = handoffLine) {
+  return `### [${id}] テーマの点検\nタグ: [UI・UX] ${tags} [期日:2026-12-19]\n\n${note}\n`;
+}
+function handoffs(text, extra = {}) {
+  return reviewHandoffs(parseBacklog(text), {
+    agents: new Set(['theme-designer']), ledgerItems: {}, quarantined: new Set(), ...extra,
+  });
+}
+
+test('対話の引継ぎは原票の段と掲載順を保ち、手順例と通常カードを拾わない', () => {
+  const rows = handoffs([
+    '## 🟡 中', handoffCard('MID-01'),
+    '## 🔴 高', handoffCard('TOP-02'), handoffCard('TOP-01'),
+    handoffCard('EXAMPLE-01', '[実行:対話]', '~~~\n' + handoffLine + '\n~~~'),
+    handoffCard('OTHER-01', '[実行:対話]', '次の段階'),
+  ].join('\n'));
+  assert.deepStrictEqual(rows.map((r) => r.id), ['TOP-02', 'TOP-01', 'MID-01']);
+  assert.deepStrictEqual(rows[0].blocked, []);
+  assert.equal(rows[0].due, '2026-12-19');
+  assert.equal(rows[0].agent, 'theme-designer');
+  assert.equal(rows[0].step, '先頭の指標を照合する');
+});
+
+test('待ち、別担当、進行中、再開条件、完了履歴、隔離があるものは対話の着手候補にしない', () => {
+  const rows = handoffs([
+    '## 🔴 高', handoffCard('A-01', '[実行:対話] [待ち:承認] [待ち:ログイン]'),
+    handoffCard('A-02', '[実行:ユーザー]'), handoffCard('A-03', '[実行:対話] [進行中]'),
+    handoffCard('A-04'), handoffCard('A-05'), handoffCard('A-06', '[実行:sweep]'),
+    '## 🟣 判断待ち', handoffCard('A-07'), '## 🟢 低', handoffCard('A-08'),
+  ].join('\n'), { ledgerItems: { 'A-04': { status: 'completed' } }, quarantined: new Set(['A-05']) });
+  assert.equal(rows.length, 8);
+  assert.deepStrictEqual(rows[0].blocked, ['承認', 'ログイン']);
+  assert.ok(rows.every((r) => r.blocked.length > 0));
+});
+
+test('同じID、複数の引継ぎ、存在しない担当、分割していない大作業を見逃さない', () => {
+  const one = handoffCard('ONE-01');
+  for (const invalid of [one + one, one + handoffLine, one.replace('theme-designer', 'unknown'), one.replace('[S]', '[L]')]) {
+    assert.throws(() => handoffs('## 🔴 高\n' + invalid), /重複|引継ぎ/);
+  }
+});
 
 /**
  * backlog-lib (v3-unified) のテスト。
@@ -281,4 +337,18 @@ test('cardsDueWithin は日付を引数でしか受けず、読めない日付�
   assert.throws(() => lib.cardsDueWithin({ backlogText: '', from: '2026-12', to: '2026-12-31' }), /YYYY-MM-DD/);
   assert.throws(() => lib.cardsDueWithin({ backlogText: '', from: '2026-12-31', to: '2026-12-01' }), /from が to より後/);
   assert.deepStrictEqual(lib.cardsDueWithin({ from: '2026-12-01', to: '2026-12-01' }), { due: [], overdue: [] }, '本文が無ければ空');
+});
+
+test('全体の担当工程とレビュー用の引継ぎは同一原票で二重に持たない', () => {
+  const stage = handoffLine.replace('引継ぎ', '担当工程');
+  const text = '## 🟡 中\n' + handoffCard('STEP-01', '[実行:対話]', stage) +
+    handoffCard('NEW-01', '[実行:対話]', '相談') + handoffCard('REV-01');
+  assert.deepEqual(handoffs(text).map(r => r.id), ['REV-01']);
+  const rows = handoffs(text, { all: true });
+  assert.equal(rows.length, 3);
+  assert.equal(rows[0].agent, 'theme-designer');
+  assert.deepEqual(rows[1].blocked, ['未分類']);
+  assert.throws(() => handoffs(text + stage), /引継ぎ/);
+  assert.throws(() => handoffs(text + '- **統合対象** STEP-01'), /重複/);
+  assert.throws(() => handoffs(text + '- **統合対象** OLD-A\n- **統合対象** OLD-A'), /重複/);
 });

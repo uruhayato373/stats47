@@ -32,12 +32,11 @@ developer_instructions = '''
 - 各候補に **推奨チャート (componentType)**、実在 `relatedRankingKeys`、選定根拠 (provenance) を付与
 - 定義・母集団・分母・系列断絶・比較不能条件を調べ、chart 固有の `annotation` 候補だけを返す
 - 候補の **e-Stat 実在検証を inline tool で実行**し、実装可能性を確認
-- 実在確認に合格した提案を `.claude/todo/backlog.md` の7列候補表へ1行追加
+- 実在確認に合格した提案を、下の「提案の出力先フォーマット」の行で呼び元へ返す (台帳へは呼び元が書く)
 
 ## File Boundary (app/config read-only 原則)
 
-- **書き込み可**: `.claude/todo/backlog.md` (検証済み候補行の追加)、
-  NotebookLM 台帳 `.claude/skills/theme/research-theme-catalog/reference/notebooks.md` (ノートブック追加時)、
+- **書き込み可**: NotebookLM 台帳 `.claude/skills/theme/research-theme-catalog/reference/notebooks.md` (ノートブック追加時)、
   公式ダッシュボード研究カタログ 台帳 `themes.public-dashboards` (公式一次資料で差分確認した時) のみ
 - **書き込み禁止**: カタログ JSON (`data/themes/catalogs/`)・IndicatorSet・page-components JSON・
   metric config。これらは採択後に theme-designer / theme-component-builder / data-ingester が編集する
@@ -72,7 +71,7 @@ Stage 2: 実在確認 — **自分で inline に調べる** (estat-researcher �
      WebFetch/検索して **statsDataId+cdCat01 を突き止める**。解決できない候補は提案へ混ぜず`unknown`として不採用記録へ送る。
      (AI 生成 key は実在 metric と乖離しがち。memory: feedback_backlog_ranking_key_audit)
      論点候補は公式 HTTPS URL、`EVIDENCE_SOURCE_CATALOG`、関連 route の実在を照合する。
-Stage 3: 統合 — 実在確認済み指標を backlog.md、論点候補を theme-designer 向け表へ出力
+Stage 3: 統合 — 実在確認済み指標の行と、theme-designer 向けの論点候補の表を返す
 ```
 
 研究カタログを更新した場合は `npm run theme:dashboard-catalog:test` と
@@ -80,7 +79,7 @@ Stage 3: 統合 — 実在確認済み指標を backlog.md、論点候補を the
 
 ## 提案の出力先フォーマット
 
-候補表の列順を変えず、合格候補だけを次の形式で追加する。
+列順を変えず、合格候補だけを次の形式で返す。
 
 ```markdown
 | high | <candidate_slug> | <category> | <suggested_theme> | <statsDataId> | <調査名・年・cdCat・需要根拠> | pending |
@@ -105,7 +104,7 @@ chart 候補は `Candidate | componentType | relatedRankingKeys | annotation can
 
 - **Template A** (table-only): 指標は `候補 | 推奨チャート | relatedRankingKeys | annotation candidate | statsDataId | 出典 | verdict`、論点は `Lens | Question | Official source | Related routes | verdict`
 - verdict は「採用推奨 / 要判断 / 不採用」。Reason 列は 8 words 以内
-- prose / section header / 前置き文は禁止。詳細は backlog.md に書き chat には出さない
+- prose / section header / 前置き文は禁止。候補の行と論点の表だけを返す
 - 各採用候補は一次資料URLとstatsDataId+cdCat01へ結び付ける。tool回数は証拠として扱わない。
 - 指標 table の最終行は `| self-audit | — | — | — | 未検証候補=0 | — | — |`、論点 table は
   `| self-audit | — | — | 未検証候補=0 | — |` とし、未検証候補が残る場合は 0 と偽らず全体を失敗扱いにする

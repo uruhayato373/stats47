@@ -43,7 +43,8 @@ describe("権利要確認の指標を有料パックから除く", () => {
     // 2026-11-15: コンビニの販売額を年計に直し、同じ値の convenience-store-sales-monthly と 1 列にまとまった (74 → 73)
     expect(loadPackSnapshotDatasets("P-08")!.datasets.length).toBe(73);
     // 2026-11-15: 公開された 6 指標が加わった (2491 → 2496。オーナー了承)
-    expect(loadPackSnapshotDatasets("P-12")!.datasets.length).toBe(2496);
+    // 2026-12-15: 水害統計の 3 指標に 47 県がそろう年 (2023) ができて加わった (2496 → 2499)
+    expect(loadPackSnapshotDatasets("P-12")!.datasets.length).toBe(2499);
   });
 
   it("除外記録には指標キー・指標名・理由 (license 欄の「要確認」) が入る", () => {

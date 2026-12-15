@@ -88,7 +88,7 @@ export function mergeWithPublished({ config, published, newValues, generatedAt, 
     const list = PREFECTURES.map((p) => ({ areaName: p.prefName, areaCode: p.prefCode, value: Math.round(values.get(p.prefName)) }));
     const rank = rankByValue(list);
     for (const r of list) {
-      rows.push({ areaCode: r.areaCode, areaName: r.areaName, yearCode: String(year), yearName: `${year}年度`, value: r.value, unit: config.unit, rank: rank.get(r.areaName) });
+      rows.push({ areaCode: r.areaCode, areaName: r.areaName, yearCode: String(year), yearName: `${year}年`, value: r.value, unit: config.unit, rank: rank.get(r.areaName) });
     }
   }
   const years = [...new Set(rows.map((r) => r.yearCode))].sort();

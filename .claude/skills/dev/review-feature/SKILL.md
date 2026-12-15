@@ -4,8 +4,11 @@ domain: ops
 description: コード品質を専門家パネルで多角的にレビューする。--scope で対象を選ぶ（feature / app / packages / types / ui-consistency）。Use when user says "feature レビュー", "ドメインレビュー", "App Router レビュー", "ルーティングレビュー", "パッケージレビュー", "型レビュー", "tsc エラー直して", "UI一貫性レビュー", "見た目がバラバラ", "ads レビュー", "広告レビュー" 等. dev-review Issue に出力.
 disable-model-invocation: true
 argument-hint: "--scope <feature|app|packages|types|ui-consistency> [scope-specific args]"
-primary_agent: ui-consistency-reviewer
+primary_agent: code-reviewer
+co_agents: [ui-reviewer]
 ---
+
+`--scope ui-consistency` のみ ui-reviewer が読み取り専用で担当。他は code-reviewer が担当する。
 
 コード品質を専門家パネルで多角的にレビューする。`--scope` で対象を選ぶことで、対象固有のパネリスト・メソドロジー・出力フォーマットを使い分ける。
 

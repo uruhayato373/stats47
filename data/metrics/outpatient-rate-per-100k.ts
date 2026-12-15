@@ -41,18 +41,6 @@ export const outpatientRatePer100k: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
-    "normalizationOptions": [
-      {
-        "denominator": { "kind": "population", "per": 100000 },
-        "unit": "人/10万人",
-        "decimalPlaces": 1,
-      },
-      {
-        "denominator": { "kind": "area", "per": 100 },
-        "unit": "人/100km²",
-        "decimalPlaces": 2,
-      },
-    ],
   },
   "seoTitle": "外来受療率1位は和歌山6,846人/10万、沖縄の1.5倍｜47都道府県2023",
   "isActive": true,

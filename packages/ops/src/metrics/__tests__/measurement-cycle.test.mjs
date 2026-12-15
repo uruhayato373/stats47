@@ -186,7 +186,7 @@ test('SNS keeps reach and views because Instagram no longer reports impressions'
     { platform: 'instagram', content_key: 'a', fetched_at: '2026-09-20T00:00:00Z', impressions: '', reach: '100', views: '150', likes: '3', comments: '1', shares: '0', saves: '2' },
     { platform: 'x', content_key: 'b', fetched_at: '2026-09-19T00:00:00Z', impressions: '40', likes: '1' },
   ]);
-  assert.deepEqual(sns.platforms.instagram, { posts: 1, impressions: 0, reach: 100, views: 150, engagements: 6 });
+  assert.deepEqual(sns.platforms.instagram, { posts: 1, impressions: null, reach: 100, views: 150, engagements: 6 });
   assert.equal(sns.latestDate, '2026-09-20');
   assert.deepEqual(countOpsImprovements([{ section_id: 'P-01', target_metric: 'performance' }, { section_id: 'C-01', target_metric: 'cloudflare-cost' }]),
     { psi: ['P-01'], cloudflare: ['C-01'], sns: [] });
@@ -442,4 +442,20 @@ test('index coverage rate degrades when it falls below the previous captured wee
 test('index coverage rate treats an old capture as stale, not as current', () => {
   const node = coverage([submitted('2026-W40', '2026-10-03', 'captured', '6729', '1977')]);
   assert.equal(node.status, 'stale');
+});
+
+test('SNSの再取得は最新累積だけを採用し、同じ題材の別ID・別媒体を潰さない', () => {
+  const a = { platform: 'instagram', content_key: 'map', fetched_at: '2026-12-01T03:00:00Z' };
+  const sns = summarizeSns([
+    { ...a, sns_post_id: 10, fetched_at: '2026-12-02T03:00:00Z', views: '20', likes: '2' },
+    { ...a, sns_post_id: '10', views: '10', likes: '1' },
+    { ...a, sns_post_id: 11, views: '5', shares: '0' },
+    { ...a, platform: 'x', impressions: '0' },
+    { ...a, platform: 'x', impressions: '7', fetched_at: '2026-11-30T03:00:00Z' },
+  ]);
+  assert.deepEqual(sns.platforms.instagram, { posts: 2, views: 25, reach: null, impressions: null, engagements: 2 });
+  assert.deepEqual(sns.platforms.x, { posts: 1, views: null, reach: null, impressions: 0, engagements: null });
+  assert.deepEqual(sns.topPosts.map((r) => r.engagements), [2, 0]);
+  assert.equal(sns.latestDate, '2026-12-02');
+  assert.equal(summarizeSns([]).status, 'missing');
 });

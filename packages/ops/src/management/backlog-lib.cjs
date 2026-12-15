@@ -442,6 +442,57 @@ function pickTasks(cards, opts = {}) {
   };
 }
 
+/** 起票時だけ、親が引き受けたIDも既存とする。担当・完了・件数には親の実カードしか使わない。 */
+function openBacklogIds(cards) {
+  const ids = new Set();
+  for (const card of cards) {
+    if (!card.id) continue;
+    if (ids.has(card.id)) throw new Error(`統合対象またはカードの重複: ${card.id}`);
+    ids.add(card.id);
+    const fenced = fenceTracker();
+    for (const line of card.body.split('\n')) {
+      if (fenced(line) || !line.startsWith('- **統合対象** ')) continue;
+      for (const id of line.slice('- **統合対象** '.length).trim().split(/\s+/)) {
+        if (!ID_PATTERN.test(id)) throw new Error(`${card.id} の統合対象が不正: ${id}`);
+        if (ids.has(id)) throw new Error(`統合対象の重複: ${id}`);
+        ids.add(id);
+      }
+    }
+  }
+  return ids;
+}
+
+/** 対話で扱うレビューの引継ぎ。自動実行の許可には使わない。優先度と段内の順番は原票から読む。 */
+function reviewHandoffs(cards, { agents, ledgerItems, quarantined, all = false }) {
+  const rows = [];
+  openBacklogIds(cards);
+  for (const card of cards) {
+    const fenced = fenceTracker();
+    const notes = card.body.split('\n').filter((s) => !fenced(s) && /^- \*\*(?:引継ぎ|担当工程)\*\*/.test(s));
+    if (!notes.length) {
+      if (all) rows.push({ id: card.id, line: card.line, tier: card.tier, due: card.due,
+        size: '—', agent: 'todo-curator', step: '担当と最初の工程を決める', blocked: ['未分類'] });
+      continue;
+    }
+    const match = notes[0].match(/^- \*\*(?:引継ぎ|担当工程)\*\* \[([SM])\] `([a-z0-9-]+)` (\S.*)$/);
+    if (!card.id || notes.length !== 1 || !match || !agents.has(match[2])) {
+      throw new Error(`引継ぎの書式・担当を確認: backlog.md L${card.line} ${card.id ?? ''}`);
+    }
+    if (!all && notes[0].startsWith('- **担当工程**')) continue;
+    const [, size, agent, step] = match;
+    const state = ledgerItems[card.id]?.status;
+    const blocked = [...card.waits];
+    if (card.wip) blocked.push('進行中');
+    if (card.executor !== '対話') blocked.push(card.executor ?? '実行未設定');
+    if (card.tier === 'hold' || card.tier === 'low') blocked.push('判断・再開条件を確認');
+    if (state === 'completed' || state === 'needs-owner') blocked.push(`台帳照合 ${state}`);
+    if (state === 'quarantined' || quarantined.has(card.id)) blocked.push('隔離中');
+    const { id, tier, line, due } = card;
+    rows.push({ id, tier, line, due, size, agent, step, blocked });
+  }
+  return rows.sort((a, b) => TIER_ORDER[a.tier] - TIER_ORDER[b.tier] || a.line - b.line);
+}
+
 module.exports = {
   TIER,
   TODO_DIR,
@@ -467,5 +518,7 @@ module.exports = {
   findAnnualOrphanHeadings,
   partitionByDue,
   cardsDueWithin,
+  openBacklogIds,
+  reviewHandoffs,
   pickTasks,
 };

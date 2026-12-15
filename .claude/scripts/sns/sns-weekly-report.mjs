@@ -15,12 +15,14 @@
  *   node .claude/scripts/sns/sns-weekly-report.mjs --dry-run
  */
 
+import { experimentResults } from "../../../packages/ops/src/sns/lib/experiments.mjs";
+import { counters, observedPosts } from "../../../packages/ops/src/sns/lib/observed-posts.mjs";
 import { addDays, isoWeekOf, isoWeekRange, jstDateOf } from "../../../packages/ops/src/metrics/periods.mjs";
 import { writeFileSync, existsSync, mkdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
-import { datasetDir } from "../../../config/datasets.mjs";
+import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -40,81 +42,27 @@ function getPreviousWeekId() {
   return isoWeekOf(jstDateOf(Date.now() - 7 * 86400000));
 }
 
-function summarize(rows) {
-  const byPlatform = {};
-  for (const r of rows) {
-    const p = r.platform || "unknown";
-    if (!byPlatform[p]) {
-      byPlatform[p] = {
-        posts: new Set(),
-        impressions: 0,
-        reach: 0,
-        views: 0,
-        likes: 0,
-        comments: 0,
-        shares: 0,
-        saves: 0,
-      };
-    }
-    const b = byPlatform[p];
-    b.posts.add(r.content_key || r.sns_post_id);
-    for (const k of ["impressions", "reach", "views", "likes", "comments", "shares", "saves"]) {
-      b[k] += Number(r[k]) || 0;
-    }
-  }
-  for (const p of Object.keys(byPlatform)) {
-    byPlatform[p].post_count = byPlatform[p].posts.size;
-    delete byPlatform[p].posts;
-  }
-  return byPlatform;
-}
-
-function topPosts(rows, n = 10) {
-  return rows
-    .map((r) => ({
-      ...r,
-      eng: ["likes", "comments", "shares", "saves"].reduce(
-        (s, k) => s + (Number(r[k]) || 0),
-        0
-      ),
-    }))
-    .sort((a, b) => b.eng - a.eng)
-    .slice(0, n);
-}
-
-function fmtNum(n) {
-  return n.toLocaleString("en-US");
-}
-
 function buildReport(weekId, range, prevRange, current, previous) {
-  const lines = [];
-  lines.push(`# SNS Weekly Report — ${weekId}`);
-  lines.push("");
-  lines.push(`期間: ${range.monday} 〜 ${range.sunday}（前週: ${prevRange.monday} 〜 ${prevRange.sunday}）`);
-  lines.push("");
-
-  lines.push(`## プラットフォーム別サマリ`);
-  lines.push("");
-  lines.push(`| Platform | 投稿数 | Views | Impressions | Reach | Likes | Comments | Shares | Saves |`);
-  lines.push(`|---|---:|---:|---:|---:|---:|---:|---:|---:|`);
-  for (const [p, s] of Object.entries(current).sort()) {
-    const prev = previous[p] || { post_count: 0, views: 0, impressions: 0, reach: 0, likes: 0, comments: 0, shares: 0, saves: 0 };
-    const fmt = (curr, pv) => {
-      const delta = pv === 0 ? (curr === 0 ? 0 : 100) : ((curr - pv) / pv) * 100;
-      const sign = delta >= 0 ? "+" : "";
-      const arrow = delta > 5 ? "▲" : delta < -5 ? "▼" : "→";
-      return `${fmtNum(curr)} ${arrow}${sign}${delta.toFixed(0)}%`;
-    };
-    lines.push(
-      `| ${p} | ${fmt(s.post_count, prev.post_count)} | ${fmt(s.views, prev.views)} | ${fmt(s.impressions, prev.impressions)} | ${fmt(s.reach, prev.reach)} | ${fmt(s.likes, prev.likes)} | ${fmt(s.comments, prev.comments)} | ${fmt(s.shares, prev.shares)} | ${fmt(s.saves, prev.saves)} |`
-    );
+  const lines = [
+    `# SNS Weekly Report — ${weekId}`,
+    "",
+    `取得日: ${range.monday} 〜 ${range.sunday}（前週: ${prevRange.monday} 〜 ${prevRange.sunday}）`,
+    "",
+    "## プラットフォーム別サマリ",
+    "",
+    "取得週ごとに投稿別の最新累積値を合計。公開本数や週内の増分とは異なる。IDなしは媒体内の外部キー単位。未取得は —、一部欠損時は観測分のみ。比較する投稿の集合は週によって異なる。",
+    "",
+    "| 取得週 | Platform | 観測投稿数 | IDなし | Views | Impressions | Reach | Likes | Comments | Shares | Saves |",
+    "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
+  ];
+  for (const [label, window] of [["当週", current], ["前週", previous]]) {
+    if (!window.posts.length) lines.push(`| ${label} | 未計測 | — | — | — | — | — | — | — | — | — |`);
+    for (const [p, t] of Object.entries(window.totals).sort()) {
+      const values = counters.map((k) => t[k]?.toLocaleString("ja-JP") ?? "—");
+      lines.push(`| ${label} | ${p} | ${t.posts} | ${t.unlinked} | ${values.join(" | ")} |`);
+    }
   }
-  if (Object.keys(current).length === 0) {
-    lines.push(`| (no data) | | | | | | | | |`);
-  }
-  lines.push("");
-
-  return lines.join("\n");
+  return lines.join("\n") + "\n";
 }
 
 function buildTopPostsSection(rows) {
@@ -123,7 +71,7 @@ function buildTopPostsSection(rows) {
   lines.push("");
   lines.push(`| Platform | content_key | Eng | Likes | Comments | Shares | Saves |`);
   lines.push(`|---|---|---:|---:|---:|---:|---:|`);
-  const top = topPosts(rows, 10);
+  const top = rows.slice(0, 10);
   if (top.length === 0) {
     lines.push(`| (no data) | | | | | | |`);
   } else {
@@ -137,6 +85,22 @@ function buildTopPostsSection(rows) {
   return lines.join("\n");
 }
 
+function experimentReport(rows) {
+  const read = key => JSON.parse(readFileSync(path.join(PROJECT_ROOT, datasetPath(key)), "utf8"));
+  const trials = read("sns.experiments").trials;
+  const results = experimentResults(trials, read("sns.posts").posts, rows).filter(r => r.age != null);
+  if (!results.length) return "## 表現比較\n\n当週に企画と投稿IDを照合できる観測なし。判定保留。\n";
+  const lines = ["## 表現比較", "", "取得週の最新累積。比較候補は同じ入力版・媒体・経過満日数で双方に値のある項目のみ。", "",
+    "| 企画 / 版 | 型 | 媒体 | 投稿 | 経過日 | 再生 | 表示 | 保存 | 共有 | 比較候補 |", "|---|---|---|---|---|---|---|---|---|---|"];
+  for (const r of results) {
+    const [ideaId, hash] = r.edition.split("/");
+    const cells = [ideaId + "/" + hash.slice(0, 12), r.format + "/" + r.design, r.platform, "#" + r.id, r.age,
+      r.views, r.impressions, r.saves, r.shares, r.paired ? "あり" : "なし"];
+    lines.push("| " + cells.map(value => value ?? "—").join(" | ") + " |");
+  }
+  return lines.join("\n") + "\n";
+}
+
 function main() {
   const weekId = WEEK_ARG || getPreviousWeekId();
   const range = isoWeekToDates(weekId);
@@ -145,11 +109,11 @@ function main() {
 
   const currentRows = store.readByRange(range.monday, range.sunday);
   const prevRows = store.readByRange(prevRange.monday, prevRange.sunday);
-  const current = summarize(currentRows);
-  const previous = summarize(prevRows);
+  const current = observedPosts(currentRows);
+  const previous = observedPosts(prevRows);
 
   const reportData = buildReport(weekId, range, prevRange, current, previous);
-  const reportTop = buildTopPostsSection(currentRows);
+  const reportTop = buildTopPostsSection(current.ranked) + "\n" + experimentReport(currentRows);
 
   const aiPlaceholder = [
     `## 分析・next action`,
@@ -162,7 +126,6 @@ function main() {
   const body = reportData + "\n" + reportTop + "\n" + aiPlaceholder;
 
   const outDir = path.join(PROJECT_ROOT, datasetDir("sns.weekly-reports"));
-  if (!existsSync(outDir)) mkdirSync(outDir, { recursive: true });
   const outPath = path.join(outDir, `${weekId}.md`);
 
   if (DRY_RUN) {
@@ -171,6 +134,7 @@ function main() {
     return;
   }
 
+  if (!existsSync(outDir)) mkdirSync(outDir, { recursive: true });
   // 既存ファイルがあって `## 分析・next action` 以下が AI 編集済みなら、その部分は保持する
   if (existsSync(outPath)) {
     const existing = readFileSync(outPath, "utf-8");

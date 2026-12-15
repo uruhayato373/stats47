@@ -12233,10 +12233,7 @@
         "configHash": "cb3450a850e99913"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:dental-hygienist-rate",
@@ -12268,10 +12265,7 @@
         "configHash": "4939ab1bcf535e16"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:dental-technician-rate",

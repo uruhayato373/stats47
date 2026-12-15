@@ -103,6 +103,7 @@ class×model の成功率を出し、`guards` を通ったときだけ policy �
 | 処理対象外の ID を巻き込む削除 | 同上 (`removal-out-of-queue`) |
 | ledger の直接編集 | CLI 経由のみ (agent の禁止事項に明記)。直接編集は証拠の捏造 |
 | 並行した記録で先の記録が消える | `record-backlog-outcome.mjs` がロックファイルで 1 プロセスずつに絞り、一時ファイルからの rename で書く |
+| 結果を 1 件も記録しない run が成功になる | `verify-backlog-run.mjs` が exit 1 (一部だけの記録漏れは警告)。2026-12-13 に 2 件とも記録を拒否されたまま成功になった |
 | 割当表に無い class の記録 | 同 CLI が `backlog-routing-policy.json` の `classes` に無い名前を拒否する |
 | improvements / memory / learned への write | verify の `FORBIDDEN_PATH_PATTERNS` |
 | `.env` 等の秘密 | 同上 + workflow の `disallowedTools` |
@@ -207,6 +208,9 @@ node .claude/scripts/backlog-loop/record-backlog-outcome.mjs \
   --gate-commands "npm run type-check,npm test" --gate-pass --evidence "..." \
   [--follow-ups <残件の新ID>]
 
+# 文章に引用符やバッククォートが入るときはファイルで渡す (キーはフラグ名)
+node .claude/scripts/backlog-loop/record-backlog-outcome.mjs --input .local/ci/outcome-<ID>.json
+
 # 最後に必ず通す
 node .claude/scripts/backlog-loop/verify-backlog-run.mjs --base <開始時HEAD> --queued <ID,...>
 
@@ -224,6 +228,18 @@ run が赤いときは Step Summary の `[permission 拒否]` 節を先に読む
 quarantine されたエントリを戻すには、原因を潰したうえで 1 度 `completed` を記録する
 (`failCount` が 0 に戻り次の run から queue に復帰する)。理由は ledger の
 `quarantine.lastReason` に残っている。
+
+### Slack 通知 (送信はオーナーが webhook を登録してから)
+
+`notify-slack.mjs` が判断の依頼・週次の報告・優先段 🔴 の不具合を一方向に知らせる。Slack は正本にしない。送るのは題名・ID・期日・件数だけで、
+金額・連絡先・鍵・直っていない弱点を含む題名は ID だけにする。組み立ては `packages/ops/src/management/backlog-notify.mjs`。
+
+1. Slack に `#stats47-判断待ち`・`#stats47-週次報告`・`#stats47-障害` を作り、それぞれに Incoming Webhook を作る (オーナー)。
+2. 定期処理を動かす Mac の環境変数 `SLACK_WEBHOOK_DECISIONS`・`SLACK_WEBHOOK_WEEKLY`・`SLACK_WEBHOOK_INCIDENTS` に URL を入れる。git・チャット・カードに書かない。
+3. `node .claude/scripts/backlog-loop/notify-slack.mjs` で案を見てから `--send` で 1 回送る。
+4. 続けて使うなら `scripts/scheduled/weekly-saturday.sh` の最後の段に `--send` を足す (週次レビューの前に届く)。
+
+未設定の種類は飛ばして正常に終わる。判断と障害は最大10件ずつに分け、届いた明細だけを1通ごとに `.local/slack-notify/sent.json` へ記録する。失敗した分は次の回に送る。同じIDでも起票日が変わったら再通知する。
 
 ---
 

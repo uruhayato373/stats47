@@ -3284,10 +3284,7 @@
         "configHash": "170ecbbec3ede639"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:sole-proprietor-sales-per-worker",

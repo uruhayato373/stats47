@@ -6,7 +6,6 @@ import { createRequire } from "node:module";
 import {
   AGENT_BY_DESIGN_TTL_DAYS,
   findUnhandled,
-  insertCards,
   isFixLive,
   observeFindings,
   chartFixGuide,
@@ -18,6 +17,7 @@ import {
 
 const require = createRequire(import.meta.url);
 const { parseBacklog } = require("../../management/backlog-lib.cjs");
+const { insertCards } = require("../../management/backlog-intake.cjs");
 
 // カード本文に差し込む参照。置き場を知る入口が渡す値の代わりの fixture
 const REFS = {
@@ -230,21 +230,31 @@ test("カードの gate は pending と理由なしの処理を未処理とし�
   assert.deepEqual(findUnhandled(queue, ["a", "b", "c", "d", "gone"]), ["a", "c"]);
 });
 
-test("pending をページの種類ごとに 1 枚のカードにし、開いているカードがある種類は出さない", () => {
+test("機械の指摘は同じ検査項目をページの種類をまたいで 1 枚にまとめ、違う検査項目は分ける", () => {
   const queue = [
     finding(),
     finding({ key: "machine|https://stats47.jp/category/population|overlapping_tap_targets", template: "category" }),
+    finding({ key: "machine|https://stats47.jp/|broken_images", metric_key: "broken_images", severity: "error" }),
     finding({ key: "agent|theme", source: "agent", template: "theme", status: "fixed", note: "x" }),
   ];
-  const cards = planUiCards({
-    queue,
-    openIds: ["UI-FIX-CATEGORY-20260927"],
-    today: "2026-10-04",
-    screenshotBaseUrl: R2_PUBLIC_ORIGIN,
-    refs: REFS,
-  });
-  assert.deepEqual(cards.map((c) => c.id), ["UI-FIX-HOME-20261004"]);
-  assert.deepEqual(cards[0].keys, ["machine|https://stats47.jp/|overlapping_tap_targets"]);
+  const options = { queue, today: "2026-10-04", screenshotBaseUrl: R2_PUBLIC_ORIGIN, refs: REFS };
+  const cards = planUiCards({ ...options, openIds: [] });
+  // error を先に出し、枚数の上限の外に置く
+  assert.deepEqual(cards.map((c) => [c.id, c.critical]), [
+    ["UI-FIX-CAUSE-BROKEN-IMAGES-20261004", true],
+    ["UI-FIX-CAUSE-OVERLAPPING-TAP-TARGETS-20261004", false],
+  ]);
+  assert.equal(cards[1].keys.length, 2);
+  // 開いているカードがある検査項目は、消化されるまで次を出さない
+  const next = planUiCards({ ...options, openIds: ["UI-FIX-CAUSE-OVERLAPPING-TAP-TARGETS-20260927"] });
+  assert.deepEqual(next.map((c) => c.id), ["UI-FIX-CAUSE-BROKEN-IMAGES-20261004"]);
+});
+
+test("Claude の指摘は low だけのページをカードにせず、queue に残す", () => {
+  const low = finding({ key: "agent|home", source: "agent", url: null, metric_key: null, severity: "low" });
+  const options = { openIds: [], today: "2026-10-04", screenshotBaseUrl: "x", refs: REFS };
+  assert.deepEqual(planUiCards({ queue: [low], ...options }), []);
+  assert.equal(planUiCards({ queue: [{ ...low, severity: "medium" }], ...options }).length, 1);
 });
 
 // ループ (build-backlog-queue) はバックログのパーサーでカードを読む。読めない形で起票すると誰も処理しない。
@@ -271,8 +281,8 @@ test("起票したカードはバックログのパーサーで ID・sweep 実�
   const parsed = parseBacklog(text).find((c) => c.id === card.id);
   assert.ok(parsed, "カードがパースされない");
   assert.equal(parsed.executor, "sweep");
-  assert.match(parsed.verify, /ui-findings\.ts --assert-handled data\/page-quality\/backlog-batches\/UI-FIX-HOME-20261004\.txt/);
-  assert.deepEqual(staleBatchFiles(["UI-FIX-HOME-20261004.txt", "UI-FIX-THEME-20260927.txt", "README.md"], [card.id]), [
+  assert.match(parsed.verify, /ui-findings\.ts --assert-handled data\/page-quality\/backlog-batches\/UI-FIX-CAUSE-OVERLAPPING-TAP-TARGETS-20261004\.txt/);
+  assert.deepEqual(staleBatchFiles(["UI-FIX-CAUSE-OVERLAPPING-TAP-TARGETS-20261004.txt", "UI-FIX-THEME-20260927.txt", "README.md"], [card.id]), [
     "UI-FIX-THEME-20260927.txt",
   ]);
 });
@@ -298,7 +308,7 @@ test("チャートの文字の指摘を含むカードには、種類ごとの�
   const blog = finding({ key: "machine|https://stats47.jp/blog/beer|blog_svg_text_issues", metric_key: "blog_svg_text_issues", template: "blog-detail" });
   const d3 = finding({ key: "machine|https://stats47.jp/areas/13000|chart_text_issues", metric_key: "chart_text_issues", template: "area" });
   const [blogCard] = planUiCards({ queue: [blog], openIds: [], today: "2026-10-04", screenshotBaseUrl: R2_PUBLIC_ORIGIN, refs: REFS });
-  assert.match(blogCard.markdown, /plan-svg-text-fix\.ts @data\/page-quality\/backlog-batches\/UI-FIX-BLOG-DETAIL-20261004\.txt/);
+  assert.match(blogCard.markdown, /plan-svg-text-fix\.ts @data\/page-quality\/backlog-batches\/UI-FIX-CAUSE-BLOG-SVG-TEXT-ISSUES-20261004\.txt/);
   assert.match(blogCard.markdown, /regen-fixes.*オーナー承認.*\[実行:ユーザー\]/);
   assert.match(blogCard.markdown, /generator-fix.*packages\/svg-builder/);
   const [areaCard] = planUiCards({ queue: [d3], openIds: [], today: "2026-10-04", screenshotBaseUrl: R2_PUBLIC_ORIGIN, refs: REFS });

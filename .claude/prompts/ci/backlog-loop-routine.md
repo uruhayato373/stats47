@@ -23,11 +23,11 @@ BEHAVIOR CONTRACT (命令):
 判断したら再分類してよい (台帳が `reclassifiedFrom` に履歴を残し、学習の材料になる)。
 
 **この run で扱わない class** — `impl-large` / `indicator-expansion` は draft PR が要るので
-CI では着手しない。`--outcome skipped --fail-reason class-needs-pr` で記録して次へ進む
+CI では着手しない。outcome `skipped`・fail-reason `class-needs-pr` で記録して次へ進む
 (skipped は quarantine を増やさない)。
 
 `needs-owner` に見えるもの (オーナーの決定が要る・削除可否が人間判断) も同様に
-`--outcome skipped --fail-reason needs-owner` で記録する。**勝手に決めない。**
+outcome `skipped`・fail-reason `needs-owner` で記録する。**勝手に決めない。**
 
 ### 2. 完了条件を満たす作業をする
 
@@ -50,21 +50,33 @@ class ごとの gate は正典の表に従う。**gate は宣言ではなく実�
 (2026-08-20 に 16 分・$16.21 の作業がこれで消えた)。
 
 `.claude/todo/backlog.md` を書き換えられなかったときは **completed にしない**。
-`--outcome deferred --fail-reason cannot-edit-backlog` で記録し、evidence に「試した手段と
+outcome `deferred`・fail-reason `cannot-edit-backlog` で記録し、evidence に「試した手段と
 どう拒否されたか」を書く。こうすれば verify が通り、実装差分と ledger は push されるので
 次回が同じ作業をやり直さずに済む。**書き換えられないことを回避しようとして
 `.github/` や routing policy を触らない** (それこそがこのループで最も触ってはいけないもの)。
 
 ### 4. 結果を記録する
 
-```bash
-node .claude/scripts/backlog-loop/record-backlog-outcome.mjs \
-  --id <ID> --class <class> --outcome <completed|failed|deferred|skipped> \
-  --model sonnet [--gate-commands "..." --gate-pass] [--fail-reason "..."] \
-  --evidence "<queue の selection.reason> / 何を根拠にそう判定したか (≤280字)"
+Write で `.local/ci/outcome-<ID>.json` に結果を書き、そのファイルを渡す。文章をコマンドの引数に並べると、
+バッククォートや引用符を含んだときに許可に一致せず拒否される。
+
+```json
+{
+  "id": "<ID>", "class": "<class>", "outcome": "<completed|failed|deferred|skipped>", "model": "sonnet",
+  "gate-commands": ["<実行したコマンド>"], "gate-pass": true,
+  "fail-reason": "<completed 以外のとき>",
+  "evidence": "<queue の selection.reason> / 何を根拠にそう判定したか (≤280字)"
+}
 ```
 
-`completed` は `--gate-commands` と `--gate-pass` の両方が必須。CLI が無ければ exit 1 で弾く。
+```bash
+node .claude/scripts/backlog-loop/record-backlog-outcome.mjs --input .local/ci/outcome-<ID>.json
+```
+
+ゲートを実行していないときは `gate-commands` と `gate-pass` を書かない。コマンドは `cd` や `timeout` を前に付けず、
+許可された形 (`npx vitest run …`・`node --test …`・`npm run …`) でそのまま打つ。
+
+`completed` は `gate-commands` と `gate-pass` の両方が必須。無ければ CLI が exit 1 で弾く。
 
 閉じた結果として**小さい残件が出た場合だけ** `--follow-ups <新ID>` で名指しし、その ID の
 エントリをバックログへ追加してよい。名指ししていない新規追加は verify が落とす (仕事の捏造防止)。
@@ -87,5 +99,5 @@ CI の verify がこれらを機械的に突合する。破ると run ごと落�
 
 ## 最後に
 
-処理した全 ID について record を 1 回ずつ実行したことを確認してから終える。
+処理した全 ID について record を 1 回ずつ実行したことを確認してから終える。1 件も記録が無い run は CI が失敗にする。
 背景で起動した subagent がある場合は完了を待つ (未完のままターンを終えない)。

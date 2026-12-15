@@ -30,6 +30,18 @@ async function fixture(page: Page) {
 }
 
 test.describe('/channel 投稿ID台帳', () => {
+  test('送客の期間とSNS計測状況を表示し、投稿単位の成果と混同しない', async ({ page }) => {
+    await fixture(page);
+    await page.goto('/channel');
+    const panel = page.locator('#referrals');
+    await expect(panel.getByRole('heading', { name: 'SNSからサイトへの訪問' })).toBeVisible();
+    await expect(panel).toContainText(/国内の訪問\s+\d{4}-\d{2}-\d{2}/);
+    await expect(panel).toContainText('SNS指標の最終保存日');
+    await expect(panel).toContainText('第三者の共有');
+    await expect(panel.getByRole('row')).toHaveCount(5);
+    expect(await panel.evaluate((el) => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+  });
+
   test('画像と型・ページ送り・ID検索・台帳切替・再読込後の条件維持', async ({
     page,
   }) => {
@@ -189,4 +201,36 @@ test('展開候補は予約前だけを表示し、出どころと準備状況�
     await expect(page.getByRole('heading', {name:'確認用の素材'})).toBeVisible({ timeout: 1_000 });
   }).toPass();
   await expect(page.getByTestId('sns-count')).toHaveText('1 件');
+});
+
+test('内部比較で同じ問いの画像・動画・着地先を確認できる', async ({ page, request }) => {
+  await page.goto('/channel/image-templates/review#experiments');
+  const panel = page.locator('#experiments');
+  await expect(panel).toContainText('型の採用と投稿の承認は別');
+  await expect(panel.getByRole('heading', { level: 3 })).toHaveCount(5);
+  await expect(panel.getByRole('link', { name: /着地先/ })).toHaveCount(6);
+  await expect(page.locator('#shared-assets')).toContainText('素材欠損');
+  await expect(panel.getByRole('button',{name:/配信|投稿|予約/})).toHaveCount(0);
+  const mediaCount = await panel.locator('img, video').count();
+  if(process.env.SNS_REVIEW_REQUIRED==='1')expect(mediaCount).toBe(14);
+  expect(mediaCount+await panel.getByText('この版の見本は未生成です。').count()).toBe(14);
+  if (mediaCount) {
+    await panel.getByRole('button',{name:/評価を記録|評価を編集|見本変更・再審査/}).first().click();
+    await expect(panel.getByLabel('統計・年・地域と着地先が一致').first()).toBeVisible();
+    await expect(panel.getByRole('button',{name:'評価を保存'})).toBeVisible();
+  }
+  expect(await panel.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+  for (const media of await panel.locator('img, video').all()) {
+    const src = await media.getAttribute('src');
+    const response = await request.get(src!, { headers: { Range: 'bytes=0-63' } });
+    if (src!.split('?')[0].endsWith('.png')) {
+      expect(response.headers()['content-type']).toBe('image/png');
+      await media.scrollIntoViewIfNeeded();
+      await expect.poll(() => media.evaluate(el => (el as HTMLImageElement).naturalWidth)).toBe(1080);
+    } else {
+      expect(response.status()).toBe(206);
+      expect(response.headers()['content-type']).toBe('video/mp4');
+      expect((await response.body()).length).toBe(64);
+    }
+  }
 });

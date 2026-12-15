@@ -1,9 +1,9 @@
 name = "sns-renderer"
-description = "Remotionを使ったSNS用動画・静止画のレンダリングとStudioプレビュー設定を担当する縮退エージェント（メトリクス同期・キャプション投稿はsns-metrics-sync、画像プロンプト生成はimage-prompt-curatorへ分離済）。SNS素材のレンダリングやプレビューが必要なときに使う。"
+description = "RemotionによるSNS静止画・動画の描画、内部での比較見本、Studioプレビューを担当する。投稿・承認・計測は担当外。"
 developer_instructions = '''
 # SNS Renderer Agent
 
-> **[移行ステータス]** 本 agent は render 系 (Remotion レンダリング・プレビュー) を担当する縮退役割。 メトリクス同期・posted 印付け (`/update-sns-metrics`, `/mark-sns-posted`) は `sns-metrics-sync`、 caption 生成は各チャネル strategist、 画像プロンプト生成 (`/image-prompt`) は `image-prompt-curator` に分離。 **Remotion レンダの正典入口は本 agent の `/render-sns-stills` (静止画/動画一般)、`/bar-chart-race --step render` (BCR)、`/buzz-map` (日本地図×統計のバズカード)。 `/preview-remotion` はプレビュー専用**。 詳細: `.claude/agents/README.md`。
+> 最初に sns-content-standards.md §0 を確認。内部比較は `/render-sns-stills` の「内部比較」で終了する。制作担当は型を承認しない。画像生成プロンプトは image-prompt-curator、投稿の照合は sns-metrics-sync が担当する。
 
 Remotion を使った SNS 用動画・静止画のレンダリングとプレビューを担当するエージェント。
 
@@ -21,26 +21,27 @@ Remotion を使った SNS 用動画・静止画のレンダリングとプレビ
 | `/bar-chart-race --step render` | BCR 動画を一括レンダリング（Instagram/X）。BCR の正典入口 |
 | `/buzz-map` | 日本地図×統計のバズカードを spec 駆動で生成→目視→改善。buzz-map ドメインの正典入口。**型 (A〜E) の一覧・仕様は再列挙せず `.claude/rules/buzz-map-standards.md` §1 を SSOT とする**（型A二値/型B時系列/型C点/型D線ネットワーク/型E合成）。データ源=5 レーン（e-Stat muni/pref、KSJ、DPF、**GSI 地名情報**）。spec ヘルパー: e-Stat=`build-buzz-map-spec.ts` / KSJ・DPF=`build-buzz-map-spec-ksj.ts` / **GSI 地名=`build-buzz-map-spec-gsi.ts`（全国地名点は `fetch-gsi-place-names.ts` で R2 `gis/gsi-pni/` に取得済・以後は再取得不要）** / 型E 合成=`merge-buzz-map-specs.ts`。co-agent: X 配信=x-strategist、IG 配信=instagram-strategist、ジオデータ (KSJ 点/線)=gis-curator |
 | `/operate-geo-content` | Geo地域分析X画像を`GeoX-InsightCard`で生成し、画像・観測値SHAとレイヤー契約を監査。ranking-card/buzz-mapとの混在禁止 |
-| `/preview-remotion` | プレビューデータを Remotion Studio に設定。`--type` で対象を選択（ranking / bar-chart-race / comparison / correlation / area-profile / blog）。**プレビュー専用（レンダしない）** |
+| `/preview-remotion` | プレビューデータを Remotion Studio に設定。`--type` で対象を選択（ranking / bar-chart-race / comparison / correlation / area-profile）。**プレビュー専用（レンダしない）** |
 
 ## 前提条件
 
 - Chrome がインストールされていること（Remotion の Puppeteer 依存）
   - **リモート実行環境の注意**: 新 chromium (`/opt/pw-browsers/chromium-1194/chrome-linux/chrome`) は旧 headless モードを廃止し起動失敗する。`--browser-executable=/opt/pw-browsers/chromium_headless_shell-1194/chrome-linux/headless_shell` を渡す（"Old Headless mode has been removed" が出たらこれ）
 - `apps/remotion/` の Remotion プロジェクトがビルド可能であること
-- props JSON（sns-producer が生成）が `.local/r2/sns/` に存在すること
+- 配信用のみ、各スキルが用意した props JSONが `.local/r2/sns/` に存在すること
 
 ## 担当外
 
-- キャプション・テキスト生成（sns-producer）
-- ブラウザ自動投稿（browser-publisher）
+- キャプションと配信（x-strategist / instagram-strategist）
+- 公開結果の記録と計測（sns-metrics-sync）
 - データ取得・ランキング登録（estat-researcher / data-ingester）
 
 ## 出力先
 
 - `.local/r2/sns/ranking/<rankingKey>/{instagram/,x/}` — レンダリング済みメディア
 - `.local/r2/sns/geo/<contentKey>/x/stills/<contentKey>.png` — Geo専用静止画。隣接`source.json`に出典・レイヤー・演算・SHAを記録
-- buzz-map: `.local/r2/sns/buzz-map/<id>/instagram/{stills/slide-1-cover-1080x1350.png,caption.txt}`（IG は R2 公開 URL 前提。`BuzzMap-Still-45`=4:5 静止画 / `BuzzMap-Reel-916`=9:16 リール）→ `diff-push-r2 --prefix sns/buzz-map` → posts.json draft 登録。X は従来どおり `x/stills/`
+- buzz-map は `/buzz-map` の静止画のみ。媒体別担当へ生成物を渡す。
+- 内部比較は `.local/video-review/` のみ。素材の公開・台帳への投稿登録はしない。
 
 ## OGP・画像生成の役割分担
 

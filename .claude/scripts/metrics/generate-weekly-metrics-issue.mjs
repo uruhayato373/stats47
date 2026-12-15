@@ -26,7 +26,6 @@ import { aspRevenueLines, productRevenueLine } from '../../../packages/ops/src/m
 import { readDailyDocs } from '../../../packages/ops/src/metrics/write-revenue-rollup.mjs';
 import { adsenseRevenueLine } from '../../../packages/ops/src/metrics/adsense-revenue.mjs';
 import { formatCycleHealth, readCycleHealth } from '../../../packages/ops/src/metrics/lib/cycle-health.mjs';
-import { createRequire } from 'node:module';
 import { datasetDir, datasetPath } from '../../../config/datasets.mjs';
 
 function parseArgs() {
@@ -431,12 +430,7 @@ function main() {
   lines.push(cycleSection(week));
   lines.push("## 🩺 サイクルの健全性（止まっている段）");
   lines.push("");
-  // packages は .claude の部品もパスも持たないので、backlog:waits と同じ buildFlow と docs-governance.json のパスはここで渡す
-  const { buildFlow } = createRequire(import.meta.url)('../backlog-loop/backlog-waits-core.cjs');
-  lines.push(formatCycleHealth(readCycleHealth(PROJECT_ROOT, new Date().toISOString().slice(0, 10), {
-    buildFlow,
-    docsGovernancePath: '.claude/config/docs-governance.json',
-  })));
+  lines.push(formatCycleHealth(readCycleHealth(PROJECT_ROOT, new Date().toISOString().slice(0, 10))));
   lines.push("## 🚨 今週の自動起票 Issue（閾値違反）");
   lines.push("");
   lines.push(alertsSection(week));

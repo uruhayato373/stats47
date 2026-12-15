@@ -4,13 +4,13 @@ import { test } from "node:test";
 
 import {
   BATCH_SIZE,
-  insertCards,
   planCoverageCards,
   staleBatchFiles,
 } from "../lib/coverage-backlog.mjs";
 
 const require = createRequire(import.meta.url);
 const { parseBacklog, ID_PATTERN, EXECUTORS, KINDS } = require("../../management/backlog-lib.cjs");
+const { insertCards } = require("../../management/backlog-intake.cjs");
 
 const REFS = { queueCli: "node scripts/queue.mjs", runbook: "docs/runbook.md" };
 

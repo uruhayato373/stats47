@@ -23,7 +23,7 @@ Claude Code と Playwright で継続運用するための実装仕様である�
 | 対象                   | 正典                                                                             |
 | ---------------------- | -------------------------------------------------------------------------------- |
 | アフィリエイト運用規約 | `.claude/rules/affiliate-ads-standards.md`                                       |
-| A8 ブラウザ操作        | `.claude/agents/asp-scout.md` + `.claude/skills/ads/scout-asp/`                  |
+| A8 ブラウザ操作        | `.claude/agents/affiliate-operator.md` + `.claude/skills/ads/scout-asp/`                  |
 | 3 ASP 横断操作         | `.claude/agents/affiliate-operator.md` + `.claude/skills/ads/affiliate-operate/` |
 | 配信 SSOT・配置        | `.claude/agents/affiliate-manager.md` + 台帳 `affiliate.ads` |
 | A8 状態機械            | `data/affiliate/a8-catalog.json`                                              |
@@ -107,7 +107,7 @@ Claude Code と Playwright で継続運用するための実装仕様である�
 
 ### 3.3 単一 writer
 
-- ASP UI と catalog の writer は `affiliate-operator` / `asp-scout` の担当範囲に留める。
+- ASP UI と catalog の writer は `affiliate-operator` の担当範囲に留める。
 - 広告の台帳 `affiliate.ads` の writer は `affiliate-manager` だけにする。
 - 同一 working tree で複数 writer agent を動かさない。
 - 分散 lock 用の DB を新設しない。`--commit` を実行する端末を 1 台に固定し、他端末は read-only とする。
@@ -164,7 +164,7 @@ Playwright は UI の取得・一意な要素の read-back・許可された 1 �
 既存 agent を維持し、コード層を次のように分ける。
 
 ```text
-affiliate-operator / asp-scout
+affiliate-operator
   ├─ policy: eligibility / authorization / budget
   ├─ planner: dry-run plan + SHA-256
   ├─ executor: Playwright adapter
@@ -654,7 +654,7 @@ Phase 0 で再確認し、既存機能と重複する場合は新規ファイル
 | ファイル                                                          | 変更                                                               |
 | ----------------------------------------------------------------- | ------------------------------------------------------------------ |
 | `.claude/rules/affiliate-ads-standards.md`                        | 「全自動」と現行 safe mode の矛盾解消、状態・eligibility・cron責務 |
-| `.claude/agents/asp-scout.md`                                     | 全件自動申請の記述を削除し、mode と承認境界を明示                  |
+| `.claude/agents/affiliate-operator.md`                                     | 全件自動申請の記述を削除し、mode と承認境界を明示                  |
 | `.claude/agents/affiliate-operator.md`                            | plan/journal/reconcile/harvest の責務追加                          |
 | `.claude/agents/affiliate-manager.md`                             | eligibility を通過した draft だけ SSOT 化                          |
 | `.claude/skills/ads/scout-asp/SKILL.md`                           | A8 pagination、safe cron、unknown 状態                             |

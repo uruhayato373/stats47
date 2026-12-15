@@ -722,3 +722,27 @@ test("DG093: 起票 30 日超で誰も持っていないカードを集計 1 行
   const next = pick(inspectRepository({ root, config, now: "2026-07-02" }), "DG093");
   assert.match(next[0].message, / 2 件 \(古い順: STALE-B-01 \(2026-05-01\) \/ STALE-A-01/, "31 日目から数える");
 });
+
+test("DG094: 統合・見送りで閉じた ID が理由なしに戻っていれば error、再発の行があれば通す", (t) => {
+  const { root, config } = fixture(t);
+  const ledgerFile = ".claude/state/backlog-loop/ledger.json";
+  const withLedger = { ...config, todo: { ...config.todo, ledgerFile } };
+  const inspect = () => pick(inspectRepository({ root, config: withLedger, now: "2026-07-30" }), "DG094");
+  const card = (body) => `### [BACK-01] 戻ったカード\nタグ: [収益化] [種類:改善] [実行:対話]\n\n${body}`;
+  backlogWith(root, card("本文"));
+  assert.deepEqual(inspect(), [], "実行台帳が無いリポジトリでは検査しない");
+  write(root, ledgerFile, JSON.stringify({ items: { "BACK-01": { status: "merged", resolution: { at: "2026-07-01", into: "PARENT-01", reason: "x" } } } }));
+  assert.match(inspect()[0].message, /BACK-01はPARENT-01 へ統合済み/);
+  assert.equal(inspect()[0].level, "error");
+  backlogWith(root, card("- **再発** 2026-07-29 に再検出"));
+  assert.deepEqual(inspect(), []);
+});
+
+test("DG095: [進行中] は上限の 3 枚まで黙って通し、4 枚目で知らせる", (t) => {
+  const { root, config } = fixture(t);
+  const cards = (n) => Array.from({ length: n }, (_, i) => `### [WIP-0${i}] x\nタグ: [収益化] [種類:改善] [実行:対話] [進行中]\n`).join("\n");
+  backlogWith(root, cards(3));
+  assert.deepEqual(pick(inspectRepository({ root, config, now: "2026-07-30" }), "DG095"), []);
+  backlogWith(root, cards(4));
+  assert.match(pick(inspectRepository({ root, config, now: "2026-07-30" }), "DG095")[0].message, /4 枚で上限 3 枚/);
+});

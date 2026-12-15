@@ -33,7 +33,7 @@ primary_agent: note-manager
    2. `--commit` を付けて反映する。
    3. `node .claude/scripts/note/audit-note-published.mjs --key <key>` で、その違反コードが消えたことを確かめる。
 5. 終わったら `npm run note:published:audit -- --check` で全件を測り直す。「上限を下げられる」と出たコードは `.claude/config/note-published-baseline.json` を実測値まで下げる (縮小専用。上げない)。
-6. `.claude/todo/backlog.md` の `NOTE-PUBLISHED-AUDIT-01` に、直した本数と残りの本数を 1 行で追記する。
+6. `npm run backlog -- observe --id NOTE-PUBLISHED-AUDIT-01 --note "<直した本数と残りの本数>"` で記録する。
 
 ## 止める条件
 
@@ -52,3 +52,5 @@ primary_agent: note-manager
 - 採点の判定と減点: `packages/ops/src/note/lib/published-audit.mjs`
 - 本文画像の型と差し替えの契約: `.claude/rules/note-image-assets.md`「ランキング記事の本文画像 3 枚」
 - 進捗のカード: `NOTE-PUBLISHED-AUDIT-01`・`NOTE-FIGURE-ROLLOUT-01`
+
+復元記事の図は `node .claude/scripts/note/plan-recovered-figures.mjs --keys <key> --out <一時ディレクトリ>` で差し替え案を確認する。この段階では公開しない。

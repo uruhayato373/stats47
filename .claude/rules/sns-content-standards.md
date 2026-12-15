@@ -13,15 +13,15 @@ SNS 投稿を企画・生成・投稿・計測する agent / skill / 人間は�
 統計画像内の文言は4媒体共通の[最小テキスト規約](chart-image-copy.md)に従う。
 投稿画像の発行元表現は [`デザインシステム`](../../docs/01_技術設計/04_デザインシステム.md) の「地域のデータアトラス」を共有し、画像種別の寸法・生成・配信は `.claude/rules/ogp-image-standards.md` を参照する。投稿本文・データ・画像形式の個別契約は本規約を正典とする。
 
-> **方式**: `chart-component-standards.md` / `blog-quality-standards.md` と同じ「rules に規約カタログ 1 ファイル、
-> skill/agent は参照のみ」パターン。人間向けの戦略背景・KPI 判定は `docs/10_SNS戦略/` にあり、
-> **食い違う場合は本ファイル (実行規約) が優先**。docs 側は読み物、rules 側が正典。
+> [事業戦略 §6](../../docs/00_プロジェクト管理/02_事業戦略.md) が投資判断、[SNSコンテンツ設計](../../docs/10_SNS戦略/01_SNSコンテンツ設計.md) が選定・品質・効果判定を持つ。
+> 公開可否・頻度上限・承認経路は本規約を優先する。見本の比較や週次計画を再開の承認と解釈しない。
 
 ---
 
 ## 0. チャネル別の位置づけ (2026-12-09 更新)
 
 > **2026-12-09 オーナー判断: X・Instagram・Threads の投稿を止め、SNS の戦略を練り直すまで再開しない。**
+> 内部比較に限り、公開済みの統計を使った見本をローカルで確認できる。見本は配信に転用しない。
 > 新しい投稿・下書き・予約を作らない。再開は練り直した戦略をオーナーが決めてから行い、下表の目標と頻度は再開の時点で決め直す
 > (下表と §1 以降は停止前の規約の記録)。投稿記録の台帳・トークンの延長・メトリクスの週次取得・R2 の動画掃除は動かしたままにし、
 > 投稿したかの確認 (`sns-verify-threads-posted.yml`) と週次レポート (`sns-weekly-report.yml`) は `gh workflow disable` で止めた (再開は `gh workflow enable`)。
@@ -37,10 +37,8 @@ SNS 投稿を企画・生成・投稿・計測する agent / skill / 人間は�
 
 ### 差別化軸
 
-競合 @riskmap.jp (治安/心霊系で 1 本 1-2 万いいね) の**感情煽り路線には入らない**。stats47 は
-**信頼性 × 網羅性 × Web 送客**を軸に、「数字対比・意外性」で感情トリガーを踏む
-(memory `feedback_sns_growth_emotion_themes` / `project_sns_10k_roadmap`)。テーマは数字の格差の大きさではなく、
-**財布・地元愛/自虐・子育て不安・格差への怒り・意外性**という人間の欲望/コンプレックスから逆算する。
+地元を調べたい、家計の違いを知りたいという問いを起点にする。比較可能な数字と地図で意外性を示し、投稿の中で答えを出す。
+サイトでは地域や期間を選び直せるようにする。地域への偏見、不安の煽り、相関を因果に読み替える表現は避ける。
 
 ---
 
@@ -204,6 +202,8 @@ X 投稿の「型」は台帳 `sns.x-catalog` (`data/sns/x-catalog.json`) の `t
 作る動画は**ランキングのリール** (`RankingInstagram-Reel`) と**バーチャートレース** (`BarChartRace-InstagramReel`) だけにする。
 X にバーチャートレースを出すときは同じ縦型の構成を使い、最後の画面だけ X 向けの文言にする (`render-bar-chart-race.ts --platform x`。`variant: "x"`)。
 実績 (`data/sns/metric-snapshots/` の投稿ごとの最新値): バーチャートレース 2 本の再生数の中央値 1,440。YouTube は 2026-12-03 に撤退し、YouTube 用の構成 (`RankingYouTube-Short`・`BarChartRace-YouTubeShort`) は削除した。
+内部比較（`/render-sns-stills`）は配信用の構成に登録せず、`.local/video-review/` で完結する。型の採用だけで配信可能にはならない。
+
 予想クイズのリール、バズ地図の動画、人の移動と駅の動画は撤去した。予想クイズのカルーセル (§2-3b) とバズ地図の静止画は残す。動画を増やすときは、実績を示してから決める。
 人の移動の動画の投稿 workflow (`migration-flow-{weekly,monthly,annual}.yml`) も 2026-11-14 のオーナー決定「一旦やめる」で削除した。再開するときは git の履歴 (削除したコミットの 1 つ前) から戻す。
 
@@ -347,6 +347,8 @@ Instagramは同じ入力から表紙・データ本体・出典/案内の3枚を
 ---
 
 ## 3. 投稿台帳 (posts.json への記録は必須)
+
+内部比較の企画・入力版と各媒体の投稿IDの関係は [表現比較台帳](../../data/sns/experiments.json) に置く。停止中に比較用の投稿行や仮IDを作らない。
 
 全チャネルの投稿は `data/sns/posts.json` に記録する。**これが投稿履歴の SSOT** (完全DBレス。
 永続 D1 は使わない)。
@@ -543,7 +545,7 @@ note・Kindle の制作・公開状態と台帳の整合の監査は `/channel/s
 - **X 勝ちパターン**: `.claude/scripts/sns/analyze-x-winning-patterns.mjs` → `data/sns/x-winning-patterns.json`
 - **X 画像最短経路**: `.claude/scripts/sns/quick-still.ts` / SVG→PNG `packages/ops/src/media/svg-to-png.cjs`
 - **バズ地図カード (日本地図×統計)**: 規約 `.claude/rules/buzz-map-standards.md` / スキル `.claude/skills/sns/buzz-map/SKILL.md` / Remotion feature `apps/remotion/src/features/buzz-map/` (owner: sns-renderer、co: X配信=x-strategist / IG配信=instagram-strategist / 地理データ=gis-curator)
-- メトリクス時系列: `.claude/skills/analytics/sns-metrics-improvement/`
+- メトリクス時系列: `data/sns/metric-snapshots/`
 - agent 責務: `.claude/agents/README.md` (Tier 4 SNS) / X オーナー `.claude/agents/x-strategist.md`
 - 収益化での SNS 位置づけ: `docs/00_プロジェクト管理/02_事業戦略.md` §6
 - 競合 memory: `project_competitor_riskmap_jp` / `feedback_sns_competitor_search` / `project_competitor_indicator_benchmark`

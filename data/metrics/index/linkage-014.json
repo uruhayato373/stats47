@@ -6445,10 +6445,7 @@
         "configHash": "0fe158f2bb4d8079"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:kidney-failure-death-rate",

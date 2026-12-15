@@ -1,0 +1,98 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { experimentResults } from '../experiments.mjs';
+
+const trial = {
+  ideaId: 'map',
+  inputHash: 'v1',
+  variants: [
+    { format: 'still', postIds: [1] },
+    { format: 'video', postIds: [2] },
+  ],
+};
+const posts = [1, 2].map((id) => ({
+  id,
+  platform: 'instagram',
+  posted_at: '2026-11-01T00:00:00Z',
+  status: 'posted',
+}));
+const row = (id, hour, views) => ({
+  sns_post_id: id,
+  platform: 'instagram',
+  views,
+  fetched_at: '2026-11-02T' + hour + ':00:00Z',
+});
+test('同一媒体と経過日の最新累積だけを使い、ゼロと未測定を分ける', () => {
+  const res = experimentResults([trial], posts, [
+    row(1, '08', 55),
+    row(1, '07', 25),
+    row(2, '09', 0),
+    row(null, '10', 200),
+    { ...row(2, '10', 22), platform: 'x' },
+  ]);
+  assert.deepEqual(
+    res.map((r) => [r.age, r.paired, r.views, r.saves]),
+    [
+      [1, true, 55, null],
+      [1, true, 0, null],
+    ]
+  );
+});
+test('未公開・削除・公開前の観測・経過日不一致・欠測を比較しない', () => {
+  for (const patch of [
+    { status: 'scheduled' },
+    { deleted_at: '2026-11-02' },
+    { posted_at: '2026-11-03' },
+    { posted_at: '2026-10-20' },
+    { platform: 'x' },
+  ]) {
+    const res = experimentResults(
+      [trial],
+      [posts[0], { ...posts[1], ...patch }],
+      [row(1, '09', 4), row(2, '09', 4)]
+    );
+    assert.ok(res.every((r) => !r.paired));
+  }
+  assert.ok(
+    experimentResults([trial], posts, [
+      row(1, '09', 4),
+      row(2, '09', ''),
+    ]).every((r) => !r.paired)
+  );
+});
+test('同じ投稿の複数版への登録と存在しない投稿を拒否する', () => {
+  assert.throws(() => experimentResults([trial, trial], posts, []), /重複/);
+  assert.throws(
+    () => experimentResults([trial, { ...trial, inputHash: 'v2' }], posts, []),
+    /二重割当/
+  );
+  assert.throws(() => experimentResults([trial], [], []), /台帳にありません/);
+});
+
+test('同形式の別案を識別し、重複IDのある企画を拒否', () => {
+  const variants = ['shape', 'tiles'].map((id, i) => ({
+    id,
+    format: 'video',
+    postIds: [i + 1],
+  }));
+  const res = experimentResults([{ ...trial, variants }], posts, [
+    row(1, '08', 10),
+    row(2, '08', 20),
+  ]);
+  assert.deepEqual(
+    res.map((r) => [r.design, r.paired]),
+    [
+      ['shape', true],
+      ['tiles', true],
+    ]
+  );
+  assert.throws(
+    () =>
+      experimentResults(
+        [{ ...trial, variants: [variants[0], variants[0]] }],
+        posts,
+        []
+      ),
+    /見本IDの重複/
+  );
+});

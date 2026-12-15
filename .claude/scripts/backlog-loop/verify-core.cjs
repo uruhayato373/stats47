@@ -150,6 +150,18 @@ function verifyRemovals({ files, ledger, queuedIds = null }) {
 }
 
 /**
+ * 処理対象のうち、この run で結果が 1 度も記録されなかった ID を返す。
+ * 記録が無い run を成功にすると、何も進まないまま毎週同じ先頭 2 件を選び続ける (2026-12-13 に実例)。
+ *
+ * @param {{before: object, after: object, queuedIds: string[]}} params before/after は normalizeLedger 済み
+ * @returns {string[]}
+ */
+function unrecordedIds({ before, after, queuedIds }) {
+  const last = (ledger, id) => ledger.items?.[id]?.attempts?.at(-1)?.at ?? null;
+  return queuedIds.filter((id) => last(after, id) === null || last(after, id) === last(before, id));
+}
+
+/**
  * git status --porcelain の行から、触ってよいパスだけかを検査する。
  *
  * @param {string[]} paths 変更されたパス (リポジトリルート相対)
@@ -173,6 +185,7 @@ module.exports = {
   ALLOWED_PATH_PATTERNS,
   FORBIDDEN_PATH_PATTERNS,
   diffEntryIds,
+  unrecordedIds,
   verifyRemovals,
   verifyChangedPaths,
 };

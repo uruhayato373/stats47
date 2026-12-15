@@ -212,8 +212,10 @@
     "waitPlacement": {
       "severity": "error"
     },
-    "untriagedMaxAgeDays": 30,
-    "backlogTargetCards": 200,
+    "ledgerFile": ".claude/state/backlog-loop/ledger.json",
+    "intake": {
+      "maxOpen": { "UI-FIX": 3, "CRITIC-PATTERN": 2, "GSC-COV": 4 }
+    },
     "idPattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)+$",
     "allowedImprovementStatuses": [
       "pending",

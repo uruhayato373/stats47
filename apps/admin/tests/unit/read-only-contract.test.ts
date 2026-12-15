@@ -22,13 +22,13 @@ function filesUnder(dir: string): string[] {
 const CHILD_PROCESS_EXCEPTIONS: Record<string, RegExp> = {};
 
 describe("admin read-only contract", () => {
-  it("API routeは下書き本文とカバー制作確認のPATCH以外はGETだけを公開する", () => {
+  it("API routeは列挙した編集・審査用エンドポイント以外はGETだけを公開する", () => {
     const violations = filesUnder(path.join(adminRoot, "app/api"))
       .filter((file) => file.endsWith("route.ts"))
       .flatMap((file) => {
         const source = fs.readFileSync(file, "utf8");
         const rel = path.relative(adminRoot, file).replaceAll("\\", "/");
-        if (["app/api/posts/[id]/caption/route.ts", "app/api/note-covers/[key]/production/route.ts","app/api/content-quality/route.ts","app/api/media-library/[id]/route.ts","app/api/media-templates/[id]/route.ts"].includes(rel)) {
+        if (["app/api/posts/[id]/caption/route.ts", "app/api/note-covers/[key]/production/route.ts","app/api/content-quality/route.ts","app/api/media-library/[id]/route.ts","app/api/media-templates/[id]/route.ts","app/api/sns-experiments/route.ts"].includes(rel)) {
           expect(source).toMatch(/export async function PATCH/);
           expect(source).not.toMatch(/export\s+(?:async\s+)?function\s+(POST|PUT|DELETE)/);
           return [];

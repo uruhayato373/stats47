@@ -447,7 +447,7 @@ background + Ready polling。Windows では `next build` が完走せず `type-c
 ### agent の責務分担
 
 `devops-runner` が全体検査・リリース検証の所有者 (`/run-tests` フル・`/deploy`)。
-`code-reviewer` / `ui-reviewer` / `ui-consistency-reviewer` / `performance-auditor` は原則
+`code-reviewer` / `ui-reviewer` / `performance-auditor` は原則
 read-only で、必要な検査を「提案」するに留め、無条件に全検査を自ら実行しない (現状の
 Output Contract・担当外欄で既に明記済み)。実装 agent は自分が変更した箇所に対応する最小限の
 検査までを担当する。同じ検査を別 agent へ再委譲しない。ブラウザ監査・全URL監査は

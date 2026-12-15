@@ -7,6 +7,7 @@
  * 検査:
  *   1. バックログから消えた ID に gate.pass=true の裏付けがあるか (無ければ fail)
  *   2. 変更パスが許可リスト内か (improvements / memory / learned / .env は禁止)
+ *   3. 処理対象の結果が記録されたか (1 件も無ければ fail。一部だけなら、済んだ分を捨てないよう警告に留める)
  *
  * `--base` は run 開始時点の ref (CI では処理前の HEAD)。そこからの差分で before を得る。
  * 判定は git diff の行ではなく **パーサで得た ID 集合の差**で行う (書式変更を削除と誤認しない)。
@@ -21,7 +22,7 @@ import { createRequire } from 'node:module';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const require = createRequire(import.meta.url);
-const { verifyRemovals, verifyChangedPaths } = require('./verify-core.cjs');
+const { unrecordedIds, verifyRemovals, verifyChangedPaths } = require('./verify-core.cjs');
 const { emptyLedger, normalizeLedger } = require('./ledger-core.cjs');
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -103,6 +104,15 @@ export function main() {
     failed = true;
     console.error('❌ 削除の裏付けが取れない:');
     for (const f of removal.findings) console.error(`   [${f.kind}] ${f.detail}`);
+  }
+
+  const ledgerBefore = fileAt(base, path.relative(ROOT, LEDGER_PATH));
+  const unrecorded = queuedIds
+    ? unrecordedIds({ before: ledgerBefore ? normalizeLedger(JSON.parse(ledgerBefore)).ledger : emptyLedger(), after: ledger, queuedIds })
+    : [];
+  if (unrecorded.length > 0) {
+    if (unrecorded.length === queuedIds.length) failed = true;
+    console.error(`${failed ? '❌' : '::warning::'} 結果が記録されていない: ${unrecorded.join(', ')}`);
   }
 
   if (failed) {

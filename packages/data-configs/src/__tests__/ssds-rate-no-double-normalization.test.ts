@@ -52,3 +52,30 @@ describe("SSDS の率は人口・面積の換算を重ねない", () => {
     expect(METRICS_REGISTRY["foreign-resident-count"].calculation?.normalizationOptions?.length).toBeGreaterThan(0);
   });
 });
+
+/**
+ * SSDS 以外も含め、指標の定義そのものが「割り終えた値」と言っているもの (分母の型 `denominator` を宣言している、
+ * または単位が「人口10万対」のように分母を名乗る)。傷病別の受療率 25 指標が単位「人（人口10万対）」のまま
+ * 「面積100km²当たり」を本番に出していた (2026-12-15)。
+ */
+const UNIT_WITH_DENOMINATOR = /[千万]対/;
+
+function declaredRatesWithNormalization(): string[] {
+  return Object.entries(METRICS_REGISTRY)
+    .filter(([, config]) => (config.denominator !== undefined && config.denominator !== "none") || UNIT_WITH_DENOMINATOR.test(config.unit))
+    .filter(([, config]) => (config.calculation?.normalizationOptions ?? []).some(isAuthoredRatioOption))
+    .map(([key]) => key)
+    .sort();
+}
+
+describe("分母を宣言した指標は人口・面積の換算を重ねない", () => {
+  it("人口・面積で割る選択肢を持つ指標が無い", () => {
+    expect(declaredRatesWithNormalization()).toEqual([]);
+  });
+
+  it("受療率 (患者調査) は換算の選択肢を持たない", () => {
+    const rates = Object.entries(METRICS_REGISTRY).filter(([key]) => /^treatment-rate-|^(?:in|out)patient-rate-per-100k$/.test(key));
+    expect(rates.length).toBeGreaterThanOrEqual(28);
+    expect(rates.filter(([, config]) => config.calculation?.normalizationOptions).map(([key]) => key)).toEqual([]);
+  });
+});

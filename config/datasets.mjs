@@ -752,6 +752,14 @@ export const DATASETS = [
   d("kindle.quality", "data/products/kindle-quality.json", "state", "channel", "data", "既刊 Kindle の中身の機械の検査 (章ごとの図・全県表・リンクと印。KINDLE-QUALITY-LOOP-01)"),
   d("products.status", "data/products/{name}-status.json", "state", "product", "data", "商品・書籍・note の生成と販売準備の状態"),
   d("kindle.verification", "data/products/kindle-{name}-verification.json", "evidence", "channel", "data", "Kindle 版ごとの検証記録"),
+  d("sns.experiments", "data/sns/experiments.json", "ledger", "channel", "data", "SNSの表現比較 (企画・入力版・型の選択と投稿IDだけを記録。配信状態・実績は転記しない)", {
+    schema: "config/schema/sns.experiments.schema.json",
+    refs: [
+      { field: "trials[].metricKeys[]", to: "registry:metrics" },
+      { field: "trials[].ideaId", where: { series: ["map"] }, to: "sns.buzz-map-curated-ideas", key: "ideas[].ideaId" },
+      { field: "trials[].variants[].postIds[]", to: "sns.posts", key: "posts[].id" },
+    ],
+  }),
   d("sns.posts", "data/sns/posts.json", "ledger", "channel", "data", "SNS 投稿台帳 (投稿履歴の正本)", {
     schema: "data/sns/posts.schema.json",
     refs: [

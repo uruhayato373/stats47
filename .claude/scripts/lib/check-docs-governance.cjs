@@ -20,6 +20,8 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const backlogLib = require("../../../packages/ops/src/management/backlog-lib.cjs");
+const { reappearedIds } = require("../../../packages/ops/src/management/backlog-intake.cjs");
+const { DEFAULT_UNTRIAGED_MAX_AGE_DAYS, LIMITS, daysBetween, isIsoDate, isUntriagedStale } = require("../../../packages/ops/src/management/backlog-kpi.cjs");
 const strategyLanes = require("../../../packages/ops/src/management/strategy-lanes.cjs");
 
 const DEFAULT_ROOT =
@@ -132,19 +134,6 @@ function dateAtJst(now = new Date()) {
   }).formatToParts(now);
   const values = Object.fromEntries(parts.map((part) => [part.type, part.value]));
   return `${values.year}-${values.month}-${values.day}`;
-}
-
-function daysBetween(from, to) {
-  const start = Date.parse(`${from}T00:00:00Z`);
-  const end = Date.parse(`${to}T00:00:00Z`);
-  if (!Number.isFinite(start) || !Number.isFinite(end)) return NaN;
-  return Math.floor((end - start) / 86_400_000);
-}
-
-function isIsoDate(value) {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
-  const parsed = new Date(`${value}T00:00:00Z`);
-  return Number.isFinite(parsed.getTime()) && parsed.toISOString().slice(0, 10) === value;
 }
 
 function isoWeek(dateText) {
@@ -477,28 +466,12 @@ function checkPlacement(root, config, add) {
   }
 }
 
-/** DG093 の既定: 起票からこの日数を超えて誰も持っていないカードを集計で知らせる (config.todo.untriagedMaxAgeDays で上書き) */
-const DEFAULT_UNTRIAGED_MAX_AGE_DAYS = 30;
-/** 外の人・別の環境が持っている executor (待ちが明示されている) */
-const EXTERNAL_EXECUTORS = new Set(["ユーザー", "windows", "別環境"]);
-
 /** config の重さ (warning / warn / error) を finding の level へ。語彙外は null */
 function severityLevel(value, fallback) {
   if (value === undefined || value === null) return fallback;
   if (value === "error") return "error";
   if (value === "warning" || value === "warn") return "warning";
   return null;
-}
-
-/**
- * 誰も持っていない古いカードか (DG093)。外部作業 ([実行:ユーザー|windows|別環境])・[進行中]・[待ち:]・
- * 自動処理 ([実行:sweep|機械]) のどれかがあれば持ち主がいる。🟣 (判断待ちの tier) と起票日の無いカードは数えない。
- */
-function isUntriagedStale(card, now, maxAgeDays) {
-  if (card.tier === "hold" || card.wip || card.waits.length > 0) return false;
-  if (card.executor && (EXTERNAL_EXECUTORS.has(card.executor) || backlogLib.SELF_EXECUTABLE.has(card.executor))) return false;
-  if (!isIsoDate(card.filed ?? "")) return false;
-  return daysBetween(card.filed, now) > maxAgeDays;
 }
 
 /** カードのタグ語彙 (DG056 未知キー / DG057 語彙外の値)。backlog と年間計画で共通 */
@@ -863,6 +836,7 @@ function inspectRepository({
 
     let untagged = 0;
     const untriagedStale = [];
+    const inProgress = [];
     let noExecutor = 0;
     let noKind = 0;
     let noId = 0;
@@ -903,6 +877,7 @@ function inspectRepository({
           );
         }
       }
+      if (card.wip) inProgress.push(card.id ?? label);
       if (isUntriagedStale(card, now, untriagedMaxAgeDays)) untriagedStale.push(card);
       if (!card.hasTagLine) untagged += 1;
       else if (!card.executor) noExecutor += 1;
@@ -930,7 +905,16 @@ function inspectRepository({
         "warning",
         "DG093",
         todoFile,
-        `起票から ${untriagedMaxAgeDays} 日を超え、担当の外部作業・[進行中]・[待ち:]・自動処理のどれも無いカード ${untriagedStale.length} 件 (古い順: ${oldest.join(" / ")})。着手するか、待ちの理由を付けるか、消す`,
+        `起票から ${untriagedMaxAgeDays} 日を超え、[進行中]・[待ち:]・外部作業・自動処理のどれも無い 🔴🟡 のカード ${untriagedStale.length} 件 (古い順: ${oldest.join(" / ")})。担当工程を決めても着手には数えない。backlog:waits -- board --aged で着手・待ち・統合の候補を確認`,
+      );
+    }
+
+    if (inProgress.length > LIMITS.wip) {
+      add(
+        "warning",
+        "DG095",
+        todoFile,
+        `[進行中] が ${inProgress.length} 枚で上限 ${LIMITS.wip} 枚を超えている (${inProgress.join(" / ")})。いま手を動かしていないものは印を外し、先に終えられるものから終える`,
       );
     }
 
@@ -973,6 +957,24 @@ function inspectRepository({
   // 年間計画 (annual.md)。月見出しの下に backlog と同じカード構文を置く。ファイルが無い間は検査しない
   if (annualFile && fs.existsSync(path.join(root, annualFile))) {
     checkAnnualPlan({ root, config, annualFile, frontmatter: frontmatters.get(annualFile), todoDefinitions, add });
+  }
+
+  // 統合・見送りで閉じた ID が、理由を書かずに戻っていないか。古い枝のマージ・手編集・書き込みの途中の中断で起きる
+  const ledgerFile = config.todo.ledgerFile;
+  if (ledgerFile && fs.existsSync(path.join(root, ledgerFile))) {
+    const openCards = [
+      ...config.todo.files.slice(1).map((file) => [file, backlogLib.parseBacklog]),
+      ...(annualFile ? [[annualFile, backlogLib.parseAnnual]] : []),
+    ].flatMap(([file, parse]) => (fs.existsSync(path.join(root, file)) ? parse(readText(path.join(root, file))).map((c) => ({ ...c, file })) : []));
+    const { items } = JSON.parse(readText(path.join(root, ledgerFile)));
+    for (const back of reappearedIds(openCards, items)) {
+      add(
+        "error",
+        "DG094",
+        openCards.find((c) => c.id === back.id).file,
+        `${back.id}は${back.state === "merged" ? `${back.into} へ統合済み` : `見送り済み (再検討: ${back.reopenWhen})`}なのに開いている (L${back.line})。npm run backlog -- ${back.state === "merged" ? "merge" : "drop"} をもう一度実行して消すか、再発なら本文に「- **再発** 日付と理由」を書く`,
+      );
+    }
   }
 
   // 月次・週次は TODO のコピー先ではなく、既存 ID を選ぶ計画ビュー。

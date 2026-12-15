@@ -244,3 +244,5 @@ R2 PUT: app/ranking/<ranking_key>/ai-content.json (last-modified YYYY-MM-DDTHH:M
 - [ ] `.claude/todo/improvements.md` に `[AICONTENT-NNN]` section が append 済 (status: pending, due 4 週後)
 - [ ] commit メッセージで `<ranking_key>` を明示
 - [ ] 改善ログ section に `verification_command` が埋まっており、4 週後に再実行で effect 判定可能
+
+公表値と単純平均を区別するときは `node .claude/scripts/ai-content/audit-national-average-wording.mjs` で置換候補と再生成分を分ける。

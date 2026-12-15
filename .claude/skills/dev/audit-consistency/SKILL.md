@@ -16,6 +16,8 @@ doc/memory に偽の主張を書いた」ドリフトが起きた教訓に基づ
 > このスキルは Stop hook (`.claude/hooks/check-consistency-on-stop.js`) からの差し戻しで起動することを想定する。
 > 関連: `.claude/scripts/lib/check-agent-skill-consistency.cjs` / `.claude/todo/improvements.md`
 
+担当の変更は `node .claude/scripts/lib/check-agent-skill-consistency.cjs --owners` で全ての主担当・協力担当と対象外の境界を照合する。主担当なしの独立審査役も確認する。
+
 ## 実行手順
 
 ### Step 1 — 機械チェック (床)
@@ -23,7 +25,7 @@ doc/memory に偽の主張を書いた」ドリフトが起きた教訓に基づ
 node .claude/scripts/lib/check-agent-skill-consistency.cjs
 ```
 検出:
-- **[E1]** SKILL.md の `primary_agent`/`co_agents` が指す `.claude/agents/<name>.md` が無い
+- **[E1]** 同名手順・主担当の複数指定・兼務、または SKILL.md の `primary_agent`/`co_agents` が指す `.claude/agents/<name>.md` が無い
 - **[E2]** SKILL.md が参照する `.claude/scripts|hooks/...` が存在しない
 - **[E3]** `settings.json` の hook command が指すファイルが存在しない
 - **[E4]** custom agent の `name` / `description` / `model` が無い、modelが未許可、またはdescriptionが300文字超

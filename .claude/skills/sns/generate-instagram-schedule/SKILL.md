@@ -6,6 +6,8 @@ disable-model-invocation: true
 primary_agent: instagram-strategist
 ---
 
+実行前に [配信の停止・再開条件と個別承認（§0・§3）](../../../rules/sns-content-standards.md) を確認する。
+
 Instagram 投稿スケジュール JSON を自動生成する。
 
 ## 重複防止の仕組み

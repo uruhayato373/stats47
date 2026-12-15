@@ -162,7 +162,8 @@ W50 は 12-13 まで続く。12-12 時点の記録から拾った (正式な判�
 ### Should（できればやる、3件）
 
 - [ ] **AI 解説の一括生成の結果を数え、送り箱の push の承認依頼を 1 枚にまとめる** [S] — `AI-CONTENT-MISSING-01`（🔴 2 番目・データ領域・不具合）。12-07 から Claude の一括生成で作り直し待ちを作っている。`build-ai-content-queue.mjs` の `missing` の数、送り箱 `data/ai-content-staging/` の件数と監査の通過数をカードに書き、push の範囲 (35 件ずつの commit) をオーナーの承認依頼にする。未公開の指標 118 件をキューに入れるのが意図どおりかも決める。完了条件はカードに数と承認依頼が書かれていること。push はオーナーの承認の後。
-- [ ] **backlog を目安 200 枚以下に戻し、Phase 0b の完了カードの削除を済ませる** [S] — `BACKLOG-GROWTH-WATCH-01`（管理領域。運用の健全性）。12-12 の総枚数は 226。本文に完了の証拠があるカードを `record-backlog-outcome.mjs` で台帳に記録してから消し、期日を過ぎて残る 48 枚のうち観測・時期待ちで契機が来ていないものは todo-curator に期日の引き直しを渡す。完了条件は `npm run backlog:waits -- flow` の総枚数が 200 枚以下。
+- [x] **backlog を目安 200 枚以下に戻し、Phase 0b の完了カードの削除を済ませる** [S] — `BACKLOG-GROWTH-WATCH-01`（管理領域。運用の健全性）。12-12 の総枚数は 226。本文に完了の証拠があるカードを `record-backlog-outcome.mjs` で台帳に記録してから消し、期日を過ぎて残る 48 枚のうち観測・時期待ちで契機が来ていないものは todo-curator に期日の引き直しを渡す。完了条件は `npm run backlog:waits -- flow` の総枚数が 200 枚以下。
+  - **実績 (2026-12-15)**: 226 枚 → 195 枚。全 275 枚 (年間計画の 78 枚を含む) を 1 枚ずつ読み、完了 12・統合 2・戻す条件つきで候補へ 22。期日超過は 50 枚 → 8 枚で、残りの 5 枚はオーナーの操作待ち。親カードは `CYCLE-HEALTH-01`、内訳は `docs/02_実装計画/50_バックログ管理基盤の再設計.md`
 - [ ] **期日 12-15〜12-20 の効果観測 4 件の判定の材料を improvement-triage に渡す** [S] — `KAKEI-REFLECT-EFFECT-01` / `OPENDATA-RANKING-EFFECT-01` / `OPENDATA-NDB-EFFECT-01` / `MUNI-PRODUCT-CARD-EFFECT-01`（サイト・商品領域・KPI `search-clicks`・`paid-purchases`）。月次計画の W51 の「家計調査の効果観測」。12-19 の週次の計測の後に、各施策の窓の値を `gsc-query.mjs` / `ga4-query.mjs` で取り、判定か pending の理由 (ガードの名前と次の期日) を improvement-triage に記録してもらう。
 
 ### Could（余力があれば、2件）

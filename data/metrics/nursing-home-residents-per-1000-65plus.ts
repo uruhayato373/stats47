@@ -22,7 +22,7 @@ export const nursingHomeResidentsPer100065plus: MetricConfig = {
     "from": 2000,
     "to": 2023,
   },
-  "yearFormat": "fiscal",
+  "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",

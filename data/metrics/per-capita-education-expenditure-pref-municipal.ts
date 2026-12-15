@@ -34,18 +34,6 @@ export const perCapitaEducationExpenditurePrefMunicipal: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
-    "normalizationOptions": [
-      {
-        "denominator": { "kind": "population", "per": 100000 },
-        "unit": "千円/10万人",
-        "decimalPlaces": 1,
-      },
-      {
-        "denominator": { "kind": "area", "per": 100 },
-        "unit": "千円/100km²",
-        "decimalPlaces": 2,
-      },
-    ],
   },
   "groupKey": "education-expenses-prefecture",
   "isActive": true,

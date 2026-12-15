@@ -10,6 +10,8 @@
   ],
   "harness": {
     ".claude/scripts/backlog-loop/__tests__/backlog-loop-routine.test.cjs": "バックログ自動処理 (backlog-loop) の基盤のテスト (CI の routine のプロンプトと振り分けの設定 .claude/config・書き込み先 .claude/memory を確かめる)",
+    ".claude/scripts/backlog-loop/__tests__/backlog-store.test.mjs": "バックログ自動処理 (backlog-loop) の基盤のテスト (起票・統合・見送りの書き込みと実行台帳の整合)",
+    ".claude/scripts/backlog-loop/__tests__/notify-slack.test.mjs": "バックログの Slack 通知の送信口のテスト (未設定・再送・宛先の検査。実際には送らない)",
     ".claude/scripts/backlog-loop/__tests__/backlog-waits-core.test.cjs": "バックログ自動処理 (backlog-loop) の基盤のテスト (待ちのタグの判定を todo-standards と文書の検査に揃える)",
     ".claude/scripts/backlog-loop/__tests__/ledger-core.test.cjs": "バックログ自動処理 (backlog-loop) の基盤のテスト (completion gate の証拠を書く実行台帳 .claude/state/backlog-loop/ledger.json の形)",
     ".claude/scripts/backlog-loop/__tests__/local-runtime-core.test.cjs": "バックログ自動処理 (backlog-loop) の基盤のテスト (手元で回すときの実行条件を規約 backlog-loop.md に揃える)",
@@ -64,7 +66,6 @@
     ".claude/scripts/lib/__tests__/credential-store-contract.test.mjs": "認証情報の保管の契約 (.claude/scripts・scripts・packages・apps の全ファイルを走査) を確かめるテスト",
     ".claude/scripts/lib/__tests__/critic-findings.test.mjs": "critic の指摘の型の台帳 (.claude/config/critic-finding-types.json) と規約から、繰り返す指摘を起票する仕組みのテスト",
     ".claude/scripts/lib/__tests__/critical-module-coverage-contract.test.cjs": "CI の検査の配線と範囲の契約のテスト",
-    ".claude/scripts/lib/__tests__/cycle-health-wiring.test.mjs": "週次 Issue の「サイクルの健全性」の部品 (packages) に、.claude に残る backlog-waits-core の buildFlow と年カバレッジの CLI のコマンドを渡す配線を、実物で確かめるテスト",
     ".claude/scripts/lib/__tests__/data-refresh-scoped-workflow.test.mjs": "workflow の YAML の契約のテスト",
     ".claude/scripts/lib/__tests__/dataset-registries.test.ts": "置き場の規則の検査のテスト (台帳の参照の読み方を check-datasets と突き合わせる)",
     ".claude/scripts/lib/__tests__/dependency-security-contract.test.cjs": "workflow の YAML の契約のテスト",

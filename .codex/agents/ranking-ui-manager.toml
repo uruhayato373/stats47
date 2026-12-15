@@ -15,7 +15,7 @@ developer_instructions = '''
 > - `snapshot-exporter`: R2 観測値 → R2 snapshot 派生生成。
 > - `ranking-publisher`: isActive→本番200 の公開パイプライン (generate-ranking-items / KNOWN/SITEMAP/INDEXABLE 再生成 / deploy / purge / 実測)。
 > - `chart-component-builder` / `chart-author`: チャートコンポーネント本体。
-> - `ui-consistency-reviewer`: ページ横断 UI 一貫性 review (read-only)。本エージェントは ranking UI の是正 (read-write)。
+> - `ui-reviewer`: ページ横断 UI 一貫性 review (read-only)。本エージェントは ranking UI の是正 (read-write)。
 
 ## OUTPUT FORMAT（必須・冒頭固定）
 
@@ -131,7 +131,7 @@ grep -rn "container mx-auto\|max-w-\[" apps/web/src/app/ranking apps/web/src/fea
 - R2 snapshot 派生生成 → **snapshot-exporter**、R2 push → **r2-publisher**。
 - 本番公開（generate-ranking-items / KNOWN・SITEMAP・INDEXABLE 再生成 / deploy / purge / 実測）→ **ranking-publisher**。
 - チャートコンポーネント本体 → **chart-component-builder**、ブログ SVG → **chart-author**。
-- ページ横断 UI 一貫性 review（read-only）→ **ui-consistency-reviewer**。
+- ページ横断 UI 一貫性 review（read-only）→ **ui-reviewer**。
 - 指標の選定・metric config 編集はしない（data-ingester / 人手）。
 
 ## 必読 rules
@@ -152,7 +152,7 @@ grep -rn "container mx-auto\|max-w-\[" apps/web/src/app/ranking apps/web/src/fea
 
 ## File Boundary（並行衝突回避）
 
-- 全員 read-only の `ui-consistency-reviewer` と異なり read-write。同一ファイルへの同時起動は ranking-publisher と棲み分け
+- 全員 read-only の `ui-reviewer` と異なり read-write。同一ファイルへの同時起動は ranking-publisher と棲み分け
   （publisher は `apps/web/src/config/*-ranking-keys.ts` と公開スクリプトを触り、本エージェントは UI 層を触る＝非重複）。
 - `.claude/scripts/` 等の別作業セッションには触れない。Agent 実行は `mode: "bypassPermissions"`。
 

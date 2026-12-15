@@ -5,7 +5,7 @@ paths:
   - ".claude/{scripts/ads,skills/ads,skills/analytics/affiliate-improvement}/**"
   - "data/affiliate/**"
   - "data/ads/**"
-  - ".claude/agents/{affiliate-*,asp-scout,a8-*}.md"
+  - ".claude/agents/{affiliate-*,a8-*}.md"
 ---
 # アフィリエイト広告 標準 (SSOT + 意図ハブ + 共通ルール)
 
@@ -446,7 +446,7 @@ state と二重 SSOT になり、**表側が実態から乖離した** (2026-08-
 A8.net の高単価案件を **scout → 提携申請 → 広告コード取得 → SSOT 登録 → R2 公開** の閉ループで回す
 (★現行 safe mode: 週次 cron は観測・承認照合・dry-run まで。scout/apply は `APPLY_NEW=0` で無効、
 SSOT 実追記・push はオーナー承認の実行回のみ — 本節末「週次 cron の中身」参照)
-(skill `/scout-asp`・agent `asp-scout` + `affiliate-manager`)。§7 の手動貼付 (`/register-affiliate-banner`) と
+(skill `/scout-asp`・agent `affiliate-operator` + `affiliate-manager`)。§7 の手動貼付 (`/register-affiliate-banner`) と
 抽出仕様 (`a8-code-core.mjs`) を共有し、案件発見〜申請を自動化した上位互換。判定は全て決定的コード、agent の
 意味判断は「pending-vertical の 10 軸解決」と「A8 UI 変化の診断」の 2 点のみ。
 
@@ -576,7 +576,7 @@ text 2 しか出ないため**全登録は無意味** (`select-for-register.mjs`
 
 | 工程 | 担当 |
 |---|---|
-| A8 ブラウザ操作 (scout/apply/check-approval/harvest) + pending-vertical 解決 | `asp-scout` (skill `/scout-asp`) |
+| A8 ブラウザ操作 (scout/apply/check-approval/harvest) + pending-vertical 解決 | `affiliate-operator` (skill `/scout-asp`) |
 | SSOT 追記 (`append-affiliate-ads.ts`) + commit/push (develop) | `affiliate-manager` (排他 writer) |
 | R2 公開 | develop push → `publish-affiliate-ads.yml` (CI 自動) |
 | 手動貼付での 1 件登録 (フォールバック) | `affiliate-manager` (`/register-affiliate-banner`) |
@@ -669,7 +669,7 @@ text 2 しか出ないため**全登録は無意味** (`select-for-register.mjs`
 | 工程 | 担当 |
 |---|---|
 | 状態照合 / 申請 / afb 走査 / ASP 間比較 / 台帳保守 | `affiliate-operator` (skill `/affiliate-operate`) |
-| A8 の案件開拓・自動申請・広告コード取得 | `asp-scout` (skill `/scout-asp`) |
+| A8 の案件開拓・自動申請・広告コード取得 | `affiliate-operator` (skill `/scout-asp`) |
 | 広告 SSOT 追記 + commit/push | `affiliate-manager` (排他 writer) |
 | A8 成果レポート CSV の収集 | `a8-report-collector` (skill `/a8-report`) |
 | 収集 CSV のデータ品質検査 | `a8-csv-auditor` |
@@ -818,7 +818,7 @@ banner 上位 1 + text 上位 2 で頭打ちだったため。
 
 ## 9. 関連
 
-- 自動 scout: skill `.claude/skills/ads/scout-asp/SKILL.md` / agent `.claude/agents/asp-scout.md` /
+- 自動 scout: skill `.claude/skills/ads/scout-asp/SKILL.md` / agent `.claude/agents/affiliate-operator.md` /
   コア `.claude/scripts/ads/lib/{a8-scout-core,a8-code-core,a8-append-core}.mjs` (+ `__tests__/`) /
   ブラウザ `.claude/skills/ads/scout-asp/scripts/{a8-browser.ts,login.mjs}` /
   カタログ `data/affiliate/a8-catalog.json` / curated `config/a8-curated.json` /

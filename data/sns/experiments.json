@@ -1,0 +1,189 @@
+{
+  "trials": [
+    {
+      "series": "map",
+      "ideaId": "population-growth-municipalities",
+      "question": "5年で人口が増えた街は？",
+      "year": 2025,
+      "metricKeys": [
+        "census-population-change-rate-5y"
+      ],
+      "inputHash": "a8d77f3be2a14d2c378ed5866e1a96e4ef1d0a1551e5bc9e3b403b6b165297f7",
+      "note": "全国の分布からつくば市・流山市へ拡大。東京の特別区は区ごと、政令市は市単位。未定地・欠測は母数外。動画で街の位置を確認できる。旧企画の単年指標とは別の入力。",
+      "review": "pending",
+      "variants": [
+        {
+          "format": "still",
+          "minutes": null,
+          "postIds": [],
+          "id": "still",
+          "label": "全国分布"
+        },
+        {
+          "format": "video",
+          "minutes": null,
+          "postIds": [],
+          "id": "video",
+          "label": "全国から関東へ"
+        },
+        {
+          "id": "detail",
+          "label": "関東を拡大",
+          "format": "still",
+          "minutes": null,
+          "postIds": []
+        }
+      ]
+    },
+    {
+      "series": "race",
+      "ideaId": "road-paving-rank",
+      "question": "舗装率、３都府県の逆転",
+      "year": 2023,
+      "years": [
+        1975,
+        1985,
+        1995,
+        2005,
+        2015,
+        2023
+      ],
+      "metricKeys": [
+        "municipal-road-paving-rate"
+      ],
+      "review": "pending",
+      "inputHash": "e07384f733f946b3beb5ac5ed035f3df864c6abd87850645eefc56d11375c848",
+      "note": "市町村道の舗装率。東京・大阪・佐賀の全国順位と実際の割合を区別。順位は同率同順位。",
+      "variants": [
+        {
+          "id": "ends",
+          "label": "全国順位の変化",
+          "format": "still",
+          "minutes": null,
+          "postIds": []
+        },
+        {
+          "id": "bars",
+          "label": "３都府県を追う",
+          "format": "video",
+          "minutes": null,
+          "postIds": []
+        },
+        {
+          "id": "trend",
+          "label": "６時点の推移",
+          "format": "still",
+          "minutes": null,
+          "postIds": []
+        }
+      ]
+    },
+    {
+      "series": "timeline",
+      "ideaId": "road-paving-geography",
+      "question": "舗装率８割、どこまで？",
+      "year": 2023,
+      "years": [
+        1975,
+        1985,
+        1995,
+        2005,
+        2015,
+        2023
+      ],
+      "metricKeys": [
+        "municipal-road-paving-rate"
+      ],
+      "review": "pending",
+      "inputHash": "b033642f9859738d81cd85c9c8ad6132a48fa8ab880d0f978b415f9de936252d",
+      "note": "市町村道の舗装率。全時点で同じ８割を境に色分け。地形と等面積の区画で地域の見つけやすさを比較。",
+      "variants": [
+        {
+          "id": "pair",
+          "label": "２時点を比較",
+          "format": "still",
+          "minutes": null,
+          "postIds": []
+        },
+        {
+          "id": "shape",
+          "label": "日本地図の変化",
+          "format": "video",
+          "minutes": null,
+          "postIds": []
+        },
+        {
+          "id": "tiles",
+          "label": "等面積の地図",
+          "format": "video",
+          "minutes": null,
+          "postIds": []
+        }
+      ]
+    },
+    {
+      "series": "life",
+      "ideaId": "rice-bread-three-cities",
+      "question": "米とパン、支出が多いのは？",
+      "year": 2025,
+      "metricKeys": [
+        "rice-consumption-expenditure",
+        "bread-consumption-expenditure"
+      ],
+      "inputHash": "e35104397dc55bee8ea17968bcfec06c58afb849d89bb3d830c5ca563867623b",
+      "note": "二人以上世帯の年間支出。着地先の表は県名表示で、注記には県庁所在市とある。市と県を誤認しない表示になるまで保留。静止画なら3都市を同時に比較できる。関連課題 RANKING-SCOPE-FAQ-01。",
+      "review": "hold",
+      "variants": [
+        {
+          "format": "still",
+          "minutes": null,
+          "postIds": [],
+          "id": "still",
+          "label": "年間支出の比較"
+        },
+        {
+          "format": "video",
+          "minutes": null,
+          "postIds": [],
+          "id": "video",
+          "label": "都市ごとに比較"
+        },
+        {
+          "id": "difference",
+          "label": "米とパンの差額",
+          "format": "still",
+          "minutes": null,
+          "postIds": []
+        }
+      ]
+    },
+    {
+      "series": "quiz",
+      "ideaId": "road-paving-quiz",
+      "question": "何の割合を示す地図？",
+      "year": 2023,
+      "metricKeys": [
+        "municipal-road-paving-rate"
+      ],
+      "inputHash": "dd36d0e7822818605442d6c1f4e3040db4371ae3d3d4dfdcd18f04cb47dfb03d",
+      "note": "市町村道と道路全体を区別する。映像はヒントから答えまで間を取り、最後に佐賀県の位置を示す。",
+      "review": "pending",
+      "variants": [
+        {
+          "format": "still",
+          "minutes": null,
+          "postIds": [],
+          "id": "still",
+          "label": "地図と答え"
+        },
+        {
+          "format": "video",
+          "minutes": null,
+          "postIds": [],
+          "id": "video",
+          "label": "ヒントと答え"
+        }
+      ]
+    }
+  ]
+}

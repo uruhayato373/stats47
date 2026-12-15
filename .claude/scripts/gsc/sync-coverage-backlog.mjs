@@ -15,20 +15,17 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
 
 import {
   BATCH_DIR,
+  CARD_PREFIX,
   batchPath,
-  insertCards,
   planCoverageCards,
   staleBatchFiles,
 } from "../../../packages/ops/src/gsc/lib/coverage-backlog.mjs";
 import { datasetPath } from "../../../config/datasets.mjs";
-
-const require = createRequire(import.meta.url);
-const { parseBacklog } = require("../../../packages/ops/src/management/backlog-lib.cjs");
+import { createStore, describeHeld, maxOpenFor } from "../backlog-loop/backlog-store.mjs";
 
 const COVERAGE_CARD_REFS = {
   queueCli: "node .claude/scripts/gsc/build-coverage-queue.mjs",
@@ -37,7 +34,6 @@ const COVERAGE_CARD_REFS = {
 
 const PROJECT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..", "..");
 const QUEUE_PATH = path.join(PROJECT_ROOT, datasetPath("gsc.coverage-queue"));
-const BACKLOG_PATH = path.join(PROJECT_ROOT, ".claude/todo/backlog.md");
 const dryRun = process.argv.includes("--dry-run");
 
 const today = new Intl.DateTimeFormat("sv-SE", {
@@ -52,23 +48,23 @@ if (!fs.existsSync(QUEUE_PATH)) {
   process.exit(1);
 }
 const { queue } = JSON.parse(fs.readFileSync(QUEUE_PATH, "utf8"));
-const backlog = fs.readFileSync(BACKLOG_PATH, "utf8");
-const openIds = parseBacklog(backlog).map((card) => card.id).filter(Boolean);
+const store = createStore();
+const openIds = store.readCards().map((card) => card.id).filter(Boolean);
 
-const cards = planCoverageCards({ queue, openIds, today, refs: COVERAGE_CARD_REFS });
+const drafts = planCoverageCards({ queue, openIds, today, refs: COVERAGE_CARD_REFS });
+const { accepted, held, inserted } = store.fileAuto(drafts, { prefix: CARD_PREFIX, maxOpen: maxOpenFor(CARD_PREFIX), today, dryRun });
+if (held.length) console.log(`載せなかった是正 ${held.length} 件 (キューに残る):\n${describeHeld(held).join("\n")}`);
 if (dryRun) {
-  for (const card of cards) console.log(`${card.markdown}\n`);
-  console.log(`[dry-run] 起票予定 ${cards.length} 枚`);
+  for (const card of accepted) console.log(`${card.markdown}\n`);
+  console.log(`[dry-run] 起票予定 ${accepted.length} 枚`);
   process.exit(0);
 }
 
-const { text, inserted } = insertCards(backlog, cards);
 const batchDir = path.join(PROJECT_ROOT, BATCH_DIR);
 fs.mkdirSync(batchDir, { recursive: true });
-for (const card of cards.filter((c) => inserted.includes(c.id))) {
+for (const card of accepted.filter((c) => inserted.includes(c.id))) {
   fs.writeFileSync(path.join(PROJECT_ROOT, batchPath(card.id)), card.urls.join("\n") + "\n");
 }
-if (inserted.length) fs.writeFileSync(BACKLOG_PATH, text);
 
 const stillOpen = [...openIds, ...inserted];
 const stale = staleBatchFiles(fs.readdirSync(batchDir), stillOpen);

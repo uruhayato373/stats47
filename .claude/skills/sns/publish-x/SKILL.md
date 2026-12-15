@@ -7,6 +7,8 @@ argument-hint: "<rankingKey> <YYYY-MM-DDTHH:MM> [<rankingKey> <date> ...] [--dom
 primary_agent: x-strategist
 ---
 
+実行前に [配信の停止・再開条件と個別承認（§0・§3）](../../../rules/sns-content-standards.md) を確認する。
+
 Playwright（永続プロファイル）で X のコンポーザを自動操作し、予約投稿を設定する。
 
 ## 予約の取り消し (差し替え)

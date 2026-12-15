@@ -82,8 +82,8 @@ agent の「問題なし」は自己申告なので、execution file の `Read` 
    (`machine|<template>|<metric>`・件数・最大値・URL の例 3 件) にまとめる。URL ごとに積んだ 2026-10-04 の週次で
    3,312 件・1.96MB になり、リポジトリ衛生の 1MB 上限を超えて全員のコミットが止まった。週次ボットのコミットは
    pre-commit を通らないので、commit 前に `check-repo-hygiene.cjs --staged --baseline` を掛けている。
-2. **起票**: pending をページの種類ごとに 1 枚の `UI-FIX-<種類>-<日付>` カード (`[実行:sweep]`・10 件まで) にする。
-   その種類のカードが開いている間は次を出さない。対象は `data/page-quality/backlog-batches/<ID>.txt`。
+2. **起票**: pending を検査項目ごと (agent の指摘はページの種類ごと) に 1 枚の `UI-FIX-<検査項目>-<日付>` カード (`[実行:sweep]`) にする。
+   同じ項目のカードが開いている間と、統合・見送りの記録がある間は次を出さない。同時に開くのは 3 枚までで、残りはキューに置く。対象は `data/page-quality/backlog-batches/<ID>.txt`。
 3. **修正**: 対話セッションで優先順位を見て選んだときに直し (2026-09-27 に日次の自動処理を停止)、`--mark-fixed` / `--mark-by-design` / `--mark-owner` で印を付ける。
    completion gate は `ui-findings.ts --assert-handled <batch>` (全件が pending でなく、done 以外は理由 note 付き)。
    オーナー判断が要るもの (デザイン方針・画像制作・外部契約) は `[実行:対話]` のカードを起票し `--card` で紐付ける。

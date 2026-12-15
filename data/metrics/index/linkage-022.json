@@ -2880,10 +2880,7 @@
         "configHash": "7db88b46a0174fcd"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "blog:pneumonia-death-rate-prefecture-gap",
@@ -6703,9 +6700,7 @@
         "configHash": "254fd39c955e4867"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "municipality-ranking:population-density-habitable",

@@ -12,6 +12,7 @@ const assert = require('node:assert/strict');
 const test = require('node:test');
 
 const {
+  unrecordedIds,
   verifyRemovals,
   verifyChangedPaths,
   diffEntryIds,
@@ -305,4 +306,11 @@ test('★todo 系の path pattern が実在ファイルに当たる (改名で�
     assert.ok(fs.existsSync(abs), `${literal} が存在しない = regex が実体を指していない`);
     assert.ok(re.test(literal), `regex が自分の literal に一致しない: ${re.source}`);
   }
+});
+
+test('この run で記録の無い処理対象だけを返す (前の run の記録は数えない)', () => {
+  const at = (ledger, id, when) => recordAttempt(ledger, { id, class: 'stale', outcome: 'skipped', at: when, sourceFile: FILE }).ledger;
+  const before = at(at(emptyLedger(), 'A-01', AT), 'B-01', AT);
+  const after = at(before, 'A-01', '2026-08-24T00:00:00.000Z');
+  assert.deepEqual(unrecordedIds({ before, after, queuedIds: ['A-01', 'B-01', 'C-01'] }), ['B-01', 'C-01']);
 });

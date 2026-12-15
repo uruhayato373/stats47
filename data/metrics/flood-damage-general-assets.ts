@@ -70,7 +70,7 @@ export const floodDamageGeneralAssets: MetricConfig = {
       2023,
     ],
   },
-  "yearFormat": "fiscal",
+  "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateReds",

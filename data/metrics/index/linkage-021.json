@@ -2681,10 +2681,7 @@
         "configHash": "a617b3cff5122c04"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:per-capita-education-expenditure-pref-municipal",
@@ -2752,10 +2749,7 @@
         "configHash": "a1c7a553895ebea8"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:per-capita-firefighting-expenditure-tokyo-municipal",
@@ -2787,10 +2781,7 @@
         "configHash": "5543f7abe94e71e0"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:land-property-market",
@@ -3250,10 +3241,7 @@
         "configHash": "3d0b2054cb13124f"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:per-capita-kenmin-shotoku-h17",
@@ -3285,10 +3273,7 @@
         "configHash": "919b774be3ad0acc"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "blog:price-index-high-low-prefecture",
@@ -3388,10 +3373,7 @@
         "configHash": "d025d99e9a86a8f5"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "blog:police-officer-density-vs-crime-gap",
@@ -4114,10 +4096,7 @@
         "configHash": "aed18996a2dde34d"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:per-capita-public-works-expenditure-pref-municipal",
@@ -4149,10 +4128,7 @@
         "configHash": "063dbd332c9d7900"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:per-capita-sanitation-expenditure-pref-municipal",
@@ -4482,10 +4458,7 @@
         "configHash": "8d988382721359e5"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:per-capita-welfare-expenditure-pref-municipal",
@@ -4517,10 +4490,7 @@
         "configHash": "1780456e64932c85"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:per-child-kindergarten-expenditure-pref-municipal",

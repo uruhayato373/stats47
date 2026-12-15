@@ -2,7 +2,8 @@
 name: plan-article-queue
 domain: site
 description: 新規ブログ記事の「次に何を書くか」を状態付きキュー (topic-queue) から選定・レポートする。GSC クエリギャップ×季節性×相関 surprise×競合ギャップの統合スコアで候補を並べる。Use when user says "次に何を書く", "記事ネタ", "topic-queue", "ネタ選定", "記事キュー"。
-primary_agent: trend-scout
+primary_agent: blog-seo-strategist
+co_agents: [trend-scout]
 ---
 
 **4 型の宣言 (必須)**: 作る前に参照型・教科書型・論文型・ノウハウ型のどれか 1 つを決める。型は `data/content/content-types.json` で決まり、`npm run content-types:check` が通らなければ `assignments` に理由つきで足す。正典 `.claude/rules/content-type-standards.md`。

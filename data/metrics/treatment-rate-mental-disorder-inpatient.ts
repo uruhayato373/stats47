@@ -32,21 +32,9 @@ export const treatmentRateMentalDisorderInpatient: MetricConfig = {
     "from": 2023,
     "to": 2023,
   },
-  "yearFormat": "fiscal",
+  "yearFormat": "calendar",
   "calculation": {
     "isCalculated": false,
-    "normalizationOptions": [
-      {
-        "denominator": { "kind": "population", "per": 100000 },
-        "unit": "人（人口10万対）/10万人",
-        "decimalPlaces": 2,
-      },
-      {
-        "denominator": { "kind": "area", "per": 100 },
-        "unit": "人（人口10万対）/100km²",
-        "decimalPlaces": 2,
-      },
-    ],
   },
   "seoTitle": "精神障害の入院受療率ランキング｜鹿児島は神奈川の4倍【2023】",
   "isActive": true,

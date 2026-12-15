@@ -3,6 +3,10 @@
  * backlog の「承認待ちの一覧」「期日が来るカード」「流入と流出の数」を出す CLI。読むだけで、ファイルを書かない。
  *
  * 使い方 (npm run backlog:waits -- <サブコマンド> ...):
+ *   status [--json]  いま判断すること・優先段 🔴 の不具合・進行中・KPI・起票元ごとの行き先 (管理画面 /plan/status と同じ値)
+ *   board [--weekly] [--aged] [--ready] [--limit N] 全体の優先順位・担当・最初の工程
+ *   checks [--run] 事前に定めた共通の読取検査を一度ずつ実行
+ *   handoff [--json]  レビューからの対話用の引継ぎを原票の優先順に表示
  *   approvals [--json]
  *       [待ち:承認] のカードを領域ごと・起票の古い順に 1 枚 1 行で出す (週次レビューでオーナーに見せる表)
  *   due [--from YYYY-MM-DD --to YYYY-MM-DD | --week YYYY-Www | --month YYYY-MM] [--json]
@@ -14,23 +18,32 @@
  * 正典: `.claude/rules/todo-standards.md` §3・§5・§7
  */
 
+import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { parseArgs } from 'node:util';
 import { fileURLToPath } from 'node:url';
 
+import { datasetDir } from '../../../config/datasets.mjs';
 import { jstDateOf } from '../../../packages/ops/src/metrics/periods.mjs';
 
 const require = createRequire(import.meta.url);
-const { parseAnnual, parseBacklog } = require('../../../packages/ops/src/management/backlog-lib.cjs');
+const { parseAnnual, parseBacklog, reviewHandoffs } = require('../../../packages/ops/src/management/backlog-lib.cjs');
+const { parseFocusLanes, readLanes } = require('../../../packages/ops/src/management/strategy-lanes.cjs');
+const { quarantinedIds } = require('./ledger-core.cjs');
+const { buildFlow, readStatus } = require('../../../packages/ops/src/management/backlog-kpi.cjs');
 const core = require('./backlog-waits-core.cjs');
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 const CONFIG_PATH = '.claude/config/docs-governance.json';
 const LEDGER_PATH = '.claude/state/backlog-loop/ledger.json';
 
-const USAGE = `使い方: node .claude/scripts/backlog-loop/backlog-waits.mjs <approvals|due|flow> [オプション]
+const USAGE = `使い方: node .claude/scripts/backlog-loop/backlog-waits.mjs <status|checks|board|handoff|approvals|due|flow> [オプション]
+  status [--json]  いま判断すること (最大 5 件)・優先段 🔴 の不具合・進行中・運用の KPI・起票元ごとの行き先
+  checks [--run] [--weekly]  固定の読取検査以外は実行しない
+  board [--weekly] [--aged] [--ready] [--limit N] [--json]
+  handoff [--json]
   approvals [--json]
   due [--from YYYY-MM-DD --to YYYY-MM-DD | --week YYYY-Www | --month YYYY-MM] [--json]   (指定なしは今週)
   flow [--weeks 8] [--today YYYY-MM-DD] [--json]`;
@@ -45,6 +58,8 @@ function main() {
     allowPositionals: true,
     options: {
       json: { type: 'boolean', default: false },
+      weekly: { type: 'boolean' }, run: { type: 'boolean' },
+      aged: { type: 'boolean' }, ready: { type: 'boolean' }, limit: { type: 'string' },
       help: { type: 'boolean', short: 'h', default: false },
       from: { type: 'string' },
       to: { type: 'string' },
@@ -69,9 +84,66 @@ function main() {
   const today = values.today ?? jstDateOf();
   const print = (data, markdown) => console.log(values.json ? JSON.stringify(data, null, 2) : markdown);
 
+  if (['handoff', 'board', 'checks'].includes(command)) {
+    const ledger = JSON.parse(readText(LEDGER_PATH));
+    const policy = JSON.parse(readText('.claude/config/backlog-routing-policy.json'));
+    const agents = fs.readdirSync(path.join(ROOT, '.claude/agents'))
+      .filter((name) => name.endsWith('.md') && name !== 'README.md').map((name) => name.slice(0, -3));
+    const cards = parseBacklog(backlogText);
+    const rows = reviewHandoffs(cards, { all: command !== 'handoff',
+      agents: new Set(agents), ledgerItems: ledger.items,
+      quarantined: quarantinedIds(ledger, policy.limits?.quarantineThreshold),
+    });
+    if (command !== 'handoff') {
+      const growth = command === 'board'
+        ? JSON.parse(readText(path.join(datasetDir('search-growth.state'), 'candidates.json')) || '{}') : {};
+      const week = growth.week ?? null;
+      const focus = parseFocusLanes(readText('.claude/todo/monthly.md')) ?? [];
+      const { lanes } = readLanes(ROOT);
+      if (!lanes.length) throw new Error("領域の台帳を確認");
+      const sorted = core.prioritize(cards, rows, { today, focus, lanes, growth, });
+      if (command === 'checks') {
+        if (values.run && (!process.env.npm_execpath || values.json)) throw new Error('実行は npm run backlog:waits -- checks --run を使う');
+        const checks = core.planChecks(cards, sorted);
+        for (const group of checks) {
+          if (!values.run) continue;
+          // 週次の呼び出し元は docs の3検査をより厳しいオプションで別途行う。
+          if (values.weekly && group.script === 'docs:check') {
+            group.external = true;
+            continue;
+          }
+          const child = spawnSync(process.execPath, [process.env.npm_execpath, 'run', group.script], {
+            cwd: ROOT, stdio: 'inherit', timeout: 120000,
+          });
+          group.ok = child.status === 0;
+        }
+        print(checks, checks.map(g => [g.script, g.external ? '週次の文書検査を参照' : g.ok == null ? '予定' : g.ok ? 'PASS' : 'FAIL', g.ids.join(', ')].join(' ')).join('\n'));
+        return checks.some(g => g.ok === false) ? 1 : 0;
+      }
+      const candidates = sorted.filter(r => (!values.aged || r.aged) && (!values.ready || !r.blocked.length));
+      const filtered = values.weekly ? core.weeklyCandidates(candidates) : candidates;
+      const limit = Number(values.limit ?? Math.max(1, rows.length));
+      if (!Number.isInteger(limit) || limit < 1) throw new Error('limit は正の整数');
+      const shown = filtered.slice(0, limit);
+      const missing = sorted.filter(r => r.blocked.includes('未分類')).map(r => r.id);
+      const aged = sorted.filter(r => r.aged);
+      const ready = sorted.filter(r => !r.blocked.length);
+      const agedMissing = aged.filter(r => missing.includes(r.id)).length;
+      const counts = { total: rows.length, ready: ready.length, aged: aged.length, agedMissing };
+      print({ week, ...counts, missing, count: filtered.length, rows: shown },
+        `対象 ${filtered.length}/${rows.length}、対話候補 ${ready.length}、未分類 ${missing.length}、30日超 ${aged.length}（担当工程なし ${agedMissing}）、検索候補の作成週 ${week ?? 'なし'}\n` +
+        (missing.length ? '要分類 ' + missing.join(', ') + '\n' : '') + core.formatHandoffs(shown, true));
+    } else print({ rows }, core.formatHandoffs(rows));
+    return 0;
+  }
   if (command === 'approvals') {
     const rows = core.buildApprovals(parseBacklog(backlogText));
     print({ count: rows.length, rows }, core.formatApprovals(rows));
+    return 0;
+  }
+  if (command === 'status') {
+    const status = readStatus(ROOT, today);
+    print(status, core.formatStatus(status));
     return 0;
   }
   if (command === 'due') {
@@ -83,14 +155,12 @@ function main() {
   if (command === 'flow') {
     const weeks = Number(values.weeks);
     const ledgerText = readText(LEDGER_PATH);
-    const flow = core.buildFlow({
+    const flow = buildFlow({
       backlogCards: parseBacklog(backlogText),
       annualCards: parseAnnual(annualText),
       ledgerItems: ledgerText ? JSON.parse(ledgerText).items ?? {} : {},
       today,
       weeks,
-      target: todo.backlogTargetCards,
-      untriagedMaxAgeDays: todo.untriagedMaxAgeDays,
     });
     print(flow, core.formatFlow(flow));
     return 0;

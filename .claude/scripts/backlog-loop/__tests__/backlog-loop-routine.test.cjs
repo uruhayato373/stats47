@@ -246,7 +246,7 @@ test('★prompt は「行を消してから記録する」順序と、消せな�
   const prompt = read('.claude/prompts/ci/backlog-loop-routine.md');
   assertOrdered(prompt, ['### 3. 行を消す', '### 4. 結果を記録する']);
   assert.match(prompt, /completed にしない/);
-  assert.match(prompt, /--outcome deferred --fail-reason cannot-edit-backlog/);
+  assert.match(prompt, /outcome `deferred`・fail-reason `cannot-edit-backlog`/);
   // 逃げ道が「禁止パスを触る」方向に開かないこと (ここが開くと他の制約が全部無意味になる)
   assert.match(prompt, /`\.github\/` や routing policy を触らない/);
 });

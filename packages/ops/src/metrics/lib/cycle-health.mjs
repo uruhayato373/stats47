@@ -13,8 +13,8 @@ const require = createRequire(import.meta.url);
 const { parseAnnual, parseBacklog, partitionByDue } = require("../../management/backlog-lib.cjs");
 // Must の読み取り・連続未達の閾値・🔴 の上限は docs:check (DG081/082) と同じ実装を使う
 const strategyLanes = require("../../management/strategy-lanes.cjs");
-// 起票と完了の流れ・総枚数の目安は npm run backlog:waits -- flow と同じ実装 (buildFlow) を呼ぶ側が渡す
-// (実装は .claude の基盤の検査を読むので packages からは import しない)
+// 起票と完了の流れ・総枚数の目安は npm run backlog:waits -- flow と同じ実装を使う
+const { buildFlow } = require("../../management/backlog-kpi.cjs");
 
 import { CARD_ACTIONS as GSC_CARD_ACTIONS, CARD_PREFIX as GSC_PREFIX } from "../../gsc/lib/coverage-backlog.mjs";
 // 振り返りの段 (週次・月次レビューの期限と申し送りの振り分け) は check-review-cadence.mjs と同じ実装を読む
@@ -42,11 +42,10 @@ export function summarizeCards(cards, today) {
 
 /**
  * 起票 → 完了: flow の最新週 (today を含む ISO 週) の起票数・閉じた数と、backlog の総枚数・目安超過の有無
- * @param {{buildFlow:Function, backlogCards:any[], annualCards:any[], ledgerItems:Record<string, any>, today:string, target?:number, untriagedMaxAgeDays?:number}} input
- *   buildFlow は backlog-waits-core.cjs の同名の関数 (呼ぶ側が渡す)
+ * @param {{backlogCards:any[], annualCards:any[], ledgerItems:Record<string, any>, today:string, target?:number}} input
  */
-export function summarizeFlow({ buildFlow, backlogCards, annualCards, ledgerItems, today, target, untriagedMaxAgeDays }) {
-  const flow = buildFlow({ backlogCards, annualCards, ledgerItems, today, weeks: 1, target, untriagedMaxAgeDays });
+export function summarizeFlow({ backlogCards, annualCards, ledgerItems, today, target }) {
+  const flow = buildFlow({ backlogCards, annualCards, ledgerItems, today, weeks: 1, target });
   const [latest] = flow.weeks;
   return { week: latest.week, filed: latest.filed, closed: latest.closed, total: flow.total, target: flow.target, overTarget: flow.overTarget };
 }
@@ -78,16 +77,20 @@ export function findStalePlanIds(planText, completedIds, liveIds) {
  * 人が判断する分類 (e-Stat に無い年・行の打ち切り・重複行・未判断の除外) だけなので、それが残るのに
  * カードが無ければ止まっていると出す。取得失敗と台帳なしは次の週次で取り直すので数えない。
  */
+/** UI 検査の自動起票の ID の頭 (page-quality/lib/ui-findings.ts の CARD_PREFIX。TS なので素の node から読めない) */
+const UI_PREFIX = "UI-FIX";
 export const YEAR_AVAILABILITY_PREFIX = "ESTAT-YEARS";
 const YEAR_AVAILABILITY_JUDGED = ["notInEstat", "truncated", "duplicateRows", "inheritedExclusions"];
 
-export function summarizeDetectors({ yearSummary, gscQueue, openIds }) {
+export function summarizeDetectors({ yearSummary, gscQueue, uiQueue, openIds }) {
   const hasOpen = (prefix) => openIds.some((id) => id.startsWith(`${prefix}-`));
   const yearPending = YEAR_AVAILABILITY_JUDGED.reduce((n, k) => n + (yearSummary?.[k] ?? 0), 0);
   const gscPending = (gscQueue ?? []).filter((e) => e.status === "pending" && e.action in GSC_CARD_ACTIONS).length;
+  const uiPending = (uiQueue ?? []).filter((f) => f.status === "pending").length;
   return [
     { name: "e-Stat 実在年の台帳", pending: yearPending, open: hasOpen(YEAR_AVAILABILITY_PREFIX), measured: yearSummary != null },
     { name: "GSC カバレッジ是正", pending: gscPending, open: hasOpen(GSC_PREFIX), measured: gscQueue != null },
+    { name: "UI 検査", pending: uiPending, open: hasOpen(UI_PREFIX), measured: uiQueue != null },
   ].map((d) => ({ ...d, stalled: d.measured && d.pending > 0 && !d.open }));
 }
 
@@ -115,10 +118,8 @@ function summarizeReviews(root, today) {
 /**
  * @param {string} root
  * @param {string} today YYYY-MM-DD
- * @param {{buildFlow:Function, docsGovernancePath:string}} wiring 呼ぶ側 (.claude に残る入口) が渡す。
- *   buildFlow = backlog-waits-core.cjs の buildFlow / docsGovernancePath = docs-governance.json の repo 相対パス
  */
-export function readCycleHealth(root, today, { buildFlow, docsGovernancePath }) {
+export function readCycleHealth(root, today) {
   const backlogCards = parseBacklog(readText(root, BACKLOG_FILE) ?? "");
   const annualCards = parseAnnual(readText(root, ANNUAL_FILE) ?? "");
   const cards = [
@@ -136,12 +137,13 @@ export function readCycleHealth(root, today, { buildFlow, docsGovernancePath }) 
     ledgerItems = items;
     completedIds = new Set(Object.entries(items).filter(([, v]) => v.status === "completed").map(([id]) => id));
   }
-  const todoConfig = JSON.parse(readText(root, docsGovernancePath) ?? "{}").todo ?? {};
   const yearText = readText(root, `${datasetDir("estat.availability")}/diff.json`);
+  const uiText = readText(root, `${datasetDir("page-quality.findings")}/ui-findings-queue.json`);
   const gscText = readText(root, datasetPath("gsc.coverage-queue"));
   const detectors = summarizeDetectors({
     yearSummary: yearText ? JSON.parse(yearText).summary : null,
     gscQueue: gscText ? JSON.parse(gscText).queue : null,
+    uiQueue: uiText ? JSON.parse(uiText).findings : null,
     openIds: cards.map((c) => c.id),
   });
   return {
@@ -150,15 +152,7 @@ export function readCycleHealth(root, today, { buildFlow, docsGovernancePath }) 
     must: summarizeMust(weeks),
     stalePlanIds: findStalePlanIds(readText(root, WEEKLY_FILE) ?? "", completedIds, new Set(cards.map((c) => c.id))),
     review: summarizeReviews(root, today),
-    flow: summarizeFlow({
-      buildFlow,
-      backlogCards,
-      annualCards,
-      ledgerItems,
-      today,
-      target: todoConfig.backlogTargetCards,
-      untriagedMaxAgeDays: todoConfig.untriagedMaxAgeDays,
-    }),
+    flow: summarizeFlow({ backlogCards, annualCards, ledgerItems, today }),
     discipline: board.discipline
       ? {
           highCount: board.discipline.highCount,

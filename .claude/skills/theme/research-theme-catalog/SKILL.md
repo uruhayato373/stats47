@@ -111,7 +111,7 @@ NotebookLM の引用だけ、または内部導線が 0 件の候補は採用推
 
 ## Stage 3: 統合・提案
 
-`.claude/todo/backlog.md` の7列候補表へ、実在確認に合格した候補だけを追加する。フォーマットは
+実在確認に合格した候補だけを、呼び元が `npm run backlog -- observe --id INDICATOR-CANDIDATES-01 --note "<候補の行>"` で足す。フォーマットは
 `.claude/agents/theme-researcher.md` の「提案の出力先フォーマット」に従う。不採用・unknown・重複候補は追加しない。
 
 論点レンズ候補は `Lens | Question | Official source | Related routes | Verdict` の table-only で呼び出し元へ返す。
@@ -128,7 +128,7 @@ theme-researcher を Agent tool で呼ぶ場合、呼び元は報告が指す一
 2. **self-audit 行**: `未検証候補=0` か。0 でなければ破棄。
 3. **statsDataId のスポット検証**: 未登録候補から 1〜2 件選び、その statsDataId が e-Stat に実在するか
    呼び元が自分で確認する (`/inspect-estat-meta <statsDataId>` or `curl` e-Stat API)。実在しなければ破棄。
-4. 合格したら呼び元が backlog へ append (同一ファイルへの並列書込を避けるため、agent には返させ呼び元が書く)。
+4. 合格したら呼び元が上の `observe` で書く (agent には返させ、書かせない)。
 
 ## 章と見せ方の一括設計 (2026-10-31)
 
