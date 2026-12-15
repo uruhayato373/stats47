@@ -186,6 +186,29 @@
                   "type": "string",
                   "minLength": 1,
                   "maxLength": 240
+                },
+                "pilot": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "内部比較用の配信案。予約や承認には使わない。",
+                  "required": [
+                    "proposedAt",
+                    "text"
+                  ],
+                  "properties": {
+                    "proposedAt": {
+                      "type": "string",
+                      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:00[+]09:00$"
+                    },
+                    "text": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "profileLabel": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
                 }
               }
             },

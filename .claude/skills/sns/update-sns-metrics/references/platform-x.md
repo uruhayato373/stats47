@@ -4,6 +4,8 @@
 
 タイムラインスクロール + `article[role=article]` の `aria-label` から一括抽出する。
 
+小規模配信実験の地図は公開した投稿のIDが一致した行だけを使う。件数が読めない項目は空欄、明示された0だけを0と記録する。
+
 **マッチング注意点:**
 - 古いツイート（自動投稿導入以前の手動投稿）は stats47 URL を含まないものが多い → ranking_name 部分一致のみでマッチ（精度低い）
 - caption backfill 後は caption prefix 先頭80文字マッチが有効化され、カバレッジが大幅に改善する
@@ -81,7 +83,7 @@ Node.js スクリプトをファイルに書き出して実行する。投稿台
 ```bash
 cat > /tmp/x-match-db.js << 'JSEOF'
 const fs = require("fs");
-const store = require("./packages/ops/src/sns/sns-posts-store.cjs");
+const store = require(process.cwd() + "/packages/ops/src/sns/sns-posts-store.cjs");
 
 (async () => {
 const tweets = JSON.parse(fs.readFileSync("/tmp/x-tweets-all.json", "utf8"));
@@ -92,7 +94,8 @@ const snap = await (await fetch(`${R2}/app/ranking-items/all.json`)).json();
 const rankings = (snap.items || []).map((r) => ({ ranking_key: r.rankingKey, ranking_name: r.rankingName || r.title }));
 
 function parseEng(label) {
-  const m = { impressions: 0, replies: 0, reposts: 0, likes: 0, bookmarks: 0 };
+  const m = {};
+  label = (label ?? "").replace(/(\d),(?=\d{3}\b)/g, "$1");
   const re = [
     [/(\d+)\s*件の返信/, "replies"],
     [/(\d+)\s*件のリポスト/, "reposts"],
@@ -104,8 +107,8 @@ function parseEng(label) {
   return m;
 }
 
-// 時系列履歴は .claude/ 配下のファイルに蓄積（.claude/rules/data-storage.md）
-const snsStore = require("./packages/ops/src/sns/sns-metrics-store.cjs");
+// 時系列履歴は data/sns/metric-snapshots/ 配下のファイルに蓄積（.claude/rules/data-storage.md）
+const snsStore = require(process.cwd() + "/packages/ops/src/sns/sns-metrics-store.cjs");
 
 const fetchedAt = new Date().toISOString();
 // 最新値キャッシュは投稿台帳 posts.json のレコード列に updateById で書く
@@ -117,7 +120,7 @@ let matched = 0, urlUp = 0, capUp = 0, unmatched = 0;
     // Strategy 1: post_url の tweetId で完全一致
     const statusM = tw.u.match(/\/status\/(\d+)/);
     if (statusM) {
-      post = posts.find(p => p.post_url && p.post_url.includes(statusM[1]));
+      post = posts.find(p => p.post_url?.match(/\/status\/(\d+)/)?.[1] === statusM[1]);
     }
 
     // Strategy 2: stats47.jp URL in tweet text → content_key
@@ -144,14 +147,12 @@ let matched = 0, urlUp = 0, capUp = 0, unmatched = 0;
       }
     }
 
-    if (!post) { unmatched++; continue; }
+    if (!post || (post.domain === "buzz-map" && (!statusM || post.post_url?.match(/\/status\/(\d+)/)?.[1] !== statusM[1]))) { unmatched++; continue; }
     matched++;
     const eng = parseEng(tw.e);
     // post_url / caption は空のときだけ backfill、キャッシュ列は毎回更新（1 回の updateById にまとめる）
-    const patch = {
-      impressions: eng.impressions, likes: eng.likes, reposts: eng.reposts,
-      replies: eng.replies, bookmarks: eng.bookmarks, metrics_updated_at: fetchedAt,
-    };
+    if (!Object.keys(eng).length) continue;
+    const patch = { ...eng, metrics_updated_at: fetchedAt };
     if (!post.post_url && tw.u) { patch.post_url = tw.u; urlUp++; }
     if (!post.caption && tw.t.length > 10) { patch.caption = tw.t; capUp++; }
     store.updateById(post.id, patch);

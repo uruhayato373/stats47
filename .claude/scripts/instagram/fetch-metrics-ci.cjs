@@ -56,7 +56,7 @@ async function fetchInsights(mediaId) {
     );
     const result = {};
     for (const item of data.data || []) {
-      result[item.name] = item.values?.[0]?.value ?? item.value ?? 0;
+      result[item.name] = item.values?.[0]?.value ?? item.value ?? "";
     }
     return result;
   } catch {
@@ -86,12 +86,12 @@ async function main() {
       content_key: m.id, // media_id をプロキシとして使用
       fetched_at: FETCHED_AT,
       impressions: "",
-      reach: insights.reach || "",
-      views: insights.views || "",
-      likes: m.like_count || 0,
-      comments: m.comments_count || 0,
-      shares: insights.shares || "",
-      saves: insights.saved || "",
+      reach: insights.reach ?? "",
+      views: insights.views ?? "",
+      likes: m.like_count ?? "",
+      comments: m.comments_count ?? "",
+      shares: insights.shares ?? "",
+      saves: insights.saved ?? "",
       quotes: "",
     });
     saved++;

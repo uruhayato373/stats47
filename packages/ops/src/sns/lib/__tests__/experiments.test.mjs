@@ -145,3 +145,13 @@ test('新旧は同じ入力版・形式で一対一。参照先や講評がな�
     assert.throws(() => check([edits[0], { ...edits[1], ...bad }]), /新旧/);
   }
 });
+
+test('配信実験は公開168時間以上192時間未満の最新累積を保存期間全体から選ぶ', () => {
+  const plan = { ...trial, variants: [{...trial.variants[0], pilot:{}}] };
+  const at = (time, views) => ({ ...row(1,'09',views), fetched_at:'2026-11-'+time+':00Z', saves:'0', shares:'' });
+  const other = [at('07T23:59',5),at('09T00:00',25),at('15T07:00',40)];
+  const [r] = experimentResults([plan],posts,[...other,at('08T23:59',20),at('08T00:00',10)]);
+  assert.equal(r.views,40);
+  assert.deepEqual(r.day7,{ fetched:'2026-11-08T23:59:00Z', views:20, impressions:null, saves:0, shares:null });
+  assert.equal(experimentResults([plan],posts,other)[0].day7,null);
+});

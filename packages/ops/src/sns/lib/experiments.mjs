@@ -64,8 +64,18 @@ export function experimentResults(trials, posts, rows) {
         const age = latest
           ? Math.floor((Date.parse(latest.fetched_at) - start) / 86400000)
           : null;
-        const count = (key) => {
-          const value = latest?.[key];
+        // 週次の累積値が更新された後も、公開168〜192時間未満の記録で比較する。
+        const day7 = variant.pilot
+          ? observedPosts(
+              candidates.filter(
+                (r) =>
+                  Math.floor((Date.parse(r.fetched_at) - start) / 86400000) ===
+                  7
+              )
+            ).posts[0]
+          : null;
+        const count = (key, row = latest) => {
+          const value = row?.[key];
           return value != null &&
             String(value).trim() &&
             Number.isSafeInteger(Number(value)) &&
@@ -86,6 +96,15 @@ export function experimentResults(trials, posts, rows) {
           impressions: count('impressions'),
           saves: count('saves'),
           shares: count('shares'),
+          day7: day7
+            ? {
+                fetched: day7.fetched_at,
+                views: count('views', day7),
+                impressions: count('impressions', day7),
+                saves: count('saves', day7),
+                shares: count('shares', day7),
+              }
+            : null,
         });
       }
     }

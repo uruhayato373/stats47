@@ -1,3 +1,4 @@
+import { SnsPilot } from './sns-pilot';
 import { judgments } from '@/lib/sns-assessment';
 import { ReviewPlayback, ComparisonGrid } from './review-playback';
 import { AssessmentForm } from './assessment-form';
@@ -61,6 +62,7 @@ export function SnsExperiments() {
           点　人の作業時間を記録済み{' '}
           {variants.filter((v) => v.minutes != null).length} 点
         </p>
+        <SnsPilot trials={trials} />
         {trials.map((t) => (
           <section
             id={'trial-' + t.ideaId + '-' + t.inputHash.slice(0, 12)}

@@ -2,7 +2,7 @@ import "server-only";
 
 import path from "node:path";
 import fs from "node:fs";
-import { addDays, jstDateOf } from "@stats47/ops/metrics/periods.mjs";
+import { addDays, isoWeekOf, jstDateOf } from "@stats47/ops/metrics/periods.mjs";
 
 import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
 import { loadAll, type Post } from "./posts-store";
@@ -60,6 +60,32 @@ function readPeriod(base: string, posts: Post[]) {
   return { periodStart, periodEnd, media };
 }
 
+// 配信後に最新の28日窓が移動しても、判定時の保存分を参照する。
+export function taggedAt(periodEnd: string) {
+  const base = path.join(datasetDir("ga4.snapshots"), isoWeekOf(periodEnd), "sns-inbound");
+  return readTagged(base, { periodStart: addDays(periodEnd, -27), periodEnd });
+}
+
+function readTagged(base: string, current: {periodStart: string; periodEnd: string}) {
+  return wrap(() => {
+    if (!fileExists(base + ".meta.json") && !fileExists(base + ".csv")) return null;
+    const {periodStart, periodEnd, rows} = readDomestic(base);
+    if (current.periodStart !== periodStart || current.periodEnd !== periodEnd)
+      throw Error("SNSのリンク別集計の期間が一致しません");
+    const seen = new Set<string>();
+    return rows.map(r => {
+      const source = String(r.sessionSource), campaign = String(r.sessionCampaignName), content = String(r.sessionManualAdContent);
+      if (!["x", "instagram", "threads"].includes(source) || r.sessionMedium !== "social" ||
+        ![r.sessionCampaignName,r.sessionManualAdContent].every(v => v != null && /^[a-zA-Z0-9][a-zA-Z0-9_-]*$/.test(String(v))))
+        throw Error("SNSのUTM項目を確認できません");
+      const id = [source, campaign, content].join("/");
+      if(seen.has(id)) throw Error("SNSのUTM組み合わせが重複しています");
+      seen.add(id);
+      return {source, campaign, content, sessions:Number(r.sessions), engaged:Number(r.engagedSessions), views:Number(r.screenPageViews)};
+    }).sort((a,b) => b.views-a.views);
+  });
+}
+
 /** 週次保存の28日窓。4つ前のファイルとは限らないので、日付が連続する窓だけ比較する。 */
 export function snsReferrals() {
   return wrap(() => {
@@ -75,24 +101,7 @@ export function snsReferrals() {
       const base = files.find((f) => fileExists(f + ".meta.json") && readJson<Meta>(f + ".meta.json").periodEnd === previousEnd);
       return base ? readPeriod(base, posts) : null;
     });
-    const tagged = wrap(() => {
-      const base = path.join(path.dirname(latest), "sns-inbound");
-      if (!fileExists(base + ".meta.json") && !fileExists(base + ".csv")) return null;
-      const {periodStart, periodEnd, rows} = readDomestic(base);
-      if (current.periodStart !== periodStart || current.periodEnd !== periodEnd)
-        throw Error("SNSのリンク別集計の期間が一致しません");
-      const seen = new Set<string>();
-      return rows.map(r => {
-        const source = String(r.sessionSource), campaign = String(r.sessionCampaignName), content = String(r.sessionManualAdContent);
-        if (!["x", "instagram", "threads"].includes(source) || r.sessionMedium !== "social" ||
-          ![r.sessionCampaignName,r.sessionManualAdContent].every(v => v != null && /^[a-zA-Z0-9][a-zA-Z0-9_-]*$/.test(String(v))))
-          throw Error("SNSのUTM項目を確認できません");
-        const id = [source, campaign, content].join("/");
-        if(seen.has(id)) throw Error("SNSのUTM組み合わせが重複しています");
-        seen.add(id);
-        return {source, campaign, content, sessions:Number(r.sessions), engaged:Number(r.engagedSessions), views:Number(r.screenPageViews)};
-      }).sort((a,b) => b.views-a.views);
-    });
+    const tagged = readTagged(path.join(path.dirname(latest), "sns-inbound"), current);
     return { current, previous, tagged };
   });
 }

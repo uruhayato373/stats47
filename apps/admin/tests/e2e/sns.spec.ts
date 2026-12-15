@@ -215,6 +215,13 @@ test('内部比較で同じ問いの画像・動画・着地先を確認でき�
   if(process.env.SNS_REVIEW_REQUIRED==='1')expect(mediaCount).toBe(30);
   await expect(panel.getByText('講評と変更点',{exact:true})).toHaveCount(8);
   await expect(panel.getByRole('group',{name:'比較の並べ方'})).toHaveCount(4);
+  const pilot = panel.locator('#pilot');
+  await expect(pilot.locator('article')).toHaveCount(4);
+  for(const detail of await pilot.locator('summary').all())await detail.click();
+  await expect(pilot.locator('details').filter({hasText:'utm_source=x'})).toHaveCount(2);
+  await expect(pilot.locator('details').filter({hasText:'utm_content=profile'})).toHaveCount(2);
+  await expect(pilot).not.toContainText('{{url}}');
+  expect(await pilot.evaluate(el=>el.scrollWidth<=el.clientWidth+1)).toBe(true);
   const plans=panel.getByText('誘導と計測の確認（国内28日）',{exact:true});
   await expect(plans).toHaveCount(4);
   for(const plan of await plans.all())await plan.click();
