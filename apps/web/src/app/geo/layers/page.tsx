@@ -4,7 +4,7 @@ import { GIS_DATASETS } from '@stats47/gis/mlit-ksj/catalog';
 import { ExternalAnchor } from "@/components/atoms/ExternalAnchor";
 import Link from '@/components/atoms/SiteLink';
 import { ContentDisclosure } from '@/components/content';
-import { Breadcrumbs, PageHeader, PageShell } from '@/components/layout';
+import { Breadcrumbs, PageHeader, PageShell, PanelGrid } from '@/components/layout';
 import { SectionHeader } from '@/components/section';
 import { SurfaceCard } from '@/components/surface';
 
@@ -65,8 +65,8 @@ export default async function GeoLayersPage() {
         className="mb-4"
       />
       <GeoSourceNavigation catalog={catalog} mobile />
-      <section className="mb-8" aria-label="公開GIS一覧">
-        <ContentDisclosure title="画像の読み方・出典" className="mb-4">
+      <PanelGrid as="section" aria-label="公開GIS一覧">
+        <ContentDisclosure title="画像の読み方・出典">
           <p className="text-sm leading-relaxed">
             画像はカードに記した範囲の表示例です。全国図・都道府県・地域の拡大図では縮尺が異なり、点の数や面積をカード間で比較できません。配布区画の一部だけを使う場合もあります。空白はデータの不存在や安全を意味しません。
           </p>
@@ -95,7 +95,7 @@ export default async function GeoLayersPage() {
             公開GIS一覧を取得できませんでした。再読み込みしてください。
           </p>
         )}
-      </section>
+      </PanelGrid>
       <SectionHeader title="人口との重ね合わせに使う3つの表示" />
       <GeoLayerCards />
       <p className="mt-4 text-xs leading-relaxed text-muted-foreground">

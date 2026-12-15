@@ -1030,6 +1030,7 @@ updated: 2026-12-15
 - **完了条件**: 公開 R2 が不調でも、関係の無い PR の必須チェックが落ちない。
 - **2026-11-30 オーナー判断 (判断表)**: (b)。理由: (a) は例外の追加が禁止
 - **観測 (2026-12-16)** 2026-12-16: オーナー判断 (b) を実装した。パックの固定データの前処理は、成功したら PACK_SNAPSHOT_FALLBACK_DIR に写しを置き、公開 R2 の取得に失敗したときだけ全パックそろった前回分で続ける (そろっていなければ従来どおり止まる。skip と例外は足していない)。取得は最初の失敗で打ち切る。PR の検査・develop の検査・週次の全検査の 3 つに actions/cache を配線した (main 向けの PR が復元できるのは自分の ref と main のキャッシュだけなので、main で走る週次が要る)。手元で R2_PUBLIC_FETCH_URL=http://127.0.0.1:9 を再現し、packages/product-factory の 61 ファイル 615 件が 14 秒で通過。残り: ① develop の run でキャッシュの保存と復元を確かめる ② 週次が main で 1 回走るまで main 向けの PR には前回分が無い ③ Build Check の R2 読み取り件数と所要の測定は未着手
+- **観測 (2026-12-16)** 2026-12-16: ① 済み。develop の run 49665719214 が保存したキャッシュを次の run 49668004692 が復元し、単体テストまで全段成功した。残りは ② main で週次が 1 回走ること ③ Build Check が公開 R2 の不調で落ちるかの確認
 
 ### [BLOG-QUESTION-ANSWER-01] 「〜が最も少ない県はどこ」の質問形の検索に、答えを冒頭に置いた記事で応える
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-10-28] [領域:サイト]
@@ -1544,6 +1545,7 @@ updated: 2026-12-15
 - **追加 (2026-11-26・本番デプロイ 45817142016 の後のスモークテスト run 45820304500)**: `/themes/education-culture` の selection-controls が 1 回落ちて再実行で通った (不安定)。続けて落ちるなら原因を調べる。`/geo` のレールと `/areas` の失敗は、どちらも 11-20 の意図した変更にテストが追従していなかったので、2026-11-27 にテストを直した。
 - **追補 (2026-12-03・管理画面)**: `npm run test:e2e -w apps/admin` の全体の実行で、1 回に 1 件ほど React のハイドレーションの不一致が WebServer のログに出る (テストは通る。2 回の実行の両方で出て、変更前から出ていた)。差分は上部バー `SiteHeader` のパンくずで、サーバーは 1 項目、ブラウザは `/domains/plan` へのリンクを先頭にした 2 項目を描いている (`navTrail` がサーバーとブラウザで違う現在地を返している)。`/plan/no-such-page` と変えた 6 画面では再現しなかった。どのテストの画面かを `PWDEBUG` か `DEBUG=pw:browser` でログに URL を出して特定し、`navTrail` に渡す pathname / searchParams の食い違いを直す。完了条件: e2e の全体の実行で Hydration の行が 0。
 - **観測 (2026-12-12・W49 週次監査 internal-links)**: 記事本文の壊れリンクは 0 だが、ページ側の生成リンクが 4/6665 件壊れている (`.local/weekly-audits/2026-12-12/internal-links.log`)。参照元の route から生成元 (タグ・県ページ・テーマの台帳) を直す。
+- **観測 (2026-12-16)** 2026-12-16: /geo/layers の検索欄・件数とカードを線の格子の別のセルに分けた (GeoSourceDirectory.tsx・geo/layers/page.tsx)。1440px と 375px の開発サーバーで、入力欄の線が外枠・右レールの線と離れたことを画面で確認し、下の登録カタログの一覧も同じ格子になった。12-12 の監査で壊れていた内部リンク 4 件 (local-bond-balance-municipal・single-mother-households-1-child・total-expenditure-municipal・waste-per-capita-per-day) は、その後の公開で 4 件とも本番 200。残り: 地図の章の注記の置き場・SourcesSheet の文言・本番での axe の再確認・ブログのタグのピルと区切り線・管理画面のハイドレーションの不一致
 
 ### [BLOG-FIGURE-FOLLOWUP-01] ブログの図の型に残る不具合 (第 3 波の実行で見つけた分)
 タグ: [コンテンツ品質] [種類:不具合] [実行:sweep] [起票:2026-11-14] [領域:サイト]
@@ -2288,6 +2290,7 @@ updated: 2026-12-15
 - **完了条件**: 新しい年が R2 に入った翌週に、AI 解説が作り直しの対象になり、古い年の記事が一覧とキューに出て、計算型のランキングとテーマの比較カードが新しい年を描く。加えて、一覧の件数が週次で減っていく。
 - **観測 (2026-12-16)** 2026-12-16: 残りの (a) chicken-consumption-quantity を 2025 年の値と 2007〜2025 年の 19 年分の順位の集計で書き直し、critic PASS・quality-gate 0 件で送り箱に置いた (published: false、公開はオーナーの承認待ち)。豚肉が多い県ほど鶏肉が少ないという旧稿の仮説は 5 年平均の相関 -0.18 で支持されなかったので外し、牛肉との相関 0.61 (2025 年) に替えた。(c) の automotive-industry-transformation-map と (d) のうち manufacturing-aichi-dominance も差し替え稿を送り箱に置いた (76f3b9173)。次の 1 段: (b) food-trio-prefecture-map を結論から書き直す
 - **観測 (2026-12-16)** 2026-12-16: 残りの (b) food-trio-prefecture-map を結論から書き直した。1 年の順位で宮城と宮崎を対比する構成をやめ、豆腐・焼酎・昆布が同じ年に 3 つとも 10 位以内に入った回数 (19 年で延べ 31 回、青森県 10 回、2017 年以降は 9 回に減る) を軸にした。critic PASS で、MAJOR 2 件 (2016 年までに 22 回が集中すること・対比の言い切り) は反映済み、quality-gate 0 件。送り箱に未公開で置いた。次の 1 段: (d) の残り 6 本 (manufacturing-productivity・pharma-medical-device-production-map・welfare-expenses-squeeze・prefectural-debt-future-burden・library-museum-cultural-capital・local-tax-regional-gap) の図を手で取り直す
+- **観測 (2026-12-16)** 2026-12-16: (d) の残り 6 本を指標の最新年と突き合わせた。welfare-expenses-squeeze (2022)・library-museum-cultural-capital (2020〜2021)・local-tax-regional-gap (2022) は元の統計の最新年と同じで、直す必要がない。manufacturing-productivity も、社会・人口統計体系の 1 人当たり・1 事業所当たりの出荷額 (#C04401・#C04404) が 2023 年までしか無いので最新 (e-Stat で確認)。prefectural-debt-future-burden は県債が 2022 年のままで、混ぜている高齢化率だけ 2025 年があるが、年を離す更新はしない。pharma-medical-device-production-map は全国の製造品出荷額を 10 分の 1 で書いていた (本文と図で 37.3 兆円。正しくは 373.2 兆円。全公開記事 981 本を調べ、同じ誤りはこの 1 本だけ)。化学工業での代用もやめ、2024 年の医薬品製剤製造業 (経済構造実態調査 0004068341) で書き直し中。(d) はこれで終わり
 
 ### [GEO-LOW-ELEV-MANIFEST-SHA-01] 標高の低い土地の Geo 分析の manifest が SHA 照合の対象外になっている
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:npm run -s geo:audit-low-elevation] [起票:2026-10-08] [領域:データ]
