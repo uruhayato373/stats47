@@ -30,7 +30,7 @@ export interface SpecEditorialInput {
   readerQuestions?: readonly unknown[];
   caveats?: readonly unknown[];
   surveyCycle?: { intervalYears: number; anchorYear?: number };
-  spec?: { method: string; frequency: string; period: string };
+  spec?: { method: string; frequency: string; period: string; referenceDate?: string };
 }
 
 export interface SpecCalendarInput {
@@ -136,6 +136,9 @@ function yearRangeOf(metrics: readonly SpecMetricInput[]): { from: number; to: n
   return { from: Math.min(...all), to: Math.max(...all) };
 }
 
+/** 年度の境目の日付 */
+const FISCAL_BOUNDARY_DATE = /(?<!\d)(?:3月31日|4月1日)/;
+
 export function buildSurveySpecs(inputs: SurveySpecInputs): SurveySpec[] {
   const editorial = new Map(inputs.editorial.map((e) => [e.surveyId, e]));
   const calendar = new Map(inputs.calendar.map((e) => [e.surveyId, e]));
@@ -157,9 +160,13 @@ export function buildSurveySpecs(inputs: SurveySpecInputs): SurveySpec[] {
     const themeCount = tax?.themeKeys.length ?? 0;
     const blogCount = tax?.blogSlugs.length ?? 0;
     const period = ed?.spec?.period;
-    // 年度の調査は年度の指標、暦年・時点の調査は暦年の指標になる。other は判定しない
+    // 年度の調査は年度の指標、暦年・時点の調査は暦年の指標になる。other は判定しない。
+    // 時点が3月31日か4月1日の調査は、年度で呼んでも正しい (2024年3月31日現在は2023年度末) ので食い違いにしない
+    const isFiscalBoundary = period === "point-in-time" && FISCAL_BOUNDARY_DATE.test(ed?.spec?.referenceDate ?? "");
     const conflict =
-      period === "fiscal-year" ? yearFormats.calendar > 0 : period === "calendar-year" || period === "point-in-time" ? yearFormats.fiscal > 0 : false;
+      period === "fiscal-year"
+        ? yearFormats.calendar > 0
+        : (period === "calendar-year" || period === "point-in-time") && !isFiscalBoundary && yearFormats.fiscal > 0;
 
     const gaps: GapKind[] = [];
     // 公開中の指標が無い調査は読者に見えないので、欠けを数えない

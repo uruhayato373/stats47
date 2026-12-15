@@ -32,7 +32,7 @@ export const treatmentRateHypertensionInpatient: MetricConfig = {
     "from": 2023,
     "to": 2023,
   },
-  "yearFormat": "fiscal",
+  "yearFormat": "calendar",
   "calculation": {
     "isCalculated": false,
     "normalizationOptions": [

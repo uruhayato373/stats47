@@ -115,6 +115,21 @@
       "survey": "農業経営統計調査",
       "yearFormat": "calendar",
       "evidence": "2026-11-25 に農林水産省のページで表題「令和6年農業経営統計調査（営農類型別経営統計）の民間委託による調査実施状況等」(年で呼ぶ) と、営農類型別経営統計の公表の一覧が「令和2年」「令和3年」「令和4年」(年) で並ぶことを確認 (https://www.maff.go.jp/j/tokei/kouhyou/noukei/index.html、https://www.maff.go.jp/j/tokei/kouhyou/noukei/einou/index.html)。期間は 年計。農産物生産費統計 (同じ調査の別の統計) の年の呼び方は確かめていない"
+    },
+    {
+      "survey": "介護サービス施設・事業所調査",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-15 に厚生労働省の調査のページで表題「令和８（2026）年介護サービス施設・事業所調査」「平成23年介護サービス施設・事業所調査」(年で呼ぶ) を確認 (https://www.mhlw.go.jp/toukei/list/24-22-2.html)。期間は 9月中・9月30日 24時・10月1日"
+    },
+    {
+      "survey": "耕地及び作付面積統計",
+      "yearFormat": "calendar",
+      "evidence": "2026-12-15 に農林水産省の公表一覧で表題「令和8年耕地面積（7月15日現在）」と、耕地及び作付面積統計の一覧が「令和7年」「令和6年」(年) で並ぶことを確認 (https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/menseki/index.html)。期間は 7月15日"
+    },
+    {
+      "survey": "保育所等関連状況取りまとめ",
+      "yearFormat": "fiscal",
+      "evidence": "2026-12-15 にこども家庭庁の一覧のページで「各年度の保育所等の定員や待機児童の状況」と、「令和8年度」「令和7年度」(年度) で並ぶことを確認 (https://www.cfa.go.jp/policies/hoiku/torimatome/)。期間は 4月1日で、年で呼んでも年度で呼んでも同じ数字になる"
     }
   ],
   "itemOverrides": [
@@ -284,18 +299,6 @@
       "reason": "C310510 期間「センサス 実施年の 2月1日」(農林業センサス、農業センサス) は年度か暦年か決まらない"
     },
     {
-      "key": "cultivated-area",
-      "reason": "C3107 期間「7月15日」(耕地及び作付面積統計) は年度か暦年か決まらない"
-    },
-    {
-      "key": "cultivated-land-area-per-household",
-      "reason": "C3107 期間「7月15日」(耕地及び作付面積統計) は年度か暦年か決まらない"
-    },
-    {
-      "key": "cultivated-land-area-ratio",
-      "reason": "C3107 期間「7月15日」(耕地及び作付面積統計) は年度か暦年か決まらない"
-    },
-    {
       "key": "elderly-on-public-assistance-per-1000-65plus",
       "reason": "J110702 期間「7月31日」(被保護者調査) は年度か暦年か決まらない"
     },
@@ -348,20 +351,12 @@
       "reason": "F3312 期間「6月末日までの計」(新規学卒者（高校・中学）の職業紹介状況) は年度か暦年か決まらない、F3302 期間「6月末日までの計」(新規学卒者（高校・中学）の職業紹介状況) は年度か暦年か決まらない"
     },
     {
-      "key": "home-helper-users-per-office",
-      "reason": "J230156 期間「9月」(介護サービス施設・事業所調査) は年度か暦年か決まらない"
-    },
-    {
       "key": "japanese-entries",
       "reason": "A5201 期間「前年10月から当年9月」(人口推計) は年度か暦年か決まらない"
     },
     {
       "key": "kindergarten-education-diffusion-rate",
       "reason": "指標 #E0910101 が指標計算式のページに無い"
-    },
-    {
-      "key": "land-productivity-per-ha",
-      "reason": "C3107 期間「7月15日」(耕地及び作付面積統計) は年度か暦年か決まらない"
     },
     {
       "key": "life-expectancy-0-female",
@@ -422,14 +417,6 @@
     {
       "key": "nursery-education-diffusion-rate",
       "reason": "指標 #E0910102 が指標計算式のページに無い"
-    },
-    {
-      "key": "nursery-waiting-children-count",
-      "reason": "J250502 期間「4月1日」(保育所等関連状況取りまとめ) は年度か暦年か決まらない"
-    },
-    {
-      "key": "nursing-home-residents-per-1000-65plus",
-      "reason": "J230125 期間「9月30日 24時」(介護サービス施設・事業所調査) は年度か暦年か決まらない"
     },
     {
       "key": "resident-registry-households-japanese",

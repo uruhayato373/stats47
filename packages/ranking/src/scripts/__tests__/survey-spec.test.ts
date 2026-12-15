@@ -58,6 +58,19 @@ describe("buildSurveySpecs", () => {
     expect(withSpec("other", "fiscal")).toBe(false);
   });
 
+  it("3月31日・4月1日の時点の調査は、年度で呼ぶ指標があっても食い違いにしない (都市計画は令和6年3月31日現在が2023年度)", () => {
+    const conflictAt = (referenceDate: string) =>
+      buildSurveySpecs(
+        inputs({
+          metrics: [metric({ yearFormat: "fiscal" })],
+          editorial: [{ surveyId: "s1", spec: { method: "administrative", frequency: "annual", period: "point-in-time", referenceDate } }],
+        }),
+      )[0].gaps.includes("year-format-conflict");
+    expect(conflictAt("調査実施年の3月31日現在")).toBe(false);
+    expect(conflictAt("毎年4月1日現在")).toBe(false);
+    expect(conflictAt("毎年10月1日現在")).toBe(true);
+  });
+
   it("別 ID の調査は、ハブの ID に書いた編集情報を使う (家計調査の household-survey)", () => {
     const [spec] = buildSurveySpecs(inputs({ editorial: [{ surveyId: "hub" }], hubAliases: { s1: "hub" } }));
     expect(spec.gaps).not.toContain("editorial");
