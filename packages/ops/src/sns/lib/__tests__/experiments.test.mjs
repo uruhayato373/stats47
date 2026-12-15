@@ -96,3 +96,20 @@ test('同形式の別案を識別し、重複IDのある企画を拒否', () => 
     /見本IDの重複/
   );
 });
+
+test('見出し比較は表記揺れだけの案と異なる媒体の投稿を拒否する', () => {
+  const variants = trial.variants.map((v, i) => ({
+    ...v,
+    id: 'hook-' + i,
+    format: 'video',
+    headline: i ? '全国 ５５' : '全国55',
+  }));
+  const pair = { ...trial, channel: 'instagram', variants };
+  assert.throws(() => experimentResults([pair], posts, []), /見出し/);
+  variants[1].headline = 'もう一つの問い';
+  assert.throws(
+    () => experimentResults([{ ...pair, channel: 'x' }], posts, []),
+    /媒体/
+  );
+  assert.equal(experimentResults([pair], posts, []).length, 2);
+});

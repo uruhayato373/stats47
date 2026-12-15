@@ -207,13 +207,15 @@ test('内部比較で同じ問いの画像・動画・着地先を確認でき�
   await page.goto('/channel/image-templates/review#experiments');
   const panel = page.locator('#experiments');
   await expect(panel).toContainText('型の採用と投稿の承認は別');
-  await expect(panel.getByRole('heading', { level: 3 })).toHaveCount(5);
-  await expect(panel.getByRole('link', { name: /着地先/ })).toHaveCount(6);
+  await expect(panel.getByRole('heading', { level: 3 })).toHaveCount(9);
+  await expect(panel.getByRole('link', { name: /着地先/ })).toHaveCount(10);
   await expect(page.locator('#shared-assets')).toContainText('素材欠損');
   await expect(panel.getByRole('button',{name:/配信|投稿|予約/})).toHaveCount(0);
   const mediaCount = await panel.locator('img, video').count();
-  if(process.env.SNS_REVIEW_REQUIRED==='1')expect(mediaCount).toBe(14);
-  if (mediaCount === 14) {
+  if(process.env.SNS_REVIEW_REQUIRED==='1')expect(mediaCount).toBe(22);
+  if (mediaCount === 22) {
+    await expect(panel.getByRole('img',{name:/全国55のうち/})).toHaveCount(1);
+    await expect(panel.getByLabel(/東京と大阪、差は１か所/)).toHaveCount(1);
     const maps = panel
       .locator('section')
       .filter({ hasText: 'TIMELINE' })
@@ -251,7 +253,7 @@ test('内部比較で同じ問いの画像・動画・着地先を確認でき�
         .toBe(true);
     }
   }
-  expect(mediaCount+await panel.getByText('この版の見本は未生成です。').count()).toBe(14);
+  expect(mediaCount+await panel.getByText('この版の見本は未生成です。').count()).toBe(22);
   if (mediaCount) {
     await panel.getByRole('button',{name:/評価を記録|評価を編集|見本変更・再審査/}).first().click();
     await expect(panel.getByLabel('統計・年・地域と着地先が一致').first()).toBeVisible();

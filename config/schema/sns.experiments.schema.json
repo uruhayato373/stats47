@@ -172,32 +172,17 @@
                       }
                     }
                   }
+                },
+                "headline": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 18
                 }
               }
             },
             "uniqueItems": true,
             "minItems": 2,
-            "maxItems": 3,
-            "allOf": [
-              {
-                "contains": {
-                  "properties": {
-                    "format": {
-                      "const": "still"
-                    }
-                  }
-                }
-              },
-              {
-                "contains": {
-                  "properties": {
-                    "format": {
-                      "const": "video"
-                    }
-                  }
-                }
-              }
-            ]
+            "maxItems": 3
           },
           "years": {
             "type": "array",
@@ -207,6 +192,12 @@
               "type": "integer",
               "minimum": 1900
             }
+          },
+          "channel": {
+            "enum": [
+              "x",
+              "instagram"
+            ]
           }
         },
         "if": {
@@ -230,7 +221,117 @@
               "years"
             ]
           }
-        }
+        },
+        "allOf": [
+          {
+            "if": {
+              "required": [
+                "channel"
+              ]
+            },
+            "then": {
+              "properties": {
+                "variants": {
+                  "maxItems": 2,
+                  "items": {
+                    "required": [
+                      "headline"
+                    ]
+                  }
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "variants": {
+                  "allOf": [
+                    {
+                      "contains": {
+                        "properties": {
+                          "format": {
+                            "const": "still"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "contains": {
+                        "properties": {
+                          "format": {
+                            "const": "video"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "items": {
+                    "not": {
+                      "required": [
+                        "headline"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "channel"
+              ],
+              "properties": {
+                "channel": {
+                  "const": "x"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "series": {
+                  "const": "map"
+                },
+                "variants": {
+                  "items": {
+                    "properties": {
+                      "format": {
+                        "const": "still"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "channel"
+              ],
+              "properties": {
+                "channel": {
+                  "const": "instagram"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "series": {
+                  "const": "race"
+                },
+                "variants": {
+                  "items": {
+                    "properties": {
+                      "format": {
+                        "const": "video"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
       },
       "uniqueItems": true
     }

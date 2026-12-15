@@ -149,3 +149,11 @@ it('保留企画の採用とファイル差し替え後の保存を拒否する'
   fs.writeFileSync(path.join(root, '.local/video-review', name), 'new');
   expect((await patch(revision, { result: 'revise' })).status).toBe(409);
 });
+
+it('入力とファイルが同じでも見出し変更後の旧見本は評価できない', async () => {
+  const trial = await load();
+  const { reviewSample } = await import('@/lib/server/sns-experiments');
+  expect(
+    reviewSample(trial, { ...trial.variants[0], headline: '地域の違いは？' })
+  ).toBeNull();
+});

@@ -154,3 +154,42 @@ test('順位入れ替え時は数字を隠し、同じ高さに2つの地名を�
   expect(moving.match(/opacity="0">[0-9.]*%/g)).toHaveLength(3);
   expect(frame(1.65)).toContain('opacity="1">81.0%');
 });
+
+test('市区町村の着色は15%ちょうどを含み、昼夜同数を除外する', async () => {
+  const { mapTopics } = await import('../../features/sns-review/topics');
+  const child = mapTopics['young-population-ratio'].matches;
+  const day = mapTopics['day-time-population-ratio'].matches;
+  expect([14.999, 15, 15.01].map(child)).toEqual([false, true, true]);
+  expect([99.9, 100, 100.1].map(day)).toEqual([false, false, true]);
+});
+test('見出しの根拠を確かめ、冒頭の比較後は同じ観測年から同じ見出しを作る', async () => {
+  const { validateRace } = await import('../../features/sns-review/topics');
+  const { raceCaption } = await import('../../features/sns-review/History');
+  const history = [1996, 1997, 2007, 2017, 2018, 2023].map((year, i) => ({
+    year,
+    values: { '13': 10, '27': i > 0 && i < 4 ? 12 : 9, '01': 5 },
+  }));
+  const base = {
+    countRace: 'public-bath-count' as const,
+    series: 'race',
+    question: '首位は？',
+    year: 2023,
+    paths: [],
+    values: [],
+    count: 0,
+    total: 0,
+    history,
+  };
+  const caption = (headline: string, t: number) =>
+    raceCaption({ ...base, headline }, t);
+  expect(() => validateRace(base.countRace, history)).not.toThrow();
+  expect(caption('Ａ', 0)).toBe('Ａ');
+  expect(caption('Ｂ', 1.55)).toBe('Ｂ');
+  expect(caption('Ａ', 2.3)).toBe('大阪が東京を逆転');
+  expect(caption('Ａ', 7.1)).toBe('東京が大阪を逆転');
+  expect(caption('Ａ', 9.5)).toBe('2023年度は東京が１位');
+  for (let n = 39; n < 240; n++)
+    expect(caption('Ａ', n / 24)).toBe(caption('Ｂ', n / 24));
+  history[0].values['13'] = 11;
+  expect(() => validateRace(base.countRace, history)).toThrow(/首位交代/);
+});

@@ -11,6 +11,7 @@ import { fileExists, readJson, statePath, wrap } from './state-io';
 
 export type Trial = {
   series: 'map' | 'race' | 'timeline' | 'life' | 'quiz';
+  channel?: 'x' | 'instagram';
   ideaId: string;
   question: string;
   year: number;
@@ -19,6 +20,7 @@ export type Trial = {
   review: 'pending' | 'hold' | 'still' | 'video' | 'both' | 'retired';
   note: string;
   variants: {
+    headline?: string;
     id: string;
     label: string;
     assessment?: Assessment;
@@ -33,6 +35,7 @@ interface Manifest {
     ideaId: string;
     inputHash: string;
     question: string;
+    headline?: string;
     id: string;
     sha256: string;
     file: string;
@@ -50,6 +53,7 @@ export function reviewSample(trial: Trial, variant: Trial['variants'][number]) {
       item.ideaId === trial.ideaId &&
       item.inputHash === trial.inputHash &&
       item.question === trial.question &&
+      item.headline === variant.headline &&
       item.id === variant.id &&
       item.file === name
   );

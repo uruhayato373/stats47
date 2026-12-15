@@ -1,4 +1,5 @@
-import { History, type Snapshot } from './History';
+import { mapTopics, type MapTopic, type CountRace } from './topics';
+import { History, raceCaption, type Snapshot } from './History';
 import React, { useRef, useLayoutEffect } from 'react';
 import { labelDefects } from './legibility';
 import {
@@ -21,6 +22,10 @@ export type StoryData = {
   question: string;
   year: number;
   design?: string;
+  headline?: string;
+  topic?: MapTopic;
+  detail?: string;
+  countRace?: CountRace;
   history?: Snapshot[];
   names?: Record<string, string>;
   paths: { code?: string; d: string; fill: string; inset: boolean }[];
@@ -192,17 +197,25 @@ function Geography({
   video: boolean;
 }) {
   const map = data.series === 'map';
+  const childrenMap = data.topic === 'young-population-ratio';
   const zoom = map && video ? ease(t, 2.0, 4.8) : 0;
   const k = 1 + zoom * 10;
   const reveal = map ? ease(t, 4.7, 5.1) : ease(t, 5, 5.4);
   const colors = map ? [pink, dark.land, dark.ink2] : ramp;
-  const labels = map
-    ? ['増加', '横ばい・減少', '対象外']
-    : ['70%未満', '70%台', '80%台', '90%以上'];
+  const labels = data.topic
+    ? mapTopics[data.topic].legend
+    : map
+      ? ['増加', '横ばい・減少', '対象外']
+      : ['70%未満', '70%台', '80%台', '90%以上'];
   const focus = map ? pink : dark.accentInfra;
   return (
     <>
       <defs>
+        {childrenMap && (
+          <clipPath id="okinawa-main">
+            <rect x={734} y={800} width={292} height={218} rx={12} />
+          </clipPath>
+        )}
         <clipPath id="atlas">
           <rect x={46} y={271} width={988} height={769} rx={32} />
         </clipPath>
@@ -230,7 +243,52 @@ function Geography({
               strokeLinejoin="round"
             />
           ))}
+          {childrenMap &&
+            data.paths
+              .filter((p) => p.fill === pink)
+              .map(({ d }, i) => (
+                <path
+                  key={'outline' + i}
+                  d={d}
+                  fill={pink}
+                  stroke={pink}
+                  strokeWidth={1.5}
+                  strokeLinejoin="round"
+                />
+              ))}
         </g>
+        {childrenMap && (
+          <g>
+            <rect
+              x={734}
+              y={743}
+              width={292}
+              height={275}
+              rx={12}
+              fill={dark.sea}
+              stroke={dark.landLine}
+              strokeWidth={3}
+            />
+            <text x={880} y={790} fontSize={35} textAnchor="middle">
+              沖縄本島周辺
+            </text>
+            <g clipPath="url(#okinawa-main)">
+              <g transform="translate(880 904) scale(16) translate(-200.5 -358.5)">
+                {data.paths
+                  .filter((p) => p.inset)
+                  .map(({ d, fill }, i) => (
+                    <path
+                      key={i}
+                      d={d}
+                      fill={fill}
+                      stroke={dark.ink2}
+                      strokeWidth={0.09}
+                    />
+                  ))}
+              </g>
+            </g>
+          </g>
+        )}
         <g opacity={1 - zoom}>
           <rect
             x={84}
@@ -249,7 +307,7 @@ function Geography({
         {map && (
           <g opacity={1 - zoom}>
             <text x={83} y={607} fontSize={42}>
-              増加した地域の割合
+              {data.topic ? '該当する地域の割合' : '増加した地域の割合'}
             </text>
             <text x={78} y={740} fontFamily={number} fontSize={135} fill={pink}>
               {((100 * data.count) / data.total).toFixed(1)}
@@ -325,7 +383,7 @@ function Geography({
         {labels.map((text, i) => (
           <g
             key={text}
-            transform={`translate(${map ? [0, 245, 635][i] : i * 248} 0)`}
+            transform={`translate(${map ? [0, 267, 704][i] : i * 248} 0)`}
           >
             <rect
               y={-30}
@@ -344,7 +402,7 @@ function Geography({
         {map ? (
           <g fontSize={49}>
             <text y={78}>
-              全国で増加{' '}
+              {data.topic ? '全国で' : '全国で増加'}{' '}
               <tspan fontFamily={number} fontSize={76} fill={focus}>
                 {data.count}
               </tspan>{' '}
@@ -353,19 +411,25 @@ function Geography({
                 ／ {data.total.toLocaleString('ja-JP')} 地域
               </tspan>
             </text>
-            {['つくば市', '流山市'].map((city, i) => (
-              <text
-                key={city}
-                x={i * 512}
-                y={165}
-                opacity={ease(t, 4.7 + i * 1.45, 5.1 + i * 1.45)}
-              >
-                {city}{' '}
-                <tspan fill={focus} fontFamily={number} fontSize={59}>
-                  +{data.values[i].toFixed(2)}%
-                </tspan>
+            {data.topic ? (
+              <text y={163} fontSize={44}>
+                {data.detail}
               </text>
-            ))}
+            ) : (
+              ['つくば市', '流山市'].map((city, i) => (
+                <text
+                  key={city}
+                  x={i * 512}
+                  y={165}
+                  opacity={ease(t, 4.7 + i * 1.45, 5.1 + i * 1.45)}
+                >
+                  {city}{' '}
+                  <tspan fill={focus} fontFamily={number} fontSize={59}>
+                    +{data.values[i].toFixed(2)}%
+                  </tspan>
+                </text>
+              ))
+            )}
           </g>
         ) : (
           <>
@@ -434,16 +498,26 @@ export function Frame({
       <rect width={1080} height={1350} fill={theme.sea} />
       <rect x={68} y={46} width={51} height={12} fill={accent} />
       <text x={141} y={68} fontSize={36} fill={accent}>
-        {data.history
-          ? `${data.history[0].year}年度 → ${data.year}年度　${data.series === 'race' ? '全国順位' : '地域の変化'}`
-          : map
-            ? `${data.year - 5}年 → ${data.year}年　国勢調査`
-            : life
-              ? `${data.year}年　家計調査`
-              : `${data.year}年度　都道府県クイズ`}
+        {data.topic
+          ? `${data.year}年　${mapTopics[data.topic].title}　${mapTopics[data.topic].source}`
+          : data.history
+            ? `${data.history[0].year}年度 → ${data.year}年度　${data.series === 'race' ? '全国順位' : '地域の変化'}`
+            : map
+              ? `${data.year - 5}年 → ${data.year}年　国勢調査`
+              : life
+                ? `${data.year}年　家計調査`
+                : `${data.year}年度　都道府県クイズ`}
       </text>
-      <text x={66} y={163} fontSize={data.series === 'timeline' ? 69 : 78}>
-        {data.design === 'detail' ? '関東で人口が増えた街は？' : data.question}
+      <text
+        x={66}
+        y={163}
+        fontSize={data.headline ? 68 : data.series === 'timeline' ? 69 : 78}
+      >
+        {data.headline
+          ? raceCaption(data, t)
+          : data.design === 'detail'
+            ? '関東で人口が増えた街は？'
+            : data.question}
       </text>
       {data.history ? (
         <History data={data} t={t} />
@@ -466,11 +540,13 @@ export function Frame({
         />
       )}
       <text x={68} y={1304} fontSize={34} fill={theme.ink2}>
-        {map
-          ? '特別区は区ごと・政令市は市単位　欠測等を除く'
-          : life
-            ? '出典　総務省統計局「家計調査」'
-            : '出典　総務省統計局「社会・人口統計体系」'}
+        {data.topic
+          ? mapTopics[data.topic].footer
+          : map
+            ? '特別区は区ごと・政令市は市単位　欠測等を除く'
+            : life
+              ? '出典　総務省統計局「家計調査」'
+              : '出典　総務省統計局「社会・人口統計体系」'}
       </text>
     </svg>
   );

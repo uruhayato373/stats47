@@ -24,12 +24,12 @@ export function SnsExperiments() {
   return (
     <PanelCard
       id="experiments"
-      title="主力４型と補助案の比較"
+      title="Xの地図・Instagramの順位動画と見出し比較"
       description="内部見本。型の採用と投稿の承認は別です。配信操作はありません。"
     >
       <Stack gap="lg">
         <p className="text-sm">
-          スマホ幅で答え、単位、出典を確認し、実際のページでも同じ数字を探してください。動画だけで伝わる発見があるか、無音で見比べます。
+          最初の４題は見出しだけを変えた２案です。動画は冒頭1.6秒を無音で比べ、実際のページで同じ数値を確認してください。
         </p>
         <nav aria-label="比較する表現" className="flex flex-wrap gap-3 text-sm">
           {trials.map((t) => (
@@ -38,7 +38,11 @@ export function SnsExperiments() {
               href={'#trial-' + t.ideaId + '-' + t.inputHash.slice(0, 12)}
               className="underline"
             >
-              {t.series === 'quiz' ? '補助・クイズ' : t.series.toUpperCase()}
+              {t.channel
+                ? t.question
+                : t.series === 'quiz'
+                  ? '補助・クイズ'
+                  : t.series.toUpperCase()}
             </a>
           ))}
           <a className="underline" href="#shared-assets">
@@ -63,9 +67,13 @@ export function SnsExperiments() {
           >
             <Stack gap="sm">
               <h3 className="font-semibold">
-                {t.series === 'quiz'
-                  ? '補助案・クイズ'
-                  : t.series.toUpperCase()}
+                {t.channel === 'x'
+                  ? 'X 地図'
+                  : t.channel === 'instagram'
+                    ? 'Instagram 順位動画'
+                    : t.series === 'quiz'
+                      ? '補助案・クイズ'
+                      : t.series.toUpperCase()}
                 　{t.question}　{decision[t.review]}
               </h3>
               <p className="text-sm">{t.note}</p>
@@ -83,11 +91,14 @@ export function SnsExperiments() {
                         {v.format === 'still' ? '静止画' : '縦動画・無音'}　
                         {v.sample && '描画 ' + v.sample.seconds + ' 秒'}
                       </p>
+                      {v.headline && (
+                        <p className="font-semibold">{v.headline}</p>
+                      )}
                       {!v.sample ? (
                         <p className="text-sm">この版の見本は未生成です。</p>
                       ) : v.format === 'video' ? (
                         <video
-                          aria-label={t.question + v.label}
+                          aria-label={(v.headline ?? t.question) + v.label}
                           className="w-full max-w-xs rounded-md"
                           muted
                           controls
@@ -100,7 +111,7 @@ export function SnsExperiments() {
                         <img
                           src={v.sample.src}
                           className="w-full max-w-xs rounded-md"
-                          alt={t.question + v.label}
+                          alt={(v.headline ?? t.question) + v.label}
                           width={1080}
                           height={1350}
                           loading="lazy"

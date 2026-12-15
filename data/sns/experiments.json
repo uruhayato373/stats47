@@ -2,6 +2,146 @@
   "trials": [
     {
       "series": "map",
+      "channel": "x",
+      "ideaId": "daytime-population-hub-muni",
+      "question": "夜より昼の人口が多い街",
+      "year": 2020,
+      "metricKeys": [
+        "day-time-population-ratio"
+      ],
+      "inputHash": "3356bc3afa18c0e28c522db1cdef403b34d108f9f32807895bfa1ffe56abae90",
+      "note": "Xの第１候補。Aを先に検討。千代田区の倍率を入口に、地図で周辺も比較。昼夜間人口比率が100%を超える地域に限定。通勤・通学による差で、観光客数とは区別する。",
+      "review": "pending",
+      "variants": [
+        {
+          "id": "hook-a",
+          "format": "still",
+          "label": "A・地名と倍率",
+          "headline": "千代田区、昼は夜の13倍超",
+          "minutes": null,
+          "postIds": []
+        },
+        {
+          "id": "hook-b",
+          "format": "still",
+          "label": "B・地元への問い",
+          "headline": "昼の人口が夜を超える街は？",
+          "minutes": null,
+          "postIds": []
+        }
+      ]
+    },
+    {
+      "series": "race",
+      "channel": "instagram",
+      "ideaId": "bathhouse-lead-changes",
+      "question": "一般公衆浴場数の首位争い",
+      "year": 2023,
+      "years": [
+        1996,
+        1997,
+        2007,
+        2017,
+        2018,
+        2023
+      ],
+      "metricKeys": [
+        "public-bath-count"
+      ],
+      "inputHash": "5af928f6f8388a30aae53c5d1a0482948a32b914162ba837c958537408b8278a",
+      "note": "Instagramの第１候補。Aを先に検討。1996年度の東京1,503か所、大阪1,502か所から始める。首位交代は1997年度と2018年度。一般公衆浴場の総数を比較。",
+      "review": "pending",
+      "variants": [
+        {
+          "id": "hook-a",
+          "format": "video",
+          "label": "A・僅差",
+          "headline": "東京と大阪、差は１か所",
+          "minutes": null,
+          "postIds": []
+        },
+        {
+          "id": "hook-b",
+          "format": "video",
+          "label": "B・逆転",
+          "headline": "東京と大阪、首位はどっち？",
+          "minutes": null,
+          "postIds": []
+        }
+      ]
+    },
+    {
+      "series": "map",
+      "channel": "x",
+      "ideaId": "high-child-share-cities",
+      "question": "15歳未満が15%以上の街",
+      "year": 2025,
+      "metricKeys": [
+        "young-population-ratio"
+      ],
+      "inputHash": "68cdac537ef6d00f3c5a23b4800179cf7eb02e79ed542e7063b90014a41b63ba",
+      "note": "Xの第２候補。Aを先に検討。沖縄への集中を伝える案と、地元を探す案を比較。15%は今回の比較基準で、全国平均ではない。年齢不詳を除く。",
+      "review": "pending",
+      "variants": [
+        {
+          "id": "hook-a",
+          "format": "still",
+          "label": "A・分布の偏り",
+          "headline": "全国55のうち、沖縄に23",
+          "minutes": null,
+          "postIds": []
+        },
+        {
+          "id": "hook-b",
+          "format": "still",
+          "label": "B・地元への問い",
+          "headline": "15歳未満が15%以上の街は？",
+          "minutes": null,
+          "postIds": []
+        }
+      ]
+    },
+    {
+      "series": "race",
+      "channel": "instagram",
+      "ideaId": "lodging-lead-changes",
+      "question": "簡易宿所営業施設数の逆転",
+      "year": 2023,
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2023
+      ],
+      "metricKeys": [
+        "number-of-simple-lodging-facilities"
+      ],
+      "inputHash": "f01412afecd77500569d598282b62f652de403113137dc2850bea35b187c1de1",
+      "note": "Instagramの第２候補。Aを先に検討。2019年度の上位３府県は沖縄・京都・長野の順で１位と３位の差は70施設。施設数を宿泊者数と混同しない。",
+      "review": "pending",
+      "variants": [
+        {
+          "id": "hook-a",
+          "format": "video",
+          "label": "A・順位の続き",
+          "headline": "長野、１位→３位→？",
+          "minutes": null,
+          "postIds": []
+        },
+        {
+          "id": "hook-b",
+          "format": "video",
+          "label": "B・追い上げ",
+          "headline": "長野を抜いた２府県は？",
+          "minutes": null,
+          "postIds": []
+        }
+      ]
+    },
+    {
+      "series": "map",
       "ideaId": "population-growth-municipalities",
       "question": "5年で人口が増えた街は？",
       "year": 2025,

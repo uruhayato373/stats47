@@ -33,6 +33,14 @@ import {
   ramp,
   type StoryData,
 } from '../../src/features/sns-review/Story';
+import {
+  races,
+  mapTopics,
+  mapFacts,
+  validateRace,
+  type MapTopic,
+  type CountRace,
+} from '../../src/features/sns-review/topics';
 import { trials } from '../../../../data/sns/experiments.json';
 
 const root = path.resolve(__dirname, '../../../..');
@@ -59,8 +67,19 @@ async function prepare(trial: (typeof trials)[number]): Promise<StoryData> {
       return res.json();
     })
   );
+  const key = metricKeys[0];
+  const countRace = key in races ? (key as CountRace) : undefined;
+  const topic = key in mapTopics ? (key as MapTopic) : undefined;
   const datasets = years
-    ? years.map((y) => observations(raw[0], metricKeys[0], y, false, '％'))
+    ? years.map((y) =>
+        observations(
+          raw[0],
+          key,
+          y,
+          false,
+          countRace ? races[countRace].unit : '％'
+        )
+      )
     : raw.map((d, i) =>
         observations(d, metricKeys[i], year, map, life ? '円' : '％')
       );
@@ -81,6 +100,8 @@ async function prepare(trial: (typeof trials)[number]): Promise<StoryData> {
   const [rows] = datasets;
   const story: StoryData = {
     series,
+    countRace,
+    topic,
     question,
     year,
     values: [],
@@ -91,11 +112,22 @@ async function prepare(trial: (typeof trials)[number]): Promise<StoryData> {
   if (years) {
     story.history = years.map((y, i) => {
       const values = datasets[i];
-      if (Object.values(values).some((v) => v == null || v < 0 || v > 100))
+      if (
+        Object.values(values).some(
+          (v) =>
+            v == null ||
+            v < 0 ||
+            (countRace ? !Number.isSafeInteger(v) : v > 100)
+        )
+      )
         throw Error('割合を確認');
       return { year: y, values: values as Record<string, number> };
     });
     if (series === 'race') {
+      if (countRace) {
+        validateRace(countRace, story.history);
+        return story;
+      }
       const initial = story.history[0].values;
       if (
         year - years[0] !== 48 ||
@@ -169,7 +201,11 @@ async function prepare(trial: (typeof trials)[number]): Promise<StoryData> {
       }
       const fill = map
         ? { up: dark.accentSocial, other: dark.land, missing: dark.ink2 }[
-            growth(v)
+            topic && v != null
+              ? mapTopics[topic].matches(v)
+                ? 'up'
+                : 'other'
+              : growth(v)
           ]
         : ramp[v! < 70 ? 0 : v! < 80 ? 1 : v! < 90 ? 2 : 3];
       if (!groups.has(fill)) groups.set(fill, []);
@@ -184,6 +220,11 @@ async function prepare(trial: (typeof trials)[number]): Promise<StoryData> {
     return story;
   }
   if (map) {
+    if (topic) {
+      if (seen.size !== expected.size)
+        throw Error('対象地域に境界の欠測があります');
+      return { ...story, ...mapFacts(topic, rows, seen) };
+    }
     story.count = [...seen].filter((c) => growth(rows[c]) === 'up').length;
     story.values = ['08220', '12220'].map((c) => rows[c]!);
     if (
@@ -215,7 +256,11 @@ async function main() {
     if (new Set(variants.map((v) => v.id)).size !== variants.length)
       throw Error('見本ID重複');
     return variants.map((v) => ({
-      data: { ...data, design: v.id },
+      data: {
+        ...data,
+        design: v.id,
+        headline: 'headline' in v ? v.headline : undefined,
+      },
       ideaId,
       inputHash,
       video: v.format === 'video',
@@ -294,6 +339,7 @@ async function main() {
         ideaId,
         inputHash,
         question: data.question,
+        headline: data.headline,
         file,
         seconds,
       });

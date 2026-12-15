@@ -3,6 +3,7 @@ import { Easing, interpolate } from 'remotion';
 import { to2DigitPrefCode } from '@stats47/area/area-code';
 import { BUZZ_MAP_FONT, BUZZ_MAP_THEMES } from '../buzz-map/tokens';
 import { CHANGE_TILE_LAYOUT } from '../data-cards/tile-layout';
+import { races, type CountRace } from './topics';
 import type { StoryData } from './Story';
 
 const { dark: c } = BUZZ_MAP_THEMES;
@@ -14,8 +15,8 @@ const places = [
 ];
 
 export type Snapshot = { year: number; values: Record<string, number> };
-function standings({ values }: Snapshot) {
-  return places
+function standings({ values }: Snapshot, selection = places) {
+  return selection
     .map((p) => ({
       ...p,
       value: values[p.code],
@@ -34,12 +35,56 @@ function time(t: number, length: number) {
   return { i, k: i === length - 1 ? 0 : k };
 }
 
+const raceTime = (t: number) => Math.max(0, t - 0.55);
+export function raceCaption(data: StoryData, t: number) {
+  if (!data.countRace || !data.history || t < 1.6) return data.headline;
+  const history = data.history;
+  const { i, k } = time(raceTime(t), history.length);
+  const current = k < 0.5 ? i : i + 1;
+  const areas = races[data.countRace].areas;
+  const leader = (s: Snapshot) =>
+    areas.reduce((best, p) =>
+      s.values[p[0]] > s.values[best[0]] ? p : best
+    )[1];
+  const name = leader(history[current]);
+  if (!current) return data.question;
+  const previous = leader(history[current - 1]);
+  if (previous !== name) return name + 'が' + previous + 'を逆転';
+  if (current === history.length - 1)
+    return history[current].year + '年度は' + name + 'が１位';
+  const [code, place] = areas[0];
+  const values = history[current].values;
+  const rank = 1 + Object.values(values).filter((v) => v > values[code]).length;
+  return place + 'の全国順位は' + rank + '位';
+}
+
 // Only bars move across rows. Hide the affected labels before a bar enters the next label's space.
-function MovingBars({ history, t }: { history: Snapshot[]; t: number }) {
+function MovingBars({
+  history,
+  t,
+  countRace,
+}: {
+  history: Snapshot[];
+  t: number;
+  countRace?: CountRace;
+}) {
+  const profile = countRace ? races[countRace] : null;
+  const selection = profile
+    ? profile.areas.map(([code, name], i) => ({
+        code,
+        name,
+        color: places[i].color,
+      }))
+    : places;
+  const max = profile
+    ? Math.ceil(
+        Math.max(...history.flatMap((s) => Object.values(s.values))) / 500
+      ) * 500
+    : 100;
   const { i, k } = time(t, history.length);
   const j = Math.min(i + 1, history.length - 1);
-  const now = standings(history[i]),
-    next = standings(history[j]);
+  const now = standings(history[i], selection),
+    next = standings(history[j], selection);
   const active = k < 0.5 ? i : j;
   const fixed = k < 0.5 ? now : next;
   const alpha = Math.max(0, 1 - Math.min(k, 1 - k) / 0.15);
@@ -60,6 +105,21 @@ function MovingBars({ history, t }: { history: Snapshot[]; t: number }) {
           />
         ))}
       </g>
+      {profile && (
+        <>
+          <text x={68} y={244} fontSize={41} fill={c.ink2}>
+            {profile.title}（{profile.displayUnit}）と全国順位
+          </text>
+          <path d="M68 1146H1012" stroke={c.landLine} strokeWidth={3} />
+          <text x={68} y={1227} fontSize={50} opacity={alpha}>
+            {fixed[0].name}が首位　２位と
+            <tspan fill={c.accentInfra}>
+              {(fixed[0].value - fixed[1].value).toLocaleString('ja-JP')}
+              {profile.displayUnit}差
+            </tspan>
+          </text>
+        </>
+      )}
       {fixed.map((p, m) => {
         const swap = now[m].code !== next[m].code;
         return (
@@ -78,7 +138,9 @@ function MovingBars({ history, t }: { history: Snapshot[]; t: number }) {
               fontSize={76}
               opacity={alpha}
             >
-              {p.value.toFixed(1)}%
+              {profile
+                ? p.value.toLocaleString('ja-JP')
+                : p.value.toFixed(1) + '%'}
             </text>
           </g>
         );
@@ -92,7 +154,7 @@ function MovingBars({ history, t }: { history: Snapshot[]; t: number }) {
             x={70}
             y={lane(m + (dest - m) * k) + 34}
             rx={9}
-            width={9.35 * v}
+            width={(935 * v) / max}
             height={57}
             fill={p.color}
             stroke={c.sea}
@@ -266,6 +328,14 @@ function Race({
 
 export function History({ data, t }: { data: StoryData; t: number }) {
   const history = data.history!;
+  if (data.countRace)
+    return (
+      <MovingBars
+        history={history}
+        t={raceTime(t)}
+        countRace={data.countRace}
+      />
+    );
   if (data.series === 'race')
     return <Race history={history} design={data.design} t={t} />;
   const { i } = time(t, history.length);
