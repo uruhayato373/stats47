@@ -1,0 +1,70 @@
+{
+  "title": "製造品出荷額等に占める医薬品製剤の割合（公表33県中の上位7県）",
+  "subtitle": "2024年・公表された33県の中の順位",
+  "label": "製造業の出荷額に占める医薬品製剤の割合",
+  "readerLabel": "製造業に占める製剤の割合",
+  "hook": "製造業に占める医薬品製剤の割合が高い県は？",
+  "unit": "%",
+  "year": "2024",
+  "source": "経済構造実態調査",
+  "chartType": "bar",
+  "palette": "purple",
+  "data": [
+    {
+      "rank": 1,
+      "areaName": "徳島県",
+      "pref": "徳島県",
+      "value": 29.5,
+      "areaCode": "36000",
+      "unit": "%"
+    },
+    {
+      "rank": 2,
+      "areaName": "富山県",
+      "pref": "富山県",
+      "value": 10.2,
+      "areaCode": "16000",
+      "unit": "%"
+    },
+    {
+      "rank": 3,
+      "areaName": "滋賀県",
+      "pref": "滋賀県",
+      "value": 9.5,
+      "areaCode": "25000",
+      "unit": "%"
+    },
+    {
+      "rank": 4,
+      "areaName": "山形県",
+      "pref": "山形県",
+      "value": 8.2,
+      "areaCode": "06000",
+      "unit": "%"
+    },
+    {
+      "rank": 5,
+      "areaName": "山口県",
+      "pref": "山口県",
+      "value": 6.2,
+      "areaCode": "35000",
+      "unit": "%"
+    },
+    {
+      "rank": 6,
+      "areaName": "佐賀県",
+      "pref": "佐賀県",
+      "value": 5.7,
+      "areaCode": "41000",
+      "unit": "%"
+    },
+    {
+      "rank": 7,
+      "areaName": "埼玉県",
+      "pref": "埼玉県",
+      "value": 5.0,
+      "areaCode": "11000",
+      "unit": "%"
+    }
+  ]
+}
