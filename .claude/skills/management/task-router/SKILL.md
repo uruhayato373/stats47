@@ -9,6 +9,10 @@ user-invocable: false
 
 ## ルーティングルール
 
+「前回のレビューを引き継ぐ」「指摘の続き」は `npm run backlog:waits -- handoff` で対話用の原票を探す。
+状況確認なら一覧と残りを報告する。対応依頼なら `.claude/rules/todo-standards.md` §5 に従い、指定IDか待ちのない先頭1件の原票を読み、初回担当の範囲で進める。
+無人処理用の `picked` に対話カードを混ぜない。
+
 ### コンテンツ制作系 → article-writer / x-strategist / instagram-strategist / note-manager
 
 | キーワード・文脈 | スキル | 例 |

@@ -8,9 +8,12 @@ co_agents: [backlog-solver-hard]
 
 # process-backlog
 
-`.claude/todo/backlog.md` / `backlog.md` のエントリを分類して処理し、
-**機械ゲートを通ったものだけ**を行削除する。CI 日次ループ (Phase 1) と同じ手順を
-セッション内で回す入口。
+`.claude/todo/backlog.md` のエントリを分類して処理し、
+**機械ゲートを通ったものだけ**を行削除する。週次の CI と同じ手順を
+セッション内で回す入口。週次の CI と対話の引継ぎを区別する。
+
+レビューの引継ぎを確認する場合は `npm run backlog:waits -- handoff` を読む。`.claude/rules/todo-standards.md` §5 に従い、
+対話で依頼された作業を原票の初回担当へ渡す。以下の自動処理・削除手順には入れない。
 
 規約の正典は `.claude/rules/backlog-loop.md`。class 定義・gate 表・安全境界はそちらを読む。
 

@@ -3,6 +3,7 @@
  * backlog の「承認待ちの一覧」「期日が来るカード」「流入と流出の数」を出す CLI。読むだけで、ファイルを書かない。
  *
  * 使い方 (npm run backlog:waits -- <サブコマンド> ...):
+ *   handoff [--json]  レビューからの対話用の引継ぎを原票の優先順に表示
  *   approvals [--json]
  *       [待ち:承認] のカードを領域ごと・起票の古い順に 1 枚 1 行で出す (週次レビューでオーナーに見せる表)
  *   due [--from YYYY-MM-DD --to YYYY-MM-DD | --week YYYY-Www | --month YYYY-MM] [--json]
@@ -23,14 +24,16 @@ import { fileURLToPath } from 'node:url';
 import { jstDateOf } from '../../../packages/ops/src/metrics/periods.mjs';
 
 const require = createRequire(import.meta.url);
-const { parseAnnual, parseBacklog } = require('../../../packages/ops/src/management/backlog-lib.cjs');
+const { parseAnnual, parseBacklog, reviewHandoffs } = require('../../../packages/ops/src/management/backlog-lib.cjs');
+const { quarantinedIds } = require('./ledger-core.cjs');
 const core = require('./backlog-waits-core.cjs');
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 const CONFIG_PATH = '.claude/config/docs-governance.json';
 const LEDGER_PATH = '.claude/state/backlog-loop/ledger.json';
 
-const USAGE = `使い方: node .claude/scripts/backlog-loop/backlog-waits.mjs <approvals|due|flow> [オプション]
+const USAGE = `使い方: node .claude/scripts/backlog-loop/backlog-waits.mjs <handoff|approvals|due|flow> [オプション]
+  handoff [--json]
   approvals [--json]
   due [--from YYYY-MM-DD --to YYYY-MM-DD | --week YYYY-Www | --month YYYY-MM] [--json]   (指定なしは今週)
   flow [--weeks 8] [--today YYYY-MM-DD] [--json]`;
@@ -69,6 +72,18 @@ function main() {
   const today = values.today ?? jstDateOf();
   const print = (data, markdown) => console.log(values.json ? JSON.stringify(data, null, 2) : markdown);
 
+  if (command === 'handoff') {
+    const ledger = JSON.parse(readText(LEDGER_PATH));
+    const policy = JSON.parse(readText('.claude/config/backlog-routing-policy.json'));
+    const agents = fs.readdirSync(path.join(ROOT, '.claude/agents'))
+      .filter((name) => name.endsWith('.md') && name !== 'README.md').map((name) => name.slice(0, -3));
+    const rows = reviewHandoffs(parseBacklog(backlogText), {
+      agents: new Set(agents), ledgerItems: ledger.items,
+      quarantined: quarantinedIds(ledger, policy.limits?.quarantineThreshold),
+    });
+    print({ rows }, core.formatHandoffs(rows));
+    return 0;
+  }
   if (command === 'approvals') {
     const rows = core.buildApprovals(parseBacklog(backlogText));
     print({ count: rows.length, rows }, core.formatApprovals(rows));

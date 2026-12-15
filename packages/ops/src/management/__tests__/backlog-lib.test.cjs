@@ -12,9 +12,53 @@ const {
   parseTagLine,
   splitHeadingId,
   parseBacklog,
+  reviewHandoffs,
   findOrphanHeadings,
   pickTasks,
 } = require('../backlog-lib.cjs');
+
+const handoffLine = '- **引継ぎ** [S] `theme-designer` 先頭の指標を照合する';
+function handoffCard(id, tags = '[実行:対話]', note = handoffLine) {
+  return `### [${id}] テーマの点検\nタグ: [UI・UX] ${tags} [期日:2026-12-19]\n\n${note}\n`;
+}
+function handoffs(text, extra = {}) {
+  return reviewHandoffs(parseBacklog(text), {
+    agents: new Set(['theme-designer']), ledgerItems: {}, quarantined: new Set(), ...extra,
+  });
+}
+
+test('対話の引継ぎは原票の段と掲載順を保ち、手順例と通常カードを拾わない', () => {
+  const rows = handoffs([
+    '## 🟡 中', handoffCard('MID-01'),
+    '## 🔴 高', handoffCard('TOP-02'), handoffCard('TOP-01'),
+    handoffCard('EXAMPLE-01', '[実行:対話]', '~~~\n' + handoffLine + '\n~~~'),
+    handoffCard('OTHER-01', '[実行:対話]', '次の段階'),
+  ].join('\n'));
+  assert.deepStrictEqual(rows.map((r) => r.id), ['TOP-02', 'TOP-01', 'MID-01']);
+  assert.deepStrictEqual(rows[0].blocked, []);
+  assert.equal(rows[0].due, '2026-12-19');
+  assert.equal(rows[0].agent, 'theme-designer');
+  assert.equal(rows[0].step, '先頭の指標を照合する');
+});
+
+test('待ち、別担当、進行中、再開条件、完了履歴、隔離があるものは対話の着手候補にしない', () => {
+  const rows = handoffs([
+    '## 🔴 高', handoffCard('A-01', '[実行:対話] [待ち:承認] [待ち:ログイン]'),
+    handoffCard('A-02', '[実行:ユーザー]'), handoffCard('A-03', '[実行:対話] [進行中]'),
+    handoffCard('A-04'), handoffCard('A-05'), handoffCard('A-06', '[実行:sweep]'),
+    '## 🟣 判断待ち', handoffCard('A-07'), '## 🟢 低', handoffCard('A-08'),
+  ].join('\n'), { ledgerItems: { 'A-04': { status: 'completed' } }, quarantined: new Set(['A-05']) });
+  assert.equal(rows.length, 8);
+  assert.deepStrictEqual(rows[0].blocked, ['承認', 'ログイン']);
+  assert.ok(rows.every((r) => r.blocked.length > 0));
+});
+
+test('同じID、複数の引継ぎ、存在しない担当、分割していない大作業を見逃さない', () => {
+  const one = handoffCard('ONE-01');
+  for (const invalid of [one + one, one + handoffLine, one.replace('theme-designer', 'unknown'), one.replace('[S]', '[L]')]) {
+    assert.throws(() => handoffs('## 🔴 高\n' + invalid), /重複|引継ぎ/);
+  }
+});
 
 /**
  * backlog-lib (v3-unified) のテスト。

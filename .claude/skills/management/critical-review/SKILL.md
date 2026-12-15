@@ -53,6 +53,7 @@ $ARGUMENTS — レビュー対象のファイルパス（例: `docs/10_SNS戦略
 5. 確定した恒久判断は対象の戦略文書・rules・READMEへ直接反映する
 6. 未完了の対策だけを `.claude/todo/improvements.md` または
    `backlog.md` へ、ID・優先度・実行順・停止条件・完了条件付きで統合する
+   対話で続けるものは `.claude/rules/todo-standards.md` §5 の引継ぎ行を既存ID優先で記入し、`npm run backlog:waits -- handoff` で確認する。
 7. レビュー全文はセッション内で提示し、別ファイルとして保存しない
 
 ## 保存方針

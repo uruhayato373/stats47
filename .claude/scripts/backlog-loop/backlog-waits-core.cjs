@@ -192,6 +192,19 @@ function code(value) {
   return value.includes('`') ? cell(value) : `\`${cell(value)}\``;
 }
 
+function formatHandoffs(rows) {
+  const icons = Object.fromEntries(Object.entries(backlogLib.TIER).map(([icon, tier]) => [tier, icon]));
+  return [
+    '## レビューからの引継ぎ（対話用・自動実行なし）',
+    '原票で停止条件を確認し、週次計画の枠内で1件ずつ扱う。期日は初回確認の目安。',
+    '',
+    '| 優先 | 原票 | 期日 | 初回担当 | 規模 | 最初の作業 | 待ち・除外 |',
+    '|---|---|---|---|---|---|---|',
+    ...rows.map((r) => `| ${icons[r.tier]} | ${code(r.id)} L${r.line} | ${r.due ?? '—'} | ${r.agent} | ${r.size} | ${cell(r.step)} | ${cell(r.blocked.join('・') || '—')} |`),
+    '',
+  ].join('\n');
+}
+
 function formatApprovals(rows) {
   const lines = [`## 承認待ち (${rows.length} 枚・領域ごと・起票の古い順)`, ''];
   if (rows.length === 0) return [...lines, '承認待ちのカードはありません。', ''].join('\n');
@@ -253,6 +266,7 @@ module.exports = {
   resolveRange,
   buildDue,
   buildFlow,
+  formatHandoffs,
   formatApprovals,
   formatDue,
   formatFlow,
