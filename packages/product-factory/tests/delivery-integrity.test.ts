@@ -68,7 +68,11 @@ describe("不具合1: 出典の種類に応じた注意事項と出典表示", (
         if (viaEstat) expect(d.source.notes, `${id}:${d.rankingKey}`).toContain("e-Stat");
         else {
           nonEstat += 1;
-          expect(d.source.notes, `${id}:${d.rankingKey}`).not.toContain("e-Stat");
+          // 年によって e-Stat の出典も持つ指標 (水害統計: 2014 年以前は e-Stat、2015 年以降は国交省の Excel) は、
+          // 指標の注記がその切り替えを説明する。注記を除いた出典表示の部分で、この年の値を e-Stat と書いていないことを見る
+          const mixed = (cfg.supplementalSources ?? []).some((s: { source: { kind: string } }) => s.source.kind === "estat");
+          const attribution = mixed && cfg.note ? d.source.notes.replace(String(cfg.note), "") : d.source.notes;
+          expect(attribution, `${id}:${d.rankingKey}`).not.toContain("e-Stat");
           const name = String(eff.config?.source?.name ?? eff.displayName ?? cfg.title); // 定義が持つ具体的な出典名
           expect(d.source.notes, `${id}:${d.rankingKey}`).toContain(name);
         }
@@ -242,9 +246,10 @@ describe("不具合4: 47 県すべて同値の列は 1 つにまとめる", () =
     expect(kept.mergedRankingKeys).toEqual(["retail-store-count-alt"]);
   });
 
-  it("同値の統合と権利要確認の除外を経た P-12 の指標数は 2496", () => {
+  it("同値の統合と権利要確認の除外を経た P-12 の指標数は 2499", () => {
     // 2026-11-15: 公開された 6 指標 (快晴日数・雪日数・竹材生産量・工業団地内立地率・工場立地敷地面積・水害道路被害額) が加わった (オーナー了承)
-    expect(p12.length).toBe(2496);
+    // 2026-12-15: 水害統計の 2015〜2023 年の取り込みで 47 県がそろう年 (2023) ができ、3 指標 (水害死傷者数（計）・水害橋梁被害額・水害死者数) が加わった (2496 → 2499)
+    expect(p12.length).toBe(2499);
   });
 
   it("実際に書き出した data.csv の指標列・SOURCES 行・PowerPoint 指標数が同じ数で揃い、重複列が無い", async () => {
