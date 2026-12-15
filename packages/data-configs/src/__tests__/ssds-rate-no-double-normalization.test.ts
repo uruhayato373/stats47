@@ -52,3 +52,55 @@ describe("SSDS の率は人口・面積の換算を重ねない", () => {
     expect(METRICS_REGISTRY["foreign-resident-count"].calculation?.normalizationOptions?.length).toBeGreaterThan(0);
   });
 });
+
+/**
+ * SSDS 以外も含め、指標の定義そのものが「割り終えた値」と言っているもの (分母の型 `denominator` を宣言している、
+ * または単位が「人口10万対」のように分母を名乗る)。傷病別の受療率 25 指標が単位「人（人口10万対）」のまま
+ * 「面積100km²当たり」を本番に出していた (2026-12-15)。
+ */
+const UNIT_WITH_DENOMINATOR = /[千万]対/;
+
+function declaredRatesWithNormalization(): string[] {
+  return Object.entries(METRICS_REGISTRY)
+    .filter(([, config]) => (config.denominator !== undefined && config.denominator !== "none") || UNIT_WITH_DENOMINATOR.test(config.unit))
+    .filter(([, config]) => (config.calculation?.normalizationOptions ?? []).some(isAuthoredRatioOption))
+    .map(([key]) => key)
+    .sort();
+}
+
+/** まだ外していない指標。縮小専用 (外したら行を消す。足さない)。RANKING-VIEW-CONSOLIDATE-FOLLOWUP-01 */
+const REMAINING: readonly string[] = [
+  "dental-hygienist-rate",
+  "dental-technician-rate",
+  "final-energy-consumption-per-capita",
+  "kidney-failure-death-rate",
+  "liver-disease-death-rate",
+  "per-capita-education-expenditure-pref-municipal",
+  "per-capita-firefighting-expenditure-tokyo-municipal",
+  "per-capita-fixed-asset-tax-pref-municipal",
+  "per-capita-kenmin-shotoku-h17",
+  "per-capita-kenmin-shotoku-h23",
+  "per-capita-police-expenditure-pref-municipal",
+  "per-capita-public-works-expenditure-pref-municipal",
+  "per-capita-sanitation-expenditure-pref-municipal",
+  "per-capita-welfare-expenditure-pref-municipal",
+  "per-child-kindergarten-expenditure-pref-municipal",
+  "pneumonia-death-rate",
+  "population-density-habitable",
+  "population-density-per-km2-total-area",
+  "senility-death-rate",
+  "sole-proprietor-sales-per-worker",
+  "welfare-commissioner-consultations-per-person",
+];
+
+describe("分母を宣言した指標は人口・面積の換算を重ねない", () => {
+  it("残りの一覧と一致する (増えたら選択肢を外し、減ったら一覧から消す)", () => {
+    expect(declaredRatesWithNormalization()).toEqual(REMAINING);
+  });
+
+  it("受療率 (患者調査) は換算の選択肢を持たない", () => {
+    const rates = Object.entries(METRICS_REGISTRY).filter(([key]) => /^treatment-rate-|^(?:in|out)patient-rate-per-100k$/.test(key));
+    expect(rates.length).toBeGreaterThanOrEqual(28);
+    expect(rates.filter(([, config]) => config.calculation?.normalizationOptions).map(([key]) => key)).toEqual([]);
+  });
+});

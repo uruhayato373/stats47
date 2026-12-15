@@ -401,6 +401,7 @@ updated: 2026-12-15
 - **① の大半 (2026-11-30・eaaf7419d)**: `normalizationBasis`・`demographicAttr` を型 `RankingItem` と読み手 37 ファイル (web・remotion・ranking・types・sns の手順書) から消した。2 項目をつなぐだけの `RankingDisplayContext.attributes` と、書き手 `resolve-ranking-presentation.ts` の 2 か所も消した (全 workspace の型検査、web の vitest 全件 416 ファイル・3,242 件が通過)。実データの表示は変わらない。Remotion Studio の見本の副題だけ補足の文字が消える。① の残り: `satisfies Record<keyof RankingItem, …>` の検査を書く。②〜④ は未着手
 - **観測 (2026-12-12・W49 週次監査 ranking-integrity)**: 所属漏れ (all.json で有効なのに category の items.json に無い) が 30 件で、W48 から 2 週続く。`generate-ranking-items` の作り直しで消えるか、category の付け忘れかを確かめる。
 - **率をもう一度割る切り替え (2026-12-15 観測)**: 単位が「人（人口10万対）」の傷病別の受療率 25 指標 (`treatment-rate-*`) が `normalizationOptions` に人口10万人当たり・面積100km²当たりを持ち、本番の `/ranking/treatment-rate-asthma-inpatient` に「面積100km²当たり」が出ている。分母の型 (`denominator`) を宣言したうえで同じ選択肢を持つ公開中の指標も 33 件ある (`inpatient-rate-per-100k` など。意味があるかは未確認)。率から選択肢を外し、率に足せない検査を作る。
+- **観測 (2026-12-15)** 「率をもう一度割る切り替え」は受療率 27 指標 (傷病別 25・入院と外来の総数 2) から選択肢を外し、分母を宣言した指標に換算を足せない検査を ssds-rate-no-double-normalization.test.ts に足した (develop だけ。本番はリリース後の ranking-items で消える)。残りは検査の一覧 REMAINING の 21 指標 (死亡率 4・1人当たりの歳出と県民所得など 11・人口密度 2 ほか)。1 つずつ定義を見て外し、一覧から消す。リリース後に /ranking/treatment-rate-asthma-inpatient から「面積100km²当たり」が消えたことを確かめる。
 
 ### [DATA-PACK-BUNDLE-01] 作り直したデータ集のパック 13 本を note の有料記事へ差し替える (数日に分ける)
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-11-05] [領域:商品] [待ち:ログイン]

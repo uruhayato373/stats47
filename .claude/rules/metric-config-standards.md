@@ -93,6 +93,7 @@ RankingItem は表示契約と取得レシピを snapshot へ焼き込み、旧�
 
 - series の指標は有効のまま残し、転送の台帳 `data/site/url-history/ranking-redirects.json` に `{ from, to: <親>, norm: <その指標のキー> }` を足す。台帳にあるキーはランキングのページを持たない (KNOWN・サイトマップ・一覧から外れる)
 - 同じ `groupKey`・同じ題の有効な指標が 2 件以上あるのに、親以外が転送の台帳に無いと `ranking-key-consistency.test.ts` が落とす。題の違う指標の `groupKey` (漁業の各指標など) は「関連する指標のまとまり」で、右レールの先頭に並ぶ
+- 割り終えた値 (`denominator` を宣言した指標・単位が「人口10万対」など) に、人口・面積で割る選択肢を足さない。`ssds-rate-no-double-normalization.test.ts` が止める
 - 人口で割っただけの公表値 (例: 人口10万人当たり) は series にしない。親の `per_population` と同じ見方なので、転送の `norm` を `per_population` にする
 
 ## UI 配置 (この型を前提にした描画)
