@@ -141,6 +141,9 @@ function decideIntake(draft, { cards, ledgerItems, today, interactive = false, n
   return { action: 'file', recurrence: false };
 }
 
+/** 再発として載ったカードに付く行 (recurrenceLine が書く) */
+const RECURRENCE_LINE = /^- \*\*再発\*\* /m;
+
 /** 再発して載せるカードに、前回どう閉じたかの 1 行を足す */
 function recurrenceLine(previous, today) {
   const how = { completed: '完了', merged: `${previous.into} へ統合`, dropped: '見送り' }[previous.state];
@@ -297,7 +300,7 @@ function adoptId(text, parentId, childIds, parse = parseBacklog) {
 function reappearedIds(cards, ledgerItems) {
   return cards
     .filter((c) => c.id && ['merged', 'dropped'].includes(closureOf(ledgerItems[c.id])?.state))
-    .filter((c) => !/^- \*\*再発\*\* /m.test(c.body))
+    .filter((c) => !RECURRENCE_LINE.test(c.body))
     .map((c) => ({ id: c.id, line: c.line, ...closureOf(ledgerItems[c.id]) }));
 }
 
@@ -314,6 +317,7 @@ module.exports = {
   insertCards,
   planIntake,
   reappearedIds,
+  RECURRENCE_LINE,
   recurrenceLine,
   removeCard,
   resolveMergedId,

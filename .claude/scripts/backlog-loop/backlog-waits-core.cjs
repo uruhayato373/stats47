@@ -269,8 +269,8 @@ function formatStatus(s) {
     `自動で進められる ${now.automatic.length} / オーナーの操作待ち ${now.ownerActions.length} / 効果の判定待ち ${now.measuring.effects} / 結果の確認待ち ${now.measuring.checks} / 期限超過 ${now.overdue.length + now.overdueEffects.length} / 長期滞留 ${now.aged.length}`,
     '', '## 運用の KPI', '', '| 指標 | 値 | 目標 | 判定 | 内訳 |', '|---|---:|---|---|---|',
     ...s.kpis.map((k) => `| ${k.label} | ${formatKpiValue(k)} | ${k.goal ?? '—'} | ${KPI_MARK[k.ok]} | ${cell(k.note)} |`),
-    '', '## 起票元ごとの行き先 (実行台帳に記録がある分)', '', '| 起票元 | 開いている | 実装完了 | 整理 | 統合 | 見送り |', '|---|---:|---:|---:|---:|---:|',
-    ...s.sources.map((r) => `| ${r.source} | ${r.open} | ${r.delivered} | ${r.cleanup} | ${r.merged} | ${r.dropped} |`), '',
+    '', '## 起票元ごとの行き先 (実行台帳に記録がある分)', '', '検出と処置待ちは指摘の数、ほかはカードの枚数。', '', '| 起票元 | 検出 | 処置待ち | 開いている | 実装完了 | 整理 | 統合 | 見送り | 完了率 |', '|---|---:|---:|---:|---:|---:|---:|---:|---:|',
+    ...s.sources.map((r) => `| ${r.source} | ${r.detected ?? '未測定'} | ${r.waiting ?? '未測定'} | ${r.open} | ${r.delivered} | ${r.cleanup} | ${r.merged} | ${r.dropped} | ${r.deliveredRate === null ? '—' : `${Math.round(r.deliveredRate * 100)}%`} |`), '',
   ].join('\n');
 }
 

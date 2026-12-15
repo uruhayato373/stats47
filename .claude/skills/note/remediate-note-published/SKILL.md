@@ -33,7 +33,7 @@ primary_agent: note-manager
    2. `--commit` を付けて反映する。
    3. `node .claude/scripts/note/audit-note-published.mjs --key <key>` で、その違反コードが消えたことを確かめる。
 5. 終わったら `npm run note:published:audit -- --check` で全件を測り直す。「上限を下げられる」と出たコードは `.claude/config/note-published-baseline.json` を実測値まで下げる (縮小専用。上げない)。
-6. `.claude/todo/backlog.md` の `NOTE-PUBLISHED-AUDIT-01` に、直した本数と残りの本数を 1 行で追記する。
+6. `npm run backlog -- observe --id NOTE-PUBLISHED-AUDIT-01 --note "<直した本数と残りの本数>"` で記録する。
 
 ## 止める条件
 

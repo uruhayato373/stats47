@@ -14,7 +14,7 @@ const path = require('node:path');
 const backlogLib = require('./backlog-lib.cjs');
 const { parseImprovementRows, parseMustRatio, readReviews } = require('./strategy-lanes.cjs');
 const { datasetDir, datasetPath } = require('../../../../config/datasets.mjs');
-const { closureOf, reappearedIds, stableKey } = require('./backlog-intake.cjs');
+const { RECURRENCE_LINE, closureOf, reappearedIds, stableKey } = require('./backlog-intake.cjs');
 const { addDays, isoWeekOf, isoWeekRange, jstDateOf } = require('../metrics/periods.mjs');
 
 /** 総枚数の目安 */
@@ -167,11 +167,36 @@ function sourceOf(id, body = '') {
   return body.match(/^- \*\*起票元\*\* (.+)$/m)?.[1].trim() ?? SESSION_SOURCE;
 }
 
+/**
+ * 検出元のキューにある指摘の数。1 枚のカードが複数の指摘を束ねるので、枚数とは足し引きできない。
+ * waiting は処置を待つ数で、記録が無ければ null。
+ */
+function readDetections(root) {
+  const files = {
+    'UI 検査': [path.join(datasetDir('page-quality.findings'), 'ui-findings-queue.json'), 'findings'],
+    'GSC の是正': [datasetPath('gsc.coverage-queue'), 'queue'],
+  };
+  /** @type {Record<string, {detected:number, waiting:number|null}>} */
+  const result = {};
+  for (const [source, [file, key]] of Object.entries(files)) {
+    if (!fs.existsSync(path.join(root, file))) continue;
+    const rows = JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'))[key];
+    result[source] = { detected: rows.length, waiting: rows.filter((r) => r.status === 'pending').length };
+  }
+  const criticDir = path.join(root, datasetDir('blog.critic-findings'));
+  if (fs.existsSync(criticDir)) {
+    const lines = fs.readdirSync(criticDir).filter((f) => f.endsWith('.jsonl'))
+      .flatMap((f) => fs.readFileSync(path.join(criticDir, f), 'utf8').split('\n').filter((l) => l.trim()));
+    result['ブログの品質監査'] = { detected: lines.length, waiting: null };
+  }
+  return result;
+}
+
 /** 起票元ごとの行き先。ledger に記録が残る分だけを数える */
-function bySource(cards, ledgerItems) {
+function bySource(cards, ledgerItems, detections) {
   const rows = new Map();
   const rowOf = (source) => {
-    if (!rows.has(source)) rows.set(source, { source, open: 0, delivered: 0, cleanup: 0, merged: 0, dropped: 0 });
+    if (!rows.has(source)) rows.set(source, { source, ...(detections[source] ?? { detected: null, waiting: null }), open: 0, delivered: 0, cleanup: 0, merged: 0, dropped: 0 });
     return rows.get(source);
   };
   const openIds = new Set(cards.map((c) => c.id));
@@ -182,6 +207,11 @@ function bySource(cards, ledgerItems) {
     const row = rowOf(sourceOf(id));
     if (closure.state !== 'completed') row[closure.state] += 1;
     else row[isDelivered(item.class, item.attempts?.findLast((a) => a.outcome === 'completed') ?? {}) ? 'delivered' : 'cleanup'] += 1;
+  }
+  for (const source of Object.keys(detections)) rowOf(source);
+  for (const r of rows.values()) {
+    const adopted = r.open + r.delivered + r.cleanup + r.merged + r.dropped;
+    r.deliveredRate = adopted ? r.delivered / adopted : null;
   }
   return [...rows.values()].sort((a, b) => b.open - a.open || a.source.localeCompare(b.source, 'ja'));
 }
@@ -225,10 +255,11 @@ function duplicateCount(cards, ledgerItems) {
 /**
  * 運用の状況。
  * @param {{backlogCards:any[], annualCards:any[], improvements:Array<{id:string,title:string,status:string,due:string}>,
- *   mustRatios:Array<{week:string,done:number,planned:number}>, ledgerItems:Record<string, any>, today:string}} input
- *   mustRatios は新しい週から並べた週次レビューの Must の達成数
+ *   mustRatios:Array<{week:string,done:number,planned:number}>, ledgerItems:Record<string, any>, today:string,
+ *   detections?:Record<string, {detected:number, waiting:number|null}>}} input
+ *   mustRatios は新しい週から並べた週次レビューの Must の達成数。detections は readDetections の戻り値
  */
-function buildStatus({ backlogCards, annualCards, improvements, mustRatios, ledgerItems, today }) {
+function buildStatus({ backlogCards, annualCards, improvements, mustRatios, ledgerItems, today, detections = {} }) {
   const limit = LIMITS;
   const maxAge = DEFAULT_UNTRIAGED_MAX_AGE_DAYS;
   const flow = buildFlow({ backlogCards, annualCards, ledgerItems, today, weeks: KPI_WEEKS * 2 });
@@ -251,6 +282,7 @@ function buildStatus({ backlogCards, annualCards, improvements, mustRatios, ledg
   const musts = mustRatios.slice(0, KPI_WEEKS);
   const planned = sum(musts, 'planned');
   const leads = leadTimes(ledgerItems, today);
+  const decisionAges = decisions.filter((c) => isIsoDate(c.filed ?? '')).map((c) => daysBetween(c.filed, today));
   const kpi = (key, label, value, goal, ok, note) => ({ key, label, value, goal, ok: value === null ? null : ok, note });
   const from = isoWeekRange(recent(flow.weeks)[0].week).monday;
   const to = isoWeekRange(recent(flow.weeks).at(-1).week).sunday;
@@ -275,15 +307,17 @@ function buildStatus({ backlogCards, annualCards, improvements, mustRatios, ledg
       overdueEffects: overdueEffects.map((r) => ({ id: r.id, due: r.due })),
     },
     flow,
-    sources: bySource(all, ledgerItems),
+    sources: bySource(all, ledgerItems, detections),
     kpis: [
       kpi('filedPerDelivered', '起票 ÷ 実装完了 (直近 4 週)', ratio, '1 以下', ratio !== null && ratio <= TARGETS.filedPerDelivered, `起票 ${filed} 以上・実装完了 ${delivered}${unknownFiled ? `・起票日の記録が無い完了 ${unknownFiled}` : ''}`),
       kpi('duplicates', '同じ原因の重複', duplicates, '0', duplicates === 0, '同じ検出元・同じキーの二重と、閉じた ID の戻り'),
+      kpi('recurred', '直したのに再発して開いている枚数', all.filter((c) => RECURRENCE_LINE.test(c.body)).length, null, null, '閉じた後に再検出され、再発として載ったカード。記録は 2026-12-15 から'),
       kpi('unsorted', `${TARGETS.untriagedDays} 日を超えた未選別`, unsorted.length, '0', unsorted.length === 0, '種類・実行・領域のどれかが無いカード'),
       kpi('queue', '実行待ちの枚数', workable.length, `${TARGETS.queue} 程度`, workable.length <= TARGETS.queue, `ほかに再開条件を待つ候補 (🟢) が ${candidates} 枚`),
       kpi('agedRatio', `${maxAge} 日を超えた実行待ちの割合`, agedRatio, '10% 以下', agedRatio !== null && agedRatio <= TARGETS.agedRatio, `${aged.length} / ${workable.length} 枚`),
       kpi('mustRate', '週次の最優先の達成率 (直近 4 週)', mustRate, '80% 以上', mustRate !== null && mustRate >= TARGETS.mustRate, musts.map((m) => `${m.week} ${m.done}/${m.planned}`).join('・') || '週次レビューに記録が無い'),
       kpi('leadTime', '起票から実装完了までの日数 (中央値)', median(leads), null, null, `直近 ${KPI_WEEKS} 週・起票日の分かる ${leads.length} 枚`),
+      kpi('decisionAge', 'オーナーの判断を待つカードの経過日数 (中央値)', median(decisionAges), null, null, `起票からの日数。判断待ちに変わった日は記録が無い。${decisionAges.length} 枚`),
       kpi('ownerMinutes', 'オーナーの管理作業の時間', null, '週 30 分以内', null, '作業時間の記録が無い'),
       kpi('effectChecked', '完了した施策の効果の確認率', null, '90% 以上', null, `判定すると行が消えるので分母を復元できない。いま期限を過ぎた判定待ちは ${overdueEffects.length} / ${pendingEffects.length} 件`),
     ],
@@ -303,6 +337,7 @@ function readStatus(root, today) {
     }),
     ledgerItems: JSON.parse(read(datasetPath('agent.backlog-loop'))).items,
     today,
+    detections: readDetections(root),
   });
 }
 

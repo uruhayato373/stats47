@@ -62,7 +62,7 @@ SEO と家計調査は特定のページ種別に結べないので、並べ替�
 
 ## 記録 (書き手の分担を守る)
 
-- 新しく着手する作業: `.claude/todo/backlog.md` にカード (既存の受け皿カードがあれば 1 行追記。`.claude/rules/todo-standards.md`)。
+- 新しく着手する作業: `npm run backlog -- search` で探し、同じ成果のカードがあれば `observe`、無ければ `file` (`.claude/rules/todo-standards.md` §7)。
 - 効果を観測する施策: `improvements.md` は `improvement-triage` が書く (排他)。`[kpi:]` と `[target:]` を付けて渡す。
 - 週次計画 (`.claude/todo/weekly.md`) は書かない。`/weekly-plan` がこの表を読んで今週の枠に入れる。
 - 表そのものは保存しない (同じ記録から同じ表が作れる)。

@@ -54,7 +54,7 @@ export interface BacklogStatus {
     annualTotal: number;
     target: number;
   };
-  sources: { source: string; open: number; delivered: number; cleanup: number; merged: number; dropped: number }[];
+  sources: { source: string; detected: number | null; waiting: number | null; deliveredRate: number | null; open: number; delivered: number; cleanup: number; merged: number; dropped: number }[];
   kpis: StatusKpi[];
 }
 

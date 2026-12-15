@@ -147,16 +147,19 @@ export default function StatusPage() {
         footer="起票日を残さずに消えた過去の作業は数えられないので、新規採用は実際より少なく出ます。"
       />
 
-      <PanelCard title="どこから来た作業が終わっているか">
-        <DataTable columns={["起票元", "未完了", "実装完了", "整理", "統合", "見送り"]}>
+      <PanelCard title="どこから来た作業が終わっているか" description="検出と処置待ちは指摘の数、ほかは作業の枚数です。1 つの作業が複数の指摘をまとめます。">
+        <DataTable columns={["起票元", "検出", "処置待ち", "未完了", "実装完了", "整理", "統合", "見送り", "完了率"]}>
           {sources.map((s) => (
             <Row key={s.source}>
               <Cell>{s.source}</Cell>
+              <Cell>{s.detected ?? "未測定"}</Cell>
+              <Cell>{s.waiting ?? "未測定"}</Cell>
               <Cell>{s.open}</Cell>
               <Cell>{s.delivered}</Cell>
               <Cell>{s.cleanup}</Cell>
               <Cell>{s.merged}</Cell>
               <Cell>{s.dropped}</Cell>
+              <Cell>{s.deliveredRate === null ? "—" : `${Math.round(s.deliveredRate * 100)}%`}</Cell>
             </Row>
           ))}
         </DataTable>

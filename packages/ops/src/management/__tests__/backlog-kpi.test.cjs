@@ -87,3 +87,22 @@ test('起票元は ID の頭か本文の行で見分ける', () => {
   assert.equal(sourceOf('ABC-01', 'a\n- **起票元** Codex のレビュー'), 'Codex のレビュー');
   assert.equal(sourceOf('ABC-01'), 'セッション');
 });
+
+test('検出元の指摘の数と完了率を起票元ごとに出し、記録の無い検出を 0 にしない', () => {
+  const s = status([card('UI-FIX-A-20261215', FULL), card('NEW-01', FULL)], { 'UI-FIX-B-20261201': done('impl-small', '2026-12-01') },
+    { detections: { 'UI 検査': { detected: 40, waiting: 12 }, 'GSC の是正': { detected: 5, waiting: 5 } } });
+  const of = (source) => s.sources.find((r) => r.source === source);
+  assert.equal(of('UI 検査').detected, 40);
+  assert.equal(of('UI 検査').deliveredRate, 0.5);
+  assert.equal(of('GSC の是正').deliveredRate, null, '1 枚も載せていない検出元も、検出の数は見える');
+  assert.equal(of('セッション').detected, null);
+});
+
+test('再発として載ったカードと、判断待ちの経過日数を数える', () => {
+  const cards = parse([card('UI-FIX-A-20261215', FULL), card('HOLD-01', `${FULL} [起票:2026-12-06]`, '🟣')]);
+  cards.find((c) => c.id === 'UI-FIX-A-20261215').body += '\n- **再発** 2026-12-15 に再検出。';
+  const s = buildStatus({ backlogCards: cards, annualCards: [], improvements: [], mustRatios: [], ledgerItems: {}, today: TODAY });
+  assert.equal(kpiOf(s, 'recurred').value, 1);
+  assert.equal(kpiOf(s, 'decisionAge').value, 10);
+  assert.equal(kpiOf(status([]), 'decisionAge').value, null);
+});

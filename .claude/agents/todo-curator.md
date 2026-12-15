@@ -48,7 +48,7 @@ model: sonnet
 
 | 操作 | パス |
 |---|---|
-| write | `.claude/todo/backlog.md` (追記・タグ付与・整形のみ) / `.claude/rules/todo-standards.md` |
+| write | `npm run backlog` の操作・`.claude/todo/{backlog,annual}.md` のタグ付与と整形 / `.claude/rules/todo-standards.md` |
 | read-only | `.claude/todo/monthly.md` / `weekly.md` / `improvements.md` |
 | 禁止 | 上記以外への write。カードの行を手で消すこと。ledger の直接編集 |
 
