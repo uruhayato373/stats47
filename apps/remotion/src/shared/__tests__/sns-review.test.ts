@@ -193,3 +193,69 @@ test('見出しの根拠を確かめ、冒頭の比較後は同じ観測年か�
   history[0].values['13'] = 11;
   expect(() => validateRace(base.countRace, history)).toThrow(/首位交代/);
 });
+
+test('改善版では３位の長野と首位の70施設差を表示し、翌年の復帰を先に明かさない', async () => {
+  const { createElement } = await import('react');
+  const { renderToStaticMarkup } = await import('react-dom/server');
+  const { History, raceCaption } =
+    await import('../../features/sns-review/History');
+  const { validateRace } = await import('../../features/sns-review/topics');
+  const history = [2017, 2018, 2019, 2020, 2021, 2023].map((year, i) => ({
+    year,
+    values: {
+      '20': i === 2 ? 3852 : 4000,
+      '47': i === 1 ? 4200 : 3922,
+      '26': 3878,
+    },
+  }));
+  const data = {
+    series: 'race',
+    countRace: 'number-of-simple-lodging-facilities' as const,
+    history,
+    question: '長野の順位',
+    headline: '首位に戻る？',
+    revised: true,
+    year: 2023,
+    paths: [],
+    values: [],
+    count: 0,
+    total: 0,
+  };
+  validateRace(data.countRace, history);
+  expect(raceCaption(data, 1.7)).toBe(data.headline);
+  expect(raceCaption(data, 4)).toContain('長野３位');
+  expect(raceCaption(data, 6)).toContain('首位に復帰');
+  const frame = (revised: boolean) =>
+    renderToStaticMarkup(
+      createElement(History, { data: { ...data, revised }, t: 4 })
+    );
+  expect(frame(true)).toContain('70施設差');
+  expect(frame(false)).toContain('44施設差');
+  expect(frame(true).match(/？/g)).toHaveLength(3);
+  history[3].values['20'] = 3900;
+  expect(() => validateRace(data.countRace, history)).toThrow(/順位/);
+});
+
+test('改善版は５５市町村のうち沖縄の２３を数え、千代田区の値を百分率から倍率に直す', async () => {
+  const { mapFacts } = await import('../../features/sns-review/topics');
+  const codes = new Set(
+    Array.from({ length: 1741 }, (_, i) =>
+      String(i < 23 ? 47201 + i : 13101 + i)
+    )
+  );
+  const values = Object.fromEntries(
+    [...codes].map((c, i) => [c, i < 55 ? 15 : 12])
+  );
+  expect(mapFacts('young-population-ratio', values, codes)).toMatchObject({
+    focusValue: 23,
+    count: 55,
+  });
+  codes.delete('47201');
+  expect(
+    mapFacts(
+      'day-time-population-ratio',
+      { '13101': 1355.4, '23427': 283 },
+      codes
+    ).focusValue
+  ).toBeCloseTo(13.554);
+});

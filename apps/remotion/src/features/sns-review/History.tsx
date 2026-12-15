@@ -47,6 +47,15 @@ export function raceCaption(data: StoryData, t: number) {
       s.values[p[0]] > s.values[best[0]] ? p : best
     )[1];
   const name = leader(history[current]);
+  if (data.revised) {
+    if (!current) return data.headline;
+    if (data.countRace === 'number-of-simple-lodging-facilities') {
+      if (current === 2) return '沖縄・京都に続き長野３位';
+      if (current === 3) return '長野が１年で首位に復帰';
+    }
+    if (current === history.length - 1)
+      return history[current].year + '年度の首位は' + name;
+  }
   if (!current) return data.question;
   const previous = leader(history[current - 1]);
   if (previous !== name) return name + 'が' + previous + 'を逆転';
@@ -63,7 +72,9 @@ function MovingBars({
   history,
   t,
   countRace,
+  revised,
 }: {
+  revised?: boolean;
   history: Snapshot[];
   t: number;
   countRace?: CountRace;
@@ -88,36 +99,95 @@ function MovingBars({
   const active = k < 0.5 ? i : j;
   const fixed = k < 0.5 ? now : next;
   const alpha = Math.max(0, 1 - Math.min(k, 1 - k) / 0.15);
+  const focus = fixed.find((p) => p.code === selection[0].code)!;
+  const rival = focus.rank === 1 ? fixed[1] : focus;
+  const gap = (fixed[0].value - rival.value).toLocaleString('ja-JP');
   const lane = (m: number) => 525 + 224 * m;
   return (
     <>
       <text x={68} y={403} fontSize={106}>
         {history[active].year}年度
       </text>
-      <g transform="translate(690 367)">
-        <path d="M0 0H285" stroke={c.landLine} strokeWidth={5} />
-        {history.map((s, m) => (
-          <circle
-            key={s.year}
-            cx={(285 * m) / (history.length - 1)}
-            r={m === active ? 16 : 8}
-            fill={m === active ? c.accentInfra : m < active ? c.ink : c.ink2}
+      {revised && profile ? (
+        <g opacity={alpha}>
+          <rect
+            x={612}
+            y={298}
+            width={388}
+            height={122}
+            rx={22}
+            fill={c.accentInfra}
           />
-        ))}
-      </g>
+          <text x={806} y={378} textAnchor="middle" fontSize={57} fill={c.sea}>
+            {gap}
+            {profile.displayUnit}差
+          </text>
+        </g>
+      ) : (
+        <g transform="translate(690 367)">
+          <path d="M0 0H285" stroke={c.landLine} strokeWidth={5} />
+          {history.map((s, m) => (
+            <circle
+              key={s.year}
+              cx={(285 * m) / (history.length - 1)}
+              r={m === active ? 16 : 8}
+              fill={m === active ? c.accentInfra : m < active ? c.ink : c.ink2}
+            />
+          ))}
+        </g>
+      )}
       {profile && (
         <>
           <text x={68} y={244} fontSize={41} fill={c.ink2}>
-            {profile.title}（{profile.displayUnit}）と全国順位
+            {profile.title}（{profile.displayUnit}）
+            {revised
+              ? '　' + fixed[0].name + '・' + rival.name + 'の差'
+              : 'と全国順位'}
           </text>
           <path d="M68 1146H1012" stroke={c.landLine} strokeWidth={3} />
-          <text x={68} y={1227} fontSize={50} opacity={alpha}>
-            {fixed[0].name}が首位　２位と
-            <tspan fill={c.accentInfra}>
-              {(fixed[0].value - fixed[1].value).toLocaleString('ja-JP')}
-              {profile.displayUnit}差
-            </tspan>
-          </text>
+          {revised ? (
+            <g>
+              <text x={68} y={1224} fontSize={43}>
+                {focus.name}の順位
+              </text>
+              {history.map((s, n) => {
+                const rank = standings(s, selection).find(
+                  (p) => p.code === focus.code
+                )!.rank;
+                return (
+                  <g
+                    key={s.year}
+                    transform={'translate(' + (352 + 118 * n) + ' 1208)'}
+                  >
+                    <rect
+                      x={-51}
+                      y={-43}
+                      width={102}
+                      height={78}
+                      rx={14}
+                      fill={n === active ? c.accentInfra : c.land}
+                    />
+                    <text
+                      textAnchor="middle"
+                      y={13}
+                      fontSize={40}
+                      fill={n === active ? c.sea : c.ink}
+                    >
+                      {n <= active ? rank + '位' : '？'}
+                    </text>
+                  </g>
+                );
+              })}
+            </g>
+          ) : (
+            <text x={68} y={1227} fontSize={50} opacity={alpha}>
+              {fixed[0].name}が首位　２位と
+              <tspan fill={c.accentInfra}>
+                {(fixed[0].value - fixed[1].value).toLocaleString('ja-JP')}
+                {profile.displayUnit}差
+              </tspan>
+            </text>
+          )}
         </>
       )}
       {fixed.map((p, m) => {
@@ -334,6 +404,7 @@ export function History({ data, t }: { data: StoryData; t: number }) {
         history={history}
         t={raceTime(t)}
         countRace={data.countRace}
+        revised={data.revised}
       />
     );
   if (data.series === 'race')

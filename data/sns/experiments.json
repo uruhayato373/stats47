@@ -28,6 +28,26 @@
           "headline": "昼の人口が夜を超える街は？",
           "minutes": null,
           "postIds": []
+        },
+        {
+          "id": "edit-a",
+          "format": "still",
+          "label": "A・数字",
+          "headline": "千代田区、昼の人口は夜の13倍超",
+          "revisionOf": "hook-a",
+          "critique": "旧版では全国の33.2%が最大で、13倍の意味を下端まで探す。千代田区の昼と夜を同じ尺度の棒で示し、地図の全国集計と分けた。",
+          "minutes": null,
+          "postIds": []
+        },
+        {
+          "id": "edit-b",
+          "format": "still",
+          "label": "B・問い",
+          "headline": "あなたの街、昼の人口が多い？",
+          "revisionOf": "hook-b",
+          "critique": "旧版の「街は？」には578通りの答えがあり、どこから見ればよいか迷う。自分の街に絞り、千代田区の位置を示して読み取り例にした。",
+          "minutes": null,
+          "postIds": []
         }
       ]
     },
@@ -49,7 +69,7 @@
         "public-bath-count"
       ],
       "inputHash": "5af928f6f8388a30aae53c5d1a0482948a32b914162ba837c958537408b8278a",
-      "note": "Instagramの第１候補。Aを先に検討。1996年度の東京1,503か所、大阪1,502か所から始める。首位交代は1997年度と2018年度。一般公衆浴場の総数を比較。",
+      "note": "Instagramの第１候補。改善Bは翌年を予想し、Aは僅差を見せる。1996年度の東京1,503か所、大阪1,502か所から始める。首位交代は1997年度と2018年度。一般公衆浴場の総数を比較。",
       "review": "pending",
       "variants": [
         {
@@ -67,6 +87,26 @@
           "headline": "東京と大阪、首位はどっち？",
           "minutes": null,
           "postIds": []
+        },
+        {
+          "id": "edit-a",
+          "format": "video",
+          "label": "A・数字",
+          "headline": "東京と大阪、銭湯は１か所差",
+          "revisionOf": "hook-a",
+          "critique": "旧版の見出しだけでは何の差か分からず、ほぼ同じ長さの棒からは僅差が読めない。銭湯と明記し、東京と大阪の差を年度の横に出した。",
+          "minutes": null,
+          "postIds": []
+        },
+        {
+          "id": "edit-b",
+          "format": "video",
+          "label": "B・問い",
+          "headline": "銭湯の数、翌年の首位は？",
+          "revisionOf": "hook-b",
+          "critique": "旧版は最初の画面に答えが見える。1996年度から翌年度を予想してもらい、逆転した年度に地名と差を示す。",
+          "minutes": null,
+          "postIds": []
         }
       ]
     },
@@ -80,7 +120,7 @@
         "young-population-ratio"
       ],
       "inputHash": "68cdac537ef6d00f3c5a23b4800179cf7eb02e79ed542e7063b90014a41b63ba",
-      "note": "Xの第２候補。Aを先に検討。沖縄への集中を伝える案と、地元を探す案を比較。15%は今回の比較基準で、全国平均ではない。年齢不詳を除く。",
+      "note": "Xの第２候補。Aを先に検討。改善版は沖縄にある市町村の数を示す案と尋ねる案を比較。15%は今回の比較基準で、全国平均ではない。年齢不詳を除く。",
       "review": "pending",
       "variants": [
         {
@@ -96,6 +136,26 @@
           "format": "still",
           "label": "B・地元への問い",
           "headline": "15歳未満が15%以上の街は？",
+          "minutes": null,
+          "postIds": []
+        },
+        {
+          "id": "edit-a",
+          "format": "still",
+          "label": "A・数字",
+          "headline": "全国55市町村のうち沖縄に23",
+          "revisionOf": "hook-a",
+          "critique": "旧版の55と23は単位がなく、全国に占める3.2%と沖縄の比率を混同しやすい。市町村を明記し、該当55の内訳を図にした。",
+          "minutes": null,
+          "postIds": []
+        },
+        {
+          "id": "edit-b",
+          "format": "still",
+          "label": "B・問い",
+          "headline": "55市町村のうち沖縄はいくつ？",
+          "revisionOf": "hook-b",
+          "critique": "旧版の二つの15は年齢と割合を読み分けるのに時間がかかる。条件を上段に集め、地図と内訳で答えを照合できる問いにした。",
           "minutes": null,
           "postIds": []
         }
@@ -119,7 +179,7 @@
         "number-of-simple-lodging-facilities"
       ],
       "inputHash": "f01412afecd77500569d598282b62f652de403113137dc2850bea35b187c1de1",
-      "note": "Instagramの第２候補。Aを先に検討。2019年度の上位３府県は沖縄・京都・長野の順で１位と３位の差は70施設。施設数を宿泊者数と混同しない。",
+      "note": "Instagramの第２候補。改善Bは首位復帰を予想し、Aは順位の下落を見せる。2019年度の上位３府県は沖縄・京都・長野の順で１位と３位の差は70施設。施設数を宿泊者数と混同しない。",
       "review": "pending",
       "variants": [
         {
@@ -135,6 +195,26 @@
           "format": "video",
           "label": "B・追い上げ",
           "headline": "長野を抜いた２府県は？",
+          "minutes": null,
+          "postIds": []
+        },
+        {
+          "id": "edit-a",
+          "format": "video",
+          "label": "A・数字",
+          "headline": "簡易宿所、長野が１位から３位へ",
+          "revisionOf": "hook-a",
+          "critique": "旧版の矢印は何の順位か不明で、３位になった時も１位と２位の差が出る。簡易宿所と明記し、その時点の１位と長野の差を示す。",
+          "minutes": null,
+          "postIds": []
+        },
+        {
+          "id": "edit-b",
+          "format": "video",
+          "label": "B・問い",
+          "headline": "簡易宿所、長野は首位に戻る？",
+          "revisionOf": "hook-b",
+          "critique": "旧版で長野を抜く２府県は冒頭で推測できる。長野の返り咲きを問い、３位の翌年度に１位へ戻る場面と結末を区別した。",
           "minutes": null,
           "postIds": []
         }

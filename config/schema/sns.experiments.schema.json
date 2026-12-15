@@ -177,12 +177,21 @@
                   "type": "string",
                   "minLength": 1,
                   "maxLength": 18
+                },
+                "revisionOf": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9-]+$"
+                },
+                "critique": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 240
                 }
               }
             },
             "uniqueItems": true,
             "minItems": 2,
-            "maxItems": 3
+            "maxItems": 4
           },
           "years": {
             "type": "array",
@@ -232,7 +241,7 @@
             "then": {
               "properties": {
                 "variants": {
-                  "maxItems": 2,
+                  "maxItems": 4,
                   "items": {
                     "required": [
                       "headline"
@@ -270,7 +279,8 @@
                         "headline"
                       ]
                     }
-                  }
+                  },
+                  "maxItems": 3
                 }
               }
             }

@@ -21,6 +21,8 @@ export type Trial = {
   note: string;
   variants: {
     headline?: string;
+    revisionOf?: string;
+    critique?: string;
     id: string;
     label: string;
     assessment?: Assessment;

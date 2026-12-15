@@ -22,6 +22,8 @@ export type StoryData = {
   question: string;
   year: number;
   design?: string;
+  revised?: boolean;
+  focusValue?: number;
   headline?: string;
   topic?: MapTopic;
   detail?: string;
@@ -187,6 +189,60 @@ function Difference({ values }: { values: number[] }) {
   );
 }
 
+function MapFocus({ data }: { data: StoryData }) {
+  const kids = data.topic === 'young-population-ratio';
+  const value = data.focusValue;
+  if (!value) throw Error('地図の比較値がありません');
+  return (
+    <g transform="translate(78 365)">
+      <text fontSize={43}>
+        {kids ? '沖縄県の該当数' : '千代田区の昼の人口'}
+      </text>
+      <text y={118} fontFamily={number} fontSize={119} fill={pink}>
+        {kids ? value : value.toFixed(2)}
+        <tspan fontFamily={BUZZ_MAP_FONT.family} fontSize={kids ? 51 : 63}>
+          {kids ? ' 市町村' : ' 倍'}
+        </tspan>
+      </text>
+      {kids ? (
+        <>
+          <text y={185} fontSize={38}>
+            全国の該当{data.count}市町村中
+          </text>
+          {Array.from({ length: data.count }, (_, i) => (
+            <circle
+              key={i}
+              cx={10 + (i % 11) * 25}
+              cy={229 + Math.floor(i / 11) * 25}
+              r={9}
+              fill={i < value ? pink : dark.ink2}
+            />
+          ))}
+        </>
+      ) : (
+        <>
+          {['昼', '夜'].map((s, i) => (
+            <g key={s} transform={'translate(0 ' + (185 + i * 58) + ')'}>
+              <text fontSize={38}>{s}</text>
+              <rect
+                x={60}
+                y={-29}
+                width={i ? 248 / value : 248}
+                height={31}
+                rx={5}
+                fill={i ? dark.ink2 : pink}
+              />
+            </g>
+          ))}
+          <text y={307} fontSize={36} fill={dark.ink2}>
+            夜の人口を１とした比
+          </text>
+        </>
+      )}
+    </g>
+  );
+}
+
 function Geography({
   data,
   t,
@@ -208,6 +264,9 @@ function Geography({
       ? ['増加', '横ばい・減少', '対象外']
       : ['70%未満', '70%台', '80%台', '90%以上'];
   const focus = map ? pink : dark.accentInfra;
+  // Move the island inset and its border together, leaving Kyushu clear of the comparison.
+  const island = data.revised ? 'translate(662 284) scale(.86)' : undefined;
+  const islandPath = data.revised ? 'translate(761 322) scale(.86)' : undefined;
   return (
     <>
       <defs>
@@ -236,6 +295,7 @@ function Geography({
             <path
               key={i}
               d={d}
+              transform={inset ? islandPath : undefined}
               fill={fill}
               opacity={inset ? 1 - zoom : 1}
               stroke={map ? dark.ink2 : dark.sea}
@@ -246,9 +306,10 @@ function Geography({
           {childrenMap &&
             data.paths
               .filter((p) => p.fill === pink)
-              .map(({ d }, i) => (
+              .map(({ d, inset }, i) => (
                 <path
                   key={'outline' + i}
+                  transform={inset ? islandPath : undefined}
                   d={d}
                   fill={pink}
                   stroke={pink}
@@ -289,7 +350,23 @@ function Geography({
             </g>
           </g>
         )}
-        <g opacity={1 - zoom}>
+        {data.revised && data.topic === 'day-time-population-ratio' && (
+          // Centre of ward 13101 on this fixed national projection (651.6, 871.4 before scaling).
+          <g transform="translate(635.4 808.6)">
+            <circle r={20} fill="none" stroke={dark.sea} strokeWidth={11} />
+            <circle r={20} fill="none" stroke={dark.ink} strokeWidth={5} />
+            <path
+              d="M15 15l48 48h46"
+              fill="none"
+              stroke={dark.ink}
+              strokeWidth={4}
+            />
+            <text x={123} y={80} fontSize={49}>
+              千代田区
+            </text>
+          </g>
+        )}
+        <g opacity={1 - zoom} transform={island}>
           <rect
             x={84}
             y={304}
@@ -300,11 +377,17 @@ function Geography({
             strokeWidth={2}
             fill="none"
           />
-          <text x={100} y={350} fill={dark.ink2} fontSize={34}>
+          <text
+            x={100}
+            y={350}
+            fill={dark.ink2}
+            fontSize={data.revised ? 39 : 34}
+          >
             {map ? '離島' : '沖縄'}
           </text>
         </g>
-        {map && (
+        {data.revised && <MapFocus data={data} />}
+        {map && !data.revised && (
           <g opacity={1 - zoom}>
             <text x={83} y={607} fontSize={42}>
               {data.topic ? '該当する地域の割合' : '増加した地域の割合'}
@@ -411,7 +494,15 @@ function Geography({
                 ／ {data.total.toLocaleString('ja-JP')} 地域
               </tspan>
             </text>
-            {data.topic ? (
+            {data.revised ? (
+              <text y={163} fontSize={45}>
+                {childrenMap
+                  ? '沖縄県以外　' + (data.count - data.focusValue!) + '市町村'
+                  : '昼の人口が多い地域　' +
+                    ((100 * data.count) / data.total).toFixed(1) +
+                    '%'}
+              </text>
+            ) : data.topic ? (
               <text y={163} fontSize={44}>
                 {data.detail}
               </text>
@@ -484,6 +575,7 @@ export function Frame({
   const life = data.series === 'life',
     map = data.series === 'map';
   const theme = life ? paper : dark;
+  const caption = data.headline ? raceCaption(data, t) : undefined;
   const accent = life ? paper.accentInfra : map ? pink : dark.accentInfra;
   return (
     <svg
@@ -501,7 +593,9 @@ export function Frame({
         {data.topic
           ? `${data.year}年　${mapTopics[data.topic].title}　${mapTopics[data.topic].source}`
           : data.history
-            ? `${data.history[0].year}年度 → ${data.year}年度　${data.series === 'race' ? '全国順位' : '地域の変化'}`
+            ? data.revised
+              ? `${data.history[0].year}〜${data.year}年度　３地域の全国順位`
+              : `${data.history[0].year}年度 → ${data.year}年度　${data.series === 'race' ? '全国順位' : '地域の変化'}`
             : map
               ? `${data.year - 5}年 → ${data.year}年　国勢調査`
               : life
@@ -511,10 +605,18 @@ export function Frame({
       <text
         x={66}
         y={163}
-        fontSize={data.headline ? 68 : data.series === 'timeline' ? 69 : 78}
+        fontSize={
+          data.revised
+            ? Math.min(78, Math.floor(940 / (caption?.length || 1)))
+            : data.headline
+              ? 68
+              : data.series === 'timeline'
+                ? 69
+                : 78
+        }
       >
         {data.headline
-          ? raceCaption(data, t)
+          ? caption
           : data.design === 'detail'
             ? '関東で人口が増えた街は？'
             : data.question}

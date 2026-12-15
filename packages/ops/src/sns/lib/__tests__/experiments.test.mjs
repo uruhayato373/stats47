@@ -113,3 +113,35 @@ test('見出し比較は表記揺れだけの案と異なる媒体の投稿を�
   );
   assert.equal(experimentResults([pair], posts, []).length, 2);
 });
+
+test('新旧は同じ入力版・形式で一対一。参照先や講評がない改善案は表示しない', () => {
+  const originals = ['a', 'b'].map((id) => ({
+    id,
+    headline: id,
+    format: 'still',
+    postIds: [],
+  }));
+  const edits = originals.map((v) => ({
+    ...v,
+    id: 'new-' + v.id,
+    headline: '改' + v.id,
+    revisionOf: v.id,
+    critique: '見出しを短縮',
+  }));
+  const check = (items) =>
+    experimentResults(
+      [{ ...trial, channel: 'x', variants: [...originals, ...items] }],
+      [],
+      []
+    );
+  assert.deepEqual(check(edits), []);
+  assert.throws(() => check([edits[0]]), /新旧/);
+  for (const bad of [
+    { revisionOf: 'a' },
+    { revisionOf: 'missing' },
+    { format: 'video' },
+    { critique: ' ' },
+  ]) {
+    assert.throws(() => check([edits[0], { ...edits[1], ...bad }]), /新旧/);
+  }
+});

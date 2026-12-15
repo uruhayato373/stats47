@@ -179,6 +179,13 @@ async function prepare(trial: (typeof trials)[number]): Promise<StoryData> {
       type: 'A',
       includeOffshore: true,
     });
+    if (
+      topic === 'young-population-ratio' &&
+      [...wards].some(
+        (code) => rows[code] != null && mapTopics[topic].matches(rows[code]!)
+      )
+    )
+      throw Error('該当に特別区を含むため市町村の表記を再確認');
     const wardPaths = split.mainland.filter((p) => wards.has(p.code));
     if (new Set(wardPaths.map((p) => p.code)).size !== wards.size)
       throw Error('特別区の境界を確認');
@@ -259,6 +266,7 @@ async function main() {
       data: {
         ...data,
         design: v.id,
+        revised: 'revisionOf' in v,
         headline: 'headline' in v ? v.headline : undefined,
       },
       ideaId,

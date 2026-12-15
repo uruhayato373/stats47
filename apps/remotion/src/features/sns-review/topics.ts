@@ -33,6 +33,7 @@ export function mapFacts(
       throw Error('15歳未満人口の見出しと市区町村数を再確認');
     return {
       count,
+      focusValue: okinawa,
       detail: `沖縄県に${okinawa}市町村　全国の該当数の${((okinawa / count) * 100).toFixed(1)}%`,
     };
   }
@@ -47,6 +48,7 @@ export function mapFacts(
     throw Error('昼夜間人口の倍率と対象地域を再確認');
   return {
     count,
+    focusValue: chiyoda / 100,
     detail: `千代田区 ${(chiyoda / 100).toFixed(2)}倍　愛知県飛島村 ${(tobishima / 100).toFixed(2)}倍`,
   };
 }
@@ -96,12 +98,16 @@ export function validateRace(
     const winners = ordered.map((r) => r[0][0]);
     if (
       history[0].year !== 1996 ||
+      history[1].year !== 1997 ||
       ordered[0][0][1] - ordered[0][1][1] !== 1 ||
       winners.join() !== [a, b, b, b, a, a].join()
     )
       throw Error('一般公衆浴場の首位交代を再確認');
   } else if (
     ordered[0][0][0] !== a ||
+    ordered[1][0][0] !== b ||
+    ordered[3][0][0] !== a ||
+    history[3].year !== 2020 ||
     ordered[2]
       .slice(0, 3)
       .map((r) => r[0])

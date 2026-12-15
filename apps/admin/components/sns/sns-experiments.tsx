@@ -1,8 +1,8 @@
-import { ReviewPlayback } from './review-playback';
+import { ReviewPlayback, ComparisonGrid } from './review-playback';
 import { AssessmentForm } from './assessment-form';
 import Link from 'next/link';
 import { PanelCard } from '@/components/admin-ui';
-import { Grid, Stack } from '@/components/layout-primitives';
+import { Stack } from '@/components/layout-primitives';
 import { ErrorNote } from '@/components/ops/primitives';
 import { snsExperiments } from '@/lib/server/sns-experiments';
 import { hasError } from '@/lib/server/state-io';
@@ -24,12 +24,13 @@ export function SnsExperiments() {
   return (
     <PanelCard
       id="experiments"
+      className="scroll-mt-14"
       title="Xの地図・Instagramの順位動画と見出し比較"
       description="内部見本。型の採用と投稿の承認は別です。配信操作はありません。"
     >
       <Stack gap="lg">
         <p className="text-sm">
-          最初の４題は見出しだけを変えた２案です。動画は冒頭1.6秒を無音で比べ、実際のページで同じ数値を確認してください。
+          最初の４題は原案と改善版を比較できます。新旧では図と見出しを変更しました。見出しの違いだけを見るには「同じ版でA・B比較」を選んでください。
         </p>
         <nav aria-label="比較する表現" className="flex flex-wrap gap-3 text-sm">
           {trials.map((t) => (
@@ -63,7 +64,7 @@ export function SnsExperiments() {
           <section
             id={'trial-' + t.ideaId + '-' + t.inputHash.slice(0, 12)}
             key={t.ideaId + t.inputHash}
-            className="min-w-0 border-t pt-4"
+            className="min-w-0 scroll-mt-14 border-t pt-4"
           >
             <Stack gap="sm">
               <h3 className="font-semibold">
@@ -83,10 +84,24 @@ export function SnsExperiments() {
                     .length
                 }
               >
-                <Grid min="md" lines={false}>
+                <ComparisonGrid
+                  pairs={t.variants.flatMap((v, i) => {
+                    const next = t.variants.findIndex(
+                      (other) => other.revisionOf === v.id
+                    );
+                    return next < 0 ? [] : [[i, next]];
+                  })}
+                >
                   {t.variants.map((v) => (
                     <Stack key={v.id} gap="sm">
                       <p className="text-sm font-medium">
+                        {v.revisionOf
+                          ? '改善版　'
+                          : t.variants.some(
+                                (other) => other.revisionOf === v.id
+                              )
+                            ? '原案　'
+                            : ''}
                         {v.label}　
                         {v.format === 'still' ? '静止画' : '縦動画・無音'}　
                         {v.sample && '描画 ' + v.sample.seconds + ' 秒'}
@@ -122,6 +137,12 @@ export function SnsExperiments() {
                         {v.minutes == null ? '未記録' : v.minutes + ' 分'}　
                         {v.results.length === 0 && '投稿の紐付けなし'}
                       </p>
+                      {v.critique && (
+                        <p className="max-w-xs text-sm leading-relaxed">
+                          <strong>講評と変更点　</strong>
+                          {v.critique}
+                        </p>
+                      )}
                       {v.stale && (
                         <p className="text-sm">
                           以前の評価は旧版のため無効です。
@@ -151,7 +172,7 @@ export function SnsExperiments() {
                       ))}
                     </Stack>
                   ))}
-                </Grid>
+                </ComparisonGrid>
               </ReviewPlayback>
               <div className="flex flex-wrap gap-3 text-sm">
                 {t.destinations.map((d) => (
