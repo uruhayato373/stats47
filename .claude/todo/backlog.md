@@ -173,6 +173,7 @@ updated: 2026-12-15
 - **観測 (2026-12-15)** `validate-survey-portfolio.test.mjs` の「通常CI経路で編集情報の下限と追加資料の品質を検証する」が落ちる。原因は b7cbd2ccf までの編集情報の追加で、`data/surveys` の再生成漏れ (S2・S3) と、readerQuestions・summary・whatYouCanLearn の件数の超過・不足 (S8・5 調査)。再現: `node --test .claude/scripts/lib/__tests__/validate-survey-portfolio.test.mjs`
 - **観測 (2026-12-15)** 上の validate-survey-portfolio の失敗は解消した (5 調査の件数を直し、portfolio を作り直して 3 件とも通過)。残りの段は変わらない
 - **観測 (2026-12-15)** リリース #1380 を本番へ出した (デプロイ run 49519628726)。/ranking/treatment-rate-asthma-inpatient の題は「2023年」になったが、ページの本文・FAQ・県別の行に「2023年度」が残る。年名は app/stats の values.json が持ち、ranking-values は引き継ぐだけなので、上の「ranking-values、ranking-items の順に動かす」だけでは直らない (run 49522901287 で確認。41 指標とも変化なし)。直し方は data-refresh.yml を 41 指標 (年の 32 + 水害 9) の名指しで dry_run=false。書かない試し実行は run 49523539404 で失敗 0。デプロイ後の自動の取り直しは、年の表記だけの変更を設定の違いと見ないので飛ばす (configHash に yearFormat が入っていない)。
+- **観測 (2026-12-15)** 年の表記の反映を終えた。オーナーの承認を受けて data-refresh.yml を 41 指標で実行し (run 49531142760)、上書き前に控えた 104,284 行と比べて、値の変化・追加・削除は 0、年名は 41 指標とも「年」。OGP 画像 41 枚も作り直した (sync-snapshots run 49537812672)。ページの HTML は 24 時間ごとの作り直し (revalidate 86400) なので、2026-12-16 20 時以降に /ranking/treatment-rate-asthma-inpatient から「2023年度」が消えたことを確かめる。残りの課題は、年の表記だけを変えたときにデプロイ後の自動の取り直しが飛ばすこと (手で data-refresh.yml を名指しで起動する必要がある)。
 
 
 ### [PAGE-HEIGHT-BUDGET-01] 再設定したスマホの高さ基準を7種類の監査で確認する
@@ -2275,6 +2276,7 @@ updated: 2026-12-15
 - **進捗 (2026-12-14)**: 取り込みを R2 の手前まで作った。9 指標の取得元を `kind:"external"`・`fetcherKey:"manual"` (食料自給率と同じ型) に切り替え、provenance 9 点セットと `surveyId:"flood-statistics"` を付け、`years` に 2015〜2023 を足した。取り込みは `packages/ops/src/data/ingest-flood-statistics.mjs` (原典 Excel を SHA-256 で固定・公開中の 2014 年以前の行をそのまま残して足す)、`external-metric-ingest.yml` の選択肢 `flood-statistics`。手元で作った値と R2 の公開値の比較で、9 指標とも追加 423 行・変更 0・削除 0。2023 年の秋田の被害額合計 158,593 百万円 (当年価格) は原表と一致。2014 年は被害額 2 指標で 7 県が公開値より 1〜2 百万円小さい (原表の改訂差。2014 年以前は変えない)。
 - **次 (実行順)**: ① オーナーの指示でリリース (workflow は main を checkout する) ② `gh workflow run external-metric-ingest.yml -f ingest=flood-statistics` (dry run・書かない) で差分と、GitHub Actions から e-Stat の file-download が取れるかを確かめる (取れなければ原典の写しを非公開 R2 に置く経路へ切り替える) ③ `gh workflow run external-metric-ingest.yml -f ingest=flood-statistics -f dry_run=false` で R2 へ (R2 の上書きは 12-13 に承認済み) ④ `sync-snapshots` の ranking-items → ranking-values と、AI 解説の作り直し (年が古くなる分) ⑤ 本番の `/ranking/flood-damage-total` に 2023 年が出ることを確かめて閉じる。
 - **見つけた不具合**: 水害統計は暦年なのに 9 指標の `yearFormat` が `fiscal` で「2023年度」と表示される。2014 年以前の公開値の年名も変わるので、③の後に別に直すかを決める。
+- **観測 (2026-12-15)** 年の表記の反映を終えた。水害の 9 指標は data-refresh.yml (run 49531142760) で年名だけを「年」にそろえ、値の変化は 0。OGP 画像も作り直した。/ranking/flood-damage-total の題は「2023年」。本文の HTML は 24 時間ごとの作り直しを待つ。
 ### [DATA-ROAD-LENGTH-SOURCE-01] 道路統計年報の 10 指標を最新の年報まで取り、年の表記を時点に合わせる
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-10-21] [領域:データ]
 
