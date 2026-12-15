@@ -1822,26 +1822,6 @@ updated: 2026-12-15
 - **停止条件**: 3 件連続の失敗、本文・価格・有料/試し読み境界の変化、更新後のタグ集合が承認済みと一致しない場合はその記事で止まる。note は大文字小文字を既存タグに合わせて書き換え、ギリシャ文字などは黙って落とす (検査で除外済み)。
 - **完了条件**: `--audit-only` で 286 件すべてが compliant。
 
-### [BLOG-SVG-LINEAGE-RESTORE-01] ブログSVG系譜キューの継続消化
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-07-22] [領域:データ]
-
-- **担当工程** [S] `chart-author` 作業中の先頭1図で原典復元の可否を確認し手動分と分離。
-- **2026-11-30 の棚卸し**: 次の 1 段: Survey Taxonomy の blog coverage 95.73% の原因の確認
-
-- **経過記録の整理 (2026-10-25)**: 2026-09 以前の経過と完了済みの記録を削除した。削除前の全文は `git log -p -- .claude/todo/backlog.md` で辿れる。
-
-- **owner**: Claude Code
-- **現況**: 全`article.md`参照から期待asset集合を作る公開契約監査へ拡張済み。公開434記事・本文参照
-  1,091 assetで `pork-consumption-expenditure/data/pork-expenditure-ranking.svg` だけが404。SVGは既存JSON/sourceから
-  ローカル再生成済みで、公開gateもdata refresh / blog publish / 週次へ配線済み。R2全量pullのdry-runは
-  `app/blog` 8,913 files（local差分8,526）を確認したが、read-only取得の承認前なので実pullしていない。
-- **次**: 構造error 98記事を優先し、小バッチで処理する。R2由来、算式、年、metric keyを復元できない図は
-  推測で再生成しない。公開参照asset契約と内容品質gateを各バッチ後に再実行する。
-- **完了条件**: 全公開記事の参照assetが200、must-fix 0、公開gate greenとなり、source lineage不明の図は削除または明示的に保留される。
-- **正典**: `.claude/rules/blog-data-schema.md`
-- **観測 (2026-11-14・develop の CI が落ちる)**: Develop Quality Gate の Catalog Gates (preflight:pr) で「Survey Taxonomy」が `✗ blog coverage 95.73% < 100%` で落ちる (run 43558460412 の a043f19d0 ほか、今日の 8a7e58804・0c08944be でも同じ)。
-- **変更 (2026-12-15)** 最後のコミットが 11-14 で、作業中のセッションの登録も無い。R2 の読み取りの承認を得た後に本文の次から再開する
-
 ### [STATE-R2-MIGRATION-01] 日次観測 state の残り 4 domain を R2 `state/` へ移す (psi → cloudflare → url-inspection → search-growth)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:git log --since=4.weeks --name-only -- .claude/state/metrics | sort -u | wc -l が 230 未満、かつ curl -sI https://storage.stats47.jp/state/psi/index.json が 200] [起票:2026-09-14] [期日:2026-12-12] [領域:管理]
 
@@ -1959,26 +1939,6 @@ updated: 2026-12-15
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: (b)。外へ出るもの: 本番反映。理由: 原稿と R2 を書き換えない方針と同じ形
 - **統合 (2026-11-30・SEO-META-FROM-VALUES-01)**: ランキングの題・説明の粗い単位 (酒類「21.65l」・物価地域差指数「104.2(全国=100)」・「0.66人口千対」など) も、(b) の表示時の整形 (formatUnitForDisplay) で直す
 - **(SEO-META-FROM-VALUES-01) 2026-11-30 オーナー判断 (判断表)**: 表示時の整形で直す。理由: UNIT-NOTATION-FORMAT-01 の (b) と同じ
-
-### [SURVEY-PAGES-01] 統計調査のページで、調査と関係のない指標が並び、最新年が誤って見える
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-09-25] [領域:データ]
-
-- **担当工程** [S] `survey-curator` 調査1件の最新年を紐付いた指標の収録年と照合。
-- **一覧と詳細の件数 (12-15)** `rg -n 'countMap|Set|retired|dedup' apps/web/src/app/survey/page.tsx 'apps/web/src/app/survey/[surveyKey]/page.tsx'`。家計調査は公開キーと調査紐付けのローカル集計で単純和878件、終了9件・重複1件を除くと868件。12-26 に同じ配信版で再照合し、一致なら改修不要。不一致なら生成時に公開中の指標をハブ単位で一意に数え、全調査で一覧と詳細の件数一致を検査。
-
-- **2026-12-13 オーナー決定 (推奨案で一括承認)**: 調査ページの注目欄を見せ方 (?norm=) の値で出す案を実装する。agent が足した問い「住民1人当たりの固定資産税が多い都道府県は?」の文面は承認。
-- **済み (2026-12-13)**: 残り (a) を実装した。見せ方付きの問いも注目欄に出し、値はランキングのページと同じ読み方 (`fetchRankingValuesAction`)、単位・桁・題は `resolveRankingPresentation` の見せ方のもの、カードのリンクは `?norm=` 付き (`FeaturedRankingCard` の `norm`)。注目欄に出した問い (キーと見せ方) は「ほかのランキング」に重ねない。localhost の `/survey/medical-facility-survey` で一般病院数が「高知県 16.3施設/10万人」と出て `?norm=per_population` へ飛ぶことを確かめた。そのとき問いの文面が値と食い違う 3 件 (刑法犯・窃盗犯・生活保護受給者の「人口千人当たり」。値は 10 万人当たり) を見つけ、文面を「人口10万人当たり」に直した。本番に出るのは次のリリースのとき。残り: (b) の転送先と文面の確認のうち、この 3 件以外 (見せ方付きの問い 24 件の残り) は人の目で確かめていない。
-
-- **済み (2026-11-14・7d417cfbc)**: 調査のページへ並べる指標を、指標計算式の分子の原典の調査だけにした (分母の人口・面積の調査へは紐付けない。)
-- **残り 1 (オーナー判断)**: 分子の原典が調査マスタに無い公開中の 17 指標は、全原典での紐付けを残している (一覧は `packages/ranking/src/builders/__tests__/build-ranking-item-from-metric.test.ts` の `ALL_SOURCES_FALLBACK_KEYS`)。このうち 12 指標 (消防年報 5・救急・救助の現況 2・都道府県別の認定こども園の数の推移 1・事業年報 1・公害苦情調査結果報告書 1・通信量からみた我が国の音声通信利用状況 1・旅券統計 1) が `/survey/census` に並んだままである。原典を調査マスタ (`surveys.master`) と対応表 (`surveys.source-names`) へ登録して新しい調査ページを作るか、未分類にして `.claude/config/survey-taxonomy-ratchet.json` の公開中の解決件数 2508 と網羅率 100% を対象キー付きで訂正するかを決める。残り 5 指標 (公立学校のプール・体育館設置率) は原典「公共施設状況調」を既存の `public-facilities-status-survey` へ結ぶ対応表の追記で解ける見込みで、同じ調査であることを e-Stat で確かめてから足す。
-- **残り 2 (本番の確認)**: このコミットをデプロイした後、本番の `/survey/census` で件数と一覧を確かめる (デプロイが指標の metadata と `app/survey/<id>/items.json` を生成し直して送る)。
-- **残り (追補・2026-11-14)**: 国勢調査以外の毎年でない調査 (住宅・土地統計調査・経済センサス活動調査など) の編集情報に `surveyCycle` が無く、見出しの最新年が掲載データの最新年のままである。`apps/web/src/app/survey/[surveyKey]/page.tsx` の `parseLatestYear` は年が読めないとき固定値 '2024' を返し、その年で観測値を読みにいく。調査ページの関連テーマは全原典で解くので、分母の調査だけで結ばれたテーマが残りうる。`.github/scripts/metric-release-paths.mjs` の survey の種類が `overlay: false` で、手元で生成した `app/survey/<id>/items.json` を `r2-overlay-server.mjs` で重ねられない。`data/metrics/road-length-per-km2.ts` の unit が km のままである。
-- **完了条件**: 本番の `/survey/census` の一覧に、分子の原典が国勢調査でない指標 (消防ポンプ自動車等現有数・携帯電話契約数・一般旅券発行件数など) が 1 件も無く、`ALL_SOURCES_FALLBACK_KEYS` が空になっている。見出しの最新年は取り込み済みの国勢調査の最新回 (現在は 2025 年) を表示している。
-- **進捗 (2026-11-24・51dd391b1)**: 調査のページで年が読めない指標に固定の 2024 年を当てないようにした (年の列は「—」、代表カードから外す)。残り: ① 公共施設状況調の 5 指標の対応表の追記は、packages/data-configs の生成物の作り直しと `survey-master-consistency.test` の上限 (55→54) の更新を同じ差分で行う ② `apps/web/src/app/category/[categoryKey]/page.tsx` の parseLatestYear にも固定の 2024 の戻り値が残っている ③ 17 指標の扱いは判断待ち。
-- **2026-11-30 オーナー判断 (判断表)**: 未分類にして基準を直す。理由: 12 指標が国勢調査のページに並んだまま
-- **残り (追補・2026-12-12)**: 調査の編集情報 (`data/surveys/editorial/editorial.json`) の読者の問い 27 件が、転送済みのランキングのキー (`data/site/url-history/ranking-redirects.json` の `from`) を指していて、調査のページの「ほかのランキング」と代表カードから落ちている (`apps/web/src/app/survey/[surveyKey]/page.tsx` が実在キーだけに絞るため)。転送先のほとんどは `norm` 付きの親のページで、問いの文 (「人口10万人当たり〜」) が親の既定の見せ方と食い違う。次: survey-curator が 27 件ごとに、転送先のキーへ差し替えるか (`?norm=` を問いのリンクに持たせる型の追加が要るか) を決める。再現: 編集情報の各 `readerQuestions[].rankingKey` を転送の `from` と突き合わせる。完了条件: 突き合わせが 0 件。
-- **27 件の対応 (2026-12-12)**: 24 件を転送先と見せ方 (`?norm=`) に繋ぎ直し、3 件 (転送先が同じ調査のランキングに無い) を外した。municipal-settlement-survey は 3 件を割ったので「住民1人当たりの固定資産税が多い都道府県は？」を足した (文面は agent が書いたので、オーナーか survey-curator の確認が要る)。見せ方付きの問いは注目欄に出さない (注目欄の値は実数で読むため)。**残り**: (a) 注目欄を見せ方の値で出す案 (`readRankingValuesFromR2` に norm を渡す) は未実装。(b) ranking-redirects の転送先が問いの文面と合わない例 (traffic-accident-deaths-per-100k → traffic-accident-deaths-per-100-accidents の series など) を人が確かめる
-- **観測 (2026-12-16)** 2026-12-16: 17 指標の扱いを実装した (11-30 オーナー判断「未分類にして基準を直す」)。公共施設状況調の 5 指標は登録済みの公共施設状況調査へ結び、ページの読者の問いを 1→4 件にした (設置率は2006年度が最新という注意付き)。残り 12 指標 (消防年報・救急・救助の現況・旅券統計など) は原典が行政業務の集計なので surveyScope: not-applicable と理由を書き、分母の国勢調査などへ結ばない。ランキング・テーマ・ブログの網羅率は 3 つとも 100% のまま、解決件数の下限だけを対象キー付きで下げた (ランキング 2556→2544・テーマの指標カード 297→294・ブログの図 2353→2342。.claude/config/survey-taxonomy-ratchet.json の surveyScopeCorrection)。主出典が未登録で理由も無い指標はテストが止める。カテゴリのページの固定の 2024 年も外した。残り: リリース後に本番の /survey/census から消防ポンプ自動車等現有数・携帯電話契約数・一般旅券発行件数が消えたことの確認 (2026-12-16 時点の本番には残っている)・毎年でない調査の surveyCycle・問いの文面 24 件の人の確認
 
 ### [GA4-FULL-MEASUREMENT-01] GA4 を全ページで使い切る (計測の是正 → 文脈・操作・成果 → API 登録 → 週次集計・BigQuery)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-09-26] [領域:管理]
@@ -2144,6 +2104,8 @@ updated: 2026-12-15
 - **禁止**: SVG のピクセル座標から値を逆算して data json にしない (`blog-data-schema.md` §1.7)。一致率が足りないまま「だいたい合っている」で復元しない。復元できないなら記事から図を外す
 - **観測 (2026-11-25)**: `svg-lineage-queue.json` で散布図 205 枚のうち status が both でないものは 0 枚 (S3 実体では未測定)。残りはタイルマップ側 (統合した TILEMAP-LINEAGE-01 の 123 枚の検査) と、キューで neither の図。
 - **① の確認 (2026-11-30)**: 1 人当たり県民所得 `per-capita-prefectural-income-h27` は isActive true で、公開 R2 の values.json に 2012〜2021 年度の 470 行がある (旧基準の `per-capita-kenmin-shotoku-h27` は isActive false・2020 年度だけ)。県民所得を待っていた 4 枚 (per-capita-income-gap の income-map と income-vs-industry-scatter、purchasing-power-adjusted の income-map と income-vs-price-scatter) は入力がそろった。次は、この 4 枚の data JSON と source.json を作り直して描き直す。per-capita-income-gap の 2 枚は Kindle の図の校訂と重なるので BLOG-FIGURE-REDRAW-REGRESSION-01 と同時に扱う
+- **観測 (2026-12-16)** 2026-12-16: 公開記事 977 本が参照する図 2,533 枚はすべて取得でき、公開データの契約の監査は findings 0。キュー (12-12) で neither の 54 枚のうち、公開中の 53 枚には 2026-09-07 に付けた source.json があるが、値の data JSON が無い (見本 3 枚で確認)。残る作業はこの 53 枚の値の復元で、描き直すか、復元できなければ記事から外す。もう 1 枚 (sports-participation-map/summary-findings) は記事が非公開。BLOG-SVG-LINEAGE-RESTORE-01 の完了条件のうち must-fix 0 は、2026-12-12 のキューで 41 本が残る (週次の是正キュー data/blog/remediation-queue.json が追う)
+- **統合対象** BLOG-SVG-LINEAGE-RESTORE-01
 
 ### [INDICATOR-CANDIDATES-01] 指標候補キュー (P1/P2 検証済み)
 タグ: [種類:制作] [実行:対話] [起票:2026-05-19] [領域:データ]
