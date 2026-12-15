@@ -1,0 +1,75 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["baseline", "targets", "history"],
+  "properties": {
+    "baseline": { "type": "string", "format": "date" },
+    "targets": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": {
+        "type": "object", "required": ["path", "initial"], "additionalProperties": false,
+        "properties": {
+          "path": { "type": "string", "pattern": "^/ranking/[a-z0-9-]+$" },
+          "initial": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "repairs": {
+      "type": "array", "uniqueItems": true,
+      "items": {
+        "type": "object", "required": ["path", "deployed"], "additionalProperties": false,
+        "properties": {
+          "path": { "type": "string", "pattern": "^/[^/]" },
+          "deployed": { "type": "string", "format": "date-time" },
+          "day": { "type": "string", "format": "date" },
+          "crawl": { "type": "string" },
+          "state": { "type": "string" },
+          "confirmed": { "type": "boolean" }
+        }
+      }
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["day", "checked", "indexed"], "additionalProperties": false,
+        "properties": {
+          "day": { "type": "string", "format": "date" },
+          "pair": {
+            "type": "object", "required": ["from", "matched", "gained", "lost"], "additionalProperties": false,
+            "properties": {
+              "from": { "type": "string", "format": "date" },
+              "matched": { "type": "integer", "minimum": 0 },
+              "gained": { "type": "integer", "minimum": 0 },
+              "lost": { "type": "integer", "minimum": 0 }
+            }
+          },
+          "checked": { "type": "integer", "minimum": 0 },
+          "fixedChecked": { "type": "integer", "minimum": 0 },
+          "fixedIndexed": { "type": "integer", "minimum": 0 },
+          "indexed": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "live": {
+      "type": "object", "required": ["day", "queueDate", "sitemapSize", "checks"], "additionalProperties": false,
+      "properties": {
+        "day": { "type": "string", "format": "date" },
+        "queueDate": { "type": "string", "format": "date" },
+        "sitemapSize": { "type": "integer", "minimum": 1 },
+        "checks": {
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object", "required": ["path", "source", "status", "issues"], "additionalProperties": false,
+            "properties": {
+              "path": { "type": "string", "pattern": "^/[^/]" },
+              "source": { "enum": ["ranking", "repaired", "not-found-404", "soft-404", "server-error-5xx"] },
+              "status": { "type": "integer", "minimum": 0, "maximum": 599 },
+              "issues": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        }
+      }
+    }
+  }
+}

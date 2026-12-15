@@ -256,6 +256,14 @@ jobs:
             node .claude/scripts/gsc/url-inspection-daily.cjs
           fi
 
+      - name: 保存したURL検査から同じランキングの登録推移を更新
+        run: node .claude/scripts/gsc/refresh-index-watch.mjs || echo "::warning::index-watch history update failed"
+
+      - name: 公開ページとサイトマップの照合（取得失敗時は前回結果を維持）
+        timeout-minutes: 10
+        continue-on-error: true
+        run: node .claude/scripts/gsc/refresh-index-watch.mjs --public || echo "::warning::index-watch public checks failed"
+
       # 是正キュー (coverage-remediation-queue.json) へ観測を反映する。登録済みになった URL を done にし、
       # 「直した URL が登録されたか」を週次で数える (正典: .claude/skills/analytics/gsc-coverage-remediation/SKILL.md)。
       # 失敗しても当日の検査結果は commit する。

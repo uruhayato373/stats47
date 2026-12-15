@@ -82,6 +82,7 @@
           "label": "品質と検索",
           "kind": "results",
           "children": [
+            { "label": "検索インデックス", "href": "/site/index-coverage" },
             { "label": "是正キュー", "href": "/site/queues" },
             { "label": "ページ品質", "href": "/site/page-audit" },
             { "label": "レイアウト確認", "href": "/site/layout-review" },

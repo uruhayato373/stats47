@@ -26,14 +26,17 @@ export function isIntentionallyNonIndexableResource(rawUrl) {
 
 export function readHtmlIndexSignals(html, xRobotsTag = "") {
   const metaTags = html.match(/<meta\b[^>]*>/gi) ?? [];
-  const metaNoindex = metaTags.some(
-    (tag) =>
-      /\bname=["']robots["']/i.test(tag) &&
-      /\bcontent=["'][^"']*noindex/i.test(tag),
+  const blocks = value => /(?:^|[,\s])(?:noindex|none)(?:$|[,\s])/i.test(value);
+  const metaNoindex = metaTags.some(tag =>
+    /\bname\s*=\s*["'](?:robots|googlebot)["']/i.test(tag) &&
+    blocks(tag.match(/\bcontent\s*=\s*["']([^"']*)["']/i)?.[1] ?? "")
+  );
+  const headerNoindex = xRobotsTag.split(",").some(rule =>
+    blocks(rule.trim().replace(/^googlebot:\s*/i, "")) && !/^(?!googlebot:)[\w-]+:/i.test(rule.trim())
   );
   const title = html.match(/<title\b[^>]*>([^<]*)<\/title>/i)?.[1] ?? "";
   return {
-    robotsNoindex: metaNoindex || /(?:^|[,\s])noindex(?:$|[,\s])/i.test(xRobotsTag),
+    robotsNoindex: metaNoindex || headerNoindex,
     softNotFound: /見つかりません|not\s+found/i.test(title),
   };
 }

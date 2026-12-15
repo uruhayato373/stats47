@@ -1494,7 +1494,7 @@ updated: 2026-12-15
 - **本番の確認 (2026-11-25)**: `5469a28b8`・`2d9fac9f0` は main に入っている。本番の HTML に広告の段の要素が出ている (ranking 6・areas 10・blog 4)。描画サイズ・CLS・前後 2 週の比較は未測定。
 
 ### [GSC-USER-ACTIONS-01] GSC の記録と Googlebot の集計に要る、オーナーだけの 2 つの作業
-タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [起票:2026-11-11] [期日:2026-12-12] [領域:サイト] [待ち:ログイン]
+タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [起票:2026-11-11] [領域:サイト] [待ち:ログイン] [期日:2026-12-19]
 
 - **担当工程** [S] `gsc-analyst` オーナー操作後にGooglebot集計が記録された週を確認。
 2026-11-11 のデプロイ後作業で、Claude には実行できず止まっているものが 2 つある。どちらも 11-14 (土) の週次取得より前に済ませたい。
@@ -1508,6 +1508,7 @@ updated: 2026-12-15
 - **① の再発 (2026-12-12)**: 12-12 朝の Mac の取得で gsc が再び `auth_required` (`data/authenticated/latest.json`、a8 も同じ)。`measurement:status --preflight` は gsc を usable と出すが、Google 側でセッションが切れている。オーナーが `node packages/ops/src/measurement/refresh-session.mjs gsc --wait-human` で入り直し、`node .claude/scripts/measurement/collect-local.mjs --main-root <作業フォルダ> gsc` で取り直す。入り直すまで GSC の除外理由の内訳と是正キュー (`build-coverage-queue.mjs` は入力が 1 週より古いと止まる。12-12 時点で W47 のまま 3 週古い) が更新されない
 - **② の再観測 (2026-12-12・W49 週次レビュー)**: `data/cloudflare/snapshots/2026-12-10.json` の googlebot が `unavailable` のまま。トークンに zone analytics の読み取り権限が無い状態が続いている。
 - **観測 (2026-12-15)** Google の入り直しを待つカードが 4 枚ある (GSC-404-VALUE-TRIAGE-01・GSC-MESSAGE-TRIAGE-01・GSC-DATASET-NESTED-SCHEMA-01・GSC-ROBOTS-INDEXED-01)。画面の記録は 12-02 が最後で、12-12 の取得は auth_required だった。12-19 の土曜の取得の前に入り直すと 4 枚とも確かめられる
+- **変更 (2026-12-16)** 12-12 の GSC は auth_required、12-14 の Cloudflare googlebot.status は unavailable。12-19 の週次取得前にオーナーが GSC に再ログインし、別途 Cloudflare の読み取り権限を確認する。取得後は /site/index-coverage の送信済み最終取得日と認証表示、翌日の日次集計を確認する。どちらも未取得を 0 にしない。
 
 ### [GSC-CRAWL-WASTE-01] Google のクロールがページ本体以外に使われている分を確かめて止める
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [期日:2026-12-19] [起票:2026-11-11] [領域:サイト] [待ち:ログイン]

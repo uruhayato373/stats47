@@ -3,7 +3,7 @@
  * 入口は url-inspection-daily.cjs (アプリの設定ファイルを読むためそちらに残す)。
  */
 
-// 各グループの枠は「その日の検査件数」に対する割合で決める。静的ページ・都道府県・sitemap tag は
+// 各グループの枠は「その日の検査件数」に対する割合で決める。静的ページ・都道府県は
 // 割合を持たず全件入れ、KNOWN_RANKING_KEYS は残り枠を使う。
 const REMEDIATION_URL_SHARE = 0.5;
 const OBSERVED_URL_SHARE = 0.25;
@@ -91,7 +91,42 @@ function capUrls(ordered, maxUrls) {
   return { urls: result, collapsed };
 }
 
+// 同じ50件を継続観測。検査枠は増やさず、是正枠の残りを従来どおり巡回する。
+// キー順に偏らないよう、固定した初回リストから等間隔に選ぶ。
+function fixedRankingPaths(targets) {
+  const size = Math.min(50, targets.length);
+  return Array.from({ length: size }, (_, i) => targets[Math.floor(i * targets.length / size)].path);
+}
+
+function remediationSample(pending, fixed, limit, day, repairs = []) {
+  const selected = new Set(fixed.slice(0, Math.floor(limit / 5)));
+  for (const url of repairs) {
+    if (selected.size >= limit) break;
+    selected.add(url);
+  }
+  const rest = uniqueNormalizedUrls(pending).filter(url => !selected.has(url));
+  return [...selected, ...rotateDaily(rest, limit - selected.size, day)];
+}
+
+// タグの全件投入で旧URLと現行ランキングの巡回が消えないよう、両方の枠を先に取る。
+function rotationSample(ordered, { gone, known, tags }, limit, day) {
+  const slots = quotasFor(limit).gone;
+  const seen = new Set(uniqueNormalizedUrls(ordered));
+  function take(pool, count) {
+    const urls = rotateDaily(uniqueNormalizedUrls(pool).filter(url => !seen.has(url)), count, day);
+    for (const url of urls) seen.add(url);
+    return urls;
+  }
+  const retired = take(gone, slots);
+  const active = take(known, slots);
+  const tagUrls = take(tags, Math.max(0, limit - seen.size));
+  active.push(...take(known, Math.max(0, limit - seen.size)));
+  return { retired, active, tagUrls };
+}
+
 module.exports = {
+  rotationSample,
+  fixedRankingPaths, remediationSample,
   GONE_RANKING_SHARE,
   OBSERVED_URL_SHARE,
   REMEDIATION_URL_SHARE,
