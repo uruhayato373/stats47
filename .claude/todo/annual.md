@@ -615,6 +615,7 @@ updated: 2026-11-25
 - **計測**: 公開後に GSC/GA4 で市区町村面を実測する。pilot の 9/21 判定は confounded (doc 44 記録済み)。
 - **関連**: doc 44 WP8 / `MUNI-AI-CONTENT-01` (trigger 1 は成立。trigger 2=解説スロット・3=オーナー承認 は未成立)
 - **期日の引き直し (2026-12-06)**: 計測待ち。市区町村ページの検索の実績を 12-19 の週次の記録で読む
+- **観測 (2026-12-15)** 12-19 は保存済み検索実績を確認。SSDS 22表の未対応197件の査定は SSDS-CITY-COVERAGE-01 で行い、ここでは採用可能な組だけを受け取る。非SSDSは `npm run estat:catalog:pull` → `npm run estat:catalog:search -- 国勢調査 --collect-area 3` で表ID・地域粒度・総数軸を照合する。県庁所在市限定、母集団不一致、定義重複、写し不足では止める。完了条件は採用分の citySource・対象年・対象自治体数・テーマと調査の導線が一致し、承認後に正規URLの到達と公開後4週の実績を確認できること。
 
 ### [MUNI-PREF-RANKING-EXPAND-01] 県×指標の市区町村ランキングを (指標, 県) の組単位で広げる
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-13] [領域:サイト] [期日:2026-12-19] [待ち:観測]
@@ -780,6 +781,29 @@ updated: 2026-11-25
 
 ## 2027-01
 
+### [RANKING-PREF-LEVEL-GAP-01] 市区町村だけの指標 538 件に都道府県ランキングを作る
+タグ: [指標拡充] [種類:不具合] [実行:対話] [検証:node .claude/scripts/estat/check-ssds-level-coverage.mjs --summary] [起票:2026-12-08] [領域:データ] [期日:2027-01-16] [待ち:観測]
+
+- **担当工程** [M] `ranking-expander` が先行30件の確定28日を確認し、表示実績のあるカテゴリから県版の追加分を選定。
+- **2026-12-13 オーナー決定 (推奨案で一括承認)**: 試行の 30 件を公開して様子を見てから、残りへ広げる。538 件を一度に直さない。公開は次のリリース。
+
+- **証拠 (2026-12-08)**: 2026-10-22 のコミット 73219e0f8 が社会・人口統計体系の市区町村の表だけを出典に指標を作ったため、同じ項目が都道府県の表にあるのに都道府県ランキングが無い指標が 538 件ある (`node .claude/scripts/estat/check-ssds-level-coverage.mjs --list`)。うち 13 件は都道府県の同じ項目を別の指標がすでに使っており、統合の対象。5 項目を e-Stat から引いて 47 都道府県の値が返ることを確かめた。
+- **済み (2026-12-08)**: 両方の表の項目の対応表 `data/estat/ssds-level-links.json` (878 件) を週次の候補の列挙が作る。新しい取りこぼしは PR の検査とコミット前の検査 (`npm run estat:ssds-level:check`) が止める。拡充の順番待ちは該当の 525 件を先頭に並べ (`build-expansion-queue.mjs --next`、`cityMetricKey` が直す指標)、週次の監査が残りの件数と順番待ちの停滞を出す。
+- **済み (2026-12-08・試行 30 件)**: 市区町村のページの表示回数が多い 30 件の出典を都道府県の表にし、市区町村の出典は `citySource` で元の表・項目のまま明示した (市区町村の値は変わらない)。e-Stat の API で 30 件とも同じ県の重複 0・定義の最新年まで 47 県がそろうことを確かめ、公開中の市区町村の値の県ごとの合計と比べて同じ項目であることを確かめた (比の中央値 1.000。ずれは政令指定都市の市と区の二重計上・調べていない町村・秘匿で説明がつく)。基準は 508 件。`projected-population-2050-city` は都道府県の `projected-population-2050` (別の推計) と同じ内容なので外した。
+- **済み (12-15)** 先行30件の本番は全件200・canonical一致・noindexなし。週次候補再生成で消えた30件を Git の旧キューと照合し published に復元。県と市の同名URLを計測時に分離。保存済み W49 の pages.csv では市30件・県0件が一致し、公開後の評価はまだできない。
+- **実測 (12-15)** 県候補3,908件中、県版を足す495件は最終年47県・単位・年区分などで480件通過（単位の全半角等で落ちた13件を再検査）。推計人口6件は同名定義、財政53件は純計等を確認。残る421件の変更案は市の出典・調査IDを維持。市の22表901項目中、公開指標と直接対応しない197項目は195項目に数値、5項目は同値のみ、2項目は写しなし。別表・別単位の重複を確認する。義務教育学校数 E3901 は人口当たりの既存題と重なり、総数が候補に残らない例。
+- **検証 (12-15)** 管理画面 `/data/expansion` と週次の `npm run estat:expansion-audit` が検査結果を共有。県版追加495件中384件は現設定、37件は終年を延長して最新年47県・市の既存行不変と追加0行を確認。74件は保留（市町村財政53、既存同名6、年区分10、単位4、最新年欠測1）。検証済みの変更案は `npm run estat:expansion-audit -- --proposals /tmp/reviewed-proposals.json` で出す。古い差分を使わない。
+- **次** [M] 先行30件は12月15日を追跡開始日とし、12月16日以降の確定28日間（最短2027年1月12日終了）で県版の実績を市版と分けて判定。`build-expansion-queue.mjs --next 30` が0件なら追加を止める。未観測はゼロ扱いせず継続観測。市街化区域面積・大型小売店数・公営保育所等数など市版に検索流入があるものから、年別の欠測・集計定義・重複・誘導先を検査。公開後は実URL・正規URL・計測を再確認。再集計は `npm run estat:catalog:pull` → `npm run estat:ssds-observations -- --out /tmp/ssds.json` → `npm run estat:coverage -- --observations /tmp/ssds.json --out /tmp/coverage` と `npm run estat:ssds-cities -- --out /tmp/coverage/cities.csv`。この集計だけで出る proposals.json は年範囲検証前のため投入しない。
+- **年**: 都道府県の表は多くの指標で今の `years` (市区町村の範囲) より古い年まで 47 県がそろう (例: 地方税 1975〜、小売業年間商品販売額は 2023 年まで)。今回は市区町村の値を変えないため `years` を据え置いた。週次の `sync:estat-years` が都道府県の台帳から足す。
+- **やり方**: 新しい指標を作らず、既存の指標の出典を都道府県の表の項目に替えて `entities` を `["prefecture", "city"]` にする (市区町村の値は `packages/data-configs/src/ingest/city-source.ts` が同じ項目名で引く)。取り込みは `data-ingester`、公開は `ranking-publisher`。直したら `check-ssds-level-coverage.mjs --shrink` で基準を縮める。
+- **未確認**: 市町村財政の一部 (歳出決算総額・自主財源額) で、都道府県の表の値が市区町村の単純な合計より 3〜7% 小さい理由 (市町村間の重複を除いた純計か)。e-Stat の定義ページで確かめ、ページの注記 (`note`) に書くかを決める。キー名の末尾が `-city` / `-municipal` の指標は、都道府県のランキングの URL にもその名前が残る。
+- **完了条件**: `check-ssds-level-coverage.mjs --summary` が 0 件 (都道府県版を出さないと決めた指標は、理由を付けて対象から外す仕組みを足してから外す)。
+- **観測 (2026-12-15)** 538件は当初値。12-15 の県版未作成495件だけを本件で追跡。74件の調査は SSDS-FINANCE-BASIS-01（53）、SSDS-YEARFORMAT-SOURCE-01（10）、SSDS-PREF-EXCEPTIONS-01（11）へ分離。E3901 は SSDS-TITLE-COLLISION-01、市の未対応197件は SSDS-CITY-COVERAGE-01。先行30件の追跡が消えたら選定を止める。
+- **再開時の確認** 1-16 の週次取得後、`data/gsc/snapshots/<最新週>/summary.json` の rolling28d が確定・欠測なし・開始日が2026-12-16以降かを確認。保存済み pages.csv の /ranking/ と /municipalities/ranking/ を同じキーで別集計。記録なしはゼロに変えず、条件未達なら次の週次に再確認日を更新。
+- **実行順** `node .claude/scripts/estat/measure-expansion-impact.mjs` → `node .claude/scripts/estat/build-expansion-queue.mjs` → `npm run estat:expansion-audit -- --proposals /tmp/reviewed-proposals.json` → `node .claude/scripts/estat/build-expansion-queue.mjs --next 20`。公開追跡、検査の版、候補の件数を管理画面で照合。対象は levelGap が真かつ検証済み変更案と一致する既存キーだけ。--preview の結果は投入しない。
+- **実装条件** 県版に表示のあるカテゴリで、対象となる候補が出たら `npm run backlog -- update --id RANKING-PREF-LEVEL-GAP-01 --waits none --reason "確定週と採用根拠を記載"` で着手可能に戻す。年延長37件は changes.years を確認し、市の全行不変、最新年47県、調査と単位の一致を再検査。公開・isActive変更・R2正本上書きは承認範囲を確認する。公開後は実URL・内部リンク・canonical・インデックス方針と次の確定28日を照合。
+- **変更 (2026-12-15)** 先行30件は12月15日に公開を確認。最短の28日間が終了する2027年1月12日以降、最初の土曜に確定週の有無を確認。待たずにできる検証は別IDへ分けた。
+
 ### [CYCLE-HEALTH-01] 「検出 → 起票 → 計画 → 実行 → 完了 → 振り返り」のサイクルを各段の停滞信号つきで確実に回す
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [起票:2026-09-25] [領域:管理] [待ち:観測] [期日:2027-01-16]
 
@@ -883,6 +907,8 @@ updated: 2026-11-25
 - **制約**: 約4,000件の未使用項目や約17万metric相当を一括投入しない。1バッチ最大20件、公開後4週の実測を次バッチのgateにする。
 - **棚卸し (2026-11-25)**: 着手の条件は、検索需要が確認できたとき。12 月の月次計画で需要の有無を再確認する。
 - **期日の引き直し (2026-12-06)**: 着手の条件 (検索需要の確認) はまだ無い。1 月の月次計画で再確認する
+- **観測 (2026-12-15)** 1-05 は需要調査。12-15 の新規2,049件・細分1,364件だけを対象に `/data/expansion?group=fresh` と fine、既存記事・テーマ・地域ページを照合。県版追加495件は RANKING-PREF-LEVEL-GAP-01 に限定。全表の再集計は `npm run estat:catalog:pull` → `npm run estat:ssds-observations -- --out /tmp/ssds.json` → `npm run estat:coverage -- --observations /tmp/ssds.json --out /tmp/coverage`。tables.csv の未参照は未採用の証明にならないため、metrics.csv・surveys.csv で別表・別名・派生指標を除く。細分は既存ページの内訳で足りるか先に確認。
+- **停止・完了** `node .claude/scripts/estat/build-expansion-queue.mjs --next 20` が空なら生成せず、次の確定週に再確認。採用時は検索意図ごとの正規URL、出典・比較年、誘導元と戻り先を確認し、実測候補と見送り理由を同じ台帳に記録する。
 
 ## 2027-03
 
