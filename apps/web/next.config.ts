@@ -318,6 +318,9 @@ const nextConfig: NextConfig = {
     // (packages/components/package.json の sideEffects と対。2026-10-28)
     optimizePackageImports: ["lucide-react", "d3", "@stats47/visualization", "@stats47/components"],
     webpackBuildWorker: true, // 並列コンパイルを有効化（コンパイル速度向上）
+    // 静的生成は記事の本文を R2 から 1 本ずつ読み、読めなければ失敗にする (空の本文を焼かない)。
+    // 1 回の通信の失敗でデプロイ全体を落とさないよう、ページごとに計 3 回まで試す (PUBLIC-READ-FAILURE-01)
+    staticGenerationRetryCount: 3,
     // Server Actionsのボディサイズ制限を緩和（デフォルト: 1MB -> 4MB）
     serverActions: {
       bodySizeLimit: "4mb",

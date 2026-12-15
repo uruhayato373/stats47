@@ -164,15 +164,6 @@ updated: 2026-12-15
 - **完了条件**: 17 テーマの提案が、実装済みか、不採用の理由つきで閉じられている。実装したテーマは `validate:catalog` が error 0 で、実験を `metricScope: all-routes` で登録している。
 - **変更 (2026-12-15)** 待っていた実験の判定日 12-10 が過ぎたので着手できる列へ戻す。判定の道具は `packages/ops/src/themes/evaluate-theme-experiments.mjs --check` へ移っている。12-15 の実行では判定待ち 23 件・記録 0 件で、先に判定を付ける
 
-### [PUBLIC-READ-FAILURE-01] 公開中の本文や統計の取得失敗を空ページや404と区別する
-タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-15] [期日:2026-12-26] [領域:サイト]
-
-- **引継ぎ** [S] `tdd-guide` 既知のブログ1本で本文取得例外と未知のslugを区別するテストを作る。カテゴリとランキングは次の段。
-
-- **証拠 (12-15)** `rg -n 'return ""|notFound|rankingItems.length' apps/web/src/features/blog/services/article-service.ts 'apps/web/src/app/blog/[slug]/page.tsx' 'apps/web/src/app/category/[categoryKey]/page.tsx'`。本文取得の失敗2経路は空文字、索引例外とカテゴリ一覧の取得エラーは404へ進む。read-ranking-values-from-r2.ts もファイル不在を空配列で返す。本番での発生数は未確認。
-- **次** 既知URLで本文欠落、一覧の取得失敗、公表年の全行欠落を個別に模擬。正常版が保持される経路は修正対象から除く。未知URLの404、意図した非掲載、一部欠測、ビルド時の代替を一律に例外へ変えない。
-- **完了条件** `npm run test:run -w apps/web -- article-service category load-ranking-page-model` と再生成試験で正常版を空本文・誤404で上書きしないことを確認。公開1,001本の条件でも事前生成範囲外の旧記事が読めることを併せて検査。
-
 ### [SEARCH-EXISTING-PAGES-01] 検索流入が落ちた既存記事を表示回数・順位・比較対象に分けて見直す
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-15] [期日:2026-12-19] [領域:サイト]
 

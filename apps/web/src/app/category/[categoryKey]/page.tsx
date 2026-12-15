@@ -182,7 +182,9 @@ export default async function CategoryPage({ params }: PageProps) {
       .then((r) => (isOk(r) ? r.data : []))
       .catch(() => []),
   ]);
-  const rankingItems = isOk(rankingResult) ? rankingResult.data : [];
+  // 主データ。失敗を 0 件として扱うと下の notFound が ISR に保存される (category と同じ理由)
+  if (!isOk(rankingResult)) throw rankingResult.error;
+  const rankingItems = rankingResult.data;
   // 広告の段: 新着ブログの後・全ランキングの後・ページの最後に、AdSense 1 つを本文の幅いっぱい (上限 580px) に出す
   // (2026-11-12 オーナー決定でアフィリエイトを止め、PR を外した)。2 段目はハブ用の HUB_ROW_2 (THEMES_CONTENT はテーマの段に使う)
   const [categoryRow1, categoryRow2, categoryRow3] = composeAdRows(

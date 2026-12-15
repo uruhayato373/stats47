@@ -143,6 +143,10 @@ export async function loadRankingPageModel(rankingKey: string) {
   const rankingValues = selectedYear
     ? withScopedAreaNames(allYearsValues.filter((v) => sameYear(v.yearCode, selectedYear)), areaScope)
     : [];
+  // 公表年があるのに 1 行も無いのは配信の欠落 (一部の県の欠測とは別)。空の表を ISR に保存させない (PUBLIC-READ-FAILURE-01)
+  if (selectedYear && rankingValues.length === 0) {
+    throw new Error(`ランキングの値が R2 にありません: ${rankingKey} (${selectedYear})`);
+  }
   // 解説は元の単位で書かれたものが R2 にあるので、表と同じ表示単位に直してから本文・FAQ・構造化データへ渡す
   const tableValues = rankingValues.map((v) => v.value);
   const valueDisplay = resolveRankingValueDisplay(rankingItem, tableValues);
