@@ -4,8 +4,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const moversIn: MetricConfig = {
   "key": "movers-in",
   "title": "転入者数",
-  "subtitle": "外国人移動者",
-  "description": "都道府県へ転入した外国人移動者の年間人数。地域間移動の流入側を実数で示す。",
+  "subtitle": "外国人移動者を含む",
+  "description": "1年間に転入した人の数で、日本人と外国人の移動者の合計。都道府県の値は都道府県をまたぐ移動だけを数え、市区町村の値は同じ県内の市区町村からの転入も含む。",
   "unit": "人",
   "category": "population",
   "source": {

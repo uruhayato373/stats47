@@ -2741,7 +2741,7 @@
       "id": "municipality-ranking:movers-in",
       "kind": "municipality-ranking",
       "key": "movers-in",
-      "title": "転入者数（外国人移動者）の市区町村ランキング",
+      "title": "転入者数（外国人移動者を含む）の市区町村ランキング",
       "href": "/municipalities/ranking/movers-in",
       "published": true
     },
@@ -2749,7 +2749,7 @@
       "id": "municipality-ranking:movers-out",
       "kind": "municipality-ranking",
       "key": "movers-out",
-      "title": "転出者数（外国人移動者）の市区町村ランキング",
+      "title": "転出者数（外国人移動者を含む）の市区町村ランキング",
       "href": "/municipalities/ranking/movers-out",
       "published": true
     },
@@ -2773,7 +2773,7 @@
       "id": "municipality-ranking:moving-in-rate",
       "kind": "municipality-ranking",
       "key": "moving-in-rate",
-      "title": "転入率（外国人移動者）の市区町村ランキング",
+      "title": "転入率（外国人移動者を含む）の市区町村ランキング",
       "href": "/municipalities/ranking/moving-in-rate",
       "published": true
     },
@@ -2789,7 +2789,7 @@
       "id": "municipality-ranking:moving-out-rate",
       "kind": "municipality-ranking",
       "key": "moving-out-rate",
-      "title": "転出率（外国人移動者）の市区町村ランキング",
+      "title": "転出率（外国人移動者を含む）の市区町村ランキング",
       "href": "/municipalities/ranking/moving-out-rate",
       "published": true
     },
