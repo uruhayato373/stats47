@@ -164,6 +164,7 @@ updated: 2026-12-15
 - **禁止**: 仕様を出典なしで書かない (`evidence-based-judgment.md` 状況 2)。調査ごとの薄い自動生成ページを増やさない。同じ調査に 2 つ目のハブを作らない。本番反映はオーナーの指示で行う。
 - **観測 (2026-12-15)** `validate-survey-portfolio.test.mjs` の「通常CI経路で編集情報の下限と追加資料の品質を検証する」が落ちる。原因は b7cbd2ccf までの編集情報の追加で、`data/surveys` の再生成漏れ (S2・S3) と、readerQuestions・summary・whatYouCanLearn の件数の超過・不足 (S8・5 調査)。再現: `node --test .claude/scripts/lib/__tests__/validate-survey-portfolio.test.mjs`
 - **観測 (2026-12-15)** 上の validate-survey-portfolio の失敗は解消した (5 調査の件数を直し、portfolio を作り直して 3 件とも通過)。残りの段は変わらない
+- **観測 (2026-12-15)** リリース #1380 を本番へ出した (デプロイ run 49519628726)。/ranking/treatment-rate-asthma-inpatient の題は「2023年」になったが、ページの本文・FAQ・県別の行に「2023年度」が残る。年名は app/stats の values.json が持ち、ranking-values は引き継ぐだけなので、上の「ranking-values、ranking-items の順に動かす」だけでは直らない (run 49522901287 で確認。41 指標とも変化なし)。直し方は data-refresh.yml を 41 指標 (年の 32 + 水害 9) の名指しで dry_run=false。書かない試し実行は run 49523539404 で失敗 0。デプロイ後の自動の取り直しは、年の表記だけの変更を設定の違いと見ないので飛ばす (configHash に yearFormat が入っていない)。
 
 
 ### [PAGE-HEIGHT-BUDGET-01] 再設定したスマホの高さ基準を7種類の監査で確認する
@@ -405,6 +406,7 @@ updated: 2026-12-15
 - **率をもう一度割る切り替え (2026-12-15 観測)**: 単位が「人（人口10万対）」の傷病別の受療率 25 指標 (`treatment-rate-*`) が `normalizationOptions` に人口10万人当たり・面積100km²当たりを持ち、本番の `/ranking/treatment-rate-asthma-inpatient` に「面積100km²当たり」が出ている。分母の型 (`denominator`) を宣言したうえで同じ選択肢を持つ公開中の指標も 33 件ある (`inpatient-rate-per-100k` など。意味があるかは未確認)。率から選択肢を外し、率に足せない検査を作る。
 - **観測 (2026-12-15)** 「率をもう一度割る切り替え」は受療率 27 指標 (傷病別 25・入院と外来の総数 2) から選択肢を外し、分母を宣言した指標に換算を足せない検査を ssds-rate-no-double-normalization.test.ts に足した (develop だけ。本番はリリース後の ranking-items で消える)。残りは検査の一覧 REMAINING の 21 指標 (死亡率 4・1人当たりの歳出と県民所得など 11・人口密度 2 ほか)。1 つずつ定義を見て外し、一覧から消す。リリース後に /ranking/treatment-rate-asthma-inpatient から「面積100km²当たり」が消えたことを確かめる。
 - **観測 (2026-12-15)** 「率をもう一度割る切り替え」の残り 21 指標からも選択肢を外した (develop だけ)。検査の一覧 REMAINING は空になったので消し、分母を宣言した指標が換算を持てば必ず落ちる。残りは、リリース後の ranking-items の作り直しで、本番の /ranking/treatment-rate-asthma-inpatient と /ranking/population-density-per-km2-total-area から「面積100km²当たり」が消えたことの確認だけ。
+- **観測 (2026-12-15)** リリース #1380 の後、本番の /ranking/treatment-rate-asthma-inpatient と /ranking/population-density-per-km2-total-area から「面積100km²当たり」が消えたことを確かめた。「率をもう一度割る切り替え」は完了。
 
 ### [DATA-PACK-BUNDLE-01] 作り直したデータ集のパック 13 本を note の有料記事へ差し替える (数日に分ける)
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-11-05] [領域:商品] [待ち:ログイン]
