@@ -64,3 +64,16 @@ test('割当表に無い class は記録せずに止める', () => {
     fs.rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test('結果をファイルで渡すと、引用符やバッククォートを含む文章もそのまま残る', () => {
+  const { dir, ledgerPath } = tmpLedger();
+  const evidence = '両軸の `xYear`/`yYear` が "違う" 図 $(x)';
+  const input = path.join(dir, 'outcome.json');
+  fs.writeFileSync(input, JSON.stringify({ id: 'A-01', class: 'stale', outcome: 'completed', 'gate-commands': ['true'], 'gate-pass': true, evidence }));
+  const r = spawnSync(process.execPath, [CLI, '--input', input], { env: { ...process.env, BACKLOG_LEDGER_PATH: ledgerPath }, encoding: 'utf8' });
+  assert.equal(r.status, 0, r.stderr);
+  const attempt = JSON.parse(fs.readFileSync(ledgerPath, 'utf8')).items['A-01'].attempts[0];
+  assert.equal(attempt.evidence, evidence);
+  assert.deepEqual(attempt.gate, { commands: ['true'], pass: true });
+  fs.rmSync(dir, { recursive: true, force: true });
+});

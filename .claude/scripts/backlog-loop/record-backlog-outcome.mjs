@@ -8,6 +8,9 @@
  *     --model sonnet --gate-commands "npm run type-check,npm test" --gate-pass \
  *     --evidence "..." [--run-id 123] [--turns 42] [--cost-usd 0.51]
  *
+ * 文章に引用符やバッククォートが入るときは、`--input <json>` で渡す (キーは上のフラグ名、`--` なし)。
+ * シェルの展開に見える文字を含むコマンドは、CI の許可に一致せず拒否されることがある。
+ *
  * `--gate-pass` は **実際に実行したコマンドを --gate-commands に列挙した場合のみ**付ける。
  * 何も実行していないのに付けるのは進捗の捏造であり、evidence-based-judgment.md の
  * 「捏造進捗は最悪の失敗」に該当する。verify はこの記録と行削除を突合するだけなので、
@@ -30,13 +33,19 @@ const ROOT = path.resolve(HERE, '../../..');
 const LEDGER_PATH = process.env.BACKLOG_LEDGER_PATH ?? path.join(ROOT, '.claude/state/backlog-loop/ledger.json');
 const POLICY_PATH = path.join(ROOT, '.claude/config/backlog-routing-policy.json');
 
+const inputIndex = process.argv.indexOf('--input');
+/** @type {Record<string, unknown>} */
+const input = inputIndex === -1 ? {} : JSON.parse(fs.readFileSync(process.argv[inputIndex + 1], 'utf8'));
+
 function getArg(flag, fallback = null) {
+  const given = input[flag.slice(2)];
+  if (given !== undefined && given !== null) return Array.isArray(given) ? given.join(',') : String(given);
   const i = process.argv.indexOf(flag);
   if (i === -1) return fallback;
   const v = process.argv[i + 1];
   return v && !v.startsWith('--') ? v : fallback;
 }
-const hasFlag = (flag) => process.argv.includes(flag);
+const hasFlag = (flag) => input[flag.slice(2)] === true || process.argv.includes(flag);
 
 export function main() {
   const id = getArg('--id');
