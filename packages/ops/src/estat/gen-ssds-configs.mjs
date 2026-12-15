@@ -116,8 +116,9 @@ for (const s of BATCH) {
   // 同名の相手が公式の率だけなら総数として残す。それ以外の同名は重複として止める (キューと同じ判定)
   const verdict = judgeTitle(s.title, existMetrics);
   const sameTotal = existMetrics.some((m) => m.title === s.title && !m.isRate);
-  if (!verdict.keep && (!sp.subtitle || sameTotal)) { skipped.push(`${s.key}(dup-title: ${verdict.against.join("/")})`); continue; }
-  sp.subtitle ??= verdict.subtitle;
+  if ("against" in verdict) {
+    if (!sp.subtitle || sameTotal) { skipped.push(`${s.key}(dup-title: ${verdict.against.join("/")})`); continue; }
+  } else sp.subtitle ??= verdict.subtitle;
   const decision = decideYearFormat({ statsDataId: s.statsDataId, cdCat01: s.cdCat01 }, definitionIndex, yearFormatRules);
   if (!decision.yearFormat) { undecided.push(`${s.key} (${s.cdCat01}): ${decision.reason}`); continue; }
   emit(s, sp.title, sp.subtitle, decision.yearFormat); written++;
