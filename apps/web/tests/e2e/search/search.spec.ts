@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 const getSearchInput = (page: import("@playwright/test").Page) =>
-  page.getByPlaceholder("ブログ記事、ダッシュボード、ランキングを検索...");
+  page.getByPlaceholder("ランキング・ブログ記事を検索...");
 
 const submitSearch = async (page: import("@playwright/test").Page) => {
   await page.getByRole("button", { name: "検索", exact: true }).click();
@@ -99,5 +99,43 @@ test.describe("検索ページ", () => {
     // 「見つかりませんでした」または空件数のメッセージが表示される
     const noResultText = page.getByText(/見つかりませんでした|0件|結果がありません/i);
     await expect(noResultText.first()).toBeVisible({ timeout: 10000 });
+  });
+
+  test("直接開いた検索結果で、最初の絞り込みから URL・件数・結果がそろい、戻る・進むでも一致する", async ({ page }) => {
+    await page.goto("/search?q=%E4%BA%BA%E5%8F%A3", { waitUntil: "networkidle" }); // q=人口
+    const summary = page.getByText(/「人口」の検索結果: \d+件/);
+    const allCount = await summary.textContent();
+
+    await page.getByRole("radio", { name: "ブログ記事" }).click();
+    await expect(page).toHaveURL(/type=blog/);
+    await expect(summary).not.toHaveText(allCount ?? "");
+    const blogCount = await summary.textContent();
+    // 見出しの下の件数 (サーバーが描く) と一覧の件数が同じで、ランキングの結果が混ざらない
+    await expect(page.getByText((blogCount ?? "").replace(": ", " ").replace("件", " 件"))).toBeVisible();
+    await expect(page.locator("#main-content a[href^='/ranking/']")).toHaveCount(0);
+
+    // 解除
+    await page.getByRole("radio", { name: "すべて" }).click();
+    await expect(page).not.toHaveURL(/type=/);
+    await expect(summary).toHaveText(allCount ?? "");
+
+    await page.goBack();
+    await expect(page).toHaveURL(/type=blog/);
+    await expect(summary).toHaveText(blogCount ?? "");
+    await expect(page.getByRole("radio", { name: "ブログ記事" })).toBeChecked();
+
+    await page.goForward();
+    await expect(page).not.toHaveURL(/type=/);
+    await expect(summary).toHaveText(allCount ?? "");
+  });
+
+  test("検索語を替えたあとに戻ると、入力欄も前の検索語に戻る", async ({ page }) => {
+    await page.goto("/search?q=%E4%BA%BA%E5%8F%A3", { waitUntil: "networkidle" });
+    await getSearchInput(page).fill("病院");
+    await submitSearch(page);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("「病院」の検索結果");
+    await page.goBack();
+    await expect(getSearchInput(page)).toHaveValue("人口");
+    await expect(page.getByText(/「人口」の検索結果: \d+件/)).toBeVisible();
   });
 });

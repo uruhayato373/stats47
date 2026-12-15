@@ -127,6 +127,7 @@ npm run google-admin:audit-api
 Geo証拠階段の`stage-population` / `stage-overlap` / `stage-audit`、公共施設分析専用の`stage-facilities`を許可する。自由入力値は送らない。
 | `year_change` / `area_type_change` | `trackYear*` / `trackAreaType*` | `ranking_key` ほか（分析頻度低・登録は任意） | 任意 | ranking |
 | `search` | `trackSearch` | `search_term` は GA4 推奨イベント標準（要否×） | 要否× | 検索 |
+| `search_no_results` | `trackSearchNoResults` | `search_term`（同上）。結果が 0 件のページを開いたとき 1 検索語につき 1 回。検索から次のページへ進んだ数は `search_result_click` で別に読む | 要否× | 検索 |
 | `share` | `trackShare` | `method` / `content_type` / `item_id` は GA4 標準（要否×） | 要否× | 共有 |
 | `page_not_found` | `trackNotFound` | `page_path` / `page_referrer`（登録不要・レポート可） | 要否× | 監視 |
 

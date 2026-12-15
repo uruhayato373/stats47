@@ -32,6 +32,7 @@ interface SearchFiltersProps {
     onTagToggle: (tag: string) => void;
     onYearChange: (year: string | undefined) => void;
     onMonthChange: (month: string | undefined) => void;
+    onClearBlogFilters: () => void;
     categories: SearchCategoryMeta[];
     blogTags: SearchTagMeta[];
     blogYears: string[];
@@ -63,18 +64,12 @@ export function SearchFilters({
     onTagToggle,
     onYearChange,
     onMonthChange,
+    onClearBlogFilters,
     categories,
     blogTags,
     blogYears,
 }: SearchFiltersProps) {
     const hasBlogFilters = selectedTags.length > 0 || !!selectedYear;
-    const handleClearBlogFilters = () => {
-        for (const tag of selectedTags) {
-            onTagToggle(tag);
-        }
-        onYearChange(undefined);
-        onMonthChange(undefined);
-    };
 
     return (
         <div className="space-y-6">
@@ -106,7 +101,7 @@ export function SearchFilters({
                     {/* ブログ用: フィルタークリア */}
                     {hasBlogFilters && (
                         <>
-                            <Button variant="outline" size="sm" onClick={handleClearBlogFilters} className="w-full">
+                            <Button variant="outline" size="sm" onClick={onClearBlogFilters} className="w-full">
                                 <X className="mr-1 h-3 w-3" />
                                 フィルターをクリア
                             </Button>

@@ -1,8 +1,8 @@
 "use client";
 
-import { Suspense, useCallback, useEffect, useState } from "react";
+import { useEffect, useOptimistic, useRef, useTransition } from "react";
 
-import { useRouter, useSearchParams } from "next/navigation";
+import { useRouter } from "next/navigation";
 
 import { Skeleton } from "@stats47/components/atoms/ui/skeleton";
 
@@ -10,198 +10,57 @@ import { PanelGrid } from "@/components/layout";
 
 import { FooterAdSlot } from "@/features/ads";
 
-import { trackSearch } from "@/lib/analytics/events";
-import { logger } from "@/lib/logger";
+import { trackSearch, trackSearchNoResults } from "@/lib/analytics/events";
 
-import { SearchProvider, useSearch } from "../context/SearchContext";
+import { buildSearchUrl, toggleSearchTag, withSearchType, type SearchFilterState } from "../lib/search-url";
 
 import { SearchFilters } from "./SearchFilters";
 import { SearchInput } from "./SearchInput";
 import { SearchResults } from "./SearchResults";
 
-import type {
-  ContentType,
-  SearchIndexMeta,
-  SearchResult,
-} from "../types";
+import type { SearchIndexMeta, SearchResult } from "../types";
 
 interface SearchPageClientProps {
-  initialResults: SearchResult[];
-  initialQuery: string;
-  initialType?: ContentType | "all";
-  initialCategory?: string;
-  initialTags?: string[];
-  initialYear?: string;
-  initialMonth?: string;
+  /** URL の検索語と絞り込みでサーバーが検索した結果 */
+  results: SearchResult[];
+  query: string;
+  filters: SearchFilterState;
   filterMeta: SearchIndexMeta;
 }
 
-function SearchPageClientInner({
-  initialResults,
-  initialQuery,
-  initialType,
-  initialCategory,
-  initialTags,
-  initialYear,
-  initialMonth,
-  filterMeta,
-}: SearchPageClientProps) {
-  const searchParams = useSearchParams();
+/**
+ * 検索語と絞り込みの正本は URL。操作は URL を進めるだけで、結果・件数・見出しはサーバーが URL から描き直す。
+ * 直接開いたとき・最初の絞り込み・戻る・進むが同じ経路を通る (SEARCH-FILTER-SYNC-01)。
+ */
+export function SearchPageClient({ results, query, filters: urlFilters, filterMeta }: SearchPageClientProps) {
   const router = useRouter();
-  const { search, isLoading: isInitializing } = useSearch();
+  const [isSearching, startTransition] = useTransition();
+  // 遷移が終わるまでの間も、選んだ項目をすぐ選択済みに見せる
+  const [filters, setOptimisticFilters] = useOptimistic(urlFilters);
+  const submittedQuery = useRef<string | null>(null);
 
-  const [query, setQuery] = useState(initialQuery);
-  const [selectedType, setSelectedType] = useState<ContentType | "all">(
-    initialType ?? "all"
-  );
-  const [selectedCategory, setSelectedCategory] = useState<string | undefined>(
-    initialCategory
-  );
-  const [selectedTags, setSelectedTags] = useState<string[]>(
-    initialTags ?? []
-  );
-  const [selectedYear, setSelectedYear] = useState<string | undefined>(
-    initialYear
-  );
-  const [selectedMonth, setSelectedMonth] = useState<string | undefined>(
-    initialMonth
-  );
-  const [results, setResults] = useState<SearchResult[]>(initialResults);
-  const [isSearching, setIsSearching] = useState(false);
-  const [hasClientSearched, setHasClientSearched] = useState(false);
+  const navigate = (nextQuery: string, nextFilters: SearchFilterState) => {
+    startTransition(() => {
+      setOptimisticFilters(nextFilters);
+      router.push(buildSearchUrl(nextQuery, nextFilters), { scroll: false });
+    });
+  };
+  const applyFilters = (next: SearchFilterState) => navigate(query, next);
 
-  // URL sync helper
-  const buildUrl = useCallback(
-    (
-      q: string,
-      type: ContentType | "all",
-      category?: string,
-      tags?: string[],
-      year?: string,
-      month?: string
-    ) => {
-      const params = new URLSearchParams();
-      if (q) params.set("q", q);
-      if (type !== "all") params.set("type", type);
-      if (type === "blog") {
-        if (tags && tags.length > 0) params.set("tags", tags.join(","));
-        if (year) params.set("year", year);
-        if (year && month) params.set("month", month);
-      } else {
-        if (category) params.set("category", category);
-      }
-      return `/search?${params.toString()}`;
-    },
-    []
-  );
+  const handleSearch = (nextQuery: string) => {
+    if (nextQuery === query) return;
+    submittedQuery.current = nextQuery || null;
+    navigate(nextQuery, filters);
+  };
 
-  const handleSearch = useCallback(
-    async (newQuery: string) => {
-      setQuery(newQuery);
-      setIsSearching(true);
-      setHasClientSearched(true);
-
-      router.replace(
-        buildUrl(
-          newQuery,
-          selectedType,
-          selectedCategory,
-          selectedTags,
-          selectedYear,
-          selectedMonth
-        ),
-        { scroll: false }
-      );
-
-      try {
-        const response = await search(newQuery, {
-          type: selectedType === "all" ? undefined : selectedType,
-          category: selectedType !== "blog" ? selectedCategory : undefined,
-          tags: selectedType === "blog" ? selectedTags : undefined,
-          year: selectedType === "blog" ? selectedYear : undefined,
-          month: selectedType === "blog" ? selectedMonth : undefined,
-        });
-        setResults(response.results);
-        if (newQuery.trim()) {
-          trackSearch({ searchTerm: newQuery.trim(), resultsCount: response.results.length });
-        }
-      } catch (error) {
-        logger.error("Search failed:", error instanceof Error ? error.message : String(error));
-      } finally {
-        setIsSearching(false);
-      }
-    },
-    [
-      search,
-      selectedType,
-      selectedCategory,
-      selectedTags,
-      selectedYear,
-      selectedMonth,
-      router,
-      buildUrl,
-    ]
-  );
-
-  // タイプ変更時に関連しないフィルタをクリア
-  const handleTypeChange = useCallback(
-    (type: ContentType | "all") => {
-      setSelectedType(type);
-      if (type === "blog") {
-        // ランキング系フィルタをクリア
-        setSelectedCategory(undefined);
-      } else {
-        // ブログ系フィルタをクリア
-        setSelectedTags([]);
-        setSelectedYear(undefined);
-        setSelectedMonth(undefined);
-      }
-    },
-    []
-  );
-
-  const handleTagToggle = useCallback((tag: string) => {
-    setSelectedTags((prev) =>
-      prev.includes(tag) ? prev.filter((t) => t !== tag) : [...prev, tag]
-    );
-  }, []);
-
-  const handleYearChange = useCallback((year: string | undefined) => {
-    setSelectedYear(year);
-    if (!year) setSelectedMonth(undefined);
-  }, []);
-
-  const handleMonthChange = useCallback((month: string | undefined) => {
-    setSelectedMonth(month);
-  }, []);
-
-  // フィルタ変更時に再検索（ユーザー操作後のみ）
+  // 検索欄からの検索は結果の件数が決まってから記録する (上部の検索欄は SiteHeader が送信時に記録する)
   useEffect(() => {
-    if (hasClientSearched && query && !isInitializing) {
-      handleSearch(query);
-    }
+    if (submittedQuery.current === query) trackSearch({ searchTerm: query, resultsCount: results.length });
+    submittedQuery.current = null;
+    if (query && results.length === 0) trackSearchNoResults({ searchTerm: query });
+    // 検索語が替わったときに 1 回だけ記録する (絞り込みの変更は検索の回数に数えない)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [
-    selectedType,
-    selectedCategory,
-    selectedTags,
-    selectedYear,
-    selectedMonth,
-  ]);
-
-  // URL パラメータ変更時の再検索（ブラウザ戻る/進む対応）
-  useEffect(() => {
-    const queryParam = searchParams.get("q");
-    if (queryParam && queryParam !== query && !isInitializing) {
-      handleSearch(queryParam);
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [searchParams, isInitializing]);
-
-  // Note: 旧実装の `if (isInitializing && !initialResults.length) return <SearchPageSkeleton />`
-  // は事実上 dead code（useSearch().isLoading は初期 false、SSR で initialResults が揃うため）
-  // かつ skeleton → 実レイアウトへの遷移で CLS を発生させるため削除した。
-  // T2-CWV-04 / #79 Phase 1B。実ロードは `isSearching` 側で handle される。
+  }, [query]);
 
   // 本文の線の格子の中に、結果の列と絞り込みの列を 2 列の格子で置く。結果の列は検索欄・件数・各結果・広告を
   // それぞれ 1 セルにする (パネルと文章を 1 つのセルに混ぜると文章が線に接する)
@@ -210,9 +69,11 @@ function SearchPageClientInner({
       {/* メインコンテンツ: 検索と結果 */}
       <PanelGrid className="min-h-[400px] content-start">
         <div>
+          {/* key: 戻る・進むで検索語が替わったとき、入力欄も URL の検索語に戻す */}
           <SearchInput
+            key={query}
             onSearch={handleSearch}
-            placeholder="ブログ記事、ダッシュボード、ランキングを検索..."
+            placeholder="ランキング・ブログ記事を検索..."
             defaultValue={query}
           />
         </div>
@@ -233,41 +94,22 @@ function SearchPageClientInner({
       {/* 右サイドバー: フィルター */}
       <div className="md:order-last order-first">
         <SearchFilters
-          selectedType={selectedType}
-          selectedCategory={selectedCategory}
-          selectedTags={selectedTags}
-          selectedYear={selectedYear}
-          selectedMonth={selectedMonth}
-          onTypeChange={handleTypeChange}
-          onCategoryChange={setSelectedCategory}
-          onTagToggle={handleTagToggle}
-          onYearChange={handleYearChange}
-          onMonthChange={handleMonthChange}
+          selectedType={filters.type}
+          selectedCategory={filters.category}
+          selectedTags={filters.tags}
+          selectedYear={filters.year}
+          selectedMonth={filters.month}
+          onTypeChange={(type) => applyFilters(withSearchType(filters, type))}
+          onCategoryChange={(category) => applyFilters({ ...filters, category })}
+          onTagToggle={(tag) => applyFilters(toggleSearchTag(filters, tag))}
+          onYearChange={(year) => applyFilters({ ...filters, year, month: year ? filters.month : undefined })}
+          onMonthChange={(month) => applyFilters({ ...filters, month })}
+          onClearBlogFilters={() => applyFilters({ type: "blog", tags: [] })}
           categories={filterMeta.categories}
           blogTags={filterMeta.blogTags}
           blogYears={filterMeta.blogYears}
         />
       </div>
     </PanelGrid>
-  );
-}
-
-function SearchPageSkeleton() {
-  return (
-    <div>
-      <Skeleton className="h-10 w-full mb-4" />
-      <Skeleton className="h-20 w-full mb-4" />
-      <Skeleton className="h-40 w-full" />
-    </div>
-  );
-}
-
-export function SearchPageClient(props: SearchPageClientProps) {
-  return (
-    <SearchProvider>
-      <Suspense fallback={<SearchPageSkeleton />}>
-        <SearchPageClientInner {...props} />
-      </Suspense>
-    </SearchProvider>
   );
 }

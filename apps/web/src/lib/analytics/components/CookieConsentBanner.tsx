@@ -14,6 +14,15 @@ function setConsentCookie(value: string) {
   document.cookie = `${CONSENT_COOKIE_NAME}=${value}; path=/; max-age=${COOKIE_MAX_AGE}; SameSite=Lax`;
 }
 
+/** ブラウザの設定で保存領域が使えないと例外になる。cookie に同じ値を書いているので、帯を閉じる処理は止めない */
+function storeConsent(value: "granted" | "denied") {
+  try {
+    localStorage.setItem(CONSENT_LS_KEY, value);
+  } catch {
+    // 次の表示では cookie の値から同意状態を戻す
+  }
+}
+
 type GtagConsentParams = {
   analytics_storage?: "granted" | "denied";
   ad_storage?: "granted" | "denied";
@@ -64,14 +73,14 @@ export function CookieConsentBanner() {
 
   const handleAccept = () => {
     setConsentCookie("granted");
-    localStorage.setItem(CONSENT_LS_KEY, "granted");
+    storeConsent("granted");
     syncGtag("granted");
     setVisible(false);
   };
 
   const handleDecline = () => {
     setConsentCookie("denied");
-    localStorage.setItem(CONSENT_LS_KEY, "denied");
+    storeConsent("denied");
     syncGtag("denied");
     setVisible(false);
   };
