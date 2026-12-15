@@ -77,7 +77,7 @@ function summaryLines(payload, { top }) {
   const lines = [];
   const t = payload.totals;
   lines.push(
-    `[queue] 解析 ${t.parsed} 件 → 対象 ${t.eligible} / 処理 ${t.picked} / owner待ち ${t.needsOwner} / 除外 ${t.skipped}`,
+    `[queue] 解析 ${t.parsed} 件 → 対象 ${t.eligible} / 処理 ${t.picked} / 対話・人手等 ${t.needsOwner} / 除外 ${t.skipped}`,
   );
   lines.push(`[queue] 今月の重点領域: ${payload.focusDomains ? payload.focusDomains.join(', ') : '(読めない)'}`);
   for (const w of payload.warnings) lines.push(`⚠️  [queue] ${w}`);
@@ -94,7 +94,7 @@ function summaryLines(payload, { top }) {
     lines.push(`  ${p.id} — ${p.selection.reason} / ${cls} / ${p.route.model} / ${p.route.apply}`);
   }
   if (payload.needsOwner.length > 0) {
-    lines.push(`[queue] owner 待ち (surface のみ): ${payload.needsOwner.map((n) => n.id).join(', ')}`);
+    lines.push(`[queue] 対話・人手等 (自動処理外): ${payload.needsOwner.map((n) => n.id).join(', ')}`);
   }
   return lines;
 }

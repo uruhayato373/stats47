@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T06:45:16.874Z",
+  "updatedAt": "2026-12-15T07:03:59.466Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -19162,6 +19162,152 @@
       },
       "reclassifiedFrom": [],
       "completedAt": "2026-12-13T23:07:39.307Z"
+    },
+    "ADSENSE-DESKTOP-YIELD-01": {
+      "class": "stale",
+      "status": "completed",
+      "sourceFile": ".claude/todo/backlog.md",
+      "title": "パソコンの 1,000 PV あたりの広告収益がスマホの 4 分の 1 である理由を、枠とページ種別ごとに調べて実験を 1 つ決める",
+      "attempts": [
+        {
+          "at": "2026-12-15T07:03:59.386Z",
+          "filed": "2026-11-30",
+          "class": "stale",
+          "runId": null,
+          "model": null,
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "rg \"^\\| ADSENSE-DESKTOP-AUTOADS-01 .*2026-12-19\" .claude/todo/improvements.md -c",
+              "wc -l data/adsense/snapshots/2026-W47/formats-platforms.csv"
+            ],
+            "pass": true
+          },
+          "evidence": "W47の内訳と12/19判定の施策に移行済み。以降の実験はADSENSE-DESKTOP-AUTOADS-01で追跡。",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-15T07:03:59.386Z"
+    },
+    "AGENT-DORMANT-CONSOLIDATE-01": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": ".claude/todo/backlog.md",
+      "title": "起動の記録が無い agent 40 本を、統合するか休眠にするかを決める",
+      "attempts": [
+        {
+          "at": "2026-12-15T07:03:59.413Z",
+          "filed": "2026-11-22",
+          "class": "impl-small",
+          "runId": null,
+          "model": null,
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "node .claude/scripts/lib/check-agent-skill-consistency.cjs",
+              "npm run check-domains",
+              "node --test .claude/scripts/lib/__tests__/check-agent-skill-consistency.test.cjs"
+            ],
+            "pass": true
+          },
+          "evidence": "3528bab26でUI審査とASP運用の重複2役を統合。収集と監査、研究と設計、実装と校閲の分離は維持。59体の参照と同期を確認。",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-15T07:03:59.413Z"
+    },
+    "SKILL-INVENTORY-TRIM-01": {
+      "class": "impl-small",
+      "status": "completed",
+      "sourceFile": ".claude/todo/backlog.md",
+      "title": "skill 161 本の登録の前提を決め、使われていない 8 本と重なる組を整理する",
+      "attempts": [
+        {
+          "at": "2026-12-15T07:03:59.439Z",
+          "filed": "2026-11-22",
+          "class": "impl-small",
+          "runId": null,
+          "model": null,
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "node .claude/scripts/lib/check-agent-skill-consistency.cjs",
+              "npm run check-domains",
+              "node --test .claude/scripts/lib/__tests__/check-agent-skill-consistency.test.cjs"
+            ],
+            "pass": true
+          },
+          "evidence": "起票時48317fcd6の8本を特定。固有の実行条件を確認し維持。担当の重複と誤配を修正。追補の週次衝突・GA4はCI-TOOLING-FOLLOWUP-03、年間計画IDはloadIdIndexで取得確認。",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-15T07:03:59.439Z"
+    },
+    "DATA-FOOD-SELF-SUFFICIENCY-MAFF-01": {
+      "class": "stale",
+      "status": "completed",
+      "sourceFile": ".claude/todo/backlog.md",
+      "title": "都道府県別食料自給率 (カロリーベース) を農水省の公表値から取り込み、2022 年度以降を足す",
+      "attempts": [
+        {
+          "at": "2026-12-15T07:03:59.466Z",
+          "filed": "2026-10-05",
+          "class": "stale",
+          "runId": null,
+          "model": null,
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run validate:config --workspace=@stats47/data-configs",
+              "rg food-self-sufficiency-rate-calorie apps/web/src/config/sitemap-ranking-keys.ts"
+            ],
+            "pass": true
+          },
+          "evidence": "原票の取り込み46761042601と2008〜2024年度の公開記録を採用。農水省の原典、12/11出典是正キューに残件なし、設定検査と掲載キーを照合。再投入なし。",
+          "failReason": null,
+          "followUps": []
+        }
+      ],
+      "quarantine": {
+        "failCount": 0,
+        "lastReason": null,
+        "since": null
+      },
+      "reclassifiedFrom": [],
+      "completedAt": "2026-12-15T07:03:59.466Z"
     }
   }
 }

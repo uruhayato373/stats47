@@ -930,7 +930,7 @@ function inspectRepository({
         "warning",
         "DG093",
         todoFile,
-        `起票から ${untriagedMaxAgeDays} 日を超え、担当の外部作業・[進行中]・[待ち:]・自動処理のどれも無いカード ${untriagedStale.length} 件 (古い順: ${oldest.join(" / ")})。着手するか、待ちの理由を付けるか、消す`,
+        `起票から ${untriagedMaxAgeDays} 日を超え、[進行中]・[待ち:]・外部作業・自動処理のどれも無いカード ${untriagedStale.length} 件 (古い順: ${oldest.join(" / ")})。担当工程を決めても着手には数えない。backlog:waits -- board --aged で着手・待ち・統合の候補を確認`,
       );
     }
 

@@ -329,7 +329,7 @@ test("accepts fable as an agent model but still rejects unknown models", (t) => 
   // fable は 2026-08-17 に backlog-loop の escalation 先として許可した。
   // 許可値が野放図に広がらないよう、未知の値は落ちることを同時に固定する。
   const root = fixture({
-    ".claude/agents/hard.md": VALID_AGENT.replace("model: sonnet", "model: fable"),
+    ".claude/agents/hard.md": VALID_AGENT.replace("name: worker", "name: hard").replace("model: sonnet", "model: fable"),
     ".claude/skills/work/SKILL.md": `---
 name: work
 description: do bounded work
@@ -341,7 +341,7 @@ primary_agent: hard
   assert.equal(run(root).status, 0, "fable を許可していない");
 
   const bad = fixture({
-    ".claude/agents/hard.md": VALID_AGENT.replace("model: sonnet", "model: gpt-9"),
+    ".claude/agents/hard.md": VALID_AGENT.replace("name: worker", "name: hard").replace("model: sonnet", "model: gpt-9"),
     ".claude/skills/work/SKILL.md": `---
 name: work
 description: do bounded work
@@ -615,4 +615,12 @@ test("E1: 同名手順と主担当の二重指定を検出する", (t) => {
   assert.equal(result.status, 1);
   assert.match(result.stdout, /skill 名重複/);
   assert.match(result.stdout, /兼務・重複/);
+});
+
+test("E4: 別ファイルに同名のagentを置くと止める", (t) => {
+  const root = fixture({".claude/agents/worker.md": VALID_AGENT, ".claude/agents/other.md": VALID_AGENT});
+  t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+  const result = run(root);
+  assert.equal(result.status, 1);
+  assert.match(result.stdout, /agent 名がファイル名と不一致/);
 });

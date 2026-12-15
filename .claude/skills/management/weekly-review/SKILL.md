@@ -127,8 +127,10 @@ FAIL項目はレビュー本文の`Blockers`へ転記する。レビュー作成
    workflow の起動は承認が要らないので、この表を待たずに実行する (線引きは `todo-standards.md` §7)。
 8. **引継ぎと流入・流出を確認する。** `npm run backlog:waits -- handoff` と期日表をIDで突合する。今週確認する対話作業の進捗・検証結果・次の1工程か保留理由を原票へ戻す。
    同じIDの再起票や、初回確認だけでの完了扱いを避ける。
-   `npm run backlog:waits -- flow` の今週の起票数・閉じた数・総枚数を「計測→記録→改善サイクル」節に書く。
+   `npm run backlog:waits -- flow` の今週の起票数・検証済みの実装等・整理・その他・総枚数を「計測→記録→改善サイクル」節に書く。
    総枚数が目安を超えている週は、次週計画の Must に削減 (完了カードの削除・統合・期日超過の整理) を 1 つ入れる。
+   週次監査 consistency の backlog-board と backlog-checks を確認。未分類を原票に戻し、`npm run backlog:waits -- board --aged --ready --limit 5` から未着手の先頭を1工程に絞る。候補を計画に追加しなかった理由も引き継ぐ。
+   読取検査の失敗は対象IDに集約。PASSだけでカードを閉じない。実行記録は削除前に付ける。過去に起票日が残っていない分は不明。
    期日を過ぎたカード (`npm run backlog:waits -- due --week <YYYY-Www>`) は、今週やる・期日を引き直す・消すのどれかに決める。
 
 ## Phase 1: 実績収集

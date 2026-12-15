@@ -6,6 +6,9 @@ set -uo pipefail
 cd "$(dirname "$0")/../../../.."
 failed=()
 run() { local name="$1"; shift; echo "=== $name ==="; "$@" || failed+=("$name"); }
+run backlog-board npm run --silent backlog:waits -- board --weekly
+run backlog-flow npm run --silent backlog:waits -- flow --weeks 4
+run backlog-checks npm run --silent backlog:waits -- checks --run --weekly
 run consistency-tests node --test .claude/scripts/lib/__tests__/check-agent-skill-consistency.test.cjs
 run consistency node .claude/scripts/lib/check-agent-skill-consistency.cjs
 run business-plan npm run --silent business-plan:check

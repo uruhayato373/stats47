@@ -15,6 +15,7 @@ co_agents: [backlog-solver-hard]
 レビューの引継ぎを確認する場合は `npm run backlog:waits -- handoff` を読む。`.claude/rules/todo-standards.md` §5 に従い、
 対話で依頼された作業を原票の初回担当へ渡す。以下の自動処理・削除手順には入れない。
 
+全体の確認は `npm run backlog:waits -- board --weekly`。週次の整合監査で `npm run backlog:waits -- checks --run` が対象原票の共通検査を種類ごとに1回実行する。`--run` を除くと予定だけ表示する。検証欄の任意コマンドは実行しない。検査の成功と原票の完了は別に判断する。
 規約の正典は `.claude/rules/backlog-loop.md`。class 定義・gate 表・安全境界はそちらを読む。
 
 ## 手順
@@ -31,7 +32,7 @@ BASE=$(git rev-parse HEAD)
 node .claude/scripts/backlog-loop/build-backlog-queue.mjs --limit 3 --json
 ```
 
-`picked[]` が処理対象。`needsOwner[]` は owner 判断待ちなので**触らない**
+`picked[]` が処理対象。`needsOwner[]` は対話・別環境・判断待ち等を含む自動処理の対象外なので、無人では**触らない**
 (週次で人間へ surface される)。`skipped[]` は in-progress か quarantine。
 
 ### 3. 1 件ずつ分類して処理する

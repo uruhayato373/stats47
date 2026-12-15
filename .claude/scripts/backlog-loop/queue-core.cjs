@@ -31,7 +31,7 @@ const NEEDS_OWNER_EXECUTORS = new Set(['対話', 'ユーザー', 'windows', '別
  * 未宣言 (分類待ち) まで拾っていた頃、優先順位と無関係なカードが上から無人で処理され、
  * 2026-09-27 にオーナーが日次実行を止めた。宣言は人間が「無人で回してよい」と決めた印。
  */
-const AUTO_EXECUTORS = new Set(['sweep', '機械']);
+const { SELF_EXECUTABLE: AUTO_EXECUTORS, TIER_ORDER: TIER_RANK, TIER, DEFECT_KIND } = require('../../../packages/ops/src/management/backlog-lib.cjs');
 
 /**
  * `[待ち:X]` のうち人の手が要るもの (needsOwner へ surface する)。それ以外 (時期・観測) は
@@ -39,12 +39,7 @@ const AUTO_EXECUTORS = new Set(['sweep', '機械']);
  */
 const OWNER_WAITS = new Set(['承認', '判断', 'ログイン']);
 
-/** tier の実行優先順 (backlog-lib の TIER_ORDER と同義。🟣 hold は eligibility で弾く) */
-const TIER_RANK = { high: 0, mid: 1, low: 2, hold: 9 };
-const TIER_LABEL = { high: '🔴', mid: '🟡', low: '🟢', hold: '🟣' };
-
-/** 選定の第 1 キー (todo-standards.md §4「不具合が第 1 キー」) */
-const DEFECT_KIND = '不具合';
+const TIER_LABEL = Object.fromEntries(Object.entries(TIER).map(([icon, key]) => [key, icon]));
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 const { localRuntimeSignals, localRuntimeReason } = require('./local-runtime-core.cjs');

@@ -20,6 +20,7 @@ import { createRequire } from 'node:module';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const require = createRequire(import.meta.url);
+const { parseBacklog } = require('../../../packages/ops/src/management/backlog-lib.cjs');
 const { emptyLedger, normalizeLedger, recordAttempt, OUTCOMES } = require('./ledger-core.cjs');
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -133,11 +134,16 @@ function recordLocked({ id, className, outcome, gateCommands, gatePass, policy }
     return Number.isFinite(v) ? v : undefined;
   };
 
+  // 行の削除後も同じ起票を集計できるよう、記録時の原票から日付を取る。
+  const file = path.join(ROOT, '.claude/todo/backlog.md');
+  const card = fs.existsSync(file) && !process.env.BACKLOG_LEDGER_PATH
+    ? parseBacklog(fs.readFileSync(file, 'utf8')).find(c => c.id === id) : null;
   const { ledger: next, item, quarantined } = recordAttempt(
     ledger,
     {
       id,
       class: className,
+      filed: card?.filed,
       outcome,
       at: new Date().toISOString(),
       model: getArg('--model'),

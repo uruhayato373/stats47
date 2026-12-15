@@ -338,3 +338,17 @@ test('cardsDueWithin は日付を引数でしか受けず、読めない日付�
   assert.throws(() => lib.cardsDueWithin({ backlogText: '', from: '2026-12-31', to: '2026-12-01' }), /from が to より後/);
   assert.deepStrictEqual(lib.cardsDueWithin({ from: '2026-12-01', to: '2026-12-01' }), { due: [], overdue: [] }, '本文が無ければ空');
 });
+
+test('全体の担当工程とレビュー用の引継ぎは同一原票で二重に持たない', () => {
+  const stage = handoffLine.replace('引継ぎ', '担当工程');
+  const text = '## 🟡 中\n' + handoffCard('STEP-01', '[実行:対話]', stage) +
+    handoffCard('NEW-01', '[実行:対話]', '相談') + handoffCard('REV-01');
+  assert.deepEqual(handoffs(text).map(r => r.id), ['REV-01']);
+  const rows = handoffs(text, { all: true });
+  assert.equal(rows.length, 3);
+  assert.equal(rows[0].agent, 'theme-designer');
+  assert.deepEqual(rows[1].blocked, ['未分類']);
+  assert.throws(() => handoffs(text + stage), /引継ぎ/);
+  assert.throws(() => handoffs(text + '- **統合対象** STEP-01'), /重複/);
+  assert.throws(() => handoffs(text + '- **統合対象** OLD-A\n- **統合対象** OLD-A'), /重複/);
+});

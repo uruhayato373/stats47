@@ -25,7 +25,7 @@ doc/memory に偽の主張を書いた」ドリフトが起きた教訓に基づ
 node .claude/scripts/lib/check-agent-skill-consistency.cjs
 ```
 検出:
-- **[E1]** SKILL.md の `primary_agent`/`co_agents` が指す `.claude/agents/<name>.md` が無い
+- **[E1]** 同名手順・主担当の複数指定・兼務、または SKILL.md の `primary_agent`/`co_agents` が指す `.claude/agents/<name>.md` が無い
 - **[E2]** SKILL.md が参照する `.claude/scripts|hooks/...` が存在しない
 - **[E3]** `settings.json` の hook command が指すファイルが存在しない
 - **[E4]** custom agent の `name` / `description` / `model` が無い、modelが未許可、またはdescriptionが300文字超

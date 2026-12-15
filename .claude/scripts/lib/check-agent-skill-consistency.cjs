@@ -174,6 +174,10 @@ function checkAgentPromptContracts(findings, scope) {
     const text = readSafe(af);
     const fm = extractFrontmatter(text);
     checkFrontmatterSyntax(findings, af, text);
+    const declared = frontmatterValue(fm, "name");
+    if (declared && declared !== path.basename(af, ".md")) {
+      findings.push({ level: "error", code: "E4", file: rel(af), msg: "agent 名がファイル名と不一致: " + declared });
+    }
     for (const field of ["name", "description", "model"]) {
       if (!frontmatterValue(fm, field)) {
         findings.push({
@@ -366,9 +370,9 @@ function checkCrosscutCopies(findings, scope) {
   }
 }
 
-function checkSkillAgentLinks(findings, scope) {
-  let skillFiles = walk(path.join(ROOT, ".claude/skills"), ["SKILL.md"]);
-  if (scope) skillFiles = skillFiles.filter((f) => scope.has(rel(f)));
+function checkSkillAgentLinks(findings) {
+  const skillFiles = walk(path.join(ROOT, ".claude/skills"), ["SKILL.md"]);
+  // 改名・削除では未変更の手順の参照も切れるため、名前と参照だけは全件照合する。
   const names = new Map();
   const owners = new Map(walk(path.join(ROOT, ".claude/agents"), [".md"])
     .filter(f => path.basename(f) !== "README.md").map(f => [path.basename(f, ".md"), []]));
@@ -935,7 +939,7 @@ function runChecks({ orphan, scope }) {
   checkSkillPromptContracts(findings, scope);
   checkBannedPromptPatterns(findings, scope);
   checkCrosscutCopies(findings, scope);
-  checkSkillAgentLinks(findings, scope);
+  checkSkillAgentLinks(findings);
   checkSkillScriptRefs(findings, scope);
   checkSkillExternalScriptRefs(findings, scope);
   // hook 検査は settings.json が scope に含まれるか、scope 無し(全検査)のときだけ

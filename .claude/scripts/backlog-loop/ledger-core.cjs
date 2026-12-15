@@ -116,6 +116,8 @@ function recordAttempt(ledger, attempt, quarantineThreshold) {
 
   const record = {
     at: attempt.at,
+    ...(attempt.filed ? { filed: attempt.filed } : {}),
+    ...(attempt.class ? { class: attempt.class } : {}),
     runId: attempt.runId ?? null,
     model: attempt.model ?? null,
     effort: attempt.effort ?? null,
