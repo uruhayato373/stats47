@@ -39,7 +39,7 @@ export async function MunicipalityWardBreakdownSection({
   visualization,
 }: Props) {
   const metricKeys = Object.keys(breakdown.metrics);
-  const wardCodes = new Set(breakdown.wards.map((ward) => ward.areaCode));
+  const nameOf = new Map(breakdown.wards.map((ward) => [ward.areaCode, municipalityLeafName(ward.areaName)]));
   const topology = await fetchMunicipalityTopologyForWardMode(to2DigitPrefCode(prefectureCode), 'split')
     .then((split): TopoJSONTopology => ({
       ...split,
@@ -48,9 +48,11 @@ export async function MunicipalityWardBreakdownSection({
           name,
           {
             ...collection,
-            geometries: collection.geometries.filter((geometry) =>
-              wardCodes.has(String(geometry.properties?.N03_007 ?? ''))
-            ),
+            // 分割版の形は行政区の行にも市の名前しか持たないので、区の名前を付けて渡す
+            geometries: collection.geometries.flatMap((geometry) => {
+              const cityName = nameOf.get(String(geometry.properties?.N03_007 ?? ''));
+              return cityName ? [{ ...geometry, properties: { ...geometry.properties, cityName } }] : [];
+            }),
           },
         ])
       ),
@@ -59,7 +61,6 @@ export async function MunicipalityWardBreakdownSection({
 
   const mapKey = mapMetricKey(breakdown);
   const mapMetric = mapKey ? breakdown.metrics[mapKey] : undefined;
-  const nameOf = new Map(breakdown.wards.map((ward) => [ward.areaCode, municipalityLeafName(ward.areaName)]));
   const precisionOf = Object.fromEntries(
     metricKeys.map((key) => [key, resolveValuePrecision(breakdown.metrics[key]!.values.map((row) => row.value))])
   );

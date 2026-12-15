@@ -4,11 +4,25 @@ import type { TopoJSONGeometry, TopoJSONTopology } from "@stats47/types";
 
 /** 国土数値情報 N03 の行政区域コード (5 桁) */
 const CODE_PROPERTY = "N03_007";
-/** N03 で政令指定都市の行政区の行に入る市の名前 (区の名前は N03_004) */
+/** 国の元データ (N03) で、行政区の行に入る市の名前 */
 const DESIGNATED_CITY_NAME_PROPERTY = "N03_003";
+/** 市区町村の名前。R2 の分割版は N03_003 を持たず、行政区の行のここに市の名前 (「横浜市」) が入っている */
+const NAME_PROPERTY = "N03_004";
 
 function codeOf(geometry: TopoJSONGeometry): string {
   return String(geometry.properties?.[CODE_PROPERTY] ?? "");
+}
+
+/**
+ * まとめた市の名前。行政区の行が市の名前を持つか、全部の区の名前が同じ (= 市の名前) ならそれを使う。
+ * N03_003 だけを見ていたときは、本番の地図で横浜市が「14100」と出ていた (2026-12-16 MUNI-WARD-MODE-READERS-01)。
+ */
+function mergedName(children: readonly TopoJSONGeometry[], parent: string): unknown {
+  const first = children[0]!.properties ?? {};
+  const cityName = first[DESIGNATED_CITY_NAME_PROPERTY];
+  if (cityName) return cityName;
+  const names = new Set(children.map((child) => child.properties?.[NAME_PROPERTY]));
+  return names.size === 1 ? first[NAME_PROPERTY] : parent;
 }
 
 /**
@@ -56,7 +70,7 @@ export function deriveWardModeTopology(
         properties: {
           ...first,
           [CODE_PROPERTY]: parent,
-          N03_004: first[DESIGNATED_CITY_NAME_PROPERTY] ?? parent,
+          [NAME_PROPERTY]: mergedName(children, parent),
         },
       });
     }

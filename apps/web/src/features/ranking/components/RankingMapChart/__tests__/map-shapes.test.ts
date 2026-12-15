@@ -29,6 +29,16 @@ describe("buildMapShapes", () => {
     expect(shapes.some((s) => s.code.startsWith("47"))).toBe(true);
   });
 
+  it("全国の市区町村は東京 23 区を区ごとに持ち、政令指定都市の行政区は市にまとめる (23 区が 1 つに潰れ、値があるのに灰色だった)", () => {
+    const codes = buildMapShapes(read("municipalities.topojson"), { level: "city", national: true }).shapes.map((s) => s.code);
+    const wards = Array.from({ length: 23 }, (_, i) => String(13101 + i));
+    expect(codes).toEqual(expect.arrayContaining(wards));
+    expect(codes).not.toContain("13100");
+    expect(codes).toContain("14100");
+    expect(codes).not.toContain("14101");
+    expect(new Set(codes).size).toBe(codes.length);
+  });
+
   it("全国でない地図は沖縄を動かさず、区切りの線も描かない", () => {
     const { insetLine } = buildMapShapes(read("prefecture-simple.topojson"), { level: "prefecture", national: false });
     expect(insetLine).toBeUndefined();

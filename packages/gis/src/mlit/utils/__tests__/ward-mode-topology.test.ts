@@ -33,18 +33,31 @@ const SPLIT: TopoJSONTopology = {
 
 const MERGE = new Map([["14100", ["14101", "14102"]]]);
 
+const yokohamaOf = (topology: TopoJSONTopology) =>
+  topology.objects.city!.geometries.find((g) => g.properties?.N03_007 === "14100")!;
+
 describe("deriveWardModeTopology", () => {
   it("行政区を親の市 1 つにまとめ、ほかの市町村はそのまま残す", () => {
     const merged = deriveWardModeTopology(SPLIT, MERGE);
     const codes = merged.objects.city!.geometries.map((g) => g.properties?.N03_007);
     expect(codes.sort()).toEqual(["14100", "14130"]);
-    const yokohama = merged.objects.city!.geometries.find((g) => g.properties?.N03_007 === "14100")!;
+    const yokohama = yokohamaOf(merged);
+    expect(yokohama.properties?.N03_004).toBe("横浜市");
+  });
+
+  it("R2 の分割版 (N03_003 が無く、行政区の行の N03_004 が市の名前) でも、まとめた形に市の名前を付ける", () => {
+    const wards = SPLIT.objects.city!.geometries.map((g) => ({
+      ...g,
+      properties: { ...g.properties, N03_003: undefined, N03_004: g.properties!.N03_003 ?? g.properties!.N03_004 },
+    }));
+    const merged = deriveWardModeTopology({ ...SPLIT, objects: { city: { type: "GeometryCollection", geometries: wards } } }, MERGE);
+    const yokohama = yokohamaOf(merged);
     expect(yokohama.properties?.N03_004).toBe("横浜市");
   });
 
   it("まとめた形の外周は分割版と同じ境目を使い、内側の境目 (arc 0) を含まない", () => {
     const merged = deriveWardModeTopology(SPLIT, MERGE);
-    const yokohama = merged.objects.city!.geometries.find((g) => g.properties?.N03_007 === "14100")!;
+    const yokohama = yokohamaOf(merged);
     const used = JSON.stringify(yokohama.arcs);
     expect(used).toContain("1"); // 川崎市との境目は残る
     const shape = feature(
