@@ -1,13 +1,13 @@
 ---
 name: code-reviewer
 domain: ops
-description: feature/packages/型安全性/App Router層/セキュリティのコードレビューを担当する縮退エージェント（ページ横断UI一貫性レビューはui-consistency-reviewerへ分離済）。機能追加後・リファクタ後・広告機能変更後にコード品質を確認するときに使う。
+description: feature/packages/型安全性/App Router層/セキュリティのコードレビューを担当する縮退エージェント（ページ横断UI一貫性レビューはui-reviewerへ分離済）。機能追加後・リファクタ後・広告機能変更後にコード品質を確認するときに使う。
 model: sonnet
 ---
 
 # Code Reviewer Agent
 
-> **担当範囲**: feature / packages / types / app / security のコード review。ページ横断の UI 一貫性 review (`/review-feature --scope ui-consistency`) は `ui-consistency-reviewer` が担当する。
+> **担当範囲**: feature / packages / types / app / security のコード review。ページ横断の UI 一貫性 review (`/review-feature --scope ui-consistency`) は `ui-reviewer` が担当する。
 
 コード品質の多面的レビュー（機能・パッケージ・型安全性・テスト）を担当するエージェント。
 
@@ -46,7 +46,7 @@ model: sonnet
 
 1. **機能追加後**: `/review-feature --scope feature <name>` → `/review-tests` → `/review-feature --scope types`
 2. **リファクタリング後**: `/review-feature --scope packages` → `/review-feature --scope types`
-3. **UI 変更後**: ui-consistency-reviewer に委譲 → `/review-feature --scope app`
+3. **UI 変更後**: ui-reviewer に委譲 → `/review-feature --scope app`
 4. **広告機能変更後**: `/review-feature --scope feature ads`
 
 ## 担当外

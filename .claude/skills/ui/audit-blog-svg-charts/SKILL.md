@@ -203,3 +203,5 @@ node .claude/scripts/blog/build-svg-gallery.mjs --source r2 --limit 20
 - 実行エージェント: `chart-author`
 - ライブラリ: `packages/svg-builder/src/`
 - ギャラリー生成: `.claude/scripts/blog/build-svg-gallery.mjs`
+
+本文の出典と図の元データは `node .claude/scripts/blog/audit-data-source-mismatch.mjs --no-head` で突合する。リンク到達の判定は別途行う。

@@ -9,6 +9,8 @@ user-invocable: false
 
 ## ルーティングルール
 
+レビューの対象別の選択は `.claude/skills/management/review-router/SKILL.md` の表に従う。担当は選んだ手順の primary_agent と co_agents で確認する。
+
 「前回のレビューを引き継ぐ」「指摘の続き」は `npm run backlog:waits -- handoff` で対話用の原票を探す。
 状況確認なら一覧と残りを報告する。対応依頼なら `.claude/rules/todo-standards.md` §5 に従い、指定IDか待ちのない先頭1件の原票を読み、初回担当の範囲で進める。
 無人処理用の `picked` に対話カードを混ぜない。

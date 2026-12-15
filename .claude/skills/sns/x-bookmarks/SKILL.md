@@ -3,7 +3,7 @@ name: x-bookmarks
 domain: channel
 description: X でブックマークした投稿を、stats47 に取り入れる材料として判定し、既存の台帳へ渡す。週次レビューで、収集が足した未判定の行を読む。
 argument-hint: "[--collect] [--all]"
-primary_agent: open-data-curator
+primary_agent: x-strategist
 ---
 
 # /x-bookmarks — X のブックマークを stats47 の材料にする

@@ -2,9 +2,11 @@
 
 `.claude/agents/` に定義されたサブエージェント群。Agent tool の `subagent_type` または直接起動で利用する。
 
-**現在60体（READMEを除く実ファイル数）**。ドメイン × フェーズで責務を分け、各agentに
+一覧は `node .claude/scripts/lib/check-agent-skill-consistency.cjs --owners` で定義から生成する。ドメイン × フェーズで責務を分け、各agentに
 `name` / `description` / `model` / `Output Contract`を必須化している。件数とprompt契約は
 `check-agent-skill-consistency.cjs`が機械検査する。
+
+担当スキルの正本は各 SKILL.md の primary_agent と co_agents。各担当の本文には委譲先の手順も含む。主担当スキルがない役には独立審査、ページ別実装、台帳保守、難件の引き受けがある。名前の参照件数だけでは廃止しない。エージェントの統合時は正本、呼び出し元、Codex の写しを同じ変更で更新する。
 
 ## 設計思想
 
@@ -84,11 +86,10 @@
 | `gsc-analyst` 🆕 | site | GSC検索実績・全除外理由/通知/拡張の画面監査・是正・Google再検証。週次/月次レビューへの引き渡しは `/gsc-improvement` | seo-auditor 分割 |
 | `ga4-analyst` 🆕 | site | GA4 専任 | seo-auditor 分割 |
 | `performance-auditor` 🆕 | site | PSI / Lighthouse / Cloudflare cost | seo-auditor 分割 |
-| `affiliate-manager` 🆕 | affiliate | アフィリエイト一元管理 (SSOT=`affiliate-{ads,direct-placements}-data.ts` 在庫 CRUD / サイズ・プログラム規約 / priority 整合 / compliance 監査 `/audit-affiliate-compliance` / 実験 `/manage-affiliate-experiment` / 集約 state `affiliate-operations-latest.json` / publish 段取り / A8 自動 scout の register 段=SSOT 排他 writer)。計測値の取得は ga4-analyst (分析は本 agent・2026-09-30 に adsense-analyst を統合)、effect は improvement-triage、A8 ブラウザ操作は asp-scout に委譲。必読 `.claude/rules/affiliate-ads-standards.md` | 2026-06-30 新設 (adsense-analyst 分離)・2026-07-15 運用 SSOT 移行で拡張 |
-| `asp-scout` 🆕 | affiliate | A8.net ブラウザ操作専任 (Playwright: scout/apply/check-approval/harvest)。高単価案件を scoreAndRank→自動申請 (週次上限機械強制)→承認再走査→広告コード取得→parse。判定は決定的コード、意味判断は pending-vertical 解決と UI 変化診断のみ。SSOT 追記・commit/push は affiliate-manager に委譲。skill `/scout-asp`・cron `scout-asp-weekly` (ローカル限定・Mac/Windows 両対応、launchd cron は Mac のみ)。必読 `.claude/rules/affiliate-ads-standards.md` §10 | 2026-07-19 新設 |
+| `affiliate-manager` 🆕 | affiliate | アフィリエイト一元管理 (SSOT=`affiliate-{ads,direct-placements}-data.ts` 在庫 CRUD / サイズ・プログラム規約 / priority 整合 / compliance 監査 `/audit-affiliate-compliance` / 実験 `/manage-affiliate-experiment` / 集約 state `affiliate-operations-latest.json` / publish 段取り / A8 自動 scout の register 段=SSOT 排他 writer)。計測値の取得は ga4-analyst (分析は本 agent・2026-09-30 に adsense-analyst を統合)、effect は improvement-triage、A8 ブラウザ操作は affiliate-operator に委譲。必読 `.claude/rules/affiliate-ads-standards.md` | 2026-06-30 新設 (adsense-analyst 分離)・2026-07-15 運用 SSOT 移行で拡張 |
 | `a8-report-collector` 🆕 | affiliate | A8 の**成果レポート CSV 収集** (`fetch-a8-ui-csv` → `normalize-a8-csv` → 成果 SSOT `data/affiliate/`)。A8 にサイト切替が無いため口座 (mediaId) を assert し、分離はレポート単位 (site-rows のみ stats47 単独と言える)。品質採点は a8-csv-auditor に分離。skill `/a8-report` | 2026-07-28 新設 (doboku-note から移植) |
 | `a8-csv-auditor` 🆕 | affiliate | 収集した A8 CSV の**データ品質だけ**を検査する Evaluator (行数/sha256/encoding/rejects/重複/サイト帰属/共用プログラム/取りこぼし)。audit-only・ネットワーク不可。収集者が自分の成果物を採点しないための分離 | 2026-07-28 新設 (doboku-note から移植) |
-| `affiliate-operator` 🆕 | affiliate | 3 ASP (A8 / もしも / afb) 横断の**提携運用** (状態照合 `affiliate-status` / 申請 `affiliate-apply` dry-run→commit / afb 走査 `afb-scan` / 承認済み afb 広告コードのローカル取得 `afb-harvest` / ASP 間比較 / 台帳 `affiliate-catalog.json`)。3 ASP とも stats47 と doboku-note が同一口座に同居するため全操作でサイト帰属 assert (不一致は例外停止)。案件開拓は asp-scout、SSOT 追記は affiliate-manager、成果 CSV は a8-report-collector に委譲。skill `/affiliate-operate`。必読 `.claude/rules/affiliate-ads-standards.md` §11 | 2026-07-28 新設 (doboku-note から移植) |
+| `affiliate-operator` | affiliate | ASP の提携照合・申請と A8 開拓。広告台帳への登録は affiliate-manager | 統合 |
 | `data-pack-manager` | product | データパック (`packages/product-factory` の catalog・build・note チャネル) 単一所有。テーマ別 14 パック P-01〜P-14 のカタログ・ジェネレータ (pptx/xlsx/pdf/csv/svg/png)・生成・検証と、note 有料記事の販売準備 (納品版台帳 `data/products/note-pack-deliveries.json`)。Kindle は kindle-publisher、note 公開は note-manager。skill `/build-data-pack`。必読 `.claude/rules/data-pack-standards.md` | 2026-11-08 coconala-product-manager から改名 |
 | `kindle-publisher` 🆕 | product | Kindle出版ファクトリー単一所有。書籍カタログSSOT=台帳 `products.kindle-books` (32冊)、原稿=`manuscripts/<id>/*.md`、EPUB3生成・30%比率ゲート・生成台帳を管理し、`/channel/kindle`+`audit:content-operations`でKDP状態と横断確認。KDP出品操作はkdp-operatorへ委譲 | 2026-07-23 新設 |
 | `kdp-operator` 🆕 | product | Amazon KDP (★**kdp.amazon.co.jp** — .com ではアカウントが見つからない) 出品の**フォーム操作自動化** (Playwright: 下書き作成/内容修正/公開)。出品内容 SoT=`data/products/kdp/listings.json` を KINDLE_BOOKS/EPUB から生成し 1 冊ずつ出品。安全弁=account assert (★別アカウント取り違え防止) / ログイン・2FA・税務情報 (Tax interview)・銀行口座は人間工程 (代行しない) / draft-first + `--commit` gate + オーナー承認 / KDP は React SPA で `--probe` 構造 dump→セレクタ調整。書籍生成・カタログ=kindle-publisher に委譲。skill `/kdp-publish`・`.claude/scripts/kdp/`。必読 `.claude/rules/kindle-publishing-standards.md` | 2026-07-23 新設 |
@@ -105,7 +106,7 @@
 | `ranking-ui-manager` 🆕 | data | ランキングページ (/ranking/*) UI 層の統一・監査・是正 (レイアウト/見出し/パンくず/サイドバー/SEO構造化データ/コピー)。theme-ui-manager の ranking 版。データ=data-ingester、公開=ranking-publisher に委譲 | 2026-06-21 新設 |
 | `site-ux-manager` 🆕 | site | サイト横断 UI/IA の統一・監査・是正 (ヘッダー/ナビ IA・モバイルドロワー・ホーム・ブログ/タグ一覧カード・共通 shell・リンクカード taxonomy・右レール構成・UX 計装配線)。ページ内部は各 page manager、GA4 台帳は ga4-analyst に委譲。site-content-layout ベンチマーク駆動 | 2026-07-20 新設 |
 | `chart-component-builder` | data | shadcn UI + D3.js チャートコンポーネント実装・カタログ管理 (chart-component-standards.md が SSoT)。静的 SVG の chart-author とは別物 (React/D3 実装専任) | 既存 (2026-07-03 Tier 表へ追記・棚卸し漏れ是正) |
-| `ui-reviewer` | site | melta-ui 準拠 + UI panel review | 既存 |
+| `ui-reviewer` | site | melta-ui 準拠・UI パネル評価・ページ横断の整合確認 | 既存 |
 | `image-prompt-curator` 🆕 | site | 画像prompt SSOT + Codex MCPブログ背景生成 (`/generate-blog-images`) + 画像資産監査 (`/audit-ogp-images`) | sns-renderer + note-manager 分離 |
 
 ## Tier 7: Code Quality / DevOps (4 体)
@@ -113,7 +114,6 @@
 | agent | 領域 | role | 派生元 |
 |---|---|---|---|
 | `code-reviewer` | ops | feature / packages / types / app コード review (UI 一貫性は分離) | 既存縮退 |
-| `ui-consistency-reviewer` 🆕 | site | ページ横断 UI 一貫性 review | code-reviewer `--scope ui-consistency` 分離 |
 | `tdd-guide` | ops | TDD 設計・テスト品質 (Red-Green-Refactor) | 既存 |
 | `devops-runner` | ops | テスト・デプロイ・Git・CDN 実行 | 既存 |
 
@@ -154,15 +154,15 @@
 | コード変更 → デプロイ | code-reviewer → scopeにUI/testを含む時だけ対応reviewerを1体追加 → devops-runner |
 | テーマダッシュボード設計 | theme-designer → data-ingester → theme-component-builder → ui-reviewer |
 
-## 責務が近い agent の境界 (2026-09-30 判断)
+## 責務が近い agent の境界 (2026-12-15 更新)
 
-領域付与 (`npm run check-domains`) で責務が近いと挙がった組の扱い。統合したのは adsense-analyst だけで、ほかは境界を下のとおり保つ。
+領域付与 (`npm run check-domains`) で責務が近いと挙がった組の扱い。担当と統合の境界を以下に示す。
 
 | 組 | 扱い | 境界 |
 |---|---|---|
 | adsense-analyst → affiliate-manager | 統合 (廃止) | AdSense は 2026-09-20 に恒久停止。残っていたアフィリエイト収益の計測分析と停止の維持確認を affiliate-manager へ。2026-10-11 の AdSense 再開後は、停止の維持確認を AdSense の配置改善 (`/adsense-improvement`) に置き換えて affiliate-manager が持つ |
-| asp-scout / affiliate-operator | 維持 | A8 の新規開拓 (探索・申請・コード取得) は asp-scout。3 ASP の状態照合、もしも・afb の申請、afb のコード取得は affiliate-operator |
-| ui-reviewer / ui-consistency-reviewer / code-reviewer | 維持 | デザイン規約への準拠と専門家評価 / ページをまたぐ一貫性とデザイン SSOT のずれ / コードの品質と安全性 |
+| A8 開拓・提携照合 | 統合 | affiliate-operator が手順を ASP 別に選択。収集は a8-report-collector、独立監査は a8-csv-auditor、広告台帳は affiliate-manager が単独で持つ |
+| UI 審査 | 統合 | ui-reviewer が単体と横断を担当。コード品質は code-reviewer、画面の修正は各実装担当 |
 | theme-ui-manager / ranking-ui-manager / site-ux-manager | 維持 | 担当ファイルで分ける (テーマページ / ランキングページ / サイト共通の枠) |
 | theme-researcher / theme-designer / theme-portfolio-manager | 維持 | 調査 → 設計 (ThemeCatalog) → 公開後の効果判定の段階 |
 | article-writer / blog-editor | 維持 | 文章を書くのは article-writer。公開と是正の段取りは blog-editor |
@@ -181,7 +181,7 @@
 | `seo-auditor` | **削除済 (2026-07-03)** | `gsc-analyst` + `ga4-analyst` + `performance-auditor` + `adsense-analyst` (skill 参照の差し替え完了) |
 | `sns-renderer` | 役割縮退 (render 専任) | `sns-metrics-sync`, `image-prompt-curator` に分離 |
 | `theme-enhancer` | **リネーム済** | `theme-component-builder` |
-| `code-reviewer` | 役割縮退 (review-feature / security 専任) | `ui-consistency-reviewer` 分離 |
+| `code-reviewer` | 役割縮退 (review-feature / security 専任) | `ui-reviewer` 分離 |
 | `note-manager` | 役割縮退 (note.com 専任) | `chart-author` に chart 委譲 |
 | `strategy-advisor` | 役割縮退 (NSM / 週次専任) | `knowledge-curator`, `improvement-triage` 分離 |
 

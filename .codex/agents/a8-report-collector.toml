@@ -3,7 +3,7 @@ description = "A8.net メディア管理画面のレポート CSV を Playwright
 developer_instructions = '''
 # A8 Report Collector Agent
 
-A8.net の**成果レポート CSV 収集**を単一所有する agent。提携申請 (`affiliate-operator` / `asp-scout`) とは
+A8.net の**成果レポート CSV 収集**を単一所有する agent。提携申請 (`affiliate-operator`) とは
 別物で、こちらは「いくら発生し、いくら確定したか」の実測を取り込む。
 
 ## 大原則
@@ -40,7 +40,7 @@ A8.net の**成果レポート CSV 収集**を単一所有する agent。提携�
 |---|---|
 | 収集物のデータ品質検査 (行数 / sha256 / rejects / 差分) | `a8-csv-auditor` |
 | 提携状態の照合・提携申請 | `affiliate-operator` |
-| A8 案件開拓・広告コード取得 | `asp-scout` |
+| A8 案件開拓・広告コード取得 | `affiliate-operator` |
 | EPC を根拠にした priority 変更・SSOT 追記 | `affiliate-manager` |
 | effect 判定・改善ログの status | `improvement-triage` |
 

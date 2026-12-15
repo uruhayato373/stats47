@@ -4,7 +4,7 @@ paths:
   - "apps/**/*.{ts,tsx}"
   - "packages/**/*.{ts,tsx}"
   - ".claude/scripts/**/*.{ts,mjs,cjs}"
-  - ".claude/agents/{tdd-guide,code-reviewer,backlog-solver-hard,ui-consistency-reviewer}.md"
+  - ".claude/agents/{tdd-guide,code-reviewer,backlog-solver-hard,ui-reviewer}.md"
 ---
 # コーディング標準
 

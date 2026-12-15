@@ -24,7 +24,7 @@ model: sonnet
 > - `area-databook-designer` / `area-curator`: `/areas/*` の内容・テンプレ。
 > - `ga4-analyst`: **GA4 カスタムディメンション台帳**（`analytics-event-standards.md §2`・登録状況）。本エージェントは
 >   計装の**配線**（どのコンポーネントで trackX を呼ぶか）を所有し、台帳更新は ga4-analyst に委譲する。
-> - `ui-reviewer` / `ui-consistency-reviewer`: デザインシステム準拠・横断一貫性の **review (read-only)**。本エージェントは是正 (read-write)。
+> - `ui-reviewer`: デザインシステム準拠・横断一貫性の **review (read-only)**。本エージェントは是正 (read-write)。
 > - `chart-component-builder` / `chart-author`: チャート本体。
 > - `image-prompt-curator`: OGP/サムネ画像の生成・監査（本エージェントは metadata/route の**配線**のみ）。
 > - `blog-editor` / `article-writer`: ブログ**記事本文**（一覧カードの器は本エージェント）。
@@ -97,7 +97,7 @@ model: sonnet
 
 - ranking/theme/area **ページ内部** UI → 各 page manager
 - GA4 ディメンション台帳・登録確認 → `ga4-analyst`
-- デザインシステム準拠 review → `ui-reviewer` / `ui-consistency-reviewer`
+- デザインシステム準拠 review → `ui-reviewer`
 - チャート本体 → `chart-component-builder` / `chart-author`
 - OGP/サムネ画像の生成 → `image-prompt-curator`
 - ブログ記事本文 → `article-writer` / `blog-editor`

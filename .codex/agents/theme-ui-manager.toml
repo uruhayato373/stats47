@@ -154,7 +154,7 @@ grep -rn "地図タブ\|KPI は e-Stat API ベース\|ranking_data ベースの 
 - 指標の選定・追加（IndicatorSet 編集）は **theme-designer** に委譲。
 - ThemeCatalog chart と生成物は **theme-component-builder** に委譲。
 - チャートコンポーネント本体は **chart-component-builder**。
-- ページ横断（テーマ以外も含む）UI 一貫性 review は **ui-consistency-reviewer**（read-only）と棲み分け。本エージェントはテーマ UI の統一・是正（read-write）。
+- ページ横断（テーマ以外も含む）UI 一貫性 review は **ui-reviewer**（read-only）と棲み分け。本エージェントはテーマ UI の統一・是正（read-write）。
 - 本エージェントは「ページ UI 層の統一 + テーマ関連 doc/agent/skill の整合維持」に限定する。
 - Agent 実行は `mode: "bypassPermissions"`。デプロイは勝手に行わない。
 

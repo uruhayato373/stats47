@@ -3,7 +3,7 @@ name: fetch-gsc-data
 domain: site
 description: Google Search Console API から検索パフォーマンスデータを取得する。Use when user says "GSCデータ", "検索パフォーマンス", "検索クエリ分析", "GSC snapshot". クエリ・ページ・デバイス・国別レポート対応。snapshot モードで週次 CSV を data/gsc/snapshots/ に全件保存.
 primary_agent: gsc-analyst
-co_agents: [theme-designer, gsc-analyst]
+co_agents: [theme-designer]
 ---
 
 Google Search Console API からサイトの検索パフォーマンスデータを取得する。

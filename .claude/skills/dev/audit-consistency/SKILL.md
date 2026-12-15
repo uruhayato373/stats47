@@ -16,6 +16,8 @@ doc/memory に偽の主張を書いた」ドリフトが起きた教訓に基づ
 > このスキルは Stop hook (`.claude/hooks/check-consistency-on-stop.js`) からの差し戻しで起動することを想定する。
 > 関連: `.claude/scripts/lib/check-agent-skill-consistency.cjs` / `.claude/todo/improvements.md`
 
+担当の変更は `node .claude/scripts/lib/check-agent-skill-consistency.cjs --owners` で全ての主担当・協力担当と対象外の境界を照合する。主担当なしの独立審査役も確認する。
+
 ## 実行手順
 
 ### Step 1 — 機械チェック (床)

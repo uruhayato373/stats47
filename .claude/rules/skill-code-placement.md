@@ -68,6 +68,12 @@ agent 定義・ほかの SKILL.md・カードから**パスで指されて Read 
 新しい skill は必ずどこかの手順・agent・rule からパスで参照させる (参照の無い skill は誰にも Read されない)。
 `/名前` で呼ぶ書き方は「その SKILL.md を Read して従う」の略記として読む。
 
+### 呼び出しの重なりと低頻度の手順
+
+- 入口は task-router に集約し、レビュー対象の選択は review-router の表を読む。blog/panel-review は企画、ui/panel-review は画面を担当する。機能・安全性のレビューはプロジェクト規約と照合するため review-feature と security-review を残す。単発の学びは knowledge、再発したパターンの抽出は continuous-learning が持つ。
+- 11月22日の8本（48317fcd6）を照合した。strategic-compact と render-ges-ports は明示呼び出し用。inspect-url は状態確認、auto-resubmit-url は送信、check-broken-links はリンク検査。monetize-article は記事別の広告配置。prune-remotion-output と reset-git-history は削除対象も復旧方法も異なる。いずれも固有の用途と実行条件を持つので維持する。実行の停止や個別承認を解除しない。
+- 主担当名と協力担当は各手順の冒頭にだけ定義し、一覧は `node .claude/scripts/lib/check-agent-skill-consistency.cjs --owners` で照合する。
+
 ## 判断フロー
 
 ```
