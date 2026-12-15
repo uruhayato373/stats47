@@ -1,4 +1,4 @@
-import { LIGHT_THEME, type ChartTheme } from '../../remotion/src/features/data-cards/chart-theme';
+import { LIGHT_THEME, TEMPLATE_MIN_FONT_SIZE, type ChartTheme } from '../../remotion/src/features/data-cards/chart-theme';
 import { SAMPLE_FRAME, escapeXml, fitTitleSize, sampleBodyTop, sampleFrame, textWidth } from './template-sample-frame';
 
 /**
@@ -7,6 +7,7 @@ import { SAMPLE_FRAME, escapeXml, fitTitleSize, sampleBodyTop, sampleFrame, text
  * (no rounding or reformatting), rows the author skipped are one gap row, and a row with a note can be
  * flagged so the note column is noticed. Not a ranking table: there are no ranks and no bars.
  * The last column is the file's free-text column (a note); it wraps inside its width instead of being cut.
+ * Text stays at the shared floor: a long column name wraps to two lines instead of shrinking the cells.
  */
 export interface FilePreview {
   title: string;
@@ -19,12 +20,12 @@ export interface FilePreview {
   ariaLabel?: string;
 }
 
-const FONT_MAX = 26;
-const FONT_MIN = 20;
+const size = TEMPLATE_MIN_FONT_SIZE;
 const CELL_PAD = 12;
 const LINE_GAP = 1.45;
-const MAX_LINES = 2;
-/** The narrowest the free-text column may become before the font shrinks. */
+const MAX_LINES = 3;
+const MAX_HEADER_LINES = 2;
+/** The narrowest the free-text column may become. */
 const LAST_MIN_WIDTH = 220;
 
 /** Greedy wrap by drawn width; characters are the unit, so Japanese text breaks anywhere. */
@@ -44,16 +45,13 @@ export function renderFilePreview(preview: FilePreview, theme: ChartTheme = LIGH
   if (dataRows.some((row) => row.cells.length !== columns.length)) throw Error('列の数と合わない行があります。');
   const frameWidth = SAMPLE_FRAME.right - SAMPLE_FRAME.left;
   const last = columns.length - 1;
-  // Fixed columns hold their widest cell; the font shrinks until the free-text column keeps a usable width.
-  const fixedAt = (size: number) => columns.slice(0, last).map((column, c) =>
-    Math.max(textWidth(column.label, size), ...dataRows.map((row) => textWidth(row.cells[c], size))) + CELL_PAD * 2);
-  const lastAt = (size: number) => frameWidth - fixedAt(size).reduce((s, w) => s + w, 0);
-  const notesFit = (size: number) => dataRows.every((row) => wrap(row.cells[last], lastAt(size) - CELL_PAD * 2, size).length <= MAX_LINES);
-  let size = FONT_MAX;
-  while (size > FONT_MIN && (lastAt(size) < LAST_MIN_WIDTH || !notesFit(size))) size -= 1;
-  const fixed = fixedAt(size);
+  // A fixed column holds its widest cell; a column name wider than that wraps once, near its middle.
+  const headerWidth = (label: string) => Math.max(...wrap(label, textWidth(label, size) / MAX_HEADER_LINES + size / 2, size).map((line) => textWidth(line, size)));
+  const fixed = columns.slice(0, last).map((column, c) =>
+    Math.max(headerWidth(column.label), ...dataRows.map((row) => textWidth(row.cells[c], size))) + CELL_PAD * 2);
   const lastWidth = frameWidth - fixed.reduce((s, w) => s + w, 0);
-  if (lastWidth < Math.max(LAST_MIN_WIDTH, textWidth(columns[last].label, size) + CELL_PAD * 2)) throw Error('列が枠に収まりません。列を減らすか値を短くしてください。');
+  if (lastWidth < Math.max(LAST_MIN_WIDTH, headerWidth(columns[last].label) + CELL_PAD * 2)) throw Error('列が枠に収まりません。列を減らすか値を短くしてください。');
+  const headerLines = columns.map((column, c) => wrap(column.label, (c === last ? lastWidth : fixed[c]) - CELL_PAD * 2, size));
   const lineHeight = size * LINE_GAP;
   const rowHeight = (lines: number) => Math.round(lineHeight * lines + size * 0.9);
   const laid = rows.map((row) => {
@@ -63,7 +61,7 @@ export function renderFilePreview(preview: FilePreview, theme: ChartTheme = LIGH
     return { row, lines, height: rowHeight(lines.length) };
   });
   const top = sampleBodyTop(Boolean(preview.note)) + 16;
-  const headerHeight = rowHeight(1);
+  const headerHeight = rowHeight(Math.max(...headerLines.map((lines) => lines.length)));
   const bottom = top + headerHeight + laid.reduce((s, r) => s + r.height, 0);
   if (bottom > SAMPLE_FRAME.bodyBottom) throw Error('行が多すぎて枠に収まりません。');
   const xs = [...fixed, lastWidth].reduce<number[]>((acc, w, i) => [...acc, acc[i] + w], [SAMPLE_FRAME.left]);
@@ -71,7 +69,7 @@ export function renderFilePreview(preview: FilePreview, theme: ChartTheme = LIGH
   const anchor = (c: number) => (columns[c].align === 'end' ? 'end' : 'start');
   const firstBaseline = (y: number) => y + size * 0.45 + lineHeight * 0.75;
   const header = `<rect x="${SAMPLE_FRAME.left}" y="${top}" width="${frameWidth}" height="${headerHeight}" fill="${theme.wash}"/>` +
-    columns.map((column, c) => `<text x="${cellX(c)}" y="${firstBaseline(top).toFixed(1)}" text-anchor="${anchor(c)}" font-size="${size}" font-weight="700">${escapeXml(column.label)}</text>`).join('');
+    headerLines.map((lines, c) => lines.map((line, i) => `<text x="${cellX(c)}" y="${(firstBaseline(top) + i * lineHeight).toFixed(1)}" text-anchor="${anchor(c)}" font-size="${size}" font-weight="700">${escapeXml(line)}</text>`).join('')).join('');
   let y = top + headerHeight;
   const rules = [top, y];
   const body = laid.map(({ row, lines, height }, r) => {

@@ -6,7 +6,7 @@ import { rankingRows } from './template-ranking-bars';
 import { RANKING_SAMPLE_METRIC, RANKING_SAMPLE_PRESENTATION, RANKING_SAMPLE_YEAR, rankingSampleLabels } from './template-ranking-data';
 import { compositionSampleRows } from './template-composition-stacked';
 import { TEMPLATE_MIN_FONT_SIZE, LIGHT_THEME, type ChartTheme } from '../../remotion/src/features/data-cards/chart-theme';
-import { SAMPLE_FRAME, escapeXml, fitTitleSize, sampleBodyTop, sampleFrame } from './template-sample-frame';
+import { SAMPLE_FRAME, escapeXml, fitTitleSize, sampleBodyTop, sampleFrame, textWidth } from './template-sample-frame';
 
 const LIQUOR = { title: '酒類別の販売数量構成比', source: '国税庁「酒のしおり」' } as const;
 
@@ -162,7 +162,8 @@ export function renderCompositionHeatmap(raw: unknown, theme: ChartTheme = LIGHT
   const maxShare = Math.max(...values);
   const colorAt = (v: number) => d3chromatic.interpolateBlues(0.08 + 0.85 * v / maxShare);
   const top = sampleBodyTop(false) + 30;
-  const grid = { left: 420, right: SAMPLE_FRAME.right, header: 64 };
+  const labelWidth = Math.max(...categories.map((category) => textWidth(category, TEMPLATE_MIN_FONT_SIZE)));
+  const grid = { left: Math.max(420, SAMPLE_FRAME.left + labelWidth + 20), right: SAMPLE_FRAME.right, header: 64 };
   const cellW = (grid.right - grid.left) / years.length;
   const cellH = (SAMPLE_FRAME.bodyBottom - top - grid.header) / categories.length;
   const header = years.map((year, j) => `<text x="${grid.left + cellW * (j + 0.5)}" y="${top + 42}" text-anchor="middle" font-size="30" font-weight="700" fill="${theme.muted}">${escapeXml(year)}</text>`).join('');
@@ -172,7 +173,7 @@ export function renderCompositionHeatmap(raw: unknown, theme: ChartTheme = LIGHT
       const v = share(category, year), fill = colorAt(v);
       return `<rect x="${grid.left + j * cellW + 3}" y="${y + 3}" width="${cellW - 6}" height="${cellH - 6}" rx="6" fill="${fill}"/><text x="${grid.left + cellW * (j + 0.5)}" y="${y + cellH / 2 + 12}" text-anchor="middle" font-size="34" font-weight="700" fill="${labelOn(fill)}">${v.toFixed(1)}%</text>`;
     }).join('');
-    return `<g data-category="${escapeXml(category)}"><text x="${SAMPLE_FRAME.left}" y="${y + cellH / 2 + 10}" font-size="${Math.min(28, (grid.left - SAMPLE_FRAME.left - 20) / category.length).toFixed(1)}">${escapeXml(category)}</text>${row}</g>`;
+    return `<g data-category="${escapeXml(category)}"><text x="${SAMPLE_FRAME.left}" y="${y + cellH / 2 + 10}" font-size="${TEMPLATE_MIN_FONT_SIZE}">${escapeXml(category)}</text>${row}</g>`;
   }).join('');
   return sampleFrame({
     title: LIQUOR.title, titleSize: 64, meta: `${years[0]}・${years[1]}・${years[2]} · 全国 · 単位：%`, source: LIQUOR.source,
