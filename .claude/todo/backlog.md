@@ -967,6 +967,7 @@ updated: 2026-12-15
 - **2026-11-30 オーナー判断 (判断表)**: (b)。理由: (a) は例外の追加が禁止
 - **観測 (2026-12-16)** 2026-12-16: オーナー判断 (b) を実装した。パックの固定データの前処理は、成功したら PACK_SNAPSHOT_FALLBACK_DIR に写しを置き、公開 R2 の取得に失敗したときだけ全パックそろった前回分で続ける (そろっていなければ従来どおり止まる。skip と例外は足していない)。取得は最初の失敗で打ち切る。PR の検査・develop の検査・週次の全検査の 3 つに actions/cache を配線した (main 向けの PR が復元できるのは自分の ref と main のキャッシュだけなので、main で走る週次が要る)。手元で R2_PUBLIC_FETCH_URL=http://127.0.0.1:9 を再現し、packages/product-factory の 61 ファイル 615 件が 14 秒で通過。残り: ① develop の run でキャッシュの保存と復元を確かめる ② 週次が main で 1 回走るまで main 向けの PR には前回分が無い ③ Build Check の R2 読み取り件数と所要の測定は未着手
 - **観測 (2026-12-16)** 2026-12-16: ① 済み。develop の run 49665719214 が保存したキャッシュを次の run 49668004692 が復元し、単体テストまで全段成功した。残りは ② main で週次が 1 回走ること ③ Build Check が公開 R2 の不調で落ちるかの確認
+- **観測 (2026-12-16)** 2026-12-16 (90219a192): ③ PR の本番ビルドと E2E が通る R2 の中継 (r2-overlay-server.mjs) にやり直しが無かったので、5xx と接続の失敗だけ 0.5 秒・2 秒あけて 2 回やり直すようにした (404 はやり直さない。テスト 8 件通過)。読み取りの失敗を投げる変更の後の本番ビルドも手元で通した (1,943 ページ、終了コード 0)。残りは ② main での週次の実行が 1 回済むこと
 
 ### [BLOG-QUESTION-ANSWER-01] 「〜が最も少ない県はどこ」の質問形の検索に、答えを冒頭に置いた記事で応える
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-10-28] [領域:サイト]
@@ -1003,22 +1004,6 @@ updated: 2026-12-15
 - **12-06 に見つけた次の手**: ④ 家計調査の品目の分類を書き手が取り違える (油揚げを「他の大豆製品」の例に、味噌を「大豆加工品」の内訳に書いた。どちらも別の品目として `data/metrics/` にある)。同じ分類の兄弟品目の名前を `blog-article-materials.ts` から prompt に渡す ⑤ 背景は `codex exec -s read-only` に `request-article` の prompt を渡すと 1 枚約 35 秒・3 並列で作れた (31 回中、失敗は冒頭を直した後の prompt hash の不一致 1 回だけ)。使い捨てのスクリプトで回したので、量産バッチの段として入れる ⑥ 全国家計構造調査の値が「10〜11 月の月平均」であることを書き手が落とした。指標定義シートの期間の注記を冒頭に書かせる ⑦ 題材の待ち行列に、準備の段で必ず止まる題材が需要の上位に残る (魚種別の漁獲量 6 件・コンテナ・パイロットの年収は県が 47 に満たない。`gap-commuters-to-other-prefecture` は `app/ranking` の値が 404)。待ち行列を作る段で同じ判定を掛けて外す。
 - **次 (実行順)**: ⓪ author prompt (`blog-article-prompt.ts`) に「題で『なぜ』を約束したら本文で答える。答えられないなら題を変える」と、地方区分・隣接の言及は prompt に渡した区分だけを使う指示を足す (残る blocker の多数) ① 型B 以外 (A / D2 / F) で 3〜5 本ずつ回し、型ごとの通過率と費用を CSV に貯める ② 通過率が低い型は critic の指摘を読んで author prompt (`blog-article-prompt.ts`) 側を直す (critic は緩めない) ③ PASS 分を `--ingest` で確定して develop へ push する (公開は週次計画の本数で人が決める)。
 - **完了条件**: 型ごとに 5 本以上の実測が CSV にあり、既定の運転設定 (型・本数・rounds) を skill に書いている。
-
-### [MUNI-WARD-MODE-READERS-01] 自前の統合版の地図 (`_city_dc`) を読む残り 2 か所を、データの単位を確かめてから WardMode の地図へ移す
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-28] [領域:データ]
-
-- **担当工程** [M] `gis-pipeline-runner` 残る読取元の1か所で政令市と区の重複をfixtureで確認。
-- **2026-11-30 の棚卸し**: 次の 1 段: README とテストの案内を `_city` へ直す
-
-- **背景**: `<県>_city_dc.topojson` は 23 区を特別区部 13100 の 1 つにまとめる。
-- **未検証**: Remotion の人口コロプレスは値のファイル (`blog/population-choropleth/data/population-ratio-tokyo.json`) が R2 に無いため描画を確かめていない。移動フローの地図は localhost で見ていない (データの結び付きはスクリプトで確認済み)。
-- **次**: ① 本番反映後、`/api/mf-topo/13` が 23 区を返し、移動フローの東京の地図で区ごとに色が付くかを確かめる ② 読み手が 0 になったので `_city_dc` の R2 からの削除を承認制で行う (`.claude/rules/r2-storage-design.md`「市区町村の境界」)。
-- **完了条件**: `_city_dc` を読むコードが 0 件で、2 か所の地図で地域と形が対応している。
-- **確認が要る (11-03 の棚卸し)**: 「`_city_dc` を読むコードは 0 件」とあるが、`git grep -l _city_dc` で `apps/web/src/app/api/mf-topo/[code]/route.ts` と `apps/remotion/src/features/population-choropleth/usePopulationData.ts` が出る。コメントだけか実際に読むかを確かめる
-- **削除の前に直す案内 (2026-11-24 の棚卸し)**: `packages/gis/src/geoshape/README.md` (32・44・47・74 行目) とジオシェイプの URL ビルダーのテストが、今も `_city_dc` の統合版を正規の形として案内している。R2 から消す前にこの案内を分割版 (`_city`) へ直す
-- **本番の確認 (2026-11-25)**: `https://stats47.jp/api/mf-topo/13` は 200 で、23 区 (13101〜13123) が個別に入り 13100 は無い。`_city_dc` の path を組み立てるコードが `packages/gis/src/mlit/utils/mlit-r2-path.ts` (wardMode が merged のとき)・`geoshape-url-builder.ts`・`geoshape-r2-path.ts`・`build-national-city-topology.mjs` に残るので、「読むコードが 0 件」はまだ成り立たない。移動フローの地図の色と Remotion の描画は未確認。
-- **進捗 (2026-11-25・d76f853af)**: 呼び手の無い `fetchAllCitiesTopology` と全国の統合版 (jp_city_dc) の path を消した。残る読み手: `build-national-city-topology.mjs` (`npm run gis:national-city-topology` が R2 の jp_city_dc.topojson を取得し、`apps/web/public/municipalities.topojson` の生成元になっている)。これがある限り R2 の `_city_dc` は消せない。`fetchMunicipalityTopology` の既定値 merged は公開 API なので変えていない。
-- **2026-11-30 の 1 段 (8232ee8b0)**: `packages/gis/src/geoshape/README.md` の案内を分割版 `_city` を正規に直し、テストのコメントで統合版の URL を固定するだけと明記した (vitest 19 件通過)。残りは実行時の経路: `geoshape-url-builder.ts`・`geoshape-r2-path.ts`・`mlit-r2-path.ts` の merged 経路と `.claude/scripts/gis/build-national-city-topology.mjs` の `jp_city_dc` の取得。これが済むまで R2 の `_city_dc` は消せない
 
 ### [BLOG-STACKED-MOBILE-WEB-01] 積み上げ棒のスマホ用 SVG がサイトで使われない
 タグ: [コンテンツ品質] [種類:不具合] [実行:sweep] [起票:2026-10-28] [領域:サイト]

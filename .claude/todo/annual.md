@@ -14,6 +14,24 @@ updated: 2026-11-25
 
 ## 2026-12
 
+### [MUNI-WARD-MODE-READERS-01] 自前の統合版の地図 (`_city_dc`) を読む残り 2 か所を、データの単位を確かめてから WardMode の地図へ移す
+タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-28] [領域:データ] [期日:2026-12-26] [待ち:観測]
+
+- **担当工程** [M] `gis-pipeline-runner` 残る読取元の1か所で政令市と区の重複をfixtureで確認。
+- **2026-11-30 の棚卸し**: 次の 1 段: README とテストの案内を `_city` へ直す
+
+- **背景**: `<県>_city_dc.topojson` は 23 区を特別区部 13100 の 1 つにまとめる。
+- **未検証**: Remotion の人口コロプレスは値のファイル (`blog/population-choropleth/data/population-ratio-tokyo.json`) が R2 に無いため描画を確かめていない。移動フローの地図は localhost で見ていない (データの結び付きはスクリプトで確認済み)。
+- **次**: ① 本番反映後、`/api/mf-topo/13` が 23 区を返し、移動フローの東京の地図で区ごとに色が付くかを確かめる ② 読み手が 0 になったので `_city_dc` の R2 からの削除を承認制で行う (`.claude/rules/r2-storage-design.md`「市区町村の境界」)。
+- **完了条件**: `_city_dc` を読むコードが 0 件で、2 か所の地図で地域と形が対応している。
+- **確認が要る (11-03 の棚卸し)**: 「`_city_dc` を読むコードは 0 件」とあるが、`git grep -l _city_dc` で `apps/web/src/app/api/mf-topo/[code]/route.ts` と `apps/remotion/src/features/population-choropleth/usePopulationData.ts` が出る。コメントだけか実際に読むかを確かめる
+- **削除の前に直す案内 (2026-11-24 の棚卸し)**: `packages/gis/src/geoshape/README.md` (32・44・47・74 行目) とジオシェイプの URL ビルダーのテストが、今も `_city_dc` の統合版を正規の形として案内している。R2 から消す前にこの案内を分割版 (`_city`) へ直す
+- **本番の確認 (2026-11-25)**: `https://stats47.jp/api/mf-topo/13` は 200 で、23 区 (13101〜13123) が個別に入り 13100 は無い。`_city_dc` の path を組み立てるコードが `packages/gis/src/mlit/utils/mlit-r2-path.ts` (wardMode が merged のとき)・`geoshape-url-builder.ts`・`geoshape-r2-path.ts`・`build-national-city-topology.mjs` に残るので、「読むコードが 0 件」はまだ成り立たない。移動フローの地図の色と Remotion の描画は未確認。
+- **進捗 (2026-11-25・d76f853af)**: 呼び手の無い `fetchAllCitiesTopology` と全国の統合版 (jp_city_dc) の path を消した。残る読み手: `build-national-city-topology.mjs` (`npm run gis:national-city-topology` が R2 の jp_city_dc.topojson を取得し、`apps/web/public/municipalities.topojson` の生成元になっている)。これがある限り R2 の `_city_dc` は消せない。`fetchMunicipalityTopology` の既定値 merged は公開 API なので変えていない。
+- **2026-11-30 の 1 段 (8232ee8b0)**: `packages/gis/src/geoshape/README.md` の案内を分割版 `_city` を正規に直し、テストのコメントで統合版の URL を固定するだけと明記した (vitest 19 件通過)。残りは実行時の経路: `geoshape-url-builder.ts`・`geoshape-r2-path.ts`・`mlit-r2-path.ts` の merged 経路と `.claude/scripts/gis/build-national-city-topology.mjs` の `jp_city_dc` の取得。これが済むまで R2 の `_city_dc` は消せない
+- **変更 (2026-12-16)** 全国地図の直しは develop まで。本番反映後に 23 区の色と市の名前を確かめる
+- **観測 (2026-12-16)** 2026-12-16 (400910eb1): 最後の実行時の読み手だった全国地図の生成スクリプトを、共通の部品 (fetchMunicipalityTopologyForWardMode) から作る形へ移した。実害があった: 本番の全国の市区町村の地図は 23 区が「特別区部」1 つに潰れ、区ごとの値がある指標でも灰色だった (製造品出荷額等・一般行政職員数の 2 指標で、値があるのに地図に無いコードは 23 区の 23 件)。あわせて、まとめた市の名前が「14100」のようにコードで出ていた誤り (本番の /api/mf-topo/14 で確認) と、行政区の内訳の地図でどの区も「横浜市」と出る誤りを直した。localhost で 23 区すべてに色・横浜市/川崎市/相模原市の名前・鶴見区/港北区/青葉区の名前を確認。形データは 1,731 から 1,753 地域 (13100 が 23 区へ)、圧縮後 180KB。残り: 本番反映後の確認、URL を組み立てる関数の merged の枝 (呼び手なし) の削除、R2 の _city_dc の削除 (オーナー承認)
+
 ### [SSDS-TITLE-COLLISION-01] 義務教育学校数などで総数と人口当たりが同名のため候補から落ちる条件を直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [検証:node --test packages/ops/src/estat/__tests__/expansion-tracking.test.mjs] [起票:2026-12-15] [領域:データ] [期日:2026-12-20] [待ち:観測]
 
@@ -34,6 +52,7 @@ updated: 2026-11-25
 - **完了条件**: 単位が金額の単位になり、2 指標に積立分の注意が入って、指標の分母・期間の判定が前後で変わらないことを確かめて本番に出ている。
 - **観測 (2026-12-16)** 2026-12-16: 同じ型の誤りが地方債以外にもあったので型ごと直した。① 換算の単位が元の単位と違う 73 指標 (千円の指標が「件/10万人」など) を元の単位に合わせた ② 平均年収・平均身長・平均余命・所定内給与額など、人口や面積で割っても意味のない 94 指標から換算の選択肢を外した ③ 地方債現在高とその歳出比に、満期一括償還の積立額を残高から除く扱いの注意を足した (令和6年版地方財政白書の本文で確認。https://www.soumu.go.jp/menu_seisaku/hakusyo/chihou/r06data/2024data/r06czb01-02.html 2026-12-16 閲覧) ④ 定義シートが将来負担比率・実質公債費比率の対象を「企業」と出す誤りを直した (標準財政規模 / 割合と出る)。①②はテストが再発を止める。分母・期間の指定は変えていない。残り: 本番のランキングページで単位と注意が変わったことの確認 (次のリリースと指標の定義の配信の後) と、公開記事の確認項目 1 つ目の主語 (次の改稿)
 - **変更 (2026-12-16)** 直しは次のリリースで本番に出る。出た後に /ranking/local-debt-current の単位と注意を確かめる
+- **観測 (2026-12-16)** 2026-12-16 (4803ded2e): 換算を外したことで、取り直しの workflow のテスト (data-refresh-scoped-workflow) が落ちていた。換算を持つ前提で annual-clear-days を使っていたため。この検査は workflow が変わった PR と週次でしか走らず、push 時の CI では見えなかった。換算を持つ件数の指標に替え、前提が崩れたら最初に落ちるようにした (152 件通過)
 
 ### [SURVEY-PAGES-01] 統計調査のページで、調査と関係のない指標が並び、最新年が誤って見える
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-09-25] [領域:データ] [期日:2026-12-26] [待ち:観測]
