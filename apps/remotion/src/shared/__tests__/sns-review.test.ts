@@ -75,10 +75,13 @@ test('順位は全国基準の同率同順位。6時点の最後は動画末尾�
     paths: [],
   };
   const frame = (t: number) =>
-    renderToStaticMarkup(createElement(History, { data, t })).replace(
-      /<[^>]+>/g,
-      ''
-    );
+    [
+      ...renderToStaticMarkup(createElement(History, { data, t })).matchAll(
+        />([^<]+)/g
+      ),
+    ]
+      .map(([, text]) => text)
+      .join('');
   expect(frame(0)).toContain('1975年度');
   expect(frame(0)).toContain('東京3位');
   expect(frame(0)).toContain('佐賀3位');
