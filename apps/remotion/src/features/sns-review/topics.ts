@@ -86,9 +86,9 @@ export function validateRace(
   const [a, b, c] = races[key].areas.map(([code]) => code);
   if (
     ordered.some(
-      (rows) =>
-        rows[0][1] === rows[1][1] ||
-        rows.slice(0, 2).some(([code]) => ![a, b, c].some((id) => id === code))
+      ([first, second]) =>
+        first[1] === second[1] ||
+        [first, second].some(([code]) => ![a, b, c].some((id) => id === code))
     )
   )
     throw Error('首位差と比較地域を再確認');
