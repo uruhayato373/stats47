@@ -1903,10 +1903,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:safety",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:waste-recycling",
           "kind": "municipality-theme"
         },
@@ -2250,10 +2246,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:safety",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:waste-recycling",
           "kind": "municipality-theme"
         },
@@ -2535,10 +2527,6 @@
         },
         {
           "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:single-parent-households",
           "kind": "municipality-theme"
         },
         {
@@ -4702,10 +4690,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:single-parent-households",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "ranking:nuclear-family-household-count",
           "kind": "ranking"
         }
@@ -4946,10 +4930,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:single-parent-households",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "ranking:nuclear-family-households-ratio",
           "kind": "ranking"
         },
@@ -4993,10 +4973,6 @@
         },
         {
           "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:single-parent-households",
           "kind": "municipality-theme"
         },
         {
@@ -8374,14 +8350,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:long-term-care",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "ranking:nursery-enrolled-children",
           "kind": "ranking"
         }
@@ -8419,14 +8387,6 @@
         },
         {
           "pageId": "municipality-theme:childcare-services",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:long-term-care",
           "kind": "municipality-theme"
         },
         {
@@ -8910,14 +8870,6 @@
         },
         {
           "pageId": "municipality-theme:childcare-services",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:long-term-care",
           "kind": "municipality-theme"
         },
         {
@@ -9429,14 +9381,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:long-term-care",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "ranking:nursery-waiting-children-rate",
           "kind": "ranking"
         }
@@ -9494,6 +9438,10 @@
         {
           "pageId": "municipality-ranking:nursery-within-500m-young-child-household-ratio",
           "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:childcare-services",
+          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:living-housing",

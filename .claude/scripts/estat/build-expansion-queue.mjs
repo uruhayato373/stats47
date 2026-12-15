@@ -35,6 +35,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
+import { keepTrackedCandidates } from "../../../packages/ops/src/estat/expansion-tracking.mjs";
 import { findLevelGaps, parseMetricSource, prefPairToCityMetric } from "../../../packages/ops/src/estat/ssds-level-coverage.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -117,7 +118,7 @@ function buildQueue() {
 
   const seenNorm = new Set();
   const entries = [];
-  for (const c of cands) {
+  for (const c of keepTrackedCandidates(cands, prev.queue, ex.pairToKey)) {
     const id = `${c.statsDataId}|${c.cdCat01}`;
     const title = clean(c.name);
     if (!title || title.length < 2) continue;
@@ -142,7 +143,7 @@ function buildQueue() {
     else if (generated) status = "generated";
     // measured は measure スクリプトが gsc を付けたら昇格 (prev を尊重)
     const p = prevById.get(id);
-    const gsc = p?.gsc ?? null;
+    const gsc = published && p?.key === genKey ? p.gsc : null;
     if (status === "published" && gsc && (gsc.impressions > 0 || gsc.clicks > 0)) status = "measured";
 
     entries.push({
@@ -160,7 +161,7 @@ function buildQueue() {
 
   // ★計測ゲート: measured の実測流入をカテゴリ別に集計 → pending 優先度に反映
   const catTraffic = {};
-  for (const e of entries) if (e.gsc) catTraffic[e.category] = (catTraffic[e.category] || 0) + (e.gsc.impressions || 0);
+  for (const e of entries) if (e.status === "measured" && e.gsc) catTraffic[e.category] = (catTraffic[e.category] || 0) + (e.gsc.impressions || 0);
 
   const prio = (e) => {
     let p = e.score;

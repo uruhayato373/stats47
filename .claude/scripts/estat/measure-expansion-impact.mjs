@@ -17,6 +17,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { prefectureRankingKey } from "../../../packages/ops/src/estat/expansion-tracking.mjs";
 import { datasetDir } from "../../../config/datasets.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -42,8 +43,8 @@ const rows = fs.readFileSync(path.join(SNAP_DIR, week, "pages.csv"), "utf8").spl
 const gscByKey = new Map();
 for (let i = 1; i < rows.length; i++) {
   const cols = rows[i].split(",");
-  if (cols.length < 5 || !cols[0].includes("/ranking/")) continue;
-  const key = cols[0].split("/ranking/")[1].replace(/\/$/, "");
+  const key = prefectureRankingKey(cols[0]);
+  if (cols.length < 5 || !key) continue;
   gscByKey.set(key, {
     impressions: Number(cols[2]) || 0, clicks: Number(cols[1]) || 0,
     ctr: Number(cols[3]) || 0, position: Number(cols[4]) || 0,
@@ -53,7 +54,7 @@ for (let i = 1; i < rows.length; i++) {
 const q = JSON.parse(fs.readFileSync(QUEUE_FILE, "utf8"));
 let measured = 0, withTraffic = 0;
 for (const e of q.queue) {
-  if (!e.key || (e.status !== "published" && e.status !== "measured" && e.status !== "generated")) continue;
+  if (!e.key || (e.status !== "published" && e.status !== "measured")) continue;
   const g = gscByKey.get(e.key);
   if (!g) continue;
   e.gsc = { ...g, week };

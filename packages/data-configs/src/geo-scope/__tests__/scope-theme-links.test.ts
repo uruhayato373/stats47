@@ -2,9 +2,12 @@ import { describe, expect, it } from 'vitest';
 
 import { THEME_CATALOGS } from '../../theme-catalog';
 import { JAPAN_CATALOGS } from '../japan-catalog';
-import { KNOWN_MUNICIPALITY_THEME_SLUGS } from '../municipality-catalog';
+import { KNOWN_MUNICIPALITY_RANKING_KEYS, KNOWN_MUNICIPALITY_THEME_SLUGS } from '../municipality-catalog';
 import {
   MUNICIPALITY_THEME_FOR_PREFECTURE_THEME,
+  MUNICIPALITY_THEME_PAGE_SLUGS,
+  municipalityMetricKeysForPrefectureTheme,
+  forMunicipalityTheme,
   PREFECTURE_THEME_FOR_MUNICIPALITY_THEME,
   scopeHrefsForJapanTheme,
   scopeHrefsForMunicipalityRanking,
@@ -53,5 +56,40 @@ describe('主語を切り替えたときの同じ主題への対応表', () => {
   it('市区町村ランキング: 同じ key の都道府県ランキングがあればそこへ、無ければテーマの対応先へ', () => {
     expect(scopeHrefsForMunicipalityRanking('rooms-per-dwelling', () => true).prefectures).toBe('/ranking/rooms-per-dwelling');
     expect(scopeHrefsForMunicipalityRanking('vacant-houses-city', () => false).prefectures).toBe('/themes/living-housing');
+  });
+});
+
+describe('全国・県内・市別に共通の市区町村テーマ', () => {
+  it('公開指標を落とさず、同じ集合のページを作らない', () => {
+    const lists = MUNICIPALITY_THEME_PAGE_SLUGS.map(municipalityMetricKeysForPrefectureTheme);
+    for (const keys of lists) {
+      expect(keys.length).toBeGreaterThan(0);
+      expect(new Set(keys).size).toBe(keys.length);
+    }
+    expect(new Set(lists.flat())).toEqual(KNOWN_MUNICIPALITY_RANKING_KEYS);
+    expect(new Set(lists.map(keys => [...keys].sort().join(','))).size).toBe(lists.length);
+  });
+
+  it.each([
+    ['childcare-services', 'nursery-facility-count', 'geriatric-health-facility-count'],
+    ['long-term-care', 'geriatric-health-facility-count', 'nursery-enrolled-children'],
+    ['disability-support', 'disability-support-facility-count', 'paid-nursing-home-count'],
+    ['safety', 'crime-rate-per-1k', 'waste-recycling-rate'],
+    ['waste-recycling', 'waste-per-capita-per-day', 'criminal-recognition-count'],
+    ['forestry-timber', 'forest-area', 'agricultural-output'],
+    ['single-parent-households', 'single-mother-households', 'households'],
+    ['regional-transport', 'commute-by-car', 'workers-in-own-municipality'],
+    ['labor-mobility', 'commuters-to-other-municipalities', 'commute-by-car'],
+  ])('%s の先頭・除外・逆引きが同じ主題', (slug, first, unrelated) => {
+    const keys = municipalityMetricKeysForPrefectureTheme(slug);
+    expect(keys[0]).toBe(first);
+    expect(keys).not.toContain(unrelated);
+    expect(scopeHrefsForMunicipalityRanking(first, () => false).prefectures).toBe('/themes/' + slug);
+  });
+
+  it('市区町村の人数を年収と表示しない', () => {
+    const theme = { themeKey: 'occupation-salary', title: '職業別年収', description: '年収' };
+    expect(forMunicipalityTheme(theme).title).toBe('職業別の就業者数');
+    expect(theme.title).toBe('職業別年収');
   });
 });

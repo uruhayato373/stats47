@@ -69,11 +69,9 @@ updated: 2026-12-15
 ### [MUNI-THEME-METRICS-01] 市区町村の保育・ごみなどのテーマで主題に合う指標だけを並べる
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-15] [期日:2026-12-19] [領域:サイト]
 
-- **引継ぎ** [M] `theme-designer` 保育とごみの2件で、先頭に採る指標と除外する指標を決め、現行配列との差を出す。
-
-- **証拠 (12-15)** `curl -sSL https://stats47.jp/municipalities/themes/childcare-services | grep -o '<title>[^<]*'` は「保育の需給」に介護老人保健施設数。waste-recycling は刑法犯認知件数・交通事故発生件数。ともに index, follow で本文も同じ順。geo-scope/scope-theme-links.ts が広い分類の全指標を返す。
-- **次** 24テーマの先頭と指標集合を照合。保育・障害・介護など同じ集合の主題ごとに採用指標と順番を決め、全国・県内・市別に共用する。再現しない場合は配信版の差を調べる。主題に合う値がない場合は別分野で埋めず、MUNI-THEME-INDEX-STAGING-01 の対象拡大を止める。
-- **完了条件** `npm test -w packages/data-configs -- --run scope-theme-links` で主題別の先頭指標を検査し、公開を承認された後、上記2本の題名・先頭の表・リンク先が主題と一致する。
+- **済み (12-15・ローカル)** 旧版では保育の先頭が介護施設、ごみの先頭が刑法犯。全国・県内・市別の掲載指標と見出しを municipalities.themes の pageSelections から共用。24テーマの同一集合は4組から0、掲載指標727件を維持。テーマ切替とコンテンツ索引も更新。
+- **次** [S] 公開後に保育・ごみ・障害・介護の題名と先頭の表、県内・市別のリンクを照合。保育所等数、ごみ排出量などと一致しなければ MUNI-THEME-INDEX-STAGING-01 を広げない。確認は `curl -fsSL https://stats47.jp/municipalities/themes/childcare-services | grep -o '<title>[^<]*'` と waste-recycling ほか。
+- **完了条件** `npm test -w packages/data-configs -- --run scope-theme-links` で主題別の先頭指標を検査し、公開を承認された後、上記4本の題名・先頭の表・リンク先が主題と一致する。
 
 ### [RANKING-SCOPE-FAQ-01] 県庁所在市と県の区別、同率、増減率の差を本文と構造化データでそろえる
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-15] [期日:2026-12-19] [領域:サイト]
@@ -159,24 +157,19 @@ updated: 2026-12-15
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [待ち:判断] [起票:2026-12-14] [領域:データ]
 
 - **担当工程** [M] `survey-curator` 水道統計の公式HTTPS原典と調査仕様を確認し、未確認の仕様を推測で埋めない。
-- **現状 (2026-12-14 実測)**: 調査 156 件のうち公開中のランキングを持つのは 149 件・2,585 指標。編集情報 (`surveys.editorial`) は 92 件、実施周期 (`surveyCycle`) は 1 件、関連記事は 1 件、公表暦 (`surveys.release-calendar`) は 11 件。`taxonomy.json` では公開中の調査のうちテーマ無し 33 件・ブログ無し 38 件。GSC W49 の調査ページは 144 URL・クリック 123・表示 6,733 (ブログ 250,954・ランキング 152,282)。
-- **段 1 は済み (2026-12-15)**: `npx tsx packages/ranking/src/scripts/build-survey-spec-report.ts [--json] [--out <path>]` が一覧を出す (判定は `lib/survey-spec.ts`。git の台帳だけを読み、何も書き換えない)。公開中の指標を持つ調査は 152 件。欠けの定義は同日に直した: 「関連記事が空 110」は取り下げ (`relatedArticleSlugs` は先頭に固定する記事だけを書く項目で、空でも記事は自動で並ぶ)、「実施周期なし 151」は「仕様なし」に替えた (`surveyCycle` は毎年でない調査だけが書く)、`household-survey` は `kakei-chousa` の別 ID として扱う。いまの欠け (2026-12-15 の 2 回目): 編集情報なし 48・仕様なし 122・公表暦なし 141・テーマなし 36・ブログなし 41・年度と暦年が混在 23・仕様の期間と年の型が食い違う 0。
+- **市区町村への配線 (12-15・ローカル)** 公開中の調査一覧から34ハブで725指標、県版のない放送受信契約数統計要覧は一覧から2指標へ直接誘導。全727指標の原典は共通 resolver で解決。公開後に学校基本調査・社会福祉施設等調査のリンク先と survey_ranking の送客を確認し、市と県を URL で分けて集計する。
+- **一覧** `npx tsx packages/ranking/src/scripts/build-survey-spec-report.ts --json` で調査別の仕様と欠けを出す。12-15 再集計で有効指標あり152調査、テーマなし36・ブログなし41・年区分混在23。household-survey は kakei-chousa に集約する。地方公営企業決算状況調査のURLは必要に応じて親 00200251 に tstat=000001125335 を追加する。
 - **段 2 は 29 調査まで済み (2026-12-15)**: `surveys.editorial` に `spec` (方法・頻度・年次の値の期間・基準日・対象・確かめたページと日付) を足し、表示回数の上位 30 のうち 29 調査に書いた。編集情報の無かった 12 調査には survey-curator が要約・問い・注意点を足した (entry は 104 件)。患者調査には実施周期 (3 年・2020 年) も書いた。年度末現在の値は、出典が年度で呼ぶ調査 (公共施設・都市公園・風力) は期間を年度にして基準日に年度末と書き、出典が日付と年で呼ぶ調査 (都市計画現況調査) は時点にした。
 - **段 2 の残り 1 調査 (水道統計)**: 仕様を書いた資料は日本水道協会の PDF (`http://www.jwwa.or.jp/info/pdf/suidou_statistics_search.pdf`・`suidou_statistics_r04.pdf`。全国の水道事業体に調査・毎年度末現在) だけで、同じ PDF は https で応答しない。台帳の出典は https に限るので書いていない。国土交通省の「水道の基本統計」のページには仕様の記載が無い。https の公式の出典が見つかれば書く。
 - **仕様の読みに幅が残る項目 (2026-12-15)**: ① 家計調査の年次の値は、統計局の概要の「年平均（品目別は年計）の結果をまとめた家計調査年報を翌年6月ごろに刊行」から暦年とした (「1〜12月」と書いた文言は読めていない) ② 健康保険組合事業年報は公式の統計名ではなく、正式名は「健康保険・船員保険事業状況報告」(e-Stat 00450483)。調査マスタの名前を直すかを決める ③ 風力発電は NEDO が「毎年度」公表と書くが、公開は 2018 年 3 月末時点で止まっているので頻度を不定期にした ④ 国民健康・栄養調査の都道府県別の結果は平成 24 年・平成 28 年・令和 6 年の拡大調査だけ (令和元年・令和 7 年は未確認) ⑤ 資源エネルギー庁の概要のページは機械の取得を止めており (AWS WAF)、トップページと e-Stat の説明だけを根拠にした。
-- **年の表記の候補 5 件は確認済み (2026-12-15・develop だけ。本番は未反映)**: ① 患者調査は誤り。元の表 (e-Stat 0004026105) の表題が「令和５年患者調査」なので、傷病別の受療率など 29 指標 (公開中 26) を暦年に直した ② 介護サービス施設・事業所調査は誤り。厚生労働省が「令和８（2026）年」と年で呼ぶので 2 指標を暦年に直した ③ 生産農業所得統計の土地生産性は誤り。分母の耕地面積を農林水産省が「令和8年耕地面積」と年で呼ぶので、同じ統計を使う耕地面積 3 指標と合わせて 4 指標を暦年に直した ④ 保育所等関連状況取りまとめは誤りではない。こども家庭庁の一覧が年度で並び、4月1日現在なので年と年度の数字も同じ ⑤ 都市計画現況調査は誤りではない。公開中の「2023年度」の東京都の値 175,130ha は令和6年3月31日現在の公式値と一致し、2021・2022年度も令和4・5年の値と一致した。呼び方は `data/estat/ssds-year-format/decisions.json` に根拠付きで足し、判定できない指標の一覧は 60 件から 53 件になった。一覧の判定は、3月31日・4月1日現在の調査を食い違いに数えないように直し、食い違いは 0 件・混在は 23 件。県別テーマの解説 (`data/areas/theme-commentary/`) と市区町村の耕地面積の解説の「年度」も合わせて直した。
-- **年の表記の反映 (リリースの後)**: main に入れたあと `sync-snapshots.yml` を ranking-values、ranking-items の順に動かす。`ranking_image_keys` は直した公開中の 32 指標 (`treatment-rate-*` 26・`cultivated-area`・`cultivated-land-area-per-household`・`cultivated-land-area-ratio`・`land-productivity-per-ha`・`home-helper-users-per-office`・`nursing-home-residents-per-1000-65plus`)。`/ranking/treatment-rate-asthma-inpatient` の題が「2023年」になることを確かめる。公開済みのブログ記事 (R2) に同じ指標を「年度」と書いた文があるかは未確認。
-- **調査マスタの URL (2026-12-15 に確認・誤りではない)**: 地方公営企業決算状況調査は e-Stat で独立した政府統計コードを持たず、00200251 (地方財政状況調査) の配下 (`tstat=000001125335`) にある。マスタの URL は `toukei=00200251` までなので、`tstat` を足すと調査の一覧へ直接届く (任意の直し)。
+- **年区分** 患者調査・介護サービス施設等の暦年表記を是正。3月31日・4月1日時点は機械的に食い違いに数えない。詳細は12月15日の履歴。
+- **未確認** 公開済みのブログ記事 (R2) に同じ指標を「年度」と書いた文が残るかを確認する。
 - **転送済みのキーが公開中のまま (2026-12-15 survey-curator の報告・未確認)**: 地域保健・健康増進事業報告に結ばれた `dental-checkup-persons-per-1000` と `dental-guidance-persons-per-1000` は `ranking-redirects.json` で転送済みだが、公開中の指標として調査に結ばれている。転送済みのキーを公開中の指標から外すかを確かめる。
-- **段 1 (モデルなし)**: 指標の定義 (単位・年の型・地域の粒度・年の範囲)・調査マスタ・公表暦・編集情報から、調査ごとの仕様の一覧と欠けの一覧をスクリプトで出す。台帳は足さない。
 - **段 2**: 欠けを埋める項目 (対象と分母・実施周期・公表月・標本か全数か) を `surveys.editorial` の Schema に足し、表示回数と指標数の多い順に 30 調査を埋める。出典の URL と確認日を付け、確かめられない項目は書かない。
 - **段 3 (コードだけで出せる展開)**: 調査ページに仕様の欄と関連記事 (`taxonomy.json` の blogSlugs から導出)、ランキングページに調査の注意点、ブログの指標定義シートに仕様を足す。公表暦を埋めた調査は `annual.md` の取り込みカードに使う。
-- **段 4 (書く展開)**: テーマの無い 33 調査をテーマ候補として theme-designer に渡す。順位 5〜15 位で CTR の低い調査ページの題と説明を直す。
+- **段 4 (書く展開)**: テーマの無い調査（12-15 時点で36）をテーマ候補として theme-designer に渡す。順位 5〜15 位で CTR の低い調査ページの題と説明を直す。
 - **完了条件**: 段 1 の一覧が出る。段 2 の 30 調査で `npm run check-datasets` が通る。段 3 が localhost で確認でき、調査ページ・ランキングの vitest が通る。効果の観測は improvement-triage 経由で `improvements.md` へ渡す。
 - **禁止**: 仕様を出典なしで書かない (`evidence-based-judgment.md` 状況 2)。調査ごとの薄い自動生成ページを増やさない。同じ調査に 2 つ目のハブを作らない。本番反映はオーナーの指示で行う。
-- **観測 (2026-12-15)** `validate-survey-portfolio.test.mjs` の「通常CI経路で編集情報の下限と追加資料の品質を検証する」が落ちる。原因は b7cbd2ccf までの編集情報の追加で、`data/surveys` の再生成漏れ (S2・S3) と、readerQuestions・summary・whatYouCanLearn の件数の超過・不足 (S8・5 調査)。再現: `node --test .claude/scripts/lib/__tests__/validate-survey-portfolio.test.mjs`
-- **観測 (2026-12-15)** 上の validate-survey-portfolio の失敗は解消した (5 調査の件数を直し、portfolio を作り直して 3 件とも通過)。残りの段は変わらない
-- **観測 (2026-12-15)** リリース #1380 を本番へ出した (デプロイ run 49519628726)。/ranking/treatment-rate-asthma-inpatient の題は「2023年」になったが、ページの本文・FAQ・県別の行に「2023年度」が残る。年名は app/stats の values.json が持ち、ranking-values は引き継ぐだけなので、上の「ranking-values、ranking-items の順に動かす」だけでは直らない (run 49522901287 で確認。41 指標とも変化なし)。直し方は data-refresh.yml を 41 指標 (年の 32 + 水害 9) の名指しで dry_run=false。書かない試し実行は run 49523539404 で失敗 0。デプロイ後の自動の取り直しは、年の表記だけの変更を設定の違いと見ないので飛ばす (configHash に yearFormat が入っていない)。
 - **観測 (2026-12-15)** 年の表記の反映を終えた。オーナーの承認を受けて data-refresh.yml を 41 指標で実行し (run 49531142760)、上書き前に控えた 104,284 行と比べて、値の変化・追加・削除は 0、年名は 41 指標とも「年」。OGP 画像 41 枚も作り直した (sync-snapshots run 49537812672)。ページの HTML は 24 時間ごとの作り直し (revalidate 86400) なので、2026-12-16 20 時以降に /ranking/treatment-rate-asthma-inpatient から「2023年度」が消えたことを確かめる。残りの課題は、年の表記だけを変えたときにデプロイ後の自動の取り直しが飛ばすこと (手で data-refresh.yml を名指しで起動する必要がある)。
 
 
@@ -267,7 +260,9 @@ updated: 2026-12-15
 - **証拠 (2026-12-08)**: 2026-10-22 のコミット 73219e0f8 が社会・人口統計体系の市区町村の表だけを出典に指標を作ったため、同じ項目が都道府県の表にあるのに都道府県ランキングが無い指標が 538 件ある (`node .claude/scripts/estat/check-ssds-level-coverage.mjs --list`)。うち 13 件は都道府県の同じ項目を別の指標がすでに使っており、統合の対象。5 項目を e-Stat から引いて 47 都道府県の値が返ることを確かめた。
 - **済み (2026-12-08)**: 両方の表の項目の対応表 `data/estat/ssds-level-links.json` (878 件) を週次の候補の列挙が作る。新しい取りこぼしは PR の検査とコミット前の検査 (`npm run estat:ssds-level:check`) が止める。拡充の順番待ちは該当の 525 件を先頭に並べ (`build-expansion-queue.mjs --next`、`cityMetricKey` が直す指標)、週次の監査が残りの件数と順番待ちの停滞を出す。
 - **済み (2026-12-08・試行 30 件)**: 市区町村のページの表示回数が多い 30 件の出典を都道府県の表にし、市区町村の出典は `citySource` で元の表・項目のまま明示した (市区町村の値は変わらない)。e-Stat の API で 30 件とも同じ県の重複 0・定義の最新年まで 47 県がそろうことを確かめ、公開中の市区町村の値の県ごとの合計と比べて同じ項目であることを確かめた (比の中央値 1.000。ずれは政令指定都市の市と区の二重計上・調べていない町村・秘匿で説明がつく)。基準は 508 件。`projected-population-2050-city` は都道府県の `projected-population-2050` (別の推計) と同じ内容なので外した。
-- **次 (試行の反映)**: main に入ると `deploy-workers.yml` の `ingest-changed-metrics` が 30 件を取り込み、都道府県の値 `app/stats/<key>/values.json` を新しく書く。市区町村の `cities.json` も取り込みの記録 (configHash) が変わるので書き直される (値は同じ表・項目)。公開 (ランキングの項目・KNOWN・sitemap の作り直しとデプロイ) はオーナーの承認後。手元の `npm run data:check` は、社会・人口統計体系の表が非公開 R2 の写しから読む経路のため、R2 の認証の無い Mac では全件 `R2 authentication unavailable` で止まる (2026-12-08 観測。再現: `npm run data:check -- --metric retail-annual-sales`)。
+- **済み (12-15)** 先行30件の本番は全件200・canonical一致・noindexなし。週次候補再生成で消えた30件を Git の旧キューと照合し published に復元。県と市の同名URLを計測時に分離。保存済み W49 の pages.csv では市30件・県0件が一致し、公開後の評価はまだできない。
+- **実測 (12-15)** 県候補3,908件中、県版を足す495件は最終年47県・単位・年区分などで467件通過。推計人口6件は同名定義、財政53件は純計等を確認。残る408件の変更案は市の出典・調査IDを維持。市の22表901項目中、公開指標と直接対応しない197項目は195項目に数値、5項目は同値のみ、2項目は写しなし。別表・別単位の重複を確認する。義務教育学校数 E3901 は人口当たりの既存題と重なり、総数が候補に残らない例。
+- **次** [M] 先行30件の公開4週後、県版の確定期間の実績を市版と分けて判定。未観測はゼロ扱いせず継続観測。市街化区域面積・大型小売店数・公営保育所等数など市版に検索流入があるものから、年別の欠測・集計定義・重複・誘導先を検査。公開後は実URL・正規URL・計測を再確認。再集計は `npm run estat:catalog:pull` → `npm run estat:ssds-observations -- --out /tmp/ssds.json` → `npm run estat:coverage -- --observations /tmp/ssds.json --out /tmp/coverage` と `npm run estat:ssds-cities -- --out /tmp/coverage/cities.csv`。proposals.json は確認用差分で自動投入しない。
 - **年**: 都道府県の表は多くの指標で今の `years` (市区町村の範囲) より古い年まで 47 県がそろう (例: 地方税 1975〜、小売業年間商品販売額は 2023 年まで)。今回は市区町村の値を変えないため `years` を据え置いた。週次の `sync:estat-years` が都道府県の台帳から足す。
 - **やり方**: 新しい指標を作らず、既存の指標の出典を都道府県の表の項目に替えて `entities` を `["prefecture", "city"]` にする (市区町村の値は `packages/data-configs/src/ingest/city-source.ts` が同じ項目名で引く)。取り込みは `data-ingester`、公開は `ranking-publisher`。直したら `check-ssds-level-coverage.mjs --shrink` で基準を縮める。
 - **未確認**: 市町村財政の一部 (歳出決算総額・自主財源額) で、都道府県の表の値が市区町村の単純な合計より 3〜7% 小さい理由 (市町村間の重複を除いた純計か)。e-Stat の定義ページで確かめ、ページの注記 (`note`) に書くかを決める。キー名の末尾が `-city` / `-municipal` の指標は、都道府県のランキングの URL にもその名前が残る。
@@ -2197,8 +2192,9 @@ updated: 2026-12-15
 ### [INDICATOR-CANDIDATES-01] 指標候補キュー (P1/P2 検証済み)
 タグ: [種類:制作] [実行:対話] [起票:2026-05-19] [領域:データ]
 
-- **担当工程** [S] `ranking-expander` 外来受療率の表0004026105で既存指標の重複と47県の対象範囲を再確認し、投入担当へ渡す。
-- **2026-11-30 の棚卸し**: 次の 1 段: high の 1 件を data-ingester へ
+- **担当工程** [S] `ranking-expander` 救急出動件数 K1210 は47県の値を確認済み。消防庁「救急・救助の現況」の出典登録と、人口千人当たりの既存指標との統合可否を確認。
+- **重複照合 (12-15)** 患者調査 0004026105 の総数・入院と外来は 0004026104 の男女・年齢総数と各47県一致。既存の inpatient-rate-per-100k と outpatient-rate-per-100k は医療・県別・ブログで利用済み。15～64歳人口割合、少年刑法犯検挙人員、ジニ係数、老人ホーム数（高齢人口当たり）、睡眠・食事・家事（男女別）も公開済み。新規作成の対象から除外。
+- **更新候補** 乳児死亡率は infant-mortality-rate-per-1000-births が既に2023年まで掲載。0003411730 の出生千対・地域・対象期間を照合し、同じ定義なら既存系列を更新。
 
 一次統計の実在、都道府県粒度、既存 metric との非重複を確認した候補だけを残す。
 需要未確認の大量候補、取得失敗、重複は削除済みで、再調査は Git 履歴から行う。
@@ -2206,17 +2202,9 @@ updated: 2026-12-15
 
 | priority | candidate_slug | category | suggested_theme | estat_stats_data_id | rationale | status |
 | --- | --- | --- | --- | --- | --- | --- |
-| high | outpatient-consultation-rate-total | socialsecurity | healthcare | 0004026105 | 患者調査2023 cat01=1,cat03=4。既存テーマに全傷病の外来受療率がない | pending |
-| high | inpatient-consultation-rate-total | socialsecurity | healthcare | 0004026105 | 患者調査2023 cat01=1,cat03=1。外来と対で医療アクセスを比較できる | pending |
 | high | ambulance-dispatch-count | safetyenvironment | healthcare | 0000010111 | SSDS K1210、47県。救急搬送の基礎指標 | pending |
-| high | infant-mortality-rate | socialsecurity | healthcare | 0003411730 | 人口動態統計2024、47県。既存healthcareの結果指標を補う | pending |
 | high | average-household-members | population | population-dynamics | 0003414255 | 国勢調査2020 cdTab=1390、47県。人口動態テーマの世帯構造を補う | pending |
-| high | working-age-population-ratio | population | population-dynamics | 0000010201 | SSDS #A03502、2024。年齢構造の基礎比率 | pending |
-| high | juvenile-offenders-count | safetyenvironment | safety | 0000010111 | SSDS K4204、2023、47県。千人比は別calculated metricで扱う | pending |
 | high | average-job-tenure | laborwage | labor-wages | 0003426933 | 賃金構造基本統計 cat04=01,cat03=01、47県 | pending |
-| high | equivalized-disposable-income-gini | economy | real-income | 0003440743 | 全国家計構造調査2019表7-6、cat01=1（OECD新基準準拠）、47県・小数値 | pending |
-| high | nursing-home-count | socialsecurity | aging-society | 0000010210 | SSDS #J022011、2023、既存4指標と非重複 | pending |
-| high | life-time-use-series | laborwage | living-housing | 0000010113 | SSDS生活時間。sleep/housework/mealsのcdCat01確定後に個別keyへ分割する | pending |
 | medium | household-head-average-age | economy | consumer-prices | 0003348239 | 家計調査2024、県庁所在市52件。都道府県値と誤認しない表示設計が必要 | pending |
 | medium | fishery-species-catch-salmon | agriculture | fishery-marine | 0003425253 | さけ・ます類、2019、cat01=100-150。鮮度を明示する | pending |
 | medium | fishery-species-harvest-nori | agriculture | fishery-marine | 0003425258 | のり類養殖収獲量、2019。既存魚種テーマの欠測 | pending |

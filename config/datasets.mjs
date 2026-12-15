@@ -1061,6 +1061,7 @@ export const DATASETS = [
     refs: [
       { field: "themes.*.metricKeys[]", to: "registry:metrics" },
       { field: "themes.*.defaultMetricKey", to: "registry:metrics" },
+      { field: "pageSelections.*.metricKeys[]", to: "registry:metrics" },
       { field: "appendedMetrics.*.[]", to: "registry:metrics" },
     ],
   }),

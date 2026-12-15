@@ -849,10 +849,6 @@
           "kind": "municipality-theme"
         },
         {
-          "pageId": "municipality-theme:single-parent-households",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "ranking:elderly-couple-only-household-ratio",
           "kind": "ranking"
         },
@@ -923,6 +919,10 @@
         },
         {
           "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "municipality-theme:long-term-care",
           "kind": "municipality-theme"
         },
         {
@@ -1912,14 +1912,6 @@
         {
           "pageId": "municipality-ranking:elderly-welfare-facility-count",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:childcare-services",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:long-term-care",
@@ -7962,10 +7954,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:regional-transport",
           "kind": "municipality-theme"
         },
@@ -8004,10 +7992,6 @@
         {
           "pageId": "municipality-ranking:employee-head-households-commute-30-60min",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:regional-transport",
@@ -8050,10 +8034,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:regional-transport",
           "kind": "municipality-theme"
         },
@@ -8094,10 +8074,6 @@
           "kind": "municipality-ranking"
         },
         {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
           "pageId": "municipality-theme:regional-transport",
           "kind": "municipality-theme"
         },
@@ -8136,10 +8112,6 @@
         {
           "pageId": "municipality-ranking:employee-head-households-commute-under-30min",
           "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
         },
         {
           "pageId": "municipality-theme:regional-transport",

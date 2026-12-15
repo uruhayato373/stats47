@@ -4,6 +4,7 @@ import { getMetricConfig } from '@stats47/data-configs';
 import { hrefFor } from "@stats47/data-configs/content/href";
 import {
   isMunicipalityThemePageSlug,
+  forMunicipalityTheme,
   municipalityMetricKeysForPrefectureTheme,
   scopeHrefsForPrefectureTheme,
 } from '@stats47/data-configs/geo-scope';
@@ -21,7 +22,7 @@ import {
   buildThemeTitle,
   ALL_THEMES,
   isAreaTheme,
-  THEME_SWITCHER_THEMES,
+  MUNICIPALITY_SWITCHER_THEMES,
 } from '@/features/theme-dashboard/server';
 
 import { THEME_END } from '@/lib/google-adsense';
@@ -43,7 +44,8 @@ export const dynamic = 'force-dynamic';
  */
 function resolveTheme(themeSlug: string) {
   if (!isMunicipalityThemePageSlug(themeSlug)) return null;
-  return ALL_THEMES.find((t) => t.themeKey === themeSlug) ?? null;
+  const theme = ALL_THEMES.find((t) => t.themeKey === themeSlug);
+  return theme ? forMunicipalityTheme(theme) : null;
 }
 
 export async function generateMetadata({
@@ -95,7 +97,7 @@ export default async function MunicipalityThemePage({
       {/* パンくずの各段と右端のアイコンから地域・テーマを Sheet で選ぶ (テーマのページと同じ部品・2026-10-31) */}
       <ThemeRegionNav
         themeKey={theme.themeKey}
-        themes={THEME_SWITCHER_THEMES}
+        themes={MUNICIPALITY_SWITCHER_THEMES}
         hasAreaPages={isAreaTheme(theme.themeKey)}
         hasMunicipalityPages={isAreaTheme(theme.themeKey)}
         scopeHrefs={scopeHrefsForPrefectureTheme(theme.themeKey)}

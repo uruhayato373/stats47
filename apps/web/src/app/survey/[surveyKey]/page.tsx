@@ -26,7 +26,7 @@ import {
   readRankingValuesFromR2,
   readSurveyByIdFromR2,
 } from '@stats47/ranking/server';
-import { resolveThemeSurveyTaxonomy } from '@stats47/ranking/survey';
+import { municipalityRankingsForSurvey, resolveThemeSurveyTaxonomy } from '@stats47/ranking/survey';
 import { isOk } from '@stats47/types';
 import {
   ArrowRight,
@@ -158,6 +158,7 @@ export default async function SurveyPage({ params }: PageProps) {
     notFound();
   }
 
+  const municipalityRankings = municipalityRankingsForSurvey(surveyKey);
   const categoryCounts = new Map<string, number>();
   for (const item of rankingItems) {
     if (!item.categoryKey) continue;
@@ -351,6 +352,11 @@ export default async function SurveyPage({ params }: PageProps) {
                 {` ・ ランキング ${rankingItems.length.toLocaleString('ja-JP')} 件`}
                 {latestYear && ` ・ 最新 ${latestYear} 年`}
                 {` ・ ${areaLabel}`}
+                {municipalityRankings.length > 0 && (
+                  <a href="#municipality-rankings" className="ml-2 text-primary hover:underline">
+                    市区町村別の{municipalityRankings.length}件を見る
+                  </a>
+                )}
               </span>
               {survey.description && (
                 <span className="mt-1 block">{survey.description}</span>
@@ -533,6 +539,23 @@ export default async function SurveyPage({ params }: PageProps) {
           </nav>
         </RailCard>
       </PanelGrid>
+
+      {municipalityRankings.length > 0 && (
+        <PanelGrid as="section" id="municipality-rankings" className="scroll-mt-24">
+          <SectionHeader title="市区町村別ランキング" hideRule />
+          <SurveyOutboundLinkArea surface="survey_ranking">
+            <RailCard title={`市区町村で比べられる指標（${municipalityRankings.length}件）`} collapsible bodyClassName="p-0">
+              <nav aria-label="市区町村別ランキングの一覧" className="grid gap-x-5 px-4 pb-3 sm:grid-cols-2">
+                {municipalityRankings.map(({ rankingKey, title }) => (
+                  <RailNavRow key={rankingKey} href={hrefFor('municipality-ranking', { rankingKey })} chevron={false}>
+                    {title}
+                  </RailNavRow>
+                ))}
+              </nav>
+            </RailCard>
+          </SurveyOutboundLinkArea>
+        </PanelGrid>
+      )}
 
       {relatedCategories.length > 0 && (
         <section id="related-categories" className="mb-4 scroll-mt-24">

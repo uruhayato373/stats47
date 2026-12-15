@@ -332,5 +332,240 @@
     "welfare-facilities": [
       "nursery-waiting-children-rate"
     ]
+  },
+  "pageSelections": {
+    "aging-society": {
+      "title": "高齢化と高齢者世帯",
+      "description": "65歳以上の人口割合や、高齢夫婦のみの世帯と高齢の単身世帯の数を比べます。"
+    },
+    "agriculture-production": {
+      "title": "農業と農地",
+      "description": "農業産出額や耕地面積、農家の数から地域の農業の規模を比べます。",
+      "metricKeys": [
+        "agricultural-output",
+        "cultivated-area",
+        "abandoned-cultivated-land-area",
+        "workers-agriculture-forestry-fishery",
+        "grassland-area-non-forest",
+        "commercial-farm-households",
+        "subsistence-farm-households"
+      ]
+    },
+    "business-demography": {
+      "title": "産業別の事業所数",
+      "description": "事業所の数を調査別・産業別に比べます。"
+    },
+    "childcare-services": {
+      "title": "保育所と待機児童",
+      "description": "保育所の施設数や在所児数、待機児童率を市区町村ごとに比較できます。",
+      "metricKeys": [
+        "nursery-facility-count",
+        "nursery-enrolled-children",
+        "nursery-waiting-children-rate",
+        "public-nursery-facility-count",
+        "public-nursery-enrolled-children",
+        "integrated-ece-center-enrolled-children",
+        "nursery-type-ece-center-enrolled-children",
+        "child-welfare-facility-count",
+        "nursery-within-500m-young-child-household-ratio"
+      ]
+    },
+    "disability-support": {
+      "title": "障害者支援施設",
+      "description": "障害者支援施設の数や、施設の種類別の定員と在所者数を比べます。",
+      "metricKeys": [
+        "disability-support-facility-count",
+        "physical-disability-participation-facility-count",
+        "intellectual-disability-support-facility-capacity",
+        "intellectual-disability-support-facility-residents",
+        "physical-disability-rehabilitation-facility-capacity",
+        "physical-disability-rehabilitation-facility-residents"
+      ]
+    },
+    "forestry-timber": {
+      "title": "森林と林野の面積",
+      "description": "森林面積と林野面積を市区町村ごとに比較できます。",
+      "metricKeys": [
+        "forest-area",
+        "woodland-area"
+      ]
+    },
+    "healthcare": {
+      "title": "医療と福祉施設",
+      "description": "病院や診療所の数、医療従事者数、国民健康保険と福祉施設の状況を比べます。",
+      "metricKeys": [
+        "general-hospital-count",
+        "general-hospital-per-100k",
+        "general-hospital-count-per-100km2",
+        "general-clinic-count",
+        "general-clinic-count-per-100k",
+        "general-clinic-count-per-100km2",
+        "dental-clinic-count",
+        "psychiatric-hospital-count",
+        "physicians-in-medical-facilities",
+        "dentists-in-medical-facilities",
+        "pharmacist-count",
+        "national-health-insurance-benefits",
+        "hospital-count-city",
+        "hospitals-with-long-term-care-beds",
+        "clinics-with-beds",
+        "hospital-bed-count-city",
+        "clinic-bed-count",
+        "physicians-medical-facilities",
+        "dentists-medical-facilities",
+        "pharmacists-pharmacies-medical-facilities",
+        "nhi-insured-persons",
+        "protective-facility-count",
+        "other-social-welfare-facility-count",
+        "medical-facility-within-500m-household-ratio"
+      ]
+    },
+    "labor-mobility": {
+      "title": "通勤・通学先と人口の流出入",
+      "description": "市区町村を越える通勤・通学と、居住地・就業地の関係を比べます。",
+      "metricKeys": [
+        "commuters-to-other-municipalities",
+        "commuters-from-other-municipalities",
+        "population-not-working-or-studying",
+        "population-working-studying-in-own-municipality",
+        "outflow-population-within-prefecture",
+        "inflow-population-within-prefecture",
+        "inflow-population-from-other-prefectures",
+        "workers-in-own-municipality",
+        "workers-in-own-municipality-male",
+        "workers-in-own-municipality-female",
+        "workers-in-other-municipality-same-prefecture",
+        "workers-in-other-municipality-same-prefecture-male",
+        "workers-in-other-municipality-same-prefecture-female",
+        "workers-in-other-prefecture",
+        "workers-in-other-prefecture-male",
+        "workers-in-other-prefecture-female",
+        "commuters-to-other-municipalities-male",
+        "commuters-to-other-municipalities-female",
+        "workers-by-place-of-work",
+        "workers-living-in-other-prefecture",
+        "commuters-within-own-municipality",
+        "commuters-to-other-municipality-same-prefecture",
+        "commuters-to-other-prefecture"
+      ]
+    },
+    "labor-wages": {
+      "title": "就業と失業",
+      "description": "就業者の割合や完全失業率、産業別・雇用形態別の人数を比べます。"
+    },
+    "land-property-market": {
+      "title": "土地と可住地の面積",
+      "description": "総面積に対して人が住める土地がどれだけあるか、可住地面積とその割合から比べます。"
+    },
+    "local-economy": {
+      "title": "地域の産業と売上高",
+      "description": "産業別の売上高や付加価値額、従業者数、事業所数を比べます。"
+    },
+    "long-term-care": {
+      "title": "介護と高齢者福祉施設",
+      "description": "介護老人保健施設や特別養護老人ホームの施設数と定員を比べます。",
+      "metricKeys": [
+        "geriatric-health-facility-count",
+        "geriatric-health-facility-capacity",
+        "care-home-yogo-residents",
+        "special-nursing-home-count",
+        "special-nursing-home-capacity",
+        "low-cost-care-home-residents",
+        "senior-welfare-center-count",
+        "paid-nursing-home-residents",
+        "elderly-welfare-facility-count",
+        "care-home-yogo-count",
+        "care-home-yogo-capacity",
+        "paid-nursing-home-count",
+        "paid-nursing-home-capacity",
+        "low-cost-care-home-count",
+        "low-cost-care-home-capacity",
+        "nursing-welfare-facility-count-per-100k-65plus",
+        "elderly-day-service-within-500m-household-ratio"
+      ]
+    },
+    "occupation-salary": {
+      "title": "職業別の就業者数",
+      "description": "専門職や事務職、販売職など、職業別に働く人の数を比べます。"
+    },
+    "regional-transport": {
+      "title": "通勤・通学の交通手段と所要時間",
+      "description": "自家用車や鉄道で通う人の数、通勤時間別の世帯数、車両の保有状況を比べます。",
+      "metricKeys": [
+        "commute-by-car",
+        "commute-by-train",
+        "commute-by-bus",
+        "commuters-total",
+        "commute-by-motorcycle",
+        "commute-by-bicycle",
+        "commute-on-foot",
+        "kei-car-count",
+        "motorcycle-count",
+        "moped-count",
+        "commuters-by-company-school-bus",
+        "commuters-using-two-modes",
+        "commuters-using-three-plus-modes",
+        "commuters-by-taxi",
+        "commuters-by-other-means",
+        "employee-head-households",
+        "employee-head-households-commute-under-30min",
+        "employee-head-households-commute-30-60min",
+        "employee-head-households-commute-60-90min",
+        "employee-head-households-commute-90min-plus",
+        "moped-count-50cc-or-less",
+        "moped-count-50-90cc",
+        "moped-count-over-90cc",
+        "minicar-count",
+        "specified-small-moped-count",
+        "light-and-small-special-vehicle-count",
+        "two-wheeled-light-vehicle-count",
+        "three-wheeled-light-vehicle-count"
+      ]
+    },
+    "safety": {
+      "title": "犯罪と交通事故",
+      "description": "刑法犯の認知件数と交通事故の発生件数を、実数と人口当たりの両方で比べます。",
+      "metricKeys": [
+        "crime-rate-per-1k",
+        "traffic-accident-per-100k",
+        "criminal-recognition-count",
+        "traffic-accident-count"
+      ]
+    },
+    "single-parent-households": {
+      "title": "母子世帯と父子世帯",
+      "description": "母子世帯と父子世帯の数を、子どもの人数別にも比較できます。",
+      "metricKeys": [
+        "single-mother-households",
+        "single-father-households",
+        "single-mother-households-1-child",
+        "single-mother-households-2-children",
+        "single-mother-households-3plus-children",
+        "single-father-households-1-child",
+        "single-father-households-2-children",
+        "single-father-households-3plus-children"
+      ]
+    },
+    "waste-recycling": {
+      "title": "ごみとリサイクル・生活排水",
+      "description": "1人1日当たりのごみ排出量、リサイクル率、ごみやし尿の処理状況を比べます。",
+      "metricKeys": [
+        "waste-per-capita-per-day",
+        "waste-recycling-rate",
+        "garbage-total-output",
+        "garbage-final-disposal",
+        "garbage-collection-population",
+        "waste-generated-planned-collection",
+        "waste-generated-direct-delivery",
+        "waste-generated-group-collection",
+        "waste-treated-total",
+        "waste-direct-recycling",
+        "waste-recycled-after-processing",
+        "sanitation-total-population",
+        "non-flush-toilet-population-city",
+        "septic-tank-flush-rate",
+        "night-soil-treatment-volume"
+      ]
+    }
   }
 }

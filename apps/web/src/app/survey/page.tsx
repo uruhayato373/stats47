@@ -9,6 +9,7 @@ import {
   readRankingItemsBySurveyFromR2,
   readSurveysFromR2,
 } from "@stats47/ranking/server";
+import { municipalityRankingsForSurvey, municipalitySurveysWithoutHub } from "@stats47/ranking/survey";
 import { isOk } from "@stats47/types";
 
 import Link from "@/components/atoms/SiteLink";
@@ -16,7 +17,7 @@ import { PageShell, PageHeader, PanelGrid, Breadcrumbs } from "@/components/layo
 import { SectionHeader } from "@/components/section";
 
 import { AdRow, composeAdRows, InFeedAdSlot } from "@/features/ads";
-import { SurveyMinistryNav } from "@/features/survey";
+import { SurveyMinistryNav, SurveyOutboundLinkArea } from "@/features/survey";
 import { groupSurveysByMinistry } from "@/features/survey/group-surveys-by-ministry";
 
 import { CONTENT_FOOTER, SURVEY_INDEX_INFEED } from "@/lib/google-adsense";
@@ -35,7 +36,7 @@ export const dynamic = "force-dynamic";
 export function generateMetadata(): Metadata {
   const title = "調査別ランキング一覧";
   const description =
-    "政府統計調査ごとの都道府県別ランキング一覧。国勢調査、家計調査、人口動態統計など、各調査のデータを活用したランキングを閲覧できます。";
+    "調査ごとに都道府県別・市区町村別のランキングを探せます。国勢調査、家計調査、人口動態統計など、各調査のデータを活用したランキングを閲覧できます。";
 
   return {
     title,
@@ -73,6 +74,7 @@ export default async function SurveyIndexPage() {
     countMap.set(hub, (countMap.get(hub) ?? 0) + count);
   }
 
+  const directSurveys = municipalitySurveysWithoutHub(new Set(countMap.keys()));
   const visibleSurveys = surveys.filter((s) => canonicalSurveyHubKey(s.id) === s.id).filter((s) => {
     const count = countMap.get(s.id) ?? 0;
     return count > 0;
@@ -133,6 +135,7 @@ export default async function SurveyIndexPage() {
               {group.surveys.map((survey, groupIndex) => {
                 const index = start + groupIndex;
                 const count = countMap.get(survey.id) ?? 0;
+                const cityCount = municipalityRankingsForSurvey(survey.id).length;
                 const prominence = SURVEY_PROMINENCE[survey.id];
                 const Icon = getIcon(CATEGORY_ICON_NAME.get(prominence?.categoryKey ?? "") ?? "");
                 const representatives = prominence?.representatives ?? [];
@@ -160,6 +163,14 @@ export default async function SurveyIndexPage() {
                         <p className="mt-1 flex min-w-0 items-center gap-1.5 text-xs text-muted-foreground">
                           <Icon aria-hidden="true" className="size-3.5 shrink-0" />
                           <span className="truncate">{survey.organization} ・ {count}件</span>
+                          {cityCount > 0 && (
+                            <Link
+                              href={hrefFor("survey", { surveyKey: survey.id }) + "#municipality-rankings"}
+                              className="shrink-0 text-primary hover:underline"
+                            >
+                              市区町村別{cityCount}件
+                            </Link>
+                          )}
                         </p>
                       </div>
                       {representatives.length > 0 && (
@@ -196,6 +207,28 @@ export default async function SurveyIndexPage() {
           </PanelGrid>
         );
       })}
+
+      {directSurveys.length > 0 && (
+        <PanelGrid as="section">
+          <SectionHeader title="市区町村別の指標のみ掲載している調査" />
+          <SurveyOutboundLinkArea surface="survey_ranking">
+            {directSurveys.map(({ id, name, rankings }) => (
+              <div key={id}>
+                <h3 className="text-sm font-semibold">{name}</h3>
+                <ul className="mt-2 grid gap-2 text-sm sm:grid-cols-2">
+                  {rankings.map(({ rankingKey, title }) => (
+                    <li key={rankingKey}>
+                      <Link href={hrefFor("municipality-ranking", { rankingKey })} className="text-primary hover:underline">
+                        {title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </SurveyOutboundLinkArea>
+        </PanelGrid>
+      )}
 
       {/* コンテンツ末尾の全幅フッター広告 */}
       {indexRow.length > 0 && <AdRow cells={indexRow} position="survey-index-row" trackingCategory="survey-index" wide />}

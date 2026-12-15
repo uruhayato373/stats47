@@ -25,6 +25,7 @@ import {
   KNOWN_MUNICIPALITY_RANKING_KEYS,
   MUNICIPALITY_THEME_PAGE_SLUGS,
   buildMunicipalityRankingSubtitles,
+  forMunicipalityTheme,
   municipalityMetricKeysForPrefectureTheme,
 } from '@stats47/data-configs/geo-scope';
 import { listThemeCatalogs } from '@stats47/data-configs/theme-catalog';
@@ -196,7 +197,7 @@ async function run() {
       id: `municipality-theme:${slug}`,
       kind: 'municipality-theme',
       key: slug,
-      title: `市区町村別の${prefectureTheme.title}`,
+      title: `市区町村別の${forMunicipalityTheme(prefectureTheme).title}`,
       href: `/municipalities/themes/${slug}`,
       rankingKeys: municipalityMetricKeysForPrefectureTheme(slug),
       published: true,

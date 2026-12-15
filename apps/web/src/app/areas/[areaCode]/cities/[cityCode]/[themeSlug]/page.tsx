@@ -5,6 +5,7 @@ import { hrefFor } from '@stats47/data-configs/content/href';
 import {
   MUNICIPALITY_THEME_CATALOGS,
   isMunicipalityPrefectureRankingKey,
+  forMunicipalityTheme,
   municipalityMetricKeysForPrefectureTheme,
   scopeHrefsForPrefectureTheme,
 } from '@stats47/data-configs/geo-scope';
@@ -18,7 +19,7 @@ import { PageHeader, PageShell, PanelGrid } from '@/components/layout';
 import { getCityRouteContext } from '@/features/area-profile';
 import { getSpecialWardCodes, readMunicipalityRanking } from '@/features/municipalities/server';
 import { ThemeRegionNav } from '@/features/theme-dashboard';
-import { ALL_THEMES, isAreaTheme, prefectureCityOptions, THEME_SWITCHER_THEMES } from '@/features/theme-dashboard/server';
+import { ALL_THEMES, isAreaTheme, prefectureCityOptions, MUNICIPALITY_SWITCHER_THEMES } from '@/features/theme-dashboard/server';
 
 import { UrlPolicy } from '@/lib/url-policy';
 
@@ -57,7 +58,7 @@ function resolvePage(areaCode: string, cityCode: string, themeSlug: string) {
   if (!context || !theme || !isAreaTheme(themeSlug) || !municipalityTheme || municipalityTheme.status !== 'active') {
     return null;
   }
-  return { context, theme, municipalityTheme };
+  return { context, theme: forMunicipalityTheme(theme), municipalityTheme };
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
@@ -116,7 +117,7 @@ export default async function CityThemePage({ params }: PageProps) {
       <PanelGrid>
         <ThemeRegionNav
           themeKey={theme.themeKey}
-          themes={THEME_SWITCHER_THEMES}
+          themes={MUNICIPALITY_SWITCHER_THEMES}
           areaContext={{ areaCode }}
           hasAreaPages
           hasMunicipalityPages
