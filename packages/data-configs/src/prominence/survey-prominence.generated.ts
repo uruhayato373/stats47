@@ -280,15 +280,15 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "socialsecurity",
     "representatives": [
       {
-        "rankingKey": "nursery-waiting-children-count",
-        "title": "保育所等利用待機児童数",
-        "readerLabel": "保育所等利用待機児童数"
-      },
-      {
         "rankingKey": "childcare-applicants",
         "title": "保育所等利用申込者数",
         "readerLabel": "保育所等利用申込者数",
         "subtitle": "4月1日時点・利用中の児童を含む"
+      },
+      {
+        "rankingKey": "nursery-waiting-children-count",
+        "title": "保育所等利用待機児童数",
+        "readerLabel": "保育所等利用待機児童数"
       }
     ]
   },
@@ -944,10 +944,10 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "被保険者1人当たり"
       },
       {
-        "rankingKey": "japan-health-insurance-society-visit-rate-dependents-per-1000",
-        "title": "全国保険協会管掌健康保険受診率",
-        "readerLabel": "全国保険協会管掌健康保険受診率",
-        "subtitle": "被扶養者千人当たり"
+        "rankingKey": "japan-health-insurance-society-medical-expense-dependents-per-person",
+        "title": "全国保険協会管掌健康保険医療費",
+        "readerLabel": "全国保険協会管掌健康保険医療費",
+        "subtitle": "被扶養者1人当たり"
       },
       {
         "rankingKey": "japan-health-insurance-society-visit-rate-insured-per-1000",
@@ -1396,14 +1396,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "administrativefinancial",
     "representatives": [
       {
-        "rankingKey": "prefectural-manager-female-share",
-        "title": "都道府県の管理職に占める女性の割合",
-        "readerLabel": "都道府県の管理職に占める女性の割合"
-      },
-      {
         "rankingKey": "prefectural-assembly-female-share",
         "title": "都道府県議会議員に占める女性の割合",
         "readerLabel": "都道府県議会議員に占める女性の割合"
+      },
+      {
+        "rankingKey": "prefectural-manager-female-share",
+        "title": "都道府県の管理職に占める女性の割合",
+        "readerLabel": "都道府県の管理職に占める女性の割合"
       }
     ]
   },
@@ -1437,15 +1437,15 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "地方公営企業・法適用水道（上水道・簡易水道・用水供給）"
       },
       {
-        "rankingKey": "public-water-pipe-length",
-        "title": "水道管路の総延長",
-        "readerLabel": "水道管路の総延長",
-        "subtitle": "地方公営企業・法適用水道（上水道・簡易水道・用水供給）"
-      },
-      {
         "rankingKey": "public-water-pipe-renewal-rate",
         "title": "水道管路の更新率",
         "readerLabel": "水道管路の更新率",
+        "subtitle": "地方公営企業・法適用水道（上水道・簡易水道・用水供給）"
+      },
+      {
+        "rankingKey": "public-water-pipe-length",
+        "title": "水道管路の総延長",
+        "readerLabel": "水道管路の総延長",
         "subtitle": "地方公営企業・法適用水道（上水道・簡易水道・用水供給）"
       }
     ]
@@ -1603,15 +1603,15 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "educationsports",
     "representatives": [
       {
-        "rankingKey": "elementary5-fitness-score-female",
-        "title": "小学5年女子の体力合計点",
-        "readerLabel": "小学5年女子の体力合計点",
-        "subtitle": "公立・指定都市込み・有効標本の平均"
-      },
-      {
         "rankingKey": "elementary5-fitness-score-male",
         "title": "小学5年男子の体力合計点",
         "readerLabel": "小学5年男子の体力合計点",
+        "subtitle": "公立・指定都市込み・有効標本の平均"
+      },
+      {
+        "rankingKey": "elementary5-fitness-score-female",
+        "title": "小学5年女子の体力合計点",
+        "readerLabel": "小学5年女子の体力合計点",
         "subtitle": "公立・指定都市込み・有効標本の平均"
       },
       {
@@ -1672,9 +1672,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "socialsecurity",
     "representatives": [
       {
-        "rankingKey": "salt-intake-female-age-adjusted",
-        "title": "女性の食塩摂取量（年齢調整値）",
-        "readerLabel": "女性の食塩摂取量（年齢調整値）"
+        "rankingKey": "salt-intake-male-age-adjusted",
+        "title": "男性の食塩摂取量（年齢調整値）",
+        "readerLabel": "男性の食塩摂取量（年齢調整値）"
       },
       {
         "rankingKey": "vegetable-intake-female-age-adjusted",
@@ -1682,9 +1682,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "女性の野菜摂取量（年齢調整値）"
       },
       {
-        "rankingKey": "daily-steps-female-20to64-age-adjusted",
-        "title": "女性の歩数（20〜64歳・年齢調整値）",
-        "readerLabel": "女性の歩数（20〜64歳・年齢調整値）"
+        "rankingKey": "daily-steps-male-20to64-age-adjusted",
+        "title": "男性の歩数（20〜64歳・年齢調整値）",
+        "readerLabel": "男性の歩数（20〜64歳・年齢調整値）"
       }
     ]
   },
@@ -2064,19 +2064,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "energy",
     "representatives": [
       {
-        "rankingKey": "regional-household-final-energy-consumption",
-        "title": "家庭部門の最終エネルギー消費量",
-        "readerLabel": "家庭部門の最終エネルギー消費量"
+        "rankingKey": "final-energy-consumption",
+        "title": "最終エネルギー消費量",
+        "readerLabel": "最終エネルギー消費量"
+      },
+      {
+        "rankingKey": "final-energy-consumption-per-capita",
+        "title": "1人当たり最終エネルギー消費量",
+        "readerLabel": "1人当たり最終エネルギー消費量"
       },
       {
         "rankingKey": "regional-industry-final-energy-consumption",
         "title": "産業部門の最終エネルギー消費量",
         "readerLabel": "産業部門の最終エネルギー消費量"
-      },
-      {
-        "rankingKey": "final-energy-consumption",
-        "title": "最終エネルギー消費量",
-        "readerLabel": "最終エネルギー消費量"
       }
     ]
   },
@@ -2174,21 +2174,21 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "socialsecurity",
     "representatives": [
       {
-        "rankingKey": "maternal-health-guidance-per-100-births",
-        "title": "妊産婦保健指導数",
-        "readerLabel": "妊産婦保健指導数",
-        "subtitle": "出産数100当たり"
-      },
-      {
         "rankingKey": "dental-checkup-persons",
         "title": "歯科健診受診延人員",
         "readerLabel": "歯科健診受診延人員",
         "subtitle": "総数"
       },
       {
-        "rankingKey": "vaccination-recipients-disease",
-        "title": "ＨＰＶワクチン定期予防接種者数（都道府県別）",
-        "readerLabel": "ＨＰＶワクチン定期予防接種者数"
+        "rankingKey": "dental-guidance-persons",
+        "title": "歯科保健指導延人員",
+        "readerLabel": "歯科保健指導延人員",
+        "subtitle": "総数（別統計）"
+      },
+      {
+        "rankingKey": "health-checkup-recipients",
+        "title": "生活習慣病健康診断受診延人員（都道府県別）",
+        "readerLabel": "生活習慣病健康診断受診延人員"
       }
     ]
   },
@@ -2831,16 +2831,16 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "energy",
     "representatives": [
       {
-        "rankingKey": "wind-power-turbine-count",
-        "title": "風力発電導入量（設置基数）",
-        "readerLabel": "風力発電導入量（設置基数）",
-        "subtitle": "風車台数"
-      },
-      {
         "rankingKey": "wind-power-capacity",
         "title": "風力発電導入量（設備容量）",
         "readerLabel": "風力発電導入量（設備容量）",
         "subtitle": "発電容量"
+      },
+      {
+        "rankingKey": "wind-power-turbine-count",
+        "title": "風力発電導入量（設置基数）",
+        "readerLabel": "風力発電導入量（設置基数）",
+        "subtitle": "風車台数"
       }
     ]
   },

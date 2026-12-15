@@ -1,4 +1,11 @@
 import { createHash } from 'node:crypto';
+import {
+  isCityAreaCode,
+  isNationalAreaCode,
+  isPrefectureAreaCode,
+  PREFECTURE_COUNT,
+  to2DigitPrefCode,
+} from '@stats47/area/area-code';
 
 export type Row = {
   areaCode: string;
@@ -22,13 +29,13 @@ export function observations(
     throw Error(key + ' 地域または指標が不一致');
   const values: Record<string, number | null> = {};
   for (const row of data.rows) {
-    if (row.yearCode !== String(year) || row.areaCode === '00000') continue;
+    if (row.yearCode !== String(year) || isNationalAreaCode(row.areaCode)) continue;
     if (
-      !/^\d{5}$/.test(row.areaCode) ||
-      (!city && (!row.areaCode.endsWith('000') || Number(row.areaCode) > 47000))
+      !isPrefectureAreaCode(row.areaCode) &&
+      !(city && isCityAreaCode(row.areaCode))
     )
       throw Error(key + ' 地域コードが不正');
-    const code = city ? row.areaCode : row.areaCode.slice(0, 2);
+    const code = city ? row.areaCode : to2DigitPrefCode(row.areaCode);
     if (
       code in values ||
       row.unit !== unit ||
@@ -39,9 +46,8 @@ export function observations(
   }
   if (
     !city &&
-    !Array.from({ length: 47 }, (_, i) => String(i + 1).padStart(2, '0')).every(
-      (code) => values[code] != null
-    )
+    Object.values(values).filter((value) => value !== null).length !==
+      PREFECTURE_COUNT
   )
     throw Error(key + ' 47地域の値が必要');
   if (!Object.keys(values).length) throw Error(key + ' 対象年なし');

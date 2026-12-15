@@ -9,6 +9,7 @@ import {
   renderStill,
   selectComposition,
 } from '@remotion/renderer';
+import { PREFECTURE_COUNT } from '@stats47/area/area-code';
 import { statsR2Key } from '@stats47/r2-storage/keys';
 import { SITE } from '@stats47/types';
 import { assertMinimalChartCopy } from '@stats47/ops/media/image-copy.mjs';
@@ -107,7 +108,7 @@ async function prepare(trial: (typeof trials)[number]): Promise<StoryData> {
   } else {
     story.values = [rows['41']!];
     if (
-      seen.size !== 47 ||
+      seen.size !== PREFECTURE_COUNT ||
       Object.values(rows).some((v) => v! > story.values[0])
     )
       throw Error('佐賀県の順位を確認');
