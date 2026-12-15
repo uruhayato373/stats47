@@ -36,6 +36,17 @@ export function extractReview(entries, input, themeKeys, priorReview = null) {
   };
 }
 
+/** モデルは証拠を絶対パスで返すことがある。検査はリポジトリからの相対パスで読むので、リポジトリの中のものだけ相対へ直す */
+export function relativizeEvidenceRefs(report, root) {
+  const prefix = `${root}/`;
+  const fix = (rows) =>
+    rows?.map((row) => ({
+      ...row,
+      evidenceRefs: row.evidenceRefs?.map((ref) => (ref.startsWith(prefix) ? ref.slice(prefix.length) : ref)),
+    }));
+  return { ...report, findings: fix(report.findings), sourceReviews: fix(report.sourceReviews) };
+}
+
 export function validateReplay(report, input, runId) {
   assert.match(runId, /^[0-9]+$/);
   assert.ok(input.runUrl?.endsWith(`/runs/${runId}`), 'Replay must match the current observation run');
@@ -67,7 +78,7 @@ export function main() {
   // The following check-theme-review step enforces schema, evidence, changed paths and immutable observations.
   fs.writeFileSync(
     path.join(root, previousPath),
-    JSON.stringify(report, null, 2) + '\n'
+    JSON.stringify(relativizeEvidenceRefs(report, root), null, 2) + '\n'
   );
 }
 
