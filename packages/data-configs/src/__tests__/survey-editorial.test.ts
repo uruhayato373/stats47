@@ -15,9 +15,9 @@ const FILE = resolve(
 );
 
 describe('調査ハブの本文の台帳 (surveys.editorial)', () => {
-  it('92 調査の記録を、調査 id 一意で読む', () => {
-    expect(editorial.entries).toHaveLength(92);
-    expect(new Set(editorial.entries.map((e) => e.surveyId)).size).toBe(92);
+  it('104 調査の記録を、調査 id 一意で読む', () => {
+    expect(editorial.entries).toHaveLength(104);
+    expect(new Set(editorial.entries.map((e) => e.surveyId)).size).toBe(104);
     for (const { surveyId } of editorial.entries)
       expect(getSurveyEditorialContent(surveyId), surveyId).not.toBeNull();
   });
