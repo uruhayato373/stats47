@@ -11,9 +11,8 @@ user-invocable: false
 
 レビューの対象別の選択は `.claude/skills/management/review-router/SKILL.md` の表に従う。担当は選んだ手順の primary_agent と co_agents で確認する。
 
-「バックログの次」「優先順位」は `npm run backlog:waits -- board --weekly`、長期分は `npm run backlog:waits -- board --aged --ready --limit 5`。指定IDがあれば原票の待ち・禁止事項を先に確認する。判断・確認は担当工程で、実行者はタグで決める。
-「前回のレビューを引き継ぐ」「指摘の続き」は `npm run backlog:waits -- handoff` で対話用の原票を探す。
-状況確認なら一覧と残りを報告する。対応依頼なら `.claude/rules/todo-standards.md` §5 に従い、指定IDか待ちのない先頭1件の原票を読み、初回担当の範囲で進める。
+対象指定のない「次」「優先順位」「進めて」は `npm run backlog:next` で全体から選ぶ。一覧は `-- --limit 5`。指定ID・対象範囲がある場合はその依頼を優先する。状況確認なら報告にとどめ、実行依頼は `.claude/rules/todo-standards.md` §5 に従い原票を確認して進める。
+週次計画の候補抽出は `npm run backlog:waits -- board --weekly`、レビュー由来の原票の確認は `npm run backlog:waits -- handoff`。どちらも日々の着手順には使わない。
 無人処理用の `picked` に対話カードを混ぜない。
 
 ### コンテンツ制作系 → article-writer / x-strategist / instagram-strategist / note-manager

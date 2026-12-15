@@ -485,7 +485,7 @@ function reviewHandoffs(cards, { agents, ledgerItems, quarantined, all = false }
     if (card.wip) blocked.push('進行中');
     if (card.executor !== '対話') blocked.push(card.executor ?? '実行未設定');
     if (card.tier === 'hold' || card.tier === 'low') blocked.push('判断・再開条件を確認');
-    if (state === 'completed' || state === 'needs-owner') blocked.push(`台帳照合 ${state}`);
+    if (['completed', 'needs-owner', 'merged', 'dropped'].includes(state)) blocked.push(`台帳照合 ${state}`);
     if (state === 'quarantined' || quarantined.has(card.id)) blocked.push('隔離中');
     const { id, tier, line, due } = card;
     rows.push({ id, tier, line, due, size, agent, step, blocked });

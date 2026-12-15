@@ -184,6 +184,7 @@
     "test:workflow-commit-back": "node --test .claude/scripts/lib/__tests__/workflow-commit-back.test.cjs .claude/scripts/lib/__tests__/sync-snapshots-run-contract.test.mjs .claude/scripts/lib/__tests__/pr-skip-ci-head-guard.test.cjs",
     "test:scoped-workflow-contracts": "node --test .claude/scripts/lib/__tests__/ranking-scoped-workflow.test.mjs .claude/scripts/lib/__tests__/data-refresh-scoped-workflow.test.mjs .claude/scripts/lib/__tests__/r2-overlay-server.test.mjs",
     "backlog": "node .claude/scripts/backlog-loop/backlog-file.mjs",
+    "backlog:next": "node .claude/scripts/backlog-loop/backlog-waits.mjs next",
     "backlog:waits": "node .claude/scripts/backlog-loop/backlog-waits.mjs",
     "test:backlog-loop": "node --test .claude/scripts/backlog-loop/__tests__/*.test.cjs .claude/scripts/backlog-loop/__tests__/*.test.mjs packages/ops/src/management/__tests__/backlog-lib.test.cjs packages/ops/src/management/__tests__/backlog-intake.test.cjs packages/ops/src/management/__tests__/backlog-kpi.test.cjs packages/ops/src/management/__tests__/backlog-notify.test.mjs",
     "test:audit-scripts": "node --test .claude/scripts/lib/__tests__/client-graph-audit-wiring.test.mjs packages/ops/src/audit/__tests__/*.test.mjs",
