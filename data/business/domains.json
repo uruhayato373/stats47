@@ -24,6 +24,7 @@
       "role": "決める",
       "manages": "週間・月間・年間の計画と、その前提になるレビューの記録・未着手の作業",
       "nav": [
+        { "label": "いまの状況", "href": "/plan/status", "kind": "results" },
         { "label": "今週の計画", "href": "/plan/week", "kind": "actions" },
         { "label": "週次レビュー記録", "href": "/plan/reviews/weekly", "kind": "results" },
         { "label": "今月の計画", "href": "/plan/month", "kind": "actions" },

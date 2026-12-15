@@ -30,6 +30,7 @@ const PAGES = [
   { path: "/ops/quality", heading: "品質" },
   { path: "/ops/workflows", heading: "CI ワークフロー" },
   { path: "/ops/agents", heading: "エージェントとモデル" },
+  { path: "/plan/status", heading: "いまの状況" },
   { path: "/plan/backlog", heading: "TODO" },
 ] as const;
 
