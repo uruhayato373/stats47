@@ -114,7 +114,7 @@
         "years": [
           2020
         ],
-        "retrievedAt": "2026-11-14T10:08:30.412Z",
+        "retrievedAt": "2026-12-15T22:48:55.913Z",
         "tableTitle": "Ｉ　健康・医療 / Ａ　人口・世帯",
         "rows": 5223,
         "areas": 1741,
@@ -132,7 +132,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "5ec878491af6f6f63201f43b891e1a7a05e36e351463180c0ef6c9dcced6f5f4"
+        "inputSha256": "e58f20a7d5a98271cf782434fecaae11766943eead879677bd2bea2dca38bef7"
       }
     ],
     "results": 1799,
@@ -149,12 +149,12 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "579f846cc11bf23bbf0d056c75182954eba96cac1443bd27a5b61fe6d60ed9cf",
-        "bytes": 275051
+        "sha256": "6ce4d90f414ac016df5d765d1357f18f9bb3edb538b617ac9064e81715d87e0d",
+        "bytes": 275052
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "f8959175d8e63e783d2b0820cee13468dff3177c2587cbe80960ee9838617159",
+        "sha256": "a8f363746dae0bae854192053866cfdcc0e37788405d2cac3757c83e4a4e6878",
         "bytes": 2051
       },
       {
@@ -164,8 +164,8 @@
       },
       {
         "file": "analysis-plan.json",
-        "sha256": "d6bd87b8cf635693bfbe4696b65234f209a92f511fd28bab27d4211e8b119a55",
-        "bytes": 9848
+        "sha256": "96d6bc6c942db2a700bb5c36a7fd3cf9a554e9d2ed548e0deccc0220cb5e7c9c",
+        "bytes": 9836
       },
       {
         "file": "figure-specs.json",
@@ -184,13 +184,13 @@
       },
       {
         "file": "images/national-clinics-per-population.png",
-        "sha256": "15141bdad911c852ad7fff8e493913f142b4ba8b965137ff956c98a2d5b573e2",
-        "bytes": 201389
+        "sha256": "7a3c686c424a0d6d78177b66a4c90c3b95f575d615103803ff75c7a5035d7695",
+        "bytes": 194077
       },
       {
         "file": "images/clinics-per-population.png",
-        "sha256": "2b5a19835ded390eb63eac09fe6900066b1c02c48f250db3fc19758ae105bced",
-        "bytes": 170456
+        "sha256": "4ab524a028fdafe4beef8c7059fae16b691036ef2204108b08d1742dc6505e27",
+        "bytes": 162837
       },
       {
         "file": "images/municipal-clinic-count.png",
@@ -204,12 +204,12 @@
       },
       {
         "file": "images/analysis-file-preview.png",
-        "sha256": "3ed795e0ae9d56c89511966643cd6698902f843c24512fea370d6aa3d6fc83a1",
-        "bytes": 121652
+        "sha256": "2eadf4279ca797f81e28323bdb88bb9ed97ed3ac9a3adba02764bee13bbb9fb8",
+        "bytes": 131002
       },
       {
         "file": "inputs/municipal-health.json",
-        "sha256": "5ec878491af6f6f63201f43b891e1a7a05e36e351463180c0ef6c9dcced6f5f4",
+        "sha256": "e58f20a7d5a98271cf782434fecaae11766943eead879677bd2bea2dca38bef7",
         "bytes": 35613332
       },
       {
@@ -219,8 +219,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "eae590629ce175a168b0d6ea95790221b19411cfebe9cf81d4ef3af397f73df3",
-        "bytes": 1928025
+        "sha256": "78679607b70a99d9022f46768e01fefa20d1b2b0bf06efcbde3696a6ab6c53cb",
+        "bytes": 1925027
       }
     ]
   },

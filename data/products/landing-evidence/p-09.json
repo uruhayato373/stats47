@@ -69,7 +69,7 @@
     "productId": "P-09",
     "version": "analysis-20261113",
     "planSha256": "5a1aa531464a934802ee00f07af8782683bac0eef3c31857004f505b045341ae",
-    "resolvedPlanSha256": "02f71d3df8dfc6e17524af5a0f8ab3823d9d6729f1e76b15c5208bd6cbefd737",
+    "resolvedPlanSha256": "275bd25b1f112154cb8b06590229657eb4283a48d084a7871ec975dc6642fd3d",
     "sources": [
       {
         "id": "prefecture-manufacturing",
@@ -86,7 +86,7 @@
           2022,
           2023
         ],
-        "retrievedAt": "2026-11-14T10:09:29.018Z",
+        "retrievedAt": "2026-12-15T22:49:46.030Z",
         "tableTitle": "Ｃ　経済基盤",
         "rows": 94,
         "areas": 47,
@@ -115,7 +115,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "4c305afff4a7dc7a62c0d1fdfe7e5e818876d11d3c35782955c1c2829f27ea97"
+        "inputSha256": "514a6296ddbb46a2cedaa303e2a473fba1bf8334e7b562f75ad360834d140f8a"
       }
     ],
     "results": 51,
@@ -132,13 +132,13 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "20d5ee1cde76c157fe8c1dab38f6e9c650a46b4fc1d58de8df858e4753c33eca",
-        "bytes": 13070
+        "sha256": "4e0efd10d962b5f985ac9e0044439ef7b2f863424f7ccfad231ae47d125617b7",
+        "bytes": 13071
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "d94f5ffbce175d8b7d1e6d5ef6bbc1cf11b9cc974239e580533566c33bcc8250",
-        "bytes": 759
+        "sha256": "ef03b1a66d5ca12c90fe736862737a573f636ec9352d9d3ef901e501f2b0fdec",
+        "bytes": 848
       },
       {
         "file": "LICENSE-ja.txt",
@@ -147,8 +147,8 @@
       },
       {
         "file": "analysis-plan.json",
-        "sha256": "ba6416e25c41329e274f0ddd61b96107515442b602786b8c62160059fe69e05b",
-        "bytes": 5181
+        "sha256": "1b4d9cd49f16a0f4a9aa589412f834388f0a1da0897b57a0bf69fdc69c637b22",
+        "bytes": 5270
       },
       {
         "file": "figure-specs.json",
@@ -177,13 +177,13 @@
       },
       {
         "file": "images/analysis-file-preview.png",
-        "sha256": "3567f8c5dfd77b745ec620f059ed445f5594915b381331545320b700667f5058",
-        "bytes": 119189
+        "sha256": "95b285810e7b1559ba199166b059cb2080bb6fade5ef65dae17dd04051c5ad8a",
+        "bytes": 129020
       },
       {
         "file": "inputs/prefecture-manufacturing.json",
-        "sha256": "4c305afff4a7dc7a62c0d1fdfe7e5e818876d11d3c35782955c1c2829f27ea97",
-        "bytes": 893994
+        "sha256": "514a6296ddbb46a2cedaa303e2a473fba1bf8334e7b562f75ad360834d140f8a",
+        "bytes": 894083
       },
       {
         "file": "preview-product.json",
@@ -192,8 +192,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "a478aa0ee746e7f969fe5a10c58647a79945bcb81b982112898bf1559d47a2d1",
-        "bytes": 368634
+        "sha256": "7634e9f3e9b404fe0407f839b2c4bbf66eff01013a7bd483583a5c0a5d6d4323",
+        "bytes": 377895
       }
     ]
   },

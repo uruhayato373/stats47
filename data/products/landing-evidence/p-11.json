@@ -73,19 +73,19 @@
       {
         "productId": "P-01",
         "version": "analysis-20261112",
-        "manifestSha256": "76b305c0af3a13b2ecc74b50cf28c9c90dd8e54a243e23244ef21485bc956fcc"
+        "manifestSha256": "a6d159587e4ee7a150d51b8ec7fab9fda50667ee07f840d1404535f1d2d129fb"
       }
     ],
     "files": [
       {
         "file": "images/p-01-national-municipality-change.png",
-        "sha256": "1e91efbcdefdb71cbd3e7972d80bfadf85e6c89e094afd56f7cee3063f86d613",
-        "bytes": 222994
+        "sha256": "a9d33dd133dd84b30763b63a687af6524093087b74de78e4c51fe643e2c7828f",
+        "bytes": 223430
       },
       {
         "file": "images/p-01-elderly-single-household-map.png",
-        "sha256": "0da066693533e5f35e5ce1b870bccf19e779383cc0aa65ed8a0abb8d43993a8a",
-        "bytes": 223802
+        "sha256": "6d64eb0157191539b89591c2bb53ff90233e2e47502cc70b5b535116c5e7fa4d",
+        "bytes": 223907
       },
       {
         "file": "images/p-01-elderly-household-trend.png",
@@ -94,7 +94,7 @@
       },
       {
         "file": "sources/P-01/SOURCES.csv",
-        "sha256": "4f45826111d209389a4e886cca9dc59fdfc9886a84ccb8a7cdd26e9b6b030681",
+        "sha256": "022cdc71024ccfe87ecc93ce5f255db3c1511e0f8ed717c17b58622bd2cd7d4b",
         "bytes": 9604
       },
       {
@@ -104,8 +104,8 @@
       },
       {
         "file": "sources/P-01/analysis-plan.json",
-        "sha256": "901b50acd8cae2fcdb030115acfe88e52717aaf6dfc46eb94b9995b646b90e5f",
-        "bytes": 27275
+        "sha256": "631723fb953de8654ef91b822014bd712c25e284f90b7437dddcaba514ebd69d",
+        "bytes": 27232
       },
       {
         "file": "sources/P-01/README.md",
@@ -119,7 +119,7 @@
       },
       {
         "file": "dependencies.json",
-        "sha256": "b0fe5b90385481edc08d25911be9e51980a2a27f6bc7c8788fd03d0becf55f63",
+        "sha256": "e0a88a3efc16701ce37b2436012e6c95db795c9e947d0a17f5dbff89b644b049",
         "bytes": 162
       },
       {
@@ -134,8 +134,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "295e7005a5535d4c6dca8058149816cc6d9f5da6b5caeb565535f9be0255b01e",
-        "bytes": 495651
+        "sha256": "9ef1ebdbb6868684616390f618ac17050ac65add7a758cc2bddc2cbd772ce1cb",
+        "bytes": 496458
       },
       {
         "file": "preview-product.json",
