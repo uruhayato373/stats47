@@ -49,25 +49,6 @@ updated: 2026-12-15
 - **禁止**: 解説が揃う前に予定の段階を released にしない。判定前の段階に次の段階を重ねない (効果が分けられなくなる)。
 - **完了条件**: 順番待ちが 0 になり全段階が released になるか、`stop` の判定でオーナーが打ち切りを決めた。
 
-### [AI-CONTENT-MISSING-01] 解説の無い都道府県ランキング 454 件に解説を付ける
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [検証:node .claude/scripts/ai-content/build-ai-content-queue.mjs] [起票:2026-12-03] [領域:データ]
-
-- **担当工程** [M] `ranking-content-author` 送り箱の先頭35件を既公開分と照合し欠落数と公開可否を返す。
-- **2026-12-13 オーナー決定 (推奨案で一括承認)**: 一括生成した解説の送り箱を 35 件ずつ commit・push して公開する。落ちた key は理由を見て作り直す。
-
-- **証拠 (2026-12-03)**: 是正キュー (`data/ai-content/remediation/LATEST.md`) の `missing` は 11-17 の 445 件から 12-01 の 454 件へと、2 週間減っていない。原因は、日次の Gemini 生成が 1 日 3 件 (通過 0〜3 件) と少ないこと、候補が「全国平均」の監査で落ち続けていたこと、`--next` が表示回数の順で年が古いだけのページを先に並べていたこと。
-- **済み (d8b9ed440)**: 生成の直後に「全国平均」を呼び名へ置き換える処理を足し、`--next` で `missing` を先に並べるようにした。
-- **済み (2026-12-03)**: 手動の 10 件の run (46972772454) は 7 件が通って公開、落ちた 3 件は Gemini の HTTP 503 で、`quota_failures` 0・費用 $0。日次の既定を 3 件から 10 件に上げた。定型文の生成経路はオーナー判断で削除した。
-- **2026-12-03 (86b7ec639)**: 毎朝の生成を Mac の日次タスクの段 `ai-content` (`scripts/scheduled/ai-content-daily.sh`) へ移し、Claude のスケジュール済みタスク `stats47-daily` (毎朝 09:05) が起こす形にした。この Mac の launchd の日次タスクは外した。CI の定期実行の削除が効くのは main への反映後で、それまでは CI も 1 日 3 件で動く。
-- **2026-12-07**: Claude の一括生成 (`run-claude-batch.sh`、35 件ずつ) で作り直し待ちの全件を作り始めた。オーナー判断で毎朝の段 `ai-content` を日次タスクから外し、以後はデータ更新とランキング公開のときだけ作る。
-- **オーナーの作業**: `/Users/mini/stats47/.env.local` に `GEMINI_API_KEY` (無料枠の Google AI Studio の鍵) を置く。12-03 の試運転は鍵が無く生成 0 件で止まった。MacBook 側でも `bash scripts/scheduled/daily-task.sh uninstall` を 1 回実行する。
-- **次**: 一括生成の終了後に、送り箱 `data/ai-content-staging/` を 35 件ずつの commit で順に push して公開する (push はオーナーの承認後)。落ちた key は理由を見て作り直す。
-- **完了条件**: `build-ai-content-queue.mjs` の `missing` が 0 件。
-- **観測 (2026-12-07)**: 是正キューの 2,624 件のうち 118 件はページ台帳で未公開の指標で、是正待ち 1,166 件にも未公開の指標が 4 件ある。未公開の指標をキューに入れるのが意図どおりかを確かめ、意図でなければ対象から外す。
-- **観測 (2026-12-13)**: `build-ai-content-queue.mjs` の missing は 30 件 (起票時 454 件)。
-- **観測 (2026-12-16)** 2026-12-16: 34 件を生成して公開した (publish-ai-content.yml run 49659500917 success。公開 R2 の flood-damage-total・waste-per-capita-per-day・restaurant-count で更新時刻を確認)。是正キューは done 2,650 / 2,667 件、残り 17 件 (missing 14・stale-year 3)。fixed-asset-tax-municipal と labor-force-population-city は審査が insights:MAJOR を 3 回出して不通過。17 件を作り直し中。
-- **観測 (2026-12-16)** 2026-12-16: 残り 17 件のうち 16 件が生成と審査を通り (監査の blocker 0)、公開へ出した。落ちたのは flood-damage-road (審査 regionalAnalysis:MAJOR を 3 回)。前回落ちた fixed-asset-tax-municipal と labor-force-population-city は通った。
-
 ### [MUNI-THEME-METRICS-01] 市区町村の保育・ごみなどのテーマで主題に合う指標だけを並べる
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-15] [期日:2026-12-19] [領域:サイト] [待ち:承認]
 
@@ -714,23 +695,6 @@ updated: 2026-12-15
 - **完了条件**: 最初の範囲が検索に出て、4 週の登録数と表示が記録されている。
 - **2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: 30 万人以上の 85 市 (約 2,300 ページ) から / 本番反映
 
-### [PAGE-QUALITY-ERRORS-01] ページ品質の週次監査の error 164 件を種類ごとに減らす
-タグ: [UI・UX] [種類:不具合] [実行:対話] [起票:2026-11-08] [領域:サイト]
-
-- **担当工程** [M] `ui-reviewer` 最新監査を型別に集計し最多の残存エラー1件を再現。
-- **2026-11-30 の棚卸し**: 次の 1 段: 件数最大の 503 (94 件) の原因の特定
-
-- **観測 (2026-11-06 の監査・Issue #1014)**: 対象 9,400 URL で error 164・warning 4,303 (HTML/RSC 肥大化・DOM 過剰・リンク重複・広告重複・構造化データ・画像切れ)。前の受け皿カード `PAGE-QUALITY-ERROR-BACKLOG-01` は既に無い。
-- **次**: 管理画面 `/site/page-audit` で error を種類別に数え、件数の多い 1 種類から原因を直す。
-- **進捗 (2026-11-25・5014b5b91)**: 2026-11-20 の全件で error 248 (http_status 96 うち 503 が 94・broken_images 90・duplicate_link_ratio 54・console_errors 6・page_errors 2)。`/geo/datasets/*` 50 件のリンク重複 (モバイルの開閉と右レールが同じ一覧を二重に描画) を直した。デプロイ後の監査で減ったかを確かめる。残り: 503 の 94 件 (`/areas/*/household-food-spending` と `/ranking/*`。再取得は 200 だが 7〜14 秒かかる)、画像切れ 90 件、`/themes`・`/japan`・`/category/energy`・`/category/ict` のリンク重複率 0.3 超 (原因未調査)。`geo-analysis-standards.md` の「狭い画面は本文上部の開閉式一覧」の記述が今回の変更と食い違うので直す。
-- **完了条件**: error が 0 になり、Issue #1014 が自動で閉じる。
-- **内訳 (2026-11-30・R2 `state/page-quality/latest.json` の 11-28 の監査)**: error 129 (11-20 の 248 から減少)。broken_images 90 (すべて blog-article)・html_bytes 14・503 は 11 (94 から減少。県の household-food-spending 10 と themes/education-culture)・console_errors 4・duplicate_link_ratio 4・page_errors 2・dom_nodes 2・-1 1・rsc_bytes 1。**画像切れ 90 件の原因**: 図ごとに暗い表示用の `-dark.svg` を併せて出し (`ResponsiveArticleImage.tsx`・`resolveDarkChartSource`)、暗い版の無い図は読み込みに失敗してから明るい版へ戻す設計。R2 に暗い版の無い図で 404 が出る (例: sme-business-sentiment-regional-gap の 3 枚、rice-spending-quantity-gap-2025 の 1 枚。明るい版は 200)。**次 (判断)**: (a) 暗い版の無い図を作り直して R2 へ出す、(b) 暗い版の有無を記事の図の台帳から引き、無い図では暗い用の img を出さない。(b) なら R2 を触らずに 404 を 0 にできる
-- **2026-11-30 の是正 (オーナー判断 (a)・run 46345326627)**: 画像切れの 90 記事のうち 85 記事の図を `regenerate-blog-svgs.yml` で描き直して R2 へ出した (候補 1,354・上げた 1,154・Workers のキャッシュを purge)。本番で 85 記事の SVG を全件 GET すると、残る 404 は 13 記事の 24 枚 (depopulation-area-medical-facilities household-spending-before-after-inflation international-cooperation-volunteer-map population-migration-tokyo-concentration precipitation-snow-regional-gap prefecture-salary-gap-career prefecture-salary-remote-gap public-phone-count-gap purchasing-power-adjusted retail-establishments-by-prefecture temperature-extremes-map vacant-house-crisis)。どれも data JSON が旧い形 (`上位5・下位5` の手書きの data。例: prefecture-salary-gap-career/software-engineer-rankings.json) で、型の生成器が暗い版・mobile 版を作らない。**外した 5 記事**: Kindle の図の校訂 (`figure-corrections.json`) と重なる 4 記事 (industrial-water-manufacturing-nexus・fiscal-health-50years-trend・per-capita-income-gap・inbound-by-nationality-regional-preference) は BLOG-FIGURE-REDRAW-REGRESSION-01 で校訂を外すのと同時に描き直す。manufacturing-aichi-dominance は散布図 `fetched-employees-scatter.json` に source.json が無く描き直しが失敗する。**次**: 13 記事の data JSON を統一 schema (`blog-data-schema.md`) へ移して描き直すか、暗い版の無い図では暗い用の img を出さない (案 b) を併用するかを決める
-- **統合 (2026-11-30・SITEWIDE-DUPLICATE-LINK-RATIO-01)**: duplicate_link_ratio の error 4 件は 11-30 に直した (66882b5fc・本番反映待ち)。設計どおりの重複 (共通ナビ・狭幅の代替 UI・図ごとの出典) を指標から分けるかは未判断。県のナビ (PrefectureNavigator) の地図と一覧の二重リンクが warning を押し上げる
-- **(SITEWIDE-DUPLICATE-LINK-RATIO-01) 2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: 指標は変えず error 4 件だけ直す / なし
-- **観測 (2026-12-05・W48 週次レビュー)**: `data/page-quality/metrics/ui-review-latest.json` が 2026-11-20 のまま更新されず、読んだ切り出しは 8/208。ページ UI の週次確認は W48 で判定不能。
-- **観測 (2026-12-16)** 2026-12-16: 12-12 の監査の error は 857 件。うち 830 件 (html_bytes 682・dom_nodes 146・rsc_bytes 2) は前週比 30% 超の判定で、12-12 のリリースでテーマの構成を作り直し、ランキングの表を 47 行とも HTML に出した (オーナー決定) 段差。前週が新しい値になる次回は出ない見込みで、12-19 の監査で確かめる。画像切れ 13 件はすべて暗い版の図で、代替表示があるものを warning に数える変更 (fc0076e64・12-13) が効く。/geo の実行時・コンソールのエラー 3 件は、同じ計測器で測ると外部の広告の通信の切断 (odr.mookie1.com) だった。監査が本番の広告と GA4 を読み込んでいたので、共通の遮断 (ad-traffic-block) を計測と撮影の両方に入れ、エラーの文面も指摘に残すようにした (入れた後は 3 回とも 0 件)。残り: /areas/<県>/household-food-spending の 503 が 11 件。原因と見ている R2 の同時取得は THEME-R2-FETCH-FANOUT-01 で減らし、本番反映待ち。12-19 の監査で 503 が残れば Workers のログの終了理由を調べる
-
 ### [BLOG-PHOTO-ROLLOUT-01] ブログの写真風の絵の残りとテーマの画像を片付ける
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:npm run test:image-pipeline] [起票:2026-11-07] [領域:サイト]
 
@@ -909,33 +873,6 @@ updated: 2026-12-15
 - **やること**: ① 回答から数値と要因の主張を 1 行ずつ抜き出す ② 数値は家計調査 (e-Stat の品目別・県庁所在市別の表、年と 2 人以上世帯を明記) で確かめ、要因の主張は自治体・業界団体・学術論文 (著者と掲載誌が分かるもの) が出典に付くものだけ残す。出典の取れない主張は捨てる ③ 残った事実で、対応するブログ記事に「なぜその地域で多いか」の段を足す (図の年と数値の年をそろえる) ④ 同じ内容を note の記事 1 本に展開する ⑤ 本は `build-book` で作り直し、差分レビュー・`verify-publishable` を通し、`kdp-publish --update` は再度オーナー承認を得てから。
 - **完了条件**: 確かめた主張の一覧 (主張・一次資料・確かめた日・採否) が残り、ブログ・note・本の 3 か所に同じ事実が同じ出典で入った。改訂版の差分レビューが PASS。
 - **移した残り (2026-11-24・旧 PRODUCT-SALES-READINESS-01)**: S1-02 は食品の支出・購入数量と調査対象都市を元記事の本文・図まで照合する。次の冊で直す箇所: 03 高齢単身の分母・通勤流入と移住、04 介護必要数と不足数・化学工業と医薬品・相談窓口の時間、05 大学収容力と入学定員・保育利用率と希望充足率、06 財政指標の控除/平均期間・目的別と性質別、07 宿泊施設範囲/人泊と人数・国籍から嗜好の断定、08 供給契約と世帯普及率、09 産業出荷/利益/用水効率、10 火災地震合算/強度率の労働時間分母、11 行動者率/稼働率、12 有業者/雇用者。部分校訂だけで章全体を合格にしない。
-
-### [THEME-R2-FETCH-FANOUT-01] 指標の多いテーマの読み込みで R2 の取得がときどき落ちる
-タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-11-03] [領域:サイト]
-
-- **担当工程** [M] `tdd-guide` 家計テーマ1件で全国系列の取得数を調べ、全国カタログ外の取得を特定。
-- **県内比較と市別も検査 (12-15)** `node --import tsx --input-type=module -e 'import {municipalityMetricKeysForPrefectureTheme as m} from "./packages/data-configs/src/geo-scope/scope-theme-links.ts";console.log(m("living-housing").length)'` は141。readMunicipalityRanking は各2読取で最大282呼び出し（実通信数は未測定）。12-26 に両ページの初回の読取数・転送量・応答時間を測り、負荷が小さければ事前集計は見送る。全取得失敗を「準備しています」で正常保存しないことを模擬試験する。
-
-- **済み (2026-11-14・ef33165c6)**: `loadThemeData` の R2 への取得を、定義・値・全国の系列を通して同時に 24 本までに絞り、失敗した定義と値を 1 回だけ取り直すようにした。
-- **残り**: 本番 (Workers の R2 バインディング) のテーマページのログで、`readRankingItemFromR2: failed` と `readAllYearsRankingValuesFromR2: failed` が出ているかを確かめ、結果を記録する。Cloudflare のログを見るにはログインが要るので、週次の計測の記録か、オーナーが開いたログから読む。2026-11-03 の `fetch failed` は直す前のコードでも 2026-11-14 のローカルでは再現しなかった (単独 5 回、5 ページ同時 2 回とも 189 指標がそろった) ので、ローカルで再び起きたら、そのときの開発ログの失敗件数と、同時に開いていたページの数を記録する。
-- **残り (性能の切り分け)**: 同じページの描画 1 回ごとに `app/japan/<metric>/series.json` 不在の警告が 131 件出る。5 ページを同時に開くと 1 ページあたり 42〜47 秒かかり、これは同時数の上限を入れた後も変わらなかった。R2 に無い全国の系列を取りに行かない方法 (全国の系列がある指標の一覧を先に引く、など) を決める。
-- **残り (追補・2026-11-14)**: テーマ household-food-spending は描画 1 回ごとに `app/japan/<metric>/series.json` 不在の警告が 131 件出る (189 指標のうち 131 指標が R2 に無い全国の系列を毎回取りに行く)。5 ページを同時に開くと同時数の上限に関係なく 1 ページ 42〜47 秒かかるので、開発サーバーの遅さの主因は取得の同時数ではない。`loadThemeData` の説明コメントに「TopoJSON を並列取得」が残っていて、同じ関数の中のコメントと食い違う。
-- **完了条件**: 本番のログで上の 2 種類の失敗の有無を確かめた結果を、このカードか improvement-log に日付つきで記録した。
-- **棚卸し (2026-11-24)**: 全国の系列を持つ指標の一覧が git にも R2 にも無いので、取りに行かない仕組みを作るには一覧の置き場 (packages/stats-r2 の生成・CI・R2) を決める必要がある。メモリに覚える方式は `r2-storage-design.md` のキャッシュの禁止に当たる。方式を決める。
-- **2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: git の data/themes/japan/catalogs.json を一覧の正本にする / なし
-- **観測 (2026-12-16)** 2026-12-16: 全国のテーマの台帳に無い指標は、公式の全国の系列を取りに行かないようにした (load-theme-data.ts)。台帳は catalogs.json と kakei-catalogs.json を束ねる JAPAN_CATALOGS を読む (catalogs.json だけだと家計の指標が落ちる)。テーマの全 1,657 指標を公開 R2 と突き合わせ、系列がある 372 指標のうち台帳に無いのは day-time-population-ratio の 1 つだけだった (全国では常に 100 なので f74008e19 で意図して外した指標)。逆に台帳にあって系列が無いのは railway-passengers と railway-station-count。手元の /themes/household-food-spending は 200 で、開発ログに不在の警告は無い。テスト 400 件と web の型検査が通過。未デプロイ。残りは本番のログで読み取りの失敗の有無を確かめること (12-26 の県内比較の測定と合わせる)
-
-### [METRIC-DISPLAY-UNIT-WIRING-01] 指標の定義の表示単位 (display) を全画面で効かせる前に、71 指標の換算を監査する
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-11-02] [領域:サイト]
-
-- **担当工程** [S] `data-ingester` CSVの1指標で元単位・精度を検証。画面の整形はUNIT-NOTATION-FORMAT-01へ。
-- **済み (2026-11-14・2f232a070)**: 表示単位を決める入口を単位の正典に 1 つ置き (`resolveMetricDisplayScale`: 指標の定義が displayUnit を書いていれば定義、無ければ図の規則で、どちらか 1 つだけを掛ける)、ランキングのページ (都道府県・元の計算方法) の上位と下位・推移・地図のホバー・表・県の詳細と、ブログ本文のランキングカード (`/api/ranking-card`) が同じ単位・倍率・小数桁で出るようにした。
-- **残り (R2 の作り直しが要る)**: 定義を直した 22 指標の item.json を作り直す (作り直すまで、入港船舶総トン数は小数 1 桁、年金総額は万円 9 桁で出る)。値を整形済みの文字で R2 に焼いている面 (ホームの注目カード、サイドバー、関連ランキング、カテゴリと調査の一覧の「1 位」) は、`generate-ranking-items.ts` の `deriveFeaturedTop` に `applyRankingValueDisplay` を通して値を表示単位で焼き、読む側 (`rankingTop1Label`・`RankingSidebarClient`・`RelatedRankingsGrid`・`FeaturedRankings`) の単位を同じリリースで表示単位へ切り替える。片方だけ先に出すと「637,958 万円」のように値と単位が食い違うので、R2 の作り直しと画面の切り替えを同時に行う。
-- **残り (実装)**: テーマのページの地図と表の節 (`RankingVisualizationSection` に `valueDisplay` を渡す) と指標のタイル、title・seoTitle・seoDescription・FAQ・構造化データを表示単位で書く。seoTitle と seoDescription は指標の定義に実数を書いた文字列なので、`seo-meta-facts` の照合と合わせて作り直す。
-- **残り (判断)**: ① CSV の値を表示単位へ直すか。推奨は元の単位のまま (ダウンロードは再利用が目的で、丸めると桁が落ちる。単位の列が元の単位を名乗るので値と単位は食い違わない)。② 型の画像 (`chartValueLabels`) が定義の表示単位を読むか。定義が図の規則と違う単位を選んだ 7 指標 (再エネ設備容量 4 指標の MW と 万kW、水道年間給水量の 百万m³ と 億m³、水道の施設能力と工業用水量の 万m³/日 と m³/日) で、ページと画像の単位が違う。推奨は型の画像も `resolveMetricDisplayScale` を読む (入口が 1 つになり、ブログの図の前後の画像で確かめる)。③ 市区町村の表示を換算するか。推奨は換算しない (都道府県向けの表示単位では小さい町村が 0 に丸まる)。④ 指標の定義の unit の文字列「ｍ3」14 件と「m3」6 件を 1 つに直すか。推奨は直さない (表示は `formatUnitForDisplay` で m³ にそろっており、文字列を直すと再取り込みが要る)。
-- **完了条件**: 監査済みの表示単位が、ランキングの表・カード (注目・サイドバー・関連・一覧の 1 位)・title・テーマで同じ値と単位で出て、型の画像とも単位と小数桁が一致し、`check:display-units` と `validate:config` が誤った換算を止める。CSV と市区町村は上の判断の結果に従う。
-- **2026-11-30 オーナー判断 (判断表)**: 進める。理由: 4 点とも推奨が書かれている
-- **観測 (2026-12-16)** 2026-12-16: 実測すると、残りのうち item.json の作り直し (定義に表示単位がある 62 指標で R2 との食い違い 0)、注目・サイドバー・関連・一覧の 1 位、テーマのタイル・表・説明文、title と要約の構造化データは develop で済んでいた。この日に足したのは 3 つ。(1) 解説の生成と審査に表示単位の値を渡す (事業税は 15,450億円)。(2) 既に R2 にある解説は元の単位の大きい値が 440 件に残っていたので、ランキングのページが読む所で表と同じ単位に書き直す (本文・FAQ・FAQPage。440 件に通して 424 件が変わり、残りは表も元の単位の指標か、平均の上下 5,000円 のような表に無い幅)。(3) 型の画像 (chartValueLabels と散布図の軸) が定義の表示単位を読む (FIP の設備容量は 万kW でなく MW)。判断 1・3・4 は推奨どおり変えない。確認は web のランキング 216 件・管理画面 708 件・解説 142 件のテスト、localhost の 3 ページ。残り: main への反映後に、本番の /ranking/business-tax から「千円」の大きい値が消えたことを確かめて閉じる
 
 ### [BUZZ-MAP-CONTENT-ROLLOUT-01] バズ地図の候補160件がブログ・note・SNSにほとんど展開されていない
 タグ: [SNS・マーケ] [種類:改善] [実行:対話] [起票:2026-11-02] [領域:チャネル]
@@ -1370,7 +1307,7 @@ updated: 2026-12-15
 - **完了条件**: 2 本に秘密の値が無いことを確かめた、または入っていた鍵を失効させて値を取り除いた。
 
 ### [OGP-RANKING-CARD-BLOG-REPAIR-01] ranking カード画像の残り 1,459 件の作り直しと、ブログ OGP の週次自動修復を止めている 1 記事の背景記録を直す
-タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-10-26] [領域:サイト]
+タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-10-26] [領域:サイト] [待ち:承認]
 
 - **担当工程** [S] `image-prompt-curator` 未生成の先頭キー1件で現行の読取先と必要サイズを確認。
 - **2026-11-30 の棚卸し**: 次の 1 段: 週次の OGP 監査の失敗ログ (run 42295351706) を読む
@@ -1389,6 +1326,7 @@ updated: 2026-12-15
 - **2026-11-30 の確認**: 11-28 の週次監査 (run 46084997983) の欠落は ranking-ogp の 1 件 (commercial-and-neighborhood-commercial-area-ratio) だけ。11-30 に本番の og:image を GET すると 200 (last-modified 10-30)。手元の監査は R2 のランキング一覧を持たず 30 件しか調べられないので再現できない。12-05 の週次監査で同じ 1 件が残るかを見る。残れば監査が probe する URL と og:image の URL の違いを調べる
 - **2026-12-03 の観測**: `quality-suite-weekly.yml` は 5 回続けて失敗している (最後の成功 2026-10-25)。11-28 の run 46084997983 も段「OGP image audit (self-heal)」が exit 1 で落ちた。`/ops/workflows` の「cron の異常」に出る。
 - **観測 (2026-12-16)** 2026-12-16: 残り 1 は解消済みだった (12-07 と 12-12 の週次で OGP の監査と自己修復が success。12-12 は全 974 件で更新必要 0 件)。残り 2 は保留条件の台帳整理が 11-22 までに終わっていたので実装した。link-card-production.ts に resync-site を足し、配信中の生成記録と git の台帳を突き合わせて違うものだけ画像の SHA と 1200×630 を確かめて書き換える。dry-run は 3,197 種のうち違い 3,186・同じ 11 (11-11 の 1,606 より多い。その後もランキング画像の作り直しが続いたため)、書き込みは失敗 0 件、先頭 400 種の再照合は全件一致。週次の OGP の段で自動で流して develop へ書き戻す (main 反映後から効く)。残り: note の公開記事の本文のカードを新しい画像の版へ更新する (残り 102 本。外部への書き込みなのでオーナーの承認が要る)
+- **変更 (2026-12-16)** 台帳の同期は済み。残りの note の公開記事 102 本の本文のカード更新は外部への書き込みなのでオーナーの承認が要る
 
 ### [BLOG-AUTOMOTIVE-BIRTHDEATH-FOLLOWUP-01] 自動車産業の記事の題名と中身のずれ、出生と死亡の記事に残る critic の MAJOR 6 件を直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-26] [領域:サイト] [待ち:承認]
