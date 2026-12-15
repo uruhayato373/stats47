@@ -1,0 +1,40 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SSDS 拡充候補の検査結果",
+  "type": "object",
+  "required": ["checkedAt", "manifests", "checks"],
+  "additionalProperties": false,
+  "properties": {
+    "checkedAt": { "type": "string", "format": "date-time" },
+    "manifests": {
+      "type": "object",
+      "additionalProperties": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+    },
+    "checks": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["year", "surveys", "issues", "cityKey"],
+        "additionalProperties": false,
+        "properties": {
+          "year": { "type": ["string", "null"] },
+          "testedYear": { "type": ["string", "null"] },
+          "surveys": { "type": "array", "items": { "type": "string" } },
+          "issues": { "type": "array", "items": { "type": "string" } },
+          "cityTable": { "type": "string" },
+          "cityKey": { "type": ["string", "null"] },
+          "extension": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["added", "numeric", "status"],
+            "properties": {
+              "added": { "type": "integer", "minimum": 0 },
+              "numeric": { "type": "integer", "minimum": 0 },
+              "status": { "enum": ["ok", "fail", "skip"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}

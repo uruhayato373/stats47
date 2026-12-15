@@ -32,7 +32,10 @@ primary_agent: ranking-expander
 # キュー最新化 + 状態表示 (候補をスコア・生成/公開状態を検出・upsert)
 node .claude/scripts/estat/build-expansion-queue.mjs
 
-# 次に生成すべき pending 上位 N (score 降順・細分除外。計測後は流入カテゴリが上位)
+# 週次監査の再実行。県と市の表の写しを読み、検査記録と確認用の変更案を出す。定義は変更しない
+npm run estat:expansion-audit -- --proposals /tmp/reviewed-proposals.json
+
+# 次バッチの選定 (確定28日の県版の表示実績があり、検査を通った候補。検査前の一覧は --preview 30)
 node .claude/scripts/estat/build-expansion-queue.mjs --next 30
 
 # 公開バッチの GSC 流入を計測しキューに反映 (公開 4 週後)
@@ -42,13 +45,13 @@ node .claude/scripts/estat/measure-expansion-impact.mjs [--week YYYY-Www]
 ## ループ手順 (ranking-expander エージェントが実行)
 
 1. **キュー最新化** — `build-expansion-queue.mjs`。
-2. **状態確認** — 未公開の generated (今は ~46 本) があるなら **まず公開を優先** (下記 3-4)。
+2. **状態確認** — 未公開の generated があるなら **まず公開を優先** (下記 3-4)。
    **公開・計測が済むまで新規生成しない** (初回は特に)。
 3. **投入** — `data-ingester` に委譲 (page-data-batch → R2)。
 4. **公開** — `ranking-publisher` に委譲 (KNOWN/SITEMAP 再生成 → deploy → 本番 200 実測)。デプロイは溜めて 1 回。
 5. **計測** — 公開 4 週後、`gsc-analyst` → `measure-expansion-impact.mjs` → build 再実行。
 6. **次バッチ** — `--next N` で選定 → spec 作成 → `gen-ssds-configs.mjs` → validate → `--mark-generated`。
-   **流入が付いたカテゴリの pending が上位に来る** (計測ゲート)。ゼロ表示カテゴリは止める。
+   管理画面の「データ → 指標の拡充候補」で市と県の実績、調査、掲載先、保留理由を確認する。公開追跡開始日の翌日以降を対象にした最新の確定28日で県版の表示があるカテゴリだけを選ぶ。行なしは未観測。市の表示を県に合算しない。県版追加は既存キーを使い、確認用の変更案で出典と年範囲を照合する。
 
 ## 段階的検証
 

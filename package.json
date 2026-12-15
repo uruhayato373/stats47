@@ -77,6 +77,7 @@
     "estat:ssds-year-format:check": "tsx .claude/scripts/estat/check-ssds-year-format.ts",
     "estat:ssds-year-format:test": "node --test packages/ops/src/estat/__tests__/ssds-year-format.test.mjs",
     "estat:ssds-level:check": "node .claude/scripts/estat/check-ssds-level-coverage.mjs",
+    "estat:expansion-audit": "node --env-file-if-exists=.env.local .claude/scripts/estat/refresh-expansion-audit.mjs",
     "estat:coverage": "node --import tsx .claude/scripts/estat/audit-indicator-expansion.mjs",
     "estat:ssds-cities": "node --env-file-if-exists=.env.local --import tsx .claude/scripts/estat/audit-ssds-cities.mjs",
     "estat:ssds-observations": "node --env-file-if-exists=.env.local --import tsx .claude/scripts/estat/audit-ssds-observations.mjs",

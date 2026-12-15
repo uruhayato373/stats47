@@ -5,6 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { METRICS_REGISTRY as registry } from "@stats47/data-configs";
 import { canonicalSurveyHubKey as hub } from "@stats47/data-configs/content/href";
+import units from "@stats47/data-configs/unit";
 import { resolveProvenanceByParams } from "@stats47/data-configs/provenance";
 import { GONE_RANKING_KEYS, REDIRECTED_RANKING_KEYS } from "@stats47/ranking/config";
 import { municipalityRankingsForSurvey } from "@stats47/ranking/survey";
@@ -32,9 +33,10 @@ const write = (name, rows) => {
 };
 
 const root = ".local/estat-catalog";
-const manifest = read(path.join(root, "manifest.json"));
-const tables = loadPulled(root).tables.filter(t => !t.removedAt);
-if (tables.length !== manifest.lastRun.listTables || new Set(tables.map(t => t.statsDataId)).size !== tables.length)
+const screenOnly = process.argv.includes("--screen-only");
+const manifest = screenOnly ? null : read(path.join(root, "manifest.json"));
+const tables = screenOnly ? [] : loadPulled(root).tables.filter(t => !t.removedAt);
+if (!screenOnly && (tables.length !== manifest.lastRun.listTables || new Set(tables.map(t => t.statsDataId)).size !== tables.length))
   throw new Error("統計表索引の欠損または重複");
 const metrics = loadMetricLinkage(METRIC_LINKAGE_DIR);
 if (metrics.length !== Object.keys(registry).length) throw new Error("指標索引を再生成してください");
@@ -92,6 +94,7 @@ const existing = Object.groupBy(Object.values(registry).filter(m => m.entities.i
 const sameTitle = Object.groupBy(pending, x => normalize(x.title));
 const links = new Map(data("estat.ssds-level-links").links.map(l => [l.prefStatsDataId + "|" + l.prefCat01, l]));
 const proposals = [];
+const checks = {};
 const byHub = new Map();
 const candidates = pending.map(x => {
   const o = obs.get(x.id);
@@ -108,7 +111,8 @@ const candidates = pending.map(x => {
   if (x.levelGap) {
     if (!m || !city.has(m.key) || pref.has(m.key)) throw new Error("市区町村の公開状態を確認 " + x.id);
     if (decision.yearFormat && decision.yearFormat !== m.yearFormat) reasons.push("年・年度差異");
-    if (o.unit !== m.unit) reasons.push("単位差異");
+    // ｍ2 と m²、ｔ と t の表記差は許す。倍率や分母の違いは換算せず保留する。
+    if (!o.unit || units.parseUnit(o.unit).normalized !== units.parseUnit(m.unit).normalized) reasons.push("単位差異");
     if (Number(o.latestFull) < m.years.to) reasons.push("県の完全年が古い");
     if (m.seriesEnd) reasons.push("系列終了");
   }
@@ -130,6 +134,8 @@ const candidates = pending.map(x => {
             displayName: "社会・人口統計体系", url: m.source.url } } });
     }
   }
+  checks[x.id] = { year: o.latestFull, surveys: sources.map(s => s.id),
+    issues: [...reasons, ...review], cityKey: x.cityMetricKey ?? null };
   const group = x.levelGap ? "県版追加" : x.fine ? "細分" : "新規";
   const row = { 区分: group, 判定: reasons.length ? "保留" : "一次通過", 保留理由: reasons.join("・"),
     要確認: review.join("・"), 既存同名キー: join(conflicts.map(c => c.key)),
@@ -156,11 +162,15 @@ const surveys = data("surveys.portfolio").surveys.map(s => {
     新規一次通過: pass.filter(r => r.区分 === "新規").length, 細分一次通過: pass.filter(r => r.区分 === "細分").length,
     保留: rows.length - pass.length, 解説あり: s.editorialContentExists, GSC表示: s.metrics?.gsc?.impressions };
 });
-write("tables", regional);
+fs.mkdirSync(dir, { recursive: true });
+if (screenOnly) {
+  const manifests = Object.fromEntries(pending.map(x => [x.statsDataId, hashes.get(x.statsDataId)]));
+  fs.writeFileSync(path.join(dir, "checks.json"), JSON.stringify({ manifests, checks }));
+} else write("tables", regional);
 fs.writeFileSync(path.join(dir, "proposals.json"), JSON.stringify({ status: "review", proposals }, null, 2) + "\n");
 write("metrics", coverage);
 write("surveys", surveys);
 write("candidates", candidates.sort((a,b) => a.判定.localeCompare(b.判定, "ja") || (b.市区町村クリック ?? -1) - (a.市区町村クリック ?? -1)
   || (b.市区町村表示 ?? -1) - (a.市区町村表示 ?? -1) || b.既存優先度 - a.既存優先度));
-console.log({ catalog: manifest.generatedAt, week, tables: counts(regional), metrics: counts(coverage), surveys: surveys.length,
+console.log({ catalog: manifest?.generatedAt, week, tables: counts(regional), metrics: counts(coverage), surveys: surveys.length,
   proposals: proposals.length, candidates: counts(candidates), passed: counts(candidates.filter(r => r.判定 === "一次通過")) });

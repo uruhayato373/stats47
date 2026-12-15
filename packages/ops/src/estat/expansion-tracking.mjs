@@ -11,3 +11,46 @@ export function keepTrackedCandidates(candidates, previous, pairToKey) {
 export function prefectureRankingKey(url) {
   return /^https:\/\/stats47\.jp\/ranking\/([a-z0-9-]+)\/?$/.exec(url)?.[1] ?? null;
 }
+
+// 公開確認日を含まない、欠測のない確定28日窓だけで県と市を比較する。
+export function completeWindow(period, days) {
+  if (!period?.isFinalized || period.windowDays !== days ||
+      period.coverage?.status !== "complete" || period.coverage.presentCount !== days ||
+      period.coverage.missingDates?.length) return false;
+  const { periodStart, periodEnd } = period;
+  return [periodStart, periodEnd].every(d => /^\d{4}-\d{2}-\d{2}$/.test(d)) &&
+    Date.parse(periodEnd) - Date.parse(periodStart) === (days - 1) * 86400000;
+}
+
+export function applyMeasurement(entry, period, week, result) {
+  const eligible = entry.trackedSince && completeWindow(period, 28) && period.periodStart > entry.trackedSince;
+  entry.gsc = eligible && result
+    ? { ...result, week, periodStart: period.periodStart, periodEnd: period.periodEnd }
+    : null;
+  entry.status = entry.gsc ? "measured" : "published";
+}
+
+// 画面・設定案の出力・次バッチのすべてで同じ検査結果を参照する。
+export function currentCheck(entry, audit, hashes) {
+  const check = audit.checks[entry.id];
+  const matches = id => hashes.has(id) && hashes.get(id) === audit.manifests[id];
+  return check && check.cityKey === entry.cityMetricKey && matches(entry.statsDataId)
+    && (!check.cityTable || matches(check.cityTable)) ? check : undefined;
+}
+
+export function verifiedProposal(check) {
+  if (!check?.year || !check.testedYear || !check.cityTable) return false;
+  if (!check.issues.length) return check.year === check.testedYear;
+  return check.issues.length === 1 && check.issues[0] === "収録年と設定の差" &&
+    check.extension?.status === "ok" && check.extension.added === 0;
+}
+
+export function nextBatch(queue, audit, hashes, week) {
+  const categories = new Set(queue.filter(e => e.status === "measured" && e.gsc?.week === week &&
+    e.gsc?.periodStart > e.trackedSince && e.gsc.impressions > 0).map(e => e.category));
+  return queue.filter(e => {
+    if (e.status !== "candidate" || e.fine || !categories.has(e.category)) return false;
+    const check = currentCheck(e, audit, hashes);
+    return e.levelGap ? verifiedProposal(check) : !!check?.year && !check.issues.length;
+  });
+}
