@@ -3,6 +3,7 @@
  * backlog の「承認待ちの一覧」「期日が来るカード」「流入と流出の数」を出す CLI。読むだけで、ファイルを書かない。
  *
  * 使い方 (npm run backlog:waits -- <サブコマンド> ...):
+ *   status [--json]  いま判断すること・重大障害・進行中・KPI・起票元ごとの行き先 (管理画面 /plan/status と同じ値)
  *   board [--weekly] [--aged] [--ready] [--limit N] 全体の優先順位・担当・最初の工程
  *   checks [--run] 事前に定めた共通の読取検査を一度ずつ実行
  *   handoff [--json]  レビューからの対話用の引継ぎを原票の優先順に表示
@@ -31,13 +32,15 @@ const require = createRequire(import.meta.url);
 const { parseAnnual, parseBacklog, reviewHandoffs } = require('../../../packages/ops/src/management/backlog-lib.cjs');
 const { parseFocusLanes, readLanes } = require('../../../packages/ops/src/management/strategy-lanes.cjs');
 const { quarantinedIds } = require('./ledger-core.cjs');
+const { buildFlow, readStatus } = require('../../../packages/ops/src/management/backlog-kpi.cjs');
 const core = require('./backlog-waits-core.cjs');
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 const CONFIG_PATH = '.claude/config/docs-governance.json';
 const LEDGER_PATH = '.claude/state/backlog-loop/ledger.json';
 
-const USAGE = `使い方: node .claude/scripts/backlog-loop/backlog-waits.mjs <checks|board|handoff|approvals|due|flow> [オプション]
+const USAGE = `使い方: node .claude/scripts/backlog-loop/backlog-waits.mjs <status|checks|board|handoff|approvals|due|flow> [オプション]
+  status [--json]  いま判断すること (最大 5 件)・重大障害・進行中・運用の KPI・起票元ごとの行き先
   checks [--run] [--weekly]  固定の読取検査以外は実行しない
   board [--weekly] [--aged] [--ready] [--limit N] [--json]
   handoff [--json]
@@ -98,7 +101,7 @@ function main() {
       const focus = parseFocusLanes(readText('.claude/todo/monthly.md')) ?? [];
       const { lanes } = readLanes(ROOT);
       if (!lanes.length) throw new Error("領域の台帳を確認");
-      const sorted = core.prioritize(cards, rows, { today, focus, lanes, growth, agedDays: todo.untriagedMaxAgeDays });
+      const sorted = core.prioritize(cards, rows, { today, focus, lanes, growth, });
       if (command === 'checks') {
         if (values.run && (!process.env.npm_execpath || values.json)) throw new Error('実行は npm run backlog:waits -- checks --run を使う');
         const checks = core.planChecks(cards, sorted);
@@ -138,6 +141,11 @@ function main() {
     print({ count: rows.length, rows }, core.formatApprovals(rows));
     return 0;
   }
+  if (command === 'status') {
+    const status = readStatus(ROOT, today);
+    print(status, core.formatStatus(status));
+    return 0;
+  }
   if (command === 'due') {
     const range = core.resolveRange({ ...values, today });
     const report = core.buildDue({ backlogText, annualText, from: range.from, to: range.to });
@@ -147,14 +155,12 @@ function main() {
   if (command === 'flow') {
     const weeks = Number(values.weeks);
     const ledgerText = readText(LEDGER_PATH);
-    const flow = core.buildFlow({
+    const flow = buildFlow({
       backlogCards: parseBacklog(backlogText),
       annualCards: parseAnnual(annualText),
       ledgerItems: ledgerText ? JSON.parse(ledgerText).items ?? {} : {},
       today,
       weeks,
-      target: todo.backlogTargetCards,
-      untriagedMaxAgeDays: todo.untriagedMaxAgeDays,
     });
     print(flow, core.formatFlow(flow));
     return 0;

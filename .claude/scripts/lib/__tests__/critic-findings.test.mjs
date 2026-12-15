@@ -80,17 +80,11 @@ test("しきい値以上の記事で繰り返した型だけを起票し、MINOR
     ...rowsFor("region", ["e"], "MAJOR", "2026-01-01"),
   ];
   const aggregate = aggregateByType(rows, settings);
-  const cards = planPatternCards(aggregate, { ...settings, openIds: [], ledgerPath: "ledger.jsonl" });
+  const cards = planPatternCards(aggregate, { ...settings, ledgerPath: "ledger.jsonl" });
   assert.deepEqual(cards.map((c) => c.id), ["CRITIC-PATTERN-RELATED-LINK"]);
   assert.equal(cards[0].tier, "🟡");
   assert.match(cards[0].markdown, /^### \[CRITIC-PATTERN-RELATED-LINK\]/);
   assert.match(cards[0].markdown, /タグ: \[コンテンツ品質\] \[種類:改善\] \[実行:対話\] \[起票:2026-10-07\]/);
-});
-
-test("同じ型のカードが開いていれば起票しない", () => {
-  const aggregate = aggregateByType(rowsFor("related-link", ["a", "b", "c"]), settings);
-  const cards = planPatternCards(aggregate, { ...settings, openIds: [cardIdForType("related-link")], ledgerPath: "x" });
-  assert.equal(cards.length, 0);
 });
 
 test("格上げ済みの型は格上げ日より後の指摘だけを数える", () => {
@@ -98,12 +92,12 @@ test("格上げ済みの型は格上げ日より後の指摘だけを数える",
   const rows = [...rowsFor("related-link", ["a", "b", "c"], "MAJOR", "2026-10-01"), ...rowsFor("related-link", ["d"], "MAJOR", "2026-10-05")];
   const aggregate = aggregateByType(rows, { ...settings, types: promoted });
   assert.equal(aggregate[0].articles, 1);
-  assert.equal(planPatternCards(aggregate, { ...settings, types: promoted, openIds: [], ledgerPath: "x" }).length, 0);
+  assert.equal(planPatternCards(aggregate, { ...settings, types: promoted, ledgerPath: "x" }).length, 0);
 });
 
 test("型の無い指摘と「その他」は起票しない", () => {
   const rows = [...rowsFor("unclassified", ["a", "b", "c"]), ...rowsFor("other", ["a", "b", "c"])];
-  const cards = planPatternCards(aggregateByType(rows, settings), { ...settings, openIds: [], ledgerPath: "x" });
+  const cards = planPatternCards(aggregateByType(rows, settings), { ...settings, ledgerPath: "x" });
   assert.equal(cards.length, 0);
 });
 

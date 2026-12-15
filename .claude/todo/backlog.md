@@ -135,6 +135,7 @@ updated: 2026-12-15
 - **段 4 (書く展開)**: テーマの無い 33 調査をテーマ候補として theme-designer に渡す。順位 5〜15 位で CTR の低い調査ページの題と説明を直す。
 - **完了条件**: 段 1 の一覧が出る。段 2 の 30 調査で `npm run check-datasets` が通る。段 3 が localhost で確認でき、調査ページ・ランキングの vitest が通る。効果の観測は improvement-triage 経由で `improvements.md` へ渡す。
 - **禁止**: 仕様を出典なしで書かない (`evidence-based-judgment.md` 状況 2)。調査ごとの薄い自動生成ページを増やさない。同じ調査に 2 つ目のハブを作らない。本番反映はオーナーの指示で行う。
+- **観測 (2026-12-15)** `validate-survey-portfolio.test.mjs` の「通常CI経路で編集情報の下限と追加資料の品質を検証する」が落ちる。原因は b7cbd2ccf までの編集情報の追加で、`data/surveys` の再生成漏れ (S2・S3) と、readerQuestions・summary・whatYouCanLearn の件数の超過・不足 (S8・5 調査)。再現: `node --test .claude/scripts/lib/__tests__/validate-survey-portfolio.test.mjs`
 
 
 ### [PAGE-HEIGHT-BUDGET-01] 再設定したスマホの高さ基準を7種類の監査で確認する

@@ -179,6 +179,19 @@
               }
             }
           },
+          "resolution": {
+            "type": "object",
+            "description": "統合 (merged)・見送り (dropped) で閉じた理由。統合は into、見送りは reopenWhen を持つ",
+            "required": ["at", "reason"],
+            "properties": {
+              "at": { "type": "string" },
+              "reason": { "type": "string" },
+              "into": { "type": "string" },
+              "reopenWhen": { "type": "string" },
+              "evidence": { "type": "string" },
+              "filed": { "type": "string" }
+            }
+          },
           "completedAt": {
             "anyOf": [
               {

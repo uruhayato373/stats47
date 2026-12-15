@@ -12,7 +12,6 @@
  * 正典: .claude/rules/page-quality-standards.md「UI 指摘のループ」
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { createRequire } from "node:module";
 import { join } from "node:path";
 
 import type { AuditRun } from "../../../packages/ops/src/page-quality/types";
@@ -21,8 +20,8 @@ import {
   type AgentFinding,
   BATCH_DIR,
   batchPath,
+  CARD_PREFIX,
   findUnhandled,
-  insertCards,
   observeFindings,
   planUiCards,
   type UiCardRefs,
@@ -33,6 +32,7 @@ import {
 } from "../../../packages/ops/src/page-quality/lib/ui-findings";
 import { R2_PUBLIC_ORIGIN } from "@stats47/r2-storage/keys";
 import { datasetDir } from "../../../config/datasets.mjs";
+import { createStore, describeHeld, maxOpenFor } from "../backlog-loop/backlog-store.mjs";
 
 /** カード本文に書くコマンドと規約の文書。置き場 (.claude) はこの入口が知る */
 const UI_CARD_REFS: UiCardRefs = {
@@ -43,13 +43,7 @@ const UI_CARD_REFS: UiCardRefs = {
   pageQualityRule: ".claude/rules/page-quality-standards.md",
 };
 
-const require = createRequire(join(PROJECT_ROOT, "package.json"));
-const { parseBacklog } = require("./packages/ops/src/management/backlog-lib.cjs") as {
-  parseBacklog: (text: string) => Array<{ id?: string }>;
-};
-
 const QUEUE_PATH = join(PROJECT_ROOT, `${datasetDir("page-quality.findings")}/ui-findings-queue.json`);
-const BACKLOG_PATH = join(PROJECT_ROOT, ".claude/todo/backlog.md");
 const SCREENSHOT_BASE_URL = process.env.R2_PUBLIC_FETCH_URL || R2_PUBLIC_ORIGIN;
 
 interface QueueFile {
@@ -76,10 +70,8 @@ function saveQueue(queue: QueueFile): void {
   writeFileSync(QUEUE_PATH, `${JSON.stringify({ ...queue, generatedAt: new Date().toISOString(), findings }, null, 2)}\n`);
 }
 
-const openCardIds = () =>
-  parseBacklog(readFileSync(BACKLOG_PATH, "utf8"))
-    .map((card) => card.id)
-    .filter((id): id is string => Boolean(id));
+const store = createStore();
+const openCardIds = () => store.readCards().map((card) => card.id).filter((id): id is string => Boolean(id));
 
 function readKeys(spec: string): string[] {
   return spec.startsWith("@")
@@ -112,7 +104,17 @@ function sync(): void {
     agentReviewed,
     agentReviewedPages: "reviewedPages" in review ? review.reviewedPages : undefined,
   });
-  const cards = planUiCards({ queue: findings, openIds, today: today(), screenshotBaseUrl: SCREENSHOT_BASE_URL, refs: UI_CARD_REFS });
+  const drafts = planUiCards({ queue: findings, openIds, today: today(), screenshotBaseUrl: SCREENSHOT_BASE_URL, refs: UI_CARD_REFS });
+  const dryRun = process.argv.includes("--dry-run");
+  // キューを先に書く。起票の途中で落ちても、次の週次が同じ pending から起票し直せる
+  if (!dryRun) saveQueue({ ...queue, auditAt: run.generated_at, findings });
+  const { accepted: cards, held, inserted } = store.fileAuto(drafts, {
+    prefix: CARD_PREFIX,
+    maxOpen: maxOpenFor(CARD_PREFIX),
+    today: today(),
+    dryRun,
+  });
+  if (held.length) console.log(`[ui-findings] 載せなかった指摘 ${held.length} 組 (キューに残る):\n${describeHeld(held).join("\n")}`);
 
   const tally = (status: UiFindingStatus) => findings.filter((f) => f.status === status).length;
   const summary =
@@ -120,20 +122,17 @@ function sync(): void {
     `修正を本番で確認 ${counts.confirmedFixed} → pending ${tally("pending")} / fixed ${tally("fixed")} / ` +
     `owner ${tally("owner")} / by-design ${tally("by-design")}` +
     `${agentReviewed ? "" : " (Claude の確認なし: Claude の指摘は据え置き)"}`;
-  if (process.argv.includes("--dry-run")) {
+  if (dryRun) {
     for (const card of cards) console.log(`${card.markdown}\n`);
     console.log(`${summary} / 起票予定 ${cards.length} 枚`);
     return;
   }
 
-  saveQueue({ ...queue, auditAt: run.generated_at, findings });
-  const { text, inserted } = insertCards(readFileSync(BACKLOG_PATH, "utf8"), cards);
   const batchDir = join(PROJECT_ROOT, BATCH_DIR);
   mkdirSync(batchDir, { recursive: true });
   for (const card of cards.filter((c) => inserted.includes(c.id))) {
     writeFileSync(join(PROJECT_ROOT, batchPath(card.id)), `${card.keys.join("\n")}\n`);
   }
-  if (inserted.length) writeFileSync(BACKLOG_PATH, text);
   const stale = staleBatchFiles(readdirSync(batchDir), [...openIds, ...inserted]);
   for (const name of stale) rmSync(join(batchDir, name));
   console.log(`${summary} / 起票 ${inserted.length} 枚${inserted.length ? ` (${inserted.join(", ")})` : ""} / 完了 batch 削除 ${stale.length}`);

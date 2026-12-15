@@ -20,8 +20,9 @@ import { createRequire } from 'node:module';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const require = createRequire(import.meta.url);
-const { parseBacklog } = require('../../../packages/ops/src/management/backlog-lib.cjs');
-const { emptyLedger, normalizeLedger, recordAttempt, OUTCOMES } = require('./ledger-core.cjs');
+const { parseAnnual, parseBacklog } = require('../../../packages/ops/src/management/backlog-lib.cjs');
+const { withFileLock, writeFileAtomic } = require('../../../packages/ops/src/management/file-lock.cjs');
+const { emptyLedger, normalizeLedger, recordAttempt, serializeLedger, OUTCOMES } = require('./ledger-core.cjs');
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '../../..');
@@ -36,49 +37,6 @@ function getArg(flag, fallback = null) {
   return v && !v.startsWith('--') ? v : fallback;
 }
 const hasFlag = (flag) => process.argv.includes(flag);
-
-const LOCK_WAIT_MS = 15_000;
-const LOCK_STALE_MS = 30_000;
-const LOCK_RETRY_MS = 25;
-
-/**
- * 台帳の「読む → 足す → 書く」を 1 プロセスずつに絞る。
- * 並行して呼ぶと後から書いた側が先の記録を上書きして消す (2026-10-26 以降に消えたカード 134 枚のうち
- * 105 枚に記録が無かった原因の 1 つ)。落ちたプロセスの残したロックは LOCK_STALE_MS で捨てる。
- */
-function withLedgerLock(fn) {
-  const lockPath = `${LEDGER_PATH}.lock`;
-  fs.mkdirSync(path.dirname(LEDGER_PATH), { recursive: true });
-  const deadline = Date.now() + LOCK_WAIT_MS;
-  const sleeper = new Int32Array(new SharedArrayBuffer(4));
-  for (;;) {
-    try {
-      fs.closeSync(fs.openSync(lockPath, 'wx'));
-      break;
-    } catch (error) {
-      if (error.code !== 'EEXIST') throw error;
-      let ageMs = 0;
-      try {
-        ageMs = Date.now() - fs.statSync(lockPath).mtimeMs;
-      } catch {
-        continue; // 他のプロセスが今ちょうど外した
-      }
-      if (ageMs > LOCK_STALE_MS) {
-        fs.rmSync(lockPath, { force: true });
-        continue;
-      }
-      if (Date.now() > deadline) {
-        throw new Error(`台帳のロックを ${LOCK_WAIT_MS}ms 待っても取れない: ${lockPath}`);
-      }
-      Atomics.wait(sleeper, 0, 0, LOCK_RETRY_MS);
-    }
-  }
-  try {
-    return fn();
-  } finally {
-    fs.rmSync(lockPath, { force: true });
-  }
-}
 
 export function main() {
   const id = getArg('--id');
@@ -119,7 +77,8 @@ export function main() {
     process.exit(1);
   }
 
-  return withLedgerLock(() => recordLocked({ id, className, outcome, gateCommands, gatePass, policy }));
+  // 並行して呼ぶと後から書いた側が先の記録を消す (2026-10-26 以降に消えたカード 134 枚のうち 105 枚に記録が無かった原因の 1 つ)
+  return withFileLock(LEDGER_PATH, () => recordLocked({ id, className, outcome, gateCommands, gatePass, policy }));
 }
 
 function recordLocked({ id, className, outcome, gateCommands, gatePass, policy }) {
@@ -135,9 +94,13 @@ function recordLocked({ id, className, outcome, gateCommands, gatePass, policy }
   };
 
   // 行の削除後も同じ起票を集計できるよう、記録時の原票から日付を取る。
-  const file = path.join(ROOT, '.claude/todo/backlog.md');
-  const card = fs.existsSync(file) && !process.env.BACKLOG_LEDGER_PATH
-    ? parseBacklog(fs.readFileSync(file, 'utf8')).find(c => c.id === id) : null;
+  const readTodo = (name, parse) => {
+    const file = path.join(ROOT, '.claude/todo', name);
+    return fs.existsSync(file) ? parse(fs.readFileSync(file, 'utf8')) : [];
+  };
+  const card = process.env.BACKLOG_LEDGER_PATH
+    ? null
+    : [...readTodo('backlog.md', parseBacklog), ...readTodo('annual.md', parseAnnual)].find((c) => c.id === id);
   const { ledger: next, item, quarantined } = recordAttempt(
     ledger,
     {
@@ -164,10 +127,7 @@ function recordLocked({ id, className, outcome, gateCommands, gatePass, policy }
     policy.limits?.quarantineThreshold,
   );
 
-  // 書きかけの台帳を他の読み手に見せない (同じディレクトリの一時ファイルから rename)
-  const tmpPath = `${LEDGER_PATH}.${process.pid}.tmp`;
-  fs.writeFileSync(tmpPath, `${JSON.stringify(next, null, 2)}\n`);
-  fs.renameSync(tmpPath, LEDGER_PATH);
+  writeFileAtomic(LEDGER_PATH, serializeLedger(next));
 
   console.log(`[ledger] ${id} → ${outcome} (status=${item.status}, attempts=${item.attempts.length})`);
   if (quarantined) {

@@ -3,27 +3,22 @@
 /**
  * backlog の「承認待ちの一覧」「期日が来るカード」「流入と流出の数」を組み立てる純関数。
  * I/O と引数の解釈は backlog-waits.mjs が持つ。カードの読み方は backlog-lib.cjs (単一実装)、
- * 期日の境界は cardsDueWithin、ISO 週は metrics/lib/periods.mjs、誰も持っていない古いカードの判定は
- * docs:check の DG093 (check-docs-governance.cjs の isUntriagedStale) と同じ実装を使う。
+ * 期日の境界は cardsDueWithin、ISO 週は metrics/periods.mjs、流入と流出・誰も持っていない古いカードの判定は
+ * packages/ops/src/management/backlog-kpi.cjs (docs:check の DG093・管理画面と同じ実装) を使う。
  *
  * 正典: `.claude/rules/todo-standards.md` §3 `[待ち:X]`・§5・§7
  */
 
 const backlogLib = require('../../../packages/ops/src/management/backlog-lib.cjs');
-const { isIsoDate, isUntriagedStale } = require('../lib/check-docs-governance.cjs');
-const { addDays, isoWeekOf, isoWeekRange, jstDateOf } = require('../../../packages/ops/src/metrics/periods.mjs');
+const { DEFAULT_UNTRIAGED_MAX_AGE_DAYS, isIsoDate, isUntriagedStale } = require('../../../packages/ops/src/management/backlog-kpi.cjs');
+const { addDays, isoWeekOf, isoWeekRange } = require('../../../packages/ops/src/metrics/periods.mjs');
 
 /** 承認の表で「何を承認するか」として本文から抜き出す行の目印 */
 const APPROVAL_LINE = /承認|停止条件|残り/;
 /** 抜き出す行の数と、まとめた文字数の上限 (週次レビューで 1 枚 1 行で読める長さ) */
 const APPROVAL_NOTE_LINES = 2;
 const APPROVAL_NOTE_MAX_CHARS = 120;
-/** 総枚数の目安の既定 (config の todo.backlogTargetCards で上書き) */
-const DEFAULT_BACKLOG_TARGET_CARDS = 200;
-/** 誰も持っていない古いカードの日数の既定 (config の todo.untriagedMaxAgeDays。DG093 と同じ既定) */
-const DEFAULT_UNTRIAGED_MAX_AGE_DAYS = 30;
 const NO_LANE = '(領域なし)';
-const NO_WAIT = 'なし';
 
 /** 文字数 (コードポイント) で切り、切ったときは末尾を … にして上限に収める */
 function truncate(text, max) {
@@ -118,92 +113,6 @@ function buildDue({ backlogText, annualText, from, to }) {
   });
   const { due, overdue } = backlogLib.cardsDueWithin({ backlogText, annualText, from, to });
   return { from, to, due: due.map(pick), overdue: overdue.map(pick) };
-}
-
-/** 台帳の記録日 (JST の暦日)。completedAt が無ければ最後の試行の日 */
-function closedDateOf(item) {
-  const at = item.completedAt ?? item.attempts?.at(-1)?.at ?? null;
-  return at ? jstDateOf(at) : null;
-}
-
-/**
- * 週ごとの起票と完了の数、いまの総枚数・待ちの理由ごとの枚数・誰も持っていない古いカードの枚数。
- *
- * - 起票: 原票と試行の起票日を ID ごとに突合する
- * - 閉じた: 実行台帳 (ledger) の完了試行の記録日。class=stale (既に済んでいたので閉じた) もここに入る
- * - 総枚数・待ち・古いカード: backlog だけを数える (年間計画は置き場が別なので総枚数の目安に入れない)
- *
- * @param {{backlogCards:any[], annualCards:any[], ledgerItems:Record<string, any>, today:string, weeks:number,
- *          target?:number, untriagedMaxAgeDays?:number}} input
- */
-function buildFlow({ backlogCards, annualCards, ledgerItems, today, weeks, target, untriagedMaxAgeDays }) {
-  if (!Number.isInteger(weeks) || weeks < 1) throw new Error(`weeks は 1 以上の整数: ${weeks}`);
-  const targetCards = target ?? DEFAULT_BACKLOG_TARGET_CARDS;
-  const maxAgeDays = untriagedMaxAgeDays ?? DEFAULT_UNTRIAGED_MAX_AGE_DAYS;
-  const latestMonday = isoWeekRange(isoWeekOf(today)).monday;
-  const weekIds = Array.from({ length: weeks }, (_, i) => isoWeekOf(addDays(latestMonday, -7 * (weeks - 1 - i))));
-  const rows = new Map(weekIds.map((week) => [week, { week, filed: 0, closed: 0, closedStale: 0 }]));
-
-  // 起票は ID × 起票日で一意。再試行と台帳間の移動で二重計上しない。
-  const seen = new Set();
-  function filed(id, date) {
-    if (!isIsoDate(date ?? '') || date > today) return;
-    const key = id + '@' + date;
-    if (id && seen.has(key)) return;
-    seen.add(key);
-    const row = rows.get(isoWeekOf(date));
-    if (row) row.filed += 1;
-  }
-  for (const card of [...backlogCards, ...annualCards]) filed(card.id, card.filed);
-  const outcomes = new Map(weekIds.map(week => [week, { week, delivered: 0, cleanup: 0, other: 0 }]));
-  const delivered = new Set(['impl-small','impl-large','mechanical-gate','test-fix','indicator-expansion']);
-  const cleanup = new Set(['inbox-triage','misconception-close','stale']);
-  for (const [id, item] of Object.entries(ledgerItems ?? {})) {
-    if (!item) continue;
-    const attempts = item.attempts ?? [];
-    for (const a of attempts) filed(id, a.filed);
-    // 過去の試行には分類がない。現在の分類を過去の別の完了に流用しない。
-    const completions = attempts.filter(a => a.outcome === 'completed');
-    if (!completions.length && item.status === 'completed') {
-      completions.push({ at: closedDateOf(item), legacy: true });
-    }
-    for (const a of completions) {
-      const date = a.legacy ? a.at : a.at ? jstDateOf(a.at) : null;
-      const row = date && date <= today ? rows.get(isoWeekOf(date)) : null;
-      if (!row) continue;
-      const type = a.class ?? (a === completions.at(-1) && item.status === 'completed' ? item.class : null);
-      row.closed += 1;
-      if (type === 'stale') row.closedStale += 1;
-      const result = outcomes.get(row.week);
-      if (cleanup.has(type)) result.cleanup += 1;
-      else if (delivered.has(type) && a.gate?.pass && a.gate.commands?.length) result.delivered += 1;
-      else result.other += 1;
-    }
-  }
-
-  const byWait = Object.fromEntries([...backlogLib.WAITS, NO_WAIT].map((w) => [w, 0]));
-  for (const card of backlogCards) {
-    if (card.waits.length === 0) byWait[NO_WAIT] += 1;
-    for (const w of card.waits) byWait[w] = (byWait[w] ?? 0) + 1;
-  }
-  const untriagedStale = backlogCards.filter((c) => isUntriagedStale(c, today, maxAgeDays)).length;
-  const total = backlogCards.length;
-  return {
-    today,
-    weeks: weekIds.map((w) => rows.get(w)),
-    outcomes: [...outcomes.values()],
-    total,
-    annualTotal: annualCards.length,
-    target: targetCards,
-    overTarget: total > targetCards,
-    byWait,
-    untriagedStale,
-    untriagedMaxAgeDays: maxAgeDays,
-    limits: [
-      '起票は現存原票と実行台帳のID・起票日で集計。過去に削除され起票日が残らない分は不明。',
-      '完了は台帳の記録日。実装等は検証成功の証拠がある実装・修正・検査・指標拡充。整理は統合・既済・誤認など。未記録の削除は除外。',
-    ],
-  };
 }
 
 /** 表のセル用: 改行と | を潰す */
@@ -332,9 +241,9 @@ function formatFlow(flow) {
   return [
     `## backlog の流入と流出 (直近 ${flow.weeks.length} 週・${flow.today} 時点)`,
     '',
-    '| 週 | 起票 | 閉じた | 実装等 | 整理 | その他・証拠不足 |',
-    '|---|---:|---:|---:|---:|---:|',
-    ...flow.weeks.map((w, i) => `| ${w.week} | ${w.filed} | ${w.closed} | ${flow.outcomes[i].delivered} | ${flow.outcomes[i].cleanup} | ${flow.outcomes[i].other} |`),
+    '| 週 | 起票 | 閉じた | 実装等 | 整理 | 統合 | 見送り | その他・証拠不足 |',
+    '|---|---:|---:|---:|---:|---:|---:|---:|',
+    ...flow.weeks.map((w, i) => `| ${w.week} | ${w.filed} | ${w.closed} | ${flow.outcomes[i].delivered} | ${flow.outcomes[i].cleanup} | ${flow.outcomes[i].merged} | ${flow.outcomes[i].dropped} | ${flow.outcomes[i].other} |`),
     '',
     '| 項目 | 値 |',
     '|---|---|',
@@ -348,14 +257,37 @@ function formatFlow(flow) {
   ].join('\n');
 }
 
+const KPI_MARK = { true: '達成', false: '未達', null: '—' };
+
+function formatKpiValue(kpi) {
+  if (kpi.value === null) return '未測定';
+  if (/Ratio$|Rate$/.test(kpi.key)) return `${(kpi.value * 100).toFixed(0)}%`;
+  return Number.isInteger(kpi.value) ? String(kpi.value) : kpi.value.toFixed(1);
+}
+
+function formatStatus(s) {
+  const list = (rows) => (rows.length ? rows.map((r) => `- \`${r.id}\` ${r.title}${r.due ? ` (期日 ${r.due})` : ''}`) : ['- なし']);
+  const { now } = s;
+  return [
+    `## いま判断すること (${now.decisions.shown.length} / ${now.decisions.total} 件)`, '', ...list(now.decisions.shown), '',
+    `## 重大障害 (${now.critical.length} 件)`, '', ...list(now.critical), '',
+    `## 進行中 (${now.wip.length} / 上限 ${s.limits.wip})`, '', ...list(now.wip), '',
+    `自動で進められる ${now.automatic.length} / オーナーの操作待ち ${now.ownerActions.length} / 効果の判定待ち ${now.measuring.effects} / 結果の確認待ち ${now.measuring.checks} / 期限超過 ${now.overdue.length + now.overdueEffects.length} / 長期滞留 ${now.aged.length}`,
+    '', '## 運用の KPI', '', '| 指標 | 値 | 目標 | 判定 | 内訳 |', '|---|---:|---|---|---|',
+    ...s.kpis.map((k) => `| ${k.label} | ${formatKpiValue(k)} | ${k.goal ?? '—'} | ${KPI_MARK[k.ok]} | ${cell(k.note)} |`),
+    '', '## 起票元ごとの行き先 (実行台帳に記録がある分)', '', '| 起票元 | 開いている | 実装完了 | 整理 | 統合 | 見送り |', '|---|---:|---:|---:|---:|---:|',
+    ...s.sources.map((r) => `| ${r.source} | ${r.open} | ${r.delivered} | ${r.cleanup} | ${r.merged} | ${r.dropped} |`), '',
+  ].join('\n');
+}
+
 module.exports = {
+  formatKpiValue,
+  formatStatus,
   APPROVAL_NOTE_MAX_CHARS,
-  DEFAULT_BACKLOG_TARGET_CARDS,
   approvalNote,
   buildApprovals,
   resolveRange,
   buildDue,
-  buildFlow,
   formatHandoffs,
   prioritize,
   planChecks,

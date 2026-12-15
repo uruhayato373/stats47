@@ -142,14 +142,12 @@ export function cardIdForType(type) {
 }
 
 /**
- * しきい値を超えた型ごとに backlog カードを 1 枚作る。同じ型のカードが開いていれば作らない。
+ * しきい値を超えた型ごとに起票の案を 1 つ作る (載せるかどうかは backlog-intake.cjs が決める)。
  * 型を決められない指摘 (unclassified / other) は格上げの対象にしない。
  */
-export function planPatternCards(aggregate, { openIds, today, minArticles, types, ledgerPath }) {
-  const open = new Set(openIds);
+export function planPatternCards(aggregate, { today, minArticles, types, ledgerPath }) {
   return aggregate
     .filter((entry) => entry.articles >= minArticles && !UNPROMOTABLE.has(entry.type))
-    .filter((entry) => !open.has(cardIdForType(entry.type)))
     .map((entry) => {
       const id = cardIdForType(entry.type);
       const label = types[entry.type]?.label ?? entry.type;

@@ -262,12 +262,28 @@ export interface UiCardRefs {
 
 export interface PlannedCard {
   id: string;
-  template: string;
+  /** カードの単位: 機械の指摘は検査項目、Claude の指摘はページの種類 */
+  unit: string;
   keys: string[];
+  /** error / high を含む。起票の枚数の上限の外に置く */
+  critical: boolean;
   markdown: string;
 }
 
-/** ページの種類ごとに 1 枚。開いているカードがある種類は、消化されるまで次を出さない。 */
+/** この重さ以上を重大として扱う (SEVERITY_RANK) */
+const CRITICAL_RANK = 3;
+/** Claude の指摘のうち、カードにする最小の重さ。low だけのページは queue に残して様子を見る */
+const AGENT_FILE_RANK = 2;
+const rankOf = (f: UiFinding) => SEVERITY_RANK[f.severity] ?? 0;
+
+/**
+ * カードの単位。機械の指摘は同じ検査項目をページの種類をまたいで 1 枚にまとめる。直す場所は共通部品・テンプレート・
+ * 生成元で、ページの種類ごとに分けると 1 つの部品の不具合が何枚ものカードになる (2026-11-30 の週は 17 枚)。
+ * Claude の指摘は 1 件の中に別々の原因が混ざるので、ページの種類のままにする。
+ */
+const cardUnit = (f: UiFinding) => (f.source === "machine" && f.metric_key ? `CAUSE-${f.metric_key}` : f.template);
+
+/** 起票の案を重い順に並べて返す。載せる枚数の上限と、閉じたカードとの照合は backlog-intake.cjs が持つ。 */
 export function planUiCards({
   queue,
   openIds,
@@ -281,22 +297,35 @@ export function planUiCards({
   screenshotBaseUrl: string;
   refs: UiCardRefs;
 }): PlannedCard[] {
-  const pendingByTemplate = new Map<string, UiFinding[]>();
+  const pendingByUnit = new Map<string, UiFinding[]>();
   for (const f of queue) {
-    if (f.status === "pending") pendingByTemplate.set(f.template, [...(pendingByTemplate.get(f.template) ?? []), f]);
+    if (f.status !== "pending" || (f.source === "agent" && rankOf(f) < AGENT_FILE_RANK)) continue;
+    pendingByUnit.set(cardUnit(f), [...(pendingByUnit.get(cardUnit(f)) ?? []), f]);
   }
-  const cards: PlannedCard[] = [];
-  for (const [template, findings] of [...pendingByTemplate].sort(([a], [b]) => a.localeCompare(b))) {
-    const prefix = `${CARD_PREFIX}-${cardSlug(template)}-`;
+  const plans: Array<{ card: PlannedCard; rank: number; count: number; firstSeen: string }> = [];
+  for (const [unit, findings] of pendingByUnit) {
+    const prefix = `${CARD_PREFIX}-${cardSlug(unit)}-`;
     // 前方一致にしない: `UI-FIX-RANKING-` は variants のカード `UI-FIX-RANKING-OLD-2YEARS-<日付>` にも一致してしまう
     if (openIds.some((id) => id.startsWith(prefix) && /^\d{8}$/.test(id.slice(prefix.length)))) continue;
-    const picked = findings
-      .sort((a, b) => (SEVERITY_RANK[b.severity] ?? 0) - (SEVERITY_RANK[a.severity] ?? 0) || a.key.localeCompare(b.key))
-      .slice(0, BATCH_SIZE);
+    const sorted = [...findings].sort((a, b) => rankOf(b) - rankOf(a) || a.key.localeCompare(b.key));
+    const picked = sorted.slice(0, BATCH_SIZE);
     const id = `${prefix}${today.replaceAll("-", "")}`;
-    cards.push({ id, template, keys: picked.map((f) => f.key), markdown: renderCard(id, template, picked, today, screenshotBaseUrl, refs) });
+    plans.push({
+      rank: rankOf(sorted[0]),
+      count: findings.length,
+      firstSeen: findings.map((f) => f.first_seen).sort()[0],
+      card: {
+        id,
+        unit,
+        keys: picked.map((f) => f.key),
+        critical: rankOf(sorted[0]) >= CRITICAL_RANK,
+        markdown: renderCard(id, unit, picked, findings.length, today, screenshotBaseUrl, refs),
+      },
+    });
   }
-  return cards;
+  return plans
+    .sort((a, b) => b.rank - a.rank || b.count - a.count || a.firstSeen.localeCompare(b.firstSeen) || a.card.id.localeCompare(b.card.id))
+    .map((p) => p.card);
 }
 
 const hasMetric = (findings: readonly UiFinding[], metric: string) =>
@@ -346,10 +375,25 @@ export function semanticFixGuide(findings: readonly UiFinding[]): string[] {
   ];
 }
 
-function renderCard(id: string, template: string, findings: UiFinding[], today: string, screenshotBaseUrl: string, refs: UiCardRefs): string {
+function renderCard(
+  id: string,
+  unit: string,
+  findings: UiFinding[],
+  total: number,
+  today: string,
+  screenshotBaseUrl: string,
+  refs: UiCardRefs,
+): string {
+  const templates = [...new Set(findings.map((f) => f.template))];
+  const metric = findings[0].source === "machine" ? findings[0].metric_key : null;
+  const subject = metric ? `\`${metric}\` (${templates.join("・")})` : unit;
   const file = batchPath(id);
-  const shots = ["mobile-390", "desktop-1440"]
-    .map((device) => `[${device}](${screenshotBaseUrl}/state/page-quality/screenshots/latest/${template}-${device}.png)`)
+  const shots = templates
+    .flatMap((template) =>
+      ["mobile-390", "desktop-1440"].map(
+        (device) => `[${template} ${device}](${screenshotBaseUrl}/state/page-quality/screenshots/latest/${template}-${device}.png)`,
+      ),
+    )
     .join(" / ");
   const target = (f: UiFinding) => {
     const head = f.source === "machine" ? `\`${f.key}\` — ${f.detail}` : `\`${f.key}\` (Claude の確認)`;
@@ -358,7 +402,7 @@ function renderCard(id: string, template: string, findings: UiFinding[], today: 
     return [`  - ${head}`, ...agentLines, ...reopened];
   };
   return [
-    `### [${id}] UI 是正: ${template} の週次 UI 検査の指摘 ${findings.length} 件を直す`,
+    `### [${id}] UI 是正: ${subject} の週次 UI 検査の指摘 ${findings.length} 件を直す`,
     "",
     `タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:${refs.cli} --assert-handled ${file}] [起票:${today}] [領域:サイト]`,
     "",
@@ -366,6 +410,10 @@ function renderCard(id: string, template: string, findings: UiFinding[], today: 
     `- **スクショ (最新の週次)**: ${shots}。検査の詳細は \`${datasetDir("page-quality.metrics")}/LATEST.md\`。`,
     "- **対象**:",
     ...findings.flatMap(target),
+    ...(total > findings.length ? [`  - (同じ検査項目の指摘は全部で ${total} 件。残りは queue にあり、原因を直せば次の週次で一緒に消える)`] : []),
+    ...(metric
+      ? ["- **まとめ方**: 同じ検査項目の指摘を 1 枚にした。まず共通の原因 (部品・テンプレート・生成元) を探し、原因が分かれるときは原因ごとに直して、key ごとに記録する。"]
+      : []),
     ...chartFixGuide(findings, file, refs),
     ...lineGridFixGuide(findings, refs),
     ...semanticFixGuide(findings),
@@ -374,19 +422,6 @@ function renderCard(id: string, template: string, findings: UiFinding[], today: 
     "- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。",
     "- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。",
   ].join("\n");
-}
-
-/** tier 見出し (🟡) の直後にカードを差し込む。見出しが無ければ差し込まない。 */
-export function insertCards(backlogText: string, cards: readonly PlannedCard[]): { text: string; inserted: string[] } {
-  const lines = backlogText.split("\n");
-  const inserted: string[] = [];
-  for (const card of cards) {
-    const heading = lines.findIndex((line) => line.startsWith("## 🟡"));
-    if (heading < 0) continue;
-    lines.splice(heading + 1, 0, "", ...card.markdown.split("\n"));
-    inserted.push(card.id);
-  }
-  return { text: lines.join("\n"), inserted };
 }
 
 /** 対応するカードが閉じた batch ファイル名。 */

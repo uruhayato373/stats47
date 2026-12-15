@@ -29,7 +29,10 @@ const LEDGER_VERSION = 1;
 const OUTCOMES = new Set(['completed', 'failed', 'escalated', 'deferred', 'skipped']);
 
 /** 台帳の item が取りうる状態 */
-const STATUSES = new Set(['open', 'completed', 'quarantined', 'needs-owner']);
+const STATUSES = new Set(['open', 'completed', 'quarantined', 'needs-owner', 'merged', 'dropped']);
+
+/** 実装を伴わずにカードを閉じた理由。完了と混ぜない (起票の選別は packages/ops/src/management/backlog-intake.cjs) */
+const RESOLUTIONS = new Set(['merged', 'dropped']);
 
 function emptyLedger() {
   return { version: LEDGER_VERSION, updatedAt: null, items: {} };
@@ -54,12 +57,10 @@ function normalizeLedger(raw) {
       sourceFile: typeof item.sourceFile === 'string' ? item.sourceFile : null,
       title: typeof item.title === 'string' ? item.title : null,
       attempts: Array.isArray(item.attempts) ? item.attempts : [],
-      quarantine:
-        item.quarantine && typeof item.quarantine === 'object'
-          ? item.quarantine
-          : { failCount: 0, lastReason: null, since: null },
+      quarantine: { failCount: 0, lastReason: null, since: null, ...item.quarantine },
       reclassifiedFrom: Array.isArray(item.reclassifiedFrom) ? item.reclassifiedFrom : [],
       completedAt: typeof item.completedAt === 'string' ? item.completedAt : null,
+      ...(item.resolution && typeof item.resolution === 'object' ? { resolution: item.resolution } : {}),
     };
   }
   return { ledger: { version: LEDGER_VERSION, updatedAt: raw.updatedAt ?? null, items }, recovered: false };
@@ -97,7 +98,8 @@ function recordAttempt(ledger, attempt, quarantineThreshold) {
   }
 
   const next = { ...ledger, items: { ...ledger.items } };
-  const prev = next.items[attempt.id] ?? {
+  // 再び着手したら、前の統合・見送りは今の状態ではない (履歴は git に残る)
+  const { resolution: _closed, ...prev } = next.items[attempt.id] ?? {
     class: null,
     status: 'open',
     sourceFile: null,
@@ -169,6 +171,40 @@ function recordAttempt(ledger, attempt, quarantineThreshold) {
   next.updatedAt = attempt.at;
 
   return { ledger: next, item: next.items[attempt.id], quarantined };
+}
+
+/**
+ * 統合・見送りで閉じたことを残す。理由は必須で、統合は行き先、見送りは再検討の条件も必須。
+ * @param {{id:string, state:'merged'|'dropped', at:string, reason:string, into?:string, reopenWhen?:string, evidence?:string, filed?:string|null, title?:string|null}} input
+ */
+function recordResolution(ledger, { id, state, at, reason, into, reopenWhen, evidence, filed, title }) {
+  if (!id || !at) throw new Error('recordResolution: id と at が要る');
+  if (!RESOLUTIONS.has(state)) throw new Error(`recordResolution: 未知の state: ${state}`);
+  if (!reason?.trim()) throw new Error(`${id}: 閉じる理由が要る`);
+  if (state === 'merged' && (!into || into === id)) throw new Error(`${id}: 統合先の ID が要る`);
+  if (state === 'dropped' && !reopenWhen?.trim()) throw new Error(`${id}: 見送りには再検討の条件が要る`);
+  const prev = normalizeLedger({ items: { [id]: ledger.items[id] ?? {} } }).ledger.items[id];
+  const resolution = {
+    at,
+    reason,
+    ...(into ? { into } : {}),
+    ...(reopenWhen ? { reopenWhen } : {}),
+    ...(evidence ? { evidence } : {}),
+    ...(filed ? { filed } : {}),
+  };
+  const item = { ...prev, title: title ?? prev.title, status: state, resolution };
+  return { ...ledger, updatedAt: at, items: { ...ledger.items, [id]: item } };
+}
+
+/**
+ * 台帳の書き出し。1 件 1 行にし、空の値を省く (読むときに normalizeLedger が戻す)。
+ * 字下げした JSON は 1 か月に約 200KB 増え、2026-12-15 に 709KB でリポジトリの 1 ファイル上限 (1 MiB) に近づいていた。
+ */
+function serializeLedger(ledger) {
+  const compact = (_key, value) => (value === null || (Array.isArray(value) && value.length === 0) ? undefined : value);
+  const rows = Object.entries(ledger.items).map(([id, item]) => `${JSON.stringify(id)}: ${JSON.stringify(item, compact)}`);
+  const head = `{\n"version": ${JSON.stringify(ledger.version)},\n"updatedAt": ${JSON.stringify(ledger.updatedAt)},\n"items": {`;
+  return `${head}${rows.length ? `\n${rows.join(',\n')}\n` : ''}}\n}\n`;
 }
 
 /** quarantine 中で queue から外すべき ID の集合 */
@@ -248,6 +284,8 @@ module.exports = {
   emptyLedger,
   normalizeLedger,
   recordAttempt,
+  recordResolution,
+  serializeLedger,
   quarantinedIds,
   hasPassingGate,
   latestAttemptPassedGate,

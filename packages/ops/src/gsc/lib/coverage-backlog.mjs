@@ -75,6 +75,9 @@ export const CARD_ACTIONS = {
   },
 };
 
+/** 本番で壊れている action。起票の枚数の上限の外に置く */
+const CRITICAL_TIER = "🔴";
+
 const dateId = (today) => today.replaceAll("-", "");
 
 export const batchPath = (id) => `${BATCH_DIR}/${id}.txt`;
@@ -97,7 +100,7 @@ export function planCoverageCards({ queue, openIds, today, refs }) {
       .slice(0, BATCH_SIZE);
     if (!urls.length) continue;
     const id = `${prefix}${dateId(today)}`;
-    cards.push({ id, action, tier: def.tier, urls, markdown: renderCard({ id, def, urls, queue, today, refs }) });
+    cards.push({ id, action, tier: def.tier, critical: def.tier === CRITICAL_TIER, urls, markdown: renderCard({ id, def, urls, queue, today, refs }) });
   }
   return cards;
 }
@@ -126,19 +129,6 @@ function renderCard({ id, def, urls, queue, today, refs }) {
     "- **停止条件**: Indexing API を使わない。本番 deploy・R2 push をしない。判断できない URL は pending のまま残し、このカードを消さない。",
     "- **完了条件**: 検証コマンドが exit 0 (全 URL が pending でなく、done 以外は理由 note 付き)。",
   ].join("\n");
-}
-
-/** tier 見出しの直後にカードを差し込む。見出しが無い tier のカードは差し込まない。 */
-export function insertCards(backlogText, cards) {
-  const lines = backlogText.split("\n");
-  const inserted = [];
-  for (const card of cards) {
-    const heading = lines.findIndex((line) => line.startsWith(`## ${card.tier}`));
-    if (heading < 0) continue;
-    lines.splice(heading + 1, 0, "", ...card.markdown.split("\n"));
-    inserted.push(card.id);
-  }
-  return { text: lines.join("\n"), inserted };
 }
 
 /** 対応するカードが消えた (完了した) batch ファイル名を返す。 */

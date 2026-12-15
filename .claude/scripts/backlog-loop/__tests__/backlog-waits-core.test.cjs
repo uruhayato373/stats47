@@ -12,6 +12,7 @@ const test = require('node:test');
 
 const { parseAnnual, parseBacklog } = require('../../../../packages/ops/src/management/backlog-lib.cjs');
 const core = require('../backlog-waits-core.cjs');
+const { buildFlow } = require('../../../../packages/ops/src/management/backlog-kpi.cjs');
 
 const BACKLOG = [
   '## 🔴 高',
@@ -134,7 +135,7 @@ test('流入は残っているカードの起票週、流出は台帳の complet
     'OPEN-01': { status: 'open', class: 'impl-small', attempts: [{ at: '2026-11-10T00:00:00.000Z' }] },
     'QUAR-01': { status: 'quarantined', class: 'impl-small', completedAt: '2026-11-10T00:00:00.000Z' },
   };
-  const flow = core.buildFlow({
+  const flow = buildFlow({
     backlogCards: parseBacklog(BACKLOG),
     annualCards: parseAnnual(ANNUAL),
     ledgerItems,
@@ -150,7 +151,7 @@ test('流入は残っているカードの起票週、流出は台帳の complet
 });
 
 test('総枚数は backlog だけで目安と比べ、待ちの理由ごとと DG093 の古いカードを数える', () => {
-  const flow = core.buildFlow({
+  const flow = buildFlow({
     backlogCards: parseBacklog(BACKLOG),
     annualCards: parseAnnual(ANNUAL),
     ledgerItems: {},
@@ -161,18 +162,18 @@ test('総枚数は backlog だけで目安と比べ、待ちの理由ごとと D
   assert.equal(flow.total, 7);
   assert.equal(flow.annualTotal, 2);
   assert.equal(flow.overTarget, true);
-  assert.equal(core.buildFlow({ backlogCards: parseBacklog(BACKLOG), annualCards: [], ledgerItems: {}, today: '2026-11-17', weeks: 1 }).target, 200);
+  assert.equal(buildFlow({ backlogCards: parseBacklog(BACKLOG), annualCards: [], ledgerItems: {}, today: '2026-11-17', weeks: 1 }).target, 200);
   assert.deepEqual(flow.byWait, { 承認: 4, 時期: 0, 観測: 0, ログイン: 1, 判断: 1, なし: 2 });
   // 起票 30 日超で、待ち・実行の宣言・外部作業のどれも無いのは OLD-OWNERLESS-01 だけ (sweep と承認待ちは持ち主がいる)
   assert.equal(flow.untriagedStale, 1);
   assert.match(core.formatFlow(flow), /7 \/ 目安 6 \(1 枚超過\)/);
-  assert.throws(() => core.buildFlow({ backlogCards: [], annualCards: [], ledgerItems: {}, today: '2026-11-17', weeks: 0 }), /weeks/);
+  assert.throws(() => buildFlow({ backlogCards: [], annualCards: [], ledgerItems: {}, today: '2026-11-17', weeks: 0 }), /weeks/);
 });
 
 test('削除済みの起票も1回だけ数え、再起票の整理を以前の実装と混同しない', () => {
   const at = '2026-11-10T01:00:00Z';
   const filed = '2026-11-09';
-  const flow = core.buildFlow({
+  const flow = buildFlow({
     backlogCards: [{id:'A-01', waits:[], filed}], annualCards: [], today: '2026-11-13', weeks: 1,
     ledgerItems: {
       'A-01': { status: 'completed', class:'stale', attempts: [
@@ -186,7 +187,7 @@ test('削除済みの起票も1回だけ数え、再起票の整理を以前の�
   });
   assert.equal(flow.weeks[0].filed, 2);
   assert.equal(flow.weeks[0].closed, 3);
-  assert.deepEqual(flow.outcomes[0], { week:'2026-W46', delivered:1, cleanup:1, other:1 });
+  assert.deepEqual(flow.outcomes[0], { week:'2026-W46', delivered:1, cleanup:1, merged:0, dropped:0, other:1 });
 });
 
 test('自動検査は固定リストとの完全一致だけ。待ち・任意コマンド・重複を除外', () => {
