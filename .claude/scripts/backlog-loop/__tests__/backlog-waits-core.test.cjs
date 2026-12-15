@@ -223,7 +223,7 @@ test('週次候補は不具合、長期、検索を拾い、同じ着地・停�
 
 test('対話候補は凍結領域の通常作業を保留し、待ちなしの不具合を先にする', () => {
   const cards = ['改善','不具合','改善'].map((kind,i)=>({
-    kind,id:'C-'+i,lane:i ? 'サイト' : '凍結中',body:'',waits:[],filed:'2026-09-10',
+    kind,tier:'mid',id:'C-'+i,lane:i ? 'サイト' : '凍結中',body:'',waits:[],filed:'2026-09-10',
   }));
   const rows = cards.map(c=>({id:c.id,blocked:[],tier:'mid'}));
   const ordered = core.prioritize(cards,rows,{today:'2026-12-15',focus:['サイト'],

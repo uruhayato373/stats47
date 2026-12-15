@@ -104,6 +104,21 @@ export function createStore(root = ROOT) {
       return locked(() => edit(locate(id).source, (text, parse) => intake.appendLine(text, id, `- **観測 (${today})** ${note}`, parse)));
     },
 
+    /**
+     * 優先段・期日・進行中・待ちを変える。理由が要る。置き場 (backlog / annual) は待ちの理由から決まる。
+     * 2 つの台帳をまたぐときは移す先を先に書く。間で落ちても消えず、二重の ID を検査が見つける。
+     */
+    update(id, change, reason, today = todayJst()) {
+      return locked(() => {
+        const texts = { backlog: readText(files.backlog.path), annual: readText(files.annual.path) };
+        const from = locate(id);
+        const next = intake.updateCard(texts, id, change, `- **変更 (${today})** ${reason}`);
+        const order = from.source === 'backlog' ? ['annual', 'backlog'] : ['backlog', 'annual'];
+        for (const source of order) if (next[source] !== texts[source]) writeFileAtomic(files[source].path, next[source]);
+        return { from, to: locate(id) };
+      });
+    },
+
     /** 統合: 旧 ID の行き先を実行台帳と親カードの両方に残し、旧カードを消す */
     merge(id, into, { reason, evidence, at = new Date().toISOString() }) {
       return locked(() => {

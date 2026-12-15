@@ -3,7 +3,7 @@
  * backlog の「承認待ちの一覧」「期日が来るカード」「流入と流出の数」を出す CLI。読むだけで、ファイルを書かない。
  *
  * 使い方 (npm run backlog:waits -- <サブコマンド> ...):
- *   status [--json]  いま判断すること・重大障害・進行中・KPI・起票元ごとの行き先 (管理画面 /plan/status と同じ値)
+ *   status [--json]  いま判断すること・優先段 🔴 の不具合・進行中・KPI・起票元ごとの行き先 (管理画面 /plan/status と同じ値)
  *   board [--weekly] [--aged] [--ready] [--limit N] 全体の優先順位・担当・最初の工程
  *   checks [--run] 事前に定めた共通の読取検査を一度ずつ実行
  *   handoff [--json]  レビューからの対話用の引継ぎを原票の優先順に表示
@@ -40,7 +40,7 @@ const CONFIG_PATH = '.claude/config/docs-governance.json';
 const LEDGER_PATH = '.claude/state/backlog-loop/ledger.json';
 
 const USAGE = `使い方: node .claude/scripts/backlog-loop/backlog-waits.mjs <status|checks|board|handoff|approvals|due|flow> [オプション]
-  status [--json]  いま判断すること (最大 5 件)・重大障害・進行中・運用の KPI・起票元ごとの行き先
+  status [--json]  いま判断すること (最大 5 件)・優先段 🔴 の不具合・進行中・運用の KPI・起票元ごとの行き先
   checks [--run] [--weekly]  固定の読取検査以外は実行しない
   board [--weekly] [--aged] [--ready] [--limit N] [--json]
   handoff [--json]

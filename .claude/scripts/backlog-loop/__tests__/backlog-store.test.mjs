@@ -75,3 +75,11 @@ test('同じ監査を繰り返しても増えず、並行して起票しても�
   assert.equal(ids(store).length, PARALLEL + 1);
   assert.deepEqual(fs.readdirSync(todo).sort(), ['annual.md', 'backlog.md'], 'ロックと一時ファイルを残さない');
 });
+
+test('変更は理由の行を残して置き場をまたいで移り、どちらの台帳でも 1 枚のまま', (t) => {
+  const { store } = fixture(t, cardText('A-01'));
+  assert.equal(store.update('A-01', { waits: ['観測'], due: '2027-01-09' }, '実測 3 件', '2026-12-15').to.source, 'annual');
+  assert.match(store.locate('A-01').body, /変更 \(2026-12-15\)\*\* 実測 3 件/);
+  assert.equal(store.update('A-01', { waits: [], tier: 'high' }, '戻す').to.tier, 'high');
+  assert.deepEqual(ids(store), ['A-01', 'ANNUAL-01']);
+});

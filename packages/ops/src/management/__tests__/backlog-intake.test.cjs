@@ -104,3 +104,28 @@ test('統合・見送りの ID が理由なしに戻っていれば見つけ、�
   const cards = cardsOf(card('A-01', 'a'), card('B-01', 'b', `- **再発** ${TODAY} に再検出`), card('C-01', 'c'));
   assert.deepEqual(intake.reappearedIds(cards, ledger).map((r) => r.id), ['A-01']);
 });
+
+test('優先段・期日・待ちの変更は置き場ごと移し、ほかのカードと起票日に触らず、理由の行を残す', () => {
+  const { parseAnnual } = require('../backlog-lib.cjs');
+  const filed = (id) => card(id, id).replace('[実行:対話]', '[実行:対話] [起票:2026-11-01] [進行中]');
+  const texts = { backlog: backlog(filed('A-01'), filed('B-01')), annual: `# a\n\n## 2026-12\n\n${card('Y-01', 'y')}\n## 2027-03\n\n${card('Z-01', 'z')}` };
+  const at = (t, id) => [...parseBacklog(t.backlog), ...parseAnnual(t.annual)].filter((c) => c.id === id);
+
+  const low = intake.updateCard(texts, 'A-01', { tier: 'low', wip: false }, '- **変更** 根拠なし');
+  assert.deepEqual([at(low, 'A-01')[0].tier, at(low, 'A-01')[0].wip, at(low, 'A-01')[0].filed], ['low', false, '2026-11-01']);
+  assert.match(at(low, 'A-01')[0].body, /根拠なし$/);
+  assert.equal(low.annual, texts.annual);
+  assert.equal(at(low, 'B-01')[0].wip, true);
+
+  const watch = intake.updateCard(texts, 'B-01', { waits: ['観測'], due: '2027-01-09', wip: false }, '- **変更** x');
+  assert.deepEqual(parseBacklog(watch.backlog).map((c) => c.id), ['A-01']);
+  assert.deepEqual(parseAnnual(watch.annual).map((c) => [c.id, c.month]), [['Y-01', '2026-12'], ['B-01', '2027-01'], ['Z-01', '2027-03']]);
+  const back = intake.updateCard(watch, 'B-01', { waits: [] }, '- **変更** 戻す');
+  assert.deepEqual([at(back, 'B-01').length, at(back, 'B-01')[0].tier, at(back, 'B-01')[0].waits], [1, 'mid', []]);
+
+  const stay = intake.updateCard(texts, 'A-01', { due: '2026-12-20' }, '- **変更** y');
+  const inserted = stay.backlog.split('\n').filter((l) => !texts.backlog.split('\n').includes(l));
+  assert.deepEqual(inserted.length, 2, 'タグ行と理由の行だけが変わる');
+  assert.equal(stay.backlog.split('\n').length, texts.backlog.split('\n').length + 1);
+  assert.throws(() => intake.updateCard(texts, 'A-01', { waits: ['観測'] }, 'x'), /期日が要る/);
+});

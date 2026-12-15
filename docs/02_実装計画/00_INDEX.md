@@ -35,6 +35,7 @@ tags: [実装計画]
 | [`47_GeoAI事業M1実装仕様.md`](./47_GeoAI%E4%BA%8B%E6%A5%ADM1%E5%AE%9F%E8%A3%85%E4%BB%95%E6%A7%98.md) | GeoAI事業M1実装仕様 | `active` | `null` |
 | [`48_e-Statカタログ実装仕様.md`](./48_e-Stat%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0%E5%AE%9F%E8%A3%85%E4%BB%95%E6%A7%98.md) | e-Statカタログ実装仕様 | `active` | `ESTAT-TABLE-SNAPSHOTS-01` |
 | [`49_補助金の根拠データとAIノウハウ展開仕様.md`](./49_%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%AE%E6%A0%B9%E6%8B%A0%E3%83%87%E3%83%BC%E3%82%BF%E3%81%A8AI%E3%83%8E%E3%82%A6%E3%83%8F%E3%82%A6%E5%B1%95%E9%96%8B%E4%BB%95%E6%A7%98.md) | 補助金の根拠データとAIノウハウ展開仕様 | `active` | `KNOWHOW-SUBSIDY-EVIDENCE-01` |
+| [`50_バックログ管理基盤の再設計.md`](./50_%E3%83%90%E3%83%83%E3%82%AF%E3%83%AD%E3%82%B0%E7%AE%A1%E7%90%86%E5%9F%BA%E7%9B%A4%E3%81%AE%E5%86%8D%E8%A8%AD%E8%A8%88.md) | バックログ管理基盤の再設計 | `active` | `CYCLE-HEALTH-01` |
 <!-- docs-governance:active-plans:end -->
 
 ## 関連（このフォルダ外の正典）

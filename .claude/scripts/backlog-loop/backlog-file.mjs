@@ -8,6 +8,8 @@
  *                           [--tier high|mid|low|hold] [--due D] [--waits 承認,ログイン] [--verify CMD] [--source 名前]
  *                           [--new-because 違い] [--reopen-because 理由] [--critical] [--dry-run]
  *   npm run backlog -- observe --id X --note 見えたこと
+ *   npm run backlog -- update --id X --reason 実測か決定 [--tier high|mid|low|hold] [--due D] [--wip on|off] [--waits 観測|none]
+ *                           待ちの理由が時期・観測なら年間計画へ、それ以外は backlog へ、置き場も移す
  *   npm run backlog -- merge --id 旧 --into 親 --reason 理由 [--evidence 根拠]
  *   npm run backlog -- drop --id X --reason 理由 --reopen-when 日付か条件 [--evidence 根拠]
  *   npm run backlog -- done --id X --class C --gate-commands "a,b" --gate-pass --evidence 根拠 [--model M]
@@ -28,7 +30,7 @@ const { closureOf, resolveMergedId, TIER_EMOJI } = require('../../../packages/op
 
 const HELD_EXIT = 3;
 const STRING_OPTIONS = ['id', 'title', 'body-file', 'category', 'kind', 'executor', 'lane', 'tier', 'due', 'waits', 'verify',
-  'source', 'new-because', 'reopen-because', 'note', 'into', 'reason', 'reopen-when', 'evidence',
+  'source', 'new-because', 'reopen-because', 'note', 'into', 'reason', 'reopen-when', 'evidence', 'wip',
   'class', 'outcome', 'gate-commands', 'model', 'effort', 'run-id', 'turns', 'cost-usd', 'follow-ups'];
 
 function need(values, names) {
@@ -67,6 +69,22 @@ function draftOf(values) {
     critical: values.critical,
     markdown: `### [${values.id}] ${values.title}\nタグ: ${tags.map((t) => `[${t}]`).join(' ')}\n\n${body}${source}`,
   };
+}
+
+function changeOf(values) {
+  const change = {};
+  if (values.tier) { oneOf('tier', values.tier, Object.keys(TIER_EMOJI)); change.tier = values.tier; }
+  if (values.due) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(values.due)) throw new Error(`--due は YYYY-MM-DD: ${values.due}`);
+    change.due = values.due;
+  }
+  if (values.wip) { oneOf('wip', values.wip, ['on', 'off']); change.wip = values.wip === 'on'; }
+  if (values.waits) {
+    change.waits = values.waits === 'none' ? [] : values.waits.split(',').map((w) => w.trim());
+    for (const w of change.waits) oneOf('waits', w, lib.WAITS);
+  }
+  if (!Object.keys(change).length) throw new Error('変える軸が無い (--tier / --due / --wip / --waits)');
+  return change;
 }
 
 function explain(decision, id) {
@@ -124,6 +142,12 @@ function main() {
     console.log(store.observe(values.id, values.note) ? `追記した: ${values.id}` : `同じ観測が既にある: ${values.id}`);
     return 0;
   }
+  if (command === 'update') {
+    need(values, ['id', 'reason']);
+    const { to } = store.update(values.id, changeOf(values), values.reason);
+    console.log(`変えた: ${to.id} (${to.source}・期日 ${to.due ?? 'なし'}・待ち ${to.waits.join('/') || 'なし'}${to.wip ? '・進行中' : ''})`);
+    return 0;
+  }
   if (command === 'merge') {
     need(values, ['id', 'into', 'reason']);
     store.merge(values.id, values.into, values);
@@ -145,7 +169,7 @@ function main() {
     console.log(`完了として閉じた: ${values.id}`);
     return 0;
   }
-  throw new Error('サブコマンドは show / search / file / observe / merge / drop / done');
+  throw new Error('サブコマンドは show / search / file / observe / update / merge / drop / done');
 }
 
 try {

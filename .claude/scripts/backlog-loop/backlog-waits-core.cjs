@@ -10,7 +10,7 @@
  */
 
 const backlogLib = require('../../../packages/ops/src/management/backlog-lib.cjs');
-const { DEFAULT_UNTRIAGED_MAX_AGE_DAYS, isIsoDate, isUntriagedStale } = require('../../../packages/ops/src/management/backlog-kpi.cjs');
+const { DEFAULT_UNTRIAGED_MAX_AGE_DAYS, formatKpiValue, isIsoDate, isUntriagedStale } = require('../../../packages/ops/src/management/backlog-kpi.cjs');
 const { addDays, isoWeekOf, isoWeekRange } = require('../../../packages/ops/src/metrics/periods.mjs');
 
 /** 承認の表で「何を承認するか」として本文から抜き出す行の目印 */
@@ -259,18 +259,12 @@ function formatFlow(flow) {
 
 const KPI_MARK = { true: '達成', false: '未達', null: '—' };
 
-function formatKpiValue(kpi) {
-  if (kpi.value === null) return '未測定';
-  if (/Ratio$|Rate$/.test(kpi.key)) return `${(kpi.value * 100).toFixed(0)}%`;
-  return Number.isInteger(kpi.value) ? String(kpi.value) : kpi.value.toFixed(1);
-}
-
 function formatStatus(s) {
   const list = (rows) => (rows.length ? rows.map((r) => `- \`${r.id}\` ${r.title}${r.due ? ` (期日 ${r.due})` : ''}`) : ['- なし']);
   const { now } = s;
   return [
     `## いま判断すること (${now.decisions.shown.length} / ${now.decisions.total} 件)`, '', ...list(now.decisions.shown), '',
-    `## 重大障害 (${now.critical.length} 件)`, '', ...list(now.critical), '',
+    `## 優先段 🔴 の不具合 (${now.critical.length} 件)`, '', ...list(now.critical), '',
     `## 進行中 (${now.wip.length} / 上限 ${s.limits.wip})`, '', ...list(now.wip), '',
     `自動で進められる ${now.automatic.length} / オーナーの操作待ち ${now.ownerActions.length} / 効果の判定待ち ${now.measuring.effects} / 結果の確認待ち ${now.measuring.checks} / 期限超過 ${now.overdue.length + now.overdueEffects.length} / 長期滞留 ${now.aged.length}`,
     '', '## 運用の KPI', '', '| 指標 | 値 | 目標 | 判定 | 内訳 |', '|---|---:|---|---|---|',
@@ -281,7 +275,6 @@ function formatStatus(s) {
 }
 
 module.exports = {
-  formatKpiValue,
   formatStatus,
   APPROVAL_NOTE_MAX_CHARS,
   approvalNote,

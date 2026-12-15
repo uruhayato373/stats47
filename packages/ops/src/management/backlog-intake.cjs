@@ -13,7 +13,7 @@
  * 正典: `.claude/rules/todo-standards.md` §7
  */
 
-const { fenceTracker, openBacklogIds, parseBacklog, TIER } = require('./backlog-lib.cjs');
+const { fenceTracker, openBacklogIds, parseAnnual, parseBacklog, TIER, WAIT_PLACEMENT } = require('./backlog-lib.cjs');
 
 /** 題がこの値以上似ていれば「同じ仕事かもしれない」として示す (文字 2 つ組の Dice 係数) */
 const SIMILAR_TITLE_MIN = 0.5;
@@ -210,6 +210,65 @@ function removeCard(text, id, parse = parseBacklog) {
   return [...head, '', ...tail].join('\n');
 }
 
+/** 年間計画の `## YYYY-MM` の直後にカードを差し込む。月の見出しが無ければ、月の順になる位置に作る */
+function insertAnnualCard(text, month, markdown) {
+  const lines = String(text).split('\n');
+  const heading = `## ${month}`;
+  let at = lines.findIndex((l) => l.trim() === heading);
+  if (at < 0) {
+    const later = lines.findIndex((l) => /^## \d{4}-\d{2}$/.test(l.trim()) && l.trim() > heading);
+    at = later < 0 ? lines.length : later;
+    lines.splice(at, 0, heading, '');
+  }
+  lines.splice(at + 1, 0, '', ...markdown.split('\n'));
+  return lines.join('\n');
+}
+
+/** タグ行の 1 軸を差し替える。values が空なら消す */
+function setTag(tagLine, pattern, values) {
+  return [tagLine.replace(pattern, ''), ...values].join(' ').replace(/ {2,}/g, ' ').trimEnd();
+}
+
+/**
+ * 開いたカードの優先段・期日・進行中・待ちを変え、置き場も合わせる。理由の行 (note) を必ず残す。
+ * 置き場は待ちの理由から決まる: 時期・観測を待つものは年間計画の期日の月、それ以外は backlog の優先段。起票日は変えない。
+ *
+ * @param {{backlog:string, annual:string}} texts
+ * @param {string} id
+ * @param {{tier?:string, due?:string|null, wip?:boolean, waits?:string[]}} change tier は high/mid/low/hold。書かない軸は変えない
+ * @param {string} note カードの末尾に足す行
+ */
+function updateCard(texts, id, change, note) {
+  const source = parseBacklog(texts.backlog).some((c) => c.id === id) ? 'backlog' : 'annual';
+  const parse = source === 'backlog' ? parseBacklog : parseAnnual;
+  const card = cardById(texts[source], id, parse);
+  const waits = change.waits ?? card.waits;
+  const due = change.due === undefined ? card.due : change.due;
+  const target = waits.some((w) => WAIT_PLACEMENT[w]) ? 'annual' : 'backlog';
+  if (target === 'annual' && !ISO_DATE.test(due ?? '')) throw new Error(`${id}: [待ち:${waits.join('/')}] には期日が要る`);
+
+  const all = String(texts[source]).split('\n');
+  const lines = all.slice(card.startLine - 1, card.endLine);
+  const tagAt = lines.findIndex((l) => l.startsWith('タグ:'));
+  if (tagAt < 0) throw new Error(`${id}: タグ行が無い`);
+  if (change.due !== undefined) lines[tagAt] = setTag(lines[tagAt], /\[期日:[^\]]*\]/g, due ? [`[期日:${due}]`] : []);
+  if (change.wip !== undefined) lines[tagAt] = setTag(lines[tagAt], /\[進行中\]/g, change.wip ? ['[進行中]'] : []);
+  if (change.waits) lines[tagAt] = setTag(lines[tagAt], /\[待ち:[^\]]*\]/g, waits.map((w) => `[待ち:${w}]`));
+  const markdown = [...lines, note].join('\n');
+
+  const tier = change.tier ?? (source === 'backlog' ? card.tier : 'mid');
+  const moves = source !== target || (target === 'backlog' && tier !== card.tier) || (target === 'annual' && due.slice(0, 7) !== card.due?.slice(0, 7));
+  if (!moves) {
+    all.splice(card.startLine - 1, card.endLine - card.startLine + 1, ...lines, note);
+    return { ...texts, [source]: all.join('\n') };
+  }
+  const next = { ...texts, [source]: removeCard(texts[source], id, parse) };
+  if (target === 'annual') return { ...next, annual: insertAnnualCard(next.annual, due.slice(0, 7), markdown) };
+  const { text, inserted } = insertCards(next.backlog, [{ id, tier: TIER_EMOJI[tier], markdown }]);
+  if (!inserted.length) throw new Error(`${id}: 優先段 ${tier} の見出しが無い`);
+  return { ...next, backlog: text };
+}
+
 /** 既存のカードの末尾に 1 行足す。同じ行が既にあれば何もしない */
 function appendLine(text, id, line, parse = parseBacklog) {
   const card = cardById(text, id, parse);
@@ -261,4 +320,5 @@ module.exports = {
   similarCards,
   stableKey,
   titleSimilarity,
+  updateCard,
 };

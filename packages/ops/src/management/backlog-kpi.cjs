@@ -29,10 +29,12 @@ const CLEANUP_CLASSES = new Set(['inbox-triage', 'misconception-close', 'stale']
 /** 外の人・別の環境が持っている executor (待ちが明示されている) */
 const EXTERNAL_EXECUTORS = new Set(['ユーザー', 'windows', '別環境']);
 const OWNER_EXECUTOR = 'ユーザー';
+/** 実行待ちの列に入る優先段。🟢 は再開条件を待つ候補、🟣 はやるかどうかが未決 */
+const QUEUE_TIERS = new Set(['high', 'mid']);
 
 /** 運用の上限と目標 (2026-12-15 の依頼の暫定値)。実測を見て変えるときはここだけを直す */
 const KPI_WEEKS = 4;
-const TARGETS = { filedPerDelivered: 1, untriagedDays: 7, agedRatio: 0.1, mustRate: 0.8 };
+const TARGETS = { queue: 30, filedPerDelivered: 1, untriagedDays: 7, agedRatio: 0.1, mustRate: 0.8 };
 /** 起票日の分からない完了がこの割合を超えたら、起票の数を使う KPI を未測定にする */
 const MAX_UNKNOWN_FILED_SHARE = 0.1;
 const LIMITS = { wip: 3, ownerDecisions: 5 };
@@ -48,10 +50,10 @@ const isDelivered = (type, attempt) => DELIVERED_CLASSES.has(type) && Boolean(at
 
 /**
  * 誰も持っていない古いカードか (DG093)。外部作業 ([実行:ユーザー|windows|別環境])・[進行中]・[待ち:]・
- * 自動処理 ([実行:sweep|機械]) のどれかがあれば持ち主がいる。🟣 (判断待ちの tier) と起票日の無いカードは数えない。
+ * 自動処理 ([実行:sweep|機械]) のどれかがあれば持ち主がいる。🟣 (判断待ち)・🟢 (再開条件を待つ候補)・起票日の無いカードは数えない。
  */
 function isUntriagedStale(card, now, maxAgeDays) {
-  if (card.tier === 'hold' || card.wip || card.waits.length > 0) return false;
+  if (!QUEUE_TIERS.has(card.tier) || card.wip || card.waits.length > 0) return false;
   if (card.executor && (EXTERNAL_EXECUTORS.has(card.executor) || backlogLib.SELF_EXECUTABLE.has(card.executor))) return false;
   if (!isIsoDate(card.filed ?? '')) return false;
   return daysBetween(card.filed, now) > maxAgeDays;
@@ -157,7 +159,7 @@ const byPriority = (a, b) =>
   || backlogLib.TIER_ORDER[a.tier] - backlogLib.TIER_ORDER[b.tier]
   || String(a.due ?? '9999').localeCompare(String(b.due ?? '9999'))
   || String(a.filed ?? '9999').localeCompare(String(b.filed ?? '9999'));
-const brief = (c) => ({ id: c.id, title: c.title, tier: c.tier, kind: c.kind, lane: c.lane, filed: c.filed, due: c.due, waits: c.waits });
+const brief = (c) => ({ id: c.id, title: c.title, tier: c.tier, kind: c.kind, lane: c.lane, filed: c.filed, due: c.due, waits: c.waits, annual: Boolean(c.month) });
 
 function sourceOf(id, body = '') {
   const auto = AUTO_SOURCES.find(([prefix]) => String(id).startsWith(prefix));
@@ -235,7 +237,8 @@ function buildStatus({ backlogCards, annualCards, improvements, mustRatios, ledg
   const decisions = sorted.filter(needsDecision);
   const wip = sorted.filter((c) => c.wip);
   const aged = sorted.filter((c) => isUntriagedStale(c, today, maxAge));
-  const workable = backlogCards.filter((c) => !c.waits.length && c.tier !== 'hold' && !EXTERNAL_EXECUTORS.has(c.executor));
+  const workable = backlogCards.filter((c) => !c.waits.length && !c.wip && QUEUE_TIERS.has(c.tier) && !EXTERNAL_EXECUTORS.has(c.executor));
+  const candidates = backlogCards.filter((c) => c.tier === 'low').length;
   const unsorted = backlogCards.filter((c) => isUnsorted(c) && (!isIsoDate(c.filed ?? '') || daysBetween(c.filed, today) > TARGETS.untriagedDays));
   const pendingEffects = improvements.filter((r) => r.status === 'effect/pending');
   const overdueEffects = pendingEffects.filter((r) => isIsoDate(r.due) && r.due < today);
@@ -277,6 +280,7 @@ function buildStatus({ backlogCards, annualCards, improvements, mustRatios, ledg
       kpi('filedPerDelivered', '起票 ÷ 実装完了 (直近 4 週)', ratio, '1 以下', ratio !== null && ratio <= TARGETS.filedPerDelivered, `起票 ${filed} 以上・実装完了 ${delivered}${unknownFiled ? `・起票日の記録が無い完了 ${unknownFiled}` : ''}`),
       kpi('duplicates', '同じ原因の重複', duplicates, '0', duplicates === 0, '同じ検出元・同じキーの二重と、閉じた ID の戻り'),
       kpi('unsorted', `${TARGETS.untriagedDays} 日を超えた未選別`, unsorted.length, '0', unsorted.length === 0, '種類・実行・領域のどれかが無いカード'),
+      kpi('queue', '実行待ちの枚数', workable.length, `${TARGETS.queue} 程度`, workable.length <= TARGETS.queue, `ほかに再開条件を待つ候補 (🟢) が ${candidates} 枚`),
       kpi('agedRatio', `${maxAge} 日を超えた実行待ちの割合`, agedRatio, '10% 以下', agedRatio !== null && agedRatio <= TARGETS.agedRatio, `${aged.length} / ${workable.length} 枚`),
       kpi('mustRate', '週次の最優先の達成率 (直近 4 週)', mustRate, '80% 以上', mustRate !== null && mustRate >= TARGETS.mustRate, musts.map((m) => `${m.week} ${m.done}/${m.planned}`).join('・') || '週次レビューに記録が無い'),
       kpi('leadTime', '起票から実装完了までの日数 (中央値)', median(leads), null, null, `直近 ${KPI_WEEKS} 週・起票日の分かる ${leads.length} 枚`),
@@ -302,12 +306,20 @@ function readStatus(root, today) {
   });
 }
 
+/** KPI の値の表示。CLI・管理画面・通知で同じ書き方にする */
+function formatKpiValue(kpi) {
+  if (kpi.value === null) return '未測定';
+  if (/Ratio$|Rate$/.test(kpi.key)) return `${(kpi.value * 100).toFixed(0)}%`;
+  return Number.isInteger(kpi.value) ? String(kpi.value) : kpi.value.toFixed(1);
+}
+
 module.exports = {
   LIMITS,
   DEFAULT_UNTRIAGED_MAX_AGE_DAYS,
   buildFlow,
   buildStatus,
   daysBetween,
+  formatKpiValue,
   isIsoDate,
   isUntriagedStale,
   readStatus,
