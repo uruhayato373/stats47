@@ -58,7 +58,7 @@ async function post(url, text, { fetchImpl, wait }) {
  * @param {any[]} notifications buildNotifications の戻り値
  * @returns {Promise<{sent:string[], skipped:string[], failed:string[], keys:string[]}>}
  */
-export async function deliver(notifications, { env = process.env, fetchImpl = fetch, wait = (ms) => new Promise((r) => setTimeout(r, ms)) } = {}) {
+export async function deliver(notifications, { env = process.env, fetchImpl = fetch, onSent = (keys) => {}, wait = (ms) => new Promise((r) => setTimeout(r, ms)) } = {}) {
   const result = { sent: [], skipped: [], failed: [], keys: [] };
   for (const n of notifications) {
     const url = env[CHANNELS[n.kind].env];
@@ -72,6 +72,7 @@ export async function deliver(notifications, { env = process.env, fetchImpl = fe
     }
     try {
       await post(url, n.text, { fetchImpl, wait });
+      await onSent(n.keys);
       result.sent.push(n.kind);
       result.keys.push(...n.keys);
     } catch (error) {
@@ -125,10 +126,14 @@ async function main() {
   }
   try {
     const sent = readSent();
-    const result = await deliver(plan(sent));
-    if (result.keys.length) {
-      withFileLock(SENT_FILE, () => writeFileAtomic(SENT_FILE, `${JSON.stringify({ keys: [...sent, ...result.keys].slice(-SENT_KEEP) }, null, 2)}\n`));
-    }
+    const result = await deliver(plan(sent), {
+      onSent(keys) {
+        const now = new Date();
+        fs.utimesSync(lockDir, now, now);
+        sent.push(...keys);
+        withFileLock(SENT_FILE, () => writeFileAtomic(SENT_FILE, `${JSON.stringify({ keys: sent.slice(-SENT_KEEP) }, null, 2)}\n`));
+      },
+    });
     for (const line of result.skipped) console.log(`[slack] 飛ばした: ${line}`);
     for (const line of result.failed) console.error(`[slack] 送れなかった: ${line}`);
     console.log(`[slack] 送った ${result.sent.length} 通`);

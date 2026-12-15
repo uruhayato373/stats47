@@ -33,10 +33,7 @@ const item = (c) => {
   const title = isSensitive(c.title) ? "(題名は台帳で確認)" : escape(c.title);
   return `• ${title} \`${c.id}\`${c.due ? `（期日 ${c.due}）` : ""}`;
 };
-const list = (cards) => [
-  ...cards.slice(0, ITEMS_MAX).map(item),
-  ...(cards.length > ITEMS_MAX ? [`ほか ${cards.length - ITEMS_MAX} 件`] : []),
-];
+
 
 /**
  * 通知の案を作る。送る中身が無い種類は出さない。
@@ -50,25 +47,22 @@ export function buildNotifications(status, { formatKpiValue, week }, sentKeys = 
   const out = [];
 
   const { shown, total } = status.now.decisions;
-  // 新しい依頼が 1 件でも入ったときだけ送る。残りの催促は週次の報告に任せる
-  const decisionKeys = shown.map((c) => `decisions:${c.id}`);
-  if (decisionKeys.some((key) => !sent.has(key))) {
-    out.push({
-      kind: "decisions",
-      keys: decisionKeys.filter((key) => !sent.has(key)),
-      text: [`*判断の依頼 ${shown.length} 件* (待ちは全部で ${total} 件)`, ...list(shown), "可否は Claude Code のセッションで伝えてください。"].join("\n"),
-    });
+  // 表示した明細と登録するキーを同じ配列から作る。再起票は起票日で区別する。
+  function batches(kind, cards, heading, suffix = []) {
+    const key = (c) => kind + ":" + c.id + (c.filed ? ":" + c.filed : "");
+    const fresh = cards.filter((c) => !sent.has(key(c)));
+    for (let i = 0; i < fresh.length; i += ITEMS_MAX) {
+      const batch = fresh.slice(i, i + ITEMS_MAX);
+      out.push({
+        kind,
+        keys: batch.map(key),
+        text: [heading(batch.length), ...batch.map(item), ...suffix].join("\n"),
+      });
+    }
   }
-
-  // 障害は 1 枚ごとに 1 回。同じ回に見つかった分は 1 通にまとめる
-  const fresh = status.now.critical.filter((c) => !sent.has(`incidents:${c.id}`));
-  if (fresh.length) {
-    out.push({
-      kind: "incidents",
-      keys: fresh.map((c) => `incidents:${c.id}`),
-      text: [`*優先度の高い不具合 ${fresh.length} 件*`, ...list(fresh)].join("\n"),
-    });
-  }
+  batches("decisions", shown, (size) => "*判断の依頼 " + size + " 件* (待ちは全部で " + total + " 件)",
+    ["可否は運営セッションで伝えてください。"]);
+  batches("incidents", status.now.critical, (size) => "*優先度の高い不具合 " + size + " 件*");
 
   const weeklyKey = `weekly:${week}`;
   const result = status.flow.outcomes.find((r) => r.week === week);

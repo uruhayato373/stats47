@@ -53,3 +53,21 @@ test("週次の報告は終わった週を出し、実装完了と整理を分�
   assert.match(text, /未達の指標 9/);
   assert.doesNotMatch(text, /達成した指標|未測定の指標/);
 });
+
+test("12件は10件と2件に分け、成功した明細だけを除いて再試行する", () => {
+  for (const kind of ["critical", "decisions"]) {
+    const input = { [kind]: Array.from({ length: 12 }, (_, i) => card("D-" + i)) };
+    const parts = build(input).filter((n) => n.kind !== "weekly");
+    assert.deepEqual(parts.map((n) => n.keys.length), [10, 2]);
+    for (const n of parts) for (const key of n.keys) assert.ok(n.text.includes(key.split(":")[1]));
+    const retry = build(input, parts[0].keys);
+    assert.deepEqual(retry[0].keys, parts[1].keys);
+    assert.doesNotMatch(retry[0].text, /D-0\b/);
+  }
+});
+test("同じ ID で起票日が変わった再発を通知する", () => {
+  const issue = { ...card("BUG-2"), filed: "2026-12-01" };
+  const sent = build({ critical: [issue] }).flatMap((n) => n.keys);
+  assert.equal(build({ critical: [issue] }, sent).length, 0);
+  assert.equal(build({ critical: [{ ...issue, filed: "2026-12-15" }] }, sent).length, 1);
+});

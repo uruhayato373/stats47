@@ -239,7 +239,7 @@ quarantine されたエントリを戻すには、原因を潰したうえで 1 
 3. `node .claude/scripts/backlog-loop/notify-slack.mjs` で案を見てから `--send` で 1 回送る。
 4. 続けて使うなら `scripts/scheduled/weekly-saturday.sh` の最後の段に `--send` を足す (週次レビューの前に届く)。
 
-未設定の種類は飛ばして正常に終わる。送れたものだけ `.local/slack-notify/sent.json` に残すので、同じ内容は 2 回送らず、失敗した分は次の回に送る。
+未設定の種類は飛ばして正常に終わる。判断と障害は最大10件ずつに分け、届いた明細だけを1通ごとに `.local/slack-notify/sent.json` へ記録する。失敗した分は次の回に送る。同じIDでも起票日が変わったら再通知する。
 
 ---
 

@@ -56,3 +56,15 @@ test('送信済みの記録が無い・壊れているときは空として扱�
   fs.writeFileSync(file, '{');
   assert.deepEqual(readSent(file), []);
 });
+
+test('2通目が失敗しても1通目のキーは成功直後に保存される', async () => {
+  const { fetchImpl } = replies(200, 500);
+  const saved = [];
+  const result = await deliver([NOTE, { ...NOTE, keys: ['retry'] }], {
+    env: { SLACK_WEBHOOK_WEEKLY: URL_OK }, fetchImpl, wait,
+    onSent: (keys) => saved.push(...keys),
+  });
+  assert.deepEqual(result.keys, NOTE.keys);
+  assert.deepEqual(saved, NOTE.keys);
+  assert.equal(result.failed.length, 1);
+});
