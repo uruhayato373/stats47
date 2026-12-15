@@ -1,23 +1,22 @@
 {
-  "generatedAt": "2026-12-15T22:11:07.055Z",
+  "generatedAt": "2026-12-15T22:26:01.506Z",
   "gscSnapshot": "2026-W49",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 2667,
-    "done": 2650,
-    "needsRegen": 17,
+    "done": 2666,
+    "needsRegen": 1,
     "needsByReason": {
-      "missing": 14,
-      "stale-year": 3
+      "stale-year": 1
     },
     "notEligible": 0,
     "notEligibleByCode": {},
     "doneButUnhealthy": 0,
-    "doneImpressions": 206071,
-    "needsImpressions": 287,
-    "manualEscalationTier": 17,
+    "doneImpressions": 206358,
+    "needsImpressions": 0,
+    "manualEscalationTier": 1,
     "geminiDailyLimit": 3
   },
   "entries": [
@@ -3834,10 +3833,15 @@
       "impressions": 144,
       "clicks": 4,
       "position": 5.63,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Tue, 15 Dec 2026 22:24:49 GMT",
+      "updatedAt": "2026-12-15T22:13:13.749Z"
     },
     {
       "rankingKey": "forestry-timber-output-value",
@@ -3860,10 +3864,12 @@
       "impressions": 143,
       "clicks": 5,
       "position": 6.87,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Tue, 15 Dec 2026 22:24:49 GMT",
+      "updatedAt": "2026-12-15T22:13:22.669Z"
     },
     {
       "rankingKey": "single-person-households",
@@ -31785,10 +31791,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Tue, 15 Dec 2026 22:24:49 GMT",
+      "updatedAt": "2026-12-15T22:13:53.624Z"
     },
     {
       "rankingKey": "city-ward-assembly-members",
@@ -32905,34 +32915,31 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
       "warns": [
-        "pref-count"
+        "causal-insights",
+        "length-short",
+        "length-short"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:12:34 GMT",
-      "updatedAt": "2026-11-22T23:59:56.874Z",
-      "contentYear": "2014",
-      "dataYear": "2023",
-      "reviewTier": "manual-escalation"
+      "lastModified": "Tue, 15 Dec 2026 22:24:49 GMT",
+      "updatedAt": "2026-12-15T22:14:02.339Z"
     },
     {
       "rankingKey": "flood-damage-bridge",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
       "warns": [
-        "pref-count"
+        "causal-insights",
+        "length-short"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:12:35 GMT",
-      "updatedAt": "2026-11-22T23:59:56.875Z",
-      "contentYear": "2014",
-      "dataYear": "2023",
-      "reviewTier": "manual-escalation"
+      "lastModified": "Tue, 15 Dec 2026 22:24:49 GMT",
+      "updatedAt": "2026-12-15T22:14:51.583Z"
     },
     {
       "rankingKey": "flood-damage-road",
@@ -33490,10 +33497,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Tue, 15 Dec 2026 22:24:49 GMT",
+      "updatedAt": "2026-12-15T22:15:54.668Z"
     },
     {
       "rankingKey": "hobby-leisure-avg-time-employed-male",
@@ -33660,10 +33671,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Tue, 15 Dec 2026 22:24:49 GMT",
+      "updatedAt": "2026-12-15T22:15:36.325Z"
     },
     {
       "rankingKey": "in-prefecture-employed-people-ratio",
@@ -34527,10 +34542,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Tue, 15 Dec 2026 22:24:49 GMT",
+      "updatedAt": "2026-12-15T22:16:25.073Z"
     },
     {
       "rankingKey": "national-treasury-disbursement-ratio-pref-finance",
@@ -34902,40 +34922,48 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Tue, 15 Dec 2026 22:24:50 GMT",
+      "updatedAt": "2026-12-15T22:16:53.580Z"
     },
     {
       "rankingKey": "onsen-flow-rate",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Tue, 15 Dec 2026 22:24:50 GMT",
+      "updatedAt": "2026-12-15T22:17:49.653Z"
     },
     {
       "rankingKey": "onsen-source-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Tue, 15 Dec 2026 22:24:50 GMT",
+      "updatedAt": "2026-12-15T22:17:49.369Z"
     },
     {
       "rankingKey": "onsen-spring-area-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Tue, 15 Dec 2026 22:24:50 GMT",
+      "updatedAt": "2026-12-15T22:18:45.129Z"
     },
     {
       "rankingKey": "ordinary-construction-expenditure-ratio-pref-finance",
@@ -36298,10 +36326,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Tue, 15 Dec 2026 22:24:50 GMT",
+      "updatedAt": "2026-12-15T22:18:20.643Z"
     },
     {
       "rankingKey": "regular-cash-salary-female-pre2019",
@@ -36611,10 +36643,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Tue, 15 Dec 2026 22:24:50 GMT",
+      "updatedAt": "2026-12-15T22:19:18.709Z"
     },
     {
       "rankingKey": "simple-life-insurance-contract-amount-per-contract",
@@ -36913,10 +36949,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Tue, 15 Dec 2026 22:24:50 GMT",
+      "updatedAt": "2026-12-15T22:19:35.760Z"
     },
     {
       "rankingKey": "tertiary-activity-avg-time-employed-female",
@@ -37079,10 +37117,16 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Tue, 15 Dec 2026 22:24:50 GMT",
+      "updatedAt": "2026-12-15T22:19:58.797Z"
     },
     {
       "rankingKey": "traffic-accident-count-per-1000-km",
