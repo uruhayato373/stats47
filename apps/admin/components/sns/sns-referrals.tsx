@@ -48,10 +48,10 @@ function ReferralTable() {
         投稿数は台帳で公開済みの行を日本時間の投稿日で集計。訪問とPVは GA4 の流入元別で、過去の投稿や第三者の共有を含みます。
         「関与あり」はエンゲージのあったセッション。「—」は該当する記録なし。個別投稿の効果や広告収益はこの表からは判定できません。
       </p>
-      <details className="text-xs text-muted-foreground">
-        <summary>今回の集計に含めた流入元</summary>
+      <div className="text-xs text-muted-foreground">
+        <p>今回の集計に含めた流入元</p>
         {current.media.map((row) => <p key={row.name}>{row.name}　{row.sources.join("、") || "—"}</p>)}
-      </details>
+      </div>
     </>
   );
 }
@@ -63,13 +63,13 @@ export function SnsReferrals() {
       {hasError(context) ? <ErrorNote error={context.error} /> : (
         <>
           {context.lane && (
-            <details className="text-sm">
-              <summary>{context.lane.aim}</summary>
+            <div className="text-sm">
+              <p>{context.lane.aim}</p>
               <ul className="list-disc pl-5">
                 {context.lane.notes.map((note) => <li key={note}>{note}</li>)}
                 <li>{context.lane.gate}</li>
               </ul>
-            </details>
+            </div>
           )}
           <p className="text-sm text-muted-foreground">
             SNS指標の最終保存日（GA4とは別に取得）　{context.measurements.map((m) =>

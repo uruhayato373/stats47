@@ -20,7 +20,11 @@ export function observedPosts(rows) {
     ...r,
     eng: observedSum(interactions.map((k) => r[k])),
   }));
-  const totals = Object.fromEntries(Object.entries(Object.groupBy(posts, (r) => r.platform)).map(([platform, group]) => [
+  /** @type {Map<string, typeof posts>} */
+  const byPlatform = new Map();
+  for (const r of posts) byPlatform.set(r.platform, [...(byPlatform.get(r.platform) ?? []), r]);
+  /** @type {Record<string, Record<string, any>>} */
+  const totals = Object.fromEntries([...byPlatform].map(([platform, group]) => [
     platform, {
       posts: group.length,
       unlinked: group.filter((r) => !r.sns_post_id).length,
