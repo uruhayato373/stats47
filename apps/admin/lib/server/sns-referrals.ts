@@ -1,5 +1,6 @@
 import "server-only";
 
+import path from "node:path";
 import fs from "node:fs";
 import { addDays, jstDateOf } from "@stats47/ops/metrics/periods.mjs";
 
@@ -25,7 +26,7 @@ interface Meta {
   rowCount: number;
 }
 
-function readPeriod(base: string, posts: Post[]) {
+function readDomestic(base: string) {
   const meta = readJson<Meta>(base + ".meta.json");
   const { periodStart, periodEnd } = meta;
   if (meta.source !== "ga4" || meta.status !== "ok" || meta.countryFilter !== "Japan" ||
@@ -37,6 +38,11 @@ function readPeriod(base: string, posts: Post[]) {
     !r.sessionSource || ![r.sessions, r.engagedSessions, r.screenPageViews].every((n) => Number.isSafeInteger(n) && Number(n) >= 0))) {
     throw new Error(`${base} の行数または指標に欠損があります`);
   }
+  return {periodStart,periodEnd,rows};
+}
+
+function readPeriod(base: string, posts: Post[]) {
+  const {periodStart,periodEnd,rows}=readDomestic(base);
   const posted = posts.filter((p) => {
     if (p.status !== "posted" || p.deleted_at || !p.posted_at) return false;
     const date = jstDateOf(Date.parse(p.posted_at));
@@ -69,7 +75,21 @@ export function snsReferrals() {
       const base = files.find((f) => fileExists(f + ".meta.json") && readJson<Meta>(f + ".meta.json").periodEnd === previousEnd);
       return base ? readPeriod(base, posts) : null;
     });
-    return { current, previous };
+    const tagged = wrap(() => {
+      const base = path.join(path.dirname(latest), "sns-inbound");
+      if (!fileExists(base + ".meta.json") && !fileExists(base + ".csv")) return null;
+      const {periodStart, periodEnd, rows} = readDomestic(base);
+      if (current.periodStart !== periodStart || current.periodEnd !== periodEnd)
+        throw Error("SNSのリンク別集計の期間が一致しません");
+      return rows.map(r => {
+        const source = String(r.sessionSource), campaign = String(r.sessionCampaignName), content = String(r.sessionManualAdContent);
+        if (!["x", "instagram", "threads"].includes(source) || r.sessionMedium !== "social" ||
+          ![r.sessionCampaignName,r.sessionManualAdContent].every(v => v != null && /^[a-zA-Z0-9][a-zA-Z0-9_-]*$/.test(String(v))))
+          throw Error("SNSのUTM項目を確認できません");
+        return {source, campaign, content, sessions:Number(r.sessions), engaged:Number(r.engagedSessions), views:Number(r.screenPageViews)};
+      }).sort((a,b) => b.views-a.views);
+    });
+    return { current, previous, tagged };
   });
 }
 

@@ -207,14 +207,23 @@ test('内部比較で同じ問いの画像・動画・着地先を確認でき�
   await page.goto('/channel/image-templates/review#experiments');
   const panel = page.locator('#experiments');
   await expect(panel).toContainText('型の採用と投稿の承認は別');
-  await expect(panel.getByRole('heading', { level: 3 })).toHaveCount(3);
-  await expect(panel.getByRole('link', { name: /着地先/ })).toHaveCount(4);
-  await expect(panel.getByRole('button')).toHaveCount(0);
+  await expect(panel.getByRole('heading', { level: 3 })).toHaveCount(5);
+  await expect(panel.getByRole('link', { name: /着地先/ })).toHaveCount(6);
+  await expect(page.locator('#shared-assets')).toContainText('素材欠損');
+  await expect(panel.getByRole('button',{name:/配信|投稿|予約/})).toHaveCount(0);
+  const mediaCount = await panel.locator('img, video').count();
+  if(process.env.SNS_REVIEW_REQUIRED==='1')expect(mediaCount).toBe(14);
+  expect(mediaCount+await panel.getByText('この版の見本は未生成です。').count()).toBe(14);
+  if (mediaCount) {
+    await panel.locator('summary').first().click();
+    await expect(panel.getByLabel('統計・年・地域と着地先が一致').first()).toBeVisible();
+    await expect(panel.getByRole('button',{name:'評価を保存'})).toBeVisible();
+  }
   expect(await panel.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
   for (const media of await panel.locator('img, video').all()) {
     const src = await media.getAttribute('src');
     const response = await request.get(src!, { headers: { Range: 'bytes=0-63' } });
-    if (src!.endsWith('.png')) {
+    if (src!.split('?')[0].endsWith('.png')) {
       expect(response.headers()['content-type']).toBe('image/png');
       await media.scrollIntoViewIfNeeded();
       await expect.poll(() => media.evaluate(el => (el as HTMLImageElement).naturalWidth)).toBe(1080);

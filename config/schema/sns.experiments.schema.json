@@ -27,6 +27,8 @@
           "series": {
             "enum": [
               "map",
+              "race",
+              "timeline",
               "life",
               "quiz"
             ]
@@ -78,7 +80,9 @@
               "required": [
                 "format",
                 "minutes",
-                "postIds"
+                "postIds",
+                "id",
+                "label"
               ],
               "properties": {
                 "format": {
@@ -101,12 +105,79 @@
                     "minimum": 1
                   },
                   "uniqueItems": true
+                },
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9-]+$"
+                },
+                "label": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "assessment": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "result",
+                    "reason",
+                    "reviewedAt",
+                    "sha256",
+                    "checks"
+                  ],
+                  "properties": {
+                    "result": {
+                      "enum": [
+                        "keep",
+                        "revise",
+                        "drop"
+                      ]
+                    },
+                    "reason": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 500
+                    },
+                    "reviewedAt": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "sha256": {
+                      "type": "string",
+                      "pattern": "^[0-9a-f]{64}$"
+                    },
+                    "checks": {
+                      "type": "array",
+                      "uniqueItems": true,
+                      "items": {
+                        "enum": [
+                          "accuracy",
+                          "readable",
+                          "useful",
+                          "rights"
+                        ]
+                      }
+                    }
+                  },
+                  "if": {
+                    "properties": {
+                      "result": {
+                        "const": "keep"
+                      }
+                    }
+                  },
+                  "then": {
+                    "properties": {
+                      "checks": {
+                        "minItems": 4
+                      }
+                    }
+                  }
                 }
               }
             },
             "uniqueItems": true,
             "minItems": 2,
-            "maxItems": 2,
+            "maxItems": 3,
             "allOf": [
               {
                 "contains": {
@@ -126,6 +197,37 @@
                   }
                 }
               }
+            ]
+          },
+          "years": {
+            "type": "array",
+            "minItems": 2,
+            "uniqueItems": true,
+            "items": {
+              "type": "integer",
+              "minimum": 1900
+            }
+          }
+        },
+        "if": {
+          "properties": {
+            "series": {
+              "enum": [
+                "timeline",
+                "race"
+              ]
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "years"
+          ]
+        },
+        "else": {
+          "not": {
+            "required": [
+              "years"
             ]
           }
         }

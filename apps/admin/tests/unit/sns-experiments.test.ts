@@ -1,13 +1,15 @@
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { afterEach, expect, it, vi } from 'vitest';
 import { cleanupFixtureRoot, makeFixtureRoot } from '../helpers/fixture-root';
 
 const inputHash = 'a'.repeat(64);
-const name = 'trial-map-aaaaaaaaaaaa.png';
+const name = 'trial-map-aaaaaaaaaaaa-still.png';
+const sha256 = createHash('sha256').update('png').digest('hex');
 const identity = { ideaId: 'test', question: 'どの街？', inputHash };
 let root: string;
-async function load(hash = inputHash) {
+async function load(hash = inputHash, review = 'pending') {
   root = makeFixtureRoot({
     posts: [
       {
@@ -30,16 +32,26 @@ async function load(hash = inputHash) {
           {
             ...identity,
             series: 'map',
+            review,
             metricKeys: ['road'],
             variants: [
-              { format: 'still', postIds: [1] },
-              { format: 'video', postIds: [] },
+              { id: 'still', format: 'still', postIds: [1] },
+              { id: 'video', format: 'video', postIds: [] },
             ],
           },
         ],
       }),
       '.local/video-review/trials.json': JSON.stringify({
-        items: [{ ...identity, inputHash: hash, file: name, seconds: 2 }],
+        items: [
+          {
+            ...identity,
+            inputHash: hash,
+            file: name,
+            id: 'still',
+            sha256,
+            seconds: 2,
+          },
+        ],
       }),
       ['.local/video-review/' + name]: 'png',
       'data/sns/metric-snapshots/2026-11-02/metrics.csv':
@@ -82,4 +94,58 @@ it('旧版の実体があっても表示しない', async () => {
   expect(
     (await load(inputHash.slice(0, -1) + 'f')).variants[0].sample
   ).toBeNull();
+});
+
+async function patch(
+  revision: string,
+  changes: Record<string, unknown> = {},
+  origin = 'http://localhost'
+) {
+  const { PATCH } = await import('@/app/api/sns-experiments/route');
+  return PATCH(
+    new Request('http://localhost/api/sns-experiments', {
+      method: 'PATCH',
+      headers: { origin, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        revision,
+        id: 'still',
+        sha256,
+        result: 'keep',
+        reason: '確認済み',
+        minutes: 4,
+        checks: ['accuracy', 'readable', 'useful', 'rights'],
+        ...changes,
+      }),
+    })
+  );
+}
+it('評価だけを保存し、再送・不正な変更・確認不足を拒否する', async () => {
+  const { revision } = await load();
+  expect((await patch(revision, {}, 'https://example.com')).status).toBe(403);
+  for (const arg of [
+    { checks: [] },
+    { postIds: [2] },
+    { minutes: 0 },
+    { reason: '  ' },
+    { checks: ['accuracy', 'accuracy', 'useful', 'rights'] },
+  ]) {
+    expect((await patch(revision, arg)).status).toBe(400);
+  }
+  expect((await patch(revision)).status).toBe(200);
+  expect((await patch(revision)).status).toBe(409);
+  const row = JSON.parse(
+    fs.readFileSync(path.join(root, 'data/sns/experiments.json'), 'utf8')
+  ).trials[0];
+  expect(row.review).toBe('pending');
+  expect(row.variants[0]).toMatchObject({
+    minutes: 4,
+    postIds: [1],
+    assessment: { sha256, result: 'keep' },
+  });
+});
+it('保留企画の採用とファイル差し替え後の保存を拒否する', async () => {
+  const { revision } = await load(inputHash, 'hold');
+  expect((await patch(revision)).status).toBe(400);
+  fs.writeFileSync(path.join(root, '.local/video-review', name), 'new');
+  expect((await patch(revision, { result: 'revise' })).status).toBe(409);
 });

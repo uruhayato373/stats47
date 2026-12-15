@@ -234,6 +234,24 @@ export const MEASUREMENT_REPORTS = Object.freeze({
     dims: ['eventName', 'customEvent:product_destination', 'customEvent:product_id', 'customEvent:link_position', 'customEvent:cta_id'],
     metrics: ['eventCount'],
   },
+  // SNS規約 §4 のリンク単位。共有や再利用を含むので、投稿IDには割り振らない。
+  'sns-inbound': {
+    columns: ['sessionSource', 'sessionMedium', 'sessionCampaignName', 'sessionManualAdContent', 'sessions', 'engagedSessions', 'screenPageViews'],
+    request: (period) => ({
+      dateRanges: range(period),
+      dimensions: ['sessionSource', 'sessionMedium', 'sessionCampaignName', 'sessionManualAdContent'].map((name) => ({ name })),
+      metrics: ['sessions', 'engagedSessions', 'screenPageViews'].map((name) => ({ name })),
+      dimensionFilter: japanAnd(
+        { filter: { fieldName: 'sessionSource', inListFilter: { values: ['x', 'instagram', 'threads'], caseSensitive: true } } },
+        exact('sessionMedium', 'social'),
+        ...['sessionCampaignName', 'sessionManualAdContent'].map(fieldName => ({
+          filter: { fieldName, stringFilter: { matchType: 'FULL_REGEXP', value: '[a-zA-Z0-9][a-zA-Z0-9_-]*' } },
+        })),
+      ),
+    }),
+    dims: ['sessionSource', 'sessionMedium', 'sessionCampaignName', 'sessionManualAdContent'],
+    metrics: ['sessions', 'engagedSessions', 'screenPageViews'],
+  },
   // 逆向き: 自分の商品 (Kindle の本・note の記事本文) からサイトへ戻ったセッション。UTM の規約は config/inbound-utm.mjs。
   // Kindle (utm_medium=ebook) は既定のチャネルでは Unassigned になり referral-sources に出ないので、流入元で直接絞る。
   'product-inbound': {

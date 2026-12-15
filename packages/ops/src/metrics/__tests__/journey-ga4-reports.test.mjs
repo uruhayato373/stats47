@@ -122,3 +122,19 @@ test("product-referrals / product-inbound: 商品の送客を両向きで取る 
   // config/inbound-utm.mjs の utm_source と同じ語彙
   assert.deepEqual(back.dimensionFilter.andGroup.expressions[1].filter.inListFilter.values, ["kindle", "note"]);
 });
+
+test('sns-inbound: 国内のSNS専用UTMだけを訪問・関与・PVで比較', async () => {
+  const { MEASUREMENT_REPORTS } = await import('../lib/journey-ga4-reports.mjs');
+  const report = MEASUREMENT_REPORTS['sns-inbound'];
+  const req = report.request(period);
+  const filters = req.dimensionFilter.andGroup.expressions.map(e=>e.filter);
+  assert.deepEqual(filters.map(f=>f.fieldName), ['country', ...report.dims]);
+  assert.deepEqual(filters[1].inListFilter.values, ['x','instagram','threads']);
+  assert.equal(filters[2].stringFilter.value, 'social');
+  for (const {stringFilter} of filters.slice(3)) {
+    const pattern = new RegExp('^' + stringFilter.value + '$');
+    assert.ok(pattern.test('buzz-map-city_1'));
+    assert.ok(!pattern.test('(not set)'));
+  }
+  assert.deepEqual(req.metrics.map(m=>m.name), ['sessions','engagedSessions','screenPageViews']);
+});

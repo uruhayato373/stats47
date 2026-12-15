@@ -68,3 +68,31 @@ test('同じ投稿の複数版への登録と存在しない投稿を拒否す�
   );
   assert.throws(() => experimentResults([trial], [], []), /台帳にありません/);
 });
+
+test('同形式の別案を識別し、重複IDのある企画を拒否', () => {
+  const variants = ['shape', 'tiles'].map((id, i) => ({
+    id,
+    format: 'video',
+    postIds: [i + 1],
+  }));
+  const res = experimentResults([{ ...trial, variants }], posts, [
+    row(1, '08', 10),
+    row(2, '08', 20),
+  ]);
+  assert.deepEqual(
+    res.map((r) => [r.design, r.paired]),
+    [
+      ['shape', true],
+      ['tiles', true],
+    ]
+  );
+  assert.throws(
+    () =>
+      experimentResults(
+        [{ ...trial, variants: [variants[0], variants[0]] }],
+        posts,
+        []
+      ),
+    /見本IDの重複/
+  );
+});

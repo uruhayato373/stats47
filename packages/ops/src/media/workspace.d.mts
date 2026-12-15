@@ -181,6 +181,7 @@ export class WorkspaceError extends Error {
   status: number;
   constructor(message: string, status?: number);
 }
+export function atomicUpdate<T,R>(root:string,rel:string,edit:(data:T)=>R):R;
 export function sha(value: unknown): string;
 export function imageId(owner: string, name: string): string;
 export function safeName(name: string): boolean;

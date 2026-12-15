@@ -1,3 +1,4 @@
+import { SharedAssets } from '@/components/sns/shared-assets';
 import { SnsExperiments } from '@/components/sns/sns-experiments';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -135,6 +136,7 @@ export default function Page() {
     <Stack gap="lg">
       <PageHeading title="型の最終確認" source={SOURCE} />
       <SnsExperiments />
+      <SharedAssets />
       <VideoSamples manifest={readVideos()} />
       <MapStatus rows={mapRows()} />
       <VideoStatus rows={videoRows()} />

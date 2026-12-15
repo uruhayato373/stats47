@@ -54,3 +54,38 @@ test('並び替えで版を変えず、値の変更で変える', () => {
     digest(read({ ...data, rows: [{ ...row, value: 2 }, data.rows[1]] }))
   );
 });
+
+test('順位は全国基準の同率同順位。6時点の最後は動画末尾まで維持する', async () => {
+  const { createElement } = await import('react');
+  const { renderToStaticMarkup } = await import('react-dom/server');
+  const { History } = await import('../../features/sns-review/History');
+  const history = [1975, 1985, 1995, 2005, 2015, 2023].map((year, i) => ({
+    year,
+    values: { '13': 60, '27': 80, '41': i === 5 ? 96 : 60, '01': 65 },
+  }));
+  const data = {
+    series: 'race',
+    design: 'bars',
+    year: 2023,
+    history,
+    question: '',
+    values: [],
+    count: 0,
+    total: 0,
+    paths: [],
+  };
+  const frame = (t: number) =>
+    renderToStaticMarkup(createElement(History, { data, t })).replace(
+      /<[^>]+>/g,
+      ''
+    );
+  expect(frame(0)).toContain('1975年度');
+  expect(frame(0)).toContain('東京3位');
+  expect(frame(0)).toContain('佐賀3位');
+  expect(frame(8)).toContain('佐賀1位');
+  expect(frame(9.95)).toBe(frame(8));
+  data.series = 'timeline';
+  data.design = 'shape';
+  expect(frame(0)).toContain('1 ／ 47');
+  expect(frame(8)).toContain('2 ／ 47');
+});

@@ -10,7 +10,11 @@ export function experimentResults(trials, posts, rows) {
     const edition = trial.ideaId + '/' + trial.inputHash;
     if (editions.has(edition)) throw Error('企画と入力版が重複 ' + edition);
     editions.add(edition);
+    const designs = new Set();
     for (const variant of trial.variants) {
+      const design = variant.id ?? variant.format;
+      if (designs.has(design)) throw Error('見本IDの重複 ' + edition + '/' + design);
+      designs.add(design);
       for (const id of variant.postIds) {
         if (used.has(id)) throw Error('投稿IDの二重割当 #' + id);
         used.add(id);
@@ -42,6 +46,7 @@ export function experimentResults(trials, posts, rows) {
         };
         results.push({
           edition,
+          design,
           format: variant.format,
           id,
           platform: p.platform,
@@ -63,7 +68,7 @@ export function experimentResults(trials, posts, rows) {
       results.some(
         (other) =>
           other.edition === r.edition &&
-          other.format !== r.format &&
+          other.design !== r.design &&
           r.platform === other.platform &&
           r.age === other.age &&
           ['views', 'impressions', 'saves', 'shares'].some(

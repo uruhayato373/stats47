@@ -84,3 +84,21 @@ describe("SNSからの訪問", () => {
     expect((await load(files)).snsReferrals()).toHaveProperty("error");
   });
 });
+
+const taggedBase = 'data/ga4/snapshots/2026-W49/sns-inbound';
+const taggedFiles = (extra={}) => ({
+  ...current,
+  [taggedBase+'.meta.json']: JSON.stringify({source:'ga4',status:'ok',countryFilter:'Japan',windowDays:28,periodStart:'2026-11-08',periodEnd:'2026-12-05',rowCount:1,...extra}),
+  [taggedBase+'.csv']: 'sessionSource,sessionMedium,sessionCampaignName,sessionManualAdContent,sessions,engagedSessions,screenPageViews\nx,social,buzz-map-test,overview,3,0,5',
+});
+it('同期間のUTM付きリンクは媒体合計と分けて表示する',async()=>{
+  expect((await load(taggedFiles())).snsReferrals()).toMatchObject({
+    tagged:[{source:'x',campaign:'buzz-map-test',content:'overview',sessions:3,engaged:0,views:5}],
+    current:{media:expect.arrayContaining([expect.objectContaining({name:'X',sessions:104})])},
+  });
+});
+it('期間が異なるときにUTM集計だけを無効にする',async()=>{
+  expect((await load(taggedFiles({periodStart:'2026-11-01',periodEnd:'2026-11-28'}))).snsReferrals()).toMatchObject({
+    tagged:{error:expect.stringContaining('期間')},current:{periodStart:'2026-11-08'},
+  });
+});

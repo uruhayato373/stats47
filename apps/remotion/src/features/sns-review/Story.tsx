@@ -1,3 +1,4 @@
+import { History, type Snapshot } from './History';
 import React from 'react';
 import {
   AbsoluteFill,
@@ -17,7 +18,10 @@ export type StoryData = {
   series: string;
   question: string;
   year: number;
-  paths: { d: string; fill: string; inset: boolean }[];
+  design?: string;
+  history?: Snapshot[];
+  names?: Record<string, string>;
+  paths: { code?: string; d: string; fill: string; inset: boolean }[];
   values: number[];
   count: number;
   total: number;
@@ -120,6 +124,36 @@ function Food({ values, t }: { values: number[]; t: number }) {
           ３市でパンが米を上回るのは、さいたま市
         </text>
       </g>
+    </>
+  );
+}
+
+function Difference({ values }: { values: number[] }) {
+  return (
+    <>
+      {['札幌市', 'さいたま市', '京都市'].map((city, i) => {
+        const delta = values[2 * i] - values[2 * i + 1];
+        const color = delta > 0 ? paper.accentInfra : paper.accentSocial;
+        return (
+          <g key={city} transform={`translate(68 ${402 + 255 * i})`}>
+            <path d="M0 -88H940" stroke={paper.landLine} strokeWidth={3} />
+            <text fontSize={56}>{city}</text>
+            <text x={932} textAnchor="end" fontSize={59} fill={color}>
+              {delta > 0 ? '米' : 'パン'}が多い
+            </text>
+            <text y={118} fill={color} fontFamily={number} fontSize={108}>
+              {Math.abs(delta).toLocaleString('ja-JP')}
+              <tspan fontSize={53} fontFamily={BUZZ_MAP_FONT.family}>
+                {' '}
+                円
+              </tspan>
+            </text>
+          </g>
+        );
+      })}
+      <text x={68} y={1198} fontSize={41}>
+        米とパンの年間支出額の差
+      </text>
     </>
   );
 }
@@ -274,7 +308,7 @@ function Geography({
         {map ? (
           <g fontSize={49}>
             <text y={78}>
-              増加{' '}
+              全国で増加{' '}
               <tspan fontFamily={number} fontSize={76} fill={focus}>
                 {data.count}
               </tspan>{' '}
@@ -341,28 +375,40 @@ export function Frame({
       <rect width={1080} height={1350} fill={theme.sea} />
       <rect x={68} y={46} width={51} height={12} fill={accent} />
       <text x={141} y={68} fontSize={36} fill={accent}>
-        {map
-          ? `${data.year - 5}年 → ${data.year}年　国勢調査`
-          : life
-            ? `${data.year}年　家計調査`
-            : `${data.year}年度　都道府県クイズ`}
+        {data.history
+          ? `${data.history[0].year}年度 → ${data.year}年度　${data.series === 'race' ? '全国順位' : '地域の変化'}`
+          : map
+            ? `${data.year - 5}年 → ${data.year}年　国勢調査`
+            : life
+              ? `${data.year}年　家計調査`
+              : `${data.year}年度　都道府県クイズ`}
       </text>
       <text x={66} y={163} fontSize={life ? 66 : 73}>
-        {data.question}
+        {data.design === 'detail' ? '関東で人口が増えた街は？' : data.question}
       </text>
-      {life ? (
+      {data.history ? (
+        <History data={data} t={t} />
+      ) : life ? (
         <>
           <text x={70} y={237} fontSize={39}>
             二人以上世帯・１世帯あたり
           </text>
-          <Food values={data.values} t={t} />
+          {data.design === 'difference' ? (
+            <Difference values={data.values} />
+          ) : (
+            <Food values={data.values} t={t} />
+          )}
         </>
       ) : (
-        <Geography data={data} t={t} video={video} />
+        <Geography
+          data={data}
+          t={t}
+          video={video || data.design === 'detail'}
+        />
       )}
       <text x={68} y={1304} fontSize={34} fill={theme.ink2}>
         {map
-          ? '東京23区は一括・政令市は市単位　欠測等を除く'
+          ? '特別区は区ごと・政令市は市単位　欠測等を除く'
           : life
             ? '出典　総務省統計局「家計調査」'
             : '出典　総務省統計局「社会・人口統計体系」'}

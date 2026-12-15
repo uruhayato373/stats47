@@ -94,7 +94,7 @@ function experimentReport(rows) {
     "| 企画 / 版 | 型 | 媒体 | 投稿 | 経過日 | 再生 | 表示 | 保存 | 共有 | 比較候補 |", "|---|---|---|---|---|---|---|---|---|---|"];
   for (const r of results) {
     const [ideaId, hash] = r.edition.split("/");
-    const cells = [ideaId + "/" + hash.slice(0, 12), r.format, r.platform, "#" + r.id, r.age,
+    const cells = [ideaId + "/" + hash.slice(0, 12), r.format + "/" + r.design, r.platform, "#" + r.id, r.age,
       r.views, r.impressions, r.saves, r.shares, r.paired ? "あり" : "なし"];
     lines.push("| " + cells.map(value => value ?? "—").join(" | ") + " |");
   }

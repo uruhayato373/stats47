@@ -84,9 +84,15 @@ ID検索 (`#1109`、`1109,1110,1111`)、本文・キー・template検索、媒�
 
 note家計の媒体展開は同じ投稿IDの`production.input`で固定数値・原記事・renderer/フォント・出力SHAを辿る。投稿用画像を先に表示し、`thumbnail`のnote原図は参考素材として末尾から選べる。投稿詳細の「原図と媒体別レイアウト」で原図と各ページを比較する。確認用素材は投稿用レイアウトの見本に含めない。
 
+### SNSの表現比較とリンク別計測
+
+`/channel/image-templates/review#experiments` で内部見本を比較し、`PATCH /api/sns-experiments` で各案の評価・確認項目・理由・実測作業分を `data/sns/experiments.json` に保存する。企画の版と描画物のSHA-256を再確認し、変更時には保存を拒否する。企画の採否・投稿ID・投稿状態は変更しない。描画と評価の分担は [SNSコンテンツ設計](../../docs/10_SNS戦略/01_SNSコンテンツ設計.md) に従う。過去の素材は `#shared-assets` から使用先に移動できる。
+
+`/channel#referrals` は国内28日間の流入元と、同期間の取得に成功した `sns-inbound` のリンク別内訳を表示する。未取得と該当行なしを区別し、リンク別内訳を媒体合計に足さない。
+
 ## 安全ガード
 
-- APIは原則GET。保存の例外は `PATCH /api/posts/:id/caption` の下書き本文と `PATCH /api/note-covers/:key/production` の制作内容・確認結果 (2026-10-14 オーナー指示)。同一origin・loopback・JSON限定、ID/内容/版を検査し、古い画面からの更新を拒否する。SNSの予約/公開/削除済み投稿は編集できない
+- APIは原則GET。SNS投稿とnoteカバーの編集は `PATCH /api/posts/:id/caption` の下書き本文と `PATCH /api/note-covers/:key/production` の制作内容・確認結果 (2026-10-14 オーナー指示)。審査と画像管理の例外は各節を参照。同一origin・loopback・JSON限定、ID/内容/版を検査し、古い画面からの更新を拒否する。SNSの予約/公開/削除済み投稿は編集できない
 - writerを呼べるのは `posts-store.ts` の `saveDraftCaption` と `note-cover-production.ts` の `saveCoverProduction`。後者は元画像/入力の実在確認と正確な候補版の照合を行い、コピー/方針変更で採用を解除する。noteへの反映は制作側の既存公開工程で行う。品質改善の限定writerは `content-quality.ts` と共有 `packages/ops/src/media/workspace.mjs`。その他の書込・子プロセス起動は `tests/unit/read-only-contract.test.ts` が拒否する
 - **ファイル配信**: decode → resolve → relative 検査 → **realpath 後再検査** (symlink 脱出拒否) → regular file のみ。Range 200/206/416
 - 個別制作物をTODOへ二重登録しない。`audit:content-operations` が `K-Sx-xx` / `NOTE-ARTICLE-*` /

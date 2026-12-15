@@ -20,7 +20,7 @@ function Metric({ value, previous }: { value: number | null; previous?: number |
 function ReferralTable() {
   const data = snsReferrals();
   if (hasError(data)) return <ErrorNote error={data.error} />;
-  const { current, previous } = data;
+  const { current, previous, tagged } = data;
   const prior = previous && !hasError(previous) ? previous : null;
   return (
     <>
@@ -48,6 +48,18 @@ function ReferralTable() {
         投稿数は台帳で公開済みの行を日本時間の投稿日で集計。訪問とPVは GA4 の流入元別で、過去の投稿や第三者の共有を含みます。
         「関与あり」はエンゲージのあったセッション。「—」は該当する記録なし。個別投稿の効果や広告収益はこの表からは判定できません。
       </p>
+      {hasError(tagged) ? <ErrorNote error={tagged.error} /> : !tagged ?
+        <p className="text-sm">同じ期間のUTM別集計は未取得です。</p> :
+        <details className="text-sm">
+          <summary className="cursor-pointer underline">計測用リンク別の訪問とPV（{tagged.length} 組）</summary>
+          <p className="my-2">国内・同期間の social リンク。再利用や共有も含むため、投稿別に配分せず、上の表にも加算しません。</p>
+          {tagged.length>0&&<DataTable columns={["媒体", "企画", "型", "訪問", "うち関与あり", "PV"]}>
+            {tagged.map(r=><Row key={[r.source,r.campaign,r.content].join("/")}>
+              <Cell>{r.source}</Cell><Cell className="break-all">{r.campaign}</Cell><Cell className="break-all">{r.content}</Cell>
+              <Metric value={r.sessions}/><Metric value={r.engaged}/><Metric value={r.views}/>
+            </Row>)}
+          </DataTable>}
+        </details>}
       <div className="text-xs text-muted-foreground">
         <p>今回の集計に含めた流入元</p>
         {current.media.map((row) => <p key={row.name}>{row.name}　{row.sources.join("、") || "—"}</p>)}
