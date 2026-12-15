@@ -64,6 +64,16 @@ describe("buildRankingSeoText", () => {
     expect(text?.seoDescription).toContain("2市を比較");
   });
 
+  it("同率の 1 位・最下位を並べて書く (1 つだけ書くと表・FAQ と食い違う)", () => {
+    const text = buildRankingSeoText({ title: "平均身長", unit: "cm", valueDisplay: undefined }, "2023年度", [
+      row("15000", "新潟県", 171, 1),
+      row("18000", "福井県", 171, 1),
+      ...["44000", "45000", "46000", "47000"].map((code) => row(code, `県${code}`, 167.6, 3)),
+    ]);
+    expect(text?.seoTitle).toContain("｜1位新潟県・福井県（171.0cm）");
+    expect(text?.seoDescription).toContain("最下位県44000など4都道府県（167.6cm）");
+  });
+
   it("指標の定義の断りの文 (seoNote) は説明文の後ろに付け、題には付けない", () => {
     const text = buildRankingSeoText({ title: "登録・相当動物園数", unit: "館", valueDisplay: undefined }, "2015年", [
       row("14000", "神奈川県", 4, 1),

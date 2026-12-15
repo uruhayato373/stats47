@@ -24,6 +24,8 @@ interface RankingNationalAverageStatProps {
   series: NationalAveragePoint[];
   /** 大きい数値がどの年のものか */
   yearName?: string | null;
+  /** 平均の母数の単位 (「47都道府県」「47市」) */
+  areaCountNoun?: string;
   /**
    * 表示する小数桁。**47 県の観測値から親が 1 度だけ解決して渡す。**
    * 平均だけ別の桁数で出すと表と食い違うため、ここで独自に決めない。
@@ -44,6 +46,7 @@ export function RankingNationalAverageStat({
   unit,
   series,
   yearName,
+  areaCountNoun = "都道府県",
   precision,
   factor = 1,
   presentation,
@@ -56,7 +59,7 @@ export function RankingNationalAverageStat({
   const selectedPoint = series.find((point) => point.year === selectedYear);
   const displayUnit = formatUnitForDisplay(unit);
   const meanLabel = (count: number) =>
-    `${metricTitle}（${count === PREFECTURE_COUNT ? "" : count}都道府県平均）`;
+    `${metricTitle}（${count === PREFECTURE_COUNT && areaCountNoun === "都道府県" ? "" : count}${areaCountNoun}平均）`;
   const totalLabel = `${metricTitle}（全国）`;
   const lineLabel = hasTotal || figure.kind === "simple-mean"
     ? meanLabel(selectedPoint?.count ?? figure.prefectureCount ?? PREFECTURE_COUNT)
@@ -79,8 +82,8 @@ export function RankingNationalAverageStat({
     domainPolicy: { mode: "zero" } as const,
   } : undefined;
   const summaryValues = hasTotal ? [
-    { label: `${selectedPoint?.count ?? PREFECTURE_COUNT}都道府県の合計`, value: selectedPoint?.total ?? null, description: "47都道府県の合計" },
-    { label: "1県あたりの平均", value: selectedPoint?.mean ?? null, description: simpleMeanLabel(selectedPoint?.count ?? 0) },
+    { label: `${selectedPoint?.count ?? PREFECTURE_COUNT}${areaCountNoun}の合計`, value: selectedPoint?.total ?? null, description: "47都道府県の合計" },
+    { label: "1県あたりの平均", value: selectedPoint?.mean ?? null, description: simpleMeanLabel(selectedPoint?.count ?? 0, areaCountNoun) },
   ] : [{
     label: figure.kind === "simple-mean" ? "平均" : figure.kind === "national-total" ? "合計" : "全国値",
     value: figure.value,

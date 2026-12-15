@@ -1,58 +1,97 @@
-import { computeTopRankings, resolveNationalFigure, type RankingValue } from "@stats47/ranking";
+import { formatUnitForDisplay } from "@stats47/data-configs/unit";
+import {
+  filterOutNationalArea,
+  formatRankingValue,
+  resolveRankingValueDisplay,
+  tiedAreaNames,
+  type RankingAreaScope,
+  type RankingItem,
+  type RankingValue,
+} from "@stats47/ranking";
+
 
 import { resolveRankingPrecision } from "./compute-ranking-header-stats";
 
-/**
- * 文中 (meta description・構造化データ) に書く値の丸め方を、データ全体から 1 度だけ決める。
- * 桁数は表と同じ `resolveRankingPrecision` で決め、3 桁区切りは付けない (既存の文の書き方を変えない)。
- * 観測値が 27.840522873303406 のような計算値のとき、FAQ の答えに丸めていない値が出ていた (2026-11-17)。
- */
-export function createSummaryValueFormatter(rankingValues: readonly RankingValue[]): (value: number) => string {
-  const precision = resolveRankingPrecision(
-    rankingValues.map((v) => v.value).filter((v): v is number => v != null && Number.isFinite(v)),
-  );
-  return (value) => String(Number(value.toFixed(precision)));
+/** 「上位3位」に並べる行の上限。同率で増えたときは書かない */
+const MAX_TOP_NAMES = 4;
+
+/** 倍率を書く下限の比 (題と説明文の buildRankingSeoText と同じ。これ未満は差だけを書く) */
+const MIN_RATIO_TO_WRITE = 1.05;
+
+/** 同じ順位に並ぶ地域と、その値 */
+interface RankedGroup {
+  /** 地域名。同率は「新潟県・福井県」 */
+  names: string;
+  /** 同じ順位の地域の数 */
+  count: number;
+  value: number;
+  /** 表と同じ単位・桁で書いた値 */
+  valueText: string;
+}
+
+export interface RankingSummary {
+  top: RankedGroup;
+  bottom: RankedGroup;
+  /** 順位の付いた地域の数 */
+  count: number;
+  /** 3 位までの地域名。同率で多いときは null */
+  topNames: string | null;
+  /** 1 位と最下位の開き (「約1.6倍（差は27.76kg）」「9.48ポイント」)。全地域が同じ値なら null */
+  gapText: string | null;
+  /** 値を表と同じ単位・桁で書く */
+  formatValue: (value: number) => string;
 }
 
 /**
- * ランキングデータの要約情報（meta description / JSON-LD description 共通）
- */
-interface RankingSummary {
-  /** 1位の地域名 */
-  top1Name: string;
-  /** 1位の値（単位付き） */
-  top1ValueText: string;
-  /** 上位3位の地域名（カンマ区切り） */
-  top3Names: string;
-  /** 全国の基準値（例: "全国値123.4人" / "47都道府県の単純平均123.4人"） */
-  avgText: string;
-}
-
-/**
- * ランキングデータから要約情報を抽出する。
- * データがない場合は null を返す。
+ * 構造化データ (Dataset) と FAQ の文に使う要約。題・表と食い違わないよう、次をそろえる。
+ * - 1 位と最下位は順位で決める (値の大小で決めると、少ないほど上位の指標で表と逆になる)
+ * - 同率は並べて書く
+ * - 単位と小数の桁は表と同じ `resolveRankingValueDisplay`
+ * - 倍率は両方が正の値のときだけ書く (+1.35% と -8.13% を「約-0.2倍」と書いていた。2026-12-16)
+ * 順位の付いた値が無ければ null。
  */
 export function buildRankingSummary(
-  rankingValues: RankingValue[],
-  unit: string,
+  item: Pick<RankingItem, "unit" | "valueDisplay">,
+  rankingValues: readonly RankingValue[],
+  scope: RankingAreaScope,
 ): RankingSummary | null {
-  if (!rankingValues || rankingValues.length === 0) return null;
+  const ranked = filterOutNationalArea([...rankingValues])
+    .filter((row): row is RankingValue & { value: number; rank: number } =>
+      typeof row.value === "number" && Number.isFinite(row.value) && typeof row.rank === "number" && row.rank > 0)
+    .sort((a, b) => a.rank - b.rank);
+  if (ranked.length === 0) return null;
 
-  const topRankings = computeTopRankings(rankingValues);
-  if (topRankings.length === 0) return null;
+  const values = ranked.map((row) => row.value);
+  const display = resolveRankingValueDisplay(item, values);
+  const precision = display?.precision ?? resolveRankingPrecision(values);
+  const unit = display?.unit ?? formatUnitForDisplay(item.unit ?? "");
+  const number = (value: number) => formatRankingValue(value, precision, display?.factor);
+  const formatValue = (value: number) => `${number(value)}${unit}`;
 
-  const top1 = topRankings[0];
-  const formatValue = createSummaryValueFormatter(rankingValues);
-  const top1ValueText = top1.value != null ? `${formatValue(top1.value)}${unit}` : "";
-  const top3Names = topRankings
-    .slice(0, 3)
-    .map((d) => d.areaName)
-    .join("、");
+  const group = (rank: number): RankedGroup => {
+    const rows = ranked.filter((row) => row.rank === rank);
+    return {
+      names: tiedAreaNames(rows.map((row) => row.areaName), scope.countNoun),
+      count: rows.length,
+      value: rows[0].value,
+      valueText: formatValue(rows[0].value),
+    };
+  };
+  const top = group(ranked[0].rank);
+  const bottom = group(ranked[ranked.length - 1].rank);
 
-  const national = resolveNationalFigure(rankingValues);
-  const avgText = national
-    ? `${national.label}${Math.round(national.value * 10) / 10}${unit}`
-    : "";
+  const high = Math.max(top.value, bottom.value);
+  const low = Math.min(top.value, bottom.value);
+  const difference = `${number(high - low)}${unit === "%" ? "ポイント" : unit}`;
+  const ratio = low > 0 ? high / low : 0;
+  const topRows = ranked.filter((row) => row.rank <= 3);
 
-  return { top1Name: top1.areaName, top1ValueText, top3Names, avgText };
+  return {
+    top,
+    bottom,
+    count: ranked.length,
+    topNames: topRows.length > 1 && topRows.length <= MAX_TOP_NAMES ? topRows.map((row) => row.areaName).join("、") : null,
+    gapText: high === low ? null : ratio >= MIN_RATIO_TO_WRITE ? `約${ratio.toFixed(1)}倍（差は${difference}）` : difference,
+    formatValue,
+  };
 }

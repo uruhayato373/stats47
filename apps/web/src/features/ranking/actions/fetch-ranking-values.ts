@@ -9,6 +9,7 @@ import {
 } from "@stats47/ranking/server";
 import { err, isOk, ok, type Result } from "@stats47/types";
 
+import { rankingAreaScope, withScopedAreaNames } from "../lib/ranking-area-scope";
 import { findSeriesOption } from "../utils";
 
 import { sanitizeNormalizationType } from "./normalization-types";
@@ -87,7 +88,7 @@ export async function fetchRankingValuesAction(
       }
     }
 
-    return ok(values);
+    return ok(areaType === "prefecture" ? withScopedAreaNames(values, rankingAreaScope(rankingKey)) : values);
   } catch (error) {
     return err(error instanceof Error ? error : new Error(String(error)));
   }

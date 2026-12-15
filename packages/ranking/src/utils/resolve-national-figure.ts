@@ -57,9 +57,9 @@ function isFiniteNumber(v: unknown): v is number {
   return typeof v === "number" && Number.isFinite(v);
 }
 
-/** 単純平均のラベル。母数が 47 未満なら実数を書く */
-export function simpleMeanLabel(count: number): string {
-  return `${count}都道府県の単純平均`;
+/** 単純平均のラベル。母数が 47 未満なら実数を書く。県庁所在市の値の指標は countNoun に「市」を渡す */
+export function simpleMeanLabel(count: number, countNoun = "都道府県"): string {
+  return `${count}${countNoun}の単純平均`;
 }
 
 /**
@@ -76,7 +76,7 @@ function isNationalTotal(national: number, prefValues: number[]): boolean {
 /**
  * 1 年分の values から全国の基準値を求める。都道府県値も全国値も無ければ null。
  */
-export function resolveNationalFigure(values: AreaValue[]): NationalFigure | null {
+export function resolveNationalFigure(values: AreaValue[], countNoun?: string): NationalFigure | null {
   const prefValues: number[] = [];
   let national: number | null = null;
   for (const row of values) {
@@ -102,7 +102,7 @@ export function resolveNationalFigure(values: AreaValue[]): NationalFigure | nul
   return {
     value: mean,
     kind: "simple-mean",
-    label: simpleMeanLabel(prefValues.length),
+    label: simpleMeanLabel(prefValues.length, countNoun),
     prefectureCount: prefValues.length,
   };
 }

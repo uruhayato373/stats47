@@ -1,19 +1,23 @@
 // @vitest-environment node
+import { CAPITAL_CITY_SCOPE, PREFECTURE_SCOPE, withCapitalCityNames, type RankingItem, type RankingValue } from "@stats47/ranking";
 import { describe, expect, it, vi } from "vitest";
+
 
 import { invalidDatasetDescriptions } from '@/lib/structured-data/dataset';
 
 import {
-    generateRankingFAQStructuredData,
-    generateRankingPageStructuredData,
+    buildRankingFaq,
+    generateRankingPageStructuredData as generatePage,
     generateRankingTopPageStructuredData,
 } from "../generate-structured-data";
 
-import type { RankingItem, RankingValue } from "@stats47/ranking";
 
 vi.mock("@/lib/env", () => ({
     getRequiredBaseUrl: () => "https://test.stats47.jp",
 }));
+
+const generateRankingPageStructuredData = (input: Omit<Parameters<typeof generatePage>[0], "scope">) =>
+    generatePage({ ...input, scope: PREFECTURE_SCOPE });
 
 /** JSON-LD 構造化データのプロパティアクセス用 */
 type JsonLd = Record<string, unknown>;
@@ -74,7 +78,7 @@ describe("generateRankingPageStructuredData", () => {
 
         const desc = result.description as string;
         expect(desc).toContain("商業年間商品販売額の2021年度の都道府県別ランキング");
-        expect(desc).toContain("1位は東京都（11829.8万円）");
+        expect(desc).toContain("1位は東京都（11,830万円）");
         expect(desc).toContain("上位3位は東京都、大阪府、愛知県です");
     });
 
@@ -186,15 +190,16 @@ describe("年ラベル (暦年の指標を「年度」と書かない)", () => {
             rankingValues: mockValues as RankingValue[],
             selectedYear: "2021",
         }) as JsonLd;
-        const faq = generateRankingFAQStructuredData({
+        const faq = buildRankingFaq({
             rankingItem: calendarItem,
             rankingValues: mockValues as RankingValue[],
             selectedYear: "2021",
+            scope: PREFECTURE_SCOPE,
         });
 
         expect(page.name).toBe("商業年間商品販売額 2021年");
         expect(page.description).toContain("商業年間商品販売額の2021年の都道府県別ランキング");
-        expect(JSON.stringify(faq)).toContain("2021年の商業年間商品販売額ランキング1位は東京都");
+        expect(JSON.stringify(faq)).toContain("2021年の商業年間商品販売額の1位は東京都");
         expect(JSON.stringify([page, faq])).not.toContain("年度");
     });
 
@@ -248,31 +253,61 @@ describe("generateRankingTopPageStructuredData", () => {
     });
 });
 
-describe("FAQ の全国の基準値 (2026-09-27 オーナー判断)", () => {
+describe("buildRankingFaq", () => {
     const national = { rank: 0, areaCode: "00000", areaName: "全国", yearCode: "2021100000", value: 7000 };
+    const faqText = (values: Partial<RankingValue>[], item: Partial<RankingItem> = {}, scope = PREFECTURE_SCOPE) =>
+        JSON.stringify(buildRankingFaq({
+            rankingItem: { ...mockItem, ...item } as RankingItem,
+            rankingValues: values as RankingValue[],
+            selectedYear: "2021",
+            scope,
+        }));
+    const row = (areaCode: string, areaName: string, value: number | null, rank: number | null) =>
+        ({ areaCode, areaName, value, rank, yearCode: "2021" }) as RankingValue;
 
-    const faqText = (values: Partial<RankingValue>[]) =>
-        JSON.stringify(
-            generateRankingFAQStructuredData({
-                rankingItem: mockItem as RankingItem,
-                rankingValues: values as RankingValue[],
-                selectedYear: "2021",
-            }),
-        );
+    it("公表の全国値があれば「全国値」として答え、無ければ単純平均と書く (2026-09-27 オーナー判断)", () => {
+        const withNational = faqText([national, ...mockValues]);
+        expect(withNational).toContain("全国値は約7,000");
+        expect(withNational).not.toContain("平均");
 
-    it("公表の全国値があれば「全国値」として答え、単純平均を出さない", () => {
-        const text = faqText([national, ...mockValues]);
-        expect(text).toContain("商業年間商品販売額の全国値はいくつですか");
-        expect(text).toContain("全国値は約7000万円");
-        expect(text).not.toContain("全国平均");
-        expect(text).not.toContain("単純平均");
+        const withoutNational = faqText(mockValues);
+        expect(withoutNational).toContain("4都道府県の単純平均は約8,582");
+        expect(withoutNational).not.toContain("全国値");
     });
 
-    it("mutation: 00000 行を除くと「4都道府県の単純平均」に反転する", () => {
-        const text = faqText(mockValues);
-        // (11829.8+8500+7200+6800)/4 = 8582.45
-        expect(text).toContain("4都道府県の単純平均は約8582.5万円");
-        expect(text).not.toContain("全国値");
-        expect(text).not.toContain("全国平均");
+    it("県庁所在市の値の指標は、FAQ も Dataset も題と同じ市の名前で書き、都道府県と書かない", () => {
+        const rankingItem = { ...mockItem, title: "米消費量", unit: "kg" } as RankingItem;
+        const rankingValues = withCapitalCityNames([row("07000", "福島県", 75, 1), row("34000", "広島県", 47.24, 2)]);
+        const page = generatePage({ rankingItem, rankingValues, selectedYear: "2021", scope: CAPITAL_CITY_SCOPE }) as JsonLd;
+        const faq = faqText(rankingValues, rankingItem, CAPITAL_CITY_SCOPE);
+
+        expect(page.description).toContain("県庁所在市別ランキング。1位は福島市（75.00kg）");
+        expect(faq).toContain("1位の県庁所在市はどこですか");
+        expect(faq).toContain("福島市で、75.00kg");
+        expect(faq).toContain("2市の単純平均");
+        expect(`${page.description}${faq}`).not.toMatch(/都道府県|福島県|広島県/);
+    });
+
+    it("同率の 1 位を全部書く", () => {
+        const text = faqText([row("15000", "新潟県", 171, 1), row("18000", "福井県", 171, 1), row("47000", "沖縄県", 167.6, 3)], { unit: "cm" });
+        expect(text).toContain("1位は新潟県・福井県で、同じ171.0cmで並んでいます");
+    });
+
+    it("負の値をまたぐときは倍率を書かない (「約-0.2倍」と書いていた)", () => {
+        const text = faqText([row("13000", "東京都", 1.35, 1), row("05000", "秋田県", -8.13, 2)], { unit: "％" });
+        expect(text).toContain("開きは9.48ポイントです");
+        expect(text).not.toContain("倍");
+    });
+
+    it("欠測の地域を最下位にせず、答えられる値が無ければ null", () => {
+        const missing = row("03000", "岩手県", null, null);
+        expect(faqText([row("13000", "東京都", 4, 1), row("01000", "北海道", 2, 2), missing])).not.toContain("岩手県");
+        expect(faqText([missing])).toBe("null");
+        expect(faqText([row("13000", "東京都", 4, 1), row("01000", "北海道", 4, 1)])).toBe("null");
+    });
+
+    it("名前に内訳を付ける (題は「平均身長（高校2年・男子）」なのに「平均身長」とだけ書いていた)", () => {
+        const item = { title: "平均身長", subtitle: "高校2年・男子", unit: "cm" };
+        expect(faqText([row("15000", "新潟県", 171, 1), row("47000", "沖縄県", 167.6, 2)], item)).toContain("平均身長（高校2年・男子）の1位は");
     });
 });

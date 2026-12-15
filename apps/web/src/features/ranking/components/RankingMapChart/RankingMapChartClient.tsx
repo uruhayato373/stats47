@@ -58,6 +58,8 @@ interface Props {
   rankingValues: ReadonlyArray<Pick<StatsSchema | RankingValue, "areaCode" | "value"> & { areaName?: string }>;
   /** 地域タイプ */
   areaType: AreaType;
+  /** 図の説明に書く地域の呼び方。省略時は地域タイプから決める (県庁所在市の値の指標だけ渡す) */
+  areaLabel?: string;
   /** 選択中の都道府県コード */
   selectedPrefectureCode?: string | null;
   /** 都道府県クリック時のコールバック */
@@ -103,6 +105,7 @@ export function RankingMapChartClient({
   rankingItem,
   rankingValues,
   areaType,
+  areaLabel = areaType === "city" ? "市区町村" : "都道府県",
   selectedPrefectureCode,
   cardTitle,
   cardSubtitle,
@@ -212,7 +215,7 @@ export function RankingMapChartClient({
           <>
             {/* SR-only summary: 地図の代替テキスト (a11y + SEO) */}
             <p className="sr-only">
-              {rankingItem.title}の{areaType === "city" ? "市区町村別" : "都道府県別"}カラーマップ。
+              {rankingItem.title}の{areaLabel}別カラーマップ。
               値が高いほど濃い色で表示されます。詳細データは表を参照してください。
             </p>
             {/* role="img" は子を装飾扱いにするため、操作できる地図 (ズーム・県クリック) を
@@ -220,7 +223,7 @@ export function RankingMapChartClient({
             <div
               role="figure"
               className={mapClassName}
-              aria-label={`${rankingItem.title}の${areaType === "city" ? "市区町村" : "都道府県"}別カラーマップ`}
+              aria-label={`${rankingItem.title}の${areaLabel}別カラーマップ`}
             >
               {mapShapes ? (
                 <RankingSvgMap

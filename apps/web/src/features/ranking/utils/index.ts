@@ -9,7 +9,7 @@ export {
 export { generateRankingPageMetaData } from "./generate-meta-data";
 // export { generateRankingPageTitle } from "./generate-page-title"; // Removed, use computeRankingTitle directly
 export {
-  generateRankingFAQStructuredData,
+  buildRankingFaq,
   generateRankingPageStructuredData,
 } from "./generate-structured-data";
 

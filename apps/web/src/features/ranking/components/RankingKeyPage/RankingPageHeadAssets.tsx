@@ -1,24 +1,13 @@
 interface RankingPageHeadAssetsProps {
   structuredData: object;
-  faqStructuredData: object | null;
 }
 
-export function RankingPageHeadAssets({
-  structuredData,
-  faqStructuredData,
-}: RankingPageHeadAssetsProps) {
+/** ページの JSON-LD (Dataset)。FAQPage は画面の FAQ と同じ 1 組を RankingFaqSection が出す */
+export function RankingPageHeadAssets({ structuredData }: RankingPageHeadAssetsProps) {
   return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
-      />
-      {faqStructuredData && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }}
-        />
-      )}
-    </>
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+    />
   );
 }

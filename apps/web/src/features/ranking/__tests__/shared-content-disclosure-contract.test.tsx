@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 
+import { CAPITAL_CITY_SCOPE } from "@stats47/ranking";
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 
@@ -27,12 +28,14 @@ describe("ランキング本文の共通開閉UI", () => {
     const { container } = render(
       <RankingPageInsightsSection
         aiContent={{ regionalAnalysis: "地域別本文" }}
-        rankingName="テスト"
+        areaScope={CAPITAL_CITY_SCOPE}
       />,
     );
 
     expect(screen.getByRole("heading", { level: 2, name: "地域別の傾向" })).toBeInTheDocument();
     expect(container.querySelector("[data-slot='disclosure-icon']")).not.toBeNull();
+    // 解説は県名で書かれているので、県庁所在市の値だと断る
+    expect(container.textContent).toContain("文中の県名は、その県の県庁所在市を指します");
   });
 });
 

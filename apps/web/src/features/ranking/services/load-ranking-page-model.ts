@@ -3,7 +3,7 @@ import "server-only";
 import { readRankingAiContentFromR2 } from "@stats47/ai-content/server";
 import { shouldShowMetricTotal } from "@stats47/data-configs/metric-summary-display";
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
-import { getRankingTitle } from "@stats47/ranking";
+import { CAPITAL_CITY_SCOPE, getRankingTitle } from "@stats47/ranking";
 import {
   readAllYearsRankingValuesWithReferencesFromR2,
   readRankingItemsBySurveyFromR2,
@@ -12,7 +12,7 @@ import { isOk } from "@stats47/types";
 
 import { findCategoryByKey } from "@/features/category/server";
 import {
-  generateRankingFAQStructuredData,
+  buildRankingFaq,
   generateRankingPageStructuredData,
 } from "@/features/ranking";
 import { prioritizeSurveyRankings } from "@/features/survey/select-survey-representative-rankings";
@@ -25,6 +25,7 @@ import {
   type NationalAveragePoint,
 } from "../lib/build-national-average-series";
 import { cachedFindRankingItem } from "../lib/cached-ranking-item";
+import { rankingAreaScope, withScopedAreaNames } from "../lib/ranking-area-scope";
 import { rankingTop1Value } from "../lib/ranking-top1-label";
 import { selectCurrentAiContent } from "../lib/select-current-ai-content";
 
@@ -121,6 +122,7 @@ export async function loadRankingPageModel(rankingKey: string) {
         .catch(() => null)
     : Promise.resolve(null);
 
+  const areaScope = rankingAreaScope(rankingKey);
   const [
     { values: allYearsValues, referenceValues },
     aiContent,
@@ -138,7 +140,7 @@ export async function loadRankingPageModel(rankingKey: string) {
 
   // 選択年の 47 行 (従来 readRankingValuesFromR2 が返していたもの)
   const rankingValues = selectedYear
-    ? allYearsValues.filter((v) => sameYear(v.yearCode, selectedYear))
+    ? withScopedAreaNames(allYearsValues.filter((v) => sameYear(v.yearCode, selectedYear)), areaScope)
     : [];
   // 全国平均の推移。全年から畳むので client には ≤50 点しか渡らない
   const nationalAverageSeries: NationalAveragePoint[] =
@@ -152,12 +154,12 @@ export async function loadRankingPageModel(rankingKey: string) {
     rankingItem,
     rankingValues,
     selectedYear,
+    scope: areaScope,
   });
-  const faqStructuredData = generateRankingFAQStructuredData({
-    rankingItem,
-    rankingValues,
-    selectedYear,
-  });
+  // 画面の FAQ と FAQPage はこの 1 組だけ。解説の Q&A は県名で答えるので、値が県庁所在市のものなら観測値から作る
+  const commentaryFaq = areaScope === CAPITAL_CITY_SCOPE ? null : currentAiContent?.faq;
+  const generatedFaq = commentaryFaq ? null : buildRankingFaq({ rankingItem, rankingValues, selectedYear, scope: areaScope });
+  const faqJson = commentaryFaq ?? (generatedFaq ? JSON.stringify(generatedFaq) : null);
 
   return {
     areaType: AREA_TYPE,
@@ -165,7 +167,8 @@ export async function loadRankingPageModel(rankingKey: string) {
     rankingItem,
     selectedYear,
     rankingValues,
-    referenceValues,
+    referenceValues: withScopedAreaNames(referenceValues, areaScope),
+    areaScope,
     nationalAverageSeries,
     aiContent: currentAiContent,
     originalSurveys,
@@ -173,7 +176,7 @@ export async function loadRankingPageModel(rankingKey: string) {
     category,
     breadcrumbCategory,
     structuredData,
-    faqStructuredData,
+    faqJson,
   };
 }
 
