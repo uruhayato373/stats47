@@ -41,7 +41,7 @@ afterEach(() => {
   for (const dir of dirs.splice(0)) rmSync(dir, { recursive: true, force: true });
 });
 
-function run(dir: string, rankingKeys: string[], logs: string[] = []) {
+function run(dir: string, rankingKeys: string[], logs: string[] = [], fallbackDir?: string) {
   return ensurePackSnapshots({
     packs: [{ id: "P-99", title: "テストパック", rankingKeys }],
     registry: REGISTRY,
@@ -49,6 +49,7 @@ function run(dir: string, rankingKeys: string[], logs: string[] = []) {
     build: buildPackSnapshots,
     buildOptions: { fetchValues: fakeFetch, outDir: dir, concurrency: 2 },
     log: (line) => logs.push(line),
+    fallbackDir,
   });
 }
 
@@ -63,6 +64,35 @@ describe("パックの固定データの前処理", () => {
   it("取得の失敗が 1 件でもあれば止まり、欠けた固定データを書かない", async () => {
     const dir = tempDir();
     await expect(run(dir, ["ok-key", "flaky-key", "no-full-year"])).rejects.toBeInstanceOf(PackSnapshotFetchError);
+    expect(existsSync(join(dir, "P-99.json"))).toBe(false);
+  });
+
+  it("取得の失敗が出たら残りの指標を取りに行かない (R2 が不通のとき数千件を再試行し続けない)", async () => {
+    const dir = tempDir();
+    const asked: string[] = [];
+    const build = buildPackSnapshots([{ id: "P-97", title: "不通", rankingKeys: ["flaky-key", "ok-key", "all-null"] }], REGISTRY, {
+      fetchValues: (key) => (asked.push(key), fakeFetch(key)),
+      outDir: dir,
+      concurrency: 1,
+      failOnFetchError: true,
+    });
+    await expect(build).rejects.toBeInstanceOf(PackSnapshotFetchError);
+    expect(asked).toEqual(["flaky-key"]);
+  });
+
+  it("成功したときの固定データを持ち越し、次に取得が失敗したらそれで続ける", async () => {
+    const fallback = join(tempDir(), "fallback");
+    await run(tempDir(), ["ok-key"], [], fallback);
+    const dir = tempDir();
+    const logs: string[] = [];
+    await run(dir, ["ok-key", "flaky-key"], logs, fallback);
+    expect(readFileSync(join(dir, "P-99.json"), "utf8")).toBe(readFileSync(join(fallback, "P-99.json"), "utf8"));
+    expect(logs.join("\n")).toContain("前回の固定データ 1 パックで続ける");
+  });
+
+  it("持ち越した固定データにパックが無ければ、取得の失敗で止まる", async () => {
+    const dir = tempDir();
+    await expect(run(dir, ["flaky-key"], [], tempDir())).rejects.toBeInstanceOf(PackSnapshotFetchError);
     expect(existsSync(join(dir, "P-99.json"))).toBe(false);
   });
 
