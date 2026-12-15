@@ -1,3 +1,4 @@
+import { ReviewPlayback } from './review-playback';
 import { AssessmentForm } from './assessment-form';
 import Link from 'next/link';
 import { PanelCard } from '@/components/admin-ui';
@@ -68,72 +69,79 @@ export function SnsExperiments() {
                 　{t.question}　{decision[t.review]}
               </h3>
               <p className="text-sm">{t.note}</p>
-              <Grid min="md" lines={false}>
-                {t.variants.map((v) => (
-                  <Stack key={v.id} gap="sm">
-                    <p className="text-sm font-medium">
-                      {v.label}　
-                      {v.format === 'still' ? '静止画' : '縦動画・無音'}　
-                      {v.sample && '描画 ' + v.sample.seconds + ' 秒'}
-                    </p>
-                    {!v.sample ? (
-                      <p className="text-sm">この版の見本は未生成です。</p>
-                    ) : v.format === 'video' ? (
-                      <video
-                        aria-label={t.question + v.label}
-                        className="w-full max-w-xs rounded-md"
-                        muted
-                        controls
-                        playsInline
-                        preload="metadata"
-                        src={v.sample.src}
-                      />
-                    ) : (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img
-                        src={v.sample.src}
-                        className="w-full max-w-xs rounded-md"
-                        alt={t.question + v.label}
-                        width={1080}
-                        height={1350}
-                        loading="lazy"
-                      />
-                    )}
-                    <p className="text-sm">
-                      人の作業{' '}
-                      {v.minutes == null ? '未記録' : v.minutes + ' 分'}　
-                      {v.results.length === 0 && '投稿の紐付けなし'}
-                    </p>
-                    {v.stale && (
+              <ReviewPlayback
+                count={
+                  t.variants.filter((v) => v.format === 'video' && v.sample)
+                    .length
+                }
+              >
+                <Grid min="md" lines={false}>
+                  {t.variants.map((v) => (
+                    <Stack key={v.id} gap="sm">
+                      <p className="text-sm font-medium">
+                        {v.label}　
+                        {v.format === 'still' ? '静止画' : '縦動画・無音'}　
+                        {v.sample && '描画 ' + v.sample.seconds + ' 秒'}
+                      </p>
+                      {!v.sample ? (
+                        <p className="text-sm">この版の見本は未生成です。</p>
+                      ) : v.format === 'video' ? (
+                        <video
+                          aria-label={t.question + v.label}
+                          className="w-full max-w-xs rounded-md"
+                          muted
+                          controls
+                          playsInline
+                          preload="metadata"
+                          src={v.sample.src}
+                        />
+                      ) : (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img
+                          src={v.sample.src}
+                          className="w-full max-w-xs rounded-md"
+                          alt={t.question + v.label}
+                          width={1080}
+                          height={1350}
+                          loading="lazy"
+                        />
+                      )}
                       <p className="text-sm">
-                        以前の評価は旧版のため無効です。
+                        人の作業{' '}
+                        {v.minutes == null ? '未記録' : v.minutes + ' 分'}　
+                        {v.results.length === 0 && '投稿の紐付けなし'}
                       </p>
-                    )}
-                    {v.sample && t.review !== 'retired' && (
-                      <AssessmentForm
-                        key={v.sample.sha256 + v.assessment?.reviewedAt}
-                        revision={t.revision}
-                        id={v.id}
-                        sha256={v.sample.sha256}
-                        hold={t.review === 'hold'}
-                        previous={v.assessment}
-                        minutes={v.minutes}
-                      />
-                    )}
-                    {v.results.map((r) => (
-                      <p className="text-sm" key={r.id}>
-                        <Link href={`/channel/${r.id}`} className="underline">
-                          #{r.id}
-                        </Link>{' '}
-                        {r.platform}（{r.status}）{' '}
-                        {r.age == null
-                          ? '対象の計測なし'
-                          : `公開後 ${r.age} 日経過　再生 ${r.views ?? '—'}　表示 ${r.impressions ?? '—'}　保存 ${r.saves ?? '—'}　共有 ${r.shares ?? '—'}　${r.paired ? '比較候補あり' : '比較保留'}`}
-                      </p>
-                    ))}
-                  </Stack>
-                ))}
-              </Grid>
+                      {v.stale && (
+                        <p className="text-sm">
+                          以前の評価は旧版のため無効です。
+                        </p>
+                      )}
+                      {v.sample && t.review !== 'retired' && (
+                        <AssessmentForm
+                          key={v.sample.sha256 + v.assessment?.reviewedAt}
+                          revision={t.revision}
+                          id={v.id}
+                          sha256={v.sample.sha256}
+                          hold={t.review === 'hold'}
+                          previous={v.assessment}
+                          minutes={v.minutes}
+                        />
+                      )}
+                      {v.results.map((r) => (
+                        <p className="text-sm" key={r.id}>
+                          <Link href={`/channel/${r.id}`} className="underline">
+                            #{r.id}
+                          </Link>{' '}
+                          {r.platform}（{r.status}）{' '}
+                          {r.age == null
+                            ? '対象の計測なし'
+                            : `公開後 ${r.age} 日経過　再生 ${r.views ?? '—'}　表示 ${r.impressions ?? '—'}　保存 ${r.saves ?? '—'}　共有 ${r.shares ?? '—'}　${r.paired ? '比較候補あり' : '比較保留'}`}
+                        </p>
+                      ))}
+                    </Stack>
+                  ))}
+                </Grid>
+              </ReviewPlayback>
               <div className="flex flex-wrap gap-3 text-sm">
                 {t.destinations.map((d) => (
                   <a key={d.key} className="underline break-all" href={d.url}>

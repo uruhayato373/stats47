@@ -213,6 +213,44 @@ test('内部比較で同じ問いの画像・動画・着地先を確認でき�
   await expect(panel.getByRole('button',{name:/配信|投稿|予約/})).toHaveCount(0);
   const mediaCount = await panel.locator('img, video').count();
   if(process.env.SNS_REVIEW_REQUIRED==='1')expect(mediaCount).toBe(14);
+  if (mediaCount === 14) {
+    const maps = panel
+      .locator('section')
+      .filter({ hasText: 'TIMELINE' })
+      .last();
+    const clips = maps.locator('video');
+    await expect(clips).toHaveCount(2);
+    await expect
+      .poll(() =>
+        clips.evaluateAll((list) =>
+          list.every((el) => (el as HTMLVideoElement).readyState >= 1)
+        )
+      )
+      .toBe(true);
+    for (const [label, target] of [
+      ['結末', 9.5],
+      ['1.3秒', 1.3],
+      ['冒頭', 0],
+    ] as const) {
+      await maps.getByRole('button', { name: label, exact: true }).click();
+      await expect
+        .poll(() =>
+          clips.evaluateAll(
+            (list, seconds) =>
+              list.every((el) => {
+                const video = el as HTMLVideoElement;
+                return (
+                  video.paused &&
+                  !video.seeking &&
+                  Math.abs(video.currentTime - seconds) < 0.05
+                );
+              }),
+            target
+          )
+        )
+        .toBe(true);
+    }
+  }
   expect(mediaCount+await panel.getByText('この版の見本は未生成です。').count()).toBe(14);
   if (mediaCount) {
     await panel.getByRole('button',{name:/評価を記録|評価を編集|見本変更・再審査/}).first().click();

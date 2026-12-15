@@ -19,6 +19,7 @@ import { prefectureShortName } from '@stats47/area/short-name';
 import { to2DigitPrefCode, PREFECTURE_COUNT } from '@stats47/area/area-code';
 import { statsR2Key } from '@stats47/r2-storage/keys';
 import { SITE } from '@stats47/types';
+import { findTemplateFontFloorDefects } from '@stats47/svg-builder/lint/svg-lint.mjs';
 import { assertMinimalChartCopy } from '@stats47/ops/media/image-copy.mjs';
 import { computeBuzzMapGeo } from '../../src/features/buzz-map/geo';
 import { BUZZ_MAP_THEMES } from '../../src/features/buzz-map/tokens';
@@ -94,7 +95,15 @@ async function prepare(trial: (typeof trials)[number]): Promise<StoryData> {
         throw Error('割合を確認');
       return { year: y, values: values as Record<string, number> };
     });
-    if (series === 'race') return story;
+    if (series === 'race') {
+      const initial = story.history[0].values;
+      if (
+        year - years[0] !== 48 ||
+        initial['13'] !== Math.max(...Object.values(initial))
+      )
+        throw Error('東京の起点順位と比較年数を確認');
+      return story;
+    }
     story.names = Object.fromEntries(
       raw[0].rows
         .filter((r: { yearCode: string }) => r.yearCode === String(year))
@@ -215,10 +224,15 @@ async function main() {
   });
   for (const { data, video } of samples) {
     console.log(data.series, data.values, data.count, data.total);
-    for (const t of video ? [0, 2.5, 6, 10] : [10])
-      assertMinimalChartCopy(
-        renderToStaticMarkup(<Frame data={data} t={t} video={video} />)
+    for (const t of video ? [0, 1.32, 2.5, 4.9, 6, 8, 9.95] : [10]) {
+      const svg = renderToStaticMarkup(
+        <Frame data={data} t={t} video={video} />
       );
+      assertMinimalChartCopy(svg);
+      const issues = findTemplateFontFloorDefects(svg);
+      if (issues.length)
+        throw Error(data.series + ' 文字サイズを確認 ' + issues.join(', '));
+    }
   }
   fs.mkdirSync(out, { recursive: true });
   const serveUrl = await bundle({

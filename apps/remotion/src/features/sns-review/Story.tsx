@@ -1,7 +1,9 @@
 import { History, type Snapshot } from './History';
-import React from 'react';
+import React, { useRef, useLayoutEffect } from 'react';
+import { labelDefects } from './legibility';
 import {
   AbsoluteFill,
+  cancelRender,
   Easing,
   interpolate,
   useCurrentFrame,
@@ -68,22 +70,43 @@ function Food({ values, t }: { values: number[]; t: number }) {
           年間・円
         </text>
       </g>
-      {cities.map((city, i) => (
-        <g key={city} transform={`translate(70 ${456 + i * 235})`}>
+      {[0, 2, 1].map((i, row) => (
+        <g
+          key={cities[i]}
+          transform={`translate(70 ${456 + row * 235})`}
+          opacity={ease(t, row * 2.15 - 0.8, row * 2.15 - 0.4)}
+        >
+          {i === 1 && (
+            <rect
+              x={-15}
+              y={-33}
+              width={966}
+              height={207}
+              rx={14}
+              fill={paper.land}
+              opacity={ease(t, 5.8, 6.2)}
+            />
+          )}
           <path d="M0 -36H936" stroke={paper.landLine} strokeWidth={2} />
-          <text y={62} fontSize={city.length === 5 ? 42 : 51}>
-            {city}
+          <text y={62} fontSize={cities[i].length === 5 ? 42 : 51}>
+            {cities[i]}
           </text>
           {[0, 1].map((j) => {
             const v = values[2 * i + j];
             const show = ease(
               t,
-              -0.9 + i * 2.3 + j * 1.05,
-              -0.1 + i * 2.3 + j * 1.05
+              -1.43 + row * 2.15 + j * 0.74,
+              -0.8 + row * 2.15 + j * 0.74
             );
             return (
               <g key={j} transform={`translate(242 ${j * 79})`}>
-                <rect width={462} height={49} rx={7} fill={paper.land} />
+                <rect
+                  width={462}
+                  height={49}
+                  rx={7}
+                  fill={paper.landLine}
+                  opacity={show * 0.45}
+                />
                 <rect
                   width={((462 * v) / max) * show}
                   height={49}
@@ -121,7 +144,8 @@ function Food({ values, t }: { values: number[]; t: number }) {
           fill={paper.land}
           fontSize={42}
         >
-          ３市でパンが米を上回るのは、さいたま市
+          さいたま市　パンが米より
+          {(values[3] - values[2]).toLocaleString('ja-JP')}円多い
         </text>
       </g>
     </>
@@ -168,9 +192,9 @@ function Geography({
   video: boolean;
 }) {
   const map = data.series === 'map';
-  const zoom = map && video ? ease(t, 2.6, 5.2) : 0;
+  const zoom = map && video ? ease(t, 2.0, 4.8) : 0;
   const k = 1 + zoom * 10;
-  const reveal = map ? ease(t, 5.2, 5.7) : ease(t, 4.8, 5.35);
+  const reveal = map ? ease(t, 4.7, 5.1) : ease(t, 5, 5.4);
   const colors = map ? [pink, dark.land, dark.ink2] : ramp;
   const labels = map
     ? ['増加', '横ばい・減少', '対象外']
@@ -222,12 +246,23 @@ function Geography({
             {map ? '離島' : '沖縄'}
           </text>
         </g>
+        {map && (
+          <g opacity={1 - zoom}>
+            <text x={83} y={607} fontSize={42}>
+              増加した地域の割合
+            </text>
+            <text x={78} y={740} fontFamily={number} fontSize={135} fill={pink}>
+              {((100 * data.count) / data.total).toFixed(1)}
+              <tspan fontSize={73}>%</tspan>
+            </text>
+          </g>
+        )}
         {!map && (
-          <g opacity={reveal}>
+          <g>
             <circle
               cx={246}
               cy={927}
-              r={25 + (1 - reveal) * 50}
+              r={25 + (1 - ease(t, 0, 0.6)) * 50}
               fill="none"
               stroke={dark.ink}
               strokeWidth={5}
@@ -250,6 +285,7 @@ function Geography({
               [659, 860, '流山市'],
             ].map(([x, y, label], i) => (
               <g
+                opacity={ease(t, 4.7 + i * 1.45, 5.1 + i * 1.45)}
                 key={label}
                 transform={`translate(${540 + (Number(x) - 663) * 0.855 * k} ${645 + (Number(y) - 854) * 0.855 * k})`}
               >
@@ -317,24 +353,46 @@ function Geography({
                 ／ {data.total.toLocaleString('ja-JP')} 地域
               </tspan>
             </text>
-            <text y={157} opacity={reveal}>
-              つくば市 <tspan fill={focus}>+{data.values[0].toFixed(2)}%</tspan>
-              <tspan x={515}>流山市 </tspan>
-              <tspan fill={focus}>+{data.values[1].toFixed(2)}%</tspan>
-            </text>
+            {['つくば市', '流山市'].map((city, i) => (
+              <text
+                key={city}
+                x={i * 512}
+                y={165}
+                opacity={ease(t, 4.7 + i * 1.45, 5.1 + i * 1.45)}
+              >
+                {city}{' '}
+                <tspan fill={focus} fontFamily={number} fontSize={59}>
+                  +{data.values[i].toFixed(2)}%
+                </tspan>
+              </text>
+            ))}
           </g>
         ) : (
           <>
-            <text
-              fontSize={48}
-              y={85}
-              opacity={(1 - ease(t, 4.45, 4.8)) * ease(t, 1.7, 2.2)}
-            >
-              ヒント　市町村が管理する道路
-            </text>
+            {video && t < 5 && (
+              <g opacity={1 - ease(t, 4.65, 5)}>
+                {['森林率', '舗装率', '持ち家率'].map((choice, i) => (
+                  <g key={choice} transform={`translate(${i * 320} 32)`}>
+                    <rect width={299} height={82} rx={14} fill={dark.land} />
+                    <text x={150} y={56} textAnchor="middle" fontSize={43}>
+                      <tspan fill={focus}>{'ABC'[i]}　</tspan>
+                      {choice}
+                    </text>
+                  </g>
+                ))}
+                <text
+                  y={174}
+                  fontSize={39}
+                  fill={dark.ink}
+                  opacity={ease(t, 2.1, 2.5)}
+                >
+                  ヒント　市町村が管理する道路
+                </text>
+              </g>
+            )}
             <g opacity={reveal} transform={`translate(0 ${(1 - reveal) * 12})`}>
               <text y={86} fontSize={72} fill={focus}>
-                市町村道の舗装率
+                {video ? 'B　' : ''}市町村道の舗装率
               </text>
               <text y={164} fontSize={46}>
                 全国１位　佐賀県{' '}
@@ -365,6 +423,7 @@ export function Frame({
   const accent = life ? paper.accentInfra : map ? pink : dark.accentInfra;
   return (
     <svg
+      data-image-template={data.series}
       viewBox="0 0 1080 1350"
       width={1080}
       height={1350}
@@ -383,7 +442,7 @@ export function Frame({
               ? `${data.year}年　家計調査`
               : `${data.year}年度　都道府県クイズ`}
       </text>
-      <text x={66} y={163} fontSize={life ? 66 : 73}>
+      <text x={66} y={163} fontSize={data.series === 'timeline' ? 69 : 78}>
         {data.design === 'detail' ? '関東で人口が増えた街は？' : data.question}
       </text>
       {data.history ? (
@@ -422,6 +481,16 @@ export function Story({ data }: { data: StoryData }) {
   const { fps, height } = useVideoConfig();
   const ready = useBuzzMapFonts();
   const video = height === 1920;
+  const canvas = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const svg = canvas.current?.querySelector('svg');
+    if (!ready || !svg) return;
+    const issues = labelDefects(svg);
+    if (issues.length)
+      cancelRender(
+        new Error([data.series, data.design, frame, ...issues].join(' '))
+      );
+  }, [data, frame, ready]);
   return (
     <AbsoluteFill
       style={{
@@ -432,8 +501,9 @@ export function Story({ data }: { data: StoryData }) {
     >
       {ready && (
         <div
+          ref={canvas}
           style={{
-            transform: video ? 'translate(-28px,-35px) scale(.91)' : undefined,
+            transform: video ? 'translate(-27px,-35px) scale(.935)' : undefined,
           }}
         >
           <Frame data={data} video={video} t={video ? frame / fps : 10} />

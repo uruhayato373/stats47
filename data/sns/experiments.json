@@ -38,7 +38,7 @@
     {
       "series": "race",
       "ideaId": "road-paving-rank",
-      "question": "舗装率、３都府県の逆転",
+      "question": "東京１位、48年後は？",
       "year": 2023,
       "years": [
         1975,
@@ -81,7 +81,7 @@
     {
       "series": "timeline",
       "ideaId": "road-paving-geography",
-      "question": "舗装率８割、どこまで？",
+      "question": "舗装率８割、どこまで広がる？",
       "year": 2023,
       "years": [
         1975,
@@ -124,7 +124,7 @@
     {
       "series": "life",
       "ideaId": "rice-bread-three-cities",
-      "question": "米とパン、支出が多いのは？",
+      "question": "米よりパンに使う街は？",
       "year": 2025,
       "metricKeys": [
         "rice-consumption-expenditure",
@@ -160,13 +160,13 @@
     {
       "series": "quiz",
       "ideaId": "road-paving-quiz",
-      "question": "何の割合を示す地図？",
+      "question": "佐賀が１位、何の割合？",
       "year": 2023,
       "metricKeys": [
         "municipal-road-paving-rate"
       ],
       "inputHash": "dd36d0e7822818605442d6c1f4e3040db4371ae3d3d4dfdcd18f04cb47dfb03d",
-      "note": "市町村道と道路全体を区別する。映像はヒントから答えまで間を取り、最後に佐賀県の位置を示す。",
+      "note": "市町村道と道路全体を区別する。映像では佐賀県の位置と選択肢を先に示し、ヒントを挟んで答えを出す。",
       "review": "pending",
       "variants": [
         {

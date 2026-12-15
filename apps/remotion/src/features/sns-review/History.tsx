@@ -12,7 +12,7 @@ const places = [
   { code: '27', name: '大阪', color: c.accentInfra },
   { code: '41', name: '佐賀', color: c.accentSocial },
 ];
-const saga = places[2];
+
 export type Snapshot = { year: number; values: Record<string, number> };
 function standings({ values }: Snapshot) {
   return places
@@ -34,6 +34,76 @@ function time(t: number, length: number) {
   return { i, k: i === length - 1 ? 0 : k };
 }
 
+// Only bars move across rows. Hide the affected labels before a bar enters the next label's space.
+function MovingBars({ history, t }: { history: Snapshot[]; t: number }) {
+  const { i, k } = time(t, history.length);
+  const j = Math.min(i + 1, history.length - 1);
+  const now = standings(history[i]),
+    next = standings(history[j]);
+  const active = k < 0.5 ? i : j;
+  const fixed = k < 0.5 ? now : next;
+  const alpha = Math.max(0, 1 - Math.min(k, 1 - k) / 0.15);
+  const lane = (m: number) => 525 + 224 * m;
+  return (
+    <>
+      <text x={68} y={403} fontSize={106}>
+        {history[active].year}年度
+      </text>
+      <g transform="translate(690 367)">
+        <path d="M0 0H285" stroke={c.landLine} strokeWidth={5} />
+        {history.map((s, m) => (
+          <circle
+            key={s.year}
+            cx={(285 * m) / (history.length - 1)}
+            r={m === active ? 16 : 8}
+            fill={m === active ? c.accentInfra : m < active ? c.ink : c.ink2}
+          />
+        ))}
+      </g>
+      {fixed.map((p, m) => {
+        const swap = now[m].code !== next[m].code;
+        return (
+          <g key={m} transform={`translate(70 ${lane(m)})`} fill={p.color}>
+            <rect width={935} height={57} y={34} rx={9} fill={c.land} />
+            <text fontSize={62} opacity={swap ? alpha : 1}>
+              {p.name}
+              <tspan x={208} opacity={alpha}>
+                {p.rank}位
+              </tspan>
+            </text>
+            <text
+              x={935}
+              textAnchor="end"
+              fontFamily={numeric}
+              fontSize={76}
+              opacity={alpha}
+            >
+              {p.value.toFixed(1)}%
+            </text>
+          </g>
+        );
+      })}
+      {now.map((p, m) => {
+        const dest = next.findIndex((q) => q.code === p.code);
+        const v = p.value + (next[dest].value - p.value) * k;
+        return (
+          <rect
+            key={p.code}
+            x={70}
+            y={lane(m + (dest - m) * k) + 34}
+            rx={9}
+            width={9.35 * v}
+            height={57}
+            fill={p.color}
+            stroke={c.sea}
+            strokeWidth={3}
+          />
+        );
+      })}
+    </>
+  );
+}
+
 function Race({
   history,
   design,
@@ -43,15 +113,18 @@ function Race({
   design?: string;
   t: number;
 }) {
-  const { i, k } = time(t, history.length);
+  const { i } = time(t, history.length);
   const first = history[0],
     last = history[history.length - 1];
-  const now = standings(history[i]),
-    next = standings(history[Math.min(i + 1, history.length - 1)]);
+  const start = standings(first),
+    finish = standings(last);
+  const tokyo = places[0];
+  const tokyoRank = finish.find((p) => p.code === tokyo.code)!.rank;
+  const delta = last.values[tokyo.code] - first.values[tokyo.code];
   return (
     <>
       <text x={68} y={244} fontSize={39} fill={c.ink2}>
-        市町村道の舗装率　全国順位と割合
+        市町村道の舗装率と全国順位
       </text>
       {design === 'ends' ? (
         <>
@@ -80,12 +153,17 @@ function Race({
               ))}
             </g>
           ))}
-          {standings(first).map((p, m) => {
+          {start.map((p, m) => {
             const a = 560 + m * 240,
-              b =
-                560 + standings(last).findIndex((q) => q.code === p.code) * 240;
+              b = 560 + finish.findIndex((q) => q.code === p.code) * 240;
             return (
               <g key={p.code} fill={p.color}>
+                <path
+                  d={`M406 ${a} C510 ${a} 563 ${b} 640 ${b}`}
+                  fill="none"
+                  stroke={c.sea}
+                  strokeWidth={28}
+                />
                 <path
                   d={`M406 ${a} C510 ${a} 563 ${b} 640 ${b}`}
                   fill="none"
@@ -99,41 +177,7 @@ function Race({
           })}
         </>
       ) : design === 'bars' ? (
-        <>
-          <text x={68} y={403} fontSize={106} opacity={1 - k}>
-            {history[i].year}年度
-          </text>
-          {now.map((p, m) => {
-            const j = next.findIndex((q) => q.code === p.code);
-            const v = p.value + (next[j].value - p.value) * k;
-            return (
-              <g
-                key={p.code}
-                transform={`translate(70 ${525 + 224 * (m + (j - m) * k)})`}
-                fill={p.color}
-                opacity={1 - 1.6 * k * (1 - k)}
-              >
-                <text fontSize={58}>
-                  {p.name}
-                  <tspan x={225} opacity={1 - k}>
-                    {p.rank}位
-                  </tspan>
-                </text>
-                <text
-                  x={935}
-                  textAnchor="end"
-                  fontFamily={numeric}
-                  fontSize={74}
-                  opacity={1 - k}
-                >
-                  {p.value.toFixed(1)}%
-                </text>
-                <rect width={935} height={57} y={34} rx={9} fill={c.land} />
-                <rect width={9.35 * v} height={57} y={34} rx={9} />
-              </g>
-            );
-          })}
-        </>
+        <MovingBars history={history} t={t} />
       ) : (
         <>
           {places.map((p, m) => (
@@ -144,7 +188,7 @@ function Race({
               fontSize={49}
               fill={p.color}
             >
-              {p.name} {standings(last).find((q) => q.code === p.code)!.rank}位
+              {p.name} {finish.find((q) => q.code === p.code)!.rank}位
             </text>
           ))}
           <text x={142} y={436} fontSize={34} fill={c.ink2}>
@@ -199,11 +243,23 @@ function Race({
           ))}
         </>
       )}
-      <text x={68} y={1210} fontSize={45} fill={c.accentSocial}>
-        {design === 'bars' && i < history.length - 1
-          ? '舗装率（０〜100%）'
-          : `佐賀の全国順位　${standings(first).find((p) => p.code === saga.code)!.rank}位 → ${standings(last).find((p) => p.code === saga.code)!.rank}位`}
-      </text>
+      <path d="M68 1146H1012" stroke={c.landLine} strokeWidth={3} />
+      {design === 'bars' && i < history.length - 1 ? (
+        <text x={68} y={1227} fontSize={46} fill={c.ink2}>
+          東京の舗装率　{first.year}年度 {first.values[tokyo.code].toFixed(1)}%
+        </text>
+      ) : (
+        <text x={68} y={1227} fontSize={52}>
+          東京　
+          <tspan fill={c.accentInfra}>
+            {delta >= 0 ? '+' : ''}
+            {delta.toFixed(1)}ポイント
+          </tspan>
+          <tspan x={715}>
+            {start.find((p) => p.code === tokyo.code)!.rank}位 → {tokyoRank}位
+          </tspan>
+        </text>
+      )}
     </>
   );
 }
@@ -218,14 +274,14 @@ export function History({ data, t }: { data: StoryData; t: number }) {
     low = c.land;
   return (
     <>
-      <text x={68} y={249} fontSize={41}>
-        市町村道
+      <text x={68} y={249} fontSize={38}>
+        市町村道の舗装率
       </text>
       {[
         ['80%以上', high],
         ['80%未満', low],
       ].map(([label, color], m) => (
-        <g key={label} transform={`translate(${375 + m * 317} 215)`}>
+        <g key={label} transform={`translate(${466 + m * 285} 215)`}>
           <rect width={37} height={37} rx={6} fill={color} stroke={c.ink2} />
           <text x={56} y={34} fontSize={40}>
             {label}
@@ -306,16 +362,16 @@ export function History({ data, t }: { data: StoryData; t: number }) {
                   </text>
                 </g>
               )}
-              <text x={68} y={pair ? 446 : 411} fontSize={pair ? 63 : 78}>
+              <text x={68} y={pair ? 446 : 411} fontSize={pair ? 68 : 84}>
                 {year}年度
               </text>
               <text x={68} y={pair ? 589 : 565} fontSize={51}>
-                <tspan fill={high} fontFamily={numeric} fontSize={120}>
+                <tspan fill={high} fontFamily={numeric} fontSize={142}>
                   {Object.values(values).filter((v) => v >= 80).length}
                 </tspan>{' '}
                 ／ 47
               </text>
-              <text x={70} y={pair ? 657 : 626} fontSize={38}>
+              <text x={70} y={pair ? 681 : 654} fontSize={38}>
                 ８割以上の都道府県
               </text>
             </g>
@@ -331,7 +387,15 @@ export function History({ data, t }: { data: StoryData; t: number }) {
             transform={`translate(${68 + m * 160} 1131)`}
             fill={m === i ? high : c.ink2}
           >
-            <rect width={140} height={m === i ? 12 : 4} />
+            <rect
+              width={140}
+              height={10}
+              rx={5}
+              fill={m <= i ? high : c.land}
+            />
+            {m === i && (
+              <circle cx={70} cy={5} r={13} stroke={c.sea} strokeWidth={3} />
+            )}
             <text
               x={70}
               y={72}

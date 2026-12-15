@@ -92,3 +92,65 @@ test('順位は全国基準の同率同順位。6時点の最後は動画末尾�
   expect(frame(0)).toContain('1 ／ 47');
   expect(frame(8)).toContain('2 ／ 47');
 });
+
+test('描画後の字幕の重なりと枠外を検出し、非表示の答えは判定から外す', async () => {
+  const { labelDefects } = await import('../../features/sns-review/legibility');
+  const box = (left: number, top: number, width: number, height: number) => ({
+    left,
+    top,
+    width,
+    height,
+    right: left + width,
+    bottom: top + height,
+  });
+  const label = (
+    textContent: string,
+    left: number,
+    top: number,
+    opacity = 1
+  ) => ({
+    textContent,
+    getBoundingClientRect: () => box(left, top, 60, 40),
+    getAttribute: () => null,
+    parentElement: { getAttribute: () => String(opacity), parentElement: null },
+  });
+  const check = (...other: ReturnType<typeof label>[]) =>
+    labelDefects({
+      getBoundingClientRect: () => box(0, 0, 320, 400),
+      querySelectorAll: () => [label('東京', 25, 30), ...other],
+    } as unknown as SVGSVGElement);
+  expect(check(label('大阪', 26, 39))).toEqual(['文字の重なり 大阪 / 東京']);
+  expect(check(label('佐賀', 270, 180))).toEqual(['枠外 佐賀']);
+  expect(check(label('大阪', 25, 78), label('ヒント', 25, 28, 0))).toEqual([]);
+});
+
+test('順位入れ替え時は数字を隠し、同じ高さに2つの地名を重ねない', async () => {
+  const { createElement } = await import('react');
+  const { renderToStaticMarkup } = await import('react-dom/server');
+  const { History } = await import('../../features/sns-review/History');
+  const history = [1975, 1985, 1995, 2005, 2015, 2023].map((year, i) => ({
+    year,
+    values: { '13': i === 0 ? 69.3 : 72, '27': i === 0 ? 68 : 81, '41': 38.6 },
+  }));
+  const data = {
+    series: 'race',
+    design: 'bars',
+    history,
+    question: '',
+    year: 2023,
+    paths: [],
+    values: [],
+    count: 0,
+    total: 0,
+  };
+  const frame = (t: number) =>
+    renderToStaticMarkup(createElement(History, { data, t }));
+  const moving = frame(1.32);
+  for (const city of ['東京', '大阪']) {
+    expect(moving).toContain('opacity="0">' + city);
+    expect(frame(1.65)).toContain('opacity="1">' + city);
+  }
+  expect(moving).toContain('opacity="1">佐賀');
+  expect(moving.match(/opacity="0">[0-9.]*%/g)).toHaveLength(3);
+  expect(frame(1.65)).toContain('opacity="1">81.0%');
+});
