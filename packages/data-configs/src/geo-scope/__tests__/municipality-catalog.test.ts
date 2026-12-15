@@ -12,6 +12,7 @@ import {
   toGeoScopeStorageEntityKind,
   validateMunicipalityCatalogs,
 } from '..';
+import { cityEstatSource } from '../../ingest/city-source';
 import { METRICS_REGISTRY } from '../../registry';
 import {
   SSDS_EXPANSION_POSITIVE_ONLY_KEYS,
@@ -154,6 +155,28 @@ describe('municipality geo scope and catalog', () => {
     expect(
       duplicates.find((d) => d.metricKey === 'population-density-habitable')?.partner
     ).toBe('population-density-per-km2-inhabitable-area');
+  });
+
+  // 県の表と市区町村の表で ID が違っても、取り込みは同じ市区町村の表を読む。登録の ID でなく取り込みが使う条件で比べる。
+  it('同じ表・同じ項目から値を取る指標を、市区町村ランキングに 2 つ公開しない', () => {
+    const citySourceKey = (metricKey: string): string | null => {
+      const config = METRICS_REGISTRY[metricKey];
+      if (config?.source.kind !== 'estat') return null;
+      const source = cityEstatSource(config, config.source);
+      if (!source) return null;
+      const { displayName: _displayName, url: _url, ...conditions } = source;
+      return JSON.stringify(Object.entries(conditions).sort(([a], [b]) => a.localeCompare(b)));
+    };
+    // 2026-11-16 に寄せた組を同じ取得元と判定できること (比べ方が空振りしていない)
+    expect(citySourceKey('manufacturing-shipment')).toBe(citySourceKey('manufacturing-shipment-amount'));
+
+    const keysBySource = new Map<string, string[]>();
+    for (const metricKey of KNOWN_MUNICIPALITY_RANKING_KEYS) {
+      const source = citySourceKey(metricKey);
+      if (source) keysBySource.set(source, [...(keysBySource.get(source) ?? []), metricKey]);
+    }
+    expect(keysBySource.size).toBeGreaterThan(0);
+    expect([...keysBySource.values()].filter((keys) => keys.length > 1)).toEqual([]);
   });
 
   it('published city metricだけをmunicipality known集合へ導出する', () => {
