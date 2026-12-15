@@ -33,15 +33,24 @@ export function findItem(classObjs, itemName) {
   return candidates.sort((a, b) => a.size - b.size || a.name.length - b.name.length)[0] ?? null;
 }
 
-const AREA_INDUSTRY = /^\d+_(\d{4})_(\d{2}|\d{5})_(.+)_(\d{2})_([^_]+)$/;
+const INDUSTRY_NAME = /^製造業計$|業(?:（.+）)?$/;
+const AREA_INDUSTRY = /^\d+_(\d{4})_(\d{2}|\d{4}|\d{5})_(.+)_(\d{2}|\d{4})_([^_]+)$/;
 /**
  * 地域編の名前「2023000000_2023_23211_豊田市_09_食料品製造業」を年・自治体・業種に分ける。
  * 都道府県は 2 桁 (「_23_愛知県_」) なので NN000 に、全国計は 00000 にそろえる。形が違えば null
+ *
+ * 都道府県 × 産業中分類の表 (地域編 03001) は業種が先で「2023_31_輸送用機械器具製造業_23_愛知県」の順になる。
+ * どちらも 2 桁なので、番号ではなく名前 (製造業計・〜業) で業種の側を決める。この表の 61 以上は都道府県ではなく
+ * 政令指定都市・東京特別区の番号なので、県の NN000 と混ざらないよう area を null にして areaName で区別する。
+ * 産業細分類の表 (03006) は県が先で、業種が 4 桁 (「2024_23_愛知県_3111_自動車製造業…」) になる
  */
 export function parseAreaIndustry(name) {
   const m = AREA_INDUSTRY.exec(name);
   if (!m) return null;
-  const [, year, code, areaName, industry, industryName] = m;
+  let [, year, code, areaName, industry, industryName] = m;
+  if (INDUSTRY_NAME.test(areaName) && !INDUSTRY_NAME.test(industryName))
+    [code, areaName, industry, industryName] = [industry, industryName, code, areaName];
+  if (code.length === 2 && Number(code) > 47) return { year: Number(year), area: null, areaName, industry, industryName };
   return { year: Number(year), area: code.length === 2 ? `${code}000` : code, areaName, industry, industryName };
 }
 

@@ -21,6 +21,18 @@ test('地域編の名前を年・自治体・業種に分け、都道府県は N
   assert.equal(unitOf('製造品出荷額等【万円】'), '万円');
 });
 
+test('業種が先に来る都道府県 × 産業中分類の表でも、業種の番号を県の番号と取り違えない', () => {
+  assert.deepEqual(parseAreaIndustry('2023000000_2023_31_輸送用機械器具製造業_23_愛知県'),
+    { year: 2023, area: '23000', areaName: '愛知県', industry: '31', industryName: '輸送用機械器具製造業' });
+  assert.equal(parseAreaIndustry('2023000000_2023_00_製造業計_00_全国計').area, '00000');
+  assert.equal(parseAreaIndustry('2023000000_2023_12_木材・木製品製造業（家具を除く）_01_北海道').industry, '12');
+  assert.deepEqual(parseAreaIndustry('2024000000_2024_23_愛知県_3111_自動車製造業（二輪自動車を含む）'),
+    { year: 2024, area: '23000', areaName: '愛知県', industry: '3111', industryName: '自動車製造業（二輪自動車を含む）' });
+  const city = parseAreaIndustry('2023000000_2023_31_輸送用機械器具製造業_72_名古屋市');
+  assert.equal(city.area, null);
+  assert.equal(city.areaName, '名古屋市');
+});
+
 test('項目は完全一致を優先し、無ければその名前で始まる短い項目を選ぶ', () => {
   const axis = (names) => [{ '@id': 'cat01', CLASS: names.map((n, i) => ({ '@code': String(i), '@name': n })) }];
   assert.equal(findItem(axis(['事業所数', '製造品出荷額等【万円】', '製造品出荷額等_うち製造品【万円】']), '製造品出荷額等').name, '製造品出荷額等【万円】');

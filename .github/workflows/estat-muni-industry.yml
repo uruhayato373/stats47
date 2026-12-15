@@ -1,6 +1,6 @@
 name: 🏭 e-Stat muni industry (市区町村 × 製造業の業種)
 
-# 市区町村 × 製造業の業種 (産業中分類) の製造品出荷額等を、e-Stat の地域編の表から取る。read-only (R2・git に書かない)。
+# 市区町村・都道府県 × 製造業の業種 (中分類・細分類) の製造品出荷額等を、e-Stat の地域編の表から取る。read-only (R2・git に書かない)。
 # e-Stat の appId は CI 専任。出力は e-Stat の公開値を「年・自治体・業種」に分けて並べ直した JSON だけで、
 # そろえた CSV・境界・README などの販売物は作らない (公開リポジトリの artifact は誰でも取れるため)。
 # 取り込み: gh run download <run> -n estat-muni-industry -D .local/muni-data-products/_cache/industry
