@@ -19,13 +19,13 @@ import { prioritizeSurveyRankings } from "@/features/survey/select-survey-repres
 import { getSurveyEditorialContent } from "@/features/survey/survey-editorial";
 
 import { logger } from "@/lib/logger";
+import { rankingAreaScope, withScopedAreaNames } from "@/lib/ranking-area-scope";
 
 import {
   buildNationalAverageSeries,
   type NationalAveragePoint,
 } from "../lib/build-national-average-series";
 import { cachedFindRankingItem } from "../lib/cached-ranking-item";
-import { rankingAreaScope, withScopedAreaNames } from "../lib/ranking-area-scope";
 import { rankingTop1Value } from "../lib/ranking-top1-label";
 import { selectCurrentAiContent } from "../lib/select-current-ai-content";
 

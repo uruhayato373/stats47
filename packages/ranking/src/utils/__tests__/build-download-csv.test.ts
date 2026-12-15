@@ -2,10 +2,11 @@ import { describe, expect, it } from "vitest";
 
 import { buildAllBasesCsv, buildSingleSeriesCsv, type CsvCitation } from "../build-download-csv";
 
-const values = [
-  { areaCode: "13000", areaName: "東京都", yearCode: "2025100000", yearName: "2025年", value: 100, unit: "人", rank: 1 },
-  { areaCode: "01000", areaName: "北海道", yearCode: "2025100000", yearName: "2025年", value: 50, unit: "人", rank: 2 },
-] as Parameters<typeof buildSingleSeriesCsv>[0];
+const row = { metricKey: "total-population", areaType: "prefecture" as const };
+const values: Parameters<typeof buildSingleSeriesCsv>[0] = [
+  { ...row, areaCode: "13000", areaName: "東京都", yearCode: "2025100000", yearName: "2025年", value: 100, unit: "人", rank: 1 },
+  { ...row, areaCode: "01000", areaName: "北海道", yearCode: "2025100000", yearName: "2025年", value: 50, unit: "人", rank: 2 },
+];
 
 const ssds: CsvCitation = {
   title: "総人口",
@@ -44,5 +45,42 @@ describe("download CSV citation", () => {
 
   it("出典を渡さない呼び出しは従来どおり表だけを返す", () => {
     expect(buildSingleSeriesCsv(values)).not.toContain("出典");
+  });
+
+  it("参考値は表に値を残し、順位から外したことと推計の人数を表の後ろで名指しする (RANKING-DOWNLOAD-PARITY-01)", () => {
+    const withReference = [
+      ...values,
+      { ...row, areaCode: "03000", areaName: "岩手県", yearCode: "2025100000", yearName: "2025年", value: 30, unit: "人", rank: null, reference: true as const, sampleCount: 0 },
+    ];
+    const csv = buildSingleSeriesCsv(withReference, {
+      ...ssds,
+      series: [{ label: "総数", values: withReference, computed: false }],
+    });
+    expect(csv).toContain("\n03000,岩手県,30\n");
+    expect(csv).toContain("\n単位,人\n参考値,2025年 岩手県（推計0人。推計の人数が少ないため順位から外した値）\n");
+  });
+
+  it("別の指標の公表値を並べた列は、単位と、元指標と違う出典を系列の名前付きで書く", () => {
+    const published = values.map((v) => ({ ...v, unit: "所", value: 1 }));
+    const csv = buildAllBasesCsv(
+      [{ basisKey: "original", basisLabel: "総数", values }, { basisKey: "x-per-1000", basisLabel: "人口千人当たり", values: published }],
+      {
+        ...ssds,
+        series: [
+          { label: "総数", values, computed: false },
+          { label: "面積100km²当たり", values, computed: true },
+          { label: "人口千人当たり", values: published, computed: false, source: { source: { name: "医療施設調査", url: "https://example.com/" } } },
+        ],
+      },
+    );
+    expect(csv.split("\n")[0]).toContain("総数_2025年,人口千人当たり_2025年");
+    expect(csv).toContain("単位,総数: 人、面積100km²当たり: 人、人口千人当たり: 所");
+    expect(csv).toContain("出典（人口千人当たり）,医療施設調査（https://example.com/）");
+    expect(csv).toContain("「面積100km²当たり」の値は stats47 が算出");
+    expect(csv).not.toContain("「人口千人当たり」の値は");
+  });
+
+  it("家計調査の表は見出しを県庁所在市名にできる", () => {
+    expect(buildSingleSeriesCsv(values, undefined, "県庁所在市名")).toContain("都道府県コード,県庁所在市名,2025年");
   });
 });

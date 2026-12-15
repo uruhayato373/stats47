@@ -73,4 +73,20 @@ describe("build-map-download", () => {
     expect(kml.match(/<Polygon>/g)).toHaveLength(1);
     expect(kml).not.toContain("<innerBoundaryIs>");
   });
+
+  it("参考値は値を残して順位と色を付けず、印を付ける (RANKING-DOWNLOAD-PARITY-01)", () => {
+    const reference = { ...value("01000", "北海道", "2023100000", 491.4, 0), rank: null, reference: true as const };
+    const input = { features, values: [...values, reference], meta };
+    const hokkaido = buildMapGeoJson(input).features[2].properties;
+    expect(hokkaido).toMatchObject({ value: 491.4, rank: null, reference: true, fill: "#d9d9d9" });
+    const kml = buildMapKml(input);
+    expect(kml).toContain("順位から外した参考値");
+    expect(kml).toContain("順位: 1位 / 2");
+  });
+
+  it("家計調査は境界の県名を残し、値の地域として県庁所在市を書く", () => {
+    const input = { features, values: [value("27000", "大阪市", "2023100000", 10, 1)], meta };
+    expect(buildMapGeoJson(input).features[1].properties).toMatchObject({ prefName: "大阪府", areaName: "大阪市" });
+    expect(buildMapKml(input)).toContain("値の地域: 大阪市");
+  });
 });

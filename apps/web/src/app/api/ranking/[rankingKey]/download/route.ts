@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
 import { hrefFor } from "@stats47/data-configs/content/href";
+import { CAPITAL_CITY_SCOPE } from "@stats47/ranking";
 import {
   buildAllBasesCsv,
   buildSingleSeriesCsv,
@@ -10,8 +11,10 @@ import {
 import { isOk } from "@stats47/types";
 import { readPrefectureFeatures } from "@stats47/visualization/server";
 
+
 import { DOWNLOAD_DATA_CACHE_HEADERS, NO_STORE_CACHE_HEADERS } from "@/lib/cache-policy";
 import { buildMapGeoJson, buildMapKml } from "@/lib/download/build-map-download";
+import { rankingAreaScope, withScopedAreaNames } from "@/lib/ranking-area-scope";
 import { getRankingRetirementResponse } from "@/lib/ranking-retirement-response";
 
 /**
@@ -28,8 +31,8 @@ import { getRankingRetirementResponse } from "@/lib/ranking-retirement-response"
  *
  * @param format    csv | json | kml | geojson
  *                  (kml / geojson は最新年の値を都道府県の境界に結合した地図用。basis は単一のみ)
- * @param basis     original | per_population | per_area | all-bases
- *                  (省略時は original)
+ * @param basis     original | per_population | per_area | all-bases | 元指標の「計算方法」に登録した別の指標のキー
+ *                  (省略時は original。登録の無いキーは 400)
  * @param encoding  utf8 | sjis (CSV のみ。JSON は常に utf8)
  */
 
@@ -95,7 +98,16 @@ export async function GET(
       { status: 400, headers: DOWNLOAD_ERROR_HEADERS },
     );
   }
-  if (!(ALLOWED_BASES as Set<string>).has(basisParam)) {
+  // 画面の「計算方法」で選べる別の指標 (series) は、元指標の item に登録があるものだけ受け付ける
+  const isFixedBasis = (ALLOWED_BASES as Set<string>).has(basisParam);
+  const registeredItem = isFixedBasis ? null : await readRankingItemFromR2(rankingKey, "prefecture");
+  const isRegisteredSeries =
+    registeredItem !== null &&
+    isOk(registeredItem) &&
+    (registeredItem.data?.calculation?.normalizationOptions ?? []).some(
+      (option) => option.type === "series" && option.metric === basisParam,
+    );
+  if (!isFixedBasis && !isRegisteredSeries) {
     return NextResponse.json(
       { error: "Invalid basis." },
       { status: 400, headers: DOWNLOAD_ERROR_HEADERS },
@@ -118,8 +130,12 @@ export async function GET(
   // CSV 以外は utf8 のみ
   let safeEncoding: Encoding = formatParam === "csv" ? encodingParam : "utf8";
 
-  // R2 観測値からオンザフライで系列を取得 (47都道府県 × 全年)。
-  const series = await getRankingDownloadSeries(rankingKey, "prefecture", basisParam);
+  // R2 の配信 snapshot からオンザフライで系列を取得 (47都道府県 × 全年)。家計調査は県庁所在市の名前にそろえる。
+  const areaScope = rankingAreaScope(rankingKey);
+  const series = (await getRankingDownloadSeries(rankingKey, "prefecture", basisParam)).map((s) => ({
+    ...s,
+    values: withScopedAreaNames(s.values, areaScope),
+  }));
   if (series.length === 0) {
     return NextResponse.json(
       { error: "No data for this ranking/basis." },
@@ -131,6 +147,10 @@ export async function GET(
   // 読めなければ地図はキーのまま、CSV は「掲載ページの出典欄を参照」で出す (ダウンロード自体は止めない)
   const itemResult = await readRankingItemFromR2(rankingKey, "prefecture");
   const item = isOk(itemResult) ? itemResult.data : null;
+  // 1 つの基準だけのファイルは、画面の題と同じく基準の名前を添える
+  const baseTitle = item?.title ?? null;
+  const isSingleBasis = basisParam !== "all-bases" && basisParam !== "original";
+  const title = baseTitle && isSingleBasis ? `${baseTitle}（${series[0].basisLabel}）` : baseTitle;
   const pageUrl = `${req.nextUrl.origin}${hrefFor("ranking", { rankingKey: encodeURIComponent(rankingKey) })}`;
 
   // 本文生成
@@ -139,7 +159,7 @@ export async function GET(
     const mapInput = {
       features: readPrefectureFeatures(),
       values: series[0].values,
-      meta: { rankingKey, title: item?.title ?? null, pageUrl },
+      meta: { rankingKey, title, pageUrl },
     };
     bodyText = formatParam === "kml" ? buildMapKml(mapInput) : JSON.stringify(buildMapGeoJson(mapInput));
   } else if (formatParam === "json") {
@@ -148,18 +168,34 @@ export async function GET(
         ? JSON.stringify(Object.fromEntries(series.map((s) => [s.basisKey, s.values])))
         : JSON.stringify(series[0].values);
   } else {
+    // 別の指標の公表値は出典が元指標と違うことがあるので、その指標の item から出典を取る
+    const citationSeries = await Promise.all(
+      series.map(async (s) => {
+        const own = s.sourceMetricKey ? await readRankingItemFromR2(s.sourceMetricKey, "prefecture") : null;
+        const ownItem = own && isOk(own) ? own.data : null;
+        return {
+          label: s.basisLabel,
+          values: s.values,
+          computed: s.basisKey === "per_population" || s.basisKey === "per_area",
+          ...(ownItem ? { source: { attribution: ownItem.attribution, source: ownItem.source } } : {}),
+        };
+      }),
+    );
+    const singleSource = basisParam === "all-bases" ? undefined : citationSeries[0]?.source;
     const citation = {
-      title: item?.title ?? null,
-      attribution: item?.attribution ?? null,
-      source: item?.source ?? null,
+      title,
+      attribution: (singleSource ?? item)?.attribution ?? null,
+      source: (singleSource ?? item)?.source ?? null,
       dataSourceId: item?.dataSourceId ?? null,
+      series: citationSeries,
       pageUrl,
       createdOn: new Date(Date.now() + JST_OFFSET_MS).toISOString().slice(0, 10),
     };
+    const areaNameHeader = areaScope === CAPITAL_CITY_SCOPE ? "県庁所在市名" : "都道府県名";
     bodyText =
       basisParam === "all-bases"
-        ? buildAllBasesCsv(series, citation)
-        : buildSingleSeriesCsv(series[0].values, citation);
+        ? buildAllBasesCsv(series, citation, areaNameHeader)
+        : buildSingleSeriesCsv(series[0].values, citation, areaNameHeader);
   }
 
   // 出力 body: UTF-8 / JSON は string をそのまま渡す (BodyInit)。

@@ -9,7 +9,8 @@ import {
 } from "@stats47/ranking/server";
 import { err, isOk, ok, type Result } from "@stats47/types";
 
-import { rankingAreaScope, withScopedAreaNames } from "../lib/ranking-area-scope";
+import { rankingAreaScope, withScopedAreaNames } from "@/lib/ranking-area-scope";
+
 import { findSeriesOption } from "../utils";
 
 import { sanitizeNormalizationType } from "./normalization-types";

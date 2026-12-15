@@ -93,13 +93,15 @@ updated: 2026-12-15
 - **変更 (2026-12-16)** 実装とlocalhostの照合が終わり、残りは本番反映の指示と、反映後の3件の題名・FAQPageの数の照合。
 
 ### [RANKING-DOWNLOAD-PARITY-01] 画面で選んだ系列と参考値の扱いを配布ファイルに引き継ぐ
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-15] [期日:2026-12-19] [領域:サイト]
+タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-15] [期日:2026-12-19] [領域:サイト] [待ち:承認]
 
 - **引継ぎ** [S] `tdd-guide` 岩手県の2021年の参考値が通常順位0になる配布経路を単体テストで再現する。別系列の地図は次の段。
 
 - **証拠 (12-15)** `curl -sSL 'https://stats47.jp/api/ranking/school-teacher-annual-income/download?format=json' | jq '.[]|select(.areaCode=="03000" and .yearCode=="2021")'` は491.4万円・順位0・参考値の印なし。`curl -i 'https://stats47.jp/api/ranking/high-school-count/download?format=geojson&basis=high-school-count-per-100k-15-17'` は400 Invalid basis。全基準のJSONも3系列のみ。
 - **次** list-ranking-values-all-years.ts の変換を画面の参考値分離と照合。欠損順位を0にしない。DataUsageCard・download/route.ts・get-ranking-download-series.ts で元指標に登録した選択肢だけを解決する。値・単位を照合できない系列を総数で代替しない。
 - **完了条件** `npm run test:run -w apps/web -- DataUsageCard download` と `npm run test:run -w packages/ranking -- ranking-reference-values` に実例を追加。CSV・JSON・地図で対象、年、値が一致し、未登録の指定は引き続き拒否する。
+- **観測 (2026-12-16)** 2026-12-16 実装済み・本番未反映。配布ファイルをページと同じ app/ranking の snapshot から作る。参考値は順位null・reference付き(CSVは表に値を残し末尾で名指し、地図は値だけで色と順位なし)。計算方法に登録した別の指標だけbasisに受け付け、未登録は400、値なしは404。全基準CSVにも登録系列・単位・系列ごとの出典を足した。家計調査は県庁所在市名。観測値を直接読む予備の経路も順位0を返さない。localhostで登録系列55件のCSV・JSON・GeoJSONをsnapshotと照合し不一致0件、岩手県2021年は491.4万円・順位null。テストはweb対象257件・ranking 608件が通過。
+- **変更 (2026-12-16)** 実装とlocalhostの照合が終わり、残りは本番反映の指示と、反映後に証拠の2つのcurlを本番で打ち直すこと。
 
 ### [SEARCH-FILTER-SYNC-01] 検索結果に直接入ったときも最初の絞り込みで一覧を更新する
 タグ: [UI・UX] [種類:不具合] [実行:対話] [起票:2026-12-15] [期日:2026-12-19] [領域:サイト]
