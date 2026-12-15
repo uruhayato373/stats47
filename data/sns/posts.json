@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "SNS 投稿台帳 (完全DBレス doc12 Phase E)。SQLite から移行。書込専用運用ログ。store: packages/ops/src/sns/sns-posts-store.cjs",
-    "count": 1011,
-    "nextId": 1197
+    "count": 1015,
+    "nextId": 1201
   },
   "posts": [
     {
@@ -42916,6 +42916,176 @@
         }
       ],
       "deleted_at": "2026-12-09T14:08:58.814Z"
+    },
+    {
+      "id": 1197,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-15T11:27:37.638Z",
+        "via": "approve-posts",
+        "note": "2026-12-15 オーナー指示。第一候補4本のみ。Instagramはプロフィールの2リンクと計測を確認後に配信。"
+      },
+      "created_at": "2026-12-15T11:27:23.737Z",
+      "updated_at": "2026-12-15T11:30:09.121Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "daytime-population-hub-muni",
+      "template": "shock",
+      "media_path": ".local/r2/sns/pilot-2027-01/pilot-map-3356bc3afa18-edit-a.png",
+      "caption": "千代田区の昼の人口は、夜の約13.55倍。\n通勤・通学で、あなたの街は増える？ 減る？\n「自治体名」で地元を検索。昼夜間人口比率が100%を超えると昼のほうが多い街です。\nhttps://stats47.jp/municipalities/ranking/day-time-population-ratio?utm_source=x&utm_medium=social&utm_campaign=buzz-map-daytime-population-hub-muni&utm_content=edit-a-3356bc3afa18\n2020年「社会・人口統計体系」より\n#千代田区 #地図 #昼間人口",
+      "scheduled_at": "2027-01-13T23:10:00.000Z",
+      "has_link": 1,
+      "metric_keys": [
+        "day-time-population-ratio"
+      ],
+      "survey_ids": "[\"census\"]",
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\",\"https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2024.html\",\"https://github.com/smartnews-smri/japan-topography\"]",
+      "utm_url": "https://stats47.jp/municipalities/ranking/day-time-population-ratio?utm_source=x&utm_medium=social&utm_campaign=buzz-map-daytime-population-hub-muni&utm_content=edit-a-3356bc3afa18",
+      "attribution": "direct",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1197/image-1/b2eaf6b41f471ae27f19647c67b4660809d2a970a5a2739c7dc1a81a739eb3c4.png"
+          },
+          "sha256": "b2eaf6b41f471ae27f19647c67b4660809d2a970a5a2739c7dc1a81a739eb3c4",
+          "bytes": 382749,
+          "mime": "image/png",
+          "source": ".local/r2/sns/pilot-2027-01/pilot-map-3356bc3afa18-edit-a.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1198,
+      "status": "draft",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-15T11:27:37.638Z",
+        "via": "approve-posts",
+        "note": "2026-12-15 オーナー指示。第一候補4本のみ。Instagramはプロフィールの2リンクと計測を確認後に配信。"
+      },
+      "created_at": "2026-12-15T11:27:23.745Z",
+      "updated_at": "2026-12-15T11:27:59.087Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "ranking",
+      "content_key": "public-bath-count",
+      "template": "ranking-reversal",
+      "media_path": ".local/r2/sns/pilot-2027-01/pilot-race-5af928f6f838-edit-a.mp4",
+      "caption": "1996年度の銭湯は東京1,503か所、大阪1,502か所。差はたった1か所でした。\n\nその翌年、何か所差で逆転したと思いますか？ 1996〜2023年度の6時点で、一般公衆浴場の数を追いました。\n\nプロフィールの「銭湯の数」から「表」を選び、1997年度に切り替えると逆転の差がわかります。地元の銭湯は何か所ありましたか？\n\n出典　総務省統計局「社会・人口統計体系」より作成\n#銭湯 #東京 #大阪 #都道府県ランキング #統計",
+      "scheduled_at": "2027-01-14T10:03:00.000Z",
+      "has_link": 0,
+      "metric_keys": [
+        "public-bath-count"
+      ],
+      "survey_ids": "[\"health-admin-report\"]",
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1198/video-1.mp4",
+          "sha256": "8c9f3f455d31963d9904b5ab89bd42c55f1918d7f72a8943c6db3ee48eebf3c1",
+          "bytes": 427025,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/pilot-2027-01/pilot-race-5af928f6f838-edit-a.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1199,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-15T11:27:37.638Z",
+        "via": "approve-posts",
+        "note": "2026-12-15 オーナー指示。第一候補4本のみ。Instagramはプロフィールの2リンクと計測を確認後に配信。"
+      },
+      "created_at": "2026-12-15T11:27:23.750Z",
+      "updated_at": "2026-12-15T11:30:09.715Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "high-child-share-cities",
+      "template": "shock",
+      "media_path": ".local/r2/sns/pilot-2027-01/pilot-map-68cdac537ef6-edit-a.png",
+      "caption": "15歳未満の割合が15%以上の市町村は、全国で55。そのうち23が沖縄県に。\n「全都道府県」で沖縄県を選ぶと、どの街か探せます。\nhttps://stats47.jp/municipalities/ranking/young-population-ratio?utm_source=x&utm_medium=social&utm_campaign=buzz-map-high-child-share-cities&utm_content=edit-a-68cdac537ef6\n2025年国勢調査、年齢不詳を除く\n#沖縄 #地図 #国勢調査",
+      "scheduled_at": "2027-01-20T23:10:00.000Z",
+      "has_link": 1,
+      "metric_keys": [
+        "young-population-ratio"
+      ],
+      "survey_ids": "[\"census\"]",
+      "provenance_urls": "[\"https://www.stat.go.jp/data/kokusei/2025/index.html\",\"https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2024.html\",\"https://github.com/smartnews-smri/japan-topography\"]",
+      "utm_url": "https://stats47.jp/municipalities/ranking/young-population-ratio?utm_source=x&utm_medium=social&utm_campaign=buzz-map-high-child-share-cities&utm_content=edit-a-68cdac537ef6",
+      "attribution": "direct",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1199/image-1/21b4c31e4fd15b60653475547f969661b1d1560d3545a8134942af6d5d738b4e.png"
+          },
+          "sha256": "21b4c31e4fd15b60653475547f969661b1d1560d3545a8134942af6d5d738b4e",
+          "bytes": 403205,
+          "mime": "image/png",
+          "source": ".local/r2/sns/pilot-2027-01/pilot-map-68cdac537ef6-edit-a.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1200,
+      "status": "draft",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-15T11:27:37.638Z",
+        "via": "approve-posts",
+        "note": "2026-12-15 オーナー指示。第一候補4本のみ。Instagramはプロフィールの2リンクと計測を確認後に配信。"
+      },
+      "created_at": "2026-12-15T11:27:23.756Z",
+      "updated_at": "2026-12-15T11:27:59.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "ranking",
+      "content_key": "number-of-simple-lodging-facilities",
+      "template": "ranking-reversal",
+      "media_path": ".local/r2/sns/pilot-2027-01/pilot-race-f01412afecd7-edit-b.mp4",
+      "caption": "首位の沖縄と3位の長野、差は70施設。間に入ったのは京都でした。\n\n2019年度の簡易宿所の施設数です。2017〜2023年度の6時点を追うと、最後に首位に立つのはどこでしょう？\n\nプロフィールの「簡易宿所の数」から「表」を選び、2020年度に切り替えると首位の交代を確かめられます。あなたの地元は何位？\n\n出典　総務省統計局「社会・人口統計体系」より作成\n#簡易宿所 #沖縄 #京都 #長野 #都道府県ランキング",
+      "scheduled_at": "2027-01-21T10:03:00.000Z",
+      "has_link": 0,
+      "metric_keys": [
+        "number-of-simple-lodging-facilities"
+      ],
+      "survey_ids": "[\"health-admin-report\"]",
+      "provenance_urls": "[\"https://www.stat.go.jp/data/ssds/index.htm\"]",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1200/video-1.mp4",
+          "sha256": "b5fb074df8fc17841e168cce38103a898b20614aa8b800e5ea8d51419c14b480",
+          "bytes": 461835,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/pilot-2027-01/pilot-race-f01412afecd7-edit-b.mp4"
+        }
+      ]
     }
   ]
 }

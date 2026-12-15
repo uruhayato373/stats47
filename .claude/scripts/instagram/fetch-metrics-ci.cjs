@@ -33,7 +33,11 @@ const FETCHED_AT = new Date().toISOString();
 async function fetchJson(url) {
   const res = await fetch(url);
   const data = await res.json();
-  if (data.error) throw new Error(`Graph API: ${data.error.message} (code=${data.error.code})`);
+  if (data.error || res.ok === false) {
+    const code = data.error?.code ?? res.status;
+    const reason = code === 190 ? "Instagram の再認証が必要です" : "Instagram API 取得失敗";
+    throw Object.assign(new Error(`${reason} (code=${code})`), { code });
+  }
   return data;
 }
 
@@ -59,7 +63,9 @@ async function fetchInsights(mediaId) {
       result[item.name] = item.values?.[0]?.value ?? item.value ?? "";
     }
     return result;
-  } catch {
+  } catch (error) {
+    if (error.code === 190) throw error;
+    console.warn(`::warning::Instagram insights 欠測 media=${mediaId} code=${error.code ?? "unknown"}`);
     return {};
   }
 }
@@ -68,6 +74,7 @@ async function main() {
   console.log("Instagram メトリクス取得開始...");
   const media = await fetchAllMedia();
   console.log(`取得: ${media.length} 件`);
+  if (!media.length) throw new Error("メディア0件で計測不能。対象アカウント、公開投稿の有無と権限を確認してください");
   const mediaOutIdx = process.argv.indexOf("--media-out");
   if (mediaOutIdx >= 0) {
     const out = process.argv[mediaOutIdx + 1];
@@ -77,8 +84,10 @@ async function main() {
   }
 
   let saved = 0;
+  let measured = 0;
   for (const m of media) {
     const insights = await fetchInsights(m.id);
+    if ([insights.reach, insights.views, insights.saved, insights.shares].some(Number.isFinite)) measured++;
     store.upsertMetric({
       sns_post_id: "",
       platform: "instagram",
@@ -99,6 +108,8 @@ async function main() {
     await new Promise((r) => setTimeout(r, 200));
   }
 
+  if (!measured) throw new Error("Instagram insights 全件欠測。権限と取得項目を確認してください");
+  if (measured < saved) console.warn(`::warning::Instagram insights 欠測 ${saved - measured}/${saved} 件`);
   console.log(`✅ Instagram メトリクス記録完了: ${saved} 件`);
 }
 

@@ -218,13 +218,11 @@ export function pilotPlan(
     throw Error('配信案の導線が不正です ' + trial.ideaId);
   const [id] = variant.postIds;
   const p = posts.find((post) => post.id === id);
-  const valid =
+  const matched =
     variant.postIds.length === 1 &&
-    p?.status === 'posted' &&
+    p &&
     !p.deleted_at &&
     p.platform === trial.channel &&
-    p.posted_at &&
-    Number.isFinite(Date.parse(p.posted_at)) &&
     (x
       ? p.domain === 'buzz-map' &&
         p.content_key === trial.ideaId &&
@@ -232,14 +230,29 @@ export function pilotPlan(
         p.caption?.split(/\s+/).includes(link.url)
       : p.domain === 'ranking' &&
         p.content_key === trial.metricKeys[0] &&
-        p.post_type === 'reel' &&
-        p.external_id);
+        p.post_type === 'reel');
+  const valid =
+    matched &&
+    p.status === 'posted' &&
+    p.posted_at &&
+    Number.isFinite(Date.parse(p.posted_at)) &&
+    (x || p.external_id);
+  const scheduled = Boolean(
+    matched &&
+    p.status === 'scheduled' &&
+    p.scheduled_at &&
+    Date.parse(p.scheduled_at) === Date.parse(pilot.proposedAt)
+  );
+  const approvedDraft =
+    matched && p.status === 'draft' && p.approval?.state === 'approved';
   const postedAt = valid ? p?.posted_at : null;
   const start = Date.parse(postedAt || pilot.proposedAt);
   const day = jstDateOf(start);
   const periodEnd = addDays(isoWeekRange(isoWeekOf(day)).sunday, 6);
   const base = {
     ...pilot,
+    scheduled,
+    postId: matched ? p.id : null,
     text: pilot.text.replace('{{url}}', link.url),
     url: link.url,
     checkAt: start + 7 * 86400000,
@@ -252,9 +265,15 @@ export function pilotPlan(
       ...base,
       social: null,
       traffic: null,
-      status: variant.postIds.length
-        ? '保留・公開記録や対象リンクを確認'
-        : '未配信・予約なし',
+      status: scheduled
+        ? '予約済み・公開待ち'
+        : approvedDraft
+          ? x
+            ? '承認済み・未予約'
+            : '承認済み・未予約（再認証とプロフィールリンクの確認待ち）'
+          : variant.postIds.length
+            ? '保留・公開記録や対象リンクを確認'
+            : '未配信・予約なし',
     };
   const social = results.find((r) => r.id === id)?.day7 ?? null;
   const rows = taggedAt(periodEnd);

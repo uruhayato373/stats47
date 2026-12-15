@@ -23,6 +23,7 @@ export type StoryData = {
   year: number;
   design?: string;
   revised?: boolean;
+  publication?: boolean;
   focusValue?: number;
   highestShare?: number;
   headline?: string;
@@ -591,85 +592,101 @@ export function Frame({
       fill={theme.ink}
     >
       <rect width={1080} height={1350} fill={theme.sea} />
-      <rect x={68} y={46} width={51} height={12} fill={accent} />
-      <text
-        x={141}
-        y={68}
-        fontSize={data.revised && data.topic ? 39 : 36}
-        fill={accent}
-      >
-        {data.topic
-          ? data.revised && data.topic === 'young-population-ratio'
-            ? data.year + '年　15歳未満の割合が15%以上　国勢調査'
-            : `${data.year}年　${mapTopics[data.topic].title}　${mapTopics[data.topic].source}`
-          : data.history
-            ? data.revised
-              ? `${data.history[0].year}〜${data.year}年度　３地域の全国順位`
-              : `${data.history[0].year}年度 → ${data.year}年度　${data.series === 'race' ? '全国順位' : '地域の変化'}`
-            : map
-              ? `${data.year - 5}年 → ${data.year}年　国勢調査`
-              : life
-                ? `${data.year}年　家計調査`
-                : `${data.year}年度　都道府県クイズ`}
-      </text>
-      <text
-        x={66}
-        y={163}
-        fontSize={
-          data.revised
-            ? Math.min(78, Math.floor(940 / (caption?.length || 1)))
-            : data.headline
-              ? 68
-              : data.series === 'timeline'
-                ? 69
-                : 78
+      <g
+        transform={
+          data.publication && map ? 'translate(28 0) scale(.948)' : undefined
         }
       >
-        {data.headline
-          ? caption
-          : data.design === 'detail'
-            ? '関東で人口が増えた街は？'
-            : data.question}
-      </text>
-      {data.history ? (
-        <History data={data} t={t} />
-      ) : life ? (
-        <>
-          <text x={70} y={237} fontSize={39}>
-            二人以上世帯・１世帯あたり
-          </text>
-          {data.design === 'difference' ? (
-            <Difference values={data.values} />
-          ) : (
-            <Food values={data.values} t={t} />
-          )}
-        </>
-      ) : (
-        <Geography
-          data={data}
-          t={t}
-          video={video || data.design === 'detail'}
-        />
-      )}
-      {data.revised && map && (
-        <text x={68} y={1324} fontSize={31} fill={theme.ink2}>
-          地図　国土交通省「国土数値情報」加工（2024・特別区2021）
+        <rect x={68} y={46} width={51} height={12} fill={accent} />
+        <text
+          x={141}
+          y={68}
+          fontSize={data.revised && data.topic ? 39 : 36}
+          fill={accent}
+        >
+          {data.topic
+            ? data.revised && data.topic === 'young-population-ratio'
+              ? data.year + '年　15歳未満の割合が15%以上　国勢調査'
+              : `${data.year}年　${mapTopics[data.topic].title}　${mapTopics[data.topic].source}`
+            : data.history
+              ? data.revised
+                ? `${data.history[0].year}〜${data.year}年度　３地域の全国順位${data.publication ? '（６時点）' : ''}`
+                : `${data.history[0].year}年度 → ${data.year}年度　${data.series === 'race' ? '全国順位' : '地域の変化'}`
+              : map
+                ? `${data.year - 5}年 → ${data.year}年　国勢調査`
+                : life
+                  ? `${data.year}年　家計調査`
+                  : `${data.year}年度　都道府県クイズ`}
         </text>
+        <text
+          x={66}
+          y={163}
+          fontSize={
+            data.revised
+              ? Math.min(78, Math.floor(940 / (caption?.length || 1)))
+              : data.headline
+                ? 68
+                : data.series === 'timeline'
+                  ? 69
+                  : 78
+          }
+        >
+          {data.headline
+            ? caption
+            : data.design === 'detail'
+              ? '関東で人口が増えた街は？'
+              : data.question}
+        </text>
+        {data.history ? (
+          <History data={data} t={t} />
+        ) : life ? (
+          <>
+            <text x={70} y={237} fontSize={39}>
+              二人以上世帯・１世帯あたり
+            </text>
+            {data.design === 'difference' ? (
+              <Difference values={data.values} />
+            ) : (
+              <Food values={data.values} t={t} />
+            )}
+          </>
+        ) : (
+          <Geography
+            data={data}
+            t={t}
+            video={video || data.design === 'detail'}
+          />
+        )}
+        {data.revised && map && !data.publication && (
+          <text x={68} y={1324} fontSize={31} fill={theme.ink2}>
+            地図　国土交通省「国土数値情報」加工（2024・特別区2021）
+          </text>
+        )}
+        <text
+          x={68}
+          y={data.revised && map ? 1276 : 1304}
+          fontSize={34}
+          fill={theme.ink2}
+        >
+          {data.topic
+            ? mapTopics[data.topic].footer
+            : map
+              ? '特別区は区ごと・政令市は市単位　欠測等を除く'
+              : life
+                ? '出典　総務省統計局「家計調査」'
+                : '出典　総務省統計局「社会・人口統計体系」'}
+        </text>
+      </g>
+      {data.publication && map && (
+        <>
+          <text x={88} y={1261} fontSize={31} fill={theme.ink2}>
+            地図加工　国土数値情報（2024） nlftp.mlit.go.jp/ksj/
+          </text>
+          <text x={88} y={1310} fontSize={31} fill={theme.ink2}>
+            特別区（2021） github.com/smartnews-smri/japan-topography
+          </text>
+        </>
       )}
-      <text
-        x={68}
-        y={data.revised && map ? 1276 : 1304}
-        fontSize={34}
-        fill={theme.ink2}
-      >
-        {data.topic
-          ? mapTopics[data.topic].footer
-          : map
-            ? '特別区は区ごと・政令市は市単位　欠測等を除く'
-            : life
-              ? '出典　総務省統計局「家計調査」'
-              : '出典　総務省統計局「社会・人口統計体系」'}
-      </text>
     </svg>
   );
 }

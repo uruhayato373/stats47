@@ -44,7 +44,11 @@ import {
 import { trials } from '../../../../data/sns/experiments.json';
 
 const root = path.resolve(__dirname, '../../../..');
-const out = path.join(root, '.local/video-review');
+const pilot = process.argv.includes('--pilot');
+const out = path.join(
+  root,
+  pilot ? '.local/r2/sns/pilot-2027-01' : '.local/video-review'
+);
 const read = (file: string) => JSON.parse(fs.readFileSync(file, 'utf8'));
 async function prepare(trial: (typeof trials)[number]): Promise<StoryData> {
   const { series, metricKeys, year, question } = trial;
@@ -252,7 +256,10 @@ async function prepare(trial: (typeof trials)[number]): Promise<StoryData> {
 }
 
 async function main() {
-  const active = trials.filter((t) => t.review !== 'retired');
+  const active = trials.filter(
+    (t) =>
+      t.review !== 'retired' && (!pilot || t.variants.some((v) => 'pilot' in v))
+  );
   if (!active.length) throw Error('対象の比較企画がありません');
   const names = active.map((t) => t.series + '-' + t.inputHash.slice(0, 12));
   if (new Set(names).size !== names.length)
@@ -262,19 +269,38 @@ async function main() {
     const { ideaId, inputHash, variants } = active[i];
     if (new Set(variants.map((v) => v.id)).size !== variants.length)
       throw Error('見本ID重複');
-    return variants.map((v) => ({
-      data: {
-        ...data,
-        design: v.id,
-        revised: 'revisionOf' in v,
-        headline: 'headline' in v ? v.headline : undefined,
-      },
-      ideaId,
-      inputHash,
-      video: v.format === 'video',
-      id: v.id,
-    }));
+    return variants
+      .filter((v) => !pilot || 'pilot' in v)
+      .map((v) => {
+        if (
+          pilot &&
+          (!('assessment' in v) ||
+            v.assessment?.result !== 'keep' ||
+            active[i].review !== v.format)
+        )
+          throw Error('採用と審査を確認 ' + ideaId);
+        return {
+          data: {
+            ...data,
+            publication: pilot,
+            design: v.id,
+            revised: 'revisionOf' in v,
+            headline: 'headline' in v ? v.headline : undefined,
+          },
+          ideaId,
+          inputHash,
+          video: v.format === 'video',
+          id: v.id,
+        };
+      });
   });
+  if (
+    pilot &&
+    (samples.length !== 4 ||
+      active.length !== 4 ||
+      samples.filter((s) => s.video).length !== 2)
+  )
+    throw Error('配信対象は地図２件と動画２件のみ');
   for (const { data, video } of samples) {
     console.log(data.series, data.values, data.count, data.total);
     for (const t of video ? [0, 1.32, 2.5, 4.9, 6, 8, 9.95] : [10]) {
@@ -304,7 +330,7 @@ async function main() {
     for (const { data, video, id, ideaId, inputHash } of samples) {
       const start = performance.now();
       const file =
-        'trial-' +
+        (pilot ? 'pilot-' : 'trial-') +
         data.series +
         '-' +
         inputHash.slice(0, 12) +
@@ -320,6 +346,10 @@ async function main() {
         ...options,
         id: video ? 'ReviewVideo' : 'ReviewStill',
       });
+      if (pilot && video) {
+        composition.fps = 30;
+        composition.durationInFrames = 300;
+      }
       const output = path.join(stage, file);
       if (video)
         await renderMedia({
@@ -351,6 +381,16 @@ async function main() {
         file,
         seconds,
       });
+    }
+    for (const { file, sha256 } of items) {
+      const current = path.join(out, file);
+      if (
+        pilot &&
+        fs.existsSync(current) &&
+        createHash('sha256').update(fs.readFileSync(current)).digest('hex') !==
+          sha256
+      )
+        throw Error('既存の配信版と異なります ' + file);
     }
     for (const { file } of items)
       fs.renameSync(path.join(stage, file), path.join(out, file));

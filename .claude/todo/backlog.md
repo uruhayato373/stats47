@@ -25,6 +25,14 @@ updated: 2026-12-15
 段内の掲載順は週次計画の参照順。上限10件。今月の重点は monthly.md、実行候補は `npm run backlog:waits -- board --ready` で確認する。
 
 
+### [SNS-PILOT-IG-AUTH-01] Instagramの認証と計測を復旧し、承認済みリール２本のみ配信する
+タグ: [SNS・マーケ] [種類:不具合] [実行:対話] [検証:npm run sns:trace:check] [起票:2026-12-15] [領域:チャネル] [待ち:ログイン]
+
+- **担当工程** [S] オーナーが @stats47jp を再認証し GitHub の INSTAGRAM_ACCESS_TOKEN を直接更新。アプリで既存リンクを残し、管理画面 /channel/image-templates/review#pilot の「銭湯の数」「簡易宿所の数」の計測URLを追加する。
+- **観測** 12/04・11 は取得０件。12/15 [再計測](https://github.com/uruhayato373/stats47/actions/runs/49529522555) で session invalidated、[更新](https://github.com/uruhayato373/stats47/actions/runs/49529897123) も code=190。再現は `gh run view 49529522555 --log-failed`。秘密値は記録しない。
+- **停止条件** sns-metrics-weekly の再計測と２リンクの実機照合が未確認、対象IDの不一致・重複、予定超過なら配信しない。X の再予約・通常配信・自動繰り越しは禁止。
+- **完了条件** 再認証先・媒体ID・取得行を確認し、既存の1198・1200だけを使用。各公開URLと外部ID・指標を元の行に照合する。投稿が０件なら欠測を明記し、初回配信前に権限確認、公開後に指標取得を検証する。
+
 ### [MUNI-PREF-RANKING-WAVES-01] 県名×市区町村ランキングを約 100 指標ずつ段階で出し、4 週ごとの判定で 561 指標まで進める
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run muni:pref-waves] [起票:2026-12-08] [期日:2027-01-09] [領域:サイト]
 

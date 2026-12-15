@@ -184,6 +184,10 @@ it('実公開日と一致する判定週だけを参照し、異なる案や欠�
   const post={id:11,platform:'x',domain:'buzz-map',content_key:'test',utm_url:url,caption:'地元は？ '+url,status:'posted',posted_at:'2026-11-25T23:10:00Z'} as import('@/lib/server/posts-store').Post;
   const read=(patch={})=>pilotPlan(t,v,links,[{...post,...patch}],[]);
   expect(read()).toMatchObject({periodEnd:'2026-12-05', reviewDay:'2026-12-12',traffic:{sessions:0}, status:expect.stringContaining('訪問ゼロ')});
+  const reservation={status:'scheduled',posted_at:null,scheduled_at:v.pilot!.proposedAt};
+  expect(read(reservation)).toMatchObject({postId:11,scheduled:true,traffic:null,social:null});
+  expect(read({...reservation,scheduled_at:'2026-11-25'}).scheduled).toBe(false);
+  expect(read({...reservation,deleted_at:'2026-11-25'}).postId).toBeNull();
   for(const patch of [{utm_url:links[1].url},{status:'scheduled'},{deleted_at:'2026-11-27'},{caption:'別のリンク'},{content_key:'other'},{posted_at:'2026-12-03T10:00:00Z'}])
     expect(read(patch).traffic).toBeNull();
 });
@@ -199,6 +203,8 @@ it('Instagramは外部IDとリールを照合し、同じランキングの別�
   const post={id:12,platform:'instagram',domain:'ranking',content_key:'public-bath-count',post_type:'reel',external_id:'123',status:'posted',posted_at:'2026-11-26T10:03:00Z'} as import('@/lib/server/posts-store').Post;
   const read=(patch={})=>pilotPlan(t,v,trialLinks(t,{error:'offline'}),[{...post,...patch}],[]);
   expect(read()).toMatchObject({traffic:{sessions:3,engaged:0,views:5},status:expect.stringContaining('関与なし')});
+  expect(read({status:'draft',posted_at:null,external_id:null,scheduled_at:v.pilot!.proposedAt,approval:{state:'approved'}}))
+    .toMatchObject({postId:12,scheduled:false,status:expect.stringContaining('未予約'),traffic:null,social:null});
   expect(read({external_id:null}).traffic).toBeNull();
   expect(read({post_type:'carousel'}).traffic).toBeNull();
 });

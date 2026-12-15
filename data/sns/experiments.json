@@ -11,7 +11,7 @@
       ],
       "inputHash": "3356bc3afa18c0e28c522db1cdef403b34d108f9f32807895bfa1ffe56abae90",
       "note": "Xの昼夜比較。千代田区の倍率を入口に、地図で周辺も比較。昼夜間人口比率が100%を超える地域に限定。通勤・通学による差で、観光客数とは区別する。",
-      "review": "pending",
+      "review": "still",
       "variants": [
         {
           "id": "hook-a",
@@ -37,7 +37,9 @@
           "revisionOf": "hook-a",
           "critique": "旧版では全国の33.2%が最大で、13倍の意味を下端まで探す。千代田区の昼と夜を同じ尺度の棒で示し、地図の全国集計と分けた。",
           "minutes": null,
-          "postIds": [],
+          "postIds": [
+            1197
+          ],
           "assessment": {
             "result": "keep",
             "reason": "第一候補。千代田区の13.55倍を地図上の位置と昼夜の棒で確かめられる。自分の街の比率を探す動機がある。",
@@ -99,7 +101,7 @@
       ],
       "inputHash": "5af928f6f8388a30aae53c5d1a0482948a32b914162ba837c958537408b8278a",
       "note": "Instagramの銭湯数。改善Bは最終年度の首位を予想し、Aは僅差を見せる。1996年度の東京1,503か所、大阪1,502か所から始める。首位交代は1997年度と2018年度。一般公衆浴場の総数を比較。",
-      "review": "pending",
+      "review": "video",
       "variants": [
         {
           "id": "hook-a",
@@ -125,7 +127,9 @@
           "revisionOf": "hook-a",
           "critique": "旧版の見出しだけでは何の差か分からず、ほぼ同じ長さの棒からは僅差が読めない。銭湯と明記し、東京と大阪の差を年度の横に出した。",
           "minutes": null,
-          "postIds": [],
+          "postIds": [
+            1198
+          ],
           "assessment": {
             "result": "keep",
             "reason": "第一候補。わずか１か所差から二度の首位交代へ進む。５秒でも東京・大阪の数と差が読め、地元の減少幅も確認したくなる。",
@@ -180,7 +184,7 @@
       ],
       "inputHash": "68cdac537ef6d00f3c5a23b4800179cf7eb02e79ed542e7063b90014a41b63ba",
       "note": "Xの地域分布。改善版は沖縄への集中と、全国の該当数に占める沖縄の割合を問う案を比較。15%は今回の比較基準で、全国平均ではない。年齢不詳を除く。",
-      "review": "pending",
+      "review": "still",
       "variants": [
         {
           "id": "hook-a",
@@ -206,7 +210,9 @@
           "revisionOf": "hook-a",
           "critique": "旧版の55と23は単位がなく、全国に占める3.2%と沖縄の比率を混同しやすい。市町村を明記し、該当55の内訳を図にした。",
           "minutes": null,
-          "postIds": [],
+          "postIds": [
+            1199
+          ],
           "assessment": {
             "result": "keep",
             "reason": "第一候補。全国55市町村のうち23が沖縄県。点図と拡大図で集中が伝わり、沖縄県外の市町村にも関心が向く。",
@@ -268,7 +274,7 @@
       ],
       "inputHash": "f01412afecd77500569d598282b62f652de403113137dc2850bea35b187c1de1",
       "note": "Instagramの簡易宿所数。改善Bは最後の首位を予想し、Aは順位の下落を見せる。2019年度の上位３府県は沖縄・京都・長野の順で１位と３位の差は70施設。施設数を宿泊者数と混同しない。",
-      "review": "pending",
+      "review": "video",
       "variants": [
         {
           "id": "hook-a",
@@ -316,7 +322,9 @@
           "revisionOf": "hook-b",
           "critique": "旧版で長野を抜く２府県は冒頭で推測できる。最終年度の首位を問い、３位の翌年度に１位へ戻る場面と結末を区別した。",
           "minutes": null,
-          "postIds": [],
+          "postIds": [
+            1200
+          ],
           "assessment": {
             "result": "keep",
             "reason": "第一候補。最後の首位を問うため、長野が３位を経て復帰するまで追う理由がある。年度を変えて地元と比較できる。",

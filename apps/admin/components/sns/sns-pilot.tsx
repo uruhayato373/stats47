@@ -40,7 +40,7 @@ export function SnsPilot({ trials }: { trials: Trials }) {
     >
       <h2 className="font-semibold">小規模配信実験　{plans.length}案</h2>
       <p className="my-2 text-sm leading-relaxed">
-        日時は日本時間の候補です。再開と個別承認を確認し、公開用素材を別途用意します。Instagramでは２本のリンク名とURLをプロフィールで照合します。
+        日時は日本時間です。配信はこの４本に限定します。Instagramの予約前にプロフィールのリンク名とURLを２本とも照合してください。
       </p>
       <p className="mb-3 text-sm leading-relaxed">
         事前確認　国内GA4のリンク別集計　{link.reportStatus}　
@@ -61,7 +61,8 @@ export function SnsPilot({ trials }: { trials: Trials }) {
               className="grid min-w-0 grid-cols-1 content-start gap-2 rounded-lg border p-3 text-sm"
             >
               <p className="font-medium">
-                {x ? 'X 地図' : 'Instagram リール'}　{posted ? '公開' : '候補'}{' '}
+                {x ? 'X 地図' : 'Instagram リール'}　
+                {posted ? '公開' : p.scheduled ? '予約' : '候補'}{' '}
                 {date.format(new Date(posted || p.proposedAt))}
               </p>
               <a
@@ -71,10 +72,19 @@ export function SnsPilot({ trials }: { trials: Trials }) {
                 {v.headline}　{v.label}
               </a>
               <p>
-                {p.status}
+                {p.postId && (
+                  <Link href={'/channel/' + p.postId} className="underline">
+                    投稿 #{p.postId}
+                  </Link>
+                )}
+                　{p.status}
                 {!posted &&
+                  !p.scheduled &&
                   Date.parse(p.proposedAt) <= Date.now() &&
                   '　候補日を再選定'}
+                {p.scheduled &&
+                  Date.parse(p.proposedAt) <= Date.now() &&
+                  '　公開結果を照合'}
                 {!posted &&
                   (v.stale ||
                     v.assessment?.result !== 'keep' ||

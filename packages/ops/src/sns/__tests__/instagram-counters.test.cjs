@@ -21,3 +21,29 @@ test('Instagramの週次収集からCSVまで明示のゼロと欠測を分け�
   for (const key of ['shares','saves','likes']) assert.equal(row[key],'0');
   for (const key of ['reach','views','comments']) assert.equal(row[key],'');
 });
+
+for (const [name, media, insights, reason] of [
+  ['メディア0件', [], [], /メディア0件/],
+  ['全件欠測', [{ id: '1' }], [{ name: 'reach', values: [] }], /全件欠測/],
+  ['指標取得途中で認証失効', [{ id: '1' }], null, /再認証.*190/],
+]) {
+  test('Instagramの週次収集が成功扱いにならない ' + name, (t) => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sns-counters-'));
+    t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+    const script = require.resolve('../../../../../.claude/scripts/instagram/fetch-metrics-ci.cjs');
+    const result = require('node:child_process').spawnSync(process.execPath, ['-e', `
+      const data = [${JSON.stringify(media)}, ${JSON.stringify(insights)}];
+      global.fetch = async () => ({json:async()=>{
+        const value = data.shift();
+        return value ? {data:value} : {error:{code:190,message:'sensitive'}};
+      }});
+      require(process.argv[1]);
+    `, script], { encoding: 'utf8', env: {
+      SNS_METRICS_REPO_ROOT: dir, INSTAGRAM_ACCESS_TOKEN: 'fake', INSTAGRAM_BUSINESS_ACCOUNT_ID: 'test',
+    }});
+    assert.equal(result.status, 1);
+    assert.match(result.stderr, reason);
+    assert.doesNotMatch(result.stderr, /sensitive/);
+    assert.doesNotMatch(result.stdout, /記録完了/);
+  });
+}
