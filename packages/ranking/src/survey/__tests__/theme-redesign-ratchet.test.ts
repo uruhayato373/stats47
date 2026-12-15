@@ -12,6 +12,10 @@ describe('theme redesign taxonomy population', () => {
   const removedAfter = (index: number, field: 'removedResolvedChartKeys' | 'removedResolvedMetricGroupKeys') =>
     new Set(ratchet.themeBaselineFollowUps.slice(index).flatMap((followUp) => (followUp as Record<string, unknown>)[field] as string[] | undefined ?? []));
 
+  // 記録のあとで、行政業務の集計として統計調査の対象外にした指標で対象外になったグループ (SURVEY-PAGES-01)
+  const scopedOut = (group: ThemeChartSurveyTaxonomy | undefined) =>
+    group?.status === 'not-applicable' && group.metricKeys.some((key) => ratchet.surveyScopeCorrection.metricKeys.includes(key));
+
   it('limits the chart baseline correction to the recorded 34 removals and 10 additions', () => {
     expect(adjustment.previousResolvedCharts).toBe(82);
     expect(new Set(adjustment.removedResolvedChartKeys).size).toBe(34);
@@ -54,11 +58,11 @@ describe('theme redesign taxonomy population', () => {
     expect(withGroups.length).toBeGreaterThan(0);
     for (const followUp of withGroups) {
       for (const key of followUp.removed) expect(groups.has(key), key).toBe(false);
-      for (const key of followUp.added) if (!followUp.removedLater.has(key)) expect(groups.get(key)?.status, key).toBe('resolved');
+      for (const key of followUp.added) if (!followUp.removedLater.has(key)) expect(scopedOut(groups.get(key)) ? 'resolved' : groups.get(key)?.status, key).toBe('resolved');
     }
     const last = withGroups[withGroups.length - 1]!;
     // 同上: 記録した統合の分より下げない。週次監査の引き上げ (438→457) は許す
-    expect(ratchet.theme.minResolvedMetricGroups).toBeGreaterThanOrEqual(last.previous - last.removed.length + last.added.length);
+    expect(ratchet.theme.minResolvedMetricGroups).toBeGreaterThanOrEqual(last.previous - last.removed.length + last.added.length - ratchet.surveyScopeCorrection.removedResolvedMetricGroups);
   });
 
   it('protects source coverage on metric-group graphs including all three launch themes', () => {

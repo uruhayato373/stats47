@@ -36,4 +36,6 @@ export const pollutionComplaintsReceivedPer100k: MetricConfig = {
     "isCalculated": false,
   },
   "isActive": true,
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "地方公共団体が受け付けた公害苦情の件数を公害等調整委員会が集計した行政業務報告であり、標本調査を原典としないため",
 };

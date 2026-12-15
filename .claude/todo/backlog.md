@@ -1822,26 +1822,6 @@ updated: 2026-12-15
 - **停止条件**: 3 件連続の失敗、本文・価格・有料/試し読み境界の変化、更新後のタグ集合が承認済みと一致しない場合はその記事で止まる。note は大文字小文字を既存タグに合わせて書き換え、ギリシャ文字などは黙って落とす (検査で除外済み)。
 - **完了条件**: `--audit-only` で 286 件すべてが compliant。
 
-### [AI-CONTENT-NATIONAL-AVERAGE-WORDING-01] 公開済みの AI 解説の「全国平均」を「47都道府県の単純平均」に直す
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-09-28] [領域:データ]
-
-- **担当工程** [S] `ranking-content-author` 全国平均の監査を再集計し残存1件の平均定義を確認。
-- **2026-11-30 の棚卸し**: 次の 1 段: 公開の run の残量の確認
-
-- **次**: 「全国平均」を機械置換できる文脈 (値の直前) だけを置換し、`audit-ai-content.mjs` を通して outbox から 35 件ずつ公開する
-  (2026-09-27 の年表記是正と同じ手順)。言い換えで文が崩れる文脈は再生成キューに回す。
-- **完了条件**: 公開中の ai-content の本文に「全国平均」が 0 件 (公表の全国値を使う指標を除く)。
-- **実測 (2026-11-23)**: R2 の `app/ranking/<key>/ai-content.json` を全件読んだ。公開中の 2,167 件のうち 2,163 件に「全国平均」があり、合計 103,089 回 (多いものは 1 件に 100 回超。県別解説の文に出る)。生成の側は 2026-09-27 から、公表の全国値があれば「全国値」、無ければ「47都道府県の単純平均」と呼ぶ (`ranking-content-prompt.ts` の `averageLabel`・`build-input.ts` の `resolveNationalFigure`)。残っているのはそれより前の公開分。
-- **進行中 (2026-11-23・オーナー判断「機械置換で出し直す」)**: 10-10 より前の生成は常に都道府県の単純平均を「全国平均」と呼んでいたので、置き換え先は県別解説の件数から「N都道府県の単純平均」(47 県は 2,103 件、ほかは値のある県の数) にした。10-10 以降の生成 2 件は同じファイルの呼び名に合わせた。古い生成の「全国値」は分布や合計の意味で出るので呼び名に流用しない。置換は 103,089 か所で、置換後の「全国平均」は 0。ゲート (`audit-ai-content.mjs --file`) は 2,145 件が通り、18 件は置換の前から止まっていた (下) ので外した。2,145 件を送り箱に置いて push し (`3b26e2f3d`)、publish-ai-content を 1 本ずつ起動して 40 件ずつ公開している。
-- **置換の前から止まっている 18 件 (作り直しが要る)**: `freelance-count`・`non-regular-employment-rate`・`convenience-store-sales`・`gini-coefficient-disposable-income`・`treatment-rate-mental-disorder-inpatient`・`treatment-rate-asthma-outpatient`・`vacant-housing-rate`・`telework-rate`・`convenience-store-count-commercial`・`municipal-general-administration-staff`・`designated-difficult-disease`・`fiscal-strength-index-prefecture`・`actual-income-worker-households-per-month`・`treatment-rate-schizophrenia-inpatient`・`physical-therapist-annual-income`・`dairy-cattle-count`・`wooden-housing-ratio`・`doctor-annual-income`。多くは観測値の更新で県別解説の順位・値が合わない (`pref-data-mismatch`)。
-- **完了条件の確認**: 送り箱が空になった後、R2 の ai-content を全件読み、「全国平均」が 18 件の分だけになっていることを確かめる。
-- **済み (2026-11-23)**: 2,145 件を publish-ai-content で 54 回に分けて公開し終えた。R2 の 2,167 件を読み直すと、「全国平均」が残るのは置換の前から止まっていた 18 件だけ。残りはこの 18 件を作り直すこと (観測値の更新で県別解説が合わないので、置換ではなく作り直しの経路で直す)。
-- **進捗 (2026-11-25・bdbc1cf24)**: 置換できる文脈の判定と公開 R2 を数える dry-run を足した。R2 の 2,169 件で「全国平均」が残るのは 18 件、うち置換できる 17・作り直しが要る 1 (`wooden-housing-ratio`)。置換後の 17 件のうち 16 件は `audit-ai-content.mjs` を通り、1 件は置換前から落ちる。次: 16 件を送り箱に出して publish-ai-content で公開 (2026-11-23 のオーナー判断「機械置換で出し直す」の範囲)、残り 2 件を作り直しの経路へ。
-- **残量 (2026-11-30・公開 R2 の ai-content.json を isActive 3,090 指標ぶん読んだ。取れた 2,158 件)**: 「全国平均」を含むのは 21 件・968 回 (11-23 の 2,163 件から減少)。うち 18 件は上の作り直しが要る 18 件と同じ。残り 3 件 (general-hospital-count・pork-consumption-quantity・young-population-ratio) は 11-27〜28 の Gemini の日次生成で、県別解説の文に 1 回ずつ出た。生成の指示は averageLabel を使うが、公開前の監査 `auditRow` がこの語を見ていないので通った (監査に検査を足す作業を 11-30 に着手)
-- **2026-11-30 の是正 (4c0b04dbe)**: 公開前の監査 `auditRow` に blocker `national-average-wording` を足した。values.json に全国の行 (00000) が無い指標で、公表値を指さない「全国平均」があれば止める (`national-average-wording.mjs` の判定を流用。ops の ai-content テスト 44 件通過)。新しい生成は通らなくなる。公開 R2 の残りは 21 件 (置換できる 20・作り直しが要る 1 = wooden-housing-ratio。`audit-national-average-wording.mjs --json` の 11-30 の実測)。**次**: 置換できる 20 件を機械置換して監査を通し、outbox から公開する
-- **2026-12-03 (d8b9ed440)**: 新しく生成する解説では、監査の前に「全国平均」を呼び名へ置き換えるようにした。日次の生成がこの監査で落ち続けていたため。
-- **2026-11-30 (3def66177)**: 置換できる 20 件のうち公開ゲートを通った 4 件を送り箱へ置いた (公開は develop の push)。残り 17 件は作り直し: actual-income-worker-households-per-month・convenience-store-count-commercial・convenience-store-sales・dairy-cattle-count・doctor-annual-income・fiscal-strength-index-prefecture・freelance-count・gini-coefficient-disposable-income・municipal-general-administration-staff・non-regular-employment-rate・physical-therapist-annual-income・telework-rate・treatment-rate-asthma-outpatient・treatment-rate-mental-disorder-inpatient・treatment-rate-schizophrenia-inpatient・vacant-housing-rate・wooden-housing-ratio
-
 ### [BLOG-SVG-LINEAGE-RESTORE-01] ブログSVG系譜キューの継続消化
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-07-22] [領域:データ]
 
@@ -1998,6 +1978,7 @@ updated: 2026-12-15
 - **2026-11-30 オーナー判断 (判断表)**: 未分類にして基準を直す。理由: 12 指標が国勢調査のページに並んだまま
 - **残り (追補・2026-12-12)**: 調査の編集情報 (`data/surveys/editorial/editorial.json`) の読者の問い 27 件が、転送済みのランキングのキー (`data/site/url-history/ranking-redirects.json` の `from`) を指していて、調査のページの「ほかのランキング」と代表カードから落ちている (`apps/web/src/app/survey/[surveyKey]/page.tsx` が実在キーだけに絞るため)。転送先のほとんどは `norm` 付きの親のページで、問いの文 (「人口10万人当たり〜」) が親の既定の見せ方と食い違う。次: survey-curator が 27 件ごとに、転送先のキーへ差し替えるか (`?norm=` を問いのリンクに持たせる型の追加が要るか) を決める。再現: 編集情報の各 `readerQuestions[].rankingKey` を転送の `from` と突き合わせる。完了条件: 突き合わせが 0 件。
 - **27 件の対応 (2026-12-12)**: 24 件を転送先と見せ方 (`?norm=`) に繋ぎ直し、3 件 (転送先が同じ調査のランキングに無い) を外した。municipal-settlement-survey は 3 件を割ったので「住民1人当たりの固定資産税が多い都道府県は？」を足した (文面は agent が書いたので、オーナーか survey-curator の確認が要る)。見せ方付きの問いは注目欄に出さない (注目欄の値は実数で読むため)。**残り**: (a) 注目欄を見せ方の値で出す案 (`readRankingValuesFromR2` に norm を渡す) は未実装。(b) ranking-redirects の転送先が問いの文面と合わない例 (traffic-accident-deaths-per-100k → traffic-accident-deaths-per-100-accidents の series など) を人が確かめる
+- **観測 (2026-12-16)** 2026-12-16: 17 指標の扱いを実装した (11-30 オーナー判断「未分類にして基準を直す」)。公共施設状況調の 5 指標は登録済みの公共施設状況調査へ結び、ページの読者の問いを 1→4 件にした (設置率は2006年度が最新という注意付き)。残り 12 指標 (消防年報・救急・救助の現況・旅券統計など) は原典が行政業務の集計なので surveyScope: not-applicable と理由を書き、分母の国勢調査などへ結ばない。ランキング・テーマ・ブログの網羅率は 3 つとも 100% のまま、解決件数の下限だけを対象キー付きで下げた (ランキング 2556→2544・テーマの指標カード 297→294・ブログの図 2353→2342。.claude/config/survey-taxonomy-ratchet.json の surveyScopeCorrection)。主出典が未登録で理由も無い指標はテストが止める。カテゴリのページの固定の 2024 年も外した。残り: リリース後に本番の /survey/census から消防ポンプ自動車等現有数・携帯電話契約数・一般旅券発行件数が消えたことの確認 (2026-12-16 時点の本番には残っている)・毎年でない調査の surveyCycle・問いの文面 24 件の人の確認
 
 ### [GA4-FULL-MEASUREMENT-01] GA4 を全ページで使い切る (計測の是正 → 文脈・操作・成果 → API 登録 → 週次集計・BigQuery)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-09-26] [領域:管理]
@@ -2270,6 +2251,7 @@ updated: 2026-12-15
 - **観測 (2026-12-16)** 2026-12-16: 残りの (a) chicken-consumption-quantity を 2025 年の値と 2007〜2025 年の 19 年分の順位の集計で書き直し、critic PASS・quality-gate 0 件で送り箱に置いた (published: false、公開はオーナーの承認待ち)。豚肉が多い県ほど鶏肉が少ないという旧稿の仮説は 5 年平均の相関 -0.18 で支持されなかったので外し、牛肉との相関 0.61 (2025 年) に替えた。(c) の automotive-industry-transformation-map と (d) のうち manufacturing-aichi-dominance も差し替え稿を送り箱に置いた (76f3b9173)。次の 1 段: (b) food-trio-prefecture-map を結論から書き直す
 - **観測 (2026-12-16)** 2026-12-16: 残りの (b) food-trio-prefecture-map を結論から書き直した。1 年の順位で宮城と宮崎を対比する構成をやめ、豆腐・焼酎・昆布が同じ年に 3 つとも 10 位以内に入った回数 (19 年で延べ 31 回、青森県 10 回、2017 年以降は 9 回に減る) を軸にした。critic PASS で、MAJOR 2 件 (2016 年までに 22 回が集中すること・対比の言い切り) は反映済み、quality-gate 0 件。送り箱に未公開で置いた。次の 1 段: (d) の残り 6 本 (manufacturing-productivity・pharma-medical-device-production-map・welfare-expenses-squeeze・prefectural-debt-future-burden・library-museum-cultural-capital・local-tax-regional-gap) の図を手で取り直す
 - **観測 (2026-12-16)** 2026-12-16: (d) の残り 6 本を指標の最新年と突き合わせた。welfare-expenses-squeeze (2022)・library-museum-cultural-capital (2020〜2021)・local-tax-regional-gap (2022) は元の統計の最新年と同じで、直す必要がない。manufacturing-productivity も、社会・人口統計体系の 1 人当たり・1 事業所当たりの出荷額 (#C04401・#C04404) が 2023 年までしか無いので最新 (e-Stat で確認)。prefectural-debt-future-burden は県債が 2022 年のままで、混ぜている高齢化率だけ 2025 年があるが、年を離す更新はしない。pharma-medical-device-production-map は全国の製造品出荷額を 10 分の 1 で書いていた (本文と図で 37.3 兆円。正しくは 373.2 兆円。全公開記事 981 本を調べ、同じ誤りはこの 1 本だけ)。化学工業での代用もやめ、2024 年の医薬品製剤製造業 (経済構造実態調査 0004068341) で書き直し中。(d) はこれで終わり
+- **観測 (2026-12-16)** 2026-12-16: (d) の医薬品の記事 (pharma-medical-device-production-map) を 2024 年の細分類の値で書き直し、審査 PASS・MAJOR 0。published: false のまま contents/blog に置いた。公開中の版は全国の出荷額を 37.3兆円 (正しくは 373.2兆円) と 1 桁小さく書いているので、公開の承認待ちの中で先に出したい。残る MINOR: まとめの「製剤は18位」に「公表された県で」を補う、化学工業の大半の段落が図の 8 県の話であることを書く、調査範囲の 1 文
 
 ### [GEO-LOW-ELEV-MANIFEST-SHA-01] 標高の低い土地の Geo 分析の manifest が SHA 照合の対象外になっている
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:npm run -s geo:audit-low-elevation] [起票:2026-10-08] [領域:データ]

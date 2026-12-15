@@ -2160,13 +2160,23 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "public-facilities-status-survey": {
-    "categoryKey": "administrativefinancial",
+    "categoryKey": "educationsports",
     "representatives": [
       {
         "rankingKey": "prefectural-public-building-floor-area",
         "title": "都道府県有建物の延面積",
         "readerLabel": "都道府県有建物の延面積",
         "subtitle": "行政財産・普通財産の合計／年度末"
+      },
+      {
+        "rankingKey": "public-elementary-school-pool-installation-rate",
+        "title": "公立小学校プール設置率",
+        "readerLabel": "公立小学校プール設置率"
+      },
+      {
+        "rankingKey": "public-junior-high-school-pool-installation-rate",
+        "title": "公立中学校プール設置率",
+        "readerLabel": "公立中学校プール設置率"
       }
     ]
   },

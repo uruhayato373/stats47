@@ -36,4 +36,6 @@ export const japanHealthInsuranceSocietyEnrolleesPer1000: MetricConfig = {
     "isCalculated": false,
   },
   "isActive": true,
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "全国健康保険協会の事業年報による加入者の業務記録の集計であり、統計調査を原典としないため",
 };

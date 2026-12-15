@@ -40,4 +40,6 @@ export const annualEmergencyDispatchesPer1000: MetricConfig = {
   "seoTitle": "救急出動件数（人口千人当たり）ランキング都道府県",
   "seoDescription": "人口千人当たりの救急出動件数を都道府県別に比較。総数とは区別し、人口規模を揃えて地域差と経年変化を地図やグラフで確認できます。",
   "isActive": true,
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "消防庁が消防機関の救急・出動の実績を集計した行政業務報告であり、統計調査を原典としないため",
 };

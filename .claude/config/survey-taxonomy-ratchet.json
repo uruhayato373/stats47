@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "maxStateAgeDays": 10,
   "ranking": {
-    "minActiveResolved": 2556,
+    "minActiveResolved": 2544,
     "minActiveCoveragePct": 100
   },
   "rankingBaselineAdjustment": {
@@ -39,8 +39,31 @@
       }
     }
   ],
+  "surveyScopeCorrection": {
+    "date": "2026-12-16",
+    "reason": "主出典が行政業務の集計 (消防年報・旅券統計など) の 12 指標を、分母の調査 (国勢調査など) へ結ばず統計調査の対象外にした (SURVEY-PAGES-01・2026-11-30 オーナー判断)。網羅率は 100% のまま、誤って数えていた件数だけを引く。",
+    "metricKeys": [
+      "annual-emergency-dispatches-per-1000",
+      "certified-childcare-center-count-per-100k-0-5",
+      "fire-department-dispatch-count-per-100-thousand-people",
+      "fire-department-emergency-car-count-per-100k",
+      "fire-department-member-count-per-100-thousand-people",
+      "fire-department-pump-car-count-per-100-thousand-people",
+      "fire-department-water-count-per-100-thousand-people",
+      "fire-dispatch-for-building-fire-count-per-100k",
+      "japan-health-insurance-society-enrollees-per-1000",
+      "mobile-phone-contract-count-per-1000",
+      "passport-issuance-count-per-thousand",
+      "pollution-complaints-received-per-100k"
+    ],
+    "previousMinActiveResolved": 2556,
+    "previousMinResolvedMetricGroups": 297,
+    "removedResolvedMetricGroups": 3,
+    "previousMinResolvedBlogCharts": 2353,
+    "removedResolvedBlogCharts": 11
+  },
   "theme": {
-    "minResolvedMetricGroups": 297,
+    "minResolvedMetricGroups": 294,
     "minMetricGroupCoveragePct": 100,
     "maxMissingLineageMetricGroups": 0,
     "minResolvedCharts": 34,
@@ -49,7 +72,7 @@
   },
   "blog": {
     "minCharts": 2525,
-    "minResolvedCharts": 2353,
+    "minResolvedCharts": 2342,
     "minCoveragePct": 100,
     "maxUnresolvedCharts": 0,
     "maxMissingLineageCharts": 0,

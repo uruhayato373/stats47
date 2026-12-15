@@ -59,9 +59,9 @@ config.surveyId (手動オーバーライド・先頭固定)
   分母の調査 (国勢調査・人口推計・面積調) のページに並んでいた。`build-ssds-provenance.ts` が計算式の分子
   (`formula-numerator.ts`) の原典を `primarySurveys` として辞書へ書き、`surveyIds` / `originalSurveys` はそれを使う。
   **出典の表記 (`attribution`・「データ出典」) は分母も含めた全原典 (`resolveMetricProvenance`) のまま**。
-- 主出典が調査マスタに 1 つも無い指標 (消防年報・救急・救助の現況など、原典が未登録) だけは、未分類にせず全原典での
-  紐付けを残す (`usesAllSourcesLinkageFallback`)。対象は `build-ranking-item-from-metric.test.ts` が列挙して固定し、
-  減らすだけにする。原典を調査マスタへ登録すると外れる。
+- 主出典が調査マスタに 1 つも無い指標は、分母の調査へ結ばない (2026-11-30 オーナー判断)。原典が統計調査なら調査マスタか
+  対応表へ登録し、行政業務の集計 (消防年報・旅券統計など) なら指標に `surveyScope: "not-applicable"` と理由を書く。
+  どちらも無い公開中の指標は `build-ranking-item-from-metric.test.ts` が止める (`hasUnregisteredPrimarySource`)。
 
 - **合成 id (`ssds-src:` / `src:`) とマスタ非実在 id は配信に出さない** (surveys.json 照合で除外)。
 - `surveyIds` は**配列** (SSDS は複数原典に属す)。`surveyId` (単数) は後方互換の主参照 = 先頭。

@@ -5,7 +5,7 @@ import {
   buildNormalizationOptions,
   buildRankingItemFromMetric,
   resolveSurveyLinkage,
-  usesAllSourcesLinkageFallback,
+  hasUnregisteredPrimarySource,
   yearNameOf,
 } from "../build-ranking-item-from-metric";
 
@@ -256,27 +256,6 @@ describe("系列の終わり (seriesEnd) の注記", () => {
   });
 });
 
-/** 主出典が調査マスタに無く、全原典での紐付けを残している公開中の指標 (2026-11-14 時点 17 件。減らすだけ) */
-const ALL_SOURCES_FALLBACK_KEYS: string[] = [
-  "annual-emergency-dispatches-per-1000",
-  "certified-childcare-center-count-per-100k-0-5",
-  "fire-department-dispatch-count-per-100-thousand-people",
-  "fire-department-emergency-car-count-per-100k",
-  "fire-department-member-count-per-100-thousand-people",
-  "fire-department-pump-car-count-per-100-thousand-people",
-  "fire-department-water-count-per-100-thousand-people",
-  "fire-dispatch-for-building-fire-count-per-100k",
-  "japan-health-insurance-society-enrollees-per-1000",
-  "mobile-phone-contract-count-per-1000",
-  "passport-issuance-count-per-thousand",
-  "pollution-complaints-received-per-100k",
-  "public-elementary-school-gym-installation-rate",
-  "public-elementary-school-pool-installation-rate",
-  "public-high-school-pool-installation-rate",
-  "public-junior-high-school-gym-installation-rate",
-  "public-junior-high-school-pool-installation-rate",
-];
-
 describe("resolveSurveyLinkage: 調査のページへ並べるのは主出典 (計算式の分子) の調査だけ", () => {
   // 2026-09-25 の UI 全面点検で、国勢調査のページに他の調査の指標が並んでいた (SURVEY-PAGES-01)。
   // 社会・人口統計体系の指標は「分子 / 人口・面積」で、分母の資料源 (国勢調査・人口推計・面積調) まで調査に数えていた。
@@ -325,19 +304,23 @@ describe("resolveSurveyLinkage: 調査のページへ並べるのは主出典 (�
     ]);
   });
 
-  it("主出典が調査マスタに無い指標だけは、全原典での紐付けを残す (一覧は減らすだけ)", () => {
-    // 原典 (消防年報・救急・救助の現況・公共施設状況調・旅券統計など) を調査マスタへ登録すると、ここから外れて
-    // 分母の調査のページにも並ばなくなる。新しい指標がここに増えたら、原典の登録か対応表の追記で解く。
-    const fallback = Object.values(METRICS_REGISTRY)
+  it("主出典が調査マスタに無い公開中の指標は、統計調査の対象外と理由を書いてあるものだけ", () => {
+    // 新しい指標がここで落ちたら、原典を調査マスタか対応表へ登録する。行政業務の集計なら surveyScope と理由を書く。
+    // 黙って分母の調査 (国勢調査・人口推計) のページへ並べない (SURVEY-PAGES-01)。
+    const undeclared = Object.values(METRICS_REGISTRY)
       .filter((config) => config.isActive !== false)
-      .filter((config) => usesAllSourcesLinkageFallback(config, METRICS_REGISTRY))
-      .map((config) => config.key)
-      .sort();
-    expect(fallback).toEqual(ALL_SOURCES_FALLBACK_KEYS);
-    // 未分類にはしない (公開中の指標の調査への紐付け件数を減らさない)
-    for (const key of ALL_SOURCES_FALLBACK_KEYS) {
-      expect(resolveSurveyLinkage(getMetricConfig(key)!, METRICS_REGISTRY).surveyIds.length).toBeGreaterThan(0);
-    }
+      .filter((config) => hasUnregisteredPrimarySource(config, METRICS_REGISTRY))
+      .filter((config) => config.surveyScope !== "not-applicable")
+      .map((config) => config.key);
+    expect(undeclared).toEqual([]);
+  });
+
+  it.each([
+    ["fire-department-pump-car-count-per-100-thousand-people", []],
+    ["passport-issuance-count-per-thousand", []],
+    ["public-elementary-school-gym-installation-rate", ["public-facilities-status-survey"]],
+  ])("%s は国勢調査や学校基本調査へ紐付けない", (key, expected) => {
+    expect(resolveSurveyLinkage(getMetricConfig(key)!, METRICS_REGISTRY).surveyIds).toEqual(expected);
   });
 });
 
