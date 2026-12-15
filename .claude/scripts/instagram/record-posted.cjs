@@ -9,6 +9,7 @@
  *
  *   # workflow から 1 件記録 (投稿直後)
  *   node .claude/scripts/instagram/record-posted.cjs \
+ *     --post-id <台帳ID> --media-id <外部ID> \
  *     --domain ranking --content-key vacant-housing-rate \
  *     --permalink https://... [--posted-at 2026-08-03T06:23:09Z] [--post-type carousel]
  *
@@ -71,12 +72,15 @@ function check() {
   const missing = rows.filter(
     (e) =>
       decideLedgerAction({
+        postId: e.post_id,
+        mediaId: e.media_id,
         domain: e.domain,
         contentKey: e.content_key,
         permalink: e.permalink ?? null,
         postedAt: e.posted_at ?? e.date ?? null,
+        postType: e.post_type,
         existing,
-      }).action === "insert",
+      }).action === (e.post_id ? "update" : "insert"),
   );
 
   if (missing.length === 0) {
@@ -101,6 +105,8 @@ function main() {
   const fromLog = has("from-log");
   const rows = fromLog
     ? parsePostedLog(fs.existsSync(LOG_PATH) ? fs.readFileSync(LOG_PATH, "utf8") : "").map((e) => ({
+        postId: e.post_id,
+        mediaId: e.media_id,
         domain: e.domain,
         contentKey: e.content_key,
         permalink: e.permalink ?? null,
@@ -109,6 +115,8 @@ function main() {
       }))
     : [
         {
+          postId: has("post-id") ? Number(arg("post-id")) : undefined,
+          mediaId: arg("media-id"),
           domain: arg("domain"),
           contentKey: arg("content-key"),
           permalink: arg("permalink", null),
@@ -122,6 +130,8 @@ function main() {
     process.exit(2);
   }
 
+  if (process.env.GITHUB_ACTIONS === "true" && !DRY_RUN && rows.some(row => !row.postId || !row.mediaId))
+    throw Error("CIでの新規採番は禁止。post-id と media-id を確認してください");
   const tally = { insert: 0, update: 0, skip: 0 };
   for (const row of rows) {
     // 1 件ごとに読み直す。同一 run 内で連続 insert したとき、直前の結果を見ずに

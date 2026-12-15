@@ -47,10 +47,10 @@ test("同じ画像の重複は並べ間違いとして拒否する", () => {
   assert.throws(() => carouselUrlsFor({ ...entry, slides: [slides[0], slides[0]] }), /重複/);
 });
 
-test("台帳の post_type はカルーセルだけ carousel、既存の単枚・リールは従来の original のまま", () => {
+test("台帳と公開ログでリール・カルーセル・単枚を区別する", () => {
   assert.equal(ledgerPostTypeFor(entry), "carousel");
   assert.equal(ledgerPostTypeFor({ type: "image" }), "original");
-  assert.equal(ledgerPostTypeFor({ type: "reels" }), "original");
+  assert.equal(ledgerPostTypeFor({ type: "reels" }), "reel");
   assert.equal(ledgerPostTypeFor({}), "original");
 });
 

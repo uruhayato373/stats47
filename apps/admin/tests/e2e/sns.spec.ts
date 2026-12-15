@@ -217,16 +217,28 @@ test('内部比較で同じ問いの画像・動画・着地先を確認でき�
   await expect(panel.getByRole('group',{name:'比較の並べ方'})).toHaveCount(4);
   const pilot = panel.locator('#pilot');
   await expect(pilot.locator('article')).toHaveCount(4);
-  for(const detail of await pilot.locator('summary').all())await detail.click();
-  await expect(pilot.locator('details').filter({hasText:'utm_source=x'})).toHaveCount(2);
-  await expect(pilot.locator('details').filter({hasText:'utm_content=profile'})).toHaveCount(2);
+  for(const detail of await pilot.getByRole('button',{name:'本文と計測リンク'}).all())await detail.click();
+  await expect(pilot.locator('article').filter({hasText:'utm_source=x'})).toHaveCount(2);
+  await expect(pilot.locator('article').filter({hasText:'utm_content=profile'})).toHaveCount(2);
   await expect(pilot).not.toContainText('{{url}}');
+  await expect(pilot.locator('a[href^="/channel/"]')).toHaveCount(4);
+  await expect(pilot.getByRole('button',{name:/のURLをコピー/})).toHaveCount(2);
+  await page.evaluate(()=>Object.defineProperty(navigator,'clipboard',{value:{writeText:async (url:string)=>{document.body.dataset.pilotUrl=url}}}));
+  for(const label of ['銭湯の数','簡易宿所の数']){
+    const card=pilot.locator('article').filter({hasText:label});
+    await card.getByRole('button',{name:label+'のURLをコピー'}).click();
+    await expect(card.getByRole('status')).toHaveText('計測用URLをコピーしました');
+    const copied = new URL((await page.locator('body').getAttribute('data-pilot-url'))!);
+    expect(copied.searchParams.get('utm_content')).toBe('profile');
+    expect(copied.searchParams.get('utm_source')).toBe('instagram');
+    expect(copied.pathname).toBe('/ranking/'+(label==='銭湯の数'?'public-bath-count':'number-of-simple-lodging-facilities'));
+  }
   expect(await pilot.evaluate(el=>el.scrollWidth<=el.clientWidth+1)).toBe(true);
   const plans=panel.getByText('誘導と計測の確認（国内28日）',{exact:true});
   await expect(plans).toHaveCount(4);
   for(const plan of await plans.all())await plan.click();
-  await expect(panel.locator('details code').filter({hasText:'utm_source=x'})).toHaveCount(4);
-  await expect(panel.locator('details code').filter({hasText:'utm_source=instagram'})).toHaveCount(2);
+  await expect(panel.locator('code').filter({hasText:'utm_source=x'})).toHaveCount(4);
+  await expect(panel.locator('code').filter({hasText:'utm_source=instagram'})).toHaveCount(2);
   await expect(panel.locator('a[href*="utm_"]')).toHaveCount(0);
   expect(await panel.evaluate(el=>el.scrollWidth<=el.clientWidth+1)).toBe(true);
   if (mediaCount === 30) {

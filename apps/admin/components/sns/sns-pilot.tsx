@@ -1,4 +1,10 @@
+import {
+  Collapsible,
+  CollapsibleContent,
+  CollapsibleTrigger,
+} from '@stats47/components';
 import Link from 'next/link';
+import { PilotProfileLink } from './pilot-profile-link';
 import { jstDateOf } from '@stats47/ops/metrics/periods.mjs';
 import { snsContext } from '@/lib/server/sns-referrals';
 import { hasError } from '@/lib/server/state-io';
@@ -92,22 +98,22 @@ export function SnsPilot({ trials }: { trials: Trials }) {
                     t.review === 'retired') &&
                   '　要再審査'}
               </p>
-              <details className="min-w-0">
-                <summary className="cursor-pointer py-3 underline">
-                  投稿文と計測リンク
-                </summary>
-                <p className="whitespace-pre-line break-all leading-relaxed">
-                  {p.text}
-                </p>
-                {p.profileLabel && (
-                  <p className="mt-2 break-all">
-                    共用リンク「{p.profileLabel}」<br />
-                    {p.url}
+              <Collapsible className="min-w-0">
+                <CollapsibleTrigger className="cursor-pointer py-3 underline">
+                  本文と計測リンク
+                </CollapsibleTrigger>
+                <CollapsibleContent>
+                  <p className="whitespace-pre-line break-all leading-relaxed">
+                    {p.text}
                   </p>
-                )}
-              </details>
+                  {p.profileLabel && (
+                    <PilotProfileLink label={p.profileLabel} url={p.url} />
+                  )}
+                </CollapsibleContent>
+              </Collapsible>
               <p>
-                累積値の確認　{date.format(p.checkAt)} から24時間
+                累積値の確認　{date.format(p.checkAt)} から{' '}
+                {date.format(p.checkAt + 86400000)} 未満
                 <br />
                 {x ? 'Xの表示・リポストを手動確認' : '金曜朝の自動取得を照合'}
               </p>
@@ -124,8 +130,12 @@ export function SnsPilot({ trials }: { trials: Trials }) {
                       )}
                       　取得 {jstDateOf(s.fetched)}
                     </>
+                  ) : Date.now() < p.checkAt ? (
+                    '公開７日後に確認'
+                  ) : Date.now() < p.checkAt + 86400000 ? (
+                    '確認期間内・累積値の記録待ち'
                   ) : (
-                    '公開７日後の記録なし'
+                    '確認期間終了・欠測（後日の値は使用しません）'
                   )}
                 </p>
               )}

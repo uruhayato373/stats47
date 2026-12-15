@@ -28,11 +28,10 @@ updated: 2026-12-15
 ### [SNS-PILOT-IG-AUTH-01] Instagramの認証と計測を復旧し、承認済みリール２本のみ配信する
 タグ: [SNS・マーケ] [種類:不具合] [実行:対話] [検証:npm run sns:trace:check] [起票:2026-12-15] [領域:チャネル] [待ち:ログイン]
 
-- **担当工程** [S] オーナーが @stats47jp を再認証し GitHub の INSTAGRAM_ACCESS_TOKEN を直接更新。アプリで既存リンクを残し、管理画面 /channel/image-templates/review#pilot の「銭湯の数」「簡易宿所の数」の計測URLを追加する。
+- **担当工程** [S] `instagram-strategist` が認証復旧後の計測を確認。オーナーが @stats47jp を再認証し GitHub の INSTAGRAM_ACCESS_TOKEN を直接更新。アプリで既存リンクを残し、管理画面 /channel/image-templates/review#pilot の「銭湯の数」「簡易宿所の数」の計測URLを追加する。
 - **観測** 12/04・11 は取得０件。12/15 [再計測](https://github.com/uruhayato373/stats47/actions/runs/49529522555) で session invalidated、[更新](https://github.com/uruhayato373/stats47/actions/runs/49529897123) も code=190。再現は `gh run view 49529522555 --log-failed`。秘密値は記録しない。
 - **停止条件** sns-metrics-weekly の再計測と２リンクの実機照合が未確認、対象IDの不一致・重複、予定超過なら配信しない。X の再予約・通常配信・自動繰り越しは禁止。
 - **完了条件** 再認証先・媒体ID・取得行を確認し、既存の1198・1200だけを使用。各公開URLと外部ID・指標を元の行に照合する。投稿が０件なら欠測を明記し、初回配信前に権限確認、公開後に指標取得を検証する。
-- **観測 (2026-12-15)** 次のリリース PR の前に、SNS のコミット由来で落ちる静的検査 2 件を直す (2026-12-15 の develop 429321ee0 で確認)。① apps/admin/components/sns/{sns-experiments,sns-pilot}.tsx の生の <details> を @stats47/components の Collapsible へ替える (`node .claude/scripts/admin-ui/check-admin-ui-debt.mjs`)。② packages/ops/src/sns/__tests__/instagram-counters.test.cjs が .claude を読んでいるので、対象の処理を packages/ops へ移す (`node .claude/scripts/lib/check-claude-boundary.mjs`)。
 
 ### [MUNI-PREF-RANKING-WAVES-01] 県名×市区町村ランキングを約 100 指標ずつ段階で出し、4 週ごとの判定で 561 指標まで進める
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run muni:pref-waves] [起票:2026-12-08] [期日:2027-01-09] [領域:サイト]
@@ -2815,19 +2814,6 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **維持**: 公募の回が変わったら更新する。更新できないなら古い回の記述を残さず、確認日を見出しの近くに置く。
 - **完了条件**: 記事が公開され、表から推計ページ・有料記事への遷移が計測できる状態になっている。
 - **2026-11-30 オーナー判断 (判断表)**: 見送る。理由: 親カードが未決。再開の条件は上の理由のとおりで、満たしたら 🟡 へ戻す
-
-### [SNS-LEDGER-ID-RACE-01] 投稿台帳の id を CI とローカルが同時に採番して衝突する経路を塞ぐ
-タグ: [SNS・マーケ] [種類:不具合] [実行:対話] [検証:npm run sns:trace:check] [起票:2026-10-10] [領域:チャネル]
-
-- **担当工程** [S] `tdd-guide` 再衝突時に同時採番をfixtureで再現。再開前はCIのinsert経路を確認。
-- **trigger**: 台帳の id 衝突がもう一度起きたとき。
-- **事象**: 2026-10-10 のリリースで、IG cron (CI) が `data/sns/posts.json` に新しい行を id 1076 で足した。
-- **緩和済み**: Instagram は予約表の登録時に id を決める形にした (`register-ig-schedule.cjs`)。CI が新しい行を作るのは、予約表に無い投稿を記録するときだけになった。
-- **手順 (案)**: CI が書く行は採番せず、ローカルで登録済みの id だけを更新する。登録の無い投稿は CI では記録を保留し、検査で知らせる。どうしても足す場合は、id の範囲を CI とローカルで分ける。
-- **完了条件**: CI の workflow が新しい id を採番する経路が 0 本になり、`sns:trace:check` に検査が入っている。
-- **確認 (2026-11-23)**: 投稿台帳に新しい ID を振る CI の経路は `post-instagram-scheduled.yml` の 1 本だけ (`record-posted.cjs` が予約表に行の無い投稿のときだけ `store.insert` する)。この workflow は停止中 (`disabled_manually`) で、Instagram の自動投稿の再開はオーナー判断。再開するときに、CI では insert せず保留して `sns:trace:check` で知らせる形へ直す。
-- **棚卸し (2026-11-24)**: 直す対象は `.claude/scripts/instagram/record-posted.cjs` と `packages/ops/src/sns`。本文のとおり IG の自動投稿を再開するときに直すので、再開の判断を待つ。
-- **2026-11-30 オーナー判断 (判断表)**: 再開時に直す。理由: workflow は停止中。再開の条件は上の理由のとおりで、満たしたら 🟡 へ戻す
 
 ### [SNS-KAKEI-EXPANSION-01] 家計調査のnote・サイト内容をX・Instagramへ展開する（再開指示待ち）
 タグ: [SNS・マーケ] [種類:制作] [実行:対話] [起票:2026-10-19] [領域:チャネル]

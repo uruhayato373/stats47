@@ -56,13 +56,14 @@ jobs:
           # エントリの予約日 (前日分の繰り越しでは実行日と違う)。posted-log の重複判定キーになる
           DATE=$(grep -oE 'POST_DATE=[0-9]{4}-[0-9]{2}-[0-9]{2}' /tmp/post-output.log | head -1 | cut -d= -f2 || echo "")
           DOMAIN=$(grep -oE 'DOMAIN=[a-z0-9-]+' /tmp/post-output.log | head -1 | cut -d= -f2 || echo "")
-          # 台帳の post_type (carousel / original)。カルーセルと単枚の成績を分けて測るため記録する
+          POST_ID=$(sed -n 's/^POST_ID=\([0-9]*\)$/\1/p' /tmp/post-output.log)
+          MEDIA_ID=$(sed -n 's/^MEDIA_ID=\([0-9]*\)$/\1/p' /tmp/post-output.log)
+          # 投稿後の URL 取得だけが失敗しても media ID で記録する。
           POST_TYPE=$(grep -oE 'POST_TYPE=[a-z]+' /tmp/post-output.log | head -1 | cut -d= -f2 || echo "")
-          # SKIP: PERMALINK が取れていれば投稿あり(0)、なければスキップ(1)。
-          # grep -c で日本語パターンを使うと Ubuntu runner (C locale) でマルチライン出力になり
-          # GITHUB_OUTPUT に bare '0' が書き込まれて Invalid format エラーになる。
-          if [ -n "${PERMALINK}" ]; then SKIP=0; else SKIP=1; fi
+          if [ -n "${MEDIA_ID}" ]; then SKIP=0; else SKIP=1; fi
           {
+            echo "post_id=${POST_ID}"
+            echo "media_id=${MEDIA_ID}"
             echo "permalink=${PERMALINK}"
             echo "content_key=${KEY}"
             echo "post_date=${DATE}"
@@ -77,14 +78,16 @@ jobs:
       # 対象から外れ、主力チャネルの実績が計測できなくなる
       # (2026-05-18〜08-03 に 94 件がこの状態で滞留していた)。
       - name: 📝 Record post (ig-posted-log + 投稿台帳)
-        if: success() && steps.post.outputs.permalink != ''
+        if: success() && steps.post.outputs.media_id != ''
         run: |
           POSTED_AT="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          echo "{\"date\":\"${{ steps.post.outputs.post_date }}\",\"domain\":\"${{ steps.post.outputs.domain }}\",\"content_key\":\"${{ steps.post.outputs.content_key }}\",\"permalink\":\"${{ steps.post.outputs.permalink }}\",\"post_type\":\"${{ steps.post.outputs.post_type }}\",\"posted_at\":\"${POSTED_AT}\"}" \
+          echo "{\"post_id\":${{ steps.post.outputs.post_id }},\"media_id\":\"${{ steps.post.outputs.media_id }}\",\"date\":\"${{ steps.post.outputs.post_date }}\",\"domain\":\"${{ steps.post.outputs.domain }}\",\"content_key\":\"${{ steps.post.outputs.content_key }}\",\"permalink\":\"${{ steps.post.outputs.permalink }}\",\"post_type\":\"${{ steps.post.outputs.post_type }}\",\"posted_at\":\"${POSTED_AT}\"}" \
             >> data/sns/ig-posted-log.jsonl
           # 台帳への書き込みは sns-posts-store.cjs 経由のみ (rules §3)。
           # scheduled 行があれば昇格、既に posted なら no-op で冪等。
           node .claude/scripts/instagram/record-posted.cjs \
+            --post-id "${{ steps.post.outputs.post_id }}" \
+            --media-id "${{ steps.post.outputs.media_id }}" \
             --domain "${{ steps.post.outputs.domain }}" \
             --content-key "${{ steps.post.outputs.content_key }}" \
             --permalink "${{ steps.post.outputs.permalink }}" \
@@ -125,7 +128,7 @@ jobs:
         with:
           script: |
             const date = process.env.IG_FORCE_DATE || new Date(Date.now() + 9*3600*1000).toISOString().slice(0, 10);
-            const body = `## ❌ IG 投稿失敗 — ${date}\n\n- **workflow run**: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}\n- ログを確認して手動 post-instagram で復旧してください\n\n_自動 post by post-instagram-scheduled.yml_`;
+            const body = `## ❌ IG 投稿失敗 — ${date}\n\n- **workflow run**: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}\n- 公開済みか媒体と台帳を照合し、再送しないでください\n\n_自動 post by post-instagram-scheduled.yml_`;
             await github.rest.issues.createComment({
               owner: context.repo.owner,
               repo: context.repo.repo,

@@ -7,6 +7,8 @@ argument-hint: "<rankingKey> [<rankingKey> ...] [--domain ranking|compare|correl
 primary_agent: instagram-strategist
 ---
 
+限定実験の対象は [第一候補４件の手順](../../../../docs/10_SNS戦略/01_SNSコンテンツ設計.md#第一候補４件の小規模配信実験) を使う。`npm run sns:pilot:check` から開始し、通常の一括生成・即時投稿・過去投稿への推定紐付けは行わない。
+
 実行前に [配信の停止・再開条件と個別承認（§0・§3）](../../../rules/sns-content-standards.md) を確認する。
 
 **4 型の宣言 (必須)**: 作る前に参照型・教科書型・論文型・ノウハウ型のどれか 1 つを決める。型は `data/content/content-types.json` で決まり、`npm run content-types:check` が通らなければ `assignments` に理由つきで足す。正典 `.claude/rules/content-type-standards.md`。

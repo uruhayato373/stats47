@@ -6,6 +6,8 @@ disable-model-invocation: true
 primary_agent: instagram-strategist
 ---
 
+限定実験の対象は [第一候補４件の手順](../../../../docs/10_SNS戦略/01_SNSコンテンツ設計.md#第一候補４件の小規模配信実験) を使う。`npm run sns:pilot:check` から開始し、通常の一括生成・即時投稿・過去投稿への推定紐付けは行わない。
+
 実行前に [配信の停止・再開条件と個別承認（§0・§3）](../../../rules/sns-content-standards.md) を確認する。
 
 Instagram 投稿スケジュール JSON を自動生成する。

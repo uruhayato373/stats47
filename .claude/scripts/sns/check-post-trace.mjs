@@ -9,6 +9,7 @@
  *
  * 契約の正典: .claude/rules/sns-content-standards.md §3
  */
+import { pilotSlots } from "../../../packages/ops/src/sns/lib/pilot.cjs";
 import { experimentResults } from "../../../packages/ops/src/sns/lib/experiments.mjs";
 import fs from "node:fs";
 import path from "node:path";
@@ -25,6 +26,7 @@ const metricsStore = require("../../../packages/ops/src/sns/sns-metrics-store.cj
 
 const args = new Set(process.argv.slice(2));
 
+const { checkIgPostedIds } = require("../../../packages/ops/src/sns/ig-ledger-core.cjs");
 const ledger = JSON.parse(fs.readFileSync(path.join(PROJECT_ROOT, datasetPath("sns.posts")), "utf8"));
 const readScript = (scriptPath) => {
   const file = path.join(PROJECT_ROOT, scriptPath);
@@ -44,8 +46,16 @@ const { errors, warnings, summary } = checkPostTrace({
 try {
   const { trials } = readScript(datasetPath("sns.experiments"));
   experimentResults(trials, ledger.posts, metricRows);
+  pilotSlots(trials, ledger.posts);
 } catch (error) {
   errors.push("SNS 表現比較: " + error.message);
+}
+
+try {
+  const log = fs.readFileSync(path.join(PROJECT_ROOT,datasetPath("sns.ig-posted-log")), "utf8");
+  checkIgPostedIds(log.split(/\r?\n/).filter(Boolean).map(line=>JSON.parse(line)), ledger.posts);
+} catch (error) {
+  errors.push("Instagram 投稿ID: " + error.message);
 }
 
 if (args.has("--verify-drive")) {

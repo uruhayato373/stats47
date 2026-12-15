@@ -1,3 +1,8 @@
+import {
+  Collapsible,
+  CollapsibleContent,
+  CollapsibleTrigger,
+} from '@stats47/components';
 import { SnsPilot } from './sns-pilot';
 import { judgments } from '@/lib/sns-assessment';
 import { ReviewPlayback, ComparisonGrid } from './review-playback';
@@ -92,33 +97,35 @@ export function SnsExperiments() {
                     </strong>
                     {t.guide}
                   </p>
-                  <details>
-                    <summary className="cursor-pointer py-3 underline">
+                  <Collapsible>
+                    <CollapsibleTrigger className="cursor-pointer py-3 underline">
                       誘導と計測の確認（国内28日）
-                    </summary>
-                    <p>
-                      {t.channel === 'x'
-                        ? '案別のリンク。共有・再利用を含むリンク全体の数字です。'
-                        : '題材別に共用するリンク。各リールへの配分はしません。'}{' '}
-                      計測URLは設計の確認用です。実際のページは下の「着地先」で確認できます。
-                    </p>
-                    {t.links.map((link) => (
-                      <div key={link.url} className="mt-3">
-                        <p>
-                          <strong>{link.label}</strong>　{link.status}
-                        </p>
-                        <code className="block whitespace-normal break-all text-xs">
-                          {link.url}
-                        </code>
-                        {link.metrics && (
+                    </CollapsibleTrigger>
+                    <CollapsibleContent>
+                      <p>
+                        {t.channel === 'x'
+                          ? '案別のリンク。共有・再利用を含むリンク全体の数字です。'
+                          : '題材別に共用するリンク。各リールへの配分はしません。'}{' '}
+                        計測URLは設計の確認用です。実際のページは下の「着地先」で確認できます。
+                      </p>
+                      {t.links.map((link) => (
+                        <div key={link.url} className="mt-3">
                           <p>
-                            訪問 {link.metrics.sessions}　うち関与あり{' '}
-                            {link.metrics.engaged}　PV {link.metrics.views}
+                            <strong>{link.label}</strong>　{link.status}
                           </p>
-                        )}
-                      </div>
-                    ))}
-                  </details>
+                          <code className="block whitespace-normal break-all text-xs">
+                            {link.url}
+                          </code>
+                          {link.metrics && (
+                            <p>
+                              訪問 {link.metrics.sessions}　うち関与あり{' '}
+                              {link.metrics.engaged}　PV {link.metrics.views}
+                            </p>
+                          )}
+                        </div>
+                      ))}
+                    </CollapsibleContent>
+                  </Collapsible>
                 </div>
               )}
               <ReviewPlayback
