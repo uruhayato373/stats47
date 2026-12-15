@@ -81,7 +81,7 @@
     "estat:coverage": "node --import tsx .claude/scripts/estat/audit-indicator-expansion.mjs",
     "estat:ssds-cities": "node --env-file-if-exists=.env.local --import tsx .claude/scripts/estat/audit-ssds-cities.mjs",
     "estat:ssds-observations": "node --env-file-if-exists=.env.local --import tsx .claude/scripts/estat/audit-ssds-observations.mjs",
-    "estat:ssds-level:test": "node --test packages/ops/src/estat/__tests__/ssds-level-coverage.test.mjs packages/ops/src/estat/__tests__/ssds-observations.test.mjs packages/ops/src/estat/__tests__/expansion-tracking.test.mjs",
+    "estat:ssds-level:test": "node --test packages/ops/src/estat/__tests__/ssds-level-coverage.test.mjs packages/ops/src/estat/__tests__/ssds-observations.test.mjs packages/ops/src/estat/__tests__/expansion-tracking.test.mjs packages/ops/src/estat/__tests__/title-collision.test.mjs",
     "muni:pref-waves": "node .claude/scripts/municipalities/prefecture-ranking-waves.mjs",
     "muni:pref-waves:test": "node --test packages/ops/src/ranking/__tests__/municipality-prefecture-waves.test.mjs",
     "estat:kakei-ledger:build": "tsx .claude/scripts/estat/kakei-ledger.ts build",
