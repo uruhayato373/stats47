@@ -102,6 +102,6 @@ export function resolveAreaChart(input: AreaChartInput): AreaChart {
     note: input.note,
     scope: input.scope,
     missing: [...areas.keys()].filter((code) => !seen.has(code)),
-    ...chartValueLabels(input.unit, rows.map((row) => row.value), input.decimalPlaces),
+    ...chartValueLabels(input.unit, rows.map((row) => row.value), { decimalPlaces: input.decimalPlaces }),
   };
 }

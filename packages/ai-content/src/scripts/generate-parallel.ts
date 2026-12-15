@@ -716,6 +716,7 @@ async function processOne(
           rankingKey,
           candidate: parsed,
           observed: meta.input.allPrefectures,
+          display: meta.input.display,
           apiKey: process.env.GEMINI_API_KEY ?? "",
           model: resolveTextModel(),
           maxAttempts: 1,
@@ -725,7 +726,7 @@ async function processOne(
         // author の費用が無駄になる (2026-09-05 実測)。出力 ~600 トークンなので 2 ターン化の追加は ≈$0.02。
         const called = await callCli(
           opts.critic,
-          buildGeminiCriticPrompt(rankingKey, parsed, meta.input.allPrefectures),
+          buildGeminiCriticPrompt(rankingKey, parsed, meta.input.allPrefectures, meta.input.display),
           GEMINI_CRITIC_RESPONSE_SCHEMA,
           "critic",
           true,

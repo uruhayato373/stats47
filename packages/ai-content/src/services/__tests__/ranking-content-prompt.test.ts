@@ -57,6 +57,19 @@ function extractJsonTemplate(prompt: string): string {
 // 画面の表やカードは単位を半角で書く。プロンプトに全角の単位 (「％」「ｈａ」) を渡すと生成文も全角になり、
 // 同じページに ％ と % が並ぶ (UNIT-NOTATION-FORMAT-01。2026-10-31 の週次で 424 ページ)
 describe("単位は半角で渡す", () => {
+  it("表示単位のある指標は、値も平均も画面の表と同じ単位で渡し、県数は元の値で数える", () => {
+    // 2026-12-16: 元の単位で渡していたため、表が「15,450億円」のページの Q&A が「1,544,976,077千円」と答えていた
+    const prompt = buildRankingContentPrompt({
+      ...input, unit: "千円", display: { unit: "億円", factor: 0.00001, precision: 0 },
+      allPrefectures: [{ rank: 1, areaName: "東京都", value: 1544976077 }, { rank: 2, areaName: "鳥取県", value: 14040236 }],
+      average: 117028009, max: 1544976077, min: 14040236,
+    });
+    expect(prompt).toContain("1位 東京都: 15,450億円");
+    expect(prompt).toContain("1,170億円");
+    expect(prompt).not.toContain("千円");
+    expect(prompt).toContain("平均を上回る数: 1");
+  });
+
   it("全角の単位を半角にしてからプロンプトへ書く", () => {
     const rate = buildRankingContentPrompt({ ...input, unit: "％" });
     expect(rate).toContain("- 単位: %");

@@ -37,7 +37,7 @@ export interface ArticleMetric {
   unit?: string;
   visualization?: unknown;
   category?: string;
-  display?: { conversionFactor?: number; decimalPlaces?: number };
+  display?: { conversionFactor?: number; decimalPlaces?: number; displayUnit?: string };
   /** 'fiscal' reads 「2022年度」, 'calendar' 「2022年」 (the metric's definition, not the article's subtitle). */
   yearFormat?: string;
   /** The metric's source; `kind` tells the survey, `displayName` is the short name an image shows. */
@@ -131,7 +131,7 @@ export function rankingChartFromArticleData(
     // Large quantities read in 万・億・兆 (one unit per chart, from the unit canon). Otherwise the
     // metric's decimal places apply when the article's unit is the metric's own unit.
     ...chartValueLabels(text(data.unit), rows.map((r) => r.value),
-      text(opts.metric?.unit) === text(data.unit) ? opts.metric?.display?.decimalPlaces : undefined),
+      text(opts.metric?.unit) === text(data.unit) ? opts.metric?.display : undefined),
   };
 }
 
@@ -544,20 +544,21 @@ export function scatterChartFromArticleData(
     return unit.length <= 8 && !/\d{4}|当たり|あたり|に占める/.test(unit) ? unit : '';
   };
   // Large quantities read in 万・億 on the axis too (one display unit per axis, from the unit canon).
-  const axis = (name: string, unit: string, values: number[], scope: string, asWritten?: boolean) => {
+  const axis = (name: string, unit: string, values: number[], scope: string, asWritten?: boolean, metric?: ArticleMetric) => {
     if (asWritten) {
       const detail = [unit && opts.unitLabel(unit), scope].filter(Boolean).join('・');
       return { label: detail && !name.includes(detail) ? `${name}（${detail}）` : name, format: undefined };
     }
-    const scaled = chartValueLabels(unit, values);
+    // The metric's own display unit (MW, 百万m³) applies only when the axis is in the metric's unit.
+    const scaled = chartValueLabels(unit, values, metric?.display?.displayUnit && text(metric.unit) === unit ? metric.display : undefined);
     const detail = [scaled.unit && opts.unitLabel(scaled.unit), scope].filter(Boolean).join('・');
     return {
       label: detail ? `${name}（${detail}）` : name,
       format: scaled.display?.conversionFactor ? (v: number) => scaled.formatValue(v).replace(/\.0+$/, '') : undefined,
     };
   };
-  const xAxis = axis(xName, text(data.xUnit).split('・')[0] || (opts.x.asWritten ? labelUnit(xRaw) : text(opts.x.metric?.unit)), points.map((p) => p.x), basis(opts.x.metric, xRaw), opts.x.asWritten);
-  const yAxis = axis(yName, text(data.yUnit).split('・')[0] || (opts.y.asWritten ? labelUnit(yRaw) : text(opts.y.metric?.unit)), points.map((p) => p.y), basis(opts.y.metric, yRaw), opts.y.asWritten);
+  const xAxis = axis(xName, text(data.xUnit).split('・')[0] || (opts.x.asWritten ? labelUnit(xRaw) : text(opts.x.metric?.unit)), points.map((p) => p.x), basis(opts.x.metric, xRaw), opts.x.asWritten, opts.x.metric);
+  const yAxis = axis(yName, text(data.yUnit).split('・')[0] || (opts.y.asWritten ? labelUnit(yRaw) : text(opts.y.metric?.unit)), points.map((p) => p.y), basis(opts.y.metric, yRaw), opts.y.asWritten, opts.y.metric);
   const metricSources = [opts.x.metric?.source?.displayName, opts.y.metric?.source?.displayName].map(text).filter(Boolean);
   const sources = [...new Set(metricSources.length ? metricSources : opts.sourceNames ?? [])];
   if (!sources.length) return { skip: '出典が無い' };

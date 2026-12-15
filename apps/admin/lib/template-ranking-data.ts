@@ -12,7 +12,8 @@ import {
 import { niceTicks } from '../../../packages/svg-builder/src/shared/axis';
 import { formatValueWithPrecision, resolveValuePrecision } from '@stats47/utils';
 import type { TileValueDisplay } from '../../remotion/src/features/data-cards/tile-scale';
-import { formatChartValue, resolveChartDisplayScale } from '../../../packages/data-configs/src/unit/chart-display-scale';
+import { formatChartValue } from '../../../packages/data-configs/src/unit/chart-display-scale';
+import { resolveMetricDisplayScale, type AuthoredDisplay } from '../../../packages/data-configs/src/unit/metric-display-scale';
 import { formatUnitForDisplay } from '../../../packages/data-configs/src/unit/unit-display';
 import { PREFECTURE_COUNT, isPrefectureAreaCode } from '@stats47/area';
 
@@ -123,12 +124,14 @@ export function datasetFormatter(values: number[]) {
 
 /**
  * The unit a chart writes and how its values read: large quantities in 万・億・兆 with one unit for the
- * whole chart (resolveChartDisplayScale, the unit canon), otherwise the stored unit with the metric's
+ * whole chart (resolveMetricDisplayScale, the unit canon), otherwise the stored unit with the metric's
  * decimal places or the dataset's precision. Values stay as stored; only their text changes.
+ * A metric whose definition names a display unit (MW, 百万m³) is written in that unit, as on its ranking page.
  */
-export function chartValueLabels(unit: string, values: number[], decimalPlaces?: number) {
-  const scale = resolveChartDisplayScale(unit, values);
-  if (scale.reason === 'rescaled') {
+export function chartValueLabels(unit: string, values: number[], authored?: AuthoredDisplay) {
+  const decimalPlaces = authored?.decimalPlaces;
+  const scale = resolveMetricDisplayScale({ unit, display: authored }, values);
+  if (scale.reason === 'rescaled' || (scale.reason === 'authored' && scale.factor !== 1)) {
     return {
       unit: scale.unit,
       display: { conversionFactor: scale.factor, decimalPlaces: scale.decimals ?? undefined } as TileValueDisplay,
@@ -144,7 +147,7 @@ export function chartValueLabels(unit: string, values: number[], decimalPlaces?:
 export function sampleRankingChart(raw: { data: RankingChartRow[] }, presentation: MetricPresentation = applyColorPolicy(RANKING_SAMPLE_METRIC.visualization, raw.data.map((row) => row.value))): RankingChart {
   const label = rankingSampleLabels();
   const rows = assertRankingRows(raw.data);
-  const values = chartValueLabels(RANKING_SAMPLE_METRIC.unit, rows.map((r) => r.value), RANKING_SAMPLE_METRIC.display?.decimalPlaces);
+  const values = chartValueLabels(RANKING_SAMPLE_METRIC.unit, rows.map((r) => r.value), RANKING_SAMPLE_METRIC.display);
   return {
     title: RANKING_SAMPLE_METRIC.title, yearLabel: `${RANKING_SAMPLE_YEAR}年`, source: label.source,
     note: label.subtitle || undefined, presentation, rows, ...values,

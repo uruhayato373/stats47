@@ -43,6 +43,15 @@ describe("Gemini content critic", () => {
     expect(prompt).toContain("外部ソースに対する正確性を保証しない");
   });
 
+  it("表示単位のある指標は、生成のプロンプトと同じ単位で照合表を書く", () => {
+    const prompt = buildGeminiCriticPrompt("business-tax", { insights: "sample" }, [
+      { areaName: "東京都", rank: 1, value: 1544976077 },
+      { areaName: "鳥取県", rank: 2, value: 14040236 },
+    ], { unit: "億円", factor: 0.00001, precision: 0 });
+    expect(prompt).toContain("- 東京都: rank=1, value=15,450億円");
+    expect(prompt).not.toContain("1544976077");
+  });
+
   it("観測値が無ければ照合表なしと明示する", () => {
     expect(buildGeminiCriticPrompt("sample-key", { insights: "sample" })).toContain("照合表なし");
   });

@@ -2,6 +2,7 @@ import "server-only";
 
 import { REGIONS, fetchPrefectures } from "@stats47/area";
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
+import { formatRankingValue, type RankingValueDisplay } from "@stats47/ranking";
 
 import { buildRegionRankText } from "./region-rank-text";
 
@@ -25,6 +26,17 @@ export interface RankingContentInput {
   min: number;
   max: number;
   totalCount: number;
+  /**
+   * 画面の表と同じ表示単位 (「千円」の指標を「億円」で書く)。値は元の単位のまま渡し、文に書くときだけ換算する
+   * (県数や平均の上下は元の値で決める)。換算しない指標は省略する。
+   */
+  display?: RankingValueDisplay | null;
+}
+
+/** 値に単位を付けて書く。表示単位がある指標は、画面の表と同じ単位と小数桁で書く */
+export function formatInputValue(value: number, unit: string, display?: RankingValueDisplay | null): string {
+  if (!display) return `${value.toLocaleString()}${formatUnitForDisplay(unit)}`;
+  return `${formatRankingValue(value, display.precision, display.factor)}${display.unit}`;
 }
 
 /**
@@ -63,9 +75,10 @@ export function buildRankingContentPrompt(
   options?: RankingContentPromptOptions,
 ): string {
   // 単位は画面の表やカードと同じ半角で渡す (e-Stat 由来の「％」「ｈａ」のまま渡すと生成文も全角になり、同じページに ％ と % が並ぶ)
-  const unit = formatUnitForDisplay(input.unit);
+  const unit = input.display?.unit ?? formatUnitForDisplay(input.unit);
+  const shown = (value: number) => formatInputValue(value, input.unit, input.display);
   const allPrefText = input.allPrefectures
-    .map((r) => `${r.rank}位 ${r.areaName}: ${r.value.toLocaleString()}${unit}`)
+    .map((r) => `${r.rank}位 ${r.areaName}: ${shown(r.value)}`)
     .join("\n");
 
   // 比較基準の呼び名。公表の全国値が無い指標で「全国平均」と書くと単純平均を全国値と誤読させる (2026-09-27 オーナー判断)
@@ -118,9 +131,9 @@ ${options.extraContext}
 - 指標: ${input.rankingName}
 - 単位: ${unit}
 - 年: ${input.yearName}
-- ${averageLabel}: ${input.average.toLocaleString()}${unit}（この値を「全国平均」と呼ばない。必ず「${averageLabel}」と書く）
-- 最大値: ${input.max.toLocaleString()}${unit}
-- 最小値: ${input.min.toLocaleString()}${unit}
+- ${averageLabel}: ${shown(input.average)}（この値を「全国平均」と呼ばない。必ず「${averageLabel}」と書く）
+- 最大値: ${shown(input.max)}
+- 最小値: ${shown(input.min)}
 - 平均を上回る数: ${aboveAverage}${aboveCounter} / 平均を下回る数: ${belowAverage}${belowCounter}（平均と同値は含めない。上回る数と下回る数の合計が ${input.allPrefectures.length} に満たないときだけ同値の県がある。満ちているなら、丸めた平均と見た目が同じ県も上回るか下回るかのどちらかなので「平均と同じ」と書かない。FAQ ではこの数と数え方をそのまま「${aboveAverage}${aboveCounter}」「${belowAverage}${belowCounter}」と書き、自分で数え直さない）
 - 数え方: 東京都・北海道・大阪府・京都府を含む集合を「N県」と数えない。上位・下位の集合は「上位5都道府県」「下位10都道府県」と書く（集合が県だけのときに限り「上位5県」でよい）
 
