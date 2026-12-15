@@ -1786,10 +1786,7 @@
         "configHash": "f10f8d93bd158876"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:occupational-accident-frequency-rate",

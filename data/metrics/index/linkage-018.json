@@ -24,10 +24,7 @@
         "configHash": "993f7a5b0c71ba08"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:new-graduate-scheduled-salary-college-male",
@@ -59,10 +56,7 @@
         "configHash": "2c21d9a23745e5a9"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:new-graduate-scheduled-salary-highschool-female",
@@ -94,10 +88,7 @@
         "configHash": "b782d0f5e85f3d26"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:new-graduate-scheduled-salary-highschool-male",
@@ -129,10 +120,7 @@
         "configHash": "855e58af47426af4"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:new-graduate-scheduled-salary-university-female",
@@ -164,10 +152,7 @@
         "configHash": "d68ec4fcb4c1a0a7"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "blog:new-graduate-scheduled-salary-university-male-prefecture-gap",
@@ -9791,10 +9776,7 @@
         "configHash": "33bd1cc0eb981a9b"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:occupation-salary",

@@ -79,3 +79,22 @@ describe("分母を宣言した指標は人口・面積の換算を重ねない"
     expect(rates.filter(([, config]) => config.calculation?.normalizationOptions).map(([key]) => key)).toEqual([]);
   });
 });
+
+/** 題か副題が平均値・1 単位あたりの値と名乗る指標。県の人口や面積で割っても意味のある量にならない */
+const AVERAGE_NAME = /平均|当たり|あたり|給与額$|給料月額$|死亡率$|度数率$|標準価格|^年間..日数$/;
+
+describe("換算の単位と対象 (LOCAL-DEBT-METRIC-NOTE-01)", () => {
+  const ratioOptions = Object.entries(METRICS_REGISTRY).flatMap(([key, config]) =>
+    (config.calculation?.normalizationOptions ?? []).filter(isAuthoredRatioOption).map((option) => ({ key, config, option }))
+  );
+
+  it("換算の単位は、元の単位で始まる (金額の指標が「件/10万人」と出ていた)", () => {
+    expect(ratioOptions.length).toBeGreaterThan(500);
+    expect(ratioOptions.filter(({ config, option }) => !option.unit.startsWith(`${config.unit}/`)).map(({ key, option }) => `${key}: ${option.unit}`)).toEqual([]);
+  });
+
+  it("平均値・1 単位あたりの値は、人口・面積で割る選択肢を持たない (平均年収が「万円/10万人」と出ていた)", () => {
+    const averages = ratioOptions.filter(({ config }) => AVERAGE_NAME.test(config.title) || AVERAGE_NAME.test(config.subtitle ?? ""));
+    expect([...new Set(averages.map(({ key }) => key))]).toEqual([]);
+  });
+});

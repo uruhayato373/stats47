@@ -32,18 +32,6 @@ export const averageHeightPrimarySchoolFifthGradeMale: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
-    "normalizationOptions": [
-      {
-        "denominator": { "kind": "population", "per": 100000 },
-        "unit": "cm/10万人",
-        "decimalPlaces": 1,
-      },
-      {
-        "denominator": { "kind": "area", "per": 100 },
-        "unit": "cm/100km²",
-        "decimalPlaces": 2,
-      },
-    ],
   },
   "isActive": true,
 };

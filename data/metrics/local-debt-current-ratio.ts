@@ -5,6 +5,7 @@ export const localDebtCurrentRatio: MetricConfig = {
   "key": "local-debt-current-ratio",
   "title": "地方債現在高の割合",
   "subtitle": "都道府県財政",
+  "note": "分子の地方債現在高は、満期一括償還の地方債を返すために減債基金へ積み立てた額を除いた残高である (地方財政状況調査の扱い)。このため、県が公表する県債残高から計算した割合より低くなることがある。",
   "unit": "％",
   "category": "administrativefinancial",
   "source": {

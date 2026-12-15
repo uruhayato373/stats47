@@ -9883,10 +9883,7 @@
         "configHash": "eb96632751df9750"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:governor-salary-prefecture",

@@ -83,12 +83,12 @@ export const urbanParksArea: MetricConfig = {
     "normalizationOptions": [
       {
         "denominator": { "kind": "population", "per": 100000 },
-        "unit": "件/10万人",
+        "unit": "ｈａ/10万人",
         "decimalPlaces": 1,
       },
       {
         "denominator": { "kind": "area", "per": 100 },
-        "unit": "件/100km²",
+        "unit": "ｈａ/100km²",
         "decimalPlaces": 2,
       },
     ],

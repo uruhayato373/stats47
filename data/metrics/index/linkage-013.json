@@ -241,9 +241,7 @@
         "configHash": "59235eff7bcae118"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "municipality-ranking:housing-floor-area",
@@ -3432,9 +3430,7 @@
         "configHash": "5b1c08efe4a78ad0"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "municipality-ranking:industrial-land-price",

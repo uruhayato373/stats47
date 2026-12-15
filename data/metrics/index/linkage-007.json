@@ -2201,10 +2201,7 @@
         "configHash": "d0f29a75f9b51824"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:construction-industry",
@@ -9633,10 +9630,7 @@
         "configHash": "1d8b89f3b8df52f0"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:employment-insurance-basic-benefit-average",
@@ -9668,10 +9662,7 @@
         "configHash": "6fca5208761d720b"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:employment-insurance-daily-basic-benefit-average",

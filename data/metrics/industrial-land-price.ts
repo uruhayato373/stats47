@@ -28,18 +28,6 @@ export const industrialLandPrice: MetricConfig = {
   "yearFormat": "calendar",
   "calculation": {
     "isCalculated": false,
-    "normalizationOptions": [
-      {
-        "denominator": { "kind": "population", "per": 100000 },
-        "unit": "円/m2/10万人",
-        "decimalPlaces": 2,
-      },
-      {
-        "denominator": { "kind": "area", "per": 100 },
-        "unit": "円/m2/100km²",
-        "decimalPlaces": 2,
-      },
-    ],
   },
   "seoTitle": "標準価格（平均価格）（工業地）",
   "isActive": true,

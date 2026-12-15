@@ -3112,10 +3112,7 @@
         "configHash": "eb96632751df9750"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:retirement-allowance-admin-prefecture",
@@ -3984,10 +3981,7 @@
         "configHash": "7f1d13538e8627e4"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "blog:rice-harvest-volume-prefecture-gap",
@@ -7329,10 +7323,7 @@
         "configHash": "4d244ea3c36db8da"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "area-theme:01000:occupation-salary",

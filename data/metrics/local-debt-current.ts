@@ -5,6 +5,8 @@ export const localDebtCurrent: MetricConfig = {
   "key": "local-debt-current",
   "title": "地方債現在高",
   "subtitle": "都道府県財政",
+  "description": "都道府県の普通会計が年度末に抱える地方債の残高。",
+  "note": "満期一括償還の地方債を返すために減債基金へ積み立てた額は、残高から除かれている (地方財政状況調査の扱い)。このため、県が公表する県債残高より小さくなることがある。",
   "unit": "千円",
   "category": "administrativefinancial",
   "source": {
@@ -36,12 +38,12 @@ export const localDebtCurrent: MetricConfig = {
     "normalizationOptions": [
       {
         "denominator": { "kind": "population", "per": 100000 },
-        "unit": "件/10万人",
+        "unit": "千円/10万人",
         "decimalPlaces": 1,
       },
       {
         "denominator": { "kind": "area", "per": 100 },
-        "unit": "件/100km²",
+        "unit": "千円/100km²",
         "decimalPlaces": 2,
       },
     ],

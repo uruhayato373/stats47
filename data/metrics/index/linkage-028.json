@@ -3196,10 +3196,7 @@
         "configHash": "6c2e37b41d65f66f"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:sole-proprietor-operating-profit",
@@ -3236,10 +3233,7 @@
         "configHash": "bef3b9fb05bfab14"
       },
       "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
+      "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "blog:sole-proprietor-sales-prefecture-gap",
