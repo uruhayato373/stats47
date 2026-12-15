@@ -36,6 +36,7 @@ export function ComparisonGrid({
             key={label}
             type="button"
             size="sm"
+            className="min-h-11"
             variant={byVersion === Boolean(i) ? 'default' : 'outline'}
             aria-pressed={byVersion === Boolean(i)}
             onClick={() => setByVersion(Boolean(i))}
@@ -46,6 +47,7 @@ export function ComparisonGrid({
         <Button
           type="button"
           size="sm"
+          className="min-h-11"
           variant="outline"
           onClick={() => setLatestFirst(!latestFirst)}
         >
@@ -110,7 +112,13 @@ export function ReviewPlayback({
         >
           <span>{count > 1 ? '動画をまとめて一時停止' : '動画を一時停止'}</span>
           {count > 1 && (
-            <Button type="button" size="sm" variant="outline" onClick={replay}>
+            <Button
+              type="button"
+              size="sm"
+              className="min-h-11"
+              variant="outline"
+              onClick={replay}
+            >
               一緒に再生
             </Button>
           )}
@@ -124,6 +132,7 @@ export function ReviewPlayback({
               key={s.seconds}
               variant="outline"
               size="sm"
+              className="min-h-11"
               type="button"
               onClick={() => seek(s.seconds)}
             >

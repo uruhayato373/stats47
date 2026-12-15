@@ -230,6 +230,16 @@ test('改善版では３位の長野と首位の70施設差を表示し、翌年
       createElement(History, { data: { ...data, revised }, t: 4 })
     );
   expect(frame(true)).toContain('70施設差');
+  for (let n = 0; n < 240; n++) {
+    const html = renderToStaticMarkup(
+      createElement(History, { data, t: n / 24 })
+    );
+    expect(html).not.toContain('opacity="0"');
+    for (const name of ['長野', '京都', '沖縄']) expect(html).toContain(name);
+  }
+  const five = renderToStaticMarkup(createElement(History, { data, t: 5 }));
+  expect(five).toContain('70施設差');
+  expect(five).toContain('2019年度');
   expect(frame(false)).toContain('44施設差');
   expect(frame(true).match(/？/g)).toHaveLength(3);
   history[3].values['20'] = 3900;
@@ -240,12 +250,16 @@ test('改善版は５５市町村のうち沖縄の２３を数え、千代田�
   const { mapFacts } = await import('../../features/sns-review/topics');
   const codes = new Set(
     Array.from({ length: 1741 }, (_, i) =>
-      String(i < 23 ? 47201 + i : 13101 + i)
+      String(i === 23 ? 46303 : i < 23 ? 47201 + i : 13101 + i)
     )
   );
   const values = Object.fromEntries(
     [...codes].map((c, i) => [c, i < 55 ? 15 : 12])
   );
+  expect(() => mapFacts('young-population-ratio', values, codes)).toThrow(
+    /三島村/
+  );
+  values['46303'] = 24.65;
   expect(mapFacts('young-population-ratio', values, codes)).toMatchObject({
     focusValue: 23,
     count: 55,

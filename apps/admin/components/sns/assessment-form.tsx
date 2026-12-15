@@ -25,7 +25,7 @@ export function AssessmentForm({
   const current = previous?.sha256 === sha256 ? previous : undefined;
   return (
     <Collapsible className="max-w-xs text-sm">
-      <CollapsibleTrigger className="cursor-pointer underline">
+      <CollapsibleTrigger className="min-h-11 cursor-pointer underline">
         {current
           ? judgments[current.result] + '・評価を編集'
           : previous

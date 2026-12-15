@@ -215,6 +215,13 @@ test('内部比較で同じ問いの画像・動画・着地先を確認でき�
   if(process.env.SNS_REVIEW_REQUIRED==='1')expect(mediaCount).toBe(30);
   await expect(panel.getByText('講評と変更点',{exact:true})).toHaveCount(8);
   await expect(panel.getByRole('group',{name:'比較の並べ方'})).toHaveCount(4);
+  const plans=panel.getByText('誘導と計測の確認（国内28日）',{exact:true});
+  await expect(plans).toHaveCount(4);
+  for(const plan of await plans.all())await plan.click();
+  await expect(panel.locator('details code').filter({hasText:'utm_source=x'})).toHaveCount(4);
+  await expect(panel.locator('details code').filter({hasText:'utm_source=instagram'})).toHaveCount(2);
+  await expect(panel.locator('a[href*="utm_"]')).toHaveCount(0);
+  expect(await panel.evaluate(el=>el.scrollWidth<=el.clientWidth+1)).toBe(true);
   if (mediaCount === 30) {
     const first=panel.locator('section').filter({hasText:'夜より昼の人口が多い街'}).first();
     const sources=()=>first.locator('img').evaluateAll(list=>list.map(el=>el.getAttribute('src')?.match(/(hook|edit)-[ab]/)?.[0]));

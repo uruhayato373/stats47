@@ -81,11 +81,15 @@ export function snsReferrals() {
       const {periodStart, periodEnd, rows} = readDomestic(base);
       if (current.periodStart !== periodStart || current.periodEnd !== periodEnd)
         throw Error("SNSのリンク別集計の期間が一致しません");
+      const seen = new Set<string>();
       return rows.map(r => {
         const source = String(r.sessionSource), campaign = String(r.sessionCampaignName), content = String(r.sessionManualAdContent);
         if (!["x", "instagram", "threads"].includes(source) || r.sessionMedium !== "social" ||
           ![r.sessionCampaignName,r.sessionManualAdContent].every(v => v != null && /^[a-zA-Z0-9][a-zA-Z0-9_-]*$/.test(String(v))))
           throw Error("SNSのUTM項目を確認できません");
+        const id = [source, campaign, content].join("/");
+        if(seen.has(id)) throw Error("SNSのUTM組み合わせが重複しています");
+        seen.add(id);
         return {source, campaign, content, sessions:Number(r.sessions), engaged:Number(r.engagedSessions), views:Number(r.screenPageViews)};
       }).sort((a,b) => b.views-a.views);
     });

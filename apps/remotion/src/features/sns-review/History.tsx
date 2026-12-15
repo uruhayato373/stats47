@@ -35,11 +35,18 @@ function time(t: number, length: number) {
   return { i, k: i === length - 1 ? 0 : k };
 }
 
-const raceTime = (t: number) => Math.max(0, t - 0.55);
+// Hold the third observation through the 5s review stop. Original trials retain their timing.
+const raceTime = (t: number, revised?: boolean) =>
+  revised
+    ? interpolate(t, [0.55, 3.75, 5.95, 7.35, 8.75], [0, 3.2, 4.8, 6.4, 8], {
+        extrapolateLeft: 'clamp',
+        extrapolateRight: 'clamp',
+      })
+    : Math.max(0, t - 0.55);
 export function raceCaption(data: StoryData, t: number) {
   if (!data.countRace || !data.history || t < 1.6) return data.headline;
   const history = data.history;
-  const { i, k } = time(raceTime(t), history.length);
+  const { i, k } = time(raceTime(t, data.revised), history.length);
   const current = k < 0.5 ? i : i + 1;
   const areas = races[data.countRace].areas;
   const leader = (s: Snapshot) =>
@@ -98,7 +105,14 @@ function MovingBars({
     next = standings(history[j], selection);
   const active = k < 0.5 ? i : j;
   const fixed = k < 0.5 ? now : next;
-  const alpha = Math.max(0, 1 - Math.min(k, 1 - k) / 0.15);
+  const alpha = revised ? 1 : Math.max(0, 1 - Math.min(k, 1 - k) / 0.15);
+  // Keep regions on fixed rows in the revised edition. Ranks and values change with the year.
+  const lanes = (rows: typeof fixed) =>
+    revised
+      ? selection.map((area) => rows.find((p) => p.code === area.code)!)
+      : rows;
+  const from = lanes(now),
+    to = lanes(next);
   const focus = fixed.find((p) => p.code === selection[0].code)!;
   const rival = focus.rank === 1 ? fixed[1] : focus;
   const gap = (fixed[0].value - rival.value).toLocaleString('ja-JP');
@@ -190,14 +204,28 @@ function MovingBars({
           )}
         </>
       )}
-      {fixed.map((p, m) => {
+      {lanes(fixed).map((p, m) => {
         const swap = now[m].code !== next[m].code;
         return (
           <g key={m} transform={`translate(70 ${lane(m)})`} fill={p.color}>
             <rect width={935} height={57} y={34} rx={9} fill={c.land} />
+            {revised && p.rank === 1 && (
+              <rect
+                x={195}
+                y={-64}
+                width={157}
+                height={85}
+                rx={16}
+                fill={p.color}
+              />
+            )}
             <text fontSize={62} opacity={swap ? alpha : 1}>
               {p.name}
-              <tspan x={208} opacity={alpha}>
+              <tspan
+                x={208}
+                opacity={alpha}
+                fill={revised && p.rank === 1 ? c.sea : undefined}
+              >
                 {p.rank}位
               </tspan>
             </text>
@@ -215,9 +243,9 @@ function MovingBars({
           </g>
         );
       })}
-      {now.map((p, m) => {
-        const dest = next.findIndex((q) => q.code === p.code);
-        const v = p.value + (next[dest].value - p.value) * k;
+      {from.map((p, m) => {
+        const dest = to.findIndex((q) => q.code === p.code);
+        const v = p.value + (to[dest].value - p.value) * k;
         return (
           <rect
             key={p.code}
@@ -402,7 +430,7 @@ export function History({ data, t }: { data: StoryData; t: number }) {
     return (
       <MovingBars
         history={history}
-        t={raceTime(t)}
+        t={raceTime(t, data.revised)}
         countRace={data.countRace}
         revised={data.revised}
       />

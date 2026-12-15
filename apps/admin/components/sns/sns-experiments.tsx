@@ -1,3 +1,4 @@
+import { judgments } from '@/lib/sns-assessment';
 import { ReviewPlayback, ComparisonGrid } from './review-playback';
 import { AssessmentForm } from './assessment-form';
 import Link from 'next/link';
@@ -8,7 +9,7 @@ import { snsExperiments } from '@/lib/server/sns-experiments';
 import { hasError } from '@/lib/server/state-io';
 
 const decision = {
-  pending: '審査待ち',
+  pending: '型の採用は未決定',
   hold: '保留',
   still: '静止画を採用',
   video: '動画を採用',
@@ -78,6 +79,46 @@ export function SnsExperiments() {
                 　{t.question}　{decision[t.review]}
               </h3>
               <p className="text-sm">{t.note}</p>
+              {t.guide && (
+                <div className="grid min-w-0 gap-2 text-sm">
+                  <p>
+                    <strong>
+                      {t.channel === 'x'
+                        ? 'Xの画像に添えるリンク'
+                        : 'Instagramのプロフィールから'}
+                      　
+                    </strong>
+                    {t.guide}
+                  </p>
+                  <details>
+                    <summary className="cursor-pointer py-3 underline">
+                      誘導と計測の確認（国内28日）
+                    </summary>
+                    <p>
+                      {t.channel === 'x'
+                        ? '案別のリンク。共有・再利用を含むリンク全体の数字です。'
+                        : '題材別に共用するリンク。各リールへの配分はしません。'}{' '}
+                      計測URLは設計の確認用です。実際のページは下の「着地先」で確認できます。
+                    </p>
+                    {t.links.map((link) => (
+                      <div key={link.url} className="mt-3">
+                        <p>
+                          <strong>{link.label}</strong>　{link.status}
+                        </p>
+                        <code className="block whitespace-normal break-all text-xs">
+                          {link.url}
+                        </code>
+                        {link.metrics && (
+                          <p>
+                            訪問 {link.metrics.sessions}　うち関与あり{' '}
+                            {link.metrics.engaged}　PV {link.metrics.views}
+                          </p>
+                        )}
+                      </div>
+                    ))}
+                  </details>
+                </div>
+              )}
               <ReviewPlayback
                 count={
                   t.variants.filter((v) => v.format === 'video' && v.sample)
@@ -141,6 +182,14 @@ export function SnsExperiments() {
                         <p className="max-w-xs text-sm leading-relaxed">
                           <strong>講評と変更点　</strong>
                           {v.critique}
+                        </p>
+                      )}
+                      {v.assessment && !v.stale && (
+                        <p className="max-w-xs text-sm leading-relaxed">
+                          <strong>
+                            審査　{judgments[v.assessment.result]}　
+                          </strong>
+                          {v.assessment.reason}
                         </p>
                       )}
                       {v.stale && (

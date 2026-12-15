@@ -28,12 +28,20 @@ export function mapFacts(
   );
   const count = matching.length;
   if (key === 'young-population-ratio') {
+    const mishima = values['46303'];
+    if (
+      mishima == null ||
+      !matching.includes('46303') ||
+      matching.some((c) => c !== '46303' && values[c]! >= mishima)
+    )
+      throw Error('三島村の順位を再確認');
     const okinawa = matching.filter(isOkinawaAreaCode).length;
     if (count !== 55 || okinawa !== 23 || codes.size !== 1741)
       throw Error('15歳未満人口の見出しと市区町村数を再確認');
     return {
       count,
       focusValue: okinawa,
+      highestShare: mishima,
       detail: `沖縄県に${okinawa}市町村　全国の該当数の${((okinawa / count) * 100).toFixed(1)}%`,
     };
   }

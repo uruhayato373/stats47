@@ -207,6 +207,11 @@
               "x",
               "instagram"
             ]
+          },
+          "guide": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
           }
         },
         "if": {
@@ -247,8 +252,14 @@
                       "headline"
                     ]
                   }
+                },
+                "metricKeys": {
+                  "maxItems": 1
                 }
-              }
+              },
+              "required": [
+                "guide"
+              ]
             },
             "else": {
               "properties": {

@@ -24,6 +24,7 @@ export type StoryData = {
   design?: string;
   revised?: boolean;
   focusValue?: number;
+  highestShare?: number;
   headline?: string;
   topic?: MapTopic;
   detail?: string;
@@ -207,7 +208,7 @@ function MapFocus({ data }: { data: StoryData }) {
       {kids ? (
         <>
           <text y={185} fontSize={38}>
-            全国の該当{data.count}市町村中
+            全国{data.count}市町村の{((value / data.count) * 100).toFixed(1)}%
           </text>
           {Array.from({ length: data.count }, (_, i) => (
             <circle
@@ -495,9 +496,11 @@ function Geography({
               </tspan>
             </text>
             {data.revised ? (
-              <text y={163} fontSize={45}>
+              <text y={151} fontSize={childrenMap ? 40 : 45}>
                 {childrenMap
-                  ? '沖縄県以外　' + (data.count - data.focusValue!) + '市町村'
+                  ? '全国１位　鹿児島県三島村　' +
+                    data.highestShare!.toFixed(2) +
+                    '%'
                   : '昼の人口が多い地域　' +
                     ((100 * data.count) / data.total).toFixed(1) +
                     '%'}
@@ -589,9 +592,16 @@ export function Frame({
     >
       <rect width={1080} height={1350} fill={theme.sea} />
       <rect x={68} y={46} width={51} height={12} fill={accent} />
-      <text x={141} y={68} fontSize={36} fill={accent}>
+      <text
+        x={141}
+        y={68}
+        fontSize={data.revised && data.topic ? 39 : 36}
+        fill={accent}
+      >
         {data.topic
-          ? `${data.year}年　${mapTopics[data.topic].title}　${mapTopics[data.topic].source}`
+          ? data.revised && data.topic === 'young-population-ratio'
+            ? data.year + '年　15歳未満の割合が15%以上　国勢調査'
+            : `${data.year}年　${mapTopics[data.topic].title}　${mapTopics[data.topic].source}`
           : data.history
             ? data.revised
               ? `${data.history[0].year}〜${data.year}年度　３地域の全国順位`
@@ -641,7 +651,17 @@ export function Frame({
           video={video || data.design === 'detail'}
         />
       )}
-      <text x={68} y={1304} fontSize={34} fill={theme.ink2}>
+      {data.revised && map && (
+        <text x={68} y={1324} fontSize={31} fill={theme.ink2}>
+          地図　国土交通省「国土数値情報」加工（2024・特別区2021）
+        </text>
+      )}
+      <text
+        x={68}
+        y={data.revised && map ? 1276 : 1304}
+        fontSize={34}
+        fill={theme.ink2}
+      >
         {data.topic
           ? mapTopics[data.topic].footer
           : map

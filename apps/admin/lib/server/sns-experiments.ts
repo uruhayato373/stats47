@@ -7,7 +7,9 @@ import { experimentResults } from '@stats47/ops/sns/lib/experiments.mjs';
 import { datasetPath } from '../../../../config/datasets.mjs';
 import { loadAll } from './posts-store';
 import { SITE } from './project-root';
-import { fileExists, readJson, statePath, wrap } from './state-io';
+import { buildUtmForDomain } from '@stats47/ops/sns/sns-utm.cjs';
+import { snsReferrals } from './sns-referrals';
+import { fileExists, hasError, readJson, statePath, wrap } from './state-io';
 
 export type Trial = {
   series: 'map' | 'race' | 'timeline' | 'life' | 'quiz';
@@ -19,6 +21,7 @@ export type Trial = {
   metricKeys: string[];
   review: 'pending' | 'hold' | 'still' | 'video' | 'both' | 'retired';
   note: string;
+  guide?: string;
   variants: {
     headline?: string;
     revisionOf?: string;
@@ -74,6 +77,69 @@ export function reviewSample(trial: Trial, variant: Trial['variants'][number]) {
   };
 }
 
+export function destination(key: string, series: Trial['series']) {
+  return SITE + (series === 'map' ? '/municipalities' : '') + '/ranking/' + key;
+}
+
+// A shared profile link is measured once per ranking. Never attach it to an individual reel.
+export function trialLinks(
+  trial: Trial,
+  report: ReturnType<typeof snsReferrals>
+) {
+  const platform = trial.channel;
+  if (!platform) return [];
+  const key = trial.metricKeys[0];
+  const map = platform === 'x';
+  const targets = map
+    ? trial.variants
+        .filter((v) => v.revisionOf)
+        .map((v) => ({
+          label: v.label,
+          content: v.id + '-' + trial.inputHash.slice(0, 12),
+        }))
+    : [{ label: 'プロフィール共用', content: 'profile' }];
+  return targets.map(({ label, content }) => {
+    const url = buildUtmForDomain({
+      platform,
+      canonicalUrl: destination(key, trial.series),
+      domain: map ? 'buzz-map' : 'ranking',
+      domainParams: map ? { ideaId: trial.ideaId } : { rankingKey: key },
+      variant: content,
+      pinned: false,
+    });
+    const campaign = new URL(url).searchParams.get('utm_campaign');
+    const link = { label, url };
+    if (hasError(report))
+      return { ...link, status: '国内集計を確認できません', metrics: null };
+    const { tagged, current } = report;
+    const period = current.periodStart + ' 〜 ' + current.periodEnd;
+    if (hasError(tagged))
+      return {
+        ...link,
+        status: period + '　リンク別集計に不備',
+        metrics: null,
+      };
+    if (!tagged)
+      return {
+        ...link,
+        status: period + '　リンク別集計は未取得',
+        metrics: null,
+      };
+    const metrics =
+      tagged.find(
+        (row) =>
+          row.source === platform &&
+          row.campaign === campaign &&
+          row.content === content
+      ) ?? null;
+    return {
+      ...link,
+      status: period + (metrics ? '' : '　該当行なし'),
+      metrics,
+    };
+  });
+}
+
 export function snsExperiments() {
   return wrap(() => {
     const { trials } = readJson<{ trials: Trial[] }>(
@@ -85,16 +151,14 @@ export function snsExperiments() {
       linked ? loadAll() : [],
       linked ? recordedSnsMetrics() : []
     );
+    const referrals = trials.some((t) => t.channel) ? snsReferrals() : null;
     return trials.map((trial) => ({
+      links: referrals ? trialLinks(trial, referrals) : [],
       ...trial,
       revision: sha(trial),
       destinations: trial.metricKeys.map((key) => ({
         key,
-        url:
-          SITE +
-          (trial.series === 'map' ? '/municipalities' : '') +
-          '/ranking/' +
-          key,
+        url: destination(key, trial.series),
       })),
       variants: trial.variants.map((variant) => {
         const sample = reviewSample(trial, variant);

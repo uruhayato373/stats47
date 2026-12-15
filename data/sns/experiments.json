@@ -10,7 +10,7 @@
         "day-time-population-ratio"
       ],
       "inputHash": "3356bc3afa18c0e28c522db1cdef403b34d108f9f32807895bfa1ffe56abae90",
-      "note": "Xの第１候補。Aを先に検討。千代田区の倍率を入口に、地図で周辺も比較。昼夜間人口比率が100%を超える地域に限定。通勤・通学による差で、観光客数とは区別する。",
+      "note": "Xの昼夜比較。千代田区の倍率を入口に、地図で周辺も比較。昼夜間人口比率が100%を超える地域に限定。通勤・通学による差で、観光客数とは区別する。",
       "review": "pending",
       "variants": [
         {
@@ -39,14 +39,15 @@
           "minutes": null,
           "postIds": [],
           "assessment": {
-            "result": "revise",
-            "reason": "独立審査で編集上は採用候補。13.55倍と全国の割合を区別できる。地図の加工元と境界年を補い、地元を調べる手順を添える。",
-            "reviewedAt": "2026-12-15T10:53:32.998Z",
-            "sha256": "5e6293069560e94dcb6b8600a07651f1cb77095ee3aa76d64f2f13d942d6406b",
+            "result": "keep",
+            "reason": "第一候補。千代田区の13.55倍を地図上の位置と昼夜の棒で確かめられる。自分の街の比率を探す動機がある。",
+            "reviewedAt": "2026-12-15T10:59:13.315Z",
+            "sha256": "fb8de91d4c6deade546cfb2a3857d6cc59a8f61f81280768b2db73c5450d36ed",
             "checks": [
               "accuracy",
               "readable",
-              "useful"
+              "useful",
+              "rights"
             ]
           }
         },
@@ -54,24 +55,26 @@
           "id": "edit-b",
           "format": "still",
           "label": "B・問い",
-          "headline": "あなたの街、昼の人口が多い？",
+          "headline": "千代田区、昼の人口は夜の何倍？",
           "revisionOf": "hook-b",
-          "critique": "旧版の「街は？」には578通りの答えがあり、どこから見ればよいか迷う。自分の街に絞り、千代田区の位置を示して読み取り例にした。",
+          "critique": "旧版の「街は？」には578通りの答えがあり、どこから見ればよいか迷う。千代田区に問いを絞り、地図と昼夜の棒で倍率を示した。",
           "minutes": null,
           "postIds": [],
           "assessment": {
-            "result": "revise",
-            "reason": "小さな自治体は全国図で判別できず、問いに答えられない。図だけでも答えられる全国の比率を問う。地図出典を補う。",
-            "reviewedAt": "2026-12-15T10:53:32.999Z",
-            "sha256": "0a32821e26ae14a9b4992dea6c03b9e93e01c7618788e79f68070cb98b51aec9",
+            "result": "keep",
+            "reason": "何倍かという問いと最大の数字が一致。地元との比較に進める。Aより答えを読むまで一手かかるため比較用。",
+            "reviewedAt": "2026-12-15T10:59:13.315Z",
+            "sha256": "85468254eec177301fde41a892de0565b71df21a639ab63b3807d57984535849",
             "checks": [
               "accuracy",
               "readable",
-              "useful"
+              "useful",
+              "rights"
             ]
           }
         }
-      ]
+      ],
+      "guide": "「自治体名」に地元の市区町村を入力。100%を超えると昼の人口が多い。隣の街も検索して比べる。千代田区の1,355.4%は約13.55倍。"
     },
     {
       "series": "race",
@@ -91,7 +94,7 @@
         "public-bath-count"
       ],
       "inputHash": "5af928f6f8388a30aae53c5d1a0482948a32b914162ba837c958537408b8278a",
-      "note": "Instagramの第１候補。改善Bは翌年を予想し、Aは僅差を見せる。1996年度の東京1,503か所、大阪1,502か所から始める。首位交代は1997年度と2018年度。一般公衆浴場の総数を比較。",
+      "note": "Instagramの銭湯数。改善Bは最終年度の首位を予想し、Aは僅差を見せる。1996年度の東京1,503か所、大阪1,502か所から始める。首位交代は1997年度と2018年度。一般公衆浴場の総数を比較。",
       "review": "pending",
       "variants": [
         {
@@ -120,12 +123,13 @@
           "minutes": null,
           "postIds": [],
           "assessment": {
-            "result": "revise",
-            "reason": "東京・大阪の僅差は明快だが5秒で数値が消える。年と値を同時に切り替える。",
-            "reviewedAt": "2026-12-15T10:53:32.999Z",
-            "sha256": "850828c6a8175bedc34e8c72540c49389009f69965d1679982385001e25b636a",
+            "result": "keep",
+            "reason": "第一候補。わずか１か所差から二度の首位交代へ進む。５秒でも東京・大阪の数と差が読め、地元の減少幅も確認したくなる。",
+            "reviewedAt": "2026-12-15T10:59:13.315Z",
+            "sha256": "30de7bddecdc3e9e063b28e2a9352ee745d1fe055dbe41786b8a9767ddf67c5d",
             "checks": [
               "accuracy",
+              "readable",
               "useful",
               "rights"
             ]
@@ -135,23 +139,26 @@
           "id": "edit-b",
           "format": "video",
           "label": "B・問い",
-          "headline": "銭湯の数、翌年の首位は？",
+          "headline": "銭湯の数、2023年度の首位は？",
           "revisionOf": "hook-b",
-          "critique": "旧版は最初の画面に答えが見える。1996年度から翌年度を予想してもらい、逆転した年度に地名と差を示す。",
+          "critique": "旧版は最初の画面に答えが見える。２度の逆転を経た最終年度の首位を問い、地域名と順位を常に示す。",
           "minutes": null,
           "postIds": [],
           "assessment": {
-            "result": "drop",
-            "reason": "翌年度は大阪、最終年度は東京。問いの答えと結末がずれる。5秒で順位も消える。",
-            "reviewedAt": "2026-12-15T10:53:32.999Z",
-            "sha256": "67632b118e641fadecf7e5b2b4ee46db9966f4261a99421ccde41a08f5823c50",
+            "result": "keep",
+            "reason": "2023年度の首位を問う冒頭と東京が首位の結末が一致。途中の大阪の逆転も追える。接戦を先に見せるAと比較する。",
+            "reviewedAt": "2026-12-15T10:59:13.315Z",
+            "sha256": "c6e3acfce2765888b02ec776498f172a55516706b3a86c404c512c1212a4c597",
             "checks": [
               "accuracy",
+              "readable",
+              "useful",
               "rights"
             ]
           }
         }
-      ]
+      ],
+      "guide": "「銭湯の数」のリンク先で「表」を選ぶ。年度を1997年度にすると大阪が１位。2023年度に戻して地元の数を比べる。"
     },
     {
       "series": "map",
@@ -163,7 +170,7 @@
         "young-population-ratio"
       ],
       "inputHash": "68cdac537ef6d00f3c5a23b4800179cf7eb02e79ed542e7063b90014a41b63ba",
-      "note": "Xの第２候補。Aを先に検討。改善版は沖縄にある市町村の数を示す案と尋ねる案を比較。15%は今回の比較基準で、全国平均ではない。年齢不詳を除く。",
+      "note": "Xの地域分布。改善版は沖縄への集中と、全国の該当数に占める沖縄の割合を問う案を比較。15%は今回の比較基準で、全国平均ではない。年齢不詳を除く。",
       "review": "pending",
       "variants": [
         {
@@ -192,14 +199,15 @@
           "minutes": null,
           "postIds": [],
           "assessment": {
-            "result": "revise",
-            "reason": "独立審査で編集上は採用候補。55のうち23を点で把握できる。対象の年齢条件を読みやすくし、地図の加工元と境界年を補う。",
-            "reviewedAt": "2026-12-15T10:53:33.000Z",
-            "sha256": "c41c3e67d12fe8f8c3abef27c5eec393a738960cc8c9cb3ce94bc4a3b253ff4d",
+            "result": "keep",
+            "reason": "第一候補。全国55市町村のうち23が沖縄県。点図と拡大図で集中が伝わり、沖縄県外の市町村にも関心が向く。",
+            "reviewedAt": "2026-12-15T10:59:13.316Z",
+            "sha256": "12da0257202c645830d6eee934148234d5de0b7dd6879226d2645a2ddbab737d",
             "checks": [
               "accuracy",
               "readable",
-              "useful"
+              "useful",
+              "rights"
             ]
           }
         },
@@ -207,23 +215,26 @@
           "id": "edit-b",
           "format": "still",
           "label": "B・問い",
-          "headline": "55市町村のうち沖縄はいくつ？",
+          "headline": "全国55市町村、沖縄だけで４割超？",
           "revisionOf": "hook-b",
-          "critique": "旧版の二つの15は年齢と割合を読み分けるのに時間がかかる。条件を上段に集め、地図と内訳で答えを照合できる問いにした。",
+          "critique": "旧版の二つの15は年齢と割合を読み分けるのに時間がかかる。条件を上段に集め、全国の該当数に占める沖縄の割合を問う。県外の例は全国１位の三島村で確認できる。",
           "minutes": null,
           "postIds": [],
           "assessment": {
-            "result": "drop",
-            "reason": "すぐ下に23とあり、数当てだけで終わる。沖縄以外の具体例を調べる理由が弱い。",
-            "reviewedAt": "2026-12-15T10:53:33.000Z",
-            "sha256": "638b24ff3fb06bbea833712ba93966e27d55d732a02fdad3036393506d10c50e",
+            "result": "keep",
+            "reason": "４割超の問いに41.8%と答え、分母も明示。23市町村と比率を見比べる必要があるので、Aを優先。",
+            "reviewedAt": "2026-12-15T10:59:13.316Z",
+            "sha256": "813870deed9a504733eff7be568d8d47762c24bcb1eed2ada80e895abc51ea6e",
             "checks": [
               "accuracy",
-              "readable"
+              "readable",
+              "useful",
+              "rights"
             ]
           }
         }
-      ]
+      ],
+      "guide": "「全都道府県」を沖縄県に変更。41市町村のうち15%以上の地域を確認。条件を解除し、自分の街を検索して全国１位の三島村と比較する。"
     },
     {
       "series": "race",
@@ -243,7 +254,7 @@
         "number-of-simple-lodging-facilities"
       ],
       "inputHash": "f01412afecd77500569d598282b62f652de403113137dc2850bea35b187c1de1",
-      "note": "Instagramの第２候補。改善Bは首位復帰を予想し、Aは順位の下落を見せる。2019年度の上位３府県は沖縄・京都・長野の順で１位と３位の差は70施設。施設数を宿泊者数と混同しない。",
+      "note": "Instagramの簡易宿所数。改善Bは最後の首位を予想し、Aは順位の下落を見せる。2019年度の上位３府県は沖縄・京都・長野の順で１位と３位の差は70施設。施設数を宿泊者数と混同しない。",
       "review": "pending",
       "variants": [
         {
@@ -266,18 +277,19 @@
           "id": "edit-a",
           "format": "video",
           "label": "A・数字",
-          "headline": "簡易宿所、長野が１位から３位へ",
+          "headline": "簡易宿所、長野が一時３位に",
           "revisionOf": "hook-a",
           "critique": "旧版の矢印は何の順位か不明で、３位になった時も１位と２位の差が出る。簡易宿所と明記し、その時点の１位と長野の差を示す。",
           "minutes": null,
           "postIds": [],
           "assessment": {
-            "result": "revise",
-            "reason": "長野の順位と70施設差を追えるが5秒時点では地域名も消える。3位の場面を長くし数値を残す。",
-            "reviewedAt": "2026-12-15T10:53:33.000Z",
-            "sha256": "98168644d93c661546401a124273da1485263d8ed161ce1b0098afbd11fead1e",
+            "result": "keep",
+            "reason": "一時３位という表現と首位復帰がつながる。2019年度の沖縄と長野の70施設差を５秒時点でも読める。",
+            "reviewedAt": "2026-12-15T10:59:13.316Z",
+            "sha256": "a680e44540344dc7ba454ba4bf7ac53cf3bbc21a75ce5b3d74b1c5815d0732c0",
             "checks": [
               "accuracy",
+              "readable",
               "useful",
               "rights"
             ]
@@ -287,23 +299,26 @@
           "id": "edit-b",
           "format": "video",
           "label": "B・問い",
-          "headline": "簡易宿所、長野は首位に戻る？",
+          "headline": "簡易宿所、最後の首位はどこ？",
           "revisionOf": "hook-b",
-          "critique": "旧版で長野を抜く２府県は冒頭で推測できる。長野の返り咲きを問い、３位の翌年度に１位へ戻る場面と結末を区別した。",
+          "critique": "旧版で長野を抜く２府県は冒頭で推測できる。最終年度の首位を問い、３位の翌年度に１位へ戻る場面と結末を区別した。",
           "minutes": null,
           "postIds": [],
           "assessment": {
-            "result": "drop",
-            "reason": "冒頭ですでに長野が首位なので、戻るかという問いが成立しにくい。5秒時点に地名もない。",
-            "reviewedAt": "2026-12-15T10:53:33.000Z",
-            "sha256": "71ae239ad5845b867bb30b46ac278e105e4f1d094c68e8504c604c978a53c68d",
+            "result": "keep",
+            "reason": "第一候補。最後の首位を問うため、長野が３位を経て復帰するまで追う理由がある。年度を変えて地元と比較できる。",
+            "reviewedAt": "2026-12-15T10:59:13.316Z",
+            "sha256": "9bea426487bf17abec97b19c3a4b93b3506316d1ef328a5d37d8efea262a3c0c",
             "checks": [
               "accuracy",
+              "readable",
+              "useful",
               "rights"
             ]
           }
         }
-      ]
+      ],
+      "guide": "「簡易宿所の数」のリンク先で「表」を選ぶ。2019年度の沖縄と長野の70施設差と、2020年度の首位を確認し、地元の順位を比べる。"
     },
     {
       "series": "map",

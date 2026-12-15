@@ -102,3 +102,46 @@ it('期間が異なるときにUTM集計だけを無効にする',async()=>{
     tagged:{error:expect.stringContaining('期間')},current:{periodStart:'2026-11-08'},
   });
 });
+
+it('UTMの同一組を二重集計せず、媒体集計だけを残す', async()=>{
+ const files=taggedFiles({rowCount:2});
+ const name=taggedBase+'.csv';
+ files[name]+='\nx,social,buzz-map-test,overview,3,0,5';
+ expect((await load(files)).snsReferrals()).toMatchObject({tagged:{error:expect.stringContaining('重複')},current:{periodEnd:'2026-12-05'}});
+});
+
+it('実際の4企画から6本を生成し、Xの2案とInstagram共用リンクを国内集計と照合する',async()=>{
+ const {trials}=await import('../../../../data/sns/experiments.json');
+ const {MEASUREMENT_REPORTS,measurementRow}=await import('@stats47/ops/metrics/lib/journey-ga4-reports.mjs');
+ const schema=MEASUREMENT_REPORTS['sns-inbound'];
+ const test=trials.filter(t=>t.channel) as import('@/lib/server/sns-experiments').Trial[];
+ const {trialLinks}=await import('@/lib/server/sns-experiments');
+ const links=test.flatMap(t=>trialLinks(t,{error:'no data'}));
+ expect(links).toHaveLength(6);
+ expect(new Set(links.map(l=>l.url)).size).toBe(6);
+ const rows=links.map(({url},i)=>{
+   const {pathname,searchParams:q}=new URL(url);
+   const source=q.get('utm_source');
+   expect(q.get('utm_medium')).toBe('social');
+   if(source==='x'){
+      expect(pathname).toMatch(/^\/municipalities\/ranking\//);
+      expect(q.get('utm_content')).toMatch(/^edit-[ab]-[a-f0-9]{12}$/);
+      expect(q.get('utm_campaign')).toMatch(/^buzz-map-/);
+   }else{
+      expect(source).toBe('instagram');
+      expect(q.get('utm_content')).toBe('profile');
+      expect(pathname).toBe('/ranking/'+q.get('utm_campaign'));
+   }
+   const row=measurementRow({sessionSource:source,sessionMedium:'social',sessionCampaignName:q.get('utm_campaign'),sessionManualAdContent:q.get('utm_content'),sessions:i,engagedSessions:0,screenPageViews:i*2},schema);
+   const cells=new Map(Object.entries(row));
+   return schema.columns.map((c:string)=>cells.get(c)).join(',');
+ });
+ const files=taggedFiles({rowCount:rows.length});
+ files[taggedBase+'.csv']=[schema.columns.join(','),...rows].join('\n');
+ const report=(await load(files)).snsReferrals();
+ const measured=test.flatMap(t=>trialLinks(t,report));
+ expect(measured.map(l=>l.metrics?.views)).toEqual([0,2,4,6,8,10]);
+ if('error' in report)throw Error(report.error);
+ expect(trialLinks(test[0],{...report,tagged:null})[0]).toMatchObject({metrics:null,status:expect.stringContaining('未取得')});
+ expect(trialLinks(test[0],{...report,tagged:[]})[0]).toMatchObject({metrics:null,status:expect.stringContaining('該当行なし')});
+});
