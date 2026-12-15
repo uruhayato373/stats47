@@ -215,7 +215,7 @@ test('内部比較で同じ問いの画像・動画・着地先を確認でき�
   if(process.env.SNS_REVIEW_REQUIRED==='1')expect(mediaCount).toBe(14);
   expect(mediaCount+await panel.getByText('この版の見本は未生成です。').count()).toBe(14);
   if (mediaCount) {
-    await panel.locator('summary').first().click();
+    await panel.getByRole('button',{name:/評価を記録|評価を編集|見本変更・再審査/}).first().click();
     await expect(panel.getByLabel('統計・年・地域と着地先が一致').first()).toBeVisible();
     await expect(panel.getByRole('button',{name:'評価を保存'})).toBeVisible();
   }

@@ -1,5 +1,6 @@
 import React from 'react';
 import { Easing, interpolate } from 'remotion';
+import { to2DigitPrefCode } from '@stats47/area/area-code';
 import { BUZZ_MAP_FONT, BUZZ_MAP_THEMES } from '../buzz-map/tokens';
 import { CHANGE_TILE_LAYOUT } from '../data-cards/tile-layout';
 import type { StoryData } from './Story';
@@ -11,6 +12,7 @@ const places = [
   { code: '27', name: '大阪', color: c.accentInfra },
   { code: '41', name: '佐賀', color: c.accentSocial },
 ];
+const saga = places[2];
 export type Snapshot = { year: number; values: Record<string, number> };
 function standings({ values }: Snapshot) {
   return places
@@ -200,7 +202,7 @@ function Race({
       <text x={68} y={1210} fontSize={45} fill={c.accentSocial}>
         {design === 'bars' && i < history.length - 1
           ? '舗装率（０〜100%）'
-          : `佐賀の全国順位　${standings(first).find((p) => p.code === '41')!.rank}位 → ${standings(last).find((p) => p.code === '41')!.rank}位`}
+          : `佐賀の全国順位　${standings(first).find((p) => p.code === saga.code)!.rank}位 → ${standings(last).find((p) => p.code === saga.code)!.rank}位`}
       </text>
     </>
   );
@@ -241,7 +243,7 @@ export function History({ data, t }: { data: StoryData; t: number }) {
               {data.design === 'tiles' ? (
                 <g transform="translate(116 311)">
                   {CHANGE_TILE_LAYOUT.map(([code, x, y]) => {
-                    const id = String(code).padStart(2, '0');
+                    const id = to2DigitPrefCode(code);
                     return (
                       <g key={id} transform={`translate(${70 * x} ${68 * y})`}>
                         <rect

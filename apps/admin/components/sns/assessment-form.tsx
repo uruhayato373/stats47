@@ -1,6 +1,7 @@
 'use client';
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@stats47/components';
 import { checks, judgments, type Assessment } from '@/lib/sns-assessment';
 
 export function AssessmentForm({
@@ -23,14 +24,16 @@ export function AssessmentForm({
   const [busy, setBusy] = useState(false);
   const current = previous?.sha256 === sha256 ? previous : undefined;
   return (
-    <details className="max-w-xs text-sm">
-      <summary className="cursor-pointer underline">
+    <Collapsible className="max-w-xs text-sm">
+      <CollapsibleTrigger className="cursor-pointer underline">
         {current
           ? judgments[current.result] + '・評価を編集'
           : previous
             ? '見本変更・再審査'
             : '評価を記録'}
-      </summary>
+      </CollapsibleTrigger>
+      {/* 閉じても書きかけの入力を残す */}
+      <CollapsibleContent keepMounted>
       {previous && (
         <p className="my-2 break-words">
           {current ? '前回' : '旧版'}　{previous.reviewedAt.slice(0, 10)}　
@@ -126,6 +129,7 @@ export function AssessmentForm({
         </button>
         <span role="status">{status}</span>
       </form>
-    </details>
+      </CollapsibleContent>
+    </Collapsible>
   );
 }

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@stats47/components';
 import { PanelCard } from '@/components/admin-ui';
 import { ErrorNote } from '@/components/ops/primitives';
 import { assetUrl } from '@/lib/server/post-trace';
@@ -54,10 +55,11 @@ export function SharedAssets() {
       title="過去の投稿で共有する素材"
       description={`保全済みの参照 ${data.archived} 件 ／ 内容別 ${data.unique} 点 ／ ハッシュ未記録 ${data.unknown} 件 ／ 素材欠損 ${data.missing} 件`}
     >
-      <details className="text-sm">
-        <summary className="cursor-pointer underline">
+      <Collapsible className="text-sm">
+        <CollapsibleTrigger className="cursor-pointer underline">
           同じ内容の素材 {data.shared.length} 組と使用先を確認
-        </summary>
+        </CollapsibleTrigger>
+        <CollapsibleContent>
         <p className="my-3">
           SHA-256
           が同じものをまとめて表示しています。投稿ごとの記録は維持します。
@@ -81,7 +83,8 @@ export function SharedAssets() {
             </div>
           );
         })}
-      </details>
+        </CollapsibleContent>
+      </Collapsible>
     </PanelCard>
   );
 }

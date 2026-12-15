@@ -1242,6 +1242,13 @@
       ]
     },
     {
+      "name": "SNS_REVIEW_REQUIRED",
+      "visibility": "server",
+      "contexts": [
+        "process"
+      ]
+    },
+    {
       "name": "SOURCE_REPAIR_PAYLOAD_B64",
       "visibility": "server",
       "contexts": [
