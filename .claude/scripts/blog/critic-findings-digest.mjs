@@ -21,7 +21,7 @@ import { insertCards } from "../../../packages/ops/src/gsc/lib/coverage-backlog.
 import { aggregateByType, LEDGER_DIRNAME, planPatternCards, readLedgerRows, renderLatest } from "./lib/critic-findings.mjs";
 
 const require = createRequire(import.meta.url);
-const { parseBacklog } = require("../../../packages/ops/src/management/backlog-lib.cjs");
+const { parseBacklog, openBacklogIds } = require("../../../packages/ops/src/management/backlog-lib.cjs");
 
 const PROJECT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..", "..");
 const BLOG_DIR = datasetDir("blog.operations");
@@ -36,7 +36,7 @@ const settings = { today, windowDays: CONFIG.windowDays, minArticles: CONFIG.min
 const aggregate = aggregateByType(rows, settings);
 
 const backlog = fs.readFileSync(BACKLOG, "utf8");
-const openIds = parseBacklog(backlog).map((card) => card.id).filter(Boolean);
+const openIds = openBacklogIds(parseBacklog(backlog));
 const cards = planPatternCards(aggregate, {
   ...settings,
   openIds,

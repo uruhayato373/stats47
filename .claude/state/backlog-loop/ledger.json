@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T23:07:39.307Z",
+  "updatedAt": "2026-12-15T06:45:16.874Z",
   "items": {
     "RANKING-ITEM-CITY-ONLY-01": {
       "class": "misconception-close",
@@ -15464,10 +15464,10 @@
       "completedAt": "2026-11-30T02:22:57.720Z"
     },
     "CRITIC-PATTERN-REGION": {
-      "class": "inbox-triage",
+      "class": "stale",
       "status": "completed",
-      "sourceFile": null,
-      "title": null,
+      "sourceFile": ".claude/todo/backlog.md",
+      "title": "critic の指摘「地域のくくり」が 4 本の記事で繰り返した。writer の規約か gate に入れる",
       "attempts": [
         {
           "at": "2026-11-30T02:22:57.776Z",
@@ -15506,6 +15506,25 @@
           "followUps": [
             "CRITIC-PATTERN-RECUR-01"
           ]
+        },
+        {
+          "at": "2026-12-15T06:45:16.700Z",
+          "runId": null,
+          "model": null,
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run test:backlog-loop",
+              "node --test .claude/scripts/lib/__tests__/critic-findings.test.mjs"
+            ],
+            "pass": true
+          },
+          "evidence": "12-05 の自動再起票を CRITIC-PATTERN-RECUR-01 に再統合。個別の追加作業なし。実データ再計算で親が開いているときの重複再起票は9→0。指摘記録は保持、品質対策は親で継続。",
+          "failReason": null,
+          "followUps": []
         }
       ],
       "quarantine": {
@@ -15513,14 +15532,20 @@
         "lastReason": null,
         "since": null
       },
-      "reclassifiedFrom": [],
-      "completedAt": "2026-11-30T02:23:18.446Z"
+      "reclassifiedFrom": [
+        {
+          "from": "inbox-triage",
+          "to": "stale",
+          "at": "2026-12-15T06:45:16.700Z"
+        }
+      ],
+      "completedAt": "2026-12-15T06:45:16.700Z"
     },
     "CRITIC-PATTERN-CHART-TEXT": {
-      "class": "inbox-triage",
+      "class": "stale",
       "status": "completed",
-      "sourceFile": null,
-      "title": null,
+      "sourceFile": ".claude/todo/backlog.md",
+      "title": "critic の指摘「図と本文」が 4 本の記事で繰り返した。writer の規約か gate に入れる",
       "attempts": [
         {
           "at": "2026-11-30T02:22:57.833Z",
@@ -15539,6 +15564,25 @@
           "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
           "failReason": null,
           "followUps": []
+        },
+        {
+          "at": "2026-12-15T06:45:16.726Z",
+          "runId": null,
+          "model": null,
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run test:backlog-loop",
+              "node --test .claude/scripts/lib/__tests__/critic-findings.test.mjs"
+            ],
+            "pass": true
+          },
+          "evidence": "12-05 の自動再起票を CRITIC-PATTERN-RECUR-01 に再統合。個別の追加作業なし。実データ再計算で親が開いているときの重複再起票は9→0。指摘記録は保持、品質対策は親で継続。",
+          "failReason": null,
+          "followUps": []
         }
       ],
       "quarantine": {
@@ -15546,14 +15590,20 @@
         "lastReason": null,
         "since": null
       },
-      "reclassifiedFrom": [],
-      "completedAt": "2026-11-30T02:22:57.833Z"
+      "reclassifiedFrom": [
+        {
+          "from": "inbox-triage",
+          "to": "stale",
+          "at": "2026-12-15T06:45:16.726Z"
+        }
+      ],
+      "completedAt": "2026-12-15T06:45:16.726Z"
     },
     "CRITIC-PATTERN-YEAR": {
-      "class": "inbox-triage",
+      "class": "stale",
       "status": "completed",
-      "sourceFile": null,
-      "title": null,
+      "sourceFile": ".claude/todo/backlog.md",
+      "title": "critic の指摘「年の食い違い」が 3 本の記事で繰り返した。writer の規約か gate に入れる",
       "attempts": [
         {
           "at": "2026-11-30T02:22:57.890Z",
@@ -15572,6 +15622,25 @@
           "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
           "failReason": null,
           "followUps": []
+        },
+        {
+          "at": "2026-12-15T06:45:16.674Z",
+          "runId": null,
+          "model": null,
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run test:backlog-loop",
+              "node --test .claude/scripts/lib/__tests__/critic-findings.test.mjs"
+            ],
+            "pass": true
+          },
+          "evidence": "12-05 の自動再起票を CRITIC-PATTERN-RECUR-01 に再統合。個別の追加作業なし。実データ再計算で親が開いているときの重複再起票は9→0。指摘記録は保持、品質対策は親で継続。",
+          "failReason": null,
+          "followUps": []
         }
       ],
       "quarantine": {
@@ -15579,14 +15648,20 @@
         "lastReason": null,
         "since": null
       },
-      "reclassifiedFrom": [],
-      "completedAt": "2026-11-30T02:22:57.890Z"
+      "reclassifiedFrom": [
+        {
+          "from": "inbox-triage",
+          "to": "stale",
+          "at": "2026-12-15T06:45:16.674Z"
+        }
+      ],
+      "completedAt": "2026-12-15T06:45:16.674Z"
     },
     "CRITIC-PATTERN-STRUCTURE": {
-      "class": "inbox-triage",
+      "class": "stale",
       "status": "completed",
-      "sourceFile": null,
-      "title": null,
+      "sourceFile": ".claude/todo/backlog.md",
+      "title": "critic の指摘「構成・冗長」が 5 本の記事で繰り返した。writer の規約か gate に入れる",
       "attempts": [
         {
           "at": "2026-11-30T02:22:57.948Z",
@@ -15605,6 +15680,25 @@
           "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
           "failReason": null,
           "followUps": []
+        },
+        {
+          "at": "2026-12-15T06:45:16.775Z",
+          "runId": null,
+          "model": null,
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run test:backlog-loop",
+              "node --test .claude/scripts/lib/__tests__/critic-findings.test.mjs"
+            ],
+            "pass": true
+          },
+          "evidence": "12-05 の自動再起票を CRITIC-PATTERN-RECUR-01 に再統合。個別の追加作業なし。実データ再計算で親が開いているときの重複再起票は9→0。指摘記録は保持、品質対策は親で継続。",
+          "failReason": null,
+          "followUps": []
         }
       ],
       "quarantine": {
@@ -15612,14 +15706,20 @@
         "lastReason": null,
         "since": null
       },
-      "reclassifiedFrom": [],
-      "completedAt": "2026-11-30T02:22:57.948Z"
+      "reclassifiedFrom": [
+        {
+          "from": "inbox-triage",
+          "to": "stale",
+          "at": "2026-12-15T06:45:16.775Z"
+        }
+      ],
+      "completedAt": "2026-12-15T06:45:16.775Z"
     },
     "CRITIC-PATTERN-VALUE": {
-      "class": "inbox-triage",
+      "class": "stale",
       "status": "completed",
-      "sourceFile": null,
-      "title": null,
+      "sourceFile": ".claude/todo/backlog.md",
+      "title": "critic の指摘「数値・順位の食い違い」が 5 本の記事で繰り返した。writer の規約か gate に入れる",
       "attempts": [
         {
           "at": "2026-11-30T02:22:58.006Z",
@@ -15638,6 +15738,25 @@
           "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
           "failReason": null,
           "followUps": []
+        },
+        {
+          "at": "2026-12-15T06:45:16.751Z",
+          "runId": null,
+          "model": null,
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run test:backlog-loop",
+              "node --test .claude/scripts/lib/__tests__/critic-findings.test.mjs"
+            ],
+            "pass": true
+          },
+          "evidence": "12-05 の自動再起票を CRITIC-PATTERN-RECUR-01 に再統合。個別の追加作業なし。実データ再計算で親が開いているときの重複再起票は9→0。指摘記録は保持、品質対策は親で継続。",
+          "failReason": null,
+          "followUps": []
         }
       ],
       "quarantine": {
@@ -15645,14 +15764,20 @@
         "lastReason": null,
         "since": null
       },
-      "reclassifiedFrom": [],
-      "completedAt": "2026-11-30T02:22:58.006Z"
+      "reclassifiedFrom": [
+        {
+          "from": "inbox-triage",
+          "to": "stale",
+          "at": "2026-12-15T06:45:16.751Z"
+        }
+      ],
+      "completedAt": "2026-12-15T06:45:16.751Z"
     },
     "CRITIC-PATTERN-DEFINITION": {
-      "class": "inbox-triage",
+      "class": "stale",
       "status": "completed",
-      "sourceFile": null,
-      "title": null,
+      "sourceFile": ".claude/todo/backlog.md",
+      "title": "critic の指摘「定義の取り違え」が 12 本の記事で繰り返した。writer の規約か gate に入れる",
       "attempts": [
         {
           "at": "2026-11-30T02:22:58.064Z",
@@ -15671,6 +15796,25 @@
           "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
           "failReason": null,
           "followUps": []
+        },
+        {
+          "at": "2026-12-15T06:45:16.874Z",
+          "runId": null,
+          "model": null,
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run test:backlog-loop",
+              "node --test .claude/scripts/lib/__tests__/critic-findings.test.mjs"
+            ],
+            "pass": true
+          },
+          "evidence": "12-05 の自動再起票を CRITIC-PATTERN-RECUR-01 に再統合。個別の追加作業なし。実データ再計算で親が開いているときの重複再起票は9→0。指摘記録は保持、品質対策は親で継続。",
+          "failReason": null,
+          "followUps": []
         }
       ],
       "quarantine": {
@@ -15678,14 +15822,20 @@
         "lastReason": null,
         "since": null
       },
-      "reclassifiedFrom": [],
-      "completedAt": "2026-11-30T02:22:58.064Z"
+      "reclassifiedFrom": [
+        {
+          "from": "inbox-triage",
+          "to": "stale",
+          "at": "2026-12-15T06:45:16.874Z"
+        }
+      ],
+      "completedAt": "2026-12-15T06:45:16.874Z"
     },
     "CRITIC-PATTERN-READER-VALUE": {
-      "class": "inbox-triage",
+      "class": "stale",
       "status": "completed",
-      "sourceFile": null,
-      "title": null,
+      "sourceFile": ".claude/todo/backlog.md",
+      "title": "critic の指摘「読者価値」が 6 本の記事で繰り返した。writer の規約か gate に入れる",
       "attempts": [
         {
           "at": "2026-11-30T02:22:58.121Z",
@@ -15704,6 +15854,25 @@
           "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
           "failReason": null,
           "followUps": []
+        },
+        {
+          "at": "2026-12-15T06:45:16.800Z",
+          "runId": null,
+          "model": null,
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run test:backlog-loop",
+              "node --test .claude/scripts/lib/__tests__/critic-findings.test.mjs"
+            ],
+            "pass": true
+          },
+          "evidence": "12-05 の自動再起票を CRITIC-PATTERN-RECUR-01 に再統合。個別の追加作業なし。実データ再計算で親が開いているときの重複再起票は9→0。指摘記録は保持、品質対策は親で継続。",
+          "failReason": null,
+          "followUps": []
         }
       ],
       "quarantine": {
@@ -15711,14 +15880,20 @@
         "lastReason": null,
         "since": null
       },
-      "reclassifiedFrom": [],
-      "completedAt": "2026-11-30T02:22:58.121Z"
+      "reclassifiedFrom": [
+        {
+          "from": "inbox-triage",
+          "to": "stale",
+          "at": "2026-12-15T06:45:16.800Z"
+        }
+      ],
+      "completedAt": "2026-12-15T06:45:16.800Z"
     },
     "CRITIC-PATTERN-CAUSAL": {
-      "class": "inbox-triage",
+      "class": "stale",
       "status": "completed",
-      "sourceFile": null,
-      "title": null,
+      "sourceFile": ".claude/todo/backlog.md",
+      "title": "critic の指摘「原因の断定」が 10 本の記事で繰り返した。writer の規約か gate に入れる",
       "attempts": [
         {
           "at": "2026-11-30T02:22:58.180Z",
@@ -15737,6 +15912,25 @@
           "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
           "failReason": null,
           "followUps": []
+        },
+        {
+          "at": "2026-12-15T06:45:16.849Z",
+          "runId": null,
+          "model": null,
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run test:backlog-loop",
+              "node --test .claude/scripts/lib/__tests__/critic-findings.test.mjs"
+            ],
+            "pass": true
+          },
+          "evidence": "12-05 の自動再起票を CRITIC-PATTERN-RECUR-01 に再統合。個別の追加作業なし。実データ再計算で親が開いているときの重複再起票は9→0。指摘記録は保持、品質対策は親で継続。",
+          "failReason": null,
+          "followUps": []
         }
       ],
       "quarantine": {
@@ -15744,14 +15938,20 @@
         "lastReason": null,
         "since": null
       },
-      "reclassifiedFrom": [],
-      "completedAt": "2026-11-30T02:22:58.180Z"
+      "reclassifiedFrom": [
+        {
+          "from": "inbox-triage",
+          "to": "stale",
+          "at": "2026-12-15T06:45:16.849Z"
+        }
+      ],
+      "completedAt": "2026-12-15T06:45:16.849Z"
     },
     "CRITIC-PATTERN-TITLE-PROMISE": {
-      "class": "inbox-triage",
+      "class": "stale",
       "status": "completed",
-      "sourceFile": null,
-      "title": null,
+      "sourceFile": ".claude/todo/backlog.md",
+      "title": "critic の指摘「タイトル・約束」が 9 本の記事で繰り返した。writer の規約か gate に入れる",
       "attempts": [
         {
           "at": "2026-11-30T02:22:58.238Z",
@@ -15770,6 +15970,25 @@
           "evidence": "同じ原因 (格上げ後の再発) の 9 枚を CRITIC-PATTERN-RECUR-01 へ統合した。critic-findings-digest.mjs は promotedAt より後だけを数え、critic-finding-types.json の promotedAt は 11-14/11-23",
           "failReason": null,
           "followUps": []
+        },
+        {
+          "at": "2026-12-15T06:45:16.824Z",
+          "runId": null,
+          "model": null,
+          "effort": null,
+          "outcome": "completed",
+          "turns": null,
+          "costUsd": null,
+          "gate": {
+            "commands": [
+              "npm run test:backlog-loop",
+              "node --test .claude/scripts/lib/__tests__/critic-findings.test.mjs"
+            ],
+            "pass": true
+          },
+          "evidence": "12-05 の自動再起票を CRITIC-PATTERN-RECUR-01 に再統合。個別の追加作業なし。実データ再計算で親が開いているときの重複再起票は9→0。指摘記録は保持、品質対策は親で継続。",
+          "failReason": null,
+          "followUps": []
         }
       ],
       "quarantine": {
@@ -15777,8 +15996,14 @@
         "lastReason": null,
         "since": null
       },
-      "reclassifiedFrom": [],
-      "completedAt": "2026-11-30T02:22:58.238Z"
+      "reclassifiedFrom": [
+        {
+          "from": "inbox-triage",
+          "to": "stale",
+          "at": "2026-12-15T06:45:16.824Z"
+        }
+      ],
+      "completedAt": "2026-12-15T06:45:16.824Z"
     },
     "GSC-COV-SITEMAP-20261128": {
       "class": "mechanical-gate",

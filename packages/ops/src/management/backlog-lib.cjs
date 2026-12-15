@@ -442,6 +442,24 @@ function pickTasks(cards, opts = {}) {
   };
 }
 
+/** 起票時だけ、親が引き受けたIDも既存とする。担当・完了・件数には親の実カードしか使わない。 */
+function openBacklogIds(cards) {
+  const ids = new Set();
+  for (const card of cards) {
+    if (!card.id) continue;
+    ids.add(card.id);
+    const fenced = fenceTracker();
+    for (const line of card.body.split('\n')) {
+      if (fenced(line) || !line.startsWith('- **統合対象** ')) continue;
+      for (const id of line.slice('- **統合対象** '.length).trim().split(/\s+/)) {
+        if (!ID_PATTERN.test(id)) throw new Error(`${card.id} の統合対象が不正: ${id}`);
+        ids.add(id);
+      }
+    }
+  }
+  return ids;
+}
+
 /** 対話で扱うレビューの引継ぎ。自動実行の許可には使わない。優先度と段内の順番は原票から読む。 */
 function reviewHandoffs(cards, { agents, ledgerItems, quarantined }) {
   const rows = [];
@@ -495,6 +513,7 @@ module.exports = {
   findAnnualOrphanHeadings,
   partitionByDue,
   cardsDueWithin,
+  openBacklogIds,
   reviewHandoffs,
   pickTasks,
 };

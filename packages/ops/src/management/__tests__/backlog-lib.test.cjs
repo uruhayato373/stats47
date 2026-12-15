@@ -12,12 +12,24 @@ const {
   parseTagLine,
   splitHeadingId,
   parseBacklog,
+  openBacklogIds,
   reviewHandoffs,
   findOrphanHeadings,
   pickTasks,
 } = require('../backlog-lib.cjs');
 
 const handoffLine = '- **引継ぎ** [S] `theme-designer` 先頭の指標を照合する';
+
+test('統合先が開いている間だけ明示した子の再起票を止め、例示や本文の参照は対象にしない', () => {
+  const cards = parseBacklog([
+    '## 🟡 中', '### [PARENT-01] 複数の型の再発を止める',
+    '- **統合対象** CHILD-A CHILD-B', '関連 CHILD-C',
+    '~~~', '- **統合対象** CHILD-D', '~~~', '### [OTHER-01] 他の型',
+  ].join('\n'));
+  assert.deepStrictEqual([...openBacklogIds(cards)], ['PARENT-01', 'CHILD-A', 'CHILD-B', 'OTHER-01']);
+  assert.deepStrictEqual([...openBacklogIds(cards.slice(1))], ['OTHER-01']);
+  assert.throws(() => openBacklogIds([{ id: 'PARENT-01', body: '- **統合対象** ?' }]), /統合対象/);
+});
 function handoffCard(id, tags = '[実行:対話]', note = handoffLine) {
   return `### [${id}] テーマの点検\nタグ: [UI・UX] ${tags} [期日:2026-12-19]\n\n${note}\n`;
 }

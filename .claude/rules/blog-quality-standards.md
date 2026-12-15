@@ -146,9 +146,11 @@ REVISE の指摘は執筆側 (headless の author か article-writer) が修正�
 critic の指摘には型 (`[型:<key>]`、語彙は `.claude/config/critic-finding-types.json`) を付け、review.md を書いた直後に
 `record-critic-findings.mjs` で日付ごとの台帳 `data/blog/critic-findings/<date>.jsonl` に BLOCK・MAJOR を残す (2026-10-29 に 1 ファイルから分けた。MINOR は集計に使わないので残さない) (公開時の outbox 掃除の直前にも CI が記録する)。
 headless の経路は語彙を critic の prompt に渡し、`write-blog-headless.ts` が review.md を書くたびに記録する。
-日次の `critic-findings-digest.mjs` が型ごとに数え、窓 (既定 56 日) の中で同じ型の BLOCK/MAJOR が 3 本以上の記事に
+週次監査の `critic-findings-digest.mjs` が型ごとに数え、窓 (既定 56 日) の中で同じ型の BLOCK/MAJOR が 3 本以上の記事に
 出たら、backlog に `CRITIC-PATTERN-<型>` のカードを起票する。カードは「機械で判定できるなら gate、できなければ
 本規約と writer の指示」へ格上げして閉じ、config の `promotedAt` に日付を書く (以後はその日より後の再発だけを数える)。
+複数の型を一つの対策にまとめるときは、親の本文に `- **統合対象** CRITIC-PATTERN-YEAR CRITIC-PATTERN-VALUE` のように半角空白でIDを並べる。
+親が開いている間だけ、その型の再起票を省く。指摘と記事数は集計し続け、親を閉じた後の再発は通常どおり判定する。
 
 - **なぜ**: review.md は公開時に消え、REVISE の review.md は再審で上書きされる。2026-10-07 の 22 本の書き直しでは、
   関連記事の紹介・地域のくくり・相関の向きなど同じ型の指摘が毎回 critic の目視で見つかり、規約にも gate にも戻らなかった。
