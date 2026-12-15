@@ -1,0 +1,21 @@
+{
+  "kind": "estat",
+  "statsDataId": "0004068336",
+  "params": {
+    "statsDataIds": [
+      "0004068336"
+    ],
+    "item": "製造品出荷額等",
+    "year": "2024",
+    "axis": "産業分類 × 都道府県"
+  },
+  "sourceName": "経済構造実態調査",
+  "year": "2024",
+  "scope": "全事業所",
+  "restore": "gh workflow run estat-muni-industry.yml --ref develop -f stats_data_ids=0004068336 -f areas=all",
+  "fetchedAt": "2026-12-16",
+  "unit": "億円",
+  "sourceUnit": "百万円",
+  "label": "輸送用機械の製造品出荷額等",
+  "transform": "産業中分類31の値を百万円÷100で億円に換算。47都道府県すべて公表値"
+}
