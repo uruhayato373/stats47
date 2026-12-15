@@ -37,7 +37,18 @@
           "revisionOf": "hook-a",
           "critique": "旧版では全国の33.2%が最大で、13倍の意味を下端まで探す。千代田区の昼と夜を同じ尺度の棒で示し、地図の全国集計と分けた。",
           "minutes": null,
-          "postIds": []
+          "postIds": [],
+          "assessment": {
+            "result": "revise",
+            "reason": "独立審査で編集上は採用候補。13.55倍と全国の割合を区別できる。地図の加工元と境界年を補い、地元を調べる手順を添える。",
+            "reviewedAt": "2026-12-15T10:53:32.998Z",
+            "sha256": "5e6293069560e94dcb6b8600a07651f1cb77095ee3aa76d64f2f13d942d6406b",
+            "checks": [
+              "accuracy",
+              "readable",
+              "useful"
+            ]
+          }
         },
         {
           "id": "edit-b",
@@ -47,7 +58,18 @@
           "revisionOf": "hook-b",
           "critique": "旧版の「街は？」には578通りの答えがあり、どこから見ればよいか迷う。自分の街に絞り、千代田区の位置を示して読み取り例にした。",
           "minutes": null,
-          "postIds": []
+          "postIds": [],
+          "assessment": {
+            "result": "revise",
+            "reason": "小さな自治体は全国図で判別できず、問いに答えられない。図だけでも答えられる全国の比率を問う。地図出典を補う。",
+            "reviewedAt": "2026-12-15T10:53:32.999Z",
+            "sha256": "0a32821e26ae14a9b4992dea6c03b9e93e01c7618788e79f68070cb98b51aec9",
+            "checks": [
+              "accuracy",
+              "readable",
+              "useful"
+            ]
+          }
         }
       ]
     },
@@ -96,7 +118,18 @@
           "revisionOf": "hook-a",
           "critique": "旧版の見出しだけでは何の差か分からず、ほぼ同じ長さの棒からは僅差が読めない。銭湯と明記し、東京と大阪の差を年度の横に出した。",
           "minutes": null,
-          "postIds": []
+          "postIds": [],
+          "assessment": {
+            "result": "revise",
+            "reason": "東京・大阪の僅差は明快だが5秒で数値が消える。年と値を同時に切り替える。",
+            "reviewedAt": "2026-12-15T10:53:32.999Z",
+            "sha256": "850828c6a8175bedc34e8c72540c49389009f69965d1679982385001e25b636a",
+            "checks": [
+              "accuracy",
+              "useful",
+              "rights"
+            ]
+          }
         },
         {
           "id": "edit-b",
@@ -106,7 +139,17 @@
           "revisionOf": "hook-b",
           "critique": "旧版は最初の画面に答えが見える。1996年度から翌年度を予想してもらい、逆転した年度に地名と差を示す。",
           "minutes": null,
-          "postIds": []
+          "postIds": [],
+          "assessment": {
+            "result": "drop",
+            "reason": "翌年度は大阪、最終年度は東京。問いの答えと結末がずれる。5秒で順位も消える。",
+            "reviewedAt": "2026-12-15T10:53:32.999Z",
+            "sha256": "67632b118e641fadecf7e5b2b4ee46db9966f4261a99421ccde41a08f5823c50",
+            "checks": [
+              "accuracy",
+              "rights"
+            ]
+          }
         }
       ]
     },
@@ -147,7 +190,18 @@
           "revisionOf": "hook-a",
           "critique": "旧版の55と23は単位がなく、全国に占める3.2%と沖縄の比率を混同しやすい。市町村を明記し、該当55の内訳を図にした。",
           "minutes": null,
-          "postIds": []
+          "postIds": [],
+          "assessment": {
+            "result": "revise",
+            "reason": "独立審査で編集上は採用候補。55のうち23を点で把握できる。対象の年齢条件を読みやすくし、地図の加工元と境界年を補う。",
+            "reviewedAt": "2026-12-15T10:53:33.000Z",
+            "sha256": "c41c3e67d12fe8f8c3abef27c5eec393a738960cc8c9cb3ce94bc4a3b253ff4d",
+            "checks": [
+              "accuracy",
+              "readable",
+              "useful"
+            ]
+          }
         },
         {
           "id": "edit-b",
@@ -157,7 +211,17 @@
           "revisionOf": "hook-b",
           "critique": "旧版の二つの15は年齢と割合を読み分けるのに時間がかかる。条件を上段に集め、地図と内訳で答えを照合できる問いにした。",
           "minutes": null,
-          "postIds": []
+          "postIds": [],
+          "assessment": {
+            "result": "drop",
+            "reason": "すぐ下に23とあり、数当てだけで終わる。沖縄以外の具体例を調べる理由が弱い。",
+            "reviewedAt": "2026-12-15T10:53:33.000Z",
+            "sha256": "638b24ff3fb06bbea833712ba93966e27d55d732a02fdad3036393506d10c50e",
+            "checks": [
+              "accuracy",
+              "readable"
+            ]
+          }
         }
       ]
     },
@@ -206,7 +270,18 @@
           "revisionOf": "hook-a",
           "critique": "旧版の矢印は何の順位か不明で、３位になった時も１位と２位の差が出る。簡易宿所と明記し、その時点の１位と長野の差を示す。",
           "minutes": null,
-          "postIds": []
+          "postIds": [],
+          "assessment": {
+            "result": "revise",
+            "reason": "長野の順位と70施設差を追えるが5秒時点では地域名も消える。3位の場面を長くし数値を残す。",
+            "reviewedAt": "2026-12-15T10:53:33.000Z",
+            "sha256": "98168644d93c661546401a124273da1485263d8ed161ce1b0098afbd11fead1e",
+            "checks": [
+              "accuracy",
+              "useful",
+              "rights"
+            ]
+          }
         },
         {
           "id": "edit-b",
@@ -216,7 +291,17 @@
           "revisionOf": "hook-b",
           "critique": "旧版で長野を抜く２府県は冒頭で推測できる。長野の返り咲きを問い、３位の翌年度に１位へ戻る場面と結末を区別した。",
           "minutes": null,
-          "postIds": []
+          "postIds": [],
+          "assessment": {
+            "result": "drop",
+            "reason": "冒頭ですでに長野が首位なので、戻るかという問いが成立しにくい。5秒時点に地名もない。",
+            "reviewedAt": "2026-12-15T10:53:33.000Z",
+            "sha256": "71ae239ad5845b867bb30b46ac278e105e4f1d094c68e8504c604c978a53c68d",
+            "checks": [
+              "accuracy",
+              "rights"
+            ]
+          }
         }
       ]
     },
