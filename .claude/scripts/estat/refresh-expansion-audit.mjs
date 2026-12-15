@@ -12,13 +12,13 @@ const dir = fs.mkdtempSync(path.join(os.tmpdir(), "ssds-audit-"));
 const file = name => path.join(dir, name + ".json");
 const read = name => JSON.parse(fs.readFileSync(file(name), "utf8"));
 const run = (script, ...args) => execFileSync(process.execPath, [
-  "--import", "tsx", path.join(import.meta.dirname, script + ".mjs"), ...args,
+  "--import", "tsx", path.join(import.meta.dirname, script), ...args,
 ], { stdio: "inherit" });
 
 try {
-  run("audit-ssds-observations", "--out", file("observations"));
-  run("audit-indicator-expansion", "--screen-only", "--observations", file("observations"), "--out", dir);
-  run("check-expansion-proposals", file("proposals"), file("dry"));
+  run("audit-ssds-observations.mjs", "--out", file("observations"));
+  run("audit-indicator-expansion.mjs", "--screen-only", "--observations", file("observations"), "--out", dir);
+  run("check-expansion-proposals.mjs", file("proposals"), file("dry"));
   const { manifests, checks } = read("checks");
   const dry = new Map(read("dry").map(x => [x.key, x]));
   for (const check of Object.values(checks)) {

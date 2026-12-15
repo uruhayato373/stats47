@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Button, Input, NativeSelect } from "@stats47/components";
+import { Button, Collapsible, CollapsibleContent, CollapsibleTrigger, Input, NativeSelect } from "@stats47/components";
 import { Cell, DataTable, Row, StatCard, StatusBadge } from "@/components/admin-ui";
 import { Grid, Section, Stack } from "@/components/layout-primitives";
 import { PageHeading } from "@/components/ops/primitives";
@@ -73,9 +73,10 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
                 </Cell>
                 <Cell className="min-w-40">
                   {r.sources.map(s => <div key={s.id}><a className={link} href={s.url}>{s.name}</a></div>)}
-                  {r.links.length > 0 && <details><summary className="cursor-pointer">テーマ・記事 {r.links.length} 件</summary>
-                    {r.links.map(p => <div key={p.url}><a className={link} href={p.url}>{p.title}</a></div>)}
-                  </details>}
+                  {r.links.length > 0 && <Collapsible>
+                    <CollapsibleTrigger className="cursor-pointer select-none">テーマ・記事 {r.links.length} 件</CollapsibleTrigger>
+                    <CollapsibleContent>{r.links.map(p => <div key={p.url}><a className={link} href={p.url}>{p.title}</a></div>)}</CollapsibleContent>
+                  </Collapsible>}
                 </Cell>
               </Row>
             ))}

@@ -1,13 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import areaCodes from '../../../../area/mirror/prefectures.cjs';
 import { inspectPrefectureSeries } from '../ssds-observations.mjs';
 
-const year = y => Array.from({ length: 47 }, (_, i) => ({
-  '@area': String(i + 1).padStart(2, '0') + '000', '@time': y + '100000', '@unit': '人', $: '0',
+const year = y => areaCodes.PREF_AREA_CODES.map(code => ({
+  '@area': code, '@time': y + '100000', '@unit': '人', $: '0',
 }));
 test('全国・市の行は欠測を補えず、直近の完全年と最終年は区別する', () => {
   const rows = year('2024');
-  const extra = ['00000', '01100'].map(area => ({ ...rows[0], '@area': area }));
+  const extra = [areaCodes.NATIONAL_AREA_CODE, '01100'].map(area => ({ ...rows[0], '@area': area }));
   const check = inspectPrefectureSeries([...year('2023'), ...rows.slice(1), ...extra]);
   assert.equal(check.latestFull, '2023');
   assert.equal(check.latestComplete, false);

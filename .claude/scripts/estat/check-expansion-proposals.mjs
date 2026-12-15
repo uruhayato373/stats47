@@ -5,6 +5,7 @@ import Ajv from "ajv";
 import { METRICS_REGISTRY as registry } from "@stats47/data-configs/registry";
 import { METRIC_SCHEMA } from "../../../config/paths.mjs";
 import { datasetPath } from "../../../config/datasets.mjs";
+import areaCodes from "../../../packages/area/mirror/prefectures.cjs";
 import site from "../../../packages/types/mirror/site-config.cjs";
 import { processOne } from "../../../packages/data-configs/src/ingest/process-one.ts";
 import { readSnapshot } from "../../../packages/data-configs/scripts/lib/estat-table-reader.ts";
@@ -55,7 +56,7 @@ async function inspect() {
     const reasons = [];
     if (result.status !== "ok" || !/city=[1-9]/.test(result.message)) reasons.push("取り込み要確認");
     if (latest !== latestFull) reasons.push("収録年と設定の差");
-    if (count !== 47) reasons.push("設定範囲で47県未充足");
+    if (count !== areaCodes.PREFECTURE_COUNT) reasons.push("設定範囲で47県未充足");
     if (distinct < 2) reasons.push("値に差がない");
     const check = { key, latest, latestFull, count, distinct, status: result.status, reasons,
       cityTable: config.citySource.statsDataId, cityHash: city.source.manifestSha256 };
@@ -64,8 +65,8 @@ async function inspect() {
       assert(validate(extended), JSON.stringify(validate.errors));
       const newer = shapeForPrefecture(extended, snapshot.response.GET_STATS_DATA.STATISTICAL_DATA.DATA_INF.VALUE).rows;
       const final = newer.filter(r => r.yearCode === latestFull && Number.isFinite(r.value));
-      assert.equal(new Set(final.map(r => r.areaCode)).size, 47);
-      assert.equal(final.length, 47);
+      assert.equal(new Set(final.map(r => r.areaCode)).size, areaCodes.PREFECTURE_COUNT);
+      assert.equal(final.length, areaCodes.PREFECTURE_COUNT);
       assert(new Set(final.map(r => r.value)).size > 1);
       const values = city.response.GET_STATS_DATA.STATISTICAL_DATA.DATA_INF.VALUE;
       const shape = c => shapeForCity(c, values, config.citySource).rows;

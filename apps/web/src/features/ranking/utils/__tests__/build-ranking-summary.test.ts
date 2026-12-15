@@ -24,7 +24,7 @@ describe("buildRankingSummary", () => {
     const tied = summaryOf("cm", [row("15000", "新潟県", 171, 1), row("18000", "福井県", 171, 1), row("47000", "沖縄県", 167.6, 3)]);
     expect(tied?.top).toMatchObject({ names: "新潟県・福井県", count: 2, valueText: "171.0cm" });
 
-    const zeros = ["01", "02", "03", "05"].map((code) => row(`${code}000`, `県${code}`, 0, 2));
+    const zeros = [["01000", "県01"], ["02000", "県02"], ["03000", "県03"], ["05000", "県05"]].map(([code, name]) => row(code, name, 0, 2));
     expect(summaryOf("館", [row("13000", "東京都", 3, 1), ...zeros])?.bottom.names).toBe("県01など4都道府県");
     expect(summaryOf("円", [row("13000", "東京都区部", 3, 1), ...zeros], CAPITAL_CITY_SCOPE)?.bottom.names).toBe("県01など4市");
   });

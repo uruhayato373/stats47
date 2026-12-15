@@ -45,8 +45,8 @@ async function readNormalizedRows(rankingKey: string, areaType: AreaType, basis:
  * ランキングのダウンロード用系列を **R2 の配信 snapshot からオンザフライ生成**する
  * (事前 bake しない = R2 肥大化なし、完全DBレス)。
  *
- * - `original`           : app/ranking/<key>/values.json (全年・参考値を含む)
- * - `per_*`              : app/ranking/<key>/values-<normType>.json (無ければ空 = 404 相当)
+ * - `original`           : ランキングの values.json (全年・参考値を含む)
+ * - `per_*`              : ランキングの values-<normType>.json (無ければ空 = 404 相当)
  * - 別の指標のキー       : 元指標の「計算方法」に series として登録したものだけ。その指標の values を読む
  * - `all-bases`          : original + 存在する正規化系列 + 登録した series を横並び
  *

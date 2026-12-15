@@ -1,9 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import areaCodes from '../../../../area/mirror/prefectures.cjs';
 import { buildIndustryRows, industryCatalog, industryCheck, industryRowCells } from '../lib/muni-industry-product.mjs';
 import { findItem, parseAreaIndustry, unitOf } from '../fetch-estat-muni-industry.mjs';
 
-const area = (cityCode, cityName, level = '2', prefCode = `${cityCode.slice(0, 2)}000`) => ({ cityCode, cityName, level, prefCode });
+const area = (cityCode, cityName, level = '2', prefCode = areaCodes.prefectureAreaCodeOf(cityCode)) => ({ cityCode, cityName, level, prefCode });
 const row = (area, year, industry, industryName, value) => ({ year, area, areaName: '', industry, industryName, value });
 const table = (rows, unit = '万円') => ({ unit, rows });
 const toyota = [
@@ -16,7 +17,7 @@ test('地域編の名前を年・自治体・業種に分け、都道府県は N
   assert.deepEqual(parseAreaIndustry('2023000000_2023_23211_豊田市_15_印刷・同関連業'),
     { year: 2023, area: '23211', areaName: '豊田市', industry: '15', industryName: '印刷・同関連業' });
   assert.equal(parseAreaIndustry('2023000000_2023_23_愛知県_00_製造業計').area, '23000');
-  assert.equal(parseAreaIndustry('2023000000_2023_00_全国計_00_製造業計').area, '00000');
+  assert.equal(parseAreaIndustry('2023000000_2023_00_全国計_00_製造業計').area, areaCodes.NATIONAL_AREA_CODE);
   assert.equal(parseAreaIndustry('製造品出荷額等【万円】'), null);
   assert.equal(unitOf('製造品出荷額等【万円】'), '万円');
 });
@@ -24,7 +25,7 @@ test('地域編の名前を年・自治体・業種に分け、都道府県は N
 test('業種が先に来る都道府県 × 産業中分類の表でも、業種の番号を県の番号と取り違えない', () => {
   assert.deepEqual(parseAreaIndustry('2023000000_2023_31_輸送用機械器具製造業_23_愛知県'),
     { year: 2023, area: '23000', areaName: '愛知県', industry: '31', industryName: '輸送用機械器具製造業' });
-  assert.equal(parseAreaIndustry('2023000000_2023_00_製造業計_00_全国計').area, '00000');
+  assert.equal(parseAreaIndustry('2023000000_2023_00_製造業計_00_全国計').area, areaCodes.NATIONAL_AREA_CODE);
   assert.equal(parseAreaIndustry('2023000000_2023_12_木材・木製品製造業（家具を除く）_01_北海道').industry, '12');
   assert.deepEqual(parseAreaIndustry('2024000000_2024_23_愛知県_3111_自動車製造業（二輪自動車を含む）'),
     { year: 2024, area: '23000', areaName: '愛知県', industry: '3111', industryName: '自動車製造業（二輪自動車を含む）' });
