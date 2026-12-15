@@ -73,7 +73,19 @@ jobs:
       - name: Run scoped workflow contracts (PR では差分連動)
         run: npm run test:scoped-workflow-contracts
 
+      # 公開 R2 が不調でも、パックの固定データを前回分で続ける (CI-LIVE-R2-TEST-FLAKE-01)。読むのは取得に失敗したときだけ。
+      # main 向けの PR が復元できるのは自分の ref と main のキャッシュだけなので、main で走る週次の検査 (quality-suite-weekly) も保存する
+      # (https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching・2026-12-16 確認)
+      - name: 📦 Carry over pack snapshots
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .local/ci/pack-snapshots
+          key: pack-snapshots-${{ github.run_id }}
+          restore-keys: pack-snapshots-
+
       - name: Run all package tests
+        env:
+          PACK_SNAPSHOT_FALLBACK_DIR: ${{ github.workspace }}/.local/ci/pack-snapshots
         run: npm run test:packages:ci
       - name: Run admin unit tests
         run: npm run test --workspace=apps/admin
@@ -803,6 +815,11 @@ jobs:
           test -f "$PLAN" || { echo "exact publish plan が生成されませんでした: blog"; exit 1; }
           npx tsx packages/r2-storage/src/scripts/push-generated-image-set.ts --plan "$PLAN"
 
+      - name: 🔗 Resync link-card ledger with delivered images
+        id: ledger_resync
+        run: |
+          npx tsx --tsconfig apps/web/scripts/tsconfig.ogp.json .claude/scripts/ogp/link-card-production.ts resync-site
+
       - name: 🔍 Final audit (fingerprint鮮度 + 欠落)
         if: always()
         id: check
@@ -822,7 +839,8 @@ jobs:
           node .claude/scripts/ogp/build-image-gallery.mjs --audit --all 2>&1 | tee /tmp/ogp-audit.log
           [ "${PIPESTATUS[0]}" -eq 0 ] || STATUS=1
           if [ "${{ steps.image_repair.outcome }}" != "success" ] || \
-             [ "${{ steps.blog_repair.outcome }}" != "success" ]; then
+             [ "${{ steps.blog_repair.outcome }}" != "success" ] || \
+             [ "${{ steps.ledger_resync.outcome }}" != "success" ]; then
             STATUS=1
           fi
           echo "exit_code=$STATUS" >> "$GITHUB_OUTPUT"
@@ -833,7 +851,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ogp/inventory.json
+          git add data/ogp/inventory.json data/ogp/link-card-rollout.json data/ogp/link-card-sites-*.json
           if git diff --cached --quiet; then
             echo "No inventory changes"
             exit 0

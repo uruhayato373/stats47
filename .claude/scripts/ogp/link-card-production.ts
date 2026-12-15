@@ -9,6 +9,7 @@ import { LINK_CARD_DESIGN, MAGAZINE_CARD_DESIGNS, magazineCardPrompt } from '../
 import site from '../../../packages/types/mirror/site-config.cjs';
 import {datasetDir,datasetPath} from '../../../config/datasets.mjs';
 import {readLinkCardLedger,writeLinkCardLedger} from '../../../packages/ops/src/ogp/lib/link-card-ledger.mjs';
+import {compareSitePublication} from '../../../packages/ops/src/ogp/lib/site-card-resync.mjs';
 import {publishedBlogSlugsFromIndex} from '../../../apps/web/scripts/lib/blog-image-generation';
 
 interface StoredImage {key:string;sha256:string;bytes:number}
@@ -24,7 +25,7 @@ interface Entry {
   promptSha256?:string;candidate?:Candidate;
   revision?:{source:StoredImage;image:StoredImage;input:StoredImage;review:StoredImage};
   publication?:Publication;
-  sitePublication?:{manifestKey:string;fingerprint:string;manifestSha256:string;imageKey:string;sha256:string;url:string;verifiedAt:string;runUrl:string};
+  sitePublication?:{manifestKey:string;fingerprint:string;manifestSha256:string;imageKey:string;sha256:string;url:string;verifiedAt:string;runUrl?:string;source?:'live-manifest';generatedAt?:string};
   sourcePageUrl?:string;
   exclusion?:{reason:string;observedAt:string};
 }
@@ -192,6 +193,41 @@ async function main() {
     if(failure)throw failure.reason;
     summary();return;
   }
+  if(command==='resync-site') {
+    // 週次の作り直しで配信物の SHA が変わると台帳が置き去りになる。配信中の生成記録を正として git の台帳だけを直す。
+    const dryRun=args.includes('--dry-run');
+    const limit=args.includes('--limit')?Number(value('--limit')):Infinity;
+    if(!(limit>0))throw Error('limit must be positive');
+    const groups=new Map<string,Entry[]>();
+    for(const e of ledger.entries)if(e.sitePublication){const k=e.sitePublication.manifestKey;groups.set(k,[...(groups.get(k)??[]),e]);}
+    const queue=[...groups].slice(0,limit),failures:string[]=[],observedAt=Date.now();
+    let next=0,same=0,changed=0;
+    async function worker(){
+      while(next<queue.length){
+        const [manifestKey,entries]=queue[next++];
+        try {
+          const manifestBytes=await fetchPublicMediaSource(`${site.R2_PUBLIC_BASE_URL}/${manifestKey}?v=${observedAt}`);
+          const results=entries.map(e=>({e,result:compareSitePublication(e.sitePublication!,manifestBytes)}));
+          const first=results.map(r=>r.result).find(r=>r.changed);
+          if(!first?.changed){same++;continue;}
+          if(!dryRun){
+            const imageBytes=await fetchPublicMediaSource(`${site.R2_PUBLIC_BASE_URL}/${first.imageKey}?v=${first.sha256}`);
+            if(hash(imageBytes)!==first.sha256)throw Error('Published image SHA mismatch');
+            const dimensions=await sharp(imageBytes).metadata();
+            if(dimensions.width!==1200||dimensions.height!==630)throw Error('Published OGP dimensions changed');
+            for(const {e,result} of results)if(result.changed)e.sitePublication={...result.record,verifiedAt:new Date().toISOString()};
+          }
+          changed++;
+        } catch(error) {failures.push(`${manifestKey}: ${(error as Error).message}`);}
+      }
+    }
+    await Promise.all(Array.from({length:Math.min(6,queue.length)},worker));
+    if(!dryRun&&changed)storeLedger();
+    console.log(JSON.stringify({checked:queue.length,same,changed,failed:failures.length,dryRun}));
+    for(const line of failures)console.error(line);
+    if(failures.length)process.exitCode=1;
+    return;
+  }
   if(command==='status'){summary();return;}
 
   if(command==='verify-live') {
@@ -238,6 +274,6 @@ async function main() {
     for(const item of review.entries){const e=target(item.id);save(path.join(root,datasetDir('note.operation-evidence'),`note-magazine-cover-${e.key}.json`),e.publication);}
     summary();return;
   }
-  throw Error('Use sync [--site], export --out [--limit 5], ingest --request --source --out --generation, review --id --review, restore --id --out, verify-live, confirm-live --review, record-site --plan --run-url, status');
+  throw Error('Use sync [--site], export --out [--limit 5], ingest --request --source --out --generation, review --id --review, restore --id --out, verify-live, confirm-live --review, record-site --plan --run-url, resync-site [--dry-run] [--limit N], status');
 }
 main().catch(error=>{console.error(error.message);process.exitCode=1;});
