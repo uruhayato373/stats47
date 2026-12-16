@@ -3,7 +3,7 @@ import { IMAGE_TILE_LAYOUT } from './tile-layout';
 import { prefectureShortName } from '@stats47/area/short-name';
 import { prefectureNameOf, PREFECTURE_AREA_CODES } from '@stats47/area';
 import { formatValueWithPrecision, resolveValuePrecision } from '@stats47/utils';
-import { LIGHT_THEME, TEMPLATE_MIN_FONT_SIZE, outlineAttrs, type ChartTheme } from './chart-theme';
+import { LIGHT_THEME, NOTE_BASELINES, TEMPLATE_MIN_FONT_SIZE, outlineAttrs, splitNote, type ChartTheme } from './chart-theme';
 import { to2DigitPrefCode, PREFECTURE_COUNT, isPrefectureAreaCode } from '@stats47/area/area-code';
 
 export interface All47Entry {
@@ -58,6 +58,7 @@ const DEFAULT_COLORS = ['#E8EEFB', '#B9C8F1', '#7D97E2', '#4565D0', '#263C9F'];
 // The archipelago grid fills the width between the header and the source line.
 const MAP = { left: 60, width: 960, top: 262, bottom: 1262 } as const;
 const TILE_GAP = 4;
+const NOTE_SECOND_LINE_WIDTH = 790;
 // Top three go in the empty Sea of Japan area left of Hokkaido, above the Ishikawa row (site grid row 6).
 const TOP_PANEL = { rowLimit: 6, colLimit: 8, count: 3 } as const;
 // Legend rows (colour, range, count), shared with the real-shape map; a gradient bar only for a continuous scale.
@@ -334,9 +335,11 @@ export function renderAll47TileSvg(
   // A lowercase l reads as 1 at phone width; show the litre symbol as L.
   // A metric without a unit (合計特殊出生率) states none: no 「単位：」 with nothing after it.
   const meta = [opts.year, unit && `単位：${unit}`].filter(Boolean).join(' · ') + scope;
+  // The second line shares its height with the Hokkaido tile, so it ends left of it.
+  const noteLines = opts.note ? splitNote(opts.note, (line) => widthOf(line) * TEMPLATE_MIN_FONT_SIZE, 952, NOTE_SECOND_LINE_WIDTH) : [];
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" data-image-template="tile-map" data-theme="${theme.name}"><rect width="1080" height="1350" fill="${theme.paper}"/><g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif">
     ${text(opts.title, 64, 120, 72, 952, theme.ink)}${text(meta, 64, 184, 32, 952, theme.muted, 400)}
-    ${opts.note ? text(opts.note, 64, 230, TEMPLATE_MIN_FONT_SIZE, 952, theme.muted, 400) : ''}
+    ${noteLines.map((line, i) => text(line, 64, NOTE_BASELINES[noteLines.length > 1 ? 'two' : 'one'][i], TEMPLATE_MIN_FONT_SIZE, 952, theme.muted, 400)).join('')}
     ${topPanel}
     ${tiles}
     ${legend}

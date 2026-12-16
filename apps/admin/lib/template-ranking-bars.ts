@@ -1,6 +1,6 @@
 import { z } from 'zod';
 import { BRAND } from '../../web/src/features/ogp/brand';
-import { SAMPLE_FRAME, escapeXml, fitTitleSize, sampleBodyTop, sampleFrame } from './template-sample-frame';
+import { SAMPLE_FRAME, escapeXml, fitTitleSize, noteLines, sampleBodyTop, sampleFrame } from './template-sample-frame';
 import { RANKING_SAMPLE_METRIC, RANKING_SAMPLE_PRESENTATION, RANKING_SAMPLE_YEAR, assertRankingRows, isCapitalCityChart, rankingBarAxis, sampleRankingChart, type ItemBarChart, type RankingChart } from './template-ranking-data';
 import { capitalCityName } from '../../remotion/src/features/data-cards/all47-svg';
 import type { MetricPresentation } from '../../../packages/types/src/metric-presentation';
@@ -150,7 +150,10 @@ function drawBars(chart: RankingChart, allRows: RankingChart['rows'], theme: Cha
   // Five each, or half each when there are fewer than ten rows.
   const each = Math.min(5, Math.floor(allRows.length / 2));
   const rows = { top: allRows.slice(0, each), bottom: allRows.slice(-each) };
-  const note = [chart.note, boundaryTieNote(allRows, each, /[県市]$/.exec(labels.upper)?.[0])].filter(Boolean).join(' / ') || undefined;
+  const tie = boundaryTieNote(allRows, each, /[県市]$/.exec(labels.upper)?.[0]);
+  const joined = (tieNote: string) => [chart.note, tieNote].filter(Boolean).join(' / ');
+  // Beside a long definition, drop how many the cards show and keep which ranks are tied.
+  const note = (noteLines(joined(tie)).at(-1)?.endsWith('…') ? joined(tie.replace(/（図は[^）]*）/g, '')) : joined(tie)) || undefined;
   const axis = rankingBarAxis(allRows.map((row) => row.value), chart.presentation);
   const dark = theme.name === 'dark';
   const { color, card, lower, rowWash, track, valueInk, barOn } = barColors(chart, theme);
