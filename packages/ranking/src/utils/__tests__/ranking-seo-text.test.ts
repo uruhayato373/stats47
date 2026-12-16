@@ -1,3 +1,4 @@
+import { PREFECTURE_AREA_CODES } from "@stats47/area";
 import { describe, expect, it } from "vitest";
 
 import { buildRankingSeoText, type SeoValueRow } from "../ranking-seo-text";
@@ -30,7 +31,7 @@ describe("buildRankingSeoText", () => {
   });
 
   it("値のある県が 47 に足りない年は題に県数を書き、47 県そろう年は書かない", () => {
-    const rows = Array.from({ length: 47 }, (_, i) => row(`${String(i + 1).padStart(2, "0")}000`, `県${i + 1}`, 100 - i, i + 1));
+    const rows = [...PREFECTURE_AREA_CODES].map((code, i) => row(code, `県${i + 1}`, 100 - i, i + 1));
     expect(buildRankingSeoText(item, "2018年", rows)?.seoTitle).toContain("【2018年】");
     const partial = rows.map((r, i) => (i < 11 ? r : { ...r, value: null, rank: null }));
     expect(buildRankingSeoText(item, "2020年", partial)?.seoTitle).toContain("【2020年・11都道府県】");
