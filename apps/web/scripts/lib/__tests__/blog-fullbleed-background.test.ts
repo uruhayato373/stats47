@@ -106,6 +106,6 @@ describe('full-bleed article backgrounds', () => {
     await expect(renderBlogImageBundleForBackground('blog-photo-v2', { data, fonts: [], outputs, aiBackground: { buffer: bytes, sha256: 'wrong' } })).rejects.toThrow('SHA');
   });
   it('accepts full-bleed assets without a legacy or published background', () => {
-    expect(decideBlogBackgroundStatus({ slug: context.slug, articlePath: 'article.md', hasFullbleedAsset: true, hasArticleAsset: false, hasCodexCatalog: false, publishedBackground: null, currentPromptHashes: [] })).toEqual({ kind: 'fullbleed-asset', ok: true });
+    expect(decideBlogBackgroundStatus({ slug: context.slug, articlePath: 'article.md', gitBackground: 'fullbleed-asset' })).toEqual({ kind: 'fullbleed-asset', ok: true });
   });
 });

@@ -5,16 +5,14 @@
  *   0. git の全面構図背景 (assets/blog/fullbleed-backgrounds/<slug>.jpg)
  *   1. git の記事固有背景 (assets/blog/article-backgrounds/<slug>.jpg) — prompt は今の記事から計算する
  *   2. 旧 Codex カタログ (BLOG_CODEX_BACKGROUND_BY_SLUG) — prompt はタイトルに依らない
- *   3. R2 に公開済みの AI 背景 — 記録した promptHash が今のタイトルから計算した値と一致するときだけ再利用
- * どれにも当たらない記事は公開時に skip される。記事の書き直しでタイトルを変えると 3 が外れるため、
- * push して公開 run が走るまで気付けなかった (2026-10-07、22 記事中 5 記事)。quality-gate がこの判定を
- * push 前に行い、Codex で記事固有背景を作る手順を示す。
+ * どれにも当たらない記事は公開時に skip される。quality-gate がこの判定を push 前に行い、Codex で記事固有背景を
+ * 作る手順を示す。公開済みの AI 背景を R2 から再利用する経路は、公開中の全記事の原本が git に揃ったので
+ * 2026-12-17 に廃止した (BLOG-BG-PIPELINE-CONSOLIDATE-01)。
  *
  * 呼び出し側 (公開前の生成 generate-blog-thumbnails.ts・公開済み記事の生成 -cloud.ts・push 前の検査
- * check-blog-background.ts・Codex の待ち行列 manage-blog-codex-backgrounds.ts) は 0〜2 を
- * resolveGitBackgroundSource / hasGitBackground で、3 の照合を classifyPublishedBackground で、案内文を
- * blogBackgroundBlockMessage で得る。選択順や案内文を呼び出し側へ書き戻さない (2026-10-07 は 2 つの生成
- * スクリプトに別々に書かれていて、案内文が Gemini 経路を指したままだった)。
+ * check-blog-background.ts・Codex の待ち行列 manage-blog-codex-backgrounds.ts) は、背景を
+ * resolveGitBackgroundSource / hasGitBackground で、案内文を blogBackgroundBlockMessage で得る。
+ * 選択順や案内文を呼び出し側へ書き戻さない。
  */
 
 import { BLOG_CODEX_BACKGROUND_BY_SLUG } from '../data/blog-codex-background-catalog';
@@ -74,27 +72,19 @@ export function hasGitBackground(projectRoot: string, slug: string): boolean {
 }
 
 export type BlogBackgroundStatus =
-  | { kind: 'fullbleed-asset' | 'article-asset' | 'codex-catalog' | 'published-ai'; ok: true }
-  | { kind: 'stale-ai' | 'missing'; ok: false; message: string }
-  | { kind: 'unavailable'; ok: null; message: string };
+  | { kind: GitBackgroundKind; ok: true }
+  | { kind: 'missing'; ok: false; message: string };
 
-/** 公開済み manifest (ogp/generation.json か旧 ogp/ogp.json) から背景の記録を取り出す */
-export function backgroundRecord(
-  value: unknown
-): Record<string, unknown> | null {
-  if (!value || typeof value !== 'object' || Array.isArray(value)) return null;
-  const root = value as Record<string, unknown>;
-  const metadata =
-    root.metadata &&
-    typeof root.metadata === 'object' &&
-    !Array.isArray(root.metadata)
-      ? (root.metadata as Record<string, unknown>)
-      : root;
-  return metadata.background &&
-    typeof metadata.background === 'object' &&
-    !Array.isArray(metadata.background)
-    ? (metadata.background as Record<string, unknown>)
-    : null;
+/**
+ * 1 記事だけの画像契約の不一致 (背景が無いなど)。通信や資格情報の失敗とは違い、その記事を直すまで画像を
+ * 作れないだけなので、週次の自己修復はこの記事を保留して他の記事の生成を続ける。
+ * 2026-08-01〜10-24 は 1 記事 (aging-rate-akita-vs-okinawa) の不一致でブログ全件の自己修復が止まっていた。
+ */
+export class BlogImageBlockedError extends Error {
+  constructor(message: string) {
+    super(message);
+    this.name = 'BlogImageBlockedError';
+  }
 }
 
 /**
@@ -112,75 +102,29 @@ export function codexBackgroundCommand(
   );
 }
 
-export type PublishedBackgroundKind = 'published-ai' | 'stale-ai' | 'missing';
-
-/**
- * 公開済みの背景の記録が、今の記事にそのまま使えるかを分ける。
- *   published-ai = AI 製で、記録した promptHash が今の記事の値 (現行版か旧版) と一致する
- *   stale-ai     = AI 製だが promptHash が合わない (タイトルなどを変えた)
- *   missing      = 記録が無いか、AI 製でない
- */
-export function classifyPublishedBackground(
-  background: Record<string, unknown> | null,
-  currentPromptHashes: readonly (string | null)[]
-): PublishedBackgroundKind {
-  if (!background || background.source !== 'ai') return 'missing';
-  return typeof background.promptHash === 'string' &&
-    currentPromptHashes.includes(background.promptHash)
-    ? 'published-ai'
-    : 'stale-ai';
-}
-
-const BLOCK_REASON = {
-  missing: '記事固有背景がありません',
-  'stale-ai': 'タイトルなどの変更で公開済みの AI 背景が使えません',
-} as const;
-
 /** 使える背景が無い記事に出す案内文。push 前の検査では、公開時にどうなるかも添える */
 export function blogBackgroundBlockMessage(
-  kind: keyof typeof BLOCK_REASON,
   slug: string,
   options: { articlePath?: string; beforePublish?: boolean } = {}
 ): string {
   return (
-    BLOCK_REASON[kind] +
+    '記事固有背景がありません' +
     (options.beforePublish ? ' (公開時に skip されます)' : '') +
     `。${codexBackgroundCommand(slug, options.articlePath)}`
   );
 }
 
+/** push 前の検査の結果。gitBackground は resolveGitBackgroundSource が選んだもの */
 export function decideBlogBackgroundStatus(input: {
   slug: string;
   articlePath: string;
-  hasFullbleedAsset?: boolean;
-  hasArticleAsset: boolean;
-  hasCodexCatalog: boolean;
-  /** 'unavailable' = R2 を読めなかった (通信失敗など) */
-  publishedBackground: Record<string, unknown> | null | 'unavailable';
-  /** 今の記事から計算した promptHash (現行版と旧版) */
-  currentPromptHashes: readonly string[];
+  gitBackground: GitBackgroundKind | null;
 }): BlogBackgroundStatus {
-  if (input.hasFullbleedAsset) return { kind: 'fullbleed-asset', ok: true };
-  if (input.hasArticleAsset) return { kind: 'article-asset', ok: true };
-  if (input.hasCodexCatalog) return { kind: 'codex-catalog', ok: true };
-  if (input.publishedBackground === 'unavailable') {
-    return {
-      kind: 'unavailable',
-      ok: null,
-      message:
-        '公開済みの背景を確かめられませんでした。背景が無ければ公開時に skip されます。' +
-        codexBackgroundCommand(input.slug, input.articlePath),
-    };
-  }
-  const kind = classifyPublishedBackground(
-    input.publishedBackground,
-    input.currentPromptHashes
-  );
-  if (kind === 'published-ai') return { kind, ok: true };
+  if (input.gitBackground) return { kind: input.gitBackground, ok: true };
   return {
-    kind,
+    kind: 'missing',
     ok: false,
-    message: blogBackgroundBlockMessage(kind, input.slug, {
+    message: blogBackgroundBlockMessage(input.slug, {
       articlePath: input.articlePath,
       beforePublish: true,
     }),

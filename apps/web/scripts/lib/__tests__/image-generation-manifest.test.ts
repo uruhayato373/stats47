@@ -21,7 +21,6 @@ import {
   blogRendererSources,
 } from '../../data/image-generator-registry';
 import {
-  adoptLegacyAiBackgroundSha256,
   createBlogImagePlan,
   publishedBlogSlugsFromIndex,
 } from '../blog-image-generation';
@@ -302,15 +301,6 @@ describe('image generation fingerprint', () => {
         articles: [{ slug: 'ambiguous' }],
       })
     ).toThrow('schema不正');
-  });
-
-  it('adopts a legacy AI background only when R2 ETag matches its bytes', () => {
-    const body = Buffer.from('legacy-ai-background');
-    const etag = `"${createHash('md5').update(body).digest('hex')}"`;
-    expect(adoptLegacyAiBackgroundSha256(body, etag)).toBe(sha256(body));
-    expect(() =>
-      adoptLegacyAiBackgroundSha256(body, '"00000000000000000000000000000000"')
-    ).toThrow('ETag');
   });
 });
 
