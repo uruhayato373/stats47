@@ -288,7 +288,7 @@ const QUARTER_LABEL = /^(\d{2}|\d{4})年([1-4])Q$/;
 /** Two-digit years at or above this are of the 1900s (「98年1Q」); below it, of the 2000s. */
 const TWO_DIGIT_CENTURY_PIVOT = 50;
 
-/** The period under the title: 「2017–2024年」 from years, 「2017年1Q–2026年3Q」 from quarters, else none. */
+/** The period under the title: 「2017–2024年」 from years, 「2012–2021年度」 when every label is a fiscal year, 「2017年1Q–2026年3Q」 from quarters, else none. */
 function periodOf(xs: string[]): string {
   if (!xs.length) return '';
   const quarters = xs.map((x) => QUARTER_LABEL.exec(x));
@@ -302,7 +302,8 @@ function periodOf(xs: string[]): string {
     return `${first.year}年${first.quarter}Q–${last.year}年${last.quarter}Q`;
   }
   const years = xs.map((x) => /^\d{4}/.exec(x)?.[0]).filter(Boolean).map(Number);
-  return years.length === xs.length ? `${Math.min(...years)}–${Math.max(...years)}年` : '';
+  const suffix = xs.every((x) => /^\d{4}年度$/.test(x)) ? '年度' : '年';
+  return years.length === xs.length ? `${Math.min(...years)}–${Math.max(...years)}${suffix}` : '';
 }
 
 /** Article line json → the line type. Too many lines to tell apart stay a reason to fix the data. */
