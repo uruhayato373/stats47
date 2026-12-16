@@ -296,11 +296,11 @@
   "theme": {
     "themes": 56,
     "metricGroups": {
-      "total": 327,
+      "total": 329,
       "byStatus": {
-        "resolved": 294,
+        "resolved": 295,
         "unresolved": 0,
-        "not-applicable": 33,
+        "not-applicable": 34,
         "missing-lineage": 0
       },
       "coveragePct": 100,
@@ -492,6 +492,7 @@
       "kakei-chousa": [
         "communication-access",
         "earthquake-exposure",
+        "fishery-marine",
         "household-assets-debt",
         "household-food-spending",
         "living-housing",
@@ -3299,6 +3300,7 @@
       "themeKeys": [
         "communication-access",
         "earthquake-exposure",
+        "fishery-marine",
         "household-assets-debt",
         "household-food-spending",
         "living-housing",

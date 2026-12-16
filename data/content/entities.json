@@ -894,6 +894,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:bonito-consumption-quantity",
+      "to": "theme:fishery-marine",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:bread-consumption-quantity",
       "to": "theme:household-food-spending",
       "relation": "contains"
@@ -2295,6 +2300,11 @@
     },
     {
       "from": "ranking:fresh-seafood-consumption-quantity",
+      "to": "theme:fishery-marine",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:fresh-seafood-consumption-quantity",
       "to": "theme:household-food-spending",
       "relation": "contains"
     },
@@ -2491,6 +2501,11 @@
     {
       "from": "ranking:green-tea-consumption-quantity",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:grilled-eel-consumption-expenditure",
+      "to": "theme:fishery-marine",
       "relation": "contains"
     },
     {
@@ -5826,6 +5841,11 @@
     {
       "from": "ranking:tuition-consumption-expenditure",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:tuna-consumption-quantity",
+      "to": "theme:fishery-marine",
       "relation": "contains"
     },
     {
