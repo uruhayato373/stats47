@@ -677,6 +677,7 @@ updated: 2026-12-15
 - **観測 (2026-12-16)** 2026-12-16: savings-balance-gap も審査 PASS。published: false で contents/blog に置いた。残る MINOR は「沖縄県の貯蓄率は36番目」に「高い方から」を補う 1 件。engel-coefficient-prefecture-ranking は公表の系列 (engel-coefficient、2007〜2025年) で書き直し中。2025 年は大阪府・長崎県 33.6% が最高、愛知県 27.5% が最低で、公開中の題の答え (兵庫・栃木) と変わる
 - **観測 (2026-12-16)** 2026-12-16: engel-coefficient-prefecture-ranking を公表の系列で書き直した (未公開・審査 PASS の後、小さな指摘を反映して再審査中)。公開するときは 3 本を同時に出す: 注記が逆になる engel-coefficient-vs-prefectural-income と、兵庫県を全国トップと書く information-communication-coefficient-ranking も該当箇所だけ直した稿を置いた。前者は、散布図に県名が出ているのに「県名の目印がない」と書いていた誤りも直した。出典の指標の定義に、県庁所在市 (東京都は区部) の値だという注記が無い点は未対応 (METRIC-SUBTITLE-KAKEI-NOTE-01 の範囲)
 - **観測 (2026-12-16)** 2026-12-16: エンゲル係数の 3 本 (engel-coefficient-prefecture-ranking・engel-coefficient-vs-prefectural-income・information-communication-coefficient-ranking) が審査 PASS。未公開。説明が互いの値に触れるので、公開は 3 本同時にする
+- **観測 (2026-12-16)** 2026-12-16: オーナー承認で書き直した 9 本を公開した (製造業の愛知・医薬品・貯蓄・家計支出・通信費・国際協力ボランティア・エンゲル係数の 3 本)。8 本の run 49796784712 は、索引作りで R2 の読み取りが 1 件 409 を返して止まり、キャッシュの消去が飛んだ。8 本を指定して流し直し (run 49802588331)、409 は 3 回まで読み直すようにした
 
 ### [MUNI-THEME-INDEX-STAGING-01] 市区町村×テーマのページを、人口の多い市から段階的に検索に出す
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-11-09] [領域:サイト]

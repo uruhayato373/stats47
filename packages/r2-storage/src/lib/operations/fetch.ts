@@ -40,18 +40,26 @@ function isSafeR2Key(key: string): boolean {
   return true;
 }
 
+// 429・5xx は SDK が再試行する。409 は SDK の対象外で、987 記事を読む索引作りが 1 件の 409 で止まり、
+// 公開後のキャッシュの消去まで飛んだ (2026-12-16 run 49796784712)。読み取りは繰り返しても害が無いのでここで待って読み直す
+const S3_CONFLICT_MAX_RETRIES = 3;
+
 async function fetchFromS3(key: string): Promise<Buffer | null> {
   const bucketName = process.env.CLOUDFLARE_R2_BUCKET_NAME || SITE.r2Bucket;
   const s3 = getS3Client();
-  try {
-    const response = await s3.send(new GetObjectCommand({ Bucket: bucketName, Key: key }));
-    if (!response.Body) return null;
-    const bytes = await response.Body.transformToByteArray();
-    return decodeStoredBody(Buffer.from(bytes), response.ContentEncoding);
-  } catch (err: unknown) {
-    const e = err as { name?: string; $metadata?: { httpStatusCode?: number } };
-    if (e?.name === "NoSuchKey" || e?.$metadata?.httpStatusCode === 404) return null;
-    throw err;
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const response = await s3.send(new GetObjectCommand({ Bucket: bucketName, Key: key }));
+      if (!response.Body) return null;
+      const bytes = await response.Body.transformToByteArray();
+      return decodeStoredBody(Buffer.from(bytes), response.ContentEncoding);
+    } catch (err: unknown) {
+      const e = err as { name?: string; $metadata?: { httpStatusCode?: number } };
+      const status = e?.$metadata?.httpStatusCode;
+      if (e?.name === "NoSuchKey" || status === 404) return null;
+      if (status !== 409 || attempt === S3_CONFLICT_MAX_RETRIES) throw err;
+      await new Promise((resolve) => setTimeout(resolve, 500 * (attempt + 1)));
+    }
   }
 }
 
