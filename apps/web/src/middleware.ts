@@ -13,6 +13,7 @@ import { SITE } from '@stats47/types';
 import { AREA_THEME_SLUGS } from '@/features/theme-dashboard/config/area-theme-slugs';
 
 import { resolvePageCacheHeaders } from '@/lib/cache-policy';
+import { isRetiredPath } from '@/lib/retired-path';
 import { UrlPolicy } from '@/lib/url-policy';
 
 import { BLOG_SLUG_REDIRECTS } from '@/config/blog-redirects';
@@ -271,7 +272,7 @@ function checkContentTypePolicy(
   // /correlation: 探索 UI は廃止し、各ランキングページの「相関が高い指標」セクションに
   // 内部リンクで誘導する設計に移行（CorrelationSection 経由）。
   // /correlation 本体・配下パス・query 版すべて 410。
-  if (pathname === '/correlation' || pathname.startsWith('/correlation/')) {
+  if (isRetiredPath(pathname)) {
     return gone();
   }
 

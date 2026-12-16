@@ -22,6 +22,7 @@ import { isPrefectureAreaCode } from "../../../../packages/area/mirror/prefectur
  *   /municipalities/ranking/<key>[/<県コード>]
  *                  … 生成索引 data/content/pages/municipality-ranking.json の published 外なら 404。
  *                    県別は MUNICIPALITY_PREFECTURE_RANKING_KEYS 外の key・47 県外のコードなら 404
+ *   /correlation    … 廃止したページ (apps/web/src/lib/retired-path.ts) なので必ず 410
  * **blog 記事の実在** と tag / survey は ② に委ねる (公開 slug 集合が repo に無く R2 参照が要るため)。
  */
 import fs from "node:fs";
@@ -192,7 +193,7 @@ export function __loadKeySetsForTest() {
   return loadKeySets();
 }
 
-const LINK_TYPES = ["ranking", "blog", "areas", "category", "themes", "survey", "tag", "geo", "municipalities"];
+const LINK_TYPES = ["ranking", "blog", "areas", "category", "themes", "survey", "tag", "geo", "municipalities", "correlation"];
 const TYPE_RE = LINK_TYPES.join("|");
 /** 自サイトの絶対 URL も内部リンクとして扱う (記事によって相対 / 絶対が混在している) */
 const SITE_ORIGIN_RE = /^(?:https?:)?\/\/(?:www\.)?stats47\.jp/i;
@@ -261,7 +262,11 @@ export function lintInternalLinks(content, opts = {}) {
     const [type, key] = link.segments;
     const where = link.kind === "card" ? "カード" : "テキストリンク";
 
-    if (type === 'geo') {
+    if (type === "correlation") {
+      checked++;
+      broken++;
+      blockers.push(`リンク切れ (410 Gone): ${link.href} — 廃止したページ。相関は各ランキングの「相関が高い指標」にある (${where})`);
+    } else if (type === 'geo') {
       checked++;
       const parts = link.segments.slice(1);
       const validPref = (pref) => isPrefectureAreaCode(`${pref ?? ''}000`);
