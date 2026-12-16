@@ -14,7 +14,7 @@ tags:
   - 生活コスト
 publishedAt: 2026-09-05
 updatedAt: 2026-12-16
-published: false
+published: true
 ogImage: /blog/information-communication-coefficient-ranking/og.png
 ---
 

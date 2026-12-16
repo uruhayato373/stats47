@@ -14,7 +14,7 @@ tags:
   - 相関分析
 publishedAt: 2026-09-05
 updatedAt: 2026-12-16
-published: false
+published: true
 ogImage: /blog/engel-coefficient-vs-prefectural-income/og.png
 ---
 

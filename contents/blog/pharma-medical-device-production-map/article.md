@@ -6,7 +6,7 @@ description: "2024年の医薬品製剤の出荷額は、公表された33県の
 category: miningindustry
 archetype: A
 tags: [医薬品, 製薬, 化学工業, 医療機器, 製造業]
-published: false
+published: true
 publishedAt: 2026-03-06
 updatedAt: 2026-12-16
 ---
