@@ -828,6 +828,8 @@ Must が形骸化するため、足りなければ月次の目標側を下げる
 | 題: 本文が約束に答えているか | **critic** | — | 機械が見るのは上の形だけ |
 | 数値: 図の値を上位概念の名前 (「スルメイカ」→「イカ類」) で呼ばない | 機械 | warn | `lintHypernymMetricNames` (`metric-name-lint.mjs`)。同文に図の値があるときだけ。実測 0 件 |
 | 数値: 「N年と比べ」の N が時系列の期間内の極値 (極値と明示した比較は除外) | 機械 | warn | `lintExtremeBaseYear` (`metric-name-lint.mjs`)。実測 0 件 |
+| 数値: 県の値と図の値の食い違い | 機械 | warn | `checkValueClaims` (`article-factual-check.mjs`)。図に無い年の値・「A から B へ」の A・範囲の後ろの端は照らさない。図に無い指標の値は warning に残るので、出典の値と手で照らす |
+| 図: 中身の無い SVG (blocker)・型から作られていない統計の図 (warn) | 機械 | blocker/warn | `lintSvgContent`・`quality-gate.mjs` (`quality-gate.content-followup.test.mjs` が固定) |
 | callout の個数 | **critic** | — | 最低数を強制しない。必要性と情報量を意味判断する |
 | callout の連続配置禁止 (通常本文・見出し・図表を挟む) | 機械 | blocker | `lintConsecutiveCallouts` |
 | callout の中身が定型でない | **critic** | — | 数は数えられるが情報量は測れない |
@@ -837,7 +839,7 @@ Must が形骸化するため、足りなければ月次の目標側を下げる
 | markdown 表の全面禁止 | 機械 | blocker | `countMarkdownTables` |
 | chart-placeholder / インライン svg / 記事内「関連」見出し | 機械 | blocker | 正規表現 |
 | 内部リンク 3 本以上 | 機械 | blocker | `countInternalLinks` |
-| 内部リンクの実在 (soft 404 含む) | 機械 | blocker | `lintInternalLinks` |
+| 内部リンクの実在 (soft 404 と、廃止した `/correlation` を含む) | 機械 | blocker | `lintInternalLinks` |
 | source-link: 図直下1枚 / 末尾集約・重複・隣接・図なし節 禁止 | 機械 | blocker | `lintSourceLinkPlacement` |
 | **SVG: 参照先が実在する (画像切れ)** | 機械 | blocker | `missingSvgFiles` |
 | SVG: 3点セット (.json + .source.json) | 機械 | blocker | 系譜 gate |
