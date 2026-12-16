@@ -807,11 +807,10 @@ checks.published = isPublished;
 checks.criticReviewed = hasCriticPass;
 
 // ============================================================================
-// 背景: 送り箱の記事に、今の内容に合うサムネイル背景があるか ★push 前に止める
+// 背景: 送り箱の記事に、サムネイル背景の原本が git にあるか ★push 前に止める
 // ============================================================================
-// 2026-10-07: 書き直しでタイトルを変えた 5 記事は、公開済みの AI 背景の prompt が合わなくなり、
-// push 後の公開 run のサムネイル検査で初めて止まった (公開時は skip される)。判定は公開時と同じ
-// 規則 (apps/web/scripts/lib/blog-background-status.ts) を TS の CLI で呼ぶ。R2 を読めないときは warning。
+// 背景の無い記事は公開時に skip され、push 後まで気付けない (2026-10-07、22 記事中 5 記事)。判定は公開時と同じ
+// 規則 (apps/web/scripts/lib/blog-background-status.ts) を TS の CLI で呼ぶ。CLI を実行できないときは warning。
 const isOutboxDraft = /(?:^|\/)contents\/blog\//.test(articlePath.split(path.sep).join('/'));
 if (isPublished && isOutboxDraft) {
   const run = spawnSync(

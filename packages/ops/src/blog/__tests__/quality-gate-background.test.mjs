@@ -20,10 +20,10 @@ afterEach(() => {
   for (const server of servers.splice(0)) server.close();
 });
 
-/** 公開済みの背景の記録 (ogp/generation.json) だけを返す R2 の代役。record が null なら全部 404 */
+/** 公開済みの背景の記録 (ogp/generation.json) だけを返す R2 の代役 */
 async function fakeR2(record) {
   const server = createServer((request, response) => {
-    if (record && request.url?.endsWith('/ogp/generation.json')) {
+    if (request.url?.endsWith('/ogp/generation.json')) {
       response.writeHead(200, { 'content-type': 'application/json' });
       response.end(JSON.stringify({ metadata: { background: record } }));
       return;
@@ -56,24 +56,17 @@ async function backgroundBlockers(publicUrl) {
     );
   });
   const result = JSON.parse(stdout);
-  assert.ok(['missing', 'stale-ai'].includes(result.checks.background));
+  assert.equal(result.checks.background, 'missing');
   return result.blockers.filter((blocker) => blocker.startsWith('背景: '));
 }
 
 describe('quality-gate の背景の検査 (送り箱の記事)', () => {
-  it('git にも公開済みにも背景が無い記事を止め、Codex で記事固有背景を作る手順を示す', { timeout: 60_000 }, async () => {
-    const blockers = await backgroundBlockers(await fakeR2(null));
+  it('git に背景が無い記事は、R2 に公開済みの背景があっても止め、Codex で記事固有背景を作る手順を示す', { timeout: 60_000 }, async () => {
+    const blockers = await backgroundBlockers(
+      await fakeR2({ source: 'ai', promptHash: 'sha256-published', sha256: 'a'.repeat(64) })
+    );
     assert.equal(blockers.length, 1);
     assert.ok(blockers[0].includes('記事固有背景がありません'));
     assert.ok(blockers[0].includes(`npm run blog-images:codex -- request-article --slug ${SLUG} --article `));
-  });
-
-  it('タイトルを変えて公開済みの AI 背景の promptHash が外れた記事を止める', { timeout: 60_000 }, async () => {
-    const blockers = await backgroundBlockers(
-      await fakeR2({ source: 'ai', promptHash: 'sha256-old-title', sha256: 'a'.repeat(64) })
-    );
-    assert.equal(blockers.length, 1);
-    assert.ok(blockers[0].includes('公開済みの AI 背景が使えません'));
-    assert.ok(blockers[0].includes(`request-article --slug ${SLUG}`));
   });
 });

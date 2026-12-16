@@ -301,10 +301,9 @@ describe("planScatterRefresh", () => {
 
 describe("rebuildScatterData / rebuildScatterSource", () => {
   it("相関の図 (軸を axes にだけ持つ) も取り直し、axes の年を新しい年にそろえる", () => {
-    const { x, y } = scatterAxisKeys(scatterSource);
     const correlation = {
       kind: "correlation",
-      axes: { x: { metricKey: x, year: "2018年", proof: "values" }, y: { metricKey: y, year: "2018年", proof: "values" } },
+      axes: { x: { metricKey: "vacant-housing-rate", year: "2018年", proof: "values" }, y: { metricKey: "ratio-65-plus", year: "2018年", proof: "values" } },
     };
     const plan = planScatterRefresh({ source: correlation, data: scatter2018, valuesByKey: scatterValues });
     assert.equal(plan.status, planScatterRefresh({ source: scatterSource, data: scatter2018, valuesByKey: scatterValues }).status);
