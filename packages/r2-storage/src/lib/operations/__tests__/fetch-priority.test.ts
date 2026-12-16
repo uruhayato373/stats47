@@ -54,13 +54,13 @@ describe("fetchFromR2 read tier priority", () => {
     vi.useFakeTimers();
     const conflict = Object.assign(new Error("XML parse error"), { $metadata: { httpStatusCode: 409 } });
     mocks.s3Send.mockRejectedValueOnce(conflict);
-    const recovered = fetchFromR2("app/stats/example/values.json");
+    const recovered = fetchFromR2("app/test/snapshot.json");
     await vi.runAllTimersAsync();
     expect((await recovered)?.toString("utf8")).toBe("fresh-from-s3");
     expect(mocks.s3Send).toHaveBeenCalledTimes(2);
 
     mocks.s3Send.mockReset().mockRejectedValue(conflict);
-    const failed = expect(fetchFromR2("app/stats/example/values.json")).rejects.toThrow("XML parse error");
+    const failed = expect(fetchFromR2("app/test/snapshot.json")).rejects.toThrow("XML parse error");
     await vi.runAllTimersAsync();
     await failed;
     expect(mocks.s3Send).toHaveBeenCalledTimes(4);
