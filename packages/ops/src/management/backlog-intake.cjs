@@ -238,7 +238,7 @@ function setTag(tagLine, pattern, values) {
  *
  * @param {{backlog:string, annual:string}} texts
  * @param {string} id
- * @param {{tier?:string, due?:string|null, wip?:boolean, waits?:string[]}} change tier は high/mid/low/hold。書かない軸は変えない
+ * @param {{tier?:string, due?:string|null, wip?:boolean, waits?:string[], executor?:string}} change tier は high/mid/low/hold。書かない軸は変えない
  * @param {string} note カードの末尾に足す行
  */
 function updateCard(texts, id, change, note) {
@@ -256,6 +256,7 @@ function updateCard(texts, id, change, note) {
   if (tagAt < 0) throw new Error(`${id}: タグ行が無い`);
   if (change.due !== undefined) lines[tagAt] = setTag(lines[tagAt], /\[期日:[^\]]*\]/g, due ? [`[期日:${due}]`] : []);
   if (change.wip !== undefined) lines[tagAt] = setTag(lines[tagAt], /\[進行中\]/g, change.wip ? ['[進行中]'] : []);
+  if (change.executor) lines[tagAt] = lines[tagAt].replace(/\[実行:[^\]]*\]/, `[実行:${change.executor}]`);
   if (change.waits) lines[tagAt] = setTag(lines[tagAt], /\[待ち:[^\]]*\]/g, waits.map((w) => `[待ち:${w}]`));
   const markdown = [...lines, note].join('\n');
 

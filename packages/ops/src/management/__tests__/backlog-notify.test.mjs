@@ -71,3 +71,10 @@ test("同じ ID で起票日が変わった再発を通知する", () => {
   assert.equal(build({ critical: [issue] }, sent).length, 0);
   assert.equal(build({ critical: [{ ...issue, filed: "2026-12-15" }] }, sent).length, 1);
 });
+
+test("判断の依頼に出した作業は障害で二重に送らず、どちらにも原票の場所を付ける", () => {
+  const both = card("BUG-01");
+  const sent = build({ decisions: [both], critical: [both, card("BUG-02")] }).filter((n) => n.kind !== "weekly");
+  assert.deepEqual(sent.map((n) => [n.kind, n.keys]), [["decisions", ["decisions:BUG-01"]], ["incidents", ["incidents:BUG-02"]]]);
+  for (const n of sent) assert.match(n.text, /\.claude\/todo\/backlog\.md/);
+});

@@ -362,3 +362,12 @@ test('★重点領域が読めないときは黙らず queue の出力に警告�
   const read = run([card('ONE-01', { lane: 'サイト' })], { focusDomains: ['サイト'] });
   assert.deepEqual(read.warnings, []);
 });
+
+test('着手できないと記録したカードは選ばず、その後に日付つきの追記があれば選び直す', () => {
+  const { ledger } = recordAttempt(emptyL(), { id: 'DEAD-01', class: 'impl-large', outcome: 'skipped', at: '2026-12-05T00:00:00Z', failReason: 'class-needs-pr' }, 3);
+  const run = (body) => buildQueue({ entries: [card('DEAD-01', { body }), card('OK-01')], ledger, quarantined: new Set(), policy: POLICY, limit: 1 });
+  const stuck = run('- **観測 (2026-12-04)** 前の観測');
+  assert.deepEqual(stuck.picked.map((p) => p.id), ['OK-01']);
+  assert.match(stuck.skipped.find((s) => s.id === 'DEAD-01').reason, /class-needs-pr/);
+  assert.deepEqual(run('- **変更 (2026-12-06)** 分割した').picked.map((p) => p.id), ['DEAD-01']);
+});

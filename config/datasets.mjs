@@ -1366,6 +1366,7 @@ export const DATASETS = [
   d("psi.metric-snapshots", "data/psi/metric-snapshots/{date}/{name}", "series", "site", "data", "性能指標の snapshot"),
   d("sns.metric-snapshots", "data/sns/metric-snapshots/{date}/{name}", "series", "channel", "data", "SNS 投稿の指標の時系列", { retain: "sns-metric-snapshots" }),
   d("business.nsm-weekly", "data/nsm/weekly-snapshots/{name}.json", "series", "strategy", "data", "週次収益 (NSM) の snapshot", { schema: "config/schema/business.nsm-weekly.schema.json" }),
+  d("business.analyses", "data/reviews/analyses/{date}-{name}.md", "evidence", "strategy", "data", "再利用する分析・提案の判断根拠。領域別の証拠と原票IDを結ぶ。進捗は持たない"),
   d("business.weekly-reviews", "data/reviews/weekly/{week}.md", "report", "strategy", "data", "週次レビュー"),
   d("business.monthly-reviews", "data/reviews/monthly/{month}.md", "report", "strategy", "data", "月次レビュー"),
 ];

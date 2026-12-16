@@ -157,6 +157,46 @@ function newAdvisoriesForSession(advisories, sessionId) {
   return fresh;
 }
 
+/**
+ * 索引 (index) に、このコマンドが名指ししていないファイルが既に載っているときのコミットを止める。
+ *
+ * 1 つの作業ツリーを Claude と Codex が共有すると索引も 1 つになる。パスを書かない `git commit` は、別の作業者が
+ * `git add` したファイルまで自分のコミットに入れる (2026-12-16 の 6711746ab。別の作業者の 9 ファイルが混ざり、16 秒後に作り直した)。
+ * 作業中かどうかの記録 (session-guard) では防げない。載せた側の最後の活動が 45 分より前だと「稼働中」に出ないため。
+ * 止めるのは Claude のコマンドだけで、フックを持たない Codex の端末や人の操作には効かない。
+ *
+ * マージの途中はパスを指定したコミットができないので対象外。判定できないときは通す。
+ */
+const GIT_AT_HEAD = /^git\s+((?:-[Cc]\s+\S+\s+)*)/;
+function foreignStagedFiles(command, cwd) {
+  const path = require("node:path");
+  const { execFileSync } = require("node:child_process");
+  let dir = cwd || process.cwd();
+  const named = [];
+  for (const segment of commandSegments(command)) {
+    const cd = /^cd\s+(\S+)$/.exec(segment);
+    if (cd) dir = path.resolve(dir, cd[1]);
+    const prefix = GIT_AT_HEAD.exec(segment);
+    if (!prefix) continue;
+    const words = segment.slice(prefix[0].length).split(/\s+/).filter(Boolean);
+    const chdir = /-C\s+(\S+)/.exec(prefix[1]);
+    const at = chdir ? path.resolve(dir, chdir[1]) : dir;
+    if (["add", "rm", "mv"].includes(words[0])) named.push(...words.slice(1).filter((w) => !w.startsWith("-")).map((w) => path.resolve(at, w)));
+    if (words[0] !== "commit" || words.includes("--") || words.includes("--dry-run")) continue;
+    const git = (...args) => execFileSync("git", args, { cwd: at, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
+    const gitDir = git("rev-parse", "--path-format=absolute", "--git-dir");
+    if (["MERGE_HEAD", "CHERRY_PICK_HEAD", "REVERT_HEAD"].some((name) => require("node:fs").existsSync(path.join(gitDir, name)))) continue;
+    const root = git("rev-parse", "--show-toplevel");
+    const staged = git("diff", "--cached", "--name-only", "-z").split("\0").filter(Boolean);
+    const foreign = staged.filter((file) => {
+      const full = path.join(root, file);
+      return !named.some((n) => full === n || full.startsWith(`${n}${path.sep}`));
+    });
+    if (foreign.length) return foreign;
+  }
+  return [];
+}
+
 async function main() {
   let input = "";
   for await (const chunk of process.stdin) {
@@ -164,7 +204,7 @@ async function main() {
   }
 
   try {
-    const { tool_input, session_id } = JSON.parse(input);
+    const { tool_input, session_id, cwd } = JSON.parse(input);
     const command = tool_input?.command || "";
 
     for (const { pattern, allow, reason } of DANGEROUS_PATTERNS) {
@@ -180,6 +220,26 @@ async function main() {
         );
         return;
       }
+    }
+
+    let foreign = [];
+    try {
+      foreign = foreignStagedFiles(command, cwd);
+    } catch {
+      // Git の外・存在しない場所など。判定できないときは通す
+    }
+    if (foreign.length > 0) {
+      const list = `${foreign.slice(0, 10).join(", ")}${foreign.length > 10 ? ` ほか ${foreign.length - 10} 件` : ""}`;
+      console.log(
+        JSON.stringify({
+          hookSpecificOutput: {
+            hookEventName: "PreToolUse",
+            permissionDecision: "deny",
+            permissionDecisionReason: `このコマンドが名指ししていないファイルが索引に載っています: ${list}。別の作業者の変更かもしれません。自分の分だけを \`git commit -m \"…\" -- <パス>\` で指定してください (.claude/rules/branch-workflow.md「共有の作業ツリーでのコミット」)`,
+          },
+        }),
+      );
+      return;
     }
 
     // ログインの要る管理画面を読むスクリプト・browser-use を止め、代わりに読む記録を返す (2026-10-20)。

@@ -23,6 +23,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const require = createRequire(import.meta.url);
 const { unrecordedIds, verifyRemovals, verifyChangedPaths } = require('./verify-core.cjs');
+const { openBacklogIds, parseBacklog } = require('../../../packages/ops/src/management/backlog-lib.cjs');
 const { emptyLedger, normalizeLedger } = require('./ledger-core.cjs');
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -122,7 +123,14 @@ export function main() {
     process.exit(1);
   }
 
-  console.log(`✓ backlog-loop verify OK (対象 ${files.length} ファイル / queued ${queuedIds?.length ?? 0} 件)`);
+  // 「成功」と「解消」は別。1 枚も閉じなかった run を、緑の印だけで見過ごさない
+  const closed = files.flatMap((f) => {
+    const still = openBacklogIds(parseBacklog(f.after));
+    return parseBacklog(f.before).flatMap((c) => (c.id && !still.has(c.id) ? [c.id] : []));
+  });
+  console.log(`✓ backlog-loop verify OK (対象 ${files.length} ファイル / queued ${queuedIds?.length ?? 0} 件 / 閉じた ${closed.length} 件)`);
+  if (queuedIds?.length && closed.length === 0) console.log('::warning::この run で閉じたカードは 0 件');
+  if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `- 閉じたカード: ${closed.length} 件${closed.length ? ` (${closed.join(', ')})` : ''}\n`);
   return { removal, paths };
 }
 

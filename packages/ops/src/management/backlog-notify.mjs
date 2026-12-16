@@ -13,6 +13,9 @@ export const CHANNELS = {
   incidents: { env: "SLACK_WEBHOOK_INCIDENTS", channel: "#stats47-障害" },
 };
 
+/** 明細から原票へたどる先。行番号は日々ずれるので、ID で検索してもらう */
+const CARDS_URL = "https://github.com/uruhayato373/stats47/blob/develop/.claude/todo/backlog.md";
+
 /** 1 通に並べる作業の上限 (判断の依頼は集計側が 5 件に絞る) */
 const ITEMS_MAX = 10;
 
@@ -61,8 +64,11 @@ export function buildNotifications(status, { formatKpiValue, week }, sentKeys = 
     }
   }
   batches("decisions", shown, (size) => "*判断の依頼 " + size + " 件* (待ちは全部で " + total + " 件)",
-    ["可否は運営セッションで伝えてください。"]);
-  batches("incidents", status.now.critical, (size) => "*優先度の高い不具合 " + size + " 件*");
+    ["可否は運営セッションで伝えてください。", "原票 (ID で検索): " + CARDS_URL]);
+  // 判断の依頼で出したものを障害でも出さない。同じ 1 件に 2 通来ると、どちらにも答えなくなる
+  const asked = new Set(shown.map((c) => c.id));
+  batches("incidents", status.now.critical.filter((c) => !asked.has(c.id)), (size) => "*優先度の高い不具合 " + size + " 件*",
+    ["原票 (ID で検索): " + CARDS_URL]);
 
   const weeklyKey = `weekly:${week}`;
   const result = status.flow.outcomes.find((r) => r.week === week);

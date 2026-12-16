@@ -104,6 +104,7 @@ class×model の成功率を出し、`guards` を通ったときだけ policy �
 | ledger の直接編集 | CLI 経由のみ (agent の禁止事項に明記)。直接編集は証拠の捏造 |
 | 並行した記録で先の記録が消える | `record-backlog-outcome.mjs` がロックファイルで 1 プロセスずつに絞り、一時ファイルからの rename で書く |
 | 結果を 1 件も記録しない run が成功になる | `verify-backlog-run.mjs` が exit 1 (一部だけの記録漏れは警告)。2026-12-13 に 2 件とも記録を拒否されたまま成功になった |
+| 緑なのに 1 件も閉じない run に気づかない | `verify-backlog-run.mjs` が閉じた件数を出し、0 件なら警告を付ける。実績は run の番号で `/plan/status` に数える |
 | 割当表に無い class の記録 | 同 CLI が `backlog-routing-policy.json` の `classes` に無い名前を拒否する |
 | improvements / memory / learned への write | verify の `FORBIDDEN_PATH_PATTERNS` |
 | `.env` 等の秘密 | 同上 + workflow の `disallowedTools` |
@@ -128,6 +129,9 @@ GitHub 側の有効化 (`gh workflow enable backlog-loop-daily.yml`) はオー�
 
 - 対象は、`[実行:sweep]` か `[実行:機械]` を宣言し、`[待ち:X]` が 1 つも無く、`[進行中]` でも 🟣 でもないカードだけ。
   待ちのあるカード・対話のカード・年間計画 (`annual.md`) のカードは処理しない。
+- 前回 `skipped`・`deferred` で記録し、その後カードに日付つきの追記が無いものは選ばない。理由は queue の「除外」と `/plan/status` に出る。
+  失敗に数えないので隔離されず、閉じられない先頭の 2 枚を毎週選び続けていた (2026-11-28〜12-13 の 3 回で解消 0 件)。
+  着手できる状態にしたら `npm run backlog -- observe` で書けば、次の回から戻る。対話でしか終えられないなら `update <ID> --executor 対話`。
 - 並び順は、種類が不具合 → 今月の重点領域 (`monthly.md` の `focus_domains`) → tier (🔴→🟡→🟢) → 起票日の古い順 → ID。
   選んだ理由は queue の `selection.reason` に入り、実行役が ledger の evidence の先頭に書く。
 - 重点領域が読めないときは警告を出す (黙って全部を重点外にしない)。

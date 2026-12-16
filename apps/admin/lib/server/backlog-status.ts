@@ -33,6 +33,20 @@ export interface StatusKpi {
   note: string;
 }
 
+/** 枚数の収支。git の履歴を ID で追ったもの。期首 + 入った数 − 出た数 = 期末 */
+export interface StatusBalance {
+  days: number;
+  from: string;
+  opening: number;
+  entered: { new: number; fromAnnual: number; reopened: number };
+  out: { delivered: number; cleanup: number; merged: number; dropped: number; other: number; annual: number; unrecorded: number };
+  closing: number;
+  /** false なら履歴の読み落としがあり、数を信用しない */
+  reconciled: boolean;
+  newPerDelivered: number | null;
+  lead: { n: number; mean: number | null; median: number | null; p90: number | null };
+}
+
 export interface BacklogStatus {
   today: string;
   limits: { wip: number; ownerDecisions: number };
@@ -43,7 +57,7 @@ export interface BacklogStatus {
     automatic: StatusCard[];
     ownerActions: StatusCard[];
     measuring: { effects: number; checks: number };
-    aged: StatusCard[];
+    aged: (StatusCard & { lastTouched: string | null })[];
     overdue: StatusCard[];
     overdueEffects: { id: string; due: string }[];
   };
@@ -55,6 +69,11 @@ export interface BacklogStatus {
     target: number;
   };
   sources: { source: string; detected: number | null; waiting: number | null; deliveredRate: number | null; open: number; delivered: number; cleanup: number; merged: number; dropped: number }[];
+  balances: StatusBalance[];
+  /** 無人の処理。runs が 0 のときの handled・closed は「まだ測れていない」で、失敗が無いことを意味しない */
+  automation: { since: string; runs: number; handled: number; closed: number; ready: StatusCard[]; blocked: (StatusCard & { reason: string })[] };
+  byExecutor: { executor: string; total: number; waiting: number; aged: number }[];
+  slack: { lastSentAt: string | null; sent: number };
   kpis: StatusKpi[];
 }
 

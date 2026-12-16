@@ -131,7 +131,7 @@ async function main() {
         const now = new Date();
         fs.utimesSync(lockDir, now, now);
         sent.push(...keys);
-        withFileLock(SENT_FILE, () => writeFileAtomic(SENT_FILE, `${JSON.stringify({ keys: sent.slice(-SENT_KEEP) }, null, 2)}\n`));
+        withFileLock(SENT_FILE, () => writeFileAtomic(SENT_FILE, `${JSON.stringify({ lastSentAt: now.toISOString(), keys: sent.slice(-SENT_KEEP) }, null, 2)}\n`));
       },
     });
     for (const line of result.skipped) console.log(`[slack] 飛ばした: ${line}`);

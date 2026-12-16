@@ -14,6 +14,7 @@ const path = require('node:path');
 const backlogLib = require('./backlog-lib.cjs');
 const { parseImprovementRows, parseMustRatio, readReviews } = require('./strategy-lanes.cjs');
 const { datasetDir, datasetPath } = require('../../../../config/datasets.mjs');
+const { buildBalance, newCardsByWeek, readHistory } = require('./backlog-balance.cjs');
 const { RECURRENCE_LINE, closureOf, reappearedIds, stableKey } = require('./backlog-intake.cjs');
 const { addDays, isoWeekOf, isoWeekRange, jstDateOf } = require('../metrics/periods.mjs');
 
@@ -38,6 +39,13 @@ const TARGETS = { queue: 30, filedPerDelivered: 1, untriagedDays: 7, agedRatio: 
 /** 起票日の分からない完了がこの割合を超えたら、起票の数を使う KPI を未測定にする */
 const MAX_UNKNOWN_FILED_SHARE = 0.1;
 const LIMITS = { wip: 3, ownerDecisions: 5 };
+/** 枚数の収支を出す期間 (日)。比率の KPI は 28 日の窓を使う */
+const BALANCE_DAYS = [7, 14, 28, 90];
+const RATIO_DAYS = 28;
+/** これより近い日付の追記があれば、滞留でも「調べてはいる」カード */
+const ACTIVE_DAYS = 14;
+/** Slack に送れた記録 (notify-slack.mjs が書く。この端末だけのファイル) */
+const SLACK_SENT_FILE = '.local/slack-notify/sent.json';
 
 /** 自動起票の ID の頭 → 起票元。ほかは本文の `- **起票元** X`、無ければセッション */
 const AUTO_SOURCES = [['UI-FIX-', 'UI 検査'], ['CRITIC-PATTERN-', 'ブログの品質監査'], ['GSC-COV-', 'GSC の是正']];
@@ -73,9 +81,10 @@ function closedDateOf(item) {
  * - 総枚数・待ち・古いカード: backlog だけを数える (年間計画は置き場が別なので総枚数の目安に入れない)
  *
  * @param {{backlogCards:any[], annualCards:any[], ledgerItems:Record<string, any>, today:string, weeks:number,
- *          target?:number, untriagedMaxAgeDays?:number}} input
+ *          target?:number, untriagedMaxAgeDays?:number, newCards?:Map<string, number>|null}} input
+ *   newCards は git の履歴で数えた週ごとの起票。あれば原票の起票日より優先する (閉じて消えたカードも数えられる)
  */
-function buildFlow({ backlogCards, annualCards, ledgerItems, today, weeks, target, untriagedMaxAgeDays }) {
+function buildFlow({ backlogCards, annualCards, ledgerItems, today, weeks, target, untriagedMaxAgeDays, newCards = null }) {
   if (!Number.isInteger(weeks) || weeks < 1) throw new Error(`weeks は 1 以上の整数: ${weeks}`);
   const targetCards = target ?? DEFAULT_BACKLOG_TARGET_CARDS;
   const maxAgeDays = untriagedMaxAgeDays ?? DEFAULT_UNTRIAGED_MAX_AGE_DAYS;
@@ -127,6 +136,8 @@ function buildFlow({ backlogCards, annualCards, ledgerItems, today, weeks, targe
     }
   }
 
+  if (newCards) for (const row of rows.values()) row.filed = newCards.get(row.week) ?? 0;
+
   const byWait = Object.fromEntries([...backlogLib.WAITS, NO_WAIT].map((w) => [w, 0]));
   for (const card of backlogCards) {
     if (card.waits.length === 0) byWait[NO_WAIT] += 1;
@@ -146,7 +157,7 @@ function buildFlow({ backlogCards, annualCards, ledgerItems, today, weeks, targe
     untriagedStale,
     untriagedMaxAgeDays: maxAgeDays,
     limits: [
-      '起票は現存原票と実行台帳のID・起票日で集計。過去に削除され起票日が残らない分は不明。',
+      newCards ? '起票は git の履歴で、初めて載った週に数える。' : '起票は現存原票と実行台帳のID・起票日で集計。過去に削除され起票日が残らない分は不明。',
       '完了は台帳の記録日。実装等は検証成功の証拠がある実装・修正・検査・指標拡充。整理は既済・誤認など。統合と見送りは理由と行き先の記録があるもの。未記録の削除は除外。',
     ],
   };
@@ -190,6 +201,64 @@ function readDetections(root) {
     result['ブログの品質監査'] = { detected: lines.length, waiting: null };
   }
   return result;
+}
+
+/** 実行台帳での閉じ方。完了の記録が無ければ unrecorded */
+function outcomeOf(item) {
+  const closure = closureOf(item);
+  if (!closure) return 'unrecorded';
+  if (closure.state !== 'completed') return closure.state;
+  const last = (item.attempts ?? []).findLast((a) => a.outcome === 'completed') ?? {};
+  const type = last.class ?? item.class;
+  if (isDelivered(type, last)) return 'delivered';
+  return CLEANUP_CLASSES.has(type) ? 'cleanup' : 'other';
+}
+
+/** 本文に書かれた今日以前の最も新しい日付。起票から日が経っていても、最近調べたカードを見分ける */
+function lastTouchedOf(card, today) {
+  const dates = [...String(card.body ?? '').matchAll(/\d{4}-\d{2}-\d{2}/g)].map((m) => m[0]).filter((d) => d <= today);
+  return [card.filed, ...dates].filter(Boolean).sort().at(-1) ?? null;
+}
+
+/** 担当 (実行の区分) ごとの枚数 */
+function byExecutorOf(cards, agedIds) {
+  return [...new Set(cards.map((c) => c.executor ?? '未設定'))].map((executor) => {
+    const own = cards.filter((c) => (c.executor ?? '未設定') === executor);
+    return { executor, total: own.length, waiting: own.filter((c) => c.waits.length || c.tier === 'hold').length, aged: own.filter((c) => agedIds.has(c.id)).length };
+  }).sort((a, b) => b.total - a.total);
+}
+
+/** 無人の処理の実績。run の番号が付いた記録だけを数える (番号は 2026-12-17 から必ず付く) */
+function automationOf(cards, ledgerItems, today) {
+  const since = addDays(today, -7 * KPI_WEEKS * 2);
+  const runs = new Set();
+  let handled = 0;
+  let closed = 0;
+  for (const item of Object.values(ledgerItems)) {
+    for (const a of item.attempts ?? []) {
+      if (!a.runId || jstDateOf(a.at) < since || jstDateOf(a.at) > today) continue;
+      runs.add(a.runId);
+      handled += 1;
+      if (a.outcome === 'completed') closed += 1;
+    }
+  }
+  const declared = cards.filter((c) => backlogLib.SELF_EXECUTABLE.has(c.executor) && !c.wip);
+  const blocked = declared.flatMap((c) => {
+    const reason = c.tier === 'hold' ? 'やるかどうかが未決' : c.waits.length ? `待ち: ${c.waits.join('・')}`
+      : ledgerItems[c.id]?.status === 'quarantined' ? `連続で失敗して隔離 (${ledgerItems[c.id].quarantine?.lastReason ?? '理由未記録'})`
+        : backlogLib.autoDeadEnd(c, ledgerItems[c.id]);
+    return reason ? [{ ...brief(c), reason }] : [];
+  });
+  const blockedIds = new Set(blocked.map((c) => c.id));
+  return { since, runs: runs.size, handled, closed, ready: declared.filter((c) => !blockedIds.has(c.id)).map(brief), blocked };
+}
+
+/** Slack に最後に送れた日。webhook の有無は値に触れずに確かめられないので、送れた実績だけを見る */
+function readSlack(root) {
+  const file = path.join(root, SLACK_SENT_FILE);
+  if (!fs.existsSync(file)) return { lastSentAt: null, sent: 0 };
+  const { lastSentAt = null, keys = [] } = JSON.parse(fs.readFileSync(file, 'utf8'));
+  return { lastSentAt, sent: keys.length };
 }
 
 /** 起票元ごとの行き先。ledger に記録が残る分だけを数える */
@@ -257,12 +326,18 @@ function duplicateCount(cards, ledgerItems) {
  * @param {{backlogCards:any[], annualCards:any[], improvements:Array<{id:string,title:string,status:string,due:string}>,
  *   mustRatios:Array<{week:string,done:number,planned:number}>, ledgerItems:Record<string, any>, today:string,
  *   detections?:Record<string, {detected:number, waiting:number|null}>}} input
+ *   history は git の履歴 (readHistory)。無ければ収支は出さず、比率は起票日の記録から出す
  *   mustRatios は新しい週から並べた週次レビューの Must の達成数。detections は readDetections の戻り値
  */
-function buildStatus({ backlogCards, annualCards, improvements, mustRatios, ledgerItems, today, detections = {} }) {
+function buildStatus({ backlogCards, annualCards, improvements, mustRatios, ledgerItems, today, detections = {}, history = null, slack = { lastSentAt: null, sent: 0 } }) {
   const limit = LIMITS;
   const maxAge = DEFAULT_UNTRIAGED_MAX_AGE_DAYS;
-  const flow = buildFlow({ backlogCards, annualCards, ledgerItems, today, weeks: KPI_WEEKS * 2 });
+  const flow = buildFlow({ backlogCards, annualCards, ledgerItems, today, weeks: KPI_WEEKS * 2, newCards: history && newCardsByWeek(history, isoWeekOf) });
+  const balances = BALANCE_DAYS.flatMap((days) => {
+    const b = buildBalance(history, addDays(today, 1 - days), (id) => outcomeOf(ledgerItems[id]));
+    return b ? [{ days, ...b }] : [];
+  });
+  const monthly = balances.find((b) => b.days === RATIO_DAYS && b.reconciled);
   const all = [...backlogCards, ...annualCards];
   const sorted = [...backlogCards].sort(byPriority);
   const decisions = sorted.filter(needsDecision);
@@ -288,7 +363,9 @@ function buildStatus({ backlogCards, annualCards, improvements, mustRatios, ledg
   const to = isoWeekRange(recent(flow.weeks).at(-1).week).sunday;
   const unknownFiled = closedWithoutFiled(ledgerItems, from, to);
   const filedIsReliable = unknownFiled <= (filed + unknownFiled) * MAX_UNKNOWN_FILED_SHARE;
-  const ratio = delivered && filedIsReliable ? filed / delivered : null;
+  const ratio = monthly ? monthly.newPerDelivered : delivered && filedIsReliable ? filed / delivered : null;
+  const automation = automationOf(backlogCards, ledgerItems, today);
+  const agedActive = aged.filter((c) => daysBetween(lastTouchedOf(c, today) ?? c.filed, today) <= ACTIVE_DAYS).length;
   const agedRatio = workable.length ? aged.length / workable.length : null;
   const mustRate = planned ? sum(musts, 'done') / planned : null;
   const duplicates = duplicateCount(all, ledgerItems);
@@ -299,24 +376,33 @@ function buildStatus({ backlogCards, annualCards, improvements, mustRatios, ledg
       decisions: { total: decisions.length, shown: decisions.slice(0, limit.ownerDecisions).map(brief) },
       critical: sorted.filter((c) => c.tier === 'high' && c.kind === backlogLib.DEFECT_KIND).map(brief),
       wip: wip.map(brief),
-      automatic: backlogCards.filter((c) => backlogLib.SELF_EXECUTABLE.has(c.executor) && !c.waits.length && c.tier !== 'hold').map(brief),
+      automatic: automation.ready,
       ownerActions: sorted.filter((c) => c.waits.includes('ログイン') || (c.executor === OWNER_EXECUTOR && !needsDecision(c))).map(brief),
       measuring: { effects: pendingEffects.length, checks: annualCards.filter((c) => c.waits.includes('観測')).length },
-      aged: aged.map(brief),
+      aged: aged.map((c) => ({ ...brief(c), lastTouched: lastTouchedOf(c, today) })),
       overdue: all.filter((c) => isIsoDate(c.due ?? '') && c.due < today).sort((a, b) => a.due.localeCompare(b.due)).map(brief),
       overdueEffects: overdueEffects.map((r) => ({ id: r.id, due: r.due })),
     },
     flow,
+    balances,
+    automation,
+    byExecutor: byExecutorOf(backlogCards, new Set(aged.map((c) => c.id))),
+    slack,
     sources: bySource(all, ledgerItems, detections),
     kpis: [
-      kpi('filedPerDelivered', '起票 ÷ 実装完了 (直近 4 週)', ratio, '1 以下', ratio !== null && ratio <= TARGETS.filedPerDelivered, `起票 ${filed} 以上・実装完了 ${delivered}${unknownFiled ? `・起票日の記録が無い完了 ${unknownFiled}` : ''}`),
+      kpi('filedPerDelivered', '起票 ÷ 実装完了 (直近 4 週)', ratio, '1 以下', ratio !== null && ratio <= TARGETS.filedPerDelivered, monthly
+        ? `直近 ${RATIO_DAYS} 日に新しく載った ${monthly.entered.new}・実装完了 ${monthly.out.delivered} (git の履歴)`
+        : `起票 ${filed} 以上・実装完了 ${delivered}${unknownFiled ? `・起票日の記録が無い完了 ${unknownFiled}` : ''}`),
       kpi('duplicates', '同じ原因の重複', duplicates, '0', duplicates === 0, '同じ検出元・同じキーの二重と、閉じた ID の戻り'),
       kpi('recurred', '直したのに再発して開いている枚数', all.filter((c) => RECURRENCE_LINE.test(c.body)).length, null, null, '閉じた後に再検出され、再発として載ったカード。記録は 2026-12-15 から'),
       kpi('unsorted', `${TARGETS.untriagedDays} 日を超えた未選別`, unsorted.length, '0', unsorted.length === 0, '種類・実行・領域のどれかが無いカード'),
       kpi('queue', '実行待ちの枚数', workable.length, `${TARGETS.queue} 程度`, workable.length <= TARGETS.queue, `ほかに再開条件を待つ候補 (🟢) が ${candidates} 枚`),
-      kpi('agedRatio', `${maxAge} 日を超えた実行待ちの割合`, agedRatio, '10% 以下', agedRatio !== null && agedRatio <= TARGETS.agedRatio, `${aged.length} / ${workable.length} 枚`),
+      kpi('agedRatio', `${maxAge} 日を超えた実行待ちの割合`, agedRatio, '10% 以下', agedRatio !== null && agedRatio <= TARGETS.agedRatio, `${aged.length} / ${workable.length} 枚。このうち ${agedActive} 枚は直近 ${ACTIVE_DAYS} 日に記録の追記がある`),
       kpi('mustRate', '週次の最優先の達成率 (直近 4 週)', mustRate, '80% 以上', mustRate !== null && mustRate >= TARGETS.mustRate, musts.map((m) => `${m.week} ${m.done}/${m.planned}`).join('・') || '週次レビューに記録が無い'),
-      kpi('leadTime', '起票から実装完了までの日数 (中央値)', median(leads), null, null, `直近 ${KPI_WEEKS} 週・起票日の分かる ${leads.length} 枚`),
+      kpi('leadTime', '起票から実装完了までの日数 (中央値)', monthly ? monthly.lead.median : median(leads), null, null, monthly
+        ? `直近 ${RATIO_DAYS} 日・${monthly.lead.n} 枚。平均 ${monthly.lead.mean?.toFixed(1) ?? '—'}・9 割が ${monthly.lead.p90 ?? '—'} 日以内`
+        : `直近 ${KPI_WEEKS} 週・起票日の分かる ${leads.length} 枚`),
+      kpi('unrecorded', `記録を残さずに消えたカード (直近 ${RATIO_DAYS} 日)`, monthly ? monthly.out.unrecorded : null, '0', monthly?.out.unrecorded === 0, monthly ? '実行台帳に閉じ方が無い削除。実装完了には数えない' : 'git の履歴を読めない'),
       kpi('decisionAge', 'オーナーの判断を待つカードの経過日数 (中央値)', median(decisionAges), null, null, `起票からの日数。判断待ちに変わった日は記録が無い。${decisionAges.length} 枚`),
       kpi('ownerMinutes', 'オーナーの管理作業の時間', null, '週 30 分以内', null, '作業時間の記録が無い'),
       kpi('effectChecked', '完了した施策の効果の確認率', null, '90% 以上', null, `判定すると行が消えるので分母を復元できない。いま期限を過ぎた判定待ちは ${overdueEffects.length} / ${pendingEffects.length} 件`),
@@ -338,6 +424,8 @@ function readStatus(root, today) {
     ledgerItems: JSON.parse(read(datasetPath('agent.backlog-loop'))).items,
     today,
     detections: readDetections(root),
+    history: readHistory(root, addDays(today, -Math.max(...BALANCE_DAYS))),
+    slack: readSlack(root),
   });
 }
 

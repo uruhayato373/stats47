@@ -19,7 +19,9 @@ const LIST_MAX = 8;
 const TOP_GROUP = "Must";
 
 /** 題名を、そのカードがある層の一覧へのリンクにする */
-function CardRows({ cards, empty }: { cards: StatusCard[]; empty: string }) {
+type NotedCard = StatusCard & { reason?: string; lastTouched?: string | null };
+
+function CardRows({ cards, empty }: { cards: NotedCard[]; empty: string }) {
   if (!cards.length) return <EmptyRow colSpan={3}>{empty}</EmptyRow>;
   return cards.map((c) => (
     <Row key={c.id ?? c.title}>
@@ -31,6 +33,9 @@ function CardRows({ cards, empty }: { cards: StatusCard[]; empty: string }) {
         ) : (
           c.title
         )}
+        {(c.reason || c.lastTouched) && (
+          <span className="block text-xs text-muted-foreground">{c.reason ?? `起票 ${c.filed ?? "不明"}・最後の記録 ${c.lastTouched}`}</span>
+        )}
       </Cell>
       <Cell nowrap muted>{c.lane ?? "—"}</Cell>
       <Cell nowrap muted>{c.due ?? "—"}</Cell>
@@ -38,7 +43,7 @@ function CardRows({ cards, empty }: { cards: StatusCard[]; empty: string }) {
   ));
 }
 
-function CardPanel({ title, description, cards, empty }: { title: string; description?: string; cards: StatusCard[]; empty: string }) {
+function CardPanel({ title, description, cards, empty }: { title: string; description?: string; cards: NotedCard[]; empty: string }) {
   return (
     <PanelCard title={title} description={description}>
       <DataTable columns={["作業", "領域", "期日"]}>
@@ -67,7 +72,7 @@ export default function StatusPage() {
       </>
     );
   }
-  const { now, limits, flow, kpis, sources } = view.status;
+  const { now, limits, flow, kpis, sources, balances, automation, byExecutor, slack } = view.status;
   const musts = todoBoard().weeklyTasks.filter((t) => t.group === TOP_GROUP);
   const thisWeek = flow.outcomes.at(-1);
   const overdue = now.overdue.length + now.overdueEffects.length;
@@ -144,7 +149,56 @@ export default function StatusPage() {
           { key: "merged", label: "統合" },
           { key: "dropped", label: "見送り" },
         ]}
-        footer="起票日を残さずに消えた過去の作業は数えられないので、新規採用は実際より少なく出ます。"
+        footer="新規採用は、初めて台帳に載った週で数えます。記録を残さずに消えた作業は、下の収支の「記録なし」に出ます。"
+      />
+
+      <PanelCard title="枚数の収支" description="減った枚数を、実装で終えた分とそれ以外に分けます。整理や年間計画への移動で減っただけの期間は、新規 ÷ 実装が 1 を超えます。">
+        <DataTable columns={["期間", "期首", "新規", "戻り", "実装完了", "整理・統合", "見送り", "年間計画へ", "記録なし", "期末", "新規 ÷ 実装", "完了までの日数"]}>
+          {balances.length ? (
+            balances.map((b) =>
+              b.reconciled ? (
+                <Row key={b.days}>
+                  <Cell nowrap>直近 {b.days} 日</Cell>
+                  <Cell>{b.opening}</Cell>
+                  <Cell>{b.entered.new}</Cell>
+                  <Cell>{b.entered.fromAnnual + b.entered.reopened}</Cell>
+                  <Cell>{b.out.delivered}</Cell>
+                  <Cell>{b.out.cleanup + b.out.merged}</Cell>
+                  <Cell>{b.out.dropped}</Cell>
+                  <Cell>{b.out.annual}</Cell>
+                  <Cell>{b.out.unrecorded + b.out.other}</Cell>
+                  <Cell>{b.closing}</Cell>
+                  <Cell>{b.newPerDelivered?.toFixed(2) ?? "—"}</Cell>
+                  <Cell nowrap muted>{b.lead.median === null ? "—" : `中央 ${b.lead.median}・9 割 ${b.lead.p90}`}</Cell>
+                </Row>
+              ) : (
+                <EmptyRow key={b.days} colSpan={12}>直近 {b.days} 日は収支が合わないので出しません</EmptyRow>
+              ),
+            )
+          ) : (
+            <EmptyRow colSpan={12}>未測定 (git の履歴が足りません)</EmptyRow>
+          )}
+        </DataTable>
+      </PanelCard>
+
+      <PanelCard title="担当ごとの枚数" description="待ちは、判断・承認・ログイン・時期のどれかを待っている枚数です。">
+        <DataTable columns={["担当", "枚数", "待ち", "長期滞留"]}>
+          {byExecutor.map((e) => (
+            <Row key={e.executor}>
+              <Cell>{e.executor}</Cell>
+              <Cell>{e.total}</Cell>
+              <Cell>{e.waiting}</Cell>
+              <Cell>{e.aged}</Cell>
+            </Row>
+          ))}
+        </DataTable>
+      </PanelCard>
+
+      <CardPanel
+        title={`無人の処理が選べない作業 (${automation.blocked.length} 件)`}
+        description={`${automation.runs ? `${automation.since} 以降に ${automation.runs} 回動き、${automation.handled} 件を扱って ${automation.closed} 件を閉じました。` : "実績は未測定です (実行の番号が付いた記録がまだありません)。"}Slack への通知は${slack.lastSentAt ? `最後に ${slack.lastSentAt.slice(0, 10)} に送れました。` : "送れた記録がありません。"}`}
+        cards={automation.blocked}
+        empty="ありません"
       />
 
       <PanelCard title="どこから来た作業が終わっているか" description="検出と処置待ちは指摘の数、ほかは作業の枚数です。1 つの作業が複数の指摘をまとめます。">

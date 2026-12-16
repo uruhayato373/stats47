@@ -120,7 +120,7 @@ function recordLocked({ id, className, outcome, gateCommands, gatePass, policy }
       at: new Date().toISOString(),
       model: getArg('--model'),
       effort: getArg('--effort'),
-      runId: getArg('--run-id'),
+      runId: getArg('--run-id') ?? process.env.GITHUB_RUN_ID, // 無人の実行の実績 (/plan/status) はこの番号で数える
       turns: num('--turns'),
       costUsd: num('--cost-usd'),
       gate: gateCommands.length > 0 ? { commands: gateCommands, pass: gatePass } : null,
