@@ -1,0 +1,30 @@
+{
+  "kind": "scatter",
+  "xKey": "consumption-expenditure-multi-person-households-per-month",
+  "yKey": "financial-assets-balance-multi-person-households",
+  "year": "x:2024/y:2019",
+  "xSource": "r2:app/ranking/consumption-expenditure-multi-person-households-per-month/values.json",
+  "ySource": "r2:app/ranking/financial-assets-balance-multi-person-households/values.json",
+  "fetchedAt": "2026-08-11T23:17:35.573Z",
+  "restoredFrom": "scatter-restore-from-ssot (session 2026-08-12)",
+  "verifiedBy": "article-title-value-match",
+  "verifiedMatchRate": {
+    "x": 1,
+    "y": 1
+  },
+  "note": "元SVGに点別数値テキストなし。circle+title(県名のみ)をピクセル換算しSSOTと照合(3%許容で46/46一致)。",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug savings-balance-gap --keys consumption-expenditure-multi-person-households-per-month,financial-assets-balance-multi-person-households --data-name savings-vs-consumption-scatter",
+  "axes": {
+    "x": {
+      "metricKey": "consumption-expenditure-multi-person-households-per-month",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "financial-assets-balance-multi-person-households",
+      "year": "2019年",
+      "proof": "values"
+    }
+  },
+  "pearsonR": 0.5668
+}
