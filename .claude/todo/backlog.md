@@ -102,11 +102,12 @@ updated: 2026-12-15
 ### [ANALYSIS-LIBRARY-01] 管理画面から事業の分析根拠を検索し、関連する作業の現在地を原票で確認する
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [検証:npm test -w apps/admin] [起票:2026-12-16] [領域:管理]
 
-- **担当工程** [M] `admin-console` スキルを使う Claude Code が [週次・月次の表示部品](../../apps/admin/app/plan/reviews/review-parts.tsx) と `business.analyses` の4件を読み、記録の検索と原票照合を1画面で実装する。
+- **担当工程** [M] `strategy-advisor` が表示する記録と原票の対応を決め、`admin-console` スキルを使う Claude Code が [週次・月次の表示部品](../../apps/admin/app/plan/reviews/review-parts.tsx) と `business.analyses` の4件を読み、記録の検索と原票照合を1画面で実装する。
 - **対象** [分析と提案の記録](../rules/docs-vs-issues.md#分析と提案の記録)。事業運営の分析が対象。公開用の「問い」の記事制作（ANALYSIS-CYCLE-01）は対象外。
 - **次** ① `datasetDir("business.analyses")` と既存のMarkdown読み込み口で一覧と本文を表示。戦略のレビュー記録から到達可能にする。② 題名・本文・原票IDの検索と領域の絞り込みを付ける。③ 既存の原票パーサで backlog・annual・improvements の所在を引き、移動・統合・完了を証拠のある範囲で示す。原票不在だけで完了扱いしない。
 - **停止条件** 分析の複製・進捗の二重入力・外部送信・自動起票・権限変更・公開はしない。入力不備を空の一覧に見せない。ファイル名や本文リンクから任意のローカルファイルを開かせない。
 - **完了条件** 4件と根拠を読め、追加の1件が一覧の手更新なしで現れる。原票移動、欠測、不正な入力、同名IDをテスト。PC・スマホで検索から詳細、原票への移動を確認し、管理画面の単体テスト・型検査・台帳検査を通す。
+- **観測 (2026-12-16)** 担当工程の欄がエージェント名でなくスキル名で始まっていて backlog:next が全件で止まったので、担当を strategy-advisor にした (内容は変えていない)。書式の誤りは PR 前の検査 (preflight:pr) を通っていた
 
 ### [SSDS-CITY-COVERAGE-01] 市区町村22表の未対応197項目を公開済み指標と突合し、実際に追加できる項目を絞る
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:npm run estat:ssds-level:check] [起票:2026-12-15] [領域:データ]
@@ -671,6 +672,7 @@ updated: 2026-12-15
 - **観測 (2026-12-16)** 2026-12-16: 公開中の engel-coefficient-prefecture-ranking が、社会・人口統計体系の「食料費割合」(2024年の47県の単純平均 27.8%) を「エンゲル係数」と呼んでいる (29 か所)。定義シートは、公表のエンゲル係数 (同 29.45%) とは値も順位も一致しないと書いている。直し方は、図と値を公表の系列 (engel-coefficient) に替えるか、呼び名を食料費割合に替えて違いを書くか。検索語は「エンゲル係数」なので前者を先に検討する。food-price-regional-2026 は違いを本文に断っているので対象外。household-spending-prefecture-gap は差し替え稿で食料費割合に直した
 - **観測 (2026-12-16)** 2026-12-16: 11-24 に移した 9 本のうち household-spending-prefecture-gap と communication-cost-burden を直し、審査 PASS で contents/blog に置いた (published: false)。支出は食料費割合をエンゲル係数と呼ぶ誤り、通信費は携帯契約数が法人名義を含むという出典の無い断定を外した。savings-balance-gap は再々審査中。どれも公開はしていない (11-30 の承認は先の 8 本に使った)。残る MINOR は各 review.md にある
 - **観測 (2026-12-16)** 2026-12-16: savings-balance-gap も審査 PASS。published: false で contents/blog に置いた。残る MINOR は「沖縄県の貯蓄率は36番目」に「高い方から」を補う 1 件。engel-coefficient-prefecture-ranking は公表の系列 (engel-coefficient、2007〜2025年) で書き直し中。2025 年は大阪府・長崎県 33.6% が最高、愛知県 27.5% が最低で、公開中の題の答え (兵庫・栃木) と変わる
+- **観測 (2026-12-16)** 2026-12-16: engel-coefficient-prefecture-ranking を公表の系列で書き直した (未公開・審査 PASS の後、小さな指摘を反映して再審査中)。公開するときは 3 本を同時に出す: 注記が逆になる engel-coefficient-vs-prefectural-income と、兵庫県を全国トップと書く information-communication-coefficient-ranking も該当箇所だけ直した稿を置いた。前者は、散布図に県名が出ているのに「県名の目印がない」と書いていた誤りも直した。出典の指標の定義に、県庁所在市 (東京都は区部) の値だという注記が無い点は未対応 (METRIC-SUBTITLE-KAKEI-NOTE-01 の範囲)
 
 ### [MUNI-THEME-INDEX-STAGING-01] 市区町村×テーマのページを、人口の多い市から段階的に検索に出す
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-11-09] [領域:サイト]
