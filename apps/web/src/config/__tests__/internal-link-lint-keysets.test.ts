@@ -9,7 +9,7 @@ import { describe, expect, it } from "vitest";
 import { KNOWN_THEME_SLUGS } from "../known-theme-slugs";
 
  
-const { __loadKeySetsForTest } = await import(
+const { __loadKeySetsForTest, lintInternalLinks } = await import(
   "../../../scripts/lib/internal-link-lint.mjs"
 );
 
@@ -44,6 +44,15 @@ describe("internal-link-lint の key 集合", () => {
   it("gone: GONE_RANKING_KEYS を読めている", () => {
     const { rankingGone } = __loadKeySetsForTest();
     expect(rankingGone.size).toBeGreaterThan(100);
+  });
+
+  it("ranking: 定義はあるが非公開のランキングへのリンクを止め、転送のある旧 key と公開中の key は通す", () => {
+    const { rankingUnpublished } = __loadKeySetsForTest();
+    expect(rankingUnpublished.has("total-population")).toBe(false);
+    const blockersOf = (key: string) => lintInternalLinks(`[x](/ranking/${key})`).blockers;
+    expect(blockersOf("volunteer-activity-international-cooperation-15plus")).toHaveLength(1);
+    expect(blockersOf("foreign-resident-count-per-100k")).toHaveLength(0);
+    expect(blockersOf("total-population")).toHaveLength(0);
   });
 
   it("municipalities: 生成索引の公開 key が KNOWN_MUNICIPALITY_RANKING_KEYS と完全一致する", () => {

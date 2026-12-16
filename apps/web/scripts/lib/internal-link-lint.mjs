@@ -14,7 +14,9 @@ import { isPrefectureAreaCode } from "../../../../packages/area/mirror/prefectur
  *
  * オフラインで判定する型と根拠:
  *   /ranking/<key> … GONE_RANKING_KEYS にあれば 410 / KNOWN_RANKING_KEYS にも metric config にも
- *                    無ければ soft 404 (38 件の live 実測に対し 38/38 一致・誤検知 0)
+ *                    無ければ soft 404 (38 件の live 実測に対し 38/38 一致・誤検知 0)。
+ *                    定義はあるが非公開 (生成索引 data/content/pages/ranking.json の published:false) で、
+ *                    転送の台帳にも無ければ 410
  *   /blog/<slug>   … GONE_BLOG_SLUGS にあれば 410
  *   /category/<key>… カテゴリマスタ (17 軸) 外なら 404
  *   /areas/<code>  … 01000-47000 以外なら 410
@@ -68,6 +70,8 @@ const SOURCES = {
   geoAnalyses: datasetPath("geo.analyses"),
   // KNOWN_MUNICIPALITY_RANKING_KEYS は TS で計算される集合なので、sync-content-catalog.ts が
   // それを published に焼き込んだ生成索引を読む (鮮度は npm run content:check が検査する)
+  rankingPages: path.join(datasetDir("content.pages"), "ranking.json"),
+  rankingRedirects: datasetPath("site.ranking-redirects"),
   municipalityRankingPages: path.join(datasetDir("content.pages"), "municipality-ranking.json"),
   municipalityPrefectureRankingKeys: datasetPath("municipalities.prefecture-ranking"),
 };
@@ -148,6 +152,15 @@ function loadKeySets() {
       .map((page) => page.key),
   );
   if (!municipalityRanking.size) throw new Error("internal-link-lint: 市区町村ランキング集合が空です");
+  // 定義 (data/metrics) があっても非公開なら 410。転送のある旧 key は現行ページへ着地するので除く
+  const rankingRedirected = readLedgerSet(SOURCES.rankingRedirects, "redirects", "from");
+  const rankingPages = JSON.parse(readRequired(SOURCES.rankingPages)).pages;
+  if (!rankingPages.some((page) => page.published === true)) {
+    throw new Error("internal-link-lint: 公開中のランキング集合が空です");
+  }
+  const rankingUnpublished = new Set(
+    rankingPages.filter((page) => page.published === false && !rankingRedirected.has(page.key)).map((page) => page.key),
+  );
   // 台帳の段階 (waves) のうち出した段階 (released) の指標だけがページになる (読み込み口 municipality-prefecture-ranking.ts と同じ選び方)
   const municipalityPrefectureRanking = new Set(
     JSON.parse(readRequired(SOURCES.municipalityPrefectureRankingKeys))
@@ -162,7 +175,11 @@ function loadKeySets() {
     municipalityPrefectureRanking,
     geoSlugs,
     rankingKnown: known,
-    rankingGone: readLedgerSet(SOURCES.goneRankingKeys, "keys", "key"),
+    rankingUnpublished,
+    // middleware は転送を 410 より先に見るので、転送のある旧 key はリンク切れではない
+    rankingGone: new Set(
+      [...readLedgerSet(SOURCES.goneRankingKeys, "keys", "key")].filter((key) => !rankingRedirected.has(key)),
+    ),
     blogGone: readLedgerSet(SOURCES.goneBlogSlugs, "slugs", "slug"),
     // 旧 slug → 現行 slug の 301。live では 200 に着地するのでリンク切れではない
     blogRedirects: readLedgerSet(SOURCES.blogRedirects, "redirects", "from"),
@@ -302,6 +319,9 @@ export function lintInternalLinks(content, opts = {}) {
       if (sets.rankingGone.has(key)) {
         broken++;
         blockers.push(`リンク切れ (410 Gone): ${link.href} — GONE_RANKING_KEYS 掲載 (${where})`);
+      } else if (sets.rankingUnpublished.has(key)) {
+        broken++;
+        blockers.push(`リンク切れ (410 Gone): ${link.href} — 非公開のランキング。出典は本文に書くか、公開中のランキングを指す (${where})`);
       } else if (sets.rankingKnown.size && !sets.rankingKnown.has(key)) {
         broken++;
         blockers.push(

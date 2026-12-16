@@ -839,7 +839,7 @@ Must が形骸化するため、足りなければ月次の目標側を下げる
 | markdown 表の全面禁止 | 機械 | blocker | `countMarkdownTables` |
 | chart-placeholder / インライン svg / 記事内「関連」見出し | 機械 | blocker | 正規表現 |
 | 内部リンク 3 本以上 | 機械 | blocker | `countInternalLinks` |
-| 内部リンクの実在 (soft 404 と、廃止した `/correlation` を含む) | 機械 | blocker | `lintInternalLinks` |
+| 内部リンクの実在 (soft 404・非公開のランキング・廃止した `/correlation` を含む) | 機械 | blocker | `lintInternalLinks` |
 | source-link: 図直下1枚 / 末尾集約・重複・隣接・図なし節 禁止 | 機械 | blocker | `lintSourceLinkPlacement` |
 | **SVG: 参照先が実在する (画像切れ)** | 機械 | blocker | `missingSvgFiles` |
 | SVG: 3点セット (.json + .source.json) | 機械 | blocker | 系譜 gate |
