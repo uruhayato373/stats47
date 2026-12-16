@@ -2472,7 +2472,7 @@
       "id": "blog:communication-cost-burden",
       "kind": "blog",
       "key": "communication-cost-burden",
-      "title": "家計の交通・通信費は車社会で増える──群馬19.9%と大阪10.7%を分ける公共交通",
+      "title": "家計の交通・通信費の地域差は車の費用の差──群馬19.9%と大阪10.7%",
       "href": "/blog/communication-cost-burden",
       "published": true,
       "rankingKeys": [
@@ -4114,13 +4114,12 @@
       "id": "blog:engel-coefficient-prefecture-ranking",
       "kind": "blog",
       "key": "engel-coefficient-prefecture-ranking",
-      "title": "食費の割合が最も高いのは兵庫、最も低いのは栃木",
+      "title": "エンゲル係数は大阪と長崎が33.6%で最高、愛知が27.5%で最低",
       "href": "/blog/engel-coefficient-prefecture-ranking",
       "published": true,
       "rankingKeys": [
-        "consumption-expenditure-multi-person-households-per-month",
-        "food-expenditure-ratio-multi-person-households",
-        "information-communication-coefficient"
+        "engel-coefficient",
+        "food-expenditure-ratio-multi-person-households"
       ],
       "tagIds": [
         "tag:t-ba8e4beb69bf",
@@ -6575,7 +6574,7 @@
       "id": "blog:household-spending-prefecture-gap",
       "kind": "blog",
       "key": "household-spending-prefecture-gap",
-      "title": "月の生活費は県で1.4倍違う",
+      "title": "月の消費支出は県庁所在市の家計で1.4倍違う",
       "href": "/blog/household-spending-prefecture-gap",
       "published": true,
       "rankingKeys": [
@@ -6587,9 +6586,8 @@
       "tagIds": [
         "tag:household-finance",
         "tag:consumption-expenditure",
-        "tag:engel-coefficient",
         "tag:food-expenditure",
-        "tag:living-expenses"
+        "tag:t-f5e3bc62fa7c"
       ]
     },
     {
@@ -7460,12 +7458,11 @@
       "id": "blog:international-cooperation-volunteer-map",
       "kind": "blog",
       "key": "international-cooperation-volunteer-map",
-      "title": "海外旅行に熱心な県が国際協力に冷たい理由",
+      "title": "国際協力ボランティア率は、海外旅行率の高い県ほど高いか",
       "href": "/blog/international-cooperation-volunteer-map",
       "published": true,
       "rankingKeys": [
         "foreign-resident-count-per-100k",
-        "foreign-resident-population",
         "overseas-travel-annual-participation-rate-15plus",
         "volunteer-activity-international-cooperation-15plus"
       ],
@@ -7474,7 +7471,7 @@
         "tag:volunteering",
         "tag:activity-participation-rate",
         "tag:global-awareness",
-        "tag:multicultural-coexistence"
+        "tag:t-5dd7af9d19a3"
       ]
     },
     {
@@ -11298,18 +11295,16 @@
       "id": "blog:pharma-medical-device-production-map",
       "kind": "blog",
       "key": "pharma-medical-device-production-map",
-      "title": "医薬品・医療機器の生産地図",
+      "title": "「薬の富山」は、製剤の出荷額で何位?",
       "href": "/blog/pharma-medical-device-production-map",
       "published": true,
-      "rankingKeys": [
-        "manufacturing-shipment-amount"
-      ],
+      "rankingKeys": [],
       "tagIds": [
         "tag:pharmaceuticals",
-        "tag:medical-devices",
         "tag:pharmaceutical-industry",
         "tag:chemical-industry",
-        "tag:healthcare"
+        "tag:medical-devices",
+        "tag:manufacturing"
       ]
     },
     {
@@ -12873,15 +12868,13 @@
       "rankingKeys": [
         "avg-savings-rate-worker-households",
         "consumption-expenditure-multi-person-households-per-month",
-        "current-savings-balance-multi-person-households",
         "financial-assets-balance-multi-person-households",
         "household-head-income-worker-households-per-month"
       ],
       "tagIds": [
         "tag:savings",
         "tag:consumption-expenditure",
-        "tag:household-finance",
-        "tag:prefectural-character"
+        "tag:household-finance"
       ]
     },
     {

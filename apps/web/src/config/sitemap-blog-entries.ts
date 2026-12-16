@@ -6,7 +6,7 @@
  * ビルド時は R2 に到達できないため、sitemap.ts はこの git 定数を読む。
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
- * 最終生成日: 2026-12-15
+ * 最終生成日: 2026-12-16
  * 件数: blog 977 / tag 74 / survey 152
  */
 
@@ -172,7 +172,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "coffee-shop-consumption-expenditure-prefecture-gap", lastModified: "2026-11-09" },
   { slug: "commercial-land-price-trend", lastModified: "2026-05-28T11:39:53.464Z" },
   { slug: "commercial-sales-productivity-gap", lastModified: "2026-05-28T11:39:53.464Z" },
-  { slug: "communication-cost-burden", lastModified: "2026-05-28T11:39:53.464Z" },
+  { slug: "communication-cost-burden", lastModified: "2026-12-16" },
   { slug: "communication-group-consumption-expenditure-prefecture-gap", lastModified: "2026-11-04" },
   { slug: "commute-by-bicycle-prefecture-gap", lastModified: "2026-09-02" },
   { slug: "commute-by-car-prefecture-gap", lastModified: "2026-08-30" },
@@ -285,7 +285,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "engel-coefficient-living-standard-myth", lastModified: "2026-11-09" },
   { slug: "engel-coefficient-prefecture-ranking", lastModified: "2026-12-16" },
   { slug: "engel-coefficient-rise-hardship-2025", lastModified: "2026-11-09" },
-  { slug: "engel-coefficient-vs-prefectural-income", lastModified: "2026-10-07" },
+  { slug: "engel-coefficient-vs-prefectural-income", lastModified: "2026-12-16" },
   { slug: "engineer-telework-prefecture", lastModified: "2026-11-25" },
   { slug: "engineer-vs-professions-income", lastModified: "2026-06-02" },
   { slug: "estat-7-techniques-from-unusable-to-usable", lastModified: "2026-06-04" },
@@ -422,7 +422,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "household-solo-vs-dualincome", lastModified: "2026-05-28T11:39:53.464Z" },
   { slug: "household-spending-25-years-bought-less-bought-more", lastModified: "2026-11-09" },
   { slug: "household-spending-before-after-inflation", lastModified: "2026-12-16" },
-  { slug: "household-spending-prefecture-gap", lastModified: "2026-06-07" },
+  { slug: "household-spending-prefecture-gap", lastModified: "2026-12-16" },
   { slug: "household-spending-seasons-and-tax-hike-swings", lastModified: "2026-11-09" },
   { slug: "household-structure-daytime-population-gap", lastModified: "2026-10-09" },
   { slug: "household-structure-transformation", lastModified: "2026-05-28T11:39:53.464Z" },
@@ -466,14 +466,14 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "infant-deaths-prefecture-gap", lastModified: "2026-12-07" },
   { slug: "inflation-rate-prefecture-gap", lastModified: "2026-05-25" },
   { slug: "inflow-population-ratio-prefecture-gap", lastModified: "2026-06-13" },
-  { slug: "information-communication-coefficient-ranking", lastModified: "2026-09-05" },
+  { slug: "information-communication-coefficient-ranking", lastModified: "2026-12-16" },
   { slug: "information-private-establishments-prefecture-gap", lastModified: "2026-12-07" },
   { slug: "inpatient-rate-prefecture-gap", lastModified: "2026-11-14" },
   { slug: "insecticide-consumption-expenditure-prefecture-gap", lastModified: "2026-11-04" },
   { slug: "instant-noodles-consumption-prefecture-gap", lastModified: "2026-11-09" },
   { slug: "intellectual-crime-tokyo-kagawa-gap", lastModified: "2026-11-23" },
   { slug: "interior-furnishings-group-consumption-expenditure", lastModified: "2026-11-04" },
-  { slug: "international-cooperation-volunteer-map", lastModified: "2026-05-28T11:39:53.464Z" },
+  { slug: "international-cooperation-volunteer-map", lastModified: "2026-12-16" },
   { slug: "ishikawa-food-culture", lastModified: "2026-11-09" },
   { slug: "ishikawa-migration-flow", lastModified: "2026-08-30" },
   { slug: "ishikawa-municipal-finance", lastModified: "2026-09-02" },
@@ -545,7 +545,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "major-lake-area-prefecture-gap", lastModified: "2026-09-02" },
   { slug: "manager-annual-income-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "mandarin-expenditure-ranking", lastModified: "2026-11-09" },
-  { slug: "manufacturing-aichi-dominance", lastModified: "2026-11-29" },
+  { slug: "manufacturing-aichi-dominance", lastModified: "2026-12-16" },
   { slug: "manufacturing-employees-prefecture-gap", lastModified: "2026-12-07" },
   { slug: "manufacturing-establishments-prefecture-gap", lastModified: "2026-08-29" },
   { slug: "manufacturing-industry-added-value-prefecture-gap", lastModified: "2026-09-01" },
@@ -694,7 +694,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "personal-computer-expenditure-ranking", lastModified: "2026-11-13" },
   { slug: "pet-food-consumption-expenditure-prefecture-gap", lastModified: "2026-11-14" },
   { slug: "pet-supplies-consumption-expenditure-prefecture-gap", lastModified: "2026-11-04" },
-  { slug: "pharma-medical-device-production-map", lastModified: "2026-05-28T11:39:53.464Z" },
+  { slug: "pharma-medical-device-production-map", lastModified: "2026-12-16" },
   { slug: "pharmaceutical-sales-count-prefecture-gap", lastModified: "2026-12-07" },
   { slug: "pharmacist-income-prefecture-gap", lastModified: "2026-06-10" },
   { slug: "pharmacy-count-prefecture-ranking", lastModified: "2026-06-04" },
@@ -794,7 +794,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "sales-amount-private-prefecture-gap", lastModified: "2026-12-07" },
   { slug: "sashimi-platter-consumption-quantity-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "sausage-consumption-quantity-prefecture-gap", lastModified: "2026-10-28" },
-  { slug: "savings-balance-gap", lastModified: "2026-05-28T11:39:53.464Z" },
+  { slug: "savings-balance-gap", lastModified: "2026-12-16" },
   { slug: "savings-rate-gap", lastModified: "2026-05-28T11:39:53.464Z" },
   { slug: "savory-bread-consumption-expenditure-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "sawmill-count-prefecture-gap", lastModified: "2026-12-07" },
