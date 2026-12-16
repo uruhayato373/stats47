@@ -564,12 +564,15 @@ export function scatterChartFromArticleData(
   const sources = [...new Set(metricSources.length ? metricSources : opts.sourceNames ?? [])];
   if (!sources.length) return { skip: '出典が無い' };
   const colorMetric = opts.y.metric ?? opts.x.metric ?? opts.colorMetric;
+  // The delivered yearName can say 年度 for a calendar-year metric; the definition decides, as in the other types.
+  const xYear = yearLabelOf(opts.x.year, opts.x.metric);
+  const yYear = yearLabelOf(opts.y.year, opts.y.metric);
   const presentation = presentationOf(data, colorMetric);
   const subject = presentation.colorScheme === DEFAULT_SEQUENTIAL_SCHEME ? SCATTER_CATEGORY_SCHEME[text(colorMetric?.category)] : undefined;
   return {
     title: sameMetric && text(data.title) ? text(data.title).replace(/\s*[×x]\s*/, 'と') : scatterTitle(`${xName}と${yName}`, text(data.title)),
-    meta: opts.x.year === opts.y.year ? opts.x.year : `横軸 ${opts.x.year}・縦軸 ${opts.y.year}`,
-    source: sources.join('・'),
+    meta: xYear === yYear ? xYear : `横軸 ${xYear}・縦軸 ${yYear}`,
+    source: sources.filter((name) => !sources.some((other) => name.startsWith(`${other}（`))).join('・'),
     presentation: subject ? ({ ...presentation, colorScheme: subject } as MetricPresentation) : presentation,
     excludedCount: opts.excludedCount,
     xLabel: xAxis.label, yLabel: yAxis.label, formatX: xAxis.format, formatY: yAxis.format,

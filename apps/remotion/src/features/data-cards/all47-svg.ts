@@ -242,8 +242,10 @@ export function renderTopThree(
   const unitFits = needed <= Math.max(TOP_VALUE_RIGHT, opts.valueRoom ?? opts.width);
   const valueRight = unitFits ? Math.max(TOP_VALUE_RIGHT, needed) : TOP_VALUE_RIGHT;
   const showUnit = Boolean(unit) && unitFits;
+  // 同率で 4 件並ぶときは件数ではなく順位で書く
+  const heading = opts.heading ?? (rows.length > TOP_PANEL.count ? '上位3位' : opts.capitalCities ? '上位3市' : '上位3県');
   return [
-    text(opts.heading ?? (opts.capitalCities ? '上位3市' : '上位3県'), x, opts.top + 24, TEMPLATE_MIN_FONT_SIZE, opts.width, muted, 700),
+    text(heading, x, opts.top + 24, TEMPLATE_MIN_FONT_SIZE, opts.width, muted, 700),
     ...rows.map(({ r, rank, value }, i) => {
       const y = opts.top + 84 + i * opts.rowGap;
       const valueEnd = x + valueRight - (showUnit ? TOP_UNIT_GAP + unitWidth : 0);
