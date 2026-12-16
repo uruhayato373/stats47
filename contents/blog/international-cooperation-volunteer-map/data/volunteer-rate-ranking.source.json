@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "volunteer-activity-international-cooperation-15plus",
+  "year": "2006",
+  "unit": "％",
+  "label": "国際協力に関係したボランティア活動行動者率",
+  "readerLabel": "国際協力に関係したボランティア活動行動者率",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/volunteer-activity-international-cooperation-15plus/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug international-cooperation-volunteer-map --keys volunteer-activity-international-cooperation-15plus --data-name volunteer-rate-ranking",
+  "fetchedAt": "2026-12-16T00:24:43.293Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}
