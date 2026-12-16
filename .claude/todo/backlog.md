@@ -99,6 +99,15 @@ updated: 2026-12-15
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [ANALYSIS-LIBRARY-01] 管理画面から事業の分析根拠を検索し、関連する作業の現在地を原票で確認する
+タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [検証:npm test -w apps/admin] [起票:2026-12-16] [領域:管理]
+
+- **担当工程** [M] `admin-console` スキルを使う Claude Code が [週次・月次の表示部品](../../apps/admin/app/plan/reviews/review-parts.tsx) と `business.analyses` の4件を読み、記録の検索と原票照合を1画面で実装する。
+- **対象** [分析と提案の記録](../rules/docs-vs-issues.md#分析と提案の記録)。事業運営の分析が対象。公開用の「問い」の記事制作（ANALYSIS-CYCLE-01）は対象外。
+- **次** ① `datasetDir("business.analyses")` と既存のMarkdown読み込み口で一覧と本文を表示。戦略のレビュー記録から到達可能にする。② 題名・本文・原票IDの検索と領域の絞り込みを付ける。③ 既存の原票パーサで backlog・annual・improvements の所在を引き、移動・統合・完了を証拠のある範囲で示す。原票不在だけで完了扱いしない。
+- **停止条件** 分析の複製・進捗の二重入力・外部送信・自動起票・権限変更・公開はしない。入力不備を空の一覧に見せない。ファイル名や本文リンクから任意のローカルファイルを開かせない。
+- **完了条件** 4件と根拠を読め、追加の1件が一覧の手更新なしで現れる。原票移動、欠測、不正な入力、同名IDをテスト。PC・スマホで検索から詳細、原票への移動を確認し、管理画面の単体テスト・型検査・台帳検査を通す。
+
 ### [SSDS-CITY-COVERAGE-01] 市区町村22表の未対応197項目を公開済み指標と突合し、実際に追加できる項目を絞る
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:npm run estat:ssds-level:check] [起票:2026-12-15] [領域:データ]
 
@@ -154,6 +163,7 @@ updated: 2026-12-15
 - **次 (12-10 以降)**: `node .claude/scripts/themes/evaluate-theme-experiments.mjs --check` で実験の観測を確かめ、判定を付ける。そのうえで提案文書の「採用決定」の 3 点 (章の順と見出し・足す指標・変えてよい構成) をオーナーが決め、1 テーマずつ手で直す (`theme-proposal-format.md`)。足す案の指標は、提案文書で機械の検査を通ったものに限る。
 - **完了条件**: 17 テーマの提案が、実装済みか、不採用の理由つきで閉じられている。実装したテーマは `validate:catalog` が error 0 で、実験を `metricScope: all-routes` で登録している。
 - **変更 (2026-12-15)** 待っていた実験の判定日 12-10 が過ぎたので着手できる列へ戻す。判定の道具は `packages/ops/src/themes/evaluate-theme-experiments.mjs --check` へ移っている。12-15 の実行では判定待ち 23 件・記録 0 件で、先に判定を付ける
+- **観測 (2026-12-16)** 2026-12-16: 構成変更 (10-07・10-08) の 10 実験に判定を付けた。56 日の窓は埋まったが、7 件は標本が下限に届かず、高齢化・人口動態・物価の 3 件は途中の 11-12 に題も変えていて構成の効果だけを取り出せないので、どれも insufficient-data で閉じた (効果ありとも無しとも言わない)。題の変更の 13 実験は、いまの 28 日窓 (11-06〜12-03) に変更前の日が入るので、次の土曜 (12-19) の取得で窓が 11-12 以降だけになってから読む。これで、待つ実験が無くなったのは漁業・医療・労働移動・住まいの 4 テーマ。この 4 テーマは提案文書 (data/themes/reviews/2026-11-14-theme-<key>.md) の採否に進める。残り 13 テーマは題の変更の 56 日判定 (2027-01-07) まで動かさない
 
 ### [SEARCH-EXISTING-PAGES-01] 検索流入が落ちた既存記事を表示回数・順位・比較対象に分けて見直す
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-15] [期日:2026-12-19] [領域:サイト]
@@ -809,6 +819,8 @@ updated: 2026-12-15
 - **2026-12-01 の dry_run (run 46524666402)**: 873 記事のうち 859 本を描き直せた (11 本は data JSON なし)。失敗は 3 本で、散布図の source.json が無い (estimated-hourly-wage-ranking の salary-vs-hours-scatter、manufacturing-aichi-dominance の fetched-employees-scatter、tokyo-real-income-after-rent の cpi-vs-di-scatter。3 記事は今の図のまま)。外した校訂 34 図の直しは描き直し後の図に中身として入っていた。公開版の「年度」が「年」になる 48 図は指標定義の yearFormat が暦年。工業用水の校訂は単位の変化 (万m³/日) に合わせた。`fixFigureTemplate` は描き直せなかった図にも当たる無害な変換なので残した。
 - **残り (2026-12-01)**: 校訂 7 件 (manufacturing-aichi-dominance の 6 図と earthquake-insurance-prefecture-gap の散布図) は、描き直し前の公開図にすでに置換元が無く、K-S1-09・K-S1-10 の生成が止まる。公開図の年の表記を指標定義と照らしてから校訂を直す。失敗した 3 記事は散布図の source.json を用意して描き直す。確認: `npm run build-book` の対象 2 冊が通る。
 - **2026-12-14 の描き直し**: 題の下限を 30 に下げ (`97498f71c` の次のコミット)、題が枠を越えていた 19 記事を描き直した。公開中の図 320 枚を読み直し、題が枠を越える図は 6 枚に減った (前は 112 枚)。出典名の無い出典の行は 0 件、年度の 3 図は「年度」。残り 6 枚のうち 4 枚は公開を終えた記事 annual-sunshine-duration-vs-auto-liability-insurance-amount の図で、再送禁止の検査が止めるので直さない。2 枚は international-cooperation-volunteer-map の travel-vs-volunteer-scatter (明・暗) で、2 指標の名前をつないだ題が 30 でも収まらず、data JSON の題がファイル名のままなので代わりの題が無い。**次**: この図の data JSON に日本語の短い題を入れて 1 記事だけ描き直す。
+- **観測 (2026-12-16)** 2026-12-16: 描き直しに失敗した 3 枚は直さなくてよい。estimated-hourly-wage-ranking と tokyo-real-income-after-rent は公開を終えて 410、manufacturing-aichi-dominance の fetched-employees-scatter は公開中の本文から使われていない。題が枠を越える残り 1 図 (international-cooperation-volunteer-map の travel-vs-volunteer-scatter) は、海外旅行率が 2001 年の値だと本文に書いておらず原因の断定も多いので、記事ごと差し替え稿を作っている (contents/blog)。折れ線の期間は、全部の点が年度なら「2012–2021年度」と書くようにした
+- **観測 (2026-12-16)** 2026-12-16: 残る Kindle の校訂 7 件は、置換元を合わせ直すのではなく外すのが正しい。製造品出荷額等・従業者数・1人当たり出荷額・1人当たり災害被害額の指標定義はどれも yearFormat が暦年で、公開中の図も「2023年」と書いている。校訂は「2023年度」に書き換えていたので、本の本文・表の「年度」も「年」に直す。manufacturing-aichi-dominance は改稿 (contents/blog) の公開で図と本文が変わるので、その後にまとめて直す
 
 ### [KINDLE-K-S1-02-RESEARCH-CYCLE-01] Kindle の校訂で見つけた分母・範囲の指摘が、元のブログ記事にも残っているかを照合する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-11-04] [領域:チャネル]
@@ -1492,6 +1504,7 @@ updated: 2026-12-15
 - **観測 (2026-12-16)** 2026-12-16 (7ae88673e): ⑭ を直した。公開中の 2,549 ランキングを数えると、最新年に値のある県が過去の最多より少ない指標は 34 件で、大半は漁業・選挙・職種のように該当する県がもともと少ない。観測をやめて欠けたのは快晴日数 (2020 年は 11 県。47 県そろうのは 2018 年まで) と雪日数 (20 県)。値のある県が 47 に足りない年は、題に「【2020年・11都道府県】」と県数を書くようにし、快晴日数に注記を足した。公開ページへ出るのは、本番反映と次の指標の取り直し (R2) の後。構造化データの「47都道府県」は develop では直っていて本番だけ古い。①②は公開版で題と分母が直っていると確認した
 - **観測 (2026-12-16)** 2026-12-16 (2f672631f): 公開中の 1,014 記事の内部リンク 1,419 種を本番の応答で確かめた。410 の行き止まりは 14 記事 15 本で、14 本が廃止した /correlation、1 本が climate-lifestyle-connection の /ranking/ice-cream-consumption-expenditure。週次の監査は /correlation を対象の型に数えておらず「壊れ 0 件」と報告していた。検査に足して blocker にし、記事の本文では廃止ページをリンクにしないようにした (記事の出し直しは不要。本番反映で消える)。残り: climate-lifestyle-connection の 1 本は、その記事を次に直すときに外す。ほかに転送 (301) を通るリンクが 53 記事 50 本あるが、行き先は正しい
 - **観測 (2026-12-16)** 2026-12-16: ① VALUE_MISMATCH は、図に無い年の値・「A から B へ」の A・「6〜9%」の後ろの端を照らさないようにした (per-capita-income-gap で誤検知 5 件 → 0 件。最新年の書き誤りと行き先の書き誤りは止まるとテストで固定)。散布図の値には軸ごとの年を付けた。図に無い指標の値 (automotive の県内シェアなど) の warning は残す。② 折れ線の期間は、全部の点が年度なら「2012–2021年度」と書く。③ 是正キューの順番は解決済み。週次の台本 (weekly-audits/blog-remediation.sh) が古い年の一覧、キューの順に作り、いまの一覧 (12-11 23:18) はキュー (12-12 09:09) より古くない。④ ⑫ の対応表への登録を済ませた (CI のテスト一覧には登録済み)。残り: population-decline-land-price-divergence の再審査、相関係数の誤検知 (図に無い 2 変数の r)、⑪ 旧形式の図
+- **観測 (2026-12-16)** 2026-12-16: 公開中の 977 記事・図 2,531 枚で、図の年と本文の年を突き合わせた。図の指標と直下のリンクの指標は 797 組すべて一致。図は 2014 年・本文は 2019 年という矛盾は savings-balance-gap だけで、差し替え稿を作成済み。図の年が本文のどこにも書かれていない記事が次のとおり残る (読者は何年の値か図でしか分からない。是正キューで記事を直すときに年を書く): 45 avg-salary-police-prefecture-prefecture-gap(2024)・beef-consumption-quantity-vs-municipal-road-paving-rate(2023/2024)・beef-consumption-quantity-vs-unmarried-ratio-male-45-49(2020/2024)・chinese-noodles-consumption-expenditure-prefecture-gap(2024)・convenience-store-density-map(2006/2014)・cup-noodles-consumption-expenditure-vs-fire-damage(2023/2024)・cup-noodles-consumption-expenditure-vs-secondary-activity(2021/2024)・cut-flowers-consumption-expenditure-prefecture-gap(2024)・dual-income-household-ratio-vs-public-assistance-housing(2020/2023)・dual-income-reversal(2024)・electricity-bill-hike-impact(2024)・electricity-demand-gap(2022)・energy-consumption-structure-shift(2023)・energy-infrastructure-gas-electricity(2016)・farmland-crisis-abandoned-land(2024)・firefighting-capacity-gap(2022/2023/2024)・flavor-seasoning-consumption-expenditure-prefecture-gap(2024)・habitable-area-land-use(2024)・income-quintile-dining(2024)・income-quintile-food-gap(2024)・library-museum-cultural-capital(2015/2021)・local-allocation-tax-prefecture-vs-cultivated-area(2022/2024)・local-finance-theme-overview(2022)・local-tax-revenue-gap(2022/2024)・manufacturing-labor-productivity-pref(2023)・manufacturing-productivity(2022)・nursing-care-shortage-2040(2022/2024)・pachinko-shop-density-per-10k-vs-dependent-population-index(2022/2025)・pachinko-shop-density-per-10k-vs-high-school-education-cost(2022/2025)・pickled-plum-consumption-expenditure-prefecture-gap(2024)・pollution-complaints-regional-map(2023)・population-migration-tokyo-concentration(2020)・post-office-last-window(2024)・psychiatric-bed-count-vs-standard-fiscal-demand-municipality(2022/2023)・railway-theme-overview(2023/2024)・safe-driving-5-features(2023)・savings-balance-gap(2014)・shumai-consumption-expenditure-vs-main-household-ratio-main(2023/2024)・small-business-dominance-map(2021)・soy-sauce-consumption-expenditure-prefecture-gap(2025)・sports-facility-regional-divide(2021)・tissue-paper-consumption-expenditure-vs-average-weight(2023/2024)・tuna-consumption-quantity-vs-sex-ratio-total(2024)・waste-management-recycling-gap(2023)・water-infrastructure-crisis(2023)
 
 ### [CI-TOOLING-FOLLOWUP-03] CI と開発の道具に残る穴 (第 4 波の実行で見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-14] [領域:管理] [期日:2026-12-18]
