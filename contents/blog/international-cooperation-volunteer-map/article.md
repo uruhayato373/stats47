@@ -11,7 +11,7 @@ tags:
   - 行動者率
   - 国際意識
   - 相関
-published: false
+published: true
 publishedAt: 2026-03-06
 updatedAt: 2026-12-16
 ---

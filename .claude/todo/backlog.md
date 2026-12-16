@@ -197,6 +197,7 @@ updated: 2026-12-15
 - **禁止**: 仕様を出典なしで書かない (`evidence-based-judgment.md` 状況 2)。調査ごとの薄い自動生成ページを増やさない。同じ調査に 2 つ目のハブを作らない。本番反映はオーナーの指示で行う。
 - **観測 (2026-12-15)** 年の表記の反映を終えた。オーナーの承認を受けて data-refresh.yml を 41 指標で実行し (run 49531142760)、上書き前に控えた 104,284 行と比べて、値の変化・追加・削除は 0、年名は 41 指標とも「年」。OGP 画像 41 枚も作り直した (sync-snapshots run 49537812672)。ページの HTML は 24 時間ごとの作り直し (revalidate 86400) なので、2026-12-16 20 時以降に /ranking/treatment-rate-asthma-inpatient から「2023年度」が消えたことを確かめる。残りの課題は、年の表記だけを変えたときにデプロイ後の自動の取り直しが飛ばすこと (手で data-refresh.yml を名指しで起動する必要がある)。
 - **観測 (2026-12-15)** 調査仕様の判断が必要な点は待ちを維持。市区町村導線の公開前後の照合は MUNI-THEME-METRICS-01 に一本化。調査別の展開先は `npx tsx packages/ranking/src/scripts/build-survey-spec-report.ts --json` と `npm run estat:coverage` の surveys.csv・metrics.csv を調査IDと既存キーで照合。テーマなし36・ブログなし41は重複を除き、既存の県データブック・地域テーマ・記事を優先。検索意図、実測、原典がそろう調査から1件、既存ページへの追記か新規の要否と双方向のリンク先を記録。公開後は保存済みの survey_ranking を県と市で分け、記録がなければ未観測とする。
+- **観測 (2026-12-16)** 2026-12-16: 本番の /ranking/treatment-rate-asthma-inpatient に「2023年度」が残るのは、よくある質問の回答文 (AI 解説) だけ。配信データは「2023年」。解説を作り直すか年の書き方を直す
 
 
 ### [PAGE-HEIGHT-BUDGET-01] 再設定したスマホの高さ基準を7種類の監査で確認する
@@ -2130,6 +2131,7 @@ updated: 2026-12-15
 - **次 (実行順)**: ① オーナーの指示でリリース (workflow は main を checkout する) ② `gh workflow run external-metric-ingest.yml -f ingest=flood-statistics` (dry run・書かない) で差分と、GitHub Actions から e-Stat の file-download が取れるかを確かめる (取れなければ原典の写しを非公開 R2 に置く経路へ切り替える) ③ `gh workflow run external-metric-ingest.yml -f ingest=flood-statistics -f dry_run=false` で R2 へ (R2 の上書きは 12-13 に承認済み) ④ `sync-snapshots` の ranking-items → ranking-values と、AI 解説の作り直し (年が古くなる分) ⑤ 本番の `/ranking/flood-damage-total` に 2023 年が出ることを確かめて閉じる。
 - **見つけた不具合**: 水害統計は暦年なのに 9 指標の `yearFormat` が `fiscal` で「2023年度」と表示される。2014 年以前の公開値の年名も変わるので、③の後に別に直すかを決める。
 - **観測 (2026-12-15)** 年の表記の反映を終えた。水害の 9 指標は data-refresh.yml (run 49531142760) で年名だけを「年」にそろえ、値の変化は 0。OGP 画像も作り直した。/ranking/flood-damage-total の題は「2023年」。本文の HTML は 24 時間ごとの作り直しを待つ。
+- **観測 (2026-12-16)** 2026-12-16 21:38 JST: 本番の /ranking/flood-damage-total の本文はまだ「2023年度」。配信データ (app/stats・app/ranking) は 12-15 に「2023年」へ直っていて、ページは CDN の HIT (age 50,586 秒)。12-17 の午後にもう一度見て、残っていれば ISR と CDN のキャッシュを消す
 ### [DATA-ROAD-LENGTH-SOURCE-01] 道路統計年報の 10 指標を最新の年報まで取り、年の表記を時点に合わせる
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-10-21] [領域:データ]
 
