@@ -122,6 +122,7 @@ export function RankingVisualizationSection({
     return (
         <ChartPanel
             title={title ?? `${unitLabel}別ランキング`}
+            headingLevel={2}
             icon={<MapIcon />}
             action={headerActions}
             // 集計条件があるときだけ補足を置き、空の線と余白を作らない。

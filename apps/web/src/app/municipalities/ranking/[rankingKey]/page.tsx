@@ -295,6 +295,7 @@ export default async function MunicipalityRankingPage({
           以前は 表 → 広告 → 地図 と縦に積み、都道府県のページと並びが違っていた */}
       <ChartPanel
         title="市区町村別ランキング"
+        headingLevel={2}
         icon={<MapIcon />}
         // 同じ指標の都道府県のランキングが公開中の指標だけ切り替えを出す (無い指標は相手のページが無い)
         action={

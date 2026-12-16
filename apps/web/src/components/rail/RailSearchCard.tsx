@@ -46,7 +46,7 @@ export function RailSearchCard({
         ) : undefined
       }
     >
-      <form action={action} method="get" role="search" className="flex gap-2">
+      <form action={action} method="get" role="search" aria-label={title} className="flex gap-2">
         {Object.entries(hiddenFields).map(([name, value]) => (
           <input key={name} type="hidden" name={name} value={value} />
         ))}

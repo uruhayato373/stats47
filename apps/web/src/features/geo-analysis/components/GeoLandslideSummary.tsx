@@ -9,6 +9,7 @@ import {
 } from '@stats47/gis';
 
 import Link from '@/components/atoms/SiteLink';
+import { ChartFooter } from '@/components/charts/ChartFooter';
 import { SectionHeader } from '@/components/section';
 import { SurfaceSection, ValueTable } from '@/components/surface';
 
@@ -39,6 +40,10 @@ export function GeoLandslideSummary({
     values: landslideNationalValues(snapshot.rows),
   };
   const shown = selected ? [selected] : regionOnly ? [national] : [national, ...rows];
+  const sources = [S.a33, S.population, S.facilities].map((s) => ({ label: s.title, url: s.pageUrl }));
+  const prefectureNotes = S.prefectures
+    .filter((p) => !selected || p.areaCode === selected.areaCode)
+    .map((p) => `${p.areaName} 原典時点：${p.dataDate}。${p.attribution} ${p.conditions}`);
   return (
     <SurfaceSection data-landslide-summary>
       <SectionHeader
@@ -46,6 +51,12 @@ export function GeoLandslideSummary({
           selected
             ? `${selected.areaName}の指定区域面と人口・公共施設`
             : '土砂災害の指定区域面と人口・公共施設'
+        }
+        // テーマの章は注記と出典を見出しの右の Sheet へ寄せる (ほかの章と同じ形)。Geo の分析ページは本文に残す
+        action={
+          regionOnly ? (
+            <ChartFooter placement="header" sourceLinks={sources} annotation={[...S.notes, ...prefectureNotes]} />
+          ) : undefined
         }
         hideRule
       />
@@ -147,37 +158,37 @@ export function GeoLandslideSummary({
           人。重複するため合算できません。
         </p>
       ) : null}
-      <ul className="mt-4 space-y-2 text-xs text-muted-foreground">
-        {S.notes.map((n) => (
-          <li key={n}>{n}</li>
-        ))}
-      </ul>
+      {!regionOnly && (
+        <ul className="mt-4 space-y-2 text-xs text-muted-foreground">
+          {S.notes.map((n) => (
+            <li key={n}>{n}</li>
+          ))}
+        </ul>
+      )}
       <div className="mt-3 flex flex-wrap gap-3 text-sm">
-        {[S.a33, S.population, S.facilities].map((s) => (
-          <a
-            key={s.datasetId}
-            href={s.pageUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-primary underline"
-          >
-            {s.title}
-          </a>
-        ))}
+        {!regionOnly &&
+          sources.map((s) => (
+            <a
+              key={s.url}
+              href={s.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary underline"
+            >
+              {s.label}
+            </a>
+          ))}
         <Link href={hrefFor('geo', { analysisSlug: S.slug })} className="text-primary underline" {...navSurfaceProps('geo_evidence')}>
           計算入力・県別途中データ・合計の検算を確認
         </Link>
       </div>
-      <div className="mt-4 space-y-2 text-xs text-muted-foreground">
-        {S.prefectures
-          .filter((p) => !selected || p.areaCode === selected.areaCode)
-          .map((p) => (
-            <p key={p.areaCode}>
-              {p.areaName} 原典時点：{p.dataDate}。{p.attribution}{' '}
-              {p.conditions}
-            </p>
+      {!regionOnly && (
+        <div className="mt-4 space-y-2 text-xs text-muted-foreground">
+          {prefectureNotes.map((note) => (
+            <p key={note}>{note}</p>
           ))}
-      </div>
+        </div>
+      )}
     </SurfaceSection>
   );
 }
