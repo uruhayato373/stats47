@@ -656,6 +656,7 @@ updated: 2026-12-15
 - **追補 (2026-11-30)**: household-spending-before-after-inflation には対象外の出典の無い数値 (実質賃金・15.3 万円の負担の試算・2 万品目の値上げ) が残る
 - **2026-11-30 公開**: 8 本 (家計・ビール・エンゲル・実質可処分所得・光熱費・費目構成・市区町村の人口) の修正を審査 PASS で公開した。**審査の MAJOR で残した直し**: expenditure の「ある費目の割合が高い県では他が下がる」は言い過ぎ (大阪は民生・商工・衛生の 3 つが上位)。beer-vs の「発泡性酒類が 155,000 円」はその他の発泡性酒類の 100,000 円が抜ける。heating の「二重の不利」は指す先が無い。engel は食文化が原因という断定が別の箇所に残る。直した範囲の外の古い誤り: real-disposable の物価地域差指数を県庁所在市の値としている (指標定義シートも同じ誤り)、household の比率の変化を 1 世帯 15.9 万円に換算、engel の群馬を低い・近畿は一様に高いとする (奈良は平均未満)
 - **観測 (2026-12-16)** 2026-12-16: 11-30 の審査で残した直しを 6 本 (expenditure・beer-vs・heating・real-disposable・household・engel) に反映し、審査 PASS・MAJOR 0 で公開へ出した。酒税はその他の発泡性酒類 100,000 円を書き分け (財務省 d08)、物価地域差指数は県庁所在市の値ではないと直し、出典の無い 15.3 万円・2 万品目・15.9 万円の換算を外し、engel は近畿の例外 (滋賀・奈良) と群馬が平均並みであることを書いた。engel と expenditure の題は、本文が答えない「なぜ」をやめた。残り (MINOR): expenditure の地図の説明が福島県を日本海側に含める・図の代替テキストの「上位10・下位10」。beer-peak の年間値を年次表へ直すかは未決。移した残りの savings-balance-gap など K-S1-01 由来の記事は未照合
+- **観測 (2026-12-16)** 2026-12-16 (1b12d690e): 12-16 に公開した 6 本のうち expenditure-structure-comparison だけ、公開から 30 分を過ぎても本番が旧い題のままだった。公開直後にキャッシュを消しても、データセンターの手元の控え (最大 30 分) が旧版を返し、それを Workers Cache が 24 時間持つのが原因 (応答の age から、消した 08:20 の後の 08:24 に旧版を取り込んだと確認)。記事を公開する 2 つの workflow が、31 分後に同じ URL をもう一度消すようにした
 
 ### [MUNI-THEME-INDEX-STAGING-01] 市区町村×テーマのページを、人口の多い市から段階的に検索に出す
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-11-09] [領域:サイト]
@@ -953,21 +954,6 @@ updated: 2026-12-15
 - **2026-11-30 オーナー判断 (調べ直しのおすすめどおり)**: 型を 2 つに絞り、公開は ic-population 1 本から / 公開
 - **統合 (2026-11-30・GEO-OVERLAY-URL-01)**: 問いのページの公開構造に、未確定の方針 ①〜⑤ (/geo/history を正本に残す・広告なし・公開可否の判定・人口の年の扱い) と、url-policy.ts へ /geo を載せる手順、middleware のテストと smoke に /geo/map・/geo/history の代表 URL を足す完了条件を加える
 - **(GEO-OVERLAY-URL-01) 2026-11-30 オーナー判断 (判断表)**: 進める。理由: 決定 1〜3 と整合する運用案
-
-### [CI-LIVE-R2-TEST-FLAKE-01] 単体テストと PR のビルドが公開 R2 の一時的な不調で落ちる
-タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-10-29] [領域:サイト]
-
-- **担当工程** [S] `tdd-guide` 案(b)に沿い固定データ読込の1テストを模擬障害で確認。skipは加えない。
-- **判断待ち (2026-11-14)**: 公開 R2 が不調のとき、固定データを読む 2 テスト (`license-exclusion`・`delivery-integrity`) をどう扱うかをオーナーが決める。(a) skip を許す (品質の例外台帳に test-skip 2 件を足す。定期監査は `PACK_SNAPSHOTS_STRICT=1` で従来どおり止める) / (b) skip を許さず、CI の固定データを `actions/cache` で持ち越す / (c) 2 テストを別ジョブへ分けて必須チェックから外す。
-- **なぜ手元で決められないか**: (a) は `quality-exceptions` の検査が例外の追加を禁じており、「固定データが取れなければ止まる」という現在の方針 (`0f754efda`) を緩める判断になる。固定データを fixture にする案は、テストが実データの件数 (P-12 は 2,491 指標など) を固定していて、13 パックで数千指標になるので採れない。
-- **観測 (2026-11-14)**: `R2_PUBLIC_FETCH_URL=http://127.0.0.1:9` で、Unit Tests の前処理が `packages/product-factory` の全 55 テストファイルを巻き込んで落ちることを再現した。
-- **再観測 (2026-11-15・別の原因)**: 公開 R2 の中身が変わっても同じ 2 テストが落ちる。 (参照: run 43685432330・ff44de49e)
-- **次**: 判断の後、前処理に取得失敗の許容を足し、2 テストに固定データの有無の判定を入れる (約 1 時間)。Build Check の R2 読み取り件数と所要の測定は未着手。
-- **完了条件**: 公開 R2 が不調でも、関係の無い PR の必須チェックが落ちない。
-- **2026-11-30 オーナー判断 (判断表)**: (b)。理由: (a) は例外の追加が禁止
-- **観測 (2026-12-16)** 2026-12-16: オーナー判断 (b) を実装した。パックの固定データの前処理は、成功したら PACK_SNAPSHOT_FALLBACK_DIR に写しを置き、公開 R2 の取得に失敗したときだけ全パックそろった前回分で続ける (そろっていなければ従来どおり止まる。skip と例外は足していない)。取得は最初の失敗で打ち切る。PR の検査・develop の検査・週次の全検査の 3 つに actions/cache を配線した (main 向けの PR が復元できるのは自分の ref と main のキャッシュだけなので、main で走る週次が要る)。手元で R2_PUBLIC_FETCH_URL=http://127.0.0.1:9 を再現し、packages/product-factory の 61 ファイル 615 件が 14 秒で通過。残り: ① develop の run でキャッシュの保存と復元を確かめる ② 週次が main で 1 回走るまで main 向けの PR には前回分が無い ③ Build Check の R2 読み取り件数と所要の測定は未着手
-- **観測 (2026-12-16)** 2026-12-16: ① 済み。develop の run 49665719214 が保存したキャッシュを次の run 49668004692 が復元し、単体テストまで全段成功した。残りは ② main で週次が 1 回走ること ③ Build Check が公開 R2 の不調で落ちるかの確認
-- **観測 (2026-12-16)** 2026-12-16 (90219a192): ③ PR の本番ビルドと E2E が通る R2 の中継 (r2-overlay-server.mjs) にやり直しが無かったので、5xx と接続の失敗だけ 0.5 秒・2 秒あけて 2 回やり直すようにした (404 はやり直さない。テスト 8 件通過)。読み取りの失敗を投げる変更の後の本番ビルドも手元で通した (1,943 ページ、終了コード 0)。残りは ② main での週次の実行が 1 回済むこと
 
 ### [BLOG-QUESTION-ANSWER-01] 「〜が最も少ない県はどこ」の質問形の検索に、答えを冒頭に置いた記事で応える
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-10-28] [領域:サイト]
@@ -1450,23 +1436,6 @@ updated: 2026-12-15
   - **完了条件**: blocked 3件はmetric公開可否が確定する。ブログ4本は一次資料・R2接地、SVG、quality gate、critic PASSを満たしてから`published:true`へ移す。
 - **headless 執筆への接続案 (2026-10-28)**: 企画の「問い」を topic-queue の lane として流し、`write-blog-headless.ts` の prompt に渡せば、型B の機械的な指標の組 (`BLOG-TOPIC-PAIR-PER-CAPITA-01`) より題材の質を上げられる。内訳は kakei-marketing 74・capital-city-guide 47 (県ごとの名物を統計で確かめる 47 本)・prefecture-ranking-consumption 42・prefecture-deviation 24 ほか。
 - **進捗 (2026-11-25・dece35bc1)**: `average-income-ranking` の 3 企画を記録した (a06 は `real-disposable-income-reversal` に結び、a05・a55 は理由つきで見送り)。残り: ほかの教材の未着手。
-
-### [UI-FOLLOWUP-02] 画面と図に残る表示の不具合 (第 4 波の実行で見つけた分)
-タグ: [UI・UX] [種類:不具合] [実行:対話] [起票:2026-11-14] [領域:サイト]
-
-- **担当工程** [S] `site-ux-manager` 未解消の先頭1件をスマホ幅で再現し該当部品を特定。
-- **済み (2026-11-14・22076b73a)**: Items 1, 2, 3 and 6 are fixed with tests. These are the admin table cell nowrap and the freshness badge's Japan-time date, the Geo check values (populations as whole people, and 対象外 with the reason as a note), the 44px link height on touch devices, and the ranking map's decimal places now matching the table.
-- **済み (2026-12-06・本番で確認)**: Item 4 (全国の合計特殊出生率の系列を R2 に足し、`/themes/aging-society` の章に 1.20 のタイル)・Item 5 (単位なしにして県データブックを作り直し、`/areas/13000/population-dynamics` のカードから「人」が消え、図が左右 2 本の軸)・Item 7 (CLS はチャート起因なし。performance の improvement-log `UI-FOLLOWUP-02-CLS`)。どれも 375px と 1280px で確かめた
-- **完了条件 (残り)**: 下の追補・追加 (地図の章の注記・`SourcesSheet` の文言・本番での axe の再確認・`/geo/layers` の線の 2 重・スモークテストの不安定・管理画面のハイドレーションの不一致) をそれぞれ直すか、不要と判断して消す
-- **追補 (2026-11-22・THEME-DASHBOARD-TEXT-TRIM-01 を閉じたときの残り)**: テーマの埋め込み章の説明は出典の Sheet へ寄せ終えた (24 章)。地図が主役で形の違う `apps/web/src/features/geo-analysis/components/` の土砂災害・公共施設・駅アクセスの章に、注記の段落と箇条書きが図の周りに残る。同じ形 (`ChartFooter placement="header"`) に寄せられるかを確かめる。
-- **追補 (2026-11-24・UI-FIX-SURVEY-POLICE-20261121 の処理から)**: 出典の Sheet を開くボタン (`SourcesSheet`) は、読むときの注意があると右上の点だけで示し、見える文言は「出典・指標の定義」のまま。週次の UI 確認が点を「意図の分からない黒い丸」と再び指摘する恐れがある。文言に「・読むときの注意」を足すかは見た目の判断 (今回は by-design で記録した)。
-- **追加 (2026-11-24・本番の /ranking/total-population で広告を止めて axe を実測)**: 自前の要素の違反が 2 つある。文字色 `text-amber-600` の「1位」の color-contrast と、推移の svg の nested-interactive。
-- **進捗 (2026-11-24・57dea1359)**: ランキングの「1位」の文字色 (color-contrast) と推移の図の役割 (nested-interactive) を直した。残り: 4・5 は R2 への書き込みと合計特殊出生率の単位の変更、7 は PSI の計測が要る。本番での axe の再確認と見た目の確認は反映後。
-- **追加 (2026-11-25・線の 2 重の全ページ計測から)**: `/geo/layers` の本文は、検索欄 (データ名・分野の選択) と件数とカードの格子を 1 つの段に直に持ち、入力欄の左の線が外枠の線と、選択の右の線が右レールの線と 1px で並ぶ (dev・1440px で実測)。検索欄と件数をカードと別のセル (余白 16px) に分ける。ブログ詳細のタグの丸いピルの下端が区切り線に 1px で接する箇所も同じ計測で 1 件出た (`/blog/sme-business-sentiment-regional-gap`・y=1954)。
-- **追加 (2026-11-26・本番デプロイ 45817142016 の後のスモークテスト run 45820304500)**: `/themes/education-culture` の selection-controls が 1 回落ちて再実行で通った (不安定)。続けて落ちるなら原因を調べる。`/geo` のレールと `/areas` の失敗は、どちらも 11-20 の意図した変更にテストが追従していなかったので、2026-11-27 にテストを直した。
-- **追補 (2026-12-03・管理画面)**: `npm run test:e2e -w apps/admin` の全体の実行で、1 回に 1 件ほど React のハイドレーションの不一致が WebServer のログに出る (テストは通る。2 回の実行の両方で出て、変更前から出ていた)。差分は上部バー `SiteHeader` のパンくずで、サーバーは 1 項目、ブラウザは `/domains/plan` へのリンクを先頭にした 2 項目を描いている (`navTrail` がサーバーとブラウザで違う現在地を返している)。`/plan/no-such-page` と変えた 6 画面では再現しなかった。どのテストの画面かを `PWDEBUG` か `DEBUG=pw:browser` でログに URL を出して特定し、`navTrail` に渡す pathname / searchParams の食い違いを直す。完了条件: e2e の全体の実行で Hydration の行が 0。
-- **観測 (2026-12-12・W49 週次監査 internal-links)**: 記事本文の壊れリンクは 0 だが、ページ側の生成リンクが 4/6665 件壊れている (`.local/weekly-audits/2026-12-12/internal-links.log`)。参照元の route から生成元 (タグ・県ページ・テーマの台帳) を直す。
-- **観測 (2026-12-16)** 2026-12-16: /geo/layers の検索欄・件数とカードを線の格子の別のセルに分けた (GeoSourceDirectory.tsx・geo/layers/page.tsx)。1440px と 375px の開発サーバーで、入力欄の線が外枠・右レールの線と離れたことを画面で確認し、下の登録カタログの一覧も同じ格子になった。12-12 の監査で壊れていた内部リンク 4 件 (local-bond-balance-municipal・single-mother-households-1-child・total-expenditure-municipal・waste-per-capita-per-day) は、その後の公開で 4 件とも本番 200。残り: 地図の章の注記の置き場・SourcesSheet の文言・本番での axe の再確認・ブログのタグのピルと区切り線・管理画面のハイドレーションの不一致
 
 ### [BLOG-FIGURE-FOLLOWUP-01] ブログの図の型に残る不具合 (第 3 波の実行で見つけた分)
 タグ: [コンテンツ品質] [種類:不具合] [実行:sweep] [起票:2026-11-14] [領域:サイト]
