@@ -2034,6 +2034,7 @@ updated: 2026-12-15
 - **① の確認 (2026-11-30)**: 1 人当たり県民所得 `per-capita-prefectural-income-h27` は isActive true で、公開 R2 の values.json に 2012〜2021 年度の 470 行がある (旧基準の `per-capita-kenmin-shotoku-h27` は isActive false・2020 年度だけ)。県民所得を待っていた 4 枚 (per-capita-income-gap の income-map と income-vs-industry-scatter、purchasing-power-adjusted の income-map と income-vs-price-scatter) は入力がそろった。次は、この 4 枚の data JSON と source.json を作り直して描き直す。per-capita-income-gap の 2 枚は Kindle の図の校訂と重なるので BLOG-FIGURE-REDRAW-REGRESSION-01 と同時に扱う
 - **観測 (2026-12-16)** 2026-12-16: 公開記事 977 本が参照する図 2,533 枚はすべて取得でき、公開データの契約の監査は findings 0。キュー (12-12) で neither の 54 枚のうち、公開中の 53 枚には 2026-09-07 に付けた source.json があるが、値の data JSON が無い (見本 3 枚で確認)。残る作業はこの 53 枚の値の復元で、描き直すか、復元できなければ記事から外す。もう 1 枚 (sports-participation-map/summary-findings) は記事が非公開。BLOG-SVG-LINEAGE-RESTORE-01 の完了条件のうち must-fix 0 は、2026-12-12 のキューで 41 本が残る (週次の是正キュー data/blog/remediation-queue.json が追う)
 - **統合対象** BLOG-SVG-LINEAGE-RESTORE-01
+- **観測 (2026-12-16)** 2026-12-16: 値の data JSON が無い図は、公開中の本文が使う 54 枚 (40 記事。sports-participation-map の 1 枚は記事が非公開)。内訳は推移 14・順位 11・タイル地図 3・積み上げ 2・要点 2・型不明 22。51 枚は source.json に指標のキーがあるので、観測値から描き直せる見込み (未着手)。temperature-extremes-map の 2 枚だけは気象庁の画面からの手作業。県民所得の 2 枚 (per-capita-income-gap) と volunteer-rate-map は差し替え稿で値を作り直したので、公開すれば消える。次は、同じ記事に複数ある順 (overnight-guests-inbound-recovery・future-population-tokyo-paradox・manufacturing-productivity・purchasing-power-adjusted) に 1 記事ずつ描き直す
 
 ### [INDICATOR-CANDIDATES-01] 指標候補キュー (P1/P2 検証済み)
 タグ: [種類:制作] [実行:対話] [起票:2026-05-19] [領域:データ]
