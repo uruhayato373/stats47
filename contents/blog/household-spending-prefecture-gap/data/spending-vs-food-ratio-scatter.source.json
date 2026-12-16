@@ -1,0 +1,52 @@
+{
+  "kind": "scatter",
+  "xKey": "consumption-expenditure-multi-person-households-per-month",
+  "yKey": "food-expenditure-ratio-multi-person-households",
+  "year": "x:2024/y:2024",
+  "xSource": "r2:app/ranking/consumption-expenditure-multi-person-households-per-month/values.json",
+  "ySource": "r2:app/ranking/food-expenditure-ratio-multi-person-households/values.json",
+  "verifiedBy": "article-link+axis-range",
+  "note": "記事 /ranking/ リンク key を SSOT値域で x/y 軸に割当 (著者由来=信頼)。x/y は元SVGの軸目盛レンジ適合で決定。点値照合不可のため verifiedMatchRate なし。",
+  "rangeVerification": {
+    "x": {
+      "svgRange": [
+        240,
+        360
+      ],
+      "ssotRange": [
+        256.3,
+        357.9
+      ],
+      "scale": 1,
+      "cov": 1
+    },
+    "y": {
+      "svgRange": [
+        24,
+        33
+      ],
+      "ssotRange": [
+        25.2,
+        31.8
+      ],
+      "scale": 1,
+      "cov": 1
+    }
+  },
+  "restoredFrom": "restore-scatter-from-svg.mjs",
+  "restore": "node .claude/scripts/blog/restore-scatter-from-svg.mjs --base household-spending-prefecture-gap/spending-vs-food-ratio-scatter --apply",
+  "fetchedAt": "2026-06-20T22:22:24.668Z",
+  "axes": {
+    "x": {
+      "metricKey": "consumption-expenditure-multi-person-households-per-month",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "food-expenditure-ratio-multi-person-households",
+      "year": "2024年",
+      "proof": "values"
+    }
+  },
+  "pearsonR": -0.5091
+}
