@@ -766,19 +766,6 @@ updated: 2026-12-15
 - **次 1 の機械検査 (2026-11-30・67b558fc5)**: `analysis-cycle-core.mjs` に `FIG-SINGLE-VALUE` (棒の図が描く値が 1 つだけ) と `FIG-SPLIT-ROWS` (同じ分析の棒の図が同じ行・分類・単位を分けて描く) を足した。図の工程以降で止まる (analysis のテスト 90 件通過、analysis:check・issues:check とも pass。M01・H01 は掛からない)。残り: 図の割り当てを「比較ごとに 1 枚」へ変える本体。M01 の図 3 枚は台帳に `chart` が無く検査の対象外なので、割り当てを直すときに `chart` を必須にするかを決める
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「`FIG-SPLIT` を満たす割り当て (比較ごとに 1 枚) を M01 の台帳で試す」。確かめ方: 新しい問いが人の指示なしで published:false の下書きと審査まで進む (カードの完了判定)
 
-### [H01-VACANT-ARTICLE-PUBLISH-01] H01 と M01 の記事を公開し、図の台帳と X の下書きを進める
-タグ: [コンテンツ品質] [種類:制作] [実行:対話] [検証:npm run issues:figures] [起票:2026-11-06] [領域:サイト]
-
-- **担当工程** [S] `blog-editor` H01の公開状態と図の原典を照合し未完了工程を特定。
-- **2026-11-30 の棚卸し**: 次の 1 段: 図 2 枚から X 用の画像を作る
-
-- **起点**: 記事 `vacant-houses-population-decline` と `manufacturing-strength-factory-size` は `contents/blog` に `published: false` で入っている。
-- **済み (2026-11-15)**: 2 本は本番で公開済み (HTTP 200)。
-- **次**: X の下書き 1195・1196 はオーナー承認済み (2026-11-15) だが、画像が未作成で管理画面の段階は「画像準備待ち」。図 `M01-gap-steps-bars`・`H01-vacancy-rate-trend` から X 用の画像を作り、`assets` に記録してから予約へ回す。`H01-vacancy-rate-trend` の行き先 `municipality-ranking:vacant-housing-ratio` (planned) は、ページに図を置くかを決める。
-- **完了条件**: 2 本が本番で公開され、`issues:figures` の記事の行が消え、X の投稿の状態が台帳と一致している。
-- **2026-12-09**: X の投稿を止めたので、X の画像と予約 (下書き 1195・1196) は SNS の再開まで進めない。残るのは図の台帳 (`issues:figures`) の行だけ。
-- **観測 (2026-12-17)** 棚卸し: 最初の区切りは「figures.json の 1195・1196 の宛先を、SNS の停止を反映した状態に直すか決めて台帳に書く」。確かめ方: npm run issues:figures のずれ (!) が 0 件
-
 ### [NOTE-PLAYWRIGHT-DIALOG-CRASH-01] note 公開中の Playwright 起動スクリプトがダイアログ処理の競合でブラウザごと落ちる
 タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [起票:2026-11-05] [領域:チャネル] [待ち:ログイン]
 
@@ -1507,6 +1494,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** BLOG-SCATTER-LABEL-SIDE-01 から: 散布図 213 枚のうち healthy-life-expectancy-male-female-gap の石川県と pachinko-shop-density-per-10k-vs-dependent-population-index の鹿児島県で、県名の角が隣の点の縁に触れる (読めるので優先度は低い)。次に散布図の型を触るときに、県名と点の間に 2px の余白を足して描き直す
 - **観測 (2026-12-17)** KINDLE-K-S1-02-RESEARCH-CYCLE-01 から (本は進めないので、元のブログ記事との照合だけを引き継ぐ): S1-02 は食品の支出・購入数量と調査対象都市を元記事の本文・図まで照合する。次の冊で直す箇所: 03 高齢単身の分母・通勤流入と移住、04 介護必要数と不足数・化学工業と医薬品・相談窓口の時間、05 大学収容力と入学定員・保育利用率と希望充足率、06 財政指標の控除/平均期間・目的別と性質別、07 宿泊施設範囲/人泊と人数・国籍から嗜好の断定、08 供給契約と世帯普及率、09 産業出荷/利益/用水効率、10 火災地震合算/強度率の労働時間分母、11 行動者率/稼働率、12 有業者/雇用者。部分校訂だけで章全体を合格にしない。
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「⑫ quality-gate.content-followup.test.mjs と新しい検査を blog-quality-standards.md の対応表へ登録する」。確かめ方: 検査の登録 (⑫) と旧形式図の描き直し (⑪) が別カードに分かれ、本カードの完了条件が測れる
+- **観測 (2026-12-17)** 同日の棚卸しの行の訂正: ⑫ の登録は 2026-12-16 に済んでいる。残りは ⑪ 旧形式の図の描き直し、図の年を本文に書いていない記事、行き止まりのリンクが残る 2 記事、S1-02 から引き継いだ照合
 
 ### [CI-TOOLING-FOLLOWUP-03] CI と開発の道具に残る穴 (第 4 波の実行で見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-14] [領域:管理] [期日:2026-12-18]
@@ -1531,6 +1519,7 @@ updated: 2026-12-15
 - **観測 (2026-12-13)**: `dependency-audit-exceptions.json` の picomatch の例外 (期限 2026-12-18) は、ゲートが「例外で通過 0 件」になったので要らない可能性がある。例外ファイルはオーナー判断で入れたものなので、期限の日に外すかを決める。
 - 週次のURL検査の衝突処理は手動成功と定期実行時の衝突解決を区別する。GA4監査はworktreeからの認証情報参照が再発していないか確認。移動ツールのfixtureはcd7805d14で対応済み。
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「dependency-audit-exceptions.json の picomatch の例外 (expiresAt 2026-12-18) を外して npm run security:check 相当を通し、結果をカードへ書く」。確かめ方: 例外ファイルから picomatch が消え、依存監査ゲートが通る
+- **観測 (2026-12-17)** picomatch の例外 (GHSA-fc5q-39xc-vjpf) を外した。勧告は 2026-11-18 に取り下げられていて、外しても依存の検査は通る (例外 0 件で通過)
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト]
@@ -1720,18 +1709,6 @@ updated: 2026-12-15
 - **2026-11-30 オーナー判断 (判断表)**: e-Stat × Claude Code の初期設定。理由: 売れたのは環境構築の手順だった
 - 候補D・E、自治体向け、雑学からの導線を含む拡張は判定まで保留。
 
-### [BLOG-BG-PIPELINE-CONSOLIDATE-01] ブログ背景の経路を Codex の記事固有背景 1 本にまとめ、背景の不足を push 前に止める
-タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:node .claude/scripts/blog/quality-gate.mjs <slug>] [起票:2026-10-07] [領域:サイト]
-
-- **担当工程** [S] `image-prompt-curator` 背景の欠け1件で生成経路の重複と参照先を特定。
-- **済み (2026-11-14・646428e92)**: 背景を選ぶ処理 (git の全面構図背景 > 記事固有背景 > 旧 Codex カタログ > 公開済み AI 背景の再利用) と、背景が無いときの案内文を `apps/web/scripts/lib/blog-background-status.ts` の 1 か所にまとめ、`generate-blog-thumbnails.ts`・`generate-blog-thumbnails-cloud.ts`・`check-blog-background.ts`・`manage-blog-codex-backgrounds.ts`・`lib/blog-ai-background-cache.ts` から呼ぶ形にした。
-- **残り**: 未移行の記事を `npm run blog-images:codex -- queue` (Mode B) で git の記事固有背景へ移す。R2 の Gemini 背景が 0 件になったら、Gemini の client (`lib/gemini-image-client.ts`)・cache (`lib/blog-ai-background-cache.ts` の生成経路)・ビジュアルカタログ (`data/blog-ogp-visual-catalog.ts`)・`gemini-image-run.yml` の blog 部分・`config/image-generation-routes.json` の該当 2 行・規約の Gemini の記述を同じ差分で消す。旧 Codex カタログの記事も記事固有背景へ寄せる。
-- **止まっている理由**: 画像生成は Codex が要り、クラウド環境では codex MCP が接続できないので、オーナーのローカルで回す必要がある。
-- **残り (判断)**: 左側の文字用の余白不足やチャートの描き込みを機械で測る検査を足すかを決める。選択肢は (a) 画像の左 55% の輝度分散や輪郭量を測る検査を `check:blog-images` に足す、(b) 目視のまま据え置く、の 2 つ。現行の全面構図背景 (blog-photo-v2) は画像内に文字を載せないので、推奨は (b) で、旧構図の背景が残る間だけ目視で補う。2026-08-31 に上げた背景に R2 の HEAD メタデータ (`stats47-sha256`) の欠落が他にも無いかは未調査で、R2 の読み取りが要る。
-- **完了条件**: `blog-images:codex queue` の targets が 0 で、リポジトリに Gemini の画像生成コードが無い。
-- **棚卸し (2026-11-22)**: 公開記事 856 本の背景を R2 の `generation.json` で全件読んだ。Gemini で作った背景は `international-cooperation-volunteer-map` の 1 本だけ (`gemini-2.5-flash-image`・10-30 生成) で、0 件ではないので Gemini の経路は消していない。次は `npm run blog-images:codex -- request-article --slug international-cooperation-volunteer-map` で Codex の背景を作り、再公開して 0 件を確かめてから削除する。
-- **2026-11-30 オーナー判断 (判断表)**: 目視のまま。理由: 新しい背景は画像に文字を載せない。見送ったのはこの操作だけで、カードの残りは続く
-
 ### [ADMIN-MCP-STATUS-01] 管理画面で、この PC が使う MCP の一覧と接続状況を見られるようにする
 タグ: [インフラ・計測] [種類:改善] [実行:windows] [起票:2026-09-28] [領域:管理]
 
@@ -1874,6 +1851,7 @@ updated: 2026-12-15
 - **統合 (2026-11-30・SEO-META-FROM-VALUES-01)**: ランキングの題・説明の粗い単位 (酒類「21.65l」・物価地域差指数「104.2(全国=100)」・「0.66人口千対」など) も、(b) の表示時の整形 (formatUnitForDisplay) で直す
 - **(SEO-META-FROM-VALUES-01) 2026-11-30 オーナー判断 (判断表)**: 表示時の整形で直す。理由: UNIT-NOTATION-FORMAT-01 の (b) と同じ
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「/search?q=人口 の全角 ％ の出どころを特定し normalizeUnitsInText か formatUnitForDisplay に通す」。確かめ方: 週次 page-quality の unit_symbol_mixing が 0 ページで、/themes/local-economy など 3 代表で 7 桁以上の値が画面に出ない
+- **観測 (2026-12-17)** 検索結果の概要が normalizeUnitsInText を通っておらず、全角の ％ が出ていた (12-11 の巡回で残った 1 ページ)。題と概要を通すように直し、テストで固定した。本番で消えるのは次のリリースの後。残りは AI 解説の作り直しだけ
 
 ### [GA4-FULL-MEASUREMENT-01] GA4 を全ページで使い切る (計測の是正 → 文脈・操作・成果 → API 登録 → 週次集計・BigQuery)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-09-26] [領域:管理] [待ち:ログイン]
@@ -2084,7 +2062,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「high 3 行について採否・統合先・保留理由を表の同じ行に 1 行ずつ書く (K1210 は ssds-src:救急・救助の現況 の出典を調査マスタと照合)」。確かめ方: 表の high 各行に採否と統合先か保留理由が書かれ、重複する独立 URL が増えていない
 
 ### [METRIC-SUBTITLE-KAKEI-NOTE-01] 家計調査系 706 metric の subtitle が調査方法の定型文で、一覧・h1 直下に冗長表示される
-タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:npm run validate:config --workspace=@stats47/data-configs] [起票:2026-09-16] [領域:サイト]
+タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:npm run validate:config --workspace=@stats47/data-configs] [起票:2026-09-16] [領域:サイト] [待ち:承認]
 
 - **担当工程** [S] `data-ingester` 家計1品目で現行subtitleと分類の定義を比較。
 - **済み (2026-11-15)**: 本番反映 (#1275) の後に sync-snapshots (run 43662183177) が `ranking-items` を作り直し、R2 の納豆の item.json から subtitle が消えて note が annotation に入った。
@@ -2096,6 +2074,8 @@ updated: 2026-12-15
 - **進捗 (2026-11-24・a3c942343)**: 残る 25 指標の subtitle を外して note へ移し、lint を kakei-chousa の全指標へ広げた (旧 subtitle を戻すと error)。残り: ① R2 の item.json の作り直しと本番での確認 (main への反映の後) ② エンゲル係数と情報通信係数 (source.kind: external) は subtitle に同じ定型文が残る。`quick-still.ts` と `apps/admin` の `type-chart-input.ts` が図の「県庁所在市」の表記を subtitle の文面か kakei-chousa で決めているので、note でも判定するように直してから外す。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 (作り直せる生成物)。理由: 納豆で作り直し済み・残りは全体
 - **本番の確認は済み (2026-11-30・deploy run 46363940940 と sync-snapshots run 46369355018 の後)**: `/category/economy` と `/survey/kakei-chousa` の HTML に「都道府県庁所在市の二人以上世帯の…」の括弧書きは 0 件で、`/ranking/natto-consumption-expenditure` には note (「県全体の値ではない」) が出ている。**残りは 2 つ**: ① `data/metrics/engel-coefficient.ts`・`information-communication-coefficient.ts` (external) の subtitle に定型文が残っている。`quick-still.ts` と admin の `type-chart-input.ts` の県庁所在市の判定を note でもできるようにしてから外す ② `getSidebarDetail` の包含判定と `classifyRankingSubtitle` を縮めるかを決める
+- **観測 (2026-12-17)** エンゲル係数・情報通信係数の subtitle を外して note へ移し、図の県庁所在市の判定 3 か所 (type-chart-input.ts・quick-still.ts・build-reference-note.ts) が note の断り書きを読むようにした。検査は出典の種類を問わず止める。② の getSidebarDetail は縮めない (subtitle が title を含む指標は全 3,366 のうち 5 件で、隠れる影響が小さい)。残りは、本番反映の後に sync-snapshots の ranking-items で 2 指標の item.json を作り直すことだけ
+- **変更 (2026-12-17)** 残りは本番反映の後の R2 の作り直しだけ (R2 の上書きは 2026-11-30 に承認済み。待つのはリリースの指示)
 
 ### [ESTAT-TABLE-SNAPSHOTS-01] e-Stat の表の写しを全表へ広げ、旧経路と直書きの許可を消す
 タグ: [データ] [種類:改善] [実行:対話] [起票:2026-11-15] [領域:データ]
@@ -2170,19 +2150,6 @@ updated: 2026-12-15
 - **停止条件**: 相談件数は相談窓口の数と周知に左右される。県の比較で「DV が多い県」と書かない (指標の note に書く)。
 - **完了条件**: 3 年度以上の 47 県の値が R2 に入り、ランキングページが公開されている。
 - **進捗 (2026-11-25・64940742a)**: 内閣府の PDF (令和 4〜6 年度) から 47 県の施設数と相談件数を抜くパーサ `parse-dv-consultations.mjs` を足した (47 県の和が全国と一致。令和 6 年度は 317 か所・127,796 件)。県の行が県設置だけか市町村設置を含むかは PDF から読めない。残り: 設置主体の確認、取り込み、人口 10 万人当たりの指標、R2 への投入と公開。
-
-### [MUNI-AI-CONTENT-EXPAND-01] 市区町村ランキングの解説を需要のある指標へ広げ、監査の穴を 2 つ塞ぐ
-タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-10-22] [領域:データ]
-
-- **担当工程** [S] `ranking-content-author` 需要上位1指標の市区町村解説を監査し県版との対象差を確認。
-- **2026-11-30 の棚卸し**: 次の 1 段: 上位 3 指標の解説の生成
-
-- **前提**: 試験 1 指標 (`census-population-change-rate-5y`) で、本文 → 配信値での監査 → critic → ページ描画の経路ができた (`MUNI-AI-CONTENT-01`)。
-- **次**: ① GSC で表示回数の多い市区町村ランキング (W41 で 65 URL) から上位 10 指標を選んで書く。1 指標ごとに `generate-municipality-ranking.ts --key <key>` で `"aiContent": "written"` を確かめ、critic を通す。② 監査に足す: 増減率・割合の指標で FAQ の質問が「最も増えた/減った」のように率を言わない形を止める (2026-10-22 の critic が試験版で指摘した型。率の指標の全件に出うる)。③ 原発事故・地震など配信値に無い外部の事実は監査が検証できない。書いてよい事実を出典付きで限るか、critic の確認項目として固定する。
-- **停止条件**: 表示を受けているのに解説を足した指標の CTR・掲載順位が `[MUNI-SSDS-EXPANSION-01]` の基準 (2026-11-22 判定) より悪化したら、広げるのを止めて原因を確かめる。
-- **完了条件**: 10 指標の解説が本番に表示され、②の検査がテストで固定されている。
-- **進捗 (2026-11-25・64e390dda)**: ② 率・割合の指標で、率の語なしに増減や多寡を聞く FAQ の質問を blocker にした (公開中の 1 件は通過)。残り: ① 上位 10 指標の解説、配信値に無い外部の事実を検証できない穴。
-- **観測 (2026-12-17)** 棚卸し: 最初の区切りは「③ だけを残す形にカードを書き直し、外部の事実は critic の確認項目として固定する規則を ranking-content-standards.md と municipality-commentary-prompt.test.ts に足す」。確かめ方: 外部の事実の扱いが規則とテストで固定され、critic の確認項目に出ている
 
 ### [SITE-RENEWAL-01] サイトをリニューアルする（Claude Design で検討した案を形にする）
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-10-19] [領域:サイト] [待ち:判断]
