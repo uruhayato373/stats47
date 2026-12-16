@@ -1,6 +1,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
 import { createServer } from "node:http";
+
+import { chromium } from "playwright";
 
 import { createBrowserMeasurementSession, errorFinding } from "../lib/measure-browser.ts";
 
@@ -10,7 +13,9 @@ test("エラーの文面を 1 行に詰め、読み込み元のクエリを落�
   assert.equal(errorFinding("page_error", "x".repeat(300)).length, "page_error: ".length + 200);
 });
 
-test("自サイトのエラーは文面ごと数える", async () => {
+const BROWSER_MISSING = existsSync(chromium.executablePath()) ? false : "Chromium が無い環境では走らせない (npx playwright install chromium で入る)";
+
+test("自サイトのエラーは文面ごと数える", { skip: BROWSER_MISSING }, async () => {
   const server = createServer((_, res) => {
     res.setHeader("content-type", "text/html; charset=utf-8");
     res.end("<title>t</title><link rel='icon' href='data:,'><h1>x</h1><script>console.error('自サイトの失敗'); throw new Error('実行時の失敗')</script>");
