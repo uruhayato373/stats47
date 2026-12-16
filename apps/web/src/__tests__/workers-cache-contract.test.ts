@@ -87,6 +87,19 @@ describe("Workers Cache invalidation wiring", () => {
     expect(workflow).toContain("purge-worker-cache.ts");
   });
 
+  // 2026-12-16: 公開直後の消去だけだと、データセンターの控え (regional cache・最大 30 分) の旧版を Workers Cache が取り込み、
+  // 24 時間残った。控えの寿命より後にもう一度消すことを、記事を公開する 2 つの workflow に求める。
+  it.each([".github/workflows/blog-auto-publish.yml", ".github/workflows/publish-blog.yml"])(
+    "%s は控えの寿命 (30 分) の後に 2 回目の消去を起動する",
+    (workflowPath) => {
+      const workflow = readProjectFile(workflowPath);
+      const second = workflow.match(/gh workflow run purge-cdn\.yml .*-f urls=.* -f delay_minutes=(\d+)/);
+      expect(Number(second?.[1])).toBeGreaterThan(30);
+      expect(workflow.indexOf("gh workflow run purge-cdn.yml")).toBeGreaterThan(workflow.indexOf("purge-worker-cache.ts"));
+      expect(workflow).toMatch(/permissions:[\s\S]*?actions: write/);
+    },
+  );
+
   it("deploy workflowがpurge secretをWorkerへ設定する", () => {
     const workflow = readProjectFile(".github/workflows/deploy-workers.yml");
     expect(workflow).toContain('set_secret "WORKER_CACHE_PURGE_SECRET"');

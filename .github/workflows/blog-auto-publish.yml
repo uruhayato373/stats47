@@ -40,6 +40,7 @@ on:
 
 permissions:
   contents: write # 公開後に contents/blog ドラフトを自動削除 (ephemeral outbox) して commit-back するため
+  actions: write # 31 分後の 2 回目の消去 (purge-cdn.yml) を起動するため
 
 concurrency:
   group: r2-write # 全 R2 image writer + publish-blog.yml と共通
@@ -245,6 +246,8 @@ jobs:
 
       - name: 🧹 Purge ISR + CDN (公開記事URL + 一覧/ホーム/sitemap のみ)
         if: ${{ steps.detect.outputs.slugs != '' && env.PUBLISHED != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           # 公開された記事だけをピンポイントパージ (全ゾーンパージは避ける)。
           # URLS は配列で組む ("$URLS" 単一引数渡しは purge-cache の URL filter が 0 件になり fail — ARG_VECTOR_QUOTED)
@@ -264,6 +267,9 @@ jobs:
           echo "purge: ${URLS[*]}"
           npx tsx packages/r2-storage/src/scripts/purge-cache.ts --urls "${URLS[@]}"
           npx tsx packages/r2-storage/src/scripts/purge-worker-cache.ts --urls "${URLS[@]}"
+          # 各データセンターの手元の控え (最大 30 分) が旧版を返して Workers Cache に 24 時間残るので、寿命を過ぎてからもう一度消す
+          gh workflow run purge-cdn.yml --repo "$GITHUB_REPOSITORY" --ref develop -f urls="${URLS[*]}" -f delay_minutes=31 \
+            || echo "::warning::2 回目の消去を起動できなかった。31 分後に purge-cdn.yml を urls 指定で手動実行する"
 
       # 記事 frontmatter だけでなく本文中の SVG / image 参照も含め、cache purge 後の
       # 公開 R2 を実測する。PUBLISHED が空なら公開変更が無いので実行しない。
