@@ -1,3 +1,4 @@
+import { PREFECTURE_COUNT } from "@stats47/area/area-code";
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 import { resolveValuePrecision } from "@stats47/utils";
 
@@ -34,6 +35,8 @@ const MIN_RATIO_TO_WRITE = 1.05;
  * - 同じ順位の地域は並べて書く (「1位新潟県・福井県」)。1 つだけ書くと、表と FAQ が同率と言うのに題だけ違う
  * - 倍率は両方が正の値で、開きが 1.05 倍以上のときだけ書く (負の値・0 を含む指標で倍率を書かない)
  * - 県庁所在市の値の指標 (家計調査など) は県名を市の名前にし、「都道府県」と書かない
+ * - 値のある地域が 47 に足りない年は、題の年の後ろに数を書く (「【2020年・11都道府県】」)。書かないと、観測をやめた県を
+ *   除いた 11 県の 1 位が全国 1 位に読める (annual-clear-days・2026-12-16)
  * - 順位の付いた行が 2 つ未満なら作らない (null)。呼び出し側は指標の名前だけの題に戻す
  * - note (指標の定義の seoNote) があれば説明文の後ろに付ける (対象の範囲の断りなど)
  */
@@ -62,6 +65,7 @@ export function buildRankingSeoText(
   const top = ranked[0];
   const bottom = ranked[ranked.length - 1];
   const count = `${ranked.length}${scope.countNoun}`;
+  const yearLabel = ranked.length < PREFECTURE_COUNT ? `${yearName}・${count}` : yearName;
 
   const high = Math.max(top.value, bottom.value);
   const low = Math.min(top.value, bottom.value);
@@ -69,7 +73,7 @@ export function buildRankingSeoText(
   const ratioText = ratio !== null && ratio >= MIN_RATIO_TO_WRITE ? `で${formatRatio(ratio)}倍の格差` : "";
 
   return {
-    seoTitle: `${item.title}ランキング${scope.name}【${yearName}】｜1位${names(top.rank)}（${valueText(top)}）`,
+    seoTitle: `${item.title}ランキング${scope.name}【${yearLabel}】｜1位${names(top.rank)}（${valueText(top)}）`,
     seoDescription:
       `${yearName}の${item.title}の${scope.name}別ランキング。` +
       `1位${names(top.rank)}（${valueText(top)}）、最下位${names(bottom.rank)}（${valueText(bottom)}）${ratioText}。` +

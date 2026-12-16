@@ -337,7 +337,7 @@ describe("buildRankingItemFromMetric の題と説明文", () => {
       values: { yearCodes: ["2024", "2023"], latestRows },
       now: NOW,
     });
-    expect(item.seoTitle).toMatch(/^総人口ランキング都道府県【2024年度】｜1位東京都（/);
+    expect(item.seoTitle).toMatch(/^総人口ランキング都道府県【2024年度・2都道府県】｜1位東京都（/);
     expect(item.seoDescription).toMatch(/^2024年度の総人口の都道府県別ランキング。1位東京都（.+）、最下位鳥取県（.+）で25\.9倍の格差。/);
   });
 

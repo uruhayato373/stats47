@@ -212,7 +212,7 @@ export function RankingDataTable({
             : undefined
         }
         ariaLabel={`${rankingItem?.title ?? "ランキング"}の${areaScope.name}別データ表`}
-        caption={`${rankingItem?.title ?? "ランキング"}の${processedData.length}${areaScope.countNoun}別ランキング表。順位・${areaScope.name}名・値・偏差値の列。`}
+        caption={`${rankingItem?.title ?? "ランキング"}の${processedData.filter((row) => row.value !== null).length}${areaScope.countNoun}別ランキング表。順位・${areaScope.name}名・値・偏差値の列。`}
       />
   );
 
