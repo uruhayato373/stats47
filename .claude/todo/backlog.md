@@ -657,7 +657,7 @@ updated: 2026-12-15
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: 公開。理由: この Mac で実行できるかの確認が前提
 
 ### [BLOG-KAKEI-PUBLISHED-FACT-FIX-01] 公開済みのビール系の記事 2 本に、出典と合わない記述がある
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-11-09] [領域:サイト]
+タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-11-09] [領域:サイト] [待ち:承認]
 
 - **担当工程** [S] `blog-editor` 審査済み1記事の公開版と是正稿を照合し未反映箇所だけを抽出。
 - **事象 (2026-11-09、下書き `beer-happoshu-liquor-tax-steps-household-response` の書き手が照合で発見)**: ① `blog:beer-vs-happoshu-shift` は「新ジャンルは家計調査で別区分」と書くが、統計局の品目分類では発泡酒の品目 (3X7) に新ジャンルを含む。
@@ -680,6 +680,7 @@ updated: 2026-12-15
 - **観測 (2026-12-16)** 2026-12-16: エンゲル係数の 3 本 (engel-coefficient-prefecture-ranking・engel-coefficient-vs-prefectural-income・information-communication-coefficient-ranking) が審査 PASS。未公開。説明が互いの値に触れるので、公開は 3 本同時にする
 - **観測 (2026-12-16)** 2026-12-16: オーナー承認で書き直した 9 本を公開した (製造業の愛知・医薬品・貯蓄・家計支出・通信費・国際協力ボランティア・エンゲル係数の 3 本)。8 本の run 49796784712 は、索引作りで R2 の読み取りが 1 件 409 を返して止まり、キャッシュの消去が飛んだ。8 本を指定して流し直し (run 49802588331)、409 は 3 回まで読み直すようにした
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「contents/blog/per-capita-income-gap/review.md の判定を読み、PASS なら承認用の差分一覧を作る」。確かめ方: contents/blog に per-capita-income-gap が無く本番の本文が差し替え稿と一致し、beer-peak の扱いが記録されている
+- **変更 (2026-12-17)** 残るのは per-capita-income-gap (審査 PASS・未公開) の公開の承認と、beer-peak の年間値を年次表に直すかの判断。ほかの 2 本と移した 8 本は公開済み
 
 ### [MUNI-THEME-INDEX-STAGING-01] 市区町村×テーマのページを、人口の多い市から段階的に検索に出す
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-11-09] [領域:サイト]
@@ -1115,18 +1116,6 @@ updated: 2026-12-15
 - **道具の癖**: `update-published-navigation.mjs` は途中で止まると下書きが残り、次の実行が止まる。文言の置き換えは dry-run の `wouldRewriteDatasetWording` で見る。
 - **完了条件**: 採点が週次で更新され、59 点以下の記事が 0 本になり、「元データ」カードの扱いが決まって台帳で確かめられる。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: 公開。理由: 台帳の再検証と dry-run の差分確認つき
-
-### [BLOG-SCATTER-SOURCE-YEAR-01] 散布図の source.json の年が、図の点と見出しの年と食い違う
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-28] [領域:サイト]
-
-- **担当工程** [S] `chart-author` 両軸で年が異なる1図の記録仕様を確定してから検証。
-- **証拠 (2026-10-28)**: `safe-driving-5-features/aging-fatality-scatter` は source.json の `year` が 2023 だが、点と見出しは 2024 年の値 (図の年の取り直しの照合で発見)。
-- **次**: 散布図の点を R2 と照合して年を決める関数 (`lib/refresh-chart-year.mjs`) で公開済みの散布図を一括で調べ、source.json の年と食い違う図を一覧にして直す。
-- **完了条件**: 公開済みの散布図で source.json の年と点の年の食い違いが 0 件。
-- **調査結果 (2026-10-28・公開 609 記事を読み取り)**: 散布図 196 枚のうち両軸の点が R2 と 95% 以上一致したのは 140 枚。うち source.json の年と一致 66・**食い違い 4**・year 無し 70 (59 は kind `correlation`)。照合できない 56 枚 (点なし 28・どの key/年とも一致しない 16・key なし 9・同じ指標の 2 年 3)。食い違いの 4 枚: `safe-driving-5-features/aging-fatality-scatter` (year 2023 → 点は両軸 2024)、`vacant-house-crisis/vacant-aging-scatter` (2023 → x 2024 / y 2023)、`fertility-fiscal-nexus/fiscal-fertility-scatter` (2022 → x 2022 / y 2023)、`housing-cost-livability-trend/rent-floorarea-scatter` (2024 → x 2024 / y 2023)。両軸の年が違う 3 枚は year 1 つでは表せない。照合関数が略した「京都」を「京」にして外していた不具合は直した (`refresh-chart-year.mjs` の `prefKey`・テストで固定)。
-- **次**: ① 両軸の年が違う図の source.json の書き方 (`xYear`/`yYear` を足すか) を `blog-data-schema.md` §1.5 で決める ② 4 枚の source.json を直して R2 へ上げる (承認が要る) ③ kind `correlation` の 59 枚は `scatterAxisKeys` が `base`/`pair` を読まず、`SCATTER_SOURCE_KINDS` にも無いので年の照合と取り直しの外にある。対象に足すかを決める。
-- **2026-11-30 オーナー判断 (判断表)**: 足す。理由: 4 枚中 3 枚が両軸で年が違う
-- **変更 (2026-12-17)** 無人の処理では閉じられない: 図の作り直しと R2 への反映が要る (class impl-large)。3 回の実行 (11-28・12-05・12-13) で選ばれ続け、解消は 0 件だった
 
 ### [MUNI-STATIC-MAP-PILOT-01] 検索に出すページの地図を静的な画像にし、操作できる地図は noindex の別ページへ分ける試験
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-10-28] [領域:サイト]
