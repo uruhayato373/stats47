@@ -325,7 +325,8 @@ function duplicateCount(cards, ledgerItems) {
  * 運用の状況。
  * @param {{backlogCards:any[], annualCards:any[], improvements:Array<{id:string,title:string,status:string,due:string}>,
  *   mustRatios:Array<{week:string,done:number,planned:number}>, ledgerItems:Record<string, any>, today:string,
- *   detections?:Record<string, {detected:number, waiting:number|null}>}} input
+ *   detections?:Record<string, {detected:number, waiting:number|null}>,
+ *   history?:any, slack?:{lastSentAt:string|null, sent:number}}} input
  *   history は git の履歴 (readHistory)。無ければ収支は出さず、比率は起票日の記録から出す
  *   mustRatios は新しい週から並べた週次レビューの Must の達成数。detections は readDetections の戻り値
  */

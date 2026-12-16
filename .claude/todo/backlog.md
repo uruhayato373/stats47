@@ -158,6 +158,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** THEME-SINGLE-CARD-BUNDLE-01 から: 1 指標だけのカードの縦の並びは、ページの契約 (groupsPerSection 最大 2・tilesPerSection 最大 4。data/themes/viewpoints/page-contract.json) の違反として数える。束ねた案はオーナーが localhost で見てから広げる
 - **統合対象** THEME-SINGLE-CARD-BUNDLE-01
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「市区町村テーマと地域分析を各 1 件、localhost の幅 390 と 1280 で measure-theme-weight.mjs にかけ、violations を段 2 の残りとして記録する」。確かめ方: npm run theme:portfolio:audit が通り、段 2 の残りの違反が 0 か理由付きで記録されている。段 5 は別カードの期日 2027-01-07 に切り出す
+- **観測 (2026-12-17)** 採点の物差しが 2 つある (画面を見た採点と、全ルート込みの実績の採点)。次の採点の前にどちらで合否を決めるかを 1 つに決める
 
 ### [THEME-PAGE-REVIEW-HELD-01] 測定中の実験がある 17 テーマの提案を、判定を踏まえて採否を決めて実装する
 タグ: [UI・UX] [種類:改善] [実行:対話] [検証:npm run validate:catalog --workspace=@stats47/data-configs] [起票:2026-11-14] [期日:2026-12-10] [領域:サイト]
@@ -1373,6 +1374,7 @@ updated: 2026-12-15
 - **完了条件**: 2 回目の run で `送信する:` の件数が全件 (約 14,300 件) でなく、観測値が変わらなかった指標の values.json の Last-Modified が 1 回目の run の時刻から動かない。確認できたら `.claude/skills/db/sync-snapshots/SKILL.md` の push 時間の実測値を新しい値へ書き換える。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 (作り直せる生成物)。理由: 変更は main に入っている
 - **原因を特定 (2026-11-30・sync-snapshots を連続 2 回: run 46369355018・46375768802)**: values.json は送り直していない。2 回とも `[values] 時刻を引き継いだ=2757`、公開 R2 の values.json の Last-Modified は 11-15 のまま (キャッシュを避けた HEAD で確認)。2 回とも約 2,700 件を送っていたのは相関の `app/correlation/by-ranking-key-v2/<key>.json` (約 2,548 件) だった。fingerprint `56fd15b9775a` と出力の hash は 2 回で同じなのに、run.sh の correlation task が `--skip-if-unchanged` を付けずに呼ぶため、毎回作り直して `generatedAt` だけが変わる。08:14 に書き直されたことを HEAD で確認した。**修正 (develop・未反映)**: run.sh の correlation に `--skip-if-unchanged` を付けた (correlation-refresh.yml と同じ判定)。**残り**: main へ反映した後に sync-snapshots を 1 回流し、ログに `⏭️ correlation: 変更なし` が出て、`送信する:` が数十件以下になることを確かめる。確かめたら SKILL.md の push 時間の実測を書き換えて閉じる
+- **観測 (2026-12-17)** sync-snapshots の run 49537812672 のログに相関の行が見つからなかった。相関の再生成が走ったかを次の run で確かめる
 
 ### [DEPS-RENOVATE-01] Renovate GitHub App をインストールし、最初の月曜の翌日に PR が出ることを確かめる
 タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [検証:gh pr list --state all --search "author:app/renovate"] [起票:2026-10-13] [待ち:承認] [領域:管理]
@@ -1509,6 +1511,7 @@ updated: 2026-12-15
 - 週次のURL検査の衝突処理は手動成功と定期実行時の衝突解決を区別する。GA4監査はworktreeからの認証情報参照が再発していないか確認。移動ツールのfixtureはcd7805d14で対応済み。
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「dependency-audit-exceptions.json の picomatch の例外 (expiresAt 2026-12-18) を外して npm run security:check 相当を通し、結果をカードへ書く」。確かめ方: 例外ファイルから picomatch が消え、依存監査ゲートが通る
 - **観測 (2026-12-17)** picomatch の例外 (GHSA-fc5q-39xc-vjpf) を外した。勧告は 2026-11-18 に取り下げられていて、外しても依存の検査は通る (例外 0 件で通過)
+- **観測 (2026-12-17)** develop の検査は見本画像の描画・代表の E2E・依存の監査を走らせない。このため #1382 では main への PR を開いてから 3 種の失敗が出た
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト]
@@ -1976,6 +1979,7 @@ updated: 2026-12-15
 - **進捗 (2026-11-25)**: ⓪ の「別粒度」33 件を市区町村の指標と突き合わせた。置き換えられるのは J05 の「1人あたりごみ排出量」→ `waste-per-capita-per-day` (city) の 1 件だけ (台帳への反映は未実施)。残り 32 件は同じ意味の指標も分析単位も無い。
 - **進捗 (2026-11-25・f9394986c)**: J05 の結果の軸を `waste-per-capita-per-day` (city) に結んだ。J05 は説明側に県粒度の指標が混ざるので、状態は未検証 → 別粒度 (未検証は 106 → 105)。
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「label-issue-axes.ts --fill で未検証 105 件のうち 30 件を下書きして見る」。確かめ方: issues:check -- --axes の未検証が 0 か、残りに理由が書かれている
+- **観測 (2026-12-17)** issues:check が PR の CI で走っていない。軸の検査を足すときに一緒に CI へ載せる
 
 ### [ACTIONS-EXPRESSION-INJECTION-01] workflow の式インジェクション残 11 件
 タグ: [種類:不具合] [実行:ユーザー] [起票:2026-07-30] [領域:管理] [待ち:承認]
@@ -2079,6 +2083,7 @@ updated: 2026-12-15
 - **完了条件**: 指標の値がすべて写しから作られ、e-Stat を叩くのが表の更新のときだけになり、許可リストが空になっている。
 - **変更 (2026-12-15)** 最後のコミットが 11-20 で、作業中のセッションの登録も無い。次の一手は本文の残り ① から
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「table-snapshots.json に無い家計調査・市区町村の表を 1 つ選んで取り込み、verified にする」。確かめ方: check-estat 系 3 検査の許可リストが空で、values.json の meta.source が必須になる (①④⑤の完了後)
+- **観測 (2026-12-17)** 本文の表の数が古い。12-17 の照合では 166 表が確認済みだった
 
 ### [YEARS-DOWNSTREAM-FOLLOW-01] 指標の年が増えたあと、AI 解説・ブログ・計算型 metric・年固定の比較カードが古い年のまま残るのを直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-07] [領域:サイト]
@@ -2116,6 +2121,7 @@ updated: 2026-12-15
 - **完了条件**: commit-back が先頭に積まれても、手で push し直さずに develop→main の PR をマージできる。
 - **2026-11-30 オーナー判断 (判断表)**: 同じ head で必須検査を再起動。理由: PR #1113・#1285 で BLOCKED
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「commit-back を書く workflow の workflow_run (または schedule) から、開いている develop→main PR の先頭が skip-ci なら pr-quality-check.yml を workflow_dispatch で起動する案を設計し、既存 guard に足す差分を書く」。確かめ方: commit-back が先頭に積まれても手動 push なしに PR の Code Quality Check が付き、マージできる (次の発生時に実測)
+- **観測 (2026-12-17)** pull_request_target は 2026-12-03 に撤去済みなので、それを前提にした案は使えない。別の起動方法から設計し直す
 
 ### [JAPAN-METRIC-UNIT-AND-RATIO-01] /japan で意味を持たない昼夜間人口比率と、合計特殊出生率の単位「人」を直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-09] [領域:データ] [待ち:承認]

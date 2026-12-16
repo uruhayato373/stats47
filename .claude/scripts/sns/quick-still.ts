@@ -99,7 +99,7 @@ interface RankingItemPayload {
   item?: {
     title?: string;
     subtitle?: string;
-    rankingName?: string;
+    rankingName?: string; annotation?: string | null;
     /** 読者向けの平易な呼び方 (builder が導出規則から焼き込む) */
     readerLabel?: string;
     /** 問いかけコピー。同上 */
