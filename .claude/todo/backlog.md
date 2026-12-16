@@ -675,6 +675,7 @@ updated: 2026-12-15
 - **観測 (2026-12-16)** 2026-12-16: 11-24 に移した 9 本のうち household-spending-prefecture-gap と communication-cost-burden を直し、審査 PASS で contents/blog に置いた (published: false)。支出は食料費割合をエンゲル係数と呼ぶ誤り、通信費は携帯契約数が法人名義を含むという出典の無い断定を外した。savings-balance-gap は再々審査中。どれも公開はしていない (11-30 の承認は先の 8 本に使った)。残る MINOR は各 review.md にある
 - **観測 (2026-12-16)** 2026-12-16: savings-balance-gap も審査 PASS。published: false で contents/blog に置いた。残る MINOR は「沖縄県の貯蓄率は36番目」に「高い方から」を補う 1 件。engel-coefficient-prefecture-ranking は公表の系列 (engel-coefficient、2007〜2025年) で書き直し中。2025 年は大阪府・長崎県 33.6% が最高、愛知県 27.5% が最低で、公開中の題の答え (兵庫・栃木) と変わる
 - **観測 (2026-12-16)** 2026-12-16: engel-coefficient-prefecture-ranking を公表の系列で書き直した (未公開・審査 PASS の後、小さな指摘を反映して再審査中)。公開するときは 3 本を同時に出す: 注記が逆になる engel-coefficient-vs-prefectural-income と、兵庫県を全国トップと書く information-communication-coefficient-ranking も該当箇所だけ直した稿を置いた。前者は、散布図に県名が出ているのに「県名の目印がない」と書いていた誤りも直した。出典の指標の定義に、県庁所在市 (東京都は区部) の値だという注記が無い点は未対応 (METRIC-SUBTITLE-KAKEI-NOTE-01 の範囲)
+- **観測 (2026-12-16)** 2026-12-16: エンゲル係数の 3 本 (engel-coefficient-prefecture-ranking・engel-coefficient-vs-prefectural-income・information-communication-coefficient-ranking) が審査 PASS。未公開。説明が互いの値に触れるので、公開は 3 本同時にする
 
 ### [MUNI-THEME-INDEX-STAGING-01] 市区町村×テーマのページを、人口の多い市から段階的に検索に出す
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-11-09] [領域:サイト]
@@ -829,6 +830,7 @@ updated: 2026-12-15
 - **2026-12-14 の描き直し**: 題の下限を 30 に下げ (`97498f71c` の次のコミット)、題が枠を越えていた 19 記事を描き直した。公開中の図 320 枚を読み直し、題が枠を越える図は 6 枚に減った (前は 112 枚)。出典名の無い出典の行は 0 件、年度の 3 図は「年度」。残り 6 枚のうち 4 枚は公開を終えた記事 annual-sunshine-duration-vs-auto-liability-insurance-amount の図で、再送禁止の検査が止めるので直さない。2 枚は international-cooperation-volunteer-map の travel-vs-volunteer-scatter (明・暗) で、2 指標の名前をつないだ題が 30 でも収まらず、data JSON の題がファイル名のままなので代わりの題が無い。**次**: この図の data JSON に日本語の短い題を入れて 1 記事だけ描き直す。
 - **観測 (2026-12-16)** 2026-12-16: 描き直しに失敗した 3 枚は直さなくてよい。estimated-hourly-wage-ranking と tokyo-real-income-after-rent は公開を終えて 410、manufacturing-aichi-dominance の fetched-employees-scatter は公開中の本文から使われていない。題が枠を越える残り 1 図 (international-cooperation-volunteer-map の travel-vs-volunteer-scatter) は、海外旅行率が 2001 年の値だと本文に書いておらず原因の断定も多いので、記事ごと差し替え稿を作っている (contents/blog)。折れ線の期間は、全部の点が年度なら「2012–2021年度」と書くようにした
 - **観測 (2026-12-16)** 2026-12-16: 残る Kindle の校訂 7 件は、置換元を合わせ直すのではなく外すのが正しい。製造品出荷額等・従業者数・1人当たり出荷額・1人当たり災害被害額の指標定義はどれも yearFormat が暦年で、公開中の図も「2023年」と書いている。校訂は「2023年度」に書き換えていたので、本の本文・表の「年度」も「年」に直す。manufacturing-aichi-dominance は改稿 (contents/blog) の公開で図と本文が変わるので、その後にまとめて直す
+- **観測 (2026-12-16)** 2026-12-16: 図の見出しの下の説明が長いと右端で切れていた (公開中の家計調査系の順位図・地図で確認。例: engel-coefficient-vs-prefectural-income)。共通の枠とタイル地図で 2 行に折るようにした。入りきらないときは同点の注記の「図は N 市」を省く。配信中の図は、描き直して公開するまで切れたまま
 
 ### [KINDLE-K-S1-02-RESEARCH-CYCLE-01] Kindle の校訂で見つけた分母・範囲の指摘が、元のブログ記事にも残っているかを照合する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-11-04] [領域:チャネル]
