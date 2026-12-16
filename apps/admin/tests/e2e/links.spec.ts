@@ -46,6 +46,8 @@ test("領域と構えの表は ID を出さず、領域名を押すと詳細の�
   }).toPass();
   const panel = page.getByRole("dialog");
   await expect(panel.getByRole("heading", { name: "構えを変える条件" })).toBeVisible();
-  await expect(panel.locator('a[href^="/plan/backlog?id="]').first()).toBeVisible();
+  // 関連は、カードなら「やること」か年間計画、実装を終えた施策なら「効果の判定待ち」を指す。台帳から消えた ID は残さない
+  await expect(panel.locator('a[href^="/plan/"], a[href^="/strategy/effects"]').first()).toBeVisible();
+  await expect(panel.getByText("(台帳に無い)", { exact: false })).toHaveCount(0);
   await expect(panel.getByRole("link", { name: /^事業戦略/ })).toBeVisible();
 });
