@@ -108,6 +108,14 @@ function extractUnit(item) {
   return null;
 }
 
+/** 散布図の source.json は年を「x:2020/y:2021」と軸ごとに持つ。値の軸の年だけにする (それ以外はそのまま)。 */
+function axisYear(year, label, json) {
+  const axes = /^x:(\d{4})\/y:(\d{4})$/.exec(year);
+  if (!axes || json.xLabel === json.yLabel) return year;
+  if (label === json.xLabel) return axes[1];
+  return label === json.yLabel ? axes[2] : year;
+}
+
 /** `<base>.json` に対応する `<base>.source.json` の {label, unit, year} を読む (無ければ空) */
 function readSourceMeta(dataDir, jsonFile) {
   const sourcePath = path.join(dataDir, jsonFile.replace(/\.json$/, ".source.json"));
@@ -283,7 +291,7 @@ export function buildGroundTruth(dataDir) {
       // data の年を各 fact に付ける。本文が別の年の順位を語っているかの判定に使う (無ければ判定しない)
       if (meta.year) {
         for (const facts of Object.values(idx)) {
-          for (const f of facts) if (f.source === file && f.year === undefined) f.year = meta.year;
+          for (const f of facts) if (f.source === file && f.year === undefined) f.year = axisYear(meta.year, f.label, json);
         }
       }
     } catch {
@@ -419,6 +427,21 @@ function isComparableYear(claimYear, facts) {
   if (!dataYears.includes(claimYear)) return false;
   return facts.some((f) => f.year === claimYear && f.rank !== null);
 }
+
+/** fact の年 (「2020」「2020年度」)。範囲 (「2012〜2021」) や年の記録が無いものは undefined。 */
+const singleYearOf = (fact) => /^((?:19|20)\d{2})(?:年度?)?$/.exec(String(fact.year ?? ""))?.[1];
+
+/** 本文が語る年の値が data に無いか。照合先の全部の年が分かっていて、どれもその年でないときだけ true。 */
+function isValueOfOtherYear(claimYear, facts) {
+  if (!claimYear) return false;
+  const years = facts.map(singleYearOf);
+  return years.every(Boolean) && !years.includes(claimYear);
+}
+
+// 移り変わりの元の値 (「202.0万円から225.8万円へ」の 202.0万円)。行き先の値は照合する
+const VALUE_TRANSITION_FROM_TAIL = /^\s*から\s*[\d,.]+[^。、\n\d]{0,6}(?:へ|に|まで|と)/;
+// 範囲の後ろの端 (「6〜9%下がった」の 9%)
+const VALUE_RANGE_END_LEAD = /\d\s*[〜～~–]\s*$/;
 
 // ============================================================================
 // Rank claim checks
@@ -978,6 +1001,10 @@ export function checkValueClaims(content, gt) {
       return dim && dim === claimDim;
     });
     if (comparable.length === 0) continue; // 安全側: 比較できないなら skip
+    // data に無い年の値は照合できない (「東京都は2020年度に520.4万円まで下がり」を 2021 年度の値と照らしていた)
+    if (isValueOfOtherYear(lastYearIn(metricContext), comparable)) continue;
+    if (VALUE_TRANSITION_FROM_TAIL.test(body.slice(nm.index + nm[0].length))) continue;
+    if (VALUE_RANGE_END_LEAD.test(body.slice(Math.max(0, nm.index - 6), nm.index))) continue;
 
     // 許容幅は本文が書いた精度から決める。「4,790戸」は十の位まで言い切っているので ±5、「468万人」は ±0.5万。
     // 「約」などで丸めを断っているときと、精度が読めない書き方は従来の ±5% (BLOG-TUTORIAL-GATE-GAPS-01:
