@@ -3,6 +3,7 @@
 import { Fragment } from "react";
 
 import { Badge } from "@stats47/components/atoms/ui/badge";
+import { normalizeUnitsInText } from "@stats47/data-configs/unit";
 import { BarChart3, FileText } from "lucide-react";
 
 import { SurfaceLinkCard } from "@/components/surface";
@@ -131,7 +132,7 @@ function RankingResultCard({ result }: { result: SearchResult }) {
                             </div>
                             <div className="min-w-0">
                                 <h3 className="text-base font-semibold group-hover:text-primary transition-colors leading-snug">
-                                    {result.title}
+                                    {normalizeUnitsInText(result.title)}
                                 </h3>
                                 {/* 同じ題名の結果 (総人口・外国人人口など) は副題 (人口10万人当たり・国籍など) でしか見分けられないので、
                                     題名に続く濃い文字で出す (UI-FIX-OTHER-SEARCH-20261206) */}
@@ -177,7 +178,7 @@ function BlogResultCard({ result }: { result: SearchResult }) {
                             </div>
                             <div className="min-w-0">
                                 <h3 className="text-base font-semibold group-hover:text-primary transition-colors leading-snug">
-                                    {result.title}
+                                    {normalizeUnitsInText(result.title)}
                                 </h3>
                                 {result.category && (
                                     <p className="text-xs text-muted-foreground mt-0.5">
@@ -193,7 +194,7 @@ function BlogResultCard({ result }: { result: SearchResult }) {
                 </div>
                 <div className="pb-3 px-4 pt-3">
                     <p className="text-sm text-muted-foreground ml-6 line-clamp-2">
-                        {result.description}
+                        {result.description ? normalizeUnitsInText(result.description) : null}
                     </p>
                     {result.tags && result.tags.length > 0 && (
                         <div className="flex flex-wrap gap-1 mt-2 ml-6">

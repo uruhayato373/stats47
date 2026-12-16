@@ -55,6 +55,14 @@ describe("市区町村の解説の prompt", () => {
     expect(prompt).toContain('{"summary":"x"}');
   });
 
+  // 数を伴わない外部の事実 (災害・制度など) は auditMunicipalityAiContent では見つけられない (2026-10-22 の試験版で残った穴)
+  it("配信値に無い出来事・制度は、書き手には禁じ、審査では MAJOR にする", () => {
+    expect(buildMunicipalityCommentaryPrompt(facts, metric)).toContain("配信値に無い出来事・年号・統計・制度の数字を書かない");
+    const critic = buildMunicipalityCriticPrompt(facts, { summary: "s", prefectureDistribution: "d", population: "p", faq: [] });
+    const major = critic.slice(critic.indexOf("## MAJOR"), critic.indexOf("## MINOR"));
+    expect(major).toContain("事実に無い出来事・統計・制度を、確かな事実として書いている");
+  });
+
   it("審査の prompt は事実と解説を渡し、修正文を作らせない", () => {
     const prompt = buildMunicipalityCriticPrompt(facts, { summary: "s", prefectureDistribution: "d", population: "p", faq: [] });
     expect(prompt).toContain("修正文は作らず");

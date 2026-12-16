@@ -61,6 +61,7 @@ author / critic の分離、outbox → develop push → CI 再検証の公開機
   欄は summary (上位・下位の要約) / prefectureDistribution (上位・下位 100 自治体の県ごとの数) / population (対象集合と除外・欠測) / faq 3〜5 問。
 - **事実**: `buildMunicipalityAiFacts` (`packages/ranking/src/municipalities/municipality-ai-content.ts`) が values.json だけから作る。
   本文に書いてよい数は、事実・指標の定義文 (title/subtitle/description/unit)・本文に名前の出る自治体の値と順位だけ。
+- **配信値に無い外部の事実** (災害・事故・制度・年号など) は書かない。数を伴わない文は監査では見つけられないので、書き手の絶対ルールと審査の MAJOR の両方で止める。
 - **監査と公開**: デプロイと sync-snapshots の市区町村ランキング生成 (`generate-municipality-ranking.ts`) が、その回の配信値で
   `auditMunicipalityAiContent` を通したときだけ `app/municipalities/ranking/<key>/ai-content.json` を書く (blocker があれば書かずにログへ。
   ランキング生成は止めない)。書いた解説は values.json の generatedAt を持ち、ページは一致するときだけ描く (値が改訂された回に古い解説を出さない)。

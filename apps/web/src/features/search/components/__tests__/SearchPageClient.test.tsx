@@ -39,6 +39,15 @@ describe("SearchPageClient の操作と計測", () => {
     expect(trackSearchNoResults).toHaveBeenCalledExactlyOnceWith({ searchTerm: "該当なし" });
   });
 
+  it("記事とランキングの概要の ％ を、ほかの画面と同じ半角で書く", () => {
+    const { container } = render(page("人口", [
+      { ...result, description: "増減率は+1.35％です。" },
+      { id: "2", title: "人口の11％が住む県", description: "約47％を占めます。", type: "blog", url: "/blog/a" },
+    ]));
+    expect(container.textContent).toContain("約47%を占めます。");
+    expect(container.textContent).not.toContain("％");
+  });
+
   it("戻る・進むで検索語が替わっただけのときは、検索として数えない", () => {
     const { rerender } = render(page("人口", [result]));
     rerender(page("病院", [result]));
