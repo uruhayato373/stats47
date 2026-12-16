@@ -20,6 +20,18 @@ describe("extractChartRankingRefs", () => {
     expect(refs).toEqual([{ rankingKey: "total-population", year: "2022" }]);
   });
 
+  it("両軸の年が違う散布図は、year ではなく axes の年を指標ごとに返す", () => {
+    const source = {
+      kind: "scatter", xKey: "total-population", yKey: "total-fertility-rate", year: "2022",
+      axes: { x: { metricKey: "total-population", year: "2022年", proof: "values" }, y: { metricKey: "total-fertility-rate", year: "2023年", proof: "values" } },
+    };
+    expect(extractChartRankingRefs(source)).toEqual(expect.arrayContaining([
+      { rankingKey: "total-population", year: "2022" },
+      { rankingKey: "total-fertility-rate", year: "2023" },
+    ]));
+    expect(extractChartRankingRefs({ ...source, yearPinnedReason: "2022 年を主題にした図" }).some((ref) => ref.year)).toBe(false);
+  });
+
   it("年が無い・4 桁でない図は年を持たない", () => {
     expect(extractChartRankingRefs({ kind: "ranking", rankingKey: "total-population", year: "最新" })).toEqual([
       { rankingKey: "total-population" },

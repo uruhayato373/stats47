@@ -16,16 +16,26 @@ function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
 }
 
+/** 年の表記 (2023・"2023"・"2023年度") から 4 桁を取る。読めないときは undefined */
+function fourDigitYear(value: unknown): string | undefined {
+  return /^(\d{4})(?:年度?)?$/.exec(String(value ?? ""))?.[1];
+}
+
 /**
- * source.json の `year` (4 桁)。無い・読めないときは undefined。
+ * 図に描いた年を指標ごとに返す。散布図は両軸の年が違うことがあるので、生成器が全点の照合で決めた `axes` の年を
+ * 軸の指標ごとに使い、`year` 1 つを両軸に当てない (.claude/rules/blog-data-schema.md「散布図の軸 axes」)。
  * `yearPinnedReason` (本文がその年そのものを主題として論じる図。特定の年の出来事など) があれば年を返さない
  * (新しい年が出ても古い図として扱わない。指標 → 記事の回遊には残る)。
  */
-function chartYear(source: unknown): string | undefined {
-  if (!isRecord(source)) return undefined;
-  if (typeof source.yearPinnedReason === "string" && source.yearPinnedReason.trim()) return undefined;
-  const year = typeof source.year === "number" ? String(source.year) : source.year;
-  return typeof year === "string" && /^\d{4}$/.test(year) ? year : undefined;
+function chartYearOf(source: unknown): (rankingKey: string) => string | undefined {
+  if (!isRecord(source)) return () => undefined;
+  if (typeof source.yearPinnedReason === "string" && source.yearPinnedReason.trim()) return () => undefined;
+  const axes = isRecord(source.axes) ? [source.axes.x, source.axes.y].filter(isRecord) : [];
+  const byKey = new Map(
+    axes.flatMap((axis) => (typeof axis.metricKey === "string" ? [[axis.metricKey, fourDigitYear(axis.year)] as const] : [])),
+  );
+  const year = fourDigitYear(source.year);
+  return (rankingKey) => (byKey.has(rankingKey) ? byKey.get(rankingKey) : year);
 }
 
 /**
@@ -34,10 +44,13 @@ function chartYear(source: unknown): string | undefined {
  * 実在する metric だけを採る。
  */
 export function extractChartRankingRefs(source: unknown): SnapshotRankingRef[] {
-  const year = chartYear(source);
+  const yearOf = chartYearOf(source);
   return extractBlogChartSourceReferences(source)
     .rankingKeys.filter((key) => key in METRICS_REGISTRY)
-    .map((rankingKey) => (year ? { rankingKey, year } : { rankingKey }));
+    .map((rankingKey) => {
+      const year = yearOf(rankingKey);
+      return year ? { rankingKey, year } : { rankingKey };
+    });
 }
 
 function extractBodyRankingKeys(content: string): string[] {

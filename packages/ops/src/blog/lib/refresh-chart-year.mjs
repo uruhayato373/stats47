@@ -205,7 +205,7 @@ export function findYearMentions(markdown, years) {
 // 軸ごとの最新年を使い、両方の年を見出しに出す (BLOG-REFRESH-DERIVED-SCATTER-01)。
 
 /** 散布図として扱う kind。 */
-export const SCATTER_SOURCE_KINDS = new Set(["scatter", "derived-scatter", "calculated", "ranking-join", "composite"]);
+export const SCATTER_SOURCE_KINDS = new Set(["scatter", "correlation", "derived-scatter", "calculated", "ranking-join", "composite"]);
 
 /** 散布図の点に許す項目。これ以外の項目を持つ点の図は自動で作り直さない。 */
 const SCATTER_POINT_LABEL_FIELDS = ["label", "pref", "areaName", "name"];
@@ -257,6 +257,8 @@ const asKey = (value) =>
 export function scatterAxisKeys(source) {
   if (!source || typeof source !== "object") return null;
   const pairs = [
+    // 生成器が全点の照合で決めた軸 (相関の図の kind "correlation" は軸をここにしか持たないことがある)
+    [source.axes?.x?.metricKey, source.axes?.y?.metricKey],
     [source.xKey, source.yKey],
     [source.xRankingKey, source.yRankingKey],
     [source.xMetric?.rankingKey, source.yMetric?.rankingKey],
@@ -495,6 +497,14 @@ export const REBUILT_SCATTER_SOURCE_FIELDS = new Set([
 export function rebuildScatterSource(source, plan, { excluded, pearsonR: r, pointCount }, fetchedAt) {
   const { x, y } = plan.axes;
   const next = { ...source, year: plan.toYear };
+  if (source.axes && typeof source.axes === "object") {
+    // 読む側は axes の年だけを見るので、ここに古い年を残さない (「2023年度」の「年度」は保つ)
+    const moved = (axis) => {
+      const plan = [x, y].find((a) => a.key === axis?.metricKey);
+      return plan ? { ...axis, year: String(axis.year ?? `${plan.fromYear}年`).replace(/\d{4}/, plan.toYear) } : axis;
+    };
+    next.axes = { ...source.axes, x: moved(source.axes.x), y: moved(source.axes.y) };
+  }
   if (source.years && typeof source.years === "object") {
     next.years = { ...source.years, [x.key]: x.toYear, [y.key]: y.toYear };
   }
