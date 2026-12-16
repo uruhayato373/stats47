@@ -547,8 +547,7 @@
       "concern": "漁業がどれだけ稼ぎ、何人が海で働いているかを知りたい。",
       "description": "海面漁業・養殖業産出額は2017年から、海面漁業だけの産出額は1975年からの系列で、対象が違います。どちらも名目の金額で、魚の価格の変動を含みます。",
       "metricGroupKeys": [
-        "output-workers-1",
-        "output-workers-2"
+        "output-workers"
       ],
       "chartKeys": [
         "theme-fishery-output-trend-marine"
@@ -622,22 +621,14 @@
       ]
     },
     {
-      "key": "output-workers-1",
-      "title": "海面漁業・養殖業産出額",
+      "key": "output-workers",
+      "title": "産出額と漁業就業者",
       "rankingKeys": [
-        "marine-fishery-aquaculture-output-value"
-      ],
-      "defaultCheckedKeys": [
-        "marine-fishery-aquaculture-output-value"
-      ]
-    },
-    {
-      "key": "output-workers-2",
-      "title": "漁業就業者",
-      "rankingKeys": [
+        "marine-fishery-aquaculture-output-value",
         "fishery-workers"
       ],
       "defaultCheckedKeys": [
+        "marine-fishery-aquaculture-output-value",
         "fishery-workers"
       ]
     }
