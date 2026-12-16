@@ -6,6 +6,7 @@ import { TEMPLATE_MIN_FONT_SIZE } from '../../../remotion/src/features/data-card
 import { renderDistributionMapChart } from '@/lib/template-distribution-map';
 import { renderRankingBarsChart } from '@/lib/template-ranking-bars';
 import { renderTileMapChart } from '@/lib/template-ranking-tile-map';
+import { getMetricConfig } from '../../../../packages/data-configs/src/registry';
 
 // 2026-11-03 の全記事の描き直しで出た型の不具合 (出典欄が空・題の右端が切れる・年度が「年」) を型の側で止める。
 const names = fetchPrefectures().map((prefecture) => prefecture.prefName);
@@ -118,6 +119,10 @@ describe('ブログの図の描き直しの型', () => {
     expect(svg.match(/県庁所在市/g)).toHaveLength(1);
     // 副題が範囲を書かない家計調査の指標も、条件の行が範囲を持つので市で書く
     expect(renderTileMapChart(ranking(article(), { ...kakei, subtitle: '二人以上の世帯' }))).toContain('>上位3市</text>');
+    // 家計調査から計算する指標 (エンゲル係数) は出典の種類が違うので、注記の断り書きで市の値と分かる
+    const engel = getMetricConfig('engel-coefficient');
+    expect(engel?.subtitle).toBeUndefined();
+    expect(renderTileMapChart(ranking(article(), { ...engel }))).toContain('>上位3市</text>');
     // 県の値の指標は県のまま
     const pref = renderTileMapChart(ranking(article(), { key: 'x', source: { displayName: '地方財政状況調査' } }));
     expect(pref).toContain('>上位3県</text>');

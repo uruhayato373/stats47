@@ -39,6 +39,7 @@ test('derived city income is detected from typed configuration with unquoted mul
   const item={rankingKey:'real-disposable-income',title:'実質可処分所得',unit:'円',categoryKey:'economy'};
   assert.equal(isCapitalCityMetric('real-disposable-income',item),true);
   assert.equal(isCapitalCityMetric('disposable-income-after-rent',item),true);
+  assert.equal(isCapitalCityMetric('engel-coefficient',item),true);
   assert.equal(isCapitalCityMetric('annual-income-per-household',item),false);
 });
 test('mobile text has a readable floor and untrusted source strings are escaped',()=>{
