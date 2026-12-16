@@ -271,12 +271,6 @@ jobs:
           gh workflow run purge-cdn.yml --repo "$GITHUB_REPOSITORY" --ref develop -f urls="${URLS[*]}" -f delay_minutes=31 \
             || echo "::warning::2 回目の消去を起動できなかった。31 分後に purge-cdn.yml を urls 指定で手動実行する"
 
-      # 記事 frontmatter だけでなく本文中の SVG / image 参照も含め、cache purge 後の
-      # 公開 R2 を実測する。PUBLISHED が空なら公開変更が無いので実行しない。
-      - name: 🌐 Audit public data contracts after blog publish
-        if: ${{ env.PUBLISHED != '' }}
-        run: npm run audit:public-data-contract
-
       # contents/blog は ephemeral outbox: 公開に成功した slug のドラフトを R2 反映後に削除し、
       # commit-back する。これで contents/blog は常に空 (未公開ドラフトのみ) に保たれ、R2(正典)と
       # ドリフトしない。[skip ci] で自己再発火を防止、pull --rebase で他 push との race を吸収。
@@ -357,6 +351,14 @@ jobs:
           done
           # 3 回とも通らなければ step を落とす。成功で終わると、R2 には公開済みなのに develop の outbox と台帳が古いまま気づけない
           [ "$PUSHED" = true ] || { echo "::error::書き戻しの push が 3 回とも失敗した (R2 への公開は済んでいる。develop の outbox・sitemap・タグのキー・記事台帳・索引は古いまま。上のログで pull と push が落ちた理由を確かめる)"; exit 1; }
+
+      # 記事 frontmatter だけでなく本文中の SVG / image 参照も含め、cache purge 後の
+      # 公開 R2 を実測する。PUBLISHED が空なら公開変更が無いので実行しない。
+      # サイト全体の検査で、記事と関係の無いデータの不備でも落ちる。掃除より前に置くと、公開は済んだのに原稿が
+      # 送り箱に残る (10-28〜11-05 に 236 本たまった)。掃除の後に置き、落ちた run は失敗のまま残す (BLOG-OUTBOX-PASS-PUBLISH-01)
+      - name: 🌐 Audit public data contracts after blog publish
+        if: ${{ env.PUBLISHED != '' }}
+        run: npm run audit:public-data-contract
 
       - name: 📝 Summary
         if: always()
