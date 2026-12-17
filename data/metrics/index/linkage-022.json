@@ -2,6 +2,116 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "physical-disability-rehabilitation-center-cases",
+      "pageId": "ranking:physical-disability-rehabilitation-center-cases",
+      "title": "身体障害者更生相談所取扱実人員",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J3205"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J3205"
+        },
+        "derived": false,
+        "configHash": "8629c3b69ff402f5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:physical-disability-rehabilitation-center-cases",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "physical-disability-rehabilitation-center-cases-per-1000",
+      "pageId": null,
+      "title": "身体障害者更生相談所取扱実人員",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J05206"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J05206"
+        },
+        "derived": false,
+        "configHash": "b017b7398060002e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:physical-disability-rehabilitation-center-cases-per-1000",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "physical-disability-rehabilitation-facility-capacity",
+      "pageId": "ranking:physical-disability-rehabilitation-facility-capacity",
+      "title": "身体障害者更生援護施設定員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2402"
+        },
+        "derived": false,
+        "configHash": "29887390ee3b0f03"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:physical-disability-rehabilitation-facility-capacity",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:disability-support",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:physical-disability-rehabilitation-facility-capacity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "physical-disability-rehabilitation-facility-capacity-per-100k",
       "pageId": null,
       "title": "身体障害者更生援護施設定員数",
@@ -8850,213 +8960,6 @@
         },
         {
           "pageId": "ranking:population-aged-80-plus-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-85-plus",
-      "pageId": null,
-      "title": "85歳以上人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A1420"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065920",
-          "filters": {
-            "cdTab": "2025_01",
-            "cdCat01": "0",
-            "cdCat02": "0",
-            "cdCat03": "R5"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020201",
-          "cdCat01": "A1420"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065920",
-                "cdCat01": "0",
-                "cdCat02": "0",
-                "cdCat03": "R5",
-                "cdTab": "2025_01"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "1224c8787b34d433"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-85-plus",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-85-plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-85-plus-female",
-      "pageId": null,
-      "title": "85歳以上人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A142002"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065920",
-          "filters": {
-            "cdTab": "2025_01",
-            "cdCat01": "0",
-            "cdCat02": "2",
-            "cdCat03": "R5"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020201",
-          "cdCat01": "A142002"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065920",
-                "cdCat01": "0",
-                "cdCat02": "2",
-                "cdCat03": "R5",
-                "cdTab": "2025_01"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "3049328417f43b27"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-85-plus-female",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-85-plus-female",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-85-plus-male",
-      "pageId": null,
-      "title": "85歳以上人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A142001"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065920",
-          "filters": {
-            "cdTab": "2025_01",
-            "cdCat01": "0",
-            "cdCat02": "1",
-            "cdCat03": "R5"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020201",
-          "cdCat01": "A142001"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065920",
-                "cdCat01": "0",
-                "cdCat02": "1",
-                "cdCat03": "R5",
-                "cdTab": "2025_01"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "72bd7926f548e091"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-85-plus-male",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-85-plus-male",
           "kind": "ranking"
         }
       ],

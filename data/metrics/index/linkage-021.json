@@ -2,6 +2,133 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "own-source-revenue-municipal",
+      "pageId": "ranking:own-source-revenue-municipal",
+      "title": "自主財源額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D3202"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020204",
+          "filters": {
+            "cdCat01": "D3202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D3202"
+        },
+        "derived": false,
+        "configHash": "e97a0012168583e1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:own-source-revenue-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-finance",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:own-source-revenue-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "owner-and-for-sale-housing-starts",
+      "pageId": null,
+      "title": "着工新設持家・分譲住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H1810"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000020208",
+          "cdCat01": "H1810"
+        },
+        "derived": false,
+        "configHash": "6d44405796a19694"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:owner-and-for-sale-housing-starts",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:owner-and-for-sale-housing-starts",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "owner-housing-floor-area-starts",
+      "pageId": null,
+      "title": "着工新設持家床面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H2601"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000020208",
+          "cdCat01": "H2601"
+        },
+        "derived": false,
+        "configHash": "15103a0a9b3ab555"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:owner-housing-floor-area-starts",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:owner-housing-floor-area-starts",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "owner-occupied-dwellings",
       "pageId": null,
       "title": "持ち家数",
@@ -8935,116 +9062,6 @@
       "consumers": [
         {
           "pageId": "ranking:physical-disability-rehabilitation-cases-per-1000",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "physical-disability-rehabilitation-center-cases",
-      "pageId": "ranking:physical-disability-rehabilitation-center-cases",
-      "title": "身体障害者更生相談所取扱実人員",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J3205"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J3205"
-        },
-        "derived": false,
-        "configHash": "8629c3b69ff402f5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:physical-disability-rehabilitation-center-cases",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "physical-disability-rehabilitation-center-cases-per-1000",
-      "pageId": null,
-      "title": "身体障害者更生相談所取扱実人員",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010210",
-          "filters": {
-            "cdCat01": "#J05206"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010210",
-          "cdCat01": "#J05206"
-        },
-        "derived": false,
-        "configHash": "b017b7398060002e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:physical-disability-rehabilitation-center-cases-per-1000",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "physical-disability-rehabilitation-facility-capacity",
-      "pageId": "ranking:physical-disability-rehabilitation-facility-capacity",
-      "title": "身体障害者更生援護施設定員数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J2402"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J2402"
-        },
-        "derived": false,
-        "configHash": "29887390ee3b0f03"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:physical-disability-rehabilitation-facility-capacity",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:disability-support",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:physical-disability-rehabilitation-facility-capacity",
           "kind": "ranking"
         }
       ],

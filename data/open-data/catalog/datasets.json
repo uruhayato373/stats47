@@ -6895,6 +6895,58 @@
       }
     },
     {
+      "id": "cfa-after-school-club-status",
+      "sourceId": "cfa-after-school-clubs",
+      "name": "放課後児童クラブの登録児童数・待機児童数（都道府県別）",
+      "description": "都道府県・指定都市・中核市ごとの登録児童数と利用できなかった児童数 (待機児童数)。5月1日現在で、前年の値も載る。",
+      "landingPageUrl": "https://www.cfa.go.jp/policies/kosodateshien/houkago-jidou",
+      "downloadUrl": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/69799c33-85cb-44f6-8c70-08ed3a292ab5/c253a682/20251222_policies_kosodateshien_houkago-jidou_80.pdf",
+      "accessMethods": [
+        "file-download"
+      ],
+      "formats": [
+        "other"
+      ],
+      "geographicLevels": [
+        "prefecture"
+      ],
+      "hasGeometry": false,
+      "coverage": "all-japan",
+      "timeCoverage": "2022〜2025年 (各年5月1日現在)",
+      "updateFrequency": "annual",
+      "latestPublishedAt": "2025-12-23",
+      "license": {
+        "name": "公共データ利用規約 (PDL 1.0)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.cfa.go.jp/copyright-policy"
+      },
+      "stats47Uses": [
+        "ranking"
+      ],
+      "suggestedCategories": [
+        "socialsecurity"
+      ],
+      "existingMetricKeys": [
+        "after-school-club-waiting-children",
+        "after-school-club-registered-children",
+        "after-school-club-waiting-children-per-100-registered"
+      ],
+      "existingGisDataIds": [],
+      "candidateMetricConcepts": [],
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-17",
+        "verifiedFromUrls": [
+          "https://www.cfa.go.jp/policies/kosodateshien/houkago-jidou",
+          "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/69799c33-85cb-44f6-8c70-08ed3a292ab5/c253a682/20251222_policies_kosodateshien_houkago-jidou_80.pdf",
+          "https://www.cfa.go.jp/copyright-policy"
+        ],
+        "notes": "表の県の行は指定都市・中核市を含まないため、市の値を県へ足した。足した値は、同じ報告書の待機児童マップ (都道府県別・市を含む) と47県すべてで一致する。"
+      }
+    },
+    {
       "id": "maff-crop-statistics-rice-prefecture",
       "sourceId": "maff-crop-statistics",
       "name": "作物統計 収穫量累年統計 水稲 (全国・都道府県別)",

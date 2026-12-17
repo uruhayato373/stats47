@@ -2,6 +2,110 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "miscellaneous-school-count-per-100k",
+      "pageId": null,
+      "title": "各種学校数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010205",
+          "filters": {
+            "cdCat01": "#E08102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010205",
+          "cdCat01": "#E08102"
+        },
+        "derived": false,
+        "configHash": "23ceabc6c1726875"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:miscellaneous-school-count-per-100k",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "miscellaneous-school-students",
+      "pageId": "ranking:miscellaneous-school-students",
+      "title": "各種学校生徒数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E7202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E7202"
+        },
+        "derived": false,
+        "configHash": "16257ca8778f838b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "miscellaneous-school-students-per-1000",
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "blog:miscellaneous-school-students-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:miscellaneous-school-students",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "miscellaneous-school-students-per-1000",
+      "pageId": null,
+      "title": "各種学校生徒数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010205",
+          "filters": {
+            "cdCat01": "#E08202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010205",
+          "cdCat01": "#E08202"
+        },
+        "derived": false,
+        "configHash": "88bcb439cb10029e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:miscellaneous-school-students-per-1000",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "miso-consumption-expenditure",
       "pageId": "ranking:miso-consumption-expenditure",
       "title": "みそ消費支出額",
@@ -11083,102 +11187,6 @@
       "consumers": [
         {
           "pageId": "ranking:neonatal-deaths",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "neonatal-mortality-rate-per-1000-births",
-      "pageId": "ranking:neonatal-mortality-rate-per-1000-births",
-      "title": "新生児死亡率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I07102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I07102"
-        },
-        "derived": false,
-        "configHash": "03f855b35fd82d80"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:neonatal-mortality-rate-per-1000-births",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "net-decrease-rate-land-house-loans-worker-households",
-      "pageId": "ranking:net-decrease-rate-land-house-loans-worker-households",
-      "title": "土地家屋借金純減率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L02736"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L02736"
-        },
-        "derived": false,
-        "configHash": "ebd4946871a8afdb"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:net-decrease-rate-land-house-loans-worker-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "net-increase-rate-deposits-worker-households",
-      "pageId": "ranking:net-increase-rate-deposits-worker-households",
-      "title": "預貯金純増率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L02735"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L02735"
-        },
-        "derived": false,
-        "configHash": "2fdcbb4b388efb78"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:net-increase-rate-deposits-worker-households",
           "kind": "ranking"
         }
       ],

@@ -2,6 +2,145 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "households-with-elderly-members",
+      "pageId": "ranking:households-with-elderly-members",
+      "title": "65歳以上の世帯員のいる世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A8111"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A8111"
+        },
+        "derived": false,
+        "configHash": "2935eb8e8a4c88d9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:households-with-elderly-members",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "households-with-non-relatives",
+      "pageId": null,
+      "title": "非親族を含む世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A810104"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065903",
+          "filters": {
+            "cdTab": "2025_16",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000020201",
+          "cdCat01": "A810104"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065903",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_16"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d2b37825d92d8d54"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:households-with-non-relatives",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:households-with-non-relatives",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "housekeeping-service-consumption-expenditure",
+      "pageId": "ranking:housekeeping-service-consumption-expenditure",
+      "title": "家事代行料消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "040600010",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "040600010",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "522577556f493166"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:housekeeping-service-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "housework-avg-time-female",
       "pageId": "ranking:housework-avg-time-female",
       "title": "家事の平均時間",
@@ -11886,171 +12025,6 @@
       "themes": [
         "household-food-spending"
       ]
-    },
-    {
-      "metricKey": "japanese-movers-in",
-      "pageId": "ranking:japanese-movers-in",
-      "title": "転入者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A5101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A5101"
-        },
-        "derived": false,
-        "configHash": "194f369e7d4bb6e1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:japanese-movers-in-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "municipality-ranking:japanese-movers-in",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "product:data-p-01",
-          "kind": "product-analysis"
-        },
-        {
-          "pageId": "ranking:japanese-movers-in",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "japanese-movers-out",
-      "pageId": "ranking:japanese-movers-out",
-      "title": "転出者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A5102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A5102"
-        },
-        "derived": false,
-        "configHash": "1fb40b2d76f33ada"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:japanese-movers-out-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "municipality-ranking:japanese-movers-out",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "product:data-p-01",
-          "kind": "product-analysis"
-        },
-        {
-          "pageId": "ranking:japanese-movers-out",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "japanese-population",
-      "pageId": "ranking:japanese-population",
-      "title": "日本人人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1102"
-        },
-        "derived": false,
-        "configHash": "a59d6a4923d441be"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:cc-estat-01-setup",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:estat-7-techniques-from-unusable-to-usable",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:japanese-population-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:library-museum-cultural-capital",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:vacant-houses-population-decline",
-          "kind": "blog"
-        },
-        {
-          "pageId": "municipality-ranking:japanese-population",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:japanese-population",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

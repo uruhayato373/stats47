@@ -186,6 +186,30 @@
       "published": true
     },
     {
+      "id": "ranking:after-school-club-registered-children",
+      "kind": "ranking",
+      "key": "after-school-club-registered-children",
+      "title": "放課後児童クラブの登録児童数",
+      "href": "/ranking/after-school-club-registered-children",
+      "published": false
+    },
+    {
+      "id": "ranking:after-school-club-waiting-children",
+      "kind": "ranking",
+      "key": "after-school-club-waiting-children",
+      "title": "放課後児童クラブの待機児童数",
+      "href": "/ranking/after-school-club-waiting-children",
+      "published": false
+    },
+    {
+      "id": "ranking:after-school-club-waiting-children-per-100-registered",
+      "kind": "ranking",
+      "key": "after-school-club-waiting-children-per-100-registered",
+      "title": "放課後児童クラブの待機児童数",
+      "href": "/ranking/after-school-club-waiting-children-per-100-registered",
+      "published": false
+    },
+    {
       "id": "ranking:age-adjusted-death-rate-female-h27-per-1000",
       "kind": "ranking",
       "key": "age-adjusted-death-rate-female-h27-per-1000",

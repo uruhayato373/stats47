@@ -28,6 +28,7 @@ on:
           - national-assessment
           - culture-tourism
           - flood-zone-population
+          - after-school-clubs
       dry_run:
         description: 'false のときだけ R2 へ上げる (それ以外は取得・検査・差分の表示のみ)'
         required: false
@@ -78,6 +79,7 @@ jobs:
             flood-statistics) script=packages/ops/src/data/ingest-flood-statistics.mjs; report=.local/verification/themes/flood-statistics-source.json ;;
             national-assessment) script=packages/ops/src/open-data/ingest-national-assessment.mjs; report=.local/verification/themes/national-assessment-source.json ;;
             culture-tourism) script=packages/ops/src/open-data/ingest-culture-tourism.mjs; report=.local/verification/themes/culture-tourism-source.json ;;
+            after-school-clubs) script=packages/ops/src/open-data/ingest-after-school-clubs.mjs; report=.local/verification/themes/after-school-clubs-source.json ;;
             flood-zone-population) script=packages/ops/src/data/ingest-flood-zone-population.mjs; report=.local/verification/themes/flood-zone-population-source.json ;;
             ndb-questionnaire)
               script=.claude/scripts/themes/ingest-ndb-questionnaire.mjs
@@ -94,7 +96,7 @@ jobs:
           } >> "$GITHUB_ENV"
 
       - name: 🧾 PDF の読み取り (pdftotext) を入れる
-        if: inputs.ingest == 'national-assessment'
+        if: inputs.ingest == 'national-assessment' || inputs.ingest == 'after-school-clubs'
         run: sudo apt-get update && sudo apt-get install -y poppler-utils
 
       - name: 🧾 PDF の読み取り (pdftotext・pdfinfo) を入れる (文化・観光)

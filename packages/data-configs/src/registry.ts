@@ -28,6 +28,9 @@ import { adultSandalsConsumptionExpenditure } from "../../../data/metrics/adult-
 import { adultSandalsConsumptionQuantity } from "../../../data/metrics/adult-sandals-consumption-quantity";
 import { adultSneakersConsumptionExpenditure } from "../../../data/metrics/adult-sneakers-consumption-expenditure";
 import { adultSneakersConsumptionQuantity } from "../../../data/metrics/adult-sneakers-consumption-quantity";
+import { afterSchoolClubRegisteredChildren } from "../../../data/metrics/after-school-club-registered-children";
+import { afterSchoolClubWaitingChildrenPer100Registered } from "../../../data/metrics/after-school-club-waiting-children-per-100-registered";
+import { afterSchoolClubWaitingChildren } from "../../../data/metrics/after-school-club-waiting-children";
 import { ageAdjustedDeathRateFemaleH27Per1000 } from "../../../data/metrics/age-adjusted-death-rate-female-h27-per-1000";
 import { ageAdjustedDeathRateFemaleS60Per1000 } from "../../../data/metrics/age-adjusted-death-rate-female-s60-per-1000";
 import { ageAdjustedDeathRateMaleH27Per1000 } from "../../../data/metrics/age-adjusted-death-rate-male-h27-per-1000";
@@ -3402,6 +3405,9 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "adult-sandals-consumption-quantity": adultSandalsConsumptionQuantity,
   "adult-sneakers-consumption-expenditure": adultSneakersConsumptionExpenditure,
   "adult-sneakers-consumption-quantity": adultSneakersConsumptionQuantity,
+  "after-school-club-registered-children": afterSchoolClubRegisteredChildren,
+  "after-school-club-waiting-children-per-100-registered": afterSchoolClubWaitingChildrenPer100Registered,
+  "after-school-club-waiting-children": afterSchoolClubWaitingChildren,
   "age-adjusted-death-rate-female-h27-per-1000": ageAdjustedDeathRateFemaleH27Per1000,
   "age-adjusted-death-rate-female-s60-per-1000": ageAdjustedDeathRateFemaleS60Per1000,
   "age-adjusted-death-rate-male-h27-per-1000": ageAdjustedDeathRateMaleH27Per1000,

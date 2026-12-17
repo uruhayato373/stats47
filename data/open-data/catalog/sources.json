@@ -775,6 +775,19 @@
       "notes": "年度ごとの PDF (2016〜2024 年度) を公開。令和4〜6年度の表の形が同じで、47都道府県の行を機械で取り出せる (parse-dv-consultations.mjs)。利用は内閣府ホームページ利用規約に準拠すると明記され、公共データ利用規約 (第1.0版) が適用される。"
     },
     {
+      "id": "cfa-after-school-clubs",
+      "name": "放課後児童健全育成事業（放課後児童クラブ）の実施状況",
+      "publisher": "こども家庭庁",
+      "kind": "government-portal",
+      "homepageUrl": "https://www.cfa.go.jp/policies/kosodateshien/houkago-jidou",
+      "catalogUrl": "https://www.cfa.go.jp/policies/kosodateshien/houkago-jidou",
+      "termsUrl": "https://www.cfa.go.jp/copyright-policy",
+      "isOfficial": true,
+      "status": "verified",
+      "lastVerifiedAt": "2026-12-17",
+      "notes": "毎年12月に5月1日現在の確定値を PDF で公表 (7月に速報値)。令和5〜7年の表の形が同じで機械で取り出せる (parse-after-school-clubs.mjs)。サイトのコンテンツには公共データ利用規約 (第1.0版) が適用される。"
+    },
+    {
       "id": "maff-crop-statistics",
       "name": "作物統計調査 (作況調査)",
       "publisher": "農林水産省 (大臣官房統計部)",
