@@ -488,8 +488,8 @@ vertical 写像・`weeklyApplyMax`・`minScore` の SSOT は `config/a8-curated.
 ### 実行形態 (ローカル限定・Mac / Windows 両対応)
 
 - Playwright プロファイル (`.local/playwright-a8-profile`) がローカルにあるため **GitHub Actions では動かない**。
-  週次の巡回は、土曜の週次レビューの最初に手で回す週次の取得 (`npm run weekly:collect` = `scripts/scheduled/weekly-saturday.sh`) の 3 段目が `scout-asp-weekly.sh` を呼ぶ
-  (2026-11-08 に launchd の土曜 07:00 の自動起動をやめた。Windows では手動または skill 経由で実行する)。
+  週次の巡回は、土曜の週次レビューの最初に手で回す週次の取得 (`npm run weekly:collect` = `scripts/scheduled/weekly-saturday.sh`) から 2026-12-13 に外した。広告を再開するときに `scout-asp-weekly.sh` を段へ戻す
+  (それまでは手動または skill 経由で実行する)。
 - **プロファイルのパス解決は Mac / Windows 両対応** (2026-07-28)。`process.platform` で分岐せず
   「Mac 本体チェックアウトが実在すればそこ、無ければ**このファイルから解決したリポジトリ root**」の
   フォールバック 1 本で決める (`a8-browser.ts` / `login.mjs` / `asp-browser-base.mjs` で同一規約)。
@@ -500,7 +500,7 @@ vertical 写像・`weeklyApplyMax`・`minScore` の SSOT は `config/a8-curated.
   apply は detail の `<select name="webSiteId">`、harvest は `<select name="websiteId">` (小文字 w・別名) を
   stats47 側に選んでから進み、**選べなければ中止する** (`pickTargetSiteOption`)。ラベル表記ゆれは
   候補配列 + 部分一致で吸収する。
-- **初回のみ人間**: `login.mjs` で A8 手動ログイン (credential は env に置かない) → `scout --dry-run` で A8 の
+- **初回と切れたときは人間**: `npm run auth:recover -- a8` で A8 にログイン (credential は env に置かない) → `scout --dry-run` で A8 の
   DOM をダンプしてセレクタ実機調整。これが済むまで cron を load しない。
 - A8 の自動操作は会員規約上のリスクがあるため件数を保守的に開始する (`weeklyApplyMax` 初期 10)。
 

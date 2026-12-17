@@ -233,15 +233,17 @@ quarantine されたエントリを戻すには、原因を潰したうえで 1 
 (`failCount` が 0 に戻り次の run から queue に復帰する)。理由は ledger の
 `quarantine.lastReason` に残っている。
 
-### Slack 通知 (送信はオーナーが webhook を登録してから)
+### Slack 通知 (送信はオーナーが webhook を登録し、自動送信を承認してから)
 
-`notify-slack.mjs` が判断の依頼・週次の報告・優先段 🔴 の不具合を一方向に知らせる。Slack は正本にしない。送るのは題名・ID・期日・件数だけで、
+`notify-slack.mjs` が判断の依頼・週次の報告・優先段 🔴 の不具合・ログイン切れ (同じ週に 1 回) を一方向に知らせる。Slack は正本にしない。送るのは題名・ID・期日・件数だけで、
 金額・連絡先・鍵・直っていない弱点を含む題名は ID だけにする。組み立ては `packages/ops/src/management/backlog-notify.mjs`。
 
 1. Slack に `#stats47-判断待ち`・`#stats47-週次報告`・`#stats47-障害` を作り、それぞれに Incoming Webhook を作る (オーナー)。
-2. 定期処理を動かす Mac の環境変数 `SLACK_WEBHOOK_DECISIONS`・`SLACK_WEBHOOK_WEEKLY`・`SLACK_WEBHOOK_INCIDENTS` に URL を入れる。git・チャット・カードに書かない。
+2. 定期処理を動かす Mac のキーチェーンに、`security add-generic-password -U -s stats47-measurement-slack-incidents -a webhook -w` (`decisions`・`weekly` も同じ形) で URL を登録する。
+   環境変数 `SLACK_WEBHOOK_DECISIONS`・`SLACK_WEBHOOK_WEEKLY`・`SLACK_WEBHOOK_INCIDENTS` があればそちらを使う。git・チャット・カードに書かない。
 3. `node .claude/scripts/backlog-loop/notify-slack.mjs` で案を見てから `--send` で 1 回送る。
-4. 続けて使うなら `scripts/scheduled/weekly-saturday.sh` の最後の段に `--send` を足す (週次レビューの前に届く)。
+4. 続けて使うなら、毎日の定例 (`packages/ops/src/daily-task/daily-task.mjs`) に `--send` の段を足す。毎日の定例は外へ書き込まない約束 (2026-11-30 オーナー承認) なので、足す前にオーナーの承認を取る。
+   Mac の通知・Issue・管理画面との分担は `docs/01_技術設計/07_Playwright認証プロファイル.md`「通知の役割」。
 
 未設定の種類は飛ばして正常に終わる。判断と障害は最大10件ずつに分け、届いた明細だけを1通ごとに `.local/slack-notify/sent.json` へ記録する。失敗した分は次の回に送る。同じIDでも起票日が変わったら再通知する。
 

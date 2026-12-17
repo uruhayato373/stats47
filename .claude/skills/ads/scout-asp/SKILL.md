@@ -18,7 +18,7 @@ A8.net の高単価案件を **scout → 申請 → コード取得 → SSOT 登
 
 1. **A8 手動ログイン** (credential は env に置かない・永続プロファイル方式):
    ```bash
-   node .claude/skills/ads/scout-asp/scripts/login.mjs   # 本体 ~/stats47 で実行 (worktree 不可)
+   npm run auth:recover -- a8   # 本体 ~/stats47 で実行 (worktree 不可)
    ```
 2. **セレクタ実機チューニング** (A8 の DOM は本コードの推測値。初回だけ確定が要る):
    ```bash

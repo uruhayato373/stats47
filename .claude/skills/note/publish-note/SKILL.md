@@ -75,7 +75,7 @@ node .claude/scripts/note/verify-cover-refresh.mjs --keys <key>
 **画像の保存だけで公開カバーに即時反映される**（2026-09-12 UI実測）。「更新する」を押す必要はない。
 実際のUIで観測した画像専用POSTを note の専用プロファイルで実行し、本文・タイトル・価格・有料境界・タグ・公開日時のhashを照合する。
 カバー専用CLIはどのOSでも`note-session.mjs`の`launchContext`で`.local/playwright-note-profile`を開き、保存済みセッションを取り込んで`current_user.urlname === stats47`を照合する（browser-use とオーナーの Chrome は使わない）。
-未ログインなら何も送らずに止まり、入り直しのコマンド`node packages/ops/src/measurement/refresh-session.mjs note`を出す。`human_required`と出たとき・ログイン自体が切れているときだけ`--wait-human`を付け、開いたブラウザでオーナーがログインする。
+未ログインなら何も送らずに止まり、入り直しのコマンド`node packages/ops/src/measurement/refresh-session.mjs note`を出す。`human_required`と出たとき・ログイン自体が切れているときは`npm run auth:recover -- note`を使い、開いたブラウザでオーナーがログインする。
 `MEASUREMENT_BROWSER_SOURCE=note`指定時は計測基盤のサービス別一時セッションを使い、同じアカウント照合を通す。
 終了時は自分が開いたPlaywright contextだけを閉じる。画像の正本と採用は引き続きprivate R2と共通台帳に置く。
 通常の本文編集・再公開は行わない。`launch-note-cdp.mjs`を起動している間は専用プロファイルを二重に開けないので、先にそちらを Ctrl+C で閉じる。
@@ -224,7 +224,7 @@ browser-use --cdp-url "$NOTE_BU_CDP" state 2>&1 > /tmp/note-acct.txt
 - 一致 → Phase 2 以降に進む
 - **不一致 or 未ログイン → 即座に中断**。1 記事も投稿しない。ユーザーに
   「note の専用プロファイルが note.com/stats47 にログインしていません。投稿を中止しました」と報告し、入り直しのコマンド
-  `node packages/ops/src/measurement/refresh-session.mjs note`（`human_required` と出たとき・ログイン自体が切れているときだけ `--wait-human`）を添えて終了。パスワードを入れて続行しない
+  `node packages/ops/src/measurement/refresh-session.mjs note`（`human_required` と出たとき・ログイン自体が切れているときは `npm run auth:recover -- note`）を添えて終了。パスワードを入れて続行しない
 - これはモデルの裁量判断ではなく**決定的な文字列照合**。曖昧なら必ず中断側に倒す
 
 > アカウント設定ページの DOM 構造が変わっていてハンドルが読めない場合も、

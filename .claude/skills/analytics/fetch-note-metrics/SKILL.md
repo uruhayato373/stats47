@@ -83,12 +83,12 @@ CLIは自分が開いたPlaywright contextだけを閉じ、専用プロファ�
 ## ログイン切れ
 
 `collection_failed`の理由が`未ログイン`・`login_required`・アカウント確認タイムアウトなら、`node packages/ops/src/measurement/refresh-session.mjs note`で入り直してから再実行する。
-`human_required`と出たとき・ログイン自体が切れているときだけ`--wait-human`を付け、開いたブラウザでオーナーがログインする。
+`human_required`と出たとき・ログイン自体が切れているときは、オーナーが`npm run auth:recover -- note`を実行し、開いたブラウザでログインする。
 `別アカウント`と出たら再実行せず、専用プロファイルのログインをオーナーが確認する。
 
 週次 (土曜) の無人収集は Mac の`measurement-collect-local.sh`から同じCLIを呼ぶ (2026-10-20 に CI から移した)。専用note profileの
 storageStateを一時Playwright contextへ読み込み、account/期間/全件ゲートをそのまま適用する。
 生データ・不完全な試行は暗号化private R2、gitには固定コードの成否だけを保存する。セッションはMacの専用profileだけが持つ。
-認証更新は`node packages/ops/src/measurement/refresh-session.mjs note` (人の操作が要るときだけ`--wait-human`)。詳細は
+認証更新は`node packages/ops/src/measurement/refresh-session.mjs note` (人の操作が要るときは`npm run auth:recover -- note`)。詳細は
 [`Playwright認証プロファイル`](../../../../../docs/01_技術設計/07_Playwright認証プロファイル.md#macでの認証付き計測)。
 実験の開始は自動登録しない。

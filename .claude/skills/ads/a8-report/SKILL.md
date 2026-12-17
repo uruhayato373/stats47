@@ -48,7 +48,7 @@ node packages/ops/src/ads/fetch-a8-ui-csv.mjs --dry-run
 node packages/ops/src/ads/fetch-a8-ui-csv.mjs --reports all
 ```
 
-- 未ログインならブラウザが開くので人間がログインする (`/scout-asp` の `login.mjs` でも可)。
+- 未ログインならオーナーが `npm run auth:recover -- a8` で入り直す。
 - 出力: `.local/a8-ui/<runId>/` に raw CSV + `manifest.json` (sha256 / 行数 / 期間)。
 - **口座 assert に失敗したら 1 バイトも取り込まず停止する。** 回避しない。
 - `--probe-isolation` / `--probe-period` は実機観察用 (ダウンロードしない)。

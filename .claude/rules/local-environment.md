@@ -360,8 +360,7 @@ git checkout -- AGENTS.md .claude/design-system/SSOT.md
   (dotfiles PR #1 で実ホームへ修正)。② `link.mjs` は `base.toml` の `model` / `model_reasoning_effort` を毎回 `~/.codex/config.toml` へ上書きするので、
   Mac で Codex デスクトップが選んだモデル (`gpt-6.1-sol` / xhigh) が `gpt-6-astra` / medium に戻る。どちらに揃えるかは未決 (`MAC-FIRST-RUN-01`)。
   また dotfiles は stats47 の `pre-bash-safety` フックが `main` への直 push を止めるので、ブランチ + PR で更新する。
-  launchd には `com.stats47.*` の個別ジョブ 6 本 (scout-asp-weekly / x-verify-posted / measurement-session-refresh /
-  threads-topup / fetch-note-metrics / sns-image-review) があるが、`local-resources.sh install` の掃除ジョブは未登録。
+  launchd の個別ジョブは 2026-12-03 に外し、毎朝と土曜の定例は Claude のスケジュール済みタスクへ集約した (`docs/01_技術設計/06_自動化インベントリ.md`「定期実行の方針」)。
   Mac の `claude mcp list` は cloudflare-docs / chrome-devtools / seo-observability / codex (+ claude.ai コネクタ)。
   dotfiles 適用後は user スコープに filesystem が加わった。Windows 側との名前集合の突合は未実施 (`MAC-FIRST-RUN-01`)。
 

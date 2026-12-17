@@ -1,6 +1,6 @@
 ---
 name: project-page-quality-ui-review
-description: 週次ページ品質監査は全URL静的+代表URL7幅スクショ+Claude確認。生データはR2 state/page-quality/ (git禁止)。SNS予約画像はMac launchdで週次確認
+description: 週次ページ品質監査は全URL静的+代表URL7幅スクショ+Claude確認。生データはR2 state/page-quality/ (git禁止)。SNS予約画像はMacの毎日のタスクの週次の枠で確認
 metadata:
   node_type: memory
   type: project

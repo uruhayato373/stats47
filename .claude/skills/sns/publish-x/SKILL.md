@@ -35,9 +35,9 @@ npx tsx .claude/skills/sns/publish-x/delete-x-scheduled.ts --match "<本文の�
 
 ## ログインの維持
 
-専用プロファイル `.local/playwright-x-profile` のログインは、launchd (毎日 17:30 + ログイン時) の `refresh-session.mjs x` が確認し、
+専用プロファイル `.local/playwright-x-profile` のログインは、土曜の週次の取得の最初と投稿の前に `refresh-session.mjs x` が確認し、
 切れていればキーチェーン `stats47-measurement-x` の ID/PW で 1 回だけ再ログインする。追加確認 (電話番号・ユーザー名・2FA) が出たら突破せず止め、
-`.local/authenticated-measurement/x.autologin-failed` を残す。人が確認してこのファイルを消すまで再試行しない。
+`.local/authenticated-measurement/x.autologin-failed` を残す。オーナーが `npm run auth:recover -- x` で入り直すまで再試行しない。
 
 ## ⚠️ 重要: 初回 / セレクタ更新後は `--dry-run` で事前検証
 
