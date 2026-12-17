@@ -424,7 +424,7 @@ export function lintSvgSize(filename, content) {
   if (!allowed.includes(w)) {
     const msg =
       `非正規サイズ: ${ct} の viewBox 幅 ${w} は正規 [${allowed.join('/')}] でない (${path_base(filename)})。` +
-      ` svg-builder で再生成して統一する (ranking は rerender-ranking-columns.mts、tile/scatter/line は対応 restorer)`;
+      ` generate-article-charts.ts --slug <slug> で型から描き直す`;
     (SIZE_ENFORCED.has(ct) ? errors : warnings).push(msg);
   }
   return { errors, warnings };

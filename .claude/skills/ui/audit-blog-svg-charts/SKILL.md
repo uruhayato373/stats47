@@ -160,7 +160,7 @@ find .local/r2/app/blog -name "*.json" -path "*/data/*" | \
 > **★アスペクト比統一 gate（2026-06-21）**: `lintSvgSize(filename, content)` が filename→chartType→正規 viewBox 幅
 > （bar 960/680・scatter 720・tile-grid 720・line/stacked 680・summary 960）を blocker で検査。`audit-chart-quality.mjs`
 > と `quality-gate.mjs`（pre-commit + publish-blog.yml）に配線済。正典 `blog-svg-chart-standards.md` §6。是正は
-> `rerender-ranking-columns.mts`（960×404）/ `rerender-scatter-canonical.mts`（720×720・単色）。
+> `generate-article-charts.ts --slug <slug>` (型から描き直す)。
 > **R2 反映は S3 API（diff-push-r2）で。`push-r2-wrangler` は flaky（Upload 完了表示でも未永続化）→ S3 GET で検証。**
 | `.claude/scripts/blog/build-svg-gallery.mjs` | 全 SVG の目視レビュー用 HTML ギャラリー生成（下記） |
 

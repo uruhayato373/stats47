@@ -41,8 +41,7 @@ StatsSchema[]
     ├─ joinStats(xData, yData)                    → generateScatterSvg()
     │
     │  StatsSchema[] を直接受け取る
-    ├─ generateLineSvg()
-    └─ generateStackedBarSvg()
+    └─ generateLineSvg()
 ```
 
 ---
@@ -170,30 +169,6 @@ const svg = generateLineSvg(data, {
 
 `xKey` / `seriesKey` には `"areaCode"` `"yearCode"` `"categoryCode"` のいずれかを指定する。
 
-### `generateStackedBarSvg(data, options)` — 積み上げ棒グラフ
-
-```ts
-import { generateStackedBarSvg } from "@stats47/svg-builder";
-
-// 垂直積み上げ（負値対応）
-const svg = generateStackedBarSvg(data, {
-  title: "実質GDP成長率の寄与度分解",
-  xKey: "yearCode",
-  seriesKey: "categoryCode",
-  unit: "%",
-});
-
-// 水平 100% 積み上げ
-const svg = generateStackedBarSvg(data, {
-  title: "年齢階級別 仕事の価値観",
-  xKey: "areaCode",
-  seriesKey: "categoryCode",
-  unit: "%",
-  horizontal: true,
-  normalized: true,
-});
-```
-
 ---
 
 ## JSON データ形式
@@ -234,7 +209,6 @@ src/
     choropleth.ts     # generateChoroplethSvg
     scatter.ts        # generateScatterSvg
     line.ts           # generateLineSvg（StatsSchema[] を直接受け取る）
-    stacked-bar.ts    # generateStackedBarSvg（StatsSchema[] を直接受け取る）
   tables/
     ranking-table.ts  # generateRankingTableSvg
 ```

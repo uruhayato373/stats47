@@ -18,7 +18,6 @@ import { generateChoroplethSvg } from "../choropleth";
 import { generateFindingsCardSvg } from "../findings-card";
 import { generateLineSvg } from "../line";
 import { generateScatterSvg } from "../scatter";
-import { generateStackedBarSvg } from "../stacked-bar";
 import { generateRankingTableSvg } from "../../tables/ranking-table";
 import type { StatsSchema } from "../../shared/stats-schema";
 
@@ -155,30 +154,6 @@ describe("generateScatterSvg: 47 点・長い軸ラベル・大きな目盛り",
   });
 });
 
-describe("generateStackedBarSvg: 長い凡例・多数の区分", () => {
-  it("垂直 (12 か月 × 6 系列の長い凡例)", () => {
-    const data = rows(MONTHS, LONG_SERIES, (xi, si) => 1_000 + xi * 50 + si * 120);
-    expectClean(generateStackedBarSvg(data, { title: "酒類別の月別支出額の構成", unit: "円", xKey: "yearCode", seriesKey: "areaCode" }));
-  });
-  it("垂直 (47 都道府県)", () => {
-    const data = rows(PREFS, ["男性", "女性"], (xi, si) => 1_000_000 + xi * 1_000 + si * 3_000, "人");
-    const svg = generateStackedBarSvg(data, { title: "都道府県別の男女別人口", unit: "人", xKey: "yearCode", seriesKey: "areaCode" });
-    expectClean(svg);
-    const segments = [...svg.matchAll(/<rect [^>]*width="([\d.]+)"[^>]*fill-opacity="0.85"\/>/g)];
-    expect(segments).toHaveLength(94);
-    for (const segment of segments) expect(Number(segment[1])).toBeGreaterThan(0);
-    expect(svg).toContain('>北海道</text>');
-    expect(svg).toContain('>沖縄県</text>');
-  });
-  it("水平 100% (47 都道府県 × 6 系列の長い凡例)", () => {
-    const data = rows(PREFS, LONG_SERIES, (xi, si) => 10 + ((xi + si) % 7), "%");
-    const svg = generateStackedBarSvg(data, { title: "都道府県別の酒類支出構成", unit: "%", xKey: "yearCode", seriesKey: "areaCode", horizontal: true, normalized: true });
-    expectClean(svg);
-    for (const name of [...PREFS, ...LONG_SERIES]) expect(svg).toContain(`>${name}</text>`);
-    expect(svg.match(/<rect [^>]*height="32"/g)).toHaveLength(282);
-  });
-});
-
 describe("generateChoroplethSvg / findings / ranking table", () => {
   it("タイルマップ (長いタイトル・大きな値・長い単位)", () => {
     const items = PREFS.map((name, i) => ({ code: String(i + 1).padStart(2, "0"), name, value: 1_400_000 + i * 123_457 }));
@@ -240,11 +215,5 @@ describe("4媒体の外枠に埋め込む共通SVG", () => {
     expect(svg).not.toContain('class="svg-title">エンゲル係数</text>');
     expect(svg).toContain('>26.3</text>');
     expect(svg).toContain('>28.7</text>');
-  });
-  it("狭い積み上げ棒でも長い凡例の全区分を保つ", () => {
-    const data = rows(["2008年度", "2013年度", "2018年度"], LONG_SERIES, (_, si) => 100 + si * 20);
-    const svg = generateStackedBarSvg(data, { title: "酒類構成", xKey: "yearCode", seriesKey: "areaCode", horizontal: true, normalized: true, width: 340, showHeading: false });
-    expectClean(svg);
-    for (const label of LONG_SERIES) expect(svg).toContain(`>${label}</text>`);
   });
 });
