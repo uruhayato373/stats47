@@ -247,17 +247,6 @@ updated: 2026-12-15
 - **追記 (2026-12-02)**: この Mac で日次タスクを登録した (`daily-task.sh install`。初回は全段 ok、Threads の補充は `paused` で止めている)。`.claude/scripts/model-usage/collect-local-usage.mjs` がこの Mac の会話記録 1 件だけで `.claude/state/metrics/model-usage/local-mac.json` を書き直し、MacBook で積んだ 58 件・W29〜W49 の集計が消える差分になった (コミットせず戻した)。同じ `local-mac.json` を 2 台の Mac が書く限り毎回起きるので、MacBook を止めたあとも、この Mac の書き込みが過去の週を消さないこと (既存の週を残して足す) を確かめてから差分をコミットする。
 - **観測 (2026-12-05)**: 土曜 07:34 に MacBook 側の旧予定タスク (`stats47-weekly-review`) とこの Mac の `stats47-weekly-review-2` の取得が 1 分違いで並走した (develop の 0ab8b43a4 が MacBook の実行)。Mac mini 側の収益明細の commit は rebase 衝突で push できず、取得用 clone のブランチ `unpushed/2026-12-05-measurement` に残る (取り直しの ea8221c67 で記録は入った)。(3) の MacBook の予定タスクの停止は済み (2026-12-05 オーナー報告。MacBook 側の報告の表は無く、止めた件数と未 push の有無は未確認)。確かめ方: 12-12 (土) の朝の週次の取得が Mac mini の `stats47-weekly-review-2` の 1 回だけで、`~/Library/Logs/stats47/weekly-saturday.log` に rebase の衝突が無く、origin/develop に MacBook の実行のコミットが無いこと。並走していたら MacBook を再点検する。
 
-### [NOTE-CIRCULATION-AUDIT-FIX-01] note の回遊監査のエラー 20 件を直して Issue #1149 を閉じる
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [検証:node .claude/scripts/note/audit-note-circulation.mjs] [起票:2026-11-30] [領域:チャネル]
-
-- **担当工程** [S] `note-manager` 回遊監査の先頭エラー1件を記事IDと照合し是正前後を比較。
-- **起点 (2026-11-30・オーナー指示「直すべきことは直す」)**: 統合 301 を不具合と数える監査の誤りは直した (errors 23→20、警告 148→130。note は引数付き URL でカードを作れないので転送リンクは書き換えない)。
-- **残り**: ① `recovered-nf5b4ced7a736` の本文のリンクとカードを `…-15plus` から `…-10plus` へ (本文の数値 25.6%・14.0% は 10plus の 2021 年値と一致することを確認) ② `b-hottest-prefecture` のハッシュタグが 62 個 (95 以上にする。`update-published-hashtags.mjs`) ③ `a-annual-paid-leave-11-days-or-more-ratio`・`a-manufacturing-industry-annual-income` をマガジン `m4709a61adf77` へ追加 ④ 有料記事 `d-geo-*` 5 本の無料部分に導入・画像・出典と、無料記事からの導線を足す (16 件。画像の制作が要る)。①〜③の note への書き込みはログイン済みの専用プロファイルで 1 日 10 本以内
-- **2026-11-30 反映済み**: ① `recovered-nf5b4ced7a736` の 15歳以上のカードを 10歳以上への文字リンクに置き換えた (公開 API で 15plus 0 件・下書きなし)。ツールは反映後の照合で「Verified source image bytes changed」(別のカードの画像が承認時から変わった) を出したが、本文は反映済み。③ 2 記事をマガジン `m4709a61adf77` へ追加した (公開一覧 14 本)。残りは ② と ④。カード画像の照合の失敗は、次の置き換えの前に承認画像の台帳を取り直す
-- **② 反映済み (2026-11-30)**: 止まった原因は、編集画面がリンクカードを表示用の HTML (`external-article-widget`) に作り直して送ることだった。`update-published-hashtags.mjs` は無料で区切りの無い記事では公開中の本文をそのまま送るように直し、`b-hottest-prefecture` は本文が 1 バイトも変わらず 62 → 99 個になった
-- **完了条件**: 監査の errors が 0 で、Issue #1149 を閉じる。
-
-
 ### [GEO-UNUSED-DATA-CONTENT-01] R2 にある未使用の GIS データ (約 6GB) を、検索の需要があるコンテンツへ展開する
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-11-30] [領域:サイト]
 
@@ -1322,20 +1311,6 @@ updated: 2026-12-15
 - **公開後の図**: 人口密度の既存記事は本文一致で統合。未掲載の地図・上位図、欠けた箱ひげ図は既存記事に追補する。
 - **停止条件**: 投稿先がstats47でない、本文・価格・有料境界・約束した添付物が存在しない、同題の公開記事がある場合は投稿しない。未確認操作は記事に明示する。
 - **完了条件**: 残件を公開・配信照合するか、同題の既存公開記事へ統合し、未公開台帳を0件にする。作業コピーはR2照合後に削除する。
-
-### [NOTE-COVER-DELIVERY-VERIFY-01] 文字込み生成カバーの配信検証をnote側の減色に対応させる
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-14] [領域:チャネル]
-
-- **担当工程** [M] `image-prompt-curator` 同じ型の別記事を負例にした画像検証テストを1本追加。
-- **2026-11-30 の棚卸し**: 次の 1 段: 同じ型の別記事を負例に足したテスト
-
-- **証拠**: 文字込みimagegen画像はnoteの公開PNGがpalette化され、画素平均差 (MAE) が旧閾値を超えて停止する。
-- **担当・順序**: image-prompt-curator / note-manager。① この6件の元画像・公開配信画像で減色の再現条件を確認 ② 文字欠落・別画像・色反転・切り抜きの負例を揃える ③ 自動判定と配信SHA単位の目視確認を共通手順にする。
-- **停止条件**: 差の原因を説明できない画像や負例が通る判定は採用しない。応答済みPOSTを再送しない。一律の閾値引き上げだけで解決しない。
-- **完了条件**: 正常な減色は判別でき、負例は止まり、目視確認は採用元SHA・配信SHA・公開URLに束縛される。関連テストと既存の本文保全・アカウント照合テストが通る。
-- **2026-11-04 追加の実例**: 旧形式126本の差し替えで `18-pr-magazine-rewrite` が MAE 5.11 (大差 0.23%) で停止した。公開画像と採用版を並べて同じ画像と確認し、POST は再送せず journal を手で `verified` に閉じた (`note-cover-refresh-ledger-34fc2c90884b49dc.json` の `inspection`)。99本の総当たり (9,702通り) では、同型カバーの `b-ref-prc-a48`/`a50` の取り違えが判定を通った。負例に同型の別記事を入れる。
-- **2026-11-30 の 1 段 (5da2df2e7)**: 同じ型の別記事のカバーを 16 色に減色した負例を足すと、旧検査が通してしまうこと (red: matched true・MAE 2.38) を再現し、32px のブロックごとの誤差の上限 (`BLOCK_MAE_LIMIT = 30`) を `comparePublicCover` に足した (cover-update のテスト 14 件通過)。**次**: 上限 30 は合成の fixture でしか決めていない。private R2 を読める端末で、採用版と配信版の実の 99 組 (`18-pr-magazine-rewrite` と目視で通した 4 件を含む) に当てて誤って止める組が無いかを確かめ、上限を調整する。誤って止めた場合は目視 (`--reviewed-match`) に落ちる
-- **2026-11-30 (a88fb8791)**: 実データ 439 組に当て、ブロック上限だけで止まる組は 0 (note:covers:test 27/27)。残り: 過去に目視した 6 件に束縛の記録が無い。`node .claude/scripts/note/cover-assets.mjs archive --keys prefecture-industry-economy-pack,prefecture-municipal-finance-pack,prefecture-tourism-lodging-pack,prefecture-retail-trade-area-pack` で token を出し、目視後に `--reviewed-match key:token` で再実行する (private R2 と台帳に書く)
 
 ### [DATA-WAGE-TEACHER-COVERAGE-01] 賃金構造基本統計の教員年収ランキングが教員全体の約 5% しか映していないことをページに示すか、公開をやめるかを決める
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-08] [領域:サイト] [待ち:承認]

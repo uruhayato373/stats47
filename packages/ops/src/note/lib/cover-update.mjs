@@ -6,7 +6,16 @@ export const sha256 = (value) =>
 export const assetPath = (url) =>
   url ? new URL(url).origin + new URL(url).pathname : null;
 
-/** Accept note's PNG optimization while rejecting large or concentrated changes. */
+/**
+ * Whole-image sanity bound only: note's palette quantisation never moves the mean by more than this, but a global
+ * colour shift or a different picture does. It cannot tell siblings apart (see assertNoLocalizedChange) and the share
+ * of channels off by 30 or more is not a signal either: flat areas band under a palette (a correct delivery scored
+ * MAE 2.85 with 1.49% of channels off by 30+, 2026-11-04) while a sibling with other text scores 1.5-1.6%.
+ * Measured 2026-12-17 on 60 painterly full-colour images (assets/blog/fullbleed-backgrounds) with the same text
+ * overlay, 16-colour palette (harsher than note's 256) / JPEG q70 / 256-colour: same image MAE 0.8-10.1;
+ * 360 live note covers, any two different ones: MAE 51.8 or more (downscaled) .
+ */
+const WHOLE_MAE_LIMIT = 12;
 export function assertPublicCoverPixels(actual, expected) {
   if (actual.length !== expected.length) throw Error('image channels');
   let delta = 0, largeDelta = 0;
@@ -17,7 +26,7 @@ export function assertPublicCoverPixels(actual, expected) {
   }
   const meanPixelError = delta / actual.length;
   const largeDeltaFraction = largeDelta / actual.length;
-  if (meanPixelError > 5 || largeDeltaFraction > 0.01)
+  if (meanPixelError > WHOLE_MAE_LIMIT)
     throw Error(`public image differs: MAE=${meanPixelError}, largeDelta=${largeDeltaFraction}`);
   return { meanPixelError, largeDeltaFraction };
 }
@@ -27,8 +36,11 @@ export function assertPublicCoverPixels(actual, expected) {
  * differs only in a few small text areas, which a whole-image mean hides (2026-11-04: b-ref-prc-a48/a50 passed).
  * Reject when any block's own mean error is far above anything quantisation produces.
  * Measured on the real pairs (2026-11-30): the worst block of a correct delivery was 21.3 across 439 current covers
- * (26.2 among the 6 that already fail the whole-image gate) and 12.0 across the 86 reference-style covers;
- * the two sibling mix-ups that pass the whole-image gate scored 116.6 and 118.0.
+ * (26.2 among the 6 that failed the old whole-image gate) and 12.0 across the 86 reference-style covers;
+ * the two sibling mix-ups scored 116.6 and 118.0.
+ * Re-measured 2026-12-17 on 60 painterly images with sibling text overlays (kicker, one glyph, subline differ):
+ * same image max block 8.8 at 256/128/64/32 colours, 11.8 at JPEG q70, 42.0 only at 16 colours (note uses 256);
+ * sibling min 77.0. The limit stays 30: above every real delivery (26.2) and below every sibling (77.0).
  */
 const BLOCK = 32, BLOCK_MAE_LIMIT = 30;
 export function assertNoLocalizedChange(actual, expected, width, height, channels = 3) {
