@@ -92,6 +92,7 @@ export function MunicipalityNationalMap({ title, visualization, unit, decimalPla
           fitNationwide
           bare
           colorViewSwitch
+          municipalityValueText
           mapClassName="h-full min-h-[420px]"
         />
       ) : (

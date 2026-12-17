@@ -8,13 +8,13 @@ import { Button } from '@stats47/components/atoms/ui/button';
 import { Input } from '@stats47/components/atoms/ui/input';
 import { LazySelect } from '@stats47/components/molecules/lazy-select';
 import { hrefFor } from '@stats47/data-configs/content/href';
-import { formatUnitForDisplay } from '@stats47/data-configs/unit';
-import { buildMunicipalityListNames } from '@stats47/ranking';
-import { formatValueWithPrecision } from '@stats47/utils';
+import { municipalityLeafName, resolveMunicipalityValueDisplay } from '@stats47/ranking';
 
 import Link from '@/components/atoms/SiteLink';
 
 import { matchMunicipalityRanking } from '../lib/filter-municipality-ranking';
+
+import { MunicipalityValueText } from './MunicipalityValueText';
 
 import type { DataTable as DataTableComponent } from '@stats47/components/molecules/data-table/data-table';
 import type { MunicipalityRankingValue } from '@stats47/ranking/types';
@@ -100,9 +100,8 @@ export function MunicipalityRankingExplorer({
   );
 
   const columns = useMemo<ColumnDef<MunicipalityRankingValue>[]>(() => {
-    // 同じ名前の自治体 (府中市・伊達市など) だけ県名を添える (上位の表と同じ規則)
-    const listName = buildMunicipalityListNames((rows ?? []).map((row) => row.areaName));
-    const unitLabel = formatUnitForDisplay(unit);
+    // 県名はどの行にも小さく添える (上位の表と同じ規則)
+    const prefectureNames = new Map(prefectures.map(({ prefCode, prefName }) => [prefCode, prefName]));
     return [
       {
         accessorKey: 'rank',
@@ -122,7 +121,8 @@ export function MunicipalityRankingExplorer({
             })}
             className="font-medium hover:text-primary hover:underline"
           >
-            {listName(row.original.areaName)}
+            {municipalityLeafName(row.original.areaName)}{' '}
+            <small className="text-[11px] font-normal text-muted-foreground">{prefectureNames.get(row.original.prefectureCode)}</small>
           </Link>
         ),
       },
@@ -131,12 +131,12 @@ export function MunicipalityRankingExplorer({
         header: () => <div className="text-right">値</div>,
         cell: ({ row }) => (
           <div className="text-right tabular-nums">
-            {`${formatValueWithPrecision(row.original.value, precision)} ${unitLabel}`}
+            <MunicipalityValueText value={resolveMunicipalityValueDisplay(row.original.value, unit, precision)} />
           </div>
         ),
       },
     ];
-  }, [rows, unit, precision]);
+  }, [prefectures, unit, precision]);
 
   const prefectureItems = useMemo(
     () => [
@@ -151,7 +151,8 @@ export function MunicipalityRankingExplorer({
 
   let status: string;
   if (!active) {
-    status = `${total.toLocaleString('ja-JP')}件中 上位${Math.min(total, initialCount).toLocaleString('ja-JP')}件`;
+    // 表は 10 件だけ見せて畳んでいるので「上位50件」と書くと見えている行と合わない (#1364)。開くと出る件数はボタンに書く
+    status = `全${total.toLocaleString('ja-JP')}市区町村`;
   } else if (loadState === 'error') {
     status = '一覧を読み込めませんでした。時間をおいて再度お試しください。';
   } else if (!rows) {

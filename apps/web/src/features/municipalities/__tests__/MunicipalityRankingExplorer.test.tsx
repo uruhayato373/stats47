@@ -70,7 +70,7 @@ describe('MunicipalityRankingExplorer', () => {
   it('初期表示ではサーバーの上位の表だけを見せ、全行の JSON を読まない', () => {
     renderExplorer();
     expect(screen.getByTestId('server-top')).toBeInTheDocument();
-    expect(screen.getByRole('status')).toHaveTextContent('120件中 上位50件');
+    expect(screen.getByRole('status')).toHaveTextContent(/^全120市区町村$/);
     expect(screen.getByRole('button', { name: 'すべての自治体を表示（120件）' })).toBeInTheDocument();
     expect(fetchMock).not.toHaveBeenCalled();
   });

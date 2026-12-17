@@ -14,13 +14,14 @@ import {
   buildMunicipalityRankingMeta,
   buildPrefectureStripGroups,
   formatPowerOfTenTick,
+  hasScaledUnit,
   isMunicipalityAiContentCurrent,
-  formatMunicipalityValueText,
   municipalityAbsenceNote,
+  municipalityLeafName,
   municipalityRankingDisplayTitle,
+  resolveMunicipalityValueDisplay,
   resolveStripScale,
 } from '@stats47/ranking';
-import { formatValueWithPrecision } from '@stats47/utils';
 import { Map as MapIcon } from 'lucide-react';
 
 import Link from '@/components/atoms/SiteLink';
@@ -41,6 +42,7 @@ import {
   MunicipalityRankingCommentary,
   MunicipalityRankingExplorer,
   MunicipalityRankingViewTracker,
+  MunicipalityValueText,
   binMunicipalityValues,
   buildMunicipalityDatasetStructuredData,
   filterMunicipalityRanking,
@@ -51,7 +53,7 @@ import {
   readMunicipalityRanking,
   readMunicipalityRankingCommentary,
 } from '@/features/municipalities/server';
-import { findDataProductForMunicipalityRanking, ProductItem } from '@/features/products';
+import { findDataProductForMunicipalityRanking, RankingDataProduct } from '@/features/products';
 import { RankingAreaUnitSwitch, RankingHeaderPanel } from '@/features/ranking/widgets';
 
 import {
@@ -153,32 +155,34 @@ export default async function MunicipalityRankingPage({
   // 全国版は常に全国の上位 (1 ページ目) だけを HTML に出す。絞り込みと 51 位以下は MunicipalityRankingExplorer
   const topRows = filterMunicipalityRanking(snapshot.values, { pageSize: INITIAL_ROWS }).rows;
   const prefectures = fetchPrefectures();
+  const prefectureNames = new Map(prefectures.map(({ prefCode, prefName }) => [prefCode, prefName]));
   const distribution = binMunicipalityValues(snapshot.values);
   const median = distribution?.median;
   // 小数桁はデータセット全体から 1 度だけ解決した precision で揃える
   // (max 単独指定だと 44.0 が 44 になり同じ表内で桁が混ざる。blog-svg-chart-standards §数値の桁揃え)
   const precision = distribution?.precision ?? 0;
-  const formatValue = (value: number) =>
-    formatValueWithPrecision(value, precision);
   // 「分布の要点」の 3 つの値は 1 つずつ万・億・兆に寄せる (title と同じ書き方)。百万円のまま 8 桁で書くと、
   // スマホ幅の 3 列 (1 列約 72px) から中央値・最大値がはみ出していた (MUNI-RANKING-STAT-OVERFLOW-01)。
-  // 寄せない値 (割合・10 万未満・指数) は表と同じ桁そろえで書く。
+  // 寄せない値 (割合・10 万未満・指数) は表と同じ桁そろえで書く。表・地図・分布も同じ書き方にする (#1362)
   const displayUnit = formatUnitForDisplay(snapshot.unit);
-  const formatStat = (value: number): { value: string; unit: string } => {
-    const match = formatMunicipalityValueText(value, snapshot.unit).match(/^(-?[\d,]+(?:\.\d+)?)(.+)$/);
-    return match && match[2] !== displayUnit
-      ? { value: match[1], unit: match[2] }
-      : { value: formatValue(value), unit: displayUnit };
-  };
+  const formatStat = (value: number) => resolveMunicipalityValueDisplay(value, snapshot.unit, precision);
+  const formatStatText = (value: number) => { const stat = formatStat(value); return `${stat.value}${stat.unit}`; };
   // 同じ名前の自治体 (府中市・伊達市など) だけ県名を添える
   const listName = buildMunicipalityListNames(snapshot.values.map((row) => row.areaName));
   // 要点の 3 つ: 1 位と最下位は順位の順に並んだ配信値の先頭と末尾 (名前を書き、市区町村のページへ結ぶ)
   const firstRow = snapshot.values[0];
   const lastRow = snapshot.values.at(-1);
+  // 最下位が同じ値で並ぶ指標 (0 円の自治体が複数など) は、1 つの名前だけを最下位のように見せない
+  const lastTies = snapshot.values.filter((row) => row.rank === lastRow?.rank).length;
   const summaryCells = [
-    { label: '1位', row: firstRow, value: firstRow?.value },
-    { label: '中央値', row: undefined, value: median },
-    { label: lastRow ? `${lastRow.rank}位` : '最下位', row: lastRow, value: lastRow?.value },
+    { label: '1位', row: firstRow, value: firstRow?.value, note: undefined },
+    { label: '中央値', row: undefined, value: median, note: undefined },
+    {
+      label: lastRow ? `${lastRow.rank.toLocaleString('ja-JP')}位` : '最下位',
+      row: lastRow,
+      value: lastRow?.value,
+      note: lastTies > 1 ? `ほか${(lastTies - 1).toLocaleString('ja-JP')}市区町村が同順位` : undefined,
+    },
   ];
   // 題は都道府県のランキングと同じ指標名にする。市区町村の定義が付ける「総数」の補足は、都道府県では計算方法の切り替えが示す語で、
   // 題に入れると同じ指標の 2 つのページで題が食い違う。ほかの補足 (事業所数の業種など) は指標を見分けるので残す
@@ -223,6 +227,7 @@ export default async function MunicipalityRankingPage({
     values: group.values,
     median: group.median,
   }));
+  const ticksCarryUnit = hasScaledUnit(snapshot.unit);
   const stripScale = resolveStripScale(snapshot.values.map((row) => row.value));
   const rail = (
     <>
@@ -337,9 +342,9 @@ export default async function MunicipalityRankingPage({
                 prefectures={prefectures.map(({ prefCode, prefName }) => ({ prefCode, prefName }))}
               >
                 <ValueTable
-                  // 上位 10 件だけ見せ、残りは「全件を見る」で開く (畳んだ行も HTML に残る)。
+                  // 上位 10 件だけ見せ、残りは「上位50件まで見る」で開く (畳んだ行も HTML に残る)。
                   // 50 件を全部見せるとスマホで表だけで画面 2.5 枚分あり、下の関連リンクが遠かった (2026-11-18)
-                  fold={{ head: 10, tail: 0 }}
+                  fold={{ head: 10, tail: 0, expandLabel: `上位${topRows.length}件まで見る` }}
                   columns={[
                     { key: 'rank', header: '順位', className: 'w-20' },
                     { key: 'area', header: '市区町村', rowHeader: true, align: 'left' },
@@ -351,9 +356,9 @@ export default async function MunicipalityRankingPage({
                       `${row.rank}位`,
                       // 配信値の市区町村は市区町村ページの公開対象と同じ集合なので、全行をリンクにする
                       <Link key="area" href={hrefFor('city', { areaCode: row.prefectureCode, cityCode: row.areaCode })}>
-                        {listName(row.areaName)}
+                        {municipalityLeafName(row.areaName)} <small>{prefectureNames.get(row.prefectureCode)}</small>
                       </Link>,
-                      `${formatValue(row.value)} ${formatUnitForDisplay(snapshot.unit)}`,
+                      <MunicipalityValueText key="value" value={formatStat(row.value)} />,
                     ],
                   }))}
                 />
@@ -370,7 +375,7 @@ export default async function MunicipalityRankingPage({
         aria-label="分布の要点"
         className="flex flex-wrap items-baseline gap-x-4 gap-y-1 px-3 py-2 @sm:grid @sm:grid-cols-3 @sm:gap-0 @sm:p-0"
       >
-        {summaryCells.map(({ label, row, value }) => (
+        {summaryCells.map(({ label, row, value, note }) => (
           <div
             key={label}
             className="flex min-w-0 items-baseline gap-1.5 border-border @sm:block @sm:border-r @sm:p-3 @sm:last:border-r-0"
@@ -392,6 +397,7 @@ export default async function MunicipalityRankingPage({
                 {typeof value === 'number' ? formatStat(value).unit : displayUnit}
               </span>
             </p>
+            {note && <p className="text-xs text-muted-foreground">{note}</p>}
           </div>
         ))}
       </section>
@@ -403,10 +409,7 @@ export default async function MunicipalityRankingPage({
       )}
 
       {dataProduct && (
-        <section aria-label="この指標のデータ集">
-          <p className="text-sm text-foreground">この指標の長期の時系列と、地図に結合できる境界データを配布しています。</p>
-          <ProductItem product={dataProduct} layout="row" surface="ranking_product" placement="municipality_ranking_product" />
-        </section>
+        <RankingDataProduct product={dataProduct} placement="municipality_ranking_product" />
       )}
 
       {stripScale && stripGroups.length > 0 && (
@@ -418,9 +421,16 @@ export default async function MunicipalityRankingPage({
             <GroupedStripPlot
               groups={stripGroups}
               scale={stripScale}
-              formatTick={stripScale.kind === 'log' ? formatPowerOfTenTick : (value) => value.toLocaleString('ja-JP', { maximumFractionDigits: 2 })}
-              unit={displayUnit}
-              formatValue={(value) => { const stat = formatStat(value); return `${stat.value}${stat.unit}`; }}
+              // 百万円・千人のような倍率つきの単位は、目盛りも「5,000億円」と単位ごと寄せて書く (中央値と同じ単位で読める。#1365)
+              formatTick={
+                ticksCarryUnit
+                  ? (value) => (value === 0 ? '0' : formatStatText(value))
+                  : stripScale.kind === 'log'
+                    ? formatPowerOfTenTick
+                    : (value) => value.toLocaleString('ja-JP', { maximumFractionDigits: 2 })
+              }
+              unit={ticksCarryUnit ? undefined : displayUnit}
+              formatValue={formatStatText}
               color={getMetricChartColor(item.visualization)}
               ariaLabel={`${municipalityRankingDisplayTitle(item)}の都道府県別の分布`}
             />

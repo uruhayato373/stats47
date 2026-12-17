@@ -33,13 +33,14 @@ export function GroupedStripPlot({
 }: {
   groups: readonly StripGroup[];
   scale: StripScale;
-  /** 目盛りの文字 (単位を付けない短い形。単位は図の下に 1 回だけ書く) */
+  /** 目盛りの文字。unit を渡すときは単位を付けない短い形 (単位は図の下に 1 回だけ書く) */
   formatTick: (value: number) => string;
   /** 右端の中央値の文字 */
   formatValue: (value: number) => string;
   /** 指標の地図と共通の配色から解決した代表色 */
   color: string;
-  unit: string;
+  /** 目盛りの単位。目盛りの文字が単位を含む (「5,000億円」) ときは渡さない */
+  unit?: string;
   ariaLabel: string;
 }) {
   // 座標は整数 (1,000 分の 1 の幅。画面の 1px より細かい)。図の中身は HTML と RSC の 2 か所に入るので短く書く
@@ -107,7 +108,11 @@ export function GroupedStripPlot({
         {axis}
       </div>
       <figcaption className="mt-1 text-right text-[11px] text-muted-foreground">
-        目盛りの単位: {unit}{scale.kind === 'log' && '・10 倍ごとの対数の目盛り'}{scale.clipped && '・範囲の外の値は端に寄せて表示'}
+        {[
+          unit && `目盛りの単位: ${unit}`,
+          scale.kind === 'log' && '10 倍ごとの対数の目盛り',
+          scale.clipped && '範囲の外の値は端に寄せて表示',
+        ].filter(Boolean).join('・')}
       </figcaption>
     </figure>
   );

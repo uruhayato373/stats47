@@ -175,7 +175,7 @@ e-Stat連携・データ変換・ローディング状態を内包したフル�
 
 | コンポーネント | 場所 | 理由 |
 |---|---|---|
-| `RankingMapChartClient` | `@/features/ranking/components/RankingMapChart` | ランキング (都道府県・全国の市区町村・県内の市区町村・市の行政区) の地図。`RankingSvgMap` が d3-geo の SVG で描き、ズームは d3-zoom。背景タイルと凡例を持たず、濃淡で全体を見せる (値はホバー・タップ先・表で読む)。発散の配色は基準だけ出す。全国の地図は `map-shapes.ts` が沖縄本島周辺を日本海側へ移し、小笠原・南鳥島・宮古・八重山・大東は描かない。Leaflet はここへ戻さない (実際の場所を読む Geo の地図だけが使う)。形データは `npm run gis:prefecture-svg-topology` / `gis:national-city-topology` で作る |
+| `RankingMapChartClient` | `@/features/ranking/components/RankingMapChart` | ランキング (都道府県・全国の市区町村・県内の市区町村・市の行政区) の地図。`RankingSvgMap` が d3-geo の SVG で描き、ズームは d3-zoom。背景タイルを持たず、濃淡で全体を見せる。色の意味は地図の下の `ChartLegend` (連続は帯と両端の値、区分は色ごとの範囲) と、いまの見方 (連続・分布) の 1 行の説明で示し、値はホバー・タップ先・表で読む。発散の配色は基準も出す。全国の地図は `map-shapes.ts` が沖縄本島周辺を日本海側へ移し、小笠原・南鳥島・宮古・八重山・大東は描かない。Leaflet はここへ戻さない (実際の場所を読む Geo の地図だけが使う)。形データは `npm run gis:prefecture-svg-topology` / `gis:national-city-topology` で作る |
 | `MunicipalityChoroplethSection` | `@/features/region-comparison/components/MunicipalityChoroplethSection` | データ取得・2 県並列表示のラッパー。描画は共有 `DivergingChoroplethMap` に委譲 (描画の土台を直接読むので `d3-only-in-registered-components` の例外に載せている) |
 | `InfraHistoryExplorer` の地図 | `@/features/infra-history/components/InfraHistoryExplorer` | 交通網の変遷の線・点を年ごとに描く (d3-geo の SVG)。高速道路の時系列地図もこれ 1 つで、道路テーマは `ThemeExpresswayHistoryLink` でこのページへ送る (旧 `features/highway-history` は 2026-12-17 に削除)。数値は `StatTile` + `TrendChart`、凡例は `ChartLegend` の共通部品を使う |
 | `GeoSubjectMap` | `@/features/geo-map/components/GeoSubjectMap` | 主題の重ね合わせ (`/geo/map`)。塗り分け 1 つに線・点の主題を重ね、年のスライダーで描く (d3-geo の SVG)。共通のコロプレスは線・点を重ねられない (2026-11-01 登録) |
