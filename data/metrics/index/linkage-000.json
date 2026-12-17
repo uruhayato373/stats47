@@ -2847,7 +2847,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:after-school-club-registered-children",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -2866,7 +2871,12 @@
       },
       "dependencies": [],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:after-school-club-waiting-children",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {
@@ -2894,7 +2904,12 @@
         "after-school-club-waiting-children"
       ],
       "normalizationDependencies": [],
-      "consumers": [],
+      "consumers": [
+        {
+          "pageId": "ranking:after-school-club-waiting-children-per-100-registered",
+          "kind": "ranking"
+        }
+      ],
       "themes": []
     },
     {

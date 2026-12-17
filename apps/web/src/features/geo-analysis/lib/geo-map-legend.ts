@@ -1,4 +1,3 @@
-import type { ChartLegendItem } from '@stats47/components';
 
 import { LANDSLIDE_CLASS_LABELS } from './build-geo-landslide-map-model';
 import { LOW_ELEVATION_BAND_LABELS } from './build-geo-low-elevation-map-model';
@@ -10,6 +9,7 @@ import {
 } from './geo-public-facility-evidence';
 
 import type { GeoCrossAnalysisSlug } from './geo-cross-analysis';
+import type { ChartLegendItem } from '@stats47/components';
 
 /** 地図の色見本。色は地図が塗る色 (geo-map.palette) をそのまま参照し、文章で色の名前を並べない。 */
 export interface GeoMapLegend {

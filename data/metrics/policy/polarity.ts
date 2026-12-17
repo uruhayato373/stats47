@@ -39,6 +39,10 @@ export interface PolarityEntry {
 
 /** 明示的に極性が確定した metric のみ。未収載 = 未割当 (推測しない)。 */
 export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
+  // 2026-12-17 放課後児童クラブ。保育所の待機児童と同じ分け方にする。
+  "after-school-club-waiting-children": { polarity: "neutral", evidence: "放課後児童クラブの待機児童数は受入体制の不足と利用希望の双方で増減し、件数だけで施策の成果を判定しない" },
+  "after-school-club-registered-children": { polarity: "neutral", evidence: "放課後児童クラブの登録児童数は子どもの人数と利用希望の規模で、多いことの良し悪しは決まらない" },
+  "after-school-club-waiting-children-per-100-registered": { polarity: "higher-is-worse", evidence: "登録児童数で割るため利用の規模の大きさは打ち消され、高いほど利用を希望しても入れない児童が多いことを表す" },
   // 2026-12-17 配偶者暴力の相談と平均勤続年数。
   "domestic-violence-consultations": { polarity: "neutral", evidence: "配偶者暴力の相談件数は被害の発生と相談窓口の数・周知の双方で増減するため、件数の増加だけを悪化と結び付けない" },
   "domestic-violence-consultations-per-100k": { polarity: "neutral", evidence: "配偶者暴力の相談件数は被害の発生と相談窓口の数・周知の双方で増減するため、率の高さだけを悪化と結び付けない" },

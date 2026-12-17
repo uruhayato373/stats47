@@ -3,8 +3,8 @@
   "generatedAt": "2026-12-17",
   "linkage": {
     "auditedAt": "2026-12-17",
-    "metrics": 2816,
-    "resolved": 2699,
+    "metrics": 2819,
+    "resolved": 2702,
     "unresolved": 0,
     "coveragePct": 100,
     "unresolvedByReason": {},
@@ -175,6 +175,40 @@
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
       "liveItemCount": 13
+    },
+    {
+      "surveyId": "after-school-club-status-report",
+      "name": "放課後児童健全育成事業（放課後児童クラブ）の実施状況",
+      "organization": "こども家庭庁",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "r2-drift",
+      "editorialStatus": "fallback",
+      "itemCount": 3,
+      "activeItemCount": 3,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": false,
+      "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
     },
     {
       "surveyId": "age-adjusted-mortality-statistics",

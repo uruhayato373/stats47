@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T23:14:46.170Z",
-  "masterSurveyCount": 158,
+  "generatedAt": "2026-12-17T09:09:27.128Z",
+  "masterSurveyCount": 159,
   "ranking": {
-    "metrics": 2816,
-    "activeMetrics": 2671,
-    "applicableMetrics": 2699,
-    "activeApplicableMetrics": 2556,
+    "metrics": 2819,
+    "activeMetrics": 2674,
+    "applicableMetrics": 2702,
+    "activeApplicableMetrics": 2559,
     "notApplicable": 117,
     "activeNotApplicable": 115,
-    "resolved": 2699,
+    "resolved": 2702,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 2556,
+    "activeResolved": 2559,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -137,6 +137,7 @@
       "academic-achievement-survey": 17,
       "accommodation-survey": 4,
       "administrative-investment-report": 13,
+      "after-school-club-status-report": 3,
       "age-adjusted-mortality-statistics": 1,
       "agricultural-income-statistics": 3,
       "agriculture-forestry-census": 12,
@@ -796,13 +797,13 @@
     }
   },
   "blog": {
-    "articles": 977,
-    "charts": 2531,
-    "applicableCharts": 2342,
+    "articles": 979,
+    "charts": 2533,
+    "applicableCharts": 2348,
     "byStatus": {
-      "resolved": 2342,
+      "resolved": 2348,
       "unresolved": 0,
-      "not-applicable": 189,
+      "not-applicable": 185,
       "missing-lineage": 0
     },
     "coveragePct": 100,
@@ -1052,7 +1053,6 @@
         "manufacturing-shipment-amount-vs-regional-industry-co2",
         "manufacturing-shipment-prefecture-ranking",
         "manufacturing-strength-factory-size",
-        "pharma-medical-device-production-map",
         "prefectural-income-gdp-ranking",
         "retail-establishments-by-prefecture",
         "retail-sales-amount-by-prefecture-prefecture-gap",
@@ -1104,6 +1104,9 @@
         "electricity-demand-gap",
         "energy-infrastructure-gas-electricity",
         "renewable-energy-regional-gap"
+      ],
+      "emergency-rescue-status": [
+        "ambulance-hospital-arrival-time-prefecture-gap"
       ],
       "employment-structure-survey": [
         "childcare-friendly-prefecture-ranking",
@@ -1249,7 +1252,6 @@
       ],
       "industrial-statistics": [
         "industrial-water-manufacturing-nexus",
-        "pharma-medical-device-production-map",
         "semiconductor-electronics-regional-map"
       ],
       "insurance-rate-org-statistics": [
@@ -1321,6 +1323,7 @@
         "camera-consumption-expenditure-prefecture-gap",
         "candy-expenditure-ranking",
         "capital-city-buying-patterns-47",
+        "capital-city-food-pattern-clusters-47",
         "carbonated-drink-spending-prefecture-gap",
         "carrot-consumption-quantity-prefecture-gap",
         "castella-expenditure-ranking",
@@ -1783,6 +1786,7 @@
         "delivery-hospital-count-prefecture-gap",
         "dental-clinic-count-prefecture-gap",
         "emergency-hospital-general-clinic-count-per-100k-prefecture",
+        "fewest-hospitals-prefecture",
         "hospital-bed-utilization-map",
         "inpatient-rate-prefecture-gap",
         "livable-prefecture-composite-ranking",
@@ -1895,6 +1899,7 @@
       ],
       "physician-survey": [
         "childcare-friendly-prefecture-ranking",
+        "fewest-hospitals-prefecture",
         "health-life-expectancy-structure",
         "hospital-bed-utilization-map"
       ],
@@ -2078,8 +2083,7 @@
         "wakayama-migration-flow"
       ],
       "resident-registry-population-survey": [
-        "foreign-resident-population-prefecture-gap",
-        "international-cooperation-volunteer-map"
+        "foreign-resident-population-prefecture-gap"
       ],
       "retail-price-survey": [
         "consumer-price-difference-index-utilities-prefecture-gap",
@@ -2424,6 +2428,12 @@
         "swimming-pool-public-vs-total-administrative-investment",
         "swimming-pool-public-vs-total-general-project-investment"
       ]
+    },
+    {
+      "surveyId": "after-school-club-status-report",
+      "rankingCount": 3,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "age-adjusted-mortality-statistics",
@@ -2820,7 +2830,6 @@
         "manufacturing-shipment-amount-vs-regional-industry-co2",
         "manufacturing-shipment-prefecture-ranking",
         "manufacturing-strength-factory-size",
-        "pharma-medical-device-production-map",
         "prefectural-income-gdp-ranking",
         "retail-establishments-by-prefecture",
         "retail-sales-amount-by-prefecture-prefecture-gap",
@@ -2909,7 +2918,9 @@
         "healthcare",
         "safety"
       ],
-      "blogSlugs": []
+      "blogSlugs": [
+        "ambulance-hospital-arrival-time-prefecture-gap"
+      ]
     },
     {
       "surveyId": "employment-insurance-annual-report",
@@ -3248,7 +3259,6 @@
       ],
       "blogSlugs": [
         "industrial-water-manufacturing-nexus",
-        "pharma-medical-device-production-map",
         "semiconductor-electronics-regional-map"
       ]
     },
@@ -3370,6 +3380,7 @@
         "camera-consumption-expenditure-prefecture-gap",
         "candy-expenditure-ranking",
         "capital-city-buying-patterns-47",
+        "capital-city-food-pattern-clusters-47",
         "carbonated-drink-spending-prefecture-gap",
         "carrot-consumption-quantity-prefecture-gap",
         "castella-expenditure-ranking",
@@ -3969,6 +3980,7 @@
         "delivery-hospital-count-prefecture-gap",
         "dental-clinic-count-prefecture-gap",
         "emergency-hospital-general-clinic-count-per-100k-prefecture",
+        "fewest-hospitals-prefecture",
         "hospital-bed-utilization-map",
         "inpatient-rate-prefecture-gap",
         "livable-prefecture-composite-ranking",
@@ -4260,6 +4272,7 @@
       ],
       "blogSlugs": [
         "childcare-friendly-prefecture-ranking",
+        "fewest-hospitals-prefecture",
         "health-life-expectancy-structure",
         "hospital-bed-utilization-map"
       ]
@@ -4572,8 +4585,7 @@
       "rankingCount": 2,
       "themeKeys": [],
       "blogSlugs": [
-        "foreign-resident-population-prefecture-gap",
-        "international-cooperation-volunteer-map"
+        "foreign-resident-population-prefecture-gap"
       ]
     },
     {

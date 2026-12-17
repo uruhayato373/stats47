@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "maxStateAgeDays": 10,
   "ranking": {
-    "minActiveResolved": 2556,
+    "minActiveResolved": 2559,
     "minActiveCoveragePct": 100
   },
   "rankingBaselineAdjustment": {
@@ -61,7 +61,7 @@
     "removedResolvedBlogCharts": 11
   },
   "theme": {
-    "minResolvedMetricGroups": 294,
+    "minResolvedMetricGroups": 296,
     "minMetricGroupCoveragePct": 100,
     "maxMissingLineageMetricGroups": 0,
     "minResolvedCharts": 34,
@@ -69,8 +69,8 @@
     "maxMissingLineageCharts": 0
   },
   "blog": {
-    "minCharts": 2525,
-    "minResolvedCharts": 2342,
+    "minCharts": 2533,
+    "minResolvedCharts": 2348,
     "minCoveragePct": 100,
     "maxUnresolvedCharts": 0,
     "maxMissingLineageCharts": 0,

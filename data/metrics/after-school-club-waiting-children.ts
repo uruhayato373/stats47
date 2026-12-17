@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const afterSchoolClubWaitingChildren: MetricConfig = {
   "key": "after-school-club-waiting-children",
   "title": "放課後児童クラブの待機児童数",
+  "subtitle": "総数",
   "description": "放課後児童クラブ (学童保育) の利用を申し込んだが利用できなかった児童の数 (5月1日現在)。各都道府県から報告された放課後児童クラブの実施状況の集計で、指定都市・中核市を含む県全体の値。",
   "note": "待機児童は、利用を申し込んだが、調査日に利用 (登録) できなかった児童。ほかのクラブを利用している児童、保護者の私的な理由で特定のクラブを希望して待っている児童は含まない。対象とする児童の範囲は自治体が地域の需要に応じて定めている。毎年5月1日現在。",
   "unit": "人",
