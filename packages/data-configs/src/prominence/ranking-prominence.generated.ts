@@ -1039,7 +1039,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "pig-count": 0.6875,
   "population-density-per-km2-total-area": 0.8313,
   "residential-land-price-change-rate": 0.6625,
-  "rice-harvest-volume": 0.4438,
+  "rice-harvest-volume": 0.6487,
   "room-utilization-rate": 0.8164,
   "sake-consumption-expenditure": 0.7188,
   "salt-intake-female-age-adjusted": 0.4988,

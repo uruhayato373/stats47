@@ -3799,23 +3799,15 @@
       "metricKey": "rice-cultivated-area",
       "pageId": "ranking:rice-cultivated-area",
       "title": "水稲作付面積",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003418934",
-          "filters": {
-            "cdCat01": "100"
-          }
-        }
-      ],
+      "sources": [],
       "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003418934",
-          "cdCat01": "100"
-        },
+        "kind": "external",
         "derived": false,
-        "configHash": "50a49958425484eb"
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040433915&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "dd35075fafa9a12a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3838,23 +3830,15 @@
       "metricKey": "rice-harvest-volume",
       "pageId": "ranking:rice-harvest-volume",
       "title": "水稲収穫量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003418934",
-          "filters": {
-            "cdCat01": "120"
-          }
-        }
-      ],
+      "sources": [],
       "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003418934",
-          "cdCat01": "120"
-        },
+        "kind": "external",
         "derived": false,
-        "configHash": "a084403282770f69"
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040433915&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "dd35075fafa9a12a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4065,23 +4049,15 @@
       "metricKey": "rice-yield-per-10a",
       "pageId": "ranking:rice-yield-per-10a",
       "title": "水稲10a当たり収量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003418934",
-          "filters": {
-            "cdCat01": "110"
-          }
-        }
-      ],
+      "sources": [],
       "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003418934",
-          "cdCat01": "110"
-        },
+        "kind": "external",
         "derived": false,
-        "configHash": "7f1d13538e8627e4"
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040433915&fileKind=0"
+        },
+        "fetcherKey": "manual",
+        "configHash": "dd35075fafa9a12a"
       },
       "dependencies": [],
       "normalizationDependencies": [],

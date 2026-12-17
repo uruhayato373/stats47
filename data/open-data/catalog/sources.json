@@ -773,6 +773,19 @@
       "status": "verified",
       "lastVerifiedAt": "2026-12-17",
       "notes": "年度ごとの PDF (2016〜2024 年度) を公開。令和4〜6年度の表の形が同じで、47都道府県の行を機械で取り出せる (parse-dv-consultations.mjs)。利用は内閣府ホームページ利用規約に準拠すると明記され、公共データ利用規約 (第1.0版) が適用される。"
+    },
+    {
+      "id": "maff-crop-statistics",
+      "name": "作物統計調査 (作況調査)",
+      "publisher": "農林水産省 (大臣官房統計部)",
+      "kind": "government-portal",
+      "homepageUrl": "https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/",
+      "catalogUrl": "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00500215&tstat=000001013427&cycle=0&tclass1=000001032288&tclass2=000001034728&tclass3val=0",
+      "termsUrl": "https://www.maff.go.jp/j/use/link.html",
+      "isOfficial": true,
+      "status": "verified",
+      "lastVerifiedAt": "2026-12-17",
+      "notes": "水稲・麦類・豆類等の作付面積・収量・収穫量を毎年公表。原表は e-Stat の「長期累年」にも .xls で置かれる。農水省サイトのコンテンツは公共データ利用規約 第1.0版 (PDL1.0) に準拠 (2026-12-17 確認)。e-Stat の利用ルールは政府標準利用規約 第2.0版準拠 (CC BY 互換)。"
     }
   ]
 }
