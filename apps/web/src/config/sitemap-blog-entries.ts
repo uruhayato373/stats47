@@ -6,8 +6,8 @@
  * ビルド時は R2 に到達できないため、sitemap.ts はこの git 定数を読む。
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
- * 最終生成日: 2026-12-16
- * 件数: blog 977 / tag 74 / survey 152
+ * 最終生成日: 2026-12-17
+ * 件数: blog 978 / tag 74 / survey 152
  */
 
 export interface SitemapBlogEntry {
@@ -119,7 +119,8 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "campsite-public-vs-paved-road-main-length", lastModified: "2026-08-30" },
   { slug: "campsite-public-vs-road-expressway-length", lastModified: "2026-08-30" },
   { slug: "candy-expenditure-ranking", lastModified: "2026-11-09" },
-  { slug: "capital-city-buying-patterns-47", lastModified: "2026-11-09" },
+  { slug: "capital-city-buying-patterns-47", lastModified: "2026-12-17" },
+  { slug: "capital-city-food-pattern-clusters-47", lastModified: "2026-12-17" },
   { slug: "car-ownership-household-prefecture-gap", lastModified: "2026-06-04" },
   { slug: "carbonated-drink-spending-prefecture-gap", lastModified: "2026-11-09" },
   { slug: "care-worker-income-prefecture-gap", lastModified: "2026-06-13" },
@@ -1025,12 +1026,12 @@ export const SITEMAP_TAG_ENTRIES: readonly SitemapTagEntry[] = [
   { tagKey: "医療費", lastModified: "2026-09-05" },
   { tagKey: "国勢調査", lastModified: "2026-10-23" },
   { tagKey: "地名", lastModified: "2026-07-17" },
-  { tagKey: "地域差", lastModified: "2026-12-13" },
+  { tagKey: "地域差", lastModified: "2026-12-17" },
   { tagKey: "地域格差", lastModified: "2026-11-23" },
   { tagKey: "地方財政", lastModified: "2026-08-28" },
   { tagKey: "子育て", lastModified: "2026-11-23" },
   { tagKey: "家計", lastModified: "2026-11-09" },
-  { tagKey: "家計調査", lastModified: "2026-11-09" },
+  { tagKey: "家計調査", lastModified: "2026-12-17" },
   { tagKey: "少子化", lastModified: "2026-06-14" },
   { tagKey: "市区町村", lastModified: "2026-11-07" },
   { tagKey: "年収", lastModified: "2026-11-09" },
@@ -1075,7 +1076,7 @@ export const SITEMAP_TAG_ENTRIES: readonly SitemapTagEntry[] = [
   { tagKey: "都道府県比較", lastModified: "2026-12-13" },
   { tagKey: "食文化", lastModified: "2026-09-05" },
   { tagKey: "食生活", lastModified: "2026-11-09" },
-  { tagKey: "食費", lastModified: "2026-11-09" },
+  { tagKey: "食費", lastModified: "2026-12-17" },
   { tagKey: "高齢化", lastModified: "2026-11-23" },
 ];
 
