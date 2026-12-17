@@ -30,10 +30,12 @@ export function formatUnitForDisplay(unit: string | null | undefined): string {
  *
  * 変えるのは数字の直後 (千・万などの接頭辞をはさんでもよい) だけ: 全角の ％ → %、全角の英字 → 半角、m2・km2・m3 → m²・km²・m³。
  * 単位を宣言する「単位は％」「単位：％」も同じ % にする (数字に続かないので残り、同じ記事の「96.6%」と混在していた。2026-11-14)。
+ * 面積・体積の単位に直に続く全角の数字 (「総面積１km2当たり」) は半角にする (2026-12-17 人口密度の FAQ に残っていた)。
  * それ以外の数字に続かない全角文字 (「％表示」「ＧＤＰ」「総面積km2当たり」)、全角の数字・括弧・句読点は変えない。
  */
 export function normalizeUnitsInText(text: string): string {
   return text
+    .replace(/[０-９]+(?=(?:k|c)?m[23²³](?![0-9A-Za-z]))/g, (digits) => digits.normalize("NFKC"))
     .replace(/(\d)\s*％/g, "$1%")
     .replace(/(単位\s*(?:は|：|:)\s*)％/g, "$1%")
     .replace(/(\d\s*[百千万億]*)([ａ-ｚＡ-Ｚ]+)/g, (_, head: string, letters: string) => `${head}${letters.normalize("NFKC")}`)

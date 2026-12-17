@@ -42,6 +42,12 @@ describe("normalizeUnitsInText", () => {
     expect(normalizeUnitsInText("％の表記")).toBe("％の表記");
   });
 
+  // UNIT-NOTATION-FORMAT-01: 人口密度の FAQ に「総面積１km2当たり」が残っていた
+  it("面積・体積の単位に直に続く全角の数字を半角にし、ほかの全角の数字は残す", () => {
+    expect(normalizeUnitsInText("総面積１km2当たり人口密度")).toBe("総面積1km²当たり人口密度");
+    expect(normalizeUnitsInText("１位は東京都")).toBe("１位は東京都");
+  });
+
   // CONTENT-FOLLOWUP-01: 本文の「単位は％です」が数字に続かないので残り、同じ記事の「96.6%」と混在していた
   it("単位を宣言する「単位は％」「単位：％」も、数字の後と同じ半角にする", () => {
     expect(normalizeUnitsInText("2024年の値で、単位は％です。")).toBe("2024年の値で、単位は%です。");
