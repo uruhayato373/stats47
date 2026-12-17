@@ -312,6 +312,17 @@ describe('relationship scatter across municipalities', () => {
     expect(() => renderRelationshipScatterChart(prefectures)).toThrow('47都道府県');
   });
 
+  it('桁の多い縦軸の目盛りが、縦軸の名前に重ならない', () => {
+    for (const yLabel of ['産業部門のCO₂排出量推計（千t-CO2）', '1人当たり県民所得\n（県庁所在市・千円）']) {
+      const points = Array.from({ length: 47 }, (_, i) => ({ code: String(i + 1).padStart(2, '0') + '000', name: `県${i}`, x: i, y: i * 700 }));
+      const svg = renderRelationshipScatterChart({ title: '題', meta: '2023年', source: '出典', xLabel: '横', yLabel, points });
+      const nameRight = Math.max(...[...svg.matchAll(/transform="rotate\(-90 ([\d.]+) /g)].map((m) => Number(m[1]))) + 15;
+      const ticks = [...svg.matchAll(/<text x="([\d.]+)" y="[\d.]+" text-anchor="end" font-size="30"[^>]*>([\d,]+)<\/text>/g)];
+      expect(ticks.some((m) => m[2] === '30,000')).toBe(true);
+      for (const [, x, label] of ticks) expect(Number(x) - textWidth(label, 30), label).toBeGreaterThanOrEqual(nameRight);
+    }
+  });
+
   it('logAxes は 1・2・5 の目盛りを実際の値で書き、桁の違う点を等間隔に置く', () => {
     const points = [1, 10, 100].flatMap((x, i) => [{ code: `a${i}`, name: `a${i}`, x, y: x / 100 }, { code: `b${i}`, name: `b${i}`, x: x * 2, y: (x * 2) / 100 }]);
     const svg = renderRelationshipScatterChart({

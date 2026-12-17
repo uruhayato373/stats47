@@ -174,6 +174,7 @@ updated: 2026-12-15
 - **観測 (2026-12-16)** 2026-12-16 仮説を確認。e-Statの項目名はA5103_転入者数(保存済みmeta)で外国人限定ではなく、東京都2025年は総数451,843人・日本人397,985人。副題を「外国人移動者を含む」に直し、同じ誤りの転出者数・転入率・転出率も直した。転入者数と転出者数の説明は日本人と外国人の合計で、市区町村は県内の移動も含むと書いた。validate:config・content:check通過。転入者数の市区町村解説は生成器が公開R2の定義文を読むので、本番反映の後に作る。
 - **変更 (2026-12-16)** 定義の修正は済み。残りは本番反映の指示と、反映後に端末で generate-municipality-commentary.ts --keys movers-in を実行すること。
 - **観測 (2026-12-16)** 2026-12-16: 転出者数・転入率・転出率の市区町村の解説 3 本も、外国人移動者を含む数え方に直した (audit の blocker 0)。転入者数の解説だけは本番反映後に generate-municipality-commentary.ts --keys movers-in で作り直す。
+- **変更 (2026-12-17)** 定義の修正は develop で済み。転入者数の解説の生成器は公開 R2 の定義文を読むので、次の本番リリースの後に 1 回動かす
 
 ### [BLOG-CTR-TITLE-BATCH-04] 題名変更済み2本の効果測定と保留3本の採否を分ける
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-09] [期日:2026-12-19] [領域:サイト]
@@ -1812,7 +1813,7 @@ updated: 2026-12-15
 - **観測 (2026-12-16)** 2026-12-16: 公開待ち 14 本の品質ゲートと審査記録を照合した。14 本とも blocker 0・PASS。審査記録の SHA-256 と今の本文が違うのは automotive-industry-transformation-map・livable-prefecture-composite-ranking・chicken-consumption-quantity・food-trio-prefecture-map の 4 本で、公開の前に差分の再審査をする (published を true に戻した値が記録と一致する本は再審査不要)。per-capita-income-gap は検索語の重なりの確認が先
 
 ### [CI-SKIPCI-HEAD-BLOCKS-PR-01] 自動コミットが develop の先頭に積まれるたびに develop→main の PR の必須検査が外れる
-タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-10-09] [領域:管理]
+タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-10-09] [領域:管理] [待ち:承認]
 
 - **担当工程** [S] `devops-runner` 自動コミット1件の必須検査と起動条件を照合。
 - **事象 (2026-10-09)**: PR #1113 で、検査中に blog-auto-publish の outbox 掃除と、cloudflare・psi の日次計測の commit-back (いずれも skip-ci 指定) が
@@ -1824,6 +1825,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「commit-back を書く workflow の workflow_run (または schedule) から、開いている develop→main PR の先頭が skip-ci なら pr-quality-check.yml を workflow_dispatch で起動する案を設計し、既存 guard に足す差分を書く」。確かめ方: commit-back が先頭に積まれても手動 push なしに PR の Code Quality Check が付き、マージできる (次の発生時に実測)
 - **観測 (2026-12-17)** pull_request_target は 2026-12-03 に撤去済みなので、それを前提にした案は使えない。別の起動方法から設計し直す
 - **観測 (2026-12-17)** pr-skip-ci-head-guard.yml に、記録コミットが PR の先頭を奪ったとき品質チェックを起動し直す job を足した (develop)。残り: main 反映後、次に先頭を奪われた PR で必須チェックが付くかの観測
+- **変更 (2026-12-17)** 検査を起動し直す job は develop で済み。main に入った後に、記録コミットが先頭を奪った PR で必須の検査が付くかを見る
 
 ### [JAPAN-METRIC-UNIT-AND-RATIO-01] /japan で意味を持たない昼夜間人口比率と、合計特殊出生率の単位「人」を直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-09] [領域:データ] [待ち:承認]
@@ -1834,6 +1836,7 @@ updated: 2026-12-15
 - **完了条件**: 上の 2 件が直り、/japan に意味のない系列が残っていない。
 - **2026-11-30 オーナー判断 (判断表)**: 単位を出さない。理由: e-Stat の単位は「‐」
 - **2026-11-30 (b922bd2c8)**: コードは直した (dry-run で 40 行・単位は空)。順に: ① main へ反映 (いまの本番コードは空の単位で図が落ちる) ② `data-refresh.yml -f metric=total-fertility-rate` ③ `generate-japan-series.ts --metric total-fertility-rate --source-mode official` と `app/japan/total-fertility-rate/` の push ④ `r2-maintenance.yml` の `retired-japan-day-time-population-ratio` を dry-run → 承認後に削除
+- **変更 (2026-12-17)** コードは develop で済み。次の本番リリースの後に data-refresh と全国系列の作り直し、昼夜間人口比率の R2 の 1 ファイルの削除 (承認が要る) を順に行う
 
 ### [DATA-DV-CONSULTATIONS-01] 配偶者暴力相談支援センターの相談件数を都道府県の指標にする (人口 10 万人当たり)
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-11-23] [領域:データ] [待ち:承認]
