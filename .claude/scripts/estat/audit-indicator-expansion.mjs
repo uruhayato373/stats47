@@ -13,6 +13,7 @@ import { resolveSurveyLinkage } from "../../../packages/ranking/src/builders/bui
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import { METRIC_LINKAGE_DIR } from "../../../config/paths.mjs";
 import { loadPulled, loadMetricLinkage } from "../../../packages/ops/src/estat/catalog-pulled.mjs";
+import { unitAccepted } from "../../../packages/ops/src/estat/ssds-level-exceptions.mjs";
 import { indexDefinitions, buildRules, decideYearFormat } from "../../../packages/ops/src/estat/ssds-year-format.mjs";
 import { parseCsv } from "../../../packages/ops/src/metrics/lib/measurement-cycle.mjs";
 import { toCsv } from "../../../packages/ops/src/products/lib/muni-data-product.mjs";
@@ -81,6 +82,7 @@ const coverage = metrics.map(m => {
 const snapshots = datasetDir("gsc.snapshots");
 const week = fs.readdirSync(snapshots).filter(w => /^\d{4}-W\d{2}$/.test(w) && fs.existsSync(path.join(snapshots, w, "pages-finalized7d.csv"))).sort().at(-1);
 const traffic = new Map(parseCsv(fs.readFileSync(path.join(snapshots, week, "pages-finalized7d.csv"), "utf8")).map(x => [x.page, x]));
+const exceptions = data("estat.ssds-level-exceptions");
 const def = indexDefinitions(data("estat.ssds-definitions")), rules = buildRules(data("estat.ssds-year-format-decisions"));
 const observations = read(input).results;
 const obs = new Map(observations.map(x => [x.id, x]));
@@ -112,7 +114,8 @@ const candidates = pending.map(x => {
     if (!m || !city.has(m.key) || pref.has(m.key)) throw new Error("市区町村の公開状態を確認 " + x.id);
     if (decision.yearFormat && decision.yearFormat !== m.yearFormat) reasons.push("年・年度差異");
     // ｍ2 と m²、ｔ と t の表記差は許す。倍率や分母の違いは換算せず保留する。
-    if (!o.unit || units.parseUnit(o.unit).normalized !== units.parseUnit(m.unit).normalized) reasons.push("単位差異");
+    if ((!o.unit || units.parseUnit(o.unit).normalized !== units.parseUnit(m.unit).normalized) &&
+        !unitAccepted(exceptions, x.id, o.unit, m.unit)) reasons.push("単位差異");
     if (Number(o.latestFull) < m.years.to) reasons.push("県の完全年が古い");
     if (m.seriesEnd) reasons.push("系列終了");
   }

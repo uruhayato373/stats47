@@ -36,6 +36,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import { keepTrackedCandidates, nextBatch } from "../../../packages/ops/src/estat/expansion-tracking.mjs";
+import { excludedIds } from "../../../packages/ops/src/estat/ssds-level-exceptions.mjs";
 import { judgeTitle, splitQualifier } from "../../../packages/ops/src/estat/title-collision.mjs";
 import { isOfficialRate } from "../../../packages/data-configs/src/estat/ssds-rate-name.mjs";
 import { findLevelGaps, parseMetricSource, prefPairToCityMetric } from "../../../packages/ops/src/estat/ssds-level-coverage.mjs";
@@ -226,7 +227,8 @@ if (args[0] === "--mark-generated") {
   const week = fs.readdirSync(dir).filter(w => /^\d{4}-W\d{2}$/.test(w) && fs.existsSync(path.join(dir, w, "pages.csv"))).sort().at(-1);
   const next = (preview ? q.queue.filter(e => e.status === "candidate" && !e.fine)
     : nextBatch(q.queue, read("estat.expansion-audit"),
-      new Map(read("estat.table-snapshots").tables.map(t => [t.statsDataId, t.manifestSha256])), week)).slice(0, n);
+      new Map(read("estat.table-snapshots").tables.map(t => [t.statsDataId, t.manifestSha256])), week,
+      excludedIds(read("estat.ssds-level-exceptions")))).slice(0, n);
   for (const e of next) console.log(JSON.stringify(e));
   console.error(`\n${preview ? "検査前の候補" : "確定28日で表示のあるカテゴリの検査済み候補"}: ${next.length} 件`);
 } else if (args[0] === "--summary") {

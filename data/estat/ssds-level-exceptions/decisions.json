@@ -1,0 +1,721 @@
+{
+  "schemaVersion": 1,
+  "decisions": [
+    {
+      "id": "0000010101|A191002",
+      "title": "将来推計人口（2025年）",
+      "decision": "merge",
+      "mergeInto": [
+        "projected-population-2025"
+      ],
+      "reason": "既存の県版 projected-population-2025 (isActive:false) と同じ SSDS 項目・同じ IPSS 令和5年推計。新しいキーを作らず既存キーを使う。市区町村版 projected-population-2025-city の県版追加にはしない",
+      "auditIssues": [
+        "既存定義と同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/A",
+          "retrievedAt": "2026-12-17",
+          "note": "A191002〜A191007 は『日本の将来推計人口』(国立社会保障・人口問題研究所)・令和5(2023)年12月1日現在の市区町村を対象にした推計で、都道府県の値は市区町村推計の合計。A191001(2020年)は収集中止"
+        },
+        {
+          "url": "https://storage.stats47.jp/app/stats/projected-population-2050/values.json",
+          "retrievedAt": "2026-12-17",
+          "note": "既存 projected-population-2050 (表0000010201の#A0191007・2023年) と IPSS令和5年推計の future-population (2050年) が 47県すべて一致 (47/47)。同じ推計の別キー"
+        }
+      ],
+      "recheck": {
+        "condition": "projected-population-2025〜2050 の isActive を公開判断 (RANKING-PREF-LEVEL-GAP-01) で決める時に、2025〜2045 も future-population 相当の IPSS 令和5年推計と一致するか 47県で照合。別推計と分かれば独立候補に戻す",
+        "command": "npm run estat:ssds-exceptions:check"
+      }
+    },
+    {
+      "id": "0000010101|A191003",
+      "title": "将来推計人口（2030年）",
+      "decision": "merge",
+      "mergeInto": [
+        "projected-population-2030"
+      ],
+      "reason": "既存の県版 projected-population-2030 (isActive:false) と同じ SSDS 項目・同じ IPSS 令和5年推計。新しいキーを作らず既存キーを使う。市区町村版 projected-population-2030-city の県版追加にはしない",
+      "auditIssues": [
+        "既存定義と同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/A",
+          "retrievedAt": "2026-12-17",
+          "note": "A191002〜A191007 は『日本の将来推計人口』(国立社会保障・人口問題研究所)・令和5(2023)年12月1日現在の市区町村を対象にした推計で、都道府県の値は市区町村推計の合計。A191001(2020年)は収集中止"
+        },
+        {
+          "url": "https://storage.stats47.jp/app/stats/projected-population-2050/values.json",
+          "retrievedAt": "2026-12-17",
+          "note": "既存 projected-population-2050 (表0000010201の#A0191007・2023年) と IPSS令和5年推計の future-population (2050年) が 47県すべて一致 (47/47)。同じ推計の別キー"
+        }
+      ],
+      "recheck": {
+        "condition": "projected-population-2025〜2050 の isActive を公開判断 (RANKING-PREF-LEVEL-GAP-01) で決める時に、2025〜2045 も future-population 相当の IPSS 令和5年推計と一致するか 47県で照合。別推計と分かれば独立候補に戻す",
+        "command": "npm run estat:ssds-exceptions:check"
+      }
+    },
+    {
+      "id": "0000010101|A191004",
+      "title": "将来推計人口（2035年）",
+      "decision": "merge",
+      "mergeInto": [
+        "projected-population-2035"
+      ],
+      "reason": "既存の県版 projected-population-2035 (isActive:false) と同じ SSDS 項目・同じ IPSS 令和5年推計。新しいキーを作らず既存キーを使う。市区町村版 projected-population-2035-city の県版追加にはしない",
+      "auditIssues": [
+        "既存定義と同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/A",
+          "retrievedAt": "2026-12-17",
+          "note": "A191002〜A191007 は『日本の将来推計人口』(国立社会保障・人口問題研究所)・令和5(2023)年12月1日現在の市区町村を対象にした推計で、都道府県の値は市区町村推計の合計。A191001(2020年)は収集中止"
+        },
+        {
+          "url": "https://storage.stats47.jp/app/stats/projected-population-2050/values.json",
+          "retrievedAt": "2026-12-17",
+          "note": "既存 projected-population-2050 (表0000010201の#A0191007・2023年) と IPSS令和5年推計の future-population (2050年) が 47県すべて一致 (47/47)。同じ推計の別キー"
+        }
+      ],
+      "recheck": {
+        "condition": "projected-population-2025〜2050 の isActive を公開判断 (RANKING-PREF-LEVEL-GAP-01) で決める時に、2025〜2045 も future-population 相当の IPSS 令和5年推計と一致するか 47県で照合。別推計と分かれば独立候補に戻す",
+        "command": "npm run estat:ssds-exceptions:check"
+      }
+    },
+    {
+      "id": "0000010101|A191005",
+      "title": "将来推計人口（2040年）",
+      "decision": "merge",
+      "mergeInto": [
+        "projected-population-2040"
+      ],
+      "reason": "既存の県版 projected-population-2040 (isActive:false) と同じ SSDS 項目・同じ IPSS 令和5年推計。新しいキーを作らず既存キーを使う。市区町村版 projected-population-2040-city の県版追加にはしない",
+      "auditIssues": [
+        "既存定義と同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/A",
+          "retrievedAt": "2026-12-17",
+          "note": "A191002〜A191007 は『日本の将来推計人口』(国立社会保障・人口問題研究所)・令和5(2023)年12月1日現在の市区町村を対象にした推計で、都道府県の値は市区町村推計の合計。A191001(2020年)は収集中止"
+        },
+        {
+          "url": "https://storage.stats47.jp/app/stats/projected-population-2050/values.json",
+          "retrievedAt": "2026-12-17",
+          "note": "既存 projected-population-2050 (表0000010201の#A0191007・2023年) と IPSS令和5年推計の future-population (2050年) が 47県すべて一致 (47/47)。同じ推計の別キー"
+        }
+      ],
+      "recheck": {
+        "condition": "projected-population-2025〜2050 の isActive を公開判断 (RANKING-PREF-LEVEL-GAP-01) で決める時に、2025〜2045 も future-population 相当の IPSS 令和5年推計と一致するか 47県で照合。別推計と分かれば独立候補に戻す",
+        "command": "npm run estat:ssds-exceptions:check"
+      }
+    },
+    {
+      "id": "0000010101|A191006",
+      "title": "将来推計人口（2045年）",
+      "decision": "merge",
+      "mergeInto": [
+        "projected-population-2045"
+      ],
+      "reason": "既存の県版 projected-population-2045 (isActive:false) と同じ SSDS 項目・同じ IPSS 令和5年推計。新しいキーを作らず既存キーを使う。市区町村版 projected-population-2045-city の県版追加にはしない",
+      "auditIssues": [
+        "既存定義と同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/A",
+          "retrievedAt": "2026-12-17",
+          "note": "A191002〜A191007 は『日本の将来推計人口』(国立社会保障・人口問題研究所)・令和5(2023)年12月1日現在の市区町村を対象にした推計で、都道府県の値は市区町村推計の合計。A191001(2020年)は収集中止"
+        },
+        {
+          "url": "https://storage.stats47.jp/app/stats/projected-population-2050/values.json",
+          "retrievedAt": "2026-12-17",
+          "note": "既存 projected-population-2050 (表0000010201の#A0191007・2023年) と IPSS令和5年推計の future-population (2050年) が 47県すべて一致 (47/47)。同じ推計の別キー"
+        }
+      ],
+      "recheck": {
+        "condition": "projected-population-2025〜2050 の isActive を公開判断 (RANKING-PREF-LEVEL-GAP-01) で決める時に、2025〜2045 も future-population 相当の IPSS 令和5年推計と一致するか 47県で照合。別推計と分かれば独立候補に戻す",
+        "command": "npm run estat:ssds-exceptions:check"
+      }
+    },
+    {
+      "id": "0000010101|A191007",
+      "title": "将来推計人口（2050年）",
+      "decision": "merge",
+      "mergeInto": [
+        "projected-population-2050"
+      ],
+      "reason": "既存の県版 projected-population-2050 (isActive:false) と同じ SSDS 項目・同じ IPSS 令和5年推計。新しいキーを作らず既存キーを使う。市区町村版 projected-population-2050-city の県版追加にはしない",
+      "auditIssues": [
+        "既存定義と同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/A",
+          "retrievedAt": "2026-12-17",
+          "note": "A191002〜A191007 は『日本の将来推計人口』(国立社会保障・人口問題研究所)・令和5(2023)年12月1日現在の市区町村を対象にした推計で、都道府県の値は市区町村推計の合計。A191001(2020年)は収集中止"
+        },
+        {
+          "url": "https://storage.stats47.jp/app/stats/projected-population-2050/values.json",
+          "retrievedAt": "2026-12-17",
+          "note": "既存 projected-population-2050 (表0000010201の#A0191007・2023年) と IPSS令和5年推計の future-population (2050年) が 47県すべて一致 (47/47)。同じ推計の別キー"
+        }
+      ],
+      "recheck": {
+        "condition": "projected-population-2025〜2050 の isActive を公開判断 (RANKING-PREF-LEVEL-GAP-01) で決める時に、2025〜2045 も future-population 相当の IPSS 令和5年推計と一致するか 47県で照合。別推計と分かれば独立候補に戻す",
+        "command": "npm run estat:ssds-exceptions:check"
+      }
+    },
+    {
+      "id": "0000010108|H1804",
+      "title": "着工新設給与住宅数",
+      "decision": "independent",
+      "unitAccepted": {
+        "observed": "戸・件",
+        "city": "戸"
+      },
+      "reason": "H1804 の単位は SSDS 定義で『戸・件』。同じ表・同じ単位表記の H1800〜H1803 (new-housing-starts 等) は県版が既に単位『戸』で公開されており、H1800 の定義は住宅の戸の数。本項目は新設住宅の内訳なので『戸・件』を『戸』と同一扱い",
+      "auditIssues": [
+        "単位差異"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/H",
+          "retrievedAt": "2026-12-17",
+          "note": "H1804 単位『戸・件』・年度計・建築着工統計調査。定義は新設住宅のうち給与住宅。H1800 定義は『住宅の戸が新たに造られる工事』"
+        },
+        {
+          "url": "data/metrics/new-housing-starts.ts",
+          "retrievedAt": "2026-12-17",
+          "note": "同じ表 0000010108 の H1800 が県版で unit『戸』"
+        }
+      ],
+      "recheck": {
+        "condition": "県版追加の取り込み時に 47県×最新年の欠測が無いこと。『件』が戸以外の数え方を指すと建築着工統計調査の公表表で分かれば hold に戻す",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010108|H1810",
+      "title": "着工新設持家・分譲住宅数",
+      "decision": "independent",
+      "unitAccepted": {
+        "observed": "戸・件",
+        "city": "戸"
+      },
+      "reason": "H1810 の単位は SSDS 定義で『戸・件』。同じ表・同じ単位表記の H1800〜H1803 (new-housing-starts 等) は県版が既に単位『戸』で公開されており、H1800 の定義は住宅の戸の数。本項目は新設住宅の内訳なので『戸・件』を『戸』と同一扱い",
+      "auditIssues": [
+        "単位差異"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/H",
+          "retrievedAt": "2026-12-17",
+          "note": "H1810 単位『戸・件』・年度計・建築着工統計調査。定義は新設住宅のうち持家と分譲住宅の合計"
+        },
+        {
+          "url": "data/metrics/new-owner-occupied-starts.ts",
+          "retrievedAt": "2026-12-17",
+          "note": "同じ表の H1801 (持家) が県版で unit『戸』"
+        }
+      ],
+      "recheck": {
+        "condition": "H1804 と同じ",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010108|H7701",
+      "title": "テレビ放送受信契約数",
+      "decision": "hold",
+      "reason": "SSDS の単位欄は『―』(未記載)で、市区町村の既存 metric は『件』。放送受信契約数統計要覧の『放送受信契約数』(地上・衛星・特別契約の合計)の定義は件数を指すが、原典 (NHK 放送受信契約数統計要覧) の単位表記を一次資料で確認できていない。単位は推測しない",
+      "auditIssues": [
+        "単位差異"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/H",
+          "retrievedAt": "2026-12-17",
+          "note": "H7701 単位『―』・3月31日・放送受信契約数統計要覧 (日本放送協会)"
+        },
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/267456.pdf",
+          "retrievedAt": "2026-12-17",
+          "note": "二次資料: 熊本県資料が NHK の都道府県別契約数を件数で記載 (一次ではないので判定に使わない)"
+        }
+      ],
+      "recheck": {
+        "condition": "NHK 放送受信契約数統計要覧の都道府県別表で単位が『件』と確認できたら、unitAccepted を付けて independent にする",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010108|H770101",
+      "title": "衛星放送受信契約数",
+      "decision": "hold",
+      "reason": "SSDS の単位欄は『―』(未記載)で、市区町村の既存 metric は『件』。『衛星契約数』(衛星契約の件数と特別契約の件数)の定義は件数を指すが、原典 (NHK 放送受信契約数統計要覧) の単位表記を一次資料で確認できていない。単位は推測しない",
+      "auditIssues": [
+        "単位差異"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/H",
+          "retrievedAt": "2026-12-17",
+          "note": "H770101 単位『―』・3月31日・放送受信契約数統計要覧 (日本放送協会)"
+        },
+        {
+          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/267456.pdf",
+          "retrievedAt": "2026-12-17",
+          "note": "二次資料: 熊本県資料が NHK の都道府県別契約数を件数で記載 (一次ではないので判定に使わない)"
+        }
+      ],
+      "recheck": {
+        "condition": "NHK 放送受信契約数統計要覧の都道府県別表で単位が『件』と確認できたら、unitAccepted を付けて independent にする",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "id": "0000010108|H132102",
+      "title": "都市再生機構（ＵＲ）・公社の借家数",
+      "decision": "hold",
+      "reason": "検査で最新年(2023)は47県未充足、47県そろう最新年は 2008。市側は 2023 年まで 1229 市区町村の値あり (台帳 availability)。欠測県と理由は非公開の表の写しが要るこの環境では特定できず、欠測をゼロ補完して年を揃えることはしない。定義の注意事項は 2013・2018 調査で福島県の一部地域が抽出対象外とあり、集計が当該地域を含まない",
+      "auditIssues": [
+        "最終年47県未充足",
+        "県の完全年が古い"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/H",
+          "retrievedAt": "2026-12-17",
+          "note": "H1321〜H1323 の定義と注意事項 (住宅・土地統計調査・10月1日・単位戸)"
+        },
+        {
+          "url": "data/estat/availability/tables/0000020208.json",
+          "retrievedAt": "2026-12-17",
+          "note": "市側の H132102: 2003/2008/2013/2018/2023 の各年に値あり (2023=1229市区町村)"
+        },
+        {
+          "url": "data/estat/expansion-audit.json",
+          "retrievedAt": "2026-12-17",
+          "note": "県側の検査: year=2008、issues=最終年47県未充足・県の完全年が古い"
+        }
+      ],
+      "recheck": {
+        "condition": "非公開 R2 の表 0000010108 の写しを読める環境で、2013・2018・2023 の欠測県と値の理由 (秘匿・該当なし) を特定。最終年が47県そろえば independent、そろわなければ年の古い県版は作らない",
+        "command": "npm run estat:expansion-audit"
+      }
+    }
+  ],
+  "indicatorCandidates": [
+    {
+      "slug": "ambulance-dispatch-count",
+      "decision": "hold",
+      "reason": "SSDS K1210 は『救急・救助の現況』(消防庁)・件・暦年計・47県は確認済みだが、この原典名は調査マスタ (surveys.json) と原典名対応 (source-names.json) に無く、検査は『調査未解決』。出典を登録する survey-curator の作業が先。既存の年間救急出動件数 (人口千人当たり・I11201=K1210/A1101) の分子で、件数と千人当たりは別の量なので統合ではなく独立候補",
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/K",
+          "retrievedAt": "2026-12-17",
+          "note": "K1210 救急出動件数・件・暦年計・救急・救助の現況 (総務省消防庁)"
+        },
+        {
+          "url": "data/estat/expansion-audit.json",
+          "retrievedAt": "2026-12-17",
+          "note": "0000010111|K1210 の issues = 調査未解決 (year 2023)"
+        }
+      ],
+      "recheck": {
+        "condition": "『救急・救助の現況』が surveys.json と source-names.json に登録され、estat:expansion-audit の issues が空になったら adopt",
+        "command": "npm run estat:expansion-audit"
+      }
+    },
+    {
+      "slug": "average-household-members",
+      "decision": "hold",
+      "mergeInto": [
+        "average-persons-per-general-household"
+      ],
+      "reason": "既存 average-persons-per-general-household (一般世帯の平均人員=一般世帯人員/一般世帯数・国勢調査・1980〜2020・47県・人) が同じ量の可能性が高く、新規にすると重複する独立 URL が増える。ただし 0003414255 の cdTab=1390 の名称・分母をこの環境の表メタで確認できていないため統合とは断定しない",
+      "evidence": [
+        {
+          "url": "https://storage.stats47.jp/app/stats/average-persons-per-general-household/values.json",
+          "retrievedAt": "2026-12-17",
+          "note": "既存系列は 1980〜2020 の9時点で 47県・単位人 (2020 を含む)"
+        },
+        {
+          "url": "data/metrics/average-persons-per-general-household.ts",
+          "retrievedAt": "2026-12-17",
+          "note": "出典 0000010201 #A06102 (計算式 一般世帯人員/一般世帯数)"
+        }
+      ],
+      "recheck": {
+        "condition": "表 0003414255 のメタで cdTab=1390 が『一般世帯の1世帯当たり人員』で分母が一般世帯数と確認でき、2020 の値が既存と一致すれば merge。分母や総数軸が違えば adopt",
+        "command": "npm run estat:catalog:search -- 0003414255"
+      }
+    },
+    {
+      "slug": "average-job-tenure",
+      "decision": "adopt",
+      "reason": "表 0003426933 (賃金構造基本統計調査・一般労働者・2020〜2023) の tab=02 勤続年数(年)・男女計・年齢計・企業規模計(10人以上)・産業計 で 47県。同じ表の tab=10 を既存の男性所定内給与額 等が使い、tab 1〜13 が一般労働者の側 (gender-wage-gap の説明)。勤続年数の既存 metric は無い。平均値なので分母や総数の問題は無い",
+      "evidence": [
+        {
+          "url": "data/estat/meta/0003426933.json",
+          "retrievedAt": "2026-12-17",
+          "note": "tab 02 勤続年数・年 / cat01=01 男女計 / cat02=01 年齢計 / cat03=01 企業規模計 / cat04=01 産業計 / area 47 / time 2020〜2023"
+        },
+        {
+          "url": "data/metrics/gender-wage-gap.ts",
+          "retrievedAt": "2026-12-17",
+          "note": "同じ表の一般労働者 (短時間労働者ではない) を既存が使用"
+        }
+      ],
+      "recheck": {
+        "condition": "config 生成時に tab=02 の 47県×各年の充足を validate:years で確認 (availability 台帳に tab=02 の問い合わせは未収録)。欠ける年は範囲から外す",
+        "command": "npm run validate:years"
+      }
+    }
+  ],
+  "finance": {
+    "basis": {
+      "statement": "社会・人口統計体系の財政の項目は地方財政状況調査の普通会計 (特別区を市に含め、一部事務組合を含む)。(3) 市町村別財政の合計と (4) 都道府県財政と市町村別財政合計の総計は、地方公共団体相互間の重複額を控除していない単純合計額。純計ではない",
+      "noteText": "市町村の普通会計の単純合計で、都道府県と市町村などの間の重複額は控除していない (地方財政の純計ではない)",
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/D",
+          "retrievedAt": "2026-12-17",
+          "note": "D分野 財政の冒頭: 集計単位 (1)都道府県別 (2)市町村別 (3)市町村別財政の合計 (4)都道府県財政と市町村別財政合計の総計。(3)(4) は重複額を控除しない単純合計。一般財源の定義は『地方財政の純計額では都道府県と市町村の重複額として控除される』と書き、純計と別の集計であることを示す"
+        }
+      ],
+      "reproduction": "未実施: 1 年分の県別値と市町村値の合計の突き合わせには非公開 R2 の表 0000010104・0000020204 の写しが要る。記録済みの 3〜7% の差の原因は未確認のままで、差率から純計とは推測しない"
+    },
+    "items": [
+      {
+        "id": "0000010104|D2209",
+        "title": "一般財源（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D2210",
+        "title": "投資的経費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3201",
+        "title": "歳入決算総額（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320102",
+        "title": "地方譲与税（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320103",
+        "title": "利子割交付金（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320104",
+        "title": "ゴルフ場利用税交付金（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320105",
+        "title": "特別地方消費税交付金（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320106",
+        "title": "自動車取得税交付金（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320107",
+        "title": "軽油引取税交付金（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320109",
+        "title": "交通安全対策特別交付金（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320110",
+        "title": "分担金及び負担金（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320111",
+        "title": "使用料（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320113",
+        "title": "国庫支出金（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320115",
+        "title": "県支出金（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320116",
+        "title": "財産収入（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320117",
+        "title": "寄附金（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320118",
+        "title": "繰入金（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320119",
+        "title": "繰越金（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320120",
+        "title": "諸収入（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320122",
+        "title": "地方特例交付金（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320123",
+        "title": "地方消費税交付金（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320124",
+        "title": "自動車税環境性能割交付金（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203001",
+        "title": "歳出決算総額（市町村財政・東京都分含む）",
+        "decision": "hold",
+        "reason": "東京都分を含む集計で、都道府県財政と市町村別財政のどの範囲の合計かを定義の文面から確定できない。記録済みの 3〜7% の差も原因未確認",
+        "recheck": {
+          "condition": "非公開 R2 の表の写しを読める環境で、1 年分の東京都の値と、都道府県財政・市町村別財政の各値の関係を再現できたら noted にする",
+          "command": "npm run estat:expansion-audit"
+        }
+      },
+      {
+        "id": "0000010104|D320301",
+        "title": "議会費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320302",
+        "title": "総務費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203031",
+        "title": "社会福祉費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203032",
+        "title": "老人福祉費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203033",
+        "title": "児童福祉費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203035",
+        "title": "災害救助費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203042",
+        "title": "保健衛生費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203043",
+        "title": "保健所費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203044",
+        "title": "清掃費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320305",
+        "title": "労働費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203051",
+        "title": "失業対策費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320306",
+        "title": "農林水産業費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320307",
+        "title": "商工費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203082",
+        "title": "道路橋りょう費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203085",
+        "title": "都市計画費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203086",
+        "title": "住宅費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320309",
+        "title": "消防費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203099",
+        "title": "消防費（東京都・市町村財政合計）",
+        "decision": "hold",
+        "reason": "東京都分を含む集計で、都道府県財政と市町村別財政のどの範囲の合計かを定義の文面から確定できない。記録済みの 3〜7% の差も原因未確認",
+        "recheck": {
+          "condition": "非公開 R2 の表の写しを読める環境で、1 年分の東京都の値と、都道府県財政・市町村別財政の各値の関係を再現できたら noted にする",
+          "command": "npm run estat:expansion-audit"
+        }
+      },
+      {
+        "id": "0000010104|D3203102",
+        "title": "小学校費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203103",
+        "title": "中学校費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203104",
+        "title": "高等学校費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203105",
+        "title": "特別支援学校費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203106",
+        "title": "幼稚園費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203107",
+        "title": "社会教育費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D3203108",
+        "title": "保健体育費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320311",
+        "title": "災害復旧費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320312",
+        "title": "公債費（市町村財政）（目的別歳出内訳）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320401",
+        "title": "人件費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320402",
+        "title": "物件費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320403",
+        "title": "維持補修費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320405",
+        "title": "補助費等（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320406",
+        "title": "普通建設事業費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320407",
+        "title": "災害復旧事業費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320408",
+        "title": "失業対策事業費（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320409",
+        "title": "公債費（市町村財政）（性質別歳出内訳）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320410",
+        "title": "積立金（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320411",
+        "title": "投資及び出資金（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D320412",
+        "title": "貸付金（市町村財政）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D4201",
+        "title": "住民税（都道府県，市町村財政合計）",
+        "decision": "noted"
+      },
+      {
+        "id": "0000010104|D4202",
+        "title": "固定資産税（都道府県，市町村財政合計）",
+        "decision": "noted"
+      }
+    ]
+  }
+}
