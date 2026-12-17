@@ -28,7 +28,7 @@ export const generalPerinatalCenterCount: MetricConfig = {
         "accessedAt": "2026-09-10",
         "extraction": "固定SHAの公式原典を読み、都道府県名・県数47・重複・欠測・非負値を検査。列の母集団を保持して各県値を抽出。",
         "verification": "{\"prefectures\":47,\"facilityRows\":411,\"addressPrefectureMatches\":408,\"addressPrefectureOmitted\":3,\"sourceNationalMatches\":2} 全国計:113",
-        "restore": "node --env-file=apps/web/.env.development --import tsx .claude/scripts/themes/ingest-perinatal-heritage.mjs --write-local",
+        "restore": "node --env-file=apps/web/.env.development --import tsx packages/ops/src/themes/ingest-perinatal-heritage.mjs --write-local",
         "pdfUrl": "https://www.mhlw.go.jp/content/10800000/001712292.pdf"
       }
     }

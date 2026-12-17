@@ -31,11 +31,11 @@ export const studentsRequiringJapaneseInstruction: MetricConfig = {
         dataYear: "令和7年度（2025年5月1日現在）",
         accessedAt: "2026-08-29",
         extraction:
-          "PDF物理ページ10・15をpdftotext -layoutで抽出し、都道府県行の令和7年度合計列を読み、外国籍と日本国籍を合算。抽出スクリプト: .claude/scripts/data/fetch-japanese-instruction-students.mjs",
+          "PDF物理ページ10・15をpdftotext -layoutで抽出し、都道府県行の令和7年度合計列を読み、外国籍と日本国籍を合算。抽出スクリプト: packages/ops/src/data/fetch-japanese-instruction-students.mjs",
         verification:
           "両表を各47都道府県抽出。外国籍全国計73,313人、日本国籍全国計11,446人、合算84,759人が公表合計と一致。PDF SHA-256 c94028f6385bfa735095d796c70adf85804a7e342b64d1d57e1aa84e06f4bedc。",
         restore:
-          "node .claude/scripts/data/fetch-japanese-instruction-students.mjs --check でPDFのhash、47都道府県、全国計を再検証。--write-localで.local/r2へ生成。",
+          "node packages/ops/src/data/fetch-japanese-instruction-students.mjs --check でPDFのhash、47都道府県、全国計を再検証。--write-localで.local/r2へ生成。",
       },
     },
     displayName: "文部科学省",

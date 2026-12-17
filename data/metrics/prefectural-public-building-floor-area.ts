@@ -36,7 +36,7 @@ export const prefecturalPublicBuildingFloorArea: MetricConfig = {
         verification:
           "47県の行政財産計166907556㎡＋普通財産計8935926㎡＝175843482㎡。各県内訳・前年度末＋年度増減＝当年度末、全国合計を検査。CSVとXLSXの1794行16列を全セル照合。",
         restore:
-          "node --import tsx .claude/scripts/themes/ingest-prefectural-buildings.mjs --write-local",
+          "node --import tsx packages/ops/src/themes/ingest-prefectural-buildings.mjs --write-local",
         sourceUnit: "㎡",
         geography:
           "都道府県が報告する公有財産。所在地県の全所有者建物ではない。",

@@ -37,7 +37,7 @@ export const heatstrokeEmergencyTransportsPer100k: MetricConfig = {
         "accessedAt": "2026-11-15",
         "extraction": "非公開R2の原本manifestと全原本をSHA-256照合して復元し、fetch recipeで正規化。展開の台帳 open-data.expansion の該当候補のslice・aggregation・denominatorTimeで47県を集計。stats47による加工。",
         "verification": "台帳のverification（表SHA-256・選択7191行・47県・値域54.07920580574862〜128.3965390536376人/10万人）と照合。分母の公開R2観測値もSHA-256と2025年の地域・単位を照合。",
-        "restore": "node .claude/scripts/open-data/ingest-metric.mjs --metric heatstroke-emergency-transports-per-100k --write-local --out /tmp/heatstroke-emergency-transports-per-100k.json（CIは非公開R2から復元。手元の原本を使う場合は --local-source を追加）"
+        "restore": "node packages/ops/src/open-data/ingest-metric.mjs --metric heatstroke-emergency-transports-per-100k --write-local --out /tmp/heatstroke-emergency-transports-per-100k.json（CIは非公開R2から復元。手元の原本を使う場合は --local-source を追加）"
       }
     },
     "displayName": "消防庁「熱中症による救急搬送状況」",

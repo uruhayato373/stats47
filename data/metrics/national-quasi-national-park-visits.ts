@@ -36,7 +36,7 @@ export const nationalQuasiNationalParkVisits: MetricConfig = {
         verification:
           '47県欠測0・県別合計保存・原表県別177セルを各1回使用。全国国立336140千人＋国定256623千人＝592763千人。概要PDFの万人単位公表値へ丸め一致。',
         restore:
-          'node --import tsx .claude/scripts/themes/ingest-parks-childcare.mjs --write-local',
+          'node --import tsx packages/ops/src/themes/ingest-parks-childcare.mjs --write-local',
         sourceUnit: '千人',
         geography: '原表の都道府県別公園利用者数',
         periodStart: '2024-01-01',

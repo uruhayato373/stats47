@@ -30,7 +30,7 @@ export const roadBridgeConditionIvCount: MetricConfig = {
         "accessedAt": "2026-09-10",
         "extraction": "SHA256を固定した公式PDFをpdftotext -layoutで抽出。施設所在地の都道府県名で47行を識別し、合計・区分Ⅰ/Ⅱ/Ⅲ/Ⅳの5列を整数のまま読む。",
         "verification": "47県に欠測・重複なし。47県と全国それぞれでⅠ+Ⅱ+Ⅲ+Ⅳ=診断済総数、5列全ての47県合計が全国公表値と一致。全国725,525橋、Ⅲ50,434橋・Ⅳ612橋。",
-        "restore": "node --import tsx .claude/scripts/themes/ingest-road-maintenance.mjs --write-local"
+        "restore": "node --import tsx packages/ops/src/themes/ingest-road-maintenance.mjs --write-local"
       }
     }
   },

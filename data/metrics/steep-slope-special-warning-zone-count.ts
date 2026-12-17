@@ -28,7 +28,7 @@ export const steepSlopeSpecialWarningZoneCount: MetricConfig = {
         "accessedAt": "2026-09-10",
         "extraction": "SHA固定の原表PDFをpdftotext -layoutで読み、県名で47県を識別。右側参考欄を除いた指定区域の8列を抽出。",
         "verification": "47県の欠測・重複なし、各県の3現象合計と総計が一致。全47県の各列合計が原表全国合計と一致。特別警戒は警戒の内数。",
-        "restore": "node --import tsx .claude/scripts/themes/ingest-landslide-designations.mjs --write-local"
+        "restore": "node --import tsx packages/ops/src/themes/ingest-landslide-designations.mjs --write-local"
       }
     }
   },

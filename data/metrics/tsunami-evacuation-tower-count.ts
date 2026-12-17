@@ -40,7 +40,7 @@ export const tsunamiEvacuationTowerCount: MetricConfig = {
         "accessedAt": "2026-09-10",
         "extraction": "専用ingesterの原典URL・SHA256一覧からPDFを取得し、pdftotext -layoutで県別表を抽出。県番号・県名・数値40県と対象外7県を照合し、対象外はnullを維持。",
         "verification": "両年とも47行、40県の数値と7県の対象外集合が一致。市区町村表の675/678団体の合算が全40県と全国計に一致。2021年15,304/502棟、2023年14,726/550棟。2023年は2024-08-05訂正版。",
-        "restore": "node --import tsx .claude/scripts/themes/ingest-tsunami-evacuation.mjs --write-local"
+        "restore": "node --import tsx packages/ops/src/themes/ingest-tsunami-evacuation.mjs --write-local"
       }
     }
   },

@@ -36,7 +36,7 @@ export const childcareApplicants: MetricConfig = {
         verification:
           '1,741市区町村一意、47県欠測0、全国2765235人。60申込欄＋28定員欄の県計＝全国。別XLSX県47＋独立市82の重複なし集計と利用者・定員・待機数を照合し、PDF15頁の全県4系列と一致。',
         restore:
-          'node --import tsx .claude/scripts/themes/ingest-parks-childcare.mjs --write-local',
+          'node --import tsx packages/ops/src/themes/ingest-parks-childcare.mjs --write-local',
         sourceUnit: '人',
         geography: '報告市区町村の所属都道府県（市区町村報告の単純積上げ）',
         periodStart: '2025-04-01',
