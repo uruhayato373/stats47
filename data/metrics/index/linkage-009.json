@@ -2,6 +2,1276 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "fishery-species-catch-snow-crab",
+      "pageId": "ranking:fishery-species-catch-snow-crab",
+      "title": "ズワイガニ漁獲量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003238633",
+          "filters": {
+            "cdCat01": "0880"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003216642",
+          "filters": {
+            "cdCat01": "063"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003322129",
+          "filters": {
+            "cdCat01": "063"
+          },
+          "years": [
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001803958",
+          "filters": {
+            "cdCat01": "063"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004043248",
+          "filters": {
+            "cdCat02": "1065"
+          },
+          "years": [
+            2023
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003238633",
+          "cdCat01": "0880"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003216642",
+                "cdCat01": "063"
+              }
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003322129",
+                "cdCat01": "063"
+              }
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001803958",
+                "cdCat01": "063"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name",
+                "coverage": "coastal"
+              }
+            },
+            {
+              "years": [
+                2023
+              ],
+              "estatParams": {
+                "statsDataId": "0004043248",
+                "cdCat02": "1065"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name",
+                "coverage": "coastal"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "bbb979c3d8e59512"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:fishery-species-prefecture-specialty",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:fishery-species-catch-snow-crab",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:fishery-marine",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "fishery-marine"
+      ]
+    },
+    {
+      "metricKey": "fishery-species-catch-tuna",
+      "pageId": "ranking:fishery-species-catch-tuna",
+      "title": "マグロ類漁獲量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003238633",
+          "filters": {
+            "cdCat01": "0120"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003216642",
+          "filters": {
+            "cdCat01": "003"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003322129",
+          "filters": {
+            "cdCat01": "003"
+          },
+          "years": [
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001803958",
+          "filters": {
+            "cdCat01": "003"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004043248",
+          "filters": {
+            "cdCat02": "1003"
+          },
+          "years": [
+            2023
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003238633",
+          "cdCat01": "0120"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003216642",
+                "cdCat01": "003"
+              }
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003322129",
+                "cdCat01": "003"
+              }
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001803958",
+                "cdCat01": "003"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name",
+                "coverage": "coastal"
+              }
+            },
+            {
+              "years": [
+                2023
+              ],
+              "estatParams": {
+                "statsDataId": "0004043248",
+                "cdCat02": "1003"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name",
+                "coverage": "coastal"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "04e615d8cf12e013"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:bonito-catch-prefecture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fish-catch-vs-consumption-prefecture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:fishery-species-catch-tuna",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:fishery-marine",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "fishery-marine"
+      ]
+    },
+    {
+      "metricKey": "fishery-species-catch-yellowtail",
+      "pageId": "ranking:fishery-species-catch-yellowtail",
+      "title": "ブリ類漁獲量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003238633",
+          "filters": {
+            "cdCat01": "0430"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003216642",
+          "filters": {
+            "cdCat01": "034"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003322129",
+          "filters": {
+            "cdCat01": "034"
+          },
+          "years": [
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001803958",
+          "filters": {
+            "cdCat01": "034"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004043248",
+          "filters": {
+            "cdCat02": "1034"
+          },
+          "years": [
+            2023
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003238633",
+          "cdCat01": "0430"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003216642",
+                "cdCat01": "034"
+              }
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003322129",
+                "cdCat01": "034"
+              }
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001803958",
+                "cdCat01": "034"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name",
+                "coverage": "coastal"
+              }
+            },
+            {
+              "years": [
+                2023
+              ],
+              "estatParams": {
+                "statsDataId": "0004043248",
+                "cdCat02": "1034"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name",
+                "coverage": "coastal"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "bbb15d22a338d3f9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:fish-catch-vs-consumption-prefecture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:fishery-species-catch-yellowtail",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:fishery-marine",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "fishery-marine"
+      ]
+    },
+    {
+      "metricKey": "fishery-workers",
+      "pageId": "ranking:fishery-workers",
+      "title": "漁業就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C3125"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C3125"
+        },
+        "derived": false,
+        "configHash": "67c3c256eb5631e1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:fishery-marine",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:fishery-catch-aquaculture-shift",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fishery-workers-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:fishery-workers",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:fishery-marine",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "fishery-marine"
+      ]
+    },
+    {
+      "metricKey": "fishery-workers-coastal-offshore",
+      "pageId": "ranking:fishery-workers-coastal-offshore",
+      "title": "沿岸・沖合・遠洋別漁業就業者数（計）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003262278",
+          "filters": {
+            "cdCat01": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003262278",
+          "cdCat01": "100"
+        },
+        "derived": false,
+        "configHash": "bf5bd4188699d44b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishery-workers-coastal-offshore",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fishing-port-count",
+      "pageId": null,
+      "title": "漁港数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "ksjDataId": "C09",
+          "ksjVersion": "06"
+        },
+        "fetcherKey": "mlit_ksj",
+        "configHash": "3b5ebf0bdcfc42e4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:fishing-port-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fishing-port-count-by-type",
       "pageId": "ranking:fishing-port-count-by-type",
       "title": "漁港数（漁港種類計）",
@@ -2523,6 +3793,30 @@
       "themes": []
     },
     {
+      "metricKey": "flood-zone-population-share",
+      "pageId": null,
+      "title": "洪水浸水想定区域に住む人口の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://stats47.jp/geo/population-flood-risk"
+        },
+        "fetcherKey": "manual",
+        "configHash": "35aec441e462549c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:flood-zone-population-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "floor-area-new-owner-dwelling",
       "pageId": "ranking:floor-area-new-owner-dwelling",
       "title": "着工新設持ち家住宅の床面積",
@@ -4062,6 +5356,17 @@
           "filters": {
             "cdCat01": "#L02411"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002070003",
+          "filters": {
+            "cdTab": "01",
+            "cdCat02": "03"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4070,8 +5375,32 @@
           "statsDataId": "0000010212",
           "cdCat01": "#L02411"
         },
-        "derived": false,
-        "configHash": "c67c79dead175791"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0002070003",
+                "cdCat02": "03",
+                "cdTab": "01"
+              },
+              "axisRatio": {
+                "axis": "cat01",
+                "numeratorCodes": [
+                  "060"
+                ],
+                "denominatorCodes": [
+                  "059"
+                ]
+              },
+              "areaRemap": "kakei-capital-city"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ef36ac1ba86a9b9e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5914,6 +7243,18 @@
           "filters": {
             "cdCat01": "A1700"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004066049",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5922,8 +7263,23 @@
           "statsDataId": "0000010101",
           "cdCat01": "A1700"
         },
-        "derived": false,
-        "configHash": "d7c911cd7ad4fdc2"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004066049",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "20b6f8165fc93719"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13245,654 +14601,6 @@
         }
       ],
       "themes": []
-    },
-    {
-      "metricKey": "funeral-expense-consumption-expenditure",
-      "pageId": "ranking:funeral-expense-consumption-expenditure",
-      "title": "葬儀関係費消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "100150040",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "100150040",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "182cf0bb45d14724"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:funeral-expense-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "furikake-consumption-expenditure",
-      "pageId": "ranking:furikake-consumption-expenditure",
-      "title": "ふりかけ消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010720140",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010720140",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "5f3612a19234912a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:fukui-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:furikake-expenditure-ranking",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:furikake-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "furniture-household-expenditure-total",
-      "pageId": "ranking:furniture-household-expenditure-total",
-      "title": "家具・家事用品費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "040000000",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "040000000",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "4b2c1d920f70b04d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:furniture-household-expenditure-total-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:furniture-household-expenditure-total",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "furniture-household-goods-budget-share-kakei",
-      "pageId": "ranking:furniture-household-goods-budget-share-kakei",
-      "title": "消費支出に占める家具・家事用品の割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0002070003",
-          "filters": {
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0002070003",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city",
-          "axisRatio": {
-            "axis": "cat01",
-            "numeratorCodes": [
-              "112"
-            ],
-            "denominatorCodes": [
-              "059"
-            ]
-          }
-        },
-        "derived": true,
-        "configHash": "0f5e081d4015a9c0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:household-food-spending",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:furniture-household-goods-budget-share-kakei",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:household-food-spending",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "household-food-spending"
-      ]
-    },
-    {
-      "metricKey": "furniture-household-goods-expenditure-ratio-multi-person-households",
-      "pageId": "ranking:furniture-household-goods-expenditure-ratio-multi-person-households",
-      "title": "家具・家事用品費割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010212",
-          "filters": {
-            "cdCat01": "#L02414"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010212",
-          "cdCat01": "#L02414"
-        },
-        "derived": false,
-        "configHash": "5d60bfa3d8d18c9c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:furniture-household-goods-expenditure-ratio-multi-person-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "furniture-household-service-consumption-expenditure",
-      "pageId": "ranking:furniture-household-service-consumption-expenditure",
-      "title": "家具・家事用品関連サービス消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "040600030",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "040600030",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "45e94c5f07370408"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:furniture-household-service-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "furusato-donation-amount-prefecture",
-      "pageId": "ranking:furusato-donation-amount-prefecture",
-      "title": "ふるさと納税受入額",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.soumu.go.jp/main_content/001084989.xlsx"
-        },
-        "fetcherKey": "manual",
-        "configHash": "3a13f6ede4779d2a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:local-finance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:furusato-donation-amount-prefecture",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:local-finance",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "local-finance"
-      ]
     }
   ]
 }

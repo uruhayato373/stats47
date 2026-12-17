@@ -1,0 +1,12 @@
+{
+  "kind": "metric",
+  "metricKeys": [
+    "suicides-per-100k"
+  ],
+  "source": "r2:app/stats/suicides-per-100k/values.json",
+  "year": "1975-2023",
+  "unit": "人/10万人",
+  "formula": "各年の47都道府県の値の単純平均（小数1桁）",
+  "chartType": "line",
+  "dataFile": "suicide-timeseries.json"
+}

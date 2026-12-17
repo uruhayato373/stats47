@@ -2,7 +2,7 @@ import { cleanup, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
 import { medicalWorkforceFixture } from '../../lib/__tests__/medical-workforce-fixture';
-import { ThemeMedicalWorkforceClient } from '../ThemeMedicalWorkforceClient';
+import { ThemeMedicalWorkforceClientLazy } from '../ThemeMedicalWorkforceClientLazy';
 import { ThemeMedicalWorkforceSection } from '../ThemeMedicalWorkforceSection';
 
 const mocks = vi.hoisted(() => ({ fetch: vi.fn() }));
@@ -25,7 +25,7 @@ describe('医療人材の取得境界', () => {
     expect(mocks.fetch).toHaveBeenCalledWith(
       'app/themes/healthcare/medical-workforce.json'
     );
-    expect(section.type).toBe(ThemeMedicalWorkforceClient);
+    expect(section.type).toBe(ThemeMedicalWorkforceClientLazy);
   });
   it('取得失敗時は確認できる状態だけを表示する', async () => {
     mocks.fetch.mockRejectedValue(new Error('unavailable'));

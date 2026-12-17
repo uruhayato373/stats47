@@ -316,6 +316,41 @@ describe("MetricSwitcherPanel — 2 軸 (単位が混在するグループ)", ()
     expect(readChartData().rightUnit).toBeUndefined();
   });
 
+  it("数値タイルが兆円に寄せた指標は、推移の軸と値も兆円で描く (#1372)", async () => {
+    const scale = { unit: "兆円", factor: 1e-6, decimals: 1 };
+    fetchMock.mockResolvedValue({ points: points([6_000_000, 7_000_000]), source: "area" });
+    render(
+      <MetricSwitcherPanel
+        metrics={[kpi("shipment", { unit: "百万円", displayScale: scale }), kpi("added", { unit: "百万円", displayScale: scale })]}
+        defaultCheckedKeys={["shipment", "added"]}
+        tabLabels={{}}
+        selectedPrefectureCode="01000"
+        areaName="北海道"
+      />,
+    );
+    await waitFor(() => expect(chartedKeys()).toEqual(["shipment", "added"]));
+    const data = readChartData();
+    expect(data.unit).toBe("兆円");
+    expect(data.data.map((row: { shipment: number }) => row.shipment)).toEqual([6, 7]);
+  });
+
+  it("同じ軸で寄せ方が違う指標は、元の単位のまま描く (片方だけ倍率が変わらない)", async () => {
+    fetchMock.mockResolvedValue({ points: points([6_000_000, 7_000_000]), source: "area" });
+    render(
+      <MetricSwitcherPanel
+        metrics={[kpi("shipment", { unit: "百万円", displayScale: { unit: "兆円", factor: 1e-6, decimals: 1 } }), kpi("small", { unit: "百万円" })]}
+        defaultCheckedKeys={["shipment", "small"]}
+        tabLabels={{}}
+        selectedPrefectureCode="01000"
+        areaName="北海道"
+      />,
+    );
+    await waitFor(() => expect(chartedKeys()).toEqual(["shipment", "small"]));
+    const data = readChartData();
+    expect(data.unit).toBe("百万円");
+    expect(data.data[1].shipment).toBe(7_000_000);
+  });
+
   it("単位が 1 種なら右軸を作らない (単軸のまま)", async () => {
     renderPanel({ defaultCheckedKeys: ["wage", "unemployment"] });
     await waitFor(() => expect(readChartData().lines).toHaveLength(2));

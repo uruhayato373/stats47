@@ -6,7 +6,7 @@
 # packages/ops/src/daily-task/daily-task.mjs が「時刻を過ぎていて、まだ回していない枠」を選んで回す。
 #
 #   09:00  切れたセッション (a8・kdp・note) の入り直し 1 回 → セッションの事前確認
-#          → (金曜だけ) Google の実ログイン確認 (gsc-login-probe.mjs。土曜の取得の前に入り直せるように) → ローカルの掃除
+#          → (金曜は入り直しの代わりに) 土曜の取得に要るログインの実際の確認 (auth-cli.mjs check) → ローカルの掃除
 #          → 朝の要約
 #          (失敗した GitHub Actions・開いているアラート Issue・期日が来たカード・承認待ちの枚数。読むだけ)
 #
@@ -41,4 +41,6 @@ ENTRY="$REPO/packages/ops/src/daily-task/daily-task.mjs"
 if [ -t 1 ] || [[ " $* " == *" --dry-run "* ]] || [[ " $* " == *" --help "* ]]; then
   exec node "$ENTRY" "$@"
 fi
+# 回っている間だけ眠らせない
+caffeinate -i -w "$$" &
 log_run daily-task node "$ENTRY" "$@"

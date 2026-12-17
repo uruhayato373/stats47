@@ -28,7 +28,7 @@ export const prefecturalEltaxOnlineApplicationRate: MetricConfig = {
         "accessedAt": "2026-09-10",
         "extraction": "ZIPおよびXLSXのSHAを照合し、都道府県シートのコード・県名で47県を確認。原表の総数・オンライン件数・率を抽出。R05の小数比率のみ100倍して%に変換。",
         "verification": "47県欠測・重複なし。利用率は分子・分母と照合。R05の公表丸め率94値とデジタル庁CSVが一致し、2022年度実績と確定。オンライン化は47県の分子・分母がCSVと一致。",
-        "restore": "node --import tsx .claude/scripts/themes/ingest-local-government-dx.mjs --write-local"
+        "restore": "node --import tsx packages/ops/src/themes/ingest-local-government-dx.mjs --write-local"
       }
     }
   },

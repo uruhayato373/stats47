@@ -70,6 +70,12 @@ describe('classifyR2Key: 未登録と bucket の取り違え', () => {
     expect(classifyR2Key(R2_PUBLIC_BUCKET, 'state/psi/psi-batch-2026.json').class).toBe('authoritative');
     expect(classifyR2Key(R2_PUBLIC_BUCKET, 'state/psi/latest.json').class).toBe('regenerable');
     expect(classifyR2Key(R2_PUBLIC_BUCKET, 'state/ads/ga4-affiliate/index.json').class).toBe('regenerable');
+    // cloudflare・url-inspection・search-growth も同じ規約 (2026-12-17 に git から移した)
+    expect(classifyR2Key(R2_PUBLIC_BUCKET, 'state/cloudflare/snapshots/2026-12-16.json').class).toBe('authoritative');
+    expect(classifyR2Key(R2_PUBLIC_BUCKET, 'state/cloudflare/snapshots/latest.json').class).toBe('regenerable');
+    expect(classifyR2Key(R2_PUBLIC_BUCKET, 'state/gsc/url-inspection/2026-12-12.csv').class).toBe('authoritative');
+    expect(classifyR2Key(R2_PUBLIC_BUCKET, 'state/gsc/url-inspection/index.json').class).toBe('regenerable');
+    expect(classifyR2Key(R2_PUBLIC_BUCKET, 'state/search-growth/observations.json').class).toBe('regenerable');
     // page-quality の latest.json は唯一の写し
     expect(classifyR2Key(R2_PUBLIC_BUCKET, 'state/page-quality/latest.json').class).toBe('authoritative');
   });

@@ -101,7 +101,7 @@ export function generateRankingTopPageStructuredData({
       "@type": "ListItem",
       position: index + 1,
       name: item.title,
-      url: `${baseUrl}${hrefFor("ranking", { rankingKey: item.rankingKey })}`,
+      url: `${baseUrl}${hrefFor("ranking", { rankingKey: item.rankingKey }, { followRedirect: false })}`,
     })),
   };
 }
@@ -219,7 +219,7 @@ export function generateRankingPageStructuredData({
   const primarySource = resolvePrimarySource(rankingItem);
   const sourceName = primarySource?.name ?? "e-Stat";
 
-  const url = `${baseUrl}${hrefFor("ranking", { rankingKey: rankingItem.rankingKey })}`;
+  const url = `${baseUrl}${hrefFor("ranking", { rankingKey: rankingItem.rankingKey }, { followRedirect: false })}`;
 
   // descriptionを50文字以上に改善し、ランキングデータの具体的な情報を含める
   const yearLabel = selectedYear ? resolveYearLabel(rankingItem, selectedYear) : "";

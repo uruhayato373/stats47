@@ -154,6 +154,7 @@ headless の経路は語彙を critic の prompt に渡し、`write-blog-headles
 
 - **なぜ**: review.md は公開時に消え、REVISE の review.md は再審で上書きされる。2026-10-07 の 22 本の書き直しでは、
   関連記事の紹介・地域のくくり・相関の向きなど同じ型の指摘が毎回 critic の目視で見つかり、規約にも gate にも戻らなかった。
+- 型ごとに機械の検査があるか、無いなら理由は台帳 `blog.critic-finding-gates` にある。型を足したらここにも足す (テストが漏れを止める)。
 - 格上げの手本: 統計表 ID の取り違えを `stats-table-id-lint.mjs` (blocker) にした例。
 
 ## なぜこのルールがあるか
@@ -507,7 +508,7 @@ HTTP 200 を返し、タイトルだけ「ランキングが見つかりませ�
 |---|---|---|---|
 | ① オフライン (ネットワーク不要) | `apps/web/scripts/lib/internal-link-lint.mjs` | `quality-gate.mjs` (pre-commit + 公開 CI) / `audit-article-structure.mjs` / `audit-published-blog.mjs` | ranking (GONE / KNOWN∪config 外) / category / areas / themes / blog (GONE・呼び元が公開 slug 集合を渡した場合) / municipalities/ranking (公開索引 `data/content/pages/municipality-ranking.json` 外の key・県別は `MUNICIPALITY_PREFECTURE_RANKING_KEYS` 外か 47 県外のコード) → **blocker** |
 | ② live 実測 (週次) | `.claude/scripts/blog/audit-internal-links.mjs` (週次レビューの `npm run weekly:audits` の internal-links) | 土曜の週次レビュー。壊れがあればレビュー本文の課題とバックログへ | 全種別。**KNOWN に載っているが R2 データが無いキー**など①が確定できない壊れ方 |
-| ③ サイト横断 live 実測 (週次) | `.claude/scripts/site/audit-site-links.mjs` (同 workflow) | 同上 | **ページ側コンポーネントが生成するリンク** (タグ・パンくず・サイドバー・県データブックの KPI グリッド等)。記事本文に現れないため①②では原理的に検知できない |
+| ③ サイト横断 live 実測 (週次) | `.claude/scripts/audit/audit-site-links.mjs` (同 workflow) | 同上 | **ページ側コンポーネントが生成するリンク** (タグ・パンくず・サイドバー・県データブックの KPI グリッド等)。記事本文に現れないため①②では原理的に検知できない |
 
 **③ が要る理由 (2026-07-24 実測)**: リンクの大半は article.md ではなくコンポーネントが生成する。
 ③ でしか見つからない壊れが 3 系統あった — 公開記事のタグリンク **1,988 本が 410**

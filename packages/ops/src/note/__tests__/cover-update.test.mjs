@@ -10,12 +10,14 @@ import {
   coverOperationVersion,
   findCoverOperation,
   assertPublicCoverPixels,
+  assertNoLocalizedChange,
   comparePublicCover,
   publishedRevisionAfterArchive,
   coverReviewToken,
   resolveCoverReview,
 } from '../lib/cover-update.mjs';
 import sharp from 'sharp';
+import { readFileSync } from 'node:fs';
 import { currentUrlname, assertAccount } from '../lib/note-session.mjs';
 
 test('browser-authenticated account remains usable when the separate request transport cannot connect', async () => {
@@ -176,9 +178,10 @@ test('note PNG optimization passes, but a different or locally changed image sto
     largeDeltaFraction: 0,
   });
   assert.throws(() => assertPublicCoverPixels(Buffer.alloc(3000, 180), expected), /public image differs/);
+  // A small changed text area is the block gate's job (assertNoLocalizedChange), not the whole-image mean's.
   const changedTextArea = Buffer.from(expected);
-  changedTextArea.fill(150, 0, 60);
-  assert.throws(() => assertPublicCoverPixels(changedTextArea, expected), /public image differs/);
+  changedTextArea.fill(220, 0, 3 * 10 * 32);
+  assert.throws(() => assertNoLocalizedChange(changedTextArea, expected, 10, 100, 3), /block MAE/);
   assert.throws(() => assertPublicCoverPixels(Buffer.alloc(2999), expected), /image channels/);
 });
 test('a newly published cover links to the adopted revision only when delivery and original agree', async () => {
@@ -272,4 +275,35 @@ test('a visual review holds only for the exact adopted file, delivered file and 
     assert.equal(resolveCoverReview({ observed: { ...observed, ...changed }, previous: record }), null);
     assert.throws(() => resolveCoverReview({ observed: { ...observed, ...changed }, token }), /does not match/);
   }
+});
+
+test('real painterly artwork: palette and JPEG delivery of the same cover is accepted, a sibling with other text is not', async () => {
+  // Measured 2026-12-17 on 60 imagegen backgrounds (assets/blog/fullbleed-backgrounds) with the sibling text overlays
+  // below: same image max block MAE 8.8 (256-32 colours), 11.8 (JPEG q70), 42.0 (16 colours, not a delivery note makes);
+  // sibling min 77.0. Whole-image MAE and the share of channels off by 30+ overlap (sibling 2.8-4.5, a 16-colour
+  // copy up to 10.1), so only the block gate may decide.
+  const art = new URL('../../../../../assets/blog/fullbleed-backgrounds/2050-population-flood-exposure.jpg', import.meta.url);
+  const background = await sharp(readFileSync(art)).resize(1280, 670, { fit: 'cover' }).removeAlpha().png().toBuffer();
+  const cover = (kicker, h1, sub) => sharp(background).composite([{ input: Buffer.from(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="670"><rect x="60" y="50" width="560" height="70" rx="35" fill="#fff8d6"/>
+     <text x="90" y="100" font-size="38" font-weight="700" font-family="sans-serif" fill="#2e6b2e">${kicker}</text>
+     <text x="70" y="300" font-size="110" font-weight="900" font-family="sans-serif" fill="#101b4a" stroke="#fff7a8" stroke-width="10" paint-order="stroke">${h1}</text>
+     <rect x="50" y="520" width="700" height="80" rx="40" fill="#3a8a3a"/>
+     <text x="80" y="580" font-size="44" font-weight="700" font-family="sans-serif" fill="#fff">${sub}</text></svg>`) }]).png().toBuffer();
+  const kanto = await cover('Kanto 7 prefectures', 'Each prefecture', 'Rank of 7 Kanto prefectures');
+  const kinki = await cover('Kinki 7 prefectures', 'Each prefecturi', 'Rank of 7 Kinki prefectures');
+  for (const delivered of [
+    await sharp(kanto).png({ palette: true, colours: 256 }).toBuffer(),
+    await sharp(kanto).png({ palette: true, colours: 64 }).toBuffer(),
+    await sharp(kanto).png({ palette: true, colours: 32 }).toBuffer(),
+    await sharp(kanto).jpeg({ quality: 70 }).toBuffer(),
+  ]) { const r = await comparePublicCover(delivered, kanto); assert.equal(r.matched, true, r.reason); }
+  for (const colours of [256, 16]) {
+    const wrong = await comparePublicCover(await sharp(kinki).png({ palette: true, colours }).toBuffer(), kanto);
+    assert.equal(wrong.matched, false, `sibling at ${colours} colours`);
+  }
+  // The case the old gate (MAE > 5 or 30+ share > 1%) wrongly stopped: smooth artwork banded by a coarse palette.
+  const banded = await comparePublicCover(await sharp(background).png({ palette: true, colours: 16 }).toBuffer(), background);
+  assert.equal(banded.matched, true, banded.reason);
+  assert.ok(banded.meanPixelError > 5 && banded.largeDeltaFraction > 0.01, 'fixture reproduces the old false rejection');
 });

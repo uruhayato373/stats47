@@ -106,6 +106,14 @@
       "from": "ranking:total-fertility-rate",
       "to": "blog:fertility-rate-prefecture-gap",
       "relation": "explains"
-    }
+    },
+    { "from": "page:geo-ic-population", "to": "ranking:total-population", "relation": "uses" },
+    { "from": "ranking:total-population", "to": "page:geo-ic-population", "relation": "geo" },
+    { "from": "page:geo-ic-population", "to": "theme:population-dynamics", "relation": "themeContext" },
+    { "from": "theme:population-dynamics", "to": "page:geo-ic-population", "relation": "geo" },
+    { "from": "page:geo-ic-population", "to": "theme:roads", "relation": "themeContext" },
+    { "from": "theme:roads", "to": "page:geo-ic-population", "relation": "geo" },
+    { "from": "page:geo-ic-population", "to": "page:geo-history", "relation": "geo" },
+    { "from": "page:geo-ic-population", "to": "page:geo-map", "relation": "geo" }
   ]
 }

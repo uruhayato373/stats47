@@ -23,6 +23,7 @@
 import { join, resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { LOCK_ENV, acquireAuthLock } from './auth-lock.mjs';
 import { runPreflight } from './session-preflight.mjs';
 import { STATE_LABELS } from './session-states.mjs';
 
@@ -100,6 +101,10 @@ if (process.argv[1] && process.argv[1] === fileURLToPath(import.meta.url)) {
     process.exit(args.includes('--help') ? 0 : 2);
   }
   const root = resolve(option('--root') ?? fileURLToPath(new URL('../../../../', import.meta.url)));
+  const release = acquireAuthLock(root);
+  if (!release) { console.log('別の認証の処理が動いているので、入り直しは試さない'); process.exit(0); }
+  process.env[LOCK_ENV] = '1';
+  process.on('exit', release);
   const outcome = reloginExpired({ root, dryRun: args.includes('--dry-run') });
   console.log(args.includes('--json') ? JSON.stringify(outcome, null, 2) : formatRelogin(outcome));
   process.exit(outcome.ok ? 0 : 1);

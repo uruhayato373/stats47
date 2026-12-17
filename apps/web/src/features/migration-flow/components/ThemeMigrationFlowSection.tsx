@@ -1,6 +1,6 @@
 import { R2_PUBLIC_BASE_URL } from "@/config/site";
 
-import { MigrationFlowSectionClient } from "./MigrationFlowSectionClient";
+import { MigrationFlowSectionClientLazy } from "./MigrationFlowSectionClientLazy";
 
 import type { MigrationFlowData } from "@stats47/migration-flow";
 
@@ -28,5 +28,5 @@ export async function ThemeMigrationFlowSection() {
   } catch {
     // R2 未配置時は client 側の /api/flow フォールバックに任せる
   }
-  return <MigrationFlowSectionClient initialData={initialData} />;
+  return <MigrationFlowSectionClientLazy initialData={initialData} />;
 }

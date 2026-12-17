@@ -9,61 +9,25 @@ import { afterEach, describe, expect, it } from 'vitest';
 import { BLOG_CODEX_BACKGROUND_BY_SLUG } from '../../data/blog-codex-background-catalog';
 import { articleBackgroundAssetPath } from '../blog-article-background';
 import {
-  backgroundRecord,
   blogBackgroundBlockMessage,
-  classifyPublishedBackground,
   decideBlogBackgroundStatus,
   hasGitBackground,
   resolveGitBackgroundSource,
 } from '../blog-background-status';
 import { fullbleedBackgroundAssetPath } from '../blog-fullbleed-background';
 
-// 公開時のサムネイル生成と同じ選択順 (記事固有背景 > 旧カタログ > 公開済み AI 背景の再利用) で、
-// 書き直しでタイトルを変えた記事を push 前に止めることを固定する (2026-10-07 に公開 run で初めて止まった)。
-const base = {
-  slug: 'example',
-  articlePath: 'contents/blog/example/article.md',
-  hasArticleAsset: false,
-  hasCodexCatalog: false,
-  publishedBackground: { source: 'ai', promptHash: 'sha256-current' } as Record<string, unknown>,
-  currentPromptHashes: ['sha256-current', 'sha256-legacy'],
-};
+// 公開時のサムネイル生成と同じ選択順で、背景の無い記事を push 前に止めることを固定する
+// (2026-10-07 に公開 run で初めて止まった)。公開済みの背景が R2 にあっても、git に原本が無ければ通さない。
+const base = { slug: 'example', articlePath: 'contents/blog/example/article.md' };
 
 describe('decideBlogBackgroundStatus', () => {
-  it('git の記事固有背景か旧カタログがあれば、公開済みの背景を見ずに通す', () => {
-    expect(decideBlogBackgroundStatus({ ...base, hasArticleAsset: true, publishedBackground: null }).kind).toBe('article-asset');
-    expect(decideBlogBackgroundStatus({ ...base, hasCodexCatalog: true, publishedBackground: null }).kind).toBe('codex-catalog');
-  });
-
-  it('公開済み AI 背景の promptHash が今の記事 (現行版か旧版) と一致すれば通す', () => {
-    expect(decideBlogBackgroundStatus(base)).toEqual({ kind: 'published-ai', ok: true });
-    const legacy = decideBlogBackgroundStatus({ ...base, publishedBackground: { source: 'ai', promptHash: 'sha256-legacy' } });
-    expect(legacy.ok).toBe(true);
-  });
-
-  it('タイトルを変えて promptHash が外れたら止め、Codex で作る手順を示す', () => {
-    const status = decideBlogBackgroundStatus({ ...base, publishedBackground: { source: 'ai', promptHash: 'sha256-old-title' } });
-    expect(status.kind).toBe('stale-ai');
-    expect(status.ok).toBe(false);
+  it('git の背景があれば通し、無ければ止めて Codex で作る手順を示す', () => {
+    expect(decideBlogBackgroundStatus({ ...base, gitBackground: 'article-asset' })).toEqual({ kind: 'article-asset', ok: true });
+    const status = decideBlogBackgroundStatus({ ...base, gitBackground: null });
+    expect(status).toMatchObject({ kind: 'missing', ok: false });
     expect(status.ok === false && status.message).toContain(
       'request-article --slug example --article contents/blog/example/article.md'
     );
-    expect(status.ok === false && status.message).not.toContain('--ai-background');
-  });
-
-  it('背景が無い・AI 製でない記事は止め、R2 を読めないときは止めずに知らせる', () => {
-    expect(decideBlogBackgroundStatus({ ...base, publishedBackground: null }).kind).toBe('missing');
-    expect(decideBlogBackgroundStatus({ ...base, publishedBackground: { source: 'brand' } }).kind).toBe('missing');
-    expect(decideBlogBackgroundStatus({ ...base, publishedBackground: 'unavailable' })).toMatchObject({ kind: 'unavailable', ok: null });
-  });
-});
-
-describe('backgroundRecord', () => {
-  it('共通 manifest (metadata.background) と旧形式 (background) の両方から背景の記録を取り出す', () => {
-    expect(backgroundRecord({ metadata: { background: { source: 'ai' } } })).toEqual({ source: 'ai' });
-    expect(backgroundRecord({ background: { source: 'ai' } })).toEqual({ source: 'ai' });
-    expect(backgroundRecord({ metadata: {} })).toBeNull();
-    expect(backgroundRecord([])).toBeNull();
   });
 });
 
@@ -133,39 +97,14 @@ describe('resolveGitBackgroundSource', () => {
   });
 });
 
-describe('classifyPublishedBackground', () => {
-  it('公開済みの背景は、AI 製で promptHash が今の記事 (現行版か旧版) と一致するときだけ再利用できる', () => {
-    const hashes = ['sha256-current', 'sha256-legacy', null];
-    expect(classifyPublishedBackground({ source: 'ai', promptHash: 'sha256-current' }, hashes)).toBe('published-ai');
-    expect(classifyPublishedBackground({ source: 'ai', promptHash: 'sha256-legacy' }, hashes)).toBe('published-ai');
-    expect(classifyPublishedBackground({ source: 'ai', promptHash: 'sha256-old-title' }, hashes)).toBe('stale-ai');
-    expect(classifyPublishedBackground({ source: 'ai' }, hashes)).toBe('stale-ai');
-    expect(classifyPublishedBackground({ source: 'brand', promptHash: 'sha256-current' }, hashes)).toBe('missing');
-    expect(classifyPublishedBackground(null, hashes)).toBe('missing');
-  });
-});
-
 describe('blogBackgroundBlockMessage', () => {
-  it('どの呼び出し元にも Codex の記事固有背景の手順を示し、Gemini の経路を示さない', () => {
-    for (const kind of ['missing', 'stale-ai'] as const) {
-      const published = blogBackgroundBlockMessage(kind, 'example');
-      expect(published).toContain('npm run blog-images:codex -- request-article --slug example');
-      expect(published).not.toContain('--article');
-      const draft = blogBackgroundBlockMessage(kind, 'example', {
-        articlePath: 'contents/blog/example/article.md',
-        beforePublish: true,
-      });
-      expect(draft).toContain('request-article --slug example --article contents/blog/example/article.md');
-      expect(draft).toContain('公開時に skip されます');
-      for (const message of [published, draft]) expect(message).not.toMatch(/--ai-background|Gemini/i);
-    }
-  });
-
-  it('push 前の検査が出す文は、この関数が作る文と同じ', () => {
-    const status = decideBlogBackgroundStatus({ ...base, publishedBackground: null });
-    expect(status.ok === false && status.message).toBe(
-      blogBackgroundBlockMessage('missing', base.slug, { articlePath: base.articlePath, beforePublish: true })
-    );
+  it('公開済みの記事と送り箱の記事のどちらにも Codex の手順を示す', () => {
+    const published = blogBackgroundBlockMessage('example');
+    expect(published).toContain('npm run blog-images:codex -- request-article --slug example');
+    expect(published).not.toContain('--article');
+    const draft = blogBackgroundBlockMessage('example', { articlePath: base.articlePath, beforePublish: true });
+    expect(draft).toContain(`request-article --slug example --article ${base.articlePath}`);
+    expect(draft).toContain('公開時に skip されます');
   });
 });
 
@@ -195,11 +134,5 @@ describe('背景の選択と案内文の置き場', () => {
   // manage-blog-codex-backgrounds.ts は request-article の実装そのものなので、使い方の文に名前が出る
   it.each(callers.slice(0, 3))('%s は案内文を自分で持たない', (path) => {
     expect(found(path, /request-article|記事固有背景がありません|AI ?背景が使えません|Mode A/)).toBeNull();
-  });
-
-  it('公開済み AI 背景の promptHash の照合は lib の 1 か所だけにある', () => {
-    for (const path of [...callers, 'apps/web/scripts/lib/blog-ai-background-cache.ts']) {
-      expect(found(path, /\.promptHash\s*[!=]==\s*[.\w]*[pP]romptHash/), path).toBeNull();
-    }
   });
 });

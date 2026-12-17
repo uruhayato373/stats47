@@ -6,6 +6,7 @@ import {
   MUNICIPALITY_THEME_CATALOGS,
   isMunicipalityPrefectureRankingKey,
   forMunicipalityTheme,
+  municipalityMetricGroupsForPrefectureTheme,
   municipalityMetricKeysForPrefectureTheme,
   scopeHrefsForPrefectureTheme,
 } from '@stats47/data-configs/geo-scope';
@@ -15,6 +16,7 @@ import { buildMunicipalityPrefectureRanking, municipalityRankingDisplayTitle } f
 
 import Link from '@/components/atoms/SiteLink';
 import { PageHeader, PageShell, PanelGrid } from '@/components/layout';
+import { SectionHeader } from '@/components/section';
 
 import { getCityRouteContext } from '@/features/area-profile';
 import { getSpecialWardCodes, readMunicipalityRanking } from '@/features/municipalities/server';
@@ -23,6 +25,7 @@ import { ALL_THEMES, isAreaTheme, prefectureCityOptions, MUNICIPALITY_SWITCHER_T
 
 import { UrlPolicy } from '@/lib/url-policy';
 
+import { isCityThemeIndexable } from '@/config/city-theme-index-stage';
 import { AREA_CATEGORY_TO_THEME } from '@/config/legacy-theme-redirects';
 
 import type { Metadata } from 'next';
@@ -35,8 +38,8 @@ interface PageProps {
  * 1 つの市区町村×テーマのページ (2026-10-31 オーナー決定 IA-REGION-THEME-01 の 3 段目)。
  *
  * 都道府県のテーマに対応する市区町村テーマ (`MUNICIPALITY_THEME_FOR_PREFECTURE_THEME`) の指標ごとに、この市区町村の値と、
- * 県内・全国の順位を数値タイルで並べる。約 45,900 ページになるので、最初は noindex でサイトマップにも入れない
- * (人口の多い市から段階的に出す。オーナー決定)。旧 市区町村×分野の URL は middleware が対応するテーマへ 301 する。
+ * 県内・全国の順位を数値タイルで並べる。約 45,900 ページになるので、検索とサイトマップには
+ * 人口の多い市から段階的に出す (範囲は `config/city-theme-index-stage.ts`。オーナー決定)。旧 市区町村×分野の URL は middleware が対応するテーマへ 301 する。
  */
 /**
  * オンデマンド ISR（24時間）。generateStaticParams は **空配列** を返す (キー列を返さない)。
@@ -71,8 +74,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title,
     description: `${context.pref.areaName}${context.cityShortName}の${theme.title}の指標を、県内・全国の順位とあわせて並べます。`,
-    // 約 45,900 ページの中身の薄いページを一度に出さない (オーナー決定 2026-10-31)。人口の多い市から段階的に外す
-    robots: 'noindex, follow',
+    // 人口の多い市から段階的に検索に出す (オーナー決定 2026-10-31・範囲は city-theme-index-stage.ts)
+    robots: isCityThemeIndexable(cityCode, themeSlug) ? 'index, follow' : 'noindex, follow',
     alternates: { canonical: hrefFor('city-theme', { areaCode, cityCode, themeSlug }) },
   };
 }
@@ -110,6 +113,11 @@ export default async function CityThemePage({ params }: PageProps) {
     })
   );
   const metrics = loaded.filter((entry) => entry !== null);
+  const metricByKey = new Map(metrics.map((metric) => [metric.rankingKey, metric]));
+  // 値のある指標だけを、市区町村テーマのまとまりに分ける。まとまりが 1 つのテーマは見出しを出さない (h1 と同じ意味になる)
+  const groups = municipalityMetricGroupsForPrefectureTheme(theme.themeKey)
+    .map((group) => ({ ...group, metrics: group.metricKeys.flatMap((key) => metricByKey.get(key) ?? []) }))
+    .filter((group) => group.metrics.length > 0);
   const prefectureCities = prefectureCityOptions(areaCode);
 
   return (
@@ -133,34 +141,56 @@ export default async function CityThemePage({ params }: PageProps) {
             {context.cityShortName}の値を準備しています。しばらくしてから再度ご確認ください。
           </p>
         ) : (
-          <StatTileGrid>
-            {metrics.map(({ rankingKey, item, values, row, prefectureRank }) => (
-              <StatTile
-                key={rankingKey}
-                label={
-                  <Link
-                    href={
-                      isMunicipalityPrefectureRankingKey(rankingKey)
-                        ? hrefFor('municipality-pref-ranking', { rankingKey, prefCode: areaCode })
-                        : hrefFor('municipality-ranking', { rankingKey })
-                    }
-                    className="hover:underline"
-                  >
-                    {municipalityRankingDisplayTitle(item)}
-                  </Link>
-                }
-                value={row.value.toLocaleString('ja-JP', { maximumFractionDigits: 2 })}
-                unit={formatUnitForDisplay(values.unit) || undefined}
-                meta={[
-                  values.yearName,
-                  prefectureRank ? `県内 ${prefectureRank}位` : null,
-                  `全国 ${row.rank.toLocaleString('ja-JP')}位 / ${values.count.toLocaleString('ja-JP')}`,
-                ]
-                  .filter(Boolean)
-                  .join('・')}
-              />
+          <>
+            {groups.length > 1 && (
+              <nav aria-label="このページの項目" className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
+                {groups.map((group) => (
+                  <a key={group.slug} href={`#${group.slug}`} className="text-primary hover:underline">
+                    {group.title}
+                  </a>
+                ))}
+              </nav>
+            )}
+            {groups.map((group) => (
+              <PanelGrid
+                as="section"
+                key={group.slug}
+                id={group.slug}
+                aria-label={groups.length > 1 ? group.title : undefined}
+                className="scroll-mt-16"
+              >
+                {groups.length > 1 && <SectionHeader title={group.title} hideRule className="mb-0" />}
+                <StatTileGrid>
+                  {group.metrics.map(({ rankingKey, item, values, row, prefectureRank }) => (
+                    <StatTile
+                      key={rankingKey}
+                      label={
+                        <Link
+                          href={
+                            isMunicipalityPrefectureRankingKey(rankingKey)
+                              ? hrefFor('municipality-pref-ranking', { rankingKey, prefCode: areaCode })
+                              : hrefFor('municipality-ranking', { rankingKey })
+                          }
+                          className="hover:underline"
+                        >
+                          {municipalityRankingDisplayTitle(item)}
+                        </Link>
+                      }
+                      value={row.value.toLocaleString('ja-JP', { maximumFractionDigits: 2 })}
+                      unit={formatUnitForDisplay(values.unit) || undefined}
+                      meta={[
+                        values.yearName,
+                        prefectureRank ? `県内 ${prefectureRank}位` : null,
+                        `全国 ${row.rank.toLocaleString('ja-JP')}位 / ${values.count.toLocaleString('ja-JP')}`,
+                      ]
+                        .filter(Boolean)
+                        .join('・')}
+                    />
+                  ))}
+                </StatTileGrid>
+              </PanelGrid>
             ))}
-          </StatTileGrid>
+          </>
         )}
       </PanelGrid>
     </PageShell>

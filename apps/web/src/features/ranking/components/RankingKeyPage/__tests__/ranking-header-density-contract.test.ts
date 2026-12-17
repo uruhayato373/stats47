@@ -102,7 +102,7 @@ describe('ranking header density contract', () => {
     const trendRenderers = findRankingComponentFiles(RANKING_COMPONENT_ROOT)
       .filter((file) => {
         const src = readFileSync(file, 'utf8');
-        return src.includes('<NumericTrendChart') && src.includes('NationalFigure');
+        return src.includes('<TrendChart') && src.includes('NationalFigure');
       })
       .map((file) => path.relative(RANKING_COMPONENT_ROOT, file));
 
@@ -117,7 +117,7 @@ describe('ranking header density contract', () => {
     expect(NATIONAL_AVERAGE_STAT).not.toContain('ChartLegend');
     expect(NATIONAL_AVERAGE_STAT).toContain('<ChartPanel');
     expect(NATIONAL_AVERAGE_STAT).not.toContain('<ChartCard');
-    expect(NATIONAL_AVERAGE_STAT).toContain('showAxes={false}');
+    expect(NATIONAL_AVERAGE_STAT).toContain('axis="years"');
     expect(NATIONAL_AVERAGE_STAT).toContain('tooltipItems=');
     expect(NATIONAL_AVERAGE_STAT).not.toContain('periodChange');
   });

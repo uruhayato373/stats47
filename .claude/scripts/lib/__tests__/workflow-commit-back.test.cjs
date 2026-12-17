@@ -24,7 +24,8 @@ const ROOT = path.resolve(__dirname, '..', '..', '..', '..');
 const WORKFLOW_DIR = path.join(ROOT, '.github/workflows');
 
 // 実 workflow の shell を fixture 上で実行する。R2 書込・生成・本文ゲートだけを stub 化し、
-// 既知の背景不足 (20) とメタデータだけが古い背景 (21) は次の slug へ進み、未知の失敗は公開を止めることを検証する。
+// 既知の背景不足 (20) は次の slug へ進み、未知の失敗は公開を止めることを検証する。
+// 21 (背景のメタデータだけが古い) は c83111c43 (BLOG-BG-PIPELINE-CONSOLIDATE-01) で経路ごと撤去したので、今は未知の失敗として止める側に入る。
 for (const thumbnailExit of [20, 21, 1]) {
   test(`blog publish: thumbnail exit ${thumbnailExit} の公開境界`, () => {
     const dir = fs.mkdtempSync(path.join(tmpdir(), 'stats47-blog-publish-test-'));
@@ -65,15 +66,15 @@ npx() {
         encoding: 'utf8',
         env: { ...process.env, TARGET_SLUGS: 'missing ready', GITHUB_ENV: path.join(dir, 'env'), GITHUB_STEP_SUMMARY: path.join(dir, 'summary'), PUBLISH_LOG: path.join(dir, 'published') },
       });
-      const skips = thumbnailExit === 20 || thumbnailExit === 21;
-      assert.equal(result.status, skips ? 0 : 1, result.stdout + result.stderr);
+      const skips = thumbnailExit === 20;
+      assert.equal(result.status, skips ? 0 : thumbnailExit, result.stdout + result.stderr);
       // 末尾の app/blog 一括 sync にも未完成記事を混入させない。
       assert.equal(fs.existsSync(path.join(dir, '.local/r2/app/blog/missing')), false);
       if (skips) {
         assert.match(fs.readFileSync(path.join(dir, 'published'), 'utf8'), /--prefix app\/blog\/ready/);
         assert.match(fs.readFileSync(path.join(dir, 'env'), 'utf8'), /PUBLISHED= ready/);
         assert.match(fs.readFileSync(path.join(dir, 'env'), 'utf8'), /SKIPPED= missing/);
-        assert.match(fs.readFileSync(path.join(dir, 'summary'), 'utf8'), thumbnailExit === 20 ? /missing.*背景未生成/ : /missing.*背景のメタデータが古い/);
+        assert.match(fs.readFileSync(path.join(dir, 'summary'), 'utf8'), /missing.*背景未生成/);
       } else {
         assert.equal(fs.existsSync(path.join(dir, 'published')), false);
       }

@@ -52,7 +52,6 @@ const rules = [
       relativePath.startsWith('src/components/charts/') ||
       relativePath.startsWith('src/components/stat-charts/') ||
       [
-        'src/features/highway-history/HighwayTimelineMap.tsx',
         'src/features/infra-history/components/InfraHistoryExplorer.tsx',
         'src/features/geo-map/components/GeoSubjectMap.tsx',
         'src/features/geo-questions/components/QuestionMap.tsx',
@@ -91,12 +90,11 @@ const rules = [
     // 連続色の帯 (テンプレート文字列の linear-gradient) も ChartLegend の scale で描く (2026-11-03)
     id: 'legend-swatch-uses-chart-legend',
     message:
-      'Legend swatches and color scales belong to ChartLegend (@/components/charts/ChartLegend, `scale` for gradients). Do not hand-write colored dots with inline backgroundColor or gradient bars.',
+      'Legend swatches and color scales belong to ChartLegend (@stats47/components, `scale` for gradients). Do not hand-write colored dots with inline backgroundColor or gradient bars.',
     // 2026-11-03: 色の class で描いた小さな色見本 (size-2 / h-1 w-5 などに bg-*・border-dashed) も止める
     pattern: /style=\{\{\s*backgroundColor:|`linear-gradient\(|className="[^"]*\b(?:size-[23](?![.\d])|h-1 w-[45]|w-[45] border-t-2)\b[^"]*\b(?:bg-[a-z]|border-dashed)/,
     allow: (relativePath) =>
       [
-        'src/components/charts/ChartLegend.tsx',
         // 数値タイルを押すと系列を出し入れするボタンの色の印 (凡例ではなくボタンの状態)
         'src/features/theme-dashboard/components/MetricStatTile.tsx',
       ].includes(relativePath),
@@ -162,6 +160,15 @@ const rules = [
     message:
       'DashboardCard/LegacyDashboardCard was removed. Use ChartPanel for charts/maps and StatTile for compact KPI (numeric) tiles.',
     pattern: /\b(?:DashboardCard|LegacyDashboardCard)\b/,
+  },
+  {
+    // 同じ役割の部品を 1 つにまとめた (2026-12-17。UI-COMPONENT-CONSOLIDATE-01)。旧名と旧い置き場を戻さない。
+    // 役割と名前の一覧は chart-component-standards.md §2
+    id: 'no-retired-chart-components',
+    message:
+      'These components were merged. Trend line: TrendChart (@/components/charts/TrendChart, `axis`). Numeric tile: StatTile (@/components/surface). Legend: ChartLegend (@stats47/components). Expressway history: link to /geo/history/expressway (@/features/infra-history).',
+    pattern:
+      /\b(?:MiniLineChart|NumericTrendChart|D3ChartLegend|KpiCard(?:Client|Skeleton)?)\b|['"][^'"]*\/ChartLegend['"]|['"][^'"]*\/highway-history\b/,
   },
   {
     id: 'no-legacy-chart-footer',

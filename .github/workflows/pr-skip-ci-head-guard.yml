@@ -15,10 +15,47 @@ name: 🛟 PR head skip-ci guard
 # (https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target#default-policy-for-pull_request_target)。
 # 代わりにリポジトリの squash の本文を PR の説明にした。経緯と対処は .claude/rules/branch-workflow.md。
 # PR のコードは checkout しない。
+#
+# 先頭が skip 指定の記録コミットのときは pull_request の run がそもそも作られず、上の workflow_run も発火しない
+# (CI-SKIPCI-HEAD-BLOCKS-PR-01・2026-10-09 PR #1113・2026-11-18 PR #1285)。2026-11-30 のオーナー判断「同じ head で必須検査を
+# 再起動」に従い、記録コミットを書く workflow (下の一覧) の完了を workflow_run で受け、open な develop→main PR の先頭が
+# skip 指定で、かつその先頭の SHA に pr-quality-check.yml の run が 1 本も無いときだけ、同じ起動 (workflow_dispatch) を行う。
+# workflow_run は GITHUB_TOKEN の push・完了でも発火する見込み (実 CI では未確認。次に記録コミットが先頭を奪ったときに測る)。
+# 一覧は「[skip ci] と git push を持つ workflow」と一致することを pr-skip-ci-head-guard.test.cjs が固定する。
+# 起動した run は PR の先頭と同じ SHA に必須チェックを付けるので、手で push し直さなくてもマージできる。
 
 on:
   workflow_run:
-    workflows: ["🔍 Pull Request Quality Check"]
+    workflows:
+      - "🔍 Pull Request Quality Check"
+      - "🤖 Ranking AI Content / Gemini daily"
+      - "🗂️ Backlog Loop Weekly (バックログ処理 + 行削除)"
+      - "🧭 Backlog Routing Policy (手動・定期実行は停止中)"
+      - "📤 Blog Auto-Publish (develop → R2)"
+      - "☁️ Cloudflare Monthly Snapshot"
+      - "💸 Cloudflare Usage (daily)"
+      - "📈 CTR Improvement Candidates (monthly)"
+      - "🔄 Data Refresh (e-Stat → R2)"
+      - "📚 e-Stat Catalog (monthly)"
+      - "🧮 Enumerate SSDS Indicators (手動・週次は weekly:audits)"
+      - "📈 Fetch weekly metrics (GSC + GA4 + AdSense)"
+      - "🔄 GSC Operations Cycle (weekly)"
+      - "🗺️ KSJ Catalog (monthly)"
+      - "🎨 Data ledgers"
+      - "🖼️ Note body figure ledger"
+      - "Open data source archive (private R2)"
+      - "📸 Instagram scheduled post (daily)"
+      - "🧵 Threads scheduled post (手動・定期実行は停止中)"
+      - "📤 AI Content Publish (develop → R2)"
+      - "📝 Publish Blog Article (contents/blog draft → R2)"
+      - "🧪 Full Quality Suite (weekly)"
+      - "🔎 Search Growth (weekly candidate rebuild)"
+      - "🔎 SEO keyword seven-day cycle"
+      - "📊 SNS Metrics Weekly (Instagram)"
+      - "🧵 Threads posted verification (daily)"
+      - "📰 SNS Weekly Report"
+      - "🗂️ Sync Snapshots → R2"
+      - "Workflow Dispatch Proxy"
     types: [completed]
 
 permissions:
@@ -26,13 +63,12 @@ permissions:
   contents: read
   pull-requests: read
 
-concurrency:
-  group: ${{ github.workflow }}-${{ github.event.workflow_run.head_sha }}
-  cancel-in-progress: true
-
 jobs:
   redispatch-approval-required:
     name: Re-run a quality check left waiting for approval
+    concurrency:
+      group: ${{ github.workflow }}-approval-${{ github.event.workflow_run.head_sha }}
+      cancel-in-progress: true
     if: >-
       github.event_name == 'workflow_run'
       && github.event.workflow_run.event == 'pull_request'
@@ -59,4 +95,41 @@ jobs:
             exit 0
           fi
           echo "先頭 ${HEAD_SHA} の品質チェックが承認待ち。pr-quality-check.yml を develop で起動する (PR #${PR_NUMBER})"
+          gh workflow run pr-quality-check.yml --repo "$REPO" --ref develop -f pr_number="$PR_NUMBER" -f base_sha="$BASE_SHA"
+
+  redispatch-skip-ci-head:
+    name: Start the quality check for a skip-ci record head
+    # 同時に複数の記録 workflow が終わっても、起動の判定は 1 本ずつ行う (後の run が先の起動を見て何もしない)
+    concurrency:
+      group: ${{ github.workflow }}-skip-ci-head
+      cancel-in-progress: false
+    if: >-
+      github.event_name == 'workflow_run'
+      && github.event.workflow_run.name != '🔍 Pull Request Quality Check'
+      && github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 🔁 Dispatch the quality check when the PR head carries a skip-ci token and has no run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          PR=$(gh api "repos/$REPO/pulls?state=open&base=main&head=${REPO%%/*}:develop" --jq '.[0] | select(. != null) | "\(.number) \(.base.sha) \(.head.sha)"')
+          if [ -z "$PR" ]; then
+            echo "open な develop→main の PR が無い。何もしない"
+            exit 0
+          fi
+          read -r PR_NUMBER BASE_SHA PR_HEAD <<<"$PR"
+          # コミットメッセージは判定にだけ使い、シェルの式としては展開しない
+          if ! gh api "repos/$REPO/commits/$PR_HEAD" --jq '.commit.message' | grep -qiE '\[(skip ci|ci skip|no ci|skip actions|actions skip)\]|\*\*\*NO_CI\*\*\*'; then
+            echo "PR #${PR_NUMBER} の先頭 ${PR_HEAD} は skip 指定を持たない。通常の pull_request の run に任せる"
+            exit 0
+          fi
+          RUNS=$(gh api "repos/$REPO/actions/workflows/pr-quality-check.yml/runs?head_sha=${PR_HEAD}&per_page=1" --jq '.total_count')
+          if [ "$RUNS" != "0" ]; then
+            echo "先頭 ${PR_HEAD} には品質チェックの run が既にある (${RUNS} 件)。何もしない"
+            exit 0
+          fi
+          echo "PR #${PR_NUMBER} の先頭 ${PR_HEAD} は skip 指定で品質チェックの run が無い。pr-quality-check.yml を develop で起動する"
           gh workflow run pr-quality-check.yml --repo "$REPO" --ref develop -f pr_number="$PR_NUMBER" -f base_sha="$BASE_SHA"

@@ -44,6 +44,26 @@ export function municipalityMetricKeysForPrefectureTheme(themeKey: string): stri
   return [...new Set(municipalityThemesForPrefectureTheme(themeKey).flatMap((theme) => theme.metricKeys))];
 }
 
+/**
+ * 指標を市区町村テーマのまとまりに分ける (人口動態 = 人口・年齢構成・世帯構成…)。100 を超える指標を見出し無しで並べないため。
+ * 同じ指標は最初のまとまりだけに置く。題の「市区町村の」は、1 つの市区町村のページの見出しでは外す。
+ */
+export function municipalityMetricGroupsForPrefectureTheme(
+  themeKey: string
+): { slug: string; title: string; metricKeys: string[] }[] {
+  const remaining = new Set(municipalityMetricKeysForPrefectureTheme(themeKey));
+  // ページ用に指標を選び直したテーマ (pageSelections) は、選んだ順の 1 つのまとまりのまま出す
+  const selection = selections[themeKey];
+  if (selection?.metricKeys) return [{ slug: themeKey, title: selection.title, metricKeys: [...remaining] }];
+  return municipalityThemesForPrefectureTheme(themeKey)
+    .map((theme) => ({
+      slug: theme.slug,
+      title: theme.title.replace(/^市区町村の/, ''),
+      metricKeys: theme.metricKeys.filter((key) => remaining.delete(key)),
+    }))
+    .filter((group) => group.metricKeys.length > 0);
+}
+
 /** 「全国の市区町村を比べる」ページの slug の一覧 (都道府県のテーマ名。公開中の市区町村テーマを持つもの) */
 export const MUNICIPALITY_THEME_PAGE_SLUGS: readonly string[] = Object.keys(MUNICIPALITY_THEME_FOR_PREFECTURE_THEME).filter(
   (themeKey) => municipalityThemesForPrefectureTheme(themeKey).length > 0

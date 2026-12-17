@@ -343,7 +343,10 @@ jobs:
           )
           # 生成器はキーが同じでも先頭コメントの「最終生成日」を書き換える。その 1 行だけの差分では
           # PR を作らない (2026-10-08 の #1110 は unpublished-blog-slugs.ts の日付 1 行だけの PR だった)。
-          if git diff --quiet -I '最終生成日' -- "${KEY_FILES[@]}" "${DERIVED_FILES[@]}"; then
+          # sitemap-ranking-keys.ts の先頭は「最終生成日」ではなく「生成日:」と、集計した週の 2 行 (集計週・週別 impressions)
+          # を毎回書き換えるので、それらも日付だけの行として除く (「生成日」は「最終生成日」にも当たる。
+          # 件数の行 (和集合: N キー) はキーが変わったときだけ変わるので除かない。CI-TOOLING-FOLLOWUP-04 の追補)。
+          if git diff --quiet -I '生成日' -I '集計週' -I '週別 impressions' -- "${KEY_FILES[@]}" "${DERIVED_FILES[@]}"; then
             echo "ranking / tag keys 差分なし (生成日の行だけの変更を含む) — PR 不要"
             exit 0
           fi

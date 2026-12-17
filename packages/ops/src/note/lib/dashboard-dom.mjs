@@ -8,7 +8,10 @@ export function extractDashboardDom() {
   const summary = {};
   for (const label of ["インプレッション", "ページビュー", "スキ", "コメント", "売上"]) {
     const labels = paragraphs.filter(e => clean(e) === label);
-    const candidates = labels.map(e => [...e.parentElement.parentElement.querySelectorAll("p")].map(clean))
+    // 2026-12 の画面では、合計は押せるボタン (aria-pressed) の中の span に並ぶ。それ以前は p だった。両方を読む
+    const cards = [...(section?.querySelectorAll("button[aria-pressed]") ?? [])]
+      .map(button => [...button.querySelectorAll("*")].filter(e => e.children.length === 0).map(clean).filter(Boolean));
+    const candidates = [...labels.map(e => [...e.parentElement.parentElement.querySelectorAll("p")].map(clean)), ...cards]
       .filter(values => (values.length === 2 || (values.length === 3 && values[2] === "円")) && values[0] === label);
     summary[label] = candidates.length === 1 ? candidates[0][1] : null;
   }

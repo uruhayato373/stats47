@@ -141,7 +141,7 @@ async function main() {
   const generatedAt = new Date().toISOString();
   const pending = [];
   for (const [index, key] of KEYS.entries()) {
-    const config = METRICS_REGISTRY[key];
+    const config = /** @type {any} */ (METRICS_REGISTRY[key]);
     assert.ok(config?.isActive && config.source.kind === 'external' && config.source.fetcherKey === 'manual', `Register metric first: ${key}`);
     assert.deepEqual(config.source.config.nonApplicablePrefectures.codes, NON_APPLICABLE);
     assert.equal(config.source.config.nonApplicablePrefectures.reason, '内閣府調査の対象外（原表明記）');

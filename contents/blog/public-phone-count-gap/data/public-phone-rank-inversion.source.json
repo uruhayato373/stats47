@@ -1,0 +1,34 @@
+{
+  "kind": "calculated",
+  "yKey": "public-phone-count",
+  "year": "x:2024/y:2024",
+  "inputs": [
+    {
+      "rankingKey": "public-phone-count",
+      "year": "2024",
+      "role": "numerator"
+    },
+    {
+      "rankingKey": "japanese-population",
+      "year": "2024",
+      "role": "denominator"
+    },
+    {
+      "rankingKey": "public-phone-count",
+      "year": "2024",
+      "role": "y"
+    }
+  ],
+  "formula": "x = public-phone-count / japanese-population × 100000 (小数1桁) / y = public-phone-count",
+  "axes": {
+    "x": {
+      "year": "2024年",
+      "proof": "manifest"
+    },
+    "y": {
+      "metricKey": "public-phone-count",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

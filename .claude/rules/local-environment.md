@@ -360,8 +360,7 @@ git checkout -- AGENTS.md .claude/design-system/SSOT.md
   (dotfiles PR #1 で実ホームへ修正)。② `link.mjs` は `base.toml` の `model` / `model_reasoning_effort` を毎回 `~/.codex/config.toml` へ上書きするので、
   Mac で Codex デスクトップが選んだモデル (`gpt-6.1-sol` / xhigh) が `gpt-6-astra` / medium に戻る。どちらに揃えるかは未決 (`MAC-FIRST-RUN-01`)。
   また dotfiles は stats47 の `pre-bash-safety` フックが `main` への直 push を止めるので、ブランチ + PR で更新する。
-  launchd には `com.stats47.*` の個別ジョブ 6 本 (scout-asp-weekly / x-verify-posted / measurement-session-refresh /
-  threads-topup / fetch-note-metrics / sns-image-review) があるが、`local-resources.sh install` の掃除ジョブは未登録。
+  launchd の個別ジョブは 2026-12-03 に外し、毎朝と土曜の定例は Claude のスケジュール済みタスクへ集約した (`docs/01_技術設計/06_自動化インベントリ.md`「定期実行の方針」)。
   Mac の `claude mcp list` は cloudflare-docs / chrome-devtools / seo-observability / codex (+ claude.ai コネクタ)。
   dotfiles 適用後は user スコープに filesystem が加わった。Windows 側との名前集合の突合は未実施 (`MAC-FIRST-RUN-01`)。
 
@@ -483,7 +482,7 @@ Claude のスケジュール済みタスク `stats47-daily` (毎朝 `scripts/sch
 2026-12-03 に launchd `com.stats47.daily-task` から移した。旧登録は `daily-task.sh uninstall` で外す)。どちらも毎朝
 日次計測、日次の限定掃除、30日ごとの容量監査を実行する。Mac では別に `git maintenance start` を 1 回実行して
 git自身のcommit-graph・prefetch・incremental repackを登録する (2026-09-14にpackが25個・loose 6,286個まで
-溜まっていた再発防止。履歴は書き換えない)。同日重複・同時実行を避け、上限15分で終了する。
+溜まっていた再発防止。履歴は書き換えない)。同日重複・同時実行を避ける。Mac の日次の枠は各段を 60 分で打ち切る (`packages/ops/src/daily-task/daily-task.mjs` の `STEP_TIMEOUT_MS`)。「15 分で終了」は実装に無い (2026-12-17 に確認)。
 ログイン中かつ端末が稼働できるときの処理であり、電源OFF中は実行されない。通知はCodexの
 「stats47 ローカル資源の点検結果を確認」が結果を読み、新しい異常・意味のある変化・復旧時だけ行う。
 

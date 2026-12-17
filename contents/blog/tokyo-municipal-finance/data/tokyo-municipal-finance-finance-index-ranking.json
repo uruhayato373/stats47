@@ -1,0 +1,364 @@
+{
+  "title": "東京都の市町村別 財政力指数",
+  "subtitle": "2024年度",
+  "label": "財政力指数",
+  "unit": "",
+  "year": "2024",
+  "source": "総務省 地方財政状況調査 (決算カード)",
+  "palette": "blue",
+  "decimalPlaces": 2,
+  "generatedBy": "fetch-municipal-finance.mjs",
+  "data": [
+    {
+      "rank": 1,
+      "areaCode": "13203",
+      "areaName": "武蔵野市",
+      "pref": "武蔵野市",
+      "value": 1.57,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 2,
+      "areaCode": "13206",
+      "areaName": "府中市",
+      "pref": "府中市",
+      "value": 1.26,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 3,
+      "areaCode": "13208",
+      "areaName": "調布市",
+      "pref": "調布市",
+      "value": 1.22,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 4,
+      "areaCode": "13202",
+      "areaName": "立川市",
+      "pref": "立川市",
+      "value": 1.2,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 5,
+      "areaCode": "13204",
+      "areaName": "三鷹市",
+      "pref": "三鷹市",
+      "value": 1.17,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 6,
+      "areaCode": "13224",
+      "areaName": "多摩市",
+      "pref": "多摩市",
+      "value": 1.15,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 7,
+      "areaCode": "13214",
+      "areaName": "国分寺市",
+      "pref": "国分寺市",
+      "value": 1.06,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 8,
+      "areaCode": "13210",
+      "areaName": "小金井市",
+      "pref": "小金井市",
+      "value": 1.02,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 9,
+      "areaCode": "13215",
+      "areaName": "国立市",
+      "pref": "国立市",
+      "value": 1.01,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 10,
+      "areaCode": "13207",
+      "areaName": "昭島市",
+      "pref": "昭島市",
+      "value": 1,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 11,
+      "areaCode": "13303",
+      "areaName": "瑞穂町",
+      "pref": "瑞穂町",
+      "value": 1,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 12,
+      "areaCode": "13211",
+      "areaName": "小平市",
+      "pref": "小平市",
+      "value": 0.95,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 13,
+      "areaCode": "13225",
+      "areaName": "稲城市",
+      "pref": "稲城市",
+      "value": 0.94,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 14,
+      "areaCode": "13209",
+      "areaName": "町田市",
+      "pref": "町田市",
+      "value": 0.93,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 15,
+      "areaCode": "13227",
+      "areaName": "羽村市",
+      "pref": "羽村市",
+      "value": 0.93,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 16,
+      "areaCode": "13212",
+      "areaName": "日野市",
+      "pref": "日野市",
+      "value": 0.91,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 17,
+      "areaCode": "13201",
+      "areaName": "八王子市",
+      "pref": "八王子市",
+      "value": 0.9,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 18,
+      "areaCode": "13229",
+      "areaName": "西東京市",
+      "pref": "西東京市",
+      "value": 0.89,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 19,
+      "areaCode": "13219",
+      "areaName": "狛江市",
+      "pref": "狛江市",
+      "value": 0.81,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 20,
+      "areaCode": "13205",
+      "areaName": "青梅市",
+      "pref": "青梅市",
+      "value": 0.78,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 21,
+      "areaCode": "13222",
+      "areaName": "東久留米市",
+      "pref": "東久留米市",
+      "value": 0.78,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 22,
+      "areaCode": "13220",
+      "areaName": "東大和市",
+      "pref": "東大和市",
+      "value": 0.77,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 23,
+      "areaCode": "13223",
+      "areaName": "武蔵村山市",
+      "pref": "武蔵村山市",
+      "value": 0.77,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 24,
+      "areaCode": "13213",
+      "areaName": "東村山市",
+      "pref": "東村山市",
+      "value": 0.75,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 25,
+      "areaCode": "13218",
+      "areaName": "福生市",
+      "pref": "福生市",
+      "value": 0.71,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 26,
+      "areaCode": "13228",
+      "areaName": "あきる野市",
+      "pref": "あきる野市",
+      "value": 0.69,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 27,
+      "areaCode": "13221",
+      "areaName": "清瀬市",
+      "pref": "清瀬市",
+      "value": 0.66,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 28,
+      "areaCode": "13305",
+      "areaName": "日の出町",
+      "pref": "日の出町",
+      "value": 0.62,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 29,
+      "areaCode": "13308",
+      "areaName": "奥多摩町",
+      "pref": "奥多摩町",
+      "value": 0.27,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 30,
+      "areaCode": "13361",
+      "areaName": "大島町",
+      "pref": "大島町",
+      "value": 0.27,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 31,
+      "areaCode": "13401",
+      "areaName": "八丈町",
+      "pref": "八丈町",
+      "value": 0.27,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 32,
+      "areaCode": "13421",
+      "areaName": "小笠原村",
+      "pref": "小笠原村",
+      "value": 0.25,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 33,
+      "areaCode": "13381",
+      "areaName": "三宅村",
+      "pref": "三宅村",
+      "value": 0.2,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 34,
+      "areaCode": "13364",
+      "areaName": "神津島村",
+      "pref": "神津島村",
+      "value": 0.19,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 35,
+      "areaCode": "13363",
+      "areaName": "新島村",
+      "pref": "新島村",
+      "value": 0.18,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 36,
+      "areaCode": "13307",
+      "areaName": "檜原村",
+      "pref": "檜原村",
+      "value": 0.17,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 37,
+      "areaCode": "13402",
+      "areaName": "青ヶ島村",
+      "pref": "青ヶ島村",
+      "value": 0.16,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 38,
+      "areaCode": "13362",
+      "areaName": "利島村",
+      "pref": "利島村",
+      "value": 0.12,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 39,
+      "areaCode": "13382",
+      "areaName": "御蔵島村",
+      "pref": "御蔵島村",
+      "value": 0.11,
+      "label": "財政力指数",
+      "unit": ""
+    }
+  ]
+}

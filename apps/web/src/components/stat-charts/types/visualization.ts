@@ -61,8 +61,8 @@ export interface MixedChartData {
 /** Treemap/Sunburst 用階層データ（D3形式・HierarchyDataNode 互換） */
 export type HierarchyData = import('@stats47/types').HierarchyDataNode;
 
-/** KPI カード用データ（値 + 前年比） */
-export interface KpiCardData {
+/** 数値タイル用データ（値 + 前年比） */
+export interface StatTileData {
   value: number | null;
   unit: string | null;
   year: string | null;

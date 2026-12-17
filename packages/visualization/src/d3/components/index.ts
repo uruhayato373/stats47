@@ -8,7 +8,6 @@
 export * from "./DivergingChoroplethMap";
 
 // チャートコンポーネント
-export * from "./shared/D3ChartLegend";
 export * from "./BarChart";
 export * from "./BoxplotChart";
 export * from "./BarChartRace";

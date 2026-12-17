@@ -300,6 +300,19 @@ describe("planScatterRefresh", () => {
 });
 
 describe("rebuildScatterData / rebuildScatterSource", () => {
+  it("相関の図 (軸を axes にだけ持つ) も取り直し、axes の年を新しい年にそろえる", () => {
+    const correlation = {
+      kind: "correlation",
+      axes: { x: { metricKey: "vacant-housing-rate", year: "2018年", proof: "values" }, y: { metricKey: "ratio-65-plus", year: "2018年", proof: "values" } },
+    };
+    const plan = planScatterRefresh({ source: correlation, data: scatter2018, valuesByKey: scatterValues });
+    assert.equal(plan.status, planScatterRefresh({ source: scatterSource, data: scatter2018, valuesByKey: scatterValues }).status);
+    const rebuilt = rebuildScatterData(scatter2018, plan, scatterValues);
+    const source = rebuildScatterSource(correlation, plan, { ...rebuilt, pointCount: 3 }, "T");
+    assert.deepEqual([source.axes.x.year, source.axes.y.year], ["2023年", "2023年"]);
+    assert.equal(source.axes.x.proof, "values");
+  });
+
   it("取り直した年の値を元の図の桁に丸めて点を作り、見出しの年・相関係数を作り直す", () => {
     const plan = planScatterRefresh({ source: scatterSource, data: scatter2018, valuesByKey: scatterValues });
     const rebuilt = rebuildScatterData(scatter2018, plan, scatterValues);

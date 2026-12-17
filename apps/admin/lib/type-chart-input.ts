@@ -34,6 +34,7 @@ export interface ArticleMetric {
   key?: string;
   title?: string;
   subtitle?: string;
+  note?: string;
   unit?: string;
   visualization?: unknown;
   category?: string;
@@ -50,9 +51,11 @@ const CAPITAL_CITY_SCOPE = '県庁所在市';
 /**
  * Values of the household survey (家計調査) are those of each prefecture's capital city. The metric states
  * that in its note; its subtitle only tells same-named metrics apart, so the scope is read from the source.
+ * Metrics calculated from the survey (エンゲル係数) have another source, so for them the note's own statement decides.
  */
 const isCapitalCityScope = (metric?: ArticleMetric) =>
-  metric?.source?.kind === 'kakei-chousa' || (typeof metric?.subtitle === 'string' && metric.subtitle.includes(CAPITAL_CITY_SCOPE));
+  metric?.source?.kind === 'kakei-chousa' || (typeof metric?.subtitle === 'string' && metric.subtitle.includes(CAPITAL_CITY_SCOPE)) ||
+  Boolean(metric?.note?.includes('値は都道府県庁所在市'));
 const SEQUENTIAL_DEFAULTS = {
   domain: { mode: 'extent' }, classification: { method: 'continuous' },
   trendDomain: { mode: 'extent' }, comparisonDomain: { mode: 'extent' },
@@ -440,6 +443,9 @@ export function sourceAxisYear(source: Record<string, unknown>, axis: 'x' | 'y',
   const direct = source[`${axis}Year`] ?? shaped(source[axis]) ?? shaped(source[`${axis}Metric`]);
   if (/^\d{4}$/.test(String(direct))) return `${direct}年`;
   const year = String(source.year ?? '');
+  // An axis averaged over several years says so; showing only its last year would misdate the figure.
+  const span = new RegExp(`(?:^|${axis}:)(\\d{4})-(\\d{4})(?=/|$)`).exec(year);
+  if (span) return `${span[1]}〜${span[2]}年${label.includes('年度') ? '度' : ''}平均`;
   const tagged = new RegExp(`${axis}:(\\d{4})`).exec(year)?.[1];
   if (tagged) return `${tagged}年`;
   const pair = /^(\d{4})\/(\d{4})$/.exec(year);

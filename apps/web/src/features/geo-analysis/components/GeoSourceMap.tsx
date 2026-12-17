@@ -2,6 +2,7 @@
 import 'leaflet/dist/leaflet.css';
 import { useEffect, useMemo, useRef, useState } from 'react';
 
+import { ChartLegend } from '@stats47/components';
 import { Button } from '@stats47/components/atoms/ui/button';
 import {
   KSJ_UNCLASSIFIED_COLOR,
@@ -18,7 +19,6 @@ import {
   useMapEvents,
 } from 'react-leaflet';
 
-import { ChartLegend } from '@/components/charts/ChartLegend';
 import {
   GEO_BASEMAP,
   GEO_BASEMAP_SHORELINE_ATTRIBUTION,
@@ -33,6 +33,7 @@ import {
 import { resolveCssColor } from '../lib/resolve-css-color';
 
 
+import type { GeoSourceCombinedView } from '../lib/geo-source-initial-asset';
 import type { GeoSourceField } from '@stats47/data-configs/geo';
 import type { FeatureCollection } from 'geojson';
 
@@ -57,14 +58,16 @@ function useClassColors(classification: KsjAttributeClassification | null) {
 }
 
 function SourceContent({
-  url,
+  urls,
+  combinedView,
   fields,
   classification,
   hiddenCodes,
   onBounds,
   onStatus,
 }: {
-  url: string;
+  urls: readonly string[];
+  combinedView: GeoSourceCombinedView | null;
   fields: GeoSourceField[];
   classification: KsjAttributeClassification | null;
   hiddenCodes: ReadonlySet<string>;
@@ -122,9 +125,10 @@ function SourceContent({
     resizeObserver.observe(container);
     instance.onmessage = ({ data }) => {
       if (data.type === 'ready') {
+        const [west, south, east, north] = combinedView?.extent ?? data.bounds;
         const bounds: L.LatLngBoundsExpression = [
-          [data.bounds[1], data.bounds[0]],
-          [data.bounds[3], data.bounds[2]],
+          [south, west],
+          [north, east],
         ];
         initialBounds = bounds;
         onBounds(bounds);
@@ -148,15 +152,15 @@ function SourceContent({
         error:
           '地図を処理できませんでした。ページを再読み込みし、別の配布区画でもお試しください。',
       });
-    instance.postMessage({ type: 'load', url });
+    instance.postMessage({ type: 'load', urls, maxVisible: combinedView?.maxVisible });
     return () => {
       resizeObserver.disconnect();
       instance.terminate();
       worker.current = null;
     };
-    // The worker and map share this lifecycle; url changes remount the component.
+    // The worker and map share this lifecycle; urls changes remount the component.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [map, url]);
+  }, [map]);
   return (
     <>
       {result && (
@@ -220,12 +224,16 @@ function SourceContent({
   );
 }
 export function GeoSourceMap({
-  url,
+  urls,
+  combinedView = null,
   label,
   fields = [],
   classification = null,
 }: {
-  url: string;
+  /** 描く配布ファイル。ふだんは 1 つ、まとめて見る表示では全ファイル */
+  urls: readonly string[];
+  /** 全ファイルをまとめて描くときの範囲と上限 */
+  combinedView?: GeoSourceCombinedView | null;
   label: string;
   fields?: GeoSourceField[];
   /** 区分の台帳 (`@stats47/gis/mlit-ksj/classifications`)。あれば色分けし、凡例で表示を切り替える */
@@ -278,7 +286,8 @@ export function GeoSourceMap({
             maxZoom={17}
           />
           <SourceContent
-            url={url}
+            urls={urls}
+            combinedView={combinedView}
             fields={fields}
             classification={classification}
             hiddenCodes={hiddenCodes}

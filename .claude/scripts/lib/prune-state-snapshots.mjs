@@ -31,11 +31,7 @@ export const RETENTION_POLICIES = Object.freeze({
     keep: 60,
   },
   // psi の生 JSON は 2026-11-14 に R2 state/psi/ へ移した (git に置かないので寿命も持たない。lib/state-publish.mjs)
-  gsc: {
-    directory: datasetDir("gsc.url-inspection"),
-    pattern: /^\d{4}-\d{2}-\d{2}\.csv$/,
-    keep: 7,
-  },
+  // gsc.url-inspection の詳細 CSV は 2026-12-17 に R2 state/gsc/url-inspection/ へ移した (git に置かないので寿命も持たない)
   "gsc-ui-audits": {
     directory: datasetDir("gsc.ui-audits"),
     pattern: /^\d{4}-\d{2}-\d{2}\.json$/,
@@ -46,11 +42,7 @@ export const RETENTION_POLICIES = Object.freeze({
     pattern: /^\d{4}-\d{2}-\d{2}-remediation\.json$/,
     keep: 8,
   },
-  cloudflare: {
-    directory: datasetDir("cloudflare.snapshots"),
-    pattern: /^\d{4}-\d{2}-\d{2}\.json$/,
-    keep: 30,
-  },
+  // cloudflare の日次 snapshot は 2026-12-17 に R2 state/cloudflare/snapshots/ へ移した (git に置かないので寿命も持たない)
   // テーマページの重さの計測。共通の UI を直す前後を比べるので、直近 12 回 (計測した日だけファイルができる) を残す
   "theme-ui-weight": {
     directory: datasetDir("themes.ui-weight"),

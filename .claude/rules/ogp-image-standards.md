@@ -326,8 +326,8 @@ fingerprint  = SHA-256(inputHash + rendererHash + generator/entity + output cont
 
 **blog OGP 背景は1記事1枚の記事固有画像とし、タイトル・ブランドはSatori/Sharpで合成する。**
 同じ背景の使い回しと共有背景への暗黙fallbackは禁止する。新規記事はタイトル・要約・導入文から
-Codex built-in imagegenで固有背景を生成してから画像bundleを作る。既存Gemini背景・cacheは、内容と一致する
-記事固有資産として検証できる場合だけ移行互換で再利用する。
+Codex built-in imagegenで固有背景を生成してから画像bundleを作る。Gemini の生成・再利用の経路は、公開中の 977 記事の背景がすべて Codex になり
+原本も git に揃ったので 2026-12-17 に撤去した。
 旧 doc `23_ブログOGP生成AIパイプライン仕様.md` (docs/02\_実装計画・削除)
 の恒久運用スペックを本節に統合 (doc は削除・git 履歴に残る)。
 
@@ -347,54 +347,28 @@ Codex built-in imagegenで固有背景を生成してから画像bundleを作る
   `assets/blog/article-backgrounds/<slug>.jpg` (各1200×630 JPEG)。requestはタイトル・description・
   導入文から決定的に作り、左55%をOGP文字安全域、右42%をカード用モチーフ領域にする。地理が主題でない記事へ
   汎用日本地図を使わず、比較記事では2つの具体物を描き分ける。
-- **既存 Gemini のコード SSOT (公開済み Gemini 背景の再利用だけ。新規生成はしない)**:
-  `apps/web/scripts/data/blog-ogp-visual-catalog.ts`
-  — 6 系統 (map / people / economy / industry / timeline / comparison) × motif・固定スタイル `OGP_STYLE_PREFIX`
-  (light / editorial / flat / 落ち着いた藍・**文字/数字/ロゴ/実顔/精密な地図境界を禁止**・左 1/3 をタイトル安全域として空ける)・
-  category(17) / archetype(A-G) / tags → visualType の**決定的**対応表・model / 価格 / promptVersion 定数。
-- **決定的分類 (モデルに分類させない)**: Codex slug catalog > frontmatter `ogpVisualType` > `category` >
+- **絵の系統の分類表**: `apps/web/scripts/data/blog-ogp-visual-catalog.ts`
+  — 6 系統 (map / people / economy / industry / timeline / comparison) × motif と、category(17) / archetype(A-G) / tags →
+  visualType の**決定的**対応表。画像の生成記録 (metadata.background) に残すだけで、プロンプトは持たない。
+- **決定的分類 (モデルに分類させない)**: frontmatter `ogpVisualType` > `category` >
   `archetype` > `tags` > 既定
-  (`map` / `prefecture-comparison`)。motif は有効な `ogpMotif` > visualType の既定 motif。解決 / hash の実装は
-  `apps/web/scripts/lib/blog-ogp-visual.ts` (`resolveOgpVisual` / `computePromptHash` / frontmatter parser)。
-- **背景の選択順**: 記事固有git JPEG > 公開済みAI背景の安全な再利用。どちらも無ければfail-closedし、
+  (`map` / `prefecture-comparison`)。motif は有効な `ogpMotif` > visualType の既定 motif。解決の実装は
+  `apps/web/scripts/lib/blog-ogp-visual.ts` (`resolveOgpVisual` / frontmatter parser)。
+- **背景の選択順**: git の全面構図背景 > git の記事固有背景 > 旧 Codex catalog。どれも無ければfail-closedし、
   共有背景・ブランド背景・別画像プロバイダへ暗黙fallbackしない。
 - **パイプライン**: 記事context → Codex request JSON → built-in imagegen → prompt hash照合付きingest →
   1200×630 JPEG + SHA契約を検証 →
   `buildBlogOgpElement` と `buildBlogThumbnailElement` で用途別合成 → R2。最終画像は
   `thumbnail-{light,dark}.webp` / `ogp/ogp.png`、source artifact は `ogp/background.jpg`。
-  `ogp/generation.json`へprompt/model/version/bytes SHAを記録する。未移行記事の公開済み Gemini 背景
-  (`gemini-2.5-flash-image`) は、promptHash が今の記事と一致する間だけ再利用する。タイトルを変えるなどで
-  一致しなくなった記事は、Gemini で作り直さず Codex で記事固有背景を作る (下の「背景が古い・無い記事」)。
+  `ogp/generation.json`へprompt/model/version/bytes SHAを記録する。
 - **改善は共通prompt builderを先に直す**: `blog-article-background.ts`の構図・スタイル契約を直し、必要なslugだけ
   `request-article` → imagegen → `ingest-article`で同名JPEGを更新する。記事固有の例外は最小限のoverrideへ置く。
   旧catalog資産の保守時だけ`BLOG_CODEX_BACKGROUND_BY_SLUG`のsubject/detailを使う。
 - **費用・安全弁**: Codex built-in imagegenはAPI key / Gemini課金を使わないがCodex利用枠を消費する。
-  1 request = 1画像に固定し、暗黙再試行やprovider fallbackを行わない。既存 Gemini は ~$0.039/枚。
+  1 request = 1画像に固定し、暗黙再試行やprovider fallbackを行わない。
   背景 fingerprint は promptHash + 正規化済み背景SHA、
-  最終合成fingerprintは背景SHA + overlay入力 + rendererHash。rendererだけ変わった場合は既存背景を
-  再利用しGeminiを呼ばない。必要件数の推定費用が`--budget-usd`を超える場合やキー無しは、
-  一部生成/ブランド背景fallbackをせず開始前に失敗する。
-- **AI成果cache（既存 Gemini の再課金防止）**: APIへ渡すprompt全文 / promptHash / model / promptVersion /
-  正規化renderer hash / 1200×630 JPEG出力契約をSHA-256 fingerprint化し、
-  `staging/image-cache/blog-ai-background/v1/<fingerprint>.jpg`へ`If-None-Match: *`でimmutable保存する。
-  metadataは`stats47-cache-kind=blog-ai-background` / `stats47-cache-fingerprint` /
-  `stats47-sha256`を必須とし、再利用時はS3 GETのSHA / MIME / byte sizeを全て照合した上で、
-  Sharpで実decodeしてJPEG 1200×630であることも確認する。
-  各AI成功は正規化直後・最終カード描画前に保存するため、後続記事や描画が失敗しても再実行では
-  cache hitとなりAPIを再度呼ばない。これは再生成可能なstaging派生物で、公開stable key /
-  `ogp/generation.json`のcommitには使わず、公開bundleは従来どおりexact plan publisherだけが更新する。
-  ローカルmirrorは`.local/image-cache/blog-ai-background/v1/`へatomic作成する。
-  保持は当面無期限（prompt/normalizer変更で別keyとなり誤再利用しない）。削除時は参照中実行がないことを
-  確認した明示prefixの保守ジョブだけを使い、generator実行中の自動削除はしない。
-  同じfingerprintを上書きする`--force-background`は設けない。再生成はprompt / catalog /
-  normalizerのSSOT変更で新fingerprintを作る。
-- **既存AI背景の再利用確認**: committed共通manifest / `ogp/background.jpg`は公開custom domainの
-  HEAD headerを参照せず、R2 S3 `ImageObjectStore.get`が返すbody / metadata / ETagで検証する。
-  共通manifestはmanifest SHA、背景はmanifest asset SHA + object SHA + MIME + byte size +
-  manifest ownerが一致した場合だけ再利用する。S3資格情報がない実行は公開URLへfallbackせずfail-closedする。
-- **既存 Gemini クライアント**: `apps/web/scripts/lib/gemini-image-client.ts` — `x-goog-api-key`・30s timeout・
-  429/5xx/timeout/network のみ指数バックオフ再試行・4xx 非再試行・**API キー/レスポンス本文をログ/エラーに出さない**。
-  `GEMINI_API_KEY` は `.env.local` から自己ロード (値非表示、CI では no-op)。
+  最終合成fingerprintは背景SHA + overlay入力 + rendererHash。rendererだけ変わった場合も背景は
+  作り直さず、git の原本から描き直す。
 - **生成コマンド**:
   ```
   # SSOTからClaude Code → Codex MCP用requestを生成
@@ -415,30 +389,22 @@ Codex built-in imagegenで固有背景を生成してから画像bundleを作る
     --slug <slug> --article "contents/blog/<slug>/article.md" \
     --input <generated_image_path> --prompt-hash <prompt_hash>
 
-  # Codex catalog 登録済み slug のローカル目視 (Gemini/API/R2書込なし)
+  # Codex catalog 登録済み slug のローカル目視 (R2書込なし)
   npx tsx apps/web/scripts/generate-blog-thumbnails-cloud.ts \
     --slug a,b --out-dir .local/codex-ogp-pilot
   # Codex catalog 登録済み slug の exact plan 生成 (R2 creds のある CI / セッション)
   npx tsx apps/web/scripts/generate-blog-thumbnails-cloud.ts --slug a,b
 
-  # 送り箱の記事に今の内容に合う背景があるか (読み取り専用。quality-gate が push 前に呼ぶ)
+  # 送り箱の記事に git の背景があるか (読み取り専用。quality-gate が push 前に呼ぶ)
   npx tsx apps/web/scripts/check-blog-background.ts --article "contents/blog/<slug>/article.md"
   ```
-- **背景が古い・無い記事 (2026-10-07〜)**: 記事の書き直しでタイトルなどを変えると、公開済み AI 背景の
-  promptHash が外れ、公開時のサムネイル検査がその記事を skip する。quality-gate は送り箱の記事でこれを
-  push 前に止め、Codex の手順 (`request-article --article`) を示す。ブログ背景の Gemini 新規生成は止めた
-  (生成の workflow は 2026-11-06 に撤去した)。cloud セッションでは codex MCP に
-  接続できないため、生成はオーナーのローカルで行う。経路の集約は backlog `BLOG-BG-PIPELINE-CONSOLIDATE-01`。
+- **背景が無い記事**: 公開時のサムネイル検査がその記事を skip する。quality-gate は送り箱の記事でこれを
+  push 前に止め、Codex の手順 (`request-article --article`) を示す。cloud セッションでは codex MCP に
+  接続できないため、生成はオーナーのローカルで行う。
 - **役割分担**: catalog / Codex MCP生成 / git JPEG ingest / 品質監査 = `image-prompt-curator`
   (`/generate-blog-images`)、最終bundle生成・記事公開連動 = `blog-editor`、
   effect 判定 = `improvement-triage`。R2 push は共通exact plan publisher。
-- **既存 Gemini fallbackの削除条件**: 公開中の全slugがCodex catalog + git JPEGへ移行し、
-  R2の全`ogp/generation.json`でGemini背景が0件になった時点で、Gemini client / cache /
-  ビジュアルカタログを同一リリースで削除する
-  (backlog `BLOG-BG-PIPELINE-CONSOLIDATE-01` の 3)。
-- **展開状況**: 公開434記事のうち既存固有AI背景124件を再利用し、共有・重複だった310件は
-  記事contextから固有git JPEGを生成済み (2026-08-22)。`blog-images:codex queue`の完了条件はtargets=0。
-  R2反映前は公開側の旧画像が継続する。
+- **展開状況**: 公開中の 977 記事すべてが git に固有の背景を持つ (2026-12-17)。`blog-images:codex queue`の完了条件はtargets=0。
   **ranking / areas / note の AI 背景は未実装 (Phase 2)**。外部 AI (Midjourney 等) 用プロンプトは
   `image-prompt` skill の catalog 43 種。
 
@@ -496,12 +462,12 @@ homeの「知りたいことから探す」のカードは、遷移先テーマ�
 - **県シルエットカード (§5.7)**: トークン SSOT `apps/web/scripts/data/pref-silhouette-tokens.ts` /
   レンダラー `apps/web/scripts/lib/pref-silhouette-render.ts` / 生成 `generate-ogp-images.ts --type pref-silhouette`
 - **ブログ OGP AI 背景 (§5)**: 記事固有背景 `apps/web/scripts/lib/blog-article-background.ts` +
-  `assets/blog/article-backgrounds/` (生成は `/generate-blog-images` の Codex) / 背景の選択順・公開済み背景の照合・
+  `assets/blog/article-backgrounds/` (生成は `/generate-blog-images` の Codex) / 背景の選択順と
   背景が無いときの案内文は `apps/web/scripts/lib/blog-background-status.ts` の 1 か所 (生成スクリプトと push 前の検査
-  `check-blog-background.ts` はここを呼ぶ。呼び出し側へ書き戻さない) / 解決・hash
+  `check-blog-background.ts` はここを呼ぶ。呼び出し側へ書き戻さない) / 系統の解決
   `apps/web/scripts/lib/blog-ogp-visual.ts` / 合成 `apps/web/scripts/lib/blog-thumbnail-render.ts` /
-  bundle 生成 `apps/web/scripts/generate-blog-thumbnails{,-cloud}.ts` / 公開済み Gemini 背景の再利用だけに残す
-  `blog-ogp-visual-catalog.ts`・`gemini-image-client.ts` / 目視 `npm run admin` → /assets「ブログ OGP パイロット (local)」タブ
+  bundle 生成 `apps/web/scripts/generate-blog-thumbnails{,-cloud}.ts` /
+  系統の分類表 `blog-ogp-visual-catalog.ts` / 目視 `npm run admin` → /assets「ブログ OGP パイロット (local)」タブ
 - **ページ hero (§5.6)**: SSOT `apps/web/src/components/layout/page-heroes.ts` (`THEME_HEROES` / `CATEGORY_HEROES` + プロベナンス) /
   描画 `apps/web/src/components/layout/HeroBanner.tsx` / テーマ差し替え `features/theme-dashboard/components/ThemeHero.tsx`
 - **テーマのサムネイル (§1・§5.8)**: カタログ `apps/web/scripts/data/theme-thumbnail-catalog.ts` / 手順

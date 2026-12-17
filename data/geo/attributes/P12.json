@@ -1,0 +1,25 @@
+{
+  "dataId": "P12",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P12-2014.html",
+    "specification": "KS-PS-P12-v2_2.pdf",
+    "dataVersion": "14",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "観光資源",
+      "attributes": [
+        { "name": "P12_001", "label": "P12_001", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "P12_002", "label": "観光資源名", "role": "other", "valueType": "string", "meaning": "観光資源の代表的名称" },
+        { "name": "P12_003", "label": "都道府県コード", "role": "prefecture", "prefectureKind": "prefCode", "valueType": "code", "codeList": "都道府県コード", "meaning": "観光資源が属する都道府県の都道府県コ－ド" },
+        { "name": "P12_004", "label": "行政区域コード", "role": "other", "valueType": "code", "codeList": "行政区域コード", "meaning": "観光資源が属する市区町村の市区町村コ－ド" },
+        { "name": "P12_005", "label": "種別名称", "role": "other", "valueType": "string", "meaning": "観光資源の種別名" },
+        { "name": "P12_006", "label": "所在地住所", "role": "other", "valueType": "string", "meaning": "観光資源の2014年（平成26年）3月時点の所在地住所" },
+        { "name": "P12_007", "label": "観光資源分類コード", "role": "other", "valueType": "code", "codeList": "観光資源分類コード", "meaning": "観光資源の中分類に該当する区分" }
+      ]
+    }
+  ]
+}

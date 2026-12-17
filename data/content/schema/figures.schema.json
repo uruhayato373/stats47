@@ -47,7 +47,15 @@
             "type": "string",
             "minLength": 1
           },
-          "colorView": {
+          "supports": {
+      "description": "この図が支える主張。分析の claims[].value の文字列で指す。1 枚の図が複数の主張を支えてよい (図は主張ごとでなく、読者が 1 枚で読む比較ごとに作る)",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "colorView": {
             "description": "地図の型で、分析の目的に合わせて選ぶ見方 (packages/types/src/color-policy.ts の COLOR_VIEWS)。書かなければ配色の台帳の判定に従う。",
             "enum": [
               "continuous",

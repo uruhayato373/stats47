@@ -28,6 +28,17 @@ test("型ごとの約束が欠けると書き直しの案になる", () => {
   assert.equal(proposeAction(article({ body: "本文" }), undefined).proposal, "rewrite");
 });
 
+test("倍率の差・最も多い県・言い切れないという断りは、約束を満たしている", () => {
+  // 2026-12-17 に書き直しの案 23 件のうち 22 件がこの言い方の見落としだった
+  for (const body of ["鉄道定期代は 31.15倍の差", "最も多いのは奈良県で 8 市町村", "もっとも普及率が高いのは大阪府で 82.8％"]) {
+    assert.deepEqual(promiseGaps("type:reference", body), []);
+  }
+  for (const body of ["洪水リスクが高いとは言い切れません", "県の代表値が県内すべてを表すわけではありません"]) {
+    assert.deepEqual(promiseGaps("type:paper", body), []);
+  }
+  assert.deepEqual(promiseGaps("type:reference", "県ごとの違いを紹介します"), ["順位・値の提示が無い"]);
+});
+
 test("同じ型で同じ指標でも、ノウハウ型と連載は統合の組にしない", () => {
   const a = article({ id: "blog:x", slug: "x-long", rankingKeys: ["k"], clicks: 5 });
   const b = article({ id: "blog:y", slug: "y-short", rankingKeys: ["k"] });

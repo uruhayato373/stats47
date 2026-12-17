@@ -15,7 +15,7 @@
 1. 呼び出し側で指標・地域・期間・系列・単位を選ぶ。上位下位だけを描画しても、ランキングの範囲は全対象地域から決める。
 2. チャートの明示 override → 指標の用途別 policy → authored 既定値の順。地図 domain、trendDomain、comparisonDomain、barDomain は用途が異なる。
 3. `resolveChartDomain` / `resolveSeriesDomain` / `resolveObservationDomain` が数値範囲を解決する。描画側は解決結果を再 nice・再丸めしない。
-4. fixed は最小・最大を両方保持し、競合指定・範囲外の観測値を拒否する。小数の加算誤差だけを許容する。色は凡例端への clamp、NumericTrendChart は範囲外の印を伴う clip を明示契約とする。
+4. fixed は最小・最大を両方保持し、競合指定・範囲外の観測値を拒否する。小数の加算誤差だけを許容する。色は凡例端への clamp、TrendChart は範囲外の印を伴う clip を明示契約とする。
 5. auto/sync は対象集合の指定であり、数値 policy ではない。sync でも fixed を解除しない。同軸の複数指標の policy が異なる場合は明示 override または別軸を使う。
 6. null/undefined/非有限値をゼロ観測に変えない。空集合は null、一定値は有限幅を返す。積み上げは正負の合計を別々に取り、100% 構成比は固定0–100を使う。線の欠測は分断する。
 7. 生値と境界は同じ単位で扱う。表示値そのものを換算する場合は `scaleNumericDomain` / `scaleMetricPresentation` で境界・中点・閾値も一度だけ換算する。ラベルだけの換算では生値の範囲を変えない。人口あたり等の正規化は `presentationForNormalizedValues` または基準別設定へ切り替える。単位の意味・換算表は data-configs/unit の所有。

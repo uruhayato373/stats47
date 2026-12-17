@@ -80,6 +80,13 @@
       ]
     },
     {
+      "name": "MEASUREMENT_NATIVE_PROFILE",
+      "visibility": "server",
+      "contexts": [
+        "process"
+      ]
+    },
+    {
       "name": "MEASUREMENT_BROWSER_STATE_PATH",
       "visibility": "server",
       "contexts": [
@@ -1284,6 +1291,14 @@
         "process"
       ],
       "note": "Mac の日次タスク (packages/ops/src/daily-task/daily-task.mjs) が段のプロセスへ渡す一時ファイルのパス。段のスクリプト (scripts/scheduled/_common.sh の notify_mac・refresh-session.mjs の notify) はこれがあると macOS の通知を出さずに 1 行ずつ溜め、日次タスクが最後の 1 通へまとめる。秘匿値ではない"
+    },
+    {
+      "name": "STATS47_RUN_ID",
+      "visibility": "server",
+      "contexts": [
+        "process"
+      ],
+      "note": "認証付き計測の 1 回の実行に付ける番号。npm run auth:recover と scripts/scheduled/measurement-collect-local.sh が決めて取得へ渡し、取り直しの成否をその回の記録だけで決める (packages/ops/src/measurement/collect-run.mjs)。秘匿値ではない"
     },
     {
       "name": "STATS47_PROJECT_ROOT",

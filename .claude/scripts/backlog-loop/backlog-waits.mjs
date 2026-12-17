@@ -27,13 +27,14 @@ import { parseArgs } from 'node:util';
 import { fileURLToPath } from 'node:url';
 
 import { datasetDir } from '../../../config/datasets.mjs';
-import { jstDateOf } from '../../../packages/ops/src/metrics/periods.mjs';
+import { addDays, isoWeekOf, jstDateOf } from '../../../packages/ops/src/metrics/periods.mjs';
 
 const require = createRequire(import.meta.url);
 const { parseAnnual, parseBacklog, reviewHandoffs } = require('../../../packages/ops/src/management/backlog-lib.cjs');
 const { parseFocusLanes, readLanes } = require('../../../packages/ops/src/management/strategy-lanes.cjs');
 const { quarantinedIds } = require('./ledger-core.cjs');
 const { buildFlow, readStatus } = require('../../../packages/ops/src/management/backlog-kpi.cjs');
+const { newCardsByWeek, readHistory } = require('../../../packages/ops/src/management/backlog-balance.cjs');
 const core = require('./backlog-waits-core.cjs');
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
@@ -169,12 +170,14 @@ function main() {
   if (command === 'flow') {
     const weeks = Number(values.weeks);
     const ledgerText = readText(LEDGER_PATH);
+    const history = readHistory(ROOT, addDays(today, -7 * (weeks + 1)));
     const flow = buildFlow({
       backlogCards: parseBacklog(backlogText),
       annualCards: parseAnnual(annualText),
       ledgerItems: ledgerText ? JSON.parse(ledgerText).items ?? {} : {},
       today,
       weeks,
+      newCards: history && newCardsByWeek(history, isoWeekOf),
     });
     print(flow, core.formatFlow(flow));
     return 0;

@@ -1,6 +1,7 @@
 import { fetchPrefectures } from '@stats47/area';
 import {
   DISTRICT_CHANGE_CLASS_LABELS,
+  DISTRICT_CHANGE_MAX_STRADDLING_SHARE,
   DISTRICT_CHANGE_MIN_COMPARABLE_MESHES,
   districtChangeMeshBounds,
   type GeoAnalysisPrefDetail,
@@ -27,12 +28,6 @@ export function isGeoSpatialView(
     ((slug === 'population-public-facility-access' || slug === 'population-landslide-exposure') && value === 'facilities')
   );
 }
-
-export const LOW_ELEVATION_POPULATION_LEGEND =
-  '2020年人口：灰＝0人、薄青＝100人未満、青＝1,000人未満、濃青＝5,000人未満、最濃＝5,000人以上（1kmメッシュあたり）。';
-
-export const POPULATION_LEGEND =
-  '人口変化：青緑＝維持・増加、青＝15%未満減少、橙＝15〜30%減少、赤＝30%以上減少、灰＝基準人口0。';
 
 export function landPointCategory(
   detail: Extract<GeoAnalysisPrefDetail, { slug: 'population-land-price' }>,
@@ -72,7 +67,7 @@ export type SpatialMeshTuple = readonly [
 
 /**
  * 市区町村の中の人口の残り方 (500mメッシュ) を、汎用のメッシュ地図が描ける形にする。
- * 境界はメッシュコードから復元し、判定の段階は 0=半分より多く残る / 1=半減以上 / 2=1人未満 (原典の0人を含む)。
+ * 境界はメッシュコードから復元し、判定の段階は 0=半分より多く残る / 1=半減（1人以上が残る） / 2=1人未満 (原典の0人を含む)。
  */
 export function districtChangeSpatialMeshes(
   detail: Pick<GeoDistrictChangePrefDetail, 'meshes'>
@@ -202,9 +197,11 @@ export function districtChangeMunicipalityTable(detail: GeoDistrictChangePrefDet
     group.meshCount.toLocaleString('ja-JP'),
     ...group.classMeshCounts.map((count) => count.toLocaleString('ja-JP')),
     municipality && !municipality.comparable
+      ? `${sharePercent(group.halvedPopulationShare2020)}（参考値）`
+      : sharePercent(group.halvedPopulationShare2020),
+    municipality && !municipality.comparable
       ? `${sharePercent(group.halvedMeshShare)}（参考値）`
       : sharePercent(group.halvedMeshShare),
-    sharePercent(group.halvedPopulationShare2020),
     municipality ? municipality.straddlingMeshCount.toLocaleString('ja-JP') : '—',
     municipality ? sharePercent(municipality.straddlingPopulationShare2020) : '—',
   ];
@@ -251,8 +248,8 @@ export function districtChangeMunicipalityTable(detail: GeoDistrictChangePrefDet
       { key: 'changeRate', header: '増減率' },
       { key: 'meshCount', header: '500m区画' },
       ...DISTRICT_CHANGE_CLASS_LABELS.map((label, index) => ({ key: `class${index}`, header: label })),
+      { key: 'halvedPopulationShare2020', header: '半分以下の区画に住む人口の割合（2020年・主指標）' },
       { key: 'halvedMeshShare', header: '半分以下の区画の割合' },
-      { key: 'halvedPopulationShare2020', header: '半分以下の区画の人口割合（2020年）' },
       { key: 'straddlingMeshCount', header: 'またがる区画（この表の行の外）' },
       { key: 'straddlingPopulationShare2020', header: 'またがる区画の人口割合（2020年）' },
     ],
@@ -263,7 +260,7 @@ export function districtChangeMunicipalityTable(detail: GeoDistrictChangePrefDet
 /** 市区町村の表の下に置く注。参考値の基準と、「※」を付けた原典コードの中身。 */
 export function districtChangeMunicipalityNotes(detail: GeoDistrictChangePrefDetail): string[] {
   return [
-    `500m区画が${DISTRICT_CHANGE_MIN_COMPARABLE_MESHES}未満の市区町村の割合は参考値で、順位や比較の対象にしません。この表は市区町村の総人口の順位には使えません。`,
+    `次の市区町村の割合は参考値で、順位や比較の対象にしません。500m区画が${DISTRICT_CHANGE_MIN_COMPARABLE_MESHES}未満の行、またがる区画の人口割合が${DISTRICT_CHANGE_MAX_STRADDLING_SHARE}%以上の行、複数の市町村をまとめた原典コードの行です。この表は市区町村の総人口の順位には使えません。`,
     ...detail.municipalities
       .filter((row) => row.note !== null)
       .map((row) => `※${row.name}：${row.note}`),
@@ -293,7 +290,7 @@ export function districtChangeBandTable(detail: GeoDistrictChangePrefDetail) {
   };
 }
 
-/** 「半分以下」の線を動かしたときの割合。選んだ県と全国、全国で割合が最も高い県を並べる。 */
+/** 「半分以下」の線を動かしたときの割合。選んだ県と全国、全国で人口の割合が最も高い県を並べる。1人未満の区画は線に関係なく含む。 */
 export function districtChangeSensitivityTable(
   detail: GeoDistrictChangePrefDetail,
   national: GeoDistrictChangeNational
@@ -301,10 +298,12 @@ export function districtChangeSensitivityTable(
   const names = new Map(fetchPrefectures().map((pref) => [pref.prefCode, pref.prefName]));
   return {
     columns: [
-      { key: 'ratio', header: '線（2020年人口の倍率）', rowHeader: true, align: 'left' as const },
+      { key: 'ratio', header: '線（2020年人口の倍率。1人未満の区画は常に含む）', rowHeader: true, align: 'left' as const },
+      { key: 'areaPopulation', header: `${detail.areaName}の、線の下の区画に住む人口の割合` },
+      { key: 'nationalPopulation', header: '全国の、線の下の区画に住む人口の割合' },
       { key: 'area', header: `${detail.areaName}の区画の割合` },
       { key: 'national', header: '全国の区画の割合' },
-      { key: 'leader', header: '割合が最も高い県', align: 'left' as const },
+      { key: 'leader', header: '人口の割合が最も高い県', align: 'left' as const },
     ],
     rows: detail.summary.sensitivity.map((row, index) => {
       const all = national.sensitivity[index]!;
@@ -313,6 +312,8 @@ export function districtChangeSensitivityTable(
         key: String(row.ratio),
         cells: [
           `${row.ratio}倍以下${row.ratio === 0.5 ? '（この分析の線）' : ''}`,
+          sharePercent(row.populationShare),
+          sharePercent(all.populationShare),
           sharePercent(row.meshShare),
           sharePercent(all.meshShare),
           names.get(leader) ?? leader,
@@ -336,7 +337,7 @@ function districtChangeAuditRows(detail: GeoDistrictChangePrefDetail): SpatialAu
       meta: s.classes.map((row) => row.meshCount.toLocaleString('ja-JP')).join(' + '),
     },
     {
-      label: '半分以下になる区画（半減以上 + 1人未満 + 0人） / 2020年に人口がある区画',
+      label: '半分以下になる区画（半減（1人以上が残る） + 1人未満 + 0人） / 2020年に人口がある区画',
       value: sharePercent(s.halvedMeshShare),
       meta: `${cells(s.halvedMeshCount)} / ${cells(s.meshCount)}`,
     },
@@ -377,9 +378,9 @@ export function spatialAuditRows(
     if (detail.status !== 'available') return [{ label: '土砂災害警戒区域の人口と施設', value: '対象外', meta: detail.reason }];
     const s=detail.summary, people=(v:number)=>(v/10000).toLocaleString('ja-JP',{maximumFractionDigits:4});
     return [
-      { label: '入力面外 + 警戒のみ + 特別 = 基準人口', value: scaledPeopleValue(s.totalScaled), meta: s.exclusiveScaled.map(people).join(' + ') },
-      { label: '市町村役場等：入力面外 + 警戒のみ + 特別 = 全施設', value: `${s.facilities.administrative.totalScaled}施設`, meta: s.facilities.administrative.exclusiveScaled.join(' + ') },
-      { label: '公的集会施設：入力面外 + 警戒のみ + 特別 = 全施設', value: `${s.facilities.meeting.totalScaled}施設`, meta: s.facilities.meeting.exclusiveScaled.join(' + ') },
+      { label: '区域データの外 + 警戒区域のみ + 特別警戒区域 = 基準人口', value: scaledPeopleValue(s.totalScaled), meta: s.exclusiveScaled.map(people).join(' + ') },
+      { label: '市町村役場等：区域データの外 + 警戒区域のみ + 特別警戒区域 = 全施設', value: `${s.facilities.administrative.totalScaled}施設`, meta: s.facilities.administrative.exclusiveScaled.join(' + ') },
+      { label: '公的集会施設：区域データの外 + 警戒区域のみ + 特別警戒区域 = 全施設', value: `${s.facilities.meeting.totalScaled}施設`, meta: s.facilities.meeting.exclusiveScaled.join(' + ') },
     ];
   }
   if (detail.slug === 'population-public-facility-access')

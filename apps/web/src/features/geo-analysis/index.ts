@@ -70,6 +70,7 @@ export {
   GEO_CROSS_ANALYSIS_CONFIGS,
   GEO_CROSS_ANALYSIS_SLUGS,
   isGeoCrossAnalysisSlug,
+  toGeoReaderTerms,
   type GeoCrossAnalysisConfig,
   type GeoCrossAnalysisSlug,
 } from './lib/geo-cross-analysis';

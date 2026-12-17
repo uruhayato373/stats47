@@ -257,6 +257,21 @@
       "code": "H2108",
       "yearFormat": "calendar",
       "reason": "定義ページ H (https://www.e-stat.go.jp/koumoku/koumoku_teigi/H、2026-11-14 取得) は畳数別住宅数 H2101〜H2108 の期間を「年度計」と書くが、同じ節の定義は住宅・土地統計調査の「居住室の畳数別住宅数」で、同調査のほかの 280 項目の期間はすべて「10月1日」。調査時点の住宅数なので暦年として扱う"
+    },
+    {
+      "code": "B4102",
+      "yearFormat": "calendar",
+      "reason": "気象庁「気象観測統計指針」2.2.8 (https://www.data.jma.go.jp/stats/data/kaisetu/shishin/shishin_all.pdf、2026-12-17 取得) が、年の統計は「当該年の1月から12月までの1年間」と定める。期間「年間」の気象の値なので暦年として扱う"
+    },
+    {
+      "code": "B4103",
+      "yearFormat": "calendar",
+      "reason": "気象庁「気象観測統計指針」2.2.8 (https://www.data.jma.go.jp/stats/data/kaisetu/shishin/shishin_all.pdf、2026-12-17 取得) が、年の統計は「当該年の1月から12月までの1年間」と定める。期間「年間」の気象の値なので暦年として扱う"
+    },
+    {
+      "code": "B4112",
+      "yearFormat": "calendar",
+      "reason": "気象庁「気象観測統計指針」2.2.8 (https://www.data.jma.go.jp/stats/data/kaisetu/shishin/shishin_all.pdf、2026-12-17 取得) が、年の統計は「当該年の1月から12月までの1年間」と定める。期間「年間」の気象の値なので暦年として扱う"
     }
   ],
   "cityIndicators": [
@@ -348,10 +363,6 @@
   ],
   "undetermined": [
     {
-      "key": "annual-minimum-relative-humidity",
-      "reason": "B4112 期間「年間」(過去の気象データ) は年度か暦年か決まらない"
-    },
-    {
       "key": "fire-department-branch-count-per-100-km2",
       "reason": "K1104 期間「4月1日」(消防白書) は年度か暦年か決まらない"
     },
@@ -392,16 +403,8 @@
       "reason": "指標 #E0910101 が指標計算式のページに無い"
     },
     {
-      "key": "lowest-temperature",
-      "reason": "B4103 期間「年間」(調査名なし) は年度か暦年か決まらない"
-    },
-    {
       "key": "maximum-snow-depth",
       "reason": "B4110 期間「寒候期」(調査名なし) は年度か暦年か決まらない"
-    },
-    {
-      "key": "maximum-temperature",
-      "reason": "B4102 期間「年間」(調査名なし) は年度か暦年か決まらない"
     },
     {
       "key": "municipality-count",
@@ -409,7 +412,7 @@
     },
     {
       "key": "number-of-individual-fishery-management",
-      "reason": "C312301 期間「調査前年の 11月～調査 年10月」(調査名なし) は年度か暦年か決まらない"
+      "reason": "C312301 期間「調査前年の 11月～調査 年10月」(漁業就業動向統計年報) は年度か暦年か決まらない"
     },
     {
       "key": "nursery-education-diffusion-rate",

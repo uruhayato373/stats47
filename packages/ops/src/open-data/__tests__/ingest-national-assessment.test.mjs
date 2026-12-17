@@ -60,5 +60,5 @@ test('external-metric-ingest.yml がこの取り込みを起動でき、pdftotex
   assert.ok(workflow.on.workflow_dispatch.inputs.ingest.options.includes('national-assessment'));
   const steps = workflow.jobs.ingest.steps;
   assert.match(steps.find((s) => s.run?.includes('case "$INGEST"')).run, /national-assessment\) script=packages\/ops\/src\/open-data\/ingest-national-assessment\.mjs;/);
-  assert.ok(steps.some((s) => s.if === "inputs.ingest == 'national-assessment'" && s.run.includes('poppler-utils')));
+  assert.ok(steps.some((s) => s.if?.split(' || ').includes("inputs.ingest == 'national-assessment'") && s.run.includes('poppler-utils')));
 });

@@ -6,6 +6,8 @@
  *   status  [--channel c] [--json]            教材 × 展開先ごとの 済み (記録 / 自動判定)・企画中・見送り・未着手
  *   pending --channel c [--source key] [--limit n] [--json]
  *                                             未着手の企画と、同じ指標を使う公開中のページ (結ぶ候補)
+ *   planned --channel c [--source key] [--limit n] [--json]
+ *                                             企画中 (これから作ると決めた) 企画。出力は pending と同じ形
  *   record  --analysis id --channel c --status done|planned|declined [--target <ページID>] [--reason 文] --by 誰
  *                                             記録を 1 件足す (検査に通ったものだけ書く)
  *   check                                     展開記録の Schema・企画の実在・展開先・ページ ID を検査する (PR・pre-commit)
@@ -52,14 +54,16 @@ function status() {
   if (channel) for (const t of list) console.log(`  ${t.source.padEnd(38)} 済み ${t.done + t.derived} / 企画中 ${t.planned} / 見送り ${t.declined} / 未着手 ${t.pending}`);
 }
 
-function pending() {
+const STATE_LABEL = { pending: '未着手', planned: '企画中' };
+
+function list(state) {
   const channel = option('--channel');
   if (!CHANNELS.includes(channel)) throw Error(`--channel は ${CHANNELS.join(' / ')} のどれか`);
   const { analyses, ledger, index } = context();
   const source = option('--source');
   const limit = Number(option('--limit') ?? 0);
   let rows = expansionStatus(analyses, ledger, index)
-    .filter((r) => r.channel === channel && r.state === 'pending' && (!source || r.analysis.sourceKey === source));
+    .filter((r) => r.channel === channel && r.state === state && (!source || r.analysis.sourceKey === source));
   if (limit) rows = rows.slice(0, limit);
   const out = rows.map((r) => ({
     analysis: r.analysis.id, source: `${r.analysis.sourceKey}/${r.analysis.edition}`, question: r.analysis.question,
@@ -71,7 +75,7 @@ function pending() {
     console.log(`    指標: ${o.metricKeys.slice(0, 6).join(', ')}${o.metricKeys.length > 6 ? ' …' : ''}`);
     if (o.candidates.length) console.log(`    同じ指標の公開物: ${o.candidates.map((c) => c.id).join(', ')}`);
   }
-  console.log(`未着手 ${out.length} 件 (${channel})`);
+  console.log(`${STATE_LABEL[state]} ${out.length} 件 (${channel})`);
 }
 
 function record() {
@@ -102,9 +106,9 @@ function check() {
   } else console.log(`✓ 展開記録: ${ledger.records.length} 件 (企画 ${analyses.length} 件と照合)`);
 }
 
-const commands = { status, pending, record, check };
+const commands = { status, pending: () => list('pending'), planned: () => list('planned'), record, check };
 if (!commands[command]) {
-  console.error('使い方: reference:expansion -- <status|pending|record|check> (詳細はファイル先頭)');
+  console.error('使い方: reference:expansion -- <status|pending|planned|record|check> (詳細はファイル先頭)');
   process.exit(2);
 }
 try {

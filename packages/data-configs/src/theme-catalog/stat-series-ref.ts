@@ -224,7 +224,7 @@ export function validateChartPropsWith(
     case 'markdown-section':
       allowed = ['markdown', 'displayMode', 'subtitle', 'sources'];need(nonEmptyString(props.markdown), '本文が必要');
       if (props.displayMode !== undefined) need(props.displayMode === 'prose' || props.displayMode === 'faq', 'displayMode が不正');
-      if (props.displayMode === 'faq') { const parsed = parseFaqMarkdown(props.markdown);need(parsed.ok, parsed.ok ? '' : parsed.error); }
+      if (props.displayMode === 'faq') { const parsed = parseFaqMarkdown(props.markdown);need(parsed.ok, 'error' in parsed ? parsed.error : ''); }
       if (props.sources !== undefined) need(isMarkdownSources(props.sources), 'sources が不正');break;
     default: errors.push('未知のcomponentType: ' + componentType);
   }

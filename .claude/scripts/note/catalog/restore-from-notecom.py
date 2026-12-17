@@ -185,7 +185,7 @@ def main():
             print(f"[auth] stats47 の保存済みセッション: {len(cookies)} cookies from {args.cookie_file}")
         else:
             print(f"[auth] 有料記事は読めないので止めた。入り直し: {REFRESH_COMMAND}")
-            print("       (human_required と出たとき・ログイン自体が切れているときだけ --wait-human を付ける)")
+            print("       (human_required と出たとき・ログイン自体が切れているときは、オーナーが npm run auth:recover -- note を実行する)")
             sys.exit(1)
 
     if args.limit:

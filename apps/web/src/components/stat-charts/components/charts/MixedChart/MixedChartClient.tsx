@@ -4,6 +4,8 @@ import React from "react";
 
 import dynamic from "next/dynamic";
 
+import { formatUnitForDisplay } from "@stats47/data-configs/unit";
+
 import { ChartLoadingCard } from "@/components/charts/ChartState";
 
 import type { MixedChartData } from "../../../types/visualization";
@@ -38,8 +40,8 @@ export const MixedChartClient: React.FC<MixedChartClientProps> = ({
       categoryKey={xAxisKey}
       columns={columns}
       lines={lines}
-      leftUnit={leftUnit}
-      rightUnit={rightUnit}
+      leftUnit={formatUnitForDisplay(leftUnit) || undefined}
+      rightUnit={formatUnitForDisplay(rightUnit) || undefined}
       leftYDomain={leftYDomain}
       rightYDomain={rightYDomain}
       height={height}

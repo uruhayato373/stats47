@@ -1,29 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T23:14:46.170Z",
-  "masterSurveyCount": 156,
+  "generatedAt": "2026-12-17T09:09:27.128Z",
+  "masterSurveyCount": 159,
   "ranking": {
-    "metrics": 2811,
-    "activeMetrics": 2667,
-    "applicableMetrics": 2687,
-    "activeApplicableMetrics": 2544,
-    "notApplicable": 124,
-    "activeNotApplicable": 123,
-    "resolved": 2687,
+    "metrics": 2819,
+    "activeMetrics": 2674,
+    "applicableMetrics": 2702,
+    "activeApplicableMetrics": 2559,
+    "notApplicable": 117,
+    "activeNotApplicable": 115,
+    "resolved": 2702,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 2544,
+    "activeResolved": 2559,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
-      "ambulance-hospital-arrival-time",
-      "ambulance-transported-deaths",
-      "ambulance-transported-mild",
-      "ambulance-transported-moderate",
-      "ambulance-transported-other",
-      "ambulance-transported-persons",
-      "ambulance-transported-severe",
-      "annual-emergency-dispatches-per-1000",
       "business-closure-establishments",
       "business-closure-rate",
       "business-opening-base-establishments",
@@ -33,8 +25,8 @@
       "church-count",
       "debris-flow-special-warning-zone-count",
       "debris-flow-warning-zone-count",
+      "domestic-violence-consultations",
       "fire-department-dispatch-count-per-100-thousand-people",
-      "fire-department-emergency-car-count-per-100k",
       "fire-department-member-count-per-100-thousand-people",
       "fire-department-pump-car-count-per-100-thousand-people",
       "fire-department-water-count-per-100-thousand-people",
@@ -145,6 +137,7 @@
       "academic-achievement-survey": 17,
       "accommodation-survey": 4,
       "administrative-investment-report": 13,
+      "after-school-club-status-report": 3,
       "age-adjusted-mortality-statistics": 1,
       "agricultural-income-statistics": 3,
       "agriculture-forestry-census": 12,
@@ -165,10 +158,12 @@
       "construction-work-statistics": 4,
       "cpi-annual": 19,
       "crop-statistics": 7,
+      "dv-consultation-report": 1,
       "economic-census-activity": 69,
       "economic-census-basic": 19,
       "economic-structure-survey": 15,
       "electricity-business-statistics": 2,
+      "emergency-rescue-status": 9,
       "employment-insurance-annual-report": 4,
       "employment-structure-survey": 22,
       "employment-trends-survey": 1,
@@ -192,7 +187,7 @@
       "hospital-report": 3,
       "household-survey": 25,
       "housing-finance-user-survey": 1,
-      "housing-land-survey": 40,
+      "housing-land-survey": 41,
       "housing-starts-statistics": 14,
       "inbound-consumption-survey": 3,
       "industrial-statistics": 1,
@@ -279,7 +274,7 @@
       "vehicle-registration-statistics": 1,
       "vital-statistics": 62,
       "voter-registration-statistics": 1,
-      "wage-structure-survey": 79,
+      "wage-structure-survey": 80,
       "waste-management-survey": 8,
       "wastewater-treatment-coverage-report": 2,
       "water-pollution-control-law-status": 1,
@@ -298,9 +293,9 @@
     "metricGroups": {
       "total": 328,
       "byStatus": {
-        "resolved": 294,
+        "resolved": 296,
         "unresolved": 0,
-        "not-applicable": 34,
+        "not-applicable": 32,
         "missing-lineage": 0
       },
       "coveragePct": 100,
@@ -411,6 +406,10 @@
       "electricity-business-statistics": [
         "local-economy",
         "regional-energy"
+      ],
+      "emergency-rescue-status": [
+        "healthcare",
+        "safety"
       ],
       "employment-structure-survey": [
         "childcare-services",
@@ -798,13 +797,13 @@
     }
   },
   "blog": {
-    "articles": 977,
-    "charts": 2531,
-    "applicableCharts": 2342,
+    "articles": 979,
+    "charts": 2533,
+    "applicableCharts": 2348,
     "byStatus": {
-      "resolved": 2342,
+      "resolved": 2348,
       "unresolved": 0,
-      "not-applicable": 189,
+      "not-applicable": 185,
       "missing-lineage": 0
     },
     "coveragePct": 100,
@@ -1054,7 +1053,6 @@
         "manufacturing-shipment-amount-vs-regional-industry-co2",
         "manufacturing-shipment-prefecture-ranking",
         "manufacturing-strength-factory-size",
-        "pharma-medical-device-production-map",
         "prefectural-income-gdp-ranking",
         "retail-establishments-by-prefecture",
         "retail-sales-amount-by-prefecture-prefecture-gap",
@@ -1106,6 +1104,9 @@
         "electricity-demand-gap",
         "energy-infrastructure-gas-electricity",
         "renewable-energy-regional-gap"
+      ],
+      "emergency-rescue-status": [
+        "ambulance-hospital-arrival-time-prefecture-gap"
       ],
       "employment-structure-survey": [
         "childcare-friendly-prefecture-ranking",
@@ -1251,7 +1252,6 @@
       ],
       "industrial-statistics": [
         "industrial-water-manufacturing-nexus",
-        "pharma-medical-device-production-map",
         "semiconductor-electronics-regional-map"
       ],
       "insurance-rate-org-statistics": [
@@ -1323,6 +1323,7 @@
         "camera-consumption-expenditure-prefecture-gap",
         "candy-expenditure-ranking",
         "capital-city-buying-patterns-47",
+        "capital-city-food-pattern-clusters-47",
         "carbonated-drink-spending-prefecture-gap",
         "carrot-consumption-quantity-prefecture-gap",
         "castella-expenditure-ranking",
@@ -1785,6 +1786,7 @@
         "delivery-hospital-count-prefecture-gap",
         "dental-clinic-count-prefecture-gap",
         "emergency-hospital-general-clinic-count-per-100k-prefecture",
+        "fewest-hospitals-prefecture",
         "hospital-bed-utilization-map",
         "inpatient-rate-prefecture-gap",
         "livable-prefecture-composite-ranking",
@@ -1897,6 +1899,7 @@
       ],
       "physician-survey": [
         "childcare-friendly-prefecture-ranking",
+        "fewest-hospitals-prefecture",
         "health-life-expectancy-structure",
         "hospital-bed-utilization-map"
       ],
@@ -2080,8 +2083,7 @@
         "wakayama-migration-flow"
       ],
       "resident-registry-population-survey": [
-        "foreign-resident-population-prefecture-gap",
-        "international-cooperation-volunteer-map"
+        "foreign-resident-population-prefecture-gap"
       ],
       "retail-price-survey": [
         "consumer-price-difference-index-utilities-prefecture-gap",
@@ -2426,6 +2428,12 @@
         "swimming-pool-public-vs-total-administrative-investment",
         "swimming-pool-public-vs-total-general-project-investment"
       ]
+    },
+    {
+      "surveyId": "after-school-club-status-report",
+      "rankingCount": 3,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "age-adjusted-mortality-statistics",
@@ -2782,6 +2790,12 @@
       "blogSlugs": []
     },
     {
+      "surveyId": "dv-consultation-report",
+      "rankingCount": 1,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "economic-census-activity",
       "rankingCount": 69,
       "themeKeys": [
@@ -2816,7 +2830,6 @@
         "manufacturing-shipment-amount-vs-regional-industry-co2",
         "manufacturing-shipment-prefecture-ranking",
         "manufacturing-strength-factory-size",
-        "pharma-medical-device-production-map",
         "prefectural-income-gdp-ranking",
         "retail-establishments-by-prefecture",
         "retail-sales-amount-by-prefecture-prefecture-gap",
@@ -2896,6 +2909,17 @@
         "electricity-demand-gap",
         "energy-infrastructure-gas-electricity",
         "renewable-energy-regional-gap"
+      ]
+    },
+    {
+      "surveyId": "emergency-rescue-status",
+      "rankingCount": 9,
+      "themeKeys": [
+        "healthcare",
+        "safety"
+      ],
+      "blogSlugs": [
+        "ambulance-hospital-arrival-time-prefecture-gap"
       ]
     },
     {
@@ -3165,7 +3189,7 @@
     },
     {
       "surveyId": "housing-land-survey",
-      "rankingCount": 40,
+      "rankingCount": 41,
       "themeKeys": [
         "earthquake-exposure",
         "living-housing",
@@ -3235,7 +3259,6 @@
       ],
       "blogSlugs": [
         "industrial-water-manufacturing-nexus",
-        "pharma-medical-device-production-map",
         "semiconductor-electronics-regional-map"
       ]
     },
@@ -3357,6 +3380,7 @@
         "camera-consumption-expenditure-prefecture-gap",
         "candy-expenditure-ranking",
         "capital-city-buying-patterns-47",
+        "capital-city-food-pattern-clusters-47",
         "carbonated-drink-spending-prefecture-gap",
         "carrot-consumption-quantity-prefecture-gap",
         "castella-expenditure-ranking",
@@ -3956,6 +3980,7 @@
         "delivery-hospital-count-prefecture-gap",
         "dental-clinic-count-prefecture-gap",
         "emergency-hospital-general-clinic-count-per-100k-prefecture",
+        "fewest-hospitals-prefecture",
         "hospital-bed-utilization-map",
         "inpatient-rate-prefecture-gap",
         "livable-prefecture-composite-ranking",
@@ -4247,6 +4272,7 @@
       ],
       "blogSlugs": [
         "childcare-friendly-prefecture-ranking",
+        "fewest-hospitals-prefecture",
         "health-life-expectancy-structure",
         "hospital-bed-utilization-map"
       ]
@@ -4559,8 +4585,7 @@
       "rankingCount": 2,
       "themeKeys": [],
       "blogSlugs": [
-        "foreign-resident-population-prefecture-gap",
-        "international-cooperation-volunteer-map"
+        "foreign-resident-population-prefecture-gap"
       ]
     },
     {
@@ -4940,7 +4965,7 @@
     },
     {
       "surveyId": "wage-structure-survey",
-      "rankingCount": 79,
+      "rankingCount": 80,
       "themeKeys": [
         "childcare-services",
         "construction-industry",

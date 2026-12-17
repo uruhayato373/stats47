@@ -1,0 +1,28 @@
+{
+  "kind": "scatter",
+  "xKey": "unmarried-ratio-male-30-34",
+  "yKey": "total-fertility-rate",
+  "year": "x:2020/y:2023",
+  "xSource": "r2:app/ranking/unmarried-ratio-male-30-34/values.json",
+  "ySource": "r2:app/ranking/total-fertility-rate/values.json",
+  "fetchedAt": "2026-08-11T23:17:35.578Z",
+  "restoredFrom": "scatter-restore-from-ssot (session 2026-08-12)",
+  "verifiedBy": "article-title-value-match",
+  "verifiedMatchRate": {
+    "x": 1,
+    "y": 1
+  },
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug unmarried-rate-40years-crisis --keys unmarried-ratio-male-30-34,total-fertility-rate --data-name unmarried-tfr-scatter",
+  "axes": {
+    "x": {
+      "metricKey": "unmarried-ratio-male-30-34",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "total-fertility-rate",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "retail-establishments-by-prefecture",
+  "year": "2021",
+  "unit": "事業所",
+  "label": "小売業事業所数（経済センサス活動調査）",
+  "readerLabel": "小売業事業所数（経済センサス活動調査）",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/retail-establishments-by-prefecture/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug retail-establishments-by-prefecture --keys retail-establishments-by-prefecture --data-name retail-establishments-prefecture-rankings",
+  "fetchedAt": "2026-12-17T07:06:52.398Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

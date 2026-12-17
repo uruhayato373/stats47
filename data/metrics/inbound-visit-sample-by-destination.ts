@@ -33,7 +33,7 @@ export const inboundVisitSampleByDestination: MetricConfig = {
         verification:
           '全国の重み付け前訪問標本101316人を年次報告書と照合。47県の回答数は整数かつ全国標本以下、県間重複あり。訪問者数は既存消費額・消費単価との丸め整合を共有する。',
         restore:
-          'node --import tsx .claude/scripts/themes/ingest-tourism-consumption.mjs --write-local',
+          'node --import tsx packages/ops/src/themes/ingest-tourism-consumption.mjs --write-local',
         sourceSha256:
           '30fd4a32fad1eeeaaded068bfaa649fb82b0a27459c37b763fd7c555428e5260',
       },

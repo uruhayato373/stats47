@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Geo 原典ページの読み方の台帳",
-  "description": "data/geo/source-pages/pages.json の形状契約。単体 GIS ページ /geo/datasets/<dataId> の読み方・対象時点・範囲・注意点・属性の単位を、版付きで持つ。配列の並びが公開と監査の順になるので変えない。dataId と relatedIds は geo.ksj-datasets の ID、version は GIS 台帳の版で現在の年ではない。読み込みは packages/data-configs/src/geo/source-pages.ts。",
+  "description": "data/geo/source-pages/pages.json の形状契約。単体 GIS ページ /geo/datasets/<dataId> の読み方・対象時点・範囲・注意点・属性の単位を、版付きで持つ。配列の並びが公開と監査の順になるので変えない。dataId と relatedIds は geo.ksj-datasets の ID、version は GIS 台帳の版で現在の年ではない。項目の key は配布ファイルでの属性名 (付け替えがあれば付け替え後) で、項目名は属性の台帳から引く。読み込みは packages/data-configs/src/geo/source-pages.ts。",
   "type": "object",
   "required": ["pages"],
   "additionalProperties": false,
@@ -26,11 +26,11 @@
             "type": "array",
             "items": {
               "type": "object",
-              "required": ["key", "label", "description"],
+              "required": ["key", "description"],
               "additionalProperties": false,
               "properties": {
                 "key": { "type": "string", "minLength": 1 },
-                "label": { "type": "string", "minLength": 1 },
+                "label": { "description": "項目名。属性の原典台帳 (geo.ksj-attributes) にその属性があれば書かず、台帳の displayLabel (無ければ label) を引く。台帳に無い属性 (配布ファイルが持たない・派生で属性が落ちたもの) だけここに書く", "type": "string", "minLength": 1 },
                 "description": { "type": "string", "minLength": 1 },
                 "unit": { "type": "string", "minLength": 1 },
                 "alternateUnit": {

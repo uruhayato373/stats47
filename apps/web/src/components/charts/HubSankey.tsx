@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useRef } from "react";
+import { useMemo, useRef, useState } from "react";
 
 import { estimateTextWidth, useReadableFontSize } from "@stats47/visualization";
 
@@ -285,6 +285,25 @@ export function HubSankey({
   // ノードの列の上端 (padTop) より上に置く。等倍では従来どおり中央のノードのすぐ上
   const centerLabelBase = stacked ? Math.min(model.focusTop, metrics.padTop) : model.focusTop;
 
+  /** 選んだ流れ (「left-0」など)。選ぶとその流れだけ色を残し、ほかを灰色に薄くする。値はラベルに常に出ているので読み上げには影響しない */
+  const [active, setActive] = useState<string | null>(null);
+  const pickHandlers = (id: string) => ({
+    onPointerEnter: (event: React.PointerEvent) => {
+      if (event.pointerType === "mouse") setActive(id);
+    },
+    onPointerLeave: (event: React.PointerEvent) => {
+      if (event.pointerType === "mouse") setActive(null);
+    },
+    onClick: () => setActive((current) => (current === id ? null : id)),
+  });
+  const ribbonStyle = (id: string, color: string) =>
+    active === null
+      ? { fill: color, fillOpacity: 0.4 }
+      : active === id
+        ? { fill: color, fillOpacity: 0.75 }
+        : { className: "fill-muted-foreground", fillOpacity: 0.15 };
+  const nodeOpacity = (id: string) => (active === null || active === id ? 1 : 0.35);
+
   /** ノードの横のラベル。狭い幅では名前と値を 2 行に分け、行 (ノードが低くても labelAdv の高さ) の中央に置く */
   const nodeLabel = (n: LaidNode, x: number, anchor: "start" | "end") => {
     if (!stacked) {
@@ -350,10 +369,10 @@ export function HubSankey({
         )}
 
         {model.leftRibbons.map((d, i) => (
-          <path key={`lr-${i}`} d={d} fill={leftColor} fillOpacity={0.4} />
+          <path key={`lr-${i}`} d={d} {...ribbonStyle(`left-${i}`, leftColor)} {...pickHandlers(`left-${i}`)} />
         ))}
         {model.rightRibbons.map((d, i) => (
-          <path key={`rr-${i}`} d={d} fill={rightColor} fillOpacity={0.4} />
+          <path key={`rr-${i}`} d={d} {...ribbonStyle(`right-${i}`, rightColor)} {...pickHandlers(`right-${i}`)} />
         ))}
 
         <rect
@@ -386,7 +405,7 @@ export function HubSankey({
         </text>
 
         {model.left.map((n, i) => (
-          <g key={`l-${i}`}>
+          <g key={`l-${i}`} opacity={nodeOpacity(`left-${i}`)} {...pickHandlers(`left-${i}`)}>
             <rect
               x={model.xLeftNode}
               y={n.y}
@@ -400,7 +419,7 @@ export function HubSankey({
         ))}
 
         {model.right.map((n, i) => (
-          <g key={`r-${i}`}>
+          <g key={`r-${i}`} opacity={nodeOpacity(`right-${i}`)} {...pickHandlers(`right-${i}`)}>
             <rect
               x={model.xRightNode}
               y={n.y}

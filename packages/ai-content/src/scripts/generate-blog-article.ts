@@ -53,7 +53,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { buildArticleMaterials } from "../services/blog-article-materials";
-import { migrationPrefecture, slugForTopic, type TopicEntry } from "../services/blog-batch";
+import { slugForTopic, topicPrefecture, type TopicEntry } from "../services/blog-batch";
 import { gateTopicData, type GroundedRow } from "../services/blog-topic-gate";
 import { decideOutcome } from "../services/generation-outcome";
 import {
@@ -110,6 +110,13 @@ function run(cmd: string, cmdArgs: string[]): { ok: boolean; stdout: string; std
   return { ok: r.status === 0, stdout: r.stdout ?? "", stderr: r.stderr ?? "" };
 }
 
+/** 接地した値から記事の図を描く。失敗したら理由を返す */
+function drawCharts(slug: string): string | null {
+  const charted = run("npx", ["tsx", ".claude/scripts/blog/generate-article-charts.ts", "--slug", slug]);
+  if (!charted.ok) return `チャート生成に失敗: ${charted.stderr.trim().slice(0, 200)}`;
+  return null;
+}
+
 /**
  * 型G (移動の流れ) の接地・図・執筆指示を用意する。失敗したら理由を返す。
  * 図とリンクの組み方は公開済みの G 型記事 (kanagawa-migration-flow など) と同じにする。
@@ -121,8 +128,8 @@ function prepareMigrationFlow(
 ): string | null {
   const fetched = run("node", ["packages/ops/src/blog/fetch-migration-flow.mjs", "--slug", slug, "--pref", pref.prefCode]);
   if (!fetched.ok) return `移動の流れの接地に失敗: ${fetched.stderr.trim().slice(0, 200)}`;
-  const charted = run("npx", ["tsx", ".claude/scripts/blog/generate-article-charts.ts", "--slug", slug]);
-  if (!charted.ok) return `チャート生成に失敗: ${charted.stderr.trim().slice(0, 200)}`;
+  const chartFailure = drawCharts(slug);
+  if (chartFailure) return chartFailure;
   const links = [
     `/areas/${pref.prefCode}|${pref.prefName}のデータ`,
     ...(pref.prefCode === "13000" ? [] : ["/areas/13000|東京都のデータ"]),
@@ -140,8 +147,38 @@ function prepareMigrationFlow(
     "--archetype", "G",
     "--title-hint", titleHint,
     "--links", links.join(","),
-    "--source-links", "moving-in-excess-rate|転入超過率ランキング",
+    "--source-links", "moving-in-excess-rate|県全体の転入超過率ランキング",
     "--figures", figures.join(","),
+  ]);
+  if (!prompted.ok) return `執筆指示の作成に失敗: ${prompted.stderr.trim().slice(0, 200)}`;
+  return null;
+}
+
+/** 型F (県内の市町村の財政の差) の接地・図・執筆指示を用意する。失敗したら理由を返す。構成は公開済みの F 型記事と同じ */
+function prepareMunicipalFinance(
+  slug: string,
+  pref: { prefCode: string; prefName: string },
+  titleHint: string,
+): string | null {
+  const fetched = run("node", ["packages/ops/src/blog/fetch-municipal-finance.mjs", "--slug", slug, "--pref", pref.prefCode]);
+  if (!fetched.ok) return `市町村の財政の接地に失敗: ${fetched.stderr.trim().slice(0, 200)}`;
+  const chartFailure = drawCharts(slug);
+  if (chartFailure) return chartFailure;
+  const prompted = run("node", [
+    "packages/ops/src/blog/build-article-prompt.mjs",
+    "--slug", slug,
+    "--archetype", "F",
+    "--title-hint", titleHint,
+    "--links", [
+      `/areas/${pref.prefCode}|${pref.prefName}のデータ`,
+      "/themes/local-finance|地方財政のテーマ",
+      "/category/administrativefinancial|行政・財政カテゴリの統計一覧",
+    ].join(","),
+    "--figures", [
+      `${slug}-finance-index-ranking.svg|${pref.prefName}の市町村別 財政力指数`,
+      `${slug}-finance-debt-ranking.svg|${pref.prefName}の市町村別 実質公債費比率`,
+      `${slug}-finance-timeseries.svg|${pref.prefName}の市町村 財政力指数の推移`,
+    ].join(","),
   ]);
   if (!prompted.ok) return `執筆指示の作成に失敗: ${prompted.stderr.trim().slice(0, 200)}`;
   return null;
@@ -337,10 +374,11 @@ async function main() {
     targets.push(slug);
     log(`\n=== ${slug} (型${topic.archetype}) ===`);
 
-    // 型G はランキングの値ではなく県間の移動の流れで接地し、執筆指示も型 F/G/E 共通の組み立てを使う。
-    const migration = migrationPrefecture(topic);
-    if (topic.archetype === "G") {
-      const failure = migration ? prepareMigrationFlow(slug, migration, topic.suggestedTitle) : "県コードを題材から読めない";
+    // 型G (県間の移動)・型F (県内の市町村の財政) はランキングの値では接地しない。執筆指示も型 F/G/E 共通の組み立てを使う。
+    const prepareByPrefecture = { G: prepareMigrationFlow, F: prepareMunicipalFinance }[topic.archetype];
+    if (prepareByPrefecture) {
+      const pref = topicPrefecture(topic);
+      const failure = pref ? prepareByPrefecture(slug, pref, topic.suggestedTitle) : "県コードを題材から読めない";
       if (failure) {
         log(`[reject] ${failure}`);
         fs.rmSync(dir, { recursive: true, force: true });
@@ -348,10 +386,10 @@ async function main() {
         continue;
       }
       if (DRY_RUN) {
-        log(`[dry-run] 移動の流れを接地 / 図 3 枚 / prompt を作成`);
+        log(`[dry-run] ${pref?.prefName}の値を接地 / 図 3 枚 / prompt を作成`);
         fs.rmSync(dir, { recursive: true, force: true });
       } else {
-        log(`[ready] ${slug} — 移動の流れ (${migration?.prefName}) / 図 3 枚。prompt: ${path.relative(PROJECT_ROOT, path.join(dir, "article.prompt.txt"))}`);
+        log(`[ready] ${slug} — ${pref?.prefName} / 図 3 枚。prompt: ${path.relative(PROJECT_ROOT, path.join(dir, "article.prompt.txt"))}`);
       }
       counters.ok++;
       continue;

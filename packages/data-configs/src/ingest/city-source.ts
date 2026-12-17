@@ -1,4 +1,4 @@
-import { isCityAreaCode, PREFECTURE_CAPITAL_CITIES } from "@stats47/area";
+import { isCityAreaCode, PREFECTURE_CAPITAL_CITIES, prefectureAreaCodeOf } from "@stats47/area";
 import { prefToCityStatsDataId } from "../ssds/entity-source";
 import type { AreaAxisMember } from "../area-axis.js";
 import type { KakeiChousaSource, MetricConfig, SourceConfig } from "../types.js";
@@ -87,6 +87,23 @@ export function remapKakeiAreas(values: EstatValue[]): EstatValue[] {
     const pref = KAKEI_CITY_TO_PREF.get(v["@area"]);
     if (!pref) continue;
     out.push({ ...v, "@area": pref });
+  }
+  return out;
+}
+
+/** 都道府県庁所在市ではない政令市。市区町村コードの先頭 2 桁が同じでも都道府県の値にしない */
+const NON_CAPITAL_DESIGNATED_CITIES = new Set(["14130", "14150", "22130", "27140", "40100"]);
+
+/**
+ * 市区町村コード 5 桁の地域を、県庁所在市なら都道府県コード (NN000) へ写す (消費者物価指数など)。
+ * 全国・地方・都市階級 (00xxx) と、県庁所在市ではない政令市は捨てる。
+ */
+export function remapCapitalCityCodes(values: EstatValue[]): EstatValue[] {
+  const out: EstatValue[] = [];
+  for (const v of values) {
+    const area = v["@area"];
+    if (!isCityAreaCode(area) || NON_CAPITAL_DESIGNATED_CITIES.has(area)) continue;
+    out.push({ ...v, "@area": prefectureAreaCodeOf(area) });
   }
   return out;
 }

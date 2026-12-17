@@ -192,7 +192,7 @@ const withUnit = (m: Metric, v: number) => `${fmt(v, m.decimals)}${m.unit}`;
 export function isCapitalCityMetric(key: string, item: Item): boolean {
   if (item.sourceConfig?.recipe?.kind === 'kakei-chousa' || /県庁所在市/.test(item.subtitle ?? '')) return true;
   const config = getMetricConfig(key);
-  if (/県庁所在市/.test([config?.description, config?.subtitle].filter(Boolean).join(' '))) return true;
+  if (/県庁所在市/.test([config?.description, config?.subtitle].filter(Boolean).join(' ')) || /値は都道府県庁所在市/.test(config?.note ?? '')) return true;
   const code = item.sourceConfig?.recipe?.estatParams?.cdCat01?.replace(/^#/, '');
   return Boolean(code && (SSDS_PROVENANCE as Record<string, { originalSurveys?: { id: string }[] }>)[code]?.originalSurveys?.some((s) => s.id === 'household-survey'));
 }

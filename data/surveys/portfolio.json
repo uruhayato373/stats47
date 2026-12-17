@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-17",
   "linkage": {
-    "auditedAt": "2026-12-15",
-    "metrics": 2811,
-    "resolved": 2687,
+    "auditedAt": "2026-12-17",
+    "metrics": 2819,
+    "resolved": 2702,
     "unresolved": 0,
     "coveragePct": 100,
     "unresolvedByReason": {},
@@ -175,6 +175,40 @@
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
       "liveItemCount": 13
+    },
+    {
+      "surveyId": "after-school-club-status-report",
+      "name": "放課後児童健全育成事業（放課後児童クラブ）の実施状況",
+      "organization": "こども家庭庁",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "r2-drift",
+      "editorialStatus": "fallback",
+      "itemCount": 3,
+      "activeItemCount": 3,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": false,
+      "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
     },
     {
       "surveyId": "age-adjusted-mortality-statistics",
@@ -767,7 +801,7 @@
       ],
       "lastReviewedAt": "2026-07-11",
       "nextReviewAt": "2026-08-09",
-      "liveItemCount": 126
+      "liveItemCount": 114
     },
     {
       "surveyId": "childcare-related-status-report",
@@ -1342,6 +1376,40 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "dv-consultation-report",
+      "name": "配偶者暴力相談支援センターにおける相談件数等",
+      "organization": "内閣府男女共同参画局",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "r2-drift",
+      "editorialStatus": "fallback",
+      "itemCount": 1,
+      "activeItemCount": 1,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": false,
+      "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "economic-census-activity",
       "name": "経済センサス-活動調査",
       "organization": "総務省・経済産業省",
@@ -1603,6 +1671,40 @@
             "2026-W48"
           ],
           "rankingOutboundClicks": 0
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "emergency-rescue-status",
+      "name": "救急・救助の現況",
+      "organization": "消防庁",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "r2-drift",
+      "editorialStatus": "fallback",
+      "itemCount": 9,
+      "activeItemCount": 9,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": false,
+      "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
         }
       },
       "currentHypothesis": null,
@@ -2846,8 +2948,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 40,
-      "activeItemCount": 40,
+      "itemCount": 41,
+      "activeItemCount": 41,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -5727,7 +5829,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 32
+      "liveItemCount": 21
     },
     {
       "surveyId": "population-projection",
@@ -6278,7 +6380,7 @@
       "editorialStatus": "implemented",
       "itemCount": 6,
       "activeItemCount": 6,
-      "liveItemCount": 1,
+      "liveItemCount": 6,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -6678,7 +6780,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 48
+      "liveItemCount": 43
     },
     {
       "surveyId": "school-health-survey",
@@ -7708,8 +7810,8 @@
       "lifecycleStatus": "improve",
       "linkageStatus": "ok",
       "editorialStatus": "measuring",
-      "itemCount": 79,
-      "activeItemCount": 79,
+      "itemCount": 80,
+      "activeItemCount": 80,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,

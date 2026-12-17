@@ -1,0 +1,447 @@
+{
+  "title": "水稲収穫量の年ごとの集計",
+  "unit": "t",
+  "source": "作物統計調査",
+  "rows": [
+    {
+      "year": "2019",
+      "total": 7761619,
+      "top10Sum": 4137600,
+      "top10Share": 53.3,
+      "tohokuSum": 2238600,
+      "hokurikuSum": 1115300,
+      "tohokuHokurikuShare": 43.2,
+      "tohokuShare": 28.8,
+      "hokurikuShare": 14.4,
+      "areaTotal": 1469236,
+      "tohokuHokurikuSum": 3353900,
+      "niigataShareOfHokuriku": 57.9,
+      "yieldAll47": 528.3,
+      "harvestAreaCorrelation": 0.993,
+      "yieldMax": 627,
+      "yieldMin": 295,
+      "areaMax": 119200,
+      "areaMin": 129
+    },
+    {
+      "year": "2020",
+      "total": 7762686,
+      "top10Sum": 4194900,
+      "top10Share": 54.0,
+      "tohokuSum": 2236400,
+      "hokurikuSum": 1134500,
+      "tohokuHokurikuShare": 43.4,
+      "tohokuShare": 28.8,
+      "hokurikuShare": 14.6,
+      "areaTotal": 1461774,
+      "tohokuHokurikuSum": 3370900,
+      "niigataShareOfHokuriku": 58.8,
+      "yieldAll47": 531.0,
+      "harvestAreaCorrelation": 0.995,
+      "yieldMax": 628,
+      "yieldMin": 322,
+      "areaMax": 119500,
+      "areaMin": 124
+    },
+    {
+      "year": "2021",
+      "total": 7562746,
+      "top10Sum": 3970000,
+      "top10Share": 52.5,
+      "tohokuSum": 2109700,
+      "hokurikuSum": 1071600,
+      "tohokuHokurikuShare": 42.1,
+      "tohokuShare": 27.9,
+      "hokurikuShare": 14.2,
+      "areaTotal": 1403216,
+      "tohokuHokurikuSum": 3181300,
+      "niigataShareOfHokuriku": 57.9,
+      "yieldAll47": 539.0,
+      "harvestAreaCorrelation": 0.995,
+      "yieldMax": 626,
+      "yieldMin": 325,
+      "areaMax": 117200,
+      "areaMin": 120
+    },
+    {
+      "year": "2022",
+      "total": 7268904,
+      "top10Sum": 3746400,
+      "top10Share": 51.5,
+      "tohokuSum": 1948400,
+      "hokurikuSum": 1072300,
+      "tohokuHokurikuShare": 41.6,
+      "tohokuShare": 26.8,
+      "hokurikuShare": 14.8,
+      "areaTotal": 1354964,
+      "tohokuHokurikuSum": 3020700,
+      "niigataShareOfHokuriku": 58.8,
+      "yieldAll47": 536.5,
+      "harvestAreaCorrelation": 0.998,
+      "yieldMax": 608,
+      "yieldMin": 301,
+      "areaMax": 116000,
+      "areaMin": 115
+    },
+    {
+      "year": "2023",
+      "total": 7164715,
+      "top10Sum": 3737100,
+      "top10Share": 52.2,
+      "tohokuSum": 1987600,
+      "hokurikuSum": 1015300,
+      "tohokuHokurikuShare": 41.9,
+      "tohokuShare": 27.7,
+      "hokurikuShare": 14.2,
+      "areaTotal": 1343807,
+      "tohokuHokurikuSum": 3002900,
+      "niigataShareOfHokuriku": 58.3,
+      "yieldAll47": 533.2,
+      "harvestAreaCorrelation": 0.996,
+      "yieldMax": 614,
+      "yieldMin": 321,
+      "areaMax": 115800,
+      "areaMin": 111
+    },
+    {
+      "year": "2024",
+      "total": 7344993,
+      "top10Sum": 3929700,
+      "top10Share": 53.5,
+      "tohokuSum": 2090500,
+      "hokurikuSum": 1052800,
+      "tohokuHokurikuShare": 42.8,
+      "tohokuShare": 28.5,
+      "hokurikuShare": 14.3,
+      "areaTotal": 1359126,
+      "tohokuHokurikuSum": 3143300,
+      "niigataShareOfHokuriku": 59.2,
+      "yieldAll47": 540.4,
+      "harvestAreaCorrelation": 0.996,
+      "yieldMax": 623,
+      "yieldMin": 326,
+      "areaMax": 116200,
+      "areaMin": 107
+    },
+    {
+      "year": "2025",
+      "total": 7789848,
+      "top10Sum": 4147200,
+      "top10Share": 53.2,
+      "tohokuSum": 2202500,
+      "hokurikuSum": 1084700,
+      "tohokuHokurikuShare": 42.2,
+      "tohokuShare": 28.3,
+      "hokurikuShare": 13.9,
+      "areaTotal": 1424964,
+      "tohokuHokurikuSum": 3287200,
+      "niigataShareOfHokuriku": 58.8,
+      "yieldAll47": 546.7,
+      "harvestAreaCorrelation": 0.997,
+      "yieldMax": 626,
+      "yieldMin": 314,
+      "areaMax": 117700,
+      "areaMin": 112
+    }
+  ],
+  "farmland2024": [
+    {
+      "areaName": "新潟県",
+      "riceArea": 116200,
+      "cultivatedArea": 166500,
+      "sharePercent": 69.8
+    },
+    {
+      "areaName": "富山県",
+      "riceArea": 35000,
+      "cultivatedArea": 57400,
+      "sharePercent": 61.0
+    },
+    {
+      "areaName": "福井県",
+      "riceArea": 23500,
+      "cultivatedArea": 39500,
+      "sharePercent": 59.5
+    },
+    {
+      "areaName": "秋田県",
+      "riceArea": 84200,
+      "cultivatedArea": 145600,
+      "sharePercent": 57.8
+    },
+    {
+      "areaName": "滋賀県",
+      "riceArea": 28400,
+      "cultivatedArea": 49600,
+      "sharePercent": 57.3
+    },
+    {
+      "areaName": "石川県",
+      "riceArea": 22300,
+      "cultivatedArea": 39500,
+      "sharePercent": 56.5
+    },
+    {
+      "areaName": "山形県",
+      "riceArea": 60800,
+      "cultivatedArea": 113200,
+      "sharePercent": 53.7
+    },
+    {
+      "areaName": "宮城県",
+      "riceArea": 62800,
+      "cultivatedArea": 123900,
+      "sharePercent": 50.7
+    },
+    {
+      "areaName": "兵庫県",
+      "riceArea": 34000,
+      "cultivatedArea": 71300,
+      "sharePercent": 47.7
+    },
+    {
+      "areaName": "福島県",
+      "riceArea": 62700,
+      "cultivatedArea": 133700,
+      "sharePercent": 46.9
+    },
+    {
+      "areaName": "京都府",
+      "riceArea": 13600,
+      "cultivatedArea": 29000,
+      "sharePercent": 46.9
+    },
+    {
+      "areaName": "岡山県",
+      "riceArea": 28000,
+      "cultivatedArea": 61600,
+      "sharePercent": 45.5
+    },
+    {
+      "areaName": "佐賀県",
+      "riceArea": 22400,
+      "cultivatedArea": 49600,
+      "sharePercent": 45.2
+    },
+    {
+      "areaName": "三重県",
+      "riceArea": 24900,
+      "cultivatedArea": 55700,
+      "sharePercent": 44.7
+    },
+    {
+      "areaName": "島根県",
+      "riceArea": 15900,
+      "cultivatedArea": 35600,
+      "sharePercent": 44.7
+    },
+    {
+      "areaName": "栃木県",
+      "riceArea": 53000,
+      "cultivatedArea": 120400,
+      "sharePercent": 44.0
+    },
+    {
+      "areaName": "奈良県",
+      "riceArea": 8000,
+      "cultivatedArea": 18700,
+      "sharePercent": 42.8
+    },
+    {
+      "areaName": "千葉県",
+      "riceArea": 50600,
+      "cultivatedArea": 119500,
+      "sharePercent": 42.3
+    },
+    {
+      "areaName": "福岡県",
+      "riceArea": 32600,
+      "cultivatedArea": 78000,
+      "sharePercent": 41.8
+    },
+    {
+      "areaName": "高知県",
+      "riceArea": 10300,
+      "cultivatedArea": 25000,
+      "sharePercent": 41.2
+    },
+    {
+      "areaName": "広島県",
+      "riceArea": 20600,
+      "cultivatedArea": 50500,
+      "sharePercent": 40.8
+    },
+    {
+      "areaName": "埼玉県",
+      "riceArea": 29600,
+      "cultivatedArea": 72700,
+      "sharePercent": 40.7
+    },
+    {
+      "areaName": "茨城県",
+      "riceArea": 62500,
+      "cultivatedArea": 158300,
+      "sharePercent": 39.5
+    },
+    {
+      "areaName": "山口県",
+      "riceArea": 16800,
+      "cultivatedArea": 42900,
+      "sharePercent": 39.2
+    },
+    {
+      "areaName": "岐阜県",
+      "riceArea": 21100,
+      "cultivatedArea": 53900,
+      "sharePercent": 39.1
+    },
+    {
+      "areaName": "鳥取県",
+      "riceArea": 11800,
+      "cultivatedArea": 32300,
+      "sharePercent": 36.5
+    },
+    {
+      "areaName": "愛知県",
+      "riceArea": 26200,
+      "cultivatedArea": 72000,
+      "sharePercent": 36.4
+    },
+    {
+      "areaName": "徳島県",
+      "riceArea": 9890,
+      "cultivatedArea": 27200,
+      "sharePercent": 36.4
+    },
+    {
+      "areaName": "大阪府",
+      "riceArea": 4290,
+      "cultivatedArea": 11900,
+      "sharePercent": 36.1
+    },
+    {
+      "areaName": "香川県",
+      "riceArea": 9820,
+      "cultivatedArea": 28100,
+      "sharePercent": 34.9
+    },
+    {
+      "areaName": "大分県",
+      "riceArea": 18000,
+      "cultivatedArea": 53800,
+      "sharePercent": 33.5
+    },
+    {
+      "areaName": "岩手県",
+      "riceArea": 45500,
+      "cultivatedArea": 146000,
+      "sharePercent": 31.2
+    },
+    {
+      "areaName": "長野県",
+      "riceArea": 30300,
+      "cultivatedArea": 103800,
+      "sharePercent": 29.2
+    },
+    {
+      "areaName": "愛媛県",
+      "riceArea": 12700,
+      "cultivatedArea": 43600,
+      "sharePercent": 29.1
+    },
+    {
+      "areaName": "青森県",
+      "riceArea": 42400,
+      "cultivatedArea": 147300,
+      "sharePercent": 28.8
+    },
+    {
+      "areaName": "熊本県",
+      "riceArea": 29700,
+      "cultivatedArea": 103300,
+      "sharePercent": 28.8
+    },
+    {
+      "areaName": "静岡県",
+      "riceArea": 14500,
+      "cultivatedArea": 58300,
+      "sharePercent": 24.9
+    },
+    {
+      "areaName": "宮崎県",
+      "riceArea": 14500,
+      "cultivatedArea": 62500,
+      "sharePercent": 23.2
+    },
+    {
+      "areaName": "群馬県",
+      "riceArea": 14300,
+      "cultivatedArea": 63200,
+      "sharePercent": 22.6
+    },
+    {
+      "areaName": "長崎県",
+      "riceArea": 9420,
+      "cultivatedArea": 44900,
+      "sharePercent": 21.0
+    },
+    {
+      "areaName": "山梨県",
+      "riceArea": 4680,
+      "cultivatedArea": 23000,
+      "sharePercent": 20.3
+    },
+    {
+      "areaName": "和歌山県",
+      "riceArea": 5680,
+      "cultivatedArea": 30700,
+      "sharePercent": 18.5
+    },
+    {
+      "areaName": "神奈川県",
+      "riceArea": 2840,
+      "cultivatedArea": 17800,
+      "sharePercent": 16.0
+    },
+    {
+      "areaName": "鹿児島県",
+      "riceArea": 17100,
+      "cultivatedArea": 110400,
+      "sharePercent": 15.5
+    },
+    {
+      "areaName": "北海道",
+      "riceArea": 95000,
+      "cultivatedArea": 1138000,
+      "sharePercent": 8.3
+    },
+    {
+      "areaName": "東京都",
+      "riceArea": 107,
+      "cultivatedArea": 6090,
+      "sharePercent": 1.8
+    },
+    {
+      "areaName": "沖縄県",
+      "riceArea": 599,
+      "cultivatedArea": 35900,
+      "sharePercent": 1.7
+    }
+  ],
+  "definitions": {
+    "東北": [
+      "青森県",
+      "岩手県",
+      "宮城県",
+      "秋田県",
+      "山形県",
+      "福島県"
+    ],
+    "北陸": [
+      "新潟県",
+      "富山県",
+      "石川県",
+      "福井県"
+    ]
+  }
+}

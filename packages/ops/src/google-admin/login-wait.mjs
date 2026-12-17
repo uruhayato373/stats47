@@ -2,12 +2,11 @@
  * login-wait — `cli.mjs login --wait` の待ち方と判定。
  *
  * Google のログインは人が通常の Chrome で行う (パスワード・2 段階認証・パスキーを自動化しない。README「実行境界」)。
- * ここは、その Chrome が閉じられるのを待ち、閉じたあとに専用プロファイルの認証 cookie の有無を確かめるだけ。
- * cookie は名前と期限だけを読む (session-preflight.mjs の runPreflight。値は読まない)。
+ * ここは、その Chrome が閉じられるのを待つだけ。閉じたあとの確認は measurement/gsc-login-probe.mjs が取得と同じ経路で行う。
  *
  * Chrome は起動中、プロファイルに SingletonLock を置き、終了すると消す。強制終了などで残ったロックは、
  * 指しているプロセスがもう居なければ消して「閉じている」とみなす (判定は measurement/native-profile.mjs)。
- * 新しい認証 cookie は Chrome を閉じるまでディスクに書かれないことがあるので、閉じてから読む。
+ * 新しい認証 cookie は Chrome を閉じるまでディスクに書かれないことがあるので、閉じてから確かめる。
  */
 import { nativeProfileOpen } from '../measurement/native-profile.mjs';
 
@@ -41,9 +40,10 @@ export async function waitForProfileClosed(profileDir, {
   return 'closed';
 }
 
-/** 事前確認の結果から GSC の行を取り出し、使えるか (有効・期限が近い) を返す */
-export function gscSession(preflight) {
-  const row = preflight.sources.find((s) => s.source === 'gsc');
-  if (!row) return { usable: false, state: 'missing', reason: 'auth-credentials.json の sessions に gsc が無い' };
-  return { usable: row.state === 'valid' || row.state === 'expiring', state: row.state, reason: row.reason };
+/**
+ * ログインの窓を開くべき結果か。通信の失敗・権限の不足・Chrome が開いたまま・判定できない画面では開かない
+ * (入り直しても直らないか、入り直しが要る証拠が無い)。
+ */
+export function needsGscLogin(status) {
+  return ['auth_required', 'human_2fa', 'account_mismatch', 'session_missing'].includes(status);
 }

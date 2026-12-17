@@ -8,6 +8,7 @@ import { MUNICIPALITY_METRIC_AVAILABILITY as availability } from "@stats47/data-
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import { readSnapshot } from "../../../packages/data-configs/scripts/lib/estat-table-reader.ts";
 import { stripCatCodePrefix } from "../../../packages/ops/src/estat/ssds-level-coverage.mjs";
+import { findCoverageDrift } from "../../../packages/ops/src/estat/ssds-city-coverage.mjs";
 import { toCsv } from "../../../packages/ops/src/products/lib/muni-data-product.mjs";
 
 const out = process.argv[2] === "--out" && process.argv[3];
@@ -59,5 +60,12 @@ async function inspect() {
   }
 }
 await Promise.all(Array.from({ length: 4 }, inspect));
+const decisions = read(datasetPath("estat.ssds-city-coverage")).items;
+for (const r of rows) r.採否 = decisions[`${r.表ID}|${r.コード}`]?.decision ?? "";
 fs.writeFileSync(out, toCsv(Object.keys(rows[0]), rows.map(r => Object.values(r)), { bom: true }));
 console.log({ total: rows.length, checked: pending.length, numeric: pending.filter(r => r.実測 === "数値あり").length });
+const drift = findCoverageDrift(pending, decisions);
+if (drift.length) {
+  console.error(`採否の台帳 (estat.ssds-city-coverage) とずれている ${drift.length} 件\n${drift.join("\n")}`);
+  process.exitCode = 1;
+}

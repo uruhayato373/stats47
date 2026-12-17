@@ -343,10 +343,6 @@
               "shortLabel": "持ち家の延べ床面積"
             },
             {
-              "rankingKey": "penal-code-offenses-recognized-per-1000",
-              "shortLabel": "犯罪認知件数(千人比)"
-            },
-            {
               "rankingKey": "sewage-treatment-coverage-rate",
               "shortLabel": "汚水処理人口普及率"
             },
@@ -459,6 +455,10 @@
             {
               "rankingKey": "taxpayer-ratio-per-pref-resident",
               "shortLabel": "納税義務者割合"
+            },
+            {
+              "rankingKey": "residential-land-price-change-rate",
+              "shortLabel": "住宅地価変動率"
             }
           ]
         },
@@ -738,24 +738,6 @@
       ]
     },
     {
-      "sectionKey": "land-price",
-      "kind": "land-price",
-      "title": "地価",
-      "sortOrder": 100,
-      "blocks": [
-        {
-          "blockType": "ranked-kpi-grid",
-          "blockKey": "land-price-kpi",
-          "metrics": [
-            {
-              "rankingKey": "residential-land-price-change-rate",
-              "shortLabel": "住宅地価変動率"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "sectionKey": "tourism",
       "kind": "tourism",
       "title": "旅行者",
@@ -978,13 +960,17 @@
     {
       "sectionKey": "safety-living",
       "kind": "civic-living",
-      "title": "安全・くらし",
+      "title": "安全・防災",
       "sortOrder": 40,
       "blocks": [
         {
           "blockType": "ranked-kpi-grid",
           "blockKey": "safety-kpi",
           "metrics": [
+            {
+              "rankingKey": "penal-code-offenses-recognized-per-1000",
+              "shortLabel": "犯罪認知件数(千人比)"
+            },
             {
               "rankingKey": "criminal-arrest-rate",
               "shortLabel": "刑法犯検挙率"
@@ -1030,7 +1016,8 @@
             "sortOrder": 60
           }
         }
-      ]
+      ],
+      "description": "犯罪・警察・災害被害と交通事故"
     }
   ]
 }

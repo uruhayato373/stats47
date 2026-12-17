@@ -369,7 +369,7 @@ function main() {
       if (!dueDate || dueDate > today) continue;
       due++;
       const theme = byTheme.get(e.themeKey);
-      const observation = observeCheckpoint(e, cp, theme, today);
+      const observation = /** @type {any} */ (observeCheckpoint(e, cp, theme, today));
       if (!recordCheckpoint(e, cp, observation)) continue;
       recorded++;
       console.log(`記録: ${e.experimentId} ${cp} (${observation.status})`);

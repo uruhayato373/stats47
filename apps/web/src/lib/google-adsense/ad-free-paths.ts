@@ -1,6 +1,7 @@
 import 'server-only';
 
 import { hrefFor } from '@stats47/data-configs/content/href';
+import { publishedGeoQuestionPaths } from '@stats47/gis/geo-questions';
 import { INFRA_NETWORKS, isInfraNetworkAdFree } from '@stats47/gis/infra-history';
 import { GIS_DATASETS, getKsjLicensePolicy } from '@stats47/gis/mlit-ksj/catalog';
 
@@ -23,6 +24,8 @@ export const AD_FREE_PATH_PREFIXES: readonly string[] = [
   // 重ね合わせ画面は、クエリで非商用の主題 (高速道路・鉄道の時系列) を足せるので、パスの判定では止められない。
   // 常に広告なしにする (GEO-OVERLAY-URL-01 の決定)
   '/geo/map',
+  // 問いのページ: 高速道路・鉄道の時系列 (非商用) を入力にするので広告なし (2026-11-30 オーナー判断)。公開中の問いだけ載せる
+  ...publishedGeoQuestionPaths(),
   ...INFRA_NETWORKS.filter(isInfraNetworkAdFree).map((network) => `/geo/history/${network.key}`),
   ...AD_FREE_THEME_KEYS.map((themeKey) => hrefFor('theme', { themeSlug: themeKey })),
   // 単体 GIS ページが存在するデータ (public-r2-eligible。/geo/datasets/[dataId] の notFound と同じ条件) だけを載せる。

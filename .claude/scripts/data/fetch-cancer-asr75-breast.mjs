@@ -10,7 +10,7 @@
  *
  * 手順:
  *   1. ダウンロードページから該当 xls の直リンクを解決して取得 (年範囲が更新されても追随)
- *   2. 旧形式 xls (OLE2/BIFF8) を依存なしで読む (.claude/scripts/data/lib/read-xls.mjs)
+ *   2. 旧形式 xls (OLE2/BIFF8) を依存なしで読む (packages/ops/src/data/lib/read-xls.mjs)
  *   3. シート asr75 から 部位コード 02112 (乳房、ICD-10 C50) × 性別=女 の 47 都道府県 + 全国 を年別に抽出
  *   4. 検算:
  *      - 47 都道府県 x 全年が欠測なく揃う
@@ -21,7 +21,7 @@
  * 実行: node .claude/scripts/data/fetch-cancer-asr75-breast.mjs
  * 正典: .claude/rules/data-provenance-standards.md
  */
-import { readXls, sheetToArray } from "./lib/read-xls.mjs";
+import { readXls, sheetToArray } from "../../../packages/ops/src/data/lib/read-xls.mjs";
 import { fetchBuffer, writeStatsValues, roundTo, PREF_NAMES } from "../../../packages/ops/src/data/lib/stats-values-writer.mjs";
 
 const INDEX_URL = "https://ganjoho.jp/reg_stat/statistics/data/dl/index.html";

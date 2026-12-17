@@ -13,6 +13,7 @@ import { useRouter } from "next/navigation";
 import { ChartPanel } from "@stats47/components";
 import { Skeleton } from "@stats47/components/atoms/ui/skeleton";
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
+import { resolveMunicipalityValueDisplay, type RankingItem, type RankingValue, type RankingValueDisplay } from "@stats47/ranking";
 import { colorViewOf, colorViewsFor, withColorView, type StatsSchema, type TopoJSONTopology } from "@stats47/types";
 import { Map as MapIcon } from "lucide-react";
 
@@ -35,7 +36,6 @@ import { useTheme } from "@/hooks/useTheme";
 
 import { buildMapShapes } from "./map-shapes";
 
-import type { RankingItem, RankingValue, RankingValueDisplay } from "@stats47/ranking";
 import type { Topology } from "topojson-specification";
 
 
@@ -93,6 +93,8 @@ interface Props {
   navSurface?: NavSurface;
   /** ページが決めた表示単位 (表と同じ値)。渡すとホバーと基準の文字をこの単位・倍率・小数桁で書く。色は元の値で決める */
   valueDisplay?: RankingValueDisplay | null;
+  /** 値を市区町村の表と同じ書き方 (万・億・兆) にする。小数桁は rankingItem.valueDisplay.decimalPlaces */
+  municipalityValueText?: boolean;
 }
 
 /**
@@ -121,6 +123,7 @@ export function RankingMapChartClient({
   areaHrefs,
   navSurface,
   valueDisplay,
+  municipalityValueText = false,
 }: Props) {
   const router = useRouter();
   const { theme } = useTheme();
@@ -130,6 +133,16 @@ export function RankingMapChartClient({
   const [chosenView, setChosenView] = useState<string | null>(null);
   const mapConfig = useMemo(() => withColorView(baseConfig, chosenView), [baseConfig, chosenView]);
   const colorViews = colorViewSwitch ? colorViewsFor(baseConfig) : [];
+  const activeView = colorViews.length > 0 ? colorViewOf(mapConfig) : undefined;
+
+  const decimalPlaces = rankingItem.valueDisplay?.decimalPlaces ?? 0;
+  const formatMunicipalityValue = useCallback(
+    (value: number) => {
+      const text = resolveMunicipalityValueDisplay(value, rankingItem.unit, decimalPlaces);
+      return `${text.value}${text.unit}`;
+    },
+    [rankingItem.unit, decimalPlaces],
+  );
 
   // areaCode=00000（全国合計）と value=null を除外（型ガードで MapDataPoint[] に絞り込む）
   const filteredData = useMemo(() => {
@@ -235,6 +248,8 @@ export function RankingMapChartClient({
                   // 定義の decimalPlaces を使うと、同じ県の値の桁が地図と表で食い違う (UI-FOLLOWUP-02)
                   decimalPlaces={valueDisplay?.precision}
                   conversionFactor={valueDisplay?.factor}
+                  formatValue={municipalityValueText ? formatMunicipalityValue : undefined}
+                  colorNote={activeView && `${activeView.label}: ${activeView.description}`}
                   borderColor={getLeafletBorderColor(theme)}
                   selectedCode={areaType === "prefecture" ? selectedPrefectureCode : undefined}
                   onAreaClick={areaHrefs ? handleAreaNavigate : areaType === "prefecture" ? handlePrefectureClick : undefined}
@@ -246,7 +261,7 @@ export function RankingMapChartClient({
             {colorViews.length > 0 && (
               <SingleSelectToggleGroup
                 aria-label="地図の塗り方"
-                value={colorViewOf(mapConfig)?.id ?? ""}
+                value={activeView?.id ?? ""}
                 options={colorViews.map(view => ({ value: view.id, label: view.label, title: view.description }))}
                 onValueChange={(next) => {
                   setChosenView(next);

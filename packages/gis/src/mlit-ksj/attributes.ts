@@ -5,12 +5,11 @@
  * ごとに、属性の公式の名前・意味・型と、読む側が引く役割 (role) を持つ。読む側 (交通網の変遷・接合部の生成など) は
  * 属性名を書かず、ここから役割で引く。区分のまとめ方と色は区分の台帳 `geo.ksj-classifications` が正本で、
  * 属性はそのコード表を `codeTable` で指すだけ。ここは型を付けて引く関数を足すだけで、記録を持たない。
- * 台帳のファイルを足したら、下の import と一覧に足す (足し漏れは `__tests__/attributes.test.ts` が止める)。
+ * 台帳のファイルの一覧は data-configs の `ksj-attribute-ledger-files.ts` に 1 つだけある (単体 GIS ページの項目名も同じ台帳から引くため。
+ * gis は data-configs に依存するので、ここから読む)。足したらそちらの import と一覧に足す (足し漏れは `__tests__/attributes.test.ts` が止める)。
  */
-import N02 from "../../../../data/geo/attributes/N02.json";
-import N05 from "../../../../data/geo/attributes/N05.json";
-import N06 from "../../../../data/geo/attributes/N06.json";
-import N08 from "../../../../data/geo/attributes/N08.json";
+import { KSJ_ATTRIBUTE_LEDGER_FILES } from "@stats47/data-configs/geo/ksj-attribute-ledger-files";
+
 import type { PrefectureSource } from "./prefecture-assign";
 
 export type KsjAttributeRole =
@@ -32,8 +31,10 @@ export interface KsjAttribute {
   readonly name: string;
   /** 取り込みが付け替えて配る属性名 (property-map.ts)。付け替えないなら無い */
   readonly distributedName?: string;
-  /** 公式の属性名 */
+  /** 公式の属性名。公式ページの表に載っていない属性は属性名と同じで、meaning が "未確認" */
   readonly label: string;
+  /** 単体 GIS ページの項目名 (公式の名前だけでは区別できないときの補足を足した名前)。label と同じなら無い */
+  readonly displayLabel?: string;
   readonly role: KsjAttributeRole;
   readonly valueType: "code" | "string" | "integer" | "year" | "other";
   /** 公式の説明の要約。確かめていなければ "未確認" */
@@ -66,7 +67,7 @@ export interface KsjAttributeLedger {
   readonly featureTypes: readonly KsjFeatureType[];
 }
 
-const LEDGERS = [N02, N05, N06, N08] as unknown as readonly KsjAttributeLedger[];
+const LEDGERS = KSJ_ATTRIBUTE_LEDGER_FILES as readonly KsjAttributeLedger[];
 
 /** dataId → 属性の台帳 */
 export const KSJ_ATTRIBUTE_LEDGERS: ReadonlyMap<string, KsjAttributeLedger> = new Map(
@@ -123,4 +124,41 @@ export function ksjPrefectureSource(featureType: KsjFeatureType): PrefectureSour
   const attribute = ksjAttributeByRole(featureType, "prefecture");
   if (!attribute?.prefectureKind) return null;
   return { kind: attribute.prefectureKind, field: ksjPropertyName(attribute) };
+}
+
+/**
+ * データ全体の県の帰属の宣言 (prefecture-assign.ts の 1 段目)。どの地物の種類でも同じ属性 (名前・値の形) を見るデータだけが持つ。
+ * 宣言が無いデータは県ポリゴンへの空間結合にフォールバックする。
+ * 属性を全部走査して県を探すことはしない。台帳が役割 prefecture と決めた 1 つだけを見る
+ * (実データに罠がある。P12 観光資源の `P12_001` は資源 ID だが 5 桁なので、市区町村コードとして読むと別の県に化ける)。
+ * 地物の種類で属性が違う (見る属性が 1 つに決まらない) ときは止める。役割 prefecture の属性が無ければ null
+ */
+export function ksjDatasetPrefectureSource(dataId: string): PrefectureSource | null {
+  const ledger = KSJ_ATTRIBUTE_LEDGERS.get(dataId);
+  if (!ledger) return null;
+  const sources = new Map<string, PrefectureSource>();
+  for (const featureType of ledger.featureTypes) {
+    const source = ksjPrefectureSource(featureType);
+    if (source) sources.set(`${source.kind}:${source.field}`, source);
+  }
+  if (sources.size > 1) {
+    throw new Error(`${dataId} は地物の種類で県の帰属の属性が違い、1 つに決まりません: ${[...sources.keys()].join(", ")}`);
+  }
+  return [...sources.values()][0] ?? null;
+}
+
+/** 取り込みが付け替える属性名 (原典の属性名 → 配る属性名)。台帳の distributedName から組み立てる。付け替えが無ければ空 */
+export function ksjPropertyRenames(dataId: string): Record<string, string> {
+  const renames: Record<string, string> = {};
+  for (const featureType of KSJ_ATTRIBUTE_LEDGERS.get(dataId)?.featureTypes ?? []) {
+    for (const attribute of featureType.attributes) {
+      if (!attribute.distributedName) continue;
+      const existing = renames[attribute.name];
+      if (existing !== undefined && existing !== attribute.distributedName) {
+        throw new Error(`${dataId} の ${attribute.name} の付け替え先が地物の種類で違います: ${existing} / ${attribute.distributedName}`);
+      }
+      renames[attribute.name] = attribute.distributedName;
+    }
+  }
+  return renames;
 }

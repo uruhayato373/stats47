@@ -464,6 +464,12 @@ export function checkRankClaims(content, gt) {
   let m;
   while ((m = rankRe.exec(body)) !== null) {
     const pref = m[1];
+    // 「北海道・東北では宮城県が12位」の北海道は地方の呼び名の一部。地方名の直後から探し直し、宮城県の順位として照合する
+    const regionName = m[0].match(/^北海道[・と]東北/)?.[0];
+    if (regionName) {
+      rankRe.lastIndex = m.index + regionName.length;
+      continue;
+    }
     // 小数の順位 (「平均4.8位」) と平均順位 (「平均5位」) は順位そのものではなく集計値 (FACTUAL-CHECK-CROSS-METRIC-RANK-01)
     if (m[2].includes(".") || m[2].includes("．")) continue;
     const beforeRank = m[0].slice(0, m[0].lastIndexOf(m[2]));
@@ -761,10 +767,19 @@ function hasDenominatorQualifier(s) {
   return typeof s === "string" && DENOMINATOR_QUALIFIER_RE.test(s);
 }
 
+/** 助詞 (の・が・は・も) を除いた文字列。助詞の挟み方の違いを無視して指標名を比べる */
+const compactParticles = (text) => String(text).replace(/[のがはも]/g, "");
+
+/** 指標名の語の頭に付く県名 (「愛知県の製造品出荷額」の「愛知県の」)。県名は指標名の一部ではない */
+const PHRASE_PREF_PREFIX_RE = new RegExp(`^(?:(?:${PREF_NAMES.join("|")})(?:都|府|県)?(?:の|や|と|・)?)+`);
+
 function mentionsForeignMetric(lead, knownLabels) {
   const phrases = lead.match(METRIC_PHRASE_RE);
   if (!phrases || phrases.length === 0) return false;
-  const phrase = phrases[phrases.length - 1]; // claim に最も近い語
+  // claim に最も近い語。語の頭の県名は指標名に含めない (「愛知県の製造品出荷額」が「製造品出荷額等」と照合できず、別の指標と誤読されていた)
+  const raw = phrases[phrases.length - 1];
+  const stripped = raw.replace(PHRASE_PREF_PREFIX_RE, "");
+  const phrase = stripped.length >= 2 ? stripped : raw;
   // ★分母の有無が違う指標は「別の量」なので結び付けない (2026-08-12)。
   //
   //   data label「人口10万人あたり公害苦情受理件数」に本文の「公害苦情受理件数」は
@@ -775,7 +790,10 @@ function mentionsForeignMetric(lead, knownLabels) {
   //   修飾子が **両方にある / 両方に無い** ときだけ同じ指標とみなす。
   const phraseHasDenom = hasDenominatorQualifier(lead);
   return !knownLabels.some((label) => {
-    if (!(label.includes(phrase) || phrase.includes(label))) return false;
+    // 助詞を挟んだ書き方 (「人当たりの病院数」と label「人口10万人当たり病院数」) も同じ指標として照合する
+    const cl = compactParticles(label);
+    const cp = compactParticles(phrase);
+    if (!(label.includes(phrase) || phrase.includes(label) || (cp.length >= 3 && cl.length >= 3 && (cl.includes(cp) || cp.includes(cl))))) return false;
     return hasDenominatorQualifier(label) === phraseHasDenom;
   });
 }
@@ -935,8 +953,11 @@ export function checkValueClaims(content, gt) {
     //   `1人当たり県民所得` `1世帯当たり貯蓄額` のような指標名は gt の label に実在するので、
     //   マッチ内に既知 label があれば skip 理由から外す。これをしないと per-capita 系の
     //   指標がまるごと照合対象から消える (2026-08-12 実測: 誤り 4 件中 3 件がこれで見逃されていた)。
+    //   本文は「人口10万人当たりの病院数が」のように助詞を挟むことが多く、そのまま比べると label
+    //   (「人口10万人当たり病院数」) に当たらず派生値として飛ばし、桁の誤りが通っていた。助詞を除いて比べる
+    const compactMatch = compactParticles(m[0]);
     const namesKnownMetric = [...knownLabels].some(
-      (label) => label.length >= 3 && m[0].includes(label),
+      (label) => label.length >= 3 && (m[0].includes(label) || compactMatch.includes(compactParticles(label))),
     );
     const derivedHere =
       PER_CAPITA_SKIP.test(valLead) ||
@@ -1185,6 +1206,46 @@ export function checkCorrelationClaims(content, facts) {
   return { blockers, warnings };
 }
 
+// 相関の強さの語。散布図の pearsonR と食い違うと読者が誤読する (CRITIC-PATTERN-RECUR-01、2026-12-17)。
+const WEAK_CORRELATION_RE = /(弱い|緩やかな|ゆるやかな|緩い|ゆるい)相関|ほとんど(?:の)?相関|相関(?:は|が)(?:弱|ほとんど)/;
+const STRONG_CORRELATION_RE = /(強い|はっきりした|明確な)相関|強く相関|相関(?:は|が)強/;
+// 「強い相関とまでは言えない」「弱い相関ではない」の打ち消しは語の向きが逆になるので数えない
+const CORRELATION_NEGATION_RE = /とまでは|とは言え|とは言わ|ほどではな|ではありません|ではない|言えません|言えない|いえません|いえない|わけではな/;
+
+/**
+ * 本文の相関の強さの語 (「緩やかな相関」「強い相関」) を散布図の pearsonR と照合する。
+ * 散布図が複数あるときは全部が同じ側 (|r| >= 0.7 または < 0.3) のときだけ判定する (どの図の話か文から決められないため)。
+ * 判定の境界: |r| >= 0.7 に弱い語、|r| < 0.3 に強い語 = 食い違い。中間の値は語の解釈が割れるので見ない。
+ * 公開中の記事は R2 にあり手元で全件に当てられないので warning に留める (送り箱の記事では誤検知 0 件をテストで固定)。
+ *
+ * @param {string} content
+ * @param {{pearsonR: number}[]} facts
+ * @returns {{blockers: string[], warnings: string[]}}
+ */
+export function checkCorrelationStrengthWords(content, facts) {
+  const blockers = [];
+  const warnings = [];
+  if (!facts.length) return { blockers, warnings };
+  const abs = facts.map((f) => Math.abs(f.pearsonR));
+  const allHigh = abs.every((r) => r >= 0.7);
+  const allLow = abs.every((r) => r < 0.3);
+  if (!allHigh && !allLow) return { blockers, warnings };
+  const body = content.replace(/^---[\s\S]*?\n---\n/, "").replace(/```[\s\S]*?```/g, "");
+  for (const sentence of body.split(/(?<=[。\n])/)) {
+    if (!sentence.includes("相関") || CORRELATION_NEGATION_RE.test(sentence)) continue;
+    const truth = facts.map((f) => f.pearsonR.toFixed(2)).join(" / ");
+    const weak = sentence.match(WEAK_CORRELATION_RE);
+    if (allHigh && weak) {
+      warnings.push(`CORRELATION_STRENGTH_MISMATCH: 本文は「${weak[0]}」と弱く書くが散布図の相関係数は ${truth} (強い)`);
+    }
+    const strong = sentence.match(STRONG_CORRELATION_RE);
+    if (allLow && strong) {
+      warnings.push(`CORRELATION_STRENGTH_MISMATCH: 本文は「${strong[0]}」と強く書くが散布図の相関係数は ${truth} (弱い)`);
+    }
+  }
+  return { blockers, warnings };
+}
+
 /**
  * Article content + data dir を取り、factual cross-check の結果を返す高レベル関数。
  *
@@ -1203,6 +1264,9 @@ export function checkArticleFactual(articleContent, dataDir) {
   const correlation = checkCorrelationClaims(articleContent, loadCorrelationFacts(dataDir));
   blockers.push(...correlation.blockers);
   warnings.push(...correlation.warnings);
+  const strength = checkCorrelationStrengthWords(articleContent, loadCorrelationFacts(dataDir));
+  blockers.push(...strength.blockers);
+  warnings.push(...strength.warnings);
 
   if (groundTruthPrefCount === 0) {
     warnings.push("data/*.json なし — factual cross-check スキップ (rank 整合性未検証)");

@@ -66,8 +66,6 @@ export interface GeoMapSelection {
   readonly base: GeoSubject | null;
   readonly overlays: readonly GeoSubject[];
   readonly dropped: readonly { id: string; reason: GeoSubjectDropReason }[];
-  /** URL に条件が付いているか (付いていれば noindex。canonical は素の /geo/map) */
-  readonly hasQuery: boolean;
 }
 
 export function resolveGeoMapSelection(params: {
@@ -85,7 +83,6 @@ export function resolveGeoMapSelection(params: {
     base,
     overlays,
     dropped,
-    hasQuery: params.base !== undefined || params.subjects !== undefined || params.scope !== undefined,
   };
 }
 

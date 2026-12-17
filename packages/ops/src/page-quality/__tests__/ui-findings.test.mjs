@@ -1,3 +1,6 @@
+// 起動方法: lib/ui-findings.ts が拡張子なしの import (./ui-report) を持つため、`node --test` だけでは解決できず落ちる。
+//   node --import tsx --test packages/ops/src/page-quality/__tests__/ui-findings.test.mjs
+// packages/ops の `npm test` は --import tsx 付きで回すので、通常はそちらで足りる。
 import { R2_PUBLIC_ORIGIN } from "../../../../r2-storage/mirror/r2-keys.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";

@@ -26,10 +26,8 @@ GA4 実測で止まっていた判定待ちを処理した手順 (計測→impro
   `.claude/scripts/management/weekly-audits/<id>.sh`、Issue は作らず結果をレビュー本文とカードへ書く。backlog.md を書く監査が
   2 本あるので順に走らせ、consistency を最後に置く。Mac からだと internal-links だけで 1 時間前後かかる (東京の edge にキャッシュが無い)。
 - Mac: 週次の取得 `npm run weekly:collect` (`scripts/scheduled/weekly-saturday.sh`) 1 本が、認証付き計測 → note の計測 →
-  ASP の巡回 → 週次監査 (専用 clone `~/stats47-measurement` で回して記録を develop へ push、要約を作業フォルダの `.local/weekly-audits/` へ写す) を順に回す
-  (2026-10-26 に個別の launchd 3 本からまとめた)。API の計測は CI のまま。**2026-11-08 に launchd の土曜 07:00 の自動起動をやめ、
-  週次レビューの最初に手で回す形にした** (無人だとログイン切れ・時間切れで 2 週続けて落ちて誰も気づかなかった。オーナーがいればその場で入り直せる。
-  やっていない週は review-cadence-guard が Issue にする)。
+  週次監査 (専用 clone `~/stats47-measurement` で回して記録を develop へ push) を順に回す。ASP の巡回は 2026-12-13 に外した。起動は土曜 07:30 の
+  Claude のスケジュール済みタスク `stats47-weekly-review-2`。ログイン切れの復旧は `docs/01_技術設計/07_Playwright認証プロファイル.md`「復旧の入口」。
 
 **Why:** ログインが要る計測を土曜に寄せると、認証付き計測 (07:00) の後に記録する必要があり、CI で順序を保つより
 オーナーが居るレビューの中で行うほうが単純だった。無人 Claude は `.claude/` (保護パス) に書けず、提案 JSON を経由する回り道が要っていた。

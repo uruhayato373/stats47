@@ -28,7 +28,7 @@ export const furusatoReturnGiftProcurementCostPrefecture: MetricConfig = {
         "accessedAt": "2026-09-10",
         "extraction": "原典SHA256を固定し、Sheet1の14〜1801行から都道府県自身の47団体をコードと県名で抽出。市町村は除外。",
         "verification": "47県欠測・重複なし。受入額・件数は別の公式履歴表と全県一致。募集費はL:Qの内訳合計と47県一致。全国1788団体の受入額・件数は履歴表の全国合計と一致。",
-        "restore": "node --import tsx .claude/scripts/themes/ingest-furusato-donations.mjs --write-local"
+        "restore": "node --import tsx packages/ops/src/themes/ingest-furusato-donations.mjs --write-local"
       }
     }
   },

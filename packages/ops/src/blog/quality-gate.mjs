@@ -36,7 +36,7 @@ import { lintConsecutiveCallouts, lintSourceLinkPlacement } from './lint/article
 import { lintParenNumbers } from './lint/paren-number-lint.mjs';
 import { lintStatsTableIds } from './lint/stats-table-id-lint.mjs';
 import { lintRelatedLinkNames } from './lint/related-link-lint.mjs';
-import { lintFigureYearMention } from './lint/figure-year-lint.mjs';
+import { lintBodyYearSuffix, lintFigureYearMention } from './lint/figure-year-lint.mjs';
 import { lintUnregisteredTags } from './lint/blog-tag-lint.mjs';
 import { lintInternalLinks, extractInternalLinks, isGoneBlogSlug } from '../../../../apps/web/scripts/lib/internal-link-lint.mjs';
 import { inspectChartSourceManifest } from './lint/chart-provenance.mjs';
@@ -62,6 +62,7 @@ import {
   findNonTemplateStatChart,
 } from '../../../svg-builder/src/lint/svg-lint.mjs';
 import { resolveSlugArticle } from './lib/resolve-article.mjs';
+import { loadNonTemplateAllowlist } from './lib/non-template-allowlist.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -659,13 +660,18 @@ for (const base of svgRefs) {
   contentErrors.push(...structural.errors.map((e) => `${base}.svg: ${e}`));
   contentWarnings.push(...structural.warnings.map((w) => `${base}.svg: ${w}`));
 }
-// --validate では error。公開中の旧形式の図が多い (2026-11-29: 123 記事・230 枚) ので、ここでは warning に留める
+// 型から外れた図は公開前に止める (CHART-TYPE-ROLLOUT-01 ③)。公開中の旧形式の図は一覧 (blog.non-template-charts、
+// 縮小専用) に固定した記事だけが通る。新しい図・新しい記事は型で作り直さないと通らない。
 checks.nonTemplateCharts = legacyCharts.length;
-if (legacyCharts.length > 0) {
-  warnings.push(
-    `型から作られていない統計の図 ${legacyCharts.length} 件: ${legacyCharts.slice(0, 3).join(', ')}` +
-      `${legacyCharts.length > 3 ? ' 他' : ''} — generate-article-charts で作り直す (--validate はエラーにする)`
+const nonTemplateAllowed = loadNonTemplateAllowlist(PROJECT_ROOT);
+const legacyNew = legacyCharts.filter((f) => !nonTemplateAllowed.has(`${slug}/${f.replace(/\.svg$/, '')}`));
+if (legacyNew.length > 0) {
+  blockers.push(
+    `型から作られていない統計の図 ${legacyNew.length} 件: ${legacyNew.slice(0, 3).join(', ')}` +
+      `${legacyNew.length > 3 ? ' 他' : ''} — generate-article-charts で型から作り直す (旧形式の一覧 blog.non-template-charts は増やさない)`
   );
+} else if (legacyCharts.length > 0) {
+  warnings.push(`型から作られていない統計の図 ${legacyCharts.length} 件 (一覧に固定された旧形式): ${legacyCharts.slice(0, 3).join(', ')} — 作り直したら一覧から外す`);
 }
 checks.svgContentErrors = contentErrors.length;
 if (contentErrors.length > 0) {
@@ -764,6 +770,10 @@ warnings.push(...mixedYear.warnings);
 const figureYear = lintFigureYearMention(content, articleCharts);
 checks.figureYearMismatch = figureYear.hits.length;
 blockers.push(...figureYear.blockers);
+// 図は「2024年」・本文は「2024年度」の食い違い (2026-12-17 追加、YEARFORMAT-REFLECT-01)。公開中に残りがあるので warning
+const yearSuffix = lintBodyYearSuffix(content, articleCharts);
+checks.yearSuffixMismatch = yearSuffix.hits.length;
+warnings.push(...yearSuffix.warnings);
 const hypernym = lintHypernymMetricNames(content, articleCharts);
 checks.hypernymMetricNames = hypernym.warnings.length;
 warnings.push(...hypernym.warnings);
@@ -807,11 +817,10 @@ checks.published = isPublished;
 checks.criticReviewed = hasCriticPass;
 
 // ============================================================================
-// 背景: 送り箱の記事に、今の内容に合うサムネイル背景があるか ★push 前に止める
+// 背景: 送り箱の記事に、サムネイル背景の原本が git にあるか ★push 前に止める
 // ============================================================================
-// 2026-10-07: 書き直しでタイトルを変えた 5 記事は、公開済みの AI 背景の prompt が合わなくなり、
-// push 後の公開 run のサムネイル検査で初めて止まった (公開時は skip される)。判定は公開時と同じ
-// 規則 (apps/web/scripts/lib/blog-background-status.ts) を TS の CLI で呼ぶ。R2 を読めないときは warning。
+// 背景の無い記事は公開時に skip され、push 後まで気付けない (2026-10-07、22 記事中 5 記事)。判定は公開時と同じ
+// 規則 (apps/web/scripts/lib/blog-background-status.ts) を TS の CLI で呼ぶ。CLI を実行できないときは warning。
 const isOutboxDraft = /(?:^|\/)contents\/blog\//.test(articlePath.split(path.sep).join('/'));
 if (isPublished && isOutboxDraft) {
   const run = spawnSync(

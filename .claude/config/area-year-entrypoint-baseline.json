@@ -182,7 +182,7 @@
       "topoPrefCode": 0,
       "reason": "スクリプトの既存の直書き。触ったときに減らす (2026-11-19)"
     },
-    ".claude/scripts/blog/fetch-municipal-finance.mjs": {
+    "packages/ops/src/blog/fetch-municipal-finance.mjs": {
       "prefCheck": 0,
       "cityCheck": 0,
       "yearCheck": 0,
@@ -2072,7 +2072,7 @@
       "topoPrefCode": 0,
       "reason": "スクリプトの既存の直書き。触ったときに減らす (2026-11-19)"
     },
-    ".claude/scripts/web/build-yoy-timeseries.cjs": {
+    ".claude/scripts/estat/build-yoy-timeseries.cjs": {
       "prefCheck": 0,
       "cityCheck": 0,
       "yearCheck": 0,
@@ -4846,21 +4846,6 @@
       "prefArrayGen": 0,
       "topoPrefCode": 0,
       "reason": "テストfixtureの独立した期待値を維持 / 置き換え中 (2026-11-19)。取り込みの後に測り直す"
-    },
-    "packages/svg-builder/src/charts/__tests__/stacked-bar.test.ts": {
-      "prefCheck": 0,
-      "cityCheck": 0,
-      "yearCheck": 0,
-      "prefectureNames": 0,
-      "prefSlice": 0,
-      "pref5Build": 1,
-      "prefRegex": 0,
-      "nationalLiteral": 0,
-      "pref2Compare": 0,
-      "prefCount47": 0,
-      "prefArrayGen": 1,
-      "topoPrefCode": 0,
-      "reason": "地域コードでない形 (メッシュ・版番号・月・市区町村 ID・属性名の定数) か、正本を通さない理由のある箇所。2026-11-19 に置き換えの後に確認"
     },
     "packages/svg-builder/src/charts/__tests__/text-layout.gate.test.ts": {
       "prefCheck": 0,

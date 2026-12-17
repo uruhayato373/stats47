@@ -37,7 +37,7 @@ export const CHART_QUANTITY_DIMENSIONS: ReadonlySet<string> = new Set([
 /** 付け直す接頭辞。小さい順に試す。 */
 const CHART_PREFIXES = ["", "万", "億", "兆"] as const;
 /** 分母つきのうち寄せる分母 (「量/量」の形の parseUnit の分母)。人口などの率は寄せない。 */
-const CHART_PER_DENOMINATORS: ReadonlySet<string> = new Set(["日", "m2"]);
+const CHART_PER_DENOMINATORS: ReadonlySet<string> = new Set(["日", "分", "m2"]);
 const MAN_SERIES = new Set(["万", "億", "兆"]);
 /** 表示の最大値の上限 (5 桁)。0 に見える県が出るときだけ 6 桁まで。 */
 const MAX_SHOWN = 100_000;

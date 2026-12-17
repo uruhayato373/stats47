@@ -239,7 +239,7 @@ async function accountGate() {
     if (/note ID\s+stats47\b/.test(state) && /stats47jp@gmail\.com/.test(state)) return;
   }
   throw new Error(`note のアカウントを stats47 と照合できません。入り直し: ${REFRESH_COMMAND}\n`
-    + `  (human_required と出たとき・ログイン自体が切れているときだけ --wait-human を付ける。入り直したら ${LAUNCH_COMMAND} を起動し直す)`);
+    + `  (human_required と出たとき・ログイン自体が切れているときは、オーナーが npm run auth:recover -- note を実行する。入り直したら ${LAUNCH_COMMAND} を起動し直す)`);
 }
 
 function installTagPatch(tags, before) {

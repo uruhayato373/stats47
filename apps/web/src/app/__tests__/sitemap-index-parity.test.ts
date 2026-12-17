@@ -1,5 +1,6 @@
 // @vitest-environment node
 import { GEO_INDEXABLE_ROUTES } from '@stats47/data-configs/geo';
+import { publishedGeoQuestionPaths } from '@stats47/gis/geo-questions';
 import { GIS_DATASETS, getKsjLicensePolicy } from '@stats47/gis/mlit-ksj';
 import { describe, expect, it, vi } from "vitest";
 
@@ -63,7 +64,10 @@ describe("sitemap index ↔ shard の件数整合", () => {
       .map((dataset) => `/geo/datasets/${dataset.dataId}`);
     const geoPaths = paths.filter((path) => path === '/geo' || path.startsWith('/geo/'));
     // インフラの変遷 (/geo/history) は、ページが index を出す範囲と同じ集合を載せる (2026-11-11)
-    expect(geoPaths).toEqual([...GEO_INDEXABLE_ROUTES, ...infraHistoryIndexablePaths(), ...sourcePaths]);
+    expect(geoPaths).toEqual([...GEO_INDEXABLE_ROUTES, ...infraHistoryIndexablePaths(), ...publishedGeoQuestionPaths(), ...sourcePaths]);
+    // 問いのページは公開 (status が first) の ic-population だけ。試作の 3 本は sitemap に入れない (GEO-QUESTION-DESIGN-01)
+    expect(publishedGeoQuestionPaths()).toEqual(['/geo/ic-population']);
+    for (const slug of ['ic-manufacturing', 'shinkansen-population', 'airport-tourism']) expect(paths).not.toContain(`/geo/${slug}`);
     expect(new Set(geoPaths).size).toBe(geoPaths.length);
     for (const dataset of GIS_DATASETS.filter((entry) => getKsjLicensePolicy(entry.license).sourcePublication !== 'public-r2-eligible')) {
       expect(paths).not.toContain(`/geo/datasets/${dataset.dataId}`);

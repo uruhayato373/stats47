@@ -71,11 +71,13 @@ develop→main の PR を開く / 既に開いていると、その commit を h
 | 週次のキーワード観測の記録 (`chore(seo): record seven-day keyword observations`) | PR を開いた後に自動で積まれ、開いている PR の先頭を奪う (PR #1147・2026-10-18。auto-merge が BLOCKED のまま止まった)。`seo-keyword-cycle-daily.yml` 自体を変えて develop へ push しても、その push で動いて先頭を奪う (PR #1215・2026-11-04)。この workflow を変えるときは、後続の実コミットを続けて push する |
 | AI 解説の日次出力 (`chore(ai-content): Gemini daily outputs and metrics`) | 日次の生成が develop へ書き戻し、開いている PR の先頭を奪う (PR #1282・2026-11-17。checks は全件 pass なのに先頭の SHA に必須の Code Quality Check が無く BLOCKED。手の dispatch は success でも解けず、後続の実コミットの push で解消。2026-11-19 の PR #1288 では、同じ生成の後に続く outbox の掃除 (`chore(ai-content): remove published staging from outbox`) が先頭を奪い、同じく BLOCKED になった) |
 | Cloudflare の日次利用量の記録 (`chore(metrics): cloudflare daily usage`) | 日次の定期実行が develop へ書き戻し、開いている PR の先頭を奪う (PR #1332・2026-12-08。CI の 6 件は通ったが必須の Code Quality Check が付かず BLOCKED。後続の実コミットの push で解消) |
-| 認証付き計測の記録 (`chore(metrics): authenticated measurement status`) | 計測スクリプトや `authenticated-measurement.yml` を変えて develop へ push すると push で計測が走り、記録を書き戻して開いている PR の先頭を奪う (PR #1161・2026-10-20。checks は全件 pass なのに必須の Code Quality Check が走らず BLOCKED。この workflow は同日に撤去した) |
+| 認証付き計測の記録 (`chore(metrics): authenticated measurement status`) | 土曜の週次の取得と `auth:recover` が記録を develop へ書き戻し、開いている PR の先頭を奪う (CI の `authenticated-measurement.yml` は撤去済み) (PR #1161・2026-10-20。checks は全件 pass なのに必須の Code Quality Check が走らず BLOCKED。この workflow は同日に撤去した) |
 
 **自動の手当て (2026-10-20〜12-03。下の CI-PR-TARGET-BLOCKED-01 で外した)**: `pr-skip-ci-head-guard.yml` が `pull_request_target` (これは `[skip ci]` で止まらない) で PR の更新を受け、先頭コミットが `[skip ci]` 系なら `pr-quality-check.yml` を `workflow_dispatch` で develop に起動する (PR 番号と base SHA を inputs で渡す。GITHUB_TOKEN でも workflow_dispatch は run を作れる)。必須チェック「Code Quality Check」が先頭の SHA に付くので、手で push し直す必要は無い。`pull_request_target` は main の定義で動くので、**この見張り役は main にマージされてから効く**。契約テストは `pr-skip-ci-head-guard.test.cjs`。仕様の出典: [Skipping workflow runs](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/skip-workflow-runs)・[GITHUB_TOKEN](https://docs.github.com/en/actions/concepts/security/github_token) (2026-10-20 確認)。
 
 **`[skip ci]` の無い bot コミットが先頭のとき (2026-10-25〜)**: CI が `GITHUB_TOKEN` で push した記録コミットが先頭になると、`pull_request` の品質チェックは「承認待ち (`action_required`)」で作られて実行されず、`pull_request_target` の run は作られない ([Triggering a workflow](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow)、2026-10-25 確認。同日 PR #1176 で先頭 `569a88c44` の GSC 日次記録が止めた)。同じ見張り役が `workflow_run` で品質チェックの承認待ち完了を受け、それが open な develop→main PR の先頭なら `pr-quality-check.yml` を `workflow_dispatch` で起動し直す。これも main の定義で動くので main マージ後に効く。効く前に止まったら、承認待ちの run を `gh api -X POST repos/uruhayato373/stats47/actions/runs/<id>/approve` で承認する。
+
+**先頭が skip 指定の記録コミットのときの起動し直し (2026-12-17〜・カード CI-SKIPCI-HEAD-BLOCKS-PR-01・オーナー判断 2026-11-30「同じ head で必須検査を再起動」)**: `pull_request_target` を外したあとは、先頭が skip 指定だと `pull_request` の run が作られず、承認待ちの `workflow_run` も出ないので、必須チェックが付かない。そこで `pr-skip-ci-head-guard.yml` の job `redispatch-skip-ci-head` が、skip 指定の記録コミットを `git push` する workflow (`[skip ci]` と `git push` を持つ workflow。一覧は同ファイルの `workflow_run.workflows` で、契約テストが実物と一致を固定する) の完了を `workflow_run` で受ける。open な develop→main PR の先頭のメッセージが skip 指定で、かつ先頭の SHA に `pr-quality-check.yml` の run が 1 本も無いときだけ、承認待ちと同じ `workflow_dispatch` で品質チェックを起動する。権限は `actions: write`・`contents: read`・`pull-requests: read` のまま。**未確認 (実 CI)**: ① GITHUB_TOKEN の push を書いた workflow の完了が `workflow_run` を起こすこと ② `workflow_dispatch` の run の check が PR の先頭に付いて BLOCKED が外れること ③ `runs?head_sha=` の絞り込み。main に入るまで効かず (workflow_run は main の定義で動く)、次に記録コミットが PR の先頭を奪った時に実測する。新しい記録 workflow を足したら一覧にも足す (足し忘れは契約テストが落とす)。
 
 **見張り役が効かないときの対処**: PR 作成後に `get_check_runs` が 0 件なら、まず develop の HEAD が `[skip ci]` かを疑う
 (`git log --oneline -1 origin/develop`)。**後続の実コミットを push すれば CI が発火する**。
@@ -124,6 +126,15 @@ grep で追える監査可能な逃げ道で、うっかりでは書けない (�
 2026-08-20 時点では husky が依存に無く CI で `core.hooksPath` も設定されないため
 そもそも発火しないが (実測)、将来 husky を導入したときに
 `[skip ci]` を**正当に**使う cron を壊さないよう明示的に抜けている。
+
+## 共有の作業ツリーでのコミット
+
+Claude と Codex が 1 つの作業ツリーを使うと、索引 (`git add` の載せ先) も 1 つになる。パスを書かない `git commit` は、別の作業者が載せたファイルまで自分のコミットに入れる
+(2026-12-16 の 6711746ab。別の作業者の 9 ファイルが混ざり、16 秒後に作り直した)。
+
+- コミットは `git commit -m "…" -- <パス>` と書く。`pre-bash-safety.js` は、同じコマンドで名指ししていないファイルが索引に載っているときのコミットを止め、その一覧を返す。
+- 稼働中の表示 (`agent:session -- --status`) は 45 分より前の活動を出さない。表示が空でも、索引に残った変更は別の作業者のものかもしれない。
+- 止まるのは Claude のコマンドだけ。フックを持たない Codex の端末と人の操作には効かないので、長い作業は worktree を分ける。
 
 ## ルール
 

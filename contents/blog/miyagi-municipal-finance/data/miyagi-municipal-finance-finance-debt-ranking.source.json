@@ -1,0 +1,23 @@
+{
+  "kind": "manual",
+  "prefCode": "04000",
+  "prefName": "宮城県",
+  "year": "2024",
+  "sourceName": "地方財政状況調査",
+  "source": "https://www.soumu.go.jp/iken/zaisei/card.html",
+  "upstream": "repo:apps/web/public/finance-cards/cities/04.json",
+  "restore": "node .claude/scripts/blog/fetch-municipal-finance.mjs --slug miyagi-municipal-finance --pref 04000 --year 2024 --from-year 2020 --data-name miyagi-municipal-finance",
+  "generatedBy": "fetch-municipal-finance.mjs",
+  "fetchedAt": "2026-12-17T08:16:45.360Z",
+  "label": "宮城県の市町村別 実質公債費比率",
+  "unit": "％",
+  "areaScope": {
+    "level": "municipality",
+    "wardMode": "merged",
+    "within": {
+      "kind": "prefecture",
+      "prefCode": "04"
+    }
+  },
+  "transform": "2024 年度の debtServiceRatio を降順に並べる (35 団体)"
+}

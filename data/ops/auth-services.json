@@ -1,0 +1,672 @@
+{
+  "schemaVersion": 1,
+  "description": "ログインや鍵が要る外部サービスの棚卸し。用途・確認の手段・影響する業務・API の有無を持つ。ログイン ID・保存したセッションの場所・認証 cookie の名前は台帳 agent.auth-credentials が正本で、sessions の ID で対応づける (写さない)。状態・時刻・失敗は書かない (管理画面 /ops/auth が実行の記録から出す)。",
+  "services": [
+    {
+      "id": "gsc-ui",
+      "label": "Google Search Console の画面",
+      "status": "active",
+      "purpose": "除外理由ごとの件数と URL の書き出し",
+      "method": "browser-native",
+      "secretStore": "Mac の専用プロファイル (素の Chrome)",
+      "browser": true,
+      "sessions": [
+        "gsc"
+      ],
+      "measurement": "gsc",
+      "evidence": null,
+      "weekly": true,
+      "writes": false,
+      "expiry": "認証 cookie の期限は上限で、Google が先に切ることがある",
+      "verify": "npm run auth:verify -- gsc (土曜の取得と同じ経路)",
+      "autoRenew": "なし",
+      "human": "ログインは本人が素の Chrome で行う",
+      "jobs": [
+        "GSC の除外理由の週次の書き出し",
+        "カバレッジの是正キュー"
+      ],
+      "owner": "gsc-analyst / gsc-coverage-remediation",
+      "schedule": "土曜 07:30 の週次の取得",
+      "api": {
+        "use": "none",
+        "note": "除外理由別の件数と URL の一覧を返す API は公式の一覧に無い。URL Inspection は 1 URL ずつで 1 日 2,000 件まで",
+        "url": "https://developers.google.com/webmaster-tools/v1/api_reference_index",
+        "checkedAt": "2026-12-17"
+      },
+      "cards": [
+        "AUTH-CREDENTIAL-REGISTER-01"
+      ]
+    },
+    {
+      "id": "google-api",
+      "label": "Google の API (Search Console・GA4)",
+      "status": "active",
+      "purpose": "検索と閲覧の指標",
+      "method": "service-account",
+      "secretStore": "GitHub Secrets と Mac の鍵ファイル",
+      "browser": false,
+      "sessions": [],
+      "measurement": null,
+      "evidence": {
+        "dir": "data/ga4/snapshots",
+        "maxAgeDays": 16
+      },
+      "weekly": false,
+      "writes": false,
+      "expiry": "鍵に期限は無い。失効は権限の変更で起きる",
+      "verify": "週次の記録が新しいか",
+      "autoRenew": "不要",
+      "human": "鍵の失効のときだけ",
+      "jobs": [
+        "GSC・GA4 の週次の指標",
+        "URL の登録状況の検査"
+      ],
+      "owner": "gsc-analyst / ga4-analyst",
+      "schedule": "土曜 01:00 (fetch-metrics-weekly)",
+      "api": {
+        "use": "in-use",
+        "note": "GA4 Data API はサービスアカウントで使える",
+        "url": "https://developers.google.com/analytics/devguides/reporting/data/v1/quickstart-client-libraries",
+        "checkedAt": "2026-12-17"
+      },
+      "cards": []
+    },
+    {
+      "id": "adsense-api",
+      "label": "AdSense Management API",
+      "status": "active",
+      "purpose": "広告の収益の指標",
+      "method": "oauth",
+      "secretStore": "GitHub Secrets",
+      "browser": false,
+      "sessions": [],
+      "measurement": null,
+      "evidence": {
+        "dir": "data/adsense/snapshots",
+        "maxAgeDays": 16
+      },
+      "weekly": false,
+      "writes": false,
+      "expiry": "更新用のトークンは 6 か月使わない・取り消し・同意画面がテストのままだと失効する",
+      "verify": "週次の記録が新しいか",
+      "autoRenew": "使うたびに自動",
+      "human": "失効したら本人が同意をやり直す",
+      "jobs": [
+        "AdSense の週次の収益"
+      ],
+      "owner": "adsense-improvement",
+      "schedule": "土曜 01:00 (fetch-metrics-weekly)",
+      "api": {
+        "use": "in-use",
+        "note": "サービスアカウントは使えず、本人の同意で得るトークンが要る",
+        "url": "https://developers.google.com/adsense/management/direct_requests",
+        "checkedAt": "2026-12-17"
+      },
+      "cards": []
+    },
+    {
+      "id": "a8",
+      "label": "A8.net",
+      "status": "active",
+      "purpose": "アフィリエイトの成果と提携",
+      "method": "browser",
+      "secretStore": "Mac の専用プロファイルと資格情報ストア",
+      "browser": true,
+      "sessions": [
+        "a8"
+      ],
+      "measurement": "a8",
+      "evidence": null,
+      "weekly": true,
+      "writes": true,
+      "expiry": "cookie に期限の情報が無く、短い時間で切れる。二段階認証の省略は信頼した端末で 30 日",
+      "verify": "npm run auth:verify -- a8",
+      "autoRenew": "切れていればメールアドレスとパスワードで 1 回だけ入り直す。二段階認証が出たら止める",
+      "human": "2026-12-08 の新しいログイン方法への切り替え・二段階認証 (約 30 日ごと)・失敗の印が付いたとき",
+      "jobs": [
+        "A8 の成果の週次の取得",
+        "広告の提携状態の照合"
+      ],
+      "owner": "affiliate-operator / a8-report",
+      "schedule": "土曜 07:30 の週次の取得",
+      "api": {
+        "use": "none",
+        "note": "メディア会員がレポートを取る API の公式の記述を見つけられなかった",
+        "url": "https://support.a8.net/",
+        "checkedAt": "2026-12-17"
+      },
+      "cards": [
+        "AUTH-CREDENTIAL-REGISTER-01"
+      ]
+    },
+    {
+      "id": "rakuten",
+      "label": "楽天アフィリエイト",
+      "status": "active",
+      "purpose": "アフィリエイトの成果",
+      "method": "browser",
+      "secretStore": "Mac の専用プロファイルと資格情報ストア",
+      "browser": true,
+      "sessions": [
+        "rakuten"
+      ],
+      "measurement": "rakuten",
+      "evidence": null,
+      "weekly": true,
+      "writes": false,
+      "expiry": "管理画面の cookie は約 2 時間。続けて使えるかは楽天 ID 側で決まる",
+      "verify": "npm run auth:verify -- rakuten",
+      "autoRenew": "切れていれば ID/PW で 1 回だけ入り直す",
+      "human": "追加確認が出たとき",
+      "jobs": [
+        "楽天の成果の週次の取得"
+      ],
+      "owner": "affiliate-operator",
+      "schedule": "土曜 07:30 の週次の取得",
+      "api": {
+        "use": "none",
+        "note": "公開 API は商品の検索用で、成果は返さない",
+        "url": "https://webservice.rakuten.co.jp/",
+        "checkedAt": "2026-12-17"
+      },
+      "cards": [
+        "AUTH-CREDENTIAL-REGISTER-01"
+      ]
+    },
+    {
+      "id": "note",
+      "label": "note",
+      "status": "active",
+      "purpose": "記事の閲覧・売上の計測と、記事の公開",
+      "method": "browser",
+      "secretStore": "Mac の専用プロファイルと資格情報ストア",
+      "browser": true,
+      "sessions": [
+        "note"
+      ],
+      "measurement": "note",
+      "evidence": null,
+      "weekly": true,
+      "writes": true,
+      "expiry": "ログインは長く続く。売上の画面のパスワード再確認は約 30 分で切れる",
+      "verify": "npm run auth:verify -- note",
+      "autoRenew": "売上の再確認を取得の直前に 1 回だけ通す",
+      "human": "再確認の失敗の印が付いたとき・ログイン自体が切れたとき",
+      "jobs": [
+        "note の閲覧数の週次の取得",
+        "note の売上の週次の取得",
+        "note の記事の公開"
+      ],
+      "owner": "note-manager / fetch-note-metrics",
+      "schedule": "土曜 07:30 の週次の取得",
+      "api": {
+        "use": "none",
+        "note": "個人向けの公式 API は見つけられなかった。法人向けは別の契約が要る",
+        "url": "https://www.help-note.com/hc/ja/articles/63304278903321",
+        "checkedAt": "2026-12-17"
+      },
+      "cards": [
+        "AUTH-CREDENTIAL-REGISTER-01"
+      ]
+    },
+    {
+      "id": "kdp",
+      "label": "Amazon KDP",
+      "status": "active",
+      "purpose": "書籍の売上と出品",
+      "method": "browser",
+      "secretStore": "Mac の専用プロファイルと資格情報ストア",
+      "browser": true,
+      "sessions": [
+        "kdp",
+        "kdp-reports"
+      ],
+      "measurement": "kdp",
+      "evidence": null,
+      "weekly": true,
+      "writes": true,
+      "expiry": "本棚の cookie は約 1 年。レポートの画面は別に 2 段階認証を求めることがある",
+      "verify": "npm run auth:verify -- kdp",
+      "autoRenew": "切れていれば ID/PW で 1 回だけ入り直す",
+      "human": "2 段階認証・追加確認",
+      "jobs": [
+        "KDP の売上の週次の取得",
+        "書籍の出品と修正"
+      ],
+      "owner": "kdp-operator / kdp-publish",
+      "schedule": "土曜 07:30 の週次の取得",
+      "api": {
+        "use": "none",
+        "note": "売上のレポートは画面からの取得だけで、公式のレポート API は見つけられなかった",
+        "url": "https://kdp.amazon.com/en_US/help/topic/A1O64413IKUROE",
+        "checkedAt": "2026-12-17"
+      },
+      "cards": [
+        "AUTH-CREDENTIAL-REGISTER-01"
+      ]
+    },
+    {
+      "id": "x",
+      "label": "X (Twitter)",
+      "status": "paused",
+      "purpose": "予約投稿とブックマークの収集",
+      "method": "browser",
+      "secretStore": "Mac の専用プロファイルと資格情報ストア",
+      "browser": true,
+      "sessions": [
+        "x"
+      ],
+      "measurement": null,
+      "evidence": null,
+      "weekly": false,
+      "writes": true,
+      "expiry": "cookie の期限は約 1 年",
+      "verify": "npm run auth:verify -- x",
+      "autoRenew": "切れていれば ID/PW で 1 回だけ入り直す",
+      "human": "追加確認が出たとき",
+      "jobs": [
+        "X のブックマークの週次の収集",
+        "X の予約投稿 (停止中)"
+      ],
+      "owner": "x-strategist / publish-x",
+      "schedule": "土曜の週次の取得 (ログインの維持)",
+      "api": {
+        "use": "paid",
+        "note": "従量課金で、自分の投稿の読み取りにも費用がかかる。投稿を止めている間は使わない",
+        "url": "https://docs.x.com/x-api/getting-started/pricing",
+        "checkedAt": "2026-12-17"
+      },
+      "cards": []
+    },
+    {
+      "id": "threads",
+      "label": "Threads",
+      "status": "paused",
+      "purpose": "投稿 (停止中)",
+      "method": "browser",
+      "secretStore": "Mac の専用プロファイル",
+      "browser": true,
+      "sessions": [
+        "threads"
+      ],
+      "measurement": null,
+      "evidence": null,
+      "weekly": false,
+      "writes": true,
+      "expiry": "記録なし",
+      "verify": "この Mac に専用プロファイルが無い",
+      "autoRenew": "なし",
+      "human": "再開のときに本人がログインする",
+      "jobs": [
+        "Threads の投稿 (停止中)"
+      ],
+      "owner": "publish-threads",
+      "schedule": "なし (手動だけ)",
+      "api": {
+        "use": "candidate",
+        "note": "投稿の API はあるが、再開するまで使わない",
+        "url": null,
+        "checkedAt": null
+      },
+      "cards": []
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram (Meta のグラフ API)",
+      "status": "active",
+      "purpose": "予約投稿と反応の計測",
+      "method": "oauth",
+      "secretStore": "GitHub Secrets",
+      "browser": false,
+      "sessions": [],
+      "measurement": null,
+      "evidence": {
+        "dir": "data/sns/metric-snapshots",
+        "maxAgeDays": 10
+      },
+      "weekly": false,
+      "writes": true,
+      "expiry": "長期トークンは 60 日。発行から 24 時間たち、切れる前なら延長できる",
+      "verify": "水曜の延長の実行結果",
+      "autoRenew": "水曜に CI が延長する",
+      "human": "トークンが無効になったら本人が発行し直す",
+      "jobs": [
+        "Instagram の予約投稿",
+        "SNS の反応の週次の計測"
+      ],
+      "owner": "instagram-strategist / post-instagram",
+      "schedule": "水曜 03:00 の延長・金曜 05:30 の計測",
+      "api": {
+        "use": "in-use",
+        "note": "切れた・無効になったトークンは延長できず、本人の再発行が要る",
+        "url": "https://developers.facebook.com/docs/instagram-platform/reference/refresh_access_token",
+        "checkedAt": "2026-12-17"
+      },
+      "cards": [
+        "SNS-PILOT-IG-AUTH-01"
+      ],
+      "fix": "Meta の開発者画面で @stats47jp のトークンを発行し直し、GitHub の Secrets の INSTAGRAM_ACCESS_TOKEN を本人が更新する。次の金曜の計測で反応の記録が入れば完了"
+    },
+    {
+      "id": "notebooklm",
+      "label": "NotebookLM",
+      "status": "active",
+      "purpose": "調査と文案の下書き",
+      "method": "cli",
+      "secretStore": "notebooklm の CLI が使う端末内の保管先",
+      "browser": true,
+      "sessions": [],
+      "measurement": null,
+      "evidence": null,
+      "weekly": false,
+      "writes": false,
+      "expiry": "記録なし",
+      "verify": "CLI の認証の確認 (local-environment.md)",
+      "autoRenew": "なし",
+      "human": "本人がログインする",
+      "jobs": [
+        "SEO の文案の週次の下書き"
+      ],
+      "owner": "notebooklm-research",
+      "schedule": "土曜の週次の取得の 6 段目",
+      "api": {
+        "use": "unknown",
+        "note": "この調査では確かめていない",
+        "url": null,
+        "checkedAt": null
+      },
+      "cards": []
+    },
+    {
+      "id": "google-drive",
+      "label": "Google Drive",
+      "status": "active",
+      "purpose": "参考文献と原本の保管",
+      "method": "app",
+      "secretStore": "Mac の Drive アプリのログイン",
+      "browser": false,
+      "sessions": [],
+      "measurement": null,
+      "evidence": null,
+      "weekly": false,
+      "writes": false,
+      "expiry": "アプリが管理する",
+      "verify": "マウント先が読めるか",
+      "autoRenew": "アプリが行う",
+      "human": "アプリが求めたとき",
+      "jobs": [
+        "参考文献の復元",
+        "作業の原本の保管"
+      ],
+      "owner": "source-vault",
+      "schedule": "必要なとき",
+      "api": {
+        "use": "candidate",
+        "note": "マウントで足りているので API は使わない",
+        "url": "https://developers.google.com/drive/api/guides/about-auth",
+        "checkedAt": "2026-12-17"
+      },
+      "cards": []
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "status": "active",
+      "purpose": "コード・CI・記録の反映",
+      "method": "cli",
+      "secretStore": "Mac の gh の保管先と GitHub Secrets",
+      "browser": false,
+      "sessions": [],
+      "measurement": null,
+      "evidence": {
+        "source": "gh",
+        "maxAgeDays": 3
+      },
+      "weekly": false,
+      "writes": true,
+      "expiry": "Secrets の書き換えに使う個人用トークンの期限は記録が無い",
+      "verify": "毎朝の要約が gh で読めたか",
+      "autoRenew": "なし",
+      "human": "トークンの期限切れのとき",
+      "jobs": [
+        "計測の記録の反映",
+        "Instagram のトークンの延長"
+      ],
+      "owner": "devops-runner",
+      "schedule": "毎日",
+      "api": {
+        "use": "in-use",
+        "note": "gh と GitHub Actions で使っている",
+        "url": null,
+        "checkedAt": null
+      },
+      "cards": []
+    },
+    {
+      "id": "cloudflare",
+      "label": "Cloudflare",
+      "status": "active",
+      "purpose": "本番の配信と利用量の計測",
+      "method": "api-key",
+      "secretStore": "GitHub Secrets",
+      "browser": false,
+      "sessions": [],
+      "measurement": null,
+      "evidence": {
+        "file": "data/cloudflare/history.csv",
+        "maxAgeDays": 10,
+        "part": {
+          "dir": "data/cloudflare/snapshots",
+          "field": "googlebot",
+          "label": "Googlebot の集計",
+          "job": "検索の巡回の計測"
+        }
+      },
+      "weekly": false,
+      "writes": true,
+      "expiry": "トークンの期限は記録が無い",
+      "verify": "利用量の履歴が新しいか",
+      "autoRenew": "なし",
+      "human": "権限の追加・期限切れのとき",
+      "jobs": [
+        "本番の反映",
+        "利用量の日次の計測",
+        "検索の巡回の計測"
+      ],
+      "owner": "performance-auditor",
+      "schedule": "毎日 02:30",
+      "api": {
+        "use": "in-use",
+        "note": "検索の巡回の計測にはゾーンの解析の読み取り権限が足りない",
+        "url": null,
+        "checkedAt": null
+      },
+      "cards": [
+        "GSC-USER-ACTIONS-01"
+      ],
+      "fix": "Cloudflare の「API トークン」の画面で、トークン「stats47」に「ゾーン / Analytics / 読み取り」(対象 stats47.jp) を足す。翌日の朝の確認でこの欄から消えれば完了"
+    },
+    {
+      "id": "r2",
+      "label": "Cloudflare R2",
+      "status": "active",
+      "purpose": "データの保管と配信",
+      "method": "api-key",
+      "secretStore": "GitHub Secrets と Mac の環境ファイル",
+      "browser": false,
+      "sessions": [],
+      "measurement": null,
+      "evidence": {
+        "source": "vault",
+        "maxAgeDays": 10
+      },
+      "weekly": false,
+      "writes": true,
+      "expiry": "鍵の期限は記録が無い",
+      "verify": "取得の証跡を保管庫へ書けたか",
+      "autoRenew": "なし",
+      "human": "鍵を作り直すとき",
+      "jobs": [
+        "計測の証跡の保管",
+        "ページのデータの配信"
+      ],
+      "owner": "r2-publisher",
+      "schedule": "毎週・反映のとき",
+      "api": {
+        "use": "in-use",
+        "note": "S3 互換の API で使っている",
+        "url": null,
+        "checkedAt": null
+      },
+      "cards": []
+    },
+    {
+      "id": "estat",
+      "label": "e-Stat API",
+      "status": "active",
+      "purpose": "統計の取得",
+      "method": "api-key",
+      "secretStore": "GitHub Secrets と Mac の環境ファイル",
+      "browser": false,
+      "sessions": [],
+      "measurement": null,
+      "evidence": null,
+      "weekly": false,
+      "writes": false,
+      "expiry": "期限の記載を確かめていない",
+      "verify": "取得の実行結果",
+      "autoRenew": "不要",
+      "human": "ID の再発行のとき",
+      "jobs": [
+        "統計の観測値の取り込み"
+      ],
+      "owner": "data-ingester",
+      "schedule": "必要なとき",
+      "api": {
+        "use": "in-use",
+        "note": "アプリケーション ID で使っている",
+        "url": null,
+        "checkedAt": null
+      },
+      "cards": []
+    },
+    {
+      "id": "slack",
+      "label": "Slack",
+      "status": "unused",
+      "purpose": "判断待ち・週次・障害の通知",
+      "method": "webhook",
+      "secretStore": "Mac の環境変数 (登録はオーナー)",
+      "browser": false,
+      "sessions": [],
+      "measurement": null,
+      "evidence": null,
+      "weekly": false,
+      "writes": true,
+      "expiry": "なし",
+      "verify": "案の表示 (送らない)",
+      "autoRenew": "不要",
+      "human": "Webhook の登録",
+      "jobs": [
+        "Slack への通知"
+      ],
+      "owner": "backlog-loop",
+      "schedule": "未設定",
+      "api": {
+        "use": "candidate",
+        "note": "未設定でも Mac の通知と管理画面で動く",
+        "url": null,
+        "checkedAt": null
+      },
+      "cards": []
+    },
+    {
+      "id": "moshimo",
+      "label": "もしもアフィリエイト",
+      "status": "retired",
+      "purpose": "2026-10-19 に A8・楽天へ集約した",
+      "method": "browser",
+      "secretStore": "Mac の専用プロファイルと資格情報ストア",
+      "browser": true,
+      "sessions": [
+        "moshimo"
+      ],
+      "measurement": null,
+      "evidence": null,
+      "weekly": false,
+      "writes": false,
+      "expiry": "確かめない",
+      "verify": "なし",
+      "autoRenew": "なし",
+      "human": "なし",
+      "jobs": [],
+      "owner": "affiliate-operator",
+      "schedule": "なし",
+      "api": {
+        "use": "unknown",
+        "note": "使わない",
+        "url": null,
+        "checkedAt": null
+      },
+      "cards": []
+    },
+    {
+      "id": "afb",
+      "label": "afb",
+      "status": "retired",
+      "purpose": "2026-10-19 に A8・楽天へ集約した",
+      "method": "browser",
+      "secretStore": "保存しない",
+      "browser": true,
+      "sessions": [
+        "afb"
+      ],
+      "measurement": null,
+      "evidence": null,
+      "weekly": false,
+      "writes": false,
+      "expiry": "確かめない",
+      "verify": "なし",
+      "autoRenew": "なし",
+      "human": "提携の操作のたびに本人",
+      "jobs": [],
+      "owner": "affiliate-operator",
+      "schedule": "なし",
+      "api": {
+        "use": "candidate",
+        "note": "成果の API はあるが、集約したので使わない",
+        "url": "https://www.afi-b.com/guide/api-linkage/",
+        "checkedAt": "2026-12-17"
+      },
+      "cards": []
+    },
+    {
+      "id": "closed-sns",
+      "label": "TikTok・YouTube・ココナラ",
+      "status": "retired",
+      "purpose": "撤退した",
+      "method": "none",
+      "secretStore": "なし",
+      "browser": false,
+      "sessions": [],
+      "measurement": null,
+      "evidence": null,
+      "weekly": false,
+      "writes": false,
+      "expiry": "なし",
+      "verify": "なし",
+      "autoRenew": "なし",
+      "human": "なし",
+      "jobs": [],
+      "owner": "なし",
+      "schedule": "なし",
+      "api": {
+        "use": "unknown",
+        "note": "使わない",
+        "url": null,
+        "checkedAt": null
+      },
+      "cards": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "rice-cultivated-area",
+      "year": "2024",
+      "role": "水稲作付面積 (分子)",
+      "sourceName": "作物統計調査"
+    },
+    {
+      "rankingKey": "cultivated-area",
+      "year": "2024",
+      "role": "耕地面積 (分母)",
+      "sourceName": "社会・人口統計体系 (耕地面積)"
+    }
+  ],
+  "formula": "割合 = 2024年の水稲作付面積 ÷ 2024年の耕地面積 × 100 (小数1桁)。耕地面積は田と畑を合わせた面積で、水稲作付面積は子実用",
+  "source": "r2:app/stats/{rice-cultivated-area,cultivated-area}/values.json",
+  "year": "2024年",
+  "unit": "％",
+  "label": "耕地面積に占める水稲作付面積の割合",
+  "upstream": "metric config → 作物統計調査・耕地及び作付面積統計 → R2 app/stats",
+  "fetchedAt": "2026-12-17"
+}

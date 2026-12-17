@@ -19,7 +19,7 @@ export const CATALOGS = [
   { key: "scatter", label: "散布図", desc: "generateScatterSvg" },
   { key: "map", label: "タイルマップ", desc: "generateChoroplethSvg" },
   { key: "line", label: "折れ線", desc: "generateLineSvg" },
-  { key: "stacked", label: "積み上げ棒", desc: "generateStackedBarSvg" },
+  { key: "stacked", label: "積み上げ棒", desc: "renderStackedChart" },
   { key: "findings", label: "要点カード", desc: "generateFindingsCardSvg" },
   { key: "table", label: "テーブル", desc: "generateRankingTableSvg" },
   { key: "unknown", label: "未分類", desc: "無意味名・型判別不能" },

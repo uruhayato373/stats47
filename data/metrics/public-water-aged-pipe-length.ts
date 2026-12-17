@@ -62,7 +62,7 @@ export const publicWaterAgedPipeLength: MetricConfig = {
         verification:
           '1703事業×3延長=5109値が総務省年鑑(23)の所属県・団体名・事業区分付き値と一致。47県全ての3延長および全国9管種値を照合。全国総延長812358.64km、経年213050.93km、更新4624.74km。原表9項目に欠測0。除外006内数に4事業10セルの親超過と別1事業2セルの経年管＞同管種総延長があり、当該内数を県値の補正・逆算に用いない。採用1703事業の3延長は年鑑と全一致。',
         restore:
-          'node --import tsx .claude/scripts/themes/ingest-water-pipe-maintenance.mjs --write-local',
+          'node --import tsx packages/ops/src/themes/ingest-water-pipe-maintenance.mjs --write-local',
         formula: 'sum(列060 + 列061 + 列062)',
       },
       valueField: 'agedKm',

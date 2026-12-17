@@ -21,23 +21,18 @@ import {
 } from 'node:fs';
 import { dirname, join } from 'node:path';
 
-import { createS3ImageObjectStoreFromEnv } from '@stats47/r2-storage/image-pipeline';
 import { config as loadEnv } from 'dotenv';
 
-import { OGP_MODEL, OGP_PROMPT_VERSION } from './data/blog-ogp-visual-catalog';
 import {
   BLOG_IMAGE_GENERATOR_SPEC,
 } from './data/image-generator-registry';
 import {
-  backgroundRecord,
   blogBackgroundBlockMessage,
-  classifyPublishedBackground,
   resolveGitBackgroundSource,
 } from './lib/blog-background-status';
 import {
   BLOG_IMAGE_PUBLISH_PLAN,
   BLOG_IMAGE_STAGE_ROOT,
-  adoptLegacyAiBackgroundSha256,
   blogImageKeys,
   createBlogImagePlan,
   resolveBlogImageData,
@@ -48,8 +43,6 @@ import {
   type BlogImageMetadata,
 } from './lib/blog-image-generation';
 import {
-  computeLegacyPromptHashV1,
-  computePromptHash,
   parseOgpVisualFrontmatter,
   resolveOgpVisual,
 } from './lib/blog-ogp-visual';
@@ -73,16 +66,10 @@ const PUBLIC_URL =
 const PROJECT_ROOT = join(import.meta.dirname ?? __dirname, '../../..');
 const CONCURRENCY = 6;
 loadEnv({ path: join(PROJECT_ROOT, '.env.local') });
-const R2_STORE = createS3ImageObjectStoreFromEnv();
 
 // Auto-publish で既知の入力不足だけを skip できるよう、通信/SHA/生成失敗と分離する。
 // CLI exit 20 は「記事固有背景未生成」専用。その他のエラーは従来どおり exit 1。
 class MissingArticleBackgroundError extends Error {}
-// CLI exit 21: 背景の本体は記録 (generation の sha256) と一致し、R2 の HEAD メタデータ (stats47-sha256) だけが
-// 欠けているか古い。本体は壊れていないので、その記事だけ skip して後ろの記事の公開を止めない
-// (2026-10-08 に bonito-catch-prefecture の 1 件で公開待ち 27 件のうち 24 件が試されずに run が止まった)。
-// 本体の SHA が記録と合わないとき (中身の改ざん・取り違え) は従来どおり exit 1 で run を止める。
-class StaleBackgroundMetadataError extends Error {}
 // 案内文に出す記事の path。このスクリプトが扱うのは送り箱 (contents/blog) の記事
 const outboxArticlePath = (slug: string) => `contents/blog/${slug}/article.md`;
 
@@ -187,199 +174,29 @@ function readBlogData(
   }
 }
 
-interface ReusableAiBackground {
+interface ArticleBackground {
   buffer: Buffer;
   metadata: BlogBackgroundMetadata & { source: 'ai' };
 }
 
-interface RemoteObjectIdentity {
-  body: Buffer;
-  etag: string | null;
-}
-
-async function readRemoteObjectWithIdentity(
-  key: string
-): Promise<RemoteObjectIdentity | null> {
-  if (R2_STORE) {
-    const object = await R2_STORE.get(key);
-    return object ? { body: object.body, etag: object.etag } : null;
-  }
-  let response: Response;
-  try {
-    const url = new URL(`${PUBLIC_URL}/${key}`);
-    url.searchParams.set('stats47-read', Date.now().toString(36));
-    response = await fetch(url, {
-      cache: 'no-store',
-      signal: AbortSignal.timeout(20_000),
-    });
-  } catch (error) {
-    throw new Error(`R2 fetch failed: ${key}: ${String(error)}`);
-  }
-  if (response.status === 404) return null;
-  if (!response.ok) {
-    throw new Error(`R2 fetch failed: ${key}: HTTP ${response.status}`);
-  }
+/** git の背景 (選択順は lib/blog-background-status.ts が持つ)。無ければ null */
+async function readArticleBackground(
+  slug: string,
+  markdown: string
+): Promise<ArticleBackground | null> {
+  const source = await resolveGitBackgroundSource(PROJECT_ROOT, slug, markdown);
+  if (!source) return null;
+  const visual = resolveOgpVisual(parseOgpVisualFrontmatter(markdown));
   return {
-    body: Buffer.from(await response.arrayBuffer()),
-    etag: response.headers.get('etag'),
-  };
-}
-
-async function readRemoteObject(key: string): Promise<Buffer | null> {
-  return (await readRemoteObjectWithIdentity(key))?.body ?? null;
-}
-
-async function readRemoteShaMetadata(key: string): Promise<string | null> {
-  if (R2_STORE) {
-    return (await R2_STORE.head(key))?.metadata['stats47-sha256'] ?? null;
-  }
-  let response: Response;
-  try {
-    response = await fetch(`${PUBLIC_URL}/${key}`, {
-      method: 'HEAD',
-      cache: 'no-store',
-      signal: AbortSignal.timeout(20_000),
-    });
-  } catch (error) {
-    throw new Error(`R2 HEAD failed: ${key}: ${String(error)}`);
-  }
-  if (response.status === 404) return null;
-  if (!response.ok) {
-    throw new Error(`R2 HEAD failed: ${key}: HTTP ${response.status}`);
-  }
-  return response.headers.get('x-amz-meta-stats47-sha256');
-}
-
-async function readReusableAiBackground(options: {
-  slug: string;
-  markdown: string;
-  title: string;
-}): Promise<ReusableAiBackground | null> {
-  const keys = blogImageKeys(options.slug);
-  const visual = resolveOgpVisual(parseOgpVisualFrontmatter(options.markdown));
-  // 背景の選択順 (git の背景 > 公開済み AI 背景の再利用) と案内文は lib/blog-background-status.ts が持つ
-  const codexSource = await resolveGitBackgroundSource(
-    PROJECT_ROOT,
-    options.slug,
-    options.markdown
-  );
-  if (codexSource) {
-    return {
-      buffer: codexSource.buffer,
-      metadata: {
-        source: 'ai',
-        promptHash: codexSource.promptHash,
-        sha256: codexSource.sha256,
-        model: codexSource.model,
-        promptVersion: codexSource.promptVersion,
-        visualType: visual.visualType,
-        motif: codexSource.motif,
-      },
-    };
-  }
-  let background: Record<string, unknown> | null = null;
-  let declaredAssetSha: string | null = null;
-  let backgroundSource: 'common' | 'legacy' | null = null;
-  for (const key of [keys.manifest, `app/blog/${options.slug}/ogp/ogp.json`]) {
-    const body = await readRemoteObject(key);
-    if (!body) continue;
-    try {
-      const parsed = JSON.parse(body.toString('utf8')) as unknown;
-      background = backgroundRecord(parsed);
-      if (background) {
-        backgroundSource = key === keys.manifest ? 'common' : 'legacy';
-      }
-      if (
-        key === keys.manifest &&
-        parsed &&
-        typeof parsed === 'object' &&
-        !Array.isArray(parsed)
-      ) {
-        const assets = Array.isArray((parsed as { assets?: unknown }).assets)
-          ? (parsed as { assets: unknown[] }).assets
-          : [];
-        const asset = assets.find(
-          (candidate) =>
-            candidate &&
-            typeof candidate === 'object' &&
-            (candidate as { key?: unknown }).key === keys.background
-        ) as { sha256?: unknown } | undefined;
-        declaredAssetSha =
-          typeof asset?.sha256 === 'string' ? asset.sha256 : null;
-      }
-    } catch {
-      throw new Error(`${options.slug}: remote blog image metadata が不正です`);
-    }
-    if (background) break;
-  }
-  const promptArgs = { ...visual, title: options.title };
-  const promptHash = computePromptHash(promptArgs);
-  const published = classifyPublishedBackground(background, [
-    promptHash,
-    computeLegacyPromptHashV1(promptArgs),
-  ]);
-  if (!background || published === 'missing') return null;
-  if (typeof background.promptHash !== 'string') {
-    throw new Error(`${options.slug}: AI背景のpromptHashがありません`);
-  }
-  if (backgroundSource === 'common' && typeof background.sha256 !== 'string') {
-    throw new Error(`${options.slug}: AI背景のSHAがmetadataにありません`);
-  }
-  if (backgroundSource === 'common' && declaredAssetSha === null) {
-    throw new Error(
-      `${options.slug}: 共通manifestにAI背景assetのSHAがありません`
-    );
-  }
-  if (declaredAssetSha !== null && declaredAssetSha !== background.sha256) {
-    throw new Error(
-      `${options.slug}: AI背景SHAが共通manifestのasset契約と一致しません`
-    );
-  }
-  if (published === 'stale-ai') {
-    // 記事の書き直しでタイトル等が変わった記事だけを skip (exit 20) にする。
-    // 通常の Error だと公開 run 全体が止まり、後続の記事まで公開されなくなる (2026-10-07)。
-    throw new MissingArticleBackgroundError(
-      `${options.slug}: ${blogBackgroundBlockMessage('stale-ai', options.slug, { articlePath: outboxArticlePath(options.slug) })}`
-    );
-  }
-  const remoteBackground = await readRemoteObjectWithIdentity(keys.background);
-  if (!remoteBackground)
-    throw new Error(`${options.slug}: AI背景画像がありません`);
-  const digest = sha256(remoteBackground.body);
-  const declaredSha =
-    typeof background.sha256 === 'string'
-      ? background.sha256
-      : backgroundSource === 'legacy'
-        ? adoptLegacyAiBackgroundSha256(
-            remoteBackground.body,
-            remoteBackground.etag
-          )
-        : null;
-  if (declaredSha !== digest) {
-    throw new Error(`${options.slug}: AI背景SHAがmetadataと一致しません`);
-  }
-  const remoteSha = await readRemoteShaMetadata(keys.background);
-  if (
-    (backgroundSource === 'common' && remoteSha !== digest) ||
-    (remoteSha !== null && remoteSha !== digest)
-  ) {
-    // ここに来るのは本体の SHA が記録と一致したあと (上の declaredSha の検査) なので、食い違いはメタデータ側にある
-    throw new StaleBackgroundMetadataError(
-      `${options.slug}: AI背景SHAがHEAD metadataと一致しません (本体は記録と一致 sha256=${digest}、` +
-        `HEAD の stats47-sha256=${remoteSha ?? 'なし'})。本体を変えずに ${keys.background} のメタデータを付け直す ` +
-        '(S3 CopyObject・MetadataDirective REPLACE・Content-Type を保持)'
-    );
-  }
-  return {
-    buffer: remoteBackground.body,
+    buffer: source.buffer,
     metadata: {
       source: 'ai',
-      promptHash,
-      sha256: digest,
-      model: OGP_MODEL,
-      promptVersion: OGP_PROMPT_VERSION,
+      promptHash: source.promptHash,
+      sha256: source.sha256,
+      model: source.model,
+      promptVersion: source.promptVersion,
       visualType: visual.visualType,
-      motif: visual.motif,
+      motif: source.motif,
     },
   };
 }
@@ -424,15 +241,11 @@ async function main(): Promise<void> {
     const source = readBlogData(join(blogRoot, slug));
     if (!source) return null;
     const background = source.markdown
-      ? await readReusableAiBackground({
-          slug,
-          markdown: source.markdown,
-          title: source.data.title,
-        })
+      ? await readArticleBackground(slug, source.markdown)
       : null;
     if (!background) {
       throw new MissingArticleBackgroundError(
-        `${slug}: ${blogBackgroundBlockMessage('missing', slug, { articlePath: outboxArticlePath(slug) })}`
+        `${slug}: ${blogBackgroundBlockMessage(slug, { articlePath: outboxArticlePath(slug) })}`
       );
     }
     const data = resolveBlogImageData(slug, source.data);
@@ -582,11 +395,5 @@ main().catch((error) => {
   console.error(
     `Fatal: ${error instanceof Error ? error.message : String(error)}`
   );
-  process.exit(
-    error instanceof MissingArticleBackgroundError
-      ? 20
-      : error instanceof StaleBackgroundMetadataError
-        ? 21
-        : 1
-  );
+  process.exit(error instanceof MissingArticleBackgroundError ? 20 : 1);
 });

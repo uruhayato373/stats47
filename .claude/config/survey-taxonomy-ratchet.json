@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "maxStateAgeDays": 10,
   "ranking": {
-    "minActiveResolved": 2544,
+    "minActiveResolved": 2559,
     "minActiveCoveragePct": 100
   },
   "rankingBaselineAdjustment": {
@@ -41,12 +41,10 @@
   ],
   "surveyScopeCorrection": {
     "date": "2026-12-16",
-    "reason": "主出典が行政業務の集計 (消防年報・旅券統計など) の 12 指標を、分母の調査 (国勢調査など) へ結ばず統計調査の対象外にした (SURVEY-PAGES-01・2026-11-30 オーナー判断)。網羅率は 100% のまま、誤って数えていた件数だけを引く。",
+    "reason": "主出典が行政業務の集計 (消防年報・旅券統計など) の 10 指標を、分母の調査 (国勢調査など) へ結ばず統計調査の対象外にした (SURVEY-PAGES-01・2026-11-30 オーナー判断)。網羅率は 100% のまま、誤って数えていた件数だけを引く。 救急・救助の現況は 2026-12-17 に調査マスタへ登録したので、その分子を持つ 2 指標 (annual-emergency-dispatches-per-1000・fire-department-emergency-car-count-per-100k) と、出典に同じ報告を書いた救急搬送の 7 指標 (ambulance-*) は対象外から外し、調査へ結んだ。",
     "metricKeys": [
-      "annual-emergency-dispatches-per-1000",
       "certified-childcare-center-count-per-100k-0-5",
       "fire-department-dispatch-count-per-100-thousand-people",
-      "fire-department-emergency-car-count-per-100k",
       "fire-department-member-count-per-100-thousand-people",
       "fire-department-pump-car-count-per-100-thousand-people",
       "fire-department-water-count-per-100-thousand-people",
@@ -63,7 +61,7 @@
     "removedResolvedBlogCharts": 11
   },
   "theme": {
-    "minResolvedMetricGroups": 294,
+    "minResolvedMetricGroups": 296,
     "minMetricGroupCoveragePct": 100,
     "maxMissingLineageMetricGroups": 0,
     "minResolvedCharts": 34,
@@ -71,8 +69,8 @@
     "maxMissingLineageCharts": 0
   },
   "blog": {
-    "minCharts": 2525,
-    "minResolvedCharts": 2342,
+    "minCharts": 2533,
+    "minResolvedCharts": 2348,
     "minCoveragePct": 100,
     "maxUnresolvedCharts": 0,
     "maxMissingLineageCharts": 0,

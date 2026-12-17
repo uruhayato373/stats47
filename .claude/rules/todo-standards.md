@@ -167,7 +167,7 @@ doboku-note = `scripts/lib/backlog-lib.mjs` (admin・CI・検査はすべてこ�
 
 ## 8. Obsidian での一元編集
 
-メイン vault `C:\Users\m004195\obsidian` の `projects/` に junction (Windows) / symlink (macOS) で
+メイン vault `C:\Users\<user>\obsidian` の `projects/` に junction (Windows) / symlink (macOS) で
 両リポの `.claude/todo/` を見せる (コピー・ミラーではないのでドリフトしない — vault 側 todo ミラーを
 2026-07-27 に廃止した判断と両立する)。junction は vault の `.gitignore` 対象で、マシンごとに
 vault の `.claude/scripts/todo/setup-todo-links.mjs` で張る。SSOT は常に各リポ側。

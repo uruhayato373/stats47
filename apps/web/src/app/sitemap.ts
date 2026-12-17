@@ -19,6 +19,7 @@ import {
   MUNICIPALITY_THEME_PAGE_SLUGS,
   MUNICIPALITY_PREFECTURE_RANKING_KEYS,
 } from '@stats47/data-configs/geo-scope';
+import { publishedGeoQuestionPaths } from '@stats47/gis/geo-questions';
 import { GIS_DATASETS, getKsjLicensePolicy } from '@stats47/gis/mlit-ksj/catalog';
 import { KNOWN_RANKING_KEYS } from '@stats47/ranking/config';
 import {
@@ -41,6 +42,7 @@ import { themeHref } from '@/features/theme-dashboard/config/theme-urls';
 import { MIN_INDEXABLE_TAG_ARTICLES, UrlPolicy } from '@/lib/url-policy';
 
 import { BLOG_SLUG_REDIRECTS } from '@/config/blog-redirects';
+import { isCityThemeIndexable } from '@/config/city-theme-index-stage';
 import { SITE_ORIGIN } from '@/config/site';
 import {
   SITEMAP_BLOG_ENTRIES,
@@ -64,7 +66,7 @@ const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || SITE_ORIGIN;
 const TYPE_A_THEME_SLUGS = [...AREA_THEME_SLUGS];
 
 // インフラの変遷 (/geo/history) は 2026-11-11 まで掲載が漏れていた (GSC で 100 件超が「未送信で登録済み」)
-const GEO_PAGES: MetadataRoute.Sitemap = [...GEO_INDEXABLE_ROUTES,...infraHistoryIndexablePaths(),...GIS_DATASETS.filter(dataset=>getKsjLicensePolicy(dataset.license).sourcePublication==='public-r2-eligible').map(dataset=>`/geo/datasets/${dataset.dataId}`)].map((path) => ({
+const GEO_PAGES: MetadataRoute.Sitemap = [...GEO_INDEXABLE_ROUTES,...infraHistoryIndexablePaths(),...publishedGeoQuestionPaths(),...GIS_DATASETS.filter(dataset=>getKsjLicensePolicy(dataset.license).sourcePublication==='public-r2-eligible').map(dataset=>`/geo/datasets/${dataset.dataId}`)].map((path) => ({
   url: BASE_URL + path,
   changeFrequency: 'monthly' as const,
   priority: 0.5,
@@ -196,7 +198,7 @@ function rankingLastModified(rankingKey: string): Date | undefined {
 function rankingEntry(rankingKey: string): MetadataRoute.Sitemap[number] {
   const lastModified = rankingLastModified(rankingKey);
   return {
-    url: `${BASE_URL}${hrefFor("ranking", { rankingKey })}`,
+    url: `${BASE_URL}${hrefFor("ranking", { rankingKey }, { followRedirect: false })}`,
     ...(lastModified ? { lastModified } : {}),
     changeFrequency: 'monthly' as const,
     priority: 0.9,
@@ -323,11 +325,20 @@ function getCityPages(): MetadataRoute.Sitemap {
   // 旧 population/economy URL は全主要チャートが空のまま 200 を返し、GSC の
   // soft 404 / crawled-not-indexed を生んだため提出しない。middleware が profile へ301する。
   // ページの正確な更新日時はこのgit定数から決定できないため、虚偽の lastmod は出さない。
-  return PUBLISHABLE_CITIES.map(({ prefectureCode, code }) => ({
+  const cityPages = PUBLISHABLE_CITIES.map(({ prefectureCode, code }) => ({
     url: `${BASE_URL}${hrefFor('city', { areaCode: prefectureCode, cityCode: code })}`,
-    changeFrequency: 'monthly',
+    changeFrequency: 'monthly' as const,
     priority: 0.5,
   }));
+  // 市区町村×テーマは、人口の多い市から段階的に出す。範囲はページの robots と同じ判定を使う
+  const cityThemePages = PUBLISHABLE_CITIES.flatMap(({ prefectureCode, code }) =>
+    [...AREA_THEME_SLUGS].filter((themeSlug) => isCityThemeIndexable(code, themeSlug)).map((themeSlug) => ({
+      url: `${BASE_URL}${hrefFor('city-theme', { areaCode: prefectureCode, cityCode: code, themeSlug })}`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.4,
+    }))
+  );
+  return [...cityPages, ...cityThemePages];
 }
 
 /**

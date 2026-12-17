@@ -36,7 +36,7 @@ export const nationalAssessmentJuniorHighFutureGoalRate: MetricConfig = {
         "accessedAt": "2026-11-17",
         "extraction": "非公開R2の原本manifestと全原本をSHA-256照合して復元し、fetch recipeで正規化。展開の台帳 open-data.expansion の該当候補のslice・aggregation・denominatorTimeで47県を集計。stats47による加工。",
         "verification": "台帳のverification（表SHA-256・選択94行・47県・値域64.2〜74.8％）と照合。",
-        "restore": "node .claude/scripts/open-data/ingest-metric.mjs --metric national-assessment-junior-high-future-goal-rate --write-local --out /tmp/national-assessment-junior-high-future-goal-rate.json（CIは非公開R2から復元。手元の原本を使う場合は --local-source を追加）"
+        "restore": "node packages/ops/src/open-data/ingest-metric.mjs --metric national-assessment-junior-high-future-goal-rate --write-local --out /tmp/national-assessment-junior-high-future-goal-rate.json（CIは非公開R2から復元。手元の原本を使う場合は --local-source を追加）"
       }
     },
     "displayName": "全国学力・学習状況調査 児童生徒質問紙 (生活習慣・都道府県別)",

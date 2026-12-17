@@ -1,0 +1,16 @@
+{
+  "$comment": "型から作られていない統計の図 (旧形式) のうち、quality-gate が止めない図の一覧。縮小専用で、足さない。作り直したら外す (non-template-allowlist.test.mjs が maxEntries を超える追加と、型になったのに残る行を止める)。2026-12-17 に公開中の 981 記事・図 2,533 枚と送り箱を実測した 29 枚から、送り箱で描き直し済みの 2 枚を除いた 27 枚。",
+  "maxEntries": 10,
+  "entries": [
+    "2050-population-flood-exposure/flood-tile-grid",
+    "foreign-residents-diversity-map/foreign-nationality-stacked",
+    "overnight-guests-inbound-recovery/accommodation-type-trend",
+    "precipitation-snow-regional-gap/snowfall-ranking",
+    "purchasing-power-adjusted/income-trend",
+    "retail-establishments-by-prefecture/retail-establishments-density-prefecture-rankings",
+    "temperature-extremes-map/mosha-ranking",
+    "temperature-extremes-map/winter-days-ranking",
+    "unmarried-rate-40years-crisis/marriage-rate-trend",
+    "water-sewage-crisis/water-sewerage-timeseries"
+  ]
+}

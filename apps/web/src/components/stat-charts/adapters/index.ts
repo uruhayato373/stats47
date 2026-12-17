@@ -1,4 +1,4 @@
-export { toKpiCardData } from "./toKpiCardData";
+export { toStatTileData } from "./toStatTileData";
 export {
   toBarChartData,
   toStackedBarChartData,

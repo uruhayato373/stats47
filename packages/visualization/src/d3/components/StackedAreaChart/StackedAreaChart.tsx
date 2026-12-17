@@ -2,7 +2,7 @@
 
 import { resolveChartDomain, stackedNumericValues } from '@stats47/types';
 
-import { cn } from "@stats47/components";
+import { ChartLegend, cn } from "@stats47/components";
 import {
   select,
   scalePoint,
@@ -32,7 +32,7 @@ import {
 import { CHART_STYLES, compactAxisFormat } from "../../constants";
 import { useD3Tooltip } from "../../hooks/useD3Tooltip";
 import { useReadableFontSize } from "../../hooks/useReadableFontSize";
-import { D3ChartLegend } from "../shared/D3ChartLegend";
+import { useChartLegendLead } from "../shared/chart-legend-lead";
 import type { D3StackedAreaChartProps, StackedAreaDataNode } from "./types";
 import { fitSvgViewBox } from "../../utils/fit-svg-viewbox";
 
@@ -69,6 +69,7 @@ export function StackedAreaChart({
   const svgRef = useRef<SVGSVGElement>(null);
   const plotRef = useRef<HTMLDivElement>(null);
   const { showStackedTooltip, hideTooltip, updateTooltipPosition } = useD3Tooltip();
+  const legendLead = useChartLegendLead();
 
   const marginsByRatio = computeMarginsByRatio(width, height, CHART_STYLES.margin.timeSeries);
 
@@ -356,7 +357,7 @@ export function StackedAreaChart({
         <h3 className="mb-2 self-start text-lg font-semibold">{title}</h3>
       )}
       {showLegend && series.length > 0 && (
-        <D3ChartLegend items={legendItems} />
+        <ChartLegend items={legendItems} layout="chart-header" lead={legendLead} />
       )}
       <div ref={plotRef} className="relative w-full overflow-hidden">
         <svg

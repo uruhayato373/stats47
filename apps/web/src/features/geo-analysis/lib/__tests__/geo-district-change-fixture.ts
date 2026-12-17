@@ -75,6 +75,7 @@ function nationalFixture(detail: ReturnType<typeof districtChangeDetailFixture>,
     sensitivityByArea: PREFECTURE_AREA_CODES.map((areaCode) => ({
       areaCode,
       meshShares: detail.summary.sensitivity.map((row) => row.meshShare),
+      populationShares: detail.summary.sensitivity.map((row) => row.populationShare),
     })),
   };
 }
@@ -99,9 +100,9 @@ export function districtChangeBundleFixture() {
     values:
       areaCode === DISTRICT_CHANGE_FIXTURE_AREA_CODE
         ? values
-        : { ...values, halvedMeshShare: 10 + index * 0.25 },
+        : { ...values, halvedPopulationShare2020: 10 + index * 0.25 },
   })).sort(
-    (a, b) => Number(b.values.halvedMeshShare) - Number(a.values.halvedMeshShare)
+    (a, b) => Number(b.values.halvedPopulationShare2020) - Number(a.values.halvedPopulationShare2020)
   );
   const rows = unranked.map((row, index) => ({ ...row, rank: index + 1 }));
   const item = {
@@ -110,7 +111,7 @@ export function districtChangeBundleFixture() {
     rows,
     summary: {
       observationCount: PREFECTURE_COUNT,
-      medianValue: Number(rows[Math.floor(rows.length / 2)]!.values.halvedMeshShare),
+      medianValue: Number(rows[Math.floor(rows.length / 2)]!.values.halvedPopulationShare2020),
       topAreaCodes: rows.slice(0, 3).map((row) => row.areaCode),
       bottomAreaCodes: rows.slice(-3).map((row) => row.areaCode),
     },

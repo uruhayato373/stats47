@@ -1,0 +1,197 @@
+{
+  "dataId": "P03",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P03.html",
+    "specification": "KS-PS-P03-v1_1.pdf",
+    "dataVersion": "13",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "BiomassPowerStation",
+      "label": "発電施設",
+      "attributes": [
+        { "name": "P03_0001", "label": "事業者名等", "role": "other", "valueType": "string", "meaning": "当該発電施設を設置・運営する事業者、発電部門あるいは設置者の名称" },
+        { "name": "P03_0002", "label": "発電施設名称", "role": "other", "valueType": "string", "meaning": "当該発電施設の名称" },
+        { "name": "P03_0003", "label": "所在地", "role": "prefecture", "prefectureKind": "address", "valueType": "string", "meaning": "当該発電施設が設置されている都道府県名、地名または住所" },
+        { "name": "P03_0004", "label": "既設・建設中区分", "role": "other", "valueType": "code", "codeList": "工事中コード", "meaning": "当該発電施設が、データ基準時点で、既設か建設中かの区分" },
+        { "name": "P03_0005", "label": "運転開始年月日", "role": "other", "valueType": "other", "meaning": "当該発電施設の運転が開始された年月日" },
+        { "name": "P03_0006", "label": "出力", "role": "other", "valueType": "other", "meaning": "当該発電施設の能力を示す認可された又は届け出された最大の出力量 （「最大出力」、「認可出力」あるいは「認可最大出力」と呼ぶ場合もある）" },
+        { "name": "P03_0007", "label": "認定日", "role": "other", "valueType": "other", "meaning": "当該発電施設が認定された年月日" },
+        { "name": "P03_0008", "label": "発電出力", "role": "other", "valueType": "integer", "meaning": "RPS法により認定された発電出力 （単位は「kW」）" },
+        { "name": "P03_0009", "label": "認定日", "role": "other", "valueType": "other", "meaning": "当該発電施設が認定された年月日" },
+        { "name": "P03_0010", "label": "設備容量", "role": "other", "valueType": "other", "meaning": "グリーン発電電力設備認定により認定された設備容量 （単位は「kW」）" },
+        { "name": "P03_0901", "label": "種別", "role": "other", "valueType": "code", "codeList": "バイオマス発電種別コード", "meaning": "当該発電施設で燃焼またはガス化する資源の区分" }
+      ]
+    },
+    {
+      "key": "GeneralHydroelectricPowerPlant",
+      "label": "発電施設",
+      "attributes": [
+        { "name": "P03_0001", "label": "事業者名等", "role": "other", "valueType": "string", "meaning": "当該発電施設を設置・運営する事業者、発電部門あるいは設置者の名称" },
+        { "name": "P03_0002", "label": "発電施設名称", "role": "other", "valueType": "string", "meaning": "当該発電施設の名称" },
+        { "name": "P03_0003", "label": "所在地", "role": "prefecture", "prefectureKind": "address", "valueType": "string", "meaning": "当該発電施設が設置されている都道府県名、地名または住所" },
+        { "name": "P03_0004", "label": "既設・建設中区分", "role": "other", "valueType": "code", "codeList": "工事中コード", "meaning": "当該発電施設が、データ基準時点で、既設か建設中かの区分" },
+        { "name": "P03_0005", "label": "運転開始年月日", "role": "other", "valueType": "other", "meaning": "当該発電施設の運転が開始された年月日" },
+        { "name": "P03_0006", "label": "出力", "role": "other", "valueType": "other", "meaning": "当該発電施設の能力を示す認可された又は届け出された最大の出力量 （「最大出力」、「認可出力」あるいは「認可最大出力」と呼ぶ場合もある）" },
+        { "name": "P03_0007", "label": "認定日", "role": "other", "valueType": "other", "meaning": "当該発電施設が認定された年月日" },
+        { "name": "P03_0008", "label": "発電出力", "role": "other", "valueType": "integer", "meaning": "RPS法により認定された発電出力 （単位は「kW」）" },
+        { "name": "P03_0009", "label": "認定日", "role": "other", "valueType": "other", "meaning": "当該発電施設が認定された年月日" },
+        { "name": "P03_0010", "label": "設備容量", "role": "other", "valueType": "other", "meaning": "グリーン発電電力設備認定により認定された設備容量 （単位は「kW」）" },
+        { "name": "P03_0101", "label": "水系名", "role": "other", "valueType": "string", "meaning": "当該発電施設が設置されている水系の名称" },
+        { "name": "P03_0102", "label": "型式", "role": "other", "valueType": "code", "codeList": "水力発電型式コード", "meaning": "当該発電施設で水力を発生させるために水の落差を生じさせる方法" }
+      ]
+    },
+    {
+      "key": "GeothermalPowerPlant",
+      "label": "発電施設",
+      "attributes": [
+        { "name": "P03_0001", "label": "事業者名等", "role": "other", "valueType": "string", "meaning": "当該発電施設を設置・運営する事業者、発電部門あるいは設置者の名称" },
+        { "name": "P03_0002", "label": "発電施設名称", "role": "other", "valueType": "string", "meaning": "当該発電施設の名称" },
+        { "name": "P03_0003", "label": "所在地", "role": "prefecture", "prefectureKind": "address", "valueType": "string", "meaning": "当該発電施設が設置されている都道府県名、地名または住所" },
+        { "name": "P03_0004", "label": "既設・建設中区分", "role": "other", "valueType": "code", "codeList": "工事中コード", "meaning": "当該発電施設が、データ基準時点で、既設か建設中かの区分" },
+        { "name": "P03_0005", "label": "運転開始年月日", "role": "other", "valueType": "other", "meaning": "当該発電施設の運転が開始された年月日" },
+        { "name": "P03_0006", "label": "出力", "role": "other", "valueType": "other", "meaning": "当該発電施設の能力を示す認可された又は届け出された最大の出力量 （「最大出力」、「認可出力」あるいは「認可最大出力」と呼ぶ場合もある）" },
+        { "name": "P03_0007", "label": "認定日", "role": "other", "valueType": "other", "meaning": "当該発電施設が認定された年月日" },
+        { "name": "P03_0008", "label": "発電出力", "role": "other", "valueType": "integer", "meaning": "RPS法により認定された発電出力 （単位は「kW」）" },
+        { "name": "P03_0009", "label": "認定日", "role": "other", "valueType": "other", "meaning": "当該発電施設が認定された年月日" },
+        { "name": "P03_0010", "label": "設備容量", "role": "other", "valueType": "other", "meaning": "グリーン発電電力設備認定により認定された設備容量 （単位は「kW」）" },
+        { "name": "P03_0501", "label": "蒸気供給部門", "role": "other", "valueType": "string", "meaning": "当該発電施設の蒸気供給部門を担う事業者の名称" },
+        { "name": "P03_0502", "label": "号機", "role": "other", "valueType": "string", "meaning": "当該発電施設の号番号" }
+      ]
+    },
+    {
+      "key": "NuclearPowerPlant",
+      "label": "発電施設",
+      "attributes": [
+        { "name": "P03_0001", "label": "事業者名等", "role": "other", "valueType": "string", "meaning": "当該発電施設を設置・運営する事業者、発電部門あるいは設置者の名称" },
+        { "name": "P03_0002", "label": "発電施設名称", "role": "other", "valueType": "string", "meaning": "当該発電施設の名称" },
+        { "name": "P03_0003", "label": "所在地", "role": "prefecture", "prefectureKind": "address", "valueType": "string", "meaning": "当該発電施設が設置されている都道府県名、地名または住所" },
+        { "name": "P03_0004", "label": "既設・建設中区分", "role": "other", "valueType": "code", "codeList": "工事中コード", "meaning": "当該発電施設が、データ基準時点で、既設か建設中かの区分" },
+        { "name": "P03_0005", "label": "運転開始年月日", "role": "other", "valueType": "other", "meaning": "当該発電施設の運転が開始された年月日" },
+        { "name": "P03_0006", "label": "出力", "role": "other", "valueType": "other", "meaning": "当該発電施設の能力を示す認可された又は届け出された最大の出力量 （「最大出力」、「認可出力」あるいは「認可最大出力」と呼ぶ場合もある）" },
+        { "name": "P03_0007", "label": "認定日", "role": "other", "valueType": "other", "meaning": "当該発電施設が認定された年月日" },
+        { "name": "P03_0008", "label": "発電出力", "role": "other", "valueType": "integer", "meaning": "RPS法により認定された発電出力 （単位は「kW」）" },
+        { "name": "P03_0009", "label": "認定日", "role": "other", "valueType": "other", "meaning": "当該発電施設が認定された年月日" },
+        { "name": "P03_0010", "label": "設備容量", "role": "other", "valueType": "other", "meaning": "グリーン発電電力設備認定により認定された設備容量 （単位は「kW」）" },
+        { "name": "P03_0601", "label": "号機", "role": "other", "valueType": "string", "meaning": "当該発電施設の設備番号" },
+        { "name": "P03_0602", "label": "炉型", "role": "other", "valueType": "code", "codeList": "炉型コード", "meaning": "当該発電施設の原子炉の種類" },
+        { "name": "P03_0603", "label": "電源開発基本計画 組入年月", "role": "other", "valueType": "other", "meaning": "当該発電施設の計画が電源開発調査審議会の議を経て電源開発基本計画に組入れられた年月" },
+        { "name": "P03_0604", "label": "原子炉設置許可年月日", "role": "other", "valueType": "other", "meaning": "当該発電施設の設置が経済産業大臣によって許可された年月日" },
+        { "name": "P03_0605", "label": "第一回工事計画認可年月", "role": "other", "valueType": "other", "meaning": "当該発電施設の第一回目の工事計画が経済産業大臣によって認可された年月" }
+      ]
+    },
+    {
+      "key": "PhotovoltaicPowerPlant",
+      "label": "発電施設",
+      "attributes": [
+        { "name": "P03_0001", "label": "事業者名等", "role": "other", "valueType": "string", "meaning": "当該発電施設を設置・運営する事業者、発電部門あるいは設置者の名称" },
+        { "name": "P03_0002", "label": "発電施設名称", "role": "other", "valueType": "string", "meaning": "当該発電施設の名称" },
+        { "name": "P03_0003", "label": "所在地", "role": "prefecture", "prefectureKind": "address", "valueType": "string", "meaning": "当該発電施設が設置されている都道府県名、地名または住所" },
+        { "name": "P03_0004", "label": "既設・建設中区分", "role": "other", "valueType": "code", "codeList": "工事中コード", "meaning": "当該発電施設が、データ基準時点で、既設か建設中かの区分" },
+        { "name": "P03_0005", "label": "運転開始年月日", "role": "other", "valueType": "other", "meaning": "当該発電施設の運転が開始された年月日" },
+        { "name": "P03_0006", "label": "出力", "role": "other", "valueType": "other", "meaning": "当該発電施設の能力を示す認可された又は届け出された最大の出力量 （「最大出力」、「認可出力」あるいは「認可最大出力」と呼ぶ場合もある）" },
+        { "name": "P03_0007", "label": "認定日", "role": "other", "valueType": "other", "meaning": "当該発電施設が認定された年月日" },
+        { "name": "P03_0008", "label": "発電出力", "role": "other", "valueType": "integer", "meaning": "RPS法により認定された発電出力 （単位は「kW」）" },
+        { "name": "P03_0009", "label": "認定日", "role": "other", "valueType": "other", "meaning": "当該発電施設が認定された年月日" },
+        { "name": "P03_0010", "label": "設備容量", "role": "other", "valueType": "other", "meaning": "グリーン発電電力設備認定により認定された設備容量 （単位は「kW」）" },
+        { "name": "P03_0801", "label": "号機", "role": "other", "valueType": "string", "meaning": "当該発電施設の号番号" }
+      ]
+    },
+    {
+      "key": "PondInformation",
+      "label": "発電施設",
+      "attributes": [
+        { "name": "P03_0301", "label": "ID", "role": "other", "valueType": "string", "meaning": "地物ごとに割り当てられた識別コード" },
+        { "name": "P03_0302", "label": "名称", "role": "other", "valueType": "string", "meaning": "上池または下池の名称" },
+        { "name": "P03_0303", "label": "有効容量", "role": "other", "valueType": "integer", "meaning": "上池または下池の容量 （単位は「1,000m3」）" },
+        { "name": "P03_0304", "label": "利用水深", "role": "other", "valueType": "other", "meaning": "上池または下池の水深 （単位は「m」）" }
+      ]
+    },
+    {
+      "key": "PowerPlantComplex",
+      "label": "発電施設",
+      "attributes": [
+        { "name": "P03_0001", "label": "事業者名等", "role": "other", "valueType": "string", "meaning": "当該発電施設を設置・運営する事業者、発電部門あるいは設置者の名称" },
+        { "name": "P03_0002", "label": "発電施設名称", "role": "other", "valueType": "string", "meaning": "当該発電施設の名称" },
+        { "name": "P03_0003", "label": "所在地", "role": "prefecture", "prefectureKind": "address", "valueType": "string", "meaning": "当該発電施設が設置されている都道府県名、地名または住所" },
+        { "name": "P03_0004", "label": "既設・建設中区分", "role": "other", "valueType": "code", "codeList": "工事中コード", "meaning": "当該発電施設が、データ基準時点で、既設か建設中かの区分" },
+        { "name": "P03_0005", "label": "運転開始年月日", "role": "other", "valueType": "other", "meaning": "当該発電施設の運転が開始された年月日" },
+        { "name": "P03_0006", "label": "出力", "role": "other", "valueType": "other", "meaning": "当該発電施設の能力を示す認可された又は届け出された最大の出力量 （「最大出力」、「認可出力」あるいは「認可最大出力」と呼ぶ場合もある）" },
+        { "name": "P03_0007", "label": "認定日", "role": "other", "valueType": "other", "meaning": "当該発電施設が認定された年月日" },
+        { "name": "P03_0008", "label": "発電出力", "role": "other", "valueType": "integer", "meaning": "RPS法により認定された発電出力 （単位は「kW」）" },
+        { "name": "P03_0009", "label": "認定日", "role": "other", "valueType": "other", "meaning": "当該発電施設が認定された年月日" },
+        { "name": "P03_0010", "label": "設備容量", "role": "other", "valueType": "other", "meaning": "グリーン発電電力設備認定により認定された設備容量 （単位は「kW」）" }
+      ]
+    },
+    {
+      "key": "PumpedStorageHydroelectricPlant",
+      "label": "発電施設",
+      "attributes": [
+        { "name": "P03_0001", "label": "事業者名等", "role": "other", "valueType": "string", "meaning": "当該発電施設を設置・運営する事業者、発電部門あるいは設置者の名称" },
+        { "name": "P03_0002", "label": "発電施設名称", "role": "other", "valueType": "string", "meaning": "当該発電施設の名称" },
+        { "name": "P03_0003", "label": "所在地", "role": "prefecture", "prefectureKind": "address", "valueType": "string", "meaning": "当該発電施設が設置されている都道府県名、地名または住所" },
+        { "name": "P03_0004", "label": "既設・建設中区分", "role": "other", "valueType": "code", "codeList": "工事中コード", "meaning": "当該発電施設が、データ基準時点で、既設か建設中かの区分" },
+        { "name": "P03_0005", "label": "運転開始年月日", "role": "other", "valueType": "other", "meaning": "当該発電施設の運転が開始された年月日" },
+        { "name": "P03_0006", "label": "出力", "role": "other", "valueType": "other", "meaning": "当該発電施設の能力を示す認可された又は届け出された最大の出力量 （「最大出力」、「認可出力」あるいは「認可最大出力」と呼ぶ場合もある）" },
+        { "name": "P03_0007", "label": "認定日", "role": "other", "valueType": "other", "meaning": "当該発電施設が認定された年月日" },
+        { "name": "P03_0008", "label": "発電出力", "role": "other", "valueType": "integer", "meaning": "RPS法により認定された発電出力 （単位は「kW」）" },
+        { "name": "P03_0009", "label": "認定日", "role": "other", "valueType": "other", "meaning": "当該発電施設が認定された年月日" },
+        { "name": "P03_0010", "label": "設備容量", "role": "other", "valueType": "other", "meaning": "グリーン発電電力設備認定により認定された設備容量 （単位は「kW」）" },
+        { "name": "P03_0201", "label": "水系名", "role": "other", "valueType": "string", "meaning": "当該発電施設が設置されている水系の名称" },
+        { "name": "P03_0202", "label": "最大使用水量", "role": "other", "valueType": "other", "meaning": "当該発電施設の1秒あたりの最大使用水量 （単位は「m3/s」）" },
+        { "name": "P03_0203", "label": "最大有効落差", "role": "other", "valueType": "other", "meaning": "当該発電施設の上池と下池の水位の最大高低差 （単位は「m」）" },
+        { "name": "P03_0204", "label": "上池", "role": "other", "valueType": "string", "meaning": "当該発電施設の水力を発生させる上側の池情報のシェープファイルのID" },
+        { "name": "P03_0205", "label": "下池", "role": "other", "valueType": "string", "meaning": "当該発電施設の水力を発生させる下側の池情報のシェープファイルのID" },
+        { "name": "P03_0206", "label": "水車容量", "role": "other", "valueType": "integer", "meaning": "当該発電施設の水力を発生させる発電用水車の容量 （単位は「kW」）" },
+        { "name": "P03_0207", "label": "水車形式", "role": "other", "valueType": "other", "meaning": "当該発電施設の水力を発生させる発電用水車の型式" },
+        { "name": "P03_0208", "label": "水車台数", "role": "other", "valueType": "integer", "meaning": "当該発電施設の水力を発生させる発電用水車の設置台数" },
+        { "name": "P03_0209", "label": "水力原動力", "role": "other", "valueType": "code", "codeList": "水力原動力コード", "meaning": "当該発電施設の水力を発生させるために自然流量及び揚水機を利用して揚水をおこなっているか（＝混合揚水式水力）、または揚水機を利用して揚水をおこなっているか（＝純揚水式水力）による分類" }
+      ]
+    },
+    {
+      "key": "ThermalPowerPlant",
+      "label": "発電施設",
+      "attributes": [
+        { "name": "P03_0001", "label": "事業者名等", "role": "other", "valueType": "string", "meaning": "当該発電施設を設置・運営する事業者、発電部門あるいは設置者の名称" },
+        { "name": "P03_0002", "label": "発電施設名称", "role": "other", "valueType": "string", "meaning": "当該発電施設の名称" },
+        { "name": "P03_0003", "label": "所在地", "role": "prefecture", "prefectureKind": "address", "valueType": "string", "meaning": "当該発電施設が設置されている都道府県名、地名または住所" },
+        { "name": "P03_0004", "label": "既設・建設中区分", "role": "other", "valueType": "code", "codeList": "工事中コード", "meaning": "当該発電施設が、データ基準時点で、既設か建設中かの区分" },
+        { "name": "P03_0005", "label": "運転開始年月日", "role": "other", "valueType": "other", "meaning": "当該発電施設の運転が開始された年月日" },
+        { "name": "P03_0006", "label": "出力", "role": "other", "valueType": "other", "meaning": "当該発電施設の能力を示す認可された又は届け出された最大の出力量 （「最大出力」、「認可出力」あるいは「認可最大出力」と呼ぶ場合もある）" },
+        { "name": "P03_0007", "label": "認定日", "role": "other", "valueType": "other", "meaning": "当該発電施設が認定された年月日" },
+        { "name": "P03_0008", "label": "発電出力", "role": "other", "valueType": "integer", "meaning": "RPS法により認定された発電出力 （単位は「kW」）" },
+        { "name": "P03_0009", "label": "認定日", "role": "other", "valueType": "other", "meaning": "当該発電施設が認定された年月日" },
+        { "name": "P03_0010", "label": "設備容量", "role": "other", "valueType": "other", "meaning": "グリーン発電電力設備認定により認定された設備容量 （単位は「kW」）" },
+        { "name": "P03_0401", "label": "号機", "role": "other", "valueType": "string", "meaning": "当該発電施設の号番号" },
+        { "name": "P03_0402", "label": "転換年月", "role": "other", "valueType": "other", "meaning": "当該発電施設の燃料を転換した年月" },
+        { "name": "P03_0403", "label": "専・混焼の別", "role": "other", "valueType": "other", "meaning": "当該発電施設が燃料を単一種類で燃焼させるか、複数種類を混ぜて燃焼させるかの区分" },
+        { "name": "P03_0404", "label": "火力原動力", "role": "other", "valueType": "code", "codeList": "火力原動力コード", "meaning": "当該発電施設の動力となる燃料の種類" },
+        { "name": "P03_0405", "label": "混焼含有物", "role": "other", "valueType": "other", "meaning": "当該発電施設が混焼の場合の混焼する燃料の種類" },
+        { "name": "P03_0406", "label": "脱硫方式", "role": "other", "valueType": "string", "meaning": "排煙脱硫装置の脱硫の方法" },
+        { "name": "P03_0407", "label": "処理ガス量", "role": "other", "valueType": "other", "meaning": "排煙脱硫装置の時間あたりの処理能力 （単位は「103Nm3/h」）" },
+        { "name": "P03_0408", "label": "比率", "role": "other", "valueType": "integer", "meaning": "排煙脱硫装置の脱硫効率（排煙中の硫黄酸化物のガス量に対する排煙脱硫装置によって除去される硫黄酸化物のガス量の比率） （単位は「%」）" },
+        { "name": "P03_0409", "label": "処理ガス量", "role": "other", "valueType": "other", "meaning": "排煙脱硝装置の時間あたりの処理能力 （単位は「103×Nm3/h」）" },
+        { "name": "P03_0410", "label": "比率", "role": "other", "valueType": "integer", "meaning": "排煙脱硝装置の脱硝効率（排煙中の窒素酸化物のガス量に対する排煙脱硝装置によって除去される窒素酸化物のガス量の比率） （単位は「%」）" }
+      ]
+    },
+    {
+      "key": "WindPowerPlant",
+      "label": "発電施設",
+      "attributes": [
+        { "name": "P03_0001", "label": "事業者名等", "role": "other", "valueType": "string", "meaning": "当該発電施設を設置・運営する事業者、発電部門あるいは設置者の名称" },
+        { "name": "P03_0002", "label": "発電施設名称", "role": "other", "valueType": "string", "meaning": "当該発電施設の名称" },
+        { "name": "P03_0003", "label": "所在地", "role": "prefecture", "prefectureKind": "address", "valueType": "string", "meaning": "当該発電施設が設置されている都道府県名、地名または住所" },
+        { "name": "P03_0004", "label": "既設・建設中区分", "role": "other", "valueType": "code", "codeList": "工事中コード", "meaning": "当該発電施設が、データ基準時点で、既設か建設中かの区分" },
+        { "name": "P03_0005", "label": "運転開始年月日", "role": "other", "valueType": "other", "meaning": "当該発電施設の運転が開始された年月日" },
+        { "name": "P03_0006", "label": "出力", "role": "other", "valueType": "other", "meaning": "当該発電施設の能力を示す認可された又は届け出された最大の出力量 （「最大出力」、「認可出力」あるいは「認可最大出力」と呼ぶ場合もある）" },
+        { "name": "P03_0007", "label": "認定日", "role": "other", "valueType": "other", "meaning": "当該発電施設が認定された年月日" },
+        { "name": "P03_0008", "label": "発電出力", "role": "other", "valueType": "integer", "meaning": "RPS法により認定された発電出力 （単位は「kW」）" },
+        { "name": "P03_0009", "label": "認定日", "role": "other", "valueType": "other", "meaning": "当該発電施設が認定された年月日" },
+        { "name": "P03_0010", "label": "設備容量", "role": "other", "valueType": "other", "meaning": "グリーン発電電力設備認定により認定された設備容量 （単位は「kW」）" },
+        { "name": "P03_0701", "label": "号機", "role": "other", "valueType": "string", "meaning": "当該発電施設の号番号" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "dataId": "P35",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P35.html",
+    "specification": "KS-PS-P35-v1_0.pdf",
+    "dataVersion": "18",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "Station",
+      "label": "道の駅",
+      "attributes": [
+        { "name": "P35_001", "label": "緯度", "role": "other", "valueType": "other", "meaning": "道の駅の緯度" },
+        { "name": "P35_002", "label": "経度", "role": "other", "valueType": "other", "meaning": "道の駅の経度" },
+        { "name": "P35_003", "label": "都道府県名", "role": "prefecture", "prefectureKind": "prefName", "valueType": "string", "meaning": "都道府県名" },
+        { "name": "P35_004", "label": "市町村名", "role": "other", "valueType": "string", "meaning": "市町村名" },
+        { "name": "P35_005", "label": "行政区域コード", "role": "other", "valueType": "code", "codeList": "行政区域コード", "meaning": "行政コード" },
+        { "name": "P35_006", "label": "道の駅名", "role": "other", "valueType": "string", "meaning": "道の駅名" },
+        { "name": "P35_007", "label": "ホームページアドレス1", "role": "other", "valueType": "string", "meaning": "道の駅のHPアドレス（1つ目）" },
+        { "name": "P35_008", "label": "ホームページアドレス2", "role": "other", "valueType": "string", "meaning": "道の駅のHPアドレス（2つ目）" },
+        { "name": "P35_009", "label": "ホームページアドレス3", "role": "other", "valueType": "string", "meaning": "道の駅のHPアドレス（3つ目）" },
+        { "name": "P35_010", "label": "ホームページアドレス4", "role": "other", "valueType": "string", "meaning": "道の駅のHPアドレス（4つ目）" },
+        { "name": "P35_011", "label": "ATMの有無", "role": "other", "valueType": "other", "meaning": "1：あり 2：なし" },
+        { "name": "P35_012", "label": "ベビーベッドの有無", "role": "other", "valueType": "other", "meaning": "1：あり 2：なし" },
+        { "name": "P35_013", "label": "レストランの有無", "role": "other", "valueType": "other", "meaning": "1：あり 2：なし" },
+        { "name": "P35_014", "label": "軽食・喫茶の有無", "role": "other", "valueType": "other", "meaning": "1：あり 2：なし" },
+        { "name": "P35_015", "label": "宿泊施設の有無", "role": "other", "valueType": "other", "meaning": "1：あり 2：なし" },
+        { "name": "P35_016", "label": "温泉施設の有無", "role": "other", "valueType": "other", "meaning": "1：あり 2：なし" },
+        { "name": "P35_017", "label": "キャンプ場等の有無", "role": "other", "valueType": "other", "meaning": "1：あり 2：なし" },
+        { "name": "P35_018", "label": "公園の有無", "role": "other", "valueType": "other", "meaning": "1：あり 2：なし" },
+        { "name": "P35_019", "label": "展望台の有無", "role": "other", "valueType": "other", "meaning": "1：あり 2：なし" },
+        { "name": "P35_020", "label": "美術館・博物館の有無", "role": "other", "valueType": "other", "meaning": "1：あり 2：なし" },
+        { "name": "P35_021", "label": "ガソリンスタンドの有無", "role": "other", "valueType": "other", "meaning": "1：あり 2：なし" },
+        { "name": "P35_022", "label": "EV充電施設の有無", "role": "other", "valueType": "other", "meaning": "1：あり 2：なし" },
+        { "name": "P35_023", "label": "無線LANの有無", "role": "other", "valueType": "other", "meaning": "1：あり 2：なし" },
+        { "name": "P35_024", "label": "シャワーの有無", "role": "other", "valueType": "other", "meaning": "1：あり 2：なし" },
+        { "name": "P35_025", "label": "体験施設の有無", "role": "other", "valueType": "other", "meaning": "1：あり 2：なし" },
+        { "name": "P35_026", "label": "観光案内の有無", "role": "other", "valueType": "other", "meaning": "1：あり 2：なし" },
+        { "name": "P35_027", "label": "身障者トイレの有無", "role": "other", "valueType": "other", "meaning": "1：あり 2：なし" },
+        { "name": "P35_028", "label": "ショップの有無", "role": "other", "valueType": "other", "meaning": "1：あり 2：なし" }
+      ]
+    }
+  ]
+}

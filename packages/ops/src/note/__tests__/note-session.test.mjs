@@ -135,7 +135,7 @@ test('a logged-out profile stops with the refresh command and no password entry'
   await assert.rejects(assertAccount(loggedOut), (error) => {
     assert.match(error.message, /未ログイン/);
     assert.ok(error.message.includes(REFRESH_COMMAND));
-    assert.match(error.message, /--wait-human/);
+    assert.match(error.message, /npm run auth:recover -- note/);
     return true;
   });
   assert.equal(REFRESH_COMMAND, 'node packages/ops/src/measurement/refresh-session.mjs note');

@@ -1,7 +1,6 @@
 {
   "version": 1,
   "findings": {
-    "bare-tolocalestring:apps/web/src/components/stat-charts/components/cards/KpiCard/KpiCardClient.tsx:? typeof value === \"number\" ? value.toLocaleString() : value": 1,
     "bare-tolocalestring:apps/web/src/components/stat-charts/components/cards/MultiStatCard/MultiStatCardClient.tsx:{r.value !== null ? r.value.toLocaleString() : \"---\"}": 1,
     "bare-tolocalestring:apps/web/src/components/stat-charts/components/cards/MultiStatCard/MultiStatCardClient.tsx:{totalValue.toLocaleString()}": 1,
     "bare-tolocalestring:apps/web/src/components/stat-charts/components/cards/StatsTable/StatsTableClient.tsx:{row.value !== null ? row.value.toLocaleString() : \"---\"}": 1,

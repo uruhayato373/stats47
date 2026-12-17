@@ -2,6 +2,259 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "physical-disability-rehabilitation-center-cases",
+      "pageId": "ranking:physical-disability-rehabilitation-center-cases",
+      "title": "身体障害者更生相談所取扱実人員",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J3205"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J3205"
+        },
+        "derived": false,
+        "configHash": "8629c3b69ff402f5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:physical-disability-rehabilitation-center-cases",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "physical-disability-rehabilitation-center-cases-per-1000",
+      "pageId": null,
+      "title": "身体障害者更生相談所取扱実人員",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J05206"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J05206"
+        },
+        "derived": false,
+        "configHash": "b017b7398060002e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:physical-disability-rehabilitation-center-cases-per-1000",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "physical-disability-rehabilitation-facility-capacity",
+      "pageId": "ranking:physical-disability-rehabilitation-facility-capacity",
+      "title": "身体障害者更生援護施設定員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2402"
+        },
+        "derived": false,
+        "configHash": "29887390ee3b0f03"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:physical-disability-rehabilitation-facility-capacity",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:disability-support",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:physical-disability-rehabilitation-facility-capacity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "physical-disability-rehabilitation-facility-capacity-per-100k",
+      "pageId": null,
+      "title": "身体障害者更生援護施設定員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J04301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J04301"
+        },
+        "derived": false,
+        "configHash": "75952984045b7827"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:physical-disability-rehabilitation-facility-capacity-per-100k",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "physical-disability-rehabilitation-facility-count-per-1m",
+      "pageId": "ranking:physical-disability-rehabilitation-facility-count-per-1m",
+      "title": "身体障害者更生援護施設数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J02301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J02301"
+        },
+        "derived": false,
+        "configHash": "ae76cb5a76ccfa41"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:physical-disability-rehabilitation-facility-count-per-1m",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "physical-disability-rehabilitation-facility-residents",
+      "pageId": "ranking:physical-disability-rehabilitation-facility-residents",
+      "title": "身体障害者更生援護施設在所者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2403"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2403"
+        },
+        "derived": false,
+        "configHash": "36d91c2d8c02d25e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "blog:airport-count-vs-physical-disability-rehabilitation",
+          "kind": "blog"
+        },
+        {
+          "pageId": "municipality-ranking:physical-disability-rehabilitation-facility-residents",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:disability-support",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:physical-disability-rehabilitation-facility-residents",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "physical-disability-rehabilitation-facility-residents-per-100k",
+      "pageId": null,
+      "title": "身体障害者更生援護施設在所者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J04302"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J04302"
+        },
+        "derived": false,
+        "configHash": "97e85d9b80937268"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:physical-disability-rehabilitation-facility-residents-per-100k",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "physical-disability-rehabilitation-facility-staff-per-100k",
       "pageId": "ranking:physical-disability-rehabilitation-facility-staff-per-100k",
       "title": "身体障害者更生援護施設従事者数",
@@ -737,6 +990,10 @@
         },
         {
           "pageId": "blog:childcare-friendly-prefecture-ranking",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fewest-hospitals-prefecture",
           "kind": "blog"
         },
         {
@@ -3918,6 +4175,18 @@
           "filters": {
             "cdCat01": "A1406"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -3926,8 +4195,44 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1406"
         },
-        "derived": false,
-        "configHash": "ded1ed50a93645bb"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "001",
+                  "002",
+                  "003",
+                  "004",
+                  "005",
+                  "006",
+                  "007",
+                  "008",
+                  "009",
+                  "010",
+                  "011",
+                  "012",
+                  "013",
+                  "014",
+                  "015",
+                  "016"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d0f6b32bc1eaf750"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3958,6 +4263,18 @@
           "filters": {
             "cdCat01": "A140602"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -3966,8 +4283,44 @@
           "statsDataId": "0000020201",
           "cdCat01": "A140602"
         },
-        "derived": false,
-        "configHash": "7da309ca9aa20225"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "001",
+                  "002",
+                  "003",
+                  "004",
+                  "005",
+                  "006",
+                  "007",
+                  "008",
+                  "009",
+                  "010",
+                  "011",
+                  "012",
+                  "013",
+                  "014",
+                  "015",
+                  "016"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "4feeefe7fc0afd6c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3998,6 +4351,18 @@
           "filters": {
             "cdCat01": "A140601"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4006,8 +4371,44 @@
           "statsDataId": "0000020201",
           "cdCat01": "A140601"
         },
-        "derived": false,
-        "configHash": "ee5fccf9bbe01126"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "001",
+                  "002",
+                  "003",
+                  "004",
+                  "005",
+                  "006",
+                  "007",
+                  "008",
+                  "009",
+                  "010",
+                  "011",
+                  "012",
+                  "013",
+                  "014",
+                  "015",
+                  "016"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "0f458653d63d8830"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4038,6 +4439,18 @@
           "filters": {
             "cdCat01": "A1407"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4046,8 +4459,46 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1407"
         },
-        "derived": false,
-        "configHash": "d8ed5c192b53172e"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "001",
+                  "002",
+                  "003",
+                  "004",
+                  "005",
+                  "006",
+                  "007",
+                  "008",
+                  "009",
+                  "010",
+                  "011",
+                  "012",
+                  "013",
+                  "014",
+                  "015",
+                  "016",
+                  "017",
+                  "018"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "1824f07f805b33cc"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4078,6 +4529,18 @@
           "filters": {
             "cdCat01": "A140702"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4086,8 +4549,46 @@
           "statsDataId": "0000020201",
           "cdCat01": "A140702"
         },
-        "derived": false,
-        "configHash": "2cc5bbcb756794a8"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "001",
+                  "002",
+                  "003",
+                  "004",
+                  "005",
+                  "006",
+                  "007",
+                  "008",
+                  "009",
+                  "010",
+                  "011",
+                  "012",
+                  "013",
+                  "014",
+                  "015",
+                  "016",
+                  "017",
+                  "018"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "35c6300fcc550cf4"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4118,6 +4619,18 @@
           "filters": {
             "cdCat01": "A140701"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4126,8 +4639,46 @@
           "statsDataId": "0000020201",
           "cdCat01": "A140701"
         },
-        "derived": false,
-        "configHash": "b9432b9852d43793"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "001",
+                  "002",
+                  "003",
+                  "004",
+                  "005",
+                  "006",
+                  "007",
+                  "008",
+                  "009",
+                  "010",
+                  "011",
+                  "012",
+                  "013",
+                  "014",
+                  "015",
+                  "016",
+                  "017",
+                  "018"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f9a59bff1b8aa194"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4158,6 +4709,18 @@
           "filters": {
             "cdCat01": "A1404"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4166,8 +4729,32 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1404"
         },
-        "derived": false,
-        "configHash": "3d7c9e6a38068e55"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "001",
+                  "002",
+                  "003",
+                  "004"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5ed5f13cf2c1d037"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4198,6 +4785,18 @@
           "filters": {
             "cdCat01": "A140402"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4206,8 +4805,32 @@
           "statsDataId": "0000020201",
           "cdCat01": "A140402"
         },
-        "derived": false,
-        "configHash": "24ad93e03c3e200b"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "001",
+                  "002",
+                  "003",
+                  "004"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "c33aa78050f172c3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4238,6 +4861,18 @@
           "filters": {
             "cdCat01": "A140401"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4246,8 +4881,32 @@
           "statsDataId": "0000020201",
           "cdCat01": "A140401"
         },
-        "derived": false,
-        "configHash": "24866d33ea8c46f0"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "001",
+                  "002",
+                  "003",
+                  "004"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "df0ed140a307e733"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4278,6 +4937,18 @@
           "filters": {
             "cdCat01": "A1405"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4286,8 +4957,34 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1405"
         },
-        "derived": false,
-        "configHash": "d0d1ed6332e518d8"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "001",
+                  "002",
+                  "003",
+                  "004",
+                  "005",
+                  "006"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a1b176d83df37fc3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4318,6 +5015,18 @@
           "filters": {
             "cdCat01": "A140502"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4326,8 +5035,34 @@
           "statsDataId": "0000020201",
           "cdCat01": "A140502"
         },
-        "derived": false,
-        "configHash": "cecaea316a44443e"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "001",
+                  "002",
+                  "003",
+                  "004",
+                  "005",
+                  "006"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "c9feafa81bd65253"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4358,6 +5093,18 @@
           "filters": {
             "cdCat01": "A140501"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4366,8 +5113,34 @@
           "statsDataId": "0000020201",
           "cdCat01": "A140501"
         },
-        "derived": false,
-        "configHash": "f1be4ec255cf610d"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "001",
+                  "002",
+                  "003",
+                  "004",
+                  "005",
+                  "006"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "e84401cc5f1e8b5f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4398,6 +5171,18 @@
           "filters": {
             "cdCat01": "A1410"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4406,8 +5191,32 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1410"
         },
-        "derived": false,
-        "configHash": "f331efd1e5bbbb4a"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "011",
+                  "012",
+                  "013",
+                  "014"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ac5239393a9a1922"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4438,6 +5247,18 @@
           "filters": {
             "cdCat01": "A141002"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4446,8 +5267,32 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141002"
         },
-        "derived": false,
-        "configHash": "3ff96843c5ece5c8"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "011",
+                  "012",
+                  "013",
+                  "014"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "48ca6dbda5aae58e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4478,6 +5323,18 @@
           "filters": {
             "cdCat01": "A141001"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4486,8 +5343,32 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141001"
         },
-        "derived": false,
-        "configHash": "e60538b00759b6ab"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "011",
+                  "012",
+                  "013",
+                  "014"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f31d5f8d31a11fee"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4518,6 +5399,18 @@
           "filters": {
             "cdCat01": "A1411"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4526,8 +5419,31 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1411"
         },
-        "derived": false,
-        "configHash": "b32dbfe8ba619a73"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "013",
+                  "014",
+                  "015"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "22b5e8af0f74a5f8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4558,6 +5474,18 @@
           "filters": {
             "cdCat01": "A141102"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4566,8 +5494,31 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141102"
         },
-        "derived": false,
-        "configHash": "e988ad2233992e21"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "013",
+                  "014",
+                  "015"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "38367e0bc7aad46c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4598,6 +5549,18 @@
           "filters": {
             "cdCat01": "A141101"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4606,8 +5569,31 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141101"
         },
-        "derived": false,
-        "configHash": "31663b915424f2c2"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "013",
+                  "014",
+                  "015"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "7f6d4f8f62e9c290"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4638,6 +5624,18 @@
           "filters": {
             "cdCat01": "A1412"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4646,8 +5644,34 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1412"
         },
-        "derived": false,
-        "configHash": "78196a1beb1a7c78"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "015",
+                  "016",
+                  "017",
+                  "018",
+                  "019",
+                  "020"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5944866f48653690"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4678,6 +5702,18 @@
           "filters": {
             "cdCat01": "A141202"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4686,8 +5722,34 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141202"
         },
-        "derived": false,
-        "configHash": "667bdbc99b017d9a"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "015",
+                  "016",
+                  "017",
+                  "018",
+                  "019",
+                  "020"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "423b73bfa13ee550"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4718,6 +5780,18 @@
           "filters": {
             "cdCat01": "A141201"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4726,8 +5800,34 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141201"
         },
-        "derived": false,
-        "configHash": "178e9eda67698f09"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "015",
+                  "016",
+                  "017",
+                  "018",
+                  "019",
+                  "020"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "1a5743873122db00"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4758,6 +5858,18 @@
           "filters": {
             "cdCat01": "A1413"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4766,8 +5878,31 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1413"
         },
-        "derived": false,
-        "configHash": "591c8662dddeccd1"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "016",
+                  "017",
+                  "018"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "b2a03572a7277f45"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4798,6 +5933,18 @@
           "filters": {
             "cdCat01": "A141302"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4806,8 +5953,31 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141302"
         },
-        "derived": false,
-        "configHash": "794dab18cceb0f83"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "016",
+                  "017",
+                  "018"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "aef57a224931b525"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4838,6 +6008,18 @@
           "filters": {
             "cdCat01": "A141301"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4846,8 +6028,31 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141301"
         },
-        "derived": false,
-        "configHash": "ecd03b4b51e8a510"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "016",
+                  "017",
+                  "018"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "fb4e864a747f5735"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4878,6 +6083,19 @@
           "filters": {
             "cdCat01": "A1302"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "R2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4886,8 +6104,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1302"
         },
-        "derived": false,
-        "configHash": "b4ebe13b556a1410"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdCat03": "R2",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "1c761fc413466bc7"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4918,6 +6152,19 @@
           "filters": {
             "cdCat01": "A130202"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2",
+            "cdCat03": "R2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4926,8 +6173,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A130202"
         },
-        "derived": false,
-        "configHash": "bcc6f1e94b8ae676"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdCat03": "R2",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "adfe635cd9538f3f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4958,6 +6221,19 @@
           "filters": {
             "cdCat01": "A130201"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1",
+            "cdCat03": "R2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4966,8 +6242,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A130201"
         },
-        "derived": false,
-        "configHash": "042274faab50f095"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdCat03": "R2",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ecd773caa53ff38d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4998,6 +6290,18 @@
           "filters": {
             "cdCat01": "A1414"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5006,8 +6310,30 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1414"
         },
-        "derived": false,
-        "configHash": "a6e6a645315226b6"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "R2",
+                  "R3"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ddcbfc0d83f3868a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5038,6 +6364,18 @@
           "filters": {
             "cdCat01": "A141402"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5046,8 +6384,30 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141402"
         },
-        "derived": false,
-        "configHash": "5b613e0775cecfb4"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "R2",
+                  "R3"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "e518bf855cda9f32"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5078,6 +6438,18 @@
           "filters": {
             "cdCat01": "A141401"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5086,8 +6458,30 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141401"
         },
-        "derived": false,
-        "configHash": "8ff6c074fb5191e7"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "R2",
+                  "R3"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d49f9965e1ec8e02"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5118,6 +6512,19 @@
           "filters": {
             "cdCat01": "A1401"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "004"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5126,8 +6533,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1401"
         },
-        "derived": false,
-        "configHash": "6974a467205e0c5c"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdCat03": "004",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "19ef1fafe0555146"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5158,6 +6581,18 @@
           "filters": {
             "cdCat01": "A1408"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5166,8 +6601,31 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1408"
         },
-        "derived": false,
-        "configHash": "6a24aa16969b1071"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "004",
+                  "005",
+                  "006"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "aba16a9315d3393c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5198,6 +6656,18 @@
           "filters": {
             "cdCat01": "A140802"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5206,8 +6676,31 @@
           "statsDataId": "0000020201",
           "cdCat01": "A140802"
         },
-        "derived": false,
-        "configHash": "16c4af2cd7fc3057"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "004",
+                  "005",
+                  "006"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "43167f0b613b7644"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5238,6 +6731,18 @@
           "filters": {
             "cdCat01": "A140801"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5246,8 +6751,31 @@
           "statsDataId": "0000020201",
           "cdCat01": "A140801"
         },
-        "derived": false,
-        "configHash": "3987e0dfc800115c"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "004",
+                  "005",
+                  "006"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "dbcb5b8f83c43cd0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5278,6 +6806,19 @@
           "filters": {
             "cdCat01": "A140102"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2",
+            "cdCat03": "004"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5286,8 +6827,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A140102"
         },
-        "derived": false,
-        "configHash": "16213d65976c0272"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdCat03": "004",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d303ee67da290c0a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5318,6 +6875,19 @@
           "filters": {
             "cdCat01": "A140101"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1",
+            "cdCat03": "004"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5326,8 +6896,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A140101"
         },
-        "derived": false,
-        "configHash": "68003e263e3d1571"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdCat03": "004",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "864095015c524438"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5358,6 +6944,19 @@
           "filters": {
             "cdCat01": "A1402"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "005"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5366,8 +6965,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1402"
         },
-        "derived": false,
-        "configHash": "fd2d4d54b26cf60f"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdCat03": "005",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "22e0b89b1c0299da"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5398,6 +7013,19 @@
           "filters": {
             "cdCat01": "A140202"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2",
+            "cdCat03": "005"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5406,8 +7034,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A140202"
         },
-        "derived": false,
-        "configHash": "1280904eb0691de9"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdCat03": "005",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "651e62270424ebf2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5438,6 +7082,19 @@
           "filters": {
             "cdCat01": "A140201"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1",
+            "cdCat03": "005"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5446,8 +7103,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A140201"
         },
-        "derived": false,
-        "configHash": "8a516e4d5fc82eba"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdCat03": "005",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "da5a4041ef25ca74"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5478,6 +7151,18 @@
           "filters": {
             "cdCat01": "A1415"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5486,8 +7171,41 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1415"
         },
-        "derived": false,
-        "configHash": "5c38edac3ccff16f"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "09",
+                  "10",
+                  "11",
+                  "12",
+                  "13",
+                  "14",
+                  "15",
+                  "16",
+                  "17",
+                  "18",
+                  "19",
+                  "20",
+                  "21"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "010e2602d57874fd"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5518,6 +7236,18 @@
           "filters": {
             "cdCat01": "A141502"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5526,8 +7256,41 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141502"
         },
-        "derived": false,
-        "configHash": "a04b5d06825880fd"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "09",
+                  "10",
+                  "11",
+                  "12",
+                  "13",
+                  "14",
+                  "15",
+                  "16",
+                  "17",
+                  "18",
+                  "19",
+                  "20",
+                  "21"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "4a32222e3bf3a109"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5558,6 +7321,18 @@
           "filters": {
             "cdCat01": "A141501"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5566,8 +7341,41 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141501"
         },
-        "derived": false,
-        "configHash": "5251bb45cd5803ce"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "09",
+                  "10",
+                  "11",
+                  "12",
+                  "13",
+                  "14",
+                  "15",
+                  "16",
+                  "17",
+                  "18",
+                  "19",
+                  "20",
+                  "21"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "4f551db4efaff6cf"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5598,6 +7406,19 @@
           "filters": {
             "cdCat01": "A1403"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "006"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5606,8 +7427,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1403"
         },
-        "derived": false,
-        "configHash": "d6774f4d88bef6a2"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdCat03": "006",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5078175b4fd6aa76"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5638,6 +7475,19 @@
           "filters": {
             "cdCat01": "A140302"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2",
+            "cdCat03": "006"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5646,8 +7496,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A140302"
         },
-        "derived": false,
-        "configHash": "ceaf5eafdf7d056c"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdCat03": "006",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "784977535819e622"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5678,6 +7544,19 @@
           "filters": {
             "cdCat01": "A140301"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1",
+            "cdCat03": "006"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5686,8 +7565,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A140301"
         },
-        "derived": false,
-        "configHash": "6ee7e6bcb8142f87"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdCat03": "006",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "7c7c355974f6c474"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5718,6 +7613,18 @@
           "filters": {
             "cdCat01": "A1409"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5726,8 +7633,34 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1409"
         },
-        "derived": false,
-        "configHash": "ed0837af9f61c654"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "007",
+                  "008",
+                  "009",
+                  "010",
+                  "011",
+                  "012"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "b3613c35c12e9656"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5758,6 +7691,18 @@
           "filters": {
             "cdCat01": "A140902"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5766,8 +7711,34 @@
           "statsDataId": "0000020201",
           "cdCat01": "A140902"
         },
-        "derived": false,
-        "configHash": "80be59ed04bcef0a"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "007",
+                  "008",
+                  "009",
+                  "010",
+                  "011",
+                  "012"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "35e91cad8e658b8e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5798,6 +7769,18 @@
           "filters": {
             "cdCat01": "A140901"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065943",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5806,8 +7789,34 @@
           "statsDataId": "0000020201",
           "cdCat01": "A140901"
         },
-        "derived": false,
-        "configHash": "fc2f476ead44bed9"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065943",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "007",
+                  "008",
+                  "009",
+                  "010",
+                  "011",
+                  "012"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "87bfc3851ee01ad6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5838,6 +7847,18 @@
           "filters": {
             "cdCat01": "A1416"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5846,8 +7867,37 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1416"
         },
-        "derived": false,
-        "configHash": "7efc1f5f40f7f8a4"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "13",
+                  "14",
+                  "15",
+                  "16",
+                  "17",
+                  "18",
+                  "19",
+                  "20",
+                  "21"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6d018c9422779bdf"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5878,6 +7928,18 @@
           "filters": {
             "cdCat01": "A141602"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5886,8 +7948,37 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141602"
         },
-        "derived": false,
-        "configHash": "fb9382dd1ca76586"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "13",
+                  "14",
+                  "15",
+                  "16",
+                  "17",
+                  "18",
+                  "19",
+                  "20",
+                  "21"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "32ed2f5c2f978c47"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5918,6 +8009,18 @@
           "filters": {
             "cdCat01": "A141601"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5926,8 +8029,37 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141601"
         },
-        "derived": false,
-        "configHash": "3d23a49e2b490945"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "13",
+                  "14",
+                  "15",
+                  "16",
+                  "17",
+                  "18",
+                  "19",
+                  "20",
+                  "21"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "e6440616bc63bb99"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5958,6 +8090,19 @@
           "filters": {
             "cdCat01": "A1303"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "R3"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5966,8 +8111,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1303"
         },
-        "derived": false,
-        "configHash": "6bcdad820be96d5d"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdCat03": "R3",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f0f3fc44cbada827"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6002,6 +8163,19 @@
           "filters": {
             "cdCat01": "A130302"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2",
+            "cdCat03": "R3"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -6010,8 +8184,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A130302"
         },
-        "derived": false,
-        "configHash": "631d873899770f33"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdCat03": "R3",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "2cd254502a3b206b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6042,6 +8232,19 @@
           "filters": {
             "cdCat01": "A130301"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1",
+            "cdCat03": "R3"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -6050,8 +8253,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A130301"
         },
-        "derived": false,
-        "configHash": "e81889eb6653b1a8"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdCat03": "R3",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "54f47eee355b1809"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6082,6 +8301,18 @@
           "filters": {
             "cdCat01": "A1417"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -6090,8 +8321,35 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1417"
         },
-        "derived": false,
-        "configHash": "f4e04806904d77ed"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "15",
+                  "16",
+                  "17",
+                  "18",
+                  "19",
+                  "20",
+                  "21"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "45441d14df97fe47"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6122,6 +8380,18 @@
           "filters": {
             "cdCat01": "A141702"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -6130,8 +8400,35 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141702"
         },
-        "derived": false,
-        "configHash": "84f7265cc95be13f"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "15",
+                  "16",
+                  "17",
+                  "18",
+                  "19",
+                  "20",
+                  "21"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "eb15a9805d037d23"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6162,6 +8459,18 @@
           "filters": {
             "cdCat01": "A141701"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -6170,8 +8479,35 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141701"
         },
-        "derived": false,
-        "configHash": "fa98e2cfe5c57cfc"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "15",
+                  "16",
+                  "17",
+                  "18",
+                  "19",
+                  "20",
+                  "21"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "248e93e23b63b219"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6202,6 +8538,19 @@
           "filters": {
             "cdCat01": "A1419"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "R4"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -6210,8 +8559,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1419"
         },
-        "derived": false,
-        "configHash": "882768805fb7b1ab"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdCat03": "R4",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "140640932f6e70cc"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6242,6 +8607,19 @@
           "filters": {
             "cdCat01": "A141902"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2",
+            "cdCat03": "R4"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -6250,8 +8628,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141902"
         },
-        "derived": false,
-        "configHash": "f6c46abab60c4599"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdCat03": "R4",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6220a9efc130c9d4"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6282,6 +8676,19 @@
           "filters": {
             "cdCat01": "A141901"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1",
+            "cdCat03": "R4"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -6290,8 +8697,24 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141901"
         },
-        "derived": false,
-        "configHash": "017d9ba98d5dc04a"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdCat03": "R4",
+                "cdTab": "2025_01"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "e86bbdc1de3415ea"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6322,6 +8745,18 @@
           "filters": {
             "cdCat01": "A1418"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -6330,8 +8765,33 @@
           "statsDataId": "0000020201",
           "cdCat01": "A1418"
         },
-        "derived": false,
-        "configHash": "e8ddcec9ac82edc2"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "17",
+                  "18",
+                  "19",
+                  "20",
+                  "21"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "edd3468288e0a629"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6362,6 +8822,18 @@
           "filters": {
             "cdCat01": "A141802"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "2"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -6370,8 +8842,33 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141802"
         },
-        "derived": false,
-        "configHash": "bf8e157bbd0844e0"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "2",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "17",
+                  "18",
+                  "19",
+                  "20",
+                  "21"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "66e837f2013e9ef9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6402,6 +8899,18 @@
           "filters": {
             "cdCat01": "A141801"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065920",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0",
+            "cdCat02": "1"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -6410,8 +8919,33 @@
           "statsDataId": "0000020201",
           "cdCat01": "A141801"
         },
-        "derived": false,
-        "configHash": "b2866ec862039f73"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065920",
+                "cdCat01": "0",
+                "cdCat02": "1",
+                "cdTab": "2025_01"
+              },
+              "axisSum": {
+                "axis": "cat03",
+                "codes": [
+                  "17",
+                  "18",
+                  "19",
+                  "20",
+                  "21"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "0fbed940b65a202b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6426,282 +8960,6 @@
         },
         {
           "pageId": "ranking:population-aged-80-plus-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-85-plus",
-      "pageId": null,
-      "title": "85歳以上人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A1420"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020201",
-          "cdCat01": "A1420"
-        },
-        "derived": false,
-        "configHash": "0b23ca3064f5c283"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-85-plus",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-85-plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-85-plus-female",
-      "pageId": null,
-      "title": "85歳以上人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A142002"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020201",
-          "cdCat01": "A142002"
-        },
-        "derived": false,
-        "configHash": "88a9822a5eef48f5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-85-plus-female",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-85-plus-female",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-85-plus-male",
-      "pageId": null,
-      "title": "85歳以上人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A142001"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020201",
-          "cdCat01": "A142001"
-        },
-        "derived": false,
-        "configHash": "62e032d952302372"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-85-plus-male",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-85-plus-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-under-15",
-      "pageId": null,
-      "title": "15歳未満人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A1301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020201",
-          "cdCat01": "A1301"
-        },
-        "derived": false,
-        "configHash": "d25c5e88e93d5123"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-under-15",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-under-15",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-under-15-female",
-      "pageId": null,
-      "title": "15歳未満人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A130102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020201",
-          "cdCat01": "A130102"
-        },
-        "derived": false,
-        "configHash": "227ba1c283dcfe6d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-under-15-female",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-under-15-female",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-aged-under-15-male",
-      "pageId": null,
-      "title": "15歳未満人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020201",
-          "filters": {
-            "cdCat01": "A130101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020201",
-          "cdCat01": "A130101"
-        },
-        "derived": false,
-        "configHash": "ff883d311f84e2de"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-aged-under-15-male",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:population-aged-under-15-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-density-habitable",
-      "pageId": null,
-      "title": "人口密度（可住地面積1km²当たり）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020301",
-          "filters": {
-            "cdCat01": "#A01202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020301",
-          "cdCat01": "#A01202"
-        },
-        "derived": false,
-        "configHash": "254fd39c955e4867"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:population-density-habitable",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:population-density-habitable",
           "kind": "ranking"
         }
       ],

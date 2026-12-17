@@ -1,0 +1,98 @@
+{
+  "title": "静岡県の都道府県間の転入・転出の推移",
+  "unit": "人",
+  "label": "静岡県の転入・転出",
+  "year": "2025",
+  "rankingKey": "population-migration-inter-prefecture",
+  "source": "住民基本台帳人口移動報告",
+  "generatedBy": "fetch-migration-flow.mjs",
+  "series": [
+    {
+      "label": "他県からの転入",
+      "data": [
+        {
+          "year": "2020",
+          "value": 56313
+        },
+        {
+          "year": "2021",
+          "value": 56529
+        },
+        {
+          "year": "2022",
+          "value": 59075
+        },
+        {
+          "year": "2023",
+          "value": 58742
+        },
+        {
+          "year": "2024",
+          "value": 56379
+        },
+        {
+          "year": "2025",
+          "value": 55876
+        }
+      ]
+    },
+    {
+      "label": "他県への転出",
+      "data": [
+        {
+          "year": "2020",
+          "value": 60708
+        },
+        {
+          "year": "2021",
+          "value": 60507
+        },
+        {
+          "year": "2022",
+          "value": 63733
+        },
+        {
+          "year": "2023",
+          "value": 64896
+        },
+        {
+          "year": "2024",
+          "value": 63650
+        },
+        {
+          "year": "2025",
+          "value": 62587
+        }
+      ]
+    },
+    {
+      "label": "純移動",
+      "data": [
+        {
+          "year": "2020",
+          "value": -4395
+        },
+        {
+          "year": "2021",
+          "value": -3978
+        },
+        {
+          "year": "2022",
+          "value": -4658
+        },
+        {
+          "year": "2023",
+          "value": -6154
+        },
+        {
+          "year": "2024",
+          "value": -7271
+        },
+        {
+          "year": "2025",
+          "value": -6711
+        }
+      ]
+    }
+  ]
+}

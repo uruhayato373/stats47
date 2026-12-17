@@ -99,7 +99,7 @@ interface RankingItemPayload {
   item?: {
     title?: string;
     subtitle?: string;
-    rankingName?: string;
+    rankingName?: string; annotation?: string | null;
     /** 読者向けの平易な呼び方 (builder が導出規則から焼き込む) */
     readerLabel?: string;
     /** 問いかけコピー。同上 */
@@ -189,8 +189,9 @@ async function main() {
   const top = sorted.slice(0, N);
   const bottom = sorted.slice(-N);
 
-  // 家計調査の品目は調査方法を note へ移したので、subtitle ではなく取得レシピの出典で県庁所在市の値と判定する
-  const capitalCities = item?.sourceConfig?.recipe?.kind === "kakei-chousa" || /県庁所在市/.test(item?.subtitle || "");
+  // 家計調査の品目は調査方法を note へ移したので、subtitle ではなく取得レシピの出典で県庁所在市の値と判定する。
+  // 家計調査から計算する指標 (エンゲル係数) は出典の種類が違うので、note (配信データでは annotation) の断り書きで判定する
+  const capitalCities = item?.sourceConfig?.recipe?.kind === "kakei-chousa" || /県庁所在市/.test(item?.subtitle || "") || /値は都道府県庁所在市/.test(item?.annotation || "");
   const tileRows = capitalCities ? sorted.map(r => ({ ...r, areaName: r.areaCode === "13000" ? "東京区部" : PREF_CAPITAL_COORDS[r.areaCode.slice(0, 2)].name })) : sorted;
   // Same colours as the ranking page; without an authored encoding the renderer falls back to brand blue.
   const scale = item?.visualization ? resolveTileScale(item.visualization, sorted.map((r) => r.value), item.valueDisplay) : undefined;

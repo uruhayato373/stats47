@@ -20,8 +20,24 @@ export const divorces: MetricConfig = {
   ],
   "years": {
     "from": 1975,
-    "to": 2023,
+    "to": 2024,
   },
+  "supplementalSources": [
+    {
+      "years": [2024],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003411562",
+        "cdCat01": "00280",
+        "displayName": "人口動態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003411562",
+      },
+      "entities": [
+        "prefecture",
+      ],
+      "reason": "社会・人口統計体系に2024年の値が未反映のため、人口動態調査 確定数 (0003411562・都道府県別にみた人口動態総覧) の「離婚件数」から直接取る。2014〜2023年は47都道府県の全セルが社会・人口統計体系の値と一致することを確認済み (2026-12-17)。市区町村の表は都道府県の値だけの補完なので市区町村の2024年は補わない。",
+    },
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

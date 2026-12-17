@@ -14,7 +14,7 @@ import { applySampleCounts, sampleCountKey } from "../sample-count";
 import type { MetricConfig, SampleCountSpec, SourceConfig } from "../types.js";
 import { REPO_ROOT } from "./batch-context.js";
 import { fetchEstatData, parseEstatValue, type EstatFetchResult, type EstatValue } from "./estat-fetch.js";
-import { isIngestableCityCode } from "./city-source.js";
+import { isIngestableCityCode, remapCapitalCityCodes, remapKakeiAreas } from "./city-source.js";
 
 // ---- area マスタ (areaName 付与用) -------------------------------------
 interface AreaMasters {
@@ -234,6 +234,36 @@ export function shapeForCity(config: MetricConfig, values: EstatValue[], actualS
   return { metricKey: config.key, entityKind: "city" as const, rows, meta: buildMeta(config, rows, actualSource) };
 }
 
+/** 補完の表が県庁所在市単位のとき、都道府県コードへ写す (`SupplementalSource.areaRemap`) */
+export function remapSupplementAreas(values: EstatValue[], remap: "kakei-capital-city" | "capital-city-code" | undefined): EstatValue[] {
+  if (remap === "kakei-capital-city") return remapKakeiAreas(values);
+  if (remap === "capital-city-code") return remapCapitalCityCodes(values);
+  return values;
+}
+
+/**
+ * 補完の表だけ原単位が違うとき、値を主出典の倍率の下で `config.unit` になる値へ直す。
+ * shapeFor* は全ての行へ主出典の `valueScale` を掛けるので、補完側は `補完の倍率 / 主の倍率` を先に掛ける。
+ * 未宣言 (undefined) なら何もしない = 主出典と同じ原単位として扱う。非数 (秘匿など) はそのまま。
+ */
+export function rescaleSupplementValues(
+  values: readonly EstatValue[],
+  supplementScale: number | undefined,
+  primaryScale: number | undefined,
+): EstatValue[] {
+  if (typeof supplementScale !== "number" || !Number.isFinite(supplementScale) || supplementScale <= 0) return [...values];
+  const primary = typeof primaryScale === "number" && Number.isFinite(primaryScale) && primaryScale > 0 ? primaryScale : 1;
+  // 倍率は 10^k なので指数の差で相対倍率を作り、2 進の誤差を持ち込まない
+  const exponent = Math.round(Math.log10(supplementScale)) - Math.round(Math.log10(primary));
+  if (exponent === 0) return [...values];
+  const relative = Math.pow(10, exponent);
+  return values.map((v) => {
+    const n = parseEstatValue(v.$);
+    const scaled = applyValueScale(n, relative);
+    return scaled === null ? v : { ...v, $: String(scaled) };
+  });
+}
+
 /**
  * `supplementalSources` の年を別表から取り、主出典の取得結果へ合流させる。
  * 県と市で同じ補完表を使うので、1 回の processOne の中では取得を共有する。
@@ -246,8 +276,11 @@ export async function applySupplements(
   notes: string[],
   entity: "prefecture" | "city",
 ): Promise<EstatFetchResult> {
-  const supplements = config.supplementalSources ?? [];
+  const supplements = (config.supplementalSources ?? []).filter(
+    (s) => !s.entities || s.entities.includes(entity),
+  );
   if (supplements.length === 0) return fetched;
+  const primaryScale = valueScaleOf(config);
 
   const batches = await Promise.all(
     supplements.map(async (s) => {
@@ -260,7 +293,12 @@ export async function applySupplements(
       const cacheKey = JSON.stringify(s.source);
       if (!cache.has(cacheKey)) cache.set(cacheKey, fetchEstatData(appId, { ...s.source }));
       const result = await cache.get(cacheKey)!;
-      return { years: s.years, values: result.values, raw: result.raw, sources: result.sources };
+      return {
+        years: s.years,
+        values: rescaleSupplementValues(remapSupplementAreas(result.values, s.areaRemap), s.valueScale, primaryScale),
+        raw: result.raw,
+        sources: result.sources,
+      };
     }),
   );
 

@@ -255,7 +255,7 @@ if [ -n "$STAGED_ANY" ]; then
     ERROR_COUNT=$((ERROR_COUNT + 1))
   fi
   stage "管理画面の UI 負債 (check-admin-ui-debt)"
-  if ! node "$GUARD_ROOT/.claude/scripts/admin-ui/check-admin-ui-debt.mjs"; then
+  if ! node "$GUARD_ROOT/.claude/scripts/ui/check-admin-ui-debt.mjs"; then
     echo -e "${RED}❌ 管理画面の UI 契約違反 (生のカード・<table>・style などの増加)。.claude/rules/ui-components.md を参照。${NC}"
     ERROR_COUNT=$((ERROR_COUNT + 1))
   fi
@@ -271,7 +271,7 @@ fi
 # workflow / planner / manifest / publisher の変更時だけ、CI と同じ fail-closed policy を先行実行する。
 stage "画像 pipeline: workflow policy (audit-workflow-policy)"
 STAGED_IMAGE_PIPELINE=$(printf '%s\n' "$PRECOMMIT_PATHS_0" | grep -E \
-  '^(\.github/workflows/.*\.ya?ml|\.claude/scripts/(lib/(audit-workflow-policy\.cjs|__tests__/audit-workflow-policy\.test\.cjs)|sns/prepare-buzz-map-batch\.ts)|packages/ops/src/sns/lib/buzz-map-batch-core\.mjs|apps/web/scripts/(generate-(ogp-images|blog-thumbnails(-cloud)?)\.ts|manage-blog-codex-backgrounds\.ts|data/(image-generator-registry|blog-(ogp-visual|codex-background)-catalog)\.ts|lib/(image-generation-manifest|image-generation-r2-inspector|blog-image-generation|blog-image-render|blog-ogp-visual|blog-thumbnail-render|blog-codex-background-workflow|ranking-ogp-fallback-render|satori-image-render|gemini-image-client|blog-background-status|blog-fullbleed-background)\.ts|lib/__tests__/(image-generation-manifest|image-pipeline-source-policy|blog-ogp-visual|blog-codex-background-catalog|gemini-image-client|blog-background-status|blog-fullbleed-background)\.test\.ts)|assets/(ogp/ogp-bg-brand-(dark|light)\.jpg|blog/codex-backgrounds/.*\.jpg)|packages/(r2-storage/src/(image-pipeline\.ts|scripts/(push-(generated-image-set|exact-r2-assets(-core)?)\.ts|__tests__/push-(generated-image-set|exact-r2-assets)\.test\.ts))|types/src/(image-generation-manifest\.ts|index\.ts))|package\.json)$' || true)
+  '^(\.github/workflows/.*\.ya?ml|\.claude/scripts/(lib/(audit-workflow-policy\.cjs|__tests__/audit-workflow-policy\.test\.cjs)|sns/prepare-buzz-map-batch\.ts)|packages/ops/src/sns/lib/buzz-map-batch-core\.mjs|apps/web/scripts/(generate-(ogp-images|blog-thumbnails(-cloud)?)\.ts|manage-blog-codex-backgrounds\.ts|data/(image-generator-registry|blog-(ogp-visual|codex-background)-catalog)\.ts|lib/(image-generation-manifest|image-generation-r2-inspector|blog-image-generation|blog-image-render|blog-ogp-visual|blog-thumbnail-render|blog-codex-background-workflow|ranking-ogp-fallback-render|satori-image-render|blog-background-status|blog-fullbleed-background)\.ts|lib/__tests__/(image-generation-manifest|image-pipeline-source-policy|blog-ogp-visual|blog-codex-background-catalog|blog-background-status|blog-fullbleed-background)\.test\.ts)|assets/(ogp/ogp-bg-brand-(dark|light)\.jpg|blog/codex-backgrounds/.*\.jpg)|packages/(r2-storage/src/(image-pipeline\.ts|scripts/(push-(generated-image-set|exact-r2-assets(-core)?)\.ts|__tests__/push-(generated-image-set|exact-r2-assets)\.test\.ts))|types/src/(image-generation-manifest\.ts|index\.ts))|package\.json)$' || true)
 if [ -n "$STAGED_IMAGE_PIPELINE" ]; then
   echo -e "${GREEN}🖼️  画像生成 pipeline policy チェック...${NC}"
   if ! node "$GUARD_ROOT/.claude/scripts/lib/audit-workflow-policy.cjs" --strict; then

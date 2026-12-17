@@ -1,0 +1,15 @@
+{
+  "kind": "derived",
+  "derivedFrom": [
+    {
+      "rankingKey": "avg-salary-all-prefecture"
+    }
+  ],
+  "source": "r2:app/ranking/avg-salary-all-prefecture/values.json",
+  "formula": "各年の全国値を円から万円へ換算（全国値が無い場合は有限な都道府県値の単純平均）",
+  "year": "2012-2024",
+  "chartType": "line",
+  "dataFile": "prefecture-salary-remote-gap-national-trend-timeseries.json",
+  "unit": "万円",
+  "label": "全国平均給与月額の推移"
+}

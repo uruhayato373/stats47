@@ -245,6 +245,49 @@ function buildSourceProvenance(config: MetricConfig): SourceProvenance | null {
 }
 
 /**
+ * RankingItem の各項目を、誰が書くかで分類した表。
+ * `satisfies Record<keyof RankingItem, …>` により、型に項目を足したのにここへ書き忘れる (= 誰も書かない項目が
+ * 残る) とコンパイルが落ちる。実際に builder が書く項目との一致はテストで固定する。
+ * - builder: buildRankingItemFromMetric が必ず書く
+ * - optional-builder: 条件つきで書く (定義に値があるときだけ)
+ * - other-writer: builder は書かない。別の書き手 (geo 横断分析の合成 item など) だけが書く。書き手のいない項目は型から消す
+ */
+export const RANKING_ITEM_FIELD_ORIGIN = {
+  rankingKey: "builder",
+  areaType: "builder",
+  rankingName: "builder",
+  title: "builder",
+  readerLabel: "builder",
+  subtitle: "optional-builder",
+  unit: "builder",
+  categoryKey: "builder",
+  additionalCategories: "builder",
+  groupKey: "optional-builder",
+  annotation: "optional-builder",
+  description: "optional-builder",
+  latestYear: "builder",
+  availableYears: "builder",
+  isActive: "builder",
+  valueDisplay: "builder",
+  visualization: "builder",
+  calculation: "builder",
+  surveyId: "builder",
+  surveyIds: "builder",
+  originalSurveys: "builder",
+  dataSourceId: "builder",
+  sourceConfig: "builder",
+  source: "other-writer",
+  attribution: "builder",
+  seoTitle: "builder",
+  seoDescription: "builder",
+  hook: "builder",
+  tags: "builder",
+  latestTop: "builder",
+  createdAt: "builder",
+  updatedAt: "builder",
+} as const satisfies Record<keyof RankingItem, "builder" | "optional-builder" | "other-writer">;
+
+/**
  * MetricConfig → RankingItem。areaType は常に "prefecture"。
  * 計算系・外部系 metric は values=null で latestYear/availableYears が null になる。
  */

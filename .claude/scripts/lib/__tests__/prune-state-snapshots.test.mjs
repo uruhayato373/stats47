@@ -23,31 +23,32 @@ test("辞書順で古い snapshot だけを選び、LATEST/history は触らな�
     "invalid.json",
   ];
   assert.deepEqual(
-    selectSnapshotsToPrune(files, RETENTION_POLICIES.cloudflare.pattern, 1),
+    selectSnapshotsToPrune(files, RETENTION_POLICIES["gsc-ui-audits"].pattern, 1),
     ["2026-08-01.json"],
   );
 });
 
 test("scope外の state を削除しない", () => {
   const root = mkdtempSync(join(tmpdir(), "stats47-state-retention-"));
-  const directory = join(root, RETENTION_POLICIES.gsc.directory);
+  const directory = join(root, RETENTION_POLICIES["gsc-ui-audits"].directory);
   mkdirSync(directory, { recursive: true });
-  for (let day = 1; day <= 9; day++) {
-    writeFileSync(join(directory, `2026-08-${String(day).padStart(2, "0")}.csv`), "x");
+  for (let day = 1; day <= 10; day++) {
+    writeFileSync(join(directory, `2026-08-${String(day).padStart(2, "0")}.json`), "x");
   }
   writeFileSync(join(directory, "history.csv"), "history");
   writeFileSync(join(directory, "LATEST.md"), "latest");
 
-  const result = pruneScope("gsc", { root });
-  assert.deepEqual(result.removed, ["2026-08-01.csv", "2026-08-02.csv"]);
+  const result = pruneScope("gsc-ui-audits", { root });
+  assert.deepEqual(result.removed, ["2026-08-01.json", "2026-08-02.json"]);
   assert.deepEqual(readdirSync(directory).sort(), [
-    "2026-08-03.csv",
-    "2026-08-04.csv",
-    "2026-08-05.csv",
-    "2026-08-06.csv",
-    "2026-08-07.csv",
-    "2026-08-08.csv",
-    "2026-08-09.csv",
+    "2026-08-03.json",
+    "2026-08-04.json",
+    "2026-08-05.json",
+    "2026-08-06.json",
+    "2026-08-07.json",
+    "2026-08-08.json",
+    "2026-08-09.json",
+    "2026-08-10.json",
     "LATEST.md",
     "history.csv",
   ]);
@@ -103,6 +104,7 @@ const PERMANENT_DATED_DIRS = [
   "data/nsm/weekly-snapshots", // 週次収益 (NSM) の記録
   "data/products", // 商品の公開・準備の受領記録
   "data/reviews/weekly", // 週次レビュー
+  "data/reviews/analyses", // 再利用する分析・提案の判断根拠
   "data/sns", // バズマップ投稿の流入計測
   "data/seo/rank-history", // キーワード改善サイクルの日次観測。保持期間は未決 (SEO サイクル側で決める)
   "data/seo/selections", // 同上の週ごとの対象選定。保持期間は未決

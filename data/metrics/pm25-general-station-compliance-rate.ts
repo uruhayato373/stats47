@@ -29,7 +29,7 @@ export const pm25GeneralStationComplianceRate: MetricConfig = {
         "accessedAt": "2026-09-10",
         "extraction": "SHA256=a04e612926da645e56cfffc06b145c2366e5965a0e7d163c4531f66593a1ef53 のPDFをpdftotext -layoutで抽出。参考2の一般局12列を県名で47県に対応させる。率は100×達成局数÷有効測定局数で計算。",
         "verification": "各年度47県、全3年度の総局数・有効局数・達成局数の県合計が公表全国値と一致。原表の全141丸め率と分子/分母からの計算値が0.05ポイント以内で一致。",
-        "restore": "node --import tsx .claude/scripts/themes/ingest-air-quality.mjs --write-local"
+        "restore": "node --import tsx packages/ops/src/themes/ingest-air-quality.mjs --write-local"
       }
     }
   },

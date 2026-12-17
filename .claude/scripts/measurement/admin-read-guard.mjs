@@ -51,6 +51,8 @@ const READ_SCRIPTS = [
   { name: 'Search Console の除外理由', pattern: /export-coverage-playwright\.mjs\b/, records: where(['gsc.coverage-drilldown']) },
   { name: '認証付き計測', pattern: /measurement\/collect(-local)?\.mjs\b|\bmeasurement:collect\b/, records: where(['revenue.authenticated:latest.json']) },
 ];
+// 認証の確認と復旧は管理画面を開く。状態を読むだけの auth:status と、対象を表示するだけの recover --dry-run は止めない
+READ_SCRIPTS.push({ name: '認証の確認・復旧', pattern: /^(?![^#'"`$]*\brecover\b[^#'"`$]*\s--dry-run(?:\s|$)).*(?:auth-cli\.mjs\s+(?:check|verify|recover)\b|\bauth:(?:verify|recover)\b)/, records: where(['revenue.authenticated:latest.json']) });
 const LAUNCHER = /^(?:node|tsx|bash|sh|npx(?:\s+-y)?\s+tsx|npm\s+run)\s/;
 const ENV_PREFIX = /^(?:[A-Za-z_][A-Za-z0-9_]*=\S*\s+)+/;
 

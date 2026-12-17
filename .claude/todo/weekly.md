@@ -42,7 +42,7 @@ W49 のレビューの「来週への申し送り」40 件を照合した。
 | Workers CPU の施策 (12-19・未デプロイ) | `CF-CPU-URL-01` | オーナー作業 (本番反映の判断) |
 | 家計調査の反映の観測 (12-20)・オープンデータの観測 (12-15) | `KAKEI-REFLECT-EFFECT-01` / `OPENDATA-RANKING-EFFECT-01` | Should 3 |
 | A8・note の入り直し | `AUTH-CREDENTIAL-REGISTER-01` | オーナー作業 |
-| GSC 専用プロファイルの入り直しと 12-19 の検証 | `GOOGLE-ADMIN-PROFILE-WIPE-01` | オーナー作業 → 定常 (12-19 の取得で確かめる) |
+| GSC 専用プロファイルの入り直しと 12-19 の検証 | `AUTH-CREDENTIAL-REGISTER-01` | オーナー作業 → 定常 (12-19 の取得で確かめる) |
 | ci-health の cron 異常 2・#1326 | `SIMPLIFY-FAILING-AUTOMATION-01` | Could 1 |
 | note-circulation の R2 認証 | `NOTE-LEDGER-FOLLOWUP-01` | 見送り (チャネル領域で重点外。`[実行:別環境]`) |
 | note-published の取得失敗 224 本 | `NOTE-PUBLISHED-AUDIT-01` | 見送り (チャネル領域で重点外。note の入り直しの後に再観測) |
@@ -76,7 +76,7 @@ W50 は 12-13 まで続く。12-12 時点の記録から拾った (正式な判�
 | 関連記事の施策の判定と回遊率の低下の切り分け `RELATED-ARTICLES-EFFECT-01` | Must | 一部 (暫定) | ② の切り分けは 12-06 に `NAV-CLICK-COVERAGE-01` へ記録済み。① の判定 (12-08) は improvements.md で effect/pending のまま、③ の結論は記録を確かめていない |
 | 期日超過 55 枚の処置と 200 枚以下 `BACKLOG-GROWTH-WATCH-01` | Must | 一部 (暫定) | チェックは付いているが、12-12 の `backlog:waits -- flow` は総枚数 226 で完了条件 (200 以下) を満たさない。期日を過ぎて残るカードは 48 枚 (12-14 より前の期日) |
 | AI 解説の値のずれの残り | Should | 完了 | 12-06 にカードを閉じた |
-| GSC 画面の `auth_required` の原因 `GOOGLE-ADMIN-PROFILE-WIPE-01` | Should | 一部 | 起動の直しは入ったが、12-12 の取得も `auth_required`。入り直しの後の 12-19 で確かめる |
+| GSC 画面の `auth_required` の原因 `AUTH-CREDENTIAL-REGISTER-01` | Should | 一部 | 起動の直しは入ったが、12-12 の取得も `auth_required`。入り直しの後の 12-19 で確かめる |
 | データ品質ゲートの悪化の切り分け `DATA-QUALITY-LOOP-01` | Should | 完了 | 検査側の誤検知を直し、W49 の通過率は 100.0% (2,655/2,655) |
 | 検索クリックの低下の調査を締める | Could | 完了 | 12-06 に `SEARCH-IMPRESSIONS-STEP-1112-01` へ寄せて 1 枚にした |
 | `BLOG-WAVE-2026-11-16-manual` の想定効果値 `CONTENT-FOLLOWUP-01` | Could | 完了 | オーナー判断で判定不能のまま終了 |
@@ -116,7 +116,7 @@ W50 は 12-13 まで続く。12-12 時点の記録から拾った (正式な判�
 
 - [ ] **関連記事の並び替えの施策の判定と PV の施策の結論** — 元: W50 Must 2 (`RELATED-ARTICLES-EFFECT-01`) → 今週 Must 2 ([分割])
 - [ ] **backlog を目安 200 枚以下に戻す** — 元: W50 Must 3 (`BACKLOG-GROWTH-WATCH-01`) → 今週 Should 2
-- [ ] **GSC 専用プロファイルの検証** — 元: W50 Should 2 (`GOOGLE-ADMIN-PROFILE-WIPE-01`) → オーナー作業 (入り直し) と定常 (12-19 の取得)
+- [ ] **GSC 専用プロファイルの検証** — 元: W50 Should 2 (`AUTH-CREDENTIAL-REGISTER-01`) → オーナー作業 (入り直し) と定常 (12-19 の取得)
 
 ## 改善ログ pending (今週着手対象)
 
@@ -161,7 +161,7 @@ W50 は 12-13 まで続く。12-12 時点の記録から拾った (正式な判�
 
 ### Should（できればやる、3件）
 
-- [ ] **AI 解説の一括生成の結果を数え、送り箱の push の承認依頼を 1 枚にまとめる** [S] — `AI-CONTENT-MISSING-01`（🔴 2 番目・データ領域・不具合）。12-07 から Claude の一括生成で作り直し待ちを作っている。`build-ai-content-queue.mjs` の `missing` の数、送り箱 `data/ai-content-staging/` の件数と監査の通過数をカードに書き、push の範囲 (35 件ずつの commit) をオーナーの承認依頼にする。未公開の指標 118 件をキューに入れるのが意図どおりかも決める。完了条件はカードに数と承認依頼が書かれていること。push はオーナーの承認の後。
+- [ ] **AI 解説の一括生成の結果を数え、送り箱の push の承認依頼を 1 枚にまとめる** [S] — `AI-CONTENT-MISSING-01`（🔴 2 番目・データ領域・不具合）。12-07 から Claude の一括生成で作り直し待ちを作っている。`build-ai-content-queue.mjs` の `missing` の数、送り箱 `contents/ai-content/` の件数と監査の通過数をカードに書き、push の範囲 (35 件ずつの commit) をオーナーの承認依頼にする。未公開の指標 118 件をキューに入れるのが意図どおりかも決める。完了条件はカードに数と承認依頼が書かれていること。push はオーナーの承認の後。
 - [x] **backlog を目安 200 枚以下に戻し、Phase 0b の完了カードの削除を済ませる** [S] — `BACKLOG-GROWTH-WATCH-01`（管理領域。運用の健全性）。12-12 の総枚数は 226。本文に完了の証拠があるカードを `record-backlog-outcome.mjs` で台帳に記録してから消し、期日を過ぎて残る 48 枚のうち観測・時期待ちで契機が来ていないものは todo-curator に期日の引き直しを渡す。完了条件は `npm run backlog:waits -- flow` の総枚数が 200 枚以下。
   - **実績 (2026-12-15)**: 226 枚 → 195 枚。全 275 枚 (年間計画の 78 枚を含む) を 1 枚ずつ読み、完了 12・統合 2・戻す条件つきで候補へ 22。期日超過は 50 枚 → 8 枚で、残りの 5 枚はオーナーの操作待ち。親カードは `CYCLE-HEALTH-01`、内訳は `docs/02_実装計画/50_バックログ管理基盤の再設計.md`
 - [ ] **期日 12-15〜12-20 の効果観測 4 件の判定の材料を improvement-triage に渡す** [S] — `KAKEI-REFLECT-EFFECT-01` / `OPENDATA-RANKING-EFFECT-01` / `OPENDATA-NDB-EFFECT-01` / `MUNI-PRODUCT-CARD-EFFECT-01`（サイト・商品領域・KPI `search-clicks`・`paid-purchases`）。月次計画の W51 の「家計調査の効果観測」。12-19 の週次の計測の後に、各施策の窓の値を `gsc-query.mjs` / `ga4-query.mjs` で取り、判定か pending の理由 (ガードの名前と次の期日) を improvement-triage に記録してもらう。
@@ -174,15 +174,15 @@ W50 は 12-13 まで続く。12-12 時点の記録から拾った (正式な判�
 ### 定常
 
 - 12-19（土）: `npm run weekly:collect` → `/weekly-review 2026-W50` → `/weekly-plan 2026-W52` を続けて行う。CI の週次計測の commit を待ってから集める。
-- 12-19（土）の取得の後: `GOOGLE-ADMIN-PROFILE-WIPE-01` — オーナーの入り直しの後に GSC 画面の取得が pass するかを確かめる。`GSC-SOURCE-FRESHNESS-01` — search-growth 側の inspection が 12-10 以降に進んだかを読む。`MAC-MINI-MIGRATION-01` — 二重実行が無いかを読む。
+- 12-19（土）の取得の後: `AUTH-CREDENTIAL-REGISTER-01` — オーナーの入り直しの後に GSC 画面の取得が pass するかを確かめる。`GSC-SOURCE-FRESHNESS-01` — search-growth 側の inspection が 12-10 以降に進んだかを読む。`MAC-MINI-MIGRATION-01` — 二重実行が無いかを読む。
 - 12-19: `ADSENSE-PLACEMENT-01`・`ADSENSE-DESKTOP-AUTOADS-01` の期日。閾値エンジンの判定を読む。
 - W51 が期日のカード 24 枚 (`npm run backlog:waits -- due --week 2026-W51`)。今週の Must・Should・Could に入れたもの (`MUNI-DATA-PRODUCT-PILOT-01`・`MUNI-PEER-DATASET-01`・`RANKING-RAIL-CIRCULATION-01`・`SIMPLIFY-FAILING-AUTOMATION-01`・`NAV-CLICK-COVERAGE-01`) のほか、観測・時期待ちの年間計画 (`STRATEGY-GATE-ADSENSE-UNITS-01`・`E2E-FAILURE-EVIDENCE-01`・`FISHERY-2024-DB-01`・`REPO-PRIVATE-DECISION-01`・`OPENDATA-DEMAND-WAVE-01`・`GEO-SOURCE-PUBLISH-PERF-01`・`ADSENSE-FORMAT-BY-PAGE-01`・`MODEL-USAGE-COVERAGE-01`・`SNS-REFERRAL-MEASURE-01`・`CYCLE-HEALTH-01`・`CI-LEAD-TIME-01`・`CI-NPM-CACHE-01`・`MUNI-RANKING-EXPANSION-01`・`MUNI-PREF-RANKING-EXPAND-01`・`MUNI-TITLE-MAGNITUDE-01`・`PRODUCT-FUNNEL-DEPLOY-01`・`CI-SPEED-STATIC-GATES-HEAVY-STEPS-01`・`R2-AUTHORITATIVE-GUARD-ENFORCE-01`) は、契機が来ていなければ Should 2 の中で todo-curator が期日を延ばす。`PACKAGES-DEPS-FOLLOWUP-01` (期日 12-20) は今週やらない (重点外)。
 - ブログの全型一律の是正・新規生成は今週の Must にしない。
 
 ## オーナー作業
 
-- **A8・note の入り直し** (`AUTH-CREDENTIAL-REGISTER-01`): `node packages/ops/src/measurement/refresh-session.mjs a8 --wait-human` と `node packages/ops/src/measurement/refresh-session.mjs note --wait-human`。EXP-007 (12-16) と週次収益の総額が判定不能のまま。
-- **GSC 専用プロファイルの入り直し** (`GOOGLE-ADMIN-PROFILE-WIPE-01`): 12-19 の取得の前に。除外理由は取れなかった週の分を後から取れない。
+- **A8・note の入り直し** (`AUTH-CREDENTIAL-REGISTER-01`): 12-18 に済み。A8 と note の売上は取得が通った。note の記事別の表は 12-19 の取得で確かめる。
+- **GSC 専用プロファイルの入り直し** (`AUTH-CREDENTIAL-REGISTER-01`): 不要になった (12-17 に取得が通った)。無人での成功は 12-19 の取得で確かめる。
 - **`GEMINI_API_KEY` の設置と AI 解説の送り箱の push の可否** (`AI-CONTENT-MISSING-01`)。
 - **ブログ 5 本の題名・説明文の承認** (`BLOG-CTR-TITLE-BATCH-04`)。
 - **本番反映の可否**: `CF-CPU-URL-01` (期日 12-19) と Must 1 の解説を含む develop の蓄積分。develop→main の PR はオーナーの指示があるまで開かない。
@@ -209,7 +209,7 @@ W50 は 12-13 まで続く。12-12 時点の記録から拾った (正式な判�
 - 今月の重点: `.claude/todo/monthly.md` (12 月、12-04 更新)
 - 計測サイクル: `data/measurement-cycle/latest.json` (W49)
 - backlog: `MUNI-PREF-RANKING-WAVES-01` / `AI-CONTENT-MISSING-01` / `AUTH-CREDENTIAL-REGISTER-01` / `BLOG-CTR-TITLE-BATCH-04` / `KNOWHOW-PRODUCT-PILOT-01` / `MAC-MINI-MIGRATION-01`
-- 年間計画: `MUNI-DATA-PRODUCT-PILOT-01` / `MUNI-PEER-DATASET-01` / `PV-100K-LEVERS-01` / `NAV-CLICK-COVERAGE-01` / `RANKING-RAIL-CIRCULATION-01` / `BACKLOG-GROWTH-WATCH-01` / `SIMPLIFY-FAILING-AUTOMATION-01` / `GOOGLE-ADMIN-PROFILE-WIPE-01` / `GSC-SOURCE-FRESHNESS-01`
+- 年間計画: `MUNI-DATA-PRODUCT-PILOT-01` / `MUNI-PEER-DATASET-01` / `PV-100K-LEVERS-01` / `NAV-CLICK-COVERAGE-01` / `RANKING-RAIL-CIRCULATION-01` / `BACKLOG-GROWTH-WATCH-01` / `SIMPLIFY-FAILING-AUTOMATION-01` / `AUTH-CREDENTIAL-REGISTER-01` / `GSC-SOURCE-FRESHNESS-01`
 - 改善施策: `RELATED-ARTICLES-EFFECT-01` / `OPENDATA-RANKING-EFFECT-01` / `OPENDATA-NDB-EFFECT-01` / `KAKEI-REFLECT-EFFECT-01` / `MUNI-PRODUCT-CARD-EFFECT-01` / `ADSENSE-PLACEMENT-01` / `ADSENSE-DESKTOP-AUTOADS-01` / `CF-CPU-URL-01`
 - 打ち手の台帳: `data/business/experiments.json` (EXP-007・EXP-013・EXP-015)
 

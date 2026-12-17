@@ -30,7 +30,8 @@ export function loadSnapshotParser(root) {
 }
 
 export async function main(args = process.argv.slice(2)) {
-  const root = process.cwd();
+  // 起動した場所ではなくファイルの位置から決める (他のテーマの ingest と同じ)
+  const root = resolve(dirname(fileURLToPath(import.meta.url)), '../../../..');
   const value = flag => { const index = args.indexOf(flag); return index < 0 ? undefined : args[index + 1]; };
   const sourceDir = value('--source-dir');
   if (!sourceDir) throw new Error('Required: --source-dir (three original XLSX files)');

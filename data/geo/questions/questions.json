@@ -1,0 +1,264 @@
+{
+  "$schema": "./questions.schema.json",
+  "version": 1,
+  "analysisTypes": [
+    {
+      "id": "cohort-index-trend",
+      "label": "起点の年で組に分けて、推移を指数で並べる",
+      "summary": "市区町村を、施設ができた年 (起点) で 4 つの組に分け、基準年を 100 とした指数の推移を組ごとに並べる。起点より前の推移も並ぶので、組の違いが起点の前からあったかを読める。",
+      "groupings": [
+        "start-year"
+      ],
+      "measureForms": [
+        "index"
+      ],
+      "intermediateArtifacts": [
+        "areas",
+        "groups",
+        "series",
+        "points",
+        "names"
+      ],
+      "invariants": [
+        "組に入った地域数の合計 = すべての年に値がある地域数 (conservation.grouped。対象の地域数 areasWithData との差は、値が欠ける年のある地域)",
+        "組の値の合計 = 組に入る地域の値の合計 (全国の合計から組への振り分けで増減しない)",
+        "どの地域も 1 つの組にだけ入る (areas のキーが重ならない)"
+      ],
+      "figure": {
+        "lead": "group-line-chart",
+        "support": "group-choropleth-map"
+      },
+      "candidateName": "開通を起点に揃える (イベントスタディ) の手前。年を揃えず暦年のまま並べる",
+      "decidedBy": "試作 4 本のうち ic-population・shinkansen-population が実際に計算している型。2026-11-30 オーナー判断で型を 2 つに絞った (名前と割り当ては確認待ち)"
+    },
+    {
+      "id": "band-trend",
+      "label": "距離帯・有無で組に分けて、推移を並べる",
+      "summary": "地域を、施設までの距離帯・施設の有無や種別で少数の組に分け、組ごとの推移 (指数または全体に占める割合) を並べる。組は 1 時点の位置関係で決め、起点の年は使わない。",
+      "groupings": [
+        "proximity",
+        "presence"
+      ],
+      "measureForms": [
+        "index",
+        "share"
+      ],
+      "intermediateArtifacts": [
+        "areas",
+        "groups",
+        "series",
+        "names"
+      ],
+      "invariants": [
+        "組に入った地域数の合計 = すべての年に値がある地域数 (conservation.grouped。対象の地域数 areasWithData との差は、値が欠ける年のある地域)",
+        "share の組は、各年の組の合計が分母 (全国の対象地域の合計) に一致する",
+        "どの地域も 1 つの組にだけ入る (areas のキーが重ならない)"
+      ],
+      "figure": {
+        "lead": "group-line-chart",
+        "support": "group-choropleth-map"
+      },
+      "candidateName": "位置関係 (バッファ・到達時間)。差の差は、似た地域の対照を作れるまで採らない",
+      "decidedBy": "試作のうち ic-manufacturing・airport-tourism が実際に計算している型。2026-11-30 オーナー判断で型を 2 つに絞った (名前と割り当ては確認待ち)"
+    }
+  ],
+  "questions": [
+    {
+      "slug": "ic-population",
+      "family": "road",
+      "analysisType": "cohort-index-trend",
+      "unitOfArea": "municipality",
+      "publication": {
+        "status": "first",
+        "reason": "2026-11-30 オーナー判断: 公開は ic-population 1 本から。他 3 本は台帳の内容を確かめてから"
+      },
+      "inputs": [
+        {
+          "role": "grouping",
+          "label": "高速道路時系列データ N06 の接合部 (一般 IC・スマート IC) の供用開始年",
+          "ksjDataId": "N06"
+        },
+        {
+          "role": "measure",
+          "label": "市区町村別の総人口 (国勢調査・今の市域に組み替えた系列)",
+          "metricKey": "total-population"
+        },
+        {
+          "role": "boundary",
+          "label": "行政区域データ (2024年1月1日、政令指定都市は市全体)",
+          "ksjDataId": "N03"
+        }
+      ],
+      "question": "高速道路の IC ができた市区町村は、人口が減りにくかったか",
+      "lead": "市区町村を「最初のインターチェンジができた年」で 4 つの組に分け、1980年からの人口の推移を組ごとに並べました。",
+      "chartTitle": "組ごとの人口の推移 (1980年 = 100)",
+      "mapTitle": "最初の IC ができた年で塗り分けた市区町村",
+      "method": [
+        "一般 IC とスマート IC の位置を、今の市区町村の境界 (政令指定都市は市全体) に重ね、市区町村ごとに最も早い供用開始年を求めました。",
+        "組の人口は、組に入る市区町村の人口の合計です。1980〜2025年の国勢調査のすべてで人口がある市区町村だけを使います。"
+      ],
+      "cautions": [
+        "大都市は IC が早くからあり、組の合計を押し上げます。組の差には、IC 以外の都市の規模の違いが混ざっています。",
+        "IC が市区町村の境界の外にあっても、すぐ近くなら使えます。境界の中にあるかだけで組を決めています。",
+        "人口は合併を今の市区町村の境界に組み替えた値です。"
+      ],
+      "notClaimed": "IC が人口を増やした (または減少を止めた) とは言っていません。並べたときの違いを示すだけです。",
+      "related": [
+        {
+          "label": "高速道路網の変遷 (年ごとの地図)",
+          "href": "/geo/history/expressway"
+        },
+        {
+          "label": "工場は IC の近くに集まったか",
+          "href": "/geo/ic-manufacturing"
+        }
+      ]
+    },
+    {
+      "slug": "ic-manufacturing",
+      "family": "road",
+      "analysisType": "band-trend",
+      "unitOfArea": "municipality",
+      "publication": {
+        "status": "prototype",
+        "reason": "試作 (noindex)。距離を 2023 年の IC で測る限界の扱いを決めてから公開を判断する"
+      },
+      "inputs": [
+        {
+          "role": "grouping",
+          "label": "高速道路時系列データ N06 の接合部 (2023年にある一般 IC・スマート IC) までの距離",
+          "ksjDataId": "N06"
+        },
+        {
+          "role": "measure",
+          "label": "市区町村別の製造品出荷額等 (今の市域に組み替えた系列)",
+          "metricKey": "manufacturing-shipment-amount"
+        },
+        {
+          "role": "boundary",
+          "label": "行政区域データ (2024年1月1日、政令指定都市は市全体)",
+          "ksjDataId": "N03"
+        }
+      ],
+      "question": "工場はインターチェンジの近くに集まったか",
+      "lead": "市区町村を「最寄りの IC までの距離」で 4 つの組に分け、全国の製造品出荷額に占める割合の推移を組ごとに並べました。",
+      "chartTitle": "全国の製造品出荷額に占める割合 (%)",
+      "mapTitle": "最寄りの IC までの距離で塗り分けた市区町村",
+      "method": [
+        "2023年にある一般 IC とスマート IC を使い、IC が市区町村の中にあるか、無ければ市区町村の重心から最寄りの IC までの距離で組を決めました。",
+        "割合の分母は、1980〜2023年のすべてで出荷額がある市区町村の合計です。"
+      ],
+      "cautions": [
+        "距離は今 (2023年) の IC で測っています。1980年の時点では、まだ IC が無かった市区町村も「近い」組に入ります。",
+        "出荷額は名目値です。割合で比べるので物価の影響は打ち消し合いますが、産業の構成の違いは残ります。"
+      ],
+      "notClaimed": "IC ができたから工場が移ってきた、とは言っていません。距離の組ごとの割合の推移を示すだけです。",
+      "related": [
+        {
+          "label": "高速道路網の変遷 (年ごとの地図)",
+          "href": "/geo/history/expressway"
+        },
+        {
+          "label": "IC ができた市区町村の人口",
+          "href": "/geo/ic-population"
+        }
+      ]
+    },
+    {
+      "slug": "shinkansen-population",
+      "family": "rail",
+      "analysisType": "cohort-index-trend",
+      "unitOfArea": "municipality",
+      "publication": {
+        "status": "prototype",
+        "reason": "試作 (noindex)。駅のある市区町村が 102 と少なく 1 都市が組を左右するため、組の作り方を見直してから公開を判断する"
+      },
+      "inputs": [
+        {
+          "role": "grouping",
+          "label": "鉄道時系列データ N05 の駅 (事業者種別 = JR 新幹線) の開業年",
+          "ksjDataId": "N05"
+        },
+        {
+          "role": "measure",
+          "label": "市区町村別の総人口 (国勢調査・今の市域に組み替えた系列)",
+          "metricKey": "total-population"
+        },
+        {
+          "role": "boundary",
+          "label": "行政区域データ (2024年1月1日、政令指定都市は市全体)",
+          "ksjDataId": "N03"
+        }
+      ],
+      "question": "新幹線の駅ができた町は、どう変わったか",
+      "lead": "市区町村を「新幹線の駅ができた年」で 4 つの組に分け、1980年からの人口の推移を組ごとに並べました。",
+      "chartTitle": "組ごとの人口の推移 (1980年 = 100)",
+      "mapTitle": "新幹線の駅ができた年で塗り分けた市区町村",
+      "method": [
+        "鉄道時系列データの駅のうち、事業者種別が JR 新幹線のものを、今の市区町村の境界に重ね、市区町村ごとに最も早い開業年を求めました。",
+        "組の人口は、組に入る市区町村の人口の合計です。"
+      ],
+      "cautions": [
+        "新幹線の駅がある市区町村は 102 しかなく、組ごとの数が少ない組があります。1 つの大都市が組の動きを左右します。",
+        "原典では 1950年以前の開業は 1950年にまとめられています。"
+      ],
+      "notClaimed": "新幹線の駅が人口を増やした、とは言っていません。駅ができた時期ごとの違いを示すだけです。",
+      "related": [
+        {
+          "label": "鉄道網の変遷 (年ごとの地図)",
+          "href": "/geo/history/railway"
+        },
+        {
+          "label": "IC ができた市区町村の人口",
+          "href": "/geo/ic-population"
+        }
+      ]
+    },
+    {
+      "slug": "airport-tourism",
+      "family": "air",
+      "analysisType": "band-trend",
+      "unitOfArea": "prefecture",
+      "publication": {
+        "status": "prototype",
+        "reason": "試作 (noindex)。宿泊旅行統計が 2009 年からで開港の前後を比べられないため、公開は問いの立て直し後に判断する"
+      },
+      "inputs": [
+        {
+          "role": "grouping",
+          "label": "空港時系列データ N08 の県別空港数 (2009年)",
+          "ksjDataId": "N08"
+        },
+        {
+          "role": "measure",
+          "label": "都道府県別の延べ宿泊者数",
+          "metricKey": "actual-overnight-guests"
+        }
+      ],
+      "question": "空港のある県とない県で、宿泊者数の伸び方は違うか",
+      "lead": "都道府県を「2009年時点の空港」で 3 つの組に分け、延べ宿泊者数の推移を組ごとに並べました。",
+      "chartTitle": "組ごとの延べ宿泊者数の推移 (2009年 = 100)",
+      "mapTitle": "2009年時点の空港で塗り分けた都道府県",
+      "method": [
+        "空港時系列データの県別の空港数 (2009年) から、拠点空港・国管理空港がある県、地方管理などの空港だけがある県、空港が無い県に分けました。",
+        "組の宿泊者数は、組に入る県の延べ宿泊者数の合計です。"
+      ],
+      "cautions": [
+        "宿泊者数の統計は 2009年からなので、空港ができる前後は比べられません (この間に開港したのは静岡・茨城など少数)。",
+        "2020〜2022年は感染症の影響で全ての組が大きく減っています。",
+        "空港が無い県には、首都圏・近畿の大都市圏が多く含まれます。"
+      ],
+      "notClaimed": "空港があるから宿泊者が増えた、とは言っていません。空港の有無で分けた組の推移を示すだけです。",
+      "related": [
+        {
+          "label": "空港の変遷 (年ごとの地図)",
+          "href": "/geo/history/airport"
+        },
+        {
+          "label": "工場は IC の近くに集まったか",
+          "href": "/geo/ic-manufacturing"
+        }
+      ]
+    }
+  ]
+}

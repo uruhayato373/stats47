@@ -12,8 +12,8 @@ export const naturalIncreaseRate: MetricConfig = {
     "kind": "estat",
     "statsDataId": "0000010101",
     "cdCat01": "A4401",
-    "displayName": "人口動態統計",
-    "url": "https://www.mhlw.go.jp/toukei/list/81-1.html",
+    "displayName": "人口推計",
+    "url": "https://www.stat.go.jp/data/jinsui/index.html",
   },
   "entities": [
     "prefecture",

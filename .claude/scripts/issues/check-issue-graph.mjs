@@ -83,7 +83,7 @@ if (flag("--axes")) {
   const count = (g) => rows.filter((r) => r.gaps.includes(g)).length;
   for (const r of rows) console.log(`${r.gaps.length ? "!" : " "} ${r.id} ${r.purpose ?? "-"} → ${r.primary ?? "-"} (${r.allowed.join(",")}) ${r.gaps.join(",")}${r.notes.length ? ` 注記: ${r.notes.join("・")}` : ""}`);
   console.log(
-    `軸: 対象 ${rows.length} 件 / 図が決まる ${rows.filter((r) => !r.gaps.length).length} / 型未定 ${count("型未定")} / 未検証 ${count("未検証")} / 別粒度 ${count("別粒度")} / 粒度不足 ${count("粒度不足")} / 描画器なし ${count("描画器なし")} / 指標なし ${count("指標なし")} / 粒度不一致 ${count("粒度不一致")} (注記付きで決まる ${rows.filter((r) => !r.gaps.length && r.notes.length).length})`,
+    `軸: 対象 ${rows.length} 件 / 図が決まる ${rows.filter((r) => !r.gaps.length).length} / 型未定 ${count("型未定")} / 未検証 ${count("未検証")} / データ待ち ${count("データ待ち")} / 別粒度 ${count("別粒度")} / 粒度不足 ${count("粒度不足")} / 描画器なし ${count("描画器なし")} / 指標なし ${count("指標なし")} / 粒度不一致 ${count("粒度不一致")} (注記付きで決まる ${rows.filter((r) => !r.gaps.length && r.notes.length).length})`,
   );
   // 書いたデータが存在しない・その粒度の値が無いのは台帳の誤り。ほかは埋める作業の残りなので止めない
   process.exit(axesErrorsOf(rows).length ? 1 : 0);

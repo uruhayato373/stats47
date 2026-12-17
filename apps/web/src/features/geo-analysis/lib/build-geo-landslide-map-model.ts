@@ -2,9 +2,9 @@ import { landslideMeshBounds, type GeoLandslidePrefDetail } from '@stats47/gis';
 
 import type { FeatureCollection, Polygon } from 'geojson';
 export const LANDSLIDE_CLASS_LABELS = [
-  '中心が入力面外（安全を示さない）',
-  '警戒面内・特別面外',
-  '特別警戒面内',
+  '中心が区域データの外（安全を示さない）',
+  '警戒区域のみ',
+  '特別警戒区域',
 ] as const;
 export function buildGeoLandslideMapModel(
   detail: Extract<GeoLandslidePrefDetail, { status: 'available' }>

@@ -15,6 +15,7 @@ import {
   classifyCoverage,
   classifyDraft,
   computeReach,
+  AXES_ERRORS,
   effectiveAxes,
   figurePurpose,
   PREFERENCE,
@@ -274,6 +275,13 @@ test("群の区分以外の軸に指標が無ければ未検証、書いた指�
   assert.ok(figure("prefecture", null, axis("compare")).gaps.includes("未検証"));
   assert.deepEqual(figure("prefecture", null, axis("compare", ["a"])).gaps, []);
   assert.ok(figure("prefecture", null, axis("change", ["ghost"]), new Map([["real", new Set(["prefecture"])]])).gaps.includes("指標なし"));
+});
+
+test("どの指標が無いかを書いた軸はデータ待ちになり、何も書かない軸だけが検査で止まる", () => {
+  const { gaps } = figure("prefecture", null, { ...axis("compare"), missing: "救命率の県別の指標が無い" });
+  assert.deepEqual(gaps, ["データ待ち"]);
+  assert.ok(!AXES_ERRORS.includes("データ待ち"));
+  assert.ok(AXES_ERRORS.includes("未検証"));
 });
 
 test("指標が問いの粒度の値を持たなければ粒度不一致、別の粒度を明示すれば別粒度として残す", () => {

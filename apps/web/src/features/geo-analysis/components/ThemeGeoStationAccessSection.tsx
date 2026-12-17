@@ -7,7 +7,7 @@ import { SurfaceSection } from '@/components/surface';
 
 import { loadGeoAnalysisBundle } from '../lib/load-geo-analysis-snapshot';
 
-import { ThemeGeoStationAccessClient } from './ThemeGeoStationAccessClient';
+import { ThemeGeoStationAccessClientLazy } from './ThemeGeoStationAccessClientLazy';
 
 export async function ThemeGeoStationAccessSection() {
   const slug = 'population-station-access';
@@ -32,7 +32,7 @@ export async function ThemeGeoStationAccessSection() {
     );
   }
   return (
-    <ThemeGeoStationAccessClient
+    <ThemeGeoStationAccessClientLazy
       analysisId={spec.id}
       snapshot={bundle.snapshot}
       manifest={bundle.manifest}

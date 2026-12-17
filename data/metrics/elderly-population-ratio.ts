@@ -28,8 +28,25 @@ export const elderlyPopulationRatio: MetricConfig = {
       2010,
       2015,
       2020,
+      2025,
     ],
   },
+  "supplementalSources": [
+    {
+      "years": [2025],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004065933",
+        "cdTab": "2025_42",
+        "cdCat01": "0",
+        "cdCat02": "0",
+        "cdCat03": "3",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004065933",
+      },
+      "reason": "社会・人口統計体系に令和7年国勢調査（2026-09-29公表）が未反映のため、国勢調査の原数値の表から直接取る (同じ値を使う ratio-65-plus と同じ)",
+    },
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

@@ -10,7 +10,8 @@ vi.mock('@/features/theme-dashboard', () => ({
   useThemePrefecture: () => ({ selectedPrefectureCode: selected.code }),
 }));
 vi.mock('@/features/finance-flow/client', () => ({ LOCAL_FINANCE_SOURCE_LINKS: [] }));
-vi.mock('@/components/charts/MiniCharts', () => ({ MiniBarChart: () => null, MiniLineChart: () => null, MiniStackedBarChart: () => null }));
+vi.mock('@/components/charts/MiniCharts', () => ({ MiniBarChart: () => null, MiniStackedBarChart: () => null }));
+vi.mock('@/components/charts/TrendChart', () => ({ TrendChart: () => null }));
 
 const record = { revenue: 100, expenditure: 90, standardScale: 80, realBalance: 10, fundAdjust: 1, fundRedemption: 2, fundOther: 3, localDebt: 20, fiscalIndex: 0.5, currentBalanceRatio: 95, debtServiceRatio: 8, futureBurdenRatio: 10 } satisfies YearRecord;
 const cards = { averages: {}, years: [2024], latestYear: 2024, cards: { '13': { name: '東京都', years: { '2024': record } } } } as FinanceCardsData;

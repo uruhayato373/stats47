@@ -1,0 +1,59 @@
+{
+  "dataId": "C28",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-C28-2012.html",
+    "specification": "KS-PS-C28-v2_2_2.pdf",
+    "dataVersion": "07",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "Airport",
+      "label": "空港",
+      "attributes": [
+        { "name": "C28_000", "label": "C28_000", "displayLabel": "原典ID", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_001", "label": "C28_001", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_003", "label": "C28_003", "displayLabel": "空港種別", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_004", "label": "C28_004", "displayLabel": "供用状況", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_005", "label": "C28_005", "displayLabel": "空港名", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_006", "label": "C28_006", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_007", "label": "C28_007", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_008", "label": "C28_008", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_009", "label": "C28_009", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_010", "label": "C28_010", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_011", "label": "C28_011", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_012", "label": "C28_012", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_013", "label": "C28_013", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_101", "label": "C28_101", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_102", "label": "C28_102", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_103", "label": "C28_103", "role": "other", "valueType": "other", "meaning": "未確認" }
+      ]
+    },
+    {
+      "key": "AirportReferencePoint",
+      "label": "標点",
+      "attributes": [
+        { "name": "C28_000", "label": "C28_000", "displayLabel": "原典ID", "role": "other", "valueType": "other", "meaning": "未確認" }
+      ]
+    },
+    {
+      "key": "SurveyContent",
+      "label": "調査内容",
+      "attributes": [
+        { "name": "C28_000", "label": "C28_000", "displayLabel": "原典ID", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_014", "label": "C28_014", "displayLabel": "調査年", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_015", "label": "C28_015", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_016", "label": "C28_016", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "C28_017", "label": "C28_017", "role": "other", "valueType": "other", "meaning": "未確認" }
+      ]
+    },
+    {
+      "key": "TerminalBuilding",
+      "label": "ターミナルビル",
+      "attributes": [
+        { "name": "C28_000", "label": "C28_000", "displayLabel": "原典ID", "role": "other", "valueType": "other", "meaning": "未確認" }
+      ]
+    }
+  ]
+}

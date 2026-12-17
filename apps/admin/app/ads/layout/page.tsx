@@ -212,7 +212,7 @@ function ScopePanel({
 
 /**
  * /ads/layout — 広告の配置をページの種類 × 画面の幅のスクショで見る。型 B (一覧): ページの種類ごとに 3 幅を横に並べ、
- * 下に撮影で見つけた枠と広告の枠の台帳 (data/ads/placements.json) の定義を並べる。読み取り専用。
+ * 下に撮影で見つけた枠と広告の枠の台帳 (data/affiliate/ledger/placements.json) の定義を並べる。読み取り専用。
  * 撮影は開発サーバーから `npx tsx .claude/scripts/ads/capture-ad-layout.ts` (.local/ad-layout/<日付>/)。
  */
 export default async function AdLayoutPage({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {

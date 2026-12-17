@@ -170,6 +170,20 @@ test("DOMはグラフ用tableを除外し、記事一覧と円付き売上を読
   dom.window.close();
 });
 
+// 意図: 2026-12 に note が合計の欄を p からボタンの中の span に変え、合計が 5 つとも空で読まれて取得が毎回止まった
+test("DOMは2026-12のボタン形式の合計を読み、グラフの指標の選択ボタンと取り違えない", () => {
+  const html = `<section><button aria-label="期間選択">カスタム</button><p>2026/11/20〜2026/12/17</p>
+    <button aria-haspopup="listbox"><span>インプレッション</span><svg><path/></svg></button>
+    ${["インプレッション", "ページビュー", "スキ", "コメント", "売上"].map(label => `<button type="button" aria-pressed="false"><span>${label}</span><span>${label === "売上" ? "-" : "5,732"}</span>${label === "売上" ? "<span>円</span>" : ""}</button>`).join("")}
+    <p>2026/12/18 07:20 集計</p><div role="tab" aria-selected="true">記事</div><p data-testid="last-aggregated-at">2026/12/18 05:39 集計</p>
+    <table aria-label="記事一覧"><thead><tr><th>タイトル</th><th><button><span>インプレッション</span></button></th></tr></thead><tbody><tr><td><a href="https://note.com/stats47/n/na1">記事</a></td><td>1</td></tr></tbody></table></section>`;
+  const dom = new JSDOM(html, { url: fixture().raw.url, runScripts: "outside-only" });
+  const raw = dom.window.eval(`(${extractDashboardDom.toString()})()`);
+  assert.deepEqual({ ...raw.summary }, { インプレッション: "5,732", ページビュー: "5,732", スキ: "5,732", コメント: "5,732", 売上: "-" });
+  assert.equal(raw.summaryAggregatedAt, "2026/12/18 07:20 集計");
+  dom.window.close();
+});
+
 test("もっとみるが一瞬消えた後も全ページを取り切る", async () => {
   const state = (count, hasMore) => ({ rows: Array(count).fill({}), hasMore });
   const settled = [state(40, true), state(41, false)];

@@ -61,7 +61,7 @@ describe('survey scope correction (SURVEY-PAGES-01)', () => {
   const correction = ratchet.surveyScopeCorrection;
 
   it('行政業務の集計が原典の指標だけを対象外にし、分母の調査へ結ばない', () => {
-    expect(correction.metricKeys).toHaveLength(12);
+    expect(correction.metricKeys).toHaveLength(10);
     for (const key of correction.metricKeys) {
       const metric = METRICS_REGISTRY[key];
       expect(metric.isActive, key).toBe(true);

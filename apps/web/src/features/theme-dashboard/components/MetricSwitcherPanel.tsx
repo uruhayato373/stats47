@@ -140,6 +140,15 @@ function assignAxes(checked: MetricKpi[]): {
   };
 }
 
+/**
+ * 軸の値を寄せる倍率と単位。同じ軸の指標がすべて同じ寄せ方のときだけ、数値タイルと同じ単位で描く
+ * (タイルが「7.0兆円」なのに軸が「700万・百万円」だと、読者が掛け算をすることになる。#1372)。
+ */
+function sharedAxisScale(metrics: MetricKpi[]): MetricKpi['displayScale'] {
+  const scale = metrics[0]?.displayScale;
+  return metrics.every((m) => m.displayScale?.unit === scale?.unit && m.displayScale?.factor === scale?.factor) ? scale : undefined;
+}
+
 /** Same-scale units only; never force a third unit onto the left axis. */
 function withinTwoAxes(metrics: MetricKpi[]): MetricKpi[] {
   const units: string[] = [];
@@ -453,6 +462,16 @@ export function MetricSwitcherPanel({
     const data = [...rows.entries()]
       .sort(([a], [b]) => a.localeCompare(b))
       .map(([yk, row]) => ({ ...row, year: labelOfYear.get(yk) ?? yk }));
+    const leftScale = sharedAxisScale(checkedMetrics.filter((metric) => axisOf.get(metric.metricKey) !== 'right'));
+    const rightScale = sharedAxisScale(checkedMetrics.filter((metric) => axisOf.get(metric.metricKey) === 'right'));
+    for (const line of lines) {
+      const scale = line.yAxis === 'right' ? rightScale : leftScale;
+      if (!scale) continue;
+      for (const row of data as Record<string, string | number | null | undefined>[]) {
+        const value = row[line.dataKey];
+        if (typeof value === 'number') row[line.dataKey] = value * scale.factor;
+      }
+    }
     // 1 点では折れ線にならない。ただし「無い」ではなく「単年だけ」と言い分ける
     if (maxPoints === 1) return { kind: 'single-year', yearName: [...singleYears].join("・") };
     if (data.length === 0) return { kind: 'none' };
@@ -465,8 +484,8 @@ export function MetricSwitcherPanel({
         xAxisKey: 'year',
         data,
         lines,
-        unit: leftUnit,
-        rightUnit,
+        unit: leftScale?.unit ?? leftUnit,
+        rightUnit: rightScale?.unit ?? rightUnit,
       },
     };
   }, [

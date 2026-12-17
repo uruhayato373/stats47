@@ -1,6 +1,6 @@
 import { R2_PUBLIC_BASE_URL } from "@/config/site";
 
-import { CommuteFlowSectionClient } from "./CommuteFlowSectionClient";
+import { CommuteFlowSectionClientLazy } from "./CommuteFlowSectionClientLazy";
 
 import type { CommuteFlowData } from "../lib/types";
 
@@ -26,5 +26,5 @@ export async function ThemeCommuteFlowSection() {
   } catch {
     // R2 未配置時は client 側の /api/flow フォールバックに任せる
   }
-  return <CommuteFlowSectionClient initialData={initialData} />;
+  return <CommuteFlowSectionClientLazy initialData={initialData} />;
 }

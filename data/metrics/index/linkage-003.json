@@ -2,6 +2,532 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "cereals-group-consumption-expenditure",
+      "pageId": "ranking:cereals-group-consumption-expenditure",
+      "title": "穀類消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010100000",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010100000",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "500d4cc620450841"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:cereals-group-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:cereals-group-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "certified-childcare-center-count-per-100k-0-5",
+      "pageId": "ranking:certified-childcare-center-count-per-100k-0-5",
+      "title": "認定こども園数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010205",
+          "filters": {
+            "cdCat01": "#E0110106"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010205",
+          "cdCat01": "#E0110106"
+        },
+        "derived": false,
+        "configHash": "3ca425fcf6e2fd27"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:childcare-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area:01000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:02000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:03000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:04000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:05000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:06000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:07000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:08000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:09000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:10000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:11000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:12000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:13000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:14000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:15000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:16000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:17000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:18000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:19000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:20000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:21000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:22000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:23000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:24000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:25000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:26000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:27000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:28000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:29000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:30000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:31000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:32000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:33000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:34000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:35000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:36000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:37000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:38000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:39000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:40000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:41000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:42000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:43000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:44000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:45000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:46000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:47000",
+          "kind": "area"
+        },
+        {
+          "pageId": "product:data-p-06",
+          "kind": "product"
+        },
+        {
+          "pageId": "ranking:certified-childcare-center-count-per-100k-0-5",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:childcare-services",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "childcare-services"
+      ]
+    },
+    {
+      "metricKey": "certified-childcare-center-education-cost-per-student",
+      "pageId": "ranking:certified-childcare-center-education-cost-per-student",
+      "title": "幼保連携型認定こども園教育費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010205",
+          "filters": {
+            "cdCat01": "#E10105"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010205",
+          "cdCat01": "#E10105"
+        },
+        "derived": false,
+        "configHash": "6676b3ecd2542baf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:certified-childcare-center-education-cost-per-student",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "charcoal-production",
+      "pageId": "ranking:charcoal-production",
+      "title": "木炭生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C3112"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C3112"
+        },
+        "derived": false,
+        "configHash": "3f505ad0683114b3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:charcoal-production",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cheese-consumption-expenditure",
       "pageId": "ranking:cheese-consumption-expenditure",
       "title": "チーズ消費支出額",
@@ -5826,6 +6352,17 @@
           "filters": {
             "cdCat01": "#L02415"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002070003",
+          "filters": {
+            "cdTab": "01",
+            "cdCat02": "03"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5834,8 +6371,32 @@
           "statsDataId": "0000010212",
           "cdCat01": "#L02415"
         },
-        "derived": false,
-        "configHash": "a4f90c32c5ae43ed"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0002070003",
+                "cdCat02": "03",
+                "cdTab": "01"
+              },
+              "axisRatio": {
+                "axis": "cat01",
+                "numeratorCodes": [
+                  "122"
+                ],
+                "denominatorCodes": [
+                  "059"
+                ]
+              },
+              "areaRemap": "kakei-capital-city"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "28f3b6d41ad283f7"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10021,166 +10582,6 @@
         "geographic-access",
         "labor-mobility"
       ]
-    },
-    {
-      "metricKey": "commuters-by-company-school-bus",
-      "pageId": null,
-      "title": "自宅外通勤・通学者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H730104"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020208",
-          "cdCat01": "H730104"
-        },
-        "derived": false,
-        "configHash": "48bd6e0c8dcfa3df"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:commuters-by-company-school-bus",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:regional-transport",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:commuters-by-company-school-bus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "commuters-by-other-means",
-      "pageId": null,
-      "title": "自宅外通勤・通学者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H730113"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020208",
-          "cdCat01": "H730113"
-        },
-        "derived": false,
-        "configHash": "03621f188c6f70bb"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:commuters-by-other-means",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:regional-transport",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:commuters-by-other-means",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "commuters-by-taxi",
-      "pageId": null,
-      "title": "自宅外通勤・通学者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H730112"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020208",
-          "cdCat01": "H730112"
-        },
-        "derived": false,
-        "configHash": "044ec4ed49be4c3e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:commuters-by-taxi",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:regional-transport",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:commuters-by-taxi",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "commuters-from-other-municipalities",
-      "pageId": null,
-      "title": "他市区町村からの通勤者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020206",
-          "filters": {
-            "cdCat01": "F2803"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020206",
-          "cdCat01": "F2803"
-        },
-        "derived": false,
-        "configHash": "1c26bd02ce5c9b0d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:commuters-from-other-municipalities",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-mobility",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:commuters-from-other-municipalities",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

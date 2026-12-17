@@ -32,7 +32,7 @@ EOF
 note_refresh_help(){
   cat <<EOF
   入り直す: $NOTE_REFRESH_COMMAND
-  (human_required と出たとき・ログイン自体が切れているときだけ --wait-human を付け、開いたブラウザで人がログインする)
+  (human_required と出たとき・ログイン自体が切れているときは、オーナーが npm run auth:recover -- note を実行し、開いたブラウザでログインする)
   入り直したあと、$NOTE_LAUNCH_COMMAND を起動し直す
 EOF
 }

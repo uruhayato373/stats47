@@ -35,7 +35,7 @@ export const DISTRICT_CHANGE_PRIMARY_METRIC_KEY =
 export const DISTRICT_CHANGE_CLASS_LABELS = [
   '維持・増加',
   '減少（半減未満）',
-  '半減以上',
+  '半減（1人以上が残る）',
   '1人未満（0人を除く）',
   '0人（原典値）',
 ] as const;
@@ -51,6 +51,10 @@ export const DISTRICT_CHANGE_POPULATION_BANDS = [
 export const DISTRICT_CHANGE_SENSITIVITY_TENTHS = [3, 4, 5, 6, 7] as const;
 /** 区画がこの数に満たない市区町村は、割合を参考値とし、比べる対象にしない。 */
 export const DISTRICT_CHANGE_MIN_COMPARABLE_MESHES = 20;
+/** またがる区画の人口が (行の人口 + またがる区画の人口) のこの割合 (%) 以上の市区町村は、参考値にする。 */
+export const DISTRICT_CHANGE_MAX_STRADDLING_SHARE = 20;
+/** 複数の市町村をまとめた原典コード。市区町村の比較の対象にしない。 */
+export const DISTRICT_CHANGE_NON_COMPARABLE_CODES: readonly string[] = ['07999'];
 /**
  * 定義 = 区分と検証の関数・配信定義・承認済み入力・生成スクリプト (リポジトリのルートからのパス)。
  * manifest の definitionSha256 はこの順に連結した本文の SHA-256。変更後に再生成していない生成物は監査が止める。
@@ -119,7 +123,7 @@ export interface GeoDistrictChangeMunicipality extends GeoDistrictChangeGroup {
   readonly straddlingPopulation2020: number;
   /** またがる区画の 2020 年人口 / (この行の人口 + またがる区画の人口)。この行に入っていない人口の目安。 */
   readonly straddlingPopulationShare2020: number | null;
-  /** 区画が 20 以上あり、割合を比べる対象にできるか。 */
+  /** 比べる対象にできるか。区画が 20 以上、またがる区画の人口割合が 20% 未満、複数市町村をまとめたコードではない。 */
   readonly comparable: boolean;
 }
 export interface GeoDistrictChangeBand {
@@ -134,6 +138,10 @@ export interface GeoDistrictChangeSensitivity {
   readonly ratio: number;
   readonly meshCount: number;
   readonly meshShare: number | null;
+  /** 線の下に入る区画の 2020 年人口。 */
+  readonly population2020: number;
+  /** 線の下に入る区画に住む 2020 年人口の割合 (主指標と同じ読み方)。 */
+  readonly populationShare: number | null;
 }
 export interface GeoDistrictChangeConservation {
   readonly parentMeshCount: number;
@@ -195,9 +203,12 @@ export interface GeoDistrictChangeNational {
   readonly sensitivityByArea: readonly {
     readonly areaCode: string;
     readonly meshShares: readonly (number | null)[];
+    readonly populationShares: readonly (number | null)[];
   }[];
-  /** 県別の「半分以下になる区画の割合」と「人口増減率」の順位相関 (スピアマン)。 */
+  /** 県別の「半分以下になる区画に住む人口の割合 (主指標)」と「人口増減率」の順位相関 (スピアマン)。 */
   readonly rankCorrelationWithPopulationChange: number;
+  /** 県別の「半分以下になる区画の割合」と「半分以下になる区画に住む人口の割合」の順位相関 (スピアマン)。 */
+  readonly rankCorrelationMeshVsPopulationShare: number;
 }
 
 export interface DistrictChangeSourceCell {
@@ -341,7 +352,7 @@ export function summarizeDistrictChange(
   const straddling = emptyGroup();
   const total = emptyGroup();
   const bands = DISTRICT_CHANGE_POPULATION_BANDS.map(() => [0, 0, 0] as [number, number, number]);
-  const sensitivity = DISTRICT_CHANGE_SENSITIVITY_TENTHS.map(() => 0);
+  const sensitivity = DISTRICT_CHANGE_SENSITIVITY_TENTHS.map(() => [0, 0] as [number, number]);
   const parents = new Set<string>();
   const ids = new Set<string>();
   let secrecyMeshCount2050 = 0;
@@ -399,7 +410,10 @@ export function summarizeDistrictChange(
     if (halved) band[1] += 1;
     band[2] += p2020;
     DISTRICT_CHANGE_SENSITIVITY_TENTHS.forEach((tenths, index) => {
-      if (districtChangeBelowRatio(p2020, p2050, tenths)) sensitivity[index]! += 1;
+      if (districtChangeBelowRatio(p2020, p2050, tenths)) {
+        sensitivity[index]![0] += 1;
+        sensitivity[index]![1] += p2020;
+      }
     });
   }
   return {
@@ -497,7 +511,12 @@ function municipalityRows(
         straddlingPopulation,
         group.population2020 + straddlingPopulation
       ),
-      comparable: group.meshCount >= DISTRICT_CHANGE_MIN_COMPARABLE_MESHES,
+      comparable:
+        group.meshCount >= DISTRICT_CHANGE_MIN_COMPARABLE_MESHES &&
+        // またがる区画の人口 / (行の人口 + またがる区画の人口) が 20% 以上 (整数で判定)
+        straddlingPopulation * 100 <
+          DISTRICT_CHANGE_MAX_STRADDLING_SHARE * (group.population2020 + straddlingPopulation) &&
+        !DISTRICT_CHANGE_NON_COMPARABLE_CODES.includes(code),
     };
   });
 }
@@ -547,8 +566,10 @@ function summaryOf(
     ),
     sensitivity: DISTRICT_CHANGE_SENSITIVITY_TENTHS.map((tenths, index) => ({
       ratio: tenths / 10,
-      meshCount: s.sensitivity[index]!,
-      meshShare: share(s.sensitivity[index]!, s.total.meshCount),
+      meshCount: s.sensitivity[index]![0],
+      meshShare: share(s.sensitivity[index]![0], s.total.meshCount),
+      population2020: unscale(s.sensitivity[index]![1]),
+      populationShare: share(s.sensitivity[index]![1], s.total.population2020),
     })),
     secrecyMeshCount2050: s.secrecyMeshCount2050,
     municipalityCount: s.municipalities.length,
@@ -790,7 +811,7 @@ export function summarizeDistrictChangeNational(
   const scaled = (value: number) => districtChangeScaled(value) ?? Number.NaN;
   const classes = DISTRICT_CHANGE_CLASS_LABELS.map(() => [0, 0, 0]);
   const bands = DISTRICT_CHANGE_POPULATION_BANDS.map(() => [0, 0, 0] as [number, number, number]);
-  const sensitivity = DISTRICT_CHANGE_SENSITIVITY_TENTHS.map(() => 0);
+  const sensitivity = DISTRICT_CHANGE_SENSITIVITY_TENTHS.map(() => [0, 0] as [number, number]);
   let meshCount = 0;
   let population2020 = 0;
   let population2050 = 0;
@@ -812,7 +833,8 @@ export function summarizeDistrictChangeNational(
       bands[index]![2] += scaled(row.population2020);
     });
     s.sensitivity.forEach((row, index) => {
-      sensitivity[index]! += row.meshCount;
+      sensitivity[index]![0] += row.meshCount;
+      sensitivity[index]![1] += scaled(row.population2020);
     });
   }
   const halved = classes[2]![0]! + classes[3]![0]! + classes[4]![0]!;
@@ -834,14 +856,16 @@ export function summarizeDistrictChangeNational(
     ),
     sensitivity: DISTRICT_CHANGE_SENSITIVITY_TENTHS.map((tenths, index) => ({
       ratio: tenths / 10,
-      meshCount: sensitivity[index]!,
-      meshShare: share(sensitivity[index]!, meshCount),
-      // 割合が高い順の上位 3 県。同じ値は県コード順。
+      meshCount: sensitivity[index]![0],
+      meshShare: share(sensitivity[index]![0], meshCount),
+      population2020: unscale(sensitivity[index]![1]),
+      populationShare: share(sensitivity[index]![1], population2020),
+      // 人口の割合が高い順の上位 3 県。同じ値は県コード順。
       topAreaCodes: [...details]
         .sort(
           (a, b) =>
-            (b.summary.sensitivity[index]!.meshShare ?? -1) -
-              (a.summary.sensitivity[index]!.meshShare ?? -1) ||
+            (b.summary.sensitivity[index]!.populationShare ?? -1) -
+              (a.summary.sensitivity[index]!.populationShare ?? -1) ||
             (a.areaCode < b.areaCode ? -1 : 1)
         )
         .slice(0, 3)
@@ -850,10 +874,15 @@ export function summarizeDistrictChangeNational(
     sensitivityByArea: details.map((detail) => ({
       areaCode: detail.areaCode,
       meshShares: detail.summary.sensitivity.map((row) => row.meshShare),
+      populationShares: detail.summary.sensitivity.map((row) => row.populationShare),
     })),
     rankCorrelationWithPopulationChange: districtChangeRankCorrelation(
-      details.map((detail) => detail.summary.halvedMeshShare ?? 0),
+      details.map((detail) => detail.summary.halvedPopulationShare2020 ?? 0),
       details.map((detail) => detail.summary.populationChangeRate ?? 0)
+    ),
+    rankCorrelationMeshVsPopulationShare: districtChangeRankCorrelation(
+      details.map((detail) => detail.summary.halvedMeshShare ?? 0),
+      details.map((detail) => detail.summary.halvedPopulationShare2020 ?? 0)
     ),
   };
 }
@@ -876,9 +905,9 @@ export function districtChangeComputedCaveats(
   const first = national.populationBands[0]!;
   const last = national.populationBands[national.populationBands.length - 1]!;
   return [
-    `県の並びは「半分以下」の線の引き方で入れ替わる。線を2020年人口の0.3〜0.7倍の間で動かすと、割合が最も高い県は${lines}になる。0.5倍の上位は${(main?.topAreaCodes ?? []).map(name).join('・')}で、最大・最小の県を1つに断定しない。県ごとの値は、県を選ぶと地図の下の感度の表で確かめられる`,
-    `全国では、人口が半分以下になる区画は区画の${percent(national.halvedMeshShare)}だが、そこに住んでいた2020年人口は全体の${percent(national.halvedPopulationShare2020)}。2020年の人口が${first.label}の区画では${percent(first.halvedMeshShare)}、${last.label}の区画では${percent(last.halvedMeshShare)}が半分以下になる`,
-    `半分以下になる区画の割合は県の人口増減率とは別の指標で、県の順位の相関係数（スピアマン）は${national.rankCorrelationWithPopulationChange.toFixed(2)}。割合が高いことを、人口減少率が高いことと読み替えない`,
+    `県の並びは「半分以下」の線の引き方で入れ替わる。線を2020年人口の0.3〜0.7倍の間で動かすと、そこに住む人口の割合が最も高い県は${lines}になる。0.5倍の上位は${(main?.topAreaCodes ?? []).map(name).join('・')}で、最大・最小の県を1つに断定しない。線の下に入れる区画は、1人未満になる区画を常に含む。県ごとの値は、県を選ぶと地図の下の感度の表で確かめられる`,
+    `全国では、人口が半分以下になる区画は区画の${percent(national.halvedMeshShare)}だが、そこに住んでいた2020年人口は全体の${percent(national.halvedPopulationShare2020)}。人口の少ない区画に変化が集まるためで、区画の割合を人口の割合と読み替えない。区画ごとの差は、2020年の年齢構成と、試算の手順（無居住化処理・市区町村の人口に合わせる総和調整）から出る。2020年の人口が${first.label}の区画では${percent(first.halvedMeshShare)}、${last.label}の区画では${percent(last.halvedMeshShare)}が半分以下になる`,
+    `県の順位と主指標には、半分以下になる区画に住む人口の割合（2020年人口）を使う。区画の割合との県の順位の相関係数（スピアマン）は${national.rankCorrelationMeshVsPopulationShare.toFixed(2)}で、区画の割合は人口の少ない区画の多さに左右されるため、並べ替えには使わない。人口の割合と県の人口増減率との順位の相関係数は${national.rankCorrelationWithPopulationChange.toFixed(2)}で、増減率が低い県ほど割合が高い傾向がある。ただし割合は県の増減率そのものではなく、半分以下になる区画に住む人口を数えた値で、人口減少率が高いことと読み替えない`,
   ];
 }
 
@@ -924,6 +953,7 @@ function isNational(value: unknown, meshes: number): value is GeoDistrictChangeN
       'sensitivity',
       'sensitivityByArea',
       'rankCorrelationWithPopulationChange',
+      'rankCorrelationMeshVsPopulationShare',
     ]) ||
     value.meshCount !== meshes ||
     districtChangeScaled(value.population2020) === null ||
@@ -933,6 +963,8 @@ function isNational(value: unknown, meshes: number): value is GeoDistrictChangeN
     !percentOrNull(value.halvedPopulationShare2020) ||
     typeof value.rankCorrelationWithPopulationChange !== 'number' ||
     Math.abs(value.rankCorrelationWithPopulationChange) > 1 ||
+    typeof value.rankCorrelationMeshVsPopulationShare !== 'number' ||
+    Math.abs(value.rankCorrelationMeshVsPopulationShare) > 1 ||
     !Array.isArray(value.classes) ||
     value.classes.length !== CLASS_COUNT ||
     !Array.isArray(value.populationBands) ||
@@ -967,6 +999,8 @@ function isNational(value: unknown, meshes: number): value is GeoDistrictChangeN
       count(row.meshCount) &&
       row.meshCount <= meshes &&
       percentOrNull(row.meshShare) &&
+      typeof row.population2020 === 'number' &&
+      percentOrNull(row.populationShare) &&
       Array.isArray(row.topAreaCodes) &&
       row.topAreaCodes.length === 3 &&
       new Set(row.topAreaCodes).size === 3 &&
@@ -979,15 +1013,19 @@ function isNational(value: unknown, meshes: number): value is GeoDistrictChangeN
     sensitivityValid &&
     record(main) &&
     main.meshCount === value.halvedMeshCount &&
+    main.populationShare === value.halvedPopulationShare2020 &&
     value.sensitivityByArea.length === PREFECTURE_COUNT &&
     value.sensitivityByArea.every(
       (row, index) =>
         record(row) &&
-        exactKeys(row, ['areaCode', 'meshShares']) &&
+        exactKeys(row, ['areaCode', 'meshShares', 'populationShares']) &&
         row.areaCode === PREFECTURE_AREA_CODES[index] &&
         Array.isArray(row.meshShares) &&
         row.meshShares.length === DISTRICT_CHANGE_SENSITIVITY_TENTHS.length &&
-        row.meshShares.every(percentOrNull)
+        row.meshShares.every(percentOrNull) &&
+        Array.isArray(row.populationShares) &&
+        row.populationShares.length === DISTRICT_CHANGE_SENSITIVITY_TENTHS.length &&
+        row.populationShares.every(percentOrNull)
     )
   );
 }

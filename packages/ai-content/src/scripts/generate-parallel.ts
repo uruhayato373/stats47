@@ -45,7 +45,7 @@ import "dotenv/config";
  *               19.7K → 13.1K、費用 $0.54 → $0.33。0 で無効化を試みる
  *   --cli-effort L : claude CLI に --effort L を渡す (既定 low・none で渡さない)。実測 (同一 prompt・Sonnet 5):
  *               既定 $0.54 / 148 秒 / output 19.7K → low $0.23 / 69 秒 / output 7.5K。生成物は監査・critic を通す
- *   --outbox  : staging ではなく git 公開 outbox (data/ai-content-staging/<key>.json) へ書く。
+ *   --outbox  : staging ではなく git 公開 outbox (contents/ai-content/<key>.json) へ書く。
  *               R2 creds を持たない環境 (クラウドセッション / Routine) はこちらを使い、
  *               develop へ push すると publish-ai-content.yml が gate → R2 → CDN purge まで実行する
  *   --out     : staging dir (default .local/r2 = push ツールの固定ルート)。配下に app/ranking/<key>/ai-content.json
@@ -136,7 +136,7 @@ interface Options {
   keys: string[] | null;
   /** ゲート落ち / JSON 崩れ時に同じ prompt でやり直す回数 (0 = 再試行しない) */
   retries: number;
-  /** true なら git 公開 outbox (data/ai-content-staging/<key>.json) へ書く (R2 creds 不要の公開経路) */
+  /** true なら git 公開 outbox (contents/ai-content/<key>.json) へ書く (R2 creds 不要の公開経路) */
   outbox: boolean;
   /** CI 用の機械可読 run report (本文は含めない) */
   reportPath: string | null;
@@ -486,12 +486,12 @@ function writeStaging(outDir: string, row: AiContentSnapshotRow): string {
 }
 
 /**
- * git 公開 outbox (`data/ai-content-staging/<rankingKey>.json`) へ書き出す。
+ * git 公開 outbox (`contents/ai-content/<rankingKey>.json`) へ書き出す。
  *
  * R2 creds を持たない実行環境 (クラウドセッション / Routine) から公開へ届けるための経路。
  * develop に push すると publish-ai-content.yml が gate → R2 push → CDN purge → outbox 削除
  * まで自動実行する。**パスは階層化せずフラット**にすること (workflow の検出 glob が
- * `data/ai-content-staging/*.json` なので、`app/ranking/<key>/` 配下に置くと拾われない)。
+ * `contents/ai-content/*.json` なので、`app/ranking/<key>/` 配下に置くと拾われない)。
  */
 function writeOutbox(row: AiContentSnapshotRow): string {
   const dir = path.join(PROJECT_ROOT, datasetDir("ai-content.staging"));

@@ -344,42 +344,52 @@ async function runApplyUi(argv) {
 
 /**
  * login [--if-expired] [--wait]
- *   --if-expired: 専用プロファイルの認証 cookie が有効なら開かずに終わる (土曜の取得の最初に呼ぶ)
- *   --wait      : 開いた Chrome が閉じられるまで最大 10 分待ち、閉じたあとに認証 cookie を確かめて exit code で返す
- * パスワード・2 段階認証は人が通す (自動入力しない)。cookie は名前と期限だけを読む。
+ *   --if-expired: 取得と同じ経路で Search Console を開けるなら、ログインの窓を開かずに終わる (土曜の取得の最初に呼ぶ)
+ *   --wait      : 開いた Chrome が閉じられるまで最大 10 分待ち、閉じたあとに同じ経路で確かめて exit code で返す
+ * パスワード・2 段階認証は人が通す (自動入力しない)。判定は認証 cookie の有無ではなく gsc-login-probe.mjs の実際の確認で行う
+ * (cookie は期限内でも入れないことがある。2026-12-05・12-12 は cookie だけで ok と判定し、窓を開かずに取得が落ちた)。
  */
 async function runLogin() {
   const { spawn } = await import("node:child_process");
   const { PROFILE_DIR } = await import("../../../packages/ops/src/google-admin/browser-context.mjs");
-  const { runPreflight } = await import("../../../packages/ops/src/measurement/session-preflight.mjs");
-  const { gscSession, profileOpen, waitForProfileClosed } = await import("../../../packages/ops/src/google-admin/login-wait.mjs");
+  const { probeGscLogin } = await import("../../../packages/ops/src/measurement/gsc-login-probe.mjs");
+  const { needsGscLogin, waitForProfileClosed } = await import("../../../packages/ops/src/google-admin/login-wait.mjs");
+  const { recordAuthEvent } = await import("../../../packages/ops/src/measurement/auth-events.mjs");
   const argv = process.argv.slice(3);
-  const check = () => gscSession(runPreflight({ root: PROJECT_ROOT }));
+  const check = async (kind) => {
+    const probe = await probeGscLogin({ root: PROJECT_ROOT });
+    recordAuthEvent(PROJECT_ROOT, { source: "gsc", kind, outcome: probe.status, by: kind === "login" ? "human" : undefined });
+    return probe;
+  };
   if (argv.includes("--if-expired")) {
-    const before = check();
-    if (before.usable) { console.log(JSON.stringify({ source: "gsc", status: "ok", state: before.state, opened: false })); return; }
-    if (profileOpen(PROFILE_DIR)) { console.log(JSON.stringify({ source: "gsc", status: "profile_open", reason: "専用プロファイルの Chrome が開いたまま。閉じてから取り直す" })); process.exit(1); }
+    const before = await check("verify");
+    if (!needsGscLogin(before.status)) {
+      console.log(JSON.stringify({ source: "gsc", status: before.status, reason: before.reason, opened: false }));
+      if (before.status !== "ok") process.exit(1);
+      return;
+    }
     const { notify } = await import("../../../packages/ops/src/measurement/refresh-session.mjs");
     notify("Google (GSC) のログインが切れています。開いた Chrome でログインし、Cmd+Q で閉じてください (10 分待ちます)");
   }
   fs.mkdirSync(PROFILE_DIR, { recursive: true });
   console.log("素の Chrome (automation 非接続) を専用プロファイルで開きます。");
   console.log("1. 開いたウィンドウで Google にログイン (stats47 のアカウント)");
-  console.log("2. analytics.google.com が表示できることを確認");
-  console.log("3. その Chrome を完全に終了 (Cmd+Q。ウィンドウを閉じるだけでは終了しない)");
-  console.log("4. 入れたかの確認: `node packages/ops/src/measurement/gsc-login-probe.mjs` (取得と同じ経路で確かめる)");
-  console.log("   `npm run google-admin:audit-ui` は実行しない (専用プロファイルの認証 cookie が消える。GOOGLE-ADMIN-PROFILE-WIPE-01)\n");
+  console.log("2. Search Console で stats47.jp が表示できることを確認");
+  console.log("3. その Chrome を完全に終了 (Cmd+Q。ウィンドウを閉じるだけでは終了しない)\n");
   spawn(
     "open",
     ["-na", "Google Chrome", "--args", `--user-data-dir=${PROFILE_DIR}`, "--no-first-run", "--no-default-browser-check", "https://accounts.google.com/"],
     { detached: true, stdio: "ignore" },
   ).unref();
-  if (!argv.includes("--wait")) return;
+  if (!argv.includes("--wait")) {
+    console.log("閉じたあとの確認: `npm run auth:verify -- gsc` (取得と同じ経路で確かめる)");
+    return;
+  }
   console.log("Chrome の終了を待ちます (最大 10 分)。");
   const waited = await waitForProfileClosed(PROFILE_DIR);
-  const after = check();
-  console.log(JSON.stringify({ source: "gsc", status: after.usable ? "ok" : waited === "closed" ? "not_logged_in" : waited, state: after.state, opened: true }));
-  if (!after.usable) process.exit(1);
+  const after = waited === "closed" ? await check("login") : { status: waited, reason: "Chrome が開かれないか、閉じられなかった" };
+  console.log(JSON.stringify({ source: "gsc", status: after.status, reason: after.reason, opened: true }));
+  if (after.status !== "ok") process.exit(1);
 }
 
 async function main() {

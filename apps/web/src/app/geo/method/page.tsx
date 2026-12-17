@@ -7,14 +7,14 @@ import { PanelGrid } from '@/components/layout/PageShell';
 import { SectionHeader } from '@/components/section';
 import { SurfaceCard, SurfaceSection } from '@/components/surface';
 
-import { GeoAnalysisTracker } from '@/features/geo-analysis';
+import { GeoAnalysisTracker, toGeoReaderTerms } from '@/features/geo-analysis';
 
 import { navSurfaceProps } from '@/lib/analytics/events';
 
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'GeoAI地域分析の方法・限界',
+  title: '地域分析の方法・限界',
   description:
     '人口メッシュ、地価地点、洪水ポリゴン、駅代表点をどう重ね、何を判定できないのかを分析別に説明します。',
   alternates: { canonical: '/geo/method' },
@@ -59,7 +59,7 @@ export default function GeoMethodPage() {
             <ol className="mt-3 space-y-2 text-sm leading-relaxed text-muted-foreground">
               {analysis.spatialOperations.map((operation, index) => (
                 <li key={operation}>
-                  {index + 1}. {operation}
+                  {index + 1}. {toGeoReaderTerms(operation)}
                 </li>
               ))}
             </ol>
@@ -81,7 +81,7 @@ export default function GeoMethodPage() {
               <h3 className="text-sm font-bold">{analysis.title}</h3>
               <ul className="mt-2 space-y-2 text-sm leading-relaxed text-muted-foreground">
                 {analysis.caveats.map((caveat) => (
-                  <li key={caveat}>・{caveat}</li>
+                  <li key={caveat}>・{toGeoReaderTerms(caveat)}</li>
                 ))}
               </ul>
             </div>
@@ -90,12 +90,12 @@ export default function GeoMethodPage() {
       </SurfaceSection>
 
       <SurfaceSection className="mt-6">
-        <SectionHeader title="再現可能性の契約" hideRule />
+        <SectionHeader title="同じ結果を確かめられるようにしていること" hideRule />
         <ul className="mt-3 space-y-2 text-sm leading-relaxed text-muted-foreground">
           <li>・入力データの名称、版、ライセンス、取得元を保存する</li>
-          <li>・空間判定と集計は決定的コードで実行し、AIに計算させない</li>
-          <li>・47都道府県のcoverageと欠損を検査し、欠損を0として扱わない</li>
-          <li>・派生snapshotとSNS画像に入力SHAを記録する</li>
+          <li>・空間の判定と集計は、同じ入力なら必ず同じ結果になるプログラムで行い、AIに計算させない</li>
+          <li>・47都道府県がそろっているかと値の欠けを検査し、欠けた値を0として扱わない</li>
+          <li>・集計結果とSNS画像に、使った入力ファイルの指紋（SHA-256）を記録する</li>
         </ul>
         <div className="mt-4 flex flex-wrap gap-5 text-sm">
           <Link className="font-medium text-primary underline" href="/geo/compare">

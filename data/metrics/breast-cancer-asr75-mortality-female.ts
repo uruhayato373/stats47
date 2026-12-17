@@ -25,7 +25,7 @@ export const breastCancerAsr75MortalityFemale: MetricConfig = {
         "valueColumn": "部位コード02112(乳房)・性別=女の年別列(1995〜2024)",
         "dataYear": "1995〜2024年",
         "accessedAt": "2026-10-08",
-        "extraction": "ダウンロードページから xls の直リンクを解決して取得→OLE2/BIFF8 を依存なしで読む(.claude/scripts/data/lib/read-xls.mjs)→シート asr75 の部位コード02112×性別=女の47都道府県を年別に抽出→小数第2位に丸め。抽出スクリプト: .claude/scripts/data/fetch-cancer-asr75-breast.mjs",
+        "extraction": "ダウンロードページから xls の直リンクを解決して取得→OLE2/BIFF8 を依存なしで読む(packages/ops/src/data/lib/read-xls.mjs)→シート asr75 の部位コード02112×性別=女の47都道府県を年別に抽出→小数第2位に丸め。抽出スクリプト: .claude/scripts/data/fetch-cancer-asr75-breast.mjs",
         "verification": "47県×30年に欠測なし/同ブックの順位表シート asr75rank と全年・47県の値と並びが一致(誤差1e-6)/全国値が各年の県別最小〜最大の範囲内かつ県単純平均との差10%以内",
         "restore": "node .claude/scripts/data/fetch-cancer-asr75-breast.mjs で xls を再取得し同じ抽出・検算を再現できる",
       },

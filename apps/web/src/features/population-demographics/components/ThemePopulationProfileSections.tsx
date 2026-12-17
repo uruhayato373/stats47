@@ -8,8 +8,8 @@ import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 
 import { PROFILE_KEYS } from '../lib/population-profile-view';
 
-import { ThemeMigrationDemographicsClient } from './ThemeMigrationDemographicsClient';
-import { ThemePopulationPartitionClient } from './ThemePopulationPartitionClient';
+import { ThemeMigrationDemographicsClientLazy } from './ThemeMigrationDemographicsClientLazy';
+import { ThemePopulationPartitionClientLazy } from './ThemePopulationPartitionClientLazy';
 
 async function loadProfile(key: string): Promise<PopulationCoreProfile | null> {
   try {
@@ -30,7 +30,7 @@ function Unavailable({ title }: { title: string }) {
 export async function ThemeMigrationDemographicsSection() {
   const snapshot = await loadProfile(PROFILE_KEYS.migration);
   return snapshot?.kind === 'interprefecture-migration-demographics' ? (
-    <ThemeMigrationDemographicsClient snapshot={snapshot} />
+    <ThemeMigrationDemographicsClientLazy snapshot={snapshot} />
   ) : (
     <Unavailable title="年齢・男女別の県間移動" />
   );
@@ -38,7 +38,7 @@ export async function ThemeMigrationDemographicsSection() {
 export async function ThemeSingleHouseholdsSection() {
   const snapshot = await loadProfile(PROFILE_KEYS.households);
   return snapshot?.kind === 'single-households-demographics' ? (
-    <ThemePopulationPartitionClient snapshot={snapshot} />
+    <ThemePopulationPartitionClientLazy snapshot={snapshot} />
   ) : (
     <Unavailable title="ひとり暮らし世帯の男女・年齢構成" />
   );
@@ -46,7 +46,7 @@ export async function ThemeSingleHouseholdsSection() {
 export async function ThemeFiveYearResidenceSection() {
   const snapshot = await loadProfile(PROFILE_KEYS.residence);
   return snapshot?.kind === 'five-year-residence' ? (
-    <ThemePopulationPartitionClient snapshot={snapshot} />
+    <ThemePopulationPartitionClientLazy snapshot={snapshot} />
   ) : (
     <Unavailable title="5年前にはどこに住んでいたか" />
   );

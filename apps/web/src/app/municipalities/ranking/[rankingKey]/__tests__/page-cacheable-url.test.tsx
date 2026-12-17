@@ -126,7 +126,9 @@ describe('市区町村ランキング全国版のページ', () => {
     expect(html).not.toContain('51位');
     expect(html).toContain('data-testid="national-map"');
     expect(html).not.toContain('data-testid="prefecture-map"');
-    expect(html).toContain('120件中 上位50件');
+    // 見えているのは 10 件なので、開くと出る件数はボタンに書く (#1364)
+    expect(html).toContain('全120市区町村');
+    expect(html).toContain('上位50件まで見る');
   });
 
   // 題が「ランキング」のページなので、地図と表を 1 つの枠で最初に出し、分布の要点はその後に置く
@@ -170,6 +172,21 @@ describe('市区町村ランキング全国版のページ', () => {
     expect(summary).toContain('中央値');
     expect(summary).toContain('href="/areas/01000/cities/10000"');
     expect(summary).toContain('href="/areas/02000/cities/10119"');
+  });
+
+  it('表のどの行にも県名を小さく添える (名前だけではどこの自治体か分からない。#1362)', async () => {
+    vi.mocked(isMunicipalityPrefectureRankingKey).mockReturnValue(false);
+    const html = await renderPage();
+    expect(html).toContain('<small>北海道</small>');
+  });
+
+  it('最下位が同じ値で並ぶときは、ほかに何市区町村が同順位かを書く', async () => {
+    vi.mocked(isMunicipalityPrefectureRankingKey).mockReturnValue(false);
+    const tied = values.map((row) => (row.rank > 117 ? { ...row, value: 0, rank: 118 } : row));
+    vi.mocked(readMunicipalityRanking).mockResolvedValue({ item, values: { ...snapshot, values: tied } });
+    const html = await renderPage();
+    expect(html).toContain('118位');
+    expect(html).toContain('ほか2市区町村が同順位');
   });
 
   it('県別ページがある指標だけ、右レールの県チップを県別のパスへ結ぶ', async () => {

@@ -277,16 +277,38 @@ export type CalculationFormula =
 /**
  * `MetricConfig.supplementalSources` の 1 件。軸の pin だけを持つ単発クエリに限る。
  * 年によって都道府県が分類軸に入っている表 (海面漁業生産統計の年次表など) は `areaAxis` で写像する。
+ * 実数だけを載せる表から率を作るときは `axisRatio` (同じ軸の分子と分母の比。小数 1 桁に丸める)。
+ * 年齢階級・各歳のように総数コードが無い区分の合計は `axisSum` (同じ軸のコードを足す。全コード欠測の地域は欠測のまま)。
  */
 export interface SupplementalSource {
   /** 補完側の値を採る年 (4 桁) */
   years: readonly number[];
   source: Pick<
     EstatSource,
-    'kind' | 'statsDataId' | 'cdCat01' | 'cdCat02' | 'cdCat03' | 'cdCat04' | 'cdCat05' | 'cdTab' | 'areaAxis' | 'displayName' | 'url'
+    'kind' | 'statsDataId' | 'cdCat01' | 'cdCat02' | 'cdCat03' | 'cdCat04' | 'cdCat05' | 'cdTab' | 'areaAxis' | 'axisSum' | 'axisRatio' | 'timeScope' | 'displayName' | 'url'
   >;
   /** 主出典で足りない理由 (監査で読む説明) */
   reason: string;
+  /**
+   * 補完側の原単位 → `config.unit` の換算倍率 (`10^k`)。主出典の `valueScale` と同じ意味。
+   * 未宣言なら主出典と同じ倍率を引き継ぐ (補完の表が主出典と同じ原単位のとき)。
+   * 補完の表だけ原単位が違うとき (主は千円・補完は円など) に宣言する。
+   */
+  valueScale?: number;
+  /**
+   * この補完を当てる対象。未宣言なら都道府県と市区町村の両方。
+   * 市区町村も持つ指標で、補完の表が都道府県の値しか持たないときは `['prefecture']` にする
+   * (宣言しないと市区町村の一部の年だけ補完の表の行が混ざらずに年が欠ける)。
+   */
+  entities?: readonly ('prefecture' | 'city')[];
+  /**
+   * 県庁所在市の値を都道府県へ写す方式。社会・人口統計体系の家計・物価の指標 (Ｌ 家計) は県庁所在市の値を
+   * 都道府県コードに載せているので、補完の表 (市単位) も同じに揃える。都道府県にならない市 (川崎・堺など) は捨てる。
+   * - `kakei-capital-city`: 家計調査の地域コード (原則 NN003、福岡市は 40004)
+   * - `capital-city-code`: 市区町村コード 5 桁 (消費者物価指数など。13100 = 東京都区部)
+   * 補完は都道府県にだけ当てる (`entities: ['prefecture']` と併せて宣言する)。
+   */
+  areaRemap?: 'kakei-capital-city' | 'capital-city-code';
 }
 
 /**

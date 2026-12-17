@@ -90,7 +90,7 @@ export function verifyTsunamiIntermediate(value) {
   return value;
 }
 export async function buildTsunamiBundle(options) {
-  const computed = await computeTsunamiExposure(options),
+  const computed = /** @type {any[]} */ (await computeTsunamiExposure(options)),
     generatedAt = new Date().toISOString();
   const snapshot = {
     schemaVersion: 1,
@@ -116,7 +116,7 @@ export async function buildTsunamiBundle(options) {
       conservationChecks: 5,
     })),
   };
-  assertTsunamiVerification(verification, snapshot);
+  assertTsunamiVerification(verification, /** @type {any} */ (snapshot));
   const files = new Map(),
     store = (key, value) => {
       const body = JSON.stringify(value) + '\n';
@@ -188,7 +188,7 @@ async function main() {
     Object.values(options).every(Boolean),
     'Three source directories required'
   );
-  const bundle = await buildTsunamiBundle(options);
+  const bundle = /** @type {any} */ (await buildTsunamiBundle(options));
   const output = option('--output-dir'),
     writeLocal = args.includes('--write-local');
   assert.ok(

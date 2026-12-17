@@ -15,8 +15,8 @@ import { datasetDir } from "../../../../config/datasets.mjs";
 import { routeCpuMetrics } from "./route-cpu.mjs";
 
 const PROJECT_ROOT = resolve(fileURLToPath(import.meta.url), "..", "..", "..", "..", "..");
-const STATE_DIR = join(PROJECT_ROOT, datasetDir("cloudflare.cost-snapshots"));
-const SNAPSHOTS_DIR = join(STATE_DIR, "snapshots");
+// 日次の生 JSON は git 管理外の data/cloudflare/live/snapshots/ (正本は R2 state/cloudflare/snapshots/)
+const SNAPSHOTS_DIR = join(PROJECT_ROOT, datasetDir("cloudflare.snapshots"));
 const BUDGETS_PATH = join(
   PROJECT_ROOT,
   `${datasetDir("improvement.budgets")}/cloudflare-cost-improvement/budgets-daily.json`,

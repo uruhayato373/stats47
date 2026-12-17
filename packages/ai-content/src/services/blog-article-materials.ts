@@ -11,6 +11,7 @@
  * 正典: .claude/rules/blog-quality-standards.md「書く前の材料」
  */
 import { REGIONS, fetchPrefectures } from "@stats47/area";
+import { getMetricConfig, listAllMetrics, type MetricConfig } from "@stats47/data-configs";
 
 import { buildRegionRankText } from "./prompts/region-rank-text";
 import type { GroundTruthMetric, GroundTruthRow } from "./prompts/blog-article-prompt";
@@ -127,9 +128,54 @@ function pairMaterials(a: GroundTruthMetric, b: GroundTruthMetric): string {
   ].join("\n");
 }
 
+/** 家計調査の品目コードのうち、同じ小分類かを決める先頭の桁数 (例: 01053 = 大豆加工品) */
+const KAKEI_GROUP_DIGITS = 5;
+
+function kakeiItemCode(config: MetricConfig): string | null {
+  if (config.source.kind !== "kakei-chousa") return null;
+  const code = (config.source as { filter?: { cdCat01?: unknown } }).filter?.cdCat01;
+  return typeof code === "string" && /^\d{9}$/.test(code) ? code : null;
+}
+
+/**
+ * 指標の定義と注記 (台帳の subtitle・description・note)。家計調査なら、同じ小分類の別の品目名も渡す。
+ * 書き手は台帳を読まないので、渡さないと期間や対象 (「10〜11月の月平均」など) を落とし、
+ * 別に集計されている品目を内訳の例に挙げる (油揚げを「他の大豆製品」の例にした・2026-12-06)。
+ */
+export function definitionMaterials(config: MetricConfig | undefined, all: readonly MetricConfig[]): string {
+  if (!config) return "";
+  const lines = [config.subtitle, config.description, config.note]
+    .filter((text): text is string => Boolean(text?.trim()))
+    .map((text) => `- ${text.trim()}`);
+  const code = kakeiItemCode(config);
+  if (code) {
+    const siblings = new Set(
+      all
+        .filter((other) => {
+          const otherCode = kakeiItemCode(other);
+          return otherCode && otherCode !== code && otherCode.startsWith(code.slice(0, KAKEI_GROUP_DIGITS));
+        })
+        .map((other) => other.title.replace(/(消費支出額|購入数量|消費量)$/, "")),
+    );
+    if (siblings.size > 0) {
+      lines.push(
+        code.endsWith("0000")
+          ? `- この指標は次の品目などの合計です: ${[...siblings].join("、")}`
+          : `- 次の品目は別に集計されています。この指標の中身や例として書きません: ${[...siblings].join("、")}`,
+      );
+    }
+  }
+  if (lines.length === 0) return "";
+  return [`## ${config.title}の定義と注記 (対象・期間・分母は記事の前半に書きます)`, ...lines].join("\n");
+}
+
 /** 記事の材料の節。指標ごとの材料と、2 指標なら重なりを返す */
 export function buildArticleMaterials(metrics: readonly GroundTruthMetric[]): string {
-  const sections = metrics.map((m) => metricMaterials(m, m.readerLabel ?? m.label));
+  const all = listAllMetrics();
+  const sections = metrics.flatMap((m) => [
+    definitionMaterials(getMetricConfig(m.rankingKey), all),
+    metricMaterials(m, m.readerLabel ?? m.label),
+  ]);
   if (metrics.length >= 2) sections.push(pairMaterials(metrics[0], metrics[1]));
   return sections.filter(Boolean).join("\n\n");
 }

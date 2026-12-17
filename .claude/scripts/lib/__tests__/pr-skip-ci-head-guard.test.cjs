@@ -20,7 +20,7 @@ const quality = yaml.load(qualityText);
 
 test("見張り役は pull_request_target を使わず、PR のコードを checkout せず、起動に必要な権限だけを持つ", () => {
   assert.equal(guard.on.pull_request_target, undefined, "公開リポジトリでは GitHub が既定で止める (2026-12-02〜)。startup_failure の run を積む");
-  assert.deepEqual(Object.keys(guard.jobs), ["redispatch-approval-required"]);
+  assert.deepEqual(Object.keys(guard.jobs), ["redispatch-approval-required", "redispatch-skip-ci-head"]);
   assert.doesNotMatch(guardText, /actions\/checkout/);
   assert.deepEqual(guard.permissions, { actions: "write", contents: "read", "pull-requests": "read" });
 });
@@ -39,8 +39,47 @@ test("品質チェックは workflow_dispatch でも PR の値を inputs から�
 test("承認待ちで完了した品質チェックを workflow_run で受ける", () => {
   const on = guard.on.workflow_run;
   assert.ok(on, "workflow_run が無い (GITHUB_TOKEN の push では pull_request_target の run が作られない)");
-  assert.deepEqual(on.workflows, [quality.name], "品質チェックの workflow 名と一致させる");
+  assert.ok(on.workflows.includes(quality.name), "品質チェックの workflow 名と一致させる");
   assert.deepEqual(on.types, ["completed"]);
+});
+
+// 先頭が skip 指定の記録コミットのときは pull_request の run が作られず、承認待ちの workflow_run も出ない
+// (CI-SKIPCI-HEAD-BLOCKS-PR-01)。記録コミットを書く workflow の完了を受けて、同じ head で品質チェックを起動し直す。
+function recordingWorkflowNames() {
+  const dir = path.join(ROOT, ".github/workflows");
+  const names = [];
+  for (const file of fs.readdirSync(dir).sort()) {
+    if (!file.endsWith(".yml") || file === "pr-skip-ci-head-guard.yml") continue;
+    const text = fs.readFileSync(path.join(dir, file), "utf8");
+    if (/\[skip ci\]/.test(text) && /git push/.test(text)) names.push(yaml.load(text).name);
+  }
+  return names;
+}
+
+test("skip 指定の記録コミットを push する workflow は、すべて見張り役の workflow_run の対象に入っている", () => {
+  const listed = new Set(guard.on.workflow_run.workflows);
+  const recording = recordingWorkflowNames();
+  assert.ok(recording.length > 0, "走査が空 (検出条件が壊れている)");
+  const missing = recording.filter((name) => !listed.has(name));
+  assert.deepEqual(missing, [], "記録コミットを書く workflow を一覧へ足す (足さないと先頭を奪われても品質チェックが起動しない)");
+  // 一覧に残った名前が実在しない workflow だと、改名したときに黙って効かなくなる
+  const all = new Set(fs.readdirSync(path.join(ROOT, ".github/workflows")).filter((f) => f.endsWith(".yml"))
+    .map((f) => yaml.load(fs.readFileSync(path.join(ROOT, ".github/workflows", f), "utf8")).name));
+  assert.deepEqual([...listed].filter((name) => !all.has(name)), [], "一覧に実在しない workflow 名がある");
+});
+
+test("skip 指定の先頭は、同じ SHA に品質チェックの run が無いときだけ起動し直す (権限は広げない)", () => {
+  const job = guard.jobs["redispatch-skip-ci-head"];
+  assert.ok(job.if.includes("github.event.workflow_run.head_repository.full_name == github.repository"));
+  assert.ok(job.if.includes(`github.event.workflow_run.name != '${quality.name}'`), "品質チェック自身の完了では動かない (連鎖しない)");
+  assert.equal(job.concurrency["cancel-in-progress"], false, "判定を 1 本ずつ行う");
+  const run = job.steps.map((step) => step.run ?? "").join("\n");
+  assert.match(run, /pulls\?state=open&base=main&head=\$\{REPO%%\/\*\}:develop/);
+  assert.match(run, /commits\/\$PR_HEAD" --jq '\.commit\.message' \| grep -qiE/, "先頭のメッセージが skip 指定か確かめる");
+  assert.match(run, /workflows\/pr-quality-check\.yml\/runs\?head_sha=\$\{PR_HEAD\}/, "先頭の SHA の run の有無を見る");
+  assert.match(run, /if \[ "\$RUNS" != "0" \]; then/, "run が既にあれば起動しない");
+  assert.match(run, /gh workflow run pr-quality-check\.yml --repo "\$REPO" --ref develop -f pr_number="\$PR_NUMBER" -f base_sha="\$BASE_SHA"/);
+  assert.doesNotMatch(run, /\$\{\{/, "式を run の中へ展開しない (env 経由のみ)");
 });
 
 test("起動し直すのは pull_request 由来・承認待ち・develop・同じリポジトリの run だけ", () => {

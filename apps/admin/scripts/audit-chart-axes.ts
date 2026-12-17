@@ -10,7 +10,7 @@ import { statsR2Key } from '../../../packages/r2-storage/mirror/r2-keys.mjs';
  *   - source.json の形 (config/schema/blog.chart-source.schema.json)
  *   - axes があり、proof=values の軸は全点が観測値で再現できる (matchScatterAxis)
  *   - 図が共通の型の画像になっている / 暗い版がある
- *   - ランキングと地図の図は、記事の点データが指標の今の値と同じか (stale-value)。指標を直しても記事の図は
+ *   - ランキングと地図の図は記事の点データが、折れ線は県名・47 県の平均などの線が、指標の今の値と同じか (stale-value)。指標を直しても記事の図は
  *     公開時の写しのままなので、ここで見つけて是正キューの data-refresh へ入れる
  *
  * Usage:
@@ -24,6 +24,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 import { datasetDir } from '../../../config/datasets.mjs';
+import { PREFECTURE_COUNT, isNationalAreaCode, to2DigitPrefCode } from '../../../packages/area/src/utils/area-code';
 import { prefectureShortName } from '../../../packages/area/src/utils/prefecture-short-name';
 import { R2_PUBLIC_BASE_URL } from '../../../packages/types/mirror/site-config.cjs';
 import { chartSourceShapeErrors } from '../../../packages/svg-builder/src/lint/chart-source-schema.mjs';
@@ -39,7 +40,7 @@ const NO_WRITE = args.includes('--no-write');
 const CONCURRENCY = 6;
 
 export type ChartAxesIssue = 'no-data' | 'no-source' | 'bad-shape' | 'no-axes' | 'axis-mismatch' | 'not-type' | 'no-dark' | 'broken-label';
-/** 記事の図の値が指標の今の値と違う */
+/** 記事の図の値が指標の今の値と違う。year は図の年 (折れ線は値の違う線の名前) */
 export type StaleChart = { slug: string; base: string; rankingKey: string; year: string };
 
 const fetchText = async (url: string) => {
@@ -98,6 +99,44 @@ export function rankedChartsOf(markdown: string) {
   return [...new Set([...markdown.matchAll(/data\/([\w-]+)\.svg/g)].map((m) => m[1]))].filter((b) => !/scatter|-dark$|-ig$|-mobile$/.test(b));
 }
 
+type ObservedRow = { yearCode: string; areaCode: string; value: number | null };
+type LinePoint = { year: string; value: number };
+
+/** 折れ線の名前が指す値の作り方。県名、または 47 県の平均・合計・中央値だけを照らす (「各年の1位」などは null) */
+export function lineValueOf(label: string, rows: ObservedRow[]): ((year: string) => number | undefined) | null {
+  const byYear = new Map<string, { code: string; value: number }[]>();
+  for (const r of rows) {
+    if (r.value === null || isNationalAreaCode(r.areaCode)) continue;
+    const year = r.yearCode.slice(0, 4);
+    if (!byYear.has(year)) byYear.set(year, []);
+    byYear.get(year)!.push({ code: to2DigitPrefCode(r.areaCode), value: r.value });
+  }
+  const code = shortToCode.get(label.replace(/[（(].*$/, '').trim());
+  if (code) return (year) => byYear.get(year)?.find((r) => r.code === code)?.value;
+  const of47 = (fn: (values: number[]) => number) => (year: string) => {
+    const values = byYear.get(year)?.map((r) => r.value).sort((x, y) => x - y);
+    return values?.length === PREFECTURE_COUNT ? fn(values) : undefined;
+  };
+  if (!/^(?:47\s*都道府県|単純)/.test(label)) return null;
+  if (/平均/.test(label)) return of47((v) => v.reduce((sum, x) => sum + x, 0) / PREFECTURE_COUNT);
+  if (/合計/.test(label)) return of47((v) => v.reduce((sum, x) => sum + x, 0));
+  if (/中央値/.test(label)) return of47((v) => v[(PREFECTURE_COUNT - 1) / 2]);
+  return null;
+}
+
+/** 折れ線の点が、指標の同じ年の値を再現しない線の名前。指標に無い年は照らさない */
+export function staleLinesOf(series: { label?: string; data?: unknown }[], rows: ObservedRow[]) {
+  return series.flatMap(({ label, data }) => {
+    const valueAt = label ? lineValueOf(label, rows) : null;
+    if (!valueAt || !Array.isArray(data)) return [];
+    const points = (data as { year?: unknown; value?: unknown }[]).filter((p): p is LinePoint => p.year !== undefined && typeof p.value === 'number')
+      .map((p) => ({ code: String(p.year).slice(0, 4), value: p.value }));
+    const observed = new Map(points.flatMap((p) => { const v = valueAt(p.code); return v === undefined ? [] : [[p.code, v] as const]; }));
+    const comparable = points.filter((p) => observed.has(p.code));
+    return comparable.length >= 2 && !reproducesValues(comparable, observed) ? [label!] : [];
+  });
+}
+
 /** ランキング・地図の点データが、書かれた年の指標の値を今も再現するか。照らせない図は null */
 async function staleChart(slug: string, base: string): Promise<StaleChart | null> {
   const sourceText = await blogFile(slug, `data/${base}.source.json`);
@@ -105,6 +144,10 @@ async function staleChart(slug: string, base: string): Promise<StaleChart | null
   if (!sourceText || !dataText) return null;
   const source = JSON.parse(sourceText), data = JSON.parse(dataText);
   const rankingKey = source.rankingKey ?? source.metricKey;
+  if (Array.isArray(data?.series) && typeof rankingKey === 'string' && !/[+|]/.test(rankingKey)) {
+    const lines = staleLinesOf(data.series, ((await valuesOf(rankingKey)) ?? []) as ObservedRow[]);
+    return lines.length ? { slug, base, rankingKey, year: lines.join('・') } : null;
+  }
   const year = String(source.year ?? '');
   if (!['ranking', 'metric'].includes(source.kind) || typeof rankingKey !== 'string' || /[+|]/.test(rankingKey) || !/^\d{4}$/.test(year)) return null;
   const raw = (Array.isArray(data) ? data : Array.isArray(data?.data) ? data.data : Array.isArray(data?.rows) ? data.rows : []) as Record<string, unknown>[];

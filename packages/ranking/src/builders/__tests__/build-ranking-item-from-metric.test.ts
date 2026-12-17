@@ -4,6 +4,7 @@ import { describe, expect, it } from "vitest";
 import {
   buildNormalizationOptions,
   buildRankingItemFromMetric,
+  RANKING_ITEM_FIELD_ORIGIN,
   resolveSurveyLinkage,
   hasUnregisteredPrimarySource,
   yearNameOf,
@@ -391,5 +392,15 @@ describe("buildNormalizationOptions — series (別の指標の公表値を出�
       calculation: { isCalculated: false, normalizationOptions: [{ type: "series" as const, metric: "no-such-metric", label: "存在しない" }] },
     };
     expect(() => buildNormalizationOptions(parent, METRICS_REGISTRY)).toThrow(/no-such-metric/);
+  });
+});
+
+describe("RANKING_ITEM_FIELD_ORIGIN — 誰も書かない項目を型に残さない", () => {
+  it("builder が必ず書くと宣言した項目は、出力に全部ある。宣言の無い項目は出力に無い", () => {
+    const item = buildRankingItemFromMetric(baseConfig, { now: NOW, values: null });
+    const keys = new Set(Object.keys(item));
+    const always = Object.entries(RANKING_ITEM_FIELD_ORIGIN).filter(([, v]) => v === "builder").map(([k]) => k);
+    expect(always.filter((k) => !keys.has(k))).toEqual([]);
+    expect([...keys].filter((k) => !(k in RANKING_ITEM_FIELD_ORIGIN))).toEqual([]);
   });
 });

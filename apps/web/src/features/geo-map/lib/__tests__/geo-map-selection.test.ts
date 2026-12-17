@@ -13,13 +13,12 @@ describe('重ね合わせ画面の URL の解釈', () => {
     expect(resolveGeoMapScope('unknown')).toBeNull();
   });
 
-  it('条件なしは既定の背景・重ねるもの・関東。条件付きは noindex の対象として印を付ける', () => {
+  it('条件なしは既定の背景・重ねるもの・関東。分からない範囲は既定へ寄せる', () => {
     const plain = resolveGeoMapSelection({});
     expect(plain.scope.slug).toBe('kanto');
     expect(plain.base?.id).toBe('municipal-population-change');
     expect(plain.overlays.map((subject) => subject.id)).toEqual(['expressway-sections', 'expressway-joints']);
-    expect(plain.hasQuery).toBe(false);
-    expect(resolveGeoMapSelection({ scope: 'zzz' })).toMatchObject({ hasQuery: true, scope: { slug: 'kanto' } });
+    expect(resolveGeoMapSelection({ scope: 'zzz' })).toMatchObject({ scope: { slug: 'kanto' } });
   });
 
   it('背景は base= の 1 つだけ。base=none で背景なし、重ねるものに塗り分けを書いても背景にはしない', () => {

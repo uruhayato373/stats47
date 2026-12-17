@@ -140,7 +140,7 @@ async function main() {
     }
     assert.equal(sha(bytes), source.sha256);
     const book = new ExcelJS.Workbook();
-    await book.xlsx.load(bytes);
+    await book.xlsx.load(/** @type {any} */ (bytes));
     books[source.key] = book;
   }
   const names = new Map(prefectures.map((row) => [row.prefCode, row.prefName]));
@@ -149,7 +149,7 @@ async function main() {
   const generatedAt = new Date().toISOString();
   const files = [];
   for (const [key] of [...FIELDS, ...DEDUCTIONS]) {
-    const config = METRICS_REGISTRY[key];
+    const config = /** @type {any} */ (METRICS_REGISTRY[key]);
     const isDeduction = DEDUCTIONS.some(([metric]) => metric === key);
     const year = isDeduction ? '2026' : '2025';
     assert.ok(config?.isActive && config.source.kind === 'external' && config.source.config.provenance.url.endsWith(SOURCES[isDeduction ? 2 : 0].file));

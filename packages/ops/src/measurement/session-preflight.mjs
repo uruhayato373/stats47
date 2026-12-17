@@ -13,14 +13,16 @@
  * 日次の通知は `scripts/scheduled/session-preflight.sh` (launchd)。agent は `npm run measurement:status -- --preflight --json` で読む。
  *
  * Usage: session-preflight.mjs [--root PATH] [--json] [--write] [--notify] [--warn-days N]
- *   --write  : 結果を .local/session-preflight/latest.json に置く (管理画面 /ops/auth が読む)
- *   --notify : 期限が近い・切れている・失敗印ありの取得元があれば macOS の通知を出す
+ *   --write  : 結果と、実際の取得の成否まで合わせた状態 (auth-status.mjs) を .local/session-preflight/latest.json に置く
+ *              (管理画面 /ops/auth が読む)。実際の取得が成功していれば、条件を満たした失敗印を消す (fail-mark.mjs)
+ *   --notify : 本人の対応が要るものを macOS の通知に出す。同じ内容は日を空けて出し直し、直ったら 1 回知らせる (auth-notify.mjs)
  */
-import { existsSync, readFileSync, writeFileSync, mkdirSync, statSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { datasetPath } from '../../../../config/datasets.mjs';
+import { readFailMark, releaseCondition } from './fail-mark.mjs';
 import { ALERT_STATES, PREFLIGHT_DIR, PREFLIGHT_FILE, STATE_LABELS, formatJst } from './session-states.mjs';
 
 export { ALERT_STATES, PREFLIGHT_DIR, PREFLIGHT_FILE, STATE_LABELS, formatJst };
@@ -43,9 +45,9 @@ export function sessionDefinitions(config = JSON.parse(readFileSync(CONFIG_PATH,
     .map(([id, def]) => /** @type {[string, SessionDef]} */ ([id, def]));
 }
 
-/** 復旧コマンド。refresh-session.mjs が扱う取得元はオーナーが打つ --wait-human、それ以外は recoveryNote */
+/** 復旧コマンド。refresh-session.mjs が扱う取得元はオーナーが打つ auth:recover、それ以外は recoveryNote */
 export function recoveryFor(def) {
-  return def.refreshSource ? `node packages/ops/src/measurement/refresh-session.mjs ${def.refreshSource} --wait-human` : (def.recoveryNote ?? null);
+  return def.refreshSource ? `npm run auth:recover -- ${def.refreshSource}` : (def.recoveryNote ?? null);
 }
 
 export function chromeTimeToMs(expiresUtc) {
@@ -78,13 +80,14 @@ export function cookiesFromChromeRows(rows, domains) {
 
 /**
  * 1 取得元の状態を決める純粋関数。
- * @param {{ def: SessionDef, cookies: CookieMeta[] | null, failMark?: { at: string | null } | null, lastSuccessAt?: string | null,
+ * @param {{ def: SessionDef, cookies: CookieMeta[] | null, failMark?: { at: string | null, cause?: string, scope?: string } | null, lastSuccessAt?: string | null,
  *   now?: number, warnDays?: number }} input  cookies が null = プロファイル・state が無い
  */
 export function classifySession({ def, cookies, failMark = null, lastSuccessAt = null, now = Date.now(), warnDays = DEFAULT_WARN_DAYS }) {
   const base = { expiresAt: null, lastSuccessAt, failedAt: failMark?.at ?? null, recovery: recoveryFor(def) };
   // 失敗印は cookie より先に見る。印がある間は refresh-session が自動で入り直さない (アカウントロック回避) ので、人が要る
-  if (failMark) return { ...base, state: 'autologin_failed', reason: '前回の自動ログインが失敗し、人が確認するまで自動で入り直さない' };
+  if (failMark) return { ...base, state: 'autologin_failed', reason: '前回の自動ログインが失敗し、人が確認するまで自動で入り直さない',
+    ...(failMark.cause ? { cause: failMark.cause, scope: failMark.scope, release: releaseCondition(failMark) } : {}) };
   if (def.unreadable) return { ...base, state: 'unknown', reason: def.unreadable };
   if (!def.authCookies?.length) return { ...base, state: 'unknown', reason: '認証 cookie の名前を実機で確かめていない' };
   if (cookies === null) return { ...base, state: 'unknown', reason: 'この端末に専用プロファイル・state が無い' };
@@ -141,13 +144,6 @@ export function readSessionCookies(root, def, options = {}) {
   if (!def.profile) return null;
   const profileDir = join(root, '.local', def.profile);
   return existsSync(profileDir) ? readProfileCookies(profileDir, domains, options) : null;
-}
-
-function readFailMark(root, source) {
-  const path = join(root, '.local/authenticated-measurement', `${source}.autologin-failed`);
-  if (!existsSync(path)) return null;
-  const first = readFileSync(path, 'utf8').trim().split(/\s+/)[0];
-  return { at: Number.isFinite(Date.parse(first)) ? new Date(first).toISOString() : statSync(path).mtime.toISOString() };
 }
 
 /** 最後に成功した取得の時刻。measurement = 台帳 revenue.authenticated (認証付き計測の最新) の pass、log = .local の jsonl の最終行の at */
@@ -217,13 +213,31 @@ async function main(args) {
   const option = (name) => { const i = args.indexOf(name); return i < 0 ? null : args[i + 1]; };
   const root = resolve(option('--root') ?? fileURLToPath(new URL('../../../../', import.meta.url)));
   const warnDays = option('--warn-days') ? Number(option('--warn-days')) : DEFAULT_WARN_DAYS;
+  const { buildAuthStatus } = await import('./auth-status.mjs');
+  // 実際の取得が成功していれば、条件を満たした失敗印を先に消してから状態を読む (--write のときだけ書き換える)
+  const auth = buildAuthStatus({ root, release: args.includes('--write') });
   const result = runPreflight({ root, warnDays });
-  if (args.includes('--write')) writePreflight(root, result);
+  if (args.includes('--write')) {
+    const { trimAuthEvents } = await import('./auth-events.mjs');
+    trimAuthEvents(root);
+    writePreflight(root, { ...result, auth });
+  }
   console.log(args.includes('--json') ? JSON.stringify(agentView(result), null, 2) : formatPreflight(result));
-  const text = notificationText(preflightAlerts(result));
-  if (args.includes('--notify') && text) {
-    const { notify } = await import('./refresh-session.mjs');
-    notify(`保存済みセッション ${text}`);
+  if (args.includes('--notify')) {
+    const { macNotice, NOTIFY_FILE, planAuthNotices } = await import('./auth-notify.mjs');
+    const file = join(root, NOTIFY_FILE);
+    /** @type {Record<string, { key: string, at: string, since: string, label?: string }>} */
+    let previous = {};
+    try { previous = JSON.parse(readFileSync(file, 'utf8')); } catch { /* 初回か壊れた控え。最悪でも同じ通知が 1 回重なるだけ */ }
+    const plan = planAuthNotices(auth, previous);
+    const text = macNotice(plan);
+    if (text) {
+      const { notify } = await import('./refresh-session.mjs');
+      // 出せなかった通知を「知らせた」と控えない。次の回に出し直す
+      if (!notify(`ログイン ${text}`)) return;
+    }
+    mkdirSync(join(root, PREFLIGHT_DIR), { recursive: true, mode: 0o700 });
+    writeFileSync(file, `${JSON.stringify(plan.next, null, 2)}\n`, { mode: 0o600 });
   }
 }
 

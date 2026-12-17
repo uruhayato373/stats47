@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "rice-harvest-volume",
+  "year": "2025",
+  "unit": "t",
+  "label": "水稲収穫量",
+  "readerLabel": "水稲収穫量",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/rice-harvest-volume/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug rice-harvest-volume-prefecture-gap --keys rice-harvest-volume --with-map (出力名 rice-harvest-volume-prefecture-gap-map.json を rice-harvest-map.json へ改名する)",
+  "fetchedAt": "2026-12-17T07:13:30.403Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

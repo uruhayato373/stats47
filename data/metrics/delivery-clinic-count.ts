@@ -28,7 +28,7 @@ export const deliveryClinicCount: MetricConfig = {
         "accessedAt": "2026-09-10",
         "extraction": "固定SHAの公式原典を読み、都道府県名・県数47・重複・欠測・非負値を検査。API @cat02 の parentCode=00100/level=2 と公式県名を照合して5桁県コードへ写像。再掲83市区を除外。APIリクエストのappIdは実行環境から読み出し、記録しない。",
         "verification": "{\"prefectures\":47,\"excludedReprintedCities\":83,\"metadataNameAndCodeMatches\":47,\"sourceNationalMatches\":true,\"pdfNationalMatches\":true} 全国計:949",
-        "restore": "node --env-file=apps/web/.env.development --import tsx .claude/scripts/themes/ingest-perinatal-heritage.mjs --write-local",
+        "restore": "node --env-file=apps/web/.env.development --import tsx packages/ops/src/themes/ingest-perinatal-heritage.mjs --write-local",
         "pdfUrl": "https://www.mhlw.go.jp/toukei/saikin/hw/iryosd/23/dl/02sisetu05.pdf"
       },
       "apiQuery": {

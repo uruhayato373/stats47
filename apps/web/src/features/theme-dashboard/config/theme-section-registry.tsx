@@ -5,7 +5,6 @@ import { ThemeBridgeInspectionAgeSection } from '@/features/bridge-inspection-ag
 import { ThemeCommuteFlowSection } from '@/features/commute-flow';
 import { ThemeCulturalHeritageSection } from '@/features/cultural-heritage';
 import { ThemeDepopulatedSettlementsSection } from '@/features/depopulated-settlements';
-import { ThemeDepopulationMedicalSection } from '@/features/depopulation-medical';
 import { ThemeEarthquakeExposureSection } from '@/features/earthquake-exposure';
 import { ThemeFactoryInvestmentSection } from '@/features/factory-investment';
 import { ThemeFinanceFlowSection } from '@/features/finance-flow';
@@ -17,8 +16,8 @@ import {
   ThemeGeoPublicFacilityAccessSection,
 } from '@/features/geo-analysis/embedded';
 import { ThemeGraduationPathsSection } from '@/features/graduation-paths';
-import { ThemeHighwayTimelineSection } from '@/features/highway-history';
 import { ThemeIndustrySpecializationSection } from '@/features/industry-specialization';
+import { ThemeExpresswayHistoryLink } from '@/features/infra-history';
 import { ThemeFinanceOverviewSection, ThemeFinanceSustainabilitySection } from '@/features/local-finance-dashboard';
 import { ThemeMedicalWorkforceSection } from '@/features/medical-workforce';
 import { ThemeMigrationFlowSection } from '@/features/migration-flow';
@@ -32,13 +31,13 @@ import {
 } from '@/features/population-demographics';
 import { ThemePropertyPriceDistributionSection } from '@/features/property-price-distribution';
 import { ThemeShelterApplicabilitySection } from '@/features/shelter-applicability';
-import { ThemeStationPassengersSection } from '@/features/station-passengers';
-import { ThemeSunshineMapSection } from '@/features/sunshine-map';
 import { ThemeTourismSeasonalitySection } from '@/features/tourism-seasonality';
 import { ThemeTsunamiExposureSection } from '@/features/tsunami-exposure';
 import { ThemeWaterQualitySection } from '@/features/water-quality';
 
 import { ThemeKakeiAxisAssetsDebtSection, ThemeKakeiAxisFoodSpendingSection } from '../components/kakei-axis/ThemeKakeiAxisSection';
+
+import { ThemeDepopulationMedicalLazy, ThemeStationPassengersLazy, ThemeSunshineMapLazy } from './theme-client-sections';
 
 /**
  * テーマダッシュボードに埋め込む GIS マップ section の registry。
@@ -83,11 +82,11 @@ export const THEME_SECTION_REGISTRY: Record<string, ComponentType> = {
   'kakei-axis-household-assets-debt': ThemeKakeiAxisAssetsDebtSection,
   'geo-station-access': ThemeGeoStationAccessSection,
   'geo-public-facility-access': ThemeGeoPublicFacilityAccessSection,
-  highway: ThemeHighwayTimelineSection,
-  'station-passengers': ThemeStationPassengersSection,
-  'depopulation-medical': ThemeDepopulationMedicalSection,
+  highway: ThemeExpresswayHistoryLink,
+  'station-passengers': ThemeStationPassengersLazy,
+  'depopulation-medical': ThemeDepopulationMedicalLazy,
   'depopulated-settlements': ThemeDepopulatedSettlementsSection,
-  'sunshine-map': ThemeSunshineMapSection,
+  'sunshine-map': ThemeSunshineMapLazy,
 };
 
 /**

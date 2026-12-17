@@ -1,5 +1,6 @@
 
 import { GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/geo';
+import { GEO_QUESTION_FAMILIES, geoQuestionHref, publishedGeoQuestions } from '@stats47/gis/geo-questions';
 import { ArrowRight, MapPin } from 'lucide-react';
 
 import { ExternalAnchor } from "@/components/atoms/ExternalAnchor";
@@ -70,6 +71,32 @@ function CompareLink() {
   );
 }
 
+/** 公開中の問いのページを系統別に並べる (試作の問いは出さない。台帳 data/geo/questions の公開の状態が決める) */
+function GeoQuestionsSection() {
+  const questions = publishedGeoQuestions();
+  const families = GEO_QUESTION_FAMILIES.filter((family) => questions.some((question) => question.family === family.id));
+  if (families.length === 0) return null;
+  return (
+    <PanelGrid as="section" aria-labelledby="geo-questions-heading" className="mb-5">
+      <SectionHeader
+        title={<span id="geo-questions-heading">問いから調べる</span>}
+        description="組に分けて推移を並べ、違いを確かめる"
+      />
+      {families.map((family) => (
+        <RailLinksCard
+          key={family.id}
+          title={family.label}
+          layout="list"
+          trackingSurface="geo_analysis_list"
+          items={questions
+            .filter((question) => question.family === family.id)
+            .map((question) => ({ id: question.slug, label: question.question, href: geoQuestionHref(question.slug) }))}
+        />
+      ))}
+    </PanelGrid>
+  );
+}
+
 export default function GeoPage() {
   return (
     // ページ内ナビのために 2 本目の列 (左レール) を作らない。県比較の入口は本文の先頭、
@@ -85,6 +112,7 @@ export default function GeoPage() {
       <div className="mb-5">
         <CompareLink />
       </div>
+      <GeoQuestionsSection />
       {/* 地図カードの格子を含むセルは余白を持たないので、見出し・カード・注記・ほかの分析を別のセルにした格子の節にする */}
       <PanelGrid as="section" aria-labelledby="geo-analyses-heading">
         <SectionHeader

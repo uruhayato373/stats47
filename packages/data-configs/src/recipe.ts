@@ -41,6 +41,25 @@ export interface EstatQueryParams {
   cdTab?: string;
 }
 
+/** `RecipeOps.supplements` の 1 件 */
+export interface SupplementOp {
+  years: number[];
+  estatParams: EstatQueryParams;
+  areaAxis?: AreaAxisOp;
+  /** 補完の表で同じ軸のコードを合算する (`SupplementalSource.source.axisSum`)。コードは整列した正準形 */
+  axisSum?: { axis: EstatAxis; codes: string[] };
+  /** 補完の表から率を作る軸 (`SupplementalSource.source.axisRatio`)。コードは整列した正準形 */
+  axisRatio?: { axis: EstatAxis; numeratorCodes: string[]; denominatorCodes: string[] };
+  /** 補完の表が年計以外 (月次・年度) を同居させるとき年計だけ採る (`SupplementalSource.source.timeScope`) */
+  timeScope?: "annual";
+  /** 県庁所在市の値を都道府県へ写す方式 (`SupplementalSource.areaRemap`) */
+  areaRemap?: "kakei-capital-city" | "capital-city-code";
+  /** 補完の表だけの換算倍率 (`SupplementalSource.valueScale`)。配信値を変えるので載せる */
+  valueScale?: number;
+  /** 補完を当てる対象 (`SupplementalSource.entities`)。未指定なら県と市の両方 */
+  entities?: ("prefecture" | "city")[];
+}
+
 /**
  * 宣言的な変換部。1 回のクエリでは再現できない演算がここに入る。
  * これが 1 つでもあれば `derived: true` になり、オンデマンド経路は e-Stat を叩かず
@@ -75,7 +94,7 @@ export interface RecipeOps {
    * 指定年を別表から補う (`MetricConfig.supplementalSources`)。
    * 主出典の単発クエリではその年が取れないので、あれば derived になる。
    */
-  supplements?: ReadonlyArray<{ years: readonly number[]; estatParams: EstatQueryParams; areaAxis?: AreaAxisOp }>;
+  supplements?: ReadonlyArray<SupplementOp>;
   /**
    * 他 metric から計算して作る値 (`fetcherKey:"calculated"`)。
    *
@@ -338,11 +357,18 @@ function buildOps(config: MetricConfig): RecipeOps | undefined {
       const estatParams = buildEstatParams(sup.source as unknown as Record<string, unknown>);
       if (!estatParams) return undefined;
       const years = [...sup.years].sort((a, b) => a - b);
-      return sup.source.areaAxis
-        ? { years, estatParams, areaAxis: buildAreaAxisOp(sup.source.areaAxis) }
-        : { years, estatParams };
+      const op: SupplementOp = { years, estatParams };
+      if (sup.source.areaAxis) op.areaAxis = buildAreaAxisOp(sup.source.areaAxis);
+      if (sup.source.axisSum) op.axisSum = { axis: sup.source.axisSum.axis, codes: [...sup.source.axisSum.codes].sort() };
+      const ratio = sup.source.axisRatio;
+      if (ratio) op.axisRatio = { axis: ratio.axis, numeratorCodes: [...ratio.numeratorCodes].sort(), denominatorCodes: [...ratio.denominatorCodes].sort() };
+      if (sup.source.timeScope === "annual") op.timeScope = "annual";
+      if (sup.areaRemap) op.areaRemap = sup.areaRemap;
+      if (typeof sup.valueScale === "number" && Number.isFinite(sup.valueScale) && sup.valueScale !== 1) op.valueScale = sup.valueScale;
+      if (sup.entities && sup.entities.length > 0) op.entities = [...sup.entities].sort();
+      return op;
     })
-    .filter((sup): sup is { years: number[]; estatParams: EstatQueryParams; areaAxis?: AreaAxisOp } => sup !== undefined);
+    .filter((sup) => sup !== undefined) as SupplementOp[];
   if (supplements.length > 0) ops.supplements = supplements;
 
   // 計算型 (fetcherKey:"calculated") — 分子・分母から作る値。
@@ -500,13 +526,35 @@ function parseOps(value: unknown): RecipeOps | undefined {
   }
 
   if (Array.isArray(value.supplements)) {
-    const supplements: Array<{ years: number[]; estatParams: EstatQueryParams; areaAxis?: AreaAxisOp }> = [];
+    const supplements: SupplementOp[] = [];
     for (const sup of value.supplements.filter(isRecord)) {
       const years = Array.isArray(sup.years) ? sup.years.filter((y): y is number => typeof y === "number") : [];
       const estatParams = isRecord(sup.estatParams) ? buildEstatParams(sup.estatParams) : undefined;
       if (years.length === 0 || !estatParams) continue;
       const areaAxis = isRecord(sup.areaAxis) ? parseAreaAxisOp(sup.areaAxis) : undefined;
-      supplements.push(areaAxis ? { years, estatParams, areaAxis } : { years, estatParams });
+      const op: SupplementOp = { years, estatParams };
+      if (areaAxis) op.areaAxis = areaAxis;
+      if (isRecord(sup.axisSum)) {
+        const axis = parseAxis(sup.axisSum.axis);
+        const codes = parseCodeList(sup.axisSum.codes);
+        if (axis && codes.length > 0) op.axisSum = { axis, codes: [...codes].sort() };
+      }
+      if (isRecord(sup.axisRatio)) {
+        const axis = parseAxis(sup.axisRatio.axis);
+        const numeratorCodes = parseCodeList(sup.axisRatio.numeratorCodes);
+        const denominatorCodes = parseCodeList(sup.axisRatio.denominatorCodes);
+        if (axis && numeratorCodes.length > 0 && denominatorCodes.length > 0) {
+          op.axisRatio = { axis, numeratorCodes: [...numeratorCodes].sort(), denominatorCodes: [...denominatorCodes].sort() };
+        }
+      }
+      if (sup.timeScope === "annual") op.timeScope = "annual";
+      if (sup.areaRemap === "kakei-capital-city" || sup.areaRemap === "capital-city-code") op.areaRemap = sup.areaRemap;
+      if (typeof sup.valueScale === "number" && Number.isFinite(sup.valueScale) && sup.valueScale !== 1) op.valueScale = sup.valueScale;
+      if (Array.isArray(sup.entities)) {
+        const entities = sup.entities.filter((e): e is "prefecture" | "city" => e === "prefecture" || e === "city");
+        if (entities.length > 0) op.entities = [...entities].sort();
+      }
+      supplements.push(op);
     }
     if (supplements.length > 0) ops.supplements = supplements;
   }

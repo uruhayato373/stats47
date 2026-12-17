@@ -169,7 +169,9 @@
     "生産農業所得統計": "agricultural-income-statistics",
     "児童生徒の問題行動・不登校等生徒指導上の諸課題に関する調査結果": "student-guidance-issues-survey",
     "放送受信契約数統計要覧": "broadcast-reception-contract-statistics",
-    "電力調査統計": "electric-power-survey-statistics"
+    "電力調査統計": "electric-power-survey-statistics",
+    "救急・救助の現況": "emergency-rescue-status",
+    "救急・救助の現状": "emergency-rescue-status"
   },
   "cdcat01SourceOverride": {
     "D2201": [
@@ -335,7 +337,10 @@
     "農林水産省「都道府県別食料自給率」": "prefectural-food-self-sufficiency",
     "文化庁「国宝・重要文化財等都道府県別指定件数一覧」": "cultural-property-designation-counts",
     "文化庁「宗教年鑑」令和7年版": "religious-yearbook",
-    "環境省「温泉利用状況」": "onsen-usage-status"
+    "環境省「温泉利用状況」": "onsen-usage-status",
+    "内閣府男女共同参画局「配偶者暴力相談支援センターにおける相談件数等」": "dv-consultation-report",
+    "こども家庭庁「放課後児童健全育成事業（放課後児童クラブ）の実施状況」": "after-school-club-status-report",
+    "消防庁「救急・救助の現況」": "emergency-rescue-status"
   },
   "statsDataIdToSurveyOverride": {
     "0004008606": {
@@ -725,6 +730,10 @@
     "0003000807": {
       "id": "kakei-chousa",
       "name": "家計調査"
+    },
+    "0004052037": {
+      "id": "cpi-annual",
+      "name": "消費者物価指数"
     }
   }
 }

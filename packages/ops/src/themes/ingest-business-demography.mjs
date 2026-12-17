@@ -111,7 +111,7 @@ async function loadBook(source, kind, sourceDir) {
   }
   assert.equal(sha(bytes), source[`${kind}Sha`], 'Official source SHA mismatch');
   const book = new ExcelJS.Workbook();
-  await book.xlsx.load(bytes);
+  await book.xlsx.load(/** @type {any} */ (bytes));
   if (annual) assert.equal(cell(book.getWorksheet('第25表（１）注釈'), 1, 1), '［注］１）年度月平均である。');
   else assert.equal(cell(book.getWorksheet('注釈'), 1, 1), '〔注〕各月分は業務統計値であり変動があり得る。');
   return { sheet: book.getWorksheet(annual ? '第25表（１）' : '第1表'), source: { year: source.year, kind, file, url, sha256: sha(bytes) } };

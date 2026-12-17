@@ -1,26 +1,5 @@
 {
   "corrections": {
-    "commercial-land-price-trend/commercial-rate-ranking": [
-      {
-        "before": ">2024年 · 単位：%<",
-        "after": ">2024年度 · 単位：%<",
-        "reason": "[K-S1-09 v8 G01] 地価の変動率は年度"
-      }
-    ],
-    "commercial-land-price-trend/commercial-rate-map": [
-      {
-        "before": ">2024年 · 単位：%<",
-        "after": ">2024年度 · 単位：%<",
-        "reason": "[K-S1-09 v8 G01] 地価の変動率は年度"
-      }
-    ],
-    "industrial-water-manufacturing-nexus/water-usage-map": [
-      {
-        "before": ">2015年 · 単位：万m³/日<",
-        "after": ">2015年度 · 単位：万m³/日<",
-        "reason": "[K-S1-09 v8 G02] 表は 2015年度"
-      }
-    ],
     "nursing-care-shortage-2040/nursing-home-capacity-ranking": [
       {
         "before": ">2023年 · 単位：人 · 範囲：24.4–60.4<",
@@ -35,91 +14,11 @@
         "reason": "[K-S1-01 v8 C03] 出典の行が右端で切れる"
       }
     ],
-    "manufacturing-aichi-dominance/manufacturing-ranking": [
-      {
-        "before": ">　2023年<",
-        "after": ">　2023年度<",
-        "reason": "[K-S1-09 v7 F01] 本文・表の「年度」にそろえる"
-      }
-    ],
-    "manufacturing-aichi-dominance/manufacturing-heatmap": [
-      {
-        "before": ">2023年<",
-        "after": ">2023年度<",
-        "reason": "[K-S1-09 v7 F01] 本文・表の「年度」にそろえる"
-      }
-    ],
-    "manufacturing-aichi-dominance/industrial-zone-ranking": [
-      {
-        "before": ">2023年・構成都府県の合計<",
-        "after": ">2023年度・構成都府県の合計<",
-        "reason": "[K-S1-09 v7 F01] 本文・表の「年度」にそろえる"
-      }
-    ],
-    "manufacturing-aichi-dominance/shipment-per-employee-ranking": [
-      {
-        "before": ">　2023年<",
-        "after": ">　2023年度<",
-        "reason": "[K-S1-09 v7 F01] 本文・表の「年度」にそろえる"
-      },
-      {
-        "before": "class=\"svg-title\">製造品出荷額等<",
-        "after": "class=\"svg-title\">従業者1人当たり製造品出荷額等<",
-        "reason": "[K-S1-09 v6 A02] 総額の図と同じ題になっていた"
-      }
-    ],
-    "manufacturing-aichi-dominance/manufacturing-trend": [
-      {
-        "before": ">1990〜2023年・全国（47都道府県の合計）<",
-        "after": ">1990〜2023年度・全国（47都道府県の合計）<",
-        "reason": "[K-S1-09 v6 A01] 本文・表・第0章の「年度」にそろえる"
-      }
-    ],
-    "manufacturing-aichi-dominance/manufacturing-employees-trend": [
-      {
-        "before": ">1990〜2023年（2015年は欠測）・全国（47都道府県の合計）<",
-        "after": ">1990〜2023年度（2015年は欠測）・全国（47都道府県の合計）<",
-        "reason": "[K-S1-09 v6 A01] 本文・表・第0章の「年度」にそろえる"
-      }
-    ],
-    "crime-rate-regional-gap/theft-ranking": [
-      {
-        "before": ">2023年 · 単位：件 · 範囲：1.68–6.65<",
-        "after": ">2023年度 · 単位：件 · 範囲：1.68–6.65<",
-        "reason": "[K-S1-10 F-B-01] 年度 (2026-11-03 図の描き直しで題の形が変わったので合わせた)"
-      }
-    ],
-    "crime-rate-regional-gap/theft-map": [
-      {
-        "before": ">2023年 · 単位：件<",
-        "after": ">2023年度 · 単位：件<",
-        "reason": "[K-S1-10 F-B-01] 年度 (2026-11-03 図の描き直しで題の形が変わったので合わせた)"
-      }
-    ],
-    "crime-rate-regional-gap/arrest-rate-ranking": [
-      {
-        "before": ">2023年 · 単位：% · 範囲：26.7–72.7<",
-        "after": ">2023年度 · 単位：% · 範囲：26.7–72.7<",
-        "reason": "[K-S1-10 F-B-01] 年度 (2026-11-03 図の描き直しで題の形が変わったので合わせた)"
-      }
-    ],
     "inbound-by-nationality-regional-preference/nationality-composition-top15": [
       {
         "before": ">国籍別 外国人宿泊者構成（上位15県）<",
         "after": ">国籍別 外国人延べ宿泊者数（2024年・人泊・上位15県）<",
         "reason": "[K-S1-07 図の評価] 年と単位が図に無い"
-      }
-    ],
-    "earthquake-insurance-prefecture-gap/insurance-damage-scatter": [
-      {
-        "before": ">地震保険料 × 災害被害額<",
-        "after": ">火災・地震保険料支出 × 災害被害額<",
-        "reason": "[K-S1-10 N20] 指標は火災・地震保険料の消費支出額"
-      },
-      {
-        "before": ">災害被害額（1人当たり・円・2023年）<",
-        "after": ">災害被害額（1人当たり・円・2023年度）<",
-        "reason": "[K-S1-10 N20] 災害被害額 (社会・人口統計体系) は年度。横軸の家計調査 2024年 は暦年のまま"
       }
     ],
     "communication-cost-burden/comm-cost-summary-findings": [
@@ -152,12 +51,5 @@
       }
     ]
   },
-  "notes": {
-    "commercial-land-price-trend/commercial-rate-ranking": [
-      "── 2026-11-03 v8 確認レビュー: R2 で描き直された図の年・分母・題・出典の行 ──"
-    ],
-    "crime-rate-regional-gap/theft-ranking": [
-      "── K-S1-10 安全と環境 (F-B-01: 社会・人口統計体系 13 指標は年度。N20: 保険散布図の題名と縦軸) ──"
-    ]
-  }
+  "notes": {}
 }

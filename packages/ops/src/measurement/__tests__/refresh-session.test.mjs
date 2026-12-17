@@ -6,6 +6,10 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { parseKeychainAccount, totpCode } from '../credential-store.mjs';
 
+/** 売上 API の応答の偽物 (金額は架空) */
+const SALES_OK = { status: 200, body: { data: { start_date: '2026/12/01', total_current_month_sales: 0, total_sales: [] } } };
+const NEEDS_REAUTH = { status: 403, body: { error: { code: 'user_verification_needed' } } };
+
 test('failed automatic login stays paused; explicit human recovery saves only a verified session', async () => {
   const root = mkdtempSync(join(tmpdir(), 'stats47-human-recovery-'));
   const dir = join(root, '.local/authenticated-measurement');
@@ -15,7 +19,7 @@ test('failed automatic login stays paused; explicit human recovery saves only a 
   let opens = 0, checks = 0, validState = true;
   const page = {
     goto: async () => {}, url: () => LOGIN.note.checkUrl, waitForTimeout: async () => {},
-    evaluate: async () => ({ hasPassword: checks++ === 0, hasChallenge: checks < 2, hasReady: true }),
+    evaluate: async (fn) => String(fn).includes('stats/sales') ? SALES_OK : { hasPassword: checks++ === 0, hasChallenge: checks < 2, hasReady: true },
   };
   const chromiumImpl = { launchPersistentContext: async () => {
     opens++;
@@ -144,8 +148,9 @@ test('note: 画面の状態を読めない (描画中・遷移中) ときは失�
   assert.equal(classifyLoginOutcome('note', { url, hasPassword: true, hasChallenge: false, hasReady: true }), 'login_failed');
 });
 
-/** キーチェーンの値で再確認を送る流れの偽ブラウザ。signals は pageSignals が返す順、api は売上 API の応答の error.code */
-function noteFlow(root, { signals, api = null }) {
+/** キーチェーンの値で再確認を送る流れの偽ブラウザ。signals は pageSignals が返す順、api は売上 API の応答 (続けて違う応答を返すなら配列) */
+function noteFlow(root, { signals, api = SALES_OK }) {
+  const replies = [].concat(api);
   const queue = [...signals];
   const last = signals.at(-1);
   const page = {
@@ -156,7 +161,7 @@ function noteFlow(root, { signals, api = null }) {
     fill: async (sel) => page.calls.push(['fill', sel]), click: async (sel) => page.calls.push(['click', sel]),
     evaluate: async (fn) => {
       const src = String(fn);
-      if (src.includes('stats/sales')) return api ? 'verification_required' : 'ok';
+      if (src.includes('stats/sales')) { const reply = replies.length > 1 ? replies.shift() : replies[0]; if (reply instanceof Error) throw reply; return reply; }
       if (src.includes('role=alert')) return [];
       return queue.length ? queue.shift() : last;
     },
@@ -203,11 +208,53 @@ test('note: 描画を待って売上管理が出れば ok、連続の数え直�
 test('note: 画面は通って見えても売上 API が再確認を求めれば login_failed で印を書く', async () => {
   const root = mkdtempSync(join(tmpdir(), 'stats47-note-api-'));
   try {
-    const result = await refresh('note', noteFlow(root, { signals: [NEEDS_CONFIRM, CONFIRMED], api: 'user_verification_needed' }).opts);
+    const result = await refresh('note', noteFlow(root, { signals: [NEEDS_CONFIRM, CONFIRMED], api: NEEDS_REAUTH }).opts);
     assert.equal(result.status, 'login_failed');
     assert.ok(existsSync(join(root, '.local/authenticated-measurement/note.autologin-failed')));
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
+
+const noteMarked = (root) => existsSync(join(root, '.local/authenticated-measurement/note.autologin-failed'));
+const inRoot = async (fn) => { const root = mkdtempSync(join(tmpdir(), 'stats47-note-scope-')); try { await fn(root); } finally { rmSync(root, { recursive: true, force: true }); } };
+
+// 意図: 保存済みのセッションで画面が開くと、売上の権限を確かめずに「入れている」としていた。売上が読めないまま成功になる。
+test('note: 最初の画面が通っていても、売上の再確認が要ると分かれば 1 回だけ通す。見るだけの確認では送らない', () => inRoot(async (root) => {
+  const only = noteFlow(root, { signals: [CONFIRMED], api: NEEDS_REAUTH });
+  assert.equal((await refresh('note', { ...only.opts, verifyOnly: true })).status, 'verification_required');
+  assert.equal(only.page.calls.length, 0);
+  const flow = noteFlow(root, { signals: [CONFIRMED], api: [NEEDS_REAUTH, SALES_OK] });
+  assert.deepEqual([(await refresh('note', flow.opts)).status, flow.page.calls.filter(([k]) => k === 'click').length], ['ok', 1]);
+  // まだ切れていなければ、本人の復旧でも聞かない (約 30 分の間に何度も求めない)
+  const within = noteFlow(root, { signals: [CONFIRMED] });
+  assert.equal((await refresh('note', { ...within.opts, waitHuman: true })).loggedInBy, 'session');
+}));
+
+test('note: 通信の失敗・429・5xx・形の違う応答を成功にしない。送らず、印も書かない', () => inRoot(async (root) => {
+  const cases = [[new Error('fetch'), 'undetermined'], [{ status: 0, body: null }, 'network_error'], [{ status: 429, body: null }, 'service_outage'], [{ status: 503, body: null }, 'service_outage'],
+    [{ status: 401, body: null }, 'session_expired'], [{ status: 403, body: null }, 'permission_denied'], [{ status: 200, body: {} }, 'undetermined'], [{ status: 200, body: null }, 'undetermined']];
+  for (const [api, expected] of cases) {
+    const flow = noteFlow(root, { signals: [CONFIRMED], api });
+    assert.equal((await refresh('note', flow.opts)).status, expected);
+    assert.equal(flow.page.calls.length, 0);
+  }
+  assert.ok(!noteMarked(root));
+}));
+
+test('note: パスワードを送った後に応答を読めなければ、通ったとも違うとも決めず、2 回で止める', () => inRoot(async (root) => {
+  const down = () => noteFlow(root, { signals: [NEEDS_CONFIRM, CONFIRMED], api: { status: 503, body: null } });
+  const first = await refresh('note', down().opts);
+  assert.deepEqual([first.status, first.cause, noteMarked(root)], ['undetermined', 'service_outage', false]);
+  await refresh('note', down().opts);
+  assert.ok(noteMarked(root));
+}));
+
+test('note: 応答の形が変わっていたら、本人を 10 分待たせずに止め、印は残す', () => inRoot(async (root) => {
+  mkdirSync(join(root, '.local/authenticated-measurement'), { recursive: true });
+  writeFileSync(join(root, '.local/authenticated-measurement/note.autologin-failed'), 'x');
+  const flow = noteFlow(root, { signals: [NEEDS_CONFIRM, CONFIRMED], api: { status: 200, body: {} } });
+  assert.equal((await refresh('note', { ...flow.opts, waitHuman: true })).status, 'ui_changed');
+  assert.ok(noteMarked(root));
+}));
 
 test('画面の状態を読めなかった (evaluate が失敗した) ときに、ログイン済みとして保存しない', () => {
   // 以前は pageSignals の失敗を hasPassword: true に倒していた。null は「読めない」で、ok にも login_failed にもしない

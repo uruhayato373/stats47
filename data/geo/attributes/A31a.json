@@ -1,0 +1,41 @@
+{
+  "dataId": "A31a",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31a-2024.html",
+    "specification": "KS-PS-A31a-v4_2.pdf",
+    "dataVersion": "24",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "洪水浸水想定区域（河川単位）",
+      "attributes": [
+        { "name": "A31a_101", "label": "河川番号", "role": "other", "valueType": "string", "meaning": "当該洪水浸水想定区域を指定している河川コード （河川番号のない河川には任意の番号を付与／「仮河川コード管理表」を参照）" },
+        { "name": "A31a_102", "label": "河川名", "displayLabel": "河川名（計画規模）", "role": "other", "valueType": "string", "meaning": "当該洪水浸水想定区域を指定している河川名称" },
+        { "name": "A31a_103", "label": "河川管理者番号", "role": "other", "valueType": "code", "codeList": "作成種別コード", "meaning": "当該洪水浸水想定区域を指定している河川管理者コード" },
+        { "name": "A31a_104", "label": "河川管理者", "role": "other", "valueType": "string", "meaning": "当該洪水浸水想定区域を指定している河川管理者コード" },
+        { "name": "A31a_105", "label": "浸水深ランク", "displayLabel": "浸水深ランク（計画規模）", "role": "other", "valueType": "code", "codeList": "浸水深ランクコード", "meaning": "当該洪水浸水想定区域図に示されている浸水深から得られた浸水深のランクコード" },
+        { "name": "A31a_106", "label": "指定年月日", "role": "other", "valueType": "string", "meaning": "当該洪水浸水想定区域を指定した年月日" },
+        { "name": "A31a_107", "label": "告示番号", "role": "other", "valueType": "string", "meaning": "当該洪水浸水想定区域を告示した際の公告番号" },
+        { "name": "A31a_108", "label": "指定の前提となる降雨", "role": "other", "valueType": "string", "meaning": "当該洪水浸水想定区域の指定の前提となる計画降雨" },
+        { "name": "A31a_201", "label": "河川番号", "role": "other", "valueType": "string", "meaning": "当該洪水浸水想定区域を指定している河川コード （河川番号のない河川には任意の番号を付与／「仮河川コード管理表」を参照）" },
+        { "name": "A31a_202", "label": "河川名", "displayLabel": "河川名（想定最大規模）", "role": "other", "valueType": "string", "meaning": "当該洪水浸水想定区域を指定している河川名称" },
+        { "name": "A31a_203", "label": "河川管理番号", "role": "other", "valueType": "code", "codeList": "作成種別コード", "meaning": "当該洪水浸水想定区域を指定している河川管理者コード" },
+        { "name": "A31a_204", "label": "河川管理者", "role": "other", "valueType": "string", "meaning": "当該洪水浸水想定区域を指定している河川管理者" },
+        { "name": "A31a_205", "label": "浸水深ランク", "displayLabel": "浸水深ランク（想定最大規模）", "role": "other", "valueType": "code", "codeList": "浸水深ランクコード", "meaning": "当該洪水浸水想定区域図に示されている浸水深から得られた浸水深のランクコード" },
+        { "name": "A31a_301", "label": "河川番号", "role": "other", "valueType": "string", "meaning": "当該洪水浸水想定区域を指定している河川コード （河川番号のない河川には任意の番号を付与／「仮河川コード管理表」を参照）" },
+        { "name": "A31a_302", "label": "河川名", "displayLabel": "河川名（継続時間）", "role": "other", "valueType": "string", "meaning": "当該洪水浸水想定区域を指定している河川名称" },
+        { "name": "A31a_303", "label": "河川管理番号", "role": "other", "valueType": "code", "codeList": "作成種別コード", "meaning": "当該洪水浸水想定区域を指定している河川管理者コード" },
+        { "name": "A31a_304", "label": "河川管理者", "role": "other", "valueType": "string", "meaning": "当該洪水浸水想定区域を指定している河川管理者" },
+        { "name": "A31a_305", "label": "浸水継続時間ランク", "role": "other", "valueType": "code", "codeList": "浸水継続時間ランクコード", "meaning": "当該洪水浸水想定区域図に示されている浸水継続時間から得られた浸水継続時間のランクコード" },
+        { "name": "A31a_401", "label": "河川番号", "role": "other", "valueType": "string", "meaning": "当該洪水浸水想定区域を指定している河川コード （河川番号のない河川には任意の番号を付与／「仮河川コード管理表」を参照）" },
+        { "name": "A31a_402", "label": "河川名", "displayLabel": "河川名（家屋倒壊等）", "role": "other", "valueType": "string", "meaning": "当該洪水浸水想定区域を指定している河川名称" },
+        { "name": "A31a_403", "label": "河川管理番号", "role": "other", "valueType": "code", "codeList": "作成種別コード", "meaning": "当該洪水浸水想定区域を指定している河川管理者コード" },
+        { "name": "A31a_404", "label": "河川管理者", "role": "other", "valueType": "string", "meaning": "当該洪水浸水想定区域を指定している河川管理者" },
+        { "name": "A31a_405", "label": "危険区域区分", "role": "other", "valueType": "code", "codeList": "危険区域区分コード", "meaning": "当該洪水浸水想定区域図に示されている危険区域区分から得られた危険区域区分コード" }
+      ]
+    }
+  ]
+}

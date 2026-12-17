@@ -151,6 +151,11 @@
       "import": "./src/geo/index.ts",
       "require": "./src/geo/index.ts"
     },
+    "./geo/ksj-attribute-ledger-files": {
+      "types": "./src/geo/ksj-attribute-ledger-files.ts",
+      "import": "./src/geo/ksj-attribute-ledger-files.ts",
+      "require": "./src/geo/ksj-attribute-ledger-files.ts"
+    },
     "./products": {
       "types": "./src/products/index.ts",
       "import": "./src/products/index.ts",

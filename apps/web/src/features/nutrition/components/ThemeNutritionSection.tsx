@@ -5,7 +5,7 @@ import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 
 import { parseNutritionSnapshot } from '../lib/nutrition-snapshot';
 
-import { ThemeNutritionClient } from './ThemeNutritionClient';
+import { ThemeNutritionClientLazy } from './ThemeNutritionClientLazy';
 
 export async function ThemeNutritionSection() {
   const raw = await fetchFromR2AsJson<unknown>(NUTRITION_SOURCE.r2Key).catch(() => null);
@@ -15,5 +15,5 @@ export async function ThemeNutritionSection() {
       <p className="text-sm text-muted-foreground" role="status">現在、確認済みの栄養摂取量データを取得できません。</p>
     </ChartPanel>;
   }
-  return <ThemeNutritionClient snapshot={snapshot} />;
+  return <ThemeNutritionClientLazy snapshot={snapshot} />;
 }

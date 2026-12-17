@@ -21,6 +21,7 @@ import {
   formatGeoValue,
   GEO_CROSS_ANALYSIS_CONFIGS,
   type GeoCrossAnalysisSlug,
+  readableDataPeriod,
   toGeoReaderTerms,
 } from '../lib/geo-cross-analysis';
 import { GEO_DEFAULT_PREF_CODE } from '../lib/geo-default-prefecture';
@@ -119,7 +120,13 @@ export async function GeoCrossAnalysisArticle({
       <PageHeader
         title={snapshot.title}
         description={snapshot.question}
-        stats={`${snapshot.rows.length}都道府県 ・ ${snapshot.dataVersion} ・ ${primaryMetric.label}（単位: ${formatUnitForDisplay(primaryMetric.unit)}）`}
+        stats={[
+          `${snapshot.rows.length}都道府県`,
+          readableDataPeriod(snapshot.dataVersion),
+          `${primaryMetric.label}（単位: ${formatUnitForDisplay(primaryMetric.unit)}）`,
+        ]
+          .filter(Boolean)
+          .join(' ・ ')}
         meta={`データ生成 ${generatedDate} ・ ${coverageLabel}`}
       />
 
@@ -241,7 +248,7 @@ export async function GeoCrossAnalysisArticle({
         <SurfaceSection>
           <SectionHeader title="入力データの品質" hideRule />
           <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-            {snapshot.dataQuality.coverageNote}
+            {toGeoReaderTerms(snapshot.dataQuality.coverageNote)}
           </p>
           <dl className="mt-3 grid grid-cols-2 gap-3 text-sm">
             {Object.entries(snapshot.dataQuality.inputCounts).map(
@@ -278,7 +285,7 @@ export async function GeoCrossAnalysisArticle({
                 {metric.label}（{formatUnitForDisplay(metric.unit)}）
               </dt>
               <dd className="mt-0.5 text-muted-foreground">
-                {metric.description}
+                {toGeoReaderTerms(metric.description)}
               </dd>
             </div>
           ))}
@@ -287,7 +294,7 @@ export async function GeoCrossAnalysisArticle({
         <h3 className="mt-5 text-sm font-bold">注意点</h3>
         <ul className="mt-2 space-y-2 text-sm leading-relaxed text-muted-foreground">
           {snapshot.caveats.map((caveat) => (
-            <li key={caveat}>・{caveat}</li>
+            <li key={caveat}>・{toGeoReaderTerms(caveat)}</li>
           ))}
         </ul>
 
@@ -327,8 +334,8 @@ export async function GeoCrossAnalysisArticle({
                 ? '原典の取得日は上の「原典表示」に記載しています。上記の生成日は取得日ではありません。'
               : slug === 'population-district-change'
                 ? '国土数値情報から公開ミラーへの初回取得日時は未記録です。ミラーから取得した日時は検算データに記録しています。上記の生成日は取得日ではありません。'
-                : '原典の初回取得日時は旧パイプラインで未記録です。上記の生成日は取得日ではありません。'}
-          対象版・入力ファイルのSHA-256・途中データは「検算」とデータ導線で確認できます。
+                : '元データを最初に取得した日時は記録がありません。上記の生成日は取得日ではありません。'}
+          使ったデータの版・入力ファイルの指紋（SHA-256）・途中データは、下の「再現・検証データ」で確認できます。
         </p>
       </SurfaceSection>
 

@@ -93,7 +93,7 @@ export default async function GeoComparePage({ searchParams }: PageProps) {
       <p className="mt-6 text-sm text-muted-foreground">
         空間処理と利用上の停止線は{' '}
         <Link className="font-medium text-primary underline" href="/geo/method">
-          GeoAIの方法・限界
+          地域分析の方法・限界
         </Link>
         で確認できます。
       </p>

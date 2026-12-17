@@ -52,10 +52,11 @@ export function noteInventoryAvailable(snapshot, cover, now = Date.now()) {
 /**
  * note のダッシュボードが短い集計期間だけ公開記事を一覧に出さない件 (2026-09-21 に 285/286 件で観測) を、
  * 2026-09-27 のオーナー判断で「原因不明の既知の欠け」として許容する。問い合わせはしない。
- * 許容するのは、欠けが記事の欠落だけで・件数が上限以内で・全ページを読み切り・合計が一致する場合に限る。
+ * 許容するのは、欠けが記事の欠落だけで・全ページを読み切り・合計が一致する場合に限る。
+ * 件数の上限 (当初 1 件) は 2026-12-18 のオーナー判断で外した。12-18 に 3 件欠け、表の合計が画面の合計と
+ * 5 項目とも一致した (欠けた記事はその期間の値が 0)。閲覧 0 の記事は増えるので、件数で区切るとまた止まる。
  * 欠けた記事の値は 0 にせず null のまま残す (既存の棚卸し契約どおり)。
  */
-export const NOTE_ACCEPTED_MISSING_ROWS = 1;
 
 export function acceptedNoteGap(snapshot, cover) {
   const coverage = snapshot?.coverage ?? {};
@@ -65,9 +66,9 @@ export function acceptedNoteGap(snapshot, cover) {
   const coverOk = cover?.status === 'pass'
     || (cover?.status === 'incomplete' && JSON.stringify(cover.issues) === JSON.stringify(['metrics_incomplete']));
   if (snapshot?.status !== 'incomplete' || !onlyMissingArticles || !coverOk) return null;
-  if (missing < 1 || missing > NOTE_ACCEPTED_MISSING_ROWS) return null;
+  if (!Number.isFinite(missing) || missing < 1) return null;
   if (coverage.paginationComplete !== true || coverage.totalsMatched !== true) return null;
-  return { code: 'note_dashboard_row_hidden', missingRows: missing, acceptedBy: 'owner-2026-09-27' };
+  return { code: 'note_dashboard_row_hidden', missingRows: missing, acceptedBy: 'owner-2026-12-18' };
 }
 
 /**

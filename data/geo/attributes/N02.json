@@ -12,8 +12,8 @@
       "key": "RailroadSection",
       "label": "鉄道",
       "attributes": [
-        { "name": "N02_001", "distributedName": "railwayType", "label": "鉄道区分", "role": "category", "valueType": "code", "codeList": "鉄道区分コード", "meaning": "鉄道路線の種類による区別" },
-        { "name": "N02_002", "distributedName": "serviceProviderType", "label": "事業者種別", "role": "category", "valueType": "code", "codeList": "事業者種別コード", "codeTable": "railway-operator", "meaning": "鉄道路線の事業者による区別" },
+        { "name": "N02_001", "distributedName": "railwayType", "label": "鉄道区分", "displayLabel": "鉄道区分コード", "role": "category", "valueType": "code", "codeList": "鉄道区分コード", "meaning": "鉄道路線の種類による区別" },
+        { "name": "N02_002", "distributedName": "serviceProviderType", "label": "事業者種別", "displayLabel": "事業者種別コード", "role": "category", "valueType": "code", "codeList": "事業者種別コード", "codeTable": "railway-operator", "meaning": "鉄道路線の事業者による区別" },
         { "name": "N02_003", "distributedName": "lineName", "label": "路線名", "role": "name", "valueType": "string", "meaning": "鉄道路線の名称" },
         { "name": "N02_004", "distributedName": "operatorName", "label": "運営会社", "role": "other", "valueType": "string", "meaning": "鉄道路線を運営する会社" }
       ]
@@ -22,8 +22,8 @@
       "key": "Station",
       "label": "駅",
       "attributes": [
-        { "name": "N02_001", "distributedName": "railwayType", "label": "鉄道区分", "role": "category", "valueType": "code", "codeList": "鉄道区分コード", "meaning": "鉄道路線の種類による区別" },
-        { "name": "N02_002", "distributedName": "serviceProviderType", "label": "事業者種別", "role": "category", "valueType": "code", "codeList": "事業者種別コード", "codeTable": "railway-operator", "meaning": "鉄道路線の事業者による区別" },
+        { "name": "N02_001", "distributedName": "railwayType", "label": "鉄道区分", "displayLabel": "鉄道区分コード", "role": "category", "valueType": "code", "codeList": "鉄道区分コード", "meaning": "鉄道路線の種類による区別" },
+        { "name": "N02_002", "distributedName": "serviceProviderType", "label": "事業者種別", "displayLabel": "事業者種別コード", "role": "category", "valueType": "code", "codeList": "事業者種別コード", "codeTable": "railway-operator", "meaning": "鉄道路線の事業者による区別" },
         { "name": "N02_003", "distributedName": "lineName", "label": "路線名", "role": "other", "valueType": "string", "meaning": "鉄道路線の名称" },
         { "name": "N02_004", "distributedName": "operatorName", "label": "運営会社", "role": "other", "valueType": "string", "meaning": "鉄道路線を運営する会社" },
         { "name": "N02_005", "distributedName": "stationName", "label": "駅名", "role": "name", "valueType": "string", "meaning": "駅の名称" },

@@ -68,22 +68,6 @@ export interface BlogImageMetadata {
   background: BlogBackgroundMetadata;
 }
 
-/**
- * SHAを持たない旧AI背景を一度だけ共通manifestへ移行するための整合性確認。
- * 旧R2 objectの単一part ETag (MD5) と実bytesが一致しない限り採用しない。
- */
-export function adoptLegacyAiBackgroundSha256(
-  body: Buffer,
-  etag: string | null
-): string {
-  const normalizedEtag = etag?.replace(/^"|"$/g, '').toLowerCase() ?? '';
-  const md5 = createHash('md5').update(body).digest('hex');
-  if (!/^[0-9a-f]{32}$/.test(normalizedEtag) || normalizedEtag !== md5) {
-    throw new Error('legacy AI背景のR2 ETagと実bytesが一致しません');
-  }
-  return createHash('sha256').update(body).digest('hex');
-}
-
 export function publishedBlogSlugsFromIndex(value: unknown): string[] {
   const articles = Array.isArray(value)
     ? value

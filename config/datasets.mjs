@@ -513,7 +513,7 @@ export const DATASETS = [
   d("seo.latest-review", "data/seo/latest-review.json", "report", "site", "data", "キーワード改善サイクルの最新レビュー"),
   d("seo.automation-rollout", "data/seo/automation-rollout.json", "state", "site", "data", "キーワード改善の自動化の展開状況"),
   d("seo.area-theme-audits", "data/seo/audits/{date}-area-theme-audit.md", "report", "site", "data", "area と theme の責務分離の棚卸しの報告 (page-components-audit.cjs が書く。手動・不定期)", { retain: "seo-audit-area-theme" }),
-  d("ai-content.staging", "data/ai-content-staging/{**}", "state", "data", "data", "ランキング AI 解説の公開待ち (develop への push で publish-ai-content が監査して R2 へ公開し、ファイルを消す outbox。正本は R2 で、普段は空)", { transient: true }),
+  d("ai-content.staging", "contents/ai-content/{**}", "outbox", "data", "contents", "ランキング AI 解説の公開待ち (develop への push で publish-ai-content が監査して R2 へ公開し、ファイルを消す outbox。正本は R2 で、普段は空)", { transient: true }),
 
   // ── data/<取得元> : 計測 ──
   d("gsc.history", "data/gsc/history.csv", "series", "site", "data", "GSC の週次集約"),
@@ -526,7 +526,7 @@ export const DATASETS = [
   d("gsc.coverage-drilldown", "data/gsc/coverage-drilldown/{week}/{name}", "series", "site", "data", "GSC カバレッジ 6 種別の週次ドリルダウン", { retain: "gsc-coverage-drilldown" }),
   d("gsc.coverage-drilldown-history", "data/gsc/coverage-drilldown/history.csv", "series", "site", "data", "カバレッジ件数の推移"),
   d("gsc.coverage-drilldown-latest", "data/gsc/coverage-drilldown/LATEST.md", "report", "site", "data", "カバレッジの最新要約"),
-  d("gsc.url-inspection", "data/gsc/url-inspection/{date}.csv", "series", "site", "data", "URL Inspection の日次詳細", { retain: "gsc" }),
+  d("gsc.url-inspection", "data/gsc/live/url-inspection/{date}.csv", "series", "site", "data", "URL Inspection の詳細 CSV (正本は R2。手元は npm run state:pull -- gsc/url-inspection)", { r2State: "state/gsc/url-inspection/" }),
   d("gsc.url-inspection-history", "data/gsc/url-inspection/history.csv", "series", "site", "data", "URL Inspection の長期集計"),
   d("gsc.url-inspection-latest", "data/gsc/url-inspection/LATEST.md", "report", "site", "data", "URL Inspection の最新要約"),
   d("gsc.resubmit-history", "data/gsc/resubmit-history.json", "ledger", "site", "data", "カバレッジ是正の再送信の記録", { schema: "config/schema/gsc.resubmit-history.schema.json" }),
@@ -540,7 +540,7 @@ export const DATASETS = [
   d("psi.batch", "data/psi/live/psi-batch-{ts}.json", "series", "site", "data", "PSI 週次計測の生 JSON (正本は R2。手元は npm run state:pull -- psi)", { r2State: "state/psi/" }),
   d("psi.history", "data/psi/history.csv", "series", "site", "data", "PSI の長期履歴"),
   d("psi.latest", "data/psi/LATEST.md", "report", "site", "data", "PSI の最新要約"),
-  d("cloudflare.snapshots", "data/cloudflare/snapshots/{date}.json", "series", "ops", "data", "Cloudflare 日次 usage", { retain: "cloudflare" }),
+  d("cloudflare.snapshots", "data/cloudflare/live/snapshots/{date}.json", "series", "ops", "data", "Cloudflare 日次 usage の生 JSON (正本は R2。手元は npm run state:pull -- cloudflare/snapshots)", { r2State: "state/cloudflare/snapshots/" }),
   d("cloudflare.history", "data/cloudflare/history.csv", "series", "ops", "data", "Cloudflare usage の推移"),
   d("cloudflare.latest", "data/cloudflare/LATEST.md", "report", "ops", "data", "Cloudflare usage の最新要約"),
   d("adsense.history", "data/adsense/history{name}", "series", "ads", "data", "AdSense の週次履歴 (2026-08-29〜10-10 は配信停止、2026-10-11 に手動枠で再開)"),
@@ -576,6 +576,7 @@ export const DATASETS = [
   d("claude.model-canary", `${SM}/model-usage/canary/{date}-{name}.json`, "evidence", "ops", "state", "モデル / effort の canary 比較", { retain: "model-usage-canary" }),
   d("claude.prompt-evals", `${SM}/prompt-evals/{date}.json`, "evidence", "ops", "state", "プロンプト評価の結果"),
   d("ops.ci-requests", "data/{name}-requests.json", "state", "ops", "data", "cloud セッションが CI に頼む実行依頼 (workflow の代理起動など)。CI が消費して git rm するので普段は 0 件", { transient: true }),
+  d("ops.auth-services", "data/ops/auth-services.json", "master", "ops", "data", "ログインや鍵が要る外部サービスの棚卸し (用途・確認の手段・影響する業務・API の有無。秘密の値と状態は持たない)", { schema: "config/schema/ops.auth-services.schema.json" }),
   d("ops.monthly-jobs", "data/ci/monthly-jobs/{name}.json", "state", "ops", "data", "月次ジョブの最終実行"),
   d("ops.releases", "data/releases/{date}-{name}.json", "evidence", "ops", "data", "release の検証証跡", { retain: "releases" }),
   d("instagram.token", "data/sns/instagram-token.json", "state", "channel", "data", "Instagram トークンの更新日と期限 (トークン本体は置かない)"),
@@ -829,6 +830,7 @@ export const DATASETS = [
   d("gsc.coverage-submitted", "data/gsc/coverage-submitted-history.csv", "series", "site", "data", "カバレッジ「すべての送信済みページ」ビューの週次件数 (未取得週は status=missing・空欄)"),
   d("gsc.coverage-totals", "data/gsc/coverage-totals-history.csv", "series", "site", "data", "カバレッジ件数の推移 (是正キュー側)"),
   d("search-growth.state", "data/search-growth/{name}.json", "state", "site", "data", "検索成長の候補・健全性・抑制台帳"),
+  d("search-growth.live-observations", "data/search-growth/live/{name}.json", "state", "site", "data", "検索成長の正規化済み観測 (latest.json の写し observations.json)。正本は R2。手元は npm run state:pull -- search-growth --latest", { r2State: "state/search-growth/" }),
   d("search-growth.manifests", "data/search-growth/manifests/{week}.json", "evidence", "site", "data", "検索成長の週次入力の固定", { retain: "search-growth-manifests" }),
   d("search-growth.archives", "data/search-growth/archives/{name}.json", "evidence", "site", "data", "旧検索実績の非公開R2保全先と復元用ハッシュ"),
   d("effect.reassessments", "data/effect-verdict/reassessments/{week}/{name}.json", "ledger", "strategy", "data", "原本hashに結んだ効果判定契約の再評価 (append-only)", { schema: "config/schema/effect.verdicts.schema.json" }),
@@ -849,6 +851,10 @@ export const DATASETS = [
     ],
   }),
   d("blog.operations", "data/blog/{name}", "state", "site", "data", "ブログの週次指標・是正キュー・トピックキュー・図の系譜と監査・勝ち要因"),
+  d("blog.non-template-charts", "data/blog/ledger/non-template-chart-allowlist.json", "ledger", "site", "data", "型から作られていない旧形式の図のうち、公開前の検査が止めない図の一覧 (縮小専用)", { schema: "data/blog/ledger/non-template-chart-allowlist.schema.json" }),
+  d("blog.non-template-charts-schema", "data/blog/ledger/non-template-chart-allowlist.schema.json", "schema", "site", "data", "上の一覧の JSON Schema"),
+  d("blog.critic-finding-gates", "data/blog/ledger/critic-finding-gates.json", "ledger", "site", "data", "critic の指摘の型ごとに、機械の検査があるか、無いなら理由", { schema: "data/blog/ledger/critic-finding-gates.schema.json" }),
+  d("blog.critic-finding-gates-schema", "data/blog/ledger/critic-finding-gates.schema.json", "schema", "site", "data", "上の一覧の JSON Schema"),
   d("blog.articles", "data/blog/ledger/articles.json", "ledger", "site", "data", "ブログ記事の ID 台帳 (slug・題・状態・公開日・更新日・使う指標・タグ・本文の所在)。記事の一覧の正本で、ページの索引 (content.pages の blog) はここから作る。本文と図の実体は R2。sync-content-catalog が R2 の app/blog/all.json を読んだときだけ upsert し、一覧から消えた記事は消さず状態を gone にする", {
     schema: "data/blog/ledger/articles.schema.json",
     refs: [
@@ -895,6 +901,14 @@ export const DATASETS = [
   d("estat.ssds-year-format-decisions", "data/estat/ssds-year-format/decisions.json", "ledger", "data", "data", "SSDS の指標の年の区切り (暦年 / 年度) の判断。期間で決まらない調査の年の呼び方・定義ページの誤りの上書き・都道府県の指標と同じ定義だと確かめた市区町村の指標・判定できない指標の一覧 (理由付き・縮小専用)。検査は npm run estat:ssds-year-format:check", { schema: "data/estat/ssds-year-format/decisions.schema.json", refs: [
       { field: "undetermined[].key", to: "registry:metrics" },
     ] }),
+  d("estat.ssds-level-exceptions", "data/estat/ssds-level-exceptions/decisions.json", "ledger", "data", "data", "SSDS 県版候補のうち検査が保留にした項目 (推計人口の同名・単位差・最新年の欠測) と、指標候補表の high 行の分類 (統合 / 独立 / 保留・根拠・再検査条件)。merge と hold は拡充の次バッチから外す。検査は npm run estat:ssds-exceptions:check", { schema: "data/estat/ssds-level-exceptions/decisions.schema.json" }),
+  d("estat.ssds-level-exceptions-schema", "data/estat/ssds-level-exceptions/decisions.schema.json", "schema", "data", "data", "上の判断の JSON Schema"),
+  d("estat.ssds-city-coverage", "data/estat/ssds-city-coverage/decisions.json", "ledger", "data", "data", "社会・人口統計体系の市区町村 22 表のうち公開指標と対応しない項目の採否 (候補・統合先・保留理由と見直す条件)。npm run estat:ssds-cities が、未分類と、公開済みになったのに残っている行を止める", { schema: "data/estat/ssds-city-coverage/decisions.schema.json", refs: [
+      { field: "items.*.mergeInto", to: "registry:metrics" },
+      { field: "items.*.metricKey", to: "registry:metrics" },
+      { field: "items.*.surveyId", to: "surveys.master", key: "[].id" },
+    ] }),
+  d("estat.ssds-city-coverage-schema", "data/estat/ssds-city-coverage/decisions.schema.json", "schema", "data", "data", "上の採否の JSON Schema"),
   d("estat.ssds-year-format-decisions-schema", "data/estat/ssds-year-format/decisions.schema.json", "schema", "data", "data", "上の判断の JSON Schema"),
   d("estat.monthly-decisions", "data/estat/monthly/decisions.json", "ledger", "data", "data", "月次の統計の採否・使い道・問い。サイトの指標は年単位なので、月別の図と季節の話題の入口をここで管理する", {
     schema: "data/estat/monthly/decisions.schema.json",
@@ -914,6 +928,15 @@ export const DATASETS = [
     ],
   }),
   d("geo.subjects-schema", "data/geo/subjects/subjects.schema.json", "schema", "data", "data", "上の台帳の JSON Schema"),
+  d("geo.questions", "data/geo/questions/questions.json", "master", "data", "data", "地域分析の問いのページ (/geo/<問い>) の台帳 (分析の型 = 組の作り方・途中結果・検算・図の決まりと、問いごとの入力・組の決め方・読み方・言わないこと・関係・公開の状態。geo は計算と並べた結果まで。GEO-QUESTION-DESIGN-01)", {
+    schema: "data/geo/questions/questions.schema.json",
+    refs: [
+      { field: "questions[].inputs[].ksjDataId", to: "geo.ksj-datasets", key: "datasets.$keys" },
+      { field: "questions[].inputs[].metricKey", to: "registry:metrics" },
+      { field: "questions[].analysisType", to: "geo.questions", key: "analysisTypes[].id" },
+    ],
+  }),
+  d("geo.questions-schema", "data/geo/questions/questions.schema.json", "schema", "data", "data", "上の台帳の JSON Schema"),
   d("geo.ksj-datasets", "data/geo/ksj/datasets.json", "master", "data", "data", "国土数値情報 (KSJ) の登録データセット (dataId をキーにした純メタと ranking 定義。notes は判断の記録)。技術設定は registry.ts。読み込みは packages/gis/src/mlit-ksj/datasets.ts", {
     schema: "config/schema/geo.ksj-datasets.schema.json",
     refs: [
@@ -1318,6 +1341,7 @@ export const DATASETS = [
   // ── .claude の運用資産 (external)。管理画面が表示のために読む置き場。コードは .claude を直書きせず datasetPath / datasetDir で引く ──
   d("agent.todo", ".claude/todo/{name}.md", "agent-asset", "ops", "agent-ops", "作業カードの台帳 (backlog・improvements・annual などの置き場)", { external: true }),
   d("agent.todo-backlog", ".claude/todo/backlog.md", "agent-asset", "ops", "agent-ops", "バックログ (v3 のカード形式)", { external: true }),
+  d("agent.todo-annual", ".claude/todo/annual.md", "agent-asset", "ops", "agent-ops", "年次計画へ移したカード", { external: true }),
   d("agent.todo-improvements", ".claude/todo/improvements.md", "agent-asset", "ops", "agent-ops", "改善施策の TODO 真実源", { external: true }),
   d("agent.rules", ".claude/rules/{name}.md", "agent-asset", "ops", "agent-ops", "規約 (rules)。事業計画の管理画面が文書の更新日を読む", { external: true }),
   d("agent.memory", ".claude/memory/{name}.md", "agent-asset", "ops", "agent-ops", "プロジェクト固有の恒常事実 (auto memory の正典)", { external: true }),
@@ -1329,6 +1353,7 @@ export const DATASETS = [
   d("agent.auth-credentials", ".claude/config/auth-credentials.json", "agent-asset", "ops", "agent-ops", "ログインと資格情報の登録 (パスワードは置かない)", { external: true }),
   d("agent.mcp-servers", ".claude/config/mcp-servers.json", "agent-asset", "ops", "agent-ops", "MCP サーバーの用途と使う場所", { external: true }),
   d("agent.backlog-routing-policy", ".claude/config/backlog-routing-policy.json", "agent-asset", "ops", "agent-ops", "バックログ処理のモデル振り分け方針", { external: true }),
+  d("agent.critic-finding-types", ".claude/config/critic-finding-types.json", "agent-asset", "ops", "agent-ops", "critic の指摘の型", { external: true }),
   d("agent.review-wiring", ".claude/config/review-wiring.json", "agent-asset", "ops", "agent-ops", "週次・月次レビューの配線", { external: true }),
   d("agent.settings", ".claude/settings.json", "agent-asset", "ops", "agent-ops", "Claude Code のプロジェクト設定 (共有)。ホームの同名ファイルも同じ相対パスで読む", { external: true }),
   d("agent.settings-local", ".claude/settings.local.json", "agent-asset", "ops", "agent-ops", "Claude Code の端末ごとの設定 (git 管理外)", { external: true, untracked: true }),
@@ -1344,7 +1369,12 @@ export const DATASETS = [
   d("site.page-heroes", "assets/page-heroes/{name}", "asset", "site", "assets", "カテゴリ・ホーム・テーマのヒーロー画像の原本 (webp にして apps/web/public へ)"),
   d("design.proposals", "assets/design-proposals/{name}", "asset", "site", "assets", "デザイン提案の画像"),
   d("design.reference", "assets/design-reference/{**}", "asset", "site", "assets", "参考サイト (shadcndashboard・Flowly など) の撮影と部品ごとの実測値。どれを参考にするかは台帳 design.references"),
-  d("x.bookmarks", "data/x-bookmarks/bookmarks.json", "ledger", "channel", "data", "X でブックマークした投稿を stats47 の材料として記録する台帳 (URL・Drive の原本の置き場・自分の言葉の要約・判定・展開先)。他人の本文・画像は持たない。収集は collect-x-bookmarks.mjs、判定は skill x-bookmarks", { schema: "config/schema/x-bookmarks.schema.json" }),
+  d("x.bookmarks", "data/x-bookmarks/bookmarks.json", "ledger", "channel", "data", "X でブックマークした投稿を stats47 の材料として記録する台帳 (URL・Drive の原本の置き場・自分の言葉の要約・判定・展開先)。他人の本文・画像は持たない。収集は collect-x-bookmarks.mjs、判定は skill x-bookmarks", { schema: "config/schema/x-bookmarks.schema.json", refs: [
+      { field: "bookmarks[].destination.id", where: { ledger: "open-data.datasets" }, to: "open-data.datasets", key: "datasets[].id" },
+      { field: "bookmarks[].destination.id", where: { ledger: "geo.ksj-datasets" }, to: "geo.ksj-datasets", key: "datasets.$keys" },
+      { field: "bookmarks[].destination.id", where: { ledger: "blog.articles" }, to: "blog.articles", key: "articles[].slug" },
+      { field: "bookmarks[].destination.id", where: { ledger: "sns.buzz-map-curated-ideas" }, to: "sns.buzz-map-curated-ideas", key: "ideas[].ideaId" },
+    ] }),
   d("design.references", "data/design-references/references.json", "ledger", "site", "data", "参考サイトの台帳 (URL・採否と理由・撮影と実測の置き場・反映先)。管理画面「サイト > 参考サイト」が読む", { schema: "config/schema/design.references.schema.json" }),
   d("ads.placements", P.ADS_PLACEMENTS, "master", "site", "data", "広告の枠の台帳 (大きさの語彙・枠の種類と箱の寸法・ページごとの置き方・共通のルール)。ページの置き方は apps/web の ad-placements テストがコードと照合する", { schema: "config/schema/ads.placements.schema.json", refs: [
       { field: "sizes[].adIds[]", to: "affiliate.ads", key: "ads[].id" },
@@ -1366,6 +1396,7 @@ export const DATASETS = [
   d("psi.metric-snapshots", "data/psi/metric-snapshots/{date}/{name}", "series", "site", "data", "性能指標の snapshot"),
   d("sns.metric-snapshots", "data/sns/metric-snapshots/{date}/{name}", "series", "channel", "data", "SNS 投稿の指標の時系列", { retain: "sns-metric-snapshots" }),
   d("business.nsm-weekly", "data/nsm/weekly-snapshots/{name}.json", "series", "strategy", "data", "週次収益 (NSM) の snapshot", { schema: "config/schema/business.nsm-weekly.schema.json" }),
+  d("business.analyses", "data/reviews/analyses/{date}-{name}.md", "evidence", "strategy", "data", "再利用する分析・提案の判断根拠。領域別の証拠と原票IDを結ぶ。進捗は持たない"),
   d("business.weekly-reviews", "data/reviews/weekly/{week}.md", "report", "strategy", "data", "週次レビュー"),
   d("business.monthly-reviews", "data/reviews/monthly/{month}.md", "report", "strategy", "data", "月次レビュー"),
 ];
@@ -1515,7 +1546,11 @@ export const RETIRED = [
   { from: "config/domains.json", to: "data/business/domains.json", since: "2026-11-10" },
   { from: "config/kdp-listings.json", to: "data/products/kdp/listings.json", since: "2026-11-10" },
   { from: "config/note-hashtags", to: "data/note/hashtags.json", since: "2026-11-10" },
-  { from: "config/ads/placements.json", to: "data/ads/placements.json", since: "2026-11-10" },
+  { from: "config/ads/placements.json", to: "data/affiliate/ledger/placements.json", since: "2026-11-10" },
+  // 2026-12-17 (DIR-PLACEMENT-CLEANUP-01): 広告の枠の台帳は affiliate の台帳の置き場へ
+  { from: "data/ads/placements.json", to: "data/affiliate/ledger/placements.json", since: "2026-12-17" },
+  // AI 解説の公開待ちは他の媒体の outbox と同じ contents/ へ
+  { from: "data/ai-content-staging", to: "contents/ai-content", since: "2026-12-17" },
   { from: "config/theme-selection-viewpoints.json", to: "data/themes/viewpoints/selection.json", since: "2026-11-10" },
   { from: "research-theme-catalog/reference/public-dashboard-catalog.json", to: "data/themes/research/public-dashboards.json", since: "2026-11-10" },
   { from: "sync-survey-master", to: "(廃止。対応表は調査の id だけを持つので、調査マスタへ同期するものが無い)", since: "2026-11-10" },

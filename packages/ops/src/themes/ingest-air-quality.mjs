@@ -110,7 +110,7 @@ async function main() {
   const generatedAt = new Date().toISOString();
   // Validate every config/payload before writing any canonical data.
   const payloads = FIELDS.map(([key, field]) => {
-    const config = METRICS_REGISTRY[key];
+    const config = /** @type {any} */ (METRICS_REGISTRY[key]);
     assert.ok(config?.isActive && config.source.kind === 'external', `Missing active metric: ${key}`);
     assert.equal(config.source.config.provenance.pdfUrl, AIR_SOURCE.url);
     assert.equal(config.source.config.provenance.pdfPage, AIR_SOURCE.pdfPage);

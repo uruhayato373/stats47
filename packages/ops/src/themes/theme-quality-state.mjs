@@ -17,7 +17,7 @@ const partPath = (filename, field, shard = 1) =>
 function readShard(filename, field, entry, shard) {
   const body = fs.readFileSync(partPath(filename, field, shard));
   if (sha256(body) !== entry?.sha256) throw new Error(`Quality state checksum mismatch: ${field}`);
-  const rows = JSON.parse(body);
+  const rows = JSON.parse(String(body));
   if (!Array.isArray(rows) || rows.length !== entry.count) throw new Error(`Quality state count mismatch: ${field}`);
   return rows;
 }

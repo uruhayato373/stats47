@@ -1,0 +1,48 @@
+<!-- data-source: unmarried-summary-findings.json | generated: 2026-12-01T13:11:40.699Z -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 614" width="960" height="614" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" role="img" aria-label="この記事でわかったこと">
+  <style>
+    .svg-bg{fill:#ffffff}
+    .svg-plot{fill:#f9fafb}
+    .svg-plot-border{stroke:#d1d5db}
+    .svg-title{fill:#1f2937}
+    .svg-axis{fill:#374151}
+    .svg-tick{fill:#6b7280}
+    .svg-grid{stroke:#e5e7eb}
+    @media (prefers-color-scheme:dark){
+    .svg-bg{fill:#0f172a}
+    .svg-plot{fill:#1e293b}
+    .svg-plot-border{stroke:#334155}
+    .svg-title{fill:#e2e8f0}
+    .svg-axis{fill:#cbd5e1}
+    .svg-tick{fill:#94a3b8}
+    .svg-grid{stroke:#334155}
+    }
+  </style>
+  <rect width="960" height="614" class="svg-bg"/>
+  <text x="480" y="46" text-anchor="middle" font-size="26" font-weight="bold" class="svg-title">この記事でわかったこと</text>
+  <rect x="40" y="72" width="880" height="94" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="119" r="18" fill="#dc2626"/>
+  <text x="58" y="125" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">1</text>
+  <text x="90" y="103.6" font-size="18" font-weight="bold" class="svg-title"><tspan x="90" dy="0">男性の未婚率は2005年をピークに微減</tspan></text>
+  <text x="90" y="125.6" font-size="16" class="svg-axis"><tspan x="90" dy="0">30-34歳男性の全国平均: 1980年21.5% → 2005年47.1% → 202</tspan><tspan x="90" dy="22">0年43.7%。急増から頭打ちへ</tspan></text>
+  <rect x="40" y="176" width="880" height="94" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="223" r="18" fill="#dc2626"/>
+  <text x="58" y="229" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">2</text>
+  <text x="90" y="207.6" font-size="18" font-weight="bold" class="svg-title"><tspan x="90" dy="0">女性は30年で3.7倍に急増</tspan></text>
+  <text x="90" y="229.6" font-size="16" class="svg-axis"><tspan x="90" dy="0">30-34歳女性: 1980年9.1% → 2020年33.6%。特に1990〜2005</tspan><tspan x="90" dy="22">年の上昇が急激</tspan></text>
+  <rect x="40" y="280" width="880" height="94" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="327" r="18" fill="#dc2626"/>
+  <text x="58" y="333" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">3</text>
+  <text x="90" y="311.6" font-size="18" font-weight="bold" class="svg-title"><tspan x="90" dy="0">婚姻率は半世紀で半減</tspan></text>
+  <text x="90" y="333.6" font-size="16" class="svg-axis"><tspan x="90" dy="0">1975年の8.4‰から2022年の4.0‰へ。初婚年齢は夫27→31歳、妻25→30歳</tspan><tspan x="90" dy="22">に上昇</tspan></text>
+  <rect x="40" y="384" width="880" height="94" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="431" r="18" fill="#dc2626"/>
+  <text x="58" y="437" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">4</text>
+  <text x="90" y="415.6" font-size="18" font-weight="bold" class="svg-title"><tspan x="90" dy="0">地方ほど男性の未婚率が高い</tspan></text>
+  <text x="90" y="437.6" font-size="16" class="svg-axis"><tspan x="90" dy="0">秋田51.8%・青森51.4%。都市部の大阪39.3%・東京39.9%と10ポイント以上</tspan><tspan x="90" dy="22">の差</tspan></text>
+  <rect x="40" y="488" width="880" height="94" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="535" r="18" fill="#dc2626"/>
+  <text x="58" y="541" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">5</text>
+  <text x="90" y="519.6" font-size="18" font-weight="bold" class="svg-title"><tspan x="90" dy="0">未婚率と出生率は逆相関</tspan></text>
+  <text x="90" y="541.6" font-size="16" class="svg-axis"><tspan x="90" dy="0">未婚率が高い県ほど出生率が低い傾向。東京は未婚率は低いが出生率も最低（0.99）という例</tspan><tspan x="90" dy="22">外</tspan></text>
+</svg>

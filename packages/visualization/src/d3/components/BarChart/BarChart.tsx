@@ -18,7 +18,7 @@ import {
   stackedNumericValues,
 } from '@stats47/types';
 
-import { cn } from "@stats47/components";
+import { ChartLegend, cn } from "@stats47/components";
 import {
   computeChartLayout,
   computeFontSize,
@@ -28,7 +28,7 @@ import {
 import { CHART_STYLES } from "../../constants";
 import { useD3Tooltip } from "../../hooks/useD3Tooltip";
 import { useReadableFontSize } from "../../hooks/useReadableFontSize";
-import { D3ChartLegend } from "../shared/D3ChartLegend";
+import { useChartLegendLead } from "../shared/chart-legend-lead";
 import type { ChartDataNode } from "../../types/base";
 import type { BarChartProps } from "./types";
 import { fitSvgViewBox } from "../../utils/fit-svg-viewbox";
@@ -65,6 +65,7 @@ export function BarChart({
     const svgRef = useRef<SVGSVGElement>(null);
     const containerRef = useRef<HTMLDivElement>(null);
     const { showTooltip, hideTooltip, updateTooltipPosition } = useD3Tooltip();
+    const legendLead = useChartLegendLead();
 
     // --- レイアウト計算 ---
     const margins = computeMarginsByRatio(width, height, CHART_STYLES.margin.horizontal);
@@ -318,7 +319,7 @@ export function BarChart({
     return (
         <div className={cn("relative flex flex-col w-full", className)}>
             {title && <h3 className="text-lg font-semibold mb-4 self-start">{title}</h3>}
-            {showLegend && <D3ChartLegend items={legendItems} />}
+            {showLegend && <ChartLegend items={legendItems} layout="chart-header" lead={legendLead} />}
             <div ref={containerRef} className="relative w-full overflow-hidden">
                 <svg
                     ref={svgRef}

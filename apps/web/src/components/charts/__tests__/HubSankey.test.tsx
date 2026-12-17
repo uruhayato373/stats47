@@ -1,4 +1,4 @@
-import { render } from "@testing-library/react";
+import { fireEvent, render } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 
 import { HubSankey } from "../HubSankey";
@@ -86,5 +86,23 @@ describe("HubSankey — usableHeight", () => {
     expect(viewBoxHeight(short.container)).toBeLessThan(
       viewBoxHeight(tall.container),
     );
+  });
+});
+
+describe("HubSankey — 選んだ流れだけ色を残す", () => {
+  const ribbons = (container: HTMLElement) => [...container.querySelectorAll("svg > path")];
+
+  it("何も選ばないときは全部の帯が同じ濃さで、タップした流れだけ濃く、ほかは灰色になる", () => {
+    const { container, getByText } = render(<HubSankey {...BASE} chrome="bare" />);
+    expect(ribbons(container).map((p) => p.getAttribute("fill-opacity"))).toEqual(["0.4", "0.4", "0.4", "0.4"]);
+
+    fireEvent.click(getByText("B県", { exact: false }));
+    expect(ribbons(container).map((p) => p.getAttribute("fill-opacity"))).toEqual(["0.15", "0.75", "0.15", "0.15"]);
+    expect(ribbons(container)[1]).toHaveAttribute("fill", BASE.leftColor);
+    expect(ribbons(container)[2]).toHaveClass("fill-muted-foreground");
+
+    // もう一度押すと元に戻る
+    fireEvent.click(getByText("B県", { exact: false }));
+    expect(ribbons(container).map((p) => p.getAttribute("fill-opacity"))).toEqual(["0.4", "0.4", "0.4", "0.4"]);
   });
 });

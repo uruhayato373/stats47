@@ -36,6 +36,4 @@ export const fireDepartmentEmergencyCarCountPer100k: MetricConfig = {
     "isCalculated": false,
   },
   "isActive": true,
-  "surveyScope": "not-applicable",
-  "surveyScopeReason": "消防庁が都道府県・市町村の消防機関の現況報告を集計した行政業務報告であり、統計調査を原典としないため",
 };

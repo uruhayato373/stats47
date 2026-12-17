@@ -1,0 +1,28 @@
+{
+  "dataId": "G04-c",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-G04-c.html",
+    "specification": "KS-PS-G04-c-v1_0.pdf",
+    "dataVersion": "11",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "標高・傾斜度4次メッシュ",
+      "attributes": [
+        { "name": "G04c_001", "label": "4次メッシュコード", "displayLabel": "メッシュコード", "role": "other", "valueType": "string", "meaning": "標準地域メッシュの4次メッシュ" },
+        { "name": "G04c_002", "label": "平均標高", "role": "other", "valueType": "other", "meaning": "10mメッシュの標高値から算出する平均標高（m）" },
+        { "name": "G04c_003", "label": "最高標高", "role": "other", "valueType": "other", "meaning": "10mメッシュの標高値から算出する最高標高（m）" },
+        { "name": "G04c_004", "label": "最低標高", "role": "other", "valueType": "other", "meaning": "10mメッシュの標高値から算出する最低標高（m）" },
+        { "name": "G04c_005", "label": "最低標高コード", "role": "other", "valueType": "code", "codeList": "コードリスト型 (値は公式ページに列挙)", "meaning": "最低標高が海面下であるかどうかの区分" },
+        { "name": "G04c_006", "label": "最大傾斜角度", "role": "other", "valueType": "other", "meaning": "標高傾斜度5次メッシュ（250m）の標高から算出する最大傾斜角度（度）" },
+        { "name": "G04c_007", "label": "最大傾斜方向", "role": "other", "valueType": "code", "codeList": "コードリスト型 (値は公式ページに列挙)", "meaning": "標高傾斜度5次メッシュ（250m）の標高から算出する最大傾斜の方向" },
+        { "name": "G04c_008", "label": "最小傾斜角度", "role": "other", "valueType": "other", "meaning": "標高傾斜度5次メッシュ（250m）の標高から算出する最小傾斜角度 （度）" },
+        { "name": "G04c_009", "label": "最小傾斜方向", "role": "other", "valueType": "code", "codeList": "コードリスト型 (値は公式ページに列挙)", "meaning": "標高傾斜度5次メッシュ（250m）の標高から算出する最小傾斜の方向" },
+        { "name": "G04c_010", "label": "平均傾斜角度", "role": "other", "valueType": "other", "meaning": "標高傾斜度5次メッシュ（250m）の標高から算出する傾斜角度の平均値（度）" }
+      ]
+    }
+  ]
+}

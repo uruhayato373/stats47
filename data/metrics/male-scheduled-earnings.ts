@@ -10,7 +10,7 @@ export const maleScheduledEarnings: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003426933",
-    "cdTab": "10",
+    "cdTab": "10,42",
     "cdCat03": "01",
     "cdCat04": "01",
     "cdCat01": "02",
@@ -21,8 +21,8 @@ export const maleScheduledEarnings: MetricConfig = {
     "prefecture",
   ],
   "years": {
-    "from": 2021,
-    "to": 2022,
+    "from": 2020,
+    "to": 2023,
   },
   "yearFormat": "calendar",
   "visualization": {

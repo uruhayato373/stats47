@@ -5,7 +5,7 @@ description: AdSense の週次メトリクスを広告ユニット別に追い�
 primary_agent: affiliate-manager
 ---
 
-> **2026-10-11: 新アカウント (`pub-9055416085403520`) の手動枠 11 ユニットで再開した** (自動広告・広告インテントはオフ)。
+> **2026-10-11: 新アカウント (`pub-9055416085403520`) の手動枠 11 ユニットで再開した** (再開時は自動広告・広告インテントがオフ。自動広告は 2026-11-04 から管理画面でオン、2026-11-11 のオーナー決定で続ける。広告インテントは管理画面でオンでも body の `google-anno-skip` が拒否する。設定の正本は `affiliate-ads-standards.md`「AdSense の配置の規則」)。
 > 2026-09-20 の「恒久停止」で凍結していたこのループを、再開に合わせて戻した。経緯と残りの手順は 2026-10-11 に再開済み。配置の見直しは improvements `ADSENSE-PLACEMENT-01`、
 > 恒久事実は `.claude/memory/project_monetization_contract.md`、収益モデルの正典は `docs/00_プロジェクト管理/02_事業戦略.md` §4.1。
 >
@@ -161,7 +161,7 @@ AdSense メトリクス取得の優先順:
 
 AdSense 特有の改善パターン:
 - 広告配置最適化（First Viewable Impression を意識）
-- Auto ads ON/OFF 実験 (現在はオフ。2026-08 に自動広告が出典の文言をリンクへ書き換えた事故があるため、戻すなら原因が自動広告そのものか広告インテントだけかを AdSense 公式ヘルプで確かめ、オーナー承認を得てから。`affiliate-ads-standards.md` §12)
+- 自動広告の設定の変更 (今は 2026-11-04 からオンで、2026-11-11 のオーナー決定で続ける。2026-08 に自動広告が出典の文言をリンクへ書き換えた事故は `google-anno-skip` と本番の検査 (`third-party-dom-injection.spec.ts`) で防ぐ。設定を変える提案はオーナー承認を前提にする。`affiliate-ads-standards.md`「AdSense の配置の規則」)
 - フォーマット変更（ディスプレイ → インフィード / 関連コンテンツ）
 - ページ速度改善（Core Web Vitals との相乗効果）
 - CLS 対策（AdSense は CLS の主要因になりがち）

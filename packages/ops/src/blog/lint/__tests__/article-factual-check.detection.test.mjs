@@ -181,6 +181,15 @@ const BONITO_ROWS = [
 ];
 
 describe("別指標・別年・別地名の数値を主指標と照合しない", () => {
+  it("★「北海道・東北」は地方の呼び名なので北海道の順位とせず、続く県の順位として照合する", () => {
+    withGroundTruth(BONITO_ROWS, (gt) => {
+      assert.deepEqual(checkRankClaims("北海道・東北では福島県が12位と目立つ。", gt), []);
+      const wrong = checkRankClaims("北海道・東北では福島県が13位と目立つ。", gt);
+      assert.equal(wrong.length, 1);
+      assert.match(wrong[0], /福島/);
+    });
+  });
+
   it("★同じ文に data に無い指標名 (購入数量) があれば、その順位を漁獲量と照合しない", () => {
     withGroundTruth(BONITO_ROWS, (gt) => {
       const r = checkRankClaims("カツオの購入数量では、福島県が3位に入る。", gt);
@@ -682,6 +691,48 @@ describe("1 文に 2 つの指標の順位が出るとき、対象指標でな�
       },
       META,
     );
+  });
+});
+
+describe("指標名の語の頭の県名は指標名に含めない (mentionsForeignMetric の県名混入)", () => {
+  const ROWS = [
+    { areaName: "愛知県", rank: 1, value: 48000, label: "製造品出荷額等", unit: "十億円" },
+    { areaName: "東京都", rank: 2, value: 9000, label: "製造品出荷額等", unit: "十億円" },
+  ];
+
+  it("★「愛知県の製造品出荷額は5位」を、指標名の「愛知県の製造品出荷額」が label に無いので別の指標という理由で素通りさせない", () => {
+    withGroundTruth(ROWS, (gt) => {
+      assert.equal(checkRankClaims("愛知県の製造品出荷額は5位でした。", gt).length, 1);
+      assert.equal(checkRankClaims("愛知県と東京都の製造品出荷額等は5位でした。", gt).length, 0); // 複数県の列挙は従来どおり対象外
+    });
+  });
+
+  it("正しい順位は通し、data に無い指標の順位は県名が付いていても照合しない", () => {
+    withGroundTruth(ROWS, (gt) => {
+      assert.deepEqual(checkRankClaims("愛知県の製造品出荷額は1位でした。", gt), []);
+      assert.deepEqual(checkRankClaims("愛知県の出生数は5位でした。", gt), []);
+    });
+  });
+});
+
+describe("人口10万人当たりの指標を助詞つきで書いた文の値も照合する", () => {
+  const ROWS = [
+    { areaName: "高知県", rank: 1, value: 12.1, label: "人口10万人当たり病院数", unit: "件" },
+    { areaName: "東京都", rank: 47, value: 4.6, label: "人口10万人当たり病院数", unit: "件" },
+  ];
+
+  it("★「人口10万人当たりの病院数が21.1件」の誤りを、助詞の「の」で label に当たらず派生値と読んで素通りさせない", () => {
+    withGroundTruth(ROWS, (gt) => {
+      assert.equal(checkValueClaims("高知県は人口10万人当たりの病院数が21.1件です。", gt).length, 1);
+      assert.equal(checkValueClaims("高知県の人口10万人当たりの病院数は1,210件です。", gt).length, 1);
+    });
+  });
+
+  it("正しい値は通す", () => {
+    withGroundTruth(ROWS, (gt) => {
+      assert.deepEqual(checkValueClaims("高知県は人口10万人当たりの病院数が12.1件です。", gt), []);
+      assert.deepEqual(checkValueClaims("高知県の人口10万人当たり病院数は12.1件です。", gt), []);
+    });
   });
 });
 

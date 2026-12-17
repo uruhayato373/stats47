@@ -8,6 +8,8 @@
  *   - docs:check DG084 (書いたレビューの契約違反を pre-commit / PR で止める)
  *   - 管理画面 /plan/reviews/{weekly,monthly} と週次メトリクス Issue の「サイクルの健全性」節
  *
+ * 計測 (revenue.authenticated) が 8 日届いていないことも、同じ毎朝の検査で見つける (measurement-missing)。
+ *
  * 判定の考え方 (doboku-note の移植。2026-10-01):
  *   - 週次レビュー: 完了した週 (日曜まで) ごとに 1 本。週 X のレビューは翌週の dueWeekday (正本の weekly) に必須になり、
  *     期限日から graceDays の間は催促 (warn) に留める。2026-10-10 から金曜に前週を計測し土曜に書く (dueWeekday 6)
@@ -21,6 +23,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { createRequire } from "node:module";
 import { join } from "node:path";
 import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
+import { MEASUREMENT_MAX_AGE_MS } from "../measurement/sources.mjs";
 
 const require = createRequire(import.meta.url);
 const { parseBacklog, parseAnnual, ANNUAL_FILE } = require("./backlog-lib.cjs");
@@ -426,6 +429,7 @@ export function reviewCadence(root, now = new Date()) {
   }
 
   findings.push(...monthlyJobFindings(root, wiring, cal));
+  findings.push(...measurementFindings(root, now));
 
   const wiringRows = checkWiring(root, wiring);
   for (const w of wiringRows.filter((r) => r.problem)) {
@@ -444,6 +448,23 @@ export function reviewCadence(root, now = new Date()) {
 function omitInternal(cal) {
   const { lastSunday, monthStart, ...rest } = cal;
   return rest;
+}
+
+/**
+ * Mac の土曜の取得が止まっていないか。Mac が落ちている・Claude の定期タスクが動いていないと、Mac 側の通知も出ないので、
+ * GitHub に届いた記録の古さだけで見る (失敗の中身は見ない。それは Mac の朝の通知と /ops/auth が出す)。
+ */
+function measurementFindings(root, now) {
+  const file = datasetPath("revenue.authenticated");
+  const text = readText(root, file);
+  let items = [];
+  try { items = JSON.parse(text ?? "{}").sources ?? []; } catch { /* 読めなければ下で知らせる */ }
+  // 1 つだけ取り直しても generatedAt は新しくなるので、取得元ごとに見る
+  const stale = items.filter((s) => !(now.getTime() - Date.parse(s.observedAt) <= MEASUREMENT_MAX_AGE_MS));
+  if (items.length && !stale.length) return [];
+  return [{ severity: "error", code: "measurement-missing", file,
+    message: items.length ? `ログインが要る計測が 8 日を超えて届いていない: ${stale.map((s) => s.source).join("・")} (土曜の取得が動いていないか、反映が止まっている)` : "ログインが要る計測の記録を読めない",
+    fix: "Mac で npm run auth:status を開き、止まっている処理の復旧コマンドを実行する" }];
 }
 
 /** 人間向け・Issue 本文用の Markdown */

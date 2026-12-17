@@ -14,8 +14,12 @@ const FONT = "'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans
 const TITLE_Y = 120;
 const META_Y = 184;
 
-/** Rough drawn width of a label: full width for Japanese, about 0.58 for Latin and digits. */
-export const textWidth = (text: string, size: number) => [...text].reduce((sum, c) => sum + (c.charCodeAt(0) < 0x2e80 ? size * 0.58 : size), 0);
+/**
+ * Rough drawn width of a label: about 0.58 for ASCII and half-width kana, full width for everything else.
+ * Same split as the publish lint (svg-lint.mjs estimateTextUnits). Roman numerals and circled numbers are full
+ * width in Japanese fonts; counting them as half ran "第Ⅴ階級" titles past the frame (2026-12-17).
+ */
+export const textWidth = (text: string, size: number) => [...text].reduce((sum, c) => sum + (/[ -~｡-ﾟ]/.test(c) ? size * 0.58 : size), 0);
 // The floor is the template text floor (chart-image-copy.md). At 36, 36 published titles ran past the frame (2026-12-14).
 const TITLE_MIN_SIZE = TEMPLATE_MIN_FONT_SIZE;
 /** The largest title size that fits the frame, down to the template text floor. */

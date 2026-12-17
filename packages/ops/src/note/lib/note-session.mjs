@@ -25,7 +25,7 @@ export const ACCOUNT_PATH = join(ROOT, NOTE_ACCOUNT);
 export const STATE_PATH = join(ROOT, ".local/playwright-note-state.json");
 /** セッションが切れていたときに出す、入り直しのコマンド。シェル側 (note-browser.sh) の文言と揃える。 */
 export const REFRESH_COMMAND = "node packages/ops/src/measurement/refresh-session.mjs note";
-export const SESSION_HELP = `入り直し: ${REFRESH_COMMAND}\n  (human_required と出たとき・ログイン自体が切れているときだけ --wait-human を付け、開いたブラウザで人がログインする)`;
+export const SESSION_HELP = `入り直し: ${REFRESH_COMMAND}\n  (human_required と出たとき・ログイン自体が切れているときは、オーナーが npm run auth:recover -- note を実行し、開いたブラウザでログインする)`;
 export const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0 Safari/537.36";
 
 export function readAccount() {

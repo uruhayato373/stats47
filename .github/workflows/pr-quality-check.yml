@@ -64,8 +64,11 @@ jobs:
           fetch-depth: 0
       - name: Classify changed paths
         id: plan
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || inputs.base_sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
         run: |
-          git diff --name-only -z "${{ github.event.pull_request.base.sha || inputs.base_sha }}" "${{ github.event.pull_request.head.sha || github.sha }}" \
+          git diff --name-only -z "$BASE_SHA" "$HEAD_SHA" \
             | node packages/ops/src/ci/plan-pr-quality.mjs --stdin0 >> "$GITHUB_OUTPUT"
 
   static-gates:
@@ -277,9 +280,11 @@ jobs:
         # static/dynamic/re-export/require/wrapper/alias の新規 edge を PR base と比較して弾く。
         # 既存 direct allowlist も shrink-only (最終形は 0 = 全ページ R2 snapshot 読み)。
         # 正典: .claude/todo/backlog.md の CROSS-PAGE-DATA-SSOT-01 (WP2)
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || inputs.base_sha }}
         run: |
           node --test packages/ops/src/gates/__tests__/check-web-estat-imports.test.cjs
-          node .claude/scripts/lib/check-web-estat-imports.cjs --base "${{ github.event.pull_request.base.sha || inputs.base_sha }}"
+          node .claude/scripts/lib/check-web-estat-imports.cjs --base "$BASE_SHA"
         continue-on-error: false
 
       - name: 📱 Static Asset Contract Guard
@@ -299,7 +304,7 @@ jobs:
         # 契約: .claude/rules/ui-components.md
         run: |
           node --test packages/ops/src/admin-ui/__tests__/check-admin-ui-debt.test.mjs
-          node .claude/scripts/admin-ui/check-admin-ui-debt.mjs
+          node .claude/scripts/ui/check-admin-ui-debt.mjs
         continue-on-error: false
 
       - name: 🧾 SNS Post Trace Contract

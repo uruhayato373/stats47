@@ -4,9 +4,9 @@ import React from "react";
 
 import dynamic from "next/dynamic";
 
+import { ChartLegend } from "@stats47/components";
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 
-import { ChartLegend } from "@/components/charts/ChartLegend";
 import { DIVERGING_CHART_COLORS } from "@/components/charts/ChartPalette";
 import { ChartLoadingCard } from "@/components/charts/ChartState";
 

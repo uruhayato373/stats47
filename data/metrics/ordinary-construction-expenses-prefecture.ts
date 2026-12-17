@@ -5,6 +5,8 @@ export const ordinaryConstructionExpensesPrefecture: MetricConfig = {
   "key": "ordinary-construction-expenses-prefecture",
   "title": "普通建設事業費",
   "subtitle": "都道府県財政",
+  "description": "都道府県の普通会計の歳出のうち、公共または公用の施設の新設・増設・更新などに使った費用。",
+  "note": "都道府県の決算の値で、市町村の分は含まない。被災した施設を元の形に戻す災害復旧事業費は別の費目。定義は総務省「地方財政白書」による。",
   "unit": "千円",
   "category": "construction",
   "source": {

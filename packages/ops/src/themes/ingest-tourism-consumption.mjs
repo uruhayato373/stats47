@@ -175,7 +175,7 @@ async function main() {
   const workbooks = {}; const texts = {};
   for (const [name, spec] of Object.entries(SOURCES)) {
     const source = await readPinned(spec, options['source-dir']);
-    if (spec.filename.endsWith('.xlsx')) { const workbook = new ExcelJS.Workbook(); await workbook.xlsx.load(source.bytes); workbooks[name] = workbook; }
+    if (spec.filename.endsWith('.xlsx')) { const workbook = new ExcelJS.Workbook(); await workbook.xlsx.load(/** @type {any} */ (source.bytes)); workbooks[name] = workbook; }
     else { const result = await promisify(execFile)('pdftotext', ['-layout', source.path, '-'], { encoding: 'utf8', maxBuffer: 8 * 1024 * 1024 }); texts[name] = result.stdout; }
   }
   const extracted = extractTourismConsumption(workbooks, texts);
@@ -183,7 +183,7 @@ async function main() {
   assert.ok(compact(texts.inboundReport).includes('101,316'), 'Published visit sample');
   const generatedAt = new Date().toISOString();
   const files = [...extracted.outputs, ...inboundVisits.outputs].map((output) => {
-    const config = METRICS_REGISTRY[output.metricKey];
+    const config = /** @type {any} */ (METRICS_REGISTRY[output.metricKey]);
     assert.ok(config?.isActive && config.unit === output.unit && config.yearFormat === 'calendar');
     assert.ok(config.source.kind === 'external' && config.source.fetcherKey === 'manual');
     assert.equal(config.source.config.provenance.url, SOURCES[config.key.startsWith('domestic-') ? 'domestic' : 'inbound'].url);

@@ -193,18 +193,22 @@ test('policy の全 class が model/effort/maxAttempts/delegate/apply を持つ'
   assert.equal(POLICY.classes['impl-large'].model, 'fable');
 });
 
-test('実データでキューが組める (0 件なら配線が壊れている)', () => {
+test('実データでキューが組める (sweep と宣言したカードが黙って消えたら配線が壊れている)', () => {
   const { parseHeadingEntries } = require('../parse-backlog-core.cjs');
   const file = path.join(ROOT, '.claude/todo/backlog.md');
   const { entries } = parseHeadingEntries(fs.readFileSync(file, 'utf8'), file);
-  const { picked, needsOwner, skipped } = buildQueue({
+  const { picked, ranked, needsOwner, skipped } = buildQueue({
     entries,
     ledger: emptyL(),
     quarantined: new Set(),
     policy: POLICY,
     limit: POLICY.limits.itemsPerRun,
   });
-  assert.equal(picked.length, POLICY.limits.itemsPerRun);
+  // 対象の枚数は消化が進むと減り、0 枚もありうる。枚数は固定せず、sweep と宣言したカードの行き先が必ず残ることを見る
+  const placed = new Set([...ranked, ...needsOwner, ...skipped].map((item) => item.id ?? item.entry?.id));
+  const declared = entries.filter((entry) => entry.executor === 'sweep').map((entry) => entry.id);
+  assert.deepEqual(declared.filter((id) => !placed.has(id)), []);
+  assert.equal(picked.length, Math.min(ranked.length, POLICY.limits.itemsPerRun));
   assert.ok(needsOwner.length > 0, 'owner 系 executor / 🟣 が実在するので needsOwner は 0 にならない');
   assert.ok(skipped.some((s) => /進行中/.test(s.reason)), '[進行中] が実在する');
   // 選ばれたものが owner 待ち・作業中でないこと
@@ -361,4 +365,13 @@ test('★重点領域が読めないときは黙らず queue の出力に警告�
 
   const read = run([card('ONE-01', { lane: 'サイト' })], { focusDomains: ['サイト'] });
   assert.deepEqual(read.warnings, []);
+});
+
+test('着手できないと記録したカードは選ばず、その後に日付つきの追記があれば選び直す', () => {
+  const { ledger } = recordAttempt(emptyL(), { id: 'DEAD-01', class: 'impl-large', outcome: 'skipped', at: '2026-12-05T00:00:00Z', failReason: 'class-needs-pr' }, 3);
+  const run = (body) => buildQueue({ entries: [card('DEAD-01', { body }), card('OK-01')], ledger, quarantined: new Set(), policy: POLICY, limit: 1 });
+  const stuck = run('- **観測 (2026-12-04)** 前の観測');
+  assert.deepEqual(stuck.picked.map((p) => p.id), ['OK-01']);
+  assert.match(stuck.skipped.find((s) => s.id === 'DEAD-01').reason, /class-needs-pr/);
+  assert.deepEqual(run('- **変更 (2026-12-06)** 分割した').picked.map((p) => p.id), ['DEAD-01']);
 });

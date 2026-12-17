@@ -1,0 +1,21 @@
+{
+  "dataId": "N07",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N07-2022.html",
+    "specification": "KS-PS-N07-v2_0_1.pdf",
+    "dataVersion": "22",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "バスルート",
+      "attributes": [
+        { "name": "boc", "label": "boc", "displayLabel": "運行事業者", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "featureType", "label": "featureType", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "gmlId", "label": "gmlId", "role": "other", "valueType": "other", "meaning": "未確認" }
+      ]
+    }
+  ]
+}

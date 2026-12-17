@@ -40,8 +40,8 @@ describe("isSurveyMethodSubtitle", () => {
     expect(isSurveyMethodSubtitle("家賃・設備修繕など住居への支出総額", kakei)).toBe(false);
   });
 
-  it("家計調査から計算する external の指標 (エンゲル係数) は、広い書き出しでは止めない (図の表記の読み手が subtitle を見る)", () => {
-    expect(isSurveyMethodSubtitle("都道府県庁所在市の二人以上世帯の消費支出に占める食料費の割合", { sourceKind: "external" })).toBe(false);
+  it("家計調査から計算する external の指標 (エンゲル係数) でも、調査方法の書き出しを止める", () => {
+    expect(isSurveyMethodSubtitle("都道府県庁所在市の二人以上世帯の消費支出に占める食料費の割合", { sourceKind: "external" })).toBe(true);
     expect(isSurveyMethodSubtitle("都道府県庁所在市の二人以上世帯の年間納豆消費支出額", { sourceKind: "external" })).toBe(true);
   });
 });

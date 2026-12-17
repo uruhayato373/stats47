@@ -45,6 +45,11 @@
       "import": "./src/infra-history/index.ts",
       "require": "./src/infra-history/index.ts"
     },
+    "./geo-questions": {
+      "types": "./src/geo-questions/index.ts",
+      "import": "./src/geo-questions/index.ts",
+      "require": "./src/geo-questions/index.ts"
+    },
     "./subjects": {
       "types": "./src/subjects/index.ts",
       "import": "./src/subjects/index.ts",

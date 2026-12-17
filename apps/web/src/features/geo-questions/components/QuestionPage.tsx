@@ -1,26 +1,56 @@
 import { notFound } from 'next/navigation';
 
+import { findGeoQuestion, geoQuestionHref, publishedSiblingQuestions, visibleRelatedLinks } from '@stats47/gis/geo-questions';
+
 import Link from '@/components/atoms/SiteLink';
 import { Breadcrumbs, PageHeader, PageShell } from '@/components/layout';
 import { PanelGrid } from '@/components/layout/PageShell';
+import { ContentNavigation } from '@/components/rail/ContentNavigation';
+import { RailLinksCard } from '@/components/rail/RailLinksCard';
+import { RailStack } from '@/components/rail/RailStack';
 import { SectionCard, SurfaceCard } from '@/components/surface';
 
+import { readContentRecommendations } from '@/features/content-navigation/server';
+
 import { loadGeoQuestionResult } from '../lib/load-question-result';
-import { findGeoQuestion } from '../lib/questions';
 
 import { QuestionMap } from './QuestionMap';
 import { QuestionTrendChart } from './QuestionTrendChart';
 
 /**
- * 問いのページ (試作)。問い → 比べた結果 (推移のグラフが主役) → どこの話か (地図) → 組の決め方 → 読み方 → 言わないこと。
+ * 問いのページ。問い → 比べた結果 (推移のグラフが主役) → どこの話か (地図) → 組の決め方 → 読み方 → 言わないこと。
+ * 文言は問いの台帳 (data/geo/questions) から引く。右レール (狭い画面は本文の下) には、同じ系統の公開中の問いと、
+ * 台帳 data/content で結んだ関連ランキング・テーマ・地図を出す。
  */
 export async function QuestionPage({ slug }: { slug: string }) {
   const question = findGeoQuestion(slug);
   if (!question) notFound();
   const result = await loadGeoQuestionResult(slug);
+  const siblings = publishedSiblingQuestions(slug);
+  const related = visibleRelatedLinks(question);
+  const recommendations = await readContentRecommendations({
+    sourceId: `page:geo-${slug}`,
+    kinds: ['ranking', 'theme', 'page'],
+    limit: 6,
+  });
 
   return (
     <PageShell
+      rightRail={
+        siblings.length > 0 || recommendations.length > 0 ? (
+          <RailStack>
+            {siblings.length > 0 && (
+              <RailLinksCard
+                title="同じ系統の問い"
+                layout="list"
+                trackingSurface="geo_related"
+                items={siblings.map((item) => ({ id: item.slug, label: item.question, href: geoQuestionHref(item.slug) }))}
+              />
+            )}
+            <ContentNavigation title="このページで使ったデータ・関連" items={recommendations} surface="geo_related" />
+          </RailStack>
+        ) : undefined
+      }
       header={
         <>
           <Breadcrumbs
@@ -83,17 +113,19 @@ export async function QuestionPage({ slug }: { slug: string }) {
           <p className="mt-3 font-medium">{question.notClaimed}</p>
         </SectionCard>
 
-        <SectionCard title="あわせて見る" headingAs="h2">
-          <ul className="space-y-1">
-            {question.related.map((item) => (
-              <li key={item.href}>
-                <Link href={item.href} className="text-primary underline">
-                  {item.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </SectionCard>
+        {related.length > 0 && (
+          <SectionCard title="あわせて見る" headingAs="h2">
+            <ul className="space-y-1">
+              {related.map((item) => (
+                <li key={item.href}>
+                  <Link href={item.href} className="text-primary underline">
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </SectionCard>
+        )}
 
         {result && (
           <p className="px-4 py-2 text-xs leading-relaxed text-muted-foreground">

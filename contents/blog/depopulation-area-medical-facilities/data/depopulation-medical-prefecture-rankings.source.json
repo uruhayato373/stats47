@@ -1,0 +1,36 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "国土数値情報の過疎地域ポリゴンと医療機関点を空間集計した値で、統計調査を原典としないため",
+  "source": "r2:app/gis-cross/depopulation-medical/summary.json",
+  "sources": [
+    {
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A17.html",
+      "dataset": "国土数値情報 過疎地域（A17）"
+    },
+    {
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P04.html",
+      "dataset": "国土数値情報 医療機関（P04）"
+    }
+  ],
+  "formula": "都道府県ごとに、過疎地域ポリゴン内の医療機関点数を全医療機関点数で除して100倍",
+  "unit": "％",
+  "chartType": "ranking",
+  "dataFile": "depopulation-medical-prefecture-rankings.json",
+  "displaySources": [
+    {
+      "label": "国土交通省『国土数値情報（過疎地域 A17）』",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A17.html"
+    },
+    {
+      "label": "国土交通省『国土数値情報（医療機関 P04）』",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P04-2020.html"
+    }
+  ],
+  "inputs": [
+    {
+      "url": "https://storage.stats47.jp/app/gis-cross/depopulation-medical/summary.json",
+      "key": "app/gis-cross/depopulation-medical/summary.json"
+    }
+  ]
+}

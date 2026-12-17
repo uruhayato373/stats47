@@ -4,7 +4,7 @@ import {
   addRankingImpressions,
   classifyIngest,
   matchesSource,
-  migrationPrefecture,
+  topicPrefecture,
   rankBatchTopics,
   renderBatchSummary,
   slugForTopic,
@@ -64,13 +64,21 @@ describe("slugForTopic の切り詰め", () => {
     expect(slugForTopic(topic("abortion-rate", { archetype: "A" }))).toBe("abortion-rate-prefecture-gap");
   });
 
+  it("型F は指標を持たなくても候補に入り、公開済みの記事と同じ <ローマ字>-municipal-finance にする", () => {
+    const f = { ...topic("x", { topicKey: "finance-gap-13000", archetype: "F", source: "finance-cards" }), metricKeys: [] };
+    expect(slugForTopic(f)).toBe("tokyo-municipal-finance");
+    expect(topicPrefecture(f)).toEqual({ prefCode: "13000", prefName: "東京都" });
+    const ranked = rankBatchTopics({ topics: [f], source: null, metrics: new Map(), demand: new Map(), takenSlugs: new Set() });
+    expect(ranked.map((r) => r.slug)).toEqual(["tokyo-municipal-finance"]);
+  });
+
   it("型G は県ごとに公開済みの記事と同じ <ローマ字>-migration-flow にする。全県が同じ指標なので指標名では 1 本に潰れるため", () => {
     const g = (code: string) =>
       topic("population-migration-inter-prefecture", { topicKey: `migration-${code}`, archetype: "G", source: "migration-flow" });
     expect(slugForTopic(g("13000"))).toBe("tokyo-migration-flow");
     expect(slugForTopic(g("14000"))).toBe("kanagawa-migration-flow");
-    expect(migrationPrefecture(g("01000"))).toEqual({ prefCode: "01000", prefName: "北海道" });
-    expect(migrationPrefecture(topic("abortion-rate", { archetype: "A" }))).toBeNull();
+    expect(topicPrefecture(g("01000"))).toEqual({ prefCode: "01000", prefName: "北海道" });
+    expect(topicPrefecture(topic("abortion-rate", { archetype: "A" }))).toBeNull();
   });
 });
 

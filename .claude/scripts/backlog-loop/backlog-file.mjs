@@ -8,7 +8,7 @@
  *                           [--tier high|mid|low|hold] [--due D] [--waits 承認,ログイン] [--verify CMD] [--source 名前]
  *                           [--new-because 違い] [--reopen-because 理由] [--critical] [--dry-run]
  *   npm run backlog -- observe --id X --note 見えたこと
- *   npm run backlog -- update --id X --reason 実測か決定 [--tier high|mid|low|hold] [--due D] [--wip on|off] [--waits 観測|none]
+ *   npm run backlog -- update --id X --reason 実測か決定 [--tier high|mid|low|hold] [--due D] [--wip on|off] [--waits 観測|none] [--executor 対話]
  *                           待ちの理由が時期・観測なら年間計画へ、それ以外は backlog へ、置き場も移す
  *   npm run backlog -- merge --id 旧 --into 親 --reason 理由 [--evidence 根拠]
  *   npm run backlog -- drop --id X --reason 理由 --reopen-when 日付か条件 [--evidence 根拠]
@@ -79,11 +79,12 @@ function changeOf(values) {
     change.due = values.due;
   }
   if (values.wip) { oneOf('wip', values.wip, ['on', 'off']); change.wip = values.wip === 'on'; }
+  if (values.executor) { oneOf('executor', values.executor, lib.EXECUTORS); change.executor = values.executor; }
   if (values.waits) {
     change.waits = values.waits === 'none' ? [] : values.waits.split(',').map((w) => w.trim());
     for (const w of change.waits) oneOf('waits', w, lib.WAITS);
   }
-  if (!Object.keys(change).length) throw new Error('変える軸が無い (--tier / --due / --wip / --waits)');
+  if (!Object.keys(change).length) throw new Error('変える軸が無い (--tier / --due / --wip / --waits / --executor)');
   return change;
 }
 

@@ -1,0 +1,24 @@
+{
+  "dataId": "N03",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2025.html",
+    "specification": "KS-PS-N03-v4_0.pdf",
+    "dataVersion": "20250101",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "行政区域",
+      "attributes": [
+        { "name": "N03_001", "label": "都道府県名", "displayLabel": "都道府県", "role": "other", "valueType": "string", "meaning": "当該区域における地方自治法第2条第5項で定義される市町村を包括する広域の地方公共団体である都道府県の名称" },
+        { "name": "N03_002", "label": "北海道の振興局名", "role": "other", "valueType": "string", "meaning": "当該区域における地方自治法第155条第1項で定義される支庁のうち都道府県が「北海道」である場合の振興局名の名称" },
+        { "name": "N03_003", "label": "郡名", "displayLabel": "郡・政令指定都市", "role": "other", "valueType": "string", "meaning": "当該区域における地方自治法第259条で定義される1つ以上の町村から構成される範囲の名称" },
+        { "name": "N03_004", "label": "市区町村名", "displayLabel": "市区町村", "role": "other", "valueType": "string", "meaning": "当該区域における地方自治法第2条第3項（市町村）及び地方自治法第281条の2第2項（都の特別区）で定義される基礎的な地方公共団体である市町村及び都の特別区名" },
+        { "name": "N03_005", "label": "政令指定都市の行政区名", "role": "other", "valueType": "string", "meaning": "当該区域における地方自治法第252条の20で定義される政令指定都市内に設置される行政区名" },
+        { "name": "N03_007", "label": "全国地方公共団体コード", "displayLabel": "行政区域コード", "role": "other", "valueType": "code", "codeList": "行政区域コード", "meaning": "JIS X 0401で定められている都道府県コード2桁と、JIS X 0402で定められている市区町村コード3桁から構成される5桁の数字で表現されたコード" }
+      ]
+    }
+  ]
+}

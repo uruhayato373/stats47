@@ -1,6 +1,6 @@
 import { R2_PUBLIC_BASE_URL } from "@/config/site";
 
-import { FinanceFlowSectionClient } from "./FinanceFlowSectionClient";
+import { FinanceFlowSectionClientLazy } from "./FinanceFlowSectionClientLazy";
 
 import type { FinanceFlowData } from "../lib/types";
 
@@ -23,5 +23,5 @@ export async function ThemeFinanceFlowSection() {
   } catch {
     // R2 未配置時は client 側の /api/flow フォールバックに任せる
   }
-  return <FinanceFlowSectionClient initialData={initialData} />;
+  return <FinanceFlowSectionClientLazy initialData={initialData} />;
 }

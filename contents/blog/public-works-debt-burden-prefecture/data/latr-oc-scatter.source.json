@@ -1,0 +1,35 @@
+{
+  "kind": "calculated",
+  "xKey": "local-allocation-tax-ratio-pref-finance",
+  "yKey": "ordinary-construction-expenses-prefecture",
+  "year": "2018-2022",
+  "inputs": [
+    {
+      "metricKey": "local-allocation-tax-ratio-pref-finance",
+      "role": "x"
+    },
+    {
+      "metricKey": "ordinary-construction-expenses-prefecture",
+      "role": "numerator"
+    },
+    {
+      "metricKey": "total-population",
+      "role": "denominator"
+    }
+  ],
+  "formula": "x = 地方交付税割合(歳入に占める％)を2018〜2022年度で単純平均。y = 普通建設事業費(千円) ÷ 同じ年の総人口(人) を2018〜2022年度で単純平均 [千円/人]。県の決算のみ",
+  "restore": "記事の分析手順 data/reviews/analyses/2026-12-17-public-works-fiscal.md の再現コマンド (node analyze.mjs → build_figs.mjs)",
+  "source": "r2:app/stats/local-allocation-tax-ratio-pref-finance/values.json",
+  "fetchedAt": "2026-12-17",
+  "pearsonR": 0.78,
+  "axes": {
+    "x": {
+      "year": "2018〜2022年度平均",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2018〜2022年度平均",
+      "proof": "manifest"
+    }
+  }
+}

@@ -2,10 +2,9 @@
 
 import dynamic from 'next/dynamic';
 
+import { ChartLegend } from '@stats47/components';
 import { formatUnitForDisplay } from '@stats47/data-configs/unit';
 import { formatValueWithPrecision, resolveValuePrecision } from '@stats47/utils';
-
-import { ChartLegend } from './ChartLegend';
 
 const DonutChart = dynamic(
   () => import('@stats47/visualization/d3/DonutChart').then((mod) => mod.DonutChart),

@@ -48,6 +48,8 @@ export interface ValueTableFoldOptions {
   head?: number;
   /** 下から見せる行数 (既定 3) */
   tail?: number;
+  /** 開くボタンの文言。表が全件ではなく上位だけのときに渡す (既定は「全件を見る（残り N 件）」) */
+  expandLabel?: string;
 }
 
 const FOLD_HEAD = 3;
@@ -159,5 +161,5 @@ export function ValueTable({ columns, rows, ariaLabel, caption, scrollRegion = f
       </TableBody>
     </Table>
   );
-  return folded ? <ValueTableFold hiddenCount={folded.size}>{table}</ValueTableFold> : table;
+  return folded ? <ValueTableFold hiddenCount={folded.size} expandLabel={typeof fold === 'object' ? fold.expandLabel : undefined}>{table}</ValueTableFold> : table;
 }

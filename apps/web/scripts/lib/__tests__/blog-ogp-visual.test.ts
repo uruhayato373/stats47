@@ -1,12 +1,7 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest';
 
-import {
-  buildOgpPrompt,
-  computeLegacyPromptHashV1,
-  computePromptHash,
-  resolveOgpVisual,
-} from '../blog-ogp-visual';
+import { resolveOgpVisual } from '../blog-ogp-visual';
 
 describe('resolveOgpVisual — 優先順位', () => {
   it('explicit ogpVisualType が tags/category より優先される', () => {
@@ -79,56 +74,5 @@ describe('resolveOgpVisual — 既定・不正値の安全な落とし込み', (
     });
     expect(r.visualType).toBe('economy');
     expect(r.motif).toBe('coins-budget'); // economy の既定 motif
-  });
-});
-
-describe('computePromptHash — 決定性と変化', () => {
-  const base = {
-    visualType: 'people' as const,
-    motif: 'households',
-    title: '秋田の人口',
-  };
-
-  it('同一入力は同一 hash', () => {
-    expect(computePromptHash(base)).toBe(computePromptHash(base));
-  });
-
-  it('title / motif / model / promptVersion / visualType の変化で hash が変わる', () => {
-    const h0 = computePromptHash(base);
-    expect(computePromptHash({ ...base, title: '青森の人口' })).not.toBe(h0);
-    expect(computePromptHash({ ...base, motif: 'generations' })).not.toBe(h0);
-    expect(computePromptHash({ ...base, model: 'other-model' })).not.toBe(h0);
-    expect(
-      computePromptHash({ ...base, promptVersion: 'blog-ogp-v2' })
-    ).not.toBe(h0);
-    expect(computePromptHash({ ...base, visualType: 'map' })).not.toBe(h0);
-  });
-
-  it('hash は sha256- プレフィックス付き', () => {
-    expect(computePromptHash(base)).toMatch(/^sha256-[0-9a-f]{64}$/);
-  });
-
-  it('legacy hash migration is enabled only for the frozen v1 prompt catalog', () => {
-    expect(computeLegacyPromptHashV1(base)).toMatch(/^sha256-[0-9a-f]{16}$/);
-    expect(
-      computeLegacyPromptHashV1({
-        ...base,
-        promptVersion: 'blog-ogp-v2',
-      })
-    ).toBeNull();
-  });
-});
-
-describe('buildOgpPrompt', () => {
-  it('固定スタイルの no-text ガードと motif 主題を含み、タイトルはテーマ文脈で入る', () => {
-    const p = buildOgpPrompt({
-      visualType: 'map',
-      motif: 'prefecture-comparison',
-      title: '日本の人口',
-    });
-    expect(p).toContain('no text');
-    expect(p).toContain('Japanese archipelago');
-    expect(p).toContain('do not render any text');
-    expect(p).toContain('日本の人口');
   });
 });

@@ -24,7 +24,7 @@ export const A8_CURATED = "config/a8-curated.json";
 export const AFFILIATE_ELIGIBILITY_POLICY = "config/affiliate-eligibility-policy.json";
 
 // 広告の枠の台帳
-export const ADS_PLACEMENTS = "data/ads/placements.json";
+export const ADS_PLACEMENTS = "data/affiliate/ledger/placements.json";
 
 // 運用 (管理画面の領域・計測対象・端末資源・参考文献 vault・バッチ)
 export const DOMAINS = "data/business/domains.json";

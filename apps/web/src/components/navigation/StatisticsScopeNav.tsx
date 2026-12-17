@@ -22,6 +22,8 @@ export interface LinkRowNavItem {
   navLabel?: string;
   /** この項目だけに足す見た目 (押せる側を目立たせるなど) */
   className?: string;
+  /** ラベルの後ろの印 (別のページへ移ることを示す矢印など) */
+  icon?: ReactNode;
 }
 
 /**
@@ -113,6 +115,7 @@ export function LinkRowNav({
           className={cn(linkRowItemClass(item.current), item.className)}
         >
           {item.label}
+          {item.icon}
         </Link>
       ))}
     </LinkRowFrame>
@@ -137,6 +140,10 @@ interface StatisticsScopeNavProps {
   navLabels?: Partial<Record<StatisticsScope, string>>;
   /** 現在地でない項目 (押せる側) に足す見た目 (横タブだけ) */
   linkClassName?: string;
+  /** 現在地でない項目の後ろに置く印 (横タブだけ) */
+  linkIcon?: ReactNode;
+  /** 現在地の項目に足す見た目 (横タブだけ) */
+  currentClassName?: string;
 }
 
 const ITEMS = [
@@ -160,6 +167,8 @@ export function StatisticsScopeNav({
   surface,
   navLabels,
   linkClassName,
+  linkIcon,
+  currentClassName,
 }: StatisticsScopeNavProps) {
   const items = ITEMS.filter((item) => !scopes || scopes.includes(item.key)).map((item) => ({
     key: item.key,
@@ -168,7 +177,8 @@ export function StatisticsScopeNav({
     href: hrefs?.[item.key] || item.href,
     current: item.key === current,
     navLabel: navLabels?.[item.key],
-    className: item.key === current ? undefined : linkClassName,
+    className: item.key === current ? currentClassName : linkClassName,
+    icon: item.key === current ? undefined : linkIcon,
   }));
 
   if (variant === 'horizontal') {

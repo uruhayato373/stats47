@@ -10,7 +10,7 @@
  * 判定はすべてコア (a8-scout-core.mjs) に委譲。ブラウザ層は「操作 + 生データ抽出」のみ。
  *
  * ★★ 初回セットアップ (必須) ★★
- *   1. node .claude/skills/ads/scout-asp/scripts/login.mjs  (人間が手動ログイン)
+ *   1. npm run auth:recover -- a8  (人間が手動ログイン)
  *   2. npx tsx a8-browser.ts scout --dry-run
  *      → A8 の DOM を .local/playwright-a8-debug/ にダンプ (page 構造 + スクショ)。
  *        SELECTORS 定数を実機に合わせて調整する (A8 UI は本コードの推測値のまま動く保証はない)。
@@ -173,7 +173,7 @@ async function tryClick(page: Page, selectors: string[]): Promise<boolean> {
 // A8 の認証セッション Cookie は永続プロファイルに残らないため、これが認証の実体。
 async function restoreSession(context: BrowserContext): Promise<boolean> {
   if (!fs.existsSync(STATE_PATH)) {
-    console.error(`⚠️  セッション未保存 (${STATE_PATH})。login.mjs でログインしてください。`);
+    console.error(`⚠️  セッション未保存 (${STATE_PATH})。npm run auth:recover -- a8 でログインしてください。`);
     return false;
   }
   try {
@@ -292,7 +292,7 @@ function recordSessionExpired(step: string): void {
   cat.entries.__session ??= { programId: "__session", status: "candidate", history: [] };
   cat.entries.__session.lastError = { step, error: "session-expired", at: nowIso() };
   saveCatalog(cat);
-  console.error(`⚠️  A8 セッション失効 (${step})。login.mjs で再ログインしてください。`);
+  console.error(`⚠️  A8 セッション失効 (${step})。npm run auth:recover -- a8 で入り直してください。`);
 }
 
 function loadCoverage(): any {

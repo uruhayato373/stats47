@@ -5,7 +5,7 @@ import { buildEstatTableUrl } from "@stats47/data-configs/data-source";
 
 import { ChartFooter } from "@/components/charts/ChartFooter";
 import { LineChartClient, toLineChartData } from "@/components/stat-charts";
-import { fetchEstatData, toKpiCardData } from "@/components/stat-charts/server";
+import { fetchEstatData, toStatTileData } from "@/components/stat-charts/server";
 import { STAT_VALUE_CLASS } from "@/components/surface";
 
 import type { StatsLineChartProps } from "../../types/ranking-page-card";
@@ -29,7 +29,7 @@ export async function StatsLineChartCard({
   // 1. 全国最新値を取得
   const statResult = await fetchEstatData(NATIONAL_AREA_CODE, statParams);
   const statData =
-    "data" in statResult ? toKpiCardData(statResult.data) : null;
+    "data" in statResult ? toStatTileData(statResult.data) : null;
 
   // 2. 時系列データを取得（複数系列対応）
   const paramsList = Array.isArray(lineParams) ? lineParams : [lineParams];

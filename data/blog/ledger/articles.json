@@ -1592,7 +1592,7 @@
       "title": "買い物の都市差は、量か値段か",
       "status": "published",
       "publishedAt": "2026-11-09",
-      "updatedAt": "2026-11-09",
+      "updatedAt": "2026-12-17",
       "rankingKeys": [],
       "tagIds": [
         "tag:t-ba8e4beb69bf",
@@ -1601,6 +1601,20 @@
         "tag:t-6f414497615e"
       ],
       "r2Path": "blog/capital-city-buying-patterns-47/article.md"
+    },
+    {
+      "slug": "capital-city-food-pattern-clusters-47",
+      "title": "食の買い方が似た市は、東西に並ぶ",
+      "status": "published",
+      "publishedAt": "2026-12-17",
+      "updatedAt": "2026-12-17",
+      "rankingKeys": [],
+      "tagIds": [
+        "tag:t-ba8e4beb69bf",
+        "tag:t-7b96c26b45e8",
+        "tag:t-6f414497615e"
+      ],
+      "r2Path": "blog/capital-city-food-pattern-clusters-47/article.md"
     },
     {
       "slug": "car-ownership-household-prefecture-gap",
@@ -2274,7 +2288,7 @@
       "title": "子育てしやすい県ランキング",
       "status": "published",
       "publishedAt": "2026-03-27",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-17",
       "rankingKeys": [
         "childcare-employment-rate",
         "infant-mortality-rate-per-1000-births",
@@ -4525,6 +4539,27 @@
         "tag:population-dynamics"
       ],
       "r2Path": "blog/fertility-rate-prefecture-gap/article.md"
+    },
+    {
+      "slug": "fewest-hospitals-prefecture",
+      "title": "病院が最少は鳥取、人口あたりでは神奈川",
+      "status": "published",
+      "publishedAt": "2026-12-17",
+      "updatedAt": "2026-12-17",
+      "rankingKeys": [
+        "general-hospital-bed-count-per-100k",
+        "general-hospital-count",
+        "general-hospital-count-per-100k",
+        "physicians-in-medical-facilities-per-100k",
+        "psychiatric-hospital-count"
+      ],
+      "tagIds": [
+        "tag:medical-care",
+        "tag:t-616b0d572eed",
+        "tag:regional-disparity",
+        "tag:t-db83c3b2e6e6"
+      ],
+      "r2Path": "blog/fewest-hospitals-prefecture/article.md"
     },
     {
       "slug": "final-disposal-site-remaining-capacity-prefecture-gap",

@@ -14,6 +14,9 @@ import { SectionHeader } from '@/components/section';
 import { SurfaceSection, ValueTable } from '@/components/surface';
 
 import { navSurfaceProps } from '@/lib/analytics/events';
+
+import { toGeoReaderTerms } from '../lib/geo-cross-analysis';
+
 const number = (n: number | null | undefined) =>
   typeof n === 'number'
     ? n.toLocaleString('ja-JP', { maximumFractionDigits: 0 })
@@ -41,9 +44,11 @@ export function GeoLandslideSummary({
   };
   const shown = selected ? [selected] : regionOnly ? [national] : [national, ...rows];
   const sources = [S.a33, S.population, S.facilities].map((s) => ({ label: s.title, url: s.pageUrl }));
+  // 台帳の注記は定義の SHA に含まれるので書き換えず、画面に出すときに読者向けの語へ直す
+  const notes = S.notes.map(toGeoReaderTerms);
   const prefectureNotes = S.prefectures
     .filter((p) => !selected || p.areaCode === selected.areaCode)
-    .map((p) => `${p.areaName} 原典時点：${p.dataDate}。${p.attribution} ${p.conditions}`);
+    .map((p) => `${p.areaName}の区域データの時点：${p.dataDate}。${p.attribution} ${p.conditions}`);
   return (
     <SurfaceSection data-landslide-summary>
       <SectionHeader
@@ -55,17 +60,17 @@ export function GeoLandslideSummary({
         // テーマの章は注記と出典を見出しの右の Sheet へ寄せる (ほかの章と同じ形)。Geo の分析ページは本文に残す
         action={
           regionOnly ? (
-            <ChartFooter placement="header" sourceLinks={sources} annotation={[...S.notes, ...prefectureNotes]} />
+            <ChartFooter placement="header" sourceLinks={sources} annotation={[...notes, ...prefectureNotes]} />
           ) : undefined
         }
         hideRule
       />
       <p className="text-sm text-muted-foreground">
-        指定済み区域面に中心がある250mメッシュ人口（2020年基準）と、原典施設地点（2022年）を照合しています。
+        土砂災害の指定区域（2025年度版）の中に、250m四方の区画の中心が入る人口（2020年）と、公共施設の地点（2022年）を数えています。
       </p>
       {selected?.areaCode === '26000' ? (
         <p role="status" className="mt-3 text-sm">
-          京都府はA33-25の商用利用制限により集計対象外です。人口・施設の曝露が0という意味ではありません。
+          京都府は、国土数値情報の土砂災害警戒区域データを商用のサイトで使えないため、集計の対象外です。人口・施設の曝露が0という意味ではありません。
         </p>
       ) : null}
       <div
@@ -160,7 +165,7 @@ export function GeoLandslideSummary({
       ) : null}
       {!regionOnly && (
         <ul className="mt-4 space-y-2 text-xs text-muted-foreground">
-          {S.notes.map((n) => (
+          {notes.map((n) => (
             <li key={n}>{n}</li>
           ))}
         </ul>

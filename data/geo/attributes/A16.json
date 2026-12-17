@@ -1,0 +1,32 @@
+{
+  "dataId": "A16",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A16-2020.html",
+    "specification": "KS-PS-A16-v2_4.pdf",
+    "dataVersion": "20",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "DID人口集中地区",
+      "attributes": [
+        { "name": "A16_001", "label": "DIDid", "role": "other", "valueType": "integer", "meaning": "地域コード〈5桁）＋人口集中地区符号（2桁）" },
+        { "name": "A16_002", "label": "行政区域コード", "role": "other", "valueType": "code", "codeList": "行政区域コード", "meaning": "DIDが属する市区町村の地域コ－ド" },
+        { "name": "A16_003", "label": "市区町村名称", "displayLabel": "市区町村名", "role": "other", "valueType": "string", "meaning": "DIDが属する市区町村名称" },
+        { "name": "A16_004", "label": "人口集中地区符合", "role": "other", "valueType": "integer", "meaning": "同一市区町村に2か所以上の人口集中地区が設定されている場合に人口の多い順に付した符号 （同一市区町村内に１箇所のみのDIDについては”1“とする）" },
+        { "name": "A16_005", "label": "人口", "displayLabel": "地区人口", "role": "other", "valueType": "integer", "meaning": "当該DIDの人口" },
+        { "name": "A16_006", "label": "面積", "displayLabel": "地区面積", "role": "other", "valueType": "other", "meaning": "当該DIDの面積 （単位は「km2」）" },
+        { "name": "A16_007", "label": "前回人口", "role": "other", "valueType": "integer", "meaning": "当該DIDの前回国勢調査時の人口 （前回の数値が無い場合は“NULL”）" },
+        { "name": "A16_008", "label": "前回面積", "role": "other", "valueType": "other", "meaning": "当該DIDの前回国勢調査時の面積 （単位は「km2」／前回の数値が無い場合は“NULL”）" },
+        { "name": "A16_009", "label": "全域に占める人口集中地区の人口割合", "displayLabel": "市区町村人口に占める割合", "role": "other", "valueType": "other", "meaning": "当該DIDの人口を市区町村人口で除したもの （単位は「%」）" },
+        { "name": "A16_010", "label": "全域に占める人口集中地区の面積割合", "role": "other", "valueType": "other", "meaning": "当該DIDの面積を市区町村面積で除したもの （単位は「%」）" },
+        { "name": "A16_011", "label": "国勢調査年度", "role": "other", "valueType": "other", "meaning": "国勢調査が実施された年度" },
+        { "name": "A16_012", "label": "人口（男）", "role": "other", "valueType": "integer", "meaning": "当該DIDの人口（男）" },
+        { "name": "A16_013", "label": "人口（女）", "role": "other", "valueType": "integer", "meaning": "当該DIDの人口（女）" },
+        { "name": "A16_014", "label": "世帯数（総数）", "displayLabel": "世帯数", "role": "other", "valueType": "integer", "meaning": "当該DIDの世帯数（総数）" }
+      ]
+    }
+  ]
+}

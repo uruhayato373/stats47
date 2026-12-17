@@ -316,6 +316,85 @@
                             "scheme"
                           ],
                           "additionalProperties": false
+                        },
+                        "axisSum": {
+                          "type": "object",
+                          "properties": {
+                            "axis": {
+                              "enum": [
+                                "cat01",
+                                "cat02",
+                                "cat03",
+                                "cat04",
+                                "cat05"
+                              ]
+                            },
+                            "codes": {
+                              "type": "array",
+                              "items": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "required": [
+                            "axis",
+                            "codes"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "axisRatio": {
+                          "type": "object",
+                          "properties": {
+                            "axis": {
+                              "enum": [
+                                "cat01",
+                                "cat02",
+                                "cat03",
+                                "cat04",
+                                "cat05"
+                              ]
+                            },
+                            "numeratorCodes": {
+                              "type": "array",
+                              "items": {
+                                "type": "string"
+                              }
+                            },
+                            "denominatorCodes": {
+                              "type": "array",
+                              "items": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "required": [
+                            "axis",
+                            "numeratorCodes",
+                            "denominatorCodes"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "timeScope": {
+                          "type": "string",
+                          "const": "annual"
+                        },
+                        "areaRemap": {
+                          "enum": [
+                            "kakei-capital-city",
+                            "capital-city-code"
+                          ]
+                        },
+                        "valueScale": {
+                          "type": "number"
+                        },
+                        "entities": {
+                          "type": "array",
+                          "items": {
+                            "enum": [
+                              "city",
+                              "prefecture"
+                            ]
+                          }
                         }
                       },
                       "required": [

@@ -27,6 +27,8 @@
  *   node .claude/scripts/blog/build-topic-queue.mjs --min-gap-imp 20      # gsc-gap 候補の imp 下限 (既定 50)
  *   node .claude/scripts/blog/build-topic-queue.mjs --max-pending A=120,D2=80  # 型ごとの pending 上限を上書き
  *   node .claude/scripts/blog/build-topic-queue.mjs --next 5              # pending 上位 N を JSONL で
+ *   node .claude/scripts/blog/build-topic-queue.mjs --add-pending <topicKey> --title <題案> --archetype <型> --reason <理由> [--label <名>] [--metric a,b]
+ *       手で企画を足す正規の入口 (source "manual"。作り直しでも消えない)
  *   node .claude/scripts/blog/build-topic-queue.mjs --mark-in-progress <topicKey>
  *   node .claude/scripts/blog/build-topic-queue.mjs --mark-done <topicKey> --slug <slug>
  */
@@ -34,6 +36,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { addManualEntry, buildManualEntry, manualPendingToKeep } from "../../../packages/ops/src/blog/lib/topic-queue-manual-core.mjs";
 import {
   correlationTitle,
   parseMetricConfigSource,
@@ -119,6 +122,34 @@ function summarize(queue) {
     else if (e.status === "done") s.done++;
   }
   return s;
+}
+
+// ── 手で企画を足すモード ────────────────────────────────────────────────────
+const addPending = getArg("--add-pending", null);
+if (addPending) {
+  const q = loadQueue();
+  if (!q) {
+    console.error("[error] queue が無い。先に build を実行: node build-topic-queue.mjs");
+    process.exit(1);
+  }
+  const entry = buildManualEntry({
+    topicKey: addPending,
+    title: getArg("--title", ""),
+    archetype: getArg("--archetype", ""),
+    reason: getArg("--reason", ""),
+    label: getArg("--label", ""),
+    metricKeys: String(getArg("--metric", "")).split(",").filter(Boolean),
+  });
+  const next = addManualEntry(q.queue, entry);
+  if (!next) {
+    console.error(`[error] topicKey が既にある: ${addPending}`);
+    process.exit(1);
+  }
+  q.queue = next;
+  q.summary = summarize(q.queue);
+  saveQueue(q);
+  console.error(`[ok] ${addPending} を pending に足した (source: manual)`);
+  process.exit(0);
 }
 
 // ── 状態更新モード ──────────────────────────────────────────────────────────
@@ -666,6 +697,11 @@ for (const c of candidates) {
   }
   queue.push({ ...c, status, priority: status === "pending" ? ++priority : null, ...extra });
   prevByKey.delete(c.topicKey);
+}
+// 手で足した pending の企画 (--add-pending) は作り直しで消さない
+for (const entry of manualPendingToKeep([...prevByKey.values()], new Set(candidates.map((c) => c.topicKey)))) {
+  queue.push({ ...entry, priority: ++priority });
+  prevByKey.delete(entry.topicKey);
 }
 // 今回の候補生成に現れなかった in-progress / done は保持 (GSC 変動で消えるのを防ぐ)
 for (const [, old] of prevByKey) {

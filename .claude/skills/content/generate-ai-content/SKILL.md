@@ -140,10 +140,10 @@ node .claude/scripts/ai-content/audit-ai-content.mjs --file /tmp/out-<key>.json
 | 実行環境 | 置き場所 | 公開手段 |
 |---|---|---|
 | R2 creds あり（ローカル / CI） | `.local/r2/app/ranking/<key>/ai-content.json` | `diff-push-r2 --prefix app/ranking` |
-| **creds なし（クラウド / Routine セッション）** | **`data/ai-content-staging/<key>.json`**（フラット） | develop へ push → `publish-ai-content.yml` が gate 再検証 → R2 → CDN purge → outbox 削除 |
+| **creds なし（クラウド / Routine セッション）** | **`contents/ai-content/<key>.json`**（フラット） | develop へ push → `publish-ai-content.yml` が gate 再検証 → R2 → CDN purge → outbox 削除 |
 
 **outbox はフラットな `<rankingKey>.json` でなければならない**。workflow の検出 glob が
-`data/ai-content-staging/*.json` なので、`app/ranking/<key>/` の階層を作ると拾われない。
+`contents/ai-content/*.json` なので、`app/ranking/<key>/` の階層を作ると拾われない。
 
 ## ローカル量産（headless claude CLI・Agent tool は使わない）
 
@@ -172,7 +172,7 @@ summary の「1 request あたり input が 40K 超」警告が出たら rules �
 人手判断が必要なキーだけを対象にする。
 
 1. **対象を出す。** quarantine state と GSC 優先度を確認し、明示キーだけを選ぶ。
-2. **1 件ずつ author agent を foreground で起動**し、`data/ai-content-staging/<key>.json` を書かせる。
+2. **1 件ずつ author agent を foreground で起動**し、`contents/ai-content/<key>.json` を書かせる。
 3. **機械の床を通す。** `node .claude/scripts/ai-content/audit-ai-content.mjs --file <path>`。
    blocker があれば同じ author に blocker と対象 field だけ渡して外科修正し、再実行する。
 4. **critic を別コンテキストで回す** (batch ≤10 key。§critic の起動方法)。

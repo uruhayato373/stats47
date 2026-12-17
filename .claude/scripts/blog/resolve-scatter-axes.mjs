@@ -10,7 +10,7 @@ import { rankingR2Key } from '../../../packages/r2-storage/mirror/r2-keys.mjs';
  *   - 各 key 軸を SSOT(app/ranking) と照合し ≥0.95 のときだけ採用 (捏造防止)
  *   - derived 軸 (記事 label/note に式あり) は formula を記録 (値照合しない)
  * 出力: staging .local/r2/app/blog/<slug>/data/<base>.source.json
- * R2 反映: push-r2-wrangler.ts app/blog --apply
+ * R2 反映: CI で packages/r2-storage/src/scripts/diff-push-r2.ts --prefix app/blog/<slug> (一覧失敗・正本の上書き・読み戻しの止めがある。push-r2-wrangler.ts にはその止めが無いので使わない。書込資格は CI のみ)
  * 正典: blog-data-schema.md §1.7 / §1.5
  */
 import fs from "node:fs";
@@ -186,6 +186,6 @@ async function main() {
     }, null, 2));
     console.log(`✓ ${c.base}: ${Math.round(best.rate * 100)}% (${c.formula}) year=${best.year} → 書込`);
   }
-  console.log(`\nstaging: .local/r2/app/blog/<slug>/data/<base>.source.json (R2反映: push-r2-wrangler.ts app/blog --apply)`);
+  console.log(`\nstaging: .local/r2/app/blog/<slug>/data/<base>.source.json (R2反映: CI で diff-push-r2.ts --prefix app/blog/<slug>)`);
 }
 main();

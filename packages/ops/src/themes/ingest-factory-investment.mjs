@@ -9,15 +9,15 @@ import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../../../..');
-const require = createRequire(resolve(root, 'package.json'));
-const ExcelJS = require('exceljs');
-const prefs = require('./packages/area/mirror/prefectures.cjs').PREFECTURES;
+const nodeRequire = createRequire(resolve(root, 'package.json'));
+const ExcelJS = nodeRequire('exceljs');
+const prefs = nodeRequire('./packages/area/mirror/prefectures.cjs').PREFECTURES;
 const {
   FACTORY_INVESTMENT_SOURCE: source,
-} = require('./packages/data-configs/src/theme-catalog/factory-investment-source.ts');
+} = nodeRequire('./packages/data-configs/src/theme-catalog/factory-investment-source.ts');
 const {
   factoryInvestmentSnapshotSchema,
-} = require('./apps/web/src/features/factory-investment/lib/factory-investment-snapshot.ts');
+} = nodeRequire('./apps/web/src/features/factory-investment/lib/factory-investment-snapshot.ts');
 const sha = (body) => createHash('sha256').update(body).digest('hex');
 
 export function parseFactoryWorkbook(workbook) {
@@ -96,7 +96,7 @@ async function main() {
   );
   assert.equal(sha(bytes), source.sha256, 'original workbook SHA256');
   const workbook = new ExcelJS.Workbook();
-  await workbook.xlsx.load(bytes);
+  await workbook.xlsx.load(/** @type {any} */ (bytes));
   const profile = parseFactoryWorkbook(workbook);
   const body = Buffer.from(JSON.stringify(profile, null, 2) + '\n');
   if (options['write-local']) {

@@ -206,6 +206,9 @@ export function writePreviewFiles(files: ReadonlyMap<string, string>, directory:
       if (!existsSync(target) || readFileSync(target, "utf8") !== content) stale.push(filename);
     } else writeFileSync(target, content, "utf8");
   }
+  if (stale.length && check && !existsSync(directory)) {
+    throw new Error(`生成物がありません (この環境では未生成): ${path.relative(process.cwd(), directory)}。--check を付けずに生成してから --check を走らせる`);
+  }
   if (stale.length) throw new Error(`無料部分の派生プレビューを再生成してください: ${stale.join(", ")}`);
 }
 

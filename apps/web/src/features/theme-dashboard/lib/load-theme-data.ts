@@ -25,7 +25,7 @@ export interface ThemePageData {
  * 都道府県指標の全年 R2 values から「全国」トレンド (年次の県平均) を構築する。
  *
  * R2 ranking values (app/ranking/<key>/values.json) には全国行 (00000) が無いため、
- * 各年の都道府県平均を「全国」系列 (MiniLineChart 用) として用いる。
+ * 各年の都道府県平均を「全国」系列 (TrendChart 用) として用いる。
  * ThemeMetricsDashboard も都道府県未選択時は県平均を KPI 値に使うため整合する。
  */
 function buildNationalSeries(

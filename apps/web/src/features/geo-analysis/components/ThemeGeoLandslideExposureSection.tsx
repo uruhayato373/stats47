@@ -5,7 +5,7 @@ import { SurfaceSection } from '@/components/surface';
 
 import { loadGeoAnalysisBundle } from '../lib/load-geo-analysis-snapshot';
 
-import { ThemeGeoLandslideExposureClient } from './ThemeGeoLandslideExposureClient';
+import { ThemeGeoLandslideExposureClientLazy } from './ThemeGeoLandslideExposureClientLazy';
 export async function ThemeGeoLandslideExposureSection() {
   const slug = 'population-landslide-exposure',
     spec = GEO_ANALYSES.find((a) => a.slug === slug),
@@ -20,7 +20,7 @@ export async function ThemeGeoLandslideExposureSection() {
       </SurfaceSection>
     );
   return (
-    <ThemeGeoLandslideExposureClient
+    <ThemeGeoLandslideExposureClientLazy
       analysisId={spec.id}
       snapshot={bundle.snapshot}
       manifest={bundle.manifest}

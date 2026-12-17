@@ -33,7 +33,7 @@ export const amusementIndustryNetValueAdded: MetricConfig = {
         },
         "extraction": "APIメタデータと観測値のSHA固定。2021年調査の経理対象期間が2020年であることを公式注意書きで確認し、47県を抽出。原単位の数値を保持。",
         "verification": "47県欠測なし、県合計と全国の丸め差、純付加価値額の計算式および粗付加価値額との差を検算。",
-        "restore": "node --env-file=apps/web/.env.development --import tsx .claude/scripts/themes/ingest-cultural-industry.mjs --write-local"
+        "restore": "node --env-file=apps/web/.env.development --import tsx packages/ops/src/themes/ingest-cultural-industry.mjs --write-local"
       }
     }
   },

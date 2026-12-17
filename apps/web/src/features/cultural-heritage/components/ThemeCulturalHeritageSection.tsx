@@ -5,7 +5,7 @@ import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 
 import { verifyCulturalHeritageSnapshot } from '../lib/cultural-heritage-snapshot';
 
-import { ThemeCulturalHeritageClient } from './ThemeCulturalHeritageClient';
+import { ThemeCulturalHeritageClientLazy } from './ThemeCulturalHeritageClientLazy';
 
 export async function ThemeCulturalHeritageSection() {
   const raw = await fetchFromR2AsJson<unknown>(
@@ -20,5 +20,5 @@ export async function ThemeCulturalHeritageSection() {
         </p>
       </ChartPanel>
     );
-  return <ThemeCulturalHeritageClient snapshot={snapshot} />;
+  return <ThemeCulturalHeritageClientLazy snapshot={snapshot} />;
 }

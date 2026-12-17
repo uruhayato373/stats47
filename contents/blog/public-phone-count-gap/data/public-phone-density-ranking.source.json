@@ -1,0 +1,20 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "public-phone-count",
+      "role": "numerator",
+      "year": "2024"
+    },
+    {
+      "rankingKey": "japanese-population",
+      "role": "denominator",
+      "year": "2024"
+    }
+  ],
+  "formula": "公衆電話の台数（2024年）÷ 日本人人口（2024年）× 100000（小数1桁）",
+  "year": "2024",
+  "unit": "台",
+  "chartType": "ranking",
+  "dataFile": "public-phone-density-ranking.json"
+}

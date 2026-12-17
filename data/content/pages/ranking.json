@@ -186,6 +186,30 @@
       "published": true
     },
     {
+      "id": "ranking:after-school-club-registered-children",
+      "kind": "ranking",
+      "key": "after-school-club-registered-children",
+      "title": "放課後児童クラブの登録児童数",
+      "href": "/ranking/after-school-club-registered-children",
+      "published": false
+    },
+    {
+      "id": "ranking:after-school-club-waiting-children",
+      "kind": "ranking",
+      "key": "after-school-club-waiting-children",
+      "title": "放課後児童クラブの待機児童数",
+      "href": "/ranking/after-school-club-waiting-children",
+      "published": false
+    },
+    {
+      "id": "ranking:after-school-club-waiting-children-per-100-registered",
+      "kind": "ranking",
+      "key": "after-school-club-waiting-children-per-100-registered",
+      "title": "放課後児童クラブの待機児童数",
+      "href": "/ranking/after-school-club-waiting-children-per-100-registered",
+      "published": false
+    },
+    {
       "id": "ranking:age-adjusted-death-rate-female-h27-per-1000",
       "kind": "ranking",
       "key": "age-adjusted-death-rate-female-h27-per-1000",
@@ -1048,6 +1072,14 @@
       "title": "平均身長",
       "href": "/ranking/average-height-primary-school-fifth-grade-male",
       "published": true
+    },
+    {
+      "id": "ranking:average-job-tenure",
+      "kind": "ranking",
+      "key": "average-job-tenure",
+      "title": "平均勤続年数",
+      "href": "/ranking/average-job-tenure",
+      "published": false
     },
     {
       "id": "ranking:average-length-of-stay",
@@ -5090,6 +5122,22 @@
       "published": true
     },
     {
+      "id": "ranking:domestic-violence-consultations",
+      "kind": "ranking",
+      "key": "domestic-violence-consultations",
+      "title": "配偶者暴力相談支援センターの相談件数",
+      "href": "/ranking/domestic-violence-consultations",
+      "published": false
+    },
+    {
+      "id": "ranking:domestic-violence-consultations-per-100k",
+      "kind": "ranking",
+      "key": "domestic-violence-consultations-per-100k",
+      "title": "配偶者暴力相談支援センターの相談件数",
+      "href": "/ranking/domestic-violence-consultations-per-100k",
+      "published": false
+    },
+    {
       "id": "ranking:donations-consumption-expenditure",
       "kind": "ranking",
       "key": "donations-consumption-expenditure",
@@ -7360,6 +7408,14 @@
       "title": "水害死者数",
       "href": "/ranking/flood-deaths",
       "published": true
+    },
+    {
+      "id": "ranking:flood-zone-population-share",
+      "kind": "ranking",
+      "key": "flood-zone-population-share",
+      "title": "洪水浸水想定区域に住む人口の割合",
+      "href": "/ranking/flood-zone-population-share",
+      "published": false
     },
     {
       "id": "ranking:floor-area-new-owner-dwelling",

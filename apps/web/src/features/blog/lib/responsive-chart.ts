@@ -1,7 +1,7 @@
 const RESPONSIVE_RANKING_SUFFIX =
   /(?:-prefecture-rankings|-top5-bottom5|-top-bottom|-rate-ranking|-income-ranking|-ranking|-rankings)\.svg$/i;
 
-/** 積み上げ棒。svg-builder の stacked-bar が layout "mobile" で `-mobile.svg` を併せて出す (幅 640・高さは項目数次第)。 */
+/** 積み上げ棒。型 (stacked-bar) の生成が `-mobile.svg` を併せて出す。旧形式の `-mobile.svg` は幅 640。 */
 const RESPONSIVE_STACKED_SUFFIX = /(?:-stacked|-breakdown|-composition)\.svg$/i;
 
 /** Maps drawn as the shared tile-map type (svg-builder alias names of a 47-prefecture map). */

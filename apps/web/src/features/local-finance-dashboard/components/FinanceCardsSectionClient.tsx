@@ -6,21 +6,20 @@ import type { ReactNode } from 'react';
 
 import { PREFECTURE_LIST_2DIGIT as PREFECTURES } from '@stats47/area';
 import { to2DigitPrefCode } from '@stats47/area/area-code';
+import { ChartLegend } from "@stats47/components";
 import { hrefFor } from "@stats47/data-configs/content/href";
 import { LOCAL_FINANCE_RATIO_METRICS } from '@stats47/data-configs/theme-catalog';
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 
 import { ChartFooter } from '@/components/charts/ChartFooter';
-import { ChartLegend } from '@/components/charts/ChartLegend';
 import { getChartColors } from '@/components/charts/ChartPalette';
 import { KeyMetricsTableCard } from '@/components/charts/KeyMetricsTableCard';
 import {
   MiniBarChart,
-  MiniLineChart,
   MiniStackedBarChart,
-  type ChartPoint,
   type StackPoint,
 } from '@/components/charts/MiniCharts';
+import { TrendChart, type ChartPoint } from '@/components/charts/TrendChart';
 import { StatTile, StatTileGrid } from '@/components/surface';
 
 import {
@@ -68,6 +67,8 @@ interface RatioMeta {
   unit: string;
   decimals: number;
 }
+/** 推移のツールチップに出す系列の名前 (選んでいる県) */
+const FINANCE_SERIES_LABEL = '当該団体';
 const RATIO_METRICS = LOCAL_FINANCE_RATIO_METRICS satisfies readonly RatioMeta[];
 
 /**
@@ -136,7 +137,7 @@ export function FinanceCardsSectionClient({ cards, part }: Props) {
           <StatTile
             label="実質収支"
             value={latest ? oku(latest.realBalance) : null}
-            chart={<MiniLineChart points={lineSeries('realBalance', OKU)} unit="億円" />}
+            chart={<TrendChart axis="none" points={lineSeries('realBalance', OKU)} label={FINANCE_SERIES_LABEL} unit="億円" formatYear={String} />}
           />
 
           <StatTile label="積立金現在高" value={latest ? oku(fundTotalLatest) : null}>
@@ -178,7 +179,7 @@ export function FinanceCardsSectionClient({ cards, part }: Props) {
                       rankingLabel={`${meta.label}の定義・ランキング`}
                     />
                   }
-                  chart={<MiniLineChart points={points} unit={meta.unit} />}
+                  chart={<TrendChart axis="none" points={points} label={FINANCE_SERIES_LABEL} unit={meta.unit} formatYear={String} />}
                 />
               </div>
             );

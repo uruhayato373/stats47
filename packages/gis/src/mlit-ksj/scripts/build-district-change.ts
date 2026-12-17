@@ -266,7 +266,7 @@ async function main(): Promise<void> {
     });
     details.push(detail);
     console.log(
-      `${pref2} ${prefecture.prefName}: 500m ${detail.meshes.length} 区画 / 1km ${detail.summary.conservation.parentMeshCount} / 市区町村 ${detail.municipalities.length} / 半減以上 ${detail.summary.halvedMeshShare}% / ${(body.byteLength / 1_000_000).toFixed(2)} MB`
+      `${pref2} ${prefecture.prefName}: 500m ${detail.meshes.length} 区画 / 1km ${detail.summary.conservation.parentMeshCount} / 市区町村 ${detail.municipalities.length} / 半分以下の区画 ${detail.summary.halvedMeshShare}% / その人口 ${detail.summary.halvedPopulationShare2020}% / ${(body.byteLength / 1_000_000).toFixed(2)} MB`
     );
   }
 
@@ -403,7 +403,7 @@ async function main(): Promise<void> {
         kind: 'spatial-operation',
         role: 'derived',
         inputIds: ['population-mesh', 'parent-population-mesh'],
-        operation: '500m区画を4区分へ排他的に分類し、市町村コードで集計。親の1kmメッシュへ足し上げて0.001人以内で一致することを照合',
+        operation: '500m区画を5区分へ排他的に分類し、市町村コードで集計。親の1kmメッシュへ足し上げて0.001人以内で一致することを照合',
         outputKeyPattern: `app/geo/${slug}/pref/{NN}.json#municipalities`,
         outputs: prefOutputs((detail) => detail.meshes.length),
       },
@@ -467,6 +467,7 @@ async function main(): Promise<void> {
       halvedPopulationShare2020: national.halvedPopulationShare2020,
       sensitivityLeaders: national.sensitivity.map((row) => [row.ratio, row.topAreaCodes]),
       rankCorrelationWithPopulationChange: national.rankCorrelationWithPopulationChange,
+      rankCorrelationMeshVsPopulationShare: national.rankCorrelationMeshVsPopulationShare,
       sourceLabelledMunicipalityCodes: [...notedCodes].sort(),
       unnamedMunicipalityCodes: [...unnamedCodes].sort(),
       files: outputs.size,

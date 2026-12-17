@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from 'react';
 
 import { NATIONAL_AREA_CODE } from '@stats47/area';
 
-import { MiniLineChart } from '@/components/charts/MiniCharts';
+import { TrendChart } from '@/components/charts/TrendChart';
 
 import { type MetricTimeseriesResult } from '../actions';
 import { fetchMetricTimeseriesBatched } from '../lib/batched-metric-timeseries';
@@ -151,10 +151,12 @@ export function SingleMetricCard({
           <>
             {/* 線には年の目盛りを描かない (2026-11-24) ので、期間を 1 行で添える (2026-12-12) */}
             <p className="px-4 pb-1 text-xs text-muted-foreground">{trendPeriodLabel(trend.points)}</p>
-            <MiniLineChart
+            <TrendChart
+              axis="none"
               points={scaleMetricPoints(trend.points, metric.displayScale)}
-              seriesName={trend.seriesName}
+              label={trend.seriesName}
               unit={metricDisplayUnit(metric)}
+              formatYear={String}
             />
           </>
         ) : null}

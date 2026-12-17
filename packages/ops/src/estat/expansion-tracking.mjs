@@ -45,11 +45,12 @@ export function verifiedProposal(check) {
     check.extension?.status === "ok" && check.extension.added === 0;
 }
 
-export function nextBatch(queue, audit, hashes, week) {
+// held: 例外の台帳で統合先あり・保留と判断した候補 ID (ssds-level-exceptions.mjs の excludedIds)
+export function nextBatch(queue, audit, hashes, week, held = new Set()) {
   const categories = new Set(queue.filter(e => e.status === "measured" && e.gsc?.week === week &&
     e.gsc?.periodStart > e.trackedSince && e.gsc.impressions > 0).map(e => e.category));
   return queue.filter(e => {
-    if (e.status !== "candidate" || e.fine || !categories.has(e.category)) return false;
+    if (e.status !== "candidate" || e.fine || held.has(e.id) || !categories.has(e.category)) return false;
     const check = currentCheck(e, audit, hashes);
     return e.levelGap ? verifiedProposal(check) : !!check?.year && !check.issues.length;
   });

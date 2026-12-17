@@ -350,6 +350,8 @@ tags: []
 node .claude/scripts/gsc/audit-operations-cycle.mjs --stage plan --write --strict
 ```
 
+`--week` は省くか、**レビューした週 (計測週)** を渡す。計画する週は渡さない。計画の週は計測週から `review-wiring.json` の曜日運用で決まる (土曜運用では計測週の 2 週先)。計画する週 (例 `--week 2026-W48`) を渡すと、まだ終わっていない週の snapshot・verdict・review を FAIL と出す (2026-11-21 に W46 のレビュー時に起きた)。
+
 FAILが残る場合は週次計画を「完了」と報告せず、GSC運用サイクルの未接続項目をMustへ反映して再実行する。
 
 ## 出力フォーマット（ファイル本文）

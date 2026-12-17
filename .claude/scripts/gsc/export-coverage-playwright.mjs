@@ -32,8 +32,9 @@ import {
   releaseLock,
   launchAdminContext,
   waitForLogin,
-  isLoginUrl,
 } from "../../../packages/ops/src/google-admin/browser-context.mjs";
+import { unattended } from "../../../packages/ops/src/measurement/browser-session.mjs";
+import { classifyGscPage, readGscSignals } from "../../../packages/ops/src/measurement/gsc-access.mjs";
 import { GSC_PROPERTY } from "../../../packages/types/mirror/site-config.cjs";
 import {
   SUBMITTED_VIEW,
@@ -103,22 +104,29 @@ async function assertNotBlocked(page) {
   }
 }
 
+/** 判定は金曜の確認 (gsc-login-probe.mjs) と同じ gsc-access.mjs を使う */
+async function openIndexPage(page) {
+  await page.goto(INDEX_URL, { waitUntil: "domcontentloaded", timeout: 60000 });
+  await assertNotBlocked(page);
+  await page.waitForLoadState("networkidle", { timeout: 15000 }).catch(() => {});
+  return classifyGscPage({ url: page.url(), property: PROPERTY, signals: await readGscSignals(page, PROPERTY) });
+}
+
 async function ensureLoggedIn(page) {
-  await page.goto(INDEX_URL, { waitUntil: "domcontentloaded", timeout: 60000 });
-  await assertNotBlocked(page);
-  if (!isLoginUrl(page.url())) {
-    if (new URL(page.url()).searchParams.get('resource_id') !== PROPERTY) throw new Error('account_mismatch');
-    return true;
+  let status = await openIndexPage(page);
+  if ((status === "auth_required" || status === "human_2fa") && !unattended()) {
+    console.log("\n[login] Google 未ログインです。開いた Chrome でログインしてください (最大10分待機)。");
+    console.log("        認証情報はスクリプトが一切扱いません。\n");
+    const ok = await waitForLogin(page, {
+      doneUrlPattern: /search\.google\.com\/search-console/,
+      onPrompt: () => console.log("[login] 待機中..."),
+    });
+    if (!ok) throw new Error("ログイン待機がタイムアウトしました");
+    status = await openIndexPage(page);
   }
-  console.log("\n[login] Google 未ログインです。開いた Chrome でログインしてください (最大10分待機)。");
-  console.log("        認証情報はスクリプトが一切扱いません。\n");
-  const ok = await waitForLogin(page, {
-    doneUrlPattern: /search\.google\.com\/search-console/,
-    onPrompt: () => console.log("[login] 待機中..."),
-  });
-  if (!ok) throw new Error("ログイン待機がタイムアウトしました");
-  await page.goto(INDEX_URL, { waitUntil: "domcontentloaded", timeout: 60000 });
-  await assertNotBlocked(page);
+  // 画面の印を読めなかった (undetermined) ときは止めない。続く表の読み取りが、読めなければ失敗にする
+  if (status === "human_2fa") throw new Error("auth_required: human_2fa");
+  if (status !== "ok" && status !== "undetermined") throw new Error(status);
   return true;
 }
 

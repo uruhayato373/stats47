@@ -6,13 +6,14 @@ import { Grid, Section } from "@/components/layout-primitives";
 import { ErrorNote, PageHeading } from "@/components/ops/primitives";
 import { Alert, AlertDescription } from "@stats47/components";
 import { macSchedule, slotLabel, DAILY_TASK_RECORD, SCHEDULE_DIR, type LogStatus, type MacJob } from "@/lib/server/mac-schedule";
+import { dailyStaleHours } from "@/lib/server/auth-status";
 import { hasError } from "@/lib/server/state-io";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Mac の定期実行 — stats47 admin" };
 
 /**
- * /ops/mac-schedule — Mac の launchd で動く定期実行の定義・この Mac への登録・最後の結果と、週次レビューの最初に手で回す
+ * /ops/mac-schedule — Mac の定期実行の定義・この Mac への登録・最後の結果と、土曜の週次レビューの最初に回る
  * 週次の取得 (npm run weekly:collect) の結果を目視する画面。毎日の定期実行は日次タスクの 1 本で、段ごとの結果はその記録から出す。
  * 読み取り専用。launchctl は呼ばず、リポジトリの plist・~/Library/LaunchAgents・~/Library/Logs/stats47・.local/daily-task を読む。
  * GitHub Actions の定期実行は /ops/workflows。
@@ -79,9 +80,10 @@ export default function MacSchedulePage() {
     );
   }
   const runner = v.saturday.overall;
-  const others = v.jobs; // 週次の取得は launchd の定義に無い (手動)
+  const others = v.jobs; // 毎朝と土曜の定例は launchd の定義に無い (Claude のスケジュール済みタスク)
   const drift = v.jobs.filter((j) => j.installed === "different").length;
   const audits = v.saturday.audits;
+  const staleHours = dailyStaleHours(v.daily.last?.at, Date.now());
   const auditFailed = audits?.results.filter((r) => r.status !== "pass").length ?? 0;
 
   return (
@@ -90,6 +92,11 @@ export default function MacSchedulePage() {
         {!v.isLaunchdHost ? (
           <Alert>
             <AlertDescription>この端末には launchd の登録フォルダが無い。登録と結果は、定期実行を登録した Mac で開いたときだけ出る。</AlertDescription>
+          </Alert>
+        ) : null}
+        {staleHours !== null ? (
+          <Alert variant="destructive">
+            <AlertDescription>毎朝の定例が {staleHours} 時間前で止まっている。Claude のアプリが開いているかと、タスク「stats47-daily」の実行履歴を確かめる。</AlertDescription>
           </Alert>
         ) : null}
         <Grid min="sm">
@@ -111,7 +118,7 @@ export default function MacSchedulePage() {
           <StatCard label="定義に無い登録" icon={<PackageXIcon />} value={v.strayInstalled.length} tone={v.strayInstalled.length ? "warn" : "good"} />
         </Grid>
 
-        <Section title="週次の取得 (週次レビューの最初に手で回す)">
+        <Section title="週次の取得 (土曜 07:30)">
           <DataTable columns={["段", "中身", "最後の結果"]}>
             {v.saturday.steps.map((s, i) => (
               <Row key={s.id}>
@@ -125,7 +132,7 @@ export default function MacSchedulePage() {
           </DataTable>
           <p className="text-xs text-muted-foreground">
             1 段が落ちても次の段へ進む。ログは <code className="font-mono text-xs">~/Library/Logs/stats47/&lt;段&gt;.log</code>、全体は <code className="font-mono text-xs">weekly-saturday.log</code>。
-            回すには <code className="font-mono text-xs">npm run weekly:collect</code> (2026-11-08 に launchd の土曜 07:00 の自動起動をやめた)。
+            Claude のスケジュール済みタスク <code className="font-mono text-xs">stats47-weekly-review-2</code> が起こす。手で回すには <code className="font-mono text-xs">npm run weekly:collect</code>。
           </p>
         </Section>
 

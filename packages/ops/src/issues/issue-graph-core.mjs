@@ -385,7 +385,7 @@ export function figurePurpose({ explanatory, outcome }) {
 }
 
 /** 台帳の誤りとして検査を止める理由。ほかは埋める作業の残りなので止めない */
-export const AXES_ERRORS = ["指標なし", "粒度不一致"];
+export const AXES_ERRORS = ["指標なし", "粒度不一致", "未検証"];
 
 /**
  * 問いの粒度に、別の粒度の値で答えてよいもの。図は描けるが、図と本文に注記が要る。
@@ -401,7 +401,8 @@ export const GRAIN_STAND_INS = { prefecture: { "capital-city": "県庁所在市�
  * @param {{ issue: object, axes?: object, templates: object[], metricGrains?: Map<string, Set<string>>, seriesIds?: Set<string> }} p
  *   metricGrains: 指標キー → 値のある粒度 / seriesIds: 系列の ID。渡さなければ実在と粒度は確かめない
  * @returns {{ purpose: string|null, primary: string|null, allowed: string[], gaps: string[], notes: string[] }}
- *   gaps: 型未定 (軸が無い) / 描画器なし / 粒度不足 (全国の集計で関係を問う) / 未検証 (群の区分以外の軸にデータが無い) /
+ *   gaps: 型未定 (軸が無い) / 描画器なし / 粒度不足 (全国の集計で関係を問う) / 未検証 (群の区分以外の軸にデータも無い理由も無い) /
+ *         データ待ち (どの指標が無いかを missing に書いた軸) /
  *         別粒度 (問いと違う粒度の値で答える) / 指標なし (書いた指標・系列が存在しない) / 粒度不一致 (その粒度の値が指標に無い)
  *   notes: 図は決まるが図と本文に書く注記 (GRAIN_STAND_INS)
  */
@@ -422,7 +423,9 @@ export function resolveAxesFigure({ issue, axes, templates, metricGrains, series
   // 全国の単年値は 1 点なので、変化の軸が無ければ 2 つの値の関係を描けない
   if (issue.unit === "japan" && purpose === "relationship" && !sides.some((s) => s.pattern === "change")) gaps.push("粒度不足");
   // 群の区分以外の軸はデータが無いと、データがあるか・描けるかを確かめられない
-  if (sides.some((s) => s.group !== true && !s.data?.length)) gaps.push("未検証");
+  if (sides.some((s) => s.group !== true && !s.data?.length && !s.missing)) gaps.push("未検証");
+  // どの指標が無いかを書いた軸は、確かめた上でのデータ待ち
+  if (sides.some((s) => s.missing)) gaps.push("データ待ち");
 
   const refs = sides.flatMap((s) => s.data ?? []);
   const metricRefs = refs.filter((r) => r.metric !== undefined);

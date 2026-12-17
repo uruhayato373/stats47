@@ -28,7 +28,7 @@ export const furusatoTaxDeductionMunicipalPrefecture: MetricConfig = {
         "accessedAt": "2026-09-10",
         "extraction": "公式県集計行を抽出し、内訳1741市区町村の独立合算と全国計に照合。原表の数値を倍精度浮動小数として保存し、端数を整数円へ丸めない。",
         "verification": "1741市区町村→47県→全国の合計を浮動小数精度内で照合。概要PDF10ページの47県値と百万円丸めで一致。",
-        "restore": "node --import tsx .claude/scripts/themes/ingest-furusato-donations.mjs --write-local"
+        "restore": "node --import tsx packages/ops/src/themes/ingest-furusato-donations.mjs --write-local"
       }
     }
   },

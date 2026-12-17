@@ -247,11 +247,6 @@
       "role": "answers"
     },
     {
-      "issue": "issue:E07",
-      "page": "ranking:elementary-school-count",
-      "role": "evidence"
-    },
-    {
       "issue": "issue:E08",
       "page": "ranking:single-mother-households",
       "role": "evidence"
@@ -1222,6 +1217,21 @@
       "role": "answers"
     },
     {
+      "issue": "issue:H01",
+      "page": "blog:vacant-houses-population-decline",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:H11",
+      "page": "blog:future-population-change-rate-2050-prefecture-gap",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:H13",
+      "page": "blog:commute-car-train-share-prefecture-gap",
+      "role": "answers"
+    },
+    {
       "issue": "issue:K07",
       "page": "blog:single-household-spending-differences",
       "role": "answers"
@@ -1295,6 +1305,181 @@
       "issue": "issue:K03-5",
       "page": "blog:engel-coefficient-prefecture-ranking",
       "role": "answers"
+    },
+    {
+      "issue": "issue:M10",
+      "page": "ranking:food-self-sufficiency-rate-calorie",
+      "role": "evidence"
+    },
+    {
+      "issue": "issue:M01",
+      "page": "blog:manufacturing-aichi-dominance",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:I11",
+      "page": "blog:local-government-debt-burden",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:I12",
+      "page": "blog:local-tax-revenue-gap",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:E07",
+      "page": "blog:municipalities-without-schools",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:M01-2",
+      "page": "blog:automotive-industry-transformation-map",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:M01-3",
+      "page": "blog:pharma-medical-device-production-map",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:B02-1",
+      "page": "blog:foreign-residents-diversity-map",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:K04-2",
+      "page": "blog:alcohol-prefecture-map",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:K10-48",
+      "page": "blog:household-spending-prefecture-gap",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:J19-1",
+      "page": "blog:annual-precipitation-rainy-season-gap",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:D07-2",
+      "page": "blog:avg-salary-police-prefecture-prefecture-gap",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:D07-3",
+      "page": "blog:professor-income-prefecture-gap",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:I12-1",
+      "page": "blog:self-financing-ratio-prefecture-gap",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:D14-1",
+      "page": "blog:working-hours-overtime-gap",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:K02-8",
+      "page": "blog:curry-roux-consumption-gap",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:J13-1",
+      "page": "blog:energy-infrastructure-gas-electricity",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:A12-1",
+      "page": "blog:household-structure-transformation",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:H09-1",
+      "page": "municipality-ranking:annual-sales-amount",
+      "role": "evidence"
+    },
+    {
+      "issue": "issue:K01-1",
+      "page": "ranking:cup-noodles-consumption-quantity",
+      "role": "evidence"
+    },
+    {
+      "issue": "issue:I11",
+      "page": "ranking:local-bonds-prefecture",
+      "role": "evidence"
+    },
+    {
+      "issue": "issue:K08",
+      "page": "ranking:hair-coloring-consumption-expenditure",
+      "role": "evidence"
+    },
+    {
+      "issue": "issue:I03",
+      "page": "municipality-ranking:total-population",
+      "role": "evidence"
+    },
+    {
+      "issue": "issue:J05",
+      "page": "municipality-ranking:garbage-total-output",
+      "role": "evidence"
+    },
+    {
+      "issue": "issue:H04",
+      "page": "municipality-ranking:densely-inhabited-district-population-density",
+      "role": "evidence"
+    },
+    {
+      "issue": "issue:C05-1",
+      "page": "ranking:police-officer-count",
+      "role": "evidence"
+    },
+    {
+      "issue": "issue:E07-1",
+      "page": "ranking:elementary-school-children-count",
+      "role": "evidence"
+    },
+    {
+      "issue": "issue:G13-1",
+      "page": "ranking:physical-disability-certificates-issued",
+      "role": "evidence"
+    },
+    {
+      "issue": "issue:F16-1",
+      "page": "ranking:treatment-rate-hypertension-outpatient",
+      "role": "evidence"
+    },
+    {
+      "issue": "issue:J13-2",
+      "page": "ranking:kerosene-consumption-quantity",
+      "role": "evidence"
+    },
+    {
+      "issue": "issue:F01-2",
+      "page": "ranking:deaths-lifestyle-diseases",
+      "role": "evidence"
+    },
+    {
+      "issue": "issue:F17",
+      "page": "ranking:treatment-rate-schizophrenia-inpatient",
+      "role": "evidence"
+    },
+    {
+      "issue": "issue:B09",
+      "page": "municipality-ranking:day-time-population-ratio",
+      "role": "evidence"
+    },
+    {
+      "issue": "issue:H04-1",
+      "page": "blog:prefecture-population-city-concentration",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:F05-1",
+      "page": "ranking:sleep-avg-time-female",
+      "role": "evidence"
     }
   ]
 }

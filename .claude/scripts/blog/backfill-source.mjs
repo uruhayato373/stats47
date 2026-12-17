@@ -7,7 +7,7 @@ import { rankingR2Key } from '../../../packages/r2-storage/mirror/r2-keys.mjs';
  *   - その他/照合失敗: json 埋め込み情報(rankingKey/derived)から導出 (derived)。出自不明なら incomplete:true で
  *                     記録し補完を促す (SVG だけを残さない)
  * 出力: staging .local/r2/app/blog/<slug>/data/<base>.source.json (svg/json は既存・不変)
- * R2 反映: push-r2-wrangler.ts app/blog --apply
+ * R2 反映: CI で packages/r2-storage/src/scripts/diff-push-r2.ts --prefix app/blog/<slug> (一覧失敗・正本の上書き・読み戻しの止めがある。push-r2-wrangler.ts にはその止めが無いので使わない。書込資格は CI のみ)
  * 正典: blog-data-schema.md §1.7
  *
  *   node .claude/scripts/blog/backfill-source.mjs            # 全 source-backfill を dry-run(staging)
@@ -187,6 +187,6 @@ async function main() {
   console.error(`\n[backfill] verified(SSOT照合) ${cnt("verified")} / derived(json由来) ${cnt("derived")} / incomplete(出自不明・要補完) ${cnt("incomplete")} / error ${results.filter((r) => r.error).length}`);
   const inc = results.filter((r) => r.mode === "incomplete");
   if (inc.length) console.error("incomplete(後で SSOT 特定が要る):\n  " + inc.slice(0, 10).map((r) => `${r.slug}/${r.base} (${r.chartType})`).join("\n  "));
-  console.error(`\nstaging: .local/r2/app/blog/<slug>/data/<base>.source.json (R2反映: push-r2-wrangler.ts app/blog --apply)`);
+  console.error(`\nstaging: .local/r2/app/blog/<slug>/data/<base>.source.json (R2反映: CI で diff-push-r2.ts --prefix app/blog/<slug>)`);
 }
 main();

@@ -1,0 +1,36 @@
+{
+  "dataId": "C09",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-C09.html",
+    "specification": "KS-PS-C09-v3_1.pdf",
+    "dataVersion": "06",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "FishingPort",
+      "label": "漁港",
+      "attributes": [
+        { "name": "C09_001", "label": "漁港コード", "role": "other", "valueType": "integer", "meaning": "漁港を特定するためのコード 県コード（2桁）+漁港の種類（1桁）+都道府県内の番号（4桁）" },
+        { "name": "C09_002", "label": "漁港名", "role": "other", "valueType": "string", "meaning": "漁港の名称" },
+        { "name": "C09_003", "label": "行政区域コード", "role": "prefecture", "prefectureKind": "muniCode", "valueType": "code", "codeList": "行政区域コード", "meaning": "都道府県コードと市区町村コードからなる行政区を特定するためのコード" },
+        { "name": "C09_004", "label": "種別", "role": "other", "valueType": "code", "codeList": "漁港種別コード", "meaning": "漁港漁場整備法第5条及び第19条の3に示す漁港の種別を特定するためのコード" },
+        { "name": "C09_005", "label": "管理者区分", "role": "other", "valueType": "code", "codeList": "漁港管理者区分コード", "meaning": "漁港の管理者を区分するためのコード" },
+        { "name": "C09_006", "label": "管理者名", "role": "other", "valueType": "string", "meaning": "当該漁港の管理者の名称" },
+        { "name": "C09_007", "label": "指定年月日", "role": "other", "valueType": "other", "meaning": "当該漁港の指定年月日" },
+        { "name": "C09_008", "label": "関係漁業協同組合", "role": "other", "valueType": "string", "meaning": "当該漁港に関係する漁業組合の名称" },
+        { "name": "C09_009", "label": "外郭施設延長", "role": "other", "valueType": "integer", "meaning": "普通交付税に関する省令第5条第1項に定める漁港における外郭施設の延長 （単位は「m」） 外郭施設：防波堤、防砂堤、防潮堤、導流堤、水門、閘門、護岸、堤防、突堤及び胸壁" },
+        { "name": "C09_010", "label": "係留施設延長", "role": "other", "valueType": "integer", "meaning": "普通交付税に関する省令第5条第1項に定める漁港における係留施設の延長 （単位は「m」） 係留施設：岸壁、物揚場、係船浮標、係船くい、桟橋、浮桟橋及び船揚場" }
+      ]
+    },
+    {
+      "key": "FishingPortBoundary",
+      "label": "漁港",
+      "attributes": [
+        { "name": "C09_011", "label": "都道府県コード", "role": "other", "valueType": "code", "codeList": "都道府県コード", "meaning": "都道府県を一意に識別するために付された番号" },
+        { "name": "C09_012", "label": "漁港番号", "role": "other", "valueType": "integer", "meaning": "漁港を特定するためのコード県コード（2桁）+漁港の種類（1桁）+都道府県内の番号（4桁）" }
+      ]
+    }
+  ]
+}

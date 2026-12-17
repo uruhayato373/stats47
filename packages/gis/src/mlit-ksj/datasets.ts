@@ -4,7 +4,7 @@
  * 記録の正本は台帳 `geo.ksj-datasets` (data/geo/ksj/datasets.json + Schema)。stats47 が稼働対象とする
  * KSJ データセットの純メタ (name / category / geometryType / coverage / license / stats47Category /
  * ranking 定義) を持つ。ここは型を付けて export するだけで、記録を持たない。
- * 技術設定 (downloadUrlPattern / propertyMap / simplifyOptions) は `registry.ts` (KSJ_CODE_CONFIG)。
+ * 技術設定 (downloadUrlPattern / geojsonDirInZip / simplifyOptions / shapefileEncoding) は `registry.ts` (KSJ_CODE_CONFIG)。
  * 候補メタの superset は台帳 `geo.ksj-catalog` (data/geo/ksj/catalog.json)。
  * 新規データセット追加: JSON に 1 件足し、`registry.ts` に技術設定を足して pipeline を実行する。
  *

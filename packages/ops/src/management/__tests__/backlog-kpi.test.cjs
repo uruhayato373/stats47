@@ -106,3 +106,14 @@ test('再発として載ったカードと、判断待ちの経過日数を数�
   assert.equal(kpiOf(s, 'decisionAge').value, 10);
   assert.equal(kpiOf(status([]), 'decisionAge').value, null);
 });
+
+test('無人の処理は、選べない理由を出し、run の番号の無い記録を実績に数えない', () => {
+  const SWEEP = '[種類:不具合] [実行:sweep] [領域:サイト]';
+  const skipped = { status: 'open', attempts: [{ outcome: 'skipped', at: '2026-12-05T00:00:00Z', failReason: 'r2-push' }] };
+  const ran = { ...done('impl-small', '2026-12-01'), attempts: [{ ...done('impl-small', '2026-12-01').attempts[0], runId: '1' }] };
+  const { automation } = status([card('DEAD-01', SWEEP), card('OK-01', SWEEP), card('WAIT-01', `${SWEEP} [待ち:判断]`)], { 'DEAD-01': skipped, 'RAN-01': ran });
+  assert.deepEqual(automation.ready.map((c) => c.id), ['OK-01']);
+  assert.deepEqual(automation.blocked.map((c) => c.id).sort(), ['DEAD-01', 'WAIT-01']);
+  assert.match(automation.blocked.find((c) => c.id === 'DEAD-01').reason, /r2-push/);
+  assert.deepEqual([automation.runs, automation.handled, automation.closed], [1, 1, 1]);
+});

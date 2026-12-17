@@ -53,7 +53,8 @@
       "-consumption-expenditure": "type:reference",
       "-consumption-quantity": "type:reference",
       "-food-culture": "type:reference",
-      "-migration-flow": "type:reference"
+      "-migration-flow": "type:reference",
+      "-municipal-finance": "type:reference"
     },
     "noteVerticals": {
       "koumuin-claude-code": "type:howto",
@@ -1993,6 +1994,26 @@
       "id": "blog:onsen-source-count-prefecture",
       "type": "type:reference",
       "reason": "問いの台帳に結びつかない。温泉の源泉数・湧出量の順位と差、年度ごとの推移を、定義と年度が分かる形で示し、少ない理由や増減の原因は確かめていないと書く。問いを足したら論文型へ戻す"
+    },
+    {
+      "id": "blog:children-more-than-elderly-muni",
+      "type": "type:reference",
+      "reason": "問いの台帳に結びつかない。15歳未満が65歳以上より多い市区町村の数・地方別の順序・最後の6自治体の差を、定義と年が分かる形で示す。原因は仮説にとどめる。問いを足したら論文型へ戻す"
+    },
+    {
+      "id": "blog:capital-city-food-pattern-clusters-47",
+      "type": "type:reference",
+      "reason": "問いの台帳に結びつかない。47 市の食料の買い方が似た市のまとまりを、地域・年・分け方を変えて示す。原因は確かめていないと書く。問いを足したら論文型へ戻す"
+    },
+    {
+      "id": "blog:fewest-hospitals-prefecture",
+      "type": "type:reference",
+      "reason": "問いの台帳に結びつかない。病院数が最も少ない県を、件数・人口あたり・病院総数・可住地面積あたりで数え直した順位と値で示し、病床数・医師数との関係は相関の向きまでにとどめる。少ない理由は仮説と書く。問いを足したら論文型へ戻す"
+    },
+    {
+      "id": "blog:public-works-debt-burden-prefecture",
+      "type": "type:textbook",
+      "reason": "財政指標 (実質公債費比率・将来負担比率・地方交付税割合) の定義と読み違えやすい点を説明しながら、建設費との関係を確かめる"
     }
   ]
 }

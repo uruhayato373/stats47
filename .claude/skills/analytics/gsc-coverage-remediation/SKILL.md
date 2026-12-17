@@ -83,7 +83,7 @@ sitemap 掲載・内部リンク・canonical を整えた上で `url-inspection-
 
 ### Phase 0 — 前提確認
 - まず`data/authenticated/latest.json`のGSC成否・鮮度を確認する。CIはprivate R2の最新成功を復元する。
-  認証未有効化/期限切れなら`docs/01_技術設計/07_Playwright認証プロファイル.md`の通常Chromeログイン→専用profile exportで復旧する。
+  切れていれば、オーナーが`npm run auth:recover -- gsc`を実行する (ログイン・確認・取り直しまで続く)。
   手動exportを使う場合だけ`USER_EXPORT_GUIDE.md` Step 2/3を案内する。古い成功へ黙ってfallbackしない。
 - export 不要で「キュー状態だけ見たい」なら Phase 3 の `--no-probe` か `--next` だけ実行。
 

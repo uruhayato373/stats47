@@ -76,9 +76,9 @@ export const floodDamageBridge: MetricConfig = {
     domain: { mode: "zero" },
   },
   "display": {
-    "conversionFactor": 0.01,
-    "decimalPlaces": 1,
-    "displayUnit": "億円",
+    "conversionFactor": 100,
+    "decimalPlaces": 0,
+    "displayUnit": "万円",
   },
   "calculation": {
     "isCalculated": false,

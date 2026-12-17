@@ -21,8 +21,9 @@ interface DataSourceListProps {
 
 const ESTAT_TABLE_PREFIX = "https://www.e-stat.go.jp/dbview";
 
+/** 行末のリンクの文字。「統計表1」だけでは何のサイトの表か分からないので、e-Stat の表だと書く (#1371) */
 function tableText(table: DataSourceLink, index: number, total: number): string {
-  const base = table.url.startsWith(ESTAT_TABLE_PREFIX) ? "統計表" : "資料";
+  const base = table.url.startsWith(ESTAT_TABLE_PREFIX) ? "e-Statの統計表" : "資料";
   return total > 1 ? `${base}${index + 1}` : base;
 }
 

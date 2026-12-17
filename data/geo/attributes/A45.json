@@ -1,0 +1,51 @@
+{
+  "dataId": "A45",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A45.html",
+    "specification": "KS-PS-A45-v1_0.pdf",
+    "dataVersion": "19",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "国有林野",
+      "attributes": [
+        { "name": "A45_001", "label": "小班ID", "role": "other", "valueType": "string", "meaning": "小班の識別子" },
+        { "name": "A45_002", "label": "森林管理局", "role": "other", "valueType": "code", "codeList": "森林管理局コード", "meaning": "当該小班を管轄する森林管理局の識別コード" },
+        { "name": "A45_003", "label": "森林管理署", "role": "other", "valueType": "code", "codeList": "森林管理署コード", "meaning": "当該小班を管轄する森林管理署の識別コード" },
+        { "name": "A45_004", "label": "林班主番", "role": "other", "valueType": "integer", "meaning": "当該小班が所在する林班の番号" },
+        { "name": "A45_005", "label": "林班枝番", "role": "other", "valueType": "integer", "meaning": "当該小班が所在する林班の枝番" },
+        { "name": "A45_006", "label": "小班主番", "role": "other", "valueType": "code", "codeList": "小班主番コード", "meaning": "当該小班の識別コード" },
+        { "name": "A45_007", "label": "小班枝番", "role": "other", "valueType": "integer", "meaning": "当該小班の枝番" },
+        { "name": "A45_008", "label": "局名称", "displayLabel": "森林管理局", "role": "other", "valueType": "code", "codeList": "局名称コード", "meaning": "当該小班を管轄する森林管理局の名称" },
+        { "name": "A45_009", "label": "署名称", "displayLabel": "森林管理署", "role": "other", "valueType": "code", "codeList": "署名称コード", "meaning": "当該小班を管轄する森林管理署の名称" },
+        { "name": "A45_010", "label": "小班名称", "role": "other", "valueType": "string", "meaning": "当該小班の名称" },
+        { "name": "A45_011", "label": "林小班名称", "displayLabel": "林小班名", "role": "other", "valueType": "string", "meaning": "林班主番、林班枝番及び小班名称の組み合わせによる識別名" },
+        { "name": "A45_012", "label": "材積", "role": "other", "valueType": "integer", "meaning": "当該小班の材積（森林の蓄積）（単位はm3とします。）" },
+        { "name": "A45_013", "label": "国有林名称", "displayLabel": "国有林名", "role": "other", "valueType": "string", "meaning": "当該小班が所在する国有林の名称" },
+        { "name": "A45_014", "label": "県市町村名称", "role": "other", "valueType": "string", "meaning": "当該小班が所在する市町村の名称" },
+        { "name": "A45_015", "label": "樹種１", "role": "other", "valueType": "code", "codeList": "樹種コード", "meaning": "当該小班に生育する樹種のうち、森林計画の樹立年度時点での面積歩合が一番大きい樹種" },
+        { "name": "A45_016", "label": "樹立林齢１", "role": "other", "valueType": "integer", "meaning": "樹種1の森林計画樹立年度時点での林齢" },
+        { "name": "A45_017", "label": "最新林齢１", "role": "other", "valueType": "integer", "meaning": "樹種林齢1に、森林計画樹立後の経過年数を加算した林齢" },
+        { "name": "A45_018", "label": "樹種２", "role": "other", "valueType": "code", "codeList": "樹種コード", "meaning": "当該小班に生育する樹種のうち、森林計画の樹立年度時点での面積歩合が二番目に大きい樹種" },
+        { "name": "A45_019", "label": "樹立林齢２", "role": "other", "valueType": "integer", "meaning": "樹種2の森林計画樹立年度時点での林齢" },
+        { "name": "A45_020", "label": "最新林齢２", "role": "other", "valueType": "integer", "meaning": "樹立樹種2に、森林計画樹立後の経過年数を加算した林齢" },
+        { "name": "A45_021", "label": "樹種３", "role": "other", "valueType": "code", "codeList": "樹種コード", "meaning": "当該小班に生育する樹種のうち、森林計画の樹立年度時点での面積歩合が三番目に大きい樹種" },
+        { "name": "A45_022", "label": "樹立林齢３", "role": "other", "valueType": "integer", "meaning": "樹種3の森林計画樹立年度時点での林齢" },
+        { "name": "A45_023", "label": "最新林齢３", "role": "other", "valueType": "integer", "meaning": "樹立林齢3に、森林計画樹立後の経過年数を加算した林齢" },
+        { "name": "A45_024", "label": "計画区名称", "role": "other", "valueType": "string", "meaning": "当該小班が所在する森林計画区の名称" },
+        { "name": "A45_025", "label": "林種の細分", "role": "other", "valueType": "code", "codeList": "林種の細分コード", "meaning": "森林を成立状態により区分したもの" },
+        { "name": "A45_026", "label": "機能類型", "role": "other", "valueType": "code", "codeList": "機能類型コード", "meaning": "重視すべき機能" },
+        { "name": "A45_027", "label": "面積", "displayLabel": "小班の面積", "role": "other", "valueType": "other", "meaning": "当該小班の面積（単位はhaとします。）" },
+        { "name": "A45_028", "label": "保安林１", "role": "other", "valueType": "code", "codeList": "保安林コード", "meaning": "保安林に指定されているか否か、また、指定されている場合にはその内容（最大4つまで）" },
+        { "name": "A45_029", "label": "保安林２", "role": "other", "valueType": "code", "codeList": "保安林コード", "meaning": "保安林に指定されているか否か、また、指定されている場合にはその内容" },
+        { "name": "A45_030", "label": "保安林３", "role": "other", "valueType": "code", "codeList": "保安林コード", "meaning": "保安林に指定されているか否か、また、指定されている場合にはその内容" },
+        { "name": "A45_031", "label": "保安林４", "role": "other", "valueType": "code", "codeList": "保安林コード", "meaning": "保安林に指定されているか否か、また、指定されている場合にはその内容" },
+        { "name": "A45_032", "label": "保護林", "role": "other", "valueType": "code", "codeList": "保護林コード", "meaning": "保護林に設定されているか否かの区分" },
+        { "name": "A45_033", "label": "緑の回廊", "role": "other", "valueType": "code", "codeList": "緑の回廊コード", "meaning": "緑の回廊に指定されている場合、その名称を示すコード" }
+      ]
+    }
+  ]
+}

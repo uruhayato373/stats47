@@ -255,6 +255,10 @@ for (const cadence of ["weekly", "monthly"]) {
 
 test("全部揃っていれば findings は 0 件", () => {
   const root = fixture({ weeks: { "2026-W40": okWeek(), "2026-W41": okWeek() }, months: { "2026-09": okMonth }, weeklyPlan: "2026-W42" });
+  assert.deepEqual(reviewCadence(root, at("2026-10-13")).findings.map((f) => f.code), ["measurement-missing"], "計測の記録が無いのも欠けのうち");
+  const file = join(root, "data/authenticated/latest.json");
+  mkdirSync(dirname(file), { recursive: true });
+  writeFileSync(file, JSON.stringify({ sources: [{ source: "a8", observedAt: "2026-10-10T00:00:00Z" }] }));
   assert.deepEqual(reviewCadence(root, at("2026-10-13")).findings, []);
 });
 
@@ -314,4 +318,18 @@ test("年間計画 (annual.md) へ移した時期待ちのカードも、申し�
   const ids = loadIdIndex(root);
   assert.equal(ids.has("LIVE-CARD-01"), true);
   assert.equal(ids.has("WAIT-CARD-01"), true);
+});
+
+// 意図: Mac が落ちていると Mac 側の通知も出ず、計測が止まったことに誰も気づけない。GitHub に届いた記録の古さだけで見つける。
+test("ログインが要る計測が 8 日届いていなければ、取得元ごとに知らせる", () => {
+  const root = fixture({ weeks: { "2026-W40": okWeek() } });
+  const file = join(root, "data/authenticated/latest.json");
+  mkdirSync(dirname(file), { recursive: true });
+  const write = (a8) => writeFileSync(file, JSON.stringify({ generatedAt: a8, sources: [{ source: "a8", observedAt: a8 }, { source: "kdp", observedAt: "2026-10-03T00:00:00Z" }] }));
+  const found = (day) => reviewCadence(root, at(day)).findings.filter((f) => f.code === "measurement-missing");
+  write("2026-10-03T00:00:00Z");
+  assert.equal(found("2026-10-10").length, 0);
+  assert.match(found("2026-10-12")[0].message, /a8・kdp/);
+  write("2026-10-11T00:00:00Z");
+  assert.match(found("2026-10-12")[0].message, /: kdp /);
 });

@@ -1,0 +1,328 @@
+{
+  "title": "宮城県の市町村別 財政力指数",
+  "subtitle": "2024年度",
+  "label": "財政力指数",
+  "unit": "",
+  "year": "2024",
+  "source": "総務省 地方財政状況調査 (決算カード)",
+  "palette": "blue",
+  "decimalPlaces": 2,
+  "generatedBy": "fetch-municipal-finance.mjs",
+  "data": [
+    {
+      "rank": 1,
+      "areaCode": "04421",
+      "areaName": "大和町",
+      "pref": "大和町",
+      "value": 1.06,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 2,
+      "areaCode": "04581",
+      "areaName": "女川町",
+      "pref": "女川町",
+      "value": 0.93,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 3,
+      "areaCode": "04100",
+      "areaName": "仙台市",
+      "pref": "仙台市",
+      "value": 0.87,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 4,
+      "areaCode": "04207",
+      "areaName": "名取市",
+      "pref": "名取市",
+      "value": 0.8,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 5,
+      "areaCode": "04211",
+      "areaName": "岩沼市",
+      "pref": "岩沼市",
+      "value": 0.8,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 6,
+      "areaCode": "04406",
+      "areaName": "利府町",
+      "pref": "利府町",
+      "value": 0.78,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 7,
+      "areaCode": "04424",
+      "areaName": "大衡村",
+      "pref": "大衡村",
+      "value": 0.77,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 8,
+      "areaCode": "04216",
+      "areaName": "富谷市",
+      "pref": "富谷市",
+      "value": 0.75,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 9,
+      "areaCode": "04209",
+      "areaName": "多賀城市",
+      "pref": "多賀城市",
+      "value": 0.69,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 10,
+      "areaCode": "04321",
+      "areaName": "大河原町",
+      "pref": "大河原町",
+      "value": 0.6,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 11,
+      "areaCode": "04323",
+      "areaName": "柴田町",
+      "pref": "柴田町",
+      "value": 0.59,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 12,
+      "areaCode": "04361",
+      "areaName": "亘理町",
+      "pref": "亘理町",
+      "value": 0.57,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 13,
+      "areaCode": "04202",
+      "areaName": "石巻市",
+      "pref": "石巻市",
+      "value": 0.53,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 14,
+      "areaCode": "04203",
+      "areaName": "塩竈市",
+      "pref": "塩竈市",
+      "value": 0.52,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 15,
+      "areaCode": "04422",
+      "areaName": "大郷町",
+      "pref": "大郷町",
+      "value": 0.52,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 16,
+      "areaCode": "04206",
+      "areaName": "白石市",
+      "pref": "白石市",
+      "value": 0.5,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 17,
+      "areaCode": "04208",
+      "areaName": "角田市",
+      "pref": "角田市",
+      "value": 0.5,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 18,
+      "areaCode": "04215",
+      "areaName": "大崎市",
+      "pref": "大崎市",
+      "value": 0.49,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 19,
+      "areaCode": "04404",
+      "areaName": "七ケ浜町",
+      "pref": "七ケ浜町",
+      "value": 0.49,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 20,
+      "areaCode": "04205",
+      "areaName": "気仙沼市",
+      "pref": "気仙沼市",
+      "value": 0.45,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 21,
+      "areaCode": "04214",
+      "areaName": "東松島市",
+      "pref": "東松島市",
+      "value": 0.45,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 22,
+      "areaCode": "04401",
+      "areaName": "松島町",
+      "pref": "松島町",
+      "value": 0.45,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 23,
+      "areaCode": "04301",
+      "areaName": "蔵王町",
+      "pref": "蔵王町",
+      "value": 0.43,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 24,
+      "areaCode": "04322",
+      "areaName": "村田町",
+      "pref": "村田町",
+      "value": 0.42,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 25,
+      "areaCode": "04505",
+      "areaName": "美里町",
+      "pref": "美里町",
+      "value": 0.42,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 26,
+      "areaCode": "04501",
+      "areaName": "涌谷町",
+      "pref": "涌谷町",
+      "value": 0.38,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 27,
+      "areaCode": "04212",
+      "areaName": "登米市",
+      "pref": "登米市",
+      "value": 0.36,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 28,
+      "areaCode": "04362",
+      "areaName": "山元町",
+      "pref": "山元町",
+      "value": 0.36,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 29,
+      "areaCode": "04445",
+      "areaName": "加美町",
+      "pref": "加美町",
+      "value": 0.35,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 30,
+      "areaCode": "04213",
+      "areaName": "栗原市",
+      "pref": "栗原市",
+      "value": 0.32,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 31,
+      "areaCode": "04324",
+      "areaName": "川崎町",
+      "pref": "川崎町",
+      "value": 0.32,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 32,
+      "areaCode": "04302",
+      "areaName": "七ケ宿町",
+      "pref": "七ケ宿町",
+      "value": 0.31,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 33,
+      "areaCode": "04341",
+      "areaName": "丸森町",
+      "pref": "丸森町",
+      "value": 0.31,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 34,
+      "areaCode": "04606",
+      "areaName": "南三陸町",
+      "pref": "南三陸町",
+      "value": 0.29,
+      "label": "財政力指数",
+      "unit": ""
+    },
+    {
+      "rank": 35,
+      "areaCode": "04444",
+      "areaName": "色麻町",
+      "pref": "色麻町",
+      "value": 0.28,
+      "label": "財政力指数",
+      "unit": ""
+    }
+  ]
+}

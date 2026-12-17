@@ -83,7 +83,7 @@ export const floodDamageTotal: MetricConfig = {
   },
   "display": {
     "conversionFactor": 0.01,
-    "decimalPlaces": 1,
+    "decimalPlaces": 0,
     "displayUnit": "億円",
   },
   "calculation": {

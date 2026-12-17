@@ -31,7 +31,7 @@ const NEEDS_OWNER_EXECUTORS = new Set(['対話', 'ユーザー', 'windows', '別
  * 未宣言 (分類待ち) まで拾っていた頃、優先順位と無関係なカードが上から無人で処理され、
  * 2026-09-27 にオーナーが日次実行を止めた。宣言は人間が「無人で回してよい」と決めた印。
  */
-const { SELF_EXECUTABLE: AUTO_EXECUTORS, TIER_ORDER: TIER_RANK, TIER, DEFECT_KIND } = require('../../../packages/ops/src/management/backlog-lib.cjs');
+const { autoDeadEnd, SELF_EXECUTABLE: AUTO_EXECUTORS, TIER_ORDER: TIER_RANK, TIER, DEFECT_KIND } = require('../../../packages/ops/src/management/backlog-lib.cjs');
 
 /**
  * `[待ち:X]` のうち人の手が要るもの (needsOwner へ surface する)。それ以外 (時期・観測) は
@@ -118,6 +118,8 @@ function eligibility(entry, { ledger, quarantined }) {
   if (ledger.items?.[id]?.status === 'completed') {
     return { eligible: false, reason: 'ledger で完了済 (バックログ側の削除漏れの可能性)' };
   }
+  const deadEnd = autoDeadEnd(entry, ledger.items?.[id]);
+  if (deadEnd) return { eligible: false, reason: deadEnd };
   return { eligible: true, reason: null };
 }
 

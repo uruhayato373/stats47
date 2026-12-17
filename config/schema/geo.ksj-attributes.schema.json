@@ -15,7 +15,7 @@
       "properties": {
         "pageUrl": { "type": "string", "pattern": "^https://nlftp\\.mlit\\.go\\.jp/", "description": "属性の表を確かめた公式のデータ詳細ページ" },
         "specification": { "type": "string", "minLength": 1, "description": "そのページが指す製品仕様書のファイル名 (版を含む)" },
-        "dataVersion": { "type": "string", "pattern": "^[0-9]{2}$", "description": "属性の表を確かめた原典の版 (2 桁)" },
+        "dataVersion": { "type": "string", "pattern": "^[0-9]{2}([0-9]{6})?$", "description": "属性の表を確かめた原典の版 (2 桁。行政区域 N03 のように日付で版を表すものは 8 桁)" },
         "checkedAt": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
         "checkedScope": { "type": "string", "minLength": 1, "description": "何と照合したか (ページの表だけか、製品仕様書の本文までか)" }
       }
@@ -33,7 +33,7 @@
       "required": ["key", "label", "attributes"],
       "additionalProperties": false,
       "properties": {
-        "key": { "type": "string", "pattern": "^[A-Za-z][A-Za-z0-9]*$", "description": "原典のファイル名の語幹 (例: HighwaySection)。主題の台帳 geo.subjects の source.featureType と同じ語" },
+        "key": { "type": "string", "pattern": "^([A-Za-z][A-Za-z0-9]*|\\(unnamed\\))$", "description": "原典のファイル名の語幹 (例: HighwaySection)。主題の台帳 geo.subjects の source.featureType と同じ語。ファイル名に語幹が無い (<dataId>-<版>_<県コード>.geojson など) データは (unnamed) で、取り込みの観測 (attribute-inventory.json) と同じ key" },
         "label": { "type": "string", "minLength": 1, "description": "公式の地物名" },
         "attributes": { "type": "array", "minItems": 1, "items": { "$ref": "#/definitions/attribute" } }
       }
@@ -43,9 +43,10 @@
       "required": ["name", "label", "role", "valueType", "meaning"],
       "additionalProperties": false,
       "properties": {
-        "name": { "type": "string", "pattern": "^[A-Za-z][0-9A-Za-z_-]*$", "description": "原典の属性名 (例: N06_008)" },
+        "name": { "type": "string", "pattern": "^[^\\s]+$", "description": "原典の属性名 (例: N06_008)。土地利用メッシュ (L03-a・L03-b) のように配布ファイルの属性名が日本語のデータはその名前" },
         "distributedName": { "type": "string", "pattern": "^[A-Za-z][0-9A-Za-z_]*$", "description": "取り込みが名前を付け替えて配る属性名 (packages/gis/src/mlit-ksj/property-map.ts)。付け替えないなら省略" },
-        "label": { "type": "string", "minLength": 1, "description": "公式の属性名" },
+        "label": { "type": "string", "minLength": 1, "description": "公式の属性名。公式ページの表に載っていない属性は、属性名をそのまま書き meaning を \"未確認\" とする" },
+        "displayLabel": { "type": "string", "minLength": 1, "description": "単体 GIS ページ (geo.source-pages) の項目名。公式の名前だけでは区別できない (河川名が計画規模・想定最大規模で 2 つあるなど) ときの補足を足した名前で、label と同じなら省略する。公式の名前ではない読み物の言葉なので label とは別に持つ" },
         "role": {
           "enum": ["name", "startYear", "endYear", "category", "relation", "prefecture", "identifier", "measure", "other"],
           "description": "読む側が引くときの役割。name・startYear・endYear・prefecture と relation の main は地物の種類ごとに 1 つまで"

@@ -37,7 +37,7 @@ Mac / Windows 双方で動く。
 
 各 ASP に手動ログインして永続プロファイルを作る。**認証情報は agent が扱わない。**
 
-- A8: `node .claude/skills/ads/scout-asp/scripts/login.mjs`
+- A8: `npm run auth:recover -- a8`
 - もしも / afb: `affiliate-status.mjs` 実行時にブラウザが開くので、その場で人間がログインする
   (ログイン待ちのティッカーが出る。最大 10〜15 分)
 

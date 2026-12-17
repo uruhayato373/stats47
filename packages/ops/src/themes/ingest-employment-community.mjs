@@ -1042,7 +1042,7 @@ async function acquireApi(source, directory) {
       appId,
       lang: 'J',
       ...source.parameters,
-    });
+    }).toString();
     let response;
     try {
       response = await fetch(url, { signal: AbortSignal.timeout(60000) });
@@ -1054,7 +1054,7 @@ async function acquireApi(source, directory) {
     fetchedAt = new Date().toISOString();
     downloaded = true;
   }
-  const parsed = JSON.parse(raw);
+  const parsed = JSON.parse(String(raw));
   validateApiSource(parsed, source);
   if (!downloaded && sha(raw) !== source.rawSha256) {
     fetchedAt = null;

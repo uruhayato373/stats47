@@ -47,8 +47,11 @@ primary_agent: x-strategist
 
    | kind | 渡す先 | id |
    |---|---|---|
-   | data-source で `data/open-data/catalog/datasets.json` に既にある | 渡さない (既存の行を指す) | データセットの `id` |
-   | それ以外 (台帳に無いデータ源・見せ方・切り口・道具) | `.claude/todo/backlog.md` の受け皿カード `X-BOOKMARKS-FOLLOWUP-01` の該当の段に 1 行 | `X-BOOKMARKS-FOLLOWUP-01` |
+   | データ源が e-Stat 外オープンデータの台帳か国土数値情報の台帳に既にある | 渡さない (`open-data.datasets` か `geo.ksj-datasets` の行を指す) | その行の ID |
+   | 切り口が記事か地図カードの案に既にある | 渡さない (`blog.articles` か `sns.buzz-map-curated-ideas` の行を指す) | slug か `ideaId` |
+   | 見せ方・道具をその場で実装した | `code` | 実装したファイルの相対パス |
+   | どれにも無く、完了条件を書ける | `npm run backlog -- search <語>` で同じ領域のカードを探し、あれば 1 行足す。無ければ起票する | カードの ID |
+   | どれにも無く、完了条件も書けない | 判定を `reference` に直し、`reason` に作らない理由を書く | なし |
 
    ブログの企画キュー `data/blog/topic-queue.json` は生成物なので、手で行を足さない。
 

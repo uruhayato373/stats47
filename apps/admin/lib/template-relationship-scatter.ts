@@ -8,7 +8,7 @@ import { niceTicks } from '../../../packages/types/src/numeric-ticks';
 import { linearScale } from '../../../packages/svg-builder/src/shared/axis';
 import { linearRegression } from '../../../packages/svg-builder/src/shared/regression';
 import { BRAND } from '../../web/src/features/ogp/brand';
-import { SAMPLE_FRAME, escapeXml, sampleBodyTop, sampleFrame } from './template-sample-frame';
+import { SAMPLE_FRAME, escapeXml, sampleBodyTop, sampleFrame, textWidth } from './template-sample-frame';
 import { resolveMetricColor } from '../../remotion/src/features/data-cards/tile-scale';
 import { LIGHT_THEME, TEMPLATE_MIN_FONT_SIZE, mixColor, toHex, type ChartTheme } from '../../remotion/src/features/data-cards/chart-theme';
 import type { MetricPresentation } from '../../../packages/types/src/metric-presentation';
@@ -40,6 +40,10 @@ const LABEL_INSET = 6;
 const AXIS_FONT = 30;
 const DOT_R = 10;
 const Y_LINE_GAP = 34;
+const Y_LABEL_X = 56;
+const TICK_GAP = 16;
+// Clear space between the turned axis name and the longest tick label.
+const Y_LABEL_CLEARANCE = 10;
 const NAMED_DOT_R = 13;
 // About a thousand municipalities share the plot: dots this small keep the cloud readable at 320px.
 const MUNICIPAL_DOT_R = 4;
@@ -131,7 +135,16 @@ export function renderRelationshipScatterChart(chart: ScatterChart, theme: Chart
   const yDomain = resolveChartDomain(points.map((p) => p.y), { mode: 'extent', padding: 0.08 });
   if (!xDomain || !yDomain) throw Error('散布図の値がありません。');
   const dark = theme.name === 'dark';
-  const PLOT = { ...PLOT_X, top: sampleBodyTop(Boolean(chart.note)) + 30, bottom: PLOT_BOTTOM };
+  const grouped = (v: number) => v.toLocaleString('ja-JP', { maximumFractionDigits: 2 });
+  const fx = chart.formatX ?? grouped, fy = chart.formatY ?? grouped;
+  const axisTicks = (domain: readonly [number, number], format: (value: number) => string) => chart.logAxes
+    ? logTicks(domain).map((value) => ({ v: Math.log10(value), label: format(value) }))
+    : niceTicks(domain[0], domain[1], 5).map((v) => ({ v, label: format(v) }));
+  const yLines = chart.yLabel.split('\n'), xLines = chart.xLabel.split('\n');
+  // Ticks such as 30,000 ran under the axis name when the plot always started at 168 (2026-12-17).
+  const yTickRoom = Math.max(0, ...axisTicks(yDomain, fy).map(({ label }) => textWidth(label, TEMPLATE_MIN_FONT_SIZE)));
+  const yNameRight = Y_LABEL_X + ((yLines.length - 1) / 2) * Y_LINE_GAP + AXIS_FONT / 2;
+  const PLOT = { right: PLOT_X.right, left: Math.max(PLOT_X.left, Math.ceil(yNameRight + Y_LABEL_CLEARANCE + yTickRoom + TICK_GAP)), top: sampleBodyTop(Boolean(chart.note)) + 30, bottom: PLOT_BOTTOM };
   // Same colour logic as the bars: the metric's strong colour. On the dark paper it is lifted toward white and every dot
   // takes the grey outline of the tiles and bar rows, because a dark hue on #262626 has too little contrast alone.
   const color = toHex(resolveMetricColor(chart.presentation ?? {}) ?? BRAND.primary);
@@ -143,15 +156,10 @@ export function renderRelationshipScatterChart(chart: ScatterChart, theme: Chart
         named: color, dot: mixColor(color, '#FFFFFF', 0.55), dotEdge: plot };
   const sx = linearScale(xDomain[0], xDomain[1], PLOT.left, PLOT.right);
   const sy = linearScale(yDomain[0], yDomain[1], PLOT.bottom, PLOT.top);
-  const grouped = (v: number) => v.toLocaleString('ja-JP', { maximumFractionDigits: 2 });
-  const fx = chart.formatX ?? grouped, fy = chart.formatY ?? grouped;
-  const axisTicks = (domain: readonly [number, number], format: (value: number) => string) => chart.logAxes
-    ? logTicks(domain).map((value) => ({ v: Math.log10(value), label: format(value) }))
-    : niceTicks(domain[0], domain[1], 5).map((v) => ({ v, label: format(v) }));
   const xTicks = axisTicks(xDomain, fx).map(({ v, label }) =>
     `<line x1="${sx(v)}" x2="${sx(v)}" y1="${PLOT.top}" y2="${PLOT.bottom}" stroke="${ink.grid}"/><text x="${sx(v)}" y="${PLOT.bottom + 44}" text-anchor="middle" font-size="${TEMPLATE_MIN_FONT_SIZE}" fill="${ink.tick}">${label}</text>`);
   const yTicks = axisTicks(yDomain, fy).map(({ v, label }) =>
-    `<line x1="${PLOT.left}" x2="${PLOT.right}" y1="${sy(v)}" y2="${sy(v)}" stroke="${ink.grid}"/><text x="${PLOT.left - 16}" y="${sy(v) + 10}" text-anchor="end" font-size="${TEMPLATE_MIN_FONT_SIZE}" fill="${ink.tick}">${label}</text>`);
+    `<line x1="${PLOT.left}" x2="${PLOT.right}" y1="${sy(v)}" y2="${sy(v)}" stroke="${ink.grid}"/><text x="${PLOT.left - TICK_GAP}" y="${sy(v) + 10}" text-anchor="end" font-size="${TEMPLATE_MIN_FONT_SIZE}" fill="${ink.tick}">${label}</text>`);
   const reg = linearRegression(points);
   // Name the article's prefectures, then the extremes, only where the label clears every other dot.
   const named = (chart.labelNames ?? []).map((n) => points.find((p) => p.name === n)).filter((p): p is ScatterPoint => Boolean(p));
@@ -198,9 +206,8 @@ export function renderRelationshipScatterChart(chart: ScatterChart, theme: Chart
   // Long axis labels shrink to their side of the plot, as the title does, but not below the type's smallest size.
   // A "\n" in a label starts a new line (the longer wording of a two-line axis); each line is fitted to the side alone.
   const axisFont = (label: string, length: number) => Math.max(TEMPLATE_MIN_FONT_SIZE, Math.min(AXIS_FONT, Math.floor(length / Math.max(...label.split('\n').map((line) => line.length)))));
-  const yLines = chart.yLabel.split('\n'), xLines = chart.xLabel.split('\n');
   const yMid = (PLOT.top + PLOT.bottom) / 2;
-  const yAxisText = yLines.map((line, i) => { const x = 56 + (i - (yLines.length - 1) / 2) * Y_LINE_GAP;
+  const yAxisText = yLines.map((line, i) => { const x = Y_LABEL_X + (i - (yLines.length - 1) / 2) * Y_LINE_GAP;
     return `<text x="${x}" y="${yMid}" text-anchor="middle" font-size="${axisFont(chart.yLabel, PLOT.bottom - PLOT.top)}" transform="rotate(-90 ${x} ${yMid})">${escapeXml(line)}</text>`; }).join('');
   const xAxisText = xLines.map((line, i) => `<text x="${(PLOT.left + PLOT.right) / 2}" y="${PLOT.bottom + 100 + i * Y_LINE_GAP}" text-anchor="middle" font-size="${axisFont(chart.xLabel, PLOT.right - PLOT.left)}">${escapeXml(line)}</text>`).join('');
   return sampleFrame({

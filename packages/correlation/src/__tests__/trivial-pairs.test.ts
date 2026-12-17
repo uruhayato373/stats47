@@ -167,6 +167,21 @@ describe("除外の台帳", () => {
     expect(isExcludedCorrelationPair(group.keys[0], group.keys[group.keys.length - 1])).toBe(true);
   });
 
+  // テーマの「関連の深い指標」に、定義で決まる組が新しい発見のように並んでいた (2026-12-17)
+  it.each([
+    ["production-age-population-ratio", "old-population-index"],
+    ["young-population-ratio", "young-population-index"],
+    ["forest-area-ratio", "habitable-area-ratio"],
+    ["food-expenditure-ratio-multi-person-households", "engel-coefficient"],
+  ])("分母・分子を共有する %s と %s を除外する", (a, b) => {
+    expect(isExcludedCorrelationPair(a, b)).toBe(true);
+  });
+
+  it("定義を共有しない組は残す", () => {
+    expect(isExcludedCorrelationPair("dual-income-household-ratio", "elderly-living-alone-rate")).toBe(false);
+    expect(isExcludedCorrelationPair("average-temperature", "sports-participation-rate-skiing")).toBe(false);
+  });
+
   it("どの行にも理由がある", async () => {
     const { default: exclusions } = await import("../../../../data/correlation/exclusions.json");
     for (const row of [...exclusions.pairs, ...exclusions.groups, ...exclusions.keys]) expect(row.reason.length).toBeGreaterThan(0);

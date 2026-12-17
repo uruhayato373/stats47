@@ -11,6 +11,7 @@ vi.mock('@stats47/r2-storage/server', () => ({
 import {
   buildGeoMapModel,
   formatGeoValue,
+  readableDataPeriod,
   type GeoAnalysisSnapshot,
 } from '../geo-cross-analysis';
 import { loadGeoAnalysisPrefDetail } from '../load-geo-analysis-evidence';
@@ -322,5 +323,13 @@ describe('Geo cross analysis', () => {
       '+2.5%'
     );
     expect(formatGeoValue({ format: 'percent1', unit: '%' }, null)).toBe('—');
+  });
+});
+
+describe('readableDataPeriod', () => {
+  it('年の範囲だけを読める形で出し、版の記号は出さない', () => {
+    expect(readableDataPeriod('2020-2050')).toBe('2020〜2050年');
+    expect(readableDataPeriod('A33-25_m250r6-24_PTN2020_P05-22_center-v1')).toBeNull();
+    expect(readableDataPeriod('m500r6-24_mesh1000r6-24_2020-2050')).toBeNull();
   });
 });

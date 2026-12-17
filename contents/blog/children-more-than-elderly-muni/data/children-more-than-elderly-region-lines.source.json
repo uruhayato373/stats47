@@ -1,0 +1,16 @@
+{
+  "kind": "metric",
+  "metricKeys": [
+    "population-aged-under-15",
+    "population-aged-65-plus",
+    "young-population-ratio",
+    "ratio-65-plus"
+  ],
+  "source": "r2:app/stats/population-aged-under-15/cities.json",
+  "restore": "curl -s https://storage.stats47.jp/app/stats/<metricKey>/cities.json  # metricKey は metricKeys の4つ。areaName が「市 ○○区」の政令市の区と、東京都特別区部 (23区の合計行) を除く",
+  "fetchedAt": "2026-12-17",
+  "year": "1980-2020",
+  "unit": "％",
+  "transform": "各年の「15歳未満が65歳以上を上回る市区町村」を、packages/area の REGIONS (7地方区分) ごとに数え、その地方の母数で割る。2025年は7地方とも 0 のため図には含めない",
+  "formula": "割合 = 地方内の該当市区町村数 ÷ 地方内の母数 × 100 (小数第2位を四捨五入)"
+}

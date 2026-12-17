@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-treasure-count",
+  "year": "2026",
+  "unit": "件",
+  "label": "国宝の件数",
+  "readerLabel": "国宝の件数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/national-treasure-count/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-treasure-important-cultural-property-prefecture --keys national-treasure-count --data-name national-treasure-prefecture-rankings",
+  "fetchedAt": "2026-12-12T08:15:11.952Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

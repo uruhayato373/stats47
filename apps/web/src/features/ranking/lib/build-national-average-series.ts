@@ -9,7 +9,7 @@ import {
 
 /** 全国の基準値系列の 1 点 (1 年分) */
 export interface NationalAveragePoint {
-  /** 4 桁年 (MiniLineChart の ChartPoint が number を要求するため) */
+  /** 4 桁年 (TrendChart の ChartPoint が number を要求するため) */
   year: number;
   yearCode: string;
   yearName: string;

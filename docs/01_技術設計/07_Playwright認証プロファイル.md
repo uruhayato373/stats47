@@ -2,7 +2,7 @@
 title: Playwright認証プロファイル
 type: technical-design
 status: adopted
-updated: 2026-11-30
+updated: 2026-12-18
 ---
 
 # Playwright認証プロファイル
@@ -19,8 +19,8 @@ Playwright を使う運用スクリプトのログイン状態、アカウント
   - **資格情報の読み口 (2026-09-28)**: `packages/ops/src/measurement/credential-store.mjs` が唯一の入口。Mac はキーチェーン、Windows は資格情報マネージャー (`cmdkey /generic:stats47-measurement-<source> /user:<ID> /pass` で登録。Win32 `CredRead` を PowerShell 5.1 から読むので追加モジュール不要)、それ以外 (CI) は読まない。サービス名は両 OS で同じ。直接読む書き方は `credential-store-contract.test.mjs` が止める。Bitwarden 等の外部サービスは使わない (オーナー判断)。
   - **資格情報の正本 (2026-10-01 オーナー決定)**: ログインが必要な全サービスの一覧と自動ログインの可否は `.claude/config/auth-credentials.json` が正本 (ID/PW は書かない)。この PC の登録状況は管理画面 `/ops/auth`「ログインと資格情報」で見る (登録の有無と ID だけを読み、パスワードは読まない)。ログインは Mac だけが持ち、CI と GitHub Secrets には ID・パスワード・セッションを置かない (2026-10-20 オーナー判断。下の「Macでの認証付き計測」)。**楽天アフィリエイト (2026-10-01)**: 成果 API が無いので、`rakuten-report.mjs` がログイン済みセッションで管理画面と同じ JSON (`/api/report/monthly?overview=1`・`/api/report/reward`) を読み `rakuten-results.json` に当月・前月を書く。照合テストは `__tests__/auth-credential-ssot.test.mjs`。
   - **2FA は認証アプリ方式 (TOTP) だけ自動化する**: `stats47-measurement-<source>-totp` に秘密鍵 (base32) を登録した口座だけ、`/ap/mfa` の画面でコードを計算して 1 回入力する (RFC 6238 の試験値でテスト済み)。SMS / メールのコード、追加確認 (`/ap/cvf`)、CAPTCHA は従来どおり停止する。Amazon の MFA 画面のセレクタは実機未確認で、外れた場合も停止する。
-  - **朝の入り直し (2026-11-30 オーナー承認)**: 日次タスク (Claude のスケジュール済みタスク `stats47-daily` が毎朝起こす `daily-task.sh` の朝の枠。`docs/01_技術設計/06_自動化インベントリ.md`「launchd」) が、保存済みセッションの事前確認で「切れている」と出た a8・kdp・note だけを `refresh-session.mjs <取得元>` で 1 回ずつ入り直す (`packages/ops/src/measurement/relogin-expired.mjs`)。上の例外と同じ約束で動く: キーチェーンの ID/PW で 1 回だけ、失敗・2FA・CAPTCHA は突破せず失敗印を残して停止する。失敗印 `.autologin-failed` がある取得元は起動せず、人が確認して印を消すまで再試行しない。有効・期限が近い・確認できない (A8 の認証 cookie は期限を持たず、cookie が残る間は常に「確認できない」) 取得元も起動しない。X・楽天・もしもは朝の対象に含めない。この段は公開・投稿・外部への書き込みをしない。
-  - **同時に 2 台でログインしない**: 下の state 共用の理由と同じく、自動ログインは 1 台 (現状は Mac で、週次レビューの最初にオーナーが手で回す `npm run weekly:collect` の `refresh-session.mjs` と、上の朝の入り直し。週次の取得の launchd の自動起動は 2026-11-08 にやめた) だけにする。Windows で `refresh-session.mjs` を使うのは、Mac で回せない週に手動で 1 回だけ回すときに限る。
+  - **朝の入り直し (2026-11-30 オーナー承認)**: 日次タスク (Claude のスケジュール済みタスク `stats47-daily` が毎朝起こす `daily-task.sh` の朝の枠。`docs/01_技術設計/06_自動化インベントリ.md`「定期実行の方針」) が、保存済みセッションの事前確認で「切れている」と出た a8・kdp・note だけを `refresh-session.mjs <取得元>` で 1 回ずつ入り直す (`packages/ops/src/measurement/relogin-expired.mjs`)。上の例外と同じ約束で動く: キーチェーンの ID/PW で 1 回だけ、失敗・2FA・CAPTCHA は突破せず失敗印を残して停止する。失敗印 `.autologin-failed` がある取得元は起動せず、人が確認して印を消すまで再試行しない。有効・期限が近い・確認できない (A8 の認証 cookie は期限を持たず、cookie が残る間は常に「確認できない」) 取得元も起動しない。X・楽天・もしもは朝の対象に含めない。この段は公開・投稿・外部への書き込みをしない。
+  - **同時に 2 台でログインしない**: 下の state 共用の理由と同じく、自動ログインは 1 台 (現状は Mac で、土曜 07:30 に週次レビューのタスクが最初に回す `npm run weekly:collect` の `refresh-session.mjs` と、上の朝の入り直し。週次の取得の launchd の自動起動は 2026-11-08 にやめた) だけにする。Windows で `refresh-session.mjs` を使うのは、Mac で回せない週に手動で 1 回だけ回すときに限る。
 - A8 / もしもの state (`playwright-{a8,moshimo}-state.json`) は stats47 と doboku-note で共用する (2026-09-26)。実体は `~/.local/share/asp-sessions/{a8,moshimo}-state.json` (mode 600) で、両リポジトリの `.local/` にはそこへの symlink を置く。ログインするのは stats47 の Mac の `refresh-session.mjs` (`npm run weekly:collect` の 1 段目) だけで、doboku-note は読むだけにする (同じ口座へ別々にログインすると互いのセッションを切る恐れがある)。新しいマシンでは symlink を張り直す。state を rename で置き換える書き方は symlink を壊すので使わない。
 - 2FA、CAPTCHA、税務・銀行情報、規約同意は人の操作として残す。
 - 実行後は `.claude/rules/local-environment.md`「browser-use の後片付け」 に従い browser / daemon / tab を閉じる。
@@ -47,6 +47,10 @@ product code、対応format、scope、必要roleまで確認する。
 | A8 の提携申請・広告コード取得 | メディア側の該当 API は見当たらない（A8 の公開 API は広告主・ASP 事業者向けの成果確定／成果連携） | Playwright |
 | afb 成果データ取得 | [公式の成果情報API](https://www.afi-b.com/guide/api-linkage/)と[仕様書](https://drive.google.com/file/d/1-k9l9QA16sNhSzxtX7LK1A2szQx25OY7/view)（2023-12-25版、2026-09-21確認） | 2026-10-19 に A8・楽天へ集約し、stats47 では成果を取得していない。再開するなら Cookie ではなく公式 API を使う。提携操作は別のローカル経路 |
 | もしも | **未確認**（推測で「無い」と書かない） | 現状 Playwright |
+| GSC の除外理由別の件数と URL | [公式の一覧](https://developers.google.com/webmaster-tools/v1/api_reference_index)に無い。URL Inspection は 1 URL ずつで [1 日 2,000 件まで](https://developers.google.com/webmaster-tools/limits) (2026-12-17 確認) | 通常 Chrome の専用 profile |
+| 楽天・KDP・A8 の成果のレポート | 公式の記述を見つけられなかった (2026-12-17 確認) | Playwright |
+
+サービスごとの用途・影響する業務・API の採否の一覧は `data/ops/auth-services.json` が正本で、管理画面 `/ops/auth` に出る。
 
 ### CI 実行について
 
@@ -59,7 +63,7 @@ product code、対応format、scope、必要roleまで確認する。
 
 ログインが要る取得元 (A8・楽天・note・GSC の画面・KDP) は、毎週土曜の週次レビューの最初に Mac が取得する。`npm run weekly:collect` の 1 段目 `scripts/scheduled/measurement-session-refresh.sh` がログインを保ち直し、続けて `measurement-collect-local.sh` が定期実行専用の clone で取得して develop へ記録する。周期と、セッション中のエージェントが記録から読む決まりは `.claude/rules/recorded-measurement-first.md` が正典。
 
-- ログインとセッションは Mac の専用 profile だけが持つ。`bootstrap-session.mjs` が profile から取り出した state を取得元の domain allowlist で絞って `.local/authenticated-measurement/<source>.bootstrap` (mode 600) に置き、`collect.mjs` がそれを一時 Playwright context へ読み込む。state を git・ログ・GitHub Secrets・保管庫へ出さない。
+- ログインとセッションは Mac の専用 profile だけが持つ。`bootstrap-session.mjs` が profile から取り出した state を取得元の domain allowlist で絞って `.local/authenticated-measurement/<source>.bootstrap` (mode 600) に置き、`collect.mjs` がそれを一時 Playwright context へ読み込む。GSC だけは state を書き出さず、専用 profile の一時コピーを通常の Chrome で開く (`native-copy.mjs`。確認と取得で経路が違うと、確認だけ通って取得が拒否されたため)。state を git・ログ・GitHub Secrets・保管庫へ出さない。
 - Cookie は read-only 権限ではなくアカウント操作権限を持ちうるため、実行対象を固定済みの読み取り collector に限定する。投稿・申請・出版・振込・設定変更は対象外。
 - 提供元が本人認証を要求した取得元は、その週は判定不能にする。土曜のレビューの場でオーナーが入り直して取り直すか、次の週を待つ。2FA/CAPTCHA の自動突破や、拒否された認証での再接続の反復は行わない。他の取得元は独立して継続する。
 - 欠測を 0 に置換せず、初回成功だけで継続運用完了にしない。
@@ -101,22 +105,19 @@ noteだけは`node .claude/scripts/measurement/restore.mjs note --inventory-only
 ```bash
 # 週次の取得 (ログインの保ち直し → 取得 → develop への記録)。土曜の週次レビューの最初に回す。
 npm run weekly:collect
-# 切れた取得元に本人が入り直す (2FA を含め、開いたブラウザで最大 10 分待つ。KDP は Reports の認証まで待つ)
-node packages/ops/src/measurement/refresh-session.mjs kdp --wait-human
-# Googleは通常Chromeの専用profileで本人ログイン後、その専用Chromeを Cmd+Q で終了する (--wait は終了まで待つ)。取得時に profile から取り出す。
-node .claude/scripts/google-admin/cli.mjs login --wait
-# Google に実際に入れるかを、取得と同じ経路 (専用 profile の一時コピー) で確かめる。cookie の期限では分からない失敗を見る。
-# 終了した Chrome が残したロックは自動で片付ける。日次タスクが金曜の朝に回し、だめなら通知する。
-node packages/ops/src/measurement/gsc-login-probe.mjs
-# 入り直したあと、ログインの保ち直しと取得だけをやり直す
-bash scripts/scheduled/measurement-session-refresh.sh
+# 切れた取得元に本人が入り直し、失敗した計測だけを取り直す (2FA を含め、開いたブラウザで最大 10 分待つ。KDP は Reports の認証まで待つ)
+npm run auth:recover -- kdp
+# Google は通常 Chrome の専用 profile が開く。本人がログインしたら、その Chrome を Cmd+Q で終了する。
+npm run auth:recover -- gsc
+# 入れるかだけを、取得と同じ経路で確かめる (cookie の期限では分からない失敗を見る)。金曜の朝は日次タスクが 5 つとも回す
+npm run auth:verify -- gsc
 npm run measurement:status -- --check
 npm run measurement:test
 ```
 
 worktreeから既存profileを使う場合だけ、`bootstrap-session.mjs`に`--root /path/to/main-checkout`を指定する (`collect-local.mjs`は`--main-root`で渡す)。同じprofileの別processは閉じる。
 profile からの取り出しはセッションの受け渡しであり、取得成功の証明ではない。取得でaccount assertと実レポートを確認する。
-Googleの通常Chrome profileは一時コピーからexportし、Playwrightの`--password-store=basic` / `--use-mock-keychain`を除外してOSの暗号化方式を維持する。元profileをテスト用既定値で直接開かない。これは保存方式の互換性対策であり、認証拒否・CAPTCHAを回避するものではない。
+Googleの通常Chrome profileは一時コピーを通常のChromeで開き (閉じるときに消す)、Playwrightの`--password-store=basic` / `--use-mock-keychain`を除外してOSの暗号化方式を維持する。元profileをテスト用既定値で直接開かない。これは保存方式の互換性対策であり、認証拒否・CAPTCHAを回避するものではない。
 
 ### Playwright でも取得できないもの（提供側が封じた機能）
 
@@ -141,7 +142,6 @@ MCP が有用なのは**セレクタ確定の探索工程**である。実機を
 | `.local/` 配下                                        | サービス             | 主な利用箇所                                                            | 固定契約                                                |
 | ----------------------------------------------------- | -------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------- |
 | `playwright-x-profile/`                               | X                    | `.claude/skills/sns/publish-x/`、`.claude/skills/sns/update-x-profile/` | `--expect-account` で handle を照合。切れたら `refresh-session.mjs x` (キーチェーン `stats47-measurement-x`。土曜の週次の取得 `weekly:collect` の最初と、必要なときに) が Playwright 同梱 Chromium で 1 回だけ再ログインする。Chrome 本体で開かない (Cookie の暗号化方式が変わる)。state は CI へ渡さない |
-| `playwright-ig-profile/`                              | Instagram            | `.claude/scripts/sns/delete-instagram-posts.ts`                         | headed login を保持                                     |
 | `playwright-threads-profile/` | Threads | `.claude/skills/sns/publish-threads/` | ログインはオーナーが行う (自動ログインの経路は無い)。期限は日次の事前確認が `sessionid` で見る |
 | `playwright-a8-profile/` + `playwright-a8-state.json` | A8.net               | `.claude/skills/ads/scout-asp/scripts/`、`.claude/scripts/ads/`         | storage state の再注入を併用                            |
 | `playwright-moshimo-profile/`                         | もしもアフィリエイト | `.claude/scripts/ads/`                                                  | `config/affiliate-asp.json` の site ID を照合   |
@@ -156,7 +156,11 @@ archive skill だけが参照する profile は Active 一覧へ含めない。�
 
 ### A8.net
 
-永続 context だけでは session が復元できない場合があるため、`.local/playwright-a8-state.json` を併用する。初回または期限切れ時は `.claude/skills/ads/scout-asp/scripts/login.mjs` を headed で実行する。
+2026-12-08 にログイン方法が変わった。`auth.a8.net` の画面でメールアドレスとパスワードを入れ、信頼した端末なら二段階認証を 30 日省略できる (2026-12-17 に公開のログイン画面で確認)。
+以前の ID を使っていた口座は、本人が `https://media-console.a8.net/sso-migration` で 1 回切り替える。資格情報ストアの ID もメールアドレスにし、古い項目は消す (同じ名前の項目が 2 つあると、どちらが読まれるか決まらない)。
+ID がメールアドレスでなければ、自動ログインは送らずに止まる。
+
+永続 context だけでは session が復元できない場合があるため、`.local/playwright-a8-state.json` を併用する。切れたときは下の「復旧の入口」を使う。
 
 ### もしも / afb
 
@@ -175,7 +179,7 @@ note のログインは 1 つだけで、専用プロファイル `.local/playwr
 
 | 役割 | 入口 | 決まり |
 |---|---|---|
-| ログインを保つ | `node packages/ops/src/measurement/refresh-session.mjs note` | 専用プロファイルを開き、売上ページのパスワードの再確認だけをキーチェーンで通して、state を書き出す。ログイン自体が切れていたら `human_required` で止まるので、`--wait-human` を付けて開いたブラウザでオーナーがログインする |
+| ログインを保つ | `node packages/ops/src/measurement/refresh-session.mjs note` | 専用プロファイルを開き、売上ページのパスワードの再確認だけをキーチェーンで通して、state を書き出す。ログイン自体が切れていたら `human_required` で止まるので、オーナーが `npm run auth:recover -- note` を実行し、開いたブラウザでログインする |
 | Playwright で開く | `packages/ops/src/note/lib/note-session.mjs` の `launchContext` | 起動時に保存済みセッションから note.com の Cookie だけを読み、プロファイルに無い・期限切れ・保存済みのほうが期限が遅いものだけを足す (プロファイルの新しいログインを古い保存で上書きしない)。操作の前に `assertAccount` で `stats47` を照合する |
 | browser-use で操作する | `node .claude/scripts/note/launch-note-cdp.mjs` と `.claude/scripts/note/note-browser.sh` | 起動スクリプトが `launchContext` で専用プロファイルを開き、`NOTE_BU_CDP=http://127.0.0.1:<port>` を出す。公開・更新のシェルと `update-published-hashtags.mjs` はこの口にだけつなぎ、`NOTE_BU_CDP` が無い・つながらないときは起動のコマンドを出して止まる |
 | 無人の計測 | `packages/ops/src/measurement/browser-session.mjs` の `measurementContext('note')` | 週次の取得 (`collect.mjs`) が、state の写しで使い捨てのブラウザを開く |
@@ -212,8 +216,8 @@ profile path の実装を統一する変更は、全サービスを一括置換�
 | 操作 | agent | 根拠 |
 |---|---|---|
 | 保存済みセッション (profile / storage state) での画面操作 | 実行してよい。先に `npm run measurement:status -- --preflight --json` で、そのサービスが `usable` かを確かめる | 値を読まずに済む |
-| セッションが切れたときの再ログイン 1 回 | `refresh-session.mjs <src>` を実行してよい。キーチェーンを読むのはこのスクリプトで、agent は ID・パスワードの値を読まない・出力しない・入力しない | 自動ログインの承認範囲 (本文書「原則」) |
-| 2 段階認証・CAPTCHA・追加確認・失敗印 `.autologin-failed` | 止めて、`refresh-session.mjs <src> --wait-human` をオーナーへ渡す。迂回しない | 人の確認が要る |
+| セッションが切れたときの再ログイン 1 回 | `refresh-session.mjs <src>` を実行してよい (GSC は自動で入り直せないので、オーナーへ渡す)。キーチェーンを読むのはこのスクリプトで、agent は ID・パスワードの値を読まない・出力しない・入力しない | 自動ログインの承認範囲 (本文書「原則」) |
+| 2 段階認証・CAPTCHA・追加確認・失敗印 `.autologin-failed` | 止めて、`npm run auth:recover -- <src>` をオーナーへ渡す。迂回しない | 人の確認が要る |
 | 税務・銀行・規約同意・資格情報の登録 | 行わない (オーナーの作業) | 本文書「禁止事項」 |
 
 - セッションが使えても、公開・送信・申請・出品などの外へ出る操作は、従来どおりオーナーの承認が要る (`todo-standards.md` §7)。
@@ -221,17 +225,39 @@ profile path の実装を統一する変更は、全サービスを一括置換�
 - 計測値を読むための管理画面は、従来どおり土曜の記録から読む (`recorded-measurement-first.md`。hook が止める)。
 - 期限の事前確認は日次タスク (Claude のタスク `stats47-daily` が起こす `daily-task.sh` の朝の枠が `session-preflight.sh` を呼ぶ) が行い、
   期限が近い・切れている・失敗印ありを、その回の 1 通の通知に入れる。同じ枠の前の段が、切れている a8・kdp・note を 1 回だけ入り直す (本文書「原則」)。
-  状態は管理画面 `/ops/auth` の「保存済みセッション」に出る。cookie の期限は上限で、提供元が先に切ることはある。
+  状態は管理画面 `/ops/auth` に出る。cookie の期限は上限で、提供元が先に切ることはあるので、実際の取得の結果が新しければそちらを優先する (`auth-status.mjs`)。
+- **画面の通りと権限を分ける**: note は閲覧数と売上を別に数える。売上はパスワードの再確認 (約 30 分で切れる) が要るので、画面に入れただけでは「取れる」とせず、実際に売上を取得できたときだけ直ったとみなす
+  (`session-states.mjs` の `MEASUREMENT_SCOPES`)。通信の失敗・障害・形の違う応答は、成功にも失敗の印にもしない。
+- **金曜の事前確認**: 金曜の朝だけ、土曜の取得に要る 5 つを取得と同じ経路で実際に開く (`auth-cli.mjs check`)。切れていれば上の表のとおり 1 回だけ入り直す。
+- **失敗印の解除**: 本人が入り直して入れたと確かめたときか、印より後の実際の取得が同じ範囲まで成功したときだけ消える (`fail-mark.mjs`)。note の印は売上の再確認だけを止めるので、
+  閲覧数が取れても消えない。時間の経過・手での一括削除では消さない。
+- **通知の役割**: 同じことを複数の場所へ出さないよう、次のとおり分ける。
+
+| 出す先 | 何を知らせるか | 出し直し |
+|---|---|---|
+| Mac の通知 (毎朝の定例の 1 通) | 本人のログイン・権限の対応、土曜の取得が動いていない、記録の反映が止まった、直った | 土曜に要るものは 3 日ごとと金曜、ほかは 7 日ごと。出せなかった回は翌朝出し直す (`auth-notify.mjs`) |
+| GitHub の Issue (`review-cadence-guard.yml`) | 計測の記録が 8 日届いていない取得元。Mac が落ちていても気づくための最後の見張り | 1 件を更新し、届いたら自動で閉じる |
+| 管理画面 `/ops/auth` | いまの状態・手順・成績の全部。毎朝の確認そのものが止まっていることも出す | 開くたび |
+| Slack | 未接続。webhook の登録と、定期処理からの送信の承認が済めば Mac の通知と同じ内容を送る (`.claude/rules/backlog-loop.md`「Slack 通知」) | 同じ週に 1 回 |
+| バックログ | 続けて調べる・直すもの。ログイン切れ 1 回ごとには起票しない | — |
+
+### 復旧の入口 (2026-12-17)
+
+| コマンド | 何をするか |
+|---|---|
+| `npm run auth:status` | 状態の一覧。ブラウザを開かない。`-- --metrics` で成績の表、`-- --compare YYYY-MM-DD` でその日の前後の比較 |
+| `npm run auth:recover -- <取得元>` | 本人が入り直す。入れたと確かめたら、前回失敗した計測だけを取り直す。記録の反映だけが残っていれば、ログインも取得もせずに続きから進める。`--required` で土曜に要るものを全部。`--dry-run` で対象だけ見る |
+| `npm run auth:verify -- <取得元>` | 実際に入れるかだけを見る。ID/PW を読まず、失敗印も変えない |
+
+取得元は `gsc`・`a8`・`kdp`・`rakuten`・`note`・`x`。何度実行しても、入れているものは開かず、成功した計測は取り直さない。
+取り直しの成否は、その回に付けた番号の結果だけで決める (`collect-run.mjs`)。取得・証跡の保管・記録・commit・push を別の段として残し、対象の取得が通っても、どれかが落ちていれば完了にしない。
+対象外の取得元だけの失敗は、この復旧の失敗にしない。確認・復旧・毎朝の入り直しは同時に 1 つだけ動く (`auth-lock.mjs`)。
+投稿・広告の申請・出品は、認証が直っても自動で再実行しない (別の承認が要る)。ほかの文書は復旧の手順を写さず、この節を指す。
 
 ## ログイン復旧
 
-1. 対象 script と profile path を確認する。
-2. 同じ profile を使う別 process と browser を閉じる。
-3. サービス固有の login command または対象 script の headed mode で開く。
-4. 人が login、2FA、CAPTCHA を完了する。
-5. account / site assertion を実行する。
-6. dry-run または read-only mode で session を確認する。
-7. context を正常終了し、profile lock を残さない。
+上の「復旧の入口」を使う。入口に無いサービス (投稿・出品・広告の台本が持つ profile) は、対象の台本の headed mode で開き、本人がログインしてから
+口座の照合と dry-run を通す。同じ profile を使う別の process と browser は先に閉じ、終わったら context を正常に閉じて lock を残さない。
 
 profile が壊れたと判断しても、既存 directory を即時削除しない。path の取り違え、別 process の lock、Cookie 期限切れを先に確認し、必要なら退避してから再作成する。
 

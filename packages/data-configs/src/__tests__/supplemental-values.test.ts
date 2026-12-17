@@ -1,6 +1,9 @@
+import { NATIONAL_AREA_CODE } from '@stats47/area';
 import { describe, expect, it } from 'vitest';
 
 import { buildRecipe, parseRecipe } from '../recipe';
+import { remapCapitalCityCodes } from '../ingest/city-source';
+import { remapSupplementAreas, rescaleSupplementValues } from '../ingest/shape';
 import { mergeSupplementalValues } from '../supplemental-values';
 import type { MetricConfig } from '../types';
 
@@ -116,5 +119,122 @@ describe('buildRecipe — supplementalSources', () => {
         },
       },
     ]);
+  });
+});
+
+describe('rescaleSupplementValues — 補完の表だけ原単位が違うとき', () => {
+  const vals = [v('13000', '2025', '1234.5'), v('14000', '2025', '***')];
+
+  it('補完の倍率を主出典の倍率の下で効く相対倍率に直す (主 千円→万円 0.1、補完 円→万円 0.0001 なら ×0.001)', () => {
+    const out = rescaleSupplementValues(vals, 0.0001, 0.1);
+    expect(out.map((x) => x.$)).toEqual(['1.2345', '***']);
+    // 元の値 (取得キャッシュ) は書き換えない
+    expect(vals[0].$).toBe('1234.5');
+  });
+
+  it('主出典に倍率が無ければ補完の倍率をそのまま掛ける', () => {
+    expect(rescaleSupplementValues(vals, 0.1, undefined)[0].$).toBe('123.45');
+  });
+
+  it('補完が倍率を宣言しなければ主出典と同じ原単位として何もしない', () => {
+    expect(rescaleSupplementValues(vals, undefined, 0.1)).toEqual(vals);
+  });
+});
+
+describe('buildRecipe — supplementalSources の valueScale と entities', () => {
+  const cfg = (sup: Record<string, unknown>): MetricConfig =>
+    ({
+      key: 'm', title: 't', unit: '万円', category: 'population',
+      source: { kind: 'estat', statsDataId: '0000010201', cdCat01: '#A', valueScale: 0.1 },
+      entities: ['prefecture', 'city'], years: 'all',
+      supplementalSources: [{ years: [2025], source: { kind: 'estat', statsDataId: '0004065933', cdTab: '1' }, reason: 'r', ...sup }],
+    }) as unknown as MetricConfig;
+
+  it('宣言すると configHash が動き、読み戻しても残る', () => {
+    const plain = buildRecipe(cfg({}));
+    const scaled = buildRecipe(cfg({ valueScale: 0.0001, entities: ['prefecture'] }));
+    expect(scaled.configHash).not.toBe(plain.configHash);
+    const parsed = parseRecipe(JSON.parse(JSON.stringify(scaled)));
+    expect(parsed?.ops?.supplements?.[0]).toMatchObject({ valueScale: 0.0001, entities: ['prefecture'] });
+    // 未宣言の補完には余計なキーを足さない
+    expect(plain.ops?.supplements?.[0]).not.toHaveProperty('valueScale');
+    expect(plain.ops?.supplements?.[0]).not.toHaveProperty('entities');
+  });
+});
+
+describe('補完の地域写像と率の作り方', () => {
+  const cfg = (sup: Record<string, unknown>): MetricConfig =>
+    ({
+      key: 'm', title: 't', unit: '％', category: 'economy',
+      source: { kind: 'estat', statsDataId: '0000010212', cdCat01: '#L04101' },
+      entities: ['prefecture'], years: 'all',
+      supplementalSources: [{ years: [2025], reason: 'r', ...sup }],
+    }) as unknown as MetricConfig;
+
+  it('県庁所在市コードを県コードへ写し、県庁所在市ではない政令市と全国・地方は捨てる', () => {
+    const rows = ['13100', '01100', '14100', '14130', '27140', NATIONAL_AREA_CODE, '00042', '47201'].map((a) => v(a, '2025', '1'));
+    expect(remapCapitalCityCodes(rows).map((x) => x['@area'])).toEqual(['13000', '01000', '14000', '47000']);
+  });
+
+  it('家計調査の地域コード (NN003) も県コードへ写し、方式を指定しなければそのまま', () => {
+    const rows = [v('01003', '2025', '1'), v('40004', '2025', '2'), v('40003', '2025', '3')];
+    expect(remapSupplementAreas(rows, 'kakei-capital-city').map((x) => x['@area'])).toEqual(['01000', '40000']);
+    expect(remapSupplementAreas(rows, undefined)).toBe(rows);
+  });
+
+  it('axisSum は configHash を動かし、読み戻しても残る (年齢階級の合計。コードは整列した正準形)', () => {
+    const plain = buildRecipe(cfg({ source: { kind: 'estat', statsDataId: '0004065920', cdTab: '2025_01', cdCat01: '0', cdCat02: '0' } }));
+    const summed = buildRecipe(
+      cfg({
+        source: {
+          kind: 'estat', statsDataId: '0004065920', cdTab: '2025_01', cdCat01: '0', cdCat02: '0',
+          axisSum: { axis: 'cat03', codes: ['14', '13', '15'] },
+        },
+      }),
+    );
+    expect(summed.configHash).not.toBe(plain.configHash);
+    const parsed = parseRecipe(JSON.parse(JSON.stringify(summed)));
+    expect(parsed?.ops?.supplements?.[0]).toMatchObject({ axisSum: { axis: 'cat03', codes: ['13', '14', '15'] } });
+    // 順序違いの宣言は同じレシピ (hash が揺れない)
+    const reordered = buildRecipe(
+      cfg({
+        source: {
+          kind: 'estat', statsDataId: '0004065920', cdTab: '2025_01', cdCat01: '0', cdCat02: '0',
+          axisSum: { axis: 'cat03', codes: ['13', '15', '14'] },
+        },
+      }),
+    );
+    expect(reordered.configHash).toBe(summed.configHash);
+  });
+
+  it('axisRatio・timeScope・areaRemap は configHash を動かし、読み戻しても残る (コードは整列した正準形)', () => {
+    const plain = buildRecipe(cfg({ source: { kind: 'estat', statsDataId: '0004052037', cdTab: '2', cdCat01: '0001' } }));
+    const rich = buildRecipe(
+      cfg({
+        source: {
+          kind: 'estat', statsDataId: '0004065865', cdTab: '2025_16', cdTime: undefined, timeScope: 'annual',
+          axisRatio: { axis: 'cat03', numeratorCodes: ['11', '3'], denominatorCodes: ['0'] },
+        },
+        areaRemap: 'capital-city-code',
+      }),
+    );
+    expect(rich.configHash).not.toBe(plain.configHash);
+    const parsed = parseRecipe(JSON.parse(JSON.stringify(rich)));
+    expect(parsed?.ops?.supplements?.[0]).toMatchObject({
+      timeScope: 'annual',
+      areaRemap: 'capital-city-code',
+      axisRatio: { axis: 'cat03', numeratorCodes: ['11', '3'], denominatorCodes: ['0'] },
+    });
+    // 順序違いの宣言は同じレシピ (hash が揺れない)
+    const reordered = buildRecipe(
+      cfg({
+        source: {
+          kind: 'estat', statsDataId: '0004065865', cdTab: '2025_16', timeScope: 'annual',
+          axisRatio: { axis: 'cat03', numeratorCodes: ['3', '11'], denominatorCodes: ['0'] },
+        },
+        areaRemap: 'capital-city-code',
+      }),
+    );
+    expect(reordered.configHash).toBe(rich.configHash);
   });
 });

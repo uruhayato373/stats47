@@ -4,7 +4,6 @@ paths:
   - "apps/web/src/{features/ads,lib/a8net,lib/google-adsense}/**"
   - ".claude/{scripts/ads,skills/ads,skills/analytics/affiliate-improvement}/**"
   - "data/affiliate/**"
-  - "data/ads/**"
   - ".claude/agents/{affiliate-*,a8-*}.md"
 ---
 # アフィリエイト広告 標準 (SSOT + 意図ハブ + 共通ルール)
@@ -62,7 +61,7 @@ Multiplex がオフ。広告インテントは管理画面でオンでも body �
 - ユニットを替えずに配置を変えたときは、ユニット別に前後を比べる。
 - 幅の上限と予約の高さ 280px は仮の値で、本番で大きさを測って直す。
 
-置き場所と段の中身の正本は `data/ads/placements.json`、全ページ × 3 幅の撮影は管理画面 `/ads/layout`、どの画面幅で出すかは
+置き場所と段の中身の正本は `data/affiliate/ledger/placements.json`、全ページ × 3 幅の撮影は管理画面 `/ads/layout`、どの画面幅で出すかは
 `apps/web/src/features/ads/constants/manual-ad-policy.ts`。
 
 ## アフィリエイトを再開するときの選び方と守ること
@@ -218,7 +217,7 @@ state と二重 SSOT になり、**表側が実態から乖離した** (2026-08-
 |---|---|---|---|
 | レクタングル (主) | **300×250** | 既定。blog 本文下 / ranking / sidebar | `blog-bottom` / `sidebar-sticky` |
 | スクエア | **250×250** | 正方形クリエイティブ (じゃらん等) | `blog-bottom` |
-| モバイル横長 | **320×100** | モバイル枠 | `blog-bottom` |
+| モバイル横長 | **320×100** | モバイル枠 (今は受け入れる枠が無い。PR を止めているため。台帳 `placements.json` の sizes は `undecided`) | `blog-bottom` |
 | テキスト | (サイズなし) | sidebar テキストリンク + **ブログ本文インライン** | `sidebar-bottom` |
 
 > **★banner と text の解決は非対称** (再発防止のため明記): banner 解決 (`readActiveBannersByVerticalsFromR2`) は
@@ -280,7 +279,8 @@ state と二重 SSOT になり、**表側が実態から乖離した** (2026-08-
 
 - **desktop の右レールに置く PR は画像バナー (`BannerAd`) のみ**。独自テキスト promo card、`FurusatoNozeiCard`、
   `AffiliateTextAdList` は右レールへ置かない。banner 在庫が無い場合は AdSense へフォールバックし、テキスト広告は
-  本文 inline / footer に限定する。
+  本文 inline / footer に限定する。**これは PR を止める前の向き** (2026-11-12 に右レールの PR の枠を AdSense の専用ユニットへ替えた。
+  今の右レールは AdSense だけで、PR は出ない。台帳 `data/affiliate/ledger/placements.json` の `adsense-rail-rect`・`adsense-rail-sticky` が正本)。
 
 ### 意図が決まらないページの受け皿 (汎用で高単価の案件・2026-10-31 オーナー決定)
 
@@ -488,8 +488,8 @@ vertical 写像・`weeklyApplyMax`・`minScore` の SSOT は `config/a8-curated.
 ### 実行形態 (ローカル限定・Mac / Windows 両対応)
 
 - Playwright プロファイル (`.local/playwright-a8-profile`) がローカルにあるため **GitHub Actions では動かない**。
-  週次の巡回は、土曜の週次レビューの最初に手で回す週次の取得 (`npm run weekly:collect` = `scripts/scheduled/weekly-saturday.sh`) の 3 段目が `scout-asp-weekly.sh` を呼ぶ
-  (2026-11-08 に launchd の土曜 07:00 の自動起動をやめた。Windows では手動または skill 経由で実行する)。
+  週次の巡回は、土曜の週次レビューの最初に手で回す週次の取得 (`npm run weekly:collect` = `scripts/scheduled/weekly-saturday.sh`) から 2026-12-13 に外した。広告を再開するときに `scout-asp-weekly.sh` を段へ戻す
+  (それまでは手動または skill 経由で実行する)。
 - **プロファイルのパス解決は Mac / Windows 両対応** (2026-07-28)。`process.platform` で分岐せず
   「Mac 本体チェックアウトが実在すればそこ、無ければ**このファイルから解決したリポジトリ root**」の
   フォールバック 1 本で決める (`a8-browser.ts` / `login.mjs` / `asp-browser-base.mjs` で同一規約)。
@@ -500,7 +500,7 @@ vertical 写像・`weeklyApplyMax`・`minScore` の SSOT は `config/a8-curated.
   apply は detail の `<select name="webSiteId">`、harvest は `<select name="websiteId">` (小文字 w・別名) を
   stats47 側に選んでから進み、**選べなければ中止する** (`pickTargetSiteOption`)。ラベル表記ゆれは
   候補配列 + 部分一致で吸収する。
-- **初回のみ人間**: `login.mjs` で A8 手動ログイン (credential は env に置かない) → `scout --dry-run` で A8 の
+- **初回と切れたときは人間**: `npm run auth:recover -- a8` で A8 にログイン (credential は env に置かない) → `scout --dry-run` で A8 の
   DOM をダンプしてセレクタ実機調整。これが済むまで cron を load しない。
 - A8 の自動操作は会員規約上のリスクがあるため件数を保守的に開始する (`weeklyApplyMax` 初期 10)。
 
@@ -681,7 +681,7 @@ text 2 しか出ないため**全登録は無意味** (`select-for-register.mjs`
 
 **広告の枠の台帳 (2026-10-29)**: 大きさの語彙・枠の種類 (確保する箱の寸法・受け入れる大きさ・表示する画面幅)・
 ページごとの置き方・共通のルール (枠同士を隣り合わせにしない・最初の画面に置かない。本文の AdSense の数の上限は 2026-11-12 に撤廃) の正本は
-`data/ads/placements.json` (schema `config/schema/ads.placements.schema.json`)。台帳に載せたページの種類 (2026-10-30 から全ページ) は、
+`data/affiliate/ledger/placements.json` (schema `config/schema/ads.placements.schema.json`)。台帳に載せたページの種類 (2026-10-30 から全ページ) は、
 下の表よりも台帳が正で、`apps/web/src/lib/__tests__/ad-placements.test.ts` がコードの枠の並び・隣接・登録の大きさを照合する。
 新しい大きさを登録する前に台帳の `sizes` に載せて判断する (一点物 7 件は `undecided` としてオーナー判断待ち)。
 開発中の広告の代わりの表示と本番の予約の高さは、台帳の箱 (本番の実測。モバイルで違う枠は `mobileHeight`) で描く。AdSense の枠 (`AdSenseAd`) は台帳の箱 `slotBox` が必須で、渡し忘れは型検査で止まる (2026-10-30。それまではブログ本文・ページ末の関連コンテンツ型・市区町村のページ末が台帳を通らず、形式ごとの既定値 120px・300px で本番の実測 280px・466px より小さく確保していた)。台帳のページの一覧 (`pages`) は 2026-10-30 に全ページへ広げ、台帳の枠の部品を置いたファイルが台帳に無いとテストが止める (枠の部品そのものと、ランキングの節を組み立てるファイルは除く)。広げたときに見つかった実際の隣り合わせ 9 か所 (右レールの広告の連続・ページ末の PR の列と関連コンテンツ型) は同日に直した: 並べ替え (カテゴリの本文と右レール・調査)、関連コンテンツ型を外す (比較・タグ・注意の無い調査)、縦長の枠を外す (ホームの縦長バナー・一覧の右レールの縦長の AdSense)。ホームの右レールは AdSense と PR の間に運営者のプロフィールを挟む。残る `knownAdjacentReason` は同時には出ない枠 (AdSense の停止/再開・ブログの A/B・描き分けの分岐) だけ。置き方は枠を置くファイル (`source`) と目印 (`marker`) で照合し、枠同士の隣り合わせは理由付きの例外 (`knownAdjacentReason`) だけを許す (2026-10-29 にランキングの 3 件を並べ替えで解消し、例外は 0 件。本文末は関連ランキングを挟み、右レールは PR を 1 つの枠 (固定と文脈のバナーで最大 2 枚・楽天の商品カードも同じ枠) にまとめて調査のカードと分野のランキング一覧の間に置いた。AdSense 上段はデスクトップで最初の画面に入ることがあり、これは共通のルールの例外としてオーナー判断済み)。

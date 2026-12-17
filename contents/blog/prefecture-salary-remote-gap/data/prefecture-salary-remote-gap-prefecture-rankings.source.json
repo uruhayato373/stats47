@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "avg-salary-all-prefecture",
+  "year": "2024",
+  "unit": "万円",
+  "label": "平均給与月額",
+  "transform": "raw値 ÷10000 (記事は万円表記) + 上位5下位5抽出",
+  "source": "r2:app/ranking/avg-salary-all-prefecture/values.json",
+  "upstream": "metric config → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug prefecture-salary-remote-gap --keys avg-salary-all-prefecture --data-name prefecture-salary-remote-gap-prefecture-rankings",
+  "verifiedMatchRate": 100,
+  "generatedBy": "resolve-scatter-axes.mjs",
+  "note": "派生でなく raw key のスケール表記。json値×scaleでSSOT照合し確定"
+}

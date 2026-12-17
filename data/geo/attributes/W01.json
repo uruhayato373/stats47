@@ -1,0 +1,32 @@
+{
+  "dataId": "W01",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-W01.html",
+    "specification": "KS-PS-W01-v3_0.pdf",
+    "dataVersion": "14",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "Dam",
+      "label": "ダム",
+      "attributes": [
+        { "name": "W01_001", "label": "ダム名", "role": "other", "valueType": "string", "meaning": "ダムの名称" },
+        { "name": "W01_002", "label": "ダムコード", "role": "other", "valueType": "integer", "meaning": "ダム年鑑「全国ダム施設現況」の「水系別ダム一覧表」に示す番号" },
+        { "name": "W01_003", "label": "水系名", "role": "other", "valueType": "string", "meaning": "ダムが設置されている水系の名称" },
+        { "name": "W01_004", "label": "河川名", "role": "other", "valueType": "string", "meaning": "ダムが設置されている河川の名称" },
+        { "name": "W01_005", "label": "形式", "role": "other", "valueType": "code", "codeList": "ダム形式コード", "meaning": "ダムの形式の種類による区別" },
+        { "name": "W01_006", "label": "目的", "role": "other", "valueType": "code", "codeList": "ダム目的コード", "meaning": "ダム設置の用途" },
+        { "name": "W01_007", "label": "ダム規模（堤高）", "role": "other", "valueType": "other", "meaning": "単位は「m」" },
+        { "name": "W01_008", "label": "ダム規模（堤頂長）", "role": "other", "valueType": "other", "meaning": "単位は「m」" },
+        { "name": "W01_009", "label": "堤体積", "role": "other", "valueType": "integer", "meaning": "単位は「千m3」" },
+        { "name": "W01_010", "label": "総貯水量", "role": "other", "valueType": "integer", "meaning": "単位は「千m3」" },
+        { "name": "W01_011", "label": "ダム事業者", "role": "other", "valueType": "code", "codeList": "ダム事業者コード", "meaning": "ダムを運用している組織" },
+        { "name": "W01_012", "label": "竣工年", "role": "other", "valueType": "other", "meaning": "ダムの竣工年（西暦）" },
+        { "name": "W01_013", "label": "所在地", "role": "prefecture", "prefectureKind": "address", "valueType": "string", "meaning": "ダムが設置されている所在地名" },
+        { "name": "W01_014", "label": "位置情報精度", "role": "other", "valueType": "code", "codeList": "位置情報精度コード", "meaning": "ダムの位置を地形図から取得する際に用いた方法によって分けられる位置情報の精度を分類" }
+      ]
+    }
+  ]
+}

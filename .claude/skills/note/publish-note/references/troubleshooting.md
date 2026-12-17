@@ -94,7 +94,7 @@ find_idx_retry() {
 ## エラーハンドリング
 
 - **要素が見つからない場合**: `find_idx_retry` で最大2回リトライ（sleep 3 + state 再取得）。それでも見つからない場合はそのステップをスキップして続行
-- **ログインしていない場合**: 何も操作せずに停止し、`node packages/ops/src/measurement/refresh-session.mjs note` を案内する（`human_required` と出たとき・ログイン自体が切れているときだけ `--wait-human` を付け、開いたブラウザでオーナーがログインする）。公開スクリプトからパスワードは入れない
+- **ログインしていない場合**: 何も操作せずに停止し、`node packages/ops/src/measurement/refresh-session.mjs note` を案内する（`human_required` と出たとき・ログイン自体が切れているときは `npm run auth:recover -- note` を使い、開いたブラウザでオーナーがログインする）。公開スクリプトからパスワードは入れない
 - **画像アップロード失敗**: テキストのみで下書き保存し、画像挿入はスキップ
 - **セッション切れ**: `node packages/ops/src/measurement/refresh-session.mjs note` で入り直し、`node .claude/scripts/note/launch-note-cdp.mjs` を起動し直してから再実行する（browser-use の `close` と再接続では直らない）
 - **DOM が Empty**: `sleep 3` → state 再取得

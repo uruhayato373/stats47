@@ -28,7 +28,7 @@ export const inboundTravelConsumptionByDestination: MetricConfig = {
         "accessedAt": "2026-09-10",
         "extraction": "SHA固定の公式XLSXをExcelJSで読み、人口区分・全目的・年・単位・訪問県番号と県名を47県照合。C列の公表値を原表精度で保持し、表1-1/1-2の訪問者数・消費単価と7費目を検算。配賦は原典の推計済み値を用い、独自の再配賦はしない。",
         "verification": "全47県、欠測・重複なし。7費目合計は丸め許容内。47県の整数億円への丸め値は概要PDF参考2と全一致。県別合計86,419.07845932億円は三大都市圏・地方部合算に一致。全国94,549億円（一般客94,110億円）とは対象・除外費目が異なり一致を要求しない。",
-        "restore": "node --import tsx .claude/scripts/themes/ingest-tourism-consumption.mjs --write-local"
+        "restore": "node --import tsx packages/ops/src/themes/ingest-tourism-consumption.mjs --write-local"
       }
     }
   },

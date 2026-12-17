@@ -1,0 +1,23 @@
+{
+  "dataId": "A53",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A53-2024.html",
+    "specification": "KS-PS-A53-v1_2_1.pdf",
+    "dataVersion": "24",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "多段階浸水想定",
+      "attributes": [
+        { "name": "A53_001", "label": "水系コード", "role": "other", "valueType": "code", "codeList": "水系コード", "meaning": "水系コード" },
+        { "name": "A53_002", "label": "水系名", "role": "other", "valueType": "string", "meaning": "水系名" },
+        { "name": "A53_003", "label": "浸水深ランク", "displayLabel": "浸水深（3段階）", "role": "other", "valueType": "code", "codeList": "浸水深ランク（3段階）コード", "meaning": "浸水深のランク（3段階）区分" },
+        { "name": "A53_004", "label": "浸水深ランク", "displayLabel": "浸水深（6段階）", "role": "other", "valueType": "code", "codeList": "浸水深ランク（6段階）コード", "meaning": "浸水深のランク（6段階）区分" },
+        { "name": "A53_005", "label": "降雨規模", "displayLabel": "降雨規模（年超過確率の分母）", "role": "other", "valueType": "other", "meaning": "降雨規模（年超過確率）の分母の値" }
+      ]
+    }
+  ]
+}

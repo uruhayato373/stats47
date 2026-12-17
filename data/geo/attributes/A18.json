@@ -1,0 +1,28 @@
+{
+  "dataId": "A18",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A18-2016.html",
+    "specification": "KS-PS-A18-v4_0.pdf",
+    "dataVersion": "16",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "半島振興対策実施地域",
+      "attributes": [
+        { "name": "A18_001", "label": "半島ID", "role": "other", "valueType": "string", "meaning": "半島振興対策実施地域を一意に識別するためのコード" },
+        { "name": "A18_002", "label": "行政区域コード", "role": "other", "valueType": "code", "codeList": "行政区域コード", "meaning": "都道府県コードと市区町村コードからなる行政区を特定するためのコード" },
+        { "name": "A18_003", "label": "都道府県名", "displayLabel": "都道府県", "role": "other", "valueType": "string", "meaning": "データ整備時点の当該区域を含む都道府県名称" },
+        { "name": "A18_004", "label": "支庁・振興局名", "role": "other", "valueType": "string", "meaning": "データ整備時点の当該区域を含む北海道の振興局の名称" },
+        { "name": "A18_005", "label": "郡・政令都市名", "role": "other", "valueType": "string", "meaning": "データ整備時点の当該区域を含む郡・政令都市名称" },
+        { "name": "A18_006", "label": "市区町村名", "displayLabel": "市区町村", "role": "other", "valueType": "string", "meaning": "データ整備時点の市区町村名称" },
+        { "name": "A18_007", "label": "原典市区町村名", "role": "other", "valueType": "string", "meaning": "原典資料が作成された時点の当該区域を含む市区町村名称" },
+        { "name": "A18_008", "label": "旧市町村名", "displayLabel": "旧市区町村名", "role": "other", "valueType": "string", "meaning": "地域が指定された時点の市町村名称" },
+        { "name": "A18_009", "label": "指定地域名", "displayLabel": "半島名", "role": "other", "valueType": "string", "meaning": "地域が指定された時点に付与された指定地域の名称" },
+        { "name": "A18_010", "label": "指定日", "displayLabel": "指定年月日", "role": "other", "valueType": "other", "meaning": "地域が指定された年月日" }
+      ]
+    }
+  ]
+}

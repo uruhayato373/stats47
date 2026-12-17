@@ -275,6 +275,21 @@ function formatFlow(flow) {
   ].join('\n');
 }
 
+/** 期間ごとの枚数の収支。合わない期間は数を出さず、合わないことだけを示す */
+function formatBalances(balances) {
+  if (!balances.length) return '## 枚数の収支\n\n未測定 (git の履歴が足りない。浅い clone では数えられない)\n';
+  const day = (n) => (n === null ? '—' : Number.isInteger(n) ? String(n) : n.toFixed(1));
+  return [
+    '## 枚数の収支 (git の履歴を ID で追ったもの)', '',
+    '| 期間 | 期首 | 新規 | 年間計画から | 再び開いた | 実装完了 | 整理 | 統合 | 見送り | 年間計画へ | 証拠不足 | 記録なし | 期末 | 新規÷実装 | 完了までの日数 平均/中央/9割 |',
+    '|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|',
+    ...balances.map((b) => (b.reconciled
+      ? `| ${b.days} 日 | ${b.opening} | ${b.entered.new} | ${b.entered.fromAnnual} | ${b.entered.reopened} | ${b.out.delivered} | ${b.out.cleanup} | ${b.out.merged} | ${b.out.dropped} | ${b.out.annual} | ${b.out.other} | ${b.out.unrecorded} | ${b.closing} | ${b.newPerDelivered === null ? '—' : b.newPerDelivered.toFixed(2)} | ${day(b.lead.mean)}/${day(b.lead.median)}/${day(b.lead.p90)} |`
+      : `| ${b.days} 日 | 収支が合わないので出さない${' |'.repeat(13)}`)),
+    '', 'コミット済みの履歴で数える。「記録なし」は実行台帳に閉じ方が無い削除で、実装完了には数えない。', '',
+  ].join('\n');
+}
+
 const KPI_MARK = { true: '達成', false: '未達', null: '—' };
 
 function formatStatus(s) {
@@ -284,6 +299,10 @@ function formatStatus(s) {
     `## いま判断すること (${now.decisions.shown.length} / ${now.decisions.total} 件)`, '', ...list(now.decisions.shown), '',
     `## 優先段 🔴 の不具合 (${now.critical.length} 件)`, '', ...list(now.critical), '',
     `## 進行中 (${now.wip.length} / 上限 ${s.limits.wip})`, '', ...list(now.wip), '',
+    formatBalances(s.balances),
+    `## 無人の処理 (${s.automation.since} 以降)`, '', `${s.automation.runs ? `実行 ${s.automation.runs} 回・扱った ${s.automation.handled} 枚・閉じた ${s.automation.closed} 枚` : '実績は未測定 (実行の番号が付いた記録がまだ無い)'} / いま選べる ${s.automation.ready.length} 枚・対象外 ${s.automation.blocked.length} 枚`, '',
+    ...s.automation.blocked.map((c) => `- \`${c.id}\` ${c.reason}`), '',
+    `Slack: ${s.slack.lastSentAt ? `最後に送れたのは ${s.slack.lastSentAt.slice(0, 10)}` : '送れた記録が無い'}`, '',
     `自動で進められる ${now.automatic.length} / オーナーの操作待ち ${now.ownerActions.length} / 効果の判定待ち ${now.measuring.effects} / 結果の確認待ち ${now.measuring.checks} / 期限超過 ${now.overdue.length + now.overdueEffects.length} / 長期滞留 ${now.aged.length}`,
     '', '## 運用の KPI', '', '| 指標 | 値 | 目標 | 判定 | 内訳 |', '|---|---:|---|---|---|',
     ...s.kpis.map((k) => `| ${k.label} | ${formatKpiValue(k)} | ${k.goal ?? '—'} | ${KPI_MARK[k.ok]} | ${cell(k.note)} |`),
@@ -293,6 +312,7 @@ function formatStatus(s) {
 }
 
 module.exports = {
+  formatBalances,
   formatStatus,
   APPROVAL_NOTE_MAX_CHARS,
   approvalNote,

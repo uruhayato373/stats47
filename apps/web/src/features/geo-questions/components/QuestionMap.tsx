@@ -3,12 +3,11 @@
 import { useEffect, useMemo, useState } from 'react';
 
 import { to2DigitPrefCode } from '@stats47/area/area-code';
-import { ChartPanel } from '@stats47/components';
+import { ChartLegend, ChartPanel } from '@stats47/components';
 import { INFRA_SCOPE_REGIONS } from '@stats47/gis/infra-history';
 import { geoPath } from 'd3-geo';
 import { Map as MapIcon } from 'lucide-react';
 
-import { ChartLegend } from '@/components/charts/ChartLegend';
 import { fetchTopology, fitGeoSvgMercator, GEO_SVG_MAP, topologyFeatures, withoutFarIslands } from '@/components/charts/geo-topology';
 import { SingleSelectToggleGroup } from '@/components/molecules/SingleSelectToggleGroup';
 

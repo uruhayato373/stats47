@@ -36,6 +36,23 @@
           "page": "blog:manufacturing-strength-factory-size",
           "status": "published"
         }
+      ],
+      "chart": {
+        "name": "factor-shares-bars",
+        "alt": "人口3万人以上の市区町村の、人口あたり出荷額の差の内訳",
+        "meta": "人口3万人以上の{towns}市区町村。対数の分散に占める割合（%）",
+        "source": "社会・人口統計体系",
+        "rows": "wholeShares",
+        "unit": "％",
+        "transform": "人口あたり出荷額の対数の分散を、人の厚み・1人あたり出荷額・2つの重なりに分け、割合にする",
+        "displaySources": [
+          {
+            "label": "社会・人口統計体系"
+          }
+        ]
+      },
+      "supports": [
+        "wholeShares.overlap"
       ]
     },
     {
@@ -72,12 +89,38 @@
           "channel": "site",
           "page": "blog:manufacturing-strength-factory-size",
           "status": "published"
-        },
-        {
-          "channel": "x",
-          "postId": 1195,
-          "status": "draft"
         }
+      ],
+      "chart": {
+        "name": "gap-steps-bars",
+        "alt": "人口あたり出荷額で4段に分けた市区町村の、隣どうしの差の内訳",
+        "meta": "人口3万人以上の{towns}市区町村を4段に分けた隣どうしの差（%）",
+        "source": "社会・人口統計体系",
+        "rows": "steps",
+        "category": "label",
+        "unit": "％",
+        "transform": "人口あたり出荷額で4段に分け、隣どうしの差を人の厚みと1人あたり出荷額に分けて割合にする",
+        "displaySources": [
+          {
+            "label": "社会・人口統計体系"
+          }
+        ],
+        "series": [
+          {
+            "label": "人の厚み",
+            "field": "thickness"
+          },
+          {
+            "label": "1人あたり出荷額",
+            "field": "productivity"
+          }
+        ]
+      },
+      "supports": [
+        "steps.0.thickness",
+        "steps.1.thickness",
+        "steps.2.thickness",
+        "steps.2.productivity"
       ]
     },
     {
@@ -115,7 +158,24 @@
           "page": "blog:manufacturing-strength-factory-size",
           "status": "published"
         }
-      ]
+      ],
+      "chart": {
+        "name": "workforce-productivity-scatter",
+        "alt": "人口1万人あたりの従業者数と1人あたり出荷額の関係",
+        "meta": "2024年の調査（出荷額は2023年の実績）",
+        "source": "社会・人口統計体系",
+        "rows": "scatterPoints",
+        "unit": "億円",
+        "transform": "市区町村ごとの人口1万人あたり従業者数と従業者1人あたり出荷額を点で示す",
+        "displaySources": [
+          {
+            "label": "社会・人口統計体系"
+          }
+        ],
+        "note": "両軸は対数。破線は傾向。点は専用スクリプト (m01-factory-size.ts) が描き、結果の JSON は点を持たない",
+        "xLabel": "人口1万人あたりの従業者数（人）",
+        "yLabel": "1人あたり出荷額（億円）"
+      }
     },
     {
       "id": "figure:H01-vacant-stock-share-bars",
@@ -287,16 +347,6 @@
           "channel": "site",
           "page": "blog:vacant-houses-population-decline",
           "status": "published"
-        },
-        {
-          "channel": "site",
-          "page": "municipality-ranking:vacant-housing-ratio",
-          "status": "planned"
-        },
-        {
-          "channel": "x",
-          "postId": 1196,
-          "status": "draft"
         }
       ],
       "chart": {

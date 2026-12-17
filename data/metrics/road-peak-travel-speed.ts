@@ -36,7 +36,7 @@ export const roadPeakTravelSpeed: MetricConfig = {
         "accessedAt": "2026-11-17",
         "extraction": "非公開R2の原本manifestと全原本をSHA-256照合して復元し、fetch recipeで正規化。展開の台帳 open-data.expansion の該当候補のslice・aggregation・denominatorTimeで47県を集計。stats47による加工。",
         "verification": "台帳のverification（表SHA-256・選択47行・47県・値域15.5〜46.1km/h）と照合。",
-        "restore": "node .claude/scripts/open-data/ingest-metric.mjs --metric road-peak-travel-speed --write-local --out /tmp/road-peak-travel-speed.json（CIは非公開R2から復元。手元の原本を使う場合は --local-source を追加）"
+        "restore": "node packages/ops/src/open-data/ingest-metric.mjs --metric road-peak-travel-speed --write-local --out /tmp/road-peak-travel-speed.json（CIは非公開R2から復元。手元の原本を使う場合は --local-source を追加）"
       }
     },
     "displayName": "令和3年度 全国道路・街路交通情勢調査 一般交通量調査 集計表",

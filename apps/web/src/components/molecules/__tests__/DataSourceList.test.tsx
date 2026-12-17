@@ -36,7 +36,7 @@ describe("DataSourceList", () => {
       "https://www.e-stat.go.jp/dbview?sid=0003343671",
       "https://www.e-stat.go.jp/dbview?sid=0003343670",
     ]);
-    expect(tables.map((link) => link.textContent)).toEqual(["統計表1", "統計表2"]);
+    expect(tables.map((link) => link.textContent)).toEqual(["e-Statの統計表1", "e-Statの統計表2"]);
     expect(tables[0]).toHaveAttribute("target", "_blank");
   });
 

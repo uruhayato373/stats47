@@ -64,7 +64,7 @@ R2 app/geo/<slug>/{pref/<NN>.json,manifest.json,item.json} → /geo/<slug>
 
 1. 台帳 `geo.ksj-datasets` の `datasets` にエントリ追加 (メタ + ranking 定義)
 2. `registry.ts` の `KSJ_CODE_CONFIG` に技術設定 (downloadUrlPattern 等) 追加。
-   **属性に県が入っているデータセットは `prefectureSource` を宣言する** (下記 §県の帰属)
+   **属性に県が入っているデータセットは属性の台帳に役割 `prefecture` を宣言する** (下記 §県の帰属)
 3. 公式詳細URL・`latestVersion`・候補側別ID (`candidateAliases`) を台帳に記録
 4. `run-pipeline.ts <dataId>` で download→変換。公式ページ探索型は `npm run acquire:public-ksj --workspace packages/gis -- --data-id <ID> --apply`
 5. ranking 対象なら `generate-ksj-stats-values.ts` で観測値を作る (下記 §県別集計)
@@ -145,7 +145,7 @@ A42/A43/A44/18のように同梱GeoJSON自体がUTF-8でない場合は、検証
 
 | 段 | 手段 | 備考 |
 |---|---|---|
-| 1 | 属性 (`registry.ts` の `prefectureSource`) | 住所 / 県名 / 2 桁県コード / 5 桁市区町村コードのいずれかを**明示宣言**する |
+| 1 | 属性 (台帳 `data/geo/attributes/<dataId>.json` の役割 `prefecture` と `prefectureKind`) | 住所 / 県名 / 2 桁県コード / 5 桁市区町村コードのいずれかを**明示宣言**する |
 | 2 | 県ポリゴンへの空間結合 | 属性が無い / 欠測の feature だけ |
 | 3 | 距離上限つき最近傍 (既定 5km・`method:"coastline"`) | 海岸線・埋立地のずれ専用。件数は必ず出力に出す |
 | — | **どれでも決まらなければ `null`** | 推測で別の県へ計上しない |
@@ -188,7 +188,7 @@ npx tsx packages/gis/src/mlit-ksj/scripts/generate-ksj-stats-values.ts \
 | SQLiteのstatus/file_countや1ファイル存在を取得済み判定に使う | 公式アーカイブ数 = R2完了manifest数で判定 |
 | 手編集の生成表を真実源にする | 登録一覧は台帳 `geo.ksj-datasets` が真実源 (旧 doc 04/generate-docs は 2026-07-12 廃止) |
 | **座標から最寄りの県庁所在地で県を決める** | `prefecture-assign.ts` の 3 段 (決まらなければ null) |
-| **全プロパティを走査して「それらしい値」を県コードに使う** | `registry.ts` の `prefectureSource` で明示宣言 |
+| **全プロパティを走査して「それらしい値」を県コードに使う** | 属性の台帳の役割 `prefecture` で明示宣言 |
 | **metric config も R2 データも無い ranking を台帳に残す** | 実体が無ければ `isRankingTarget:false` か定義削除 (soft 404 になる) |
 | **`non-commercial`を「加工したから自由」とみなしてpublic R2/JSONへ置く** | 元データはlocal-only。非DB空間演算結果以外は許諾の証跡か商用可ソースへ置換 |
 
@@ -217,7 +217,7 @@ npx tsc --noEmit -p packages/gis/tsconfig.json
 
 - 型: `packages/gis/src/mlit-ksj/types.ts` (`KsjCategory`/`KsjGeometryType`/`KsjCoverage`/`KsjLicense`/`PrefectureSource`)
 - メタ SSOT: 台帳 `geo.ksj-datasets` (読み込み口 `packages/gis/src/mlit-ksj/datasets.ts`)
-- 技術設定: `packages/gis/src/mlit-ksj/registry.ts` (`prefectureSource` を含む)
+- 技術設定: `packages/gis/src/mlit-ksj/registry.ts` (県の帰属と属性名の付け替えは属性の台帳 `data/geo/attributes/`)
 - **県の帰属 (純関数)**: `packages/gis/src/mlit-ksj/prefecture-assign.ts`
 - **県別集計 (純関数)**: `packages/gis/src/mlit-ksj/ksj-stats-core.ts`
 - **観測値生成**: `packages/gis/src/mlit-ksj/scripts/generate-ksj-stats-values.ts`

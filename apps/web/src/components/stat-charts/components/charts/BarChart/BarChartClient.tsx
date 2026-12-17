@@ -4,6 +4,7 @@ import React from "react";
 
 import dynamic from "next/dynamic";
 
+import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 import {
   compactAxisFormat,
   type ChartDataNode,
@@ -50,7 +51,7 @@ export const BarChartClient: React.FC<BarChartClientProps> = ({
         showLegend
         colors={colors}
         valueFormat={compactAxisFormat}
-        unit={unit}
+        unit={formatUnitForDisplay(unit)}
         xDomain={xDomain}
         mode={chartType === "grouped" ? "grouped" : "stacked"}
       />
@@ -68,7 +69,7 @@ export const BarChartClient: React.FC<BarChartClientProps> = ({
         series[0]?.color ? [series[0].color] : CHART_COLORS
       }
       valueFormat={compactAxisFormat}
-      unit={unit}
+      unit={formatUnitForDisplay(unit)}
       xDomain={xDomain}
     />
   );

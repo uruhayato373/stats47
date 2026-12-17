@@ -22,8 +22,15 @@ describe("formatUnitForDisplay", () => {
     expect(formatUnitForDisplay("m20")).toBe("m20");
   });
 
+  it("重さの t はトンに、人口当たりの書き方は「/千人」「/10万人」にそろえる", () => {
+    expect(["t", "万t", "t/10万人", "トン"].map(formatUnitForDisplay)).toEqual(["トン", "万トン", "トン/10万人", "トン"]);
+    expect(["人（人口10万対）", "人口千対", "人口10万対", "生徒千対"].map(formatUnitForDisplay)).toEqual(["人/10万人", "/千人", "/10万人", "/生徒千人"]);
+    // t を含むだけの別の単位は変えない
+    expect(["千t-CO₂", "総トン"].map(formatUnitForDisplay)).toEqual(["千t-CO2", "総トン"]);
+  });
+
   it("日本語の単位と空はそのまま", () => {
-    expect(formatUnitForDisplay("人（人口10万対）")).toBe("人(人口10万対)");
+    expect(formatUnitForDisplay("件")).toBe("件");
     expect(formatUnitForDisplay(null)).toBe("");
   });
 });
@@ -33,6 +40,12 @@ describe("normalizeUnitsInText", () => {
     expect(normalizeUnitsInText("全体の約14.35％です（推計）")).toBe("全体の約14.35%です（推計）");
     expect(normalizeUnitsInText("100 ％になる")).toBe("100%になる");
     expect(normalizeUnitsInText("％の表記")).toBe("％の表記");
+  });
+
+  // UNIT-NOTATION-FORMAT-01: 人口密度の FAQ に「総面積１km2当たり」が残っていた
+  it("面積・体積の単位に直に続く全角の数字を半角にし、ほかの全角の数字は残す", () => {
+    expect(normalizeUnitsInText("総面積１km2当たり人口密度")).toBe("総面積1km²当たり人口密度");
+    expect(normalizeUnitsInText("１位は東京都")).toBe("１位は東京都");
   });
 
   // CONTENT-FOLLOWUP-01: 本文の「単位は％です」が数字に続かないので残り、同じ記事の「96.6%」と混在していた
@@ -80,7 +93,7 @@ describe("formatReadableMagnitude", () => {
 
   it("割合・分母つき・解釈できない単位は桁を寄せない", () => {
     expect(formatReadableMagnitude(34.5, "％")).toBe("34.5%");
-    expect(formatReadableMagnitude(120_000, "人（人口10万対）")).toBe("120,000人(人口10万対)");
+    expect(formatReadableMagnitude(120_000, "人（人口10万対）")).toBe("120,000人/10万人");
     expect(formatReadableMagnitude(1.25, "倍")).toBe("1.25倍");
     expect(formatReadableMagnitude(25_000, "ha")).toBe("25,000ha");
   });

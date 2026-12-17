@@ -97,6 +97,9 @@ STRICT_URLS=(
   "${BASE_URL}/geo/population-station-access"
   "${BASE_URL}/geo/population-public-facility-access"
   "${BASE_URL}/geo/population-low-elevation"
+  "${BASE_URL}/geo/ic-population"                          # 問いのページ (R2 の計算結果を読む)
+  "${BASE_URL}/geo/map"
+  "${BASE_URL}/geo/history"
   # 県名×市区町村ランキング (MUNI-PREF-RANKING-ROUTE-01)。2026-10-28 に旧 URL 構造の判定 (ranking + 5 桁コード → 410) が
   # この route まで 410 にしていたのを localhost で見つけた。同じ取り違えを本番で捕まえるため STRICT に置く
   "${BASE_URL}/municipalities/ranking/manufacturing-shipment-amount/23000"

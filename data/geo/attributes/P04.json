@@ -1,0 +1,28 @@
+{
+  "dataId": "P04",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P04-2020.html",
+    "specification": "KS-PS-P04-v3_0.pdf",
+    "dataVersion": "20",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "医療機関",
+      "attributes": [
+        { "name": "P04_001", "distributedName": "facilityType", "label": "医療機関分類", "displayLabel": "医療機関の種類", "role": "other", "valueType": "code", "codeList": "医療機関分類コード", "meaning": "医療機関の分類" },
+        { "name": "P04_002", "distributedName": "facilityName", "label": "施設名称", "displayLabel": "施設名", "role": "other", "valueType": "string", "meaning": "医療施設の名称" },
+        { "name": "P04_003", "distributedName": "address", "label": "所在地", "role": "other", "valueType": "string", "meaning": "医療機関の所在地の住所" },
+        { "name": "P04_004", "distributedName": "departments1", "label": "診療科目1", "displayLabel": "診療科目", "role": "other", "valueType": "string", "meaning": "当該施設が有する診療科目" },
+        { "name": "P04_005", "distributedName": "departments2", "label": "診療科目2", "displayLabel": "診療科目（続き）", "role": "other", "valueType": "string", "meaning": "当該施設が有する診療科目（「診療科目1」が全角127文字を超える場合使用）" },
+        { "name": "P04_006", "distributedName": "departments3", "label": "診療科目3", "displayLabel": "診療科目（続き2）", "role": "other", "valueType": "string", "meaning": "当該施設が有する診療科目（「診療科目2」が全角127文字を超える場合使用）" },
+        { "name": "P04_007", "distributedName": "administratorType", "label": "開設者分類", "role": "other", "valueType": "code", "codeList": "開設者分類コード", "meaning": "当該施設（病院のみ）を開設した組織または個人の分類" },
+        { "name": "P04_008", "distributedName": "beds", "label": "病床数", "role": "other", "valueType": "integer", "meaning": "当該施設が有する病床総数" },
+        { "name": "P04_009", "label": "救急告示病院", "displayLabel": "救急告示の区分", "role": "other", "valueType": "code", "codeList": "救急告示病院区分コード", "meaning": "医療機関が「救急病院等を定める省令」（昭和39年2月20日厚生省令第8号）に基づき告示されているかを示す値" },
+        { "name": "P04_010", "label": "災害拠点病院", "role": "other", "valueType": "code", "codeList": "災害拠点病院区分コード", "meaning": "医療機関の「災害時における医療体制の充実強化について」（平成24年3月21日医政発0321第2号厚生労働省医政局）に基づく分類" }
+      ]
+    }
+  ]
+}

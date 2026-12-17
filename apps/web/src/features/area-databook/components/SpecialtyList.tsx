@@ -1,3 +1,5 @@
+import { normalizeUnitsInText } from "@stats47/data-configs/unit";
+
 import { getSurfaceCardClassName } from "@/components/surface";
 
 import { R2_PUBLIC_BASE_URL } from "@/config/site";
@@ -46,7 +48,7 @@ export function SpecialtyList({ editorial }: Props) {
                   <span className="text-[11px] text-muted-foreground">{sp.municipality}</span>
                 </div>
                 <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-muted-foreground">
-                  {sp.description}
+                  {normalizeUnitsInText(sp.description)}
                 </p>
                 <a
                   href={sp.sourceUrl}

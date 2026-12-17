@@ -227,7 +227,7 @@ export async function readSnapshotForPush(statsDataId: string, outDir: string) {
 
 type SnapshotLedger = { schemaVersion: number; tables: { statsDataId: string; manifestSha256: string; status: string }[] };
 async function checkedLedger(manifestBytes: Buffer, ledgerPath: string) {
-  const { assertDatasetShape } = await import("@stats47/ops/datasets/dataset-shape.mjs") as {
+  const { assertDatasetShape } = await import("../src/datasets/dataset-shape.mjs") as {
     assertDatasetShape: (id: string, value: unknown) => void;
   };
   const ledger = JSON.parse(await readFile(ledgerPath, "utf8")) as SnapshotLedger;
@@ -253,7 +253,7 @@ export async function markSnapshotPushed(manifestBytes: Buffer, ledgerPath: stri
 
 /** Register each complete table immediately, so interrupted multi-table runs can resume. */
 export async function registerLocalSnapshot(manifestBytes: Buffer, ledgerPath: string) {
-  const { assertDatasetShape } = await import("@stats47/ops/datasets/dataset-shape.mjs") as {
+  const { assertDatasetShape } = await import("../src/datasets/dataset-shape.mjs") as {
     assertDatasetShape: (id: string, value: unknown) => void;
   };
   const ledger = JSON.parse(await readFile(ledgerPath, "utf8")) as SnapshotLedger;

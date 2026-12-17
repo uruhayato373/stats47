@@ -60,11 +60,14 @@ jobs:
         run: npm ci
 
       - name: 🧹 Cleanup posted SNS videos
+        env:
+          INPUT_RETENTION_DAYS: ${{ inputs.retention_days || '30' }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
         run: |
           # ARGS は配列で組む ("$ARGS" 単一引数渡しは 1 トークン化する — ARG_VECTOR_QUOTED)
-          ARGS=(--retention-days "${{ inputs.retention_days || '30' }}")
+          ARGS=(--retention-days "$INPUT_RETENTION_DAYS")
           # schedule 実行 (inputs なし) は実削除、dispatch は dry_run 入力に従う
-          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.dry_run }}" = "false" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "$INPUT_DRY_RUN" = "false" ]; then
             ARGS+=(--execute)
           fi
           echo "cleanup-posted-sns-videos.ts ${ARGS[*]}"

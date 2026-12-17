@@ -114,7 +114,7 @@ npm run admin  # http://127.0.0.1:4747/channel/note
 
 ## 一括公開時の注意
 
-- **ブラウザは 1 つ**: 別の端末で `node .claude/scripts/note/launch-note-cdp.mjs` を起動し、出てきた `NOTE_BU_CDP` を付けて実行する（note の専用プロファイル。オーナーの Chrome は使わない）。未ログインで止まったら `node packages/ops/src/measurement/refresh-session.mjs note` で入り直す（スクリプトからパスワードは入れない）。**5〜10 記事ごとに区切り**、daemon ハング時は自分の daemon だけを止めて（`.claude/rules/local-environment.md`「browser-use の後片付け」「note は CDP 接続」）アカウント照合ゲート（settings/account で `stats47`）を通す。
+- **ブラウザは 1 つ**: 別の端末で `node .claude/scripts/note/launch-note-cdp.mjs` を起動し、出てきた `NOTE_BU_CDP` を付けて実行する（note の専用プロファイル。オーナーの Chrome は使わない）。未ログインで止まったら `node packages/ops/src/measurement/refresh-session.mjs note` で入り直す。`human_required` と出たらオーナーが `npm run auth:recover -- note` を実行する（スクリプトからパスワードは入れない）。**5〜10 記事ごとに区切り**、daemon ハング時は自分の daemon だけを止めて（`.claude/rules/local-environment.md`「browser-use の後片付け」「note は CDP 接続」）アカウント照合ゲート（settings/account で `stats47`）を通す。
 - **アカウント誤爆防止**: 投稿前に必ず `note.com/settings/account` が `stats47` であることを確認（過去に誤アカウント公開事故あり）。
 - 各記事について Step 1-2 を順次実行。state はこまめに commit して進捗を保全。
 

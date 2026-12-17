@@ -7,7 +7,7 @@ export { fetchEstatData } from "./services/fetchEstatData";
 export { computeSharedYDomain } from "./utils/computeSharedYDomain";
 
 // Server-only adapters
-export { toKpiCardData } from "./adapters/toKpiCardData";
+export { toStatTileData } from "./adapters/toStatTileData";
 
 // Server-only components
 export { DashboardComponentRenderer } from "./components/DashboardComponentRenderer";

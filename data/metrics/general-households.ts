@@ -27,8 +27,26 @@ export const generalHouseholds: MetricConfig = {
       2010,
       2015,
       2020,
+      2025,
     ],
   },
+  "supplementalSources": [
+    {
+      "years": [2025],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004065865",
+        "cdTab": "2025_16",
+        "cdCat01": "0",
+        "cdCat02": "00",
+        "cdCat03": "0",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004065865",
+      },
+      "valueScale": 0.0001,
+      "reason": "社会・人口統計体系に令和7年国勢調査（2026-09-29公表）が未反映のため、国勢調査の表（0004065865）から直接取る。一般世帯数（世帯）を万世帯へ換算する。2020年は旧表 0003445105 で同じ定義の一般世帯数が社会・人口統計体系の値（万世帯の整数）と47都道府県すべて四捨五入で一致することを確認済み (2026-12-17)。",
+    },
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

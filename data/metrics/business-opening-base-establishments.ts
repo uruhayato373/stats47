@@ -28,7 +28,7 @@ export const businessOpeningBaseEstablishments: MetricConfig = {
         "accessedAt": "2026-09-10",
         "extraction": "専用ingesterの原典URL・SHA256一覧から年報と同年3月月報を復元。年度・列見出し・47県順序をassertし、年報B/C列と月報D列を対応づける。率は100×分子÷分母を再計算。",
         "verification": "各年度の新規成立数・消滅数・基準事業所数の47県合算が公表全国計と完全一致。全国率を白書の小数1桁値と照合。2022年度の白書掲載11県と上位順位を照合。欠測・重複なし。",
-        "restore": "node --import tsx .claude/scripts/themes/ingest-business-demography.mjs --write-local"
+        "restore": "node --import tsx packages/ops/src/themes/ingest-business-demography.mjs --write-local"
       }
     }
   },

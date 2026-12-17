@@ -2,6 +2,580 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "dependent-population-index",
+      "pageId": "ranking:dependent-population-index",
+      "title": "従属人口指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010201",
+          "filters": {
+            "cdCat01": "#A03403"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065933",
+          "filters": {
+            "cdTab": "2025_42",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010201",
+          "cdCat01": "#A03403"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065933",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_42"
+              },
+              "axisRatio": {
+                "axis": "cat03",
+                "numeratorCodes": [
+                  "1",
+                  "3"
+                ],
+                "denominatorCodes": [
+                  "2"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "07b9d6400f59be23"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:aging-society",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:aging-rate-akita-vs-okinawa",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:birth-death-gap-decline",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:pachinko-shop-density-per-10k-vs-dependent-population-index",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:vacant-housing-rate-vs-dependent-population-index",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:dependent-population-index",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:aging-society",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "aging-society"
+      ]
+    },
+    {
+      "metricKey": "deposit-balance",
+      "pageId": "ranking:deposit-balance",
+      "title": "預貯金残高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C3601"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C3601"
+        },
+        "derived": false,
+        "configHash": "4700ff03613e0540"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:deposit-balance",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "deposit-balance-per-person",
+      "pageId": null,
+      "title": "預貯金残高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010203",
+          "filters": {
+            "cdCat01": "#C04601"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010203",
+          "cdCat01": "#C04601"
+        },
+        "derived": false,
+        "configHash": "b2f68dce40fac9a5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deposit-balance-per-person",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "design-application-count",
+      "pageId": "ranking:design-application-count",
+      "title": "意匠出願件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003398336",
+          "filters": {
+            "cdCat01": "100",
+            "cdCat02": "270"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003398336",
+          "cdCat01": "100",
+          "cdCat02": "270"
+        },
+        "derived": false,
+        "configHash": "a35aebe7eb8ab0d4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:innovation-patents",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:design-application-count",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:innovation-patents",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "innovation-patents"
+      ]
+    },
+    {
       "metricKey": "design-registration-count",
       "pageId": "ranking:design-registration-count",
       "title": "意匠登録件数",
@@ -3393,6 +3967,16 @@
           "filters": {
             "cdCat01": "A9201"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003411562",
+          "filters": {
+            "cdCat01": "00280"
+          },
+          "years": [
+            2024
+          ]
         }
       ],
       "recipe": {
@@ -3401,8 +3985,24 @@
           "statsDataId": "0000010101",
           "cdCat01": "A9201"
         },
-        "derived": false,
-        "configHash": "7d0a11a95c09004e"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0003411562",
+                "cdCat01": "00280"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "83c4406bb28f556a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4913,6 +5513,63 @@
       "themes": [
         "tourism"
       ]
+    },
+    {
+      "metricKey": "domestic-violence-consultations",
+      "pageId": null,
+      "title": "配偶者暴力相談支援センターの相談件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.gender.go.jp/policy/no_violence/e-vaw/data/pdf/2024soudan.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "18032b2d9b300c76"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:domestic-violence-consultations",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "domestic-violence-consultations-per-100k",
+      "pageId": null,
+      "title": "配偶者暴力相談支援センターの相談件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "ops": {
+          "calc": {
+            "type": "ratio",
+            "numeratorKey": "domestic-violence-consultations",
+            "denominatorKey": "total-population",
+            "scaleFactor": 100000,
+            "decimalPlaces": 1
+          }
+        },
+        "derived": true,
+        "fetcherKey": "calculated",
+        "configHash": "7613c139a94117d8"
+      },
+      "dependencies": [
+        "domestic-violence-consultations",
+        "total-population"
+      ],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:domestic-violence-consultations-per-100k",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "donations-consumption-expenditure",
@@ -7417,6 +8074,16 @@
           "filters": {
             "cdCat01": "A4272"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003411562",
+          "filters": {
+            "cdCat01": "00260"
+          },
+          "years": [
+            2024
+          ]
         }
       ],
       "recipe": {
@@ -7425,8 +8092,21 @@
           "statsDataId": "0000010101",
           "cdCat01": "A4272"
         },
-        "derived": false,
-        "configHash": "62e43f585d2ff373"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0003411562",
+                "cdCat01": "00260"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f6198eee23d760f5"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9400,259 +10080,6 @@
         },
         {
           "pageId": "ranking:education-expense-municipal",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "education-expenses-prefecture",
-      "pageId": "ranking:education-expenses-prefecture",
-      "title": "教育費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D310311"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D310311"
-        },
-        "derived": false,
-        "configHash": "8151e1c23e9ef72d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "per-capita-education-expenditure-pref-municipal",
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "product:data-p-04",
-          "kind": "product-analysis"
-        },
-        {
-          "pageId": "ranking:education-expenses-prefecture",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "education-learning-support-private-employees",
-      "pageId": null,
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C220849"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020203",
-          "cdCat01": "C220849"
-        },
-        "derived": false,
-        "configHash": "3a40f6e8bff36293"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:education-learning-support-private-employees",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:education-learning-support-private-employees",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "education-learning-support-private-establishments",
-      "pageId": null,
-      "title": "事業所数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C210849"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020203",
-          "cdCat01": "C210849"
-        },
-        "derived": false,
-        "configHash": "f5b2844fbf7223cc"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:education-learning-support-private-establishments",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:business-demography",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:education-learning-support-private-establishments",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "education-learning-support-private-net-value-added",
-      "pageId": null,
-      "title": "業種別の純付加価値額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C620119"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020203",
-          "cdCat01": "C620119"
-        },
-        "derived": false,
-        "configHash": "da27a3b65a85a4b1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:education-learning-support-private-net-value-added",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:education-learning-support-private-net-value-added",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "education-learning-support-private-sales",
-      "pageId": null,
-      "title": "売上金額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020203",
-          "filters": {
-            "cdCat01": "C610119"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020203",
-          "cdCat01": "C610119"
-        },
-        "derived": false,
-        "configHash": "67e9a6393351d0f6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:education-learning-support-private-sales",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-economy",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:education-learning-support-private-sales",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "eggplant-consumption-expenditure",
-      "pageId": "ranking:eggplant-consumption-expenditure",
-      "title": "なす消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010513040",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010513040",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "ec4e56d2f0cba099"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:kyoto-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:niigata-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:toyama-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:eggplant-consumption-expenditure",
           "kind": "ranking"
         }
       ],

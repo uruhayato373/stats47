@@ -6840,6 +6840,167 @@
         ],
         "notes": "一覧 xlsx は HEAD で 200 (44,119 bytes・Last-Modified 2026-06-25)。旧 URL densan-hinmoku.html は 403。利用規約の本文を確かめるまで research-only。CULTURE-RANKINGS-01"
       }
+    },
+    {
+      "id": "cao-dv-consultation-counts",
+      "sourceId": "cao-gender-violence",
+      "name": "配偶者暴力相談支援センターの相談件数（都道府県別）",
+      "description": "各都道府県から内閣府へ報告された、配偶者暴力相談支援センター (都道府県・市町村設置) の相談件数と施設数を、センターの所在する都道府県ごとに集計した表。年度ごとの PDF の「（３）都道府県別相談件数」に、施設数・相談の種類別・性別の件数がある。",
+      "landingPageUrl": "https://www.gender.go.jp/policy/no_violence/e-vaw/data/01.html",
+      "downloadUrl": "https://www.gender.go.jp/policy/no_violence/e-vaw/data/pdf/2024soudan.pdf",
+      "accessMethods": [
+        "file-download"
+      ],
+      "formats": [
+        "other"
+      ],
+      "geographicLevels": [
+        "prefecture"
+      ],
+      "hasGeometry": false,
+      "coverage": "all-japan",
+      "timeCoverage": "2016〜2024年度 (表の形が同じで取り出せるのは2022〜2024年度)",
+      "updateFrequency": "annual",
+      "latestPublishedAt": "2025-12-26",
+      "license": {
+        "name": "公共データ利用規約 (PDL 1.0)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.cao.go.jp/notice/rule.html"
+      },
+      "stats47Uses": [
+        "ranking"
+      ],
+      "suggestedCategories": [
+        "safetyenvironment"
+      ],
+      "existingMetricKeys": [
+        "domestic-violence-consultations",
+        "domestic-violence-consultations-per-100k"
+      ],
+      "existingGisDataIds": [],
+      "candidateMetricConcepts": [],
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-17",
+        "verifiedFromUrls": [
+          "https://www.gender.go.jp/policy/no_violence/e-vaw/data/01.html",
+          "https://www.gender.go.jp/policy/no_violence/e-vaw/data/pdf/2024soudan.pdf",
+          "https://www.gender.go.jp/policy/chihou_renkei/joho/pdf/kaigi/r06/04.pdf",
+          "https://www.gender.go.jp/notice/",
+          "https://www.cao.go.jp/notice/rule.html"
+        ],
+        "notes": "県の行は県設置と市町村設置の全センターの合計: 全国の施設数 317 に福祉事務所 116・児童相談所 11・保健所 14 を含み、47県の施設数・件数の和が全国と一致 (2022〜2024年度)。北海道21・埼玉25か所は県設置の平均 (171÷47) を大きく超える。表に設置主体の列は無い。相談件数は窓口の数と周知に左右され、被害の多さを示さない。利用条件は、男女共同参画局のサイトが内閣府ホームページ利用規約に準拠し、権利表記が無い限り公共データ利用規約 (第1.0版) が適用されると両ページに明記されている (2026-12-17 確認)。"
+      }
+    },
+    {
+      "id": "cfa-after-school-club-status",
+      "sourceId": "cfa-after-school-clubs",
+      "name": "放課後児童クラブの登録児童数・待機児童数（都道府県別）",
+      "description": "都道府県・指定都市・中核市ごとの登録児童数と利用できなかった児童数 (待機児童数)。5月1日現在で、前年の値も載る。",
+      "landingPageUrl": "https://www.cfa.go.jp/policies/kosodateshien/houkago-jidou",
+      "downloadUrl": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/69799c33-85cb-44f6-8c70-08ed3a292ab5/c253a682/20251222_policies_kosodateshien_houkago-jidou_80.pdf",
+      "accessMethods": [
+        "file-download"
+      ],
+      "formats": [
+        "other"
+      ],
+      "geographicLevels": [
+        "prefecture"
+      ],
+      "hasGeometry": false,
+      "coverage": "all-japan",
+      "timeCoverage": "2022〜2025年 (各年5月1日現在)",
+      "updateFrequency": "annual",
+      "latestPublishedAt": "2025-12-23",
+      "license": {
+        "name": "公共データ利用規約 (PDL 1.0)",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.cfa.go.jp/copyright-policy"
+      },
+      "stats47Uses": [
+        "ranking"
+      ],
+      "suggestedCategories": [
+        "socialsecurity"
+      ],
+      "existingMetricKeys": [
+        "after-school-club-waiting-children",
+        "after-school-club-registered-children",
+        "after-school-club-waiting-children-per-100-registered"
+      ],
+      "existingGisDataIds": [],
+      "candidateMetricConcepts": [],
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-17",
+        "verifiedFromUrls": [
+          "https://www.cfa.go.jp/policies/kosodateshien/houkago-jidou",
+          "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/69799c33-85cb-44f6-8c70-08ed3a292ab5/c253a682/20251222_policies_kosodateshien_houkago-jidou_80.pdf",
+          "https://www.cfa.go.jp/copyright-policy"
+        ],
+        "notes": "表の県の行は指定都市・中核市を含まないため、市の値を県へ足した。足した値は、同じ報告書の待機児童マップ (都道府県別・市を含む) と47県すべてで一致する。"
+      }
+    },
+    {
+      "id": "maff-crop-statistics-rice-prefecture",
+      "sourceId": "maff-crop-statistics",
+      "name": "作物統計 収穫量累年統計 水稲 (全国・都道府県別)",
+      "description": "e-Stat「作物統計調査 作況調査 長期累年」の収穫量累年統計 水稲。県ごとに 1 本の .xls (全国の明治16年産〜令和7年産、県の昭和33年産〜令和7年産) で、作付面積 (子実用・ha)・10a 当たり収量 (kg)・収穫量 (子実用・t) と、時期別の予想収量・平年収量・作況指数が並ぶ。令和2年産以降の収穫期は「ふるい目幅1.70mmで選別」と「生産者が使用しているふるい目幅で選別」の 2 列があり、取り込みは 1.70mm の列だけを使う。",
+      "landingPageUrl": "https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/",
+      "downloadUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040433903&fileKind=0",
+      "accessMethods": [
+        "file-download"
+      ],
+      "formats": [
+        "other"
+      ],
+      "geographicLevels": [
+        "prefecture",
+        "national"
+      ],
+      "hasGeometry": false,
+      "coverage": "all-japan",
+      "timeCoverage": "昭和33年産〜令和7年産 (県。取り込みは 2019〜2025 年産)",
+      "updateFrequency": "annual",
+      "license": {
+        "name": "公共データ利用規約 (第1.0版) (PDL1.0。農林水産省ウェブサイトの利用ルール)。e-Stat 掲載分は政府標準利用規約 (第2.0版) 準拠・CC BY 互換",
+        "commercialUse": "allowed",
+        "attributionRequired": true,
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://www.maff.go.jp/j/use/link.html"
+      },
+      "stats47Uses": [
+        "ranking"
+      ],
+      "suggestedCategories": [
+        "agriculture"
+      ],
+      "existingMetricKeys": [
+        "rice-cultivated-area",
+        "rice-yield-per-10a",
+        "rice-harvest-volume"
+      ],
+      "existingGisDataIds": [],
+      "candidateMetricConcepts": [
+        "水稲の作況指数 (県別)",
+        "水稲の主食用作付面積 (県別)"
+      ],
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-17",
+        "verifiedFromUrls": [
+          "https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/",
+          "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00500215&tstat=000001013427&cycle=0&tclass1=000001032288&tclass2=000001034728&tclass3val=0",
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040433903&fileKind=0",
+          "https://www.maff.go.jp/j/use/link.html"
+        ],
+        "notes": "2026-12-17 に全国 1 本・47 県 47 本の .xls を取得して開いた (SHA-256 は packages/ops/src/open-data/ingest-rice-crop.mjs の MANIFEST に固定。全国 400cec506493)。2019 年産の 3 項目 × 47 県は差し替え前の公開値 (e-Stat 0003418934) と全件一致。各年の 47 県の合計は全国の行と丸めの範囲で一致。表の注記は令和2年産からの変更を平年収量・作況指数・平均収量 (生産者が使用するふるい目幅ベース) に限って記し、作付面積 (子実用)・10a 当たり収量・収穫量 (子実用) の 1.70mm の列に変更の注記は無い。"
+      }
     }
   ]
 }

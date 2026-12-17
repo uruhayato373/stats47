@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
@@ -9,6 +9,8 @@ import {
   SLOTS, buildSteps, coveredBySlot, lastOccurrence, notificationText, planRun, planSlot, readRecords, runDailyTask, runSteps,
 } from '../daily-task.mjs';
 import { RECORD_FILE } from '../record.mjs';
+import { readAuthEvents } from '../../measurement/auth-events.mjs';
+import { NOTIFY_FILE } from '../../measurement/auth-notify.mjs';
 import { alertIssues, failedRunsLast24h, formatSummary, ghQueries, groupByWorkflow, localDate, morningSummary, summaryAttention, todoSummary } from '../morning-summary.mjs';
 
 /**
@@ -34,7 +36,7 @@ function seedCovered(root, when) {
 // ---- 枠の選び方 ----
 
 // 意図: 毎日のことは朝の枠 1 つに集めた (2026-12-03)。SNS (Threads・X・予約画像) は投稿方針の整理まで配線から外した。
-test('枠は朝の 1 つだけで、入り直し → 事前確認 → 掃除 → AI 解説の生成 → 要約 の順に回す', () => {
+test('枠は朝の 1 つだけで、入り直し → 事前確認 → 掃除 → 要約 の順に回す', () => {
   assert.deepEqual(SLOTS.map((s) => s.id), ['morning']);
   assert.deepEqual(ids(planRun(at(30, 9, 0), coveredUntil(at(30, 8, 0)))), ['morning']);
   for (const day of [29, 30]) { // 日曜も平日も同じ段
@@ -43,14 +45,15 @@ test('枠は朝の 1 つだけで、入り直し → 事前確認 → 掃除 →
   }
 });
 
-// 意図: cookie の期限だけでは GSC の取得の失敗を見抜けなかった (2026-12-05)。土曜の無人の取得の前日だけ、実際に開いて確かめる。
-test('金曜だけ、事前確認の後に GSC の実ログイン確認を回す', () => {
+// 意図: cookie の期限だけでは取得の失敗を見抜けなかった (2026-12-05・12-12)。土曜の無人の取得の前日だけ、取得と同じ経路で実際に開く。
+// 確認は事前確認 (session-preflight) より先に回す。後だと、確かめた結果がその日の状態と通知に載らない。
+test('金曜だけ、入り直しの代わりに土曜の取得に要るログインを実際に確かめ、その後で状態にまとめる', () => {
   const friday = 27; // 2026-11-27 は金曜
   assert.equal(at(friday, 9, 0).getDay(), 5);
   assert.deepEqual(planRun(at(friday, 9, 0), coveredUntil(at(friday, 8, 0))).steps,
-    ['session-relogin', 'session-preflight', 'gsc-login-probe', 'local-resources', 'morning-summary']);
-  assert.ok(!planRun(at(28, 9, 0), coveredUntil(at(28, 8, 0))).steps.includes('gsc-login-probe'), '土曜は回さない');
-  assert.match(buildSteps(REPO)['gsc-login-probe'].argv.join(' '), /gsc-login-probe\.mjs --notify$/);
+    ['auth-check', 'session-preflight', 'local-resources', 'morning-summary']);
+  assert.ok(!planRun(at(28, 9, 0), coveredUntil(at(28, 8, 0))).steps.includes('auth-check'), '土曜は回さない');
+  assert.match(buildSteps(REPO)['auth-check'].argv.join(' '), /auth-cli\.mjs check$/);
 });
 
 // 意図: 同じログインで何度起こされても (RunAtLoad・手動の kickstart)、回した枠は次の時刻まで回さない。
@@ -194,6 +197,29 @@ test('1 回の実行で記録を 1 行・通知を 1 通出し、失敗と段の
     assert.equal(record.summary.waitingApproval, 3);
     assert.equal(record.notification, notified[0]);
     assert.deepEqual(record.notices, ['保存済みセッション note: 切れている']);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
+// 意図: 通知の失敗は誰にも見えない。記録に残し、出せなかったログインの通知は翌朝もう一度出す。
+test('最後の 1 通を出せたかを記録し、出せなければログインの通知を次の回に出し直す', async () => {
+  const root = tmpRoot();
+  try {
+    const file = join(root, NOTIFY_FILE);
+    mkdirSync(dirname(file), { recursive: true });
+    const now = at(30, 9, 0);
+    const entry = (when) => ({ key: 'k', at: new Date(when).toISOString(), since: '2026-11-20T00:00:00.000Z' });
+    for (const [delivered, expected] of [[false, 'failed'], [true, 'ok']]) {
+      rmSync(join(root, RECORD_FILE), { force: true });
+      writeFileSync(file, JSON.stringify({ note: entry(now.getTime() + 1000), x: entry(now.getTime() - 86400000) }));
+      await runDailyTask({ root, now: () => now, steps: fakeSteps(root), notify: () => delivered, out: () => {} });
+      assert.equal(readAuthEvents(root).at(-1).outcome, expected);
+      const kept = JSON.parse(readFileSync(file, 'utf8'));
+      assert.equal(Date.parse(kept.note.at) === 0, !delivered);
+      assert.equal(kept.note.since, '2026-11-20T00:00:00.000Z');
+      assert.notEqual(Date.parse(kept.x.at), 0, '前の回に届いた通知は出し直さない');
+    }
   } finally {
     rmSync(root, { recursive: true, force: true });
   }

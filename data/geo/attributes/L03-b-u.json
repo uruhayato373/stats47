@@ -1,0 +1,21 @@
+{
+  "dataId": "L03-b-u",
+  "reference": {
+    "pageUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html",
+    "specification": "KS-PS-L03-b-u-v3_1.pdf",
+    "dataVersion": "21",
+    "checkedAt": "2026-12-17",
+    "checkedScope": "データ詳細ページの属性情報の表 (ページ先頭の最新版の表) と、配布ファイルが実際に持つ属性名を照合した。製品仕様書の本文とは照合していない。表に属性名 (shp 属性名) の記載が無い属性や、配布ファイルの属性名と表が一致しない属性は意味を未確認とした"
+  },
+  "featureTypes": [
+    {
+      "key": "(unnamed)",
+      "label": "都市地域土地利用細分メッシュ",
+      "attributes": [
+        { "name": "土地利用種別", "label": "土地利用種別", "displayLabel": "土地利用の区分", "role": "other", "valueType": "code", "codeList": "土地利用種別", "meaning": "当該メッシュにおける土地利用種別 （判読事例集はこちらから）" },
+        { "name": "細分メッシュコード", "label": "細分メッシュコード", "displayLabel": "メッシュコード", "role": "other", "valueType": "other", "meaning": "未確認" },
+        { "name": "衛星写真撮影年月日", "label": "衛星写真撮影年月日", "displayLabel": "衛星写真の撮影日", "role": "other", "valueType": "other", "meaning": "当該メッシュ土地利用種別を判読した衛星写真の撮影年月日" }
+      ]
+    }
+  ]
+}

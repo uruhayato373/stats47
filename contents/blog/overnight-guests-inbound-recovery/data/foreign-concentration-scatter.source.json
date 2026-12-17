@@ -1,0 +1,37 @@
+{
+  "kind": "calculated",
+  "xKey": "total-overnight-guests",
+  "yKey": "calculated",
+  "year": "2024",
+  "inputs": [
+    {
+      "rankingKey": "total-overnight-guests-foreign",
+      "role": "numerator"
+    },
+    {
+      "rankingKey": "total-overnight-guests",
+      "role": "denominator"
+    }
+  ],
+  "formula": "y = 外国人延べ宿泊者数 / 延べ宿泊者数 * 100  [％]",
+  "otherAxisSource": "r2:app/ranking/total-overnight-guests/values.json",
+  "fetchedAt": "2026-08-11T23:17:35.570Z",
+  "restoredFrom": "scatter-restore-from-ssot (session 2026-08-12)",
+  "verifiedBy": "article-title-value-match",
+  "verifiedMatchRate": {
+    "x": 1,
+    "y": 1
+  },
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug overnight-guests-inbound-recovery --keys total-overnight-guests-foreign,total-overnight-guests,total-overnight-guests --data-name foreign-concentration-scatter",
+  "axes": {
+    "x": {
+      "metricKey": "total-overnight-guests",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "year": "2024年",
+      "proof": "manifest"
+    }
+  }
+}

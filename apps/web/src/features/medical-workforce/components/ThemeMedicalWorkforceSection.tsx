@@ -5,7 +5,7 @@ import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 
 import { parseMedicalWorkforceSnapshot } from '../lib/medical-workforce-snapshot';
 
-import { ThemeMedicalWorkforceClient } from './ThemeMedicalWorkforceClient';
+import { ThemeMedicalWorkforceClientLazy } from './ThemeMedicalWorkforceClientLazy';
 
 export async function ThemeMedicalWorkforceSection() {
   const raw = await fetchFromR2AsJson<unknown>(
@@ -20,5 +20,5 @@ export async function ThemeMedicalWorkforceSection() {
         </p>
       </ChartPanel>
     );
-  return <ThemeMedicalWorkforceClient snapshot={snapshot} />;
+  return <ThemeMedicalWorkforceClientLazy snapshot={snapshot} />;
 }

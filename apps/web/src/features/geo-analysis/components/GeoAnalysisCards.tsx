@@ -126,7 +126,7 @@ export async function GeoAnalysisCards({ previewFootnote }: GeoAnalysisCardsProp
                   <h4 className="text-base font-bold group-hover:text-primary">
                     {GEO_HOME_ANALYSIS_LABELS[analysis.slug]}
                   </h4>
-                  <p className="mt-1 line-clamp-2 text-sm leading-relaxed text-muted-foreground">
+                  <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
                     {analysis.question}
                   </p>
                 </div>

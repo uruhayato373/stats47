@@ -9,7 +9,7 @@ import {
   TOURISM_SEASONALITY_SNAPSHOT_KEY,
 } from '../lib/tourism-seasonality-snapshot';
 
-import { ThemeTourismSeasonalityClient } from './ThemeTourismSeasonalityClient';
+import { ThemeTourismSeasonalityClientLazy } from './ThemeTourismSeasonalityClientLazy';
 
 export async function ThemeTourismSeasonalitySection() {
   const raw = await fetchFromR2AsJson<unknown>(
@@ -37,7 +37,7 @@ export async function ThemeTourismSeasonalitySection() {
   }
 
   return (
-    <ThemeTourismSeasonalityClient
+    <ThemeTourismSeasonalityClientLazy
       snapshot={snapshot}
       notes={[...definition.notes]}
     />

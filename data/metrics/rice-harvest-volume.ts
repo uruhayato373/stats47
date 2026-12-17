@@ -7,19 +7,39 @@ export const riceHarvestVolume: MetricConfig = {
   "subtitle": "水稲（子実用）の収穫量",
   "unit": "t",
   "category": "agriculture",
+  "note": "農林水産省「作物統計」収穫量累年統計（水稲）の都道府県別の値。年は年産（収穫年の暦年）。水稲（子実用）は青刈り（飼料用米・WCS用稲等）を除く。10a当たり収量・収穫量は1.70mmのふるい目幅で選別した玄米の値で、令和2年産以降も同じ基準の列を使う（令和2年産から生産者が使用するふるい目幅ベースになったのは平年収量・作況指数・平均収量で、本指標の列ではない）。",
   "source": {
-    "kind": "estat",
-    "statsDataId": "0003418934",
-    "cdCat01": "120",
+    "kind": "external",
+    "fetcherKey": "manual",
+    "config": {
+      "source": {
+        "name": "農林水産省「作物統計」収穫量累年統計 水稲（都道府県別）",
+        "url": "https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/",
+        "license": "公共データ利用規約（第1.0版）(https://www.maff.go.jp/j/use/link.html)。出典を明記しstats47が抽出。e-Statの公開ページは政府標準利用規約（第2.0版）準拠（CC BY互換）。"
+      },
+      "description": "水稲の収穫量累年統計（都道府県別Excel）の「収穫量（子実用）」の列（t）。2019〜2025年産の47都道府県。",
+      "provenance": {
+        "publicationIndexUrl": "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00500215&tstat=000001013427&cycle=0&tclass1=000001032288&tclass2=000001034728&tclass3val=0",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040433915&fileKind=0",
+        "table": "収穫量累年統計 水稲（県ごとの.xls。全国 000040433903・北海道 000040433904・沖縄 000040433914・青森 000040433915・岩手〜鹿児島 000040434136〜000040434179）",
+        "valueColumn": "「収穫量（子実用）」の列（t）。令和2年産以降の収穫期のうち「ふるい目幅1.70mmで選別」の列",
+        "dataYear": "2019〜2025年産（令和元年産〜令和7年産、2026-03-30公表の確報）",
+        "accessedAt": "2026-12-17",
+        "extraction": "県ごとの.xls 47本と全国の.xls 1本を取得し、packages/ops/src/open-data/ingest-rice-crop.mjs が見出し行の文言で列を確かめて値を取り出す（SHA-256 を固定）。",
+        "verification": "2019年産は差し替え前の公開値（e-Stat 0003418934）と47県すべて一致。各年の47県の合計が全国の行と丸めの範囲で一致し、作付面積×10a当たり収量が収穫量と丸めの範囲で合うことを取り込みが毎回検査する。",
+        "restore": "node --import tsx packages/ops/src/open-data/ingest-rice-crop.mjs --download <dir> を実行後、--src-dir <dir> --write-local --out /tmp/rice-crop.json（取得物はSHA-256で照合）"
+      }
+    },
     "displayName": "作物統計調査",
-    "url": "https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/",
+    "url": "https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/"
   },
+  "surveyId": "crop-statistics",
   "entities": [
     "prefecture",
   ],
   "years": {
     "from": 2019,
-    "to": 2019,
+    "to": 2025,
   },
   "yearFormat": "calendar",
   "visualization": {

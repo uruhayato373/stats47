@@ -13,6 +13,8 @@ import { ValueTable } from '@/components/surface';
 
 import { navSurfaceProps } from '@/lib/analytics/events';
 
+import { toGeoReaderTerms } from '../lib/geo-cross-analysis';
+
 import type { GeoAnalysisSnapshot } from '@stats47/gis';
 export function snowNationalValues(
   snapshot: GeoAnalysisSnapshot
@@ -75,7 +77,7 @@ export function GeoSnowDesignationSummary({
           source={SNOW_DESIGNATION_SOURCE.snow.title}
           sourceLink={SNOW_DESIGNATION_SOURCE.snow.pageUrl}
           sourceLinks={[{ label: '人口メッシュの出典', url: SNOW_DESIGNATION_SOURCE.population.pageUrl }]}
-          annotation={SNOW_DESIGNATION_SOURCE.notes}
+          annotation={SNOW_DESIGNATION_SOURCE.notes.map(toGeoReaderTerms)}
         />
       }
     >

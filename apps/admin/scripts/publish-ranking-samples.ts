@@ -62,7 +62,7 @@ async function main() {
     'packages/types/src/color-classification.ts', 'packages/types/src/numeric-ticks.ts', 'packages/types/src/color-encoding.ts',
     'packages/types/src/color-scheme.ts', `${datasetDir('metrics.definitions')}/defaults/presentation.ts`,
     'packages/svg-builder/src/shared/axis.ts', 'packages/svg-builder/src/charts/choropleth.ts',
-    'packages/svg-builder/src/charts/line.ts', 'packages/svg-builder/src/charts/stacked-bar.ts',
+    'packages/svg-builder/src/charts/line.ts',
     'packages/svg-builder/src/tables/ranking-table.ts', 'packages/svg-builder/src/shared/text-metrics.ts',
     'packages/svg-builder/src/shared/stats-schema.ts', 'packages/svg-builder/src/shared/theme.ts',
     'packages/svg-builder/src/shared/color.ts', 'packages/svg-builder/src/shared/layout.ts',

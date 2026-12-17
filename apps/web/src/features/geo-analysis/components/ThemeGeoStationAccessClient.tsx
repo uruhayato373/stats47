@@ -76,7 +76,7 @@ export function ThemeGeoStationAccessClient({
               sourceDetail="国土数値情報をもとにstats47が空間演算・集計。原典の初回取得日時は未記録です。対象版と検証記録は分析詳細で確認できます。"
               annotation={[
                 '道路網・高低差・運行本数は含みません。バス圏、医療施設への距離、国が定義する交通空白を示す値ではありません。',
-                `県別の途中データと集計を照合済み（${manifest.quality.conservationChecks}/47県）。`,
+                `県別の途中データと集計を照合し、${manifest.quality.conservationChecks}県で合計が一致することを確認しました。`,
               ]}
             />
           }

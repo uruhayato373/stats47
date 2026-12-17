@@ -493,7 +493,26 @@ function reviewHandoffs(cards, { agents, ledgerItems, quarantined, all = false }
   return rows.sort((a, b) => TIER_ORDER[a.tier] - TIER_ORDER[b.tier] || a.line - b.line);
 }
 
+/** `npm run backlog` が足す、日付つきの行 */
+const CHANGE_LINE = /^- \*\*(?:観測|変更) \((\d{4}-\d{2}-\d{2})\)\*\*/gm;
+
+/**
+ * 無人の処理が前回「ここでは着手できない」と記録したまま、カードに動きが無いときの理由。動きがあれば null。
+ * skipped・deferred は失敗に数えないので隔離されず、並び順も変わらない。これが無いと、閉じられない先頭の 2 枚を
+ * 毎週選び続ける (2026-11-28〜12-13 の 3 回で解消 0 件)。
+ * @param {{body?:string}} card
+ * @param {{attempts?:Array<{at:string,outcome:string,failReason?:string}>}|undefined} ledgerItem
+ */
+function autoDeadEnd(card, ledgerItem) {
+  const last = ledgerItem?.attempts?.at(-1);
+  if (!last || !['skipped', 'deferred'].includes(last.outcome)) return null;
+  const on = String(last.at).slice(0, 10);
+  const changed = [...String(card.body ?? '').matchAll(CHANGE_LINE)].some((m) => m[1] > on);
+  return changed ? null : `${on} に着手できないと記録 (${last.failReason ?? '理由未記録'})。その後カードに変更が無い`;
+}
+
 module.exports = {
+  autoDeadEnd,
   TIER,
   TODO_DIR,
   TODO_LAYER_FILES,

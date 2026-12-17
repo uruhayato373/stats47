@@ -121,9 +121,9 @@ assertDatasetShape("revenue.authenticated-history", history);
 writeFileSync(historyPath, JSON.stringify(history, null, 2) + '\n');
 const lines = ['認証付き計測の最新試行。生データと認証状態は暗号化したprivate R2に保存。', '',
   '| 対象 | 収集範囲 | 状態 | 次の操作 |', '|---|---|---|---|',
-  ...sources.map(s => `| ${s.source} | ${s.capability} | ${s.status} | ${s.code === 'auth_required' || s.code === 'session_missing' ? `Mac で${s.source}に入り直す (${s.source === 'gsc' ? 'google-admin/cli.mjs login のあと、その Chrome を閉じる' : `refresh-session.mjs ${s.source} --wait-human`})。そのあと bash scripts/scheduled/measurement-session-refresh.sh で取り直す` : s.code ?? (s.knownIncomplete ? `既知の欠け (${s.knownIncomplete.code}・${s.knownIncomplete.missingRows} 件・値は null のまま)` : null) ?? s.remaining ?? 'なし'} |`),
+  ...sources.map(s => `| ${s.source} | ${s.capability} | ${s.status} | ${s.code === 'auth_required' || s.code === 'session_missing' ? `Mac で npm run auth:recover -- ${s.source} を実行する (本人が入り直すと、確認と取り直しまで続く)` : s.code ?? (s.knownIncomplete ? `既知の欠け (${s.knownIncomplete.code}・${s.knownIncomplete.missingRows} 件・値は null のまま)` : null) ?? s.remaining ?? 'なし'} |`),
   ...(sources.some(s => s.source === 'kdp' && s.code === 'auth_required')
-    ? ['', 'KDP: 本棚とReportsの両方を本人が認証する (--wait-human は Reports の認証まで待つ)。入り直した直後の取得で再び認証を要求された場合、再ログインを反復せず停止し、private証跡の確定画面と実行環境を調査する。古いstateの再exportは認証復旧ではない。'] : []),
+    ? ['', 'KDP: 本棚とReportsの両方を本人が認証する (npm run auth:recover -- kdp は Reports の認証まで待つ)。入り直した直後の取得で再び認証を要求された場合、再ログインを反復せず停止し、private証跡の確定画面と実行環境を調査する。古いstateの再exportは認証復旧ではない。'] : []),
   ...(sources.some(s => s.inventoryAvailable) ? ['', 'note: 検証済みの記事棚卸しだけ利用可能（restore.mjs note --inventory-only）。欠測はnull、全件KPI・効果判定には利用不可。通常の復元と成功判定は緩和しない。'] : []),
   ...(salesLedger ? ['', salesLedger.status === 'failed'
     ? `販売台帳 (KDP ${salesLedger.month}): 書き込み失敗 (${salesLedger.code})。台帳は変更していない。`

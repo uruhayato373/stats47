@@ -106,7 +106,7 @@ test("主張が無い分析と、値が出力に無い主張は止める", () =>
 });
 
 const reviewed = (over = {}) => ({ ...analysis, stage: "reviewed", refutation: { summarySha256: "s".repeat(64), checks: [{ claim: "c", verdict: "holds" }] }, ...over });
-const reviewedRun = (over = {}) => run({ analysis: reviewed(), figures: [{ id: "figure:a", reads: "読む" }], article: "規模と生産性 ![図](data/a.svg)", review: `verdict: PASS\narticleSha256: ${"a".repeat(64)}`, hashes: { article: "a".repeat(64), summary: "s".repeat(64) }, ...over });
+const reviewedRun = (over = {}) => run({ analysis: reviewed(), figures: [{ id: "figure:a", reads: "読む", chart: { rows: "none" } }], article: "規模と生産性 ![図](data/a.svg)", review: `verdict: PASS\narticleSha256: ${"a".repeat(64)}`, hashes: { article: "a".repeat(64), summary: "s".repeat(64) }, ...over });
 
 test("反証と審査が今の本文と出力に結びついていれば通る", () => {
   assert.deepEqual(reviewedRun(), []);
@@ -185,8 +185,22 @@ test("FIG-SPLIT-ROWS: 単位が違う、行が違う、別の分析の図は分�
 
 test("図の形の規則は棒の型だけに掛かる (散布図・chart 未定義は対象外)", () => {
   const scatter = { id: "figure:s", analysis: "analysis:a", template: "scatter", reads: "読む", chart: { rows: "groups", unit: "％" } };
+  assert.deepEqual(figureRun([scatter], rowsOf(1)), []);
+});
+
+test("FIG-NO-CHART: chart の無い図は検査から外れるので台帳に載せない", () => {
   const noChart = { id: "figure:n", analysis: "analysis:a", template: "grouped-bar", reads: "読む" };
-  assert.deepEqual(figureRun([scatter, noChart], rowsOf(1)), []);
+  const errors = figureRun([noChart], rowsOf(1));
+  assert.ok(errors.some((e) => e.startsWith("FIG-NO-CHART") && e.includes("figure:n")));
+  // 図の工程の手前では求めない
+  assert.deepEqual(run({ analysis: { ...analysis, stage: "viewpoints" }, figures: [noChart] }), []);
+});
+
+test("FIG-UNKNOWN-CLAIM: supports は分析の主張の値を指す。複数の主張を支えてよい", () => {
+  const ok = barFigure("figure:s", { rows: "groups" });
+  assert.deepEqual(figureRun([{ ...ok, supports: ["other"] }], rowsOf(2)), []);
+  const errors = figureRun([{ ...ok, supports: ["other", "missing.path"] }], rowsOf(2));
+  assert.ok(errors.some((e) => e.startsWith("FIG-UNKNOWN-CLAIM") && e.includes("missing.path")));
 });
 
 test("図の形は図の工程に入ってから見る", () => {

@@ -1,0 +1,20 @@
+{
+  "$comment": "critic の指摘の型 (.claude/config/critic-finding-types.json) ごとに、機械の gate があるか、無いなら理由を残す台帳 (CRITIC-PATTERN-RECUR-01、2026-12-17)。型を足したらここにも足す (critic-finding-gates.test.mjs が漏れを止める)。gate の欄は packages/ops/src/blog/ 以下の実在ファイルだけを書く。",
+  "types": {
+    "value": { "gate": "partial", "files": ["lint/article-factual-check.mjs", "lint/paren-number-lint.mjs"], "note": "県別の順位・値と相関係数・相関の強さの語は照合する。期間をまたぐ数え上げ・集合の比較は文の意味が要るので critic と規約" },
+    "year": { "gate": "yes", "files": ["lint/figure-year-lint.mjs", "lint/title-year-lint.mjs"], "note": "FIGURE_YEAR_MISMATCH と題の年の混在を blocker にしている" },
+    "definition": { "gate": "partial", "files": ["lint/metric-name-lint.mjs"], "note": "上位語の指標名と極値の基準年は見る。分母・対象・名目と実質の取り違えは指標定義シートの意味を読むので規約と critic" },
+    "source": { "gate": "yes", "files": ["lint/stats-table-id-lint.mjs"], "note": "統計表 ID の取り違えは blocker。製品・料金の断定は外部の事実で、機械では確かめられない" },
+    "causal": { "gate": "none", "reason": "原因を言い切っているかは文の意味を読まないと判定できず、形だけの検査は公開済み記事で誤検知が出る。規約 (blog-quality-standards.md 2026-11-23) と critic の観点で扱う" },
+    "correlation": { "gate": "yes", "files": ["lint/article-factual-check.mjs"], "note": "相関係数の値・点数・強さの語を散布図の source.json と照合する。向きと外れ値の扱いは critic" },
+    "region": { "gate": "yes", "files": ["lint/region-claim-lint.mjs"], "note": "県の所属と端の主張を見る。束ねた地方の平均が高いかは見ない" },
+    "related-link": { "gate": "yes", "files": ["lint/related-link-lint.mjs"], "note": "RELATED_LINK_NO_OVERLAP / RELATED_LINK_STALE_TITLE を blocker にしている" },
+    "title-promise": { "gate": "partial", "files": ["lint/title-promise-lint.mjs"], "note": "「なぜ」に答えが無い形などを見る。答えが仮説にとどまるかは意味の判定" },
+    "chart-text": { "gate": "partial", "files": ["lint/figure-year-lint.mjs", "lint/map-value-match.mjs"], "note": "図と本文の年・地図の値を照合する。「唯一」「どちらも」が図の全項目に当たるかは意味の判定" },
+    "code": { "gate": "none", "reason": "手順解説のコードの実行可否は記事ごとの環境に依り、形では判定できない。該当が 2 本の少数型で critic に任せる" },
+    "structure": { "gate": "yes", "files": ["lint/article-structure-lint.mjs"], "note": "連続 callout・出典リンクの位置を見る。同じ事実の節をまたぐ繰り返しは意味の判定" },
+    "style": { "gate": "partial", "files": ["lint/paren-number-lint.mjs"], "note": "括弧内の値と常体の混在を見る。割合の差の ％ 表記は増減率と形で区別できず規約と critic" },
+    "reader-value": { "gate": "none", "reason": "読者の問いに答えているか・分析が浅いかは意味の判定で、機械の検査では測れない。規約 (2026-11-23) と critic の観点" },
+    "other": { "gate": "none", "reason": "型が決まらない指摘の受け皿なので gate を持たない。digest も起票しない" }
+  }
+}

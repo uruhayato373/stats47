@@ -1,7 +1,7 @@
 /**
  * Cloudflare 日次 digest 更新スクリプト
  *
- * data/cloudflare/snapshots/YYYY-MM-DD.json を読み、
+ * data/cloudflare/live/snapshots/YYYY-MM-DD.json (R2 の写し) を読み、
  * 以下を更新する:
  *   - data/cloudflare/history.csv : 日次 append-only 履歴
  *   - data/cloudflare/LATEST.md   : 人間向け最新サマリ + 前日比
@@ -18,7 +18,8 @@ import { renderMarkdown as renderRouteCpu } from "../../../packages/ops/src/clou
 
 const PROJECT_ROOT = resolve(fileURLToPath(import.meta.url), "..", "..", "..", "..");
 const STATE_DIR = join(PROJECT_ROOT, datasetDir("cloudflare.cost-snapshots"));
-const SNAPSHOTS_DIR = join(STATE_DIR, "snapshots");
+// 日次の生 JSON は git 管理外の data/cloudflare/live/snapshots/ (正本は R2 state/cloudflare/snapshots/。npm run state:pull -- cloudflare/snapshots)
+const SNAPSHOTS_DIR = join(PROJECT_ROOT, datasetDir("cloudflare.snapshots"));
 const HISTORY_CSV = join(STATE_DIR, "history.csv");
 const LATEST_MD = join(STATE_DIR, "LATEST.md");
 
@@ -63,13 +64,25 @@ function loadHistory() {
   return lines.slice(1); // skip header
 }
 
+/**
+ * 既存の行 (date が先頭列) に、手元にある snapshot の行を日付で上書き・追加し、日付昇順に並べる。
+ * 生 JSON は R2 にあって取れた分しか手元に無いので、snapshot の無い日の既存の行は消さない。
+ * @param {string[]} existingRows @param {Map<string, string>} snapshotRows 日付 → 行
+ */
+export function mergeHistoryRows(existingRows, snapshotRows) {
+  const byDate = new Map();
+  for (const row of existingRows) byDate.set(row.split(",")[0], row);
+  for (const [date, row] of snapshotRows) byDate.set(date, row);
+  return [...byDate.keys()].sort().map((date) => byDate.get(date));
+}
+
 function rebuildHistory() {
-  const dates = listSnapshotDates();
-  const rows = [HEADER];
-  for (const d of dates) {
+  const snapshotRows = new Map();
+  for (const d of listSnapshotDates()) {
     const s = loadSnapshot(d);
-    if (s) rows.push(toCsvRow(s));
+    if (s) snapshotRows.set(d, toCsvRow(s));
   }
+  const rows = [HEADER, ...mergeHistoryRows(loadHistory(), snapshotRows)];
   writeFileSync(HISTORY_CSV, rows.join("\n") + "\n");
 }
 
@@ -181,11 +194,11 @@ function writeLatest() {
   writeFileSync(LATEST_MD, lines.join("\n") + "\n");
 }
 
-function main() {
+export function main() {
   rebuildHistory();
   writeLatest();
   console.log(`✅ Updated ${HISTORY_CSV}`);
   console.log(`✅ Updated ${LATEST_MD}`);
 }
 
-main();
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();

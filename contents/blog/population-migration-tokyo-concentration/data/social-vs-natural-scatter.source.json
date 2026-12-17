@@ -1,0 +1,51 @@
+{
+  "kind": "scatter",
+  "xKey": "social-increase-rate",
+  "yKey": "population-growth-rate",
+  "year": "x:2019/y:2024",
+  "xSource": "r2:app/ranking/social-increase-rate/values.json",
+  "ySource": "r2:app/ranking/population-growth-rate/values.json",
+  "verifiedBy": "article-link+axis-range",
+  "note": "記事 /ranking/ リンク key を SSOT値域で x/y 軸に割当 (著者由来=信頼)。x/y は元SVGの軸目盛レンジ適合で決定。点値照合不可のため verifiedMatchRate なし。",
+  "rangeVerification": {
+    "x": {
+      "svgRange": [
+        -4,
+        8
+      ],
+      "ssotRange": [
+        -4.8,
+        8.2
+      ],
+      "scale": 1,
+      "cov": 0.923
+    },
+    "y": {
+      "svgRange": [
+        -16,
+        0
+      ],
+      "ssotRange": [
+        -18.7,
+        6.6
+      ],
+      "scale": 1,
+      "cov": 0.632
+    }
+  },
+  "restoredFrom": "restore-scatter-from-svg.mjs",
+  "restore": "node .claude/scripts/blog/restore-scatter-from-svg.mjs --base population-migration-tokyo-concentration/social-vs-natural-scatter --apply",
+  "fetchedAt": "2026-06-20T22:22:33.822Z",
+  "axes": {
+    "x": {
+      "metricKey": "social-increase-rate",
+      "year": "2019年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "population-growth-rate",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

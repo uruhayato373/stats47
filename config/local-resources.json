@@ -264,10 +264,6 @@
       "ageDays": 7
     },
     {
-      "path": ".local/image-cache",
-      "ageDays": 30
-    },
-    {
       "path": ".local/content-products",
       "ageDays": 30
     },
@@ -544,6 +540,8 @@
       "kind": "state",
       "why": "保存済みセッションの日次の事前確認の最新結果 (session-preflight.sh が上書き。管理画面 /ops/auth が読む)"
     },
+    { "pattern": "measurement-pending.json", "kind": "state", "why": "認証付き計測の記録が commit か push の手前で止まっている目印 (専用 clone の中。collect-run.mjs)。反映が終わると消える。消すと続きからの反映ができなくなる" },
+    { "pattern": "clone.lock", "kind": "state", "why": "定期実行専用の clone を 1 つの処理だけが使うための鍵 (scripts/scheduled/_common.sh)。処理が終わると消える" },
     { "pattern": "slack-notify", "kind": "state", "why": "Slack へ送った通知のキー (notify-slack.mjs)。消えても同じ通知が 1 回重なるだけ" },
     {
       "pattern": "daily-task",

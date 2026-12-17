@@ -226,7 +226,7 @@ export function extractHeritageStaff(text){
   const match=line.trim().match(/^([^\d]+?)\s+([\d,]+)\s+(.*)$/);if(!match)continue;
   const name=compact(match[1]);const p=prefectures.find(p=>shortName(p.prefName)===name);if(!p&&name!=='合計')continue;
   const tokens=(match[2]+' '+match[3]).trim().split(/\s+/);assert.equal(tokens.length,24);const values=tokens.map((t,i)=>i===10?null:i===13?num(t.replace('%','')):Number(t.replaceAll(',','')));assert.equal(tokens[10],'/');
-  for(const [parts,t]of [[[0,2,4],6],[[1,3,5],7],[[6,7],8],[[14,16,18],20],[[15,17,19],21],[[20,21],22],[[8,22],23]])assert.equal(parts.reduce((s,i)=>s+values[i],0),values[t]);
+  for(const [parts,t]of /** @type {[number[], number][]} */ ([[[0,2,4],6],[[1,3,5],7],[[6,7],8],[[14,16,18],20],[[15,17,19],21],[[20,21],22],[[8,22],23]]))assert.equal(parts.reduce((s,i)=>s+values[i],0),values[t]);
   if(!p){national=values[23];continue;}assert.ok(!m.has(p.prefName));m.set(p.prefName,{values:{'buried-cultural-property-specialist-count':values[23]},prefectureStaff:values[8],municipalStaff:values[22],sourceLine:line.trim()});
  }
  const rows=rowsFromMap(m);assert.equal(national,5571);assert.equal(rows.reduce((s,r)=>s+r.values['buried-cultural-property-specialist-count'],0),national);

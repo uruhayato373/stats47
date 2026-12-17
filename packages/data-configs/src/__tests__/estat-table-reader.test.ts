@@ -192,6 +192,25 @@ describe("verified table source selection (offline)", () => {
       expect(f.get).toHaveBeenCalledTimes(3); // manifest + two slices, cached on reuse
     });
   });
+  it("a prefecture-only supplement is not applied to the city fetch, and its own valueScale is applied", async () => {
+    const f = fixture([row("08", "30"), row("12", "25000", { "@time": "2021000000" })]);
+    const base = listAllMetrics().find((m) => m.key === "nurse-annual-income")!;
+    const config = {
+      ...base,
+      source: { ...source, valueScale: 0.1 },
+      supplementalSources: [{ years: [2021], source: { ...source, cdTab: "12" }, valueScale: 0.0001, entities: ["prefecture" as const], reason: "offline fixture" }],
+    };
+    await withSnapshotReader(f.reader, async () => {
+      const fetched = await fetchEstatData("", source);
+      const cache = new Map();
+      const pref = await applySupplements("", config, fetched, cache, [], "prefecture");
+      expect(pref.values.map((v) => v.$)).toEqual(["30", "25"]); // 25000 円 × (0.0001/0.1)。shape が主の 0.1 を掛けて 2.5 万円
+      const notes: string[] = [];
+      const city = await applySupplements("", config, fetched, cache, notes, "city");
+      expect(city.values.map((v) => v.$)).toEqual(["30"]);
+      expect(notes).toEqual([]);
+    });
+  });
   it("cdCat03–05 and comma-separated codes are filtered inside a shallow slice", async () => {
     const common = { "@cat03": "a", "@cat04": "b", "@cat05": "c" };
     const f = fixture([row("08", "1", common), row("08", "2", { ...common, "@cat05": "d" }), row("08", "3", { ...common, "@cat04": "other" })]);

@@ -1,7 +1,6 @@
+import { ChartLegend } from '@stats47/components';
 import { fireEvent, render, screen } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
-
-import { ChartLegend } from '../ChartLegend';
 
 const items = [
   { key: 'a', label: '拠点空港', color: 'hsl(var(--chart-3))', value: '4 か所' },

@@ -1,6 +1,6 @@
 ---
 name: project-page-quality-ui-review
-description: 週次ページ品質監査は全URL静的+代表URL7幅スクショ+Claude確認。生データはR2 state/page-quality/ (git禁止)。SNS予約画像はMac launchdで週次確認
+description: 週次ページ品質監査は全URL静的+代表URL7幅スクショ+Claude確認。生データはR2 state/page-quality/ (git禁止)。SNS予約画像はMacの毎日のタスクの週次の枠で確認
 metadata:
   node_type: memory
   type: project
@@ -16,7 +16,7 @@ metadata:
 - **生データは R2 `state/page-quality/` に置き git に入れない。** 初回完了時に 10MB の latest.json と同内容の
   snapshot が git に書き戻され、リポジトリ衛生の 1MB 上限を超えた。ローカルは `npm run state:pull -- page-quality`。
 - 通知: 新しい UI 違反と agent 指摘 → `ui-review-alert` Issue、肥大化/重複 error → `page-quality-alert` Issue。
-- SNS 予約画像の週次確認は **CI ではなく Mac の launchd** (`com.stats47.sns-image-review`、日曜 07:30)。
+- SNS 予約画像の週次確認 (`scripts/scheduled/sns-image-review.sh`) は **CI ではなく Mac で動かす**設計だが、旧 launchd `com.stats47.sns-image-review` (日曜 07:30) は 2026-12-03 に外れ、SNS 停止中なので日次タスク `stats47-daily` の配線にも無い (再開手順は `.claude/rules/sns-content-standards.md` §5.6)。
   X/Threads の画像は `.local/r2/sns/` にしか無い (R2 に上がっているのは Instagram だけ) ため。
 
 **Why:** agent の確認は機械検査で拾えない実害を初回から見つけた (CARTO 地図タイルの「API KEY REQUIRED」透かし、

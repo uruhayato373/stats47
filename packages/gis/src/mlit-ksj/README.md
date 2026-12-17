@@ -51,7 +51,7 @@ ZIPは公式配布名のまま一時領域へ保存し、実行はリポジト�
 出典URL・元ZIP SHA・出力SHA・地物数は `app/geo/datasets/<ID>/repair.json` に記録する。
 R2への転送はこのスクリプトでは行わない。
 
-P04の属性対応は `property-map.ts` が正典。施設名は002、分類は001、診療科目は004〜006、
+P04の属性対応は属性の台帳 `data/geo/attributes/P04.json` の `distributedName` が正典 (`property-map.ts` は台帳から引くだけ)。施設名は002、分類は001、診療科目は004〜006、
 開設者分類は007、病床数は008であり、診療科目を県コードとして扱わない。
 C28/07のDBFはCP932。N08/21では公式GeoJSONとDBFの備考1件が途中で切れているため、
 同梱UTF-8 GMLの関係ID・設置期間・変遷IDを照合して復元する。ZIPのSHAが変われば停止する。
@@ -176,9 +176,9 @@ R2成果物・provenanceを検証し、原典の公式URL（洪水は下記R2原
 packages/gis/src/mlit-ksj/
 ├── types.ts           # KsjCodeConfig, KsjResolvedDataset, KsjPipelineOptions 等の型定義
 ├── datasets.ts        # 台帳 geo.ksj-datasets の読み込み口 (登録データセットのメタ + ranking 定義)
-├── registry.ts        # KSJ_CODE_CONFIG: 技術設定のみ (downloadUrlPattern/propertyMap/simplifyOptions)
+├── registry.ts        # KSJ_CODE_CONFIG: 技術設定のみ (downloadUrlPattern/geojsonDirInZip/simplifyOptions/shapefileEncoding)。属性名の付け替えと県の帰属は属性の台帳
 ├── license-policy.ts  # 台帳 geo.ksj-license-policy の読み込み口。元データ公開 / 商用成果物 / 公開構造化データのfail-closed判定
-├── property-map.ts    # KSJ 属性コード → 人間可読名マッピング（N02_001 → railwayType）
+├── property-map.ts    # 属性名の付け替え (N02_001 → railwayType) を属性の台帳 (data/geo/attributes) の distributedName から引く
 ├── r2-path.ts         # R2 保存パス構築
 ├── downloader.ts      # zip ダウンロード・GeoJSON/Shapefile 抽出
 ├── mesh-discovery.ts  # 公式詳細ページから配布1次メッシュコードを決定的に抽出
@@ -222,10 +222,10 @@ packages/gis/src/mlit-ksj/
    - 取得状態やfile_countは書かない（実R2一覧からカタログ生成時に導出）
 
 2. **registry.ts (`KSJ_CODE_CONFIG`) に技術設定を追加**:
-   - `dataId`, `downloadUrlPattern`, `geojsonDirInZip`, `propertyMap`, `simplifyOptions`（省略可）
+   - `dataId`, `downloadUrlPattern`, `geojsonDirInZip`, `simplifyOptions`（省略可）, `shapefileEncoding`（省略可）
    - URL パターンは https://jpksj-api.kmproj.com/datasets/{ID}.json で確認可能
 
-3. **property-map.ts** にプロパティマッピングを追加（任意）:
+3. **属性の台帳 `data/geo/attributes/<dataId>.json`** に属性を足す（属性名の付け替えは `distributedName`、県の帰属は役割 `prefecture`＋`prefectureKind`。取り込み後に `data/geo/attribute-inventory.json` と突き合わせる）:
    - 属性定義の参照: https://nlftp.mlit.go.jp/ksj/gml/codelist/shape_property_table2.xlsx
 
 4. **パイプライン実行**（取得状態はR2実体から後で導出する）:

@@ -28,6 +28,9 @@ import { adultSandalsConsumptionExpenditure } from "../../../data/metrics/adult-
 import { adultSandalsConsumptionQuantity } from "../../../data/metrics/adult-sandals-consumption-quantity";
 import { adultSneakersConsumptionExpenditure } from "../../../data/metrics/adult-sneakers-consumption-expenditure";
 import { adultSneakersConsumptionQuantity } from "../../../data/metrics/adult-sneakers-consumption-quantity";
+import { afterSchoolClubRegisteredChildren } from "../../../data/metrics/after-school-club-registered-children";
+import { afterSchoolClubWaitingChildrenPer100Registered } from "../../../data/metrics/after-school-club-waiting-children-per-100-registered";
+import { afterSchoolClubWaitingChildren } from "../../../data/metrics/after-school-club-waiting-children";
 import { ageAdjustedDeathRateFemaleH27Per1000 } from "../../../data/metrics/age-adjusted-death-rate-female-h27-per-1000";
 import { ageAdjustedDeathRateFemaleS60Per1000 } from "../../../data/metrics/age-adjusted-death-rate-female-s60-per-1000";
 import { ageAdjustedDeathRateMaleH27Per1000 } from "../../../data/metrics/age-adjusted-death-rate-male-h27-per-1000";
@@ -136,6 +139,7 @@ import { averageHeightMiddleSchoolSecondGradeFemale } from "../../../data/metric
 import { averageHeightMiddleSchoolSecondGradeMale } from "../../../data/metrics/average-height-middle-school-second-grade-male";
 import { averageHeightPrimarySchoolFifthGradeFemale } from "../../../data/metrics/average-height-primary-school-fifth-grade-female";
 import { averageHeightPrimarySchoolFifthGradeMale } from "../../../data/metrics/average-height-primary-school-fifth-grade-male";
+import { averageJobTenure } from "../../../data/metrics/average-job-tenure";
 import { averageLengthOfStay } from "../../../data/metrics/average-length-of-stay";
 import { averageLifeExpectancyFemale20 } from "../../../data/metrics/average-life-expectancy-female-20";
 import { averageLifeExpectancyFemale65 } from "../../../data/metrics/average-life-expectancy-female-65";
@@ -641,6 +645,8 @@ import { domesticPackageTourConsumptionExpenditure } from "../../../data/metrics
 import { domesticServicesGroupConsumptionExpenditure } from "../../../data/metrics/domestic-services-group-consumption-expenditure";
 import { domesticStudentRemittanceConsumptionExpenditure } from "../../../data/metrics/domestic-student-remittance-consumption-expenditure";
 import { domesticTravelConsumptionByDestination } from "../../../data/metrics/domestic-travel-consumption-by-destination";
+import { domesticViolenceConsultationsPer100k } from "../../../data/metrics/domestic-violence-consultations-per-100k";
+import { domesticViolenceConsultations } from "../../../data/metrics/domestic-violence-consultations";
 import { donationsConsumptionExpenditure } from "../../../data/metrics/donations-consumption-expenditure";
 import { donationsPrefecture } from "../../../data/metrics/donations-prefecture";
 import { donationsReceivedMunicipal } from "../../../data/metrics/donations-received-municipal";
@@ -925,6 +931,7 @@ import { floodDamagePublicInfrastructure } from "../../../data/metrics/flood-dam
 import { floodDamageRoad } from "../../../data/metrics/flood-damage-road";
 import { floodDamageTotal } from "../../../data/metrics/flood-damage-total";
 import { floodDeaths } from "../../../data/metrics/flood-deaths";
+import { floodZonePopulationShare } from "../../../data/metrics/flood-zone-population-share";
 import { floorAreaNewOwnerDwelling } from "../../../data/metrics/floor-area-new-owner-dwelling";
 import { floorAreaNewRentedDwelling } from "../../../data/metrics/floor-area-new-rented-dwelling";
 import { floorAreaPerDwellingOwner } from "../../../data/metrics/floor-area-per-dwelling-owner";
@@ -3398,6 +3405,9 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "adult-sandals-consumption-quantity": adultSandalsConsumptionQuantity,
   "adult-sneakers-consumption-expenditure": adultSneakersConsumptionExpenditure,
   "adult-sneakers-consumption-quantity": adultSneakersConsumptionQuantity,
+  "after-school-club-registered-children": afterSchoolClubRegisteredChildren,
+  "after-school-club-waiting-children-per-100-registered": afterSchoolClubWaitingChildrenPer100Registered,
+  "after-school-club-waiting-children": afterSchoolClubWaitingChildren,
   "age-adjusted-death-rate-female-h27-per-1000": ageAdjustedDeathRateFemaleH27Per1000,
   "age-adjusted-death-rate-female-s60-per-1000": ageAdjustedDeathRateFemaleS60Per1000,
   "age-adjusted-death-rate-male-h27-per-1000": ageAdjustedDeathRateMaleH27Per1000,
@@ -3506,6 +3516,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "average-height-middle-school-second-grade-male": averageHeightMiddleSchoolSecondGradeMale,
   "average-height-primary-school-fifth-grade-female": averageHeightPrimarySchoolFifthGradeFemale,
   "average-height-primary-school-fifth-grade-male": averageHeightPrimarySchoolFifthGradeMale,
+  "average-job-tenure": averageJobTenure,
   "average-length-of-stay": averageLengthOfStay,
   "average-life-expectancy-female-20": averageLifeExpectancyFemale20,
   "average-life-expectancy-female-65": averageLifeExpectancyFemale65,
@@ -4011,6 +4022,8 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "domestic-services-group-consumption-expenditure": domesticServicesGroupConsumptionExpenditure,
   "domestic-student-remittance-consumption-expenditure": domesticStudentRemittanceConsumptionExpenditure,
   "domestic-travel-consumption-by-destination": domesticTravelConsumptionByDestination,
+  "domestic-violence-consultations-per-100k": domesticViolenceConsultationsPer100k,
+  "domestic-violence-consultations": domesticViolenceConsultations,
   "donations-consumption-expenditure": donationsConsumptionExpenditure,
   "donations-prefecture": donationsPrefecture,
   "donations-received-municipal": donationsReceivedMunicipal,
@@ -4295,6 +4308,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "flood-damage-road": floodDamageRoad,
   "flood-damage-total": floodDamageTotal,
   "flood-deaths": floodDeaths,
+  "flood-zone-population-share": floodZonePopulationShare,
   "floor-area-new-owner-dwelling": floorAreaNewOwnerDwelling,
   "floor-area-new-rented-dwelling": floorAreaNewRentedDwelling,
   "floor-area-per-dwelling-owner": floorAreaPerDwellingOwner,

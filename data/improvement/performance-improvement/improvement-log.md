@@ -53,6 +53,27 @@
 
 ## Action Log
 
+### [THEME-DETAIL-CLIENT-PRELOAD-01] テーマの章の client 部品を、章を描くページだけで読み込む
+
+- **デプロイ日**: 未反映 (2026-12-17 に develop。次の本番リリースで出る)
+- **変更**: 全テーマの章の部品がどのテーマの先読み JS にも入っていたので、章ごとに `next/dynamic` の境界 (`*ClientLazy.tsx`) を置いた。章はこれまでどおりサーバーで描く (本番と HTML の見出し・表・図の数が一致することを 7 ページで確認)
+- **実測 (本番ビルドの HTML が読む JS の非圧縮の合計・2026-12-17・手元の `next start`)**:
+
+  | ページ | 前 (KB) | 後 (KB) | 差 |
+  |---|---:|---:|---:|
+  | /themes/local-economy | 2,412 | 1,845 | -567 |
+  | /themes/tsunami-exposure | 2,412 | 1,965 | -447 |
+  | /areas/13000 | 2,420 | 1,853 | -567 |
+  | /municipalities | 2,417 | 1,846 | -571 |
+  | /geo | 1,543 | 1,519 | -24 |
+  | /ranking/total-population | — | — | +5.1 |
+  | /blog・/themes | — | — | +0.9 |
+
+- **増えた 3 ページ**: 0.3% 以下。共通チャンクの分かれ方が変わった分で、中身の部品は足していない
+- **検証コマンド**: `curl -s https://stats47.jp/themes/local-economy | grep -oE '/_next/static/chunks/[^"\\?]+\.js' | sort -u` で得た各ファイルの大きさを足す
+- **判定**: effect/pending [根拠: 転送量の変化は実測。LCP・TBT への効果は本番反映後に測る]
+- **未確定 / 仮説**: [仮説] スマホの TBT が下がる。反映から 7 日後に `/themes/local-economy` を PSI (mobile) で測り、反映前の値と比べる
+
 ### [EXP-003] Cookie 同意バナーを LCP 候補から外す — setVisible を 4s 遅延
 
 - **デプロイ日**: 2026-04-26 (予定) / コミット: <pending>

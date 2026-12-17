@@ -1,13 +1,10 @@
 /**
- * ブログ OGP AI 背景の「決定的な解決 + プロンプト + hash」。
+ * ブログ記事の「絵の系統」の決定的な解決。
  *
- * frontmatter から visualType / motif を決定的に導き (モデルに分類させない)、
- * 固定スタイル + カタログ + タイトルからプロンプトを組み立て、promptHash を計算する。
+ * frontmatter から visualType / motif を決定的に導く (モデルに分類させない)。背景の画像とプロンプトは扱わない。
  *
- * 正典: .claude/rules/ogp-image-standards.md §5 (画像生成 AI: ブログ OGP の記事別背景)
+ * 正典: .claude/rules/ogp-image-standards.md §5
  */
-
-import { createHash } from 'node:crypto';
 
 import type { OgpVisualType } from '@stats47/types';
 
@@ -19,11 +16,6 @@ import {
   defaultMotifFor,
   isValidMotif,
   isValidVisualType,
-  motifFragment,
-  OGP_MODEL,
-  OGP_PROMPT_VERSION,
-  OGP_STYLE_PREFIX,
-  OGP_VISUAL_CATALOG,
   TAG_TO_VISUAL,
 } from '../data/blog-ogp-visual-catalog';
 
@@ -142,82 +134,4 @@ export function resolveOgpVisual(input: OgpVisualInput): OgpVisualResolution {
         : defaultMotifFor(visualType);
 
   return { visualType, motif, source };
-}
-
-/**
- * 背景生成プロンプト。固定スタイル + カタログ主題 + タイトル (テーマ文脈)。
- * タイトルはテーマ context としてのみ渡し、STYLE_PREFIX の "no text" で描画を禁止する。
- */
-export function buildOgpPrompt(args: {
-  visualType: OgpVisualType;
-  motif: string;
-  title: string;
-}): string {
-  return (
-    OGP_STYLE_PREFIX +
-    motifFragment(args.visualType, args.motif) +
-    '. Article theme (do not render any text or letters): ' +
-    args.title +
-    '.'
-  );
-}
-
-/**
- * promptHash。実際にAPIへ渡すプロンプト全文をhashするため、STYLE_PREFIXや
- * motif fragmentの変更も版上げ忘れに依存せず必ず検出する。
- */
-export function computePromptHash(args: {
-  visualType: OgpVisualType;
-  motif: string;
-  title: string;
-  model?: string;
-  promptVersion?: string;
-}): string {
-  const input = JSON.stringify({
-    model: args.model ?? OGP_MODEL,
-    promptVersion: args.promptVersion ?? OGP_PROMPT_VERSION,
-    prompt: buildOgpPrompt(args),
-  });
-  return 'sha256-' + createHash('sha256').update(input).digest('hex');
-}
-
-/**
- * 旧16桁hashの一度限りのmanifest移行判定用。旧hashと一致した背景はAPI再生成せず
- * 新しい全文hashへ昇格できる。新規manifestにはこの値を書かない。
- */
-const LEGACY_PROMPT_V1_CATALOG_SHA256 =
-  '947598ab4f653e528f7e9e5e5a4cb5f91e9e201fb4d5d9743101dfb3d2bc4340';
-
-export function computeLegacyPromptHashV1(args: {
-  visualType: OgpVisualType;
-  motif: string;
-  title: string;
-  model?: string;
-  promptVersion?: string;
-}): string | null {
-  const promptVersion = args.promptVersion ?? OGP_PROMPT_VERSION;
-  const catalogHash = createHash('sha256')
-    .update(
-      JSON.stringify({
-        style: OGP_STYLE_PREFIX,
-        catalog: OGP_VISUAL_CATALOG,
-      })
-    )
-    .digest('hex');
-  if (
-    promptVersion !== 'blog-ogp-v1' ||
-    catalogHash !== LEGACY_PROMPT_V1_CATALOG_SHA256
-  ) {
-    return null;
-  }
-  const input = [
-    promptVersion,
-    args.model ?? OGP_MODEL,
-    args.visualType,
-    args.motif,
-    args.title,
-  ].join('|');
-  return (
-    'sha256-' + createHash('sha256').update(input).digest('hex').slice(0, 16)
-  );
 }

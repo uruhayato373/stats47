@@ -21,7 +21,7 @@ export function GeoLandslideAudit({
   return (
     <div className="space-y-4">
       <p className="text-sm">
-        各行は「入力面外＋警戒のみ＋特別」の排他的な3区分で、同じ分母へ戻ります。特別警戒面を優先表示しますが、警戒面への包含は仮定しません。
+        各行の「区域データの外・警戒区域のみ・特別警戒区域」は重なりのない3区分で、足すと右端の全体に一致します。両方の区域に入る場所は特別警戒区域に数えます。特別警戒区域が必ず警戒区域の中にあるとは仮定していません。
       </p>
       <div className="min-w-0 overflow-x-auto">
         <ValueTable
@@ -29,10 +29,10 @@ export function GeoLandslideAudit({
           ariaLabel="土砂災害曝露の合計の検算"
           columns={[
             { key: 'label', header: '対象', rowHeader: true },
-            { key: 'outside', header: '入力面外' },
-            { key: 'warningOnly', header: '警戒のみ' },
-            { key: 'special', header: '特別警戒' },
-            { key: 'total', header: '元の分母' },
+            { key: 'outside', header: '区域データの外' },
+            { key: 'warningOnly', header: '警戒区域のみ' },
+            { key: 'special', header: '特別警戒区域' },
+            { key: 'total', header: '全体' },
           ]}
           rows={groups.map(([label, g, scale]) => ({
             key: label,
@@ -46,9 +46,9 @@ export function GeoLandslideAudit({
           ariaLabel="現象別人口、重複あり"
           columns={[
             { key: 'name', header: '現象', rowHeader: true },
-            { key: 'warning', header: '警戒面人口' },
-            { key: 'special', header: '特別警戒面人口' },
-            { key: 'union', header: '和集合人口' },
+            { key: 'warning', header: '警戒区域の人口' },
+            { key: 'special', header: '特別警戒区域の人口' },
+            { key: 'union', header: 'どちらかの区域の人口' },
           ]}
           rows={['急傾斜地の崩壊', '土石流', '地すべり'].map((name, i) => ({
             key: name,
@@ -62,19 +62,19 @@ export function GeoLandslideAudit({
         />
       </div>
       <p className="text-xs text-muted-foreground">
-        現象間には重複があります。合算しないでください。特別警戒面内・警戒面外のメッシュ人口：
+        現象間には重複があります。合算しないでください。特別警戒区域の中で、警戒区域の外にあるメッシュの人口：
         {n(s.redOutsideWarningScaled, 10000)}人。
       </p>
       <p className="text-sm">
-        格子全体が単一区域群内の人口 {n(s.lowerScaled, 10000)}
-        人／いずれかの入力面と交差する格子人口 {n(s.upperScaled, 10000)}
-        人。これは位置不明による感度であり信頼区間ではありません。境界と交差し、全体包含を確認できない格子人口は{' '}
+        区画の全体が1つの区域に入る人口は {n(s.lowerScaled, 10000)}
+        人、区域に少しでも重なる区画の人口は {n(s.upperScaled, 10000)}
+        人です。区画の中のどこに人が住んでいるかは分からないため、その分の幅を示しています。統計の信頼区間ではありません。区域の境界にかかる区画の人口は{' '}
         {n(s.boundaryScaled, 10000)}人です。
       </p>
       <p className="text-xs text-muted-foreground">
-        原典メッシュ {n(s.rawRecords)}行＝正人口 {n(s.records)}行＋人口0{' '}
-        {n(s.zeroRecords)}行。自県以外の入力面にも包含された人口メッシュ{' '}
-        {n(s.crossSourcePrefectureRecords)}行。原典SHICODEを保持しています。
+        元データの区画 {n(s.rawRecords)}件＝人が住む区画 {n(s.records)}件＋人口0の区画{' '}
+        {n(s.zeroRecords)}件。ほかの県の区域にも入る区画は{' '}
+        {n(s.crossSourcePrefectureRecords)}件あり、人口は元データの市区町村コードの県に数えています。
       </p>
     </div>
   );
