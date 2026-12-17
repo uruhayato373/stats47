@@ -67,6 +67,11 @@ export const FULLBLEED_SUBJECT_OVERRIDES: Readonly<Record<string, string>> = {
   // 2026-12-17: 死亡・中絶を扱う記事は、医療や赤ちゃんを写さず静かな物にする (BLOG-PHOTO-ROLLOUT-01)
   'abortion-rate-prefecture-gap': 'Subject: exactly one small clear glass vase holding a single sprig of white gypsophila, beside a plain folded linen cloth. Calm and quiet. No medicine, medical tools, babies, baby goods, bodies, or people.',
   'early-neonatal-deaths-prefecture-gap': 'Subject: exactly one softly folded pale cream knitted wool blanket with a single small white flower resting on it. Calm and quiet. No babies, shoes, socks, toys, candles, medical tools, or people.',
+  'miyagi-migration-flow': 'Subject: exactly one open cardboard moving box packed with folded winter sweaters, with a plain roll of brown packing tape beside it. No logos, letters, or people.',
+  'aichi-migration-flow': 'Subject: exactly one plain hard-shell travel suitcase lying open and neatly packed with folded shirts, with a blank luggage tag. No logos, letters, or people.',
+  'gunma-migration-flow': 'Subject: exactly one pair of worn canvas sneakers beside a small ring of plain house keys. No logos, letters, or people.',
+  'hokkaido-migration-flow': 'Subject: exactly one thick wool scarf and gloves resting on a closed brown leather travel bag. No logos, letters, or people.',
+  'shizuoka-migration-flow': 'Subject: exactly one stack of plain ceramic dishes half wrapped in blank packing paper. No logos, letters, or people.',
   'children-more-than-elderly-muni': 'Subject: exactly one pair of small worn children’s sneakers beside one pair of plain adult leather walking shoes, with a simple wooden walking cane resting next to the adult pair. No logos, letters, or people.',
   'international-cooperation-volunteer-map': 'Subject: exactly one worn plain canvas backpack with a pair of used cotton work gloves and a plain metal water bottle beside it. No passports, flags, globes, maps, or people.',
 };

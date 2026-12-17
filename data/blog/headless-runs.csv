@@ -684,3 +684,8 @@ blog-batch-20261207114406,2026-12-07,tokyo-migration-flow,claude-sonnet,claude-s
 blog-20261210021049,2026-12-10,housing-budget-share-kakei-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,32388,14421,0.2737,pass,PASS,110
 blog-20261210021049,2026-12-10,commute-car-train-share-prefecture-gap,claude-sonnet,claude-sonnet,low,3,0,25616,15004,0.2525,reject,,113
 blog-20261210021251,2026-12-10,commute-car-train-share-prefecture-gap,claude-sonnet,claude-sonnet,low,2,1,23716,19758,0.2924,pass,PASS,153
+blog-batch-20261217080058,2026-12-17,aichi-migration-flow,claude-sonnet,claude-sonnet,low,5,1,40647,21360,0.3762,reject,REVISE,153
+blog-batch-20261217080058,2026-12-17,miyagi-migration-flow,claude-sonnet,claude-sonnet,low,4,3,40939,23410,0.3978,pass,PASS,177
+blog-batch-20261217080058,2026-12-17,shizuoka-migration-flow,claude-sonnet,claude-sonnet,low,4,3,42781,24605,0.4171,pass,PASS,179
+blog-batch-20261217080058,2026-12-17,gunma-migration-flow,claude-sonnet,claude-sonnet,low,4,3,40227,22520,0.3861,pass,PASS,167
+blog-batch-20261217080058,2026-12-17,hokkaido-migration-flow,claude-sonnet,claude-sonnet,low,2,2,23279,22687,0.3200,pass,PASS,176
