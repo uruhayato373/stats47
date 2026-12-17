@@ -17,7 +17,7 @@ paths:
 | `.claude/shared-policy/STRUCTURE.md` | `memos/note記事構成SSOT.md` | note 記事本文の型(5 ステップ骨格・売れる 9 型・強化 6 部品・制約)。B/C/D の章立ては `design-note-structure` スキルが持つ |
 | `.claude/shared-policy/LOCAL-DATA.md` | `memos/ローカルデータ方針SSOT.md` | 手元データの方針（git の外に置いてよいのは再生成・退避済み・端末固有・資格情報・作業中の5区分だけ）。このリポの申告は `.claude/shared-policy/local-data.json`（このリポが所有・手で直す）、検査は `npm run check-local-data`（配布物の `check-local-data.mjs`・申告外があれば失敗） |
 
-- **正本**: Obsidian vault `C:\Users\m004195\obsidian\memos\` 配下の上記 SSOT。編集はそのファイルだけで行う。stats47側の `.claude/shared-policy/*.md` は正本から配布された写しで、**手編集しない**(手編集は`npm run policy:check`/`policy:sync`が改変として検出し失敗する)
+- **正本**: Obsidian vault `C:\Users\<user>\obsidian\memos\` 配下の上記 SSOT。編集はそのファイルだけで行う。stats47側の `.claude/shared-policy/*.md` は正本から配布された写しで、**手編集しない**(手編集は`npm run policy:check`/`policy:sync`が改変として検出し失敗する)
 - **配布**: 正本更新後、Obsidian vaultで `npm run policy:sync` を実行するとstats47・doboku-noteへ配布される。配布物は 上記 `*.md`(本文) / `sync.mjs`(検証スクリプト) / `manifest.json`(SHA-256・`docs` に文書ごとの version・updated・sourcePath。トップレベルは POLICY.md の値)
 - **検証**: `npm run policy:check`(`preadmin`で`npm run admin`起動前に自動実行)。正本(Obsidian vault)が同じ親ディレクトリに無い環境(クラウド・単独clone)では、配布物とmanifestのlocal整合性だけを検査し「最新版との一致は未確認」と表示する
 - **`application.json`はこのリポジトリが所有する**(sync対象外・手編集してよい)。stats47固有の適用文(対象読者・提供価値の解釈)を書く。共通原則の定義・KPI・優先順位はここに書かない

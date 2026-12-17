@@ -16,7 +16,7 @@ R2 取得に失敗する。script 側を改修せずに通す方法:
 
 ```js
 import { createRequire } from "node:module";
-const require = createRequire("C:/Users/m004195/stats47/package.json");
+const require = createRequire("C:/Users/<user>/stats47/package.json");
 const { EnvHttpProxyAgent, setGlobalDispatcher } = require("undici");
 setGlobalDispatcher(new EnvHttpProxyAgent({
   noProxy: [process.env.NO_PROXY ?? process.env.no_proxy ?? "", "localhost", "127.0.0.1", "::1"].join(","),
