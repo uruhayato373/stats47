@@ -73,11 +73,13 @@ jobs:
 
       - name: 📄 Step Summary
         if: always()
+        env:
+          INPUT_DRY_RUN: ${{ inputs.dry_run || false }}
         run: |
           {
             echo "# Threads Scheduled Post — $(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')"
             echo ""
-            echo "- dry_run: ${{ inputs.dry_run || false }}"
+            echo "- dry_run: ${INPUT_DRY_RUN}"
             echo "- content_key: ${{ steps.post.outputs.content_key }}"
             echo "- permalink: ${{ steps.post.outputs.permalink }}"
           } >> "$GITHUB_STEP_SUMMARY"

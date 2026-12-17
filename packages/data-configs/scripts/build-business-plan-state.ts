@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 
 import { BUSINESS_PLAN_METRICS, buildKpiTree } from '../src/business-plan';
 import { datasetPath } from "../../../config/datasets.mjs";
-import { assertDatasetShape } from "../../ops/src/datasets/dataset-shape.mjs";
+import { assertDatasetShape } from "../src/datasets/dataset-shape.mjs";
 
 const repoRoot = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),

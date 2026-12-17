@@ -247,9 +247,10 @@ jobs:
       - name: 🔎 Run URL Inspection
         env:
           GOOGLE_SERVICE_ACCOUNT_KEY_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_KEY_JSON }}
+          INPUT_LIMIT: ${{ inputs.limit || '500' }}
         run: |
           # default 500 URL/回 (60分 + マージン)。空白指定で全件 (timeout 注意)
-          LIMIT_OPT="${{ inputs.limit || '500' }}"
+          LIMIT_OPT="$INPUT_LIMIT"
           if [ -n "$LIMIT_OPT" ]; then
             node .claude/scripts/gsc/url-inspection-daily.cjs --limit "$LIMIT_OPT"
           else

@@ -47,8 +47,10 @@ jobs:
         run: npm ci
 
       - name: 📥 Ingest commute O-D
+        env:
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
         run: |
-          if [ "${{ inputs.dry_run }}" = "true" ]; then
+          if [ "$INPUT_DRY_RUN" = "true" ]; then
             npx tsx packages/data-configs/scripts/ingest-commute-flow.ts --dry-run
           else
             npx tsx packages/data-configs/scripts/ingest-commute-flow.ts

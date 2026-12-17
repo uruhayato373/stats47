@@ -47,7 +47,9 @@ jobs:
       - run: npm ci
       - name: Resolve apply
         id: mode
-        run: echo "apply=${{ inputs.apply }}" >> "$GITHUB_OUTPUT"
+        env:
+          INPUT_APPLY: ${{ inputs.apply }}
+        run: echo "apply=${INPUT_APPLY}" >> "$GITHUB_OUTPUT"
       - name: Build infra history (official ZIPs, SHA check, conservation)
         run: node --import tsx packages/gis/src/infra-history/scripts/build-infra-history.ts --network all
       - name: Build expressway joints

@@ -84,8 +84,10 @@ jobs:
 
       - name: 📄 Step summary (sanitized)
         if: always()
+        env:
+          SUMMARY_MODE: ${{ github.event_name == 'schedule' && 'audit (schedule)' || inputs.mode }}
         run: |
-          echo "# Google Admin — ${{ github.event_name == 'schedule' && 'audit (schedule)' || inputs.mode }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "# Google Admin — ${SUMMARY_MODE}" >> "$GITHUB_STEP_SUMMARY"
           for f in api-latest.json plan-latest.json; do
             P=".claude/state/metrics/google-admin/$f"
             if [ -f "$P" ]; then

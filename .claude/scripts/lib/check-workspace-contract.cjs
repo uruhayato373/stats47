@@ -198,6 +198,27 @@ function checkTurboPassThroughEnv(findings) {
   }
 }
 
+/**
+ * turbo.json の build・lint・type-check・test が持つ data/ の inputs が、正本
+ * (.claude/scripts/lib/turbo-data-inputs.cjs) と一致するかを検査する (PACKAGES-DEPS-FOLLOWUP-01)。
+ * 正本が無い root (fixture) や tasks を持たない turbo.json は検査しない。
+ */
+function checkTurboDataInputs(findings) {
+  const source = path.join(ROOT, ".claude/scripts/lib/turbo-data-inputs.cjs");
+  const file = path.join(ROOT, "turbo.json");
+  if (!fs.existsSync(source) || !fs.existsSync(file)) return;
+  const turbo = readJson(file, findings);
+  if (!turbo || !turbo.tasks) return;
+  const { findDrift } = require(source);
+  for (const task of findDrift(turbo)) {
+    findings.push({
+      code: "TURBO_DATA_INPUTS_DRIFT",
+      file: "turbo.json",
+      message: `tasks.${task}.inputs が正本 (turbo-data-inputs.cjs) とずれている。npm run turbo:inputs で書き直す`,
+    });
+  }
+}
+
 function workflowJobBlock(text, jobId) {
   const lines = text.split(/\r?\n/);
   const jobsIndex = lines.findIndex((line) => /^jobs:\s*$/.test(line));
@@ -406,6 +427,7 @@ function main() {
   }
 
   checkTurboPassThroughEnv(findings);
+  checkTurboDataInputs(findings);
   checkPrUnitTestContracts(findings, packages);
 
   findings.sort((a, b) => `${a.code}\0${a.file}\0${a.message}`.localeCompare(`${b.code}\0${b.file}\0${b.message}`));

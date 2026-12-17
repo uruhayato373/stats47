@@ -80,9 +80,10 @@ jobs:
         shell: bash
         env:
           TARGET_KEYS: ${{ inputs.keys || '' }}
+          INPUT_LIMIT: ${{ inputs.verify_only && '1' || inputs.limit || '10' }}
         run: |
           set -euo pipefail
-          LIMIT="${{ inputs.verify_only && '1' || inputs.limit || '10' }}"
+          LIMIT="$INPUT_LIMIT"
           if ! [[ "$LIMIT" =~ ^[0-9]+$ ]] || [ "$LIMIT" -lt 1 ] || [ "$LIMIT" -gt 10 ]; then
             echo "::error::limit は 1〜10 の整数です: $LIMIT"
             exit 1
@@ -136,10 +137,12 @@ jobs:
         id: generate
         if: ${{ steps.targets.outputs.count != '0' && (inputs.dry_run || steps.preflight.outputs.status == 'success') }}
         shell: bash
+        env:
+          INPUT_DRY_RUN: ${{ inputs.dry_run || false }}
         run: |
           set -euo pipefail
           EXTRA=()
-          if [ "${{ inputs.dry_run || false }}" = "true" ]; then EXTRA+=(--dry-run); fi
+          if [ "$INPUT_DRY_RUN" = "true" ]; then EXTRA+=(--dry-run); fi
           if npm run ai:gen --workspace @stats47/ai-content -- \
             --model gemini-api \
             --critic gemini-api \
@@ -245,6 +248,8 @@ jobs:
       - name: 📝 Summary
         if: always()
         shell: bash
+        env:
+          INPUT_VERIFY_ONLY: ${{ inputs.verify_only || false }}
         run: |
           if [ -f .local/ci/gemini-run.json ]; then
             node -e 'const r=require("./.local/ci/gemini-run.json");console.log("- 実生成: "+r.counters.ok+" PASS / "+r.counters.rejected+" REJECT / "+r.counters.fail+" FAIL");console.log("- token: input "+r.usage.inputTokens+" / output "+r.usage.outputTokens)' >> "$GITHUB_STEP_SUMMARY"
@@ -253,7 +258,7 @@ jobs:
             echo "- 対象: ${{ steps.targets.outputs.count || '0' }}"
             echo "- keys: ${{ steps.targets.outputs.keys_space || 'なし' }}"
             echo "- 生成step: ${{ steps.generate.outputs.status || 'skipped' }}"
-            echo "- verify_only: ${{ inputs.verify_only || false }}"
+            echo "- verify_only: ${INPUT_VERIFY_ONLY}"
             echo "- PASS keys: ${{ steps.outcomes.outputs.passed_space || 'なし' }}"
             echo "- model: ${GEMINI_TEXT_MODEL}"
             echo "- 無料運用条件: GEMINI_API_KEY の project で billing が無効"
