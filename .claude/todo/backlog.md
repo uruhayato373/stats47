@@ -1164,6 +1164,7 @@ updated: 2026-12-15
 - **変更 (2026-12-17)** 直せる項目は終わった。残りは、ブログの索引 (1 回 515 秒) を公開した記事の分だけ更新するかの決定だけ。差分だけにすると、記事の外で変わった値 (指標の最新年など) が次の全件更新まで索引に載らない。推奨は、公開のたびは差分、日に 1 回だけ全件
 - **観測 (2026-12-17)** 2026-12-17 (認証の復旧の見直しの残り): ① もしも・afb は 2026-10-19 に集約済みだが、.claude/scripts/ads/moshimo-*.mjs・afb-*.mjs と refresh-session.mjs の moshimo の処理が残る。提携の操作も終えてよいかをオーナーが決めてから消す ② A8・KDP・note・NotebookLM の復旧手順の写しが skill と rule に残る。docs/01_技術設計/07_Playwright認証プロファイル.md「復旧の入口」への参照に置き換える ③ SNS の投稿スクリプト 4 本 (publish-x.ts・verify-x-posted.cjs・update-x-profile・delete-instagram-posts.ts) が別の Mac の固定パスを持つ。投稿の再開の前に直す
 - **観測 (2026-12-18)** 2026-12-18: ② の復旧手順の写しは npm run auth:recover への参照に置き換えた。残りは ① もしも・afb のコードを消すかの判断と、③ 投稿スクリプト 4 本の固定パス
+- **観測 (2026-12-18)** 2026-12-18: PR #1384 の CodeQL が 3 件で落ちた (必須の検査ではない)。3 件とも main で開いたままの指摘 #104 (ingest-perinatal-heritage.mjs のタグ除去)・#80 (selection-backfill-core.mjs の script 終了タグの正規表現)・#77 (preview-theme-release.mjs の fetch) で、e70c06a20 がファイルを書き直して行がずれたので「変更された行の新しい指摘」に数えられた。再現: gh api repos/uruhayato373/stats47/check-runs/154769710763/annotations。#104 と #80 は正規表現の直しで消せる。#77 は 127.0.0.1 の確認用サーバーで接続先は固定だが、直すか却下するかはオーナーの判断
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
