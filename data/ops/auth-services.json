@@ -444,13 +444,13 @@
       "sessions": [],
       "measurement": null,
       "evidence": {
-        "dir": "data/cloudflare/snapshots",
-        "maxAgeDays": 4
+        "file": "data/cloudflare/history.csv",
+        "maxAgeDays": 10
       },
       "weekly": false,
       "writes": true,
       "expiry": "トークンの期限は記録が無い",
-      "verify": "日次の記録が新しいか",
+      "verify": "利用量の履歴が新しいか",
       "autoRenew": "なし",
       "human": "権限の追加・期限切れのとき",
       "jobs": [

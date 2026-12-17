@@ -107,20 +107,23 @@
               "object",
               "null"
             ],
-            "description": "最後に成功した取得を読む、日付や週の名前が付いた記録の置き場",
+            "description": "最後に成功した取得を読む記録の置き場 (dir か file のどちらか)",
             "additionalProperties": false,
             "required": [
-              "dir",
               "maxAgeDays"
             ],
             "properties": {
               "dir": {
                 "type": "string",
-                "description": "フォルダ"
+                "description": "記録のフォルダ (ファイル名の日付を読む)"
               },
               "maxAgeDays": {
                 "type": "number",
                 "description": "この日数より古ければ確認が要る"
+              },
+              "file": {
+                "type": "string",
+                "description": "記録の CSV (各行の先頭の日付を読む)。dir の代わりに書く"
               }
             }
           },

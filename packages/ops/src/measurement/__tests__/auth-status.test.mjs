@@ -82,6 +82,10 @@ test('API のサービスは、記録が目安より古ければ対応待ちに�
   const old = at('2026-11-27');
   assert.deepEqual([old.state, old.who, old.causeLabel], ['unknown', 'owner', '記録が止まっている']);
   assert.deepEqual([at('2026-12-11').state, at('2026-12-11').who], ['valid', 'none']);
+  // 日ごとのファイルを git に置かないサービスは、履歴の CSV の先頭の日付で見る
+  writeFileSync(join(root, 'history.csv'), 'date,requests\n2026-12-14,1\n2026-12-15,2\n');
+  const csv = buildAuthStatus({ root, now: NOW, services: [{ ...service, evidence: { file: 'history.csv', maxAgeDays: 10 } }], history: [], preflight: { sources: [] }, events: [], cards: [] }).services[0];
+  assert.deepEqual([csv.state, csv.lastSuccessAt], ['valid', '2026-12-15T00:00:00.000Z']);
 }));
 
 test('台帳: 取得元とログインの ID がそろい、秘密の値の項目が無い。土曜に要るものは確認の対象と一致する', () => {

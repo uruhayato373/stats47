@@ -69,10 +69,11 @@ export function newestRecordDate(names) {
 /** ブラウザに頼らないサービス (API・鍵)。期限を読む手段が無いので、記録の新しさだけで分ける */
 function recordState(service, { root, now }) {
   if (!service.evidence) return { state: 'unknown', reason: '状態を読める記録が無い', lastSuccessAt: null };
+  const { dir, file } = service.evidence;
   let names = [];
-  try { names = readdirSync(join(root, service.evidence.dir)); } catch { /* 無ければ下で「確認できない」 */ }
+  try { names = file ? readFileSync(join(root, file), 'utf8').split('\n').map((line) => line.split(',')[0]) : readdirSync(join(root, dir)); } catch { /* 無ければ下で「確認できない」 */ }
   const newest = newestRecordDate(names);
-  if (newest === null) return { state: 'unknown', stale: true, reason: `${service.evidence.dir} に記録が無い`, lastSuccessAt: null };
+  if (newest === null) return { state: 'unknown', stale: true, reason: `${file ?? dir} に記録が無い`, lastSuccessAt: null };
   const age = Math.floor((now - newest) / DAY_MS);
   const lastSuccessAt = new Date(newest).toISOString();
   return age <= service.evidence.maxAgeDays
