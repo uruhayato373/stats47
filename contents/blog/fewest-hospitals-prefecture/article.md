@@ -13,7 +13,7 @@ tags:
   - 都道府県
 publishedAt: 2026-12-17
 updatedAt: 2026-12-17
-published: false
+published: true
 ogImage: /blog/fewest-hospitals-prefecture/og.png
 ---
 
