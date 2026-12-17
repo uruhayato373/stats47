@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { buildArticleMaterials, regionBreakdown, topBottomRatio } from "../blog-article-materials";
+import { buildArticleMaterials, definitionMaterials, regionBreakdown, topBottomRatio } from "../blog-article-materials";
 import { buildBlogArticlePrompt, MATERIALS_HEADING, type GroundTruthMetric } from "../prompts/blog-article-prompt";
 
 const NAMES = [
@@ -103,5 +103,24 @@ describe("buildBlogArticlePrompt の materials", () => {
 
   it("materials が無ければ節を出さない", () => {
     expect(buildBlogArticlePrompt(base)).not.toContain(MATERIALS_HEADING);
+  });
+});
+
+describe("definitionMaterials", () => {
+  it("書き手に台帳の注記と、別に集計されている品目を渡す (実台帳)", () => {
+    const text = buildArticleMaterials([metric({ rankingKey: "other-soy-products-consumption-expenditure" })]);
+    expect(text).toContain("県庁所在市");
+    expect(text).toMatch(/別に集計されています。この指標の中身や例として書きません: .*油揚げ・がんもどき/);
+    // みそは調味料の分類なので、大豆加工品の兄弟には出ない
+    expect(text).not.toContain("みそ");
+  });
+
+  it("小分類の合計の指標には、含まれる品目として渡す (実台帳)", () => {
+    const text = buildArticleMaterials([metric({ rankingKey: "soy-products-group-consumption-expenditure" })]);
+    expect(text).toMatch(/次の品目などの合計です: .*豆腐/);
+  });
+
+  it("台帳に無い指標では何も足さない", () => {
+    expect(definitionMaterials(undefined, [])).toBe("");
   });
 });
