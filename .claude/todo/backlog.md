@@ -1827,20 +1827,6 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **2026-11-30 オーナー判断 (判断表)**: 候補 1 から順に。理由: 候補 1 は出力不変
 - **変更 (2026-12-15)** 2026-12-15 の棚卸しで 🟡 → 🟢。この作業で検索・収益・表示の誤りがどれだけ良くなるかの実測が本文に無く、実行待ちの上限 (30 枚) に入れる根拠が無い。戻す条件: 実測の根拠が付いたとき、ほかのカードの前提になったとき、月次計画で重点に選んだとき
 
-### [GEO-UIUX-SPEED-01] Geo ページの UI/UX と表示速度を見直す
-タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-09-27] [領域:サイト]
-
-- **担当工程** [S] `performance-auditor` Geoの代表1ページで初期転送量と地図操作開始までを記録。
-- **2026-11-30 の棚卸し**: 次の 1 段: 統合元の全文の復元 (`git show 47aa651d1^`)
-
-操作のしやすさと表示速度の両方を実測してから直す。（出典: 2026-09-24 の手書きメモ・vault dairy/2026-09-24）
-- **統合 (2026-10-26 オーナー判断): `GEO-UI-READABILITY-01`** 地域分析 (Geo) のページで表・数値・用語が読者に読めない箇所を直す
-  - **本文の欠け (2026-11-13 確認)**: この統合のコミットで、元カード 16 行のうち 13 行 (字下げした続きの行と番号付きの手順) が落ちた。着手の前に `git show 47aa651d1^:.claude/todo/backlog.md` で `[GEO-UI-READABILITY-01]` の全文を読み、今の実装と突き合わせて残りを決める。
-  - **完了条件**: 上の高・中の項目が直り、`/geo` 系の代表 5 ページを 390 / 768 / 1440px で撮影して確認する。
-  - **残り**: ① 小数 4 桁の人口 (「1,203,780.9571人」) は、`GeoLandslideAudit` の保存則の検証表と地図ポップアップにある。検証表は
-- **進捗 (2026-11-25・29b07bebc)**: 土砂災害と豪雪の地図のポップアップで、2020 年基準人口の小数 4 桁を整数表示にした (保存則の検証表はそのまま)。
-- **変更 (2026-12-15)** 2026-12-15 の棚卸しで 🟡 → 🟢。この作業で検索・収益・表示の誤りがどれだけ良くなるかの実測が本文に無く、実行待ちの上限 (30 枚) に入れる根拠が無い。戻す条件: 実測の根拠が付いたとき、ほかのカードの前提になったとき、月次計画で重点に選んだとき
-
 ### [KAKEI-EXPANSION-02] 家計調査2025 refreshと残品目
 タグ: [種類:制作] [実行:ユーザー] [起票:2026-07-10] [領域:データ]
 
@@ -1916,42 +1902,6 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **観測 (2026-12-17)** **完了できる所まで済み (2026-12-17)**: 放課後児童クラブの待機児童数・登録児童数・登録児童100人当たりの待機児童数を 2022〜2025 年の 4 年分で取り込めるようにした (packages/ops/src/open-data/ingest-after-school-clubs.mjs、workflow external-metric-ingest の after-school-clubs)。47 県の和は各年の総合計と、2023〜2025 年は報告書の県別マップと全県一致した。残り: 次の本番リリースの後に external-metric-ingest を after-school-clubs で dry run → dry_run=false で動かし、calculated-stats で登録児童100人当たりを作る。完了条件は 3 指標の本番ページが 200 で値が出ること。
 - **変更 (2026-12-17)** 指標の定義と取り込みは終わった。値を R2 へ上げる workflow は main の定義で動くので、次の本番リリースの承認を待つ
 
-### [UI-COMPONENT-CONSOLIDATE-01] 同じ役割の UI 部品を 1 つにまとめ、名前を「対象 + 役割」に揃える (推移・数値タイル・凡例・高速道路の時系列地図)
-タグ: [UI・UX] [種類:改善] [実行:対話] [検証:npm run design-system:check -w apps/web] [起票:2026-10-29] [領域:サイト]
-
-- **担当工程** [M] `site-ux-manager` 同一用途の2部品で利用箇所と挙動の差を比較。
-- **2026-11-30 の棚卸し**: 次の 1 段: 推移の線の部品 1 役割だけを統合する
-
-- **なぜ (2026-10-29 の交通網の変遷の作業で見つけたこと)**: 「数値 + 推移」という同じ役割に組み方が 4 つあり (地方財政 `LocalFinanceDashboard`・ランキング `RankingNationalAverageStat`・交通網 `InfraHistoryExplorer`・テーマの `KpiCard`)、ページごとに見た目と操作が違う。名前が作り方・大きさ (`Mini`・`Numeric`・`D3`) を表していて役割が分からず、似た部品が増える。カタログ `.claude/rules/chart-component-standards.md` も実物から古く、§2-D の `TrendSparklineCard` はリテラル検索で定義も呼び出しも見つからず、`stats-card` (KpiCard) も定義データからのリテラル参照が見つからなかった (動的な組み立ては未確認)。
-- **使用箇所の実測 (2026-10-29、apps/web/src と packages の tsx。テストを除く)**:
-
-  | 役割 | 今ある部品 | 呼び出し | 違い |
-  |---|---|---|---|
-  | 推移の線 | `MiniLineChart` (`@/components/charts/MiniCharts`) | `LocalFinanceDashboard` 2 か所 | 軸なし・比較の破線・useD3Tooltip・最後の点を強調 |
-  | 推移の線 | `NumericTrendChart` (`@/components/charts/NumericTrendChart`) | `RankingNationalAverageStat`・`InfraHistoryExplorer` | 数値軸・暦年軸・選択年の印・`NumericDomainPolicy` |
-  | 数値タイル | `StatTile` (`@/components/surface`) | 地方財政・地域データブック・テーマの指標カード・ランキングの詳細パネル・交通網 | バッジ・補足・子にチャート |
-  | 数値タイル | `KpiCard` / `KpiCardClient` (`@/components/stat-charts`) | `DashboardComponentRenderer` 1 か所 | バッジ・増減。`StatTile` と役割が重なる |
-  | 区分の凡例 | `ChartLegend` (`@/components/charts/ChartLegend`) | 地方財政・交通網・単体 GIS 地図 | inline / list・切り替え (`aria-pressed`) |
-  | 区分の凡例 | `D3ChartLegend` (`packages/visualization/src/d3/components/shared`) | D3 の Bar・Line・Mixed・StackedArea の 4 チャート | 四角 / 線の印。切り替えなし |
-  | 連続値の凡例 | `ChoroplethLegend` (visualization) | 都道府県地図・市区町村地図 | 色の濃淡で値の大小。**役割が違うので残す** |
-  | 高速道路の時系列地図 | `HighwayTimelineMap` + `ThemeHighwayTimelineSection` (`@/features/highway-history`) | 道路テーマ (`theme-section-registry.tsx`) | R2 `app/highway-history/` を読む旧系統 |
-  | 高速道路の時系列地図 | `InfraHistoryExplorer` の地図 (`@/features/infra-history`) | `/geo/history/expressway` ほか | 交通網の変遷。鉄道・空港も同じ部品 |
-
-- **方針**:
-  - まとめる基準は「役割と受け取るデータの形が同じ」こと。見た目が似ていても役割が違うもの (`ChartPanel` と `StatTile`、区分の凡例と連続値の凡例) はまとめない (カタログ §2-C「カードフレームの役割分担」の 2026-06-23 の誤判定の記録)。
-  - 名前は「対象 + 役割」にする。作り方 (`D3`)・大きさ (`Mini`)・軸の種類 (`Numeric`) は名前に入れず、引数で表す。候補: 推移 = `TrendChart` (`axis`・`selectedYear`・`comparison` を引数に)、区分の凡例 = `CategoryLegend`、連続値の凡例 = `ScaleLegend`、数値タイル = `StatTile` (据え置き)。最終の名前は手順 1 の棚卸しのあとに決める。
-  - 「数値 + 推移」の組み方は 1 つにする: `StatTile` の子に推移を置く形を正とし、パネルの中で数字を手で組む書き方をやめる。
-- **手順 (この順で。各段で `npm run design-system:check -w apps/web` と、触った workspace の vitest related を通してから次へ)**:
-  1. **棚卸し**: カタログ §2 の全部品の役割・受け取るデータの形・呼び出し箇所・まとめ先を表にしてこのカードへ追記し、カタログと実物のずれを洗い出す。`KpiCard` は `stats-card` を組み立てる経路を実行時の出力まで確かめ、使われているかを決める。
-  2. **推移の線をまとめる**: `MiniLineChart` と `NumericTrendChart` を 1 つにし、軸・選択年の印・比較の破線・ツールチップを引数で切り替える (`useD3Tooltip` と `NumericDomainPolicy` を保つ)。呼び出し 4 か所を移し、旧名は再 export で残さず消す。
-  3. **数値 + 推移の組み方を 1 つにする**: `RankingNationalAverageStat` の手組みを `StatTile` + 推移の部品に置き換える (隣の「上位3件」と高さを揃える要件は保つ)。`KpiCard` は使われていれば `StatTile` へ寄せ、使われていなければ消す。
-  4. **区分の凡例をまとめる**: `ChartLegend` と `D3ChartLegend` を 1 つにする。置き場は依存の向きを確かめて `packages/components` か `packages/visualization` にする。
-  5. **高速道路の時系列地図を 1 系統にする**: 道路テーマの `ThemeHighwayTimelineSection` を `/geo/history/expressway` への導線か同じ部品に置き換え、`features/highway-history` を消す (N06 の問題は `ROADS-THEME-N06-LICENSE-01` と同じ差分)。R2 の `app/highway-history/` の削除は、読み手が無いことを確かめ承認を得て `r2-maintenance.yml` で行う。
-  6. **名前を揃え、戻らないようにする**: 決めた名前に変え、`check-design-system.mjs` に旧名の import を拒否する規則を足し、カタログ (§2-A〜2-D) と `.claude/rules/ui-components.md` を書き直す。
-- **停止条件・禁止**: 役割が違う部品をまとめない。名前の変更だけを先に行わない (まとめる前に名前を変えると二度手間になる)。旧名を再 export で残さない。手順 5 の R2 削除は承認の前に行わない。見た目の変化 (余白・文字の大きさ) は右ペインで変更前と比べ、テンプレートの見本 (demos.shadcndashboard.dev) から外れていないか確かめる。
-- **完了条件**: 推移・数値タイル・区分の凡例・高速道路の時系列地図が、それぞれ 1 つの部品になっている。カタログに載る部品と実物が一致する (無いものが載っていない)。旧名の import を `design-system:check` が止める。web の vitest 全件が通る。
-- **変更 (2026-12-15)** 2026-12-15 の棚卸しで 🟡 → 🟢。この作業で検索・収益・表示の誤りがどれだけ良くなるかの実測が本文に無く、実行待ちの上限 (30 枚) に入れる根拠が無い。戻す条件: 実測の根拠が付いたとき、ほかのカードの前提になったとき、月次計画で重点に選んだとき
-
 ### [NOTE-KAKEI-GYOZA-DRAFT-01] 家計調査の「餃子日本一は数え方で変わる」の note 原稿を台帳に登録し、カバーと本文の保存をそろえる
 タグ: [SNS・マーケ] [種類:制作] [実行:別環境] [起票:2026-11-02] [領域:チャネル] [待ち:ログイン]
 
@@ -1962,7 +1912,7 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **変更 (2026-12-15)** 2026-12-15 の棚卸しで 🟡 → 🟢。この作業で検索・収益・表示の誤りがどれだけ良くなるかの実測が本文に無く、実行待ちの上限 (30 枚) に入れる根拠が無い。戻す条件: 実測の根拠が付いたとき、ほかのカードの前提になったとき、月次計画で重点に選んだとき
 
 ### [CONTENT-PUBLIC-WORKS-FISCAL-01] 「公共事業は無駄か」を、都道府県の土木費・普通建設事業費と財政指標の関係で確かめて記事にする
-タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-11-07] [領域:サイト]
+タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-11-07] [領域:サイト] [待ち:承認]
 
 - **担当工程** [S] `analysis-critic` 土木費と普通建設事業費の重複範囲を1年分確認。
 - **2026-11-30 の棚卸し**: 次の 1 段: 財政指標が e-Stat で取れるかの確認
@@ -1973,6 +1923,7 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **注意**: 災害の年（東日本大震災後の岩手・宮城・福島など）は外れ値になるので複数年の平均で見る。都道府県の決算だけでは市町村の道路・下水道が抜ける。相関を因果として書かない
 - **完了条件**: 仮説①〜④の判定（支持・棄却・データ不足）を根拠のデータと一緒に issue #1245 に残し、記事を1本公開する
 - **変更 (2026-12-15)** 2026-12-15 の棚卸しで 🟡 → 🟢。この作業で検索・収益・表示の誤りがどれだけ良くなるかの実測が本文に無く、実行待ちの上限 (30 枚) に入れる根拠が無い。戻す条件: 実測の根拠が付いたとき、ほかのカードの前提になったとき、月次計画で重点に選んだとき
+- **変更 (2026-12-17)** 4 仮説を判定した (2026-12-17)。② 1990年代の建設費と今の借金の重さは r=-0.05 で棄却、①④ は人口あたりの値だけで支持、③ は弱い支持。根拠は data/reviews/analyses/2026-12-17-public-works-fiscal.md。下書きは contents/blog/public-works-debt-burden-prefecture (published: false・quality-gate の止める指摘 0)。残りは記事の公開と issue #1245 への判定の投稿で、どちらも外に出るので承認を待つ
 
 ### [SKILL-AGENT-RULES-TO-CHECKS-01] skill と agent の定義を、短い規則と機械の検査へ作り替える
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [起票:2026-11-10] [領域:管理]
