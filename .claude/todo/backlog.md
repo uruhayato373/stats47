@@ -54,6 +54,15 @@ updated: 2026-12-15
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [AUTH-RECOVERY-RESULT-01] noteの売上が未確認のまま復旧扱いになる判定と、再取得後の保存失敗の見落としを直す
+タグ: [インフラ・計測] [種類:不具合] [実行:対話] [検証:npm run measurement:test] [起票:2026-12-18] [領域:管理]
+
+- **観測 (2026-12-18)** 12/12 の note は status=pass でも quality.revenueStatus=verification_required。失敗印がない有効なセッションを模擬し、buildAuthStatus → recoverPlan({required:true}) で valid・対象なしを再現した。現時点の実機では失敗印があるため対象に出ている。
+- **担当工程** [S] devops-runner。packages/ops/src/measurement/__tests__/auth-status.test.mjs に上の条件を固定してから、refresh-session.mjs の既存セッションと本人ログインで売上確認を揃え、auth-status.mjs・auth-cli.mjs と .claude/scripts/measurement/collect-local.mjs で閲覧数と売上を分ける。確認不能を成功にしない。
+- **再現と停止条件** recover の run を差し替え、対象の collect=ok を書いた後にシェルが 1 を返すと ok=true。scripts/scheduled/measurement-collect-local.sh の対象外の失敗と記録反映の失敗を区別し、同じ実行の結果で判定する。実ログイン・外部送信・実機の失敗印の削除はしない。
+- **完了条件** 売上だけ要確認なら閲覧数の成功は保ち、要対応と再取得対象に売上を残す。売上成功で解除。対象外だけの失敗は対象成功、保存・反映失敗は未完了として区別できる。npm run measurement:test で回帰確認。
+- **似たカードとの違い** AUTH-CREDENTIAL-REGISTER-01 は本人による登録。本件はログイン不要で復旧結果の判定を修正できる。
+
 ### [ANALYSIS-LIBRARY-01] 管理画面から事業の分析根拠を検索し、関連する作業の現在地を原票で確認する
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [検証:npm test -w apps/admin] [起票:2026-12-16] [領域:管理]
 
@@ -738,6 +747,10 @@ updated: 2026-12-15
 - **Mac mini のサービスアカウント鍵 (2026-12-06・済み)**: オーナーの指示で `ststs47-mac@stats47.iam.gserviceaccount.com` に新しい鍵 (キー ID `0474f982349e…`) を作り、リポジトリ直下の `stats47-f6b5dae19196.json` (コードが読む名前・権限 600・gitignore 済み) に置いた。GA4 と GSC の照会が通ることを確かめた。旧鍵 `f6b5dae19196…` は Console で有効のまま。前の Mac を使わないなら削除する (オーナー判断)。
 - **観測 (2026-12-17)** 2026-12-17: 上の .claude/scripts/measurement/refresh-session.mjs は存在しない。A8 と note は npm run auth:recover -- a8 / note で本人が入り直す (失敗の印は入れたと確かめたときに消える)。止まっている業務は A8 の成果の取得と note の売上。確認は 2026-12-19 の取得
 - **観測 (2026-12-17)** 2026-12-17: A8 は 2026-12-08 にログイン方法が変わった (メールアドレス + 二段階認証)。オーナーの残り: (1) https://media-console.a8.net/sso-migration で切り替え (2) npm run auth:recover -- a8 で入り直し (3) キーチェーンの古い項目を消し、security add-generic-password -U -s stats47-measurement-a8 -a <メールアドレス> -w で登録 (4) .claude/config/auth-credentials.json の A8 の loginId を合わせる。note は npm run auth:recover -- note
+- **観測 (2026-12-18)** 2026-12-18 07:21: オーナーが A8 を新しい方式へ切り替え、A8 と note の専用の窓で入り直した (失敗の印は消えた)。A8 の取得は pass (run 1797546070793)。note は売上が pass、記事別の表は report_incomplete (最後のページまで読めず行数なし)。残り: キーチェーンの A8 の ID をメールアドレスで登録し直す (オーナー)。note の表は 12-19 の定期取得で再確認
+- **観測 (2026-12-18)** 2026-12-18 07:24: オーナーがキーチェーンの stats47-measurement-a8 を作り直した。古い項目 (12-02 登録の旧 ID) を消し、新しい項目はメールアドレスの形で 1 件だけ (ID の名前と件数だけを確認。パスワードは読んでいない)。自動の入り直しが新しい画面で通るかは、次にログインが切れたときに確かめる
+- **観測 (2026-12-18)** 2026-12-18 07:40 note の表の不完全の原因 (オーナーの許可で表の読み取りを 1 回試した): (1) 画面上部の合計の欄が p からボタン (aria-pressed) の中の span へ変わり、合計が 5 つとも null になり invalid_count で止まっていた。両方の形を読むよう直して develop へ入れた (テスト 33 件。修正前は新しいテストが落ちる)。修正後の実画面での再読みは安全判定で止まり未確認。(2) 台帳 360 件に対し表は 357 件 (先週 359)。欠けた n1e63abcfba72・n3f65c01be9a8・na3020a08cef7 は公開中 (公開ページ 200)。表 357 行の合計は画面の合計と 5 項目とも一致 (インプレッション 5,732 など) なので、欠けた行は 0。許容は NOTE_ACCEPTED_MISSING_ROWS=1 (オーナー 2026-09-27) なので、(1) を直しても 12-19 の取得は note_dashboard_row_hidden を超えて失敗のまま。許容の変更はオーナー判断
+- **観測 (2026-12-18)** 2026-12-18 07:36 オーナー判断「広げる」: 表に出ない記事の許容から件数の上限 (1 件) を外し、全ページを読めて合計が一致する限り既知の欠けとして通す (d0f6b82b2)。今朝の 357 行と画面の合計で手元計算すると note_dashboard_row_hidden (3 件) として通る (表紙の監査は時刻を今朝にずらした想定)。実画面での確認は 12-19 07:30 の定期取得で行う
 
 ### [INCOME-SOURCES-LEDGER-01] stats47 の AdSense と KDP の月次受取を vault の収入台帳に載せ、給与以外の収入源の比率に入れる
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-10-30] [領域:管理] [待ち:ログイン]
