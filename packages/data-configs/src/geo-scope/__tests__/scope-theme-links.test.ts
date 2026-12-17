@@ -6,6 +6,7 @@ import { KNOWN_MUNICIPALITY_RANKING_KEYS, KNOWN_MUNICIPALITY_THEME_SLUGS } from 
 import {
   MUNICIPALITY_THEME_FOR_PREFECTURE_THEME,
   MUNICIPALITY_THEME_PAGE_SLUGS,
+  municipalityMetricGroupsForPrefectureTheme,
   municipalityMetricKeysForPrefectureTheme,
   forMunicipalityTheme,
   PREFECTURE_THEME_FOR_MUNICIPALITY_THEME,
@@ -32,6 +33,16 @@ describe('主語を切り替えたときの同じ主題への対応表', () => {
     for (const prefectureTheme of Object.values(PREFECTURE_THEME_FOR_MUNICIPALITY_THEME)) {
       expect(isPrefectureTheme(prefectureTheme), prefectureTheme).toBe(true);
     }
+  });
+
+  it('指標のまとまりは、全部のテーマで指標を 1 回ずつ過不足なく並べる', () => {
+    for (const themeKey of MUNICIPALITY_THEME_PAGE_SLUGS) {
+      const keys = municipalityMetricGroupsForPrefectureTheme(themeKey).flatMap((group) => group.metricKeys);
+      expect(keys.length, themeKey).toBe(new Set(keys).size);
+      expect(new Set(keys), themeKey).toEqual(new Set(municipalityMetricKeysForPrefectureTheme(themeKey)));
+    }
+    // 100 を超える指標を見出し無しで並べない (2026-12-17 新宿区の人口動態は 136 指標が 1 列に続いていた)
+    expect(municipalityMetricGroupsForPrefectureTheme('population-dynamics').map((group) => group.title)).toContain('世帯構成');
   });
 
   it('リンク先は対応のある主語だけを返し、日本のテーマは存在するときだけ', () => {
