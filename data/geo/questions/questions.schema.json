@@ -1,0 +1,339 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "stats47 geo questions",
+  "description": "地域分析の「問いのページ」(/geo/<問い>) の台帳 (GEO-QUESTION-DESIGN-01)。問い → 分析の型 → 見せ方の順で設計し、表示できるものを並べるだけのページを作らないための正本。analysisTypes は分析の型 (何を計算し、途中結果と保存則で何を検算し、どの図で見せるか)、questions は問いごとの入力・組の決め方・読み方・言わないこと・関係。geo は計算と並べた結果まで示し、因果は言わない。計算は packages/gis/src/geo-questions/scripts/build-geo-questions.ts、結果は R2 app/geo/questions/<slug>.json。入力の実在 (dataId・metricKey・主題 id) は config/datasets.mjs の refs が検査する。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "analysisTypes",
+    "questions"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "version": {
+      "const": 1
+    },
+    "analysisTypes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/analysisType"
+      }
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/question"
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "definitions": {
+    "analysisType": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "label",
+        "summary",
+        "groupings",
+        "measureForms",
+        "intermediateArtifacts",
+        "invariants",
+        "figure",
+        "candidateName",
+        "decidedBy"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "intermediateArtifacts": {
+          "description": "捨てない途中結果 (R2 の結果ファイルのキー)",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "areas",
+              "series",
+              "groups",
+              "points",
+              "names"
+            ]
+          }
+        },
+        "invariants": {
+          "description": "検算 (保存則)。結果ファイルの conservation と series から再計算できる形で書く",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "figure": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "lead",
+            "support"
+          ],
+          "properties": {
+            "lead": {
+              "description": "主役の図",
+              "enum": [
+                "group-line-chart"
+              ]
+            },
+            "support": {
+              "description": "補助の図 (どこの話か)",
+              "enum": [
+                "group-choropleth-map"
+              ]
+            }
+          }
+        },
+        "candidateName": {
+          "description": "カードの候補 (イベントスタディ・差の差・相関・ラグ・位置関係) のうち、近いもの。無ければ null",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "decidedBy": {
+          "description": "決めた根拠",
+          "type": "string",
+          "minLength": 1
+        },
+        "groupings": {
+          "description": "組の作り方の種類。start-year = 起点の年、proximity = 距離帯、presence = 有無・種別",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "start-year",
+              "proximity",
+              "presence"
+            ]
+          }
+        },
+        "measureForms": {
+          "description": "組ごとの値の見せ方。index = 基準年を 100 にした指数、share = 全体に占める割合",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "index",
+              "share"
+            ]
+          }
+        }
+      }
+    },
+    "input": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role",
+        "label"
+      ],
+      "properties": {
+        "role": {
+          "enum": [
+            "grouping",
+            "measure",
+            "boundary"
+          ]
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ksjDataId": {
+          "type": "string",
+          "pattern": "^[A-Za-z][0-9A-Za-z-]*$"
+        },
+        "metricKey": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        }
+      }
+    },
+    "group": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "label"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "slug",
+        "family",
+        "analysisType",
+        "unitOfArea",
+        "publication",
+        "question",
+        "lead",
+        "chartTitle",
+        "mapTitle",
+        "inputs",
+        "method",
+        "cautions",
+        "notClaimed",
+        "related"
+      ],
+      "properties": {
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "family": {
+          "description": "系統 (/geo のハブで問いを並べるまとまり)",
+          "enum": [
+            "road",
+            "rail",
+            "air"
+          ]
+        },
+        "analysisType": {
+          "description": "analysisTypes[].id",
+          "type": "string"
+        },
+        "unitOfArea": {
+          "enum": [
+            "municipality",
+            "prefecture"
+          ]
+        },
+        "publication": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "reason"
+          ],
+          "properties": {
+            "status": {
+              "description": "prototype = 試作 (noindex)、first = 最初に公開する 1 本 (オーナー判断 2026-11-30)",
+              "enum": [
+                "prototype",
+                "first"
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "question": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lead": {
+          "type": "string",
+          "minLength": 1
+        },
+        "chartTitle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mapTitle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "inputs": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/definitions/input"
+          }
+        },
+        "groups": {
+          "description": "組の決め方が固定の問いだけ (組の数と順序。書かない問いは年の境界を結果ファイルが持つ)",
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/group"
+          }
+        },
+        "method": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "cautions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "notClaimed": {
+          "type": "string",
+          "minLength": 1
+        },
+        "related": {
+          "description": "あわせて見るページ (内部リンク)",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "label",
+              "href"
+            ],
+            "properties": {
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "href": {
+                "type": "string",
+                "pattern": "^/"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

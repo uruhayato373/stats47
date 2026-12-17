@@ -147,3 +147,58 @@ export function recordObservedAttributes(
   writeFileSync(inventoryPath, text, "utf8");
   return true;
 }
+
+export interface InventoryLedgerComparison {
+  /** 観測にあって台帳に無い属性 ("<dataId>/<地物の種類>/<属性名>") */
+  readonly unorganized: string[];
+  /** 台帳にあって観測に無い属性・地物の種類・データ (配られた実物に無い。台帳の誤りか版違い) */
+  readonly missingInObservation: string[];
+  /** 観測があるデータ数・観測した属性数 (地物の種類×属性名) */
+  readonly observedDatasets: number;
+  readonly observedAttributes: number;
+}
+
+/**
+ * 観測の記録と属性の原典台帳を突き合わせる (純関数)。
+ * 台帳が無いデータの観測は未整理として数える。台帳があるのに観測が無いデータは missingInObservation に出す。
+ */
+export function compareInventoryToLedgers(
+  inventory: AttributeInventory,
+  ledgers: ReadonlyMap<string, { featureTypes: readonly { key: string; attributes: readonly { name: string }[] }[] }>,
+): InventoryLedgerComparison {
+  const unorganized: string[] = [];
+  const missingInObservation: string[] = [];
+  let observedAttributes = 0;
+  for (const [dataId, { featureTypes }] of Object.entries(inventory.datasets)) {
+    const ledger = ledgers.get(dataId);
+    for (const [key, observed] of Object.entries(featureTypes)) {
+      observedAttributes += observed.attributes.length;
+      const ledgerType = ledger?.featureTypes.find((featureType) => featureType.key === key);
+      const known = new Set(ledgerType?.attributes.map((attribute) => attribute.name) ?? []);
+      for (const name of observed.attributes) if (!known.has(name)) unorganized.push(`${dataId}/${key}/${name}`);
+    }
+  }
+  for (const [dataId, ledger] of ledgers) {
+    const observedDataset = inventory.datasets[dataId];
+    if (!observedDataset) {
+      missingInObservation.push(`${dataId} (データごと観測なし)`);
+      continue;
+    }
+    for (const featureType of ledger.featureTypes) {
+      const observed = observedDataset.featureTypes[featureType.key];
+      if (!observed) {
+        missingInObservation.push(`${dataId}/${featureType.key} (地物の種類ごと観測なし)`);
+        continue;
+      }
+      for (const attribute of featureType.attributes) {
+        if (!observed.attributes.includes(attribute.name)) missingInObservation.push(`${dataId}/${featureType.key}/${attribute.name}`);
+      }
+    }
+  }
+  return {
+    unorganized: unorganized.sort(),
+    missingInObservation: missingInObservation.sort(),
+    observedDatasets: Object.keys(inventory.datasets).length,
+    observedAttributes,
+  };
+}

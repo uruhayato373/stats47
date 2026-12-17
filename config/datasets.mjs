@@ -926,6 +926,15 @@ export const DATASETS = [
     ],
   }),
   d("geo.subjects-schema", "data/geo/subjects/subjects.schema.json", "schema", "data", "data", "上の台帳の JSON Schema"),
+  d("geo.questions", "data/geo/questions/questions.json", "master", "data", "data", "地域分析の問いのページ (/geo/<問い>) の台帳 (分析の型 = 組の作り方・途中結果・検算・図の決まりと、問いごとの入力・組の決め方・読み方・言わないこと・関係・公開の状態。geo は計算と並べた結果まで。GEO-QUESTION-DESIGN-01)", {
+    schema: "data/geo/questions/questions.schema.json",
+    refs: [
+      { field: "questions[].inputs[].ksjDataId", to: "geo.ksj-datasets", key: "datasets.$keys" },
+      { field: "questions[].inputs[].metricKey", to: "registry:metrics" },
+      { field: "questions[].analysisType", to: "geo.questions", key: "analysisTypes[].id" },
+    ],
+  }),
+  d("geo.questions-schema", "data/geo/questions/questions.schema.json", "schema", "data", "data", "上の台帳の JSON Schema"),
   d("geo.ksj-datasets", "data/geo/ksj/datasets.json", "master", "data", "data", "国土数値情報 (KSJ) の登録データセット (dataId をキーにした純メタと ranking 定義。notes は判断の記録)。技術設定は registry.ts。読み込みは packages/gis/src/mlit-ksj/datasets.ts", {
     schema: "config/schema/geo.ksj-datasets.schema.json",
     refs: [
