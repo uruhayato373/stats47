@@ -2,6 +2,234 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "single-mother-households-income-under100",
+      "pageId": "ranking:single-mother-households-income-under100",
+      "title": "所得100万円未満の母子世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008606",
+          "filters": {
+            "cdTab": "003-2022",
+            "cdCat01": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008606",
+          "cdCat01": "1",
+          "cdTab": "003-2022"
+        },
+        "derived": false,
+        "configHash": "5cc577ae8f12da39"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:single-parent-households",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:single-mother-households-income-under100",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:single-parent-households",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "single-parent-households"
+      ]
+    },
+    {
       "metricKey": "single-mother-public-assistance-households",
       "pageId": "ranking:single-mother-public-assistance-households",
       "title": "生活保護を受ける母子世帯数",
@@ -10196,49 +10424,6 @@
       "consumers": [
         {
           "pageId": "ranking:standard-fiscal-revenue",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "standard-fiscal-revenue-municipality",
-      "pageId": "ranking:standard-fiscal-revenue-municipality",
-      "title": "基準財政収入額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D2205"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D2205"
-        },
-        "derived": false,
-        "configHash": "81509062e721f1f5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:standard-fiscal-revenue-municipality",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:local-finance",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:standard-fiscal-revenue-municipality",
           "kind": "ranking"
         }
       ],

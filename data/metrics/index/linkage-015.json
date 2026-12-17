@@ -2,6 +2,224 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "laundry-beauty-bath-industry-revenue",
+      "pageId": "ranking:laundry-beauty-bath-industry-revenue",
+      "title": "洗濯・理容・美容・浴場業の企業売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.stat.go.jp/data/e-census/2021/kekka/pdf/k_outline.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1bdf368add768f79"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:local-services",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:laundry-beauty-bath-industry-revenue",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:local-services",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "local-services"
+      ]
+    },
+    {
       "metricKey": "laundry-detergent-consumption-expenditure",
       "pageId": "ranking:laundry-detergent-consumption-expenditure",
       "title": "洗濯用洗剤消費支出額",
@@ -12494,427 +12712,6 @@
       ],
       "themes": [
         "household-food-spending"
-      ]
-    },
-    {
-      "metricKey": "marine-aquaculture-harvest",
-      "pageId": "ranking:marine-aquaculture-harvest",
-      "title": "海面養殖業収獲量",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C312201"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C312201"
-        },
-        "derived": false,
-        "configHash": "c62045e02d31862b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:fishery-marine",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area:01000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:02000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:03000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:04000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:05000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:06000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:07000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:08000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:09000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:10000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:11000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:12000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:13000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:14000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:15000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:16000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:17000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:18000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:19000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:20000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:21000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:22000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:23000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:24000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:25000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:26000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:27000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:28000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:29000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:30000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:31000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:32000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:33000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:34000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:35000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:36000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:37000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:38000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:39000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:40000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:41000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:42000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:43000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:44000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:45000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:46000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:47000",
-          "kind": "area"
-        },
-        {
-          "pageId": "blog:fishery-catch-aquaculture-shift",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:marine-aquaculture-harvest",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:fishery-marine",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "fishery-marine"
       ]
     }
   ]

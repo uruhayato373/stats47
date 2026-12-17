@@ -31,7 +31,7 @@ export const retailEstablishmentsByPrefecture: MetricConfig = {
   },
   "display": {
     "conversionFactor": 1,
-    "decimalPlaces": 1,
+    "decimalPlaces": 0,
   },
   "seoTitle": "小売業が東京に集中する理由｜東京87,895店 vs 鳥取4,733店・18.6倍の格差 (2021)",
   "isActive": true,

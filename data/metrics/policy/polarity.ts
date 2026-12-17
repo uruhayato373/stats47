@@ -364,6 +364,7 @@ export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
   "laundry-beauty-bath-industry-revenue": { polarity: "neutral", evidence: "洗濯理容美容浴場業の企業売上総額は価格と企業本所の集中を含み、利益率やサービスの質と同一視できない。" },
   "layer-hen-count": { polarity: "neutral", evidence: "6か月以上の採卵鶏成鶏めすの飼養羽数は生産規模で、需要・採算・飼養環境を併せなければ良否を判断できない。" },
   "long-term-care-certified-persons": { polarity: "neutral", evidence: "要支援要介護認定者数は高齢人口と認定への到達を反映し、未申請者や必要支援の充足を含めた地域の健康状態ではない。" },
+  "flood-zone-population-share": { polarity: "neutral", evidence: "想定最大規模の浸水想定区域に住む人口の割合で、区域図を作った河川の範囲の差を含み、堤防・避難体制・実際の被害を表さない。割合の高低を良否にしない。" },
   "low-elevation-population-ratio-5m": { polarity: "neutral", evidence: "平均標高5m以下のメッシュに住む人口の割合は、浸水・高潮・津波にさらされうる土地の人口を示すが、堤防・排水・避難体制を含まず、実際の被害や安全性ではない。5mに公的な基準も確認できないため、割合の高低を良否にしない。" },
   "media-production-employees": { polarity: "neutral", evidence: "映像音声文字情報制作業の従業者実数は産業立地の規模であり、作品の質・働き方・地域文化の豊かさを直接示さない。" },
   "media-production-establishments": { polarity: "neutral", evidence: "映像音声文字情報制作業の事業所実数は事業の分散と集約を反映し、制作能力や文化的価値とは一致しない。" },

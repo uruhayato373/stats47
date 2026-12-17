@@ -27,6 +27,7 @@ on:
           - flood-statistics
           - national-assessment
           - culture-tourism
+          - flood-zone-population
       dry_run:
         description: 'false のときだけ R2 へ上げる (それ以外は取得・検査・差分の表示のみ)'
         required: false
@@ -77,6 +78,7 @@ jobs:
             flood-statistics) script=packages/ops/src/data/ingest-flood-statistics.mjs; report=.local/verification/themes/flood-statistics-source.json ;;
             national-assessment) script=packages/ops/src/open-data/ingest-national-assessment.mjs; report=.local/verification/themes/national-assessment-source.json ;;
             culture-tourism) script=packages/ops/src/open-data/ingest-culture-tourism.mjs; report=.local/verification/themes/culture-tourism-source.json ;;
+            flood-zone-population) script=packages/ops/src/data/ingest-flood-zone-population.mjs; report=.local/verification/themes/flood-zone-population-source.json ;;
             ndb-questionnaire)
               script=.claude/scripts/themes/ingest-ndb-questionnaire.mjs
               report=.local/verification/themes/ndb-questionnaire-source.json

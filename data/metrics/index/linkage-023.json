@@ -2,6 +2,46 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "population-aged-under-15",
+      "pageId": null,
+      "title": "15歳未満人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A1301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000020201",
+          "cdCat01": "A1301"
+        },
+        "derived": false,
+        "configHash": "d25c5e88e93d5123"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:population-aged-under-15",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:population-aged-under-15",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "population-aged-under-15-female",
       "pageId": null,
       "title": "15歳未満人口",
@@ -9514,38 +9554,6 @@
         },
         {
           "pageId": "ranking:private-establishments-size-50-99",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "private-final-consumption-expenditure-nominal-h27",
-      "pageId": null,
-      "title": "民間最終消費支出",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C1321"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C1321"
-        },
-        "derived": false,
-        "configHash": "cbbe2bae5680b271"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:private-final-consumption-expenditure-nominal-h27",
           "kind": "ranking"
         }
       ],

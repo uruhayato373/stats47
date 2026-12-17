@@ -928,6 +928,7 @@ import { floodDamagePublicInfrastructure } from "../../../data/metrics/flood-dam
 import { floodDamageRoad } from "../../../data/metrics/flood-damage-road";
 import { floodDamageTotal } from "../../../data/metrics/flood-damage-total";
 import { floodDeaths } from "../../../data/metrics/flood-deaths";
+import { floodZonePopulationShare } from "../../../data/metrics/flood-zone-population-share";
 import { floorAreaNewOwnerDwelling } from "../../../data/metrics/floor-area-new-owner-dwelling";
 import { floorAreaNewRentedDwelling } from "../../../data/metrics/floor-area-new-rented-dwelling";
 import { floorAreaPerDwellingOwner } from "../../../data/metrics/floor-area-per-dwelling-owner";
@@ -4301,6 +4302,7 @@ export const METRICS_REGISTRY: MetricRegistry = {
   "flood-damage-road": floodDamageRoad,
   "flood-damage-total": floodDamageTotal,
   "flood-deaths": floodDeaths,
+  "flood-zone-population-share": floodZonePopulationShare,
   "floor-area-new-owner-dwelling": floorAreaNewOwnerDwelling,
   "floor-area-new-rented-dwelling": floorAreaNewRentedDwelling,
   "floor-area-per-dwelling-owner": floorAreaPerDwellingOwner,

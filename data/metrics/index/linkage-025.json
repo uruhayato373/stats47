@@ -2,6 +2,57 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "public-phone-count",
+      "pageId": "ranking:public-phone-count",
+      "title": "公衆電話設置台数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H7602"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H7602"
+        },
+        "derived": false,
+        "configHash": "ac563ee22b6b3211"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "blog:public-phone-count",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-phone-count-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-phone-count-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-phone-prefecture-vanishing",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:public-phone-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-phone-count-per-1000",
       "pageId": null,
       "title": "公衆電話設置台数",
@@ -12603,38 +12654,6 @@
         },
         {
           "pageId": "ranking:resident-registry-population-total",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "residential-and-mixed-area-ratio",
-      "pageId": "ranking:residential-and-mixed-area-ratio",
-      "title": "住居専用・住居地域面積比率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010208",
-          "filters": {
-            "cdCat01": "#H0720202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010208",
-          "cdCat01": "#H0720202"
-        },
-        "derived": false,
-        "configHash": "441eaf36e2f960d9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:residential-and-mixed-area-ratio",
           "kind": "ranking"
         }
       ],

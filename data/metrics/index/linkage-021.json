@@ -2,6 +2,46 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "owner-occupied-dwellings",
+      "pageId": null,
+      "title": "持ち家数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H1310"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000020208",
+          "cdCat01": "H1310"
+        },
+        "derived": false,
+        "configHash": "d60b26c46072b28f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:owner-occupied-dwellings",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:owner-occupied-dwellings",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "owner-occupied-housing-ratio",
       "pageId": "ranking:owner-occupied-housing-ratio",
       "title": "持ち家比率",
@@ -9005,38 +9045,6 @@
         },
         {
           "pageId": "ranking:physical-disability-rehabilitation-facility-capacity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "physical-disability-rehabilitation-facility-capacity-per-100k",
-      "pageId": null,
-      "title": "身体障害者更生援護施設定員数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010210",
-          "filters": {
-            "cdCat01": "#J04301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010210",
-          "cdCat01": "#J04301"
-        },
-        "derived": false,
-        "configHash": "75952984045b7827"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:physical-disability-rehabilitation-facility-capacity-per-100k",
           "kind": "ranking"
         }
       ],

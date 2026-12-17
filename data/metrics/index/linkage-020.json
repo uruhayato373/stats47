@@ -2,6 +2,43 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "other-health-service-consumption-expenditure",
+      "pageId": "ranking:other-health-service-consumption-expenditure",
+      "title": "他の保健医療サービス消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "060400080",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "060400080",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "072c17fc8c5795d7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-health-service-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "other-health-supplies-consumption-expenditure",
       "pageId": "ranking:other-health-supplies-consumption-expenditure",
       "title": "他の保健医療用品・器具消費支出額",
@@ -4740,46 +4777,6 @@
         },
         {
           "pageId": "ranking:owner-housing-floor-area-starts",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "owner-occupied-dwellings",
-      "pageId": null,
-      "title": "持ち家数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H1310"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020208",
-          "cdCat01": "H1310"
-        },
-        "derived": false,
-        "configHash": "d60b26c46072b28f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:owner-occupied-dwellings",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:owner-occupied-dwellings",
           "kind": "ranking"
         }
       ],

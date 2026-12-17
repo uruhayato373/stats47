@@ -2,6 +2,42 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "nurses-per-100k-population",
+      "pageId": "ranking:nurses-per-100k-population",
+      "title": "人口10万対看護師数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004026841",
+          "filters": {
+            "cdTab": "0310"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004026841",
+          "cdTab": "0310"
+        },
+        "derived": false,
+        "configHash": "faeccb749538e46f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:retail-store-count-vs-nurses-per-100k-population",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:nurses-per-100k-population",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "nursing-assistant-annual-income",
       "pageId": "ranking:nursing-assistant-annual-income",
       "title": "看護助手の平均年収",
@@ -7013,43 +7049,6 @@
       "consumers": [
         {
           "pageId": "ranking:other-grains-consumption-quantity",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-health-service-consumption-expenditure",
-      "pageId": "ranking:other-health-service-consumption-expenditure",
-      "title": "他の保健医療サービス消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "060400080",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "060400080",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "072c17fc8c5795d7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-health-service-consumption-expenditure",
           "kind": "ranking"
         }
       ],

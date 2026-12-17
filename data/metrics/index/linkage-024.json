@@ -2,6 +2,38 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "private-final-consumption-expenditure-nominal-h27",
+      "pageId": null,
+      "title": "民間最終消費支出",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010103",
+          "filters": {
+            "cdCat01": "C1321"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010103",
+          "cdCat01": "C1321"
+        },
+        "derived": false,
+        "configHash": "cbbe2bae5680b271"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-final-consumption-expenditure-nominal-h27",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "private-final-consumption-expenditure-real-h27",
       "pageId": null,
       "title": "民間最終消費支出",
@@ -6625,57 +6657,6 @@
       "consumers": [
         {
           "pageId": "ranking:public-nursery-student-ratio",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "public-phone-count",
-      "pageId": "ranking:public-phone-count",
-      "title": "公衆電話設置台数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H7602"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H7602"
-        },
-        "derived": false,
-        "configHash": "ac563ee22b6b3211"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "blog:public-phone-count",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:public-phone-count-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:public-phone-count-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:public-phone-prefecture-vanishing",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:public-phone-count",
           "kind": "ranking"
         }
       ],
