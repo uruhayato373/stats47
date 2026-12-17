@@ -318,7 +318,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 全 15 型について、機械の検査の有無と無い理由を台帳 (blog.critic-finding-gates) に書いた。相関の強さの語と pearsonR の食い違いを検査に足し (warning)、correlation の promotedAt を 12-17 にした。2026-12-12 の集計は reader-value 84 本・chart-text 74 本・causal 64 本で、意味の判定が要る 3 型が大半を占める。次は指摘の実例を article-writer の手順へ入れ、次の digest で件数を確かめる
 
 ### [RANKING-VIEW-CONSOLIDATE-FOLLOWUP-01] 見方違いのページの統合 (2026-11-25) で残した後片付けと、調査で見つけたランキングの不具合
-タグ: [サイト品質] [種類:改善] [実行:対話] [起票:2026-11-25] [領域:サイト]
+タグ: [サイト品質] [種類:改善] [実行:対話] [起票:2026-11-25] [領域:サイト] [待ち:承認]
 
 - **担当工程** [M] `ranking-ui-manager` RankingItemの残る2項目の利用箇所を照合し型検査の範囲を確定。
 - **2026-11-30 の棚卸し**: 次の 1 段: `RankingItem` の未使用 2 項目を消して type-check を通す
@@ -336,6 +336,7 @@ updated: 2026-12-15
 - **観測 (2026-12-15)** リリース #1380 の後、本番の /ranking/treatment-rate-asthma-inpatient と /ranking/population-density-per-km2-total-area から「面積100km²当たり」が消えたことを確かめた。「率をもう一度割る切り替え」は完了。
 - **観測 (2026-12-16)** 2026-12-16 幅1280pxで表の右端「偏差値」が12px切れる(表の枠348pxに対し列の合計360px)。県の指標でも同じ。RankingDataTable の列幅か MapTableSplit の表の幅を直す。
 - **観測 (2026-12-17)** ①②④と偏差値の列の切れは済み (develop)。所属漏れは全 active キーと 17 カテゴリの突合で 0 件。残り: ③ 転送済み 128 キーの R2 の ai-content.json・ogp 画像 (計 384 件) の削除の承認。item.json と values.json はテーマが使うので残す
+- **変更 (2026-12-17)** ①②④と偏差値の列の切れは develop で済み。残る③は、転送済み 128 キーの R2 の ai-content.json と OGP 画像 384 件の削除で、元に戻せないのでオーナーの承認が要る
 
 ### [DATA-PACK-BUNDLE-01] 作り直したデータ集のパック 13 本を note の有料記事へ差し替える (数日に分ける)
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-11-05] [領域:商品] [待ち:ログイン]
@@ -1463,7 +1464,7 @@ updated: 2026-12-15
 - **完了条件**: `--audit-only` で 286 件すべてが compliant。
 
 ### [STATE-R2-MIGRATION-01] 日次観測 state の残り 4 domain を R2 `state/` へ移す (psi → cloudflare → url-inspection → search-growth)
-タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:git log --since=4.weeks --name-only -- .claude/state/metrics | sort -u | wc -l が 230 未満、かつ curl -sI https://storage.stats47.jp/state/psi/index.json が 200] [起票:2026-09-14] [期日:2026-12-12] [領域:管理]
+タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:git log --since=4.weeks --name-only -- .claude/state/metrics | sort -u | wc -l が 230 未満、かつ curl -sI https://storage.stats47.jp/state/psi/index.json が 200] [起票:2026-09-14] [期日:2026-12-12] [領域:管理] [待ち:承認]
 
 - **担当工程** [S] `r2-publisher` 残る1領域の保管キーと読取元を照合し移行条件を確認。
 - **2026-11-30 の棚卸し**: 次の 1 段: cloudflare の日次の書き戻しを R2 へ移す
@@ -1481,6 +1482,7 @@ updated: 2026-12-15
 - **観測 (2026-12-15)** 2026-12-15: psi は済み (state/psi/index.json が 200)。cloudflare は 12-01 以降も日次の書き戻しが 12 コミットあり未着手。期限 12-12 は過ぎたままにして、12-19 の週次で着手するか候補へ下げるかを決める
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「cloudflare-usage-daily.yml に prepare → diff-push-r2.ts --prefix state/cloudflare/snapshots/ → verify を入れ git add を history.csv と LATEST.md に絞る変更とテストを書く」。確かめ方: git log --since=4.weeks --oneline -- data/cloudflare/snapshots が日次 commit を出さず、state/cloudflare/index.json が 200
 - **観測 (2026-12-17)** 残り 3 領域 (cloudflare・url-inspection・search-growth) の移行を実装し、枝 feat/state-r2-cutover に置いた。develop だけ先に変えると、main の定期実行が新しい保存先へ出さずに生データを失うため、次の本番リリースの直前に develop へ入れる。リリース後に 4 本の workflow を 1 回ずつ動かし、state/ の index.json が 200 を返すことを確かめて閉じる。Cloudflare の過去 30 日分は R2 に無いので、残すなら 1 回だけ送る
+- **変更 (2026-12-17)** 残り 3 領域の実装は枝 feat/state-r2-cutover で済み。develop だけ先に変えると main の定期実行が生データを失うので、次の本番リリースの承認と同時に入れる。その後に 4 本の workflow を 1 回ずつ動かして閉じる
 
 ### [STATE-R2-LIFECYCLE-01] R2 `state/` prefix の object lifecycle rule (400 日) をオーナーが設定する
 タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [検証:Cloudflare ダッシュボード R2 → stats47 → Settings → Object lifecycle rules に prefix state/ の 400 日ルールがある] [起票:2026-09-14] [期日:2026-12-12] [領域:管理] [待ち:ログイン]
@@ -1856,17 +1858,6 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 
 - **担当工程** [S] `strategy-advisor` 変更を決定した表現1件をBRAND-PROBLEM-FRAMING-FOLLOWUP-01と突合。
 サイト・note・SNS の著者紹介の文言を揃える。経歴の書き方は本人に確認してから変える。（出典: obsidian の TODO マスタ ^t-0006 から移管・2026-10-19）
-
-### [X-BOOKMARKS-FOLLOWUP-01] X のブックマークで採用 (adopt) にした切り口・道具・見せ方の受け皿
-タグ: [コンテンツ・SNS] [種類:改善] [実行:対話] [検証:npm run check-datasets] [起票:2026-12-10] [領域:サイト]
-
-- **担当工程** [S] `x-strategist` 採用済みの1案を着地先の原票に結び二重起票を除外。
-- **出どころ**: 台帳 `x.bookmarks` (`data/x-bookmarks/bookmarks.json`) の `verdict: "adopt"` で、`destination.id` がこのカードの行。原本は Drive `stats47/Xブックマーク/` (手順 `.claude/skills/sns/x-bookmarks/SKILL.md`)。画像・本文は流用せず、一次資料から作り直す。
-- **データ源 (open-data-curator が `open-data.datasets` へ足すか判断)**: 不動産情報ライブラリの内水浸水想定区域と API 更新 (2125462386664763522)・気象庁の約 1,700 地点 150 年分の観測の Parquet 版、一次は気象庁 (2125499455478939881)・国土数値情報の鉄道時系列 N05 (1283578572905435137)・KSJ Browser (QGIS から国土数値情報を直接追加する道具、2116078252167246294)。
-- **記事・テーマの切り口 (blog-seo-strategist / theme-designer)**: 49 指標で似た自治体を色で示す (2126627832680075610)・日本人減でも外国人増で人口が増える区 (2040699757740609695)・国勢調査 2025 の人口減少率 (2112655343776063516)・通勤手段 1 位で分かるクルマ社会と電車社会の境 (1208349153006252035)・家計構造調査の費目別の比重 (2079543651592753605)・パーソントリップ調査の駅の来訪目的 (2093852038497243268)・女性が男性より多い市区町村、buzz-map の案 `female-majority-muni` と同じ (2076182007328248154)。 2026-12-10 の確認: 人口減少率・外国人・女性多数は公開済みの記事が既にある。通勤手段は `commute-car-train-share-prefecture-gap`、費目の比重は `housing-budget-share-kakei-prefecture-gap` として書き、critic PASS で送り箱に `published: false` のまま置いた (公開は未判断)。パーソントリップと似た自治体は stats47 にデータか機能が無く未着手。
-- **見せ方 (chart-component-builder / sns-renderer)**: サンキー図で選んだ流れだけ色を付ける (2116406769224445981)・交通量を線の太さで描く鉄道地図 (2116319481853309068)・鉄道網の年次の変遷 (1283386187240009728)・鉄道・高速・空港の整備史の年次アニメ (2076861742135775368)。
-- **道具・手法 (開発)**: Anthropic の Frontend Design スキル (2116337353904288234)・無料の SEO 監査ツール SEOnaut (2112735477023605138)・Claude Code のセキュリティプラグイン (2059771642172350485)・Claude Code の設定を見直して費用を下げる手順 (2059816987086533030)。
-- **完了条件**: 各行が担当の台帳 (企画・データ源・部品) に入るか、採らないと決めて台帳の行を `reference` に直す。毎週の新しい adopt はこのカードに 1 行足す。
 
 ### [THEME-REDESIGN-FOLLOWUP-01] テーマのページの作り直し (少子高齢化の見本) で残したことと、見本の承認後の段 2〜4
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-12-12] [領域:サイト]
