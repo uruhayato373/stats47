@@ -3,8 +3,8 @@
   "generatedAt": "2026-12-17",
   "linkage": {
     "auditedAt": "2026-12-17",
-    "metrics": 2814,
-    "resolved": 2689,
+    "metrics": 2815,
+    "resolved": 2699,
     "unresolved": 0,
     "coveragePct": 100,
     "unresolvedByReason": {},
@@ -1645,6 +1645,40 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "emergency-rescue-status",
+      "name": "救急・救助の現況",
+      "organization": "消防庁",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "r2-drift",
+      "editorialStatus": "fallback",
+      "itemCount": 9,
+      "activeItemCount": 9,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": false,
+      "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "employment-insurance-annual-report",
       "name": "雇用保険事業年報",
       "organization": "厚生労働省",
@@ -2880,8 +2914,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 40,
-      "activeItemCount": 40,
+      "itemCount": 41,
+      "activeItemCount": 41,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,

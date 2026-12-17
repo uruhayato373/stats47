@@ -1,0 +1,11 @@
+{
+  "kind": "metric",
+  "metricKey": "rice-harvest-volume",
+  "year": "2019〜2025",
+  "source": "r2:app/ranking/rice-harvest-volume/values.json",
+  "unit": "t",
+  "label": "水稲収穫量",
+  "transform": "2025年産の上位6道県 (新潟県・北海道・秋田県・福島県・山形県・宮城県) の2019〜2025年産の値をそのまま並べた",
+  "upstream": "metric config (data/metrics/rice-harvest-volume.ts) → 作物統計調査 (収穫量累年統計) → R2 app/ranking",
+  "fetchedAt": "2026-12-17"
+}

@@ -57,8 +57,5 @@ export const ambulanceHospitalArrivalTime: MetricConfig = {
   calculation: {
     isCalculated: false,
   },
-  surveyScope: 'not-applicable',
-  surveyScopeReason:
-    '消防機関の救急搬送実績を集計した行政業務報告で、統計調査を原典としないため',
   isActive: true,
 };

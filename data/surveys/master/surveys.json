@@ -2981,5 +2981,24 @@
     "isActive": true,
     "createdAt": "2026-12-17 00:00:00",
     "updatedAt": "2026-12-17 00:00:00"
+  },
+  {
+    "id": "emergency-rescue-status",
+    "sourceKind": "survey",
+    "externalId": null,
+    "parentSourceId": null,
+    "name": "救急・救助の現況",
+    "organization": "消防庁",
+    "url": "https://www.fdma.go.jp/publication/rescue/post-7.html",
+    "description": "消防機関の救急出動・救急搬送・救助活動の実績を、消防庁が毎年まとめた報告。標本調査ではなく行政業務の記録の集計で、搬送人員は傷病程度別などに区分される。",
+    "attributionText": null,
+    "license": null,
+    "licenseUrl": null,
+    "baseUrl": null,
+    "linkTemplate": null,
+    "displayOrder": 999,
+    "isActive": true,
+    "createdAt": "2026-12-17 00:00:00",
+    "updatedAt": "2026-12-17 00:00:00"
   }
 ]

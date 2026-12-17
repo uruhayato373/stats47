@@ -1,0 +1,30 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "rice-harvest-volume",
+      "year": "2019〜2025",
+      "role": "収穫量",
+      "sourceName": "作物統計調査"
+    },
+    {
+      "rankingKey": "rice-cultivated-area",
+      "year": "2019〜2025",
+      "role": "作付面積",
+      "sourceName": "作物統計調査"
+    },
+    {
+      "rankingKey": "rice-yield-per-10a",
+      "year": "2019〜2025",
+      "role": "10a当たり収量",
+      "sourceName": "作物統計調査"
+    }
+  ],
+  "formula": "年ごとに47都道府県の収穫量を合計し、上位10県の合計・東北6県と北陸4県 (新潟・富山・石川・福井) の合計の割合を求めた。収穫量と作付面積の相関係数は、年ごとに47都道府県の値でピアソンの積率相関係数を求めた (小数第3位)",
+  "source": "r2:app/stats/{rice-harvest-volume,rice-cultivated-area,rice-yield-per-10a}/values.json",
+  "year": "2019〜2025年",
+  "unit": "t",
+  "label": "水稲収穫量の年ごとの集計",
+  "upstream": "metric config → 作物統計調査 (収穫量累年統計) → R2 app/stats",
+  "fetchedAt": "2026-12-17"
+}

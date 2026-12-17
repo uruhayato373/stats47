@@ -7870,6 +7870,18 @@
           "filters": {
             "cdCat01": "#L02211"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002070003",
+          "filters": {
+            "cdTab": "01",
+            "cdCat01": "059",
+            "cdCat02": "03"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -7878,8 +7890,25 @@
           "statsDataId": "0000010212",
           "cdCat01": "#L02211"
         },
-        "derived": false,
-        "configHash": "0d3f982cb4910c27"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0002070003",
+                "cdCat01": "059",
+                "cdCat02": "03",
+                "cdTab": "01"
+              },
+              "areaRemap": "kakei-capital-city",
+              "valueScale": 0.001
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "baac391c9e48952f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10414,6 +10443,17 @@
           "filters": {
             "cdCat01": "#L04112"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004052037",
+          "filters": {
+            "cdTab": "2",
+            "cdCat01": "0122"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -10422,8 +10462,24 @@
           "statsDataId": "0000010212",
           "cdCat01": "#L04112"
         },
-        "derived": false,
-        "configHash": "53c5022ee9c8b379"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004052037",
+                "cdCat01": "0122",
+                "cdTab": "2"
+              },
+              "timeScope": "annual",
+              "areaRemap": "capital-city-code"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5206df65d7e157a8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10610,6 +10666,17 @@
           "filters": {
             "cdCat01": "#L04104"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004052037",
+          "filters": {
+            "cdTab": "2",
+            "cdCat01": "0002"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -10618,8 +10685,24 @@
           "statsDataId": "0000010212",
           "cdCat01": "#L04104"
         },
-        "derived": false,
-        "configHash": "f696a0e7569a9eb4"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004052037",
+                "cdCat01": "0002",
+                "cdTab": "2"
+              },
+              "timeScope": "annual",
+              "areaRemap": "capital-city-code"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "585ad4dfc639af26"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10718,6 +10801,17 @@
           "filters": {
             "cdCat01": "#L04105"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004052037",
+          "filters": {
+            "cdTab": "2",
+            "cdCat01": "0045"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -10726,8 +10820,24 @@
           "statsDataId": "0000010212",
           "cdCat01": "#L04105"
         },
-        "derived": false,
-        "configHash": "4fbf4b36d93b977d"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004052037",
+                "cdCat01": "0045",
+                "cdTab": "2"
+              },
+              "timeScope": "annual",
+              "areaRemap": "capital-city-code"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "205a6639acf8a1cc"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10786,6 +10896,17 @@
           "filters": {
             "cdCat01": "#L04101"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004052037",
+          "filters": {
+            "cdTab": "2",
+            "cdCat01": "0001"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -10794,8 +10915,24 @@
           "statsDataId": "0000010212",
           "cdCat01": "#L04101"
         },
-        "derived": false,
-        "configHash": "87f5bb4a820bc0d1"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004052037",
+                "cdCat01": "0001",
+                "cdTab": "2"
+              },
+              "timeScope": "annual",
+              "areaRemap": "capital-city-code"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "51e8c72d6c1073e0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11052,6 +11189,17 @@
           "filters": {
             "cdCat01": "#L04106"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004052037",
+          "filters": {
+            "cdTab": "2",
+            "cdCat01": "0054"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -11060,8 +11208,24 @@
           "statsDataId": "0000010212",
           "cdCat01": "#L04106"
         },
-        "derived": false,
-        "configHash": "17a22565fd6895ae"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004052037",
+                "cdCat01": "0054",
+                "cdTab": "2"
+              },
+              "timeScope": "annual",
+              "areaRemap": "capital-city-code"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a3b1262029f7429b"
       },
       "dependencies": [],
       "normalizationDependencies": [],

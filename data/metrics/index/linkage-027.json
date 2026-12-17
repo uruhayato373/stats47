@@ -3713,7 +3713,7 @@
       "sources": [
         {
           "role": "primary",
-          "statsDataId": "0000020208",
+          "statsDataId": "0000010108",
           "filters": {
             "cdCat01": "H227006"
           }
@@ -3722,11 +3722,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020208",
+          "statsDataId": "0000010108",
           "cdCat01": "H227006"
         },
         "derived": false,
-        "configHash": "6e02ccb099d19da3"
+        "configHash": "3c0f4b885df836cb"
       },
       "dependencies": [],
       "normalizationDependencies": [],

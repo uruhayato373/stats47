@@ -240,6 +240,18 @@
           "filters": {
             "cdCat01": "#A06304"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065865",
+          "filters": {
+            "cdTab": "2025_16",
+            "cdCat01": "0",
+            "cdCat02": "00"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -248,8 +260,35 @@
           "statsDataId": "0000010201",
           "cdCat01": "#A06304"
         },
-        "derived": false,
-        "configHash": "3a62c7049e888577"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065865",
+                "cdCat01": "0",
+                "cdCat02": "00",
+                "cdTab": "2025_16"
+              },
+              "axisRatio": {
+                "axis": "cat03",
+                "numeratorCodes": [
+                  "R3"
+                ],
+                "denominatorCodes": [
+                  "0"
+                ]
+              },
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "df995917534d1af8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -859,6 +898,18 @@
           "filters": {
             "cdCat01": "#A06205"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065865",
+          "filters": {
+            "cdTab": "2025_16",
+            "cdCat01": "0",
+            "cdCat02": "00"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -867,8 +918,32 @@
           "statsDataId": "0000010201",
           "cdCat01": "#A06205"
         },
-        "derived": false,
-        "configHash": "77e44f7cb409af9f"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065865",
+                "cdCat01": "0",
+                "cdCat02": "00",
+                "cdTab": "2025_16"
+              },
+              "axisRatio": {
+                "axis": "cat03",
+                "numeratorCodes": [
+                  "3"
+                ],
+                "denominatorCodes": [
+                  "0"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "8d34d853417acb36"
       },
       "dependencies": [],
       "normalizationDependencies": [],

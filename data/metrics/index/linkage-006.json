@@ -3621,6 +3621,16 @@
           "filters": {
             "cdCat01": "A9201"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003411562",
+          "filters": {
+            "cdCat01": "00280"
+          },
+          "years": [
+            2024
+          ]
         }
       ],
       "recipe": {
@@ -3629,8 +3639,24 @@
           "statsDataId": "0000010101",
           "cdCat01": "A9201"
         },
-        "derived": false,
-        "configHash": "7d0a11a95c09004e"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0003411562",
+                "cdCat01": "00280"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "83c4406bb28f556a"
       },
       "dependencies": [],
       "normalizationDependencies": [

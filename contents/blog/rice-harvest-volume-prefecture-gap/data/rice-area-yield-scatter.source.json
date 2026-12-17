@@ -1,0 +1,21 @@
+{
+  "kind": "scatter",
+  "xKey": "rice-cultivated-area",
+  "yKey": "rice-yield-per-10a",
+  "year": "2025",
+  "source": "r2:app/stats/{rice-cultivated-area,rice-yield-per-10a}/values.json",
+  "pearsonR": 0.51,
+  "formula": "ピアソンの積率相関係数。2025年産の47都道府県の点 (横軸 水稲作付面積・縦軸 水稲10a当たり収量) で計算した",
+  "upstream": "metric config → 作物統計調査 (収穫量累年統計) → R2 app/stats",
+  "fetchedAt": "2026-12-17",
+  "axes": {
+    "x": {
+      "year": "2025年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2025年",
+      "proof": "manifest"
+    }
+  }
+}

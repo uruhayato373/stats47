@@ -7571,6 +7571,19 @@
           "filters": {
             "cdCat01": "#A06103"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065865",
+          "filters": {
+            "cdTab": "2025_16",
+            "cdCat01": "0",
+            "cdCat02": "00",
+            "cdCat03": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -7579,8 +7592,25 @@
           "statsDataId": "0000010201",
           "cdCat01": "#A06103"
         },
-        "derived": false,
-        "configHash": "0ea2023985f8c0da"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065865",
+                "cdCat01": "0",
+                "cdCat02": "00",
+                "cdCat03": "0",
+                "cdTab": "2025_16"
+              },
+              "valueScale": 0.0001
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f6b797885b9fb3d3"
       },
       "dependencies": [],
       "normalizationDependencies": [

@@ -4359,6 +4359,17 @@
           "filters": {
             "cdCat01": "#L02411"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002070003",
+          "filters": {
+            "cdTab": "01",
+            "cdCat02": "03"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4367,8 +4378,32 @@
           "statsDataId": "0000010212",
           "cdCat01": "#L02411"
         },
-        "derived": false,
-        "configHash": "c67c79dead175791"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0002070003",
+                "cdCat02": "03",
+                "cdTab": "01"
+              },
+              "axisRatio": {
+                "axis": "cat01",
+                "numeratorCodes": [
+                  "060"
+                ],
+                "denominatorCodes": [
+                  "059"
+                ]
+              },
+              "areaRemap": "kakei-capital-city"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ef36ac1ba86a9b9e"
       },
       "dependencies": [],
       "normalizationDependencies": [],

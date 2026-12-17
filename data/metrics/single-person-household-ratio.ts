@@ -28,9 +28,34 @@ export const singlePersonHouseholdRatio: MetricConfig = {
       2005,
       2010,
       2015,
-      2020
+      2020,
+      2025,
     ],
   },
+  "supplementalSources": [
+    {
+      "years": [2025],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004065865",
+        "cdTab": "2025_16",
+        "cdCat01": "0",
+        "cdCat02": "00",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "3",
+          ],
+          "denominatorCodes": [
+            "0",
+          ],
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004065865",
+      },
+      "reason": "社会・人口統計体系に令和7年国勢調査（2026-09-29公表）が未反映のため、国勢調査の表（0004065865）から直接取る。一般世帯数に占める単独世帯の割合。分子と分母は同じ表の世帯の家族類型（小数1桁に丸める）。2020年は旧表 0003445105 の同じ定義と47都道府県の全値が社会・人口統計体系と一致することを確認済み (2026-12-17)。",
+    },
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

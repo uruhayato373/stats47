@@ -18,8 +18,11 @@
  *   - 県別 /areas/<県>/<テーマ> … 検索から入るのは主にこちら (検索の表示の 94%。2026-11-14)
  *   - 全国版 /themes/<テーマ>
  *
+ * --city <市区町村コード> を --area <その県> と一緒に付けると、その市区町村の /areas/<県>/cities/<市区町村>/<テーマ> だけを測る。
+ * 市区町村の値が無いテーマは 404 が正しいので、--themes で出しているテーマを指定する。
+ *
  * 使い方:
- *   node .claude/scripts/themes/measure-theme-weight.mjs [--base-url <既定は本番>] [--area 13000]
+ *   node .claude/scripts/themes/measure-theme-weight.mjs [--base-url <既定は本番>] [--area 13000] [--city 13104]
  *     [--widths 390,1280] [--themes a,b,c] [--concurrency 4] [--timeout 60000] [--out <file>]
  * 既定の出力は OS の一時領域の stats47-theme-weight/<日付>.json。前後の比較の基準として残す回は
  *   --out data/themes/ui-weight/<日付>.json (台帳 themes.ui-weight) を指定する。
@@ -46,12 +49,13 @@ function areaExcludedThemeKeys() {
 }
 
 function parseArgs(argv) {
-  const args = { baseUrl: siteConfig.SITE_ORIGIN, area: "13000", widths: [390, 1280], concurrency: 4, themes: null, timeout: 60000 };
+  const args = { baseUrl: siteConfig.SITE_ORIGIN, area: "13000", city: null, widths: [390, 1280], concurrency: 4, themes: null, timeout: 60000 };
   const rest = [...argv];
   while (rest.length) {
     const a = rest.shift();
     if (a === "--base-url") args.baseUrl = rest.shift().replace(/\/$/, "");
     else if (a === "--area") args.area = rest.shift();
+    else if (a === "--city") args.city = rest.shift();
     else if (a === "--widths") args.widths = rest.shift().split(",").map(Number);
     else if (a === "--themes") args.themes = rest.shift().split(",");
     else if (a === "--concurrency") args.concurrency = Number(rest.shift());
@@ -208,10 +212,13 @@ async function main() {
   const themes = (args.themes ?? readdirSync(path.join(ROOT, datasetDir("themes.catalogs"))).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5))).sort();
   const areaExcluded = areaExcludedThemeKeys();
   const jobs = themes.flatMap((themeKey) =>
-    [
-      ...(areaExcluded.has(themeKey) ? [] : [{ route: "prefecture", url: `${args.baseUrl}/areas/${args.area}/${themeKey}` }]),
-      { route: "national", url: `${args.baseUrl}/themes/${themeKey}` },
-    ].flatMap((r) => args.widths.map((width) => ({ themeKey, width, ...r }))),
+    (args.city
+      ? [{ route: "municipality", url: `${args.baseUrl}/areas/${args.area}/cities/${args.city}/${themeKey}` }]
+      : [
+          ...(areaExcluded.has(themeKey) ? [] : [{ route: "prefecture", url: `${args.baseUrl}/areas/${args.area}/${themeKey}` }]),
+          { route: "national", url: `${args.baseUrl}/themes/${themeKey}` },
+        ]
+    ).flatMap((r) => args.widths.map((width) => ({ themeKey, width, ...r }))),
   );
   const browser = await chromium.launch();
   const rows = [];
@@ -228,7 +235,7 @@ async function main() {
   await browser.close();
   rows.sort((a, b) => a.themeKey.localeCompare(b.themeKey) || a.route.localeCompare(b.route) || a.width - b.width);
   mkdirSync(path.dirname(args.out), { recursive: true });
-  writeFileSync(args.out, `${JSON.stringify({ measuredAt: new Date().toISOString(), baseUrl: args.baseUrl, area: args.area, widths: args.widths, rows }, null, 2)}\n`);
+  writeFileSync(args.out, `${JSON.stringify({ measuredAt: new Date().toISOString(), baseUrl: args.baseUrl, area: args.area, ...(args.city ? { city: args.city } : {}), widths: args.widths, rows }, null, 2)}\n`);
   const failed = rows.filter((r) => r.status !== 200).length;
   const violations = {};
   for (const row of rows) for (const code of row.violations ?? []) violations[code] = (violations[code] ?? 0) + 1;

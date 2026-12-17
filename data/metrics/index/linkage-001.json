@@ -4125,6 +4125,17 @@
           "filters": {
             "cdCat01": "#A06102"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065949",
+          "filters": {
+            "cdTab": "2025_32",
+            "cdCat01": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -4133,8 +4144,22 @@
           "statsDataId": "0000010201",
           "cdCat01": "#A06102"
         },
-        "derived": false,
-        "configHash": "140d6c18ed2fda93"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065949",
+                "cdCat01": "0",
+                "cdTab": "2025_32"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "22f19cbbd802a346"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7174,6 +7199,18 @@
           "filters": {
             "cdCat01": "#L02734"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002070003",
+          "filters": {
+            "cdTab": "01",
+            "cdCat01": "252",
+            "cdCat02": "04"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -7182,8 +7219,24 @@
           "statsDataId": "0000010212",
           "cdCat01": "#L02734"
         },
-        "derived": false,
-        "configHash": "de31297a5535c22d"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0002070003",
+                "cdCat01": "252",
+                "cdCat02": "04",
+                "cdTab": "01"
+              },
+              "areaRemap": "kakei-capital-city"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a2494fc0d9ceb283"
       },
       "dependencies": [],
       "normalizationDependencies": [],

@@ -57,7 +57,5 @@ export const ambulanceTransportedMild: MetricConfig = {
     conversionFactor: 1,
     decimalPlaces: 0,
   },
-  surveyScope: 'not-applicable',
-  surveyScopeReason: '消防機関の救急自動車による搬送実績を集計した行政業務報告',
   isActive: true,
 };

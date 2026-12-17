@@ -1047,7 +1047,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "self-financing-ratio": 0.5313,
   "sewage-treatment-coverage-rate": 0.6313,
   "sex-ratio-total": 0.5413,
-  "single-person-household-ratio": 0.6654,
+  "single-person-household-ratio": 0.7287,
   "suicide-rate-per-100k": 0.5308,
   "taxpayer-ratio-per-pref-resident": 0.55,
   "total-area-excluding-northern-territories-and-takeshima": 0.9437,

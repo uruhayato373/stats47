@@ -15,8 +15,8 @@ export const disposableIncomeAfterRent: MetricConfig = {
   },
   entities: ['prefecture'],
   // 分子 disposable-income-worker-households を 1975-2024 へ広げたのに合わせる。
-  // 起点 2007 は分母 private-rent-consumption-expenditure の下限 (R2 実測 2007-2024) で、
-  // 差が成立するのは両者が重なる年だけ。上限を 2024 に留めるのは分子と同じ理由 (seoTitle の実数)。
+  // 起点 2007 は分母 private-rent-consumption-expenditure の下限 (R2 実測 2007-2025) で、
+  // 差が成立するのは両者が重なる年だけ。上限は分子・分母の最新年 2025 (2026-12-17 に R2 で 2025 年 47 県を確認。計算型なので calculated-stats の後に値が付く)。
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
@@ -24,7 +24,7 @@ export const disposableIncomeAfterRent: MetricConfig = {
   },
   years: {
     from: 2007,
-    to: 2024,
+    to: 2025,
   },
   yearFormat: 'calendar',
   display: {

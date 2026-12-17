@@ -578,6 +578,28 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "emergency-rescue-status": {
+    "categoryKey": "safetyenvironment",
+    "representatives": [
+      {
+        "rankingKey": "fire-department-emergency-car-count-per-100k",
+        "title": "救急自動車数",
+        "readerLabel": "救急自動車数",
+        "subtitle": "人口10万人当たり"
+      },
+      {
+        "rankingKey": "ambulance-hospital-arrival-time",
+        "title": "救急搬送 病院収容所要時間",
+        "readerLabel": "救急搬送病院収容所要時間"
+      },
+      {
+        "rankingKey": "ambulance-transported-deaths",
+        "title": "救急搬送人員（初診時死亡）",
+        "readerLabel": "救急搬送人員（初診時死亡）",
+        "subtitle": "救急自動車・2024年中"
+      }
+    ]
+  },
   "employment-insurance-annual-report": {
     "categoryKey": "socialsecurity",
     "representatives": [
