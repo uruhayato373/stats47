@@ -689,3 +689,12 @@ blog-batch-20261217080058,2026-12-17,miyagi-migration-flow,claude-sonnet,claude-
 blog-batch-20261217080058,2026-12-17,shizuoka-migration-flow,claude-sonnet,claude-sonnet,low,4,3,42781,24605,0.4171,pass,PASS,179
 blog-batch-20261217080058,2026-12-17,gunma-migration-flow,claude-sonnet,claude-sonnet,low,4,3,40227,22520,0.3861,pass,PASS,167
 blog-batch-20261217080058,2026-12-17,hokkaido-migration-flow,claude-sonnet,claude-sonnet,low,2,2,23279,22687,0.3200,pass,PASS,176
+blog-batch-20261217081142,2026-12-17,miyagi-municipal-finance,claude-sonnet,claude-sonnet,low,3,0,12280,14217,0.1752,reject,,113
+blog-batch-20261217081142,2026-12-17,aichi-municipal-finance,claude-sonnet,claude-sonnet,low,3,0,13694,15025,0.1871,reject,,120
+blog-batch-20261217081142,2026-12-17,osaka-municipal-finance,claude-sonnet,claude-sonnet,low,3,0,12902,16059,0.1953,reject,,129
+blog-batch-20261217081142,2026-12-17,shizuoka-municipal-finance,claude-sonnet,claude-sonnet,low,3,0,12321,15939,0.1925,reject,,126
+blog-batch-20261217081641,2026-12-17,aichi-municipal-finance,claude-sonnet,claude-sonnet,low,3,3,37377,17941,0.3289,pass,REVISE,132
+blog-batch-20261217081641,2026-12-17,tokyo-municipal-finance,claude-sonnet,claude-sonnet,low,3,3,40172,24172,0.4024,pass,PASS,180
+blog-batch-20261217081641,2026-12-17,miyagi-municipal-finance,claude-sonnet,claude-sonnet,low,4,4,54356,27637,0.4938,pass,PASS,208
+blog-batch-20261217081641,2026-12-17,osaka-municipal-finance,claude-sonnet,claude-sonnet,low,3,3,41132,30761,0.4721,pass,REVISE,229
+blog-batch-20261217081641,2026-12-17,shizuoka-municipal-finance,claude-sonnet,claude-sonnet,low,4,4,55052,33956,0.5597,pass,PASS,251
