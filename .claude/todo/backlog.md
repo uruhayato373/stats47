@@ -865,6 +865,7 @@ updated: 2026-12-15
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本の上書き。理由: 観測値を新しい年へ上げる更新
 - **2026-11-30 の確認**: 年次更新待ちの 97 指標 (stale-data-years.json の releaseDue) は、どれも R2 の最新年が config の years.to まで取り込み済みで、取り込み忘れではない。e-Stat の表自体が古い (例: 賃金の表 0003445758 は 2023 年まで)。調査ごとに新しい表を探して config を直す作業になる
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「賃金構造基本統計 (37 指標) で e-Stat に新しい年の表があるかを検索して表にする」。確かめ方: releaseDue の指標が 0 件か、残す理由が調査ごとに書かれている
+- **観測 (2026-12-17)** 2026-12-17: 調査ごとに e-Stat の新しい表を調べた。定義を広げた 6 指標 (develop): 所定内給与額の男・女と男女賃金格差を 2020〜2023 年、乳児死亡数・早期新生児死亡数・合計特殊出生率を 2024 年まで (人口動態 0003411562。過去 10 年の 47 県が SSDS と一致)。R2 への反映は次の本番反映の後に data-refresh を metric=male-scheduled-earnings,female-scheduled-earnings,gender-wage-gap,infant-deaths,early-neonatal-deaths,total-fertility-rate で起動する (11-30 承認済み)。新しい表が無い: 賃金構造の残り・学校基本調査 15・学校保健 5 (県別は 2019 年度まで)・医療施設 10 (静態は 2026 年)・県民経済計算 3。新しい表はあるが未着手: 国勢調査 7 (令和7年の表は 2026-09-29 公表済み)・家計調査 10・消費者物価 5。補完元 (supplementalSources) が単位の換算を持てず、市区町村も持つ指標では市区町村の一部の年だけを足してしまうので、先に補完元へ valueScale と対象の範囲を足す。未照合: 人口推計
 
 ### [BLOG-HEADLESS-AUTHOR-01] ブログ執筆を headless `claude -p` のバッチに移し、本数を増やしながら 1 本あたりの費用と通過率を記録する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:npx tsx packages/ai-content/src/scripts/write-blog-headless.ts --dry-run] [起票:2026-10-28] [領域:サイト] [進行中]
@@ -1742,14 +1743,7 @@ updated: 2026-12-15
 
 | priority | candidate_slug | category | suggested_theme | estat_stats_data_id | rationale | status |
 | --- | --- | --- | --- | --- | --- | --- |
-| high | ambulance-dispatch-count | safetyenvironment | healthcare | 0000010111 | SSDS K1210、47県。**保留**: 原典「救急・救助の現況」が調査マスタに無い。登録後に独立の件数指標として採用 | hold |
-| high | average-household-members | population | population-dynamics | 0003414255 | 国勢調査2020 cdTab=1390、47県。人口動態テーマの世帯構造を補う。**統合先候補** average-persons-per-general-household (1980〜2020・47県)。表の分母を確かめてから統合 | hold |
-| high | average-job-tenure | laborwage | labor-wages | 0003426933 | 賃金構造基本統計 tab=02・cat04=01,cat03=01、47県・2020〜2023。**採用** (勤続年数の既存指標なし)。次は指標の定義を作る | adopt |
-| medium | household-head-average-age | economy | consumer-prices | 0003348239 | 家計調査2024、県庁所在市52件。都道府県値と誤認しない表示設計が必要 | pending |
-| medium | fishery-species-catch-salmon | agriculture | fishery-marine | 0003425253 | さけ・ます類、2019、cat01=100-150。鮮度を明示する | pending |
-| medium | fishery-species-harvest-nori | agriculture | fishery-marine | 0003425258 | のり類養殖収獲量、2019。既存魚種テーマの欠測 | pending |
-| medium | fishery-species-harvest-oyster | agriculture | fishery-marine | 0003425257 | かき類養殖収獲量、2019。既存魚種テーマの欠測 | pending |
-| medium | housing-seismic-retrofit-count | construction | safety | 0004025509 | 住宅土地統計2023 cat03=15。「耐震化率」ではなく改修実施戸数として扱う | pending |
+| high | average-job-tenure | laborwage | labor-wages | 0003426933 | 定義を作成済み (2020〜2023 年・47 県)。R2 への投入は次の本番反映の後 | adopt |
 
 **投入手順** (完了した行は削除する):
 
@@ -1761,6 +1755,7 @@ updated: 2026-12-15
 - **棚卸し (2026-11-25)**: 候補の `infant-mortality-rate` は既存の `infant-mortality-rate-per-1000-births` (SSDS・2023 年まで) と同じ量で、非重複ではない。表 0003411730 が足すのは 2024 年だけ。候補から外すか、既存指標の年の追加として扱う。
 - **観測 (2026-12-15)** 既存候補表の high は3件。K1210 は `ssds-src:救急・救助の現況` を調査マスタ・原典名対応・既存の率と照合し、出典未解決なら保留。次に平均世帯人員と平均勤続年数の分母、総数軸、年、47県、同一系列と掲載先を確認。乳児死亡率は既存系列との照合まで。拡充キューや既存キーに合流したら表の同じ行で管理し、別カードに重ねない。完了条件は high 各行に採否・統合先または保留理由があり、重複する独立URLを増やさないこと。
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「high 3 行について採否・統合先・保留理由を表の同じ行に 1 行ずつ書く (K1210 は ssds-src:救急・救助の現況 の出典を調査マスタと照合)」。確かめ方: 表の high 各行に採否と統合先か保留理由が書かれ、重複する独立 URL が増えていない
+- **観測 (2026-12-17)** 2026-12-17: 候補 8 件の採否を決めた。採用は average-job-tenure だけ (定義は develop。R2 への投入は次の本番反映の後に data-refresh を metric=average-job-tenure で起動)。見送り 7 件と理由: 救急出動件数は annual-emergency-dispatches-per-1000 と分子が同じ量 (2023 年 47 県で差 0.09% 以内)、平均世帯人員は average-persons-per-general-household と 6 年×47 県で一致、世帯主の平均年齢は県庁所在市の標本属性、さけ・のり・かきは 2019 年だけで 14・17・24 県、補強工事の戸数は耐震改修とは別の量。残り: ① 投入と公開 ② seismic-retrofit-owner-houses-since-2019 に県の値を足す (SSDS H227006・0000010108 に 2023 年 47 県) ③ 救急・救助の現況を調査マスタに登録する
 
 ### [METRIC-SUBTITLE-KAKEI-NOTE-01] 家計調査系 706 metric の subtitle が調査方法の定型文で、一覧・h1 直下に冗長表示される
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [検証:npm run validate:config --workspace=@stats47/data-configs] [起票:2026-09-16] [領域:サイト] [待ち:承認]
@@ -1834,7 +1829,7 @@ updated: 2026-12-15
 - **2026-11-30 (b922bd2c8)**: コードは直した (dry-run で 40 行・単位は空)。順に: ① main へ反映 (いまの本番コードは空の単位で図が落ちる) ② `data-refresh.yml -f metric=total-fertility-rate` ③ `generate-japan-series.ts --metric total-fertility-rate --source-mode official` と `app/japan/total-fertility-rate/` の push ④ `r2-maintenance.yml` の `retired-japan-day-time-population-ratio` を dry-run → 承認後に削除
 
 ### [DATA-DV-CONSULTATIONS-01] 配偶者暴力相談支援センターの相談件数を都道府県の指標にする (人口 10 万人当たり)
-タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-11-23] [領域:データ]
+タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-11-23] [領域:データ] [待ち:承認]
 
 - **担当工程** [S] `estat-researcher` 代表1年の都道府県別件数と人口分母の定義を照合。
 - **2026-11-30 の棚卸し**: 次の 1 段: 県の行の設置主体の確認
@@ -1845,6 +1840,7 @@ updated: 2026-12-15
 - **停止条件**: 相談件数は相談窓口の数と周知に左右される。県の比較で「DV が多い県」と書かない (指標の note に書く)。
 - **完了条件**: 3 年度以上の 47 県の値が R2 に入り、ランキングページが公開されている。
 - **進捗 (2026-11-25・64940742a)**: 内閣府の PDF (令和 4〜6 年度) から 47 県の施設数と相談件数を抜くパーサ `parse-dv-consultations.mjs` を足した (47 県の和が全国と一致。令和 6 年度は 317 か所・127,796 件)。県の行が県設置だけか市町村設置を含むかは PDF から読めない。残り: 設置主体の確認、取り込み、人口 10 万人当たりの指標、R2 への投入と公開。
+- **変更 (2026-12-17)** 定義・取り込み・利用条件 (内閣府の利用規約 = 公共データ利用規約 1.0) の確認まで済んだ。県の行は県設置と市町村設置の合計 (317 か所に福祉事務所 116 などを含む)。残りは次の本番反映の承認の後に ingest-dv-consultations.mjs の 141 行を R2 へ置き、人口 10 万人当たりを計算して公開を確かめる
 
 ### [SITE-RENEWAL-01] サイトをリニューアルする（Claude Design で検討した案を形にする）
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-10-19] [領域:サイト] [待ち:判断]
