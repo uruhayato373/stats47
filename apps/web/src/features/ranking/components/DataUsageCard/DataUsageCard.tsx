@@ -77,7 +77,7 @@ export function DataUsageCard({
 
   return (
     <SurfaceCard className="border-primary/20 bg-primary/5">
-      <div className="flex items-center gap-4">
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
         <div className="min-w-0 flex-1">
           <h2 className="text-sm font-semibold text-primary">このデータを使う</h2>
           <p className="mt-0.5 text-sm text-muted-foreground">
@@ -87,7 +87,7 @@ export function DataUsageCard({
         <a href={href} onClick={() => {
               trackCsvDownload({ rankingKey, yearCode: "all" });
               if (survey === "hidden") setSurvey("asking");
-            }} data-slot="button" className={buttonVariants({ variant: "default", size: "sm", className: "shrink-0" })}>
+            }} data-slot="button" className={buttonVariants({ variant: "default", size: "sm", className: "shrink-0 self-start sm:self-auto" })}>
             <Download className="h-4 w-4" />
             ダウンロード
           </a>

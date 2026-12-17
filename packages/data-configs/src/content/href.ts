@@ -1,5 +1,7 @@
 import routesJson from '../../../../data/content/routes.json';
 
+import { RANKING_PAGE_REDIRECTS } from './ranking-page-redirects.generated';
+
 /**
  * サイト内 URL の組み立て口 (data/content/routes.json の pattern が正本)。
  *
@@ -71,11 +73,27 @@ export function surveyHubSourceIds(hubKey: string): string[] {
   return [hubKey, ...Object.keys(SURVEY_HUB_ALIASES).filter((alias) => SURVEY_HUB_ALIASES[alias] === hubKey)];
 }
 
-export function hrefFor<Name extends HrefRouteName>(name: Name, params: HrefParams<Name>): string {
+/**
+ * `followRedirect: false` は転送済みのキーもそのままのパスで返す。canonical・構造化データ・サイトマップのように
+ * 「そのページ自身の URL」を書く所で使う (リンクは既定の true で親のページを直接指す)。
+ */
+export function hrefFor<Name extends HrefRouteName>(
+  name: Name,
+  params: HrefParams<Name>,
+  options: { followRedirect?: boolean } = {},
+): string {
   const id = HREF_ROUTE_IDS[name];
   const pattern = PATTERN_BY_ID.get(id);
   if (!pattern) throw new Error(`routes.json に ${id} がない`);
   const raw = params as Record<string, string>;
+  // 転送済みのキー (見方違いを親へ統合したもの) は 301 を 1 回経由させず、親のページとその計算方法を直接指す
+  if (name === 'ranking' && raw.rankingKey && options.followRedirect !== false) {
+    const moved = RANKING_PAGE_REDIRECTS[raw.rankingKey];
+    if (moved) {
+      const base = pattern.replace(/\[([^\]]+)\]/g, () => moved[0]);
+      return moved[1] ? `${base}?norm=${encodeURIComponent(moved[1])}` : base;
+    }
+  }
   const values = name === 'survey' && raw.surveyKey ? { ...raw, surveyKey: canonicalSurveyHubKey(raw.surveyKey) } : raw;
   // 描画中に例外を出さない (置き換え前のテンプレート文字列と同じく値をそのまま埋める)
   return pattern.replace(/\[([^\]]+)\]/g, (_, param: string) => values[param] ?? '');

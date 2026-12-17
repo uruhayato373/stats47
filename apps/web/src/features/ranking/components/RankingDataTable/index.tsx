@@ -63,8 +63,16 @@ interface Props {
  * 見出しには並べ替えのボタンが付くので、これより詰めると見出しが収まらない (2026-10-28 に 44・84・120・60px で
  * 試し、見出しの実寸 68・92・120・80px が列からはみ出した)。
  */
-export const RANKING_TABLE_COLUMN_WIDTHS = { rank: 60, areaName: 100, value: 120, deviationValue: 80 } as const;
+export const RANKING_TABLE_COLUMN_WIDTHS = { rank: 60, areaName: 100, deviationValue: 80 } as const;
+/**
+ * 値の列は幅を固定せず、残りを受ける (最低 96px。見出しの実寸は 68px、最も長い値と単位でも収まる)。
+ * 固定の 120px だと合計 360px が、縦スクロールの帯 (約 12px) を引いた表の幅 348px を超え、右端の「偏差値」が 12px 切れた
+ * (2026-12-16 幅 1280px で実測)。帯が出ない環境では残りが 120px になり、見た目は変わらない。
+ */
+export const RANKING_TABLE_VALUE_MIN_WIDTH = 96;
 export const RANKING_TABLE_FRAME_WIDTH = 380;
+/** 47 行の枠は縦に収まらず縦スクロールの帯が出る。この分は列に使えない */
+export const RANKING_TABLE_SCROLLBAR_WIDTH = 12;
 
 export function RankingDataTable({
   rankingValues,
@@ -146,7 +154,7 @@ export function RankingDataTable({
       {
         accessorKey: "value",
         header: () => <div className="text-right">値</div>,
-        meta: { width: `${RANKING_TABLE_COLUMN_WIDTHS.value}px` },
+        meta: { minWidth: `${RANKING_TABLE_VALUE_MIN_WIDTH}px` },
         cell: ({ row }) => {
           const unit = valueDisplay?.unit ?? formatUnitForDisplay(rankingItem?.unit || processedData[0]?.unit || "");
           return (

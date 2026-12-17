@@ -167,7 +167,7 @@ export interface RankingItem {
   dataSourceId: string;
   /** データ取得設定 (e-Statパラメータ等) */
   sourceConfig?: SourceProvenance | null;
-  /** 出典情報（名前とURL） */
+  /** 出典情報（名前とURL）。metric の builder は書かない (geo 横断分析など builder 以外の書き手だけ) */
   source?: { name: string; url: string };
   /**
    * 出典表記 (2 階層プロビナンス、exporter が焼き込む統一型)。

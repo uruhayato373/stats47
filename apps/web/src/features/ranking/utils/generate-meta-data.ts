@@ -40,7 +40,7 @@ export function generateRankingPageMetaData({
 
   const title = rankingItem.seoTitle ?? rankingItem.title;
   const description = rankingItem.seoDescription ?? "";
-  const path = hrefFor("ranking", { rankingKey: rankingItem.rankingKey });
+  const path = hrefFor("ranking", { rankingKey: rankingItem.rankingKey }, { followRedirect: false });
   const ogImagePath = ogpImageUrl(ogpImageKeys.ranking(rankingItem.rankingKey));
 
   return {

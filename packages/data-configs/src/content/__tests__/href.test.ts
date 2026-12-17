@@ -34,6 +34,8 @@ describe('hrefFor (routes.json から href を組み立てる)', () => {
       expect(contentIdFromHref(href), href).toBe(sample!.id);
     }
     expect(hrefFor('ranking', { rankingKey: 'total-population' })).toBe('/ranking/total-population');
+    // canonical・サイトマップなど自分自身の URL は転送しない
+    expect(hrefFor('ranking', { rankingKey: 'accidental-deaths-per-100k' }, { followRedirect: false })).toBe('/ranking/accidental-deaths-per-100k');
     expect(hrefFor('area-theme', { areaCode: '13000', themeSlug: 'population' })).toBe('/areas/13000/population');
     expect(hrefFor('geo-stage', { analysisSlug: 'flood', prefCode: '13', stage: 'overlap' })).toBe('/geo/flood/13/overlap');
     expect(hrefFor('geo-data', { analysisSlug: 'flood', prefCode: '13' })).toBe('/geo/data/flood/13');
@@ -43,6 +45,25 @@ describe('hrefFor (routes.json から href を組み立てる)', () => {
   it('ブラウザ部品から読むので routes.json 以外を import しない (tags.json 128KB をヘッダーへ入れない)', () => {
     const source = readFileSync(fileURLToPath(new URL('../href.ts', import.meta.url)), 'utf8');
     const imports = [...source.matchAll(/^import .* from '([^']+)';$/gm)].map((m) => m[1]);
-    expect(imports).toEqual(['../../../../data/content/routes.json']);
+    // 14KB の小さな転送の対応表だけ許す (台帳そのものは import しない)
+    expect(imports).toEqual(['../../../../data/content/routes.json', './ranking-page-redirects.generated']);
+  });
+});
+
+describe('hrefFor ranking は転送済みのキーを親のページへ直接向ける', () => {
+  it('小さな対応表が台帳 (ranking-redirects.json) と一致する (作り直しは gen-ranking-page-redirects.mjs)', async () => {
+    const ledger = JSON.parse(
+      readFileSync(fileURLToPath(new URL('../../../../../data/site/url-history/ranking-redirects.json', import.meta.url)), 'utf8'),
+    ) as { redirects: { from: string; to: string; norm?: string }[] };
+    const { RANKING_PAGE_REDIRECTS } = await import('../ranking-page-redirects.generated');
+    const expected = Object.fromEntries(ledger.redirects.map((r) => [r.from, r.norm ? [r.to, r.norm] : [r.to]]));
+    expect(RANKING_PAGE_REDIRECTS).toEqual(expected);
+  });
+
+  it('転送済みのキーは親 + ?norm=、そうでないキーはそのまま', () => {
+    expect(hrefFor('ranking', { rankingKey: 'accidental-deaths-per-100k' })).toBe('/ranking/death-accident?norm=per_population');
+    expect(hrefFor('ranking', { rankingKey: 'total-population' })).toBe('/ranking/total-population');
+    // canonical・サイトマップなど自分自身の URL は転送しない
+    expect(hrefFor('ranking', { rankingKey: 'accidental-deaths-per-100k' }, { followRedirect: false })).toBe('/ranking/accidental-deaths-per-100k');
   });
 });

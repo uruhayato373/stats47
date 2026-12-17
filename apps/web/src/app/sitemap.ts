@@ -197,7 +197,7 @@ function rankingLastModified(rankingKey: string): Date | undefined {
 function rankingEntry(rankingKey: string): MetadataRoute.Sitemap[number] {
   const lastModified = rankingLastModified(rankingKey);
   return {
-    url: `${BASE_URL}${hrefFor("ranking", { rankingKey })}`,
+    url: `${BASE_URL}${hrefFor("ranking", { rankingKey }, { followRedirect: false })}`,
     ...(lastModified ? { lastModified } : {}),
     changeFrequency: 'monthly' as const,
     priority: 0.9,
