@@ -442,7 +442,7 @@ function GeoSpatialEvidenceExplorerState({
           <SectionHeader
             as="h3"
             title={`${detail.areaName}の区画人口の規模と、線の引き方による違い`}
-            description="区画の数の割合は人口の割合ではありません。「半分以下」の線を動かすと、割合が最も高い県は入れ替わります。"
+            description="県の並びは、線の下の区画に住む人口の割合です。区画の数の割合は人口の少ない区画の多さに左右されます。「半分以下」の線を動かすと、割合が最も高い県は入れ替わります。"
             hideRule
           />
           <div className="overflow-x-auto">

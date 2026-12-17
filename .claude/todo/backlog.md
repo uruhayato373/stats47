@@ -241,7 +241,7 @@ updated: 2026-12-15
 - **観測 (2026-12-05)**: 土曜 07:34 に MacBook 側の旧予定タスク (`stats47-weekly-review`) とこの Mac の `stats47-weekly-review-2` の取得が 1 分違いで並走した (develop の 0ab8b43a4 が MacBook の実行)。Mac mini 側の収益明細の commit は rebase 衝突で push できず、取得用 clone のブランチ `unpushed/2026-12-05-measurement` に残る (取り直しの ea8221c67 で記録は入った)。(3) の MacBook の予定タスクの停止は済み (2026-12-05 オーナー報告。MacBook 側の報告の表は無く、止めた件数と未 push の有無は未確認)。確かめ方: 12-12 (土) の朝の週次の取得が Mac mini の `stats47-weekly-review-2` の 1 回だけで、`~/Library/Logs/stats47/weekly-saturday.log` に rebase の衝突が無く、origin/develop に MacBook の実行のコミットが無いこと。並走していたら MacBook を再点検する。
 
 ### [GEO-UNUSED-DATA-CONTENT-01] R2 にある未使用の GIS データ (約 6GB) を、検索の需要があるコンテンツへ展開する
-タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-11-30] [領域:サイト]
+タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-11-30] [領域:サイト] [待ち:承認]
 
 - **担当工程** [S] `geo-analysis-curator` 未使用レイヤー1種と既存の検索語を照合し着地候補1件を判定。
 - **起点 (2026-11-30・オーナー提案「消すより展開できるコンテンツを」)**: `gis/mlit-ksj/` の m250r6・m500r6・A31a・L03-b 系・A38・A40・A33 は取り込み済みで、どの Geo 分析にも使われていない (`app/geo/data-catalog/items.json` の usedInAnalyses が空)。
@@ -256,6 +256,8 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** INFRA-TIMELINE-01 から: 交通網の変遷 (高速道路・鉄道) の年別の静止画と動画は、SNS を再開するときに同じ summary / topojson から作る。利用の了承は広告なしの地図表示と SNS まで (広告のあるページは範囲外)
 - **観測 (2026-12-17)** ③ の指標 flood-zone-population-share (洪水浸水想定区域に住む人口の割合) を足した。地域分析の県別の途中の値から桁を落とさず計算し、公開値と 47 県一致 (富山 69.2%・福井 64.4%・沖縄 5.1%)。原典の対象は河川管理者が資料を提供した河川だけ (KsjTmplt-A31b-2025.html・2026-12-17 確認) と注記した。isActive は false。リリース後に external-metric-ingest.yml を ingest=flood-zone-population で dry run してから反映し、isActive と relatedRankingKey を入れる。② は生成と監査が通った (47 県・保存則 47/47・最大 1.64MB)。R2 には未反映
 - **観測 (2026-12-17)** ② を localhost (web-r2-overlay) の幅 375 で確かめた。地図・検算・市区町村の表・47 県の表が出て、横のはみ出し 0、noindex のまま。審査の 7 項目は本文と生成物に入っている
+- **観測 (2026-12-17)** ② の再審査の指摘を直した: 県の並びを、半分以下になる区画に住む人口の割合 (秋田 31.0%・岩手 21.0%・高知 19.0%、最小は東京 0.2%) に替え、題に「2050年の推計で」を戻し、福島の 07999 と、またがる区画の多い市区町村を参考値にした。生成・監査 47/47・テスト通過。R2 へ送る書き手が無かったので geo-analysis-publish.yml を足した (手動・dry-run 既定)。④ 土砂災害警戒区域の県別ページは見送る: 条件付きで公開している県がどこかを原典から特定できておらず、県別の土砂災害のテーマページが既にあるため。許諾の条件が県ごとに確かめられたら再検討する
+- **変更 (2026-12-17)** 実装は済んだ。残りは本番反映の後に geo-analysis-publish.yml と external-metric-ingest.yml (flood-zone-population) を dry-run してから apply し、2 ページを公開にすること
 
 ### [PUBLIC-REPO-CONTENT-DECISION-01] 公開リポジトリに残る有料原稿・秘密の扱いを 1 回で決める
 タグ: [収益化] [種類:意思決定] [実行:ユーザー] [起票:2026-11-24] [領域:商品] [待ち:判断]

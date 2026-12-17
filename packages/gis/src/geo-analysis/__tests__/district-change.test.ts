@@ -10,6 +10,7 @@ import {
   buildDistrictChangePrefDetail,
   districtChangeAggregateValues,
   districtChangeClass,
+  districtChangePopulationBand,
   districtChangeComputedCaveats,
   districtChangeRankCorrelation,
   summarizeDistrictChangeNational,
@@ -39,7 +40,7 @@ const CELLS: DistrictChangeSourceCell[] = [
   { meshId: '523351132', municipalityCode: '31401', population2020: 15, population2050: 15, secrecy2050: null }, // 維持
   { meshId: '523351131', municipalityCode: '31401', population2020: 20, population2050: 10.0001, secrecy2050: null }, // 減少
   { meshId: '523351133', municipalityCode: '31401', population2020: 20, population2050: 10, secrecy2050: '@' }, // 半減ちょうど
-  { meshId: '523351134', municipalityCode: '31402', population2020: 4, population2050: 1, secrecy2050: null }, // 1人ちょうど = 半減以上
+  { meshId: '523351134', municipalityCode: '31402', population2020: 4, population2050: 1, secrecy2050: null }, // 1人ちょうど = 半減（1人以上が残る）
   { meshId: '523351141', municipalityCode: '31402', population2020: 3, population2050: 0.9999, secrecy2050: '*' }, // 1人未満
   { meshId: '523351142', municipalityCode: '31402', population2020: 0.5, population2050: 0.6, secrecy2050: null }, // 増えても1人未満
   { meshId: '523351143', municipalityCode: '31401_31402', population2020: 7.0021, population2050: 0, secrecy2050: null }, // またがる・0人
@@ -82,7 +83,15 @@ describe('500mメッシュの境界', () => {
 });
 
 describe('2020→2050年の変化の区分', () => {
-  test('0人 → 1人未満 → 半減以上 → 減少 → 維持・増加の順に当てはめる', () => {
+  test('区画人口の規模の境界: 100人ちょうどは「100人以上」、99.9999人は「20人以上100人未満」', () => {
+    const scaled = (value: number) => districtChangeScaled(value)!;
+    expect(districtChangePopulationBand(scaled(99.9999))).toBe(2);
+    expect(districtChangePopulationBand(scaled(100))).toBe(3);
+    expect(districtChangePopulationBand(scaled(499.9999))).toBe(3);
+    expect(districtChangePopulationBand(scaled(500))).toBe(4);
+  });
+
+  test('0人 → 1人未満 → 半減（1人以上が残る） → 減少 → 維持・増加の順に当てはめる', () => {
     const scaled = (value: number) => districtChangeScaled(value)!;
     expect(districtChangeClass(scaled(15), scaled(15))).toBe(0);
     expect(districtChangeClass(scaled(15), scaled(15.0001))).toBe(0);
@@ -244,8 +253,10 @@ describe('一覧に無い原典コードと全国の集計', () => {
 
   test('合算の原典コードは呼び方と注を付け、配信JSONで外すと拒否する', () => {
     const detail = merged();
-    expect(detail.municipalities[0]!.name).toBe('福島県の13市町村の合算');
-    expect(detail.municipalities[0]!.note).toContain('複数市町村の合算');
+    expect(detail.municipalities[0]!.name).toBe('福島県の複数市町村をまとめた区分');
+    expect(detail.municipalities[0]!.note).toContain('複数市町村をまとめた');
+    // 市町村名を列挙しない
+    expect(JSON.stringify(detail.municipalities[0])).not.toContain('いわき');
     expect(parseGeoDistrictChangePrefDetail(clone(detail), '07000')).not.toBeNull();
     for (const field of ['name', 'note'] as const) {
       const changed = clone(detail);
@@ -270,6 +281,50 @@ describe('一覧に無い原典コードと全国の集計', () => {
     }
   });
 
+  test('複数市町村をまとめた07999は、区画が20以上でも比べる対象にしない', () => {
+    const base = Array.from({ length: 20 }, (_, index) => ({
+      ...CELLS[0]!,
+      meshId: `523351${10 + Math.floor(index / 4)}${(index % 4) + 1}`,
+    }));
+    for (const [code, comparable] of [['07201', true], ['07999', false]] as const) {
+      const list = base.map((cell) => ({ ...cell, municipalityCode: code }));
+      const parents = [...new Set(list.map((cell) => cell.meshId.slice(0, 8)))].map((meshId) => ({
+        meshId,
+        population2020: 60,
+        population2050: 60,
+      }));
+      const detail = build({ areaCode: '07000', areaName: '福島県', cells: list, parents, municipalityNames: new Map() });
+      expect(detail.municipalities[0]!.comparable, code).toBe(comparable);
+    }
+  });
+
+  test('またがる区画の人口割合が20%以上の市区町村は参考値にする (ちょうど20%を含む)', () => {
+    // 20区画 × 15人 = 300人 + またがる区画 s人。s/(300+s) が 20% 以上 ⇔ s ≥ 75
+    const own: DistrictChangeSourceCell[] = Array.from({ length: 20 }, (_, index) => ({
+      ...CELLS[0]!,
+      meshId: `523351${10 + Math.floor(index / 4)}${(index % 4) + 1}`,
+    }));
+    const ownParents = [...new Set(own.map((cell) => cell.meshId.slice(0, 8)))].map((meshId) => ({
+      meshId,
+      population2020: 60,
+      population2050: 60,
+    }));
+    for (const [straddling, comparable] of [[74.9999, true], [75, false], [75.0001, false]] as const) {
+      const cell: DistrictChangeSourceCell = {
+        meshId: '523351301',
+        municipalityCode: '31401_31402',
+        population2020: straddling,
+        population2050: straddling,
+        secrecy2050: null,
+      };
+      const detail = build({
+        cells: [...own, cell],
+        parents: [...ownParents, { meshId: '52335130', population2020: straddling, population2050: straddling }],
+      });
+      expect(detail.municipalities[0]!.comparable, String(straddling)).toBe(comparable);
+    }
+  });
+
   test('全国の集計は線ごとの上位県を持ち、注意点は県を1つに断定しない', () => {
     const details = [build(), merged()];
     const national = summarizeDistrictChangeNational(details);
@@ -279,7 +334,10 @@ describe('一覧に無い原典コードと全国の集計', () => {
     expect(national.sensitivityByArea.map((row) => row.areaCode)).toEqual([AREA, '07000']);
     const text = districtChangeComputedCaveats(national, new Map([[AREA, '鳥取県'], ['07000', '福島県']])).join('\n');
     expect(text).toContain('断定しない');
-    expect(text).toContain('人口増減率とは別の指標');
+    expect(text).toContain('人口減少率が高いことと読み替えない');
+    expect(text).toContain('区画の割合を人口の割合と読み替えない');
+    expect(national.sensitivity.find((row) => row.ratio === 0.5)!.populationShare).toBe(national.halvedPopulationShare2020);
+    expect(districtChangeRankCorrelation([1, 2, 3], [1, 2, 4])).toBe(1);
     expect(districtChangeRankCorrelation([1, 2, 3], [3, 2, 1])).toBe(-1);
   });
 });
@@ -299,10 +357,11 @@ function nationalFixture(meshes: number, halved: number) {
       label: band.label, meshCount: index === 0 ? meshes : 0, halvedMeshCount: 0, halvedMeshShare: null, population2020: 0,
     })),
     sensitivity: DISTRICT_CHANGE_SENSITIVITY_TENTHS.map((tenths) => ({
-      ratio: tenths / 10, meshCount: halved, meshShare: 1, topAreaCodes: PREFECTURE_AREA_CODES.slice(0, 3),
+      ratio: tenths / 10, meshCount: halved, meshShare: 1, population2020: 1, populationShare: 1, topAreaCodes: PREFECTURE_AREA_CODES.slice(0, 3),
     })),
-    sensitivityByArea: PREFECTURE_AREA_CODES.map((areaCode) => ({ areaCode, meshShares: [1, 1, 1, 1, 1] })),
+    sensitivityByArea: PREFECTURE_AREA_CODES.map((areaCode) => ({ areaCode, meshShares: [1, 1, 1, 1, 1], populationShares: [1, 1, 1, 1, 1] })),
     rankCorrelationWithPopulationChange: 0,
+    rankCorrelationMeshVsPopulationShare: 0,
   };
 }
 

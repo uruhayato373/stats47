@@ -59,7 +59,10 @@ describe('市区町村の中の人口の残り方: 登録と表示の組み立�
     expect(isGeoCrossAnalysisSlug(slug)).toBe(true);
     const config = GEO_CROSS_ANALYSIS_CONFIGS[slug];
     expect(config.mapLimit).toContain('公的な基準ではありません');
-    expect(config.mapSubtitle).toContain('人口の割合ではありません');
+    expect(config.mapSubtitle).toContain('区画の39.6%が半分以下');
+    expect(config.mapSubtitle).toContain('そこに住む人口は5.6%');
+    expect(config.mapSubtitle).toContain('2020年の年齢構成');
+    expect(config.shortTitle).toBe('2050年の推計で、市区町村の中で人口が残る区画・1人未満になる区画');
     expect(isGeoSpatialView('population', slug)).toBe(true);
     expect(isGeoSpatialView('overlap', slug)).toBe(true);
     expect(isGeoSpatialView('facilities', slug)).toBe(false);
@@ -107,14 +110,14 @@ describe('市区町村の中の人口の残り方: 登録と表示の組み立�
     const table = districtChangeMunicipalityTable(detail);
     expect(table.columns).toHaveLength(14);
     expect(table.rows.map((row) => row.key)).toEqual(['31401', '31402', 'straddling', 'total']);
-    expect(table.rows[0]!.cells).toEqual(['日南町', '55', '35', '-36.4%', '3', '1', '1', '1', '0', '0', '33.3%（参考値）', '36.4%', '1', '11.3%']);
+    expect(table.rows[0]!.cells).toEqual(['日南町', '55', '35', '-36.4%', '3', '1', '1', '1', '0', '0', '36.4%（参考値）', '33.3%（参考値）', '1', '11.3%']);
     expect(table.rows[1]!.cells[0]).toBe('コード31402（名称の対応なし）');
     expect(table.rows[2]!.cells[0]).toBe('複数の市区町村にまたがる区画');
     const total = table.rows[3]!;
     expect(total.total).toBe(true);
-    expect(total.cells).toEqual(['鳥取県の合計', '65', '36', '-44.6%', '5', '1', '1', '1', '1', '1', '60.0%', '46.2%', '—', '—']);
+    expect(total.cells).toEqual(['鳥取県の合計', '65', '36', '-44.6%', '5', '1', '1', '1', '1', '1', '46.2%', '60.0%', '—', '—']);
     for (const row of table.rows) expect(row.cells).toHaveLength(table.columns.length);
-    expect(districtChangeMunicipalityNotes(detail)).toEqual([expect.stringContaining('総人口の順位には使えません')]);
+    expect(districtChangeMunicipalityNotes(detail)).toEqual([expect.stringContaining('またがる区画の人口割合が20%以上')]);
   });
 
   it('人口の規模別の表と、線を動かしたときの割合の表を出す', () => {
@@ -123,7 +126,7 @@ describe('市区町村の中の人口の残り方: 登録と表示の組み立�
     const national = summarizeDistrictChangeNational([detail]);
     const sensitivity = districtChangeSensitivityTable(detail, national);
     expect(sensitivity.rows.map((row) => row.cells[0])).toContain('0.5倍以下（この分析の線）');
-    expect(sensitivity.rows[2]!.cells.slice(1)).toEqual(['60.0%', '60.0%', '鳥取県']);
+    expect(sensitivity.rows[2]!.cells.slice(1)).toEqual(['46.2%', '46.2%', '60.0%', '60.0%', '鳥取県']);
   });
 });
 
@@ -139,7 +142,7 @@ describe(`市区町村の中の人口の残り方: 配信契約 (${root ? '実ar
     expect(manifest?.quality.conservationChecks).toBe(PREFECTURE_AREA_CODES.length);
     const snapshot = parseGeoAnalysisSnapshot(read('item'), slug);
     expect(snapshot?.rows).toHaveLength(PREFECTURE_AREA_CODES.length);
-    expect(snapshot?.primaryMetricKey).toBe('halvedMeshShare');
+    expect(snapshot?.primaryMetricKey).toBe('halvedPopulationShare2020');
     const bundle = await loadGeoAnalysisBundle(slug);
     expect(bundle?.manifest.generatedAt).toBe(snapshot?.generatedAt);
     // 実artifactは47県すべて、合成fixtureは県詳細を持つ1県を読む。

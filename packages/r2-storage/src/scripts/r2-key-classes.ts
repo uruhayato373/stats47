@@ -94,7 +94,7 @@ export const R2_KEY_CLASSES: readonly R2KeyClassRule[] = [
   row(P, "app/correlation/", "指標間の相関の派生 snapshot", "regenerable", "ci", ["correlation-refresh.yml"], `${ARCH} Derived correlation`),
   row(P, "app/themes/", "テーマページの配信 snapshot (外部指標は原典の SHA を固定して生成)", "regenerable", "ci", ["external-metric-ingest.yml", "deploy-workers.yml (--manifest)"],
     `${DESIGN} URL→R2 キー対応表 (原典 SHA を固定して生成)`),
-  row(P, "app/geo/", "Geo 分析の公開 bundle (最終集計・lineage・県別の途中 artifact)", "regenerable", "ci", ["infra-history-publish.yml", "geo-source-publish.yml"],
+  row(P, "app/geo/", "Geo 分析の公開 bundle (最終集計・lineage・県別の途中 artifact)", "regenerable", "ci", ["infra-history-publish.yml", "geo-source-publish.yml", "geo-analysis-publish.yml"],
     `${DESIGN} Geo分析の最終集計と lineage (原典 SHA 照合で生成)`),
   row(P, "app/gis-cross/", "GIS 掛け合わせ (gis-cross) の配信 snapshot", "regenerable", "ci", ["sync-snapshots.yml"], `${DESIGN} URL→R2 キー対応表`),
   row(P, "app/station-passengers/", "駅別乗降客数と鉄道路線の配信 snapshot (git の apps/remotion/public/station-passengers/ から生成)", "regenerable", "ci", ["sync-snapshots.yml"],

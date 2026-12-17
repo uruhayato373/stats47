@@ -112,6 +112,7 @@ export {
   parseGeoDistrictChangeManifest,
   assertGeoDistrictChangeConservation,
   summarizeDistrictChangeNational,
+  DISTRICT_CHANGE_MAX_STRADDLING_SHARE,
   DISTRICT_CHANGE_MIN_COMPARABLE_MESHES,
   type GeoDistrictChangeNational,
   type GeoDistrictChangePrefDetail,

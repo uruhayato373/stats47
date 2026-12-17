@@ -1,0 +1,63 @@
+name: Geo analysis publish
+
+# 500m メッシュの人口の残り方 (/geo/population-district-change) を、台帳の公式 ZIP から CI で作り直し、
+# この分析の prefix だけを R2 へ反映する (GEO-UNUSED-DATA-CONTENT-01)。
+# - 原典 105 ファイルは bytes と SHA-256 で照合し、生成の後に監査 (保存則・正準 JSON・定義の SHA) が通らなければ止まる
+# - 起動は手動だけ。apply=false は反映の計画を出すだけで R2 を書かない
+# - 反映の後に data/geo/analyses/analyses.json の status を ready にし、content:sync と煙テストの経路を足す
+
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: 'dry-run の後に同じ生成物を R2 へ反映する'
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: r2-write
+  cancel-in-progress: false
+
+env:
+  CLOUDFLARE_R2_BUCKET_NAME: stats47
+  R2_S3_ENDPOINT: https://${{ vars.CLOUDFLARE_ACCOUNT_ID }}.r2.cloudflarestorage.com
+  R2_ACCESS_KEY_ID: ${{ secrets.CLOUDFLARE_R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.CLOUDFLARE_R2_SECRET_ACCESS_KEY }}
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - name: Build from official sources (bytes and SHA-256 check)
+        run: npm run geo:build-district-change
+      - name: Audit conservation, canonical JSON and definition SHA
+        run: npm run geo:audit-district-change
+      - name: Dry-run exact publish
+        run: |
+          npx tsx packages/r2-storage/src/scripts/push-exact-r2-assets.ts \
+            --prefix app/geo/population-district-change --extension json --dry-run
+      - name: Publish exact
+        if: inputs.apply
+        run: |
+          npx tsx packages/r2-storage/src/scripts/push-exact-r2-assets.ts \
+            --prefix app/geo/population-district-change --extension json
+      - name: Verify public HTTP
+        if: inputs.apply
+        run: |
+          base=$(node -p "require('./packages/types/mirror/site-config.cjs').R2_PUBLIC_BASE_URL")
+          for key in item.json manifest.json pref/01.json pref/47.json; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" "${base}/app/geo/population-district-change/${key}")
+            echo "${key}: ${code}"
+            [ "$code" = 200 ] || exit 1
+          done

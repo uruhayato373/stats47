@@ -11,7 +11,7 @@
 
 ## コンテンツ管理
 
-記事は `.local/r2/blog/` に配置し、`r2:upload` / `r2:download` で R2 と同期する。
+公開前の原稿は `contents/blog/<slug>/` に置き、`blog-auto-publish.yml` が R2 の `app/blog/<slug>/` へ送る。下は R2 側の構成。
 
 ```
 .local/r2/blog/{slug}/
