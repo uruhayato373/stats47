@@ -64,7 +64,7 @@ updated: 2026-12-15
 - **観測 (2026-12-16)** 担当工程の欄がエージェント名でなくスキル名で始まっていて backlog:next が全件で止まったので、担当を strategy-advisor にした (内容は変えていない)。書式の誤りは PR 前の検査 (preflight:pr) を通っていた
 
 ### [THEME-PAGE-REVIEW-01] テーマページを、全ルート込みの実績で採点し、共通の UI と指標を見直す
-タグ: [UI・UX] [種類:改善] [実行:対話] [検証:npm run theme:portfolio:audit] [起票:2026-11-14] [領域:サイト] [期日:2026-12-10]
+タグ: [UI・UX] [種類:改善] [実行:対話] [検証:npm run theme:portfolio:audit] [起票:2026-11-14] [領域:サイト] [期日:2027-01-07]
 
 - **担当工程** [S] `theme-ui-manager` 市区町村テーマと地域分析を各1件確認し、共通UIの未解消の表示崩れを切り分ける。
 
@@ -87,6 +87,8 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 採点の物差しが 2 つある (画面を見た採点と、全ルート込みの実績の採点)。次の採点の前にどちらで合否を決めるかを 1 つに決める
 - **観測 (2026-12-17)** 段 2 の残りを測った。市区町村のテーマ 25 (新宿区・幅 390 と 1280) は読みやすさの 6 項目の違反 0。ただし人口動態 136・住まい 139・地域経済 107・地方財政 74 の数値が見出し無しで並んでいたので、市区町村テーマのまとまりごとの見出しと項目へのリンクを付けた。測る道具に --city を足した。市区町村の高さの上限は決まっていない (県のページの 8,000px を 2 テーマが超える)
 - **観測 (2026-12-17)** 地域分析のページ: 見出しの下に内部の版の記号 (A33-25_m250r6-24_PTN2020_… など) が公開 4 ページで出ていたので、年の範囲だけを「2020〜2050年」と出すように直した
+- **観測 (2026-12-17)** 段 2 を終えた。骨組みの契約は既存のテストが固定している (読む順序と左レール無しは theme-narrow-layout-contract、全テーマのパネルの並びは all-theme-panel-kinds、章と図とタイルの上限は page-contract)。残りは段 5 の効果の測定だけ (反映 56 日後 = 2027-01-07 に G1・G3 を全ルート込みで記録し、合否の物差しは画面を見た採点でなく全ルート込みの実績に一本化する)
+- **変更 (2026-12-17)** 段 2 まで終わり、残りは反映 56 日後の測定だけ
 
 ### [THEME-PAGE-REVIEW-HELD-01] 測定中の実験がある 17 テーマの提案を、判定を踏まえて採否を決めて実装する
 タグ: [UI・UX] [種類:改善] [実行:対話] [検証:npm run validate:catalog --workspace=@stats47/data-configs] [起票:2026-11-14] [期日:2026-12-10] [領域:サイト] [待ち:判断]
@@ -305,7 +307,7 @@ updated: 2026-12-15
 - **変更 (2026-12-17)** 準備は終わった。残りは vacant-housing-rate-inherited-home-risk の差し替え稿を公開する承認だけ
 
 ### [CRITIC-PATTERN-RECUR-01] critic の同じ指摘 9 型が、規約へ格上げした後も 11-25 の記事で繰り返している
-タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-11-30] [領域:サイト]
+タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-11-30] [領域:サイト] [期日:2026-12-19]
 
 - **担当工程** [S] `blog-editor` 9型のうち年の誤り1例で機械検査の有無を判定。
 - **統合対象** CRITIC-PATTERN-REGION CRITIC-PATTERN-CHART-TEXT CRITIC-PATTERN-YEAR CRITIC-PATTERN-STRUCTURE CRITIC-PATTERN-VALUE CRITIC-PATTERN-DEFINITION CRITIC-PATTERN-READER-VALUE CRITIC-PATTERN-CAUSAL CRITIC-PATTERN-TITLE-PROMISE CRITIC-PATTERN-CORRELATION CRITIC-PATTERN-SOURCE
@@ -317,6 +319,7 @@ updated: 2026-12-15
 - **2026-11-30 の実例 (value 型)**: swimming-pool-public-vs-total-general-project-investment は、散布図の source.json が pearsonR 0.908 なのに本文が「緩やかな相関・強い相関とまでは言えない」と書いていた。source.json の pearsonR と本文の相関の強さの語の食い違いは機械で止められる (quality-gate に足す候補)
 - **観測 (2026-12-17)** 全 15 型について、機械の検査の有無と無い理由を台帳 (blog.critic-finding-gates) に書いた。相関の強さの語と pearsonR の食い違いを検査に足し (warning)、correlation の promotedAt を 12-17 にした。2026-12-12 の集計は reader-value 84 本・chart-text 74 本・causal 64 本で、意味の判定が要る 3 型が大半を占める。次は指摘の実例を article-writer の手順へ入れ、次の digest で件数を確かめる
 - **観測 (2026-12-17)** 件数の多い 3 型 (読者価値・図の読み上げ・因果) の悪い例と直し方を article-writer の点検表に入れた。残りは 12-19 の集計で、同じ型の新しい記事が下限を下回るかの確認
+- **変更 (2026-12-17)** 15 型の検査と手順は入れ終え、残りは 12-19 の週次の集計で件数を確かめるだけ
 
 ### [RANKING-VIEW-CONSOLIDATE-FOLLOWUP-01] 見方違いのページの統合 (2026-11-25) で残した後片付けと、調査で見つけたランキングの不具合
 タグ: [サイト品質] [種類:改善] [実行:対話] [起票:2026-11-25] [領域:サイト] [待ち:承認]
@@ -1662,7 +1665,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 本文の表の数が古い。12-17 の照合では 166 表が確認済みだった
 
 ### [YEARS-DOWNSTREAM-FOLLOW-01] 指標の年が増えたあと、AI 解説・ブログ・計算型 metric・年固定の比較カードが古い年のまま残るのを直す
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-07] [領域:サイト]
+タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-07] [領域:サイト] [待ち:承認]
 
 - **担当工程** [S] `snapshot-exporter` 年が増えた1指標の派生先を列挙し年固定の箇所を検出。
 - **2026-11-30 の棚卸し**: 次の 1 段: (a) chicken の再審査
@@ -1676,6 +1679,8 @@ updated: 2026-12-15
 - **観測 (2026-12-16)** 2026-12-16: (d) の医薬品の記事 (pharma-medical-device-production-map) を 2024 年の細分類の値で書き直し、審査 PASS・MAJOR 0。published: false のまま contents/blog に置いた。公開中の版は全国の出荷額を 37.3兆円 (正しくは 373.2兆円) と 1 桁小さく書いているので、公開の承認待ちの中で先に出したい。残る MINOR: まとめの「製剤は18位」に「公表された県で」を補う、化学工業の大半の段落が図の 8 県の話であることを書く、調査範囲の 1 文
 - **観測 (2026-12-16)** 2026-12-16 (17ec2e926): (g) per-capita-income-gap を 2021 年度の値で書き直し、審査 PASS。published: false で contents/blog に置いた (公開はオーナーの承認待ち)。1 回目の審査の BLOCK 1・MAJOR 3 は反映済みで、残りは MINOR 9 件。公開する前に、題材の近い per-capita-prefectural-income-h27-prefecture-gap と検索語が重ならないかを GSC で確かめる (未確認)
 - **観測 (2026-12-16)** 2026-12-16: 公開待ち 14 本の品質ゲートと審査記録を照合した。14 本とも blocker 0・PASS。審査記録の SHA-256 と今の本文が違うのは automotive-industry-transformation-map・livable-prefecture-composite-ranking・chicken-consumption-quantity・food-trio-prefecture-map の 4 本で、公開の前に差分の再審査をする (published を true に戻した値が記録と一致する本は再審査不要)。per-capita-income-gap は検索語の重なりの確認が先
+- **観測 (2026-12-17)** 審査記録と本文が違っていた 4 本 (automotive・livable-prefecture・chicken・food-trio) を公開 R2 の値から再計算して審査し直し、4 本とも PASS (BLOCK・MAJOR 0)。公開の前に直せる MINOR: chicken の「牛肉も年7,300g以上」は大分が 7,299.6g、food-trio の「西日本の県は熊本だけ」は九州・中国・近畿に限る。per-capita-income-gap は GSC 12-13 週に検索語の重なりを確かめてから出す。年の古い記事の残りは是正キュー (data-refresh の段) が週次で扱う
+- **変更 (2026-12-17)** 差し替え稿 14 本はすべて審査 PASS・検査 0 件で、残りは公開 (R2 の記事の上書き) の承認
 
 ### [CI-SKIPCI-HEAD-BLOCKS-PR-01] 自動コミットが develop の先頭に積まれるたびに develop→main の PR の必須検査が外れる
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-10-09] [領域:管理] [待ち:承認]
