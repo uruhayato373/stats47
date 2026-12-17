@@ -99,3 +99,46 @@ export function lintFigureYearMention(content, charts) {
   }
   return { blockers, warnings: [], hits };
 }
+
+/**
+ * 同じ年を、図は「2024年」・本文は「2024年度」(またはその逆) と書いている食い違いを検出する
+ * (YEARFORMAT-REFLECT-01、2026-12-17 追加。公開中の 977 記事で、指標の年の区切りと本文の書き方が食い違う記事が 115 本あった)。
+ *
+ * 図の書き方は指標の yearFormat から作られるので、図を正とする。図の題・副題に「NNNN年」「NNNN年度」と
+ * 明記された年だけを照らし、同じ年を両方の書き方の図で扱う記事 (年と年度の指標を並べる記事) は対象外。
+ * @param {string} content article.md 全文
+ * @param {{base:string, json:any, source:any}[]} charts 本文が参照する図
+ * @returns {{warnings:string[], hits:{year:number, figure:string, body:string}[]}}
+ */
+export function lintBodyYearSuffix(content, charts) {
+  const suffixes = new Map();
+  for (const { json, source } of charts) {
+    const labels = [json, source]
+      .flatMap((x) => (x && typeof x === 'object' ? [x.title, x.subtitle, x.year] : []))
+      .filter((x) => typeof x === 'string')
+      .join(' ');
+    for (const m of labels.matchAll(/(?<![\d,.])((?:19|20)\d{2})\s*年(度)?/g)) {
+      const year = Number(m[1]);
+      suffixes.set(year, (suffixes.get(year) ?? new Set()).add(m[2] ? '年度' : '年'));
+    }
+  }
+  const prose = content
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+    .replace(/\]\([^)]*\)/g, ']');
+  const hits = [];
+  for (const [year, set] of suffixes) {
+    if (set.size !== 1) continue;
+    const [figure] = set;
+    const inFiscal = new RegExp(`(?<!\\d)${year}\\s*年度`).test(prose);
+    const inCalendar = new RegExp(`(?<!\\d)${year}\\s*年(?!度)`).test(prose);
+    if (figure === '年' && inFiscal) hits.push({ year, figure, body: '年度' });
+    if (figure === '年度' && inCalendar && !inFiscal) hits.push({ year, figure, body: '年' });
+  }
+  return {
+    hits,
+    warnings: hits.map(
+      (h) =>
+        `YEAR_SUFFIX_MISMATCH: 図は「${h.year}${h.figure}」なのに本文は「${h.year}${h.body}」と書いています。指標の年の区切り (図の書き方) にそろえてください`
+    ),
+  };
+}

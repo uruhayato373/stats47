@@ -17,7 +17,7 @@ import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 
-import { lintFigureYearMention } from '../lint/figure-year-lint.mjs';
+import { lintBodyYearSuffix, lintFigureYearMention } from '../lint/figure-year-lint.mjs';
 import { lintRelatedLinkNames } from '../lint/related-link-lint.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -242,3 +242,13 @@ test(
     assert.deepEqual(falsePositives, [], `${publishedSlugs.length} 本のうち誤検知: ${falsePositives.length} 件`);
   }
 );
+
+test('図と本文で年と年度の書き方が食い違うと知らせ、両方の指標を並べる記事は対象外にする', () => {
+  const chart = (subtitle) => ({ base: 'a', json: { subtitle }, source: {} });
+  assert.deepEqual(lintBodyYearSuffix('2024年度は東京が最多です。', [chart('2024年 · 単位：人')]).hits, [{ year: 2024, figure: '年', body: '年度' }]);
+  assert.deepEqual(lintBodyYearSuffix('2022年は東京が最多です。', [chart('2022年度 · 単位：円')]).hits, [{ year: 2022, figure: '年度', body: '年' }]);
+  assert.equal(lintBodyYearSuffix('2024年は東京が最多です。', [chart('2024年 · 単位：人')]).hits.length, 0);
+  assert.equal(lintBodyYearSuffix('2024年度と 2024年を比べます。', [chart('2024年'), chart('2024年度')]).hits.length, 0);
+  // 図が扱わない年は照らさない
+  assert.equal(lintBodyYearSuffix('2010年度に制度が始まりました。', [chart('2024年')]).hits.length, 0);
+});

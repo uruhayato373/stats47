@@ -36,7 +36,7 @@ import { lintConsecutiveCallouts, lintSourceLinkPlacement } from './lint/article
 import { lintParenNumbers } from './lint/paren-number-lint.mjs';
 import { lintStatsTableIds } from './lint/stats-table-id-lint.mjs';
 import { lintRelatedLinkNames } from './lint/related-link-lint.mjs';
-import { lintFigureYearMention } from './lint/figure-year-lint.mjs';
+import { lintBodyYearSuffix, lintFigureYearMention } from './lint/figure-year-lint.mjs';
 import { lintUnregisteredTags } from './lint/blog-tag-lint.mjs';
 import { lintInternalLinks, extractInternalLinks, isGoneBlogSlug } from '../../../../apps/web/scripts/lib/internal-link-lint.mjs';
 import { inspectChartSourceManifest } from './lint/chart-provenance.mjs';
@@ -770,6 +770,10 @@ warnings.push(...mixedYear.warnings);
 const figureYear = lintFigureYearMention(content, articleCharts);
 checks.figureYearMismatch = figureYear.hits.length;
 blockers.push(...figureYear.blockers);
+// 図は「2024年」・本文は「2024年度」の食い違い (2026-12-17 追加、YEARFORMAT-REFLECT-01)。公開中に残りがあるので warning
+const yearSuffix = lintBodyYearSuffix(content, articleCharts);
+checks.yearSuffixMismatch = yearSuffix.hits.length;
+warnings.push(...yearSuffix.warnings);
 const hypernym = lintHypernymMetricNames(content, articleCharts);
 checks.hypernymMetricNames = hypernym.warnings.length;
 warnings.push(...hypernym.warnings);
