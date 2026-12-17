@@ -319,6 +319,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** vacant-housing-rate-inherited-home-risk の差し替え稿を contents/blog に置いた (published: false・blocker 0)。原因の断定のほかに誤り 3 点を直した: 下位 5 県のうち沖縄・愛知は転出超過、相続放棄の後の保存義務は放棄の時に占有していた人だけ (民法 940 条)、税の特例は指定ではなく勧告で外れ管理不全空家も対象 (地方税法 349 条の 3 の 2)
 - **変更 (2026-12-17)** 準備は終わった。残りは vacant-housing-rate-inherited-home-risk の差し替え稿を公開する承認だけ
 - **観測 (2026-12-17)** Muse #1355: 公開中の childcare-friendly-prefecture-ranking の総合スコアの図が、2026-12-01 の図の一括再生成で合計特殊出生率の図に置き換わっていた。8 指標の総合スコアで図・データ・source.json を作り直し、本文の誤りと定義の抜けも直した差し替え稿を contents/blog/childcare-friendly-prefecture-ranking に置いた (published: false・blocker 0・審査 PASS)。残りは公開の承認だけ
+- **観測 (2026-12-18)** 2026-12-18: blog-auto-publish.yml の publishedAt 補完は「^publishedAt:\s*[0-9]」で判定するため、引用符つきの日付 (publishedAt: "2026-03-27") を日付なしと見なし、改稿の再公開で公開日を当日に上書きした (childcare-friendly-prefecture-ranking、run 50169728909)。記事は引用符を外して再公開し戻した。直すときは引用符つきの日付も日付ありと判定する。この workflow を変えて develop に push すると reconcile で公開待ちの記事も出るので、push の時期を決めてから直す
 
 ### [CRITIC-PATTERN-RECUR-01] critic の同じ指摘 9 型が、規約へ格上げした後も 11-25 の記事で繰り返している
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-11-30] [領域:サイト] [期日:2026-12-19]
