@@ -1,0 +1,16 @@
+{
+  "kind": "metric",
+  "metricKeys": [
+    "population-aged-under-15",
+    "population-aged-65-plus",
+    "young-population-ratio",
+    "ratio-65-plus"
+  ],
+  "source": "r2:app/stats/population-aged-under-15/cities.json",
+  "restore": "curl -s https://storage.stats47.jp/app/stats/<metricKey>/cities.json  # metricKey は metricKeys の4つ。areaName が「市 ○○区」の政令市の区と、東京都特別区部 (23区の合計行) を除く",
+  "fetchedAt": "2026-12-17",
+  "year": "1980-2025",
+  "unit": "市区町村",
+  "transform": "1980〜2020年は population-aged-under-15 と population-aged-65-plus の人数、2025年は young-population-ratio と ratio-65-plus の割合で、15歳未満が65歳以上を上回る市区町村を数える。母数は 15歳未満と65歳以上が両方 0 人の自治体を除いた数 (2000年 1,740・2015年 1,737・2020年 1,740、他は 1,741)",
+  "formula": "件数 = 15歳未満 > 65歳以上 の市区町村数 (同数は含めない)"
+}

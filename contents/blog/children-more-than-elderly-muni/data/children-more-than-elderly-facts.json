@@ -1,0 +1,316 @@
+{
+  "note": "記事の本文が使う、図に出ない集計値。すべて https://storage.stats47.jp/app/stats/<metricKey>/cities.json の値から計算 (政令市の区と東京都特別区部の合計行を除く 1,741市区町村)。",
+  "countByYear": {
+    "1980": {
+      "more": 1672,
+      "base": 1741,
+      "sharePct": 96.0
+    },
+    "1985": {
+      "more": 1585,
+      "base": 1741,
+      "sharePct": 91.0
+    },
+    "1990": {
+      "more": 1254,
+      "base": 1741,
+      "sharePct": 72.0
+    },
+    "1995": {
+      "more": 667,
+      "base": 1741,
+      "sharePct": 38.3
+    },
+    "2000": {
+      "more": 328,
+      "base": 1740,
+      "sharePct": 18.9
+    },
+    "2005": {
+      "more": 103,
+      "base": 1741,
+      "sharePct": 5.9
+    },
+    "2010": {
+      "more": 43,
+      "base": 1741,
+      "sharePct": 2.5
+    },
+    "2015": {
+      "more": 13,
+      "base": 1737,
+      "sharePct": 0.7
+    },
+    "2020": {
+      "more": 6,
+      "base": 1740,
+      "sharePct": 0.3
+    },
+    "2025": {
+      "more": 0,
+      "base": 1741,
+      "sharePct": 0.0
+    }
+  },
+  "decreaseBetweenCensuses": {
+    "1980-1985": 87,
+    "1985-1990": 331,
+    "1990-1995": 587,
+    "1995-2000": 339,
+    "2000-2005": 225,
+    "2005-2010": 60,
+    "2010-2015": 30,
+    "2015-2020": 7,
+    "2020-2025": 6
+  },
+  "nationalSum1741": {
+    "1980": {
+      "under15": 27506731,
+      "aged65plus": 10647120
+    },
+    "1995": {
+      "under15": 20013474,
+      "aged65plus": 18260403
+    },
+    "2000": {
+      "under15": 18472271,
+      "aged65plus": 22004690
+    },
+    "2020": {
+      "under15": 14955692,
+      "aged65plus": 35335805
+    }
+  },
+  "change1980to2020": {
+    "under15": -12551039,
+    "aged65plus": 24688685,
+    "gapBefore": 16859611,
+    "gapAfter": -20380113,
+    "gapChange": -37239724,
+    "under15SharePctOfGapChange": 33.7,
+    "aged65plusSharePctOfGapChange": 66.3
+  },
+  "municipalitiesWithUnder15Decrease1980to2020": 1683,
+  "municipalitiesWithAged65plusIncrease1980to2020": 1720,
+  "municipalitiesBase": 1741,
+  "lostStatus1980to2020": {
+    "municipalities": 1666,
+    "agedIncreaseLarger": 1128,
+    "under15DecreaseLarger": 538
+  },
+  "notMore1980": {
+    "total": 69,
+    "city": 4,
+    "town": 32,
+    "village": 33
+  },
+  "okinawa": {
+    "1980": {
+      "more": 37,
+      "base": 41
+    },
+    "1995": {
+      "more": 29,
+      "base": 41
+    },
+    "2005": {
+      "more": 18,
+      "base": 41
+    },
+    "2010": {
+      "more": 15,
+      "base": 41
+    },
+    "2015": {
+      "more": 6,
+      "base": 41
+    },
+    "2020": {
+      "more": 1,
+      "base": 41
+    },
+    "2025": {
+      "more": 0,
+      "base": 41
+    }
+  },
+  "gapNarrowed2020to2025": {
+    "municipalities": 59,
+    "compared": 1740
+  },
+  "within3PointsIn2025": 6,
+  "six": {
+    "福岡県 新宮町": {
+      "code": "40345",
+      "count2020": {
+        "under15": 6820,
+        "aged65plus": 6024
+      },
+      "count1980": {
+        "under15": 3347,
+        "aged65plus": 1151
+      },
+      "count2000": {
+        "under15": 4247,
+        "aged65plus": 2849
+      },
+      "ratio2020": {
+        "under15": 20.712,
+        "aged65plus": 18.295
+      },
+      "ratio2025": {
+        "under15": 17.04623,
+        "aged65plus": 20.5424
+      },
+      "changeUnder15": -3.666,
+      "changeAged65plus": 2.247
+    },
+    "沖縄県 南風原町": {
+      "code": "47350",
+      "count2020": {
+        "under15": 8161,
+        "aged65plus": 7862
+      },
+      "count1980": {
+        "under15": 6567,
+        "aged65plus": 1080
+      },
+      "count2000": {
+        "under15": 6904,
+        "aged65plus": 3461
+      },
+      "ratio2020": {
+        "under15": 20.181,
+        "aged65plus": 19.441
+      },
+      "ratio2025": {
+        "under15": 18.9228,
+        "aged65plus": 21.83119
+      },
+      "changeUnder15": -1.258,
+      "changeAged65plus": 2.39
+    },
+    "東京都 御蔵島村": {
+      "code": "13382",
+      "count2020": {
+        "under15": 60,
+        "aged65plus": 58
+      },
+      "count1980": {
+        "under15": 37,
+        "aged65plus": 27
+      },
+      "count2000": {
+        "under15": 57,
+        "aged65plus": 54
+      },
+      "ratio2020": {
+        "under15": 18.576,
+        "aged65plus": 17.957
+      },
+      "ratio2025": {
+        "under15": 14.96599,
+        "aged65plus": 22.10884
+      },
+      "changeUnder15": -3.61,
+      "changeAged65plus": 4.152
+    },
+    "愛知県 長久手市": {
+      "code": "23238",
+      "count2020": {
+        "under15": 10084,
+        "aged65plus": 9840
+      },
+      "count1980": {
+        "under15": 4684,
+        "aged65plus": 1185
+      },
+      "count2000": {
+        "under15": 7143,
+        "aged65plus": 3694
+      },
+      "ratio2020": {
+        "under15": 16.761,
+        "aged65plus": 16.356
+      },
+      "ratio2025": {
+        "under15": 16.10905,
+        "aged65plus": 17.41668
+      },
+      "changeUnder15": -0.652,
+      "changeAged65plus": 1.061
+    },
+    "福岡県 粕屋町": {
+      "code": "40349",
+      "count2020": {
+        "under15": 8617,
+        "aged65plus": 8514
+      },
+      "count1980": {
+        "under15": 7132,
+        "aged65plus": 1714
+      },
+      "count2000": {
+        "under15": 5871,
+        "aged65plus": 4146
+      },
+      "ratio2020": {
+        "under15": 17.881,
+        "aged65plus": 17.668
+      },
+      "ratio2025": {
+        "under15": 15.44794,
+        "aged65plus": 18.42094
+      },
+      "changeUnder15": -2.433,
+      "changeAged65plus": 0.753
+    },
+    "東京都 小笠原村": {
+      "code": "13421",
+      "count2020": {
+        "under15": 416,
+        "aged65plus": 413
+      },
+      "count1980": {
+        "under15": 347,
+        "aged65plus": 121
+      },
+      "count2000": {
+        "under15": 384,
+        "aged65plus": 230
+      },
+      "ratio2020": {
+        "under15": 14.203,
+        "aged65plus": 14.1
+      },
+      "ratio2025": {
+        "under15": 12.7031,
+        "aged65plus": 14.66027
+      },
+      "changeUnder15": -1.5,
+      "changeAged65plus": 0.56
+    }
+  },
+  "nearMiss2025": {
+    "東京都 中央区": {
+      "ratio2020": {
+        "under15": 13.646,
+        "aged65plus": 14.59
+      },
+      "ratio2025": {
+        "under15": 13.69222,
+        "aged65plus": 14.21724
+      }
+    },
+    "鹿児島県 三島村": {
+      "ratio2020": {
+        "under15": 23.457,
+        "aged65plus": 26.42
+      },
+      "ratio2025": {
+        "under15": 24.65374,
+        "aged65plus": 26.31579
+      }
+    }
+  }
+}

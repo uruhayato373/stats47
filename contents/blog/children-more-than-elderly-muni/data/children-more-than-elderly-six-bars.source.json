@@ -1,0 +1,16 @@
+{
+  "kind": "metric",
+  "metricKeys": [
+    "population-aged-under-15",
+    "population-aged-65-plus",
+    "young-population-ratio",
+    "ratio-65-plus"
+  ],
+  "source": "r2:app/stats/population-aged-under-15/cities.json",
+  "restore": "curl -s https://storage.stats47.jp/app/stats/<metricKey>/cities.json  # metricKey は metricKeys の4つ。areaName が「市 ○○区」の政令市の区と、東京都特別区部 (23区の合計行) を除く",
+  "fetchedAt": "2026-12-17",
+  "year": "2020,2025",
+  "unit": "ポイント",
+  "transform": "2020年に15歳未満が65歳以上を上回った6自治体 (新宮町・南風原町・御蔵島村・長久手市・粕屋町・小笠原村) の young-population-ratio と ratio-65-plus を取り、2020年と2025年の差を求める",
+  "formula": "差 = 15歳未満人口割合 − 65歳以上人口割合 (小数第3位までの公表値の差を小数第2位に四捨五入)"
+}
