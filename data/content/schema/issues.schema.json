@@ -21,10 +21,16 @@
     "axis": {
       "type": "object",
       "required": ["label", "pattern"],
+      "not": { "required": ["data", "missing"] },
       "additionalProperties": false,
       "properties": {
         "label": { "type": "string", "minLength": 1 },
         "pattern": { "enum": ["compare", "compose", "change"] },
+        "missing": {
+          "description": "使えるデータがまだ無い軸に、どの指標・系列が無いかを書く。data とは一緒に書かない。登録できたら data に置き換える",
+          "type": "string",
+          "minLength": 1
+        },
         "group": { "description": "説明側が群の区分 (年収五分位・世帯類型・有無・東西など) のとき true。区分ごとの値は関係ではなく比較・推移の図にする", "const": true },
         "data": {
           "description": "軸が使うデータへの参照。指標 (metric) か系列 (series = 家計調査の分析単位。年収階級など属性別の値)。実在は check-datasets の refs、粒度は issues:check が見る",

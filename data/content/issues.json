@@ -250,7 +250,13 @@
         },
         "outcome": {
           "label": "合計特殊出生率",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "total-fertility-rate",
+              "grain": "prefecture"
+            }
+          ]
         }
       }
     },
@@ -281,7 +287,13 @@
         },
         "outcome": {
           "label": "合計特殊出生率",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "total-fertility-rate",
+              "grain": "prefecture"
+            }
+          ]
         }
       }
     },
@@ -393,7 +405,13 @@
         },
         "outcome": {
           "label": "30〜34歳男性の未婚者割合",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "unmarried-ratio-male-30-34",
+              "grain": "prefecture"
+            }
+          ]
         }
       }
     },
@@ -561,7 +579,8 @@
         },
         "outcome": {
           "label": "人手不足の産業の分布",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "産業別の欠員率・有効求人倍率の県別の指標が無い"
         }
       }
     },
@@ -583,7 +602,8 @@
         "explanatory": null,
         "outcome": {
           "label": "外国人の子どもが多い市の学校課題",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "外国人の子どもの学校での支援の不足を測る市区町村の統計が無い"
         }
       }
     },
@@ -777,7 +797,8 @@
         },
         "outcome": {
           "label": "住民の暮らしの変化",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "住民の暮らしの変化を何で測るかが決まっておらず、市区町村の指標が無い"
         }
       }
     },
@@ -799,11 +820,17 @@
       "axes": {
         "explanatory": {
           "label": "20代の地元残留",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "年齢 (20 代) 別の市区町村の転出入の指標が無い"
         },
         "outcome": {
           "label": "将来の人口の推移",
-          "pattern": "change"
+          "pattern": "change",
+          "data": [
+            {
+              "metric": "projected-population-2050-city"
+            }
+          ]
         }
       }
     },
@@ -834,7 +861,8 @@
         },
         "outcome": {
           "label": "日本人の賃金水準",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "日本人に絞った賃金の県別の指標が無い"
         }
       }
     },
@@ -864,7 +892,12 @@
         },
         "outcome": {
           "label": "空き家の少なさ",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "vacant-housing-ratio"
+            }
+          ]
         }
       }
     },
@@ -948,7 +981,12 @@
       "axes": {
         "explanatory": {
           "label": "所得水準の低さ",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "per-taxpayer-taxable-income"
+            }
+          ]
         },
         "outcome": {
           "label": "犯罪の多さ",
@@ -1129,7 +1167,8 @@
         },
         "outcome": {
           "label": "自転車事故の多さ",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "市区町村別の自転車事故の件数の指標が無い"
         }
       }
     },
@@ -1150,11 +1189,17 @@
       "axes": {
         "explanatory": {
           "label": "高齢化率の高さ",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "ratio-65-plus"
+            }
+          ]
         },
         "outcome": {
           "label": "特殊詐欺の被害の多さ",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "特殊詐欺の認知件数の県別の指標が無い"
         }
       }
     },
@@ -1202,7 +1247,8 @@
       "axes": {
         "explanatory": {
           "label": "防犯カメラの設置数",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "防犯カメラの設置数の市区町村の統計が無い"
         },
         "outcome": {
           "label": "犯罪件数の増減",
@@ -1375,7 +1421,12 @@
         },
         "outcome": {
           "label": "所得の高さ",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "per-capita-prefectural-income-h27"
+            }
+          ]
         }
       }
     },
@@ -1498,7 +1549,12 @@
         },
         "outcome": {
           "label": "世帯の所得",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "annual-income-per-household"
+            }
+          ]
         }
       }
     },
@@ -1558,7 +1614,15 @@
         },
         "outcome": {
           "label": "民間の給与水準",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "male-scheduled-earnings"
+            },
+            {
+              "metric": "female-scheduled-earnings"
+            }
+          ]
         }
       }
     },
@@ -1851,7 +1915,8 @@
         },
         "outcome": {
           "label": "パートの就業時間",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "パートの就業時間の県別の指標が無い"
         }
       }
     },
@@ -1900,11 +1965,21 @@
       "axes": {
         "explanatory": {
           "label": "県民所得の水準",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "per-capita-prefectural-income-h27"
+            }
+          ]
         },
         "outcome": {
           "label": "学力テストの平均正答率",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "academic-achievement-test-average-rate"
+            }
+          ]
         }
       }
     },
@@ -2013,7 +2088,13 @@
         },
         "outcome": {
           "label": "学力テストの平均正答率",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "academic-achievement-test-average-rate",
+              "grain": "prefecture"
+            }
+          ]
         }
       }
     },
@@ -2035,11 +2116,21 @@
         "explanatory": {
           "label": "学級規模の大小",
           "pattern": "compare",
-          "group": true
+          "group": true,
+          "data": [
+            {
+              "metric": "elementary-school-children-1-per"
+            }
+          ]
         },
         "outcome": {
           "label": "学力テストの成績",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "academic-achievement-test-average-rate"
+            }
+          ]
         }
       }
     },
@@ -2142,7 +2233,8 @@
         },
         "outcome": {
           "label": "子育て世帯の転出入",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "子育て世帯に絞った市区町村の転出入の指標が無い"
         }
       }
     },
@@ -2172,7 +2264,8 @@
         },
         "outcome": {
           "label": "子どもの貧困(就学援助率)",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "就学援助率の県別の指標が無い"
         }
       }
     },
@@ -2198,7 +2291,8 @@
         },
         "outcome": {
           "label": "子どもの受診の件数",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "子どもの受診件数の市区町村の指標が無い"
         }
       }
     },
@@ -2255,11 +2349,21 @@
       "axes": {
         "explanatory": {
           "label": "教員の給与水準",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "school-teacher-annual-income"
+            }
+          ]
         },
         "outcome": {
           "label": "学力調査の結果",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "academic-achievement-test-average-rate"
+            }
+          ]
         }
       }
     },
@@ -2286,7 +2390,12 @@
         },
         "outcome": {
           "label": "学力と定住の状況",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "academic-achievement-test-average-rate"
+            }
+          ]
         }
       }
     },
@@ -2308,11 +2417,21 @@
       "axes": {
         "explanatory": {
           "label": "児童生徒数の変化",
-          "pattern": "change"
+          "pattern": "change",
+          "data": [
+            {
+              "metric": "elementary-school-children-count"
+            }
+          ]
         },
         "outcome": {
           "label": "教員数の変化",
-          "pattern": "change"
+          "pattern": "change",
+          "data": [
+            {
+              "metric": "elementary-school-teachers"
+            }
+          ]
         }
       }
     },
@@ -2342,7 +2461,15 @@
         },
         "outcome": {
           "label": "平均寿命",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "life-expectancy-at-birth-male"
+            },
+            {
+              "metric": "life-expectancy-at-birth-female"
+            }
+          ]
         }
       }
     },
@@ -2482,7 +2609,8 @@
         },
         "outcome": {
           "label": "健康寿命",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "健康寿命の県別の指標が無い"
         }
       }
     },
@@ -2552,7 +2680,13 @@
         },
         "outcome": {
           "label": "1人あたり医療費",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "national-medical-expense-per-person",
+              "grain": "prefecture"
+            }
+          ]
         }
       }
     },
@@ -2609,11 +2743,21 @@
       "axes": {
         "explanatory": {
           "label": "酒類の消費量",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "alcohol-sales-per-adult-total"
+            }
+          ]
         },
         "outcome": {
           "label": "肝疾患による死亡",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "liver-disease-death-rate"
+            }
+          ]
         }
       }
     },
@@ -2644,7 +2788,8 @@
         },
         "outcome": {
           "label": "救命率(生存率)",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "救命率 (心肺停止の 1 か月後生存率) の県別の指標が無い"
         }
       }
     },
@@ -2675,7 +2820,12 @@
         },
         "outcome": {
           "label": "出生数の変化",
-          "pattern": "change"
+          "pattern": "change",
+          "data": [
+            {
+              "metric": "births"
+            }
+          ]
         }
       }
     },
@@ -2705,7 +2855,8 @@
         },
         "outcome": {
           "label": "肺がん罹患・死亡の推移",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "肺がんの罹患・死亡の県別の指標が無い"
         }
       }
     },
@@ -2804,7 +2955,12 @@
       "axes": {
         "explanatory": {
           "label": "県民の所得水準",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "per-capita-prefectural-income-h27"
+            }
+          ]
         },
         "outcome": {
           "label": "特定健診の受診率",
@@ -2862,7 +3018,12 @@
         "explanatory": null,
         "outcome": {
           "label": "都道府県別の通院率",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "outpatient-rate-per-1000"
+            }
+          ]
         }
       }
     },
@@ -2922,7 +3083,8 @@
       "axes": {
         "explanatory": {
           "label": "65歳以上の就業率",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "65 歳以上の人のうち働いている人の割合の市区町村の指標が無い (高齢就業者割合は就業者に占める割合)"
         },
         "outcome": {
           "label": "要介護認定者の多さ",
@@ -2955,7 +3117,8 @@
         "explanatory": null,
         "outcome": {
           "label": "市別の介護保険料基準額",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "市区町村別の介護保険料基準額の指標が無い"
         }
       }
     },
@@ -2977,11 +3140,13 @@
       "axes": {
         "explanatory": {
           "label": "通いの場・サロンの数",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "通いの場の数の市区町村の指標が無い"
         },
         "outcome": {
           "label": "要介護認定率",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "要介護認定率の市区町村の指標が無い"
         }
       }
     },
@@ -3004,7 +3169,8 @@
         "explanatory": null,
         "outcome": {
           "label": "認知症の人の将来推計",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "認知症の人の将来推計の市区町村の指標が無い"
         }
       }
     },
@@ -3027,7 +3193,8 @@
         "explanatory": null,
         "outcome": {
           "label": "都道府県別の介護離職者数",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "介護を理由にした離職者の県別の指標が無い"
         }
       }
     },
@@ -3058,7 +3225,8 @@
         },
         "outcome": {
           "label": "特養の入所申込者数",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "特別養護老人ホームの入所申込者の県別の指標が無い"
         }
       }
     },
@@ -3081,7 +3249,8 @@
         "explanatory": null,
         "outcome": {
           "label": "免許返納者と店舗・バス停の分布",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "免許の返納者と店舗・バス停の分布を重ねた指標が無い"
         }
       }
     },
@@ -3103,11 +3272,17 @@
       "axes": {
         "explanatory": {
           "label": "高齢単身世帯の割合",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "single-person-household-old-population-ratio"
+            }
+          ]
         },
         "outcome": {
           "label": "孤立死の件数",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "孤立死の県別の統計が無い"
         }
       }
     },
@@ -3129,7 +3304,12 @@
       "axes": {
         "explanatory": {
           "label": "高齢化率",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "ratio-65-plus"
+            }
+          ]
         },
         "outcome": {
           "label": "生活保護の保護率",
@@ -3161,7 +3341,15 @@
         "explanatory": null,
         "outcome": {
           "label": "年齢3区分の人口構成比",
-          "pattern": "compose"
+          "pattern": "compose",
+          "data": [
+            {
+              "metric": "young-population-ratio"
+            },
+            {
+              "metric": "ratio-65-plus"
+            }
+          ]
         }
       }
     },
@@ -3192,7 +3380,8 @@
         },
         "outcome": {
           "label": "要介護認定率",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "要介護認定率の県別の指標が無い"
         }
       }
     },
@@ -3223,7 +3412,8 @@
         },
         "outcome": {
           "label": "介護職員の離職率",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "介護職員に絞った離職率の県別の指標が無い"
         }
       }
     },
@@ -3245,7 +3435,12 @@
         "explanatory": null,
         "outcome": {
           "label": "障害者向け福祉施設の数",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "disability-support-facility-count"
+            }
+          ]
         }
       }
     },
@@ -3268,7 +3463,12 @@
       "axes": {
         "explanatory": {
           "label": "人口の増減率",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "census-population-change-rate-5y"
+            }
+          ]
         },
         "outcome": {
           "label": "空き家率の推移",
@@ -3299,11 +3499,17 @@
       "axes": {
         "explanatory": {
           "label": "家賃の高さ",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "rent-per-tatami-exclusive-dwellings"
+            }
+          ]
         },
         "outcome": {
           "label": "平均通勤時間",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "平均通勤時間の市区町村の指標が無い"
         }
       }
     },
@@ -3325,11 +3531,17 @@
       "axes": {
         "explanatory": {
           "label": "バス路線・駅の増減",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "バス路線・駅の増減の市区町村の指標が無い"
         },
         "outcome": {
           "label": "人口の増減",
-          "pattern": "change"
+          "pattern": "change",
+          "data": [
+            {
+              "metric": "census-population-change-rate-5y"
+            }
+          ]
         }
       }
     },
@@ -3381,7 +3593,13 @@
         "explanatory": null,
         "outcome": {
           "label": "地価の上昇率",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "residential-land-price-change-rate",
+              "grain": "prefecture"
+            }
+          ]
         }
       }
     },
@@ -3412,7 +3630,8 @@
         },
         "outcome": {
           "label": "暮らしの満足度",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "暮らしの満足度の県別の指標が無い"
         }
       }
     },
@@ -3464,11 +3683,22 @@
       "axes": {
         "explanatory": {
           "label": "最深積雪の多い町",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "maximum-snow-depth",
+              "grain": "prefecture"
+            }
+          ]
         },
         "outcome": {
           "label": "人口の増減",
-          "pattern": "change"
+          "pattern": "change",
+          "data": [
+            {
+              "metric": "census-population-change-rate-5y"
+            }
+          ]
         }
       }
     },
@@ -3568,7 +3798,12 @@
         },
         "outcome": {
           "label": "商店街の小売事業所数の推移",
-          "pattern": "change"
+          "pattern": "change",
+          "data": [
+            {
+              "metric": "retail-store-count"
+            }
+          ]
         }
       }
     },
@@ -3599,7 +3834,12 @@
         },
         "outcome": {
           "label": "人口の増減",
-          "pattern": "change"
+          "pattern": "change",
+          "data": [
+            {
+              "metric": "census-population-change-rate-5y"
+            }
+          ]
         }
       }
     },
@@ -3648,11 +3888,13 @@
       "axes": {
         "explanatory": {
           "label": "集落の高齢化率",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "集落ごとの高齢化率の統計が無い"
         },
         "outcome": {
           "label": "無住化する集落の割合",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "無住化した集落の割合の県別の指標が無い"
         }
       }
     },
@@ -3711,7 +3953,8 @@
         "explanatory": null,
         "outcome": {
           "label": "2050年の駅近居住人口",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "地域分析 (駅と将来人口) の値はあるが、県別の指標として登録していない"
         }
       }
     },
@@ -3738,7 +3981,8 @@
         },
         "outcome": {
           "label": "地域の利用状況と収支",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "路線ごとの利用者数と収支の県別の指標が無い"
         }
       }
     },
@@ -3762,7 +4006,8 @@
         "explanatory": null,
         "outcome": {
           "label": "公共交通が使いにくい人口",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "公共交通から離れた所に住む人口の県別の指標が無い"
         }
       }
     },
@@ -3788,7 +4033,8 @@
         },
         "outcome": {
           "label": "高齢者の外出頻度",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "高齢者の外出頻度の市区町村の統計が無い"
         }
       }
     },
@@ -3809,11 +4055,13 @@
       "axes": {
         "explanatory": {
           "label": "空き家バンクの実績",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "空き家バンクの登録・成約の県別の指標が無い"
         },
         "outcome": {
           "label": "空き家の流通件数",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "空き家の売買・賃貸の件数の県別の指標が無い"
         }
       }
     },
@@ -3890,11 +4138,17 @@
       "axes": {
         "explanatory": {
           "label": "通信費の支出額",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "information-communication-expenditure"
+            }
+          ]
         },
         "outcome": {
           "label": "仕事や学びでの利用状況",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "仕事や学びでのインターネットの使い方の県別の指標が無い"
         }
       }
     },
@@ -3944,7 +4198,15 @@
         "explanatory": null,
         "outcome": {
           "label": "市の財政力と将来負担",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "fiscal-strength-index"
+            },
+            {
+              "metric": "future-burden-ratio-city"
+            }
+          ]
         }
       }
     },
@@ -3975,7 +4237,8 @@
         },
         "outcome": {
           "label": "住民サービスの水準",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "住民サービスの水準を何で測るかが決まっておらず、市区町村の指標が無い"
         }
       }
     },
@@ -4001,7 +4264,12 @@
         },
         "outcome": {
           "label": "合併後の人口の推移",
-          "pattern": "change"
+          "pattern": "change",
+          "data": [
+            {
+              "metric": "census-population-change-rate-5y"
+            }
+          ]
         }
       }
     },
@@ -4052,7 +4320,8 @@
       "axes": {
         "explanatory": {
           "label": "若い世代の投票率",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "年代別の投票率の市区町村の指標が無い"
         },
         "outcome": {
           "label": "老人福祉費の歳出割合",
@@ -4094,7 +4363,12 @@
         },
         "outcome": {
           "label": "保育関連の歳出",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "child-welfare-expense-municipal"
+            }
+          ]
         }
       }
     },
@@ -4117,7 +4391,8 @@
         "explanatory": null,
         "outcome": {
           "label": "公共施設の老朽化度",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "有形固定資産減価償却率の市区町村の指標が無い"
         }
       }
     },
@@ -4158,7 +4433,8 @@
         },
         "outcome": {
           "label": "水道料金の水準と今後の変化",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "水道料金の市区町村の指標が無い"
         }
       }
     },
@@ -4229,7 +4505,12 @@
         },
         "outcome": {
           "label": "人口の増減",
-          "pattern": "change"
+          "pattern": "change",
+          "data": [
+            {
+              "metric": "population-growth-rate"
+            }
+          ]
         }
       }
     },
@@ -4279,11 +4560,13 @@
       "axes": {
         "explanatory": {
           "label": "公務員の就業者割合",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "就業者に占める公務員の割合の県別の指標が無い"
         },
         "outcome": {
           "label": "民間の就業者割合",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "就業者に占める民間の割合の県別の指標が無い"
         }
       }
     },
@@ -4305,11 +4588,21 @@
       "axes": {
         "explanatory": {
           "label": "借金返済の負担",
-          "pattern": "change"
+          "pattern": "change",
+          "data": [
+            {
+              "metric": "real-public-debt-service-ratio-city"
+            }
+          ]
         },
         "outcome": {
           "label": "新規投資の支出",
-          "pattern": "change"
+          "pattern": "change",
+          "data": [
+            {
+              "metric": "investment-expenditure-municipal"
+            }
+          ]
         }
       }
     },
@@ -4332,11 +4625,24 @@
         "explanatory": {
           "label": "税収が多い町と交付税に頼る町",
           "pattern": "compare",
-          "group": true
+          "group": true,
+          "data": [
+            {
+              "metric": "fiscal-strength-index"
+            }
+          ]
         },
         "outcome": {
           "label": "歳入・歳出の構成",
-          "pattern": "compose"
+          "pattern": "compose",
+          "data": [
+            {
+              "metric": "local-tax-revenue-municipal"
+            },
+            {
+              "metric": "local-allocation-tax-municipal"
+            }
+          ]
         }
       }
     },
@@ -4357,11 +4663,22 @@
       "axes": {
         "explanatory": {
           "label": "生活保護の受給率",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "persons-on-public-assistance-per-1000",
+              "grain": "prefecture"
+            }
+          ]
         },
         "outcome": {
           "label": "市町村の財政状況",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "fiscal-strength-index"
+            }
+          ]
         }
       }
     },
@@ -4411,11 +4728,24 @@
       "axes": {
         "explanatory": {
           "label": "人口の減少",
-          "pattern": "change"
+          "pattern": "change",
+          "data": [
+            {
+              "metric": "census-population-change-rate-5y"
+            }
+          ]
         },
         "outcome": {
           "label": "道路・橋の維持費負担",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "road-bridge-expense-municipal"
+            },
+            {
+              "metric": "maintenance-repair-expense-municipal"
+            }
+          ]
         }
       }
     },
@@ -4438,7 +4768,8 @@
         "explanatory": null,
         "outcome": {
           "label": "手続きのオンライン化の進度",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "市区町村の手続きのオンライン化率の指標が無い (都道府県の指標だけ)"
         }
       }
     },
@@ -4460,7 +4791,8 @@
       "axes": {
         "explanatory": {
           "label": "猛暑日の日数",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "猛暑日の日数の県別の指標が無い"
         },
         "outcome": {
           "label": "熱中症の救急搬送人員",
@@ -4492,7 +4824,8 @@
         "explanatory": null,
         "outcome": {
           "label": "桜の開花日の推移",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "桜の開花日の県別の指標が無い"
         }
       }
     },
@@ -4524,7 +4857,12 @@
         },
         "outcome": {
           "label": "人口の転出",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "moving-out-rate"
+            }
+          ]
         }
       }
     },
@@ -4548,7 +4886,8 @@
         "explanatory": null,
         "outcome": {
           "label": "浸水想定区域の居住人口",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "地域分析 (浸水想定区域の人口) の値はあるが、市区町村の指標として登録していない"
         }
       }
     },
@@ -4694,7 +5033,8 @@
         "explanatory": null,
         "outcome": {
           "label": "クマの出没件数",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "クマの出没件数の県別の指標が無い"
         }
       }
     },
@@ -4717,7 +5057,8 @@
         "explanatory": null,
         "outcome": {
           "label": "土砂災害警戒区域に住む人口",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "地域分析 (土砂災害警戒区域の人口) の値はあるが、県別の指標として登録していない"
         }
       }
     },
@@ -4779,7 +5120,8 @@
         },
         "outcome": {
           "label": "津波に対する安全度",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "津波に対する安全度を何で測るかが決まっておらず、県別の指標が無い"
         }
       }
     },
@@ -4800,11 +5142,24 @@
       "axes": {
         "explanatory": {
           "label": "木造住宅の割合",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "wooden-housing-ratio"
+            }
+          ]
         },
         "outcome": {
           "label": "火災・地震の被害の大きさ",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "building-fire-count"
+            },
+            {
+              "metric": "fire-damage-amount"
+            }
+          ]
         }
       }
     },
@@ -4827,7 +5182,8 @@
         "explanatory": null,
         "outcome": {
           "label": "電力消費量の用途別内訳",
-          "pattern": "compose"
+          "pattern": "compose",
+          "missing": "電力消費量の用途別 (家庭・産業) の県別の指標が無い (総量だけ)"
         }
       }
     },
@@ -4849,11 +5205,13 @@
         "explanatory": {
           "label": "大規模太陽光発電所の立地",
           "pattern": "compare",
-          "group": true
+          "group": true,
+          "missing": "大規模な太陽光発電所の立地の県別の指標が無い"
         },
         "outcome": {
           "label": "地域に残る経済効果",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "発電の収益が地元に残る額の県別の統計が無い"
         }
       }
     },
@@ -5390,7 +5748,12 @@
         "explanatory": null,
         "outcome": {
           "label": "駅・バス停・施設への近さ",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "station-within-1km-household-ratio"
+            }
+          ]
         }
       }
     },
@@ -5570,7 +5933,12 @@
         },
         "outcome": {
           "label": "製造業の出荷額",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "manufacturing-shipment-amount"
+            }
+          ]
         }
       }
     },
@@ -5601,7 +5969,8 @@
         },
         "outcome": {
           "label": "地元の収入の増減",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "観光による地元の収入の県別の指標が無い"
         }
       }
     },
@@ -5624,7 +5993,8 @@
         "explanatory": null,
         "outcome": {
           "label": "観光客の平均宿泊日数",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "観光客の平均宿泊日数の県別の指標が無い (延べ宿泊者数だけ)"
         }
       }
     },
@@ -5677,7 +6047,12 @@
       "axes": {
         "explanatory": {
           "label": "国立公園の面積",
-          "pattern": "compare"
+          "pattern": "compare",
+          "data": [
+            {
+              "metric": "national-park-area"
+            }
+          ]
         },
         "outcome": {
           "label": "観光による稼ぎ",
@@ -5717,7 +6092,8 @@
         },
         "outcome": {
           "label": "担い手への農地集積",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "担い手への農地の集積率の県別の指標が無い"
         }
       }
     },
@@ -6908,7 +7284,8 @@
       "axes": {
         "explanatory": {
           "label": "物価の上昇",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "食料の消費者物価の全国の時系列が、指標にも家計調査の分析単位にも無い"
         },
         "outcome": {
           "label": "食料の支出と購入量の変化",
@@ -6951,7 +7328,8 @@
       "axes": {
         "explanatory": {
           "label": "米の価格の上昇",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "米の価格の全国の時系列が、指標にも家計調査の分析単位にも無い"
         },
         "outcome": {
           "label": "米の支出額と購入量",
@@ -6991,7 +7369,8 @@
       "axes": {
         "explanatory": {
           "label": "品目別の価格の上昇",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "品目別の価格の全国の時系列が、指標にも家計調査の分析単位にも無い"
         },
         "outcome": {
           "label": "品目別の購入量",
@@ -7110,7 +7489,8 @@
         },
         "outcome": {
           "label": "教育費の内訳の推移",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "教育費の内訳を年収の階級別に並べた時系列が、家計調査の分析単位に無い"
         }
       }
     },
@@ -7139,7 +7519,8 @@
         },
         "outcome": {
           "label": "所得シェアの年次推移",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "所得のシェアを年収の階級別に並べた時系列が、家計調査の分析単位に無い"
         }
       }
     },
@@ -7368,7 +7749,8 @@
         },
         "outcome": {
           "label": "教養娯楽サービスの支出額の推移",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "教養娯楽サービスの支出を年収の階級別に並べた時系列が、家計調査の分析単位に無い"
         }
       }
     },
@@ -7558,7 +7940,8 @@
         "explanatory": null,
         "outcome": {
           "label": "品目別の支出額・購入数量",
-          "pattern": "change"
+          "pattern": "change",
+          "missing": "品目別の支出・購入数量の全国の長い時系列が、家計調査の分析単位に無い"
         }
       }
     },
@@ -7710,7 +8093,8 @@
         "explanatory": null,
         "outcome": {
           "label": "品目別の支出額・購入数量",
-          "pattern": "compare"
+          "pattern": "compare",
+          "missing": "県庁所在市と全国平均を品目ごとに比べる系列が、家計調査の分析単位に無い"
         }
       }
     },
