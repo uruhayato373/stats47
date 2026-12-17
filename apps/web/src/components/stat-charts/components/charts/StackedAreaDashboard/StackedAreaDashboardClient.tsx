@@ -4,6 +4,8 @@ import React from "react";
 
 import dynamic from "next/dynamic";
 
+import { formatUnitForDisplay } from "@stats47/data-configs/unit";
+
 import { ChartLoadingCard } from "@/components/charts/ChartState";
 
 import type { StackedAreaData } from "../../../adapters/toStackedAreaData";
@@ -33,7 +35,7 @@ export const StackedAreaDashboardClient: React.FC<StackedAreaDashboardClientProp
       categoryKey={categoryKey}
       series={series}
       normalize={normalize}
-      unit={unit}
+      unit={formatUnitForDisplay(unit)}
       height={280}
       showLegend
       yDomain={yDomain}

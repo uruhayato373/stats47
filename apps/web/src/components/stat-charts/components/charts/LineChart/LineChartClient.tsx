@@ -45,7 +45,8 @@ export const LineChartClient: React.FC<LineChartClientProps> = ({
   const valueKey = lines.length === 1 ? lines[0]?.dataKey : undefined;
   const onlyRight = lines.length > 0 && lines.every(line => line.yAxis === 'right');
   const series = onlyRight ? lines.map(line => ({...line, yAxis: 'left' as const})) : lines;
-  const primaryUnit = onlyRight ? rightUnit : unit;
+  // 軸・ツールチップ・読み上げの単位も、同じページの表やカードと同じ書き方にする (「％」と「%」の混在。2026-12-17)
+  const primaryUnit = formatUnitForDisplay(onlyRight ? rightUnit : unit) || undefined;
   const primaryDomain = onlyRight ? rightYDomain : yDomain;
 
   const hasRightSeries = series.some((line) => line.yAxis === "right");
@@ -74,7 +75,7 @@ export const LineChartClient: React.FC<LineChartClientProps> = ({
         yDomain={primaryDomain}
         rightYDomain={rightYDomain}
         unit={primaryUnit}
-        rightUnit={hasRightSeries ? rightUnit : undefined}
+        rightUnit={hasRightSeries ? formatUnitForDisplay(rightUnit) || undefined : undefined}
       />
       {showLatestValues && latest && lines.length > 1 && (
         <div className="mt-3 pt-2 border-t">
