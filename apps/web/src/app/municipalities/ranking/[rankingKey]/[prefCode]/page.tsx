@@ -10,7 +10,6 @@ import {
   isMunicipalityPrefectureRankingKey,
   scopeHrefsForMunicipalityRanking,
 } from '@stats47/data-configs/geo-scope';
-import { formatUnitForDisplay } from '@stats47/data-configs/unit';
 import {
   buildMunicipalityListNames,
   buildMunicipalityPrefectureRanking,
@@ -19,8 +18,8 @@ import {
   municipalityAbsenceNote,
   municipalityPrefectureAreaLabel,
   municipalityRankingDisplayTitle,
+  resolveMunicipalityValueDisplay,
 } from '@stats47/ranking';
-import { formatValueWithPrecision } from '@stats47/utils';
 
 import Link from '@/components/atoms/SiteLink';
 import { DistributionHistogram } from '@/components/charts/DistributionHistogram';
@@ -33,6 +32,7 @@ import { ValueTable } from '@/components/surface';
 import {
   MunicipalityPrefectureLinks,
   MunicipalityRankingViewTracker,
+  MunicipalityValueText,
   binMunicipalityValues,
 } from '@/features/municipalities';
 import {
@@ -41,7 +41,7 @@ import {
   getSpecialWardCodes,
   readMunicipalityRanking,
 } from '@/features/municipalities/server';
-import { findDataProductForMunicipalityRanking, ProductItem } from '@/features/products';
+import { findDataProductForMunicipalityRanking, RankingDataProduct } from '@/features/products';
 
 import { generateOGMetadata } from '@/lib/metadata/og-generator';
 
@@ -136,8 +136,6 @@ export default async function MunicipalityPrefectureRankingPage({
   });
   // 小数桁は全国のデータセットから 1 度だけ解決する (全国版と同じ桁で並べる)
   const precision = distribution?.precision ?? 0;
-  const formatValue = (value: number) => formatValueWithPrecision(value, precision);
-  const unit = formatUnitForDisplay(snapshot.unit);
   const listName = buildMunicipalityListNames(ranking.rows.map((row) => row.areaName));
   const nationalHref = hrefFor('municipality-ranking', { rankingKey: item.rankingKey });
   const dataProduct = findDataProductForMunicipalityRanking(item.rankingKey);
@@ -182,10 +180,7 @@ export default async function MunicipalityPrefectureRankingPage({
       </section>
 
       {dataProduct && (
-        <section aria-label="この指標のデータ集">
-          <p className="text-sm text-foreground">この指標の長期の時系列と、地図に結合できる境界データを配布しています。</p>
-          <ProductItem product={dataProduct} layout="row" surface="ranking_product" placement="municipality_ranking_pref_product" />
-        </section>
+        <RankingDataProduct product={dataProduct} placement="municipality_ranking_pref_product" />
       )}
 
       <Suspense fallback={<div className="mt-5 h-72 animate-pulse bg-muted/40" aria-hidden />}>
@@ -220,7 +215,7 @@ export default async function MunicipalityPrefectureRankingPage({
                 <Link key="area" href={hrefFor('city', { areaCode: row.prefectureCode, cityCode: row.areaCode })}>
                   {listName(row.areaName)}
                 </Link>,
-                `${formatValue(row.value)} ${unit}`,
+                <MunicipalityValueText key="value" value={resolveMunicipalityValueDisplay(row.value, snapshot.unit, precision)} />,
                 `${row.rank}位`,
               ],
             }))}

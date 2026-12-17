@@ -49,6 +49,13 @@ describe('GroupedStripPlot: 県ごとの印の帯', () => {
     expect(renderPlot(clipped).container.querySelector('figcaption')?.textContent).toContain('端に寄せて表示');
   });
 
+  it('単位を渡さないとき (目盛りの文字が単位を含む) は、図の下に目盛りの単位を書かない', () => {
+    const { container } = render(
+      <GroupedStripPlot groups={groups} scale={resolveStripScale([1, 5])!} formatTick={(value) => `${value}億円`} formatValue={String} color="#2563eb" ariaLabel="出荷額" />,
+    );
+    expect(container.querySelector('figcaption')?.textContent).not.toContain('目盛りの単位');
+  });
+
   it('目盛りが 5 つ以上なら、狭い画面では目盛りの文字を 1 つおきに隠す (100・1万・100万 を残す)', () => {
     const { container } = renderPlot([168, 3_750_000]);
     const labels = [...container.querySelectorAll('[data-chart="grouped-strip-plot"] > span:nth-child(2) > span')];

@@ -94,6 +94,7 @@ export async function MunicipalityRankingMapSection({
           navSurface="municipalities_map"
           bare
           colorViewSwitch
+          municipalityValueText
           mapClassName="h-[420px]"
         />
       </div>

@@ -1,3 +1,5 @@
+import { ArrowRight } from "lucide-react";
+
 import { StatisticsScopeNav, type StatisticsScope } from "@/components/navigation";
 
 import { AREA_UNIT_SWITCH_LINK_TONE } from "./ranking-area-unit-switch.palette";
@@ -37,8 +39,11 @@ export function RankingAreaUnitSwitch({
       hrefs={{ prefectures: prefectureHref, municipalities: municipalityHref }}
       surface="ranking_municipality"
       navLabels={{ municipalities: municipalityNavLabel }}
-      // 押せる側 (相手のページ) は青い塗りで目立たせる
+      // 押せる側 (相手のページ) は青い塗りで目立たせ、矢印で別のページへ移ることを示す。
+      // 矢印が無いと、青い側が選択中に見えて今どちらを見ているかを取り違える (#1361)。現在地は灰色の地と太字にする
       linkClassName={AREA_UNIT_SWITCH_LINK_TONE}
+      linkIcon={<ArrowRight className="size-3.5" aria-hidden="true" />}
+      currentClassName="bg-muted font-semibold"
       // 枠の見出しの右に置くので、下の余白と全幅を外す
       className="mb-0 w-auto"
     />

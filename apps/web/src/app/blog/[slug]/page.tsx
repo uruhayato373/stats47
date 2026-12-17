@@ -364,9 +364,13 @@ export default async function BlogPostPage({ params }: PageProps) {
                         {/* 公開日とシェアは同じ行の左右に置く (390px でもシェアを次の行へ落とさない) */}
                         <div className="flex items-center justify-between gap-3">
                             {article.publishedAt ? (
-                                <time dateTime={article.publishedAt} className="text-xs text-muted-foreground">
-                                    公開日 {article.publishedAt.slice(0, 10)}
-                                </time>
+                                <p className="text-xs text-muted-foreground">
+                                    <time dateTime={article.publishedAt}>公開日 {article.publishedAt.slice(0, 10)}</time>
+                                    {/* 公開の後に直した記事だけ更新日を出す (一覧のカード・構造化データの dateModified と同じ値) */}
+                                    {article.updatedAt && article.updatedAt.slice(0, 10) > article.publishedAt.slice(0, 10) && (
+                                        <time dateTime={article.updatedAt} className="ml-2 inline-block">更新日 {article.updatedAt.slice(0, 10)}</time>
+                                    )}
+                                </p>
                             ) : (
                                 <span />
                             )}
