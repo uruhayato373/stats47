@@ -18,6 +18,7 @@ import { fileURLToPath } from "node:url";
 import { datasetPath } from "../../../config/datasets.mjs";
 import { MAX_ROUNDS, buildWriterPacket, draftBlockers, nextStep, reviewMode } from "../../../packages/ops/src/analysis/analysis-run-core.mjs";
 import { reviewedArticleText } from "../../../packages/ops/src/analysis/analysis-cycle-core.mjs";
+import { figureComparisons, planFigureErrors } from "../../../packages/ops/src/analysis/analysis-figure-plan-core.mjs";
 import { checkAnalyses } from "../../../packages/ops/src/analysis/check-analysis-cycle.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
@@ -245,10 +246,17 @@ const STEPS = {
   figures() {
     const analysis = loadAnalysis();
     const templates = Object.keys(readJson(at(datasetPath("content.figures"))).figures.reduce((all, f) => ({ ...all, [f.template]: 1 }), {})).join("・");
+    const summary = readJson(paths.result);
+    const comparisons = figureComparisons({ analysis, summary });
+    const comparisonText = comparisons.map((c, i) => `${i + 1}. 結果の ${c.rows} (描く値 ${c.values} 個${c.robustness ? "・頑健性の確認。何通りかを 1 枚で比べる" : ""}): 支える主張 ${c.claims.join("・") || "(なし)"}`).join("\n");
     const body = JSON.parse(codex("figures", prompt("figures", {
       ...shared(), result: rel(paths.result), templates, chars: analysis.article?.chars ?? "", issueCode: short.toUpperCase(), analysisId, slug,
+      comparisons: comparisonText, limit: comparisons.length,
     }), { schema: "figures" }));
     const planned = body.figures.map((line) => JSON.parse(line));
+    // 割り当てが比較の単位でなければ台帳へ入れずに止める
+    const planProblems = planFigureErrors({ planned, comparisons, summary, analysis });
+    if (planProblems.length) throw new Error(`図の割り当てが比較の単位になっていない:\n${planProblems.join("\n")}`);
     const ledgerPath = at(datasetPath("content.figures"));
     const ledger = readJson(ledgerPath);
     const before = JSON.stringify(ledger);

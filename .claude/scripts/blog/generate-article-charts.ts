@@ -52,6 +52,7 @@ import {
 import { inspectChartSourceManifest } from '../../../packages/ops/src/blog/lint/chart-provenance.mjs';
 import { observedOnly } from '../../../packages/ops/src/blog/lint/blog-observed-values.mjs';
 import { buildProvenanceLine } from '../../../packages/ops/src/blog/lint/svg-provenance.mjs';
+import { isAnalysisFigure } from '../../../packages/ops/src/blog/analysis-figure-guard.mjs';
 // 統計の図は型 (apps/admin/lib/template-*.ts) だけで描く。svg-builder に残すのは型の台帳に無い要点カードだけ。
 import { generateFindingsCardSvg } from '../../../packages/svg-builder/src/charts/index.ts';
 import { datasetPath } from '../../../config/datasets.mjs';
@@ -364,12 +365,29 @@ function extractInlineSvgsToFiles() {
 
 // ---------- main ----------
 // validate 時は data/ 不在を許容（article.md インライン SVG 検査のため）。
+const readIfExists = (file: string) => (fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : null);
+const hasAnalysisSummary = fs.existsSync(path.join(DATA_DIR, 'analysis-summary.json'));
+// 問いの分析の図は台帳から作り直す。ここの汎用の変換で描くと旧形式で上書きするので、描き直しの対象にしない
+const analysisFigureFiles: string[] = [];
+const isAnalysisFigureFile = (f: string) => {
+  const base = f.replace(/\.json$/, '');
+  const sourceText = readIfExists(path.join(DATA_DIR, `${base}.source.json`));
+  let source: unknown = null;
+  try { source = sourceText ? JSON.parse(sourceText) : null; } catch { /* 壊れた source.json は分析の図の判定に使わない */ }
+  return isAnalysisFigure({ source, svg: readIfExists(path.join(DATA_DIR, `${base}.svg`)), hasAnalysisSummary });
+};
 const jsonFiles = fs.existsSync(DATA_DIR)
   ? fs
       .readdirSync(DATA_DIR)
-      .filter((f) => f.endsWith('.json') && !f.endsWith('.source.json')) // .source.json は出典 manifest (チャートではない)
+      .filter((f) => f.endsWith('.json') && !f.endsWith('.source.json') && f !== 'analysis-summary.json') // .source.json は出典 manifest (チャートではない)
       .sort()
+      .filter((f) => {
+        if (!isAnalysisFigureFile(f)) return true;
+        analysisFigureFiles.push(f);
+        return false;
+      })
   : [];
+if (analysisFigureFiles.length) log(`[skip] 問いの分析の図は描き直さない (npm run analysis:draft で作る): ${analysisFigureFiles.join(', ')}`);
 
 if (jsonFiles.length === 0) {
   warn(`No JSON files found in ${DATA_DIR}`);

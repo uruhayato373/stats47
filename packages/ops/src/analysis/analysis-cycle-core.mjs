@@ -89,6 +89,8 @@ function figureNameErrors({ articleFigures }) {
 const BAR_TEMPLATES = ["grouped-bar", "stacked-bar"];
 export const FIGURE_SINGLE_VALUE = "FIG-SINGLE-VALUE";
 export const FIGURE_SPLIT_ROWS = "FIG-SPLIT-ROWS";
+export const FIGURE_NO_CHART = "FIG-NO-CHART";
+export const FIGURE_UNKNOWN_CLAIM = "FIG-UNKNOWN-CLAIM";
 
 /**
  * 図の割り当ての形を見る。意味の判断はせず、値の数と行の共有だけを数える。
@@ -137,7 +139,13 @@ export function analysisCycleErrors({ analysis, issue, layers, summary, figures,
   const errors = [...questionErrors({ analysis, issue, article }), ...viewpointErrors({ analysis, layers, summary }), ...claimErrors({ analysis, summary })];
   if (reached(analysis, "figures")) {
     if (!figures.length) errors.push("図が台帳に無い");
-    for (const figure of figures) if (!figure.reads) errors.push(`図の読み方 (reads) が無い: ${figure.id}`);
+    const claimValues = new Set((analysis.claims ?? []).map((claim) => claim.value));
+    for (const figure of figures) {
+      if (!figure.reads) errors.push(`図の読み方 (reads) が無い: ${figure.id}`);
+      // chart が無い図は形の検査から外れる。台帳に載せる図は中身を必ず定義する
+      if (!figure.chart) errors.push(`${FIGURE_NO_CHART}: 図の中身 (chart) が台帳に無い: ${figure.id}`);
+      for (const support of figure.supports ?? []) if (!claimValues.has(support)) errors.push(`${FIGURE_UNKNOWN_CLAIM}: supports が主張に無い (${support}): ${figure.id}`);
+    }
     errors.push(...figureShapeErrors({ figures, summary }));
   }
   if (reached(analysis, "draft")) {
