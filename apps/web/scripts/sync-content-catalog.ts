@@ -28,6 +28,7 @@ import {
   forMunicipalityTheme,
   municipalityMetricKeysForPrefectureTheme,
 } from '@stats47/data-configs/geo-scope';
+import { GEO_QUESTIONS, geoQuestionHref, isGeoQuestionPublished } from '@stats47/gis/geo-questions';
 import { listThemeCatalogs } from '@stats47/data-configs/theme-catalog';
 import { municipalityRankingDisplayTitle } from '@stats47/ranking';
 import { KNOWN_RANKING_KEYS } from '@stats47/ranking/config';
@@ -108,7 +109,12 @@ async function run() {
       key: route.pattern,
       href: route.pattern,
       title: route.title ?? route.pattern,
-      published: true,
+      // 問いのページは台帳 (data/geo/questions) の公開の状態に従う。試作 (noindex) は回遊に出さない
+      published: !GEO_QUESTIONS.some(
+        (question) =>
+          geoQuestionHref(question.slug) === route.pattern &&
+          !isGeoQuestionPublished(question)
+      ),
     });
   }
   // 都道府県版と同じ title だと記事のデータ欄で 2 つが同じ名前に見えるので、市区町村版と分かる名前にする

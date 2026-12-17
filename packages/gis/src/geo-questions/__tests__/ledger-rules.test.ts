@@ -7,7 +7,6 @@ import { validateQuestionLedger, type QuestionLedger } from "../ledger-rules";
 
 const ROOT = resolve(__dirname, "../../../../..");
 const ledger = JSON.parse(readFileSync(resolve(ROOT, "data/geo/questions/questions.json"), "utf8")) as QuestionLedger;
-const webQuestionsSource = readFileSync(resolve(ROOT, "apps/web/src/features/geo-questions/lib/questions.ts"), "utf8");
 const clone = (): QuestionLedger => structuredClone(ledger);
 
 describe("問いの台帳", () => {
@@ -19,11 +18,6 @@ describe("問いの台帳", () => {
     expect(ledger.questions.map((q) => q.slug).sort()).toEqual(["airport-tourism", "ic-manufacturing", "ic-population", "shinkansen-population"]);
     expect(ledger.analysisTypes).toHaveLength(2);
     expect(ledger.questions.filter((q) => q.publication.status === "first").map((q) => q.slug)).toEqual(["ic-population"]);
-  });
-
-  it("問いの slug は、画面が今持つ定義 (apps/web の questions.ts) と一致する (台帳へ移すまでの二重管理の検知)", () => {
-    const slugs = [...webQuestionsSource.matchAll(/slug: '([a-z0-9-]+)'/g)].map((m) => m[1]).sort();
-    expect(slugs).toEqual(ledger.questions.map((q) => q.slug).sort());
   });
 
   describe("壊した入力で落ちる", () => {

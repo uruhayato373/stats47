@@ -24,6 +24,7 @@
  */
 import { CATEGORIES } from '@stats47/data-configs/categories';
 import { hrefFor } from '@stats47/data-configs/content/href';
+import { geoQuestionHref, publishedGeoQuestions } from '@stats47/gis/geo-questions';
 import { RANKING_PROMINENCE_CATEGORIES } from '@stats47/data-configs/ranking-prominence';
 import {
   BookOpen,
@@ -104,6 +105,14 @@ function getRegionNavItems(): Array<{ href: string; label: string }> {
   return REGION_NAV_ITEMS.map(({ href, label }) => ({ href, label }));
 }
 
+/** 「地域分析」の中。一覧 (/geo) と、公開中の問いのページ (台帳 data/geo/questions の公開の状態が決める。試作は出さない) */
+function getGeoNavItems(): Array<{ href: string; label: string }> {
+  return [
+    { href: '/geo', label: '分析の一覧' },
+    ...publishedGeoQuestions().map((question) => ({ href: geoQuestionHref(question.slug), label: question.question })),
+  ];
+}
+
 /** 主要ナビ (常に展開) */
 function getPrimaryNavItems(): NavLinkItem[] {
   return [
@@ -165,14 +174,16 @@ function NavLinkMenu({ items }: { items: NavLinkItem[] }) {
 export function AppSidebar() {
   const primary = getPrimaryNavItems();
   const regions = getRegionNavItems();
+  const geoItems = getGeoNavItems();
   const categories = getCategoryNavItems();
   const themeSections = getThemeNavSections();
   const themeHrefs = themeSections.flatMap((section) =>
     section.items.map((item) => item.href)
   );
   const hrefs = [
-    ...primary.map((item) => item.href).filter((href) => href !== '/areas'),
+    ...primary.map((item) => item.href).filter((href) => href !== '/areas' && href !== '/geo'),
     ...regions.map((item) => item.href),
+    ...geoItems.map((item) => item.href),
     ...categories.map((item) => item.href),
     ...themeHrefs,
   ];
@@ -236,6 +247,21 @@ export function AppSidebar() {
                       defaultOpen
                     >
                       {regions.map((item) => (
+                        <SidebarMenuSubItem key={item.href}>
+                          <SidebarNavSubLink href={item.href} label={item.label} />
+                        </SidebarMenuSubItem>
+                      ))}
+                    </SidebarCollapsibleItem>
+                  ) : href === '/geo' ? (
+                    // 「地域分析」は一覧と公開中の問いを開閉できる項目 (GEO-QUESTION-DESIGN-01)。主要ナビなので既定で開く
+                    <SidebarCollapsibleItem
+                      key={href}
+                      label={label}
+                      hrefs={geoItems.map((item) => item.href)}
+                      icon={<Icon />}
+                      defaultOpen
+                    >
+                      {geoItems.map((item) => (
                         <SidebarMenuSubItem key={item.href}>
                           <SidebarNavSubLink href={item.href} label={item.label} />
                         </SidebarMenuSubItem>

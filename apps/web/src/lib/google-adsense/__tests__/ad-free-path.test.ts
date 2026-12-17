@@ -24,6 +24,11 @@ describe("isAdFreePath (台帳から導いた接頭辞)", () => {
     expect(isAdFree("/geo/mapx")).toBe(false);
   });
 
+  it("公開中の問いのページ (ic-population) は広告なし。試作の問いはまだ公開しないので載せない", () => {
+    expect(isAdFree("/geo/ic-population")).toBe(true);
+    expect(isAdFree("/geo/ic-manufacturing")).toBe(false);
+  });
+
   it("商用可の空港時系列と、データを描かない一覧ページは広告を出せる", () => {
     expect(isAdFree("/geo/history/airport")).toBe(false);
     expect(isAdFree("/geo/history/airport/01")).toBe(false);

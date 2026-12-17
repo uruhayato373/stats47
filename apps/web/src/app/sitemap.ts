@@ -14,6 +14,7 @@ import { readCategoriesFromR2 } from '@stats47/category/server';
 import { CATEGORY_KEYS } from '@stats47/data-configs';
 import { hrefFor, SURVEY_HUB_ALIASES } from "@stats47/data-configs/content/href";
 import { GEO_INDEXABLE_ROUTES } from '@stats47/data-configs/geo';
+import { publishedGeoQuestionPaths } from '@stats47/gis/geo-questions';
 import {
   KNOWN_MUNICIPALITY_RANKING_KEYS,
   MUNICIPALITY_THEME_PAGE_SLUGS,
@@ -65,7 +66,7 @@ const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || SITE_ORIGIN;
 const TYPE_A_THEME_SLUGS = [...AREA_THEME_SLUGS];
 
 // インフラの変遷 (/geo/history) は 2026-11-11 まで掲載が漏れていた (GSC で 100 件超が「未送信で登録済み」)
-const GEO_PAGES: MetadataRoute.Sitemap = [...GEO_INDEXABLE_ROUTES,...infraHistoryIndexablePaths(),...GIS_DATASETS.filter(dataset=>getKsjLicensePolicy(dataset.license).sourcePublication==='public-r2-eligible').map(dataset=>`/geo/datasets/${dataset.dataId}`)].map((path) => ({
+const GEO_PAGES: MetadataRoute.Sitemap = [...GEO_INDEXABLE_ROUTES,...infraHistoryIndexablePaths(),...publishedGeoQuestionPaths(),...GIS_DATASETS.filter(dataset=>getKsjLicensePolicy(dataset.license).sourcePublication==='public-r2-eligible').map(dataset=>`/geo/datasets/${dataset.dataId}`)].map((path) => ({
   url: BASE_URL + path,
   changeFrequency: 'monthly' as const,
   priority: 0.5,

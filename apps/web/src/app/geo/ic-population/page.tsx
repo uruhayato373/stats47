@@ -1,4 +1,4 @@
-import { QuestionPage, findGeoQuestion } from '@/features/geo-questions';
+import { QuestionPage, geoQuestionMetadata } from '@/features/geo-questions';
 
 import type { Metadata } from 'next';
 
@@ -7,15 +7,9 @@ const SLUG = 'ic-population';
 // 計算結果は R2 を実行時に読むので静的化しない (nextjs-ssg-preservation.md)
 export const dynamic = 'force-dynamic';
 
+// 文言・公開の状態は問いの台帳 (data/geo/questions)。公開は status が first の問いだけ、試作は noindex
 export function generateMetadata(): Metadata {
-  const question = findGeoQuestion(SLUG);
-  return {
-    title: question?.question ?? '地域分析',
-    description: question?.lead,
-    alternates: { canonical: '/geo/ic-population' },
-    // 試作のあいだは検索に出さない (GEO-OVERLAY-URL-01)
-    robots: 'noindex, follow',
-  };
+  return geoQuestionMetadata(SLUG);
 }
 
 export default function Page() {

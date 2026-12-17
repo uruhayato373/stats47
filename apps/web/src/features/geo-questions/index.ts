@@ -1,2 +1,2 @@
 export { QuestionPage } from './components/QuestionPage';
-export { findGeoQuestion } from './lib/questions';
+export { geoQuestionMetadata } from './lib/question-metadata';

@@ -1,4 +1,4 @@
-import { PREFECTURE_LIST_2DIGIT, isNationalAreaCode, to2DigitPrefCode } from '@stats47/area';
+import { PREFECTURE_LIST_2DIGIT, buildMunicipalityEntityPolicy, isNationalAreaCode, resolveWardModeAreas, to2DigitPrefCode } from '@stats47/area';
 import { statsR2Key } from "@stats47/r2-storage/keys";
 /**
  * 問いのページ (試作) の計算。4 つの問いについて、空間演算で市区町村・県を組に分け、組ごとの推移を出す。
@@ -35,6 +35,8 @@ import type { GeometryCollection, Topology } from "topojson-specification";
 const ROOT = path.resolve(__dirname, "../../../../..");
 const OUT_DIR = path.join(ROOT, ".local/r2/app/geo/questions");
 const R2_PUBLIC = process.env.R2_PUBLIC_FETCH_URL ?? SITE.r2PublicBaseUrl;
+// 未設定だと境界の取得が外部の 2023 年版へ黙って切り替わり、浜松市が再編前の 7 区に分かれて組の人口から抜ける (2026-12-17)
+process.env.NEXT_PUBLIC_R2_PUBLIC_URL ??= R2_PUBLIC;
 const PREF_CODES = PREFECTURE_LIST_2DIGIT.map((p) => p.code);
 
 type GroupDef = { code: string; label: string; color: string };
@@ -71,16 +73,21 @@ async function fetchJson<T>(url: string): Promise<T> {
 
 async function loadMunicipalities(): Promise<Municipality[]> {
   const all: Municipality[] = [];
+  // 統計のある市区町村だけを数える (所属未定地・北方領土の 6 村は境界にあっても統計が無い)
+  const { codes } = resolveWardModeAreas(buildMunicipalityEntityPolicy(), "merged");
   for (const pref of PREF_CODES) {
     const topology = (await fetchMunicipalityTopologyForWardMode(pref, "merged")) as unknown as Topology;
     const object = topology.objects[Object.keys(topology.objects)[0]] as GeometryCollection;
     const collection = topoFeature(topology, object) as FeatureCollection<Geometry, Record<string, string>>;
     for (const f of collection.features) {
       const code = String(f.properties.N03_007 ?? "");
-      if (!/^\d{5}$/.test(code)) continue;
+      if (!codes.has(code)) continue;
       all.push({ code, name: String(f.properties.N03_004 ?? code), pref, feature: f, bounds: geoBounds(f) as Municipality["bounds"] });
     }
   }
+  const found = new Set(all.map((m) => m.code));
+  const missing = [...codes].filter((code) => !found.has(code));
+  if (missing.length > 0) throw new Error(`境界に形が無い市区町村が ${missing.length} 件ある: ${missing.slice(0, 10).join(", ")}`);
   return all;
 }
 

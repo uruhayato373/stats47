@@ -20,7 +20,7 @@
         "names"
       ],
       "invariants": [
-        "組に入った地域数の合計 = 基準年・最終年のすべてに値がある地域数 (conservation.grouped = areasWithData)",
+        "組に入った地域数の合計 = すべての年に値がある地域数 (conservation.grouped。対象の地域数 areasWithData との差は、値が欠ける年のある地域)",
         "組の値の合計 = 組に入る地域の値の合計 (全国の合計から組への振り分けで増減しない)",
         "どの地域も 1 つの組にだけ入る (areas のキーが重ならない)"
       ],
@@ -50,7 +50,7 @@
         "names"
       ],
       "invariants": [
-        "組に入った地域数の合計 = 値がある地域数 (conservation.grouped = areasWithData)",
+        "組に入った地域数の合計 = すべての年に値がある地域数 (conservation.grouped。対象の地域数 areasWithData との差は、値が欠ける年のある地域)",
         "share の組は、各年の組の合計が分母 (全国の対象地域の合計) に一致する",
         "どの地域も 1 つの組にだけ入る (areas のキーが重ならない)"
       ],
