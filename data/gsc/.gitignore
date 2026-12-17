@@ -1,0 +1,3 @@
+# URL Inspection の詳細 CSV (live/url-inspection/<date>.csv) の正本は R2 state/gsc/url-inspection/ (fetch-metrics-weekly.yml の url-inspection job が push)。
+# 手元・別 job では npm run state:pull -- gsc/url-inspection で live/ に取得する。git には history.csv と LATEST.md だけを残す。
+live/

@@ -445,7 +445,7 @@ updated: 2026-12-15
 - **2026-11-30 の棚卸し**: 次の 1 段: data/affiliate/ledger/placements.json の移動
 
 - **済み (2026-11-14・dc64c4830)**: scripts/ui-theme の 5 件を .claude/scripts/ui/ へ移しました。
-- **残り (データ)**: data/ai-content-staging/ を contents/ai-content/ へ、data/affiliate/ledger/placements.json を data/affiliate/ledger/placements.json へ、.claude/config/auth-credentials.json を config/ へ移します。手順は data-storage.md の「置き場を移す手順」に従い、RETIRED に宣言します。ai-content.staging の行は planned を transient に替えます。先に .claude/todo/backlog.md で旧パスを書いた行 (data/affiliate/ledger/placements.json と .claude/config/auth-credentials.json を書いたカード) を新しいパスに直すか、「旧パス」の印を付けます。直さないと RETIRED の検査が commit を止めます。ai-content-gemini-daily.yml は旧置き場を git add します。このため develop への push から main のマージまでを数十分に収めます。
+- **残り (データ)**: contents/ai-content/ を contents/ai-content/ へ、data/affiliate/ledger/placements.json を data/affiliate/ledger/placements.json へ、.claude/config/auth-credentials.json を config/ へ移します。手順は data-storage.md の「置き場を移す手順」に従い、RETIRED に宣言します。ai-content.staging の行は planned を transient に替えます。先に .claude/todo/backlog.md で旧パスを書いた行 (data/affiliate/ledger/placements.json と .claude/config/auth-credentials.json を書いたカード) を新しいパスに直すか、「旧パス」の印を付けます。直さないと RETIRED の検査が commit を止めます。ai-content-gemini-daily.yml は旧置き場を git add します。このため develop への push から main のマージまでを数十分に収めます。
 - **残り (スクリプト)**: 1 件だけのドメインを、使い道の近いドメインへまとめます。対象は adsense の oauth-setup・content-operations・db・municipalities・ranking・site・web です。instagram/ と threads/ は .claude/scripts/sns/ の下へ移します。呼び出し元の package.json・workflow・SKILL.md は同じ差分で直します。投稿の workflow は cron で動くので、push から main のマージまでを数十分に収めます。
 - **残り (本番の確認)**: main のマージの後、移した workflow (publish-ai-content・ai-content-gemini-daily・Threads と Instagram の投稿) を手動起動し、新しい置き場へ読み書きすることを確かめます。
 - **追補 (2026-11-14)**: `config/datasets.mjs` の `ai-content.staging` の行は planned:true のままだが、置き場は outbox である。check-datasets は planned の行に追跡ファイルが当たると error にするので、ランキング解説の公開待ち JSON を push する commit が止まる。transient に替える。
@@ -454,7 +454,7 @@ updated: 2026-12-15
 - **進捗 (2026-11-24・e604c688c)**: 1 本だけの `adsense/` を `google-admin/` へまとめた。instagram/ と threads/ は main の cron が名指ししているので、main への反映と同時に移す。残りのスクリプトとデータ 3 件は別の場所の変更を伴う。
 - **2026-11-30 (起票候補から)**: `data/affiliate/ledger/placements.json` の ranking の右レールの記述 (「右レールの最後」「ヘッダーの下 80px」) が、11-25 の top-14 の変更と食い違ったまま。placements.json を移すときに一緒に直す
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「data/affiliate/ledger/placements.json を data/affiliate/ledger/ へ移し、呼び出し元の参照と旧パスを書いたカード行を同じ差分で直し、RETIRED に宣言する (npm run check-datasets 通過まで)」。確かめ方: git ls-files data/affiliate/ledger/placements.json が空で、npm run check-datasets が通る (データ 3 件・スクリプト・本番確認を別カードに分けた後の各完了条件)
-- **観測 (2026-12-17)** 広告の枠の台帳を data/affiliate/ledger へ移し、1 本だけの置き場のスクリプト 5 本をまとめた (6dda8f064)。AI 解説の公開待ち (data/ai-content-staging から contents/ai-content へ) は、main の定期実行が旧い置き場を名指ししているため枝 feat/state-r2-cutover に置いた。次の本番リリースの直前に develop へ入れる
+- **観測 (2026-12-17)** 広告の枠の台帳を data/affiliate/ledger へ移し、1 本だけの置き場のスクリプト 5 本をまとめた (6dda8f064)。AI 解説の公開待ち (contents/ai-content への移動) は、main の定期実行が旧い置き場を名指ししているため枝 feat/state-r2-cutover に置いた。次の本番リリースの直前に develop へ入れる
 - **変更 (2026-12-17)** 残りの移動は枝 feat/state-r2-cutover にあり、次の本番リリースの直前に develop へ入れる。リリース後に workflow 4 本を手で流して新しい置き場へ書くことを確かめる
 
 ### [POPULATION-MUNICIPAL-COVERAGE-01] 既存配信の一般世帯人員の市区町村欠落と取得表の記録を是正する

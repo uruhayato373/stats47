@@ -35,6 +35,8 @@ export interface R2KeyClassRule {
   basis: string;
 }
 
+/** state/ の latest.json・index.json が作り直せる根拠 */
+const STATE_PUBLISH_BASIS = ".claude/scripts/lib/state-publish.mjs 冒頭 (latest.json・index.json は日付 snapshot から作る)";
 const DESIGN = "r2-storage-design.md";
 const ARCH = "data-storage.md「データ分類」";
 const UNLISTED = "文書に作り直せるとの記載なし (安全側で authoritative)";
@@ -126,13 +128,22 @@ export const R2_KEY_CLASSES: readonly R2KeyClassRule[] = [
 
   // ── CI が書く観測 state。git には週次集約だけ ──
   row(P, "state/", "CI が書く観測 state の日付 snapshot (PSI・page-quality・広告計測など)", "authoritative", "ci",
-    ["fetch-metrics-weekly.yml", "quality-suite-weekly.yml"],
+    ["fetch-metrics-weekly.yml", "cloudflare-usage-daily.yml", "search-growth-weekly.yml", "quality-suite-weekly.yml"],
     `${DESIGN} 削除ポリシー state/ (CI が書く観測 state の生 snapshot)`),
   // state-publish.mjs の規約の domain は latest.json が最新の日付 snapshot の写し、index.json が object 一覧。
   // 日付 snapshot から作り直せる。page-quality の latest.json は唯一の写しなのでここに入れない。
   row(P, "state/psi/", "PSI 計測の latest.json・index.json (日付 snapshot の写しと一覧)", "regenerable", "ci", ["fetch-metrics-weekly.yml"],
-    ".claude/scripts/lib/state-publish.mjs 冒頭 (latest.json・index.json は日付 snapshot から作る)",
+    STATE_PUBLISH_BASIS,
     /^state\/psi\/(latest|index)\.json$/),
+  row(P, "state/cloudflare/snapshots/", "Cloudflare 日次 usage の latest.json・index.json (日付 snapshot の写しと一覧)", "regenerable", "ci", ["cloudflare-usage-daily.yml"],
+    STATE_PUBLISH_BASIS,
+    /^state\/cloudflare\/snapshots\/(latest|index)\.json$/),
+  row(P, "state/gsc/url-inspection/", "URL Inspection 詳細 CSV の latest.json・index.json (日付 CSV の写しと一覧)", "regenerable", "ci", ["fetch-metrics-weekly.yml"],
+    STATE_PUBLISH_BASIS,
+    /^state\/gsc\/url-inspection\/(latest|index)\.json$/),
+  row(P, "state/search-growth/", "検索成長の正規化済み観測 (observations.json と同じ中身の latest.json・index.json。normalize で再生成できる)", "regenerable", "ci", ["search-growth-weekly.yml"],
+    `${STATE_PUBLISH_BASIS} + packages/ops/src/search-growth/normalize.mjs (週次に作り直す)`,
+    /^state\/search-growth\/(latest|index|observations)\.json$/),
   row(P, "state/ads/ga4-affiliate/", "GA4 アフィリエイト計測の latest.json・index.json (日付 snapshot の写しと一覧)", "regenerable", "ci", ["affiliate-ga4-weekly.yml (停止 2026-12-03・アフィリエイト広告の停止に伴い workflow を削除。既存 object は残る)"],
     "affiliate-ga4-weekly.yml (停止 2026-12-03。latest.json は日付 snapshot の写し、index.json は一覧)",
     /^state\/ads\/ga4-affiliate\/(latest|index)\.json$/),

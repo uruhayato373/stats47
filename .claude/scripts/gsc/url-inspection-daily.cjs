@@ -7,7 +7,7 @@
  * 以下を出力:
  *
  * 1. URL 単位の生データ:
- *    data/gsc/url-inspection/YYYY-MM-DD.csv
+ *    data/gsc/live/url-inspection/YYYY-MM-DD.csv (git 管理外。CI の url-inspection job が R2 state/gsc/url-inspection/ へ出し、手元は npm run state:pull -- gsc/url-inspection)
  * 2. coverageState 別集計（Coverage Drilldown 相当）:
  *    data/gsc/coverage-drilldown/YYYY-Www/{category}-urls.csv
  *    data/gsc/coverage-drilldown/LATEST.md
@@ -345,7 +345,7 @@ function writeLatest(dateStr, summary, prevSummary) {
   }
   lines.push("");
   lines.push(
-    `_詳細 CSV: \`${datasetDir("gsc.url-inspection")}/${dateStr}.csv\`_`,
+    `_詳細 CSV: R2 \`state/gsc/url-inspection/${dateStr}.csv\` (手元は \`${datasetDir("gsc.url-inspection")}/${dateStr}.csv\`)_`,
   );
   lines.push("");
   return lines.join("\n");
@@ -358,6 +358,9 @@ async function main() {
     datasetDir("gsc.url-inspection"),
   );
   fs.mkdirSync(outDir, { recursive: true });
+  // 要約 (LATEST.md・history.csv) は git に残す。詳細 CSV (outDir) だけが git 管理外の live/
+  const summaryDir = path.join(PROJECT_ROOT, path.dirname(datasetPath("gsc.url-inspection-latest")));
+  fs.mkdirSync(summaryDir, { recursive: true });
 
   const urls = buildUrlList(
     LIMIT_ARG ? Math.min(LIMIT_ARG, MAX_URLS) : MAX_URLS,
@@ -427,11 +430,11 @@ async function main() {
   }
 
   const latest = writeLatest(dateStr, summary, prevSummary);
-  fs.writeFileSync(path.join(outDir, "LATEST.md"), latest);
+  fs.writeFileSync(path.join(summaryDir, "LATEST.md"), latest);
   log(`Wrote LATEST.md`);
 
   // history.csv: append daily counts（日本語 coverageState キー対応）
-  const historyPath = path.join(outDir, "history.csv");
+  const historyPath = path.join(summaryDir, "history.csv");
   const passCount = summary.verdictCounts["PASS"] || 0;
   const failCount = summary.verdictCounts["FAIL"] || 0;
   const partialCount = summary.verdictCounts["PARTIAL"] || 0;

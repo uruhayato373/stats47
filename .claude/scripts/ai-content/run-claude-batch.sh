@@ -88,8 +88,8 @@ if [ "$NO_PUSH" = 0 ] && [ "$DRY_RUN" = 0 ] && [ "$BRANCH" != develop ]; then
 fi
 # push する run だけ outbox の清浄を要求する (1 push = 1 commit に前 run の残骸を混ぜない)。
 # --no-push / --dry-run は outbox を溜める運用 (パイロット) なので通す。
-if [ "$NO_PUSH" = 0 ] && [ "$DRY_RUN" = 0 ] && [ -n "$(git status --porcelain -- data/ai-content-staging)" ]; then
-  die "data/ai-content-staging に未コミットの変更がある。先に片付ける (前 run の残骸を今回の commit に混ぜない)"
+if [ "$NO_PUSH" = 0 ] && [ "$DRY_RUN" = 0 ] && [ -n "$(git status --porcelain -- contents/ai-content)" ]; then
+  die "contents/ai-content に未コミットの変更がある。先に片付ける (前 run の残骸を今回の commit に混ぜない)"
 fi
 
 # ---- 0. preflight: 最小プロンプト 1 call で認証と lean flag の受理を確かめる ----------------------
@@ -195,11 +195,11 @@ OK_COUNT="$(node -e "console.log(require('$REPORT').counters.ok)")"
 
 # ---- 6. commit → rebase → push ---------------------------------------------------
 if [ "$NO_PUSH" = 1 ]; then
-  log "--no-push: commit/push しない。outbox: data/ai-content-staging ($OK_COUNT 件) / state・metrics は working tree に残る"
+  log "--no-push: commit/push しない。outbox: contents/ai-content ($OK_COUNT 件) / state・metrics は working tree に残る"
   exit 0
 fi
 
-git add -- data/ai-content-staging data/ai-content/remediation data/ai-content
+git add -- contents/ai-content data/ai-content/remediation data/ai-content
 if git diff --cached --quiet; then
   log "commit 対象なし"
   exit 0

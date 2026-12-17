@@ -41,6 +41,10 @@ jobs:
         with:
           node-version: "22"
 
+      # 日次の生 snapshot は git に無く R2 state/cloudflare/snapshots/ が正本。無いと monthly-snapshot が 1 日分も見つけられず落ちる
+      - name: 📥 Pull daily snapshots from R2 state/cloudflare/snapshots/
+        run: node .claude/scripts/lib/state-pull.mjs cloudflare/snapshots
+
       - name: ☁️ Run monthly snapshot
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
