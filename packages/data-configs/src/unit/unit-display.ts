@@ -35,7 +35,7 @@ export function formatUnitForDisplay(unit: string | null | undefined): string {
  */
 export function normalizeUnitsInText(text: string): string {
   return text
-    .replace(/[０-９]+(?=(?:k|c)?m[23²³](?![0-9A-Za-z]))/g, (digits) => digits.normalize("NFKC"))
+    .replace(/(?<![０-９])[０-９]+(?=(?:k|c)?m[23²³](?![0-9A-Za-z]))/g, (digits) => digits.normalize("NFKC"))
     .replace(/(\d)\s*％/g, "$1%")
     .replace(/(単位\s*(?:は|：|:)\s*)％/g, "$1%")
     .replace(/(\d\s*[百千万億]*)([ａ-ｚＡ-Ｚ]+)/g, (_, head: string, letters: string) => `${head}${letters.normalize("NFKC")}`)

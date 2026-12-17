@@ -53,6 +53,7 @@ import { inspectChartSourceManifest } from '../../../packages/ops/src/blog/lint/
 import { observedOnly } from '../../../packages/ops/src/blog/lint/blog-observed-values.mjs';
 import { buildProvenanceLine } from '../../../packages/ops/src/blog/lint/svg-provenance.mjs';
 import { splitAnalysisFigures } from '../../../packages/ops/src/blog/analysis-figure-guard.mjs';
+import { loadNonTemplateAllowlist } from '../../../packages/ops/src/blog/lib/non-template-allowlist.mjs';
 // 統計の図は型 (apps/admin/lib/template-*.ts) だけで描く。svg-builder に残すのは型の台帳に無い要点カードだけ。
 import { generateFindingsCardSvg } from '../../../packages/svg-builder/src/charts/index.ts';
 import { datasetPath } from '../../../config/datasets.mjs';
@@ -134,6 +135,7 @@ if (!SLUG) {
 // 絶対パスの --base はそのまま使う。path.join だと /tmp/x が <repo>/tmp/x に化け、
 // plan-svg-text-fix.ts (OS 一時領域で再生成する) が全件 unverified になっていた (2026-10-06)
 const ARTICLE_DIR = path.resolve(PROJECT_ROOT, BASE, SLUG);
+const NON_TEMPLATE_ALLOWED = loadNonTemplateAllowlist(PROJECT_ROOT);
 const DATA_DIR = path.join(ARTICLE_DIR, 'data');
 const ARTICLE_MD = path.join(ARTICLE_DIR, 'article.md');
 
@@ -240,7 +242,9 @@ function genStubSvg(chartType, name) {
 /** A statistical chart must come from a template in the ledger. Only the charts the ledger leaves out pass. */
 function lintChartTemplate(filename, content) {
   const template = imageTemplateOf(content);
-  const legacy = findNonTemplateStatChart(filename, content);
+  // 旧形式の一覧 (縮小専用) に固定した図は、公開前の検査 quality-gate と同じく通す。別幅・暗い版は元の図の名前で引く
+  const legacyKey = `${SLUG}/${filename.replace(/(?:-ig|-mobile|-dark)?\.svg$/, '')}`;
+  const legacy = NON_TEMPLATE_ALLOWED.has(legacyKey) ? null : findNonTemplateStatChart(filename, content);
   const errors = template
     ? (TEMPLATE_IDS.has(template) ? [] : [`型の台帳に無い型: ${template}`])
     : (legacy ? [legacy] : []);
