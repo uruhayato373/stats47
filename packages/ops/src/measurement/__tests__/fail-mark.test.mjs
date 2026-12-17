@@ -7,7 +7,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { canRelease, failMarkPath, readFailMark, releaseFailMarks, writeFailMark } from '../fail-mark.mjs';
 import { readAuthEvents, recordAuthEvent } from '../auth-events.mjs';
-import { challengeCause, errorState, LOGIN, openPage, refresh } from '../refresh-session.mjs';
+import { browserPid, challengeCause, classifyLoginOutcome, errorState, LOGIN, openPage, refresh } from '../refresh-session.mjs';
 
 const MARK_AT = '2026-12-11T22:35:02.968Z';
 const LATER = '2026-12-12T22:00:00.000Z';
@@ -54,7 +54,7 @@ test('出来事の記録に、決めた項目の短い識別子以外を書か�
 }));
 
 /** A8 の流れの偽ブラウザ。gotos は開くたびの結果 (Error か HTTP の状態)、afterSubmit は送信後の URL */
-function a8Flow(root, { gotos = [], passwordVisible = true, url = 'https://media-console.a8.net/common/re-authentication', afterSubmit = null, signals = {} } = {}) {
+function a8Flow(root, { gotos = [], passwordVisible = true, url = 'https://media-console.a8.net/common/re-authentication', afterSubmit = null, codeScreen = false, signals = {} } = {}) {
   let current = url;
   const calls = { fill: 0, click: 0, goto: 0, wait: [], credentials: 0 };
   const page = {
@@ -66,14 +66,14 @@ function a8Flow(root, { gotos = [], passwordVisible = true, url = 'https://media
     },
     url: () => current, waitForTimeout: async (ms) => { calls.wait.push(ms); }, waitForLoadState: async () => {}, waitForSelector: async () => {},
     screenshot: async () => Buffer.from(''),
-    locator: () => ({ first: () => ({ isVisible: async () => passwordVisible, check: async () => {} }) }),
+    locator: (selector) => ({ first: () => ({ isVisible: async () => (selector.includes('one-time-code') ? codeScreen && current === afterSubmit : passwordVisible), check: async () => {} }) }),
     fill: async () => { calls.fill++; },
     click: async () => { calls.click++; if (afterSubmit) current = afterSubmit; },
     evaluate: async (fn) => String(fn).includes('role=alert') ? [] : { hasPassword: passwordVisible && current === url, hasChallenge: false, hasReady: true, ...signals },
   };
   const chromiumImpl = { launchPersistentContext: async () => ({ pages: () => [page], addCookies: async () => {}, close: async () => {},
     storageState: async () => ({ cookies: [{ name: 'f', value: 'v', domain: '.a8.net', path: '/' }], origins: [] }) }) };
-  return { calls, opts: { root, chromiumImpl, readCredentialImpl: () => { calls.credentials++; return { user: 'fixture-user', password: 'fixture-password' }; } } };
+  return { calls, opts: { root, chromiumImpl, readCredentialImpl: () => { calls.credentials++; return { user: 'fixture-user@example.com', password: 'fixture-password' }; } } };
 }
 const marked = (root, source = 'a8') => existsSync(failMarkPath(root, source));
 
@@ -125,11 +125,33 @@ test('2 段階認証と CAPTCHA を分け、どちらも突破せずに止める
   const code = a8Flow(root, { signals: { hasChallenge: true, challengeKind: 'code' } });
   assert.equal((await refresh('a8', code.opts)).cause, 'human_2fa');
   rmSync(failMarkPath(root, 'a8'));
+  // 文言で見分けられなくても、コードの入力欄があれば二段階認証として止める (「ID/PW の誤り」にしない)
+  const field = a8Flow(root, { codeScreen: true, afterSubmit: 'https://auth.a8.net/realms/a8/login-actions/authenticate' });
+  assert.equal((await refresh('a8', field.opts)).cause, 'human_2fa');
+  rmSync(failMarkPath(root, 'a8'));
   const captcha = a8Flow(root, { signals: { hasChallenge: true, challengeKind: 'captcha' } });
   assert.equal((await refresh('a8', captcha.opts)).cause, 'captcha');
   assert.equal(challengeCause('https://www.amazon.co.jp/errors/validateCaptcha', null), 'captcha');
   assert.equal(challengeCause('https://www.amazon.co.jp/ap/mfa', null), 'human_2fa');
 }));
+
+// 意図: A8 は 2026-12-08 にログイン方法を変え、旧い欄を探す処理は何も送れないまま「ID/PW の誤り」と記録していた。
+test('A8: 切り替え前の ID は送らず、切り替えの案内の画面を「入れた」と数えない', () => withRoot(async (root) => {
+  const flow = a8Flow(root);
+  const result = await refresh('a8', { ...flow.opts, readCredentialImpl: () => ({ user: 'a00000000000', password: 'fixture-password' }) });
+  assert.equal(result.status, 'no_credential');
+  assert.equal(flow.calls.fill, 0);
+  assert.ok(!marked(root));
+  const at = (url) => classifyLoginOutcome('a8', { url, hasPassword: false, hasChallenge: false, hasReady: true });
+  assert.equal(at('https://media-console.a8.net/home'), 'ok');
+  for (const url of ['https://media-console.a8.net/sso-migration', 'https://media-console.a8.net/sso/callback?code=x', 'https://auth.a8.net/realms/a8/login-actions/authenticate']) assert.notEqual(at(url), 'ok', url);
+}));
+
+test('前に出すのは、そのプロファイルを開いているブラウザ本体だけ', () => {
+  const ps = ['  11 /Chrome --user-data-dir=/r/.local/playwright-a8-profile-old about:blank', '  12 /Chrome Helper --type=renderer --user-data-dir=/r/.local/playwright-a8-profile', '  13 /Chrome --user-data-dir=/r/.local/playwright-a8-profile --remote-debugging-pipe'].join('\n');
+  assert.equal(browserPid(ps, '/r/.local/playwright-a8-profile'), 13);
+  assert.equal(browserPid(ps, '/r/.local/playwright-note-profile'), null);
+});
 
 test('--verify-only は ID/PW を読まず、印があっても確かめ、印を変えない', () => withRoot(async (root) => {
   writeFileSync(failMarkPath(root, 'a8'), `${MARK_AT} login_failed\n`);

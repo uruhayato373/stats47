@@ -168,6 +168,7 @@ updated: 2026-11-25
 - **完了条件**: 週次の取得のあとも、プロファイルの認証 cookie (SID・__Secure-1PSID) が残ることを名前の件数で確かめた
 - **変更 (2026-12-15)** 2026-12-15 の実測 (目標に届いていない): 12-12 の取得 (data/authenticated/latest.json generatedAt 2026-12-11T22:39Z, run 1797028559247) は gsc verified-coverage-export が status=failed code=auth_required (a8 も auth_required、note/kdp/rakuten は pass)。プロファイルの Cookies ファイルは更新日 12-06 08:52 のままで SID 3 件・__Secure-1PSID 3 件が残っているのに GSC は認証切れ。 / 残り: 完了条件は GSC の取得が pass して取得後も cookie が残ること。cookie は残るが GSC が auth_required のため満たさない。次の手: cookie が残るのに auth_required になる原因 (起動設定ではなく Google 側の失効か) を切り分け、オーナーの再ログイン後の次回取得 (12-19) で pass と cookie 件数を再確認 / 次に見る日: 2026-12-19 (次の土曜の週次取得 (weekly:collect) が次の観測点)
 - **観測 (2026-12-17)** 2026-12-17: 12-12 の取得は auth_required (前日の確認は ok)。確認は通常 Chrome、取得は書き出した cookie + 同梱 Chromium と経路が別だったので、両方を専用プロファイルの一時コピーを通常 Chrome で開く形に統一した (packages/ops/src/measurement/native-copy.mjs)。拒否の原因は未確定。2026-12-19 の取得で判定する。判定の分け方は data/reviews/analyses/2026-12-17-auth-recovery.md
+- **観測 (2026-12-17)** 2026-12-17 20:24: 入り直さずに (12-02 のログインのまま)、統一した経路で GSC の取得が pass。残りは 12-19 の無人の定期実行で pass になることだけ
 
 ### [SEARCH-IMPRESSIONS-STEP-1112-01] 11-12〜13 に検索の表示回数が半分に落ちた段差が続いているかを確かめ、原因を割り当てる
 タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-02] [領域:サイト] [待ち:観測] [期日:2026-12-19]

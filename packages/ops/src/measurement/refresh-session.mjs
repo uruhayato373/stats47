@@ -43,13 +43,19 @@ import { recordAuthEvent } from './auth-events.mjs';
 import { failMarkPath, writeFailMark } from './fail-mark.mjs';
 
 export const LOGIN = {
+  // A8 は 2026-12-08 にログイン方法を変えた。トップの ID 欄は無くなり、auth.a8.net の画面でメールアドレスとパスワードを入れる
+  // (2026-12-17 に公開のログイン画面で確認)。信頼した端末でなければ二段階認証を求められ、そこは本人が通す。
   a8: {
-    loginUrl: 'https://www.a8.net/',
+    loginUrl: 'https://media-console.a8.net/login',
     checkUrl: 'https://media-console.a8.net/home',
-    user: 'form[name=asLogin] input[name=login]',
-    password: 'form[name=asLogin] input[name=passwd]',
-    submit: 'form[name=asLogin] input[name=login_as_btn]',
-    loggedIn: (url) => /media-console\.a8\.net/.test(url) && !/re-authentication|\/login/i.test(url),
+    user: '#kc-form-login input[name=username]',
+    password: '#kc-form-login input[name=password]',
+    submit: '#kc-login',
+    challengeSelector: 'input[autocomplete="one-time-code"], input[name=otp], #otp',
+    // 切り替え前の ID (メディア ID) を新しい画面へ送ると必ず失敗するので、送らずに止める
+    acceptsUser: (user) => user.includes('@'),
+    // /sso-migration (切り替えの案内) と /sso/callback (戻りの途中) は、入れた状態ではない
+    loggedIn: (url) => /^https:\/\/media-console\.a8\.net\//.test(url) && !/re-authentication|\/login|\/sso/i.test(url),
   },
   moshimo: {
     loginUrl: 'https://af.moshimo.com/af/shop/login',
@@ -211,6 +217,25 @@ export function notify(message) {
   try { execFileSync('osascript', ['-e', `display notification ${JSON.stringify(message.replace(/[\u0000-\u001f]+/g, ' ').slice(0, 200))} with title "stats47 計測ログイン"`]); } catch { /* 通知は補助 */ }
 }
 
+/**
+ * 本人が操作する窓を最前面に出す (Mac だけ。できなければ何もしない)。端末から開くと、端末や別のアプリの後ろに隠れて
+ * 気づかないまま 10 分の待ちが切れた (2026-12-17 の A8・note)。
+ */
+function bringForward(profile) {
+  if (process.platform !== 'darwin') return;
+  try {
+    const processes = execFileSync('ps', ['-axo', 'pid=,command='], { encoding: 'utf8', maxBuffer: 16 * 1024 * 1024 });
+    const pid = browserPid(processes, profile);
+    if (pid) execFileSync('osascript', ['-l', 'JavaScript', '-e', `ObjC.import('AppKit'); $.NSRunningApplication.runningApplicationWithProcessIdentifier(${pid}).activateWithOptions(3)`], { stdio: 'ignore' });
+  } catch { /* 前に出せなくても、待つのは続ける */ }
+}
+
+/** ps の出力から、そのプロファイルを開いているブラウザ本体 (子プロセスではないもの) の番号を返す */
+export function browserPid(processes, profile) {
+  const line = processes.split('\n').find((l) => l.includes(`--user-data-dir=${profile}`) && !l.includes('--type=') && new RegExp(`${profile.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(\\s|$)`).test(l));
+  return line ? Number(line.trim().split(/\s+/)[0]) : null;
+}
+
 async function pageSignals(page) {
   return page.evaluate(() => {
     const visible = (el) => !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
@@ -260,6 +285,7 @@ async function submitCredential(page, conf, cred) {
 async function settleOnCheckUrl(page, conf) {
   if (conf.loggedIn(page.url()) || conf.challengeUrl?.test(page.url())) return;
   if ((await pageSignals(page)).hasChallenge) return;
+  if (conf.challengeSelector && await page.locator(conf.challengeSelector).first().isVisible().catch(() => false)) return;
   await page.goto(conf.checkUrl, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch(() => {});
   await page.waitForTimeout(3000);
 }
@@ -366,6 +392,7 @@ async function refreshSource(source, { root, headed, waitHuman, verifyOnly = fal
         // 人がこのブラウザでログインするのを待つ (自動入力しない)。
         loggedInBy = 'human';
         await page.goto(conf.loginUrl, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch(() => {});
+        if (!chromiumImpl) bringForward(join(root, '.local', `playwright-${source}-profile`));
         const deadline = Date.now() + 600000;
         let ok = false;
         while (Date.now() < deadline && !ok) {
@@ -378,6 +405,7 @@ async function refreshSource(source, { root, headed, waitHuman, verifyOnly = fal
         if (!ok) return { source, status: 'human_timeout', reason: '10 分以内にログインを検知できなかった' };
       }
       if (!cred && !waitHuman) return { source, status: 'no_credential', reason: `資格情報ストアに stats47-measurement-${source} がない` };
+      if (cred && conf.acceptsUser && !conf.acceptsUser(cred.user)) return { source, status: 'no_credential', reason: `資格情報ストアの stats47-measurement-${source} の ID が古い形のまま (いまのログインはメールアドレス)。送っていない` };
       if (cred) {
       loggedInBy = 'credential-store';
       const reached = await openPage(page, conf.loginUrl);

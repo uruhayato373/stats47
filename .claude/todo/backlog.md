@@ -735,6 +735,7 @@ updated: 2026-12-15
 - **棚卸し (2026-11-22)**: 11-21 の土曜の計測でも、KDP は「Reports の再ログインが通らなかった」、note は `login_failed` (売上管理の画面) で止まった。A8 と楽天は通った。
 - **Mac mini のサービスアカウント鍵 (2026-12-06・済み)**: オーナーの指示で `ststs47-mac@stats47.iam.gserviceaccount.com` に新しい鍵 (キー ID `0474f982349e…`) を作り、リポジトリ直下の `stats47-f6b5dae19196.json` (コードが読む名前・権限 600・gitignore 済み) に置いた。GA4 と GSC の照会が通ることを確かめた。旧鍵 `f6b5dae19196…` は Console で有効のまま。前の Mac を使わないなら削除する (オーナー判断)。
 - **観測 (2026-12-17)** 2026-12-17: 上の .claude/scripts/measurement/refresh-session.mjs は存在しない。A8 と note は npm run auth:recover -- a8 / note で本人が入り直す (失敗の印は入れたと確かめたときに消える)。止まっている業務は A8 の成果の取得と note の売上。確認は 2026-12-19 の取得
+- **観測 (2026-12-17)** 2026-12-17: A8 は 2026-12-08 にログイン方法が変わった (メールアドレス + 二段階認証)。オーナーの残り: (1) https://media-console.a8.net/sso-migration で切り替え (2) npm run auth:recover -- a8 で入り直し (3) キーチェーンの古い項目を消し、security add-generic-password -U -s stats47-measurement-a8 -a <メールアドレス> -w で登録 (4) .claude/config/auth-credentials.json の A8 の loginId を合わせる。note は npm run auth:recover -- note
 
 ### [INCOME-SOURCES-LEDGER-01] stats47 の AdSense と KDP の月次受取を vault の収入台帳に載せ、給与以外の収入源の比率に入れる
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-10-30] [領域:管理] [待ち:ログイン]
@@ -1052,6 +1053,7 @@ updated: 2026-12-15
 - **観測 (2026-12-15)** Google の入り直しを待つカードが 4 枚ある (GSC-404-VALUE-TRIAGE-01・GSC-MESSAGE-TRIAGE-01・GSC-DATASET-NESTED-SCHEMA-01・GSC-ROBOTS-INDEXED-01)。画面の記録は 12-02 が最後で、12-12 の取得は auth_required だった。12-19 の土曜の取得の前に入り直すと 4 枚とも確かめられる
 - **変更 (2026-12-16)** 12-12 の GSC は auth_required、12-14 の Cloudflare googlebot.status は unavailable。12-19 の週次取得前にオーナーが GSC に再ログインし、別途 Cloudflare の読み取り権限を確認する。取得後は /site/index-coverage の送信済み最終取得日と認証表示、翌日の日次集計を確認する。どちらも未取得を 0 にしない。
 - **観測 (2026-12-17)** 2026-12-17: ① の復旧コマンドを訂正。上の refresh-session.mjs gsc は対応しておらず動かない。オーナーは npm run auth:recover -- gsc を実行する (ログイン・確認・取り直しまで続く)。完了の確認は 2026-12-19 の取得で data/authenticated/latest.json の gsc が pass
+- **観測 (2026-12-17)** 2026-12-17 20:24: ① は入り直し不要になった。GSC の取得は pass。残りは ② の Cloudflare のトークンの権限だけ
 
 ### [GSC-CRAWL-WASTE-01] Google のクロールがページ本体以外に使われている分を確かめて止める
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [期日:2026-12-19] [起票:2026-11-11] [領域:サイト] [待ち:ログイン]

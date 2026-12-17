@@ -9,7 +9,7 @@ import { authMetrics, formatAuthMetrics } from '../auth-metrics.mjs';
 import { buildAuthStatus, newestRecordDate, overlayState, readAuthServices } from '../auth-status.mjs';
 import { macNotice, planAuthNotices, slackNotifications } from '../auth-notify.mjs';
 import { checkSources, loginCommand, recover, recoverPlan, WEEKLY_SOURCES } from '../auth-cli.mjs';
-import { readAuthEvents } from '../auth-events.mjs';
+import { readAuthEvents, recordAuthEvent } from '../auth-events.mjs';
 import { failMarkPath } from '../fail-mark.mjs';
 import { AUTH_STATES } from '../session-states.mjs';
 import { SOURCES } from '../sources.mjs';
@@ -167,6 +167,18 @@ test('復旧: 入れたものの失敗した計測だけを 1 回で取り直し
   calls.length = 0;
   assert.equal(recover({ root, plan: recoverPlan(build(), { sources: ['kdp'] }), run, log: () => {} }).ok, true);
   assert.deepEqual(calls, []);
+}));
+
+// 意図: 2026-12-17、Google の取り直しは成功したのに、対象でない A8 が失敗のままというだけで「取り直しに失敗」と出た。
+test('取り直しの成否は、今回の対象の結果だけで決める', () => withRoot((root) => {
+  const plan = [{ source: 'gsc', label: 'Google', state: 'valid', login: false, collect: true, writes: false }];
+  const runWith = (outcome) => recover({ root, plan, log: () => {}, run: (_, args) => {
+    if (!args.join(' ').includes('measurement-collect-local')) return 0;
+    recordAuthEvent(root, { source: 'gsc', kind: 'collect', outcome, at: new Date(Date.now() + 1000).toISOString() });
+    return 1;
+  } }).collected;
+  assert.equal(runWith('auth_required'), false);
+  assert.equal(runWith('ok'), true);
 }));
 
 test('復旧を 2 つ同時に動かさない。落ちた実行の鍵は引き継ぐ', () => withRoot((root) => {
