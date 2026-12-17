@@ -110,6 +110,13 @@ function run(cmd: string, cmdArgs: string[]): { ok: boolean; stdout: string; std
   return { ok: r.status === 0, stdout: r.stdout ?? "", stderr: r.stderr ?? "" };
 }
 
+/** 接地した値から記事の図を描く。失敗したら理由を返す */
+function drawCharts(slug: string): string | null {
+  const charted = run("npx", ["tsx", ".claude/scripts/blog/generate-article-charts.ts", "--slug", slug]);
+  if (!charted.ok) return `チャート生成に失敗: ${charted.stderr.trim().slice(0, 200)}`;
+  return null;
+}
+
 /**
  * 型G (移動の流れ) の接地・図・執筆指示を用意する。失敗したら理由を返す。
  * 図とリンクの組み方は公開済みの G 型記事 (kanagawa-migration-flow など) と同じにする。
@@ -121,8 +128,8 @@ function prepareMigrationFlow(
 ): string | null {
   const fetched = run("node", ["packages/ops/src/blog/fetch-migration-flow.mjs", "--slug", slug, "--pref", pref.prefCode]);
   if (!fetched.ok) return `移動の流れの接地に失敗: ${fetched.stderr.trim().slice(0, 200)}`;
-  const charted = run("npx", ["tsx", ".claude/scripts/blog/generate-article-charts.ts", "--slug", slug]);
-  if (!charted.ok) return `チャート生成に失敗: ${charted.stderr.trim().slice(0, 200)}`;
+  const chartFailure = drawCharts(slug);
+  if (chartFailure) return chartFailure;
   const links = [
     `/areas/${pref.prefCode}|${pref.prefName}のデータ`,
     ...(pref.prefCode === "13000" ? [] : ["/areas/13000|東京都のデータ"]),
@@ -153,10 +160,10 @@ function prepareMunicipalFinance(
   pref: { prefCode: string; prefName: string },
   titleHint: string,
 ): string | null {
-  const fetched = run("node", [".claude/scripts/blog/fetch-municipal-finance.mjs", "--slug", slug, "--pref", pref.prefCode]);
+  const fetched = run("node", ["packages/ops/src/blog/fetch-municipal-finance.mjs", "--slug", slug, "--pref", pref.prefCode]);
   if (!fetched.ok) return `市町村の財政の接地に失敗: ${fetched.stderr.trim().slice(0, 200)}`;
-  const charted = run("npx", ["tsx", ".claude/scripts/blog/generate-article-charts.ts", "--slug", slug]);
-  if (!charted.ok) return `チャート生成に失敗: ${charted.stderr.trim().slice(0, 200)}`;
+  const chartFailure = drawCharts(slug);
+  if (chartFailure) return chartFailure;
   const prompted = run("node", [
     "packages/ops/src/blog/build-article-prompt.mjs",
     "--slug", slug,

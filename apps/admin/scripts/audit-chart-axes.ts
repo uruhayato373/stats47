@@ -24,6 +24,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 import { datasetDir } from '../../../config/datasets.mjs';
+import { PREFECTURE_COUNT, isNationalAreaCode, to2DigitPrefCode } from '../../../packages/area/src/utils/area-code';
 import { prefectureShortName } from '../../../packages/area/src/utils/prefecture-short-name';
 import { R2_PUBLIC_BASE_URL } from '../../../packages/types/mirror/site-config.cjs';
 import { chartSourceShapeErrors } from '../../../packages/svg-builder/src/lint/chart-source-schema.mjs';
@@ -105,21 +106,21 @@ type LinePoint = { year: string; value: number };
 export function lineValueOf(label: string, rows: ObservedRow[]): ((year: string) => number | undefined) | null {
   const byYear = new Map<string, { code: string; value: number }[]>();
   for (const r of rows) {
-    if (r.value === null || r.areaCode === '00000') continue;
+    if (r.value === null || isNationalAreaCode(r.areaCode)) continue;
     const year = r.yearCode.slice(0, 4);
     if (!byYear.has(year)) byYear.set(year, []);
-    byYear.get(year)!.push({ code: r.areaCode.slice(0, 2), value: r.value });
+    byYear.get(year)!.push({ code: to2DigitPrefCode(r.areaCode), value: r.value });
   }
   const code = shortToCode.get(label.replace(/[（(].*$/, '').trim());
   if (code) return (year) => byYear.get(year)?.find((r) => r.code === code)?.value;
   const of47 = (fn: (values: number[]) => number) => (year: string) => {
     const values = byYear.get(year)?.map((r) => r.value).sort((x, y) => x - y);
-    return values?.length === 47 ? fn(values) : undefined;
+    return values?.length === PREFECTURE_COUNT ? fn(values) : undefined;
   };
   if (!/^(?:47\s*都道府県|単純)/.test(label)) return null;
-  if (/平均/.test(label)) return of47((v) => v.reduce((sum, x) => sum + x, 0) / 47);
+  if (/平均/.test(label)) return of47((v) => v.reduce((sum, x) => sum + x, 0) / PREFECTURE_COUNT);
   if (/合計/.test(label)) return of47((v) => v.reduce((sum, x) => sum + x, 0));
-  if (/中央値/.test(label)) return of47((v) => v[23]);
+  if (/中央値/.test(label)) return of47((v) => v[(PREFECTURE_COUNT - 1) / 2]);
   return null;
 }
 

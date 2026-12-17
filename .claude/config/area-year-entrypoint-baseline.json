@@ -182,7 +182,7 @@
       "topoPrefCode": 0,
       "reason": "スクリプトの既存の直書き。触ったときに減らす (2026-11-19)"
     },
-    ".claude/scripts/blog/fetch-municipal-finance.mjs": {
+    "packages/ops/src/blog/fetch-municipal-finance.mjs": {
       "prefCheck": 0,
       "cityCheck": 0,
       "yearCheck": 0,

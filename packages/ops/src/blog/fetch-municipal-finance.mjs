@@ -14,7 +14,7 @@
  *   + それぞれの .source.json
  *
  * Usage:
- *   node .claude/scripts/blog/fetch-municipal-finance.mjs --slug <slug> --pref <5桁コード>
+ *   node packages/ops/src/blog/fetch-municipal-finance.mjs --slug <slug> --pref <5桁コード>
  *     [--year 2024] [--from-year 2020] [--base-dir contents/blog] [--data-name <name>]
  *
  * exit: 0 = ok / 1 = 引数不正 / 3 = データ欠落・不整合
@@ -22,11 +22,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { datasetPath } from "../../../config/datasets.mjs";
+import { datasetPath } from "../../../../config/datasets.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const PROJECT_ROOT = path.resolve(__dirname, "..", "..", "..");
+const PROJECT_ROOT = path.resolve(__dirname, "..", "..", "..", "..");
 const CARDS_DIR = path.join(PROJECT_ROOT, "apps/web/public/finance-cards/cities");
 const SIMILAR_JSON = path.join(PROJECT_ROOT, "apps/web/public/finance-cards/similar-averages.json");
 const PREFECTURES_JSON = path.join(PROJECT_ROOT, datasetPath("areas.prefectures"));
@@ -172,7 +172,7 @@ function main() {
     sourceName: "地方財政状況調査",
     source: "https://www.soumu.go.jp/iken/zaisei/card.html",
     upstream: `repo:apps/web/public/finance-cards/cities/${PREF.slice(0, 2)}.json`,
-    restore: `node .claude/scripts/blog/fetch-municipal-finance.mjs --slug ${SLUG} --pref ${PREF} --year ${YEAR} --from-year ${FROM_YEAR} --data-name ${DATA_NAME}`,
+    restore: `node packages/ops/src/blog/fetch-municipal-finance.mjs --slug ${SLUG} --pref ${PREF} --year ${YEAR} --from-year ${FROM_YEAR} --data-name ${DATA_NAME}`,
     generatedBy: "fetch-municipal-finance.mjs",
     fetchedAt: new Date().toISOString(),
   };
