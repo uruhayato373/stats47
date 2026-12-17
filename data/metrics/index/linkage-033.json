@@ -5061,6 +5061,18 @@
           "filters": {
             "cdCat01": "#A03401"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065933",
+          "filters": {
+            "cdTab": "2025_42",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -5069,8 +5081,32 @@
           "statsDataId": "0000010201",
           "cdCat01": "#A03401"
         },
-        "derived": false,
-        "configHash": "17f9d8d5270c241a"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065933",
+                "cdCat01": "0",
+                "cdCat02": "0",
+                "cdTab": "2025_42"
+              },
+              "axisRatio": {
+                "axis": "cat03",
+                "numeratorCodes": [
+                  "1"
+                ],
+                "denominatorCodes": [
+                  "2"
+                ]
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "959ba8ad065f50d6"
       },
       "dependencies": [],
       "normalizationDependencies": [],

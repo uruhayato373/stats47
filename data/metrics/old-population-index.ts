@@ -19,8 +19,24 @@ export const oldPopulationIndex: MetricConfig = {
   ],
   "years": {
     "from": 1975,
-    "to": 2022,
+    "to": 2025,
   },
+  "supplementalSources": [
+    {
+      "years": [2025],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004065933",
+        "cdTab": "2025_42",
+        "cdCat01": "0",
+        "cdCat02": "0",
+        "axisRatio": { "axis": "cat03", "numeratorCodes": ["3"], "denominatorCodes": ["2"] },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004065933",
+      },
+      "reason": "社会・人口統計体系が2022年で止まっているため、令和7年国勢調査の原数値（年齢不詳を除く3区分の割合）の比から作る。2023・2024年は持たない",
+    },
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
