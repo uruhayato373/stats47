@@ -76,8 +76,8 @@ const articleDir = path.resolve(PROJECT_ROOT, BASE, SLUG);
 const dataDir = path.join(articleDir, "data");
 const articlePath = path.join(articleDir, "article.md");
 
-/** 図 1 枚を構成するファイル (generate-article-charts.ts が出す PC・本文縦長・Instagram の 3 枚を含む)。 */
-const chartFiles = (base) => [`${base}.json`, `${base}.source.json`, `${base}.svg`, `${base}-mobile.svg`, `${base}-ig.svg`];
+/** 図 1 枚を構成するファイル (generate-article-charts.ts が出す PC・ダーク・本文縦長・Instagram の絵を含む)。 */
+const chartFiles = (base) => [`${base}.json`, `${base}.source.json`, `${base}.svg`, `${base}-dark.svg`, `${base}-mobile.svg`, `${base}-ig.svg`];
 
 async function fetchR2(key) {
   const res = await fetch(`${R2}/${key}`);
@@ -127,7 +127,7 @@ function renderCharts(bases, markdown) {
     });
     const written = [];
     for (const base of bases) {
-      for (const file of [`${base}.svg`, `${base}-mobile.svg`, `${base}-ig.svg`]) {
+      for (const file of [`${base}.svg`, `${base}-dark.svg`, `${base}-mobile.svg`, `${base}-ig.svg`]) {
         const src = path.join(tmpData, file);
         if (!fs.existsSync(src)) continue;
         fs.copyFileSync(src, path.join(dataDir, file));
